@@ -1,0 +1,60 @@
+# 词库名称: 村寨
+# 词库分类: 其他
+# 词库描述: 方便以后使用
+# 词条样例: 砍碰、砍碰村、者索、大寨村、这年
+# 解析词数: 53
+# 解析异常: 0
+
+岜内	ba nei	36
+岜内村	ba nei cun	35
+坝围	ba wei	20
+坝围村	ba wei cun	19
+白尼田	bai ni tian	26
+白尼田村	bai ni tian cun	25
+板昌	ban chang	14
+板昌村	ban chang cun	13
+大寨	da zhai	40
+大寨村	da zhai cun	39
+顶烘	ding hong	34
+顶烘村	ding hong cun	33
+砍碰	kan peng	50
+砍碰村	kan peng cun	49
+孔桃	kong tao	18
+孔桃村	kong tao cun	17
+里怀	li huai	22
+里怀村	li huai cun	21
+里弄	li long	10
+里弄村	li long cun	9
+龙论	long lun	5
+龙论村	long lun cun	6
+落括	luo kuo	4
+落括村	luo kuo cun	3
+落六	luo liu	32
+落六村	luo liu cun	31
+纳拢	na long	12
+纳拢村	na long cun	11
+尼罗	ni luo	28
+尼罗村	ni luo cun	27
+坡兰	po lan	42
+坡兰村	po lan cun	41
+破岩	po yan	8
+破岩村	po yan cun	7
+沙坪	sha ping	53
+沙坪村	sha ping cun	52
+沙坪乡	sha ping xiang	51
+石柱	shi zhu	16
+石柱村	shi zhu cun	15
+廷上	ting shang	24
+廷上村	ting shang cun	23
+尾俄	wei e	2
+尾俄村	wei e cun	1
+尾列	wei lie	46
+尾列村	wei lie cun	45
+这年	zhe nian	38
+这年村	zhe nian cun	37
+者索	zhe suo	44
+者索村	zhe suo cun	43
+者丫	zhe ya	48
+者丫村	zhe ya cun	47
+者跃	zhe yue	30
+者跃村	zhe yue cun	29

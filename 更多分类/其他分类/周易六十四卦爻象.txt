@@ -1,0 +1,224 @@
+# 词库名称: 周易六十四卦爻象
+# 词库分类: 其他
+# 词库描述: 对于有些周易爱好的朋友在电脑上起卦，输入一些专用名词很有帮助。
+# 词条样例: 父母戌土世、官鬼午火、天风姤、子孙亥水、父母丑土世
+# 解析词数: 217
+# 解析异常: 0
+
+地风升	di feng sheng	111
+地火明夷	di huo ming yi	53
+地雷复	di lei fu	15
+地山谦	di shan qian	170
+地水师	di shui shi	51
+地天泰	di tian tai	9
+地泽临	di ze lin	11
+兑宫八卦属金	dui gong ba gua shu jin	182
+风地观	feng di guan	193
+风火家人	feng huo jia ren	93
+风雷益	feng lei yi	91
+风山渐	feng shan jian	18
+风水涣	feng shui huan	139
+风天小畜	feng tian xiao chu	96
+风泽中孚	feng ze zhong fu	20
+父母辰土	fu mu chen tu	199
+父母辰土世	fu mu chen tu shi	183
+父母辰土应	fu mu chen tu ying	211
+父母丑土	fu mu chou tu	168
+父母丑土世	fu mu chou tu shi	203
+父母丑土应	fu mu chou tu ying	180
+父母亥水	fu mu hai shui	113
+父母亥水世	fu mu hai shui shi	103
+父母亥水应	fu mu hai shui ying	106
+父母卯木	fu mu mao mu	158
+父母申金	fu mu shen jin	78
+父母申金世	fu mu shen jin shi	56
+父母申金应	fu mu shen jin ying	72
+父母巳火	fu mu si huo	28
+父母巳火应	fu mu si huo ying	24
+父母未土	fu mu wei tu	194
+父母未土世	fu mu wei tu shi	191
+父母未土应	fu mu wei tu ying	190
+父母午火	fu mu wu huo	42
+父母午火世	fu mu wu huo shi	4
+父母戌土	fu mu xu tu	207
+父母戌土世	fu mu xu tu shi	214
+父母戌土应	fu mu xu tu ying	197
+父母寅木	fu mu yin mu	144
+父母寅木应	fu mu yin mu ying	140
+父母酉金	fu mu you jin	60
+父母酉金应	fu mu you jin ying	50
+父母子水	fu mu zi shui	126
+父母子水世	fu mu zi shui shi	94
+父母子水应	fu mu zi shui ying	87
+艮宫八卦属土	gen gong ba gua shu tu	48
+艮为山	gen wei shan	47
+官鬼辰土	guan gui chen tu	76
+官鬼丑土	guan gui chou tu	71
+官鬼丑土世	guan gui chou tu shi	52
+官鬼丑土应	guan gui chou tu ying	54
+官鬼亥水世	guan gui hai shui shi	149
+官鬼亥水应	guan gui hai shui ying	160
+官鬼卯木	guan gui mao mu	29
+官鬼卯木世	guan gui mao mu shi	35
+官鬼卯木应	guan gui mao mu ying	21
+官鬼申金	guan gui shen jin	130
+官鬼申金应	guan gui shen jin ying	118
+官鬼巳火	guan gui si huo	195
+官鬼巳火世	guan gui si huo shi	174
+官鬼巳火应	guan gui si huo ying	187
+官鬼未土	guan gui wei tu	61
+官鬼午火	guan gui wu huo	212
+官鬼午火世	guan gui wu huo shi	200
+官鬼午火应	guan gui wu huo ying	206
+官鬼戌土	guan gui xu tu	79
+官鬼戌土应	guan gui xu tu ying	67
+官鬼寅木	guan gui yin mu	39
+官鬼寅木世	guan gui yin mu shi	46
+官鬼寅木应	guan gui yin mu ying	31
+官鬼酉金	guan gui you jin	110
+官鬼酉金世	guan gui you jin shi	114
+官鬼酉金应	guan gui you jin ying	97
+官鬼子水	guan gui zi shui	142
+火地晋	huo di jin	186
+火风鼎	huo feng ding	151
+火雷筮嗑	huo lei shi ke	86
+火山旅	huo shan lv	157
+火水未济	huo shui wei ji	148
+火天大有	huo tian da you	184
+火泽睽	huo ze kui	27
+坎宫八卦属水	kan gong ba gua shu shui	82
+坎为水	kan wei shui	81
+坤宫八卦属土	kun gong ba gua shu tu	17
+坤为地	kun wei di	16
+雷地豫	lei di yu	125
+雷风恒	lei feng heng	116
+雷火丰	lei huo feng	57
+雷山小过	lei shan xiao guo	167
+雷水解	lei shui jie	119
+雷天大壮	lei tian da zhuang	6
+雷泽归妹	lei ze gui mei	166
+离宫八卦属火	li gong ba gua shu huo	165
+离为火	li wei huo	164
+六十四卦爻象图	liu shi si gua yao xiang tu	217
+妻财辰土	qi cai chen tu	95
+妻财辰土世	qi cai chen tu shi	117
+妻财辰土应	qi cai chen tu ying	128
+妻财丑土	qi cai chou tu	112
+妻财丑土世	qi cai chou tu shi	109
+妻财丑土应	qi cai chou tu ying	108
+妻财亥水	qi cai hai shui	37
+妻财亥水应	qi cai hai shui ying	10
+妻财卯木	qi cai mao mu	192
+妻财卯木世	qi cai mao mu shi	196
+妻财申金	qi cai shen jin	154
+妻财巳火世	qi cai si huo shi	69
+妻财未土	qi cai wei tu	104
+妻财未土世	qi cai wei tu shi	120
+妻财未土应	qi cai wei tu ying	101
+妻财午火	qi cai wu huo	55
+妻财午火世	qi cai wu huo shi	49
+妻财午火应	qi cai wu huo ying	77
+妻财戌土	qi cai xu tu	124
+妻财戌土世	qi cai xu tu shi	131
+妻财戌土应	qi cai xu tu ying	115
+妻财寅木	qi cai yin mu	210
+妻财寅木世	qi cai yin mu shi	177
+妻财酉金	qi cai you jin	161
+妻财酉金应	qi cai you jin ying	155
+妻财子水	qi cai zi shui	45
+妻财子水世	qi cai zi shui shi	12
+妻财子水应	qi cai zi shui ying	33
+乾宫八卦属金	qian gong ba gua shu jin	216
+乾为天	qian wei tian	215
+山地剥	shan di bo	189
+山风蛊	shan feng gu	83
+山火贲	shan huo ben	40
+山雷颐	shan lei yi	84
+山水蒙	shan shui meng	143
+山天大蓄	shan tian da xu	34
+山泽损	shan ze sun	32
+水地比	shui di bi	1
+水风井	shui feng jing	107
+水火既济	shui huo ji ji	65
+水雷屯	shui lei tun	68
+水山蹇	shui shan jian	171
+水天需	shui tian xu	2
+水泽节	shui ze jie	74
+天地否	tian di fou	198
+天风姤	tian feng du	208
+天火同人	tian huo tong ren	135
+天雷无妄	tian lei wu wang	89
+天山遁	tian shan dun	202
+天水讼	tian shui song	137
+天泽履	tian ze lv	23
+为泽	wei ze	181
+兄弟辰土	xiong di chen tu	41
+兄弟辰土世	xiong di chen tu shi	7
+兄弟丑土	xiong di chou tu	36
+兄弟丑土世	xiong di chou tu shi	30
+兄弟丑土应	xiong di chou tu ying	13
+兄弟亥水	xiong di hai shui	59
+兄弟亥水世	xiong di hai shui shi	63
+兄弟卯木	xiong di mao mu	122
+兄弟卯木世	xiong di mao mu shi	98
+兄弟卯木应	xiong di mao mu ying	90
+兄弟申金	xiong di shen jin	213
+兄弟申金世	xiong di shen jin shi	172
+兄弟申金应	xiong di shen jin ying	201
+兄弟巳火	xiong di si huo	156
+兄弟巳火世	xiong di si huo shi	163
+兄弟巳火应	xiong di si huo ying	147
+兄弟未土	xiong di wei tu	26
+兄弟未土世	xiong di wei tu shi	19
+兄弟午火	xiong di wu huo	153
+兄弟午火世	xiong di wu huo shi	146
+兄弟戌土	xiong di xu tu	44
+兄弟戌土应	xiong di xu tu ying	38
+兄弟寅木	xiong di yin mu	127
+兄弟寅木应	xiong di yin mu ying	85
+兄弟酉金	xiong di you jin	205
+兄弟酉金世	xiong di you jin shi	185
+兄弟酉金应	xiong di you jin ying	175
+兄弟子水	xiong di zi shui	73
+兄弟子水世	xiong di zi shui shi	80
+兄弟子水应	xiong di zi shui ying	64
+巽宫八卦属木	xun gong ba gua shu mu	100
+巽为风	xun wei feng	99
+泽地萃	ze di cui	176
+泽风大过	ze feng da guo	105
+泽火革	ze huo ge	62
+泽雷随	ze lei sui	102
+泽山咸	ze shan xian	173
+泽水困	ze shui kun	179
+泽天夬	ze tian guai	3
+震宫八卦属木	zhen gong ba gua shu mu	133
+震为雷	zhen wei lei	132
+子孙辰土	zi sun chen tu	145
+子孙辰土世	zi sun chen tu shi	152
+子孙辰土应	zi sun chen tu ying	138
+子孙丑土	zi sun chou tu	159
+子孙亥水	zi sun hai shui	204
+子孙亥水世	zi sun hai shui shi	169
+子孙亥水应	zi sun hai shui ying	178
+子孙卯木	zi sun mao mu	70
+子孙卯木应	zi sun mao mu ying	58
+子孙申金	zi sun shen jin	5
+子孙申金世	zi sun shen jin shi	22
+子孙申金应	zi sun shen jin ying	43
+子孙巳火	zi sun si huo	121
+子孙巳火应	zi sun si huo ying	92
+子孙未土	zi sun wei tu	162
+子孙未土应	zi sun wei tu ying	150
+子孙午火	zi sun wu huo	129
+子孙午火世	zi sun wu huo shi	88
+子孙午火应	zi sun wu huo ying	123
+子孙戌土	zi sun xu tu	136
+子孙戌土世	zi sun xu tu shi	141
+子孙戌土应	zi sun xu tu ying	134
+子孙寅木	zi sun yin mu	75
+子孙寅木世	zi sun yin mu shi	66
+子孙酉金	zi sun you jin	14
+子孙酉金世	zi sun you jin shi	25
+子孙酉金应	zi sun you jin ying	8
+子孙子水	zi sun zi shui	209
+子孙子水世	zi sun zi shui shi	188

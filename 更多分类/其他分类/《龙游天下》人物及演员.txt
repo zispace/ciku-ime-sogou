@@ -1,0 +1,86 @@
+# 词库名称: 《龙游天下》人物及演员
+# 词库分类: 其他
+# 词库描述: 剧中人名在前，扮演者名在下。
+# 词条样例: 郭展鹏、齐千郡、沈世朋、何母、方玉洁
+# 解析词数: 79
+# 解析异常: 0
+
+阿隆	a long	7
+白姗姗	bai shan shan	57
+毕翰文	bi han wen	6
+蔡文星	cai wen xing	49
+长贵	chang gui	34
+陈彪	chen biao	43
+陈涛	chen tao	1
+丁五味	ding wu wei	73
+董可飞	dong ke fei	16
+段英红	duan ying hong	36
+方玉洁	fang yu jie	61
+方子萱	fang zi xuan	56
+辜慎	gu shen	19
+辜孝诚	gu xiao cheng	21
+关少曾	guan shao ceng	25
+关悦	guan yue	54
+郭军	guo jun	52
+郭舒羽	guo shu yu	26
+郭展鹏	guo zhan peng	71
+何母	he mu	63
+贺镪	he qiang	76
+何耀祖	he yao zu	51
+何正杰	he zheng jie	75
+洪父	hong fu	32
+洪俊杰	hong jun jie	42
+洪秀兰	hong xiu lan	41
+江秋萍	jiang qiu ping	28
+李铁军	li tie jun	74
+李消宁	li xiao ning	50
+刘广厚	liu guang hou	46
+刘苏	liu su	27
+刘奕宏	liu yi hong	22
+吕家棋	lv jia qi	39
+吕母	lv mu	67
+马启慧	ma qi hui	4
+孟月英	meng yue ying	44
+米杨	mi yang	58
+齐千郡	qi qian jun	68
+戚一鸣	qi yi ming	2
+沈世朋	shen shi peng	64
+司马浩天	si ma hao tian	37
+宋茜	song qian	10
+汤夫人	tang fu ren	13
+汤瑶	tang yao	59
+王灿	wang can	78
+王后	wang hou	69
+王家辉	wang jia hui	5
+汪母	wang mu	9
+王小红	wang xiao hong	12
+王瑜	wang yu	33
+汪志邦	wang zhi bang	3
+魏庆林	wei qing lin	53
+文忠	wen zhong	20
+乌日根	wu ri gen	48
+五行	wu xing	15
+小香	xiao xiang	30
+秀桃	xiu tao	23
+杨子炫	yang zi xuan	35
+姚卓君	yao zhuo jun	70
+叶洪	ye hong	77
+阴博	yin bo	60
+玉龙	yu long	79
+余秋琴	yu qiu qin	11
+于子宽	yu zi kuan	18
+袁曼芬	yuan man fen	62
+张波	zhang bo	14
+张家骏	zhang jia jun	31
+张静东	zhang jing dong	38
+张如君	zhang ru jun	40
+张瑞珈	zhang rui jia	66
+张婷婷	zhang ting ting	29
+赵芙丽	zhao fu li	8
+赵毅	zhao yi	24
+赵羽	zhao yu	65
+周父	zhou fu	47
+周明增	zhou ming zeng	72
+周母	zhou mu	45
+周云儿	zhou yun er	55
+朱有福	zhu you fu	17

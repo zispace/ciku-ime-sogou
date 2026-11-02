@@ -1,0 +1,143 @@
+# 词库名称: 培训姓名
+# 词库分类: 其它
+# 词库描述: xydiatt
+# 词条样例: 颜函、邵南、叶畅、何思文、金亮
+# 解析词数: 136
+# 解析异常: 0
+
+安徽分公司	an hui fen gong si	51
+班兆丰组长	ban zhao feng zu zhang	103
+北京分公司	bei jing fen gong si	41
+财富中心	cai fu zhong xin	35
+财务总部	cai wu zong bu	37
+曹轩慈	cao xuan ci	124
+产业创新研究院	chan ye chuang xin yan jiu yuan	12
+长江保荐	chang jiang bao jian	45
+长江期货	chang jiang qi huo	5
+长江资本	chang jiang zi ben	17
+长江资管	chang jiang zi guan	22
+长证国际	chang zheng guo ji	11
+陈浩凌	chen hao ling	136
+陈清逸	chen qing yi	135
+陈柔	chen rou	114
+陈素格	chen su ge	113
+陈晓涵	chen xiao han	111
+陈亦茂	chen yi mao	54
+陈志华	chen zhi hua	107
+重庆分公司	chong qing fen gong si	25
+大连分公司	da lian fen gong si	28
+邓林	deng lin	95
+法律合规部	fa lv he gui bu	44
+范维汉	fan wei han	66
+方洲	fang zhou	108
+冯欢	feng huan	97
+风险管理部	feng xian guan li bu	42
+冯子涵	feng zi han	112
+福建分公司	fu jian fen gong si	7
+傅飘然	fu piao ran	86
+傅张旭	fu zhang xu	119
+广东分公司	guang dong fen gong si	20
+广西分公司	guang xi fen gong si	38
+贵州分公司	gui zhou fen gong si	36
+海南分公司	hai nan fen gong si	34
+河北分公司	he bei fen gong si	14
+何婧璇	he jing xuan	105
+河南分公司	he nan fen gong si	9
+何思文	he si wen	123
+何文昊	he wen hao	58
+黑龙江分公司	hei long jiang fen gong si	30
+洪书智	hong shu zhi	104
+湖北自贸区分公司	hu bei zi mao qu fen gong si	50
+胡俊	hu jun	102
+湖南分公司	hu nan fen gong si	8
+黄冈区域	huang gang qu yu	3
+黄石区域	huang shi qu yu	4
+冀郭冉	ji guo ran	129
+江闽鸣	jiang min ming	67
+江苏分公司	jiang su fen gong si	23
+江西分公司	jiang xi fen gong si	49
+金亮	jin liang	122
+金融科技部	jin rong ke ji bu	21
+荆门区域	jing men qu yu	10
+荆州区域	jing zhou qu yu	40
+兰利华	lan li hua	120
+李东明	li dong ming	69
+李建瑞	li jian rui	60
+李帅澎	li shuai peng	76
+李一怡	li yi yi	68
+黎子罡	li zi gang	65
+廖静敏	liao jing min	83
+辽宁分公司	liao ning fen gong si	33
+廖小敏	liao xiao min	61
+刘浪	liu lang	70
+刘昱希	liu yu xi	56
+刘玉桢君	liu yu zhen jun	87
+陆宁	lu ning	109
+卢学	lu xue	100
+孟欣	meng xin	98
+莫洋	mo yang	116
+宁夏分公司	ning xia fen gong si	46
+裴天宇	pei tian yu	59
+彭嘉慧	peng jia hui	64
+彭隆	peng long	130
+漆湘玉	qi xiang yu	92
+山东分公司	shan dong fen gong si	19
+山西分公司	shan xi fen gong si	16
+陕西分公司	shan xi fen gong si	1
+上海分公司	shang hai fen gong si	52
+邵南	shao nan	128
+沈梦羽	shen meng yu	77
+深圳分公司	shen zhen fen gong si	15
+十堰区域	shi yan qu yu	18
+四川分公司	si chuan fen gong si	48
+宋双婷钰	song shuang ting yu	82
+孙玮洁	sun wei jie	72
+孙向阳	sun xiang yang	71
+孙冶	sun ye	91
+天津分公司	tian jin fen gong si	26
+王彬	wang bin	81
+王贇	wang bin	84
+王晨希	wang chen xi	88
+王春鹏	wang chun peng	94
+王典典	wang dian dian	127
+王洁喆	wang jie zhe	106
+汪思琪	wang si qi	73
+王雯怡	wang wen yi	134
+王昕洋	wang xin yang	117
+武汉分公司	wu han fen gong si	43
+吴文峰	wu wen feng	101
+武文俊	wu wen jun	115
+吴晓晨	wu xiao chen	79
+吴雨晴	wu yu qing	78
+夏璐	xia lu	63
+厦门分公司	xia men fen gong si	27
+襄阳区域	xiang yang qu yu	13
+谢文彬	xie wen bin	89
+新疆分公司	xin jiang fen gong si	47
+信用业务部	xin yong ye wu bu	6
+幸之川	xing zhi chuan	132
+徐睿	xu rui	131
+颜函	yan han	133
+杨慧敏	yang hui min	85
+杨倩	yang qian	118
+杨晓旭	yang xiao xu	80
+叶畅	ye chang	125
+宜昌区域	yi chang qu yu	39
+尹路组长	yin lu zu zhang	62
+余奇轩	yu qi xuan	110
+余晓倩	yu xiao qian	93
+虞扬	yu yang	74
+俞喆昊	yu zhe hao	126
+运营管理中心	yun ying guan li zhong xin	31
+债券融资部	zhai quan rong zi bu	24
+张晨	zhang chen	99
+张霓	zhang ni	57
+张一涵	zhang yi han	90
+张英	zhang ying	55
+张媛	zhang yuan	53
+浙江分公司	zhe jiang fen gong si	32
+证券投资部	zheng quan tou zi bu	29
+郑汪阳	zheng wang yang	75
+朱婷婷	zhu ting ting	96
+庄鸿俊	zhuang hong jun	121
+资产托管部	zi chan tuo guan bu	2

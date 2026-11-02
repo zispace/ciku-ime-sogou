@@ -1,0 +1,69 @@
+# 词库名称: 网络词汇（论坛常用）
+# 词库分类: 其他
+# 词库描述: 网络词汇（论坛常用）
+# 词条样例: 斑竹、扫楼、踩一脚、小强、博客
+# 解析词数: 62
+# 解析异常: 0
+
+白骨精	bai gu jing	9
+板凳	ban deng	39
+板斧	ban fu	60
+斑竹	ban zhu	62
+板猪	ban zhu	61
+包子	bao zi	11
+博客	bo ke	6
+菜鸟	cai niao	58
+踩一脚	cai yi jiao	30
+残念	can nian	18
+沉	chen	36
+纯净水	chun jing shui	54
+打铁	da tie	50
+大虾	da xia	56
+蛋白质	dan bai zhi	10
+倒	dao	33
+的说	de shuo	19
+地板	di ban	38
+顶	ding	37
+粉丝	fen si	12
+盖楼	gai lou	45
+灌水	guan shui	55
+寒	han	32
+汗	han	34
+黑客	hei ke	5
+红客	hong ke	4
+火星帖	huo xing tie	23
+极客	ji ke	1
+几楼	ji lou	42
+浸小黑	jin xiao hei	14
+恐龙	kong long	22
+腊鸭	la ya	8
+狼族	lang zu	20
+老鸟	lao niao	57
+楼上的	lou shang de	44
+楼下的	lou xia de	43
+楼主	lou zhu	46
+路过	lu guo	29
+马甲	ma jia	59
+匿鸟	ni niao	25
+拍砖	pai zhuan	49
+朋客	peng ke	3
+飘过	piao guo	27
+潜水	qian shui	51
+犬科	quan ke	21
+扫楼	sao lou	47
+沙发	sha fa	41
+闪	shan	26
+闪客	shan ke	2
+刷屏	shua ping	48
+水母	shui mu	52
+水手	shui shou	53
+王道	wang dao	17
+维客	wei ke	7
+无语	wu yu	28
+小白	xiao bai	16
+小黑	xiao hei	15
+小强	xiao qiang	13
+椅子	yi zi	40
+找抽帖	zhao chou tie	24
+抓狂	zhua kuang	31
+走召弓虽	zou zhao gong sui	35

@@ -1,0 +1,72 @@
+# 词库名称: 长沙市一中高2008级9班
+# 词库分类: 其他
+# 词库描述: 长沙市一中高2008级9班班级花名册
+# 词条样例: 猪睿、天瑞、浩然、韩好潮、雍翔、蔡逸
+# 解析词数: 65
+# 解析异常: 0
+
+蔡逸斌	cai yi bin	5
+曹世钰	cao shi yu	18
+曾一智	ceng yi zhi	10
+陈苪伊	chen bing yi	30
+陈浩旻	chen hao min	28
+陈珏	chen jue	29
+邓琬千	deng wan qian	53
+董钗	dong chai	9
+杜牧凡	du mu fan	33
+方惠怡	fang hui yi	63
+傅远谋	fu yuan mou	14
+韩潮	han chao	7
+何盈	he ying	41
+侯东杰	hou dong jie	23
+黄天一	huang tian yi	15
+黄子维	huang zi wei	16
+兰翔	lan xiang	52
+李浪舟	li lang zhou	34
+李天瑞	li tian rui	36
+李永轩	li yong xuan	35
+梁靖	liang jing	17
+刘彪	liu biao	47
+刘慧	liu hui	46
+刘佳	liu jia	49
+刘佳玉	liu jia yu	48
+刘一鸣	liu yi ming	2
+龙薇	long wei	50
+罗至柔	luo zhi rou	26
+马思哲	ma si zhe	65
+彭勃	peng bo	13
+彭菁	peng jing	12
+彭熠林	peng yi lin	11
+申子鸣	shen zi ming	51
+孙佳诚	sun jia cheng	45
+唐菁蔓	tang jing man	21
+汤晓旭	tang xiao xu	43
+唐政	tang zheng	22
+万家荣	wan jia rong	3
+王丹妮	wang dan ni	62
+王健熙	wang jian xi	57
+王俊喆	wang jun zhe	59
+王宽	wang kuan	56
+王倩	wang qian	58
+王文彬	wang wen bin	61
+王行	wang xing	60
+王煜璐	wang yu lu	54
+王喆	wang zhe	55
+文睿	wen rui	64
+吴慕尧	wu mu yao	40
+肖珊珊	xiao shan shan	32
+谢浩然	xie hao ran	8
+邢家铭	xing jia ming	42
+殷旭	yin xu	20
+雍竣翔	yong jun xiang	6
+游文琦	you wen qi	1
+于欣岑	yu xin cen	4
+袁文洁	yuan wen jie	19
+张竞	zhang jing	39
+张如翰	zhang ru han	38
+张宇舟	zhang yu zhou	37
+郑宸	zheng chen	25
+郑馨意	zheng xin yi	24
+周炎炎	zhou yan yan	27
+朱佳丽	zhu jia li	44
+邹莹	zou ying	31

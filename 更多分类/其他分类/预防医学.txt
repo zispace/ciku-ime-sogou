@@ -1,0 +1,69 @@
+# 词库名称: 预防医学
+# 词库分类: 其它
+# 词库描述: 预防医学/公共卫生词库
+# 词条样例: 毒理学、职业医学、地方病学、热带医学、卫生工程学、卫生管理学
+# 解析词数: 62
+# 解析异常: 0
+
+艾滋	ai zi	29
+标本	biao ben	12
+布鲁氏菌病	bu lu shi jun bing	26
+采样	cai yang	13
+初筛	chu shai	6
+登革热	deng ge re	32
+地方病学	di fang bing xue	55
+毒理学	du li xue	61
+儿少与学校卫生	er shao yu xue xiao wei sheng	51
+放射卫生	fang she wei sheng	48
+复核	fu he	5
+妇幼卫生	fu you wei sheng	50
+核酸	he suan	7
+环境卫生	huan jing wei sheng	57
+疾病预防控制中心	ji bing yu fang kong zhi zhong xin	3
+脊灰	ji hui	35
+疾控中心	ji kong zhong xin	2
+甲型	jia xing	38
+健康教育	jian kang jiao yu	41
+结核	jie he	30
+聚集性疫情	ju ji xing yi qing	23
+军事预防医学	jun shi yu fang yi xue	43
+抗体检测	kang ti jian ce	9
+抗原检测	kang yuan jian ce	10
+狂犬病	kuang quan bing	33
+冷链采样	leng lian cai yang	11
+淋病	lin bing	28
+零号病人	ling hao bing ren	20
+流感	liu gan	37
+流行病	liu xing bing	59
+流行性出血热	liu xing xing chu xue re	34
+麻疹	ma zhen	36
+梅毒	mei du	27
+媒介生物控制	mei jie sheng wu kong zhi	58
+密切接触者	mi qie jie chu zhe	16
+确证试验	que zheng shi yan	4
+热带医学	re dai yi xue	54
+人感染高致病性禽流感	ren gan ran gao zhi bing xing qin liu gan	39
+三公一大	san gong yi da	22
+三同时	san tong shi	21
+社会医学	she hui yi xue	53
+涉疫风险人员	she yi feng xian ren yuan	14
+食品卫生	shi pin wei sheng	52
+首发病例	shou fa bing li	18
+炭疽	tan ju	31
+特别重大	te bie zhong da	24
+突发公共卫生事件	tu fa gong gong wei sheng shi jian	25
+卫生工程学	wei sheng gong cheng xue	47
+卫生管理学	wei sheng guan li xue	44
+卫生监督所	wei sheng jian du suo	1
+卫生检验	wei sheng jian yan	42
+卫生经济学	wei sheng jing ji xue	46
+卫生统计学	wei sheng tong ji xue	45
+消毒学	xiao du xue	60
+新型冠状病毒感染	xin xing guan zhuang bing du gan ran	40
+续发病例	xu fa bing li	17
+血清学调查	xue qing xue diao cha	8
+一般接触者	yi ban jie chu zhe	15
+营养学	ying yang xue	62
+指示病例	zhi shi bing li	19
+职业卫生	zhi ye wei sheng	49
+职业医学	zhi ye yi xue	56

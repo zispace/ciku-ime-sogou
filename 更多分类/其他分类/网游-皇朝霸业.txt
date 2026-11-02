@@ -1,0 +1,126 @@
+# 词库名称: 网游-皇朝霸业
+# 词库分类: 其它
+# 词库描述: 更多《网游-皇朝霸业》信息请浏览 http://xin.766.com/
+# 词条样例: 把总、步兵、参将、场景名称、初级防御符石、大宛
+# 解析词数: 119
+# 解析异常: 0
+
+巴哈塔	ba ha ta	119
+把总	ba zong	118
+宝箱	bao xiang	117
+汴梁	bian liang	5
+兵种相克	bing zhong xiang ke	116
+步兵	bu bing	115
+步兵将领	bu bing jiang ling	114
+步兵统领	bu bing tong ling	113
+采矿镐	cai kuang gao	112
+参将	can jiang	111
+长安	chang an	107
+场景等级	chang jing deng ji	110
+场景分类	chang jing fen lei	109
+场景名称	chang jing ming cheng	108
+初级防御符石	chu ji fang yu fu shi	106
+初级攻击符石	chu ji gong ji fu shi	105
+初级连击符石	chu ji lian ji fu shi	104
+大宛	da wan	103
+定星盘	ding xing pan	102
+东都	dong du	101
+东瀛	dong ying	100
+躲避率较高	duo bi lv jiao gao	99
+俄都	e dou	98
+番禹	fan yu	97
+飞行旗	fei xing qi	96
+高级区域	gao ji qu yu	95
+弓兵	gong bing	94
+弓兵将领	gong bing jiang ling	93
+弓箭兵	gong jian bing	92
+弓箭兵特性	gong jian bing te xing	91
+弓手统领	gong shou tong ling	90
+古德斯	gu de si	89
+观天镜	guan tian jing	88
+龟缩术	gui suo shu	87
+国王	guo wang	86
+汉阳	han yang	85
+合成石	he cheng shi	84
+护心丹	hu xin dan	83
+唤魂石	huan hun shi	82
+灰色将领	hui se jiang ling	81
+蓟城	ji cheng	78
+机弩兵	ji nu bing	80
+机弩兵特性	ji nu bing te xing	79
+将领招募石	jiang ling zhao mu shi	77
+金城	jin cheng	76
+金锭	jin ding	75
+晋阳	jin yang	74
+经验丹	jing yan dan	73
+军功卷	jun gong juan	72
+开孔石	kai kong shi	71
+空间盒	kong jian he	70
+昆弥	kun mi	69
+蓝色将领	lan se jiang ling	68
+凉州	liang zhou	67
+临桂	lin gui	66
+楼兰	lou lan	65
+逻娑	luo suo	63
+泺邑	luo yi	4
+绿色将领	lv se jiang ling	64
+木料袋	mu liao dai	62
+弩兵	nu bing	3
+弩兵将领	nu bing jiang ling	2
+弩兵统领	nu bing tong ling	1
+女兵	nv bing	61
+女兵将领	nv bing jiang ling	60
+女兵统领	nv bing tong ling	59
+女卫兵	nv wei bing	58
+女卫兵特性	nv wei bing te xing	57
+朴刀兵	po dao bing	54
+朴刀兵特性	po dao bing te xing	53
+破阵的必需品	po zhen de bi xu pin	56
+破阵盘	po zhen pan	55
+骑兵	qi bing	52
+骑兵将领	qi bing jiang ling	51
+骑兵统领	qi bing tong ling	50
+潜能石	qian neng shi	49
+强化石	qiang hua shi	48
+全能将领	quan neng jiang ling	47
+全能统领	quan neng tong ling	46
+三山	san shan	45
+沙姆	sha mu	44
+神武石	shen wu shi	43
+沈州	shen zhou	42
+石料袋	shi liao dai	41
+守备	shou bei	40
+守护石	shou hu shi	39
+探宝仪	tan bao yi	38
+探险替代品	tan xian ti dai pin	37
+提督	ti du	36
+天神之剑	tian shen zhi jian	35
+天心丸	tian xin wan	34
+天眼珠	tian yan zhu	33
+铁矿袋	tie kuang dai	32
+铁骑兵	tie qi bing	31
+铁骑兵特性	tie qi bing te xing	30
+铜钱袋	tong qian dai	29
+瓦拉部族	wa la bu zu	28
+维尼亚	wei ni ya	27
+卫士之剑	wei shi zhi jian	26
+乌尔格	wu er ge	25
+夏口	xia kou	24
+镶嵌石	xiang qian shi	23
+襄阳	xiang yang	22
+夷州	yi zhou	21
+益州	yi zhou	20
+银锭	yin ding	19
+应天	ying tian	17
+英雄之剑	ying xiong zhi jian	18
+勇气之剑	yong qi zhi jian	16
+余杭	yu hang	15
+元都	yuan dou	14
+元帅	yuan shuai	13
+云中	yun zhong	12
+征兵令	zheng bing ling	11
+中立区域	zhong li qu yu	10
+主城	zhu cheng	9
+紫色将领	zi se jiang ling	7
+资源礼包	zi yuan li bao	8
+总兵	zong bing	6

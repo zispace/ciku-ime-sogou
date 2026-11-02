@@ -1,0 +1,280 @@
+# 词库名称: 网游-傲视千雄
+# 词库分类: 其它
+# 词库描述: 更多《网游-傲视千雄》信息请浏览 http://xin.766.com/
+# 词条样例: 白金头盔、爆裂火球、碧螺戒指、冰宫后宫、冰宫战神、铂金戒指
+# 解析词数: 273
+# 解析异常: 0
+
+白金头盔	bai jin tou kui	273
+白色项链	bai se xiang lian	272
+爆裂火球	bao lie huo qiu	271
+备注	bei zhu	270
+碧螺戒指	bi luo jie zhi	269
+变异暴龙兽	bian yi bao long shou	268
+变异魔灵	bian yi mo ling	267
+冰宫后宫	bing gong hou gong	266
+冰宫领主	bing gong ling zhu	265
+冰宫女王	bing gong nv wang	264
+冰宫战神	bing gong zhan shen	263
+冰雪宫大殿	bing xue gong da dian	262
+冰雪咆哮	bing xue pao xiao	261
+铂金戒指	bo jin jie zhi	260
+长袍	chang pao	259
+长生金靴	chang sheng jin xue	258
+赤金项链	chi jin xiang lian	257
+赤血腰带	chi xue yao dai	256
+除魔剑	chu mo jian	254
+出现地点	chu xian di dian	255
+传神后宫	chuan shen hou gong	253
+刺杀剑术	ci sha jian shu	252
+大地之怒	da di zhi nu	251
+大明龙戒	da ming long jie	250
+大唐戒指	da tang jie zhi	249
+道攻	dao gong	248
+道坤手坏	dao kun shou huai	247
+道深戒指	dao shen jie zhi	246
+道士	dao shi	245
+道玄剑	dao xuan jian	244
+道玄戒指	dao xuan jie zhi	243
+低级经验卷	di ji jing yan juan	242
+地龙兽	di long shou	241
+地狱后宫	di yu hou gong	240
+地狱教主	di yu jiao zhu	239
+地狱领主	di yu ling zhu	238
+地狱深渊	di yu shen yuan	237
+斗神庇护	dou shen bi hu	236
+毒蛇沼泽	du she zhao ze	235
+恶魔法袍	e mo fa pao	234
+恶魔项链	e mo xiang lian	233
+法神灵盾	fa shen ling dun	232
+法师	fa shi	231
+法师威严	fa shi wei yan	230
+翡翠护符	fei cui hu fu	1
+高级技能书	gao ji ji neng shu	229
+高级经验卷	gao ji jing yan juan	228
+骨玉权杖	gu yu quan zhang	227
+海蕴腰带	hai yun yao dai	226
+汉朝项链	han chao xiang lian	225
+黑暗头盔	hei an tou kui	224
+黑铁手套	hei tie shou tao	223
+黑狱	hei yu	222
+黑狱雷电	hei yu lei dian	221
+黑狱之火	hei yu zhi huo	220
+红宝石戒指	hong bao shi jie zhi	219
+红宝石项链	hong bao shi xiang lian	218
+红莲劫焰	hong lian jie yan	217
+红莲灵戒	hong lian ling jie	216
+红莲灵盔	hong lian ling kui	215
+红莲灵链	hong lian ling lian	214
+红莲灵靴	hong lian ling xue	213
+红莲灵镯	hong lian ling zhuo	212
+红莲腰带	hong lian yao dai	211
+红莲战甲	hong lian zhan jia	210
+红莲战袍	hong lian zhan pao	209
+红月项链	hong yue xiang lian	208
+蝴蝶戒指	hu die jie zhi	207
+蝴蝶手镯	hu die shou zhuo	206
+蝴蝶头盔	hu die tou kui	205
+蝴蝶项链	hu die xiang lian	204
+黄金铃靴	huang jin ling xue	203
+黄金魔镯	huang jin mo zhuo	202
+黄金头盔	huang jin tou kui	201
+魂袍	hun pao	200
+火神劫邪	huo shen jie xie	199
+火神魔戒	huo shen mo jie	198
+火神披风	huo shen pi feng	197
+火神手套	huo shen shou tao	196
+火神头盔	huo shen tou kui	195
+火神项链	huo shen xiang lian	194
+火神羽衣	huo shen yu yi	193
+火焰飞轮	huo yan fei lun	192
+火焰之球	huo yan zhi qiu	191
+甲木魂甲	jia mu hun jia	190
+甲木魂戒	jia mu hun jie	188
+甲木魂盔	jia mu hun kui	187
+甲木魂链	jia mu hun lian	186
+甲木魂袍	jia mu hun pao	189
+甲木魂靴	jia mu hun xue	185
+甲木魂镯	jia mu hun zhuo	184
+甲木千叶	jia mu qian ye	183
+甲木腰带	jia mu yao dai	182
+剑齿虎王	jian chi hu wang	181
+戒指	jie zhi	179
+金刚手镯	jin gang shou zhuo	178
+金刚战甲	jin gang zhan jia	177
+金刚战衣	jin gang zhan yi	176
+金手镯	jin shou zhuo	175
+金项链	jin xiang lian	174
+精确	jing que	173
+精神冥想	jing shen ming xiang	172
+精准	jing zhun	171
+可以在第	ke yi zai di	170
+空间穿梭	kong jian chuan suo	169
+蓝宝石项链	lan bao shi xiang lian	168
+蓝银海靴	lan yin hai xue	167
+雷光暴风	lei guang bao feng	166
+雷霆莲月	lei ting lian yue	165
+炼狱斧	lian yu fu	164
+燎欲皮靴	liao yu pi xue	163
+烈焰火墙	lie yan huo qiang	162
+灵云戒指	ling yun jie zhi	161
+灵云项链	ling yun xiang lian	160
+琉璃腰带	liu li yao dai	159
+流云观	liu yun guan	158
+流云观中央	liu yun guan zhong yang	157
+流云森林	liu yun sen lin	156
+龙城	long cheng	155
+龙骨头盔	long gu tou kui	154
+龙戒	long jie	153
+龙王手镯	long wang shou zhuo	152
+龙牙	long ya	151
+龙眼吊坠	long yan diao zhui	150
+龙之项链	long zhi xiang lian	149
+罗刹斧	luo cha fu	148
+蚂蚁洞二层	ma yi dong er ceng	147
+蚂蚁洞一层	ma yi dong yi ceng	146
+门生宦靴	men sheng huan xue	145
+猛犸大殿	meng ma da dian	144
+猛犸后宫	meng ma hou gong	143
+猛犸圣灵	meng ma sheng ling	142
+命运之刃	ming yun zhi ren	140
+名字	ming zi	141
+魔帝之王	mo di zhi wang	139
+魔法戒指	mo fa jie zhi	138
+魔法闪避	mo fa shan bi	137
+魔防	mo fang	136
+魔攻	mo gong	135
+魔戒	mo jie	134
+魔罗残杀	mo luo can sha	133
+魔罗腰带	mo luo yao dai	132
+魔罗之甲	mo luo zhi jia	131
+魔罗之戒	mo luo zhi jie	130
+魔罗之盔	mo luo zhi kui	129
+魔罗之链	mo luo zhi lian	128
+魔罗之袍	mo luo zhi pao	127
+魔罗之靴	mo luo zhi xue	126
+魔罗之镯	mo luo zhi zhuo	125
+魔神庇护	mo shen bi hu	124
+魔眼项链	mo yan xiang lian	123
+魔杖	mo zhang	122
+魔之秦皇	mo zhi qin huang	121
+魔之手镯	mo zhi shou zhuo	120
+怒斩	nu zhan	119
+祈祷头盔	qi dao tou kui	118
+骑士戒指	qi shi jie zhi	117
+强攻剑术	qiang gong jian shu	116
+秦皇守护兽	qin huang shou hu shou	115
+秦始皇手镯	qin shi huang shou zhuo	114
+青灵亡靴	qing ling wang xue	113
+青铜斧	qing tong fu	112
+青云长袍	qing yun chang pao	111
+青云道袍	qing yun dao pao	110
+青云伏魔剑	qing yun fu mo jian	109
+青云手镯	qing yun shou zhuo	108
+青云头盔	qing yun tou kui	107
+青云项链	qing yun xiang lian	106
+青云指环	qing yun zhi huan	105
+三国魔镯	san guo mo zhuo	104
+三眼神镯	san yan shen zhuo	103
+三叶道链	san ye dao lian	102
+闪避	shan bi	98
+山大王	shan dai wang	100
+珊瑚戒指	shan hu jie zhi	101
+山寨大营	shan zhai da ying	99
+上将腰带	shang jiang yao dai	97
+神魔披风	shen mo pi feng	96
+审判项链	shen pan xiang lian	94
+审判之杖	shen pan zhi zhang	93
+神武战甲	shen wu zhan jia	95
+圣魂戒指	sheng hun jie zhi	91
+圣魂手镯	sheng hun shou zhuo	90
+圣魂头盔	sheng hun tou kui	89
+圣魂项链	sheng hun xiang lian	88
+圣魔戒指	sheng mo jie zhi	87
+生死宫殿	sheng si gong dian	92
+圣天魔链	sheng tian mo lian	86
+嗜魂法杖	shi hun fa zhang	85
+嗜血魔神	shi xue mo shen	84
+嗜血魔王	shi xue mo wang	83
+手镯	shou zhuo	82
+宋朝项链	song chao xiang lian	81
+特殊属性	te shu shu xing	80
+天界魔帝	tian jie mo di	79
+天狼刀	tian lang dao	78
+天雷之术	tian lei zhi shu	77
+天玄道袍	tian xuan dao pao	76
+天尊灵符	tian zun ling fu	75
+天尊灵疗	tian zun ling liao	74
+天尊隐身	tian zun yin shen	73
+天尊之毒	tian zun zhi du	72
+铜戒指	tong jie zhi	71
+头盔	tou kui	70
+屠龙刀	tu long dao	69
+王公腰带	wang gong yao dai	68
+亡灵教主	wang ling jiao zhu	67
+亡灵领主	wang ling ling zhu	66
+亡灵召唤	wang ling zhao huan	65
+物防	wu fang	61
+物攻	wu gong	60
+无极棍	wu ji gun	64
+无极召唤	wu ji zhao huan	63
+武器	wu qi	62
+侠士腰带	xia shi yao dai	59
+镶金皮带	xiang jin pi dai	58
+项链	xiang lian	57
+降魔戒指	xiang mo jie zhi	180
+逍遥扇	xiao yao shan	2
+邪恶戒指	xie e jie zhi	56
+邪恶之王	xie e zhi wang	55
+邪灵天界后宫	xie ling tian jie hou gong	54
+邪灵天界六层	xie ling tian jie liu ceng	53
+邪眼手镯	xie yan shou zhuo	52
+幸运	xing yun	51
+玄铁戒指	xuan tie jie zhi	50
+玄铁头盔	xuan tie tou kui	49
+血罗	xue luo	47
+血饮	xue yin	46
+雪饮戒指	xue yin jie zhi	48
+阎魂手套	yan hun shou tao	45
+阳涅血罗珠	yang nie xue luo zhu	44
+腰鞋	yao xie	43
+衣服	yi fu	41
+一品玄铁	yi pin xuan tie	42
+蚁王	yi wang	40
+隐龙村	yin long cun	37
+银蛇剑	yin she jian	39
+隐身之术	yin shen zhi shu	36
+银手镯	yin shou zhuo	38
+隐者	yin zhe	35
+英魂殿大殿	ying hun dian da dian	34
+英魂殿后宫	ying hun dian hou gong	33
+幽灵战衣	you ling zhan yi	32
+幽冥手套	you ming shou tao	31
+羽袍	yu pao	30
+玉虚仙靴	yu xu xian xue	28
+羽衣	yu yi	29
+元朝龙镯	yuan chao long zhuo	27
+战袍	zhan pao	26
+战神冲撞	zhan shen chong zhuang	25
+战神铠甲	zhan shen kai jia	24
+战圣烈焰	zhan sheng lie yan	23
+战士	zhan shi	22
+战士剑术	zhan shi jian shu	21
+战衣	zhan yi	20
+镇魔虎斧	zhen mo hu fu	19
+镇魔戒指	zhen mo jie zhi	18
+镇魔披甲	zhen mo pi jia	17
+镇魔手镯	zhen mo shou zhuo	16
+镇魔头盔	zhen mo tou kui	15
+镇魔项链	zhen mo xiang lian	14
+镇魔靴子	zhen mo xue zi	13
+镇魔腰带	zhen mo yao dai	12
+镇魔羽袍	zhen mo yu pao	11
+中毒恢复	zhong du hui fu	10
+中毒闪避	zhong du shan bi	9
+中级经验卷	zhong ji jing yan juan	8
+终极经验卷	zhong ji jing yan juan	7
+竹笛	zhu di	6
+祝福油	zhu fu you	5
+紫贝尔手镯	zi bei er shou zhuo	4
+诅咒	zu zhou	3

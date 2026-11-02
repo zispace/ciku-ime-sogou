@@ -1,0 +1,71 @@
+# 词库名称: 李相锋
+# 词库分类: 其他
+# 词库描述: 我自己用
+# 词条样例: 小浣熊、上汤大骨面、鄄城、结合村、小当家
+# 解析词数: 64
+# 解析异常: 0
+
+白象	bai xiang	6
+曹树山	cao shu shan	41
+茶里王	cha li wang	25
+出差报告	chu chai bao gao	33
+大商新玛特	da shang xin ma te	14
+戴尔	dai er	18
+滴道	di dao	36
+董口	dong kou	51
+范伟	fan wei	57
+福满多	fu man duo	8
+福香脆	fu xiang cui	3
+工作报告	gong zuo bao gao	34
+骨气王砂锅面	gu qi wang sha guo mian	1
+哈尔滨统一企业有限公司	ha er bin tong yi qi ye you xian gong si	64
+好大桶	hao da tong	2
+好劲道	hao jin dao	59
+何强	he qiang	39
+黑龙江省外埠二所食品课	hei long jiang sheng wai bu er suo shi pin ke	22
+恒山	heng shan	37
+红烧牛肉	hong shao niu rou	48
+扈广洲	hu guang zhou	42
+怀军	huai jun	40
+鸡蛋面	ji dan mian	28
+鸡西扈广洲	ji xi hu guang zhou	9
+结合村	jie he cun	50
+锦丰方便面	jin feng fang bian mian	5
+金薇	jin wei	55
+鄄城	juan cheng	52
+康师傅	kang shi fu	7
+李顾锋	li gu feng	21
+李孙汪	li sun wang	53
+李相锋	li xiang feng	56
+李相义	li xiang yi	38
+李章锁	li zhang suo	54
+林天保	lin tian bao	30
+刘义彬	liu yi bin	32
+密山麦香村	mi shan mai xiang cun	12
+牡丹江大学	mu dan jiang da xue	19
+穆棱宏宇商店	mu leng hong yu shang dian	10
+诺基亚	nuo ji ya	26
+签呈	qian cheng	35
+巧面馆	qiao mian guan	27
+庆客隆	qing ke long	17
+庆客隆东风店	qing ke long dong feng dian	16
+庆客隆绿海店	qing ke long lv hai dian	15
+上汤大骨面	shang tang da gu mian	58
+沈阳	shen yang	63
+食品公司	shi pin gong si	62
+时瑞	shi rui	13
+史学莲	shi xue lian	31
+酸辣牛肉	suan la niu rou	44
+统一	tong yi	60
+统一鲜橙多	tong yi xian cheng duo	23
+外埠二所	wai bu er suo	43
+王冶琳	wang ye lin	24
+我爱你	wo ai ni	11
+五香牛肉	wu xiang niu rou	47
+香葱	xiang cong	46
+小当家	xiao dang jia	49
+小浣熊	xiao huan xiong	61
+小龙虾	xiao long xia	45
+旭东食品批发	xu dong shi pin pi fa	4
+杨涛	yang tao	29
+月会报告	yue hui bao gao	20

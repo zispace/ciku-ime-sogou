@@ -1,0 +1,65 @@
+# 词库名称: 网游-热血征途
+# 词库分类: 其它
+# 词库描述: 更多《网游-热血征途》信息请浏览 http://xin.766.com/
+# 词条样例: 床弩、冲车、暴乱、湖泊、调虎离山
+# 解析词数: 58
+# 解析异常: 0
+
+暗度陈仓	an du chen cang	58
+八门金锁	ba men jin suo	57
+暴乱	bao luan	56
+草木皆兵	cao mu jie bing	55
+草原	cao yuan	54
+长枪兵	chang qiang bing	53
+趁火打劫	chen huo da jie	52
+斥候	chi hou	51
+冲车	chong che	50
+床弩	chuang nu	49
+打草惊蛇	da cao jing she	48
+大火	da huo	47
+刀盾兵	dao dun bing	46
+调虎离山	diao hu li shan	45
+翡翠	fei cui	1
+弓箭兵	gong jian bing	44
+关门打狗	guan men da gou	43
+湖泊	hu po	42
+琥珀	hu po	3
+哗变	hua bian	41
+黄金	huang jin	39
+荒漠	huang mo	40
+坚壁清野	jian bi qing ye	38
+借刀杀人	jie dao sha ren	37
+金蝉脱壳	jin chan tuo qiao	36
+空城计	kong cheng ji	35
+矿难	kuang nan	34
+粮食	liang shi	33
+琉璃	liu li	32
+玛瑙	ma nao	31
+木材	mu cai	30
+抛砖引玉	pao zhuan yin yu	29
+平地	ping di	28
+奇门遁甲	qi men dun jia	27
+轻骑兵	qing qi bing	26
+人祸	ren huo	25
+人口	ren kou	24
+森林	sen lin	23
+山地	shan di	21
+珊瑚	shan hu	22
+声东击西	sheng dong ji xi	20
+石料	shi liao	18
+十面埋伏	shi mian mai fu	19
+水晶	shui jing	17
+塌方	ta fang	16
+逃亡	tao wang	15
+挑拨离间	tiao bo li jian	14
+铁锭	tie ding	13
+铁骑兵	tie qi bing	12
+投石车	tou shi che	11
+瘟疫	wen yi	10
+妖言惑众	yao yan huo zhong	9
+义兵	yi bing	8
+玉石	yu shi	7
+贼寇	zei kou	6
+沼泽	zhao ze	5
+珍珠	zhen zhu	4
+辎重车	zi zhong che	2

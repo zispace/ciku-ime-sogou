@@ -1,0 +1,69 @@
+# 词库名称: 服饰词库
+# 词库分类: 其他
+# 词库描述: 服饰词
+# 词条样例: 服饰词库、慢跑鞋、布拖鞋、木拖鞋、减肥鞋
+# 解析词数: 62
+# 解析异常: 0
+
+按摩鞋	an mo xie	46
+安全帽	an quan mao	13
+保安帽	bao an mao	15
+保暖鞋	bao nuan xie	50
+冰鞋	bing xie	45
+布拖鞋	bu tuo xie	53
+厨师帽	chu shi mao	12
+打钉机	da ding ji	17
+登山鞋	deng shan xie	57
+钉跟机	ding gen ji	21
+防尘帽	fang chen mao	11
+飞行鞋	fei xing xie	55
+风雪帽	feng xue mao	2
+服饰词库	fu shi ci ku	62
+高尔夫鞋	gao er fu xie	56
+工艺鞋	gong yi xie	47
+光亮剂	guang liang ji	35
+后帮机	hou bang ji	19
+护士帽	hu shi mao	14
+减肥鞋	jian fei xie	48
+结帮机	jie bang ji	18
+军帽	jun mao	16
+篮球鞋	lan qiu xie	59
+练功鞋	lian gong xie	54
+驴皮革	lv pi ge	39
+马皮革	ma pi ge	40
+慢跑鞋	man pao xie	61
+毛呢帽	mao ni mao	8
+木拖鞋	mu tuo xie	51
+牛皮革	niu pi ge	43
+皮帽	pi mao	10
+皮拖鞋	pi tuo xie	52
+前帮机	qian bang ji	20
+绒帽	rong mao	7
+睡帽	shui mao	5
+太阳镜	tai yang jing	1
+太阳帽	tai yang mao	6
+舞蹈鞋	wu dao xie	60
+鞋拔	xie ba	25
+鞋撑	xie cheng	33
+鞋带	xie dai	27
+鞋垫	xie dian	30
+鞋钉	xie ding	28
+鞋跟	xie gen	29
+鞋花	xie hua	32
+鞋扣	xie kou	31
+鞋蜡	xie la	37
+鞋乳	xie ru	36
+鞋楦	xie xuan	26
+鞋眼机	xie yan ji	24
+鞋油	xie you	34
+压底机	ya di ji	23
+压合机	ya he ji	22
+羊皮革	yang pi ge	41
+雨帽	yu mao	3
+浴帽	yu mao	4
+鱼皮革	yu pi ge	38
+雨鞋	yu xie	44
+增高鞋	zeng gao xie	49
+毡帽	zhan mao	9
+猪皮革	zhu pi ge	42
+足球鞋	zu qiu xie	58

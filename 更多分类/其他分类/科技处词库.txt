@@ -1,0 +1,232 @@
+# 词库名称: 科技处词库
+# 词库分类: 其他
+# 词库描述: 科技处专用
+# 词条样例: 电控学院、计算机学院、机械工程与应用电子技术学院、建工学院
+# 解析词数: 225
+# 解析异常: 0
+
+拔尖创新人才项目	ba jian chuang xin ren cai xiang mu	67
+百千万国家级配套	bai qian wan guo jia ji pei tao	58
+保卫部	bao wei bu	166
+北京工业大学耿丹学院	bei jing gong ye da xue geng dan xue yuan	188
+北京工业大学通州分校	bei jing gong ye da xue tong zhou fen xiao	190
+北京光电子技术实验室	bei jing guang dian zi ji shu shi yan shi	113
+北京激光技术实验室	bei jing ji guang ji shu shi yan shi	112
+北京市创新人才培养计划	bei jing shi chuang xin ren cai pei yang ji hua	30
+北京市大学科技园北工大软件园	bei jing shi da xue ke ji yuan bei gong da ruan jian yuan	115
+北京市焊接设备研究与开发中心	bei jing shi han jie she bei yan jiu yu kai fa zhong xin	111
+北京市基金出版专著项目	bei jing shi ji jin chu ban zhuan zhu xiang mu	70
+北京市基金面上项目	bei jing shi ji jin mian shang xiang mu	72
+北京市基金预探索项目	bei jing shi ji jin yu tan suo xiang mu	71
+北京市基金重大项目	bei jing shi ji jin zhong da xiang mu	74
+北京市基金重点项目	bei jing shi ji jin zhong dian xiang mu	73
+北京市技术转移中心	bei jing shi ji shu zhuan yi zhong xin	44
+北京市交通工程重点实验室	bei jing shi jiao tong gong cheng zhong dian shi yan shi	114
+北京市教委	bei jing shi jiao wei	5
+北京市教委特聘教授	bei jing shi jiao wei te pin jiao shou	62
+北京市教育委员会	bei jing shi jiao yu wei yuan hui	6
+北京市科技新星计划	bei jing shi ke ji xin xing ji hua	29
+北京市科委	bei jing shi ke wei	3
+北京市科委科技计划项目	bei jing shi ke wei ke ji ji hua xiang mu	28
+北京市科学技术委员会	bei jing shi ke xue ji shu wei yuan hui	4
+北京市人事局留学人员科研启动基金	bei jing shi ren shi ju liu xue ren yuan ke yan qi dong ji jin	23
+北京市软科学研究计划课题	bei jing shi ruan ke xue yan jiu ji hua ke ti	31
+北京市社科规划项目	bei jing shi she ke gui hua xiang mu	26
+北京市委组织部优秀人才培养计划	bei jing shi wei zu zhi bu you xiu ren cai pei yang ji hua	25
+北京市新世纪百千万人才工程	bei jing shi xin shi ji bai qian wan ren cai gong cheng	24
+北京市哲学社会科学研究基地项目	bei jing shi zhe xue she hui ke xue yan jiu ji di xiang mu	37
+北京市重点实验室建设	bei jing shi zhong dian shi yan shi jian she	50
+北京市重点实验室开放课题	bei jing shi zhong dian shi yan shi kai fang ke ti	48
+北京思海天达知识产权代理有限公司	bei jing si hai tian da zhi shi chan quan dai li you xian gong si	7
+北京信号与信息处理基础性研究实验室	bei jing xin hao yu xin xi chu li ji chu xing yan jiu shi yan shi	110
+北京中加工商学院	bei jing zhong jia gong shang xue yuan	186
+博士科研启动基金	bo shi ke yan qi dong ji jin	21
+材料科学与工程学院	cai liao ke xue yu gong cheng xue yuan	214
+材料楼	cai liao lou	137
+材料学院	cai liao xue yuan	213
+财务处	cai wu chu	152
+长江学者配套经费	chang jiang xue zhe pei tao jing fei	61
+成果与知识产权办公室	cheng guo yu zhi shi chan quan ban gong shi	12
+传热与能源利用实验室	chuan re yu neng yuan li yong shi yan shi	105
+创新研究群体	chuang xin yan jiu qun ti	92
+大学科技园	da xue ke ji yuan	43
+档案馆	dang an guan	148
+党委办公室	dang wei ban gong shi	183
+党委保卫部	dang wei bao wei bu	167
+党委统战部	dang wei tong zhan bu	173
+党委宣传部	dang wei xuan chuan bu	176
+党委学生工作部	dang wei xue sheng gong zuo bu	171
+党委研究生工作部	dang wei yan jiu sheng gong zuo bu	169
+党委组织部	dang wei zu zhi bu	178
+电教楼	dian jiao lou	123
+电控学院	dian kong xue yuan	222
+电子信息与控制工程学院	dian zi xin xi yu kong zhi gong cheng xue yuan	223
+多媒体与智能软件技术实验室	duo mei ti yu zhi neng ruan jian ji shu shi yan shi	109
+发明专利实施与转化	fa ming zhuan li shi shi yu zhuan hua	41
+发展规划处	fa zhan gui hua chu	159
+分析测试中心	fen xi ce shi zhong xin	194
+高校青年教师奖励计划	gao xiao qing nian jiao shi jiang li ji hua	78
+耿丹学院	geng dan xue yuan	187
+工程抗震与结构诊治实验室	gong cheng kang zhen yu jie gou zhen zhi shi yan shi	106
+公共浴室	gong gong yu shi	121
+攻关计划	gong guan ji hua	87
+固体微结构与性能研究所	gu ti wei jie gou yu xing neng yan jiu suo	195
+国际合作基金	guo ji he zuo ji jin	40
+国际合作项目	guo ji he zuo xiang mu	85
+国际合作与交流	guo ji he zuo yu jiao liu	93
+国际交流合作处	guo ji jiao liu he zuo chu	158
+国家产学研激光技术中心	guo jia chan xue yan ji guang ji shu zhong xin	120
+国家高技术研究发展计划	guo jia gao ji shu yan jiu fa zhan ji hua	89
+国家基础科学人才培养	guo jia ji chu ke xue ren cai pei yang	91
+国家基金面上项目	guo jia ji jin mian shang xiang mu	102
+国家基金重大项目	guo jia ji jin zhong da xiang mu	99
+国家基金重大研究计划	guo jia ji jin zhong da yan jiu ji hua	98
+国家基金重点项目	guo jia ji jin zhong dian xiang mu	100
+国家杰出青年	guo jia jie chu qing nian	97
+国家科技支撑计划	guo jia ke ji zhi cheng ji hua	88
+国家软科学研究计划项目	guo jia ruan ke xue yan jiu ji hua xiang mu	86
+国家社会科学基金项目	guo jia she hui ke xue ji jin xiang mu	75
+国家重点基础研究发展计划	guo jia zhong dian ji chu yan jiu fa zhan ji hua	90
+国有资产管理处	guo you zi chan guan li chu	154
+国资处	guo zi chu	153
+海外青年学者	hai wai qing nian xue zhe	96
+横向项目管理办公室	heng xiang xiang mu guan li ban gong shi	13
+后勤服务集团	hou qin fu wu ji tuan	147
+后勤管理处	hou qin guan li chu	149
+后勤集团	hou qin ji tuan	146
+环化楼	huan hua lou	141
+环境与能源工程学院	huan jing yu neng yuan gong cheng xue yuan	219
+环能学院	huan neng xue yuan	218
+霍英东高等院校青年教师基金	huo ying dong gao deng yuan xiao qing nian jiao shi ji jin	81
+基础楼	ji chu lou	135
+机电楼	ji dian lou	143
+机电学院	ji dian xue yuan	224
+机关党委	ji guan dang wei	181
+激光工程研究院	ji guang gong cheng yan jiu yuan	197
+激光院	ji guang yuan	196
+基建处	ji jian chu	151
+计算机学院	ji suan ji xue yuan	215
+纪委	ji wei	179
+机械工程与应用电子技术学院	ji xie gong cheng yu ying yong dian zi ji shu xue yuan	225
+继续教育学院	ji xu jiao yu xue yuan	198
+建工楼	jian gong lou	142
+建工学院	jian gong xue yuan	220
+建规学院	jian gui xue yuan	208
+建筑城规楼	jian zhu cheng gui lou	136
+建筑工程学院	jian zhu gong cheng xue yuan	221
+建筑与城市规划学院	jian zhu yu cheng shi gui hua xue yuan	209
+教师教育技能和实践技能培训计划	jiao shi jiao yu ji neng he shi jian ji neng pei xun ji hua	64
+教师职业道德建设计划	jiao shi zhi ye dao de jian she ji hua	65
+交通工程实验室	jiao tong gong cheng shi yan shi	108
+教委人文社科研究基地	jiao wei ren wen she ke yan jiu ji di	38
+教务处	jiao wu chu	164
+教学楼	jiao xue lou	127
+教育部博士点学科建设	jiao yu bu bo shi dian xue ke jian she	33
+教育部博士点学科专项科研基金	jiao yu bu bo shi dian xue ke zhuan xiang ke yan ji jin	80
+教育部传热强化与过程节能重点实验室	jiao yu bu chuan re qiang hua yu guo cheng jie neng zhong dian shi yan shi	116
+教育部创新团队配套经费	jiao yu bu chuang xin tuan dui pei tao jing fei	60
+教育部基地	jiao yu bu ji di	76
+教育部科技创新团队发展计划	jiao yu bu ke ji chuang xin tuan dui fa zhan ji hua	77
+教育部科学研究重大项目	jiao yu bu ke xue yan jiu zhong da xiang mu	83
+教育部科学研究重点项目	jiao yu bu ke xue yan jiu zhong dian xiang mu	84
+教育部留学回国人员科研启动基金	jiao yu bu liu xue hui guo ren yuan ke yan qi dong ji jin	82
+教育部数字社区工程研究中心	jiao yu bu shu zi she qu gong cheng yan jiu zhong xin	117
+教育部新型功能材料重点实验室	jiao yu bu xin xing gong neng cai liao zhong dian shi yan shi	118
+教育科学规划项目	jiao yu ke xue gui hua xiang mu	22
+杰出青年基金配套	jie chu qing nian ji jin pei tao	59
+金工楼	jin gong lou	122
+经管楼	jing guan lou	138
+经管学院	jing guan xue yuan	206
+经济与管理学院	jing ji yu guan li xue yuan	207
+科技成果转化与产业化	ke ji cheng guo zhuan hua yu chan ye hua	46
+科技处	ke ji chu	163
+科技创新平台	ke ji chuang xin ping tai	51
+科技计划面上项目	ke ji ji hua mian shang xiang mu	54
+科技计划重点项目	ke ji ji hua zhong dian xiang mu	55
+科技开发室	ke ji kai fa shi	15
+科技园孵化转化项目	ke ji yuan fu hua zhuan hua xiang mu	42
+科学楼	ke xue lou	144
+科研计划	ke yan ji hua	56
+科研计划室	ke yan ji hua shi	16
+礼堂	li tang	125
+离退休人员管理处	li tui xiu ren yuan guan li chu	165
+联合基金	lian he ji jin	94
+留学人员择优资助项目	liu xue ren yuan ze you zi zhu xiang mu	32
+能源楼	neng yuan lou	134
+配套经费	pei tao jing fei	35
+配套项目	pei tao xiang mu	36
+嵌入式系统实验室	qian ru shi xi tong shi yan shi	103
+青年基金	qing nian ji jin	101
+全国优秀博士学位论文专项	quan guo you xiu bo shi xue wei lun wen zhuan xiang	79
+人才工程计划	ren cai gong cheng ji hua	63
+人才强教计划	ren cai qiang jiao ji hua	69
+人事处	ren shi chu	160
+人文扶持项目	ren wen fu chi xiang mu	39
+人文社会科学学院	ren wen she hui ke xue xue yuan	205
+人文学院	ren wen xue yuan	204
+软件楼	ruan jian lou	133
+软件学院	ruan jian xue yuan	210
+社科计划面上项目	she ke ji hua mian shang xiang mu	52
+社科计划重点项目	she ke ji hua zhong dian xiang mu	53
+审计处	shen ji chu	150
+省部共建重点实验室建设	sheng bu gong jian zhong dian shi yan shi jian she	49
+省部共建重点实验室开放课题	sheng bu gong jian zhong dian shi yan shi kai fang ke ti	47
+生命科学与生物工程学院	sheng ming ke xue yu sheng wu gong cheng xue yuan	212
+生命科学院	sheng ming ke xue yuan	211
+实验学院	shi yan xue yuan	201
+数理基金	shu li ji jin	19
+数理楼	shu li lou	140
+数理学院	shu li xue yuan	216
+水质科学与水环境恢复工程实验室	shui zhi ke xue yu shui huan jing hui fu gong cheng shi yan shi	104
+思海天达	si hai tian da	8
+体育部	ti yu bu	199
+体育教学部	ti yu jiao xue bu	200
+统战部	tong zhan bu	172
+通州分校	tong zhou fen xiao	189
+图书馆	tu shu guan	130
+外国语学院	wai guo yu xue yuan	203
+外语学院	wai yu xue yuan	202
+先进制造技术实验室	xian jin zhi zao ji shu shi yan shi	107
+校级基地	xiao ji ji di	18
+校科协	xiao ke xie	10
+校两办	xiao liang ban	184
+校青基金	xiao qing ji jin	20
+校医院	xiao yi yuan	124
+校长办公室	xiao zhang ban gong shi	182
+新世纪优秀人才配套	xin shi ji you xiu ren cai pei tao	57
+新世纪优秀人才支持计划	xin shi ji you xiu ren cai zhi chi ji hua	34
+新闻中心	xin wen zhong xin	174
+信息处	xin xi chu	157
+信息楼	xin xi lou	139
+宣传部	xuan chuan bu	175
+学报编辑部	xue bao bian ji bu	11
+学生部	xue sheng bu	170
+学生宿舍	xue sheng su she	126
+学术创新团队项目	xue shu chuang xin tuan dui xiang mu	68
+学术委员会	xue shu wei yuan hui	9
+循环经济研究院	xun huan jing ji yan jiu yuan	193
+循环院	xun huan yuan	192
+研工部	yan gong bu	168
+研究生部	yan jiu sheng bu	162
+叶茂林	ye mao lin	0
+逸夫馆	yi fu guan	131
+艺术设计学院	yi shu she ji xue yuan	191
+应用数理学院	ying yong shu li xue yuan	217
+游泳馆	you yong guan	128
+运动场	yun dong chang	129
+张年武	zhang nian wu	1
+招生就业处	zhao sheng jiu ye chu	161
+赵胤慧	zhao yin hui	2
+知识产权保护项目配套经费	zhi shi chan quan bao hu xiang mu pei tao jing fei	45
+知新园	zhi xin yuan	132
+智源公司	zhi yuan gong si	145
+中德激光技术中心	zhong de ji guang ji shu zhong xin	119
+中共北京工业大学委员会纪律检查委员会	zhong gong bei jing gong ye da xue wei yuan hui ji lv jian cha wei yuan hui	180
+中加学院	zhong jia xue yuan	185
+中青年骨干教师培养计划	zhong qing nian gu gan jiao shi pei yang ji hua	66
+专项	zhuan xiang	95
+综合办公室	zong he ban gong shi	17
+综合治理与突发事件处置办公室	zong he zhi li yu tu fa shi jian chu zhi ban gong shi	156
+综突办	zong tu ban	155
+纵向项目管理办公室	zong xiang xiang mu guan li ban gong shi	14
+组织部	zu zhi bu	177

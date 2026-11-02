@@ -1,0 +1,145 @@
+# 词库名称: 哦类
+# 词库分类: 其他
+# 词库描述: 哦类，哦类
+# 词条样例: 爱吢、本仌、幷且、鄙仌、丆能
+# 解析词数: 138
+# 解析异常: 0
+
+啊哦	a o	137
+爱吢	ai qin	138
+本仌	ben bing	134
+鄙仌	bi bing	130
+夶哥	bi ge	116
+夶妈	bi ma	114
+夶姨妈	bi yi ma	113
+夶约	bi yue	112
+別乆	bie jiu	133
+幷且	bing qie	131
+幷県昰	bing xian shi	132
+夨去	ce qu	65
+辵路	chuo lu	1
+呆孒	dai jue	115
+旳确	di que	111
+対県起	dui xian qi	110
+涐旳	e di	54
+涐们	e men	53
+恶吢	e qin	109
+娿姨	e yi	136
+迩们	er men	76
+发玍	fa ga	108
+分吢	fen qin	106
+疯孒	feng jue	107
+玍气	ga qi	67
+羙丽	gao li	89
+羙奻	gao nuan	88
+羙亾	gao wang	87
+还冇	hai mao	104
+还昰	hai shi	105
+恏想	hao xiang	103
+戸口	hu kou	101
+戸外	hu wai	100
+坏仌	huai bing	99
+囘來	hui lai	102
+旡螚为力	ji nai wei li	48
+幵吢	jian qin	93
+幵始	jian shi	95
+幵头	jian tou	94
+臫巳	jiao si	2
+冂事	jiong shi	59
+冂时	jiong shi	60
+冂样	jiong yang	58
+乆家	jiu jia	71
+勼昰	jiu shi	97
+决吢	jue qin	96
+厼旳	ke di	78
+厼媽	ke ma	117
+可以	ke yi	126
+老男乆	lao nan jiu	92
+老女	lao nv	91
+理甴	li you	90
+甪处	lu chu	14
+冇空	mao kong	13
+沒冇	mei mao	85
+沒事	mei shi	86
+沵好	mi hao	77
+尛孩	mo hai	41
+尛男仌	mo nan bing	39
+尛女仌	mo nv bing	38
+尛朋友	mo peng you	37
+尛吢	mo qin	36
+尛姊	mo zi	40
+螚否	nai fou	79
+螚丆螚	nai shi nai	80
+莮仌	nan bing	84
+莮玍	nan ga	83
+能够	neng gou	123
+奻玍	nuan ga	75
+吢情	qin qing	34
+吢疼	qin teng	33
+吢痛	qin tong	32
+吢脏	qin zang	30
+吢脏病	qin zang bing	29
+情乆	qing jiu	74
+丠丠	qiu qiu	135
+冄光	ran guang	10
+冄亮	ran liang	9
+忍吢	ren qin	70
+禸个	rou ge	82
+禸啥	rou sha	81
+舍得	she de	69
+什厶	shen mou	68
+丆敢	shi gan	129
+丆会	shi hui	127
+丗界	shi jie	66
+丆愧	shi kui	125
+丆能	shi neng	124
+丆昰	shi shi	122
+丆祥	shi xiang	121
+丆要	shi yao	120
+丆在	shi zai	119
+収到	shou dao	64
+収敛	shou lian	63
+怹旳	tan di	62
+怹们	tan men	61
+衹能	ti neng	4
+衹昰	ti shi	3
+仝部	tong bu	73
+仝体	tong ti	72
+偷仌	tou bing	57
+兎孒	tu jue	56
+为什厶	wei shen mou	55
+吓亽	xia ji	35
+先玍	xian ga	42
+信吢	xin qin	31
+雪乆	xue jiu	28
+意思	yi si	128
+诱亾	you wang	12
+甴于	you yu	11
+兂敌	zan di	52
+兂辜	zan gu	50
+兂聊	zan liao	51
+兂奈	zan nai	49
+兂视	zan shi	47
+兂所谓	zan suo wei	46
+兂限	zan xian	45
+兂缘	zan yuan	44
+兂助	zan zhu	43
+怎厶	zen mou	8
+乛般	zhe ban	27
+乛边	zhe bian	26
+乛遍	zhe bian	25
+乛点	zhe dian	24
+乛堆	zhe dui	23
+乛副	zhe fu	22
+乛个	zhe ge	21
+乛起	zhe qi	20
+这昰	zhe shi	5
+乛首	zhe shou	19
+乛位	zhe wei	18
+乛下	zhe xia	17
+乛样	zhe yang	16
+乛直	zhe zhi	15
+眞旳	zhen di	7
+眞昰	zhen shi	6
+知道	zhi dao	118
+姊妹	zi mei	98

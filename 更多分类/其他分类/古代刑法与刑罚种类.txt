@@ -1,0 +1,91 @@
+# 词库名称: 古代刑法与刑罚种类
+# 词库分类: 其他
+# 词库描述: 古代刑法与刑罚种类
+# 词条样例: 极刑、大辟、绞监候、殊死、车裂
+# 解析词数: 84
+# 解析异常: 0
+
+白粲	bai can	32
+棒杀	bang sha	52
+鞭	bian	39
+膑	bin	41
+常刑	chang xing	84
+车裂	che lie	69
+城旦舂	cheng dan chong	30
+笞	chi	24
+充军	chong jun	11
+抽胁	chou xie	55
+除名	chu ming	4
+刺配	ci pei	10
+赐死	ci si	51
+大辟	da pi	80
+定杀	ding sha	53
+夺爵	duo jue	9
+夺劳	duo lao	8
+刵	er	46
+剕	fei	44
+腐刑	fu xing	35
+复作	fu zuo	19
+宫	gong	37
+剐	gua	66
+鬼薪	gui xin	33
+醢	hai	62
+候	hou	20
+轘	huan	68
+镬烹	huo peng	61
+籍没	ji mo	25
+极刑	ji xing	82
+加役流	jia yi liu	15
+绞	jiao	78
+绞监候	jiao jian hou	75
+绞立决	jiao li jue	74
+禁锢	jin gu	26
+阬	keng	54
+刳	ku	65
+髡钳	kun qian	29
+劳役	lao yi	1
+凌迟	ling chi	67
+流	liu	18
+戮	lu	73
+门诛	men zhu	50
+墨	mo	48
+耐	nai	28
+炮烙	pao luo	57
+剖腹	pou fu	58
+剖心	pou xin	59
+脯	pu	60
+弃市	qi shi	63
+迁	qian	13
+黥	qing	47
+三流	san liu	17
+收	shou	7
+殊死	shu si	71
+死	si	81
+谇	sui	5
+剔	ti	64
+徒	tu	21
+完	wan	27
+五流	wu liu	16
+吴五刑	wu wu xing	83
+鋈足	wu zu	31
+徙边	xi bian	14
+下蚕室	xia can shi	34
+枭首	xiao shou	72
+削箱	xue xiang	3
+腰斩	yao zhan	70
+劓	yi	45
+夷三族	yi san zu	49
+阴刑	yin xing	36
+刖	yue	42
+凿颠	zao dian	56
+斩	zhan	79
+斩监候	zhan jian hou	77
+斩立决	zhan li jue	76
+斩左右趾	zhan zuo you zhi	43
+杖	zhang	23
+谪	zhe	12
+折杖	zhe zhang	22
+逐	zhu	2
+椓	zhuo	38
+斮胫	zhuo jing	40
+赀	zi	6

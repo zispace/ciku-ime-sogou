@@ -1,0 +1,112 @@
+# 词库名称: 网游-永恒世界
+# 词库分类: 其它
+# 词库描述: 更多《网游-永恒世界》信息请浏览 http://xin.766.com/
+# 词条样例: 城墙、城镇中心、冲杀、二等侯爵、国王、幻影
+# 解析词数: 105
+# 解析异常: 0
+
+搏杀	bo sha	105
+仓库	cang ku	104
+城防学	cheng fang xue	103
+城墙	cheng qiang	102
+城镇中心	cheng zhen zhong xin	101
+冲杀	chong sha	100
+传说套装	chuan shuo tao zhuang	99
+大公爵	da gong jue	98
+躲避	duo bi	97
+二等伯爵	er deng bo jue	96
+二等公爵	er deng gong jue	95
+二等侯爵	er deng hou jue	94
+二等男爵	er deng nan jue	93
+二等子爵	er deng zi jue	92
+格挡	ge dang	91
+弓箭系科技	gong jian xi ke ji	90
+国王	guo wang	89
+幻马	huan ma	88
+幻影	huan ying	87
+基础军事科技	ji chu jun shi ke ji	86
+驾驭术	jia yu shu	85
+建筑学	jian zhu xue	84
+酒馆	jiu guan	83
+军库	jun ku	82
+军营	jun ying	81
+砍伐术	kan fa shu	80
+狂暴	kuang bao	79
+矿场	kuang chang	78
+矿井	kuang jing	77
+矿山	kuang shan	76
+立盾	li dun	75
+立枪	li qiang	74
+联盟会所	lian meng hui suo	73
+林场	lin chang	72
+林地	lin di	71
+民居	min ju	70
+命运套装	ming yun tao zhuang	69
+木工术	mu gong shu	68
+木匠铺	mu jiang pu	67
+内政厅	nei zheng ting	66
+农田	nong tian	65
+农庄	nong zhuang	64
+怒吼	nu hou	63
+劈杀	pi sha	62
+破甲	po jia	61
+骑甲	qi jia	60
+气血	qi xue	59
+虔诚套装	qian cheng tao zhuang	1
+枪兵系科技	qiang bing xi ke ji	58
+强身	qiang shen	57
+亲王	qin wang	56
+轻骑系科技	qing qi xi ke ji	55
+轻盈	qing ying	54
+酋长	qiu zhang	53
+荣耀套装	rong yao tao zhuang	52
+三等伯爵	san deng bo jue	51
+三等公爵	san deng gong jue	50
+三等侯爵	san deng hou jue	49
+三等男爵	san deng nan jue	48
+三等子爵	san deng zi jue	47
+森林	sen lin	46
+摄政王	she zheng wang	45
+神殿	shen dian	44
+神圣套装	shen sheng tao zhuang	43
+神王	shen wang	42
+圣灵套装	sheng ling tao zhuang	41
+市场	shi chang	40
+水田	shui tian	39
+瞬杀	shun sha	38
+体魄	ti po	37
+天王	tian wang	36
+铁匠铺	tie jiang pu	35
+投掷	tou zhi	34
+突刺	tu ci	33
+挖掘术	wa jue shu	32
+王都	wang du	31
+陷阱技	xian jing ji	30
+卸力	xie li	29
+信念套装	xin nian tao zhuang	28
+行军术	xing jun shu	27
+修道院	xiu dao yuan	26
+修行	xiu xing	25
+学院	xue yuan	24
+驯马场	xun ma chang	23
+驯马技	xun ma ji	22
+要塞	yao sai	21
+一等伯爵	yi deng bo jue	20
+一等公爵	yi deng gong jue	19
+一等侯爵	yi deng hou jue	18
+一等男爵	yi deng nan jue	17
+一等子爵	yi deng zi jue	16
+永恒王	yong heng wang	15
+勇气套装	yong qi tao zhuang	14
+驭马	yu ma	13
+侦察技	zhen cha ji	12
+侦察骑兵	zhen cha qi bing	11
+震慑	zhen she	10
+治疗术	zhi liao shu	9
+重步系科技	zhong bu xi ke ji	7
+重骑系科技	zhong qi xi ke ji	6
+种植术	zhong zhi shu	8
+筑城学	zhu cheng xue	5
+专注	zhuan zhu	4
+卓越套装	zhuo yue tao zhuang	3
+纵横学	zong heng xue	2

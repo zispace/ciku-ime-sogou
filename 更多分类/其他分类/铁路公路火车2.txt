@@ -1,0 +1,62 @@
+# 词库名称: 铁路公路火车2
+# 词库分类: 其他
+# 词库描述: 铁路 高速公路相关的
+# 词条样例: 萧甬、武广、武九、向莆、广深、黔桂
+# 解析词数: 55
+# 解析异常: 0
+
+宝成	bao cheng	36
+成达	cheng da	29
+成渝	cheng yu	35
+川黔	chuan qian	39
+动卧	dong wo	8
+福厦	fu sha	52
+福温	fu wen	21
+广梅汕	guang mei shan	7
+广深	guang shen	41
+汉宜	han yi	5
+杭长	hang chang	15
+杭黄	hang huang	47
+杭金衢	hang jin qu	10
+杭浦	hang pu	23
+杭新景	hang xin jing	9
+杭甬	hang yong	50
+合宁	he ning	26
+合铜黄	he tong huang	33
+合武	he wu	25
+沪汉蓉	hu han rong	28
+沪昆	hu kun	49
+沪蓉	hu rong	27
+沪通	hu tong	1
+胶济	jiao ji	31
+金丽温	jin li wen	55
+金温	jin wen	54
+九景衢	jiu jing qu	16
+丽龙	li long	19
+宁启	ning qi	32
+黔桂	qian gui	40
+厦深	sha shen	20
+上三	shang san	14
+绅坊	shen fang	38
+申嘉湖	shen jia hu	12
+申苏浙皖	shen su zhe wan	24
+石太	shi tai	6
+苏嘉杭	su jia hang	11
+台金	tai jin	17
+台州南	tai zhou nan	3
+台州站	tai zhou zhan	4
+铜九	tong jiu	46
+温福	wen fu	53
+温州南	wen zhou nan	2
+武广	wu guang	45
+武黄	wu huang	43
+武九	wu jiu	44
+向莆	xiang pu	42
+襄渝	xiang yu	37
+萧甬	xiao yong	51
+宣杭	xuan hang	48
+宜万	yi wan	34
+甬金	yong jin	18
+乍嘉苏	zha jia su	13
+郑西	zheng xi	30
+诸永	zhu yong	22

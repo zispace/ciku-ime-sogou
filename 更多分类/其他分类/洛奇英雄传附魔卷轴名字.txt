@@ -1,0 +1,140 @@
+# 词库名称: 洛奇英雄传附魔卷轴名字
+# 词库分类: 其它
+# 词库描述: 附魔卷轴名字
+# 词条样例: 敏捷的、初级魔法的、尖锐的、魔幻的、结实的、已准备完毕的
+# 解析词数: 133
+# 解析异常: 0
+
+半生不熟的	ban sheng bu shu de	81
+保持平衡的	bao chi ping heng de	67
+保护	bao hu	27
+保护膜	bao hu mo	26
+爆炸	bao zha	7
+庇护的	bi hu de	126
+冰辉石	bing hui shi	56
+不错的	bu cuo de	116
+彩虹	cai hong	31
+沉着的	chen zhuo de	98
+充满决心的	chong man jue xin de	72
+初步	chu bu	58
+初级魔法	chu ji mo fa	42
+初级魔法的	chu ji mo fa de	128
+初级魔力值的	chu ji mo li zhi de	61
+纯朴的	chun pu de	108
+春雨	chun yu	60
+聪明的	cong ming de	84
+地精	di jing	57
+抵抗	di kang	11
+雕像	diao xiang	44
+多疑的	duo yi de	76
+多用途的	duo yong tu de	80
+防御的	fang yu de	107
+翡翠	fei cui	63
+锋利的	feng li de	95
+封锁	feng suo	37
+附魔卷轴名	fu mo juan zhou ming	6
+富饶的	fu rao de	74
+高傲的	gao ao de	82
+高级魔法	gao ji mo fa	32
+高级魔力值	gao ji mo li zhi	48
+高尚的	gao shang de	1
+哥布林	ge bu lin	52
+公平的	gong ping de	88
+古朴的	gu pu de	83
+光束	guang shu	41
+花瓣	hua ban	29
+华丽的	hua li de	71
+黄昏的	huang hun de	3
+活力	huo li	15
+机会	ji hui	16
+激烈的	ji lie de	75
+极限的	ji xian de	8
+坚持不懈的的	jian chi bu xie de de	106
+坚定的	jian ding de	131
+坚强的	jian qiang de	122
+坚韧的	jian ren de	129
+尖锐的	jian rui de	127
+坚硬的	jian ying de	77
+结实的	jie shi de	124
+金刚石	jin gang shi	21
+惊心动魄的	jing xin dong po de	69
+巨人	ju ren	34
+巨石傀儡	ju shi kui lei	40
+决定性的	jue ding xing de	86
+蓝宝石	lan bao shi	35
+狼人	lang ren	64
+猎豹	lie bao	66
+落叶	luo ye	23
+绿橄榄石	lv gan lan shi	51
+猫眼石	mao yan shi	39
+魅力十足的	mei li shi zu de	79
+敏捷的	min jie de	130
+明快的	ming kuai de	73
+魔法的	mo fa de	119
+磨好的	mo hao de	111
+魔幻的	mo huan de	125
+摸旧的	mo jiu de	99
+魔力	mo li	54
+茉莉花	mo li hua	24
+耐打的	nai da di	96
+朴素的	pu su de	133
+轻便的	qing bian de	105
+倾盆大雨	qing pen da yu	47
+犰狳	qiu yu	18
+热忱	re chen	12
+热情	re qing	14
+如风的	ru feng de	91
+睿哲的	rui zhe de	94
+弱化	ruo hua	43
+沙粒	sha li	62
+闪烁的	shan shuo de	65
+生命力的	sheng ming li de	123
+石子	shi zi	55
+守护	shou hu	68
+曙光般的	shu guang ban de	78
+私语	si yu	49
+天诛	tian zhu	20
+完成的	wan cheng de	102
+亡者的	wang zhe de	5
+希望	xi wang	30
+吸血鬼	xi xue gui	46
+下决心的	xia jue xin de	92
+贤明的	xian ming de	112
+贤者的	xian zhe de	90
+相当的	xiang dang de	85
+象牙	xiang ya	38
+像样的	xiang yang de	103
+心灵	xin ling	25
+新月的	xin yue de	4
+星光	xing guang	2
+凶猛的	xiong meng de	100
+眩惑的	xuan huo de	70
+雪人	xue ren	36
+迅速	xun su	9
+严谨的	yan jin de	101
+岩石	yan shi	50
+野心	ye xin	22
+已准备完毕的	yi zhun bei wan bi de	117
+勇敢的	yong gan de	87
+勇猛	yong meng	28
+有爆发力的	you bao fa li de	109
+有力的	you li de	120
+有内涵的	you nei han de	93
+幼芽	you ya	59
+有毅力的	you yi li de	114
+有意义的	you yi yi de	10
+有用的	you yong de	104
+有余的	you yu de	132
+元气的	yuan qi de	121
+珍贵的	zhen gui de	89
+阵雨	zhen yu	53
+智慧的	zhi hui de	110
+致命	zhi ming	13
+致命一击的	zhi ming yi ji de	97
+知识的	zhi shi de	115
+中级魔法	zhong ji mo fa	17
+中级魔力值	zhong ji mo li zhi	19
+准备致命一击的	zhun bei zhi ming yi ji de	118
+紫水晶	zi shui jing	45
+足够的	zu gou de	113
+诅咒	zu zhou	33

@@ -1,0 +1,63 @@
+# 词库名称: 中国民用机场名单
+# 词库分类: 其他
+# 词库描述: 中国各民用机场名单，欢迎补充
+# 词条样例: 成都双流机场、南宁吴圩机场、安顺黄果树机场、甘肃机场集团、云南机场集团
+# 解析词数: 56
+# 解析异常: 0
+
+安顺黄果树机场	an shun huang guo shu ji chang	17
+澳门国际机场	ao men guo ji ji chang	42
+保山机场	bao shan ji chang	1
+北京首都机场	bei jing shou du ji chang	56
+长沙黄花国际机场	chang sha huang hua guo ji ji chang	34
+常州奔牛机场	chang zhou ben niu ji chang	22
+成都双流机场	cheng du shuang liu ji chang	51
+重庆江北机场	chong qing jiang bei ji chang	46
+大理机场	da li ji chang	2
+大连周水子国际机场	da lian zhou shui zi guo ji ji chang	36
+福州长乐国际机场	fu zhou chang le guo ji ji chang	40
+甘肃机场集团	gan su ji chang ji tuan	11
+赣州黄金机场	gan zhou huang jin ji chang	24
+广州白云机场	guang zhou bai yun ji chang	53
+桂林两江国际机场	gui lin liang jiang guo ji ji chang	35
+海口美兰机场	hai kou mei lan ji chang	37
+杭州萧山机场	hang zhou xiao shan ji chang	48
+合肥骆岗机场	he fei luo gang ji chang	41
+湖南机场集团	hu nan ji chang ji tuan	10
+黄山机场	huang shan ji chang	20
+济南遥墙国际机场	ji nan yao qiang guo ji ji chang	33
+九寨黄龙机场	jiu zhai huang long ji chang	8
+康定机场	kang ding ji chang	4
+昆明巫家坝机场	kun ming wu jia ba ji chang	50
+丽江机场	li jiang ji chang	14
+临沧机场	lin cang ji chang	13
+泸州机场	lu zhou ji chang	6
+梅县机场	mei xian ji chang	16
+南京禄口国际机场	nan jing lu kou guo ji ji chang	45
+南宁吴圩机场	nan ning wu wei ji chang	27
+南通机场	nan tong ji chang	26
+宁波栎社机场	ning bo li she ji chang	29
+攀枝花机场	pan zhi hua ji chang	7
+秦皇岛航站	qin huang dao hang zhan	21
+泉州晋江机场	quan zhou jin jiang ji chang	38
+三亚凤凰国际机场	san ya feng huang guo ji ji chang	31
+山海关机场	shan hai guan ji chang	5
+汕头机场	shan tou ji chang	28
+陕西机场集团	shan xi ji chang ji tuan	12
+上海虹桥机场	shang hai hong qiao ji chang	54
+上海浦东机场	shang hai pu dong ji chang	55
+深圳宝安机场	shen zhen bao an ji chang	52
+武汉天河机场	wu han tian he ji chang	44
+乌兰浩特机场	wu lan hao te ji chang	19
+武夷山民航站	wu yi shan min hang zhan	39
+西安咸阳机场	xi an xian yang ji chang	49
+西双版纳机场	xi shuang ban na ji chang	15
+厦门国际机场	xia men guo ji ji chang	47
+香港国际机场	xiang gang guo ji ji chang	43
+香格里拉机场	xiang ge li la ji chang	3
+徐州观音机场	xu zhou guan yin ji chang	18
+云南机场集团	yun nan ji chang ji tuan	9
+张家界荷花机场	zhang jia jie he hua ji chang	23
+郑州新郑机场	zheng zhou xin zheng ji chang	32
+舟山普陀山机场	zhou shan pu tuo shan ji chang	25
+珠海机场	zhu hai ji chang	30

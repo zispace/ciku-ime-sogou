@@ -1,0 +1,118 @@
+# 词库名称: 网游-群英争雄
+# 词库分类: 其它
+# 词库描述: 更多《网游-群英争雄》信息请浏览 http://xin.766.com/
+# 词条样例: 曹昂、曹操、程昱、大刀、大河、董卓
+# 解析词数: 111
+# 解析异常: 0
+
+暴风雨	bao feng yu	110
+宝剑	bao jian	111
+菠菜	bo cai	109
+曹昂	cao ang	108
+曹豹	cao bao	107
+曹操	cao cao	106
+草原吹风	cao yuan chui feng	105
+程昱	cheng yu	104
+赤兔	chi tu	103
+大刀	da dao	102
+大河	da he	101
+大洪水	da hong shui	100
+典韦	dian wei	99
+貂禅	diao chan	2
+貂禅之琴	diao chan zhi qin	1
+丁奉	ding feng	98
+丁原	ding yuan	97
+东南风	dong nan feng	96
+董卓	dong zhuo	95
+夺取铁戟	duo qu tie ji	94
+方天画戟	fang tian hua ji	93
+伏兵	fu bing	92
+甘夫人	gan fu ren	91
+甘宁	gan ning	90
+各国通用卡牌	ge guo tong yong ka pai	89
+关平	guan ping	88
+关羽	guan yu	87
+郭嘉	guo jia	86
+国力	guo li	85
+虎皮披肩	hu pi pi jian	84
+华雄	hua xiong	83
+荒废大地	huang fei da di	82
+黄盖	huang gai	81
+火箭	huo jian	80
+火之海	huo zhi hai	79
+激愤	ji fen	78
+极寒大地	ji han da di	77
+计谋卡牌	ji mou ka pai	76
+金色鲤鱼	jin se li yu	75
+决意之怒吼	jue yi zhi nu hou	74
+离间之计	li jian zhi ji	73
+李儒	li ru	72
+李肃	li su	71
+连环计	lian huan ji	70
+刘备	liu bei	69
+流星锥	liu xing zhui	68
+陆绩	lu ji	66
+路昭	lu zhao	67
+吕布	lv bu	65
+马车	ma che	64
+糜夫人	mi fu ren	63
+密会	mi hui	61
+密林	mi lin	60
+糜竺	mi zhu	62
+逆贼之烙印	ni zei zhi lao yin	59
+炮石	pao shi	58
+平原	ping yuan	57
+七星宝刀	qi xing bao dao	56
+青龙偃月刀	qing long yan yue dao	55
+驱虎吞狼之计	qu hu tun lang zhi ji	54
+群雄卡牌	qun xiong ka pai	53
+三分天下之计	san fen tian xia zhi ji	52
+蛇矛	she mao	51
+识破计谋	shi po ji mou	50
+蜀国卡牌	shu guo ka pai	49
+庶民之恳求	shu min zhi ken qiu	48
+双剑	shuang jian	47
+水攻	shui gong	46
+孙策	sun ce	45
+孙坚	sun jian	44
+孙乾	sun qian	43
+索罗	suo luo	42
+太史慈	tai shi ci	41
+桃园结义	tao yuan jie yi	40
+铁戟	tie ji	38
+铁剑	tie jian	39
+同盟作战	tong meng zuo zhan	37
+王允	wang yun	36
+魏国卡牌	wei guo ka pai	35
+魏之众猛将	wei zhi zhong meng jiang	34
+吴国卡牌	wu guo ka pai	33
+武将卡牌	wu jiang ka pai	32
+武力	wu li	31
+夏侯惇	xia hou dun	30
+夏侯莲	xia hou lian	29
+献帝	xian di	27
+献帝诏书	xian di zhao shu	26
+险峻山道	xian jun shan dao	28
+香袋	xiang dai	25
+徐晃	xu huang	24
+徐盛	xu sheng	23
+许诸	xu zhu	22
+雪溶之花	xue rong zhi hua	21
+荀攸	xun you	3
+页码	ye ma	20
+虞翻	yu fan	18
+于禁	yu jin	19
+玉佩	yu pei	17
+葬礼	zang li	16
+战舰	zhan jian	15
+张宝	zhang bao	14
+张飞	zhang fei	13
+张飞之画	zhang fei zhi hua	12
+张角	zhang jiao	11
+张辽	zhang liao	10
+张昭	zhang zhao	9
+招纳贤士	zhao na xian shi	8
+周仓	zhou cang	7
+祝福酒	zhu fu jiu	5
+诸葛瑾	zhu ge jin	6
+装备卡牌	zhuang bei ka pai	4

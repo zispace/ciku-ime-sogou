@@ -1,0 +1,73 @@
+# 词库名称: 电工电气设备名
+# 词库分类: 其他
+# 词库描述: 电工电气设备名
+# 词条样例: 发热管、发热盘、电热丝、电热圈、电热片
+# 解析词数: 66
+# 解析异常: 0
+
+变频器	bian pin qi	48
+冲击钻	chong ji zuan	19
+传感器	chuan gan qi	49
+电刨	dian bao	17
+电锤	dian chui	22
+电磁铁	dian ci tie	52
+电磁线	dian ci xian	31
+电焊	dian han	11
+电焊钳	dian han qian	6
+电剪刀	dian jian dao	18
+电抗器	dian kang qi	51
+电磨	dian mo	29
+电桥	dian qiao	44
+电热板	dian re ban	62
+电热带	dian re dai	60
+电热管	dian re guan	66
+电热膜	dian re mo	59
+电热盘	dian re pan	64
+电热片	dian re pian	54
+电热器	dian re qi	58
+电热圈	dian re quan	57
+电热丝	dian re si	61
+电热线	dian re xian	53
+电源柜	dian yuan gui	33
+电阻箱	dian zu xiang	43
+电钻	dian zuan	23
+发热管	fa re guan	65
+发热盘	fa re pan	63
+发热芯	fa re xin	55
+干电池	gan dian chi	14
+割炬	ge ju	2
+光电池	guang dian chi	16
+光饰机	guang shi ji	26
+焊炬	han ju	3
+焊条	han tiao	1
+焊条炬割炬	han tiao ju ge ju	7
+焊锡丝	han xi si	12
+继电器	ji dian qi	50
+架线槽	jia xian cao	39
+角磨机	jiao mo ji	28
+咀焊	ju han	8
+卡座	ka zuo	42
+烙铁咀	lao tie ju	4
+烙铁头	lao tie tou	5
+锂电池	li dian chi	15
+裸电线	luo dian xian	32
+磨光机	mo guang ji	24
+抛光机	pao guang ji	27
+配电柜	pei dian gui	35
+配电盘	pei dian pan	38
+配电屏	pei dian ping	37
+配电器	pei dian qi	36
+配电箱	pei dian xiang	34
+起动器	qi dong qi	47
+钳烙铁	qian lao tie	10
+钳型表	qian xing biao	45
+熔锡炉	rong xi lu	56
+砂带机	sha dai ji	30
+砂光机	sha guang ji	25
+台接线	tai jie xian	41
+台钻	tai zuan	21
+头烙铁	tou lao tie	9
+万用表	wan yong biao	46
+蓄电池	xu dian chi	13
+座桥	zuo qiao	40
+座钻	zuo zuan	20

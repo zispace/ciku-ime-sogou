@@ -1,0 +1,210 @@
+# 词库名称: tyl产品名称词库
+# 词库分类: 其他
+# 词库描述: 公司产品名称
+# 词条样例: 红宝、氟洛菌特、浆膜风暴、强力卡星
+# 解析词数: 203
+# 解析异常: 0
+
+阿贝头孢	a bei tou bao	196
+安然	an ran	181
+佰草球净	bai cao qiu jing	132
+百痢速净	bai li su jing	14
+百球净	bai qiu jing	145
+佰威阿奇	bai wei a qi	82
+百味肥禽维他	bai wei fei qin wei ta	49
+鼻炎清	bi yan qing	72
+必足	bi zu	58
+冰蟾瘟咳康口服液	bing chan wen ke kang kou fu ye	78
+冰丹解毒散	bing dan jie du san	118
+冰莲清爽	bing lian qing shuang	55
+博抗素	bo kang su	123
+博特	bo te	139
+参莲抗菌肽	can lian kang jun tai	124
+参灵抗毒素	can ling kang du su	128
+肠安舒	chang an shu	159
+肠宝	chang bao	148
+肠毒安	chang du an	154
+肠福安	chang fu an	158
+肠复欣	chang fu xin	157
+肠福星	chang fu xing	156
+肠欣	chang xin	167
+超氟菌克	chao fu jun ke	22
+超菌	chao jun	165
+虫伊克	chong yi ke	47
+雏禽旺	chu qin wang	191
+喘必治	chuan bi zhi	86
+喘乐散	chuan le san	81
+传支解剂	chuan zhi jie ji	126
+促蛋	cu dan	53
+催肥消食素	cui fei xiao shi su	64
+达观舒林	da guan shu lin	170
+大霍康	da huo kang	172
+胆蟾万呼宁	dan chan wan hu ning	93
+蛋日升	dan ri sheng	52
+丹参瘟疫清散	dan shen wen yi qing san	105
+地归肝肾灵	di gui gan shen ling	66
+典范	dian fan	42
+碘黄金	dian huang jin	44
+电解多维	dian jie duo wei	50
+电解质	dian jie zhi	60
+貂狐貉代乳助长奶粉	diao hu hao dai ru zhu zhang nai fen	9
+貂狐貉应激灵	diao hu hao ying ji ling	20
+丁胺卡那	ding an ka na	169
+丁胺卡那注射液	ding an ka na zhu she ye	168
+痘康宁	dou kang ning	98
+多能肽	duo neng tai	129
+多效喘康	duo xiao chuan kang	17
+法能	fa neng	107
+富尔肽	fu er tai	32
+复方罗红霉素	fu fang luo hong mei su	89
+氟磷菌威	fu lin jun wei	202
+氟洛菌特	fu luo jun te	194
+氟奇	fu qi	164
+福强素	fu qiang su	180
+肝肠巨能	gan chang ju neng	65
+杆菌长泰	gan jun chang tai	183
+杆菌得必康	gan jun de bi kang	166
+杆菌速灭	gan jun su mie	184
+杆菌泰	gan jun tai	10
+杆立特	gan li te	185
+高清散	gao qing san	151
+宫乳康	gong ru kang	36
+菇糖囊灵	gu tang nang ling	113
+红宝	hong bao	197
+红弓链康	hong gong lian kang	18
+红弓链三绝	hong gong lian san jue	29
+红奇	hong qi	94
+红太阳	hong tai yang	40
+呼畅	hu chang	75
+呼毒克	hu du ke	104
+呼速利特	hu su li te	95
+呼泰	hu tai	85
+呼特加	hu te jia	90
+呼停	hu ting	77
+呼炎清	hu yan qing	76
+华农威特	hua nong wei te	199
+黄金肽	huang jin tai	99
+混感急救针	hun gan ji jiu zhen	7
+混感金方	hun gan jin fang	4
+混感康	hun gan kang	121
+佳冠红	jia guan hong	135
+加肽冰蟾瘟咳康	jia tai bing chan wen ke kang	83
+浆必新	jiang bi xin	160
+浆膜风暴	jiang mo feng bao	195
+解暑王	jie shu wang	63
+金蟾咳喘神	jin chan ke chuan shen	31
+金蟾母子康	jin chan mu zi kang	26
+金蟾五毒康	jin chan wu du kang	106
+金刚毒克	jin gang du ke	122
+金球星	jin qiu xing	137
+金丝感康	jin si gan kang	110
+金伊虫净	jin yi chong jing	35
+精华素	jing hua su	131
+绝虫金针	jue chong jin zhen	34
+绝链金针	jue lian jin zhen	5
+菌必妥	jun bi tuo	200
+菌毒痢停	jun du li ting	23
+菌毒杀	jun du sha	43
+菌毒世纪星	jun du shi ji xing	88
+菌毒先锋	jun du xian feng	155
+菌力建	jun li jian	198
+菌痢先锋	jun li xian feng	203
+菌消	jun xiao	188
+菌疫清	jun yi qing	192
+抗毒金方	kang du jin fang	117
+抗菌先锋	kang jun xian feng	201
+考福	kao fu	163
+咳喘金刚	ke chuan jin gang	16
+咳喘金针	ke chuan jin zhen	1
+咳喘速停	ke chuan su ting	15
+克毒	ke du	116
+克咳	ke ke	74
+咳乐	ke le	79
+快克	kuai ke	152
+痢毒先锋	li du xian feng	153
+痢杆见赢	li gan jian ying	190
+痢米先	li mi xian	24
+痢止	li zhi	134
+卵管康	luan guan kang	161
+卵管舒	luan guan shu	162
+卵炎清	luan yan qing	187
+麻蟾咳喘王	ma chan ke chuan wang	92
+麻蟾口服液	ma chan kou fu ye	91
+霉博脱	mei bo tuo	45
+免疫强效剂	mian yi qiang xiao ji	67
+母子安康	mu zi an kang	11
+诺红	nuo hong	21
+普快	pu kuai	149
+芪泰素	qi tai su	37
+强力卡星	qiang li ka xing	193
+强效畜禽增食灵	qiang xiao chu qin zeng shi ling	57
+强效速补	qiang xiao su bu	12
+禽宝宝	qin bao bao	182
+清凉一夏	qing liang yi xia	62
+清热大败毒散	qing re da bai du san	111
+清瘟败毒散	qing wen bai du san	103
+球败	qiu bai	140
+球迪	qiu di	141
+球帝	qiu di	142
+球舒宝	qiu shu bao	136
+球舒克	qiu shu ke	138
+球亡	qiu wang	143
+球炎净	qiu yan jing	146
+全力奇	quan li qi	41
+热毒散	re du san	27
+热毒双抗	re du shuang kang	6
+乳炎内消素	ru yan nei xiao su	2
+赛氟奇美	sai fu qi mei	96
+三黄抗毒素	san huang kang du su	102
+肾必治	shen bi zhi	71
+肾方舒	shen fang shu	68
+神剑	shen jian	100
+肾利通	shen li tong	69
+肾支特号	shen zhi te hao	119
+肾肿腹水消散	shen zhong fu shui xiao san	70
+生血素	sheng xue su	8
+速补速调	su bu su tiao	61
+速抗速益	su kang su yi	73
+泰能多效	tai neng duo xiao	38
+特感康	te gan kang	175
+特效米先	te xiao mi xian	25
+天蟾肠泰口服液	tian chan chang tai kou fu ye	150
+天蟾多糖散	tian chan duo tang san	125
+头孢金星	tou bao jin xing	173
+头孢菌克	tou bao jun ke	177
+兔必康	tu bi kang	33
+威力维他	wei li wei ta	51
+瘟毒呼喘康	wen du hu chuan kang	80
+瘟毒克	wen du ke	130
+瘟毒克星	wen du ke xing	101
+新城疫散	xin cheng yi san	97
+新克咳	xin ke ke	84
+新痢杆见赢	xin li gan jian ying	189
+新囊毒抗	xin nang du kang	112
+欣然	xin ran	115
+新速补速调	xin su bu su tiao	56
+鸭病清	ya bing qing	171
+鸭浆菌	ya jiang jun	179
+鸭疫散	ya yi san	176
+严迪	yan di	87
+炎毒咳喘林	yan du ke chuan lin	28
+演示金针	yan shi jin zhen	3
+厌食康	yan shi kang	30
+疫安宝	yi an bao	127
+疫病光	yi bing guang	39
+一次强效驱虫乳	yi ci qiang xiao qu chong ru	46
+疫尔康	yi er kang	178
+益球清	yi qiu qing	144
+益肾增蛋散	yi shen zeng dan san	59
+银黄抗毒口服液	yin huang kang du kou fu ye	109
+蝇蛆肠炎宁	ying qu chang yan ning	147
+蝇蛆净	ying qu jing	48
+原虫散	yuan chong san	133
+圆蓝正康生	yuan lan zheng kang sheng	19
+芸灵氨基维他	yun ling an ji wei ta	54
+再林	zai lin	174
+止痢金针	zhi li jin zhen	13
+植物活性多糖口服液	zhi wu huo xing duo tang kou fu ye	108
+专家门诊	zhuan jia men zhen	186
+紫芪败毒饮	zi qi bai du yin	114
+紫锥血凝素	zi zhui xue ning su	120

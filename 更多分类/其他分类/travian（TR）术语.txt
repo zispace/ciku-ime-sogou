@@ -1,0 +1,67 @@
+# 词库名称: travian（TR）术语
+# 词库分类: 其他
+# 词库描述: 偶玩TR是用的词语
+# 词条样例: 压秒、平仓、骗经验、双建、坑杀、被砸
+# 解析词数: 60
+# 解析异常: 0
+
+暗盟	an meng	24
+奥迪	ao di	7
+棒子	bang zi	34
+爆仓	bao cang	56
+倍速	bei su	12
+被砸	bei za	46
+憋拓荒	bie tuo huang	40
+藏拓荒	cang tuo huang	39
+车平	che ping	48
+打劫	da jie	9
+打绿洲	da lv zhou	14
+代管	dai guan	22
+帝骑	di qi	36
+冻结	dong jie	29
+反侦察	fan zhen cha	37
+分盟	fen meng	25
+和谐	he xie	17
+红灯	hong deng	27
+忽悠	hu you	38
+火星	huo xing	19
+间谍	jian die	23
+将军	jiang jun	35
+开村	kai cun	31
+开活动	kai huo dong	45
+坑杀	keng sha	49
+跨象限	kua xiang xian	11
+联盟税	lian meng shui	26
+漏点	lou dian	5
+轮回	lun hui	8
+埋伏	mai fu	16
+盲推	mang tui	54
+纳塔族	na ta zu	4
+农民	nong min	42
+骗经验	pian jing yan	52
+平仓	ping cang	57
+破防	po fang	3
+奇迹	qi ji	15
+人口惩罚	ren kou cheng fa	30
+日骑	ri qi	33
+扫田	sao tian	51
+申述	shen shu	13
+时产	shi chan	21
+使馆号	shi guan hao	2
+双建	shuang jian	50
+双砸	shuang za	47
+瞬建	shun jian	55
+同盟	tong meng	28
+屯兵	tun bing	10
+挖洞	wa dong	1
+乌龟	wu gui	43
+象限	xiang xian	18
+小德	xiao de	32
+协防	xie fang	53
+压秒	ya miao	58
+烟花	yan hua	6
+原点	yuan dian	20
+种地	zhong di	41
+主村	zhu cun	44
+追秒	zhui miao	59
+资源田	zi yuan tian	60

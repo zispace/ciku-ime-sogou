@@ -1,0 +1,82 @@
+# 词库名称: 精细化学品
+# 词库分类: 其他
+# 词库描述: 精细化学品
+# 词条样例: 脱毛剂、洗面奶、唇膏、烫发剂
+# 解析词数: 75
+# 解析异常: 0
+
+除草剂	chu cao ji	25
+除味剂	chu wei ji	28
+唇膏	chun gao	57
+催干剂	cui gan ji	27
+氮肥	dan fei	17
+定型水	ding xing shui	63
+动物胶	dong wu jiao	9
+发泡剂	fa pao ji	44
+发油	fa you	65
+防腐剂	fang fu ji	11
+防霉剂	fang mei ji	43
+防晒油	fang shai you	70
+防雾剂	fang wu ji	39
+铬黄	ge huang	3
+硅胶	gui jiao	50
+护发素	hu fa su	64
+护色剂	hu se ji	14
+护手霜	hu shou shuang	67
+化妆水	hua zhuang shui	73
+缓蚀剂	huan shi ji	20
+活性炭	huo xing tan	51
+钾肥	jia fei	18
+加脂剂	jia zhi ji	31
+睫毛膏	jie mao gao	53
+浸灰剂	jin hui ji	34
+浸酸剂	jin suan ji	32
+矿物胶	kuang wu jiao	7
+立德粉	li de fen	5
+磷肥	lin fei	19
+硫化剂	liu hua ji	47
+流平剂	liu ping ji	26
+眉笔	mei bi	52
+酶制剂	mei zhi ji	13
+面膜	mian mo	72
+沐浴液	mu yu ye	75
+偶联剂	ou lian ji	41
+漂白剂	piao bai ji	16
+铅白	qian bai	4
+祛臭液	qu chou ye	69
+群青	qun qing	1
+染发剂	ran fa ji	60
+软化剂	ruan hua ji	45
+润湿剂	run shi ji	29
+杀虫剂	sha chong ji	23
+杀菌剂	sha jun ji	24
+生发剂	sheng fa ji	62
+漱口水	shu kou shui	48
+钛白粉	tai bai fen	6
+烫发剂	tang fa ji	61
+剃须膏	ti xu gao	59
+填充剂	tian chong ji	42
+甜味剂	tian wei ji	10
+铁红	tie hong	2
+涂饰剂	tu shi ji	30
+脱灰剂	tuo hui ji	33
+脱毛剂	tuo mao ji	58
+脱模剂	tuo mo ji	40
+脱水剂	tuo shui ji	22
+脱脂剂	tuo zhi ji	35
+洗发精	xi fa jing	66
+洗面奶	xi mian nai	74
+洗手液	xi shou ye	68
+洗衣液	xi yi ye	36
+香皂	xiang zao	38
+牙膏	ya gao	49
+眼霜	yan shuang	71
+眼影	yan ying	55
+胭脂	yan zhi	56
+药皂	yao zao	37
+增塑剂	zeng su ji	46
+增味剂	zeng wei ji	12
+指甲油	zhi jia you	54
+植物胶	zhi wu jiao	8
+着色剂	zhuo se ji	15
+阻垢剂	zu gou ji	21

@@ -1,0 +1,179 @@
+# 词库名称: 盐业行业用语
+# 词库分类: 其他
+# 词库描述: 盐业人专用用
+# 词条样例: 维护人民身体健康、三大业务板块、加大碘盐宣传力度、纸塑包装精制硒碘盐、食品加工用盐
+# 解析词数: 172
+# 解析异常: 0
+
+保证合格碘盐供应	bao zheng he ge dian yan gong ying	164
+倍以下的罚款	bei yi xia de fa kuan	43
+本月购进	ben yue gou jin	49
+本月销售	ben yue xiao shou	48
+不符合食用盐卫生标准	bu fu he shi yong yan wei sheng biao zhun	59
+查处重大盐业违法案件	cha chu zhong da yan ye wei fa an jian	14
+查明违法事实	cha ming wei fa shi shi	2
+肠衣盐	chang yi yan	109
+处以违法所得额	chu yi wei fa suo de e	30
+促进盐业发展	cu jin yan ye fa zhan	60
+打击非法生产加工经营盐产品的活动	da ji fei fa sheng chan jia gong jing ying yan chan pin de huo dong	18
+代购代销店	dai gou dai xiao dian	46
+当事人	dang shi ren	8
+地方甲状腺肿	di fang jia zhuang xian zhong	54
+地方性克汀病	di fang xing ke ting bing	53
+低钠盐	di na yan	120
+低纳营养海藻碘盐	di na ying yang hai zao dian yan	99
+碘盐标志	dian yan biao zhi	28
+碘盐供应	dian yan gong ying	51
+碘盐加工	dian yan jia gong	52
+碘盐库存	dian yan ku cun	50
+对承运人处以违法所得倍以下的罚款	dui cheng yun ren chu yi wei fa suo de bei yi xia de fa kuan	37
+对货主处以违法运输的食盐价值倍以下的罚款	dui huo zhu chu yi wei fa yun shu de shi yan jia zhi bei yi xia de fa kuan	39
+多品种食盐	duo pin zhong shi yan	123
+多糖营养海藻碘盐	duo tang ying yang hai zao dian yan	96
+多元营养海藻碘盐	duo yuan ying yang hai zao dian yan	98
+发动群众监督	fa dong qun zhong jian du	21
+非碘食盐	fei dian shi yan	124
+非法经营食盐	fei fa jing ying shi yan	25
+非食用盐	fei shi yong yan	141
+粉碎洗涤盐	fen sui xi di yan	127
+钙强化营养盐	gai qiang hua ying yang yan	89
+甘肃省实施盐业管理条例办法	gan su sheng shi shi yan ye guan li tiao li ban fa	79
+甘肃省盐业行政管理办法	gan su sheng yan ye xing zheng guan li ban fa	78
+甘肃漳县产	gan su zhang xian chan	151
+个体工商户	ge ti gong shang hu	47
+更好地确保合格碘盐供应	geng hao de que bao he ge dian yan gong ying	160
+工业废渣废液制盐	gong ye fei zha fei ye zhi yan	56
+工业盐	gong ye yan	108
+工业用盐	gong ye yong yan	155
+规范性文件	gui fan xing wen jian	70
+国运昌隆	guo yun chang long	167
+海盐	hai yan	132
+海藻碘盐	hai zao dian yan	95
+湖北云梦产	hu bei yun meng chan	150
+胡萝卜素营养海藻碘盐	hu luo bo su ying yang hai zao dian yan	97
+湖盐	hu yan	129
+计划收购分配调拨运销储备	ji hua shou gou fen pei diao bo yun xiao chu bei	36
+加大碘盐宣传力度	jia da dian yan xuan chuan li du	161
+加大盐政稽查	jia da yan zheng ji cha	144
+加碘盐	jia dian yan	125
+加钙海藻碘营养盐	jia gai hai zao dian ying yang yan	92
+加工销售窝点	jia gong xiao shou wo dian	15
+加强盐业管理	jia qiang yan ye guan li	61
+加硒海藻碘营养盐	jia xi hai zao dian ying yang yan	94
+加锌海藻碘营养盐	jia xin hai zao dian ying yang yan	93
+坚持食盐专营	jian chi shi yan zhuan ying	169
+简易程序	jian yi cheng xu	66
+将不符合食盐标准的盐产品当作食盐销售	jiang bu fu he shi yan biao zhun de yan chan pin dang zuo shi yan xiao shou	41
+将非食用盐作为食盐销售	jiang fei shi yong yan zuo wei shi yan xiao shou	42
+进行现场勘察	jin xing xian chang kan cha	5
+井矿盐	jing kuang yan	131
+精细化	jing xi hua	35
+精制盐	jing zhi yan	126
+纠正盐业违法行为	jiu zheng yan ye wei fa xing wei	27
+举报盐业违法行为	ju bao yan ye wei fa xing wei	20
+可以并处违法购进的食盐价值	ke yi bing chu wei fa gou jin de shi yan jia zhi	44
+利国利民	li guo li min	158
+联查联防活动	lian cha lian fang huo dong	17
+卤水	lu shui	133
+螺旋藻盐	luo xuan zao yan	117
+没收非法财物	mo shou fei fa cai wu	68
+没收违法购进的食盐	mo shou wei fa gou jin de shi yan	45
+没收违法所得	mo shou wei fa suo de	69
+酿造盐	niang zao yan	114
+泡菜盐	pao cai yan	112
+培养信息人	pei yang xin xi ren	13
+平衡营养海藻碘盐	ping heng ying yang hai zao dian yan	100
+其他工业用盐	qi ta gong ye yong yan	103
+强化营养盐	qiang hua ying yang yan	122
+青海产	qing hai chan	152
+青海产粉硒碘盐	qing hai chan fen xi dian yan	147
+取缔和打击违法	qu di he da ji wei fa	16
+日晒盐	ri shai yan	153
+融雪盐	rong xue yan	104
+乳白包装精制硒	ru bai bao zhuang jing zhi xi	145
+乳白精硒碘盐	ru bai jing xi dian yan	88
+入村入户入人心	ru cun ru hu ru ren xin	137
+入户调查	ru hu diao cha	85
+三大业务板块	san da ye wu ban kuai	162
+三进四入	san jin si ru	138
+擅自运销购进原盐加工盐液体盐	shan zi yun xiao gou jin yuan yan jia gong yan ye ti yan	32
+擅自制定食盐价格的	shan zi zhi ding shi yan jia ge de	62
+涉盐违法案件	she yan wei fa an jian	83
+食品加工用盐	shi pin jia gong yong yan	154
+实施碘盐供应目标管理责任制	shi shi dian yan gong ying mu biao guan li ze ren zhi	29
+实现消除碘缺乏病目标	shi xian xiao chu dian que fa bing mu biao	134
+食盐合格碘盐	shi yan he ge dian yan	170
+食盐加碘消除碘缺乏病	shi yan jia dian xiao chu dian que fa bing	135
+食盐加碘消除碘缺乏危害管理条例	shi yan jia dian xiao chu dian que fa wei hai guan li tiao li	80
+食盐价格管理办法	shi yan jia ge guan li ban fa	81
+食盐经营者	shi yan jing ying zhe	63
+食盐零售价格	shi yan ling shou jia ge	65
+食盐批发价格	shi yan pi fa jia ge	64
+食盐批发许可证	shi yan pi fa xu ke zheng	73
+食盐专营	shi yan zhuan ying	159
+食用盐食盐	shi yong yan shi yan	128
+受理和查处盐业违法案件	shou li he cha chu yan ye wei fa an jian	19
+水处理用盐	shui chu li yong yan	105
+四川久大产	si chuan jiu da chan	149
+私盐劣质盐无碘盐	si yan lie zhi yan wu dian yan	26
+私盐劣质盐无碘盐非碘盐	si yan lie zhi yan wu dian yan fei dian yan	142
+天然卤水	tian ran lu shui	130
+调味盐	tiao wei yan	121
+铁强化营养盐	tie qiang hua ying yang yan	91
+铁锌钙精制碘盐	tie xin gai jing zhi dian yan	148
+土盐	tu yan	58
+为保护公民身体健康	wei bao hu gong min shen ti jian kang	23
+违法购进数量	wei fa gou jin shu liang	31
+违反国家盐业有关规定	wei fan guo jia yan ye you guan gui ding	24
+维护人民身体健康	wei hu ren min shen ti jian kang	163
+维护社会主义市场净济秩序	wei hu she hui zhu yi shi chang jing ji zhi xu	22
+味精盐	wei jing yan	119
+为消除碘缺乏危害	wei xiao chu dian que fa wei hai	55
+稳定食盐市场	wen ding shi yan shi chang	168
+无食盐准运证托运或者自运食盐	wu shi yan zhun yun zheng tuo yun huo zhe zi yun shi yan	40
+硒碘化	xi dian hua	34
+下乡送销	xia xiang song xiao	86
+现场记录	xian chang ji lu	3
+小包装食盐	xiao bao zhuang shi yan	146
+消除碘缺乏病	xiao chu dian que fa bing	171
+小袋化	xiao dai hua	33
+硝盐	xiao yan	57
+锌强化营养盐	xin qiang hua ying yang yan	90
+型盐	xing yan	102
+行政处罚备案	xing zheng chu fa bei an	76
+行政执法程序	xing zheng zhi fa cheng xu	74
+行政执法证件	xing zheng zhi fa zheng jian	11
+畜牧盐	xu mu yan	110
+雪花盐	xue hua yan	116
+询问笔录	xun wen bi lu	6
+严厉打击私盐返销活动	yan li da ji si yan fan xiao huo dong	143
+盐业法规政策	yan ye fa gui zheng ce	71
+盐业管理条例	yan ye guan li tiao li	136
+盐业行业	yan ye hang ye	172
+盐业违法案件	yan ye wei fa an jian	84
+盐业违法案件简易程序处罚决定书	yan ye wei fa an jian jian yi cheng xu chu fa jue ding shu	9
+盐业违法案件立案呈批表	yan ye wei fa an jian li an cheng pi biao	7
+盐业违法案件行政处罚事先告知书	yan ye wei fa an jian xing zheng chu fa shi xian gao zhi shu	1
+盐业违法行为责令改正书	yan ye wei fa xing wei ze ling gai zheng shu	10
+盐业兴旺	yan ye xing wang	166
+盐业执法人员职业道德	yan ye zhi fa ren yuan zhi ye dao de	72
+盐藻粉	yan zao fen	101
+盐政稽查	yan zheng ji cha	139
+盐政宣传	yan zheng xuan chuan	140
+盐政执法查没盐销售管理暂行办法	yan zheng zhi fa cha mei yan xiao shou guan li zan xing ban fa	77
+盐政执法人员的学习和培训	yan zheng zhi fa ren yuan de xue xi he pei xun	12
+腌制盐	yan zhi yan	113
+液体盐	ye ti yan	106
+一般程序	yi ban cheng xu	67
+依法给予行政处罚	yi fa gei yu xing zheng chu fa	38
+渔业用盐	yu ye yong yan	111
+鱼籽盐	yu zi yan	115
+执法过错	zhi fa guo cuo	75
+制碱工业用盐	zhi jian gong ye yong yan	107
+纸塑包装精制硒碘盐	zhi su bao zhuang jing zhi xi dian yan	157
+纸塑精硒碘盐	zhi su jing xi dian yan	87
+制作勘查笔录	zhi zuo kan cha bi lu	4
+中盐第二步发展战略	zhong yan di er bu fa zhan zhan lue	165
+中盐甘肃省盐业集团股份有限公司秦安县批发部	zhong yan gan su sheng yan ye ji tuan gu fen you xian gong si qin an xian pi fa bu	156
+竹盐	zhu yan	118
+最高人民检察院关于办理非法经营食盐刑事案件具体应用法律若干问题的解释	zui gao ren min jian cha yuan guan yu ban li fei fa jing ying shi yan xing shi an jian ju ti ying yong fa lv ruo gan wen ti de jie shi	82

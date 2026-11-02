@@ -1,0 +1,139 @@
+# 词库名称: 颜文字喏
+# 词库分类: 其它
+# 词库描述: 可爱的颜文字~~
+# 词条样例: 唉唷唷、抱抱爻、包在我身上、吃我一鞭、瘪嘴、鄙视你
+# 解析词数: 132
+# 解析异常: 0
+
+哎哟哟	ai yo yo	132
+唉唷唷	ai yo yo	131
+拜托啦人	bai tuo la ren	130
+抱抱	bao bao	128
+抱抱爻	bao bao yao	129
+包在我身上	bao zai wo shen shang	127
+鄙视你	bi shi ni	122
+辫子	bian zi	125
+瘪嘴	bie zui	123
+冰天雪地掩面泪奔	bing tian xue di yan mian lei ben	72
+啵啵	bo bo	121
+不懂	bu dong	120
+不满	bu man	118
+不是我干的	bu shi wo gan de	117
+不屑	bu xie	116
+不要	bu yao	115
+擦眼泪	ca yan lei	111
+惨了	can le	114
+吃我一鞭	chi wo yi bian	124
+吃药	chi yao	110
+冲出皿	chong chu min	109
+抽泣	chou qi	35
+臭蚊子	chou wen zi	102
+穿墙过去	chuan qiang guo qu	108
+淡定	dan ding	105
+当然	dang ran	104
+刀疤	dao ba	103
+等等我我我	deng deng wo wo wo	101
+嘟嘴	du zui	99
+对不起	dui bu qi	100
+呃被发现了	e bei fa xian le	126
+飞吻	fei wen	98
+分裂	fen lie	96
+乀乀去去去	fu fu qu qu qu	45
+复活	fu huo	93
+干杯	gan bei	91
+跟你说厚	gen ni shuo hou	90
+鼓掌	gu zhang	89
+鼓掌鼓掌	gu zhang gu zhang	88
+咳咳	hai hai	75
+含泪挥手帕	han lei hui shou pa	82
+好吧	hao ba	87
+好香	hao xiang	17
+好主意	hao zhu yi	86
+呼幸好幸好	hu xing hao xing hao	11
+欢迎	huan ying	83
+幻影术	huan ying shu	94
+挥手帕	hui shou pa	81
+击掌人	ji zhang ren	79
+啾啾	jiu jiu	47
+举手	ju shou	78
+举手投降	ju shou tou xiang	27
+看好你哦	kan hao ni o	77
+靠什么东西	kao shen me dong xi	40
+苦恼	ku nao	73
+来啊挑衅	lai a tiao xin	30
+冷笑	leng xiao	71
+楞住	leng zhu	70
+脸红掩面	lian hong yan mian	69
+列队	lie dui	68
+铃铃铃	ling ling ling	57
+没办法	mei ban fa	67
+媚眼	mei yan	66
+咪咪人	mi mi ren	63
+秘密一一	mi mi yi yi	62
+咩哈哈哈哈	mie ha ha ha ha	65
+蔑视	mie shi	64
+皿皿	min min	15
+皿哪里跑	min na li pao	58
+命苦	ming ku	61
+摸摸头	mo mo tou	60
+你给我回来	ni gei wo hui lai	2
+你回来啦	ni hui lai la	55
+怕怕爻	pa pa yao	53
+拍桌狂笑	pai zhuo kuang xiao	54
+起床	qi chuang	52
+起床啦	qi chuang la	50
+期待	qi dai	49
+亲亲	qin qin	48
+去去去	qu qu qu	46
+去下厕厕	qu xia ce ce	24
+人击掌	ren ji zhang	80
+撒花	sa hua	43
+彡彡衰	san san shuai	37
+伤心	shang xin	42
+神啊	shen a	41
+是不是你	shi bu shi ni	56
+石化	shi hua	39
+失落	shi luo	38
+手指戳戳	shou zhi chuo chuo	106
+手肘戳戳	shou zhou chuo chuo	107
+死亡中	si wang zhong	36
+讨厌啦	tao yan la	34
+陶醉	tao zui	33
+天旋地转	tian xuan di zhuan	32
+天助我也彡	tian zhu wo ye san	31
+同意	tong yi	29
+偷看	tou kan	28
+凸艹皿艹	tu ao min ao	113
+凸皿	tu min	112
+凸皿靠	tu min kao	76
+推推起床啦	tui tui qi chuang la	51
+拖走	tuo zou	26
+卍超强风扇吹	wan chao qiang feng shan chui	97
+万岁	wan sui	25
+罒皿罒	wang min wang	59
+罒罒	wang wang	85
+围观	wei guan	23
+我不看	wo bu kan	119
+我错了	wo cuo le	22
+我回来啦	wo hui lai la	21
+我来了	wo lai le	20
+握拳	wo quan	19
+我忍	wo ren	44
+无敌影分身	wu di ying fen shen	95
+无力扶墙壁	wu li fu qiang bi	92
+无奈	wu nai	18
+呜呜呜	wu wu wu	74
+享受	xiang shou	16
+消失	xiao shi	14
+小新	xiao xin	13
+邪恶	xie e	12
+心神不宁	xin shen bu ning	10
+欣慰	xin wei	9
+一畏罪自杀	yi wei zui zi sha	1
+一一	yi yi	84
+哟西	yo xi	6
+有了	you le	8
+有人吗	you ren ma	7
+糟糕	zao gao	5
+炸弹	zha dan	4
+振奋	zhen fen	3

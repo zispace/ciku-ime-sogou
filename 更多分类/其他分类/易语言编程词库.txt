@@ -1,0 +1,226 @@
+# 词库名称: 易语言编程词库
+# 词库分类: 其他
+# 词库描述: 易语言编程词库，是我在使用过程中易语言自动保存好的。有需要的下，觉得少的请加。
+# 词条样例: 汉字、成员、程序集、字节、整数
+# 解析词数: 219
+# 解析异常: 0
+
+按钮类型	an niu lei xing	132
+帮助	bang zhu	167
+报表	bao biao	186
+报表组件	bao biao zu jian	185
+被加密文本	bei jia mi wen ben	115
+本地存放地址	ben di cun fang di zhi	149
+边框	bian kuang	172
+变量	bian liang	210
+编码	bian ma	10
+标签	biao qian	174
+标题	biao ti	173
+参数	can shu	212
+参数信息	can shu xin xi	16
+操作类型	cao zuo lei xing	8
+插入位置	cha ru wei zhi	14
+查找记录	cha zhao ji lu	45
+长度	chang du	48
+常量	chang liang	207
+长整数	chang zheng shu	200
+程序	cheng xu	217
+程序集	cheng xu ji	214
+程序集变量	cheng xu ji bian liang	209
+成员	cheng yuan	215
+尺寸	chi cun	179
+初始化	chu shi hua	139
+初始透明度	chu shi tou ming du	146
+创建圆角窗口	chuang jian yuan jiao chuang kou	104
+创建圆角矩形区域	chuang jian yuan jiao ju xing qu yu	111
+窗口	chuang kou	188
+窗口标题	chuang kou biao ti	129
+窗口程序集	chuang kou cheng xu ji	118
+窗口句柄	chuang kou ju bing	142
+窗口透明载入	chuang kou tou ming zai ru	148
+窗口状态控制	chuang kou zhuang tai kong zhi	44
+窗口组件	chuang kou zu jian	187
+垂直刻度	chui zhi ke du	34
+次数	ci shu	47
+待编码数据	dai bian ma shu ju	12
+当前版本	dang qian ban ben	91
+当前进程句柄	dang qian jin cheng ju bing	154
+道具时间	dao ju shi jian	67
+登陆辅助程序集	deng lu fu zhu cheng xu ji	11
+电脑	dian nao	161
+读内存文本	du nei cun wen ben	42
+读内存整数	du nei cun zheng shu	41
+读文本型内存	du wen ben xing nei cun	50
+读整数内存	du zheng shu nei cun	75
+读整数型内存	du zheng shu xing nei cun	52
+读字节集内存	du zi jie ji nei cun	73
+短整数	duan zheng shu	202
+对象	dui xiang	5
+额外信息	e wai xin xi	68
+发射上	fa she shang	65
+发射下	fa she xia	66
+方法	fang fa	138
+高度	gao du	175
+更新	geng xin	96
+更新配置文件地址	geng xin pei zhi wen jian di zhi	95
+更新文件下载目录	geng xin wen jian xia zai mu lu	94
+公共模数	gong gong mo shu	119
+关闭进程句柄	guan bi jin cheng ju bing	51
+关闭句柄	guan bi ju bing	72
+汉字	han zi	218
+号码	hao ma	136
+画的种类	hua de zhong lei	60
+计次	ji ci	164
+积分	ji fen	19
+机器码	ji qi ma	126
+计数	ji shu	165
+计算	ji suan	163
+计算机	ji suan ji	162
+计算注册码	ji suan zhu ce ma	122
+加密次数	jia mi ci shu	114
+加密结果	jia mi jie guo	87
+加密文本	jia mi wen ben	116
+检测是否注册了软件	jian ce shi fou zhu ce le ruan jian	121
+结果	jie guo	117
+接口程序集	jie kou cheng xu ji	141
+结束	jie shu	58
+结束坐标	jie shu zuo biao	57
+进程句柄	jin cheng ju bing	79
+进程名	jin cheng ming	88
+句柄	ju bing	49
+开始坐标	kai shi zuo biao	59
+宽度	kuan du	176
+临时	lin shi	35
+临时子程序	lin shi zi cheng xu	153
+零	ling	23
+逻辑值	luo ji zhi	196
+猫	mao	78
+每次递增数量	mei ci di zeng shu liang	144
+枚举进程	mei ju jin cheng	38
+枚举子程序	mei ju zi cheng xu	90
+名称	ming cheng	178
+命令	ming ling	27
+默认按钮	mo ren an niu	131
+目录	mu lu	182
+判断胜者	pan duan sheng zhe	17
+判断是否结束	pan duan shi fou jie shu	18
+判断谁赢	pan duan shui ying	20
+皮肤	pi fu	69
+启动	qi dong	13
+启动窗口程序集	qi dong chuang kou cheng xu ji	86
+启动窗口创建完毕	qi dong chuang kou chuang jian wan bi	3
+启动子程序	qi dong zi cheng xu	24
+起始读取位置	qi shi du qu wei zhi	81
+起始写出位置	qi shi xie chu wei zhi	83
+强行聊天被选择	qiang xing liao tian bei xuan ze	2
+取剪贴板位图	qu jian tie ban wei tu	61
+取进程	qu jin cheng	89
+取进程句柄	qu jin cheng ju bing	71
+取已登陆	qu yi deng lu	4
+全局变量	quan ju bian liang	208
+日期时间	ri qi shi jian	195
+如何结束信息框	ru he jie shu xin xi kuang	130
+软件注册	ruan jian zhu ce	124
+三精度小数型	san jing du xiao shu xing	25
+删除自身	shan chu zi shen	15
+设置窗口信息	she zhi chuang kou xin xi	105
+生成随机颜色	sheng cheng sui ji yan se	152
+生成图片	sheng cheng tu pian	7
+声音	sheng yin	204
+识别文本	shi bie wen ben	70
+释放资源	shi fang zi yuan	6
+是否强制更新	shi fou qiang zhi geng xin	93
+是否显示说明信息	shi fou xian shi shuo ming xin xi	140
+是否在线	shi fou zai xian	137
+事件	shi jian	180
+十六进制到十进制	shi liu jin zhi dao shi jin zhi	9
+十六进制地址	shi liu jin zhi di zhi	54
+石头剪刀布	shi tou jian dao bu	21
+鼠标锁定	shu biao suo ding	39
+输出字节文本	shu chu zi jie wen ben	113
+数据集	shu ju ji	189
+数据库	shu ju ku	157
+数据类型	shu ju lei xing	216
+数目	shu mu	160
+属性	shu xing	181
+数值	shu zhi	197
+耍人次数	shua ren ci shu	84
+双精度小数	shuang jing du xiao shu	198
+私钥文本	si yao wen ben	120
+索引	suo yin	156
+提升进程权限	ti sheng jin cheng quan xian	43
+提示信息	ti shi xin xi	134
+透明窗口	tou ming chuang kou	112
+透明窗口的句柄	tou ming chuang kou de ju bing	109
+透明窗口或组件的句柄	tou ming chuang kou huo zu jian de ju bing	107
+透明度	tou ming du	147
+透明方式	tou ming fang shi	106
+图标	tu biao	169
+图标类型	tu biao lei xing	133
+图片	tu pian	205
+网卡	wang ka	31
+网卡信息	wang ka xin xi	28
+位置	wei zhi	168
+文本	wen ben	194
+文件	wen jian	183
+文件尺寸	wen jian chi cun	63
+文件地址	wen jian di zhi	150
+文件号	wen jian hao	159
+无限多开被选择	wu xian duo kai bei xuan ze	1
+系统	xi tong	190
+下载文件	xia zai wen jian	151
+小烦自我删除	xiao fan zi wo shan chu	26
+销毁	xiao hui	33
+小数	xiao shu	199
+写表头	xie biao tou	46
+写出内容	xie chu nei rong	82
+写内存	xie nei cun	80
+写文本型内存	xie wen ben xing nei cun	55
+写整数内存	xie zheng shu nei cun	74
+写整数型内存	xie zheng shu xing nei cun	53
+写字节集内存	xie zi jie ji nei cun	76
+信息	xin xi	166
+信息框提示	xin xi kuang ti shi	135
+延迟	yan chi	143
+颜色	yan se	171
+颜色值	yan se zhi	108
+易语言	yi yu yan	155
+音乐	yin yue	170
+硬盘	ying pan	32
+硬盘信息	ying pan xin xi	30
+硬盘序号	ying pan xu hao	29
+用户输入的注册码	yong hu shu ru de zhu ce ma	123
+右	you	64
+右键对象标示	you jian dui xiang biao shi	85
+右下横坐标	you xia heng zuo biao	100
+右下纵坐标	you xia zong zuo biao	99
+预减	yu jian	22
+余弦值	yu xian zhi	36
+圆角窗口句柄	yuan jiao chuang kou ju bing	103
+圆角矩形区域句柄	yuan jiao ju xing qu yu ju bing	102
+圆角椭圆的高	yuan jiao tuo yuan de gao	97
+圆角椭圆的宽	yuan jiao tuo yuan de kuan	98
+在画吗	zai hua ma	56
+暂存图片	zan cun tu pian	62
+整数	zheng shu	201
+正弦值	zheng xian zhi	37
+指针	zhi zhen	192
+中国	zhong guo	219
+注册成功后载入的窗口	zhu ce cheng gong hou zai ru de chuang kou	127
+注册码	zhu ce ma	125
+注册软件	zhu ce ruan jian	128
+状态	zhuang tai	40
+子程序	zi cheng xu	213
+子程序参数	zi cheng xu can shu	211
+子程序指针	zi cheng xu zhi zhen	191
+字段	zi duan	158
+字节	zi jie	203
+字节集	zi jie ji	193
+字体	zi ti	184
+资源	zi yuan	206
+纵向位置	zong xiang wei zhi	77
+最新版本	zui xin ban ben	92
+最终透明度	zui zhong tou ming du	145
+坐标	zuo biao	177
+左上横坐标	zuo shang heng zuo biao	110
+左上纵坐标	zuo shang zong zuo biao	101

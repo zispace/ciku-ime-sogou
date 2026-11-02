@@ -1,0 +1,161 @@
+# 词库名称: 杭州话搜集
+# 词库分类: 其他
+# 词库描述: 搜集的杭州话
+# 词条样例: 一些些、特为、吃力、糊里达拉、造话
+# 解析词数: 154
+# 解析异常: 0
+
+阿弟	a di	34
+阿哥	a ge	35
+阿姐	a jie	33
+阿六头	a liu tou	4
+阿妹	a mei	32
+癌子	ai zi	89
+奥扫	ao sao	66
+败家女	bai jia nv	5
+棒儿糖	bang er tang	43
+背时鬼	bei shi gui	12
+鼻头乌	bi tou wu	93
+鞭三饭	bian san fan	95
+表背	biao bei	13
+表寿	biao shou	87
+表厌	biao yan	86
+别苗头	bie miao tou	153
+冰冰硬	bing bing ying	104
+菜蔬	cai shu	92
+辰光	chen guang	123
+赤膊	chi bo	131
+吃不落	chi bu luo	148
+吃茶	chi cha	28
+吃古	chi gu	65
+吃力	chi li	145
+吃相	chi xiang	152
+抽斗	chou dou	135
+搭牢	da lao	82
+打月	da yue	27
+袋儿	dai er	15
+滴滴绿	di di lv	53
+滴卤儿	di lu er	99
+滴绿	di lv	54
+定胜糕	ding sheng gao	25
+冻色的	dong se de	22
+肚皮杂	du pi za	70
+毒头	du tou	151
+发眼	fa yan	138
+发靥	fa ye	139
+肥拖拖	fei tuo tuo	17
+疯七疯八	feng qi feng ba	61
+风相	feng xiang	105
+搞七捻三	gao qi nian san	60
+高头	gao tou	137
+个毛	ge mao	118
+个是	ge shi	6
+跟早	gen zao	91
+光青滴绿	guang qing di lv	52
+哈了头	ha le tou	72
+哈色	ha se	73
+孩儿巷	hai er xiang	42
+杭儿风	hang er feng	40
+好滴哎	hao di ai	10
+河坊街	he fang jie	24
+糊里达拉	hu li da la	142
+花头筋	hua tou jin	20
+慌兮兮	huang xi xi	74
+活孙	huo sun	29
+记牢	ji lao	21
+家家	jia jia	9
+贱儿饭	jian er fan	154
+接个	jie ge	107
+接个套	jie ge tao	109
+接爪儿	jie zhua er	16
+劲道	jin dao	19
+就嘎	jiu ga	11
+旧年子	jiu nian zi	121
+拷你	kao ni	2
+靠色	kao se	75
+空牢牢	kong lao lao	101
+口流水	kou liu shui	59
+哭作毛	ku zuo mao	63
+筷儿	kuai er	113
+困高	kun gao	144
+蜡黄	la huang	49
+蜡蜡黄	la la huang	48
+赖赖湿	lai lai shi	140
+老倌	lao guan	127
+弄堂	long tang	133
+落雪	luo xue	124
+落雨	luo yu	125
+绿莹莹	lv ying ying	55
+毛好	mao hao	88
+毛康	mao kang	31
+门早	men zao	71
+明早	ming zao	90
+墨彻铁黑	mo che tie hei	51
+墨黑	mo hei	58
+墨墨黑	mo mo hei	141
+木老老	mu lao lao	100
+姆妈	mu ma	126
+木头	mu tou	77
+木西斯	mu xi si	76
+男人家	nan ren jia	38
+闹架儿	nao jia er	64
+脑西	nao xi	83
+泥心	ni xin	7
+捏色的	nie se de	39
+弄不灵清	nong bu ling qing	106
+耨耨	nou nou	78
+女人家	nv ren jia	37
+欧七欧八	ou qi ou ba	62
+瓢羹儿	piao geng er	112
+芡儿粉	qian er fen	45
+跷拐儿	qiao guai er	129
+敲竹杠	qiao zhu gang	26
+情事儿	qing shi er	143
+撒西	sa xi	102
+扫窝	sao wo	14
+色个套	se ge tao	108
+色克	se ke	50
+色早	se zao	79
+沙核桃	sha he tao	132
+杀猪	sha zhu	150
+上毛	shang mao	120
+上毛子	shang mao zi	119
+时光	shi guang	122
+食积	shi ji	1
+失撇	shi pie	96
+酸户头	suan hu tou	98
+索儿	suo er	111
+特为	te wei	147
+天井	tian jing	134
+筒儿面	tong er mian	41
+头棒	tou bang	97
+头颈	tou jing	18
+头毛	tou mao	117
+托儿所	tuo er suo	44
+为撒	wei sa	81
+乌珠	wu zhu	130
+西斯	xi si	67
+下底	xia di	30
+下毛	xia mao	116
+下作	xia zuo	69
+小伯伯	xiao bo bo	36
+笑色	xiao se	80
+消闲果儿	xiao xian guo er	110
+小伢儿	xiao ya er	115
+信义坊	xin yi fang	23
+宣你	xuan ni	3
+雪白	xue bai	47
+血沥大红	xue li da hong	56
+雪雪白	xue xue bai	46
+血血红	xue xue hong	57
+鸭儿	ya er	94
+伢儿	ya er	114
+呀一	ya yi	8
+一些些	yi xie xie	149
+用场	yong chang	103
+有数张	you shu zhang	146
+杂啦	za la	85
+造话	zao hua	136
+则萨拉	ze sa la	84
+贼骨头	zei gu tou	128
+罪古	zui gu	68

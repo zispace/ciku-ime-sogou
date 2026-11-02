@@ -1,0 +1,132 @@
+# 词库名称: 互联网电子商务常用词汇
+# 词库分类: 其他
+# 词库描述: 根据互联网电子商务常用词汇整理而成，希望大家不断完善，让更多的朋友使用。我为人人，人人为我！
+# 词条样例: 虚拟空间、隐私、共享软件、在线翻译、发布会
+# 解析词数: 125
+# 解析异常: 0
+
+办事处	ban shi chu	6
+壁纸	bi zhi	54
+博客	bo ke	118
+诚信会员	cheng xin hui yuan	40
+代理商	dai li shang	12
+登录帐户	deng lu zhang hu	43
+地域分布	di yu fen bu	14
+点击付费	dian ji fu fei	99
+电脑	dian nao	113
+电子商务	dian zi shang wu	123
+动态	dong tai	107
+动态空间	dong tai kong jian	106
+多元化营销	duo yuan hua ying xiao	50
+恶搞	e gao	19
+发布会	fa bu hui	33
+访问统计	fang wen tong ji	16
+风投	feng tou	28
+风险投资	feng xian tou zi	27
+高峰论坛	gao feng lun tan	87
+搞笑	gao xiao	20
+格式	ge shi	47
+共享软件	gong xiang ruan jian	63
+关键词	guan jian ci	101
+关键词搜索	guan jian ci sou suo	69
+国际域名	guo ji yu ming	104
+国内外	guo nei wai	38
+国内外贸易	guo nei wai mao yi	37
+国内域名	guo nei yu ming	103
+海内外	hai nei wai	39
+行业软件	hang ye ruan jian	60
+呼叫付费	hu jiao fu fei	98
+互联网	hu lian wang	125
+互联网络	hu lian wang luo	124
+华北大区	hua bei da qu	8
+华东大区	hua dong da qu	10
+华南大区	hua nan da qu	9
+会议	hui yi	89
+激情视频	ji qing shi pin	21
+激情偷拍	ji qing tou pai	22
+计算机	ji suan ji	112
+建网站	jian wang zhan	119
+建站	jian zhan	120
+静态空间	jing tai kong jian	105
+客服	ke fu	77
+客服人员	ke fu ren yuan	76
+客户管理系统	ke hu guan li xi tong	61
+客商	ke shang	35
+口水战	kou shui zhan	29
+历史记录	li shi ji lu	17
+聊天	liao tian	93
+聊天记录	liao tian ji lu	18
+流量统计	liu liang tong ji	15
+密码	mi ma	80
+面板	mian ban	57
+免费电影	mian fei dian ying	67
+免费软件	mian fei ruan jian	62
+免费邮箱	mian fei you xiang	42
+排名	pai ming	100
+屏幕保护	ping mu bao hu	55
+企业产品	qi ye chan pin	72
+企业简介	qi ye jian jie	75
+企业介绍	qi ye jie shao	74
+企业荣誉	qi ye rong yu	73
+企业文化	qi ye wen hua	90
+抢注	qiang zhu	102
+渠道	qu dao	11
+渠道经理	qu dao jing li	4
+渠道总监	qu dao zong jian	3
+热门词	re men ci	71
+软件	ruan jian	116
+软件下载	ruan jian xia zai	64
+三维展示	san wei zhan shi	58
+商人	shang ren	34
+烧钱	shao qian	25
+视频广告	shi pin guang gao	96
+视频展示	shi pin zhan shi	59
+首席执行官	shou xi zhi xing guan	5
+搜索引擎	sou suo yin qing	70
+天使投资人	tian shi tou zi ren	26
+偷拍	tou pai	23
+团队	tuan dui	92
+外贸	wai mao	36
+忘记密码	wang ji mi ma	79
+网络技术	wang luo ji shu	117
+网络连接	wang luo lian jie	49
+网络新贵	wang luo xin gui	24
+网络营销	wang luo ying xiao	122
+网页链接	wang ye lian jie	48
+网页优化	wang ye you hua	45
+网站	wang zhan	121
+网站计数器	wang zhan ji shu qi	13
+网站排名	wang zhan pai ming	44
+威客	wei ke	53
+无限量	wu xian liang	41
+西北大区	xi bei da qu	7
+下载	xia zai	66
+下载软件	xia zai ruan jian	65
+销售渠道	xiao shou qu dao	1
+销售总监	xiao shou zong jian	2
+心态	xin tai	91
+新闻聚合物	xin wen ju he wu	46
+虚拟空间	xu ni kong jian	110
+虚拟主机	xu ni zhu ji	111
+意见反馈	yi jian fan kui	78
+隐私	yin si	85
+营销方式	ying xiao fang shi	32
+营销工具	ying xiao gong ju	114
+营销观察	ying xiao guan cha	30
+营销会议	ying xiao hui yi	88
+营销软件	ying xiao ruan jian	115
+营销手段	ying xiao shou duan	31
+域名	yu ming	109
+在线	zai xian	97
+在线辞典	zai xian ci dian	51
+在线电影	zai xian dian ying	68
+在线翻译	zai xian fan yi	52
+在线沟通	zai xian gou tong	94
+在线广告	zai xian guang gao	95
+帐号	zhang hao	84
+帐号名	zhang hao ming	82
+帐户	zhang hu	83
+帐户名	zhang hu ming	81
+指向	zhi xiang	108
+主持人	zhu chi ren	86
+桌面	zhuo mian	56

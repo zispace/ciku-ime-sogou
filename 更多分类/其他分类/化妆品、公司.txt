@@ -1,0 +1,71 @@
+# 词库名称: 化妆品、公司
+# 词库分类: 其他
+# 词库描述: 我喜欢
+# 词条样例: 莹鑫、快瘦美、大正、嫣然、佳美
+# 解析词数: 64
+# 解析异常: 0
+
+艾迪雅	ai di ya	32
+安婕妤	an jie yu	11
+白芙素	bai fu su	25
+宝坤	bao kun	44
+博鑫	bo xin	53
+博信	bo xin	54
+成元	cheng yuan	4
+诚源盛	cheng yuan sheng	52
+创美时	chuang mei shi	3
+大正	da zheng	55
+狄菲尔	di fei er	33
+东卫	dong wei	38
+芳美	fang mei	17
+菲莎妮丝	fei sha ni si	10
+丰采	feng cai	37
+芙美泉	fu mei quan	6
+干洗脸	gan xi lian	50
+格林缇	ge lin ti	8
+海鑫	hai xin	61
+红色金典	hong se jin dian	63
+华美之春	hua mei zhi chun	62
+环亚	huan ya	19
+会捷	hui jie	28
+慧杰	hui jie	29
+卉语	hui yu	45
+佳美	jia mei	46
+佳伊	jia yi	35
+科莲	ke lian	2
+快瘦美	kuai shou mei	57
+莱特妮丝	lai te ni si	15
+利好悦	li hao yue	47
+绿嫩	lv nen	22
+美肤宝	mei fu bao	18
+美时美刻	mei shi mei ke	14
+梦源	meng yuan	40
+楠圣菲	nan sheng fei	51
+琦草	qi cao	5
+生隆	sheng long	20
+世纪春天	shi ji chun tian	16
+世纪正方	shi ji zheng fang	39
+水芙蓉	shui fu rong	27
+顺佳	shun jia	26
+苏氏	su shi	36
+天妮	tian ni	43
+威克特	wei ke te	34
+唯美真	wei mei zhen	21
+五福隆	wu fu long	41
+翔泰	xiang tai	31
+昕科	xin ke	56
+新月	xin yue	24
+星晨伊坊	xing chen yi fang	42
+秀媛堂	xiu yuan tang	13
+雪美姬	xue mei ji	12
+雅格丽白	ya ge li bai	9
+颜寇	yan kou	48
+嫣然	yan ran	49
+伊蒙	yi meng	23
+莹鑫	ying xin	64
+宇泽	yu ze	30
+源美	yuan mei	59
+正隆	zheng long	1
+正旭	zheng xu	60
+植美村	zhi mei cun	7
+中美	zhong mei	58

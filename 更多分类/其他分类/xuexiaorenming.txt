@@ -1,0 +1,176 @@
+# 词库名称: xuexiaorenming
+# 词库分类: 其他
+# 词库描述: xuexiao renming
+# 词条样例: 张太吉、郭迎光、安红星、刘红升、刘琚珉
+# 解析词数: 169
+# 解析异常: 0
+
+安红星	an hong xing	163
+常立明	chang li ming	127
+陈长青	chen chang qing	23
+陈莎莎	chen sha sha	126
+陈顺心	chen shun xin	27
+陈霞	chen xia	99
+陈圆圆	chen yuan yuan	63
+陈月清	chen yue qing	129
+程娟	cheng juan	162
+程西方	cheng xi fang	22
+崔东亮	cui dong liang	161
+崔国宴	cui guo yan	160
+党省义	dang sheng yi	130
+董艳君	dong yan jun	125
+杜世军	du shi jun	62
+杜伊红	du yi hong	98
+杜伊伟	du yi wei	97
+方晖	fang hui	96
+高艳君	gao yan jun	61
+高永胜	gao yong sheng	28
+耿国红	geng guo hong	21
+谷冬梅	gu dong mei	124
+顾艳丽	gu yan li	123
+郭春国	guo chun guo	104
+郭素芬	guo su fen	95
+郭延杰	guo yan jie	128
+郭迎光	guo ying guang	165
+郭玉霞	guo yu xia	101
+和艳红	he yan hong	60
+和月霞	he yue xia	159
+侯月芬	hou yue fen	59
+胡树军	hu shu jun	58
+花蕾	hua lei	122
+黄长明	huang chang ming	20
+籍玉合	ji yu he	94
+李春文	li chun wen	158
+李国保	li guo bao	19
+李国庆	li guo qing	67
+李红建	li hong jian	157
+李红利	li hong li	156
+李欢欢	li huan huan	155
+李立军	li li jun	93
+李秋红	li qiu hong	57
+李瑞花	li rui hua	56
+李韶辉	li shao hui	154
+李晓冰	li xiao bing	54
+李小晶	li xiao jing	55
+李小锐	li xiao rui	18
+李月芹	li yue qin	92
+李志明	li zhi ming	167
+刘春燕	liu chun yan	91
+刘国华	liu guo hua	17
+刘国营	liu guo ying	100
+刘红芬	liu hong fen	90
+刘红升	liu hong sheng	153
+刘红英	liu hong ying	89
+刘金霞	liu jin xia	53
+刘居海	liu ju hai	88
+刘琚珉	liu ju min	152
+刘开明	liu kai ming	132
+刘丽	liu li	121
+刘丽娜	liu li na	52
+刘瑞芝	liu rui zhi	51
+刘生	liu sheng	151
+刘婷香	liu ting xiang	120
+刘文芳	liu wen fang	119
+刘肖娟	liu xiao juan	50
+罗合义	luo he yi	16
+罗有义	luo you yi	169
+马会芳	ma hui fang	49
+马继红	ma ji hong	118
+马喜霞	ma xi xia	87
+倪莹幼	ni ying you	48
+宁艳丽	ning yan li	86
+潘文霞	pan wen xia	15
+潘竹梅	pan zhu mei	14
+乔培茂	qiao pei mao	13
+乔朝霞	qiao zhao xia	85
+权建红	quan jian hong	150
+任世虎	ren shi hu	12
+闪文友	shan wen you	47
+宋海霞	song hai xia	84
+宋和平	song he ping	26
+宋梦苒	song meng ran	46
+宋清晨	song qing chen	11
+宋秋菊	song qiu ju	45
+田玉芝	tian yu zhi	10
+王爱霞	wang ai xia	117
+王春红	wang chun hong	116
+王春杰	wang chun jie	65
+王德周	wang de zhou	9
+王光明	wang guang ming	83
+王桂玲	wang gui ling	44
+王国勇	wang guo yong	149
+王红林	wang hong lin	43
+王军	wang jun	24
+王丽华	wang li hua	42
+王黎燕	wang li yan	82
+王麦霞	wang mai xia	41
+王明霞	wang ming xia	148
+王素梅	wang su mei	81
+王卫东	wang wei dong	40
+王雪艳	wang xue yan	115
+王永明	wang yong ming	80
+王月青	wang yue qing	114
+王自力	wang zi li	79
+卫宪怀	wei xian huai	78
+温改侠	wen gai xia	77
+武国力	wu guo li	39
+武秋玲	wu qiu ling	76
+谢孟艳	xie meng yan	147
+谢如章	xie ru zhang	8
+行靖波	xing jing bo	75
+行鹏程	xing peng cheng	38
+行银生	xing yin sheng	164
+行玉霞	xing yu xia	113
+行智波	xing zhi bo	112
+薛国伟	xue guo wei	25
+薛红光	xue hong guang	74
+薛慧娟	xue hui juan	73
+薛建成	xue jian cheng	146
+薛建设	xue jian she	133
+薛撵上	xue nian shang	7
+薛胜利	xue sheng li	37
+薛淑红	xue shu hong	111
+薛西玲	xue xi ling	110
+薛有利	xue you li	72
+薛月霞	xue yue xia	6
+杨国有	yang guo you	145
+杨建立	yang jian li	36
+杨金明	yang jin ming	35
+杨景杰	yang jing jie	144
+杨九	yang jiu	5
+杨丽丽	yang li li	34
+杨淑英	yang shu ying	71
+杨艳莉	yang yan li	33
+杨艳丽	yang yan li	143
+杨正勇	yang zheng yong	102
+杨智富	yang zhi fu	4
+杨治祥	yang zhi xiang	109
+姚建成	yao jian cheng	3
+张爱芬	zhang ai fen	142
+张朝	zhang chao	68
+张攻科	zhang gong ke	64
+张海燕	zhang hai yan	108
+张华强	zhang hua qiang	32
+张洁	zhang jie	31
+张菊莲	zhang ju lian	141
+张明卓	zhang ming zhuo	140
+张琦	zhang qi	139
+张瑞芳	zhang rui fang	70
+张山	zhang shan	138
+张双喜	zhang shuang xi	103
+张太吉	zhang tai ji	168
+张文化	zhang wen hua	137
+张志兰	zhang zhi lan	66
+张志强	zhang zhi qiang	107
+赵得平	zhao de ping	106
+赵根	zhao gen	2
+赵建国	zhao jian guo	136
+赵建立	zhao jian li	30
+赵军红	zhao jun hong	131
+赵强	zhao qiang	166
+赵雪萍	zhao xue ping	69
+郑丰收	zheng feng shou	135
+周晓霞	zhou xiao xia	105
+周艳红	zhou yan hong	29
+周兆丰	zhou zhao feng	1
+朱小燕	zhu xiao yan	134

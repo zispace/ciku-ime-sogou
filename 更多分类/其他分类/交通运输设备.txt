@@ -1,0 +1,65 @@
+# 词库名称: 交通运输设备
+# 词库分类: 其他
+# 词库描述: 交通运输设备
+# 词条样例: 交通运输设备、自行车、减震器、车轴、车篮
+# 解析词数: 58
+# 解析异常: 0
+
+报关	bao guan	9
+保温车	bao wen che	18
+仓储笼	cang chu long	28
+叉车	cha che	54
+车篮	che lan	43
+车铃	che ling	47
+车圈	che quan	38
+车轴	che zhou	44
+充气袋	chong qi dai	15
+传动带	chuan dong dai	32
+船锚	chuan mao	4
+登车桥	deng che qiao	33
+地磅	di bang	14
+电机	dian ji	48
+堆高车	dui gao che	50
+反光镜	fan guang jing	45
+飞轮	fei lun	42
+辐条	fu tiao	41
+工具车	gong ju che	51
+护角	hu jiao	16
+滑板车	hua ban che	57
+货车	huo che	26
+货架	huo jia	29
+集装袋	ji zhuang dai	13
+集装桶	ji zhuang tong	12
+减震器	jian zhen qi	46
+交通运输设备	jiao tong yun shu she bei	58
+客车	ke che	27
+空运	kong yun	8
+快递	kuai di	10
+垃圾车	la ji che	23
+缆绳	lan sheng	2
+轮胎	lun tai	49
+旅居车	lv ju che	5
+锚链	mao lian	3
+锚绳	mao sheng	1
+摩托车	mo tuo che	6
+喷洒车	pen sa che	22
+起重葫芦	qi zhong hu lu	34
+起重机	qi zhong ji	37
+前叉	qian cha	40
+牵引车	qian yin che	25
+清扫车	qing sao che	24
+三轮车	san lun che	56
+升降台	sheng jiang tai	36
+手推车	shou tui che	52
+输送机	shu song ji	31
+输送线	shu song xian	30
+台车	tai che	53
+提升机	ti sheng ji	35
+托盘	tuo pan	17
+物流	wu liu	7
+吸污车	xi wu che	19
+消防车	xiao fang che	20
+液罐车	ye guan che	21
+闸把	zha ba	39
+周转箱	zhou zhuan xiang	11
+自行车	zi xing che	55

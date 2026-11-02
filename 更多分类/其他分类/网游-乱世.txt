@@ -1,0 +1,135 @@
+# 词库名称: 网游-乱世
+# 词库分类: 其它
+# 词库描述: 《乱世OL》是武汉创联世纪科技自主开发的3D MMORPG游戏。 更多《乱世》信息请浏览 http://xin.766.com/
+# 词条样例: 地痞流氓、巨大的牌坊、祭龙城、地痞流氓首领、地狱尖刺
+# 解析词数: 128
+# 解析异常: 0
+
+白色巨蟒	bai se ju mang	128
+被动攻击	bei dong gong ji	126
+被攻击性	bei gong ji xing	125
+背伤	bei shang	127
+陈县	chen xian	124
+刺客	ci ke	118
+大泽乡	da ze xiang	11
+捣乱小鬼	dao luan xiao gui	117
+盗贼	dao zei	116
+盗贼首领	dao zei shou ling	115
+地痞流氓	di pi liu mang	114
+地痞流氓首领	di pi liu mang shou ling	113
+地狱尖刺	di yu jian ci	112
+断血骨	duan xue gu	111
+夺魄咒	duo po zhou	110
+方士	fang shi	109
+飞锤	fei chui	108
+焚火咒	fen huo zhou	107
+奋力一击	fen li yi ji	106
+奉雾亭	feng wu ting	5
+复活符	fu huo fu	104
+腐蚀鬼王	fu shi gui wang	105
+缚塔雕虫	fu ta diao chong	103
+缚塔雕虫首领	fu ta diao chong shou ling	102
+感知符	gan zhi fu	101
+钢铁血域	gang tie xue yu	100
+骨魔	gu mo	99
+骨魔首领	gu mo shou ling	98
+刮骨	gua gu	97
+怪物等级	guai wu deng ji	96
+怪物名称	guai wu ming cheng	95
+怪物属性	guai wu shu xing	94
+鬼火森林	gui huo sen lin	10
+寒冰符	han bing fu	93
+黑魔豹	hei mo bao	92
+黑魔豹首领	hei mo bao shou ling	91
+护盾符	hu dun fu	90
+黄金双斩	huang jin shuang zhan	89
+回天咒	hui tian zhou	88
+祭龙城	ji long cheng	123
+技能名字	ji neng ming zi	86
+祭坛	ji tan	9
+极限血脉	ji xian xue mai	87
+巨大的牌坊	ju da de pai fang	122
+决胜石	jue sheng shi	4
+恐惧降临	kong ju jiang lin	85
+骷髅鬼火	ku lou gui huo	1
+苦沁湖妖	ku qin hu yao	84
+苦沁湖妖首领	ku qin hu yao shou ling	83
+苦沁小道	ku qin xiao dao	81
+苦县	ku xian	82
+苦源村	ku yuan cun	80
+雷爆符	lei bao fu	77
+历练	li lian	76
+烈火符	lie huo fu	74
+裂空斩	lie kong zhan	75
+龙延洞	long yan dong	121
+路遥	lu yao	73
+马草屋	ma cao wu	79
+马厩	ma jiu	8
+南山老妖	nan shan lao yao	72
+浓血饥渴	nong xue ji ke	71
+怒吼	nu hou	70
+破甲斩	po jia zhan	69
+蕲县	qi xian	12
+祈愿福鑫树	qi yuan fu xin shu	120
+强化肌肉	qiang hua ji rou	68
+秦兵武士	qin bing wu shi	67
+秦兵武士首领	qin bing wu shi shou ling	66
+秦兵先锋营步卒	qin bing xian feng ying bu zu	65
+秦兵先锋营步卒首领	qin bing xian feng ying bu zu shou ling	64
+秦兵先锋营探子	qin bing xian feng ying tan zi	63
+秦兵先锋营探子首领	qin bing xian feng ying tan zi shou ling	62
+秦兵重甲步兵	qin bing zhong jia bu bing	61
+秦兵重甲步兵首领	qin bing zhong jia bu bing shou ling	60
+清心咒	qing xin zhou	59
+全通经脉	quan tong jing mai	58
+扫堂腿	sao tang tui	57
+闪光刺	shan guang ci	52
+山贼	shan zei	56
+山贼喽啰	shan zei lou luo	54
+山贼喽啰首领	shan zei lou luo shou ling	53
+山贼首领	shan zei shou ling	55
+神祠	shen ci	7
+神力符	shen li fu	51
+石庆村	shi qing cun	3
+鼠面兽	shu mian shou	50
+鼠面兽首领	shu mian shou shou ling	49
+霜天地裂	shuang tian di lie	48
+霜天咒	shuang tian zhou	47
+速度符	su du fu	46
+所在地图	suo zai di tu	45
+桃园	tao yuan	2
+天怒地寒	tian nu di han	44
+天心符	tian xin fu	43
+天引五行	tian yin wu xing	42
+挑筋	tiao jin	41
+吞桃树妖	tun tao shu yao	40
+万象迷宫	wan xiang mi gong	119
+万象天火	wan xiang tian huo	39
+武士	wu shi	38
+心慈空悲	xin ci kong bei	37
+行云如水	xing yun ru shui	36
+袖里箭	xiu li jian	35
+旋风斩	xuan feng zhan	34
+血杀	xue sha	33
+妖豹	yao bao	32
+妖豹首领	yao bao shou ling	31
+妖猴	yao hou	30
+妖猴首领	yao hou shou ling	29
+妖熊战士	yao xiong zhan shi	28
+妖熊战士首领	yao xiong zhan shi shou ling	27
+银甲穿山兽	yin jia chuan shan shou	26
+银甲穿山兽首领	yin jia chuan shan shou shou ling	25
+影杀	ying sha	24
+勇士意志	yong shi yi zhi	23
+幽魂	you hun	22
+幽魂首领	you hun shou ling	21
+辕姬塔	yuan ji ta	78
+怨灵	yuan ling	20
+怨灵首领	yuan ling shou ling	19
+陨击	yun ji	18
+斩杀	zhan sha	17
+柘县	zhe xian	6
+主动攻击	zhu dong gong ji	16
+棕熊	zong xiong	15
+棕熊首领	zong xiong shou ling	14
+足下生风	zu xia sheng feng	13

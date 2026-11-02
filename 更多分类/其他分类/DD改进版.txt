@@ -1,0 +1,174 @@
+# 词库名称: DD改进版
+# 词库分类: 其他
+# 词库描述: 呼呼~加了几十个新词 完善了一些原来没有的老词~ DD【唯一】连载+讨论群： 30690323 呼呼~加一个唯一比较放心。
+# 词条样例: 联盟基地车、凯撒小姐、凯撒战斗暴龙兽、太二、老头
+# 解析词数: 167
+# 解析异常: 0
+
+暗魔雷龙兽	an mo lei long shou	38
+安徒生机关枪	an tu sheng ji guan qiang	123
+暗王斩	an wang zhan	22
+巴鲁巴兽	ba lu ba shou	17
+半机械型	ban ji xie xing	53
+爆裂进化	bao lie jin hua	20
+爆裂圣光	bao lie sheng guang	39
+暴龙火炎弹	bao long huo yan tan	113
+暴龙王之拳	bao long wang zhi quan	114
+暴龙之爪	bao long zhi zhao	128
+贝尔菲兽	bei er fei shou	7
+变异种	bian yi zhong	97
+变种型	bian zhong xing	88
+别西卜兽	bie xi bo shou	9
+病毒种	bing du zhong	98
+铂金拉比兽	bo jin la bi shou	103
+铂金三角	bo jin san jiao	102
+不死型	bu si xing	87
+残兽型	can shou xing	58
+超恶	chao e	25
+超恶粉碎爪	chao e fen sui zhao	24
+超恶巨岩大踢兽	chao e ju yan da ti shou	26
+超进化晶片	chao jin hua jing pian	69
+超进化数码终端机	chao jin hua shu ma zhong duan ji	67
+超空间	chao kong jian	61
+大耳波	da er bo	135
+大耳飞翔	da er fei xiang	136
+大耳兽	da er shou	137
+大光龙型	da guang long xing	41
+大踢爆裂	da ti bao lie	85
+大踢兽	da ti shou	86
+大玉螺旋吹袭	da yu luo xuan chui xi	125
+刀神兽	dao shen shou	54
+地狱迷失	di yu mi shi	3
+蝶舞风暴	die wu feng bao	45
+短时间内发动极限力量的形态	duan shi jian nei fa dong ji xian li liang de xing tai	19
+堕落天使型	duo luo tian shi xing	91
+废柴队长拳	fei chai dui chang quan	120
+废柴龙	fei chai long	161
+废柴王中王	fei chai wang zhong wang	34
+废柴野火兽	fei chai ye huo shou	121
+飞龙在天让你发癫	fei long zai tian rang ni fa dian	150
+废神机关炮	fei shen ji guan pao	32
+废神炎龙兽	fei shen yan long shou	36
+废神原子能	fei shen yuan zi neng	33
+改造人型	gai zao ren xing	96
+古拉海龙球	gu la hai long qiu	117
+古拉能量弹	gu la neng liang tan	116
+刮死你丫的	gua si ni ya de	48
+光链爆龙兽	guang lian bao long shou	42
+光链爆龙兽爆裂模式	guang lian bao long shou bao lie mo shi	21
+光明兽爆裂模式	guang ming shou bao lie mo shi	6
+光速死亡波	guang su si wang bo	78
+海洋古拉兽	hai yang gu la shou	118
+和风加鲁鲁兽	he feng jia lu lu shou	50
+和田冲击波	he tian chong ji bo	47
+黑轰雷	hei hong lei	37
+狐狸火焰刀	hu li huo yan dao	76
+狐狸炎硫炮	hu li yan liu pao	64
+皇家骑士	huang jia qi shi	72
+魂	hun	164
+混沌之火	hun dun zhi huo	12
+魂族	hun zu	60
+魂族穿云腿	hun zu chuan yun tui	152
+魂族大核弹	hun zu da he dan	151
+火龙型	huo long xing	35
+基尔火炮	ji er huo pao	131
+基尔兽	ji er shou	132
+疾风爪子挠	ji feng zhua zi nao	27
+吉列激光线	ji lie ji guang xian	51
+吉列威锋剃须刀兽	ji lie wei feng ti xu dao shou	55
+机器人	ji qi ren	153
+机械盾	ji xie dun	75
+机械加奥加兽	ji xie jia ao jia shou	127
+机械型	ji xie xing	93
+加奥加扫射	jia ao jia sao she	126
+加奥兽	jia ao shou	139
+加鲁哥秒快速射击	jia lu ge miao kuai su she ji	122
+劲舞蝴蝶兽	jing wu hu die shou	46
+劲舞团	jing wu tuan	44
+究级魔兽	jiu ji mo shou	13
+久游大爆炸	jiu you da bao zha	43
+旧月双影	jiu yue shuang ying	28
+巨岩大踢爆裂	ju yan da ti bao lie	23
+绝对燃烧气	jue dui ran shao qi	49
+凯撒	kai sa	160
+凯撒扁平足	kai sa bian ping zu	148
+凯撒瓜子脸	kai sa gua zi lian	147
+凯撒拉比波	kai sa la bi bo	101
+凯撒罗圈腿	kai sa luo quan tui	149
+凯撒傻瓜拳	kai sa sha gua quan	146
+凯撒小姐	kai sa xiao jie	159
+凯撒战斗暴龙兽	kai sa zhan dou bao long shou	158
+恐龙型	kong long xing	90
+狂废火神兽	kuang fei huo shen shou	112
+狂废烈焰拳	kuang fei lie yan quan	111
+蓝色的云	lan se de yun	63
+老头	lao tou	154
+莉莉丝兽	li li si shou	11
+利未安兽	li wei an shou	14
+联盟基地车	lian meng ji di che	165
+烈焰手里剑	lie yan shou li jian	110
+灵魂苦痛	ling hun ku tong	10
+龙	long	163
+龙队长	long dui zhang	162
+龙人型	long ren xing	94
+猛虎突击盾	meng hu tu ji dun	74
+猛牛冲撞	meng niu chong zhuang	104
+魔王型	mo wang xing	89
+牛赫加奥加兽	niu he jia ao jia shou	106
+屁股的拉稀儿	pi gu de la xi er	73
+强化暴龙炮	qiang hua bao long pao	129
+强化暴龙兽	qiang hua bao long shou	130
+氢爆裂	qing bao lie	108
+日中花	ri zhong hua	5
+射手加鲁哥兽	she shou jia lu ge shou	124
+深海古拉兽	shen hai gu la shou	109
+深海原子刀	shen hai yuan zi dao	107
+神圣光链锤	shen sheng guang lian chui	18
+神圣天狼兽	shen sheng tian lang shou	71
+神影体	shen ying ti	1
+圣光伽尔比兽	sheng guang ga er bi shou	2
+圣光链突击	sheng guang lian tu ji	40
+圣兽型	sheng shou xing	70
+失败之掌	shi bai zhi zhang	105
+时空加奥加兽	shi kong jia ao jia shou	31
+兽骑士型	shou qi shi xing	30
+兽人暴龙王	shou ren bao long wang	115
+兽人型	shou ren xing	95
+数码黑洞	shu ma hei dong	62
+数码兽拯救者大联盟	shu ma shou zheng jiu zhe da lian meng	166
+数码歪传	shu ma wai chuan	167
+数码终端机	shu ma zhong duan ji	68
+数码终端机升级	shu ma zhong duan ji sheng ji	66
+双层刀片	shuang ceng dao pian	52
+双重冲击	shuang chong chong ji	8
+双重反击	shuang chong fan ji	138
+水龙击	shui long ji	65
+水之刃	shui zhi ren	77
+水之刃盾甲化	shui zhi ren dun jia hua	15
+死亡剪刀	si wang jian dao	56
+太二	tai er	156
+太阳冲击	tai yang chong ji	133
+太阳兽	tai yang shou	134
+太一	tai yi	157
+太一二	tai yi er	155
+太一二合击	tai yi er he ji	144
+太一屁王拳	tai yi pi wang quan	145
+贪婪权杖	tan lan quan zhang	16
+踢型光线	ti xing guang xian	80
+天使型	tian shi xing	92
+维罗穆晕的兽	wei luo mu yun de shou	59
+维罗穆晕轰击波	wei luo mu yun hong ji bo	57
+吻突	wen tu	4
+小型火炮	xiao xing huo pao	141
+小型火焰	xiao xing huo yan	142
+小型燃烧弹	xiao xing ran shao dan	140
+亚古兽	ya gu shou	143
+岩石大踢拳	yan shi da ti quan	81
+岩石大踢兽	yan shi da ti shou	83
+岩石碎裂击	yan shi sui lie ji	82
+野火噼里啪啦炮	ye huo pi li pa la pao	119
+疫苗种	yi miao zhong	100
+月饼冲击波	yue bing chong ji bo	29
+资料种	zi liao zhong	99
+最终决杀加农导弹	zui zhong jue sha jia nong dao dan	84
+佐佐兽	zuo zuo shou	79

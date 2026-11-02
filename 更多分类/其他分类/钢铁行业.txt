@@ -1,0 +1,75 @@
+# 词库名称: 钢铁行业
+# 词库分类: 其他
+# 词库描述: 钢铁行业常用品名、常用词等~~~
+# 词条样例: 线材、普线、重轨、圆钢、不等边角钢
+# 解析词数: 68
+# 解析异常: 0
+
+板材	ban cai	39
+扁钢	bian gang	54
+不等边角钢	bu deng bian jiao gang	55
+不锈钢板	bu xiu gang ban	23
+不锈钢管	bu xiu gang guan	15
+不锈圆钢	bu xiu yuan gang	43
+彩钢瓦楞铁	cai gang wa leng tie	20
+彩涂板	cai tu ban	21
+槽钢	cao gang	62
+齿轮钢	chi lun gang	52
+出厂平板	chu chang ping ban	2
+低合金板	di he jin ban	33
+低合金开平板	di he jin kai ping ban	5
+低合金中板	di he jin zhong ban	4
+电镀锌板	dian du xin ban	26
+电镀锌卷	dian du xin juan	25
+镀锌板	du xin ban	27
+镀锌卷板	du xin juan ban	19
+方钢	fang gang	60
+方管	fang guan	47
+高工钢	gao gong gang	58
+高线	gao xian	66
+工字钢	gong zi gang	63
+管材	guan cai	17
+硅钢片	gui gang pian	22
+锅炉板	guo lu ban	34
+焊管	han guan	16
+合工圆钢	he gong yuan gang	48
+合结圆钢	he jie yuan gang	49
+花纹板	hua wen ban	32
+角钢	jiao gang	61
+精整出厂平板	jing zheng chu chang ping ban	3
+矩型管	ju xing guan	41
+开平板	kai ping ban	8
+冷板	leng ban	31
+冷镀锌管	leng du xin guan	13
+冷卷板	leng juan ban	29
+六角钢	liu jiao gang	51
+螺纹钢	luo wen gang	65
+螺旋管	luo xuan guan	11
+锰板	meng ban	24
+耐热钢棒	nai re gang bang	50
+普线	pu xian	67
+切边板	qie bian ban	7
+轻轨	qing gui	53
+热板	re ban	30
+热镀锌管	re du xin guan	14
+热卷板	re juan ban	28
+热轧带钢	re zha dai gang	18
+热轧精整卷	re zha jing zheng juan	1
+热轧开平板	re zha kai ping ban	10
+容器板	rong qi ban	37
+四切边板	si qie bian ban	9
+碳工钢	tan gong gang	46
+弹簧钢	tan huang gang	40
+碳结板	tan jie ban	35
+碳结圆钢	tan jie yuan gang	44
+无缝管	wu feng guan	12
+线材	xian cai	68
+型材	xing cai	64
+型钢	xing gang	57
+圆钢	yuan gang	56
+造船用板	zao chuan yong ban	6
+中板	zhong ban	36
+重轨	zhong gui	59
+中厚板	zhong hou ban	38
+轴承钢	zhou cheng gang	45
+轴承圆钢	zhou cheng yuan gang	42

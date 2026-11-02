@@ -1,0 +1,77 @@
+# 词库名称: gosick
+# 词库分类: 其它
+# 词库描述: 喜欢维多利加的可以编辑一下
+# 词条样例: 柯蒂丽亚、赛西尔、艾薇儿、久城一弥、圣玛格利特
+# 解析词数: 70
+# 解析异常: 0
+
+艾薇儿	ai wei er	62
+艾薇儿布莱德利	ai wei er bu lai de li	15
+保拉夫人	bao la fu ren	1
+玻璃镇纸	bo li zhen zhi	34
+布莱恩	bu lai en	60
+布莱恩罗斯可	bu lai en luo si ke	8
+布洛瓦警官	bu luo wa jing guan	26
+成瑶璎	cheng yao ying	43
+初代奎阿兰	chu dai kui a lan	27
+川上伦子	chuan shang lun zi	13
+川元利浩	chuan yuan li hao	49
+春天到来的死神	chun tian dao lai de si shen	66
+大川透	da chuan tou	7
+狄奥	di ao	10
+定松刚	ding song gang	47
+渡部紫绪	du bu zi xu	55
+富冈隆司	fu gang long si	48
+哥德侦探	ge de zhen tan	51
+哥特萝莉侦探事件簿	ge te luo li zhen tan shi jian bu	70
+根谷美智子	gen gu mei zhi zi	5
+古雷温	gu lei wen	64
+古雷温德布洛瓦	gu lei wen de bu luo wa	23
+荷曼妮	he man ni	9
+荷叶边妖怪	he ye bian yao guai	32
+黑色死神	hei se si shen	28
+灰狼	hui lang	42
+混沌碎片	hun dun sui pian	33
+贾桂琳席纽勒	jia gui lin xi niu le	3
+贾奎琳	jia kui lin	59
+菅生隆之	jian sheng long zhi	4
+江口拓也	jiang kou tuo ye	31
+金色妖精	jin se yao jing	41
+久城一弥	jiu cheng yi mi	67
+柯蒂丽亚	ke di li ya	61
+柯蒂丽亚盖洛	ke di li ya gai luo	37
+堀江由衣	ku jiang you yi	16
+蓝色蔷薇	lan se qiang wei	35
+雷霆	lei ting	20
+利维坦	li wei tan	36
+灵异部	ling yi bu	25
+鹿野优以	lu ye you yi	17
+美丽的怪物	mei li de guai wu	24
+木莓三明治	mu mei san ming zhi	12
+木内秀信	mu nei xiu xin	22
+入野自由	ru ye zi you	30
+赛西尔	sai xi er	63
+赛西尔拉斐特	sai xi er la fei te	18
+圣玛格利特	sheng ma ge li te	65
+圣玛格丽特学园图书馆	sheng ma ge li te xue yuan tu shu guan	53
+苏菲	su fei	6
+苏瓦尔	su wa er	52
+天乃咲哉	tian nai xiao zai	39
+维包子	wei bao zi	68
+维多利加	wei duo li jia	69
+维多利加德布洛瓦	wei duo li jia de bu luo wa	46
+为武田日向	wei wu tian ri xiang	54
+下屋则子	xia wu ze zi	14
+小峰理纱	xiao feng li sha	56
+辛纽勒	xin niu le	19
+雪野五月	xue ye wu yue	2
+亚伯特德布洛瓦	ya bo te de bu luo wa	40
+樱庭一树	ying ting yi shu	58
+悠木碧	you mu bi	45
+泽城美雪	ze cheng mei xue	11
+斋藤千和	zhai teng qian he	44
+张裕东	zhang yu dong	29
+智慧之泉	zhi hui zhi quan	38
+直木奖	zhi mu jiang	57
+中川幸太郎	zhong chuan xing tai lang	50
+子安武人	zi an wu ren	21

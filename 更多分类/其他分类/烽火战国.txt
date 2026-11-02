@@ -1,0 +1,103 @@
+# 词库名称: 烽火战国
+# 词库分类: 其它
+# 词库描述: 腾讯旗下自研网页游戏烽火战国，不断更新ing……
+# 词条样例: 家族、城外、金币、信息、官阶
+# 解析词数: 96
+# 解析异常: 0
+
+拔旗易帜	ba qi yi zhi	14
+宝物	bao wu	49
+仓库	cang ku	65
+草木皆兵	cao mu jie bing	12
+产量加成	chan liang jia cheng	29
+城防	cheng fang	55
+城防处	cheng fang chu	66
+城内	cheng nei	84
+城外	cheng wai	83
+地图	di tu	82
+地图信息	di tu xin xi	45
+点将	dian jiang	52
+队列信息	dui lie xin xi	46
+防御建造	fang yu jian zao	40
+烽火战国	feng huo zhan guo	96
+高级体力药	gao ji ti li yao	7
+工部	gong bu	62
+工匠铺	gong jiang pu	71
+功能道具	gong neng dao ju	33
+购买资源	gou mai zi yuan	78
+官府	guan fu	61
+官阶	guan jie	90
+馆驿	guan yi	63
+国家	guo jia	94
+合成神石	he cheng shen shi	18
+合成石	he cheng shi	19
+护身符	hu shen fu	6
+急行军	ji xing jun	13
+加速	jia su	38
+加速兵符	jia su bing fu	31
+加速道具	jia su dao ju	36
+加速锦囊	jia su jin nang	32
+家族	jia zu	93
+家族令牌	jia zu ling pai	17
+建造	jian zao	58
+建筑任务	jian zhu ren wu	43
+金币	jin bi	89
+金元宝	jin yuan bao	30
+精炼神石	jing lian shen shi	20
+精炼石	jing lian shi	21
+军情	jun qing	51
+军事行动	jun shi xing dong	39
+军营	jun ying	59
+科技	ke ji	57
+科技升级	ke ji sheng ji	42
+空城计	kong cheng ji	11
+粮食存量	liang shi cun liang	74
+令牌宝石	ling pai bao shi	34
+秘库	mi ku	60
+免战牌	mian zhan pai	28
+民居	min ju	64
+鸣金收兵	ming jin shou bing	5
+磨坊	mo fang	70
+木料坊	mu liao fang	69
+木头存量	mu tou cun liang	77
+农庄	nong zhuang	53
+排行	pai hang	47
+排名	pai ming	91
+迁城符	qian cheng fu	15
+人口	ren kou	95
+任务	ren wu	80
+商城	shang cheng	79
+声望	sheng wang	92
+市场	shi chang	54
+实而虚之	shi er xu zhi	10
+石料存量	shi liao cun liang	75
+石料坊	shi liao fang	73
+双倍经验	shuang bei jing yan	8
+随机卷轴	sui ji juan zhou	3
+孙子兵法	sun zi bing fa	24
+太学院	tai xue yuan	67
+天赋水	tian fu shui	2
+铁矿存量	tie kuang cun liang	76
+退兵符	tui bing fu	4
+推荐道具	tui jian dao ju	37
+拓荒营	tuo huang ying	68
+文韬	wen tao	86
+文韬头衔	wen tao tou xian	88
+文武令牌	wen wu ling pai	16
+文武双修牌	wen wu shuang xiu pai	26
+我的仓库	wo de cang ku	44
+武略	wu lue	85
+武略头衔	wu lue tou xian	87
+小喇叭	xiao la ba	27
+信息	xin xi	81
+虚而实之	xu er shi zhi	9
+冶炼坊	ye lian fang	72
+英雄	ying xiong	50
+英雄改名	ying xiong gai ming	1
+月光宝盒	yue guang bao he	25
+增大仓库	zeng da cang ku	22
+招兵买马	zhao bing mai ma	41
+征兵	zheng bing	56
+装备	zhuang bei	48
+资源道具	zi yuan dao ju	35
+资源转化	zi yuan zhuan hua	23

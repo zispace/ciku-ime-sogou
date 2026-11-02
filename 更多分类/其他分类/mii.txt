@@ -1,0 +1,295 @@
+# 词库名称: mii
+# 词库分类: 其他
+# 词库描述: bb
+# 词条样例: 保障劳动者、用人单位、劳动者、义务、录用
+# 解析词数: 288
+# 解析异常: 0
+
+奥地利	ao di li	187
+办法	ban fa	30
+办理	ban li	67
+报复性	bao fu xing	117
+保管	bao guan	16
+保护	bao hu	75
+保障劳动者	bao zhang lao dong zhe	270
+被动	bei dong	172
+被告	bei gao	146
+比塞塔	bi se ta	81
+必要	bi yao	47
+变更	bian geng	267
+补偿	bu chang	111
+不法行为	bu fa xing wei	106
+不利	bu li	206
+不利于	bu li yu	240
+财产	cai chan	5
+财产制衡	cai chan zhi heng	222
+产品	chan pin	78
+产生	chan sheng	98
+超出	chao chu	115
+承担	cheng dan	261
+惩罚	cheng fa	108
+惩罚性赔偿制度	cheng fa xing pei chang zhi du	120
+惩罚性损害赔偿	cheng fa xing sun hai pei chang	119
+持卡人	chi ka ren	40
+持证经营	chi zheng jing ying	226
+冲击	chong ji	169
+处以	chu yi	82
+储值大	chu zhi da	24
+促进	cu jin	166
+大陆法系	da lu fa xi	97
+怠于	dai yu	15
+当前	dang qian	171
+当事人	dang shi ren	160
+道德操守	dao de cao shou	227
+盗用	dao yong	13
+订立	ding li	268
+丢失	diu shi	20
+董事会	dong shi hui	253
+独立董事	du li dong shi	255
+独立董事制度	du li dong shi zhi du	246
+独立判断	du li pan duan	250
+独立性	du li xing	1
+对于	dui yu	19
+多重功能	duo chong gong neng	105
+额外津贴	e wai jin tie	202
+遏制	e zhi	107
+发达国家	fa da guo jia	73
+法定	fa ding	278
+发卡行	fa ka hang	29
+罚款	fa kuan	79
+法律界定	fa lv jie ding	279
+法律武器	fa lv wu qi	132
+法律效力	fa lv xiao li	256
+法律约束力	fa lv yue shu li	262
+房款	fang kuan	148
+方面	fang mian	204
+房屋面积	fang wu mian ji	140
+封闭型	feng bi xing	194
+风险	feng xian	46
+服务价值	fu wu jia zhi	80
+赋予	fu yu	161
+高达	gao da	91
+个别利益	ge bie li yi	174
+各发卡银行	ge fa ka yin hang	45
+各商户	ge shang hu	64
+各种	ge zhong	232
+更广泛	geng guang fan	159
+公司	gong si	249
+公司高级管理阶层	gong si gao ji guan li jie ceng	251
+公司收购	gong si shou gou	205
+构成	gou cheng	58
+股东	gu dong	207
+股东大会	gu dong da hui	223
+挂失后	gua shi hou	55
+挂失前	gua shi qian	56
+挂失手续	gua shi shou xu	14
+管理	guan li	31
+关系	guan xi	22
+广大消费者	guang da xiao fei zhe	136
+规定	gui ding	41
+国际民商事关系	guo ji min shang shi guan xi	175
+国际私法草案	guo ji si fa cao an	184
+国际私法法规	guo ji si fa fa gui	186
+国家作用	guo jia zuo yong	177
+合法权益	he fa quan yi	269
+合同法	he tong fa	99
+合同依据	he tong yi ju	10
+核心权利机构	he xin quan li ji gou	231
+户头	hu tou	199
+获得	huo de	60
+即对	ji dui	35
+几乎	ji hu	43
+激励机制	ji li ji zhi	209
+即时	ji shi	39
+计算标准	ji suan biao zhun	138
+价值	jia zhi	125
+建立	jian li	218
+奖勤罚懒	jiang qin fa lan	211
+交叉的	jiao cha de	213
+结合	jie he	176
+借鉴	jie jian	68
+接纳	jie na	101
+津贴	jin tie	203
+惊人攀升	jing ren pan sheng	93
+经验	jing yan	71
+经营管理层	jing ying guan li ceng	236
+拒不付款	ju bu fu kuan	62
+巨额赔偿金	ju e pei chang jin	87
+具有	ju you	112
+决权	jue quan	228
+可籍	ke ji	164
+可预见性	ke yu jian xing	189
+控股股东	kong gu gu dong	252
+控制地位	kong zhi di wei	242
+扩张	kuo zhang	178
+劳动报酬	lao dong bao chou	271
+劳动关系	lao dong guan xi	281
+劳动合同	lao dong he tong	288
+劳动任务	lao dong ren wu	273
+劳动条件	lao dong tiao jian	272
+劳动者	lao dong zhe	283
+劳动争议仲裁委员会	lao dong zheng yi zhong cai wei yuan hui	258
+立法	li fa	74
+立体的	li ti de	214
+利益保护法	li yi bao hu fa	85
+利益保护者	li yi bao hu zhe	165
+利益规范者	li yi gui fan zhe	162
+利用	li yong	243
+连接点	lian jie dian	192
+联系	lian xi	216
+灵活性	ling huo xing	188
+另一方	ling yi fang	275
+领域	ling yu	181
+录用	lu yong	277
+逻辑方法	luo ji fang fa	195
+骆某	luo mou	156
+履行	lv xing	197
+弥补	mi bu	6
+民商	min shang	158
+明确	ming que	286
+明确性	ming que xing	190
+莫过于	mo guo yu	95
+那么	na me	9
+拿起	na qi	133
+乃至	nai zhi	221
+内部制衡	nei bu zhi heng	224
+内外结合	nei wai jie he	215
+判例	pan li	102
+赔偿	pei chang	149
+赔偿数	pei chang shu	94
+赔偿限额	pei chang xian e	76
+赔偿责任	pei chang ze ren	260
+聘用	pin yong	276
+平等自愿	ping deng zi yuan	265
+凭借	ping jie	254
+欺诈	qi zha	131
+签名	qian ming	11
+情节	qing jie	84
+轻微	qing wei	83
+区别	qu bie	49
+全额	quan e	150
+全面积销售	quan mian ji xiao shou	137
+权属	quan shu	259
+权益	quan yi	3
+确立	que li	287
+人格	ren ge	4
+人民法院	ren min fa yuan	257
+仍有	reng you	48
+日常消费品	ri chang xiao fei pin	126
+日渐觉醒	ri jian jue xing	134
+若以	ruo yi	54
+商家	shang jia	129
+商品房	shang pin fang	139
+社会制衡	she hui zhi heng	220
+涉及	she ji	23
+审计委员会	shen ji wei yuan hui	235
+甚至	shen zhi	89
+生效	sheng xiao	38
+示范性	shi fan xing	118
+是否	shi fou	229
+实际	shi ji	114
+适用	shi yong	183
+使用者	shi yong zhe	86
+实质	shi zhi	122
+受到	shou dao	180
+售房	shou fang	145
+售给	shou gei	142
+受害人	shou hai ren	110
+数百万	shu bai wan	88
+数额	shu e	116
+书面挂失	shu mian gua shi	65
+孰是孰非	shu shi shu fei	7
+数十万	shu shi wan	90
+数万元	shu wan yuan	124
+双倍赔偿	shuang bei pei chang	127
+双方	shuang fang	34
+双方权利	shuang fang quan li	285
+似乎	si hu	27
+诉讼	su song	151
+诉诸法院	su zhu fa yuan	61
+损害数额	sun hai shu e	113
+损失	sun shi	109
+特殊主体	te shu zhu ti	274
+特征确定准据法	te zheng que ding zhun ju fa	196
+体积小	ti ji xiao	25
+提名委员会	ti ming wei yuan hui	233
+提起	ti qi	152
+同意	tong yi	36
+外部股东	wai bu gu dong	239
+万县市	wan xian shi	155
+万州市	wan zhou shi	153
+为界	wei jie	52
+维权意识	wei quan yi shi	135
+稳定性	wen ding xing	191
+无可争议	wu ke zheng yi	26
+无疑	wu yi	59
+无一例外	wu yi li wai	42
+现行侵权法	xian xing qin quan fa	100
+限制	xian zhi	208
+相互依存	xiang hu yi cun	167
+消费单据	xiao fei dan ju	63
+消费者	xiao fei zhe	130
+消费者保护领域	xiao fei zhe bao hu ling yu	96
+消费者权益保护法	xiao fei zhe quan yi bao hu fa	123
+协商一致	xie shang yi zhi	264
+协议	xie yi	280
+薪酬委员会	xin chou wei yuan hui	234
+信用卡	xin yong ka	66
+信用卡章程	xin yong ka zhang cheng	44
+形式要件	xing shi yao jian	157
+行为	xing wei	238
+行政法规	xing zheng fa gui	263
+选择性	xuan ze xing	210
+宣战	xuan zhan	128
+学理	xue li	103
+学习	xue xi	69
+延期	yan qi	201
+业务	ye wu	32
+一旦	yi dan	21
+一方面	yi fang mian	245
+移民开发区	yi min kai fa qu	154
+一审判决	yi shen pan jue	147
+意思自治	yi si zi zhi	163
+意思自治原则	yi si zi zhi yuan ze	179
+义务	yi wu	284
+一种	yi zhong	57
+银行卡	yin hang ka	33
+引入	yin ru	247
+应该	ying gai	144
+英国法官	ying guo fa guan	104
+英美法系	ying mei fa xi	121
+用人单位	yong ren dan wei	282
+有机	you ji	217
+有无	you wu	50
+有益	you yi	72
+原告	yuan gao	141
+原联邦德国	yuan lian bang de guo	185
+运作	yun zuo	2
+责任	ze ren	77
+责任承担	ze ren cheng dan	51
+占有	zhan you	18
+章程	zhang cheng	37
+照料	zhao liao	17
+这时	zhe shi	8
+证监会	zheng jian hui	225
+知道	zhi dao	143
+值得	zhi de	70
+制定	zhi ding	28
+制度保障	zhi du bao zhang	237
+支付	zhi fu	200
+制衡体系	zhi heng ti xi	212
+之间	zhi jian	219
+治理结构	zhi li jie gou	248
+质量侵权	zhi liang qin quan	92
+之时	zhi shi	53
+指硬性规定	zhi ying xing gui ding	193
+制约	zhi yue	244
+重大决策	zhong da jue ce	230
+准据法	zhun ju fa	198
+自行承担	zi xing cheng dan	12
+自由贸易	zi you mao yi	170
+自制领域	zi zhi ling yu	168
+最密切联系原则	zui mi qie lian xi yuan ze	182
+最为	zui wei	173
+遵循	zun xun	266
+做出	zuo chu	241

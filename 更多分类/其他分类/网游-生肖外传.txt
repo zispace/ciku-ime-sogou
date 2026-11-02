@@ -1,0 +1,130 @@
+# 词库名称: 网游-生肖外传
+# 词库分类: 其它
+# 词库描述: 更多《网游-生肖外传》信息请浏览 http://xin.766.com/
+# 词条样例: 敖广、傲气中华、八卦天师、百宝商、壁虎、道童
+# 解析词数: 123
+# 解析异常: 0
+
+敖广	ao guang	123
+傲气中华	ao qi zhong hua	122
+八卦天师	ba gua tian shi	121
+百宝商	bai bao shang	120
+北溟噬魔	bei ming shi mo	119
+壁虎	bi hu	118
+冰魄使者	bing po shi zhe	117
+冰神星晨	bing shen xing chen	116
+冰天雪地	bing tian xue di	115
+冰雪贪婪	bing xue tan lan	114
+草精	cao jing	113
+尘土怪	chen tu guai	112
+重返人间	chong fan ren jian	6
+宠物医生	chong wu yi sheng	111
+传送青蛙	chuan song qing wa	110
+春风雨露	chun feng yu lu	109
+慈悲愈合	ci bei yu he	108
+大青虫	da qing chong	107
+道童	dao tong	106
+地府	di fu	105
+地狱修罗	di yu xiu luo	104
+毒蜘蛛	du zhi zhu	103
+防具商	fang ju shang	102
+焚炎仙火	fen yan xian huo	101
+凤凰灵阵	feng huang ling zhen	98
+风无常相	feng wu chang xiang	99
+封印天师	feng yin tian shi	100
+钢铁意志	gang tie yi zhi	97
+高老庄	gao lao zhuang	96
+孤魂	gu hun	95
+鬼蚀乱舞	gui shi luan wu	94
+鬼炎皇龙	gui yan huang long	93
+寒冰飞龙	han bing fei long	92
+寒箭之坠	han jian zhi zhui	91
+黑暗意念	hei an yi nian	90
+黑蜘蛛	hei zhi zhu	89
+花妖	hua yao	88
+火灵使者	huo ling shi zhe	87
+羁绊之足	ji ban zhi zu	2
+技能等级	ji neng deng ji	86
+技能描述	ji neng miao shu	85
+技能名称	ji neng ming cheng	84
+祭血风舞	ji xue feng wu	83
+坚固之盾	jian gu zhi dun	82
+蛟龙	jiao long	1
+荆棘龟	jing ji gui	81
+巨钳蟹	ju qian xie	80
+巨熊	ju xiong	79
+绝地冲击	jue di chong ji	78
+开天辟地	kai tian pi di	77
+客栈掌柜	ke zhan zhang gui	76
+坤宁祭司	kun ning ji si	75
+鲤鱼精	li yu jing	74
+炼狱火海	lian yu huo hai	73
+烈火熔炎	lie huo rong yan	72
+灵魂万均	ling hun wan jun	71
+六道轮回	liu dao lun hui	70
+六天魔印	liu tian mo yin	69
+龙宫	long gong	68
+马面	ma mian	67
+漫天风雪	man tian feng xue	66
+梦魔畅想	meng mo chang xiang	65
+明王虎阵	ming wang hu zhen	64
+南溟噬仙	nan ming shi xian	63
+凝霜幻灭	ning shuang huan mie	62
+凝箱坠仙	ning xiang zhui xian	61
+牛头	niu tou	60
+判官	pan guan	59
+破痕之刃	po hen zhi ren	58
+破血重槌	po xue zhong chui	57
+祈神双修	qi shen shuang xiu	56
+乾坤万劫	qian kun wan jie	55
+乾元祭司	qian yuan ji si	54
+强化壁虎	qiang hua bi hu	53
+强化巨熊	qiang hua ju xiong	52
+强化珊瑚精	qiang hua shan hu jing	51
+强化野鬼	qiang hua ye gui	50
+祛病神咒	qu bing shen zhou	3
+群舞仙凰	qun wu xian huang	49
+山崩地裂	shan beng di lie	47
+珊瑚妖	shan hu yao	48
+神煞龙阵	shen sha long zhen	45
+深渊藻	shen yuan zao	46
+赎魂之印	shu hun zhi yin	44
+树精	shu jing	43
+水母卫士	shui mu wei shi	42
+锁魂天炎	suo hun tian yan	41
+所需人品	suo xu ren pin	40
+所需元宝	suo xu yuan bao	39
+太虚龙印	tai xu long yin	38
+天罡玄境	tian gang xuan jing	36
+天降仙露	tian jiang xian lu	37
+铁匠	tie jiang	35
+童子	tong zi	34
+瓦解冰封	wa jie bing feng	33
+万魔嗜灵	wan mo shi ling	32
+五庄观	wu zhuang guan	31
+仙灵剑阵	xian ling jian zhen	30
+星雷陨落	xing lei yun luo	29
+行者	xing zhe	28
+修罗之刃	xiu luo zhi ren	27
+虚弥斗志	xu mi dou zhi	26
+旋风血海	xuan feng xue hai	25
+学习等级	xue xi deng ji	24
+血云飘渺	xue yun piao miao	23
+岩石精	yan shi jing	22
+炎狱咒法	yan yu zhou fa	21
+野鬼	ye gui	20
+移花接木	yi hua jie mu	19
+异星元灵	yi xing yuan ling	18
+银灵锋芒	yin ling feng mang	17
+引路人	yin lu ren	16
+幽怨噬心	you yuan shi xin	15
+狱魂长啸	yu hun chang xiao	13
+御焰修罗	yu yan xiu luo	14
+杂货商	za huo shang	12
+战魔天阵	zhan mo tian zhen	10
+斩焰修罗	zhan yan xiu luo	11
+镇元大仙	zhen yuan da xian	9
+炙火焰箭	zhi huo yan jian	8
+炙炎之势	zhi yan zhi shi	7
+重星追月	zhong xing zhui yue	5
+猪八戒	zhu ba jie	4

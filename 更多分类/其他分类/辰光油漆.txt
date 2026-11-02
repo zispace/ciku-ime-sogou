@@ -1,0 +1,92 @@
+# 词库名称: 辰光油漆
+# 词库分类: 其他
+# 词库描述: 辰光化工涂料有限公司（为了打字方便写的）
+# 词条样例: 氨基漆、特种涂料、可剥漆、可焊漆、地下管道防腐漆
+# 解析词数: 85
+# 解析异常: 0
+
+氨基漆	an ji qi	64
+凹凸漆	ao tu qi	53
+百大点漆	bai da dian qi	29
+柏油路地面专用漆	bai you lu di mian zhuan yong qi	22
+柏油路混凝土专用漆	bai you lu hun ning tu zhuan yong qi	15
+丙烯酸漆	bing xi suan qi	56
+彩钢板漆	cai gang ban qi	46
+辰光涂料	chen guang tu liao	84
+辰光油漆	chen guang you qi	83
+船舶漆	chuan bo qi	75
+醇酸漆	chun suan qi	67
+导电漆	dao dian qi	59
+地面漆	di mian qi	28
+地坪漆	di ping qi	77
+地下管道防腐漆	di xia guan dao fang fu qi	7
+电子设备漆	dian zi she bei qi	33
+反光漆	fan guang qi	16
+防潮漆	fang chao qi	9
+防腐漆	fang fu qi	79
+防滑漆	fang hua qi	51
+防火漆	fang huo qi	14
+防水漆	fang shui qi	58
+氟碳漆	fu tan qi	78
+氟碳外墙涂料	fu tan wai qiang tu liao	26
+钢管漆	gang guan qi	45
+钢结构漆	gang jie gou qi	4
+工程机械漆	gong cheng ji xie qi	6
+过氯乙烯漆	guo lv yi xi qi	70
+航标漆	hang biao qi	12
+黑板漆	hei ban qi	47
+黑大点漆	hei da dian qi	30
+互穿网络防腐漆	hu chuan wang luo fang fu qi	5
+划线漆	hua xian qi	20
+环氧漆	huan yang qi	65
+机械漆	ji xie qi	41
+兼工程施工	jian gong cheng shi gong	1
+兼施工	jian shi gong	3
+建筑涂料	jian zhu tu liao	72
+金属漆	jin shu qi	68
+桔型漆	ju xing qi	31
+聚酯漆	ju zhi qi	25
+抗紫外线漆	kang zi wai xian qi	10
+可剥漆	ke bo qi	44
+可焊漆	ke han qi	13
+沥青漆	li qing qi	66
+裂纹漆	lie wen qi	32
+氯化橡胶漆	lv hua xiang jiao qi	69
+马路漆	ma lu qi	21
+面议	mian yi	2
+模板漆	mo ban qi	43
+内外墙乳胶漆	nei wai qiang ru jiao qi	71
+皮革漆	pi ge qi	37
+汽车漆	qi che qi	74
+墙面漆	qiang mian qi	27
+桥梁漆	qiao liang qi	38
+球场漆	qiu chang qi	40
+乳胶漆	ru jiao qi	60
+三防漆	san fang qi	8
+沙面漆	sha mian qi	36
+水池漆	shui chi qi	49
+水泥漆	shui ni qi	52
+水箱漆	shui xiang qi	48
+水性漆	shui xing qi	62
+水性涂料	shui xing tu liao	61
+丝光乳胶漆	si guang ru jiao qi	50
+塑钢板漆	su gang ban qi	39
+特种漆	te zhong qi	73
+特种涂料	te zhong tu liao	57
+天津市辰光化工涂料有限公司	tian jin shi chen guang hua gong tu liao you xian gong si	85
+天然树脂漆	tian ran shu zhi qi	11
+通讯设备漆	tong xun she bei qi	34
+涂料	tu liao	81
+脱漆剂	tuo qi ji	55
+外檐屋顶漆	wai yan wu ding qi	42
+硝基漆	xiao ji qi	63
+夜光漆	ye guang qi	17
+荧光漆	ying guang qi	18
+油罐漆	you guan qi	19
+有机硅耐高温漆	you ji gui nai gao wen qi	24
+有机硅耐高温涂料	you ji gui nai gao wen tu liao	23
+有机硅漆	you ji gui qi	76
+油漆	you qi	82
+乐器漆	yue qi qi	35
+真石漆	zhen shi qi	54
+专业漆	zhuan ye qi	80

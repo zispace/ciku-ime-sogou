@@ -1,0 +1,71 @@
+# 词库名称: 2013届四班人名
+# 词库分类: 其它
+# 词库描述: 常用人名。
+# 词条样例: 吴悦、宋悦阳、潘翔、蒋中扬、徐洪雨
+# 解析词数: 64
+# 解析异常: 0
+
+毕翠翠	bi cui cui	49
+曹建勋	cao jian xun	46
+曹阳	cao yang	40
+曹子泰	cao zi tai	34
+陈士江	chen shi jiang	62
+方玉兵	fang yu bing	37
+丰帅	feng shuai	35
+高强	gao qiang	2
+关汉林	guan han lin	6
+花绣翔	hua xiu xiang	31
+黄浩然	huang hao ran	15
+纪更生	ji geng sheng	55
+蒋华快	jiang hua kuai	28
+蒋萌	jiang meng	60
+蒋中扬	jiang zhong yang	54
+金玉	jin yu	20
+康玥	kang yue	41
+李春光	li chun guang	64
+李加香	li jia xiang	29
+李祥祥	li xiang xiang	11
+李秀月	li xiu yue	12
+李云云	li yun yun	22
+刘晨	liu chen	43
+刘亚军	liu ya jun	44
+米楠	mi nan	17
+潘翔	pan xiang	61
+邵冰雪	shao bing xue	50
+盛雪兵	sheng xue bing	25
+宋悦阳	song yue yang	53
+苏培培	su pei pei	56
+孙士欣	sun shi xin	8
+唐旭东	tang xu dong	38
+唐志明	tang zhi ming	33
+陶伟	tao wei	4
+童露	tong lu	48
+童秀秀	tong xiu xiu	47
+童阳	tong yang	9
+万文杰	wan wen jie	39
+王婵	wang chan	51
+王乐	wang le	1
+王蕊	wang rui	14
+魏薇	wei wei	10
+吴保山	wu bao shan	16
+吴奇	wu qi	30
+吴如浩	wu ru hao	45
+吴瑶	wu yao	23
+吴愿	wu yuan	5
+吴悦	wu yue	57
+肖送齐	xiao song qi	13
+信香	xin xiang	52
+徐洪雨	xu hong yu	59
+徐晔晔	xu ye ye	58
+徐之梅	xu zhi mei	36
+叶涵	ye han	42
+余春思	yu chun si	18
+袁倩	yuan qian	19
+岳翠翠	yue cui cui	21
+岳强	yue qiang	27
+岳亚	yue ya	7
+张俊俊	zhang jun jun	63
+张英挺	zhang ying ting	26
+朱宝宝	zhu bao bao	32
+朱强	zhu qiang	24
+左义	zuo yi	3

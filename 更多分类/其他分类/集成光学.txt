@@ -1,0 +1,159 @@
+# 词库名称: 集成光学
+# 词库分类: 其它
+# 词库描述: 本词库旨在系统、全面地梳理集成光学领域的核心专业词汇，涵盖从基础材料、关键器件到核心原理、先进工艺及前沿应用的完整词汇范围。
+# 词条样例: 模式、模式匹配、群速度色散、材料色散、双折射、相位匹配
+# 解析词数: 152
+# 解析异常: 0
+
+暗电流	an dian liu	95
+半导体光放大器	ban dao ti guang fang da qi	36
+边缘耦合器	bian yuan ou he qi	57
+边缘抛光	bian yuan pao guang	16
+表面等离激元波导	biao mian deng li ji yuan bo dao	60
+波导色散	bo dao se san	139
+波分复用器	bo fen fu yong qi	40
+波分复用系统	bo fen fu yong xi tong	11
+玻璃	bo li	71
+材料色散	cai liao se san	140
+差频	cha pin	109
+插入损耗	cha ru sun hao	80
+串扰	chuan rao	81
+带宽	dai kuan	93
+氮化硅	dan hua gui	77
+氮化硅上硅	dan hua gui shang gui	65
+氮化铝	dan hua lv	70
+单模	dan mo	148
+倒装焊	dao zhuang han	18
+倒锥形耦合器	dao zhui xing ou he qi	59
+等离子体色散效应	deng li zi ti se san xiao ying	118
+等离子体增强化学气相沉积	deng li zi ti zeng qiang hua xue qi xiang chen ji	22
+低压化学气相沉积	di ya hua xue qi xiang chen ji	21
+电感耦合等离子体刻蚀	dian gan ou he deng li zi ti ke shi	24
+电光调制器	dian guang tiao zhi qi	39
+电光效应	dian guang xiao ying	121
+电子束光刻	dian zi shu guang ke	26
+定向耦合	ding xiang ou he	133
+定向耦合器	ding xiang ou he qi	55
+多模	duo mo	147
+多模干涉	duo mo gan she	131
+多模干涉耦合器	duo mo gan she ou he qi	56
+二次谐波产生	er ci xie bo chan sheng	108
+二氧化硅	er yang hua gui	78
+法布里珀罗干涉	fa bu li po luo gan she	128
+法布里珀罗腔	fa bu li po luo qiang	48
+反应离子刻蚀	fan ying li zi ke shi	25
+非线性光学	fei xian xing guang xue	115
+分布布拉格反射	fen bu bu la ge fan she	101
+分布式反馈	fen bu shi fan kui	102
+分束器	fen shu qi	52
+光电二极管	guang dian er ji guan	33
+光电探测器	guang dian tan ce qi	34
+光互连	guang hu lian	14
+光计算	guang ji suan	13
+光开关	guang kai guan	30
+光刻	guang ke	27
+光谱仪	guang pu yi	8
+光栅耦合器	guang shan ou he qi	58
+光纤阵列耦合	guang xian zhen lie ou he	17
+光学神经网络	guang xue shen jing wang luo	6
+光学陀螺仪	guang xue tuo luo yi	3
+光学增益	guang xue zeng yi	105
+光子晶体波导	guang zi jing ti bo dao	61
+光子晶体腔	guang zi jing ti qiang	46
+硅基光电子	gui ji guang dian zi	74
+和频	he pin	110
+合束器	he shu qi	51
+化学机械抛光	hua xue ji xie pao guang	23
+回波损耗	hui bo sun hao	79
+激光雷达	ji guang lei da	10
+激光器	ji guang qi	35
+脊形波导	ji xing bo dao	63
+交叉波导	jiao cha bo dao	44
+交叉相位调制	jiao cha xiang wei tiao zhi	122
+精细度	jing xi du	124
+晶圆键合	jing yuan jian he	19
+聚合物	ju he wu	72
+绝热演化	jue re yan hua	132
+绝热锥形耦合器	jue re zhui xing ou he qi	54
+绝缘体上硅	jue yuan ti shang gui	66
+可变光衰减器	ke bian guang shuai jian qi	29
+克尔效应	ke er xiao ying	114
+可调谐激光器	ke tiao xie ji guang qi	31
+粒子数反转	li zi shu fan zhuan	107
+量子光学	liang zi guang xue	7
+磷化磷化铟	lin hua lin hua yin	76
+零差检测	ling cha jian ce	86
+硫系玻璃	liu xi bo li	67
+滤波器	lv bo qi	45
+马赫曾德尔干涉	ma he ceng de er gan she	129
+马赫曾德尔干涉仪	ma he ceng de er gan she yi	49
+模式	mo shi	149
+模式复用解复用器	mo shi fu yong jie fu yong qi	41
+模式匹配	mo shi pi pei	146
+模式色散	mo shi se san	141
+内光电效应	nei guang dian xiao ying	98
+铌酸锂	ni suan li	75
+耦合模理论	ou he mo li lun	135
+片上实验室	pian shang shi yan shi	4
+偏振	pian zhen	138
+偏振分束旋转器	pian zhen fen shu xuan zhuan qi	53
+偏振控制器	pian zhen kong zhi qi	42
+偏振相关损耗	pian zhen xiang guan sun hao	136
+品质因子	pin zhi yin zi	125
+普克尔斯效应	pu ke er si xiao ying	120
+气密封装	qi mi feng zhuang	15
+强度噪声	qiang du zao sheng	84
+全反射	quan fan she	152
+全光开关	quan guang kai guan	123
+群速度	qun su du	144
+群速度色散	qun su du se san	142
+热光调制器	re guang tiao zhi qi	38
+热光效应	re guang xiao ying	119
+热噪声	re zao sheng	89
+散粒噪声	san li zao sheng	90
+三五族化合物	san wu zu hua he wu	73
+色散	se san	145
+声光调制器	sheng guang tiao zhi qi	37
+生物传感	sheng wu chuan gan	9
+受激布里渊散射	shou ji bu li yuan san she	111
+受激辐射	shou ji fu she	106
+受激拉曼散射	shou ji la man san she	112
+数据中心互连	shu ju zhong xin hu lian	2
+倏逝波	shu shi bo	151
+双折射	shuang zhe she	137
+四波混频	si bo hun pin	113
+锁模	suo mo	99
+条形波导	tiao xing bo dao	64
+外差检测	wai cha jian ce	87
+外光电效应	wai guang dian xiao ying	97
+外腔反馈	wai qiang fan kui	100
+弯曲波导	wan qu bo dao	43
+微波光子学	wei bo guang zi xue	1
+微环谐振器	wei huan xie zhen qi	47
+误码率	wu ma lv	82
+硒化锌	xi hua xin	68
+狭缝波导	xia feng bo dao	62
+相干光通信	xiang gan guang tong xin	12
+相干检测	xiang gan jian ce	88
+相控阵	xiang kong zhen	5
+相速度	xiang su du	143
+相位匹配	xiang wei pi pei	134
+相位调制器	xiang wei tiao zhi qi	28
+相位噪声	xiang wei zao sheng	85
+响应度	xiang ying du	94
+谐振	xie zhen	127
+信噪比	xin zao bi	91
+雪崩倍增	xue beng bei zeng	96
+雪崩光电二极管	xue beng guang dian er ji guan	32
+眼图	yan tu	83
+氧化钽	yang hua tan	69
+有效折射率	you xiao zhe she lv	150
+阈值电流	yu zhi dian liu	103
+原子层沉积	yuan zi ceng chen ji	20
+载流子耗尽	zai liu zi hao jin	116
+载流子注入	zai liu zi zhu ru	117
+噪声等效功率	zao sheng deng xiao gong lv	92
+增益系数	zeng yi xi shu	104
+阵列波导光栅	zhen lie bo dao guang shan	50
+自映像原理	zi ying xiang yuan li	130
+自由光谱范围	zi you guang pu fan wei	126

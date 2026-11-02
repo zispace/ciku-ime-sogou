@@ -1,0 +1,65 @@
+# 词库名称: 印刷词库
+# 词库分类: 其他
+# 词库描述: 印刷词库
+# 词条样例: 邮票纸、拷贝纸、照排机、打样机、扫描仪
+# 解析词数: 58
+# 解析异常: 0
+
+包装薄膜	bao zhuang bao mo	42
+包装防伪	bao zhuang fang wei	9
+标识防伪	biao zhi fang wei	7
+玻璃油墨	bo li you mo	16
+产品防伪	chan pin fang wei	10
+打样机	da yang ji	45
+电晕笔	dian yun bi	18
+分切机	fen qie ji	24
+复合机	fu he ji	25
+覆膜机	fu mo ji	32
+功能薄膜	gong neng bao mo	40
+挂历印刷	gua li yin shua	4
+刮墨刀	gua mo dao	20
+海报印刷	hai bao yin shua	6
+降解薄膜	jiang jie bao mo	39
+胶版纸	jiao ban zhi	56
+胶辊	jiao gun	22
+搅墨棒	jiao mo bang	17
+胶印机	jiao yin ji	38
+开槽机	kai cao ji	23
+拷贝纸	kao bei zhi	49
+名片印刷	ming pian yin shua	3
+模切机	mu qie ji	29
+农用薄膜	nong yong bao mo	41
+喷码机打孔机	pen ma ji da kong ji	34
+票据印刷	piao ju yin shua	1
+热敏纸	re min zhi	48
+柔印机	rou yin ji	35
+扫描仪	sao miao yi	44
+晒版机	shai ban ji	46
+商标防伪	shang biao fang wei	8
+上光机	shang guang ji	31
+书刊纸	shu kan zhi	54
+水辊	shui gun	21
+水印纸	shui yin zhi	52
+丝印机	si yin ji	37
+塑料油墨	su liao you mo	14
+台历印刷	tai li yin shua	5
+烫金机	tang jin ji	30
+陶瓷油墨	tao ci you mo	15
+铜版纸	tong ban zhi	55
+信封印刷	xin feng yin shua	2
+新闻纸	xin wen zhi	57
+压痕机	ya hen ji	28
+压纹机	ya wen ji	27
+压纸轮	ya zhi lun	19
+艺术纸	yi shu zhi	50
+移印机	yi yin ji	36
+印布油墨	yin bu you mo	11
+印刷词库	yin shua ci ku	58
+印铁油墨	yin tie you mo	13
+印纸油墨	yin zhi you mo	12
+邮票纸	you piao zhi	51
+照排机	zhao pai ji	47
+折页机	zhe ye ji	26
+制版机	zhi ban ji	43
+装订机	zhuang ding ji	33
+字典纸	zi dian zhi	53

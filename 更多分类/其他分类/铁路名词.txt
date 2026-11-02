@@ -1,0 +1,71 @@
+# 词库名称: 铁路名词
+# 词库分类: 其他
+# 词库描述: 铁路车迷专用词库
+# 词条样例: 和谐号、联控、韶山、上海铁路局
+# 解析词数: 64
+# 解析异常: 0
+
+北京铁路局	bei jing tie lu ju	8
+壁板信号机	bi ban xin hao ji	44
+磁卡车票	ci ka che piao	61
+磁卡票	ci ka piao	60
+动车组	dong che zu	56
+东风	dong feng	59
+和谐	he xie	57
+和谐号	he xie hao	49
+护路联防	hu lu lian fang	52
+济南铁路局	ji nan tie lu ju	63
+建设	jian she	3
+晋龙	jin long	2
+金轮	jin lun	1
+进站信号机	jin zhan xin hao ji	48
+空调软座普快	kong tiao ruan zuo pu kuai	36
+空调软座普快卧	kong tiao ruan zuo pu kuai wo	20
+空调软座特快	kong tiao ruan zuo te kuai	38
+空调软座特快卧	kong tiao ruan zuo te kuai wo	22
+空调硬座普快	kong tiao ying zuo pu kuai	35
+空调硬座普快卧	kong tiao ying zuo pu kuai wo	19
+空调硬座特快	kong tiao ying zuo te kuai	37
+空调硬座特快卧	kong tiao ying zuo te kuai wo	21
+联控	lian kong	50
+路票	lu piao	46
+路签	lu qian	45
+前进	qian jin	4
+软座快速	ruan zuo kuai su	29
+软座快速卧	ruan zuo kuai su wo	13
+软座普客	ruan zuo pu ke	9
+软座普快	ruan zuo pu kuai	33
+软座普快卧	ruan zuo pu kuai wo	17
+软座特快	ruan zuo te kuai	34
+软座特快卧	ruan zuo te kuai wo	18
+上海铁路局	shang hai tie lu ju	62
+上游	shang you	5
+韶山	shao shan	58
+沈阳铁路局	shen yang tie lu ju	7
+手台	shou tai	51
+手信号	shou xin hao	47
+铁道部	tie dao bu	54
+铁路局	tie lu ju	64
+新空调	xin kong tiao	43
+新空调软座快速	xin kong tiao ruan zuo kuai su	28
+新空调软座快速卧	xin kong tiao ruan zuo kuai su wo	12
+新空调软座普快	xin kong tiao ruan zuo pu kuai	39
+新空调软座普快卧	xin kong tiao ruan zuo pu kuai wo	23
+新空调软座特快	xin kong tiao ruan zuo te kuai	41
+新空调软座特快卧	xin kong tiao ruan zuo te kuai wo	25
+新空调硬座快速	xin kong tiao ying zuo kuai su	27
+新空调硬座快速卧	xin kong tiao ying zuo kuai su wo	11
+新空调硬座普快	xin kong tiao ying zuo pu kuai	40
+新空调硬座普快卧	xin kong tiao ying zuo pu kuai wo	24
+新空调硬座特快	xin kong tiao ying zuo te kuai	42
+新空调硬座特快卧	xin kong tiao ying zuo te kuai wo	26
+新曙光	xin shu guang	55
+硬座快速	ying zuo kuai su	30
+硬座快速卧	ying zuo kuai su wo	14
+硬座普客	ying zuo pu ke	10
+硬座普快	ying zuo pu kuai	32
+硬座普快卧	ying zuo pu kuai wo	16
+硬座特快	ying zuo te kuai	31
+硬座特快卧	ying zuo te kuai wo	15
+中华人民共和国铁道部	zhong hua ren min gong he guo tie dao bu	53
+转向架	zhuan xiang jia	6

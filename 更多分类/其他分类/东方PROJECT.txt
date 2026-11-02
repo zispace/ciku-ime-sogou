@@ -1,0 +1,237 @@
+# 词库名称: 东方PROJECT
+# 词库分类: 其它
+# 词库描述: 东方系列的人物、称号及部分二次创作
+# 词条样例: 黑白、雾雨魔理沙、人生赢家、博丽灵梦、黑白老鼠、快晴的巫女
+# 解析词数: 230
+# 解析异常: 0
+
+阿燐	a lin	11
+爱丽丝	ai li si	183
+傲娇	ao jiao	181
+八坂大妈	ba ban da ma	43
+八坂神奈子	ba ban shen nai zi	46
+八卦记者	ba gua ji zhe	60
+八意永琳	ba yi yong lin	101
+八云橙	ba yun cheng	126
+八云蓝	ba yun lan	124
+八云紫	ba yun zi	119
+八咫	ba zhi	8
+白百合	bai bai he	140
+白莉莉	bai li li	139
+稗田阿求	bai tian a qiu	30
+白兔子	bai tu zi	89
+白岩	bai yan	165
+白泽	bai ze	86
+半灵	ban ling	134
+半兽	ban shou	85
+笨蛋	ben dan	189
+闭上的眼	bi shang de yan	4
+变态	bian tai	34
+博丽灵梦	bo li ling meng	230
+不良少女	bu liang shao nv	77
+不死鸟	bu si niao	80
+虫姬	chong ji	145
+大妈	da ma	26
+大人的女儿	da ren de nv er	155
+大婶	da shen	44
+大兔子	da tu zi	90
+大胃王	da wei wang	128
+大小姐	da xiao jie	152
+大妖精	da yao jing	188
+呆毛神	dai mao shen	185
+低调女	di diao nv	170
+电鳗	dian man	41
+东方萃梦想	dong fang cui meng xiang	208
+东方地灵殿	dong fang di ling dian	203
+东方绯想天	dong fang fei xiang tian	205
+东方非想天则	dong fang fei xiang tian ze	196
+东方封魔录	dong fang feng mo lu	215
+东方风神录	dong fang feng shen lu	204
+东方怪绮谈	dong fang guai qi tan	212
+东方红魔乡	dong fang hong mo xiang	211
+东方花映塚	dong fang hua ying zhong	207
+东方幻想乡	dong fang huan xiang xiang	213
+东方灵异传	dong fang ling yi chuan	216
+东方梦时空	dong fang meng shi kong	214
+东方儚月抄	dong fang meng yue chao	201
+东方求闻史纪	dong fang qiu wen shi ji	197
+东方三月精	dong fang san yue jing	198
+东方文花帖	dong fang wen hua tie	206
+东方香霖堂	dong fang xiang lin tang	199
+东方星莲船	dong fang xing lian chuan	202
+东方妖妖梦	dong fang yao yao meng	210
+东方永夜抄	dong fang yong ye chao	209
+东方紫香花	dong fang zi xiang hua	200
+东风谷早苗	dong feng gu zao miao	52
+毒舌	du she	171
+读心术	du xin shu	17
+毒药	du yao	67
+多多良小伞	duo duo liang xiao san	3
+恶魔犬	e mo quan	157
+恶戏兔	e xi tu	96
+二小姐	er xiao jie	149
+风见幽香	feng jian you xiang	66
+腹黑兔	fu hei tu	97
+芙兰朵露	fu lan duo lu	150
+钢加农	gang jia nong	45
+公主	gong zhu	105
+狗狗	gou gou	53
+古明地觉	gu ming di jue	19
+古明地恋	gu ming di lian	7
+怪蜀黍	guai shu shu	33
+广藿香	guang huo xiang	173
+害虫	hai chong	143
+海底鸡	hai di ji	78
+好色魔妖怪	hao se mo yao guai	116
+河城荷取	he cheng he qu	56
+核弹	he dan	9
+河童	he tong	55
+黑白	hei bai	222
+黑白后宫	hei bai hou gong	178
+黑白老鼠	hei bai lao shu	220
+黑谷山女	hei gu shan nv	28
+黑化	hei hua	179
+黑猫	hei mao	125
+黑幕伪	hei mu wei	167
+黑兔子	hei tu zi	94
+横纲级别相扑手	heng gang ji bie xiang pu shou	166
+红白	hong bai	229
+虹川三姐妹	hong chuan san jie mei	136
+红色有角倍速	hong se you jiao bei su	20
+猴子	hou zi	36
+花妖	hua yao	65
+魂魄妖梦	hun po yao meng	135
+火鸡	huo ji	79
+火焰猫燐	huo yan mao lin	13
+嫉妒女	ji du nv	23
+家具屋	jia ju wu	104
+键山雏	jian shan chu	58
+姐姐	jie jie	151
+九尾	jiu wei	121
+快晴的巫女	kuai qing de wu nv	225
+蓝白	lan bai	51
+懒人	lan ren	75
+老师	lao shi	84
+老鼠王	lao shu wang	0
+乐园的巫女	le yuan de wu nv	224
+乐园绝妙的巫女	le yuan jue miao de wu nv	219
+蕾迪	lei di	168
+蕾咪	lei mi	153
+蕾米莉亚	lei mi li ya	154
+莉格露	li ge lu	146
+莉莉白	li li bai	141
+莉莉霍瓦特	li li huo wa te	142
+铃兰	ling lan	68
+灵乌路空	ling wu lu kong	10
+铃仙	ling xian	93
+露米娅	lu mi ya	195
+绿白	lv bai	131
+猫车	mao che	12
+梅蒂欣	mei di xin	69
+妹抖长	mei dou chang	158
+妹様	mei yang	148
+门番	men fan	163
+咪铃	mi ling	162
+魔炮	mo pao	217
+娜兹玲	na zi ling	1
+奶牛	nai niu	82
+女仆长	nv pu chang	159
+帕琪	pa qi	175
+帕秋莉	pa qiu li	177
+蓬莱山辉夜	peng lai shan hui ye	106
+普通的黑魔法使	pu tong de hei mo fa shi	218
+琪露诺	qi lu nuo	190
+琪丝美	qi si mei	14
+桥姬	qiao ji	24
+青蛙	qing wa	48
+青蛙子	qing wa zi	47
+犬走椛	quan zou hua	54
+人生赢家	ren sheng ying jia	221
+乳牛	ru niu	83
+骚灵乐团	sao ling yue tuan	138
+森近霖之助	sen jin lin zhi zhu	35
+傻毛	sha mao	186
+山田	shan tian	72
+上白泽慧音	shang bai ze hui yin	87
+少女臭	shao nv chou	109
+射命丸射命丸射命丸	she ming wan she ming wan she ming wan	59
+射命丸文	she ming wan wen	64
+神绮	shen qi	187
+师匠	shi jiang	100
+十进制	shi jin zhi	193
+十六夜咲夜	shi liu ye xiao ye	160
+式神	shi shen	123
+石头	shi tou	38
+十万巫女	shi wan wu nv	226
+史文癖	shi wen pi	29
+是这样吗	shi zhe yang ma	191
+十字位	shi zi wei	192
+手办女	shou ban nv	182
+受兔	shou tu	88
+水桥帕露希	shui qiao pa lu xi	25
+四季映姬	si ji ying ji	73
+死神	si shen	74
+素裸天狐	su luo tian hu	120
+太太	tai tai	184
+桃子	tao zi	37
+藤原妹红	teng yuan mei hong	81
+天狗	tian gou	62
+天狐	tian hu	122
+天子	tian zi	39
+庭师	ting shi	133
+听诊器	ting zhen qi	16
+偷窥狂	tou kui kuang	117
+图书	tu shu	176
+土蜘蛛	tu zhi zhu	27
+亡灵	wang ling	129
+文文	wen wen	63
+无底洞	wu di dong	127
+乌冬	wu dong	91
+无节操	wu jie cao	227
+乌鸦	wu ya	61
+无意识	wu yi shi	6
+雾雨魔理沙	wu yu mo li sha	223
+西瓜	xi gua	107
+隙间	xi jian	118
+西行寺幽幽子	xi xing si you you zi	130
+香草	xiang cao	174
+香霖	xiang lin	32
+宵暗之妖怪	xiao an zhi yao guai	194
+小五	xiao wu	18
+宵夜	xiao ye	156
+小野冢小町	xiao ye zhong xiao ding	76
+洩矢诹访子	xie shi zou fang zi	49
+心电图	xin dian tu	5
+星熊勇仪	xing xiong yong yi	22
+阎王	yan wang	70
+药师	yao shi	99
+腋巫女	ye wu nv	228
+伊吹萃香	yi chui cui xiang	108
+因幡帝	yin fan di	98
+永江衣玖	yong jiang yi jiu	42
+拥有变态之名的绅士	yong you bian tai zhi ming de shen shi	31
+永远的岁	yong yuan de sui	115
+游戏	you xi	21
+园丁	yuan ding	132
+云居一轮云山	yun ju yi lun yun shan	2
+噪音	zao yin	137
+诈欺师	zha qi shi	95
+炸虾	zha xia	71
+宅姬	zhai ji	103
+宅女	zhai nv	172
+蟑螂	zhang lang	144
+中国	zhong guo	164
+竹取姬	zhu qu ji	102
+主人	zhu ren	15
+转转神	zhuan zhuan shen	57
+紫阿姨	zi a yi	113
+自闭女	zi bi nv	180
+紫豆芽	zi dou ya	169
+紫姐	zi jie	112
+紫妈	zi ma	114
+紫奶	zi nai	111
+紫婶	zi shen	110
+总受	zong shou	161
+钻头娘	zuan tou niang	40
+最终鬼畜妹	zui zhong gui chu mei	147
+座药	zuo yao	92

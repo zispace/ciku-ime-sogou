@@ -1,0 +1,127 @@
+# 词库名称: 南京保险快速理赔
+# 词库分类: 其他
+# 词库描述: 专门针对南京交通事故快速理赔
+# 词条样例: 旧件需回收、外地代查勘、材料及代查勘收据一并邮回贵公司、报案、追尾
+# 解析词数: 120
+# 解析异常: 0
+
+安吉	an ji	21
+报案	bao an	106
+宝铁龙	bao tie long	17
+备胎	bei tai	40
+备胎罩	bei tai zhao	39
+玻璃报价包含安装等一切费用	bo li bao jia bao han an zhuang deng yi qie fei yong	9
+玻璃单独破碎	bo li dan du po sui	105
+补漆	bu qi	53
+材料及代查勘收据一并邮回贵公司	cai liao ji dai cha kan shou ju yi bing you hui gui gong si	110
+侧围	ce wei	41
+长福新港	chang fu xin gang	31
+车主报案时站车后	che zhu bao an shi zhan che hou	12
+车主报案时站车前	che zhu bao an shi zhan che qian	13
+大灯框架	da deng kuang jia	36
+大灯抛光	da deng pao guang	65
+大灯清洗器	da deng qing xi qi	71
+大灯清洗器喷嘴	da deng qing xi qi pen zui	69
+单方事故	dan fang shi gu	120
+导致损失方位报反	dao zhi sun shi fang wei bao fan	11
+德驰	de chi	4
+电瓶	dian ping	57
+吊耳	diao er	83
+防冻液	fang dong ye	55
+福佳	fu jia	29
+福联	fu lian	30
+副水壶	fu shui hu	58
+福耀	fu yao	10
+干燥瓶	gan zao ping	59
+钢圈	gang quan	66
+广本新港	guang ben xin gang	32
+广本雨田	guang ben yu tian	33
+广汽穗丰新港	guang qi sui feng xin gang	16
+国通	guo tong	14
+汉虹	han hong	25
+后档	hou dang	73
+后盖	hou gai	81
+划痕需验车	hua hen xu yan che	114
+华星	hua xing	24
+黄埔	huang pu	22
+集风罩	ji feng zhao	60
+机盖	ji gai	82
+机盖立标	ji gai li biao	3
+加油口盖	jia you kou gai	1
+简易处理	jian yi chu li	108
+铰链	jiao lian	38
+铰链调整	jiao lian tiao zheng	37
+金泰天创	jin tai tian chuang	20
+旧件需回收	jiu jian xu hui shou	113
+朗驰	lang chi	19
+冷媒	leng mei	56
+冷凝器	leng ning qi	63
+两前雾灯	liang qian wu deng	90
+两前照灯	liang qian zhao deng	91
+林枫	lin feng	27
+羚奥	ling ao	28
+铝圈	lv quan	67
+排气管后段	pai qi guan hou duan	96
+前档	qian dang	74
+前面板	qian mian ban	42
+牵引钩	qian yin gou	68
+牵引钩口盖	qian yin gou kou gai	2
+轻度	qing du	99
+三车追尾	san che zhui wei	103
+双方事故	shuang fang shi gu	117
+双环忆海	shuang huan yi hai	34
+水箱	shui xiang	62
+水箱框架	shui xiang kuang jia	61
+四车追尾	si che zhui wei	101
+提供发票	ti gong fa piao	35
+提供交通事故责任认定书	ti gong jiao tong shi gu ze ren ren ding shu	115
+天鸿	tian hong	23
+停放被砸	ting fang bei za	118
+停放被撞	ting fang bei zhuang	119
+同等责任	tong deng ze ren	109
+外地代查勘	wai di dai cha kan	111
+万帮	wan bang	18
+五车追尾	wu che zhui wei	100
+无人伤	wu ren shang	104
+协商处理	xie shang chu li	107
+协众	xie zhong	26
+修复	xiu fu	54
+一次定损概不追加	yi ci ding sun gai bu zhui jia	112
+右防擦板	you fang ca ban	5
+右后轮眉	you hou lun mei	47
+右后轮眉外罩	you hou lun mei wai zhao	43
+右后下槛	you hou xia kan	75
+右拉门	you la men	79
+右内尾灯	you nei wei deng	84
+右前保	you qian bao	51
+右前轮眉	you qian lun mei	49
+右前轮眉外罩	you qian lun mei wai zhao	45
+右前下槛	you qian xia kan	77
+右前照灯	you qian zhao deng	94
+右前转向灯	you qian zhuan xiang deng	92
+右踏杠	you ta gang	7
+右外尾灯	you wai wei deng	86
+右叶子板灯	you ye zi ban deng	88
+雨感	yu gan	72
+致诚	zhi cheng	15
+支架	zhi jia	64
+重度	zhong du	97
+中度	zhong du	98
+主车全责	zhu che quan ze	116
+追尾	zhui wei	102
+总成	zong cheng	70
+左防擦板	zuo fang ca ban	6
+左后轮眉	zuo hou lun mei	48
+左后轮眉外罩	zuo hou lun mei wai zhao	44
+左后下槛	zuo hou xia kan	76
+左拉门	zuo la men	80
+左内尾灯	zuo nei wei deng	85
+左前保	zuo qian bao	52
+左前轮眉	zuo qian lun mei	50
+左前轮眉外罩	zuo qian lun mei wai zhao	46
+左前下槛	zuo qian xia kan	78
+左前照灯	zuo qian zhao deng	95
+左前转向灯	zuo qian zhuan xiang deng	93
+左踏杠	zuo ta gang	8
+左外尾灯	zuo wai wei deng	87
+左叶子板灯	zuo ye zi ban deng	89

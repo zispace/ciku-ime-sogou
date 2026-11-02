@@ -1,0 +1,135 @@
+# 词库名称: 网游-时空战记
+# 词库分类: 其它
+# 词库描述: 《时空战记》是一款2D大型Q版角色扮演类网络游戏 更多《时空战记》信息请浏览 http://xin.766.com/
+# 词条样例: 爆裂射击、被动属性、冲刺、地裂之斧、第二章、第三章
+# 解析词数: 128
+# 解析异常: 0
+
+暗黑弹	an hei dan	128
+百步穿杨	bai bu chuan yang	127
+百毒箭	bai du jian	126
+坂本龙马	ban ben long ma	1
+爆裂人	bao lie ren	124
+爆裂射击	bao lie she ji	123
+暴躁	bao zao	125
+被动属性	bei dong shu xing	122
+缠绕箭	chan rao jian	121
+长击	chang ji	120
+长矛刺	chang mao ci	119
+嘲讽	chao feng	117
+朝鲜皇宫	chao xian huang gong	118
+沉默	chen mo	116
+冲刺	chong ci	115
+第二章	di er zhang	113
+地裂之斧	di lie zhi fu	114
+第三章	di san zhang	112
+第一章	di yi zhang	111
+冬神的降临	dong shen de jiang lin	109
+斗士	dou shi	108
+法师	fa shi	107
+疯狂	feng kuang	105
+风神弹	feng shen dan	106
+攻击	gong ji	104
+弓手	gong shou	103
+弓佣兵	gong yong bing	102
+弓之狂风	gong zhi kuang feng	101
+广寒楼	guang han lou	100
+海盗藏宝洞穴	hai dao cang bao dong xue	99
+海底的世界	hai di de shi jie	98
+寒冰箭	han bing jian	97
+寒冰枪	han bing qiang	96
+核弹爆破	he dan bao po	95
+黑船港口	hei chuan gang kou	94
+回春符	hui chun fu	90
+恢复	hui fu	93
+恢复生命	hui fu sheng ming	92
+恢复咒术	hui fu zhou shu	91
+混乱术	hun luan shu	89
+火球术	huo qiu shu	88
+火焰溅射	huo yan jian she	87
+火焰矛	huo yan mao	86
+火焰侵袭	huo yan qin xi	85
+机器洞穴	ji qi dong xue	84
+疾行	ji xing	82
+集中精神	ji zhong jing shen	83
+剑气斩	jian qi zhan	79
+剑士	jian shi	78
+减益	jian yi	81
+减益伤害	jian yi shang hai	80
+巨斧斩	ju fu zhan	77
+觉醒	jue xing	76
+砍柴	kan chai	75
+亢奋	kang fen	74
+快速射击	kuai su she ji	73
+狂暴弹	kuang bao dan	72
+雷电长矛	lei dian chang mao	71
+力量迸发	li liang beng fa	69
+李顺行	li shun xing	70
+疗伤术	liao shang shu	68
+烈火弹	lie huo dan	67
+猎手	lie shou	66
+骆金	luo jin	65
+矛兵	mao bing	64
+猛兽弹	meng shou dan	62
+蒙毅	meng yi	63
+迷惑术	mi huo shu	61
+瞄准	miao zhun	60
+敏捷迸发	min jie beng fa	59
+魔法风暴	mo fa feng bao	58
+目标专注	mu biao zhuan zhu	56
+幕府军械库	mu fu jun xie ku	57
+匿迹	ni ji	55
+朋克俱乐部	peng ke ju le bu	54
+霹雳	pi li	53
+破军枪	po jun qiang	52
+破烂的船	po lan de chuan	51
+奇袭斩	qi xi zhan	50
+千里箭	qian li jian	49
+强击斩	qiang ji zhan	48
+桥西的老巢	qiao xi de lao chao	47
+秦国	qin guo	46
+青海医生	qing hai yi sheng	45
+群体攻击	qun ti gong ji	44
+人王之守护	ren wang zhi shou hu	43
+日本	ri ben	42
+萨那可	sa na ke	41
+闪避	shan bi	40
+闪电枪	shan dian qiang	39
+闪跃	shan yue	38
+神速	shen su	37
+生命绽放	sheng ming zhan fang	36
+撕裂斩	si lie zhan	35
+死亡之箭	si wang zhi jian	34
+体力迸发	ti li beng fa	33
+调准射击	tiao zhun she ji	110
+铁皮人	tie pi ren	32
+突击斩	tu ji zhan	31
+兔子洞穴	tu zi dong xue	29
+土佐领主	tu zuo ling zhu	30
+王者之剑	wang zhe zhi jian	28
+无力斩	wu li zhan	27
+新罗	xin luo	26
+新太郎	xin tai lang	25
+虚弱射击	xu ruo she ji	24
+旋风斩	xuan feng zhan	23
+雪人的巢穴	xue ren de chao xue	22
+巡察队长	xun cha dui zhang	21
+野猪的乐园	ye zhu de le yuan	20
+乙女	yi nv	19
+易水白龙洞	yi shui bai long dong	18
+意志唤醒	yi zhi huan xing	17
+引导箭	yin dao jian	15
+阴风斩	yin feng zhan	16
+勇气	yong qi	14
+增益	zeng yi	13
+增益伤害	zeng yi shang hai	12
+战斗的勇气	zhan dou de yong qi	11
+张保皋	zhang bao gao	10
+张建荣	zhang jian rong	9
+郑年	zheng nian	8
+治愈术	zhi yu shu	7
+治愈之手	zhi yu zhi shou	6
+咒术童子	zhou shu tong zi	5
+主动攻击	zhu dong gong ji	4
+专注防御	zhuan zhu fang yu	3
+专注攻击	zhuan zhu gong ji	2

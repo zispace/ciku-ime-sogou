@@ -1,0 +1,68 @@
+# 词库名称: 网游-仙侠梦想
+# 词库分类: 其它
+# 词库描述: 《仙侠梦想》是一款修仙为背景的横版战棋MMORGP网页游戏 更多《仙侠梦想》信息请浏览 http://xin.766.com/
+# 词条样例: 大眼怪、洪菲艳、猴王、打造、村长
+# 解析词数: 61
+# 解析异常: 0
+
+白狐	bai hu	61
+卜群	bu qun	60
+仓库	cang ku	59
+成年毛球怪	cheng nian mao qiu guai	58
+池与	chi yu	57
+仇言	chou yan	56
+村长	cun zhang	55
+大当家	da dang jia	53
+大眼怪	da yan guai	52
+打造	da zao	54
+二当家	er dang jia	51
+防具	fang ju	50
+蝮蛇	fu she	2
+戈壁毒鼠	ge bi du shu	49
+戈壁狼王	ge bi lang wang	48
+戈壁老鼠	ge bi lao shu	47
+公冶顺	gong ye shun	46
+杭伯敬	hang bo jing	45
+洪菲艳	hong fei yan	44
+猴王	hou wang	43
+狐狸	hu li	42
+虎王	hu wang	40
+狐王	hu wang	41
+华安	hua an	39
+黄世仁	huang shi ren	38
+技能	ji neng	37
+剧情	ju qing	36
+客栈	ke zhan	35
+老虎	lao hu	34
+老年戈壁土狼	lao nian ge bi tu lang	33
+雷老虎	lei lao hu	32
+临水镇	lin shui zhen	31
+龙巧	long qiao	30
+陆惠锦	lu hui jin	29
+沐星村	mu xing cun	3
+暮云村	mu yun cun	28
+皮蛮	pi man	27
+祁冠	qi guan	26
+钱抚	qian fu	25
+钱致	qian zhi	24
+邱宁	qiu ning	23
+尚勤	shang qin	22
+谭兴	tan xing	21
+谭莺	tan ying	20
+唐白虎	tang bai hu	19
+蔚田	wei tian	18
+巫可芳	wu ke fang	16
+武器	wu qi	15
+武心	wu xin	14
+仙侠梦想	xian xia meng xiang	13
+项巢	xiang chao	12
+萧武	xiao wu	11
+辛学	xin xue	10
+药品	yao pin	9
+易宏进	yi hong jin	8
+羿仪	yi yi	1
+游商	you shang	7
+尉迟婉	yu chi wan	17
+宇文莫	yu wen mo	6
+杂货	za huo	5
+朱大风	zhu da feng	4

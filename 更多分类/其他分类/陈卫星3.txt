@@ -1,0 +1,74 @@
+# 词库名称: 陈卫星3
+# 词库分类: 其他
+# 词库描述: 天能
+# 词条样例: 天能国际、天能动力国际、退电池、退回电池、维护电池、换新
+# 解析词数: 67
+# 解析异常: 0
+
+澳柯玛	ao ke ma	32
+宝岛两轮	bao dao liang lun	49
+比得文	bi de wen	48
+慈溪康鑫摩托车有限公司	ci xi kang xin mo tuo che you xian gong si	3
+电池	dian chi	60
+郭先勇	guo xian yong	47
+杭州三园工具有限公司	hang zhou san yuan gong ju you xian gong si	2
+河南新鸽摩托车有限公司	he nan xin ge mo tuo che you xian gong si	8
+宏福老大	hong fu lao da	46
+宏福老二	hong fu lao er	45
+华延	hua yan	44
+换新	huan xin	52
+惠州市康通车业科技有限公司	hui zhou shi kang tong che ye ke ji you xian gong si	10
+捷安特	jie an te	33
+捷马	jie ma	35
+零星客户	ling xing ke hu	36
+麦科特集团电助动车有限公司	mai ke te ji tuan dian zhu dong che you xian gong si	11
+宁夏北奥电子科技有限公司	ning xia bei ao dian zi ke ji you xian gong si	4
+宁夏石嘴山办事处	ning xia shi zui shan ban shi chu	16
+宁夏石嘴山办事处佘建锋	ning xia shi zui shan ban shi chu she jian feng	15
+平罗雅迪	ping luo ya di	37
+人行对面	ren hang dui mian	34
+上海凤凰	shang hai feng huang	30
+上海卡摩动力科技有限公司	shang hai ka mo dong li ke ji you xian gong si	12
+上海绿亮电子电器有限公司	shang hai lv liang dian zi dian qi you xian gong si	13
+上海永久	shang hai yong jiu	38
+深圳市铂金自动车制造有限公司	shen zhen shi bo jin zi dong che zhi zao you xian gong si	7
+石嘴山办事处	shi zui shan ban shi chu	18
+石嘴山办事处佘建锋	shi zui shan ban shi chu she jian feng	14
+石嘴山佘建锋	shi zui shan she jian feng	17
+售后电池	shou hou dian chi	53
+售后服务部	shou hou fu wu bu	29
+斯波兹曼	si bo zi man	43
+天能	tian neng	67
+天能电池	tian neng dian chi	66
+天能动力	tian neng dong li	65
+天能动力国际	tian neng dong li guo ji	63
+天能动力国际集团	tian neng dong li guo ji ji tuan	62
+天能国际	tian neng guo ji	64
+天能集团	tian neng ji tuan	61
+退电池	tui dian chi	59
+退回电池	tui hui dian chi	58
+万婷	wan ting	21
+王晓明	wang xiao ming	22
+维护	wei hu	57
+维护电池	wei hu dian chi	55
+无锡航翔车业有限公司	wu xi hang xiang che ye you xian gong si	5
+无锡益佰车业有限公司	wu xi yi bai che ye you xian gong si	1
+小李你好	xiao li ni hao	19
+小鸟	xiao niao	42
+小鸟店	xiao niao dian	41
+小余你好	xiao yu ni hao	20
+信管部	xin guan bu	27
+新日	xin ri	40
+雅马哈	ya ma ha	39
+英克莱	ying ke lai	31
+营销二部	ying xiao er bu	26
+营销计划部	ying xiao ji hua bu	28
+张敖根	zhang ao gen	24
+张天任	zhang tian ren	25
+浙江博特休闲用品有限公司	zhe jiang bo te xiu xian yong pin you xian gong si	6
+浙江省长兴天能电源有限公司	zhe jiang sheng chang xing tian neng dian yuan you xian gong si	51
+浙江天能电池有限公司	zhe jiang tian neng dian chi you xian gong si	50
+周松祥	zhou song xiang	23
+周转	zhou zhuan	56
+周转电池	zhou zhuan dian chi	54
+珠海东之尼车业有限公司	zhu hai dong zhi ni che ye you xian gong si	9

@@ -1,0 +1,114 @@
+# 词库名称: IT圈
+# 词库分类: 其他
+# 词库描述: IT圈人名、公司名、专用词等
+# 词条样例: 袁闯、朱军、张英刚、陈俊彪、刘旭
+# 解析词数: 107
+# 解析异常: 0
+
+安继强	an ji qiang	32
+毕东	bi dong	97
+曾登高	ceng deng gao	103
+查晓丹	cha xiao dan	29
+柴丽华	chai li hua	77
+常俊婷	chang jun ting	82
+陈鼎	chen ding	92
+陈继伟	chen ji wei	83
+陈俊彪	chen jun biao	98
+陈丽辉	chen li hui	61
+陈敏	chen min	75
+陈瑞江	chen rui jiang	71
+陈小华	chen xiao hua	19
+陈欣华	chen xin hua	76
+陈照培	chen zhao pei	38
+程琰	cheng yan	30
+程永莉	cheng yong li	31
+迟殿龙	chi dian long	24
+丁如玉	ding ru yu	33
+董旭	dong xu	21
+杜倩	du qian	59
+杜晓磊	du xiao lei	25
+范维肖	fan wei xiao	96
+方芳	fang fang	5
+冯珊	feng shan	56
+付江	fu jiang	60
+高雁峰	gao yan feng	79
+葛惠芹	ge hui qin	74
+郭合爱	guo he ai	6
+郭红俊	guo hong jun	99
+郭梅松	guo mei song	93
+哈燕楠	ha yan nan	3
+韩磊	han lei	72
+郝钰	hao yu	70
+侯建勋	hou jian xun	100
+胡爱华	hu ai hua	4
+胡红芳	hu hong fang	23
+黄文江	huang wen jiang	89
+黄玉玲	huang yu ling	28
+姜磊	jiang lei	40
+蒋涛	jiang tao	107
+焦昕秋	jiao xin qiu	62
+教永娜	jiao yong na	2
+金魏巍	jin wei wei	67
+柯妍	ke yan	55
+孔德举	kong de ju	15
+孔祥利	kong xiang li	44
+李敏	li min	27
+黎昕	li xin	54
+李哲	li zhe	58
+廖政昀	liao zheng yun	41
+林锦黛	lin jin dai	45
+刘皓	liu hao	34
+刘洪洁	liu hong jie	51
+刘金雨	liu jin yu	49
+刘晓玉	liu xiao yu	7
+刘旭	liu xu	94
+柳运青	liu yun qing	1
+龙如俊	long ru jun	87
+路宏	lu hong	36
+孟岩	meng yan	63
+孟迎霞	meng ying xia	53
+牧伟	mu wei	104
+穆永立	mu yong li	8
+欧阳璟	ou yang jing	52
+潘微微	pan wei wei	43
+曲延青	qu yan qing	13
+沈逸	shen yi	88
+司巧蕾	si qiao lei	18
+孙洪静	sun hong jing	69
+孙婷婷	sun ting ting	35
+田慧星	tian hui xing	73
+王丹	wang dan	26
+王集鹄	wang ji hu	91
+王静	wang jing	66
+王颖	wang ying	39
+魏卉	wei hui	12
+武力	wu li	22
+武悦	wu yue	84
+吴志民	wu zhi min	46
+谢蔚	xie wei	17
+谢先明	xie xian ming	81
+邢淼	xing miao	9
+熊妍妍	xiong yan yan	20
+徐松泉	xu song quan	80
+徐文杰	xu wen jie	68
+杨爱红	yang ai hong	11
+尹广磊	yin guang lei	90
+应晓冬	ying xiao dong	37
+袁闯	yuan chuang	106
+岳笑南	yue xiao nan	78
+张翠平	zhang cui ping	57
+张浩祥	zhang hao xiang	47
+张辉	zhang hui	85
+张鹏	zhang peng	16
+张姗姗	zhang shan shan	10
+张艳	zhang yan	64
+张翼	zhang yi	42
+张一雷	zhang yi lei	101
+张英刚	zhang ying gang	102
+张媛	zhang yuan	65
+赵建平	zhao jian ping	48
+郑柯	zheng ke	50
+周海珠	zhou hai zhu	14
+周兆成	zhou zhao cheng	95
+诸航宇	zhu hang yu	86
+朱军	zhu jun	105

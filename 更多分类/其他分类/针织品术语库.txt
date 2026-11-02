@@ -1,0 +1,94 @@
+# 词库名称: 针织品术语库
+# 词库分类: 其他
+# 词库描述: 部分针织品术语
+# 词条样例: 单面针织物、集圈针织物、长毛绒针织物、丝盖棉针织物、褶裥经编织物
+# 解析词数: 87
+# 解析异常: 0
+
+白纱手套	bai sha shou tao	45
+薄绒	bao rong	61
+薄绒衫	bao rong shan	24
+本色棉纱手套	ben se mian sha shou tao	44
+长毛绒针织物	chang mao rong zhen zhi wu	76
+长统袜	chang tong wa	56
+衬纬经编织物	chen wei jing bian zhi wu	68
+呈圆筒形的针织裙	cheng yuan tong xing de zhen zhi qun	1
+单面针织物	dan mian zhen zhi wu	84
+短统袜	duan tong wa	58
+多梳经编织物	duo shu jing bian zhi wu	71
+服装	fu zhuang	31
+桂地手套	gui di shou tao	39
+汗布	han bu	65
+汗布手套	han bu shou tao	36
+汗衫	han shan	29
+厚绒	hou rong	62
+厚绒衫	hou rong shan	25
+混纺针织衫	hun fang zhen zhi shan	17
+集圈手套	ji quan shou tao	40
+集圈针织物	ji quan zhen zhi wu	78
+加固袜	jia gu wa	49
+贾卡花色经编织物	jia ka hua se jing bian zhi wu	67
+碱缩汗布	jian suo han bu	64
+锦纶经编布手套	jin lun jing bian bu shou tao	32
+锦纶衫	jin lun shan	19
+经编针织物	jing bian zhen zhi wu	85
+腈纶衫	jing lun shan	18
+开襟衫	kai jin shan	16
+开衫	kai shan	15
+连裤袜	lian ku wa	48
+两面针织衫	liang mian zhen zhi shan	12
+罗口手套	luo kou shou tao	42
+罗口袜	luo kou wa	55
+罗纹针织物	luo wen zhen zhi wu	81
+毛圈针织物	mao quan zhen zhi wu	75
+棉毛布	mian mao bu	66
+棉毛衫	mian mao shan	28
+棉毛手套	mian mao shou tao	35
+平板手套	ping ban shou tao	38
+平口手套	ping kou shou tao	43
+平口袜	ping kou wa	52
+平针手套	ping zhen shou tao	41
+起绒针织物	qi rong zhen zhi wu	77
+绒衫	rong shan	26
+绒线衫	rong xian shan	21
+手套	shou tao	47
+双反面针织物	shuang fan mian zhen zhi wu	79
+双罗纹针织物	shuang luo wen zhen zhi wu	80
+双面针织物	shuang mian zhen zhi wu	83
+双纱布	shuang sha bu	63
+双梳经编织物	shuang shu jing bian zhi wu	72
+丝盖棉针织物	si gai mian zhen zhi wu	73
+松紧口袜	song jin kou wa	53
+套衫	tao shan	14
+提花针织物	ti hua zhen zhi wu	74
+兔毛衫	tu mao shan	20
+袜品	wa pin	59
+网孔经编织物	wang kong jing bian zhi wu	70
+纬编针织物	wei bian zhen zhi wu	86
+纬平针织物	wei ping zhen zhi wu	82
+无跟袜	wu gen wa	50
+细绒	xi rong	60
+细绒衫	xi rong shan	23
+橡口袜	xiang kou wa	54
+羊毛衫	yang mao shan	22
+羊绒手套	yang rong shou tao	33
+运动衫	yun dong shan	27
+褶裥经编织物	zhe jian jing bian zhi wu	69
+针织背心	zhen zhi bei xin	13
+针织长裤	zhen zhi chang ku	6
+针织衬裤	zhen zhi chen ku	10
+针织短裤	zhen zhi duan ku	7
+针织连衫裙	zhen zhi lian shan qun	3
+针织坯布手套	zhen zhi pi bu shou tao	37
+针织平脚裤	zhen zhi ping jiao ku	9
+针织裙	zhen zhi qun	4
+针织绒布手套	zhen zhi rong bu shou tao	34
+针织三角裤	zhen zhi san jiao ku	8
+针织衫	zhen zhi shan	30
+针织手套	zhen zhi shou tao	46
+针织物	zhen zhi wu	87
+针织游冰衣	zhen zhi you bing yi	11
+针织游泳裤	zhen zhi you yong ku	5
+针织圆筒裙	zhen zhi yuan tong qun	2
+直筒袜	zhi tong wa	51
+中统袜	zhong tong wa	57

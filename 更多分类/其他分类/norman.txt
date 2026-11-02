@@ -1,0 +1,158 @@
+# 词库名称: norman
+# 词库分类: 其他
+# 词库描述: 我的一些常用词库，主要是一些工作相关的内容
+# 词条样例: 界址、裁剪区、测绘、地籍、地籍处
+# 解析词数: 151
+# 解析异常: 0
+
+北京市局	bei jing shi ju	147
+标准分幅图	biao zhun fen fu tu	146
+裁剪	cai jian	145
+裁剪区	cai jian qu	144
+裁剪输出	cai jian shu chu	143
+测绘	ce hui	142
+测量队	ce liang dui	141
+测评	ce ping	140
+查封	cha feng	139
+查封冻结	cha feng dong jie	137
+初始登记	chu shi deng ji	136
+初始库	chu shi ku	135
+地籍	di ji	134
+地籍处	di ji chu	133
+地籍号	di ji hao	132
+地籍网	di ji wang	131
+地类	di lei	130
+地类图斑	di lei tu ban	129
+地理	di li	128
+地貌	di mao	127
+地区	di qu	126
+地图	di tu	125
+地物	di wu	124
+地形	di xing	123
+地形地貌	di xing di mao	122
+抵押	di ya	121
+地址	di zhi	120
+点状	dian zhuang	119
+调查	diao cha	118
+调查表	diao cha biao	117
+调查前置	diao cha qian zhi	116
+冻结	dong jie	138
+二调	er tiao	115
+二调办	er tiao ban	114
+分布式	fen bu shi	113
+分层	fen ceng	112
+分幅	fen fu	111
+分幅图	fen fu tu	110
+分割	fen ge	109
+分割登记	fen ge deng ji	108
+分局	fen ju	107
+分析图	fen xi tu	106
+符号	fu hao	105
+符号管理器	fu hao guan li qi	104
+耕地	geng di	103
+管理区	guan li qu	102
+规程	gui cheng	101
+归档	gui dang	100
+规范	gui fan	99
+国土资源部	guo tu zi yuan bu	98
+国土资源局	guo tu zi yuan ju	97
+合并	he bing	96
+核查	he cha	95
+核对	he dui	94
+缓冲	huan chong	93
+基本农田	ji ben nong tian	92
+基本图	ji ben tu	91
+技术讨论会	ji shu tao lun hui	90
+技术支持	ji shu zhi chi	89
+技术支持部	ji shu zhi chi bu	88
+集所	ji suo	87
+集体土地	ji ti tu di	86
+集用宗	ji yong zong	85
+界标	jie biao	84
+街道号	jie dao hao	83
+街道级	jie dao ji	82
+街坊号	jie fang hao	81
+街坊内	jie fang nei	80
+街坊图	jie fang tu	79
+界址	jie zhi	151
+界址点	jie zhi dian	150
+界址线	jie zhi xian	149
+矩形裁剪	ju xing cai jian	78
+开发复垦	kai fa fu ken	77
+开发园区	kai fa yuan qu	76
+空间表	kong jian biao	75
+空间库	kong jian ku	74
+空间数据库	kong jian shu ju ku	73
+控制点	kong zhi dian	72
+控制点名	kong zhi dian ming	71
+控制网	kong zhi wang	70
+历史库	li shi ku	69
+隶属	li shu	68
+临时库	lin shi ku	67
+零星地类	ling xing de lei	66
+目录树	mu lu shu	65
+配置工具	pei zhi gong ju	64
+平衡表	ping heng biao	63
+坡度级别	po du ji bie	62
+坡度图	po du tu	61
+起始点	qi shi dian	60
+切片图	qie pian tu	59
+区域图	qu yu tu	58
+全屏范围设置	quan ping fan wei she zhi	57
+权属性质	quan shu xing zhi	56
+任意区域	ren yi qu yu	55
+瑞得	rui de	54
+扫描件	sao miao jian	53
+审批表	shen pi biao	52
+申请表	shen qing biao	51
+申请人	shen qing ren	50
+申请书	shen qing shu	49
+市场部	shi chang bu	48
+市局	shi ju	47
+矢量化	shi liang hua	46
+使用权	shi yong quan	45
+手工台帐	shou gong tai zhang	44
+收件单	shou jian dan	43
+数据入库	shu ju ru ku	42
+数据源	shu ju yuan	41
+数据组	shu ju zu	40
+属性表	shu xing biao	39
+属性库	shu xing ku	38
+所有权	suo you quan	37
+他项证	ta xiang zheng	36
+台帐	tai zhang	35
+套合	tao he	34
+田坎	tian kan	33
+统计簿	tong ji bu	32
+土地登记	tu di deng ji	31
+土地登记办法	tu di deng ji ban fa	30
+土地利用	tu di li yong	29
+土地证	tu di zheng	28
+图幅	tu fu	27
+图件	tu jian	26
+图廓	tu kuo	25
+图例	tu li	24
+椭球	tuo qiu	23
+文档库	wen dang ku	22
+现势	xian shi	21
+现势库	xian shi ku	20
+限制登记	xian zhi deng ji	19
+线状地物	xian zhuang di wu	18
+相邻线	xiang lin xian	17
+行政编码	xing zheng bian ma	16
+行政服务	xing zheng fu wu	15
+行政服务事项	xing zheng fu wu shi xiang	14
+要素层	yao su ceng	13
+要素代码	yao su dai ma	12
+一体化	yi ti hua	11
+预检查	yu jian cha	10
+正射影像图	zheng she ying xiang tu	9
+争议界	zheng yi jie	8
+指北针	zhi bei zhen	7
+专题图	zhuan ti tu	6
+自相交	zi xiang jiao	5
+子宗	zi zong	4
+总登记	zong deng ji	3
+宗地	zong di	148
+宗地号	zong di hao	2
+宗地图	zong di tu	1

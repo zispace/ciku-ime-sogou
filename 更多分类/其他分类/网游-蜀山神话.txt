@@ -1,0 +1,188 @@
+# 词库名称: 网游-蜀山神话
+# 词库分类: 其它
+# 词库描述: 《蜀山神话》是由厦门御风行数码科技公司自主研发的全三维MMORPG 更多《蜀山神话》信息请浏览 http://xin.766.com/
+# 词条样例: 八阵迷宫、采集工具、赤光虎、赤虹子、初临望月、初试手中兵
+# 解析词数: 181
+# 解析异常: 0
+
+八阵迷宫	ba zhen mi gong	181
+碧羽鸾	bi yu luan	180
+兵甲天官	bing jia tian guan	179
+采集	cai ji	178
+采集工具	cai ji gong ju	177
+趁火打劫	chen huo da jie	176
+赤光虎	chi guang hu	175
+炽光虎	chi guang hu	172
+赤虹子	chi hong zi	174
+赤眼	chi yan	173
+炽焰金牛	chi yan jin niu	171
+炽翼凌凰	chi yi ling huang	170
+初临望月	chu lin wang yue	169
+初试手中兵	chu shi shou zhong bing	168
+存宝之所	cun bao zhi suo	167
+大师姐	da shi jie	166
+带上仙宠	dai shang xian chong	165
+地藏殿	di cang dian	164
+谛听	di ting	3
+第一只仙宠	di yi zhi xian chong	163
+点睛之石	dian jing zhi shi	162
+毒刺芝妖	du ci zhi yao	161
+二等参果	er deng can guo	160
+二级护手	er ji hu shou	159
+二级武器	er ji wu qi	158
+二级鞋子	er ji xie zi	157
+二级腰佩	er ji yao pei	156
+二级衣服	er ji yi fu	155
+二级元神甲	er ji yuan shen jia	154
+二级元神气	er ji yuan shen qi	153
+返回六合界	fan hui lu he jie	152
+飞石山魈	fei shi shan xiao	151
+飞行守卫	fei xing shou wei	150
+凤无双	feng wu shuang	149
+副本	fu ben	148
+副本试练	fu ben shi lian	147
+甘果赠佳人	gan guo zeng jia ren	146
+攻击万魂幡	gong ji wan hun fan	145
+归还锤子	gui huan chui zi	144
+鬼炎傀儡兵	gui yan kui lei bing	141
+归耀	gui yao	143
+归一	gui yi	142
+亥昆的下落	hai kun de xia luo	140
+寒冰指	han bing zhi	139
+寒骨子	han gu zi	138
+浑元击	hun yuan ji	137
+技能	ji neng	136
+剑芒	jian mang	135
+剑仙	jian xian	134
+剑仙师兄	jian xian shi xiong	133
+解毒药水	jie du yao shui	131
+结界山	jie jie shan	132
+解蛇毒	jie she du	130
+金朵	jin duo	129
+镜花池副本	jing hua chi fu ben	127
+精英	jing ying	128
+净月水仙	jing yue shui xian	126
+救命良药	jiu ming liang yao	125
+绝云岭	jue yun ling	124
+君子报仇十年不晚	jun zi bao chou shi nian bu wan	123
+苦戒	ku jie	122
+兰之病	lan zhi bing	121
+炼妖洞天	lian yao dong tian	120
+林双儿	lin shuang er	119
+灵者	ling zhe	118
+灵者前辈	ling zhe qian bei	117
+灵尊	ling zun	116
+刘村宝	liu cun bao	115
+柳宿仙子	liu su xian zi	113
+流星逐月	liu xing zhu yue	114
+六合界	lu he jie	112
+落风	luo feng	111
+梅采道	mei cai dao	110
+美酒与凿刀	mei jiu yu zao dao	109
+魔化珠仙	mo hua zhu xian	108
+魔心境	mo xin jing	107
+南宫俊	nan gong jun	106
+骑宠	qi chong	104
+七星莲花台	qi xing lian hua tai	105
+前往六合界	qian wang lu he jie	103
+前往神迹村	qian wang shen ji cun	102
+前往天瑶湖	qian wang tian yao hu	101
+乔奕奕	qiao yi yi	100
+秦风	qin feng	99
+情缘副本	qing yuan fu ben	97
+青云子	qing yun zi	98
+全新的凿刀	quan xin de zao dao	96
+日神	ri shen	95
+日神师长	ri shen shi zhang	94
+日神武器	ri shen wu qi	93
+日神武器之灵	ri shen wu qi zhi ling	92
+三级天照石	san ji tian zhao shi	91
+三级武器	san ji wu qi	90
+三级衣服	san ji yi fu	89
+三青鸟	san qing niao	88
+上好的石材	shang hao de shi cai	87
+神迹村	shen ji cun	86
+神迹老人	shen ji lao ren	85
+神农技能师傅	shen nong ji neng shi fu	84
+神农技能书	shen nong ji neng shu	83
+神器	shen qi	82
+神器副本	shen qi fu ben	81
+神器之路	shen qi zhi lu	80
+事半功倍	shi ban gong bei	73
+石池	shi chi	78
+石池的故事	shi chi de gu shi	77
+石池的心愿	shi chi de xin yuan	76
+试练过招	shi lian guo zhao	72
+石楠儿	shi nan er	74
+失散的弟子	shi san de di zi	79
+石一剑	shi yi jian	75
+授法宗师	shou fa zong shi	70
+受伤的珠仙妹妹	shou shang de zhu xian mei mei	69
+守熊	shou xiong	71
+水逍遥	shui xiao yao	68
+宿命魂石	su ming hun shi	67
+宿命轮回仙	su ming lun hui xian	66
+太极兽	tai ji shou	65
+讨伐蛇妖	tao fa she yao	63
+陶行	tao xing	64
+天剑	tian jian	62
+天雷闪	tian lei shan	61
+天龙	tian long	60
+天神之凤	tian shen zhi feng	59
+天神之凰	tian shen zhi huang	58
+天水崖	tian shui ya	57
+天悟子	tian wu zi	56
+天瑶湖	tian yao hu	55
+天瑶湖水	tian yao hu shui	54
+天瑶老人	tian yao lao ren	53
+天瑶之危	tian yao zhi wei	52
+突出重围	tu chu chong wei	51
+望月城	wang yue cheng	50
+温故知新	wen gu zhi xin	49
+无相洞天	wu xiang dong tian	48
+洗宠丹	xi chong dan	47
+仙宠师	xian chong shi	46
+仙合丹	xian he dan	45
+仙阙玉兔	xian que yu tu	43
+仙子召唤	xian zi zhao huan	44
+啸风翼	xiao feng yi	42
+笑头陀	xiao tou tuo	41
+谢新友	xie xin you	40
+谢言秋	xie yan qiu	39
+新手	xin shou	38
+新手武器	xin shou wu qi	37
+修理装备	xiu li zhuang bei	36
+胥眉儿	xu mei er	1
+雪玲珑	xue ling long	35
+寻找仙宠	xun zhao xian chong	34
+瑶池仙子	yao chi xian zi	33
+药仙	yao xian	32
+药仙弟子	yao xian di zi	31
+一等参果	yi deng can guo	30
+一等神菱草	yi deng shen ling cao	29
+以毒攻毒	yi du gong du	24
+一级护手	yi ji hu shou	28
+一级头盔	yi ji tou kui	27
+一级武器	yi ji wu qi	26
+一级衣服	yi ji yi fu	25
+异派修真者	yi pai xiu zhen zhe	23
+翼人阴谋	yi ren yin mou	22
+翼蛇同盟	yi she tong meng	21
+幽火银牛	you huo yin niu	20
+余甘果	yu gan guo	19
+月神	yue shen	18
+月神师姐	yue shen shi jie	17
+月影洞	yue ying dong	16
+战场	zhan chang	15
+珍藏的凿刀	zhen cang de zao dao	14
+真武秦风	zhen wu qin feng	13
+镇妖塔	zhen yao ta	12
+致老朋友	zhi lao peng you	11
+芷云棋阵	zhi yun qi zhen	2
+仲儒	zhong ru	10
+仲裳	zhong shang	9
+珠仙	zhu xian	8
+珠仙姐姐	zhu xian jie jie	7
+装备武器	zhuang bei wu qi	6
+宗派使者	zong pai shi zhe	5
+组队	zu dui	4

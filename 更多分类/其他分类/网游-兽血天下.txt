@@ -1,0 +1,203 @@
+# 词库名称: 网游-兽血天下
+# 词库分类: 其它
+# 词库描述: 更多《网游-兽血天下》信息请浏览 http://xin.766.com/
+# 词条样例: 白银女妖、百战金刚戒、比蒙钢筋铁骨符、比蒙铁骨作战重甲、城墙、大恶魔之毁灭环
+# 解析词数: 196
+# 解析异常: 0
+
+靶场	ba chang	195
+巴提兹熔岩怪人	ba ti zi rong yan guai ren	196
+白银女妖	bai yin nv yao	194
+百战金刚戒	bai zhan jin gang jie	193
+比蒙钢筋铁骨符	bi meng gang jin tie gu fu	192
+比蒙铁骨作战重甲	bi meng tie gu zuo zhan zhong jia	191
+碧青铜镯	bi qing tong zhuo	190
+蝙蝠巢穴	bian fu chao xue	2
+步兵营	bu bing ying	189
+残杀者剑	can sha zhe jian	188
+仓库	cang ku	187
+长靴	chang xue	186
+尘土元素	chen tu yuan su	185
+城墙	cheng qiang	184
+城镇中心	cheng zhen zhong xin	183
+冲锋圣骑士链	chong feng sheng qi shi lian	182
+璀璨之星鞋	cui can zhi xing xie	4
+大地龙之魂魄腰	da di long zhi hun po yao	181
+大地之神木人	da di zhi shen mu ren	180
+大恶魔之毁灭环	da e mo zhi hui mie huan	179
+大象围栏	da xiang wei lan	178
+导师衣	dao shi yi	177
+地窖	di jiao	176
+地心烈焰之熔铸护腕	di xin lie yan zhi rong zhu hu wan	175
+地狱陶土偶人	di yu tao tu ou ren	174
+貂皮靴	diao pi xue	1
+斗魂之带	dou hun zhi dai	173
+毒龙酸甲腐蚀盔	du long suan jia fu shi kui	172
+法冠	fa guan	170
+伐木场	fa mu chang	171
+风暴掌控者胜利指环	feng bao zhang kong zhe sheng li zhi huan	169
+风神之疾速神带	feng shen zhi ji su shen dai	168
+风速之羽冠	feng su zhi yu guan	167
+风衣	feng yi	166
+风中之牙带	feng zhong zhi ya dai	165
+钢盔	gang kui	164
+钢铁之寸劲腕	gang tie zhi cun jin wan	163
+骨环	gu huan	162
+光芒祈祷神语法冠	guang mang qi dao shen yu fa guan	161
+光明祭祀杖	guang ming ji si zhang	160
+光之乞愿塔	guang zhi qi yuan ta	159
+诡诈妖术环	gui zha yao shu huan	158
+黑暗导师剑	hei an dao shi jian	157
+黑暗毁灭武者甲	hei an hui mie wu zhe jia	156
+黑曜石魔像	hei yao shi mo xiang	155
+虹之元素腕	hong zhi yuan su wan	154
+护法大主教之镯	hu fa da zhu jiao zhi zhuo	152
+护符	hu fu	151
+护腕	hu wan	150
+护腰	hu yao	149
+虎爪戒	hu zhao jie	153
+幻化咒语魔力靴	huan hua zhou yu mo li xue	148
+荒漠行者盔	huang mo xing zhe kui	147
+浑浊木刻雕像	hun zhuo mu ke diao xiang	146
+火精灵仇恨环	huo jing ling chou hen huan	145
+祭祀	ji si	142
+祭坛	ji tan	143
+机械工厂	ji xie gong chang	144
+尖刺盔	jian ci kui	140
+剪刀手爱德华	jian dao shou ai de hua	139
+坚韧巨力之龙鳞腕	jian ren ju li zhi long lin wan	141
+箭塔	jian ta	137
+践踏者之靴	jian ta zhe zhi xue	138
+教堂	jiao tang	136
+戒指	jie zhi	135
+金刚不坏衣	jin gang bu huai yi	134
+金刚符	jin gang fu	133
+金矿	jin kuang	132
+浸染龙血屠杀大剑	jin ran long xue tu sha da jian	129
+金属傀儡魔偶	jin shu kui lei mo ou	131
+禁咒之能魔导师法冠	jin zhou zhi neng mo dao shi fa guan	130
+巨人之力腰	ju ren zhi li yao	128
+军事指挥所	jun shi zhi hui suo	127
+开拓者耐力鞋	kai tuo zhe nai li xie	126
+狂暴地狱火元素	kuang bao di yu huo yuan su	125
+狂暴石头守卫	kuang bao shi tou shou wei	124
+傀儡铁壁甲	kui lei tie bi jia	123
+冷酷寻觅之杀伐者	leng ku xun mi zhi sha fa zhe	122
+灵魂使徒之静默法杖	ling hun shi tu zhi jing mo fa zhang	121
+灵魂行者之悲鸣带	ling hun xing zhe zhi bei ming dai	120
+流光腰	liu guang yao	119
+龙筋纠结裂魂之怒带	long jin jiu jie lie hun zhi nu dai	118
+麻木半身人	ma mu ban shen ren	117
+猛兽驾驭者进攻宝戒	meng shou jia yu zhe jin gong bao jie	116
+秘库	mi ku	115
+民居	min ju	114
+魔法矮树人	mo fa ai shu ren	113
+魔法链	mo fa lian	112
+魔法师	mo fa shi	111
+魔力灌注之紫水晶镯	mo li guan zhu zhi zi shui jing zhuo	110
+魔能征服者灵气法衣	mo neng zheng fu zhe ling qi fa yi	109
+魔形盔炼狱甲	mo xing kui lian yu jia	108
+魔翼大岩魔巨剑	mo yi da yan mo ju jian	107
+魔域谷烈焰剑	mo yu gu lie yan jian	106
+木雕骷髅战士	mu diao ku lou zhan shi	104
+木雕傀儡魔像	mu diao kui lei mo xiang	105
+木剑	mu jian	103
+木图腾腕	mu tu teng wan	102
+木屋	mu wu	101
+泥塘傀儡	ni tang kui lei	100
+逆袭者盔	ni xi zhe kui	99
+炮台	pao tai	98
+平鞋	ping xie	97
+破灭重生心灵巨盔	po mie chong sheng xin ling ju kui	96
+破天带	po tian dai	95
+祈愿精神之苦修者	qi yuan jing shen zhi ku xiu zhe	94
+虔诚智慧灵识软鞋	qian cheng zhi hui ling shi ruan xie	3
+潜行者甲	qian xing zhe jia	93
+青铜浊泥机甲人	qing tong zhuo ni ji jia ren	92
+驱魔者腰	qu mo zhe yao	91
+权杖	quan zhang	90
+热血呼唤狂化激发符	re xue hu huan kuang hua ji fa fu	89
+人族	ren zu	88
+锐眼之戒	rui yan zhi jie	87
+森林独角兽戒	sen lin du jiao shou jie	86
+杀戮之靴	sha lu zhi xue	85
+闪电雷鸟阔带	shan dian lei niao kuo dai	84
+闪耀星辰迷离珠链	shan yao xing chen mi li zhu lian	83
+神殿守护尊者衣	shen dian shou hu zun zhe yi	78
+身甲	shen jia	82
+深蓝海洋之心链	shen lan hai yang zhi xin lian	81
+深蓝之瞳镯	shen lan zhi tong zhuo	80
+神庙	shen miao	77
+神木守护神腰	shen mu shou hu shen yao	76
+深渊恶魔之刺心巨剑	shen yuan e mo zhi ci xin ju jian	79
+圣殿堂主教杖	sheng dian tang zhu jiao zhang	74
+圣光护法者冠	sheng guang hu fa zhe guan	73
+圣护服天映衣	sheng hu fu tian ying yi	72
+生命华美之乐章腰	sheng ming hua mei zhi le zhang yao	75
+圣羽炽天使法杖	sheng yu chi tian shi fa zhang	71
+石盾武士	shi dun wu shi	69
+石灰石巨人	shi hui shi ju ren	68
+石火元素	shi huo yuan su	67
+时间流失韶华之伤腰	shi jian liu shi shao hua zhi shang yao	63
+石箭手	shi jian shou	66
+狮鹫巢穴	shi jiu chao xue	70
+石马骑士	shi ma qi shi	65
+石头皇冠巨人	shi tou huang guan ju ren	64
+守护者符	shou hu zhe fu	60
+守护者之玉镯	shou hu zhe zhi yu zhuo	59
+手甲	shou jia	62
+兽人大主教符	shou ren da zhu jiao fu	58
+兽型魔偶	shou xing mo ou	57
+手镯	shou zhuo	61
+兽族	shou zu	56
+术士鞋	shu shi xie	55
+水晶机关憎恶骑士	shui jing ji guan zeng wu qi shi	54
+水晶机关憎恶武士	shui jing ji guan zeng wu wu shi	53
+水晶矿	shui jing kuang	52
+撕裂旋风机甲	si lie xuan feng ji jia	51
+锁链甲	suo lian jia	50
+泰坦钢铁意志冠	tai tan gang tie yi zhi guan	49
+塘泥尖头士兵	tang ni jian tou shi bing	48
+塘泥石头战车	tang ni shi tou zhan che	47
+天界神圣荣耀指环	tian jie shen sheng rong yao zhi huan	46
+天堂光明圣域戒	tian tang guang ming sheng yu jie	45
+铁匠铺	tie jiang pu	44
+头盔	tou kui	43
+拓荒者耐力靴	tuo huang zhe nai li xue	42
+外交部	wai jiao bu	41
+巫毒木魔偶	wu du mu mo ou	40
+无尽虚空暴怒护符	wu jin xu kong bao nu hu fu	38
+巫木之环	wu mu zhi huan	39
+武器	wu qi	36
+无情突袭者致命战甲	wu qing tu xi zhe zhi ming zhan jia	37
+洗礼者冠	xi li zhe guan	35
+先驱者衣	xian qu zhe yi	34
+贤者之鞋	xian zhe zhi xie	32
+先知者链	xian zhi zhe lian	33
+项链	xiang lian	31
+象牙环	xiang ya huan	30
+修罗杖	xiu luo zhang	29
+锈铁剑	xiu tie jian	28
+血色萨满符	xue se sa man fu	26
+学院	xue yuan	27
+腰带	yao dai	25
+要塞	yao sai	24
+野蛮人之怒盔	ye man ren zhi nu kui	23
+议会	yi hui	22
+异界魔能聚炼宝戒	yi jie mo neng ju lian bao jie	21
+银闪之光链	yin shan zhi guang lian	20
+英灵不灭护身法衣	ying ling bu mie hu shen fa yi	19
+英勇无惧冲锋战靴	ying yong wu ju chong feng zhan xue	18
+羽带	yu dai	17
+玉器镯	yu qi zhuo	16
+圆戒	yuan jie	14
+元素漩涡风暴法杖	yuan su xuan wo feng bao fa zhang	15
+摘星者杖	zhai xing zhe zhang	13
+战歌之语大萨满战盔	zhan ge zhi yu da sa man zhan kui	12
+战魂无尽意志腕	zhan hun wu jin yi zhi wan	11
+战甲	zhan jia	10
+针刺腕	zhen ci wan	8
+真惠之语神速鞋	zhen hui zhi yu shen su xie	9
+知识冠	zhi shi guan	7
+众神之泪晶钻流光链	zhong shen zhi lei jing zuan liu guang lian	6
+自然女神之祝福镯	zi ran nv shen zhi zhu fu zhuo	5

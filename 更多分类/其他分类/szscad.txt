@@ -1,0 +1,61 @@
+# 词库名称: szscad
+# 词库分类: 其他
+# 词库描述: 标识制作类
+# 词条样例: 玻璃蒙砂、氩弧焊机、二氧化碳保护焊、等离子切割机、贴墙安装
+# 解析词数: 54
+# 解析异常: 0
+
+安迪板	an di ban	48
+安迪板烤漆	an di ban kao qi	47
+报价单	bao jia dan	12
+玻璃蒙砂	bo li meng sha	42
+玻璃喷砂	bo li pen sha	44
+草地牌	cao di pai	16
+冲击钻	chong ji zuan	37
+出菲林	chu fei lin	43
+打水磨	da shui mo	7
+等离子切割机	deng li zi qie ge ji	38
+灯箱字	deng xiang zi	4
+电解板	dian jie ban	53
+电脑雕刻机	dian nao diao ke ji	41
+吊挂安装	diao gua an zhuang	33
+吊挂灯箱	diao gua deng xiang	5
+镀锌板	du xin ban	50
+二氧化碳保护焊	er yang hua tan bao hu han	39
+房门号	fang men hao	27
+方向指示牌	fang xiang zhi shi pai	26
+付款方式	fu kuan fang shi	9
+割膜喷漆	ge mo pen qi	45
+刮腻子	gua ni zi	8
+激光切割	ji guang qie ge	51
+金属背光立体字	jin shu bei guang li ti zi	3
+禁止攀爬	jin zhi pan pa	19
+禁止停车	jin zhi ting che	21
+警告牌	jing gao pai	14
+科室牌	ke shi pai	28
+立体灯箱字	li ti deng xiang zi	2
+楼层牌	lou ceng pai	29
+楼栋号	lou dong hao	30
+楼栋指示牌	lou dong zhi shi pai	31
+落地安装	luo di an zhuang	34
+球面字	qiu mian zi	1
+送货单	song huo dan	11
+贴墙安装	tie qiang an zhuang	36
+温馨提示	wen xin ti shi	24
+温馨提示牌	wen xin ti shi pai	25
+吸塑字	xi su zi	6
+消防疏散图	xiao fang shu san tu	18
+小区地图牌	xiao qu di tu pai	32
+小区平面图	xiao qu ping mian tu	17
+小心滑倒	xiao xin hua dao	22
+小心落水	xiao xin luo shui	20
+小心碰头	xiao xin peng tou	13
+氩弧焊机	ya hu han ji	40
+亚克力	ya ke li	54
+亚克力雕刻	ya ke li diao ke	52
+亚克力烤漆	ya ke li kao qi	49
+亚克力丝印	ya ke li si yin	46
+验收清单	yan shou qing dan	10
+直埋安装	zhi mai an zhuang	35
+植物牌	zhi wu pai	15
+注意事项	zhu yi shi xiang	23

@@ -1,0 +1,250 @@
+# 词库名称: 网络安全
+# 词库分类: 其他
+# 词库描述: 网络安全相关术语
+# 词条样例: 网马、红客、释放器、流氓软件、杀毒软件、上网安全助手
+# 解析词数: 243
+# 解析异常: 0
+
+艾丽莎病毒	ai li sha bing du	130
+安博士	an bo shi	213
+安博士杀毒软件	an bo shi sha du ruan jian	69
+安全报告	an quan bao gao	5
+安全风险	an quan feng xian	31
+安全浏览器	an quan liu lan qi	35
+安全卫士	an quan wei shi	225
+安全资讯	an quan zi xun	28
+安铁诺	an tie nuo	210
+安铁诺杀毒软件	an tie nuo sha du ruan jian	65
+白名单库	bai ming dan ku	203
+本地安全策略	ben di an quan ce lue	149
+本机防护	ben ji fang hu	12
+变种	bian zhong	229
+标准版	biao zhun ban	100
+病毒	bing du	243
+病毒代码	bing du dai ma	18
+病毒库	bing du ku	204
+病毒特征	bing du te zheng	17
+病毒特征库	bing du te zheng ku	15
+病毒疫情监测	bing du yi qing jian ce	98
+波特后门	bo te hou men	135
+插件	cha jian	104
+程序规则	cheng xu gui ze	25
+重写器变种	chong xie qi bian zhong	45
+重写器病毒	chong xie qi bing du	140
+初始化动态链接库	chu shi hua dong tai lian jie ku	103
+穿孔贼木马	chuan kong zei mu ma	92
+传奇夫木马	chuan qi fu mu ma	131
+传奇终结者木马	chuan qi zhong jie zhe mu ma	132
+穿越火线木马	chuan yue huo xian mu ma	47
+磁碟机蠕虫	ci die ji ru chong	139
+磁盘精灵蠕虫	ci pan jing ling ru chong	133
+大话西游木马	da hua xi you mu ma	163
+代理脚本	dai li jiao ben	172
+代理木马	dai li mu ma	94
+代理蠕虫	dai li ru chong	185
+代理释放器	dai li shi fang qi	95
+当前帐户	dang qian zhang hu	151
+登陆器	deng lu qi	173
+低优先级	di you xian ji	21
+点击器	dian ji qi	235
+定时查杀	ding shi cha sha	196
+毒霸	du ba	81
+杜脚本	du jiao ben	171
+毒眼杀毒软件	du yan sha du ruan jian	53
+多扩展名	duo kuo zhan ming	192
+多态	duo tai	198
+多引擎	duo yin qing	209
+恶毒战士病毒	e du zhan shi bing du	63
+恶意程序	e yi cheng xu	232
+反病毒工程师	fan bing du gong cheng shi	146
+反病毒急救电话	fan bing du ji jiu dian hua	38
+反病毒杀手木马	fan bing du sha shou mu ma	137
+反病毒杀手蠕虫	fan bing du sha shou ru chong	136
+反病毒终结者	fan bing du zhong jie zhe	170
+反病毒咨询	fan bing du zi xun	105
+反汇编	fan hui bian	145
+防火墙	fang huo qiang	202
+防水墙	fang shui qiang	201
+访问控制	fang wen kong zhi	26
+费尔	fei er	68
+费尔托斯特	fei er tuo si te	212
+费尔托斯特杀毒软件	fei er tuo si te sha du ruan jian	67
+飞塔	fei ta	216
+飞塔杀毒软件	fei ta sha du ruan jian	72
+高优先级	gao you xian ji	23
+攻击	gong ji	199
+挂马网站	gua ma wang zhan	37
+关键字	guan jian zi	43
+管理员账户	guan li yuan zhang hu	27
+广告程序	guang gao cheng xu	230
+光盘版	guang pan ban	99
+国内互联网安全	guo nei hu lian wang an quan	36
+哈希信息	ha xi xin xi	165
+黑洞后门	hei dong hou men	120
+黑客	hei ke	238
+黑名单库	hei ming dan ku	108
+黑炸弹蠕虫	hei zha dan ru chong	115
+恒氏杀毒软件	heng shi sha du ruan jian	56
+红客	hong ke	237
+红色女孩后门	hong se nv hai hou men	114
+红太阳杀毒软件	hong tai yang sha du ruan jian	57
+后门	hou men	164
+华夏木马	hua xia mu ma	186
+幻影后门	huan ying hou men	119
+灰鸽子后门	hui ge zi hou men	96
+机器狗蠕虫	ji qi gou ru chong	113
+即时升级	ji shi sheng ji	190
+极速波蠕虫	ji su bo ru chong	86
+加密算法	jia mi suan fa	157
+键盘记录器	jian pan ji lu qi	175
+剑网木马	jian wang mu ma	91
+江民	jiang min	221
+江民杀毒软件	jiang min sha du ruan jian	79
+进程信息	jin cheng xin xi	19
+金狐盗号木马	jin hu dao hao mu ma	109
+金山	jin shan	48
+金山毒霸	jin shan du ba	222
+金山毒霸杀毒软件	jin shan du ba sha du ruan jian	80
+巨人木马	ju ren mu ma	2
+巨人终结者木马	ju ren zhong jie zhe mu ma	116
+卡巴斯基	ka ba si ji	220
+卡巴斯基杀毒软件	ka ba si ji sha du ruan jian	78
+开机查杀	kai ji cha sha	194
+空密码	kong mi ma	39
+跨区域脚本病毒	kua qu yu jiao ben bing du	112
+链接点击器	lian jie dian ji qi	174
+流氓软件	liu mang ruan jian	231
+流行木马	liu xing mu ma	13
+漏洞	lou dong	239
+漏洞扫描	lou dong sao miao	14
+漏洞扫描与修复	lou dong sao miao yu xiu fu	33
+鲁欧蠕虫	lu ou ru chong	123
+绿伞杀毒软件	lv san sha du ruan jian	60
+迈克菲	mai ke fei	217
+迈克菲杀毒软件	mai ke fei sha du ruan jian	73
+梅勒斯木马	mei le si mu ma	141
+梦幻西游木马	meng huan xi you mu ma	162
+蜜蜂大盗木马	mi feng da dao mu ma	89
+密码大盗木马	mi ma da dao mu ma	111
+密码学	mi ma xue	147
+免费杀毒软件	mian fei sha du ruan jian	49
+模块	mo kuai	189
+模块规则	mo kuai gui ze	24
+魔兽世界木马	mo shou shi jie mu ma	169
+魔域木马	mo yu mu ma	188
+墨者安全专家	mo zhe an quan zhuan jia	59
+木马	mu ma	242
+木马清理王	mu ma qing li wang	55
+木马群	mu ma qun	64
+木马网址库	mu ma wang zhi ku	32
+木马下载器	mu ma xia zai qi	168
+凝逸反毒	ning yi fan du	58
+诺顿	nuo dun	75
+诺顿杀毒软件	nuo dun sha du ruan jian	74
+屏保查杀	ping bao cha sha	195
+屏保密码	ping bao mi ma	20
+破冰病毒	po bing bing du	122
+破坏者	po huai zhe	184
+破天一剑终结者木马	po tian yi jian zhong jie zhe mu ma	121
+启动目录	qi dong mu lu	150
+启动项	qi dong xiang	10
+启发	qi fa	207
+奇迹世界木马	qi ji shi jie mu ma	1
+嵌入木马	qian ru mu ma	30
+嵌入式杀毒	qian ru shi sha du	193
+敲诈者木马	qiao zha zhe mu ma	85
+清理专家	qing li zhuan jia	224
+驱动	qu dong	153
+趋势	qu shi	219
+趋势杀毒软件	qu shi sha du ruan jian	77
+热血江湖木马	re xue jiang hu mu ma	167
+蠕虫	ru chong	241
+蠕虫王蠕虫	ru chong wang ru chong	129
+蠕虫下载器	ru chong xia zai qi	177
+瑞星	rui xing	223
+瑞星安全报告	rui xing an quan bao gao	46
+瑞星防火墙	rui xing fang huo qiang	83
+瑞星卡卡上网安全助手	rui xing ka ka shang wang an quan zhu shou	82
+瑞星全功能安全软件	rui xing quan gong neng an quan ruan jian	42
+瑞星杀毒软件	rui xing sha du ruan jian	84
+瑞星在线杀毒	rui xing zai xian sha du	41
+弱密码	ruo mi ma	40
+萨博瑞斯蠕虫	sa bo rui si ru chong	117
+赛门铁克	sai men tie ke	218
+赛门铁克杀毒软件	sai men tie ke sha du ruan jian	76
+赛威后门	sai wei hou men	118
+散列函数	san lie han shu	154
+杀毒软件	sha du ruan jian	227
+沙盘	sha pan	34
+上网安全助手	shang wang an quan zhu shou	226
+上网防护	shang wang fang hu	11
+释放器	shi fang qi	233
+手动查杀	shou dong cha sha	197
+所有帐户	suo you zhang hu	152
+特征库	te zheng ku	16
+特征码	te zheng ma	205
+天龙八部木马	tian long ba bu mu ma	176
+跳转	tiao zhuan	29
+通行证	tong xing zheng	166
+投票脚本	tou piao jiao ben	183
+网络安全工程师	wang luo an quan gong cheng shi	50
+网络游戏窃贼木马	wang luo you xi qie zei mu ma	128
+网马	wang ma	240
+网页病毒下载器病毒	wang ye bing du xia zai qi bing du	127
+网页感染器	wang ye gan ran qi	182
+网银大盗后门	wang yin da dao hou men	90
+网游木马	wang you mu ma	187
+微点	wei dian	211
+微点主动防御软件	wei dian zhu dong fang yu ruan jian	66
+威尔佐夫蠕虫	wei er zuo fu ru chong	143
+威金蠕虫	wei jin ru chong	142
+微软漏洞	wei ruan lou dong	44
+威胁	wei xie	228
+问道木马	wen dao mu ma	3
+武装窃贼木马	wu zhuang qie zei mu ma	62
+西游木马	xi you mu ma	236
+下载版	xia zai ban	102
+下载器	xia zai qi	234
+线上游戏窃取者木马	xian shang you xi qie qu zhe mu ma	138
+小红伞	xiao hong san	214
+小红伞杀毒软件	xiao hong san sha du ruan jian	70
+小木马	xiao mu ma	124
+小蠕虫	xiao ru chong	180
+新动力防病毒软件	xin dong li fang bing du ruan jian	54
+信息加密	xin xi jia mi	158
+信息摘要算法	xin xi zhai yao suan fa	155
+性感鸡病毒	xing gan ji bing du	87
+性感相册蠕虫	xing gan xiang ce ru chong	159
+熊猫烧香蠕虫	xiong mao shao xiang ru chong	144
+熊猫卫士	xiong mao wei shi	215
+熊猫卫士杀毒软件	xiong mao wei shi sha du ruan jian	71
+寻仙木马	xun xian mu ma	4
+疫情监测	yi qing jian ce	191
+银河安全卫士	yin he an quan wei shi	52
+引擎	yin qing	208
+萤火虫木马	ying huo chong mu ma	126
+游戏盗号王木马	you xi dao hao wang mu ma	125
+云安全	yun an quan	51
+在线查毒	zai xian cha du	7
+在线求助	zai xian qiu zhu	8
+在线杀毒	zai xian sha du	6
+摘要算法	zhai yao suan fa	156
+照片骗子蠕虫	zhao pian pian zi ru chong	134
+侦测	zhen ce	200
+诊断日志	zhen duan ri zhi	9
+证券大盗木马	zheng quan da dao mu ma	88
+征途木马	zheng tu mu ma	181
+中华吸血鬼病毒	zhong hua xi xue gui bing du	61
+终结者木马	zhong jie zhe mu ma	110
+中优先级	zhong you xian ji	22
+注册表	zhu ce biao	160
+注册表编辑器	zhu ce biao bian ji qi	161
+主动防御	zhu dong fang yu	206
+注入木马下载器	zhu ru mu ma xia zai qi	179
+专杀工具	zhuan sha gong ju	106
+桌面幽灵木马	zhuo mian you ling mu ma	97
+自动运行	zi dong yun xing	178
+自动运行蠕虫	zi dong yun xing ru chong	93
+自启动	zi qi dong	107
+组策略	zu ce lue	148
+组合版	zu he ban	101

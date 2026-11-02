@@ -1,0 +1,271 @@
+# 词库名称: 网游-梦幻红楼
+# 词库分类: 其它
+# 词库描述: 更多《网游-梦幻红楼》信息请浏览 http://xin.766.com/
+# 词条样例: 八方泽、百页扇、般若诀、别样花红、兵符、兵器鉴定
+# 解析词数: 264
+# 解析异常: 0
+
+八方泽	ba fang ze	263
+芭蕉扇	ba jiao shan	264
+八音箫	ba yin xiao	262
+白帝城	bai di cheng	261
+百毒不侵	bai du bu qin	257
+百花经	bai hua jing	256
+百花缭乱	bai hua liao luan	253
+百花宛	bai hua wan	255
+百花争艳	bai hua zheng yan	254
+白木剑	bai mu jian	260
+百页扇	bai ye shan	252
+白羽扇	bai yu shan	259
+白羽扇面	bai yu shan mian	258
+本愿经	ben yuan jing	250
+壁千仞	bi qian ren	249
+别样花红	bie yang hua hong	248
+镔铁镰	bin tie lian	4
+镔铁双锤	bin tie shuang chui	3
+兵符	bing fu	247
+冰珀刀	bing po dao	244
+兵器鉴定	bing qi jian ding	246
+冰竹剑	bing zhu jian	245
+般若诀	bo re jue	251
+不动诀	bu dong jue	242
+布裤	bu ku	241
+布帽	bu mao	240
+补天石	bu tian shi	243
+布腕	bu wan	239
+布鞋	bu xie	238
+布衣	bu yi	237
+残粉香尘	can fen xiang chen	236
+沉碧剑	chen bi jian	235
+摧心钩	cui xin gou	234
+翠玉笛	cui yu di	233
+翠玉短杖	cui yu duan zhang	232
+村长	cun zhang	231
+大悲咒	da bei zhou	230
+大观园北	da guan yuan bei	229
+大观园东	da guan yuan dong	228
+大观园广场	da guan yuan guang chang	227
+大观园南	da guan yuan nan	226
+大观园西	da guan yuan xi	225
+黛玉小阁	dai yu xiao ge	1
+道具类型	dao ju lei xing	220
+稻田	dao tian	224
+稻香村	dao xiang cun	223
+稻香村商人	dao xiang cun shang ren	222
+稻香小径	dao xiang xiao jing	221
+帝王之相	di wang zhi xiang	219
+雕花双锤	diao hua shuang chui	218
+雕花双剑	diao hua shuang jian	217
+蝶舞婀娜	die wu e nuo	216
+毒刺	du ci	215
+独孤环	du gu huan	214
+渡难	du nan	213
+短笛	duan di	212
+断离刀	duan li dao	211
+法术	fa shu	210
+梵日剑	fan ri jian	8
+防御	fang yu	209
+翡翠腰佩	fei cui yao pei	2
+飞花剑舞	fei hua jian wu	208
+妃凰剑	fei huang jian	9
+风花雪月	feng hua xue yue	207
+凤曲长鸣	feng qu chang ming	205
+凤艳羽裤	feng yan yu ku	204
+凤艳羽帽	feng yan yu mao	203
+凤艳羽腕	feng yan yu wan	202
+凤艳羽鞋	feng yan yu xie	201
+凤艳羽衣	feng yan yu yi	200
+风云诀	feng yun jue	206
+附身	fu shen	199
+歌舞阎罗	ge wu yan luo	198
+归去来兮	gui qu lai xi	197
+海苍茫	hai cang mang	196
+寒冰爪	han bing zhao	195
+寒木刀	han mu dao	194
+寒月腰佩	han yue yao pei	193
+鹤舞	he wu	192
+红梅双剑	hong mei shuang jian	191
+后发制人	hou fa zhi ren	190
+护腕	hu wan	189
+花姐姐	hua jie jie	188
+花容月貌	hua rong yue mao	187
+花香解语	hua xiang jie yu	186
+黄金镰	huang jin lian	185
+黄金腰佩	huang jin yao pei	184
+慧缘大师	hui yuan da shi	183
+火燎原	huo liao yuan	182
+火玉腰佩	huo yu yao pei	181
+技能	ji neng	180
+贾镖头	jia biao tou	177
+贾母	jia mu	179
+贾雨村	jia yu cun	178
+解苦	jie ku	175
+锦上添花	jin shang tian hua	174
+精钢禅	jing gang chan	172
+精钢刀	jing gang dao	173
+镜花水月	jing hua shui yue	170
+静思	jing si	171
+镜玄祠	jing xuan ci	169
+拘魂钩	ju hun gou	168
+巨灵双锤	ju ling shuang chui	167
+开山长斧	kai shan chang fu	166
+空明舞	kong ming wu	165
+裤子	ku zi	164
+狂魔音	kuang mo yin	163
+琅嬛宫	lang huan gong	162
+狼牙双锤	lang ya shuang chui	161
+狼牙双剑	lang ya shuang jian	160
+力量	li liang	155
+离人钩	li ren gou	159
+李纨	li wan	157
+李纨小屋	li wan xiao wu	156
+李侠客	li xia ke	158
+连环钩	lian huan gou	154
+连环音	lian huan yin	153
+连环爪	lian huan zhao	152
+烈焰彩裤	lie yan cai ku	151
+烈焰彩帽	lie yan cai mao	150
+烈焰彩腕	lie yan cai wan	149
+烈焰彩鞋	lie yan cai xie	148
+烈焰彩衣	lie yan cai yi	147
+烈焰双锤	lie yan shuang chui	146
+灵刚环	ling gang huan	144
+灵力	ling li	143
+灵力上限	ling li shang xian	142
+玲珑牙	ling long ya	145
+灵石腰佩	ling shi yao pei	141
+灵犀独舞	ling xi du wu	140
+灵犀短杖	ling xi duan zhang	139
+刘姥姥	liu lao lao	138
+龙吟短箫	long yin duan xiao	137
+胧月刀	long yue dao	5
+落霞短杖	luo xia duan zhang	136
+玛瑙腰佩	ma nao yao pei	135
+帽子	mao zi	134
+秘银笛	mi yin di	133
+秘银锥	mi yin zhui	132
+苗刀	miao dao	131
+敏捷	min jie	130
+名称	ming cheng	128
+明珠短杖	ming zhu duan zhang	129
+魔音反噬	mo yin fan shi	127
+魔音绕梁	mo yin rao liang	126
+耐力	nai li	125
+宁国公	ning guo gong	124
+普度道人	pu du dao ren	122
+普渡诀	pu du jue	121
+菩提咒	pu ti zhou	123
+七宝天镜	qi bao tian jing	120
+蔷薇镰	qiang wei lian	119
+轻歌曼舞	qing ge man wu	116
+清平调	qing ping tiao	115
+青铜长斧	qing tong chang fu	118
+青铜环	qing tong huan	117
+琼浆玉液	qiong jiang yu ye	114
+秋水短杖	qiu shui duan zhang	113
+群英阁	qun ying ge	112
+日傍西山	ri bang xi shan	111
+日生辉	ri sheng hui	110
+如花似玉	ru hua si yu	109
+如梦	ru meng	108
+润泽百川	run ze bai chuan	107
+散花诀	san hua jue	106
+丧心镰	sang xin lian	105
+殇情箫	shang qing xiao	7
+摄魔音	she mo yin	104
+神附	shen fu	103
+生命值	sheng ming zhi	102
+生死劫	sheng si jie	101
+十方无敌	shi fang wu di	98
+师父	shi fu	100
+失心笛	shi xin di	99
+双短剑	shuang duan jian	97
+双面长斧	shuang mian chang fu	96
+水晶腰佩	shui jing yao pei	95
+水天短杖	shui tian duan zhang	94
+丝竹笛	si zhu di	93
+碎玉腰佩	sui yu yao pei	92
+索命	suo ming	91
+所在地图	suo zai di tu	90
+昙花一现	tan hua yi xian	6
+檀木双锤	tan mu shuang chui	89
+檀香扇	tan xiang shan	88
+桃花笛	tao hua di	87
+藤木腰佩	teng mu yao pei	86
+天魔音	tian mo yin	85
+天女加护	tian nv jia hu	84
+天鹰钩	tian ying gou	83
+挑拨离间	tiao bo li jian	82
+铁爪	tie zhao	81
+王熙凤	wang xi feng	80
+未先知	wei xian zhi	79
+纹花长斧	wen hua chang fu	78
+无常诀	wu chang jue	76
+舞蝶羽裤	wu die yu ku	69
+舞蝶羽帽	wu die yu mao	68
+舞蝶羽腕	wu die yu wan	67
+舞蝶羽鞋	wu die yu xie	66
+舞蝶羽衣	wu die yu yi	65
+吴钩	wu gou	74
+舞妹	wu mei	64
+武器	wu qi	73
+武器描述	wu qi miao shu	72
+无情刀	wu qing dao	75
+悟性	wu xing	63
+五行颠倒	wu xing dian dao	71
+五行学	wu xing xue	70
+呜咽箫	wu ye xiao	77
+袭人	xi ren	61
+夕月环	xi yue huan	62
+先发制人	xian fa zhi ren	60
+仙释	xian shi	59
+降魔舞	xiang mo wu	176
+逍遥游	xiao yao you	10
+鞋子	xie zi	58
+新手腰佩	xin shou yao pei	57
+邢夫人	xing fu ren	56
+修罗诀	xiu luo jue	55
+修罗炼狱	xiu luo lian yu	54
+玄彩丝裤	xuan cai si ku	53
+玄彩丝帽	xuan cai si mao	52
+玄彩丝腕	xuan cai si wan	51
+玄彩丝鞋	xuan cai si xie	50
+玄彩丝衣	xuan cai si yi	49
+玄冥法师	xuan ming fa shi	46
+玄铁长斧	xuan tie chang fu	48
+玄星环	xuan xing huan	47
+驯魔师	xun mo shi	45
+焰火环	yan huo huan	44
+腰带	yao dai	43
+药童	yao tong	42
+叶繁复	ye fan fu	41
+夜哭镰	ye ku lian	40
+衣服	yi fu	39
+影分身	ying fen shen	37
+樱扇	ying shan	38
+幽魂引路	you hun yin lu	36
+玉钏	yu chuan	31
+玉蜂刺	yu feng ci	33
+鱼骨双剑	yu gu shuang jian	35
+玉石腰佩	yu shi yao pei	32
+鱼跃北冥	yu yue bei ming	34
+鸳鸯	yuan yang	30
+月娥彩裤	yue e cai ku	29
+月娥彩帽	yue e cai mao	28
+月娥彩腕	yue e cai wan	27
+月娥彩鞋	yue e cai xie	26
+月娥彩衣	yue e cai yi	25
+月落乌啼	yue luo wu ti	24
+月神刀	yue shen dao	23
+云眉剑	yun mei jian	22
+云影踪	yun ying zong	21
+掌心雷	zhang xin lei	20
+折扇	zhe shan	19
+震慑	zhen she	16
+甄士隐	zhen shi yin	17
+珍珠腰佩	zhen zhu yao pei	18
+智慧	zhi hui	15
+竹节双剑	zhu jie shuang jian	13
+朱雀箫	zhu que xiao	14
+紫鹃	zi juan	12
+坐标	zuo biao	11

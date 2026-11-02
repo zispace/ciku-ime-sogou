@@ -1,0 +1,61 @@
+# 词库名称: sxm12123
+# 词库分类: 其他
+# 词库描述: 牛奶品种
+# 词条样例: 利乐包纯牛奶、利乐包花生奶、利乐包甜牛奶、利乐包强化铁锌奶、利乐包早餐奶鸡蛋
+# 解析词数: 54
+# 解析异常: 0
+
+康美包纯牛奶	kang mei bao chun niu nai	54
+康美包酸酸乳草莓	kang mei bao suan suan ru cao mei	22
+康美包酸酸乳原味	kang mei bao suan suan ru yuan wei	21
+康美苗条装真果粒草莓	kang mei miao tiao zhuang zhen guo li cao mei	5
+康美苗条装真果粒黄桃	kang mei miao tiao zhuang zhen guo li huang tao	4
+康美苗条装真果粒芦荟	kang mei miao tiao zhuang zhen guo li lu hui	3
+康美苗条装真果粒椰果	kang mei miao tiao zhuang zhen guo li ye guo	2
+利乐包纯牛奶	li le bao chun niu nai	53
+利乐包高钙低脂	li le bao gao gai di zhi	47
+利乐包高钙牛奶	li le bao gao gai niu nai	46
+利乐包核桃奶	li le bao he tao nai	52
+利乐包花生奶	li le bao hua sheng nai	51
+利乐包强化铁锌奶	li le bao qiang hua tie xin nai	45
+利乐包酸酸乳草莓	li le bao suan suan ru cao mei	20
+利乐包酸酸乳蓝莓	li le bao suan suan ru lan mei	19
+利乐包酸酸乳芦荟	li le bao suan suan ru lu hui	18
+利乐包酸酸乳芒果	li le bao suan suan ru mang guo	17
+利乐包酸酸乳猕猴桃	li le bao suan suan ru mi hou tao	12
+利乐包酸酸乳原味	li le bao suan suan ru yuan wei	16
+利乐包甜牛奶	li le bao tian niu nai	50
+利乐包晚上好成长奶	li le bao wan shang hao cheng zhang nai	43
+利乐包晚上好美容奶	li le bao wan shang hao mei rong nai	42
+利乐包晚上好营养奶	li le bao wan shang hao ying yang nai	41
+利乐包早餐奶低蔗糖麦香	li le bao zao can nai di zhe tang mai xiang	40
+利乐包早餐奶核桃	li le bao zao can nai he tao	39
+利乐包早餐奶鸡蛋	li le bao zao can nai ji dan	38
+利乐包早餐奶麦香	li le bao zao can nai mai xiang	37
+利乐包早餐奶玉米	li le bao zao can nai yu mi	36
+苗条装活力乳饮料原味四连包	miao tiao zhuang huo li ru yin liao yuan wei si lian bao	26
+苗条装妙点燕麦	miao tiao zhuang miao dian yan mai	1
+苗条装妙妙儿童营养乳酸饮品原味	miao tiao zhuang miao miao er tong ying yang ru suan yin pin yuan wei	7
+苗条装特伦苏	miao tiao zhuang te lun su	49
+苗条装特伦苏低脂	miao tiao zhuang te lun su di zhi	48
+苗条装未来星活力成长奶	miao tiao zhuang wei lai xing huo li cheng zhang nai	30
+苗条装未来星活力成长奶四连包	miao tiao zhuang wei lai xing huo li cheng zhang nai si lian bao	35
+苗条装未来星优护牛奶四连包	miao tiao zhuang wei lai xing you hu niu nai si lian bao	31
+苗条装未来星优智成长奶	miao tiao zhuang wei lai xing you zhi cheng zhang nai	28
+苗条装未来星优智成长奶四连包	miao tiao zhuang wei lai xing you zhi cheng zhang nai si lian bao	34
+苗条装未来星原味活力成长奶	miao tiao zhuang wei lai xing yuan wei huo li cheng zhang nai	29
+苗条装未来星原味活力成长奶四连包	miao tiao zhuang wei lai xing yuan wei huo li cheng zhang nai si lian bao	32
+苗条装未来星原味优智成长奶	miao tiao zhuang wei lai xing yuan wei you zhi cheng zhang nai	27
+苗条装未来星原味优智成长奶四连包	miao tiao zhuang wei lai xing yuan wei you zhi cheng zhang nai si lian bao	33
+苗条装新养道低乳糖牛奶	miao tiao zhuang xin yang dao di ru tang niu nai	44
+苗条装优智乳饮料原味四连包	miao tiao zhuang you zhi ru yin liao yuan wei si lian bao	25
+瓶装活力成长乳酸菌饮料原味四连包	ping zhuang huo li cheng zhang ru suan jun yin liao yuan wei si lian bao	24
+瓶装妙妙儿童营养乳酸饮品原味	ping zhuang miao miao er tong ying yang ru suan yin pin yuan wei	6
+瓶装酸酸乳草莓	ping zhuang suan suan ru cao mei	15
+瓶装酸酸乳芦荟	ping zhuang suan suan ru lu hui	14
+瓶装酸酸乳原味	ping zhuang suan suan ru yuan wei	13
+瓶装优智成长乳酸菌饮料原味四连包	ping zhuang you zhi cheng zhang ru suan jun yin liao yuan wei si lian bao	23
+三角包小小酸酸乳草莓	san jiao bao xiao xiao suan suan ru cao mei	11
+三角包小小酸酸乳水蜜桃	san jiao bao xiao xiao suan suan ru shui mi tao	10
+三角包小小酸酸乳甜橙	san jiao bao xiao xiao suan suan ru tian cheng	9
+三角包小小酸酸乳原味	san jiao bao xiao xiao suan suan ru yuan wei	8

@@ -1,0 +1,118 @@
+# 词库名称: 科技苑
+# 词库分类: 其他
+# 词库描述: 科技苑
+# 词条样例: 科技苑栏目组、科技苑办公室、科技苑后期、科技苑通知、科技苑网站、白剑光
+# 解析词数: 111
+# 解析异常: 0
+
+白剑光	bai jian guang	94
+帮助珍禽成家	bang zhu zhen qin cheng jia	35
+彩狐	cai hu	25
+曹振亚	cao zhen ya	74
+曾丽清	ceng li qing	41
+场长	chang zhang	1
+陈凡	chen fan	54
+陈伟	chen wei	62
+陈温褔	chen wen fu	23
+陈志	chen zhi	17
+撑角	cheng jiao	12
+重茬病	chong cha bing	33
+雏鹑	chu chun	5
+大地之子	da di zhi zi	14
+大个子买种貉	da ge zi mai zhong hao	37
+非线	fei xian	11
+非线编辑	fei xian bian ji	10
+高北恒	gao bei heng	92
+高广元	gao guang yuan	79
+葛传广	ge chuan guang	60
+辜越	gu yue	84
+管玉芳	guan yu fang	69
+郭进考	guo jin kao	18
+郭术民	guo shu min	90
+何宾	he bin	52
+黄白痢疾	huang bai li ji	3
+黄芳	huang fang	40
+集中挤羊奶	ji zhong ji yang nai	39
+贾涛	jia tao	56
+姜蕾	jiang lei	72
+焦建青	jiao jian qing	66
+金政	jin zheng	57
+精致农业	jing zhi nong ye	31
+科技苑	ke ji yuan	111
+科技苑办公室	ke ji yuan ban gong shi	106
+科技苑电话	ke ji yuan dian hua	107
+科技苑后期	ke ji yuan hou qi	105
+科技苑节目组	ke ji yuan jie mu zu	108
+科技苑栏目组	ke ji yuan lan mu zu	109
+科技苑例会	ke ji yuan li hui	104
+科技苑通知	ke ji yuan tong zhi	103
+科技苑网站	ke ji yuan wang zhan	102
+扩繁	kuo fan	13
+莱芜猪	lai wu zhu	32
+李博	li bo	91
+李德发	li de fa	19
+李登海	li deng hai	21
+李海燕	li hai yan	68
+李靖	li jing	87
+李佩航	li pei hang	67
+李威	li wei	43
+李文娟	li wen juan	64
+刘新绘	liu xin hui	65
+陆梅	lu mei	44
+路岩	lu yan	99
+陆玉凤	lu yu feng	48
+马羽洁	ma yu jie	80
+穆玉刚	mu yu gang	59
+鸟巢温室	niao chao wen shi	30
+戚立明	qi li ming	83
+乔红	qiao hong	96
+巧捉	qiao zhuo	8
+秦汉丽	qin han li	81
+邱虹	qiu hong	71
+屈冬玉	qu dong yu	20
+取油	qu you	9
+荣韦菁	rong wei jing	46
+阮奇香	ruan qi xiang	47
+桑强	sang qiang	61
+陕珊	shan shan	85
+收蟹技术也有趣	shou xie ji shu ye you qu	38
+挑选种彩狐	tiao xuan zhong cai hu	36
+同羊	tong yang	29
+蛙油	wa you	7
+万永花	wan yong hua	45
+王洪明	wang hong ming	49
+王健	wang jian	63
+王萌	wang meng	86
+王群	wang qun	51
+王硕	wang shuo	82
+王涛	wang tao	16
+汪振海	wang zhen hai	75
+吴舫	wu fang	76
+吴峰	wu feng	78
+吴迎新	wu ying xin	55
+喜阴	xi yin	27
+新城疫	xin cheng yi	4
+徐兵	xu bing	58
+徐菁	xu jing	73
+蓄热	xu re	28
+杨树	yang shu	53
+杨晓清	yang xiao qing	97
+杨晓瑜	yang xiao yu	77
+姚玟	yao min	88
+育雏	yu chu	6
+育雏场	yu chu chang	2
+喻树迅	yu shu xun	24
+张春厂	zhang chun chang	93
+张改平	zhang gai ping	15
+张省	zhang sheng	101
+张生贵	zhang sheng gui	100
+张详玲	zhang xiang ling	42
+张鑫	zhang xin	50
+赵春江	zhao chun jiang	22
+赵鸣晓	zhao ming xiao	95
+赵爽	zhao shuang	98
+郑国隽	zheng guo jun	89
+种貉	zhong hao	26
+中央电视台农业节目科技苑	zhong yang dian shi tai nong ye jie mu ke ji yuan	110
+周萍萍	zhou ping ping	70
+抓蟹	zhua xie	34

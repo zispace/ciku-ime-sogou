@@ -1,0 +1,126 @@
+# 词库名称: 龚哲常用词
+# 词库分类: 其他
+# 词库描述: 我的常用词啊……
+# 词条样例: 陈仙、张瑞海、胡成、杨中华、龚新秋
+# 解析词数: 119
+# 解析异常: 0
+
+阿媛	a yuan	46
+阿猪	a zhu	47
+白土岗	bai tu gang	69
+踩踩	cai cai	54
+曾海瑜	ceng hai yu	60
+曾浪花	ceng lang hua	29
+曾明敏	ceng ming min	30
+茶园乡	cha yuan xiang	40
+茶园镇	cha yuan zhen	39
+陈凤娇	chen feng jiao	28
+陈浩	chen hao	81
+陈继阳	chen ji yang	80
+陈理和	chen li he	57
+陈丽媛	chen li yuan	96
+陈谦	chen qian	27
+陈仙	chen xian	117
+程明明	cheng ming ming	35
+锉人	cuo ren	68
+大活	da huo	4
+大嘴	da zui	48
+氐星	di xing	17
+枫哥	feng ge	44
+枫园	feng yuan	8
+龚国龙	gong guo long	55
+龚国盛	gong guo sheng	65
+龚国幸	gong guo xing	64
+龚家	gong jia	67
+龚家组	gong jia zu	66
+龚美	gong mei	56
+龚新秋	gong xin qiu	104
+龚哲	gong zhe	108
+龚志升	gong zhi sheng	107
+郭先友	guo xian you	82
+哈鱼	ha yu	61
+韩韩	han han	42
+韩雅琼	han ya qiong	89
+贺麟锋	he lin feng	98
+湖北省武汉大学工学部七舍	hu bei sheng wu han da xue gong xue bu qi she	37
+湖北武昌珞珈山	hu bei wu chang luo jia shan	38
+胡成	hu cheng	114
+湖工	hu gong	11
+湖南省娄底市茶园镇志木村龚家组	hu nan sheng lou di shi cha yuan zhen zhi mu cun gong jia zu	41
+胡珊	hu shan	109
+胡珊珊	hu shan shan	119
+胡英国	hu ying guo	76
+黄锦添	huang jin tian	115
+级水利八班	ji shui li ba ban	92
+贾嘉	jia jia	53
+姜云鹭	jiang yun lu	94
+老龚	lao gong	45
+老街	lao jie	20
+老图	lao tu	6
+老斋舍	lao zhai she	7
+李玢	li fen	36
+李率厅	li lv ting	101
+李勉伟	li mian wei	102
+李敏	li min	83
+李日龙	li ri long	85
+李伟忠	li wei zhong	58
+李笑	li xiao	63
+涟滨	lian bin	24
+涟滨西街	lian bin xi jie	21
+涟滨乡	lian bin xiang	23
+涟滨中学	lian bin zhong xue	22
+林婉棉	lin wan mian	110
+刘丹	liu dan	78
+刘迪	liu di	74
+刘慧智	liu hui zhi	26
+刘艳	liu yan	32
+刘艳艳	liu yan yan	33
+刘月娥	liu yue e	105
+刘月吾	liu yue wu	106
+娄星	lou xing	18
+卢萍	lu ping	25
+罗昉昕	luo fang xin	87
+毛邓三	mao deng san	103
+梅园	mei yuan	3
+孟凡超	meng fan chao	99
+七舍	qi she	91
+傻李	sha li	52
+杉山	shan shan	19
+珊珊	shan shan	43
+申若竹	shen ruo zhu	100
+盛宝	sheng bao	31
+水利八班	shui li ba ban	93
+水苑	shui yuan	2
+水院	shui yuan	15
+唐涛	tang tao	77
+厅宝	ting bao	59
+童珍	tong zhen	34
+王梦真	wang meng zhen	75
+王雪娇	wang xue jiao	97
+汪映雪	wang ying xue	88
+王正中	wang zheng zhong	118
+武测	wu ce	13
+武大	wu da	16
+武工大	wu gong da	12
+巫鸿儒	wu hong ru	84
+武水	wu shui	14
+向昭	xiang zhao	95
+小锉	xiao cuo	50
+小巫	xiao wu	51
+小谢	xiao xie	49
+谢运黎	xie yun li	79
+颜卫	yan wei	62
+杨阳	yang yang	86
+杨中华	yang zhong hua	112
+一舍	yi she	90
+艺体房	yi ti fang	1
+樱顶	ying ding	10
+樱园	ying yuan	9
+张枫	zhang feng	111
+张瑞海	zhang rui hai	116
+志木	zhi mu	71
+梽木	zhi mu	72
+志木村	zhi mu cun	70
+梽木村	zhi mu cun	73
+周韶伟	zhou shao wei	113
+主教	zhu jiao	5

@@ -1,0 +1,71 @@
+# 词库名称: 日本行政地名
+# 词库分类: 其他
+# 词库描述: 日本常见地名汉字
+# 词条样例: 本州、宮城、山形、東京、神奈川
+# 解析词数: 64
+# 解析异常: 0
+
+愛媛	ai yuan	13
+愛知	ai zhi	32
+北海	bei hai	64
+北海道	bei hai dao	62
+北海道地方	bei hai dao di fang	63
+北陸地方	bei lu di fang	43
+本州	ben zhou	61
+兵庫	bing ku	26
+長崎	chang qi	7
+長野	chang ye	37
+沖縄	chong sheng	2
+沖縄地方	chong sheng di fang	1
+茨城	ci cheng	52
+大阪	da ban	27
+大分	da fen	5
+島根	dao gen	21
+徳島	de dao	15
+鳥取	diao qu	22
+東北地方	dong bei di fang	60
+東海地方	dong hai di fang	35
+東京	dong jing	47
+福島	fu dao	54
+福岡	fu gang	9
+福井	fu jing	40
+富山	fu shan	42
+岡山	gang shan	20
+高知	gao zhi	12
+宮城	gong cheng	57
+宮崎	gong qi	4
+関東地方	guan dong di fang	53
+広島	guang dao	19
+和歌山	he ge shan	24
+甲信越地方	jia xin yue di fang	39
+近畿地方	jin ji di fang	31
+京都	jing du	28
+静岡	jing gang	33
+九州	jiu zhou	11
+九州地方	jiu zhou di fang	10
+栃木	li mu	51
+鹿児島	lu er dao	3
+奈良	nai liang	25
+岐阜	qi fu	34
+埼玉	qi yu	49
+千葉	qian ye	48
+青森	qing sen	59
+秋田	qiu tian	56
+群馬	qun ma	50
+三重	san chong	30
+山口	shan kou	18
+山梨	shan li	38
+山形	shan xing	55
+神奈川	shen nai chuan	46
+石川	shi chuan	41
+首圏	shou juan	45
+四国	si guo	17
+四国地方	si guo di fang	16
+香川	xiang chuan	14
+新潟	xin xi	36
+熊本	xiong ben	6
+岩手	yan shou	58
+中部地方	zhong bu di fang	44
+中国地方	zhong guo di fang	23
+滋賀	zi he	29
+佐賀	zuo he	8

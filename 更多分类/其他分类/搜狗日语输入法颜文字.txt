@@ -1,0 +1,216 @@
+# 词库名称: 搜狗日语输入法+颜文字
+# 词库分类: 其它
+# 词库描述: 搜狗日语输入法+颜文字 yesi,3=[噎死] ( ⊙~⊙) daheqian,3=[打呵欠](_ _)( - . - )(~O~) ……( - . - ) wei,3=喂！(#`O′) zhu,3=[猪]^(￣(oo)￣)^
+# 词条样例: 拜托啦人、抱抱爻、益o便秘、丬别走啊、鄙视你、真空波动拳o
+# 解析词数: 209
+# 解析异常: 0
+
+哎哟哟	ai yo yo	13
+奥特曼	ao te man	209
+凹凸曼	ao tu man	208
+拜托啦人	bai tuo la ren	206
+抱抱	bao bao	205
+抱抱爻	bao bao yao	204
+包在我身上	bao zai wo shen shang	203
+鼻毛	bi mao	197
+鄙视你	bi shi ni	196
+辫子	bian zi	200
+瘪嘴	bie zui	198
+病床	bing chuang	4
+冰天雪地掩面泪奔	bing tian xue di yan mian lei ben	121
+啵啵	bo bo	12
+不吃	bu chi	65
+不懂	bu dong	195
+不满	bu man	193
+不是我干的	bu shi wo gan de	191
+不屑	bu xie	190
+不要	bu yao	189
+擦眼泪	ca yan lei	185
+财神爷	cai shen ye	188
+惨了	can le	187
+叉腰	cha yao	184
+吃我一鞭	chi wo yi bian	201
+吃药	chi yao	182
+冲出皿	chong chu min	181
+抽泣	chou qi	180
+臭蚊子	chou wen zi	171
+穿墙过去	chuan qiang guo qu	179
+呆滞	dai zhi	175
+淡定	dan ding	174
+当然	dang ran	173
+刀疤	dao ba	172
+等等我我我	deng deng wo wo wo	170
+低落	di luo	168
+低头	di tou	167
+点头	dian tou	169
+嘟嘴	du zui	164
+对不起	dui bu qi	166
+呃被发现了	e bei fa xian le	202
+呃我	e wo	53
+翻桌	fan zhuo	161
+防御一	fang yu yi	162
+飞吻	fei wen	160
+分裂	fen lie	157
+风魔法	feng mo fa	159
+乀乀去去去	fu fu qu qu qu	90
+复活	fu huo	154
+扶眼镜	fu yan jing	152
+嘎嘎嘎	ga ga ga	151
+干杯	gan bei	150
+高实在是高	gao shi zai shi gao	149
+告状	gao zhuang	148
+歌啦啦啦	ge la la la	128
+跟你说厚	gen ni shuo hou	147
+狗狗	gou gou	146
+鼓掌	gu zhang	144
+鼓掌鼓掌	gu zhang gu zhang	145
+咳咳	hai hai	129
+含泪挥手帕	han lei hui shou pa	137
+好吧	hao ba	143
+好苦	hao ku	126
+好香	hao xiang	46
+好主意	hao zhu yi	142
+河马	he ma	140
+喝西北风彡	he xi bei feng san	41
+黑客帝国下腰	hei ke di guo xia yao	141
+呼唤	hu huan	139
+呼幸好幸好	hu xing hao xing hao	39
+幻影术	huan ying shu	156
+挥手帕	hui shou pa	138
+火箭筒发射皿口口口	huo jian tong fa she min kou kou kou	136
+击掌人	ji zhang ren	134
+金盾	jin dun	165
+就你	jiu ni	135
+就你好了	jiu ni hao le	20
+就是他	jiu shi ta	21
+举手	ju shou	132
+举手投降	ju shou tou xiang	61
+看好你哦	kan hao ni o	131
+看我忍者镖卍卍卍卍卍卍	kan wo ren zhe biao wan wan wan wan wan wan	87
+靠什么东西	kao shen me dong xi	79
+苦恼	ku nao	124
+困揉眼睛	kun rou yan jing	125
+啦啦啦	la la la	122
+来啊挑衅	lai a tiao xin	64
+来呀挑衅	lai ya tiao xin	123
+冷笑	leng xiao	120
+楞住	leng zhu	119
+脸红掩面	lian hong yan mian	118
+两罐纸星星	liang guan zhi xing xing	19
+列队	lie dui	117
+铃铃铃	ling ling ling	105
+劉靜喆	liu jing zhe	116
+马赛克	ma sai ke	5
+没办法	mei ban fa	115
+没人在哦	mei ren zai o	114
+媚眼	mei yan	25
+咪咪人	mi mi ren	110
+秘密一一	mi mi yi yi	111
+咩哈哈哈哈	mie ha ha ha ha	113
+蔑视	mie shi	112
+皿哪里跑	min na li pao	106
+命苦	ming ku	109
+膜拜	mo bai	108
+摸摸头	mo mo tou	107
+那边那个	na bian na ge	22
+你给我回来	ni gei wo hui lai	16
+你回来啦	ni hui lai la	11
+溺水	ni shui	102
+捏耳朵	nie er duo	101
+怕怕爻	pa pa yao	98
+拍手拍手	pai shou pai shou	100
+拍桌狂笑	pai zhuo kuang xiao	99
+丬别走啊	pan bie zou a	199
+飘飘然	piao piao ran	96
+乒乓球	ping pang qiu	97
+起床	qi chuang	93
+起床啦	qi chuang la	95
+期待	qi dai	92
+亲亲	qin qin	91
+去去去	qu qu qu	89
+去下厕厕	qu xia ce ce	58
+人拜佛	ren bai fo	207
+人击掌	ren ji zhang	133
+忍术隐人人	ren shu yin ren ren	32
+撒花	sa hua	86
+散弹发射一	san dan fa she yi	85
+三梦游	san meng you	1
+彡彡衰	san san shuai	74
+闪人	shan ren	82
+伤心	shang xin	83
+射箭	she jian	81
+神啊	shen a	80
+是不是你	shi bu shi ni	104
+石化	shi hua	78
+视力表旦呃	shi li biao dan e	77
+失落	shi luo	76
+手榴弹	shou liu dan	75
+手指戳戳	shou zhi chuo chuo	178
+手肘戳戳	shou zhou chuo chuo	177
+熟睡	shu shui	6
+睡不着	shui bu zhao	8
+死亡	si wang	2
+死亡中	si wang zhong	73
+他不起来	ta bu qi lai	192
+台大鼻子	tai da bi zi	176
+太好笑了	tai hao xiao le	44
+躺被窝	tang bei wo	9
+逃命啊	tao ming a	70
+讨厌啦	tao yan la	69
+陶醉	tao zui	68
+天旋地转	tian xuan di zhuan	67
+天助我也彡	tian zhu wo ye san	66
+頭翻转	tou fan zhuan	3
+偷看	tou kan	63
+偷拍	tou pai	62
+凸艹皿艹	tu ao min ao	186
+凸皿靠	tu min kao	130
+推推起床啦	tui tui qi chuang la	94
+拖走	tuo zou	60
+卍超强风扇吹	wan chao qiang feng shan chui	158
+万岁	wan sui	59
+喂饭	wei fan	56
+围观	wei guan	55
+为日本政府推荐用法	wei ri ben zheng fu tui jian yong fa	183
+吻别	wen bie	54
+我不看	wo bu kan	194
+我错了	wo cuo le	52
+我回来啦	wo hui lai la	51
+我来了	wo lai le	50
+握拳	wo quan	49
+我忍	wo ren	88
+我闪	wo shan	84
+无敌	wu di	48
+无敌影分身	wu di ying fen shen	155
+无力扶墙壁	wu li fu qiang bi	153
+无奈	wu nai	47
+呜呜呜	wu wu wu	127
+无影脚口	wu ying jiao kou	71
+享受	xiang shou	45
+小孩	xiao hai	72
+消失	xiao shi	43
+小新	xiao xin	42
+邪恶	xie e	40
+心神不宁	xin shen bu ning	38
+欣慰	xin wei	37
+噎死	ye si	36
+噎住	ye zhu	35
+已废弃口语	yi fei qi kou yu	57
+一念咒	yi nian zhou	103
+一畏罪自杀	yi wei zui zi sha	15
+隐身	yin shen	33
+鹰钩鼻	ying gou bi	34
+哟西	yo xi	29
+有点冷	you dian leng	7
+有了	you le	31
+有人吗	you ren ma	30
+御风凌	yu feng ling	28
+运动囧囧囧囧	yun dong jiong jiong jiong jiong	27
+糟糕	zao gao	10
+炸弹	zha dan	26
+这个呃	zhe ge e	163
+振奋	zhen fen	24
+振作	zhen zuo	23
+痣长毛	zhi chang mao	18
+皱眉	zhou mei	17
+醉拳口	zui quan kou	14

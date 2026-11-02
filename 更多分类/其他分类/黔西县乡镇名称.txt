@@ -1,0 +1,63 @@
+# 词库名称: 黔西县乡镇名称
+# 词库分类: 其他
+# 词库描述: 黔西县乡镇名称
+# 词条样例: 五里、羊场、谷里、永燊、中坪
+# 解析词数: 56
+# 解析异常: 0
+
+重新	chong xin	36
+重新镇	chong xin zhen	8
+大关	da guan	49
+大关镇	da guan zhen	21
+定新	ding xin	35
+定新乡	ding xin xiang	7
+甘棠	gan tang	41
+甘棠乡	gan tang xiang	13
+谷里	gu li	47
+谷里镇	gu li zhen	19
+红林	hong lin	31
+红林乡	hong lin xiang	3
+洪水	hong shui	34
+洪水乡	hong shui xiang	6
+花溪	hua xi	38
+花溪乡	hua xi xiang	10
+金碧	jin bi	55
+金碧镇	jin bi zhen	27
+金坡	jin po	29
+金坡乡	jin po xiang	1
+锦星	jin xing	32
+锦星乡	jin xing xiang	4
+林泉	lin quan	33
+林泉镇	lin quan zhen	5
+绿化	lv hua	50
+绿化乡	lv hua xiang	22
+黔西	qian xi	56
+黔西县	qian xi xian	28
+仁和	ren he	30
+仁和乡	ren he xiang	2
+沙井	sha jing	53
+沙井乡	sha jing xiang	25
+素朴	su pu	45
+素朴镇	su pu zhen	17
+太来	tai lai	42
+太来乡	tai lai xiang	14
+铁石	tie shi	44
+铁石乡	tie shi xiang	16
+五里	wu li	54
+五里乡	wu li xiang	26
+协和	xie he	43
+协和乡	xie he xiang	15
+新仁	xin ren	48
+新仁乡	xin ren xiang	20
+羊场	yang chang	51
+羊场乡	yang chang xiang	23
+永燊	yong shen	40
+永燊乡	yong shen xiang	12
+雨朵	yu duo	52
+雨朵镇	yu duo zhen	24
+中建	zhong jian	37
+中建乡	zhong jian xiang	9
+中坪	zhong ping	39
+中坪镇	zhong ping zhen	11
+钟山	zhong shan	46
+钟山乡	zhong shan xiang	18

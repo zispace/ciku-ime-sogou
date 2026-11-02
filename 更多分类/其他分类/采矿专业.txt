@@ -1,0 +1,93 @@
+# 词库名称: 采矿专业
+# 词库分类: 其他
+# 词库描述: 关于采矿方面的专业词汇
+# 词条样例: 敲帮问顶、信息中心、破碎机、综合办
+# 解析词数: 86
+# 解析异常: 0
+
+安全	an quan	75
+安全规程	an quan gui cheng	77
+白永亮	bai yong liang	58
+闭锁	bi suo	13
+避灾路线图	bi zai lu xian tu	63
+操作规程	cao zuo gui cheng	76
+厂矿级	chang kuang ji	22
+陈凤山	chen feng shan	57
+陈建军	chen jian jun	56
+齿套	chi tao	1
+除尘风机	chu chen feng ji	21
+电工刀	dian gong dao	17
+电控箱	dian kong xiang	11
+电源插件	dian yuan cha jian	5
+防爆面	fang bao mian	9
+高海军	gao hai jun	55
+高兴斌	gao xing bin	54
+高压胶布	gao ya jiao bu	16
+隔爆	ge bao	8
+耿春平	geng chun ping	53
+供电系统图	gong dian xi tong tu	66
+郭平	guo ping	52
+巷道	hang dao	79
+杭利峰	hang li feng	51
+郝玉军	hao yu jun	50
+呼凤祥	hu feng xiang	49
+黄蜡布带	huang la bu dai	15
+回风顺槽	hui feng shun cao	20
+惠作利	hui zuo li	48
+活扳手	huo ban shou	18
+机电科	ji dian ke	72
+胶带输送机	jiao dai shu song ji	82
+接地线	jie di xian	12
+卡簧钳	ka huang qian	4
+李新义	li xin yi	47
+李源东	li yuan dong	46
+李志刚	li zhi gang	45
+连采	lian cai	60
+连续采煤机	lian xu cai mei ji	86
+刘生艳	liu sheng yan	44
+刘卫星	liu wei xing	42
+刘维云	liu wei yun	43
+刘晓军	liu xiao jun	41
+马朝福	ma chao fu	40
+马小平	ma xiao ping	39
+锚杆机	mao gan ji	85
+煤质科	mei zhi ke	68
+扭矩轴	niu ju zhou	3
+皮带过桥	pi dai guo qiao	80
+破碎机	po sui ji	83
+千庆元	qian qing yuan	38
+敲帮问顶	qiao bang wen ding	81
+生产办	sheng chan ban	70
+水减压阀	shui jian ya fa	6
+孙志辉	sun zhi hui	37
+梭车	suo che	84
+通风科	tong feng ke	71
+通风系统图	tong feng xi tong tu	62
+万用表	wan yong biao	10
+王宏祥	wang hong xiang	36
+王建峰	wang jian feng	35
+王西亭	wang xi ting	34
+王育平	wang yu ping	33
+王正	wang zheng	32
+魏学成	wei xue cheng	31
+稳定靴	wen ding xue	2
+五图一表	wu tu yi biao	65
+泄压	xie ya	23
+信息中心	xin xi zhong xin	69
+行走电机	xing zou dian ji	19
+摇表	yao biao	14
+榆家梁	yu jia liang	67
+袁兴康	yuan xing kang	30
+张海瑞	zhang hai rui	29
+张宏宇	zhang hong yu	28
+张军师	zhang jun shi	27
+张启荣	zhang qi rong	26
+张学兵	zhang xue bing	25
+赵阳	zhao yang	24
+整改	zheng gai	59
+支护大样图	zhi hu da yang tu	64
+主断路器	zhu duan lu qi	7
+综采	zong cai	61
+综合办	zong he ban	73
+综合体系办	zong he ti xi ban	74
+作业规程	zuo ye gui cheng	78

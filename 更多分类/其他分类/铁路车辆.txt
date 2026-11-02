@@ -1,0 +1,80 @@
+# 词库名称: 铁路车辆
+# 词库分类: 其他
+# 词库描述: 铁路车辆词库，不断更新完善。。。
+# 词条样例: 无调中转、货物列车、客运列车、始发编组列车作业、到达解体列车作业、核对现车
+# 解析词数: 73
+# 解析异常: 0
+
+边线修	bian xian xiu	2
+部分改编中转列车作业	bu fen gai bian zhong zhuan lie che zuo ye	60
+侧架	ce jia	7
+岔线	cha xian	32
+岔心	cha xin	28
+车号员	che hao yuan	56
+车号自动识别系统	che hao zi dong shi bie xi tong	42
+车辆段	che liang duan	37
+车辆技术检修作业	che liang ji shu jian xiu zuo ye	58
+车列	che lie	72
+车统	che tong	41
+车站	che zhan	70
+车站值班员	che zhan zhi ban yuan	27
+乘警	cheng jing	49
+乘务员	cheng wu yuan	19
+乘务组	cheng wu zu	54
+承载鞍	cheng zai an	3
+道岔	dao cha	29
+到达解体列车作业	dao da jie ti lie che zuo ye	59
+灯桥	deng qiao	11
+调度员	diao du yuan	26
+调度指挥	diao du zhi hui	66
+段管线	duan guan xian	31
+房建段	fang jian duan	36
+风缸	feng gang	14
+副风缸	fu feng gang	13
+工务段	gong wu duan	38
+鞲鞴	gou bei	43
+股道	gu dao	69
+挂钩	gua gou	20
+关门车	guan men che	16
+核对现车	he dui xian che	55
+缓冲器	huan chong qi	1
+货物列车	huo wu lie che	65
+货运检查	huo yun jian cha	57
+机车	ji che	71
+技术作业过程	ji shu zuo ye guo cheng	67
+机务段	ji wu duan	39
+检车员	jian che yuan	51
+交叉杆	jiao cha gan	5
+军用物资	jun yong wu zi	12
+客运列车	ke yun lie che	64
+连接员	lian jie yuan	21
+列车	lie che	73
+列车编组顺序表	lie che bian zu shun xu biao	40
+列车技术作业	lie che ji shu zuo ye	63
+列车员	lie che yuan	52
+列车长	lie che zhang	50
+列检	lie jian	48
+列检作业场	lie jian zuo ye chang	47
+轮对	lun dui	45
+轮缘	lun yuan	46
+清扫员	qing sao yuan	25
+商检	shang jian	24
+始发编组列车作业	shi fa bian zu lie che zuo ye	62
+试风作业	shi feng zuo ye	17
+水电段	shui dian duan	35
+特别用途线	te bie yong tu xian	30
+无改编	wu gai bian	53
+无调中转	wu tiao zhong zhuan	68
+无调中转列车作业	wu tiao zhong zhuan lie che zuo ye	61
+行车日志	xing che ri zhi	9
+摇枕	yao zhen	8
+鱼尾板	yu wei ban	10
+站调	zhan tiao	23
+站务员	zhan wu yuan	18
+站线	zhan xian	33
+折角塞门	zhe jiao sai men	15
+正线	zheng xian	34
+支撑座	zhi cheng zuo	4
+制动机	zhi dong ji	44
+助调	zhu tiao	22
+转向架	zhuan xiang jia	6

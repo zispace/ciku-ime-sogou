@@ -1,0 +1,102 @@
+# 词库名称: 黑金刚1
+# 词库分类: 其他
+# 词库描述: 工作用
+# 词条样例: 木制三角按摩器、双轮按摩器、木刷、竹笼球
+# 解析词数: 95
+# 解析异常: 0
+
+按摩棒	an mo bang	82
+按摩球	an mo qiu	83
+八角花亚草	ba jiao hua ya cao	68
+白色网眼布	bai se wang yan bu	16
+白色无纺布	bai se wu fang bu	54
+白色纸朴	bai se zhi pu	38
+白网布	bai wang bu	36
+草绿无纺布	cao lv wu fang bu	41
+茶色无纺布	cha se wu fang bu	39
+大成花亚草	da cheng hua ya cao	58
+大红无纺布	da hong wu fang bu	47
+大提花亚草	da ti hua ya cao	65
+耳耙	er ba	84
+方格巾	fang ge jin	8
+方格亚草	fang ge ya cao	70
+方格印花无纺布	fang ge yin hua wu fang bu	28
+方巾	fang jin	12
+防漏布	fang lou bu	55
+粉红毛巾布	fen hong mao jin bu	5
+粉红网布	fen hong wang bu	34
+粉红印花无纺布	fen hong yin hua wu fang bu	21
+复合布	fu he bu	56
+果绿无纺布	guo lv wu fang bu	24
+黑网布	hei wang bu	35
+红色无纺布	hong se wu fang bu	26
+虹籽	hong zi	72
+蝴蝶花亚草	hu die hua ya cao	62
+花色无纺布	hua se wu fang bu	22
+黄色无纺布	huang se wu fang bu	40
+灰方巾	hui fang jin	10
+灰色网眼布	hui se wang yan bu	14
+灰色无纺布	hui se wu fang bu	52
+酒红无纺布	jiu hong wu fang bu	43
+桔红无纺布	ju hong wu fang bu	49
+军绿网眼布	jun lv wang yan bu	15
+咖啡毛巾布	ka fei mao jin bu	6
+咖啡无纺布	ka fei wu fang bu	42
+卡通狗大提花亚草	ka tong gou da ti hua ya cao	59
+蓝色无纺布	lan se wu fang bu	46
+蓝印花无纺布	lan yin hua wu fang bu	29
+绿豆壳	lv dou ke	75
+绿箭号无纺布	lv jian hao wu fang bu	30
+绿色无纺布	lv se wu fang bu	44
+绿印花无纺布	lv yin hua wu fang bu	32
+满天星亚草	man tian xing ya cao	67
+毛巾布	mao jin bu	13
+毛竹	mao zhu	77
+玫瑰干花	mei gui gan hua	95
+米白方巾	mi bai fang jin	11
+米白毛巾布	mi bai mao jin bu	4
+米白无纺布	mi bai wu fang bu	53
+蘑菇图大提花亚草	mo gu tu da ti hua ya cao	60
+墨绿无纺布	mo lv wu fang bu	48
+木刷	mu shua	81
+木制三角按摩器	mu zhi san jiao an mo qi	78
+苹果花亚草	ping guo hua ya cao	61
+浅果绿无纺布	qian guo lv wu fang bu	25
+浅蓝无纺布	qian lan wu fang bu	50
+浅绿无纺布	qian lv wu fang bu	51
+荞麦壳	qiao mai ke	74
+青苔	qing tai	91
+热封棉纸	re feng mian zhi	18
+山苍子	shan cang zi	73
+深蓝无纺布	shen lan wu fang bu	45
+双轮按摩器	shuang lun an mo qi	80
+水刺无纺布	shui ci wu fang bu	37
+水勺	shui shao	85
+汤芳	tang fang	93
+桃红无纺布	tao hong wu fang bu	27
+提花巾	ti hua jin	9
+天蓝毛巾布	tian lan mao jin bu	3
+条纹大提花亚草	tiao wen da ti hua ya cao	64
+条纹亚草	tiao wen ya cao	69
+贴合粉红毛巾布	tie he fen hong mao jin bu	2
+贴合天蓝毛巾布	tie he tian lan mao jin bu	1
+贴合小提花亚草	tie he xiao ti hua ya cao	66
+网眼布	wang yan bu	17
+五朵金花亚草	wu duo jin hua ya cao	63
+无纺布	wu fang bu	57
+香白木	xiang bai mu	76
+薰衣草干花	xun yi cao gan hua	94
+亚草	ya cao	71
+衣架木棍	yi jia mu gun	79
+浴巾	yu jin	7
+张筱雨	zhang xiao yu	92
+针刺无纺布	zhen ci wu fang bu	20
+纸朴	zhi pu	19
+竹篱笆	zhu li ba	86
+竹帘	zhu lian	88
+竹帘盒子	zhu lian he zi	87
+竹笼球	zhu long qiu	90
+竹箩筐	zhu luo kuang	89
+紫色无纺布	zi se wu fang bu	33
+紫印花无纺布	zi yin hua wu fang bu	31
+棕色无纺布	zong se wu fang bu	23

@@ -1,0 +1,136 @@
+# 词库名称: 网游-春秋霸业
+# 词库分类: 其它
+# 词库描述: 更多《网游-春秋霸业》信息请浏览 http://xin.766.com/
+# 词条样例: 暗影狂战、暗影魔战、暗影系弓箭、暗影系马匹、暗影系制造术、暗影弩手
+# 解析词数: 129
+# 解析异常: 0
+
+暗影	an ying	129
+暗影狂战	an ying kuang zhan	128
+暗影狂战兵符	an ying kuang zhan bing fu	127
+暗影魔战	an ying mo zhan	126
+暗影魔战兵符	an ying mo zhan bing fu	125
+暗影弩手	an ying nu shou	119
+暗影弩手兵符	an ying nu shou bing fu	118
+暗影系兵符	an ying xi bing fu	124
+暗影系弓箭	an ying xi gong jian	123
+暗影系护甲	an ying xi hu jia	122
+暗影系马匹	an ying xi ma pi	121
+暗影系制造术	an ying xi zhi zao shu	120
+背部	bei bu	117
+长弓兵	chang gong bing	116
+长弓兵兵符	chang gong bing bing fu	115
+长枪兵	chang qiang bing	114
+长枪兵兵符	chang qiang bing bing fu	113
+城池改名	cheng chi gai ming	112
+大字报	da zi bao	111
+刀兵	dao bing	110
+刀兵兵符	dao bing bing fu	109
+道具说明	dao ju shuo ming	108
+定力宝石	ding li bao shi	107
+盾牌兵	dun pai bing	106
+盾牌兵兵符	dun pai bing bing fu	105
+高级兵符	gao ji bing fu	104
+高级金刚钻	gao ji jin gang zuan	103
+高级洗髓符	gao ji xi sui fu	102
+高级遗忘神符	gao ji yi wang shen fu	101
+弓箭	gong jian	100
+弓箭兵	gong jian bing	99
+弓箭兵兵符	gong jian bing bing fu	98
+弓箭车	gong jian che	97
+弓箭车兵符	gong jian che bing fu	96
+弓术宝石	gong shu bao shi	95
+护甲	hu jia	94
+幻影神符	huan ying shen fu	93
+幻影神卷	huan ying shen juan	92
+幻影神轴	huan ying shen zhou	91
+幻影天卷	huan ying tian juan	90
+幻影天书	huan ying tian shu	89
+黄金	huang jin	88
+黄金提炼炉	huang jin ti lian lu	87
+戟兵	ji bing	3
+戟兵兵符	ji bing bing fu	2
+技法宝石	ji fa bao shi	85
+极品升级石	ji pin sheng ji shi	86
+肩部	jian bu	84
+降级宝石	jiang ji bao shi	83
+脚部	jiao bu	82
+金币	jin bi	81
+金刚钻	jin gang zuan	80
+颈部	jing bu	77
+精品升级石	jing pin sheng ji shi	78
+旌旗	jing qi	1
+晶石	jing shi	79
+巨盾兵	ju dun bing	76
+巨盾兵兵符	ju dun bing bing fu	75
+军官证	jun guan zheng	74
+矿石增产令	kuang shi zeng chan ling	73
+扩建类道具	kuo jian lei dao ju	72
+扩建令	kuo jian ling	71
+粮食增产令	liang shi zeng chan ling	70
+马匹	ma pi	69
+免战牌	mian zhan pai	68
+民兵	min bing	67
+民兵兵符	min bing bing fu	66
+名称	ming cheng	65
+名字	ming zi	64
+魔幻神符	mo huan shen fu	63
+魔幻神卷	mo huan shen juan	62
+魔幻神轴	mo huan shen zhou	61
+魔幻天卷	mo huan tian juan	60
+魔幻天书	mo huan tian shu	59
+木头增产令	mu tou zeng chan ling	58
+弩兵	nu bing	7
+弩兵兵符	nu bing bing fu	6
+弩车	nu che	5
+弩车兵符	nu che bing fu	4
+平仓令	ping cang ling	57
+普通升级石	pu tong sheng ji shi	56
+普通制造术	pu tong zhi zao shu	55
+其他道具	qi ta dao ju	54
+迁城令	qian cheng ling	53
+枪兵	qiang bing	52
+枪兵兵符	qiang bing bing fu	51
+强弩兵	qiang nu bing	50
+强弩兵兵符	qiang nu bing bing fu	49
+青铜提炼炉	qing tong ti lian lu	48
+神骑士	shen qi shi	47
+神骑士兵符	shen qi shi bing fu	46
+神射手	shen she shou	45
+神射手兵符	shen she shou bing fu	44
+神武士	shen wu shi	43
+神武士兵符	shen wu shi bing fu	42
+神系兵符	shen xi bing fu	41
+神系弓箭	shen xi gong jian	40
+神系护甲	shen xi hu jia	39
+神系马匹	shen xi ma pi	38
+神系制造术	shen xi zhi zao shu	37
+石料增产令	shi liao zeng chan ling	36
+手指	shou zhi	35
+速度宝石	su du bao shi	34
+特色兵符	te se bing fu	33
+体力宝石	ti li bao shi	32
+天子诏书	tian zi zhao shu	31
+铁剑兵	tie jian bing	30
+铁剑兵兵符	tie jian bing bing fu	29
+铁枪兵	tie qiang bing	28
+铁枪兵兵符	tie qiang bing bing fu	27
+统帅宝石	tong shuai bao shi	26
+头部	tou bu	25
+腿部	tui bu	24
+拓城令	tuo cheng ling	23
+腕部	wan bu	22
+武力宝石	wu li bao shi	21
+武器	wu qi	20
+洗灵符	xi ling fu	19
+洗髓符	xi sui fu	18
+小喇叭	xiao la ba	17
+胸部	xiong bu	16
+腰部	yao bu	15
+徭役令	yao yi ling	8
+遗忘神符	yi wang shen fu	14
+元宝	yuan bao	13
+造甲术	zao jia shu	12
+造箭术	zao jian shu	11
+造马术	zao ma shu	10
+坐骑	zuo qi	9

@@ -1,0 +1,132 @@
+# 词库名称: 网游-创世之光
+# 词库分类: 其它
+# 词库描述: 更多《网游-创世之光》信息请浏览 http://xin.766.com/
+# 词条样例: 宝物猎人、大刀、大剑、大铁球、地属性攻击、毒攻击
+# 解析词数: 125
+# 解析异常: 0
+
+宝物猎人	bao wu lie ren	125
+冰矢	bing shi	124
+长剑	chang jian	123
+长矛	chang mao	122
+长靴	chang xue	121
+超级巨星	chao ji ju xing	120
+超级明星	chao ji ming xing	119
+大刀	da dao	118
+大剑	da jian	117
+大魔导士	da mo dao shi	116
+大神官	da shen guan	115
+大铁球	da tie qiu	114
+盗贼	dao zei	113
+地属性攻击	di shu xing gong ji	112
+地属性攻击无效	di shu xing gong ji wu xiao	111
+地属性攻击吸收	di shu xing gong ji xi shou	110
+地之魔石	di zhi mo shi	109
+毒攻击	du gong ji	108
+赌徒	du tu	106
+毒无效	du wu xiao	107
+短刀	duan dao	105
+短剑	duan jian	104
+短靴	duan xue	103
+堕落之圣痕	duo luo zhi sheng hen	102
+耳坠	er zhui	101
+法袍	fa pao	100
+防止道具使用封禁	fang zhi dao ju shi yong feng jin	99
+防止魔法攻击封禁	fang zhi mo fa gong ji feng jin	98
+防止逃跑封印	fang zhi tao pao feng yin	97
+防止物理攻击封禁	fang zhi wu li gong ji feng jin	96
+风属性攻击	feng shu xing gong ji	95
+风属性攻击无效	feng shu xing gong ji wu xiao	94
+风属性攻击吸收	feng shu xing gong ji xi shou	93
+风之魔石	feng zhi mo shi	92
+弓箭手	gong jian shou	91
+合成所需的原材料	he cheng suo xu de yuan cai liao	90
+黑钻石	hei zuan shi	89
+黄金杖	huang jin zhang	88
+徽章	hui zhang	87
+火属性攻击	huo shu xing gong ji	86
+火属性攻击无效	huo shu xing gong ji wu xiao	85
+火属性攻击吸收	huo shu xing gong ji xi shou	84
+火之魔石	huo zhi mo shi	83
+甲胄	jia zhou	82
+剑士	jian shi	81
+结界师	jie jie shi	80
+戒指	jie zhi	79
+金钱获得增加	jin qian huo de zeng jia	78
+金属贝壳	jin shu bei ke	77
+经验获得增加	jing yan huo de zeng jia	76
+可附加的魔法属性	ke fu jia de mo fa shu xing	75
+可容纳魔法数量	ke rong na mo fa shu liang	74
+狂战士	kuang zhan shi	73
+雷珠	lei zhu	72
+炼金师	lian jin shi	71
+磷石	lin shi	70
+灵能结晶	ling neng jie jing	69
+流体金属块	liu ti jin shu kuai	68
+龙虾须	long xia xu	67
+魔导素	mo dao su	66
+魔法剑士	mo fa jian shi	65
+魔法师	mo fa shi	64
+魔法碎片	mo fa sui pian	63
+魔力吸收	mo li xi shou	62
+魔力徐徐回复	mo li xu xu hui fu	61
+魔王	mo wang	60
+木材	mu cai	59
+木屐	mu ji	56
+木盔	mu kui	58
+木杖	mu zhang	57
+皮服	pi fu	55
+皮革	pi ge	54
+皮靴	pi xue	53
+骑枪	qi qiang	52
+骑士	qi shi	51
+清晨的露珠	qing chen de lu zhu	50
+拳法家	quan fa jia	49
+忍者	ren zhe	48
+圣斧	sheng fu	47
+圣木枝	sheng mu zhi	46
+圣骑士	sheng qi shi	45
+石材	shi cai	44
+石锤	shi chui	43
+石刀	shi dao	42
+石斧	shi fu	41
+石矛	shi mao	40
+手环	shou huan	39
+水属性攻击	shui shu xing gong ji	38
+水属性攻击无效	shui shu xing gong ji wu xiao	37
+水属性攻击吸收	shui shu xing gong ji xi shou	36
+水之魔石	shui zhi mo shi	35
+算术师	suan shu shi	34
+碎裂晶石	sui lie jing shi	33
+蓑衣	suo yi	32
+体力吸收	ti li xi shou	31
+体力徐徐回复	ti li xu xu hui fu	30
+铁锤	tie chui	29
+铁钉	tie ding	28
+铁斧	tie fu	27
+铁盔	tie kui	26
+铁球	tie qiu	25
+铁杖	tie zhang	24
+头带	tou dai	23
+完全逃跑	wan quan tao pao	22
+舞蹈家	wu dao jia	20
+物品名称	wu pin ming cheng	19
+武者	wu zhe	21
+项链	xiang lian	18
+修士	xiu shi	17
+寻宝猎人	xun bao lie ren	16
+岩浆结晶	yan jiang jie jing	15
+药草师	yao cao shi	14
+吟咏诗人	yin yong shi ren	13
+吟游诗人	yin you shi ren	12
+英雄	ying xiong	11
+云之丝绒	yun zhi si rong	10
+战士	zhan shi	9
+战靴	zhan xue	8
+重锤	zhong chui	6
+重铠	zhong kai	5
+种类	zhong lei	7
+咒术士	zhou shu shi	3
+咒术师	zhou shu shi	4
+诅咒攻击	zu zhou gong ji	2
+诅咒无效	zu zhou wu xiao	1

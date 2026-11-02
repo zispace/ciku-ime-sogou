@@ -1,0 +1,295 @@
+# 词库名称: 多猫词库
+# 词库分类: 其他
+# 词库描述: 桌面宠物
+# 词条样例: 变质牛奶、米奇香葱饼、甜心玫瑰汤圆、红枣甜心粽、珍珠白玉饺
+# 解析词数: 288
+# 解析异常: 0
+
+爱情剧场	ai qing ju chang	222
+暗影恶魔靴	an ying e mo xue	57
+霸王螃蟹	ba wang pang xie	187
+白羽玉米帽配方	bai yu yu mi mao pei fang	31
+白羽玉米鞋配方	bai yu yu mi xie pei fang	34
+宝宝益智奶	bao bao yi zhi nai	281
+宝石箱子	bao shi xiang zi	27
+碧玉	bi yu	152
+变质牛奶	bian zhi niu nai	287
+表演	biao yan	223
+冰皮雪月饼	bing pi xue yue bing	12
+冰心巧克力	bing xin qiao ke li	283
+补品	bu pin	260
+补血药糖浆	bu xue yao tang jiang	248
+彩虹服装店	cai hong fu zhuang dian	86
+彩虹桥	cai hong qiao	95
+彩虹碎片	cai hong sui pian	143
+彩色棉布	cai se mian bu	139
+残暴的鲨鱼	can bao de sha yu	176
+残破的书本	can po de shu ben	122
+长长的带鱼	chang chang de dai yu	202
+超级海胆	chao ji hai dan	179
+朝颜花	chao yan hua	198
+抽过的雪茄	chou guo de xue jia	142
+臭气瓶配方	chou qi ping pei fang	218
+出气卡	chu qi ka	115
+储物柜	chu wu gui	78
+纯白满天星	chun bai man tian xing	197
+纯羊毛	chun yang mao	124
+聪明的章鱼	cong ming de zhang yu	177
+脆皮烤肉肠	cui pi kao rou chang	284
+脆甜的西瓜	cui tian de xi gua	184
+大美	da mei	104
+大美的感恩包	da mei di gan en bao	112
+大碗	da wan	102
+大王乌贼	da wang wu zei	145
+大宅门	da zhai men	13
+淡蓝天使舞鞋配方	dan lan tian shi wu xie pei fang	211
+道具	dao ju	231
+道具店	dao ju dian	80
+道具合成店	dao ju he cheng dian	83
+地点	di dian	97
+钓鱼斗笠配方	diao yu dou li pei fang	212
+多猫黑爪党	duo mao hei zhao dang	15
+朵猫联盟	duo mao lian meng	18
+夺命恶魔戟	duo ming e mo ji	235
+恶魔殿堂	e mo dian tang	14
+饭醉团伙	fan zui tuan huo	16
+翡翠	fei cui	188
+粉红时光	fen hong shi guang	239
+粉蓝时光	fen lan shi guang	237
+粉绿时光	fen lv shi guang	238
+粉色瓜皮鞋配方	fen se gua pi xie pei fang	43
+粉羽玉米帽配方	fen yu yu mi mao pei fang	37
+粉羽玉米鞋配方	fen yu yu mi xie pei fang	36
+蜂蜜桂花汤圆	feng mi gui hua tang yuan	276
+冯氏剧场	feng shi ju chang	220
+高手竞技杆配方	gao shou jing ji gan pei fang	214
+格斗学院	ge dou xue yuan	93
+广绣留仙裙	guang xiu liu xian qun	5
+桂花金银年糕	gui hua jin yin nian gao	269
+海韵之水兵裤	hai yun zhi shui bing ku	73
+憨厚的河豚	han hou de he tun	178
+好得快针剂	hao de kuai zhen ji	245
+好斗的龙虾	hao dou de long xia	206
+豪门家族	hao men jia zu	17
+合成	he cheng	208
+荷香板栗粽	he xiang ban li zong	252
+荷香粽叶	he xiang zong ye	129
+黑曜石	hei yao shi	173
+红润的樱桃	hong run de ying tao	158
+红枣甜心粽	hong zao tian xin zong	274
+花骨朵儿	hua gu duo er	189
+坏掉的小喇叭	huai diao de xiao la ba	133
+黄金温暖手套	huang jin wen nuan shou tao	69
+黄色蒲公英	huang se pu gong ying	185
+活动中心	huo dong zhong xin	84
+活力光环	huo li guang huan	55
+活力节拍	huo li jie pai	236
+活力莫西干配方	huo li mo xi gan pei fang	213
+活力营养剂	huo li ying yang ji	257
+火星玉米装配方	huo xing yu mi zhuang pei fang	40
+集卡册	ji ka ce	77
+寄卖所	ji mai suo	89
+极品翠幕配方	ji pin cui mu pei fang	216
+急速马桶栓	ji su ma tong shuan	226
+鸡汤	ji tang	258
+吉祥水仙花	ji xiang shui xian hua	164
+娇艳的玫瑰	jiao yan de mei gui	190
+洁净护士鞋	jie jing hu shi xie	67
+金牌海龟	jin pai hai gui	174
+金色向日葵	jin se xiang ri kui	200
+金箱子	jin xiang zi	28
+经典喀秋莎	jing dian ka qiu sha	70
+精致钓鱼鞋配方	jing zhi diao yu xie pei fang	217
+旧电池	jiu dian chi	131
+旧矿工衣	jiu kuang gong yi	58
+救人如麻针	jiu ren ru ma zhen	246
+绝命剑法	jue ming jian fa	46
+军用小挎包配方	jun yong xiao kua bao pei fang	215
+开心杂货店	kai xin za huo dian	85
+康乃馨	kang nai xin	192
+可爱的海马	ke ai de hai ma	180
+恐惧炸弹	kong ju zha dan	241
+孔雀石	kong que shi	170
+空饮料瓶	kong yin liao ping	138
+快速通道	kuai su tong dao	76
+蓝宝石	lan bao shi	146
+蓝叶瓜皮帽配方	lan ye gua pi mao pei fang	35
+蓝叶瓜藤手镯配方	lan ye gua teng shou zhuo pei fang	44
+浪漫紫罗兰	lang man zi luo lan	166
+老黑	lao hei	101
+老爷烟斗	lao ye yan dou	233
+冷月宫裙	leng yue gong qun	2
+莲花祝福	lian hua zhu fu	255
+玲珑翡翠簪	ling long fei cui zan	3
+琉璃手镯	liu li shou zhuo	49
+六芒星底座	liu mang xing di zuo	119
+流云飘带	liu yun piao dai	1
+漏气的轮胎	lou qi de lun tai	125
+绿色瓜皮鞋配方	lv se gua pi xie pei fang	39
+绿叶瓜皮帽配方	lv ye gua pi mao pei fang	41
+绿叶瓜藤手镯配方	lv ye gua teng shou zhuo pei fang	38
+绿意小草	lv yi xiao cao	75
+马克菠萝	ma ke bo luo	186
+马里奥水管服	ma li ao shui guan fu	48
+冒险所	mao xian suo	88
+猫眼石	mao yan shi	148
+玫瑰花瓣浴	mei gui hua ban yu	267
+美丽的珊瑚	mei li de shan hu	182
+魅力小药片	mei li xiao yao pian	26
+美味点心篮	mei wei dian xin lan	7
+美味拉面	mei wei la mian	279
+美颜秘方配方	mei yan mi fang pei fang	210
+煤油灯	mei you deng	134
+梦幻紫玉配	meng huan zi yu pei	65
+梦灵水晶球	meng ling shui jing qiu	113
+梦灵碎片	meng ling sui pian	117
+梦启之水兵帽	meng qi zhi shui bing mao	74
+蜜蜂翅膀	mi feng chi bang	47
+迷你批萨	mi ni pi sa	273
+米奇香葱饼	mi qi xiang cong bing	286
+秘制翠玉年糕	mi zhi cui yu nian gao	270
+妙妙姐	miao miao jie	99
+敏捷小药片	min jie xiao yao pian	24
+抹茶月饼	mo cha yue bing	10
+魔法星目	mo fa xing mu	118
+魔鬼肌肤净	mo gui ji fu jing	264
+默默含羞草	mo mo han xiu cao	163
+魔术药卡	mo shu yao ka	247
+木箱子	mu xiang zi	30
+纳米	na mi	106
+宁静天使之翼	ning jing tian shi zhi yi	110
+柠檬爽身粉	ning meng shuang shen fen	262
+扭动的泥鳅	niu dong de ni qiu	203
+糯糯的香蕉	nuo nuo de xiang jiao	161
+泡泡草药茶	pao pao cao yao cha	259
+泡泡可乐	pao pao ke le	285
+配方	pei fang	219
+漂亮的小丑鱼	piao liang de xiao chou yu	204
+破旧的袜子	po jiu de wa zi	183
+破靴子	po xue zi	207
+普通钓鱼鞋	pu tong diao yu xie	53
+普通花匠裤	pu tong hua jiang ku	51
+七彩花药水	qi cai hua yao shui	243
+七彩积木	qi cai ji mu	242
+气球肚肚装配方	qi qiu du du zhuang pei fang	42
+七位帝王丸	qi wei di wang wan	244
+奇异果	qi yi guo	157
+千年寒铁矿	qian nian han tie kuang	147
+强效体力片	qiang xiao ti li pian	251
+巧克力月饼	qiao ke li yue bing	11
+清洁品	qing jie pin	268
+青涩果农鞋	qing se guo nong xie	52
+清香的芒果	qing xiang de mang guo	156
+清香茉莉	qing xiang mo li	165
+曲奇便利店	qu qi bian li dian	87
+曲奇岛	qu qi dao	96
+曲奇岛学院	qu qi dao xue yuan	91
+曲奇名人堂	qu qi ming ren tang	92
+热水瓶	re shui ping	230
+人物	ren wu	107
+人造皮革	ren zao pi ge	127
+如意水晶饺	ru yi shui jing jiao	272
+塞尔达腰带	sai er da yao dai	60
+三角怪怪梨	san jiao guai guai li	277
+杀手电鳗	sha shou dian man	175
+杀手墨水瓶	sha shou mo shui ping	225
+砂糖蜜橘	sha tang mi ju	159
+砂子	sha zi	195
+山羊胡	shan yang hu	232
+上等粽米	shang deng zong mi	130
+深海泥面膜	shen hai ni mian mo	266
+深蓝温暖冬鞋	shen lan wen nuan dong xie	63
+神秘商店	shen mi shang dian	81
+神秘紫水晶	shen mi zi shui jing	172
+圣诞装	sheng dan zhuang	68
+圣精灵之爱	sheng jing ling zhi ai	254
+生锈的齿轮	sheng xiu de chi lun	144
+石榴石	shi liu shi	191
+食品	shi pin	288
+时尚钓鱼背心	shi shang diao yu bei xin	59
+时尚椰子	shi shang ye zi	154
+市长	shi zhang	100
+市政大厅	shi zheng da ting	94
+受伤的眼镜	shou shang de yan jing	132
+树皮	shu pi	196
+树枝	shu zhi	137
+摔碎的花瓶	shuai sui de hua ping	194
+水兵学员上装	shui bing xue yuan shang zhuang	71
+水果月饼	shui guo yue bing	9
+水晶葡萄	shui jing pu tao	153
+水蜜桃	shui mi tao	162
+宿虫的苹果	su chong de ping guo	282
+贪婪的海星	tan lan de hai xing	181
+唐僧咒	tang seng zhou	224
+桃花紫玉簪	tao hua zi yu zan	6
+特殊	te shu	116
+特制钢锨配方	te zhi gang xian pei fang	45
+体格小药片	ti ge xiao yao pian	23
+体力精华	ti li jing hua	256
+体力小药片	ti li xiao yao pian	22
+天然钻石	tian ran zuan shi	149
+甜心棒棒糖	tian xin bang bang tang	66
+甜心玫瑰汤圆	tian xin mei gui tang yuan	278
+停掉的手表	ting diao de shou biao	123
+铜箱子	tong xiang zi	29
+土星玉米装配方	tu xing yu mi zhuang pei fang	33
+玩具烟斗	wan ju yan dou	234
+温泉泡泡浴	wen quan pao pao yu	261
+温柔天使之翼	wen rou tian shi zhi yi	54
+无害的食人花	wu hai de shi ren hua	151
+舞林秘籍	wu lin mi ji	20
+武林外传剧本	wu lin wai zhuan ju ben	221
+雾灵山清露	wu ling shan qing lu	249
+无名兽齿	wu ming shou chi	120
+西瓜肚肚装配方	xi gua du du zhuang pei fang	32
+鲜活的鲤鱼	xian huo de li yu	199
+仙人掌	xian ren zhang	229
+相思红豆汤圆	xiang si hong dou tang yuan	280
+相思月饼	xiang si yue bing	8
+小美	xiao mei	103
+小鸟的羽毛	xiao niao de yu mao	136
+硝石	xiao shi	140
+心蓝可爱冬帽	xin lan ke ai dong mao	64
+新鲜龙眼	xin xian long yan	155
+新鲜鱼骨	xin xian yu gu	193
+幸福百合	xing fu bai he	201
+星星女巫帽	xing xing nv wu mao	62
+熊猫烧香配方	xiong mao shao xiang pei fang	209
+凶猛的剑鱼	xiong meng de jian yu	168
+许愿池	xu yuan chi	82
+炫黑披风组合	xuan hei pi feng zu he	109
+炫红兔耳发带	xuan hong tu er fa dai	72
+炫金光环	xuan jin guang huan	111
+血色恶魔之翼	xue se e mo zhi yi	50
+盐巴	yan ba	141
+阳光金卡	yang guang jin ka	21
+药品	yao pin	250
+野生郁金香	ye sheng yu jin xiang	167
+衣柜	yi gui	240
+遗憾美石像	yi han mei shi xiang	121
+一米八账单	yi mi ba zhang dan	228
+一品烧肉粽	yi pin shao rou zong	253
+樱花刷毛水	ying hua shua mao shui	265
+游乐园	you le yuan	90
+诱人的香橙	you ren de xiang cheng	160
+优雅的水母	you ya de shui mu	169
+悠悠七里香	you you qi li xiang	150
+优质粽绳	you zhi zong sheng	128
+鱼鳞	yu lin	135
+月亮石	yue liang shi	171
+月舞飘带	yue wu piao dai	4
+云想光环	yun xiang guang huan	56
+炸弹	zha dan	227
+崭新矿工衣	zhan xin kuang gong yi	61
+章鱼丸子	zhang yu wan zi	105
+折腰扫把	zhe yao sao ba	126
+珍爱之心徽章	zhen ai zhi xin hui zhang	114
+真忘私棉	zhen wang si mian	19
+珍珠白玉饺	zhen zhu bai yu jiao	271
+珍珠蚌	zhen zhu bang	205
+芷兰秋韵祺袍	zhi lan qiu yun qi pao	108
+智力小药片	zhi li xiao yao pian	25
+职业介绍所	zhi ye jie shao suo	79
+中年人	zhong nian ren	98
+紫米红豆粽	zi mi hong dou zong	275
+棕榈星星皂	zong lv xing xing zao	263

@@ -1,0 +1,169 @@
+# 词库名称: 县级下属单位名
+# 词库分类: 其他
+# 词库描述: 为了提高工作效率。
+# 词条样例: 县政协、文联、台办、史志办、农工部
+# 解析词数: 162
+# 解析异常: 0
+
+艾城镇	ai cheng zhen	22
+爱卫办	ai wei ban	57
+安监局	an jian ju	71
+八角岭垦殖场	ba jiao ling ken zhi chang	15
+白槎镇	bai cha zhen	23
+编办	bian ban	76
+财保公司	cai bao gong si	83
+采砂办	cai sha ban	115
+财政局	cai zheng ju	120
+残联	can lian	84
+长运公司	chang yun gong si	53
+重建办	chong jian ban	70
+创卫办	chuang wei ban	33
+档案局	dang an ju	42
+党校	dang xiao	64
+第二中学	di er zhong xue	60
+地税局	di shui ju	112
+第一中学	di yi zhong xue	47
+电视台	dian shi tai	79
+发改委	fa gai wei	142
+法院	fa yuan	128
+法制办	fa zhi ban	122
+房管局	fang guan ju	40
+妇联	fu lian	153
+妇幼保健所	fu you bao jian suo	43
+港行所	gang hang suo	34
+公安局	gong an ju	125
+供电局	gong dian ju	129
+工行	gong hang	95
+公路分局	gong lu fen ju	109
+工商局	gong shang ju	113
+工商联	gong shang lian	107
+供水公司	gong shui gong si	87
+供销社	gong xiao she	93
+工业园	gong ye yuan	136
+工业园区管委会	gong ye yuan qu guan wei hui	73
+股级单位	gu ji dan wei	12
+国税局	guo shui ju	123
+国土资源局	guo tu zi yuan ju	69
+海事办	hai shi ban	106
+海事处	hai shi chu	105
+恒丰企业集团	heng feng qi ye ji tuan	14
+环保局	huan bao ju	134
+疾控中心	ji kong zhong xin	46
+计生服务站	ji sheng fu wu zhan	6
+机要局	ji yao ju	149
+稽征所	ji zheng suo	74
+检察院	jian cha yuan	131
+建行	jian hang	80
+建设局	jian she ju	130
+江上乡	jiang shang xiang	30
+交警大队	jiao jing da dui	94
+交通局	jiao tong ju	137
+教育局	jiao yu ju	108
+经贸委	jing mao wei	127
+九合乡	jiu he xiang	28
+就业局	jiu ye ju	59
+科技局	ke ji ju	126
+老龄办	lao ling ban	62
+立新乡	li xin xiang	29
+粮食局	liang shi ju	104
+林业工作站	lin ye gong zuo zhan	10
+林业局	lin ye ju	100
+流动人口管理站	liu dong ren kou guan li zhan	41
+旅游局	lv you ju	45
+马口镇	ma kou zhen	24
+梅棠镇	mei tang zhen	20
+民政局	min zheng ju	132
+农办	nong ban	140
+农发行	nong fa hang	77
+农工部	nong gong bu	157
+农行	nong hang	58
+农技服务站	nong ji fu wu zhan	8
+农机服务站	nong ji fu wu zhan	9
+农机局	nong ji ju	118
+农业服务中心	nong ye fu wu zhong xin	7
+农业局	nong ye ju	101
+农业开发办	nong ye kai fa ban	35
+农医局	nong yi ju	92
+气象局	qi xiang ju	63
+虬津镇	qiu jin zhen	18
+全程代理中心	quan cheng dai li zhong xin	48
+人口计生委	ren kou ji sheng wei	99
+人劳保障局	ren lao bao zhang ju	141
+人民医院	ren min yi yuan	56
+人寿公司	ren shou gong si	72
+人武部	ren wu bu	143
+人行	ren xing	135
+三角乡	san jiao xiang	31
+三溪桥镇	san xi qiao zhen	19
+森林公安局	sen lin gong an ju	114
+沙石公司	sha shi gong si	37
+商贸局	shang mao ju	98
+社保局	she bao ju	50
+审计局	shen ji ju	133
+市容局	shi rong ju	55
+食药监管局	shi yao jian guan ju	117
+石油公司	shi you gong si	82
+史志办	shi zhi ban	152
+水产局	shui chan ju	119
+水管站	shui guan zhan	11
+水泥厂	shui ni chang	90
+水务局	shui wu ju	116
+司法局	si fa ju	97
+台办	tai ban	150
+滩溪镇	tan xi zhen	26
+体育局	ti yu ju	111
+统计局	tong ji ju	138
+统战部	tong zhan bu	158
+投资服务局	tou zi fu wu ju	91
+涂埠镇	tu bu zhen	25
+团县委	tuan xian wei	154
+卫生监督所	wei sheng jian du suo	85
+卫生局	wei sheng ju	124
+卫生所	wei sheng suo	4
+文广局	wen guang ju	96
+文化管理站	wen hua guan li zhan	5
+文联	wen lian	151
+文明办	wen ming ban	139
+吴城镇	wu cheng zhen	17
+物价局	wu jia ju	121
+物资总公司	wu zi zong gong si	103
+县纪委	xian ji wei	144
+县人大	xian ren da	147
+县委	xian wei	161
+县委办	xian wei ban	156
+县政府	xian zheng fu	146
+县政协	xian zheng xie	145
+县直各单位	xian zhi ge dan wei	162
+乡镇场企业集团	xiang zhen chang qi ye ji tuan	32
+乡镇小学	xiang zhen xiao xue	1
+乡镇医	xiang zhen yi	3
+乡镇中学	xiang zhen zhong xue	2
+消防大队	xiao fang da dui	38
+新村办	xin cun ban	102
+信访办	xin fang ban	148
+新华书店	xin hua shu dian	88
+信用联社	xin yong lian she	51
+宣传部	xuan chuan bu	159
+血防站	xue fang zhan	68
+烟草公司	yan cao gong si	66
+燕坊镇	yan fang zhen	27
+盐业公司	yan ye gong si	61
+医保局	yi bao ju	54
+移动公司	yi dong gong si	89
+移民局	yi min ju	81
+银监办事处	yin jian ban shi chu	67
+永丰垦殖场	yong feng ken zhi chang	16
+邮政局	you zheng ju	78
+羽绒厂	yu rong chang	49
+渔政局	yu zheng ju	86
+运管所	yun guan suo	39
+云山企业集团	yun shan qi ye ji tuan	13
+柘林镇	zhe lin zhen	21
+政法委	zheng fa wei	155
+质监局	zhi jian ju	110
+职教中心	zhi jiao zhong xin	44
+中行	zhong hang	52
+中医院	zhong yi yuan	36
+总工会	zong gong hui	65
+宗教局	zong jiao ju	75
+组织部	zu zhi bu	160

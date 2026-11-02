@@ -1,0 +1,58 @@
+# 词库名称: 网游-商业人生
+# 词库分类: 其它
+# 词库描述: 更多《网游-商业人生》信息请浏览 http://xin.766.com/
+# 词条样例: 采购部、公司大楼、仓储部、高尔夫练习场、动物园
+# 解析词数: 51
+# 解析异常: 0
+
+按摩店	an mo dian	51
+保龄球馆	bao ling qiu guan	50
+便利店	bian li dian	49
+博物馆	bo wu guan	48
+采购部	cai gou bu	47
+仓储部	cang chu bu	46
+超市	chao shi	45
+大型公园	da xing gong yuan	44
+电玩城	dian wan cheng	43
+碟行	die xing	42
+动物园	dong wu yuan	41
+福利住房	fu li zhu fang	39
+服装店	fu zhuang dian	40
+高尔夫练习场	gao er fu lian xi chang	38
+公司大楼	gong si da lou	37
+公益球场	gong yi qiu chang	36
+韩国料理	han guo liao li	35
+火锅城	huo guo cheng	34
+健身会所	jian shen hui suo	33
+酒吧	jiu ba	32
+咖啡厅	ka fei ting	31
+快餐厅	kuai can ting	30
+礼品店	li pin dian	29
+旅馆	lv guan	28
+美发沙龙	mei fa sha long	27
+美容院	mei rong yuan	26
+母婴用品店	mu ying yong pin dian	25
+烹饪学院	peng ren xue yuan	24
+人工湖	ren gong hu	23
+日本料理	ri ben liao li	22
+市民广场	shi min guang chang	21
+书店	shu dian	20
+数码打印店	shu ma da yin dian	19
+体育场	ti yu chang	18
+图书馆	tu shu guan	17
+玩具城	wan ju cheng	16
+网络会所	wang luo hui suo	15
+西餐厅	xi can ting	14
+希望大学	xi wang da xue	13
+销售部	xiao shou bu	12
+研发部	yan fa bu	11
+眼镜店	yan jing dian	10
+药店	yao dian	9
+医院	yi yuan	8
+音乐学校	yin yue xue xiao	7
+影视城	ying shi cheng	5
+英语学校	ying yu xue xiao	6
+制造部	zhi zao bu	4
+中餐厅	zhong can ting	3
+桌球厅	zhuo qiu ting	2
+自助餐厅	zi zhu can ting	1

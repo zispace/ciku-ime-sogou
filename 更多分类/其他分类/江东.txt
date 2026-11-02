@@ -1,0 +1,67 @@
+# 词库名称: 江东
+# 词库分类: 其他
+# 词库描述: 江东，一个梦想，一个创业之地。
+# 词条样例: 江东联盟、江东MOD、小胡、江东论坛、老虎、江东博客
+# 解析词数: 60
+# 解析异常: 0
+
+杯葛老胡	bei ge lao hu	35
+笨牛	ben niu	32
+碧落为赋	bi luo wei fu	15
+冰冰	bing bing	26
+波西米亚	bo xi mi ya	4
+春春	chun chun	27
+荡寇志	dang kou zhi	48
+钉子	ding zi	40
+东林书院	dong lin shu yuan	43
+冬日妖瞳	dong ri yao tong	2
+二师兄	er shi xiong	37
+反荡寇志	fan dang kou zhi	46
+隔江犹唱后庭花	ge jiang you chang hou ting hua	51
+画画	hua hua	25
+火儿	huo er	24
+江东博客	jiang dong bo ke	53
+江东联盟	jiang dong lian meng	60
+江东论坛	jiang dong lun tan	59
+江东商城	jiang dong shang cheng	55
+江东书院	jiang dong shu yuan	44
+教头	jiao tou	49
+结荡寇志	jie dang kou zhi	47
+老胡	lao hu	41
+老虎	lao hu	56
+老李	lao li	30
+老牛	lao niu	23
+历史复兴社	li shi fu xing she	42
+林冲	lin chong	50
+龙儿	long er	36
+马杨米斯莫	ma yang mi si mo	1
+慕容宁宁	mu rong ning ning	0
+内涵	nei han	22
+牛兽恋	niu shou lian	31
+清汤淡水	qing tang dan shui	16
+扫地魏勃	sao di wei bo	11
+商女不知亡国恨	shang nv bu zhi wang guo hen	52
+兽兽	shou shou	38
+水浒	shui hu	21
+水浒传	shui hu zhuan	20
+水浒传放弃	shui hu zhuan fang qi	19
+水镜厨房	shui jing chu fang	18
+水蟋蟀	shui xi shuai	33
+谈笑话吴钩	tan xiao hua wu gou	3
+头牌	tou pai	34
+文远兄	wen yuan xiong	6
+无花的蔷薇	wu hua de qiang wei	12
+西封大典	xi feng da dian	14
+习慣墮落愛	xi guan duo luo ai	58
+习惯黑夜	xi guan hei ye	8
+夏侯懋	xia hou mao	5
+小胡	xiao hu	57
+小塞	xiao sai	45
+轩轩	xuan xuan	39
+轩辕小塞	xuan yuan xiao sai	29
+永不放弃	yong bu fang qi	28
+云淡公子	yun dan gong zi	9
+云淡羽翾	yun dan yu xuan	10
+云云众声	yun yun zhong sheng	17
+旃檀大帝	zhan tan da di	13
+朱红泪	zhu hong lei	7

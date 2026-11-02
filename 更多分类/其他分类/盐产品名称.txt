@@ -1,0 +1,59 @@
+# 词库名称: 盐产品名称
+# 词库分类: 其他
+# 词库描述: 食品加工用盐 畜牧业用盐 腌制用盐 漳贵宝洗浴礼盒 漳贵宝调味营养盐 漳贵宝洗洁礼盒 漳贵宝洁肤洁面礼盒 足浴盐 沐浴盐 洁肤乳 果蔬洗涤剂 果蔬洗涤盐 洁具洗涤盐 浴盐套装 小盒浴盐 纸塑精硒碘盐 国本锌强化营养盐 国本钙强化营养盐 云梦精硒碘盐 纸塑久大锌碘盐 久大铝塑锌碘盐 国本铁强化营养盐 日晒盐纸塑高粉精碘盐
+# 词条样例: 盐泉、盐汽水、盐槽、盐场
+# 解析词数: 52
+# 解析异常: 0
+
+粉碘盐	fen dian yan	27
+工业盐	gong ye yan	25
+国本钙强化营养盐	guo ben gai qiang hua ying yang yan	7
+国本铁强化营养盐	guo ben tie qiang hua ying yang yan	3
+国本锌强化营养盐	guo ben xin qiang hua ying yang yan	8
+果蔬洗涤剂	guo shu xi di ji	14
+果蔬洗涤盐	guo shu xi di yan	13
+洁肤乳	jie fu ru	15
+洁具洗涤盐	jie ju xi di yan	12
+精细盐	jing xi yan	26
+久大铝塑锌碘盐	jiu da lv su xin dian yan	4
+沐浴盐	mu yu yan	16
+日晒盐	ri shai yan	2
+食品加工用盐	shi pin jia gong yong yan	24
+食用盐	shi yong yan	28
+小盒浴盐	xiao he yu yan	10
+畜牧业用盐	xu mu ye yong yan	23
+盐巴	yan ba	52
+盐槽	yan cao	51
+盐场	yan chang	49
+盐池	yan chi	48
+盐分	yan fen	47
+盐肤木	yan fu mu	46
+盐湖	yan hu	45
+盐花	yan hua	44
+盐碱地	yan jian di	42
+盐碱土	yan jian tu	43
+盐井	yan jing	41
+盐坑	yan keng	50
+盐卤	yan lu	40
+盐霾	yan mai	39
+盐民	yan min	38
+盐汽水	yan qi shui	37
+盐泉	yan quan	36
+盐霜	yan shuang	35
+盐水	yan shui	34
+盐酸	yan suan	33
+盐田	yan tian	32
+盐坨子	yan tuo zi	31
+盐枭	yan xiao	30
+盐业	yan ye	29
+腌制用盐	yan zhi yong yan	22
+浴盐套装	yu yan tao zhuang	11
+云梦精硒碘盐	yun meng jing xi dian yan	6
+漳贵宝洁肤洁面礼盒	zhang gui bao jie fu jie mian li he	18
+漳贵宝调味营养盐	zhang gui bao tiao wei ying yang yan	20
+漳贵宝洗洁礼盒	zhang gui bao xi jie li he	19
+漳贵宝洗浴礼盒	zhang gui bao xi yu li he	21
+纸塑高粉精碘盐	zhi su gao fen jing dian yan	1
+纸塑精硒碘盐	zhi su jing xi dian yan	9
+纸塑久大锌碘盐	zhi su jiu da xin dian yan	5
+足浴盐	zu yu yan	17

@@ -1,0 +1,66 @@
+# 词库名称: 起点女频
+# 词库分类: 其他
+# 词库描述: 起点的一些书名 以及扶遥双生的部分词汇
+# 词条样例: 秦氏毓儿、黑衣卫、朱儿、梅妃、与艳少同眠、帝锦
+# 解析词数: 59
+# 解析异常: 0
+
+爱腾腾	ai teng teng	1
+暗急	an ji	8
+本宫	ben gong	12
+不合礼教	bu he li jiao	33
+不觉间	bu jue jian	24
+沧眉	cang mei	40
+朝堂	chao tang	18
+出宫	chu gong	23
+初遇	chu yu	27
+床第之事	chuang di zhi shi	16
+胆气过人	dan qi guo ren	20
+帝姬	di ji	30
+帝锦	di jin	41
+福达	fu da	31
+扶遥	fu yao	59
+扶遥双生	fu yao shuang sheng	44
+复制党	fu zhi dang	34
+宫阁	gong ge	29
+黑甜穴	hei tian xue	6
+黑衣卫	hei yi wei	53
+后补	hou bu	15
+皇裔院	huang yi yuan	28
+妗花	jin hua	49
+九爪金龙	jiu zhao jin long	21
+开头党	kai tou dang	35
+灵姐姐	ling jie jie	37
+柳湘凝	liu xiang ning	13
+梅妃	mei fei	46
+眉姐	mei jie	39
+沐非	mu fei	42
+飘身	piao shen	14
+破风而来	po feng er lai	9
+秦氏毓儿	qin shi yu er	55
+清然	qing ran	45
+施施然	shi shi ran	10
+水吟	shui yin	52
+天妓	tian ji	36
+铁兰心	tie lan xin	50
+童明	tong ming	56
+危矣	wei yi	19
+误闯	wu chuang	5
+喜意	xi yi	26
+小倾殊	xiao qing shu	3
+小思别	xiao si bie	2
+醒过神	xing guo shen	7
+虚乎	xu hu	25
+煊帝	xuan di	32
+闫清清	yan qing qing	48
+闫肃	yan su	57
+烟烟	yan yan	38
+亦或	yi huo	17
+玉妃	yu fei	47
+与艳少同眠	yu yan shao tong mian	43
+宰相	zai xiang	54
+遮风避雨	zhe feng bi yu	4
+芷若	zhi ruo	58
+珠串	zhu chuan	11
+朱儿	zhu er	51
+诸妃	zhu fei	22

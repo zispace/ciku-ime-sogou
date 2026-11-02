@@ -1,0 +1,97 @@
+# 词库名称: 烟草词汇大全
+# 词库分类: 其他
+# 词库描述: 官方推荐，词库来源于网友上传！
+# 词条样例: 大红鹰、芙蓉王、石林、红河、金圣、大前门
+# 解析词数: 90
+# 解析异常: 0
+
+阿诗玛	a shi ma	69
+爱喜	ai xi	40
+八喜	ba xi	56
+白沙	bai sha	64
+北京	bei jing	48
+长白山	chang bai shan	37
+长城	chang cheng	42
+长征	chang zheng	59
+超醇	chao chun	10
+乘风	cheng feng	38
+春城	chun cheng	20
+苁蓉	cong rong	19
+大红鹰	da hong ying	90
+大前门	da qian men	73
+帝豪	di hao	70
+东方红	dong fang hong	9
+都宝	du bao	55
+渡江	du jiang	2
+芙蓉	fu rong	26
+芙蓉王	fu rong wang	84
+恭贺新禧	gong he xin xi	53
+光明	guang ming	29
+国宾	guo bin	43
+哈德门	ha de men	89
+好日子	hao ri zi	35
+恒大	heng da	39
+红河	hong he	80
+红金龙	hong jin long	28
+红梅	hong mei	54
+红旗渠	hong qi qu	11
+红三环	hong san huan	45
+红山茶	hong shan cha	23
+红双喜	hong shuang xi	81
+红塔山	hong ta shan	77
+猴王	hou wang	21
+蝴蝶泉	hu die quan	1
+黄果树	huang guo shu	36
+黄鹤楼	huang he lou	79
+黄山	huang shan	66
+吉庆	ji qing	32
+甲红河	jia hong he	22
+将军	jiang jun	88
+娇子	jiao zi	75
+金芒果	jin mang guo	3
+金桥	jin qiao	63
+金圣	jin sheng	74
+金许昌	jin xu chang	60
+利群	li qun	71
+龙凤	long feng	47
+龙凤呈祥	long feng cheng xiang	57
+龙泉	long quan	6
+庐山	lu shan	16
+满堂红	man tang hong	14
+满天星	man tian xing	34
+美登	mei deng	61
+梦都	meng dou	51
+牡丹	mu dan	85
+南京	nan jing	82
+七星	qi xing	25
+群英会	qun ying hui	24
+人民大会堂	ren min da hui tang	65
+三塔	san ta	12
+三五	san wu	41
+石林	shi lin	83
+石狮	shi shi	72
+双喜	shuang xi	58
+苏烟	su yan	52
+桫椤	suo luo	67
+特醇	te chun	31
+天下秀	tian xia xiu	49
+万宝路	wan bao lu	50
+皖烟	wan yan	44
+五牛	wu niu	7
+五一	wu yi	62
+香格里拉	xiang ge li la	4
+小熊猫	xiao xiong mao	68
+熊猫	xiong mao	86
+雄狮	xiong shi	30
+雪莲	xue lian	5
+一品梅	yi pin mei	17
+壹枝笔	yi zhi bi	18
+银河之光	yin he zhi guang	15
+迎客松	ying ke song	13
+玉溪	yu xi	87
+云烟	yun yan	76
+真龙	zhen long	46
+中华	zhong hua	33
+中美	zhong mei	27
+中南海	zhong nan hai	78
+钻石	zuan shi	8

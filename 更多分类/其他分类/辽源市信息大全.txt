@@ -1,0 +1,249 @@
+# 词库名称: 辽源市信息大全
+# 词库分类: 其他
+# 词库描述: 官方推荐，344个省市人文地理信息。来源于地图搜索数据，按照网民输入习惯精心筛选使用最多的词条，包含城市地名、方言、交通、购物、餐饮等各种信息，您的城市专属词库。
+# 词条样例: 辽源、麻辣面、罗红、白泉、沙河镇、辽源的
+# 解析词数: 242
+# 解析异常: 0
+
+按电视	an dian shi	131
+安恕	an shu	102
+把我怪罪	ba wo guai zui	13
+白泉	bai quan	233
+白泉镇	bai quan zhen	74
+半截河	ban jie he	207
+半拉山	ban la shan	139
+宝咳宁	bao ke ning	88
+刨幺	bao yao	238
+别管了呗	bie guan le bei	77
+冰吧	bing ba	232
+不得一	bu de yi	82
+不发会员	bu fa hui yuan	21
+不太透气	bu tai tou qi	97
+不要急于	bu yao ji yu	182
+肠胃宁	chang wei ning	178
+陈修才	chen xiu cai	2
+臭美那	chou mei na	155
+翠湖园	cui hu yuan	90
+答卷时	da juan shi	58
+达力芬	da li fen	140
+大什街	da shen jie	101
+大阳镇	da yang zhen	83
+大一坨	da yi tuo	167
+单连帅	dan lian shuai	35
+丹参滴	dan shen di	53
+到辽源	dao liao yuan	125
+倒有点	dao you dian	183
+等等等等等说说	deng deng deng deng deng shuo shuo	7
+等核实完	deng he shi wan	8
+灯塔村	deng ta cun	81
+等这句话	deng zhe ju hua	218
+丢人呗	diu ren bei	173
+东丰	dong feng	234
+东风的	dong feng de	188
+东丰二中	dong feng er zhong	59
+东风了	dong feng le	196
+东丰县	dong feng xian	168
+动力被	dong li bei	134
+东辽	dong liao	211
+东辽县	dong liao xian	124
+东辽一高	dong liao yi gao	61
+都赶不上你	dou gan bu shang ni	92
+肚点儿	du dian er	87
+对越自卫	dui yue zi wei	95
+对越自卫反击	dui yue zi wei fan ji	66
+多寿路	duo shou lu	64
+儿白	er bai	236
+二百货	er bai huo	239
+儿白了	er bai le	241
+妇婴医院	fu ying yi yuan	225
+干不好了	gan bu hao le	149
+感冒解毒	gan mao jie du	49
+肝胃	gan wei	191
+给我弄的	gei wo nong de	136
+够充分	gou chong fen	216
+冠心苏合丸	guan xin su he wan	60
+过剩诶	guo sheng ei	4
+还都行	hai dou xing	202
+还放点	hai fang dian	137
+还赶不上你	hai gan bu shang ni	76
+海阔蓝天	hai kuo lan tian	67
+汉立瑞	han li rui	34
+好改签名那	hao gai qian ming na	17
+嚎啥	hao sha	220
+横道河	heng dao he	128
+红霉素软	hong mei su ruan	36
+红霉素眼	hong mei su yan	43
+红药片	hong yao pian	120
+红药贴	hong yao tie	63
+猴石	hou shi	176
+黄河镇	huang he zhen	85
+回辽源	hui liao yuan	185
+悔死我	hui si wo	148
+吉林辽源	ji lin liao yuan	106
+吉林省辽源市	ji lin sheng liao yuan shi	46
+加速一顿条	jia su yi dun tiao	19
+精会名	jing hui ming	6
+精神病的	jing shen bing de	193
+就别墨迹	jiu bie mo ji	138
+就不吃醋	jiu bu chi cu	162
+就成你	jiu cheng ni	186
+就当大哥了	jiu dang da ge le	15
+就飞啦	jiu fei la	103
+就我俩这关系	jiu wo lia zhe guan xi	54
+聚龙潭	ju long tan	201
+看上件	kan shang jian	181
+考录一下	kao lu yi xia	5
+矿医院	kuang yi yuan	221
+来东风	lai dong feng	114
+来辽源	lai liao yuan	107
+老盖了	lao gai le	165
+了哭	le ku	109
+利凡诺	li fan nuo	135
+李珈仪	li jia yi	47
+立正的	li zheng de	197
+联贸	lian mao	152
+辽河半岛	liao he ban dao	84
+辽河源	liao he yuan	143
+辽源	liao yuan	242
+辽源啊	liao yuan a	96
+辽源的	liao yuan de	224
+辽源了	liao yuan le	190
+辽源呢	liao yuan ne	121
+辽源人	liao yuan ren	119
+辽源市	liao yuan shi	227
+辽源五中	liao yuan wu zhong	75
+辽源信息港	liao yuan xin xi gang	52
+羚羊清肺	ling yang qing fei	108
+隆基花园	long ji hua yuan	70
+龙山区	long shan qu	133
+龙山新城	long shan xin cheng	100
+龙首山	long shou shan	209
+龙宇药业	long yu yao ye	1
+楼一起	lou yi qi	111
+罗红	luo hong	235
+麻辣面	ma la mian	240
+麦达斯	mai da si	110
+梅河	mei he	237
+没看题	mei kan ti	215
+没商标	mei shang biao	112
+每一项那	mei yi xiang na	9
+门兴趣	men xing qu	3
+梦到鬼	meng dao gui	213
+木子铁	mu zi tie	229
+那得多长时间	na dei duo chang shi jian	153
+那还能咋	na hai neng za	154
+那几班	na ji ban	169
+那太别扭	na tai bie niu	31
+那要收	na yao shou	93
+那种女女	na zhong nv nv	44
+南屯基	nan tun ji	89
+你不烫	ni bu tang	189
+你打吧是	ni da ba shi	26
+你就答应了吧	ni jiu da ying le ba	141
+你来背	ni lai bei	160
+你说你早说	ni shuo ni zao shuo	32
+你要不答应	ni yao bu da ying	192
+你有这习惯	ni you zhe xi guan	94
+你咋帮	ni za bang	203
+你在辽源	ni zai liao yuan	99
+弄老子	nong lao zi	144
+弄中间	nong zhong jian	62
+诺氟	nuo fu	212
+皮白金	pi bai jin	127
+扑尔	pu er	91
+勤换洗	qin huan xi	129
+清胃丸	qing wei wan	150
+去辽源	qu liao yuan	170
+去梅河	qu mei he	157
+瑞芝清	rui zhi qing	194
+三百货	san bai huo	142
+骚妞	sao niu	231
+沙河镇	sha he zhen	226
+山城镇	shan cheng zhen	228
+山湾	shan wan	175
+上清丸	shang qing wan	208
+伤湿	shang shi	174
+上市都得	shang shi dou dei	22
+伤泰	shang tai	33
+市委广场	shi wei guang chang	118
+试着接触	shi zhe jie chu	104
+蜀山传奇	shu shan chuan qi	223
+水岸人家	shui an ren jia	158
+税务干部	shui wu gan bu	78
+所以起得早	suo yi qi de zao	180
+他可愿意了	ta ke yuan yi le	38
+他有那么猛犸	ta you na me meng ma	20
+疼痛时	teng tong shi	86
+体谁	ti shui	51
+挑剔个吧	tiao ti ge ba	12
+听高原	ting gao yuan	40
+挺高原说	ting gao yuan shuo	11
+通脉	tong mai	214
+妥必来	tuo bi lai	16
+袜园	wa yuan	179
+万一质疑我	wan yi zhi yi wo	23
+万丈高楼	wan zhang gao lou	222
+王国志	wang guo zhi	199
+渭津	wei jin	146
+为了你而活	wei le ni er huo	177
+胃乐新	wei le xin	200
+魏晓红	wei xiao hong	145
+问好机会了	wen hao ji hui le	27
+我比较各应	wo bi jiao ge ying	29
+我的家园	wo de jia yuan	164
+我还真就不	wo hai zhen jiu bu	55
+我和她同桌	wo he ta tong zhuo	72
+我徐姜雨	wo xu jiang yu	14
+我在辽源	wo zai liao yuan	117
+西安区	xi an qu	166
+洗脚那	xi jiao na	163
+西小铺	xi xiao pu	68
+仙城	xian cheng	230
+向阳山	xiang yang shan	156
+小海贼	xiao hai zei	115
+笑话呗	xiao hua bei	205
+小内死全家	xiao nei si quan jia	39
+小四平	xiao si ping	130
+消炎利胆	xiao yan li dan	123
+消炎止咳	xiao yan zhi ke	113
+泻痢停	xie li ting	79
+新泰克	xin tai ke	42
+兴合	xing he	184
+兴隆村	xing long cun	161
+徐建宇	xu jian yu	132
+徐新策	xu xin ce	48
+雅柏	ya bai	204
+氧氟沙星滴眼液	yang fu sha xing di yan ye	73
+杨木林	yang mu lin	151
+也不敢吹	ye bu gan chui	56
+也打不起来	ye da bu qi lai	159
+野山草	ye shan cao	30
+一顿猛	yi dun meng	57
+意发	yi fa	172
+一实验	yi shi yan	210
+一提就闹心	yi ti jiu nao xin	50
+一心村	yi xin cun	71
+茵特拉根	yin te la gen	187
+永宝顺	yong bao shun	116
+有信心没啊	you xin xin mei a	45
+宇嫂子	yu sao zi	37
+咋对你姐	za dui ni jie	25
+咋样呗	za yang bei	126
+在东风	zai dong feng	217
+在汇市	zai hui shi	18
+在辽源	zai liao yuan	206
+咱俩怎么	zan lia zen me	219
+张蓝天	zhang lan tian	147
+这不就来了	zhe bu jiu lai le	171
+这还能改	zhe hai neng gai	80
+真不懂他	zhen bu dong ta	98
+真胳膊	zhen ge bo	41
+珍菊降	zhen ju jiang	24
+真没商量	zhen mei shang liang	69
+正气口	zheng qi kou	10
+知道点啥	zhi dao dian sha	198
+直得瑟	zhi de se	122
+直接有效	zhi jie you xiao	105
+智商低吗	zhi shang di ma	65
+邹林池	zou lin chi	28
+佐匹克隆	zuo pi ke long	195

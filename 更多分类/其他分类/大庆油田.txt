@@ -1,0 +1,96 @@
+# 词库名称: 大庆油田
+# 词库分类: 其他
+# 词库描述: 大庆
+# 词条样例: 原油罐、清水罐、来油阀组、原油罐区、消防泵房、电脱水岗
+# 解析词数: 89
+# 解析异常: 0
+
+办公楼	ban gong lou	81
+办公室	ban gong shi	39
+比例	bi li	64
+变电岗	bian dian gang	76
+变电所值班	bian dian suo zhi ban	59
+采暖炉	cai nuan lu	50
+采油机	cai you ji	10
+柴油罐	chai you guan	62
+掺水炉	chan shui lu	49
+沉降罐	chen jiang guan	74
+储泥池	chu ni chi	53
+大庆油田物业管理二公司老年娱乐中心总平面图	da qing you tian wu ye guan li er gong si lao nian yu le zhong xin zong ping mian tu	22
+大庆油田物资集团职工文化活动中心总平面图	da qing you tian wu zi ji tuan zhi gong wen hua huo dong zhong xin zong ping mian tu	21
+大庆油田有限责任公司	da qing you tian you xian ze ren gong si	20
+大庆油田有限责任公司采油一厂一矿北二十联合站总平面图	da qing you tian you xian ze ren gong si cai you yi chang yi kuang bei er shi lian he zhan zong ping mian tu	63
+单开门	dan kai men	35
+地上消火栓	di shang xiao huo shuan	69
+地下消火栓	di xia xiao huo shuan	70
+电脱水岗	dian tuo shui gang	77
+电脱水器	dian tuo shui qi	78
+多功能水枪	duo gong neng shui qiang	15
+防护堤	fang hu di	8
+分水器	fen shui qi	5
+风玫瑰	feng mei gui	67
+固定水炮	gu ding shui pao	12
+罐堤	guan di	47
+管钳	guan qian	1
+观众厅	guan zhong ting	40
+锅炉房	guo lu fang	83
+护桥	hu qiao	7
+花坛	hua tan	27
+化妆间	hua zhuang jian	36
+缓冲罐	huan chong guan	87
+活动室	huo dong shi	43
+计量间	ji liang jian	80
+集水器	ji shui qi	6
+加热炉	jia re lu	79
+加药间	jia yao jian	56
+净化机间	jing hua ji jian	54
+开关场	kai guan chang	61
+开关组	kai guan zu	60
+库房	ku fang	25
+来油阀组	lai you fa zu	89
+乐房	le fang	24
+蔓延方向	man yan fang xiang	18
+门卫	men wei	42
+配电	pei dian	58
+配电室	pei dian shi	38
+乒乓球室	ping pang qiu shi	32
+起火点	qi huo dian	19
+棋牌室	qi pai shi	31
+前厅	qian ting	41
+清水罐	qing shui guan	71
+清水缓冲罐	qing shui huan chong guan	46
+融药间	rong yao jian	48
+三相分离器	san xiang fen li qi	45
+深度水泵房	shen du shui beng fang	55
+室内消火栓	shi nei xiao huo shuan	68
+室外走廊	shi wai zou lang	28
+输油脱水泵房	shu you tuo shui beng fang	57
+双开门	shuang kai men	34
+双扇窗	shuang shan chuang	33
+水带	shui dai	9
+丝网围墙	si wang wei qiang	65
+铁铤	tie ting	2
+停车场	ting che chang	82
+同径接口	tong jing jie kou	3
+卫生间	wei sheng jian	29
+无后座力水枪	wu hou zuo li shui qiang	14
+舞台	wu tai	37
+污油罐	wu you guan	88
+污油回收池	wu you hui shou chi	52
+消防泵房	xiao fang beng fang	72
+型泡沫管枪	xing pao mo guan qiang	16
+演播大厅	yan bo da ting	26
+移动泡沫炮	yi dong pao mo pao	13
+异径接口	yi jing jie kou	4
+音乐教室	yin yue jiao shi	23
+游离水脱除器	you li shui tuo chu qi	86
+原油泵房	yuan you beng fang	85
+原油池	yuan you chi	11
+原油罐	yuan you guan	73
+原油罐区	yuan you guan qu	75
+站内路	zhan nei lu	44
+值班	zhi ban	84
+值班室	zhi ban shi	30
+直流水枪	zhi liu shui qiang	17
+注水泵房	zhu shui beng fang	51
+砖围墙	zhuan wei qiang	66

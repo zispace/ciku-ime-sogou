@@ -1,0 +1,288 @@
+# 词库名称: LOL词库凌风战歌
+# 词库分类: 其它
+# 词库描述: 凌风战歌撰写
+# 词条样例: 攻击、脆皮、魔抗、离远点、晕住了、控住了
+# 解析词数: 281
+# 解析异常: 0
+
+阿卡丽	a ka li	142
+安妮	an ni	87
+帮我	bang wo	230
+保护	bao hu	59
+保护我	bao hu wo	60
+暴击	bao ji	272
+豹女	bao nv	80
+宝石	bao shi	152
+抱团	bao tuan	208
+别单走	bie dan zou	40
+别顶塔	bie ding ta	133
+别过去	bie guo qu	115
+别浪	bie lang	210
+别跑	bie pao	262
+别上	bie shang	268
+别送	bie song	241
+别一个一个上	bie yi ge yi ge shang	228
+别追了	bie zhui le	225
+兵线	bing xian	237
+冰杖	bing zhang	174
+补兵	bu bing	236
+不打龙	bu da long	38
+不给力	bu gei li	119
+布甲	bu jia	107
+不让他补兵	bu rang ta bu bing	21
+不要了	bu yao le	161
+菜鸟	cai niao	129
+残暴	can bao	177
+草丛有人	cao cong you ren	105
+草里呢	cao li ne	217
+超神	chao shen	154
+惩戒	cheng jie	257
+传送	chuan song	197
+船长	chuan zhang	139
+春哥	chun ge	72
+脆皮	cui pi	270
+打不过	da bu guo	244
+打不了	da bu le	37
+打不龙	da bu long	86
+打红	da hong	256
+大坑	da keng	250
+打蓝	da lan	222
+大龙	da long	276
+大帽	da mao	109
+打毛野	da mao ye	157
+打水晶	da shui jing	30
+大熊	da xiong	201
+打野	da ye	278
+大嘴	da zui	90
+带眼	dai yan	275
+带眼偷塔	dai yan tou ta	259
+带眼推线	dai yan tui xian	218
+胆真小	dan zhen xiao	240
+刀妹	dao mei	61
+灯笼	deng long	169
+等人全的	deng ren quan de	269
+电刃	dian ren	101
+顶塔	ding ta	134
+对面活了	dui mian huo le	111
+对面人活了	dui mian ren huo le	10
+堆肉	dui rou	15
+堆血	dui xue	106
+多兰	duo lan	172
+鳄鱼	e yu	65
+二楼	er lou	184
+法师	fa shi	229
+发条	fa tiao	138
+反甲	fan jia	99
+放大	fang da	248
+飞机	fei ji	147
+符文	fu wen	187
+辅助	fu zhu	279
+盖伦	gai lun	79
+高地	gao di	28
+给我吧	gei wo ba	180
+跟我走	gen wo zou	204
+攻击	gong ji	273
+攻速	gong su	274
+狗头	gou tou	3
+狗熊	gou xiong	71
+寡妇	gua fu	83
+光辉	guang hui	41
+河道	he dao	17
+河道插眼	he dao cha yan	16
+黑切	hei qie	103
+红叉	hong cha	102
+护甲	hu jia	258
+狐狸	hu li	46
+皇子	huang zi	207
+回来	hui lai	265
+集合	ji he	176
+集火	ji huo	151
+机器人	ji qi ren	66
+加血	jia xue	35
+家园卫士	jia yuan wei shi	93
+剑姬	jian ji	49
+剑圣	jian sheng	4
+减速	jian su	56
+酒桶	jiu tong	77
+举报	ju bao	124
+卡萨丁	ka sa ding	76
+卡特	ka te	141
+开黑	kai hei	195
+凯南	kai nan	146
+看不见	kan bu jian	156
+抗塔	kang ta	135
+科技枪	ke ji qiang	171
+坑壁	keng bi	249
+空大	kong da	247
+控他	kong ta	88
+控住	kong zhu	44
+控住了	kong zhu le	263
+狂徒	kuang tu	100
+垃圾	la ji	239
+来人	lai ren	63
+来上	lai shang	25
+来下	lai xia	19
+来中	lai zhong	18
+兰盾	lan dun	97
+浪壁	lang bi	227
+狼人	lang ren	143
+浪啥呀	lang sha ya	116
+老牛	lao niu	95
+厉害	li hai	245
+离开	li kai	179
+离远点	li yuan dian	266
+俩黑	lia hei	189
+炼金	lian jin	84
+两黑	liang hei	191
+龙龟	long gui	94
+龙女	long nv	50
+裸电刃	luo dian ren	149
+裸红叉	luo hong cha	150
+卖队友	mai dui you	54
+卖了	mai le	55
+卖我	mai wo	53
+买眼	mai yan	148
+慢点补兵	man dian bu bing	24
+慢点推兵线	man dian tui bing xian	23
+蛮王	man wang	14
+蛮子	man zi	7
+盲僧	mang seng	85
+没了	mei le	255
+没时间了	mei shi jian le	110
+没素质	mei su zhi	126
+蒙多	meng duo	155
+秒法师	miao fa shi	122
+秒你	miao ni	145
+秒他	miao ta	136
+秒我	miao wo	137
+冥火	ming huo	104
+蘑菇	mo gu	74
+魔抗	mo kang	267
+末日	mo ri	43
+木木	mu mu	91
+你帮	ni bang	199
+你去上	ni qu shang	203
+你去下	ni qu xia	200
+你去中	ni qu zhong	202
+你瞎啊	ni xia a	153
+你先干	ni xian gan	232
+你先干我帮忙	ni xian gan wo bang mang	231
+你也买眼	ni ye mai yan	221
+努努	nu nu	92
+诺克	nuo ke	51
+女警	nv jing	1
+女枪	nv qiang	132
+女妖	nv yao	112
+潘森	pan sen	162
+跑你妹	pao ni mei	243
+破败	po bai	170
+起不来	qi bu lai	253
+抢兵	qiang bing	178
+抢人头	qiang ren tou	32
+切后排	qie hou pai	58
+琴女	qin nv	67
+轻语	qing yu	113
+求不坑	qiu bu keng	251
+去偷塔	qu tou ta	96
+让我跳一下	rang wo tiao yi xia	235
+人啊	ren a	261
+人马	ren ma	121
+日炎	ri yan	98
+肉一点	rou yi dian	223
+三黑	san hei	192
+三狼	san lang	33
+三楼	san lou	183
+三项	san xiang	62
+沙漏	sha lou	108
+杀人刀	sha ren dao	167
+杀人书	sha ren shu	168
+啥也不是	sha ye bu shi	238
+上单	shang dan	281
+神装	shen zhuang	89
+石头	shi tou	34
+守不住	shou bu zhu	159
+守家	shou jia	212
+守家回来	shou jia hui lai	211
+守塔	shou ta	226
+双杀	shuang sha	118
+谁打谁输	shui da shui shu	9
+水银刀	shui yin dao	166
+水银腰带	shui yin yao dai	165
+死歌	si ge	246
+四黑	si hei	193
+四楼	si lou	182
+送双杀	song shuang sha	117
+塔不要了	ta bu yao le	160
+提莫	ti mo	75
+天赋	tian fu	186
+跳大	tiao da	198
+偷塔	tou ta	260
+团的真烂	tuan de zhen lan	52
+团了	tuan le	216
+团了都回来	tuan le dou hui lai	215
+团灭	tuan mie	8
+推高地	tui gao di	31
+推水晶	tui shui jing	29
+推塔	tui ta	12
+推塔就赢了	tui ta jiu ying le	11
+薇恩	wei en	47
+韦鲁斯	wei lu si	48
+猥琐	wei suo	6
+我擦	wo ca	20
+我没大	wo mei da	82
+我去	wo qu	127
+五黑	wu hei	194
+无尽	wu jin	128
+五楼	wu lou	181
+武器	wu qi	206
+犀利	xi li	158
+吸血杖	xi xue zhang	173
+瞎走	xia zou	39
+先打	xian da	271
+先攻击后攻速	xian gong ji hou gong su	130
+先上	xian shang	224
+小丑	xiao chou	78
+小法	xiao fa	131
+小龙	xiao long	277
+小炮	xiao pao	140
+小心	xiao xin	234
+小心打野	xiao xin da ye	220
+小心蘑菇	xiao xin mo gu	73
+小学生	xiao xue sheng	125
+雪人	xue ren	144
+压的	ya de	254
+压他兵	ya ta bing	22
+羊刀	yang dao	114
+养的	yang de	70
+养肥了	yang fei le	68
+养那么肥	yang na me fei	69
+腰带	yao dai	163
+妖姬	yao ji	81
+一波	yi bo	214
+一波了不打龙	yi bo le bu da long	213
+一楼	yi lou	185
+一起	yi qi	205
+饮魔刀	yin mo dao	164
+隐身	yin shen	42
+引他一下	yin ta yi xia	233
+饮血	yin xue	123
+英雄	ying xiong	190
+幽梦	you meng	175
+鱼人	yu ren	45
+语音	yu yin	188
+晕住了	yun zhu le	264
+再来一把	zai lai yi ba	196
+站着让他打	zhan zhe rang ta da	57
+赵信	zhao xin	5
+真坑	zhen keng	252
+真浪	zhen lang	209
+真怂	zhen song	242
+真眼	zhen yan	219
+直接推	zhi jie tui	13
+支援	zhi yuan	64
+蜘蛛	zhi zhu	2
+中单	zhong dan	280
+抓上	zhua shang	26
+抓下	zhua xia	27
+抓中	zhua zhong	36
+专业	zhuan ye	120

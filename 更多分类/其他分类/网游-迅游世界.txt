@@ -1,0 +1,134 @@
+# 词库名称: 网游-迅游世界
+# 词库分类: 其它
+# 词库描述: 3D魔幻网游《迅游世界Online》，是由重庆迅游科技有限公司运营的一款西欧中世纪魔幻文化为背景的大型网游，采用自主研发的顶级3D图像引擎Matrix 更多《迅游世界》信息请浏览 http://xin.766.com/
+# 词条样例: 被遗弃的兽人教官、残破的宝箱怪、变异的丛野精灵、成年沙虫、被遗弃的兽人萨满
+# 解析词数: 127
+# 解析异常: 0
+
+半成熟体	ban cheng shu ti	127
+暴躁的大嘴鸟	bao zao de da zui niao	126
+被遗弃的兽人教官	bei yi qi de shou ren jiao guan	125
+被遗弃的兽人萨满	bei yi qi de shou ren sa man	124
+变异的丛野精灵	bian yi de cong ye jing ling	123
+变异口袋兔	bian yi kou dai tu	122
+变异体	bian yi ti	121
+冰封口袋兔	bing feng kou dai tu	120
+冰晶口袋兔	bing jing kou dai tu	119
+残暴的丛林狼	can bao de cong lin lang	118
+残暴的铁牙	can bao de tie ya	117
+残破的宝箱怪	can po de bao xiang guai	116
+成年长颈兽	cheng nian chang jing shou	115
+成年大嘴鸟	cheng nian da zui niao	114
+成年的从野精灵	cheng nian de cong ye jing ling	113
+成年泡泡蝠	cheng nian pao pao fu	112
+成年平原狐	cheng nian ping yuan hu	111
+成年沙虫	cheng nian sha chong	110
+成年野猪	cheng nian ye zhu	109
+成熟体	cheng shu ti	108
+刺客	ci ke	107
+丛林狼首领	cong lin lang shou ling	106
+丛林史莱姆	cong lin shi lai mu	105
+村民僵尸	cun min jiang shi	104
+村民游魂	cun min you hun	103
+大灰狼罗克	da hui lang luo ke	102
+大嘴鸟王	da zui niao wang	101
+毒沙虫	du sha chong	100
+恩德	en de	99
+法师	fa shi	98
+沸电气旋	fei dian qi xuan	96
+肥硕的沙虫	fei shuo de sha chong	97
+高级兽人将官	gao ji shou ren jiang guan	95
+哥布林刺客	ge bu lin ci ke	94
+哥布林哨兵	ge bu lin shao bing	93
+哥布林头领	ge bu lin tou ling	92
+哥布林战士	ge bu lin zhan shi	91
+怪物等级	guai wu deng ji	90
+怪物名称	guai wu ming cheng	89
+光之术	guang zhi shu	88
+寒冰箭	han bing jian	87
+霍克	huo ke	84
+火球术	huo qiu shu	86
+火炎口袋兔	huo yan kou dai tu	85
+击飞斩	ji fei zhan	83
+疾风	ji feng	82
+技能名称	ji neng ming cheng	81
+坚韧之歌	jian ren zhi ge	80
+狡猾大嘴鸟	jiao hua da zui niao	79
+狡猾的狐狸	jiao hua de hu li	78
+杰罗	jie luo	77
+进阶史莱姆	jin jie shi lai mu	76
+精英兽人哨兵	jing ying shou ren shao bing	75
+精英兽人术士	jing ying shou ren shu shi	74
+精英兽人战士	jing ying shou ren zhan shi	73
+巨型野猪	ju xing ye zhu	72
+口袋兔	kou dai tu	71
+罗加洛夫	luo jia luo fu	70
+罗特	luo te	69
+梦魇	meng yan	68
+迷路的大嘴鸟	mi lu de da zui niao	67
+迷路的兽人	mi lu de shou ren	66
+魔焰口袋兔	mo yan kou dai tu	65
+牧师	mu shi	64
+泡泡蝠	pao pao fu	63
+泡泡蝠首领	pao pao fu shou ling	62
+平原史莱姆	ping yuan shi lai mu	61
+平原幼狐	ping yuan you hu	60
+契科	qi ke	59
+强悍的泡泡蝠	qiang han de pao pao fu	58
+强悍的石化蜥蜴	qiang han de shi hua xi yi	57
+强壮的大嘴鸟	qiang zhuang de da zui niao	56
+强壮的沙虫	qiang zhuang de sha chong	55
+萨尔	sa er	54
+沙虫王	sha chong wang	53
+沙雷	sha lei	52
+沙漠孤狼	sha mo gu lang	51
+沙漠史莱姆	sha mo shi lai mu	50
+沙漠幼狼	sha mo you lang	49
+射手	she shou	48
+史莱姆	shi lai mu	42
+史莱姆王	shi lai mu wang	41
+食心魔	shi xin mo	45
+食心魔首领	shi xin mo shou ling	44
+实验体	shi yan ti	43
+失忆的残次品兽人	shi yi de can ci pin shou ren	47
+失忆的劣等品兽人	shi yi de lie deng pin shou ren	46
+兽魔联邦二等平民	shou mo lian bang er deng ping min	39
+兽魔联邦九等平民	shou mo lian bang jiu deng ping min	38
+兽魔联邦六等平民	shou mo lian bang liu deng ping min	37
+兽人基层教官	shou ren ji ceng jiao guan	36
+兽人老兵	shou ren lao bing	35
+兽人萨满	shou ren sa man	34
+兽人哨兵	shou ren shao bing	33
+兽人术士	shou ren shu shi	32
+兽人小队长	shou ren xiao dui zhang	31
+兽人新兵	shou ren xin bing	30
+兽人战士	shou ren zhan shi	29
+兽人侦查员	shou ren zhen cha yuan	28
+受训练的兽人新兵	shou xun lian de shou ren xin bing	40
+水生蜥蜴	shui sheng xi yi	27
+瞬愈	shun yu	26
+说明	shuo ming	25
+完整的宝箱怪	wan zheng de bao xiang guai	24
+无毒的针蝶幼体	wu du de zhen die you ti	23
+新月黑熊	xin yue hei xiong	22
+新月棕熊	xin yue zong xiong	21
+凶悍丛林狼	xiong han cong lin lang	20
+羊角法师	yang jiao fa shi	19
+羊角怪	yang jiao guai	18
+羊角怪头领	yang jiao guai tou ling	17
+羊角战士	yang jiao zhan shi	16
+夜灵	ye ling	15
+游荡的泡泡蝠	you dang de pao pao fu	14
+游荡的石化蜥蜴	you dang de shi hua xi yi	13
+佑护	you hu	11
+幼年长颈兽	you nian chang jing shou	10
+幼年大嘴鸟	you nian da zui niao	9
+幼年黑熊	you nian hei xiong	8
+幼年沙虫	you nian sha chong	7
+幼年野猪	you nian ye zhu	6
+幼年棕熊	you nian zong xiong	5
+友善的丛林狼	you shan de cong lin lang	12
+原生态史莱姆	yuan sheng tai shi lai mu	4
+战士	zhan shi	3
+战意吼叫	zhan yi hou jiao	2
+作战指挥员	zuo zhan zhi hui yuan	1

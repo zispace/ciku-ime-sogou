@@ -1,0 +1,92 @@
+# 词库名称: 化妆品品牌
+# 词库分类: 其他
+# 词库描述: 比较常见的化妆品品牌和名词
+# 词条样例: 安娜苏、欧珀莱、宝格丽、香奈儿、家美乐
+# 解析词数: 85
+# 解析异常: 0
+
+阿迪达斯	a di da si	80
+爱丽	ai li	62
+爱茉莉	ai mo li	81
+安婕妤	an jie yu	17
+安娜苏	an na su	85
+巴宝莉	ba bao li	77
+柏氏	bai shi	34
+宝格丽	bao ge li	75
+贝佳斯	bei jia si	78
+贝罗	bei luo	76
+碧欧泉	bi ou quan	79
+查名一猫	cha ming yi mao	21
+婵真	chan zhen	22
+创美时	chuang mei shi	11
+大卫杜夫	da wei du fu	67
+迪奥	di ao	68
+蝶妆	die zhuang	66
+多芬	duo fen	65
+朵妮雅	duo ni ya	4
+范思哲	fan si zhe	27
+菲莎妮丝	fei sha ni si	16
+佛莱格默	fo lai ge mo	60
+芙美泉	fu mei quan	13
+高丝	gao si	53
+高田贤三	gao tian xian san	50
+格林缇	ge lin ti	15
+古琦	gu qi	57
+海伦皇后	hai lun huang hou	33
+赫莲娜	he lian na	55
+汇美舍	hui mei she	23
+纪梵希	ji fan xi	58
+家美乐	jia mei le	69
+嘉娜宝	jia na bao	52
+娇兰	jiao lan	59
+娇韵诗	jiao yun shi	72
+瑾泉	jin quan	3
+凯文克莱	kai wen ke lai	70
+科莲	ke lian	10
+兰蔻	lan kou	48
+兰斯	lan si	5
+兰芝	lan zhi	47
+理肤泉	li fu quan	45
+露得清	lu de qing	37
+曼秀雷敦	man xiu lei dun	42
+美宝莲	mei bao lian	43
+魅可	mei ke	41
+玫琳凯	mei lin kai	44
+美体小铺	mei ti xiao pu	29
+蒙芭拉	meng ba la	24
+密丝佛陀	mi si fo tuo	40
+妮维雅	ni wei ya	36
+欧莱雅	ou lai ya	49
+欧珀莱	ou po lai	84
+欧舒丹	ou shu dan	46
+琦草	qi cao	12
+契尔氏	qi er shi	51
+倩碧	qian bi	73
+千也	qian ye	7
+泉润	quan run	8
+如新	ru xin	38
+圣罗兰	sheng luo lan	26
+盛世雅	sheng shi ya	2
+水之澳	shui zhi ao	56
+肽能	tai neng	9
+丸美	wan mei	39
+薇姿	wei zi	28
+希思黎	xi si li	30
+香奈儿	xiang nai er	71
+小蜜蜂	xiao mi feng	74
+秀媛堂	xiu yuan tang	20
+雪美姬	xue mei ji	19
+雅顿	ya dun	63
+雅格丽白	ya ge li bai	18
+雅诗兰黛	ya shi lan dai	64
+雅漾	ya yang	82
+雅姿	ya zi	83
+伊诺美	yi nuo mei	6
+依云	yi yun	61
+玉兰油	yu lan you	35
+御瑶	yu yao	1
+詹妮弗洛佩兹	zhan ni fu luo pei zi	54
+植村秀	zhi cun xiu	31
+植美村	zhi mei cun	14
+姿芮	zi rui	25
+资生堂	zi sheng tang	32

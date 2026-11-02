@@ -1,0 +1,152 @@
+# 词库名称: 网游-玛雅起源
+# 词库分类: 其它
+# 词库描述: 更多《网游-玛雅起源》信息请浏览 http://xin.766.com/
+# 词条样例: 暴龙腿骨、奥赛尼人、初级酋长、成长先锋、城防技能
+# 解析词数: 145
+# 解析异常: 0
+
+奥赛尼人	ao sai ni ren	144
+霸王龙肋骨	ba wang long lei gu	143
+班斯塔人	ban si ta ren	142
+暴龙腿骨	bao long tui gu	140
+贝壳	bei ke	139
+兵种属性	bing zhong shu xing	138
+薄皮背心	bo pi bei xin	141
+补给技能	bu gei ji neng	136
+捕兽坑	bu shou keng	137
+采石能力	cai shi neng li	135
+草兵	cao bing	134
+草泥马兵	cao ni ma bing	133
+长毛象队	chang mao xiang dui	132
+城防技能	cheng fang ji neng	131
+城防库等级	cheng fang ku deng ji	130
+成长先锋	cheng zhang xian feng	129
+储藏能力	chu cang neng li	126
+储存技能	chu cun ji neng	125
+初级酋长	chu ji qiu zhang	128
+初级英雄	chu ji ying xiong	127
+粗皮护	cu pi hu	124
+打劫能力	da jie neng li	123
+等级	deng ji	122
+毒蜂尾刺	du feng wei ci	121
+饿虎利爪	e hu li zhua	120
+防护技能	fang hu ji neng	119
+防御	fang yu	118
+防御能力	fang yu neng li	117
+孵化室	fu hua shi	116
+负重	fu zhong	115
+负重技能	fu zhong ji neng	114
+负重能力	fu zhong neng li	113
+高级酋长	gao ji qiu zhang	112
+高级英雄酋长	gao ji ying xiong qiu zhang	111
+格挡能力	ge dang neng li	110
+格子数	ge zi shu	109
+攻击	gong ji	107
+供应能力	gong ying neng li	106
+工资	gong zi	108
+观察能力	guan cha neng li	105
+管理	guan li	104
+耗粮	hao liang	103
+厚毛背心	hou mao bei xin	102
+活跃分子	huo yue fen zi	101
+技能等级	ji neng deng ji	100
+技能名称	ji neng ming cheng	99
+驾驭技能	jia yu ji neng	98
+驾驭能力	jia yu neng li	97
+健康	jian kang	96
+剑龙背鳍	jian long bei qi	95
+建造能力	jian zao neng li	94
+建筑等级需求	jian zhu deng ji xu qiu	93
+建筑技能	jian zhu ji neng	92
+荆棘墙	jing ji qiang	91
+荆棘藤条	jing ji teng tiao	90
+惊世奇才	jing shi qi cai	88
+荆条背心	jing tiao bei xin	89
+经验	jing yan	87
+剧毒蝎尾	ju du xie wei	86
+砍伐技能	kan fa ji neng	85
+砍伐能力	kan fa neng li	84
+科特格人	ke te ge ren	83
+狼牙蛮兵	lang ya man bing	82
+练兵技能	lian bing ji neng	81
+练兵能力	lian bing neng li	80
+猎皮能力	lie pi neng li	79
+描述	miao shu	78
+名称	ming cheng	77
+木材	mu cai	76
+木锤兵	mu chui bing	75
+木盾兵	mu dun bing	74
+木头	mu tou	73
+能量	neng liang	72
+能制作的设备	neng zhi zuo de she bei	71
+抛射技能	pao she ji neng	70
+皮革	pi ge	145
+普通成员	pu tong cheng yuan	69
+骑乘能力	qi cheng neng li	68
+潜力	qian li	67
+潜行草兵	qian xing cao bing	66
+抢掠技能	qiang lue ji neng	65
+人口	ren kou	64
+软毛背心	ruan mao bei xin	63
+软皮护心	ruan pi hu xin	62
+善战酋长	shan zhan qiu zhang	61
+射程	she cheng	60
+身体装备	shen ti zhuang bei	59
+生命	sheng ming	58
+石盾蛮兵	shi dun man bing	57
+石斧蛮兵	shi fu man bing	56
+食人花蕊	shi ren hua rui	52
+石头	shi tou	55
+食物	shi wu	51
+石珠背心	shi zhu bei xin	54
+石锥高塔	shi zhui gao ta	53
+氏族官员	shi zu guan yuan	50
+氏族精英	shi zu jing ying	49
+氏族首领	shi zu shou ling	48
+氏族勇士	shi zu yong shi	47
+氏族元老	shi zu yuan lao	46
+首领营地	shou ling ying di	45
+属性加成	shu xing jia cheng	44
+属性名称	shu xing ming cheng	43
+速度	su du	42
+统帅	tong shuai	40
+统率	tong shuai	41
+统帅技能	tong shuai ji neng	39
+投石堡	tou shi bao	38
+投石精兵	tou shi jing bing	37
+投石猛犸车	tou shi meng ma che	36
+投石弩车	tou shi nu che	35
+投掷能力	tou zhi neng li	34
+挖掘技能	wa jue ji neng	33
+维修技能	wei xiu ji neng	32
+维修能力	wei xiu neng li	31
+无双勇士	wu shuang yong shi	30
+细毛背心	xi mao bei xin	28
+吸纳价格	xi na jia ge	29
+响尾蛇鞭	xiang wei she bian	27
+行进能力	xing jin neng li	26
+行军技能	xing jun ji neng	25
+凶狼断牙	xiong lang duan ya	24
+亚麻背心	ya ma bei xin	23
+冶炼技能	ye lian ji neng	22
+翼龙双翅	yi long shuang chi	21
+硬皮护心	ying pi hu xin	18
+英雄能力	ying xiong neng li	20
+英雄酋长	ying xiong qiu zhang	19
+勇气	yong qi	17
+勇气酋长	yong qi qiu zhang	16
+运输能力	yun shu neng li	15
+战斗技能	zhan dou ji neng	14
+侦查技能	zhen cha ji neng	13
+智慧	zhi hui	9
+智慧酋长	zhi hui qiu zhang	8
+制造技能	zhi zao ji neng	12
+制造能力	zhi zao neng li	11
+制作消耗	zhi zuo xiao hao	10
+忠诚	zhong cheng	7
+种植技能	zhong zhi ji neng	6
+种植能力	zhong zhi neng li	5
+竹丝背心	zhu si bei xin	4
+装备等级	zhuang bei deng ji	3
+资源消耗	zi yuan xiao hao	2
+作战能力	zuo zhan neng li	1

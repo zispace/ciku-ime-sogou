@@ -1,0 +1,64 @@
+# 词库名称: 中国56个民族大团结
+# 词库分类: 其他
+# 词库描述: 呵呵，希望对大家有用
+# 词条样例: 藏族、裕固族、瑶族、塔塔尔族、羌族
+# 解析词数: 57
+# 解析异常: 0
+
+阿昌族	a chang zu	3
+白族	bai zu	4
+保安族	bao an zu	5
+布朗族	bu lang zu	6
+布依族	bu yi zu	7
+朝鲜族	chao xian zu	8
+达斡尔族	da wo er zu	9
+傣族	dai zu	10
+德昂族	de ang zu	11
+东乡族	dong xiang zu	13
+侗族	dong zu	12
+独龙族	du long zu	14
+鄂伦春族	e lun chun zu	15
+俄罗斯族	e luo si zu	16
+鄂温克族	e wen ke zu	17
+高山族	gao shan zu	18
+仡佬族	ge lao zu	19
+哈尼族	ha ni zu	20
+哈萨克族	ha sa ke zu	21
+汉族	han zu	2
+赫哲族	he zhe zu	22
+皇汉族	huang han zu	1
+回族	hui zu	23
+基诺族	ji nuo zu	24
+景颇族	jing po zu	26
+京族	jing zu	25
+柯尔克孜族	ke er ke zi zu	27
+拉祜族	la hu zu	28
+黎族	li zu	29
+珞巴族	luo ba zu	31
+满族	man zu	32
+毛南族	mao nan zu	33
+门巴族	men ba zu	34
+蒙古族	meng gu zu	35
+苗族	miao zu	36
+仫佬族	mu lao zu	37
+纳西族	na xi zu	38
+怒族	nu zu	39
+普米族	pu mi zu	40
+羌族	qiang zu	41
+撒拉族	sa la zu	42
+畲族	she zu	43
+水族	shui zu	44
+僳僳族	su su zu	30
+塔吉克族	ta ji ke zu	45
+塔塔尔族	ta ta er zu	46
+土家族	tu jia zu	48
+土族	tu zu	47
+佤族	wa zu	49
+维吾尔族	wei wu er zu	50
+乌孜别克族	wu zi bie ke zu	51
+锡伯族	xi bo zu	52
+瑶族	yao zu	53
+彝族	yi zu	54
+裕固族	yu gu zu	55
+藏族	zang zu	56
+壮族	zhuang zu	57

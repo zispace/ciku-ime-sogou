@@ -1,0 +1,290 @@
+# 词库名称: 广告客户
+# 词库分类: 其他
+# 词库描述: 广告监测使用
+# 词条样例: 潇湘晨报、三湘都市报、金败毒、百幸鞋业、比例图
+# 解析词数: 283
+# 解析异常: 0
+
+艾根垂体数	ai gen chui ti shu	6
+安居乐园	an ju le yuan	5
+奥特朗热水器	ao te lang re shui qi	4
+奥运收藏	ao yun shou cang	3
+白癜风	bai dian feng	278
+百联东方百货	bai lian dong fang bai huo	277
+百联东方广场	bai lian dong fang guang chang	276
+百盛天心华庭	bai sheng tian xin hua ting	274
+百幸鞋业	bai xing xie ye	275
+半版	ban ban	273
+版面	ban mian	272
+邦比鼻贴	bang bi bi tie	271
+报花	bao hua	270
+贝发文具	bei fa wen ju	269
+北京现代	bei jing xian dai	268
+碧桂园威尼斯城	bi gui yuan wei ni si cheng	265
+比华利山	bi hua li shan	264
+比例表	bi li biao	267
+比例图	bi li tu	266
+比亚迪汽车	bi ya di qi che	263
+步步高超市	bu bu gao chao shi	262
+草还丹	cao hai dan	43
+操盘手	cao pan shou	44
+长安福特	chang an fu te	74
+长城电脑	chang cheng dian nao	79
+长城哈弗	chang cheng ha fu	78
+长城汽车	chang cheng qi che	77
+长沙第二十中学	chang sha di er shi zhong xue	76
+长沙商标王牌版	chang sha shang biao wang pai ban	75
+长沙晚报	chang sha wan bao	282
+陈李济舒筋健腰丸	chen li ji shu jin jian yao wan	73
+沉香十七味丸	chen xiang shi qi wei wan	72
+楚湘文化	chu xiang wen hua	71
+楚雅医院	chu ya yi yuan	70
+大发汽车	da fa qi che	231
+大发森雅	da fa sen ya	230
+大天电动车	da tian dian dong che	229
+大自然地板	da zi ran di ban	228
+当代商报	dang dai shang bao	283
+当代商报社	dang dai shang bao she	227
+地宝龙地板	di bao long di ban	226
+第九届农博会	di jiu jie nong bo hui	224
+第三届中国长沙国际汽车博览会	di san jie zhong guo chang sha guo ji qi che bo lan hui	223
+蒂托表	di tuo biao	225
+电动车	dian dong che	222
+定眩丸	ding xuan wan	221
+东方男科医院	dong fang nan ke yi yuan	219
+东方友爱癫痫病医院	dong fang you ai dian xian bing yi yuan	218
+东风本田思域	dong feng ben tian si yu	217
+东风日产轩逸	dong feng ri chan xuan yi	216
+东鹏陶瓷	dong peng tao ci	220
+东业早安星城	dong ye zao an xing cheng	215
+都市金领	du shi jin ling	214
+都市时尚	du shi shi shang	213
+鹅羊山生态公园	e yang shan sheng tai gong yuan	2
+耳聋胶囊	er long jiao nang	1
+法国碧萝芷	fa guo bi luo zhi	249
+法国娇韵诗	fa guo jiao yun shi	248
+房地产	fang di chan	247
+房地产标牌	fang di chan biao pai	246
+房地产行业	fang di chan hang ye	245
+房交会	fang jiao hui	243
+方泰医院	fang tai yi yuan	244
+废旧物资交易大市场	fei jiu wu zi jiao yi da shi chang	238
+分类广告	fen lei guang gao	242
+分类信息	fen lei xin xi	241
+封二	feng er	239
+封面	feng mian	240
+复方海蛇胶囊	fu fang hai she jiao nang	236
+复方黄柏液	fu fang huang bo ye	237
+福利彩票	fu li cai piao	234
+福特福克斯	fu te fu ke si	235
+富硒灵芝宝	fu xi ling zhi bao	233
+福湘生物	fu xiang sheng wu	232
+盖白霖	gai bai lin	182
+刚好喷雾剂	gang hao pen wu ji	181
+格力电器	ge li dian qi	180
+工商银行	gong shang yin hang	179
+古汉养生精	gu han yang sheng jing	178
+古象地板	gu xiang di ban	177
+广大环球家居	guang da huan qiu jia ju	184
+广汽本田	guang qi ben tian	183
+归元健脑片	gui yuan jian nao pian	173
+果茶抽油瘦	guo cha chou you shou	174
+国美电器	guo mei dian qi	176
+国泰君安证券	guo tai jun an zheng quan	175
+海尔电器	hai er dian qi	166
+豪菲斯国际公寓	hao fei si guo ji gong yu	165
+豪客来	hao ke lai	164
+河西首乌丸	he xi shou wu wan	163
+恒盛世家	heng sheng shi jia	161
+恒鑫澜北湾	heng xin lan bei wan	162
+鸿茅药酒	hong mao yao jiu	160
+红星美凯龙	hong xing mei kai long	159
+蝴蝶树婚纱	hu die shu hun sha	158
+湖南大剧院	hu nan da ju yuan	157
+湖南电位器厂	hu nan dian wei qi chang	156
+湖南家用车博览会	hu nan jia yong che bo lan hui	155
+华美整形	hua mei zheng xing	169
+华信地板	hua xin di ban	168
+华银园	hua yin yuan	167
+惠民医院	hui min yi yuan	152
+活动宣传	huo dong xuan chuan	154
+活根草	huo gen cao	153
+吉盟首饰	ji meng shou shi	149
+加成移民	jia cheng yi min	142
+家居广场	jia ju guang chang	145
+家具品牌版	jia ju pin pai ban	146
+佳能打印机	jia neng da yin ji	147
+甲清	jia qing	144
+家润多超市	jia run duo chao shi	140
+家润多家电	jia run duo jia dian	141
+佳天瑞宁花园	jia tian rui ning hua yuan	148
+佳阳悦景馨都	jia yang yue jing xin dou	139
+加州阳光	jia zhou yang guang	143
+建材装饰	jian cai zhuang shi	135
+健甲堂	jian jia tang	138
+建湘新村	jian xiang xin cun	137
+建筑城市价值与未来	jian zhu cheng shi jia zhi yu wei lai	136
+将阿娇啊	jiang a jiao a	132
+江岸活鱼	jiang an huo yu	131
+江淮瑞银	jiang huai rui yin	133
+江铃顺达	jiang ling shun da	134
+金败毒	jin bai du	279
+金白沙酒	jin bai sha jiu	130
+金德管业	jin de guan ye	129
+金融保险	jin rong bao xian	126
+金拓天茶油	jin tuo tian cha you	128
+锦湘国际星城	jin xiang guo ji xing cheng	127
+晶华美地	jing hua mei de	125
+静心口服液	jing xin kou fu ye	124
+九味降压素	jiu wei jiang ya su	122
+九阳威尔胶囊	jiu yang wei er jiao nang	123
+绝味鸭脖	jue wei ya bo	151
+郡原广场	jun yuan guang chang	150
+凯迪拉克	kai di la ke	172
+康达医院	kang da yi yuan	171
+肯德基	ken de ji	170
+辣妹子选拔	la mei zi xuan ba	195
+莱茵阳光地板	lai yin yang guang di ban	194
+黎佳	li jia	192
+立马电动车	li ma dian dong che	193
+黎正星	li zheng xing	191
+联邦视明贴	lian bang shi ming tie	190
+列腺呔	lie xian dai	189
+灵宝护心丹	ling bao hu xin dan	188
+浏阳河酒	liu yang he jiu	187
+浏阳市大瑶镇知名企业	liu yang shi da yao zhen zhi ming qi ye	186
+麓山润城	lu shan run cheng	185
+绿城青竹园	lv cheng qing zhu yuan	197
+旅游天下	lv you tian xia	196
+玛依拉	ma yi la	256
+茂华国际湘	mao hua guo ji xiang	255
+美克美家	mei ke mei jia	252
+美林银谷	mei lin yin gu	253
+美洲故事	mei zhou gu shi	251
+蒙药玉冰清严六味散	meng yao yu bing qing yan liu wei san	254
+名牌首饰	ming pai shou shi	250
+南枫悦海	nan feng yue hai	204
+南国嘉园上院	nan guo jia yuan shang yuan	203
+南华大学附属医院	nan hua da xue fu shu yi yuan	202
+南景饭店	nan jing fan dian	201
+尼康数码相机	ni kang shu ma xiang ji	200
+宁乡千佛洞	ning xiang qian fo dong	199
+诺基亚手机	nuo ji ya shou ji	198
+盼盼安全门	pan pan an quan men	261
+鹏基诺亚山林	peng ji nuo ya shan lin	260
+苹果树幼儿园	ping guo shu you er yuan	258
+平和堂	ping he tang	257
+平面媒体	ping mian mei ti	259
+启德教育	qi de jiao yu	119
+奇蕾电动车	qi lei dian dong che	118
+七匹狼	qi pi lang	120
+青和君临国际	qing he jun lin guo ji	117
+全友家私	quan you jia si	121
+三和医药物流	san he yi yao wu liu	42
+三湘都市报	san xiang du shi bao	280
+三湘购房俱乐部	san xiang gou fang ju le bu	41
+三湘家美	san xiang jia mei	40
+三星数码	san xing shu ma	39
+三星数码相机	san xing shu ma xiang ji	38
+疝消康	shan xiao kang	68
+赏车新世界	shang che xin shi jie	66
+上庭苑	shang ting yuan	67
+商业零售	shang ye ling shou	65
+涉外经济学院	she wai jing ji xue yuan	64
+深圳航空	shen zhen hang kong	63
+神舟电脑	shen zhou dian nao	62
+升达地板	sheng da di ban	61
+盛大泽西城	sheng da ze xi cheng	60
+圣罗兰	sheng luo lan	59
+市第二十一中学	shi di er shi yi zhong xue	57
+市国土局	shi guo tu ju	55
+市海事局	shi hai shi ju	54
+世纪美景香樟雅郡	shi ji mei jing xiang zhang ya jun	53
+世纪新娘	shi ji xin niang	52
+世界之窗	shi jie zhi chuang	51
+狮龙电动车	shi long dian dong che	56
+史密斯热水器	shi mi si re shui qi	58
+世友地板	shi you di ban	50
+双奇胶囊	shuang qi jiao nang	69
+水印山城	shui yin shan cheng	49
+斯俪佳	si li jia	37
+苏宁电器	su ning dian qi	36
+索尼数码相机	suo ni shu ma xiang ji	35
+太太口服液	tai tai kou fu ye	212
+天际凤凰岛	tian ji feng huang dao	209
+天泰前列消	tian tai qian lie xiao	211
+天天清	tian tian qing	210
+通程电器	tong cheng dian qi	207
+痛风安	tong feng an	208
+同升湖山庄	tong sheng hu shan zhuang	206
+通用五菱电机	tong yong wu ling dian ji	205
+万家乐电器	wan jia le dian qi	14
+万家丽家居	wan jia li jia ju	13
+王府井百货	wang fu jing bai huo	12
+王府井商业广场	wang fu jing shang ye guang chang	11
+威泰克斯	wei tai ke si	10
+维智红鹿参片	wei zhi hong lu can pian	9
+乌蛇皮康净	wu she pi kang jing	8
+五子膏	wu zi gao	7
+西海温泉	xi hai wen quan	113
+西蒙电器	xi meng dian qi	114
+仙草活骨膏	xian cao huo gu gao	111
+仙鹤草胶囊	xian he cao jiao nang	112
+湘江一号	xiang jiang yi hao	107
+湘窖酒业	xiang jiao jiu ye	108
+湘域中央	xiang yu zhong yang	106
+潇湘晨报	xiao xiang chen bao	281
+潇湘华天大酒店	xiao xiang hua tian da jiu dian	110
+小巷总理	xiao xiang zong li	109
+新城新世界	xin cheng xin shi jie	103
+新大陆银座	xin da lu yin zuo	105
+心脑血管病专科医院	xin nao xue guan bing zhuan ke yi yuan	104
+新世界百货	xin shi jie bai huo	102
+新丝路模特大赛	xin si lu mo te da sai	101
+鑫远湘府华城	xin yuan xiang fu hua cheng	100
+星语林汀香十里	xing yu lin ting xiang shi li	99
+修正制药	xiu zheng zhi yao	98
+徐记海鲜酒楼	xu ji hai xian jiu lou	97
+雪佛兰乐风	xue fo lan le feng	116
+血易通	xue yi tong	115
+亚韩医疗	ya han yi liao	31
+养生堂维生素	yang sheng tang wei sheng su	30
+胰岛复原丸	yi dao fu yuan wan	29
+一度明	yi du ming	28
+蚁金通	yi jin tong	27
+一汽大众奥迪	yi qi da zhong ao di	23
+一汽大众迈腾	yi qi da zhong mai teng	24
+一汽丰田花冠	yi qi feng tian hua guan	25
+一汽马自达	yi qi ma zi da	26
+樱花吸油烟机	ying hua xi you yan ji	21
+英特尔处理器	ying te er chu li qi	22
+优鼻喷剂	you bi pen ji	20
+游戏学院	you xi xue yuan	19
+友谊商城	you yi shang cheng	18
+郁金香家居	yu jin xiang jia ju	16
+御景龙城	yu jing long cheng	15
+娱乐休闲品牌	yu le xiu xian pin pai	17
+岳泰理想城	yue tai li xiang cheng	34
+运达喜来登	yun da xi lai deng	33
+云南白药牙膏	yun nan bai yao ya gao	32
+再生活胰胶囊	zai sheng huo yi jiao nang	48
+泽聆助听	ze ling zhu ting	47
+招生招聘行业	zhao sheng zhao pin hang ye	95
+招生招聘专版	zhao sheng zhao pin zhuan ban	94
+政府公告	zheng fu gong gao	93
+质监局	zhi jian ju	92
+中国联通	zhong guo lian tong	89
+中国移动	zhong guo yi dong	88
+中国邮政	zhong guo you zheng	87
+中华汽车	zhong hua qi che	86
+中隆御玺	zhong long yu xi	90
+中山医院	zhong shan yi yuan	83
+中体倍力	zhong ti bei li	91
+中新森林海	zhong xin sen lin hai	85
+中信银行	zhong xin yin hang	84
+众友冠心丸	zhong you guan xin wan	82
+装饰金页	zhuang shi jin ye	96
+卓越网	zhuo yue wang	81
+卓越蔚蓝海岸	zhuo yue wei lan hai an	80
+自在天装饰	zi zai tian zhuang shi	45
+紫竹毓婷	zi zhu yu ting	46

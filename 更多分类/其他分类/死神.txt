@@ -1,0 +1,71 @@
+# 词库名称: 死神
+# 词库分类: 其他
+# 词库描述: 官方推荐，词库来源于网友上传！
+# 词条样例: 飞龙击贼震天雷炮、隠密机动総司令官、伊而弗特古兰兹、瀞灵廷的阴谋之秋、山本元柳齐重国
+# 解析词数: 64
+# 解析异常: 0
+
+艾	a	1
+阿莱桑多罗德尔	a lai sang duo luo de er	48
+奥斯卡皇金迪拉洛沙	ao si ka huang jin di la luo sha	63
+变成沙吧石波	bian cheng sha ba shi bo	26
+冰雪系斩魄刀	bing xue xi zhan po dao	28
+瀞灵廷的阴谋之秋	cheng ling ting de yin mou zhi qiu	56
+大红莲氷轮丸	da hong lian bing lun wan	35
+大雷雨阵射鱼	da lei yu zhen she yu	25
+恶魔的左臂	e mo de zuo bi	8
+飞龙击贼震天雷炮	fei long ji zei zhen tian lei pao	61
+浮竹十四郎家	fu zhu shi si lang jia	23
+刚藤拜恩摩斯凯达	gang teng bai en mo si kai da	60
+格里姆乔贾卡杰克	ge li mu qiao jia ka jie ke	57
+孤天斩盾我拒绝	gu tian zhan dun wo ju jue	42
+鬼道之烈火炮	gui dao zhi lie huo pao	33
+赫丽贝尔古罗比瓦斯	he li bei er gu luo bi wa si	64
+黑色的月牙天冲	hei se de yue ya tian chong	49
+护庭十三队	hu ting shi san dui	16
+技术开発局局长	ji shu kai fa ju ju zhang	47
+歼景千本桜景厳	jian jing qian ben ying jing yan	45
+歼景千本樱景严	jian jing qian ben ying jing yan	53
+金色疋杀地蔵	jin se pi sha di zang	18
+金色疋杀地藏	jin se pi sha di zang	36
+蓝染总右介	lan ran zong you jie	5
+凌舞吧袖白雪	ling wu ba xiu bai xue	34
+另一个冰轮丸	ling yi ge bing lun wan	40
+琉璃色藤孔雀	liu li se teng kong que	37
+龙纹鬼灯丸	long wen gui deng wan	14
+罗兹原三番队队长	luo zi yuan san fan dui dui zhang	59
+卯之花队长	mao zhi hua dui zhang	7
+糯米年糕豆粥	nuo mi nian gao dou zhou	24
+咆哮吧蛇尾丸	pao xiao ba she wei wan	22
+奇鲁奇山达威奇	qi lu qi shan da wei qi	44
+日野香穗子	ri ye xiang sui zi	13
+萨阿波罗格兰兹	sa a bo luo ge lan zi	43
+萨尔阿波罗格兰兹	sa er a bo luo ge lan zi	62
+散落吧千本樱	san luo ba qian ben ying	39
+三木眞一郎	san mu zhen yi lang	6
+桑塔露琪亚	sang ta lu qi ya	17
+山本元柳齐重国	shan ben yuan liu qi zhong guo	52
+山本元柳斎重国	shan ben yuan liu zhai zhong guo	54
+山本总队长	shan ben zong dui zhang	10
+射场鉄左卫门	she chang tie zuo wei men	21
+死神剧场版二	si shen ju chang ban er	30
+死神舞台剧	si shen wu tai ju	15
+王虚的闪光	wang xu de shan guang	12
+卫门西凛太郎	wei men xi lin tai lang	29
+乌尔奇奥拉西佛	wu er qi ao la xi fo	50
+西流魂街的长老	xi liu hun jie de zhang lao	46
+刑军総括军団	xing jun zong kuo jun tuan	20
+刑军総括军団长	xing jun zong kuo jun tuan chang	41
+朽木家的家臣	xiu mu jia de jia chen	31
+伊而弗特古兰兹	yi er fu te gu lan zi	51
+一贯坂兕丹坊	yi guan ban si dan fang	27
+隠密机动総司令官	yin mi ji dong zong si ling guan	55
+永别了露琪亚	yong bie le lu qi ya	38
+再见露琪亚	zai jian lu qi ya	9
+扎艾尔阿波罗	zha ai er a bo luo	19
+置鮎龙太郎	zhi nian long tai lang	11
+植之冢光邦	zhi zhi zhong guang bang	3
+中多和宏京乐春水	zhong duo he hong jing le chun shui	58
+终景白帝剑	zhong jing bai di jian	4
+终曲卍禁太封	zhong qu wan jin tai feng	32
+佐佐木修兵	zuo zuo mu xiu bing	2

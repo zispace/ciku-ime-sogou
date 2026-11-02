@@ -1,0 +1,71 @@
+# 词库名称: 六十四卦
+# 词库分类: 其他
+# 词库描述: 弘扬传统文化
+# 词条样例: 艮为山、天山遁、泽火革、火地晋
+# 解析词数: 64
+# 解析异常: 0
+
+地风升	di feng sheng	36
+地火明夷	di huo ming yi	50
+地雷复	di lei fu	15
+地山谦	di shan qian	3
+地水师	di shui shi	49
+地天泰	di tian tai	13
+地泽临	di ze lin	14
+兑为泽	dui wei ze	8
+风地观	feng di guan	60
+风火家人	feng huo jia ren	30
+风雷益	feng lei yi	29
+风山渐	feng shan jian	41
+风水涣	feng shui huan	19
+风天小畜	feng tian xiao chu	31
+风泽中孚	feng ze zhong fu	42
+艮为山	gen wei shan	48
+火地晋	huo di jin	58
+火风鼎	huo feng ding	22
+火雷噬磕	huo lei shi ke	27
+火山旅	huo shan lv	23
+火水未济	huo shui wei ji	21
+火天大有	huo tian da you	57
+火泽睽	huo ze kui	44
+坎为水	kan wei shui	56
+坤为地	kun wei di	16
+雷地豫	lei di yu	39
+雷风恒	lei feng heng	37
+雷火丰	lei huo feng	51
+雷山小过	lei shan xiao guo	2
+雷水解	lei shui jie	38
+雷天大壮	lei tian da zhuang	12
+雷泽归妹	lei ze gui mei	1
+离为火	li wei huo	24
+乾为天	qian wei tian	64
+山地剥	shan di bo	59
+山风蛊	shan feng gu	25
+山火贲	shan huo ben	47
+山雷颐	shan lei yi	26
+山水蒙	shan shui meng	20
+山天大畜	shan tian da chu	46
+山泽损	shan ze sun	45
+水地比	shui di bi	9
+水风井	shui feng jing	35
+水火既济	shui huo ji ji	53
+水雷屯	shui lei tun	54
+水山蹇	shui shan jian	4
+水天需	shui tian xu	10
+水泽节	shui ze jie	55
+天地否	tian di fou	61
+天风垢	tian feng gou	63
+天火同人	tian huo tong ren	17
+天雷无妄	tian lei wu wang	28
+天山遁	tian shan dun	62
+天水讼	tian shui song	18
+天泽履	tian ze lv	43
+巽为风	xun wei feng	32
+泽地萃	ze di cui	6
+泽风大过	ze feng da guo	34
+泽火革	ze huo ge	52
+泽雷随	ze lei sui	33
+泽山咸	ze shan xian	5
+泽水困	ze shui kun	7
+泽天夬	ze tian guai	11
+震为雷	zhen wei lei	40

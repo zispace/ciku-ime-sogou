@@ -1,0 +1,95 @@
+# 词库名称: 2010年新番动画一览
+# 词库分类: 其它
+# 词库描述: 2010年新番动画一览 欢迎补充 2010年1-12月新番一览
+# 词条样例: 薄樱鬼、爆丸、笨蛋、传颂之物、刀语、吊带袜
+# 解析词数: 88
+# 解析异常: 0
+
+百花缭乱	bai hua liao luan	88
+棒球大联盟	bang qiu da lian meng	87
+爆丸	bao wan	85
+笨蛋	ben dan	84
+变研	bian yan	83
+薄樱鬼	bo ying gui	86
+测验	ce yan	82
+超级机器人大战	chao ji ji qi ren da zhan	81
+超元气三姐妹	chao yuan qi san jie mei	80
+赤色的约定	chi se de yue ding	79
+出包女王	chu bao nv wang	78
+厨师大杂烩	chu shi da za hui	77
+传说中勇者的传说	chuan shuo zhong yong zhe de chuan shuo	76
+传颂之物	chuan song zhi wu	75
+大神和七个好伙伴	da shen he qi ge hao huo ban	74
+刀语	dao yu	73
+吊带袜	diao dai wa	72
+钢铁侠	gang tie xia	71
+高达	gao da	70
+搞笑漫画日和	gao xiao man hua ri he	69
+怪盗丽奈	guai dao li nai	68
+管家后宫学园	guan jia hou gong xue yuan	67
+海月姬	hai yue ji	66
+黑礁	hei jiao	65
+黑执事	hei zhi shi	64
+滑头鬼之孙	hua tou gui zhi sun	62
+花丸幼稚园	hua wan you zhi yuan	63
+荒川爆笑团	huang chuan bao xiao tuan	61
+鹡鸰	ji ling	1
+交错战争	jiao cuo zhan zheng	60
+交响情人梦	jiao xiang qing ren meng	59
+咎狗之血	jiu gou zhi xue	58
+空之音	kong zhi yin	57
+裤袜	ku wa	56
+六人的勇士	liu ren de yong shi	55
+梦色蛋糕师	meng se dan gao shi	54
+迷糊餐厅	mi hu can ting	53
+迷途猫	mi tu mao	52
+魔法禁书目录	mo fa jin shu mu lu	51
+内裤	nei ku	50
+逆转监督	ni zhuan jian du	49
+农业女孩	nong ye nv hai	48
+女仆咖啡厅	nv pu ka fei ting	47
+强袭魔女	qiang xi mo nv	46
+侵略乌贼娘	qin lue wu zei niang	45
+亲吻姐姐	qin wen jie jie	44
+青春	qing chun	43
+拳王创世纪	quan wang chuang shi ji	42
+闪光的夜袭	shan guang de ye xi	41
+闪亮的塔科特	shan liang de ta ke te	40
+少年犯之七人	shao nian fan zhi qi ren	39
+少女福尔摩斯	shao nv fu er mo si	38
+少女妖怪石榴	shao nv yao guai shi liu	37
+神隐	shen yin	36
+圣诞之吻	sheng dan zhi wen	35
+圣痕炼金士	sheng hen lian jin shi	34
+尸鬼	shi gui	33
+世纪末神秘学院	shi ji mo shen mi xue yuan	31
+食梦者	shi meng zhe	32
+守护者绯鞠	shou hu zhe fei ju	30
+书家	shu jia	29
+数码暴龙	shu ma bao long	28
+天降之物	tian jiang zhi wu	27
+玩伴猫耳娘	wan ban mao er niang	26
+王牌投手振臂高挥	wang pai tou shou zhen bi gao hui	25
+妄想学生会	wang xiang xue sheng hui	24
+我的妹妹不可能这么可爱	wo de mei mei bu ke neng zhe me ke ai	23
+无头骑士异闻录	wu tou qi shi yi wen lu	22
+吸血鬼同盟	xi xue gui tong meng	21
+夏日大会篇	xia ri da hui pian	20
+向阳素描	xiang yang su miao	19
+信蜂	xin feng	17
+心灵侦探八云	xin ling zhen tan ba yun	18
+学生会长是女仆	xue sheng hui zhang shi nv pu	16
+学园默示录	xue yuan mo shi lu	15
+眼镜蛇	yan jing she	14
+遥远的时空中	yao yuan de shi kong zhong	13
+乙女大乱	yi nv da luan	12
+影道篇	ying dao pian	11
+与殿下一起	yu dian xia yi qi	10
+缘之空	yuan zhi kong	9
+战国	zhan guo	8
+召唤兽	zhao huan shou	7
+真恋姫无双	zhen lian zhen wu shuang	6
+侦探歌剧	zhen tan ge ju	5
+只有神知道的世界	zhi you shen zhi dao de shi jie	4
+祝福之钟	zhu fu zhi zhong	3
+最后大魔王	zui hou da mo wang	2

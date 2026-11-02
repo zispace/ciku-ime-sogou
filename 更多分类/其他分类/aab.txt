@@ -1,0 +1,105 @@
+# 词库名称: aab
+# 词库分类: 其他
+# 词库描述: 词语
+# 词条样例: 翡翠、伐木、焚烧、屋檐、汇合
+# 解析词数: 98
+# 解析异常: 0
+
+唉声叹气	ai sheng tan qi	9
+辈分	bei fen	70
+笔墨纸砚	bi mo zhi yan	85
+波澜壮阔	bo lan zhuang kuo	97
+剥皮	bo pi	68
+沧凉	cang liang	2
+馋嘴	chan zui	64
+偿还	chang huan	65
+尘埃	chen ai	61
+沉甸甸	chen dian dian	36
+出版	chu ban	44
+春晖	chun hui	48
+诞生	dan sheng	62
+电钮	dian niu	77
+爹爹	die die	23
+恩赐	en ci	58
+耳闻目睹	er wen mu du	55
+伐木	fa mu	87
+翡翠	fei cui	95
+焚烧	fen shao	83
+高楼大厦	gao lou da sha	88
+光碟	guang die	49
+柜子	gui zi	26
+汇合	hui he	80
+计谋	ji mou	71
+吉庆	ji qing	18
+吉兆	ji zhao	31
+洁白无瑕	jie bai wu xia	96
+谨慎	jin shen	41
+揪出	jiu chu	20
+俱全	ju quan	6
+炕床	kang chuang	17
+慷慨	kang kai	57
+矿物	kuang wu	59
+来矣	lai yi	5
+滥用	lan yong	56
+漓江	li jiang	98
+连绵不断	lian mian bu duan	91
+凌乱	ling luan	90
+领袖	ling xiu	73
+浏览	liu lan	50
+脉络	mai luo	69
+馒头	man tou	28
+毛茸茸	mao rong rong	37
+媒体	mei ti	63
+渺小	miao xiao	60
+岷山	min shan	52
+摩平	mo ping	24
+泥丸	ni wan	53
+酿酒	niang jiu	89
+鸟巢	niao chao	40
+挪动	nuo dong	72
+盘盂	pan yu	3
+磅礴	pang bo	54
+皮袄	pi ao	22
+皮肤	pi fu	15
+脾气	pi qi	12
+篇章	pian zhang	45
+启迪	qi di	47
+歧途	qi tu	42
+旗帜	qi zhi	74
+欠条	qian tiao	8
+签条	qian tiao	14
+瑞雪	rui xue	32
+瑞雪兆丰年	rui xue zhao feng nian	27
+山峦	shan luan	94
+生锈	sheng xiu	25
+书册	shu ce	11
+树梢	shu shao	39
+俗气	su qi	33
+缩短	suo duan	13
+探汤	tan tang	1
+誊写	teng xie	46
+铁锤	tie chui	84
+头皮屑	tou pi xie	35
+投掷	tou zhi	34
+妥贴	tuo tie	67
+慰藉	wei jie	66
+屋檐	wu yan	81
+熄灭	xi mie	10
+稀粥	xi zhou	19
+闲暇	xian xia	38
+协助	xie zhu	82
+徐步	xu bu	76
+叙述	xu shu	16
+宣布	xuan bu	78
+谚语	yan yu	30
+原谅	yuan liang	7
+瞻仰	zhan yang	75
+障碍	zhang ai	93
+沼泽	zhao ze	79
+枕头	zhen tou	29
+皱纹	zhou wen	43
+竹筏	zhu fa	92
+竹筒	zhu tong	21
+咨询	zi xun	51
+子曰	zi yue	4
+综合	zong he	86

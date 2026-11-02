@@ -1,0 +1,76 @@
+# 词库名称: 网游-阿凡龙
+# 词库分类: 其它
+# 词库描述: 《阿凡龙》原名为《Avalon》，是一款全新类型的电子竞技类网游，该游戏由Wemade邀请全球多名电竞明星协助开发 更多《阿凡龙》信息请浏览 http://xin.766.com/
+# 词条样例: 凯亚斯、菊金、帕拉丝、邵春、诺卫克、杜卡恩
+# 解析词数: 69
+# 解析异常: 0
+
+阿德莉雅	a de li ya	16
+阿木卡特	a mu ka te	27
+阿帕拉莎丝	a pa la sha si	35
+艾柯	ai ke	37
+艾肯	ai ken	23
+艾丽纳丝	ai li na si	26
+巴拉特	ba la te	25
+巴扎拉	ba zha la	2
+本特莱斯	ben te lai si	1
+宾育婫	bin yu hun	58
+查杜尔	cha du er	45
+徳拉克	de la ke	21
+杜卡恩	du ka en	53
+杜鲁夫	du lu fu	63
+费丽芝	fei li zhi	46
+弗莱彻兄弟	fu lai che xiong di	24
+甘帝瓦	gan di wa	36
+雇佣军	gu yong jun	9
+海特帕媂	hai te pa ti	60
+汉巴巴	han ba ba	28
+河卡咪	he ka mi	44
+伽义	jia yi	3
+杰克谢帕德	jie ke xie pa de	30
+精锐雇佣军	jing rui gu yong jun	8
+菊金	ju jin	62
+卡尔萨丹	ka er sa dan	29
+卡祖尔	ka zu er	34
+凯亚斯	kai ya si	69
+莱洁娜	lai jie na	51
+莱科萨	lai ke sa	68
+莱娜	lai na	65
+玛桂儿	ma gui er	19
+马赛米奇	ma sai mi qi	41
+麦优沐春	mai you mu chun	40
+蜜特舒淇	mi te shu qi	52
+魔法伤害	mo fa shang hai	13
+穆查徳	mu cha de	42
+穆斯塔	mu si ta	49
+娜查莎	na cha sha	54
+奈克利特	nai ke li te	61
+奈奈里奇	nai nai li qi	32
+诺卫克	nuo wei ke	55
+帕拉丝	pa la si	59
+骑士学徒	qi shi xue tu	7
+乔纳森	qiao na sen	57
+如瑟拉姆	ru se la mu	48
+萨卡帝鲁	sa ka di lu	20
+赛克玛特	sai ke ma te	18
+赛伊美	sai yi mei	33
+伤害	shang hai	14
+邵春	shao chun	56
+神殿骑士	shen dian qi shi	5
+神恩	shen en	10
+属性	shu xing	15
+斯奧尔宾	si ao er bin	47
+苏巴克丽穆	su ba ke li mu	50
+太极虎	tai ji hu	64
+泰欧莉娅	tai ou li ya	22
+瓦戴克	wa dai ke	31
+武装骑士	wu zhuang qi shi	6
+幸运值	xing yun zhi	4
+伊恩斯	yi en si	66
+尤虹	you hong	39
+袁匡春	yuan kuang chun	43
+月神	yue shen	17
+云芝	yun zhi	38
+扎吉	zha ji	67
+致命一击	zhi ming yi ji	12
+准确度	zhun que du	11

@@ -1,0 +1,159 @@
+# 词库名称: 船舶使用
+# 词库分类: 其他
+# 词库描述: 船舶项目
+# 词条样例: 锚链管、配置图、配置、锚链筒、工作台
+# 解析词数: 152
+# 解析异常: 0
+
+按分段明细表	an fen duan ming xi biao	37
+安装布置图	an zhuang bu zhi tu	138
+安装工艺	an zhuang gong yi	77
+安装阶段	an zhuang jie duan	36
+被服间	bei fu jian	87
+备锚	bei mao	140
+本分段肋距	ben fen duan lei ju	38
+泵舱区域	beng cang qu yu	105
+舭部	bi bu	57
+舭部转圆	bi bu zhuan yuan	58
+布置	bu zhi	149
+布置图	bu zhi tu	150
+舱壁板	cang bi ban	18
+舱室板	cang shi ban	78
+舱室家具	cang shi jia ju	88
+舱室拦水扁铁	cang shi lan shui bian tie	72
+舱室铭牌	cang shi ming pai	65
+舱室区域	cang shi qu yu	70
+舱室天花板	cang shi tian hua ban	79
+舱室装饰	cang shi zhuang shi	75
+槽形舱壁	cao xing cang bi	19
+操作平台	cao zuo ping tai	133
+侧平面	ce ping mian	59
+插值肋骨线	cha zhi lei gu xian	45
+插值水线	cha zhi shui xian	47
+插值站线	cha zhi zhan xian	46
+成品油船	cheng pin you chuan	22
+厨房设备	chu fang she bei	85
+除有特殊说明外	chu you te shu shuo ming wai	39
+船底线	chuan di xian	62
+船艉区域	chuan wei qu yu	111
+船用跳板	chuan yong tiao ban	96
+船用跳板布置	chuan yong tiao ban bu zhi	97
+大合拢件	da he long jian	33
+带缆桩	dai lan zhuang	136
+挡风板	dang feng ban	66
+底平面	di ping mian	60
+底座	di zuo	131
+底座图	di zuo tu	135
+典型节点图册	dian xing jie dian tu ce	28
+吊臂	diao bi	126
+顶线	ding xian	54
+独缺外板	du que wai ban	13
+分段合重	fen duan he zhong	5
+分段结构图	fen duan jie gou tu	23
+分段明细表	fen duan ming xi biao	35
+风暴扶手	feng bao fu shou	67
+港籍名	gang ji ming	90
+格架	ge jia	86
+共计重	gong ji zhong	16
+工作台	gong zuo tai	142
+构件尺寸	gou jian chi cun	41
+固定图	gu ding tu	139
+光顺好后	guang shun hao hou	48
+焊接规格表	han jie gui ge biao	30
+焊接收缩量	han jie shou suo liang	27
+焊接原则工艺	han jie yuan ze gong yi	29
+烘衣间	hong yi jian	82
+花铁板	hua tie ban	95
+货舱区	huo cang qu	110
+系泊绞车	ji bo jiao che	134
+机舱区域	ji cang qu yu	104
+加强材	jia qiang cai	7
+禁烟	jin yan	91
+禁烟标记	jin yan biao ji	92
+警示牌	jing shi pai	68
+救生筏及筏架	jiu sheng fa ji fa jia	98
+救助艇吊	jiu zhu ting diao	123
+绝缘安装	jue yuan an zhuang	69
+栏杆安装布置图	lan gan an zhuang bu zhi tu	103
+拦水扁铁	lan shui bian tie	71
+肋骨线	lei gu xian	44
+理论净尺寸	li lun jing chi cun	34
+临时支撑	lin shi zhi cheng	63
+另有他事	ling you ta shi	9
+锚机	mao ji	144
+锚机工作台	mao ji gong zuo tai	143
+锚链	mao lian	151
+锚链管	mao lian guan	152
+锚链筒	mao lian tong	146
+锚链筒盖	mao lian tong gai	145
+锚台	mao tai	10
+锚穴	mao xue	11
+门窗布置图	men chuang bu zhi tu	24
+模板胎架	mo ban tai jia	21
+木作流通	mu zuo liu tong	73
+木作流通图	mu zuo liu tong tu	74
+内部梯道	nei bu ti dao	4
+配餐间	pei can jian	84
+配置	pei zhi	147
+配置图	pei zhi tu	148
+拼接制作	pin jie zhi zuo	20
+品胜	pin sheng	12
+拼装卫生单元	pin zhuang wei sheng dan yuan	81
+平台	ping tai	107
+剖线	pou xian	42
+擎链索	qing lian suo	137
+倾斜的	qing xie de	51
+倾斜的舷墙顶线	qing xie de xian qiang ding xian	52
+人孔盖	ren kong gai	112
+色彩图表	se cai tu biao	76
+上建区域	shang jian qu yu	119
+室内主梯道斜梯安装图	shi nei zhu ti dao xie ti an zhuang tu	99
+艏部	shou bu	141
+艏部区域	shou bu qu yu	115
+艏部区域直梯制作图	shou bu qu yu zhi ti zhi zuo tu	101
+艏侧推	shou ce tui	122
+艏侧推隧道格栅	shou ce tui sui dao ge shan	120
+艏旗杆	shou qi gan	130
+双面满焊	shuang mian man han	25
+隧道格栅	sui dao ge shan	121
+他事	ta shi	8
+特殊说明	te shu shuo ming	40
+梯道	ti dao	3
+天幕	tian mu	118
+调顺	tiao shun	50
+调顺后	tiao shun hou	49
+托架	tuo jia	125
+围壁	wei bi	1
+艉尖区域	wei jian qu yu	108
+艉尖区域直梯制作图	wei jian qu yu zhi ti zhi zuo tu	102
+艉旗杆	wei qi gan	129
+卫生单元	wei sheng dan yuan	80
+洗舱盖	xi cang gai	116
+洗衣间	xi yi jian	83
+舾装图纸	xi zhuang tu zhi	64
+下围壁	xia wei bi	2
+舷侧线	xian ce xian	61
+现场进行合拢	xian chang jin xing he long	17
+舷灯箱	xian deng xiang	128
+舷墙顶线	xian qiang ding xian	55
+小舱盖	xiao cang gai	113
+斜撑	xie cheng	6
+斜梯布置图	xie ti bu zhi tu	106
+斜梯制作图	xie ti zhi zuo tu	100
+烟囱标记	yan cong biao ji	94
+液压泵站	ye ya beng zhan	132
+油舱盖	you cang gai	114
+油管吊	you guan diao	127
+预埋件	yu mai jian	89
+圆人孔盖	yuan ren kong gai	109
+杂物吊	za wu diao	124
+遮阳棚	zhe yang peng	117
+制造厂铭牌	zhi zao chang ming pai	93
+重点	zhong dian	53
+中合拢	zhong he long	32
+中和拢	zhong he long	15
+中合拢阶段	zhong he long jie duan	31
+主结构	zhu jie gou	14
+转圆	zhuan yuan	56
+装配余量	zhuang pei yu liang	26
+纵剖线	zong pou xian	43

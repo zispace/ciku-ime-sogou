@@ -1,0 +1,264 @@
+# 词库名称: 动态监测
+# 词库分类: 其他
+# 词库描述: 动态监测车间专用
+# 词条样例: 王君阁、杨育男、吕长江、马宏彬、范俊锋
+# 解析词数: 257
+# 解析异常: 0
+
+白山	bai shan	174
+白顼	bai xu	168
+保管	bao guan	19
+保护门	bao hu men	11
+边峰	bian feng	223
+邴开飞	bing kai fei	134
+曹海军	cao hai jun	78
+曹立东	cao li dong	165
+长北工区	chang bei gong qu	31
+常城	chang cheng	229
+长春工区	chang chun gong qu	35
+长南工区	chang nan gong qu	32
+车号工区	che hao gong qu	33
+车间	che jian	45
+陈春田	chen chun tian	52
+陈强	chen qiang	218
+陈小星	chen xiao xing	203
+陈永进	chen yong jin	204
+程景辉	cheng jing hui	80
+程立庆	cheng li qing	160
+程树波	cheng shu bo	161
+传达	chuan da	13
+磁钢	ci gang	10
+单云林	dan yun lin	128
+邓小飞	deng xiao fei	59
+低值	di zhi	21
+调度班组	diao du ban zu	43
+丁一	ding yi	87
+丁志良	ding zhi liang	150
+董春富	dong chun fu	173
+董连军	dong lian jun	146
+董民河	dong min he	199
+动态监测车间	dong tai jian ce che jian	29
+董亚民	dong ya min	67
+董亚平	dong ya ping	156
+杜柏林	du bo lin	76
+段广龙	duan guang long	155
+范俊锋	fan jun feng	241
+复示	fu shi	15
+工区	gong qu	30
+宫武	gong wu	139
+工长	gong zhang	22
+关福生	guan fu sheng	205
+郭成	guo cheng	191
+郭凤杰	guo feng jie	77
+郭炜东	guo wei dong	250
+郭秀义	guo xiu yi	56
+郭雪冬	guo xue dong	184
+韩吉	han ji	230
+韩维光	han wei guang	196
+韩文平	han wen ping	219
+郝玉祥	hao yu xiang	68
+何爱农	he ai nong	94
+何泓涛	he hong tao	136
+何立新	he li xin	102
+何艳	he yan	181
+何振贵	he zhen gui	103
+洪宝玉	hong bao yu	122
+红外线	hong wai xian	28
+侯彦彬	hou yan bin	172
+黄光仁	huang guang ren	228
+黄伟	huang wei	71
+浑江班组	hun jiang ban zu	36
+吉长班组	ji chang ban zu	40
+机房	ji fang	6
+吉林车辆段	ji lin che liang duan	25
+吉梅班组	ji mei ban zu	44
+及时	ji shi	4
+季岩	ji yan	66
+吉中来	ji zhong lai	244
+蒋东良	jiang dong liang	125
+姜海峰	jiang hai feng	256
+姜明勇	jiang ming yong	222
+姜延武	jiang yan wu	82
+姜云田	jiang yun tian	148
+交班会	jiao ban hui	14
+蛟河班组	jiao he ban zu	42
+金光善	jin guang shan	213
+金京浩	jin jing hao	188
+金京日	jin jing ri	186
+金日燮	jin ri xie	200
+金贤燮	jin xian xie	216
+金银洙	jin yin zhu	189
+精神	jing shen	12
+卡距	ka ju	9
+冷国庆	leng guo qing	179
+李成俊	li cheng jun	201
+李春伟	li chun wei	235
+李冬梅	li dong mei	101
+李广才	li guang cai	214
+李国辛	li guo xin	153
+李宏伟	li hong wei	121
+李俊波	li jun bo	86
+李利忠	li li zhong	64
+李民	li min	93
+李楠	li nan	65
+李强	li qiang	96
+李绍军	li shao jun	55
+李影	li ying	162
+李瑛	li ying	85
+李云阁	li yun ge	238
+李政满	li zheng man	138
+梁国忠	liang guo zhong	236
+辽源班组	liao yuan ban zu	37
+林大鹏	lin da peng	220
+林立泽	lin li ze	252
+刘宝平	liu bao ping	111
+刘春和	liu chun he	130
+刘德明	liu de ming	170
+刘东科	liu dong ke	140
+刘广	liu guang	157
+刘桂红	liu gui hong	158
+刘贺东	liu he dong	54
+刘佳	liu jia	226
+刘建国	liu jian guo	112
+刘景忠	liu jing zhong	51
+刘立柱	liu li zhu	197
+刘良才	liu liang cai	135
+刘庆军	liu qing jun	90
+刘全录	liu quan lu	175
+刘群	liu qun	116
+刘秀臣	liu xiu chen	192
+刘学礼	liu xue li	120
+刘洋	liu yang	144
+柳迎春	liu ying chun	127
+陆金平	lu jin ping	109
+吕长江	lv chang jiang	247
+吕海军	lv hai jun	243
+吕学平	lv xue ping	95
+马富春	ma fu chun	257
+马宏彬	ma hong bin	246
+马洪星	ma hong xing	63
+马书天	ma shu tian	225
+马烨	ma ye	142
+马勇	ma yong	239
+毛晶波	mao jing bo	240
+梅河班组	mei he ban zu	39
+苗志泉	miao zhi quan	206
+尼舜	ni shun	53
+倪喜鸿	ni xi hong	217
+宁国民	ning guo min	208
+潘福宏	pan fu hong	185
+潘兴洪	pan xing hong	237
+庞万一	pang wan yi	166
+庞志珩	pang zhi heng	50
+普查	pu cha	17
+朴俊峰	pu jun feng	119
+朴龙	pu long	190
+齐凤山	qi feng shan	249
+清单	qing dan	18
+全昌赫	quan chang he	195
+任静洙	ren jing zhu	194
+任俊义	ren jun yi	145
+桑海龙	sang hai long	48
+上行	shang xing	8
+尚跃国	shang yue guo	124
+邵恩辉	shao en hui	98
+邵风光	shao feng guang	72
+石金玉	shi jin yu	92
+史立峰	shi li feng	167
+石勤志	shi qin zhi	183
+石新磊	shi xin lei	107
+史月红	shi yue hong	163
+宋国军	song guo jun	89
+宋健鹏	song jian peng	221
+宋平	song ping	69
+宋玉东	song yu dong	126
+宋玉山	song yu shan	212
+苏家屯	su jia tun	26
+宿礼国	su li guo	131
+苏筱冬	su xiao dong	99
+孙凯	sun kai	62
+孙双林	sun shuang lin	129
+孙万田	sun wan tian	83
+孙艳杰	sun yan jie	100
+孙永光	sun yong guang	171
+孙志伟	sun zhi wei	248
+太龙浩	tai long hao	215
+探测站	tan ce zhan	27
+探头	tan tou	5
+唐雪峰	tang xue feng	70
+陶赖昭工区	tao lai zhao gong qu	34
+陶永刚	tao yong gang	108
+铁道部	tie dao bu	24
+通化班组	tong hua ban zu	38
+统计	tong ji	16
+佟占发	tong zhan fa	46
+图们班组	tu men ban zu	41
+脱轨	tuo gui	1
+王爱军	wang ai jun	187
+王长军	wang chang jun	114
+汪凤新	wang feng xin	57
+王广平	wang guang ping	151
+王桂芝	wang gui zhi	159
+王宏伟	wang hong wei	84
+王军	wang jun	149
+王君阁	wang jun ge	254
+王丽	wang li	60
+网络	wang luo	3
+王培君	wang pei jun	97
+王世杰	wang shi jie	164
+王文霖	wang wen lin	117
+王晓勇	wang xiao yong	182
+王学海	wang xue hai	209
+王宇	wang yu	74
+王志刚	wang zhi gang	132
+王志强	wang zhi qiang	210
+维修工	wei xiu gong	23
+吴德胜	wu de sheng	81
+邬永坤	wu yong kun	49
+下行	xia xing	7
+线圈	xian quan	2
+辛德文	xin de wen	113
+许凤祥	xu feng xiang	227
+徐健	xu jian	105
+徐磊	xu lei	73
+许守印	xu shou yin	202
+徐兴业	xu xing ye	133
+许振松	xu zhen song	147
+宣加新	xuan jia xin	154
+薛永明	xue yong ming	242
+杨彪	yang biao	91
+杨春山	yang chun shan	169
+杨光	yang guang	88
+杨林富	yang lin fu	58
+杨显柱	yang xian zhu	231
+杨晓伟	yang xiao wei	234
+杨学敏	yang xue min	106
+杨育男	yang yu nan	251
+杨志学	yang zhi xue	211
+叶春强	ye chun qiang	141
+翼东峰	yi dong feng	61
+易耗品	yi hao pin	20
+殷大庆	yin da qing	193
+于春成	yu chun cheng	207
+于清华	yu qing hua	104
+余树德	yu shu de	233
+苑金凤	yuan jin feng	177
+岳富志	yue fu zhi	123
+张春迎	zhang chun ying	115
+张静玫	zhang jing mei	255
+张坤	zhang kun	79
+张来利	zhang lai li	198
+张鹏宇	zhang peng yu	176
+张伟	zhang wei	118
+张晓东	zhang xiao dong	180
+张亚东	zhang ya dong	232
+张一柱	zhang yi zhu	143
+张永杰	zhang yong jie	245
+张昭辉	zhang zhao hui	75
+张卓鹏	zhang zhuo peng	152
+赵嘉	zhao jia	137
+赵剑光	zhao jian guang	224
+赵升如	zhao sheng ru	110
+赵铁峰	zhao tie feng	178
+周春生	zhou chun sheng	47
+朱亚民	zhu ya min	253

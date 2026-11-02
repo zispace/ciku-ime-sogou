@@ -1,0 +1,86 @@
+# 词库名称: 内蒙古汇能集团新
+# 词库分类: 其他
+# 词库描述: 汇能专用
+# 词条样例: 宝平湾、通汇一场、通汇二场、华峰、北塘西、统计室
+# 解析词数: 79
+# 解析异常: 0
+
+百度	bai du	36
+报表	bao biao	25
+宝平湾	bao ping wan	78
+北塘西	bei tang xi	69
+布二采	bu er cai	51
+布尔洞	bu er dong	79
+布三采	bu san cai	50
+财务处	cai wu chu	27
+车队	che dui	47
+出库	chu ku	41
+大城西	da cheng xi	74
+电话	dian hua	21
+电脑	dian nao	46
+东港	dong gang	38
+东胜	dong sheng	8
+董事长	dong shi zhang	30
+鄂尔多斯	e er duo si	12
+耳机	er ji	42
+富源小区	fu yuan xiao qu	10
+高金鑫	gao jin xin	56
+公司统计	gong si tong ji	14
+过磅	guo bang	66
+过磅系统	guo bang xi tong	67
+号码	hao ma	15
+宏达	hong da	2
+华峰	hua feng	70
+化验	hua yan	24
+汇能集团	hui neng ji tuan	7
+机房	ji fang	48
+吉镇	ji zhen	9
+贾文清	jia wen qing	43
+监管	jian guan	32
+监控	jian kong	17
+京塘港	jing tang gang	68
+净重	jing zhong	63
+扣损	kou sun	62
+酷狗	ku gou	20
+会计	kuai ji	26
+刘万刚	liu wan gang	4
+履历表	lv li biao	18
+马海峰	ma hai feng	52
+毛重	mao zhong	64
+煤矿	mei kuang	77
+内蒙古汇能煤电集团	nei meng gu hui neng mei dian ji tuan	5
+年龄	nian ling	19
+皮重	pi zhong	65
+票号	piao hao	13
+秦皇岛	qin huang dao	39
+入库	ru ku	35
+入库单	ru ku dan	40
+睿智	rui zhi	49
+身份证	shen fen zheng	33
+身份证号码	shen fen zheng hao ma	34
+手机号码	shou ji hao ma	45
+搜狗	sou gou	37
+提煤单	ti mei dan	16
+天津办事处	tian jin ban shi chu	3
+调制解调器	tiao zhi jie tiao qi	22
+铁西	tie xi	11
+通汇	tong hui	73
+通汇二场	tong hui er chang	71
+通汇煤炭运销经营有限公司	tong hui mei tan yun xiao jing ying you xian gong si	6
+通汇一场	tong hui yi chang	72
+统计	tong ji	60
+统计室	tong ji shi	61
+王俊	wang jun	57
+王树	wang shu	53
+邬三	wu san	44
+新兴煤炭集运站	xin xing mei tan ji yun zhan	59
+选煤场	xuan mei chang	1
+严少华	yan shao hua	55
+羊市塔	yang shi ta	76
+张琛	zhang chen	58
+制度	zhi du	23
+职位	zhi wei	31
+主任	zhu ren	28
+朱小宇	zhu xiao yu	54
+准联	zhun lian	75
+总经理	zong jing li	29

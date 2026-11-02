@@ -1,0 +1,60 @@
+# 词库名称: 三维软件专业词汇
+# 词库分类: 其他
+# 词库描述: 三维软件专业词汇
+# 词条样例: 单位法矢量、仿射变换、三角划分、参数化、畸变
+# 解析词数: 53
+# 解析异常: 0
+
+绑定	bang ding	17
+变换	bian huan	39
+变换矩阵	bian huan ju zhen	31
+参数	can shu	10
+参数化	can shu hua	20
+插值	cha zhi	35
+错切	cuo qie	40
+单位法矢量	dan wei fa shi liang	38
+单位矩阵	dan wei ju zhen	30
+低通高通及带通滤波器	di tong gao tong ji dai tong lv bo qi	32
+多分辨率	duo fen bian lv	36
+法矢量	fa shi liang	37
+仿射变换	fang she bian huan	27
+封闭多面体	feng bi duo mian ti	23
+概率转移矩阵	gai lv zhuan yi ju zhen	1
+骨架模型	gu jia mo xing	18
+骨架驱动动画	gu jia qu dong dong hua	4
+弧长	hu chang	8
+畸变	ji bian	15
+加权系数	jia quan xi shu	22
+局部保形锥体	ju bu bao xing zhui ti	44
+局部中值坐标	ju bu zhong zhi zuo biao	46
+空间多面体	kong jian duo mian ti	24
+邻接顶点	lin jie ding dian	49
+蒙皮	meng pi	5
+能量消耗最小	neng liang xiao hao zui xiao	2
+平面多边形	ping mian duo bian xing	25
+平面球面	ping mian qiu mian	19
+平移	ping yi	43
+切矢量	qie shi liang	11
+曲线	qu xian	9
+三次插值样条	san ci cha zhi yang tiao	14
+三角划分	san jiao hua fen	21
+三维网格模型三维网格	san wei wang ge mo xing san wei wang ge	47
+三维中值坐标	san wei zhong zhi zuo biao	45
+数值积分	shu zhi ji fen	13
+缩放	suo fang	41
+凸组合	tu zu he	26
+网格编辑	wang ge bian ji	52
+网格顶点	wang ge ding dian	50
+网格空间变形	wang ge kong jian bian xing	51
+网格模型	wang ge mo xing	53
+网格三角片	wang ge san jiao pian	48
+线性变换	xian xing bian huan	28
+线性最小均方问题	xian xing zui xiao jun fang wen ti	29
+向前差分	xiang qian cha fen	6
+旋转	xuan zhuan	42
+样条曲线	yang tiao qu xian	7
+运动捕捉	yun dong bu zhuo	3
+张量	zhang liang	12
+子分	zi fen	34
+子分曲面	zi fen qu mian	33
+自交	zi jiao	16

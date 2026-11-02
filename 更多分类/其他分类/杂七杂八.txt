@@ -1,0 +1,109 @@
+# 词库名称: 杂七杂八
+# 词库分类: 其他
+# 词库描述: 杂七杂八自己用
+# 词条样例: 腾勾、宵鹰、小神乐、創也、小宗
+# 解析词数: 102
+# 解析异常: 0
+
+阿市	a shi	39
+阿松	a song	34
+奥州笔头	ao zhou bi tou	83
+北条氏政	bei tiao shi zheng	47
+本多高达	ben duo gao da	16
+本多忠胜	ben duo zhong sheng	17
+本愿寺显如	ben yuan si xian ru	9
+苍红	cang hong	6
+苍烈瞬躙	cang lie shun lin	62
+苍天疾驱	cang tian ji qu	69
+长曾我部元亲	chang ceng wo bu yuan qin	24
+长毛	chang mao	3
+創也	chuang ye	90
+春日	chun ri	28
+岛津义泓	dao jin yi hong	22
+德川家康	de chuan jia kang	14
+东照权现	dong zhao quan xian	15
+独眼龙	du yan long	78
+梵天丸	fan tian wan	80
+丰臣秀吉	feng chen xiu ji	63
+风魔小太郎	feng mo xiao tai lang	45
+宫本武藏	gong ben wu zang	11
+诡计智将	gui ji zhi jiang	27
+豪放磊落	hao fang lei luo	38
+红莲鬼	hong lian gui	70
+幻妖言惑	huan yao yan huo	40
+疾风翔恸	ji feng xiang tong	46
+今川义元	jin chuan yi yuan	43
+老成刚毅	lao cheng gang yi	48
+冷眼下瞰	leng yan xia kan	57
+缭乱无比	liao luan wu bi	55
+裂界武帝	lie jie wu di	64
+零式	ling shi	101
+楼紫	lou zi	96
+毛利元就	mao li yuan jiu	26
+明智光秀	ming zhi guang xiu	56
+南蛮我道	nan man wo dao	21
+逆乱堂	ni luan tang	102
+宁宁	ning ning	60
+浓姬	nong ji	54
+片仓景纲	pian cang jing gang	75
+片仓小十郎	pian cang xiao shi lang	76
+破邪清真	po xie qing zhen	52
+浅井长政	qian jing chang zheng	41
+前田利家	qian tian li jia	37
+前田庆次	qian tian qing ci	32
+庆半	qing ban	2
+庆幸	qing xing	1
+犬千代	quan qian dai	36
+犬型	quan xing	99
+仁吼义侠	ren hou yi xia	77
+忍千	ren qian	86
+萨比	sa bi	20
+三池	san chi	89
+森兰丸	sen lan wan	51
+上杉谦信	shang shan qian xin	30
+神速圣将	shen su sheng jiang	31
+松永叔	song yong shu	8
+桃色吐息	tao se tu xi	19
+腾勾	teng gou	94
+天霸绝枪	tian ba jue qiang	74
+天惊动地	tian jing dong di	12
+天衣无缝	tian yi wu feng	25
+天真烂漫	tian zhen lan man	50
+万有	wan you	87
+望美	wang mei	85
+武田信玄	wu tian xin xuan	66
+希奇	xi qi	98
+贤才瞬丽	xian cai shun li	35
+小神乐	xiao shen le	92
+小十政	xiao shi zheng	4
+宵鹰	xiao ying	93
+小宗	xiao zong	84
+小宗宗	xiao zong zong	79
+信财成皇	xin cai cheng huang	10
+新潟改造	xin xi gai zao	88
+信义不倒	xin yi bu dao	42
+虚张声势	xu zhang sheng shi	44
+绚丽豪壮	xuan li hao zhuang	33
+遥久	yao jiu	91
+伊达藤次郎政宗	yi da teng ci lang zheng zong	81
+伊达政宗	yi da zheng zong	82
+一刀必杀	yi dao bi sha	23
+一宫思烦	yi gong si fan	100
+伊月	yi yue	49
+御弁丸	yu bian wan	71
+御馆样	yu guan yang	65
+猿飞佐助	yuan fei zuo zhu	68
+月下为君	yue xia wei jun	29
+斋藤归蝶	zhai teng gui die	53
+战国最强	zhan guo zui qiang	18
+战神霸王	zhan shen ba wang	67
+真田幸村	zhen tian xing cun	73
+真田源二郎幸村	zhen tian yuan er lang xing cun	72
+征天魔王	zheng tian mo wang	59
+政幸	zheng xing	5
+织田信长	zhi tian xin chang	58
+竹千代	zhu qian dai	13
+竹中半兵卫	zhu zhong ban bing wei	61
+紫楼	zi lou	95
+子晴	zi qing	97
+佐幸	zuo xing	7

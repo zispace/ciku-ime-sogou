@@ -1,0 +1,100 @@
+# 词库名称: 人文社科大词库0.01
+# 词库分类: 其他
+# 词库描述: 词如其名，争取早日达到1.00版。
+# 词条样例: 狄尔泰、福山、怀特、萨缪尔森、赛义德
+# 解析词数: 93
+# 解析异常: 0
+
+阿多尔诺	a duo er nuo	93
+阿尔都塞	a er du sai	92
+阿尔蒙德	a er meng de	91
+阿隆	a long	90
+阿明	a ming	89
+艾里克森	ai li ke sen	88
+埃利亚斯	ai li ya si	87
+艾森斯塔德	ai sen si ta de	86
+班杜拉	ban du la	85
+贝尔	bei er	83
+贝克尔	bei ke er	82
+本尼迪克特	ben ni di ke te	81
+博厄斯	bo e si	80
+柏格森	bo ge sen	84
+布迪厄	bu di e	79
+布尔迪厄	bu er di e	78
+布坎南	bu kan nan	77
+德里达	de li da	76
+德沃金	de wo jin	75
+迪尔凯姆	di er kai mu	73
+狄尔泰	di er tai	74
+杜威	du wei	71
+费希特	fei xi te	70
+费耶阿本德	fei ye a ben de	69
+福柯	fu ke	63
+弗兰克	fu lan ke	68
+弗雷德	fu lei de	67
+弗里德曼	fu li de man	66
+弗洛姆	fu luo mu	65
+弗洛伊德	fu luo yi de	64
+福山	fu shan	62
+葛兰西	ge lan xi	60
+哈贝马斯	ha bei ma si	59
+哈耶克	ha ye ke	58
+海德格尔	hai de ge er	57
+亨廷顿	heng ting dun	56
+胡克	hu ke	55
+胡塞尔	hu sai er	54
+怀特	huai te	53
+怀特海	huai te hai	52
+霍夫曼	huo fu man	51
+霍克海默	huo ke hai mo	50
+吉登斯	ji deng si	49
+迦达默尔	jia da mo er	61
+杰姆逊	jie mu xun	1
+卡西尔	ka xi er	48
+凯恩斯	kai en si	47
+克鲁格曼	ke lu ge man	46
+克罗伯	ke luo bo	45
+克罗齐	ke luo qi	44
+孔德	kong de	43
+库恩	ku en	42
+库兹涅茨	ku zi nie ci	41
+拉卡托斯	la ka tuo si	40
+拉康	la kang	39
+拉斯韦尔	la si wei er	38
+利奥塔	li ao ta	37
+利普塞特	li pu sai te	36
+刘易斯	liu yi si	35
+罗宾逊	luo bin xun	34
+罗蒂	luo di	33
+罗尔斯	luo er si	32
+罗素	luo su	31
+马林诺夫斯基	ma lin nuo fu si ji	30
+马斯洛	ma si luo	29
+麦金泰尔	mai jin tai er	28
+曼海姆	man hai mu	27
+米德	mi de	26
+默顿	mo dun	23
+摩尔	mo er	25
+摩尔根	mo er gen	24
+尼采	ni cai	22
+派伊	pai yi	21
+皮亚杰	pi ya jie	20
+普里高津	pu li gao jin	19
+齐美尔	qi mei er	18
+荣格	rong ge	16
+萨缪尔森	sa miu er sen	15
+萨特	sa te	14
+萨义德	sa yi de	13
+赛义德	sai yi de	12
+舍勒	she le	11
+叔本华	shu ben hua	10
+舒尔茨	shu er ci	9
+斯梅尔塞	si mei er sai	8
+泰勒	tai le	7
+涂尔干	tu er gan	72
+韦伯	wei bo	6
+西美尔	xi mei er	17
+熊彼特	xiong bi te	5
+雅斯贝尔斯	ya si bei er si	4
+伊斯顿	yi si dun	3
+詹明信	zhan ming xin	2

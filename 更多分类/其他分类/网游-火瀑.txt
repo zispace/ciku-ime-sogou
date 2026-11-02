@@ -1,0 +1,58 @@
+# 词库名称: 网游-火瀑
+# 词库分类: 其它
+# 词库描述: Red 5工作室第一款游戏Firefall中文暂译《火瀑》《Firefall》是一款全新形态的多人联机动作战争游戏，玩家将在游戏中体验到多元化的开放式世界,除了多人组队的PVE丰富内容以外，还可以感受到玩家间紧张刺激的PVP对抗。
+# 词条样例: 侦察兵、双水晶反应核心、薄壳发射物、液态空气智能胶体、液态氮、质量驱动器
+# 解析词数: 51
+# 解析异常: 0
+
+爆发性动能	bao fa xing dong neng	7
+变异怪兽	bian yi guai shou	16
+剥离水晶	bo li shui jing	1
+薄壳发射物	bo qiao fa she wu	40
+采集小队	cai ji xiao dui	15
+冲锋尖刀	chong feng jian dao	45
+单发高斯步枪	dan fa gao si bu qiang	44
+电磁排序	dian ci pai xu	42
+电浆炮	dian jiang pao	26
+飞速	fei su	25
+飞行	fei xing	31
+腐蚀性甲虫	fu shi xing jia chong	13
+共振弹	gong zhen dan	30
+过量治疗	guo liang zhi liao	29
+黑暗胶体	hei an jiao ti	27
+护甲	hu jia	34
+火炮	huo pao	47
+即插即用	ji cha ji yong	8
+几丁质	ji ding zhi	11
+机械强化动能	ji xie qiang hua dong neng	9
+甲虫	jia chong	14
+狂欢者	kuang huan zhe	12
+掠食者	lue shi zhe	21
+能源件	neng yuan jian	5
+叛党	pan dang	19
+囚犯	qiu fan	20
+沙漠高地	sha mo gao di	23
+伤害	shang hai	3
+食草兽	shi cao shou	22
+双水晶反应核心	shuang shui jing fan ying he xin	46
+水晶反应堆	shui jing fan ying dui	35
+水晶能量	shui jing neng liang	6
+速度	su du	2
+贪官	tan guan	18
+弹跳	tan tiao	32
+弹跳喷气	tan tiao pen qi	43
+突击兵	tu ji bing	49
+亚原子	ya yuan zi	37
+眼球	yan qiu	10
+液态氮	ye tai dan	36
+液态空气智能胶体	ye tai kong qi zhi neng jiao ti	39
+医务兵	yi wu bing	50
+佣兵	yong bing	24
+远距离地雷	yuan ju li di lei	41
+原子	yuan zi	38
+召唤电力弹幕	zhao huan dian li dan mu	4
+侦察兵	zhen cha bing	51
+质量驱动器	zhi liang qu dong qi	33
+智能胶体	zhi neng jiao ti	28
+重甲	zhong jia	48
+罪人	zui ren	17

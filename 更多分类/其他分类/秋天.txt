@@ -1,0 +1,118 @@
+# 词库名称: 秋天
+# 词库分类: 其他
+# 词库描述: 自己不会拼音用的
+# 词条样例: 把握、不恋战、出货、末期、仓位
+# 解析词数: 111
+# 解析异常: 0
+
+把握	ba wo	106
+暴跌	bao die	22
+宝塔线	bao ta xian	108
+比例	bi li	107
+变绿就出	bian lv jiu chu	70
+波动	bo dong	110
+波段	bo duan	111
+不计盈亏	bu ji ying kui	33
+不恋战	bu lian zhan	109
+仓位	cang wei	95
+缠绕密集	chan rao mi ji	39
+长线	chang xian	87
+抄底	chao di	101
+超跌	chao die	92
+超短线	chao duan xian	91
+炒股	chao gu	102
+筹码	chou ma	105
+出货	chu huo	98
+初期	chu qi	104
+创新高	chuang xin gao	90
+大盘	da pan	84
+打压	da ya	75
+底部	di bu	76
+跌幅	die fu	78
+跌无可跌	die wu ke die	40
+短线	duan xian	89
+多翻空	duo fan kong	6
+翻红	fan hong	24
+反技术走势	fan ji shu zou shi	72
+翻绿	fan lv	23
+反弹	fan tan	94
+反转	fan zhuan	93
+疯牛	feng niu	66
+疯熊	feng xiong	65
+俯冲	fu chong	3
+幅度	fu du	69
+复利	fu li	67
+辐射	fu she	68
+高位震荡	gao wei zhen dang	29
+割肉	ge rou	63
+隔天纠错	ge tian jiu cuo	36
+共震	gong zhen	26
+浑圆功	hun yuan gong	1
+获利	huo li	56
+机构	ji gou	60
+机会	ji hui	61
+机械	ji xie	58
+建仓	jian cang	97
+交易系统	jiao yi xi tong	57
+今开盘	jin kai pan	27
+尽赚	jin zhuan	54
+警戒线	jing jie xian	46
+精灵	jing ling	62
+均线	jun xian	59
+开盘	kai pan	8
+看多做多	kan duo zuo duo	32
+看空做空	kan kong zuo kong	31
+空翻多	kong fan duo	5
+窥探盯盘	kui tan ding pan	37
+力量拼搏	li liang pin bo	30
+连着数周走高后	lian zhe shu zhou zou gao hou	71
+卖出	mai chu	99
+买卖决策	mai mai jue ce	35
+买入	mai ru	100
+末期	mo qi	103
+平底	ping di	79
+平顶	ping ding	80
+平盘	ping pan	81
+抢反弹	qiang fan tan	21
+强势	qiang shi	18
+清仓	qing cang	96
+趋势	qu shi	17
+趋势线	qu shi xian	19
+弱势	ruo shi	20
+散户	san hu	4
+杀跌	sha die	13
+上翘	shang qiao	50
+上升通道	shang sheng tong dao	42
+上影线	shang ying xian	44
+上涨	shang zhang	48
+上证指数	shang zheng zhi shu	2
+生命线	sheng ming xian	43
+时空位置	shi kong wei zhi	38
+收盘	shou pan	7
+手续费	shou xu fei	52
+收益率	shou yi lv	53
+踏空	ta kong	25
+太级图	tai ji tu	51
+抬轿	tai jiao	10
+套牢	tao lao	55
+洗盘	xi pan	73
+下跌	xia die	47
+下跌通道	xia die tong dao	41
+下拐	xia guai	49
+下降排列	xia jiang pai lie	34
+下影线	xia ying xian	45
+小盘	xiao pan	82
+阴跌	yin die	64
+月线	yue xian	85
+涨幅	zhang fu	77
+震仓	zhen cang	74
+止损	zhi sun	15
+止赢	zhi ying	16
+中盘	zhong pan	83
+中线	zhong xian	88
+周线	zhou xian	86
+赚赔比例	zhuan pei bi li	12
+庄家	zhuang jia	9
+追涨	zhui zhang	14
+资金管理	zi jin guan li	11
+昨收盘	zuo shou pan	28

@@ -1,0 +1,68 @@
+# 词库名称: 四川烹饪术语
+# 词库分类: 其他
+# 词库描述: 四川烹饪术语
+# 词条样例: 抢火、码味、对滋汁、收干、挂汁
+# 解析词数: 61
+# 解析异常: 0
+
+煸	bian	34
+熛方	biao fang	14
+尝味	chang wei	45
+吃味	chi wei	47
+出坯	chu pi	16
+出水	chu shui	39
+穿衣	chuan yi	56
+汆脚货	cuan jiao huo	22
+打葱油	da cong you	40
+搭一火	da yi huo	26
+泹	dan	25
+吊膛	diao tang	13
+断生	duan sheng	11
+对滋汁	dui zi zhi	54
+发白	fa bai	9
+翻沙	fan sha	6
+蜂窝眼	feng wo yan	2
+勾芡	gou qian	52
+挂汁	gua zhi	49
+滚叉	gun cha	12
+过	guo	29
+锅蚂蚁	guo ma yi	1
+滑	hua	31
+花笼	hua long	20
+回笼	hui long	17
+夹生	jia sheng	3
+酱	jiang	23
+进皮	jin pi	41
+紧皮	jin pi	38
+晾坯	liang pi	15
+亮油	liang you	8
+熘	liu	27
+码芡	ma qian	57
+码味	ma wei	58
+冒	mao	30
+明油	ming you	44
+拿火色	na huo se	60
+煵	nan	35
+烹滋汁	peng zi zhi	53
+扑豆粉	pu dou fen	55
+抢火	qiang huo	59
+入笼	ru long	21
+入味	ru wei	46
+散火	san huo	5
+散籽	san zi	10
+伤油	shang you	4
+收干	shou gan	50
+收汗	shou han	37
+收汁	shou zhi	51
+梭油锅	suo you guo	42
+摊	tan	36
+透	tou	28
+煨	wei	48
+泄盖	xie gai	19
+熏	xun	32
+腌	yan	24
+腰笼	yao long	18
+鱼籽蛋	yu zi dan	7
+粘糖	zhan tang	33
+炙锅	zhi guo	61
+走油	zou you	43

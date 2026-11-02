@@ -1,0 +1,183 @@
+# 词库名称: 网游-抗战2
+# 词库分类: 其它
+# 词库描述: 《抗战2》以民国末期为剧情起始线，对抗日本侵略者为主轴，人民最终取得抗日胜利为收尾。横跨整个中国近代史的重要时期，极大的丰富了游戏的背景故事和文化性
+# 词条样例: 大力斩、爆破手、爆裂子弹、催泪弹、毒性强化
+# 解析词数: 176
+# 解析异常: 0
+
+暗杀	an sha	176
+爆裂子弹	bao lie zi dan	175
+爆破	bao po	174
+爆破强化	bao po qiang hua	173
+爆破手	bao po shou	172
+不动如山	bu dong ru shan	171
+颤动利刃	chan dong li ren	170
+冲锋队员	chong feng dui yuan	169
+穿刺	chuan ci	168
+穿刺强化	chuan ci qiang hua	167
+刺杀队员	ci sha dui yuan	166
+催泪弹	cui lei dan	165
+大力斩	da li zhan	164
+刀手	dao shou	163
+点燃	dian ran	162
+洞悉弱点	dong xi ruo dian	161
+毒气弹	du qi dan	160
+毒性	du xing	159
+毒性强化	du xing qiang hua	158
+夺宝竞技	duo bao jing ji	157
+飞石贯脑	fei shi guan nao	156
+风驰电掣	feng chi dian che	153
+封喉	feng hou	155
+封锁	feng suo	154
+伏击	fu ji	152
+钢筋铁骨	gang jin tie gu	151
+钢铁意志	gang tie yi zhi	150
+高级历练副本	gao ji li lian fu ben	149
+割伤	ge shang	148
+工程兵	gong cheng bing	147
+工程队员	gong cheng dui yuan	146
+固若金汤	gu ruo jin tang	145
+黑风寨剿匪	hei feng zhai jiao fei	144
+回避姿态	hui bi zi tai	143
+激昂	ji ang	139
+机敏	ji min	142
+技能名称	ji neng ming cheng	136
+机枪射击	ji qiang she ji	141
+机枪手	ji qiang shou	140
+急速撤退	ji su che tui	137
+集体包扎	ji ti bao za	138
+夹子雷	jia zi lei	135
+坚定祝福	jian ding zhu fu	134
+坚韧	jian ren	133
+简易包扎	jian yi bao za	132
+矫健	jiao jian	131
+矫捷	jiao jie	130
+近程	jin cheng	128
+近程强化	jin cheng qiang hua	127
+浸毒子弹	jin du zi dan	126
+紧急治疗	jin ji zhi liao	129
+精力	jing li	124
+精力充沛	jing li chong pei	123
+精力值	jing li zhi	122
+警惕	jing ti	119
+惊吓	jing xia	125
+精准点射	jing zhun dian she	121
+精准投掷	jing zhun tou zhi	120
+救赎	jiu shu	118
+狙击视角	ju ji shi jiao	117
+狙击手	ju ji shou	116
+空炸榴弹	kong zha liu dan	115
+快速包扎	kuai su bao za	114
+雷霆一击	lei ting yi ji	113
+力量	li liang	112
+力量型	li liang xing	111
+连刺	lian ci	110
+连续射击	lian xu she ji	109
+烈焰刀击	lie yan dao ji	108
+林间小道剿匪	lin jian xiao dao jiao fei	107
+灵巧	ling qiao	106
+戮敌信念	lu di xin nian	104
+卢沟桥保卫战	lu gou qiao bao wei zhan	105
+麻痹	ma bi	103
+迷惑	mi huo	102
+瞄准射击	miao zhun she ji	101
+敏捷型	min jie xing	100
+敏锐察觉	min rui cha jue	99
+凝聚	ning ju	98
+凝神	ning shen	97
+霹雳斩	pi li zhan	96
+气焰	qi yan	95
+潜伏中的汉奸	qian fu zhong de han jian	94
+强化体魄	qiang hua ti po	92
+抢救	qiang jiu	90
+枪手	qiang shou	93
+强壮臂力	qiang zhuang bi li	91
+全身贯注	quan shen guan zhu	89
+燃烧	ran shao	88
+燃烧弹	ran shao dan	87
+燃烧强化	ran shao qiang hua	86
+燃烧意志	ran shao yi zhi	85
+扰乱射击	rao luan she ji	84
+热诚	re cheng	83
+热血沸腾	re xue fei teng	82
+锐不可当	rui bu ke dang	81
+锐不可挡	rui bu ke dang	80
+散乱投掷	san luan tou zhi	79
+扫腿	sao tui	78
+杀敌枪法	sha di qiang fa	77
+闪电反射	shan dian fan she	76
+闪光弹	shan guang dan	75
+生化研究院	sheng hua yan jiu yuan	74
+生命屏障	sheng ming ping zhang	73
+生命值	sheng ming zhi	72
+盛怒	sheng nu	71
+盛气凌人	sheng qi ling ren	70
+事半功倍	shi ban gong bei	68
+师徒历练副本	shi tu li lian fu ben	69
+守望	shou wang	67
+顺势劈	shun shi pi	66
+撕裂	si lie	65
+速射	su she	64
+碎石击	sui shi ji	63
+瘫痪之击	tan huan zhi ji	62
+特种兵	te zhong bing	61
+腾挪躲闪	teng nuo duo shan	60
+提神	ti shen	59
+体质	ti zhi	58
+铜墙铁壁	tong qiang tie bi	57
+偷袭	tou xi	56
+投掷	tou zhi	55
+投掷强化	tou zhi qiang hua	54
+投掷手	tou zhi shou	53
+突击队员	tu ji dui yuan	52
+腿部射击	tui bu she ji	51
+为民除害	wei min chu hai	49
+威慑打击	wei she da ji	50
+卫生员	wei sheng yuan	48
+文艺兵	wen yi bing	47
+无坚不摧	wu jian bu cui	46
+牺牲	xi sheng	45
+销声匿迹	xiao sheng ni ji	44
+消退	xiao tui	43
+心灵意志	xin ling yi zhi	42
+幸运垂青	xing yun chui qing	41
+蓄势待击	xu shi dai ji	40
+旋风腿	xuan feng tui	39
+血性激怒	xue xing ji nu	38
+迅疾	xun ji	36
+寻奸解密	xun jian jie mi	37
+迅捷	xun jie	35
+迅影之击	xun ying zhi ji	34
+押送俘虏	ya song fu lu	33
+押运军需	ya yun jun xu	32
+烟雾弹	yan wu dan	31
+腰部射击	yao bu she ji	30
+医护兵	yi hu bing	28
+一箭三雕	yi jian san diao	29
+毅力	yi li	26
+益体恢复	yi ti hui fu	25
+意志转换	yi zhi zhuan huan	27
+引爆	yin bao	24
+隐蔽	yin bi	23
+樱花会剿匪	ying hua hui jiao fei	21
+影疾之风	ying ji zhi feng	20
+英勇冲击	ying yong chong ji	22
+勇猛姿态	yong meng zi tai	19
+浴血重生	yu xue chong sheng	18
+远程	yuan cheng	17
+远程强化	yuan cheng qiang hua	16
+越挫越勇	yue cuo yue yong	15
+越战越勇	yue zhan yue yong	14
+战场急救	zhan chang ji jiu	13
+战斗怒吼	zhan dou nu hou	12
+震慑打击	zhen she da ji	11
+支持	zhi chi	10
+掷弹兵	zhi dan bing	5
+掷弹手	zhi dan shou	4
+致命打击	zhi ming da ji	3
+知识	zhi shi	9
+知识型	zhi shi xing	8
+致死风暴	zhi si feng bao	2
+职业	zhi ye	7
+执着	zhi zhuo	6
+灼热子弹	zhuo re zi dan	1

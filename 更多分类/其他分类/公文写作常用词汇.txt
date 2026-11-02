@@ -1,0 +1,93 @@
+# 词库名称: 公文写作常用词汇
+# 词库分类: 其他
+# 词库描述: 在公文写作中经常使用的词语和单位名称。
+# 词条样例: 景政办发、县民宗局、县旅游局、县教育局、县科技局
+# 解析词数: 86
+# 解析异常: 0
+
+财政局	cai zheng ju	64
+地税局	di shui ju	57
+公安局	gong an ju	67
+公路管理总段	gong lu guan li zong duan	22
+国税局	guo shui ju	56
+红豆	hong dou	2
+稽查所	ji cha suo	21
+交通局	jiao tong ju	58
+景东监狱	jing dong jian yu	29
+景东林业局	jing dong lin ye ju	30
+景东县	jing dong xian	85
+景东彝族自治县	jing dong yi zu zi zhi xian	86
+景东彝族自治县人民政府	jing dong yi zu zi zhi xian ren min zheng fu	84
+景东彝族自治县人民政府办公室	jing dong yi zu zi zhi xian ren min zheng fu ban gong shi	83
+景东彝族自治县人民政府办公室关于	jing dong yi zu zi zhi xian ren min zheng fu ban gong shi guan yu	82
+景东彝族自治县人民政府关于	jing dong yi zu zi zhi xian ren min zheng fu guan yu	81
+景政办发	jing zheng ban fa	77
+景政发	jing zheng fa	76
+昆虫研究所	kun chong yan jiu suo	20
+劳动社会保障局	lao dong she hui bao zhang ju	62
+李扬	li yang	10
+林业局	lin ye ju	54
+农调队	nong diao dui	24
+农业局	nong ye ju	53
+气象局	qi xiang ju	25
+人口与计划生育局	ren kou yu ji hua sheng yu ju	51
+人事和劳动社会保障局	ren shi he lao dong she hui bao zhang ju	61
+人事局	ren shi ju	63
+森林公安分局	sen lin gong an fen ju	38
+审计局	shen ji ju	50
+审签	shen qian	12
+水务局	shui wu ju	55
+田心京东	tian xin jing dong	1
+汪明	wang ming	13
+文体局	wen ti ju	52
+县安全生产监督管理局	xian an quan sheng chan jian du guan li ju	48
+县蚕桑办	xian can sang ban	45
+县茶办	xian cha ban	43
+县城建局	xian cheng jian ju	59
+县档案局	xian dang an ju	34
+县发展和改革局	xian fa zhan he gai ge ju	71
+县扶贫办	xian fu pin ban	47
+县妇幼保健院	xian fu you bao jian yuan	7
+县工商行政管理局	xian gong shang xing zheng guan li ju	28
+县供销社	xian gong xiao she	33
+县广电局	xian guang dian ju	32
+县国土局	xian guo tu ju	60
+县环保局	xian huan bao ju	37
+县疾控中心	xian ji kong zhong xin	6
+县监察局	xian jian cha ju	66
+县教育局	xian jiao yu ju	69
+县经济和商务局	xian jing ji he shang wu ju	70
+县科技局	xian ke ji ju	68
+县粮食局	xian liang shi ju	36
+县旅游局	xian lv you ju	72
+县民政局	xian min zheng ju	75
+县民宗局	xian min zong ju	74
+县人大	xian ren da	4
+县人民医院	xian ren min yi yuan	8
+县食品药品监督管理局	xian shi pin yao pin jian du guan li ju	26
+县司法局	xian si fa ju	65
+县统计局	xian tong ji ju	49
+县卫生局	xian wei sheng ju	73
+县信访局	xian xin fang ju	42
+县畜牧局	xian xu mu ju	40
+县烟办	xian yan ban	44
+县易地办	xian yi di ban	46
+县移民局	xian yi min ju	41
+县招商局	xian zhao shang ju	35
+县政府办	xian zheng fu ban	78
+县政府办公室	xian zheng fu ban gong shi	79
+县政协	xian zheng xie	3
+县志办	xian zhi ban	31
+县质量技术监督管理局	xian zhi liang ji shu jian du guan li ju	27
+县中医院	xian zhong yi yuan	9
+乡卫生院	xiang wei sheng yuan	5
+扬亚萍	yang ya ping	16
+姚顺	yao shun	14
+邮政局	you zheng ju	19
+阅示	yue shi	11
+运政管理所	yun zheng guan li suo	23
+张副县长	zhang fu xian zhang	18
+张天梅	zhang tian mei	17
+张兆华	zhang zhao hua	15
+政府办	zheng fu ban	80
+自然保护区管理局	zi ran bao hu qu guan li ju	39

@@ -1,0 +1,212 @@
+# 词库名称: 香烟名称
+# 词库分类: 其他
+# 词库描述: 这是市场上大部分香烟的名称
+# 词条样例: 富健、哈德门、黄果树、七匹狼、前门
+# 解析词数: 205
+# 解析异常: 0
+
+阿诗玛	a shi ma	166
+爱喜	ai xi	165
+白沙	bai sha	205
+扁盒翻盖	bian he fan gai	26
+薄荷	bo he	153
+长白山	chang bai shan	164
+长城	chang cheng	11
+长河之韵	chang he zhi yun	152
+长征	chang zheng	163
+超醇	chao chun	151
+乘风	cheng feng	4
+醇典	chun dian	150
+春翻盖	chun fan gai	33
+醇和翻盖	chun he fan gai	12
+醇香	chun xiang	149
+苁蓉	cong rong	2
+大丰收	da feng shou	180
+大号	da hao	10
+大红鹰	da hong ying	162
+大前门	da qian men	179
+大卫杜夫	da wei du fu	161
+帝豪	di hao	204
+都宝	du bao	178
+渡江	du jiang	48
+渡江软盒	du jiang ruan he	148
+二代	er dai	24
+翻盖	fan gai	42
+富健	fu jian	203
+芙蓉	fu rong	160
+芙蓉王	fu rong wang	202
+恭贺新禧	gong he xin xi	159
+古田	gu tian	201
+光明	guang ming	158
+光明新红	guang ming xin hong	147
+贵宾	gui bin	49
+国宾	guo bin	146
+国际	guo ji	145
+国际软	guo ji ruan	14
+国际特醇	guo ji te chun	144
+哈德门	ha de men	200
+豪迈	hao mai	143
+豪情	hao qing	142
+和谐翻盖	he xie fan gai	37
+红翻盖	hong fan gai	22
+红河	hong he	141
+红河精品	hong he jing pin	43
+红河源	hong he yuan	9
+红金	hong jin	140
+红金龙	hong jin long	199
+红梅	hong mei	139
+红旗渠	hong qi qu	198
+红三环	hong san huan	177
+红山茶	hong shan cha	138
+红双喜	hong shuang xi	197
+红塔山	hong ta shan	196
+红皖烟	hong wan yan	137
+猴王	hou wang	136
+呼伦贝尔	hu lun bei er	3
+沪硬盒	hu ying he	133
+环尊	huan zun	134
+黄果树	huang guo shu	195
+黄鹤楼	huang he lou	194
+黄山	huang shan	176
+黄双透	huang shuang tou	135
+激情	ji qing	115
+吉祥翻盖	ji xiang fan gai	30
+嘉宾	jia bin	132
+甲翻盖	jia fan gai	34
+甲红河	jia hong he	131
+甲级	jia ji	130
+嘉年华	jia nian hua	129
+佳品	jia pin	127
+甲全包装	jia quan bao zhuang	40
+将军	jiang jun	175
+娇子	jiao zi	128
+金典	jin dian	126
+金黄	jin huang	123
+进口	jin kou	122
+金芒果	jin mang guo	5
+金南极	jin nan ji	8
+金桥	jin qiao	121
+金沙	jin sha	120
+金圣	jin sheng	193
+金丝猴	jin si hou	119
+金皖烟	jin wan yan	118
+金五福	jin wu fu	117
+金许昌	jin xu chang	116
+金装	jin zhuang	29
+经典	jing dian	18
+经典盖	jing dian gai	19
+经典皖烟	jing dian wan yan	125
+精品	jing pin	124
+精品翻盖	jing pin fan gai	36
+九州腾龙	jiu zhou teng long	114
+蓝翻盖	lan fan gai	21
+蓝卡	lan ka	113
+蓝双透	lan shuang tou	112
+蓝天	lan tian	111
+礼宾	li bin	110
+利群	li qun	192
+力士	li shi	109
+刘三姐	liu san jie	108
+龙凤	long feng	107
+龙凤呈祥	long feng cheng xiang	1
+庐山	lu shan	191
+论道	lun dao	7
+满堂红	man tang hong	106
+满天星	man tian xing	105
+美登	mei deng	104
+牡丹	mu dan	190
+南京	nan jing	103
+南洋	nan yang	102
+南洋超醇	nan yang chao chun	101
+七匹狼	qi pi lang	189
+七喜	qi xi	174
+七星	qi xing	100
+前门	qian men	188
+全包	quan bao	31
+全包装	quan bao zhuang	45
+全家福	quan jia fu	99
+全软	quan ruan	98
+全硬	quan ying	97
+人民大会堂	ren min da hui tang	173
+如意	ru yi	27
+软盒	ruan he	96
+软红	ruan hong	95
+软红山茶	ruan hong shan cha	41
+软娇子	ruan jiao zi	16
+软精品	ruan jing pin	25
+软顺	ruan shun	94
+软特醇	ruan te chun	93
+软珍品	ruan zhen pin	92
+三塔	san ta	91
+三五	san wu	90
+时代	shi dai	89
+时代阳光	shi dai yang guang	88
+世纪风	shi ji feng	87
+石林	shi lin	86
+时尚	shi shang	85
+石狮	shi shi	187
+狮微型	shi wei xing	13
+双色红	shuang se hong	84
+双透	shuang tou	83
+双喜	shuang xi	186
+顺全包装	shun quan bao zhuang	39
+顺软盒	shun ruan he	82
+苏烟	su yan	185
+桫椤	suo luo	81
+特醇	te chun	80
+特制	te zhi	79
+特制翻盖	te zhi fan gai	35
+特制珍品	te zhi zhen pin	32
+天地至尊	tian di zhi zun	50
+天下秀	tian xia xiu	184
+万宝路	wan bao lu	78
+皖烟	wan yan	172
+威斯	wei si	23
+五牛	wu niu	183
+五台山	wu tai shan	77
+五一	wu yi	6
+喜来宝	xi lai bao	73
+喜庆软盒	xi qing ruan he	64
+厦门	xia men	171
+香格里拉	xiang ge li la	76
+香梅	xiang mei	75
+小熊猫	xiao xiong mao	74
+新版	xin ban	72
+新时代	xin shi dai	70
+新势力	xin shi li	69
+新特	xin te	68
+新制皖烟	xin zhi wan yan	67
+幸福篇	xing fu pian	71
+熊猫	xiong mao	66
+雄狮	xiong shi	65
+许昌	xu chang	63
+雪莲	xue lian	170
+雪莲王	xue lian wang	169
+雅香	ya xiang	60
+阳光	yang guang	62
+阳光骄子	yang guang jiao zi	61
+一品黄山	yi pin huang shan	182
+一品梅	yi pin mei	157
+乙全包装	yi quan bao zhuang	28
+壹枝笔	yi zhi bi	156
+银河之光	yin he zhi guang	54
+银时尚	yin shi shang	20
+印象翻盖	yin xiang fan gai	44
+银硬盒	yin ying he	53
+硬春	ying chun	59
+硬盒	ying he	58
+硬红	ying hong	57
+硬金砂	ying jin sha	56
+迎客松	ying ke song	168
+英伦奶香	ying lun nai xiang	55
+硬珍品	ying zhen pin	47
+玉溪	yu xi	155
+粤软盒	yue ruan he	52
+云烟	yun yan	181
+枣红	zao hong	51
+真龙	zhen long	17
+真龙娇子	zhen long jiao zi	15
+中华	zhong hua	46
+中南海	zhong nan hai	154
+紫翻盖	zi fan gai	38
+钻石	zuan shi	167

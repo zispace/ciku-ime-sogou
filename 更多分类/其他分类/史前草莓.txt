@@ -1,0 +1,59 @@
+# 词库名称: 史前草莓
+# 词库分类: 其他
+# 词库描述: 史前大草莓出品,翻版必究
+# 词条样例: 果壳部落、陈炯、王超楠、新龙城、丢失
+# 解析词数: 52
+# 解析异常: 0
+
+比邻	bi lin	17
+饽饽网	bo bo wang	12
+菠萝	bo luo	49
+菠萝波罗蜜	bo luo bo luo mi	48
+布袋网	bu dai wang	10
+布袋熊	bu dai xiong	9
+策划	ce hua	20
+陈炯	chen jiong	46
+丢失	diu shi	36
+耳机	er ji	24
+疯玩	feng wan	16
+服务	fu wu	21
+改名	gai ming	39
+公司项目改名	gong si xiang mu gai ming	18
+广东	guang dong	47
+果壳部落	guo ke bu luo	50
+好贵	hao gui	23
+换工作	huan gong zuo	31
+回龙观	hui long guan	40
+婚姻	hun yin	29
+结婚	jie hun	34
+客服	ke fu	19
+裤兜	ku dou	15
+老婆	lao po	2
+刘丹丹	liu dan dan	3
+失而复得	shi er fu de	35
+史前大草莓	shi qian da cao mei	52
+四十大盗	si shi da dao	8
+腾讯	teng xun	30
+推广	tui guang	26
+王超楠	wang chao nan	45
+伟库	wei ku	4
+蚊子	wen zi	43
+无敌小草莓	wu di xiao cao mei	51
+细胞	xi bao	42
+媳妇	xi fu	1
+下载	xia zai	32
+相册	xiang ce	28
+小虎	xiao hu	44
+解语花可以懂的话中风情的花朵	xie yu hua ke yi dong de hua zhong feng qing de hua duo	13
+新龙城	xin long cheng	41
+信用卡	xin yong ka	38
+萱草堂令人忘忧的一种草	xuan cao tang ling ren wang you de yi zhong cao	14
+洋葱网	yang cong wang	6
+摇滚	yao gun	25
+用友	yong you	5
+在线也疯狂	zai xian ye feng kuang	11
+增加	zeng jia	22
+掌上通	zhang shang tong	7
+找歌	zhao ge	33
+注册	zhu ce	27
+字母	zi mu	37

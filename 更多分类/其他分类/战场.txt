@@ -1,0 +1,147 @@
+# 词库名称: 战场
+# 词库分类: 其它
+# 词库描述: 很多年以前的网游,是由亚联公司代理的.分为阿瑞登和爱芬两个国家...
+# 词条样例: 阿瑞登、黑铠、梅林铠、史莱姆、双头巨人、国战
+# 解析词数: 140
+# 解析异常: 0
+
+阿巴丹	a ba dan	111
+阿瑞登	a rui deng	140
+爱芬	ai fen	139
+暗黑之云	an hei zhi yun	56
+暴雪	bao xue	45
+必杀	bi sha	30
+冰刀	bing dao	132
+冰风暴	bing feng bao	63
+冰风怒吼	bing feng nu hou	59
+冰风之吻	bing feng zhi wen	72
+冰结螺旋	bing jie luo xuan	64
+冰元素	bing yuan su	26
+超巨	chao ju	138
+超巨剑	chao ju jian	137
+超绿	chao lv	35
+地虫怒吼	di chong nu hou	58
+地迷	di mi	125
+地狱犬	di yu quan	104
+地狱爪	di yu zhao	112
+地震	di zhen	42
+电击箭	dian ji jian	79
+定身咒	ding shen zhou	89
+独眼	du yan	106
+独眼巨人	du yan ju ren	105
+毒云	du yun	71
+恶魔	e mo	110
+封魔咒	feng mo zhou	47
+封言钉	feng yan ding	60
+封言诫	feng yan jie	54
+封言针	feng yan zhen	75
+复活	fu huo	44
+隔空取物	ge kong qu wu	88
+工会	gong hui	102
+古大	gu da	13
+古文明	gu wen ming	28
+古小	gu xiao	12
+国战	guo zhan	126
+黑刀	hei dao	17
+黑点卷	hei dian juan	10
+黑铠	hei kai	135
+黑杖	hei zhang	116
+回传术	hui chuan shu	96
+回魔	hui mo	22
+火球术	huo qiu shu	93
+极冰地狱	ji bing di yu	53
+角盔	jiao kui	117
+焦热地狱	jiao re di yu	61
+解除魔法	jie chu mo fa	50
+解我	jie wo	1
+精血吞蚀	jing xue tun shi	97
+剧毒之牙	ju du zhi ya	67
+绝对魔法防御	jue dui mo fa fang yu	57
+开梅	kai mei	4
+开圣	kai sheng	3
+狂暴攻击	kuang bao gong ji	69
+狂雷	kuang lei	68
+雷击术	lei ji shu	74
+雷之怒	lei zhi nu	65
+链马	lian ma	119
+疗毒术	liao du shu	80
+烈焰冲击	lie yan chong ji	86
+烈焰之牢	lie yan zhi lao	77
+流星攻击	liu xing gong ji	49
+梅杜沙	mei du sha	27
+梅盾	mei dun	15
+梅铠	mei kai	16
+梅林	mei lin	134
+梅林盾	mei lin dun	14
+梅林铠	mei lin kai	133
+梅前	mei qian	2
+梅石	mei shi	20
+梦幻冲击	meng huan chong ji	46
+秘银块	mi yin kuai	8
+秘银石	mi yin shi	9
+魔法弹	mo fa dan	98
+魔法抵抗	mo fa di kang	40
+魔法飞弹	mo fa fei dan	48
+魔法护盾	mo fa hu dun	95
+魔法护甲	mo fa hu jia	73
+魔法箭	mo fa jian	101
+魔结界	mo jie jie	83
+魔抗	mo kang	39
+魔能爆裂	mo neng bao lie	70
+魔能冲击	mo neng chong ji	62
+魔吸	mo xi	25
+魔震波	mo zhen bo	78
+魔之陷	mo zhi xian	66
+怒火燎原	nu huo liao yuan	76
+怒雷狂击	nu lei kuang ji	41
+胖子	pang zi	108
+皮甲	pi jia	121
+强绿	qiang lv	36
+区域混乱	qu yu hun luan	43
+锐利	rui li	29
+撒克逊	sa ke xun	37
+撒克逊战斧	sa ke xun zhan fu	38
+杀虫	sha chong	5
+杀爪	sha zhao	6
+山丘巨人	shan qiu ju ren	107
+神者之光	shen zhe zhi guang	87
+神之怒	shen zhi nu	51
+圣结界	sheng jie jie	90
+圣疗之光	sheng liao zhi guang	92
+圣石	sheng shi	21
+圣堂	sheng tang	115
+圣堂之剑	sheng tang zhi jian	114
+圣堂之杖	sheng tang zhi zhang	113
+圣者之刀	sheng zhe zhi dao	34
+圣者之斧	sheng zhe zhi fu	33
+圣者之石	sheng zhe zhi shi	131
+圣者之双刃剑	sheng zhe zhi shuang ren jian	32
+尸腐之云	shi fu zhi yun	52
+史莱姆	shi lai mu	130
+史塔克	shi ta ke	127
+石像鬼	shi xiang gui	19
+市政大厅	shi zheng da ting	103
+双头	shuang tou	129
+双头巨人	shuang tou ju ren	128
+锁子甲	suo zi jia	120
+塔盾	ta dun	123
+塔三	ta san	124
+苔怪	tai guai	109
+物防	wu fang	24
+物吸	wu xi	23
+献祭之石	xian ji zhi shi	11
+小圆盾	xiao yuan dun	122
+血色冲击波	xue se chong ji bo	55
+焰形剑	yan xing jian	136
+妖缚咒	yao fu zhou	81
+翼盔	yi kui	118
+银块	yin kuai	7
+隐身术	yin shen shu	84
+英雄套	ying xiong tao	18
+勇者之光	yong zhe zhi guang	91
+赞颂之光	zan song zhi guang	94
+斩魔剑	zhan mo jian	31
+召唤生物	zhao huan sheng wu	85
+侦测隐形	zhen ce yin xing	82
+治愈之光	zhi yu zhi guang	100
+制造食物	zhi zao shi wu	99

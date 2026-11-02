@@ -1,0 +1,105 @@
+# 词库名称: 保险公司
+# 词库分类: 其他
+# 词库描述: 保险公司-蔡京晶制作 QQ:580648 TEL:13886676112 Email:admin@520012.cn http://www.520012.cn
+# 词条样例: 长城人寿保险股份有限公司、泰康人寿保险股份有限公司、华夏人寿保险股份有限公司、合众人寿保险股份有限公司
+# 解析词数: 98
+# 解析异常: 0
+
+爱和谊保险公司	ai he yi bao xian gong si	34
+安邦财产保险股份有限公司	an bang cai chan bao xian gu fen you xian gong si	46
+安诚财产保险股份有限公司	an cheng cai chan bao xian gu fen you xian gong si	47
+安华农业保险股份有限公司	an hua nong ye bao xian gu fen you xian gong si	19
+安联保险公司	an lian bao xian gong si	36
+安信农业保险股份有限公司	an xin nong ye bao xian gu fen you xian gong si	20
+渤海财产保险股份有限公司	bo hai cai chan bao xian gu fen you xian gong si	52
+长城人寿保险股份有限公司	chang cheng ren shou bao xian gu fen you xian gong si	83
+长江养老保险股份有限公司	chang jiang yang lao bao xian gu fen you xian gong si	25
+大众保险股份有限公司	da zhong bao xian gu fen you xian gong si	51
+东方人寿保险股份有限公司	dong fang ren shou bao xian gu fen you xian gong si	90
+东京海上火灾保险株式会社	dong jing hai shang huo zai bao xian zhu shi hui she	42
+都邦财产保险股份有限公司	dou bang cai chan bao xian gu fen you xian gong si	45
+法国安盟保险公司	fa guo an meng bao xian gong si	29
+丰泰保险有限公司	feng tai bao xian you xian gong si	41
+光大永明人寿保险有限公司	guang da yong ming ren shou bao xian you xian gong si	74
+广电日生人寿保险有限公司	guang dian ri sheng ren shou bao xian you xian gong si	68
+海尔纽约人寿保险有限公司	hai er niu yue ren shou bao xian you xian gong si	72
+海康人寿保险有限公司	hai kang ren shou bao xian you xian gong si	70
+韩国三星火灾海上保险有限公司	han guo san xing huo zai hai shang bao xian you xian gong si	37
+合众人寿保险股份有限公司	he zhong ren shou bao xian gu fen you xian gong si	89
+恒安标准人寿保险有限公司	heng an biao zhun ren shou bao xian you xian gong si	67
+恒康天安人寿保险有限公司	heng kang tian an ren shou bao xian you xian gong si	76
+华安财产保险股份有限公司	hua an cai chan bao xian gu fen you xian gong si	50
+华泰财产保险股份有限公司	hua tai cai chan bao xian gu fen you xian gong si	54
+华泰资产管理有限公司	hua tai zi chan guan li you xian gong si	1
+华夏人寿保险股份有限公司	hua xia ren shou bao xian gu fen you xian gong si	84
+皇家太阳联合保险公司	huang jia tai yang lian he bao xian gong si	40
+嘉禾人寿保险股份有限公司	jia he ren shou bao xian gu fen you xian gong si	86
+金盛人寿保险有限公司	jin sheng ren shou bao xian you xian gong si	79
+科隆再保险有限公司	ke long zai bao xian you xian gong si	11
+昆仑健康保险股份有限公司	kun lun jian kang bao xian gu fen you xian gong si	21
+利宝保险有限公司	li bao bao xian you xian gong si	35
+联泰大都会人寿保险有限公司	lian tai da du hui ren shou bao xian you xian gong si	64
+美国联邦保险公司上海分公司	mei guo lian bang bao xian gong si shang hai fen gong si	32
+美国联邦保险股份有限公司	mei guo lian bang bao xian gu fen you xian gong si	39
+美国友邦保险有限公司	mei guo you bang bao xian you xian gong si	63
+美亚保险公司	mei ya bao xian gong si	43
+慕尼黑再保险公司	mu ni hei zai bao xian gong si	13
+平安养老保险股份有限公司	ping an yang lao bao xian gu fen you xian gong si	23
+日本财产保险公司大连分公司	ri ben cai chan bao xian gong si da lian fen gong si	33
+瑞福德健康保险股份有限公司	rui fu de jian kang bao xian gu fen you xian gong si	26
+瑞士再保险公司	rui shi zai bao xian gong si	12
+瑞泰人寿保险有限公司	rui tai ren shou bao xian you xian gong si	66
+三井住友海上火灾保险公司	san jing zhu you hai shang huo zai bao xian gong si	38
+生命人寿保险股份有限公司	sheng ming ren shou bao xian gu fen you xian gong si	91
+首创安泰人寿保险有限公司	shou chuang an tai ren shou bao xian you xian gong si	73
+泰康人寿保险股份有限公司	tai kang ren shou bao xian gu fen you xian gong si	92
+太平保险有限公司	tai ping bao xian you xian gong si	60
+太平人寿保险有限公司	tai ping ren shou bao xian you xian gong si	96
+太平洋安泰人寿保险有限公司	tai ping yang an tai ren shou bao xian you xian gong si	81
+太平养老保险股份有限公司	tai ping yang lao bao xian gu fen you xian gong si	24
+天安保险股份有限公司	tian an bao xian gu fen you xian gong si	53
+天平汽车保险股份有限公司	tian ping qi che bao xian gu fen you xian gong si	28
+现代财产保险有限公司	xian dai cai chan bao xian you xian gong si	30
+香港民安保险有限公司	xiang gang min an bao xian you xian gong si	44
+信诚人寿保险有限公司	xin cheng ren shou bao xian you xian gong si	77
+新华人寿保险股份有限公司	xin hua ren shou bao xian gu fen you xian gong si	93
+幸福人寿保险股份有限公司	xing fu ren shou bao xian gu fen you xian gong si	87
+阳光农业相互保险公司	yang guang nong ye xiang hu bao xian gong si	18
+英大泰和人寿保险股份有限公司	ying da tai he ren shou bao xian gu fen you xian gong si	88
+永安财产保险股份有限公司	yong an cai chan bao xian gu fen you xian gong si	49
+永诚财产保险股份有限公司	yong cheng cai chan bao xian gu fen you xian gong si	48
+招商信诺人寿保险有限公司	zhao shang xin nuo ren shou bao xian you xian gong si	69
+正德人寿保险股份有限公司	zheng de ren shou bao xian gu fen you xian gong si	82
+中保康联人寿保险有限公司	zhong bao kang lian ren shou bao xian you xian gong si	78
+中德安联人寿保险有限公司	zhong de an lian ren shou bao xian you xian gong si	80
+中国保险控股有限公司	zhong guo bao xian kong gu you xian gong si	4
+中国财产再保险股份有限公司	zhong guo cai chan zai bao xian gu fen you xian gong si	14
+中国出口信用保险公司	zhong guo chu kou xin yong bao xian gong si	16
+中国大地财产保险股份有限公司	zhong guo da di cai chan bao xian gu fen you xian gong si	17
+中国平安保险集团股份有限公司	zhong guo ping an bao xian ji tuan gu fen you xian gong si	2
+中国平安财产保险股份有限公司	zhong guo ping an cai chan bao xian gu fen you xian gong si	55
+中国平安人寿保险股份有限公司	zhong guo ping an ren shou bao xian gu fen you xian gong si	94
+中国人保控股公司	zhong guo ren bao kong gu gong si	10
+中国人保资产管理有限公司	zhong guo ren bao zi chan guan li you xian gong si	9
+中国人民财产保险股份有限公司	zhong guo ren min cai chan bao xian gu fen you xian gong si	61
+中国人民健康保险股份有限公司	zhong guo ren min jian kang bao xian gu fen you xian gong si	27
+中国人民人寿保险股份有限公司	zhong guo ren min ren shou bao xian gu fen you xian gong si	97
+中国人寿保险股份有限公司	zhong guo ren shou bao xian gu fen you xian gong si	98
+中国人寿保险集团公司	zhong guo ren shou bao xian ji tuan gong si	8
+中国人寿财产保险股份有限公司	zhong guo ren shou cai chan bao xian gu fen you xian gong si	59
+中国人寿养老保险股份有限公司	zhong guo ren shou yang lao bao xian gu fen you xian gong si	22
+中国人寿再保险股份有限公司	zhong guo ren shou zai bao xian gu fen you xian gong si	15
+中国人寿资产管理公司	zhong guo ren shou zi chan guan li gong si	7
+中国太平洋保险集团有限公司	zhong guo tai ping yang bao xian ji tuan you xian gong si	3
+中国太平洋财产保险股份有限公司	zhong guo tai ping yang cai chan bao xian gu fen you xian gong si	56
+中国太平洋人寿保险股份有限公司	zhong guo tai ping yang ren shou bao xian gu fen you xian gong si	95
+中国再保险集团公司	zhong guo zai bao xian ji tuan gong si	6
+中航三星人寿保险有限公司	zhong hang san xing ren shou bao xian you xian gong si	62
+中宏人寿保险有限公司	zhong hong ren shou bao xian you xian gong si	85
+中华联合财产保险公司	zhong hua lian he cai chan bao xian gong si	58
+中美大都会人寿保险有限公司	zhong mei da du hui ren shou bao xian you xian gong si	65
+中意财产保险有限公司	zhong yi cai chan bao xian you xian gong si	31
+中意人寿保险有限公司	zhong yi ren shou bao xian you xian gong si	75
+中银保险有限公司	zhong yin bao xian you xian gong si	57
+中英人寿保险有限公司	zhong ying ren shou bao xian you xian gong si	71
+中再资产管理股份有限公司	zhong zai zi chan guan li gu fen you xian gong si	5

@@ -1,0 +1,73 @@
+# 词库名称: 头部描写词汇
+# 词库分类: 其他
+# 词库描述: 头部描写词汇
+# 词条样例: 头颅、华颠、天庭、囱门、额角
+# 解析词数: 66
+# 解析异常: 0
+
+白首	bai shou	61
+白头	bai tou	60
+垂体	chui ti	33
+囱门	cong men	50
+大脑	da nao	30
+大脑皮层	da nao pi ceng	2
+大脑皮质	da nao pi zhi	1
+大头	da tou	42
+顶门儿	ding men er	24
+额角	e jiao	49
+额头	e tou	55
+肥头大耳	fei tou da er	6
+光头	guang tou	44
+皓首	hao shou	59
+和尚头	he shang tou	19
+后脑	hou nao	34
+后脑海	hou nao hai	17
+后脑勺儿	hou nao shao er	7
+后脑勺子	hou nao shao zi	8
+华颠	hua dian	57
+华首	hua shou	58
+宽额头	kuan e tou	20
+癞痢头	la li tou	18
+颅脑	lu nao	36
+脑袋	nao dai	64
+脑袋瓜子	nao dai gua zi	10
+脑瓜	nao gua	45
+脑瓜儿	nao gua er	26
+脑瓜子	nao gua zi	27
+脑壳	nao ke	63
+脑颅	nao lu	35
+脑门	nao men	46
+脑门子	nao men zi	25
+脑上体	nao shang ti	16
+脑勺儿	nao shao er	23
+脑髓	nao sui	37
+脑下垂体	nao xia chui ti	3
+脑子	nao zi	38
+皮层	pi ceng	32
+皮质	pi zhi	31
+前额	qian e	56
+首级	shou ji	62
+瘦头	shou tou	41
+瘦头猴腮	shou tou hou sai	5
+松果体	song guo ti	14
+松果腺	song guo xian	15
+天灵盖	tian ling gai	22
+天门	tian men	53
+天庭	tian ting	54
+头部描写词	tou bu miao xie ci	66
+头顶	tou ding	52
+头颅	tou lu	65
+头皮屑	tou pi xie	13
+头囟儿	tou xin er	21
+秃顶	tu ding	51
+秃头	tu tou	43
+下巴颏	xia ba ke	12
+小脑	xiao nao	28
+小头	xiao tou	40
+囟门	xin men	47
+囟脑门儿	xin nao men er	9
+印堂	yin tang	48
+圆溜溜	yuan liu liu	11
+獐头	zhang tou	39
+獐头鼠目	zhang tou shu mu	4
+中脑	zhong nao	29

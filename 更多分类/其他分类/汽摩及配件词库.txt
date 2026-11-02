@@ -1,0 +1,94 @@
+# 词库名称: 汽摩及配件词库
+# 词库分类: 其他
+# 词库描述: 汽摩及配件词库
+# 词条样例: 货车、商用车、均衡器、吸污车、靠垫
+# 解析词数: 87
+# 解析异常: 0
+
+安全凸面镜	an quan tu mian jing	43
+保温车	bao wen che	70
+抱枕	bao zhen	68
+备胎罩	bei tai zhao	64
+变速器	bian su qi	57
+彩贴	cai tie	62
+差速器	cha su qi	54
+车牌架	che pai jia	41
+车载显示器	che zai xian shi qi	79
+车载影碟机	che zai ying die ji	82
+齿圈	chi quan	4
+充气泵	chong qi beng	51
+催化器	cui hua qi	1
+大灯	da deng	38
+打蜡机	da la ji	49
+电视接收器	dian shi jie shou qi	78
+反光材料	fan guang cai liao	44
+飞轮	fei lun	5
+分动器	fen dong qi	58
+风扇	feng shan	12
+工具套件	gong ju tao jian	48
+工作灯	gong zuo deng	30
+货车	huo che	86
+活塞	huo sai	24
+活塞环	huo sai huan	23
+活塞销	huo sai xiao	22
+减速器	jian su qi	59
+检修灯	jian xiu deng	29
+角灯	jiao deng	35
+脚垫	jiao dian	67
+解码器	jie ma qi	81
+均衡器	jun heng qi	80
+卡带机	ka dai ji	83
+靠垫	kao dian	69
+客车	ke che	87
+垃圾车	la ji che	75
+离合器	li he qi	60
+连杆	lian gan	17
+连杆瓦	lian gan wa	14
+摩托车	mo tuo che	45
+喷洒车	pen sa che	74
+汽车玻璃	qi che bo li	42
+汽车喇叭	qi che la ba	77
+汽车消声器	qi che xiao sheng qi	3
+气门	qi men	10
+千斤顶	qian jin ding	50
+牵引车	qian yin che	85
+前照灯	qian zhao deng	37
+清扫车	qing sao che	76
+晴雨挡	qing yu dang	61
+取力器	qu li qi	56
+曲轴	qu zhou	15
+散热器	san re qi	11
+刹车灯	sha che deng	31
+刹车盘	sha che pan	52
+刹车蹄	sha che ti	53
+商用车	shang yong che	84
+水泵	shui beng	13
+水箱	shui xiang	18
+胎压计	tai ya ji	47
+弹簧	tan huang	7
+贴膜	tie mo	63
+挺柱	ting zhu	9
+同步器	tong bu qi	55
+凸轮	tu lun	16
+推杆	tui gan	8
+拖车绳	tuo che sheng	46
+尾灯	wei deng	34
+雾灯	wu deng	33
+吸污车	xi wu che	71
+消防车	xiao fang che	72
+液罐车	ye guan che	73
+仪表灯	yi biao deng	32
+油泵	you beng	21
+油封	you feng	6
+油箱	you xiang	19
+油嘴	you zui	20
+雨刮器轮胎	yu gua qi lun tai	39
+增压器	zeng ya qi	2
+助力泵	zhu li beng	26
+助力器	zhu li qi	27
+转向灯	zhuan xiang deng	36
+转向节	zhuan xiang jie	25
+转向盘	zhuan xiang pan	28
+座垫	zuo dian	66
+座套	zuo tao	65
+座椅	zuo yi	40

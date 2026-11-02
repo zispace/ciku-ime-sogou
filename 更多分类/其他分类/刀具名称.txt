@@ -1,0 +1,65 @@
+# 词库名称: 刀具名称
+# 词库分类: 其他
+# 词库描述: 刀具名称，专人使用，不推荐其他人下载。
+# 词条样例: 套刀、木座、叉子、全柄、半柄
+# 解析词数: 58
+# 解析异常: 0
+
+半柄	ban bing	18
+半实心木座	ban shi xin mu zuo	29
+菜板	cai ban	35
+菜刀	cai dao	57
+彩盒	cai he	46
+餐刀	can dao	6
+叉子	cha zi	22
+厨房套刀	chu fang tao dao	38
+厨师刀	chu shi dao	55
+大牙刀	da ya dao	49
+刀座	dao zuo	47
+电木柄	dian mu bing	1
+电蚀印	dian shi yin	8
+冻肉刀	dong rou dao	53
+钢印	gang yin	0
+钩尾柄	gou wei bing	15
+骨刀	gu dao	56
+假全柄	jia quan bing	17
+剪刀	jian dao	41
+镜光	jing guang	20
+开罐器	kai guan qi	36
+砍骨刀	kan gu dao	40
+空心木座	kong xin mu zuo	31
+烙印	lao yin	10
+面包刀	mian bao dao	45
+磨刀棒	mo dao bang	42
+木柄	mu bing	11
+木菜板	mu cai ban	34
+木座	mu zuo	48
+牛扒刀	niu pa dao	25
+披覆柄	pi fu bing	13
+枪托柄	qiang tuo bing	14
+全柄	quan bing	19
+绒托	rong tuo	26
+肉片刀	rou pian dao	23
+砂光	sha guang	21
+实心木座	shi xin mu zuo	30
+水果刀	shui guo dao	51
+丝印	si yin	9
+松木	song mu	32
+松木刀座	song mu dao zuo	5
+塑料柄	su liao bing	3
+塑料菜板	su liao cai ban	33
+塑料刀座	su liao dao zuo	28
+塑料座	su liao zuo	27
+套刀	tao dao	58
+屠刀	tu dao	24
+万用刀	wan yong dao	43
+西瓜刀	xi gua dao	52
+虾头刀	xia tou dao	37
+橡木刀座	xiang mu dao zuo	4
+橡塑柄	xiang su bing	12
+小刀	xiao dao	50
+小骨刀	xiao gu dao	44
+牙刀	ya dao	54
+鱼尾柄	yu wei bing	16
+斩骨刀	zhan gu dao	39
+芝士刀	zhi shi dao	7

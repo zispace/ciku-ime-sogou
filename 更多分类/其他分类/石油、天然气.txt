@@ -1,0 +1,57 @@
+# 词库名称: 石油、天然气
+# 词库分类: 其他
+# 词库描述: 石油、天然气行业
+# 词条样例: 录井、钻井、计温、分离器
+# 解析词数: 50
+# 解析异常: 0
+
+白云石	bai yun shi	12
+白云岩	bai yun yan	13
+边水	bian shui	23
+槽模	cao mo	16
+冲积扇	chong ji shan	2
+地层水	di ceng shui	24
+底水	di shui	22
+鲕粒	er li	14
+分离器	fen li qi	42
+高含硫	gao han liu	28
+高级孔板阀	gao ji kong ban fa	32
+沟模	gou mo	18
+贯眼	guan yan	48
+缓冲罐	huan chong guan	25
+基底	ji di	7
+计温	ji wen	34
+假色	jia se	21
+井眼	jing yan	38
+井站	jing zhan	43
+聚结器	ju jie qi	41
+孔板	kong ban	33
+雷口坡	lei kou po	3
+录井	lu jing	49
+茅口	mao kou	4
+内碎屑	nei sui xie	8
+泥裂	ni lie	6
+泡排	pao pai	31
+栖霞组	qi xia zu	5
+输压	shu ya	35
+水套炉	shui tao lu	44
+套压	tao ya	36
+团块	tuan kuai	9
+脱水站	tuo shui zhan	29
+吸收塔	xi shou ta	27
+心滩	xin tan	1
+盐岩	yan yan	11
+油压	you ya	37
+造壁	zao bi	45
+增压站	zeng ya zhan	30
+正长石	zheng chang shi	10
+重沸器	zhong fei qi	26
+重荷模	zhong he mo	19
+注水	zhu shui	39
+浊积岩	zhuo ji yan	17
+浊流	zhuo liu	15
+自色	zi se	20
+阻火器	zu huo qi	40
+钻井	zuan jing	50
+钻具	zuan ju	46
+钻铤	zuan ting	47

@@ -1,0 +1,89 @@
+# 词库名称: 蚂蚁种类
+# 词库分类: 其他
+# 词库描述: 蚂蚁种类
+# 词条样例: 黄猄蚁、掘穴蚁、红巨首蚁、湖南细蚁、贾氏原蚁
+# 解析词数: 82
+# 解析异常: 0
+
+哀弓背蚁	ai gong bei yi	73
+北京凹头蚁	bei jing ao tou yi	52
+贝卡氏盘腹蚁	bei ka shi pan fu yi	16
+扁平虹臭蚁	bian ping hong chou yi	51
+槽节粗角猛蚁	cao jie cu jiao meng yi	15
+刺猛蚁	ci meng yi	82
+粗钩锰蚁	cu gou meng yi	72
+大阪举腹蚁	da ban ju fu yi	49
+戴氏穴臭蚁	dai shi xue chou yi	48
+东方植食行军蚁	dong fang zhi shi xing jun yi	5
+二色盾胸切叶蚁	er se dun xiong qie ye yi	4
+二针蚁	er zhen yi	81
+费氏中盲猛蚁	fei shi zhong mang meng yi	14
+富川双节行军蚁	fu chuan shuang jie xing jun yi	3
+弓背蚁	gong bei yi	80
+古翅山旺蚁	gu chi shan wang yi	47
+光腿刺切叶蚁	guang tui ci qie ye yi	13
+豪氏短角蚁	hao shi duan jiao yi	46
+褐臭蚁	he chou yi	79
+黑腹臭蚁	hei fu chou yi	71
+黑褐举腹蚁	hei he ju fu yi	45
+黑头酸臭蚁	hei tou suan chou yi	44
+黑细长蚁	hei xi chang yi	70
+横纹齿猛蚁	heng wen chi meng yi	43
+红黑细长蚁	hong hei xi chang yi	42
+红巨首蚁	hong ju shou yi	69
+红曲颊锰蚁	hong qu jia meng yi	41
+红头弓背蚁	hong tou gong bei yi	40
+红足穴猛蚁	hong zu xue meng yi	39
+湖南细蚁	hu nan xi yi	68
+黄猄蚁	huang jing yi	78
+黄足短猛蚁	huang zu duan meng yi	38
+贾氏火蚁	jia shi huo yi	67
+贾氏原蚁	jia shi yuan yi	66
+江华弓背蚁	jiang hua gong bei yi	37
+结刺蚁	jie ci yi	77
+聚纹双	ju wen shuang	76
+掘穴蚁	jue xue yi	75
+宽结大头蚁	kuan jie da tou yi	36
+粒沟切叶蚁	li gou qie ye yi	34
+里氏钩猛蚁	li shi gou meng yi	35
+亮红大头蚁	liang hong da tou yi	33
+猎镰猛蚁	lie lian meng yi	65
+刘氏瘤颚蚁	liu shi liu e yi	32
+裸心结蚁	luo xin jie yi	64
+玛氏举腹蚁	ma shi ju fu yi	31
+梅氏多刺蚁	mei shi duo ci yi	30
+蒙古原蚁	meng gu yuan yi	63
+缅甸细猛蚁	mian dian xi meng yi	29
+尼科巴弓背蚁	ni ke ba gong bei yi	12
+拟色腹弓背蚁	ni se fu gong bei yi	11
+皮氏大头蚁	pi shi da tou yi	28
+钳弓背蚁	qian gong bei yi	62
+全异巨首蚁	quan yi ju shou yi	27
+热带火蚁	re dai huo yi	61
+日本弓背蚁	ri ben gong bei yi	26
+日本黑褐蚁	ri ben hei he yi	25
+入侵红火蚁	ru qin hong huo yi	24
+山大齿猛蚁	shan da chi meng yi	23
+邵氏塔蚁	shao shi ta yi	60
+史氏盘腹蚁	shi shi pan fu yi	22
+石狩红蚁	shi shou hong yi	59
+双齿多刺蚁	shuang chi duo ci yi	21
+双隆骨铺道蚁	shuang long gu pu dao yi	10
+双色曲颊猛蚁	shuang se qu jia meng yi	9
+沃尔什氏铺道蚁	wo er shi shi pu dao yi	2
+渥曼尼弓背蚁	wo man ni gong bei yi	6
+污黄拟毛蚁	wu huang ni mao yi	20
+西伯利亚臭蚁	xi bo li ya chou yi	8
+西氏钝蚁	xi shi dun yi	58
+细胸蚁	xi xiong yi	74
+细足捷蚁	xi zu jie yi	57
+小家蚁	xiao jia yi	53
+叶形多刺蚁	ye xing duo ci yi	19
+伊大头蚁	yi da tou yi	56
+长角立毛蚁	zhang jiao li mao yi	50
+针毛收获蚁	zhen mao shou huo yi	18
+中华红蚁	zhong hua hong yi	55
+中华曲颊猛蚁	zhong hua qu jia meng yi	7
+中华四节大头蚁	zhong hua si jie da tou yi	1
+中华小家蚁	zhong hua xiao jia yi	17
+佐村悍蚁	zuo cun han yi	54

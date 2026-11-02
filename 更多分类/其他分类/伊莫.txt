@@ -1,0 +1,137 @@
+# 词库名称: 伊莫
+# 词库分类: 其他
+# 词库描述: 伊莫游戏词库
+# 词条样例: 狼斗士、长号鸥、莲顶鱼、莹冰龙、莲冠龙、蓬蓬羊
+# 解析词数: 130
+# 解析异常: 0
+
+艾德尔大陆	ai de er da lu	68
+爆燃拳套	bao ran quan tao	15
+暴睡熊	bao shui xiong	70
+贝壳星	bei ke xing	84
+冰骨崽	bing gu zai	93
+冰刃狼	bing ren lang	92
+采蜜鸟	cai mi niao	97
+长号鸥	chang hao ou	122
+潮花岸	chao hua an	54
+超级立方	chao ji li fang	47
+乘风而起地宫	cheng feng er qi di gong	51
+初生之火	chu sheng zhi huo	50
+春之草籽	chun zhi cao zi	8
+刺剑玫	ci jian mei	101
+淬刃螳螂	cui ren tang lang	94
+大白球	da bai qiu	41
+大耳蝠	da er fu	104
+大眼盔	da yan kui	76
+丹岩高地	dan yan gao di	58
+地脉精华	di mai jing hua	22
+焚火狼	fen huo lang	129
+孵蛋机	fu dan ji	16
+伏击披风	fu ji pi feng	14
+冠军立方	guan jun li fang	43
+滚滚郎	gun gun lang	81
+海角丘谷	hai jiao qiu gu	57
+虹光宝珠	hong guang bao zhu	32
+虹光水晶	hong guang shui jing	30
+虹光伊莫蛋	hong guang yi mo dan	37
+鸿渊之伴	hong yuan zhi ban	4
+吼尾蜥	hou wei xi	98
+琥珀	hu po	28
+花芽蟹	hua ya xie	111
+幻焰灵	huan yan ling	107
+幻翼蝶	huan yi die	105
+辉石	hui shi	21
+回响魔典	hui xiang mo dian	13
+辉耀碎片	hui yao sui pian	29
+疾雷耶	ji lei ye	77
+极速立方	ji su li fang	45
+晶壳蟹	jing ke xie	109
+晶露	jing lu	24
+鲸落浅滩	jing luo qian tan	61
+究极立方	jiu ji li fang	46
+口哨鸥	kou shao ou	124
+盔面龙	kui mian long	73
+盔卫	kui wei	74
+盔勇士	kui yong shi	75
+拉拉蛋	la la dan	99
+狼斗士	lang dou shi	128
+狼牙岭	lang ya ling	60
+雷光貂	lei guang diao	89
+莲顶鱼	lian ding yu	121
+莲冠龙	lian guan long	118
+裂变刺针	lie bian ci zhen	11
+猎心吊坠	lie xin diao zhui	12
+埋埋	mai mai	112
+玫瑰塔林	mei gui ta lin	55
+魅乐薇	mei le wei	100
+猛兽之牙	meng shou zhi ya	10
+谜立方	mi li fang	48
+迷立方	mi li fang	49
+迷雾森林	mi wu sen lin	59
+眠眠羊	mian mian yang	115
+命运骰子	ming yun tou zi	2
+摩托郎	mo tuo lang	80
+暖绒	nuan rong	5
+鸥鸣湾	ou ming wan	62
+胖胖獭	pang pang ta	86
+泡泡獭	pao pao ta	85
+蓬蓬羊	peng peng yang	116
+漂漂獭	piao piao ta	87
+潜能果实	qian neng guo shi	35
+青石台	qing shi tai	63
+熔岩暴龙	rong yan bao long	69
+闪电貂	shan dian diao	90
+闪电之森	shan dian zhi sen	65
+闪耀立方	shan yao li fang	42
+闪耀伊莫蛋	shan yao yi mo dan	38
+闪耀之彩	shan yao zhi cai	17
+试炼之证	shi lian zhi zheng	18
+霜锋狼	shuang feng lang	91
+特性果实	te xing guo shi	33
+腾云驾雾地宫	teng yun jia wu di gong	52
+体素币	ti su bi	20
+天使耶	tian shi ye	78
+顽皮鱼	wan pi yu	120
+万象源晶	wan xiang yuan jing	36
+无定型晶体	wu ding xing jing ti	23
+巫帽草	wu mao cao	113
+无上秘剂	wu shang mi ji	9
+先遣哨笛	xian qian shao di	1
+香氛鸟	xiang fen niao	96
+小号鸥	xiao hao ou	123
+小哭苞	xiao ku bao	102
+小炭犬	xiao tan quan	130
+蟹葱葱	xie cong cong	110
+新叶台地	xin ye tai di	53
+信用币	xin yong bi	19
+性格果实	xing ge guo shi	34
+星魂石	xing hun shi	3
+星乐蒂	xing le di	126
+星落林	xing luo lin	66
+星魔师	xing mo shi	125
+星骑士	xing qi shi	82
+星之尘	xing zhi chen	27
+星之晶粹	xing zhi jing cui	25
+星之砂	xing zhi sha	26
+羞羞獭	xiu xiu ta	88
+蓄能电池	xu neng dian chi	7
+雪麓草甸	xue lu cao dian	56
+炎铠龙	yan kai long	71
+岩球郎	yan qiu lang	79
+伊莫蛋	yi mo dan	40
+易形宝珠	yi xing bao zhu	31
+银盔龙	yin kui long	72
+莹冰龙	ying bing long	119
+荧粉蝶	ying fen die	106
+幽幽焰	you you yan	108
+幽爪镰	you zhao lian	95
+狱魂狼	yu hun lang	127
+鸢尾花海	yuan wei hua hai	64
+云朵羊	yun duo yang	117
+蕴灵之羽	yun ling zhi yu	6
+云上草原	yun shang cao yuan	67
+侦探蝠	zhen tan fu	103
+智多星	zhi duo xing	83
+追踪立方	zhui zong li fang	44
+卓越伊莫蛋	zhuo yue yi mo dan	39
+走调草	zou diao cao	114

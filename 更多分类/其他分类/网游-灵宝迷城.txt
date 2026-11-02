@@ -1,0 +1,71 @@
+# 词库名称: 网游-灵宝迷城
+# 词库分类: 其它
+# 词库描述: 更多《网游-灵宝迷城》信息请浏览 http://xin.766.com/
+# 词条样例: 佛跳墙、打孔、沉香降气散、兵器坊、出售
+# 解析词数: 64
+# 解析异常: 0
+
+宝石坊	bao shi fang	64
+杯具	bei ju	63
+碧雪散	bi xue san	62
+兵器坊	bing qi fang	61
+沉香降气散	chen xiang jiang qi san	60
+出售	chu shou	59
+川菜	chuan cai	58
+瓷器坊	ci qi fang	57
+打孔	da kong	56
+当归	dang gui	55
+丢弃	diu qi	54
+冬虫夏草	dong chong xia cao	53
+凤冠	feng guan	52
+佛跳墙	fo tiao qiang	51
+服饰坊	fu shi fang	50
+甘草粉蜜汤	gan cao fen mi tang	49
+甘露饮	gan lu yin	2
+宫保鸡丁	gong bao ji ding	48
+衮冕	gun mian	4
+汉服	han fu	47
+何首乌	he shou wu	46
+胡服	hu fu	45
+护身	hu shen	44
+怀表	huai biao	43
+戒指	jie zhi	42
+金器坊	jin qi fang	41
+景泰蓝工艺品	jing tai lan gong yi pin	40
+蓝罐子	lan guan zi	39
+龙虎斗	long hu dou	38
+龙袍	long pao	37
+鲁菜	lu cai	36
+帽子	mao zi	35
+美食坊	mei shi fang	34
+闽菜	min cai	33
+佩戴	pei dai	32
+披肩	pi jian	31
+青花瓷	qing hua ci	30
+清洗	qing xi	29
+上衣	shang yi	28
+麝香	she xiang	3
+麝香虎骨膏	she xiang hu gu gao	1
+升星	sheng xing	27
+手套	shou tao	26
+寿字鸭羹	shou zi ya geng	25
+水晶肴肉	shui jing yao rou	24
+苏菜	su cai	23
+唐装系列步摇	tang zhuang xi lie bu yao	22
+五彩瓷	wu cai ci	19
+武器	wu qi	20
+乌纱帽	wu sha mao	21
+洗练	xi lian	18
+下衣	xia yi	17
+项链	xiang lian	15
+镶嵌	xiang qian	16
+鞋子	xie zi	14
+修理	xiu li	13
+药材坊	yao cai fang	11
+腰带	yao dai	12
+玉器坊	yu qi fang	10
+玉叶金花	yu ye jin hua	9
+粤菜	yue cai	8
+赠送	zeng song	7
+展示	zhan shi	6
+中国四大菜系	zhong guo si da cai xi	5

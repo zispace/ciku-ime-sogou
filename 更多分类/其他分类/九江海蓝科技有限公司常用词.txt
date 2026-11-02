@@ -1,0 +1,73 @@
+# 词库名称: 九江海蓝科技有限公司常用词
+# 词库分类: 其他
+# 词库描述: 适合九江的IT公司 在进一步完善中···
+# 词条样例: 廖慧、刘朝桂、小施、乐巢酒吧、杏林、金贸大厦
+# 解析词数: 66
+# 解析异常: 0
+
+八角石	ba jiao shi	33
+餐饮管理系统	can yin guan li xi tong	25
+超人	chao ren	28
+大垅	da long	3
+大中路	da zhong lu	44
+凤舞	feng wu	37
+凤舞九天	feng wu jiu tian	38
+公婆饼	gong po bing	42
+海蓝	hai lan	21
+湖口	hu kou	2
+江北	jiang bei	31
+江桥	jiang qiao	5
+江桥农场	jiang qiao nong chang	22
+金贸大楼	jin mao da lou	52
+金贸大厦	jin mao da sha	53
+经营圣手	jing ying sheng shou	10
+经营圣手通用单机版	jing ying sheng shou tong yong dan ji ban	9
+经营圣手通用连锁版	jing ying sheng shou tong yong lian suo ban	7
+经营圣手通用网络版	jing ying sheng shou tong yong wang luo ban	8
+酒店管理系统	jiu dian guan li xi tong	24
+九江长江大桥	jiu jiang chang jiang da qiao	32
+九江海蓝	jiu jiang hai lan	20
+九江海蓝科技	jiu jiang hai lan ke ji	19
+九江海蓝科技有限公司	jiu jiang hai lan ke ji you xian gong si	18
+九江市浔阳路号经贸大楼室	jiu jiang shi xun yang lu hao jing mao da lou shi	15
+浪井店	lang jing dian	34
+老廖	lao liao	16
+乐巢酒吧	le chao jiu ba	55
+李国祥	li guo xiang	62
+联胜	lian sheng	36
+联胜浪井店	lian sheng lang jing dian	35
+廖丹	liao dan	59
+廖慧	liao hui	66
+廖家坂	liao jia ban	4
+廖琪	liao qi	61
+刘朝桂	liu chao gui	63
+流泗	liu si	6
+龙翔国贸大厦	long xiang guo mao da sha	39
+魅力金座	mei li jin zuo	57
+三里街	san li jie	1
+三叶	san ye	29
+生生	sheng sheng	46
+生生电脑城	sheng sheng dian nao cheng	45
+收银软件	shou yin ruan jian	27
+收银系统	shou yin xi tong	26
+四姐妹	si jie mei	41
+四码头	si ma tou	50
+思讯	si xun	13
+思讯软件	si xun ruan jian	12
+泰格商霸	tai ge shang ba	11
+太平洋电脑城	tai ping yang dian nao cheng	48
+太平洋数码城	tai ping yang shu ma cheng	47
+万总	wan zong	56
+吴江星	wu jiang xing	65
+西二路	xi er lu	49
+小池	xiao chi	30
+小廖	xiao liao	17
+小施	xiao shi	60
+新桥头	xin qiao tou	51
+杏林	xing lin	54
+浔阳路	xun yang lu	43
+烟水亭	yan shui ting	40
+宜福诚	yi fu cheng	58
+医药管理系统	yi yao guan li xi tong	23
+张柏	zhang bai	64
+智盟	zhi meng	14

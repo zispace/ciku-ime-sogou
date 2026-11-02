@@ -1,0 +1,78 @@
+# 词库名称: 拾铁兽
+# 词库分类: 其它
+# 词库描述: 拾铁兽是2025年底兴起的成都本土24小时智能自助健身房连锁品牌，主打“无人值守、无推销、高性价比、扫码入场”，核心服务上班族、学生党、社恐撸铁爱好者。
+# 词条样例: 拾铁兽、扫码入场、撸铁自由、高新区应龙南一路店、月付健身卡
+# 解析词数: 71
+# 解析异常: 0
+
+不办年卡	bu ban nian ka	4
+成都拾铁兽	cheng du shi tie shou	60
+成都小时健身房	cheng du xiao shi jian shen fang	19
+成华区二仙桥店	cheng hua qu er xian qiao dian	59
+成华区健身房	cheng hua qu jian shen fang	18
+次付健身	ci fu jian shen	2
+次卡元	ci ka yuan	52
+动感单车	dong gan dan che	34
+动作指导	dong zuo zhi dao	30
+干湿分离淋浴间	gan shi fen li lin yu jian	47
+杠铃卧推	gang ling wo tui	40
+高位下拉	gao wei xia la	39
+高校周边健身房	gao xiao zhou bian jian shen fang	28
+高新区健身房	gao xin qu jian shen fang	13
+高新区应龙南一路店	gao xin qu ying long nan yi lu dian	56
+共享健身空间	gong xiang jian shen kong jian	9
+工业风健身房	gong ye feng jian shen fang	32
+季卡元	ji ka yuan	50
+加班党健身	jia ban dang jian shen	25
+金牛区花千集店	jin niu qu hua qian ji dian	58
+金牛区健身房	jin niu qu jian shen fang	17
+金堂健身房	jin tang jian shen fang	16
+力量区	li liang qu	45
+凌晨健身	ling chen jian shen	7
+灵活付费	ling huo fu fei	3
+龙门架	long men jia	42
+龙泉驿东方华大店	long quan yi dong fang hua da dian	57
+龙泉驿健身房	long quan yi jian shen fang	15
+撸铁爱好者	lu tie ai hao zhe	23
+撸铁自由	lu tie zi you	62
+免费储物柜	mian fei chu wu gui	46
+免费热水淋浴	mian fei re shui lin yu	48
+年卡元	nian ka yuan	49
+爬楼机	pa lou ji	33
+跑步机	pao bu ji	36
+人脸打卡	ren lian da ka	65
+扫码看教程	sao ma kan jiao cheng	29
+扫码入场	sao ma ru chang	66
+社恐友好健身房	she kong you hao jian shen fang	63
+社区健身房	she qu jian shen fang	27
+深蹲架	shen dun jia	43
+深夜撸铁	shen ye lu tie	8
+史密斯机	shi mi si ji	44
+拾铁兽	shi tie shou	71
+拾铁兽健身房	shi tie shou jian shen fang	70
+腿举机	tui ju ji	38
+椭圆仪	tuo yuan yi	35
+温江健身房	wen jiang jian shen fang	14
+温江师大店	wen jiang shi da dian	55
+无人健身房	wu ren jian shen fang	10
+无人值守健身房	wu ren zhi shou jian shen fang	67
+无推销健身房	wu tui xiao jian shen fang	64
+无销售推销	wu xiao shou tui xiao	5
+无押金健身卡	wu ya jin jian shen ka	21
+小时共享健身	xiao shi gong xiang jian shen	61
+小时健身房	xiao shi jian shen fang	69
+新手友好健身房	xin shou you hao jian shen fang	22
+学生党健身	xue sheng dang jian shen	24
+学生学期卡	xue sheng xue qi ka	54
+学生优惠健身房	xue sheng you hui jian shen fang	1
+哑铃区	ya ling qu	41
+夜班党健身	ye ban dang jian shen	26
+有氧区	you yang qu	37
+月付健身卡	yue fu jian shen ka	53
+月付无压力	yue fu wu ya li	20
+月卡元	yue ka yuan	51
+智能健身	zhi neng jian shen	11
+智能自助健身房	zhi neng zi zhu jian shen fang	68
+自律打卡	zi lv da ka	6
+自助健身	zi zhu jian shen	12
+自助教学视频	zi zhu jiao xue shi pin	31

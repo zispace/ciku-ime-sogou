@@ -1,0 +1,217 @@
+# 词库名称: 网游-飞天风云
+# 词库分类: 其它
+# 词库描述: 《飞天风云》是金山推出的一款3DMMORPG网络游戏，游戏以中国古代神话传说为背景，摆脱了以往网游中固定的职业发展路线的限制，以自由化的能力、技能发展路线取而代之 更多《飞天风云》信息请浏览 http://xin.766.com/
+# 词条样例: 舜灵护腿、舜灵护肩、毒绫护肩、百灵护肩、三苗长老
+# 解析词数: 210
+# 解析异常: 0
+
+八卦镜	ba gua jing	164
+百灵护肩	bai ling hu jian	207
+百灵靴	bai ling xue	206
+碧影披风	bi ying pi feng	163
+碧洲护腿	bi zhou hu tui	205
+碧洲护腕	bi zhou hu wan	204
+冰甲护体	bing jia hu ti	162
+苍梧护肩	cang wu hu jian	185
+苍梧护腿	cang wu hu tui	184
+苍梧甲	cang wu jia	183
+缠丝林	chan si lin	161
+晨露披风	chen lu pi feng	160
+承天护腿	cheng tian hu tui	182
+承天护腕	cheng tian hu wan	181
+承天靴	cheng tian xue	180
+承影护腿	cheng ying hu tui	196
+承影护腕	cheng ying hu wan	195
+承影靴	cheng ying xue	194
+初级	chu ji	159
+初级战场商人	chu ji zhan chang shang ren	158
+慈航	ci hang	156
+大荒功勋牌兑换员	da huang gong xun pai dui huan yuan	155
+道术师	dao shu shi	208
+刀舞	dao wu	154
+地煞	di sha	153
+地煞突	di sha tu	152
+帝释戒指	di shi jie zhi	151
+调兵令	diao bing ling	150
+冻结束缚	dong jie shu fu	149
+毒蛊武器	du gu wu qi	148
+毒绫护肩	du ling hu jian	203
+毒绫护腿	du ling hu tui	202
+毒绫袍	du ling pao	201
+法宝掉落	fa bao diao luo	147
+番王印	fan wang yin	146
+凤九天	feng jiu tian	145
+副本	fu ben	143
+副本入口	fu ben ru kou	142
+浮雷闪	fu lei shan	144
+干将	gan jiang	141
+感染	gan ran	140
+高级战场商人	gao ji zhan chang shang ren	139
+古虹护腿	gu hong hu tui	200
+古虹护腕	gu hong hu wan	199
+古虹靴	gu hong xue	198
+管理员吕行	guan li yuan lv xing	138
+海蓝披风	hai lan pi feng	136
+寒龙披风	han long pi feng	135
+皓灵披风	hao ling pi feng	1
+虎贲卫	hu ben wei	133
+虎符	hu fu	134
+回魂咒	hui hun zhou	130
+彗星	hui xing	2
+徽章兑换员	hui zhang dui huan yuan	131
+混天绫	hun tian ling	129
+火葫芦	huo hu lu	128
+祭坛守护兽	ji tan shou hu shou	127
+将军	jiang jun	137
+接应人	jie ying ren	126
+金翅雕	jin chi diao	125
+金刚圈	jin gang quan	124
+金刚万刃破	jin gang wan ren po	123
+金蛟剪	jin jiao jian	122
+锦云护肩	jin yun hu jian	179
+锦云靴	jin yun xue	178
+精神	jing shen	121
+聚灵射	ju ling she	120
+军候	jun hou	157
+馗牛鼓	kui niu gu	3
+力量	li liang	119
+力士	li shi	197
+粮草兑换员	liang cao dui huan yuan	118
+粮袋	liang dai	117
+灵宝	ling bao	115
+玲珑塔	ling long ta	116
+灵巧	ling qiao	114
+灵猿	ling yuan	113
+留香寨	liu xiang zhai	112
+乱石阵	luan shi zhen	111
+落魂铃	luo hun ling	110
+落日弓	luo ri gong	109
+落星幡	luo xing fan	108
+落云披风	luo yun pi feng	107
+绿野护腿	lv ye hu tui	174
+绿野护腕	lv ye hu wan	173
+命疗术	ming liao shu	105
+鸣泣戒指	ming qi jie zhi	106
+墨金戒指	mo jin jie zhi	103
+莫邪	mo ye	104
+木雨桐	mu yu tong	102
+盘古	pan gu	101
+贫穷的士卒	pin qiong de shi zu	100
+破冰	po bing	98
+骑乘等级	qi cheng deng ji	96
+七色金莲	qi se jin lian	97
+乾坤箭	qian kun jian	95
+囚龙护腿	qiu long hu tui	172
+囚龙护腕	qiu long hu wan	171
+囚龙靴	qiu long xue	170
+如下图	ru xia tu	46
+三昧真火	san mei zhen huo	94
+三苗巫女	san miao wu nv	209
+三苗巫女召唤符	san miao wu nv zhao huan fu	93
+三苗长老	san miao zhang lao	210
+散射	san she	92
+杀戮注视	sha lu zhu shi	91
+蛇鳞护肩	she lin hu jian	169
+蛇鳞靴	she lin xue	168
+射手	she shou	186
+神农	shen nong	90
+嗜血斩	shi xue zhan	88
+士卒	shi zu	89
+氏族传送	shi zu chuan song	87
+氏族基础篇	shi zu ji chu pian	86
+氏族建立	shi zu jian li	85
+氏族领地	shi zu ling di	84
+氏族领地副本	shi zu ling di fu ben	83
+氏族领地任务	shi zu ling di ren wu	82
+氏族领地设施	shi zu ling di she shi	81
+氏族特色	shi zu te se	80
+氏族战争	shi zu zhan zheng	79
+舜灵护肩	shun ling hu jian	193
+舜灵护腿	shun ling hu tui	192
+舜灵铠	shun ling kai	191
+撕裂伤口	si lie shang kou	78
+死士	si shi	77
+死士令	si shi ling	76
+太乙	tai yi	75
+贪狼	tan lang	74
+体质	ti zhi	73
+天罡	tian gang	71
+天雷护肩	tian lei hu jian	190
+天雷靴	tian lei xue	189
+天尊	tian zun	72
+玩家召唤的防御型	wan jia zhao huan de fang yu xing	132
+玩家召唤的进攻型	wan jia zhao huan de jin gong xing	44
+万炼金蚕	wan lian jin can	70
+万物复苏	wan wu fu su	69
+王者披风	wang zhe pi feng	68
+五毒鬼蛛王	wu du gui zhu wang	64
+巫毒妖	wu du yao	67
+无魂凤九天召唤符	wu hun feng jiu tian zhao huan fu	65
+巫咸	wu xian	66
+西海盐场	xi hai yan chang	63
+象鼻天	xiang bi tian	62
+象鼻天召唤符	xiang bi tian zhao huan fu	61
+玄都	xuan dou	58
+玄龙天书	xuan long tian shu	57
+轩辕	xuan yuan	60
+轩辕鼓	xuan yuan gu	59
+殉魔护腿	xun mo hu tui	177
+殉魔护腕	xun mo hu wan	176
+夜光珠	ye guang zhu	56
+遗失兵符接领员	yi shi bing fu jie ling yuan	55
+引魂幡	yin hun fan	54
+引雷幡	yin lei fan	53
+萤火戒指	ying huo jie zhi	52
+勇胜特木尔	yong sheng te mu er	51
+玉如意	yu ru yi	49
+宇文护腿	yu wen hu tui	188
+宇文护腕	yu wen hu wan	187
+宇文烈	yu wen lie	50
+元始披风	yuan shi pi feng	48
+战场外	zhan chang wai	47
+战魂	zhan hun	45
+战巫	zhan wu	175
+瘴雾护肩	zhang wu hu jian	167
+瘴雾护腿	zhang wu hu tui	166
+瘴雾甲	zhang wu jia	165
+召唤碧水兽	zhao huan bi shui shou	43
+召唤甲虫	zhao huan jia chong	42
+召唤锦豚	zhao huan jin tun	41
+召唤恐兽	zhao huan kong shou	40
+召唤狂猿	zhao huan kuang yuan	39
+召唤灵兔	zhao huan ling tu	38
+召唤龙马	zhao huan long ma	37
+召唤兽皇	zhao huan shou huang	36
+召唤死士令	zhao huan si shi ling	35
+召唤天神碧水兽	zhao huan tian shen bi shui shou	34
+召唤天神甲虫	zhao huan tian shen jia chong	33
+召唤天神锦豚	zhao huan tian shen jin tun	32
+召唤天神恐兽	zhao huan tian shen kong shou	31
+召唤天神狂猿	zhao huan tian shen kuang yuan	30
+召唤天神灵兔	zhao huan tian shen ling tu	29
+召唤天神龙马	zhao huan tian shen long ma	28
+召唤天神兽皇	zhao huan tian shen shou huang	27
+召唤天神吞云兽	zhao huan tian shen tun yun shou	26
+召唤天神野猪	zhao huan tian shen ye zhu	25
+召唤吞云兽	zhao huan tun yun shou	24
+召唤野猪	zhao huan ye zhu	23
+召唤战斗碧水兽	zhao huan zhan dou bi shui shou	22
+召唤战斗甲虫	zhao huan zhan dou jia chong	21
+召唤战斗锦豚	zhao huan zhan dou jin tun	20
+召唤战斗恐兽	zhao huan zhan dou kong shou	19
+召唤战斗狂猿	zhao huan zhan dou kuang yuan	18
+召唤战斗灵兔	zhao huan zhan dou ling tu	17
+召唤战斗龙马	zhao huan zhan dou long ma	16
+召唤战斗兽皇	zhao huan zhan dou shou huang	15
+召唤战斗吞云兽	zhao huan zhan dou tun yun shou	14
+召唤战斗野猪	zhao huan zhan dou ye zhu	13
+镇妖塔	zhen yao ta	12
+智慧	zhi hui	10
+职务等级	zhi wu deng ji	11
+中级战场商人	zhong ji zhan chang shang ren	9
+朱雀	zhu que	8
+祝融箭	zhu rong jian	6
+诛仙剑	zhu xian jian	7
+装备掉落	zhuang bei diao luo	5
+自动刷新的进攻型	zi dong shua xin de jin gong xing	99
+坐骑	zuo qi	4

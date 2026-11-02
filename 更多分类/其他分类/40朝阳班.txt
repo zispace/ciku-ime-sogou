@@ -1,0 +1,66 @@
+# 词库名称: 40朝阳班
+# 词库分类: 其它
+# 词库描述: 方便东华初级中学生态园校区的140班打字
+# 词条样例: 朝阳班、艾禹衡、陈志涛、陈振铭、陈绍基
+# 解析词数: 59
+# 解析异常: 0
+
+艾禹衡	ai yu heng	57
+陈泓炜	chen hong wei	56
+陈铭轩	chen ming xuan	55
+陈绍基	chen shao ji	54
+陈研	chen yan	53
+陈艳姿	chen yan zi	52
+陈振铭	chen zhen ming	51
+陈志涛	chen zhi tao	50
+戴智敏	dai zhi min	49
+丹爷	dan ye	58
+邓芯怡	deng xin yi	48
+甘靖钰	gan jing yu	47
+龚奕珊	gong yi shan	46
+郭美玲	guo mei ling	45
+胡珂馨	hu ke xin	44
+胡咏茵	hu yong yin	43
+黄秋鹏	huang qiu peng	42
+黄心悦	huang xin yue	41
+黄沾	huang zhan	40
+黄芷琳	huang zhi lin	39
+蒋逖	jiang ti	38
+黎嘉欣	li jia xin	37
+李锦今	li jin jin	35
+李俊熙	li jun xi	34
+黎晓烽	li xiao feng	36
+李一漫	li yi man	33
+梁丽欣	liang li xin	32
+刘尘飞	liu chen fei	31
+刘佳乐	liu jia le	30
+刘凯杰	liu kai jie	29
+刘奕	liu yi	28
+卢淞玮	lu song wei	27
+罗尧涛	luo yao tao	26
+麦永浠	mai yong xi	1
+彭烽廷	peng feng ting	25
+皮森辉	pi sen hui	24
+孙延	sun yan	23
+谭雨峰	tan yu feng	22
+王功铭	wang gong ming	21
+王玟懿	wang wen yi	20
+王啸宇	wang xiao yu	19
+吴东洋	wu dong yang	17
+巫小丽	wu xiao li	18
+肖煜洋	xiao yu yang	16
+谢嘉杰	xie jia jie	15
+谢翊曦	xie yi xi	14
+徐品洋	xu pin yang	13
+阳浩	yang hao	12
+叶伊婷	ye yi ting	11
+叶紫	ye zi	10
+易中正	yi zhong zheng	9
+张如芥	zhang ru jie	8
+张书豪	zhang shu hao	7
+张思远	zhang si yuan	6
+张馨怡	zhang xin yi	5
+张粤	zhang yue	4
+张芷绮	zhang zhi qi	3
+朝阳班	zhao yang ban	59
+周伟明	zhou wei ming	2

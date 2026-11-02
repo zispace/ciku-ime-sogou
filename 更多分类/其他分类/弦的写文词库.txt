@@ -1,0 +1,95 @@
+# 词库名称: 弦的写文词库
+# 词库分类: 其他
+# 词库描述: 弦的个人词库
+# 词条样例: 陆雨、展昭、锦毛鼠、五爷、陆傅
+# 解析词数: 88
+# 解析异常: 0
+
+白大奶奶	bai da nai nai	48
+白福	bai fu	41
+白花岭	bai hua ling	7
+白金堂	bai jin tang	49
+白敬天	bai jing tian	75
+白老鼠	bai lao shu	66
+白眉大侠	bai mei da xia	16
+白五爷	bai wu ye	83
+白星	bai xing	42
+白爷	bai ye	81
+白义	bai yi	43
+白玉堂	bai yu tang	86
+白云锦	bai yun jin	55
+白云瑞	bai yun rui	47
+白芸生	bai yun sheng	45
+白展	bai zhan	69
+包拯	bao zheng	36
+常州府	chang zhou fu	6
+彻地鼠	che di shu	21
+臭老鼠	chou lao shu	65
+穿山鼠	chuan shan shu	18
+二郎	er lang	60
+翻江鼠	fan jiang shu	13
+飞云骑	fei yun qi	30
+傅振华	fu zhen hua	87
+公孙策	gong sun ce	35
+韩添锦	han tian jin	20
+韩彰	han zhang	22
+蒋平	jiang ping	14
+江尧	jiang yao	37
+锦毛鼠	jin mao shu	84
+敬天	jing tian	63
+李寻欢	li xun huan	72
+卢方	lu fang	25
+陆傅	lu fu	71
+陆雨	lu yu	88
+卢珍	lu zhen	23
+马汉	ma han	26
+猫儿	mao er	67
+茉花村	mo hua cun	10
+南侠	nan xia	80
+庞吉	pang ji	32
+庞统	pang tong	34
+庞玉	pang yu	31
+奇域怪剑	qi yu guai jian	38
+山西燕	shan xi yan	17
+鼠猫	shu mao	70
+司马真	si ma zhen	39
+松江	song jiang	11
+苏吉利	su ji li	77
+苏余	su yu	58
+天戬	tian jian	59
+王朝	wang chao	27
+武进县	wu jin xian	5
+五爷	wu ye	82
+陷空岛	xian kong dao	12
+小承恩	xiao cheng en	61
+逍欢	xiao huan	57
+小吉利	xiao ji li	62
+徐良	xu liang	15
+徐庆	xu qing	19
+寻欢	xun huan	56
+杨戬	yang jian	74
+杨逍	yang xiao	73
+又当如何	you dang ru he	3
+有何不可	you he bu ke	1
+又能如何	you neng ru he	2
+余承恩	yu cheng en	76
+遇杰村	yu jie cun	9
+玉结村	yu jie cun	8
+御猫	yu mao	79
+玉面小达摩	yu mian xiao da mo	46
+玉面专诸	yu mian zhuan zhu	44
+玉堂	yu tang	68
+展老夫人	zhan lao fu ren	50
+展梁	zhan liang	52
+展鹏	zhan peng	51
+展翔	zhan xiang	53
+展小猫	zhan xiao mao	78
+展翼	zhan yi	54
+展昭	zhan zhao	85
+展忠	zhan zhong	40
+张龙	zhang long	29
+赵虎	zhao hu	28
+浙江金华	zhe jiang jin hua	4
+振华	zhen hua	64
+中州王	zhong zhou wang	33
+钻天鼠	zuan tian shu	24

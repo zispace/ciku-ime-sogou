@@ -1,0 +1,73 @@
+# 词库名称: 姓氏-473条
+# 词库分类: 其它
+# 词库描述: 姓氏-473条
+# 词条样例: 上官、公冶、宗政、淳于、太叔
+# 解析词数: 66
+# 解析异常: 0
+
+百里	bai li	19
+伯赏	bo shang	4
+单于	chan yu	49
+淳于	chun yu	50
+第五	di wu	2
+东方	dong fang	59
+东郭	dong guo	18
+东门	dong men	8
+段干	duan gan	20
+端木	duan mu	31
+公良	gong liang	25
+公孙	gong sun	46
+公西	gong xi	29
+公羊	gong yang	55
+公冶	gong ye	53
+缑亢	gou kang	12
+谷梁	gu liang	21
+赫连	he lian	58
+呼延	hu yan	16
+皇甫	huang fu	57
+夹谷	jia gu	23
+梁丘	liang qiu	10
+令狐	ling hu	43
+闾丘	lv qiu	37
+万俟	mo qi	66
+慕容	mu rong	39
+南宫	nan gong	3
+南门	nan men	17
+欧阳	ou yang	63
+濮阳	pu yang	51
+漆雕	qi diao	28
+壤驷	rang si	26
+上官	shang guan	64
+商牟	shang mou	6
+佘佴	she er	5
+申屠	shen tu	47
+司空	si kong	35
+司寇	si kou	34
+司马	si ma	65
+司徒	si tu	36
+太叔	tai shu	48
+澹台	tan tai	54
+拓跋	tuo ba	24
+微生	wei sheng	14
+闻人	wen ren	60
+巫马	wu ma	30
+西门	xi men	7
+夏侯	xia hou	62
+鲜于	xian yu	38
+轩辕	xuan yuan	44
+言福	yan fu	1
+羊舌	yang she	15
+有琴	you qin	11
+尉迟	yu chi	56
+宇文	yu wen	41
+岳帅	yue shuai	13
+乐正	yue zheng	27
+宰父	zai fu	22
+长孙	zhang sun	40
+钟离	zhong li	42
+仲孙	zhong sun	45
+诸葛	zhu ge	61
+颛孙	zhuan sun	32
+子车	zi che	33
+宗政	zong zheng	52
+左丘	zuo qiu	9

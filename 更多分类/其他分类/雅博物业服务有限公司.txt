@@ -1,0 +1,61 @@
+# 词库名称: 雅博物业服务有限公司
+# 词库分类: 其他
+# 词库描述: 广东雅博物业服务有限公司
+# 词条样例: 金业别墅花园管理处、翠湖居、倚翠洋房、番奥、阳光城、冠军城
+# 解析词数: 54
+# 解析异常: 0
+
+爱巢	ai chao	35
+奥园东	ao yuan dong	34
+奥园西	ao yuan xi	33
+曹力	cao li	13
+陈慧仪	chen hui yi	24
+陈敏平	chen min ping	19
+翠湖居	cui hu ju	47
+段健辉	duan jian hui	11
+番奥	fan ao	45
+冯思蕴	feng si yun	1
+工程维保部	gong cheng wei bao bu	27
+官邸	guan di	38
+冠军城	guan jun cheng	37
+广东雅博物业服务有限公司	guang dong ya bo wu ye fu wu you xian gong si	41
+环境事务部	huan jing shi wu bu	29
+黄志辉	huang zhi hui	21
+江秀文	jiang xiu wen	5
+金业	jin ye	54
+金业别墅	jin ye bie shu	53
+金业别墅花园	jin ye bie shu hua yuan	52
+金业别墅花园管理处	jin ye bie shu hua yuan guan li chu	51
+金业东	jin ye dong	50
+金业西	jin ye xi	49
+客户服务部	ke hu fu wu bu	28
+李春芳	li chun fang	10
+刘一凡	liu yi fan	20
+罗传英	luo chuan ying	23
+麦楚芳	mai chu fang	22
+麦汉杰	mai han jie	6
+潘胜岳	pan sheng yue	15
+番禺奥林匹克花园	pan yu ao lin pi ke hua yuan	44
+番禺奥园	pan yu ao yuan	43
+番禺奥园管理处	pan yu ao yuan guan li chu	42
+上御	shang yu	36
+陶永茂	tao yong mao	25
+汪海燕	wang hai yan	17
+王明友	wang ming you	18
+文化长廊	wen hua chang lang	32
+吴丽娜	wu li na	26
+物权法	wu quan fa	2
+吴树邦	wu shu bang	8
+行政部	xing zheng bu	31
+许素云	xu su yun	16
+雅博物业	ya bo wu ye	40
+阳光城	yang guang cheng	39
+杨慧	yang hui	12
+杨小刚	yang xiao gang	9
+杨宇冰	yang yu bing	7
+业主	ye zhu	4
+业主委员会	ye zhu wei yuan hui	3
+倚翠路	yi cui lu	48
+倚翠洋房	yi cui yang fang	46
+张敏	zhang min	14
+秩序维护部	zhi xu wei hu bu	30

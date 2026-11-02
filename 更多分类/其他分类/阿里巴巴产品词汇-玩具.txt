@@ -1,0 +1,90 @@
+# 词库名称: 阿里巴巴产品词汇－玩具
+# 词库分类: 其他
+# 词库描述: 该细胞词库由广州网亿网络科技有限公司自行整理，欢迎使用。关键词用途广泛，配合专门软件，即可用于数据采集等......
+# 词条样例: 玩具飞机、毛绒玩具、玩具电话、玩具船、童车
+# 解析词数: 83
+# 解析异常: 0
+
+车模型	che mo xing	48
+充气玩具	chong qi wan ju	72
+宠物玩具	chong wu wan ju	6
+大型游艺机	da xing you yi ji	9
+电子宠物	dian zi chong wu	67
+动漫	dong man	38
+飞碟	fei die	4
+飞盘	fei pan	3
+风车	feng che	1
+过家家玩具	guo jia jia wan ju	39
+航海模型	hang hai mo xing	49
+航空模型	hang kong mo xing	50
+积木	ji mu	62
+脚踏滑板车	jiao ta hua ban che	5
+交通类玩具	jiao tong lei wan ju	80
+解环套类玩具	jie huan tao lei wan ju	61
+解锁类玩具	jie suo lei wan ju	60
+军事航天类玩具	jun shi hang tian lei wan ju	45
+军事模型	jun shi mo xing	47
+卡丁车	ka ding che	19
+库存玩具	ku cun wan ju	25
+毛绒玩具	mao rong wan ju	82
+迷宫类玩具	mi gong lei wan ju	58
+面具	mian ju	65
+魔术玩具	mo shu wan ju	33
+模型玩具	mo xing wan ju	51
+木制玩具	mu zhi wan ju	71
+攀登架	pan deng jia	11
+碰碰车	peng peng che	18
+拼图拼板	pin tu pin ban	57
+其他交通类玩具	qi ta jiao tong lei wan ju	74
+其他军事航天类玩具	qi ta jun shi hang tian lei wan ju	42
+其他模型玩具	qi ta mo xing wan ju	46
+其他玩具配件	qi ta wan ju pei jian	27
+其他未分类	qi ta wei fen lei	21
+其他益智玩具	qi ta yi zhi wan ju	54
+其他游艺设施	qi ta you yi she shi	8
+跷跷板	qiao qiao ban	14
+秋千	qiu qian	12
+圣诞用品	sheng dan yong pin	64
+水上游艺设施	shui shang you yi she shi	10
+塑胶玩具	su jiao wan ju	52
+淘气堡	tao qi bao	15
+套圈	tao quan	7
+体育	ti yu	36
+填充	tian chong	83
+童车	tong che	66
+陀螺	tuo luo	2
+娃娃	wa wa	81
+玩具	wan ju	55
+玩具船	wan ju chuan	79
+玩具代理	wan ju dai li	23
+玩具刀剑	wan ju dao jian	44
+玩具电话	wan ju dian hua	70
+玩具电子配件	wan ju dian zi pei jian	30
+玩具飞机	wan ju fei ji	78
+玩具火车	wan ju huo che	75
+玩具加工设备	wan ju jia gong she bei	26
+玩具摩托车	wan ju mo tuo che	76
+玩具配件	wan ju pei jian	31
+玩具汽车	wan ju qi che	77
+玩具枪	wan ju qiang	43
+玩具设计加工	wan ju she ji jia gong	24
+玩具塑料配件	wan ju su liao pei jian	28
+玩具坦克	wan ju tan ke	41
+玩具五金配件	wan ju wu jin pei jian	29
+玩具项目合作	wan ju xiang mu he zuo	22
+玩具乐器	wan ju yue qi	69
+玩具珠	wan ju zhu	73
+摇摆机	yao bai ji	16
+益智玩具	yi zhi wan ju	63
+婴儿玩具	ying er wan ju	32
+影视主题玩具	ying shi zhu ti wan ju	37
+婴幼儿教具	ying you er jiao ju	59
+游戏机及配件	you xi ji ji pei jian	68
+游戏类玩具	you xi lei wan ju	35
+游戏棋	you xi qi	53
+游艺设施	you yi she shi	20
+战车	zhan che	40
+整人玩具	zheng ren wan ju	34
+智力魔方	zhi li mo fang	56
+转椅	zhuan yi	13
+组合滑梯	zu he hua ti	17

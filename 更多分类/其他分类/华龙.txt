@@ -1,0 +1,65 @@
+# 词库名称: 华龙
+# 词库分类: 其他
+# 词库描述: 今麦郎用到的词
+# 词条样例: 今麦郎、今麦郎桶面、三联杯、骨汤袋、今大袋、麦场五
+# 解析词数: 58
+# 解析异常: 0
+
+阿郎	a lang	52
+阿郎炒面	a lang chao mian	51
+陈敬贤	chen jing xian	3
+陈美清	chen mei qing	11
+陈少娟	chen shao juan	6
+陈贤莲	chen xian lian	4
+重庆酸辣	chong qing suan la	24
+葱香排骨	cong xiang pai gu	13
+大今野	da jin ye	37
+冬笋三黄鸡	dong sun san huang ji	23
+番茄牛腩	fan qie niu nan	21
+粉丝	fen si	49
+粉丝桶	fen si tong	50
+冯红伟	feng hong wei	5
+够味酸辣	gou wei suan la	17
+骨汤杯	gu tang bei	57
+骨汤袋	gu tang dai	44
+骨汤泡	gu tang pao	45
+骨汤桶	gu tang tong	56
+海鲜八珍	hai xian ba zhen	20
+洪从龙	hong cong long	8
+红烧牛肉	hong shao niu rou	33
+红油辣肉	hong you la rou	19
+湖南剁椒	hu nan duo jiao	25
+华龙	hua long	35
+鸡汤滑菇	ji tang hua gu	14
+简继华	jian ji hua	2
+今大袋	jin da dai	43
+今麦郎	jin mai lang	58
+今麦郎桶面	jin mai lang tong mian	55
+今野	jin ye	38
+劲辣牛肉	jing la niu rou	28
+可劲造	ke jing zao	36
+辣煌尚袋	la huang shang dai	41
+辣浓汤排骨	la nong tang pai gu	29
+梁福圣	liang fu sheng	7
+刘潮扬	liu chao yang	10
+刘润庆	liu run qing	12
+麦场桶	mai chang tong	53
+麦场五	mai chang wu	40
+浓汤牛肉	nong tang niu rou	31
+浓汤排骨	nong tang pai gu	30
+肉沫茄子	rou mo qie zi	15
+三联杯	san lian bei	46
+时蔬野山菌	shi shu ye shan jun	22
+爽滑	shuang hua	42
+四川麻辣	si chuan ma la	26
+特品粉丝	te pin fen si	48
+桶辣煌尚	tong la huang shang	54
+五连包	wu lian bao	34
+香菇炖鸡	xiang gu dun ji	27
+香辣牛肉	xiang la niu rou	32
+香辣肉酱	xiang la rou jiang	18
+小杯面	xiao bei mian	47
+许井华	xu jing hua	1
+珍品袋	zhen pin dai	39
+郑锡松	zheng xi song	9
+紫菜蛋花	zi cai dan hua	16

@@ -1,0 +1,191 @@
+# 词库名称: 1月路名听写
+# 词库分类: 其他
+# 词库描述: 1月路名听写
+# 词条样例: 天河南二路、天河南一路、天朗路、天然街、天庭路
+# 解析词数: 184
+# 解析异常: 0
+
+添濠北街	tian hao bei jie	167
+天河南二路	tian he nan er lu	184
+天河南一路	tian he nan yi lu	183
+天河直街	tian he zhi jie	182
+天后庙直街	tian hou miao zhi jie	181
+天科路	tian ke lu	180
+天朗路	tian lang lu	179
+天鹿南路	tian lu nan lu	178
+天马新街	tian ma xin jie	177
+天平横街	tian ping heng jie	176
+天强路	tian qiang lu	175
+天然街	tian ran jie	174
+天荣路	tian rong lu	173
+天润路	tian run lu	172
+天寿路	tian shou lu	171
+天庭路	tian ting lu	170
+天香街	tian xiang jie	169
+田心大路	tian xin da lu	166
+田心实街	tian xin shi jie	165
+田心西街	tian xin xi jie	164
+田心西路	tian xin xi lu	163
+天源路	tian yuan lu	168
+铁岗岭北路	tie gang ling bei lu	162
+铁岗岭路	tie gang ling lu	161
+铁岗湾路	tie gang wan lu	160
+同安街	tong an jie	158
+同宝路	tong bao lu	157
+同德新街	tong de xin jie	156
+同发大街	tong fa da jie	155
+同发新街	tong fa xin jie	154
+同福大街	tong fu da jie	153
+同福东路	tong fu dong lu	152
+同福街	tong fu jie	151
+同福西路	tong fu xi lu	150
+同福新街	tong fu xin jie	149
+同福中路	tong fu zhong lu	148
+同工新街	tong gong xin jie	147
+同和大街	tong he da jie	146
+同和路	tong he lu	145
+同积横街	tong ji heng jie	144
+同嘉路	tong jia lu	143
+同景街	tong jing jie	142
+同景西街	tong jing xi jie	141
+同康街	tong kang jie	140
+同乐路	tong le lu	139
+同庆路	tong qing lu	138
+同庆四街	tong qing si jie	137
+同仁新街	tong ren xin jie	136
+同沙路	tong sha lu	135
+同善街	tong shan jie	134
+同泰路	tong tai lu	133
+通心街	tong xin jie	159
+童心路	tong xin lu	128
+同雅北街	tong ya bei jie	132
+同雅街	tong ya jie	131
+同雅路	tong ya lu	130
+同义新街	tong yi xin jie	129
+团结路	tuan jie lu	127
+瓦窑后横街	wa yao hou heng jie	126
+瓦窑后街	wa yao hou jie	125
+瓦窑后前街	wa yao hou qian jie	124
+瓦窑街	wa yao jie	123
+瓦窑旧街	wa yao jiu jie	122
+外环东路	wai huan dong lu	121
+外环西路	wai huan xi lu	120
+万福路	wan fu lu	118
+万福新街	wan fu xin jie	117
+晚红新街	wan hong xin jie	119
+万寿北路	wan shou bei lu	116
+万寿路	wan shou lu	115
+万寿南二街	wan shou nan er jie	114
+万寿南一街	wan shou nan yi jie	113
+万松路	wan song lu	112
+万兴街	wan xing jie	111
+王家园上街	wang jia yuan shang jie	110
+王家园下街	wang jia yuan xia jie	109
+王圣堂大街	wang sheng tang da jie	108
+王圣堂莲塘街	wang sheng tang lian tang jie	107
+王圣堂十三街	wang sheng tang shi san jie	106
+维新横路	wei xin heng lu	105
+文昌北路	wen chang bei lu	102
+文昌南路	wen chang nan lu	101
+文船东路	wen chuan dong lu	100
+文船路	wen chuan lu	99
+文德东路	wen de dong lu	98
+文德路	wen de lu	97
+文德南街	wen de nan jie	96
+文德南路	wen de nan lu	95
+文德西路	wen de xi lu	94
+温良新街	wen liang xin jie	104
+文明路	wen ming lu	93
+温泉新街	wen quan xin jie	103
+文兴大街	wen xing da jie	92
+文园路	wen yuan lu	91
+五山路	wu shan lu	89
+无下新街	wu xia xin jie	90
+伍仙桥街	wu xian qiao jie	85
+务新街	wu xin jie	84
+五眼桥横街	wu yan qiao heng jie	88
+五眼桥直街	wu yan qiao zhi jie	87
+五一大街	wu yi da jie	86
+西槎路	xi cha lu	83
+西场大街	xi chang da jie	82
+西成横街	xi cheng heng jie	81
+西大街	xi da jie	80
+西堤二马路	xi di er ma lu	79
+细岗东二街	xi gang dong er jie	35
+细岗东三街	xi gang dong san jie	34
+细岗东四街	xi gang dong si jie	33
+细岗东一街	xi gang dong yi jie	32
+细岗路	xi gang lu	31
+西海路	xi hai lu	78
+西濠二马路	xi hao er ma lu	77
+喜鹤路	xi he lu	36
+西湖路	xi hu lu	76
+西华北直街	xi hua bei zhi jie	75
+西华路	xi hua lu	74
+西华新街	xi hua xin jie	73
+西华直街	xi hua zhi jie	72
+西环高速公路	xi huan gao su gong lu	71
+西基路	xi ji lu	70
+西来北街	xi lai bei jie	69
+西来西街	xi lai xi jie	68
+西来新街	xi lai xin jie	67
+犀牛北街	xi niu bei jie	41
+犀牛路	xi niu lu	40
+犀牛南路	xi niu nan lu	39
+西庆路	xi qing lu	66
+西善街	xi shan jie	65
+西胜街	xi sheng jie	64
+西市大街	xi shi da jie	63
+西市街	xi shi jie	62
+西市新街	xi shi xin jie	61
+西四路	xi si lu	60
+西湾东路	xi wan dong lu	59
+西湾东三十三街	xi wan dong san shi san jie	58
+西湾东三十五街	xi wan dong san shi wu jie	57
+西湾路	xi wan lu	56
+西五路	xi wu lu	55
+溪峡街	xi xia jie	38
+溪峡新街	xi xia xin jie	37
+西乡路	xi xiang lu	54
+西兴大街	xi xing da jie	53
+西兴街	xi xing jie	52
+西曜街	xi yao jie	51
+西苑路	xi yuan lu	50
+西苑南街	xi yuan nan jie	49
+西增路	xi zeng lu	48
+西站二街	xi zhan er jie	47
+西站三街	xi zhan san jie	46
+西站西街	xi zhan xi jie	45
+西站一街	xi zhan yi jie	44
+西洲北路	xi zhou bei lu	43
+西洲中路	xi zhou zhong lu	42
+下底路	xia di lu	30
+夏东街	xia dong jie	21
+下渡路	xia du lu	29
+下九路	xia jiu lu	28
+下泉塘东街	xia quan tang dong jie	27
+下市直街	xia shi zhi jie	26
+下塘西路	xia tang xi lu	25
+下涌横街	xia yong heng jie	24
+下涌直街	xia yong zhi jie	23
+下源胜南街	xia yuan sheng nan jie	22
+贤藏街	xian cang jie	12
+冼村路	xian cun lu	10
+仙湖街	xian hu jie	20
+先烈东二横路	xian lie dong er heng lu	18
+先烈东横街	xian lie dong heng jie	17
+先烈东路	xian lie dong lu	16
+先烈南路	xian lie nan lu	15
+先烈中路	xian lie zhong lu	14
+仙邻新街	xian lin xin jie	19
+先施二街	xian shi er jie	13
+贤思街	xian si jie	11
+祥岗大街	xiang gang da jie	8
+祥岗后街	xiang gang hou jie	7
+祥岗外街	xiang gang wai jie	6
+祥岗西街	xiang gang xi jie	5
+祥岗新街	xiang gang xin jie	4
+祥岗涌北大街	xiang gang yong bei da jie	3
+香山路	xiang shan lu	9
+祥兴街	xiang xing jie	2
+祥元路	xiang yuan lu	1

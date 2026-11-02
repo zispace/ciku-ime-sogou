@@ -1,0 +1,121 @@
+# 词库名称: 送电线路
+# 词库分类: 其他
+# 词库描述: 高压送电线路
+# 词条样例: 呼称高、降阻剂、螺丝、耳轴挂环、断面图
+# 解析词数: 114
+# 解析异常: 0
+
+保护套	bao hu tao	47
+并沟线夹	bing gou xian jia	83
+操作过电压	cao zuo guo dian ya	15
+初设	chu she	34
+垂直档距	chui zhi dang ju	112
+瓷绝缘子	ci jue yuan zi	90
+大车路	da che lu	37
+大风	da feng	17
+档距	dang ju	114
+导电涂料	dao dian tu liao	80
+导线	dao xian	101
+导线间隔棒	dao xian jian ge bang	74
+导线悬垂线夹	dao xian xuan chui xian jia	84
+地线	di xian	100
+电力线	dian li xian	39
+定位	ding wei	22
+断面图	duan mian tu	27
+耳轴挂环	er zhou gua huan	72
+防磨型悬垂线夹	fang mo xing xuan chui xian jia	46
+防污闪涂料	fang wu shan tu liao	65533
+防震锤	fang zhen chui	20
+防振锤	fang zhen chui	71
+分裂数	fen lie shu	98
+风偏	feng pian	4
+覆冰	fu bing	18
+负荷	fu he	65535
+概算	gai suan	25
+钢化玻璃绝缘子	gang hua bo li jue yuan zi	91
+钢绞线	gang jiao xian	103
+钢芯铝绞线	gang xin lv jiao xian	105
+高温	gao wen	16
+孤立档	gu li dang	107
+挂板	gua ban	77
+挂板倾角	gua ban qing jiao	65534
+挂点金具	gua dian jin ju	48
+挂环	gua huan	76
+灌注桩	guan zhu zhuang	1
+光缆	guang lan	99
+规律档距	gui lv dang ju	106
+合成绝缘子	he cheng jue yuan zi	93
+呼称高	hu cheng gao	108
+弧垂	hu chui	36
+呼高	hu gao	109
+架构	jia gou	43
+间隔棒	jian ge bang	70
+降基面	jiang ji mian	0
+降阻剂	jiang zu ji	79
+接地端头	jie di duan tou	69
+接地联板	jie di lian ban	56
+接地螺栓	jie di luo shuan	53
+接地圆钢	jie di yuan gang	78
+接地装置	jie di zhuang zhi	29
+接续管	jie xu guan	68
+紧凑型	jin cou xing	31
+金具	jin ju	30
+绝缘子	jue yuan zi	92
+竣工图	jun gong tu	32
+均压环	jun ya huan	67
+均压屏蔽环	jun ya ping bi huan	50
+可研	ke yan	35
+雷暴日	lei bao ri	7
+雷电过电压	lei dian guo dian ya	14
+联板	lian ban	55
+螺栓及垫片	luo shuan ji dian pian	52
+螺丝	luo si	75
+洛斯达	luo si da	8
+铝包带	lv bao dai	58
+铝包钢绞线	lv bao gang jiao xian	102
+铝包钢芯铝绞线	lv bao gang xin lv jiao xian	104
+铝绞线	lv jiao xian	45
+门架	men jia	42
+耐张	nai zhang	111
+耐张段	nai zhang duan	110
+耐张线夹	nai zhang xian jia	89
+爬电比距	pa dian bi ju	5
+平断面图	ping duan mian tu	26
+千伏	qian fu	23
+牵引板	qian yin ban	66
+球头挂环	qiu tou gua huan	65
+三相	san xiang	97
+上抗悬垂线夹	shang kang xuan chui xian jia	88
+设备线夹	she bei xian jia	82
+施工图	shi gong tu	33
+试验保证拉断力	shi yan bao zheng la duan li	13
+输变电工程	shu bian dian gong cheng	21
+双回	shuang hui	95
+水平档距	shui ping dang ju	113
+送出	song chu	44
+塔位	ta wei	10
+塔位图	ta wei tu	28
+跳线悬垂线夹	tiao xian xuan chui xian jia	81
+调整板	tiao zheng ban	73
+同塔	tong ta	96
+通信线	tong xin xian	38
+碗头挂板	wan tou gua ban	64
+污区	wu qu	6
+下垂悬垂线夹	xia chui xuan chui xian jia	87
+楔型线夹	xie xing xian jia	86
+悬垂线夹	xuan chui xian jia	85
+悬点应力	xuan dian ying li	3
+延长环	yan chang huan	63
+延长拉杆	yan chang la gan	62
+岩石锚杆	yan shi mao gan	2
+张力弧垂表	zhang li hu chui biao	11
+支撑架	zhi cheng jia	61
+直角挂板	zhi jiao gua ban	60
+直角挂环	zhi jiao gua huan	59
+直线兼角塔	zhi xian jian jiao ta	41
+重锤片	zhong chui pian	54
+重锤座	zhong chui zuo	51
+终勘	zhong kan	24
+转角	zhuan jiao	9
+转交塔	zhuan jiao ta	40
+综合截面	zong he jie mian	12

@@ -1,0 +1,68 @@
+# 词库名称: 救助
+# 词库分类: 其他
+# 词库描述: 北海救助专用
+# 词条样例: 北海救助、打捞局、迟双龙、宋家慧、王局长、张金山
+# 解析词数: 61
+# 解析异常: 0
+
+安监处	an jian chu	56
+北海第一飞行队	bei hai di yi fei xing dui	6
+北海救	bei hai jiu	57
+北海救助	bei hai jiu zhu	61
+北海救助局	bei hai jiu zhu ju	60
+北一飞	bei yi fei	7
+迟局长	chi ju zhang	52
+迟双龙	chi shuang long	53
+大风浪	da feng lang	12
+打捞局	da lao ju	58
+带缆	dai lan	27
+迪尼玛	di ni ma	23
+第一飞行队	di yi fei xing dui	5
+丁局长	ding ju zhang	42
+丁平生	ding ping sheng	43
+动态待命	dong tai dai ming	20
+交管中心	jiao guan zhong xin	15
+救捞局	jiu lao ju	59
+救助处	jiu zhu chu	55
+救助基地	jiu zhu ji di	1
+救助信息	jiu zhu xin xi	14
+救助训练	jiu zhu xun lian	11
+救助研究室	jiu zhu yan jiu shi	54
+救助预案	jiu zhu yu an	10
+救助值班室	jiu zhu zhi ban shi	3
+孔令剑	kong ling jian	31
+孔书记	kong shu ji	30
+捞网	lao wang	29
+联动机制	lian dong ji zhi	18
+林全坤	lin quan kun	39
+刘局长	liu ju zhang	35
+刘跃鲲	liu yue kun	36
+撇缆	pie lan	25
+秦为志	qin wei zhi	40
+求救信息	qiu jiu xin xi	13
+曲广文	qu guang wen	38
+史大利	shi da li	34
+使命光荣	shi ming guang rong	21
+宋家慧	song jia hui	49
+宋局长	song ju zhang	48
+搜救中心	sou jiu zhong xin	17
+孙世彬	sun shi bin	37
+通航处	tong hang chu	16
+拖缆机	tuo lan ji	28
+王局长	wang ju zhang	46
+王振亮	wang zhen liang	47
+邢局长	xing ju zhang	50
+邢士占	xing shi zhan	51
+引缆	yin lan	24
+应急队	ying ji dui	2
+应急反应救助队	ying ji fan ying jiu zhu dui	4
+预案	yu an	9
+预警	yu jing	8
+责任重大	ze ren zhong da	22
+张金山	zhang jin shan	45
+张局长	zhang ju zhang	44
+赵世野	zhao shi ye	41
+郑东兵	zheng dong bing	33
+郑书记	zheng shu ji	32
+值班制度	zhi ban zhi du	19
+主拖缆	zhu tuo lan	26

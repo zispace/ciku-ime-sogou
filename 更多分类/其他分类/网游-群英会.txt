@@ -1,0 +1,120 @@
+# 词库名称: 网游-群英会
+# 词库分类: 其它
+# 词库描述: 更多《网游-群英会》信息请浏览 http://xin.766.com/
+# 词条样例: 白虎、成都、成风帽、刺杀、短木弓、封印的
+# 解析词数: 113
+# 解析异常: 0
+
+巴郡	ba jun	113
+白虎	bai hu	112
+白装	bai zhuang	111
+背包扩容卡	bei bao kuo rong ka	110
+不属于魏	bu shu yu wei	109
+长安	chang an	108
+长枪	chang qiang	107
+成都	cheng du	106
+成风护腕	cheng feng hu wan	105
+成风甲	cheng feng jia	104
+成风帽	cheng feng mao	103
+成风鞋	cheng feng xie	102
+刺杀	ci sha	101
+德阳	de yang	100
+点睛枪	dian jing qiang	99
+短木弓	duan mu gong	98
+防御	fang yu	97
+凤翎剑	feng ling jian	95
+封印的	feng yin de	96
+副本	fu ben	93
+副本区域	fu ben qu yu	92
+涪陵	fu ling	94
+高级经验药	gao ji jing yan yao	91
+高级奴隶卡	gao ji nu li ka	90
+葛布护手	ge bu hu shou	89
+葛布帽	ge bu mao	88
+葛布鞋	ge bu xie	87
+葛布衣	ge bu yi	86
+攻击	gong ji	85
+桂林	gui lin	84
+桂阳	gui yang	83
+瀚海弓	han hai gong	1
+寒月斧	han yue fu	82
+汉中	han zhong	81
+红装	hong zhuang	80
+虎翼斧	hu yi fu	79
+幻境飞行符	huan jing fei xing fu	78
+黄桦弓	huang hua gong	77
+火云项链	huo yun xiang lian	76
+建安	jian an	75
+建宁	jian ning	74
+建邺	jian ye	73
+江阳	jiang yang	72
+荆州	jing zhou	71
+锯齿狼牙斧	ju chi lang ya fu	70
+开天戒指	kai tian jie zhi	69
+蓝装	lan zhuang	68
+烈火窟	lie huo ku	67
+临江	lin jiang	66
+柳叶戒指	liu ye jie zhi	65
+龙鳞项链	long lin xiang lian	64
+龙头弓	long tou gong	63
+洛阳	luo yang	61
+绿装	lv zhuang	62
+命中	ming zhong	60
+南昌	nan chang	59
+平岗	ping gang	58
+青龙	qing long	57
+青铜斧	qing tong fu	56
+青州	qing zhou	55
+全武将	quan wu jiang	54
+闪避	shan bi	53
+善水谷	shan shui gu	52
+上郡	shang jun	51
+神木岭	shen mu ling	50
+神意铠	shen yi kai	49
+首饰宝盒	shou shi bao he	48
+蜀国	shu guo	47
+蜀国区域	shu guo qu yu	46
+双倍采集卡	shuang bei cai ji ka	45
+隋刃	sui ren	44
+太原	tai yuan	43
+桃木剑	tao mu jian	42
+逃跑卡	tao pao ka	41
+腾龙护腕	teng long hu wan	40
+天合盔	tian he kui	39
+魏国	wei guo	38
+魏国区域	wei guo qu yu	37
+吴国	wu guo	27
+吴国区域	wu guo qu yu	26
+五虎断头斧	wu hu duan tou fu	23
+武将刷新卡	wu jiang shua xin ka	25
+武陵	wu ling	24
+无影斧	wu ying fu	36
+无影弓	wu ying gong	35
+无影护腕	wu ying hu wan	34
+无影甲	wu ying jia	33
+无影剑	wu ying jian	32
+无影盔	wu ying kui	31
+无影枪	wu ying qiang	30
+无影鞋	wu ying xie	29
+无影靴	wu ying xue	28
+新都	xin du	22
+许昌	xu chang	21
+玄武	xuan wu	20
+迅捷护腕	xun jie hu wan	19
+迅捷铠	xun jie kai	16
+迅捷盔	xun jie kui	18
+迅捷靴	xun jie xue	17
+雁门	yan men	15
+银币卡	yin bi ka	13
+阴风虎头枪	yin feng hu tou qiang	14
+幽州	you zhou	12
+云土城	yun tu cheng	11
+真金洞	zhen jin dong	10
+征兵卡	zheng bing ka	9
+中立区域	zhong li qu yu	8
+朱雀	zhu que	7
+转生丹	zhuan sheng dan	6
+装备类型	zhuang bei lei xing	5
+装备名称	zhuang bei ming cheng	4
+装备品质	zhuang bei pin zhi	3
+装备图片	zhuang bei tu pian	2

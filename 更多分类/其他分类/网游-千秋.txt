@@ -1,0 +1,206 @@
+# 词库名称: 网游-千秋
+# 词库分类: 其它
+# 词库描述: 更多《网游-千秋》信息请浏览 http://xin.766.com/
+# 词条样例: 百炼魂石、兵法、布饰带、沉寂、粗布护腕、粗布鞋
+# 解析词数: 199
+# 解析异常: 0
+
+安魂散	an hun san	199
+八荒	ba huang	198
+霸王斩	ba wang zhan	197
+百步穿杨	bai bu chuan yang	195
+白桦弓	bai hua gong	196
+百炼魂石	bai lian hun shi	194
+板斧	ban fu	193
+被动	bei dong	192
+兵法	bing fa	191
+布饰带	bu shi dai	190
+沉寂	chen ji	188
+穿刺	chuan ci	187
+穿魂枪	chuan hun qiang	186
+穿云枪	chuan yun qiang	185
+粗布护胫	cu bu hu jing	183
+粗布护腕	cu bu hu wan	184
+粗布巾	cu bu jin	182
+粗布鞋	cu bu xie	181
+淬血枪	cui xue qiang	180
+大还丹	da huan dan	179
+大丸丹	da wan dan	178
+弹道术	dan dao shu	177
+等级	deng ji	176
+地煞魂石	di sha hun shi	175
+雕羽箭	diao yu jian	174
+定心草	ding xin cao	173
+短斧	duan fu	172
+短剑	duan jian	171
+短锥枪	duan zhui qiang	170
+反弹	fan tan	169
+防刚石	fang gang shi	168
+锋刃箭	feng ren jian	167
+凤尾箭	feng wei jian	166
+凤舞扇	feng wu shan	165
+钢鬃盾	gang zong dun	164
+格挡	ge dang	163
+钩镰戟	gou lian ji	162
+龟尾斧	gui wei fu	161
+寒铁剑	han tie jian	160
+黑木战弓	hei mu zhan gong	159
+红绳护符	hong sheng hu fu	158
+厚背刀	hou bei dao	157
+护甲	hu jia	155
+护胫	hu jing	153
+护腕	hu wan	154
+弧月斩	hu yue zhan	156
+化身斩	hua shen zhan	152
+环锁护符	huan suo hu fu	151
+环锁护胫	huan suo hu jing	149
+环锁护腕	huan suo hu wan	150
+环锁铠	huan suo kai	145
+环锁盔	huan suo kui	148
+环锁靴	huan suo xue	147
+环锁指环	huan suo zhi huan	146
+回风枪	hui feng qiang	144
+回天术	hui tian shu	143
+击退	ji tui	142
+疾走	ji zou	141
+践踏	jian ta	140
+戒指	jie zhi	139
+金创药	jin chuang yao	138
+金刚原石	jin gang yuan shi	137
+精钢盾	jing gang dun	136
+精钢剑	jing gang jian	135
+精铁剑	jing tie jian	134
+九曲枪	jiu qu qiang	133
+九天诀	jiu tian jue	132
+九转还魂丹	jiu zhuan huan hun dan	131
+巨阙剑	ju que jian	130
+抗魔	kang mo	129
+狂战斧	kuang zhan fu	128
+雷霆怒	lei ting nu	127
+类型	lei xing	126
+黎刀	li dao	125
+链甲盾	lian jia dun	124
+猎弓	lie gong	118
+裂魂戟	lie hun ji	123
+裂魔铠	lie mo kai	122
+烈刃	lie ren	119
+裂石碎玉斧	lie shi sui yu fu	121
+裂心铠	lie xin kai	120
+灵神庇佑	ling shen bi you	117
+灵通术	ling tong shu	116
+流光闪	liu guang shan	115
+柳叶刀	liu ye dao	114
+龙骨箭	long gu jian	113
+龙骨强弓	long gu qiang gong	112
+龙魂枪	long hun qiang	111
+轮轴术	lun zhou shu	110
+落日	luo ri	109
+麻背弓	ma bei gong	108
+马刀	ma dao	107
+棉布护胫	mian bu hu jing	105
+棉布护腕	mian bu hu wan	106
+棉布巾	mian bu jin	104
+棉布鞋	mian bu xie	103
+缅刀	mian dao	101
+棉饰带	mian shi dai	102
+名称	ming cheng	100
+魔魇	mo yan	99
+木盾	mu dun	98
+凝神	ning shen	97
+怒斩乾坤	nu zhan qian kun	96
+咆哮战斧	pao xiao zhan fu	95
+破风斩雷枪	po feng zhan lei qiang	94
+破军弓	po jun gong	93
+祈神舞	qi shen wu	92
+气血	qi xue	91
+乾坤一掷	qian kun yi zhi	88
+千年人参王	qian nian ren shen wang	90
+千羽箭	qian yu jian	89
+强射	qiang she	87
+擎天	qing tian	77
+青铜护符	qing tong hu fu	86
+青铜护胫	qing tong hu jing	84
+青铜护腕	qing tong hu wan	85
+青铜剑	qing tong jian	83
+青铜铠	qing tong kai	79
+青铜盔	qing tong kui	82
+青铜靴	qing tong xue	81
+青铜指环	qing tong zhi huan	80
+轻盈	qing ying	78
+秋水	qiu shui	76
+曲刃战斧	qu ren zhan fu	75
+人参	ren shen	74
+三叉戟	san cha ji	73
+三戈戟	san ge ji	72
+闪避	shan bi	71
+生铁指环	sheng tie zhi huan	70
+石刀	shi dao	69
+饰灵石	shi ling shi	68
+兽角护符	shou jiao hu fu	67
+兽角指环	shou jiao zhi huan	66
+狩猎弓	shou lie gong	1
+兽牙护符	shou ya hu fu	65
+兽牙指环	shou ya zhi huan	64
+素木枪	su mu qiang	63
+碎心戟	sui xin ji	62
+藤牌	teng pai	61
+天罡魂石	tian gang hun shi	59
+天妖咒	tian yao zhou	60
+铁布衫	tie bu shan	58
+铜簇箭	tong cu jian	57
+头盔	tou kui	55
+投射	tou she	56
+图标	tu biao	54
+吐纳	tu na	52
+图片展示	tu pian zhan shi	53
+紊乱	wen luan	51
+舞魂铃	wu hun ling	47
+武器	wu qi	49
+武强石	wu qiang shi	48
+无情	wu qing	50
+犀骨护符	xi gu hu fu	46
+犀骨指环	xi gu zhi huan	45
+陷阱	xian jing	44
+项链	xiang lian	43
+小还丹	xiao huan dan	42
+小稍弓	xiao shao gong	41
+小丸丹	xiao wan dan	40
+鞋子	xie zi	39
+新手服	xin shou fu	38
+玄钢剑	xuan gang jian	37
+玄钢墙盾	xuan gang qiang dun	36
+血喉	xue hou	35
+鸦顶枪	ya ding qiang	34
+雁翎箭	yan ling jian	32
+燕尾盾	yan wei dun	33
+妖姬	yao ji	31
+妖雷术	yao lei shu	30
+妖灵护体	yao ling hu ti	29
+妖灵之体	yao ling zhi ti	28
+刈鹿刀	yi lu dao	2
+引魂箭	yin hun jian	27
+勇气	yong qi	26
+游鲤	you li	25
+御风护符	yu feng hu fu	17
+御风指环	yu feng zhi huan	16
+鱼鳞护符	yu lin hu fu	24
+鱼鳞护胫	yu lin hu jing	22
+鱼鳞护腕	yu lin hu wan	23
+鱼鳞甲	yu lin jia	21
+鱼鳞盔	yu lin kui	20
+鱼鳞靴	yu lin xue	19
+鱼鳞指环	yu lin zhi huan	18
+御翎	yu ling	15
+月孤戟	yue gu ji	14
+云头刀	yun tou dao	13
+长角弓箭	zhang jiao gong jian	189
+折骨戟	zhe gu ji	12
+针灸	zhen jiu	11
+职业	zhi ye	10
+智者	zhi zhe	9
+重击	zhong ji	8
+竹箭	zhu jian	5
+诛星箭	zhu xing jian	7
+逐月箭	zhu yue jian	6
+专注	zhuan zhu	4
+装甲	zhuang jia	3

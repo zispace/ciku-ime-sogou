@@ -1,0 +1,220 @@
+# 词库名称: 太极拳
+# 词库分类: 其他
+# 词库描述: 太极拳
+# 词条样例: 掤劲、捋劲、采劲、无极桩、懒扎衣
+# 解析词数: 213
+# 解析异常: 0
+
+按劲	an jing	207
+八门五步	ba men wu bu	40
+白鹤亮翅	bai he liang chi	191
+摆脚跌叉	bai jiao die cha	157
+白蛇吐信	bai she tu xin	134
+白猿献果	bai yuan xian guo	153
+搬拦捶	ban lan chui	92
+搬拦肘	ban lan zhou	147
+抱虎归山	bao hu gui shan	83
+抱头推山	bao tou tui shan	163
+背折靠	bei zhe kao	182
+庇身捶	bi shen chui	141
+掤劲	bing jing	210
+掤捋挤按采挒肘靠	bing luo ji an cai lie zhou kao	212
+采劲	cai jing	206
+缠丝劲	chan si jing	50
+沉肩坠肘	chen jian zhui zhou	44
+陈式太极拳	chen shi tai ji quan	199
+陈氏太极拳	chen shi tai ji quan	198
+初收	chu shou	189
+穿心肘	chuan xin zhou	111
+单鞭	dan bian	193
+当头炮	dang tou pao	148
+倒插	dao cha	117
+倒卷肱	dao juan gong	177
+倒撵猴	dao nian hou	77
+倒骑麟	dao qi lin	135
+蹬一根	deng yi gen	169
+第二金刚捣碓	di er jin gang dao dui	192
+第二斜行拗步	di er xie xing niu bu	187
+第三金刚捣碓	di san jin gang dao dui	184
+顶匾丢抗	ding bian diu kang	41
+懂劲	dong jing	48
+夺二肱	duo er gong	116
+翻花舞袖	fan hua wu xiu	138
+翻身单摆莲	fan shen dan bai lian	66
+翻身二起脚	fan shen er qi jiao	167
+翻身三甬背	fan shen san yong bei	53
+飞步拗鸾肘	fei bu niu luan zhou	137
+风摆荷叶	feng bai he ye	68
+风扫梅花	feng sao mei hua	142
+伏虎	fu hu	127
+高探马	gao tan ma	172
+高探马带穿掌	gao tan ma dai chuan zhang	82
+海底翻花	hai di fan hua	133
+海底针	hai di zhen	97
+涵胸拔背	han xiong ba bei	30
+含胸塌腰	han xiong ta yao	45
+含蓄在胸	han xu zai xiong	35
+合手	he shou	64
+合太极	he tai ji	69
+横斜飞式	heng xie fei shi	67
+后招	hou zhao	161
+回身右蹬脚	hui shen you deng jiao	88
+回头当门炮	hui tou dang men pao	114
+击地捶	ji di chui	168
+肌骨要松	ji gu yao song	25
+挤劲	ji jing	208
+践步打捶	jian bu da chui	61
+肩与胯合	jian yu kua he	17
+节节贯串	jie jie guan chuan	23
+进步搬拦捶	jin bu ban lan chui	89
+进步栽捶	jin bu zai chui	99
+进步指裆捶	jin bu zhi dang chui	37
+金刚捣碓	jin gang dao dui	196
+金鸡独立	jin ji du li	107
+进退顾盼定	jin tui gu pan ding	211
+进退须有转换	jin tui xu you zhuan huan	9
+井揽直入	jing lan zhi ru	143
+精神贵贯注	jing shen gui guan zhu	1
+开合手	kai he shou	63
+开合有致	kai he you zhi	8
+开手	kai shou	65
+靠劲	kao jing	203
+刻刻留心在腰间	ke ke liu xin zai yao jian	33
+濑扎衣	lai zha yi	52
+揽雀尾	lan que wei	105
+懒扎衣	lan zha yi	195
+连环炮	lian huan pao	136
+连珠炮	lian zhu pao	115
+挒劲	lie jing	205
+六封四闭	liu feng si bi	194
+溜臀裹裆	liu tun guo dang	28
+捋劲	luo jing	209
+迈步如猫行	mai bu ru mao xing	16
+慢中求动	man zhong qiu dong	21
+抹眉红	mo mei hong	126
+拗鸾肘	niu luan zhou	113
+劈架子	pi jia zi	128
+皮毛要攻	pi mao yao gong	24
+披身捶	pi shen chui	183
+撇身捶	pie shen chui	140
+扑面掌	pu mian zhang	70
+气沉丹田	qi chen dan tian	46
+气势要有腾挪	qi shi yao you teng nuo	3
+前蹚拗步	qian tang niu bu	188
+前招	qian zhao	162
+青龙出水	qing long chu shui	181
+屈膝折踝	qu xi zhe huai	27
+雀地龙	que di long	152
+人不知我	ren bu zhi wo	12
+如封似闭	ru feng si bi	87
+三换掌	san huan zhang	179
+三通背	san tong bei	62
+扫堂腿	sao tang tui	121
+煞腰压肘	sha yao ya zhou	144
+闪通背	shan tong bei	174
+扇通背	shan tong bei	95
+上步揽雀尾	shang bu lan que wei	90
+上步七星	shang bu qi xing	151
+上下相随人难进	shang xia xiang sui ren nan jin	22
+舍己从人	she ji cong ren	43
+实非全然占煞	shi fei quan ran zhan sha	2
+十字摆莲	shi zi bai lian	155
+十字手	shi zi shou	84
+十字腿	shi zi tui	81
+手挥琵琶	shou hui pi pa	96
+兽头势	shou tou shi	166
+兽头式	shou tou shi	129
+手与脚合	shou yu jiao he	19
+双重	shuang chong	49
+双峰贯耳	shuang feng guan er	86
+双推手	shuang tui shou	180
+双震脚	shuang zhen jiao	159
+双撞捶	shuang zhuang chui	60
+顺鸾肘	shun luan zhou	112
+松腰叠胯	song yao die kua	29
+随曲就伸	sui qu jiu shen	14
+太极起式	tai ji qi shi	72
+太极拳	tai ji quan	213
+太极学	tai ji xue	58
+太极桩	tai ji zhuang	201
+提手上势	ti shou shang shi	101
+退步打虎式	tui bu da hu shi	71
+退步跨虎	tui bu kua hu	150
+退步压肘	tui bu ya zhou	176
+弯弓射虎	wan gong she hu	78
+往复须有折迭	wang fu xu you zhe die	10
+我独知人	wo du zhi ren	11
+窝里炮	wo li pao	110
+无过不及	wu guo bu ji	13
+无极式	wu ji shi	73
+无级学	wu ji xue	57
+无极桩	wu ji zhuang	200
+吴式太极拳	wu shi tai ji quan	74
+吴氏太极拳	wu shi tai ji quan	75
+武式太极拳	wu shi tai ji quan	55
+武氏太极拳	wu shi tai ji quan	54
+下步跨虎	xia bu kua hu	56
+下势	xia shi	79
+小擒打	xiao qin da	164
+斜单鞭	xie dan bian	80
+斜飞式	xie fei shi	103
+斜行拗步	xie xing niu bu	190
+虚非全然无力	xu fei quan ran wu li	4
+虚领顶劲	xu ling ding jing	47
+虚实清楚	xu shi qing chu	7
+悬顶竖项	xuan ding shu xiang	31
+旋风脚	xuan feng jiao	165
+掩手肱捶	yan shou gong chui	185
+杨式太极拳	yang shi tai ji quan	109
+杨氏太极拳	yang shi tai ji quan	108
+腰裆	yao dang	38
+腰脊为第一主宰	yao ji wei di yi zhu zai	34
+腰为车轴	yao wei che zhou	32
+野马分鬃	ye ma fen zong	160
+阴阳混一	yin yang hun yi	59
+用意松净	yong yi song jing	20
+右擦脚	you ca jiao	171
+右冲	you chong	118
+右打虎式	you da hu shi	91
+右蹬脚	you deng jiao	122
+右裹鞭炮	you guo bian pao	130
+右黄龙三揽水	you huang long san lan shui	125
+右虚则左实	you xu ze zuo shi	5
+预备式	yu bei shi	197
+玉女穿梭	yu nv chuan suo	158
+远拳近肘贴身靠	yuan quan jin zhou tie shen kao	202
+跃步护心捶	yue bu hu xin chui	146
+跃步斜行	yue bu xie xing	145
+运化转关	yun hua zhuan guan	39
+运劲如抽丝	yun jin ru chou si	15
+运手	yun shou	173
+云手	yun shou	85
+再收	zai shou	186
+斩手	zhan shou	139
+沾粘连随	zhan zhan lian sui	42
+展指舒掌	zhan zhi shu zhang	26
+震脚上步	zhen jiao shang bu	51
+指裆捶	zhi dang chui	154
+中盘	zhong pan	175
+肘底捶	zhou di chui	178
+肘底看捶	zhou di kan chui	36
+肘劲	zhou jing	204
+肘与膝合	zhou yu xi he	18
+转胫炮	zhuan jing pao	120
+转身白蛇吐信	zhuan shen bai she tu xin	94
+转身蹬脚	zhuan shen deng jiao	102
+转身六合	zhuan shen lu he	132
+转身双摆莲	zhuan shen shuang bai lian	149
+左擦脚	zuo ca jiao	170
+左冲	zuo chong	119
+左打虎式	zuo da hu shi	93
+左蹬脚	zuo deng jiao	123
+左裹鞭炮	zuo guo bian pao	131
+左黄龙三揽水	zuo huang long san lan shui	124
+左搂膝拗步	zuo lou xi niu bu	98
+左虚则右实	zuo xu ze you shi	6
+左右倒撵猴	zuo you dao nian hou	76
+左右倒转肱	zuo you dao zhuan gong	106
+左右分脚	zuo you fen jiao	104
+左右金鸡独立	zuo you jin ji du li	156
+左右搂膝拗步	zuo you lou xi niu bu	100

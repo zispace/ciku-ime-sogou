@@ -1,0 +1,68 @@
+# 词库名称: 网游-神魔传
+# 词库分类: 其它
+# 词库描述: 更多《网游-神魔传》信息请浏览 http://xin.766.com/
+# 词条样例: 初级时空轨迹、大块的护魂石、大块的武魂石、大块的武尊石、高级时空轨迹、鬼使者
+# 解析词数: 61
+# 解析异常: 0
+
+爆击加强	bao ji jia qiang	61
+宠物法术卷	chong wu fa shu juan	60
+初级时空轨迹	chu ji shi kong gui ji	59
+大块的护魂石	da kuai de hu hun shi	58
+大块的护灵石	da kuai de hu ling shi	57
+大块的护体石	da kuai de hu ti shi	56
+大块的武魂石	da kuai de wu hun shi	55
+大块的武神石	da kuai de wu shen shi	54
+大块的武尊石	da kuai de wu zun shi	53
+抵抗冰冻	di kang bing dong	52
+抵抗减速	di kang jian su	51
+抵抗恐惧	di kang kong ju	50
+抵抗晕眩	di kang yun xuan	49
+防御加强	fang yu jia qiang	48
+非战回魔	fei zhan hui mo	47
+非战回血	fei zhan hui xue	46
+高级时空轨迹	gao ji shi kong gui ji	45
+鬼使者	gui shi zhe	44
+海将军	hai jiang jun	43
+海玄武	hai xuan wu	42
+寒冰老祖	han bing lao zu	41
+昊苍	hao cang	1
+红铠刀神	hong kai dao shen	40
+魂石童子	hun shi tong zi	39
+火勾守护者	huo gou shou hu zhe	38
+火焰老祖	huo yan lao zu	37
+金怒猿	jin nu yuan	36
+金色马蹄	jin se ma ti	35
+狂神	kuang shen	34
+雷脊	lei ji	33
+命中加强	ming zhong jia qiang	32
+魔法上限加强	mo fa shang xian jia qiang	31
+魔界	mo jie	30
+霓裳	ni chang	29
+破碎的护魂石	po sui de hu hun shi	28
+破碎的护灵石	po sui de hu ling shi	27
+破碎的护体石	po sui de hu ti shi	26
+破碎的武魂石	po sui de wu hun shi	25
+破碎的武尊石	po sui de wu zun shi	24
+三头犬	san tou quan	23
+闪躲加强	shan duo jia qiang	22
+神界	shen jie	21
+生命上限加强	sheng ming shang xian jia qiang	20
+双刃小队长	shuang ren xiao dui zhang	19
+太极魂石	tai ji hun shi	18
+天王魂石	tian wang hun shi	17
+天墉城	tian yong cheng	16
+铁质马蹄	tie zhi ma ti	15
+铜质马蹄	tong zhi ma ti	14
+小块的护魂石	xiao kuai de hu hun shi	13
+小块的护灵石	xiao kuai de hu ling shi	12
+小块的护体石	xiao kuai de hu ti shi	11
+小块的武魂石	xiao kuai de wu hun shi	10
+小快的武神石	xiao kuai de wu shen shi	8
+小块的武尊石	xiao kuai de wu zun shi	9
+玄灵魂石	xuan ling hun shi	7
+夜蛟	ye jiao	6
+治疗效果加强	zhi liao xiao guo jia qiang	5
+自动补魔	zi dong bu mo	4
+自动补血	zi dong bu xue	3
+自动拾取物品	zi dong shi qu wu pin	2

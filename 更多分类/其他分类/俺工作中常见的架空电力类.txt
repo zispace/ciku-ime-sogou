@@ -1,0 +1,165 @@
+# 词库名称: 俺工作中常见的——架空电力类
+# 词库分类: 其他
+# 词库描述: 因为经常碰到这些词汇 好麻烦 所以就试试看吧 我也是第一次做 一天加一点点 一天比一天完善一点点吧
+# 词条样例: 湖南省送变电建设公司、人力资源部、调度信息中心、线路工程、输电线路工程
+# 解析词数: 158
+# 解析异常: 0
+
+安环部	an huan bu	13
+安全第一预防为主综合治理	an quan di yi yu fang wei zhu zong he zhi li	8
+安全管理体系	an quan guan li ti xi	118
+安全检查	an quan jian cha	102
+安全监察部门	an quan jian cha bu men	142
+安全例会	an quan li hui	103
+安全生产调度会	an quan sheng chan diao du hui	104
+安全生产调研报告	an quan sheng chan diao yan bao gao	7
+安全文明施工	an quan wen ming shi gong	131
+安全质量工作	an quan zhi liang gong zuo	9
+安委会	an wei hui	66
+办公区	ban gong qu	11
+爆破施工	bao po shi gong	28
+报审表	bao shen biao	53
+爆压	bao ya	75
+报验单	bao yan dan	56
+被交底人	bei jiao di ren	17
+财务部	cai wu bu	147
+测量工	ce liang gong	32
+插入式角钢	cha ru shi jiao gang	86
+承包	cheng bao	128
+承建	cheng jian	127
+抽查记录	chou cha ji lu	54
+出厂合格证明	chu chang he ge zheng ming	90
+出厂资料	chu chang zi liao	85
+初检	chu jian	69
+处理报告	chu li bao gao	64
+创优规划	chuang you gui hua	52
+达标投产	da biao tou chan	117
+大跨越	da kua yue	112
+地脚螺栓	di jiao luo shuan	88
+调度信息中心	diao du xin xi zhong xin	151
+反馈单	fan kui dan	60
+防盗锁	fang dao suo	33
+房屋拆迁	fang wu chai qian	111
+附件安装	fu jian an zhuang	72
+付款凭证	fu kuan ping zheng	110
+杆塔拉线	gan ta la xian	79
+杆塔组立	gan ta zu li	80
+钢材	gang cai	46
+钢管塔	gang guan ta	92
+钢筋焊接检验报告	gang jin han jie jian yan bao gao	84
+个人安全意识	ge ren an quan yi shi	10
+跟踪表	gen zong biao	89
+工程创优	gong cheng chuang you	51
+工程档案管理体系	gong cheng dang an guan li ti xi	22
+工程危险源识别	gong cheng wei xian yuan shi bie	158
+工程协调会	gong cheng xie tiao hui	37
+工机具	gong ji ju	41
+工机具租赁	gong ji ju zu lin	144
+工作联系单	gong zuo lian xi dan	62
+管理方案	guan li fang an	21
+贯入桩	guan ru zhuang	94
+灌注桩基础	guan zhu zhuang ji chu	95
+国家验收	guo jia yan shou	116
+焊接材料复检	han jie cai liao fu jian	45
+红马甲管理制度	hong ma jia guan li zhi du	3
+湖南省送变电建设公司	hu nan sheng song bian dian jian she gong si	154
+环境因素影响	huan jing yin su ying xiang	157
+会议纪要	hui yi ji yao	105
+会议精神	hui yi jing shen	12
+会议签到	hui yi qian dao	19
+会议签到单	hui yi qian dao dan	36
+混凝土	hun ning tu	138
+混凝土强度	hun ning tu qiang du	139
+混凝土试压强度检测	hun ning tu shi ya qiang du jian ce	1
+基础	ji chu	135
+基础开挖施工	ji chu kai wa shi gong	101
+基础隐蔽	ji chu yin bi	93
+吉林省吉能电力建设监理有限责任公司	ji lin sheng ji neng dian li jian she jian li you xian ze ren gong si	25
+技术人员	ji shu ren yuan	16
+检测单位	jian ce dan wei	40
+监理部	jian li bu	107
+检验报告	jian yan bao gao	130
+江苏华电铁塔制造有限公司	jiang su hua dian tie ta zhi zao you xian gong si	26
+交底人	jiao di ren	18
+角钢	jiao gang	87
+浇灌式	jiao guan shi	136
+接地装置	jie di zhuang zhi	70
+禁锢件	jin gu jian	47
+紧线	jin xian	73
+经理项目部	jing li xiang mu bu	24
+竣工草图	jun gong cao tu	63
+竣工程工	jun gong cheng gong	121
+开方	kai fang	71
+勘测设计院	kan ce she ji yuan	150
+抗压强度	kang ya qiang du	134
+抗折强度	kang zhe qiang du	133
+科技开发公司	ke ji kai fa gong si	148
+控制措施	kong zhi cuo shi	155
+林地使用证	lin di shi yong zheng	109
+林区施工	lin qu shi gong	42
+明细表	ming xi biao	115
+耐张	nai zhang	74
+赔偿	pei chang	113
+配合比	pei he bi	82
+评定记录	ping ding ji lu	137
+评估	ping gu	55
+评级记录	ping ji ji lu	98
+评价	ping jia	156
+器材部	qi cai bu	149
+青苗补偿	qing miao bu chang	122
+人力资源部	ren li zi yuan bu	153
+省公司及国网公司来文	sheng gong si ji guo wang gong si lai wen	20
+省级资质	sheng ji zi zhi	29
+施工承包商	shi gong cheng bao shang	108
+施工队	shi gong dui	2
+施工进度	shi gong jin du	58
+施工期间	shi gong qi jian	124
+施工情况汇报	shi gong qing kuang hui bao	6
+施工图会审	shi gong tu hui shen	106
+施工质量及评级	shi gong zhi liang ji ping ji	120
+事故调查	shi gu diao cha	65
+实现本工程的职业健康安全和环境管理目标	shi xian ben gong cheng de zhi ye jian kang an quan he huan jing guan li mu biao	5
+实业公司	shi ye gong si	145
+输电线路工程	shu dian xian lu gong cheng	140
+水土流失	shui tu liu shi	123
+送检	song jian	39
+台帐	tai zhang	132
+铁塔监造	tie ta jian zao	34
+铁塔组立施工	tie ta zu li shi gong	100
+委托单	wei tuo dan	83
+委托单位	wei tuo dan wei	129
+维修日志	wei xiu ri zhi	35
+问题单	wen ti dan	59
+文物普探	wen wu pu tan	114
+辖行政区	xia xing zheng qu	125
+线路复测	xian lu fu ce	97
+线路工程	xian lu gong cheng	141
+项目部	xiang mu bu	143
+项目总工	xiang mu zong gong	14
+锌锭质量检测记录表	xin ding zhi liang jian ce ji lu biao	48
+信息管理	xin xi guan li	49
+巡检	xun jian	38
+压接	ya jie	78
+压接工	ya jie gong	31
+岩石掏挖式基础开挖	yan shi tao wa shi ji chu kai wa	96
+验收	yan shou	30
+业务联系通知单	ye wu lian xi tong zhi dan	61
+应急预案	ying ji yu an	27
+优质工程评选	you zhi gong cheng ping xuan	50
+预检	yu jian	68
+原材料试验报告	yuan cai liao shi yan bao gao	119
+运检公司	yun jian gong si	146
+展放	zhan fang	77
+张力放线施工	zhang li fang xian shi gong	99
+整改	zheng gai	57
+政治部门	zheng zhi bu men	152
+质量保证资料	zhi liang bao zheng zi liao	91
+质量职业健康安全和环境管理整合体系管理手册	zhi liang zhi ye jian kang an quan he huan jing guan li zheng he ti xi guan li shou ce	4
+质量专责	zhi liang zhuan ze	15
+直线	zhi xian	76
+职业健康安全环境卫生情况通报	zhi ye jian kang an quan huan jing wei sheng qing kuang tong bao	23
+终检	zhong jian	67
+主要材料及构配件供货商资质	zhu yao cai liao ji gou pei jian gong huo shang zi zhi	44
+桩基检测	zhuang ji jian ce	81
+桩位	zhuang wei	126
+资质证明	zi zhi zheng ming	43

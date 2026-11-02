@@ -1,0 +1,287 @@
+# 词库名称: 证券投资名词
+# 词库分类: 其他
+# 词库描述: 收集到5581个词条，先整理了300条发上。
+# 词条样例: 阿尔法、阿拉伯货币基金组织、安全存量、按份共有、按份之债
+# 解析词数: 280
+# 解析异常: 0
+
+阿尔法	a er fa	279
+阿根廷证券委员会	a gen ting zheng quan wei yuan hui	278
+阿拉伯方法	a la bo fang fa	277
+阿拉伯非洲国际银行	a la bo fei zhou guo ji yin hang	276
+阿拉伯非洲经济发展银行	a la bo fei zhou jing ji fa zhan yin hang	275
+阿拉伯货币基金组织	a la bo huo bi ji jin zu zhi	274
+阿拉伯经济和社会发展基金会	a la bo jing ji he she hui fa zhan ji jin hui	273
+阿拉伯拉丁美洲银行	a la bo la ding mei zhou yin hang	272
+阿马歇尔	a ma xie er	280
+埃德拉投资公司	ai de la tou zi gong si	271
+安第斯储备基金会	an di si chu bei ji jin hui	270
+安第斯条约组织	an di si tiao yue zu zhi	269
+按份共有	an fen gong you	265
+按份之债	an fen zhi zhai	264
+按给价或更好价成交指令	an gei jia huo geng hao jia cheng jiao zhi ling	263
+按股分红	an gu fen hong	262
+按股分配	an gu fen pei	261
+安吉尔计划	an ji er ji hua	268
+按价计算	an jia ji suan	260
+按金	an jin	259
+按劳分红	an lao fen hong	258
+安全存量	an quan cun liang	267
+安全证券	an quan zheng quan	266
+暗息	an xi	255
+暗帐	an zhang	254
+按资分配	an zi fen pei	257
+按最好价成交指令	an zui hao jia cheng jiao zhi ling	256
+澳大利亚股票交易所所有普通股票价格指数	ao da li ya gu piao jiao yi suo suo you pu tong gu piao jia ge zhi shu	251
+奥地利学派	ao di li xue pai	253
+奥肯阿瑟	ao ken a se	252
+巴伐利亚抵押与承兑银行	ba fa li ya di ya yu cheng dui yin hang	250
+巴黎国际金融中心	ba li guo ji jin rong zhong xin	249
+巴黎金融市场	ba li jin rong shi chang	248
+巴黎统筹委员会	ba li tong chou wei yuan hui	247
+巴黎证券交易所	ba li zheng quan jiao yi suo	246
+巴黎证券市场	ba li zheng quan shi chang	245
+巴塞尔协定	ba sai er xie ding	244
+巴西银行	ba xi yin hang	243
+拜尔股份公司	bai er gu fen gong si	238
+百分比指令	bai fen bi zhi ling	240
+白骑士	bai qi shi	242
+白条抵库	bai tiao di ku	241
+半额股票	ban e gu piao	237
+半方差	ban fang cha	236
+半偏差	ban pian cha	235
+伴书	ban shu	234
+邦瑟公司	bang se gong si	233
+棒状图	bang zhuang tu	232
+保本分析	bao ben fen xi	225
+保兑	bao dui	224
+保兑信用证	bao dui xin yong zheng	223
+保兑银行	bao dui yin hang	222
+保付	bao fu	221
+保付支票	bao fu zhi piao	220
+保护债券持有人法令	bao hu zhai quan chi you ren fa ling	219
+报价委员会	bao jia wei yuan hui	179
+报价系统	bao jia xi tong	178
+保留收益	bao liu shou yi	218
+保留盈余	bao liu ying yu	217
+宝券	bao quan	226
+保全处分	bao quan chu fen	216
+保险	bao xian	215
+保险储备	bao xian chu bei	214
+保险单	bao xian dan	213
+保险费	bao xian fei	212
+保险公司	bao xian gong si	211
+保险股份公司	bao xian gu fen gong si	210
+保险合同	bao xian he tong	209
+保险金额	bao xian jin e	208
+保险利益	bao xian li yi	207
+保险免赔额	bao xian mian pei e	206
+保险赔偿	bao xian pei chang	205
+保险凭证	bao xian ping zheng	204
+保险期限	bao xian qi xian	203
+保险人	bao xian ren	202
+保险投资	bao xian tou zi	201
+保险委付	bao xian wei fu	200
+保险相互公司	bao xian xiang hu gong si	199
+保险业组织形式	bao xian ye zu zhi xing shi	198
+保险责任范围	bao xian ze ren fan wei	197
+包销	bao xiao	231
+包销差价	bao xiao cha jia	230
+包销发行	bao xiao fa xing	229
+包销人	bao xiao ren	228
+包销协议	bao xiao xie yi	227
+保证	bao zheng	196
+保证保险	bao zheng bao xian	195
+保证公司债	bao zheng gong si zhai	194
+保证购买契约	bao zheng gou mai qi yue	193
+保证股	bao zheng gu	192
+保证股利	bao zheng gu li	191
+保证股票	bao zheng gu piao	190
+保证金交易	bao zheng jin jiao yi	189
+保证金买长交易	bao zheng jin mai chang jiao yi	188
+保证金卖空交易	bao zheng jin mai kong jiao yi	187
+保证金要求	bao zheng jin yao qiu	186
+保证年金	bao zheng nian jin	185
+保证无损债券	bao zheng wu sun zhai quan	184
+保证信托债券	bao zheng xin tuo zhai quan	183
+保证债券	bao zheng zhai quan	182
+保证准备金	bao zheng zhun bei jin	181
+保值	bao zhi	180
+被保险人	bei bao xian ren	168
+被背书人	bei bei shu ren	167
+被参加承兑人	bei can jia cheng dui ren	166
+被参加付款人	bei can jia fu kuan ren	165
+背任罪	bei ren zui	174
+背书	bei shu	173
+背书出让	bei shu chu rang	172
+背书人	bei shu ren	171
+背书证书	bei shu zheng shu	170
+背书支票	bei shu zhi piao	169
+北四行	bei si hang	177
+贝它稳定性	bei ta wen ding xing	175
+贝它系数	bei ta xi shu	176
+被提名股东	bei ti ming gu dong	164
+奔驰式通货膨胀	ben chi shi tong huo peng zhang	163
+本国货币汇票	ben guo huo bi hui piao	162
+本行票据	ben hang piao ju	157
+本金	ben jin	161
+本利支付事务代理公司	ben li zhi fu shi wu dai li gong si	160
+本票	ben piao	159
+本期收益率	ben qi shou yi lv	158
+本益比	ben yi bi	156
+比较损益表	bi jiao sun yi biao	155
+比较资产负债表	bi jiao zi chan fu zhai biao	154
+比例代表制	bi li dai biao zhi	153
+比例原理	bi li yuan li	152
+比率分析	bi lv fen xi	151
+比率风险溢价	bi lv feng xian yi jia	150
+避税港	bi shui gang	147
+币值附加费	bi zhi fu jia fei	149
+币种可选债券	bi zhong ke xuan zhai quan	148
+边币	bian bi	146
+变动比例策略	bian dong bi li ce lue	129
+变动成本	bian dong cheng ben	128
+变动成本法	bian dong cheng ben fa	127
+变动利率债券	bian dong li lv zhai quan	126
+边际成本	bian ji cheng ben	145
+边际分析	bian ji fen xi	144
+边际贡献	bian ji gong xian	143
+边际生产力理论	bian ji sheng chan li li lun	142
+边际收入	bian ji shou ru	141
+边际收益	bian ji shou yi	140
+边际消费倾向	bian ji xiao fei qing xiang	139
+边际消费倾向递减规律	bian ji xiao fei qing xiang di jian gui lv	138
+边际效益	bian ji xiao yi	137
+边际效用	bian ji xiao yong	136
+边际效用价格	bian ji xiao yong jia ge	135
+边际效用学派	bian ji xiao yong xue pai	134
+边际要素成本	bian ji yao su cheng ben	133
+变率法	bian lv fa	125
+边沁强迫储蓄论	bian qin qiang po chu xu lun	132
+便士股票	bian shi gu piao	130
+变现性	bian xian xing	124
+变相发行货币	bian xiang fa xing huo bi	123
+贬值	bian zhi	131
+标价	biao jia	122
+表决权	biao jue quan	116
+表决权代理	biao jue quan dai li	115
+表决权股	biao jue quan gu	114
+表现股	biao xian gu	113
+标准成本	biao zhun cheng ben	121
+标准格式合同	biao zhun ge shi he tong	120
+标准行情	biao zhun hang qing	117
+标准普尔公司	biao zhun pu er gong si	119
+标准普尔股票价格综合指数	biao zhun pu er gu piao jia ge zong he zhi shu	118
+别除权	bie chu quan	112
+并股	bing gu	111
+并吞合并	bing tun he bing	110
+伯恩斯坦计划	bo en si tan ji hua	106
+拨款帐	bo kuan zhang	109
+波兰外贸股份有限公司	bo lan wai mao gu fen you xian gong si	108
+柏林证券交易所	bo lin zheng quan jiao yi suo	239
+波士顿利息	bo shi dun li xi	107
+不保兑信用证	bu bao dui xin yong zheng	99
+不变比例计划	bu bian bi li ji hua	98
+不变价格	bu bian jia ge	97
+不参加优先股	bu can jia you xian gu	96
+补仓	bu cang	105
+补偿股	bu chang gu	104
+补偿贸易	bu chang mao yi	103
+补偿性融资	bu chang xing rong zi	102
+补偿原理	bu chang yuan li	101
+布钞	bu chao	44
+补充准备金	bu chong zhun bei jin	100
+不当得利	bu dang de li	95
+不定期公债	bu ding qi gong zhai	94
+不定期国库券	bu ding qi guo ku quan	93
+不定期收回股票	bu ding qi shou hui gu piao	92
+不动产	bu dong chan	91
+不动产贷款	bu dong chan dai kuan	90
+不动产抵押	bu dong chan di ya	89
+不动产抵押公司债	bu dong chan di ya gong si zhai	88
+不动产抵押信用	bu dong chan di ya xin yong	87
+不动产抵押银行	bu dong chan di ya yin hang	86
+不动产抵押证券	bu dong chan di ya zheng quan	85
+不对称浮动利率本票	bu dui chen fu dong li lv ben piao	84
+不兑换通货	bu dui huan tong huo	83
+不兑换纸币	bu dui huan zhi bi	82
+部分参加优先股	bu fen can jia you xian gu	39
+部分偿还	bu fen chang huan	38
+部分海琴	bu fen hai qin	37
+不符合	bu fu he	81
+不附红利股票	bu fu hong li gu piao	80
+不附条件债券	bu fu tiao jian zhai quan	79
+不附息折价债券	bu fu xi zhe jia zhai quan	78
+不公开发行新股	bu gong kai fa xing xin gu	77
+不规则股利分配制度	bu gui ze gu li fen pei zhi du	76
+不合格票据	bu he ge piao ju	75
+不合行情价格	bu he hang qing jia ge	74
+不还本公司债	bu huan ben gong si zhai	73
+不记名背书	bu ji ming bei shu	72
+不记名储蓄	bu ji ming chu xu	71
+不记名公司债券	bu ji ming gong si zhai quan	70
+不记名股票	bu ji ming gu piao	69
+不记名临时证券	bu ji ming lin shi zheng quan	68
+不记名票据	bu ji ming piao ju	67
+不记名债券	bu ji ming zhai quan	66
+不记名支票	bu ji ming zhi piao	65
+不可撤销信用证	bu ke che xiao xin yong zheng	64
+不可抗力	bu ke kang li	63
+不可抗力的法律含义	bu ke kang li de fa lv han yi	62
+不可控成本	bu ke kong cheng ben	61
+不可取消信托	bu ke qu xiao xin tuo	60
+不可收回股	bu ke shou hui gu	59
+不可赎回优先股	bu ke shu hui you xian gu	58
+不可赎回债券	bu ke shu hui zhai quan	57
+不可转换股	bu ke zhuan huan gu	56
+不可转让信用工具	bu ke zhuan rang xin yong gong ju	55
+不可转让信用证	bu ke zhuan rang xin yong zheng	54
+不可转让债券	bu ke zhuan rang zhai quan	53
+不可转售证券	bu ke zhuan shou zheng quan	52
+布莱克模型	bu lai ke mo xing	43
+布莱克斯科勒模型	bu lai ke si ke le mo xing	42
+布雷顿森林会议	bu lei dun sen lin hui yi	41
+不能清偿	bu neng qing chang	51
+不确定信托	bu que ding xin tuo	50
+不同市场间差价	bu tong shi chang jian cha jia	49
+不完全票据	bu wan quan piao ju	48
+不稳定性价格	bu wen ding xing jia ge	47
+不限期收回股票	bu xian qi shou hui gu piao	46
+不相关股票	bu xiang guan gu piao	45
+布宜诺斯艾利斯证券交易所	bu yi nuo si ai li si zheng quan jiao yi suo	40
+财产	cai chan	36
+财产抵押	cai chan di ya	35
+财产股利	cai chan gu li	34
+财产股息	cai chan gu xi	33
+财产管理信托	cai chan guan li xin tuo	32
+财产清查	cai chan qing cha	31
+财产清查表	cai chan qing cha biao	30
+财产权	cai chan quan	29
+财产收入	cai chan shou ru	28
+财产税	cai chan shui	27
+财产所有权	cai chan suo you quan	26
+财产所有权的消灭	cai chan suo you quan de xiao mie	25
+财产信托	cai chan xin tuo	24
+财产债权	cai chan zhai quan	23
+财阀	cai fa	22
+财富	cai fu	21
+财富边际效用	cai fu bian ji xiao yong	20
+财经法纪审计	cai jing fa ji shen ji	19
+财团	cai tuan	18
+财团法人	cai tuan fa ren	17
+财务报表	cai wu bao biao	16
+财务报表分析	cai wu bao biao fen xi	15
+财务报表准则	cai wu bao biao zhun ze	14
+财务比率	cai wu bi lv	13
+财务风险	cai wu feng xian	12
+财务杠杆	cai wu gang gan	11
+财政	cai zheng	10
+财政包干	cai zheng bao gan	9
+财政拨款	cai zheng bo kuan	8
+财政补贴	cai zheng bu tie	7
+财政财务审计	cai zheng cai wu shen ji	6
+财政赤字	cai zheng chi zi	5
+财政法	cai zheng fa	3
+财政法律关系	cai zheng fa lv guan xi	2
+财政发行	cai zheng fa xing	4
+财政分配	cai zheng fen pei	1

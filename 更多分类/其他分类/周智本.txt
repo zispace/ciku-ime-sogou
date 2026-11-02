@@ -1,0 +1,92 @@
+# 词库名称: 周智本
+# 词库分类: 其他
+# 词库描述: 工作用
+# 词条样例: 惠水县、惠水县供电局、湾龙I回线、长黔线、主变
+# 解析词数: 85
+# 解析异常: 0
+
+摆榜线	bai bang xian	10
+摆关线	bai guan xian	11
+摆甲线	bai jia xian	13
+摆宁线	bai ning xian	15
+摆铁线	bai tie xian	14
+摆专线	bai zhuan xian	12
+长洞线	chang dong xian	73
+长关线	chang guan xian	74
+长黄线	chang huang xian	77
+长井线	chang jing xian	72
+长汽线	chang qi xian	76
+长黔线	chang qian xian	78
+长食线	chang shi xian	75
+电容器	dian rong qi	68
+段母线	duan mu xian	70
+供电局	gong dian ju	82
+惠安线	hui an xian	57
+惠城线	hui cheng xian	61
+惠肥线	hui fei xian	63
+惠峰线	hui feng xian	60
+惠改线	hui gai xian	64
+惠惠线	hui hui xian	65
+惠金线	hui jin xian	66
+惠酒线	hui jiu xian	34
+惠龙线	hui long xian	36
+惠马线	hui ma xian	56
+惠明线	hui ming xian	35
+惠泥线	hui ni xian	58
+惠水	hui shui	85
+惠水县	hui shui xian	84
+惠水县供电局	hui shui xian gong dian ju	83
+惠田线	hui tian xian	59
+惠岩线	hui yan xian	62
+龙城线	long cheng xian	45
+龙海线	long hai xian	47
+龙矶线	long ji xian	44
+龙芦线	long lu xian	41
+龙罗线	long luo xian	46
+龙毛杉线	long mao shan xian	42
+龙清线	long qing xian	37
+龙三线	long san xian	38
+龙申线	long shen xian	40
+龙小线	long xiao xian	39
+龙雅线	long ya xian	43
+芦水线	lu shui xian	5
+芦雅线	lu ya xian	4
+芦专线	lu zhuan xian	3
+毛塘线	mao tang xian	33
+毛新线	mao xin xian	30
+毛中线	mao zhong xian	32
+毛专线	mao zhuan xian	31
+南惠线	nan hui xian	67
+南塘惠冲线	nan tang hui chong xian	80
+宁斗线	ning dou xian	6
+宁岗线	ning gang xian	8
+宁黄线	ning huang xian	7
+宁专线	ning zhuan xian	9
+七城线	qi cheng xian	54
+七恒线	qi heng xian	50
+七晖线	qi hui xian	55
+七龙线	qi long xian	49
+七沙线	qi sha xian	48
+七铁线	qi tie xian	51
+七星线	qi xing xian	53
+七药线	qi yao xian	52
+杉抵线	shan di xian	27
+杉海团线	shan hai tuan xian	29
+杉黄线	shan huang xian	26
+杉专线	shan zhuan xian	28
+团坝线	tuan ba xian	1
+团厂线	tuan chang xian	2
+湾冲线	wan chong xian	81
+湾田线	wan tian xian	79
+羡董线	xian dong xian	23
+羡西线	xian xi xian	21
+羡新线	xian xin xian	24
+羡专线	xian zhuan xian	22
+雅洛线	ya luo xian	16
+雅麻线	ya ma xian	19
+雅绒线	ya rong xian	20
+雅太线	ya tai xian	18
+雅塘线	ya tang xian	25
+雅专线	ya zhuan xian	17
+站用变	zhan yong bian	69
+主变	zhu bian	71

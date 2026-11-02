@@ -1,0 +1,98 @@
+# 词库名称: STARUST男性藝人
+# 词库分类: 其他
+# 词库描述: STARUST男性藝人
+# 词条样例: 芦原伊織、安藤政信、井澤勇貴、石居拓麻、大下源一郎、大西信満
+# 解析词数: 91
+# 解析异常: 0
+
+安藤政信	an teng zheng xin	87
+安田暁	an tian xiao	4
+白川雄大	bai chuan xiong da	47
+百瀬柊生	bai lai zhong sheng	7
+坂本爽	ban ben shuang	55
+板東英二	ban dong ying er	18
+濱田岳	bang tian yue	20
+北村匠海	bei cun jiang hai	67
+北田靖真	bei tian jing zhen	68
+本郷奏多	ben xiang zou duo	13
+長町太郎	chang ding tai lang	26
+川久保拓司	chuan jiu bao tuo si	69
+大倉裕真	da cang yu zhen	76
+大西信満	da xi xin man	74
+大下源一郎	da xia yuan yi lang	75
+島田翼	dao tian yi	49
+法月康平	fa yue kang ping	22
+豊田裕也	feng tian yu ye	31
+福本有希	fu ben you xi	16
+冨浦智嗣	fu pu zhi si	32
+福山聖二	fu shan sheng er	15
+福田佑亮	fu tian you liang	17
+岡田将生	gang tian jiang sheng	73
+高村晃平	gao cun huang ping	42
+高岡蒼甫	gao gang cang fu	45
+高木万平	gao mu wan ping	43
+高木心平	gao mu xin ping	44
+宮本克明	gong ben ke ming	8
+合田雅吏	he tian ya li	60
+河野朝哉	he ye chao zai	59
+黒川	hei chuan	61
+吉田大輝	ji tian da hui	1
+加藤康起	jia teng kang qi	71
+兼子舜	jian zi shun	70
+津田健次郎	jin tian jian ci lang	33
+井上東万	jing shang dong wan	79
+井澤勇貴	jing shi yong gui	86
+久保翔	jiu bao xiang	64
+橘義尋	ju yi xun	38
+栗田将輝	li tian jiang hui	62
+林遣都	lin qian dou	19
+柳楽優弥	liu le you mi	5
+滝口幸広	long kou xing guang	41
+芦原伊織	lu yuan yi zhi	88
+麻田健人	ma tian jian ren	89
+木村啓太	mu cun qi tai	65
+木咲直人	mu xiao zhi ren	66
+青木崇高	qing mu chong gao	91
+清水大樹	qing shui da shu	48
+秋山寛	qiu shan kuan	90
+泉澤俊希	quan shi jun xi	83
+三浦力	san pu li	10
+三浦悠	san pu you	11
+森崎	sen qi	6
+山田孝之	shan tian xiao zhi	3
+上杉翔	shang shan xiang	78
+石部雅紀	shi bu ya ji	84
+石居拓麻	shi ju tuo ma	85
+澤畠流星	shi tian liu xing	52
+市原隼人	shi yuan sun ren	82
+水野真典	shui ye zhen dian	9
+松岡佑季	song gang you ji	12
+太賀	tai he	46
+田辺季正	tian bian ji zheng	35
+田辺修斗	tian bian xiu dou	36
+田口司	tian kou si	40
+田中幸太朗	tian zhong xing tai lang	37
+窪田正孝	wa tian zheng xiao	63
+夕輝壽太	xi hui shou tai	2
+西念未優	xi nian wei you	56
+西山潤	xi shan run	24
+細田	xi tian	14
+小柳友	xiao liu you	57
+小西遼生	xiao xi liao sheng	58
+小野健斗	xiao ye jian dou	72
+塩谷瞬	yan gu shun	50
+央川奈知	yang chuan nai zhi	77
+野村真	ye cun zhen	23
+伊藤涼太	yi teng liang tai	80
+伊藤庸介	yi teng yong jie	81
+永島謙二郎	yong dao qian er lang	29
+勇気	yong qi	21
+中島広稀	zhong dao guang xi	28
+中江大樹	zhong jiang da shu	30
+中林大樹	zhong lin da shu	27
+塚田健太	zhong tian jian tai	34
+中屋力	zhong wu li	25
+竹財輝之助	zhu cai hui zhi zhu	39
+椎名桔平	zhui ming ju ping	51
+佐藤永典	zuo teng yong dian	54
+佐野和真	zuo ye he zhen	53

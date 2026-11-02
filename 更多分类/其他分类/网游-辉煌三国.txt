@@ -1,0 +1,214 @@
+# 词库名称: 网游-辉煌三国
+# 词库分类: 其它
+# 词库描述: 更多《网游-辉煌三国》信息请浏览 http://xin.766.com/
+# 词条样例: 八卦阵图、白色装备箱、白银宝箱、宝石箱、背部、传音符
+# 解析词数: 207
+# 解析异常: 0
+
+安民告示	an min gao shi	207
+八卦阵图	ba gua zhen tu	206
+白色装备箱	bai se zhuang bei xiang	205
+白银宝箱	bai yin bao xiang	204
+白银钥匙	bai yin yao shi	203
+宝石箱	bao shi xiang	202
+背部	bei bu	201
+背部装备盒	bei bu zhuang bei he	200
+备城门	bei cheng men	199
+别驾	bie jia	198
+兵法心得	bing fa xin de	197
+伯乐包	bo le bao	196
+伯乐符	bo le fu	195
+补给技巧	bu gei ji qiao	194
+不更	bu geng	193
+藏宝图	cang bao tu	192
+城防技术	cheng fang ji shu	191
+丞相	cheng xiang	7
+储存技术	chu cun ji shu	190
+传音符	chuan yin fu	189
+刺史	ci shi	188
+大还丹	da huan dan	185
+大上造	da shang zao	184
+大庶长	da shu chang	183
+打造技巧	da zao ji qiao	187
+大夫	dai fu	186
+典民令	dian min ling	182
+督邮	du you	181
+防护技巧	fang hu ji qiao	180
+防御	fang yu	179
+凤羽	feng yu	178
+腐蚀剂	fu shi ji	177
+负重技术	fu zhong ji shu	176
+高级八卦阵图	gao ji ba gua zhen tu	175
+高级金刚钻	gao ji jin gang zuan	174
+高级开山锤	gao ji kai shan chui	173
+高级鲁班斧	gao ji lu ban fu	172
+高级迁城令	gao ji qian cheng ling	171
+高级神农锄	gao ji shen nong chu	170
+高级税吏鞭	gao ji shui li bian	169
+高级推恩令	gao ji tui en ling	168
+高级陷阵战鼓	gao ji xian zhen zhan gu	167
+高级玄铁炉	gao ji xuan tie lu	166
+公乘	gong cheng	164
+公大夫	gong dai fu	163
+攻击	gong ji	165
+公士	gong shi	162
+古朴木盒	gu pu mu he	161
+官大夫	guan da fu	159
+关内侯	guan nei hou	160
+官职	guan zhi	158
+韩信三篇	han xin san pian	157
+合成技巧	he cheng ji qiao	156
+红宝石	hong bao shi	155
+虎符	hu fu	154
+黄金宝箱	huang jin bao xiang	153
+黄金钥匙	huang jin yao shi	152
+黄玉	huang yu	151
+灰色装备箱	hui se zhuang bei xiang	150
+火药筒	huo yao tong	149
+急行军令	ji xing jun ling	148
+驾驭技巧	jia yu ji qiao	147
+肩部	jian bu	146
+肩部装备盒	jian bu zhuang bei he	145
+建筑技术	jian zhu ji shu	144
+建筑图纸	jian zhu tu zhi	143
+脚部	jiao bu	142
+脚部装备盒	jiao bu zhuang bei he	141
+金疮药	jin chuang yao	140
+金刚钻	jin gang zuan	139
+锦囊	jin nang	138
+颈部	jing bu	135
+颈部装备盒	jing bu zhuang bei he	134
+精力	jing li	137
+旌旗	jing qi	3
+精致珠宝盒	jing zhi zhu bao he	136
+九花玉露丸	jiu hua yu lu wan	133
+九转还魂丹	jiu zhuan huan hun dan	132
+军令状	jun ling zhuang	131
+军旗	jun qi	130
+开山锤	kai shan chui	129
+砍伐技术	kan fa ji shu	128
+考工记简章	kao gong ji jian zhang	127
+考工记精编	kao gong ji jing bian	126
+考工记秘录	kao gong ji mi lu	125
+科技名称	ke ji ming cheng	124
+骷髅	ku lou	1
+蓝宝石	lan bao shi	123
+里魁	li kui	122
+练兵技巧	lian bing ji qiao	121
+练兵经验	lian bing jing yan	120
+列侯	lie hou	119
+鲁班便笺	lu ban bian jian	118
+鲁班残页	lu ban can ye	117
+鲁班草图	lu ban cao tu	116
+鲁班传人	lu ban chuan ren	115
+鲁班斧	lu ban fu	114
+鲁班秘录	lu ban mi lu	113
+鲁班全集	lu ban quan ji	112
+鲁班书册	lu ban shu ce	111
+掠夺技巧	lue duo ji qiao	108
+绿色装备箱	lv se zhuang bei xiang	110
+绿松石	lv song shi	109
+猛火油罐	meng huo you guan	106
+盟主令	meng zhu ling	107
+免战牌	mian zhan pai	105
+名帖	ming tie	104
+墨家宝典	mo jia bao dian	103
+墨家残卷	mo jia can juan	102
+墨家弟子	mo jia di zi	101
+墨家古籍	mo jia gu ji	100
+墨家秘笈	mo jia mi ji	99
+墨家散页	mo jia san ye	98
+墨家图纸	mo jia tu zhi	97
+木牛流马	mu niu liu ma	96
+内政	nei zheng	95
+抛射技巧	pao she ji qiao	94
+平民	ping min	93
+迁城令	qian cheng ling	92
+乾坤珠	qian kun zhu	91
+蔷夫	qiang fu	90
+强化石	qiang hua shi	89
+巧手符	qiao shou fu	88
+青囊书	qing nang shu	87
+青铜宝箱	qing tong bao xiang	86
+青铜钥匙	qing tong yao shi	85
+清心丸	qing xin wan	84
+请战书	qing zhan shu	83
+啬夫	se fu	6
+商队契约	shang dui qi yue	82
+上造	shang zao	81
+少上造	shao shang zao	80
+赦免文书	she mian wen shu	79
+什长	shen chang	76
+神农锄	shen nong chu	78
+师皇针	shi huang zhen	77
+饰品	shi pin	75
+饰品装备盒	shi pin zhuang bei he	74
+手臂	shou bi	73
+手臂装备盒	shou bi zhuang bei he	72
+手指	shou zhi	71
+手指装备盒	shou zhi zhuang bei he	70
+税吏鞭	shui li bian	69
+驷车庶长	si che shu chang	4
+太守	tai shou	68
+讨伐令	tao fa ling	67
+体力	ti li	66
+天工符	tian gong fu	65
+天元丹	tian yuan dan	64
+亭长	ting zhang	63
+通灵甘草	tong ling gan cao	62
+统帅	tong shuai	61
+统帅能力	tong shuai neng li	60
+头部	tou bu	59
+头部装备盒	tou bu zhuang bei he	58
+推恩令	tui en ling	57
+挖掘技术	wa jue ji shu	56
+委托文书	wei tuo wen shu	54
+维修技术	wei xiu ji shu	55
+文曲星符	wen qu xing fu	53
+五大夫	wu da fu	49
+武器	wu qi	52
+武器装备盒	wu qi zhuang bei he	51
+武曲星符	wu qu xing fu	50
+伍长	wu zhang	48
+犀角	xi jiao	46
+稀世珠宝盒	xi shi zhu bao he	47
+洗髓丹	xi sui dan	45
+县令	xian ling	43
+县长	xian zhang	44
+陷阵战鼓	xian zhen zhan gu	42
+信鸽	xin ge	41
+行军技巧	xing jun ji qiao	40
+醒神丹	xing shen dan	39
+胸部	xiong bu	38
+胸部装备盒	xiong bu zhuang bei he	37
+玄铁	xuan tie	36
+玄铁炉	xuan tie lu	35
+血榴石	xue liu shi	34
+驯马技巧	xun ma ji qiao	33
+腰部	yao bu	32
+腰部装备盒	yao bu zhuang bei he	31
+徭役令	yao yi ling	5
+冶炼技术	ye lian ji shu	30
+勇武	yong wu	29
+右更	you geng	28
+右庶长	you shu chang	27
+援军令	yuan jun ling	26
+簪袅	zan niao	2
+战斗技巧	zhan dou ji qiao	25
+招贤榜	zhao xian bang	24
+侦察技巧	zhen cha ji qiao	23
+智多星符	zhi duo xing fu	20
+治军之道	zhi jun zhi dao	18
+智谋	zhi mou	19
+止血散	zhi xue san	22
+制造技术	zhi zao ji shu	21
+中更	zhong geng	17
+种植技术	zhong zhi ji shu	16
+州牧	zhou mu	15
+珠宝盒	zhu bao he	14
+紫水晶	zi shui jing	13
+钻石	zuan shi	12
+左更	zuo geng	11
+坐骑	zuo qi	9
+坐骑缰绳	zuo qi jiang sheng	8
+左庶长	zuo shu chang	10

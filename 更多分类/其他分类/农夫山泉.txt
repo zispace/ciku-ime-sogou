@@ -1,0 +1,289 @@
+# 词库名称: 农夫山泉
+# 词库分类: 其他
+# 词库描述: 农夫山泉齐齐哈尔客户名称及常用词
+# 词条样例: 龙南超市、百家乐超市、人和超市、吉星超市、鑫利超市
+# 解析词数: 282
+# 解析异常: 0
+
+爱家超市	ai jia chao shi	38
+安居超市	an ju chao shi	200
+安立超市	an li chao shi	184
+百丰超市	bai feng chao shi	206
+白鹤超市	bai he chao shi	159
+白鹤洗浴	bai he xi yu	132
+百花超市	bai hua chao shi	197
+百花电子成水摊	bai hua dian zi cheng shui tan	8
+百花园超市	bai hua yuan chao shi	236
+佰佳超市	bai jia chao shi	223
+百家乐超市	bai jia le chao shi	279
+百乐超市	bai le chao shi	170
+百顺超市	bai shun chao shi	235
+佰兴超市	bai xing chao shi	233
+百姓超市	bai xing chao shi	257
+佰源食杂店	bai yuan shi za dian	36
+宝洁化妆食品超市	bao jie hua zhuang shi pin chao shi	32
+报亭	bao ting	13
+报亭水摊	bao ting shui tan	16
+宝盈超市	bao ying chao shi	237
+薄利超市	bo li chao shi	221
+厂北超市	chang bei chao shi	142
+常客超市	chang ke chao shi	48
+超起超市	chao qi chao shi	112
+超市话吧	chao shi hua ba	74
+超越超市	chao yue chao shi	104
+晨曦超市	chen xi chao shi	190
+诚意超市	cheng yi chao shi	150
+诚志超市	cheng zhi chao shi	219
+春林超市	chun lin chao shi	136
+崔波超市	cui bo chao shi	144
+大班廊水摊	da ban lang shui tan	9
+大斌超市	da bin chao shi	181
+大龙超市	da long chao shi	267
+大魏超市	da wei chao shi	50
+帝康超市	di kang chao shi	47
+东泉超市	dong quan chao shi	24
+东兴超市	dong xing chao shi	28
+放心商亭	fang xin shang ting	187
+芬红超市	fen hong chao shi	188
+丰荣超市	feng rong chao shi	210
+福多多超市	fu duo duo chao shi	66
+福丰超市	fu feng chao shi	111
+福来食杂店	fu lai shi za dian	77
+福录超市	fu lu chao shi	203
+福鑫超市	fu xin chao shi	62
+福源超市	fu yuan chao shi	133
+公厕水摊	gong ce shui tan	15
+光大水摊	guang da shui tan	3
+广发超市	guang fa chao shi	107
+广角超市	guang jiao chao shi	63
+国红超市	guo hong chao shi	240
+国贸成水摊	guo mao cheng shui tan	7
+国美综合超市	guo mei zong he chao shi	276
+国萍超市	guo ping chao shi	215
+海山超市	hai shan chao shi	61
+韩家超市	han jia chao shi	193
+汉文超市	han wen chao shi	242
+好邻居超市	hao lin ju chao shi	87
+好事多超市	hao shi duo chao shi	250
+好再来粗粮	hao zai lai cu liang	130
+和合超市	he he chao shi	166
+鹤鸣超市	he ming chao shi	155
+鹤平超市	he ping chao shi	255
+和平二小超市	he ping er xiao chao shi	29
+鹤乡新城超市	he xiang xin cheng chao shi	94
+和苑超市	he yuan chao shi	262
+红波超市	hong bo chao shi	25
+红丰超市	hong feng chao shi	229
+鸿盛源超市	hong sheng yuan chao shi	52
+鸿食杂店水滩	hong shi za dian shui tan	30
+红阳超市	hong yang chao shi	100
+宏远超市	hong yuan chao shi	2
+宏云超市	hong yun chao shi	86
+话吧超市	hua ba chao shi	154
+话吧食杂店	hua ba shi za dian	82
+桦桦饮品超市	hua hua yin pin chao shi	162
+华利友超市	hua li you chao shi	97
+黄山超市	huang shan chao shi	183
+汇博广场	hui bo guang chang	72
+汇丰超市	hui feng chao shi	83
+汇龙烟酒	hui long yan jiu	39
+惠民旅馆	hui min lv guan	6
+吉隆超市	ji long chao shi	119
+吉星超市	ji xing chao shi	272
+嘉宝超市	jia bao chao shi	251
+佳宾超市	jia bin chao shi	192
+嘉家乐超市	jia jia le chao shi	99
+家家乐超市	jia jia le chao shi	231
+家乐福超市	jia le fu chao shi	173
+佳品超市	jia pin chao shi	60
+佳信食品超市	jia xin shi pin chao shi	31
+嘉兴超市	jia xing chao shi	121
+佳悦超市	jia yue chao shi	125
+佳月超市	jia yue chao shi	198
+建兴超市	jian xing chao shi	22
+姐妹超市	jie mei chao shi	53
+金福便利	jin fu bian li	265
+巾帼超市	jin guo chao shi	102
+金苹果超市	jin ping guo chao shi	202
+金秋食杂	jin qiu shi za	218
+金太阳超市	jin tai yang chao shi	56
+金天圆超市	jin tian yuan chao shi	123
+金旺旺超市	jin wang wang chao shi	264
+金校园超市	jin xiao yuan chao shi	245
+金源超市	jin yuan chao shi	81
+晶晶超市	jing jing chao shi	59
+景南超市	jing nan chao shi	259
+敬贤冷饮	jing xian leng yin	228
+景新农贸市场	jing xin nong mao shi chang	46
+景园超市	jing yuan chao shi	260
+聚宝元超市	ju bao yuan chao shi	174
+聚金超市	ju jin chao shi	152
+爵士英皇	jue shi ying huang	34
+军政超市	jun zheng chao shi	153
+开心超市	kai xin chao shi	254
+康乐福超市	kang le fu chao shi	151
+康园超市	kang yuan chao shi	124
+客来超市	ke lai chao shi	141
+可心食杂店	ke xin shi za dian	78
+昆鹏超市	kun peng chao shi	246
+来顺超市	lai shun chao shi	195
+老百姓超市	lao bai xing chao shi	114
+乐乐仓买	le le cang mai	167
+乐买超市	le mai chao shi	268
+丽富食杂店	li fu shi za dian	33
+丽国超市	li guo chao shi	138
+丽君超市	li jun chao shi	164
+利鑫超市	li xin chao shi	128
+联营食杂店	lian ying shi za dian	40
+零利超市	ling li chao shi	230
+龙达超市	long da chao shi	280
+龙鹤超市	long he chao shi	214
+隆和源超市	long he yuan chao shi	143
+隆华超市	long hua chao shi	207
+龙南超市	long nan chao shi	282
+龙南商亭	long nan shang ting	212
+龙平超市	long ping chao shi	201
+龙盛超市	long sheng chao shi	180
+龙腾超市	long teng chao shi	179
+龙兴源超市	long xing yuan chao shi	248
+隆源超市	long yuan chao shi	273
+龙源超市	long yuan chao shi	238
+露露便利店	lu lu bian li dian	239
+茂源超市	mao yuan chao shi	216
+美超超市	mei chao chao shi	194
+梦忆超市	meng yi chao shi	68
+妙境超市	miao jing chao shi	226
+民航超市	min hang chao shi	103
+民建超市	min jian chao shi	145
+明园超市	ming yuan chao shi	158
+娜娜超市	na na chao shi	96
+南北超市	nan bei chao shi	51
+南二水摊	nan er shui tan	12
+南花园超市	nan hua yuan chao shi	146
+南三水摊	nan san shui tan	11
+南幼超市	nan you chao shi	148
+农垦超市	nong ken chao shi	65
+胖姐综合	pang jie zong he	79
+鹏飞超市	peng fei chao shi	224
+便宜超市	pian yi chao shi	271
+平安里超市	ping an li chao shi	281
+起点超市	qi dian chao shi	88
+琦琦超市	qi qi chao shi	57
+强大超市	qiang da chao shi	234
+清逸网吧	qing yi wang ba	156
+庆源超市	qing yuan chao shi	244
+全胜超市	quan sheng chao shi	227
+全兴超市	quan xing chao shi	64
+全友超市	quan you chao shi	220
+人和超市	ren he chao shi	277
+日源超市	ri yuan chao shi	26
+日月源超市	ri yue yuan chao shi	196
+荣昌超市	rong chang chao shi	149
+荣华超市	rong hua chao shi	58
+荣江食杂店	rong jiang shi za dian	37
+荣胜超市	rong sheng chao shi	110
+润发副食	run fa fu shi	186
+三江超市	san jiang chao shi	269
+三院水摊	san yuan shui tan	4
+盛鑫超市	sheng xin chao shi	247
+盛兴便利店	sheng xing bian li dian	45
+胜源旅店	sheng yuan lv dian	266
+世纪龙腾网吧	shi ji long teng wang ba	95
+师院食堂	shi yuan shi tang	106
+食杂店	shi za dian	263
+双盛园超市	shuang sheng yuan chao shi	89
+双旺超市	shuang wang chao shi	108
+水果亭	shui guo ting	204
+水摊	shui tan	17
+顺鹏超市	shun peng chao shi	116
+顺心商亭	shun xin shang ting	209
+四方缘超市	si fang yuan chao shi	232
+苏果超市	su guo chao shi	67
+唐人街洗浴	tang ren jie xi yu	35
+天力超市	tian li chao shi	55
+天天超市	tian tian chao shi	249
+田园便利店	tian yuan bian li dian	185
+天园超市	tian yuan chao shi	140
+铁道饭店超市	tie dao fan dian chao shi	135
+同福园超市	tong fu yuan chao shi	76
+同鑫超市	tong xin chao shi	134
+万家兴超市	wan jia xing chao shi	41
+万利达超市	wan li da chao shi	126
+万盛隆超市	wan sheng long chao shi	127
+旺吉食杂店	wang ji shi za dian	27
+旺喜多超市	wang xi duo chao shi	189
+伟华超市	wei hua chao shi	54
+伟民超市	wei min chao shi	19
+喜好多超市	xi hao duo chao shi	175
+小和平超市	xiao he ping chao shi	169
+晓姐妹超市	xiao jie mei chao shi	43
+小明食杂	xiao ming shi za	115
+小香超市	xiao xiang chao shi	91
+晓晓超市	xiao xiao chao shi	252
+校园食杂	xiao yuan shi za	105
+鑫安居超市	xin an ju chao shi	222
+鑫宝综合	xin bao zong he	73
+鑫达超市	xin da chao shi	157
+鑫发达超市	xin fa da chao shi	213
+鑫福金超市	xin fu jin chao shi	70
+新工超市	xin gong chao shi	131
+鑫和平超市	xin he ping chao shi	163
+鑫宏超市	xin hong chao shi	129
+鑫慧园超市	xin hui yuan chao shi	84
+鑫佳超市	xin jia chao shi	208
+鑫家惠超市	xin jia hui chao shi	275
+鑫家乐超市	xin jia le chao shi	93
+新江超市	xin jiang chao shi	177
+鑫金钰超市	xin jin yu chao shi	118
+新开超市	xin kai chao shi	42
+鑫来食品超市	xin lai shi pin chao shi	44
+鑫利超市	xin li chao shi	270
+鑫龙南超市	xin long nan chao shi	211
+鑫梦超市	xin meng chao shi	117
+新民烟摊	xin min yan tan	1
+鑫朋超市	xin peng chao shi	278
+鑫秋超市	xin qiu chao shi	205
+鑫盛超市	xin sheng chao shi	274
+新天地超市	xin tian di chao shi	191
+鑫旺达超市	xin wang da chao shi	161
+鑫鑫超市	xin xin chao shi	165
+馨阳超市	xin yang chao shi	256
+鑫英超市	xin ying chao shi	160
+鑫宇超市	xin yu chao shi	171
+鑫源超市	xin yuan chao shi	253
+欣悦超市	xin yue chao shi	85
+星海超市	xing hai chao shi	23
+兴航超市	xing hang chao shi	109
+星林超市	xing lin chao shi	137
+兴隆超市	xing long chao shi	258
+兴盛超市	xing sheng chao shi	243
+兴盛源超市	xing sheng yuan chao shi	176
+兴顺旅店	xing shun lv dian	80
+兴旺超市	xing wang chao shi	92
+旭升超市	xu sheng chao shi	182
+雪莲花超市	xue lian hua chao shi	261
+雪盈超市	xue ying chao shi	69
+迅捷超市	xun jie chao shi	98
+烟摊	yan tan	14
+宜家超市	yi jia chao shi	122
+毅佳超市	yi jia chao shi	49
+宜联超市	yi lian chao shi	113
+一中超市	yi zhong chao shi	75
+永平超市	yong ping chao shi	147
+育福超市	yu fu chao shi	20
+玉梅超市	yu mei chao shi	217
+育英副食	yu ying fu shi	21
+远方超市	yuan fang chao shi	71
+缘梦超市	yuan meng chao shi	225
+悦红超市	yue hong chao shi	172
+跃跃超市	yue yue chao shi	168
+云燕超市	yun yan chao shi	178
+增智超市	zeng zhi chao shi	241
+站前公寓食杂店	zhan qian gong yu shi za dian	139
+正德酱园	zheng de jiang yuan	120
+中国水摊	zhong guo shui tan	10
+中国烟摊	zhong guo yan tan	5
+中一超市	zhong yi chao shi	90
+众源超市	zhong yuan chao shi	101
+综合超市	zong he chao shi	199
+纵横网吧	zong heng wang ba	18

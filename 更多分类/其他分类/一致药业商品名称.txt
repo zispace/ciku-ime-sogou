@@ -1,0 +1,298 @@
+# 词库名称: 一致药业商品名称
+# 词库分类: 其他
+# 词库描述: 一致药业所经营的品种名称
+# 词条样例: 滋补养生类中成药、助消化类药物、中枢兴奋剂和抗重症肌无力类药物、止血药及血管收缩剂类药物、镇静催眠类药物
+# 解析词数: 291
+# 解析异常: 0
+
+氨基酸及蛋白质类药物	an ji suan ji dan bai zhi lei yao wu	2
+安胎产后康复用药	an tai chan hou kang fu yong yao	1
+保健酒类	bao jian jiu lei	4
+保健品	bao jian pin	5
+保健食品	bao jian shi pin	6
+鼻科用药	bi ke yong yao	7
+避孕类药物	bi yun lei yao wu	8
+便利品	bian li pin	9
+补气类药物	bu qi lei yao wu	10
+补阳类药物	bu yang lei yao wu	11
+补益肝肾类药物	bu yi gan shen lei yao wu	12
+补益类药物	bu yi lei yao wu	13
+补阴类药物	bu yin lei yao wu	14
+成人保健用品	cheng ren bao jian yong pin	17
+除痘类	chu dou lei	18
+处方药	chu fang yao	19
+雌激素及孕激素类药物	ci ji su ji yun ji su lei yao wu	20
+促白细胞增生类药物	cu bai xi bao zeng sheng lei yao wu	21
+促销品	cu xiao pin	22
+促性激素类药物	cu xing ji su lei yao wu	23
+大环内酯类药物	da huan nei zhi lei yao wu	24
+电解质平衡调节类药物	dian jie zhi ping heng tiao jie lei yao wu	25
+冬虫夏草系列	dong chong xia cao xi lie	30
+多糖及脂类药物	duo tang ji zhi lei yao wu	31
+耳科用药	er ke yong yao	35
+儿科中成药	er ke zhong cheng yao	32
+儿童补益类药物	er tong bu yi lei yao wu	33
+儿童用药	er tong yong yao	34
+非成瘾性镇痛类药物	fei cheng yin xing zhen tong lei yao wu	36
+非处方药	fei chu fang yao	37
+风湿类药物	feng shi lei yao wu	38
+复方氨基酸类药物	fu fang an ji suan lei yao wu	41
+妇科用药	fu ke yong yao	39
+妇科中成药	fu ke zhong cheng yao	40
+改善睡眠类	gai shan shui mian lei	42
+肝病辅助类药物	gan bing fu zhu lei yao wu	43
+肝病用药及肝病辅助类药物	gan bing yong yao ji gan bing fu zhu lei yao wu	44
+肝胆用药	gan dan yong yao	45
+感冒类药物	gan mao lei yao wu	46
+个人清洁消毒护理品	ge ren qing jie xiao du hu li pin	47
+功能性化妆品	gong neng xing hua zhuang pin	48
+骨伤科用药	gu shang ke yong yao	49
+骨伤科中成药	gu shang ke zhong cheng yao	50
+过敏反应介质阻滞剂类药物	guo min fan ying jie zhi zu zhi ji lei yao wu	51
+海味系列	hai wei xi lie	52
+核酸类药物	he suan lei yao wu	53
+喉科用药	hou ke yong yao	54
+护发用品	hu fa yong pin	58
+护肤用品	hu fu yong pin	59
+护理品	hu li pin	60
+护理用品	hu li yong pin	61
+护手足用品	hu shou zu yong pin	62
+呼吸类中成药	hu xi lei zhong cheng yao	55
+呼吸系统用药	hu xi xi tong yong yao	56
+呼吸兴奋剂类药物	hu xi xing fen ji lei yao wu	57
+护眼用品	hu yan yong pin	63
+花旗参系列	hua qi can xi lie	64
+缓泻类药物	huan xie lei yao wu	65
+磺胺类药物	huang an lei yao wu	66
+活血化瘀类药物	huo xue hua yu lei yao wu	67
+季节性商品	ji jie xing shang pin	73
+计生	ji sheng	71
+计生用品	ji sheng yong pin	72
+激素及调节内分泌功能类药物	ji su ji tiao jie nei fen mi gong neng lei yao wu	69
+激素类抗肿瘤药物	ji su lei kang zhong liu yao wu	70
+机体免疫功能药	ji ti mian yi gong neng yao	68
+家庭保健设备	jia ting bao jian she bei	74
+家庭急救用品	jia ting ji jiu yong pin	75
+家庭清洁卫生用品	jia ting qing jie wei sheng yong pin	76
+家庭医疗器械及用品	jia ting yi liao qi xie ji yong pin	77
+甲状腺激素及抗甲状腺药物	jia zhuang xian ji su ji kang jia zhuang xian yao wu	78
+减肥降脂类	jian fei jiang zhi lei	79
+健康书籍	jian kang shu ji	80
+健脑益智增强记忆类	jian nao yi zhi zeng qiang ji yi lei	81
+健身用品	jian shen yong pin	82
+解毒类药物	jie du lei yao wu	83
+解热镇痛类药物	jie re zhen tong lei yao wu	84
+菌苗类药物	jun miao lei yao wu	85
+抗阿米巴及抗滴虫病类药物	kang a mi ba ji kang di chong bing lei yao wu	86
+抗病毒类药物	kang bing du lei yao wu	87
+抗代谢类抗肿瘤药物	kang dai xie lei kang zhong liu yao wu	88
+抗癫痫及抗惊厥类药物	kang dian xian ji kang jing jue lei yao wu	89
+抗毒素类药物	kang du su lei yao wu	90
+抗风湿类药物	kang feng shi lei yao wu	91
+抗感染类药物	kang gan ran lei yao wu	92
+抗高血压类药物	kang gao xue ya lei yao wu	93
+抗过敏类药物	kang guo min lei yao wu	94
+抗寄生虫病类药物	kang ji sheng chong bing lei yao wu	95
+抗焦虑类药物	kang jiao lv lei yao wu	96
+抗结核类药物	kang jie he lei yao wu	97
+抗精神病类药物	kang jing shen bing lei yao wu	98
+抗利尿类药物	kang li niao lei yao wu	99
+抗疟类药物	kang nue lei yao wu	100
+抗疲劳类	kang pi lao lei	101
+抗偏头痛类药物	kang pian tou tong lei yao wu	102
+抗贫血类药物	kang pin xue lei yao wu	103
+抗生素类抗肿瘤药物	kang sheng su lei kang zhong liu yao wu	104
+抗酸及治溃疡病药物	kang suan ji zhi kui yang bing yao wu	105
+抗酸药与胃粘膜保护类药物	kang suan yao yu wei nian mo bao hu lei yao wu	106
+抗痛风类药物	kang tong feng lei yao wu	107
+抗微生物感染药	kang wei sheng wu gan ran yao	108
+抗心绞痛及血管扩张类药物	kang xin jiao tong ji xue guan kuo zhang lei yao wu	109
+抗心律失常类药物	kang xin lv shi chang lei yao wu	110
+抗休克血管活性类药物	kang xiu ke xue guan huo xing lei yao wu	111
+抗眩晕类药物	kang xuan yun lei yao wu	112
+抗血清类药物	kang xue qing lei yao wu	113
+抗血栓药及抗凝血剂类药物	kang xue shuan yao ji kang ning xue ji lei yao wu	114
+抗炎镇痛类药物	kang yan zhen tong lei yao wu	115
+抗抑郁躁狂类药物	kang yi yu zao kuang lei yao wu	116
+抗震颤麻痹类药物	kang zhen chan ma bi lei yao wu	118
+抗真菌类药物	kang zhen jun lei yao wu	117
+抗肿瘤用药	kang zhong liu yong yao	119
+抗皱抗皮肤衰老类	kang zhou kang pi fu shuai lao lei	120
+抗组织胺类药物	kang zu zhi an lei yao wu	121
+咳嗽气管炎用药物	ke sou qi guan yan yong yao wu	122
+口腔护理用品	kou qiang hu li yong pin	123
+口腔科用药	kou qiang ke yong yao	124
+喹诺酮类药物	kui nuo tong lei yao wu	125
+类别	lei bie	126
+类毒素类药物	lei du su lei yao wu	127
+类风湿类药物	lei feng shi lei yao wu	128
+利胆类药物	li dan lei yao wu	129
+利尿药和脱水类药物	li niao yao he tuo shui lei yao wu	130
+凉茶系列	liang cha xi lie	131
+鹿制品系列	lu zhi pin xi lie	132
+绿色食品	lv se shi pin	133
+麻醉药和骨骼肌松弛类药物	ma zui yao he gu ge ji song chi lei yao wu	134
+麻醉药及麻醉辅助用药	ma zui yao ji ma zui fu zhu yong yao	135
+美肤美体类药物	mei fu mei ti lei yao wu	138
+酶及辅酶类药物	mei ji fu mei lei yao wu	136
+酶类	mei lei	137
+美容美肤丰乳类	mei rong mei fu feng ru lei	139
+美容美体类药物	mei rong mei ti lei yao wu	140
+泌尿生殖系统用药	mi niao sheng zhi xi tong yong yao	141
+泌尿系统用药	mi niao xi tong yong yao	142
+脑代谢调节类药物	nao dai xie tiao jie lei yao wu	144
+脑血管用药	nao xue guan yong yao	145
+内科中成药	nei ke zhong cheng yao	143
+尿崩症用药	niao beng zheng yong yao	146
+女性清洁液系列	nv xing qing jie ye xi lie	147
+女性卫生用品	nv xing wei sheng yong pin	148
+膀胱尿道疾病用药	pang guang niao dao ji bing yong yao	3
+皮肤科用药西药	pi fu ke yong yao xi yao	149
+皮肤科中成药	pi fu ke zhong cheng yao	150
+皮质激素类药物	pi zhi ji su lei yao wu	151
+平喘类药物	ping chuan lei yao wu	152
+葡萄糖类药物	pu tao tang lei yao wu	153
+其它保健食品	qi ta bao jian shi pin	158
+其它便利品	qi ta bian li pin	159
+其它补益类药物	qi ta bu yi lei yao wu	160
+其它参类	qi ta can lei	161
+其它处方药	qi ta chu fang yao	162
+其它儿童用药	qi ta er tong yong yao	163
+其他非处方类药物	qi ta fei chu fang lei yao wu	154
+其它妇科用药	qi ta fu ke yong yao	164
+其它肝胆用药	qi ta gan dan yong yao	165
+其它功能性化妆品	qi ta gong neng xing hua zhuang pin	166
+其他骨伤科用药	qi ta gu shang ke yong yao	155
+其它贵细料	qi ta gui xi liao	167
+其它护理卫生品	qi ta hu li wei sheng pin	169
+其它护理用品	qi ta hu li yong pin	170
+其它呼吸系统用药	qi ta hu xi xi tong yong yao	168
+其它季节促销品	qi ta ji jie cu xiao pin	173
+其它计生与性保健用品	qi ta ji sheng yu xing bao jian yong pin	172
+其他激素及调节内分泌功能类药物	qi ta ji su ji tiao jie nei fen mi gong neng lei yao wu	156
+其它机体免疫功能药	qi ta ji ti mian yi gong neng yao	171
+其它健康食品	qi ta jian kang shi pin	174
+其它解热镇痛药类药物	qi ta jie re zhen tong yao lei yao wu	175
+其它抗变态反应类药物	qi ta kang bian tai fan ying lei yao wu	176
+其它抗风湿类药物	qi ta kang feng shi lei yao wu	177
+其它抗感染类药物	qi ta kang gan ran lei yao wu	178
+其它抗寄生虫病类药物	qi ta kang ji sheng chong bing lei yao wu	179
+其它抗肿瘤药物	qi ta kang zhong liu yao wu	180
+其它类体外诊断用生物制品	qi ta lei ti wai zhen duan yong sheng wu zhi pin	181
+其它凉茶	qi ta liang cha	182
+其它美容美体类药物	qi ta mei rong mei ti lei yao wu	183
+其它泌尿生殖系统用药	qi ta mi niao sheng zhi xi tong yong yao	184
+其它内科用中成药	qi ta nei ke yong zhong cheng yao	185
+其它女性卫生用品	qi ta nv xing wei sheng yong pin	186
+其它清热解毒类	qi ta qing re jie du lei	187
+其它神经系统用药物	qi ta shen jing xi tong yong yao wu	188
+其它生物制品	qi ta sheng wu zhi pin	189
+其它水盐代谢及酸碱平衡调节类药物	qi ta shui yan dai xie ji suan jian ping heng tiao jie lei yao wu	190
+其他水盐代谢及酸碱平衡调节药	qi ta shui yan dai xie ji suan jian ping heng tiao jie yao	157
+其它外科用药	qi ta wai ke yong yao	191
+其它维生素酶微量元素及营养类药物	qi ta wei sheng su mei wei liang yuan su ji ying yang lei yao wu	192
+其它五官用药	qi ta wu guan yong yao	193
+其它消化系统用药	qi ta xiao hua xi tong yong yao	194
+其它循环系统用药	qi ta xun huan xi tong yong yao	195
+其它医疗器械试剂	qi ta yi liao qi xie shi ji	196
+其它中药材	qi ta zhong yao cai	197
+其它中药汤料	qi ta zhong yao tang liao	198
+器械	qi xie	201
+气血双补类药物	qi xue shuang bu lei yao wu	199
+气血阴阳并补类药物	qi xue yin yang bing bu lei yao wu	200
+前列腺疾病用药	qian lie xian ji bing yong yao	202
+前列腺素类药物	qian lie xian su lei yao wu	203
+强心甙及抗心力衰竭类药物	qiang xin dai ji kang xin li shuai jie lei yao wu	204
+青霉素类药物	qing mei su lei yao wu	205
+清热解毒合成药类	qing re jie du he cheng yao lei	206
+清热解毒类药物	qing re jie du lei yao wu	207
+清热解毒类中成药	qing re jie du lei zhong cheng yao	208
+清热解毒中成药类	qing re jie du zhong cheng yao lei	209
+祛斑美白类	qu ban mei bai lei	211
+驱肠虫类药物	qu chang chong lei yao wu	210
+祛痰类药物	qu tan lei yao wu	212
+日常用品	ri chang yong pin	213
+神经系统用药	shen jing xi tong yong yao	214
+参茸贵细	shen rong gui xi	15
+参茸贵细礼品系列	shen rong gui xi li pin xi lie	16
+生物制品	sheng wu zhi pin	215
+生殖系统用药	sheng zhi xi tong yong yao	216
+试剂类	shi ji lei	219
+时尚杂志	shi shang za zhi	217
+食欲抑制药及其它减肥类药物	shi yu yi zhi yao ji qi ta jian fei lei yao wu	218
+水盐代谢及酸碱平衡调节药	shui yan dai xie ji suan jian ping heng tiao jie yao	220
+水盐代谢类药物	shui yan dai xie lei yao wu	221
+酸碱平衡调节类药物	suan jian ping heng tiao jie lei yao wu	222
+糖尿病专用类	tang niao bing zhuan yong lei	223
+天然来源类抗肿瘤药物	tian ran lai yuan lei kang zhong liu yao wu	224
+调节免疫类	tiao jie mian yi lei	26
+调节器官功能类	tiao jie qi guan gong neng lei	27
+调节血脂类药物	tiao jie xue zhi lei yao wu	28
+调经补血类药物	tiao jing bu xue lei yao wu	29
+贴膏剂类药物	tie gao ji lei yao wu	225
+头孢菌素类药物	tou bao jun su lei yao wu	226
+外搽膏霜剂类药物	wai cha gao shuang ji lei yao wu	227
+外科用药	wai ke yong yao	228
+外科中成药	wai ke zhong cheng yao	229
+外用消炎类药物	wai yong xiao yan lei yao wu	230
+烷化剂类抗肿瘤药物	wan hua ji lei kang zhong liu yao wu	232
+玩具	wan ju	231
+胃肠促动力类药物	wei chang cu dong li lei yao wu	237
+胃肠解痉包括胃动力药类药物	wei chang jie jing bao kuo wei dong li yao lei yao wu	238
+胃肠解痉类药物	wei chang jie jing lei yao wu	239
+微量元素矿物质系列	wei liang yuan su kuang wu zhi xi lie	233
+卫生巾系列	wei sheng jin xi lie	236
+维生素类	wei sheng su lei	234
+维生素酶微量元素矿物质及营养类药物	wei sheng su mei wei liang yuan su kuang wu zhi ji ying yang lei yao wu	235
+文具	wen ju	240
+五官科用药西药	wu guan ke yong yao xi yao	241
+五官科中成药	wu guan ke zhong cheng yao	242
+五官用药	wu guan yong yao	243
+细胞因子类药物	xi bao yin zi lei yao wu	244
+细菌类体外诊断用生物制品	xi jun lei ti wai zhen duan yong sheng wu zhi pin	245
+下丘脑和脑垂体激素类药物	xia qiu nao he nao chui ti ji su lei yao wu	246
+消毒防腐类药物	xiao du fang fu lei yao wu	247
+消化类中成药	xiao hua lei zhong cheng yao	248
+消化系统用药	xiao hua xi tong yong yao	249
+小类名称	xiao lei ming cheng	250
+泻药及止泻药物	xie yao ji zhi xie yao wu	251
+雄激素及同化激素类药物	xiong ji su ji tong hua ji su lei yao wu	252
+血浆及血容量扩充剂类药物	xue jiang ji xue rong liang kuo chong ji lei yao wu	253
+血液制品类药物	xue ye zhi pin lei yao wu	254
+循环系统用药	xun huan xi tong yong yao	255
+延缓衰老类	yan huan shuai lao lei	256
+眼科用药	yan ke yong yao	257
+养颜美容类药物	yang yan mei rong lei yao wu	258
+胰岛素及降血糖类药物	yi dao su ji jiang xue tang lei yao wu	262
+疫苗类药物	yi miao lei yao wu	263
+益气养阴类药物	yi qi yang yin lei yao wu	264
+医院用医疗器械	yi yuan yong yi liao qi xie	261
+一致凉茶系列	yi zhi liang cha xi lie	259
+一致中药汤料系列	yi zhi zhong yao tang liao xi lie	260
+阴阳并补类药物	yin yang bing bu lei yao wu	265
+婴儿护理品	ying er hu li pin	266
+营养激素及相关药物	ying yang ji su ji xiang guan yao wu	267
+营养类药物	ying yang lei yao wu	268
+营养滋补类	ying yang zi bu lei	269
+油类药物	you lei yao wu	270
+赠品	zeng pin	271
+诊断用药	zhen duan yong yao	272
+镇静催眠类药物	zhen jing cui mian lei yao wu	273
+镇痛类药物	zhen tong lei yao wu	274
+止咳类药物	zhi ke lei yao wu	276
+支气管扩张肺气肿用药物	zhi qi guan kuo zhang fei qi zhong yong yao wu	275
+止吐催吐药物	zhi tu cui tu yao wu	277
+止泻类药物	zhi xie lei yao wu	278
+止血药及血管收缩剂类药物	zhi xue yao ji xue guan shou suo ji lei yao wu	279
+治痔类药物	zhi zhi lei yao wu	280
+中类名称	zhong lei ming cheng	281
+中枢兴奋剂和抗重症肌无力类药物	zhong shu xing fen ji he kang zhong zheng ji wu li lei yao wu	282
+中药	zhong yao	283
+中药汤料	zhong yao tang liao	284
+中药饮片	zhong yao yin pian	285
+助消化类药物	zhu xiao hua lei yao wu	286
+专柜	zhuan gui	287
+滋补养生类中成药	zi bu yang sheng lei zhong cheng yao	288
+滋阴养血类药物	zi yin yang xue lei yao wu	289
+总计	zong ji	290
+作用于植物神经系统类药物	zuo yong yu zhi wu shen jing xi tong lei yao wu	291

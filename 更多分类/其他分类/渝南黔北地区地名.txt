@@ -1,0 +1,105 @@
+# 词库名称: 渝南黔北地区地名
+# 词库分类: 其他
+# 词库描述: 綦江、万盛、南川地区地名
+# 词条样例: 南城街道办事处、兴隆镇、太平场镇、木凉乡、土溪乡
+# 解析词数: 98
+# 解析异常: 0
+
+白沙镇	bai sha zhen	88
+曹玲	cao ling	5
+柴先伟	chai xian wei	28
+大观镇	da guan zhen	92
+大有镇	da you zhen	70
+东城街道办事处	dong cheng jie dao ban shi chu	97
+董维红	dong wei hong	19
+冯建副区长	feng jian fu qu zhang	32
+峰岩乡	feng yan xiang	75
+福寿乡	fu shou xiang	71
+古花乡	gu hua xiang	67
+郭志强	guo zhi qiang	29
+河图乡	he tu xiang	82
+合溪镇	he xi zhen	69
+胡心柱	hu xin zhu	10
+蒋继华组织部长	jiang ji hua zu zhi bu zhang	33
+金山镇	jin shan zhen	66
+金维华	jin wei hua	20
+经济高地	jing ji gao di	37
+康仲贤	kang zhong xian	14
+冷水关乡	leng shui guan xiang	74
+李冰戈	li bing ge	18
+李崇庆	li chong qing	6
+刘碧波	liu bi bo	12
+刘极福	liu ji fu	11
+刘兴	liu xing	15
+刘毅	liu yi	21
+罗庆琳	luo qing lin	26
+罗跃才	luo yue cai	27
+民主乡	min zhu xiang	73
+明仕伦	ming shi lun	13
+鸣玉镇	ming yu zhen	76
+木凉乡	mu liang xiang	84
+南城街道办事处	nan cheng jie dao ban shi chu	96
+南川区人民政府	nan chuan qu ren min zheng fu	98
+南平镇	nan ping zhen	94
+聂廷学	nie ting xue	17
+骑龙乡	qi long xiang	80
+乾丰乡	qian feng xiang	85
+庆元乡	qing yuan xiang	68
+丘克勇副主任	qiu ke yong fu zhu ren	31
+区财政局	qu cai zheng ju	51
+区发改委	qu fa gai wei	47
+区公安局	qu gong an ju	53
+区工商局	qu gong shang ju	60
+区供销社	qu gong xiao she	56
+区环保局	qu huan bao ju	45
+区机关事务管理局	qu ji guan shi wu guan li ju	42
+区监察局	qu jian cha ju	52
+区教委	qu jiao wei	57
+区经委	qu jing wei	46
+区粮食局	qu liang shi ju	44
+区林业局	qu lin ye ju	43
+区农业局	qu nong ye ju	62
+区商务局	qu shang wu ju	58
+区食品安全协调委员会	qu shi pin an quan xie tiao wei yuan hui	65
+区食品安全协调委员会办公室	qu shi pin an quan xie tiao wei yuan hui ban gong shi	64
+区食品药品监督管理局	qu shi pin yao pin jian du guan li ju	63
+区水务局	qu shui wu ju	55
+区卫生局	qu wei sheng ju	59
+区委宣传部	qu wei xuan chuan bu	50
+区盐业公司	qu yan ye gong si	41
+区域性中心城市	qu yu xing zhong xin cheng shi	36
+区政府督查室	qu zheng fu du cha shi	48
+区政府法制办	qu zheng fu fa zhi ban	49
+区质监局	qu zhi jian ju	61
+三泉镇	san quan zhen	91
+神童镇	shen tong zhen	90
+石莲乡	shi lian xiang	89
+石墙镇	shi qiang zhen	81
+石溪乡	shi xi xiang	72
+水江镇	shui jiang zhen	93
+太平场镇	tai ping chang zhen	86
+谭大辉	tan da hui	35
+唐国渊	tang guo yuan	9
+铁村乡	tie cun xiang	79
+土溪乡	tu xi xiang	83
+万顺其	wan shun qi	1
+韦敏	wei min	23
+韦明齐副主席	wei ming qi fu zhu xi	30
+文发均	wen fa jun	7
+吴波	wu bo	25
+西城街道办事处	xi cheng jie dao ban shi chu	95
+夏会文	xia hui wen	24
+夏仲杰	xia zhong jie	8
+兴隆镇	xing long zhen	87
+熊剑波	xiong jian bo	16
+熊勇	xiong yong	3
+畜牧兽医局	xu mu shou yi ju	54
+杨琼会	yang qiong hui	22
+易开富	yi kai fu	4
+游正焜	you zheng kun	34
+渝南	yu nan	40
+渝南黔北	yu nan qian bei	39
+渝南黔北地区	yu nan qian bei di qu	38
+鱼泉乡	yu quan xiang	77
+钟华	zhong hua	2
+中桥乡	zhong qiao xiang	78

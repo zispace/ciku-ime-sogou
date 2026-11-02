@@ -1,0 +1,92 @@
+# 词库名称: 传统发式词库
+# 词库分类: 其他
+# 词库描述: 收传统发式名，未收现代的发式，欢迎补充
+# 词条样例: 半翻髻、长鬓、朝天髻、丛髻、大手结
+# 解析词数: 85
+# 解析异常: 0
+
+芭蕉髻	ba jiao ji	83
+半翻髻	ban fan ji	82
+蚌珠头	bang zhu tou	81
+包髻	bao ji	80
+宝髻	bao ji	79
+辫发	bian fa	77
+便眼觉	bian yan jue	78
+鹁角	bo jiao	3
+钵盂头	bo yu tou	76
+步摇鬓	bu yao bin	74
+不走落	bu zou luo	75
+虿发	chai fa	2
+蝉鬓	chan bin	73
+长鬓	chang bin	72
+朝天髻	chao tian ji	71
+垂髻	chui ji	70
+丛髻	cong ji	69
+大盘髻	da pan ji	68
+大手髻	da shou ji	66
+大首结	da shou jie	65
+大手结	da shou jie	67
+单刀髻	dan dao ji	64
+单环高髻	dan huan gao ji	62
+刀形半翻髻	dao xing ban fan ji	61
+刀形双翻髻	dao xing shuang fan ji	60
+低髻	di ji	59
+杜韦娘髻	du wei niang ji	58
+堕马髻	duo ma ji	57
+峨髻	e ji	56
+反绾髻	fan wan ji	55
+飞天髻	fei tian ji	54
+凤鬓	feng bin	53
+高髻	gao ji	52
+丱发	guan fa	85
+咼堕髻	guo duo ji	84
+花髻	hua ji	51
+茴香髻	hui xiang ji	6
+假髻	jia ji	49
+假紒	jia ji	50
+惊鹄髻	jing hu ji	48
+髡发	kun fa	1
+两博鬓	liang bo bin	47
+两髦	liang mao	46
+灵蛇髻	ling she ji	45
+流苏髻	liu su ji	44
+螺髻	luo ji	43
+牡丹头	mu dan tou	42
+闹扫妆髻	nao sao zhuang ji	41
+盘福龙	pan fu long	40
+盘恒髻	pan heng ji	39
+抛家髻	pao jia ji	38
+偏顶	pian ding	37
+偏梳髻	pian shu ji	36
+婆焦	po jiao	35
+蒲桃髻	pu tao ji	34
+前刘海	qian liu hai	33
+囚髻	qiu ji	32
+三鬟髻	san huan ji	28
+三髻丫	san ji ya	29
+三角髻	san jiao ji	31
+三髽	san zhua	30
+商代发式	shang dai fa shi	27
+双垂环髻	shuang chui huan ji	26
+双垂髻	shuang chui ji	25
+双刀髻	shuang dao ji	63
+双环高髻	shuang huan gao ji	24
+双环望仙髻	shuang huan wang xian ji	23
+双髻丫	shuang ji ya	18
+双角髻	shuang jiao ji	22
+双蟠髻	shuang pan ji	19
+双童髻	shuang tong ji	21
+双丫髻	shuang ya ji	20
+挑心髻	tiao xin ji	17
+倭堕髻	wo duo ji	7
+午达	wu da	15
+乌蛮髻	wu man ji	16
+小盘髻	xiao pan ji	14
+撷子髻	xie zi ji	5
+缬子髻	xie zi ji	4
+鸦髻	ya ji	13
+丫髻	ya ji	12
+扬州挂花头	yang zhou gua hua tou	11
+义髻	yi ji	10
+圆环椎髻	yuan huan zhui ji	9
+坠马髻	zhui ma ji	8

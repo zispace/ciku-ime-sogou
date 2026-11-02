@@ -1,0 +1,93 @@
+# 词库名称: 家教
+# 词库分类: 其他
+# 词库描述: 个人用。。下载不下载随你便吧- -
+# 词条样例: 天野明、蓝波、笹川京子、一平、迪诺
+# 解析词数: 86
+# 解析异常: 0
+
+安翠	an cui	72
+巴吉尔	ba ji er	63
+巴利安	ba li an	47
+白兰	bai lan	7
+坂卷雨	ban juan yu	26
+暴蛇烈霸	bao she lie ba	37
+贝尔菲戈尔	bei er fei ge er	49
+碧洋琪	bi yang qi	78
+草壁	cao bi	13
+车轴雨	che zhou yu	27
+城岛犬	cheng dao quan	56
+畜生道	chu sheng dao	33
+大空	da kong	45
+迪诺	di nuo	74
+地狱道	di yu dao	35
+电撃角	dian ji jiao	44
+饿鬼道	e gui dao	34
+繁吹雨	fan chui yu	23
+飞蛇烈霸	fei she lie ba	38
+风纪委员	feng ji wei yuan	14
+凤梨	feng li	3
+风太	feng tai	69
+高三元	gao san yuan	40
+哥拉莫斯卡	ge la mo si ka	54
+拐子	guai zi	15
+黑川花	hei chuan hua	76
+黑曜	hei yao	57
+鸡精	ji jing	5
+极限太阳	ji xian tai yang	29
+加百罗涅	jia bai luo nie	73
+家庭教师	jia ting jiao shi	17
+饺子拳	jiao zi quan	42
+剧毒料理	ju du liao li	43
+可乐尼洛	ke le ni luo	62
+库洛姆髑髅	ku luo mu du lou	55
+拉尔米尔其	la er mi er qi	16
+蓝波	lan bo	80
+里包恩	li bao en	85
+列恩	lie en	84
+烈马	lie ma	2
+列维尔坦	lie wei er tan	52
+六道骸	liu dao hai	59
+六道轮回	liu dao lun hui	36
+留客雨	liu ke yu	25
+路斯利亚	lu si li ya	51
+玛蒙	ma meng	50
+麻雀	ma que	1
+米尔费奥雷	mi er fei ao lei	8
+棉花糖	mian hua tang	6
+内藤龙祥	nei teng long xiang	66
+黏写	nian xie	18
+排名小鬼	pai ming xiao gui	67
+彭哥列	peng ge lie	9
+彭哥列指环	peng ge lie zhi huan	10
+千蛇烈霸	qian she lie ba	39
+强尼二	qiang ni er	12
+秋雨	qiu yu	21
+人间道	ren jian dao	31
+入江正一	ru jiang zheng yi	48
+三叉戟蚊子	san cha ji wen zi	70
+三浦春	san pu chun	77
+山本武	shan ben wu	81
+柿本千种	shi ben qian zhong	58
+史卡鲁	shi ka lu	61
+时雨苍燕流	shi yu cang yan liu	28
+斯贝尔比斯夸罗	si bei er bi si kua luo	53
+天界道	tian jie dao	30
+天野明	tian ye ming	86
+筒子定时炸弹	tong zi ding shi zha dan	41
+兔子	tu zi	4
+威尔蒂	wei er di	60
+五月雨	wu yue yu	24
+夏马尔	xia ma er	71
+筱突雨	xiao tu yu	22
+星星王子	xing xing wang zi	68
+修罗道	xiu luo dao	32
+燕特攻	yan te gong	19
+一平	yi ping	75
+映照雨	ying zhao yu	20
+尤妮	you ni	46
+狱寺隼人	yu si sun ren	82
+云雀恭弥	yun que gong mi	79
+沢田纲吉	ze tian gang ji	83
+沢田家光	ze tian jia guang	64
+沢田奈奈	ze tian nai nai	65
+闸子	zha zi	11

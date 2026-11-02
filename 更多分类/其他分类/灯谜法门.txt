@@ -1,0 +1,103 @@
+# 词库名称: 灯谜法门
+# 词库分类: 其他
+# 词库描述: 收录柯国臻灯谜法门100名
+# 词条样例: 别解法、重读法、转注法、转谐法、损减法
+# 解析词数: 96
+# 解析异常: 0
+
+白描法	bai miao fa	38
+半形法	ban xing fa	76
+包纳法	bao na fa	65
+标点法	biao dian fa	30
+别解法	bie jie fa	96
+并字法	bing zi fa	93
+补形法	bu xing fa	64
+参意法	can yi fa	48
+乘除演数	cheng chu yan shu	16
+承上启下	cheng shang qi xia	23
+重合法	chong he fa	62
+大笼法	da long fa	49
+倒吊法	dao diao fa	33
+倒卧法	dao wo fa	63
+底为面圆	di wei mian yuan	11
+定位取形	ding wei qu xing	6
+对面写照	dui mian xie zhao	26
+顿读法	dun du fa	85
+反复补底	fan fu bu di	10
+反面申明	fan mian shen ming	27
+反切法	fan qie fa	52
+反映法	fan ying fa	61
+分扣切底	fen kou qie di	21
+更形法	geng xing fa	57
+故意犯底	gu yi fan di	3
+归纳混扣	gui na hun kou	15
+合形法	he xing fa	78
+合字法	he zi fa	77
+互易法	hu yi fa	70
+换算法	huan suan fa	36
+回读法	hui du fa	90
+会意法	hui yi fa	51
+集句法	ji ju fa	81
+击面双义	ji mian shuang yi	14
+集字法	ji zi fa	82
+加注法	jia zhu fa	34
+解答章旨	jie da zhang zhi	19
+借代法	jie dai fa	45
+借让法	jie rang fa	69
+借字法	jie zi fa	92
+句断法	ju duan fa	35
+居螺法	ju luo fa	66
+勘校误字	kan jiao wu zi	4
+离合法	li he fa	89
+两面夹击	liang mian jia ji	24
+拢意法	long yi fa	50
+漏纱法	lou sha fa	41
+面为底圆	mian wei di yuan	12
+摹形法	mo xing fa	58
+逆转顺扣	ni zhuan shun kou	8
+旁面提义	pang mian ti yi	25
+偏侧法	pian ce fa	71
+破体法	po ti fa	60
+前后取形	qian hou qu xing	7
+嵌空法	qian kong fa	67
+清底法	qing di fa	84
+清面法	qing mian fa	32
+圈读法	quan du fa	55
+删句法	shan ju fa	31
+设问求答	she wen qiu da	18
+审辨字形	shen bian zi xing	5
+申明通义	shen ming tong yi	17
+示形法	shi xing fa	75
+双关法	shuang guan fa	47
+双借法	shuang jie fa	68
+双义扣底	shuang yi kou di	13
+损减法	sun jian fa	79
+提示类对	ti shi lei dui	20
+通假法	tong jia fa	46
+同形法	tong xing fa	74
+通义法	tong yi fa	44
+推果求因	tui guo qiu yin	22
+为面注音	wei mian zhu yin	2
+析字法	xi zi fa	94
+先擒后纵	xian qin hou zong	9
+象声法	xiang sheng fa	53
+象形法	xiang xing fa	59
+象字法	xiang zi fa	56
+歇后法	xie hou fa	43
+挟前法	xie qian fa	42
+谐声法	xie sheng fa	54
+姓同法	xing tong fa	40
+异读法	yi du fa	95
+移位法	yi wei fa	72
+用格法	yong ge fa	83
+运典法	yun dian fa	39
+增加法	zeng jia fa	80
+正解法	zheng jie fa	37
+正面会意	zheng mian hui yi	28
+指事法	zhi shi fa	73
+重读法	zhong du fa	91
+转谐法	zhuan xie fa	87
+转义法	zhuan yi fa	86
+转注法	zhuan zhu fa	88
+综合法	zong he fa	29
+组音释义	zu yin shi yi	1

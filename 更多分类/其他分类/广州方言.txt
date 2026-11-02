@@ -1,0 +1,81 @@
+# 词库名称: 广州方言
+# 词库分类: 其他
+# 词库描述: 专为广州人服务嘅广州词语
+# 词条样例: 咁快、有冇、唔三唔四、唔得咩
+# 解析词数: 74
+# 解析异常: 0
+
+俾你	bi ni	50
+俾我	bi wo	49
+边度	bian du	54
+边个	bian ge	36
+晨早	chen zao	33
+成日	cheng ri	24
+返工	fan gong	29
+返嚟	fan li	27
+返咗	fan zuo	41
+咁得闲	gan de xian	56
+咁都得	gan dou dei	8
+咁好	gan hao	9
+咁就得	gan jiu dei	55
+咁就啱	gan jiu yan	7
+咁快	gan kuai	57
+嗰个	ge ge	37
+好啱	hao yan	4
+坚嘢	jian ye	67
+讲嘢	jiang ye	69
+老细	lao xi	21
+叻女	le nv	43
+叻仔	le zi	44
+流嘢	liu ye	68
+落班	luo ban	28
+冇办法	mao ban fa	15
+冇得倾	mao de qing	14
+冇钱	mao qian	17
+冇事	mao shi	74
+冇时间	mao shi jian	16
+冇问题	mao wen ti	71
+冇咗	mao zuo	73
+咪咁	mi gan	18
+乜事	mie shi	32
+呢度	ne du	53
+你哋	ni di	40
+呢个	ni ge	38
+识唔识	shi wu shi	12
+使唔使	shi wu shi	13
+头先	tou xian	2
+搵你	wen ni	46
+搵我	wen wo	45
+我哋	wo di	39
+唔得	wu de	64
+唔得咩	wu de mie	58
+唔好	wu hao	59
+唔好意思	wu hao yi si	62
+屋企	wu qi	23
+唔去	wu qu	61
+唔三唔四	wu san wu si	63
+唔识	wu shi	65
+唔使	wu shi	66
+唔系	wu xi	11
+唔喺度	wu xi du	51
+唔啱	wu yan	10
+唔知	wu zhi	60
+喺度	xi du	52
+系咁先	xi gan xian	31
+细路	xi lu	22
+系咪先	xi mi xian	19
+下昼	xia zhou	34
+先至	xian zhi	20
+训觉	xun jue	25
+寻日	xun ri	35
+啱好	yan hao	6
+眼训	yan xun	26
+啱啱	yan yan	5
+因住	yin zhu	1
+有冇	you mao	72
+执翻剂	zhi fan ji	30
+仲系	zhong xi	48
+仲要	zhong yao	47
+做乜嘢	zuo mie ye	3
+做嘢	zuo ye	70
+做咗	zuo zuo	42

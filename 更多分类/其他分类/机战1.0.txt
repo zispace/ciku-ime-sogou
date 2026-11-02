@@ -1,0 +1,79 @@
+# 词库名称: 机战1.0
+# 词库分类: 其他
+# 词库描述: 机战1.0库，有很多机战的词，请玩机战的朋友不要错过！！！！！！！！！
+# 词条样例: 机体经验值模块重构、防护盾、单手锤、战镰、装备
+# 解析词数: 72
+# 解析异常: 0
+
+变形技能	bian xing ji neng	39
+变形机体	bian xing ji ti	69
+补给弹药	bu ji dan yao	36
+步枪	bu qiang	67
+超脉冲炮雷光强舞	chao mai chong pao lei guang qiang wu	7
+大地伤痕	da di shang hen	30
+单手锤	dan shou chui	58
+单手刀	dan shou dao	57
+防护盾	fang hu dun	61
+防御模块	fang yu mo kuai	47
+防御装甲	fang yu zhuang jia	44
+飞船任务	fei chuan ren wu	13
+浮游炮机体	fu you pao ji ti	70
+钢铁巨舰	gang tie ju jian	32
+海底异风暴	hai di yi feng bao	21
+轰雷杀阵	hong lei sha zhen	1
+幻雷烈光	huan lei lie guang	9
+毁灭射线	hui mie she xian	8
+货舱	huo cang	49
+火星荒原	huo xing huang yuan	29
+火焰枪	huo yan qiang	63
+极地冰爆	ji di bing bao	10
+极雷轰天	ji lei hong tian	3
+技能	ji neng	42
+机枪	ji qiang	66
+机体进化	ji ti jin hua	72
+机体经验值模块重构	ji ti jing yan zhi mo kuai chong gou	71
+节日任务	jie ri ren wu	14
+金星荒野	jin xing huang ye	18
+近战技能	jin zhan ji neng	40
+近战武器	jin zhan wu qi	62
+雷神之怒	lei shen zhi nu	2
+冷冻枪	leng dong qiang	64
+烈焰海洋	lie yan hai yang	31
+烈焰狂澜	lie yan kuang lan	4
+零度冻结	ling du dong jie	6
+流星宝石	liu xing bao shi	37
+模块	mo kuai	48
+能量罩	neng liang zhao	52
+能源舱	neng yuan cang	50
+怒焰强击	nu yan qiang ji	11
+片区敌人	pian qu di ren	33
+片区任务	pian qu ren wu	15
+任务	ren wu	17
+闪避模块	shan bi mo kuai	46
+闪避器	shan bi qi	43
+实体剑	shi ti jian	60
+实体巨剑	shi ti ju jian	59
+泰坦冰原	tai tan bing yuan	26
+泰坦地下	tai tan di xia	24
+泰坦地下迷城	tai tan di xia mi cheng	23
+泰坦里世界	tai tan li shi jie	25
+泰坦深海	tai tan shen hai	22
+太阳石商城	tai yang shi shang cheng	34
+特殊物品	te shu wu pin	35
+天火流星	tian huo liu xing	12
+土星基地	tu xing ji di	19
+推进器	tui jin qi	45
+物品道具	wu pin dao ju	38
+霰弹枪	xian dan qiang	65
+新手任务	xin shou ren wu	16
+星河栈道	xing he zhan dao	20
+星际风暴	xing ji feng bao	5
+异时空月面	yi shi kong yue mian	27
+引擎	yin qing	53
+远战技能	yuan zhan ji neng	41
+月面要塞	yue mian yao sai	28
+战镰	zhan lian	56
+战矛	zhan mao	55
+主机体	zhu ji ti	68
+装备	zhuang bei	54
+组件	zu jian	51

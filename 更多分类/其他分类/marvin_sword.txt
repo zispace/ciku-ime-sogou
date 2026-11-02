@@ -1,0 +1,155 @@
+# 词库名称: marvin\'s word
+# 词库分类: 其他
+# 词库描述: my personal words
+# 词条样例: 安杰、傅立叶、李立华、王轶、试试、试一下
+# 解析词数: 148
+# 解析异常: 0
+
+安杰	an jie	146
+安捷伦	an jie lun	61
+百度	bai du	2
+宝元	bao yuan	8
+北邮	bei you	148
+笨笨	ben ben	54
+彩铃	cai ling	41
+长岛	chang dao	36
+陈峙	chen zhi	128
+乘以	cheng yi	92
+成帧	cheng zhen	144
+重置	chong zhi	11
+充值	chong zhi	119
+崔琪楣	cui qi mei	10
+打的	da de	147
+大盘鸡	da pan ji	109
+大运村	da yun cun	5
+待会	dai hui	80
+低阶	di jie	85
+电院	dian yuan	140
+迭代	die dai	3
+端到端	duan dao duan	13
+短信	duan xin	118
+对端	dui duan	22
+多径	duo jing	79
+多跳	duo tiao	48
+恩那	en na	83
+发彪	fa biao	56
+发射端	fa she duan	95
+返券	fan quan	114
+方舒	fang shu	125
+傅立叶	fu li ye	142
+搞笑	gao xiao	120
+共赢	gong ying	42
+固网	gu wang	40
+刮奖	gua jiang	82
+灌饼	guan bing	93
+归一化	gui yi hua	23
+国美	guo mei	64
+韩娟	han juan	6
+浩沙	hao sha	33
+何学奇	he xue qi	126
+后验	hou yan	77
+后知后觉	hou zhi hou jue	103
+华为	hua wei	50
+姬博	ji bo	78
+基待	ji dai	66
+急的话	ji de hua	14
+几点	ji dian	129
+级联	ji lian	32
+蓟门	ji men	76
+基站	ji zhan	111
+加权	jia quan	67
+尖叫	jian jiao	91
+键控	jian kong	31
+鉴权	jian quan	15
+教一	jiao yi	117
+接收端	jie shou duan	96
+结题	jie ti	35
+解帧	jie zhen	143
+金五星	jin wu xing	116
+径数	jing shu	68
+开心些	kai xin xie	37
+箜箜	kong kong	97
+跨层	kua ceng	20
+乐光新	le guang xin	134
+礼包	li bao	104
+李静	li jing	108
+李立华	li li hua	135
+李倩	li qian	121
+李雨翔	li yu xiang	9
+梁菁	liang jing	29
+刘翔	liu xiang	71
+鲁棒	lu bang	84
+路维佳	lu wei jia	70
+码片	ma pian	47
+码字	ma zi	30
+模值	mo zhi	94
+粘着	nian zhuo	19
+泡面	pao mian	57
+频移	pin yi	132
+齐达内	qi da nei	38
+前述	qian shu	16
+前向	qian xiang	100
+取整	qu zheng	59
+取值	qu zhi	86
+权值	quan zhi	99
+瑞利	rui li	102
+沙琪玛	sha qi ma	63
+深衰	shen shuai	44
+识别符	shi bie fu	17
+示例性	shi li xing	12
+实名	shi ming	1
+适配	shi pei	58
+试试	shi shi	131
+实施例	shi shi li	26
+试一下	shi yi xia	130
+梳状	shu zhuang	74
+所述	suo shu	25
+陶博	tao bo	127
+田博	tian bo	124
+哇塞	wa sai	112
+望京	wang jing	4
+王文君	wang wen jun	69
+王砚竺	wang yan zhu	24
+王轶	wang yi	133
+王毅	wang yi	39
+味多美	wei duo mei	122
+伪逆	wei ni	81
+我是	wo shi	110
+物美	wu mei	49
+武平	wu ping	51
+吴伟陵	wu wei ling	136
+西交大	xi jiao da	43
+下式	xia shi	101
+香农	xiang nong	98
+晓光	xiao guang	89
+小武	xiao wu	52
+谢文飞	xie wen fei	62
+信产部	xin chan bu	53
+兴义	xing yi	138
+秀逗	xiu dou	139
+徐瑨	xu jin	137
+徐永太	xu yong tai	28
+研会	yan hui	141
+杨冰	yang bing	45
+杨小辉	yang xiao hui	34
+姚明	yao ming	115
+也行	ye xing	65
+已调	yi tiao	72
+优盘	you pan	113
+者哩	zhe li	90
+折衷	zhe zhong	75
+帧结构	zhen jie gou	145
+直博	zhi bo	123
+直传	zhi chuan	7
+只读	zhi du	18
+纸件	zhi jian	21
+置零	zhi ling	73
+智能天线	zhi neng tian xian	107
+旨为	zhi wei	105
+中德	zhong de	55
+钟明华	zhong ming hua	27
+猪猪	zhu zhu	60
+子带	zi dai	87
+自适应	zi shi ying	106
+子载波	zi zai bo	88
+子帧	zi zhen	46

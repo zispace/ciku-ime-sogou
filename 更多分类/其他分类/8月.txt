@@ -1,0 +1,65 @@
+# 词库名称: 8月
+# 词库分类: 其他
+# 词库描述: 12
+# 词条样例: 蓝堡西餐厅、颂美时尚茶楼、好地方、江门麦当劳餐厅食品有限公司新会大新路店、花园酒店
+# 解析词数: 58
+# 解析异常: 0
+
+百顺酒店	bai shun jiu dian	41
+波士顿西餐厅	bo shi dun xi can ting	40
+财记快餐店	cai ji kuai can dian	34
+澄旅旅行社	cheng lv lv xing she	18
+大地旅行社	da di lv xing she	25
+大方新会营业部	da fang xin hui ying ye bu	13
+大观旅行社	da guan lv xing she	12
+达记快餐	da ji kuai can	36
+大家乐餐厅	da jia le can ting	46
+飞扬旅行社有限公司	fei yang lv xing she you xian gong si	1
+风光旅行社有限公司	feng guang lv xing she you xian gong si	3
+凤凰大酒店	feng huang da jiu dian	32
+富城大酒店西餐厅	fu cheng da jiu dian xi can ting	39
+古兜温泉旅游度假邨	gu dou wen quan lv you du jia cun	9
+国旅旅行社有限公司	guo lv lv xing she you xian gong si	7
+海外旅行社有限公司	hai wai lv xing she you xian gong si	14
+好地方	hao di fang	51
+好风光旅行社	hao feng guang lv xing she	24
+华润饮食城	hua run yin shi cheng	44
+华洋酒店	hua yang jiu dian	50
+花园酒店	hua yuan jiu dian	43
+欢乐旅行社鹤山营业部	huan le lv xing she he shan ying ye bu	2
+环宇旅行社有限公司	huan yu lv xing she you xian gong si	11
+嘉禄宫酒楼	jia lu gong jiu lou	42
+假日旅行社	jia ri lv xing she	23
+假日旅行社有限公司	jia ri lv xing she you xian gong si	10
+江门麦当劳餐厅食品有限公司新会大新路店	jiang men mai dang lao can ting shi pin you xian gong si xin hui da xin lu dian	49
+江门麦当劳餐厅食品有限公司新天地店	jiang men mai dang lao can ting shi pin you xian gong si xin tian di dian	45
+金海湾大酒店咖啡厅	jin hai wan da jiu dian ka fei ting	52
+金海湾旅行社	jin hai wan lv xing she	17
+金辉旅行社有限公司	jin hui lv xing she you xian gong si	6
+锦江旅行社有限公司	jin jiang lv xing she you xian gong si	8
+金桥旅行社	jin qiao lv xing she	31
+今日快餐店	jin ri kuai can dian	33
+金色阳光酒吧	jin se yang guang jiu ba	22
+锦怡美食店	jin yi mei shi dian	35
+君华大酒店达乐西餐厅	jun hua da jiu dian da le xi can ting	56
+蓝堡西餐厅	lan bao xi can ting	55
+蓝色港湾西餐厅	lan se gang wan xi can ting	38
+名胜旅行社	ming sheng lv xing she	30
+南澳旅游	nan ao lv you	29
+南源大酒楼	nan yuan da jiu lou	57
+汕头假日	shan tou jia ri	28
+汕头建兴集团金赞酒家	shan tou jian xing ji tuan jin zan jiu jia	54
+汕头旅旅行社	shan tou lv lv xing she	21
+汕头农家宴	shan tou nong jia yan	58
+商之旅旅行社	shang zhi lv lv xing she	19
+时尚旅行社有限公司	shi shang lv xing she you xian gong si	5
+市新会区阳光旅行社有限公司	shi xin hui qu yang guang lv xing she you xian gong si	4
+颂美时尚茶楼	song mei shi shang cha lou	53
+泰达旅行社	tai da lv xing she	27
+西部假期新会营业部	xi bu jia qi xin hui ying ye bu	15
+香格里拉西餐厅	xiang ge li la xi can ting	48
+新旅程旅行社	xin lv cheng lv xing she	20
+逸豪酒店金伦酒楼	yi hao jiu dian jin lun jiu lou	37
+友好旅行社	you hao lv xing she	26
+中旅社龙湖	zhong lv she long hu	16
+自家蒸	zi jia zheng	47

@@ -1,0 +1,161 @@
+# 词库名称: 听打商家
+# 词库分类: 其他
+# 词库描述: KK
+# 词条样例: 江门市康盈乒乓球俱乐部、喜运来大温泉大酒店、台山市颂华好儿女俱乐部、江门建设路店、鹤山市沙坪镇同仁医药商店
+# 解析词数: 154
+# 解析异常: 0
+
+阿祥淡水鱼头火锅海鲜店	a xiang dan shui yu tou huo guo hai xian dian	71
+爱儿美儿童数码摄影	ai er mei er tong shu ma she ying	81
+八达通全通物流	ba da tong quan tong wu liu	78
+巴蜀餐厅	ba shu can ting	22
+百乐珍贵野味蛇餐馆	bai le zhen gui ye wei she can guan	132
+宝达足疗保健中心	bao da zu liao bao jian zhong xin	26
+北湖宾馆有限公司餐饮部	bei hu bin guan you xian gong si can yin bu	129
+彼迪药业有限公司	bi di yao ye you xian gong si	137
+财富大酒店餐厅	cai fu da jiu dian can ting	75
+长江桑拿中心	chang jiang sang na zhong xin	117
+潮安县声乐大酒店保健中心	chao an xian sheng yue da jiu dian bao jian zhong xin	14
+潮阳区和平和美酒楼	chao yang qu he ping he mei jiu lou	66
+潮州市工人影剧院	chao zhou shi gong ren ying ju yuan	13
+潮州市群众电影院	chao zhou shi qun zhong dian ying yuan	11
+程村镇翠园楼酒家	cheng cun zhen cui yuan lou jiu jia	46
+成兴渔舫	cheng xing yu fang	69
+赤坎益和堂药店	chi kan yi he tang yao dian	31
+春雨露宾馆	chun yu lu bin guan	118
+大新美食村酒楼	da xin mei shi cun jiu lou	72
+法拉利港式美食吧	fa la li gang shi mei shi ba	4
+肥佬海鲜酒店餐馆	fei lao hai xian jiu dian can guan	103
+福记宾馆酒楼	fu ji bin guan jiu lou	43
+福颖肠粉王	fu ying chang fen wang	35
+高州市华硕电脑	gao zhou shi hua shuo dian nao	77
+广东大参林连锁药店有限公司	guang dong da can lin lian suo yao dian you xian gong si	142
+广东省药材公司湛江采购批发站	guang dong sheng yao cai gong si zhan jiang cai gou pi fa zhan	8
+广东星艺装饰有限公司江门分公司	guang dong xing yi zhuang shi you xian gong si jiang men fen gong si	135
+广东湛江荣基国际影城	guang dong zhan jiang rong ji guo ji ying cheng	88
+广州冯氏物流有限公司	guang zhou feng shi wu liu you xian gong si	98
+果园甜品屋	guo yuan tian pin wu	34
+好地方量贩式	hao di fang liang fan shi	58
+豪源地产	hao yuan di chan	106
+合诚置业	he cheng zhi ye	105
+鹤山市沙坪兴业玻璃铝材装饰部	he shan shi sha ping xing ye bo li lv cai zhuang shi bu	134
+鹤山市沙坪镇同仁医药商店	he shan shi sha ping zhen tong ren yi yao shang dian	136
+鸿翔羽毛球馆	hong xiang yu mao qiu guan	9
+蝴蝶谷休闲山庄	hu die gu xiu xian shan zhuang	127
+华彩发廊	hua cai fa lang	122
+华盈宾馆桑拿中心	hua ying bin guan sang na zhong xin	121
+花之轩鲜花店	hua zhi xuan xian hua dian	2
+欢乐迪自助式	huan le di zi zhu shi	60
+汇豪装饰工程有限公司	hui hao zhuang shi gong cheng you xian gong si	144
+惠嘉百货商场	hui jia bai huo shang chang	100
+惠来宾馆中餐厅	hui lai bin guan zhong can ting	23
+机动车驾驶员考验场	ji dong che jia shi yuan kao yan chang	5
+家家乐美食馆	jia jia le mei shi guan	52
+佳帕尔电器广场	jia pa er dian qi guang chang	104
+健民医药	jian min yi yao	111
+江城汇贤楼酒楼	jiang cheng hui xian lou jiu lou	3
+江门建设路店	jiang men jian she lu dian	141
+江门健威家具装饰有限公司总公司	jiang men jian wei jia ju zhuang shi you xian gong si zong gong si	140
+江门开平香江温泉度假村	jiang men kai ping xiang jiang wen quan du jia cun	150
+江门市康盈乒乓球俱乐部	jiang men shi kang ying ping pang qiu ju le bu	154
+江门市美亚行装饰设计工程有限公司	jiang men shi mei ya xing zhuang shi she ji gong cheng you xian gong si	139
+江门市蓬江区雄达装修工程部	jiang men shi peng jiang qu xiong da zhuang xiu gong cheng bu	138
+洁来美洗衣	jie lai mei xi yi	32
+揭阳市经贸信息中心	jie yang shi jing mao xin xi zhong xin	15
+揭阳市榕城区中山迅捷电器维修门市部	jie yang shi rong cheng qu zhong shan xun jie dian qi wei xiu men shi bu	17
+金发源海鲜城	jin fa yuan hai xian cheng	67
+金海餐馆	jin hai can guan	124
+锦华大酒店会议中心	jin hua da jiu dian hui yi zhong xin	94
+金环宇电线电缆普宁总代理	jin huan yu dian xian dian lan pu ning zong dai li	18
+金桥职介	jin qiao zhi jie	110
+井冈山酒吧	jing gang shan jiu ba	25
+开平新庭院酒家	kai ping xin ting yuan jiu jia	128
+快宜美烧鹅王茶餐厅	kuai yi mei shao e wang cha can ting	73
+老友美食街	lao you mei shi jie	33
+丽宫国际酒店西餐厅	li gong guo ji jiu dian xi can ting	126
+连锁店	lian suo dian	59
+绿岛宾馆休闲岛	lv dao bin guan xiu xian dao	82
+绿岛咖啡语茶餐厅幕桥东店	lv dao ka fei yu cha can ting mu qiao dong dian	145
+绿岛咖啡语茶厅	lv dao ka fei yu cha ting	148
+满楼香酒家	man lou xiang jiu jia	37
+茂名市国际大酒店国际沐足城	mao ming shi guo ji da jiu dian guo ji mu zu cheng	83
+茂名市闲情小站休闲会所	mao ming shi xian qing xiao zhan xiu xian hui suo	86
+美的生活电器顾客服务中心	mei di sheng huo dian qi gu ke fu wu zhong xin	61
+平冈酒家	ping gang jiu jia	48
+普宁市体育馆	pu ning shi ti yu guan	19
+乔丰快餐店	qiao feng kuai can dian	102
+清真兰州拉面馆	qing zhen lan zhou la mian guan	70
+人民大厦美食天地	ren min da sha mei shi tian di	50
+日日新专业美容美发中心	ri ri xin zhuan ye mei rong mei fa zhong xin	24
+日升酒店	ri sheng jiu dian	119
+瑞华职介	rui hua zhi jie	113
+汕头市潮汕体育馆	shan tou shi chao shan ti yu guan	57
+汕头市湖香大酒楼	shan tou shi hu xiang da jiu lou	68
+汕头市金龙百合运输队	shan tou shi jin long bai he yun shu dui	65
+汕头市龙湖区奇士酒吧	shan tou shi long hu qu qi shi jiu ba	55
+汕头市鮀岛影剧院	shan tou shi tuo dao ying ju yuan	56
+汕尾驾协驾驶员之家	shan wei jia xie jia shi yuan zhi jia	49
+声艺轩	sheng yi xuan	120
+双水上凌将军山果香源农庄	shuang shui shang ling jiang jun shan guo xiang yuan nong zhuang	130
+顺诚婚纱摄影	shun cheng hun sha she ying	62
+四川风味楼	si chuan feng wei lou	45
+丝语发艺美发机构	si yu fa yi mei fa ji gou	85
+泰宝酒家	tai bao jiu jia	36
+台城镇新雅芳美容美发城	tai cheng zhen xin ya fang mei rong mei fa cheng	147
+台山市富城大酒店娱乐中心	tai shan shi fu cheng da jiu dian yu le zhong xin	149
+台山市颂华好儿女俱乐部	tai shan shi song hua hao er nv ju le bu	151
+潭江半岛酒店健身中心	tan jiang ban dao jiu dian jian shen zhong xin	152
+棠下大林中兴楼饭店	tang xia da lin zhong xing lou fan dian	133
+天虹装修工艺店	tian hong zhuang xiu gong yi dian	143
+天丽鸟购物	tian li niao gou wu	63
+天龙美容美发	tian long mei rong mei fa	12
+外海李记面美食馆	wai hai li ji mian mei shi guan	131
+旺记蛇餐馆	wang ji she can guan	51
+炜皓开锁店	wei hao kai suo dian	80
+文明照相馆	wen ming zhao xiang guan	16
+无店名复合式餐厅	wu dian ming fu he shi can ting	54
+无忧岛西餐厅	wu you dao xi can ting	53
+喜运来大温泉大酒店	xi yun lai da wen quan da jiu dian	153
+香港浪漫婚纱摄影	xiang gang lang man hun sha she ying	79
+翔龙动物医院	xiang long dong wu yi yuan	30
+新城花店	xin cheng hua dian	29
+信达汽车驾驶培训	xin da qi che jia shi pei xun	64
+新大药房	xin da yao fang	7
+新景休闲中心	xin jing xiu xian zhong xin	10
+新科商用空调汕尾市销售维修工程部	xin ke shang yong kong tiao shan wei shi xiao shou wei xiu gong cheng bu	1
+新天地大酒店	xin tian di da jiu dian	76
+信宜金华酒店金华餐厅	xin yi jin hua jiu dian jin hua can ting	74
+雅芳专业美容	ya fang zhuan ye mei rong	95
+阳东县诚信运通泰海鲜大酒楼	yang dong xian cheng xin yun tong tai hai xian da jiu lou	44
+阳江安家乐地产	yang jiang an jia le di chan	112
+阳江国际大酒店夜总会	yang jiang guo ji da jiu dian ye zong hui	123
+阳江景湖大酒店夜总会	yang jiang jing hu da jiu dian ye zong hui	114
+阳江俊光速运	yang jiang jun guang su yun	109
+阳江市果菜副食品公司海记茶餐厅	yang jiang shi guo cai fu shi pin gong si hai ji cha can ting	47
+阳江市阳春市春都温泉	yang jiang shi yang chun shi chun du wen quan	115
+阳江温泉度假村	yang jiang wen quan du jia cun	116
+一家人川菜馆	yi jia ren chuan cai guan	125
+艺匠组合美发沙龙	yi jiang zu he mei fa sha long	84
+亿通电器维修中心	yi tong dian qi wei xiu zhong xin	28
+友丰物流有限公司	you feng wu liu you xian gong si	97
+裕丰酒家	yu feng jiu jia	21
+裕华酒家	yu hua jiu jia	20
+湛江嘉年华休闲会所	zhan jiang jia nian hua xiu xian hui suo	87
+湛江开发区新晶都天然海鲜宫	zhan jiang kai fa qu xin jing dou tian ran hai xian gong	38
+湛江市赤坎豪苑酒家	zhan jiang shi chi kan hao yuan jiu jia	42
+湛江市赤坎区清沁美食廊	zhan jiang shi chi kan qu qing qin mei shi lang	40
+湛江市点石娱乐城	zhan jiang shi dian shi yu le cheng	90
+湛江市公安局交通警察支队	zhan jiang shi gong an ju jiao tong jing cha zhi dui	6
+湛江市海联电器有限公司霞山商场	zhan jiang shi hai lian dian qi you xian gong si xia shan shang chang	101
+湛江市金钱湾餐厅	zhan jiang shi jin qian wan can ting	39
+湛江市坡头区南调川味酒家	zhan jiang shi po tou qu nan tiao chuan wei jiu jia	41
+湛江体育馆	zhan jiang ti yu guan	93
+湛江铁路俱乐部	zhan jiang tie lu ju le bu	91
+湛江烟糖工农超级商场	zhan jiang yan tang gong nong chao ji shang chang	99
+湛江足鼎阁休闲会所	zhan jiang zu ding ge xiu xian hui suo	89
+挚友保健按摩所	zhi you bao jian an mo suo	92
+中国城美容美发中心	zhong guo cheng mei rong mei fa zhong xin	96
+中士源地产	zhong shi yuan di chan	108
+中源购物广场	zhong yuan gou wu guang chang	107
+紫百合沐足城	zi bai he mu zu cheng	27
+钻石量贩式	zuan shi liang fan shi	146

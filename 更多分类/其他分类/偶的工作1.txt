@@ -1,0 +1,133 @@
+# 词库名称: 偶的工作1
+# 词库分类: 其他
+# 词库描述: 便于自己工作
+# 词条样例: 曾庆松、朱源松、艾冬青、李皓、邱继平、柏加志
+# 解析词数: 126
+# 解析异常: 0
+
+艾冬青	ai dong qing	119
+爱国卫生活动	ai guo wei sheng huo dong	42
+柏加志	bai jia zhi	111
+曾庆松	ceng qing song	125
+查违控违工作	cha wei kong wei gong zuo	33
+拆除违章建筑	chai chu wei zhang jian zhu	19
+长假期间	chang jia qi jian	27
+陈刚	chen gang	78
+陈志明	chen zhi ming	55
+城管办公室	cheng guan ban gong shi	51
+城市管理投诉	cheng shi guan li tou su	1
+程真华	cheng zhen hua	84
+打击力度	da ji li du	35
+定点守控	ding dian shou kong	23
+董继春	dong ji chun	113
+二是	er shi	38
+方善勇	fang shan yong	75
+干道	gan dao	46
+高农集团	gao nong ji tuan	25
+管委会	guan wei hui	50
+郭和平	guo he ping	91
+何思立	he si li	122
+胡行林	hu xing lin	73
+环保园林城市	huan bao yuan lin cheng shi	10
+黄传丑	huang chuan chou	62
+黄传树	huang chuan shu	72
+黄翠林	huang cui lin	93
+黄家发	huang jia fa	68
+黄启水	huang qi shui	80
+黄晓华	huang xiao hua	99
+黄媛	huang yuan	102
+积极参与	ji ji can yu	3
+绩效工作目标	ji xiao gong zuo mu biao	2
+加强落实	jia qiang luo shi	49
+加强协作	jia qiang xie zuo	4
+加强整洁	jia qiang zheng jie	37
+检查督促	jian cha du cu	44
+金燕	jin yan	115
+控制	kong zhi	21
+快速建设	kuai su jian she	13
+李汉光	li han guang	124
+李汉权	li han quan	83
+李皓	li hao	118
+李声	li sheng	104
+历史违建	li shi wei jian	18
+梁劲	liang jing	85
+林琼	lin qiong	59
+刘传斌	liu chuan bin	81
+刘启发	liu qi fa	69
+六是	liu shi	5
+排忧解难	pai you jie nan	16
+彭义平	peng yi ping	82
+清扫保洁	qing sao bao jie	45
+邱继平	qiu ji ping	112
+全天候	quan tian hou	24
+融雪防冻	rong xue fang dong	7
+三是	san shi	17
+社区	she qu	29
+佘秀芬	she xiu fen	92
+沈建华	shen jian hua	87
+生活环境	sheng huo huan jing	39
+实施方案	shi shi fang an	32
+市政设施	shi zheng she shi	12
+四城同创	si cheng tong chuang	43
+四是	si shi	11
+四新地区	si xin di qu	34
+宋卫茶	song wei cha	96
+苏忠年	su zhong nian	120
+孙先迎	sun xian ying	101
+谭义娥	tan yi e	67
+谭永春	tan yong chun	60
+汤雯	tang wen	117
+投诉案件	tou su an jian	15
+王波	wang bo	61
+汪大所	wang da suo	54
+王代桥	wang dai qiao	71
+王根云	wang gen yun	94
+王家林	wang jia lin	56
+王峻	wang jun	110
+王钦丽	wang qin li	107
+汪小秋	wang xiao qiu	63
+违法建设	wei fa jian she	36
+违建苗头	wei jian miao tou	20
+危险排查	wei xian pai cha	6
+文振华	wen zhen hua	108
+吴丹	wu dan	74
+武汉新区	wu han xin qu	14
+五是	wu shi	8
+辖区	xia qu	47
+辖区居民	xia qu ju min	40
+小分队	xiao fen dui	30
+肖红霞	xiao hong xia	89
+肖开新	xiao kai xin	70
+肖诗正	xiao shi zheng	66
+协管员	xie guan yuan	9
+徐金烈	xu jin lie	114
+徐进叶	xu jin ye	100
+巡查守控	xun cha shou kong	31
+巡查制度	xun cha zhi du	28
+严格控制	yan ge kong zhi	22
+杨开宝	yang kai bao	52
+杨谱钧	yang pu jun	121
+叶和平	ye he ping	95
+一是	yi shi	48
+殷莉娜	yin li na	88
+游小银	you xiao yin	109
+余克利	yu ke li	97
+余永革	yu yong ge	79
+张敏治	zhang min zhi	105
+张威	zhang wei	76
+章新利	zhang xin li	103
+张玉华	zhang yu hua	106
+赵袁英	zhao yuan ying	77
+执法队	zhi fa dui	26
+周红	zhou hong	65
+周末义务劳动	zhou mo yi wu lao dong	41
+周鹏程	zhou peng cheng	86
+周胜鹏	zhou sheng peng	116
+祝康华	zhu kang hua	98
+朱满英	zhu man ying	90
+朱明坤	zhu ming kun	53
+朱三群	zhu san qun	64
+褚诗红	zhu shi hong	126
+朱晓苏	zhu xiao su	58
+朱源松	zhu yuan song	123
+朱正群	zhu zheng qun	57

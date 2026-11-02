@@ -1,0 +1,70 @@
+# 词库名称: 刑事侦查学词库
+# 词库分类: 其他
+# 词库描述: 包括(一) 概述 (二) 现场 (三) 照相 (四) 辨认 (五) 痕迹 (六) 弹道 等名词
+# 词条样例: 犯罪对策学、追缉堵截、犯罪现场、关联现场、现场图
+# 解析词数: 63
+# 解析异常: 0
+
+笔迹检验	bi ji jian yan	9
+笔迹特征	bi ji te zheng	8
+笔迹伪装	bi ji wei zhuang	7
+变动现场	bian dong xian chang	47
+辨认	bian ren	31
+辨认照相	bian ren zhao xiang	38
+擦划痕迹	ca hua hen ji	18
+弹痕勘查	dan hen kan cha	1
+弹壳痕迹	dan ke hen ji	3
+弹头痕迹	dan tou hen ji	4
+断离痕迹	duan li hen ji	19
+犯罪对策学	fan zui dui ce xue	61
+犯罪现场	fan zui xian chang	51
+犯罪侦查学	fan zui zhen cha xue	62
+粉末显现法	fen mo xian xian fa	11
+分色照相	fen se zhao xiang	36
+跟踪侦查	gen zong zhen cha	54
+工具痕迹	gong ju hen ji	20
+关联现场	guan lian xian chang	49
+痕迹	hen ji	23
+痕迹鉴定	hen ji jian ding	22
+红外线照相	hong wai xian zhao xiang	33
+混杂原则	hun za yuan ze	30
+脚印	jiao yin	10
+录像辨认	lu xiang bian ren	29
+摹拟画像	mo ni hua xiang	24
+排队摸底	pai dui mo di	56
+枪弹检验	qiang dan jian yan	5
+全息照相	quan xi zhao xiang	35
+人身辨认	ren shen bian ren	26
+人相照片辨认	ren xiang zhao pian bian ren	27
+射线照相	she xian zhao xiang	37
+声绞分析	sheng jiao fen xi	53
+十指指绞登记	shi zhi zhi jiao deng ji	13
+手印	shou yin	16
+弹着痕迹	tan zhe hen ji	2
+同一认定	tong yi ren ding	57
+外貌识别	wai mao shi bie	25
+伪造现场	wei zao xian chang	46
+现场方位照相	xian chang fang wei zhao xiang	41
+现场概览照相	xian chang gai lan zhao xiang	42
+现场讨论	xian chang tao lun	52
+现场图	xian chang tu	45
+现场细目照相	xian chang xi mu zhao xiang	39
+现场照相	xian chang zhao xiang	43
+现场中心照相	xian chang zhong xin zhao xiang	40
+显微照相	xian wei zhao xiang	34
+刑事技术	xing shi ji shu	58
+刑事照相	xing shi zhao xiang	44
+刑事侦查学	xing shi zhen cha xue	63
+形象痕迹	xing xiang hen ji	21
+印章印文检验	yin zhang yin wen jian yan	6
+原始现场	yuan shi xian chang	48
+照片辨认	zhao pian bian ren	28
+侦查策略	zhen cha ce lue	59
+侦查信息	zhen cha xin xi	60
+指纹	zhi wen	17
+指纹登记	zhi wen deng ji	14
+指纹鉴定	zhi wen jian ding	12
+指纹纹型	zhi wen wen xing	15
+主体现场	zhu ti xian chang	50
+追缉堵截	zhui ji du jie	55
+紫外线照相	zi wai xian zhao xiang	32

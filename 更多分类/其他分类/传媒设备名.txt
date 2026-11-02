@@ -1,0 +1,68 @@
+# 词库名称: 传媒设备名
+# 词库分类: 其他
+# 词库描述: 传媒设备名
+# 词条样例: 空白录音带、报纸、摄影棚、胶片、相纸
+# 解析词数: 61
+# 解析异常: 0
+
+报纸	bao zhi	53
+编辑机	bian ji ji	44
+彩喷纸	cai pen zhi	13
+唱片	chang pian	40
+充气模型	chong qi mo xing	19
+促销台	cu xiao tai	21
+灯箱	deng xiang	25
+灯箱布	deng xiang bu	24
+电缆	dian lan	8
+分配器	fen pei qi	9
+分支器	fen zhi qi	11
+挂历	gua li	55
+光端机	guang duan ji	30
+光发射机	guang fa she ji	28
+广告板	guang gao ban	16
+广告机	guang gao ji	15
+广告牌	guang gao pai	23
+广告旗杆	guang gao qi gan	18
+广告条幅	guang gao tiao fu	17
+光接收机	guang jie shou ji	29
+光衰减器	guang shuai jian qi	27
+光学摄像机	guang xue she xiang ji	1
+胶卷	jiao juan	46
+胶片	jiao pian	47
+接头盒	jie tou he	33
+接线盒	jie xian he	7
+镜头	jing tou	50
+空白录像带	kong bai lu xiang dai	4
+空白录音带	kong bai lu yin dai	61
+礼品	li pin	12
+连接器	lian jie qi	31
+录像带	lu xiang dai	38
+录像机	lu xiang ji	5
+录音带	lu yin dai	39
+录音棚	lu yin peng	58
+录音设备	lu yin she bei	57
+幕布	mu bu	6
+频道转换器	pin dao zhuan huan qi	36
+气球展示架	qi qiu zhan shi jia	26
+三脚架	san jiao jia	51
+摄录一体机	she lu yi ti ji	3
+摄影背景	she ying bei jing	48
+摄影棚	she ying peng	49
+数码摄像机	shu ma she xiang ji	2
+台历	tai li	54
+特技机	te ji ji	43
+特技切换台	te ji qie huan tai	42
+跳线	tiao xian	32
+调音台	tiao yin tai	56
+陷波器	xian bo qi	10
+相机	xiang ji	52
+相纸	xiang zhi	45
+信号分配器	xin hao fen pei qi	35
+信号混合器	xin hao hun he qi	34
+信号调制器	xin hao tiao zhi qi	37
+易拉宝	yi la bao	20
+展览帐篷	zhan lan zhang peng	14
+展示柜	zhan shi gui	22
+专业话筒	zhuan ye hua tong	59
+专业音响	zhuan ye yin xiang	60
+字幕机	zi mu ji	41

@@ -1,0 +1,61 @@
+# 词库名称: 水草种类
+# 词库分类: 其他
+# 词库描述: 水草种类
+# 词条样例: 象耳、箦藻、红椒草、红松尾
+# 解析词数: 54
+# 解析异常: 0
+
+阿根廷皇冠草	a gen ting huang guan cao	1
+矮珍珠	ai zhen zhu	48
+百叶草	bai ye cao	47
+波浪皇冠	bo lang huang guan	23
+大红叶	da hong ye	46
+大花皇冠	da hua huang guan	21
+大血心兰	da xue xin lan	20
+大叶皇冠	da ye huang guan	19
+凤梨水兰	feng li shui lan	18
+浮叶小水兰	fu ye xiao shui lan	6
+红斑皇冠	hong ban huang guan	17
+红蛋	hong dan	54
+红丁香	hong ding xiang	45
+红海带	hong hai dai	44
+红蝴蝶	hong hu die	43
+红椒草	hong jiao cao	42
+红菊花	hong ju hua	41
+红柳	hong liu	53
+红色芋	hong se yu	40
+红松尾	hong song wei	39
+红羽毛草	hong yu mao cao	16
+花皇冠	hua huang guan	38
+皇冠草	huang guan cao	37
+九冠草	jiu guan cao	36
+库兹小水兰	ku zi xiao shui lan	5
+宽叶皇冠	kuan ye huang guan	15
+葵西小水兰	kui xi xiao shui lan	4
+玲珑皇冠	ling long huang guan	14
+鹿角苔	lu jiao tai	35
+迷你皇冠	mi ni huang guan	13
+迷你椒草	mi ni jiao cao	12
+莫丝	mo si	52
+牛毛毯	niu mao tan	34
+女王草	nv wang cao	33
+派斯小水兰	pai si xiao shui lan	3
+佩蒂中水兰	pei di zhong shui lan	2
+日本箦藻	ri ben ze zao	11
+丝带水兰	si dai shui lan	10
+网草	wang cao	51
+细叶皇冠	xi ye huang guan	9
+象耳	xiang er	50
+香菇草	xiang gu cao	32
+小谷精草	xiao gu jing cao	8
+小海帆	xiao hai fan	31
+小红莓	xiao hong mei	30
+小水兰	xiao shui lan	29
+心皇冠	xin huang guan	28
+袖珍皇冠	xiu zhen huang guan	7
+叶底红	ye di hong	27
+箦藻	ze zao	49
+长叶皇冠	zhang ye huang guan	22
+珍珠草	zhen zhu cao	26
+中水兰	zhong shui lan	25
+紫荷根	zi he gen	24

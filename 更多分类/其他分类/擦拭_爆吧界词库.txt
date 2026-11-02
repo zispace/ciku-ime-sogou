@@ -1,0 +1,109 @@
+# 词库名称: 擦拭_爆吧界词库
+# 词库分类: 其它
+# 词库描述: 爆吧界常用名词
+# 词条样例: 客户端、加精、安卓、爆吧、掌百
+# 解析词数: 102
+# 解析异常: 0
+
+阿星	a xing	25
+爱帝痴	ai di chi	69
+爱疯	ai feng	96
+安迪	an di	74
+安迪国际	an di guo ji	72
+安迪国际联盟	an di guo ji lian meng	73
+安卓	an zhuo	98
+安卓客户端	an zhuo ke hu duan	94
+安卓掌百客户端	an zhuo zhang bai ke hu duan	93
+吧务	ba wu	80
+吧主	ba zhu	79
+爆吧	bao ba	102
+彩色	cai se	78
+彩色狗	cai se gou	77
+苍海	cang hai	18
+苍海国际	cang hai guo ji	15
+苍海深呼吸	cang hai shen hu xi	17
+拆吧	chai ba	83
+超级验证码	chao ji yan zheng ma	86
+撤精	che jing	84
+大爆炸	da bao zha	31
+登录	deng lu	99
+风烈	feng lie	55
+盖楼	gai lou	100
+黑彩色	hei cai se	76
+黑哥	hei ge	28
+痕迹	hen ji	32
+红尾巴	hong wei ba	70
+猴梦	hou meng	42
+猴子	hou zi	45
+猴子盟	hou zi meng	44
+猴子萌	hou zi meng	43
+皇叔	huang shu	19
+黄图哥	huang tu ge	7
+加精	jia jing	85
+角膜	jiao mo	63
+经理小时	jing li xiao shi	75
+经验小分队	jing yan xiao fen dui	5
+静止蛙	jing zhi wa	87
+菊花	ju hua	23
+客户端	ke hu duan	95
+坑爹	keng die	24
+来信砍	lai xin kan	62
+李毅	li yi	12
+恋魂	lian hun	33
+刘备	liu bei	21
+刘皇叔	liu huang shu	20
+六九圣战	liu jiu sheng zhan	8
+绿尾巴	lv wei ba	71
+卖肾	mai shen	64
+猫儿	mao er	22
+梦魔	meng mo	54
+梦魔技术组	meng mo ji shu zu	53
+免码	mian ma	89
+冥界	ming jie	37
+冥界军团	ming jie jun tuan	36
+逆天军团	ni tian jun tuan	46
+若月	ruo yue	40
+若月联盟	ruo yue lian meng	38
+若月自由联盟	ruo yue zi you lian meng	39
+塞儿萎鸭	sai er wei ya	3
+塞尔维亚	sai er wei ya	47
+赛尔维亚帝国	sai er wei ya di guo	4
+扫号	sao hao	49
+杀马特技术组	sha ma te ji shu zu	52
+删帖	shan tie	82
+神兽	shen shou	88
+圣战	sheng zhan	9
+是苍海不是沧海	shi cang hai bu shi cang hai	16
+刷经验	shua jing yan	6
+刷帖	shua tie	101
+天空之巢	tian kong zhi chao	41
+贴吧大爆炸	tie ba da bao zha	30
+挖坟	wa fen	48
+歪歪	wai wai	14
+万万	wan wan	27
+窝窝圣战	wo wo sheng zhan	11
+窝窝圣战军团	wo wo sheng zhan jun tuan	10
+潇大砍	xiao da kan	60
+萧二砍	xiao er kan	59
+小默	xiao mo	26
+萧三砍	xiao san kan	58
+萧四砍	xiao si kan	57
+萧五砍	xiao wu kan	56
+潇潇	xiao xiao	61
+血刺	xue ci	68
+血刺军团	xue ci jun tuan	50
+血刺论坛	xue ci lun tan	51
+穴刺肾胱	xue ci shen guang	65
+血盟	xue meng	67
+血色圣光	xue se sheng guang	66
+血狱	xue yu	34
+血狱亡魂	xue yu wang hun	35
+易语言	yi yu yan	2
+易语言拯救爆吧界	yi yu yan zheng jiu bao ba jie	1
+语音	yu yin	13
+月光	yue guang	29
+掌百	zhang bai	97
+掌百客户端	zhang bai ke hu duan	92
+掌百免码	zhang bai mian ma	90
+掌上百度	zhang shang bai du	91
+置顶	zhi ding	81

@@ -1,0 +1,162 @@
+# 词库名称: 网游-预言
+# 词库分类: 其它
+# 词库描述: 更多《网游-预言》信息请浏览 http://xin.766.com/
+# 词条样例: 冰魂护体、冰箭、冰控魔魅、冰刃冲击、迟缓、炽热荒漠
+# 解析词数: 155
+# 解析异常: 0
+
+暗灵剑仙	an ling jian xian	155
+黯灭	an mie	1
+半月斩	ban yue zhan	154
+爆炎	bao yan	153
+奔雷战法	ben lei zhan fa	152
+变形术	bian xing shu	151
+冰冻术	bing dong shu	150
+冰魂护体	bing hun hu ti	149
+冰箭	bing jian	148
+冰控魔魅	bing kong mo mei	147
+冰龙箭	bing long jian	146
+冰刃冲击	bing ren chong ji	145
+冰刃释魂	bing ren shi hun	144
+冰天冻地	bing tian dong di	143
+不灭体	bu mie ti	142
+不需要	bu xu yao	141
+常州平原	chang zhou ping yuan	140
+迟缓	chi huan	139
+炽热荒漠	chi re huang mo	138
+冲锋	chong feng	137
+出世玄龙	chu shi xuan long	136
+大慈大悲咒	da ci da bei zhou	135
+大火球	da huo qiu	134
+道法自然	dao fa zi ran	133
+地烈火	di lie huo	132
+斗转星移	dou zhuan xing yi	131
+夺魄之种	duo po zhi zhong	130
+躲闪	duo shan	129
+飞火流星	fei huo liu xing	128
+戈壁滩	ge bi tan	127
+孤夜城	gu ye cheng	126
+孤夜陵八层	gu ye ling ba ceng	125
+孤夜陵二层	gu ye ling er ceng	124
+孤夜陵六层	gu ye ling liu ceng	123
+孤夜陵三层	gu ye ling san ceng	122
+孤夜陵四层	gu ye ling si ceng	121
+孤夜陵五层	gu ye ling wu ceng	120
+孤夜陵一层	gu ye ling yi ceng	119
+谷雨玄龙	gu yu xuan long	118
+寒冰环	han bing huan	117
+捍卫武玄	han wei wu xuan	116
+横扫千军	heng sao qian jun	115
+护法金符	hu fa jin fu	114
+混灵通符	hun ling tong fu	113
+混乱之火	hun luan zhi huo	112
+火凤涅槃	huo feng nie pan	111
+极寒之地	ji han zhi di	110
+坚韧意志	jian ren yi zhi	109
+禁魔咒	jin mo zhou	107
+金针渡厄	jin zhen du e	108
+荆棘刺	jing ji ci	106
+惊天鼓	jing tian gu	105
+九圣玄龙	jiu sheng xuan long	104
+九转丹	jiu zhuan dan	103
+巨力重击	ju li zhong ji	102
+绝地反击	jue di fan ji	101
+狂风戈壁	kuang feng ge bi	100
+狂野激发	kuang ye ji fa	99
+烈焰缠身	lie yan chan shen	98
+烈焰打击	lie yan da ji	97
+凌波微步	ling bo wei bu	95
+玲珑咒	ling long zhou	96
+流光之刃	liu guang zhi ren	94
+龙卷风	long juan feng	93
+迷宫二层	mi gong er ceng	92
+迷宫三层	mi gong san ceng	91
+迷宫四层	mi gong si ceng	90
+迷宫五层	mi gong wu ceng	89
+迷宫一层	mi gong yi ceng	88
+秘境八层	mi jing ba ceng	87
+秘境二层	mi jing er ceng	86
+秘境九层	mi jing jiu ceng	85
+秘境六层	mi jing liu ceng	84
+秘境七层	mi jing qi ceng	83
+秘境三层	mi jing san ceng	82
+秘境十层	mi jing shi ceng	81
+秘境四层	mi jing si ceng	80
+秘境五层	mi jing wu ceng	79
+秘境一层	mi jing yi ceng	78
+凝神	ning shen	77
+扭转乾坤	niu zhuan qian kun	76
+怒火奔驰	nu huo ben chi	75
+怒炎之盾	nu yan zhi dun	74
+怒意	nu yi	73
+破坏武玄	po huai wu xuan	72
+瀑布洞穴	pu bu dong xue	70
+普度众生	pu du zhong sheng	71
+起死回生	qi si hui sheng	69
+千劫矿洞二层	qian jie kuang dong er ceng	68
+千劫矿洞三层	qian jie kuang dong san ceng	67
+千劫墓穴二层	qian jie mu xue er ceng	66
+千劫墓穴三层	qian jie mu xue san ceng	65
+千劫墓穴四层	qian jie mu xue si ceng	64
+千劫墓穴一层	qian jie mu xue yi ceng	63
+清心术	qing xin shu	62
+榕树村	rong shu cun	2
+三味真火	san wei zhen huo	61
+沙虫洞二层	sha chong dong er ceng	60
+沙虫洞三层	sha chong dong san ceng	59
+沙虫洞一层	sha chong dong yi ceng	58
+沙之村	sha zhi cun	57
+神知剑仙	shen zhi jian xian	56
+神之祈福	shen zhi qi fu	55
+生命激励	sheng ming ji li	54
+十字追魂	shi zi zhui hun	53
+霜暴术	shuang bao shu	52
+双重打击	shuang chong da ji	50
+霜甲术	shuang jia shu	51
+锁妖塔地下八层	suo yao ta di xia ba ceng	49
+锁妖塔地下二层	suo yao ta di xia er ceng	48
+锁妖塔地下九层	suo yao ta di xia jiu ceng	47
+锁妖塔地下六层	suo yao ta di xia liu ceng	46
+锁妖塔地下七层	suo yao ta di xia qi ceng	45
+锁妖塔地下三层	suo yao ta di xia san ceng	44
+锁妖塔地下四层	suo yao ta di xia si ceng	43
+锁妖塔地下五层	suo yao ta di xia wu ceng	42
+锁妖塔地下一层	suo yao ta di xia yi ceng	41
+锁妖塔外围	suo yao ta wai wei	40
+锁妖塔一层	suo yao ta yi ceng	39
+天崩地裂	tian beng di lie	38
+天籁之音	tian lai zhi yin	31
+天魔咒	tian mo zhou	37
+天目之井	tian mu zhi jing	36
+天女散花	tian nv san hua	35
+天师符法	tian shi fu fa	34
+天仙术	tian xian shu	33
+天旋地转	tian xuan di zhuan	32
+万剑归宗	wan jian gui zong	30
+王者怒吼	wang zhe nu hou	29
+无名岛	wu ming dao	28
+无名岛地下二层	wu ming dao di xia er ceng	27
+无名岛地下三层	wu ming dao di xia san ceng	26
+无名岛地下一层	wu ming dao di xia yi ceng	25
+吸星大法	xi xing da fa	23
+西域	xi yu	24
+小火球	xiao huo qiu	22
+心神灵动	xin shen ling dong	21
+虚弱诅咒	xu ruo zu zhou	20
+玄龙盾	xuan long dun	19
+血龙令	xue long ling	16
+血手印	xue shou yin	15
+雪域冰谷	xue yu bing gu	18
+雪域港口	xue yu gang kou	17
+迅捷	xun jie	14
+野风滩	ye feng tan	13
+野蛮打击	ye man da ji	12
+意念移动	yi nian yi dong	11
+隐身术	yin shen shu	10
+永眠之夜	yong mian zhi ye	9
+御火魔魅	yu huo mo mei	8
+预言城	yu yan cheng	7
+战神守护	zhan shen shou hu	6
+召唤	zhao huan	5
+真气盾	zhen qi dun	4
+致命一击	zhi ming yi ji	3

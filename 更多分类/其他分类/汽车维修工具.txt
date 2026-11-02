@@ -1,0 +1,100 @@
+# 词库名称: 汽车维修工具
+# 词库分类: 其他
+# 词库描述: 汽车维修相关
+# 词条样例: 钻床、车轮动平衡机、四轮定位仪、制动鼓和制动盘维修设备、故障诊断设备
+# 解析词数: 93
+# 解析异常: 0
+
+变扭器	bian niu qi	50
+变扭器检测漏设备	bian niu qi jian ce lou she bei	45
+变扭器切割设备	bian niu qi qie ge she bei	46
+变扭器维修设备	bian niu qi wei xiu she bei	47
+侧滑试验台	ce hua shi yan tai	41
+拆换发动机总成	chai huan fa dong ji zong cheng	31
+拆换排气管接口垫	chai huan pai qi guan jie kou dian	15
+拆装飞轮	chai zhuang fei lun	1
+拆装进气歧管	chai zhuang jin qi qi guan	14
+拆装排气气歧管	chai zhuang pai qi qi qi guan	13
+拆装气门	chai zhuang qi men	26
+车轮动平衡机	che lun dong ping heng ji	87
+车身校正设备	che shen jiao zheng she bei	62
+车身清洗设备	che shen qing xi she bei	67
+车身整形设备	che shen zheng xing she bei	63
+车速表检验台	che su biao jian yan tai	34
+除尘除垢设备	chu chen chu gou she bei	65
+打磨抛光设备	da mo pao guang she bei	66
+地沟设施	di gou she shi	80
+地盘测功机	di pan ce gong ji	33
+电焊及气体保护焊设备	dian han ji qi ti bao hu han she bei	92
+电控变速器测试仪	dian kong bian su qi ce shi yi	36
+掉气门间隙	diao qi men jian xi	19
+发动机	fa dong ji	32
+发动机检测诊断设备	fa dong ji jian ce zhen duan she bei	79
+发动机解体洗装试	fa dong ji jie ti xi zhuang shi	21
+发动机清洗冷却系	fa dong ji qing xi leng que xi	12
+飞轮与离合器总成动平衡	fei lun yu li he qi zong cheng dong ping heng	53
+故障诊断设备	gu zhang zhen duan she bei	77
+换发动机前支承及螺栓	huan fa dong ji qian zhi cheng ji luo shuan	11
+换发动机前支承软垫	huan fa dong ji qian zhi cheng ruan dian	9
+换发动机前支承上下垫	huan fa dong ji qian zhi cheng shang xia dian	10
+换发动机中段	huan fa dong ji zhong duan	20
+换活塞	huan huo sai	8
+换活塞环	huan huo sai huan	7
+换活塞销套	huan huo sai xiao tao	6
+换连杆轴瓦	huan lian gan zhou wa	5
+换气缸床	huan qi gang chuang	30
+换气缸盖新	huan qi gang gai xin	29
+换气门导管	huan qi men dao guan	18
+换气门室上盖及垫	huan qi men shi shang gai ji dian	17
+换气门弹簧油封	huan qi men tan huang you feng	24
+换气门摇臂轴	huan qi men yao bi zhou	27
+换气门座圈	huan qi men zuo quan	23
+换曲轴	huan qu zhou	3
+换曲轴后油封	huan qu zhou hou you feng	16
+换曲轴轴瓦	huan qu zhou zhou wa	4
+换凸轮轴	huan tu lun zhou	2
+换油设备	huan you she bei	90
+激光淬火设备	ji guang cui huo she bei	55
+检修液压气门挺杆	jian xiu ye ya qi men ting gan	22
+铰研磨气门	jiao yan mo qi men	25
+空气压缩机	kong qi ya suo ji	68
+立式珩磨机	li shi heng mo ji	52
+立式精镗床	li shi jing tang chuang	58
+连杆校正器	lian gan jiao zheng qi	71
+零件高压清洗设备	ling jian gao ya qing xi she bei	37
+轮胎轮辋拆装设备	lun tai lun wang chai zhuang she bei	89
+轮胎螺母拆装机	lun tai luo mu chai zhuang ji	88
+排气分析仪或烟度计	pai qi fen xi yi huo yan du ji	43
+喷烤漆房及设备	pen kao qi fang ji she bei	60
+汽车空调冷媒加注回收设备	qi che kong tiao leng mei jia zhu hui shou she bei	83
+汽车前照灯检测设备	qi che qian zhao deng jian ce she bei	42
+汽车升举机	qi che sheng ju ji	81
+气缸压力表	qi gang ya li biao	76
+气焊设备	qi han she bei	91
+汽油喷油器清洗及流量测量仪	qi you pen you qi qing xi ji liu liang ce liang yi	75
+曲轴	qu zhou	54
+曲轴校正设备	qu zhou jiao zheng she bei	56
+曲轴磨床	qu zhou mo chuang	57
+燃油压力表	ran you ya li biao	73
+声级计	sheng ji ji	44
+数字式万用电表	shu zi shi wan yong dian biao	78
+四轮定位仪	si lun ding wei yi	86
+调漆设备	tiao qi she bei	59
+无损探伤设备	wu sun tan shang she bei	70
+校紧气缸盖螺栓	xiao jin qi gang gai luo shuan	28
+型材切割机	xing cai qie ge ji	64
+悬架试验台	xuan jia shi yan tai	61
+压力机	ya li ji	69
+液压油压力表	ye ya you ya li biao	72
+油路总成测试机	you lu zong cheng ce shi ji	40
+正时仪	zheng shi yi	74
+制动鼓和制动盘维修设备	zhi dong gu he zhi dong pan wei xiu she bei	84
+制动检验台	zhi dong jian yan tai	35
+转向轮定位仪	zhuan xiang lun ding wei yi	85
+自动变速器拆解设备	zi dong bian su qi chai jie she bei	48
+自动变速器翻转设备	zi dong bian su qi fan zhuan she bei	49
+自动变速器维修设备	zi dong bian su qi wei xiu she bei	51
+自动变速器专用测量器具	zi dong bian su qi zhuan yong ce liang qi ju	38
+自动变速器总成测试机	zi dong bian su qi zong cheng ce shi ji	39
+总成吊装设备	zong cheng diao zhuang she bei	82
+钻床	zuan chuang	93

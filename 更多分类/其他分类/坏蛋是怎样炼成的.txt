@@ -1,0 +1,198 @@
+# 词库名称: 坏蛋是怎样炼成的
+# 词库分类: 其他
+# 词库描述: 坏蛋是怎样炼成的中的一些专有名词
+# 词条样例: 李爽、木子、土山、五行、彭玲、高慧美
+# 解析词数: 191
+# 解析异常: 0
+
+阿宝	a bao	79
+阿姆斯特丹	a mu si te dan	45
+阿义	a yi	63
+艾晗	ai han	96
+安哥拉	an ge la	147
+安盟	an meng	144
+安人运	an ren yun	143
+傲天	ao tian	153
+百分之三十五的股份	bai fen zhi san shi wu de gu fen	145
+白浩	bai hao	50
+百色	bai se	8
+布加拉	bu jia la	42
+蔡建军	cai jian jun	98
+柴学宁	chai xue ning	32
+长岛	chang dao	64
+陈百成	chen bai cheng	185
+楮博	chu bo	20
+大卫	da wei	43
+黛安妮	dai an ni	19
+蝳之乎	dai zhi hu	35
+邓德臣	deng de chen	25
+迪鲍尔	di bao er	47
+迪鲍尔霍斯特	di bao er huo si te	36
+迪拉娜	di la na	53
+订婚典礼	ding hun dian li	142
+丁宁	ding ning	66
+东方易	dong fang yi	155
+东尼	dong ni	113
+东心雷	dong xin lei	184
+东兴集团	dong xing ji tuan	73
+杜德松	du de song	94
+杜佳	du jia	30
+段天扬	duan tian yang	131
+范比克	fan bi ke	49
+方天化	fang tian hua	3
+费尔南多	fei er nan duo	18
+菲律宾洪门	fei lv bin hong men	104
+飞鹰堂	fei ying tang	68
+副阁主	fu ge zhu	67
+斧头帮	fu tou bang	118
+高慧美	gao hui mei	173
+高慧玉	gao hui yu	174
+高强	gao qiang	189
+高清风	gao qing feng	102
+高山清司	gao shan qing si	138
+格桑	ge sang	186
+宫本川	gong ben chuan	148
+贡嘎山	gong ga shan	70
+贵组	gui zu	137
+郭栋	guo dong	31
+国家银行	guo jia yin hang	146
+韩国洪门	han guo hong men	109
+何丽君	he li jun	74
+黑道老大	hei dao lao da	117
+黑弥撒	hei mi sa	54
+黑手党	hei shou dang	59
+洪门	hong men	170
+洪门分会	hong men fen hui	130
+洪天集团	hong tian ji tuan	71
+洪武集团	hong wu ji tuan	72
+侯广俭	hou guang jian	135
+胡灵霞	hu ling xia	16
+胡悦	hu yue	9
+坏蛋是怎样炼成的	huai dan shi zen yang lian cheng de	191
+黄景方	huang jing fang	80
+麾下门徒	hui xia men tu	132
+霍斯特	huo si te	46
+霍文强	huo wen qiang	23
+火焰	huo yan	179
+蒋彬	jiang bin	108
+江娣	jiang di	122
+姜森	jiang sen	167
+姜韶华	jiang shao hua	81
+姜维海	jiang wei hai	48
+焦娇	jiao jiao	106
+焦开洋	jiao kai yang	126
+杰克	jie ke	112
+金光铁夫	jin guang tie fu	150
+金鹏	jin peng	171
+金蓉	jin rong	172
+金岩	jin yan	26
+金眼	jin yan	182
+俊美青年	jun mei qing nian	86
+卡布	ka bu	12
+卡尔弗尔	ka er fu er	38
+康磊	kang lei	100
+莱恩	lai en	52
+老雷	lao lei	15
+李启瑜	li qi yu	128
+李商奇	li shang qi	90
+李爽	li shuang	188
+李天华	li tian hua	14
+李晓芸	li xiao yun	75
+李晓云	li xiao yun	158
+李正浩	li zheng hao	115
+林鑫	lin xin	123
+灵敏	ling min	165
+刘波	liu bo	166
+刘天刚	liu tian gang	60
+刘洋	liu yang	78
+刘泽	liu ze	125
+陆寇	lu kou	87
+玛利亚	ma li ya	22
+孟旬	meng xun	13
+木子	mu zi	181
+那伟	na wei	1
+欧阳罗	ou yang luo	28
+彭玲	peng ling	175
+彭真	peng zhen	151
+朴永昌	pu yong chang	114
+乔伟	qiao wei	85
+乔玮	qiao wei	82
+秦双	qin shuang	164
+青帮	qing bang	169
+青年头目	qing nian tou mu	89
+清州帮	qing zhou bang	110
+曲青庭	qu qing ting	162
+任长风	ren chang feng	183
+入江祯	ru jiang zhen	139
+三眼	san yan	187
+山口组	shan kou zu	149
+社团	she tuan	129
+沈红松	shen hong song	133
+史文俊	shi wen jun	161
+水镜	shui jing	180
+斯洛腾区	si luo teng qu	37
+宋卓	song zhuo	58
+孙开	sun kai	40
+唐堂	tang tang	97
+唐亿鹏	tang yi peng	61
+唐忆鹏	tang yi peng	55
+唐寅	tang yin	177
+田启	tian qi	5
+同山	tong shan	119
+土山	tu shan	178
+王冰	wang bing	127
+王海龙	wang hai long	76
+王鸿春	wang hong chun	83
+王素华	wang su hua	27
+王新华	wang xin hua	62
+王秀彬	wang xiu bin	103
+王懿	wang yi	120
+王义凯	wang yi kai	101
+望月阁	wang yue ge	160
+魏东东	wei dong dong	152
+韦国栋	wei guo dong	4
+文东会	wen dong hui	159
+文兴	wen xing	6
+文姿	wen zi	111
+吴立风	wu li feng	11
+吴堂主	wu tang zhu	10
+五行	wu xing	176
+希尔顿	xi er dun	51
+西肋和美	xi lei he mei	141
+西肋小姐	xi lei xiao jie	140
+西林	xi lin	7
+小博	xiao bo	21
+小娣	xiao di	121
+萧方	xiao fang	91
+小爽	xiao shuang	154
+谢文东	xie wen dong	190
+辛海	xin hai	29
+徐伟伟	xu wei wei	24
+许雄风	xu xiong feng	65
+颜军	yan jun	99
+颜俊伟	yan jun wei	134
+颜学文	yan xue wen	56
+燕月	yan yue	39
+杨春正	yang chun zheng	44
+杨明	yang ming	41
+尤春平	you chun ping	2
+喻超	yu chao	77
+袁华	yuan hua	156
+袁天仲	yuan tian zhong	168
+战英	zhan ying	69
+张保庆	zhang bao qing	136
+张广	zhang guang	95
+张华	zhang hua	105
+张梦梦	zhang meng meng	93
+张晟	zhang sheng	33
+张一	zhang yi	17
+张跃杰	zhang yue jie	34
+赵成杰	zhao cheng jie	57
+赵荣	zhao rong	92
+郑龙	zheng long	116
+政治部	zheng zhi bu	157
+周天	zhou tian	84
+周挺	zhou ting	88
+周文才	zhou wen cai	107
+褚博	zhu bo	163
+朱啸天	zhu xiao tian	124

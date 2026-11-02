@@ -1,0 +1,130 @@
+# 词库名称: 网游-冰封天下
+# 词库分类: 其它
+# 词库描述: 更多《网游-冰封天下》信息请浏览 http://xin.766.com/
+# 词条样例: 哀嚎的灵风、被封印的人、变色龙、辨别真伪、点击打开、法宝
+# 解析词数: 123
+# 解析异常: 0
+
+哀嚎的灵风	ai hao de ling feng	123
+暗杀之器	an sha zhi qi	122
+傲慢的卫兵	ao man de wei bing	121
+帮忆柳前去	bang yi liu qian qu	120
+被封印的人	bei feng yin de ren	119
+匕首	bi shou	3
+辨别真伪	bian bie zhen wei	117
+变色龙	bian se long	118
+冰火难融	bing huo nan rong	116
+不能说的秘密	bu neng shuo de mi mi	115
+采集	cai ji	114
+残余的部族	can yu de bu zu	113
+传承的力量	chuan cheng de li liang	112
+传递情报	chuan di qing bao	111
+的提示挑战	de ti shi tiao zhan	110
+点击打开	dian ji da kai	109
+毒素聚集	du su ju ji	108
+遁地之术	dun di zhi shu	107
+法宝	fa bao	105
+发光的石子	fa guang de shi zi	106
+法袍	fa pao	104
+法杖	fa zhang	103
+防具	fang ju	102
+防具制作	fang ju zhi zuo	101
+防御	fang yu	100
+粉饰太平	fen shi tai ping	99
+风化的石像	feng hua de shi xiang	98
+父亲的遗志	fu qin de yi zhi	97
+改装易容	gai zhuang yi rong	96
+告别	gao bie	95
+根据	gen ju	94
+攻击	gong ji	93
+古老的诅咒	gu lao de zu zhou	92
+和岚对话	he lan dui hua	91
+后再回	hou zai hui	90
+幻术师	huan shu shi	89
+汇报情况	hui bao qing kuang	88
+见风使舵	jian feng shi duo	87
+见证	jian zheng	86
+戒指	jie zhi	85
+芥子道	jie zi dao	84
+精炼	jing lian	83
+救命药草	jiu ming yao cao	82
+铠甲	kai jia	1
+可怕的阴谋	ke pa de yin mou	81
+哭泣的石像	ku qi de shi xiang	80
+炼药	lian yao	79
+灵风	ling feng	78
+灵风谷	ling feng gu	77
+灵剑嗜血	ling jian shi xue	76
+灵力	ling li	75
+灵羿手	ling yi shou	74
+卖女孩的盗贼	mai nv hai de dao zei	73
+莽撞的卫兵	mang zhuang de wei bing	72
+帽子	mao zi	71
+梦境	meng jing	70
+梦境陆	meng jing lu	69
+梦境叁	meng jing san	68
+梦境肆	meng jing si	67
+梦魇	meng yan	66
+密道探金	mi dao tan jin	62
+迷离身世	mi li shen shi	64
+靡靡之音	mi mi zhi yin	65
+迷雾森林	mi wu sen lin	63
+面见城主	mian jian cheng zhu	61
+敏捷	min jie	60
+名贵的木材	ming gui de mu cai	59
+冥决	ming jue	2
+魔物	mo wu	58
+能力考验	neng li kao yan	57
+懦弱的卫兵	nuo ruo de wei bing	56
+叛变的守卫者	pan bian de shou wei zhe	55
+奇怪的举动	qi guai de ju dong	54
+奇怪的气息	qi guai de qi xi	53
+前往刃雪城	qian wang ren xue cheng	52
+琴仙琴弦	qin xian qin xian	51
+情义难全	qing yi nan quan	49
+清幽谷	qing you gu	50
+任务物品	ren wu wu pin	47
+刃雪城	ren xue cheng	46
+人鱼传说	ren yu chuan shuo	48
+日月关	ri yue guan	45
+闪光的鳞片	shan guang de lin pian	43
+山石堵路	shan shi du lu	44
+圣剑士	sheng jian shi	42
+时间沙漏	shi jian sha lou	40
+世界地图	shi jie di tu	39
+饰品	shi pin	38
+失踪的援兵	shi zong de yuan bing	41
+首饰加工	shou shi jia gong	36
+守卫者的记忆	shou wei zhe de ji yi	35
+手镯	shou zhuo	37
+探查敌情	tan cha di qing	34
+探望老者	tan wang lao zhe	33
+天关毁灭之爱	tian guan hui mie zhi ai	32
+通宵平原	tong xiao ping yuan	31
+通用	tong yong	30
+头盔	tou kui	29
+突围	tu wei	28
+挖矿	wa kuang	27
+危受命	wei shou ming	26
+伪装的敌人	wei zhuang de di ren	25
+物品合成	wu pin he cheng	21
+武器	wu qi	23
+武器锻造	wu qi duan zao	22
+无音琴的下落	wu yin qin de xia luo	24
+西烈荒原	xi lie huang yuan	20
+线索	xian suo	19
+项链	xiang lian	18
+消灭毒虫	xiao mie du chong	17
+小心行事	xiao xin xing shi	16
+鞋子	xie zi	15
+新兵考核	xin bing kao he	14
+新兵试炼	xin bing shi lian	13
+靴子	xue zi	12
+寻找水源	xun zhao shui yuan	11
+衣服	yi fu	10
+异象	yi xiang	9
+隐情	yin qing	8
+照顾伤员	zhao gu shang yuan	7
+召魂曲	zhao hun qu	6
+追踪	zhui zong	5
+坐晚亭	zuo wan ting	4

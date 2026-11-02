@@ -1,0 +1,123 @@
+# 词库名称: 北航硕士战管班
+# 词库分类: 其他
+# 词库描述: 北京航空航天大学战管班
+# 词条样例: 软件学院、战略管理与产业信息化、企业战略管理、企业文化建设与团队沟通、投融资分析
+# 解析词数: 116
+# 解析异常: 0
+
+北航中清研战略管理与产业信息化研究中心	bei hang zhong qing yan zhan lue guan li yu chan ye xin xi hua yan jiu zhong xin	79
+北京航空航天大学	bei jing hang kong hang tian da xue	116
+北汽福田	bei qi fu tian	29
+本科学历	ben ke xue li	17
+柴跃廷	chai yue ting	45
+产业信息化篇	chan ye xin xi hua pian	95
+陈伟	chen wei	48
+陈禹六	chen yu liu	50
+成本管理	cheng ben guan li	96
+创新管理	chuang xin guan li	70
+创新管理与企业变革	chuang xin guan li yu qi ye bian ge	108
+崔新健	cui xin jian	55
+电子政务	dian zi zheng wu	91
+对策论	dui ce lun	88
+二商集团	er shang ji tuan	10
+范玉顺	fan yu shun	52
+风险管理	feng xian guan li	97
+服务管理	fu wu guan li	98
+高级工商管理类	gao ji gong shang guan li lei	109
+工程实践	gong cheng shi jian	84
+工程硕士	gong cheng shuo shi	34
+工程硕士学位证书	gong cheng shuo shi xue wei zheng shu	110
+公共基础篇	gong gong ji chu pian	89
+公司治理	gong si zhi li	102
+供需链管理	gong xu lian guan li	92
+管理精粹篇	guan li jing cui pian	100
+国家食品药品监督管理局	guo jia shi pin yao pin jian du guan li ju	8
+国民教育序列	guo min jiao yu xu lie	18
+海南航空	hai nan hang kong	2
+华旗资讯	hua qi zi xun	20
+集成电路设计	ji cheng dian lu she ji	36
+姜彦福	jiang yan fu	43
+结业证书	jie ye zheng shu	15
+金占明	jin zhan ming	73
+经管学院	jing guan xue yuan	42
+荆建林	jing jian lin	58
+科技英语写作与沟通	ke ji ying yu xie zuo yu gou tong	86
+李继延	li ji yan	65
+李清	li qing	49
+领导力与执行力	ling dao li yu zhi xing li	107
+流程重组与企业信息化	liu cheng chong zu yu qi ye xin xi hua	93
+刘冀生	liu ji sheng	72
+路长全	lu chang quan	54
+论文答辩	lun wen da bian	82
+论文写作	lun wen xie zuo	83
+诺基亚	nuo ji ya	5
+彭剑锋	peng jian feng	63
+企业流程重组	qi ye liu cheng chong zu	51
+企业文化建设与团队沟通	qi ye wen hua jian she yu tuan dui gou tong	103
+企业文化与团队沟通	qi ye wen hua yu tuan dui gou tong	61
+企业战略管理	qi ye zhan lue guan li	106
+嵌入式软件	qian ru shi ruan jian	38
+清华大学东门	qing hua da xue dong men	78
+全国统考	quan guo tong kao	22
+人力资源管理	ren li zi yuan guan li	105
+日文应用软件开发	ri wen ying yong ruan jian kai fa	37
+软件工程与管理	ruan jian gong cheng yu guan li	39
+软件学院	ruan jian xue yuan	115
+软件质量与测试	ruan jian zhi liang yu ce shi	40
+神华	shen hua	1
+沈阳黎明航空	shen yang li ming hang kong	12
+神州数码	shen zhou shu ma	32
+绳鹏	sheng peng	57
+世宁大厦	shi ning da sha	75
+史文月	shi wen yue	46
+四方继保	si fang ji bao	28
+孙路弘	sun lu hong	56
+孙伟	sun wei	3
+天狮集团	tian shi ji tuan	9
+投融资分析	tou rong zi fen xi	101
+微软	wei ruan	4
+吴贵生	wu gui sheng	69
+西安航空动力控股公司	xi an hang kong dong li kong gu gong si	6
+现在集成制造系统工程技术研究中心	xian zai ji cheng zhi zao xi tong gong cheng ji shu yan jiu zhong xin	41
+项目管理	xiang mu guan li	99
+项目管理与产业信息化	xiang mu guan li yu chan ye xin xi hua	111
+新产品开发与协同设计方法	xin chan pin kai fa yu xie tong she ji fang fa	90
+信息产业部	xin xi chan ye bu	31
+信息技术战略管理	xin xi ji shu zhan lue guan li	94
+许晓平	xu xiao ping	67
+学生履历	xue sheng lv li	30
+学士学位	xue shi xue wei	16
+学院路	xue yuan lu	76
+研修班	yan xiu ban	14
+杨爱华	yang ai hua	47
+液晶大楼	ye jing da lou	77
+营销管理	ying xiao guan li	59
+营销战略	ying xiao zhan lue	104
+英语	ying yu	87
+用友	yong you	21
+有效提升领导力成功实现变革	you xiao ti sheng ling dao li cheng gong shi xian bian ge	66
+袁立	yuan li	53
+战管班	zhan guan ban	112
+战略管理	zhan lue guan li	74
+战略管理与产业信息化	zhan lue guan li yu chan ye xin xi hua	114
+战略管理与产业信息化工程硕士高管班	zhan lue guan li yu chan ye xin xi hua gong cheng shuo shi gao guan ban	113
+战略人力资源管理	zhan lue ren li zi yuan guan li	64
+张志千	zhang zhi qian	44
+甄源泰	zhen yuan tai	62
+政治	zheng zhi	85
+中钢集团	zhong gang ji tuan	11
+中国海洋石油	zhong guo hai yang shi you	27
+中国航天标准化研究所	zhong guo hang tian biao zhun hua yan jiu suo	7
+中国建设银行	zhong guo jian she yin hang	13
+中海油	zhong hai you	26
+中青旅	zhong qing lv	19
+中清研	zhong qing yan	81
+中清研信息技术研究院	zhong qing yan xin xi ji shu yan jiu yuan	80
+中石油	zhong shi you	33
+周培玉	zhou pei yu	71
+卓越领导力	zhuo yue ling dao li	68
+咨询顾问工程硕士	zi xun gu wen gong cheng shuo shi	35
+自主划定分数线	zi zhu hua ding fen shu xian	23
+自主命题	zi zhu ming ti	25
+自主招生	zi zhu zhao sheng	24
+邹广文	zou guang wen	60

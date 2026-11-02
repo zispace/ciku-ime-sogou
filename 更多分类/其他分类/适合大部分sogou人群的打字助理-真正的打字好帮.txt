@@ -1,0 +1,206 @@
+# 词库名称: 适合大部分sogou人群的打字助理-真正的打字好帮
+# 词库分类: 其他
+# 词库描述: 本词库涉及方面很广泛、很全面， 有人际交往中经常用到的短语、成语、名词、动词、动名词、特殊词等，生活方面，还有地理、地方特色等方面呵呵，本词库绝对适合绝大多数搜狗打字人群我会每天随时在更新增加的，欢迎大家踊跃下载本人词库，QQ339775895 864201000 这是我的俩个QQ号码 也希望大家经常帮忙踩踩339775895（大号）的空间 有踩必回哦！！O(∩_∩)O~
+# 词条样例: 怎样、什么、现在、网络、发生事情啦、下雨
+# 解析词数: 199
+# 解析异常: 0
+
+爱吃水饺	ai chi shui jiao	93
+爱拼才会赢	ai pin cai hui ying	81
+爱拼才能赢	ai pin cai neng ying	82
+爱映天涯	ai ying tian ya	133
+安全来于防范	an quan lai yu fang fan	44
+白埠镇	bai bu zhen	190
+百度	bai du	31
+帮手	bang shou	7
+比较起来	bi jiao qi lai	131
+比较喜欢	bi jiao xi huan	116
+冰淇淋	bing qi lin	106
+冰糖葫芦	bing tang hu lu	105
+不对	bu dui	152
+不好意思	bu hao yi si	62
+吃水饺	chi shui jiao	92
+吃油条	chi you tiao	101
+大肚	da du	32
+大后天	da hou tian	18
+大前天	da qian tian	14
+大嘴水煎包	da zui shui jian bao	90
+但愿人长久	dan yuan ren chang jiu	158
+盗贼	dao zei	43
+到这吧	dao zhe ba	23
+电子栅栏	dian zi zha lan	56
+豆腐脑	dou fu nao	97
+豆汁	dou zhi	98
+多页	duo ye	166
+二姑包子	er gu bao zi	91
+而且	er qie	148
+而我	er wo	150
+发生事情啦	fa sheng shi qing la	184
+赶集去	gan ji qu	111
+感觉	gan jue	37
+狗不理包子	gou bu li bao zi	95
+勾心斗角	gou xin dou jiao	161
+古惑仔	gu huo zai	142
+灌汤包	guan tang bao	96
+还是	hai shi	137
+好帮手	hao bang shou	6
+好了	hao le	28
+号码	hao ma	197
+好吗	hao ma	24
+好助手	hao zhu shou	4
+呵呵	he he	112
+黑社会	hei she hui	140
+很高	hen gao	54
+很好	hen hao	53
+很好吃	hen hao chi	173
+很好用	hen hao yong	29
+很华丽	hen hua li	123
+很恐怖	hen kong bu	79
+很厉害	hen li hai	71
+很美好	hen mei hao	127
+很美丽	hen mei li	125
+很漂亮	hen piao liang	126
+很强	hen qiang	73
+很强大	hen qiang da	72
+很喜欢	hen xi huan	114
+很炫丽	hen xuan li	124
+红外探头	hong wai tan tou	57
+红外线	hong wai xian	59
+后果很严重	hou guo hen yan zhong	144
+后会有期	hou hui you qi	30
+后天	hou tian	19
+华丽	hua li	118
+或者	huo zhe	2
+既然如此	ji ran ru ci	8
+煎饼果子	jian bing guo zi	181
+监控摄像机	jian kong she xiang ji	60
+监控视频采集卡	jian kong shi pin cai ji ka	52
+监控视频解码卡	jian kong shi pin jie ma ka	50
+监控视频压缩卡	jian kong shi pin ya suo ka	51
+见识	jian shi	87
+见识少啊	jian shi shao a	88
+将来	jiang lai	11
+解决问题	jie jue wen ti	3
+近便	jin bian	132
+今天	jin tian	17
+井底之蛙	jing di zhi wa	77
+敬佩	jing pei	66
+就到这吧	jiu dao zhe ba	22
+就是这里	jiu shi zhei li	21
+卷饼	juan bing	168
+君子好逑	jun zi hao qiu	155
+看着办	kan zhe ban	1
+可怕	ke pa	39
+可是	ke shi	147
+恐怕	kong pa	40
+厉害	li hai	70
+聊到这吧	liao dao zhe ba	27
+聊会天	liao hui tian	25
+聊天	liao tian	26
+灵敏度	ling min du	55
+流氓痞子	liu mang pi zi	139
+路遥知马力	lu yao zhi ma li	160
+美好	mei hao	120
+美丽	mei li	121
+没有听说	mei you ting shuo	89
+明后天	ming hou tian	186
+明天	ming tian	20
+那么	na me	9
+你说呢	ni shuo ne	113
+佩服	pei fu	68
+漂亮	piao liang	122
+平度市	ping du shi	191
+平度市白埠镇	ping du shi bai bu zhen	189
+前段时间	qian duan shi jian	13
+千里共婵娟	qian li gong chan juan	157
+千里之行	qian li zhi xing	154
+前天	qian tian	15
+前些日子	qian xie ri zi	12
+前些天	qian xie tian	185
+巧克力	qiao ke li	107
+请你吃	qing ni chi	108
+然而	ran er	149
+人面兽心	ren mian shou xin	162
+日久见人心	ri jiu jian ren xin	159
+肉火烧	rou huo shao	179
+肉夹馍	rou jia mo	178
+入室抢劫	ru shi qiang jie	42
+啥也不懂	sha ye bu dong	76
+伤自尊了	shang zi zun le	75
+社会风气	she hui feng qi	141
+社会混混	she hui hun hun	138
+摄像机	she xiang ji	61
+摄像机镜头	she xiang ji jing tou	58
+什么	shen me	195
+失敬	shi jing	64
+失陪一会	shi pei yi hui	63
+视频采集卡	shi pin cai ji ka	49
+视频解码卡	shi pin jie ma ka	47
+视频压缩卡	shi pin ya suo ka	48
+始于足下	shi yu zu xia	153
+实在是	shi zai shi	69
+实在是敬佩	shi zai shi jing pei	65
+实在是佩服	shi zai shi pei fu	67
+是真的吗	shi zhen de ma	78
+熟能生巧	shu neng sheng qiao	85
+水煎包	shui jian bao	94
+说错	shuo cuo	146
+说错话	shuo cuo hua	145
+算是吧	suan shi ba	130
+讨厌	tao yan	143
+特难吃	te nan chi	174
+特喜欢	te xi huan	115
+天气预报	tian qi yu bao	170
+铁板烧	tie ban shao	104
+听说	ting shuo	80
+偷盗	tou dao	41
+外面	wai mian	34
+外面下着雨	wai mian xia zhe yu	33
+网络	wang luo	193
+网络服务器	wang luo fu wu qi	45
+网上	wang shang	165
+网上有	wang shang you	164
+网页	wang ye	171
+网址	wang zhi	163
+潍坊朝天锅	wei fang chao tian guo	177
+潍坊大嘴水煎包	wei fang da zui shui jian bao	175
+潍坊和乐	wei fang he le	176
+未来	wei lai	10
+潍县辣皮	wei xian la pi	180
+我喜欢	wo xi huan	117
+吓我一跳	xia wo yi tiao	38
+下雨	xia yu	182
+下着雨	xia zhe yu	35
+现实	xian shi	136
+现在	xian zai	194
+笑话	xiao hua	167
+新闻联播	xin wen lian bo	169
+心想事成	xin xiang shi cheng	84
+炫丽	xuan li	119
+眼见耳闻	yan jian er wen	86
+窈窕淑女	yao tiao shu nv	156
+一块赶集	yi kuai gan ji	109
+一块赶集去	yi kuai gan ji qu	110
+一条	yi tiao	36
+依我看来	yi wo kan lai	129
+应该是	ying gai shi	151
+用户名	yong hu ming	188
+油条	you tiao	100
+油条豆汁	you tiao dou zhi	99
+有志者事竟成	you zhi zhe shi jing cheng	83
+原因经过	yuan yin jing guo	183
+在吗	zai ma	134
+在哪	zai na	135
+怎么	zen me	199
+怎样	zen yang	196
+炸火烧	zha huo shao	103
+炸油条	zha you tiao	102
+这是	zhe shi	198
+终端	zhong duan	46
+中庄集市	zhong zhuang ji shi	192
+助手	zhu shou	5
+主页	zhu ye	172
+自尊心	zi zun xin	74
+综合比较起来	zong he bi jiao qi lai	128
+做会儿梦	zuo hui er meng	187
+昨天	zuo tian	16

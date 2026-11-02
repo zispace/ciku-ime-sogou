@@ -1,0 +1,269 @@
+# 词库名称: 企业
+# 词库分类: 其他
+# 词库描述: 公司、企业常用词组
+# 词条样例: 公司、上海申工变压器有限公司、正泰电气、上海人民企业集团新疆销售公司、上海申工、申工变压器
+# 解析词数: 262
+# 解析异常: 0
+
+阿克苏	a ke su	176
+阿勒泰	a le tai	75
+阿勒泰路	a le tai lu	73
+按钮	an niu	104
+捌佰	ba bai	38
+捌佰万	ba bai wan	11
+捌仟	ba qian	29
+捌仟万	ba qian wan	2
+捌拾	ba shi	47
+捌万	ba wan	20
+捌元	ba yuan	56
+拜城	bai cheng	175
+北京	bei jing	172
+北京路	bei jing lu	171
+变频器	bian pin qi	128
+变频器专用电缆	bian pin qi zhuan yong dian lan	127
+变压器	bian ya qi	253
+标书	biao shu	86
+产品合格证	chan pin he ge zheng	97
+产品名称	chan pin ming cheng	133
+长江路	chang jiang lu	72
+第八条	di ba tiao	217
+第二十条	di er shi tiao	205
+第二条	di er tiao	223
+第九条	di jiu tiao	216
+第六条	di liu tiao	219
+地名	di ming	83
+第七天	di qi tian	218
+第三条	di san tiao	222
+第十八条	di shi ba tiao	207
+第十二条	di shi er tiao	213
+第十九条	di shi jiu tiao	206
+第十六条	di shi liu tiao	209
+第十七条	di shi qi tiao	208
+第十三条	di shi san tiao	212
+第十四条	di shi si tiao	211
+第十条	di shi tiao	215
+第十五条	di shi wu tiao	210
+第十一条	di shi yi tiao	214
+第四条	di si tiao	221
+第五条	di wu tiao	220
+第一条	di yi tiao	224
+电缆	dian lan	254
+电缆附件	dian lan fu jian	236
+电力变压器	dian li bian ya qi	230
+电流表	dian liu biao	107
+电压表	dian ya biao	106
+断路器	duan lu qi	123
+贰佰	er bai	44
+贰佰万	er bai wan	17
+贰仟	er qian	35
+贰仟万	er qian wan	8
+贰拾	er shi	53
+贰万	er wan	26
+贰元	er yuan	62
+分行	fen hang	67
+分理处	fen li chu	65
+干式变压器	gan shi bian ya qi	229
+隔离双电源	ge li shuang dian yuan	118
+工行	gong hang	155
+工行黄河路支行	gong hang huang he lu zhi hang	152
+工商银行	gong shang yin hang	154
+公司	gong si	260
+工业合同	gong ye he tong	226
+工业买卖合同	gong ye mai mai he tong	225
+股份	gu fen	252
+股份公司	gu fen gong si	251
+股份有限公司	gu fen you xian gong si	250
+国际标准	guo ji biao zhun	90
+国际执行标准	guo ji zhi xing biao zhun	89
+国家标准	guo jia biao zhun	92
+国家免检	guo jia mian jian	84
+国家执行标准	guo jia zhi xing biao zhun	91
+行业标准	hang ye biao zhun	88
+杭州	hang zhou	187
+杭州市	hang zhou shi	186
+合格证	he ge zheng	98
+合同	he tong	227
+合同法	he tong fa	99
+黑龙江	hei long jiang	170
+黑龙江路	hei long jiang lu	169
+互感器	hu gan qi	110
+黄河路	huang he lu	167
+继电器	ji dian qi	114
+机电市场	ji dian shi chang	162
+计算机	ji suan ji	129
+计算机电缆	ji suan ji dian lan	231
+检测报告	jian ce bao gao	95
+建设银行	jian she yin hang	150
+检验报告	jian yan bao gao	96
+交货地点	jiao huo di dian	202
+交货方式	jiao huo fang shi	203
+交货日期	jiao huo ri qi	201
+交流接触器	jiao liu jie chu qi	116
+交通银行	jiao tong yin hang	149
+接触器	jie chu qi	117
+结算	jie suan	200
+结算方式	jie suan fang shi	199
+玖佰	jiu bai	37
+玖佰万	jiu bai wan	10
+玖仟	jiu qian	28
+玖仟万	jiu qian wan	1
+玖拾	jiu shi	46
+玖万	jiu wan	19
+玖元	jiu yuan	55
+喀什	ka shi	177
+克拉玛依	ke la ma yi	180
+克拉玛依市	ke la ma yi shi	179
+克市	ke shi	181
+控制	kong zhi	130
+控制按钮	kong zhi an niu	103
+控制变压器	kong zhi bian ya qi	125
+控制电缆	kong zhi dian lan	232
+库尔勒	ku er le	178
+矿用变压器	kuang yong bian ya qi	126
+陆佰	liu bai	40
+陆佰万	liu bai wan	13
+陆仟	liu qian	31
+陆仟万	liu qian wan	4
+陆拾	liu shi	49
+柳市	liu shi	191
+柳市镇	liu shi zhen	190
+陆万	liu wan	22
+漏电断路器	lou dian duan lu qi	120
+陆元	lu yuan	58
+免检	mian jian	85
+农行	nong hang	159
+农行黑龙江路支行	nong hang hei long jiang lu zhi hang	156
+农业银行	nong ye yin hang	158
+屏蔽	ping bi	132
+屏蔽电缆	ping bi dian lan	131
+柒佰	qi bai	39
+柒佰万	qi bai wan	12
+起动箱	qi dong xiang	113
+柒仟	qi qian	30
+柒仟万	qi qian wan	3
+柒拾	qi shi	48
+柒万	qi wan	21
+柒元	qi yuan	57
+切换电容接触器	qie huan dian rong jie chu qi	115
+人民币大写	ren min bi da xie	64
+熔断器	rong duan qi	109
+软启动	ruan qi dong	111
+叁佰	san bai	43
+叁佰万	san bai wan	16
+叁仟	san qian	34
+叁仟万	san qian wan	7
+叁拾	san shi	52
+叁万	san wan	25
+叁元	san yuan	61
+上海	shang hai	173
+上海人民	shang hai ren min	249
+上海人民企业	shang hai ren min qi ye	248
+上海人民企业集团	shang hai ren min qi ye ji tuan	247
+上海人民企业集团新疆销售公司	shang hai ren min qi ye ji tuan xin jiang xiao shou gong si	246
+上海人民企业集团有限公司	shang hai ren min qi ye ji tuan you xian gong si	259
+上海人民企业集团有限公司新疆销售分公司	shang hai ren min qi ye ji tuan you xian gong si xin jiang xiao shou fen gong si	258
+上海申工	shang hai shen gong	245
+上海申工变压器	shang hai shen gong bian ya qi	243
+上海申工变压器有限公司	shang hai shen gong bian ya qi you xian gong si	257
+上海胜华	shang hai sheng hua	240
+上海胜华电缆	shang hai sheng hua dian lan	239
+上海胜华电缆厂	shang hai sheng hua dian lan chang	145
+上海胜华电缆集团	shang hai sheng hua dian lan ji tuan	238
+上海胜华电缆集团有限公司	shang hai sheng hua dian lan ji tuan you xian gong si	237
+商业银行	shang ye yin hang	147
+申工	shen gong	146
+申工变压器	shen gong bian ya qi	244
+胜华	sheng hua	242
+胜华电缆	sheng hua dian lan	241
+双电源	shuang dian yuan	119
+肆佰	si bai	42
+肆佰万	si bai wan	15
+肆仟	si qian	33
+肆仟万	si qian wan	6
+肆拾	si shi	51
+肆万	si wan	24
+肆元	si yuan	60
+塑壳断路器	su ke duan lu qi	122
+苏州路	su zhou lu	168
+太原路	tai yuan lu	71
+特变	te bian	143
+特变电工	te bian dian gong	142
+特变电工股份有限公司	te bian dian gong gu fen you xian gong si	141
+天津	tian jin	74
+天津路	tian jin lu	70
+万能断路器	wan neng duan lu qi	121
+万能转换开关	wan neng zhuan huan kai guan	101
+违约	wei yue	198
+违约责任	wei yue ze ren	197
+稳压器	wen ya qi	108
+温州	wen zhou	195
+温州市	wen zhou shi	194
+伍佰	wu bai	41
+伍佰万	wu bai wan	14
+乌鲁木齐	wu lu mu qi	183
+乌鲁木齐市	wu lu mu qi shi	182
+乌牛	wu niu	189
+乌牛镇	wu niu zhen	188
+伍仟	wu qian	32
+伍仟万	wu qian wan	5
+乌市	wu shi	184
+伍拾	wu shi	50
+伍万	wu wan	23
+伍元	wu yuan	59
+西北路	xi bei lu	69
+信号灯	xin hao deng	102
+新疆	xin jiang	185
+新疆宏泰矿业股份有限公司	xin jiang hong tai kuang ye gu fen you xian gong si	144
+新疆省	xin jiang sheng	77
+新疆石油管理局	xin jiang shi you guan li ju	136
+新疆维吾尔自治区	xin jiang wei wu er zi zhi qu	76
+新市区	xin shi qu	165
+新特	xin te	140
+新特变压器	xin te bian ya qi	139
+行程开关	xing cheng kai guan	105
+亚中	ya zhong	164
+亚中机电	ya zhong ji dian	163
+亚中机电市场	ya zhong ji dian shi chang	161
+验收标准	yan shou biao zhun	87
+扬子江路	yang zi jiang lu	166
+壹佰	yi bai	45
+壹佰万	yi bai wan	18
+伊犁	yi li	174
+壹仟	yi qian	36
+壹仟万	yi qian wan	9
+壹拾	yi shi	54
+壹万	yi wan	27
+壹元	yi yuan	63
+银行	yin hang	160
+油浸变压器	you jin bian ya qi	228
+有限公司	you xian gong si	262
+有限责任公司	you xian ze ren gong si	261
+乐清	yue qing	193
+乐清市	yue qing shi	192
+招商银行	zhao shang yin hang	148
+浙江	zhe jiang	196
+浙江省	zhe jiang sheng	80
+浙江省温州市	zhe jiang sheng wen zhou shi	78
+浙江温州	zhe jiang wen zhou	79
+正泰	zheng tai	256
+正泰电缆	zheng tai dian lan	134
+正泰电缆附件	zheng tai dian lan fu jian	235
+正泰电气	zheng tai dian qi	255
+质保期	zhi bao qi	204
+支行	zhi hang	66
+质量标准	zhi liang biao zhun	94
+执行标准	zhi xing biao zhun	93
+中国	zhong guo	82
+中国工商银行	zhong guo gong shang yin hang	153
+中国农业银行	zhong guo nong ye yin hang	157
+中国人民银行	zhong guo ren min yin hang	68
+中国石油天然气运输公司	zhong guo shi you tian ran qi yun shu gong si	135
+中国银行	zhong guo yin hang	151
+中华人民共和国	zhong hua ren min gong he guo	81
+准东	zhun dong	138
+准东石油基地	zhun dong shi you ji di	137
+自耦变压器	zi ou bian ya qi	124
+自耦降压起动箱	zi ou jiang ya qi dong xiang	112
+组合开关	zu he kai guan	100
+阻燃	zu ran	234
+阻燃电缆	zu ran dian lan	233

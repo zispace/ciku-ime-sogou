@@ -1,0 +1,81 @@
+# 词库名称: 南通特产
+# 词库分类: 其他
+# 词库描述: 本地特产
+# 词条样例: 如皋香肠、王氏保赤丸、品王酒、玉米籼、正场熏糕
+# 解析词数: 74
+# 解析异常: 0
+
+白蒲茶干	bai pu cha gan	72
+白蒲黄酒	bai pu huang jiu	20
+白汁鱼回鱼	bai zhi yu hui yu	65
+板鹞	ban yao	28
+长江四鲜	chang jiang si xian	16
+蛏鼻子	cheng bi zi	42
+蛏干	cheng gan	37
+大富豪啤酒	da fu hao pi jiu	5
+丁埝脆饼	ding nian cui bing	32
+董糖	dong tang	49
+费家扒鸡	fei jia pa ji	44
+凤尾鱼罐头	feng wei yu guan tou	47
+芙蓉藿香饺	fu rong huo xiang jiao	59
+勾针衣	gou zhen yi	22
+海花啤酒	hai hua pi jiu	4
+海门山歌	hai men shan ge	1
+海门山羊	hai men shan yang	63
+黑紫檀	hei zi tan	29
+季德胜蛇药片	ji de sheng she yao pian	46
+姜丝肉	jiang si rou	10
+金蝉养生油	jin chan yang sheng you	39
+金钱萝卜饼	jin qian luo bo bing	58
+韭菜盒子	jiu cai he zi	57
+军山茶	jun shan cha	41
+烤鳗	kao man	60
+蓝印花布	lan yin hua bu	69
+狼山鸡	lang shan ji	71
+林梓潮糕	lin zi chao gao	51
+吕四海蜇	lv si hai zhe	45
+麻花糕	ma hua gao	73
+麻人儿	ma ren er	25
+麻虾酱	ma xia jiang	68
+麦蒂酥	mai di su	26
+南通风筝	nan tong feng zheng	19
+泥螺	ni luo	43
+糯米陈酒	nuo mi chen jiu	18
+烹籽鱼	peng zi yu	64
+品王酒	pin wang jiu	35
+嵌桃麻糕	qian tao ma gao	56
+呛虾	qiang xia	9
+仁和大礼糕	ren he da li gao	31
+如皋火腿	ru gao huo tui	54
+如皋萝卜	ru gao luo bo	50
+如皋肉松	ru gao rou song	52
+如皋丝毯	ru gao si tan	14
+如皋香肠	ru gao xiang chang	53
+沈绣	shen xiu	21
+石港乳腐	shi gang ru fu	55
+石港窨糕	shi gang yin gao	0
+寺街臭豆腐	si jie chou dou fu	7
+四宜糕点	si yi gao dian	11
+糖醋黄鱼	tang cu huang yu	61
+天下第一鲜	tian xia di yi xian	67
+贴炉烧饼	tie lu shao bing	6
+通派盆景	tong pai pen jing	15
+僮子戏	tong zi xi	2
+王氏保赤丸	wang shi bao chi wan	48
+文峰双竹	wen feng shuang zhu	66
+文蛤	wen ge	70
+文蛤干	wen ge gan	40
+五星啤酒	wu xing pi jiu	3
+西亭脆饼	xi ting cui bing	74
+鲜美海苔	xian mei hai tai	36
+香芋烧竹鸡	xiang yu shao zhu ji	62
+鑫缘	xin yuan	27
+新中牌乳腐	xin zhong pai ru fu	30
+野鸡丝	ye ji si	12
+颐生酒	yi sheng jiu	17
+玉米	yu mi	33
+玉米籼	yu mi xian	34
+云片糕	yun pian gao	38
+扎染	za ran	23
+正场熏糕	zheng chang xun gao	13
+醉蟹	zui xie	8

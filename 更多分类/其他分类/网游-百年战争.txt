@@ -1,0 +1,162 @@
+# 词库名称: 网游-百年战争
+# 词库分类: 其它
+# 词库描述: 更多《网游-百年战争》信息请浏览 http://xin.766.com/
+# 词条样例: 暗刃、暗之圣光、暴风雪、冰刃飞弹、毒矢、断言
+# 解析词数: 155
+# 解析异常: 0
+
+暗步	an bu	155
+暗刃	an ren	154
+暗之圣光	an zhi sheng guang	153
+奥尔良郡	ao er liang jun	152
+暴风雪	bao feng xue	151
+暴雨	bao yu	150
+冰刃飞弹	bing ren fei dan	149
+残忍	can ren	148
+沉重打击	chen zhong da ji	147
+赤炎烈风	chi yan lie feng	146
+仇恨打击	chou hen da ji	145
+穿心	chuan xin	144
+纯铁	chun tie	143
+粗木	cu mu	142
+淬毒	cui du	141
+等级	deng ji	140
+毒矢	du shi	139
+断言	duan yan	138
+夺速	duo su	137
+恶魔封印	e mo feng yin	136
+反击风暴	fan ji feng bao	135
+愤怒挑衅	fen nu tiao xin	134
+复苏之风	fu su zhi feng	133
+古木	gu mu	132
+寒冰铠甲	han bing kai jia	129
+寒冰之刺	han bing zhi ci	131
+寒冰之灵	han bing zhi ling	130
+寒霜束缚	han shuang shu fu	128
+黑暗深渊	hei an shen yuan	127
+红木	hong mu	126
+红眼	hong yan	125
+恢复之风	hui fu zhi feng	124
+火焰飞弹	huo yan fei dan	123
+剑气横扫	jian qi heng sao	121
+剑刃圆舞	jian ren yuan wu	120
+坚韧之灵	jian ren zhi ling	122
+锦缎	jin duan	119
+荆棘之灵	jing ji zhi ling	118
+精神	jing shen	117
+精神赐福	jing shen ci fu	116
+精铜	jing tong	115
+经验值	jing yan zhi	113
+精准修行	jing zhun xiu xing	114
+聚魂	ju hun	112
+巨兽骨	ju shou gu	111
+巨兽皮	ju shou pi	110
+空间转换	kong jian zhuan huan	109
+狂暴打击	kuang bao da ji	108
+狂暴之灵	kuang bao zhi ling	107
+雷电之灵	lei dian zhi ling	106
+雷霆之怒	lei ting zhi nu	105
+力量	li liang	104
+力量赐福	li liang ci fu	103
+裂伤	lie shang	102
+烈焰铠甲	lie yan kai jia	98
+烈焰之灵	lie yan zhi ling	101
+烈焰之息	lie yan zhi xi	100
+烈焰灼烧	lie yan zhuo shao	99
+灵骨	ling gu	97
+灵魂修补	ling hun xiu bu	96
+灵力	ling li	95
+灵巧修行	ling qiao xiu xing	94
+灵兽皮	ling shou pi	93
+流星火雨	liu xing huo yu	92
+流萤	liu ying	91
+龙骨	long gu	90
+龙皮	long pi	89
+乱射	luan she	88
+麻布	ma bu	87
+毛料	mao liao	86
+毛皮	mao pi	85
+迷雾	mi wu	84
+棉布	mian bu	83
+敏捷	min jie	82
+敏捷赐福	min jie ci fu	81
+命中	ming zhong	80
+魔导师	mo dao shi	79
+魔法	mo fa	78
+魔法爆击	mo fa bao ji	77
+魔法防御	mo fa fang yu	76
+魔法飞弹	mo fa fei dan	75
+魔法攻击	mo fa gong ji	74
+魔法值	mo fa zhi	73
+魔化木	mo hua mu	72
+魔力铠甲	mo li kai jia	71
+魔灵骨	mo ling gu	70
+魔纹布	mo wen bu	69
+耐力	nai li	68
+破甲打击	po jia da ji	67
+潜行	qian xing	66
+潜行大师	qian xing da shi	65
+扰乱射击	rao luan she ji	64
+散射	san she	63
+杀戮之灵	sha lu zhi ling	62
+闪避	shan bi	61
+闪电暗墙	shan dian an qiang	60
+闪躲	shan duo	59
+扇刃	shan ren	58
+神射手	shen she shou	57
+神圣笼罩	shen sheng long zhao	56
+生命	sheng ming	55
+生命赐福	sheng ming ci fu	54
+生命值	sheng ming zhi	53
+盛怒修行	sheng nu xiu xing	52
+圣兽骨	sheng shou gu	51
+圣兽皮	sheng shou pi	50
+圣武士	sheng wu shi	49
+时光之影	shi guang zhi ying	48
+兽骨	shou gu	43
+守护屏障	shou hu ping zhang	47
+守护之盾	shou hu zhi dun	46
+守护姿态	shou hu zi tai	45
+寿命值	shou ming zhi	44
+兽皮	shou pi	42
+双破	shuang po	41
+丝绸	si chou	39
+撕裂	si lie	40
+松木	song mu	38
+碎魂	sui hun	37
+檀木	tan mu	36
+藤蔓禁锢	teng wan jin gu	35
+挑衅咆哮	tiao xin pao xiao	34
+物理爆击	wu li bao ji	33
+物理防御	wu li fang yu	32
+物理攻击	wu li gong ji	31
+悟性值	wu xing zhi	30
+细木	xi mu	29
+邪兽骨	xie shou gu	28
+邪兽皮	xie shou pi	27
+信仰之力	xin yang zhi li	26
+亚麻	ya ma	25
+隐匿之灵	yin ni zhi ling	24
+硬石	ying shi	21
+影舞者	ying wu zhe	23
+影袭	ying xi	22
+勇武之灵	yong wu zhi ling	20
+诱杀	you sha	19
+元素赐福	yuan su ci fu	18
+元素之塔	yuan su zhi ta	17
+鸢尾花之语	yuan wei hua zhi yu	1
+战斗冲锋	zhan dou chong feng	16
+战斗怒吼	zhan dou nu hou	15
+战斗之灵	zhan dou zhi ling	14
+战斗姿态	zhan dou zi tai	13
+战神守护	zhan shen shou hu	12
+智力	zhi li	10
+智力赐福	zhi li ci fu	9
+致命修行	zhi ming xiu xing	11
+治愈之风	zhi yu zhi feng	8
+治愈之岚	zhi yu zhi lan	6
+治愈之灵	zhi yu zhi ling	7
+忠诚度	zhong cheng du	5
+自然赐福	zi ran ci fu	4
+自然之灵	zi ran zhi ling	3
+自然之威	zi ran zhi wei	2

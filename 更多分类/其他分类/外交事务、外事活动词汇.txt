@@ -1,0 +1,74 @@
+# 词库名称: 外交事务、外事活动词汇
+# 词库分类: 其他
+# 词库描述: 外交事务、外事活动词汇
+# 词条样例: 北京市外交人员服务局、行政技术人员、一等秘书、商务参赞、巡回大使
+# 解析词数: 67
+# 解析异常: 0
+
+北京市外交人员服务局	bei jing shi wai jiao ren yuan fu wu ju	62
+参赞	can zan	27
+常任代办	chang ren dai ban	33
+大使	da shi	43
+大使馆	da shi guan	60
+大使级外交代表	da shi ji wai jiao dai biao	41
+代办	dai ban	29
+代办处	dai ban chu	56
+代理领事	dai li ling shi	11
+二等秘书	er deng mi shu	25
+副领事	fu ling shi	13
+各国驻华使节	ge guo zhu hua shi jie	4
+各国驻中国新闻官员	ge guo zhu zhong guo xin wen guan yuan	3
+公便	gong bian	40
+公使	gong shi	39
+公使馆	gong shi guan	59
+公使级外交代表	gong shi ji wai jiao dai biao	37
+公使衔参赞	gong shi xian can zan	30
+海军武官	hai jun wu guan	17
+教廷大使	jiao ting da shi	32
+教廷公使	jiao ting gong shi	31
+空军武官	kong jun wu guan	16
+礼宾司	li bin si	65
+联络处	lian luo chu	51
+临时代办	lin shi dai ban	28
+领事	ling shi	14
+领事部	ling shi bu	10
+领事馆	ling shi guan	57
+领事团	ling shi tuan	8
+陆军武官	lu jun wu guan	18
+名誉领事	ming yu ling shi	12
+全权代办	quan quan dai ban	34
+三等秘书	san deng mi shu	24
+商务参赞	shang wu can zan	22
+商务参赞处	shang wu can zan chu	53
+商务代表处	shang wu dai biao chu	55
+商务专员	shang wu zhuan yuan	20
+使馆领事部	shi guan ling shi bu	9
+随员	sui yuan	23
+特命全权大使	te ming quan quan da shi	42
+特命全权公使	te ming quan quan gong shi	38
+特使	te shi	36
+外交部	wai jiao bu	67
+外交代表	wai jiao dai biao	45
+外交代表机构	wai jiao dai biao ji gou	61
+外交官	wai jiao guan	47
+外交官衔	wai jiao guan xian	46
+外交家	wai jiao jia	48
+外交人员	wai jiao ren yuan	49
+外交使节	wai jiao shi jie	5
+外交使团	wai jiao shi tuan	7
+外交使团团长	wai jiao shi tuan tuan zhang	6
+文化参赞	wen hua can zan	21
+文化参赞处	wen hua can zan chu	50
+文化专员	wen hua zhuan yuan	19
+武官处	wu guan chu	54
+无任所大使	wu ren suo da shi	1
+新闻处	xin wen chu	52
+新闻司	xin wen si	66
+行政技术人员	xing zheng ji shu ren yuan	44
+巡回大使	xun hui da shi	2
+一等秘书	yi deng mi shu	26
+中国人民对外友好协会	zhong guo ren min dui wai you hao xie hui	64
+中国人民外交学会	zhong guo ren min wai jiao xue hui	63
+专使	zhuan shi	35
+总领事	zong ling shi	15
+总领事馆	zong ling shi guan	58

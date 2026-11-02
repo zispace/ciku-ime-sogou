@@ -1,0 +1,90 @@
+# 词库名称: 排球术语
+# 词库分类: 其他
+# 词库描述: 排球术语
+# 词条样例: 排球网、发球区、前排右、后排左、后排右
+# 解析词数: 83
+# 解析异常: 0
+
+保护扣球	bao hu kou qiu	31
+背传	bei chuan	49
+背快球	bei kuai qiu	45
+背溜	bei liu	44
+标志杆	biao zhi gan	77
+补位	bu wei	25
+擦网球	ca wang qiu	12
+场上队长	chang shang dui zhang	68
+超手扣球	chao shou kou qiu	38
+持球	chi qiu	15
+触网	chu wang	10
+大力发球	da li fa qiu	60
+打手出界	da shou chu jie	20
+吊球	diao qiu	33
+短平快扣球	duan ping kuai kou qiu	46
+二传	er chuan	52
+二传手	er chuan shou	67
+发飘球	fa piao qiu	62
+发球	fa qiu	63
+发球擦网	fa qiu ca wang	11
+发球得分	fa qiu de fen	58
+发球区	fa qiu qu	76
+反手发球	fan shou fa qiu	59
+攻击手	gong ji shou	65
+勾手发球	gou shou fa qiu	61
+勾手扣球	gou shou kou qiu	40
+国际排球协会	guo ji pai qiu xie hui	82
+后交叉进攻	hou jiao cha jin gong	17
+后排进攻	hou pai jin gong	16
+后排右	hou pai you	69
+后排中	hou pai zhong	70
+后排左	hou pai zuo	71
+换发球	huan fa qiu	56
+机会球	ji hui qiu	6
+集体拦网	ji ti lan wang	28
+接发球	jie fa qiu	57
+接扣球	jie kou qiu	32
+界内	jie nei	2
+界外	jie wai	1
+近网传球	jin wang chuan qiu	51
+近网扣球	jin wang kou qiu	42
+救入网球	jiu ru wang qiu	22
+决胜局	jue sheng ju	3
+空当	kong dang	4
+扣球	kou qiu	47
+扣手	kou shou	66
+扣探头球	kou tan tou qiu	43
+扣远网球	kou yuan wang qiu	41
+拦网	lan wang	30
+拦网成功	lan wang cheng gong	27
+拦网得分	lan wang de fen	26
+连击	lian ji	14
+两次球	liang ci qiu	39
+排球场	pai qiu chang	80
+排球术语	pai qiu shu yu	83
+排球网	pai qiu wang	79
+排球柱	pai qiu zhu	78
+前排右	qian pai you	72
+前排中	qian pai zhong	73
+前排左	qian pai zuo	74
+上场阵容	shang chang zhen rong	19
+上手传球	shang shou chuan qiu	55
+时间差扣球	shi jian cha kou qiu	34
+守位	shou wei	24
+双方触球	shuang fang chu qiu	8
+双方犯规	shuang fang fan gui	7
+双人拦网	shuang ren lan wang	29
+四次击球	si ci ji qiu	13
+死角	si jiao	5
+跳起二传	tiao qi er chuan	48
+下手传球	xia shou chuan qiu	54
+限制线	xian zhi xian	75
+限制线后扣球	xian zhi xian hou kou qiu	35
+斜线扣杀	xie xian kou sha	36
+压线球	ya xian qiu	21
+亚洲排球联合会	ya zhou pai qiu lian he hui	81
+佯攻	yang gong	18
+一传	yi chuan	53
+鱼跃救球	yu yue jiu qiu	23
+远网传球	yuan wang chuan qiu	50
+越中线	yue zhong xian	9
+直线扣杀	zhi xian kou sha	37
+主攻手	zhu gong shou	64

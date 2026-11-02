@@ -1,0 +1,178 @@
+# 词库名称: 化妆品词库
+# 词库分类: 其他
+# 词库描述: 本人专用
+# 词条样例: 清润平衡乳霜、柔光丝绒修颜霜、水润柔肤面膜、水润晶澈凝露、净白活肤精华素、净白润泽乳霜
+# 解析词数: 171
+# 解析异常: 0
+
+保湿润颜面贴膜	bao shi run yan mian tie mo	128
+参菊养颜面贴膜	can ju yang yan mian tie mo	125
+草本保湿精华素	cao ben bao shi jing hua su	79
+草本保湿抗皱乳	cao ben bao shi kang zhou ru	76
+草本保湿水	cao ben bao shi shui	80
+草本补水面膜	cao ben bu shui mian mo	75
+草本补水日霜	cao ben bu shui ri shuang	78
+草本活肤按摩膏	cao ben huo fu an mo gao	81
+草本洁面乳	cao ben jie mian ru	82
+草本润泽晚霜	cao ben run ze wan shuang	77
+茶树纯露	cha shu chun lu	57
+茶树控油洁面乳	cha shu kong you jie mian ru	67
+茶树控油敛肤水	cha shu kong you lian fu shui	66
+茶树祛痘精华素	cha shu qu dou jing hua su	65
+茶树祛痘霜	cha shu qu dou shuang	64
+橙花纯露	cheng hua chun lu	59
+虫草软胶囊	chong cao ruan jiao nang	107
+储水安睡晚霜	chu shui an shui wan shuang	28
+储水保湿安睡晚霜	chu shui bao shi an shui wan shuang	158
+储水活肤凝露	chu shui huo fu ning lu	29
+储水活肤乳霜	chu shui huo fu ru shuang	30
+储水嫩白手霜	chu shui nen bai shou shuang	1
+大豆卵鳞脂软胶囊	da dou luan lin zhi ruan jiao nang	121
+大豆异黄酮软胶囊	da dou yi huang tong ruan jiao nang	112
+地龙防敏霜	di long fang min shuang	68
+地龙抗敏洁面乳	di long kang min jie mian ru	70
+地龙抗敏精华素	di long kang min jing hua su	69
+阿胶补血软胶囊	e jiao bu xue ruan jiao nang	99
+阿胶钙软胶囊	e jiao gai ruan jiao nang	103
+番茄红素软胶囊	fan qie hong su ruan jiao nang	120
+蜂花粉软胶囊	feng hua fen ruan jiao nang	104
+蜂胶软胶囊	feng jiao ruan jiao nang	122
+肤色修颜霜	fu se xiu yan shuang	32
+复颜紧致修护日霜	fu yan jin zhi xiu hu ri shuang	22
+复颜紧致修护乳液	fu yan jin zhi xiu hu ru ye	21
+复颜紧致眼霜	fu yan jin zhi yan shuang	3
+葛根粉软胶囊	ge gen fen ruan jiao nang	105
+古方当归素白软膜粉	gu fang dang gui su bai ruan mo fen	85
+古方素白洁颜乳	gu fang su bai jie yan ru	91
+古方素白系列豪华套装	gu fang su bai xi lie hao hua tao zhuang	84
+古方素白系列经济套装	gu fang su bai xi lie jing ji tao zhuang	83
+古方御颜按跷霜	gu fang yu yan an qiao shuang	90
+古方御颜七白日霜	gu fang yu yan qi bai ri shuang	87
+古方御颜七白素	gu fang yu yan qi bai su	89
+古方御颜七白晚霜	gu fang yu yan qi bai wan shuang	86
+古方御颜素白露	gu fang yu yan su bai lu	88
+光彩修护眼膜	guang cai xiu hu yan mo	5
+汉方抗皱眼部按摩啫哩	han fang kang zhou yan bu an mo zhe li	74
+汉方抗皱眼部精华素	han fang kang zhou yan bu jing hua su	73
+汉方抗皱眼膜	han fang kang zhou yan mo	71
+汉方抗皱眼霜	han fang kang zhou yan shuang	72
+红花籽油软胶囊	hong hua zi you ruan jiao nang	96
+胡萝卜素软胶囊	hu luo bo su ruan jiao nang	101
+焕彩莹润眼霜	huan cai ying run yan shuang	2
+活力平衡洁面乳	huo li ping heng jie mian ru	163
+活力平衡爽肤水	huo li ping heng shuang fu shui	44
+角鲨烯软胶囊	jiao sha xi ruan jiao nang	116
+胶原蛋白软胶囊	jiao yuan dan bai ruan jiao nang	108
+紧致复颜精华素	jin zhi fu yan jing hua su	23
+紧致复颜弹力日霜	jin zhi fu yan tan li ri shuang	149
+紧致复颜弹力晚霜	jin zhi fu yan tan li wan shuang	147
+紧致活肤精华素	jin zhi huo fu jing hua su	150
+紧致活肤面贴膜	jin zhi huo fu mian tie mo	129
+净白防护美容液	jing bai fang hu mei rong ye	155
+净白活肤精华素	jing bai huo fu jing hua su	154
+净白活肤面膜	jing bai huo fu mian mo	156
+净白柔嫩乳液	jing bai rou nen ru ye	152
+净白润泽乳霜	jing bai run ze ru shuang	153
+颈部柔嫩按摩膏	jing bu rou nen an mo gao	43
+抗敏柔和按摩膏	kang min rou he an mo gao	14
+抗敏柔和精华素	kang min rou he jing hua su	12
+抗敏柔和面膜	kang min rou he mian mo	13
+抗敏柔和日霜	kang min rou he ri shuang	11
+抗敏柔和乳液	kang min rou he ru ye	10
+抗敏柔和晚霜	kang min rou he wan shuang	9
+抗皱滋养面贴膜	kang zhou zi yang mian tie mo	138
+控油平衡按摩膏	kong you ping heng an mo gao	46
+控油平衡洁面乳	kong you ping heng jie mian ru	47
+控油平衡面膜	kong you ping heng mian mo	45
+控油祛痘面膜	kong you qu dou mian mo	63
+靓丽素软胶囊	liang li su ruan jiao nang	100
+灵芝孢子软胶囊	ling zhi bao zi ruan jiao nang	119
+灵芝水凝面贴膜	ling zhi shui ning mian tie mo	127
+芦荟软胶囊	lu hui ruan jiao nang	118
+卵巢保养软胶囊	luan chao bao yang ruan jiao nang	98
+绿石泥舒缓面膜	lv shi ni shu huan mian mo	140
+毛孔紧致精华素	mao kong jin zhi jing hua su	169
+美白保湿嫩手膜	mei bai bao shi nen shou mo	38
+美白润肤面贴膜	mei bai run fu mian tie mo	136
+玫瑰纯露	mei gui chun lu	61
+玫瑰精油软胶囊	mei gui jing you ruan jiao nang	109
+迷迭香纯露	mi die xiang chun lu	58
+明眸舒缓眼膜贴	ming mou shu huan yan mo tie	130
+明目软胶囊	ming mu ruan jiao nang	97
+牡丹靓白面贴膜	mu dan liang bai mian tie mo	126
+嫩白柔肤去角质霜	nen bai rou fu qu jiao zhi shuang	33
+女性多维素软胶囊	nv xing duo wei su ruan jiao nang	102
+排毒纤体软胶囊	pai du xian ti ruan jiao nang	95
+葡萄籽软胶囊	pu tao zi ruan jiao nang	117
+青春复颜弹力乳液	qing chun fu yan tan li ru ye	148
+青春修护晚霜	qing chun xiu hu wan shuang	20
+清痘润颜修复凝胶	qing dou run yan xiu fu ning jiao	167
+清润控油洁面乳	qing run kong you jie mian ru	37
+清润控油乳霜	qing run kong you ru shuang	18
+清润平衡洁面乳	qing run ping heng jie mian ru	171
+清润平衡乳霜	qing run ping heng ru shuang	170
+清润平衡爽肤水	qing run ping heng shuang fu shui	168
+祛痘补水面贴膜	qu dou bu shui mian tie mo	137
+祛痘平印霜	qu dou ping yin shuang	16
+祛痘爽肤水	qu dou shuang fu shui	17
+祛皱活肤按摩膏	qu zhou huo fu an mo gao	49
+祛皱活肤面膜	qu zhou huo fu mian mo	48
+祛皱嫩肤洁面乳	qu zhou nen fu jie mian ru	35
+祛皱嫩肤水	qu zhou nen fu shui	50
+柔光丝绒修颜霜	rou guang si rong xiu yan shuang	165
+柔化去角质乳霜	rou hua qu jiao zhi ru shuang	166
+柔焕草本隔离霜	rou huan cao ben ge li shuang	164
+柔嫩补水按摩膏	rou nen bu shui an mo gao	39
+柔嫩皙白洗颜霜	rou nen xi bai xi yan shuang	157
+柔嫩洗手乳	rou nen xi shou ru	40
+润白净化按摩膏	run bai jing hua an mo gao	53
+润白净化面膜	run bai jing hua mian mo	52
+润白精华素	run bai jing hua su	27
+润白亮肤乳液	run bai liang fu ru ye	25
+润白美容液	run bai mei rong ye	51
+润白嫩肤乳霜	run bai nen fu ru shuang	26
+润白柔肤晚霜	run bai rou fu wan shuang	24
+晒后修复面贴膜	shai hou xiu fu mian tie mo	135
+膳食纤维软胶囊	shan shi xian wei ruan jiao nang	106
+深度水润精华素	shen du shui run jing hua su	31
+深海鱼油软胶囊	shen hai yu you ruan jiao nang	123
+舒缓活力乳霜	shu huan huo li ru shuang	139
+舒缓轻柔营养液	shu huan qing rou ying yang ye	141
+舒缓清润洁面乳	shu huan qing run jie mian ru	142
+舒缓修护眼膜	shu huan xiu hu yan mo	145
+水嫩复活按摩膏	shui nen fu huo an mo gao	162
+水嫩柔肤卸妆乳	shui nen rou fu xie zhuang ru	34
+水嫩润白洗颜霜	shui nen run bai xi yan shuang	36
+水润按摩膏	shui run an mo gao	55
+水润晶澈精华乳	shui run jing che jing hua ru	160
+水润晶澈凝露	shui run jing che ning lu	159
+水润面膜	shui run mian mo	54
+水润柔肤面膜	shui run rou fu mian mo	161
+弹力复活柔肤水	tan li fu huo rou fu shui	151
+弹力胶原祛皱眼霜	tan li jiao yuan qu zhou yan shuang	62
+通便素软胶囊	tong bian su ruan jiao nang	92
+褪黑素软胶囊	tui hei su ruan jiao nang	94
+脱敏精华素	tuo min jing hua su	15
+脱敏霜	tuo min shuang	8
+西洋参软胶囊	xi yang shen ruan jiao nang	115
+细致毛孔精华素	xi zhi mao kong jing hua su	19
+香醋软胶囊	xiang cu ruan jiao nang	110
+小麦胚芽油软胶囊	xiao mai pei ya you ruan jiao nang	111
+雪莲醒肤面贴膜	xue lian xing fu mian tie mo	124
+薰衣草纯露	xun yi cao chun lu	60
+眼部紧致修护精华素	yan bu jin zhi xiu hu jing hua su	4
+眼部柔护按摩膏	yan bu rou hu an mo gao	6
+眼部滋养精华素	yan bu zi yang jing hua su	144
+眼唇轻柔卸妆乳	yan chun qing rou xie zhuang ru	146
+眼唇柔护卸妆乳	yan chun rou hu xie zhuang ru	7
+羊胎素软胶囊	yang tai su ruan jiao nang	114
+养颜祛斑素软胶囊	yang yan qu ban su ruan jiao nang	93
+银杏亮彩明媚眼贴膜	yin xing liang cai ming mei yan tie mo	131
+银杏去黄焕彩面贴膜	yin xing qu huang huan cai mian tie mo	134
+银杏软胶囊	yin xing ruan jiao nang	113
+银杏莹润补水面贴膜	yin xing ying run bu shui mian tie mo	133
+银杏莹润紧致眼贴膜	yin xing ying run jin zhi yan tie mo	132
+莹润修护颈膜	ying run xiu hu jing mo	42
+莹润修护颈霜	ying run xiu hu jing shuang	41
+优活紧致眼霜	you huo jin zhi yan shuang	143
+专业美肤洁面乳	zhuan ye mei fu jie mian ru	56

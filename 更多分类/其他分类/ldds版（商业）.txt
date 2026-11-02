@@ -1,0 +1,139 @@
+# 词库名称: ldds版（商业）
+# 词库分类: 其他
+# 词库描述: 我个人常用版本
+# 词条样例: 化妆品、玉兰油、黄金、镶嵌钻类、瑞恩
+# 解析词数: 132
+# 解析异常: 0
+
+阿迪达斯	a di da si	56
+艾美	ai mei	112
+奥卡索	ao ka suo	28
+傲胜	ao sheng	78
+芭比娃娃	ba bi wa wa	48
+百丽	bai li	30
+比其	bi qi	2
+彪马	biao ma	85
+宾度	bin du	24
+波顿	bo dun	72
+博朗	bo lang	65
+床品类	chuang pin lei	71
+戴梦得	dai meng de	117
+邓禄普	deng lu pu	20
+电脑类	dian nao lei	45
+电视类	dian shi lei	63
+东二	dong er	107
+东六	dong liu	58
+东三	dong san	98
+东四	dong si	88
+东五	dong wu	76
+东一	dong yi	131
+东芝	dong zhi	61
+读书郎	du shu lang	47
+鄂尔多斯	e er duo si	9
+儿童文化	er tong wen hua	59
+飞利浦	fei li pu	66
+高档笔类	gao dang bi lei	42
+高丝	gao si	129
+哥弟	ge di	94
+哥伦比亚	ge lun bi ya	83
+观奇	guan qi	105
+海尔曼斯	hai er man si	3
+好孩子童车	hao hai zi tong che	50
+豪雅	hao ya	113
+恒昌	heng chang	115
+恒源祥	heng yuan xiang	4
+户外休闲类	hu wai xiu xian lei	84
+花花公子	hua hua gong zi	37
+化妆品	hua zhuang pin	130
+化妆首饰	hua zhuang shou shi	132
+皇冠	huang guan	38
+黄金	huang jin	124
+惠普	hui pu	44
+加菲猫	jia fei mao	54
+家居类	jia ju lei	75
+家居礼品	jia ju li pin	77
+佳丽斯	jia li si	68
+金利来	jin li lai	23
+凯萨大帝	kai sa da di	26
+克蕾斯丹妮	ke lei si dan ni	25
+浪琴	lang qin	111
+老凤祥	lao feng xiang	122
+雷达	lei da	110
+利快	li kuai	73
+联想	lian xiang	43
+鹿王	lu wang	7
+罗莱	luo lai	70
+美宝莲	mei bao lian	125
+梦洁	meng jie	69
+梦特娇	meng te jiao	101
+明牌	ming pai	121
+慕托丽	mu tuo li	92
+耐克	nai ke	86
+男女鞋帽	nan nv xie mao	36
+男士服装	nan shi fu zhuang	108
+男鞋类	nan xie lei	27
+内衣类	nei yi lei	0
+女士服装	nv shi fu zhuang	99
+女鞋类	nv xie lei	33
+欧莱雅	ou lai ya	127
+欧罗普	ou luo pu	120
+欧珀莱	ou po lai	128
+帕佳图	pa jia tu	19
+帕罗	pa luo	6
+派克	pai ke	40
+派克兰帝	pai ke lan di	55
+皮尔卡丹	pi er ka dan	104
+萍果	ping guo	15
+青春休闲类	qing chun xiu xian lei	17
+瑞恩	rui en	118
+瑞群	rui qun	1
+沙驰	sha chi	18
+鲨鱼	sha yu	100
+少淑女类	shao shu nv lei	91
+圣大保罗	sheng da bao luo	102
+时装类	shi zhuang lei	96
+双立人	shuang li ren	74
+水孩儿	shui hai er	52
+斯伯丁	si bo ding	79
+思加图	si jia tu	32
+思菩兰	si pu lan	93
+松下	song xia	64
+索尼	suo ni	62
+滕氏	teng shi	95
+天美意	tian mei yi	29
+天梭	tian suo	109
+童装类	tong zhuang lei	57
+万宝龙	wan bao long	41
+玩具类	wan ju lei	51
+威迪文	wei di wen	39
+维尔胜	wei er sheng	80
+西二	xi er	34
+西三	xi san	97
+西四	xi si	12
+西一	xi yi	35
+暇步士	xia bu shi	31
+夏普	xia pu	60
+仙贝	xian bei	46
+箱包类	xiang bao lei	22
+镶嵌钻类	xiang qian zuan lei	119
+小家电类	xiao jia dian lei	67
+小猪班纳	xiao zhu ban na	53
+新秀丽	xin xiu li	21
+休闲类	xiu xian lei	103
+雪莲	xue lian	8
+羊毛类	yang mao lei	5
+羊绒类	yang rong lei	11
+衣恋	yi lian	90
+银辉	yin hui	49
+尤尼克斯	you ni ke si	81
+玉兰油	yu lan you	126
+运动服装类	yun dong fu zhuang lei	87
+运动休闲	yun dong xiu xian	89
+运动用品类	yun dong yong pin lei	82
+珍贝	zhen bei	10
+针纺服饰	zhen fang fu shi	13
+正装类	zheng zhuang lei	106
+钟表类	zhong biao lei	114
+周大福	zhou da fu	123
+周大生	zhou da sheng	116
+佐丹奴	zuo dan nu	16

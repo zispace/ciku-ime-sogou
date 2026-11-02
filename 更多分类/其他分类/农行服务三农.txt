@@ -1,0 +1,110 @@
+# 词库名称: 农行服务三农
+# 词库分类: 其他
+# 词库描述: 为了方便广大基层信贷人员在办理贷款时录入信贷资料而创建
+# 词条样例: 三农个人金融部、惠农卡、惠农卡贷款、农户小额贷款、多户联保、人行个人征信系统
+# 解析词数: 103
+# 解析异常: 0
+
+阿万仓牛	a wan cang niu	8
+按季结息到期还本	an ji jie xi dao qi huan ben	89
+包片	bao pian	31
+备耕春耕	bei geng chun geng	14
+不得展期	bu de zhan qi	87
+产业规划	chan ye gui hua	52
+存货抵押	cun huo di ya	43
+存量市场份额	cun liang shi chang fen e	48
+贷款垒大户	dai kuan lei da hu	1
+贷审会	dai shen hui	39
+电煤结算单	dian mei jie suan dan	13
+订单农业	ding dan nong ye	91
+独立审批人	du li shen pi ren	96
+多户联保	duo hu lian bao	94
+多人承贷一人使用	duo ren cheng dai yi ren shi yong	73
+风险提示函	feng xian ti shi han	78
+甘加羊	gan jia yang	10
+高原夏菜	gao yuan xia cai	21
+个贷	ge dai	46
+个贷公用	ge dai gong yong	2
+公司农户	gong si nong hu	95
+挂点	gua dian	30
+规模养殖	gui mo yang zhi	56
+规模种植	gui mo zhong zhi	57
+国定贫困县	guo ding pin kun xian	63
+过桥贷款	guo qiao dai kuan	45
+荷斯坦奶牛	he si tan nai niu	7
+合议审批	he yi shen pi	36
+还款方式	huan kuan fang shi	85
+惠农卡	hui nong ka	101
+惠农卡贷款	hui nong ka dai kuan	100
+会议审批	hui yi shen pi	37
+基地农户	ji di nong hu	53
+记名投票	ji ming tou piao	34
+集体审议	ji ti shen yi	18
+集中发放	ji zhong fa fang	70
+集中连片	ji zhong lian pian	66
+甲贷乙用	jia dai yi yong	3
+家禽养殖	jia qin yang zhi	12
+家庭收入	jia ting shou ru	92
+借新还旧	jie xin hai jiu	88
+紧扣规划	jin kou gui hua	71
+金穗支付通	jin sui zhi fu tong	4
+就近服务	jiu jin fu wu	68
+卡贷绑定	ka dai bang ding	6
+累计不良率	lei ji bu liang lv	76
+利随本清	li sui ben qing	90
+联户保证	lian hu bao zheng	86
+粮棉加工	liang mian jia gong	55
+流动服务	liu dong fu wu	69
+冒名贷款	mao ming dai kuan	74
+面向三农	mian xiang san nong	50
+奶牛养殖	nai niu yang zhi	25
+酿酒葡萄	niang jiu pu tao	60
+农户生产经营贷款	nong hu sheng chan jing ying dai kuan	98
+农户小额贷款	nong hu xiao e dai kuan	99
+欧拉羊	ou la yang	9
+啤酒原料	pi jiu yuan liao	61
+人行个人征信系统	ren xing ge ren zheng xin xi tong	93
+容忍度	rong ren du	77
+肉牛养殖	rou niu yang zhi	24
+三包一挂	san bao yi gua	103
+三农个人金融部	san nong ge ren jin rong bu	102
+商业运作	shang ye yun zuo	49
+审查审批中心	shen cha shen pi zhong xin	17
+生猪饲养	sheng zhu si yang	23
+首次跟踪检查	shou ci gen zong jian cha	79
+授信率	shou xin lv	62
+蔬菜大棚	shu cai da peng	11
+双单作业	shuang dan zuo ye	27
+双低油菜产业	shuang di you cai chan ye	5
+私贷公用	si dai gong yong	75
+塑料大棚	su liao da peng	22
+梯田建设	ti tian jian she	20
+退耕还林	tui geng hai lin	19
+网上作业	wang shang zuo ye	41
+委托代理	wei tuo dai li	65
+县域小企业	xian yu xiao qi ye	44
+限制性条款	xian zhi xing tiao kuan	16
+协管员	xie guan yuan	29
+协会农户	xie hui nong hu	54
+信贷管理系统	xin dai guan li xi tong	84
+信用村	xin yong cun	51
+畜牧草业	xu mu cao ye	58
+要件审查	yao jian shen cha	15
+依靠党政	yi kao dang zheng	72
+银政合作	yin zheng he zuo	32
+玉米制种	yu mi zhi zhong	59
+远联大户	yuan lian da hu	67
+在线监测	zai xian jian ce	80
+增量市场份额	zeng liang shi chang fen e	47
+折效存款	zhe xiao cun kuan	33
+整体推进	zheng ti tui jin	64
+征信报告	zheng xin bao gao	40
+直接审批	zhi jie shen pi	38
+主帐户	zhu zhang hu	83
+专家委员	zhuan jia wei yuan	35
+专用子帐户	zhuan yong zi zhang hu	82
+转账电话	zhuan zhang dian hua	81
+仔猪繁育	zi zhu fan yu	26
+自助可循环	zi zhu ke xun huan	97
+自助设备	zi zhu she bei	28
+组合担保	zu he dan bao	42

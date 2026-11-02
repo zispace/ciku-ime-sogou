@@ -1,0 +1,247 @@
+# 词库名称: 中药清单
+# 词库分类: 其他
+# 词库描述: 中药清单
+# 词条样例: 大黄、苍术、焦麦芽、滑石粉、牛膝
+# 解析词数: 240
+# 解析异常: 0
+
+八月札	ba yue zha	114
+百部	bai bu	39
+百合	bai he	34
+白蒺黎	bai ji li	46
+白芥子	bai jie zi	7
+白叩	bai kou	32
+白前	bai qian	135
+白芍	bai shao	202
+白头翁	bai tou weng	206
+白鲜皮	bai xian pi	29
+白芷	bai zhi	122
+白术	bai zhu	82
+柏子仁	bai zi ren	217
+板蓝根	ban lan gen	157
+半夏	ban xia	181
+半枝莲	ban zhi lian	101
+荜拨	bi bo	131
+扁畜	bian chu	65
+扁豆	bian dou	132
+鳖甲	bie jia	50
+冰片	bing pian	23
+苍术	cang zhu	234
+草决明	cao jue ming	200
+侧柏炭	ce bai tan	4
+柴胡	chai hu	144
+炒白术	chao bai zhu	40
+炒稻芽	chao dao ya	103
+炒谷芽	chao gu ya	102
+炒麦芽	chao mai ya	88
+炒薏米	chao yi mi	125
+炒枣仁	chao zao ren	216
+车前子	che qian zi	196
+陈皮	chen pi	134
+沉香	chen xiang	185
+赤芍	chi shao	179
+虫蜕	chong tui	71
+川牛膝	chuan niu xi	118
+川芎	chuan xiong	129
+垂盆草	chui pen cao	208
+大贝	da bei	12
+大腹皮	da fu pi	42
+大复皮	da fu pi	237
+大海	da hai	28
+大黄	da huang	235
+打杏仁	da xing ren	97
+大芸	da yun	142
+大枣	da zao	53
+玳玳花	dai dai hua	218
+玳瑁	dai mao	93
+胆南星	dan nan xing	52
+丹皮	dan pi	85
+丹参	dan shen	189
+当归	dang gui	162
+党参	dang shen	204
+地丁	di ding	221
+地风藤	di feng teng	215
+地肤子	di fu zi	8
+地骨皮	di gu pi	79
+地龙	di long	59
+地榆	di yu	171
+地榆炭	di yu tan	170
+冬瓜子	dong gua zi	111
+冬花	dong hua	41
+冬葵子	dong kui zi	72
+独活	du huo	95
+杜仲	du zhong	116
+煅瓦楞子	duan wa leng zi	113
+阿胶	e jiao	24
+阿胶珠	e jiao zhu	138
+莪术	e zhu	156
+防风	fang feng	149
+防己	fang ji	31
+蜂房	feng fang	153
+佛手	fo shou	124
+茯苓	fu ling	166
+附子	fu zi	159
+甘草	gan cao	83
+干蟾	gan chan	203
+干姜	gan jiang	165
+葛根	ge gen	37
+公英	gong ying	158
+狗脊	gou ji	48
+枸杞	gou qi	175
+钩藤	gou teng	145
+勾藤	gou teng	76
+故脂	gu zhi	19
+桂圆肉	gui yuan rou	112
+桂枝	gui zhi	98
+海螵蛸	hai piao xiao	38
+海蛸	hai xiao	177
+旱莲草	han lian cao	30
+荷叶	he ye	119
+黑芝麻	hei zhi ma	160
+红花	hong hua	236
+红景天	hong jing tian	209
+厚朴	hou po	107
+厚朴花	hou pu hua	81
+胡黄连	hu huang lian	143
+虎杖	hu zhang	63
+花粉	hua fen	106
+滑石粉	hua shi fen	227
+槐花	huai hua	22
+黄柏	huang bo	148
+黄精	huang jing	68
+黄连	huang lian	89
+黄芪	huang qi	225
+黄芩	huang qin	173
+火麻仁	huo ma ren	21
+藿香	huo xiang	67
+鸡内金	ji nei jin	180
+寄生	ji sheng	87
+鸡血藤	ji xue teng	205
+僵蚕	jiang can	86
+降香	jiang xiang	44
+焦槟榔	jiao bing lang	60
+绞股蓝	jiao gu lan	1
+焦麦芽	jiao mai ya	228
+焦山楂	jiao shan zha	229
+焦神曲	jiao shen qu	230
+节菖蒲	jie chang pu	57
+桔梗	jie geng	18
+金灯	jin deng	127
+荆芥	jing jie	172
+橘红	ju hong	10
+菊花	ju hua	222
+苦参	ku shen	213
+莱菔子	lai fu zi	146
+连翘	lian qiao	239
+灵芝	ling zhi	70
+六路通	liu lu tong	26
+龙齿	long chi	141
+龙胆草	long dan cao	45
+龙骨	long gu	195
+龙葵	long kui	51
+芦根	lu gen	84
+鹿角霜	lu jiao shuang	66
+马齿见	ma chi jian	35
+麦冬	mai dong	121
+毛根	mao gen	20
+玫瑰花	mei gui hua	105
+墓回头	mu hui tou	210
+牡蛎	mu li	139
+木通	mu tong	14
+木香	mu xiang	117
+牛膝	niu xi	224
+牛子	niu zi	3
+女贞子	nv zhen zi	110
+藕节	ou jie	25
+炮姜	pao jiang	174
+佩兰	pei lan	33
+片姜黄	pian jiang huang	80
+平贝	ping bei	151
+蒲荷	pu he	69
+前胡	qian hu	47
+芡实	qian shi	176
+羌活	qiang huo	214
+青蒿	qing hao	49
+青皮	qing pi	136
+瞿麦	qu mai	64
+全虫	quan chong	15
+全蒌	quan lou	161
+三棱	san leng	5
+三七	san qi	75
+桑皮	sang pi	192
+桑叶	sang ye	109
+砂仁	sha ren	199
+沙参	sha shen	77
+沙苑子	sha yuan zi	55
+山豆根	shan dou gen	182
+山药	shan yao	191
+山楂	shan zha	27
+蛇草	she cao	201
+伸筋草	shen jin cao	56
+生白术	sheng bai zhu	164
+生地	sheng di	188
+升麻	sheng ma	17
+生麻黄	sheng ma huang	96
+生山楂	sheng shan zha	99
+生薏米	sheng yi mi	126
+生栀子	sheng zhi zi	58
+柿蒂	shi di	9
+石膏	shi gao	100
+石斛	shi hu	238
+石决明	shi jue ming	140
+首乌	shou wu	163
+熟地	shu de	187
+熟军	shu jun	232
+丝瓜络	si gua luo	90
+苏梗	su geng	43
+苏叶	su ye	154
+太子参	tai zi shen	190
+檀香	tan xiang	94
+桃仁	tao ren	186
+天冬	tian dong	13
+田基黄	tian ji huang	212
+天麻	tian ma	61
+天南星	tian nan xing	92
+葶苈子	ting li zi	62
+透骨草	tou gu cao	73
+土大黄	tu dai huang	211
+土茯苓	tu fu ling	183
+王不留	wang bu liu	207
+威灵仙	wei ling xian	11
+乌蛇	wu she	167
+五味子	wu wei zi	223
+吴芋	wu yu	147
+夏枯草	xia ku cao	178
+香附	xiang fu	155
+香元	xiang yuan	123
+小蓟	xiao ji	36
+辛夷花	xin yi hua	74
+杏仁	xing ren	78
+旋复花	xuan fu hua	2
+玄参	xuan shen	220
+夜交藤	ye jiao teng	219
+野菊花	ye ju hua	197
+薏米	yi mi	168
+益母草	yi mu cao	198
+银花	yin hua	226
+银杏叶	yin xing ye	233
+郁金	yu jin	104
+郁李仁	yu li ren	130
+鱼腥草	yu xing cao	108
+玉竹	yu zhu	120
+元胡	yuan hu	184
+远志	yuan zhi	150
+泽泻	ze xie	169
+珍珠母	zhen zhu mu	6
+制川乌	zhi chuan wu	54
+炙黄芪	zhi huang qi	133
+枳壳	zhi ke	240
+制没药	zhi mo yao	16
+知母	zhi mu	128
+炙杷叶	zhi pa ye	137
+猪苓	zhu ling	231
+竹茹	zhu ru	194
+猪牙皂	zhu ya zao	91
+紫参	zi can	115
+紫河车	zi he che	152
+紫苑	zi yuan	193

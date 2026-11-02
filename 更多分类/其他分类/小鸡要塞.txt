@@ -1,0 +1,87 @@
+# 词库名称: 小鸡要塞
+# 词库分类: 其它
+# 词库描述: 小鸡要塞词库
+# 词条样例: 棉线、浓硝酸、木材、稀有金属、喜羊羊、灰太狼
+# 解析词数: 80
+# 解析异常: 0
+
+扳手	ban shou	15
+宝宝	bao bao	9
+暴击	bao ji	1
+暴击可乐	bao ji ke le	40
+暴怒公牛	bao nu gong niu	41
+爆破	bao po	25
+宝箱	bao xiang	33
+爆炸弓	bao zha gong	37
+辟邪圣药	bi xie sheng yao	35
+补给器	bu gei qi	5
+步哨枪	bu shao qiang	6
+草泥马	cao ni ma	66
+春哥的祝福	chun ge de zhu fu	64
+电子工兵	dian zi gong bing	11
+发动机	fa dong ji	70
+高级金属	gao ji jin shu	74
+工程	gong cheng	26
+黑盒拆迁者	hei he chai qian zhe	51
+蝴蝶刀	hu die dao	10
+化装包	hua zhuang bao	2
+黄金扳手	huang jin ban shou	58
+灰太狼	hui tai lang	62
+火箭	huo jian	30
+火箭发射器	huo jian fa she qi	19
+火焰喷射器	huo yan pen she qi	18
+火焰拳套	huo yan quan tao	49
+机枪	ji qiang	31
+间谍	jian die	24
+金克拉	jin ke la	69
+金属残骸	jin shu can hai	80
+精确打击者	jing que da ji zhe	47
+狙击	ju ji	28
+狙击伴侣	ju ji ban lv	54
+坑爹扳手	keng die ban shou	42
+离子机枪	li zi ji qiang	45
+猎杀者	lie sha zhe	38
+烈焰战斧	lie yan zhan fu	55
+榴弹发射器	liu dan fa she qi	52
+鲁格尔	lu ge er	61
+棉线	mian xian	79
+魔理沙	mo li sha	67
+木材	mu cai	76
+木炭	mu tan	71
+纳米机械左轮	na mi ji xie zuo lun	60
+浓硫酸	nong liu suan	78
+浓硝酸	nong xiao suan	77
+炮靴	pao xue	53
+喷火	pen huo	29
+普通金属	pu tong jin shu	75
+散弹枪	san dan qiang	20
+闪电战医疗枪	shan dian zhan yi liao qiang	16
+神风木柄	shen feng mu bing	43
+十字军盾牌	shi zi jun dun pai	48
+双管猎枪	shuang guan lie qiang	23
+铁幕	tie mu	46
+偷袭烈焰	tou xi lie yan	34
+头蟹	tou xie	65
+玩具枪	wan ju qiang	44
+望舒	wang shu	39
+微型冲锋枪	wei xing chong feng qiang	4
+伪装	wei zhuang	0
+乌贼娘	wu zei niang	68
+悉尼懒鬼	xi ni lan gui	50
+喜羊羊	xi yang yang	63
+稀有金属	xi you jin shu	73
+消化纤维	xiao hua xian wei	72
+小鸡快跑	xiao ji kuai pao	7
+小鸡要塞	xiao ji yao sai	8
+小手枪	xiao shou qiang	22
+信号枪	xin hao qiang	36
+医疗	yi liao	27
+医疗枪	yi liao qiang	17
+勇气之盾	yong qi zhi dun	57
+永生的回报	yong sheng de hui bao	59
+粘弹发射器	zhan dan fa she qi	13
+侦查	zhen cha	32
+针筒	zhen tong	3
+转轮机枪	zhuan lun ji qiang	21
+自然之力	zi ran zhi li	56
+左轮手枪	zuo lun shou qiang	12

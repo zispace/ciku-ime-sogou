@@ -1,0 +1,133 @@
+# 词库名称: 网游-龙之霸业
+# 词库分类: 其它
+# 词库描述: 《龙之霸业》是一款集角色扮演和战争策略于一体的大型历史题材网页游戏。 更多《龙之霸业》信息请浏览 http://xin.766.com/
+# 词条样例: 包裹扩充卡、朝歌、朝歌玉玺、车尉、大型储钱箱、动员令
+# 解析词数: 126
+# 解析异常: 0
+
+暗金水晶	an jin shui jing	126
+暗金之钻	an jin zhi zuan	125
+百变	bai bian	124
+包裹扩充卡	bao guo kuo chong ka	123
+变石	bian shi	122
+财富礼包	cai fu li bao	121
+财运亨通	cai yun heng tong	120
+车尉	che wei	117
+崇城	chong cheng	116
+崇城玉玺	chong cheng yu xi	115
+初入江湖	chu ru jiang hu	114
+刺客	ci ke	78
+大都督	da du du	113
+大将军	da jiang jun	112
+大型储钱箱	da xing chu qian xiang	111
+帝师	di shi	110
+动员令	dong yuan ling	109
+斗将	dou jiang	108
+都尉	du wei	107
+恶人	e ren	106
+凡品	fan pin	105
+翡翠之心	fei cui zhi xin	1
+封神第一人	feng shen di yi ren	100
+封神拓荒者	feng shen tuo huang zhe	99
+富可敌国	fu ke di guo	98
+盖世英雄	gai shi ying xiong	97
+鬼方	gui fang	96
+鬼方玉玺	gui fang yu xi	95
+海蓝之星	hai lan zhi xing	94
+红宝石	hong bao shi	93
+极品	ji pin	101
+甲士	jia shi	80
+坚持不懈	jian chi bu xie	92
+姜子牙	jiang zi ya	91
+精品	jing pin	102
+精益求精	jing yi qiu jing	90
+酒豪	jiu hao	89
+军需官	jun xu guan	88
+犒赏三军	kao shang san jun	2
+空白的笔记	kong bai de bi ji	87
+狂徒	kuang tu	86
+昆仑	kun lun	85
+昆仑玉玺	kun lun yu xi	84
+蓝宝石	lan bao shi	83
+郎中令	lang zhong ling	82
+力士	li shi	81
+炼气士	lian qi shi	77
+乱世	luan shi	76
+孟津	meng jin	75
+孟津玉玺	meng jin yu xi	74
+渑池	mian chi	5
+渑池玉玺	mian chi yu xi	4
+谋士	mou shi	73
+南都	nan du	71
+南都玉玺	nan du yu xi	70
+闹海	nao hai	69
+哪吒	ne zha	72
+能工巧将	neng gong qiao jiang	68
+念灵石	nian ling shi	67
+平民	ping min	66
+骑尉	qi wei	65
+契文	qi wen	64
+倾国	qing guo	63
+取石锤	qu shi chui	62
+上将	shang jiang	61
+上品	shang pin	103
+少府	shao fu	60
+赦令	she ling	59
+什长	shen chang	57
+申公豹	shen gong bao	58
+食客	shi ke	56
+侍女	shi nv	54
+食物礼包	shi wu li bao	55
+熟能生巧	shu neng sheng qiao	53
+司戈	si ge	52
+司阶	si jie	51
+司空	si kong	50
+司寇	si kou	49
+司马	si ma	48
+司徒	si tu	47
+苏妲己	su da ji	46
+所向匹敌	suo xiang pi di	45
+太公	tai gong	44
+太阳石	tai yang shi	43
+天书	tian shu	42
+铁匠	tie jiang	41
+廷尉	ting wei	40
+统领	tong ling	39
+兔肉炖萝卜	tu rou dun luo bo	38
+望梅止渴	wang mei zhi ke	37
+卫尉	wei wei	34
+唯我独尊	wei wo du zun	35
+威武将军	wei wu jiang jun	36
+闻仲	wen zhong	33
+武灵石	wu ling shi	32
+伍长	wu zhang	31
+西岐	xi qi	30
+西岐玉玺	xi qi yu xi	29
+先锋	xian feng	28
+校尉	xiao wei	26
+小心翼翼	xiao xin yi yi	27
+骁勇善战	xiao yong shan zhan	3
+幸运馄饨	xing yun hun tun	25
+玄微宝玉	xuan wei bao yu	24
+血灵石	xue ling shi	23
+迅灵石	xun ling shi	22
+杨戬	yang jian	21
+游侠	you xia	79
+元帅	yuan shuai	20
+战场礼包	zhan chang li bao	19
+战前动员	zhan qian dong yuan	18
+账房	zhang fang	17
+朝歌	zhao ge	119
+朝歌玉玺	zhao ge yu xi	118
+赵公明	zhao gong ming	14
+招贤礼包	zhao xian li bao	16
+招贤令	zhao xian ling	15
+智灵石	zhi ling shi	13
+中侯	zhong hou	12
+中品	zhong pin	104
+祝福晶石	zhu fu jing shi	10
+主公	zhu gong	11
+转生丹	zhuan sheng dan	9
+装备礼包	zhuang bei li bao	8
+紫澜之眼	zi lan zhi yan	7
+宗正	zong zheng	6

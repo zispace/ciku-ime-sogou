@@ -1,0 +1,62 @@
+# 词库名称: 气温、气候词库
+# 词库分类: 其他
+# 词库描述: 气温、气候类名词术语
+# 词条样例: 热浪、过冷、零度、湿度、零度以下
+# 解析词数: 55
+# 解析异常: 0
+
+北极气候	bei ji qi hou	10
+大陆气候	da lu qi hou	27
+大气候	da qi hou	32
+多雨气候	duo yu qi hou	14
+风季	feng ji	35
+干燥气候	gan zao qi hou	13
+高地气候	gao di qi hou	21
+高原气候	gao yuan qi hou	20
+过冷	guo leng	53
+海滨气候	hai bin qi hou	19
+寒潮	han chao	52
+旱季	han ji	38
+寒流	han liu	50
+旱周期	han zhou qi	29
+极地气候	ji di qi hou	17
+季风气候	ji feng qi hou	25
+绝对温度	jue dui wen du	47
+空气湿度	kong qi shi du	40
+零度	ling du	49
+零度以下	ling du yi xia	41
+梅雨季节	mei yu ji jie	8
+气候	qi hou	39
+气候图	qi hou tu	31
+气候学家	qi hou xue jia	9
+热带多雨气候	re dai duo yu qi hou	3
+热带海洋气候	re dai hai yang qi hou	1
+热带季风气候	re dai ji feng qi hou	2
+热带气候	re dai qi hou	23
+热浪	re lang	55
+森林气候	sen lin qi hou	18
+沙漠气候	sha mo qi hou	26
+山地气候	shan di qi hou	28
+湿度	shi du	48
+湿季	shi ji	36
+室内温度	shi nei wen du	42
+室内小气候	shi nei xiao qi hou	6
+室外温度	shi wai wen du	43
+霜季	shuang ji	34
+苔原气候	tai yuan qi hou	22
+温带草原气候	wen dai cao yuan qi hou	5
+温带干燥气候	wen dai gan zao qi hou	4
+温带气候	wen dai qi hou	16
+无霜期	wu shuang qi	30
+相对温度	xiang dui wen du	46
+相同气候	xiang tong qi hou	11
+汛期	xun qi	33
+亚热带气候	ya re dai qi hou	7
+沿海气候	yan hai qi hou	24
+严寒	yan han	51
+炎热	yan re	54
+永冻气候	yong dong qi hou	12
+雨季	yu ji	37
+雨林气候	yu lin qi hou	15
+最低温度	zui di wen du	44
+最高温度	zui gao wen du	45

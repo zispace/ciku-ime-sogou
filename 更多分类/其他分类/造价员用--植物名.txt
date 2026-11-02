@@ -1,0 +1,61 @@
+# 词库名称: 造价员用--植物名
+# 词库分类: 其他
+# 词库描述: 工作用
+# 词条样例: 凹叶厚朴、碧桃、桂花、含笑球、红枫
+# 解析词数: 54
+# 解析异常: 0
+
+凹叶厚朴	ao ye hou po	54
+八角金盘	ba jiao jin pan	53
+白玉兰	bai yu lan	52
+碧桃	bi tao	51
+茶花	cha hua	50
+茶梅	cha mei	49
+垂丝海棠	chui si hai tang	48
+垂枝桃	chui zhi tao	47
+春鹃	chun juan	46
+杜英	du ying	45
+枫香	feng xiang	44
+高羊茅	gao yang mao	43
+构骨球	gou gu qiu	42
+广玉兰	guang yu lan	41
+桂花	gui hua	39
+龟甲冬青	gui jia dong qing	40
+海桐球	hai tong qiu	38
+含笑球	han xiao qiu	37
+红枫	hong feng	36
+红花继木	hong hua ji mu	35
+红花继木球	hong hua ji mu qiu	34
+花叶蔓	hua ye man	33
+黄山栾树	huang shan luan shu	32
+黄馨	huang xin	31
+结缕草	jie lv cao	30
+金边黄杨	jin bian huang yang	29
+金桂	jin gui	28
+金丝桃	jin si tao	27
+榉树	ju shu	2
+橘树	ju shu	1
+腊梅	la mei	26
+雷竹	lei zhu	25
+马褂木	ma gua mu	24
+麦冬	mai dong	23
+南天竹	nan tian zhu	22
+日本黄栌	ri ben huang lu	21
+三角枫	san jiao feng	20
+珊瑚朴	shan hu pu	19
+深山含笑	shen shan han xiao	18
+水杉	shui shan	17
+桃叶珊瑚	tao ye shan hu	16
+夏鹃	xia juan	14
+狭叶十大功劳	xia ye shi da gong lao	15
+香泡	xiang pao	13
+香樟	xiang zhang	12
+孝顺竹	xiao shun zhu	11
+绣球	xiu qiu	10
+雪松	xue song	9
+银杏	yin xing	8
+樱花	ying hua	7
+玉荷	yu he	6
+紫荆	zi jing	5
+紫薇	zi wei	3
+紫玉兰	zi yu lan	4

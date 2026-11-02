@@ -1,0 +1,82 @@
+# 词库名称: 仓库材料
+# 词库分类: 其他
+# 词库描述: 材料
+# 词条样例: 铝塑线、铜芯线、熔断器上触头、熔断管、自身拉
+# 解析词数: 75
+# 解析异常: 0
+
+避雷器支架	bi lei qi zhi jia	44
+扁抱	bian bao	51
+变压器高压桩头	bian ya qi gao ya zhuang tou	61
+变压油	bian ya you	62
+并沟线夹	bing gou xian jia	25
+瓷横担	ci heng dan	26
+瓷夹	ci jia	15
+瓷柱	ci zhu	16
+单顶套	dan ding tao	48
+单联碗头	dan lian wan tou	34
+单墙钎	dan qiang qian	46
+单相电能表	dan xiang dian neng biao	11
+低压计量箱桩头	di ya ji liang xiang zhuang tou	68
+电工胶布	dian gong jiao bu	4
+电焊条	dian han tiao	5
+电缆	dian lan	69
+电流互感器	dian liu hu gan qi	10
+垫铁	dian tie	40
+蝶瓶	die ping	19
+二线横担	er xian heng dan	58
+方垫片	fang dian pian	43
+防振锤	fang zhen chui	29
+复合式绝缘子	fu he shi jue yuan zi	28
+钢绞线	gang jiao xian	70
+钢芯铝绞线	gang xin lv jiao xian	72
+高压绝缘线	gao ya jue yuan xian	71
+高压熔丝	gao ya rong si	1
+管卡	guan ka	8
+护套线	hu tao xian	74
+花兰螺栓	hua lan luo shuan	12
+接地棒	jie di bang	42
+接线端子	jie xian duan zi	22
+绝缘胶带	jue yuan jiao dai	3
+空气开关	kong qi kai guan	9
+拉抱	la bao	50
+拉线棒单环	la xian bang dan huan	41
+拉线绝缘子	la xian jue yuan zi	27
+拉线盘	la xian pan	2
+两眼板	liang yan ban	38
+螺栓	luo shuan	14
+铝包带	lv bao dai	39
+铝塑线	lv su xian	75
+门型二线担	men xing er xian dan	55
+门型四线担	men xing si xian dan	56
+耐张线夹	nai zhang xian jia	32
+膨胀螺栓	peng zhang luo shuan	13
+墙钉	qiang ding	35
+球头挂环	qiu tou gua huan	20
+熔断管	rong duan guan	63
+熔断管带触头	rong duan guan dai chu tou	60
+熔断器	rong duan qi	66
+熔断器上触头	rong duan qi shang chu tou	65
+熔断器下触头	rong duan qi xia chu tou	64
+双顶套	shuang ding tao	47
+双墙钎	shuang qiang qian	45
+四线横担	si xian heng dan	59
+铁并沟线夹	tie bing gou xian jia	24
+铁线	tie xian	37
+铜鼻子	tong bi zi	21
+铜铝设备线夹	tong lv she bei xian jia	23
+铜芯线	tong xin xian	73
+弯头	wan tou	7
+线夹	xian jia	31
+斜撑	xie cheng	49
+楔型线夹	xie xing xian jia	30
+型带半圆二线担	xing dai ban yuan er xian dan	52
+型两线担	xing liang xian dan	53
+型四线担	xing si xian dan	54
+悬瓶	xuan ping	17
+氧化锌避雷器	yang hua xin bi lei qi	67
+圆钉	yuan ding	36
+针瓶	zhen ping	18
+直角挂板	zhi jiao gua ban	33
+直接	zhi jie	6
+自身拉	zi shen la	57

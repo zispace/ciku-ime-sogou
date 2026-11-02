@@ -1,0 +1,99 @@
+# 词库名称: 网游-武林至尊
+# 词库分类: 其它
+# 词库描述: 更多《网游-武林至尊》信息请浏览 http://xin.766.com/
+# 词条样例: 奔狼啸月枪、长虹贯日、穿云见日、独孤九剑、断魂咒、翻江倒海
+# 解析词数: 92
+# 解析异常: 0
+
+黯然销魂掌	an ran xiao hun zhang	1
+霸王枪	ba wang qiang	92
+奔狼啸月枪	ben lang xiao yue qiang	91
+笔花六照	bi hua liu zhao	90
+冰川天女剑	bing chuan tian nv jian	89
+冰心诀	bing xin jue	88
+不动如山	bu dong ru shan	87
+不死不休	bu si bu xiu	86
+长虹贯日	chang hong guan ri	85
+冲霄剑法	chong xiao jian fa	84
+穿云见日	chuan yun jian ri	83
+慈航普度	ci hang pu du	82
+大悲咒	da bei zhou	81
+大力金刚掌	da li jin gang zhang	80
+定军枪法	ding jun qiang fa	79
+独孤九剑	du gu jiu jian	78
+断魂枪	duan hun qiang	77
+断魂咒	duan hun zhou	76
+翻江倒海	fan jiang dao hai	75
+分花拂柳	fen hua fu liu	74
+风驰电掣	feng chi dian che	73
+疯魔棍法	feng mo gun fa	71
+风神腿法	feng shen tui fa	72
+观音诀	guan yin jue	70
+寒冰绵掌	han bing mian zhang	68
+含沙射影	han sha she ying	69
+蝴蝶穿花	hu die chuan hua	67
+幻阴指	huan yin zhi	66
+技能名称	ji neng ming cheng	64
+疾如风	ji ru feng	65
+解牛刀法	jie niu dao fa	61
+金刚狮子吼	jin gang shi zi hou	60
+金乌刀法	jin wu dao fa	59
+惊涛拍岸	jing tao pai an	58
+井中月	jing zhong yue	57
+倦鸟投林	juan niao tou lin	56
+狂龙蹈海枪	kuang long dao hai qiang	55
+兰花拂穴手	lan hua fu xue shou	54
+冷月葬花	leng yue zang hua	53
+灵蛇重生	ling she chong sheng	51
+灵蛇吐信	ling she tu xin	52
+六脉神剑	liu mai shen jian	49
+六阳融雪功	liu yang rong xue gong	48
+六合棍法	lu he gun fa	50
+罗汉棍法	luo han gun fa	47
+漫天花雨	man tian hua yu	46
+拈花指	nian hua zhi	45
+排云掌	pai yun zhang	44
+劈空掌	pi kong zhang	43
+破玉拳	po yu quan	42
+普度众生	pu du zhong sheng	40
+菩提诀	pu ti jue	41
+七伤拳	qi shang quan	39
+千军棍法	qian jun gun fa	38
+潜龙在渊	qian long zai yuan	37
+敲山震虎	qiao shan zhen hu	36
+侵略如火	qin lue ru huo	35
+燃木刀法	ran mu dao fa	34
+如影随形	ru ying sui xing	33
+生死符	sheng si fu	32
+太极剑法	tai ji jian fa	31
+昙花夜放	tan hua ye fang	3
+醍醐灌顶	ti hu guan ding	2
+梯云纵	ti yun zong	30
+天佛降世	tian fo jiang shi	29
+天山六阳掌	tian shan liu yang zhang	28
+天山折梅手	tian shan zhe mei shou	27
+天外飞仙	tian wai fei xian	26
+天下无狗	tian xia wu gou	25
+天眼通	tian yan tong	24
+屠龙刀法	tu long dao fa	23
+万佛朝宗	wan fo chao zong	22
+万流归宗	wan liu gui zong	21
+万物花开	wan wu hua kai	20
+无相劫指	wu xiang jie zhi	19
+无影腿	wu ying tui	18
+降龙十八掌	xiang long shi ba zhang	63
+降魔八音	xiang mo ba yin	62
+销声匿迹	xiao sheng ni ji	17
+玄黄聚纳功	xuan huang ju na gong	16
+玄铁剑法	xuan tie jian fa	15
+血刀刀法	xue dao dao fa	14
+血封喉	xue feng hou	13
+阳关三叠	yang guan san die	12
+移花接木	yi hua jie mu	11
+鹰击长空	ying ji chang kong	10
+鸳鸯刀法	yuan yang dao fa	9
+越女剑法	yue nv jian fa	8
+云山雾罩	yun shan wu zhao	7
+摘星手	zhai xing shou	6
+摘叶飞花	zhai ye fei hua	5
+咫尺天涯	zhi chi tian ya	4

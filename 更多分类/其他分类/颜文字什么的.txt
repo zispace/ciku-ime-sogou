@@ -1,0 +1,153 @@
+# 词库名称: 颜文字什么的
+# 词库分类: 其它
+# 词库描述: 耶
+# 词条样例: 抱抱爻、鼻毛、鄙视你、不要、惨了、穿墙过去
+# 解析词数: 146
+# 解析异常: 0
+
+矮油	ai you	145
+抱抱	bao bao	144
+抱抱爻	bao bao yao	143
+鼻毛	bi mao	139
+鄙视你	bi shi ni	138
+瘪嘴	bie zui	140
+啵啵	bo bo	137
+不吃	bu chi	39
+不满	bu man	136
+不是我干的	bu shi wo gan de	135
+不要	bu yao	134
+惨了	can le	133
+叉腰	cha yao	131
+吃我一鞭	chi wo yi bian	142
+吃药	chi yao	130
+抽泣	chou qi	41
+臭蚊子	chou wen zi	146
+穿墙过去	chuan qiang guo qu	129
+淡定	dan ding	128
+当然	dang ran	127
+等等我我我	deng deng wo wo wo	126
+低落	di luo	123
+低头	di tou	122
+点头	dian tou	124
+嘟嘴	du zui	120
+翻桌	fan zhuo	118
+防御一	fang yu yi	119
+飞吻	fei wen	117
+分裂	fen lie	116
+乀乀	fu fu	61
+复活	fu huo	113
+扶眼镜	fu yan jing	17
+嘎嘎嘎	ga ga ga	111
+干杯	gan bei	110
+高实在是高	gao shi zai shi gao	109
+告状	gao zhuang	108
+跟你说厚	gen ni shuo hou	107
+鼓掌鼓掌	gu zhang gu zhang	106
+咳咳	hai hai	93
+好吧	hao ba	105
+好香	hao xiang	24
+好主意	hao zhu yi	104
+河马	he ma	103
+喝西北风彡	he xi bei feng san	21
+呼唤	hu huan	102
+呼幸好幸好	hu xing hao xing hao	20
+幻影术	huan ying shu	114
+火箭筒发射皿口口口	huo jian tong fa she min kou kou kou	101
+击掌人	ji zhang ren	98
+金盾	jin dun	121
+就你	jiu ni	99
+举手	ju shou	96
+举手投降	ju shou tou xiang	35
+看好你哦	kan hao ni o	95
+看我忍者镖卍卍卍卍卍卍	kan wo ren zhe biao wan wan wan wan wan wan	59
+靠什么东西	kao shen me dong xi	51
+苦恼	ku nao	92
+啦啦啦	la la la	90
+来啊挑衅	lai a tiao xin	38
+来呀挑衅	lai ya tiao xin	91
+泪奔	lei ben	89
+楞住	leng zhu	88
+两罐纸星星	liang guan zhi xing xing	4
+列队	lie dui	87
+铃铃铃	ling ling ling	125
+没办法	mei ban fa	86
+没人在哦	mei ren zai o	85
+咪咪人	mi mi ren	83
+秘密一一	mi mi yi yi	82
+咩哈哈哈哈	mie ha ha ha ha	84
+皿哪里跑	min na li pao	78
+膜拜	mo bai	81
+摸摸头	mo mo tou	79
+摸头	mo tou	80
+你给我回来	ni gei wo hui lai	3
+你回来啦	ni hui lai la	75
+溺水	ni shui	74
+捏耳朵	nie er duo	73
+怕怕爻	pa pa yao	69
+拍手拍手	pai shou pai shou	72
+拍桌狂笑	pai zhuo kuang xiao	71
+丬别走啊	pan bie zou a	141
+飘飘然	piao piao ran	67
+乒乓球	ping pang qiu	68
+起床	qi chuang	66
+起床啦	qi chuang la	64
+期待	qi dai	63
+亲亲	qin qin	62
+人击掌	ren ji zhang	97
+撒花	sa hua	58
+散弹发射一	san dan fa she yi	57
+彡彡衰	san san shuai	46
+闪人	shan ren	54
+伤心	shang xin	55
+射箭	she jian	53
+神啊	shen a	52
+是不是你	shi bu shi ni	77
+石化	shi hua	50
+视力表旦呃	shi li biao dan e	49
+失落	shi luo	48
+手榴弹	shou liu dan	47
+太好笑了	tai hao xiao le	70
+逃命啊	tao ming a	44
+讨厌啦	tao yan la	43
+陶醉	tao zui	42
+提供	ti gong	37
+天旋地转	tian xuan di zhuan	40
+偷拍	tou pai	36
+凸艹皿艹	tu ao min ao	132
+凸皿靠	tu min kao	94
+推推起床啦	tui tui qi chuang la	65
+拖走	tuo zou	34
+万岁	wan sui	33
+罒罒	wang wang	100
+喂饭	wei fan	32
+吻别	wen bie	31
+我错了	wo cuo le	30
+我回来啦	wo hui lai la	29
+我来了	wo lai le	28
+握拳	wo quan	27
+我忍	wo ren	60
+我闪	wo shan	56
+无敌	wu di	26
+无敌影分身	wu di ying fen shen	115
+无力扶墙壁	wu li fu qiang bi	112
+无奈	wu nai	25
+无影脚口	wu ying jiao kou	45
+享受	xiang shou	23
+消失	xiao shi	22
+心神不宁	xin shen bu ning	19
+欣慰	xin wei	18
+掩面	yan mian	16
+噎死	ye si	15
+噎住	ye zhu	14
+一念咒	yi nian zhou	76
+一畏罪自杀	yi wei zui zi sha	2
+隐身	yin shen	13
+哟西	yo xi	10
+有了	you le	12
+有人吗	you ren ma	11
+运动囧囧囧囧	yun dong jiong jiong jiong jiong	9
+糟糕	zao gao	8
+炸弹	zha dan	7
+振奋	zhen fen	6
+振作	zhen zuo	5
+醉拳口	zui quan kou	1

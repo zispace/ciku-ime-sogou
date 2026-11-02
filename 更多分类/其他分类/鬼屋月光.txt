@@ -1,0 +1,79 @@
+# 词库名称: 鬼屋月光
+# 词库分类: 其他
+# 词库描述: 小鬼屋的玩意，别乱用
+# 词条样例: 何修双、张新武、丁徐莲、张强阶、马国永
+# 解析词数: 72
+# 解析异常: 0
+
+安徽集虹	an hui ji hong	9
+安徽集虹材料科技有限公司	an hui ji hong cai liao ke ji you xian gong si	1
+陈兰琴	chen lan qin	42
+丁徐莲	ding xu lian	62
+丁徐应	ding xu ying	20
+杜江琼	du jiang qiong	33
+范元琳	fan yuan lin	37
+龚春香	gong chun xiang	7
+龚智慧	gong zhi hui	6
+何海林	he hai lin	51
+何金秀	he jin xiu	48
+何良光	he liang guang	45
+何万香	he wan xiang	8
+何文红	he wen hong	24
+何文贞	he wen zhen	34
+何修华	he xiu hua	63
+何修金	he xiu jin	26
+何修全	he xiu quan	16
+何修仁	he xiu ren	64
+何修双	he xiu shuang	72
+何修文	he xiu wen	71
+何修武	he xiu wu	70
+何修祥	he xiu xiang	56
+何耀辉	he yao hui	41
+何银林	he yin lin	36
+何友香	he you xiang	38
+黄松支	huang song zhi	35
+集虹公司	ji hong gong si	14
+金果	jin guo	27
+李俊	li jun	50
+李玲娟	li ling juan	28
+李涛	li tao	17
+李振玲	li zhen ling	40
+廖东成	liao dong cheng	22
+马国永	ma guo yong	54
+倪晋兵	ni jin bing	66
+倪晋国	ni jin guo	65
+宁波集虹	ning bo ji hong	13
+宁波市集虹塑胶颜料有限公司	ning bo shi ji hong su jiao yan liao you xian gong si	5
+钱晓汇	qian xiao hui	15
+深圳集虹	shen zhen ji hong	12
+深圳市集虹兴材料科技有限公司	shen zhen shi ji hong xing cai liao ke ji you xian gong si	3
+苏州集虹	su zhou ji hong	11
+苏州市集虹新材料科技有限公司	su zhou shi ji hong xin cai liao ke ji you xian gong si	4
+台州集虹	tai zhou ji hong	10
+台州市集虹塑胶颜料有限公司	tai zhou shi ji hong su jiao yan liao you xian gong si	2
+王福庆	wang fu qing	43
+吴浩	wu hao	25
+吴鹏	wu peng	21
+吴云	wu yun	44
+谢明艳	xie ming yan	60
+谢晓川	xie xiao chuan	32
+徐军	xu jun	58
+徐赞	xu zan	67
+杨洁	yang jie	31
+杨友成	yang you cheng	69
+杨园林	yang yuan lin	61
+于璐	yu lu	29
+于小春	yu xiao chun	57
+余新龙	yu xin long	18
+于艳红	yu yan hong	19
+张建军	zhang jian jun	39
+张镜新	zhang jing xin	55
+张连法	zhang lian fa	30
+张命辉	zhang ming hui	23
+张命阶	zhang ming jie	46
+张强阶	zhang qiang jie	59
+张世新	zhang shi xin	52
+张堂平	zhang tang ping	49
+张巍	zhang wei	53
+张新武	zhang xin wu	68
+邹建华	zou jian hua	47

@@ -1,0 +1,160 @@
+# 词库名称: 网游-仙界
+# 词库分类: 其它
+# 词库描述: 成都汉森信息旗下修仙PK页游《仙界》 更多《仙界》信息请浏览 http://xin.766.com/
+# 词条样例: 赤瞳龙兽、残月峰、遁地魍魉、长毛怪、赤霞港
+# 解析词数: 153
+# 解析异常: 0
+
+暗月沟	an yue gou	153
+百毒子	bai du zi	151
+白狐	bai hu	152
+曝尸岩	bao shi yan	81
+宝树平原	bao shu ping yuan	150
+北漠	bei mo	149
+并封	bing feng	147
+冰龙	bing long	148
+残阳村	can yang cun	146
+残月峰	can yue feng	145
+藏松峰	cang song feng	144
+长毛怪	chang mao guai	143
+赤瞳龙兽	chi tong long shou	142
+赤霞港	chi xia gang	141
+大虫	da chong	140
+地龙	di long	138
+滴血冥斧	di xue ming fu	139
+东川雪山	dong chuan xue shan	137
+毒蜘蛛	du zhi zhu	136
+遁地魍魉	dun di wang liang	135
+恶鬼	e gui	134
+酆都使	feng du shi	5
+凤栖岭	feng qi ling	133
+缚灵山魈	fu ling shan xiao	130
+腐尸精	fu shi jing	132
+腐岩蝎	fu yan xie	131
+蛊毒门弟子	gu du men di zi	129
+广目荒土	guang mu huang tu	128
+鬼镰使	gui lian shi	127
+鬼南瓜	gui nan gua	126
+鬼婆婆	gui po po	125
+果芫王妖	guo yuan wang yao	124
+海角狼蛛	hai jiao lang zhu	123
+海角天涯	hai jiao tian ya	122
+悍匪	han fei	120
+撼塔兽	han ta shou	121
+黑豺	hei chai	119
+黑熊兽妖	hei xiong shou yao	118
+吼山王	hou shan wang	117
+琥珀川	hu po chuan	4
+狐妖	hu yao	116
+化骨狂灵	hua gu kuang ling	115
+化血疯魔	hua xue feng mo	114
+幻海龙	huan hai long	113
+幻灵石妖	huan ling shi yao	112
+黄皮妖	huang pi yao	110
+荒野妖兽	huang ye yao shou	111
+火狐	huo hu	109
+火鹰	huo ying	108
+甲尸鬼	jia shi gui	107
+剑齿兽	jian chi shou	106
+焦毒王蝎	jiao du wang xie	105
+蛟龙滩	jiao long tan	1
+金甲螯	jin jia ao	103
+金甲妖	jin jia yao	104
+金角妖	jin jiao yao	102
+锦蒲林	jin pu lin	101
+荆棘沙漠	jing ji sha mo	100
+巨魃	ju ba	97
+巨蝙蝠	ju bian fu	98
+巨斧蛮人	ju fu man ren	99
+傀儡	kui lei	96
+昆仑峰	kun lun feng	95
+连波池	lian bo chi	94
+连波女	lian bo nv	93
+炼血死士	lian xue si shi	92
+炼妖台	lian yao tai	91
+林海雪原	lin hai xue yuan	90
+灵岳城	ling yue cheng	89
+龙象谷	long xiang gu	88
+蛮荒之地	man huang zhi di	87
+满月滩	man yue tan	86
+蒙樵山	meng qiao shan	85
+鸣凤坡	ming feng po	84
+冥府使	ming fu shi	7
+冥魂	ming hun	6
+墨攻	mo gong	82
+魔牛	mo niu	83
+千年树精	qian nian shu jing	80
+青龙	qing long	79
+青龙崖	qing long ya	78
+青冥毒蝎	qing ming du xie	77
+忍天	ren tian	76
+散元毒虫	san yuan du chong	75
+煞魂骨	sha hun gu	70
+沙漠血灵	sha mo xue ling	73
+沙漠阴灵	sha mo yin ling	72
+杀生族人	sha sheng zu ren	74
+沙石怪	sha shi guai	71
+山贼	shan zei	69
+神兽岭	shen shou ling	68
+食腐兽妖	shi fu shou yao	67
+噬人戈壁	shi ren ge bi	64
+噬人蝎	shi ren xie	63
+嗜血山妖	shi xue shan yao	65
+蚀元精	shi yuan jing	66
+树妖	shu yao	62
+霜狼	shuang lang	61
+朔风原	shuo feng yuan	60
+四剑鬼	si jian gui	59
+桃花妖	tao hua yao	57
+掏心凶兽	tao xin xiong shou	58
+天池谷	tian chi gu	56
+天岐湾	tian qi wan	52
+天岐子	tian qi zi	51
+天涯海角	tian ya hai jiao	55
+天涯鸟	tian ya niao	54
+天音谷	tian yin gu	53
+吞月巨兽	tun yue ju shou	50
+吞月山谷	tun yue shan gu	49
+卧龙峡	wo long xia	48
+无情谷	wu qing gu	47
+五通雪谷	wu tong xue gu	45
+无望沙漠	wu wang sha mo	46
+西风原	xi feng yuan	44
+西裕州	xi yu zhou	43
+啸天	xiao tian	42
+邪龙	xie long	41
+邪咒	xie zhou	40
+凶灵	xiong ling	39
+凶鸦	xiong ya	38
+凶咒	xiong zhou	37
+玄蜂	xuan feng	36
+玄火教弟子	xuan huo jiao di zi	35
+玄火魔女	xuan huo mo nv	34
+雪雕	xue diao	33
+血蜂	xue feng	29
+血风兽妖	xue feng shou yao	28
+雪谷妖弓	xue gu yao gong	32
+雪灵魔弓	xue ling mo gong	31
+血煞凶厉	xue sha xiong li	27
+雪山飞狐	xue shan fei hu	30
+血尸鬼	xue shi gui	26
+血蝎	xue xie	25
+血咒	xue zhou	24
+巡天魑魅	xun tian chi mei	23
+胭脂魔狼	yan zhi mo lang	3
+妖姬	yao ji	22
+夜耕尸	ye geng shi	21
+阴沉石妖	yin chen shi yao	20
+鹦鹉洲	ying wu zhou	2
+玉阳峰	yu yang feng	19
+玉腰蜂	yu yao feng	18
+怨灵	yuan ling	17
+葬日山谷	zang ri shan gu	16
+葬妖血池	zang yao xue chi	15
+凿齿	zao chi	14
+沼泽巨龙	zhao ze ju long	13
+震山妖	zhen shan yao	12
+重明鸟	zhong ming niao	11
+咒怨	zhou yuan	10
+猪妖	zhu yao	9
+棕熊	zong xiong	8

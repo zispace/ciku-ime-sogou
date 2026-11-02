@@ -1,0 +1,82 @@
+# 词库名称: 古代刑法与罪行分论词库
+# 词库分类: 其他
+# 词库描述: 古代刑法与罪行分论词库
+# 词条样例: 谋大逆、谋叛、不孝、故纵、受人财为请求
+# 解析词数: 75
+# 解析异常: 0
+
+不道	bu dao	70
+不睦	bu mu	67
+不孝	bu xiao	68
+不义	bu yi	66
+不应得为	bu ying de wei	10
+不直	bu zhi	7
+采生折割人	cai sheng zhe ge ren	32
+持质	chi zhi	38
+触讳	chu hui	58
+出入人罪	chu ru ren zui	6
+大不敬	da bu jing	69
+贷所监临财物	dai suo jian lin cai wu	51
+盗窃	dao qie	39
+盗伤	dao shang	37
+斗杀	dou sha	18
+阿党	e dang	9
+恶逆	e ni	71
+乏军兴	fa jun xing	42
+犯跸	fan bi	63
+犯夜	fan ye	12
+诽谤	fei bang	15
+废格诏令	fei ge zhao ling	62
+腹诽	fu fei	8
+干名犯义	gan ming fan yi	16
+告不审	gao bu shen	27
+故出	gu chu	2
+故入	gu ru	3
+故纵	gu zong	64
+奸非	jian fei	11
+监守自盗	jian shou zi dao	36
+矫诏	jiao zhao	14
+矫制	jiao zhi	13
+恐吓取财	kong he qu cai	33
+六脏	liu zang	35
+谋大逆	mou da ni	73
+谋反	mou fan	74
+谋叛	mou pan	72
+谋杀	mou sha	21
+内乱	nei luan	65
+匿产	ni chan	47
+七杀	qi sha	22
+强盗	qiang dao	40
+擅发兵	shan fa bing	43
+失出	shi chu	4
+十恶	shi e	75
+事后受财	shi hou shou cai	55
+失入	shi ru	5
+受人财为请求	shou ren cai wei qing qiu	57
+受所监临财物	shou suo jian lin cai wu	53
+受制忘误	shou zhi wang wu	59
+署官过限	shu guan guo xian	60
+私有禁兵器	si you jin bing qi	54
+田畴荒芜	tian chou huang wu	45
+投匿名书	tou ni ming shu	23
+脱漏产口	tuo lou chan kou	46
+窝主	wo zhu	30
+诬告	wu gao	28
+戏杀	xi sha	17
+挟势气索	xie shi qi suo	49
+行滥短狭	xing lan duan xia	48
+妖言	yao yan	29
+页举非其人	ye ju fei qi ren	61
+谒杀	ye sha	20
+役使所监临	yi shi suo jian lin	50
+因使受送馈	yin shi shou song kui	52
+有事以财行求	you shi yi cai xing qiu	56
+栽赃	zai zang	31
+造畜蛊毒	zao chu gu du	34
+贼	zei	41
+贼杀	zei sha	19
+占田过限	zhan tian guo xian	44
+知而不纠	zhi er bu jiu	25
+知而不举劾	zhi er bu ju he	26
+知情藏匿罪人	zhi qing cang ni zui ren	24
+纵囚	zong qiu	1

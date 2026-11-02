@@ -1,0 +1,62 @@
+# 词库名称: 网游-中华龙塔
+# 词库分类: 其它
+# 词库描述: 《中华龙塔》是嬉戏族自主研发的3D角色扮演网游 更多《中华龙塔》信息请浏览 http://xin.766.com/
+# 词条样例: 金刚、挑衅、灵魂震裂、刺杀精通、影月姿态、冲锋姿态
+# 解析词数: 55
+# 解析异常: 0
+
+暴风姿态	bao feng zi tai	1
+标记	biao ji	8
+冰冻箭	bing dong jian	15
+冲锋斩	chong feng zhan	37
+冲锋姿态	chong feng zi tai	38
+冲击波	chong ji bo	31
+杵击	chu ji	36
+刺杀精通	ci sha jing tong	41
+大雅	da ya	22
+导引箭	dao yin jian	6
+凋零波	diao ling bo	32
+遁天	dun tian	16
+二连矢	er lian shi	7
+风刃	feng ren	12
+风羽	feng yu	53
+风羽之力	feng yu zhi li	9
+固本	gu ben	35
+鬼煞	gui sha	55
+鬼煞之力	gui sha zhi li	49
+鬼影	gui ying	42
+化魂	hua hun	11
+恢复	hui fu	25
+技能	ji neng	50
+箭矢精确	jian shi jing que	3
+箭雨	jian yu	4
+金刚	jin gang	54
+金刚诀	jin gang jue	30
+金刚怒吼	jin gang nu hou	28
+金刚破	jin gang po	29
+金刚之力	jin gang zhi li	39
+雷电术	lei dian shu	13
+灵魂附着	ling hun fu zhuo	44
+灵魂震裂	ling hun zhen lie	43
+灵魔姿态	ling mo zi tai	10
+灵士	ling shi	52
+灵士之力	ling shi zhi li	17
+螺旋斩	luo xuan zhan	33
+培元	pei yuan	34
+煞影	sha ying	46
+神之守护	shen zhi shou hu	21
+神之威怒	shen zhi wei nu	20
+圣魔姿态	sheng mo zi tai	27
+挑衅	tiao xin	45
+巫祝	wu zhu	51
+巫祝之力	wu zhu zhi li	26
+小雅	xiao ya	23
+玄舞之刃	xuan wu zhi ren	24
+血影	xue ying	47
+炎焚	yan fen	14
+隐匿姿态	yin ni zi tai	48
+鹰眼术	ying yan shu	5
+影月姿态	ying yue zi tai	40
+优雅姿态	you ya zi tai	18
+乐器熟练	yue qi shou lian	19
+震荡射击	zhen dang she ji	2

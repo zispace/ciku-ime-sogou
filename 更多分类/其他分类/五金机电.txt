@@ -1,0 +1,2433 @@
+# 词库名称: 五金机电
+# 词库分类: 其他
+# 词库描述: 五金
+# 词条样例: 活络扳手、开口扳手、花形扳手、棘轮扳手、套筒扳手、套筒组套
+# 解析词数: 2426
+# 解析异常: 0
+
+艾尔曼冷干机	ai er man leng gan ji	131
+安防配件	an fang pei jian	176
+安惠绳网	an hui sheng wang	31
+按钮	an niu	1824
+安全报警灯	an quan bao jing deng	252
+安全标示指向牌	an quan biao shi zhi xiang pai	253
+安全带	an quan dai	200
+安全阀	an quan fa	1989
+安全帽	an quan mao	237
+安全器材	an quan qi cai	169
+安全绳	an quan sheng	171
+安全绳绝缘绳	an quan sheng jue yuan sheng	1616
+安全眼镜	an quan yan jing	233
+安装锤	an zhuang chui	2391
+安装式电测表	an zhuang shi dian ce biao	1797
+凹半圆铣刀	ao ban yuan xi dao	957
+八角锤	ba jiao chui	2393
+巴索打磨机	ba suo da mo ji	152
+百分比较仪	bai fen bi jiao yi	1053
+百分表	bai fen biao	1070
+百事高喷漆枪	bai shi gao pen qi qiang	144
+白塑料管	bai su liao guan	507
+摆线针轮减速机	bai xian zhen lun jian su ji	556
+百叶轮	bai ye lun	1106
+半电动堆高车	ban dian dong dui gao che	443
+办公耗材礼品	ban gong hao cai li pin	75
+板厚千分尺	ban hou qian fen chi	1043
+钣金衬铁	ban jin chen tie	2211
+钣金锤	ban jin chui	2212
+钣金修复机系列	ban jin xiu fu ji xi lie	1204
+半径规	ban jing gui	976
+半面罩	ban mian zhao	228
+板式平焊法兰	ban shi ping han fa lan	373
+半圆键铣刀	ban yuan jian xi dao	959
+搬运包装附件及配件	ban yun bao zhuang fu jian ji pei jian	420
+搬运小坦克	ban yun xiao tan ke	436
+磅秤	bang cheng	410
+刨边机双面刨	bao bian ji shuang mian bao	631
+保护剂	bao hu ji	1220
+报警装置	bao jing zhuang zhi	178
+刨锯机	bao ju ji	616
+包窟	bao ku	1713
+保起千斤顶	bao qi qian jin ding	20
+刨墙机系列	bao qiang ji xi lie	2109
+刨砂机	bao sha ji	645
+保温板	bao wen ban	320
+保温管	bao wen guan	322
+保温棉	bao wen mian	321
+保险丝管	bao xian si guan	1709
+刨削机械	bao xue ji xie	629
+刨子	bao zi	2310
+背负式吹风机系列	bei fu shi chui feng ji xi lie	668
+背负式喷雾器	bei fu shi pen wu qi	673
+背负式吸尘器	bei fu shi xi chen qi	1271
+背挂板	bei gua ban	1185
+北气螺杆机	bei qi luo gan ji	27
+杯型砂轮	bei xing sha lun	1102
+壁厚千分尺	bi hou qian fen chi	1042
+避雷装置	bi lei zhuang zhi	177
+笔式打磨机	bi shi da mo ji	2102
+笔形气缸	bi xing qi gang	2033
+变频电机	bian pin dian ji	564
+变频器系列	bian pin qi xi lie	1779
+便携式表面粗糙度测量仪	bian xie shi biao mian cu cao du ce liang yi	864
+便携式三坐标测量机	bian xie shi san zuo biao ce liang ji	851
+便携式硬度计	bian xie shi ying du ji	837
+变形千分尺	bian xing qian fen chi	1029
+变压器	bian ya qi	1850
+变压器高压包工频变压器	bian ya qi gao ya bao gong pin bian ya qi	1389
+变压器用铜铝线夹	bian ya qi yong tong lv xian jia	1769
+变压器用铜线夹	bian ya qi yong tong xian jia	1768
+表类测量仪	biao lei ce liang yi	847
+表面粗糙度测量仪	biao mian cu cao du ce liang yi	865
+表面轮廓测量仪	biao mian lun kuo ce liang yi	867
+表面形状测量仪	biao mian xing zhuang ce liang yi	866
+表盘式扭力扳手	biao pan shi niu li ban shou	2332
+标准尺	biao zhun chi	993
+标准筛	biao zhun shai	1912
+标准铜球阀	biao zhun tong qiu fa	1991
+宾马系列	bin ma xi lie	157
+并沟线夹	bing gou xian jia	1746
+丙烷减压表	bing wan jian ya biao	1444
+玻璃胶系列	bo li jiao xi lie	498
+玻璃开孔器	bo li kai kong qi	784
+玻璃磨片	bo li mo pian	1082
+玻璃切片	bo li qie pian	1083
+玻璃吸盘	bo li xi pan	2346
+剥线钳	bo xian qian	2377
+步步紧	bu bu jin	270
+不带顶防酸有机面罩	bu dai ding fang suan you ji mian zhao	196
+步距规	bu ju gui	1021
+不可剥离外半导电层剥皮器	bu ke bo li wai ban dao dian ceng bao pi qi	1674
+布绳	bu sheng	2306
+布氏硬度计	bu shi ying du ji	838
+补胎机系列	bu tai ji xi lie	1261
+不锈钢材料	bu xiu gang cai liao	1409
+不锈钢轮	bu xiu gang lun	428
+不锈钢泡沫桶	bu xiu gang pao mo tong	1268
+不锈钢球阀	bu xiu gang qiu fa	1984
+不锈钢伸缩围栏	bu xiu gang shen suo wei lan	1626
+不锈钢丝网	bu xiu gang si wang	363
+不锈钢梯	bu xiu gang ti	397
+参数分析仪	can shu fen xi yi	1529
+草帽	cao mao	235
+草坪灯	cao ping deng	1581
+草坪机系列	cao ping ji xi lie	669
+槽型母线固定金具	cao xing mu xian gu ding jin ju	1731
+槽型母线间隔垫	cao xing mu xian jian ge dian	1730
+测电笔	ce dian bi	2230
+测高仪量块测量仪	ce gao yi liang kuai ce liang yi	850
+测功机	ce gong ji	1249
+测厚规	ce hou gui	1057
+测量仪器三脚架	ce liang yi qi san jiao jia	1476
+测亩仪	ce mu yi	1478
+测试仪	ce shi yi	1239
+测微头螺纹千分尺	ce wei tou luo wen qian fen chi	1048
+测温仪	ce wen yi	1237
+插入式振动器	cha ru shi zhen dong qi	1124
+插头	cha tou	1792
+插销	cha xiao	332
+差压表	cha ya biao	1491
+插座	cha zuo	1793
+拆胎机系列	chai tai ji xi lie	1257
+柴油冲击夯	chai you chong ji hang	1130
+柴油动力	chai you dong li	1366
+柴油发电机组	chai you fa dian ji zu	1376
+柴油高压水泵机组	chai you gao ya shui beng ji zu	1370
+柴油机油	chai you ji you	485
+柴油路面切割机	chai you lu mian qie ge ji	1136
+柴油抹光机	chai you mo guang ji	1116
+柴油平板夯	chai you ping ban hang	1129
+柴油自吸水泵机组	chai you zi xi shui beng ji zu	1371
+超低温手套	chao di wen shou tao	209
+朝美口罩	chao mei kou zhao	79
+朝美日化	chao mei ri hua	78
+超声波流量计	chao sheng bo liu liang ji	1504
+超威锤具	chao wei chui ju	28
+车削工具系统	che xiao gong ju xi tong	874
+车用齿轮油	che yong chi lun you	484
+车载吸尘器	che zai xi chen qi	1277
+辰力起重	chen li qi zhong	22
+沉头螺丝	chen tou luo si	292
+成型加工液	cheng xing jia gong ye	462
+称重传感器	cheng zhong chuan gan qi	1464
+尺规	chi gui	2364
+齿接机	chi jie ji	583
+齿廓螺旋线测量仪	chi kuo luo xuan xian ce liang yi	860
+齿轮	chi lun	1311
+齿轮泵	chi lun beng	525
+齿轮测量中心	chi lun ce liang zhong xin	861
+齿轮滚刀	chi lun gun dao	896
+齿轮减速机	chi lun jian su ji	559
+齿轮径向跳动测量仪	chi lun jing xiang tiao dong ce liang yi	858
+齿轮式剪切钳	chi lun shi jian qie qian	1678
+齿轮双面啮合综合检查仪	chi lun shuang mian nie he zong he jian cha yi	859
+齿轮油	chi lun you	479
+齿轮油泵系列	chi lun you beng xi lie	1340
+充氮机	chong dan ji	1208
+充电式冲击扳手	chong dian shi chong ji ban shou	2140
+充电式冲击螺丝批	chong dian shi chong ji luo si pi	2139
+充电式冲击钻	chong dian shi chong ji zuan	2138
+充电式吹风机	chong dian shi chui feng ji	2137
+充电式锤钻	chong dian shi chui zuan	2136
+充电式打胶枪	chong dian shi da jiao qiang	2117
+充电式带锯	chong dian shi dai ju	2135
+充电式刀具磨光机	chong dian shi dao ju mo guang ji	2134
+充电式电刨	chong dian shi dian bao	2132
+充电式电剪	chong dian shi dian jian	2133
+充电式电链锯	chong dian shi dian lian ju	2130
+充电式电圆锯	chong dian shi dian yuan ju	2131
+充电式电钻	chong dian shi dian zuan	2129
+充电式工作灯	chong dian shi gong zuo deng	1543
+充电式角磨机	chong dian shi jiao mo ji	2128
+充电式角向电钻	chong dian shi jiao xiang dian zuan	2127
+充电式捆扎机	chong dian shi kun za ji	2118
+充电式螺杆剪	chong dian shi luo gan jian	2119
+充电式螺丝批	chong dian shi luo si pi	2126
+充电式切割机	chong dian shi qie ge ji	2125
+充电式曲线锯	chong dian shi qu xian ju	2124
+充电式手持电筒	chong dian shi shou chi dian tong	2120
+充电式手电筒	chong dian shi shou dian tong	1542
+充电式往复锯	chong dian shi wang fu ju	2123
+充电式吸尘机	chong dian shi xi chen ji	2122
+充电式吸尘器	chong dian shi xi chen qi	1276
+充电式压接钳	chong dian shi ya jie qian	2116
+充电式直磨机	chong dian shi zhi mo ji	2121
+充电头灯	chong dian tou deng	1541
+充氟机	chong fu ji	1207
+冲击式破碎机	chong ji shi po sui ji	1923
+冲击式气动螺丝批	chong ji shi qi dong luo si pi	2080
+冲击钻	chong ji zuan	2206
+充气机	chong qi ji	1209
+冲洗油	chong xi you	478
+抽屉带柜工具车	chou ti dai gui gong ju che	1200
+抽屉分隔板	chou ti fen ge ban	1192
+抽屉工具车	chou ti gong ju che	1201
+抽芯铆钉	chou xin mao ding	279
+抽油泵螺纹量规	chou you beng luo wen liang gui	1005
+抽油杆量规	chou you gan liang gui	1006
+抽注油机	chou zhu you ji	1213
+除尘机械	chu chen ji xie	624
+出口铜接线管	chu kou tong jie xian guan	1758
+除水器系列	chu shui qi xi lie	1938
+除锈剂系列	chu xiu ji xi lie	487
+传动带	chuan dong dai	1324
+传动链	chuan dong lian	1306
+传动轮	chuan dong lun	1309
+传动轴	chuan dong zhou	1310
+传感器配件	chuan gan qi pei jian	1462
+穿心螺丝批	chuan xin luo si pi	2400
+窗锁	chuang suo	404
+吹尘枪系列	chui chen qiang xi lie	2047
+吹风机	chui feng ji	2161
+吹干机	chui gan ji	1272
+锤击扳手	chui ji ban shou	2420
+锤式破碎机	chui shi po sui ji	1928
+垂准仪	chui zhun yi	1480
+春动发电机水泵	chun dong fa dian ji shui beng	114
+春动农机直发	chun dong nong ji zhi fa	38
+磁滚筒	ci gun tong	1903
+磁力泵	ci li beng	527
+磁力钻	ci li zuan	2185
+瓷瓶	ci ping	1715
+磁选机	ci xuan ji	1902
+磁座钻系列	ci zuo zuan xi lie	1355
+淬火油	cui huo you	461
+寸无尘锯	cun wu chen ju	2154
+锉刀	cuo dao	2352
+搓丝板平板牙	cuo si ban ping ban ya	924
+打包带	da bao dai	422
+打包扣	da bao kou	421
+达达切墙机	da da qie qiang ji	148
+大环钉枪	da huan ding qiang	143
+大力钳	da li qian	2372
+大理石钻头	da li shi zuan tou	778
+大梁校正仪	da liang jiao zheng yi	1205
+打气量压表	da qi liang ya biao	2078
+大润紧固件	da run jin gu jian	10
+大型开墙切割机	da xing kai qiang qie ge ji	1345
+打药车机	da yao che ji	672
+带表高度卡尺	dai biao gao du ka chi	1073
+带表卡尺	dai biao ka chi	1075
+带表内卡规	dai biao nei ka gui	1063
+带表深度卡尺	dai biao shen du ka chi	1074
+带表外卡规	dai biao wai ka gui	1062
+带表万能角度尺	dai biao wan neng jiao du chi	987
+带表直角尺	dai biao zhi jiao chi	989
+带电装卸线夹	dai dian zhuang xie xian jia	1771
+带顶防酸有机面罩	dai ding fang suan you ji mian zhao	197
+带颈承插焊法兰	dai jing cheng cha han fa lan	375
+带颈平焊法兰	dai jing ping han fa lan	376
+带锯机	dai ju ji	618
+带锯条	dai ju tiao	885
+带盘螺母	dai pan luo mu	302
+带盘自锁螺母	dai pan zi suo luo mu	303
+带式输送机	dai shi shu song ji	1330
+带线插座	dai xian cha zuo	1606
+带线电缆线盘	dai xian dian lan xian pan	1612
+单板剪切机	dan ban jian qie ji	577
+单缸柴油机	dan gang chai you ji	1372
+单肩尼龙工具包	dan jian ni long gong ju bao	1172
+单角铣刀	dan jiao xi dao	963
+单梁吊机	dan liang diao ji	716
+单面胶带	dan mian jiao dai	491
+单面平晶	dan mian ping jing	1017
+单面压刨	dan mian ya bao	620
+单排钻	dan pai zuan	657
+单片锯	dan pian ju	614
+单头不全形塞规	dan tou bu quan xing sai gui	1001
+单相插头	dan xiang cha tou	1610
+单相大马力电容起动异步电动机	dan xiang da ma li dian rong qi dong yi bu dian dong ji	571
+单相电动扳手电动扳手	dan xiang dian dong ban shou dian dong ban shou	2149
+单相双值电容异步电动机	dan xiang shuang zhi dian rong yi bu dian dong ji	572
+单轴铣	dan zhou xi	605
+单轴钻孔机	dan zhou zuan kong ji	656
+单组合式表面粗糙度比较样块	dan zu he shi biao mian cu cao du bi jiao yang kuai	980
+挡边输送带	dang bian shu song dai	1319
+导光板	dao guang ban	1557
+导轨油	dao gui you	477
+倒角刀	dao jiao dao	808
+倒角机	dao jiao ji	2186
+刀具仿型机	dao ju fang xing ji	622
+刀具研磨机	dao ju yan mo ji	627
+刀开关	dao kai guan	1814
+刀口形直角尺	dao kou xing zhi jiao chi	995
+刀口直尺	dao kou zhi chi	994
+刀片	dao pian	880
+倒顺开关	dao shun kai guan	1821
+导线外层铝股剥切器	dao xian wai ceng lv gu bo qie qi	1677
+刀闸阀	dao zha fa	385
+德东电机	de dong dian ji	94
+德东风机	de dong feng ji	99
+德杰撬棍	de jie qiao gun	29
+得力办公	de li ban gong	30
+得力工具	de li gong ju	73
+灯带	deng dai	1593
+登高板	deng gao ban	1631
+灯鼓	deng gu	1158
+灯具控制器	deng ju kong zhi qi	1563
+灯具散热器	deng ju san re qi	1556
+灯具透镜	deng ju tou jing	1559
+等离子隔枪配件	deng li zi ge qiang pei jian	1403
+等离子切割机配件整板	deng li zi qie ge ji pei jian zheng ban	1396
+登山绳	deng shan sheng	174
+灯头	deng tou	1704
+灯罩	deng zhao	1560
+灯珠	deng zhu	1555
+地规	di gui	977
+低合金材料	di he jin cai liao	1413
+地漏	di lou	343
+迪尼玛牵引绳	di ni ma qian yin sheng	1648
+底漆砂光机	di qi sha guang ji	638
+砥石片	di shi pian	1088
+地吸	di xi	328
+低压开关柜	di ya kai guan gui	1859
+低噪声中压风机	di zao sheng zhong ya feng ji	691
+地钻	di zuan	679
+电棒	dian bang	183
+电刨	dian bao	2184
+电笔	dian bi	2397
+电池式磁性工作灯	dian chi shi ci xing gong zuo deng	1540
+电池式三角架工作灯	dian chi shi san jiao jia gong zuo deng	1539
+电池式手电筒	dian chi shi shou dian tong	1538
+电池式头灯	dian chi shi tou deng	1537
+电冲剪	dian chong jian	2195
+电锤系列	dian chui xi lie	2160
+电锤凿子	dian chui zao zi	794
+电磁除铁器	dian ci chu tie qi	1898
+电磁阀气压开关	dian ci fa qi ya kai guan	1395
+电磁阀线圈	dian ci fa xian quan	2040
+电磁流量计	dian ci liu liang ji	1501
+电磁调速单相立式电动机	dian ci tiao su dan xiang li shi dian dong ji	574
+电磁调速单相卧立式电动机	dian ci tiao su dan xiang wo li shi dian dong ji	573
+电磁调速单相卧式电动机	dian ci tiao su dan xiang wo shi dian dong ji	575
+电磁调速电机系列	dian ci tiao su dian ji xi lie	560
+电磁铁	dian ci tie	1786
+电笛电铃	dian di dian ling	1784
+电动冲击扳手	dian dong chong ji ban shou	2165
+电动冲击夯	dian dong chong ji hang	1135
+电动冲击螺丝批	dian dong chong ji luo si pi	2164
+电动打包机	dian dong da bao ji	434
+电动工具附件及配件	dian dong gong ju fu jian ji pei jian	2108
+电动滚筒	dian dong gun tong	1300
+电动葫芦	dian dong hu lu	727
+电动黄油机	dian dong huang you ji	1264
+电动机保护器	dian dong ji bao hu qi	1828
+电动机控制器	dian dong ji kong zhi qi	1827
+电动机起动器	dian dong ji qi dong qi	1829
+电动搅拌机	dian dong jiao ban ji	2205
+电动拉铆枪系列	dian dong la mao qiang xi lie	2141
+电动路面切割机	dian dong lu mian qie ge ji	1138
+电动抹光机	dian dong mo guang ji	1118
+电动平板夯	dian dong ping ban hang	1133
+电动润滑辅助设备	dian dong run hua fu zhu she bei	451
+电动蛙式夯	dian dong wa shi hang	1134
+电动油抽	dian dong you chou	1342
+电感测头	dian gan ce tou	832
+电感测微仪	dian gan ce wei yi	843
+电感传感器	dian gan chuan gan qi	835
+电感器	dian gan qi	1536
+电镐	dian gao	2204
+电稿系列	dian gao xi lie	2159
+电工胶带	dian gong jiao dai	1701
+电鼓	dian gu	1156
+电焊机开关	dian han ji kai guan	1817
+点焊机系列	dian han ji xi lie	1436
+电焊钳系列	dian han qian xi lie	1430
+电焊台	dian han tai	2250
+电火花油	dian huo hua you	460
+电机减速机附件及配件	dian ji jian su ji fu jian ji pei jian	555
+电剪刀	dian jian dao	2194
+电解电容	dian jie dian rong	1547
+电警棍	dian jing gun	185
+电抗器	dian kang qi	1848
+电抗引弧线圈电感	dian kang yin hu xian quan dian gan	1381
+电缆放线拖车	dian lan fang xian tuo che	1637
+电缆剪切	dian lan jian qie	2218
+电缆绝缘层剥除器	dian lan jue yuan ceng bo chu qi	1673
+电缆输送机	dian lan shu song ji	1667
+电缆压着	dian lan ya zhe	2217
+电烙铁	dian lao tie	2249
+电烙铁焊锡丝	dian lao tie han xi si	2343
+电力保护继电器	dian li bao hu ji dian qi	1830
+电链锯类	dian lian ju lei	2178
+电链锯系列	dian lian ju xi lie	2152
+电流表	dian liu biao	1511
+电流互感器	dian liu hu gan qi	1811
+电路检修工具	dian lu jian xiu gong ju	2279
+电磨	dian mo	2174
+电脑连接线	dian nao lian jie xian	1863
+电能表	dian neng biao	1798
+电批电源	dian pi dian yuan	2142
+电批头	dian pi tou	1969
+电瓶充电器系列	dian ping chong dian qi xi lie	1202
+电器绝缘油	dian qi jue yuan you	476
+电桥	dian qiao	1526
+电容	dian rong	1552
+电容器	dian rong qi	1805
+电视分配器	dian shi fen pei qi	1790
+电位差计	dian wei cha ji	1528
+电位器	dian wei qi	1393
+碘钨灯	dian wu deng	1604
+碘钨灯架	dian wu deng jia	1603
+电线电缆剥除钳	dian xian dian lan bo chu qian	1672
+电讯接头压接钳	dian xun jie tou ya jie qian	2232
+电压表	dian ya biao	1512
+电压电流传感器	dian ya dian liu chuan gan qi	1471
+电涌保护器	dian yong bao hu qi	1843
+电圆锯	dian yuan ju	2183
+电子扁嘴钳	dian zi bian zui qian	2242
+电子秤	dian zi cheng	411
+电子钢丝钳	dian zi gang si qian	2245
+电子尖嘴钳	dian zi jian zui qian	2244
+电子卡规	dian zi ka gui	841
+电子排水器	dian zi pai shui qi	1974
+电子塞规	dian zi sai gui	842
+电子数显百分表	dian zi shu xian bai fen biao	1061
+电子数显壁厚千分尺	dian zi shu xian bi hou qian fen chi	1031
+电子数显测厚规	dian zi shu xian ce hou gui	1056
+电子数显公法线千分尺	dian zi shu xian gong fa xian qian fen chi	1034
+电子数显尖头千分尺	dian zi shu xian jian tou qian fen chi	1033
+电子数显内卡规	dian zi shu xian nei ka gui	1059
+电子数显千分表	dian zi shu xian qian fen biao	1060
+电子数显三爪内径千分尺	dian zi shu xian san zhao nei jing qian fen chi	1030
+电子数显外径千分尺	dian zi shu xian wai jing qian fen chi	1035
+电子数显外卡规	dian zi shu xian wai ka gui	1058
+电子数显线径千分尺	dian zi shu xian xian jing qian fen chi	1032
+电子水平仪	dian zi shui ping yi	984
+电子弯嘴钳	dian zi wan zui qian	2243
+电子斜嘴钳	dian zi xie zui qian	2241
+电子圆嘴钳	dian zi yuan zui qian	2240
+电子针嘴钳	dian zi zhen zui qian	2239
+电子柱测微仪	dian zi zhu ce wei yi	846
+电阻	dian zu	1551
+电阻器	dian zu qi	1534
+电阻箱	dian zu xiang	1522
+吊秤系列	diao cheng xi lie	747
+吊带	diao dai	739
+吊顶神器	diao ding shen qi	1882
+吊钩	diao gou	737
+吊环	diao huan	736
+雕刻机	diao ke ji	2176
+吊磨台磨	diao mo tai mo	2143
+吊装带	diao zhuang dai	202
+蝶阀	die fa	393
+蝶形螺母	die xing luo mu	305
+蝶形螺栓	die xing luo shuan	310
+丁腈手套	ding jing shou tao	216
+钉扣机	ding kou ji	1303
+定位仪	ding wei yi	1245
+东科锂电	dong ke li dian	155
+动力检修工具	dong li jian xiu gong ju	2277
+动力喷雾器	dong li pen wu qi	670
+动力箱	dong li xiang	1782
+动平衡机系列	dong ping heng ji xi lie	1251
+度斜角刀	du xie jiao dao	810
+镀锌管	du xin guan	352
+镀锌管管件	du xin guan guan jian	339
+镀锌螺母	du xin luo mu	306
+镀锌外六角螺栓	du xin wai liu jiao luo shuan	313
+堵油铝铜连接管	du you lv tong lian jie guan	1759
+断线钳	duan xian qian	2373
+断相与欠压相序保护继电器	duan xiang yu qian ya xiang xu bao hu ji dian qi	1836
+端子台压接钳	duan zi tai ya jie qian	2231
+端子压接钳套装	duan zi ya jie qian tao zhuang	2238
+堆焊材料	dui han cai liao	1415
+对焊法兰	dui han fa lan	377
+对焊环板式松套法兰	dui han huan ban shi song tao fa lan	372
+对焊环带紧松套法兰	dui han huan dai jin song tao fa lan	374
+对焊机系列	dui han ji xi lie	1435
+对焊夹具系列	dui han jia ju xi lie	1428
+对讲机系列	dui jiang ji xi lie	1459
+多功能喷涂机	duo gong neng pen tu ji	2111
+多功能切割打磨机	duo gong neng qie ge da mo ji	2166
+多功能收放线车	duo gong neng shou fang xian che	1668
+多排钻	duo pai zuan	658
+多片锯	duo pian ju	610
+多头钻	duo tou zuan	659
+多轴车积砂光机	duo zhou che ji sha guang ji	643
+多轴铣	duo zhou xi	599
+多轴钻孔机	duo zhou zuan kong ji	655
+颚式破碎机	e shi po sui ji	1929
+二次搅拌机	er ci jiao ban ji	1149
+二弧指甲刀	er hu zhi jia dao	814
+二极管	er ji guan	1533
+二极管稳压管	er ji guan wen ya guan	1388
+耳塞	er sai	225
+二氧化碳减压表	er yang hua tan jian ya biao	1441
+发电设备附件及配件	fa dian she bei fu jian ji pei jian	1364
+发动机吊车系列	fa dong ji diao che xi lie	1203
+发动机检修工具	fa dong ji jian xiu gong ju	2281
+发焊两用机	fa han liang yong ji	1378
+法兰垫	fa lan dian	342
+法兰盖	fa lan gai	369
+法兰截止阀	fa lan jie zhi fa	391
+法兰闸阀	fa lan zha fa	384
+发泡枪	fa pao qiang	2314
+翻板机	fan ban ji	580
+翻边环板式松套法兰	fan bian huan ban shi song tao fa lan	370
+帆布手套	fan bu shou tao	208
+翻盖安全帽式面罩	fan gai an quan mao shi mian zhao	190
+反光杯	fan guang bei	1558
+反光背心	fan guang bei xin	219
+泛光灯	fan guang deng	1586
+反击式破碎机	fan ji shi po sui ji	1924
+反弹镊子	fan tan nie zi	2246
+防爆钣金类	fang bao ban jin lei	2284
+防爆扳手组套	fang bao ban shou zu tao	2302
+防爆冲凿类	fang bao chong zao lei	2287
+防爆锤类	fang bao chui lei	2288
+防爆单开口扳手	fang bao dan kai kou ban shou	2299
+防爆单梅花扳手	fang bao dan mei hua ban shou	2296
+防爆刀剪类	fang bao dao jian lei	2286
+防爆灯	fang bao deng	1580
+防爆灯具	fang bao deng ju	1803
+防爆电机	fang bao dian ji	567
+防爆电器	fang bao dian qi	1802
+防爆阀门扳手	fang bao fa men ban shou	2292
+防爆工具组套	fang bao gong ju zu tao	2305
+防爆勾扳手	fang bao gou ban shou	2294
+防爆管道工具	fang bao guan dao gong ju	2285
+防爆管件	fang bao guan jian	1800
+防爆活扳手	fang bao huo ban shou	2301
+防爆开桶扳手	fang bao kai tong ban shou	2293
+防爆两用扳手	fang bao liang yong ban shou	2300
+防爆螺丝批及批头	fang bao luo si pi ji pi tou	2290
+防爆内六角扳手	fang bao nei liu jiao ban shou	2295
+防爆钳类	fang bao qian lei	2289
+防爆双开口扳手	fang bao shuang kai kou ban shou	2298
+防爆双梅花扳手	fang bao shuang mei hua ban shou	2297
+防爆套筒扳手	fang bao tao tong ban shou	2303
+防爆套筒及旋具头	fang bao tao tong ji xuan ju tou	2304
+防爆异形扳手	fang bao yi xing ban shou	2291
+方柄电锤钻	fang bing dian chui zuan	799
+防尘服	fang chen fu	220
+防穿刺鞋	fang chuan ci xie	203
+放大镜灯	fang da jing deng	2228
+防盗门铃	fang dao men ling	181
+防盗门锁	fang dao men suo	408
+防冻液	fang dong ye	1224
+防冻液类	fang dong ye lei	483
+防割手套	fang ge shou tao	212
+防护服	fang hu fu	242
+防化服	fang hua fu	243
+防滑镊子	fang hua nie zi	2247
+防化手套	fang hua shou tao	214
+防静电服	fang jing dian fu	223
+防静电工具	fang jing dian gong ju	2251
+防静电手套	fang jing dian shou tao	213
+防静电鞋	fang jing dian xie	204
+访客眼镜	fang ke yan jing	232
+防狼喷	fang lang pen	182
+防狼用品	fang lang yong pin	186
+放料阀	fang liao fa	394
+防身喷雾器	fang shen pen wu qi	184
+防水型接线端子	fang shui xing jie xian duan zi	1761
+放线滑车	fang xian hua che	1645
+放线架	fang xian jia	1638
+仿型砂光机	fang xing sha guang ji	644
+方形外转子电机轴流风机	fang xing wai zhuan zi dian ji zhou liu feng ji	695
+仿型铣	fang xing xi	595
+防振锤	fang zhen chui	1734
+纺织原料修补胶	fang zhi yuan liao xiu bu jiao	1284
+防撞帽	fang zhuang mao	234
+飞机型开孔器	fei ji xing kai kong qi	772
+非密封管螺纹量规	fei mi feng guan luo wen liang gui	1011
+粉尘防爆	fen chen fang bao	1799
+分级机	fen ji ji	1885
+分离球头拆装工具	fen li qiu tou chai zhuang gong ju	2273
+分流器霍尔互感器	fen liu qi huo er hu gan qi	1385
+分马力单相异步电动机	fen ma li dan xiang yi bu dian dong ji	570
+分马力三相电机	fen ma li san xiang dian ji	569
+分切机	fen qie ji	589
+分散液	fen san ye	481
+粉碎机	fen sui ji	588
+分体式千斤顶	fen ti shi qian jin ding	711
+分析仪	fen xi yi	1247
+缝包机系列	feng bao ji xi lie	432
+封闭式安全围栏安全围网	feng bi shi an quan wei lan an quan wei wang	1628
+风动套筒	feng dong tao tong	2411
+风镐	feng gao	1931
+风镐管	feng gao guan	1871
+风管	feng guan	1965
+风管二通接头	feng guan er tong jie tou	1958
+风管接头	feng guan jie tou	1959
+风管内牙接头	feng guan nei ya jie tou	1954
+风管三通接头	feng guan san tong jie tou	1957
+风管外牙接头	feng guan wai ya jie tou	1955
+风管长尾巴接头	feng guan zhang wei ba jie tou	1953
+风管直多路接头	feng guan zhi duo lu jie tou	1956
+风冷式除铁器	feng leng shi chu tie qi	1899
+风冷式活塞机	feng leng shi huo sai ji	1945
+风炮管	feng pao guan	1966
+风炮类	feng pao lei	2081
+风炮系列	feng pao xi lie	2063
+风批套筒	feng pi tao tong	1967
+风批头	feng pi tou	1968
+风批系列	feng pi xi lie	2064
+风选筛	feng xuan shai	1910
+峰源管业	feng yuan guan ye	81
+浮标式气动量仪	fu biao shi qi dong liang yi	845
+复合管道	fu he guan dao	1293
+负荷开关	fu he kai guan	1813
+复合式破碎机	fu he shi po sui ji	1920
+附件	fu jian	982
+福科达水平仪	fu ke da shui ping yi	126
+覆面机	fu mian ji	587
+福瑞特胶枪	fu rui te jiao qiang	163
+浮选机	fu xuan ji	1893
+浮选设备	fu xuan she bei	1890
+斧子	fu zi	2389
+干壁钉	gan bi ding	286
+干粉灭火器	gan fen mie huo qi	259
+干簧管	gan huang guan	1380
+干磨片	gan mo pian	1095
+干膜润滑剂	gan mo run hua ji	480
+干式磁选机	gan shi ci xuan ji	1895
+干燥除尘机械	gan zao chu chen ji xie	628
+干燥机械	gan zao ji xie	632
+钢板吊钳	gang ban diao qian	735
+钢材冲孔及切断	gang cai chong kong ji qie duan	2216
+钢材机	gang cai ji	2188
+钢材机齿轮式	gang cai ji chi lun shi	2158
+钢材机皮带式	gang cai ji pi dai shi	2157
+钢冲	gang chong	2388
+钢钉	gang ding	267
+杠杆百分表	gang gan bai fen biao	1068
+杠杆齿轮比较仪	gang gan chi lun bi jiao yi	1055
+杠杆千分表	gang gan qian fen biao	1067
+杠杆千分尺	gang gan qian fen chi	1044
+钢管尼龙工具包	gang guan ni long gong ju bao	1171
+钢绞线用耐张线夹	gang jiao xian yong nai zhang xian jia	1748
+钢筋连接设备	gang jin lian jie she bei	1139
+钢筋套丝机	gang jin tao si ji	1141
+钢锯	gang ju	2351
+钢缆剪切	gang lan jian qie	2219
+钢木门锁	gang mu men suo	407
+钢瓶丝锥	gang ping si zhui	933
+钢丝管	gang si guan	511
+钢丝轮	gang si lun	1091
+钢丝钳	gang si qian	2385
+钢丝绳	gang si sheng	740
+钢丝绳电动葫芦	gang si sheng dian dong hu lu	726
+钢丝绳卡扣	gang si sheng ka kou	275
+钢丝绳芯输送带	gang si sheng xin shu song dai	1316
+钢丝刷	gang si shua	1090
+钢丝网	gang si wang	366
+岗位式轴流风机	gang wei shi zhou liu feng ji	705
+钢线卡子	gang xian qia zi	1718
+钢旋转锉	gang xuan zhuan cuo	1101
+高档高速钢开孔器	gao dang gao su gang kai kong qi	787
+高低压母排套管	gao di ya mu pai tao guan	1695
+高度规	gao du gui	1020
+高度游标卡尺	gao du you biao ka chi	1078
+高杆灯	gao gan deng	1590
+高精密度锯铝机寸	gao jing mi du ju lv ji cun	2153
+高空作业平台	gao kong zuo ye ping tai	437
+高频筛	gao pin shai	1906
+镐钎	gao qian	1873
+高强度大六角螺栓	gao qiang du da liu jiao luo shuan	315
+高强度螺母	gao qiang du luo mu	300
+高强度螺栓	gao qiang du luo shuan	317
+高强度卸扣	gao qiang du xie kou	1642
+高速钢刀片	gao su gang dao pian	883
+高速钢锯片系列	gao su gang ju pian xi lie	759
+高速钢锯条	gao su gang ju tiao	753
+高速钢开孔器	gao su gang kai kong qi	785
+高弹性伸缩管	gao tan xing shen suo guan	1964
+高徒漆刷	gao tu qi shua	158
+高效磁选机	gao xiao ci xuan ji	1896
+高压泵	gao ya beng	517
+高压超高压系列	gao ya chao gao ya xi lie	1851
+高压电缆剥皮器	gao ya dian lan bao pi qi	1675
+高压电缆弯曲校直机	gao ya dian lan wan qu xiao zhi ji	1671
+高压核相器	gao ya he xiang qi	1622
+高压开关柜	gao ya kai guan gui	1858
+高压清洗机	gao ya qing xi ji	1280
+高压球阀	gao ya qiu fa	387
+高压橡胶管	gao ya xiang jiao guan	1963
+高压闸阀	gao ya zha fa	388
+高枝剪	gao zhi jian	678
+高枝锯	gao zhi ju	682
+割草机	ge cao ji	681
+割草机锯片	ge cao ji ju pian	758
+割刀	ge dao	2359
+格拉姆电机	ge la mu dian ji	93
+隔离开关	ge li kai guan	1842
+隔离器	ge li qi	1516
+隔膜泵	ge mo beng	2062
+隔膜阀	ge mo fa	383
+隔膜式喷涂机	ge mo shi pen tu ji	2114
+割枪	ge qiang	1449
+割枪配件	ge qiang pei jian	1401
+给排水管	gei pai shui guan	1292
+给水泵	gei shui beng	514
+工程机械附件及配件	gong cheng ji xie fu jian ji pei jian	1109
+公法线千分尺	gong fa xian qian fen chi	1047
+工具箱包	gong ju xiang bao	2344
+工具专用油	gong ju zhuan yong you	450
+工矿灯	gong kuang deng	1594
+功率表	gong lv biao	1513
+功率调节器	gong lv tiao jie qi	1514
+攻丝机	gong si ji	1357
+工业插头	gong ye cha tou	1788
+工业风扇系列	gong ye feng shan xi lie	686
+工业级合金锯片	gong ye ji he jin ju pian	764
+工艺油及白矿油	gong yi you ji bai kuang you	475
+公制量块	gong zhi liang kuai	1027
+公制螺纹量规	gong zhi luo wen liang gui	1014
+工装五金附件及配件	gong zhuang wu jin fu jian ji pei jian	318
+工作服	gong zuo fu	222
+固定低轴流风机	gu ding di zhou liu feng ji	704
+固体润滑添加剂	gu ti run hua tian jia ji	465
+挂板	gua ban	1716
+刮板输送机	gua ban shu song ji	1334
+挂壁式展柜	gua bi shi zhan gui	1191
+挂壁式展架	gua bi shi zhan jia	1190
+刮铲用具	gua chan yong ju	2210
+挂架	gua jia	1189
+挂锁	gua suo	400
+管材	guan cai	1294
+管道加工机	guan dao jia gong ji	2252
+管道式外转子电机轴流风机	guan dao shi wai zhuan zi dian ji zhou liu feng ji	694
+管道式轴流风机	guan dao shi zhou liu feng ji	706
+管道疏通机	guan dao shu tong ji	2257
+管道双金属开孔器	guan dao shuang jin shu kai kong qi	781
+管道增压泵	guan dao zeng ya beng	535
+管件	guan jian	1295
+管路检修工具	guan lu jian xiu gong ju	2278
+管螺纹密封胶	guan luo wen mi feng jiao	501
+管母线组装图例	guan mu xian zu zhuang tu li	1727
+管钳	guan qian	2259
+管式输送机	guan shi shu song ji	1333
+冠亚浦照明	guan ya pu zhao ming	59
+管子钳	guan zi qian	2375
+光电器件	guang dian qi jian	1531
+光滑环规	guang hua huan gui	999
+光滑塞规	guang hua sai gui	1000
+光控电焊面罩	guang kong dian han mian zhao	194
+光缆一牵一走板	guang lan yi qian yi zou ban	1640
+光缆专用防捻器	guang lan zhuan yong fang nian qi	1639
+光耦	guang ou	1422
+光纤工具	guang xian gong ju	2226
+轨道	gui dao	327
+轨道灯	gui dao deng	1595
+硅胶绝缘垫导热硅脂	gui jiao jue yuan dian dao re gui zhi	1383
+硅胶枪	gui jiao qiang	2315
+硅橡胶安全护罩	gui xiang jiao an quan hu zhao	1693
+硅整流	gui zheng liu	1789
+滚刀测量仪	gun dao ce liang yi	857
+滚动轴承系列	gun dong zhou cheng xi lie	449
+滚花刀	gun hua dao	920
+辊式磁选机	gun shi ci xuan ji	1897
+辊式破碎机	gun shi po sui ji	1927
+滚筒	gun tong	1299
+滚筒清扫器	gun tong qing sao qi	1304
+滚筒筛	gun tong shai	1909
+国产油锯链条	guo chan you ju lian tiao	665
+国力焊割	guo li han ge	56
+海绵抛光轮	hai mian pao guang lun	1092
+海绵砂光机	hai mian sha guang ji	637
+海尚变频器	hai shang bian pin qi	128
+海尚变频器直发	hai shang bian pin qi zhi fa	60
+海途金龙	hai tu jin long	52
+焊粉	han fen	1423
+焊膏	han gao	1419
+焊剂	han ji	1420
+焊接车刀	han jie che dao	802
+焊接手套	han jie shou tao	211
+焊接型耐张线夹	han jie xing nai zhang xian jia	1749
+焊枪	han qiang	1450
+焊枪配件	han qiang pei jian	1402
+函数发生器	han shu fa sheng qi	1524
+焊丝	han si	1425
+焊条	han tiao	1426
+焊条保温桶	han tiao bao wen tong	1406
+焊条烘箱	han tiao hong xiang	1407
+焊锡用工具	han xi yong gong ju	1708
+杭工吊顶神器	hang gong diao ding shen qi	130
+航空插头	hang kong cha tou	1608
+航空剪	hang kong jian	2355
+豪华型轴流式通风机	hao hua xing zhou liu shi tong feng ji	696
+好宇链条	hao yu lian tiao	95
+合成油锯导板	he cheng you ju dao ban	663
+荷花水泵	he hua shui beng	84
+合金锯片式	he jin ju pian shi	2151
+合金麻花钻头	he jin ma hua zuan tou	830
+盒式围栏带安全警示带	he shi wei lan dai an quan jing shi dai	1627
+河冶轧制麻花钻头	he ye zha zhi ma hua zuan tou	828
+黑克喷枪	hei ke pen qiang	142
+横插灯	heng cha deng	1600
+横担	heng dan	1714
+恒杰气动	heng jie qi dong	141
+恒流电源	heng liu dian yuan	1564
+恒申锁具	heng shen suo ju	36
+恒拓劳保鞋	heng tuo lao bao xie	32
+红景天粉碎机	hong jing tian fen sui ji	80
+后成型封边机	hou cheng xing feng bian ji	591
+蝴蝶螺母	hu die luo mu	307
+护耳罩	hu er zhao	224
+互感器	hu gan qi	1517
+虎鸽起重	hu ge qi zhong	21
+护目镜	hu mu jing	231
+户内高压真空断路器	hu nei gao ya zhen kong duan lu qi	1853
+户内矩型母线固定金具	hu nei ju xing mu xian gu ding jin ju	1733
+户内外高压交流负荷开关	hu nei wai gao ya jiao liu fu he kai guan	1852
+沪田活塞机	hu tian huo sai ji	132
+户外高压真空断路器	hu wai gao ya zhen kong duan lu qi	1854
+呼吸空气压缩机	hu xi kong qi ya suo ji	246
+呼吸器	hu xi qi	229
+滑车	hua che	734
+滑动开关	hua dong kai guan	2022
+化工泵	hua gong beng	524
+化工原料修补胶	hua gong yuan liao xiu bu jiao	1287
+花键拉刀	hua jian la dao	902
+花键量规	hua jian liang gui	1003
+花键推刀	hua jian tui dao	900
+花兰螺栓	hua lan luo shuan	274
+华鹿雨鞋	hua lu yu xie	33
+花洒	hua sa	346
+花洒器具	hua sa qi ju	2318
+花纹输送带	hua wen shu song dai	1317
+划线工具	hua xian gong ju	2307
+花形扳手	hua xing ban shou	2421
+花形螺丝批	hua xing luo si pi	2403
+环保健康给水管	huan bao jian kang gei shui guan	360
+缓冲器	huan chong qi	2030
+缓冲器附件	huan chong qi fu jian	2029
+环链电动葫芦	huan lian dian dong hu lu	729
+换气扇	huan qi shan	685
+黄蜡管	huang la guan	1707
+黄油枪	huang you qiang	2349
+汇流排	hui liu pai	1978
+惠田活塞机	hui tian huo sai ji	133
+惠田螺杆机	hui tian luo gan ji	136
+混流泵	hun liu beng	519
+混凝土杆转运车	hun ning tu gan zhuan yun che	1636
+火花塞拆装工具	huo hua sai chai zhuang gong ju	2268
+活络扳手	huo luo ban shou	2425
+活络带	huo luo dai	1326
+和面机	huo mian ji	418
+活塞环拆装工具	huo sai huan chai zhuang gong ju	2266
+活塞式流量计	huo sai shi liu liang ji	1503
+火焰切割机	huo yan qie ge ji	1451
+火药枪耗材	huo yao qiang hao cai	1877
+集成电路	ji cheng dian lu	1554
+集成电路芯片	ji cheng dian lu xin pian	1386
+集成防盗报警系统	ji cheng fang dao bao jing xi tong	175
+机床冷却泵系列	ji chuang leng que beng xi lie	1339
+机床设备附件及配件	ji chuang she bei fu jian ji pei jian	1338
+继电器	ji dian qi	1394
+极管	ji guan	1424
+激光测距仪	ji guang ce ju yi	1474
+激光干涉仪	ji guang gan she yi	848
+激光扫平仪	ji guang sao ping yi	1473
+激光水平仪	ji guang shui ping yi	1475
+激光仪器三脚架	ji guang yi qi san jiao jia	1472
+急救包	ji jiu bao	170
+计量泵	ji liang beng	531
+计量箱	ji liang xiang	1781
+计量型三坐标测量机	ji liang xing san zuo biao ce liang ji	852
+棘轮扳手	ji lun ban shou	2419
+棘轮头插件	ji lun tou cha jian	2331
+机螺丝	ji luo si	293
+奇数沟千分尺	ji shu gou qian fen chi	1036
+计数器累时器	ji shu qi lei shi qi	1809
+急速排气阀	ji su pai qi fa	2020
+冀腾锯片	ji teng ju pian	102
+机械冲孔机	ji xie chong kong ji	1684
+机械阀隔套式	ji xie fa ge tao shi	2041
+机械门锁	ji xie men suo	406
+机械千斤顶	ji xie qian jin ding	712
+机用扳牙	ji yong ban ya	922
+机用丝锥	ji yong si zhui	923
+机油壶	ji you hu	2347
+集优水泵	ji you shui beng	87
+基准尺	ji zhun chi	992
+加长合金开孔器	jia chang he jin kai kong qi	790
+加大平垫	jia da ping dian	295
+加氟表	jia fu biao	1234
+夹具	jia ju	2341
+家具螺丝	jia ju luo si	294
+加热表	jia re biao	1232
+架线作业工具	jia xian zuo ye gong ju	2215
+家用清洗机	jia yong qing xi ji	1282
+家用吸尘器	jia yong xi chen qi	1275
+加油泵系列	jia you beng xi lie	1341
+加注机	jia zhu ji	1211
+家装管	jia zhuang guan	355
+键槽拉刀	jian cao la dao	903
+检测台	jian ce tai	1242
+检测线	jian ce xian	1250
+检测仪	jian ce yi	1241
+剪叉式升降机	jian cha shi sheng jiang ji	746
+尖齿槽铣刀	jian chi cao xi dao	956
+剪刀	jian dao	2357
+渐开线花键滚刀	jian kai xian hua jian gun dao	891
+检漏仪	jian lou yi	1225
+减摩涂层	jian mo tu ceng	464
+剪式举升机	jian shi ju sheng ji	1256
+尖头千分尺	jian tou qian fen chi	1040
+检修辅助用具	jian xiu fu zhu yong ju	2276
+减压	jian ya	1849
+减压器	jian ya qi	1487
+减压器附件	jian ya qi fu jian	1400
+减震器拆装工具	jian zhen qi chai zhuang gong ju	2265
+建筑扣件	jian zhu kou jian	271
+建筑植筋胶系列	jian zhu zhi jin jiao xi lie	494
+尖嘴雕刻刀	jian zui diao ke dao	806
+尖嘴钳	jian zui qian	2384
+搅拌机	jiao ban ji	586
+搅拌桶	jiao ban tong	1886
+角尺	jiao chi	2366
+胶带工具	jiao dai gong ju	488
+角度尺	jiao du chi	2365
+角阀	jiao fa	340
+脚扣	jiao kou	1632
+交流发电机	jiao liu fa dian ji	1377
+交流焊机	jiao liu han ji	1438
+交流接触器	jiao liu jie chu qi	1841
+绞磨机	jiao mo ji	1669
+角磨机	jiao mo ji	2175
+胶枪	jiao qiang	2348
+绞肉机	jiao rou ji	417
+脚踏阀	jiao ta fa	1982
+脚踏黄油机	jiao ta huang you ji	1265
+脚踏开关	jiao ta kai guan	1818
+交通安全标志	jiao tong an quan biao zhi	168
+交通安全服装	jiao tong an quan fu zhuang	166
+交通警示灯	jiao tong jing shi deng	167
+交通指挥设备	jiao tong zhi hui she bei	165
+角向式气钻	jiao xiang shi qi zuan	2105
+交直流氩弧焊机	jiao zhi liu ya hu han ji	1456
+接插件	jie cha jian	1549
+接触器式继电器	jie chu qi shi ji dian qi	1838
+接地棒	jie di bang	1767
+结构胶系列	jie gou jiao xi lie	496
+接口及刀柄	jie kou ji dao bing	873
+节流装置	jie liu zhuang zhi	1498
+节能灯	jie neng deng	1573
+杰诺吸尘器	jie nuo xi chen qi	107
+接线端子	jie xian duan zi	1787
+接续管	jie xu guan	1743
+截止阀	jie zhi fa	1987
+紧定螺丝	jin ding luo si	311
+金都真钻	jin du zhen zuan	153
+金刚石刀片	jin gang shi dao pian	879
+金刚石锯片式	jin gang shi ju pian shi	2150
+金刚石磨盘	jin gang shi mo pan	748
+金刚石磨片	jin gang shi mo pian	749
+金刚石石锯片	jin gang shi shi ju pian	751
+金管式人字型扒杆	jin guan shi ren zi xing ba gan	1663
+金虎量具	jin hu liang ju	70
+金剑剪刀	jin jian jian dao	71
+进口油锯链条	jin kou you ju lian tiao	666
+金盔太阳镜	jin kui tai yang jing	188
+金属材料修补胶	jin shu cai liao xiu bu jiao	1285
+金属管道	jin shu guan dao	1296
+金属切割机	jin shu qie ge ji	2193
+金属切管器	jin shu qie guan qi	2256
+金属软管	jin shu ruan guan	345
+金属丝网	jin shu si wang	362
+金属探测仪	jin shu tan ce yi	1479
+金属圆锯机系列	jin shu yuan ju ji xi lie	1344
+金田锯片	jin tian ju pian	103
+紧线器	jin xian qi	1634
+静电喷枪	jing dian pen qiang	2065
+静电喷涂机系列	jing dian pen tu ji xi lie	2110
+井伦应急照明	jing lun ying ji zhao ming	35
+精密度裁板机锯片系列	jing mi du cai ban ji ju pian xi lie	756
+精密过滤器系列	jing mi guo lv qi xi lie	1937
+精密螺丝批	jing mi luo si pi	2229
+精密型铜球阀	jing mi xing tong qiu fa	1990
+经纬仪	jing wei yi	1482
+静音式柴油发电机组	jing yin shi chai you fa dian ji zu	1373
+救援绳	jiu yuan sheng	172
+聚氨酯轮	ju an zhi lun	427
+菊龙磨具	ju long mo ju	49
+聚氯乙烯改性高抗冲	ju lv yi xi gai xing gao kang chong	359
+聚魔赞锯片	ju mo zan ju pian	46
+巨牛园林	ju niu yuan lin	96
+锯片铣刀	ju pian xi dao	967
+锯片研磨机	ju pian yan mo ji	621
+矩形花键滚刀	ju xing hua jian gun dao	892
+矩型母线间隔垫	ju xing mu xian jian ge dian	1732
+聚酯输送带	ju zhi shu song dai	1318
+锯子	ju zi	2311
+卷尺	juan chi	2369
+卷管器系列	juan guan qi xi lie	1961
+卷扬机	juan yang ji	742
+绝缘板	jue yuan ban	1703
+绝缘扳手	jue yuan ban shou	2224
+绝缘带	jue yuan dai	1698
+绝缘导线剥皮器	jue yuan dao xian bao pi qi	1676
+绝缘垫片	jue yuan dian pian	1699
+绝缘端子压接钳	jue yuan duan zi ya jie qian	2237
+绝缘工具组套	jue yuan gong ju zu tao	2225
+绝缘滑车	jue yuan hua che	1619
+绝缘螺丝批	jue yuan luo si pi	2221
+绝缘钳类	jue yuan qian lei	2222
+绝缘套管	jue yuan tao guan	1702
+绝缘套筒	jue yuan tao tong	2223
+绝缘梯	jue yuan ti	1617
+绝缘托瓶架	jue yuan tuo ping jia	1613
+绝缘围栏	jue yuan wei lan	1625
+绝缘鞋	jue yuan xie	206
+绝缘靴	jue yuan xue	1614
+绝缘子	jue yuan zi	1700
+骏天脚轮	jun tian jiao lun	40
+均匀环	jun yun huan	1735
+均匀屏蔽环	jun yun ping bi huan	1737
+卡尺	ka chi	2367
+卡簧	ka huang	273
+卡簧钳	ka huang qian	2371
+卡套螺纹接头	ka tao luo wen jie tou	2006
+卡线器	ka xian qi	1635
+卡宴磁座钻	ka yan ci zuo zuan	146
+开关电源	kai guan dian yuan	1808
+开关航空插	kai guan hang kong cha	1384
+开架式柴油电焊发电机组	kai jia shi chai you dian han fa dian ji zu	1374
+开架式柴油发电机	kai jia shi chai you fa dian ji	1375
+开口扳手	kai kou ban shou	2424
+开口雕刻刀	kai kou diao ke dao	809
+开口头插件	kai kou tou cha jian	2330
+开口销	kai kou xiao	276
+开墙机	kai qiang ji	2200
+开石工具	kai shi gong ju	1870
+开水器	kai shui qi	414
+开榫机	kai sun ji	598
+抗磨剂	kang mo ji	1219
+康泰管材	kang tai guan cai	13
+抗弯连接器	kang wan lian jie qi	1643
+烤漆房系列	kao qi fang xi lie	1252
+柯本空心钻	ke ben kong xin zuan	145
+刻度式扭力扳手	ke du shi niu li ban shou	2335
+刻度式扭力螺丝批	ke du shi niu li luo si pi	2328
+柯莱亚机床	ke lai ya ji chuang	113
+柯莱亚水泵	ke lai ya shui beng	92
+科普水冷柴油机	ke pu shui leng chai you ji	54
+科普王发电机	ke pu wang fa dian ji	115
+可燃气体报警器	ke ran qi ti bao jing qi	241
+可视对讲	ke shi dui jiang	180
+科洗清洗剂	ke xi qing xi ji	16
+可转位螺纹车刀	ke zhuan wei luo wen che dao	913
+可转位切槽切断车刀	ke zhuan wei qie cao qie duan che dao	912
+可转位外圆车刀	ke zhuan wei wai yuan che dao	914
+孔板流量计	kong ban liu liang ji	1508
+空气等离子切割机	kong qi deng li zi qie ge ji	1454
+空气断路器	kong qi duan lu qi	1847
+空气呼吸器	kong qi hu xi qi	245
+空气调理组合	kong qi tiao li zu he	2039
+空调泵	kong tiao beng	523
+空心钻头系列	kong xin zuan tou xi lie	800
+空压机油	kong ya ji you	474
+口罩	kou zhao	230
+跨路金具	kua lu jin ju	1728
+宽座角尺	kuan zuo jiao chi	990
+矿灯	kuang deng	1545
+框锯机	kuang ju ji	611
+矿筛网	kuang shai wang	1911
+矿山柴油活塞式空压机	kuang shan chai you huo sai shi kong ya ji	1933
+矿山设备附件及配件	kuang shan she bei fu jian ji pei jian	1866
+矿山设备其他耗材	kuang shan she bei qi ta hao cai	1867
+矿山式活塞机	kuang shan shi huo sai ji	1935
+矿山式螺杆式空压机	kuang shan shi luo gan shi kong ya ji	1934
+矿用泵	kuang yong beng	542
+矿用磁选机	kuang yong ci xuan ji	1894
+矿用风机系列	kuang yong feng ji xi lie	687
+矿用浮选机	kuang yong fu xuan ji	1892
+矿用输送设备	kuang yong shu song she bei	1337
+捆绑带	kun bang dai	199
+扩胎机系列	kuo tai ji xi lie	1260
+拉杆尼龙工具包	la gan ni long gong ju bao	1170
+拉马	la ma	2339
+拉铆枪	la mao qiang	2350
+拉铆枪类	la mao qiang lei	2106
+拉手	la shou	330
+拉丝布	la si bu	1080
+拉丝轮	la si lun	1081
+蜡烛灯	la zhu deng	1602
+兰白自攻钉	lan bai zi gong ding	285
+蓝马焊配	lan ma han pei	119
+劳得锤镐	lao de chui gao	151
+劳工手套	lao gong shou tao	4
+老虎车	lao hu che	438
+烙铁头	lao tie tou	1418
+勒普风机	le pu feng ji	19
+冷冻机油	leng dong ji you	473
+冷冻式干燥机	leng dong shi gan zao ji	1939
+冷却管	leng que guan	1973
+冷缩电缆附件	leng suo dian lan fu jian	1696
+离合式气动螺丝批	li he shi qi dong luo si pi	2079
+力诺达切割机	li nuo da qie ge ji	150
+立式刀调仪	li shi dao tiao yi	855
+立式封口机	li shi feng kou ji	430
+立式管道泵	li shi guan dao beng	534
+立式砂轮机	li shi sha lun ji	1350
+里氏硬度计	li shi ying du ji	840
+立式钻床	li shi zuan chuang	1362
+离心泵	li xin beng	548
+离心清水泵	li xin qing shui beng	547
+离心式交流鼓风机	li xin shi jiao liu gu feng ji	698
+砺行水带	li xing shui dai	83
+鲤鱼钳	li yu qian	2381
+立装可转位槽铣刀	li zhuang ke zhuan wei cao xi dao	949
+立装可转位立铣刀	li zhuang ke zhuan wei li xi dao	948
+立装可转位面铣刀	li zhuang ke zhuan wei mian xi dao	950
+连接端子	lian jie duan zi	1548
+连接器	lian jie qi	1553
+链轮	lian lun	1312
+链轮滚刀	lian lun gun dao	893
+链轮铣刀	lian lun xi dao	897
+链式输送机	lian shi shu song ji	1335
+链条	lian tiao	733
+链条油	lian tiao you	472
+连续端子压接钳	lian xu duan zi ya jie qian	2235
+联轴器	lian zhou qi	1308
+量缸表	liang gang biao	1230
+量块附件	liang kuai fu jian	1015
+两用扳手	liang yong ban shou	2423
+淋浴器	lin yu qi	351
+凌城风扇	ling cheng feng shan	18
+灵虎发电机	ling hu fa dian ji	116
+令克棒拉闸杆绝缘操作杆	ling ke bang la zha gan jue yuan cao zuo gan	1624
+零配件	ling pei jian	1186
+领威深井泵	ling wei shen jing beng	85
+零序电流互感器	ling xu dian liu hu gan qi	1810
+六角电锤钻	liu jiao dian chui zuan	797
+六角垫块	liu jiao dian kuai	1298
+流量变送器	liu liang bian song qi	1505
+流量传感器	liu liang chuan gan qi	1467
+流量放大器	liu liang fang da qi	1495
+流量积算仪	liu liang ji suan yi	1509
+流量转换器	liu liang zhuan huan qi	1499
+龙门举升机	long men ju sheng ji	1255
+龙门钳	long men qian	2258
+龙太焊机	long tai han ji	121
+龙太激光焊机	long tai ji guang han ji	58
+龙珠刀	long zhu dao	811
+路灯	lu deng	1591
+鲁萌遮阳网	lu meng zhe yang wang	3
+路面夯实机	lu mian hang shi ji	1128
+鲁滕手套	lu teng shou tao	5
+轮毂拆装工具	lun gu chai zhuang gong ju	2283
+伦士发焊护	lun shi fa han hu	23
+轮胎拆装工具	lun tai chai zhuang gong ju	2282
+裸端子压接钳	luo duan zi ya jie qian	2236
+螺杆泵	luo gan beng	526
+螺杆机	luo gan ji	135
+螺杆机机头	luo gan ji ji tou	1946
+螺尖丝锥挤压丝锥	luo jian si zhui ji ya si zhui	939
+螺距规	luo ju gui	975
+洛科伲电箱	luo ke ni dian xiang	62
+螺帽破切器	luo mao po qie qi	1680
+螺母丝锥	luo mu si zhui	931
+螺栓型铝合金耐张线夹	luo shuan xing lv he jin nai zhang xian jia	1754
+螺丝供给机	luo si gong ji ji	2163
+螺丝批头接杆	luo si pi tou jie gan	2399
+螺丝批组套	luo si pi zu tao	2407
+螺套丝锥	luo tao si zhui	932
+螺纹法兰	luo wen fa lan	378
+螺纹锁固胶	luo wen suo gu jiao	502
+螺纹油膏	luo wen you gao	454
+螺旋槽机用丝锥	luo xuan cao ji yong si zhui	940
+螺旋千斤顶	luo xuan qian jin ding	713
+螺旋升降机	luo xuan sheng jiang ji	744
+螺旋输送机	luo xuan shu song ji	1329
+螺旋消音管	luo xuan xiao yin guan	353
+螺柱焊	luo zhu han	1452
+铝材机齿轮式	lv cai ji chi lun shi	2156
+铝材机皮带式	lv cai ji pi dai shi	2155
+滤毒盒	lv du he	227
+铝合金工具箱	lv he jin gong ju xiang	1174
+铝合金管式内悬浮扒杆	lv he jin guan shi nei xuan fu ba gan	1665
+铝合金管式塔上小抱杆	lv he jin guan shi ta shang xiao bao gan	1664
+铝合金框式单扒杆	lv he jin kuang shi dan ba gan	1661
+铝合金框式内悬浮扒杆	lv he jin kuang shi nei xuan fu ba gan	1662
+铝合金框式人字型扒杆	lv he jin kuang shi ren zi xing ba gan	1660
+铝合金拉杆工具箱	lv he jin la gan gong ju xiang	1173
+铝合金起重滑车	lv he jin qi zhong hua che	1655
+铝合金三脚抱杆	lv he jin san jiao bao gan	1666
+铝合金升降机	lv he jin sheng jiang ji	745
+铝合金梯	lv he jin ti	398
+铝合金线夹提包式	lv he jin xian jia ti bao shi	1756
+铝和铝合金焊材	lv he lv he jin han cai	1411
+绿篱机	lv li ji	680
+铝铆钉	lv mao ding	278
+滤棉	lv mian	226
+滤清器拆装工具	lv qing qi chai zhuang gong ju	2272
+铝丝网	lv si wang	364
+铝塑给水管	lv su gei shui guan	358
+铝塑管管件	lv su guan guan jian	338
+铝塑环保健康抗菌管	lv su huan bao jian kang kang jun guan	357
+铝塑耐高温集水管	lv su nai gao wen ji shui guan	356
+铝型机	lv xing ji	2189
+马刀锯锯条	ma dao ju ju tiao	754
+马路锯片	ma lu ju pian	750
+马攀机系列	ma pan ji xi lie	1263
+马特电链锯	ma te dian lian ju	149
+麦博特锂电	mai bo te li dian	154
+麦道园林	mai dao yuan lin	98
+麦德瑞控制器	mai de rui kong zhi qi	129
+埋弧焊	mai hu han	1453
+埋弧焊用焊材	mai hu han yong han cai	1408
+美标机用丝锥	mei biao ji yong si zhui	930
+美标统一螺纹量规	mei biao tong yi luo wen liang gui	1013
+美标圆柱管螺纹量规	mei biao yuan zhu guan luo wen liang gui	1010
+美标圆锥管螺纹量规	mei biao yuan zhui guan luo wen liang gui	1009
+美标闸阀	mei biao zha fa	389
+美工刀	mei gong dao	2361
+美工刀片	mei gong dao pian	2360
+美固钉	mei gu ding	289
+梅花扳手	mei hua ban shou	2422
+梅花头插件	mei hua tou cha jian	2329
+梅花型铜接线夹	mei hua xing tong jie xian jia	1770
+美坚利紧固件	mei jian li jin gu jian	9
+煤矿管道	mei kuang guan dao	1290
+煤气表	mei qi biao	1497
+美其亚照明	mei qi ya zhao ming	24
+美信焊帽	mei xin han mao	117
+门钉	men ding	336
+门夹	men jia	333
+门铃	men ling	331
+门碰	men peng	335
+门式吊机	men shi diao ji	720
+门式起重	men shi qi zhong	725
+门吸	men xi	334
+锰钢内悬浮抱杆	meng gang nei xuan fu bao gan	1659
+锰钢人字圆抱杆	meng gang ren zi yuan bao gan	1658
+密码锁	mi ma suo	403
+迷你钳	mi ni qian	2374
+米制丝锥	mi zhi si zhui	935
+米字螺丝批	mi zi luo si pi	2404
+面板灯	mian ban deng	1596
+免钉胶	mian ding jiao	492
+棉纱工作手套	mian sha gong zuo shou tao	218
+面铣刀	mian xi dao	955
+妙品洗地机	miao pin xi di ji	110
+灭火设备	mie huo she bei	238
+灭蚊灯	mie wen deng	1584
+敏仔刀	min zai dao	804
+铭顺焊接手套	ming shun han jie shou tao	55
+抹光机刀片及底盘	mo guang ji dao pian ji di pan	1114
+抹光机架子	mo guang ji jia zi	1115
+磨浆机	mo jiang ji	415
+模块	mo kuai	1391
+莫氏圆锥量规带扁尾	mo shi yuan zhui liang gui dai bian wei	997
+莫氏圆锥量规无扁尾	mo shi yuan zhui liang gui wu bian wei	996
+莫氏锥柄机用铰刀	mo shi zhui bing ji yong jiao dao	944
+摩托车锁	mo tuo che suo	402
+磨芯式单轮液压张力机	mo xin shi dan lun ye ya zhang li ji	1650
+木工车床	mu gong che chuang	609
+木工方眼钻头	mu gong fang yan zuan tou	823
+木工工具	mu gong gong ju	2338
+木工机械附件及配件	mu gong ji xie fu jian ji pei jian	576
+木工接合机	mu gong jie he ji	2182
+木工锯锯条	mu gong ju ju tiao	752
+木工锯片	mu gong ju pian	757
+木工开孔器	mu gong kai kong qi	777
+木工镂铣机	mu gong lou xi ji	597
+木工抛光机	mu gong pao guang ji	647
+木工台锯系列	mu gong tai ju xi lie	1113
+木工套装开孔器	mu gong tao zhuang kai kong qi	771
+木工修边机	mu gong xiu bian ji	608
+木工支罗钻	mu gong zhi luo zuan	773
+木门复合门生产线	mu men fu he men sheng chan xian	649
+木梯	mu ti	395
+母线冲孔机	mu xian chong kong ji	1688
+母线加工机	mu xian jia gong ji	1686
+母线平立弯组合机	mu xian ping li wan zu he ji	1690
+母线平弯机	mu xian ping wan ji	1691
+母线切断机	mu xian qie duan ji	1689
+木线条生产线	mu xian tiao sheng chan xian	653
+母线压花机	mu xian ya hua ji	1687
+耐高温手套	nai gao wen shou tao	210
+耐热铝合金绞线用耐张线夹	nai re lv he jin jiao xian yong nai zhang xian jia	1750
+耐热输送带	nai re shu song dai	1313
+耐张线夹螺栓型	nai zhang xian jia luo shuan xing	1753
+耐张线夹液压型	nai zhang xian jia ye ya xing	1747
+内测千分尺	nei ce qian fen chi	1038
+内径百分表	nei jing bai fen biao	1066
+内径千分表	nei jing qian fen biao	1065
+内径千分尺	nei jing qian fen chi	1046
+内孔车刀	nei kong che dao	917
+内窥镜	nei kui jing	1248
+内六角扳手	nei liu jiao ban shou	2418
+内六角螺栓	nei liu jiao luo shuan	312
+内六角螺丝批	nei liu jiao luo si pi	2402
+内容屑丝锥	nei rong xie si zhui	938
+内饰拆装工具	nei shi chai zhuang gong ju	2275
+泥工手工具	ni gong shou gong ju	2316
+泥浆泵	ni jiang beng	530
+尼龙棒	ni long bang	323
+尼龙背心	ni long bei xin	1164
+尼龙拉链工具包	ni long la lian gong ju bao	1162
+尼龙轮	ni long lun	429
+尼龙输送带	ni long shu song dai	1315
+尼龙围裙	ni long wei qun	1169
+尼龙腰包	ni long yao bao	1168
+尼龙腰带	ni long yao dai	1163
+尼龙折叠凳	ni long zhe die deng	1167
+逆止阀	ni zhi fa	1986
+扭簧比较仪	niu huang bi jiao yi	1054
+扭剪型高强度螺栓	niu jian xing gao qiang du luo shuan	314
+扭力扳手	niu li ban shou	2416
+扭力扳手插件	niu li ban shou cha jian	2415
+扭力倍增器	niu li bei zeng qi	2325
+扭力测试仪	niu li ce shi yi	2324
+扭力工具附件	niu li gong ju fu jian	2323
+扭力工具套装	niu li gong ju tao zhuang	2336
+纽曼克系列	niu man ke xi lie	140
+纽曼克系列直发	niu man ke xi lie zhi fa	67
+浓缩设备	nong suo she bei	1883
+暖气片	nuan qi pian	348
+欧盾液压工具	ou dun ye ya gong ju	106
+欧盾液压工具直发	ou dun ye ya gong ju zhi fa	50
+欧姆表	ou mu biao	1515
+欧式端子压接钳	ou shi duan zi ya jie qian	2234
+排气扇	pai qi shan	684
+排水管	pai shui guan	361
+排油塞拆装工具	pai you sai chai zhuang gong ju	2267
+排钻钻套	pai zuan zuan tao	822
+排钻钻头	pai zuan zuan tou	824
+攀登安全自锁器	pan deng an quan zi suo qi	1630
+盘形剃齿刀	pan xing ti chi dao	890
+盘形直齿插齿刀	pan xing zhi chi cha chi dao	889
+攀岩绳	pan yan sheng	173
+抛光机	pao guang ji	2169
+抛光机系列	pao guang ji xi lie	1349
+抛光轮	pao guang lun	1086
+抛光托盘	pao guang tuo pan	1084
+抛磨机	pao mo ji	2187
+泡沫填缝剂系列	pao mo tian feng ji xi lie	495
+配电柜	pei dian gui	1712
+配电箱	pei dian xiang	1795
+喷灯系列	pen deng xi lie	1427
+喷浆机系列	pen jiang ji xi lie	1111
+喷漆笔	pen qi bi	2068
+喷漆枪	pen qi qiang	2067
+喷枪系列	pen qiang xi lie	2107
+喷砂枪	pen sha qiang	2066
+喷射泵	pen she beng	552
+喷射式浮选机	pen she shi fu xuan ji	1891
+喷雾喷粉机	pen wu pen fen ji	671
+喷雾器	pen wu qi	1212
+膨胀勾	peng zhang gou	281
+膨胀管	peng zhang guan	282
+膨胀螺丝	peng zhang luo si	280
+膨胀套	peng zhang tao	283
+皮带传动空压机	pi dai chuan dong kong ya ji	1947
+皮带扣	pi dai kou	1302
+皮带轮	pi dai lun	1307
+皮带盘拆装工具	pi dai pan chai zhuang gong ju	2270
+皮带输送机	pi dai shu song ji	1336
+皮革腰包	pi ge yao bao	1161
+披肩帽	pi jian mao	236
+批头	pi tou	159
+偏心砂磨机	pian xin sha mo ji	2173
+拼板机	pin ban ji	582
+拼缝机	pin feng ji	578
+频率表	pin lv biao	1530
+平板砂磨机	ping ban sha mo ji	2172
+平板式振动器	ping ban shi zhen dong qi	1123
+平刨	ping bao	626
+屏蔽泵	ping bi beng	529
+屏蔽环	ping bi huan	1736
+平尺	ping chi	991
+平传动带	ping chuan dong dai	1322
+平垫	ping dian	296
+平焊环板式松套法兰	ping han huan ban shi song tao fa lan	371
+平衡吊	ping heng diao	717
+平衡机	ping heng ji	1240
+平口立式搅拌机	ping kou li shi jiao ban ji	1152
+平口钳系列	ping kou qian xi lie	1347
+平口砂轮	ping kou sha lun	1105
+平面度检查仪	ping mian du jian cha yi	869
+平面密封胶	ping mian mi feng jiao	500
+平羽刀	ping yu dao	815
+平装可转位槽铣刀	ping zhuang ke zhuan wei cao xi dao	952
+平装可转位立铣刀	ping zhuang ke zhuan wei li xi dao	951
+平装可转位面铣刀	ping zhuang ke zhuan wei mian xi dao	954
+平装可转位模具铣刀	ping zhuang ke zhuan wei mu ju xi dao	953
+坡口机系列	po kou ji xi lie	1352
+普通灯泡	pu tong deng pao	1574
+普通高速钢开孔器	pu tong gao su gang kai kong qi	789
+普通合金开孔器	pu tong he jin kai kong qi	793
+普通级合金锯片	pu tong ji he jin ju pian	767
+普通加长木工开孔器	pu tong jia chang mu gong kai kong qi	776
+普通螺母	pu tong luo mu	301
+普通螺栓	pu tong luo shuan	309
+普通镊子	pu tong nie zi	2248
+普通输送带	pu tong shu song dai	1320
+普通双金属开孔器	pu tong shuang jin shu kai kong qi	782
+普通镗刀	pu tong tang dao	911
+气霸螺杆机	qi ba luo gan ji	138
+气保焊机	qi bao han ji	1455
+气保焊配件整板	qi bao han pei jian zheng ban	1398
+气保焊枪配件	qi bao han qiang pei jian	1405
+起爆器	qi bao qi	1875
+汽保设备附件及配件	qi bao she bei fu jian ji pei jian	1155
+汽保专用清洗机	qi bao zhuan yong qing xi ji	1281
+气铲	qi chan	2089
+气铲组套	qi chan zu tao	2084
+汽车吊机	qi che diao ji	721
+气动拔钉枪	qi dong ba ding qiang	2056
+气动扳手组套	qi dong ban shou zu tao	2090
+气动冲击扳手	qi dong chong ji ban shou	2091
+气动冲剪	qi dong chong jian	2077
+气动冲孔折边机	qi dong chong kong zhe bian ji	2076
+气动除锈机	qi dong chu xiu ji	2088
+气动垂直打磨机	qi dong chui zhi da mo ji	2100
+气动锉刀	qi dong cuo dao	2075
+气动打包机	qi dong da bao ji	433
+气动打磨机套装	qi dong da mo ji tao zhuang	2092
+气动点焊钻	qi dong dian han zuan	2069
+气动顶系列	qi dong ding xi lie	1267
+气动阀门	qi dong fa men	381
+气动封箱枪	qi dong feng xiang qiang	2054
+气动钢钉枪	qi dong gang ding qiang	2057
+气动工具附件及配件	qi dong gong ju fu jian ji pei jian	2042
+气动硅胶枪	qi dong gui jiao qiang	2074
+气动葫芦	qi dong hu lu	732
+气动黄油机系列	qi dong huang you ji xi lie	2045
+气动黄油枪	qi dong huang you qiang	2073
+气动棘轮扳手	qi dong ji lun ban shou	2083
+气动棘轮套筒扭力扳手	qi dong ji lun tao tong niu li ban shou	2082
+气动夹码枪	qi dong jia ma qiang	2053
+气动剪刀	qi dong jian dao	2072
+气动角钉枪	qi dong jiao ding qiang	2052
+气动角磨机	qi dong jiao mo ji	2101
+气动卷钉	qi dong juan ding	265
+气动卷钉枪	qi dong juan ding qiang	2055
+气动刻字笔	qi dong ke zi bi	2087
+气动拉铆枪系列	qi dong la mao qiang xi lie	2044
+气动浪钉枪	qi dong lang ding qiang	2051
+气动码钉	qi dong ma ding	264
+气动码钉枪	qi dong ma ding qiang	2058
+气动铆钉锤	qi dong mao ding chui	2086
+气动抛光机	qi dong pao guang ji	2093
+气动喷涂机系列	qi dong pen tu ji xi lie	2046
+气动片钉枪	qi dong pian ding qiang	2050
+气动千斤顶	qi dong qian jin ding	710
+气动墙面打磨机系列	qi dong qiang mian da mo ji xi lie	2043
+气动切割刀	qi dong qie ge dao	2099
+气动砂带机	qi dong sha dai ji	2095
+气动砂磨机	qi dong sha mo ji	2094
+气动图钉枪	qi dong tu ding qiang	2049
+气动往复锯	qi dong wang fu ju	2071
+气动纹钉	qi dong wen ding	263
+气动蚊钉枪	qi dong wen ding qiang	2059
+气动斜口钳	qi dong xie kou qian	2070
+气动修磨机	qi dong xiu mo ji	2096
+气动研磨机	qi dong yan mo ji	2097
+气动闸阀	qi dong zha fa	392
+气动直柄切割机	qi dong zhi bing qie ge ji	2098
+气动直钉	qi dong zhi ding	262
+气动直钉枪	qi dong zhi ding qiang	2060
+气动棕垫枪	qi dong zong dian qiang	2048
+起帆铝线	qi fan lv xian	63
+起帆铜线	qi fan tong xian	64
+气缸拆装工具	qi gang chai zhuang gong ju	2264
+气缸附件及配件	qi gang fu jian ji pei jian	1971
+气鼓	qi gu	1159
+气鼓砂光机	qi gu sha guang ji	646
+气流筛	qi liu shai	1907
+气门拆卸工具	qi men chai xie gong ju	2263
+气门嘴丝锥	qi men zui si zhui	934
+气泡水平仪	qi pao shui ping yi	983
+气瓶量规	qi ping liang gui	1004
+其它	qi ta	1510
+其他扳手	qi ta ban shou	2414
+其他保温材料	qi ta bao wen cai liao	319
+其他长度	qi ta chang du	769
+其他尺	qi ta chi	2362
+其他充电工具	qi ta chong dian gong ju	2115
+其他锤	qi ta chui	2390
+其他刀具	qi ta dao ju	2358
+其他电磁阀	qi ta dian ci fa	1972
+其他电子工具	qi ta dian zi gong ju	2227
+其他法兰	qi ta fa lan	368
+其他阀门	qi ta fa men	380
+其他风管	qi ta feng guan	1962
+其他风机	qi ta feng ji	689
+其他工程电缆	qi ta gong cheng dian lan	1860
+其他工具	qi ta gong ju	2337
+其他管件	qi ta guan jian	337
+其他合金锯片	qi ta he jin ju pian	760
+其他机械配件	qi ta ji xie pei jian	831
+其他机用钳类	qi ta ji yong qian lei	1346
+其他家装电缆	qi ta jia zhuang dian lan	1861
+其他剪刀	qi ta jian dao	2353
+其他检修工具	qi ta jian xiu gong ju	2260
+其他减压表	qi ta jian ya biao	1440
+其他交流焊机	qi ta jiao liu han ji	1437
+其他脚轮	qi ta jiao lun	424
+其它绝缘工具	qi ta jue yuan gong ju	2220
+其他螺母	qi ta luo mu	299
+其他螺栓	qi ta luo shuan	308
+其他螺丝	qi ta luo si	290
+其他麻花钻头	qi ta ma hua zuan tou	825
+其他木工刃具	qi ta mu gong ren ju	801
+其他气动元件	qi ta qi dong yuan jian	1970
+其他气瓶	qi ta qi ping	1431
+其他钳类	qi ta qian lei	2370
+其他清洗机	qi ta qing xi ji	1278
+其他三角带	qi ta san jiao dai	1327
+其他手套	qi ta shou tao	207
+其他水泵	qi ta shui beng	513
+其他水泵管	qi ta shui beng guan	505
+其他套筒	qi ta tao tong	2408
+其他五金	qi ta wu jin	326
+其他吸尘器	qi ta xi chen qi	1270
+其它钻床类	qi ta zuan chuang lei	654
+气体保护焊用材料	qi ti bao hu han yong cai liao	1410
+气体传感器	qi ti chuan gan qi	1466
+气腿	qi tui	1872
+汽油插入式振动器	qi you cha ru shi zhen dong qi	1122
+汽油冲击夯	qi you chong ji hang	1132
+汽油动力	qi you dong li	1365
+汽油动力喷涂机	qi you dong li pen tu ji	2112
+汽油动力清洗机	qi you dong li qing xi ji	1279
+汽油发电机系列	qi you fa dian ji xi lie	1379
+汽油机水泵	qi you ji shui beng	1369
+汽油机消防泵	qi you ji xiao fang beng	1368
+汽油机油	qi you ji you	482
+汽油路面切割机	qi you lu mian qie ge ji	1137
+汽油抹光机	qi you mo guang ji	1117
+汽油平板夯	qi you ping ban hang	1131
+汽油污水泵	qi you wu shui beng	1367
+气源设备附件及配件	qi yuan she bei fu jian ji pei jian	1936
+气凿气锤	qi zao qi chui	2085
+气爪	qi zhao	2031
+起重设备附件及配件	qi zhong she bei fu jian ji pei jian	708
+起重铁滑车	qi zhong tie hua che	1657
+千分比较仪	qian fen bi jiao yi	1052
+千分表	qian fen biao	1069
+千分尺附件	qian fen chi fu jian	1028
+千分尺检定专用量块	qian fen chi jian ding zhuan yong liang kuai	1025
+钎杆	qian gan	1874
+钳工锤	qian gong chui	2394
+铅合金升降机	qian he jin sheng jiang ji	743
+潜孔钻钻头	qian kong zuan zuan tou	1869
+千里马磨具	qian li ma mo ju	48
+钎料	qian liao	1421
+潜水电泵	qian shui dian beng	546
+潜水电泵工程级	qian shui dian beng gong cheng ji	545
+钳型表	qian xing biao	1527
+钳型非接触核相器	qian xing fei jie chu he xiang qi	1621
+钳型接地电阻仪	qian xing jie di dian zu yi	1620
+前沿油浸泵	qian yan you jin beng	88
+牵引机专用线盘	qian yin ji zhuan yong xian pan	1647
+墙壁接杆	qiang bi jie gan	779
+墙壁开关	qiang bi kai guan	1815
+墙壁开关系列	qiang bi kai guan xi lie	1605
+墙壁开孔器	qiang bi kai kong qi	780
+枪柄电动螺丝批	qiang bing dian dong luo si pi	2162
+墙面刨墙机	qiang mian bao qiang ji	2199
+墙面打磨机系列	qiang mian da mo ji xi lie	2144
+墙面开槽机	qiang mian kai cao ji	2198
+枪尾	qiang wei	1960
+撬棒	qiao bang	2213
+桥架	qiao jia	1710
+桥式起重机	qiao shi qi zhong ji	723
+切槽车刀	qie cao che dao	915
+切断车刀	qie duan che dao	916
+切断机系列	qie duan ji xi lie	1147
+切割式污水泵	qie ge shi wu shui beng	539
+切管器	qie guan qi	2255
+切口铣刀	qie kou xi dao	966
+切削液油	qie xiao ye you	459
+琴键式砂光机	qin jian shi sha guang ji	639
+清灰机	qing hui ji	1120
+倾角表	qing jiao biao	1233
+青龙剑钉子	qing long jian ding zi	11
+青松雨衣	qing song yu yi	77
+倾斜微调可转位镗刀	qing xie wei tiao ke zhuan wei tang dao	906
+球阀	qiu fa	1980
+球栅尺	qiu shan chi	1460
+球头挂环	qiu tou gua huan	1726
+驱动电源	qu dong dian yuan	1567
+曲面砂光机	qu mian sha guang ji	636
+曲线锯	qu xian ju	2181
+曲线锯锯条	qu xian ju ju tiao	755
+曲直线封边机	qu zhi xian feng bian ji	593
+全电动搬运车	quan dian dong ban yun che	442
+全电动堆高车	quan dian dong dui gao che	441
+全封闭防化服	quan feng bi fang hua fu	244
+全磨高速钢开孔器	quan mo gao su gang kai kong qi	786
+全磨制麻花钻头	quan mo zhi ma hua zuan tou	829
+全塑防爆	quan su fang bao	1801
+全塑手持面罩	quan su shou chi mian zhao	191
+全站仪	quan zhan yi	1481
+燃比表	ran bi biao	1235
+染肚清底刀	ran du qing di dao	805
+燃气管道	ran qi guan dao	1291
+热传导油	re chuan dao you	471
+热风枪系列	re feng qiang xi lie	2145
+热继电器	re ji dian qi	1839
+热流传感器	re liu chuan gan qi	1461
+热熔器	re rong qi	2253
+热水循环泵	re shui xun huan beng	551
+热缩电缆附件	re suo dian lan fu jian	1697
+热缩套管及母排接头护罩	re suo tao guan ji mu pai jie tou hu zhao	1694
+热转印封边机	re zhuan yin feng bian ji	592
+人造板合金锯片	ren zao ban he jin ju pian	763
+人造板生产线	ren zao ban sheng chan xian	651
+日光灯	ri guang deng	1572
+日光灯管	ri guang deng guan	1571
+日辉气动工具	ri hui qi dong gong ju	139
+日辉清洗机	ri hui qing xi ji	109
+蓉创焊机	rong chuang han ji	120
+蓉创焊机直发	rong chuang han ji zhi fa	57
+熔断器	rong duan qi	1806
+乳胶涂层手套	ru jiao tu ceng shou tao	217
+软母线金具	ruan mu xian jin ju	1729
+软启动器	ruan qi dong qi	1826
+软启动器控制柜	ruan qi dong qi kong zhi gui	1825
+润滑机具	run hua ji ju	2209
+润滑油	run hua you	1228
+润滑油膏	run hua you gao	453
+润佳美工刀	run jia mei gong dao	69
+塞尺	sai chi	979
+三层单抽工具推车	san ceng dan chou gong ju tui che	1198
+三层简易工具推车	san ceng jian yi gong ju tui che	1197
+三层卷帘式网格工具推车	san ceng juan lian shi wang ge gong ju tui che	1193
+三超磨具	san chao mo ju	47
+三极管可控硅	san ji guan ke kong gui	1387
+三角钻	san jiao zuan	783
+三面刨	san mian bao	630
+三面刃铣刀	san mian ren xi dao	965
+散热风机	san re feng ji	1390
+散热器	san re qi	347
+三相插头	san xiang cha tou	1609
+三相电动扳手电动扳手	san xiang dian dong ban shou dian dong ban shou	2148
+三爪内径千分尺	san zhao nei jing qian fen chi	1041
+三针	san zhen	998
+扫地机系列	sao di ji xi lie	1259
+砂布	sha bu	1097
+刹车拆装工具	sha che chai zhuang gong ju	2262
+刹车带	sha che dai	1323
+刹车油	sha che you	1227
+砂带	sha dai	1096
+砂带机	sha dai ji	2171
+砂光机	sha guang ji	2170
+砂轮磨光片	sha lun mo guang pian	1107
+砂轮切割片	sha lun qie ge pian	1108
+砂轮整形工具	sha lun zheng xing gong ju	1089
+砂纸	sha zhi	1098
+筛分机	shai fen ji	1904
+筛网	shai wang	1905
+山辰管材	shan chen guan cai	12
+山狮脚轮	shan shi jiao lun	41
+上光剂	shang guang ji	1221
+射灯	she deng	1597
+射钉	she ding	1879
+射钉弹	she ding dan	1878
+射钉器	she ding qi	1880
+深达威仪器	shen da wei yi qi	124
+深度百分表	shen du bai fen biao	1064
+深度千分尺	shen du qian fen chi	1045
+深度游标卡尺	shen du you biao ka chi	1077
+深井泵	shen jing beng	554
+伸缩式绝缘测试杆	shen suo shi jue yuan ce shi gan	1618
+神田川液压工具	shen tian chuan ye ya gong ju	105
+生产型三坐标测量机	sheng chan xing san zuo biao ce liang ji	853
+晟航浸胶手套	sheng hang jin jiao shou tao	34
+生料带	sheng liao dai	344
+绳盘和支架	sheng pan he zhi jia	1646
+盛强无油机	sheng qiang wu you ji	134
+升压力桶	sheng ya li tong	2061
+剩余电流动作断路器	sheng yu dian liu dong zuo duan lu qi	1845
+示波器	shi bo qi	1519
+视窗式扭力扳手	shi chuang shi niu li ban shou	2334
+视窗式扭力螺丝批	shi chuang shi niu li luo si pi	2327
+世达工具	shi da gong ju	164
+世达劳保	shi da lao bao	76
+湿度传感器	shi du chuan gan qi	1465
+施工升降机	shi gong sheng jiang ji	741
+时间继电器	shi jian ji dian qi	1835
+时控继电器	shi kong ji dian qi	1834
+石棉板	shi mian ban	325
+石棉盘根	shi mian pan gen	324
+实木刀具	shi mu dao ju	821
+实木家具木地板生产线	shi mu jia ju mu di ban sheng chan xian	652
+食品封口机	shi pin feng kou ji	412
+食品级润滑脂	shi pin ji run hua zhi	458
+食品输送带	shi pin shu song dai	1314
+时栅传感器	shi shan chuan gan qi	833
+试压泵	shi ya beng	518
+实验筛	shi yan shai	1913
+试验台	shi yan tai	1243
+实用合金开孔器	shi yong he jin kai kong qi	792
+石油套管螺纹量规	shi you tao guan luo wen liang gui	1007
+石油油管螺纹量规	shi you you guan luo wen liang gui	1008
+十字螺丝批	shi zi luo si pi	2405
+手板葫芦	shou ban hu lu	730
+手扳式喷雾	shou ban shi pen wu	676
+手持式喷雾器	shou chi shi pen wu qi	675
+手持式钻孔机金刚石钻孔机	shou chi shi zuan kong ji jin gang shi zuan kong ji	2147
+手电钻	shou dian zuan	2192
+手动搬运车	shou dong ban yun che	445
+手动瓷砖切割机	shou dong ci zhuan qie ge ji	2317
+手动打包机	shou dong da bao ji	435
+手动打钉枪	shou dong da ding qiang	2309
+手动堆高车	shou dong dui gao che	444
+手动阀	shou dong fa	1979
+手动封边机	shou dong feng bian ji	590
+手动工具附件及配件	shou dong gong ju fu jian ji pei jian	2207
+手动码钉	shou dong ma ding	266
+手动平台车	shou dong ping tai che	439
+手动液压千斤顶	shou dong ye ya qian jin ding	715
+手动油抽	shou dong you chou	1343
+手工焊配件整板	shou gong han pei jian zheng ban	1399
+手工绞手	shou gong jiao shou	921
+手拉阀	shou la fa	1975
+手拉葫芦	shou la hu lu	731
+手枪式气钻	shou qiang shi qi zuan	2104
+手式电焊面罩	shou shi dian han mian zhao	195
+手套	shou tao	215
+手提插入式振动器	shou ti cha ru shi zhen dong qi	1126
+手提风力灭火器系列	shou ti feng li mie huo qi xi lie	667
+手提交流焊机	shou ti jiao liu han ji	1439
+手提平板式振动器	shou ti ping ban shi zhen dong qi	1125
+手提式尼龙工具包	shou ti shi ni long gong ju bao	1166
+手提式皮革工具包	shou ti shi pi ge gong ju bao	1160
+手推式灭火器	shou tui shi mie huo qi	260
+手压式砂光机	shou ya shi sha guang ji	641
+手摇报警器	shou yao bao jing qi	239
+手用锯条	shou yong ju tiao	886
+手用丝锥	shou yong si zhui	937
+手用锥度销子铰刀	shou yong zhui du xiao zi jiao dao	943
+手转阀	shou zhuan fa	1976
+数控裁板锯	shu kong cai ban ju	613
+数控刀柄	shu kong dao bing	871
+数控钢筋加工设备	shu kong gang jin jia gong she bei	1140
+数控工具系统附件	shu kong gong ju xi tong fu jian	872
+数控类	shu kong lei	1356
+数控镂铣机	shu kong lou xi ji	596
+输送附件及配件	shu song fu jian ji pei jian	1283
+输送管道	shu song guan dao	1297
+数显表	shu xian biao	1382
+数显分度头	shu xian fen du tou	868
+数显卡尺	shu xian ka chi	1076
+数显卡尺检定专用量块	shu xian ka chi jian ding zhuan yong liang kuai	1023
+数显气动量仪	shu xian qi dong liang yi	844
+数显式扭力扳手	shu xian shi niu li ban shou	2333
+数显式扭力螺丝批	shu xian shi niu li luo si pi	2326
+数显外径千分尺	shu xian wai jing qian fen chi	1072
+数显万能角度尺	shu xian wan neng jiao du chi	986
+数显压力表	shu xian ya li biao	1493
+刷子滚筒	shua zi gun tong	2312
+双层单抽工具推车	shuang ceng dan chou gong ju tui che	1196
+双层简易工具推车	shuang ceng jian yi gong ju tui che	1199
+双层双抽工具推车	shuang ceng shuang chou gong ju tui che	1195
+双层四抽工具推车	shuang ceng si chou gong ju tui che	1194
+双齿滚筒式搅拌机	shuang chi gun tong shi jiao ban ji	1153
+双端铣	shuang duan xi	602
+双端钻孔机	shuang duan zuan kong ji	661
+双防电焊片	shuang fang dian han pian	189
+双分裂间隔棒	shuang fen lie jian ge bang	1738
+双辊破碎机	shuang gun po sui ji	1925
+双环喉箍	shuang huan hou gu	82
+双肩尼龙工具包	shuang jian ni long gong ju bao	1165
+双角铣刀	shuang jiao xi dao	962
+双拉线用联板	shuang la xian yong lian ban	1717
+双面百分表	shuang mian bai fen biao	1051
+双面胶带	shuang mian jiao dai	490
+双面开口双轮起重滑车	shuang mian kai kou shuang lun qi zhong hua che	1656
+双面平晶	shuang mian ping jing	1016
+双母线间隔棒	shuang mu xian jian ge bang	1739
+双鸟葫芦	shuang niao hu lu	101
+双刃大孔径微调镗刀	shuang ren da kong jing wei tiao tang dao	908
+双刃可调可转位镗刀	shuang ren ke tiao ke zhuan wei tang dao	910
+双刃微调可转位镗刀	shuang ren wei tiao ke zhuan wei tang dao	909
+双头螺柱	shuang tou luo zhu	316
+双柱举升机	shuang zhu ju sheng ji	1254
+水泵附件及配件	shui beng fu jian ji pei jian	504
+水泵钳	shui beng qian	2380
+水表	shui biao	1496
+水带	shui dai	509
+水底灯	shui di deng	1585
+水鼓	shui gu	1157
+水晶头	shui jing tou	1706
+水口钳	shui kou qian	2379
+水冷式活塞机	shui leng shi huo sai ji	1944
+水龙头	shui long tou	349
+水磨机	shui mo ji	1121
+水磨机磨盘及磨块	shui mo ji mo pan ji mo kuai	1119
+水磨片	shui mo pian	1094
+水磨砂光机	shui mo sha guang ji	642
+水泥罐	shui ni guan	1148
+水平尺	shui ping chi	2363
+水平管	shui ping guan	506
+水平仪	shui ping yi	985
+水箱检修工具	shui xiang jian xiu gong ju	2280
+水准仪	shui zhun yi	1483
+水钻	shui zuan	2196
+瞬干胶系列	shun gan jiao xi lie	503
+伺服电机	si fu dian ji	565
+四海三角带	si hai san jiao dai	53
+四坑锤钻	si keng chui zuan	2203
+四轮定位仪	si lun ding wei yi	1206
+四面刨	si mian bao	625
+四柱举升机	si zhu ju sheng ji	1253
+速差自控器防坠器	su cha zi kong qi fang zhui qi	1629
+速度传传器	su du chuan chuan qi	1463
+塑壳断路器	su ke duan lu qi	1846
+速力达螺杆机	su li da luo gan ji	137
+塑料翻斗工具箱	su liao fan dou gong ju xiang	1184
+塑料管道	su liao guan dao	1289
+塑料焊枪系列	su liao han qiang xi lie	1429
+塑料拉杆安全箱	su liao la gan an quan xiang	1179
+塑料拉杆工具箱	su liao la gan gong ju xiang	1182
+塑料破碎机	su liao po sui ji	1926
+塑料润滑脂	su liao run hua zhi	457
+塑料手提安全箱	su liao shou ti an quan xiang	1178
+塑料手提工具箱	su liao shou ti gong ju xiang	1183
+塑料原料修补胶	su liao yuan liao xiu bu jiao	1286
+塑铝稳态复合管	su lv wen tai fu he guan	354
+隧道灯	sui dao deng	1588
+榫头机	sun tou ji	607
+榫眼机	sun yan ji	603
+梭动阀	suo dong fa	2019
+锁扣	suo kou	399
+塔尺	ta chi	1477
+塔式起重机	ta shi qi zhong ji	722
+台虎钳	tai hu qian	2214
+台虎钳系列	tai hu qian xi lie	1348
+台阶螺母	tai jie luo mu	304
+台锯	tai ju	2179
+台面	tai mian	1188
+太平洋铝线	tai ping yang lv xian	65
+太平洋铜线	tai ping yang tong xian	66
+台式封口机	tai shi feng kou ji	431
+台式砂轮机	tai shi sha lun ji	1351
+台式钻孔机金刚石钻孔机	tai shi zuan kong ji jin gang shi zuan kong ji	2146
+太阳能灯	tai yang neng deng	1589
+太阳能光控电焊面罩	tai yang neng guang kong dian han mian zhao	193
+台钻	tai zuan	1363
+碳棒	tan bang	1416
+弹垫	tan dian	297
+碳钢焊材	tan gang han cai	1412
+弹簧	tan huang	272
+弹簧拆装工具	tan huang chai zhuang gong ju	2269
+碳墨布	tan mo bu	1085
+探伤仪	tan shang yi	1236
+探头	tan tou	179
+陶瓷刀片	tao ci dao pian	881
+陶瓷量块角度量块	tao ci liang kuai jiao du liang kuai	1022
+逃生面罩	tao sheng mian zhao	240
+套式铰刀	tao shi jiao dao	942
+套式立铣刀	tao shi li xi dao	968
+套丝机系列	tao si ji xi lie	1354
+套筒	tao tong	2412
+套筒扳手	tao tong ban shou	2417
+套筒接杆转换头	tao tong jie gan zhuan huan tou	2409
+套筒螺丝批	tao tong luo si pi	2401
+套筒组套	tao tong zu tao	2413
+特殊工业润滑油	te shu gong ye run hua you	470
+特殊胶带	te shu jiao dai	489
+特种螺丝批	te zhong luo si pi	2398
+特种润滑脂	te zhong run hua zhi	456
+梯形螺纹量规	ti xing luo wen liang gui	1012
+梯形丝锥	ti xing si zhui	936
+添安仪器	tian an yi qi	125
+天工轧制麻花钻头	tian gong zha zhi ma hua zuan tou	827
+天花灯	tian hua deng	1599
+天花灯套件	tian hua deng tao jian	1565
+天花灯外壳	tian hua deng wai ke	1570
+添加剂	tian jia ji	1216
+天下水泵	tian xia shui beng	90
+天中天钻头	tian zhong tian zuan tou	104
+调光器	tiao guang qi	1562
+调色器	tiao se qi	1561
+调速器	tiao su qi	2021
+跳线线夹压缩型	tiao xian xian jia ya suo xing	1741
+调直机系列	tiao zhi ji xi lie	1145
+铁钉	tie ding	268
+铁链	tie lian	269
+贴面板生产线	tie mian ban sheng chan xian	650
+铁泡沫桶	tie pao mo tong	1269
+铁皮剪	tie pi jian	2354
+贴片	tie pian	1535
+贴片电容	tie pian dian rong	1546
+铁丝网	tie si wang	367
+铁丝系列	tie si xi lie	261
+铁梯	tie ti	396
+铁质抽屉工具箱	tie zhi chou ti gong ju xiang	1177
+铁质翻斗工具箱	tie zhi fan dou gong ju xiang	1176
+铁质手提工具箱	tie zhi shou ti gong ju xiang	1175
+庭院灯	ting yuan deng	1582
+同步带	tong bu dai	1325
+筒灯	tong deng	1598
+筒灯套件	tong deng tao jian	1566
+筒灯外壳	tong deng wai ke	1569
+通风设备附件及配件	tong feng she bei fu jian ji pei jian	683
+铜管多路接头	tong guan duo lu jie tou	1999
+铜管压端子	tong guan ya duan zi	1763
+铜及铜合金焊材	tong ji tong he jin han cai	1414
+铜开口接线端子	tong kai kou jie xian duan zi	1762
+通孔铜铝连接管	tong kong tong lv lian jie guan	1757
+铜铝过渡板闪光焊	tong lv guo du ban shan guang han	1742
+铜铝接线端子	tong lv jie xian duan zi	1764
+铜铝连接管	tong lv lian jie guan	1760
+铜铝母线伸缩节母线与设备连接	tong lv mu xian shen suo jie mu xian yu she bei lian jie	1745
+铜母线伸缩节	tong mu xian shen suo jie	1744
+铜内外丝变径	tong nei wai si bian jing	1998
+铜内外丝接头	tong nei wai si jie tou	1997
+铜球阀	tong qiu fa	1981
+铜三通接头	tong san tong jie tou	2001
+桶式干湿两用吸尘器	tong shi gan shi liang yong xi chen qi	1273
+同硕视贝	tong shuo shi bei	61
+铜丝网	tong si wang	365
+铜弯通接头	tong wan tong jie tou	2000
+统一润滑油	tong yi run hua you	45
+通用长度测量仪	tong yong chang du ce liang yi	849
+通用宽带砂光机	tong yong kuan dai sha guang ji	635
+铜闸阀	tong zha fa	1985
+同轴端子压接钳	tong zhou duan zi ya jie qian	2233
+头戴翻盖不粘渣面罩	tou dai fan gai bu zhan zha mian zhao	192
+头戴式电焊面罩	tou dai shi dian han mian zhao	198
+投光灯	tou guang deng	1592
+投光灯外壳	tou guang deng wai ke	1568
+涂安喷涂机	tu an pen tu ji	147
+凸半圆铣刀	tu ban yuan xi dao	958
+涂胶机	tu jiao ji	585
+凸轮轴检查仪	tu lun zhou jian cha yi	856
+推台锯	tui tai ju	615
+拖车绳	tuo che sheng	201
+托辊	tuo gun	1301
+拖拉机牵引机	tuo la ji qian yin ji	1654
+拓利亚电子工具	tuo li ya dian zi gong ju	161
+脱硫泵	tuo liu beng	528
+脱水机系列	tuo shui ji xi lie	1266
+瓦斯枪	wa si qiang	1881
+外挂储物箱	wai gua chu wu xiang	1187
+外径千分尺	wai jing qian fen chi	1049
+外六角自攻钉	wai liu jiao zi gong ding	287
+外圆车刀	wai yuan che dao	918
+外圆螺纹车刀	wai yuan luo wen che dao	919
+弯箍机系列	wan gu ji xi lie	1144
+弯管器	wan guan qi	2254
+弯弧机系列	wan hu ji xi lie	1143
+烷基类灭火器	wan ji lei mie huo qi	257
+万能工具显微镜	wan neng gong ju xian wei jing	870
+万能角度尺	wan neng jiao du chi	988
+万能胶系列	wan neng jiao xi lie	497
+弯曲机系列	wan qu ji xi lie	1146
+弯曲弯箍两用机	wan qu wan gu liang yong ji	1142
+弯头	wan tou	341
+碗头挂板	wan tou gua ban	1725
+碗型砂轮	wan xing sha lun	1103
+碗形直齿插齿刀	wan xing zhi chi cha chi dao	888
+万用表	wan yong biao	2342
+万用表系列	wan yong biao xi lie	1518
+弯嘴钳	wan zui qian	2382
+往复泵	wang fu beng	521
+往复锯	wang fu ju	2191
+网管加强管	wang guan jia qiang guan	508
+网络钳	wang luo qian	2376
+网罩式外转子电机轴流风机	wang zhao shi wai zhuan zi dian ji zhou liu feng ji	693
+网状传动带	wang zhuang chuan dong dai	1321
+威达工具	wei da gong ju	72
+微动开关	wei dong kai guan	1816
+微分装置	wei fen zhuang zhi	1071
+维氏硬度计	wei shi ying du ji	839
+卫斯理	wei si li	44
+微调电阻	wei tiao dian zu	1392
+微型电机系列	wei xing dian ji xi lie	562
+微型吊车	wei xing diao che	728
+维修辅助工具	wei xiu fu zhu gong ju	2208
+位移传感器	wei yi chuan gan qi	834
+温度传感器	wen du chuan gan qi	1468
+温度指示调节仪及热电偶电阻	wen du zhi shi tiao jie yi ji re dian ou dian zu	1796
+稳压器	wen ya qi	1807
+蜗杆减速机	wo gan jian su ji	557
+涡街流量计	wo jie liu liang ji	1507
+涡流泵	wo liu beng	515
+蜗轮滚刀	wo lun gun dao	894
+涡轮机油	wo lun ji you	469
+蜗轮减速机	wo lun jian su ji	558
+涡轮流量计	wo lun liu liang ji	1506
+卧式刀调仪	wo shi dao tiao yi	854
+卧式离心泵	wo shi li xin beng	533
+卧式千斤顶	wo shi qian jin ding	714
+卧式真空吸尘器	wo shi zhen kong xi chen qi	1274
+沃兹工业级合金锯片	wo zi gong ye ji he jin ju pian	761
+无尘干机	wu chen gan ji	1210
+无尘锯类	wu chen ju lei	2177
+无动力风机系列	wu dong li feng ji xi lie	688
+无堵塞	wu du se	538
+无盖零件盒	wu gai ling jian he	1180
+无功补偿控制器	wu gong bu chang kong zhi qi	1804
+钨极氩弧焊机	wu ji ya hu han ji	1457
+五坑电锤钻	wu keng dian chui zuan	796
+五坑六角锤钻	wu keng liu jiao chui zuan	2202
+污泥脱水设备	wu ni tuo shui she bei	1884
+无扭编织钢丝绳	wu niu bian zhi gang si sheng	1649
+无气喷涂机	wu qi pen tu ji	2197
+无刷电机	wu shua dian ji	566
+舞台灯	wu tai deng	1578
+无线插座	wu xian cha zuo	1607
+无线电缆线盘	wu xian dian lan xian pan	1611
+无影灯	wu ying deng	1575
+无油变频空压机	wu you bian pin kong ya ji	1942
+无油静音空压机	wu you jing yin kong ya ji	1943
+钨针	wu zhen	1417
+铣槽机	xi cao ji	601
+铣齿机	xi chi ji	584
+铣刀盘	xi dao pan	947
+洗地机系列	xi di ji xi lie	1258
+吸附式干燥机	xi fu shi gan zao ji	1940
+洗力星清洗机	xi li xing qing xi ji	108
+系列标准气缸	xi lie biao zhun qi gang	2037
+系列补心	xi lie bu xin	1994
+系列不锈钢迷气缸	xi lie bu xiu gang mi qi gang	2035
+系列超薄气缸	xi lie chao bao qi gang	2038
+系列大型搅拌机	xi lie da xing jiao ban ji	1150
+系列单向节流阀	xi lie dan xiang jie liu fa	2002
+系列管道节流阀	xi lie guan dao jie liu fa	2005
+系列管牙接头	xi lie guan ya jie tou	1996
+系列接续管及绝缘罩	xi lie jie xu guan ji jue yuan zhao	1775
+系列卡套弯头	xi lie ka tao wan tou	2003
+系列快拧接	xi lie kuai ning jie	2004
+系列螺纹弯通	xi lie luo wen wan tong	2015
+系列螺纹正三通	xi lie luo wen zheng san tong	2014
+系列螺纹直通	xi lie luo wen zhi tong	2016
+系列铝合金耐张线夹	xi lie lv he jin nai zhang xian jia	1776
+系列迷你气缸	xi lie mi ni qi gang	2036
+系列内螺纹直通	xi lie nei luo wen zhi tong	2013
+系列三通变径	xi lie san tong bian jing	2009
+系列双内牙	xi lie shuang nei ya	1993
+系列双外牙	xi lie shuang wai ya	1995
+系列四通	xi lie si tong	2008
+系列弯通	xi lie wan tong	2011
+系列五通	xi lie wu tong	2010
+系列楔形绝缘耐张线夹	xi lie xie xing jue yuan nai zhang xian jia	1778
+系列楔型弹性线夹及绝缘罩	xi lie xie xing tan xing xian jia ji jue yuan zhao	1774
+系列楔型线夹及绝缘罩	xi lie xie xing xian jia ji jue yuan zhao	1773
+系列直通	xi lie zhi tong	2012
+系列直通变径	xi lie zhi tong bian jing	2007
+系列自吸油泵	xi lie zi xi you beng	536
+系列自由安装气缸	xi lie zi you an zhuang qi gang	2032
+西菱机床	xi ling ji chuang	112
+西菱水泵	xi ling shui beng	91
+洗墙灯	xi qiang deng	1587
+洗砂机	xi sha ji	1889
+稀释剂	xi shi ji	463
+夏琅抽油泵	xia lang chou you beng	68
+线槽	xian cao	1711
+先川系列	xian chuan xi lie	156
+现代管业	xian dai guan ye	17
+线径千分尺	xian jing qian fen chi	1037
+线锯机	xian ju ji	612
+线缆剪	xian lan jian	2356
+显示屏	xian shi ping	1532
+显示器线	xian shi qi xian	1862
+线坠器	xian zhui qi	2308
+湘安安全帽	xiang an an quan mao	6
+橡胶板	xiang jiao ban	254
+橡胶锤	xiang jiao chui	2392
+橡胶管	xiang jiao guan	510
+橡胶和塑料硬度计	xiang jiao he su liao ying du ji	836
+橡胶轮	xiang jiao lun	426
+橡胶原料修补胶	xiang jiao yuan liao xiu bu jiao	1288
+镶片圆锯	xiang pian yuan ju	884
+小测头千分尺	xiao ce tou qian fen chi	1039
+小吊机	xiao diao ji	719
+消防带	xiao fang dai	249
+消防电器	xiao fang dian qi	1783
+消防手套	xiao fang shou tao	247
+消防桶消防锹	xiao fang tong xiao fang qiao	250
+消防头盔	xiao fang tou kui	248
+消防箱消防水枪	xiao fang xiang xiao fang shui qiang	255
+小开关	xiao kai guan	1705
+小老鼠泵	xiao lao shu beng	544
+小模数齿轮滚刀	xiao mo shu chi lun gun dao	895
+消声器	xiao sheng qi	1977
+小型电磁继电器	xiao xing dian ci ji dian qi	1837
+小型电棍	xiao xing dian gun	187
+小型断路器	xiao xing duan lu qi	1844
+小型磨头	xiao xing mo tou	1099
+小型砂带机	xiao xing sha dai ji	633
+小型移动搅拌机	xiao xing yi dong jiao ban ji	1154
+消音器塑料	xiao yin qi su liao	2017
+消音器铜质	xiao yin qi tong zhi	2018
+销子	xiao zi	277
+携带型短路接地线	xie dai xing duan lu jie di xian	1633
+斜断锯	xie duan ju	2190
+卸扣	xie kou	738
+斜口砂轮	xie kou sha lun	1104
+斜流风机	xie liu feng ji	690
+泄漏检测仪	xie lou jian ce yi	1523
+楔型线夹	xie xing xian jia	1721
+斜嘴钳	xie zui qian	2383
+鑫德润紧固件	xin de run jin gu jian	7
+鑫海途	xin hai tu	51
+信号灯	xin hao deng	1823
+信号发生器	xin hao fa sheng qi	1520
+信号源	xin hao yuan	1521
+芯片	xin pian	1550
+鑫文硕生料带	xin wen shuo sheng liao dai	37
+信息传输线	xin xi chuan shu xian	1864
+新型破碎机	xin xing po sui ji	1919
+型扳手	xing ban shou	2426
+型槽铣刀	xing cao xi dao	961
+行程开关	xing cheng kai guan	1819
+兴达拉马	xing da la ma	162
+型刀	xing dao	819
+型低噪声离心式鼓风机	xing di zao sheng li xin shi gu feng ji	692
+型多翼式低噪声离心风机	xing duo yi shi di zao sheng li xin feng ji	701
+型多翼式离心风机	xing duo yi shi li xin feng ji	702
+型高压离心风机	xing gao ya li xin feng ji	703
+型挂环	xing gua huan	1724
+型锅炉离心风机	xing guo lu li xin feng ji	700
+型混泥土搅拌机	xing hun ni tu jiao ban ji	1151
+型离心风机	xing li xin feng ji	707
+型铝合金耐张线夹螺栓型	xing lv he jin nai zhang xian jia luo shuan xing	1752
+型灭火器	xing mie huo qi	256
+型排气风扇	xing pai qi feng shan	697
+型全自动控制污水泵	xing quan zi dong kong zhi wu shui beng	540
+型三角带	xing san jiao dai	1328
+型双轴气缸	xing shuang zhou qi gang	2034
+兴万马农机	xing wan ma nong ji	39
+型线夹	xing xian jia	1772
+型线夹不可调式	xing xian jia bu ke tiao shi	1719
+型线夹可调式	xing xian jia ke tiao shi	1720
+型悬挂线夹	xing xuan gua xian jia	1777
+型钻头	xing zuan tou	770
+雄鹰篷布	xiong ying peng bu	2
+修边刀	xiu bian dao	818
+修边机	xiu bian ji	2180
+修补漆	xiu bu qi	1226
+修复剂	xiu fu ji	1214
+修理板	xiu li ban	1222
+蓄电池测试仪	xu dian chi ce shi yi	1525
+悬臂吊	xuan bi diao	718
+悬臂起重机	xuan bi qi zhong ji	724
+悬垂线夹	xuan chui xian jia	1755
+悬挂式干粉灭火器	xuan gua shi gan fen mie huo qi	258
+悬挂输送机	xuan gua shu song ji	1331
+旋回式破碎机	xuan hui shi po sui ji	1921
+旋具头套筒	xuan ju tou tao tong	2410
+旋切机	xuan qie ji	581
+旋涡泵	xuan wo beng	537
+旋振筛	xuan zhen shai	1916
+旋转接头	xuan zhuan jie tou	1992
+旋转连接器	xuan zhuan lian jie qi	1644
+氩弧焊配件整板	ya hu han pei jian zheng ban	1397
+氩弧焊枪配件	ya hu han qiang pei jian	1404
+压机	ya ji	579
+压接钳	ya jie qian	2378
+压力变送器	ya li bian song qi	1494
+压力表配件	ya li biao pei jian	1485
+压力传感器	ya li chuan gan qi	1469
+压力计	ya li ji	1490
+压力计截止阀	ya li ji jie zhi fa	390
+压力机系列	ya li ji xi lie	1262
+压力校验仪	ya li jiao yan yi	1489
+压力开关	ya li kai guan	1486
+压力开关不带数显	ya li kai guan bu dai shu xian	2028
+压力开关带数显	ya li kai guan dai shu xian	2027
+压力开关附件	ya li kai guan fu jian	2026
+压力控制器	ya li kong zhi qi	1488
+压力喷雾器	ya li pen wu qi	674
+压面机	ya mian ji	419
+亚明照明	ya ming zhao ming	25
+氩气减压表	ya qi jian ya biao	1443
+氩气瓶	ya qi ping	1432
+压缩型铝设备线夹	ya suo xing lv she bei xian jia	1765
+压缩型铜铝过渡设备线夹	ya suo xing tong lv guo du she bei xian jia	1766
+延长环环体整锻	yan chang huan huan ti zheng duan	1723
+验电器	yan dian qi	1623
+雁高电箱	yan gao dian xiang	26
+研磨类	yan mo lei	1087
+燕南钢锹	yan nan gang qiao	1
+燕尾槽铣刀	yan wei cao xi dao	960
+燕赵紧固件	yan zhao jin gu jian	8
+养护剂	yang hu ji	1217
+羊角锤	yang jiao chui	2395
+羊毛轮	yang mao lun	1093
+氧气管	yang qi guan	1447
+氧气减压表	yang qi jian ya biao	1442
+氧气瓶	yang qi ping	1434
+摇臂钻	yao bi zuan	1361
+液化气喷火枪	ye hua qi pen huo qiang	1448
+野崎园林	ye qi yuan lin	97
+液位继电器	ye wei ji dian qi	1833
+液位物位传感器	ye wei wu wei chuan gan qi	1470
+液压冲孔机	ye ya chong kong ji	1685
+液压钢筋剪	ye ya gang jin jian	1679
+液压工具	ye ya gong ju	2340
+液压工具类	ye ya gong ju lei	709
+液压件	ye ya jian	1305
+液压角钢加工机	ye ya jiao gang jia gong ji	1682
+液压开孔器	ye ya kai kong qi	1683
+液压牵引机	ye ya qian yin ji	1653
+液压升降平台系列	ye ya sheng jiang ping tai xi lie	423
+液压弯管机	ye ya wan guan ji	1670
+液压线缆剪	ye ya xian lan jian	1681
+液压型耐张线夹	ye ya xing nai zhang xian jia	1751
+液压油	ye ya you	468
+液压张力机被动	ye ya zhang li ji bei dong	1651
+液压张力机主动	ye ya zhang li ji zhu dong	1652
+异步同轴空压机	yi bu tong zhou kong ya ji	1949
+移鼎通对讲机	yi ding tong dui jiang ji	122
+移动发电照明灯	yi dong fa dian zhao ming deng	1544
+移动排插	yi dong pai cha	1791
+亿力清洗机	yi li qing xi ji	111
+蚁力王搬运车	yi li wang ban yun che	42
+亿迈智汇水泵	yi mai zhi hui shui beng	86
+伊米兹液压钳	yi mi zi ye ya qian	127
+一牵二一牵四走板	yi qian er yi qian si zou ban	1641
+乙炔管	yi que guan	1446
+乙炔减压表	yi que jian ya biao	1445
+乙炔瓶	yi que ping	1433
+亿狮磨浆机	yi shi mo jiang ji	15
+一体油锯导板	yi ti you ju dao ban	664
+一条线刀	yi tiao xian dao	807
+一字螺丝批	yi zi luo si pi	2406
+引爆线	yin bao xian	1876
+音箱连接线	yin xiang lian jie xian	1865
+应大风机	ying da feng ji	100
+樱花合金锯片	ying hua he jin ju pian	762
+应急灯	ying ji deng	1579
+应急电源	ying ji dian yuan	251
+硬质合金刀片	ying zhi he jin dao pian	882
+英制量块	ying zhi liang kuai	1026
+泳邦开水器	yong bang kai shui qi	14
+永磁变频	yong ci bian pin	1952
+永磁变频低压大排量	yong ci bian pin di ya da pai liang	1951
+永磁变频二级压缩	yong ci bian pin er ji ya suo	1950
+永磁除铁器	yong ci chu tie qi	1901
+永磁电机	yong ci dian ji	568
+永磁自卸式除铁器	yong ci zi xie shi chu tie qi	1900
+永大胶带	yong da jiao dai	43
+永工黄油枪	yong gong huang you qiang	160
+游标卡尺	you biao ka chi	1079
+游标卡尺检定专用量块	you biao ka chi jian ding zhuan yong liang kuai	1024
+油封拆装工具	you feng chai zhuang gong ju	2261
+油封系列	you feng xi lie	446
+有盖零件盒	you gai ling jian he	1181
+油镐系列	you gao xi lie	1112
+油管拆装工具	you guan chai zhuang gong ju	2274
+油灰刀	you hui dao	2313
+油浸泵	you jin beng	543
+油锯系列	you ju xi lie	677
+优利德仪器	you li de yi qi	123
+油桶搬运车	you tong ban yun che	440
+浴霸	yu ba	350
+羽冠电焊钳	yu guan dian han qian	118
+预绞丝补修条	yu jiao si bu xiu tiao	1740
+玉米灯	yu mi deng	1601
+雨鞋	yu xie	205
+鱼眼垫	yu yan dian	298
+雨衣	yu yi	221
+鱼越水泵	yu yue shui beng	89
+圆板牙	yuan ban ya	927
+圆棒机	yuan bang ji	606
+圆棒截断机	yuan bang jie duan ji	600
+圆棒砂光机	yuan bang sha guang ji	634
+元柄电锤钻	yuan bing dian chui zuan	798
+远传压力表	yuan chuan ya li biao	1484
+圆底刀	yuan di dao	817
+圆度仪	yuan du yi	862
+圆规	yuan gui	978
+圆角刀	yuan jiao dao	816
+圆锯机	yuan ju ji	617
+圆拉刀	yuan la dao	904
+园林机械附件及配件	yuan lin ji xie fu jian ji pei jian	662
+缘手套	yuan shou tao	1615
+圆头锤	yuan tou chui	2396
+圆头螺丝	yuan tou luo si	291
+圆推刀	yuan tui dao	901
+园艺叉铲	yuan yi cha chan	2320
+园艺剪	yuan yi jian	2322
+园艺锯	yuan yi ju	2321
+园艺小工具	yuan yi xiao gong ju	2319
+圆振筛	yuan zhen shai	1918
+圆柱度仪	yuan zhu du yi	863
+圆柱固持胶	yuan zhu gu chi jiao	499
+圆柱管螺纹丝锥	yuan zhu guan luo wen si zhui	929
+圆柱管螺纹圆板牙	yuan zhu guan luo wen yuan ban ya	926
+圆柱形铣刀	yuan zhu xing xi dao	964
+圆锥管螺纹丝锥	yuan zhui guan luo wen si zhui	928
+圆锥管螺纹圆板牙	yuan zhui guan luo wen yuan ban ya	925
+圆锥式破碎机	yuan zhui shi po sui ji	1922
+云石机	yun shi ji	2201
+云石胶	yun shi jiao	493
+扎带	za dai	1692
+造粒机	zao li ji	1887
+凿岩机	zao yan ji	1932
+凿岩机钻头	zao yan ji zuan tou	1868
+凿子	zao zi	2386
+增压泵	zeng ya beng	516
+增氧泵系列	zeng yang beng xi lie	512
+渣浆泵	zha jiang beng	532
+粘接剂	zhan jie ji	1215
+照明箱	zhao ming xiang	1780
+折叠秤	zhe die cheng	409
+折射仪	zhe she yi	1238
+振荡式砂光机	zhen dang shi sha guang ji	640
+振动棒	zhen dong bang	1127
+震动电机系列	zhen dong dian ji xi lie	561
+振动筛	zhen dong shai	1915
+诊断仪	zhen duan yi	1246
+针阀	zhen fa	1983
+针规	zhen gui	1002
+真空泵系列	zhen kong beng xi lie	1353
+真空泵油	zhen kong beng you	467
+真空表	zhen kong biao	1229
+真空发生器不带感应开关	zhen kong fa sheng qi bu dai gan ying kai guan	2025
+真空发生器带感应开关	zhen kong fa sheng qi dai gan ying kai guan	2024
+真空发生器吸盘组	zhen kong fa sheng qi xi pan zu	2023
+真空输送机	zhen kong shu song ji	1332
+振网筛	zhen wang shai	1917
+针型阀	zhen xing fa	386
+正半圆刀	zheng ban yuan dao	812
+蒸饭机	zheng fan ji	413
+正反转继电器	zheng fan zhuan ji dian qi	1831
+蒸汽炉	zheng qi lu	416
+整体橱柜生产线	zheng ti chu gui sheng chan xian	648
+整体法兰	zheng ti fa lan	379
+整体式镗刀可转位镗刀	zheng ti shi tang dao ke zhuan wei tang dao	905
+整体硬质合金铰刀	zheng ti ying zhi he jin jiao dao	876
+整体硬质合金丝锥	zheng ti ying zhi he jin si zhui	875
+整体硬质合金铣刀	zheng ti ying zhi he jin xi dao	878
+整体硬质合金钻头	zheng ti ying zhi he jin zuan tou	877
+正弦规	zheng xian gui	1018
+直柄机用铰刀	zhi bing ji yong jiao dao	946
+直柄加长立铣刀	zhi bing jia chang li xi dao	973
+直柄键槽铣刀	zhi bing jian cao xi dao	970
+直柄立铣刀	zhi bing li xi dao	974
+直柄式气钻	zhi bing shi qi zuan	2103
+直柄手用铰刀	zhi bing shou yong jiao dao	945
+直槽机用丝锥	zhi cao ji yong si zhui	941
+直尺	zhi chi	2368
+直齿轮铣刀	zhi chi lun xi dao	899
+直刀	zhi dao	820
+直刀磨刀机	zhi dao mo dao ji	623
+制动器	zhi dong qi	1785
+制动台	zhi dong tai	1244
+制动液	zhi dong ye	1223
+止回阀	zhi hui fa	1988
+止回阀类	zhi hui fa lei	382
+直角挂环	zhi jiao gua huan	1722
+直角微调可转位镗刀	zhi jiao wei tiao ke zhuan wei tang dao	907
+直联传动空压机	zhi lian chuan dong kong ya ji	1948
+直联空压机	zhi lian kong ya ji	1941
+直流电机	zhi liu dian ji	563
+直流接触器	zhi liu jie chu qi	1840
+直流潜水泵	zhi liu qian shui beng	541
+直流手工焊机	zhi liu shou gong han ji	1458
+止漏剂	zhi lou ji	1218
+直磨机	zhi mo ji	2168
+智能电网永磁式真空断路器	zhi neng dian wang yong ci shi zhen kong duan lu qi	1856
+智能电网预付费自动化设备	zhi neng dian wang yu fu fei zi dong hua she bei	1855
+智能电网自动化开关	zhi neng dian wang zi dong hua kai guan	1857
+智能稳压自动泵	zhi neng wen ya zi dong beng	553
+制砂机	zhi sha ji	1888
+指示表附件	zhi shi biao fu jian	1050
+指示灯	zhi shi deng	1577
+执手	zhi shou	329
+指纹锁	zhi wen suo	405
+植物生长灯	zhi wu sheng zhang deng	1576
+直线封边机	zhi xian feng bian ji	594
+直线规	zhi xian gui	1019
+直线筛	zhi xian shai	1914
+直向砂轮机	zhi xiang sha lun ji	2167
+指针压力表	zhi zhen ya li biao	1492
+中档高速钢开孔器	zhong dang gao su gang kai kong qi	788
+中档合金开孔器	zhong dang he jin kai kong qi	791
+终端箱	zhong duan xiang	1794
+中间继电器	zhong jian ji dian qi	1832
+轴承拆装工具	zhou cheng chai zhuang gong ju	2271
+轴承及循环系统润滑油	zhou cheng ji xun huan xi tong run hua you	466
+轴承润滑脂	zhou cheng run hua zhi	455
+轴承系列	zhou cheng xi lie	448
+轴承座系列	zhou cheng zuo xi lie	447
+轴流通风机	zhou liu tong feng ji	699
+注浆机系列	zhu jiang ji xi lie	1110
+柱塞泵	zhu sai beng	520
+柱塞式喷涂机	zhu sai shi pen tu ji	2113
+铸铁轮	zhu tie lun	425
+转换开关	zhuan huan kai guan	1822
+转速表	zhuan su biao	1231
+专业级合金锯片	zhuan ye ji he jin ju pian	765
+专业级加长木工开孔器	zhuan ye ji jia chang mu gong kai kong qi	774
+专业级木工开孔器	zhuan ye ji mu gong kai kong qi	775
+专用产品钻孔机	zhuan yong chan pin zuan kong ji	660
+专用电锤钻	zhuan yong dian chui zuan	795
+专用雕刻机	zhuan yong diao ke ji	604
+专用磨刀机	zhuan yong mo dao ji	619
+专用筛	zhuan yong shai	1908
+转子泵	zhuan zi beng	522
+转子流量计	zhuan zi liu liang ji	1502
+装配油膏	zhuang pei you gao	452
+装饰灯	zhuang shi deng	1583
+装修级合金锯片	zhuang xiu ji he jin ju pian	766
+锥柄加长立铣刀	zhui bing jia chang li xi dao	971
+锥柄键槽铣刀	zhui bing jian cao xi dao	969
+锥柄立铣刀	zhui bing li xi dao	972
+锥柄麻花钻头	zhui bing ma hua zuan tou	826
+锥柄直齿插齿刀	zhui bing zhi chi cha chi dao	887
+锥齿轮铣刀	zhui chi lun xi dao	898
+锥形流量计	zhui xing liu liang ji	1500
+自动进刀钻床	zi dong jin dao zuan chuang	1358
+自动转换开关	zi dong zhuan huan kai guan	1812
+子口苟刀	zi kou gou dao	813
+子口笋刀	zi kou sun dao	803
+字码冲	zi ma chong	2387
+自喷漆系列	zi pen qi xi lie	486
+自吸泵	zi xi beng	550
+自吸离心泵	zi xi li xin beng	549
+自行车锁	zi xing che suo	401
+自粘片	zi zhan pian	1100
+总部附件及配件	zong bu fu jian ji pei jian	74
+组合开关	zu he kai guan	1820
+组合式表面粗糙度比较样块	zu he shi biao mian cu cao du bi jiao yang kuai	981
+组套工具盒	zu tao gong ju he	2345
+钻攻两用机	zuan gong liang yong ji	1359
+钻机钻车	zuan ji zuan che	1930
+钻夹头系列	zuan jia tou xi lie	768
+钻尾钉	zuan wei ding	288
+钻尾螺丝	zuan wei luo si	284
+钻铣床	zuan xi chuang	1360

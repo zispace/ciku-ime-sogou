@@ -1,0 +1,269 @@
+# 词库名称: 技能考试
+# 词库分类: 其他
+# 词库描述: 个人专用
+# 词条样例: 北仑区、西路、跃龙通信设备、科技园区、商务
+# 解析词数: 262
+# 解析异常: 0
+
+爱妻	ai qi	149
+艾盛不锈钢	ai sheng bu xiu gang	67
+安丽	an li	93
+氨纶	an lun	62
+安盛节电	an sheng jie dian	175
+昂利康	ang li kang	83
+百福宝	bai fu bao	48
+百官福华	bai guan fu hua	164
+包线	bao xian	53
+倍尔林	bei er lin	129
+北仑区	bei lun qu	259
+倍速鑫	bei su xin	137
+波摩尔克斯	bo mo er ke si	138
+博浦	bo pu	42
+博润	bo run	196
+部件	bu jian	251
+彩钢	cai gang	187
+彩钢板	cai gang ban	124
+财政局	cai zheng ju	218
+曹娥镇	cao e zhen	204
+超力	chao li	130
+车站路	che zhan lu	253
+晨阳	chen yang	148
+陈亦冰	chen yi bing	18
+城关	cheng guan	249
+春龙反光材料	chun long fan guang cai liao	217
+慈城乍嘉	ci cheng zha jia	172
+大港铝塑板	da gang lv su ban	200
+达鸿	da hong	63
+大红鹰	da hong ying	131
+达美	da mei	80
+大榭	da xie	157
+大舟祥卫浴	da zhou xiang wei yu	49
+岱美	dai mei	78
+丹城育	dan cheng yu	213
+丹山赤水	dan shan chi shui	166
+德昌	de chang	103
+德辉	de hui	195
+帝赐	di ci	91
+帝隆赛克	di long sai ke	59
+电景宁	dian jing ning	167
+电力	dian li	239
+东渡路	dong du lu	223
+房产	fang chan	219
+方家	fang jia	203
+飞驹	fei ju	68
+枫华冠	feng hua guan	144
+丰盈	feng ying	234
+佛教	fo jiao	99
+富邦	fu bang	146
+福尔斯通	fu er si tong	31
+富宏针织	fu hong zhen zhi	214
+富田手	fu tian shou	238
+富毅华	fu yi hua	55
+钢铁销售	gang tie xiao shou	241
+格雷	ge lei	34
+工贸	gong mao	233
+罐头	guan tou	58
+广博文具	guang bo wen ju	173
+规划	gui hua	72
+贵驷	gui si	38
+海晨科技	hai chen ke ji	215
+海曙	hai shu	260
+海田	hai tian	229
+海湾	hai wan	100
+海盐	hai yan	41
+韩俊	han jun	10
+荷威尔炊具	he wei er chui ju	158
+恒德置地	heng de zhi di	242
+恒娟	heng juan	30
+恒山	heng shan	258
+恒威祥	heng wei xiang	70
+恒源呢绒	heng yuan ni rong	39
+鸿基精密铸造	hong ji jing mi zhu zao	153
+宏盛	hong sheng	98
+弘生	hong sheng	94
+鸿泰	hong tai	147
+沪杭甬	hu hang yong	92
+化俊均	hua jun jun	122
+惠康	hui kang	114
+汇鑫	hui xin	119
+吉鸿	ji hong	61
+机建	ji jian	52
+纪江英	ji jiang ying	23
+吉利	ji li	180
+集仕港	ji shi gang	170
+骥泰	ji tai	77
+暨阳	ji yang	118
+佳虹	jia hong	156
+嘉隆	jia long	179
+健力	jian li	111
+监理	jian li	230
+建设	jian she	231
+江东	jiang dong	262
+蒋海明	jiang hai ming	9
+教仪波	jiao yi bo	109
+锦纶	jin lun	197
+金润资产	jin run zi chan	225
+金属	jin shu	159
+金田铜业	jin tian tong ye	199
+金玉林	jin yu lin	16
+锦宇岭线业	jin yu ling xian ye	73
+京联毛纺	jing lian mao fang	174
+精岭	jing ling	145
+经贸	jing mao	235
+晶盛物资	jing sheng wu zi	183
+精艺	jing yi	193
+经营	jing ying	224
+句容船舶	ju rong chuan bo	36
+巨鹰集县	ju ying ji xian	152
+爵溪	jue xi	151
+卡西可	ka xi ke	102
+凯蒂	kai di	120
+凯峰	kai feng	86
+凯森	kai sen	190
+康福得	kang fu de	117
+康辉	kang hui	74
+科技园区	ke ji yuan qu	247
+科元	ke yuan	155
+空调器	kong tiao qi	182
+蓝星印染	lan xing yin ran	82
+劳勤伟	lao qin wei	25
+励博	li bo	47
+利玻塑	li bo su	81
+李弟	li di	12
+李蝶花	li die hua	17
+李璐	li lu	14
+沥青	li qing	96
+李新华	li xin hua	28
+李亚易	li ya yi	13
+联邦	lian bang	168
+粮油实业	liang you shi ye	244
+燎塬	liao yuan	110
+燎原岩	liao yuan yan	143
+鲁家	lu jia	112
+罗蒙制衣	luo meng zhi yi	207
+洛兹服饰	luo zi fu shi	206
+绿洲	lv zhou	40
+梅林街道	mei lin jie dao	191
+梅墟	mei xu	184
+民联	min lian	37
+明昊	ming hao	226
+明仪	ming yi	104
+摩尔顿	mo er dun	121
+宁海	ning hai	250
+宁兴控股	ning xing kong gu	232
+诺仕	nuo shi	64
+欧梅特	ou mei te	202
+评估	ping gu	227
+衢州	qu zhou	33
+全青青	quan qing qing	26
+任枭辉	ren xiao hui	45
+荣佳	rong jia	125
+融芜湖	rong wu hu	69
+瑞时	rui shi	106
+瑞源	rui yuan	71
+三同编织	san tong bian zhi	178
+三源化工	san yuan hua gong	205
+杉杉	shan shan	209
+商务	shang wu	245
+上虞	shang yu	165
+邵丹芳	shao dan fang	8
+沈波	shen bo	1
+申江汽车	shen jiang qi che	252
+申强	shen qiang	88
+申视	shen shi	79
+沈淑琼	shen shu qiong	29
+盛联	sheng lian	194
+世德惠	shi de hui	46
+石浦渔港	shi pu yu gang	128
+施政	shi zheng	21
+帅康	shuai kang	126
+水暖器材	shui nuan qi cai	192
+舜丰	shun feng	87
+舜宏	shun hong	123
+顺通话机	shun tong hua ji	116
+斯坦得	si tan de	176
+四眼矸街	si yan gan jie	212
+松鹤	song he	115
+苏利时	su li shi	171
+塑瑛动慧	su ying dong hui	43
+孙菁	sun jing	19
+孙婷婷	sun ting ting	27
+索孚	suo fu	139
+谭彬勇	tan bin yong	5
+汤臣	tang chen	222
+腾龙特克轴承	teng long te ke zhou cheng	134
+滕州腾达	teng zhou teng da	65
+天童北路	tian tong bei lu	255
+通途物业	tong tu wu ye	216
+童晓芳	tong xiao fang	15
+万隆	wan long	135
+王隘路	wang ai lu	261
+旺业	wang ye	97
+微桑菱液化	wei sang ling ye hua	141
+威森峻豪	wei sen jun hao	35
+威特	wei te	210
+温泉	wen quan	160
+翁春鑫	weng chun xin	4
+吴晶晶	wu jing jing	7
+吴玖丽	wu jiu li	22
+伍南云	wu nan yun	24
+吴侠	wu xia	20
+五洲星罐头	wu zhou xing guan tou	154
+西郊机场	xi jiao ji chang	186
+西路	xi lu	257
+喜马拉雅	xi ma la ya	163
+下应街道	xia ying jie dao	188
+橡塑制品	xiang su zhi pin	221
+消防支	xiao fang zhi	201
+新都	xin du	108
+新矸镇	xin gan zhen	243
+鑫煌模业	xin huang mo ye	161
+新隆	xin long	127
+新隆房	xin long fang	181
+新纶	xin lun	50
+新型纤维	xin xing xian wei	101
+兴澄	xing cheng	56
+雄峰	xiong feng	84
+徐龙	xu long	76
+旭友交通	xu you jiao tong	177
+雅戈尔	ya ge er	237
+雅士林	ya shi lin	75
+扬帆	yang fan	113
+杨路保税区	yang lu bao shui qu	246
+杨露露	yang lu lu	2
+羊绒	yang rong	162
+尧亮	yao liang	105
+耀马	yao ma	95
+屹东	yi dong	140
+颐禾景观	yi he jing guan	60
+逸盛	yi sheng	57
+亿英谛	yi ying di	136
+银峰电子	yin feng dian zi	189
+银泰	yin tai	132
+鄞州	yin zhou	256
+应利成漆	ying li cheng qi	54
+永杰装饰	yong jie zhuang shi	211
+永泰五金	yong tai wu jin	107
+有环驰	you huan chi	133
+有天之海	you tian zhi hai	240
+游仙	you xian	150
+宇阀门	yu fa men	32
+虞红燕	yu hong yan	3
+域江溪	yu jiang xi	220
+誉球织染	yu qiu zhi ran	66
+余姚市塑料城	yu yao shi su liao cheng	198
+源水	yuan shui	90
+元泰	yuan tai	89
+跃龙通信设备	yue long tong xin she bei	248
+韵升磁体元件	yun sheng ci ti yuan jian	208
+张敏静	zhang min jing	11
+兆隆	zhao long	51
+震旦	zhen dan	85
+镇海区	zhen hai qu	254
+正鼎	zheng ding	169
+智多星	zhi duo xing	44
+纸业	zhi ye	236
+中基印染	zhong ji yin ran	185
+中联塑料模具厂	zhong lian su liao mu ju chang	142
+周玲	zhou ling	6
+资信	zi xin	228

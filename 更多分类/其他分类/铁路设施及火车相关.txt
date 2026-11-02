@@ -1,0 +1,82 @@
+# 词库名称: 铁路设施及火车相关
+# 词库分类: 其他
+# 词库描述: 石家庄车迷制作，第一次做，请多指教
+# 词条样例: 信号机、行李车、接触网、换向手柄、受电弓
+# 解析词数: 75
+# 解析异常: 0
+
+爱护铁路	ai hu tie lu	23
+北京铁路局	bei jing tie lu ju	7
+侧窗	ce chuang	43
+柴油机组	chai you ji zu	64
+敞车	chang che	38
+大男孩	da nan hai	20
+道砟	dao zha	21
+电力机车	dian li ji che	58
+东方红	dong fang hong	54
+东风	dong feng	61
+罐车	guan che	35
+管内普快	guan nei pu kuai	29
+管内特快	guan nei te kuai	30
+管内直快	guan nei zhi kuai	31
+哈尔滨铁路局	ha er bin tie lu ju	3
+缓解	huan jie	44
+换向手柄	huan xiang shou bing	65
+火车	huo che	75
+机车	ji che	71
+建设	jian she	48
+接触网	jie chu wang	66
+晋龙	jin long	47
+京局石段	jing ju shi duan	2
+京局唐段	jing ju tang duan	1
+空调冷冻车	kong tiao leng dong che	34
+跨局普快	kua ju pu kuai	26
+跨局特快	kua ju te kuai	27
+跨局直快	kua ju zhi kuai	28
+煤水车	mei shui che	72
+鸣笛	ming di	41
+南京铁路局	nan jing tie lu ju	6
+内电	nei dian	53
+内交	nei jiao	52
+内燃机车	nei ran ji che	59
+内液	nei ye	51
+棚车	peng che	37
+平车	ping che	36
+普快	pu kuai	33
+前进	qian jin	50
+软卧车	ruan wo che	39
+软座车	ruan zuo che	67
+撒沙	sa sha	18
+撒沙筒	sa sha tong	62
+上海铁路局	shang hai tie lu ju	5
+上游	shang you	49
+韶山	shao shan	55
+沈阳铁路局	shen yang tie lu ju	4
+受电弓	shou dian gong	60
+隧道	sui dao	24
+特快	te kuai	32
+铁路	tie lu	74
+涂装	tu zhuang	19
+信号机	xin hao ji	73
+行李车	xing li che	69
+硬卧车	ying wo che	40
+硬座车	ying zuo che	68
+油箱	you xiang	56
+邮政车	you zheng che	70
+雨刷	yu shua	42
+运输	yun shu	17
+枕木	zhen mu	22
+蒸汽机车	zheng qi ji che	57
+中华之星	zhong hua zhi xing	46
+中铁八局	zhong tie ba ju	9
+中铁二局	zhong tie er ju	15
+中铁九局	zhong tie jiu ju	8
+中铁六局	zhong tie liu ju	11
+中铁七局	zhong tie qi ju	10
+中铁三局	zhong tie san ju	14
+中铁四局	zhong tie si ju	13
+中铁五局	zhong tie wu ju	12
+中铁一局	zhong tie yi ju	16
+中原之星	zhong yuan zhi xing	45
+轴式	zhou shi	25
+转向架	zhuan xiang jia	63

@@ -1,0 +1,107 @@
+# 词库名称: 中国司法职能机构词库
+# 词库分类: 其他
+# 词库描述: 中国司法职能机构
+# 词条样例: 人民法院、法院组织、司法机关、司法权
+# 解析词数: 100
+# 解析异常: 0
+
+大法官会议	da fa guan hui yi	91
+代书	dai shu	6
+地方各级人民法院	di fang ge ji ren min fa yuan	80
+地方各级人民检察院	di fang ge ji ren min jian cha yuan	61
+独立行使检察权	du li xing shi jian cha quan	47
+法官	fa guan	92
+法纪检察	fa ji jian cha	43
+法纪监督	fa ji jian du	44
+法警	fa jing	67
+法律顾问处	fa lv gu wen chu	14
+法律监督	fa lv jian du	46
+法庭	fa ting	93
+法院	fa yuan	94
+法院组织	fa yuan zu zhi	100
+高级人民法院	gao ji ren min fa yuan	79
+公安机关	gong an ji guan	32
+公安派出所	gong an pai chu suo	31
+国家安全机关	guo jia an quan ji guan	30
+基层人民法院	ji ceng ren min fa yuan	77
+检察官	jian cha guan	55
+检察机关	jian cha ji guan	64
+检察权	jian cha quan	48
+检查委员会	jian cha wei yuan hui	54
+检察委员会委员	jian cha wei yuan hui wei yuan	53
+检察员	jian cha yuan	51
+检查院派出机构	jian cha yuan pai chu ji gou	56
+检察长	jian cha zhang	52
+检察制度	jian cha zhi du	65
+检察组织	jian cha zu zhi	66
+监所检察	jian suo jian cha	34
+监所监督	jian suo jian du	35
+见习律师	jian xi lv shi	18
+兼职律师	jian zhi lv shi	15
+警察组织	jing cha zu zhi	33
+经济检察	jing ji jian cha	40
+军事法院	jun shi fa yuan	75
+军事检察院	jun shi jian cha yuan	59
+看守所	kan shou suo	28
+律师	lv shi	23
+律师法	lv shi fa	21
+律师工作者	lv shi gong zuo zhe	19
+律师机构	lv shi ji gou	22
+律师强制主义	lv shi qiang zhi zhu yi	8
+律师权利	lv shi quan li	11
+律师事务所	lv shi shi wu suo	13
+律师协会	lv shi xie hui	12
+律师刑事代理	lv shi xing shi dai li	7
+律师义务	lv shi yi wu	10
+律师资格	lv shi zi ge	9
+秘密警察	mi mi jing cha	24
+普通法纪检察	pu tong fa ji jian cha	41
+人民法院	ren min fa yuan	86
+人民检察院	ren min jian cha yuan	63
+人民警察	ren min jing cha	27
+人民陪审员	ren min pei shen yuan	69
+森林法院	sen lin fa yuan	73
+审级制度	shen ji zhi du	87
+审判独立	shen pan du li	90
+审判机关	shen pan ji guan	89
+审判监督	shen pan jian du	36
+审判权	shen pan quan	88
+审判人员	shen pan ren yuan	68
+审判委员会	shen pan wei yuan hui	72
+审判员	shen pan yuan	71
+实习律师	shi xi lv shi	17
+书记员	shu ji yuan	49
+司法部	si fa bu	3
+司法部门	si fa bu men	98
+司法档案	si fa dang an	0
+司法独立	si fa du li	95
+司法机关	si fa ji guan	99
+司法权	si fa quan	97
+司法统计	si fa tong ji	1
+司法行政	si fa xing zheng	5
+司法行政机关	si fa xing zheng ji guan	4
+司法院	si fa yuan	96
+司法助理员	si fa zhu li yuan	2
+特别法庭	te bie fa ting	82
+特别检察厅	te bie jian cha ting	57
+特殊法纪检察	te shu fa ji jian cha	42
+铁道运输检察院	tie dao yun shu jian cha yuan	58
+铁路运输法院	tie lu yun shu fa yuan	74
+武装警察	wu zhuang jing cha	25
+刑事法庭	xing shi fa ting	84
+刑事检察	xing shi jian cha	38
+刑事监督	xing shi jian du	39
+刑事警察	xing shi jing cha	26
+刑事审判庭	xing shi shen pan ting	85
+刑庭	xing ting	83
+一般监督	yi ban jian du	45
+侦查机关	zhen cha ji guan	29
+侦查监督	zhen cha jian du	37
+中级人民法院	zhong ji ren min fa yuan	78
+助理检察员	zhu li jian cha yuan	50
+助理审判员	zhu li shen pan yuan	70
+主任律师	zhu ren lv shi	16
+专门人民法院	zhuan men ren min fa yuan	76
+专门人民检察院	zhuan men ren min jian cha yuan	60
+最高人民法院	zui gao ren min fa yuan	81
+最高人民检察院	zui gao ren min jian cha yuan	62

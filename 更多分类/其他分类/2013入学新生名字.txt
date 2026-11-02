@@ -1,0 +1,70 @@
+# 词库名称: 2013入学新生名字
+# 词库分类: 其它
+# 词库描述: 方便输入
+# 词条样例: 邓若婷、刘译鸿、罗雨畅、冯潼然、董奕岑
+# 解析词数: 63
+# 解析异常: 0
+
+鲍修齐	bao xiu qi	31
+陈崔佳	chen cui jia	30
+陈翔	chen xiang	29
+程语	cheng yu	28
+代相龙	dai xiang long	27
+邓若婷	deng ruo ting	63
+董奕岑	dong yi cen	62
+冯潼然	feng tong ran	61
+韩金成	han jin cheng	26
+韩润松	han run song	25
+胡玉娴	hu yu xian	24
+贾天皓	jia tian hao	23
+江恩北	jiang en bei	60
+江婧妤	jiang jing yu	59
+蒋雨霏	jiang yu fei	58
+晋子轩	jin zi xuan	22
+李怡霏	li yi fei	57
+李梓勋	li zi xun	21
+连勇杰	lian yong jie	56
+林旃羽	lin zhan yu	20
+刘昌钧	liu chang jun	19
+刘晴宇	liu qing yu	55
+刘思畅	liu si chang	18
+柳思睿	liu si rui	53
+刘译鸿	liu yi hong	54
+刘怡鑫	liu yi xin	17
+刘子涵	liu zi han	16
+龙歆然	long xin ran	52
+罗婧怡	luo jing yi	15
+罗婉祺	luo wan qi	51
+罗雨畅	luo yu chang	50
+马靖涵	ma jing han	49
+马诗颖	ma shi ying	48
+潘帅多	pan shuai duo	47
+潘薪竹	pan xin zhu	14
+浦佳浩	pu jia hao	46
+石马图	shi ma tu	45
+谭壹心	tan yi xin	44
+唐晨晞	tang chen xi	13
+田雅涵	tian ya han	43
+田域彬	tian yu bin	12
+王登翔	wang deng xiang	42
+王璟浩	wang jing hao	41
+王洛蓓	wang luo bei	11
+王曼萁	wang man qi	10
+王心悦	wang xin yue	40
+吴佳琦	wu jia qi	39
+毋雪妍	wu xue yan	9
+吴妍	wu yan	8
+向可心	xiang ke xin	38
+谢佳利	xie jia li	7
+徐雨欣	xu yu xin	6
+俞嘉乐	yu jia le	37
+余珂	yu ke	5
+袁靖屿	yuan jing yu	36
+张睿	zhang rui	35
+张笑晨	zhang xiao chen	4
+张钰芊	zhang yu qian	3
+赵俊彪	zhao jun biao	34
+周灵辰	zhou ling chen	33
+周柳汀	zhou liu ting	2
+周默	zhou mo	32
+周相宇	zhou xiang yu	1

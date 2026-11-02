@@ -1,0 +1,155 @@
+# 词库名称: 拍拍网
+# 词库分类: 其他
+# 词库描述: 腾讯拍拍网（www.paipai.com）是腾讯旗下电子商务交易平台， 拍拍网目前主要有网游、数码、女人、男人、生活、运动、学生、特惠、明星等几大频道，其中的QQ特区还包括QCC、QQ宠物、QQ秀、QQ公仔等腾讯特色产品及服务。拍拍网拥有功能强大的在线支付平台——财付通，为用户提供安全、便捷的在线交易服务。 备注：潮流-小呆（857565654） 制作
+# 词条样例: 一口价、付款、好评、确认、中评
+# 解析词数: 148
+# 解析异常: 0
+
+阿里旺旺	a li wang wang	1
+标记发货	biao ji fa huo	107
+财付卷	cai fu juan	21
+财付通	cai fu tong	147
+彩票部落	cai piao bu luo	56
+仓库里的宝贝	cang ku li de bao bei	83
+查看卡密	cha kan ka mi	85
+差评	cha ping	134
+茶余饭后	cha yu fan hou	65
+畅谈财付通	chang tan cai fu tong	53
+超级买家	chao ji mai jia	99
+超级卖家	chao ji mai jia	98
+潮流服饰	chao liu fu shi	70
+潮流女装商圈	chao liu nv zhuang shang quan	30
+潮流小呆	chao liu xiao dai	28
+诚保	cheng bao	94
+诚信安全	cheng xin an quan	45
+诚信保证计划	cheng xin bao zheng ji hua	95
+宠乐园	chong le yuan	47
+出售中的宝贝	chu shou zhong de bao bei	81
+促销商品	cu xiao shang pin	126
+第三方信用	di san fang xin yong	20
+电脑网络	dian nao wang luo	51
+店铺冻结	dian pu dong jie	17
+店铺分类	dian pu fen lei	14
+店铺管理	dian pu guan li	11
+店铺警告	dian pu jing gao	16
+店铺认证	dian pu ren zheng	129
+店铺违规	dian pu wei gui	15
+动漫世界	dong man shi jie	39
+恶意差评	e yi cha ping	133
+二级分类	er ji fen lei	13
+二手闲置	er shou xian zhi	42
+发布新商品	fa bu xin shang pin	84
+付款	fu kuan	138
+搞笑贴图	gao xiao tie tu	40
+官方保证	guan fang bao zheng	114
+好评	hao ping	137
+互助天使	hu zhu tian shi	112
+黄金书屋	huang jin shu wu	68
+会社小呆	hui she xiao dai	29
+货到付款	huo dao fu kuan	109
+即时到帐交易	ji shi dao zhang jiao yi	92
+家有宠物	jia you chong wu	50
+交易备注	jiao yi bei zhu	105
+交易密码	jiao yi mi ma	101
+精彩活动	jing cai huo dong	72
+精品男人	jing pin nan ren	43
+居家生活	ju jia sheng huo	67
+空间	kong jian	37
+库存不足	ku cun bu zu	5
+款到发货	kuan dao fa huo	86
+链接	lian jie	139
+靓鞋靓包	liang xie liang bao	52
+驴游天下	lv you tian xia	48
+妈咪宝贝	ma mi bao bei	76
+买家	mai jia	143
+卖家	mai jia	142
+卖家经验谈	mai jia jing yan tan	71
+买家私房话	mai jia si fang hua	62
+买家投诉	mai jia tou su	24
+卖家投诉	mai jia tou su	23
+买家之星	mai jia zhi xing	117
+卖家之星	mai jia zhi xing	118
+美容护肤	mei rong hu fu	79
+密码	mi ma	102
+免费金牌	mian fei jin pai	110
+明星代言	ming xing dai yan	35
+明星拍友	ming xing pai you	119
+拍卖	pai mai	146
+拍拍红包	pai pai hong bao	22
+拍拍开店	pai pai kai dian	6
+拍拍社区	pai pai she qu	80
+拍拍时报	pai pai shi bao	55
+拍拍网	pai pai wang	148
+拍拍元勋	pai pai yuan xun	111
+拍拍助理	pai pai zhu li	141
+拍式会社	pai shi hui she	32
+拍友风采	pai you feng cai	77
+拍友明星	pai you ming xing	116
+拍照装修	pai zhao zhuang xiu	10
+拍字点亮	pai zi dian liang	27
+批量标记发货	pi liang biao ji fa huo	106
+批量付款	pi liang fu kuan	104
+便宜	pian yi	128
+评价补充	ping jia bu chong	12
+情感驿站	qing gan yi zhan	57
+求助区	qiu zhu qu	63
+确认	que ren	136
+确认收货	que ren shou huo	103
+商家认证	shang jia ren zheng	89
+商品链接	shang pin lian jie	140
+商品缺货	shang pin que huo	4
+商品视频秀	shang pin shi pin xiu	34
+社区推荐位	she qu tui jian wei	123
+摄影摄像	she ying she xiang	60
+身份证认证	shen fen zheng ren zheng	90
+收藏投资	shou cang tou zi	58
+手机认证	shou ji ren zheng	91
+手机通讯	shou ji tong xun	78
+首页推荐位	shou ye tui jian wei	124
+数字证书	shu zi zheng shu	130
+送礼许愿	song li xu yuan	46
+随身视听	sui shen shi ting	69
+淘宝旺旺	tao bao wang wang	2
+腾讯公益网官方保证	teng xun gong yi wang guan fang bao zheng	113
+天先行赔付	tian xian xing pei fu	96
+天想退就退	tian xiang tui jiu tui	97
+同城大本营	tong cheng da ben ying	33
+团购	tuan gou	144
+推荐位	tui jian wei	125
+网购达人	wang gou da ren	115
+旺铺装修	wang pu zhuang xiu	49
+旺旺	wang wang	3
+网游达人	wang you da ren	31
+网游天地	wang you tian di	74
+我要提建议	wo yao ti jian yi	44
+物流配送	wu liu pei song	7
+无奇不有	wu qi bu you	75
+销售技巧	xiao shou ji qiao	9
+新手上路	xin shou shang lu	54
+信用炒作	xin yong chao zuo	26
+兴趣圈	xing qu quan	36
+秀采风	xiu cai feng	38
+修改价格	xiu gai jia ge	131
+修改评价	xiu gai ping jia	132
+虚拟物品	xu ni wu pin	87
+宣传推广	xuan chuan tui guang	8
+一口价	yi kou jia	145
+已卖出的宝贝	yi mai chu de bao bei	82
+影音无限	ying yin wu xian	59
+优惠	you hui	127
+预存卡密	yu cun ka mi	25
+娱乐八卦	yu le ba gua	66
+元宝兑换	yuan bao dui huan	121
+元宝交流	yuan bao jiao liu	73
+元宝拍卖	yuan bao pai mai	122
+元宝推荐位	yuan bao tui jian wei	120
+元宝游戏	yuan bao you xi	64
+运动健身	yun dong jian shen	41
+帐户冻结	zhang hu dong jie	19
+帐户解冻	zhang hu jie dong	18
+支付密码	zhi fu mi ma	100
+中国工商银行银行卡认证	zhong guo gong shang yin hang yin hang ka ren zheng	88
+中介保护交易	zhong jie bao hu jiao yi	93
+中评	zhong ping	135
+珠宝首饰	zhu bao shou shi	61
+自动发货	zi dong fa huo	108

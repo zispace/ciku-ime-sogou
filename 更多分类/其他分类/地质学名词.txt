@@ -1,0 +1,104 @@
+# 词库名称: 地质学名词
+# 词库分类: 其他
+# 词库描述: 地质学专业名词
+# 词条样例: 地核、基底、硅铝层、地质学、硅镁层、区域地质学
+# 解析词数: 97
+# 解析异常: 0
+
+阿贝折射计	a bei zhe she ji	63
+阿伦阶	a lun jie	64
+阿伦期	a lun qi	65
+包气带	bao qi dai	10
+冰长石	bing chang shi	12
+波动说	bo dong shuo	67
+大气圈	da qi quan	75
+地核	di he	90
+地极	di ji	88
+地幔	di man	85
+地壳	di qiao	82
+地球	di qiu	95
+地球科学	di qiu ke xue	94
+地学	di xue	93
+地质	di zhi	97
+地质事件	di zhi shi jian	74
+地质学	di zhi xue	96
+地轴	di zhou	89
+顶峰带	ding feng dai	34
+定年	ding nian	7
+堆积	dui ji	44
+副矿物	fu kuang wu	49
+附着力	fu zhuo li	17
+盖层	gai ceng	78
+固定论	gu ding lun	72
+硅铝层	gui lv ceng	80
+硅镁层	gui mei ceng	81
+混合水	hun he shui	15
+活动大陆	huo dong da lu	30
+活动带	huo dong dai	22
+活动地热系统	huo dong di re xi tong	26
+活动断层	huo dong duan ceng	28
+活动沟造	huo dong gou zao	24
+活动构造带	huo dong gou zao dai	25
+活动论	huo dong lun	73
+活动褶皱	huo dong zhe zhou	27
+活化	huo hua	31
+活火山	huo huo shan	23
+活碳法	huo tan fa	59
+基底	ji di	79
+集料	ji liao	1
+计时	ji shi	8
+加积作用	jia ji zuo yong	2
+金刚光泽	jin gang guang ze	21
+绝对丰度	jue dui feng du	60
+绝热压缩	jue re ya suo	16
+均变论	jun bian lun	71
+宽石	kuan shi	11
+累积系数	lei ji xi shu	43
+累积因子	lei ji yin zi	41
+累积作用	lei ji zuo yong	42
+累加晕	lei jia yun	19
+羚砷锌石	ling shen xin shi	20
+脉动说	mai dong shuo	66
+磨蚀	mo shi	62
+内核	nei he	87
+年龄测定	nian ling ce ding	6
+年龄谱	nian ling pu	3
+粘着力	nian zhuo li	18
+膨胀说	peng zhang shuo	68
+普通地质学	pu tong di zhi xue	92
+器官系数	qi guan xi shu	53
+亲氧过程	qin yang guo cheng	9
+区域地质学	qu yu di zhi xue	91
+软流圈	ruan liu quan	84
+深海相	shen hai xiang	54
+渗水井	shen shui jing	58
+生物圈	sheng wu quan	76
+收缩论	shou suo lun	69
+水圈	shui quan	77
+水土病	shui tu bing	48
+酸性白土	suan xing bai tu	39
+酸性环境	suan xing huan jing	38
+酸性泉	suan xing quan	35
+酸性岩	suan xing yan	37
+酸雨	suan yu	36
+外核	wai he	86
+无球粒陨石	wu qiu li yun shi	40
+吸附铀	xi fu you	13
+吸附作用	xi fu zuo yong	14
+吸收	xi shou	57
+吸收指数	xi shou zhi shu	56
+研磨材料	yan mo cai liao	61
+岩石圈	yan shi quan	83
+阳起片岩	yang qi pian yan	32
+阳起石	yang qi shi	33
+宇宙年龄	yu zhou nian ling	4
+元素丰度	yuan su feng du	55
+元素年龄	yuan su nian ling	5
+允许环境极限	yun xu huan jing ji xian	50
+允许剂量	yun xu ji liang	51
+允许浓度	yun xu nong du	52
+灾变论	zai bian lun	70
+增生	zeng sheng	47
+增生棱柱	zeng sheng leng zhu	45
+增生楔	zeng sheng xie	46
+主动大陆边缘	zhu dong da lu bian yuan	29

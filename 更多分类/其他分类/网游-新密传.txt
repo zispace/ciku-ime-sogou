@@ -1,0 +1,201 @@
+# 词库名称: 网游-新密传
+# 词库分类: 其它
+# 词库描述: 更多《网游-新密传》信息请浏览 http://xin.766.com/
+# 词条样例: 超大型治疗药水、朝见者的项链、大型魔法药剂、沸流城、公牛项链、弓箭
+# 解析词数: 194
+# 解析异常: 0
+
+阿吉尼项链	a ji ni xiang lian	193
+阿努巴瓦神符	a nu ba wa shen fu	192
+暗夜侠	an ye xia	191
+北斗星君陵	bei dou xing jun ling	190
+比湿奴保护项链	bi shi nu bao hu xiang lian	189
+冰风暴	bing feng bao	66
+冰河项链	bing he xiang lian	188
+超大型魔法药剂	chao da xing mo fa yao ji	187
+超大型治疗药水	chao da xing zhi liao yao shui	186
+朝见者的项链	chao jian zhe de xiang lian	185
+嘲弄	chao nong	16
+嘲弄法阵	chao nong fa zhen	15
+炽焰法球	chi yan fa qiu	70
+冲击波	chong ji bo	37
+充能弹	chong neng dan	78
+穿刺神射	chuan ci shen she	5
+刺入	ci ru	4
+催眠术	cui mian shu	80
+催眠阵法	cui mian zhen fa	79
+大型魔法药剂	da xing mo fa yao ji	184
+大型治疗药水	da xing zhi liao yao shui	183
+导引箭	dao yin jian	34
+地狱之触	di yu zhi chu	54
+定身术	ding shen shu	28
+定神术	ding shen shu	81
+冻寒之触	dong han zhi chu	67
+毒箭术	du jian shu	35
+独行侠	du xing xia	182
+短剑精通	duan jian jing tong	26
+钝器精通	dun qi jing tong	41
+反向伤害	fan xiang shang hai	85
+翡翠项链	fei cui xiang lian	87
+沸流城	fei liu cheng	181
+复活的吉理卡	fu huo de ji li ka	180
+斧类精通	fu lei jing tong	10
+复生之术	fu sheng zhi shu	58
+弓箭	gong jian	178
+公牛项链	gong niu xiang lian	179
+弓系精通	gong xi jing tong	39
+光明项链	guang ming xiang lian	177
+寒冰盔甲	han bing kui jia	68
+寒冰矛	han bing mao	69
+寒冰项链	han bing xiang lian	176
+河童族长的项链	he tong zu zhang de xiang lian	175
+护法力士	hu fa li shi	174
+琥珀项链	hu po xiang lian	88
+护身符	hu shen fu	173
+唤灵法师	huan ling fa shi	172
+幻影之身	huan ying zhi shen	29
+幻影之眼	huan ying zhi yan	84
+毁灭阵法	hui mie zhen fa	76
+火箭术	huo jian shu	36
+活力项链	huo li xiang lian	171
+火山项链	huo shan xiang lian	170
+火焰风暴	huo yan feng bao	71
+火焰护盾	huo yan hu dun	73
+火焰箭	huo yan jian	72
+火焰项链	huo yan xiang lian	169
+极地项链	ji di xiang lian	168
+击退	ji tui	6
+极限移动	ji xian yi dong	57
+记忆项链	ji yi xiang lian	167
+击晕	ji yun	43
+加力	jia li	7
+加速药剂	jia su yao ji	166
+剑气诀	jian qi jue	24
+剑系精通	jian xi jing tong	27
+金刚力士	jin gang li shi	165
+金刚拳	jin gang quan	47
+紧箍咒	jin gu zhou	21
+精密项链	jing mi xiang lian	164
+精确打击	jing que da ji	8
+精确项链	jing que xiang lian	163
+精通打击	jing tong da ji	45
+巨毒项链	ju du xiang lian	162
+巨龙项链	ju long xiang lian	161
+巨人项链	ju ren xiang lian	160
+抗火药剂	kang huo yao ji	159
+空间的咒语	kong jian de zhou yu	158
+恐惧术	kong ju shu	14
+快速愈合	kuai su yu he	61
+狂武者	kuang wu zhe	157
+力量项链	li liang xiang lian	156
+连环攻击	lian huan gong ji	46
+连环闪电	lian huan shan dian	63
+灵气护身	ling qi hu shen	25
+流放之地	liu fang zhi di	155
+流星的药剂	liu xing de yao ji	154
+龙城	long cheng	153
+曼陀罗村庄	man tuo luo cun zhuang	152
+秘银项链	mi yin xiang lian	151
+密咒之盾	mi zhou zhi dun	55
+密咒之项链	mi zhou zhi xiang lian	150
+迷踪步法	mi zong bu fa	51
+冥想项链	ming xiang xiang lian	89
+魔法护盾	mo fa hu dun	31
+魔法燃烧	mo fa ran shao	40
+魔法阵	mo fa zhen	83
+魔幻比湿奴保	mo huan bi shi nu bao	149
+魔幻活力项链	mo huan huo li xiang lian	148
+魔幻记忆项链	mo huan ji yi xiang lian	147
+魔幻精确项链	mo huan jing que xiang lian	146
+魔幻巨龙项链	mo huan ju long xiang lian	145
+魔幻巨象项链	mo huan ju xiang xiang lian	144
+魔幻秘银项链	mo huan mi yin xiang lian	143
+魔幻密咒项链	mo huan mi zhou xiang lian	142
+魔幻冥想项链	mo huan ming xiang xiang lian	140
+魔幻强壮项链	mo huan qiang zhuang xiang lian	141
+魔咒法师	mo zhou fa shi	139
+能量护盾	neng liang hu dun	32
+能量项链	neng liang xiang lian	138
+念武者	nian wu zhe	137
+凝神归元	ning shen gui yuan	17
+凝神诀	ning shen jue	18
+暖流	nuan liu	82
+佩尔巴蒂项链	pei er ba di xiang lian	136
+平衡项链	ping heng xiang lian	135
+强身术	qiang shen shu	33
+枪系精通	qiang xi jing tong	9
+强壮项链	qiang zhuang xiang lian	134
+群攻术	qun gong shu	1
+燃烧项链	ran shao xiang lian	133
+燃烧之术	ran shao zhi shu	74
+热血	re xue	19
+任务	ren wu	194
+弱化阵法	ruo hua zhen fa	42
+砂岚项链	sha lan xiang lian	132
+闪电风暴	shan dian feng bao	62
+闪电攻击	shan dian gong ji	56
+闪电项链	shan dian xiang lian	130
+珊瑚仙露	shan hu xian lu	131
+闪影术	shan ying shu	30
+上古法术项链	shang gu fa shu xiang lian	129
+上古风之项链	shang gu feng zhi xiang lian	128
+上古活力项链	shang gu huo li xiang lian	127
+上古坚硬项链	shang gu jian ying xiang lian	126
+上古力量项链	shang gu li liang xiang lian	125
+上古生命项链	shang gu sheng ming xiang lian	124
+上古速度项链	shang gu su du xiang lian	123
+上古体魄项链	shang gu ti po xiang lian	122
+上古信仰项链	shang gu xin yang xiang lian	121
+圣光之助	sheng guang zhi zhu	13
+圣洁灵光	sheng jie ling guang	64
+圣灵的保护	sheng ling de bao hu	49
+生命之光	sheng ming zhi guang	60
+生命之石	sheng ming zhi shi	120
+圣印保护	sheng yin bao hu	11
+圣域烈焰项链	sheng yu lie yan xiang lian	119
+圣域之光	sheng yu zhi guang	20
+施毒术	shi du shu	23
+时空的密咒	shi kong de mi zhou	117
+石榴石项链	shi liu shi xiang lian	118
+饰品名称	shi pin ming cheng	116
+守护	shou hu	115
+霜之项链	shuang zhi xiang lian	114
+撕裂	si lie	22
+死亡阵法	si wang zhen fa	77
+死云术	si yun shu	75
+速度项链	su du xiang lian	113
+体魄项链	ti po xiang lian	112
+天山冰露	tian shan bing lu	111
+天堂雷击	tian tang lei ji	65
+天尊悍天项链	tian zun han tian xiang lian	110
+天尊惊地项链	tian zun jing di xiang lian	109
+天尊燃魔项链	tian zun ran mo xiang lian	108
+天尊弑神项链	tian zun shi shen xiang lian	107
+铜墙铁壁	tong qiang tie bi	50
+瘟疫项链	wen yi xiang lian	106
+倭族头目的项链	wo zu tou mu de xiang lian	90
+物品名称	wu pin ming cheng	105
+香巴拉	xiang ba la	104
+象之项链	xiang zhi xiang lian	103
+小型魔法药剂	xiao xing mo fa yao ji	102
+小型治疗药水	xiao xing zhi liao yao shui	101
+信仰项链	xin yang xiang lian	100
+削弱	xue ruo	53
+削弱术	xue ruo shu	52
+阎摩项链	yan mo xiang lian	99
+一般型魔法药剂	yi ban xing mo fa yao ji	98
+一般型治疗药水	yi ban xing zhi liao yao shui	97
+仪式项链	yi shi xiang lian	96
+因陀罗项链	yin tuo luo xiang lian	95
+勇者之锁	yong zhe zhi suo	94
+战嚎	zhan hao	2
+爪类精通	zhao lei jing tong	48
+赭石之项链	zhe shi zhi xiang lian	86
+真元护体	zhen yuan hu ti	12
+致命攻击	zhi ming gong ji	44
+致命之箭	zhi ming zhi jian	38
+重击	zhong ji	3
+中型魔法药剂	zhong xing mo fa yao ji	93
+中型治疗药水	zhong xing zhi liao yao shui	92
+祝福之术	zhu fu zhi shu	59
+转职	zhuan zhi	91

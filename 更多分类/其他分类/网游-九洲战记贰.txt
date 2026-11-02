@@ -1,0 +1,177 @@
+# 词库名称: 网游-九洲战记贰
+# 词库分类: 其它
+# 词库描述: 更多《网游-九洲战记贰》信息请浏览 http://xin.766.com/
+# 词条样例: 暗器、暴击、暴雨梨花枪、草原、长虹经天、法分玄素
+# 解析词数: 170
+# 解析异常: 0
+
+暗器	an qi	170
+暗影步	an ying bu	169
+霸王弓	ba wang gong	168
+霸王枪	ba wang qiang	167
+百步穿杨	bai bu chuan yang	166
+暴击	bao ji	165
+暴击倍数	bao ji bei shu	164
+暴雨梨花枪	bao yu li hua qiang	163
+被动武艺	bei dong wu yi	161
+背水	bei shui	162
+拨草寻蛇	bo cao xun she	160
+草原	cao yuan	159
+长虹经天	chang hong jing tian	158
+春风化雨	chun feng hua yu	157
+磁石	ci shi	156
+大鹏展翅	da peng zhan chi	155
+丹砂	dan sha	154
+道尽阴阳	dao jin yin yang	153
+砥石	di shi	2
+法分玄素	fa fen xuan su	152
+飞鸟投林	fei niao tou lin	151
+改制	gai zhi	150
+改制暴雨梨花枪	gai zhi bao yu li hua qiang	149
+改制干将莫邪	gai zhi gan jiang mo ye	148
+改制鬼头刀	gai zhi gui tou dao	147
+改制含沙射影	gai zhi han sha she ying	146
+改制灵宝弓	gai zhi ling bao gong	145
+改制如意珠	gai zhi ru yi zhu	144
+改制涯角枪	gai zhi ya jiao qiang	143
+改制游子弓	gai zhi you zi gong	142
+改制鱼肠	gai zhi yu chang	141
+改制圆月弯刀	gai zhi yuan yue wan dao	140
+干将莫邪	gan jiang mo ye	139
+高山流水	gao shan liu shui	138
+公卿之镖	gong qing zhi biao	133
+公卿之刀	gong qing zhi dao	137
+公卿之弓	gong qing zhi gong	136
+公卿之剑	gong qing zhi jian	135
+公卿之枪	gong qing zhi qiang	134
+古藤	gu teng	132
+骨头	gu tou	131
+关内侯之镖	guan nei hou zhi biao	126
+关内侯之刀	guan nei hou zhi dao	130
+关内侯之弓	guan nei hou zhi gong	129
+关内侯之剑	guan nei hou zhi jian	128
+关内侯之枪	guan nei hou zhi qiang	127
+鬼头刀	gui tou dao	125
+含沙射影	han sha she ying	124
+呵壁问天	he bi wen tian	123
+和合六出	he he liu chu	122
+黑金	hei jin	121
+红宝石	hong bao shi	120
+后翌落日	hou yi luo ri	119
+湖泊	hu po	118
+琥珀	hu po	3
+回马枪	hui ma qiang	117
+回首沧桑	hui shou cang sang	116
+火山	huo shan	115
+溅射	jian she	114
+金钱镖	jin qian biao	113
+金钟罩	jin zhong zhao	112
+举火烧天	ju huo shao tian	111
+矿山	kuang shan	110
+李广射石	li guang she shi	108
+离合无常	li he wu chang	109
+连击	lian ji	107
+廉颇负荆	lian po fu jing	106
+燎原百击	liao yuan bai ji	105
+林场	lin chang	104
+灵宝弓	ling bao gong	102
+凌波微步	ling bo wei bu	103
+灵巧	ling qiao	101
+灵蛇出洞	ling she chu dong	100
+流光	liu guang	98
+硫磺	liu huang	99
+流星电闪	liu xing dian shan	97
+流星赶月	liu xing gan yue	96
+流血	liu xue	95
+龙胆枪	long dan qiang	94
+龙渊剑	long yuan jian	93
+鹿角	lu jiao	92
+落日弓	luo ri gong	91
+梦醒蝶庄	meng xing die zhuang	90
+迷踪步	mi zong bu	89
+妙手空空	miao shou kong kong	88
+命中	ming zhong	87
+判官笔	pan guan bi	86
+破云见日	po yun jian ri	85
+气盖河山	qi gai he shan	84
+青龙偃月刀	qing long yan yue dao	83
+蜻蜓点水	qing ting dian shui	1
+情系短长	qing xi duan chang	82
+秋风拂尘	qiu feng fu chen	81
+丘陵	qiu ling	79
+秋日落叶	qiu ri luo ye	80
+人在遐迩	ren zai xia er	78
+日月乾坤	ri yue qian kun	77
+如意珠	ru yi zhu	76
+软木	ruan mu	75
+闪避	shan bi	73
+珊瑚	shan hu	74
+伤害	shang hai	72
+神龙摆尾	shen long bai wei	71
+声东击西	sheng dong ji xi	70
+石材	shi cai	69
+士大夫之镖	shi da fu zhi biao	64
+士大夫之刀	shi da fu zhi dao	68
+士大夫之弓	shi da fu zhi gong	67
+士大夫之剑	shi da fu zhi jian	66
+士大夫之枪	shi da fu zhi qiang	65
+兽皮	shou pi	63
+水泛青黄	shui fan qing huang	62
+水火不容	shui huo bu rong	61
+水晶	shui jing	60
+碎裂的蓝田	sui lie de lan tian	59
+碎裂的蓝田玉	sui lie de lan tian yu	58
+缩地神行	suo di shen xing	57
+踏雪无痕	ta xue wu hen	56
+体力	ti li	55
+天地乍合	tian di zha he	54
+天外飞仙	tian wai fei xian	53
+铁布衫	tie bu shan	52
+铁矿石	tie kuang shi	51
+铜矿石	tong kuang shi	50
+屠龙刀	tu long dao	49
+万物归一	wan wu gui yi	48
+武力	wu li	45
+乌铁	wu tie	47
+吴王夫差矛	wu wang fu chai mao	46
+武艺类型	wu yi lei xing	44
+武艺一览	wu yi yi lan	43
+锡矿石	xi kuang shi	41
+犀牛望月	xi niu wang yue	40
+吸收	xi shou	42
+袖里乾坤	xiu li qian kun	39
+玄铁剑	xuan tie jian	37
+玄武岩	xuan wu yan	36
+轩辕剑	xuan yuan jian	38
+雪地追踪	xue di zhui zong	35
+血滴子	xue di zi	34
+涯角枪	ya jiao qiang	33
+一箭双雕	yi jian shuang diao	32
+阴阳隔阂	yin yang ge he	31
+迎门三不	ying men san bu	30
+迎门三不过	ying men san bu guo	29
+硬木	ying mu	28
+游子弓	you zi gong	27
+鱼肠	yu chang	26
+雨打浮萍	yu da fu ping	25
+渊临深浅	yuan lin shen qian	23
+辕门射戟	yuan men she ji	22
+鸳鸯双刀	yuan yang shuang dao	24
+圆月弯刀	yuan yue wan dao	21
+越王勾践剑	yue wang gou jian jian	20
+月下踏径	yue xia ta jing	19
+云含吞吐	yun han tun tu	18
+晕眩	yun xuan	17
+增加命中等级	zeng jia ming zhong deng ji	16
+增加闪避等级	zeng jia shan bi deng ji	15
+增加吸收	zeng jia xi shou	14
+湛卢	zhan lu	12
+斩马刀	zhan ma dao	13
+丈八蛇矛	zhang ba she mao	11
+沼泽	zhao ze	10
+震天弓	zhen tian gong	8
+珍珠	zhen zhu	9
+智力	zhi li	7
+重击	zhong ji	6
+诸葛连弩	zhu ge lian nu	5
+追击	zhui ji	4

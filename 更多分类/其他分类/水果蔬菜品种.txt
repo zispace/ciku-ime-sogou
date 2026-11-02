@@ -1,0 +1,206 @@
+# 词库名称: 水果蔬菜品种
+# 词库分类: 其他
+# 词库描述: 水果蔬菜品种
+# 词条样例: 白瓜、冰糖橙、当地梨、当地李子、地产
+# 解析词数: 199
+# 解析异常: 0
+
+安梨	an li	199
+白菜	bai cai	198
+白瓜	bai gua	197
+白梨	bai li	196
+板栗	ban li	195
+北镇菜	bei zhen cai	194
+荸荠	bi qi	193
+冰糖橙	bing tang cheng	192
+菠菜	bo cai	191
+菠萝	bo luo	190
+彩椒	cai jiao	189
+草莓	cao mei	188
+朝阳枣	chao yang zao	187
+大葱	da cong	186
+大蒜	da suan	185
+当地梨	dang di li	184
+当地李子	dang di li zi	183
+地产	di chan	182
+地瓜	di gua	181
+地瓜干	di gua gan	180
+地黄瓜	di huang gua	179
+地雷瓜	di lei gua	178
+冬瓜	dong gua	177
+冬枣	dong zao	176
+豆王	dou wang	175
+发芽葱	fa ya cong	174
+凤梨瓜	feng li gua	172
+风水梨	feng shui li	173
+凤甜瓜	feng tian gua	171
+伏梨	fu li	170
+伏苹果	fu ping guo	169
+富士	fu shi	168
+旮旯	ga la	167
+伽丝瓜	ga si gua	166
+盖县菜	gai xian cai	165
+干枣	gan zao	164
+甘蔗	gan zhe	163
+疙瘩	ge da	162
+贡桔	gong ju	161
+贡梨	gong li	160
+菇茑	gu niao	158
+菇鸟	gu niao	159
+冠龙瓜	guan long gua	157
+桂圆	gui yuan	156
+哈密瓜	ha mi gua	155
+海南菜	hai nan cai	154
+杭椒	hang jiao	153
+荷兰黄瓜	he lan huang gua	152
+黑美人	hei mei ren	151
+黑皮瓜	hei pi gua	150
+黑枣	hei zao	149
+红丁	hong ding	148
+红椒	hong jiao	147
+红提	hong ti	146
+红肖梨	hong xiao li	145
+红玉	hong yu	144
+胡萝卜	hu luo bo	143
+胡柚	hu you	142
+花菜	hua cai	141
+花生	hua sheng	140
+花紫豆	hua zi dou	139
+黄瓜	huang gua	137
+皇冠梨	huang guan li	138
+黄河蜜	huang he mi	136
+黄金梨	huang jin li	135
+黄金苹果	huang jin ping guo	134
+鸡冠	ji guan	133
+鸡腿葱	ji tui cong	132
+鸡腿菇	ji tui gu	131
+茄梨	jia li	82
+尖椒	jian jiao	130
+茭瓜	jiao gua	129
+金桔	jin jie	128
+金密瓜	jin mi gua	127
+金针蘑	jin zhen mo	126
+景甜瓜	jing tian gua	124
+京亚葡萄	jing ya pu tao	125
+韭菜	jiu cai	123
+韭苔	jiu tai	122
+巨峰葡萄	ju feng pu tao	120
+桔子	ju zi	121
+蕨菜	jue cai	119
+苦瓜	ku gua	118
+苦菊	ku ju	117
+莱西	lai xi	116
+莱阳梨	lai yang li	115
+老虎屯	lao hu tun	114
+荔枝	li zhi	112
+李子	li zi	113
+菱角	ling jiao	111
+萝卜	luo bo	109
+绿提	lv ti	110
+麻椒	ma jiao	108
+马莲	ma lian	107
+马奶子葡萄	ma nai zi pu tao	106
+芒果	mang guo	105
+毛丹	mao dan	104
+毛豆	mao dou	103
+毛桃	mao tao	102
+梅豆	mei dou	100
+玫瑰香葡萄	mei gui xiang pu tao	101
+猕猴桃	mi hou tao	99
+蜜桔	mi ju	98
+明月梨	ming yue li	97
+南瓜	nan gua	96
+南国梨	nan guo li	95
+牛蒡	niu bang	94
+纽格尔	niu ge er	92
+牛腿瓜	niu tui gua	93
+蟠桃	pan tao	91
+泡椒	pao jiao	90
+配货瓜	pei huo gua	89
+皮梨	pi li	88
+枇杷果	pi pa guo	87
+品种	pin zhong	86
+普兰店芹菜	pu lan dian qin cai	85
+麒麟瓜	qi lin gua	84
+乔纳金	qiao na jin	83
+茄子	qie zi	81
+芹菜	qin cai	80
+青椒	qing jiao	79
+青蒜	qing suan	78
+人参果	ren shen guo	77
+散橙子	san cheng zi	76
+散棚柑	san peng gan	75
+桑樱	sang ying	74
+沙白瓜	sha bai gua	73
+沙果	sha guo	72
+砂糖桔	sha tang ju	71
+山东苹果	shan dong ping guo	70
+山麻楂	shan ma zha	69
+山药	shan yao	68
+山药豆	shan yao dou	67
+山楂	shan zha	66
+山楂糕	shan zha gao	65
+上海油菜	shang hai you cai	64
+生菜	sheng cai	63
+生芒果	sheng mang guo	62
+圣女果	sheng nv guo	61
+柿饼	shi bing	59
+石榴	shi liu	60
+柿子	shi zi	58
+寿光菜	shou guang cai	57
+水晶梨	shui jing li	56
+苏梨	su li	55
+蒜苗	suan miao	54
+蒜苔	suan tai	53
+茼蒿	tong hao	52
+头菜	tou cai	51
+土豆	tu dou	50
+外运小菜	wai yun xiao cai	49
+豌豆	wan dou	48
+王林	wang lin	47
+网纹瓜	wang wen gua	46
+莴笋	wo sun	45
+无花果	wu hua guo	44
+无籽瓜	wu zi gua	43
+西红柿	xi hong shi	42
+西兰花	xi lan hua	41
+西芹	xi qin	40
+线豆	xian dou	38
+鲜蘑	xian mo	39
+香菜	xiang cai	37
+箱橙子	xiang cheng zi	32
+香椿	xiang chun	36
+香菇	xiang gu	35
+香瓜	xiang gua	34
+箱桔子	xiang ju zi	31
+香梨	xiang li	33
+箱芦柑	xiang lu gan	30
+箱棚柑	xiang peng gan	29
+小白菜	xiao bai cai	28
+小葱	xiao cong	27
+小凤瓜	xiao feng gua	26
+小蜜蜂葡萄	xiao mi feng pu tao	25
+小洋葱	xiao yang cong	24
+小叶桔	xiao ye ju	23
+小玉瓜	xiao yu gua	22
+心灵美	xin ling mei	21
+星红宝	xing hong bao	20
+杏子	xing zi	19
+雪梨	xue li	18
+雪里红	xue li hong	17
+鸭梨	ya li	16
+杨梅	yang mei	15
+印度	yin du	14
+油菜	you cai	13
+油豆	you dou	12
+油麦菜	you mai cai	11
+油桃	you tao	10
+柚子	you zi	9
+玉米	yu mi	8
+芋头	yu tou	7
+元葱	yuan cong	6
+芸豆	yun dou	5
+杂果	za guo	4
+枣柿子	zao shi zi	3
+状元瓜	zhuang yuan gua	2
+粽子叶	zong zi ye	1

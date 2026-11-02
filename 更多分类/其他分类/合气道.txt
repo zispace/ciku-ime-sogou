@@ -1,0 +1,99 @@
+# 词库名称: 合气道
+# 词库分类: 其他
+# 词库描述: 关于健身武术--合气道的相关词语
+# 词条样例: 呼吸投、回转投、十字投、自由技、相半身
+# 解析词数: 92
+# 解析异常: 0
+
+半立	ban li	15
+半身	ban shen	20
+擦足	ca zu	14
+打击技	da ji ji	55
+单手抓	dan shou zhua	48
+当身技	dang shen ji	4
+道场	dao chang	65
+道馆	dao guan	64
+道主	dao zhu	2
+锻炼	duan lian	8
+多手抓	duo shou zhua	46
+二教	er jiao	88
+反面技法	fan mian ji fa	21
+反手	fan shou	39
+反手俯卧撑	fan shou fu wo cheng	6
+固技	gu ji	56
+合气道	he qi dao	92
+合气落	he qi luo	36
+黑带	hei dai	58
+黑金	hei jin	57
+横面打	heng mian da	72
+后方单手抓	hou fang dan shou zhua	44
+后方肩部抓	hou fang jian bu zhua	42
+后方两手抓	hou fang liang shou zhua	45
+后技	hou ji	67
+护身倒法	hu shen dao fa	25
+呼吸法	hu xi fa	23
+呼吸摔	hu xi shuai	31
+呼吸投	hu xi tou	84
+回转摔	hui zhuan shuai	32
+回转投	hui zhuan tou	82
+肩部抓	jian bu zhua	43
+肩部抓正面打	jian bu zhua zheng mian da	40
+肩取	jian qu	70
+角落	jiao luo	37
+咖啡带	ka fei dai	60
+咖金	ka jin	59
+蓝带	lan dai	62
+蓝金	lan jin	61
+立法	li fa	18
+李馥全	li fu quan	3
+立技	li ji	68
+两手取	liang shou qu	66
+两手抓	liang shou zhua	47
+逆半身	ni ban shen	73
+片手取	pian shou qu	75
+前打	qian da	49
+寝技	qin ji	54
+拳突	quan tu	63
+热身运动	re shen yun dong	5
+入身	ru shen	28
+入身摔	ru shen shuai	33
+入身投	ru shen tou	83
+三教	san jiao	87
+升段	sheng duan	11
+升级	sheng ji	12
+师范	shi fan	10
+十字绞	shi zi jiao	79
+十字投	shi zi tou	80
+受身	shou shen	51
+顺半身	shun ban shen	19
+四方摔	si fang shuai	35
+四方投	si fang tou	76
+四教	si jiao	86
+天地摔	tian di shuai	38
+天地投	tian di tou	81
+天平摔	tian ping shuai	34
+五教	wu jiao	85
+武源	wu yuan	91
+膝行	xi xing	24
+相半身	xiang ban shen	74
+小手返	xiao shou fan	90
+斜打	xie da	50
+心柔会	xin rou hui	52
+胸部抓	xiong bu zhua	41
+演武会	yan wu hui	13
+腰部摔	yao bu shuai	29
+腰摔	yao shuai	30
+腰投	yao tou	78
+一教	yi jiao	89
+正面打	zheng mian da	71
+正面技法	zheng mian ji fa	22
+正手俯卧撑	zheng shou fu wo cheng	7
+指导员	zhi dao yuan	9
+植芝盛平	zhi zhi sheng ping	53
+植芝央守	zhi zhi yang shou	1
+转换	zhuan huan	26
+转身	zhuan shen	27
+自由技	zi you ji	77
+坐法	zuo fa	16
+坐技	zuo ji	17
+座技	zuo ji	69

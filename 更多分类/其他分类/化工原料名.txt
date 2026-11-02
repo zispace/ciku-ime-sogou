@@ -1,0 +1,59 @@
+# 词库名称: 化工原料名
+# 词库分类: 其他
+# 词库描述: 化工原料名
+# 词条样例: 乙酸锰、氧化钴、羟基萘、鱼石脂、叔丁醇
+# 解析词数: 52
+# 解析异常: 0
+
+阿霉素	a mei su	30
+白甜菜糖	bai tian cai tang	24
+苯肼	ben jing	50
+冰醋酸	bing cu suan	39
+丙烯酸	bing xi suan	32
+草甘膦	cao gan lin	47
+地塞米松	di sai mi song	20
+丁基醋酸	ding ji cu suan	14
+二甲基吡啶	er jia ji bi ding	13
+二氧化锆	er yang hua gao	19
+二氧化钛	er yang hua tai	15
+反丁烯二酸	fan ding xi er suan	11
+反丁烯二酸的	fan ding xi er suan de	2
+高锰酸钾	gao meng suan jia	16
+铬合金	ge he jin	31
+固体石腊	gu ti shi la	23
+过氧化氢	guo yang hua qing	25
+磺胺钡	huang an bei	29
+磺胺嘧啶	huang an mi ding	22
+甲基苯并三唑	jia ji ben bing san zuo	4
+甲基吲哚	jia ji yin duo	26
+邻苯二甲酸酐	lin ben er jia suan gan	3
+磷霉素钙	lin mei su gai	28
+六磷酸钠	liu lin suan na	21
+硫酸软骨素	liu suan ruan gu su	12
+氯化聚丙烯	lv hua ju bing xi	10
+美远志根酊	mei yuan zhi gen ding	7
+柠檬酸	ning meng suan	48
+羟基萘	qiang ji nai	40
+氰亚铁酸钾	qing ya tie suan jia	6
+氢氧化钠	qing yang hua na	18
+三羟甲基丙烷	san qiang jia ji bing wan	1
+十二烷酸	shi er wan suan	17
+食盐	shi yan	51
+叔丁醇	shu ding chun	35
+顺丁烯二酐	shun ding xi er gan	8
+松节油	song jie you	33
+钛	tai	52
+碳化钙	tan hua gai	41
+碳酸锰	tan suan meng	44
+吐根酊	tu gen ding	34
+微晶纤维素	wei jing xian wei su	9
+戊二醛	wu er quan	38
+硝酸钡	xiao suan bei	42
+氧化钴	yang hua gu	43
+一水柠檬酸	yi shui ning meng suan	5
+蚁酸	yi suan	49
+乙酸锰	yi suan meng	46
+硬脂酸	ying zhi suan	36
+玉米淀粉	yu mi dian fen	27
+鱼石脂	yu shi zhi	37
+棕榈油	zong lv you	45

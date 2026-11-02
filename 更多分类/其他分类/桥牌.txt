@@ -1,0 +1,67 @@
+# 词库名称: 桥牌
+# 词库分类: 其他
+# 词库描述: 桥牌术语
+# 词条样例: 桥牌、自然叫牌法、蓝队、加叫
+# 解析词数: 60
+# 解析异常: 0
+
+百慕大杯	bai mu da bei	11
+逼叫	bi jiao	44
+长套	chang tao	16
+惩罚性加倍	cheng fa xing jia bei	3
+打宕	da dang	2
+大方块	da fang kuai	51
+大梅花	da mei hua	52
+宕墩	dang dun	6
+得克萨斯转移叫	de ke sa si zhuan yi jiao	9
+低花	di hua	19
+低花套	di hua tao	17
+垫牌	dian pai	14
+定约	ding yue	40
+墩数	dun shu	22
+二盖一	er gai yi	50
+飞牌	fei pai	36
+高花	gao hua	20
+高花套	gao hua tao	18
+关煞性叫牌	guan sha xing jiao pai	1
+黑木问叫	hei mu wen jiao	31
+挤牌	ji pai	34
+技术性加倍	ji shu xing jia bei	4
+加叫	jia jiao	49
+将吃	jiang chi	13
+交叉将吃	jiao cha jiang chi	12
+进局	jin ju	48
+进张	jin zhang	15
+精确叫牌法	jing que jiao pai fa	57
+精确制	jing que zhi	56
+卡拉培	ka la pei	42
+蓝队	lan dui	55
+蓝队梅花叫牌法	lan dui mei hua jiao pai fa	54
+蓝梅花	lan mei hua	53
+明手	ming shou	30
+逆叫	ni jiao	38
+牌点	pai dian	28
+牌力	pai li	27
+桥牌	qiao pai	60
+失张	shi zhang	21
+首攻	shou gong	33
+输墩	shu dun	24
+顺叫	shun jiao	37
+斯台曼问叫	si tai man wen jiao	8
+跳加叫	tiao jia jiao	46
+投入	tou ru	35
+问叫	wen jiao	45
+无将	wu jiang	41
+雅各比转移叫	ya ge bi zhuan yi jiao	10
+邀叫	yao jiao	43
+赢墩	ying dun	25
+有将	you jiang	7
+约定叫	yue ding jiao	39
+止叫	zhi jiao	47
+止张	zhi zhang	26
+转移叫	zhuan yi jiao	32
+自然叫牌法	zi ran jiao pai fa	59
+自然制	zi ran zhi	58
+总墩数	zong dun shu	23
+总墩数定律	zong dun shu ding lv	5
+阻击叫	zu ji jiao	29

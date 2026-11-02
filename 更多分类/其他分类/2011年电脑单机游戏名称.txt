@@ -1,0 +1,360 @@
+# 词库名称: 2011年电脑单机游戏名称
+# 词库分类: 其它
+# 词库描述: 2011年电脑游戏发售一览 欢迎补充 2011年1-12月发售的所有单机作品
+# 词条样例: 闪点行动、龙腾世纪、乐高星球大战、杀出重围、死亡空间、人类革命
+# 解析词数: 353
+# 解析异常: 0
+
+阿甘之城	a gan zhi cheng	323
+阿卡姆之城	a ka mu zhi cheng	322
+阿玛拉王国	a ma la wang guo	272
+阿瓦隆传奇	a wa long chuan qi	100
+埃德娜和哈维	ai de na he ha wei	209
+埃及艳后之谜	ai ji yan hou zhi mi	225
+埃及祖玛大冒险	ai ji zu ma da mao xian	224
+埃及祖玛高清版	ai ji zu ma gao qing ban	99
+爱丽丝	ai li si	271
+埃米莉阿彻与图坦卡蒙的诅咒	ai mi li a che yu tu tan ka meng de zu zhou	53
+矮人堡垒	ai ren bao lei	98
+暗黑破坏神	an hei po huai shen	353
+暗影捕获	an ying bu huo	270
+巴黎	ba li	97
+霸权	ba quan	190
+巴士模拟	ba shi mo ni	52
+棒球巨星	bang qiu ju xing	189
+宝库	bao ku	51
+报应	bao ying	188
+北方战争	bei fang zhan zheng	321
+被诅咒的国王	bei zu zhou de guo wang	50
+碧海蓝天	bi hai lan tian	223
+匕首谷	bi shou gu	54
+蝙蝠侠	bian fu xia	273
+编年史	bian nian shi	49
+变速	bian su	320
+边缘战士	bian yuan zhan shi	352
+不速之客	bu su zhi ke	48
+超级街霸	chao ji jie ba	151
+朝鲜	chao xian	187
+超新星	chao xin xing	47
+车祸现场	che huo xian chang	150
+尘埃	chen ai	319
+沉寂	chen ji	46
+城堡防御	cheng bao fang yu	149
+城堡天蚕变	cheng bao tian can bian	96
+惩罚	cheng fa	269
+炽焰帝国	chi yan di guo	268
+重装上阵	chong zhuang shang zhen	65534
+传送门	chuan song men	351
+刺客信条	ci ke xin tiao	350
+刺客之王	ci ke zhi wang	318
+打勾勾的記憶	da gou gou de ji yi	95
+打勾勾的记忆	da gou gou de ji yi	148
+大航海家	da hang hai jia	186
+大卡车	da ka che	208
+打破规则	da po gui ze	147
+德鲁伊	de lu yi	222
+第八区	di ba qu	44
+第二章	di er zhang	207
+地牢守护者	di lao shou hu zhe	317
+地牢围攻	di lao wei gong	316
+地球战区	di qiu zhan qu	45
+第三章	di san zhang	43
+第四章	di si zhang	42
+地下城	di xia cheng	315
+第一圣殿骑士	di yi sheng dian qi shi	314
+喋血街头	die xue jie tou	230
+丁神的诅咒扩展包	ding shen de zu zhou kuo zhan bao	94
+都市运输	du shi yun shu	185
+断剑	duan jian	41
+多佛白崖	duo fo bai ya	40
+恶魔熔炉	e mo rong lu	349
+恶魔战争	e mo zhan zheng	93
+伐木工模拟	fa mu gong mo ni	184
+菲利森的秘密	fei li sen de mi mi	92
+非洲拯救计划	fei zhou zheng jiu ji hua	221
+愤怒的小鸟	fen nu de xiao niao	313
+愤怒的小鸟之里约大冒险	fen nu de xiao niao zhi li yue da mao xian	91
+粉碎者	fen sui zhe	267
+风暴	feng bao	145
+疯狂	feng kuang	266
+疯狂回归	feng kuang hui gui	265
+疯狂机器	feng kuang ji qi	183
+复仇	fu chou	90
+钢铁苍穹	gang tie cang qiong	264
+钢铁风暴	gang tie feng bao	89
+钢铁雄心	gang tie xiong xin	88
+紅魔城伝説	gong mo cheng yun yue	220
+孤岛惊魂	gu dao jing hun	312
+孤岛危机	gu dao wei ji	348
+古希腊战争	gu xi la zhan zheng	182
+怪物猎人	guai wu lie ren	87
+鬼屋	gui wu	86
+国家的骄傲	guo jia de jiao ao	144
+国土防线	guo tu fang xian	347
+国王刺客	guo wang ci ke	311
+国王的恩赐	guo wang de en ci	143
+海盗时代	hai dao shi dai	263
+海底水渠	hai di shui qu	85
+海上战争	hai shang zhan zheng	84
+汉克哈尼的世界高尔夫	han ke ha ni de shi jie gao er fu	206
+汉密尔顿的大冒险	han mi er dun de da mao xian	142
+合金装备	he jin zhuang bei	310
+黑暗孢子	hei an bao zi	262
+黑暗时刻	hei an shi ke	39
+黑暗史诗	hei an shi shi	38
+黑道圣徒	hei dao sheng tu	261
+黑镜	hei jing	181
+黑色洛城	hei se luo cheng	309
+红河	hong he	346
+红魔城伝说	hong mo cheng yun shuo	37
+红色派系	hong se pai xi	308
+轰炸机防御战	hong zha ji fang yu zhan	83
+户外生活组合	hu wai sheng huo zu he	205
+环法赛	huan fa sai	141
+环王	huan wang	307
+幻想大战	huan xiang da zhan	140
+幻想曙光	huan xiang shu guang	139
+灰尘	hui chen	260
+回到未来	hui dao wei lai	204
+火炬之光	huo ju zhi guang	306
+火与剑	huo yu jian	26
+货运	huo yun	36
+机动小坦克	ji dong xiao tan ke	138
+极度恐慌	ji du kong huang	345
+极乐浪子特别版	ji le lang zi te bie ban	179
+急难先锋	ji nan xian feng	258
+极品飞车	ji pin fei che	305
+激情滑雪	ji qing hua xue	180
+极限卡车司机	ji xian ka che si ji	219
+激战	ji zhan	259
+家庭矛盾几十年	jia ting mao dun ji shi nian	35
+僵尸大进击	jiang shi da jin ji	304
+僵尸困境	jiang shi kun jing	257
+交错世界年度版	jiao cuo shi jie nian du ban	137
+劫后余生	jie hou yu sheng	256
+街机版	jie ji ban	136
+竞速空间	jing su kong jian	203
+酒店帝国	jiu dian di guo	34
+旧共和国	jiu gong he guo	255
+旧金山	jiu jin shan	303
+救赎	jiu shu	178
+绝命大逃亡	jue ming da tao wang	82
+崛起	jue qi	274
+卡车技能大赛	ka che ji neng da sai	135
+卡普空	ka pu kong	302
+抗体	kang ti	81
+科林麦克雷	ke lin mai ke lei	254
+克隆战争	ke long zhan zheng	344
+恐怖黎明	kong bu li ming	132
+恐龙降临日	kong long jiang lin ri	301
+空手家	kong shou jia	134
+恐水症	kong shui zheng	80
+空中冲突	kong zhong chong tu	133
+狂飙	kuang biao	299
+狂怒	kuang nu	300
+扩展包	kuo zhan bao	79
+乐高加勒比海盗	le gao jia le bi hai dao	78
+乐高星球大战	le gao xing qiu da zhan	343
+历代记	li dai ji	77
+里约大冒险	li yue da mao xian	146
+联合守卫者	lian he shou wei zhe	33
+两个世界	liang ge shi jie	253
+猎杀	lie sha	342
+零之轨迹	ling zhi gui ji	131
+流浪灵魂之玩偶屋的故事	liu lang ling hun zhi wan ou wu de gu shi	76
+龙歌	long ge	75
+龙腾世纪	long teng shi ji	341
+龙头	long tou	252
+龙与地下城	long yu di xia cheng	74
+伦敦	lun dun	130
+罗马竞技场	luo ma jing ji chang	128
+洛杉矶之战	luo shan ji zhi zhan	177
+螺旋骑士	luo xuan qi shi	129
+马克思佩恩	ma ke si pei en	298
+马术俱乐部	ma shu ju le bu	32
+漫画英雄	man hua ying xiong	297
+漫画英雄卡普空	man hua ying xiong ka pu kong	227
+美国职业棒球大联盟	mei guo zhi ye bang qiu da lian meng	251
+秘密战争	mi mi zhan zheng	127
+灭国战争	mie guo zhan zheng	250
+灭绝的复仇	mie jue de fu chou	202
+命运信仰	ming yun xin yang	340
+魔幻三杰	mo huan san jie	339
+魔能	mo neng	201
+模拟火车	mo ni huo che	31
+模拟人生	mo ni ren sheng	249
+末日混战	mo ri hun zhan	176
+末日审判	mo ri shen pan	296
+幕府将军	mu fu jiang jun	295
+南方开局	nan fang kai ju	200
+凝神	ning shen	73
+欧陆风云	ou lu feng yun	30
+派系	pai xi	175
+偏见	pian jian	29
+破碎起源	po sui qi yuan	28
+汽车总动员	qi che zong dong yuan	126
+骑马与砍杀	qi ma yu kan sha	27
+气象战士	qi xiang zhan shi	25
+潜入泰坦尼克号	qian ru tai tan ni ke hao	199
+前线国家	qian xian guo jia	125
+强力一击	qiang li yi ji	124
+桥梁建设	qiao liang jian she	24
+切尔诺贝利恐怖袭击	qie er nuo bei li kong bu xi ji	23
+秋之回忆	qiu zhi hui yi	122
+秋之回憶	qiu zhi hui yi	123
+曲棍球联盟	qu gun qiu lian meng	198
+拳皇	quan huang	121
+全面战争	quan mian zhan zheng	294
+燃烧的报应	ran shao de bao ying	72
+人类革命	ren lei ge ming	338
+人马座	ren ma zuo	174
+瑞典房车锦标赛	rui dian fang che jin biao sai	152
+赛车	sai che	71
+三点一面	san dian yi mian	70
+三位一体	san wei yi ti	293
+杀出重围	sha chu chong wei	337
+杀手	sha shou	248
+闪点行动	shan dian xing dong	336
+山谷之王	shan gu zhi wang	218
+上古卷轴	shang gu juan zhou	292
+深度黑暗	shen du hei an	69
+神鬼寓言	shen gui yu yan	291
+神秘博士	shen mi bo shi	173
+神秘传说之凯特布鲁克斯历险记	shen mi chuan shuo zhi kai te bu lu ke si li xian ji	22
+神秘视线	shen mi shi xian	172
+神秘侦探	shen mi zhen tan	171
+神怒之日	shen nu zhi ri	68
+圣地	sheng di	21
+圣母院之谜	sheng mu yuan zhi mi	67
+时代开创者	shi dai kai chuang zhe	119
+世界超级摩托车锦标赛	shi jie chao ji mo tuo che jin biao sai	20
+世界地铁第三辑	shi jie di tie di san ji	118
+世界末日	shi jie mo ri	247
+史莱姆的密室	shi lai mu de mi shi	170
+失落殖民地的传说	shi luo zhi min di de chuan shuo	120
+嗜血法医	shi xue fa yi	197
+数字战斗模拟	shu zi zhan dou mo ni	169
+四季	si ji	117
+死神与苍蝇	si shen yu cang ying	66
+死亡禁锢之屋典藏版	si wang jin gu zhi wu dian cang ban	19
+死亡空间	si wang kong jian	335
+死亡医生	si wang yi sheng	196
+死亡之旅	si wang zhi lv	18
+所罗门王的秘密	suo luo men wang de mi mi	168
+他们还活着	ta men hai huo zhe	17
+太空海盗和僵尸	tai kong hai dao he jiang shi	65
+太空化学	tai kong hua xue	64
+探索博彩岛	tan suo bo cai dao	167
+逃离疯人院	tao li feng ren yuan	195
+特殊行动	te shu xing dong	290
+腾空版	teng kong ban	166
+天际	tian ji	289
+铁血船长	tie xue chuan zhang	246
+突击小队	tu ji xiao dui	165
+突破	tu po	334
+吞食	tun shi	63
+玩具车赛	wan ju che sai	62
+万智牌旅法师对决	wan zhi pai lv fa shi dui jue	116
+王国	wang guo	245
+亡灵宝藏	wang ling bao zang	61
+未来战士	wei lai zhan shi	288
+维塔德男爵	wei ta de nan jue	194
+危险节奏终极版	wei xian jie zou zhong ji ban	115
+我的火车玩具	wo de huo che wan ju	217
+我还活着	wo hai huo zhe	244
+无敌舰队	wu di jian dui	16
+无尽的黑暗之蛇月会	wu jin de hei an zhi she yue hui	114
+无尽的任务	wu jin de ren wu	243
+巫师	wu shi	287
+武士	wu shi	60
+无限试驾	wu xian shi jia	333
+午夜迷踪	wu ye mi zong	164
+武装突袭	wu zhuang tu xi	15
+下一个大人物	xia yi ge da ren wu	14
+下一个王牌	xia yi ge wang pai	332
+仙剑奇侠传	xian jian qi xia zhuan	286
+香港	xiang gang	331
+小小星球大碰撞	xiao xiao xing qiu da peng zhuang	13
+星际战士	xing ji zhan shi	285
+星际之剑	xing ji zhi jian	242
+星球大战	xing qiu da zhan	241
+兄弟会	xiong di hui	330
+虚幻城堡	xu huan cheng bao	113
+轩辕剑外传	xuan yuan jian wai zhuan	284
+雪地履带车模拟	xue di lv dai che mo ni	163
+穴居人的预言	xue ju ren de yu yan	112
+血族英雄	xue zu ying xiong	240
+亚当之历险	ya dang zhi li xian	162
+亚尔的复仇	ya er de fu chou	12
+亚历山大大帝	ya li shan da da di	11
+亚瑟王	ya se wang	216
+亚洲行动	ya zhou xing dong	10
+烟镜	yan jing	9
+养老院牛仔	yang lao yuan niu zai	111
+妖幻鎮魂歌	yao huan zhen hun ge	215
+妖精	yao jing	59
+要塞	yao sai	239
+夜空	ye kong	214
+野生动物园大亨	ye sheng dong wu yuan da heng	8
+伊尔	yi er	7
+一个王朝的崛起	yi ge wang chao de jue qi	161
+艺妓回忆录	yi ji hui yi lu	110
+一线生机	yi xian sheng ji	283
+异形	yi xing	238
+异星陨落	yi xing yun luo	6
+益智玩具	yi zhi wan ju	213
+隐藏的秘密	yin cang de mi mi	58
+银河铁道	yin he tie dao	108
+引力之旅	yin li zhi lv	5
+阴谋	yin mou	109
+英雄传说	ying xiong chuan shuo	107
+英雄无敌	ying xiong wu di	282
+永远的毁灭公爵	yong yuan de hui mie gong jue	329
+尤达的农场	you da de nong chang	106
+幽浮	you fu	237
+幽灵大厅之青山疯人院收藏版	you ling da ting zhi qing shan feng ren yuan shou cang ban	57
+幽灵行动	you ling xing dong	281
+游戏合集	you xi he ji	191
+鱼雷艇	yu lei ting	193
+雨血	yu xue	280
+预言	yu yan	56
+远古守卫	yuan gu shou wei	328
+援军	yuan jun	4
+元素	yuan su	160
+云之遥	yun zhi yao	279
+宰特	zai te	159
+战场	zhan chang	157
+战锤	zhan chui	278
+战地	zhan di	327
+战斗国际象棋	zhan dou guo ji xiang qi	55
+战斗装甲师	zhan dou zhuang jia shi	104
+战火	zhan huo	2
+詹姆斯敦	zhan mu si dun	105
+战棋	zhan qi	156
+战神格尔沙普	zhan shen ge er sha pu	192
+斩妖除魔	zhan yao chu mo	158
+粘粘球历险记	zhan zhan qiu li xian ji	3
+战争博弈机	zhan zheng bo yi ji	1
+战争黎明	zhan zheng li ming	212
+战争黎明惩罚	zhan zheng li ming cheng fa	236
+战争元素	zhan zheng yuan su	0
+战争之人	zhan zheng zhi ren	155
+真三国无双	zhen san guo wu shuang	154
+真实垂钓	zhen shi chui diao	211
+真实赌场	zhen shi du chang	210
+真实犯罪	zhen shi fan zui	326
+阵亡统计	zhen wang tong ji	235
+蒸汽弹头	zheng qi dan tou	65535
+指环王	zhi huan wang	233
+质量效应	zhi liang xiao ying	276
+殖民军	zhi min jun	234
+致命网络	zhi ming wang luo	102
+植物大战僵尸	zhi wu da zhan jiang shi	277
+职业自行车队经理	zhi ye zi xing che dui jing li	103
+中世纪	zhong shi ji	232
+周一格斗之夜	zhou yi ge dou zhi ye	275
+周一夜晚之战	zhou yi ye wan zhi zhan	231
+咒语力量	zhou yu li liang	325
+侏罗纪公园	zhu luo ji gong yuan	101
+捉鬼敢死队	zhuo gui gan si dui	153
+子弹风暴	zi dan feng bao	324

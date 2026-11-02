@@ -1,0 +1,167 @@
+# 词库名称: 幽月梦国
+# 词库分类: 其他
+# 词库描述: 幽月梦国
+# 词条样例: 爱新觉罗依雪、叶赫那拉宛月、梦梦币、冰凝雪滢、庶公主
+# 解析词数: 160
+# 解析异常: 0
+
+爱新觉罗梦珠	ai xin jue luo meng zhu	151
+爱新觉罗晴儿	ai xin jue luo qing er	159
+爱新觉罗奕析	ai xin jue luo yi xi	156
+爱新觉罗依雪	ai xin jue luo yi xue	160
+安德公主	an de gong zhu	135
+安宁公主	an ning gong zhu	138
+安平公主	an ping gong zhu	139
+安仁公主	an ren gong zhu	137
+安贤公主	an xian gong zhu	136
+宝林	bao lin	50
+冰凝雪滢	bing ning xue ying	148
+采女	cai nv	49
+才人	cai ren	47
+侧皇后	ce huang hou	4
+侧仪后	ce yi hou	12
+侧御后	ce yu hou	8
+侧玉后	ce yu hou	16
+常在	chang zai	51
+答应	da ying	52
+多罗公主	duo luo gong zhu	98
+多罗贵公主	duo luo gui gong zhu	97
+多罗贵御公主	duo luo gui yu gong zhu	94
+多罗皇公主	duo luo huang gong zhu	95
+多罗皇御公主	duo luo huang yu gong zhu	92
+多罗尊公主	duo luo zun gong zhu	96
+多罗尊御公主	duo luo zun yu gong zhu	93
+夫人	fu ren	39
+公主	gong zhu	144
+固伦公主	gu lun gong zhu	77
+固伦贵公主	gu lun gui gong zhu	76
+固伦贵御公主	gu lun gui yu gong zhu	73
+固伦皇公主	gu lun huang gong zhu	74
+固伦皇御公主	gu lun huang yu gong zhu	71
+固伦皇御镇国公主	gu lun huang yu zhen guo gong zhu	70
+固伦皇子	gu lun huang zi	63
+固伦御皇子	gu lun yu huang zi	61
+固伦尊公主	gu lun zun gong zhu	75
+固伦尊皇子	gu lun zun huang zi	62
+固伦尊御公主	gu lun zun yu gong zhu	72
+贵妃	gui fei	22
+贵姬	gui ji	30
+贵嫔	gui pin	26
+贵人	gui ren	36
+行语公主	hang yu gong zhu	142
+赫舍里琦语	he she li qi yu	150
+和硕公主	he shuo gong zhu	84
+和硕贵公主	he shuo gui gong zhu	83
+和硕贵御公主	he shuo gui yu gong zhu	80
+和硕皇公主	he shuo huang gong zhu	81
+和硕皇御公主	he shuo huang yu gong zhu	78
+和硕皇子	he shuo huang zi	66
+和硕御皇子	he shuo yu huang zi	64
+和硕尊公主	he shuo zun gong zhu	82
+和硕尊皇子	he shuo zun huang zi	65
+和硕尊御公主	he shuo zun yu gong zhu	79
+和孝公主	he xiao gong zhu	91
+和孝贵公主	he xiao gui gong zhu	90
+和孝贵御公主	he xiao gui yu gong zhu	87
+和孝皇公主	he xiao huang gong zhu	88
+和孝皇御公主	he xiao huang yu gong zhu	85
+和孝尊公主	he xiao zun gong zhu	89
+和孝尊御公主	he xiao zun yu gong zhu	86
+护国皇子	hu guo huang zi	60
+护国御皇子	hu guo yu huang zi	58
+护国尊皇子	hu guo zun huang zi	59
+皇贵妃	huang gui fei	19
+皇贵人	huang gui ren	33
+皇后	huang hou	1
+皇御夫人	huang yu fu ren	37
+皇御公主	huang yu gong zhu	124
+皇御贵妃	huang yu gui fei	18
+皇御贵嫔	huang yu gui pin	24
+皇御贵人	huang yu gui ren	32
+皇御尊贵妃	huang yu zun gui fei	17
+皇御尊贵姬	huang yu zun gui ji	27
+皇御尊贵嫔	huang yu zun gui pin	23
+皇御尊贵人	huang yu zun gui ren	31
+皇尊侧皇后	huang zun ce huang hou	2
+皇尊贵姬	huang zun gui ji	28
+皇尊仪后	huang zun yi hou	9
+皇尊御后	huang zun yu hou	5
+皇尊玉后	huang zun yu hou	13
+监国皇子	jian guo huang zi	69
+监国御皇子	jian guo yu huang zi	67
+监国尊皇子	jian guo zun huang zi	68
+婕妤	jie yu	44
+九贵女	jiu gui nv	40
+良人	liang ren	46
+美人	mei ren	45
+梦梦币	meng meng bi	155
+升艳宫	sheng yan gong	146
+庶公主	shu gong zhu	145
+淑和公主	shu he gong zhu	123
+淑和贵公主	shu he gui gong zhu	122
+淑和皇御公主	shu he huang yu gong zhu	119
+淑和尊公主	shu he zun gong zhu	121
+淑和尊御公主	shu he zun yu gong zhu	120
+淑曼公主	shu man gong zhu	108
+淑曼贵公主	shu man gui gong zhu	107
+淑曼皇御公主	shu man huang yu gong zhu	104
+淑曼尊公主	shu man zun gong zhu	106
+淑曼尊御公主	shu man zun yu gong zhu	105
+淑艳公主	shu yan gong zhu	118
+淑艳贵公主	shu yan gui gong zhu	117
+淑艳皇御公主	shu yan huang yu gong zhu	114
+淑艳尊公主	shu yan zun gong zhu	116
+淑艳尊御公主	shu yan zun yu gong zhu	115
+淑仪公主	shu yi gong zhu	103
+淑仪贵公主	shu yi gui gong zhu	102
+淑仪皇御公主	shu yi huang yu gong zhu	99
+淑仪尊公主	shu yi zun gong zhu	101
+淑仪尊御公主	shu yi zun yu gong zhu	100
+淑莹公主	shu ying gong zhu	113
+淑莹贵公主	shu ying gui gong zhu	112
+淑莹皇御公主	shu ying huang yu gong zhu	109
+淑莹尊公主	shu ying zun gong zhu	111
+淑莹尊御公主	shu ying zun yu gong zhu	110
+婉淑	wan shu	43
+婉娴	wan xian	41
+婉仪	wan yi	42
+夏泪殇	xia lei shang	149
+小主	xiao zhu	53
+行柔公主	xing rou gong zhu	141
+行香公主	xing xiang gong zhu	143
+行玉公主	xing yu gong zhu	140
+秀女	xiu nv	54
+叶赫那拉宛月	ye he na la wan yue	157
+叶赫那拉语若	ye he na la yu ruo	158
+仪后	yi hou	11
+幽梦币	you meng bi	154
+御夫人	yu fu ren	38
+御贵妃	yu gui fei	20
+御贵嫔	yu gui pin	25
+御贵人	yu gui ren	35
+御后	yu hou	7
+玉后	yu hou	15
+御女	yu nv	48
+月梦币	yue meng bi	153
+云梦币	yun meng bi	152
+昭婧公主	zhao jing gong zhu	131
+昭婧贵公主	zhao jing gui gong zhu	130
+昭婧尊公主	zhao jing zun gong zhu	129
+昭宜公主	zhao yi gong zhu	134
+昭宜贵公主	zhao yi gui gong zhu	133
+昭宜尊公主	zhao yi zun gong zhu	132
+昭玉公主	zhao yu gong zhu	128
+昭玉贵公主	zhao yu gui gong zhu	127
+昭玉尊公主	zhao yu zun gong zhu	126
+镇国皇子	zhen guo huang zi	57
+镇国御皇子	zhen guo yu huang zi	55
+镇国尊皇子	zhen guo zun huang zi	56
+准公主	zhun gong zhu	147
+尊侧皇后	zun ce huang hou	3
+尊贵妃	zun gui fei	21
+尊贵姬	zun gui ji	29
+尊贵人	zun gui ren	34
+尊仪后	zun yi hou	10
+尊御公主	zun yu gong zhu	125
+尊御后	zun yu hou	6
+尊玉后	zun yu hou	14

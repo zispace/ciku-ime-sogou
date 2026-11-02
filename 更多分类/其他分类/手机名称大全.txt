@@ -1,0 +1,141 @@
+# 词库名称: 手机名称大全
+# 词库分类: 其他
+# 词库描述: 手机型号大全
+# 词条样例: 阿尔卡特、爱立信、萨基姆、夏普、京瓷、东方龙
+# 解析词数: 134
+# 解析异常: 0
+
+阿尔卡特	a er ka te	127
+爱肯	ai ken	89
+埃立特	ai li te	63
+爱立信	ai li xin	126
+奥丁	ao ding	82
+奥克斯	ao ke si	15
+奥盛	ao sheng	4
+奥翔	ao xiang	14
+百迪宝	bai di bao	37
+邦华	bang hua	46
+宝捷讯	bao jie xun	43
+宝码	bao ma	21
+波导	bo dao	103
+步步高	bu bu gao	108
+长虹	chang hong	94
+晨兴	chen xing	45
+创维	chuang wei	84
+大显	da xian	87
+大众	da zhong	12
+德赛	de sai	69
+迪比特	di bi te	8
+迪士尼	di shi ni	128
+东方龙	dong fang long	116
+东信	dong xin	51
+东芝	dong zhi	114
+都宝	du bao	13
+多普达	duo pu da	110
+泛泰	fan tai	120
+飞利浦	fei li pu	131
+福日	fu ri	54
+港利通	gang li tong	98
+高科	gao ke	44
+高斯贝尔	gao si bei er	32
+高新奇	gao xin qi	58
+广信	guang xin	47
+国信	guo xin	39
+海尔	hai er	104
+海诺	hai nuo	42
+海信	hai xin	96
+汉泰	han tai	55
+黑莓	hei mei	129
+恒基伟业	heng ji wei ye	73
+宏康	hong kang	66
+宏碁	hong qi	62
+互通	hu tong	59
+华立	hua li	79
+华硕	hua shuo	101
+华为	hua wei	99
+华禹	hua yu	72
+惠普	hui pu	130
+汇讯	hui xun	53
+技嘉	ji jia	91
+佳通	jia tong	92
+佳想	jia xiang	1
+嘉源	jia yuan	40
+金立	jin li	49
+金鹏	jin peng	70
+金正	jin zheng	38
+京瓷	jing ci	119
+骏域	jun yu	35
+康佳	kang jia	74
+科诺	ke nuo	25
+科盛通信	ke sheng tong xin	3
+酷派	ku pai	100
+浪潮	lang chao	7
+朗讯	lang xun	123
+乐华	le hua	17
+联创	lian chuang	27
+联想	lian xiang	109
+绿力	lv li	11
+魅族	mei zu	57
+明基	ming ji	95
+明腾	ming teng	64
+摩普达	mo pu da	2
+摩托罗拉	mo tuo luo la	132
+南极星	nan ji xing	56
+纽曼	niu man	76
+诺基亚	nuo ji ya	134
+普莱达	pu lai da	83
+普天	pu tian	61
+七喜	qi xi	107
+侨兴	qiao xing	77
+权智	quan zhi	33
+萨基姆	sa ji mu	124
+赛洛特	sai luo te	31
+三巨网	san ju wang	52
+三菱	san ling	115
+三星	san xing	122
+三洋	san yang	113
+桑达	sang da	75
+山水	shan shui	20
+深爱	shen ai	34
+神达	shen da	102
+盛泰	sheng tai	65
+首信	shou xin	50
+数源	shu yuan	5
+斯达康	si da kang	105
+松下	song xia	117
+索尼	suo ni	112
+索尼爱立信	suo ni ai li xin	133
+天珑	tian long	90
+天时达	tian shi da	81
+天语	tian yu	97
+天元	tian yuan	22
+托普	tuo pu	9
+万利达	wan li da	80
+万事通	wan shi tong	68
+唯奥	wei ao	48
+唯开	wei kai	118
+唯科	wei ke	78
+西门子	xi men zi	125
+夏普	xia pu	121
+夏新	xia xin	85
+现代	xian dai	111
+新邮通	xin you tong	67
+新中桥	xin zhong qiao	26
+雅讯达	ya xun da	23
+亿城	yi cheng	30
+亿和源	yi he yuan	19
+倚天	yi tian	71
+亿通	yi tong	86
+优酷	you ku	18
+友利通	you li tong	93
+友信达	you xin da	29
+兆讯达	zhao xun da	36
+振华欧比	zhen hua ou bi	60
+知己	zhi ji	24
+中宝	zhong bao	10
+中恒	zhong heng	28
+中桥	zhong qiao	6
+中天	zhong tian	88
+中兴	zhong xing	106
+中讯天创	zhong xun tian chuang	16
+众一	zhong yi	41

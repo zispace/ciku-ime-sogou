@@ -1,0 +1,106 @@
+# 词库名称: 常用鞋业词库
+# 词库分类: 其他
+# 词库描述: 常用鞋业词库
+# 词条样例: 粘胶剂、化学添加剂、跳舞鞋、戏剧鞋、织物
+# 解析词数: 99
+# 解析异常: 0
+
+安全插件	an quan cha jian	50
+安全鞋	an quan xie	52
+安全鞋头	an quan xie tou	51
+安全靴	an quan xue	53
+包盒	bao he	88
+苯中毒	ben zhong du	33
+绷帮机	beng bang ji	71
+部层皮	bu ceng pi	12
+布鞋	bu xie	32
+不织布	bu zhi bu	61
+插入件	cha ru jian	76
+衬里材料	chen li cai liao	68
+成型底	cheng xing di	37
+大底	da di	25
+打工	da gong	28
+单元底	dan yuan di	36
+钉子	ding zi	65
+独资	du zi	31
+二层皮	er ceng pi	11
+二手设备	er shou she bei	55
+非织布	fei zhi bu	62
+缝纫	feng ren	23
+缝纫机	feng ren ji	40
+高跟鞋	gao gen xie	30
+跟单	gen dan	26
+弓形垫	gong xing dian	48
+工作鞋	gong zuo xie	34
+股份制	gu fen zhi	29
+国际标准化组织	guo ji biao zhun hua zu zhi	21
+合成革	he cheng ge	22
+合资	he zi	20
+后帮	hou bang	7
+后跟底层	hou gen di ceng	38
+护鞋产品	hu xie chan pin	47
+滑板鞋	hua ban xie	19
+滑冰鞋	hua bing xie	6
+滑草鞋	hua cao xie	18
+化学添加剂	hua xue tian jia ji	89
+滑雪鞋	hua xue xie	5
+计算机辅助设计	ji suan ji fu zhu she ji	91
+检查	jian cha	17
+胶	jiao	4
+矫形鞋	jiao xing xie	60
+紧固件	jin gu jian	81
+进口皮革	jin kou pi ge	84
+精致鞋	jing zhi xie	85
+篮球鞋	lan qiu xie	16
+凉鞋	liang xie	49
+流动劳力	liu dong lao li	27
+旅游鞋	lv you xie	15
+慢跑鞋	man pao xie	3
+棉鞋	mian xie	14
+男鞋	nan xie	67
+内包头	nei bao tou	94
+内底	nei di	72
+粘胶剂	nian jiao ji	99
+跑鞋	pao xie	13
+皮革	pi ge	2
+平头钉	ping tou ding	63
+前帮	qian bang	1
+人造皮革	ren zao pi ge	10
+饰件	shi jian	92
+时尚靴	shi shang xue	82
+室外旅行靴	shi wai lv xing xue	59
+时装鞋	shi zhuang xie	9
+塑料保护鞋	su liao bao hu xie	56
+烫印	tang yin	42
+烫印箔	tang yin bo	41
+填料	tian liao	79
+跳舞鞋	tiao wu xie	87
+徒步旅行靴	tu bu lv xing xue	58
+拖鞋	tuo xie	44
+脱楦	tuo xuan	8
+外底	wai di	57
+外底材料	wai di cai liao	43
+戏剧鞋	xi ju xie	86
+线带	xian dai	97
+镶边	xiang bian	98
+橡塑鞋	xiang su xie	54
+鞋板	xie ban	45
+鞋帮材料	xie bang cai liao	35
+鞋撑	xie cheng	80
+鞋带	xie dai	96
+鞋底	xie di	24
+鞋底机	xie di ji	95
+鞋垫	xie dian	77
+鞋钉	xie ding	64
+鞋跟	xie gen	75
+鞋后跟底层	xie hou gen di ceng	73
+鞋匠全套工具	xie jiang quan tao gong ju	46
+鞋扣	xie kou	93
+鞋模	xie mo	66
+楔形鞋跟	xie xing xie gen	74
+鞋楦	xie xuan	69
+休闲鞋	xiu xian xie	90
+针车	zhen che	39
+整理机	zheng li ji	78
+织物	zhi wu	83
+装楦机	zhuang xuan ji	70

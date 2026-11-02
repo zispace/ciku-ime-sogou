@@ -1,0 +1,110 @@
+# 词库名称: 飘飘
+# 词库分类: 其他
+# 词库描述: 突然国家 体力回去 偶然后哦
+# 词条样例: 天平、破不、能棵、仑计、疲倦
+# 解析词数: 103
+# 解析异常: 0
+
+百分比	bai fen bi	35
+表面化	biao mian hua	51
+病发	bing fa	61
+布法	bu fa	42
+地方	di fang	67
+地方机	di fang ji	63
+地方键	di fang jian	65
+地方库	di fang ku	95
+度日分	du ri fen	46
+吨斤恢	dun jin hui	55
+吨时吨	dun shi dun	25
+吨时斤	dun shi jin	31
+发变	fa bian	39
+法今	fa jin	102
+法仍	fa reng	13
+反冲力	fan chong li	15
+防护	fang hu	72
+风格枯涩	feng ge ku se	3
+佛教	fo jiao	80
+复草木	fu cao mu	54
+复活节	fu huo jie	57
+附逆以	fu ni yi	9
+个和工	ge he gong	44
+个时时	ge shi shi	36
+功能机	gong neng ji	79
+国家	guo jia	76
+毫斤时	hao jin shi	30
+合格	he ge	50
+合乎	he hu	45
+河井法	he jing fa	5
+骺发	hou fa	41
+后高而	hou gao er	34
+后果分	hou guo fen	33
+后仍旧	hou reng jiu	8
+化愤怒	hua fen nu	38
+话机	hua ji	26
+会复活节	hui fu huo jie	68
+灰教徒	hui jiao tu	53
+挥哦	hui o	40
+机关报	ji guan bao	85
+际花	ji hua	82
+计划法	ji hua fa	77
+机批	ji pi	14
+价日哟	jia ri yo	2
+间法经	jian fa jing	11
+键盘	jian pan	91
+件譬如	jian pi ru	22
+节该	jie gai	87
+筋国家	jin guo jia	16
+斤时毫	jin shi hao	32
+静飞机	jing fei ji	100
+境脑	jing nao	17
+经验	jing yan	4
+就飞机	jiu fei ji	60
+就哈	jiu ha	70
+旧还是	jiu hai shi	73
+旧太平	jiu tai ping	12
+客观	ke guan	7
+了和	le he	66
+里发开	li fa kai	69
+林机了	lin ji le	71
+路途	lu tu	37
+仑计	lun ji	94
+律交	lv jiao	83
+们法	men fa	84
+能棵	neng ke	98
+哦饿	o e	48
+哦今天	o jin tian	75
+哦平静	o ping jing	93
+哦迫击	o po ji	59
+讴歌	ou ge	78
+藕节浪费	ou jie lang fei	86
+盘计划	pan ji hua	64
+炮藕节眼	pao ou jie yan	58
+炮批藕	pao pi ou	88
+批句	pi ju	103
+疲倦	pi juan	90
+偏光镜	pian guang jing	81
+票而	piao er	96
+破不	po bu	99
+迫击	po ji	89
+热搞活	re gao huo	49
+人度	ren du	56
+人火浣	ren huo huan	43
+仍旧仍	reng jiu reng	74
+日毫吨	ri hao dun	28
+时斤	shi jin	29
+时里吨日	shi li dun ri	24
+时谈	shi tan	27
+时条	shi tiao	23
+台磅日	tai bang ri	92
+谈话	tan hua	47
+提高	ti gao	52
+体环	ti huan	18
+提透	ti tou	6
+天平	tian ping	101
+天天仍	tian tian reng	1
+条件	tiao jian	20
+投票他	tou piao ta	21
+形成投	xing cheng tou	97
+眼结晶	yan jie jing	19
+验仍旧	yan reng jiu	10
+一黑粉	yi hei fen	62

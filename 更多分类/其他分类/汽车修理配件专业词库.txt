@@ -1,0 +1,109 @@
+# 词库名称: 汽车修理配件专业词库
+# 词库分类: 其他
+# 词库描述: 汽车修理工时项目及汽车配件项目
+# 词条样例: 车门防擦条、铝合金钢圈、后保险杆骨架、后挡风玻璃
+# 解析词数: 102
+# 解析异常: 0
+
+变速箱齿轮油	bian su xiang chi lun you	51
+变速箱总成	bian su xiang zong cheng	46
+波箱滤网	bo xiang lv wang	52
+拆装发动机	chai zhuang fa dong ji	16
+车门	che men	92
+车门防擦条	che men fang ca tiao	91
+车门内饰板	che men nei shi ban	90
+大修变速箱	da xiu bian su xiang	14
+大修发动机	da xiu fa dong ji	17
+大修自动波箱	da xiu zi dong bo xiang	13
+倒车镜	dao che jing	38
+倒车雷达	dao che lei da	39
+底盘二保	di pan er bao	12
+点火开关	dian huo kai guan	27
+电门锁	dian men suo	26
+定程保养	ding cheng bao yang	9
+二级维护	er ji wei hu	11
+发电机碳刷	fa dian ji tan shua	29
+发电机调节器	fa dian ji tiao jie qi	28
+发电机总成	fa dian ji zong cheng	33
+发动机	fa dong ji	83
+发动机二保	fa dong ji er bao	15
+方向机	fang xiang ji	54
+方向盘	fang xiang pan	24
+缸盖	gang gai	82
+缸套	gang tao	74
+横拉杆	heng la gan	56
+横拉杆防尘套	heng la gan fang chen tao	55
+横拉杆内球头	heng la gan nei qiu tou	57
+横拉杆外球头	heng la gan wai qiu tou	58
+后保险杆	hou bao xian gan	98
+后保险杆骨架	hou bao xian gan gu jia	97
+后保险杆支架	hou bao xian gan zhi jia	96
+后挡风玻璃	hou dang feng bo li	88
+后减震器	hou jian zhen qi	42
+后减震器防尘套	hou jian zhen qi fang chen tao	41
+后减震器缓冲块	hou jian zhen qi huan chong kuai	40
+后平衡杆	hou ping heng gan	49
+换变速箱油	huan bian su xiang you	19
+换挡机构总成	huan dang ji gou zong cheng	47
+换机油	huan ji you	20
+换冷凝器	huan leng ning qi	5
+换轮胎	huan lun tai	10
+换时规系统	huan shi gui xi tong	8
+换水泵	huan shui beng	1
+换水箱	huan shui xiang	7
+换水箱水	huan shui xiang shui	6
+换自动波箱油	huan zi dong bo xiang you	18
+活塞	huo sai	76
+活塞环	huo sai huan	75
+机油泵	ji you beng	73
+机油格	ji you ge	63
+检修电路	jian xiu dian lu	2
+检修空调	jian xiu kong tiao	4
+检修水温高	jian xiu shui wen gao	3
+脚垫	jiao dian	22
+进气门	jin qi men	79
+连杆瓦	lian gan wa	67
+轮盖	lun gai	84
+轮胎	lun tai	87
+铝合金钢圈	lv he jin gang quan	85
+马达	ma da	32
+马达开关	ma da kai guan	31
+马达碳刷	ma da tan shua	30
+美容	mei rong	21
+排气门	pai qi men	78
+盆式喇叭	pen shi la ba	36
+起动机总成	qi dong ji zong cheng	34
+汽缸床	qi gang chuang	81
+气门室盖垫	qi men shi gai dian	80
+汽油格	qi you ge	62
+前保险杆	qian bao xian gan	102
+前保险杆导流板	qian bao xian gan dao liu ban	99
+前保险杆骨架	qian bao xian gan gu jia	101
+前保险杆支架	qian bao xian gan zhi jia	100
+前档风玻璃	qian dang feng bo li	89
+前减震器	qian jian zhen qi	45
+前减震器防尘套	qian jian zhen qi fang chen tao	44
+前减震器缓冲块	qian jian zhen qi huan chong kuai	43
+前轮轴承	qian lun zhou cheng	48
+前平衡杆	qian ping heng gan	50
+曲轴	qu zhou	66
+曲轴瓦	qu zhou wa	68
+全车锁	quan che suo	25
+时规链条	shi gui lian tiao	69
+时规皮带	shi gui pi dai	71
+时规涨紧轮	shi gui zhang jin lun	70
+室内镜	shi nei jing	37
+水泵	shui beng	72
+铁钢圈	tie gang quan	86
+凸轮轴	tu lun zhou	77
+蜗牛喇叭	wo niu la ba	35
+下球头	xia qiu tou	60
+下悬挂	xia xuan gua	61
+下悬挂胶套	xia xuan gua jiao tao	59
+叶子板	ye zi ban	94
+叶子板内衬	ye zi ban nei chen	93
+引擎盖	yin qing gai	95
+油底壳	you di ke	65
+油底壳垫	you di ke dian	64
+自动波箱油	zi dong bo xiang you	53
+座垫	zuo dian	23

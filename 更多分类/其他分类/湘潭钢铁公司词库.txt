@@ -1,0 +1,102 @@
+# 词库名称: 湘潭钢铁公司词库
+# 词库分类: 其他
+# 词库描述: 湘潭钢铁公司有限词库
+# 词条样例: 设备管理部、炼钢厂、二高线、移坯车、连铸机
+# 解析词数: 95
+# 解析异常: 0
+
+安防部	an fang bu	9
+安全检查	an quan jian cha	69
+备件	bei jian	66
+部长	bu zhang	39
+车库	che ku	28
+承包	cheng bao	16
+创新不止志在第一	chuang xin bu zhi zhi zai di yi	48
+大包回转台	da bao hui zhuan tai	77
+大盘卷	da pan juan	88
+大修	da xiu	68
+挡渣板	dang zha ban	51
+党政办	dang zheng ban	40
+倒班作业长	dao ban zuo ye chang	22
+点检定修制	dian jian ding xiu zhi	27
+点检工程师	dian jian gong cheng shi	58
+点检员	dian jian yuan	59
+二办公楼	er ban gong lou	11
+二棒	er bang	84
+二高线	er gao xian	86
+防热罩	fang re zhao	50
+钢包炉	gang bao lu	7
+钢水罐	gang shui guan	76
+高炉	gao lu	78
+固定资产	gu ding zi chan	64
+规划部	gui hua bu	10
+辊道	gun dao	32
+横移台车	heng yi tai che	81
+湖南湘潭钢铁集团有限公司	hu nan xiang tan gang tie ji tuan you xian gong si	95
+华菱集团	hua ling ji tuan	89
+环保设备	huan bao she bei	33
+黄烟	huang yan	34
+混铁炉	hun tie lu	36
+活动烟罩	huo dong yan zhao	67
+火切机	huo qie ji	31
+机动部	ji dong bu	41
+检修室	jian xiu shi	42
+检修中心	jian xiu zhong xin	13
+结晶器	jie jing qi	46
+精炼	jing lian	6
+精品铸机	jing pin zhu ji	45
+科级干部	ke ji gan bu	38
+宽厚板	kuan hou ban	44
+炼钢厂	lian gang chang	92
+炼铁厂	lian tie chang	91
+连铸机	lian zhu ji	79
+六西格玛	liu xi ge ma	90
+炉体支撑装置	lu ti zhi cheng zhuang zhi	52
+炉体装配	lu ti zhuang pei	53
+内网	nei wang	19
+能源介质	neng yuan jie zhi	29
+年包	nian bao	15
+平炉	ping lu	47
+切割	qie ge	30
+赛科	sai ke	17
+上半年度	shang ban nian du	63
+设备管理部	she bei guan li bu	94
+设备名称	she bei ming cheng	61
+设备室	she bei shi	8
+申请计划表	shen qing ji hua biao	62
+生产管理中心	sheng chan guan li zhong xin	37
+事故	shi gu	3
+湿漩脱水口	shi xuan tuo shui kou	55
+首席工程师	shou xi gong cheng shi	57
+首席炼钢作业长	shou xi lian gang zuo ye chang	23
+首席连铸作业长	shou xi lian zhu zuo ye chang	24
+特种设备	te zhong she bei	70
+铁水罐	tie shui guan	75
+铁水预处理	tie shui yu chu li	35
+同意外委	tong yi wai wei	71
+投产日期	tou chan ri qi	60
+外网	wai wang	18
+武汉建工	wu han jian gong	14
+下水口	xia shui kou	49
+湘钢科技图书馆	xiang gang ke ji tu shu guan	21
+香港青年论坛	xiang gang qing nian lun tan	20
+小氧管	xiao yang guan	4
+氧管	yang guan	5
+氧枪系统	yang qiang xi tong	82
+一办公楼	yi ban gong lou	12
+一棒	yi bang	85
+一高线	yi gao xian	87
+溢流文氏管	yi liu wen shi guan	56
+移坯车	yi pi che	80
+隐患	yin huan	2
+运行室	yun xing shi	43
+渣钢公司	zha gang gong si	93
+渣罐	zha guan	74
+招标	zhao biao	65
+整改	zheng gai	1
+中包	zhong bao	73
+中包车	zhong bao che	72
+重力脱水器	zhong li tuo shui qi	54
+主管	zhu guan	25
+转炉	zhuan lu	83
+作业长	zuo ye chang	26

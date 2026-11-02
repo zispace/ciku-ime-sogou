@@ -1,0 +1,246 @@
+# 词库名称: 中华直销网直销行业词库
+# 词库分类: 其它
+# 词库描述: 本词库主要收录了直销行业常用人名和常用词语，主要针对从事直销行业的从业人员使用。目前，从事直销行业的从业人员已经达到2000万，大量的本行业词语没有被收录，这是一项遗憾。欢迎您加入到这个行列，共同丰富我们的词库
+# 词条样例: 直销政策、中国直销、直销网站、直销定义、概念、美容专家
+# 解析词数: 239
+# 解析异常: 0
+
+爱用者	ai yong zhe	66
+安惠	an hui	168
+安利	an li	189
+安利博士	an li bo shi	12
+安利奖金制度	an li jiang jin zhi du	157
+安利内部培训	an li nei bu pei xun	142
+安利示范	an li shi fan	143
+熬鹰	ao ying	36
+报备制	bao bei zhi	64
+宝健	bao jian	184
+报招	bao zhao	44
+背靠背	bei kao bei	15
+备战心态	bei zhan xin tai	95
+本地邀约	ben di yao yue	46
+笨人计划	ben ren ji hua	90
+崩盘	beng pan	91
+辨别直销	bian bie zhi xiao	208
+表扬制度	biao yang zhi du	123
+并网	bing wang	29
+不归零制	bu gui ling zhi	65
+操纵业绩	cao zong ye ji	42
+层碰	ceng peng	89
+层压式销售	ceng ya shi xiao shou	38
+拆局	chai ju	69
+产品示范	chan pin shi fan	140
+产品试用	chan pin shi yong	196
+陈得发	chen dei fa	212
+陈婉芬	chen wan fen	152
+成就阶段	cheng jiu jie duan	68
+重复消费	chong fu xiao fei	108
+传教士心态	chuan jiao shi xin tai	92
+创业励志	chuang ye li zhi	210
+创业须知	chuang ye xu zhi	211
+大割引	da ge yin	88
+大五人格	da wu ren ge	87
+大象腿	da xiang tui	86
+代数制	dai shu zhi	105
+带线	dai xian	43
+低定	di ding	24
+迪维士	di wei shi	129
+点点见线	dian dian jian xian	28
+店推店模式	dian tui dian mo shi	100
+东方药林	dong fang yao lin	164
+对等奖金	dui deng jiang jin	110
+对碰	dui peng	85
+多层次直销	duo ceng ci zhi xiao	133
+多点多单	duo dian duo dan	84
+多项奖金	duo xiang jiang jin	111
+非法传销	fei fa chuan xiao	134
+富迪	fu di	182
+概念	gai nian	225
+公司线	gong si xian	41
+公腿	gong tui	83
+刮痧	gua sha	144
+滚动销售模式	gun dong xiao shou mo shi	101
+滚动制	gun dong zhi	104
+国际推荐	guo ji tui jian	40
+哈药	ha yao	167
+韩世荣	han shi rong	148
+话术	hua shu	70
+回购率	hui gou lv	63
+混合制	hun he zhi	106
+活动性直销员	huo dong xing zhi xiao yuan	6
+获利指数	huo li zhi shu	62
+活线	huo xian	39
+嘉康利	jia kang li	169
+家庭聚会	jia ting ju hui	98
+健康顾问	jian kang gu wen	223
+奖金发爆	jiang jin fa bao	30
+奖金制度	jiang jin zhi du	158
+奖品制度	jiang pin zhi du	126
+奖衔	jiang xian	25
+江雅苓	jiang ya ling	151
+交叉培训	jiao cha pei xun	5
+交友通	jiao you tong	1
+阶层制	jie ceng zhi	107
+借分	jie fen	23
+借将	jie jiang	21
+阶梯制	jie ti zhi	115
+金三角	jin san jiao	82
+晋升制度	jin sheng zhi du	124
+金士力	jin shi li	180
+金字塔销售	jin zi ta xiao shou	131
+竞赛制度	jing sai zhi du	122
+矩阵制	ju zhen zhi	114
+卡位	ka wei	81
+康宝莱	kang bao lai	176
+康力	kang li	177
+空杯心态	kong bei xin tai	93
+空点	kong dian	33
+空网	kong wang	31
+扣除业绩	kou chu ye ji	11
+扣单	kou dan	80
+快速启动资金	kuai su qi dong zi jin	10
+老板心态	lao ban xin tai	96
+理论拨出率	li lun bo chu lv	26
+林海峰	lin hai feng	147
+领导发展佣金	ling dao fa zhan yong jin	116
+领导奖金	ling dao jiang jin	117
+零和游戏	ling he you xi	60
+零售利润	ling shou li run	121
+隆力奇	long li qi	166
+落单	luo dan	9
+罗麦	luo mai	173
+旅游研讨会	lv you yan tao hui	61
+旅游制度	lv you zhi du	125
+绿之韵	lv zhi yun	165
+美乐家	mei le jia	171
+玫琳凯	mei lin kai	187
+玫琳凯美容顾问	mei lin kai mei rong gu wen	156
+美容专家	mei rong zhuan jia	222
+美式奖金制度	mei shi jiang jin zhi du	59
+梦想档案	meng xiang dang an	27
+面诊	mian zhen	145
+纽崔莱	niu cui lai	161
+欧瑞莲	ou rui lian	178
+庞式骗局	pang shi pian ju	35
+旁线	pang xian	34
+培训会议	pei xun hui yi	99
+聘级	pin ji	22
+潜训	qian xun	58
+全球业绩连线	quan qiu ye ji lian xian	79
+认识直销	ren shi zhi xiao	202
+如新	ru xin	186
+三合商务中心	san he shang wu zhong xin	32
+三三制	san san zhi	67
+三生	san sheng	185
+三效合一	san xiao he yi	57
+沙盘推演	sha pan tui yan	77
+尚赫	shang he	170
+上聘	shang pin	8
+识别传销	shi bie chuan xiao	200
+实际拨出率	shi ji bo chu lv	48
+世界直销联盟	shi jie zhi xiao lian meng	132
+世界直销协会	shi jie zhi xiao xie hui	138
+师奶生意	shi nai sheng yi	55
+手诊	shou zhen	146
+双轨制	shuang gui zhi	113
+双升制	shuang sheng zhi	103
+双向制	shuang xiang zhi	112
+双赢制	shuang ying zhi	37
+双月滑动	shuang yue hua dong	56
+水平压缩	shui ping ya suo	78
+太阳神	tai yang shen	172
+太阳线	tai yang xian	76
+天狮	tian shi	159
+跳出框框	tiao chu kuang kuang	7
+跳线	tiao xian	51
+团队计酬	tuan dui ji chou	102
+团队通	tuan dui tong	2
+推荐奖金	tui jian jiang jin	120
+推荐线	tui jian xian	53
+脱钩	tuo gou	52
+完美	wan mei	175
+完美矩阵	wan mei ju zhen	73
+温安洛	wen an luo	128
+无店铺零售	wu dian pu ling shou	130
+五级三阶制	wu ji san jie zhi	75
+无限代	wu xian dai	74
+无限极	wu xian ji	174
+洗分	xi fen	19
+西蔓	xi man	149
+先横后纵	xian heng hou zong	50
+仙妮蕾德	xian ni lei de	163
+香港地区直销协会	xiang gang di qu zhi xiao xie hui	136
+新时代	xin shi dai	183
+行动圈	xing dong quan	4
+虚拟账户	xu ni zhang hu	49
+学习心态	xue xi xin tai	94
+压单	ya dan	20
+雅芳	ya fang	188
+雅芳化妆品	ya fang hua zhuang pin	155
+雅姿	ya zi	160
+邀约	yao yue	139
+业绩奖金	ye ji jiang jin	119
+异地邀约	yi di yao yue	47
+一点多单	yi dian duo dan	54
+营养与健康	ying yang yu jian kang	141
+佣金制度	yong jin zhi du	127
+犹豫期	you yu qi	45
+月朗	yue lang	181
+真假直销	zhen jia zhi xiao	207
+真善美	zhen shan mei	162
+郑李锦芬	zheng li jin fen	150
+制度嫁接	zhi du jia jie	109
+直销	zhi xiao	193
+直销博客	zhi xiao bo ke	220
+直销产品	zhi xiao chan pin	197
+直销成功	zhi xiao cheng gong	218
+直销传播	zhi xiao chuan bo	235
+直销创业	zhi xiao chuang ye	206
+直销答疑	zhi xiao da yi	201
+直销定义	zhi xiao ding yi	226
+直销法	zhi xiao fa	191
+直销发展	zhi xiao fa zhan	199
+直销风暴	zhi xiao feng bao	16
+直销公司	zhi xiao gong si	231
+直销奖金制度	zhi xiao jiang jin zhi du	153
+直销进阶	zhi xiao jin jie	209
+直销伉俪	zhi xiao kang li	203
+直销领袖	zhi xiao ling xiu	195
+直销名人	zhi xiao ming ren	213
+直销培训	zhi xiao pei xun	217
+直销人	zhi xiao ren	190
+直销人才	zhi xiao ren cai	219
+直销入门	zhi xiao ru men	228
+直销商	zhi xiao shang	205
+直销商德约法	zhi xiao shang de yue fa	137
+直销视频	zhi xiao shi pin	214
+直销事业	zhi xiao shi ye	204
+直销探讨	zhi xiao tan tao	230
+直销跳蚤	zhi xiao tiao zao	17
+直销通	zhi xiao tong	3
+直销团队	zhi xiao tuan dui	221
+直销网	zhi xiao wang	192
+直销网站	zhi xiao wang zhan	229
+直销现场	zhi xiao xian chang	215
+直销学术研讨会	zhi xiao xue shu yan tao hui	194
+直销学习	zhi xiao xue xi	216
+直销研究	zhi xiao yan jiu	234
+直销业	zhi xiao ye	238
+直销业界	zhi xiao ye jie	236
+直销与传销区别	zhi xiao yu chuan xiao qu bie	154
+直销员	zhi xiao yuan	135
+直销政策	zhi xiao zheng ce	237
+直销制度	zhi xiao zhi du	224
+直销专家	zhi xiao zhuan jia	227
+直销咨询	zhi xiao zi xun	198
+中国直销	zhong guo zhi xiao	232
+中华直销网	zhong hua zhi xiao wang	233
+中脉	zhong mai	179
+周归零	zhou gui ling	14
+助人心态	zhu ren xin tai	97
+转线	zhuan xian	72
+专业直销	zhuan ye zhi xiao	239
+咨询线	zi xun xian	18
+组织发展佣金	zu zhi fa zhan yong jin	118
+组织业绩	zu zhi ye ji	13
+最大笨蛋	zui da ben dan	71

@@ -1,0 +1,85 @@
+# 词库名称: 弹弹堂
+# 词库分类: 其它
+# 词库描述: 搜狗拼音都不支持这个词，希望大家贡献一下，我百度2区的
+# 词条样例: 熔炼公式白虎、医用工具箱、森林神庙、熔炼公式青龙、弹弹、司马砸缸
+# 解析词数: 78
+# 解析异常: 0
+
+阿拉丁	a la ding	47
+白虎石	bai hu shi	24
+半高抛	ban gao pao	38
+半玩家	ban wan jia	21
+板砖男	ban zhuan nan	54
+保管箱	bao guan xiang	19
+啵咕盾牌	bo gu dun pai	8
+啵咕副本	bo gu fu ben	16
+啵咕国王	bo gu guo wang	15
+畅通利器	chang tong li qi	62
+纯属意外	chun shu yi wai	46
+点卷	dian juan	6
+风之谷	feng zhi gu	50
+副本	fu ben	31
+副武器	fu wu qi	10
+高抛	gao pao	39
+公会	gong hui	73
+公会俱乐部	gong hui ju le bu	41
+公会任务	gong hui ren wu	52
+贡献	gong xian	43
+合装备	he zhuang bei	44
+黑白家电	hei bai jia dian	61
+轰天	hong tian	59
+火影村	huo ying cun	48
+极板砖	ji ban zhuan	4
+极电视机	ji dian shi ji	1
+极轰天	ji hong tian	3
+极神风	ji shen feng	2
+极水果	ji shui guo	5
+角度	jiao du	35
+结婚礼堂	jie hun li tang	42
+戒指	jie zhi	13
+竞技	jing ji	30
+拉人	la ren	29
+雷霆	lei ting	56
+力度	li du	34
+丽娜屋	li na wu	49
+礼券	li quan	7
+烈火	lie huo	58
+码头	ma tou	32
+蚂蚁副本	ma yi fu ben	17
+秒收	miao shou	72
+名人堂	ming ren tang	75
+魔法教室	mo fa jiao shi	77
+牛顿水果篮	niu dun shui guo lan	63
+拍卖行	pai mai hang	33
+强化石	qiang hua shi	23
+青龙石	qing long shi	25
+群血	qun xue	36
+熔炼公式	rong lian gong shi	69
+熔炼公式白虎	rong lian gong shi bai hu	65
+熔炼公式青龙	rong lian gong shi qing long	66
+熔炼公式玄武	rong lian gong shi xuan wu	67
+熔炼公式朱雀	rong lian gong shi zhu que	68
+森林神庙	sen lin shen miao	76
+商城	shang cheng	18
+神风	shen feng	57
+手镯	shou zhuo	12
+水果篮	shui guo lan	53
+司马砸缸	si ma za gang	64
+弹弹	tan tan	71
+弹弹堂	tan tan tang	78
+弹弹向前冲	tan tan xiang qian chong	70
+天使之赐	tian shi zhi ci	9
+铁匠铺	tie jiang pu	20
+玩家	wan jia	22
+我诅咒你打不着	wo zu zhou ni da bu zhao	40
+无限道具卡	wu xian dao ju ka	28
+相当犀利	xiang dang xi li	55
+项链	xiang lian	11
+玄武石	xuan wu shi	26
+勋章	xun zhang	51
+医用工具箱	yi yong gong ju xiang	60
+隐身飞	yin shen fei	37
+远征码头	yuan zheng ma tou	74
+砸武器	za wu qi	45
+战斗力	zhan dou li	14
+朱雀石	zhu que shi	27

@@ -1,0 +1,69 @@
+# 词库名称: 26-27初一新生姓名
+# 词库分类: 其它
+# 词库描述: 26-27初一新生姓名
+# 词条样例: 曾紫洁、刘皓轩、吕雨涵、宁骏琪、邵俊豪、王轩
+# 解析词数: 62
+# 解析异常: 0
+
+毕可欣	bi ke xin	62
+曾晓东	ceng xiao dong	32
+曾紫洁	ceng zi jie	61
+陈昊	chen hao	31
+陈家馨	chen jia xin	60
+崔锦玉	cui jin yu	59
+丁姜宇	ding jiang yu	30
+丁金诺	ding jin nuo	58
+丁利鑫	ding li xin	29
+丁淼	ding miao	57
+丁一桐	ding yi tong	28
+丁宇轩	ding yu xuan	27
+丁子峰	ding zi feng	26
+董宸瑄	dong chen xuan	25
+高佳媛	gao jia yuan	24
+郭佳	guo jia	23
+黄潇	huang xiao	22
+李俊杰	li jun jie	56
+李梦茹	li meng ru	21
+刘皓轩	liu hao xuan	55
+刘衍坤	liu yan kun	54
+刘语夏	liu yu xia	20
+吕雨涵	lv yu han	53
+宁骏琪	ning jun qi	52
+曲梦琪	qu meng qi	19
+曲莹莹	qu ying ying	18
+邵俊豪	shao jun hao	51
+沈芸熙	shen yun xi	17
+苏骏程	su jun cheng	16
+谭舒萍	tan shu ping	50
+万洁	wan jie	49
+王浩宇	wang hao yu	15
+王菁	wang jing	14
+王俊烨	wang jun ye	48
+王倩倩	wang qian qian	47
+王文轩	wang wen xuan	46
+王轩	wang xuan	45
+王正瑧	wang zheng zhen	13
+王子鸣	wang zi ming	44
+肖梓函	xiao zi han	43
+徐晨熙	xu chen xi	12
+徐海栋	xu hai dong	42
+徐郝俊	xu hao jun	41
+徐梦菲	xu meng fei	11
+徐铭泽	xu ming ze	10
+徐瑞	xu rui	40
+徐熹之	xu xi zhi	9
+杨番	yang fan	8
+尹世洁	yin shi jie	39
+于浩	yu hao	7
+岳沐臣	yue mu chen	38
+张栋皓	zhang dong hao	37
+张方雅	zhang fang ya	36
+张诗雅	zhang shi ya	35
+张舒羽	zhang shu yu	6
+张泽楷	zhang ze kai	34
+赵令玲	zhao ling ling	33
+赵睿	zhao rui	5
+周伟奇	zhou wei qi	4
+朱芙蓉	zhu fu rong	3
+朱加任	zhu jia ren	2
+朱加伊	zhu jia yi	1

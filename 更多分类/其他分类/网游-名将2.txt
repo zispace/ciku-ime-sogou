@@ -1,0 +1,144 @@
+# 词库名称: 网游-名将2
+# 词库分类: 其它
+# 词库描述: 更多《名将2》信息请浏览 http://xin.766.com/
+# 词条样例: 潮汐掌握、穿刺强化、刀法基础、刀客、调息、方外之境
+# 解析词数: 137
+# 解析异常: 0
+
+摆震剑法	bai zhen jian fa	137
+搬山术	ban shan shu	136
+爆炎术	bao yan shu	135
+潮汐掌握	chao xi zhang wo	134
+沉着应战	chen zhuo ying zhan	133
+冲刺一击	chong ci yi ji	132
+处决	chu jue	131
+穿刺强化	chuan ci qiang hua	130
+纯净气息	chun jing qi xi	129
+刺杀	ci sha	128
+刀法基础	dao fa ji chu	127
+刀客	dao ke	126
+地裂天崩	di lie tian beng	125
+斗仙术	dou xian shu	122
+方术屏障	fang shu ping zhang	121
+方术师	fang shu shi	120
+方外之境	fang wai zhi jing	119
+分形化影	fen xing hua ying	118
+风暴打击	feng bao da ji	116
+烽火燎原	feng huo liao yuan	115
+封律令	feng lv ling	117
+佛光普度	fo guang pu du	114
+佛佑术	fo you shu	113
+盖顶棍法	gai ding gun fa	112
+鬼影束缚	gui ying shu fu	111
+棍法基础	gun fa ji chu	110
+棍法专精	gun fa zhuan jing	109
+棍术师	gun shu shi	108
+寒冰刺骨	han bing ci gu	107
+横扫千军	heng sao qian jun	106
+洪水之计	hong shui zhi ji	105
+画龙点睛	hua long dian jing	104
+缓慢术	huan man shu	103
+恢复增强	hui fu zeng qiang	102
+毁灭打击	hui mie da ji	100
+回仙术	hui xian shu	101
+火龙术	huo long shu	99
+火球术	huo qiu shu	98
+火神降临	huo shen jiang lin	97
+火焰强化	huo yan qiang hua	96
+疾风步	ji feng bu	94
+疾风斥魂	ji feng chi hun	93
+极寒之风	ji han zhi feng	95
+健步如飞	jian bu ru fei	91
+剑法基础	jian fa ji chu	90
+剑法专精	jian fa zhuan jing	89
+剑客	jian ke	88
+坚韧意志	jian ren yi zhi	92
+剑震八方	jian zhen ba fang	87
+剑走七星	jian zou qi xing	86
+蛟龙出海	jiao long chu hai	1
+缴械强化	jiao xie qiang hua	85
+节界之法	jie jie zhi fa	84
+金刚术	jin gang shu	83
+金身罗汉	jin shen luo han	82
+金仙术	jin xian shu	81
+镜反术	jing fan shu	78
+惊魂之术	jing hun zhi shu	80
+精神鞭笞	jing shen bian chi	79
+绝情杀	jue qing sha	77
+亢奋	kang fen	76
+快绞刀法	kuai jiao dao fa	75
+快速恢复	kuai su hui fu	74
+狂热信念	kuang re xin nian	73
+雷霆一击	lei ting yi ji	72
+力劈华山	li pi hua shan	70
+利刃漩涡	li ren xuan wo	71
+连环刺杀	lian huan ci sha	69
+练火之计	lian huo zhi ji	68
+灵风护体	ling feng hu ti	67
+领袖气质	ling xiu qi zhi	66
+秘术追踪	mi shu zhui zong	65
+敏锐	min rui	64
+名称	ming cheng	62
+明镜止水	ming jing zhi shui	63
+谋略师	mou lue shi	61
+谋略之道	mou lue zhi dao	60
+泥潭沼泽	ni tan zhao ze	59
+逆转乾坤	ni zhuan qian kun	58
+凝神聚元	ning shen ju yuan	57
+破釜沉舟	po fu chen zhou	56
+破刃	po ren	55
+气吞山河	qi tun shan he	53
+七星点斗	qi xing dian dou	54
+枪法基础	qiang fa ji chu	52
+枪法专精	qiang fa zhuan jing	51
+强化傀儡	qiang hua kui lei	49
+强化狩猎	qiang hua shou lie	47
+强化咒言	qiang hua zhou yan	48
+枪术师	qiang shu shi	50
+燃烧之魂	ran shao zhi hun	46
+闪电反射	shan dian fan she	45
+伤害分担	shang hai fen dan	44
+尚武	shang wu	43
+神雷召唤	shen lei zhao huan	42
+神灵庇护	shen ling bi hu	41
+狩猎冲击	shou lie chong ji	2
+伺机待发	si ji dai fa	40
+天雷破	tian lei po	39
+天神下凡	tian shen xia fan	38
+调息	tiao xi	124
+调整内息	tiao zheng nei xi	123
+铁卫	tie wei	37
+同心锁	tong xin suo	36
+透骨之寒	tou gu zhi han	35
+突刺	tu ci	34
+完复之计	wan fu zhi ji	33
+万剑穿心	wan jian chuan xin	32
+万物寂静	wan wu ji jing	31
+无名枪法	wu ming qiang fa	30
+无情打击	wu qing da ji	29
+仙灵附体	xian ling fu ti	28
+信心	xin xin	27
+修炼加速	xiu lian jia su	26
+蓄力	xu li	25
+蓄力击	xu li ji	24
+蓄势待发	xu shi dai fa	23
+一剑封喉	yi jian feng hou	22
+易经洗髓	yi jing xi sui	21
+引雷之法	yin lei zhi fa	19
+隐匿	yin ni	17
+引蛇出洞	yin she chu dong	18
+阴阳协调	yin yang xie tiao	20
+元气护体	yuan qi hu ti	16
+元素禁制	yuan su jin zhi	15
+战魂附体	zhan hun fu ti	13
+斩蛇刀	zhan she dao	14
+震地击	zhen di ji	12
+振奋之计	zhen fen zhi ji	10
+震雷	zhen lei	11
+致命一击	zhi ming yi ji	8
+致命酝酿	zhi ming yun niang	7
+直取要害	zhi qu yao hai	9
+众生普度	zhong sheng pu du	6
+咒缚术	zhou fu shu	5
+专注	zhuan zhu	4
+诅咒术	zu zhou shu	3

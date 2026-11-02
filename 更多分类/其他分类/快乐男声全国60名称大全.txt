@@ -1,0 +1,75 @@
+# 词库名称: 快乐男声全国60名称大全
+# 词库分类: 其它
+# 词库描述: 2007仁和闪亮快乐男声由湖南卫视和天娱传媒联手打造。 词库中集合了全国各大唱曲10强选手的名字。 快乐男声 想唱就唱 我最闪亮
+# 词条样例: 长沙唱区、刘雨潼、高炜、周路明、汤群
+# 解析词数: 68
+# 解析异常: 0
+
+阿穆	a mu	59
+艾尼瓦尔江	ai ni wa er jiang	5
+蔡思涛	cai si tao	36
+曾文瀚	ceng wen han	26
+长沙唱区	chang sha chang qu	68
+陈楚生	chen chu sheng	15
+陈石	chen shi	65
+成都唱区	cheng du chang qu	28
+程堃	cheng kun	63
+邓安奇	deng an qi	43
+邓超	deng chao	21
+方勃焱	fang bo yan	7
+高琎	gao jin	18
+高炜	gao wei	64
+高扬	gao yang	31
+龚格尔	gong ge er	6
+关啟祥	guan qi xiang	22
+广州唱区	guang zhou chang qu	17
+郭彪	guo biao	62
+湖南卫视	hu nan wei shi	1
+吉杰	ji jie	46
+济南唱区	ji nan chang qu	49
+快乐男声	kuai le nan sheng	3
+李力	li li	47
+李林	li lin	56
+李茂	li mao	42
+梁齐	liang qi	54
+刘令飞	liu ling fei	41
+刘雨潼	liu yu tong	55
+刘洲成	liu zhou cheng	25
+陆虎	lu hu	60
+罗杰	luo jie	29
+罗凯楠	luo kai nan	51
+马雪阳	ma xue yang	37
+南京唱区	nan jing chang qu	39
+平安	ping an	52
+琪	qi	12
+沈星瑜	shen xing yu	53
+苏	su	9
+孙晓亮	sun xiao liang	4
+索	suo	11
+汤群	tang qun	58
+王灿	wang can	27
+王晰	wang xi	23
+王栎鑫	wang yue xin	19
+王铮亮	wang zheng liang	33
+魏晨	wei chen	38
+翁航融	weng hang rong	24
+席佳川	xi jia chuan	34
+想唱就唱我最闪亮	xiang chang jiu chang wo zui shan liang	2
+醒	xing	8
+徐鸣飞	xu ming fei	30
+轩	xuan	10
+杨帆	yang fan	50
+姚思寅	yao si yin	45
+姚政	yao zheng	57
+俞灏明	yu hao ming	20
+于洪军	yu hong jun	16
+于卿	yu qing	48
+张	zhang	13
+张杰	zhang jie	35
+张沛	zhang pei	32
+张远	zhang yuan	40
+钟卓	zhong zhuo	66
+周冠宇	zhou guan yu	14
+周路明	zhou lu ming	67
+朱帅	zhu shuai	61
+朱岩	zhu yan	44

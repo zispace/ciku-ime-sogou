@@ -1,0 +1,102 @@
+# 词库名称: 广安市地名
+# 词库分类: 其他
+# 词库描述: 广安市地名
+# 词条样例: 穿石乡、彭家乡、翠屏路、广福乡、大安乡
+# 解析词数: 95
+# 解析异常: 0
+
+白马乡	bai ma xiang	30
+白庙镇	bai miao zhen	15
+白市镇	bai shi zhen	32
+白阳村	bai yang cun	69
+北辰办事处界坡	bei chen ban shi chu jie po	71
+茶店村	cha dian cun	88
+崇望乡	chong wang xiang	81
+穿石村	chuan shi cun	43
+穿石乡	chuan shi xiang	94
+翠屏路	cui ping lu	87
+大安乡	da an xiang	79
+大安镇	da an zhen	52
+大碑村	da bei cun	45
+大捻村	da nian cun	53
+大石乡	da shi xiang	16
+代市镇	dai shi zhen	31
+洞梁村	dong liang cun	83
+东庙村	dong miao cun	1
+东岳乡	dong yue xiang	8
+高寺乡	gao si xiang	67
+高兴镇	gao xing zhen	22
+更生村	geng sheng cun	80
+古佛村	gu fo cun	60
+观阁镇	guan ge zhen	29
+观塘镇	guan tang zhen	75
+观音溪镇	guan yin xi zhen	21
+广安区	guang an qu	95
+广福乡	guang fu xiang	86
+广兴镇	guang xing zhen	28
+桂兴镇	gui xing zhen	26
+合力村	he li cun	7
+河星村	he xing cun	74
+恒升镇	heng sheng zhen	33
+红箭村	hong jian cun	93
+红旗村	hong qi cun	85
+护安镇	hu an zhen	55
+唬啸村	hu xiao cun	54
+滑滩村	hua tan cun	91
+华蓥市	hua ying shi	59
+回龙村	hui long cun	78
+火星村	huo xing cun	90
+金桥村	jin qiao cun	82
+井河镇	jing he zhen	34
+九孔村	jiu kong cun	5
+恐龙乡	kong long xiang	12
+来苏村	lai su cun	62
+邻水县	lin shui xian	23
+刘家庙村	liu jia miao cun	46
+罗渡镇	luo du zhen	18
+马坝乡	ma ba xiang	77
+马蹲村	ma dun cun	76
+马贩村	ma fan cun	56
+马桩村	ma zhuang cun	6
+明月镇	ming yue zhen	47
+牛尾村	niu wei cun	64
+牌坊村	pai fang cun	2
+蟠龙村	pan long cun	39
+彭家乡	peng jia xiang	92
+彭兴村	peng xing cun	89
+坪滩镇	ping tan zhen	9
+蒲莲乡	pu lian xiang	63
+前锋镇	qian feng zhen	27
+庆华镇	qing hua zhen	20
+全民乡	quan min xiang	65
+山泉村	shan quan cun	51
+石笋镇	shi sun zhen	36
+石垭镇	shi ya zhen	17
+石柱村	shi zhu cun	48
+双河镇	shuang he zhen	58
+双屋村	shuang wu cun	4
+苏溪村	su xi cun	70
+苏溪乡	su xi xiang	84
+素溪镇	su xi zhen	10
+提捻村	ti nian cun	72
+梯子村	ti zi cun	38
+天池镇	tian chi zhen	24
+天井村	tian jing cun	50
+天平镇	tian ping zhen	35
+同兴镇	tong xing zhen	11
+五一村	wu yi cun	3
+西溪路	xi xi lu	44
+西溪镇	xi xi zhen	13
+晓钟乡	xiao zhong xiang	40
+协兴镇	xie xing zhen	42
+新平村	xin ping cun	49
+星光村	xing guang cun	41
+兴隆镇	xing long zhen	14
+兴平镇	xing ping zhen	73
+熊家沟	xiong jia gou	66
+永兴镇	yong xing zhen	25
+岳池县	yue chi xian	68
+悦来镇	yue lai zhen	37
+枣山镇	zao shan zhen	61
+章光村	zhang guang cun	57
+中和镇	zhong he zhen	19

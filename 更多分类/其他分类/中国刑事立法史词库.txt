@@ -1,0 +1,74 @@
+# 词库名称: 中国刑事立法史词库
+# 词库分类: 其他
+# 词库描述: 中国刑事立法史词库
+# 词条样例: 九刑、刑鼎、法经、秦简、约法三章
+# 解析词数: 67
+# 解析异常: 0
+
+北齐律	bei qi lv	41
+北魏律	bei wei lv	42
+北周律	bei zhou lv	39
+比	bi	63
+捕法	bu fa	21
+捕律	bu lv	19
+捕亡	bu wang	20
+偿赃	chang zang	17
+成例	cheng li	61
+箠令	chui ling	45
+大明律	da ming lv	32
+大清法院编制法	da qing fa yuan bian zhi fa	27
+大清律例	da qing lv li	30
+大清现行刑律	da qing xian xing xing lv	29
+大清新刑律	da qing xin xing lv	28
+大清刑事民事诉讼法	da qing xing shi min shi su song fa	25
+大清刑事诉讼律草案	da qing xing shi su song lv cao an	26
+大业律	da ye lv	37
+斗讼	dou song	8
+断狱	duan yu	22
+法	fa	66
+法经	fa jing	52
+汉律	han lv	47
+户婚	hu hun	12
+晋律	jin lv	43
+厩库	jiu ku	11
+九刑	jiu xing	56
+九章律	jiu zhang lv	48
+具律	ju lv	18
+开皇律	kai huang lv	36
+科	ke	64
+例	li	62
+梁律	liang lv	38
+律	lv	65
+吕刑	lv xing	57
+明大诰	ming da gao	31
+名例	ming li	15
+秦简	qin jian	50
+秦律	qin lv	51
+囚法	qiu fa	23
+陕甘宁边区抗战时期惩治盗匪条例	shan gan ning bian qu kang zhan shi qi cheng zhi dao fei tiao li	1
+陕甘宁边区抗战时期惩治汉奸条例	shan gan ning bian qu kang zhan shi qi cheng zhi han jian tiao li	2
+擅兴	shan xing	9
+沈命法	shen ming fa	46
+十条重罪	shi tiao zhong zui	40
+宋刑统	song xing tong	34
+唐律疏议	tang lv shu yi	35
+汤刑	tang xing	58
+廷行事	ting xing shi	60
+危害民国紧急治罪法	wei hai min guo jin ji zhi zui fa	3
+卫禁	wei jin	14
+魏律	wei lv	44
+系讯	xi xun	16
+刑	xing	67
+刑鼎	xing ding	53
+刑名	xing ming	24
+刑书	xing shu	55
+刑统	xing tong	33
+禹刑	yu xing	59
+约法三章	yue fa san zhang	49
+杂律	za lv	6
+贼盗	zei dao	10
+诈伪	zha wei	7
+职制	zhi zhi	13
+中华苏维埃共和国惩治反革命条例	zhong hua su wei ai gong he guo cheng zhi fan ge ming tiao li	4
+中央执行委员会第二十六号训令	zhong yang zhi xing wei yuan hui di er shi liu hao xun ling	5
+竹刑	zhu xing	54

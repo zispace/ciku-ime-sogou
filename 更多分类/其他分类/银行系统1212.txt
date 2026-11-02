@@ -1,0 +1,75 @@
+# 词库名称: 银行系统1212
+# 词库分类: 其他
+# 词库描述: 银行考试
+# 词条样例: 不稳定、经济与社会成本、断裂、设计与运行、倾向
+# 解析词数: 68
+# 解析异常: 0
+
+保费	bao fei	27
+保险范围	bao xian fan wei	30
+保险限额	bao xian xian e	33
+保障	bao zhang	45
+不断进行	bu duan jin xing	8
+不稳定	bu wen ding	65
+储户存款	chu hu cun kuan	19
+传染效应	chuan ran xiao ying	14
+存款保险制度	cun kuan bao xian zhi du	56
+当前的	dang qian de	40
+道德风险	dao de feng xian	51
+导致	dao zhi	53
+断裂	duan lie	59
+防止	fang zhi	62
+符合市场的	fu he shi chang de	36
+个别	ge bie	61
+更多的	geng duo de	4
+更高	geng gao	49
+功能	gong neng	43
+国际金融安全网	guo ji jin rong an quan wang	23
+激励机制和惩罚机制	ji li ji zhi he cheng fa ji zhi	35
+继续经营	ji xu jing ying	9
+机制设计	ji zhi she ji	47
+简单易行	jian dan yi xing	11
+监管者	jian guan zhe	13
+降低	jiang di	34
+较低的	jiao di de	32
+金融机构	jin rong ji gou	52
+金融恐慌	jin rong kong huang	16
+金融稳定	jin rong wen ding	44
+经济与社会成本	jing ji yu she hui cheng ben	64
+具有	ju you	38
+可能形成	ke neng xing cheng	15
+面对	mian dui	6
+难题	nan ti	41
+偏差	pian cha	54
+平衡	ping heng	42
+强制性会员资格	qiang zhi xing hui yuan zi ge	25
+倾向	qing xiang	50
+如何寻求发挥	ru he xun qiu fa hui	46
+如下特征的	ru xia te zheng de	37
+设计与运行	she ji yu yun xing	55
+私人经营保险基金	si ren jing ying bao xian ji jin	26
+讨价还价	tao jia huan jia	7
+通过	tong guo	21
+无法得到	wu fa de dao	2
+系统性	xi tong xing	68
+需要建立	xu yao jian li	57
+寻租空间	xun zu kong jian	3
+研究证明	yan jiu zheng ming	39
+依据	yi ju	29
+以上特征	yi shang te zheng	24
+银行挤兑	yin hang ji dui	17
+银行体系	yin hang ti xi	67
+引起	yin qi	58
+有问题银行	you wen ti yin hang	10
+有限的	you xian de	31
+有效保护	you xiao bao hu	18
+有效防范	you xiao fang fan	1
+于是	yu shi	48
+约束	yue shu	5
+灾难性的	zai nan xing de	63
+这一目标	zhe yi mu biao	12
+支付链条	zhi fu lian tiao	60
+支付体系	zhi fu ti xi	66
+中小	zhong xiao	20
+重要组成部分	zhong yao zu cheng bu fen	22
+资产风险调整	zi chan feng xian tiao zheng	28

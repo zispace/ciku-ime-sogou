@@ -1,0 +1,63 @@
+# 词库名称: 古代科技百科
+# 词库分类: 其他
+# 词库描述: 包括地学篇、天文篇、机械制造篇、冶金化学篇、建筑篇、数学篇
+# 词条样例: 气压计、温度计、地球球形说、日食和月食、天文台
+# 解析词数: 56
+# 解析异常: 0
+
+阿基米得与杠杆原理	a ji mi de yu gang gan yuan li	29
+埃及医药学与木乃伊	ai ji yi yao xue yu mu nai yi	9
+超新星爆发	chao xin xing bao fa	42
+船的发展	chuan de fa zhan	30
+地球球形说	di qiu qiu xing shuo	51
+地图的绘制	di tu de hui zhi	47
+发现好望角	fa xian hao wang jiao	50
+纺织类机械	fang zhi lei ji xie	32
+风力计	feng li ji	55
+钢的冶炼	gang de ye lian	19
+哥伦布航行	ge lun bu hang xing	49
+耕作机械	geng zuo ji xie	35
+勾股定理	gou gu ding li	4
+观测仪器	guan ce yi qi	39
+灌溉机械	guan gai ji xie	34
+哈雷彗星	ha lei hui xing	41
+华佗与麻沸散	hua tuo yu ma fei san	13
+黄帝内经	huang di nei jing	15
+火药	huo yao	22
+几何学	ji he xue	3
+计算器	ji suan qi	1
+交通运输机械	jiao tong yun shu ji xie	31
+九宫数图	jiu gong shu tu	5
+空间测量机械	kong jian ce liang ji xie	25
+历法	li fa	36
+李时珍与本草纲目	li shi zhen yu ben cao gang mu	11
+立柱器和起重机	li zhu qi he qi zhong ji	27
+炼丹术与化学	lian dan shu yu hua xue	18
+粮食加工机械	liang shi jia gong ji xie	33
+麦哲伦航行	mai zhe lun hang xing	48
+气象的认识	qi xiang de ren shi	56
+气压计	qi ya ji	53
+青铜铸造	qing tong zhu zao	17
+日食和月食	ri shi he yue shi	46
+湿度计	shi du ji	54
+数学名人	shu xue ming ren	2
+数字的演变和进制	shu zi de yan bian he jin zhi	6
+孙思邈	sun si miao	12
+太阳黑子	tai yang hei zi	44
+陶瓷制造	tao ci zhi zao	16
+天琴座流星群	tian qin zuo liu xing qun	43
+天文台	tian wen tai	38
+天文学理论	tian wen xue li lun	37
+铁的冶炼	tie de ye lian	20
+铜的冶炼	tong de ye lian	21
+望远镜与土卫六	wang yuan jing yu tu wei liu	40
+温度计	wen du ji	52
+希波克拉底医学	xi bo ke la di yi xue	8
+希罗自动门	xi luo zi dong men	28
+星宿	xing xiu	45
+亚历山大医学	ya li shan da yi xue	7
+印刷术	yin shua shu	23
+造纸术	zao zhi shu	24
+张仲景与伤寒杂病论	zhang zhong jing yu shang han za bing lun	14
+钟表	zhong biao	26
+中医器具	zhong yi qi ju	10

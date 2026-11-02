@@ -1,0 +1,263 @@
+# 词库名称: 网游-坦克大战
+# 词库分类: 其它
+# 词库描述: 《坦克大战online》是一款由经典FC坦克大战改编的全民休闲对战网游 更多《坦克大战》信息请浏览 http://xin.766.com/
+# 词条样例: 英勇勋章、奥特曼、霸王龙、兵痞威胁、冰雪风暴、材料的作用
+# 解析词数: 256
+# 解析异常: 0
+
+阿凡达	a fan da	254
+暗涌	an yong	253
+奥特曼	ao te man	252
+奥特曼坦克	ao te man tan ke	251
+巴林的真面目	ba lin de zhen mian mu	250
+霸王龙	ba wang long	249
+保卫研讨会	bao wei yan tao hui	248
+被动技能卡教学	bei dong ji neng ka jiao xue	246
+被切断的补给线	bei qie duan de bu ji xian	245
+备战	bei zhan	247
+庇护	bi hu	244
+庇护结界	bi hu jie jie	243
+蝙蝠侠	bian fu xia	1
+兵痞威胁	bing pi wei xie	242
+冰霜战将	bing shuang zhan jiang	241
+冰雪风暴	bing xue feng bao	240
+材料的作用	cai liao de zuo yong	239
+材料市场	cai liao shi chang	238
+参加杯赛	can jia bei sai	237
+超强暴击	chao qiang bao ji	236
+超强护甲	chao qiang hu jia	235
+充值送好礼	chong zhi song hao li	234
+重铸之证	chong zhu zhi zheng	15
+重装坦克	chong zhuang tan ke	14
+储备石油	chu bei shi you	232
+出征	chu zheng	233
+穿甲导弹	chuan jia dao dan	231
+磁暴导弹	ci bao dao dan	230
+淬炼自己的技术	cui lian zi ji de ji shu	229
+大地旅人	da di lv ren	228
+盗匪猖獗	dao fei chang jue	226
+盗匪精英	dao fei jing ying	225
+刀锋女王	dao feng nv wang	227
+敌军情报	di jun qing bao	224
+电磁干扰	dian ci gan rao	223
+定身导弹	ding shen dao dan	222
+丢失的保险箱	diu shi de bao xian xiang	221
+冬季防守战	dong ji fang shou zhan	220
+动力	dong li	219
+夺命导弹	duo ming dao dan	218
+二级铅	er ji qian	217
+二级钛	er ji tai	214
+二级铁	er ji tie	216
+二级钨	er ji wu	215
+防御大帝	fang yu da di	213
+匪徒末日	fei tu mo ri	212
+废物回收	fei wu hui shou	211
+钢铁侠	gang tie xia	210
+高等级	gao deng ji	209
+高精雷达	gao jing lei da	208
+高能核心	gao neng he xin	207
+高能坦克	gao neng tan ke	206
+公平交易	gong ping jiao yi	205
+怪病	guai bing	204
+鬼舞者	gui wu zhe	203
+过五关斩六将	guo wu guan zhan liu jiang	202
+哈雷	ha lei	201
+海盗动力	hai dao dong li	200
+海盗履带	hai dao lv dai	199
+海盗炮塔	hai dao pao ta	198
+海盗装甲	hai dao zhuang jia	197
+合金装甲	he jin zhuang jia	196
+护送富商	hu song fu shang	195
+皇家奖章	huang jia jiang zhang	194
+皇家勋章	huang jia xun zhang	193
+毁灭导弹	hui mie dao dan	192
+毁灭使者	hui mie shi zhe	191
+火控封锁	huo kong feng suo	190
+火力爆发	huo li bao fa	189
+火影	huo ying	188
+技能封锁	ji neng feng suo	185
+机体强化	ji ti qiang hua	187
+集资助战	ji zi zhu zhan	186
+加固后防	jia gu hou fang	184
+加入军团	jia ru jun tuan	183
+奖章	jiang zhang	182
+骄傲的代价	jiao ao de dai jia	181
+叫你戴帽子	jiao ni dai mao zi	179
+结界	jie jie	178
+结盟	jie meng	177
+金币	jin bi	176
+禁锢长老	jin gu zhang lao	175
+荆棘装甲	jing ji zhuang jia	174
+经验	jing yan	172
+精英挑战	jing ying tiao zhan	173
+聚能环	ju neng huan	171
+角斗士	jue dou shi	180
+绝对零度	jue dui ling du	170
+军旗既荣誉	jun qi ji rong yu	169
+卡片技术	ka pian ji shu	168
+科技大赛	ke ji da sai	167
+科技对科技	ke ji dui ke ji	166
+科技之光	ke ji zhi guang	165
+恐怖夜影	kong bu ye ying	164
+快速充能	kuai su chong neng	163
+礼上加礼	li shang jia li	162
+了解敌人	liao jie di ren	161
+了解货币	liao jie huo bi	160
+劣质铅矿	lie zhi qian kuang	159
+劣质钛矿	lie zhi tai kuang	156
+劣质铁矿	lie zhi tie kuang	158
+劣质钨矿	lie zhi wu kuang	157
+流民威胁	liu min wei xie	155
+鲁莽	lu mang	154
+吕布	lv bu	153
+履带	lv dai	152
+绿橄榄	lv gan lan	255
+绿巨人	lv ju ren	151
+绿影庆典	lv ying qing dian	150
+绿影求助	lv ying qiu zhu	149
+冒充	mao chong	146
+猫冢的成长	mao zhong de cheng zhang	148
+猫冢的决策	mao zhong de jue ce	147
+猛鬼	meng gui	144
+猛犸	meng ma	143
+盟友	meng you	145
+秘密计划	mi mi ji hua	142
+灭他人威风	mie ta ren wei feng	141
+能量	neng liang	140
+能量封印	neng liang feng yin	139
+能量护盾	neng liang hu dun	138
+能量护法	neng liang hu fa	137
+牛魔王	niu mo wang	136
+炮塔	pao ta	135
+培养花朵	pei yang hua duo	134
+破釜沉舟	po fu chen zhou	133
+破旧能量	po jiu neng liang	132
+破旧炮塔	po jiu pao ta	131
+普通铅矿	pu tong qian kuang	130
+普通钛矿	pu tong tai kuang	127
+普通铁矿	pu tong tie kuang	129
+普通钨矿	pu tong wu kuang	128
+前线的雄起	qian xian de xiong qi	126
+强者的考验	qiang zhe de kao yan	125
+乔巴	qiao ba	123
+敲山震虎	qiao shan zhen hu	124
+清扫盗匪	qing sao dao fei	122
+擎天柱	qing tian zhu	121
+囚徒动力	qiu tu dong li	120
+囚徒履带	qiu tu lv dai	119
+全脑运动	quan nao yun dong	118
+全能装甲	quan neng zhuang jia	117
+燃烧导弹	ran shao dao dan	116
+弱点扫描	ruo dian sao miao	115
+赛场精英	sai chang jing ying	114
+三级钛合金	san ji tai he jin	113
+闪电侠	shan dian xia	112
+闪电侠坦克	shan dian xia tan ke	111
+少年英雄	shao nian ying xiong	110
+设备修复	she bei xiu fu	109
+身经百战	shen jing bai zhan	108
+神秘磁石	shen mi ci shi	107
+神秘大礼	shen mi da li	106
+神秘的山谷	shen mi de shan gu	105
+神秘的油画	shen mi de you hua	104
+神秘通讯	shen mi tong xun	103
+生化能量	sheng hua neng liang	102
+生化炮塔	sheng hua pao ta	101
+生化危机	sheng hua wei ji	100
+生化装甲	sheng hua zhuang jia	99
+升级指南	sheng ji zhi nan	97
+生命强化	sheng ming qiang hua	98
+士兵的福利	shi bing de fu li	90
+实地演习	shi di yan xi	92
+时间强盗	shi jian qiang dao	93
+史莱克	shi lai ke	91
+石油	shi you	95
+石油危机	shi you wei ji	94
+失踪的油画	shi zong de you hua	96
+守护的战鹰	shou hu de zhan ying	88
+收集碎片	shou ji sui pian	89
+束缚力场	shu fu li chang	87
+丝绸之路	si chou zhi lu	86
+死神召唤	si shen zhao huan	85
+死亡的漩涡	si wang de xuan wo	84
+搜寻地雷	sou xun di lei	83
+坦克的成长	tan ke de cheng zhang	80
+坦克换代技术	tan ke huan dai ji shu	79
+坦克全面升级	tan ke quan mian sheng ji	82
+坦克再次闪光	tan ke zai ci shan guang	81
+讨伐敌军	tao fa di jun	78
+特殊使命	te shu shi ming	77
+天赋的由来	tian fu de you lai	76
+天降之财	tian jiang zhi cai	75
+挑战自己	tiao zhan zi ji	74
+铁皮	tie pi	73
+铁皮坦克	tie pi tan ke	72
+同盟威胁	tong meng wei xie	71
+偷懒的妙招	tou lan de miao zhao	70
+万磁王	wan ci wang	68
+完美计划	wan mei ji hua	69
+王者的试炼	wang zhe de shi lian	67
+伟大的导师	wei da de dao shi	64
+未来坦克	wei lai tan ke	63
+威力无常	wei li wu chang	66
+威震天	wei zhen tian	65
+无敌至尊	wu di zhi zun	62
+无法无天的盗匪	wu fa wu tian de dao fei	61
+无力的挣扎	wu li de zheng zha	60
+无商不奸	wu shang bu jian	59
+闲暇时光	xian xia shi guang	58
+小兵当道	xiao bing dang dao	56
+消灭盗匪	xiao mie dao fei	57
+小试身手	xiao shi shen shou	55
+新的伙伴	xin de huo ban	54
+新技术	xin ji shu	53
+新坦克	xin tan ke	52
+新型电池	xin xing dian chi	51
+幸运梦想	xing yun meng xiang	50
+修复	xiu fu	49
+漩涡	xuan wo	2
+玄武	xuan wu	48
+血魔之眼	xue mo zhi yan	44
+学习分配天赋点	xue xi fen pei tian fu dian	47
+学习坦克分类学	xue xi tan ke fen lei xue	46
+学习战役的知识	xue xi zhan yi de zhi shi	45
+炎狱主教	yan yu zhu jiao	43
+蚁多咬死象	yi duo yao si xiang	38
+一级铅	yi ji qian	42
+一级钛	yi ji tai	39
+一级铁	yi ji tie	41
+一级钨	yi ji wu	40
+意外之财	yi wai zhi cai	37
+阴影赌局	yin ying du ju	36
+银质能量	yin zhi neng liang	35
+银质炮塔	yin zhi pao ta	34
+银质装甲	yin zhi zhuang jia	33
+英勇奖章	ying yong jiang zhang	32
+英勇勋章	ying yong xun zhang	256
+优质铅矿	you zhi qian kuang	31
+优质钛矿	you zhi tai kuang	28
+优质铁矿	you zhi tie kuang	30
+优质钨矿	you zhi wu kuang	29
+战场的洗礼	zhan chang de xi li	27
+战场风声	zhan chang feng sheng	26
+战场较量	zhan chang jiao liang	25
+战地之王	zhan di zhi wang	24
+战斗的证明	zhan dou de zheng ming	23
+战损	zhan sun	22
+照亮和平	zhao liang he ping	21
+珍贵的物资	zhen gui de wu zi	20
+征服动力	zheng fu dong li	19
+征服履带	zheng fu lv dai	18
+蜘蛛侠	zhi zhu xia	17
+终极坦克进化	zhong ji tan ke jin hua	16
+众志成城	zhong zhi cheng cheng	13
+周末	zhou mo	12
+主动技能卡教学	zhu dong ji neng ka jiao xue	11
+主宰能量	zhu zai neng liang	10
+主宰炮塔	zhu zai pao ta	9
+主宰装甲	zhu zai zhuang jia	8
+主战坦克	zhu zhan tan ke	7
+装甲	zhuang jia	6
+装配之证	zhuang pei zhi zheng	5
+追击密函	zhui ji mi han	4
+作战中心	zuo zhan zhong xin	3

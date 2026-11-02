@@ -1,0 +1,80 @@
+# 词库名称: Tt聊天
+# 词库分类: 其他
+# 词库描述: 聊天用
+# 词条样例: 北京紫光华宇软件股份有限公司、圆周率几种精度、自然对数底、罗马字母、生肖汉字
+# 解析词数: 73
+# 解析异常: 0
+
+北京紫光华宇软件股份有限公司	bei jing zi guang hua yu ruan jian gu fen you xian gong si	72
+标点符号定义示例	biao dian fu hao ding yi shi li	48
+踩踩踩踩踩	cai cai cai cai cai	40
+踩踩踩踩踩踩	cai cai cai cai cai cai	31
+踩踩踩踩踩踩踩	cai cai cai cai cai cai cai	32
+踩踩踩踩踩踩踩踩	cai cai cai cai cai cai cai cai	30
+踩踩踩踩踩踩踩踩踩	cai cai cai cai cai cai cai cai cai	29
+踩踩踩踩踩踩踩踩踩踩	cai cai cai cai cai cai cai cai cai cai	33
+踩踩踩踩踩踩踩踩踩踩踩踩	cai cai cai cai cai cai cai cai cai cai cai cai	39
+踩踩踩踩踩踩踩踩踩踩踩踩踩	cai cai cai cai cai cai cai cai cai cai cai cai cai	42
+踩踩踩踩踩踩踩踩踩踩踩踩踩踩	cai cai cai cai cai cai cai cai cai cai cai cai cai cai	41
+踩踩踩踩踩踩踩踩踩踩踩踩踩踩踩	cai cai cai cai cai cai cai cai cai cai cai cai cai cai cai	34
+踩踩踩踩踩踩踩踩踩踩踩踩踩踩踩踩	cai cai cai cai cai cai cai cai cai cai cai cai cai cai cai cai	38
+踩踩踩踩踩踩踩踩踩踩踩踩踩踩踩踩踩踩	cai cai cai cai cai cai cai cai cai cai cai cai cai cai cai cai cai cai	35
+踩踩踩踩踩踩踩踩踩踩踩踩踩踩踩踩踩踩踩	cai cai cai cai cai cai cai cai cai cai cai cai cai cai cai cai cai cai cai	37
+踩踩踩踩踩踩踩踩踩踩踩踩踩踩踩踩踩踩踩踩	cai cai cai cai cai cai cai cai cai cai cai cai cai cai cai cai cai cai cai cai	36
+常用对数值	chang yong dui shu zhi	45
+常用平方根	chang yong ping fang gen	44
+乘风破浪会有时	cheng feng po lang hui you shi	68
+大写俄文字母	da xie e wen zi mu	62
+大写希腊字母	da xie xi la zi mu	64
+带点的阿拉伯数字	dai dian de a la bo shu zi	53
+带括号的阿拉伯数字	dai kuo hao de a la bo shu zi	51
+带圈的阿拉伯数字	dai quan de a la bo shu zi	52
+单位符号来自拼音佳佳谢谢	dan wei fu hao lai zi pin yin jia jia xie xie	49
+地支汉字	di zhi han zi	55
+电子邮件地址	dian zi you jian di zhi	70
+顶顶顶顶顶顶顶顶顶顶顶顶顶	ding ding ding ding ding ding ding ding ding ding ding ding ding	3
+顶顶顶顶顶顶顶顶顶顶顶顶顶顶	ding ding ding ding ding ding ding ding ding ding ding ding ding ding	7
+顶顶顶顶顶顶顶顶顶顶顶顶顶顶顶	ding ding ding ding ding ding ding ding ding ding ding ding ding ding ding	6
+顶顶顶顶顶顶顶顶顶顶顶顶顶顶顶顶	ding ding ding ding ding ding ding ding ding ding ding ding ding ding ding ding	8
+顶顶顶顶顶顶顶顶顶顶顶顶顶顶顶顶顶	ding ding ding ding ding ding ding ding ding ding ding ding ding ding ding ding ding	4
+顶顶顶顶顶顶顶顶顶顶顶顶顶顶顶顶顶顶顶	ding ding ding ding ding ding ding ding ding ding ding ding ding ding ding ding ding ding ding	5
+顶顶顶顶顶顶顶顶顶顶顶顶顶顶顶顶顶顶顶顶	ding ding ding ding ding ding ding ding ding ding ding ding ding ding ding ding ding ding ding ding	2
+顶顶顶顶顶顶顶顶顶顶顶顶顶顶顶顶顶顶顶顶顶顶顶顶顶顶顶顶顶	ding ding ding ding ding ding ding ding ding ding ding ding ding ding ding ding ding ding ding ding ding ding ding ding ding ding ding ding ding	1
+罗马数字	luo ma shu zi	50
+罗马字母	luo ma zi mu	58
+其他文字的字母定义	qi ta wen zi de zi mu ding yi	66
+请把想象力发挥到极致吧	qing ba xiang xiang li fa hui dao ji zhi ba	43
+情人节快乐	qing ren jie kuai le	46
+生肖汉字	sheng xiao han zi	57
+数学常数定义	shu xue chang shu ding yi	61
+数字符号	shu zi fu hao	54
+水灌灌灌灌灌水水水水水水灌灌灌灌灌	shui guan guan guan guan guan shui shui shui shui shui shui guan guan guan guan guan	20
+水灌灌灌灌水水水灌水水水灌灌灌灌	shui guan guan guan guan shui shui shui guan shui shui shui guan guan guan guan	22
+水灌灌灌灌水水水水灌灌灌水水水水灌灌灌灌	shui guan guan guan guan shui shui shui shui guan guan guan shui shui shui shui guan guan guan guan	23
+水灌灌灌灌水水水水水灌灌灌灌灌水水水水水灌灌灌灌	shui guan guan guan guan shui shui shui shui shui guan guan guan guan guan shui shui shui shui shui guan guan guan guan	24
+水灌灌灌灌水水水水水水灌灌灌灌	shui guan guan guan guan shui shui shui shui shui shui guan guan guan guan	21
+水水灌灌灌灌灌水水水水水水灌灌灌灌灌水	shui shui guan guan guan guan guan shui shui shui shui shui shui guan guan guan guan guan shui	19
+水水灌灌灌灌水水水灌灌灌水灌灌灌水水水灌灌灌灌水	shui shui guan guan guan guan shui shui shui guan guan guan shui guan guan guan shui shui shui guan guan guan guan shui	25
+水水水灌灌灌灌灌灌灌灌水水水灌灌灌灌灌灌灌灌水水	shui shui shui guan guan guan guan guan guan guan guan shui shui shui guan guan guan guan guan guan guan guan shui shui	26
+水水水灌灌灌灌灌水水水水水水灌灌灌灌灌水水	shui shui shui guan guan guan guan guan shui shui shui shui shui shui guan guan guan guan guan shui shui	18
+水水水水灌灌灌灌灌水水水水水水灌灌灌灌灌水水水	shui shui shui shui guan guan guan guan guan shui shui shui shui shui shui guan guan guan guan guan shui shui shui	17
+水水水水水灌灌灌灌灌水水水水水灌灌灌灌灌灌水水水	shui shui shui shui shui guan guan guan guan guan shui shui shui shui shui guan guan guan guan guan guan shui shui shui	27
+水水水水水灌灌灌灌灌水水水水水灌灌灌灌灌水水水水	shui shui shui shui shui guan guan guan guan guan shui shui shui shui shui guan guan guan guan guan shui shui shui shui	16
+水水水水水水灌灌灌灌灌水水水灌灌灌灌灌水水水水水	shui shui shui shui shui shui guan guan guan guan guan shui shui shui guan guan guan guan guan shui shui shui shui shui	15
+水水水水水水灌灌灌水水水水水水水灌灌灌灌水水水水	shui shui shui shui shui shui guan guan guan shui shui shui shui shui shui shui guan guan guan guan shui shui shui shui	28
+水水水水水水水灌灌灌灌灌水灌灌灌灌灌水水水水水水	shui shui shui shui shui shui shui guan guan guan guan guan shui guan guan guan guan guan shui shui shui shui shui shui	14
+水水水水水水水水灌灌灌灌灌灌灌灌灌水水水水水水水	shui shui shui shui shui shui shui shui guan guan guan guan guan guan guan guan guan shui shui shui shui shui shui shui	13
+水水水水水水水水水灌灌灌灌灌灌灌水水水水水水水水	shui shui shui shui shui shui shui shui shui guan guan guan guan guan guan guan shui shui shui shui shui shui shui shui	12
+水水水水水水水水水水灌灌灌灌灌水水水水水水水水水	shui shui shui shui shui shui shui shui shui shui guan guan guan guan guan shui shui shui shui shui shui shui shui shui	11
+水水水水水水水水水水水灌灌灌水水水水水水水水水水	shui shui shui shui shui shui shui shui shui shui shui guan guan guan shui shui shui shui shui shui shui shui shui shui	10
+水水水水水水水水水水水水灌水水水水水水水水水水水	shui shui shui shui shui shui shui shui shui shui shui shui guan shui shui shui shui shui shui shui shui shui shui shui	9
+天干汉字	tian gan han zi	56
+现在进入休闲一些的定义	xian zai jin ru xiu xian yi xie de ding yi	47
+小写俄文字母	xiao xie e wen zi mu	63
+小写希腊字母	xiao xie xi la zi mu	65
+邮件签名	you jian qian ming	69
+圆周率几种精度	yuan zhou lv ji zhong jing du	60
+直挂云帆济沧海	zhi gua yun fan ji cang hai	67
+中华人民共和国	zhong hua ren min gong he guo	73
+中央电视台	zhong yang dian shi tai	71
+自然对数底	zi ran dui shu di	59

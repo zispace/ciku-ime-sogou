@@ -1,0 +1,113 @@
+# 词库名称: 韶光
+# 词库分类: 其他
+# 词库描述: 韶光词库
+# 词条样例: 深厚、举办、漳河、公开赛、第一人
+# 解析词数: 106
+# 解析异常: 0
+
+奥运	ao yun	48
+版块	ban kuai	67
+北京	bei jing	49
+北京奥运会	bei jing ao yun hui	101
+北门路号	bei men lu hao	14
+表演赛	biao yan sai	22
+渤海海峡	bo hai hai xia	51
+参与性	can yu xing	57
+承办	cheng ban	37
+筹备会	chou bei hui	73
+传奇经历	chuan qi jing li	83
+大家好	da jia hao	104
+第一人	di yi ren	88
+独家	du jia	12
+鄂中电视经济频道	e zhong dian shi jing ji pin dao	39
+鄂中天气早知道	e zhong tian qi zao zhi dao	7
+副部长	fu bu zhang	31
+工程景观	gong cheng jing guan	76
+公开赛	gong kai sai	92
+公里	gong li	15
+观音岛	guan yin dao	79
+观众朋友	guan zhong peng you	105
+关注	guan zhu	43
+广泛	guang fan	44
+国内外媒体	guo nei wai mei ti	45
+横渡	heng du	89
+横渡情结	heng du qing jie	9
+横渡雄风	heng du xiong feng	81
+横渡勇士	heng du yong shi	84
+宏图	hong tu	19
+胡耕	hu geng	28
+活动	huo dong	58
+火炬	huo ju	3
+鸡公尖大坝	ji gong jian da ba	17
+机构	ji gou	36
+焦点	jiao dian	41
+荆门	jing men	100
+荆门电视台	jing men dian shi tai	40
+荆门市职工	jing men shi zhi gong	21
+敬请	jing qing	10
+举办	ju ban	96
+举行	ju xing	71
+开幕	kai mu	5
+勘查	kan cha	26
+考察	kao cha	33
+口播	kou bo	106
+联合	lian he	38
+亮点	liang dian	56
+隆重	long zhong	72
+路线	lu xian	25
+旅游	lv you	59
+旅游码头	lv you ma tou	27
+旅游资源	lv you zi yuan	99
+内容	nei rong	66
+配音	pei yin	80
+启动	qi dong	65
+前期	qian qi	35
+前夕	qian xi	47
+琼州海峡	qiong zhou hai xia	52
+群众	qun zhong	61
+群众性	qun zhong xing	70
+人文景观	ren wen jing guan	78
+人文历史	ren wen li shi	97
+韶光	shao guang	6
+韶光气象	shao guang qi xiang	8
+深厚	shen hou	98
+圣火	sheng huo	2
+市委宣传部	shi wei xuan chuan bu	32
+事宜	shi yi	23
+水上飞机跑道	shui shang fei ji pao dao	18
+水域	shui yu	93
+水韵漳河	shui yun zhang he	82
+台长	tai zhang	29
+天天好时光	tian tian hao shi guang	103
+挑战赛	tiao zhan sai	20
+土坝	tu ba	77
+万众瞩目	wan zhong zhu mu	42
+文化	wen hua	60
+系列	xi lie	62
+显著	xian zhu	55
+相映成趣	xiang ying cheng qu	75
+祥云	xiang yun	1
+协商	xie shang	24
+新台址	xin tai zhi	13
+秀美	xiu mei	85
+邀请赛	yao qing sai	63
+仪式	yi shi	64
+引人入胜	yin ren ru sheng	74
+迎奥运	ying ao yun	95
+英吉利海峡	ying ji li hai xia	50
+迎接	ying jie	102
+影响	ying xiang	54
+影响力	ying xiang li	53
+油菜花旅游节	you cai hua lv you jie	68
+游泳队	you yong dui	86
+漳河	zhang he	94
+漳河副坝	zhang he fu ba	16
+张健	zhang jian	87
+整体策划	zheng ti ce hua	34
+郑晓华	zheng xiao hua	30
+只有天了	zhi you tian le	4
+中国	zhong guo	90
+主题文化活动	zhu ti wen hua huo dong	69
+专访	zhuan fang	11
+壮举	zhuang ju	46
+组委会	zu wei hui	91

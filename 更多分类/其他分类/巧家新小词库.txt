@@ -1,0 +1,184 @@
+# 词库名称: 巧家新小词库
+# 词库分类: 其他
+# 词库描述: 我校专用
+# 词条样例: 邓成珍、陈晓云、范启琼、陈福琴
+# 解析词数: 177
+# 解析异常: 0
+
+敖华新	ao hua xin	86
+保杰敏	bao jie min	85
+财务室	cai wu shi	3
+曹洪淑	cao hong shu	84
+陈冰	chen bing	83
+陈福琴	chen fu qin	175
+谌洪寿	chen hong shou	79
+谌洪禧	chen hong xi	78
+陈华艳	chen hua yan	174
+陈洁霖	chen jie lin	173
+陈靖文	chen jing wen	82
+陈琳	chen lin	172
+陈敏莲	chen min lian	81
+陈萍	chen ping	171
+陈世芬	chen shi fen	80
+陈天智	chen tian zhi	89
+陈晓云	chen xiao yun	170
+陈选明	chen xuan ming	93
+陈选珍	chen xuan zhen	169
+陈叶	chen ye	168
+陈运明	chen yun ming	167
+陈正艳	chen zheng yan	166
+戴荣珍	dai rong zhen	165
+邓成珍	deng cheng zhen	164
+邓国辉	deng guo hui	163
+电脑教室	dian nao jiao shi	7
+丁玉梅	ding yu mei	162
+杜敏	du min	161
+多媒体	duo mei ti	15
+多媒体教室	duo mei ti jiao shi	16
+法制课	fa zhi ke	12
+范启琼	fan qi qiong	160
+冯宝英	feng bao ying	77
+冯巧华	feng qiao hua	76
+高柏芝	gao bai zhi	75
+高磊	gao lei	159
+高平	gao ping	158
+高天万	gao tian wan	74
+公开课	gong kai ke	11
+何常秀	he chang xiu	157
+何树华	he shu hua	156
+何树荣	he shu rong	73
+胡芳茶	hu fang cha	154
+胡方英	hu fang ying	155
+胡忠梅	hu zhong mei	153
+胡忠昕	hu zhong xin	152
+黄昌艳	huang chang yan	151
+黄工琼	huang gong qiong	150
+黄文兰	huang wen lan	72
+黄远鸿	huang yuan hong	149
+蒋朝钧	jiang chao jun	71
+蒋成颖	jiang cheng ying	148
+蒋国海	jiang guo hai	70
+教科处	jiao ke chu	5
+教务处	jiao wu chu	6
+教学大奖赛	jiao xue da jiang sai	10
+靳森	jin sen	147
+况振浪	kuang zhen lang	146
+李德屏	li de ping	145
+李国芬	li guo fen	69
+李洪淑	li hong shu	144
+李静	li jing	143
+李懋瑞	li mao rui	68
+李明波	li ming bo	91
+李明芳	li ming fang	142
+李瑞	li rui	67
+李世兰	li shi lan	141
+李世珍	li shi zhen	140
+李顺芝	li shun zhi	66
+李天敏	li tian min	139
+李同英	li tong ying	65
+李文芬	li wen fen	64
+李秀媛	li xiu yuan	63
+李应珍	li ying zhen	62
+粱富坤	liang fu kun	61
+梁余才	liang yu cai	88
+廖红玉	liao hong yu	138
+林文斗	lin wen dou	60
+刘宗玉	liu zong yu	59
+龙绍坤	long shao kun	137
+卢文才	lu wen cai	136
+陆元梅	lu yuan mei	135
+罗发会	luo fa hui	132
+罗启芬	luo qi fen	57
+罗仁坤	luo ren kun	56
+罗仁莉	luo ren li	131
+罗万书	luo wan shu	130
+骆维云	luo wei yun	129
+罗文成	luo wen cheng	55
+罗文英	luo wen ying	54
+罗珍业	luo zhen ye	53
+吕广芝	lv guang zhi	58
+吕维春	lv wei chun	134
+吕莹	lv ying	133
+马志兴	ma zhi xing	52
+牟顺聪	mou shun cong	51
+潘廷玉	pan ting yu	50
+彭交芝	peng jiao zhi	128
+彭升敏	peng sheng min	127
+彭玉兰	peng yu lan	126
+普卉	pu hui	125
+巧家县	qiao jia xian	177
+任正有	ren zheng you	49
+邵聪秀	shao cong xiu	124
+石卫仙	shi wei xian	48
+舒兴国	shu xing guo	47
+四川街	si chuan jie	9
+思品	si pin	13
+苏建会	su jian hui	123
+素质教育	su zhi jiao yu	14
+孙代永	sun dai yong	46
+孙祖春	sun zu chun	122
+唐明燕	tang ming yan	92
+唐远芬	tang yuan fen	45
+腾琼章	teng qiong zhang	44
+万龙凤	wan long feng	121
+万兴芳	wan xing fang	43
+王定连	wang ding lian	120
+王富芝	wang fu zhi	42
+王国俊	wang guo jun	119
+王国琼	wang guo qiong	41
+王继芝	wang ji zhi	40
+王开祥	wang kai xiang	39
+王绍谦	wang shao qian	38
+王绍勋	wang shao xun	37
+王文兴	wang wen xing	36
+王雪娇	wang xue jiao	118
+王志芬	wang zhi fen	35
+吴传华	wu chuan hua	117
+武汉霖	wu han lin	34
+吴晓斌	wu xiao bin	116
+夏兴会	xia xing hui	115
+肖秀元	xiao xiu yuan	114
+肖友春	xiao you chun	87
+校长室	xiao zhang shi	4
+谢正星	xie zheng xing	90
+新华路	xin hua lu	8
+新华小学	xin hua xiao xue	176
+熊荣祥	xiong rong xiang	33
+徐家焕	xu jia huan	32
+颜亨昌	yan heng chang	30
+严忠玉	yan zhong yu	31
+养成教育	yang cheng jiao yu	17
+杨洪安	yang hong an	29
+杨声安	yang sheng an	28
+杨顺敏	yang shun min	113
+杨顺祝	yang shun zhu	27
+杨振	yang zhen	26
+杨振安	yang zhen an	25
+姚兴会	yao xing hui	112
+尹仁珍	yin ren zhen	110
+殷永芬	yin yong fen	111
+远程教育	yuan cheng jiao yu	2
+袁昭诚	yuan zhao cheng	24
+张发祥	zhang fa xiang	23
+张高卉	zhang gao hui	22
+张桂香	zhang gui xiang	21
+张厚芬	zhang hou fen	20
+张俊敏	zhang jun min	109
+张天文	zhang tian wen	108
+张祥远	zhang xiang yuan	107
+张燕芳	zhang yan fang	106
+张正春	zhang zheng chun	105
+张志恒	zhang zhi heng	104
+赵承凤	zhao cheng feng	103
+赵荷	zhao he	102
+赵盛平	zhao sheng ping	101
+赵兴泉	zhao xing quan	19
+郑燕娟	zheng yan juan	100
+郑永禄	zheng yong lu	99
+钟德亚	zhong de ya	98
+钟桂珍	zhong gui zhen	18
+周会	zhou hui	1
+周万勇	zhou wan yong	97
+周兴敏	zhou xing min	96
+周兴涛	zhou xing tao	95
+朱正源	zhu zheng yuan	94

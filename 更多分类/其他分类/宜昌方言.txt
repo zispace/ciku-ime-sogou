@@ -1,0 +1,165 @@
+# 词库名称: 宜昌方言
+# 词库分类: 其他
+# 词库描述: 湖北 宜昌 以及周边地区方言词库，方便 打方言 聊天 呵呵~
+# 词条样例: 讨厌、形容某人做事不负责、也说什么都不会做或做不好的、不知道轻重的人、出拐
+# 解析词数: 158
+# 解析异常: 0
+
+挨头	ai tou	82
+巴巴	ba ba	80
+粑粑	ba ba	46
+巴起	ba qi	110
+巴眼儿	ba yan er	108
+把桌子放到旮旯的	ba zhuo zi fang dao ga la de	21
+苞谷	bao gu	58
+被子	bei zi	59
+表示不满情绪	biao shi bu man qing xu	153
+标致	biao zhi	129
+别个	bie ge	2
+别人	bie ren	1
+饼子馒头	bing zi man tou	79
+不得了出事了	bu de liao chu shi le	145
+不会或是形容某件事很棘手	bu hui huo shi xing rong mou jian shi hen ji shou	141
+不舒服	bu shu fu	6
+不知道轻重的人	bu zhi dao qing zhong de ren	148
+操场	cao chang	77
+蟾蜍	chan chu	67
+常用口头用语表示很惊讶或否认的意思哥杂的事情怎么会这样	chang yong kou tou yong yu biao shi hen jing ya huo fou ren de yi si ge za de shi qing zen me hui zhe yang	26
+出拐	chu guai	146
+出事情	chu shi qing	8
+大便一声之差居然相差正远不得不寒	da bian yi sheng zhi cha ju ran xiang cha zheng yuan bu de bu han	45
+搭到哒	da dao da	136
+道场	dao chang	78
+倒拐子	dao guai zi	88
+得罪	de zui	37
+得罪您儿	de zui nin er	34
+多谢	duo xie	35
+恩是	en shi	112
+耳光	er guang	10
+耳呼子	er hu zi	11
+房屋的后面	fang wu de hou mian	30
+房屋的前面	fang wu de qian mian	28
+粉白	fen bai	104
+嘎嘎	ga ga	102
+旮旯	ga la	23
+嘎婆	ga po	99
+嘎爷	ga ye	98
+感叹词等同现代语	gan tan ci deng tong xian dai yu	133
+刚刚的意所有带儿字的都要念儿话音	gang gang de yi suo you dai er zi de dou yao nian er hua yin	49
+搞么姿	gao me zi	158
+高头	gao tou	25
+胳膊肘	ge bo zhou	87
+哥杂	ge za	27
+格杂活儿滴	ge za huo er di	134
+拐哒	guai da	147
+国人	guo ren	93
+荷包	he bao	74
+和区吗拱的	he qu ma gong de	117
+坏了	huai le	9
+活该	huo gai	107
+或无聊的	huo wu liao de	130
+江查子等等儿	jiang cha zi deng deng er	84
+角落	jiao luo	22
+脚踢过来	jiao ti guo lai	113
+经常	jing chang	47
+颈抗	jing kang	90
+颈椎	jing zhui	89
+舅舅	jiu jiu	97
+就是很差的意思	jiu shi hen cha de yi si	126
+舅爷	jiu ye	96
+可怜	ke lian	13
+克马子	ke ma zi	72
+客西包儿	ke xi bao er	86
+阔睡	kuo shui	106
+拉大便拉屎	la da bian la shi	43
+赖不活	lai bu huo	142
+老巴子	lao ba zi	66
+老虎	lao hu	65
+老是	lao shi	111
+捞为	lao wei	40
+聊天	liao tian	103
+聊天侃大山	liao tian kan da shan	143
+抹布	ma bu	75
+麻袋	ma dai	61
+麻烦	ma fan	36
+麻烦多谢	ma fan duo xie	39
+麻烦您儿	ma fan nin er	38
+麻服	ma fu	76
+没办法	mei ban fa	5
+没道德	mei dao de	131
+没得法	mei de fa	7
+没的钱遭业啊	mei de qian zao ye a	12
+摸尾儿	mo wei er	119
+那儿的意思	na er de yi si	53
+哪位啊	na wei a	3
+奈督	nai du	68
+乃个啊	nai ge a	4
+耐紧儿	nai jin er	54
+难受也用无聊讲	nan shou ye yong wu liao jiang	139
+脑阔	nao kuo	91
+你说懒门搞	ni shuo lan men gao	52
+你说怎么办	ni shuo zen me ban	51
+啪不啪	pa bu pa	138
+螃螃	pang pang	70
+漂亮	piao liang	128
+铺盖	pu gai	60
+青蛙名词	qing wa ming ci	71
+缺德	que de	32
+日白	ri bai	144
+日白佬	ri bai lao	20
+日大瞎	ri da xia	152
+日古	ri gu	127
+撒谎人	sa huang ren	19
+上面	shang mian	24
+蛇皮口袋	she pi kou dai	62
+伸手不见五指的	shen shou bu jian wu zhi de	115
+石头	shi tou	81
+熟不熟烂不烂形容食物蒸煮的程度	shu bu shu lan bu lan xing rong shi wu zheng zhu de cheng du	137
+摔跤	shuai jiao	135
+他是个日白佬	ta shi ge ri bai lao	18
+太黑了	tai hei le	116
+台阶的意思	tai jie de yi si	83
+太太	tai tai	95
+讨嫌	tao xian	154
+讨厌	tao yan	155
+田鸡	tian ji	69
+贴起	tie qi	109
+外公	wai gong	101
+外婆	wai po	100
+窝粑粑	wo ba ba	44
+我吃饭去拉	wo chi fan qu la	124
+窝尿	wo niao	42
+我七饭克哒	wo qi fan ke da	125
+无哒撒	wu da sa	132
+无焦锅	wu jiao guo	140
+无阳道	wu yang dao	33
+膝盖	xi gai	85
+先个儿	xian ge er	50
+向前儿	xiang qian er	123
+小便	xiao bian	41
+小心点	xiao xin dian	16
+形容某人做事不负责	xing rong mou ren zuo shi bu fu ze	151
+形容想睡觉	xing rong xiang shui jiao	105
+醒头包	xing tou bao	149
+雪飞	xue fei	156
+阳沟后头	yang gou hou tou	31
+洋芋	yang yu	55
+洋芋片儿	yang yu pian er	56
+也说什么都不会做或做不好的	ye shuo shen me dou bu hui zuo huo zuo bu hao de	150
+一儿辈子	yi er bei zi	48
+衣服上的兜	yi fu shang de dou	73
+一挂包儿	yi gua bao er	121
+一弯经脚	yi wan jing jiao	114
+阴沟	yin gou	29
+用拳头突起的地方打你脑袋	yong quan tou tu qi de di fang da ni nao dai	120
+玉米	yu mi	57
+遭业	zao ye	14
+招乎	zhao hu	17
+招乎我一石头砸死你	zhao hu wo yi shi tou za si ni	15
+指噶儿阔儿	zhi ga er kuo er	64
+指甲	zhi jia	63
+自己	zi ji	92
+祖父	zu fu	94
+最后	zui hou	118
+做什么通常用在疑问句中后跟问号	zuo shen me tong chang yong zai yi wen ju zhong hou gen wen hao	157
+昨天的昨天的昨天	zuo tian de zuo tian de zuo tian	122

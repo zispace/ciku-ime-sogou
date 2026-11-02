@@ -1,0 +1,158 @@
+# 词库名称: 飚车BeTa1
+# 词库分类: 其它
+# 词库描述: 无
+# 词条样例: 菠萝、捷豹、祥云、空气过滤器、福科斯、菠菜
+# 解析词数: 151
+# 解析异常: 0
+
+阿波罗	a bo luo	147
+阿斯顿马丁	a si dun ma ding	143
+飚车客服	biao che ke fu	151
+菠菜	bo cai	149
+玻璃纤维车身	bo li xian wei che shen	101
+菠萝	bo luo	150
+波塞冬	bo sai dong	148
+侧裙	ce qun	94
+车队战	che dui zhan	75
+车队战胜利徽章	che dui zhan sheng li hui zhang	74
+车轮	che lun	120
+车轮转向角度增幅器	che lun zhuan xiang jiao du zeng fu qi	76
+车身	che shen	99
+车身重量	che shen zhong liang	84
+车坛宗师	che tan zong shi	39
+赤城	chi cheng	50
+充电	chong dian	82
+出弯	chu wan	7
+大口径节流阀	da kou jing jie liu fa	137
+大散	da san	126
+大散热器	da san re qi	127
+大学路入口	da xue lu ru kou	26
+巅峰之战	dian feng zhi zhan	41
+点刹	dian sha	4
+掉宝	diao bao	40
+东大门	dong da men	28
+东湖大桥	dong hu da qiao	22
+盾牌	dun pai	65
+防滚	fang gun	105
+防滚条	fang gun tiao	106
+方向盘灵敏度	fang xiang pan ling min du	96
+飞车党	fei che dang	12
+锋锐	feng rui	138
+风速	feng su	1
+福科斯	fu ke si	144
+高速凸轮	gao su tu lun	130
+高凸	gao tu	121
+公鹿徽章	gong lu hui zhang	71
+光华门	guang hua men	35
+国立剧场	guo li ju chang	37
+汉城站	han cheng zhan	19
+合成系统	he cheng xi tong	10
+和平市场	he ping shi chang	36
+红蓝对抗	hong lan dui kang	11
+红蓝对抗赛	hong lan dui kang sai	80
+轰鸣不夜城	hong ming bu ye cheng	44
+红色公牛徽章	hong se gong niu hui zhang	68
+后保险杠	hou bao xian gang	93
+黄金公牛徽章	huang jin gong niu hui zhang	67
+黄金马达	huang jin ma da	14
+黄金时间	huang jin shi jian	79
+活塞卡钳	huo sai ka qian	116
+极速传说	ji su chuan shuo	56
+急速越野	ji su yue ye	54
+机械增压器	ji xie zeng ya qi	122
+驾驶性能	jia shi xing neng	87
+加油	jia you	81
+江南	jiang nan	47
+奖忠体育馆	jiang zhong ti yu guan	38
+角度增幅器	jiao du zeng fu qi	77
+捷豹	jie bao	146
+锦标	jin biao	63
+进气	jin qi	135
+进气管	jin qi guan	136
+警车	jing che	13
+君悦酒店	jun yue jiu dian	29
+卡钳	ka qian	115
+科学教育院	ke xue jiao yu yuan	17
+空气过滤器	kong qi guo lv qi	134
+酷豹	ku bao	145
+酷派	ku pai	140
+狂飚上海	kuang biao shang hai	53
+狼头	lang tou	72
+里程	li cheng	78
+李舜臣将军铜像	li shun chen jiang jun tong xiang	33
+龙头	long tou	73
+轮毂	lun gu	2
+轮壳	lun ke	97
+轮胎	lun tai	119
+马场交叉路	ma chang jiao cha lu	30
+马力	ma li	86
+美军部队	mei jun bu dui	20
+妙义	miao yi	52
+明洞时装大厦	ming dong shi zhuang da sha	18
+名誉殿堂	ming yu dian tang	25
+南大门	nan da men	27
+南山二号隧道	nan shan er hao sui dao	31
+南山一号隧道	nan shan yi hao sui dao	32
+内环高速公路	nei huan gao su gong lu	24
+内饰	nei shi	88
+霓虹灯	ni hong deng	91
+霓虹飞跃	ni hong fei yue	61
+鸟瞰	niao kan	3
+扭力	niu li	85
+盘浦大桥	pan pu da qiao	21
+飘雪草地	piao xue cao di	58
+前保险杠	qian bao xian gang	92
+切入点	qie ru dian	9
+青瓦台	qing wa tai	23
+秋名	qiu ming	51
+入弯	ru wan	6
+软避震	ruan bi zhen	15
+软性减震器	ruan xing jian zhen qi	112
+软性弹簧	ruan xing tan huang	110
+刹车点	sha che dian	8
+刹车碟	sha che die	114
+刹车管	sha che guan	117
+刹车片	sha che pian	113
+刹车液	sha che ye	118
+山路	shan lu	64
+十色霓虹	shi se ni hong	62
+市政府	shi zheng fu	34
+双软	shuang ruan	108
+双涡轮	shuang wo lun	123
+双硬	shuang ying	107
+四独	si du	129
+四独立节流阀	si du li jie liu fa	128
+速腾	su teng	141
+探测器	tan ce qi	83
+特殊车身	te shu che shen	104
+特殊轮壳	te shu lun ke	98
+特殊硬铝合金车身	te shu ying lv he jin che shen	102
+贴纸	tie zhi	90
+土坂	tu ban	49
+外饰	wai shi	89
+弯曲草地	wan qu cao di	59
+尾翼	wei yi	95
+涡轮增压器	wo lun zeng ya qi	124
+祥云	xiang yun	142
+小试牛刀	xiao shi niu dao	43
+悬崖逆行	xuan ya ni xing	5
+悬崖追逐	xuan ya zhui zhu	57
+雪映霓虹	xue ying ni hong	60
+眼镜蛇徽章	yan jing she hui zhang	70
+野马	ye ma	139
+银白公牛徽章	yin bai gong niu hui zhang	69
+尹吕波	yin lv bo	45
+引擎	yin qing	125
+银色雄鹰徽章	yin se xiong ying hui zhang	66
+硬避震	ying bi zhen	16
+硬铝合金车身	ying lv he jin che shen	103
+硬性减震器	ying xing jian zhen qi	111
+硬性弹簧	ying xing tan huang	109
+油冷	you leng	131
+油冷却器	you leng que qi	132
+越野狂飚	yue ye kuang biao	55
+正丸	zheng wan	46
+中间冷却器	zhong jian leng que qi	133
+装备探测器	zhuang bei tan ce qi	100
+锥冰	zhui bing	48
+追逐疾风	zhui zhu ji feng	42

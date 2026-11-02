@@ -1,0 +1,146 @@
+# 词库名称: 星际公民
+# 词库分类: 其他
+# 词库描述: 本词库由星际公民（starcitizen）探索者联盟舰队制作 欲知星际公民内容，请登录星际公民官方网站 https://robertsspaceindustries.com/ 更多精彩内容，敬请登录星际公民中文网站 http://www.tanmoe.com/
+# 词条样例: 萝卜、探索者联盟、猫鼬舰队、猫鼬、云图帝国、铁砧
+# 解析词数: 139
+# 解析异常: 0
+
+阿基米德	a ji mi de	60
+埃斯佩里亚	ai si pei li ya	117
+奥博亚	ao bo ya	123
+巴奴	ba nu	73
+巴奴商船	ba nu shang chuan	72
+报复	bao fu	92
+标枪	biao qiang	98
+标枪驱逐舰	biao qiang qu zhu jian	97
+查尔斯	cha er si	136
+查尔斯罗伯特	cha er si luo bo te	138
+长刀	chang dao	62
+超黄	chao huang	78
+虫子	chong zi	22
+创世纪	chuang shi ji	70
+创世纪星航	chuang shi ji xing hang	69
+大吧	da ba	30
+大黄蜂	da huang feng	79
+到处出差的无脸男	dao chu chu chai de wu lian nan	3
+德雷克	de lei ke	118
+德雷克航空	de lei ke hang kong	119
+豆奶	dou nai	2
+短剑	duan jian	102
+奋进	fen jin	59
+凤凰座	feng huang zuo	35
+否零	fou ling	16
+复仇	fu chou	106
+复仇泰坦	fu chou tai tan	104
+复仇战巫	fu chou zhan wu	103
+复仇追踪者	fu chou zhui zong zhe	105
+坩埚	gan guo	82
+高阶御界桥	gao jie yu jie qiao	14
+黑弯刀	hei wan dao	66
+红弯刀	hong wan dao	64
+滑稽	hua ji	24
+滑稽哥	hua ji ge	23
+黄蜂	huang feng	81
+回收者	hui shou zhe	95
+货船	huo chuan	52
+火燚	huo yi	10
+火燚猫	huo yi mao	11
+极光	ji guang	46
+极光豪华型	ji guang hao hua xing	40
+极光基础型	ji guang ji chu xing	44
+极光警用型	ji guang jing yong xing	42
+极光军用型	ji guang jun yong xing	43
+极光快船型	ji guang kuai chuan xing	45
+极光商务型	ji guang shang wu xing	39
+角斗士	jiao dou shi	75
+金牛座	jin niu zuo	34
+精英危险	jing ying wei xian	17
+警用型	jing yong xing	41
+救赎	jiu shu	94
+救赎者	jiu shu zhe	93
+军刀	jun dao	90
+军蜂	jun feng	80
+军用伊德里斯	jun yong yi de li si	100
+卡图侦察机	ka tu zhen cha ji	74
+克拉克	ke la ke	83
+克鲁格	ke lu ge	115
+克鲁格星际	ke lu ge xing ji	116
+空壳报复	kong ke bao fu	91
+空壳奋进	kong ke fen jin	58
+垃圾	la ji	8
+垃圾船	la ji chuan	96
+蓝弯刀	lan wan dao	65
+雷达蜂	lei da feng	77
+猎户座	lie hu zuo	33
+萝卜	luo bo	134
+罗伯特	luo bo te	135
+罗伯特查尔斯	luo bo te cha er si	137
+罗伯特航空	luo bo te hang kong	110
+萝莉虫	luo li chong	21
+毛虫	mao chong	68
+猫鼬	mao you	130
+猫鼬舰队	mao you jian dui	131
+梅林	mei lin	61
+民用伊德里斯	min yong yi de li si	99
+佩刀	pei dao	89
+破吧	po ba	28
+破事水	po shi shui	27
+破早完	po zao wan	26
+起源	qi yuan	111
+起源动力	qi yuan dong li	112
+千山暮雪	qian shan mu xue	13
+三明治	san ming zhi	15
+哨兵	shao bing	87
+少尉	shao wei	19
+圣盾	sheng dun	126
+圣盾动力	sheng dun dong li	127
+十字军	shi zi jun	120
+十字军重工	shi zi jun zhong gong	121
+死镰	si lian	31
+斯坦顿	si tan dun	32
+探萌	tan meng	132
+探索者联盟	tan suo zhe lian meng	133
+天鹰座	tian ying zuo	36
+铁砧	tie zhen	124
+铁砧航空	tie zhen hang kong	125
+弯刀	wan dao	67
+豌豆	wan dou	107
+剜度	wan du	108
+剜度尔	wan du er	109
+我是说在座的各位都是垃圾	wo shi shuo zai zuo de ge wei dou shi la ji	7
+我是说在座的各位都是辣鸡	wo shi shuo zai zuo de ge wei dou shi la ji	6
+无脸	wu lian	5
+无脸男	wu lian nan	4
+无限星辰	wu xian xing chen	18
+武藏	wu zang	113
+武藏工业	wu zang gong ye	114
+先锋	xian feng	88
+先锋哨兵	xian feng shao bing	85
+先锋守望者	xian feng shou wang zhe	84
+先锋先驱者	xian feng xian qu zhe	86
+仙女座	xian nv zuo	37
+小吧	xiao ba	29
+信赖	xin lai	50
+信赖货运型	xin lai huo yun xing	49
+信使	xin shi	63
+星际公民	xing ji gong min	139
+星座	xing zuo	38
+野马	ye ma	71
+伊德里斯	yi de li si	101
+永固边疆	yong gu bian jiang	122
+幽灵蜂	you ling feng	76
+御坂	yu ban	20
+鱼圆	yu yuan	12
+远航	yuan hang	48
+远航双子座	yuan hang shuang zi zuo	47
+原味鸡	yuan wei ji	9
+运货船	yun huo chuan	51
+云图	yun tu	128
+云图帝国	yun tu di guo	129
+泽疯子	ze feng zi	1
+这破吧早晚得出事	zhe po ba zao wan de chu shi	25
+自由	zi you	57
+自由导弹艇	zi you dao dan ting	53
+自由基础型	zi you ji chu xing	56
+自由探索型	zi you tan suo xing	55
+自由运输型	zi you yun shu xing	54

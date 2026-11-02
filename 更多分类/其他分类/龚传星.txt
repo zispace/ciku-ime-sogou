@@ -1,0 +1,255 @@
+# 词库名称: 龚传星
+# 词库分类: 其他
+# 词库描述: 个人专用，中国哲学 中国历史方面的，慢慢增加！
+# 词条样例: 朱宁、生活儒学、孔子、论语、汉之广矣、江之永矣
+# 解析词数: 248
+# 解析异常: 0
+
+百两成之	bai liang cheng zhi	201
+百两将之	bai liang jiang zhi	203
+百两御之	bai liang yu zhi	205
+白茅包之	bai mao bao zhi	92
+白茅纯束	bai mao chun shu	87
+柏舟	bai zhou	66
+抱衾与裯	bao qin yu chou	105
+薄言还归	bao yan hai gui	190
+薄言往诉	bao yan wang su	55
+邶风	bei feng	67
+被之祁祁	bei zhi qi qi	191
+被之僮僮	bei zhi tong tong	193
+蔽芾甘棠	bi fei gan tang	161
+俾无訧兮	bi wu you xi	27
+彼茁者葭	bi zhuo zhe jia	72
+彼茁者蓬	bi zhuo zhe peng	69
+摽有梅	biao you mei	119
+不可方思	bu ke fang si	236
+不可卷也	bu ke juan ye	50
+不可求思	bu ke qiu si	240
+不可选也	bu ke xuan ye	48
+不可以据	bu ke yi ju	56
+不可以茹	bu ke yi ru	58
+不可泳思	bu ke yong si	238
+不可转也	bu ke zhuan ye	52
+不能奋飞	bu neng fen fei	37
+不我过	bu wo guo	95
+不我遐弃	bu wo xia qi	222
+不我以	bu wo yi	101
+不我与	bu wo yu	98
+采蘩	cai fan	200
+采蘋	cai pin	175
+草虫	cao chong	189
+差池其羽	cha chi qi yu	21
+絺兮绤兮	chi xi xi xi	26
+迨其吉兮	dai qi ji xi	116
+迨其今兮	dai qi jin xi	114
+迨其谓之	dai qi wei zhi	112
+伐其条枚	fa qi tiao mei	227
+伐其条肄	fa qi tiao yi	224
+泛彼柏舟	fan bi bai zhou	65
+鲂鱼赪尾	fang yu cheng wei	221
+逢彼之怒	feng bi zhi nu	54
+父母孔迩	fu mu kong er	218
+甘棠	gan tang	162
+羔羊	gao yang	139
+羔羊之缝	gao yang zhi feng	131
+羔羊之革	gao yang zhi ge	134
+羔羊之皮	gao yang zhi pi	138
+耿耿不寐	geng geng bu mei	63
+龚传星	gong chuan xing	247
+公侯之宫	gong hou zhi gong	194
+公侯之事	gong hou zhi shi	196
+觏闵既多	gou min ji duo	45
+归哉归哉	gui zai gui zai	124
+国风	guo feng	210
+汉之广矣	han zhi guang yi	239
+何彼襛矣	he bi nong yi	82
+曷不肃雍	he bu su yong	80
+何斯违斯	he si wei si	127
+曷维其亡	he wei qi wang	31
+曷维其已	he wei qi yi	33
+何以穿我屋	he yi chuan wo wu	149
+何以穿我墉	he yi chuan wo yong	143
+何以速我讼	he yi su wo song	142
+何以速我狱	he yi su wo yu	147
+胡迭而微	hu die er wei	40
+胡能有定	hu neng you ding	1
+华如桃李	hua ru tao li	78
+嘒彼小星	hui bi xiao xing	110
+既见君子	ji jian jun zi	223
+吉士诱之	ji shi you zhi	90
+江有汜	jiang you si	103
+江有沱	jiang you tuo	96
+江有渚	jiang you zhu	99
+江之永矣	jiang zhi yong yi	237
+静言思之	jing yan si zhi	43
+孔子	kong zi	243
+林有朴	lin you pu	89
+麟之定	lin zhi ding	214
+麟之角	lin zhi jiao	212
+麟之趾	lin zhi zhi	217
+论语	lun yu	241
+绿兮丝兮	lv xi si xi	30
+绿兮衣兮	lv xi yi xi	35
+绿衣	lv yi	36
+绿衣黄裹	lv yi huang guo	34
+绿衣黄裳	lv yi huang shang	32
+孟子	meng zi	242
+莫敢遑息	mo gan huang xi	122
+莫敢或遑	mo gan huo huang	126
+莫或遑处	mo huo huang chu	120
+乃如之人兮	nai ru zhi ren xi	3
+南涧之滨	nan jian zhi bin	173
+惄如调饥	ni ru tiao ji	225
+女所治兮	nv suo zhi xi	29
+平王之孙	ping wang zhi sun	77
+岂不夙夜	qi bu su ye	152
+其钓维何	qi diao wei he	75
+其后也处	qi hou ye chu	97
+其后也悔	qi hou ye hui	100
+齐侯之子	qi hou zhi zi	76
+凄其以风	qi qi yi feng	25
+其实七兮	qi shi qi xi	118
+其实三兮	qi shi san xi	115
+泣涕如雨	qi ti ru yu	18
+其啸也歌	qi xiao ye ge	94
+其心塞渊	qi xin sai yuan	10
+翘翘错薪	qiao qiao cuo xin	235
+顷筐塈之	qing kuang ji zhi	113
+求我庶士	qiu wo shu shi	117
+鹊巢	que chao	208
+日居月诸	ri ju yue zhu	41
+日月	ri yue	5
+如匪浣衣	ru fei huan yi	38
+汝坟	ru fen	229
+儒学	ru xue	246
+如有隐忧	ru you yin you	62
+三五在东	san wu zai dong	109
+生活儒学	sheng huo ru xue	245
+逝不古处	shi bu gu chu	2
+实获我心	shi huo wo xin	24
+室家不足	shi jia bu zu	145
+实劳我心	shi lao wo xin	12
+实命不同	shi ming bu tong	107
+实命不犹	shi ming bu you	104
+受侮不少	shou wu bu shao	44
+舒而脱脱兮	shu er tuo tuo xi	85
+淑慎其身	shu shen qi shen	8
+谁其尸之	shui qi shi zhi	164
+谁谓女无家	shui wei nv wu jia	148
+谁谓雀无角	shui wei que wu jiao	150
+谁谓鼠无牙	shui wei shu wu ya	144
+素丝五紽	su si wu tuo	137
+素丝五緎	su si wu yu	133
+素丝五总	su si wu zong	130
+肃肃宵征	su su xiao zheng	108
+夙夜在公	su ye zai gong	192
+虽速我讼	sui su wo song	141
+虽速我狱	sui su wo yu	146
+虽则如毁	sui ze ru hui	219
+唐棣之华	tang di zhi hua	81
+趯趯阜螽	ti ti fu zhong	187
+退食自公	tui shi zi gong	136
+王姬之车	wang ji zhi che	79
+王室如毁	wang shi ru hui	220
+维参与昴	wei can yu mao	106
+未见君子	wei jian jun zi	226
+维鸠方之	wei jiu fang zhi	204
+维鸠居之	wei jiu ju zhi	206
+维鸠盈之	wei jiu ying zhi	202
+维筐及筥	wei kuang ji ju	169
+维锜及釜	wei qi ji fu	167
+维鹊有巢	wei que you chao	207
+维丝伊缗	wei si yi min	74
+微我无酒	wei wo wu jiu	61
+谓行多露	wei xing duo lu	151
+威仪棣棣	wei yi di di	49
+委蛇委蛇	wei yi wei yi	135
+文献	wen xian	244
+我思古人	wo si gu ren	28
+我心匪鉴	wo xin fei jian	59
+我心匪石	wo xin fei shi	53
+我心匪席	wo xin fei xi	51
+我心伤悲	wo xin shang bei	177
+我心则降	wo xin ze jiang	183
+我心则说	wo xin ze shuo	179
+我心则夷	wo xin ze yi	176
+无感我帨兮	wu gan wo shui xi	84
+勿剪勿败	wu jian wu bai	158
+勿剪勿拜	wu jian wu bai	156
+勿剪勿伐	wu jian wu fa	160
+寤辟有摽	wu pi you biao	42
+无使尨也吠	wu shi mang ye fei	83
+下上其音	xia shang qi yin	14
+先君之思	xian jun zhi si	7
+小星	xiao xing	111
+颉之颃之	xie zhi hang zhi	17
+心之忧矣	xin zhi you yi	39
+行露	xing lu	154
+言采其蕨	yan cai qi jue	181
+言采其薇	yan cai qi wei	178
+言秣其驹	yan mo qi ju	230
+言秣其马	yan mo qi ma	232
+燕燕	yan yan	23
+燕燕于飞	yan yan yu fei	22
+言刈其楚	yan yi qi chu	234
+言刈其蒌	yan yi qi lou	231
+厌浥行露	yan yi xing lu	153
+喓喓草虫	yao yao cao chong	188
+野有死麕	ye you si jun	93
+野有死鹿	ye you si lu	88
+以敖以游	yi ao yi you	60
+亦不女从	yi bu nv cong	140
+壹发五豝	yi fa wu ba	71
+壹发五豵	yi fa wu zong	68
+亦泛其流	yi fan qi liu	64
+亦既觏止	yi ji gou zhi	184
+亦既见止	yi ji jian zhi	185
+以勖寡人	yi xu gua ren	6
+亦有兄弟	yi you xiong di	57
+殷其雷	yin qi lei	129
+有女怀春	you nv huai chun	91
+有女如玉	you nv ru yu	86
+有齐季女	you qi ji nv	163
+忧心忡忡	you xin chong chong	186
+忧心惙惙	you xin chuo chuo	180
+忧心悄悄	you xin qiao qiao	47
+于彼行潦	yu bi xing liao	171
+于涧之中	yu jian zhi zhong	195
+于嗟乎驺虞	yu jie hu zou yu	70
+于嗟麟兮	yu jie lin xi	215
+于以采蘩	yu yi cai fan	199
+于以采蘋	yu yi cai pin	174
+于以采藻	yu yi cai zao	172
+于以奠之	yu yi dian zhi	166
+于以盛之	yu yi sheng zhi	170
+于以湘之	yu yi xiang zhi	168
+于以用之	yu yi yong zhi	197
+于沼于沚	yu zhao yu zhi	198
+远送于南	yuan song yu nan	13
+远送于野	yuan song yu ye	20
+远于将之	yuan yu jiang zhi	16
+愠于群小	yun yu qun xiao	46
+在南山之侧	zai nan shan zhi ce	123
+在南山之下	zai nan shan zhi xia	121
+在南山之阳	zai nan shan zhi yang	128
+瞻望弗及	zhan wang fu ji	19
+召伯所茏	zhao bo suo long	159
+召伯所憩	zhao bo suo qi	157
+召伯所说	zhao bo suo shuo	155
+照临下土	zhao lin xia tu	4
+召南	zhao nan	209
+振振公姓	zhen zhen gong xing	213
+振振公子	zhen zhen gong zi	216
+振振公族	zhen zhen gong zu	211
+振振君子	zhen zhen jun zi	125
+陟彼南山	zhi bi nan shan	182
+之子归	zhi zi gui	102
+之子于归	zhi zi yu gui	233
+仲氏任只	zhong shi ren zhi	11
+终温且惠	zhong wen qie hui	9
+伫立以泣	zhu li yi qi	15
+朱宁	zhu ning	248
+自公退食	zi gong tui shi	132
+宗室牖下	zong shi you xia	165
+驺虞	zou yu	73
+遵彼汝坟	zun bi ru fen	228

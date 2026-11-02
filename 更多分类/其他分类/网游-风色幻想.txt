@@ -1,0 +1,196 @@
+# 词库名称: 网游-风色幻想
+# 词库分类: 其它
+# 词库描述: 《风色幻想OL》是根据著名单机系列游戏《风色幻想》改编而来的MMORPG 更多《风色幻想》信息请浏览 http://xin.766.com/
+# 词条样例: 治愈师、枪斗专家、女仆与执事、双手剑修练、鼓舞士气、活氧呼吸
+# 解析词数: 189
+# 解析异常: 0
+
+暗杀	an sha	40
+半月岛	ban yue dao	143
+爆甲射击	bao jia she ji	35
+爆炸箭	bao zha jian	39
+爆震术	bao zhen shu	8
+背德之势	bei de zhi shi	129
+冰刃	bing ren	9
+捕兽陷阱	bu shou xian jing	42
+不要欺负主人	bu yao qi fu zhu ren	68
+残劲拳	can jin quan	91
+残影剑技	can ying jian ji	13
+朝圣之路	chao sheng zhi lu	135
+炽焰之阵	chi yan zhi zhen	4
+次元跃	ci yuan yue	115
+大地崩裂斩	da di beng lie zhan	128
+大发劲	da fa jin	86
+大家加油	da jia jia you	69
+大家辛苦了	da jia xin ku le	71
+大剑修练	da jian xiu lian	123
+大十字斩切	da shi zi zhan qie	30
+单手剑修练	dan shou jian xiu lian	164
+导气调息	dao qi tiao xi	93
+地的精灵知识	di de jing ling zhi shi	11
+地裂	di lie	5
+地宿	di su	116
+滴血开锋	di xue kai feng	18
+电袭之阵	dian xi zhi zhen	12
+动物系知识研究	dong wu xi zhi shi yan jiu	178
+斗气爆发	dou qi bao fa	96
+斗志燃烧	dou zhi ran shao	169
+毒刃	du ren	41
+缎带镇	duan dai zhen	156
+短剑修练	duan jian xiu lian	54
+盾击	dun ji	10
+盾修练	dun xiu lian	15
+恶魔系知识研究	e mo xi zhi shi yan jiu	161
+繁星之街	fan xing zhi jie	132
+风的精灵知识	feng de jing ling zhi shi	21
+风色幻想	feng se huan xiang	83
+奉献的决心	feng xian de jue xin	72
+风哑丘陵	feng ya qiu ling	142
+浮叶身法	fu ye shen fa	95
+负重增加修练	fu zhong zeng jia xiu lian	81
+格林镇压射击	ge lin zhen ya she ji	58
+弓斗士	gong dou shi	186
+弓术修练	gong shu xiu lian	52
+古代树海	gu dai shu hai	140
+鼓舞士气	gu wu shi qi	177
+棍棒修练	gun bang xiu lian	98
+合气抛投	he qi pao tou	85
+轰雷	hong lei	2
+红莲古道	hong lian gu dao	144
+红莲怒焰斩	hong lian nu yan zhan	111
+护主之心	hu zhu zhi xin	67
+滑行突刺	hua xing tu ci	32
+幻影剑	huan ying jian	20
+幻影身法技	huan ying shen fa ji	55
+回返枪斗术	hui fan qiang dou shu	65
+回旋剑舞	hui xuan jian wu	25
+火的精灵知识	huo de jing ling zhi shi	27
+火宿	huo su	113
+活氧呼吸	huo yang hu xi	173
+火药加倍射击	huo yao jia bei she ji	101
+疾箭破龙冲	ji jian po long chong	90
+坚定信念	jian ding xin nian	53
+剑斗士	jian dou shi	188
+叫嚣	jiao xiao	162
+筋脉刺击技	jin mai ci ji ji	36
+金钱攻击	jin qian gong ji	158
+精灵系知识研究	jing ling xi zhi shi yan jiu	163
+精巧赐福	jing qiao ci fu	130
+精神力修练	jing shen li xiu lian	50
+精准修练	jing zhun xiu lian	29
+鹫眼射技能类	jiu yan she ji neng lei	43
+昆虫系知识研究	kun chong xi zhi shi yan jiu	172
+拉娜镇	la na zhen	148
+雷神残光斩	lei shen can guang zhan	109
+连续轰击	lian xu hong ji	63
+玲玲	ling ling	1
+龙骨沙漠	long gu sha mo	134
+龙之登顶山道	long zhi deng ding shan dao	136
+龙之山道	long zhi shan dao	137
+龙之镇	long zhi zhen	150
+罗剎连击拳	luo cha lian ji quan	89
+落日之都	luo ri zhi du	152
+落日之路	luo ri zhi lu	131
+旅人	lv ren	189
+冥想	ming xiang	23
+命中率修练	ming zhong lv xiu lian	28
+魔道士	mo dao shi	187
+魔法骑士	mo fa qi shi	183
+魔剑解放	mo jian jie fang	108
+魔剑调和	mo jian tiao he	122
+魔剑障壁	mo jian zhang bi	106
+魔力冲击	mo li chong ji	24
+魔力集中修练	mo li ji zhong xiu lian	22
+魔力开放	mo li kai fang	105
+魔力冑甲	mo li zhou jia	104
+魔物伪装	mo wu wei zhuang	159
+纳气蕴劲	na qi yun jin	97
+逆流斩切	ni liu zhan qie	33
+女仆与执事	nv pu yu zhi shi	181
+气吼冲击拳	qi hou chong ji quan	87
+气吼魔弹	qi hou mo dan	60
+奇迹之砸	qi ji zhi za	120
+潜伏	qian fu	57
+枪斗专家	qiang dou zhuan jia	182
+枪技修练	qiang ji xiu lian	102
+强袭破龙射	qiang xi po long she	37
+晴空镇	qing kong zhen	155
+轻灵术	qing ling shu	121
+驱逐恶虫	qu zhu e chong	77
+拳套修练	quan tao xiu lian	80
+全心全力	quan xin quan li	170
+痊愈赐福	quan yu ci fu	119
+痊愈之光	quan yu zhi guang	118
+人型系知识研究	ren xing xi zhi shi yan jiu	168
+弱点宣告	ruo dian xuan gao	48
+散弹轰击	san dan hong ji	61
+桑德拉	sang de la	154
+桑德拉草原	sang de la cao yuan	145
+杀价购物	sha jia gou wu	79
+杀手知识研究	sha shou zhi shi yan jiu	56
+闪光陷阱	shan guang xian jing	45
+闪雷	shan lei	7
+闪耀之路	shan yao zhi lu	141
+神行滑步	shen xing hua bu	34
+圣洁之祝福	sheng jie zhi zhu fu	124
+圣尼多	sheng ni duo	151
+侍奉修行	shi feng xiu xing	75
+石化之阵	shi hua zhi zhen	6
+书修练	shu xiu lian	47
+甩弹射击	shuai tan she ji	64
+霜冻冰牙斩	shuang dong bing ya zhan	126
+霜冻之阵	shuang dong zhi zhen	14
+双手剑修练	shuang shou jian xiu lian	179
+双雁射技	shuang yan she ji	46
+水的精灵知识	shui de jing ling zhi shi	26
+水栖系知识研究	shui qi xi zhi shi yan jiu	167
+水宿	shui su	117
+顺流格档	shun liu ge dang	157
+苏落港都	su luo gang du	149
+太极震	tai ji zhen	94
+抬价技	tai jia ji	175
+体力锻炼	ti li duan lian	165
+天火	tian huo	3
+挑衅	tiao xin	160
+铁壁赐福	tie bi ci fu	112
+团结之心	tuan jie zhi xin	174
+亡命射击	wang ming she ji	44
+忘却痛觉	wang que tong jue	171
+望乡古道	wang xiang gu dao	133
+威力赐福	wei li ci fu	114
+未知系知识研究	wei zhi xi zhi shi yan jiu	166
+稳定射击	wen ding she ji	103
+我的主人	wo de zhu ren	78
+我讨厌你	wo tao yan ni	76
+武斗专家	wu dou zhuan jia	180
+舞空丽凤	wu kong li feng	88
+五月雨	wu yue yu	51
+西风湿原	xi feng shi yuan	146
+吸魂剑	xi hun jian	107
+牺牲擒抱	xi sheng qin bao	74
+夏鲁洛镇	xia lu luo zhen	153
+心神集中	xin shen ji zhong	49
+星耀降临	xing yao jiang lin	125
+修罗幻想	xiu luo huan xiang	84
+修罗之葬	xiu luo zhi zang	59
+牙牙	ya ya	110
+烟雾弹	yan wu dan	99
+要害射击	yao hai she ji	31
+药水侍奉	yao shui shi feng	70
+野外地图	ye wai di tu	147
+夜行者	ye xing zhe	185
+以太吸收	yi tai xi shou	19
+阴阳返无	yin yang fan wu	92
+悠游网	you you wang	82
+云海山道低海拔	yun hai shan dao di hai ba	139
+云海山道高海拔	yun hai shan dao gao hai ba	138
+灾炎	zai yan	16
+炸裂弹	zha lie dan	100
+震撼弹	zhen han dan	66
+真空冲击剑	zhen kong chong ji jian	17
+植物系知识研究	zhi wu xi zhi shi yan jiu	176
+治愈师	zhi yu shi	184
+治愈术	zhi yu shu	127
+主人稍后	zhu ren shao hou	73
+足部刺击	zu bu ci ji	38
+最喜欢主人	zui xi huan zhu ren	62

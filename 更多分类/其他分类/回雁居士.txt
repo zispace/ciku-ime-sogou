@@ -1,0 +1,251 @@
+# 词库名称: 回雁居士
+# 词库分类: 其他
+# 词库描述: 建筑
+# 词条样例: 找平层、图纸会审、护坡、页岩砖、现浇板
+# 解析词数: 244
+# 解析异常: 0
+
+安监站	an jian zhan	240
+安全员	an quan yuan	135
+报审表	bao shen biao	235
+材料员	cai liao yuan	134
+插入	cha ru	207
+长螺旋	chang luo xuan	190
+承台	cheng tai	181
+稠度	chou du	141
+垂直度	chui zhi du	161
+搭接长度	da jie chang du	219
+单位	dan wei	117
+滴水线	di shui xian	6
+地下室	di xia shi	157
+垫层	dian ceng	180
+电缆线	dian lan xian	186
+电流	dian liu	188
+电压	dian ya	187
+多层	duo ceng	150
+二层	er ceng	177
+二级钢	er ji gang	201
+二级建造师	er ji jian zao shi	122
+防水砂浆	fang shui sha jiang	244
+分部	fen bu	174
+分项	fen xiang	173
+符合要求	fu he yao qiu	213
+高支模	gao zhi mo	239
+工程概况	gong cheng gai kuang	149
+工程监理	gong cheng jian li	116
+工程师	gong cheng shi	124
+工民建	gong min jian	127
+规范要求	gui fan yao qiu	221
+规格	gui ge	216
+夯扩桩	hang kuo zhuang	159
+合格	he ge	214
+合计	he ji	198
+核芯筒	he xin tong	193
+衡阳	heng yang	171
+衡阳市建设工程监理有限公司	heng yang shi jian she gong cheng jian li you xian gong si	170
+衡阳市楷亚房地产公司	heng yang shi kai ya fang di chan gong si	169
+湖南中大建筑工程公司	hu nan zhong da jian zhu gong cheng gong si	168
+护坡	hu po	232
+护套线	hu tao xian	185
+回雁	hui yan	167
+基础梁	ji chu liang	182
+基坑	ji keng	231
+给排水	ji pai shui	130
+剪刀撑	jian dao cheng	156
+监理	jian li	119
+监理单位	jian li dan wei	115
+剪力墙	jian li qiang	155
+建设单位	jian she dan wei	114
+建设工程规划许可证	jian she gong cheng gui hua xu ke zheng	113
+建设工程监理	jian she gong cheng jian li	118
+建设工期	jian she gong qi	112
+建设规模	jian she gui mo	111
+建设项目	jian she xiang mu	110
+建设用地规划许可证	jian she yong di gui hua xu ke zheng	109
+减水剂	jian shui ji	1
+建筑	jian zhu	108
+建筑安全	jian zhu an quan	107
+建筑材料	jian zhu cai liao	106
+建筑材料厂	jian zhu cai liao chang	105
+建筑测量	jian zhu ce liang	104
+建筑法	jian zhu fa	103
+建筑防火	jian zhu fang huo	102
+建筑费用	jian zhu fei yong	101
+建筑风格	jian zhu feng ge	100
+建筑工程	jian zhu gong cheng	99
+建筑功能	jian zhu gong neng	98
+建筑供暖系统	jian zhu gong nuan xi tong	97
+建筑供配电系统	jian zhu gong pei dian xi tong	96
+建筑构造	jian zhu gou zao	95
+建筑管理	jian zhu guan li	94
+建筑光学	jian zhu guang xue	93
+建筑红线	jian zhu hong xian	92
+建筑基底面积	jian zhu ji di mian ji	91
+建筑几何学	jian zhu ji he xue	89
+建筑计量	jian zhu ji liang	88
+建筑机械厂	jian zhu ji xie chang	90
+建筑间距	jian zhu jian ju	87
+建筑节能	jian zhu jie neng	86
+建筑经济寿命	jian zhu jing ji shou ming	85
+建筑经济学	jian zhu jing ji xue	84
+建筑净面积	jian zhu jing mian ji	83
+建筑勘探	jian zhu kan tan	82
+建筑抗震	jian zhu kang zhen	81
+建筑科学	jian zhu ke xue	80
+建筑空调系统	jian zhu kong tiao xi tong	79
+建筑类型学	jian zhu lei xing xue	78
+建筑立法	jian zhu li fa	77
+建筑立面图	jian zhu li mian tu	76
+建筑漏水	jian zhu lou shui	75
+建筑美学	jian zhu mei xue	74
+建筑密度	jian zhu mi du	73
+建筑描述系统	jian zhu miao shu xi tong	72
+建筑模数	jian zhu mo shu	71
+建筑模型	jian zhu mo xing	70
+建筑评价	jian zhu ping jia	68
+建筑平面图	jian zhu ping mian tu	69
+建筑剖面图	jian zhu pou mian tu	67
+建筑气候区划	jian zhu qi hou qu hua	66
+建筑气候学	jian zhu qi hou xue	65
+建筑缺陷	jian zhu que xian	64
+建筑群	jian zhu qun	63
+建筑热学	jian zhu re xue	62
+建筑设备	jian zhu she bei	61
+建筑设备安装	jian zhu she bei an zhuang	60
+建筑设备系统	jian zhu she bei xi tong	59
+建筑设计	jian zhu she ji	58
+建筑设计方法学	jian zhu she ji fang fa xue	57
+建筑设计院	jian zhu she ji yuan	56
+建筑设施	jian zhu she shi	55
+建筑设施管理	jian zhu she shi guan li	54
+建筑生物气候图	jian zhu sheng wu qi hou tu	52
+建筑声学	jian zhu sheng xue	53
+建筑史	jian zhu shi	47
+建筑师	jian zhu shi	51
+建筑石材	jian zhu shi cai	49
+建筑石棉	jian zhu shi mian	48
+建筑师注册法	jian zhu shi zhu ce fa	50
+建筑受潮	jian zhu shou chao	46
+建筑陶瓷厂	jian zhu tao ci chang	45
+建筑体积	jian zhu ti ji	44
+建筑条件	jian zhu tiao jian	43
+建筑外立面	jian zhu wai li mian	42
+建筑维护	jian zhu wei hu	41
+建筑文化	jian zhu wen hua	40
+建筑文脉	jian zhu wen mai	39
+建筑物	jian zhu wu	37
+建筑五金厂	jian zhu wu jin chang	38
+建筑物理	jian zhu wu li	36
+建筑物设计	jian zhu wu she ji	35
+建筑物体型系数	jian zhu wu ti xing xi shu	34
+建筑细部	jian zhu xi bu	33
+建筑性能	jian zhu xing neng	30
+建筑形式	jian zhu xing shi	32
+建筑形态学	jian zhu xing tai xue	31
+建筑修缮	jian zhu xiu shan	29
+建筑学	jian zhu xue	28
+建筑业	jian zhu ye	27
+建筑隐喻	jian zhu yin yu	26
+建筑用途	jian zhu yong tu	25
+建筑造型	jian zhu zao xing	24
+建筑诊断	jian zhu zhen duan	23
+建筑制品	jian zhu zhi pin	22
+建筑制图	jian zhu zhi tu	21
+建筑主管机关	jian zhu zhu guan ji guan	20
+建筑装修	jian zhu zhuang xiu	19
+建筑综合症	jian zhu zong he zheng	18
+建筑总面积	jian zhu zong mian ji	17
+建筑总平面图结构层	jian zhu zong ping mian tu jie gou ceng	16
+搅拌	jiao ban	204
+搅拌机	jiao ban ji	203
+搅拌站	jiao ban zhan	205
+浇灌令	jiao guan ling	237
+交通土建	jiao tong tu jian	125
+结构	jie gou	13
+结构钢材	jie gou gang cai	15
+结构工程师	jie gou gong cheng shi	14
+结构设计	jie gou she ji	12
+结合层	jie he ceng	11
+结晶材料	jie jing cai liao	10
+节能	jie neng	4
+经纬仪	jing wei yi	223
+居士	ju shi	166
+君临湘江	jun lin xiang jiang	165
+抗浮	kang fu	194
+抗压强度	kang ya qiang du	162
+跨中	kua zhong	148
+框架	kuang jia	152
+框架柱	kuang jia zhu	153
+框支柱	kuang zhi zhu	154
+扩大头	kuo da tou	160
+老虎窗	lao hu chuang	227
+连续梁	lian xu liang	183
+梁上柱	liang shang zhu	184
+螺栓	luo shuan	9
+螺旋楼梯	luo xuan lou ti	8
+锚固长度	mao gu chang du	218
+门窗表	men chuang biao	7
+配合比	pei he bi	138
+皮尺	pi chi	224
+飘板	piao ban	226
+平板振动器	ping ban zhen dong qi	208
+强制性规范	qiang zhi xing gui fan	212
+热轧带肋	re zha dai lei	164
+人工挖孔桩	ren gong wa kong zhuang	158
+三层	san ceng	176
+三级钢	san ji gang	200
+砂浆	sha jiang	179
+上层	shang ceng	175
+商品砼	shang pin tong	229
+设计要求	she ji yao qiu	220
+施工单位	shi gong dan wei	172
+施工员	shi gong yuan	133
+施工组织设计	shi gong zu zhi she ji	236
+试块	shi kuai	146
+双向板	shuang xiang ban	195
+水电专业	shui dian zhuan ye	129
+水灰比	shui hui bi	140
+水准仪	shui zhun yi	222
+四级钢	si ji gang	199
+塔吊	ta diao	225
+坍落度	tan luo du	139
+套筒	tao tong	192
+同条件	tong tiao jian	147
+土建专业	tu jian zhuan ye	126
+图纸会审	tu zhi hui shen	233
+挖掘机	wa jue ji	3
+外加剂	wai jia ji	2
+外立面	wai li mian	234
+弯勾	wan gou	217
+弯曲	wan qu	163
+温度计	wen du ji	142
+下水道	xia shui dao	131
+现浇板	xian jiao ban	228
+项目部	xiang mu bu	143
+项目技术负责人	xiang mu ji shu fu ze ren	145
+项目经理	xiang mu jing li	144
+小高层	xiao gao ceng	151
+型号	xing hao	215
+亚华名都	ya hua ming du	191
+页岩砖	ye yan zhuan	230
+一般项目	yi ban xiang mu	210
+一层	yi ceng	178
+一级钢	yi ji gang	202
+一级建造师	yi ji jian zao shi	121
+预算员	yu suan yuan	136
+预应力空心板	yu ying li kong xin ban	209
+圆盘	yuan pan	197
+找平层	zhao ping ceng	242
+振捣棒	zhen dao bang	206
+质检员	zhi jian yuan	137
+质监站	zhi jian zhan	241
+直条	zhi tiao	196
+中空玻璃	zhong kong bo li	5
+轴线	zhou xian	243
+主控项目	zhu kong xiang mu	211
+助理工程师	zhu li gong cheng shi	123
+专项方案	zhuan xiang fang an	238
+资料员	zi liao yuan	132
+总监	zong jian	120
+总监代表	zong jian dai biao	128
+钻孔桩	zuan kong zhuang	189

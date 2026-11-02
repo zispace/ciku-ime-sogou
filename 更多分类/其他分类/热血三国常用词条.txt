@@ -1,0 +1,187 @@
+# 词库名称: 热血三国 常用词条
+# 词库分类: 其它
+# 词库描述: 本词库仅收录----热血三国----中的一些常用词，有待完善。
+# 词条样例: 锦囊、采石场、陷阵战鼓、野地、军令状
+# 解析词数: 180
+# 解析异常: 0
+
+八卦阵图	ba gua zhen tu	163
+八级	ba ji	30
+帮助	bang zhu	89
+报告	bao gao	92
+宝物	bao wu	96
+北輿	bei yu	7
+别驾	bie jia	143
+博野	bo ye	4
+不更	bu geng	135
+采集	cai ji	46
+采石场	cai shi chang	179
+藏宝图	cang bao tu	171
+长枪	chang qiang	101
+城防	cheng fang	108
+城内	cheng nei	109
+城墙	cheng qiang	68
+城守	cheng shou	106
+丞相	cheng xiang	140
+冲车	chong che	64
+出征	chu zheng	105
+传音符	chuan yin fu	165
+床弩	chuang nu	99
+刺史	ci shi	142
+大上造	da shang zao	123
+大庶长	da shu chang	121
+大夫	dai fu	134
+刀盾	dao dun	102
+第一回合	di yi hui he	23
+点击	dian ji	39
+都城	du cheng	116
+督邮	du you	145
+二级	er ji	36
+伐木场	fa mu chang	80
+防御	fang yu	24
+烽火警讯	feng huo jing xun	45
+烽火台	feng huo tai	79
+副盟主	fu meng zhu	82
+公乘	gong cheng	131
+公大夫	gong dai fu	132
+攻击	gong ji	27
+弓箭	gong jian	103
+工匠作坊	gong jiang zuo fang	73
+公士	gong shi	138
+官大夫	guan da fu	133
+关内侯	guan nei hou	120
+官网	guan wang	88
+官职一览	guan zhi yi lan	154
+耗粮	hao liang	48
+好友	hao you	90
+鸿胪寺	hong lu si	76
+后退	hou tui	25
+湖泊	hu po	20
+黄金	huang jin	42
+黄巾	huang jin	43
+荒漠	huang mo	16
+急行军令	ji xing jun ling	155
+将领	jiang ling	113
+锦囊	jin nang	168
+精力	jing li	9
+旌旗	jing qi	164
+九级	jiu ji	29
+据点	ju dian	44
+爵位一览	jue wei yi lan	139
+郡城	jun cheng	118
+军队	jun dui	112
+军令状	jun ling zhuang	170
+军旗	jun qi	161
+军营	jun ying	75
+君主	jun zhu	94
+开山锤	kai shan chui	56
+考工记简章	kao gong ji jian zhang	58
+考工记精编	kao gong ji jing bian	57
+客栈	ke zhan	67
+里魁	li kui	150
+联盟	lian meng	111
+列侯	lie hou	119
+六级	liu ji	32
+鲁班斧	lu ban fu	55
+掠夺	lue duo	53
+洛阳	luo yang	115
+马厩	ma jiu	70
+盟友	meng you	47
+盟主	meng zhu	83
+免战牌	mian zhan pai	159
+民房	min fang	77
+民夫	min fu	62
+内政	nei zheng	11
+农田	nong tian	177
+派遣	pai qian	49
+平民	ping min	153
+七级	qi ji	31
+迁城令	qian cheng ling	160
+前进	qian jin	26
+请战书	qing zhan shu	169
+热血三国	re xue san guo	1
+任务	ren wu	110
+三级	san ji	35
+啬夫	se fu	148
+森林	sen lin	17
+山地	shan di	19
+伤兵营	shang bing ying	61
+商城	shang cheng	87
+上造	shang zao	137
+少上造	shao shang zao	124
+什长	shen chang	151
+神农锄	shen nong chu	54
+升级	sheng ji	66
+市场	shi chang	69
+十级	shi ji	28
+世界	shi jie	84
+属性	shu xing	15
+书院	shu yuan	74
+驷车庶长	si che shu chang	122
+四级	si ji	34
+私聊	si liao	85
+太守	tai shou	144
+逃兵营	tao bing ying	60
+讨伐令	tao fa ling	173
+体力	ti li	10
+铁矿	tie kuang	178
+铁骑	tie qi	65
+亭长	ting zhang	149
+统多少	tong duo shao	14
+统计	tong ji	86
+统率	tong shuai	8
+投石	tou shi	98
+图标	tu biao	38
+玩家	wan jia	22
+委托文书	wei tuo wen shu	158
+文曲星符	wen qu xing fu	157
+五大夫	wu da fu	130
+五级	wu ji	33
+吴桥	wu qiao	3
+武曲星符	wu qu xing fu	156
+伍长	wu zhang	152
+洗髄丹	xi sui dan	167
+县城	xian cheng	117
+县令	xian ling	146
+献县	xian xian	5
+县长	xian zhang	147
+陷阵战鼓	xian zhen zhan gu	162
+校场	xiao chang	72
+信鸽	xin ge	172
+信件	xin jian	91
+雄县	xiong xian	6
+玄铁炉	xuan tie lu	59
+徭役令	yao yi ling	176
+野地	ye di	180
+义兵	yi bing	100
+一级	yi ji	37
+驿站	yi zhan	71
+勇多少	yong duo shao	13
+右更	you geng	125
+右上角	you shang jiao	40
+右庶长	you shu chang	128
+援军令	yuan jun ling	175
+运输	yun shu	50
+簪袅	zan niao	136
+战报	zhan bao	97
+战场	zhan chang	114
+战斗	zhan dou	21
+占领	zhan ling	51
+长老	zhang lao	81
+招贤榜	zhao xian bang	166
+招贤管	zhao xian guan	78
+沼泽	zhao ze	18
+侦察	zhen cha	52
+智多少	zhi duo shao	12
+职位	zhi wei	93
+中更	zhong geng	126
+州牧	zhou mu	141
+驻守	zhu shou	104
+装备	zhuang bei	95
+涿州	zhuo zhou	2
+资源	zi yuan	107
+辎重车	zi zhong che	63
+坐标	zuo biao	174
+左更	zuo geng	127
+左庶长	zuo shu chang	129
+左下角	zuo xia jiao	41

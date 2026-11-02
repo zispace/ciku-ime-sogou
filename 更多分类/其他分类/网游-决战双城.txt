@@ -1,0 +1,58 @@
+# 词库名称: 网游-决战双城
+# 词库分类: 其它
+# 词库描述: 盛大2011创新力作，速爽网游模式首创者——《决战双城》
+# 词条样例: 冰魄雨、二品官、攻系、寒冰柱、弧月剑、火墙
+# 解析词数: 51
+# 解析异常: 0
+
+暗系	an xi	51
+八品官	ba pin guan	50
+暴怒斩	bao nu zhan	49
+冰缚术	bing fu shu	48
+冰魄雨	bing po yu	47
+冰系	bing xi	46
+冲锋	chong feng	45
+二品官	er pin guan	44
+法师	fa shi	43
+法师技能	fa shi ji neng	42
+防系	fang xi	41
+攻系	gong xi	40
+寒冰柱	han bing zhu	39
+撼地	han di	38
+弧月剑	hu yue jian	37
+火墙	huo qiang	36
+火系	huo xi	35
+火焰球	huo yan qiu	34
+剑盾合璧	jian dun he bi	33
+精神轰击	jing shen hong ji	32
+精神护盾	jing shen hu dun	31
+烈焰法魄	lie yan fa po	30
+灵魂堕落	ling hun duo luo	29
+六品官	liu pin guan	27
+流星	liu xing	28
+冥火符	ming huo fu	1
+魔法盾	mo fa dun	26
+凝冰急冻	ning bing ji dong	25
+破魂魔焰	po hun mo yan	24
+破甲	po jia	23
+七品官	qi pin guan	22
+气刃	qi ren	21
+群体治愈	qun ti zhi yu	20
+三品官	san pin guan	19
+神盾护体	shen dun hu ti	18
+神系	shen xi	17
+神佑	shen you	16
+生命禁锢	sheng ming jin gu	15
+四品官	si pin guan	14
+通用	tong yong	13
+五品官	wu pin guan	12
+仙灵	xian ling	11
+仙灵技能	xian ling ji neng	10
+旋风斩	xuan feng zhan	9
+一品官	yi pin guan	8
+移形换位	yi xing huan wei	7
+晕击	yun ji	6
+战士	zhan shi	5
+战士技能	zhan shi ji neng	4
+治愈术	zhi yu shu	3
+诅咒	zu zhou	2

@@ -1,0 +1,273 @@
+# 词库名称: 南新雅菜名
+# 词库分类: 其他
+# 词库描述: 菜名
+# 词条样例: 精美六小碟、卤水拼盆六小碟、精美各客冷碟、四宝炖鱼翅、西洋参炖全鸡、菜胆瑶柱炖全蹄
+# 解析词数: 266
+# 解析异常: 0
+
+八珍烩鱼翅	ba zhen hui yu chi	206
+八珍鱼翅羹	ba zhen yu chi geng	207
+白灼橄榄菜	bai zhuo gan lan cai	79
+白灼芥兰	bai zhuo jie lan	75
+白灼生菜	bai zhuo sheng cai	74
+鲍参翅肚羹	bao can chi du geng	251
+鲍参翅肚松茸羹	bao can chi du song rong geng	247
+鲍菇伴海参	bao gu ban hai shen	160
+鲍汁大连鲍	bao zhi da lian bao	208
+鲍汁鹅掌煲	bao zhi e zhang bao	94
+鲍汁鹅掌伊面煲	bao zhi e zhang yi mian bao	232
+鲍汁海皇拼	bao zhi hai huang pin	198
+鲍汁扣鹅掌	bao zhi kou e zhang	95
+北菇扒时蔬	bei gu ba shi shu	71
+避风塘草虾	bi feng tang cao xia	177
+避风塘花蟹	bi feng tang hua xie	98
+避风塘双味海鲜	bi feng tang shuang wei hai xian	144
+碧绿花枝片	bi lv hua zhi pian	126
+碧绿走油蹄	bi lv zou you ti	138
+菜胆火彤炖鱼翅	cai dan huo tong dun yu chi	243
+菜胆火彤鸡煲翅	cai dan huo tong ji bao chi	245
+菜胆围花菇	cai dan wei hua gu	61
+菜胆瑶柱大鲍翅	cai dan yao zhu da bao chi	244
+菜胆瑶柱炖全蹄	cai dan yao zhu dun quan ti	248
+菜胆瑶柱炖竹笙	cai dan yao zhu dun zhu sheng	242
+潮粤八小碟	chao yue ba xiao die	256
+潮州油果子	chao zhou you guo zi	38
+豉油皇东星斑	chi you huang dong xing ban	89
+豉油皇桂鱼	chi you huang gui yu	88
+豉油皇荪壳鱼	chi you huang sun ke yu	86
+豉油皇左口鱼	chi you huang zuo kou yu	87
+豉汁蒸元贝	chi zhi zheng yuan bei	139
+川味辣子鸡	chuan wei la zi ji	118
+川味炸子鸡	chuan wei zha zi ji	119
+川味竹锦菌	chuan wei zhu jin jun	112
+葱烤刺参	cong kao ci shen	222
+脆菇黑椒牛柳粒	cui gu hei jiao niu liu li	150
+脆菇牛柳粒	cui gu niu liu li	154
+脆皮炸乳鸽	cui pi zha ru ge	114
+大漠风沙鸡	da mo feng sha ji	121
+当红炸子鸡	dang hong zha zi ji	116
+德国蟹柳卷	de guo xie liu juan	238
+顶级干捞翅	ding ji gan lao chi	223
+鹅掌伊面煲	e zhang yi mian bao	96
+法式餐包	fa shi can bao	55
+法式煎鹅肝	fa shi jian e gan	190
+法式煎牛柳	fa shi jian niu liu	156
+法式煎牛排	fa shi jian niu pai	158
+法式煎羊排	fa shi jian yang pai	155
+法式牛柳粒	fa shi niu liu li	157
+汾酒牛展	fen jiu niu zhan	9
+干烧大明虾	gan shao da ming xia	176
+港式葱油饼	gang shi cong you bing	42
+港式水果挞	gang shi shui guo ta	45
+港式鲜虾饺	gang shi xian xia jiao	46
+宫爆鸡丁	gong bao ji ding	141
+宫爆明虾球	gong bao ming xia qiu	225
+宫爆虾球	gong bao xia qiu	200
+宫廷粒粒鲜	gong ting li li xian	93
+古巴咖啡糕	gu ba ka fei gao	47
+瓜环伴蟹粉	gua huan ban xie fen	107
+瓜环鲜蟹粉	gua huan xian xie fen	239
+广东糯米鸡	guang dong nuo mi ji	44
+广式萝卜酥	guang shi luo bo su	41
+广式三杯鸡	guang shi san bei ji	196
+桂人生财	gui ren sheng cai	140
+桂圆莲子羹	gui yuan lian zi geng	20
+桂圆莲子汤	gui yuan lian zi tang	21
+蛤士馍炖鸡	ha shi mo dun ji	192
+海皇瑶柱羹	hai huang yao zhu geng	186
+海鲜炒面	hai xian chao mian	60
+海鲜蛇羹	hai xian she geng	185
+海鲜生煎包	hai xian sheng jian bao	35
+蚝皇一品鲍	hao huang yi pin bao	203
+蚝油生菜	hao you sheng cai	65
+黑椒煎牛排	hei jiao jian niu pai	152
+黒椒煎羊排	hei jiao jian yang pai	151
+黑椒牛仔骨	hei jiao niu zai gu	1
+红豆沙圆子	hong dou sha yuan zi	22
+红焖大王蛇	hong men da wang she	124
+红焖大王蛇伊面	hong men da wang she yi mian	123
+红烧拆墩	hong shao chai dun	188
+红烧大鲍翅	hong shao da bao chi	210
+红烧佛跳墙	hong shao fo tiao qiang	191
+红烧鸡丝翅	hong shao ji si chi	240
+鸿运八小碟	hong yun ba xiao die	254
+鸿运乳猪全体秀	hong yun ru zhu quan ti xiu	264
+花雕醉鸡	hua diao zui ji	16
+火彤鸡煲翅	huo tong ji bao chi	209
+荠菜扒冬笋	ji cai ba dong sun	80
+鸡火干丝	ji huo gan si	221
+吉祥八小碟	ji xiang ba xiao die	259
+吉祥大明虾	ji xiang da ming xia	175
+茄汁明虾	jia zhi ming xia	182
+酱爆澳带	jiang bao ao dai	129
+酱碧绿炒双鱿	jiang bi lv chao shuang you	128
+酱碧绿蟹钳肉	jiang bi lv xie qian rou	127
+酱炒澳带	jiang chao ao dai	130
+姜葱炒膏蟹	jiang cong chao gao xie	99
+姜葱炒花蟹	jiang cong chao hua xie	100
+酱带子虾仁	jiang dai zi xia ren	132
+酱花枝片	jiang hua zhi pian	131
+酱芦笋蟹钳肉	jiang lu sun xie qian rou	109
+酱雀巢澳带	jiang que chao ao dai	134
+酱雀巢带子	jiang que chao dai zi	133
+酱烧银鳕鱼	jiang shao yin xue yu	195
+椒盐富贵虾	jiao yan fu gui xia	174
+椒盐蛇段	jiao yan she duan	184
+金牌叉烧酥	jin pai cha shao su	50
+金色百年好合	jin se bai nian hao he	105
+京葱大乌参	jing cong da wu can	193
+京葱烩海参	jing cong hui hai shen	101
+京葱烤海参	jing cong kao hai shen	113
+京葱扣海参	jing cong kou hai shen	235
+京都煎饺	jing du jian jiao	218
+敬奉水果盆	jing feng shui guo pen	17
+精美八小碟	jing mei ba xiao die	261
+精美各客冷碟	jing mei ge ke leng die	260
+精美六小碟	jing mei liu xiao die	266
+精美鲜果盆	jing mei xian guo pen	18
+酒酿小圆子	jiu niang xiao yuan zi	30
+菊花酿蟹斗	ju hua niang xie dou	111
+菊花蟹盏	ju hua xie zhan	142
+菌菇扒时蔬	jun gu ba shi shu	72
+辣子鸡	la zi ji	219
+莲花鲍	lian hua bao	226
+岭南鸡蛋挞	ling nan ji dan ta	37
+榴莲酥	liu lian su	227
+龙穿凤翼炖竹荪	long chuan feng yi dun zhu sun	241
+龙凤八小碟	long feng ba xiao die	255
+龙虾刺身拼盘	long xia ci shen pin pan	212
+龙虾椒盐	long xia jiao yan	211
+龙须拌蟹粉	long xu ban xie fen	165
+芦笙炒冬笋	lu sheng chao dong sun	230
+卤水拼盆六小碟	lu shui pin pen liu xiao die	262
+芦笋蟹钳肉	lu sun xie qian rou	108
+萝卜丝酥饼	luo bo si su bing	51
+玫瑰豉油鸡	mei gui chi you ji	117
+玫瑰红豆沙圆子	mei gui hong dou sha yuan zi	197
+美极草虾	mei ji cao xia	173
+美极鲜草虾	mei ji xian cao xia	172
+蜜汁叉烧	mi zhi cha shao	14
+明炉烤鸭	ming lu kao ya	13
+木瓜炖银耳	mu gua dun yin er	24
+目鱼大烤	mu yu da kao	7
+奶香红豆沙	nai xiang hong dou sha	23
+南瓜炒芦笙	nan gua chao lu sheng	67
+南瓜炒芦笋	nan gua chao lu sun	68
+南瓜银耳羹	nan gua yin er geng	27
+南乳吊烧鸡	nan ru diao shao ji	120
+南新雅海鲜羹	nan xin ya hai xian geng	183
+南新雅海鲜鱼翅羹	nan xin ya hai xian yu chi geng	246
+南洋炒花蟹	nan yang chao hua xie	97
+牛肉咖喱卷	niu rou ga li juan	39
+牛油局龙虾	niu you ju long xia	178
+糯米糖藕	nuo mi tang ou	4
+糯米鲜肉糍	nuo mi xian rou ci	31
+培根鸽脯生菜包	pei gen ge pu sheng cai bao	216
+飘香五花肉	piao xiang wu hua rou	76
+千层油糕	qian ceng you gao	48
+清炒河虾仁	qing chao he xia ren	169
+清炒芦笋	qing chao lu sun	62
+清炒时蔬	qing chao shi shu	73
+清炒水晶河虾仁	qing chao shui jing he xia ren	167
+清炒水晶虾仁	qing chao shui jing xia ren	168
+清蒸东星斑	qing zheng dong xing ban	82
+清蒸桂花鱼	qing zheng gui hua yu	84
+清蒸老鼠斑	qing zheng lao shu ban	215
+清蒸荪壳鱼	qing zheng sun ke yu	83
+清蒸左口鱼	qing zheng zuo kou yu	81
+雀巢海中宝	que chao hai zhong bao	166
+热炝炒澳带	re qiang chao ao dai	125
+日式天妇罗	ri shi tian fu luo	2
+乳猪八小碟	ru zhu ba xiao die	258
+三色马蹄糕	san se ma ti gao	32
+三文鱼寿司拼	san wen yu shou si pin	213
+三鲜鱼肚	san xian yu du	180
+沙律海鲜卷	sha lv hai xian juan	162
+沙律海鲜香蕉卷	sha lv hai xian xiang jiao juan	143
+山野菜	shan ye cai	6
+上海春卷	shang hai chun juan	56
+上海肉丝春卷	shang hai rou si chun juan	57
+上海小笼包	shang hai xiao long bao	29
+上汤豆苗	shang tang dou miao	64
+上汤浸芦笙	shang tang jin lu sheng	237
+上汤娃娃菜	shang tang wa wa cai	70
+上汤鲜时蔬	shang tang xian shi shu	69
+烧味八小碟	shao wei ba xiao die	257
+烧味拼盘六小碟	shao wei pin pan liu xiao die	263
+烧汁牛柳粒	shao zhi niu liu li	159
+深井烧鹅	shen jing shao e	12
+生煎中包	sheng jian zhong bao	33
+时令鲜果盆	shi ling xian guo pen	19
+寿司拼盆	shou si pin pen	265
+双色马蹄糕	shuang se ma ti gao	43
+水果色拉	shui guo se la	5
+水晶大虾仁	shui jing da xia ren	170
+水晶虾仁	shui jing xia ren	181
+四宝炖鱼翅	si bao dun yu chi	253
+四喜烤夫	si xi kao fu	15
+松仁牛粒带花卷	song ren niu li dai hua juan	149
+松仁鱼米生菜包	song ren yu mi sheng cai bao	148
+松茸枸杞炒芦笙	song rong gou qi chao lu sheng	63
+松鼠大黄鱼	song shu da huang yu	91
+蒜茸粉丝扇贝王	suan rong fen si shan bei wang	146
+蒜茸粉丝蒸元贝	suan rong fen si zheng yuan bei	147
+蒜茸小青龙	suan rong xiao qing long	201
+蒜茸蒸花蟹	suan rong zheng hua xie	161
+酸甜黄瓜	suan tian huang gua	3
+蒜香大连鲍	suan xiang da lian bao	202
+蒜珠局活鲍	suan zhu ju huo bao	204
+特色阉鸡	te se yan ji	8
+吐司蟹斗	tu si xie dou	220
+豌豆禄	wan dou lu	59
+万寿果炖雪蛤	wan shou guo dun xue ha	53
+味噌银鳕鱼	wei ceng yin xue yu	92
+五彩炒虾仁	wu cai chao xia ren	171
+西芹炒百合	xi qin chao bai he	78
+西洋参煲土鸡	xi yang shen bao tu ji	187
+西洋参炖全鸡	xi yang shen dun quan ji	250
+虾籽炒冬笋	xia zi chao dong sun	194
+鲜鲍海皇拼	xian bao hai huang pin	233
+鲜果鳕鱼粒	xian guo xue yu li	77
+鲜肉锅贴	xian rou guo tie	52
+咸水角	xian shui jiao	217
+香菠咕噜肉	xiang bo gu lu rou	115
+香葱海蜇	xiang cong hai zhe	10
+香菇蔬菜包	xiang gu shu cai bao	34
+香煎萝卜糕	xiang jian luo bo gao	40
+蟹粉扒瓜脯	xie fen ba gua pu	137
+蟹粉扒芦笙	xie fen ba lu sheng	103
+蟹粉扒芦笋	xie fen ba lu sun	102
+蟹粉炒芦笋	xie fen chao lu sun	104
+蟹粉炒鱼肚	xie fen chao yu du	163
+蟹粉烩白玉	xie fen hui bai yu	135
+蟹粉时蔬	xie fen shi shu	66
+蟹粉狮子头	xie fen shi zi tou	199
+蟹粉粟米羹	xie fen su mi geng	252
+蟹粉围戈渣	xie fen wei ge zha	136
+蟹粉小笼包	xie fen xiao long bao	54
+蟹粉鱼翅盅	xie fen yu chi zhong	234
+蟹黄煮干丝	xie huang zhu gan si	229
+烟熏长棱鲳	yan xun chang leng chang	228
+烟熏鲳鱼	yan xun chang yu	90
+扬姿甘露	yang zi gan lu	49
+瑶柱扒瓜脯	yao zhu ba gua pu	106
+瑶柱扒津白	yao zhu ba jin bai	224
+瑶柱炖鲜鲍	yao zhu dun xian bao	205
+瑶柱西兰花	yao zhu xi lan hua	214
+瑶柱鸭松生菜包	yao zhu ya song sheng cai bao	145
+椰丝糯米糍	ye si nuo mi ci	58
+椰汁炖官燕	ye zhi dun guan yan	26
+椰汁咖喱肉蟹煲	ye zhi ga li rou xie bao	236
+椰汁西米露	ye zhi xi mi lu	28
+银耳莲子羹	yin er lian zi geng	25
+银杏蟹钳肉	yin xing xie qian rou	110
+油爆河虾	you bao he xia	11
+油浸桂鱼	you jin gui yu	85
+油泡天鹅肉	you pao tian e rou	231
+榆耳炒芦笙	yu er chao lu sheng	189
+粤式片皮鸭	yue shi pian pi ya	122
+枣泥香蕉球	zao ni xiang jiao qiu	36
+芝士牛油局龙虾	zhi shi niu you ju long xia	179
+中式煎牛柳	zhong shi jian niu liu	153
+中式蟹粉卷	zhong shi xie fen juan	164
+竹笙菜胆炖鸡	zhu sheng cai dan dun ji	249

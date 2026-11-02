@@ -1,0 +1,97 @@
+# 词库名称: 网游-帝国文明
+# 词库分类: 其它
+# 词库描述: 《帝国文明》是游戏蜗牛推出的一款以中世纪战争为题材的网页游戏，它同时结合了策略与养成的玩法。 更多《帝国文明》信息请浏览 http://xin.766.com/
+# 词条样例: 法力强化、工程学、工程攻击、东西城墙、长枪兵
+# 解析词数: 90
+# 解析异常: 0
+
+阿努比斯卫队专精	a nu bi si wei dui zhuan jing	90
+波斯战象专精	bo si zhan xiang zhuan jing	89
+仓库专精	cang ku zhuan jing	88
+常备军	chang bei jun	87
+长枪兵	chang qiang bing	86
+吃苦耐劳	chi ku nai lao	85
+大元帅	da yuan shuai	84
+刀盾兵	dao dun bing	83
+东西城门	dong xi cheng men	82
+东西城墙	dong xi cheng qiang	81
+锻造生产	duan zao sheng chan	80
+多多益善	duo duo yi shan	79
+法力强化	fa li qiang hua	78
+法术精湛	fa shu jing zhan	77
+钢铁意志	gang tie yi zhi	76
+工程防护	gong cheng fang hu	75
+工程攻击	gong cheng gong ji	74
+工程学	gong cheng xue	73
+供奉专精	gong feng zhuan jing	71
+攻击强化	gong ji qiang hua	72
+弓箭兵	gong jian bing	70
+弓钜	gong ju	67
+弓弩防护	gong nu fang hu	69
+弓弩生产	gong nu sheng chan	68
+固若金汤	gu ruo jin tang	66
+技能名	ji neng ming	65
+技能天赋	ji neng tian fu	64
+甲胄骑士专精	jia zhou qi shi zhuan jing	63
+健步如飞	jian bu ru fei	61
+坚韧	jian ren	62
+建造专精	jian zao zhuan jing	60
+金枪不倒	jin qiang bu dao	58
+近战集训	jin zhan ji xun	57
+巨弩	ju nu	56
+角斗士专精	jue dou shi zhuan jing	59
+开山采石	kai shan cai shi	55
+贸易天赋	mao yi tian fu	54
+贸易专精	mao yi zhuan jing	53
+魅力十足	mei li shi zu	1
+蒙古突骑专精	meng gu tu qi zhuan jing	52
+瞄准专精	miao zhun zhuan jing	51
+名称	ming cheng	50
+南北城门	nan bei cheng men	49
+南北城墙	nan bei cheng qiang	48
+能力天赋	neng li tian fu	47
+能说会道	neng shuo hui dao	46
+平民	ping min	45
+骑兵	qi bing	44
+骑士	qi shi	43
+骑士队长	qi shi dui zhang	42
+强攻	qiang gong	41
+全力传播	quan li chuan bo	40
+全力诋毁	quan li di hui	38
+全力祈祷	quan li qi dao	39
+热血精湛	re xue jing zhan	37
+睿智	rui zhi	2
+上将	shang jiang	36
+上尉	shang wei	35
+圣甲	sheng jia	33
+生命强化	sheng ming qiang hua	34
+士官长	shi guan zhang	32
+双轮战车专精	shuang lun zhan che zhuan jing	31
+塔楼	ta lou	30
+统领	tong ling	29
+统帅天赋	tong shuai tian fu	28
+投石车	tou shi che	27
+图标	tu biao	26
+文明天赋	wen ming tian fu	25
+新兵	xin bing	24
+行军技巧	xing jun ji qiao	23
+伊斯兰骑士专精	yi si lan qi shi zhuan jing	21
+医学	yi xue	22
+英雄攻击	ying xiong gong ji	20
+英雄护甲	ying xiong hu jia	19
+英雄集训	ying xiong ji xun	18
+英雄强化	ying xiong qiang hua	17
+元帅	yuan shuai	16
+远战集训	yuan zhan ji xun	15
+运筹帷幄	yun chou wei wo	14
+增强天赋	zeng qiang tian fu	13
+战斗狂热	zhan dou kuang re	12
+至高虔诚	zhi gao qian cheng	11
+中将	zhong jiang	10
+重犁普及	zhong li pu ji	9
+诸葛弩兵专精	zhu ge nu bing zhuan jing	8
+准将	zhun jiang	7
+资深军人	zi shen jun ren	6
+宗教学	zong jiao xue	5
+宗教影响	zong jiao ying xiang	4
+钻井采金	zuan jing cai jin	3

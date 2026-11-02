@@ -1,0 +1,93 @@
+# 词库名称: 网游-英雄美人2
+# 词库分类: 其它
+# 词库描述: 《英雄美人2》是山海经改编的2011年最新免费武侠网络游戏
+# 词条样例: 一级矿物精华、宗师级铁匠、材料名、一阶宝石灵魄、采矿
+# 解析词数: 86
+# 解析异常: 0
+
+白色草药	bai se cao yao	36
+白色药草	bai se yao cao	35
+冰心草	bing xin cao	27
+采矿	cai kuang	75
+材料名	cai liao ming	86
+采木	cai mu	77
+采药	cai yao	76
+赤色草药	chi se cao yao	30
+赤色药草	chi se yao cao	34
+赤砂	chi sha	20
+大师级裁缝	da shi ji cai feng	68
+大师级符师	da shi ji fu shi	52
+大师级炼丹	da shi ji lian dan	56
+大师级巧匠	da shi ji qiao jiang	64
+大师级铁匠	da shi ji tie jiang	72
+大师级玉匠	da shi ji yu jiang	60
+丹砂	dan sha	24
+等级	deng ji	85
+二级矿物精华	er ji kuang wu jing hua	50
+二级木材精华	er ji mu cai jing hua	9
+二阶宝石灵魄	er jie bao shi ling po	48
+二阶矿物精髓	er jie kuang wu jing sui	80
+二阶木精魂	er jie mu jing hun	10
+风凛花	feng lin hua	16
+黄色草药	huang se cao yao	26
+黄色药草	huang se yao cao	29
+火神花	huo shen hua	31
+技能名称	ji neng ming cheng	78
+匠师级裁缝	jiang shi ji cai feng	69
+匠师级符师	jiang shi ji fu shi	53
+匠师级炼丹	jiang shi ji lian dan	57
+匠师级巧匠	jiang shi ji qiao jiang	65
+匠师级铁匠	jiang shi ji tie jiang	73
+匠师级玉匠	jiang shi ji yu jiang	61
+可能产物	ke neng chan wu	83
+蓝色草药	lan se cao yao	18
+蓝色药草	lan se yao cao	21
+灵砂	ling sha	17
+灵芝草	ling zhi cao	23
+六级矿物精华	liu ji kuang wu jing hua	38
+六级木材精华	liu ji mu cai jing hua	1
+六阶宝石灵魄	liu jie bao shi ling po	37
+六阶矿物精髓	liu jie kuang wu jing sui	40
+六阶木精魂	liu jie mu jing hun	2
+绿色草药	lv se cao yao	22
+绿色药草	lv se yao cao	25
+三级矿物精华	san ji kuang wu jing hua	47
+三级木材精华	san ji mu cai jing hua	7
+三阶宝石灵魄	san jie bao shi ling po	45
+三阶矿物精髓	san jie kuang wu jing sui	49
+三阶木精魂	san jie mu jing hun	8
+四级矿物精华	si ji kuang wu jing hua	44
+四级木材精华	si ji mu cai jing hua	5
+四阶宝石灵魄	si jie bao shi ling po	42
+四节矿物精髓	si jie kuang wu jing sui	46
+四阶木精魂	si jie mu jing hun	6
+特殊药材	te shu yao cai	32
+通灵草	tong ling cao	13
+五级矿物精华	wu ji kuang wu jing hua	41
+五级木材精华	wu ji mu cai jing hua	3
+五阶宝石灵魄	wu jie bao shi ling po	39
+五阶矿物精髓	wu jie kuang wu jing sui	43
+五阶木精魂	wu jie mu jing hun	4
+醒神果	xing shen guo	19
+形象	xing xiang	84
+学徒级裁缝	xue tu ji cai feng	70
+学徒级符师	xue tu ji fu shi	54
+学徒级炼丹	xue tu ji lian dan	58
+学徒级巧匠	xue tu ji qiao jiang	66
+学徒级铁匠	xue tu ji tie jiang	74
+学徒级玉匠	xue tu ji yu jiang	62
+一级矿物精华	yi ji kuang wu jing hua	82
+一级木材精华	yi ji mu cai jing hua	12
+一阶宝石灵魄	yi jie bao shi ling po	79
+一阶矿物精髓	yi jie kuang wu jing sui	81
+一阶木精魂	yi jie mu jing hun	11
+朱红	zhu hong	33
+朱砂	zhu sha	28
+紫色草药	zi se cao yao	15
+紫色药草	zi se yao cao	14
+宗师级裁缝	zong shi ji cai feng	67
+宗师级符师	zong shi ji fu shi	51
+宗师级炼丹	zong shi ji lian dan	55
+宗师级巧匠	zong shi ji qiao jiang	63
+宗师级铁匠	zong shi ji tie jiang	71
+宗师级玉匠	zong shi ji yu jiang	59

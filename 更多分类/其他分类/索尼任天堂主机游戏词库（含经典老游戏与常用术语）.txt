@@ -1,0 +1,2470 @@
+# 词库名称: 索尼任天堂主机游戏词库（含经典老游戏与常用术语）
+# 词库分类: 其他
+# 词库描述: 收录索尼 PlayStation、任天堂历代主机及掌机的游戏名称，重点涵盖经典独占、曾独占作品与第三方佳作，兼顾十几年前及更早的老游戏。包含常见中文译名、玩家简称、系列名称、人物地名，以及战斗、养成、奖杯、主机硬件等常用术语，共2767个去重词条。适用于 Windows 搜狗拼音输入法，方便日常交流、搜索游戏和讨论攻略。
+# 词条样例: 阿尔宙斯、阿鲁卡多、爱国者之枪、艾莲娜、艾露猫、艾尼克斯
+# 解析词数: 2463
+# 解析异常: 0
+
+阿尔托内利科	a er tuo nei li ke	2463
+阿尔宙斯	a er zhou si	2462
+阿鲁卡多	a lu ka duo	2461
+阿洛伊	a luo yi	2460
+阿梅利亚	a mei li ya	2459
+阿特拉斯	a te la si	2458
+阿特柔斯	a te rou si	2457
+艾比	ai bi	2456
+艾达王	ai da wang	2455
+艾尔登法环	ai er deng fa huan	2454
+艾尔登法环黄金树幽影	ai er deng fa huan huang jin shu you ying	2453
+爱国者之枪	ai guo zhe zhi qiang	2452
+艾莉	ai li	2451
+艾莉的炼金工房	ai li de lian jin gong fang	2450
+爱丽丝	ai li si	2449
+艾莲娜	ai lian na	2448
+艾露猫	ai lu mao	2447
+埃洛伊	ai luo yi	2446
+艾尼克斯	ai ni ke si	2445
+艾丝蒂尔	ai si di er	2444
+艾斯卡与罗吉的炼金工房	ai si ka yu luo ji de lian jin gong fang	2443
+艾特娜	ai te na	2442
+爱夏的炼金工房	ai xia de lian jin gong fang	2441
+俺的料理	an de liao li	2440
+按键映射	an jian ying she	2439
+暗杀者	an sha zhe	2438
+俺尸	an shi	2437
+暗影塔	an ying ta	2436
+暗喻幻想	an yu huan xiang	2435
+凹点	ao dian	2434
+奥丁领域	ao ding ling yu	2433
+奥丁领域里普特拉西尔	ao ding ling yu li pu te la xi er	2432
+奥伽战争	ao jia zhan zheng	2431
+奥伽战争六十四	ao jia zhan zheng liu shi si	2430
+奥林匹斯之链	ao lin pi si zhi lian	2429
+八方旅人	ba fang lv ren	2428
+八方旅人二	ba fang lv ren er	2427
+巴雷特	ba lei te	2426
+八神隆之	ba shen long zhi	2425
+霸体	ba ti	2424
+白发魔女	bai fa mo nv	2423
+白金	bai jin	2422
+白金地狱	bai jin di yu	2421
+白金工作室	bai jin gong zuo shi	2420
+白金奖杯	bai jin jiang bei	2419
+白金神作	bai jin shen zuo	2418
+拜伦维斯	bai lun wei si	2417
+白骑士物语	bai qi shi wu yu	2416
+白骑士物语光与暗的觉醒	bai qi shi wu yu guang yu an de jue xing	2415
+白骑士物语起源	bai qi shi wu yu qi yuan	2414
+白骑士物语远古的鼓动	bai qi shi wu yu yuan gu de gu dong	2413
+白羊女	bai yang nv	2412
+白夜协奏曲	bai ye xie zou qu	2411
+白斩	bai zhan	2410
+坂本贺勇	ban ben he yong	2409
+坂本真绫	ban ben zhen ling	2408
+扳机键	ban ji jian	2407
+半即时制	ban ji shi zhi	2406
+斑鸠	ban jiu	2405
+坂口博信	ban kou bo xin	2404
+宝可梦	bao ke meng	2402
+宝可梦阿尔法蓝宝石	bao ke meng a er fa lan bao shi	2401
+宝可梦暗之探险队	bao ke meng an zhi tan xian dui	2400
+宝可梦白	bao ke meng bai	2399
+宝可梦白二	bao ke meng bai er	2398
+宝可梦白金	bao ke meng bai jin	2397
+宝可梦不可思议迷宫	bao ke meng bu ke si yi mi gong	2396
+宝可梦传说阿尔宙斯	bao ke meng chuan shuo a er zhou si	2395
+宝可梦对战	bao ke meng dui zhan	2394
+宝可梦盾	bao ke meng dun	2393
+宝可梦黑	bao ke meng hei	2392
+宝可梦黑二	bao ke meng hei er	2391
+宝可梦红	bao ke meng hong	2390
+宝可梦红宝石	bao ke meng hong bao shi	2389
+宝可梦魂银	bao ke meng hun yin	2388
+宝可梦火红	bao ke meng huo hong	2387
+宝可梦剑	bao ke meng jian	2386
+宝可梦剑盾	bao ke meng jian dun	2385
+宝可梦金	bao ke meng jin	2384
+宝可梦金银	bao ke meng jin yin	2383
+宝可梦晶灿钻石	bao ke meng jing can zuan shi	2382
+宝可梦竞技场	bao ke meng jing ji chang	2381
+宝可梦究极之日	bao ke meng jiu ji zhi ri	2380
+宝可梦究极之月	bao ke meng jiu ji zhi yue	2379
+宝可梦救助队	bao ke meng jiu zhu dui	2378
+宝可梦空之探险队	bao ke meng kong zhi tan xian dui	2377
+宝可梦蓝	bao ke meng lan	2376
+宝可梦蓝宝石	bao ke meng lan bao shi	2375
+宝可梦绿	bao ke meng lv	2374
+宝可梦绿宝石	bao ke meng lv bao shi	2373
+宝可梦明亮珍珠	bao ke meng ming liang zhen zhu	2372
+宝可梦欧米伽红宝石	bao ke meng ou mi ga hong bao shi	2371
+宝可梦培育	bao ke meng pei yu	2370
+宝可梦皮卡丘	bao ke meng pi ka qiu	2369
+宝可梦日月	bao ke meng ri yue	2368
+宝可梦时之探险队	bao ke meng shi zhi tan xian dui	2367
+宝可梦水晶版	bao ke meng shui jing ban	2366
+宝可梦随乐拍	bao ke meng sui le pai	2365
+宝可梦太阳	bao ke meng tai yang	2364
+宝可梦铁拳	bao ke meng tie quan	2363
+宝可梦信长之野望	bao ke meng xin chang zhi ye wang	2360
+宝可梦心金	bao ke meng xin jin	2362
+宝可梦心金魂银	bao ke meng xin jin hun yin	2361
+宝可梦巡护员	bao ke meng xun hu yuan	2359
+宝可梦叶绿	bao ke meng ye lv	2358
+宝可梦银	bao ke meng yin	2357
+宝可梦圆形竞技场	bao ke meng yuan xing jing ji chang	2356
+宝可梦月亮	bao ke meng yue liang	2355
+宝可梦珍珠	bao ke meng zhen zhu	2354
+宝可梦珍钻	bao ke meng zhen zuan	2353
+宝可梦直面会	bao ke meng zhi mian hui	2352
+宝可梦朱	bao ke meng zhu	2351
+宝可梦朱紫	bao ke meng zhu zi	2350
+宝可梦紫	bao ke meng zi	2349
+宝可梦钻石	bao ke meng zuan shi	2348
+宝石镶嵌	bao shi xiang qian	2347
+宝玉	bao yu	2346
+暴雨	bao yu	2345
+背板	bei ban	2344
+背部按键	bei bu an jian	2343
+背刺	bei ci	2342
+被夺走的刻印	bei duo zou de ke yin	2341
+背键	bei jian	2340
+蓓姐	bei jie	2339
+北濑佳范	bei lai jia fan	2338
+倍率	bei lv	2337
+北欧女神	bei ou nv shen	2336
+北欧女神二希尔梅莉亚	bei ou nv shen er xi er mei li ya	2334
+北欧女神负罪者	bei ou nv shen fu zui zhe	2333
+北欧女神蕾娜斯	bei ou nv shen lei na si	2332
+北欧女神希尔梅莉亚	bei ou nv shen xi er mei li ya	2335
+蓓优妮塔	bei you ni ta	2331
+贝优妮塔	bei you ni ta	2330
+本地合作	ben di he zuo	2329
+本世代	ben shi dai	2328
+本体	ben ti	2327
+本系加成	ben xi jia cheng	2326
+碧姬公主	bi ji gong zhu	2325
+必杀率	bi sha lv	2324
+毕业装	bi ye zhuang	2323
+碧之轨迹	bi zhi gui ji	2322
+便携模式	bian xie mo shi	2321
+变质	bian zhi	2320
+冰尘雪野	bing chen xue ye	2319
+兵蜂	bing feng	2318
+冰原	bing yuan	2317
+兵种相克	bing zhong xiang ke	2316
+波波罗克洛伊斯牧场物语	bo bo luo ke luo yi si mu chang wu yu	2315
+波波罗克洛伊斯物语	bo bo luo ke luo yi si wu yu	2314
+薄机	bo ji	2403
+薄暮传说	bo mu chuan shuo	2313
+补丁版本	bu ding ban ben	2312
+捕获	bu huo	2311
+不可思议的迷宫	bu ke si yi de mi gong	2310
+布洛克	bu luo ke	2309
+不死队	bu si dui	2308
+不死人	bu si ren	2307
+不思议的迷宫风来之西林	bu si yi de mi gong feng lai zhi xi lin	2306
+不死斩	bu si zhan	2305
+部位破坏	bu wei po huai	2304
+补正	bu zheng	2303
+捕捉	bu zhuo	2302
+藏玛然特	cang ma ran te	2301
+苍响	cang xiang	2300
+苍炎之轨迹	cang yan zhi gui ji	2299
+苍翼默示录	cang yi mo shi lu	2298
+苍月十字架	cang yue shi zi jia	2297
+苍真	cang zhen	2296
+操虫棍	cao chong gun	2295
+策略角色扮演	ce lue jue se ban yan	2294
+拆投	chai tou	2293
+拆屋工	chai wu gong	2292
+长枪	chang qiang	2291
+超采样	chao cai yang	2290
+超操纵机甲	chao cao zong ji jia	2289
+超操纵机甲二	chao cao zong ji jia er	2288
+超凡双生	chao fan shuang sheng	2287
+超级大金刚	chao ji da jin gang	2286
+超级魂斗罗	chao ji hun dou luo	2285
+超级机器人大战	chao ji ji qi ren da zhan	2284
+超级机器人大战阿尔法	chao ji ji qi ren da zhan a er fa	2283
+超级机器人大战阿尔法外传	chao ji ji qi ren da zhan a er fa wai zhuan	2282
+超级机器人大战破界篇	chao ji ji qi ren da zhan po jie pian	2281
+超级机器人大战时狱篇	chao ji ji qi ren da zhan shi yu pian	2280
+超级机器人大战天狱篇	chao ji ji qi ren da zhan tian yu pian	2279
+超级机器人大战外传魔装机神	chao ji ji qi ren da zhan wai zhuan mo zhuang ji shen	2278
+超级机器人大战无限边界	chao ji ji qi ren da zhan wu xian bian jie	2277
+超级机器人大战原创世纪	chao ji ji qi ren da zhan yuan chuang shi ji	2276
+超级机器人大战原创世纪外传	chao ji ji qi ren da zhan yuan chuang shi ji wai zhuan	2275
+超级机器人大战再世篇	chao ji ji qi ren da zhan zai shi pian	2274
+超级进化	chao ji jin hua	2273
+超极巨化	chao ji ju hua	2272
+超级玛丽	chao ji ma li	2271
+超级马里奥	chao ji ma li ao	2270
+超级马里奥奥德赛	chao ji ma li ao ao de sai	2269
+超级马里奥世界	chao ji ma li ao shi jie	2268
+超级马里奥阳光	chao ji ma li ao yang guang	2267
+超级马里奥银河	chao ji ma li ao yin he	2266
+超级马力欧	chao ji ma li ou	2265
+超级马力欧奥德赛	chao ji ma li ou ao de sai	2264
+超级马力欧创作家	chao ji ma li ou chuang zuo jia	2263
+超级马力欧创作家二	chao ji ma li ou chuang zuo jia er	2262
+超级马力欧大陆	chao ji ma li ou da lu	2261
+超级马力欧大陆二六个金币	chao ji ma li ou da lu er liu ge jin bi	2260
+超级马力欧角色扮演	chao ji ma li ou jue se ban yan	2259
+超级马力欧六十四	chao ji ma li ou liu shi si	2258
+超级马力欧派对	chao ji ma li ou pai dui	2257
+超级马力欧派对空前盛会	chao ji ma li ou pai dui kong qian sheng hui	2256
+超级马力欧三维大陆	chao ji ma li ou san wei da lu	2255
+超级马力欧三维世界	chao ji ma li ou san wei shi jie	2254
+超级马力欧世界	chao ji ma li ou shi jie	2253
+超级马力欧兄弟	chao ji ma li ou xiong di	2252
+超级马力欧兄弟惊奇	chao ji ma li ou xiong di jing qi	2251
+超级马力欧兄弟三	chao ji ma li ou xiong di san	2250
+超级马力欧阳光	chao ji ma li ou yang guang	2249
+超级马力欧银河	chao ji ma li ou yin he	2248
+超级马力欧银河二	chao ji ma li ou yin he er	2247
+超级任天堂	chao ji ren tian tang	2246
+超级舞动瓦力欧制造	chao ji wu dong wa li ou zhi zao	2245
+超级银河战士	chao ji yin he zhan shi	2244
+超级纸片马力欧	chao ji zhi pian ma li ou	2243
+炒冷饭	chao leng fan	2242
+超梦	chao meng	2241
+超难模式	chao nan mo shi	2240
+超任	chao ren	2239
+超时空之轮	chao shi kong zhi lun	2238
+超时空之钥	chao shi kong zhi yao	2237
+超时空之钥次元之旅	chao shi kong zhi yao ci yuan zhi lv	2236
+成步堂龙一	cheng bu tang long yi	2235
+成步堂龙之介	cheng bu tang long zhi jie	2234
+成龙之龙	cheng long zhi long	2233
+成长率	cheng zhang lv	2232
+赤痕夜之仪式	chi hen ye zhi yi shi	2231
+赤红	chi hong	2230
+赤红十三	chi hong shi san	2229
+赤色要塞	chi se yao sai	2228
+虫姬	chong ji	2227
+虫技	chong ji	2226
+铳枪	chong qiang	2225
+重生传说	chong sheng chuan shuo	2224
+宠物小精灵	chong wu xiao jing ling	2223
+初版机	chu ban ji	2221
+初见	chu jian	2220
+初见杀	chu jian sha	2219
+处决	chu jue	2218
+触觉反馈	chu jue fan kui	2217
+触摸板	chu mo ban	2216
+触摸卡比	chu mo ka bi	2215
+触摸屏	chu mo ping	2214
+出血	chu xie	2213
+初音未来歌姬计划	chu yin wei lai ge ji ji hua	2212
+初音未来歌姬计划大型版	chu yin wei lai ge ji ji hua da xing ban	2211
+初音未来歌姬计划二	chu yin wei lai ge ji ji hua er	2210
+初音未来歌姬计划扩展版	chu yin wei lai ge ji ji hua kuo zhan ban	2209
+初音未来歌姬计划未来之声	chu yin wei lai ge ji ji hua wei lai zhi sheng	2208
+初音未来未来计划	chu yin wei lai wei lai ji hua	2207
+传火	chuan huo	2206
+串流掌机	chuan liu zhang ji	2205
+穿墙	chuan qiang	2204
+传说的宝可梦	chuan shuo de bao ke meng	2203
+传说的斯塔菲	chuan shuo de si ta fei	2202
+传说的斯塔菲二	chuan shuo de si ta fei er	2201
+传说的斯塔菲三	chuan shuo de si ta fei san	2200
+穿越时空	chuan yue shi kong	2199
+创之轨迹	chuang zhi gui ji	2198
+垂直同步	chui zhi tong bu	2197
+春日一番	chun ri yi fan	2196
+刺青之声	ci qing zhi sheng	2195
+次世代	ci shi dai	2194
+次世代升级	ci shi dai sheng ji	2193
+翠西	cui xi	2192
+存储卡	cun chu ka	2191
+存档	cun dang	2190
+存档点	cun dang dian	2189
+存档继承	cun dang ji cheng	2188
+存档迁移	cun dang qian yi	2187
+存档损坏	cun dang sun huai	2186
+村任务	cun ren wu	2185
+搓招	cuo zhao	2184
+大锤	da chui	2183
+大地的汽笛	da di de qi di	2182
+达尔克尔	da er ke er	2181
+大家的节奏天国	da jia de jie zou tian guo	2180
+大剑	da jian	2179
+大金刚	da jin gang	2178
+大金刚丛林节拍	da jin gang cong lin jie pai	2177
+大金刚归来	da jin gang gui lai	2176
+大金刚国度	da jin gang guo du	2175
+大金刚国度二	da jin gang guo du er	2174
+大金刚国度三	da jin gang guo du san	2173
+大金刚热带寒流	da jin gang re dai han liu	2172
+大木博士	da mu bo shi	2171
+大逆转裁判	da ni zhuan cai pan	2170
+大逆转裁判二	da ni zhuan cai pan er	2169
+打气球	da qi qiu	2168
+大神	da shen	2167
+大神传	da shen chuan	2166
+大师等级	da shi deng ji	2165
+大师摩托	da shi mo tuo	2164
+大师之剑	da shi zhi jian	2163
+大首领	da shou ling	2162
+打鸭子	da ya zi	2161
+打越钢太郎	da yue gang tai lang	2160
+待机模式	dai ji mo shi	2159
+黛西公主	dai xi gong zhu	2158
+弹波战机	dan bo zhan ji	2157
+弹波战机加强版	dan bo zhan ji jia qiang ban	2156
+弹刀	dan dao	707
+但丁	dan ding	2155
+弹反	dan fan	706
+单机游戏	dan ji you xi	2154
+弹幕射击	dan mu she ji	2153
+单人模式	dan ren mo shi	2152
+单体工作室	dan ti gong zuo shi	2151
+单体软体	dan ti ruan ti	2150
+弹丸论破	dan wan lun po	2149
+弹丸论破二	dan wan lun po er	2148
+蛋招式	dan zhao shi	2147
+导虫	dao chong	2146
+稻船敬二	dao chuan jing er	2145
+刀魂	dao hun	2144
+刀魂二	dao hun er	2143
+刀魂六	dao hun liu	2142
+刀魂三	dao hun san	2141
+刀魂四	dao hun si	2140
+刀魂五	dao hun wu	2139
+导演剪辑版	dao yan jian ji ban	2138
+盗贼末路	dao zei mo lu	2137
+倒转乾坤	dao zhuan qian kun	2136
+德古拉	de gu la	2135
+德雷克	de lei ke	2134
+德雷克的诡计	de lei ke de gui ji	2133
+登龙	deng long	2132
+登龙斩	deng long zhan	2131
+帝帝帝大王	di di di da wang	2130
+迪迪刚	di di gang	2129
+第二次超级机器人大战阿尔法	di er ci chao ji ji qi ren da zhan a er fa	2128
+第二方	di er fang	2127
+蒂法	di fa	2126
+抵抗	di kang	2124
+抵抗惩罚	di kang cheng fa	2125
+抵抗二	di kang er	2123
+抵抗灭绝人类	di kang mie jue ren lei	2122
+抵抗燃烧苍穹	di kang ran shao cang qiong	2121
+抵抗燃烧天空	di kang ran shao tian kong	2120
+抵抗三	di kang san	2119
+迪克西刚	di ke xi gang	2118
+蒂娜	di na	2117
+地平线黎明时分	di ping xian li ming shi fen	2116
+地平线零之曙光	di ping xian ling zhi shu guang	2115
+地平线期待黎明	di ping xian qi dai li ming	2114
+地平线山之呼唤	di ping xian shan zhi hu huan	2113
+地平线西之绝境	di ping xian xi zhi jue jing	2112
+地球冒险	di qiu mao xian	2111
+地球冒险二	di qiu mao xian er	2110
+地球冒险三	di qiu mao xian san	2109
+地区图鉴	di qu tu jian	2108
+第三次超级机器人大战阿尔法	di san ci chao ji ji qi ren da zhan a er fa	2107
+第三次生日	di san ci sheng ri	2106
+第三方	di san fang	2105
+底特律变人	di te lv bian ren	2104
+底特律化身为人	di te lv hua shen wei ren	2103
+地下根	di xia gen	2102
+地形杀	di xing sha	2101
+帝牙卢卡	di ya lu ka	2100
+第一方	di yi fang	2099
+底座	di zuo	2098
+底座模式	di zuo mo shi	2097
+典藏版	dian cang ban	2096
+电视模式	dian shi mo shi	2095
+掉落率	diao luo lv	2094
+掉帧	diao zhen	2093
+定制机器人	ding zhi ji qi ren	2092
+东京丛林	dong jing cong lin	2091
+东京迷城	dong jing mi cheng	2090
+动森	dong sen	2089
+动森快乐家乐园	dong sen kuai le jia le yuan	2088
+冻伤	dong shang	2087
+动态分辨率	dong tai fen bian lv	2086
+动态模糊	dong tai mo hu	2085
+动物森友会	dong wu sen you hui	2084
+动物之森	dong wu zhi sen	2083
+动作角色扮演	dong zuo jue se ban yan	2082
+动作冒险	dong zuo mao xian	2081
+读档	du dang	2080
+读盘	du pan	2079
+独占游戏	du zhan you xi	2078
+缎带	duan dai	2077
+断尾	duan wei	2076
+锻造	duan zao	2075
+断章	duan zhang	2074
+兑换码	dui huan ma	2073
+对马岛之魂	dui ma dao zhi hun	2072
+对马岛之魂导演剪辑版	dui ma dao zhi hun dao yan jian ji ban	2071
+对马之魂	dui ma zhi hun	2070
+盾反	dun fan	2069
+盾斧	dun fu	2068
+多拉基亚七七六	duo la ji ya qi qi liu	2067
+多罗猫	duo luo mao	2066
+多奇	duo qi	2065
+多周目	duo zhou mu	2064
+恶魂	e hun	2063
+恶名昭彰	e ming zhao zhang	2062
+恶名昭彰第二之子	e ming zhao zhang di er zhi zi	2061
+恶魔城	e mo cheng	2060
+恶魔城暗黑的诅咒	e mo cheng an hei de zu zhou	2059
+恶魔城白夜协奏曲	e mo cheng bai ye xie zou qu	2058
+恶魔城被夺走的刻印	e mo cheng bei duo zou de ke yin	2057
+恶魔城苍月十字架	e mo cheng cang yue shi zi jia	2056
+恶魔城废墟的肖像	e mo cheng fei xu de xiao xiang	2055
+恶魔城迷宫的画廊	e mo cheng mi gong de hua lang	2054
+恶魔城无罪的叹息	e mo cheng wu zui de tan xi	2053
+恶魔城晓月圆舞曲	e mo cheng xiao yue yuan wu qu	2052
+恶魔城血之轮回	e mo cheng xue zhi lun hui	2051
+恶魔城月下夜想曲	e mo cheng yue xia ye xiang qu	2050
+恶魔城月之轮回	e mo cheng yue zhi lun hui	2049
+恶魔世界	e mo shi jie	2048
+恶魔幸存者	e mo xing cun zhe	2047
+恶魔幸存者二	e mo xing cun zhe er	2046
+恶魔召唤师	e mo zhao huan shi	2045
+恶魔之魂	e mo zhi hun	2044
+恶魔之魂重制版	e mo zhi hun zhong zhi ban	2043
+二阶段	er jie duan	2042
+二择	er ze	2041
+二之国	er zhi guo	2040
+二之国白色圣灰的女王	er zhi guo bai se sheng hui de nv wang	2039
+二之国二亡灵之国	er zhi guo er wang ling zhi guo	2037
+二之国漆黑的魔导士	er zhi guo qi hei de mo dao shi	2036
+二之国亡灵之国	er zhi guo wang ling zhi guo	2038
+二周目	er zhou mu	2035
+法尔康	fa er kang	2034
+法环	fa huan	2033
+法兰不死队	fa lan bu si dui	2032
+法力	fa li	2031
+翻滚	fan gun	2030
+反击	fan ji	2029
+番茄冒险	fan qie mao xian	2028
+繁体中文	fan ti zhong wen	2027
+反重力赛车	fan zhong li sai che	2026
+反重力赛车欧米伽合集	fan zhong li sai che ou mi ga he ji	2025
+防火女	fang huo nv	2024
+放浪冒险潭	fang lang mao xian tan	2023
+放浪冒险谭	fang lang mao xian tan	2022
+放学后的少年	fang xue hou de shao nian	2021
+防御力	fang yu li	2020
+菲奥伦	fei ao lun	2019
+绯花	fei hua	2018
+菲莉丝的炼金工房	fei li si de lian jin gong fang	2017
+飞翔爪	fei xiang zhao	2016
+飞行俱乐部	fei xing ju le bu	2015
+绯夜传奇	fei ye chuan qi	2014
+非洲	fei zhou	2013
+分辨率模式	fen bian lv mo shi	2012
+分屏合作	fen ping he zuo	2011
+分享同乐瓦力欧制造	fen xiang tong le wa li ou zhi zao	2010
+分支路线	fen zhi lu xian	2009
+风花雪月	feng hua xue yue	2008
+风来的西林	feng lai de xi lin	2007
+风来之西林	feng lai zhi xi lin	2006
+风旅	feng lv	2005
+封面神兽	feng mian shen shou	2004
+凤王	feng wang	2003
+封印之剑	feng yin zhi jian	2002
+风之旅人	feng zhi lv ren	2001
+风之杖	feng zhi zhang	2000
+孵蛋	fu dan	1999
+付费升级	fu fei sheng ji	1998
+附加词条	fu jia ci tiao	1997
+复刻版	fu ke ban	1996
+浮空	fu kong	1995
+浮空连段	fu kong lian duan	1994
+芙蕾雅	fu lei ya	1993
+芙莉德	fu li de	1992
+附魔	fu mo	1991
+芙蓉	fu rong	1990
+符文	fu wen	1989
+符文槽	fu wen cao	1988
+符文工房	fu wen gong fang	1987
+符文工房边境	fu wen gong fang bian jing	1986
+符文工房二	fu wen gong fang er	1985
+符文工房海洋	fu wen gong fang hai yang	1984
+符文工房三	fu wen gong fang san	1983
+符文工房四	fu wen gong fang si	1982
+符文工房五	fu wen gong fang wu	1981
+负重	fu zhong	1980
+辅助瞄准	fu zhu miao zhun	1979
+盖尔	gai er	1978
+盖尔曼	gai er man	1977
+盖欧卡	gai ou ka	1976
+该隐赫斯特	gai yin he si te	1975
+港版	gang ban	1974
+港服	gang fu	1973
+高级战争	gao ji zhan zheng	1972
+高级战争重装上阵	gao ji zhan zheng chong zhuang shang zhen	1968
+高级战争二	gao ji zhan zheng er	1971
+高级战争毁灭之日	gao ji zhan zheng hui mie zhi ri	1970
+高级战争双重打击	gao ji zhan zheng shuang chong da ji	1969
+高桥名人冒险岛	gao qiao ming ren mao xian dao	1967
+高桥哲哉	gao qiao zhe zai	1966
+高清重制	gao qing chong zhi	1965
+高清复刻	gao qing fu ke	1964
+格挡	ge dang	1963
+格挡反击	ge dang fan ji	1962
+葛孚雷	ge fu lei	1961
+格兰蒂亚	ge lan di ya	1960
+格兰蒂亚二	ge lan di ya er	1959
+格兰蒂亚秘闻	ge lan di ya mi wen	1958
+格兰蒂亚三	ge lan di ya san	1957
+格林魔书	ge lin mo shu	1956
+格鲁德族	ge lu de zu	1955
+葛瑞克	ge rui ke	1954
+个体值	ge ti zhi	1953
+葛温	ge wen	1952
+葛叶雷道对阿巴顿王	ge ye lei dao dui a ba dun wang	1951
+葛叶雷道对超力兵团	ge ye lei dao dui chao li bing tuan	1950
+更新补丁	geng xin bu ding	1949
+宫本茂	gong ben mao	1948
+攻击力	gong ji li	1947
+攻击珠	gong ji zhu	1946
+弓骑士	gong qi shi	1945
+宫崎英高	gong qi ying gao	1944
+公主皇冠	gong zhu huang guan	1943
+篝火	gou huo	1942
+篝火点	gou huo dian	1941
+钩爪	gou zhao	1940
+古堡迷踪	gu bao mi zong	1939
+固定掉落	gu ding diao luo	1938
+固拉多	gu la duo	1937
+故勒顿	gu le dun	1936
+鼓隆族	gu long zu	1935
+怪猎	guai lie	1934
+怪猎冰原	guai lie bing yuan	1933
+怪猎崛起	guai lie jue qi	1932
+怪猎世界	guai lie shi jie	1931
+怪猎曙光	guai lie shu guang	1930
+怪物猎人	guai wu lie ren	1929
+怪物猎人二	guai wu lie ren er	1928
+怪物猎人荒野	guai wu lie ren huang ye	1927
+怪物猎人交叉	guai wu lie ren jiao cha	1926
+怪物猎人崛起	guai wu lie ren jue qi	1925
+怪物猎人三	guai wu lie ren san	1924
+怪物猎人三终极	guai wu lie ren san zhong ji	1922
+怪物猎人世界	guai wu lie ren shi jie	1921
+怪物猎人世界冰原	guai wu lie ren shi jie bing yuan	1920
+怪物猎人曙光	guai wu lie ren shu guang	1919
+怪物猎人双交叉	guai wu lie ren shuang jiao cha	1918
+怪物猎人四	guai wu lie ren si	1917
+怪物猎人四终极	guai wu lie ren si zhong ji	1916
+怪物猎人物语	guai wu lie ren wu yu	1915
+怪物猎人物语二破灭之翼	guai wu lie ren wu yu er po mie zhi yi	1914
+怪物猎人携带版	guai wu lie ren xie dai ban	1913
+怪物猎人携带版二	guai wu lie ren xie dai ban er	1912
+怪物猎人携带版二加强版	guai wu lie ren xie dai ban er jia qiang ban	1911
+怪物猎人携带版三	guai wu lie ren xie dai ban san	1910
+怪物猎人终极	guai wu lie ren zhong ji	1923
+关底	guan di	1909
+官方中文	guan fang zhong wen	1908
+关键任务	guan jian ren wu	1907
+官中	guan zhong	1906
+光辉物语	guang hui wu yu	1905
+光明力量	guang ming li liang	1904
+光明之泪	guang ming zhi lei	1903
+光明之刃	guang ming zhi ren	1902
+光明之响	guang ming zhi xiang	1901
+光明之心	guang ming zhi xin	1900
+光盘版	guang pan ban	1899
+光驱版	guang qu ban	1898
+光荣	guang rong	1897
+光荣特库摩	guang rong te ku mo	1896
+光神话帕尔提娜之镜	guang shen hua pa er ti na zhi jing	1895
+光线追踪	guang xian zhui zong	1894
+归来	gui lai	1893
+归来的名侦探皮卡丘	gui lai de ming zhen tan pi ka qiu	1892
+鬼泣	gui qi	1891
+鬼泣二	gui qi er	1890
+鬼泣三	gui qi san	1889
+鬼泣四	gui qi si	1888
+鬼泣五	gui qi wu	1887
+鬼武者	gui wu zhe	1886
+鬼武者二	gui wu zhe er	1885
+鬼武者三	gui wu zhe san	1884
+国服	guo fu	1883
+国行	guo hang	1878
+国王密令	guo wang mi ling	1882
+国王密令二	guo wang mi ling er	1881
+国王密令三	guo wang mi ling san	1880
+国王密令四	guo wang mi ling si	1879
+海拉尔	hai la er	1877
+海拉鲁	hai la lu	1876
+海利亚	hai li ya	1875
+海利亚盾	hai li ya dun	1874
+海之槛歌	hai zhi kan ge	1873
+汉化版	han hua ban	1872
+好感度	hao gan du	1871
+豪华版	hao hua ban	1870
+合金弹头	he jin dan tou	1869
+合金弹头二	he jin dan tou er	1868
+合金弹头六	he jin dan tou liu	1867
+合金弹头七	he jin dan tou qi	1866
+合金弹头三	he jin dan tou san	1865
+合金弹头双重版	he jin dan tou shuang chong ban	1864
+合金弹头四	he jin dan tou si	1863
+合金弹头五	he jin dan tou wu	1862
+合金装备	he jin zhuang bei	1861
+合金装备爱国者之枪	he jin zhuang bei ai guo zhe zhi qiang	1854
+合金装备二自由之子	he jin zhuang bei er zi you zhi zi	1859
+合金装备和平行者	he jin zhuang bei he ping xing zhe	1858
+合金装备幻痛	he jin zhuang bei huan tong	1851
+合金装备崛起复仇	he jin zhuang bei jue qi fu chou	1857
+合金装备三食蛇者	he jin zhuang bei san shi she zhe	1855
+合金装备食蛇者	he jin zhuang bei shi she zhe	1856
+合金装备四爱国者之枪	he jin zhuang bei si ai guo zhe zhi qiang	1853
+合金装备酸	he jin zhuang bei suan	1852
+合金装备五幻痛	he jin zhuang bei wu huan tong	1850
+合金装备五原爆点	he jin zhuang bei wu yuan bao dian	1848
+合金装备原爆点	he jin zhuang bei yuan bao dian	1849
+合金装备掌上行动	he jin zhuang bei zhang shang xing dong	1847
+合金装备自由之子	he jin zhuang bei zi you zhi zi	1860
+和平行者	he ping xing zhe	1846
+黑暗之魂	hei an zhi hun	1845
+黑暗之魂二	hei an zhi hun er	1843
+黑暗之魂二原罪学者	hei an zhi hun er yuan zui xue zhe	1841
+黑暗之魂三	hei an zhi hun san	1840
+黑暗之魂原罪学者	hei an zhi hun yuan zui xue zhe	1842
+黑暗之魂重制版	hei an zhi hun zhong zhi ban	1844
+横版过关	heng ban guo guan	1839
+横版卷轴	heng ban juan zhou	1838
+横井军平	heng jing jun ping	1837
+横尾太郎	heng wei tai lang	1836
+横转	heng zhuan	1835
+红白机	hong bai ji	1834
+红蝶	hong die	1833
+红外摄像头	hong wai she xiang tou	1832
+虹吸战士	hong xi zhan shi	1831
+虹吸战士黑镜	hong xi zhan shi hei jing	1830
+虹吸战士罗根之影	hong xi zhan shi luo gen zhi ying	1829
+红侠乔伊	hong xia qiao yi	1828
+红玉	hong yu	1827
+厚机	hou ji	1826
+后台下载	hou tai xia zai	1825
+后摇	hou yao	1824
+互动电影	hu dong dian ying	1823
+弧光之源	hu guang zhi yuan	1822
+弧光之源二意志	hu guang zhi yuan er yi zhi	1820
+弧光之源三瞳	hu guang zhi yuan san tong	1818
+弧光之源瞳	hu guang zhi yuan tong	1819
+弧光之源意志	hu guang zhi yuan yi zhi	1821
+护石	hu shi	1817
+化石超进化	hua shi chao jin hua	1816
+化石挖掘	hua shi wa jue	1815
+画质模式	hua zhi mo shi	1814
+坏档	huai dang	1813
+坏结局	huai jie ju	1812
+欢乐桑巴	huan le sang ba	1811
+幻痛	huan tong	1810
+幻想传说	huan xiang chuan shuo	1809
+幻想生活	huan xiang sheng huo	1808
+幻想水浒传	huan xiang shui hu zhuan	1807
+幻想水浒传百年交织	huan xiang shui hu zhuan bai nian jiao zhi	1806
+幻想水浒传二	huan xiang shui hu zhuan er	1805
+幻想水浒传黄道之轮	huan xiang shui hu zhuan huang dao zhi lun	1804
+幻想水浒传三	huan xiang shui hu zhuan san	1803
+幻想水浒传四	huan xiang shui hu zhuan si	1802
+幻想水浒传五	huan xiang shui hu zhuan wu	1801
+欢迎来到动物之森	huan ying lai dao dong wu zhi sen	1800
+幻影沙漏	huan ying sha lou	1799
+幻影王国	huan ying wang guo	1798
+幻影异闻录	huan ying yi wen lu	1797
+幻影勇者	huan ying yong zhe	1796
+幻之宝可梦	huan zhi bao ke meng	1795
+黄昏公主	huang hun gong zhu	1794
+黄昏旅馆	huang hun lv guan	1793
+皇家骑士团	huang jia qi shi tuan	1792
+皇家骑士团重生	huang jia qi shi tuan chong sheng	1791
+皇家骑士团二	huang jia qi shi tuan er	1790
+皇家骑士团命运之轮	huang jia qi shi tuan ming yun zhi lun	1789
+皇家骑士团外传	huang jia qi shi tuan wai zhuan	1788
+黄金树幽影	huang jin shu you ying	1787
+黄金太阳	huang jin tai yang	1786
+黄金太阳漆黑的黎明	huang jin tai yang qi hei de li ming	1785
+黄金太阳失落的时代	huang jin tai yang shi luo de shi dai	1784
+黄金之国伊拉	huang jin zhi guo yi la	1783
+皇牌空战	huang pai kong zhan	1782
+皇牌空战二	huang pai kong zhan er	1781
+皇牌空战零	huang pai kong zhan ling	1780
+皇牌空战六	huang pai kong zhan liu	1779
+皇牌空战七	huang pai kong zhan qi	1778
+皇牌空战三	huang pai kong zhan san	1777
+皇牌空战四	huang pai kong zhan si	1776
+皇牌空战突击地平线	huang pai kong zhan tu ji di ping xian	1775
+皇牌空战未知空域	huang pai kong zhan wei zhi kong yu	1774
+皇牌空战五	huang pai kong zhan wu	1773
+荒野兵器	huang ye bing qi	1772
+荒野兵器重装上阵	huang ye bing qi chong zhuang shang zhen	1766
+荒野兵器二	huang ye bing qi er	1771
+荒野兵器交叉火力	huang ye bing qi jiao cha huo li	1770
+荒野兵器三	huang ye bing qi san	1769
+荒野兵器四	huang ye bing qi si	1768
+荒野兵器五	huang ye bing qi wu	1767
+荒野枪手	huang ye qiang shou	1765
+荒野之息	huang ye zhi xi	1764
+挥棒吧高尔夫	hui bang ba gao er fu	1763
+回避	hui bi	1762
+回避距离	hui bi ju li	1761
+回避性能	hui bi xing neng	1760
+回合制	hui he zhi	1759
+灰烬审判者古达	hui jin shen pan zhe gu da	1758
+会免	hui mian	1757
+会心	hui xin	1756
+会心率	hui xin lv	1755
+会心伤害	hui xin shang hai	1754
+会员游戏目录	hui yuan you xi mu lu	1753
+魂斗罗	hun dou luo	1752
+魂斗罗精神	hun dou luo jing shen	1751
+魂斗罗铁血兵团	hun dou luo tie xue bing tuan	1750
+混沌之戒	hun dun zhi jie	1749
+魂二	hun er	1748
+混乱军团	hun luan jun tuan	1747
+魂三	hun san	1746
+魂系	hun xi	1745
+魂一	hun yi	1744
+混装	hun zhuang	1743
+活尸	huo shi	1742
+火纹	huo wen	1741
+火焰纹章	huo yan wen zhang	1740
+火焰纹章暗黑龙与光之剑	huo yan wen zhang an hei long yu guang zhi jian	1739
+火焰纹章暗夜王国	huo yan wen zhang an ye wang guo	1738
+火焰纹章白夜王国	huo yan wen zhang bai ye wang guo	1737
+火焰纹章苍炎之轨迹	huo yan wen zhang cang yan zhi gui ji	1736
+火焰纹章多拉基亚七七六	huo yan wen zhang duo la ji ya qi qi liu	1735
+火焰纹章风花雪月	huo yan wen zhang feng hua xue yue	1734
+火焰纹章封印之剑	huo yan wen zhang feng yin zhi jian	1733
+火焰纹章回声另一位英雄王	huo yan wen zhang hui sheng ling yi wei ying xiong wang	1732
+火焰纹章结合	huo yan wen zhang jie he	1731
+火焰纹章觉醒	huo yan wen zhang jue xing	1730
+火焰纹章烈火之剑	huo yan wen zhang lie huo zhi jian	1729
+火焰纹章圣魔之光石	huo yan wen zhang sheng mo zhi guang shi	1728
+火焰纹章圣战之系谱	huo yan wen zhang sheng zhan zhi xi pu	1727
+火焰纹章透魔王国	huo yan wen zhang tou mo wang guo	1726
+火焰纹章外传	huo yan wen zhang wai zhuan	1725
+火焰纹章纹章之谜	huo yan wen zhang wen zhang zhi mi	1724
+火焰纹章无双风花雪月	huo yan wen zhang wu shuang feng hua xue yue	1723
+火焰纹章晓之女神	huo yan wen zhang xiao zhi nv shen	1722
+火焰之纹章	huo yan zhi wen zhang	1721
+火焰之纹章无双	huo yan zhi wen zhang wu shuang	1720
+羁绊	ji ban	1719
+机车风暴	ji che feng bao	1718
+机车风暴末日启示录	ji che feng bao mo ri qi shi lu	1717
+机车风暴太平洋裂缝	ji che feng bao tai ping yang lie feng	1716
+吉尔	ji er	1715
+吉尔瓦伦蒂安	ji er wa lun di an	1714
+基格尔德	ji ge er de	1713
+集合卡比	ji he ka bi	1712
+集合啦动物森友会	ji he la dong wu sen you hui	1711
+集会所	ji hui suo	1710
+机甲战线	ji jia zhan xian	1709
+寂静岭	ji jing ling	1708
+寂静岭暴雨	ji jing ling bao yu	1707
+寂静岭二	ji jing ling er	1706
+寂静岭二重制版	ji jing ling er chong zhi ban	1704
+寂静岭归乡	ji jing ling gui xiang	1703
+寂静岭密室	ji jing ling mi shi	1699
+寂静岭破碎的记忆	ji jing ling po sui de ji yi	1702
+寂静岭起源	ji jing ling qi yuan	1701
+寂静岭三	ji jing ling san	1700
+寂静岭四密室	ji jing ling si mi shi	1698
+寂静岭重制版	ji jing ling zhong zhi ban	1705
+极巨化	ji ju hua	1697
+极巨团体战	ji ju tuan ti zhan	1696
+激流快艇	ji liu kuai ting	1695
+技能点	ji neng dian	1694
+技能树	ji neng shu	1693
+季票	ji piao	1692
+机器人庞克	ji qi ren pang ke	1691
+寄生前夜	ji sheng qian ye	1690
+寄生前夜二	ji sheng qian ye er	1689
+即时制	ji shi zhi	1688
+即死	ji si	1687
+即死判定	ji si pan ding	1686
+吉坦	ji tan	1685
+极限闪避	ji xian shan bi	1684
+极限脱出	ji xian tuo chu	1683
+极限脱出九小时九人九扇门	ji xian tuo chu jiu xiao shi jiu ren jiu shan men	1682
+极限脱出零时困境	ji xian tuo chu ling shi kun jing	1681
+极限脱出善人死亡	ji xian tuo chu shan ren si wang	1680
+记忆棒	ji yi bang	1679
+记忆卡	ji yi ka	1678
+记忆卡管理	ji yi ka guan li	1677
+加点	jia dian	1676
+加侬多夫	jia nong duo fu	1675
+加农多夫	jia nong duo fu	1674
+加强版	jia qiang ban	1673
+加强机	jia qiang ji	1672
+驾驶俱乐部	jia shi ju le bu	1671
+家用机	jia yong ji	1670
+检查点	jian cha dian	1669
+肩键	jian jian	1668
+见切	jian qie	1667
+兼容模式	jian rong mo shi	1666
+健身环大冒险	jian shen huan da mao xian	1665
+剑圣	jian sheng	1664
+简体中文	jian ti zhong wen	1663
+奖杯列表	jiang bei lie biao	1662
+僵直	jiang zhi	1661
+狡狐大冒险	jiao hu da mao xian	1660
+狡狐大冒险二	jiao hu da mao xian er	1659
+狡狐大冒险三	jiao hu da mao xian san	1658
+狡狐大冒险岁月神偷	jiao hu da mao xian sui yue shen tou	1657
+交战	jiao zhan	1656
+街霸	jie ba	1655
+结合技	jie he ji	1654
+街机模式	jie ji mo shi	1653
+捷克罗姆	jie ke luo mu	1652
+杰克与达斯特	jie ke yu da si te	1651
+杰克与达斯特二	jie ke yu da si te er	1650
+杰克与达斯特旧世界的遗产	jie ke yu da si te jiu shi jie de yi chan	1649
+杰克与达斯特三	jie ke yu da si te san	1648
+杰尼龟	jie ni gui	1647
+杰诺瓦	jie nuo wa	1646
+解锁帧率	jie suo zhen lv	1645
+街头霸王	jie tou ba wang	1644
+街头霸王二	jie tou ba wang er	1643
+街头霸王六	jie tou ba wang liu	1642
+街头霸王三	jie tou ba wang san	1641
+街头霸王四	jie tou ba wang si	1640
+街头霸王五	jie tou ba wang wu	1639
+界之轨迹	jie zhi gui ji	1638
+节奏天国	jie zou tian guo	1637
+节奏天国黄金版	jie zou tian guo huang jin ban	1636
+节奏天国精选加强版	jie zou tian guo jing xuan jia qiang ban	1635
+节奏天堂	jie zou tian tang	1634
+节奏游戏	jie zou you xi	1633
+金杯	jin bei	1632
+紧急任务	jin ji ren wu	1631
+经典模式	jing dian mo shi	1630
+经典游戏目录	jing dian you xi mu lu	1629
+静静	jing jing	1628
+境井仁	jing jing ren	1627
+精力	jing li	1626
+精炼	jing lian	1625
+精灵宝可梦	jing ling bao ke meng	1624
+精灵宝可梦红绿蓝	jing ling bao ke meng hong lv lan	1623
+精确防御	jing que fang yu	1622
+景深	jing shen	1621
+精神续作	jing shen xu zuo	1620
+精英怪	jing ying guai	1619
+镜之大迷宫	jing zhi da mi gong	1618
+精准防御	jing zhun fang yu	1617
+究极手	jiu ji shou	1616
+九郎	jiu lang	1615
+九怨	jiu yuan	1614
+居合	ju he	1613
+剧情模式	ju qing mo shi	1612
+剧情杀	ju qing sha	1611
+决定版	jue ding ban	1610
+绝对绝望少女	jue dui jue wang shao nv	1609
+绝对英雄改造计划	jue dui ying xiong gai zao ji hua	1608
+绝对征服	jue dui zheng fu	1607
+军师	jun shi	1606
+卡比	ka bi	1605
+卡比的美食节	ka bi de mei shi jie	1604
+卡比斗士	ka bi dou shi	1603
+卡比空中滑行	ka bi kong zhong hua xing	1602
+卡比群星战	ka bi qun xing zhan	1601
+卡带	ka dai	1600
+卡关	ka guan	1599
+卡卡布三部曲	ka ka bu san bu qu	1598
+卡普空	ka pu kong	1597
+卡死	ka si	1596
+开放世界	kai fang shi jie	1595
+开荒	kai huang	1594
+开荒装	kai huang zhuang	1593
+凯瑟琳	kai se lin	1592
+凯瑟琳浓郁口感	kai se lin nong yu kou gan	1591
+抗锯齿	kang ju chi	1590
+抗性	kang xing	1589
+可变刷新率	ke bian shua xin lv	1588
+克莱尔	ke lai er	1587
+克莱夫	ke lai fu	1586
+克劳德	ke lao de	1585
+科乐美	ke le mei	1584
+克雷塞利亚	ke lei sai li ya	1583
+克里斯	ke li si	1582
+克洛格	ke luo ge	1581
+科洛格	ke luo ge	1580
+克洛格森林	ke luo ge sen lin	1579
+克洛伊	ke luo yi	1578
+刻命馆	ke ming guan	1577
+科斯	ke si	1576
+科斯的孤儿	ke si de gu er	1575
+渴血兽	ke xue shou	1574
+恐怖解谜	kong bu jie mi	1573
+空间队	kong jian dui	1572
+空连	kong lian	1571
+恐龙危机	kong long wei ji	1570
+恐龙危机二	kong long wei ji er	1569
+空气墙	kong qi qiang	1568
+空之轨迹	kong zhi gui ji	1567
+口袋妖怪	kou dai yao guai	1566
+口袋妖怪白金	kou dai yao guai bai jin	1565
+口袋妖怪红宝石	kou dai yao guai hong bao shi	1564
+口袋妖怪魂银	kou dai yao guai hun yin	1563
+口袋妖怪火红	kou dai yao guai huo hong	1562
+口袋妖怪蓝宝石	kou dai yao guai lan bao shi	1561
+口袋妖怪绿宝石	kou dai yao guai lv bao shi	1560
+口袋妖怪漆黑的魅影	kou dai yao guai qi hei de mei ying	1559
+口袋妖怪心金	kou dai yao guai xin jin	1558
+口袋妖怪叶绿	kou dai yao guai ye lv	1557
+库巴	ku ba	1556
+堀井雄二	ku jing xiong er	1555
+库鲁鲁王	ku lu lu wang	1554
+跨平台	kua ping tai	1553
+跨区	kua qu	1552
+跨世代	kua shi dai	1551
+跨世代升级	kua shi dai sheng ji	1550
+跨越俺的尸体	kua yue an de shi ti	1549
+跨越我的尸体	kua yue wo de shi ti	1548
+快速存档	kuai su cun dang	1547
+快速旅行	kuai su lv xing	1546
+狂怒世界	kuang nu shi jie	1545
+狂气古城	kuang qi gu cheng	1544
+旷野地带	kuang ye di dai	1543
+旷野之息	kuang ye zhi xi	1542
+狂战传说	kuang zhan chuan shuo	1541
+奎托斯	kui tuo si	1540
+奎爷	kui ye	1539
+扩容	kuo rong	1538
+扩展包	kuo zhan bao	1537
+扩展储存	kuo zhan chu cun	1536
+扩展卡	kuo zhan ka	1535
+拉比兔	la bi tu	1534
+拉达冈	la da gang	1533
+拉哈鲁	la ha lu	1532
+拉妮	la ni	1531
+菈妮	la ni	1530
+拉塔恩	la ta en	1529
+来吧动物之森	lai ba dong wu zhi sen	1528
+莱莎的炼金工房	lai sha de lian jin gong fang	1527
+莱莎的炼金工房二	lai sha de lian jin gong fang er	1526
+莱莎的炼金工房三	lai sha de lian jin gong fang san	1525
+莱希拉姆	lai xi la mu	1524
+蓝点工作室	lan dian gong zuo shi	1523
+蓝龙	lan long	1522
+蓝条	lan tiao	1521
+蓝图	lan tu	1520
+蓝牙连接	lan ya lian jie	1519
+兰兹	lan zi	1518
+浪漫跑车	lang man pao che	1517
+浪漫沙加	lang man sha jia	1516
+浪漫沙加二	lang man sha jia er	1515
+浪漫沙加三	lang man sha jia san	1514
+浪人崛起	lang ren jue qi	1513
+劳拉	lao la	1512
+老猎人	lao lie ren	1511
+劳鲁	lao lu	1510
+老头环	lao tou huan	1509
+乐高城卧底风云	le gao cheng wo di feng yun	1508
+乐高都市卧底风云	le gao du shi wo di feng yun	1507
+乐克乐克	le ke le ke	1506
+乐克乐克二	le ke le ke er	1505
+乐克乐克午夜嘉年华	le ke le ke wu ye jia nian hua	1504
+类比摇杆	lei bi yao gan	1503
+雷德利	lei de li	1502
+蕾蒂	lei di	1501
+雷电	lei dian	1500
+雷顿	lei dun	1499
+雷顿教授	lei dun jiao shou	1498
+雷顿教授对逆转裁判	lei dun jiao shou dui ni zhuan cai pan	1497
+雷顿教授与不可思议的小镇	lei dun jiao shou yu bu ke si yi de xiao zhen	1496
+雷顿教授与超文明遗产	lei dun jiao shou yu chao wen ming yi chan	1495
+雷顿教授与恶魔之箱	lei dun jiao shou yu e mo zhi xiang	1494
+雷顿教授与魔神之笛	lei dun jiao shou yu mo shen zhi di	1493
+雷顿教授与奇迹假面	lei dun jiao shou yu qi ji jia mian	1492
+雷顿教授与最后的时间旅行	lei dun jiao shou yu zui hou de shi jian lv xing	1491
+类魂	lei hun	1490
+雷克斯	lei ke si	1489
+类肉鸽	lei rou ge	1488
+雷霆	lei ting	1487
+类银河战士恶魔城	lei yin he zhan shi e mo cheng	1486
+冷饭	leng fan	1485
+里昂	li ang	1484
+力巴尔	li ba er	1483
+莉迪与苏瑞的炼金工房	li di yu su rui de lian jin gong fang	1482
+黎恩	li en	1481
+莉诺雅	li nuo ya	1480
+利特族	li te zu	1479
+里希特	li xi te	1478
+历战	li zhan	1477
+历战王	li zhan wang	1476
+黎之轨迹	li zhi gui ji	1475
+黎之轨迹二	li zhi gui ji er	1474
+恋爱模拟	lian ai mo ni	1473
+连段	lian duan	1472
+练级	lian ji	1471
+联机会员	lian ji hui yuan	1470
+炼金	lian jin	1469
+炼金工房	lian jin gong fang	1468
+炼金工作室	lian jin gong zuo shi	1467
+联携攻击	lian xie gong ji	1466
+连招	lian zhao	1465
+烈火战车	lie huo zhan che	1464
+烈火战车黑色	lie huo zhan che hei se	1463
+烈火之剑	lie huo zhi jian	1462
+烈空坐	lie kong zuo	1461
+猎人等级	lie ren deng ji	1460
+猎人梦境	lie ren meng jing	1459
+猎天使魔女	lie tian shi mo nv	1458
+猎天使魔女二	lie tian shi mo nv er	1457
+猎天使魔女三	lie tian shi mo nv san	1456
+林克	lin ke	1455
+林克的冒险	lin ke de mao xian	1454
+零刺青之声	ling ci qing zhi sheng	1453
+零点任务	ling dian ren wu	1452
+零红蝶	ling hong die	1451
+灵魂骇客	ling hun hai ke	1450
+灵魂骇客二	ling hun hai ke er	1449
+灵魂黑客	ling hun hei ke	1448
+灵魂能力	ling hun neng li	1447
+灵魂献祭	ling hun xian ji	1446
+灵魂献祭德尔塔	ling hun xian ji de er ta	1445
+灵魂摇篮	ling hun yao lan	1444
+灵活脑学校	ling huo nao xue xiao	1443
+绫里真宵	ling li zhen xiao	1442
+铃木裕	ling mu yu	1441
+零濡鸦之巫女	ling ru ya zhi wu nv	1440
+另一位英雄王	ling yi wei ying xiong wang	1439
+零月蚀的假面	ling yue shi de jia mian	1438
+零真红之蝶	ling zhen hong zhi die	1437
+零之轨迹	ling zhi gui ji	1436
+零之曙光	ling zhi shu guang	1435
+流程攻略	liu cheng gong lue	1434
+流星洛克人	liu xing luo ke ren	1433
+流行之神	liu xing zhi shen	1432
+龙背上的骑兵	long bei shang de qi bing	1431
+龙背上的骑兵二	long bei shang de qi bing er	1430
+龙背上的骑兵三	long bei shang de qi bing san	1429
+胧村正	long cun zheng	1428
+胧村正妖刀传	long cun zheng yao dao chuan	1427
+龙骑士	long qi shi	1426
+龙骑士传奇	long qi shi chuan qi	1425
+龙骑士传说	long qi shi chuan shuo	1424
+龙之皇冠	long zhi huang guan	1423
+龙之泪	long zhi lei	1422
+龙之王冠	long zhi wang guan	1421
+路德维希	lu de wei xi	1420
+露露亚的炼金工房	lu lu ya di lian jin gong fang	1419
+露娜银河之星	lu na yin he zhi xing	1418
+露娜永恒之蓝	lu na yong heng zhi lan	1417
+露奈雅拉	lu nai ya la	1416
+陆行鸟	lu xing niao	1415
+路易吉	lu yi ji	1414
+路易基	lu yi ji	1413
+路易吉鬼屋	lu yi ji gui wu	1412
+路易基鬼屋	lu yi ji gui wu	1411
+路易吉洋馆	lu yi ji yang guan	1410
+路易吉洋馆二	lu yi ji yang guan er	1409
+路易吉洋馆三	lu yi ji yang guan san	1408
+轮椅	lun yi	1407
+轮椅打法	lun yi da fa	1406
+洛克人	luo ke ren	1405
+洛克人艾克斯	luo ke ren ai ke si	1404
+洛克人艾克斯八	luo ke ren ai ke si ba	1403
+洛克人艾克斯六	luo ke ren ai ke si liu	1402
+洛克人艾克斯七	luo ke ren ai ke si qi	1401
+洛克人艾克斯四	luo ke ren ai ke si si	1400
+洛克人艾克斯五	luo ke ren ai ke si wu	1399
+洛克人八	luo ke ren ba	1398
+洛克人传说	luo ke ren chuan shuo	1397
+洛克人传说二	luo ke ren chuan shuo er	1396
+洛克人二	luo ke ren er	1395
+洛克人杰洛	luo ke ren jie luo	1394
+洛克人杰洛二	luo ke ren jie luo er	1393
+洛克人杰洛三	luo ke ren jie luo san	1392
+洛克人杰洛四	luo ke ren jie luo si	1391
+洛克人九	luo ke ren jiu	1390
+洛克人六	luo ke ren liu	1389
+洛克人七	luo ke ren qi	1388
+洛克人三	luo ke ren san	1387
+洛克人十	luo ke ren shi	1386
+洛克人十一	luo ke ren shi yi	1385
+洛克人四	luo ke ren si	1384
+洛克人网络斗士	luo ke ren wang luo dou shi	1383
+洛克人五	luo ke ren wu	1382
+萝乐娜的炼金工房	luo le na de lian jin gong fang	1381
+落命	luo ming	1380
+洛奇亚	luo qi ya	1379
+罗塞塔	luo sai ta	1378
+罗莎塔	luo sha ta	1377
+裸眼立体	luo yan li ti	1376
+罗伊德	luo yi de	1375
+绿色兵团	lv se bing tuan	1374
+绿条	lv tiao	1373
+麻布仔大冒险	ma bu zai da mao xian	1372
+马车	ma che	1371
+马车八	ma che ba	1370
+马里奥	ma li ao	1369
+马里奥奥德赛	ma li ao ao de sai	1368
+马里奥惊奇	ma li ao jing qi	1367
+马里奥聚会	ma li ao ju hui	1366
+马里奥赛车	ma li ao sai che	1365
+马里奥赛车双重冲击	ma li ao sai che shuang chong chong ji	1364
+马里奥三维大陆	ma li ao san wei da lu	1363
+马里奥三维世界	ma li ao san wei shi jie	1362
+马里奥兄弟	ma li ao xiong di	1361
+马里奥阳光	ma li ao yang guang	1360
+马里奥医生	ma li ao yi sheng	1359
+马里奥银河	ma li ao yin he	1358
+马里奥与路易基	ma li ao yu lu yi ji	1357
+马里奥与路易基角色扮演	ma li ao yu lu yi ji jue se ban yan	1356
+马里奥制造	ma li ao zhi zao	1355
+马里奥制造二	ma li ao zhi zao er	1354
+玛莉的炼金工房	ma li de lian jin gong fang	1353
+玛莉卡	ma li ka	1352
+马力欧	ma li ou	1351
+马力欧高尔夫	ma li ou gao er fu	1350
+马力欧高尔夫超级冲冲冲	ma li ou gao er fu chao ji chong chong chong	1349
+马力欧激战前锋	ma li ou ji zhan qian feng	1348
+马力欧激战前锋战斗联赛	ma li ou ji zhan qian feng zhan dou lian sai	1347
+马力欧加疯狂兔子王国之战	ma li ou jia feng kuang tu zi wang guo zhi zhan	1346
+马力欧加疯狂兔子星耀之愿	ma li ou jia feng kuang tu zi xing yao zhi yuan	1345
+马力欧惊奇	ma li ou jing qi	1344
+马力欧卡丁车	ma li ou ka ding che	1343
+马力欧卡丁车八	ma li ou ka ding che ba	1342
+马力欧卡丁车八豪华版	ma li ou ka ding che ba hao hua ban	1340
+马力欧卡丁车豪华版	ma li ou ka ding che hao hua ban	1341
+马力欧卡丁车七	ma li ou ka ding che qi	1339
+马力欧派对	ma li ou pai dui	1338
+马力欧派对超级巨星	ma li ou pai dui chao ji ju xing	1337
+马力欧网球	ma li ou wang qiu	1336
+马力欧网球王牌	ma li ou wang qiu wang pai	1335
+马力欧兄弟	ma li ou xiong di	1334
+马力欧与路易吉	ma li ou yu lu yi ji	1333
+马力欧与路易吉伙伴时光	ma li ou yu lu yi ji huo ban shi guang	1332
+马力欧与路易吉角色扮演	ma li ou yu lu yi ji jue se ban yan	1331
+马力欧与路易吉梦境冒险	ma li ou yu lu yi ji meng jing mao xian	1330
+马力欧与路易吉兄弟齐航	ma li ou yu lu yi ji xiong di qi hang	1329
+马力欧与路易吉纸片马力欧混合	ma li ou yu lu yi ji zhi pian ma li ou hun he	1328
+马力欧与索尼克	ma li ou yu suo ni ke	1327
+玛利亚女士	ma li ya nv shi	1326
+玛莲妮亚	ma lian ni ya	1325
+漫威蜘蛛侠	man wei zhi zhu xia	1324
+漫威蜘蛛侠二	man wei zhi zhu xia er	1323
+漫威蜘蛛侠迈尔斯莫拉莱斯	man wei zhi zhu xia mai er si mo la lai si	1322
+盲玩	mang wan	1321
+猫车	mao che	1320
+冒险岛	mao xian dao	1319
+毛线卡比	mao xian ka bi	1318
+美版	mei ban	1317
+美服	mei fu	1316
+美国末日	mei guo mo ri	1315
+梅莉亚	mei li ya	1314
+梅琳娜	mei lin na	1313
+梅露露的炼金工房	mei lu lu de lian jin gong fang	1312
+美妙世界	mei miao shi jie	1311
+美末	mei mo	1310
+梅瑟莫	mei se mo	1309
+魅塔骑士	mei ta qi shi	1308
+梅祖拉的假面	mei zu la de jia mian	1307
+门户机	men hu ji	1306
+蒙格	meng ge	1305
+蒙葛特	meng ge te	1304
+梦幻	meng huan	1303
+梦幻模拟战	meng huan mo ni zhan	1302
+梦幻模拟战二	meng huan mo ni zhan er	1301
+梦幻模拟战三	meng huan mo ni zhan san	1300
+梦幻模拟战四	meng huan mo ni zhan si	1299
+梦幻模拟战五	meng huan mo ni zhan wu	1298
+梦幻生活	meng huan sheng huo	1297
+梦幻之星零	meng huan zhi xing ling	1296
+梦幻之星携带版	meng huan zhi xing xie dai ban	1295
+梦幻之星新星	meng huan zhi xing xin xing	1294
+梦见岛	meng jian dao	1293
+梦特	meng te	1292
+梦想大创造	meng xiang da chuang zao	1291
+梦之泉物语	meng zhi quan wu yu	1290
+米法	mi fa	1289
+迷宫旅人	mi gong lv ren	1288
+米凯拉	mi kai la	1287
+密勒顿	mi le dun	1286
+密米尔	mi mi er	1285
+密特罗德	mi te luo de	1284
+密特罗德究极	mi te luo de jiu ji	1283
+密特罗德萨姆斯归来	mi te luo de sa mu si gui lai	1282
+密特罗德生存恐惧	mi te luo de sheng cun kong ju	1281
+米托邦	mi tuo bang	1280
+迷托邦	mi tuo bang	1279
+弥央	mi yang	1278
+面板	mian ban	1277
+免费升级	mian fei sheng ji	1276
+妙蛙花	miao wa hua	1275
+妙蛙种子	miao wa zhong zi	1274
+民间汉化	min jian han hua	1273
+名越稔洋	ming yue ren yang	1272
+名侦探皮卡丘	ming zhen tan pi ka qiu	1271
+命中率	ming zhong lv	1270
+磨刀	mo dao	1269
+魔法伤害	mo fa shang hai	1268
+魔法师	mo fa shi	1267
+莫古力	mo gu li	1266
+蘑菇王国	mo gu wang guo	1265
+魔界战记	mo jie zhan ji	1264
+魔界战记二	mo jie zhan ji er	1263
+魔界战记六	mo jie zhan ji liu	1262
+魔界战记七	mo jie zhan ji qi	1261
+魔界战记三	mo jie zhan ji san	1260
+魔界战记四	mo jie zhan ji si	1259
+魔界战记五	mo jie zhan ji wu	1258
+魔界战记无限	mo jie zhan ji wu xian	1257
+模拟经营	mo ni jing ying	1256
+模拟摇杆	mo ni yao gan	1255
+魔塔大陆	mo ta da lu	1254
+魔塔大陆二	mo ta da lu er	1253
+魔塔大陆三	mo ta da lu san	1252
+牧场物语	mu chang wu yu	1251
+牧场物语安宁之树	mu chang wu yu an ning zhi shu	1250
+牧场物语重聚矿石镇	mu chang wu yu chong ju kuang shi zhen	1249
+牧场物语动物进行曲	mu chang wu yu dong wu jin xing qu	1248
+牧场物语风之集市	mu chang wu yu feng zhi ji shi	1247
+牧场物语橄榄镇与希望的大地	mu chang wu yu gan lan zhen yu xi wang de da di	1246
+牧场物语精灵驿站	mu chang wu yu jing ling yi zhan	1245
+牧场物语矿石镇的伙伴们	mu chang wu yu kuang shi zhen de huo ban men	1244
+牧场物语美丽人生	mu chang wu yu mei li ren sheng	1243
+牧场物语蜜糖村与大家的心愿	mu chang wu yu mi tang cun yu da jia de xin yuan	1242
+牧场物语三个村庄的重要朋友	mu chang wu yu san ge cun zhuang de zhong yao peng you	1241
+牧场物语闪耀太阳和伙伴们	mu chang wu yu shan yao tai yang he huo ban men	1240
+牧场物语双子村	mu chang wu yu shuang zi cun	1239
+姆吉拉的假面	mu ji la de jia mian	1238
+木偶奇遇记	mu ou qi yu ji	1237
+目押	mu ya	1236
+奈克洛兹玛	nai ke luo zi ma	1235
+耐力	nai li	1234
+南梦宫	nan meng gong	1233
+南梦宫万代	nan meng gong wan dai	1232
+脑锻炼	nao duan lian	1231
+脑锻炼川岛隆太教授	nao duan lian chuan dao long tai jiao shou	1230
+内森德雷克	nei sen de lei ke	1229
+内置储存	nei zhi chu cun	1228
+尼尔	ni er	1227
+尼尔机械纪元	ni er ji xie ji yuan	1226
+尼尔人工生命	ni er ren gong sheng ming	1225
+尼尔完全形态	ni er wan quan xing tai	1224
+尼尔伪装者	ni er wei zhuang zhe	1223
+逆鳞	ni lin	1222
+尼禄	ni lu	1221
+尼娅	ni ya	1220
+逆转裁判	ni zhuan cai pan	1219
+逆转裁判成步堂精选集	ni zhuan cai pan cheng bu tang jing xuan ji	1218
+逆转裁判二	ni zhuan cai pan er	1217
+逆转裁判六	ni zhuan cai pan liu	1216
+逆转裁判三	ni zhuan cai pan san	1215
+逆转裁判四	ni zhuan cai pan si	1214
+逆转裁判五	ni zhuan cai pan wu	1213
+逆转检事	ni zhuan jian shi	1212
+逆转检事二	ni zhuan jian shi er	1211
+年度版	nian du ban	1210
+年度游戏	nian du you xi	1209
+鸟山明	niao shan ming	1208
+努力奖章	nu li jiang zhang	1207
+努力值	nu li zhi	1206
+怒首领蜂	nu shou ling feng	1205
+诺克提斯	nuo ke ti si	1204
+诺亚	nuo ya	1203
+女忍	nv ren	1202
+女神异闻录	nv shen yi wen lu	1201
+女神异闻录罚	nv shen yi wen lu fa	1200
+女神异闻录皇家版	nv shen yi wen lu huang jia ban	1189
+女神异闻录黄金版	nv shen yi wen lu huang jin ban	1192
+女神异闻录乱战魅影攻手	nv shen yi wen lu luan zhan mei ying gong shou	1187
+女神异闻录迷宫暗影	nv shen yi wen lu mi gong an ying	1199
+女神异闻录三	nv shen yi wen lu san	1198
+女神异闻录三重制版	nv shen yi wen lu san chong zhi ban	1196
+女神异闻录三携带版	nv shen yi wen lu san xie dai ban	1194
+女神异闻录四	nv shen yi wen lu si	1193
+女神异闻录四黄金版	nv shen yi wen lu si huang jin ban	1191
+女神异闻录五	nv shen yi wen lu wu	1190
+女神异闻录五皇家版	nv shen yi wen lu wu huang jia ban	1188
+女神异闻录五乱战魅影攻手	nv shen yi wen lu wu luan zhan mei ying gong shou	1186
+女神异闻录五战略版	nv shen yi wen lu wu zhan lue ban	1184
+女神异闻录携带版	nv shen yi wen lu xie dai ban	1195
+女神异闻录战略版	nv shen yi wen lu zhan lue ban	1185
+女神异闻录重制版	nv shen yi wen lu zhong zhi ban	1197
+女神异闻录罪	nv shen yi wen lu zui	1183
+欧版	ou ban	1182
+欧服	ou fu	1181
+啪嗒砰	pa da peng	1180
+啪嗒砰二	pa da peng er	1179
+啪嗒砰三	pa da peng san	1178
+帕路奇亚	pa lu qi ya	1177
+帕奇	pa qi	1176
+派生	pai sheng	1175
+攀冰者	pan bing zhe	1174
+潘多拉之塔	pan duo la zhi ta	1173
+跑车浪漫旅	pao che lang man lv	1172
+跑车浪漫旅六	pao che lang man lv liu	1171
+跑车浪漫旅七	pao che lang man lv qi	1170
+跑车浪漫旅四	pao che lang man lv si	1169
+跑车浪漫旅五	pao che lang man lv wu	1168
+泡泡龙	pao pao long	1167
+配装	pei zhuang	1166
+喷火龙	pen huo long	1165
+喷喷	pen pen	1164
+喷射战士	pen she zhan shi	1163
+喷射战士二	pen she zhan shi er	1162
+喷射战士三	pen she zhan shi san	1161
+朋友聚会	peng you ju hui	1160
+朋友聚会新生活	peng you ju hui xin sheng huo	1159
+朋友收藏	peng you shou cang	1158
+皮卡丘	pi ka qiu	1157
+皮克敏	pi ke min	1156
+皮克敏二	pi ke min er	1155
+皮克敏豪华版	pi ke min hao hua ban	1153
+皮克敏三	pi ke min san	1154
+皮克敏三豪华版	pi ke min san hao hua ban	1152
+皮克敏四	pi ke min si	1151
+片手剑	pian shou jian	1150
+平台独占	ping tai du zhan	1149
+平台跳跃	ping tai tiao yue	1148
+破盾	po dun	1147
+破防	po fang	1146
+破魔神庙	po mo shen miao	1145
+破魔之根	po mo zhi gen	1144
+破头	po tou	1143
+破晓传说	po xiao chuan shuo	1142
+普尔亚	pu er ya	1141
+普利尼	pu li ni	1140
+普通结局	pu tong jie ju	1139
+漆黑的黎明	qi hei de li ming	1138
+气绝	qi jue	1137
+骑拉帝纳	qi la di na	1136
+气力	qi li	1135
+七龙传说	qi long chuan shuo	1134
+七龙战记	qi long zhan ji	1133
+歧路旅人	qi lu lv ren	1132
+歧路旅人二	qi lu lv ren er	1131
+奇诺比奥	qi nuo bi ao	1130
+奇诺比奥队长	qi nuo bi ao dui zhang	1129
+棋盘格渲染	qi pan ge xuan ran	1128
+气球大战	qi qiu da zhan	1127
+气刃斩	qi ren zhan	1126
+起身无敌	qi shen wu di	1125
+前进奇诺比奥队长	qian jin qi nuo bi ao dui zhang	1123
+潜龙谍影	qian long die ying	1122
+潜水艇假日	qian shui ting jia ri	1121
+前线任务	qian xian ren wu	1120
+前线任务三	qian xian ren wu san	1119
+前线任务四	qian xian ren wu si	1118
+前线任务五	qian xian ren wu wu	1117
+潜行	qian xing	1116
+前摇	qian yao	1115
+前传	qian zhuan	1124
+强化	qiang hua	1114
+蔷薇守则	qiang wei shou ze	1113
+敲冰块	qiao bing kuai	1112
+乔尔	qiao er	1111
+亲密度	qin mi du	1110
+清版动作	qing ban dong zuo	1109
+轻攻击	qing gong ji	1108
+轻滚	qing gun	1107
+青绿	qing lv	1106
+轻弩	qing nu	1105
+情热传说	qing re chuan shuo	1104
+晴天队	qing tian dui	1103
+青沼英二	qing zhao ying er	1102
+酋雷姆	qiu lei mu	1101
+取消	qu xiao	1100
+取消后摇	qu xiao hou yao	1099
+全成就	quan cheng jiu	1098
+全国图鉴	quan guo tu jian	1097
+拳皇	quan huang	1096
+拳皇九八	quan huang jiu ba	1095
+拳皇九七	quan huang jiu qi	1094
+全奖杯	quan jiang bei	1093
+全结局	quan jie ju	1092
+全区	quan qu	1091
+全收集	quan shou ji	1090
+全图鉴	quan tu jian	1089
+全支线	quan zhi xian	1088
+确反	que fan	1087
+燃烧热血节奏魂	ran shao re xue jie zou hun	1086
+热血躲避球	re xue duo bi qiu	1085
+热血高校	re xue gao xiao	1084
+热血格斗传说	re xue ge dou chuan shuo	1083
+热血篮球	re xue lan qiu	1082
+热血物语	re xue wu yu	1081
+热血足球	re xue zu qiu	1080
+忍道戒	ren dao jie	1079
+任亏券	ren kui quan	1078
+忍龙	ren long	1077
+忍龙二	ren long er	1076
+忍龙黑	ren long hei	1075
+任天狗	ren tian gou	1074
+任天狗与猫	ren tian gou yu mao	1073
+任天堂	ren tian tang	1072
+任天堂大陆	ren tian tang da lu	1071
+任天堂大乱斗	ren tian tang da luan dou	1070
+任天堂会员	ren tian tang hui yuan	1069
+任天堂会员扩充包	ren tian tang hui yuan kuo chong bao	1068
+任天堂六十四	ren tian tang liu shi si	1067
+任天堂明星大乱斗	ren tian tang ming xing da luan dou	1066
+任天堂明星大乱斗近战	ren tian tang ming xing da luan dou jin zhan	1065
+任天堂明星大乱斗乱斗	ren tian tang ming xing da luan dou luan dou	1064
+任天堂明星大乱斗特别版	ren tian tang ming xing da luan dou te bie ban	1063
+任天堂全明星大乱斗	ren tian tang quan ming xing da luan dou	1062
+任天堂三维双屏	ren tian tang san wei shuang ping	1061
+任天堂双屏	ren tian tang shuang ping	1060
+任天堂游戏方块	ren tian tang you xi fang kuai	1059
+任天堂战争	ren tian tang zhan zheng	1058
+任天堂账号	ren tian tang zhang hao	1057
+任天堂直面会	ren tian tang zhi mian hui	1056
+仁王	ren wang	1055
+仁王二	ren wang er	1054
+任务链	ren wu lian	1053
+韧性	ren xing	1052
+忍者龙剑传	ren zhe long jian zhuan	1051
+忍者龙剑传大师合集	ren zhe long jian zhuan da shi he ji	1050
+忍者龙剑传二	ren zhe long jian zhuan er	1049
+忍者龙剑传黑之章	ren zhe long jian zhuan hei zhi zhang	1048
+忍者龙剑传三	ren zhe long jian zhuan san	1047
+忍者神龟	ren zhe shen gui	1046
+忍者神龟施莱德的复仇	ren zhe shen gui shi lai de de fu chou	1045
+忍者蛙	ren zhe wa	1044
+忍者蛙与双截龙	ren zhe wa yu shuang jie long	1043
+忍者武雷传	ren zhe wu lei chuan	1042
+忍者五零	ren zhe wu ling	1041
+忍者五零二	ren zhe wu ling er	1040
+忍者之刃	ren zhe zhi ren	1039
+日版	ri ban	1038
+日本一	ri ben yi	1037
+日本一软件	ri ben yi ruan jian	1036
+日服	ri fu	1035
+日式角色扮演	ri shi jue se ban yan	1034
+日式角色扮演游戏	ri shi jue se ban yan you xi	1033
+日文版	ri wen ban	1032
+肉鸽	rou ge	1031
+如龙	ru long	1030
+如龙八	ru long ba	1029
+如龙二	ru long er	1028
+如龙极	ru long ji	1027
+如龙极二	ru long ji er	1026
+如龙见参	ru long jian can	1025
+如龙零	ru long ling	1024
+如龙六	ru long liu	1023
+如龙七	ru long qi	1022
+如龙三	ru long san	1021
+如龙四	ru long si	1020
+如龙外传无名之龙	ru long wai zhuan wu ming zhi long	1019
+如龙维新	ru long wei xin	1018
+如龙维新极	ru long wei xin ji	1017
+如龙五	ru long wu	1016
+濡鸦之巫女	ru ya zhi wu nv	1015
+软化	ruan hua	1014
+软锁	ruan suo	1013
+瑞奇与叮当	rui qi yu ding dang	1012
+瑞奇与叮当尺寸事件	rui qi yu ding dang chi cun shi jian	1011
+瑞奇与叮当时空跳转	rui qi yu ding dang shi kong tiao zhuan	1010
+瑞奇与叮当未来毁灭工具	rui qi yu ding dang wei lai hui mie gong ju	1009
+瑞奇与叮当未来时空裂缝	rui qi yu ding dang wei lai shi kong lie feng	1008
+弱点属性	ruo dian shu xing	1007
+萨菲罗斯	sa fei luo si	1006
+萨姆斯	sa mu si	1005
+萨姆斯阿兰	sa mu si a lan	1004
+萨姆斯归来	sa mu si gui lai	1003
+塞尔达	sai er da	1002
+塞尔达传说	sai er da chuan shuo	1001
+塞尔达传说不可思议的果实	sai er da chuan shuo bu ke si yi de guo shi	1000
+塞尔达传说不可思议的帽子	sai er da chuan shuo bu ke si yi de mao zi	999
+塞尔达传说大地的汽笛	sai er da chuan shuo da di de qi di	998
+塞尔达传说大地之章	sai er da chuan shuo da di zhi zhang	997
+塞尔达传说风之杖	sai er da chuan shuo feng zhi zhang	996
+塞尔达传说幻影沙漏	sai er da chuan shuo huan ying sha lou	995
+塞尔达传说黄昏公主	sai er da chuan shuo huang hun gong zhu	994
+塞尔达传说荒野之息	sai er da chuan shuo huang ye zhi xi	993
+塞尔达传说旷野之息	sai er da chuan shuo kuang ye zhi xi	992
+塞尔达传说梅祖拉的假面	sai er da chuan shuo mei zu la de jia mian	991
+塞尔达传说梦见岛	sai er da chuan shuo meng jian dao	990
+塞尔达传说姆吉拉的假面	sai er da chuan shuo mu ji la de jia mian	989
+塞尔达传说穆修拉的假面	sai er da chuan shuo mu xiu la de jia mian	988
+塞尔达传说三角力量英雄	sai er da chuan shuo san jiao li liang ying xiong	987
+塞尔达传说时空之章	sai er da chuan shuo shi kong zhi zhang	986
+塞尔达传说时之笛	sai er da chuan shuo shi zhi di	985
+塞尔达传说四支剑	sai er da chuan shuo si zhi jian	984
+塞尔达传说四支剑冒险	sai er da chuan shuo si zhi jian mao xian	983
+塞尔达传说缩小帽	sai er da chuan shuo suo xiao mao	982
+塞尔达传说天空之剑	sai er da chuan shuo tian kong zhi jian	981
+塞尔达传说王国之泪	sai er da chuan shuo wang guo zhi lei	980
+塞尔达传说御天之剑	sai er da chuan shuo yu tian zhi jian	979
+塞尔达传说智慧的再现	sai er da chuan shuo zhi hui de zai xian	978
+塞尔达传说织梦岛	sai er da chuan shuo zhi meng dao	977
+塞尔达传说众神的三角力量	sai er da chuan shuo zhong shen de san jiao li liang	976
+塞尔达传说众神的三角力量二	sai er da chuan shuo zhong shen de san jiao li liang er	975
+塞尔达传说众神的三角神力	sai er da chuan shuo zhong shen de san jiao shen li	974
+塞尔达公主	sai er da gong zhu	973
+塞尔达无双	sai er da wu shuang	972
+塞尔达无双海拉鲁全明星	sai er da wu shuang hai la lu quan ming xing	971
+塞尔达无双灾厄启示录	sai er da wu shuang zai e qi shi lu	970
+三角力量	san jiao li liang	969
+三角战略	san jiao zhan lue	968
+三阶段	san jie duan	967
+三猫	san mao	966
+三上真司	san shang zhen si	965
+色差	se cha	964
+色违	se wei	963
+沙暴队	sha bao dui	962
+沙盒模式	sha he mo shi	961
+沙加绯红恩典	sha jia fei hong en dian	960
+沙加开拓者	sha jia kai tuo zhe	959
+沙加开拓者二	sha jia kai tuo zhe er	958
+杀戮地带	sha lu di dai	957
+杀戮地带暗影坠落	sha lu di dai an ying zhui luo	956
+杀戮地带二	sha lu di dai er	955
+杀戮地带雇佣兵	sha lu di dai gu yong bing	954
+杀戮地带解放	sha lu di dai jie fang	953
+杀戮地带三	sha lu di dai san	952
+沙罗曼蛇	sha luo man she	951
+沙漠的老鼠团	sha mo de lao shu tuan	950
+莎木	sha mu	949
+莎木二	sha mu er	948
+莎木三	sha mu san	947
+闪避	shan bi	946
+闪电十一人	shan dian shi yi ren	945
+闪电十一人二	shan dian shi yi ren er	944
+闪电十一人三	shan dian shi yi ren san	943
+闪光	shan guang	942
+闪光宝可梦	shan guang bao ke meng	941
+山脊赛车	shan ji sai che	940
+山脊赛车二携带版	shan ji sai che er xie dai ban	938
+山脊赛车六	shan ji sai che liu	937
+山脊赛车七	shan ji sai che qi	936
+山脊赛车四	shan ji sai che si	935
+山脊赛车五	shan ji sai che wu	934
+山脊赛车携带版	shan ji sai che xie dai ban	939
+闪亮银枪	shan liang yin qiang	933
+山内溥	shan nei pu	932
+山内一典	shan nei yi dian	931
+闪之轨迹	shan zhi gui ji	930
+闪之轨迹二	shan zhi gui ji er	929
+闪之轨迹三	shan zhi gui ji san	928
+闪之轨迹四	shan zhi gui ji si	927
+伤害倍率	shang hai bei lv	926
+上级职业	shang ji zhi ye	925
+上世代	shang shi dai	924
+上田文人	shang tian wen ren	923
+神父加斯科因	shen fu jia si ke yin	922
+神谷英树	shen gu ying shu	921
+神秘海域	shen mi hai yu	920
+神秘海域盗贼传奇合辑	shen mi hai yu dao zei chuan qi he ji	919
+神秘海域盗贼末路	shen mi hai yu dao zei mo lu	918
+神秘海域德雷克船长的宝藏	shen mi hai yu de lei ke chuan zhang de bao zang	917
+神秘海域德雷克的诡计	shen mi hai yu de lei ke de gui ji	916
+神秘海域黄金深渊	shen mi hai yu huang jin shen yuan	915
+神秘海域失落的遗产	shen mi hai yu shi luo de yi chan	914
+神秘海域纵横四海	shen mi hai yu zong heng si hai	913
+神庙	shen miao	912
+审判之逝	shen pan zhi shi	911
+审判之逝湮灭的记忆	shen pan zhi shi yan mie de ji yi	910
+审判之眼	shen pan zhi yan	909
+审判之眼死神的遗言	shen pan zhi yan si shen de yi yan	908
+神奇一零一	shen qi yi ling yi	907
+深夜迴	shen ye hui	906
+深渊传说	shen yuan chuan shuo	905
+神之手	shen zhi shou	904
+生存恐怖	sheng cun kong bu	903
+生存恐惧	sheng cun kong ju	902
+圣恩传说	sheng en chuan shuo	901
+圣恩传说复刻版	sheng en chuan shuo fu ke ban	900
+生化危机	sheng hua wei ji	899
+生化危机八	sheng hua wei ji ba	898
+生化危机爆发	sheng hua wei ji bao fa	897
+生化危机村庄	sheng hua wei ji cun zhuang	895
+生化危机代号维罗妮卡	sheng hua wei ji dai hao wei luo ni ka	894
+生化危机二	sheng hua wei ji er	893
+生化危机二重制版	sheng hua wei ji er chong zhi ban	892
+生化危机零	sheng hua wei ji ling	891
+生化危机六	sheng hua wei ji liu	890
+生化危机七	sheng hua wei ji qi	889
+生化危机启示录	sheng hua wei ji qi shi lu	888
+生化危机启示录二	sheng hua wei ji qi shi lu er	887
+生化危机三	sheng hua wei ji san	886
+生化危机三重制版	sheng hua wei ji san chong zhi ban	885
+生化危机四	sheng hua wei ji si	884
+生化危机四重制版	sheng hua wei ji si chong zhi ban	883
+生化危机维罗妮卡	sheng hua wei ji wei luo ni ka	882
+生化危机五	sheng hua wei ji wu	881
+生化危机重制版	sheng hua wei ji zhong zhi ban	896
+圣剑传说	sheng jian chuan shuo	880
+圣剑传说二	sheng jian chuan shuo er	879
+圣剑传说玛娜传奇	sheng jian chuan shuo ma na chuan qi	878
+圣剑传说玛娜幻象	sheng jian chuan shuo ma na huan xiang	877
+圣剑传说三	sheng jian chuan shuo san	876
+圣洁传说	sheng jie chuan shuo	875
+胜利十一人	sheng li shi yi ren	874
+圣铃传说	sheng ling chuan shuo	873
+声名狼藉	sheng ming lang ji	872
+声名狼藉次子	sheng ming lang ji ci zi	871
+声名狼藉二	sheng ming lang ji er	870
+声名狼藉破晓	sheng ming lang ji po xiao	869
+圣莫尼卡	sheng mo ni ka	868
+圣魔之光石	sheng mo zhi guang shi	867
+圣奈	sheng nai	866
+圣女贞德	sheng nv zhen de	865
+升频	sheng pin	864
+圣骑士	sheng qi shi	863
+圣骑士物语	sheng qi shi wu yu	862
+圣兽之王	sheng shou zhi wang	861
+圣战之系谱	sheng zhan zhi xi pu	860
+石川师父	shi chuan shi fu	859
+失衡	shi heng	858
+侍魂	shi hun	857
+侍魂晓	shi hun xiao	856
+世嘉	shi jia	855
+世界树迷宫	shi jie shu mi gong	854
+世界树迷宫传承的巨神	shi jie shu mi gong chuan cheng de ju shen	850
+世界树迷宫二	shi jie shu mi gong er	853
+世界树迷宫漫长神话的尽头	shi jie shu mi gong man chang shen hua de jin tou	848
+世界树迷宫三星海的来访者	shi jie shu mi gong san xing hai de lai fang zhe	851
+世界树迷宫四传承的巨神	shi jie shu mi gong si chuan cheng de ju shen	849
+世界树迷宫五漫长神话的尽头	shi jie shu mi gong wu man chang shen hua de jin tou	847
+世界树迷宫星海的来访者	shi jie shu mi gong xing hai de lai fang zhe	852
+视觉小说	shi jue xiao shuo	846
+史克威尔	shi ke wei er	845
+史克威尔艾尼克斯	shi ke wei er ai ni ke si	844
+时空跳转	shi kong tiao zhuan	843
+时空之轮	shi kong zhi lun	842
+实况力量棒球	shi kuang li liang bang qiu	841
+实况足球	shi kuang zu qiu	840
+史莱姆	shi lai mu	839
+失落的奥德赛	shi luo de ao de sai	838
+失落的时代	shi luo de shi dai	837
+失落的遗产	shi luo de yi chan	836
+失眠组	shi mian zu	835
+尸人	shi ren	834
+食人大鹫	shi ren da jiu	833
+十三机兵防卫圈	shi san ji bing fang wei quan	832
+食蛇者	shi she zhe	831
+噬神者	shi shen zhe	830
+噬神者爆裂	shi shen zhe bao lie	829
+噬神者二	shi shen zhe er	828
+噬神者二狂怒解放	shi shen zhe er kuang nu jie fang	826
+噬神者狂怒解放	shi shen zhe kuang nu jie fang	827
+噬神者三	shi shen zhe san	825
+实体版	shi ti ban	824
+试玩版	shi wan ban	823
+试玩同乐会	shi wan tong le hui	822
+时之笛	shi zhi di	821
+时之水晶	shi zhi shui jing	820
+十字键	shi zi jian	819
+手柄	shou bing	818
+手柄校准	shou bing jiao zhun	817
+手柄漂移	shou bing piao yi	816
+手动存档	shou dong cun dang	815
+首发护航	shou fa hu hang	814
+首发入库	shou fa ru ku	813
+首发特典	shou fa te dian	812
+首发阵容	shou fa zhen rong	811
+收服	shou fu	810
+受击硬直	shou ji ying zhi	809
+受苦	shou ku	808
+狩猎笛	shou lie di	807
+首日补丁	shou ri bu ding	806
+手冢卓志	shou zhong zhuo zhi	805
+曙光	shu guang	804
+数码宝贝绝境求生	shu ma bao bei jue jing qiu sheng	803
+数码宝贝世界	shu ma bao bei shi jie	802
+数码宝贝世界新秩序	shu ma bao bei shi jie xin zhi xu	801
+数码宝贝世界再数字化	shu ma bao bei shi jie zai shu zi hua	800
+数码宝贝物语	shu ma bao bei wu yu	799
+数码宝贝物语骇客追忆	shu ma bao bei wu yu hai ke zhui yi	798
+数码宝贝物语网络侦探	shu ma bao bei wu yu wang luo zhen tan	797
+数码恶魔传说	shu ma e mo chuan shuo	796
+输入延迟	shu ru yan chi	795
+树屋直播	shu wu zhi bo	794
+属性补正	shu xing bu zheng	793
+属性点	shu xing dian	792
+属性克制	shu xing ke zhi	791
+属性相克	shu xing xiang ke	790
+数字版	shu zi ban	789
+数字升级	shu zi sheng ji	788
+刷宝	shua bao	787
+刷词条	shua ci tiao	786
+刷个体值	shua ge ti zhi	785
+刷级	shua ji	784
+刷努力值	shua nu li zhi	783
+刷钱	shua qian	782
+刷闪	shua shan	781
+刷素材	shua su cai	780
+刷装备	shua zhuang bei	779
+摔死	shuai si	778
+双刀	shuang dao	777
+双截龙	shuang jie long	776
+双截龙二	shuang jie long er	775
+双截龙三	shuang jie long san	774
+双屏	shuang ping	773
+双人同屏	shuang ren tong ping	772
+双星物语	shuang xing wu yu	771
+双星物语二	shuang xing wu yu er	770
+水箭龟	shui jian gui	769
+瞬间防御	shun jian fang yu	768
+斯巴达之魂	si ba da zhi hun	767
+死档	si dang	766
+死魂曲	si hun qu	765
+死魂曲二	si hun qu er	764
+死魂曲新解	si hun qu xin jie	763
+死或生	si huo sheng	762
+死或生二	si huo sheng er	761
+死或生六	si huo sheng liu	760
+死或生三	si huo sheng san	759
+死或生四	si huo sheng si	758
+死或生五	si huo sheng wu	757
+斯考尔	si kao er	756
+斯内克	si nei ke	755
+死噛	si nie	754
+斯普拉遁	si pu la dun	753
+斯普拉遁二	si pu la dun er	752
+斯普拉遁三	si pu la dun san	751
+死区	si qu	750
+死亡搁浅	si wang ge qian	749
+死亡搁浅导演剪辑版	si wang ge qian dao yan jian ji ban	748
+死亡回归	si wang hui gui	747
+死印	si yin	746
+撕纸小邮差	si zhi xiao you chai	745
+松鼠大战	song shu da zhan	744
+松鼠大战二	song shu da zhan er	743
+松野泰己	song ye tai ji	742
+素材合成	su cai he cheng	741
+速度线	su du xian	740
+苏菲的炼金工房	su fei de lian jin gong fang	739
+苏菲的炼金工房二	su fei de lian jin gong fang er	738
+苏利	su li	737
+宿命传说	su ming chuan shuo	736
+宿命传说二	su ming chuan shuo er	735
+速通	su tong	734
+随从猫	sui cong mao	733
+随从牙猎犬	sui cong ya lie quan	732
+随机掉落	sui ji diao luo	731
+随身玩伴	sui shen wan ban	730
+锁定	suo ding	729
+锁定视角	suo ding shi jiao	728
+索尔迦雷欧	suo er jia lei ou	727
+索拉	suo la	726
+索拉尔	suo la er	725
+索尼	suo ni	724
+索尼电脑娱乐	suo ni dian nao yu le	723
+索尼互动娱乐	suo ni hu dong yu le	722
+索尼克	suo ni ke	721
+索尼娅	suo ni ya	720
+锁区	suo qu	719
+缩小帽	suo xiao mao	718
+锁帧	suo zhen	717
+泰达	tai da	716
+太刀	tai dao	715
+泰恩	tai en	714
+太鼓达人	tai gu da ren	713
+太鼓达人咚咚雷音祭	tai gu da ren dong dong lei yin ji	712
+太鼓达人咚咔时空大冒险	tai gu da ren dong ka shi kong da mao xian	711
+太鼓达人小咚神秘冒险	tai gu da ren xiao dong shen mi mao xian	710
+太晶化	tai jing hua	709
+太晶团体战	tai jing tuan ti zhan	708
+坦克大战	tan ke da zhan	705
+唐老鸭历险记	tang lao ya li xian ji	704
+汤米	tang mi	703
+讨伐	tao fa	702
+讨伐任务	tao fa ren wu	701
+讨鬼传	tao gui chuan	700
+讨鬼传二	tao gui chuan er	699
+讨鬼传极	tao gui chuan ji	698
+桃花公主	tao hua gong zhu	697
+逃课	tao ke	696
+逃课打法	tao ke da fa	695
+套装效果	tao zhuang xiao guo	694
+特典	te dian	693
+特防	te fang	692
+特攻	te gong	691
+特技	te ji	690
+特库摩	te ku mo	689
+特性	te xing	688
+藤林秀麿	teng lin xiu mi	687
+提达	ti da	686
+体感操作	ti gan cao zuo	685
+体感瞄准	ti gan miao zhun	684
+体感游戏	ti gan you xi	683
+体力	ti li	682
+体验版	ti yan ban	681
+天赋点	tian fu dian	680
+天赋树	tian fu shu	679
+田尻智	tian kao zhi	678
+天刻之脉动	tian ke zhi mai dong	677
+天空之剑	tian kong zhi jian	676
+天鳞	tian lin	675
+天马骑士	tian ma qi shi	674
+天使之翼	tian shi zhi yi	673
+天穗之咲稻姬	tian sui zhi xiao dao ji	672
+天穗之佐久名稻姬	tian sui zhi zuo jiu ming dao ji	671
+天诛	tian zhu	670
+天诛红	tian zhu hong	669
+天诛千乱	tian zhu qian luan	668
+天诛忍大全	tian zhu ren da quan	667
+天诛四	tian zhu si	666
+跳关	tiao guan	665
+调合	tiao he	664
+跳劈	tiao pi	663
+跳斩	tiao zhan	662
+挑战模式	tiao zhan mo shi	661
+铁虫丝技	tie chong si ji	660
+铁盒版	tie he ban	659
+铁拳	tie quan	658
+铁拳八	tie quan ba	657
+铁拳六	tie quan liu	656
+铁拳七	tie quan qi	655
+铁拳三	tie quan san	654
+铁拳五	tie quan wu	653
+铜杯	tong bei	652
+痛击珠	tong ji zhu	651
+桐生一马	tong sheng yi ma	650
+通天术	tong tian shu	649
+投技	tou ji	648
+图鉴	tu jian	647
+褪色者	tui shai zhe	646
+托莉娜	tuo li na	645
+陀螺仪瞄准	tuo luo yi miao zhun	644
+托托莉的炼金工房	tuo tuo li de lian jin gong fang	643
+脱狱	tuo yu	642
+瓦豆鲁迪	wa dou lu di	641
+瓦里奥	wa li ao	640
+瓦里奥大陆	wa li ao da lu	639
+瓦里奥世界	wa li ao shi jie	638
+瓦里奥制造	wa li ao zhi zao	637
+瓦力欧	wa li ou	636
+瓦力欧大陆	wa li ou da lu	635
+瓦力欧制造	wa li ou zhi zao	634
+瓦路易吉	wa lu yi ji	633
+外置硬盘	wai zhi ying pan	632
+外传	wai zhuan	631
+完成图鉴	wan cheng tu jian	630
+万代南梦宫	wan dai nan meng gong	629
+完美防御	wan mei fang yu	628
+完美结局	wan mei jie ju	627
+完美闪避	wan mei shan bi	626
+顽皮狗	wan pi gou	625
+弯曲工作室	wan qu gong zuo shi	624
+完全版	wan quan ban	623
+旺达与巨像	wang da yu ju xiang	622
+汪达与巨像	wang da yu ju xiang	621
+王国之泪	wang guo zhi lei	620
+王国之心	wang guo zhi xin	619
+王国之心二	wang guo zhi xin er	618
+王国之心记忆之链	wang guo zhi xin ji yi zhi lian	617
+王国之心梦降深处	wang guo zhi xin meng jiang shen chu	616
+王国之心梦中降生	wang guo zhi xin meng zhong jiang sheng	615
+王国之心三	wang guo zhi xin san	614
+王国之心旋律记忆	wang guo zhi xin xuan lv ji yi	613
+王泥喜法介	wang ni xi fa jie	612
+往日不再	wang ri bu zai	611
+维吉尔	wei ji er	610
+苇名弦一郎	wei ming xian yi lang	609
+苇名一心	wei ming yi xin	608
+威斯克	wei si ke	607
+薇薇	wei wei	606
+纹章	wen zhang	605
+纹章士	wen zhang shi	604
+稳帧	wen zhen	603
+文字冒险	wen zi mao xian	602
+我的料理	wo de liao li	601
+我的暑假	wo de shu jia	600
+我的暑假二	wo de shu jia er	599
+我的暑假三	wo de shu jia san	598
+我的暑假四	wo de shu jia si	597
+我流忍者	wo liu ren zhe	596
+我们的太阳	wo men de tai yang	595
+我们的太阳二	wo men de tai yang er	594
+无敌帧	wu di zhen	591
+乌尔波扎	wu er bo zha	590
+物防	wu fang	589
+无缝地图	wu feng di tu	588
+无缝加载	wu feng jia zai	587
+物攻	wu gong	586
+无光驱版	wu guang qu ban	585
+无极汰那	wu ji tai na	584
+无尽传说	wu jin chuan shuo	583
+无尽传说二	wu jin chuan shuo er	582
+无尽的边疆	wu jin de bian jiang	581
+物理伤害	wu li shang hai	580
+无名之王	wu ming zhi wang	579
+武器强化	wu qi qiang hua	578
+武器三角	wu qi san jiao	577
+武器熟练度	wu qi shu lian du	576
+武器相克	wu qi xiang ke	575
+无伤	wu shang	574
+无伤通关	wu shang tong guan	573
+五十岚孝司	wu shi lan xiao si	572
+无双大蛇	wu shuang da she	571
+无双大蛇二	wu shuang da she er	570
+无双大蛇三	wu shuang da she san	569
+无限航路	wu xian hang lu	568
+无限回廊	wu xian hui lang	567
+武藏传	wu zang zhuan	593
+武藏传二	wu zang zhuan er	592
+舞者	wu zhe	566
+洗点	xi dian	565
+希卡族	xi ka zu	564
+希罗娜	xi luo na	563
+西蒙贝尔蒙特	xi meng bei er meng te	562
+吸血鬼克星	xi xue gui ke xing	561
+稀有掉落	xi you diao luo	560
+西游记世界	xi you ji shi jie	559
+希月心音	xi yue xin yin	558
+西之绝境	xi zhi jue jing	557
+下级职业	xia ji zhi ye	556
+夏莉的炼金工房	xia li de lian jin gong fang	555
+夏诺雅	xia nuo ya	554
+下载码	xia zai ma	553
+限定版	xian ding ban	552
+限定手柄	xian ding shou bing	551
+限定主机	xian ding zhu ji	550
+仙人掌怪	xian ren zhang guai	548
+限时独占	xian shi du zhan	547
+限时试玩	xian shi shi wan	546
+线性扳机	xian xing ban ji	545
+仙乐传说	xian yue chuan shuo	549
+贤者	xian zhe	544
+先制度	xian zhi du	543
+香草社	xiang cao she	542
+翔虫	xiang chong	541
+翔虫技	xiang chong ji	540
+向后兼容	xiang hou jian rong	539
+相连的未来	xiang lian de wei lai	538
+箱庭	xiang ting	537
+向下兼容	xiang xia jian rong	536
+小岛秀夫	xiao dao xiu fu	535
+校服	xiao fu	534
+小高和刚	xiao gao he gang	533
+小怪	xiao guai	532
+小火龙	xiao huo long	531
+小库巴	xiao ku ba	530
+小泉欢晃	xiao quan huan huang	529
+小小大星球	xiao xiao da xing qiu	528
+小小大星球二	xiao xiao da xing qiu er	527
+小小大星球三	xiao xiao da xing qiu san	526
+小小机器人	xiao xiao ji qi ren	525
+宵星传说	xiao xing chuan shuo	524
+晓月圆舞曲	xiao yue yuan wu qu	523
+晓之女神	xiao zhi nv shen	522
+邪道	xie dao	521
+新超级马里奥兄弟	xin chao ji ma li ao xiong di	520
+新超级马力欧兄弟	xin chao ji ma li ou xiong di	519
+新超级马力欧兄弟二	xin chao ji ma li ou xiong di er	518
+新超级马力欧兄弟豪华版	xin chao ji ma li ou xiong di hao hua ban	517
+新弹丸论破三	xin dan wan lun po san	516
+辛德里	xin de li	515
+新光神话帕尔提娜之镜	xin guang shen hua pa er ti na zhi jing	514
+新鬼武者	xin gui wu zhe	513
+信赖铃音	xin lai ling yin	512
+心灵传说	xin ling chuan shuo	511
+新美妙世界	xin mei miao shi jie	510
+新世界树迷宫二法夫纳的骑士	xin shi jie shu mi gong er fa fu na de qi shi	508
+新世界树迷宫法夫纳的骑士	xin shi jie shu mi gong fa fu na de qi shi	509
+新世界树迷宫千年的少女	xin shi jie shu mi gong qian nian de shao nv	507
+薪王	xin wang	506
+新我们的太阳	xin wo men de tai yang	505
+新樱花大战	xin ying hua da zhan	504
+薪之王	xin zhi wang	503
+新周目	xin zhou mu	502
+性格修正	xing ge xiu zheng	501
+猩红腐败	xing hong fu bai	500
+星际火狐	xing ji huo hu	499
+星际火狐大冒险	xing ji huo hu da mao xian	498
+星际火狐零	xing ji huo hu ling	497
+星际火狐六十四	xing ji huo hu liu shi si	496
+星际火狐突袭	xing ji huo hu tu xi	495
+星际火狐指令	xing ji huo hu zhi ling	494
+星际战鹰	xing ji zhan ying	493
+性能模式	xing neng mo shi	492
+星神链	xing shen lian	491
+星之海洋	xing zhi hai yang	490
+星之海洋初次启航	xing zhi hai yang chu ci qi hang	489
+星之海洋第二个故事	xing zhi hai yang di er ge gu shi	488
+星之海洋二	xing zhi hai yang er	487
+星之海洋六	xing zhi hai yang liu	486
+星之海洋三	xing zhi hai yang san	485
+星之海洋四	xing zhi hai yang si	484
+星之海洋蔚蓝星球	xing zhi hai yang wei lan xing qiu	483
+星之海洋五	xing zhi hai yang wu	482
+星之卡比	xing zhi ka bi	481
+星之卡比超级豪华版	xing zhi ka bi chao ji hao hua ban	480
+星之卡比重返梦幻岛	xing zhi ka bi chong fan meng huan dao	479
+星之卡比重返梦幻岛豪华版	xing zhi ka bi chong fan meng huan dao hao hua ban	478
+星之卡比机器人星球	xing zhi ka bi ji qi ren xing qiu	477
+星之卡比镜之大迷宫	xing zhi ka bi jing zhi da mi gong	476
+星之卡比毛线传说	xing zhi ka bi mao xian chuan shuo	475
+星之卡比梦之泉物语	xing zhi ka bi meng zhi quan wu yu	474
+星之卡比呐喊团	xing zhi ka bi na han tuan	473
+星之卡比三重豪华	xing zhi ka bi san chong hao hua	471
+星之卡比探索发现	xing zhi ka bi tan suo fa xian	470
+星之卡比新星同盟	xing zhi ka bi xin xing tong meng	469
+星之卡比重豪华	xing zhi ka bi zhong hao hua	472
+修尔克	xiu er ke	468
+休眠模式	xiu mian mo shi	467
+修女	xiu nv	466
+休闲模式	xiu xian mo shi	465
+秀真	xiu zhen	464
+续航版	xu hang ban	463
+蓄力	xu li	462
+蓄力攻击	xu li gong ji	461
+眩晕	xuan yun	460
+削韧	xue ren	459
+雪人兄弟	xue ren xiong di	458
+雪天队	xue tian dui	457
+血条	xue tiao	456
+血污夜之仪式	xue wu ye zhi yi shi	455
+血源	xue yuan	454
+血源诅咒	xue yuan zu zhou	453
+血缘诅咒	xue yuan zu zhou	452
+血之轮回	xue zhi lun hui	451
+亚尔特留斯	ya er te liu si	450
+呀哈哈	ya ha ha	449
+压级	ya ji	448
+亚里欧斯	ya li ou si	447
+牙猎犬	ya lie quan	446
+亚龙	ya long	445
+亚楠	ya nan	444
+雅南	ya nan	443
+压起身	ya qi shen	442
+押忍战斗应援团	ya ren zhan dou ying yuan tuan	441
+亚瑟摩根	ya se mo gen	440
+亚双义一真	ya shuang yi yi zhen	439
+亚特鲁	ya te lu	438
+演出杀	yan chu sha	437
+岩田聪	yan tian cong	436
+洋葱骑士	yang cong qi shi	435
+摇杆	yao gan	434
+摇杆漂移	yao gan piao yi	433
+摇杆死区	yao gan si qu	432
+妖怪手表	yao guai shou biao	431
+妖怪手表二	yao guai shou biao er	430
+妖怪手表三	yao guai shou biao san	429
+妖怪手表四	yao guai shou biao si	428
+妖精战士	yao jing zhan shi	427
+妖精战士二	yao jing zhan shi er	426
+妖精战士精灵的黄昏	yao jing zhan shi jing ling de huang hun	425
+妖精战士三	yao jing zhan shi san	424
+耀西	yao xi	423
+耀西蛋	yao xi dan	422
+耀西岛	yao xi dao	421
+耀西的故事	yao xi de gu shi	420
+耀西的手工世界	yao xi de shou gong shi jie	419
+耀西毛线世界	yao xi mao xian shi jie	418
+野村哲也	ye cun zhe ye	417
+夜迴	ye hui	416
+夜迴三	ye hui san	415
+野生原野区	ye sheng yuan ye qu	414
+夜下降生	ye xia jiang sheng	413
+伊布	yi bu	412
+异常积蓄	yi chang ji xu	411
+异常状态	yi chang zhuang tai	410
+遗传招式	yi chuan zhao shi	409
+异度传说	yi du chuan shuo	408
+异度传说查拉图斯特拉如是说	yi du chuan shuo cha la tu si te la ru shi shuo	407
+异度传说二	yi du chuan shuo er	406
+异度传说三	yi du chuan shuo san	405
+异度传说善恶的彼岸	yi du chuan shuo shan e de bi an	404
+异度传说一	yi du chuan shuo yi	403
+异度神剑	yi du shen jian	402
+异度神剑二	yi du shen jian er	401
+异度神剑交叉	yi du shen jian jiao cha	400
+异度神剑交叉决定版	yi du shen jian jiao cha jue ding ban	399
+异度神剑决定版	yi du shen jian jue ding ban	398
+异度神剑三	yi du shen jian san	397
+异度神剑终极版	yi du shen jian zhong ji ban	396
+异度之刃	yi du zhi ren	395
+异度之刃二	yi du zhi ren er	394
+异度之刃交叉	yi du zhi ren jiao cha	393
+异度之刃决定版	yi du zhi ren jue ding ban	392
+异度之刃三	yi du zhi ren san	391
+异度装甲	yi du zhuang jia	390
+依盖队	yi gai dui	389
+异界锁链	yi jie suo lian	388
+伊裴尔塔尔	yi pei er ta er	387
+一起剪吧剪纸狙击手	yi qi jian ba jian zhi ju ji shou	386
+异色宝可梦	yi se bao ke meng	385
+异色代码	yi se dai ma	384
+异色代码回忆录	yi se dai ma hui yi lu	383
+异色代码双重记忆	yi se dai ma shuang chong ji yi	382
+伊森	yi sen	381
+伊苏	yi su	380
+伊苏八	yi su ba	379
+伊苏丹娜的陨涕日	yi su dan na de yun ti ri	378
+伊苏二	yi su er	377
+伊苏菲尔盖纳之誓约	yi su fei er gai na zhi shi yue	376
+伊苏九	yi su jiu	375
+伊苏七	yi su qi	374
+伊苏起源	yi su qi yuan	373
+伊苏塞尔塞塔的树海	yi su sai er sai ta de shu hai	372
+伊苏十	yi su shi	371
+移植版	yi zhi ban	370
+一周目	yi zhou mu	369
+银杯	yin bei	368
+隐藏关卡	yin cang guan qia	367
+隐藏结局	yin cang jie ju	366
+隐藏特性	yin cang te xing	365
+隐藏头目	yin cang tou mu	364
+隐藏要素	yin cang yao su	363
+银河恶魔城	yin he e mo cheng	362
+银河战士	yin he zhan shi	361
+银河战士究极	yin he zhan shi jiu ji	360
+银河战士究极二回音	yin he zhan shi jiu ji er hui yin	359
+银河战士究极复刻版	yin he zhan shi jiu ji fu ke ban	358
+银河战士究极猎人	yin he zhan shi jiu ji lie ren	357
+银河战士究极三堕落	yin he zhan shi jiu ji san duo luo	356
+银河战士零点任务	yin he zhan shi ling dian ren wu	355
+银河战士另一个我	yin he zhan shi ling yi ge wo	354
+银河战士融合	yin he zhan shi rong he	353
+银河战士萨姆斯归来	yin he zhan shi sa mu si gui lai	352
+银河战士生存恐惧	yin he zhan shi sheng cun kong ju	351
+银枪	yin qiang	350
+音游	yin you	349
+音乐游戏	yin yue you xi	348
+樱花大战	ying hua da zhan	347
+樱花大战二	ying hua da zhan er	346
+樱花大战三	ying hua da zhan san	345
+樱花大战四	ying hua da zhan si	344
+樱花大战五	ying hua da zhan wu	343
+樱井政博	ying jing zheng bo	342
+影牢	ying lao	341
+影牢暗影公主	ying lao an ying gong zhu	340
+英帕	ying pa	339
+硬锁	ying suo	338
+英雄传说	ying xiong chuan shuo	337
+英雄传说空之轨迹	ying xiong chuan shuo kong zhi gui ji	336
+应援团	ying yuan tuan	335
+硬直	ying zhi	334
+硬直取消	ying zhi qu xiao	333
+永恒传说	yong heng chuan shuo	332
+永恒黑暗	yong heng hei an	331
+永恒之戒	yong heng zhi jie	330
+永恒终焉	yong heng zhong yan	329
+永恒奏鸣曲	yong heng zou ming qu	328
+永久死亡	yong jiu si wang	327
+勇气默示录	yong qi mo shi lu	326
+勇气默示录二	yong qi mo shi lu er	325
+勇气默示录终结次元	yong qi mo shi lu zhong jie ci yuan	324
+永远的黑暗	yong yuan de hei an	323
+勇者	yong zhe	322
+勇者别嚣张	yong zhe bie xiao zhang	321
+勇者别嚣张三维	yong zhe bie xiao zhang san wei	320
+勇者斗恶龙	yong zhe dou e long	319
+勇者斗恶龙八	yong zhe dou e long ba	318
+勇者斗恶龙宝藏	yong zhe dou e long bao zang	317
+勇者斗恶龙被引导的人们	yong zhe dou e long bei yin dao de ren men	316
+勇者斗恶龙创世小玩家	yong zhe dou e long chuang shi xiao wan jia	315
+勇者斗恶龙创世小玩家二	yong zhe dou e long chuang shi xiao wan jia er	314
+勇者斗恶龙达伊的大冒险	yong zhe dou e long da yi de da mao xian	313
+勇者斗恶龙二	yong zhe dou e long er	312
+勇者斗恶龙怪兽篇	yong zhe dou e long guai shou pian	311
+勇者斗恶龙怪兽篇小丑	yong zhe dou e long guai shou pian xiao chou	310
+勇者斗恶龙怪兽仙境	yong zhe dou e long guai shou xian jing	309
+勇者斗恶龙幻之大地	yong zhe dou e long huan zhi da di	308
+勇者斗恶龙剑神	yong zhe dou e long jian shen	307
+勇者斗恶龙建造者	yong zhe dou e long jian zao zhe	306
+勇者斗恶龙九	yong zhe dou e long jiu	305
+勇者斗恶龙六	yong zhe dou e long liu	304
+勇者斗恶龙七	yong zhe dou e long qi	303
+勇者斗恶龙三	yong zhe dou e long san	302
+勇者斗恶龙十一	yong zhe dou e long shi yi	301
+勇者斗恶龙四	yong zhe dou e long si	300
+勇者斗恶龙特瑞仙境	yong zhe dou e long te rui xian jing	299
+勇者斗恶龙天空的守护者	yong zhe dou e long tian kong de shou hu zhe	298
+勇者斗恶龙天空的新娘	yong zhe dou e long tian kong de xin niang	297
+勇者斗恶龙五	yong zhe dou e long wu	296
+勇者斗恶龙寻觅逝去的时光	yong zhe dou e long xun mi shi qu de shi guang	295
+勇者斗恶龙一	yong zhe dou e long yi	294
+勇者斗恶龙伊甸的战士们	yong zhe dou e long yi dian de zhan shi men	293
+勇者斗恶龙英雄	yong zhe dou e long ying xiong	292
+勇者洛特	yong zhe luo te	291
+勇者三十	yong zhe san shi	290
+勇者实在太嚣张	yong zhe shi zai tai xiao zhang	289
+永真	yong zhen	288
+尤菲	you fei	287
+尤里乌斯	you li wu si	286
+幽灵诡计	you ling gui ji	285
+优米雅的炼金工房	you mi ya de lian jin gong fang	284
+尤娜	you na	283
+由奈	you nai	282
+尤妮	you ni	281
+游骑兵工作室	you qi bing gong zuo shi	280
+游戏程序设计实验室	you xi cheng xu she ji shi yan shi	279
+游戏订阅	you xi ding yue	278
+游戏兑换券	you xi dui huan quan	277
+游戏发布会	you xi fa bu hui	276
+游戏怪胎	you xi guai tai	275
+游戏男孩	you xi nan hai	274
+游戏男孩进阶	you xi nan hai jin jie	273
+有线连接	you xian lian jie	272
+预购特典	yu gou te dian	269
+御伽	yu jia	271
+御伽百鬼讨伐绘卷	yu jia bai gui tao fa hui juan	270
+御剑	yu jian	268
+御剑怜侍	yu jian lian shi	267
+玉茧物语	yu jian wu yu	266
+余料建造	yu liao jian zao	265
+御龙	yu long	264
+御三家	yu san jia	263
+雨天队	yu tian dui	262
+御天之剑	yu tian zhi jian	261
+语言包	yu yan bao	260
+预约特典	yu yue te dian	259
+预载	yu zai	258
+宇宙机器人	yu zhou ji qi ren	257
+宇宙机器人救援行动	yu zhou ji qi ren jiu yuan xing dong	256
+宇宙机器人无线控制器使用指南	yu zhou ji qi ren wu xian kong zhi qi shi yong zhi nan	255
+宇宙巡航机	yu zhou xun hang ji	254
+远程游玩	yuan cheng you wan	253
+元素伤害	yuan su shang hai	252
+愿望之屋	yuan wang zhi wu	251
+月姬	yue ji	250
+月姬格斗	yue ji ge dou	249
+越界	yue jie	248
+月神	yue shen	247
+月蚀的假面	yue shi de jia mian	246
+约书亚	yue shu ya	245
+月下夜想曲	yue xia ye xiang qu	244
+约修亚	yue xiu ya	243
+越野机车	yue ye ji che	242
+越野摩托	yue ye mo tuo	241
+云存档	yun cun dang	240
+灾厄加侬	zai e jia nong	239
+灾厄启示录	zai e qi shi lu	238
+载入	zai ru	237
+再移动	zai yi dong	236
+早期购入特典	zao qi gou ru te dian	235
+遭遇战	zao yu zhan	234
+增强补丁	zeng qiang bu ding	233
+增田顺一	zeng tian shun yi	232
+炸弹人	zha dan ren	231
+扎克斯	zha ke si	230
+战场女武神	zhan chang nv wu shen	229
+战场女武神二	zhan chang nv wu shen er	228
+战场女武神三	zhan chang nv wu shen san	227
+战场女武神四	zhan chang nv wu shen si	226
+斩斧	zhan fu	225
+战鼓啪打碰	zhan gu pa da peng	224
+战国巴萨拉	zhan guo ba sa la	223
+战国巴萨拉二	zhan guo ba sa la er	222
+战国巴萨拉三	zhan guo ba sa la san	221
+战国巴萨拉四	zhan guo ba sa la si	220
+战国无双	zhan guo wu shuang	219
+战国无双二	zhan guo wu shuang er	218
+战国无双三	zhan guo wu shuang san	217
+战国无双四	zhan guo wu shuang si	216
+战国无双真田丸	zhan guo wu shuang zhen tian wan	215
+战国香蕉	zhan guo xiang jiao	214
+战灰	zhan hui	213
+战技	zhan ji	212
+斩击的女武神	zhan ji de nv wu shen	211
+战棋游戏	zhan qi you xi	210
+战神	zhan shen	209
+战神奥林匹斯之链	zhan shen ao lin pi si zhi lian	208
+战神二	zhan shen er	207
+战神三	zhan shen san	206
+战神升天	zhan shen sheng tian	205
+战神四	zhan shen si	204
+战神斯巴达幽灵	zhan shen si ba da you ling	203
+战神斯巴达之魂	zhan shen si ba da zhi hun	202
+战神一	zhan shen yi	201
+战神诸神黄昏	zhan shen zhu shen huang hun	200
+斩味	zhan wei	199
+崭新的未来	zhan xin de wei lai	198
+战鹰	zhan ying	197
+掌机	zhang ji	196
+掌机模式	zhang ji mo shi	195
+召唤之夜	zhao huan zhi ye	194
+召唤之夜二	zhao huan zhi ye er	193
+召唤之夜六	zhao huan zhi ye liu	192
+召唤之夜三	zhao huan zhi ye san	191
+召唤之夜四	zhao huan zhi ye si	190
+召唤之夜五	zhao huan zhi ye wu	189
+召唤之夜铸剑物语	zhao huan zhi ye zhu jian wu yu	188
+召唤之夜铸剑物语二	zhao huan zhi ye zhu jian wu yu er	187
+召唤之夜铸剑物语起源之石	zhao huan zhi ye zhu jian wu yu qi yuan zhi shi	186
+哲尔尼亚斯	zhe er ni ya si	185
+真岛吾朗	zhen dao wu lang	184
+贞德	zhen de	183
+震动	zhen dong	182
+震动包	zhen dong bao	181
+真结局	zhen jie ju	180
+真流行之神	zhen liu xing zhi shen	179
+帧率	zhen lv	178
+帧率模式	zhen lv mo shi	177
+真女神转生	zhen nv shen zhuan sheng	176
+真女神转生二	zhen nv shen zhuan sheng er	175
+真女神转生复仇	zhen nv shen zhuan sheng fu chou	169
+真女神转生三	zhen nv shen zhuan sheng san	174
+真女神转生四	zhen nv shen zhuan sheng si	173
+真女神转生四终结	zhen nv shen zhuan sheng si zhong jie	171
+真女神转生五	zhen nv shen zhuan sheng wu	170
+真女神转生五复仇	zhen nv shen zhuan sheng wu fu chou	168
+真女神转生终结	zhen nv shen zhuan sheng zhong jie	172
+真三国无双	zhen san guo wu shuang	167
+真三国无双八	zhen san guo wu shuang ba	166
+真三国无双二	zhen san guo wu shuang er	165
+真三国无双六	zhen san guo wu shuang liu	164
+真三国无双七	zhen san guo wu shuang qi	163
+真三国无双三	zhen san guo wu shuang san	162
+真三国无双四	zhen san guo wu shuang si	161
+真三国无双五	zhen san guo wu shuang wu	160
+帧生成	zhen sheng cheng	159
+帧时间	zhen shi jian	158
+真实伤害	zhen shi shang hai	157
+征服	zheng fu	156
+正攻	zheng gong	155
+正统续作	zheng tong xu zuo	154
+政子	zheng zi	153
+质变	zhi bian	152
+直到黎明	zhi dao li ming	151
+智慧的再现	zhi hui de zai xian	150
+只狼	zhi lang	149
+只狼影逝二度	zhi lang ying shi er du	148
+智力系统	zhi li xi tong	147
+指令式战斗	zhi ling shi zhan dou	146
+指令投	zhi ling tou	145
+织梦岛	zhi meng dao	144
+直面会	zhi mian hui	143
+纸片马里奥	zhi pian ma li ao	142
+纸片马力欧	zhi pian ma li ou	141
+纸片马力欧超级贴纸	zhi pian ma li ou chao ji tie zhi	140
+纸片马力欧千年之门	zhi pian ma li ou qian nian zhi men	139
+纸片马力欧色彩喷溅	zhi pian ma li ou se cai pen jian	138
+纸片马力欧折纸国王	zhi pian ma li ou zhe zhi guo wang	137
+植松伸夫	zhi song shen fu	136
+支线任务	zhi xian ren wu	135
+纸箱战机	zhi xiang zhan ji	134
+炙炎海岸	zhi yan hai an	133
+支援等级	zhi yuan deng ji	132
+支援对话	zhi yuan dui hua	131
+蜘蛛侠迈尔斯	zhi zhu xia mai er si	130
+中毒	zhong du	129
+重攻击	zhong gong ji	128
+中滚	zhong gun	127
+重滚	zhong gun	126
+终极版	zhong ji ban	125
+重甲骑士	zhong jia qi shi	124
+重力眩晕	zhong li xuan yun	123
+重力眩晕二	zhong li xuan yun er	122
+重力异想世界	zhong li yi xiang shi jie	121
+重力异想世界完结篇	zhong li yi xiang shi jie wan jie pian	120
+钟楼	zhong lou	119
+钟楼二	zhong lou er	118
+钟楼三	zhong lou san	117
+重弩	zhong nu	116
+中文版	zhong wen ban	115
+重制版	zhong zhi ban	2222
+重装机兵	zhong zhuang ji bing	114
+重装机兵重生	zhong zhuang ji bing chong sheng	113
+重装机兵二	zhong zhuang ji bing er	112
+重装机兵钢之季节	zhong zhuang ji bing gang zhi ji jie	111
+重装机兵三	zhong zhuang ji bing san	110
+重装机兵沙尘之锁	zhong zhuang ji bing sha chen zhi suo	109
+重装机兵四月光的歌姬	zhong zhuang ji bing si yue guang de ge ji	107
+重装机兵异传	zhong zhuang ji bing yi chuan	106
+重装机兵月光的歌姬	zhong zhuang ji bing yue guang de ge ji	108
+种族值	zhong zu zhi	105
+周目继承	zhou mu ji cheng	104
+朱红的泪	zhu hong de lei	103
+主机独占	zhu ji du zhan	102
+主机游戏	zhu ji you xi	101
+竹兰	zhu lan	100
+诸神黄昏	zhu shen huang hun	99
+主线任务	zhu xian ren wu	98
+抓投	zhua tou	97
+转阶段	zhuan jie duan	96
+转区	zhuan qu	95
+转职	zhuan zhi	94
+装备词条	zhuang bei ci tiao	93
+装备强化	zhuang bei qiang hua	92
+装甲核心	zhuang jia he xin	91
+装甲核心机件前线	zhuang jia he xin ji jian qian xian	90
+装甲核心寂静战线	zhuang jia he xin ji jing zhan xian	89
+装甲核心境界天火	zhuang jia he xin jing jie tian huo	86
+装甲核心九号破坏者	zhuang jia he xin jiu hao po huai zhe	88
+装甲核心六	zhuang jia he xin liu	87
+装甲核心六境界天火	zhuang jia he xin liu jing jie tian huo	85
+装甲核心三	zhuang jia he xin san	84
+装甲核心四	zhuang jia he xin si	83
+装甲核心为了答案	zhuang jia he xin wei le da an	82
+装甲核心五	zhuang jia he xin wu	81
+装甲核心最后的佣兵	zhuang jia he xin zui hou de yong bing	80
+撞墙	zhuang qiang	79
+装饰珠	zhuang shi zhu	78
+追击	zhui ji	77
+追加内容	zhui jia nei rong	76
+捉猴猴爱作战	zhuo hou hou ai zuo zhan	75
+捉猴猴子大作战	zhuo hou hou zi da zuo zhan	74
+捉猴啦	zhuo hou la	73
+捉猴啦二	zhuo hou la er	72
+捉猴啦三	zhuo hou la san	71
+卓拉族	zhuo la zu	70
+桌面模式	zhuo mian mo shi	69
+自动存档	zi dong cun dang	68
+自动瞄准	zi dong miao zhun	67
+资料片	zi liao pian	66
+自适应扳机	zi shi ying ban ji	65
+自由模式	zi you mo shi	64
+自由视角	zi you shi jiao	63
+自由战斗	zi you zhan dou	62
+自由战争	zi you zhan zheng	61
+紫斩	zi zhan	60
+诅咒	zu zhou	59
+钻头小子	zuan tou xiao zi	58
+罪恶装备	zui e zhuang bei	57
+最高难度	zui gao nan du	56
+最后的故事	zui hou de gu shi	55
+最后的神迹	zui hou de shen ji	54
+最后的守护者	zui hou de shou hu zhe	53
+最后生还者	zui hou sheng huan zhe	52
+最后生还者第二部	zui hou sheng huan zhe di er bu	50
+最后生还者第一部	zui hou sheng huan zhe di yi bu	49
+最后生还者复刻版	zui hou sheng huan zhe fu ke ban	48
+最后生还者遗落	zui hou sheng huan zhe yi luo	47
+最后生还者重制版	zui hou sheng huan zhe zhong zhi ban	51
+最后之窗	zui hou zhi chuang	46
+罪与罚	zui yu fa	45
+罪与罚宇宙的后继者	zui yu fa yu zhou de hou ji zhe	44
+最终幻想	zui zhong huan xiang	43
+最终幻想八	zui zhong huan xiang ba	42
+最终幻想重生	zui zhong huan xiang chong sheng	33
+最终幻想地狱犬的挽歌	zui zhong huan xiang di yu quan de wan ge	29
+最终幻想二	zui zhong huan xiang er	41
+最终幻想纷争	zui zhong huan xiang fen zheng	40
+最终幻想纷争零一二	zui zhong huan xiang fen zheng ling yi er	39
+最终幻想核心危机	zui zhong huan xiang he xin wei ji	27
+最终幻想节奏剧场	zui zhong huan xiang jie zou ju chang	38
+最终幻想九	zui zhong huan xiang jiu	37
+最终幻想零式	zui zhong huan xiang ling shi	36
+最终幻想六	zui zhong huan xiang liu	35
+最终幻想七	zui zhong huan xiang qi	34
+最终幻想七重生	zui zhong huan xiang qi chong sheng	32
+最终幻想七重制版	zui zhong huan xiang qi chong zhi ban	30
+最终幻想七地狱犬的挽歌	zui zhong huan xiang qi di yu quan de wan ge	28
+最终幻想七核心危机	zui zhong huan xiang qi he xin wei ji	26
+最终幻想七圣子降临	zui zhong huan xiang qi sheng zi jiang lin	24
+最终幻想三	zui zhong huan xiang san	23
+最终幻想圣子降临	zui zhong huan xiang sheng zi jiang lin	25
+最终幻想十	zui zhong huan xiang shi	22
+最终幻想十二	zui zhong huan xiang shi er	21
+最终幻想十二亡灵之翼	zui zhong huan xiang shi er wang ling zhi yi	19
+最终幻想世界	zui zhong huan xiang shi jie	18
+最终幻想十六	zui zhong huan xiang shi liu	17
+最终幻想十三	zui zhong huan xiang shi san	16
+最终幻想十五	zui zhong huan xiang shi wu	15
+最终幻想水晶编年史	zui zhong huan xiang shui jing bian nian shi	14
+最终幻想四	zui zhong huan xiang si	13
+最终幻想亡灵之翼	zui zhong huan xiang wang ling zhi yi	20
+最终幻想五	zui zhong huan xiang wu	12
+最终幻想一	zui zhong huan xiang yi	11
+最终幻想战略版	zui zhong huan xiang zhan lue ban	10
+最终幻想战略版进阶	zui zhong huan xiang zhan lue ban jin jie	9
+最终幻想战略版狮子战争	zui zhong huan xiang zhan lue ban shi zi zhan zheng	8
+最终幻想重制版	zui zhong huan xiang zhong zhi ban	31
+最终头目	zui zhong tou mu	7
+左轮山猫	zuo lun shan mao	6
+左纳尼乌姆	zuo na ni wu mu	5
+佐纳乌	zuo na wu	4
+左纳乌	zuo na wu	3
+左纳乌能源	zuo na wu neng yuan	2
+左纳乌装置	zuo na wu zhuang zhi	1

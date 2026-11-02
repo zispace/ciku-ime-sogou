@@ -1,0 +1,61 @@
+# 词库名称: 标点符号简写
+# 词库分类: 其他
+# 词库描述: 个人原来在拼音加加上用的，发现搜狗输入无法直接导入使用，故在这试试看能否导入成功。 “过滤后词条”似乎把原来的拼音简写去掉了，不知是否还能行。请高手多指点如何在搜狗中自定义词库。
+# 词条样例: 公共行政硕士、单引号、方括号、印第安纳大学
+# 解析词数: 54
+# 解析异常: 0
+
+百分号	bai fen hao	19
+波浪号	bo lang hao	42
+床前明月光	chuang qian ming yue guang	53
+雌性符号	ci xing fu hao	26
+大括号	da kuo hao	9
+大于	da yu	11
+大于等于	da yu deng yu	29
+单引号	dan yin hao	40
+倒三角形	dao san jiao xing	3
+等于	deng yu	10
+低头思故乡	di tou si gu xiang	50
+对比号	dui bi hao	37
+对勾	dui gou	32
+繁体引号	fan ti yin hao	1
+方括号	fang kuo hao	38
+方形	fang xing	5
+分号	fen hao	13
+复旦大学	fu dan da xue	49
+公共行政	gong gong xing zheng	48
+公共行政硕士	gong gong xing zheng shuo shi	46
+公共政策	gong gong zheng ce	47
+公共政策硕士	gong gong zheng ce shuo shi	45
+花叉号	hua cha hao	21
+加号	jia hao	18
+加减号	jia jian hao	16
+间隔号	jian ge hao	43
+减号	jian hao	17
+井号	jing hao	2
+举头望明月	ju tou wang ming yue	51
+空心括号	kong xin kuo hao	34
+菱形	ling xing	6
+冒号	mao hao	14
+千分号	qian fen hao	23
+三角形	san jiao xing	4
+摄氏度	she shi du	25
+省略号	sheng lue hao	41
+实心括号	shi xin kuo hao	33
+竖书名号	shu shu ming hao	35
+双竖线	shuang shu xian	36
+双引号	shuang yin hao	39
+叹号	tan hao	20
+温度	wen du	24
+小于	xiao yu	12
+小于等于	xiao yu deng yu	30
+斜杠	xie gang	15
+性别	xing bie	27
+雄性符号	xiong xing fu hao	28
+序号	xu hao	8
+疑是地上霜	yi shi di shang shuang	52
+印第安纳大学	yin di an na da xue	44
+圆圈	yuan quan	7
+约等于	yue deng yu	31
+章节号	zhang jie hao	22
+中央电视台	zhong yang dian shi tai	54

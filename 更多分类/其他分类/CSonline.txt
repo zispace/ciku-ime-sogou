@@ -1,0 +1,126 @@
+# 词库名称: CSonline
+# 词库分类: 其它
+# 词库描述: olz3制作的较完全版本的CSonline词库，其中收录了大部分有中文名的枪支，以及人物角色、地图名称、游戏模式、游戏地图等等。如果你觉得有什么不符合你的口味的，欢迎留言，以便改进。
+# 词条样例: 毁灭者、爆焰旋风、巫蛊术尸、憎恶屠夫、风暴之锤、旋风AK
+# 解析词数: 119
+# 解析异常: 0
+
+阿兹特克	a zi te ke	41
+安娜	an na	89
+暗影芭比	an ying ba bi	110
+爆弹兽颅	bao dan shou lu	77
+暴风回廊	bao feng hui lang	54
+爆焰旋风	bao yan xuan feng	117
+背刺银刃	bei ci yin ren	109
+冰封圣殿	bing feng sheng dian	32
+柄式手雷	bing shi shou lei	92
+补给箱	bu gei xiang	76
+仓房	cang fang	4
+崔志云	cui zhi yun	90
+大卫布莱克	da wei bu lai ke	67
+大灾变	da zai bian	56
+导弹基地	dao dan ji di	36
+刀战模式	dao zhan mo shi	25
+堵路	du lu	28
+堕落之地	duo luo zhi di	53
+发电站	fa dian zhan	44
+房间列表	fang jian lie biao	8
+房主	fang zhu	9
+废墟重狙战	fei xu zhong ju zhan	49
+芬兰之星	fen lan zhi xing	102
+风暴小组	feng bao xiao zu	82
+风暴之锤	feng bao zhi chui	111
+疯狂小镇	feng kuang xiao zhen	34
+高压水冲	gao ya shui chong	66
+格斗之王	ge dou zhi wang	52
+工业仓库	gong ye cang ku	46
+古堡废墟	gu bao fei xu	38
+古城危机	gu cheng wei ji	33
+观察者	guan cha zhe	21
+哈瓦那	ha wa na	51
+恒宇双星	heng yu shuang xing	106
+红帽子	hong mao zi	83
+皇家特勤队	huang jia te qin dui	74
+荒漠金鹰	huang mo jin ying	61
+荒漠沙鹰	huang mo sha ying	60
+回合重置	hui he chong zhi	1
+毁灭者	hui mie zhe	118
+火焰高爆雷	huo yan gao bao lei	113
+机关枪	ji guan qiang	13
+祭台腾跃	ji tai teng yue	27
+极限模式	ji xian mo shi	59
+建筑工地	jian zhu gong di	48
+僵尸出没	jiang shi chu mo	73
+杰拉德	jie la de	68
+杰西卡	jie xi ka	88
+金红双褐	jin hong shuang he	19
+近身武器	jin shen wu qi	12
+竞技馆	jing ji guan	55
+竞技模式	jing ji mo shi	58
+警示厅卫队	jing shi ting wei dui	86
+据点围攻	ju dian wei gong	31
+锯刃	ju ren	7
+快速进入	kuai su jin ru	10
+狂蟒之吻	kuang mang zhi wen	100
+雷霆小组	lei ting xiao zu	81
+礼物箱	li wu xiang	11
+列车站台	lie che zhan tai	37
+猎魂金骑	lie hun jin qi	65
+猎魂骑士	lie hun qi shi	101
+领袖级	ling xiu ji	107
+榴弹炮	liu dan pao	18
+榴弹枪	liu dan qiang	17
+龙吻	long wen	69
+落日军团	luo ri jun tuan	85
+玫瑰庄园	mei gui zhuang yuan	29
+蒙面行者	meng mian xing zhe	84
+迷径酷跑	mi jing ku pao	26
+密码箱	mi ma xiang	22
+灭灵军刺	mie ling jun ci	95
+娜塔莎	na ta sha	87
+咆哮怒焰	pao xiao nu yan	3
+喷漆	pen qi	78
+皮诺内西	pi nuo nei xi	50
+破碎骸骨	po sui hai gu	72
+破译芯片	po yi xin pian	115
+强化版	qiang hua ban	99
+沙漠	sha mo	45
+闪光弹	shan guang dan	94
+生化盟战	sheng hua meng zhan	57
+生化模式	sheng hua mo shi	75
+生化研究院	sheng hua yan jiu yuan	35
+兽王铜匕	shou wang tong bi	97
+双持	shuang chi	103
+死神	si shen	63
+通讯枢纽	tong xun shu niu	39
+退魔金焰	tui mo jin yan	64
+退魔圣焰	tui mo sheng yan	105
+微型冲锋枪	wei xing chong feng qiang	15
+巫蛊术尸	wu gu shu shi	114
+霰弹枪	xian dan qiang	16
+猩红双子	xing hong shuang zi	20
+星芒碟翼	xing mang die yi	96
+炫彩	xuan cai	5
+旋风	xuan feng	104
+炫金	xuan jin	6
+血战画廊	xue zhan hua lang	43
+雅金	ya jin	62
+炎龙战术小队	yan long zhan shu xiao dui	80
+烟雾弹	yan wu dan	93
+野战训练营	ye zhan xun lian ying	30
+伊琳娜	yi lin na	91
+原油通路	yuan you tong lu	40
+憎恶屠夫	zeng wu tu fu	112
+战斗复活	zhan dou fu huo	79
+展馆重狙战	zhan guan zhong ju zhan	42
+战神祝福	zhan shen zhu fu	71
+阵营	zhen ying	23
+终结者	zhong jie zhe	119
+重狙	zhong ju	98
+重狙模式	zhong ju mo shi	24
+追击者	zhui ji zhe	116
+追月连弩	zhui yue lian nu	70
+自动步枪	zi dong bu qiang	14
+紫荆花都	zi jing hua du	47
+钻井平台	zuan jing ping tai	2
+左轮军魂	zuo lun jun hun	108

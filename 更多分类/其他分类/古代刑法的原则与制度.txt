@@ -1,0 +1,90 @@
+# 词库名称: 古代刑法的原则与制度
+# 词库分类: 其他
+# 词库描述: 古代刑法的原则与制度
+# 词条样例: 八议、议勤、非终、将过、知
+# 解析词数: 83
+# 解析异常: 0
+
+八议	ba yi	82
+保辜	bao gu	33
+不端	bu duan	63
+不谋	bu mou	38
+捕首	bu shou	52
+不同谋	bu tong mou	41
+不知	bu zhi	64
+残疾	can ji	32
+从	cong	55
+从坐	cong zuo	54
+笃疾	du ji	31
+端为	duan wei	61
+二罪从重	er zui cong zhong	48
+反坐	fan zuo	60
+非	fei	69
+废疾	fei ji	30
+非前谋	fei qian mou	39
+非终	fei zhong	71
+非重法地	fei zhong fa di	19
+附从轻赦从重	fu cong qing she cong zhong	5
+更犯	geng fan	47
+共犯罪	gong fan zui	49
+共谋	gong mou	43
+公罪	gong zui	45
+公坐	gong zuo	46
+故	gu	58
+古代刑法的原则与制度	gu dai xing fa de yuan ze yu zhi du	83
+顾山	gu shan	12
+辜限	gu xian	34
+官当	guan dang	11
+减	jian	18
+将过	jiang guo	67
+举轻明重	ju qing ming zhong	2
+举重明轻	ju zhong ming qing	3
+连坐	lian zuo	29
+邻里连坐	lin li lian zuo	24
+免	mian	17
+平庸赁	ping yong lin	35
+平赃	ping zang	36
+前谋	qian mou	40
+亲族连坐	qin zu lian zuo	26
+轻重相举	qing zhong xiang ju	1
+三赦	san she	9
+三宥	san you	10
+三字狱	san zi yu	22
+上刑适轻下服	shang xing shi qing xia fu	8
+什伍连坐	shen wu lian zuo	25
+眚	sheng	68
+失	shi	56
+首	shou	59
+首恶	shou e	72
+首露	shou lu	53
+赎	shu	15
+私坐	si zuo	44
+同谋	tong mou	42
+惟终	wei zhong	70
+文字狱	wen zi yu	21
+误	wu	57
+下刑适重上服	xia xing shi zhong shang fu	7
+相坐	xiang zuo	28
+议宾	yi bin	74
+议功	yi gong	77
+议故	yi gu	80
+议贵	yi gui	76
+议能	yi neng	78
+议亲	yi qin	81
+议勤	yi qin	75
+议贤	yi xian	79
+荫亲属	yin qin shu	16
+豫赎	yu shu	13
+元恶	yuan e	73
+缘坐	yuan zuo	27
+造意	zao yi	50
+知	zhi	65
+指赎	zhi shu	14
+职务连坐	zhi wu lian zuo	23
+重法地	zhong fa di	20
+众疑赦之	zhong yi she zhi	4
+重赃并满轻赃	zhong zang bing man qing zang	37
+自出	zi chu	62
+自告	zi gao	66
+罪无首从	zui wu shou cong	51
+罪疑惟轻	zui yi wei qing	6

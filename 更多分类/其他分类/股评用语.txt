@@ -1,0 +1,60 @@
+# 词库名称: 股评用语
+# 词库分类: 其他
+# 词库描述: 股评用语，欢迎补充！
+# 词条样例: 暂持仓、跟踪、不参与、可持有
+# 解析词数: 53
+# 解析异常: 0
+
+保持观望	bao chi guan wang	9
+不参与	bu can yu	37
+不跟进	bu gen jin	33
+不介入	bu jie ru	31
+不宜追涨	bu yi zhui zhang	5
+不追	bu zhui	48
+不追为佳	bu zhui wei jia	13
+不追为宜	bu zhui wei yi	2
+不追涨	bu zhui zhang	40
+场外观望	chang wai guan wang	16
+持币	chi bi	45
+持币观望	chi bi guan wang	25
+持仓	chi cang	50
+持股	chi gu	52
+持股不动	chi gu bu dong	28
+持股等待	chi gu deng dai	17
+持股为主	chi gu wei zhu	24
+持有	chi you	47
+短线观望	duan xian guan wang	26
+逢高减磅	feng gao jian bang	3
+逢高减仓	feng gao jian cang	10
+逢高退出	feng gao tui chu	1
+给予关注	gei yu guan zhu	23
+跟踪	gen zong	46
+股评用语	gu ping yong yu	53
+观望为主	guan wang wei zhu	14
+关注	guan zhu	51
+继续持股	ji xu chi gu	11
+减磅	jian bang	44
+减仓	jian cang	43
+建议观望	jian yi guan wang	27
+谨持仓	jin chi cang	30
+可持仓	ke chi cang	34
+可持有	ke chi you	35
+可跟踪	ke gen zong	38
+可关注	ke guan zhu	41
+可以关注	ke yi guan zhu	19
+可予关注	ke yu guan zhu	15
+适当关注	shi dang guan zhu	20
+时机不到	shi ji bu dao	21
+守仓不动	shou cang bu dong	7
+停牌	ting pai	49
+退出观望	tui chu guan wang	18
+寻机出局	xun ji chu ju	4
+一般关注	yi ban guan zhu	12
+宜观望	yi guan wang	32
+暂持仓	zan chi cang	42
+暂持有	zan chi you	36
+暂跟踪	zan gen zong	29
+暂观望	zan guan wang	39
+暂且观望	zan qie guan wang	6
+暂时观望	zan shi guan wang	22
+涨停持股	zhang ting chi gu	8

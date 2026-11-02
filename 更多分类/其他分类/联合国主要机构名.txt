@@ -1,0 +1,92 @@
+# 词库名称: 联合国主要机构名
+# 词库分类: 其他
+# 词库描述: 联合国主要机构名
+# 词条样例: 经济及社会理事会、国际法院、联合国脱离接触观察员部队、联合国巴基斯坦停战监督组织、联合国驻中美洲观察团
+# 解析词数: 85
+# 解析异常: 0
+
+安全理事会	an quan li shi hui	83
+裁军审议委员会	cai jun shen yi wei yuan hui	66
+常设委员会	chang she wei yuan hui	57
+程序委员会	cheng xu wei yuan hui	55
+大会	da hui	84
+第二委员会经济和财政	di er wei yuan hui jing ji he cai zheng	62
+第六委员会法律	di liu wei yuan hui fa lv	58
+第三委员会社会人道和文化	di san wei yuan hui she hui ren dao he wen hua	61
+第四委员会托管	di si wei yuan hui tuo guan	60
+第五委员会行政和预算	di wu wei yuan hui xing zheng he yu suan	59
+第一委员会政治和安全	di yi wei yuan hui zheng zhi he an quan	64
+发展规划委员会	fa zhan gui hua wei yuan hui	44
+方案协调委员会	fang an xie tiao wei yuan hui	48
+非政府组织委员会	fei zheng fu zu zhi wei yuan hui	51
+非洲经济委员会	fei zhou jing ji wei yuan hui	34
+妇女地位委员会	fu nv di wei wei yuan hui	38
+关税及贸易总协定	guan shui ji mao yi zong xie ding	16
+国际电信联盟	guo ji dian xin lian meng	5
+国际法院	guo ji fa yuan	79
+国际复兴开发银行	guo ji fu xing kai fa yin hang	9
+国际海事组织	guo ji hai shi zu zhi	3
+国际货币基金组织	guo ji huo bi ji jin zu zhi	11
+国际金融公司	guo ji jin rong gong si	8
+国际开发协会	guo ji kai fa xie hui	10
+国际劳工组织	guo ji lao gong zu zhi	15
+国际民用航空组织	guo ji min yong hang kong zu zhi	7
+国际农业发展基金会	guo ji nong ye fa zhan ji jin hui	1
+国际原子能机构	guo ji yuan zi neng ji gou	17
+会期常设和特设委员会	hui qi chang she he te she wei yuan hui	52
+经济及社会理事会	jing ji ji she hui li shi hui	82
+军事参谋团	jun shi can mou tuan	67
+跨国公司委员会	kua guo gong si wei yuan hui	46
+拉丁美洲和加勒比经济委员会	la ding mei zhou he jia le bi jing ji wei yuan hui	33
+联合国	lian he guo	85
+联合国巴基斯坦停战监督组织	lian he guo ba ji si tan ting zhan jian du zu zhi	74
+联合国保护部队	lian he guo bao hu bu dui	73
+联合国大学	lian he guo da xue	21
+联合国儿童基金会	lian he guo er tong ji jin hui	28
+联合国工业发展组织	lian he guo gong ye fa zhan zu zhi	23
+联合国环境规划署	lian he guo huan jing gui hua shu	22
+联合国柬埔寨过渡时期权力机构	lian he guo jian pu zhai guo du shi qi quan li ji gou	72
+联合国教育科学及文化组织	lian he guo jiao yu ke xue ji wen hua zu zhi	13
+联合国近东巴勒斯坦难民救济和工程处	lian he guo jin dong ba le si tan nan min jiu ji he gong cheng chu	30
+联合国开发计划署	lian he guo kai fa ji hua shu	24
+联合国粮食及农业组织	lian he guo liang shi ji nong ye zu zhi	14
+联合国贸易和发展会议	lian he guo mao yi he fa zhan hui yi	29
+联合国难民事务高级专员办事处	lian he guo nan min shi wu gao ji zhuan yuan ban shi chu	27
+联合国特别基金	lian he guo te bie ji jin	20
+联合国脱离接触观察员部队	lian he guo tuo li jie chu guan cha yuan bu dui	78
+联合国训练研究所	lian he guo xun lian yan jiu suo	25
+联合国驻格鲁吉亚观察团	lian he guo zhu ge lu ji ya guan cha tuan	68
+联合国驻黎巴嫩临时部队	lian he guo zhu li ba nen lin shi bu dui	77
+联合国驻利比利亚观察团	lian he guo zhu li bi li ya guan cha tuan	69
+联合国驻萨尔瓦多观察团	lian he guo zhu sa er wa duo guan cha tuan	70
+联合国驻塞浦路斯维持和平部队	lian he guo zhu sai pu lu si wei chi he ping bu dui	76
+联合国驻印度和巴勒斯坦军事观察小组	lian he guo zhu yin du he ba le si tan jun shi guan cha xiao zu	75
+联合国驻中美洲观察团	lian he guo zhu zhong mei zhou guan cha tuan	71
+联合事国人类住区中心	lian he shi guo ren lei zhu qu zhong xin	18
+麻醉品委员会	ma zui pin wei yuan hui	37
+秘书处	mi shu chu	80
+欧洲经济委员会	ou zhou jing ji wei yuan hui	32
+区域委员会	qu yu wei yuan hui	36
+全权证书委员会	quan quan zheng shu wei yuan hui	54
+人口委员会	ren kou wei yuan hui	41
+人类住区委员会	ren lei zhu qu wei yuan hui	49
+人权委员会	ren quan wei yuan hui	39
+社会发展委员会	she hui fa zhan wei yuan hui	40
+世界粮食计划署	shi jie liang shi ji hua shu	26
+世界粮食理事会	shi jie liang shi li shi hui	19
+世界气象组织	shi jie qi xiang zu zhi	4
+世界卫生组织	shi jie wei sheng zu zhi	12
+世界知识产权组织	shi jie zhi shi chan quan zu zhi	2
+特别政治委员会	te bie zheng zhi wei yuan hui	63
+统计委员会	tong ji wei yuan hui	42
+同政府间机构谈判委员会	tong zheng fu jian ji gou tan pan wei yuan hui	50
+托管理事会	tuo guan li shi hui	81
+万国邮政联盟	wan guo you zheng lian meng	6
+西亚经济委员会	xi ya jing ji wei yuan hui	31
+行政和预算问题咨询委员会	xing zheng he yu suan wen ti zi xun wei yuan hui	56
+亚洲及太平洋经济社会委员会	ya zhou ji tai ping yang jing ji she hui wei yuan hui	35
+预防和控制犯罪委员会	yu fang he kong zhi fan zui wei yuan hui	45
+职司委员会	zhi si wei yuan hui	43
+主要委员会	zhu yao wei yuan hui	65
+自然资源委员会	zi ran zi yuan wei yuan hui	47
+总务委员会	zong wu wei yuan hui	53

@@ -1,0 +1,87 @@
+# 词库名称: 手机
+# 词库分类: 其他
+# 词库描述: 手机有关词汇，很全的，包括品牌名，专业术语等等
+# 词条样例: 索尼爱立信、摩托罗拉、阿尔卡特、苹果、华为
+# 解析词数: 80
+# 解析异常: 0
+
+阿尔卡特	a er ka te	72
+波导	bo dao	63
+彩铃	cai ling	27
+彩信	cai xin	26
+长虹	chang hong	74
+充电	chong dian	39
+充电器	chong dian qi	38
+储存卡	chu cun ka	21
+处理器主频	chu li qi zhu pin	23
+纯平	chun ping	16
+大唐通信	da tang tong xin	56
+导航手机	dao hang shou ji	4
+德国电信	de guo dian xin	44
+第三方软件	di san fang ruan jian	2
+短信息	duan xin xi	29
+多普达	duo pu da	60
+翻新机	fan xin ji	32
+飞利浦	fei li pu	64
+分组数据	fen zu shu ju	25
+副摄像头	fu she xiang tou	14
+谷歌	gu ge	69
+海尔	hai er	59
+行货	hang huo	34
+和黄三	he huang san	45
+宏达	hong da	68
+红外接收	hong wai jie shou	20
+华立	hua li	55
+华为	hua wei	65
+金立	jin li	53
+京瓷	jing ci	67
+开放式手机操作系统	kai fang shi shou ji cao zuo xi tong	42
+康佳	kang jia	61
+酷派	ku pai	58
+蓝牙	lan ya	19
+蓝牙立体	lan ya li ti	18
+蓝牙立体耳机	lan ya li ti er ji	17
+联科	lian ke	52
+联想	lian xiang	75
+铃声	ling sheng	28
+明基	ming ji	76
+摩托罗拉	mo tuo luo la	78
+诺基亚	nuo ji ya	80
+诺基亚西门子	nuo ji ya xi men zi	41
+拍照手机	pai zhao shou ji	7
+苹果	ping guo	70
+萨基姆	sa ji mu	54
+塞班	sai ban	43
+三星	san xing	77
+闪光灯	shan guang deng	11
+上网	shang wang	24
+上网手机	shang wang shou ji	5
+视频	shi pin	30
+视频通话	shi pin tong hua	13
+手机牌照	shou ji pai zhao	8
+水货	shui huo	33
+斯达康	si da kang	71
+松下	song xia	51
+索尼爱立信	suo ni ai li xin	79
+卫星定位	wei xing ding wei	3
+沃达丰	wo da feng	50
+西门子	xi men zi	40
+夏普	xia pu	66
+夏新	xia xin	62
+线充	xian chong	36
+氙气灯	xian qi deng	10
+信息产业部	xin xi chan ye bu	9
+音乐手机	yin yue shou ji	6
+宇达电通	yu da dian tong	73
+原装	yuan zhuang	35
+运行内存	yun xing nei cun	22
+证书	zheng shu	1
+中国电信	zhong guo dian xin	46
+中国联通	zhong guo lian tong	48
+中国网通	zhong guo wang tong	47
+中国移动	zhong guo yi dong	49
+中兴	zhong xing	57
+主摄像头	zhu she xiang tou	15
+自拍镜	zi pai jing	12
+组装机	zu zhuang ji	31
+座充	zuo chong	37

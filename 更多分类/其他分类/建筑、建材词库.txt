@@ -1,0 +1,95 @@
+# 词库名称: 建筑、建材词库
+# 词库分类: 其他
+# 词库描述: 建筑、建材词库
+# 词条样例: 玻璃胶、幕墙胶、墙纸胶、原木、型材
+# 解析词数: 88
+# 解析异常: 0
+
+板材	ban cai	73
+办公锁	ban gong suo	35
+板岩	ban yan	23
+杯架	bei jia	10
+壁橱	bi chu	21
+闭门器	bi men qi	55
+别墅	bie shu	6
+玻璃胶	bo li jiao	78
+玻璃门	bo li men	60
+操作台	cao zuo tai	20
+插销	cha xiao	52
+厂房	chang fang	9
+窗轨	chuang gui	45
+窗帘杆	chuang lian gan	44
+窗锁	chuang suo	37
+磁卡锁	ci ka suo	33
+瓷砖胶	ci zhuan jiao	80
+大理石	da li shi	29
+地弹簧	di tan huang	47
+防盗门	fang dao men	62
+防滑砖	fang hua zhuan	83
+防锈漆	fang xiu qi	86
+肥皂架	fei zao jia	11
+复合窗	fu he chuang	56
+复合门	fu he men	61
+公寓	gong yu	8
+挂镜线	gua jing xian	69
+挂锁	gua suo	34
+合页	he ye	41
+护墙板	hu qiang ban	67
+花岗岩	hua gang yan	30
+滑轨	hua gui	49
+花洒	hua sa	14
+花园	hua yuan	7
+机械门锁	ji xie men suo	38
+家具锁	jia ju suo	36
+建材词库	jian cai ci ku	87
+建筑	jian zhu	88
+铰链	jiao lian	40
+金属窗	jin shu chuang	59
+金属胶	jin shu jiao	79
+金属门	jin shu men	64
+开门器	kai men qi	54
+拉手	la shou	42
+砾石	li shi	26
+卵石	luan shi	25
+马赛克	ma sai ke	85
+门窗挂钩	men chuang gua gou	53
+门夹	men jia	46
+门碰	men peng	51
+门吸	men xi	50
+密码锁	mi ma suo	31
+面砖胶	mian zhuan jiao	81
+牧场	mu chang	4
+木窗	mu chuang	58
+木门	mu men	66
+幕墙胶	mu qiang jiao	77
+耐磨砖	nai mo zhuan	82
+农场	nong chang	5
+片材	pian cai	70
+汽车锁	qi che suo	39
+墙面砖	qiang mian zhuan	84
+墙纸胶	qiang zhi jiao	76
+人造石	ren zao shi	24
+沙石	sha shi	27
+砂岩	sha yan	28
+山林	shan lin	3
+商铺	shang pu	2
+手纸架	shou zhi jia	13
+水槽	shui cao	19
+水龙头	shui long tou	15
+水嘴	shui zui	16
+塑钢窗	su gang chuang	57
+塑钢门	su gang men	65
+踢脚板	ti jiao ban	68
+铁钉	tie ding	43
+文化石	wen hua shi	22
+污物桶	wu wu tong	17
+洗涤槽	xi di cao	18
+线材	xian cai	71
+写字楼	xie zi lou	1
+型材	xing cai	72
+羊眼	yang yan	48
+原木	yuan mu	74
+置物架	zhi wu jia	12
+竹地板	zhu di ban	75
+自动门	zi dong men	63
+自行车锁	zi xing che suo	32

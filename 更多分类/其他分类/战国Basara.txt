@@ -1,0 +1,87 @@
+# 词库名称: 战国Basara
+# 词库分类: 其他
+# 词库描述: 战国Basara
+# 词条样例: 奥州笔头、伊达藤次郎政宗、片仓景纲、真田源二郎幸村、御馆样
+# 解析词数: 80
+# 解析异常: 0
+
+阿市	a shi	37
+阿松	a song	32
+奥州笔头	ao zhou bi tou	80
+北条氏政	bei tiao shi zheng	45
+本多高达	ben duo gao da	14
+本多忠胜	ben duo zhong sheng	15
+本愿寺显如	ben yuan si xian ru	7
+苍红	cang hong	5
+苍烈瞬躙	cang lie shun lin	60
+苍天疾驱	cang tian ji qu	67
+长曾我部元亲	chang ceng wo bu yuan qin	22
+长毛	chang mao	2
+春日	chun ri	26
+岛津义泓	dao jin yi hong	20
+德川家康	de chuan jia kang	12
+东照权现	dong zhao quan xian	13
+独眼龙	du yan long	76
+梵天丸	fan tian wan	77
+丰臣秀吉	feng chen xiu ji	61
+风魔小太郎	feng mo xiao tai lang	43
+宫本武藏	gong ben wu zang	9
+诡计智将	gui ji zhi jiang	25
+豪放磊落	hao fang lei luo	36
+红莲鬼	hong lian gui	68
+幻妖言惑	huan yao yan huo	38
+疾风翔恸	ji feng xiang tong	44
+今川义元	jin chuan yi yuan	41
+老成刚毅	lao cheng gang yi	46
+冷眼下瞰	leng yan xia kan	55
+缭乱无比	liao luan wu bi	53
+裂界武帝	lie jie wu di	62
+毛利元就	mao li yuan jiu	24
+明智光秀	ming zhi guang xiu	54
+南蛮我道	nan man wo dao	19
+宁宁	ning ning	58
+浓姬	nong ji	52
+片仓景纲	pian cang jing gang	73
+片仓小十郎	pian cang xiao shi lang	74
+破邪清真	po xie qing zhen	50
+浅井长政	qian jing chang zheng	39
+前田利家	qian tian li jia	35
+前田庆次	qian tian qing ci	30
+庆半	qing ban	1
+犬千代	quan qian dai	34
+仁吼义侠	ren hou yi xia	75
+萨比	sa bi	18
+森兰丸	sen lan wan	49
+上杉谦信	shang shan qian xin	28
+神速圣将	shen su sheng jiang	29
+桃色吐息	tao se tu xi	17
+天霸绝枪	tian ba jue qiang	72
+天惊动地	tian jing dong di	10
+天衣无缝	tian yi wu feng	23
+天真烂漫	tian zhen lan man	48
+武田信玄	wu tian xin xuan	64
+贤才瞬丽	xian cai shun li	33
+小十政	xiao shi zheng	3
+信财成皇	xin cai cheng huang	8
+信义不倒	xin yi bu dao	40
+虚张声势	xu zhang sheng shi	42
+绚丽豪壮	xuan li hao zhuang	31
+伊达藤次郎政宗	yi da teng ci lang zheng zong	78
+伊达政宗	yi da zheng zong	79
+一刀必杀	yi dao bi sha	21
+伊月	yi yue	47
+御弁丸	yu bian wan	69
+御馆样	yu guan yang	63
+猿飞佐助	yuan fei zuo zhu	66
+月下为君	yue xia wei jun	27
+斋藤归蝶	zhai teng gui die	51
+战国最强	zhan guo zui qiang	16
+战神霸王	zhan shen ba wang	65
+真田幸村	zhen tian xing cun	71
+真田源二郎幸村	zhen tian yuan er lang xing cun	70
+征天魔王	zheng tian mo wang	57
+政幸	zheng xing	4
+织田信长	zhi tian xin chang	56
+竹千代	zhu qian dai	11
+竹中半兵卫	zhu zhong ban bing wei	59
+佐幸	zuo xing	6

@@ -1,0 +1,58 @@
+# 词库名称: 网游-纸片人
+# 词库分类: 其它
+# 词库描述: 由日本gamepot公司开发的休闲FPS《paperman》(中文名：纸片人)已由空中网引入国内市场。以“萌”为主题的《纸片人》与以往的FPS游戏不同
+# 词条样例: 团队生存模式、卷轴防卫模式、聊天室、练习模式、幽灵墓场、染料吸取模式
+# 解析词数: 51
+# 解析异常: 0
+
+爆破任务	bao po ren wu	10
+爆破任务模式	bao po ren wu mo shi	48
+贝弗利山庄	bei fu li shan zhuang	30
+冲突地区	chong tu di qu	14
+大桥	da qiao	19
+大型农场	da xing nong chang	24
+地铁	di tie	36
+赌场	du chang	29
+锋枪	feng qiang	6
+个人生存	ge ren sheng cun	8
+个人生存模式	ge ren sheng cun mo shi	34
+工厂	gong chang	1
+工地	gong di	33
+古代城堡	gu dai cheng bao	28
+古代寺庙	gu dai si miao	25
+海盗船	hai dao chuan	31
+幻想空间	huan xiang kong jian	17
+机关枪	ji guan qiang	2
+机器人工厂	ji qi ren gong chang	22
+监狱	jian yu	32
+金字塔	jin zi ta	21
+京都	jing du	39
+狙击步枪	ju ji bu qiang	4
+卷轴防卫模式	juan zhou fang wei mo shi	46
+卷轴防御	juan zhou fang yu	7
+可选择的模式	ke xuan ze de mo shi	50
+矿井	kuang jing	16
+练习模式	lian xi mo shi	43
+练习模式旧城区	lian xi mo shi jiu cheng qu	41
+练习模式蘑菇工厂	lian xi mo shi mo gu gong chang	44
+聊天室	liao tian shi	45
+贫民窟	pin min ku	51
+染料吸取	ran liao xi qu	9
+染料吸取模式	ran liao xi qu mo shi	37
+日式酒吧	ri shi jiu ba	35
+散弹枪	san dan qiang	5
+涉谷	she gu	23
+太空船	tai kong chuan	26
+体育馆	ti yu guan	27
+突击步枪	tu ji bu qiang	3
+团队生存	tuan dui sheng cun	12
+团队生存模式	tuan dui sheng cun mo shi	47
+团队战术	tuan dui zhan shu	11
+团队战术模式	tuan dui zhan shu mo shi	49
+温泉	wen quan	13
+峡谷	xia gu	15
+下水道	xia shui dao	20
+新宿	xin su	38
+要塞	yao sai	40
+幽灵墓场	you ling mu chang	42
+纸莎草纸遗迹	zhi suo cao zhi yi ji	18

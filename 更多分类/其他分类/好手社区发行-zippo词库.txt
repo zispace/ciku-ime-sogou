@@ -1,0 +1,136 @@
+# 词库名称: 好手社区发行 - zippo 词库
+# 词库分类: 其它
+# 词库描述: www.haohand.com 好手社区发行词库 收录了zippo、双节棍、蝴蝶刀的一些常用词汇
+# 词条样例: 芝宝、棉芯、上盖、氧化、铰链、火轮
+# 解析词数: 129
+# 解析异常: 0
+
+冰面	bing mian	74
+彩绘	cai hui	105
+策马	ce ma	118
+侧鹰	ce ying	68
+超越	chao yue	18
+冲天	chong tian	4
+纯金花沙	chun jin hua sha	78
+纯金镜面	chun jin jing mian	82
+纯金拉丝	chun jin la si	80
+纯钛	chun tai	56
+纯铜	chun tong	129
+纯铜花沙	chun tong hua sha	92
+纯铜镜面	chun tong jing mian	94
+纯铜拉丝	chun tong la si	93
+纯银花沙	chun yin hua sha	84
+纯银镜面	chun yin jing mian	88
+纯银拉丝	chun yin la si	86
+大侧鹰	da ce ying	66
+打火轮	da huo lun	22
+打火轮铆钉	da huo lun mao ding	21
+底刻	di ke	124
+雕刻	diao ke	106
+顶针	ding zhen	109
+镀层	du ceng	114
+镀铬	du ge	108
+镀铬花沙	du ge hua sha	98
+镀铬镜面	du ge jing mian	100
+镀铬拉丝	du ge la si	99
+蹲姿	dun zi	119
+而龙吐珠	er long tu zhu	48
+复刻	fu ke	112
+复燃	fu ran	43
+盖帽	gai mao	3
+高飞	gao fei	19
+哈雷	ha lei	72
+哈雷侧鹰	ha lei ce ying	71
+哈雷大侧	ha lei da ce	65
+哈雷大侧鹰	ha lei da ce ying	69
+哈雷发动机	ha lei fa dong ji	63
+哈雷摩托	ha lei mo tuo	62
+哈雷小侧	ha lei xiao ce	64
+哈雷小侧鹰	ha lei xiao ce ying	70
+焊点	han dian	115
+黑冰	hei bing	111
+呼之则来	hu zhi ze lai	44
+花沙	hua sha	102
+花沙纯金	hua sha chun jin	77
+花沙纯铜	hua sha chun tong	89
+花沙纯银	hua sha chun yin	83
+花沙镀铬	hua sha du ge	95
+环游世界	huan you shi jie	2
+火龙卷	huo long juan	52
+火轮	huo lun	116
+火石	huo shi	125
+火石顶针	huo shi ding zhen	113
+火石管	huo shi guan	27
+火石弹簧	huo shi tan huang	25
+火速递	huo su di	51
+火之浴	huo zhi yu	53
+铰链	jiao lian	117
+铰链针	jiao lian zhen	23
+戒子火	jie zi huo	46
+筋斗	jin dou	6
+镜面	jing mian	101
+镜面纯金	jing mian chun jin	81
+镜面纯铜	jing mian chun tong	91
+镜面纯银	jing mian chun yin	87
+镜面镀铬	jing mian du ge	97
+盔甲	kui jia	73
+盔甲机	kui jia ji	128
+拉丝	la si	103
+拉丝纯金	la si chun jin	79
+拉丝纯铜	la si chun tong	90
+拉丝纯银	la si chun yin	85
+拉丝镀铬	la si du ge	96
+蓝冰	lan bing	76
+雷神之锤	lei shen zhi chui	40
+龙卷风	long juan feng	15
+龙抬头	long tai tou	16
+乱舞之爱	luan wu zhi ai	45
+轮回	lun hui	9
+螺丝	luo si	24
+骆驼	luo tuo	60
+棉垫	mian dian	26
+棉芯	mian xin	126
+棉芯孔眼	mian xin kong yan	35
+内胆	nei dan	30
+内管	nei guan	29
+牛头	niu tou	122
+牛头贴章	niu tou tie zhang	59
+潜龙	qian long	55
+千秋	qian qiu	54
+翘楚	qiao chu	8
+秋千	qiu qian	7
+上盖	shang gai	123
+神龙摆尾	shen long bai wei	49
+蚀刻	shi ke	107
+食指无限转	shi zhi wu xian zhuan	36
+守望	shou wang	50
+双飞	shuang fei	41
+水中月	shui zhong yue	13
+四叶草	si ye cao	58
+弹簧片	tan huang pian	31
+填漆	tian qi	104
+天使之翼	tian shi zhi yi	57
+凸轮	tu lun	33
+凸轮铆钉	tu lun mao ding	32
+凸轮弹片	tu lun tan pian	34
+推波助燃	tui bo zhu ran	17
+脱脂棉球	tuo zhi mian qiu	28
+万宝路	wan bao lu	61
+万机	wan ji	121
+无名英雄	wu ming ying xiong	47
+无所谓	wu suo wei	14
+五指转	wu zhi zhuan	20
+下盖	xia gai	110
+响指	xiang zhi	1
+小侧鹰	xiao ce ying	67
+氧化	yang hua	120
+一触即然	yi chu ji ran	10
+英伦玫瑰	ying lun mei gui	11
+欲火缠绵	yu huo chan mian	5
+掌心火	zhang xin huo	42
+正反手风车	zheng fan shou feng che	39
+正反手抛接	zheng fan shou pao jie	38
+正过来	zheng guo lai	12
+芝宝	zhi bao	127
+指尖抛接	zhi jian pao jie	37
+紫冰	zi bing	75

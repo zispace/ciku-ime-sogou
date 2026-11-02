@@ -1,0 +1,104 @@
+# 词库名称: 昊微光电公司产品词库
+# 词库分类: 其他
+# 词库描述: 昊微光电科技有限公司专用-姜傅强
+# 词条样例: 预磨机、无级、快速夹具、单盘、三速
+# 解析词数: 97
+# 解析异常: 0
+
+安装程序	an zhuang cheng xu	3
+白刚玉	bai gang yu	38
+半自动	ban zi dong	62
+报价单	bao jia dan	24
+便携式硬度计	bian xie shi ying du ji	59
+不锈钢	bu xiu gang	85
+产品	chan pin	9
+超级	chao ji	64
+成型	cheng xing	43
+传真	chuan zhen	19
+带胶	dai jiao	47
+单盘	dan pan	82
+单头	dan tou	90
+倒置	dao zhi	58
+低噪音	di zao yin	89
+电话	dian hua	20
+电玉粉	dian yu fen	36
+防水电机	fang shui dian ji	88
+分行	fen hang	14
+钢模套	gang mo tao	51
+光谱	guang pu	78
+合格证	he ge zheng	8
+合金工具钢	he jin gong ju gang	26
+加热器	jia re qi	50
+建设银行	jian she yin hang	15
+简易分析软件	jian yi fen xi ruan jian	6
+胶木粉	jiao mu fen	35
+金凤大厦	jin feng da sha	16
+金相	jin xiang	73
+金相砂纸	jin xiang sha zhi	41
+金相试样	jin xiang shi yang	97
+金相图像分析软件	jin xiang tu xiang fen xi ruan jian	7
+金相显微镜	jin xiang xian wei jing	68
+快速夹具	kuai su jia ju	84
+立式	li shi	75
+里氏硬度计	li shi ying du ji	60
+洛氏硬度计	luo shi ying du ji	61
+磨抛机	mo pao ji	93
+目镜	mu jing	53
+抛光布	pao guang bu	46
+抛光布呢	pao guang bu ne	44
+抛光机	pao guang ji	96
+抛光盘	pao guang pan	49
+抛光丝绒	pao guang si rong	45
+平凉路	ping liang lu	17
+切割机	qie ge ji	95
+球墨铸铁	qiu mo zhu tie	30
+人造金刚石	ren zao jin gang shi	31
+三速	san su	81
+砂带	sha dai	77
+砂轮片	sha lun pian	40
+上海昊微光电科技有限公司	shang hai hao wei guang dian ke ji you xian gong si	25
+上海市	shang hai shi	18
+摄像头	she xiang tou	5
+申领单	shen ling dan	23
+生物显微镜	sheng wu xian wei jing	69
+十字支架	shi zi zhi jia	70
+双盘	shuang pan	83
+双速	shuang su	79
+双头	shuang tou	91
+税号	shui hao	21
+水砂纸	shui sha zhi	42
+说明	shuo ming	2
+说明书	shuo ming shu	1
+四孔	si kong	56
+四速	si su	80
+台式	tai shi	76
+台式放大镜	tai shi fang da jing	71
+碳化硅	tan hua gui	39
+体视	ti shi	66
+体视显微镜	ti shi xian wei jing	67
+图像采集卡	tu xiang cai ji ka	4
+万能夹具	wan neng jia ju	52
+王盖克	wang gai ke	11
+无级	wu ji	87
+无级变速	wu ji bian su	86
+物镜	wu jing	54
+五孔	wu kong	55
+显微镜	xian wei jing	74
+显微硬度计	xian wei ying du ji	65
+镶嵌机	xiang qian ji	94
+研磨膏	yan mo gao	32
+岩相	yan xiang	37
+氧化铬	yang hua ge	33
+氧化铝	yang hua lv	34
+姚刚	yao gang	12
+姚仁忠	yao ren zhong	13
+硬质合金	ying zhi he jin	27
+预磨机	yu mo ji	92
+预磨盘	yu mo pan	48
+帐号	zhang hao	22
+照明放大镜	zhao ming fang da jing	72
+赵月英	zhao yue ying	10
+正置	zheng zhi	57
+轴承钢	zhou cheng gang	28
+铸铁	zhu tie	29
+准半自动	zhun ban zi dong	63

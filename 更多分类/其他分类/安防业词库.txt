@@ -1,0 +1,138 @@
+# 词库名称: 安防业词库
+# 词库分类: 其他
+# 词库描述: 为了提高打字速度而设
+# 词条样例: 光端机、红外灯、滤光片、照度
+# 解析词数: 131
+# 解析异常: 0
+
+板机	ban ji	126
+半球	ban qiu	129
+曝光	bao guang	41
+报警	bao jing	56
+报警系统	bao jing xi tong	55
+背光	bei guang	112
+背光补偿	bei guang bu chang	111
+背光可调	bei guang ke tiao	91
+波特率	bo te lv	115
+彩色红外	cai se hong wai	85
+彩色摄像机	cai se she xiang ji	26
+彩转黑	cai zhuan hei	124
+超强光	chao qiang guang	32
+陈列	chen lie	53
+城市	cheng shi	66
+触发	chu fa	96
+处理器	chu li qi	25
+存储	cun chu	48
+存储产品	cun chu chan pin	71
+单机	dan ji	47
+低线	di xian	121
+低照度	di zhao du	130
+电源	dian yuan	3
+电子变陪	dian zi bian pei	119
+电子快门	dian zi kuai men	7
+断电	duan dian	63
+断电记忆功能	duan dian ji yi gong neng	12
+端口	duan kou	69
+对比度	dui bi du	42
+对焦	dui jiao	19
+感红外	gan hong wai	102
+高标准	gao biao zhun	36
+高画质	gao hua zhi	29
+高速	gao su	76
+高速对焦	gao su dui jiao	18
+高速球	gao su qiu	128
+高线	gao xian	122
+高智能化	gao zhi neng hua	30
+功耗	gong hao	4
+工作电压	gong zuo dian ya	1
+工作状态	gong zuo zhuang tai	60
+故障	gu zhang	54
+光端机	guang duan ji	113
+光圈	guang quan	88
+光圈大小	guang quan da xiao	89
+光学变陪	guang xue bian pei	120
+黑白	hei bai	123
+黑白摄像机	hei bai she xiang ji	27
+红外灯	hong wai deng	114
+红外线	hong wai xian	107
+红外照射距离	hong wai zhao she ju li	82
+会议	hui yi	61
+会议系统	hui yi xi tong	24
+机芯	ji xin	22
+记忆	ji yi	62
+监控	jian kong	80
+监控中心	jian kong zhong xin	49
+接口	jie kou	75
+镜头	jing tou	6
+镜像	jing xiang	14
+镜像功能	jing xiang gong neng	13
+聚焦	ju jiao	108
+聚焦模式	ju jiao mo shi	93
+距离	ju li	83
+矩阵	ju zhen	21
+矩阵结构	ju zhen jie gou	38
+可调	ke tiao	90
+可选	ke xuan	105
+可选英文	ke xuan ying wen	77
+控制	kong zhi	15
+控制方式	kong zhi fang shi	33
+控制机制	kong zhi ji zhi	45
+控制器	kong zhi qi	50
+快门	kuai men	10
+快球	kuai qiu	20
+滤光片	lv guang pian	117
+面板	mian ban	65
+面板设置	mian ban she zhi	64
+模式	mo shi	92
+平安	ping an	67
+平安城市	ping an cheng shi	68
+屏幕	ping mu	57
+强光	qiang guang	17
+强光反转	qiang guang fan zhuan	16
+枪机	qiang ji	127
+全天候	quan tian hou	81
+全天候监控	quan tian hou jian kong	79
+全中文菜单	quan zhong wen cai dan	106
+日夜转换	ri ye zhuan huan	11
+锐度	rui du	97
+锐度可调	rui du ke tiao	98
+色彩还原	se cai huan yuan	31
+色温	se wen	39
+色序	se xu	37
+摄像机	she xiang ji	87
+视频	shi pin	72
+视频服务器	shi pin fu wu qi	73
+手动	shou dong	95
+手动快门	shou dong kuai men	9
+数据	shu ju	51
+数字处理器	shu zi chu li qi	28
+同步方式	tong bu fang shi	5
+图像	tu xiang	43
+网络	wang luo	70
+无缝	wu feng	35
+无缝链接	wu feng lian jie	34
+显示	xian shi	59
+显示器	xian shi qi	58
+协议	xie yi	116
+信噪比	xin zao bi	2
+一体化	yi ti hua	118
+一体化机芯	yi ti hua ji xin	23
+一体化摄像机	yi ti hua she xiang ji	86
+一体机	yi ti ji	125
+硬盘	ying pan	52
+英文	ying wen	104
+英文菜单	ying wen cai dan	103
+优化	you hua	46
+噪音	zao yin	44
+增益	zeng yi	99
+增益可调	zeng yi ke tiao	100
+照度	zhao du	131
+照射	zhao she	84
+中文菜单	zhong wen cai dan	78
+主机	zhu ji	74
+自动	zi dong	94
+自动曝光	zi dong bao guang	40
+自动快门	zi dong kuai men	8
+自动增益	zi dong zeng yi	101
+自动转换	zi dong zhuan huan	110
+最低照度	zui di zhao du	109

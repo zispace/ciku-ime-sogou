@@ -1,0 +1,82 @@
+# 词库名称: 网游-英雄之王
+# 词库分类: 其它
+# 词库描述: 《英雄之王》是09年一款回归传统RPG的网页游戏大作 更多《英雄之王》信息请浏览 http://xin.766.com/
+# 词条样例: 创伤之环、纯洁之光、恶魔契约、恶魔召唤、法力摧毁、法力再生
+# 解析词数: 75
+# 解析异常: 0
+
+爆发	bao fa	74
+暴击咆哮	bao ji pao xiao	75
+爆裂波	bao lie bo	73
+冰封术	bing feng shu	72
+操纵死亡	cao zong si wang	71
+虫群侵袭	chong qun qin xi	70
+重生	chong sheng	3
+创伤之环	chuang shang zhi huan	69
+纯洁之光	chun jie zhi guang	68
+挫折意志	cuo zhe yi zhi	67
+地震	di zhen	66
+毒标	du biao	65
+毒蜂群	du feng qun	64
+断罪	duan zui	63
+多重打击	duo chong da ji	62
+恶魔契约	e mo qi yue	61
+恶魔召唤	e mo zhao huan	60
+法力摧毁	fa li cui hui	59
+法力压制	fa li ya zhi	58
+法力再生	fa li zai sheng	57
+法力蒸发	fa li zheng fa	56
+法力之环	fa li zhi huan	55
+反射	fan she	54
+防御型态	fang yu xing tai	53
+防御之环	fang yu zhi huan	52
+防御专精	fang yu zhuan jing	51
+愤怒打击	fen nu da ji	50
+风之护符	feng zhi hu fu	49
+复仇意志	fu chou yi zhi	48
+黑暗愤怒	hei an fen nu	47
+尖刺之环	jian ci zhi huan	45
+坚韧守护	jian ren shou hu	46
+减速	jian su	44
+禁锢	jin gu	43
+精准之环	jing zhun zhi huan	42
+飓风幻影	ju feng huan ying	1
+觉醒之力	jue xing zhi li	41
+快速治疗	kuai su zhi liao	40
+狂暴打击	kuang bao da ji	39
+狂暴形态	kuang bao xing tai	38
+狂怒兽化	kuang nu shou hua	37
+流星冲击	liu xing chong ji	36
+魔法吸收	mo fa xi shou	35
+魔力加持	mo li jia chi	34
+凝血石肤	ning xue shi fu	33
+强效治疗	qiang xiao zhi liao	32
+闪避	shan bi	31
+闪电	shan dian	30
+闪电链锁	shan dian lian suo	29
+神秘气流	shen mi qi liu	28
+神速	shen su	27
+生命流逝	sheng ming liu shi	26
+生命压制	sheng ming ya zhi	25
+生命之雨	sheng ming zhi yu	24
+嗜魂旋风斩	shi hun xuan feng zhan	23
+噬尸蜘蛛	shi shi zhi zhu	22
+守卫者	shou wei zhe	21
+死之舞	si zhi wu	20
+天赐神力	tian ci shen li	19
+天罚	tian fa	18
+吸血之环	xi xue zhi huan	17
+吸血之爪	xi xue zhi zhao	16
+先祖之灵	xian zu zhi ling	15
+心灵祈祷	xin ling qi dao	14
+腥红巨人	xing hong ju ren	13
+血腥诅咒	xue xing zu zhou	12
+阳炎	yang yan	11
+野狼之魂	ye lang zhi hun	10
+野蛮印记	ye man yin ji	9
+抑制之环	yi zhi zhi huan	8
+战斗怒吼	zhan dou nu hou	7
+召唤奴仆	zhao huan nu pu	6
+致命一击	zhi ming yi ji	5
+重击	zhong ji	4
+自然协助	zi ran xie zhu	2

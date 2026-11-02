@@ -1,0 +1,155 @@
+# 词库名称: 网游-豪门富贵
+# 词库分类: 其它
+# 词库描述: 更多《网游-豪门富贵》信息请浏览 http://xin.766.com/
+# 词条样例: 财富排行、长沙、碧螺春、茶叶、八级绿水晶原石
+# 解析词数: 148
+# 解析异常: 0
+
+八宝粥	ba bao zhou	148
+八级蓝水晶原石	ba ji lan shui jing yuan shi	147
+八级绿水晶原石	ba ji lv shui jing yuan shi	146
+八级紫水晶原石	ba ji zi shui jing yuan shi	145
+八仙桌	ba xian zhuo	144
+白玉箫	bai yu xiao	143
+暴击	bao ji	141
+宝物	bao wu	142
+碧螺春	bi luo chun	140
+财富排行	cai fu pai hang	139
+彩云裳	cai yun shang	138
+茶场	cha chang	137
+茶叶	cha ye	136
+长安	chang an	135
+长沙	chang sha	134
+惩恶	cheng e	131
+称号	cheng hao	133
+成长值	cheng zhang zhi	132
+瓷器	ci qi	130
+大红袍	da hong pao	129
+等级	deng ji	128
+店铺	dian pu	127
+二级蓝水晶原石	er ji lan shui jing yuan shi	126
+二级绿水晶原石	er ji lv shui jing yuan shi	125
+二级紫水晶原石	er ji zi shui jing yuan shi	124
+反弹	fan tan	123
+防御	fang yu	122
+纺织场	fang zhi chang	121
+富贵毯	fu gui tan	120
+改名	gai ming	119
+干货	gan huo	118
+攻击	gong ji	115
+工匠坊	gong jiang fang	117
+工作	gong zuo	116
+观灯	guan deng	113
+官职	guan zhi	114
+广寒筝	guang han zheng	112
+桂花糕	gui hua gao	111
+护卫	hu wei	110
+花雕酒	hua diao jiu	109
+恢复	hui fu	108
+家将	jia jiang	107
+家将状态	jia jiang zhuang tai	106
+渐离筑	jian li zhu	105
+焦煤	jiao mei	104
+交州	jiao zhou	103
+金条	jin tiao	102
+精铁	jing tie	101
+蓝矿石	lan kuang shi	100
+蓝水晶	lan shui jing	99
+老白干	lao bai gan	98
+凉州	liang zhou	97
+玲珑箱	ling long xiang	96
+六级蓝水晶原石	liu ji lan shui jing yuan shi	94
+六级绿水晶原石	liu ji lv shui jing yuan shi	93
+六级紫水晶原石	liu ji zi shui jing yuan shi	92
+流云	liu yun	95
+龙凤被	long feng bei	91
+龙井茶	long jing cha	90
+洛阳	luo yang	87
+绿矿石	lv kuang shi	89
+绿水晶	lv shui jing	88
+棉花	mian hua	86
+磨坊	mo fang	85
+谋士	mou shi	84
+木材	mu cai	83
+南郭竽	nan guo yu	82
+南诏	nan zhao	81
+酿酒场	niang jiu chang	80
+酿酒坊	niang jiu fang	79
+盘龙笙	pan long sheng	78
+磐石	pan shi	77
+培养	pei yang	76
+飘香棕	piao xiang zong	75
+品茶	pin cha	74
+平安饼	ping an bing	73
+破甲	po jia	72
+破浪	po lang	71
+普洱茶	pu er cha	70
+七级蓝水晶原石	qi ji lan shui jing yuan shi	69
+七级绿水晶原石	qi ji lv shui jing yuan shi	68
+七级紫水晶原石	qi ji zi shui jing yuan shi	67
+千层酥	qian ceng su	66
+乾坤柜	qian kun gui	65
+强化	qiang hua	64
+荣辉	rong hui	63
+三级蓝水晶原石	san ji lan shui jing yuan shi	62
+三级绿水晶原石	san ji lv shui jing yuan shi	61
+三级紫水晶原石	san ji zi shui jing yuan shi	60
+赏花	shang hua	59
+神仙醉	shen xian zui	58
+侍从	shi cong	54
+诗会	shi hui	57
+食盐	shi yan	56
+世尊	shi zun	55
+水产	shui chan	53
+丝绸	si chou	52
+四方凳	si fang deng	51
+四级蓝水晶原石	si ji lan shui jing yuan shi	50
+四级绿水晶原石	si ji lv shui jing yuan shi	49
+四级紫水晶原石	si ji zi shui jing yuan shi	48
+太白酒	tai bai jiu	47
+太师椅	tai shi yi	46
+体力	ti li	45
+铁观音	tie guan yin	44
+土地	tu di	43
+五谷	wu gu	41
+五级蓝水晶原石	wu ji lan shui jing yuan shi	40
+五级绿水晶原石	wu ji lv shui jing yuan shi	39
+五级紫水晶原石	wu ji zi shui jing yuan shi	38
+乌龙茶	wu long cha	42
+下棋	xia qi	37
+潇湘笛	xiao xiang di	3
+逍遥床	xiao yao chuang	2
+姓名	xing ming	36
+雄黄酒	xiong huang jiu	35
+修炼	xiu lian	34
+炫疾	xuan ji	1
+血量	xue liang	33
+训练	xun lian	32
+燕京	yan jing	30
+衍流	yan liu	31
+宴请	yan qing	29
+扬州	yang zhou	28
+药材	yao cai	27
+一级蓝水晶原石	yi ji lan shui jing yuan shi	26
+一级绿水晶原石	yi ji lv shui jing yuan shi	25
+一级紫水晶原石	yi ji zi shui jing yuan shi	24
+益州	yi zhou	23
+玉石	yu shi	22
+鸳鸯枕	yuan yang zhen	21
+月宫幔	yue gong man	20
+云绛纱	yun jiang sha	19
+运输队	yun shu dui	18
+杂粮	za liang	17
+招募	zhao mu	16
+智慧	zhi hui	13
+芝麻糊	zhi ma hu	15
+织梦	zhi meng	14
+竹坊	zhu fang	11
+逐鹿	zhu lu	12
+竹子	zhu zi	10
+状元红	zhuang yuan hong	9
+紫矿石	zi kuang shi	8
+紫铭	zi ming	7
+紫水晶	zi shui jing	6
+作坊	zuo fang	5
+座驾	zuo jia	4

@@ -1,0 +1,80 @@
+# 词库名称: 刑罚词库
+# 词库分类: 其他
+# 词库描述: 刑罚词库
+# 词条样例: 私刑、绞刑、绞刑示众、乱石刑
+# 解析词数: 73
+# 解析异常: 0
+
+阿恩盖尔德	a en gai er de	17
+阿恩盖里	a en gai li	18
+阿斯米亚	a si mi ya	13
+报偿制度	bao chang zhi du	20
+贝壳放逐法	bei ke fang zhu fa	36
+脖圈	bo quan	50
+补偿荣誉	bu chang rong yu	12
+残废刑	can fei xing	48
+耻辱刑	chi ru xing	34
+笞刑示众	chi xing shi zhong	30
+丑辱刑	chou ru xing	33
+毒气刑	du qi xing	57
+毒水刑	du shui xing	59
+断头台	duan tou tai	6
+断肢刑	duan zhi xing	46
+反射刑	fan she xing	51
+纺织监禁	fang zhi jian jin	42
+放逐法外	fang zhu fa wai	37
+非刑	fei xing	3
+焚烧刑	fen shao xing	60
+哥罗天世那	ge luo tian shi na	14
+哈什尔	ha shen er	38
+和平金	he ping jin	25
+后世刑罚	hou shi xing fa	1
+换刑	huan xing	9
+悔罪服	hui zui fu	5
+教会罚金	jiao hui fa jin	26
+绞刑	jiao xing	63
+绞刑架	jiao xing jia	7
+绞刑示众	jiao xing shi zhong	62
+解死人	jie si ren	68
+劲手枷	jing shou jia	31
+锯挽	ju wan	69
+绝罚	jue fa	11
+卡法拉	ka fa la	8
+砍四块	kan si kuai	65
+酷刑监禁	ku xing jian jin	40
+苦役	ku yi	45
+劳役监禁	lao yi jian jin	43
+立誓守戒	li shi shou jie	10
+利息金	li xi jin	23
+凌辱刑	ling ru xing	32
+流放远岛刑	liu fang yuan dao xing	35
+乱石刑	luan shi xing	61
+皮发刑	pi fa xing	52
+浦罗达热与乌罗克	pu luo da re yu wu luo ke	15
+肉刑	rou xing	56
+闰刑	run xing	71
+身体刑	shen ti xing	47
+十字刑	shi zi xing	64
+首手刑	shou shou xing	53
+赎铜	shu tong	24
+赎刑与赔偿	shu xing yu pei chang	16
+赎罪金	shu zui jin	22
+赎罪券	shu zui quan	4
+私刑	si xing	58
+踏轮	ta lun	44
+通条烙刑	tong tiao lao xing	55
+维尔盖里	wei er gai li	19
+违誓罚金	wei shi fa jin	21
+象刑	xiang xing	66
+刑罚等级制	xing fa deng ji zhi	73
+刑外刑	xing wai xing	2
+血罚	xue fa	29
+血锾	xue huan	27
+血钱	xue qian	28
+淹椅刑	yan yi xing	49
+要塞监禁	yao sai jian jin	41
+预防监禁	yu fang jian jin	39
+狱门	yu men	67
+折磨刑	zhe mo xing	54
+磔刑	zhe xing	70
+正刑	zheng xing	72

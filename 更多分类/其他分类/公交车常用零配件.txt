@@ -1,0 +1,181 @@
+# 词库名称: 公交车常用零配件
+# 词库分类: 其他
+# 词库描述: 能直接输入的就不再编进去了
+# 词条样例: 引擎足胶垫、水道边盖、挺杆室、曲轴齿、起动爪
+# 解析词数: 174
+# 解析异常: 0
+
+半元键	ban yuan jian	124
+半轴螺丝	ban zhou luo si	103
+半轴锥垫	ban zhou zhui dian	102
+保护阀	bao hu fa	8
+报警器	bao jing qi	69
+变速叉	bian su cha	111
+变速叉轴	bian su cha zhou	110
+拨叉轴	bo cha zhou	21
+拨杆	bo gan	109
+波口肖	bo kou xiao	112
+波口销	bo kou xiao	113
+插片	cha pian	76
+齿鼓	chi gu	118
+齿毂	chi gu	119
+出油管	chu you guan	145
+传动杆	chuan dong gan	63
+从动齿	cong dong chi	68
+大泵	da beng	30
+大灯	da deng	44
+怠速	dai su	2
+档齿	dang chi	122
+挡灰盘	dang hui pan	85
+挡油	dang you	22
+导管	dao guan	153
+导块	dao kuai	12
+导向体	dao xiang ti	150
+灯框	deng kuang	42
+电源	dian yuan	55
+吊带	diao dai	40
+吊耳	diao er	9
+吊扶手	diao fu shou	38
+吊环	diao huan	39
+定子	ding zi	6
+二档齿	er dang chi	123
+二节齿	er jie chi	41
+防尘套	fang chen tao	64
+放水开关	fang shui kai guan	138
+防雾灯	fang wu deng	43
+飞轮齿环	fei lun chi huan	159
+飞轮壳	fei lun ke	158
+风板	feng ban	34
+风机	feng ji	1
+蜂鸣器	feng ming qi	56
+风扇皮带	feng shan pi dai	136
+风扇叶子	feng shan ye zi	137
+刮水	gua shui	4
+滚子	gun zi	115
+过渡轮	guo du lun	28
+过桥	guo qiao	79
+喊话器	han hua qi	5
+合页	he ye	33
+横拉杆	heng la gan	90
+后钢板	hou gang ban	99
+后轮壳	hou lun ke	87
+互锁块	hu suo kuai	13
+滑动叉	hua dong cha	117
+花键	hua jian	106
+缓冲块	huan chong kuai	95
+换气扇	huan qi shan	45
+活塞环	huo sai huan	173
+活塞销	huo sai xiao	174
+机滤芯	ji lv xin	147
+机油泵齿	ji you beng chi	148
+机油感应塞	ji you gan ying sai	70
+机油冷却器	ji you leng que qi	144
+加机油盖	jia ji you gai	26
+减速齿	jian su chi	125
+间歇器	jian xie qi	50
+角齿	jiao chi	75
+绞链	jiao lian	35
+接口垫	jie kou dian	127
+节温器	jie wen qi	133
+进排气支管	jin pai qi zhi guan	169
+进气门	jin qi men	157
+进油管	jin you guan	146
+卡箍	ka gu	24
+卡环	ka huan	130
+控制盒	kong zhi he	62
+拉杆	la gan	107
+里程表	li cheng biao	67
+离合器轴承	li he qi zhou cheng	135
+连动杆	lian dong gan	51
+连杆衬套	lian gan chen tao	166
+连杆螺栓	lian gan luo shuan	165
+连杆瓦	lian gan wa	167
+路牌	lu pai	49
+铆钉	mao ding	101
+迷你电视	mi ni dian shi	48
+内摆门	nei bai men	61
+内视镜	nei shi jing	36
+尼龙碗	ni long wan	89
+扭簧	niu huang	16
+扭震	niu zhen	161
+皮带盘	pi dai pan	162
+平衡器	ping heng qi	96
+起动爪	qi dong zhao	160
+气门导管	qi men dao guan	154
+气门帽	qi men mao	156
+气门锁块	qi men suo kuai	155
+气门芯	qi men xin	86
+气门座圈	qi men zuo quan	128
+前分泵	qian fen beng	84
+前钢板	qian gang ban	100
+前轮壳	qian lun ke	88
+球头销	qiu tou xiao	91
+曲轴齿	qu zhou chi	163
+曲轴瓦	qu zhou wa	129
+曲轴箱	qu zhou xiang	80
+全车线	quan che xian	54
+三档齿	san dang chi	120
+三角座	san jiao zuo	46
+散热器	san re qi	139
+刹车缸	sha che gang	82
+伸缩齿	shen suo chi	74
+十字节	shi zi jie	104
+手柄	shou bing	108
+手拨开关	shou bo kai guan	65
+手刹	shou sha	78
+双档	shuang dang	60
+水道边盖	shui dao bian gai	171
+水堵头	shui du tou	134
+水滤	shui lv	29
+水温感应塞	shui wen gan ying sai	71
+四档齿	si dang chi	116
+锁肖	suo xiao	93
+锁销	suo xiao	94
+踏板	ta ban	142
+挺杆	ting gan	151
+挺杆室	ting gan shi	168
+凸元	tu yuan	114
+凸缘	tu yuan	11
+突元	tu yuan	7
+凸元叉	tu yuan cha	105
+推杆	tui gan	152
+稳定杆	wen ding gan	97
+涡轮	wo lun	17
+五档齿	wu dang chi	126
+熄火	xi huo	20
+循环管	xun huan guan	140
+讯响器	xun xiang qi	57
+压板	ya ban	25
+压簧	ya huang	47
+液压管	ye ya guan	77
+仪表	yi biao	73
+一档齿	yi dang chi	121
+溢流阀	yi liu fa	15
+引擎足胶垫	yin qing zu jiao dian	172
+油杯	you bei	132
+油底壳垫	you di ke dian	149
+油门回位簧	you men hui wei huang	143
+油气	you qi	3
+雨刮臂	yu gua bi	53
+雨刮电机	yu gua dian ji	52
+宇通	yu tong	141
+涨紧轮	zhang jin lun	31
+真空管	zhen kong guan	131
+整流器	zheng liu qi	58
+正时齿轮室盖	zheng shi chi lun shi gai	170
+支臂	zhi bi	81
+制动灯	zhi dong deng	59
+止推垫	zhi tui dian	14
+止推片	zhi tui pian	10
+中冷器	zhong leng qi	19
+中网	zhong wang	32
+中心螺丝	zhong xin luo si	98
+主动齿	zhu dong chi	23
+贮气筒	zhu qi tong	83
+主肖	zhu xiao	92
+主轴瓦	zhu zhou wa	164
+转速表	zhuan su biao	66
+组合表	zu he biao	72
+组件	zu jian	18
+阻水圈	zu shui quan	27
+座椅	zuo yi	37

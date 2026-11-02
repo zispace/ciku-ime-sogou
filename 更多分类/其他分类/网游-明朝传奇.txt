@@ -1,0 +1,85 @@
+# 词库名称: 网游-明朝传奇
+# 词库分类: 其它
+# 词库描述: 更多《网游-明朝传奇》信息请浏览 http://xin.766.com/
+# 词条样例: 半月斩、穿云箭、弓箭手、化骨绵掌、还魂术、回风落雁
+# 解析词数: 78
+# 解析异常: 0
+
+半月斩	ban yue zhan	78
+爆裂箭	bao lie jian	77
+赤膊上阵	chi bo shang zhen	76
+冲锋	chong feng	75
+穿云箭	chuan yun jian	74
+摧心掌	cui xin zhang	73
+倒刺	dao ci	72
+地动山摇	di dong shan yao	71
+毒云术	du yun shu	70
+飞沙走石	fei sha zou shi	69
+风卷残云	feng juan can yun	68
+隔空点穴	ge kong dian xue	67
+弓箭手	gong jian shou	66
+鼓舞士气	gu wu shi qi	65
+护法	hu fa	64
+化骨绵掌	hua gu mian zhang	63
+还魂术	huan hun shu	62
+回风落雁	hui feng luo yan	61
+火药陷阱	huo yao xian jing	60
+技能名称	ji neng ming cheng	58
+急速射击	ji su she ji	59
+箭雨	jian yu	57
+金刚不坏身	jin gang bu huai shen	56
+金针度穴	jin zhen du xue	55
+金钟罩	jin zhong zhao	54
+荆棘陷阱	jing ji xian jing	53
+经脉贯通	jing mai guan tong	52
+狂暴诀	kuang bao jue	51
+雷霆咆哮	lei ting pao xiao	50
+雷霆斩	lei ting zhan	49
+疗伤	liao shang	48
+灵智大开	ling zhi da kai	47
+妙手回春	miao shou hui chun	46
+明察秋毫	ming cha qiu hao	45
+明军统领	ming jun tong ling	44
+内力抵抗	nei li di kang	43
+内力侵蚀	nei li qin shi	42
+排山倒海	pai shan dao hai	41
+劈空掌	pi kong zhang	40
+平江	ping jiang	39
+破甲	po jia	38
+鄱阳湖	po yang hu	2
+强身健体	qiang shen jian ti	37
+强生术	qiang sheng shu	36
+驱邪	qu xie	35
+伤害加深	shang hai jia shen	34
+神清气爽	shen qing qi shuang	33
+神行太保	shen xing tai bao	32
+嗜血	shi xue	30
+狮子吼	shi zi hou	31
+守护	shou hu	29
+顺劈斩	shun pi zhan	28
+撕裂箭	si lie jian	27
+讨伐敌营	tao fa di ying	26
+天罡挫骨	tian gang cuo gu	24
+天罡正气	tian gang zheng qi	23
+天女散花	tian nv san hua	25
+铁骨铮铮	tie gu zheng zheng	22
+同归于尽	tong gui yu jin	21
+铜皮铁骨	tong pi tie gu	20
+吸取内力	xi qu nei li	19
+侠客	xia ke	18
+逍遥步	xiao yao bu	1
+杏花岭	xing hua ling	17
+旋风斩	xuan feng zhan	16
+玄冥神掌	xuan ming shen zhang	15
+延年益寿	yan nian yi shou	14
+养生术	yang sheng shu	13
+移花接木	yi hua jie mu	11
+易经锻骨	yi jing duan gu	9
+医仙	yi xian	12
+移形换位	yi xing huan wei	10
+隐身	yin shen	8
+战士	zhan shi	7
+真气激荡	zhen qi ji dang	6
+追风箭	zhui feng jian	5
+追魂斩	zhui hun zhan	4
+诅咒	zu zhou	3

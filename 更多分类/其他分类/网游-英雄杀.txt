@@ -1,0 +1,120 @@
+# 词库名称: 网游-英雄杀
+# 词库分类: 其它
+# 词库描述: 英雄杀是腾讯游戏旗下又一款桌游卡牌类游戏 新游最前线 http://xin.766.com/
+# 词条样例: 武则天、英雄杀、陈胜臣、花木兰、项羽
+# 解析词数: 113
+# 解析异常: 0
+
+傲剑	ao jian	50
+霸王	ba wang	11
+霸王弓	ba wang gong	56
+褒姒	bao si	96
+变法	bian fa	15
+扁鹊	bian que	86
+兵仙	bing xian	54
+博浪锤	bo lang chui	77
+补刀	bu dao	52
+曹操	cao cao	103
+陈胜	chen sheng	17
+陈胜臣	chen sheng chen	102
+沉鱼	chen yu	34
+陈圆圆	chen yuan yuan	85
+楚楚	chu chu	44
+底力	di li	40
+蝶魂	die hun	14
+法家	fa jia	55
+反击	fan ji	49
+反贼	fan zei	71
+防御马	fang yu ma	64
+飞贼	fei zei	38
+烽火	feng huo	24
+烽火狼烟	feng huo lang yan	8
+复仇	fu chou	35
+釜底抽薪	fu di chou xin	4
+攻心	gong xin	23
+勾践	gou jian	108
+关羽	guan yu	94
+归隐	gui yin	26
+韩信	han xin	97
+红颜	hong yan	32
+红妆	hong zhuang	39
+虎符	hu fu	67
+画地为牢	hua di wei lao	74
+花木兰	hua mu lan	95
+回春	hui chun	33
+集权	ji quan	78
+奸雄	jian xiong	18
+借刀杀人	jie dao sha ren	76
+进攻马	jin gong ma	59
+锦囊牌	jin nang pai	62
+诀别	jue bie	28
+决斗	jue dou	65
+控局	kong ju	20
+狼牙棒	lang ya bang	58
+李逵	li kui	80
+李世民	li shi min	106
+李师师	li shi shi	84
+疗伤	liao shang	31
+刘邦	liu bang	110
+刘伯温	liu bo wen	99
+龙鳞刀	long lin dao	63
+芦叶枪	lu ye qiang	68
+鲁智深	lu zhi shen	81
+曼舞	man wu	41
+魅惑	mei huo	42
+迷离	mi li	53
+慕容	mu rong	104
+内奸	nei jian	69
+盘龙棍	pan long gun	60
+齐乐乐	qi le le	2
+骑射	qi she	13
+起义	qi yi	16
+迁都	qian du	21
+秦琼	qin qiong	91
+轻影	qing ying	45
+任桓之	ren huan zhi	83
+商鞅	shang yang	101
+舍身	she shen	19
+神偷	shen tou	37
+时迁	shi qian	82
+释权	shi quan	9
+手捧雷	shou peng lei	73
+疏财	shu cai	43
+宋江	song jiang	88
+探囊取物	tan nang qu wu	5
+澹台名	tan tai ming	92
+天狼	tian lang	51
+铁木真	tie mu zhen	111
+万箭齐发	wan jian qi fa	7
+五谷丰登	wu gu feng deng	79
+武将牌	wu jiang pai	6
+武穆	wu mu	25
+武松	wu song	89
+无懈可击	wu xie ke ji	75
+武则天	wu ze tian	105
+无中生有	wu zhong sheng you	1
+西施	xi shi	87
+侠胆	xia dan	36
+项羽	xiang yu	107
+休养生息	xiu yang sheng xi	22
+牙牙	ya ya	3
+杨延昭	yang yan zhao	93
+易装	yi zhuang	30
+隐忍	yin ren	10
+英雄杀	ying xiong sha	113
+嬴政	ying zheng	112
+玉步	yu bu	47
+鱼肠剑	yu chang jian	61
+虞姬	yu ji	100
+驭人	yu ren	12
+玉如意	yu ru yi	57
+岳飞	yue fei	98
+占卜	zhan bu	29
+赵飞燕	zhao fei yan	48
+赵飞燕民	zhao fei yan min	90
+赵匡胤	zhao kuang yin	109
+治愈	zhi yu	27
+忠臣	zhong chen	70
+主公	zhu gong	72
+装备牌	zhuang bei pai	66
+醉酒	zui jiu	46

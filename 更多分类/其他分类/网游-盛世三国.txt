@@ -1,0 +1,63 @@
+# 词库名称: 网游-盛世三国
+# 词库分类: 其它
+# 词库描述: 《盛世三国》是一款由 上海隐志网络科技有限公司发行，上海隐志网络科技有限公司自主研发的，以经典的三国题材为背景的大型2D写实类MMORPG 更多《盛世三国》信息请浏览 http://xin.766.com/
+# 词条样例: 破阵、坚守、乘胜追击、背水一战、投掷、运筹帷幄
+# 解析词数: 56
+# 解析异常: 0
+
+百步穿杨	bai bu chuan yang	11
+背水一战	bei shui yi zhan	45
+补给术	bu gei shu	27
+嘲骂术	chao ma shu	21
+乘胜追击	cheng sheng zhui ji	50
+冲锋	chong feng	49
+大喝	da he	54
+东风	dong feng	38
+毒咒	du zhou	25
+符印	fu yin	28
+鼓舞	gu wu	34
+合击	he ji	48
+横扫千军	heng sao qian jun	47
+轰雷陷阱	hong lei xian jing	3
+火攻	huo gong	42
+急行军	ji xing jun	7
+尖刺陷阱	jian ci xian jing	12
+坚守	jian shou	52
+箭术精通	jian shu jing tong	8
+箭塔	jian ta	9
+箭雨	jian yu	5
+将计就计	jiang ji jiu ji	29
+戒备	jie bei	46
+劫粮	jie liang	41
+借尸还魂	jie shi huan hun	26
+净体术	jing ti shu	17
+决胜千里	jue sheng qian li	33
+空城计	kong cheng ji	30
+苦肉计	ku rou ji	43
+连环计	lian huan ji	31
+连弩	lian nu	1
+烈火	lie huo	53
+破甲箭	po jia jian	13
+破阵	po zhen	55
+普渡慈航	pu du ci hang	19
+奇门遁甲	qi men dun jia	15
+强兵术	qiang bing shu	23
+锐利设计	rui li she ji	14
+声东击西	sheng dong ji xi	39
+十面埋伏	shi mian mai fu	2
+水途术	shui tu shu	24
+天道无极	tian dao wu ji	18
+投石器	tou shi qi	10
+投掷	tou zhi	44
+突击	tu ji	56
+伪装	wei zhuang	6
+修身养性	xiu shen yang xing	22
+业火	ye huo	36
+疑心	yi xin	35
+隐身	yin shen	16
+运筹帷幄	yun chou wei wo	40
+战术精通	zhan shu jing tong	37
+招魂术	zhao hun shu	20
+照明箭	zhao ming jian	4
+装备精通	zhuang bei jing tong	51
+走为上策	zou wei shang ce	32

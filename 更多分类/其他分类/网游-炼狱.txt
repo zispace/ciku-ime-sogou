@@ -1,0 +1,113 @@
+# 词库名称: 网游-炼狱
+# 词库分类: 其它
+# 词库描述: 《炼狱online》是由海之童耗时三年，投入千万资金自主研发的王牌网游作品，游戏各方面设定借鉴了经典2D动作游戏《暗黑破坏神》的精髓，并进行了全方位的深化。 更多《炼狱》信息请浏览 http://xin.766.com/
+# 词条样例: 残酷、惩罚、炽热、冲撞、刺伤、蹈火
+# 解析词数: 106
+# 解析异常: 0
+
+变异	bian yi	106
+冰雹	bing bao	105
+冰风	bing feng	104
+冰菱	bing ling	103
+冰霜系	bing shuang xi	102
+冰心	bing xin	101
+冰障	bing zhang	100
+冰锥	bing zhui	99
+残酷	can ku	98
+残阳峡谷	can yang xia gu	97
+彻骨	che gu	96
+惩罚	cheng fa	95
+炽热	chi re	94
+冲击	chong ji	93
+重生	chong sheng	2
+冲撞	chong zhuang	92
+仇恨	chou hen	91
+刺杀	ci sha	90
+刺伤	ci shang	89
+蹈火	dao huo	88
+电魂	dian hun	86
+点燃	dian ran	87
+电锁	dian suo	85
+毒爆	du bao	84
+毒咒	du zhou	83
+盾击	dun ji	82
+夺魂	duo hun	81
+恶魔深渊	e mo shen yuan	80
+反抗	fan kang	79
+反噬	fan shi	78
+飞渡	fei du	77
+飞刃	fei ren	76
+飞投	fei tou	75
+焚烧	fen shao	74
+奋战	fen zhan	73
+风雷	feng lei	72
+风斩	feng zhan	71
+复仇系	fu chou xi	70
+贯注	guan zhu	69
+鬼鬼	gui gui	68
+寒甲	han jia	67
+唤星	huan xing	66
+灰烬之海	hui jin zhi hai	65
+火焰系	huo yan xi	64
+火元素附体	huo yuan su fu ti	63
+技能名称	ji neng ming cheng	61
+激怒	ji nu	62
+坚盾	jian dun	60
+荆棘	jing ji	59
+警戒	jing jie	58
+飓风	ju feng	1
+狂暴系	kuang bao xi	57
+狂嚎	kuang hao	56
+狂雷	kuang lei	55
+盔甲掌握	kui jia zhang wo	54
+雷爆	lei bao	53
+雷击	lei ji	52
+烈火	lie huo	51
+灵敏	ling min	50
+流火	liu huo	49
+灭魂	mie hun	48
+魔法箭	mo fa jian	47
+魔魇系	mo yan xi	46
+劈砍	pi kan	45
+祈祷	qi dao	44
+气斩	qi zhan	43
+潜行	qian xing	42
+拳击	quan ji	40
+痊愈	quan yu	41
+燃魂	ran hun	39
+燃魔	ran mo	38
+闪电	shan dian	37
+闪电系	shan dian xi	36
+闪光	shan guang	35
+摄魂	she hun	34
+深潮废墟	shen chao fei xu	33
+深潮前哨	shen chao qian shao	32
+神恩	shen en	31
+神圣系	shen sheng xi	30
+神佑	shen you	29
+圣光	sheng guang	28
+圣洁	sheng jie	27
+试炼洞窟	shi lian dong ku	26
+守护系	shou hu xi	25
+霜冻	shuang dong	24
+碎甲	sui jia	23
+天谴	tian qian	22
+天使	tian shi	21
+投掷	tou zhi	20
+突刺	tu ci	19
+瘟疫	wen yi	18
+武器掌握	wu qi zhang wo	17
+吸血	xi xue	16
+邪击	xie ji	15
+玄冰宫殿	xuan bing gong dian	14
+血魔囚牢	xue mo qiu lao	13
+血凝	xue ning	12
+寻宝密境	xun bao mi jing	11
+压制	ya zhi	10
+炎爆	yan bao	9
+妖精	yao jing	8
+战神	zhan shen	7
+战士	zhan shi	6
+战体	zhan ti	5
+折磨	zhe mo	4
+重击	zhong ji	3

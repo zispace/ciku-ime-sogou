@@ -1,0 +1,77 @@
+# 词库名称: 星尘传说1
+# 词库分类: 其它
+# 词库描述: 有个人版的了想做个公共版的供大家修改添加
+# 词条样例: 细剑、炼铁刺剑、阔刃铸剑、护卫之剑、哨兵长剑、寒霜利刃
+# 解析词数: 70
+# 解析异常: 0
+
+扳手	ban shou	45
+被腐蚀的剃骨凶鱼	bei fu shi de ti gu xiong yu	32
+冰峰长剑	bing feng chang jian	55
+菜刀	cai dao	48
+长柄细剑	chang bing xi jian	30
+菖蒲扇	chang pu shan	44
+打折的旅行者短剑	da zhe de lv xing zhe duan jian	43
+断铁剑	duan tie jian	60
+法式面包	fa shi mian bao	47
+封印的黄昏长剑	feng yin de huang hun chang jian	16
+封印的黎明之曦	feng yin de li ming zhi xi	10
+封印的男爵轻剑	feng yin de nan jue qing jian	5
+封印的碎魂刺剑	feng yin de sui hun ci jian	21
+骨头棒子	gu tou bang zi	46
+寒霜利刃	han shuang li ren	57
+寒月军刀	han yue jun dao	39
+胡萝卜	hu luo bo	49
+护卫之剑	hu wei zhi jian	62
+黄昏长剑	huang hun chang jian	15
+极意	ji yi	52
+尖兵之剑	jian bing zhi jian	61
+见习战士剑	jian xi zhan shi jian	70
+精良的长柄细剑	jing liang de chang bing xi jian	29
+精良的寒月军刀	jing liang de han yue jun dao	37
+精良的黄昏长剑	jing liang de huang hun chang jian	14
+精良的黎明之曦	jing liang de li ming zhi xi	8
+精良的旅行者短剑	jing liang de lv xing zhe duan jian	42
+精良的男爵轻剑	jing liang de nan jue qing jian	3
+精良的圣灵之剑	jing liang de sheng ling zhi jian	33
+精良的圣女之剑	jing liang de sheng nv zhi jian	34
+精良的朔月军刀	jing liang de shuo yue jun dao	38
+精良的碎魂刺剑	jing liang de sui hun ci jian	19
+精良的微光利刃	jing liang de wei guang li ren	25
+凯莎妮练习之剑	kai sha ni lian xi zhi jian	27
+阔刃铸剑	kuo ren zhu jian	63
+利剑	li jian	67
+黎明之曦	li ming zhi xi	9
+炼铁刺剑	lian tie ci jian	64
+旅行者短剑	lv xing zhe duan jian	66
+秘境的男爵轻剑	mi jing de nan jue qing jian	1
+男爵轻剑	nan jue qing jian	4
+莎拉跃动之剑	sha la yue dong zhi jian	22
+哨兵长剑	shao bing chang jian	58
+圣灵之剑	sheng ling zhi jian	35
+守护者佩剑	shou hu zhe pei jian	59
+碎魂刺剑	sui hun ci jian	20
+剃骨凶鱼	ti gu xiong yu	69
+微光利刃	wei guang li ren	26
+无畏者之刃	wu wei zhe zhi ren	51
+细长剑	xi chang jian	65
+细剑	xi jian	68
+星尘的黄昏长剑	xing chen de huang hun chang jian	12
+星尘的黎明之曦	xing chen de li ming zhi xi	6
+星尘的碎魂刺剑	xing chen de sui hun ci jian	17
+钥匙	yao shi	50
+银闪	yin shan	11
+永冻之血	yong dong zhi xue	53
+优秀的长柄细剑	you xiu de chang bing xi jian	36
+优秀的黄昏长剑	you xiu de huang hun chang jian	13
+优秀的黎明之曦	you xiu de li ming zhi xi	7
+优秀的旅行者短剑	you xiu de lv xing zhe duan jian	41
+优秀的男爵轻剑	you xiu de nan jue qing jian	2
+优秀的碎魂刺剑	you xiu de sui hun ci jian	18
+优秀的微光利刃	you xiu de wei guang li ren	24
+赞多长剑	zan duo chang jian	54
+斩风剑	zhan feng jian	56
+装饰剑	zhuang shi jian	31
+卓越的长柄细剑	zhuo yue de chang bing xi jian	28
+卓越的旅行者短剑	zhuo yue de lv xing zhe duan jian	40
+卓越的微光利刃	zhuo yue de wei guang li ren	23

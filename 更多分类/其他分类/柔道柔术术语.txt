@@ -1,0 +1,161 @@
+# 词库名称: 柔道柔术术语
+# 词库分类: 其它
+# 词库描述: 献给每一个柔术柔道爱好者。献给中国巴西柔术网。
+# 词条样例: 柔道、巴西柔术、当身技、降服技、绞杀技、一本背负投
+# 解析词数: 154
+# 解析异常: 0
+
+巴投	ba tou	107
+巴西柔术	ba xi rou shu	152
+半防守	ban fang shou	74
+抱单腿摔	bao dan tui shuai	101
+抱双腿摔	bao shuang tui shuai	100
+抱腿摔	bao tui shuai	102
+背后控制	bei hou kong zhi	67
+背控	bei kong	65
+崩袈裟固	beng jia sha gu	89
+并十字绞	bing shi zi jiao	9
+侧控	ce kong	66
+侧骑乘式	ce qi cheng shi	70
+侧骑乘位	ce qi cheng wei	69
+侧桥	ce qiao	31
+侧向控制	ce xiang kong zhi	68
+侧向起桥	ce xiang qi qiao	33
+大背负落	da bei fu luo	11
+大内刈	da nei yi	128
+大外落	da wai luo	3
+大外刈	da wai yi	129
+大腰	da yao	118
+单肩起桥	dan jian qi qiao	32
+单手过肩摔	dan shou guo jian shuai	136
+单手裸绞	dan shou luo jiao	45
+当身技	dang shen ji	148
+道服绞	dao fu jiao	47
+道衣柔术	dao yi rou shu	14
+德拉西瓦式防守	de la xi wa shi fang shou	75
+吊进腰	diao jin yao	22
+断头台	duan tou tai	54
+反三角绞	fan san jiao jiao	53
+飞身	fei shen	94
+飞身三角绞	fei shen san jiao jiao	95
+飞身十字固	fei shen shi zi gu	96
+飞身降伏	fei shen xiang fu	93
+飞身降伏技	fei shen xiang fu ji	92
+封闭式防守	feng bi shi fang shou	85
+浮固	fu gu	91
+浮落	fu luo	130
+刚烈绞	gang lie jiao	13
+固技	gu ji	144
+谷落	gu luo	99
+古柔术	gu rou shu	151
+关节技	guan jie ji	142
+龟缩防守	gui suo fang shou	78
+龟缩式防守	gui suo shi fang shou	80
+裹袈裟固	guo jia sha gu	6
+裹投	guo tou	21
+过腿	guo tui	18
+横车	heng che	5
+横分	heng fen	2
+横舍身技	heng she shen ji	122
+横四方固	heng si fang gu	86
+后袈裟固	hou jia sha gu	8
+后受身	hou shou shen	28
+后腰	hou yao	116
+蝴蝶式防守	hu die shi fang shou	64
+花式扫	hua shi sao	20
+夹背袈裟固	jia bei jia sha gu	7
+袈裟固	jia sha gu	90
+肩车	jian che	133
+剪刀扫	jian dao sao	19
+肩固	jian gu	56
+绞技	jiao ji	140
+绞杀技	jiao sha ji	141
+开放式防守	kai fang shi fang shou	83
+空气投	kong qi tou	110
+立技	li ji	150
+联络技	lian luo ji	17
+流线绞	liu xian jiao	57
+裸绞	luo jiao	46
+蟒蛇绞	mang she jiao	58
+木村锁	mu cun suo	44
+南北固	nan bei gu	63
+内股	nei gu	121
+逆防守	ni fang shou	76
+逆式防守	ni shi fang shou	77
+逆十字绞	ni shi zi jiao	51
+拍地后滚翻	pai di hou gun fan	25
+片羽绞	pian yu jiao	49
+普通开放式防守	pu tong kai fang shi fang shou	84
+骑乘式	qi cheng shi	72
+骑乘位	qi cheng wei	71
+气绞	qi jiao	138
+起桥	qi qiao	34
+前滚翻拍地	qian gun fan pai di	26
+前受身	qian shou shen	29
+寝技	qin ji	149
+球车	qiu che	105
+柔道	rou dao	154
+柔术	rou shu	153
+三角固	san jiao gu	62
+三角绞	san jiao jiao	59
+扫吊进腰	sao diao jin yao	23
+扫吊进足	sao diao jin zu	119
+扫技	sao ji	125
+扫腰	sao yao	117
+山岚	shan lan	106
+上四方固	shang si fang gu	87
+上位	shang wei	132
+舍身技	she shen ji	124
+深入型半防守	shen ru xing ban fang shou	73
+十字固	shi zi gu	61
+十字绞	shi zi jiao	52
+手臂三角绞	shou bi san jiao jiao	55
+手技	shou ji	147
+受身	shou shen	27
+双手负肩摔	shuang shou fu jian shuai	135
+双手刈	shuang shou yi	103
+四方固	si fang gu	88
+送襟绞	song jin jiao	50
+体落	ti luo	134
+天狗摔	tian gou shuai	109
+跳卷进	tiao juan jin	98
+跳腰	tiao yao	114
+腿部木村锁	tui bu mu cun suo	36
+腿木村锁	tui mu cun suo	37
+外卷进	wai juan jin	97
+腕挫十字固	wan cuo shi zi gu	60
+腕固	wan gu	35
+腕缄	wan jian	43
+无道衣柔术	wu dao yi rou shu	16
+乌龟式防守	wu gui shi fang shou	79
+下位	xia wei	131
+虾行	xia xing	30
+降服技	xiang fu ji	143
+橡皮式防守	xiang pi shi fang shou	82
+小内刈	xiao nei yi	126
+小外挂	xiao wai gua	4
+小外刈	xiao wai yi	127
+蟹钳	xie qian	10
+蝎尾固	xie wei gu	12
+袖车	xiu che	104
+旋转十字绞	xuan zhuan shi zi jiao	48
+血绞	xue jiao	139
+燕返	yan fan	1
+腰车	yao che	113
+腰技	yao ji	145
+一本背负投	yi ben bei fu tou	137
+移腰	yi yao	115
+引进返	yin jin fan	108
+有道衣柔术	you dao yi rou shu	15
+隅返	yu fan	111
+隅落	yu luo	112
+真舍身技	zhen she shen ji	123
+支吊进腰	zhi diao jin yao	24
+支吊进足	zhi diao jin zu	120
+趾固	zhi gu	39
+趾锁	zhi suo	38
+直腿踝固	zhi tui huai gu	41
+足跟勾	zu gen gou	40
+足固	zu gu	42
+足技	zu ji	146
+坐式防守	zuo shi fang shou	81

@@ -1,0 +1,124 @@
+# 词库名称: 国历节日日期
+# 词库分类: 其他
+# 词库描述: 百个日期国历节日
+# 词条样例: 植树节、学雷锋纪念日、国际气象节、世界气象日
+# 解析词数: 117
+# 解析异常: 0
+
+澳门回归纪念	ao men hui gui ji nian	5
+巴勒斯坦国土日	ba le si tan guo tu ri	96
+白手杖节	bai shou zhang jie	32
+碘缺乏病防治日	dian que fa bing fang zhi ri	85
+防治荒漠化和干旱日	fang zhi huang mo hua he gan han ri	73
+非洲妇女日	fei zhou fu nv ri	63
+妇女节	fu nv jie	110
+国际爱牙日	guo ji ai ya ri	52
+国际奥林匹克日	guo ji ao lin pi ke ri	72
+国际博物馆日	guo ji bo wu guan ri	80
+国际臭氧层保护日	guo ji chou yang ceng bao hu ri	54
+国际大学生节	guo ji da xue sheng jie	19
+国际电信日	guo ji dian xin ri	81
+国际儿童电视日	guo ji er tong dian shi ri	10
+国际儿童节	guo ji er tong jie	76
+国际海豹日	guo ji hai bao ri	113
+国际航海日	guo ji hang hai ri	104
+国际和平与民主自由斗争日	guo ji he ping yu min zhu zi you dou zheng ri	45
+国际护士节	guo ji hu shi jie	83
+国际家庭日	guo ji jia ting ri	82
+国际教师节	guo ji jiao shi jie	35
+国际禁毒日	guo ji jin du ri	70
+国际警察日	guo ji jing cha ri	107
+国际经济和社会发展志愿人员日	guo ji jing ji he she hui fa zhan zhi yuan ren yuan ri	11
+国际科学与和平周	guo ji ke xue yu he ping zhou	22
+国际篮球日	guo ji lan qiu ri	4
+国际老人节	guo ji lao ren jie	47
+国际盲人节	guo ji mang ren jie	33
+国际牛奶日	guo ji niu nai ri	78
+国际气象节	guo ji qi xiang jie	115
+国际扫盲日	guo ji sao mang ri	59
+国际声援巴勒斯坦人民国际日	guo ji sheng yuan ba le si tan ren min guo ji ri	14
+国际体育记者日	guo ji ti yu ji zhe ri	66
+国际新闻工作者日	guo ji xin wen gong zuo zhe ri	58
+国庆节	guo qing jie	49
+国庆节假日	guo qing jie jia ri	46
+建军节	jian jun jie	62
+九一八事变纪念日	jiu yi ba shi bian ji nian ri	53
+抗日战争纪念日	kang ri zhan zheng ji nian ri	65
+抗日战争胜利纪念	kang ri zhan zheng sheng li ji nian	60
+孔子诞辰	kong zi dan chen	50
+劳动节	lao dong jie	87
+老人节	lao ren jie	43
+联合国日	lian he guo ri	28
+毛泽东诞辰纪念	mao ze dong dan chen ji nian	1
+毛泽东逝世纪念	mao ze dong shi shi ji nian	57
+南京大屠杀年纪念日	nan jing da tu sha nian ji nian ri	6
+平安夜	ping an ye	3
+清明节	qing ming jie	92
+青年节	qing nian jie	86
+情人节	qing ren jie	114
+全国爱耳日	quan guo ai er ri	112
+全国爱国卫生运动月	quan guo ai guo wei sheng yun dong yue	94
+全国爱眼日	quan guo ai yan ri	74
+全国高血压日	quan guo gao xue ya ri	42
+全国土地日	quan guo tu di ri	71
+全国消防安全宣传教育日	quan guo xiao fang an quan xuan chuan jiao yu ri	24
+全国学生营养日	quan guo xue sheng ying yang ri	79
+全国中小学生安全教育日	quan guo zhong xiao xue sheng an quan jiao yu ri	97
+圣诞节	sheng dan jie	2
+世界艾滋病日	shi jie ai zi bing ri	13
+世界保健日	shi jie bao jian ri	36
+世界标准日	shi jie biao zhun ri	34
+世界残疾人日	shi jie can ji ren ri	12
+世界传统医药日	shi jie chuan tong yi yao ri	29
+世界地球日	shi jie di qiu ri	90
+世界电视日	shi jie dian shi ri	15
+世界动物日	shi jie dong wu ri	44
+世界儿歌日	shi jie er ge ri	101
+世界防治结核病日	shi jie fang zhi jie he bing ri	98
+世界红十字日	shi jie hong shi zi ri	84
+世界环境保护日	shi jie huan jing bao hu ri	75
+世界建筑日	shi jie jian zhu ri	67
+世界精神卫生日	shi jie jing shen wei sheng ri	37
+世界粮食日	shi jie liang shi ri	31
+世界旅游日	shi jie lv you ri	51
+世界气象日	shi jie qi xiang ri	99
+世界勤俭日	shi jie qin jian ri	27
+世界清洁地球日	shi jie qing jie di qiu ri	55
+世界青年节	shi jie qing nian jie	23
+世界人口日	shi jie ren kou ri	64
+世界人权日	shi jie ren quan ri	8
+世界森林日	shi jie sen lin ri	103
+世界湿地日	shi jie shi di ri	116
+世界视觉日	shi jie shi jue ri	41
+世界水日	shi jie shui ri	100
+世界糖尿病日	shi jie tang niao bing ri	20
+世界图书和版权日	shi jie tu shu he ban quan ri	89
+世界卫生日	shi jie wei sheng ri	91
+世界无烟日	shi jie wu yan ri	77
+世界消除贫困日	shi jie xiao chu pin kun ri	30
+世界学生节	shi jie xue sheng jie	18
+世界音乐日	shi jie yin yue ri	48
+世界邮政日	shi jie you zheng ri	40
+世界足球日	shi jie zu qiu ri	9
+十月社会主义革命纪念日	shi yue she hui zhu yi ge ming ji nian ri	26
+税收宣传月	shui shou xuan chuan yue	93
+孙中山诞辰纪念日	sun zhong shan dan chen ji nian ri	21
+孙中山逝世纪念日	sun zhong shan shi shi ji nian ri	108
+万国邮联日	wan guo you lian ri	39
+西安事变纪念日	xi an shi bian ji nian ri	7
+香港回归纪念日	xiang gang hui gui ji nian ri	69
+消除种族歧视国际日	xiao chu zhong zu qi shi guo ji ri	102
+消费者权益日	xiao fei zhe quan yi ri	106
+辛亥革命纪念日	xin hai ge ming ji nian ri	38
+学雷锋纪念日	xue lei feng ji nian ri	111
+亚非新闻工作者日	ya fei xin wen gong zuo zhe ri	88
+彝族年	yi zu nian	17
+彝族年世界问候日	yi zu nian shi jie wen hou ri	16
+愚人节	yu ren jie	95
+元旦节	yuan dan jie	117
+植树节	zhi shu jie	109
+中共诞辰	zhong gong dan chen	68
+中国国医节	zhong guo guo yi jie	105
+中国记者日	zhong guo ji zhe ri	25
+中国教师节	zhong guo jiao shi jie	56
+中国男子节	zhong guo nan zi jie	61

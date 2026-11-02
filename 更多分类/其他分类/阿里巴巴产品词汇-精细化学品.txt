@@ -1,0 +1,293 @@
+# 词库名称: 阿里巴巴产品词汇－精细化学品
+# 词库分类: 其他
+# 词库描述: 该细胞词库由广州网亿网络科技有限公司自行整理，欢迎使用。关键词用途广泛，配合专门软件，即可用于数据采集等......
+# 词条样例: 化妆水、眼霜、防晒油、洗手液、护手霜、发油
+# 解析词数: 286
+# 解析异常: 0
+
+表面活性剂	biao mian huo xing ji	123
+玻璃油墨	bo li you mo	138
+彩妆化学品	cai zhuang hua xue pin	259
+抄纸助剂	chao zhi zhu ji	74
+除草剂	chu cao ji	209
+除草剂混剂	chu cao ji hun ji	202
+厨房清洁剂	chu fang qing jie ji	233
+除味剂	chu wei ji	67
+畜用药	chu yong yao	190
+船舶涂料	chuan bo tu liao	145
+唇膏	chun gao	256
+催干剂	cui gan ji	66
+催化剂	cui hua ji	130
+催化剂和助剂	cui hua ji he zhu ji	131
+催化剂用载体	cui hua ji yong zai ti	128
+氮肥	dan fei	193
+地板蜡	di ban la	213
+电子工业用助剂	dian zi gong ye yong zhu ji	55
+定型水	ding xing shui	266
+动物胶	dong wu jiao	187
+动物香料	dong wu xiang liao	16
+儿童护肤品	er tong hu fu pin	273
+发泡剂	fa pao ji	106
+发油	fa you	268
+防腐剂	fang fu ji	38
+防霉剂	fang mei ji	102
+防晒油	fang shai you	277
+防雾剂	fang wu ji	97
+芳香除臭化学品	fang xiang chu chou hua xue pin	245
+纺织染整助剂	fang zhi ran zheng zhu ji	84
+防蛀用品	fang zhu yong pin	223
+废催化剂	fei cui hua ji	1
+非离子表面活性剂	fei li zi biao mian huo xing ji	119
+痱子粉	fei zi fen	272
+粉底	fen di	258
+分散染料	fen san ran liao	173
+分析试剂	fen xi shi ji	25
+丰胸化学品	feng xiong hua xue pin	219
+复合肥料	fu he fei liao	192
+复合型胶粘剂	fu he xing jiao zhan ji	180
+铬黄	ge huang	160
+工业用清洗剂	gong ye yong qing xi ji	15
+光稳定剂	guang wen ding ji	104
+硅氟特种表面活性剂	gui fu te zhong biao mian huo xing ji	118
+硅胶	gui jiao	114
+合成材料抗氧化剂	he cheng cai liao kang yang hua ji	105
+合成材料用催化剂	he cheng cai liao yong cui hua ji	124
+合成材料助剂	he cheng cai liao zhu ji	110
+合成材料阻燃剂	he cheng cai liao zu ran ji	96
+合成胶粘剂	he cheng jiao zhan ji	182
+合成橡胶型胶粘剂	he cheng xiang jiao xing jiao zhan ji	179
+合成香料	he cheng xiang liao	20
+护发素	hu fa su	267
+护肤膏霜	hu fu gao shuang	279
+护肤乳液	hu fu ru ye	278
+护色剂	hu se ji	41
+护手霜	hu shou shuang	274
+化肥	hua fei	197
+花露水	hua lu shui	240
+化学试剂	hua xue shi ji	29
+化妆水	hua zhuang shui	282
+缓蚀剂	huan shi ji	58
+还原染料	huan yuan ran liao	168
+还原颜料	huan yuan yan liao	151
+火柴	huo chai	214
+活性染料	huo xing ran liao	172
+活性炭	huo xing tan	115
+钾肥	jia fei	195
+家居清洗用品	jia ju qing xi yong pin	238
+加脂剂	jia zhi ji	87
+碱性染料	jian xing ran liao	171
+建筑涂料	jian zhu tu liao	147
+胶粘剂	jiao zhan ji	189
+睫毛膏	jie mao gao	253
+浸灰剂	jin hui ji	91
+金属加工助剂	jin shu jia gong zhu ji	54
+金属络合染料	jin shu luo he ran liao	167
+金属涂料	jin shu tu liao	142
+浸水助剂	jin shui zhu ji	93
+浸酸剂	jin suan ji	89
+净水絮凝剂	jing shui xu ning ji	62
+精细化工项目合作	jing xi hua gong xiang mu he zuo	2
+精细化学品代理	jing xi hua xue pin dai li	3
+净洗剂	jing xi ji	83
+抗冲击剂	kang chong ji ji	99
+抗氧化剂	kang yang hua ji	44
+空气清新剂	kong qi qing xin ji	244
+口腔清爽剂	kou qiang qing shuang ji	247
+口腔用化学品	kou qiang yong hua xue pin	250
+库存化工助剂	ku cun hua gong zhu ji	10
+库存精细化学品	ku cun jing xi hua xue pin	12
+库存农用化学品	ku cun nong yong hua xue pin	5
+库存染料	ku cun ran liao	8
+库存日用化学品	ku cun ri yong hua xue pin	11
+库存涂料	ku cun tu liao	9
+库存颜料	ku cun yan liao	7
+库存油墨	ku cun you mo	6
+矿物胶	kuang wu jiao	185
+矿物吸附剂	kuang wu xi fu ji	112
+立德粉	li de fen	162
+两性离子表面活性剂	liang xing li zi biao mian huo xing ji	120
+磷肥	lin fei	196
+硫化剂	liu hua ji	109
+硫化染料	liu hua ran liao	169
+流平剂	liu ping ji	65
+毛发用化学品	mao fa yong hua xue pin	270
+眉笔	mei bi	252
+酶制剂	mei zhi ji	40
+面膜	mian mo	281
+木器涂料	mu qi tu liao	144
+沐浴液	mu yu ye	284
+农药原药	nong yao yuan yao	210
+农药制剂	nong yao zhi ji	203
+农用化学品	nong yong hua xue pin	211
+偶氮颜料	ou dan yan liao	154
+偶联剂	ou lian ji	100
+泡丝剂	pao si ji	81
+皮肤用化学品	pi fu yong hua xue pin	285
+皮革化学品	pi ge hua xue pin	94
+漂白剂	piao bai ji	43
+汽车涂料	qi che tu liao	146
+其他表面活性剂	qi ta biao mian huo xing ji	117
+其他彩妆化学品	qi ta cai zhuang hua xue pin	251
+其他催化剂	qi ta cui hua ji	127
+其他芳香除臭化学品	qi ta fang xiang chu chou hua xue pin	239
+其他纺织染整助剂	qi ta fang zhi ran zheng zhu ji	77
+其他合成材料助剂	qi ta he cheng cai liao zhu ji	95
+其他合成胶粘剂	qi ta he cheng jiao zhan ji	178
+其他化肥	qi ta hua fei	194
+其他化学试剂	qi ta hua xue shi ji	24
+其他家居清洗用品	qi ta jia ju qing xi yong pin	228
+其他口腔用化学品	qi ta kou qiang yong hua xue pin	246
+其他库存精细化学品	qi ta ku cun jing xi hua xue pin	4
+其他类型日用化学品	qi ta lei xing ri yong hua xue pin	212
+其他毛发用化学品	qi ta mao fa yong hua xue pin	260
+其他农药原药	qi ta nong yao yuan yao	206
+其他农药制剂	qi ta nong yao zhi ji	198
+其他皮肤用化学品	qi ta pi fu yong hua xue pin	271
+其他皮革化学品	qi ta pi ge hua xue pin	85
+其他驱虫灭害化学品	qi ta qu chong mie hai hua xue pin	221
+其他染料	qi ta ran liao	165
+其他日用化学品	qi ta ri yong hua xue pin	218
+其他食品添加剂	qi ta shi pin tian jia ji	36
+其他水处理化学品	qi ta shui chu li hua xue pin	56
+其他饲料添加剂	qi ta si liao tian jia ji	30
+其他添加剂	qi ta tian jia ji	50
+其他天然胶粘剂	qi ta tian ran jiao zhan ji	184
+其他涂料	qi ta tu liao	140
+其他涂料助剂	qi ta tu liao zhu ji	64
+其他无机颜料	qi ta wu ji yan liao	156
+其他吸附剂	qi ta xi fu ji	111
+其他香料	qi ta xiang liao	17
+其他有机颜料	qi ta you ji yan liao	150
+其他油墨	qi ta you mo	132
+其他造纸化学品	qi ta zao zhi hua xue pin	71
+其他助剂	qi ta zhu ji	48
+铅白	qian bai	161
+驱虫灭害化学品	qu chong mie hai hua xue pin	227
+祛臭液	qu chou ye	276
+驱蚊用品	qu wen yong pin	226
+驱蝇用品	qu ying yong pin	225
+群青	qun qing	157
+染发剂	ran fa ji	263
+染料	ran liao	176
+染料和颜料	ran liao he yan liao	177
+燃料油添加剂	ran liao you tian jia ji	52
+热稳定剂	re wen ding ji	103
+日用化学品	ri yong hua xue pin	286
+日用香精	ri yong xiang jing	18
+鞣剂	rou ji	88
+柔软剂	rou ruan ji	79
+软化剂	ruan hua ji	107
+润滑油添加剂	run hua you tian jia ji	51
+润湿剂	run shi ji	68
+色淀	se dian	153
+杀虫	sha chong	200
+杀虫剂	sha chong ji	207
+杀菌剂	sha jun ji	208
+杀菌剂混剂	sha jun ji hun ji	201
+杀菌灭藻剂	sha jun mie zao ji	61
+杀螨混剂	sha man hun ji	199
+杀螨剂	sha man ji	205
+杀鼠剂	sha shu ji	204
+杀鼠用品	sha shu yong pin	222
+杀蟑用品	sha zhang yong pin	224
+渗透剂	shen tou ji	82
+生发剂	sheng fa ji	265
+生化试剂	sheng hua shi ji	26
+生物化工	sheng wu hua gong	14
+食品和饲料添加剂	shi pin he si liao tian jia ji	47
+食品添加剂	shi pin tian jia ji	46
+食用香精	shi yong xiang jing	19
+石油产品添加剂	shi you chan pin tian jia ji	53
+石油加工催化剂	shi you jia gong cui hua ji	129
+瘦身化学品	shou shen hua xue pin	220
+漱口水	shu kou shui	248
+树脂型胶粘剂	shu zhi xing jiao zhan ji	181
+水处理化学品	shui chu li hua xue pin	63
+饲料保藏剂	si liao bao cang ji	31
+饲料添加剂	si liao tian jia ji	34
+塑料涂料	su liao tu liao	141
+塑料油墨	su liao you mo	136
+酸度调节剂	suan du tiao jie ji	45
+酸性染料	suan xing ran liao	174
+钛白粉	tai bai fen	163
+酞菁颜料	tai jing yan liao	152
+烫发剂	tang fa ji	264
+陶瓷油墨	tao ci you mo	137
+特种涂料	te zhong tu liao	143
+剃须膏	ti xu gao	262
+填充剂	tian chong ji	101
+天然胶粘剂	tian ran jiao zhan ji	188
+甜味剂	tian wei ji	37
+铁红	tie hong	158
+通用无机试剂	tong yong wu ji shi ji	28
+通用有机试剂	tong yong you ji shi ji	27
+涂布剂	tu bu ji	73
+涂布助剂	tu bu zhu ji	72
+涂料	tu liao	148
+涂料光亮剂	tu liao guang liang ji	69
+涂料和油墨	tu liao he you mo	149
+涂料助剂	tu liao zhu ji	70
+涂饰剂	tu shi ji	86
+脱灰剂	tuo hui ji	90
+脱毛剂	tuo mao ji	261
+脱模剂	tuo mo ji	98
+脱水剂	tuo shui ji	60
+脱脂剂	tuo zhi ji	92
+卫生间清洁剂	wei sheng jian qing jie ji	234
+无机化工用催化剂	wu ji hua gong yong cui hua ji	126
+无机胶粘剂	wu ji jiao zhan ji	183
+无机颜料	wu ji yan liao	164
+洗发精	xi fa jing	269
+吸附剂	xi fu ji	116
+洗洁精	xi jie jing	235
+洗面奶	xi mian nai	283
+洗手液	xi shou ye	275
+洗衣粉	xi yi fen	236
+洗衣液	xi yi ye	230
+洗衣皂	xi yi zao	237
+纤维吸附剂	xian wei xi fu ji	113
+香膏	xiang gao	242
+香精	xiang jing	22
+香料	xiang liao	23
+香水	xiang shui	243
+香皂	xiang zao	232
+消泡剂	xiao pao ji	57
+鞋蜡	xie la	217
+鞋油	xie you	216
+信息用化学品	xin xi yong hua xue pin	49
+熏香	xun xiang	241
+牙膏	ya gao	249
+眼霜	yan shuang	280
+眼影	yan ying	255
+胭脂	yan zhi	257
+氧化铁黄	yang hua tie huang	159
+阳离子表面活性剂	yang li zi biao mian huo xing ji	121
+阳离子染料	yang li zi ran liao	170
+药物性添加剂	yao wu xing tian jia ji	32
+药皂	yao zao	231
+衣物柔顺剂	yi wu rou shun ji	229
+印布油墨	yin bu you mo	133
+阴离子表面活性剂	yin li zi biao mian huo xing ji	122
+印铁油墨	yin tie you mo	135
+印纸油墨	yin zhi you mo	134
+荧光增白剂	ying guang zeng bai ji	166
+营养性添加剂	ying yang xing tian jia ji	33
+有机化工用催化剂	you ji hua gong yong cui hua ji	125
+有机颜料	you ji yan liao	155
+油墨	you mo	139
+原料药	yuan liao yao	13
+匀染剂	yun ran ji	80
+造纸化学品	zao zhi hua xue pin	76
+增稠剂	zeng chou ji	35
+增塑剂	zeng su ji	108
+增味剂	zeng wei ji	39
+指甲油	zhi jia you	254
+制浆助剂	zhi jiang zhu ji	75
+直接染料	zhi jie ran liao	175
+植物胶	zhi wu jiao	186
+植物生长调节剂	zhi wu sheng zhang tiao jie ji	191
+植物香料	zhi wu xiang liao	21
+织物阻燃剂	zhi wu zu ran ji	78
+装修污染清除剂	zhuang xiu wu ran qing chu ji	215
+着色剂	zhuo se ji	42
+阻垢剂	zu gou ji	59

@@ -1,0 +1,266 @@
+# 词库名称: 中心餐厅菜谱
+# 词库分类: 其他
+# 词库描述: 中心餐厅菜谱
+# 词条样例: 紫菜蛋花汤、肉沫茄子、红薯蒸鸡、粉蒸排骨
+# 解析词数: 259
+# 解析异常: 0
+
+白菜豆腐肉沫汤	bai cai dou fu rou mo tang	236
+爆炒小白菜	bao chao xiao bai cai	67
+爆炒鸭块	bao chao ya kuai	165
+菜干蒸花肉	cai gan zheng hua rou	181
+菜花炒肉	cai hua chao rou	163
+菜心炒鱼球	cai xin chao yu qiu	191
+长豆角炒肉	chang dou jiao chao rou	198
+炒粒粒	chao li li	176
+炒青瓜	chao qing gua	38
+炒三丝	chao san si	189
+炒上海青	chao shang hai qing	229
+炒玉米粒	chao yu mi li	33
+炒杂菜	chao za cai	24
+陈皮炖鸭	chen pi dun ya	121
+豉油皇鸡亦尖	chi you huang ji yi jian	203
+川椒凤翅	chuan jiao feng chi	113
+葱油王浸鸡	cong you wang jin ji	129
+脆炸鲳鱼	cui zha chang yu	195
+大白菜粉丝炒肉	da bai cai fen si chao rou	151
+大豆炒鱼松	da dou chao yu song	25
+大豆芽炒鱼松	da dou ya chao yu song	11
+蛋花汤	dan hua tang	251
+地瓜蒸肉丸	di gua zheng rou wan	105
+冬瓜鸡骨汤	dong gua ji gu tang	196
+冬瓜焖肉末	dong gua men rou mo	71
+冬瓜排骨汤	dong gua pai gu tang	96
+冬瓜肉末汤	dong gua rou mo tang	51
+豆豉焖剑菜	dou chi men jian cai	109
+豆豉塘虱鱼	dou chi tang shi yu	115
+豆豉蒸凤爪	dou chi zheng feng zhao	233
+豆豉蒸鱼	dou chi zheng yu	169
+豆角炒腊肠	dou jiao chao la chang	70
+豆角炒肉	dou jiao chao rou	57
+豆角炒香肠	dou jiao chao xiang chang	119
+豆角炒鱼蛋	dou jiao chao yu dan	215
+豆角炖花肉	dou jiao dun hua rou	204
+豆芽炒鱼松	dou ya chao yu song	82
+剁椒苞菜	duo jiao bao cai	146
+剁椒包菜	duo jiao bao cai	23
+剁椒大白菜	duo jiao da bai cai	117
+番茄炒鸡蛋	fan qie chao ji dan	89
+番茄蛋花汤	fan qie dan hua tang	107
+粉蒸排骨	fen zheng pai gu	249
+粉蒸肉	fen zheng rou	12
+咖喱鸡	ga li ji	83
+咖喱鱼蛋	ga li yu dan	167
+干爆鸭子	gan bao ya zi	93
+鼓汁蒸排骨	gu zhi zheng pai gu	64
+海带冬瓜汤	hai dai dong gua tang	44
+海带粉丝汤	hai dai fen si tang	86
+海带焖排骨	hai dai men pai gu	225
+蚝油生菜	hao you sheng cai	124
+红烧豆腐	hong shao dou fu	247
+红烧鸡块	hong shao ji kuai	217
+红烧老豆腐	hong shao lao dou fu	102
+红烧排骨	hong shao pai gu	259
+红烧茄子	hong shao qie zi	208
+红烧日本豆腐	hong shao ri ben dou fu	58
+红烧肉丸	hong shao rou wan	154
+红烧鱼块	hong shao yu kuai	242
+红烧鱼丸子	hong shao yu wan zi	112
+红薯蒸鸡	hong shu zheng ji	241
+红薯蒸排骨	hong shu zheng pai gu	182
+红油皮蛋	hong you pi dan	258
+葫芦瓜炒三文治	hu lu gua chao san wen zhi	30
+葫芦瓜炒虾米	hu lu gua chao xia mi	18
+胡萝卜炒豆芽	hu luo bo chao dou ya	185
+虎皮凤爪	hu pi feng zhao	157
+虎皮辣椒	hu pi la jiao	256
+花菜炒肉片	hua cai chao rou pian	125
+花生焖老鸡	hua sheng men lao ji	28
+黄豆焖老鸡	huang dou men lao ji	114
+黄豆焖鸭	huang dou men ya	240
+黄豆烧猪手	huang dou shao zhu shou	235
+黄豆猪手	huang dou zhu shou	43
+回锅肉	hui guo rou	190
+鸡骨粉丝汤	ji gu fen si tang	1
+家常豆腐	jia chang dou fu	257
+尖椒回锅肉	jian jiao hui guo rou	122
+煎让辣椒	jian rang la jiao	177
+椒盐黄花鱼	jiao yan huang hua yu	210
+椒盐黎孟	jiao yan li meng	155
+椒盐排骨	jiao yan pai gu	84
+椒盐鸭翅	jiao yan ya chi	130
+节瓜炒肉	jie gua chao rou	161
+金针木耳蒸肉丝	jin zhen mu er zheng rou si	22
+韭菜炒旦	jiu cai chao dan	202
+韭菜炒绿豆芽	jiu cai chao lv dou ya	160
+韭菜豆芽	jiu cai dou ya	16
+韭菜猪红	jiu cai zhu hong	19
+辣椒炒蛋	la jiao chao dan	50
+辣子鸡	la zi ji	152
+老南瓜蒸排骨	lao nan gua zheng pai gu	26
+莲藕炆肉	lian ou wen rou	166
+凉拌海带	liang ban hai dai	17
+凉拌青瓜	liang ban qing gua	4
+凉瓜炒蛋	liang gua chao dan	46
+凉瓜炒鸡蛋	liang gua chao ji dan	68
+卤水凤爪	lu shui feng zhao	250
+卤水鸡	lu shui ji	211
+卤水鸡亦尖	lu shui ji yi jian	234
+卤水鸭	lu shui ya	193
+卤水猪心	lu shui zhu xin	73
+萝卜炒黑椒肠	luo bo chao hei jiao chang	214
+萝卜炒肉丝	luo bo chao rou si	90
+萝卜炒鱼松	luo bo chao yu song	200
+萝卜豆腐汤	luo bo dou fu tang	145
+萝卜炖猪脚	luo bo dun zhu jiao	131
+萝卜烧排骨	luo bo shao pai gu	103
+萝卜烧猪脚	luo bo shao zhu jiao	194
+麻辣瓣鸡	ma la ban ji	74
+麻辣豆腐	ma la dou fu	148
+麻婆豆腐	ma po dou fu	80
+毛瓜炒腊味	mao gua chao la wei	79
+梅菜干蒸肉饼	mei cai gan zheng rou bing	41
+梅菜蒸鸭	mei cai zheng ya	143
+焖冬瓜	men dong gua	56
+磨芋烧鸭	mo yu shao ya	42
+木耳炒肉片	mu er chao rou pian	132
+木耳萝卜炒猪心	mu er luo bo chao zhu xin	150
+木耳平菇蒸肉丸	mu er ping gu zheng rou wan	21
+木耳蒸肉饼	mu er zheng rou bing	75
+木耳蒸肉丸	mu er zheng rou wan	140
+啤酒鸭	pi jiu ya	226
+芹菜炒香干	qin cai chao xiang gan	53
+青菜豆腐汤	qing cai dou fu tang	9
+清炒白菜仔	qing chao bai cai zi	134
+清炒老南瓜	qing chao lao nan gua	10
+青炒萝卜丝	qing chao luo bo si	77
+青炒绿豆芽	qing chao lv dou ya	88
+清炒绿豆芽	qing chao lv dou ya	61
+清炒上海青	qing chao shang hai qing	15
+清炒西洋菜	qing chao xi yang cai	147
+青炒小白菜	qing chao xiao bai cai	97
+清炒小塘菜	qing chao xiao tang cai	159
+清炒油青	qing chao you qing	197
+清炖豆腐	qing dun dou fu	3
+青瓜炒旦	qing gua chao dan	149
+青瓜炒黑椒肠	qing gua chao hei jiao chang	246
+青瓜炒热狗肠	qing gua chao re gou chang	223
+青瓜炒肉片	qing gua chao rou pian	118
+青瓜炒鱼茸	qing gua chao yu rong	92
+青瓜炒鱼松	qing gua chao yu song	254
+青椒炒蛋	qing jiao chao dan	40
+青椒海带丝	qing jiao hai dai si	120
+青椒回锅肉	qing jiao hui guo rou	27
+青椒通菜	qing jiao tong cai	2
+青椒油炸蛋	qing jiao you zha dan	7
+青椒榨菜	qing jiao zha cai	6
+青焖冬瓜	qing men dong gua	116
+青笋炒黑椒肠	qing sun chao hei jiao chang	111
+青笋炒肉	qing sun chao rou	62
+青笋炒鱼松	qing sun chao yu song	209
+清蒸大头鱼	qing zheng da tou yu	218
+青蒸鸡	qing zheng ji	95
+肉末炒冬瓜	rou mo chao dong gua	164
+肉末炖蛋	rou mo dun dan	142
+肉沫烩猪红	rou mo hui zhu hong	224
+肉沫茄子	rou mo qie zi	255
+肉末酸豆角	rou mo suan dou jiao	187
+肉末煮豆腐	rou mo zhu dou fu	126
+三色绿豆芽	san se lv dou ya	108
+三色烧三宝	san se shao san bao	216
+三鲜汤	san xian tang	212
+山水豆腐	shan shui dou fu	174
+上海青	shang hai qing	244
+生炒鱼球	sheng chao yu qiu	36
+什锦炒肉	shi jin chao rou	199
+双色萝卜丝	shuang se luo bo si	172
+水煮肉片	shui zhu rou pian	94
+丝瓜炒肉	si gua chao rou	238
+素炒大白菜	su chao da bai cai	29
+酥炸黄花鱼	su zha huang hua yu	60
+酥炸小黄鱼	su zha xiao huang yu	20
+酸菜豆腐汤	suan cai dou fu tang	133
+酸菜烧薯粉	suan cai shao shu fen	207
+酸菜鱼	suan cai yu	63
+酸菜猪红汤	suan cai zhu hong tang	76
+酸豆角炒肉	suan dou jiao chao rou	221
+酸豆角肉沫	suan dou jiao rou mo	31
+酸辣大白菜	suan la da bai cai	87
+酸辣磨芋	suan la mo yu	136
+蒜蓉炒豆芽	suan rong chao dou ya	220
+蒜茸炒青菜	suan rong chao qing cai	52
+蒜茸炒西洋菜	suan rong chao xi yang cai	184
+蒜茸大白菜	suan rong da bai cai	135
+蒜蓉大白菜	suan rong da bai cai	237
+蒜蓉空心菜	suan rong kong xin cai	206
+蒜茸青菜	suan rong qing cai	45
+蒜蓉青菜	suan rong qing cai	252
+蒜茸上海青	suan rong shang hai qing	78
+蒜茸小白菜	suan rong xiao bai cai	171
+蒜蓉小白菜	suan rong xiao bai cai	213
+蒜茸小堂菜	suan rong xiao tang cai	66
+蒜蓉油麦菜	suan rong you mai cai	39
+蒜薹炒肉丝	suan tai chao rou si	49
+蒜心炒肉	suan xin chao rou	253
+蒜心炒肉丝	suan xin chao rou si	101
+蒜心炒香干	suan xin chao xiang gan	173
+蒜心炒鱼蛋	suan xin chao yu dan	222
+蒜心肥肠	suan xin fei chang	8
+蒜心鱼松	suan xin yu song	245
+糖醋鱼	tang cu yu	47
+土豆炒黑椒肠	tu dou chao hei jiao chang	239
+土豆炒肉丝	tu dou chao rou si	110
+土豆红烧肉	tu dou hong shao rou	104
+土豆烧猪尾	tu dou shao zhu wei	35
+土豆丝炒肉	tu dou si chao rou	138
+土豆炆排骨	tu dou wen pai gu	192
+土豆炆鸭	tu dou wen ya	178
+土豆炆猪脚	tu dou wen zhu jiao	144
+土豆鱼骨汤	tu dou yu gu tang	65
+莴笋炒肉	wo sun chao rou	175
+莴笋炒肉片	wo sun chao rou pian	99
+西红柿炒蛋	xi hong shi chao dan	232
+西红柿炒旦	xi hong shi chao dan	162
+西红柿蛋花汤	xi hong shi dan hua tang	14
+西红柿旦花汤	xi hong shi dan hua tang	158
+西红柿蛋汤	xi hong shi dan tang	228
+西芹炒肉片	xi qin chao rou pian	81
+西芹炒鱼球	xi qin chao yu qiu	128
+西芹木耳炒鸡	xi qin mu er chao ji	32
+西芹支竹炒鱼球	xi qin zhi zhu chao yu qiu	137
+咸鸭蛋	xian ya dan	153
+香辣鸡块	xiang la ji kuai	201
+香辣鱼	xiang la yu	139
+香芹炒肉丝	xiang qin chao rou si	69
+香酥茄饼	xiang su jia bing	141
+香酥鸭子	xiang su ya zi	48
+香酥鱼块	xiang su yu kuai	180
+香芋扣肉	xiang yu kou rou	72
+香芋炆肉	xiang yu wen rou	156
+小瓜炒火腿	xiao gua chao huo tui	127
+小南瓜炒肉	xiao nan gua chao rou	188
+盐碱鸡	yan jian ji	248
+盐碱老鸡	yan jian lao ji	227
+盐水菜心	yan shui cai xin	123
+盐水西洋菜	yan shui xi yang cai	98
+洋葱炒火腿	yang cong chao huo tui	5
+银耳蒸鸡	yin er zheng ji	179
+油豆腐烩鱼丸	you dou fu hui yu wan	13
+油淋茄子	you lin qie zi	230
+油泡茄子	you pao qie zi	100
+芋儿鸡	yu er ji	106
+鱼骨豆腐汤	yu gu dou fu tang	170
+鱼头汤	yu tou tang	37
+鱼香茄瓜	yu xiang jia gua	186
+鱼香茄子	yu xiang qie zi	91
+云南瓜炒黑椒肠	yun nan gua chao hei jiao chang	54
+云南瓜炒肉	yun nan gua chao rou	231
+榨菜木耳蒸鸡	zha cai mu er zheng ji	168
+榨菜蒸鸡	zha cai zheng ji	55
+榨菜蒸鱼	zha cai zheng yu	85
+蒸三色鱼	zheng san se yu	34
+猪脚烧萝卜	zhu jiao shao luo bo	59
+紫菜蛋花汤	zi cai dan hua tang	243
+紫菜旦花汤	zi cai dan hua tang	183
+紫菜蛋汤	zi cai dan tang	219
+紫菜汤	zi cai tang	205

@@ -1,0 +1,232 @@
+# 词库名称: 卖萌颜文字整理
+# 词库分类: 其它
+# 词库描述: 整合了搜狗新发布的卖萌颜文字跟之前搜集的一些颜文字。
+# 词条样例: 自定义短语说明、单行的格式、具体格式可以参考下面的实例、最多支持行自定义短语、年位、年中文位六
+# 解析词数: 225
+# 解析异常: 0
+
+哎哟哟	ai yo yo	197
+奥特曼	ao te man	196
+凹凸曼	ao tu man	195
+拜托啦人	bai tuo la ren	191
+抱抱	bao bao	189
+抱抱爻	bao bao yao	190
+包在我身上	bao zai wo shen shang	188
+鼻毛	bi mao	184
+鄙视你	bi shi ni	183
+辫子	bian zi	186
+瘪嘴	bie zui	19
+冰天雪地掩面泪奔	bing tian xue di yan mian lei ben	117
+啵啵	bo bo	182
+不吃	bu chi	16
+不懂	bu dong	181
+不满	bu man	20
+不是我干的	bu shi wo gan de	178
+不屑	bu xie	177
+不要	bu yao	176
+擦眼泪	ca yan lei	173
+财神爷	cai shen ye	175
+惨了	can le	174
+叉腰	cha yao	29
+吃我一鞭	chi wo yi bian	21
+吃药	chi yao	172
+冲出皿	chong chu min	171
+抽泣	chou qi	170
+臭蚊子	chou wen zi	161
+穿墙过去	chuan qiang guo qu	169
+呆滞	dai zhi	165
+淡定	dan ding	164
+单行的格式	dan xing de ge shi	223
+当然	dang ran	163
+刀疤	dao ba	162
+等等我我我	deng deng wo wo wo	160
+低落	di luo	158
+低头	di tou	157
+点头	dian tou	159
+嘟嘴	du zui	154
+对不起	dui bu qi	156
+多行的格式	duo hang de ge shi	222
+多行短语	duo hang duan yu	221
+呃被发现了	e bei fa xian le	187
+呃我	e wo	13
+翻桌	fan zhuo	151
+防御一	fang yu yi	152
+飞吻	fei wen	150
+分裂	fen lie	147
+分中文零二零八十五二十八	fen zhong wen ling er ling ba shi wu er shi ba	202
+风魔法	feng mo fa	149
+乀乀去去去	fu fu qu qu qu	87
+复活	fu huo	144
+扶眼镜	fu yan jing	143
+嘎嘎嘎	ga ga ga	142
+干杯	gan bei	141
+高实在是高	gao shi zai shi gao	140
+告状	gao zhuang	139
+歌啦啦啦	ge la la la	125
+跟你说厚	gen ni shuo hou	138
+狗狗	gou gou	137
+鼓掌	gu zhang	4
+鼓掌鼓掌	gu zhang gu zhang	3
+咳咳	hai hai	11
+含泪挥手帕	han lei hui shou pa	193
+函数表如下	han shu biao ru xia	217
+函数含义举例	han shu han yi ju li	216
+好吧	hao ba	136
+好苦	hao ku	124
+好香	hao xiang	10
+好主意	hao zhu yi	135
+河马	he ma	133
+喝西北风彡	he xi bei feng san	28
+黑客帝国下腰	hei ke di guo xia yao	134
+呼唤	hu huan	132
+呼幸好幸好	hu xing hao xing hao	51
+欢迎	huan ying	199
+幻影术	huan ying shu	145
+挥手帕	hui shou pa	192
+火箭筒发射皿口口口	huo jian tong fa she min kou kou kou	131
+击掌人	ji zhang ren	15
+金盾	jin dun	155
+就你	jiu ni	130
+就你好了	jiu ni hao le	37
+就是他	jiu shi ta	36
+举手	ju shou	128
+举手投降	ju shou tou xiang	64
+具体格式可以参考下面的实例	ju ti ge shi ke yi can kao xia mian de shi li	220
+看好你哦	kan hao ni o	127
+看我忍者镖卍卍卍卍卍卍	kan wo ren zhe biao wan wan wan wan wan wan	85
+靠什么东西	kao shen me dong xi	78
+苦恼	ku nao	121
+困揉眼睛	kun rou yan jing	122
+啦啦啦	la la la	119
+来啊挑衅	lai a tiao xin	67
+来呀挑衅	lai ya tiao xin	120
+冷笑	leng xiao	116
+楞住	leng zhu	5
+脸红掩面	lian hong yan mian	115
+两罐纸星星	liang guan zhi xing xing	12
+列队	lie dui	114
+铃铃铃	ling ling ling	104
+没办法	mei ban fa	113
+没人在哦	mei ren zai o	112
+媚眼	mei yan	40
+咪咪人	mi mi ren	27
+秘密一一	mi mi yi yi	7
+秒中文零二零八十五二十八	miao zhong wen ling er ling ba shi wu er shi ba	201
+咩哈哈哈哈	mie ha ha ha ha	110
+蔑视	mie shi	109
+皿哪里跑	min na li pao	105
+命苦	ming ku	108
+膜拜	mo bai	107
+摸摸头	mo mo tou	106
+那边那个	na bian na ge	35
+你给我回来	ni gei wo hui lai	31
+你回来啦	ni hui lai la	101
+溺水	ni shui	100
+年位	nian wei	215
+年中文位二六	nian zhong wen wei er liu	210
+年中文位六	nian zhong wen wei liu	209
+捏耳朵	nie er duo	99
+怕怕爻	pa pa yao	96
+拍手拍手	pai shou pai shou	98
+拍桌狂笑	pai zhuo kuang xiao	97
+丬别走啊	pan bie zou a	185
+飘飘然	piao piao ran	94
+乒乓球	ping pang qiu	95
+起床	qi chuang	93
+起床啦	qi chuang la	91
+期待	qi dai	90
+亲亲	qin qin	89
+去去去	qu qu qu	88
+去下厕厕	qu xia ce ce	61
+人拜佛	ren bai fo	194
+人击掌	ren ji zhang	129
+忍术隐人人	ren shu yin ren ren	47
+日此函数在输入法版之后含有效	ri ci han shu zai shu ru fa ban zhi hou han you xiao	213
+日中文三十三二十二	ri zhong wen san shi san er shi er	207
+撒花	sa hua	84
+散弹发射一	san dan fa she yi	83
+彡彡衰	san san shuai	74
+闪人	shan ren	81
+上午下午中文上午下午	shang wu xia wu zhong wen shang wu xia wu	203
+伤心	shang xin	118
+射箭	she jian	80
+神啊	shen a	79
+是不是你	shi bu shi ni	103
+石化	shi hua	77
+时间函数功能具体定义格式如下	shi jian han shu gong neng ju ti ding yi ge shi ru xia	218
+视力表旦呃	shi li biao dan e	76
+失落	shi luo	75
+时小时制	shi xiao shi zhi	211
+时中文时制二八十三二十三	shi zhong wen shi zhi er ba shi san er shi san	205
+时中文时制二八一十一	shi zhong wen shi zhi er ba yi shi yi	204
+手榴弹	shou liu dan	22
+手指戳戳	shou zhi chuo chuo	167
+手肘戳戳	shou zhou chuo chuo	168
+死亡中	si wang zhong	73
+他不起来	ta bu qi lai	179
+台大鼻子	tai da bi zi	166
+太好笑了	tai hao xiao le	55
+逃命啊	tao ming a	70
+讨厌啦	tao yan la	69
+陶醉	tao zui	1
+天旋地转	tian xuan di zhuan	32
+天助我也彡	tian zhu wo ye san	68
+偷看	tou kan	66
+偷拍	tou pai	65
+凸艹皿艹	tu ao min ao	6
+凸皿靠	tu min kao	126
+推推起床啦	tui tui qi chuang la	92
+拖走	tuo zou	63
+卍超强风扇吹	wan chao qiang feng shan chui	148
+万岁	wan sui	62
+喂饭	wei fan	17
+围观	wei guan	60
+吻别	wen bie	14
+我不看	wo bu kan	180
+我错了	wo cuo le	59
+我回来啦	wo hui lai la	58
+我来了	wo lai le	57
+握拳	wo quan	56
+我忍	wo ren	86
+我闪	wo shan	82
+无敌	wu di	23
+无敌影分身	wu di ying fen shen	146
+无力扶墙壁	wu li fu qiang bi	2
+无奈	wu nai	8
+呜呜呜	wu wu wu	123
+无影脚口	wu ying jiao kou	71
+享受	xiang shou	9
+小孩	xiao hai	72
+消失	xiao shi	54
+小新	xiao xin	53
+邪恶	xie e	52
+心神不宁	xin shen bu ning	50
+欣慰	xin wei	49
+星期	xing qi	212
+星期中文日一二五六	xing qi zhong wen ri yi er wu liu	206
+噎死	ye si	25
+噎住	ye zhu	26
+一念咒	yi nian zhou	102
+一畏罪自杀	yi wei zui zi sha	30
+一一	yi yi	198
+益益益益益益	yi yi yi yi yi yi	200
+隐身	yin shen	46
+鹰钩鼻	ying gou bi	48
+哟西	yo xi	18
+有了	you le	45
+有人吗	you ren ma	111
+御风凌	yu feng ling	44
+月此函数在输入法版之后含有效	yue ci han shu zai shu ru fa ban zhi hou han you xiao	214
+月中文十二八三	yue zhong wen shi er ba san	208
+运动囧囧囧囧	yun dong jiong jiong jiong jiong	43
+糟糕	zao gao	42
+炸弹	zha dan	41
+这个呃	zhe ge e	153
+振奋	zhen fen	39
+振作	zhen zuo	38
+痣长毛	zhi chang mao	34
+皱眉	zhou mei	33
+自定义短语的格式如下	zi ding yi duan yu de ge shi ru xia	224
+自定义短语说明	zi ding yi duan yu shuo ming	225
+最多支持行自定义短语	zui duo zhi chi xing zi ding yi duan yu	219
+醉拳口	zui quan kou	24

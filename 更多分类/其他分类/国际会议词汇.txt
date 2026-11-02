@@ -1,0 +1,165 @@
+# 词库名称: 国际会议词汇
+# 词库分类: 其他
+# 词库描述: 国际会议词汇
+# 词条样例: 全体会议、常设机构、延期、票箱、多数报告
+# 解析词数: 158
+# 解析异常: 0
+
+半年报告	ban nian bao gao	67
+报告人	bao gao ren	28
+闭幕会	bi mu hui	144
+表格	biao ge	47
+表决	biao jue	23
+表决批示牌	biao jue pi shi pai	1
+补充	bu chong	36
+草案初稿	cao an chu gao	77
+插进	cha jin	35
+唱名表决	chang ming biao jue	15
+常任代表	chang ren dai biao	110
+常设机构	chang she ji gou	124
+倡议	chang yi	103
+常驻代表	chang zhu dai biao	109
+抄本	chao ben	44
+筹备会议	chou bei hui yi	147
+筹备委员会	chou bei wei yuan hui	126
+抽签	chou qian	7
+初步报告	chu bu bao gao	74
+大会	da hui	158
+代表	dai biao	111
+代表团	dai biao tuan	112
+代表团专家	dai biao tuan zhuan jia	105
+档案	dang an	60
+调查表问题单	diao cha biao wen ti dan	46
+调查机构	diao cha ji gou	119
+调查委员会	diao cha wei yuan hui	139
+订正	ding zheng	31
+东道国	dong dao guo	114
+动议	dong yi	102
+段	duan	53
+多数报告	duo shu bao gao	72
+发起国	fa qi guo	115
+反对票	fan dui piao	19
+非正式会议	fei zheng shi hui yi	150
+否决权	fou jue quan	8
+副本	fu ben	41
+副代表	fu dai biao	108
+附件	fu jian	76
+附属机构辅助机构	fu shu ji gou fu zhu ji gou	122
+复制	fu zhi	30
+改动	gai dong	38
+改正笔误	gai zheng bi wu	33
+工作日程	gong zuo ri cheng	80
+工作文件	gong zuo wen jian	62
+工作小组	gong zuo xiao zu	118
+工作语言	gong zuo yu yan	117
+鼓掌通过	gu zhang tong guo	18
+观察员	guan cha yuan	104
+规则	gui ze	91
+国家元首和政府首脑会议	guo jia yuan shou he zheng fu shou nao hui yi	149
+会场内部	hui chang nei bu	4
+会议	hui yi	157
+会议日程表	hui yi ri cheng biao	79
+混合委员会	hun he wei yuan hui	130
+季度报告	ji du bao gao	68
+记录在案	ji lu zai an	59
+机密文件	ji mi wen jian	61
+记者席	ji zhe xi	84
+简单多数	jian dan duo shu	11
+建议	jian yi	100
+校样	jiao yang	29
+节	jie	55
+接待委员会	jie dai wei yuan hui	136
+举手通过	ju shou tong guo	17
+决策机构	jue ce ji gou	123
+绝对多数	jue dui duo shu	12
+决议	jue yi	78
+开幕会	kai mu hui	145
+勘误	kan wu	32
+口头表决	kou tou biao jue	16
+款	kuan	51
+理事会	li shi hui	142
+联合委员会	lian he wei yuan hui	131
+联络委员会	lian luo wei yuan hui	134
+列入议程	lie ru yi cheng	85
+临时报告	lin shi bao gao	73
+临时委员会	lin shi wei yuan hui	128
+临时议程	lin shi yi cheng	88
+临时主席	lin shi zhu xi	26
+轮流担任	lun liu dan ren	25
+秘密会议	mi mi hui yi	153
+木槌	mu chui	2
+年度报告	nian du bao gao	66
+旁听席	pang ting xi	83
+票箱	piao xiang	81
+起草委员会	qi cao wei yuan hui	137
+起立表决	qi li biao jue	14
+弃权	qi quan	21
+前厅休息厅	qian ting xiu xi ting	82
+清稿请样	qing gao qing yang	40
+全权代表	quan quan dai biao	107
+全体会议	quan ti hui yi	156
+删除	shan chu	34
+少数报告	shao shu bao gao	71
+审定议程	shen ding yi cheng	87
+首席代表	shou xi dai biao	106
+特别委员会	te bie wei yuan hui	129
+特定多数	te ding duo shu	9
+提交审议	ti jiao shen yi	94
+提议	ti yi	101
+条	tiao	54
+通过	tong guo	99
+统计	tong ji	63
+投票	tou piao	22
+图式图表图解	tu shi tu biao tu jie	64
+文本	wen ben	45
+无记名投票	wu ji ming tou piao	13
+无限期休会	wu xian qi xiu hui	97
+下属机构	xia shu ji gou	121
+限制性会议	xian zhi xing hui yi	152
+项	xiang	52
+相对多数	xiang dui duo shu	10
+小标题	xiao biao ti	49
+小会议室	xiao hui yi shi	5
+小节	xiao jie	50
+小组会议	xiao zu hui yi	155
+小组委员会	xiao zu wei yuan hui	133
+新闻发布会	xin wen fa bu hui	143
+新闻官	xin wen guan	24
+休会	xiu hui	98
+修正案	xiu zheng an	39
+序言	xu yan	48
+延期	yan qi	96
+邀请国	yao qing guo	113
+议程项目	yi cheng xiang mu	86
+一览表	yi lan biao	65
+议事日程	yi shi ri cheng	90
+原本	yuan ben	43
+圆桌会议	yuan zhuo hui yi	146
+月度报告	yue du bao gao	69
+赞成票	zan cheng piao	20
+暂行规定	zan xing gui ding	89
+增加	zeng jia	37
+摘要记录	zhai yao ji lu	58
+章	zhang	56
+章程	zhang cheng	92
+正本	zheng ben	42
+正式会议	zheng shi hui yi	151
+正式语言	zheng shi yu yan	116
+职权范围	zhi quan fan wei	95
+执行委员会	zhi xing wei yuan hui	141
+主管机构	zhu guan ji gou	120
+主席	zhu xi	27
+主席台	zhu xi tai	3
+逐字记录	zhu zi ji lu	57
+专家委员会	zhuan jia wei yuan hui	135
+专家小组会议	zhuan jia xiao zu hui yi	154
+专门委员会	zhuan men wei yuan hui	127
+资格审查委员会	zi ge shen cha wei yuan hui	138
+咨询委员会	zi xun wei yuan hui	132
+总报告	zong bao gao	70
+总务委员会	zong wu wei yuan hui	140
+组织委员会	zu zhi wei yuan hui	125
+最高级会议	zui gao ji hui yi	148
+最后报告	zui hou bao gao	75
+最后决议书	zui hou jue yi shu	93
+作出裁决	zuo chu cai jue	6

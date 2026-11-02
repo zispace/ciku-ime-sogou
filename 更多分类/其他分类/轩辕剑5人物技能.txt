@@ -1,0 +1,101 @@
+# 词库名称: 轩辕剑5人物技能
+# 词库分类: 其他
+# 词库描述: 轩辕剑5人物技能
+# 词条样例: 疾风怒涛、寒舞袭、连锁击、咆啸、残情迷障
+# 解析词数: 94
+# 解析异常: 0
+
+阿迭多	a die duo	8
+百花梦境	bai hua meng jing	69
+爆裂毒花	bao lie du hua	70
+崩击	beng ji	84
+冰箭	bing jian	21
+冰晶雨	bing jing yu	23
+残情迷障	can qing mi zhang	76
+迟缓术	chi huan shu	53
+除妖	chu yao	47
+慈云祥晖	ci yun xiang hui	80
+毒击	du ji	12
+飞旋	fei xuan	9
+奋进	fen jin	61
+封喉诀	feng hou jue	51
+封印弹	feng yin tan	43
+覆敌破军	fu di po jun	29
+鼓舞士气	gu wu shi qi	33
+骨旋	gu xuan	34
+广域炮弹	guang yu pao dan	41
+海大胖	hai da pang	28
+寒洛	han luo	64
+寒舞袭	han wu xi	87
+黑芦荟	hei lu hui	65
+虎神降临	hu shen jiang lin	39
+虎啸破	hu xiao po	89
+黄泉苏生	huang quan su sheng	55
+回气静体	hui qi jing ti	77
+回气疗伤	hui qi liao shang	91
+回气破石	hui qi po shi	74
+火龙冲天	huo long chong tian	4
+火昧真火	huo mei zhen huo	2
+火焰波动	huo yan bo dong	13
+疾风怒涛	ji feng nu tao	93
+激将乱心	ji jiang luan xin	3
+极乐迷菇	ji le mi gu	66
+蕀藤果	ji teng guo	67
+浸木春风	jin mu chun feng	57
+浸沐春风	jin mu chun feng	79
+金钟罩	jin zhong zhao	30
+卡洛洛	ka luo luo	19
+开天辟地	kai tian pi di	32
+坎瑟儿	kan se er	14
+兰指芳馨	lan zhi fang xin	75
+雷爆	lei bao	60
+雷光咒	lei guang zhou	78
+冷冻冰柱	leng dong bing zhu	20
+连打	lian da	35
+连锁击	lian suo ji	86
+烈光焰	lie guang yan	6
+烈日照射	lie ri zhao she	5
+流星针	liu xing zhen	56
+龙颿	long fan	45
+陆承轩	lu cheng xuan	94
+落叶飘零	luo ye piao ling	68
+麻醉针	ma zui zhen	54
+眠袭	mian xi	38
+灭绝	mie jue	7
+灭魔水阵	mie mo shui zhen	63
+灭杀	mie sha	36
+莫耶	mo ye	73
+泥固石凝	ni gu shi ning	15
+咆啸	pao xiao	83
+七彩琉璃	qi cai liu li	18
+巧动	qiao dong	37
+入梦诀	ru meng jue	22
+色即是空	se ji shi kong	50
+森罗万象	sen luo wan xiang	72
+识破	shi po	71
+石碎	shi sui	82
+狩猎	shou lie	49
+术护	shu hu	10
+水波击	shui bo ji	25
+水纹	shui wen	26
+送魂	song hun	46
+速体点穴	su ti dian xue	52
+铁壁	tie bi	59
+投掷炸弹	tou zhi zha dan	44
+万剐	wan gua	48
+往生诀	wang sheng jue	58
+威力爆裂弹	wei li bao lie tan	40
+无极护盾	wu ji hu dun	27
+吸血	xi xie	11
+夏柔	xia rou	81
+翔龙断	xiang long duan	92
+星火燎原	xing huo liao yuan	1
+续恢	xu hui	62
+蓄劲	xu jing	31
+眩阳	xuan yang	16
+炎雀刃	yan que ren	88
+夜月凝霜	ye yue ning shuang	24
+孕火弹	yun huo tan	17
+晕击	yun ji	85
+运气蓄劲	yun qi xu jing	90
+震撼弹	zhen han tan	42

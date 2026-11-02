@@ -1,0 +1,72 @@
+# 词库名称: 网游-开心炮
+# 词库分类: 其它
+# 词库描述: 更多《网游-开心炮》信息请浏览 http://xin.766.com/
+# 词条样例: 巴罗夫的盾牌、赐福、防御宝珠、封印、攻击、攻击宝珠
+# 解析词数: 65
+# 解析异常: 0
+
+爱心回力标	ai xin hui li biao	65
+巴罗夫的盾牌	ba luo fu de dun pai	64
+巴罗夫盾牌	ba luo fu dun pai	63
+暴击	bao ji	62
+豹速	bao su	61
+啵咕盾牌	bo gu dun pai	1
+畅通利器	chang tong li qi	60
+沉稳之固	chen wen zhi gu	59
+穿甲	chuan jia	58
+赐福	ci fu	57
+恶魔之击	e mo zhi ji	56
+防御	fang yu	55
+防御宝珠	fang yu bao zhu	54
+封印	feng yin	53
+攻击	gong ji	52
+攻击宝珠	gong ji bao zhu	51
+骨质手链	gu zhi shou lian	50
+海蓝指环	hai lan zhi huan	49
+寒冰	han bing	48
+核爆	he bao	47
+黑白家电	hei bai jia dian	46
+轰天	hong tian	45
+护甲	hu jia	44
+恢复	hui fu	43
+激怒	ji nu	42
+枷锁	jia suo	41
+坚韧	jian ren	40
+减伤	jian shang	39
+浪漫之戒	lang man zhi jie	38
+雷霆	lei ting	37
+类型	lei xing	36
+连击	lian ji	35
+烈火	lie huo	34
+玛瑙戒指	ma nao jie zhi	33
+免坑	mian keng	32
+敏捷	min jie	31
+敏锐之触	min rui zhi chu	30
+名字	ming zi	29
+牛顿水果篮	niu dun shui guo lan	28
+牛头怪	niu tou guai	27
+浓缩烈焰指环	nong suo lie yan zhi huan	26
+疲劳	pi lao	25
+强击	qiang ji	24
+情定终生	qing ding zhong sheng	23
+弱化	ruo hua	22
+伤害	shang hai	21
+神风	shen feng	20
+石肤	shi fu	19
+属性宝珠	shu xing bao zhu	18
+司马砸缸	si ma za gang	17
+天使之赐	tian shi zhi ci	16
+天羽指环	tian yu zhi huan	15
+维纳斯手环	wei na si shou huan	14
+吸收	xi shou	13
+吸血	xi xue	12
+幸福之戒	xing fu zhi jie	11
+幸运	xing yun	10
+幸运四叶草指环	xing yun si ye cao zhi huan	9
+医药工具箱	yi yao gong ju xiang	8
+引导	yin dao	7
+远古长枪	yuan gu chang qiang	6
+远古竹枪	yuan gu zhu qiang	5
+重伤	zhong shang	4
+祝福之握	zhu fu zhi wo	3
+灼烧	zhuo shao	2

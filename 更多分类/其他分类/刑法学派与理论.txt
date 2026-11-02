@@ -1,0 +1,105 @@
+# 词库名称: 刑法学派与理论
+# 词库分类: 其他
+# 词库描述: 刑法学派与理论
+# 词条样例: 刑事人类学派、意大利学派、刑事社会学派、法国环境学派、新古典学派
+# 解析词数: 98
+# 解析异常: 0
+
+报复主义	bao fu zhu yi	47
+保护刑主义	bao hu xing zhu yi	54
+报应刑论	bao ying xing lun	58
+报应主义	bao ying zhu yi	43
+避苦求乐说	bi ku qiu le shuo	71
+笔象学派	bi xiang xue pai	82
+初期目的主义	chu qi mu di zhu yi	35
+道义报应主义	dao yi bao ying zhu yi	40
+道义责任论	dao yi ze ren lun	26
+等量论	deng liang lun	29
+等质论	deng zhi lun	27
+等值论	deng zhi lun	28
+第三学派	di san xue pai	86
+法国环境学派	fa guo huan jing xue pai	88
+法律报应主义	fa lv bao ying zhu yi	39
+法律家长主义	fa lv jia chang zhu yi	2
+法律实证主义	fa lv shi zheng zhu yi	77
+法益侵害说	fa yi qin hai shuo	75
+法治国	fa zhi guo	6
+犯罪饱和法则	fan zui bao he fa ze	66
+犯罪定型说	fan zui ding xing shuo	65
+犯罪生物学派	fan zui sheng wu xue pai	85
+犯罪统计学派	fan zui tong ji xue pai	83
+犯罪征表说	fan zui zheng biao shuo	68
+非刑罚化	fei xing fa hua	14
+复仇主义	fu chou zhu yi	46
+符号论	fu hao lun	32
+改造刑论	gai zao xing lun	52
+感化主义	gan hua zhu yi	37
+功利主义	gong li zhu yi	67
+规范论	gui fan lun	31
+规范责任论	gui fan ze ren lun	20
+教育刑论	jiao yu xing lun	53
+警察国	jing cha guo	7
+经验人	jing yan ren	8
+旧派	jiu pai	97
+绝对报应刑论	jue dui bao ying xing lun	57
+绝对主义	jue dui zhu yi	42
+均衡论	jun heng lun	30
+客观主义	ke guan zhu yi	81
+苦乐选择说	ku le xuan ze shuo	70
+理性的报应主义	li xing de bao ying zhu yi	38
+理性人	li xing ren	9
+龙勃罗梭学派	long bo luo suo xue pai	93
+冒犯原则	mao fan yuan ze	1
+目的刑论	mu di xing lun	55
+目的主义	mu di zhu yi	49
+轻罪化	qing zui hua	15
+权力侵害说	quan li qin hai shuo	76
+人格责任论	ren ge ze ren lun	22
+人身危险性	ren shen wei xian xing	11
+伤害原则	shang hai yuan ze	3
+社会防卫论	she hui fang wei lun	64
+社会决定论	she hui jue ding lun	63
+社会危险性	she hui wei xian xing	10
+社会责任论	she hui ze ren lun	23
+神志报应主义	shen zhi bao ying zhu yi	41
+特别预防主义	te bie yu fang zhu yi	51
+威吓主义	wei he zhu yi	45
+文化国	wen hua guo	5
+相对报应刑论	xiang dui bao ying xing lun	56
+相对主义	xiang dui zhu yi	34
+新古典学派	xin gu dian xue pai	87
+心理强制学	xin li qiang zhi xue	72
+心理责任论	xin li ze ren lun	25
+新龙勃罗梭学派	xin long bo luo suo xue pai	84
+新派	xin pai	95
+新社会防卫论	xin she hui fang wei lun	59
+刑罚二元化	xing fa er yuan hua	18
+刑罚个别化	xing fa ge bie hua	17
+刑罚缓和化	xing fa huan he hua	16
+刑罚经济	xing fa jing ji	4
+刑罚人道主义	xing fa ren dao zhu yi	48
+刑罚一元化	xing fa yi yuan hua	19
+性格责任论	xing ge ze ren lun	21
+刑事古典学派	xing shi gu dian xue pai	98
+刑事近代学派	xing shi jin dai xue pai	96
+刑事人类学派	xing shi ren lei xue pai	94
+刑事社会学派	xing shi she hui xue pai	90
+刑事实证学派	xing shi shi zheng xue pai	92
+刑事政策学派	xing shi zheng ce xue pai	89
+行为人主义	xing wei ren zhu yi	78
+行为主义	xing wei zhu yi	79
+一般预防主义	yi ban yu fang zhu yi	36
+意大利学派	yi da li xue pai	91
+意思必至论	yi si bi zhi lun	73
+意思责任论	yi si ze ren lun	24
+预防刑法论	yu fang xing fa lun	62
+预防主义	yu fang zhu yi	50
+震慑主义	zhen she zhu yi	44
+征表主义	zheng biao zhu yi	69
+正义论	zheng yi lun	33
+主观主义	zhu guan zhu yi	80
+自然犯罪论	zi ran fan zui lun	61
+自由刑单一化	zi you xing dan yi hua	13
+自由刑的纯化	zi you xing de chun hua	12
+自由意志论	zi you yi zhi lun	74
+罪犯生产说	zui fan sheng chan shuo	60

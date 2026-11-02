@@ -1,0 +1,252 @@
+# 词库名称: 超声学
+# 词库分类: 其它
+# 词库描述: 常用的超声医学
+# 词条样例: 肝脏、液性暗区、液性、强光斑、肝后叶、左后叶
+# 解析词数: 245
+# 解析异常: 0
+
+暗区	an qu	231
+斑块	ban kuai	62
+包块	bao kuai	81
+不均	bu jun	93
+充盈	chong ying	105
+错构瘤	cuo gou liu	188
+大量	da liang	130
+大小	da xiao	24
+单层	dan ceng	126
+胆固醇	dan gu chun	217
+胆结石	dan jie shi	222
+胆囊	dan nang	223
+胆囊壁	dan nang bi	218
+胆囊炎	dan nang yan	207
+胆囊已切除	dan nang yi qie chu	204
+单胎妊娠	dan tai ren shen	33
+胆盐沉积	dan yan chen ji	219
+胆总管	dan zong guan	210
+低回声	di hui sheng	236
+动脉	dong mai	52
+窦部	dou bu	56
+堆积	dui ji	215
+多发性	duo fa xing	189
+多枚	duo mei	145
+发育中	fa yu zhong	148
+分布	fen bu	94
+分叉处	fen cha chu	55
+分离	fen li	193
+附睾	fu gao	72
+附睾头	fu gao tou	70
+附睾尾	fu gao wei	69
+腹股沟	fu gu gou	2
+附件	fu jian	169
+腹径	fu jing	40
+腹腔	fu qiang	20
+副乳	fu ru	76
+钙化灶	gai hua zao	114
+肝后叶	gan hou ye	228
+肝囊肿	gan nang zhong	242
+肝脓肿	gan nong zhong	3
+肝前叶	gan qian ye	229
+肝硬化	gan ying hua	59
+肝右叶	gan you ye	243
+肝脏	gan zang	245
+肝左叶	gan zuo ye	244
+高回声	gao hui sheng	238
+睾丸	gao wan	75
+宫颈	gong jing	140
+宫颈肥大	gong jing fei da	138
+宫内早孕	gong nei zao yun	23
+宫腔	gong qiang	136
+宫腔分离	gong qiang fen li	137
+股骨长	gu gu zhang	34
+光带分隔	guang dai fen ge	7
+腘窝	guo wo	1
+后壁	hou bi	134
+后壁胎盘	hou bi tai pan	45
+后位	hou wei	132
+弧形	hu xing	112
+黄体血肿	huang ti xue zhong	151
+回声	hui sheng	95
+浑浊区	hun zhuo qu	8
+火海样	huo hai yang	87
+集合系统	ji he xi tong	194
+几枚	ji mei	147
+极少量	ji shao liang	127
+畸胎瘤	ji tai liu	152
+急性	ji xing	205
+积液	ji ye	166
+甲状腺	jia zhuang xian	100
+建议进一步检查	jian yi jin yi bu jian cha	123
+浆膜下	jiang mo xia	142
+结节	jie jie	5
+结晶	jie jing	216
+结石	jie shi	221
+节育环	jie yu huan	156
+颈部	jing bu	30
+颈动脉	jing dong mai	67
+静脉	jing mai	51
+精索	jing suo	68
+空腹	kong fu	122
+扩张	kuo zhang	209
+阑尾	lan wei	14
+良好	liang hao	104
+淋巴结	lin ba jie	86
+卵巢囊肿	luan chao nang zhong	162
+卵黄囊	luan huang nang	27
+卵泡	luan pao	150
+略大	lue da	98
+略小	lue xiao	97
+慢性	man xing	206
+慢性肝病	man xing gan bing	58
+毛糙	mao cao	212
+门静脉	men jing mai	225
+密集	mi ji	92
+内膜	nei mo	164
+内膜增厚	nei mo zeng hou	163
+粘膜下	nian mo xia	141
+膀胱	pang guang	110
+膀胱壁	pang guang bi	109
+膀胱结石	pang guang jie shi	108
+膀胱占位	pang guang zhan wei	106
+胚芽	pei ya	26
+盆腔	pen qiang	167
+盆腔积液	pen qiang ji ye	168
+脾静脉	pi jing mai	224
+脾破裂	pi po lie	199
+皮下	pi xia	9
+脾脏	pi zang	200
+皮质	pi zhi	174
+脾肿大	pi zhong da	197
+脐带绕颈	qi dai rao jing	29
+前壁	qian bi	135
+前壁胎盘	qian bi tai pan	46
+欠佳	qian jia	102
+欠均	qian jun	4
+前列腺	qian lie xian	115
+前位	qian wei	133
+前置胎盘	qian zhi tai pan	44
+强光斑	qiang guang ban	230
+强光带	qiang guang dai	111
+强光点	qiang guang dian	214
+强光团	qiang guang tuan	213
+强回声	qiang hui sheng	234
+巧克力囊肿	qiao ke li nang zhong	153
+鞘膜积液	qiao mo ji ye	71
+轻度	qing du	79
+请结合临床	qing jie he lin chuang	121
+缺如	que ru	183
+乳房	ru fang	84
+上段	shang duan	118
+上级	shang ji	177
+尚可	shang ke	103
+稍低回声	shao di hui sheng	237
+稍高回声	shao gao hui sheng	239
+少量	shao liang	128
+肾囊肿	shen nang zhong	187
+肾上腺	shen shang xian	171
+肾盂	shen yu	173
+肾柱	shen zhu	172
+输卵管	shu luan guan	159
+数枚	shu mei	146
+输尿管	shu niao guan	119
+栓塞	shuan se	63
+双侧	shuang ce	120
+双侧胸腔	shuang ce xiong qiang	16
+双层	shuang ceng	125
+双顶径	shuang ding jing	47
+双肾积水	shuang shen ji shui	190
+双肾囊肿	shuang shen nang zhong	184
+双胎妊娠	shuang tai ren shen	31
+水肿	shui zhong	202
+随诊	sui zhen	124
+胎儿	tai er	48
+胎儿存活	tai er cun huo	32
+体积	ti ji	99
+头臀长	tou tun chang	42
+臀位	tun wei	35
+未见	wei jian	15
+无回声	wu hui sheng	235
+下段	xia duan	116
+下级	xia ji	175
+下移	xia yi	155
+纤维瘤	xian wei liu	96
+小暗区	xiao an qu	154
+小房小梁	xiao fang xiao liang	107
+小结节	xiao jie jie	6
+小叶增生	xiao ye zeng sheng	80
+心搏	xin bo	25
+胸径	xiong jing	41
+胸腔	xiong qiang	19
+血管瘤	xue guan liu	240
+血流通畅	xue liu tong chang	64
+血流信号	xue liu xin hao	90
+血肿	xue zhong	198
+羊水深度	yang shui shen du	43
+液性	ye xing	232
+液性暗区	ye xing an qu	233
+一般	yi ban	101
+胰腺	yi xian	203
+移植肾	yi zhi shen	178
+硬化	ying hua	60
+右侧睾丸	you ce gao wan	73
+右侧颈动脉	you ce jing dong mai	65
+右侧卵巢	you ce luan chao	160
+右侧输卵管	you ce shu luan guan	157
+右侧胸腔	you ce xiong qiang	17
+右侧叶	you ce ye	88
+右后叶	you hou ye	226
+右乳	you ru	82
+右上腹	you shang fu	11
+右上肢	you shang zhi	53
+右肾	you shen	195
+右肾积水	you shen ji shui	191
+右肾囊肿	you shen nang zhong	185
+右肾缺如	you shen que ru	181
+右肾已切除	you shen yi qie chu	179
+优势	you shi	149
+右下腹	you xia fu	10
+右下肢	you xia zhi	49
+右枕后	you zhen hou	36
+右枕前	you zhen qian	38
+孕囊	yun nang	28
+早孕	zao yun	22
+早早孕	zao zao yun	21
+增厚	zeng hou	211
+增强	zeng qiang	91
+增生	zeng sheng	113
+占位	zhan wei	208
+脂肪肝	zhi fang gan	241
+脂肪瘤	zhi fang liu	85
+肿大	zhong da	201
+重度	zhong du	77
+中度	zhong du	78
+中段	zhong duan	117
+中级	zhong ji	176
+中量	zhong liang	129
+中位	zhong wei	131
+粥样	zhou yang	61
+潴留性	zhu liu xing	139
+赘生物	zhui sheng wu	220
+子宫	zi gong	170
+子宫肌瘤	zi gong ji liu	165
+子宫腺肌瘤	zi gong xian ji liu	143
+子宫腺肌症	zi gong xian ji zheng	144
+阻力指数	zu li zhi shu	57
+左侧睾丸	zuo ce gao wan	74
+左侧颈动脉	zuo ce jing dong mai	66
+左侧卵巢	zuo ce luan chao	161
+左侧输卵管	zuo ce shu luan guan	158
+左侧胸腔	zuo ce xiong qiang	18
+左侧叶	zuo ce ye	89
+左后叶	zuo hou ye	227
+左乳	zuo ru	83
+左上腹	zuo shang fu	13
+左上肢	zuo shang zhi	54
+左肾	zuo shen	196
+左肾积水	zuo shen ji shui	192
+左肾囊肿	zuo shen nang zhong	186
+左肾缺如	zuo shen que ru	182
+左肾已切除	zuo shen yi qie chu	180
+左下腹	zuo xia fu	12
+左下肢	zuo xia zhi	50
+左枕后	zuo zhen hou	37
+左枕前	zuo zhen qian	39

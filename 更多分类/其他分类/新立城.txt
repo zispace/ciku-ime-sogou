@@ -1,0 +1,67 @@
+# 词库名称: 新立城
+# 词库分类: 其他
+# 词库描述: 新立城税务所
+# 词条样例: 净月旅游开发区、生产经营地址、齐家村上齐家屯、爱国村、爱国村西生产屯、爱国村赵家洼子屯
+# 解析词数: 60
+# 解析异常: 0
+
+爱国村	ai guo cun	48
+爱国村后山屯	ai guo cun hou shan tun	47
+爱国村前山屯	ai guo cun qian shan tun	46
+爱国村西生产屯	ai guo cun xi sheng chan tun	45
+爱国村赵家洼子屯	ai guo cun zhao jia wa zi tun	44
+曹家屯	cao jia tun	49
+长春净月经济开发区	chang chun jing yue jing ji kai fa qu	4
+长春市净月经济开发区	chang chun shi jing yue jing ji kai fa qu	5
+长东公路	chang dong gong lu	43
+长伊公路	chang yi gong lu	42
+长伊公路公里	chang yi gong lu gong li	41
+丰收村	feng shou cun	40
+福祉大路	fu zhi da lu	39
+福祉大路号	fu zhi da lu hao	6
+工业区齐家村下齐家屯	gong ye qu qi jia cun xia qi jia tun	38
+国家税务局	guo jia shui wu ju	3
+后山屯	hou shan tun	37
+金碧街	jin bi jie	36
+净月国税	jing yue guo shui	2
+净月旅游开发区	jing yue lv you kai fa qu	58
+净月潭	jing yue tan	59
+靠边王屯	kao bian wang tun	35
+逯瓦房屯	lu wa fang tun	34
+农大北四路	nong da bei si lu	33
+齐家村	qi jia cun	32
+齐家村东边王屯	qi jia cun dong bian wang tun	31
+齐家村范家桥屯	qi jia cun fan jia qiao tun	54
+齐家村靠边王屯	qi jia cun kao bian wang tun	30
+齐家村上齐家	qi jia cun shang qi jia	29
+齐家村上齐家屯	qi jia cun shang qi jia tun	53
+生产经营地址	sheng chan jing ying di zhi	56
+十里堡村	shi li pu cun	28
+十里堡村前十里屯	shi li pu cun qian shi li tun	50
+苏家窝铺	su jia wo pu	27
+五四村	wu si cun	55
+五四村东逯家屯	wu si cun dong lu jia tun	26
+五四村东苏家屯	wu si cun dong su jia tun	25
+五四村靠边孙	wu si cun kao bian sun	24
+五四村李家洼子屯	wu si cun li jia wa zi tun	23
+五四村苏家窝卜屯	wu si cun su jia wo bu tun	22
+五四村西边孙屯	wu si cun xi bian sun tun	21
+五四村西苏家屯	wu si cun xi su jia tun	20
+五四村赵家窝堡	wu si cun zhao jia wo bao	19
+五四村赵家窝卜屯	wu si cun zhao jia wo bu tun	18
+五四村钟家窑屯	wu si cun zhong jia yao tun	17
+下齐家屯	xia qi jia tun	16
+先锋村	xian feng cun	51
+小东沟屯	xiao dong gou tun	15
+小合台工业区	xiao he tai gong ye qu	14
+小街一委	xiao jie yi wei	13
+小南沟屯	xiao nan gou tun	12
+新城大街	xin cheng da jie	11
+新立	xin li	1
+新立城爱国村	xin li cheng ai guo cun	10
+新立城齐家村	xin li cheng qi jia cun	9
+新立城税务所	xin li cheng shui wu suo	60
+新立城镇	xin li cheng zhen	57
+新立城镇爱国村	xin li cheng zhen ai guo cun	52
+永新村东靠边王	yong xin cun dong kao bian wang	8
+玉潭镇黎明村	yu tan zhen li ming cun	7

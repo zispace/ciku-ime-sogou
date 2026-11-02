@@ -1,0 +1,150 @@
+# 词库名称: 网游-梦幻封神
+# 词库分类: 其它
+# 词库描述: 更多《网游-梦幻封神》信息请浏览 http://xin.766.com/
+# 词条样例: 碧游护法、稻草人、百年山魈、崩击、穿云关
+# 解析词数: 143
+# 解析异常: 0
+
+八角鹿	ba jiao lu	143
+八尾狐狸	ba wei hu li	142
+百年山魈	bai nian shan xiao	141
+被操控的沙匪头领	bei cao kong de sha fei tou ling	139
+北幽骠骑	bei you piao qi	140
+崩击	beng ji	138
+碧游宫弟子	bi you gong di zi	137
+碧游护法	bi you hu fa	136
+蔡包子	cai bao zi	135
+藏宝室	cang bao shi	134
+陈桐	chen tong	133
+陈梧	chen wu	132
+赤炎虎卫	chi yan hu wei	131
+穿云关	chuan yun guan	130
+大乘	da cheng	129
+稻草人	dao cao ren	128
+道德真君	dao de zhen jun	127
+道行天尊	dao heng tian zun	126
+东伯侯前哨	dong bo hou qian shao	125
+锻体	duan ti	124
+多宝道人	duo bao dao ren	123
+返虚	fan xu	122
+孤竹叛军	gu zhu pan jun	121
+怪物列表	guai wu lie biao	120
+合体	he ti	119
+化神	hua shen	117
+花妖	hua yao	118
+黄飞虎	huang fei hu	116
+黄滚	huang gun	115
+活血	huo xue	114
+火炎狼	huo yan lang	113
+己亥仙	ji hai xian	111
+急救	ji jiu	112
+冀州	ji zhou	110
+剑魂	jian hun	109
+剑气	jian qi	108
+姜子牙	jiang zi ya	107
+结丹	jie dan	106
+界牌关	jie pai guan	105
+近程	jin cheng	102
+金庭山弟子	jin ting shan di zi	104
+金仙加持	jin xian jia chi	103
+荆棘	jing ji	101
+九宫山弟子	jiu gong shan di zi	100
+九仙山弟子	jiu xian shan di zi	99
+飓风	ju feng	3
+巨力加持	ju li jia chi	98
+孔雀明王	kong que ming wang	97
+狼妖	lang yao	96
+雷震子	lei zhen zi	95
+力牧	li mu	94
+炼气	lian qi	93
+炼气士	lian qi shi	92
+梁州	liang zhou	91
+龙须虎	long xu hu	90
+陆人甲	lu ren jia	89
+陆压	lu ya	88
+罗浮洞叛教	luo fu dong pan jiao	87
+梅花鹿	mei hua lu	86
+梦幻封神	meng huan feng shen	85
+魔礼海	mo li hai	84
+魔礼红	mo li hong	83
+魔礼青	mo li qing	82
+魔礼寿	mo li shou	81
+木精	mu jing	79
+木灵	mu ling	78
+木魅	mu mei	76
+墓室	mu shi	80
+木头脸谱	mu tou lian pu	77
+南极仙翁	nan ji xian weng	74
+哪吒	ne zha	75
+逆转气血	ni zhuan qi xue	73
+叛军武士	pan jun wu shi	72
+陪俑室	pei yong shi	71
+霹雳	pi li	70
+琵琶洞	pi pa dong	69
+普贤道人	pu xian dao ren	68
+岐山树妖	qi shan shu yao	6
+强盗	qiang dao	67
+清灵	qing ling	65
+青年道人	qing nian dao ren	66
+刃齿狼	ren chi lang	64
+三尾妖狐	san wei yao hu	63
+商兵	shang bing	62
+商骑兵	shang qi bing	61
+申公豹	shen gong bao	60
+神仙时装	shen xian shi zhuang	59
+世界地图	shi jie di tu	57
+石头人	shi tou ren	58
+守天将	shou tian jiang	56
+树怪	shu guai	55
+双盾	shuang dun	54
+水晶虎	shui jing hu	53
+汜水关	si shui guan	5
+苏妲己	su da ji	52
+太乙真人	tai yi zhen ren	51
+天雷帮暴民	tian lei bang bao min	50
+天雷帮匪徒	tian lei bang fei tu	49
+铁背鳌	tie bei ao	48
+潼关	tong guan	4
+通天教主	tong tian jiao zhu	47
+土行孙	tu xing sun	46
+闻仲	wen zhong	45
+五行逆转	wu xing ni zhuan	44
+西周斥候	xi zhou chi hou	43
+西周前哨	xi zhou qian shao	42
+西周轻骑	xi zhou qing qi	41
+西周细作	xi zhou xi zuo	40
+小雉	xiao zhi	39
+蝎子	xie zi	38
+杨戬	yang jian	37
+药师	yao shi	36
+野狐妖	ye hu yao	35
+隐刀	yin dao	28
+殷商前军	yin shang qian jun	34
+殷商强盗	yin shang qiang dao	33
+殷商散兵	yin shang san bing	32
+殷商细作	yin shang xi zuo	31
+殷商游勇	yin shang you yong	30
+银鬃猪	yin zong zhu	29
+雍州	yong zhou	27
+游戏资料	you xi zi liao	25
+幽州	you zhou	26
+余化	yu hua	24
+玉石琵琶精	yu shi pi pa jing	23
+玉虚宫弟子	yu xu gong di zi	22
+豫州	yu zhou	21
+远程	yuan cheng	18
+远近程	yuan jin cheng	17
+元始天尊	yuan shi tian zun	20
+元婴	yuan ying	19
+云中子	yun zhong zi	16
+战士	zhan shi	15
+张凤	zhang feng	14
+赵公明	zhao gong ming	13
+正殿	zheng dian	12
+雉鸡洞	zhi ji dong	2
+雉鸡精	zhi ji jing	1
+终南山弟子	zhong nan shan di zi	11
+周朝骑兵	zhou chao qi bing	10
+周朝士兵	zhou chao shi bing	9
+周武王	zhou wu wang	8
+筑基	zhu ji	7

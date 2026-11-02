@@ -1,0 +1,75 @@
+# 词库名称: 凤阳地名
+# 词库分类: 其他
+# 词库描述: 地名
+# 词条样例: 后郢、刘府、宋集、龙坝
+# 解析词数: 68
+# 解析异常: 0
+
+板桥	ban qiao	33
+曹店	cao dian	43
+陈湾	chen wan	10
+陈圩	chen wei	44
+城北	cheng bei	66
+城东	cheng dong	9
+城南	cheng nan	8
+大庙	da miao	6
+大溪河	da xi he	25
+丁张	ding zhang	31
+二铺	er pu	12
+二十郢	er shi ying	39
+凤阳	feng yang	68
+凤阳山	feng yang shan	16
+宫集	gong ji	48
+顾台	gu tai	37
+官地	guan di	45
+官沟	guan gou	41
+关塘	guan tang	18
+官塘	guan tang	61
+观音堂	guan yin tang	30
+红心	hong xin	21
+后郢	hou ying	51
+欢塘	huan tang	47
+黄马	huang ma	17
+黄湾	huang wan	32
+江山	jiang shan	27
+京山	jing shan	13
+考城	kao cheng	56
+李二庄	li er zhuang	34
+亮岗	liang gang	7
+临淮	lin huai	67
+灵泉	ling quan	54
+刘府	liu fu	62
+琉璃岗	liu li gang	3
+龙坝	long ba	60
+楼店	lou dian	58
+鹿塘	lu tang	1
+马湖	ma hu	59
+梅市	mei shi	19
+门台	men tai	38
+牌坊	pai fang	28
+前郢	qian ying	52
+清塘	qing tang	14
+燃灯	ran deng	23
+山马	shan ma	53
+石门山	shi men shan	24
+双碑	shuang bei	36
+水平	shui ping	35
+四杜	si du	57
+宋集	song ji	64
+汤田	tang tian	42
+头铺	tou pu	11
+王湖	wang hu	55
+武店	wu dian	63
+邬岗	wu gang	4
+西泉	xi quan	50
+西泉街	xi quan jie	49
+小岗村	xiao gang cun	22
+小溪河	xiao xi he	26
+严桥	yan qiao	46
+杨山	yang shan	20
+殷涧	yin jian	65
+岳林	yue lin	2
+枣巷	zao xiang	29
+钟楼	zhong lou	40
+周圩	zhou wei	5
+总铺	zong pu	15

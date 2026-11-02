@@ -1,0 +1,156 @@
+# 词库名称: SHANA
+# 词库分类: 其他
+# 词库描述: SHANA 相关
+# 词条样例: 田中荣太、池速人、绪方真竹、马可西亚斯、威尔艾米娜卡梅尔
+# 解析词数: 149
+# 解析异常: 0
+
+阿拉斯特尔	a la si te er	126
+爱染他	ai ran ta	107
+爱染自	ai ran zi	105
+奥尔冈	ao er gang	111
+翱翔天壤之人	ao xiang tian rang zhi ren	5
+白石凉子	bai shi liang zi	18
+坂井千草	ban jing qian cao	142
+坂井悠二	ban jing you er	97
+宝亀克寿	bao gui ke shou	9
+宝具	bao ju	59
+暴君	bao jun	35
+贝露佩欧露	bei lu pei ou lu	113
+玻璃坛	bo li tan	50
+菠萝面包	bo luo mian bao	34
+彩飘	cai piao	99
+池速人	chi su ren	143
+川澄绫子	chuan cheng ling zi	28
+存在	cun zai	6
+存在之力	cun zai zhi li	86
+大御巫	da yu wu	36
+悼词的咏唱者	dao ci de yong chang zhe	131
+蒂丽亚	di li ya	118
+蒂雅玛特	di ya ma te	125
+钉宫理恵	ding gong li hui	31
+顶座	ding zuo	104
+渡辺明乃	du bian ming nai	15
+法利亚格尼	fa li ya ge ni	121
+非常手段	fei chang shou duan	60
+菲蕾丝	fei lei si	109
+绯色之空	fei se zhi kong	7
+飞田展男	fei tian zhan nan	8
+封绝	feng jue	70
+风之轮转	feng zhi lun zhuan	63
+弗来姆黑兹	fu lai mu hei zi	92
+冈村明美	gang cun ming mei	11
+高桥弥七郎	gao qiao mi qi lang	32
+格利摩尔	ge li mo er	123
+赫卡特	he ka te	114
+黑卡蒂	hei ka di	116
+黑卡特	hei ka te	115
+红泪	hong lei	2
+红世	hong shi	87
+红世魔王	hong shi mo wang	89
+红世使徒	hong shi shi tu	88
+红之静寂	hong zhi jing ji	3
+虹之翼	hong zhi yi	101
+化装舞会	hua zhuang wu hui	78
+火炬	huo ju	84
+火雾战士	huo wu zhan shi	1
+火焰之雾	huo yan zhi wu	90
+祭礼之蛇	ji li zhi she	98
+吉田一美	ji tian yi mei	148
+菅生隆之	jian sheng long zhi	12
+江原正士	jiang yuan zheng shi	29
+皆川纯子	jie chuan chun zi	10
+杰塔托拉	jie ta tuo la	51
+近藤孝行	jin teng xiao xing	23
+近卫史	jin wei shi	140
+旧依田百货	jiu yi tian bai huo	43
+凯那	kai na	47
+克库特斯	ke ku te si	124
+刻印	ke yin	65
+拉米	la mi	120
+蓝天	lan tian	53
+黎沙弗	li sha fu	49
+磷子	lin zi	85
+灵火	ling huo	82
+铃木建央	ling mu jian yang	13
+零时迷子	ling shi mi zi	56
+琉眼	liu yan	103
+螺旋风琴	luo xuan feng qin	108
+马可西亚斯	ma ke xi ya si	136
+玛琼琳朵	ma qiong lin duo	137
+梅利希姆	mei li xi mu	110
+梦幻冠带	meng huan guan dai	127
+密器	mi qi	74
+密斯提斯	mi si ti si	75
+逆理裁判者	ni li cai pan zhe	102
+殴格尔	ou ge er	52
+泡沫锁链	pao mo suo lian	55
+佩尔苏娜	pei er su na	122
+平井由佳里	ping jing you jia li	145
+平井缘	ping jing yuan	146
+破灭之炎	po mie zhi yan	91
+千变	qian bian	106
+千征令	qian zheng ling	100
+清川元梦	qing chuan yuan meng	19
+清秋祭	qing qiu ji	38
+日野聡	ri ye cong	30
+蹂躏爪牙	rou lin zhao ya	128
+三宅健太	san zhai jian tai	17
+杀戮的即兴诗	sha lu de ji xing shi	67
+圣灯	sheng deng	81
+圣痕	sheng hen	66
+圣火	sheng huo	83
+生天目仁美	sheng tian mu ren mei	26
+苏拉特	su la te	119
+天道宫	tian dao gong	40
+甜瓜面包	tian gua mian bao	33
+天目一个	tian mu yi ge	96
+天壤劫火	tian rang jie huo	129
+田中荣太	tian zhong rong tai	144
+调音师	tiao yin shi	80
+吞食城市	tun shi cheng shi	69
+托卡	tuo ka	62
+外界宿	wai jie su	79
+万条巧手	wan tiao qiao shou	130
+威尔艾米娜卡梅尔	wei er ai mi na ka mei er	135
+威奈	wei nai	112
+吸血鬼布罗特萨奥格	xi xue gui bu luo te sa ao ge	46
+夏娜	xia na	139
+显现	xian xian	76
+小齿轮	xiao chi lun	61
+小林由美子	xiao lin you mei zi	21
+小西克幸	xiao xi ke xing	14
+协助者	xie zhu zhe	77
+幸福扳机	xing fu ban ji	54
+星黎殿	xing li dian	39
+星球	xing qiu	64
+修德南	xiu de nan	117
+绪方真竹	xu fang zhen zhu	141
+亚拉斯特尔	ya la si te er	138
+炎发灼眼	yan fa zhuo yan	134
+炎发灼眼的杀手	yan fa zhuo yan de sha shou	133
+炎发灼眼的追捕者	yan fa zhuo yan de zhui bu zhe	132
+岩田光央	yan tian guang yang	25
+炎之部族	yan zhi bu zu	93
+摇篮花园	yao lan hua yuan	68
+野岛健児	ye dao jian er	24
+野岛裕史	ye dao yu shi	22
+夜笠	ye li	57
+伊藤静	yi teng jing	16
+隐匿的圣堂	yin ni de sheng tang	48
+樱井智	ying jing zhi	27
+御崎大桥	yu qi da qiao	41
+御崎高中	yu qi gao zhong	44
+御崎市	yu qi shi	45
+鱼鹰节	yu ying jie	37
+约定的二人	yue ding de er ren	94
+约翰	yue han	95
+在黎明苏醒的少女	zai li ming su xing de shao nv	4
+真南川	zhen nan chuan	42
+贽殿遮那	zhi dian zhe na	58
+灼眼的夏娜	zhuo yan de xia na	149
+自在法	zi zai fa	73
+自在师	zi zai shi	71
+自在式	zi zai shi	72
+诹访部顺一	zou fang bu shun yi	20
+佐藤启作	zuo teng qi zuo	147

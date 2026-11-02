@@ -1,0 +1,195 @@
+# 词库名称: 企业名单
+# 词库分类: 其他
+# 词库描述: 自用的化工类名单
+# 词条样例: 安庆信一贸易有限公司、叶集林星精细化工有限责任公司、安徽昊源化工集团有限公司界首分公司、丹阳市协能电力燃料有限公司、临泉县利达煤炭有限公司
+# 解析词数: 188
+# 解析异常: 0
+
+安徽贝克联合制药有限公司	an hui bei ke lian he zhi yao you xian gong si	92
+安徽阜南县富林精细化工有限公司	an hui fu nan xian fu lin jing xi hua gong you xian gong si	133
+安徽阜南县祥宇化工有限公司	an hui fu nan xian xiang yu hua gong you xian gong si	134
+安徽福瑞祺食品香料有限公司	an hui fu rui qi shi pin xiang liao you xian gong si	151
+安徽阜阳华源纺织有限公司	an hui fu yang hua yuan fang zhi you xian gong si	145
+安徽阜阳金火焰工业燃气有限责任公司	an hui fu yang jin huo yan gong ye ran qi you xian ze ren gong si	159
+安徽国祯太平洋电力有限公司	an hui guo zhen tai ping yang dian li you xian gong si	188
+安徽昊源化工集团有限公司	an hui hao yuan hua gong ji tuan you xian gong si	106
+安徽昊源化工集团有限公司界首分公司	an hui hao yuan hua gong ji tuan you xian gong si jie shou fen gong si	177
+安徽蓝天巾被有限公司	an hui lan tian jin bei you xian gong si	184
+安徽人和木业有限公司	an hui ren he mu ye you xian gong si	73
+安徽申皖纺织有限公司	an hui shen wan fang zhi you xian gong si	47
+安徽省长临纺织品有限公司	an hui sheng chang lin fang zhi pin you xian gong si	187
+安徽省阜南县化工总厂	an hui sheng fu nan xian hua gong zong chang	175
+安徽省阜阳市曙源商贸有限公司	an hui sheng fu yang shi shu yuan shang mao you xian gong si	5
+安徽省阜阳市植物油厂	an hui sheng fu yang shi zhi wu you chang	143
+安徽省临泉县文王酒类有限公司	an hui sheng lin quan xian wen wang jiu lei you xian gong si	169
+安徽省临泉县永信食品有限公司	an hui sheng lin quan xian yong xin shi pin you xian gong si	137
+安徽省六安市建来化工有限公司	an hui sheng lu an shi jian lai hua gong you xian gong si	154
+安徽省太湖县林星板业有限公司	an hui sheng tai hu xian lin xing ban ye you xian gong si	91
+安徽省颍上鑫泰化工有限责任公司	an hui sheng ying shang xin tai hua gong you xian ze ren gong si	2
+安徽天大石油管材股份有限公司	an hui tian da shi you guan cai gu fen you xian gong si	142
+安庆新亚菱化工有限公司	an qing xin ya ling hua gong you xian gong si	108
+安庆信一贸易有限公司	an qing xin yi mao yi you xian gong si	182
+长城电器集团有限公司	chang cheng dian qi ji tuan you xian gong si	36
+常熟市大诚服装有限公司	chang shu shi da cheng fu zhuang you xian gong si	15
+常熟市高威纺织品有限公司	chang shu shi gao wei fang zhi pin you xian gong si	16
+常熟市锦江经贸有限公司	chang shu shi jin jiang jing mao you xian gong si	18
+常熟市勤浩针织服装有限公司	chang shu shi qin hao zhen zhi fu zhuang you xian gong si	14
+常州华尔盛物资有限公司	chang zhou hua er sheng wu zi you xian gong si	123
+常州赛力木业有限公司	chang zhou sai li mu ye you xian gong si	19
+常州市日利物资有限公司	chang zhou shi ri li wu zi you xian gong si	76
+常州市中意食品有限公司	chang zhou shi zhong yi shi pin you xian gong si	52
+常州市庄朕商贸有限公司	chang zhou shi zhuang zhen shang mao you xian gong si	20
+巢湖市金维贸易有限公司	chao hu shi jin wei mao yi you xian gong si	53
+潮州金亨鞋业工贸有限公司	chao zhou jin heng xie ye gong mao you xian gong si	1
+重庆顺华滚装船运输有限公司	chong qing shun hua gun zhuang chuan yun shu you xian gong si	149
+大冶特除钢股份有限公司	da ye te chu gang gu fen you xian gong si	121
+丹阳市埤城化工厂	dan yang shi pi cheng hua gong chang	25
+丹阳市协能电力燃料有限公司	dan yang shi xie neng dian li ran liao you xian gong si	176
+德清县恒贸化工有限公司	de qing xian heng mao hua gong you xian gong si	39
+登封电厂集团有限公司第一煤矿	deng feng dian chang ji tuan you xian gong si di yi mei kuang	167
+福利永丰冷冻厂	fu li yong feng leng dong chang	164
+阜阳大亚装饰材料有限公司	fu yang da ya zhuang shi cai liao you xian gong si	180
+阜阳市公路工程有限责任公司	fu yang shi gong lu gong cheng you xian ze ren gong si	166
+阜阳市华鑫化工有限公司	fu yang shi hua xin hua gong you xian gong si	158
+阜阳市君勃商贸有限公司	fu yang shi jun bo shang mao you xian gong si	152
+阜阳市康伟蒜制品有限公司	fu yang shi kang wei suan zhi pin you xian gong si	144
+阜阳市众力化工有限公司	fu yang shi zhong li hua gong you xian gong si	130
+杭州大自然有机化工实业有限公司	hang zhou da zi ran you ji hua gong shi ye you xian gong si	132
+杭州宏图化工有限公司	hang zhou hong tu hua gong you xian gong si	109
+杭州九天机电化工有限公司	hang zhou jiu tian ji dian hua gong you xian gong si	93
+杭州临安锦南化工有限公司	hang zhou lin an jin nan hua gong you xian gong si	116
+杭州萧山永泵箱包织选厂	hang zhou xiao shan yong beng xiang bao zhi xuan chang	34
+杭州萧山振光化工物资有限公司	hang zhou xiao shan zhen guang hua gong wu zi you xian gong si	127
+杭州芸瑛化工染料有限公司	hang zhou yun ying hua gong ran liao you xian gong si	115
+杭州争光塑料化工有限公司	hang zhou zheng guang su liao hua gong you xian gong si	94
+合肥博强混凝土外加剂有限公司	he fei bo qiang hun ning tu wai jia ji you xian gong si	8
+合肥大通化工染料有限公司	he fei da tong hua gong ran liao you xian gong si	185
+合肥莱克贸易有限公司	he fei lai ke mao yi you xian gong si	98
+合肥荣轶化工材料有限责任公司	he fei rong yi hua gong cai liao you xian ze ren gong si	186
+合肥市威士通商贸有限公司	he fei shi wei shi tong shang mao you xian gong si	43
+合肥维平商贸有限公司	he fei wei ping shang mao you xian gong si	75
+合肥银坤商贸有限责任公司	he fei yin kun shang mao you xian ze ren gong si	81
+河南蓝天集团光山化工分公司	he nan lan tian ji tuan guang shan hua gong fen gong si	139
+河南平禹煤电有限责任公司	he nan ping yu mei dian you xian ze ren gong si	155
+河南省旭东升商贸有限责任公司	he nan sheng xu dong sheng shang mao you xian ze ren gong si	160
+河南新乡鸿泰纸业有限公司	he nan xin xiang hong tai zhi ye you xian gong si	4
+湖南泰发工贸有限公司	hu nan tai fa gong mao you xian gong si	172
+湖南智成化工有限公司	hu nan zhi cheng hua gong you xian gong si	40
+湖州德兴化工物资有限公司	hu zhou de xing hua gong wu zi you xian gong si	95
+湖州市飞英化学试剂经营部	hu zhou shi fei ying hua xue shi ji jing ying bu	117
+湖州亚邦生物工程有限公司	hu zhou ya bang sheng wu gong cheng you xian gong si	45
+嘉兴金鹏工具有限公司	jia xing jin peng gong ju you xian gong si	33
+嘉兴市泰旗化工染料贸易有限公司	jia xing shi tai qi hua gong ran liao mao yi you xian gong si	49
+江苏富士莱实业有限公司	jiang su fu shi lai shi ye you xian gong si	17
+江苏金厦建设集团有限公司地基基础分公司	jiang su jin xia jian she ji tuan you xian gong si di ji ji chu fen gong si	153
+江苏省常熟市农业生产资料公司	jiang su sheng chang shu shi nong ye sheng chan zi liao gong si	60
+江苏兴港建设集团有限公司基础分公司	jiang su xing gang jian she ji tuan you xian gong si ji chu fen gong si	173
+江苏源芳基础工程有限公司	jiang su yuan fang ji chu gong cheng you xian gong si	161
+江阴龙利达人造革有限公司	jiang yin long li da ren zao ge you xian gong si	37
+界首市晨发塑业有限公司	jie shou shi chen fa su ye you xian gong si	148
+界首市可发塑化有限公司	jie shou shi ke fa su hua you xian gong si	163
+界首市磊鑫塑胶制品有限公司	jie shou shi lei xin su jiao zhi pin you xian gong si	131
+界首市林森橡塑有限公司	jie shou shi lin sen xiang su you xian gong si	129
+界首市益达塑料有限责任公司	jie shou shi yi da su liao you xian ze ren gong si	147
+界首市宇财塑料有限公司	jie shou shi yu cai su liao you xian gong si	146
+靖江市新一食品	jing jiang shi xin yi shi pin	44
+兰溪市恒通能源有限公司	lan xi shi heng tong neng yuan you xian gong si	89
+连云港三吉利化学工业有限公司	lian yun gang san ji li hua xue gong ye you xian gong si	67
+临安诚信化工有限公司	lin an cheng xin hua gong you xian gong si	99
+临安大可化工有限公司	lin an da ke hua gong you xian gong si	82
+临泉县洁能电力有限公司电力安装分公司	lin quan xian jie neng dian li you xian gong si dian li an zhuang fen gong si	10
+临泉县利达煤炭有限公司	lin quan xian li da mei tan you xian gong si	174
+临泉县利达煤炭有限责任公司	lin quan xian li da mei tan you xian ze ren gong si	3
+临泉县亿通贸易有限公司	lin quan xian yi tong mao yi you xian gong si	170
+临泉兴达煤碳有限公司	lin quan xing da mei tan you xian gong si	135
+六安市捷成木业有限公司	lu an shi jie cheng mu ye you xian gong si	101
+六安市荣贵胶合板有限公司	lu an shi rong gui jiao he ban you xian gong si	71
+庐江县常江人造板有限公司	lu jiang xian chang jiang ren zao ban you xian gong si	100
+洛阳骏马化工有限公司	luo yang jun ma hua gong you xian gong si	150
+洛阳市双捷贸易有限公司	luo yang shi shuang jie mao yi you xian gong si	96
+绵阳华联印染有限公司	mian yang hua lian yin ran you xian gong si	63
+南京恒安树脂化学有限公司	nan jing heng an shu zhi hua xue you xian gong si	157
+南京红叶实业总公司	nan jing hong ye shi ye zong gong si	162
+南京凌澄科技实业有限公司	nan jing ling cheng ke ji shi ye you xian gong si	42
+南京梅化精细化工有限公司	nan jing mei hua jing xi hua gong you xian gong si	110
+南通三杰印染有限公司	nan tong san jie yin ran you xian gong si	59
+南通天景化工有限公司	nan tong tian jing hua gong you xian gong si	124
+南阳市卧龙区中州化工原料供应站	nan yang shi wo long qu zhong zhou hua gong yuan liao gong ying zhan	26
+宁波经济技术开发区恒达贸易有限公司	ning bo jing ji ji shu kai fa qu heng da mao yi you xian gong si	12
+宁波经济技术开发区盛隆物资公司	ning bo jing ji ji shu kai fa qu sheng long wu zi gong si	54
+宁波市江北海达化工有限公司	ning bo shi jiang bei hai da hua gong you xian gong si	111
+宁波市三鑫双氧水有限公司	ning bo shi san xin shuang yang shui you xian gong si	62
+宁波市镇海明利物资有限公司	ning bo shi zhen hai ming li wu zi you xian gong si	77
+宁波镇海益明化工有限公司	ning bo zhen hai yi ming hua gong you xian gong si	72
+平顶山市赫阳煤矿物资有限公司	ping ding shan shi he yang mei kuang wu zi you xian gong si	165
+平顶山市立迅贸易有限公司	ping ding shan shi li xun mao yi you xian gong si	138
+平顶山天安煤业股份有限公司	ping ding shan tian an mei ye gu fen you xian gong si	179
+衢州科盛精细化学品有限公司	qu zhou ke sheng jing xi hua xue pin you xian gong si	79
+山西丹峰化工股份有限公司	shan xi dan feng hua gong gu fen you xian gong si	156
+山西晋东南铁路煤炭销售有限公司晋城分公司	shan xi jin dong nan tie lu mei tan xiao shou you xian gong si jin cheng fen gong si	178
+上海凤宫食品有限公司	shang hai feng gong shi pin you xian gong si	50
+上海燎洲贸易有限公司	shang hai liao zhou mao yi you xian gong si	23
+上海双玺化工有限公司	shang hai shuang xi hua gong you xian gong si	112
+上海味好美食品有限公司	shang hai wei hao mei shi pin you xian gong si	65
+上海信易国际贸易有限公司	shang hai xin yi guo ji mao yi you xian gong si	80
+上海怡康粮油食品有限公司	shang hai yi kang liang you shi pin you xian gong si	66
+上虞盛晖化工有限公司	shang yu sheng hui hua gong you xian gong si	41
+绍兴市化工轻工有限公司城东分公司	shao xing shi hua gong qing gong you xian gong si cheng dong fen gong si	11
+绍兴市永宏化工物资有限公司	shao xing shi yong hong hua gong wu zi you xian gong si	83
+绍兴县大洋化工有限公司	shao xing xian da yang hua gong you xian gong si	125
+绍兴县弘杰物资有限公司	shao xing xian hong jie wu zi you xian gong si	119
+绍兴县运源物资有限公司	shao xing xian yun yuan wu zi you xian gong si	104
+绍兴县振西染料有限公司	shao xing xian zhen xi ran liao you xian gong si	70
+绍兴中远化工有限公司	shao xing zhong yuan hua gong you xian gong si	126
+沈阳鸿祥地板革厂	shen yang hong xiang di ban ge chang	24
+四川欣闻物资贸易有限责任公司	si chuan xin wen wu zi mao yi you xian ze ren gong si	57
+苏州新翊橡塑发展有限公司	su zhou xin yi xiang su fa zhan you xian gong si	13
+太和县豪盛商贸有限公司	tai he xian hao sheng shang mao you xian gong si	113
+泰兴市金欣食品有限责任公司	tai xing shi jin xin shi pin you xian ze ren gong si	28
+铜陵泰来物资有限责任公司	tong ling tai lai wu zi you xian ze ren gong si	87
+温州市鹿艺鞋材有限公司	wen zhou shi lu yi xie cai you xian gong si	35
+武汉无机盐化工厂	wu han wu ji yan hua gong chang	122
+武汉振辉经济发展有限责任公司	wu han zhen hui jing ji fa zhan you xian ze ren gong si	141
+芜湖海峰化工有限责任公司	wu hu hai feng hua gong you xian ze ren gong si	6
+芜湖隆威工贸有限公司	wu hu long wei gong mao you xian gong si	7
+芜湖绿宝木业有限公司	wu hu lv bao mu ye you xian gong si	102
+芜湖市化业商贸有限责任公司	wu hu shi hua ye shang mao you xian ze ren gong si	103
+芜湖市瑞科塑脂有限公司	wu hu shi rui ke su zhi you xian gong si	46
+吴江市广达纺织有限公司	wu jiang shi guang da fang zhi you xian gong si	64
+吴江市龙港化工经营部	wu jiang shi long gang hua gong jing ying bu	38
+无锡锦虹化工有限公司	wu xi jin hong hua gong you xian gong si	21
+无锡市川锡化工有限公司	wu xi shi chuan xi hua gong you xian gong si	84
+无锡市富友化工有限公司	wu xi shi fu you hua gong you xian gong si	22
+无锡市雅尔佳化工有限公司	wu xi shi ya er jia hua gong you xian gong si	86
+无锡市永辉化工有限公司	wu xi shi yong hui hua gong you xian gong si	88
+无锡市源汇化工有限公司	wu xi shi yuan hui hua gong you xian gong si	118
+武义县恒大彩塑有限责任公司	wu yi xian heng da cai su you xian ze ren gong si	74
+西安泵阀总厂有限公司	xi an beng fa zong chang you xian gong si	48
+淅川县晨光纸业有限公司	xi chuan xian chen guang zhi ye you xian gong si	78
+襄樊兴鼎建材化工有限责任公司	xiang fan xing ding jian cai hua gong you xian ze ren gong si	183
+信阳鑫鑫木业有限公司	xin yang xin xin mu ye you xian gong si	105
+徐州德阳商贸有限公司	xu zhou de yang shang mao you xian gong si	114
+徐州市纺织局纺织染化料供应	xu zhou shi fang zhi ju fang zhi ran hua liao gong ying	97
+叶集林星精细化工有限责任公司	ye ji lin xing jing xi hua gong you xian ze ren gong si	181
+宜兴市江亚化学有限公司	yi xing shi jiang ya hua xue you xian gong si	51
+宜兴市金丰化工物资有限公司	yi xing shi jin feng hua gong wu zi you xian gong si	27
+永康市信邦塑料制品厂	yong kang shi xin bang su liao zhi pin chang	30
+余姚市黎明油化有限公司	yu yao shi li ming you hua you xian gong si	68
+乐清市八方电器有限公司	yue qing shi ba fang dian qi you xian gong si	32
+岳阳市中顺化工有限公司	yue yang shi zhong shun hua gong you xian gong si	168
+岳阳纸业股份有限公司	yue yang zhi ye gu fen you xian gong si	56
+运城市运昌物资有限公司	yun cheng shi yun chang wu zi you xian gong si	69
+张家港保税区达良国际贸易有限公司	zhang jia gang bao shui qu da liang guo ji mao yi you xian gong si	61
+浙江杭州临安君悦化工有限公司	zhe jiang hang zhou lin an jun yue hua gong you xian gong si	120
+浙江豪杰工贸有限公司	zhe jiang hao jie gong mao you xian gong si	31
+浙江摩兴电器有限公司	zhe jiang mo xing dian qi you xian gong si	29
+镇江李长荣综合石化工业有限公司	zhen jiang li chang rong zong he shi hua gong ye you xian gong si	85
+郑州和安泰商贸有限公司	zheng zhou he an tai shang mao you xian gong si	128
+郑州市大化贸易有限公司	zheng zhou shi da hua mao yi you xian gong si	107
+郑州四通物资有限公司	zheng zhou si tong wu zi you xian gong si	90
+郑州新登集团新登煤业有限公司	zheng zhou xin deng ji tuan xin deng mei ye you xian gong si	171
+中国葛洲坝集团机械船舶有限公司	zhong guo ge zhou ba ji tuan ji xie chuan bo you xian gong si	55
+中国化学工程总公司第十三建设公司	zhong guo hua xue gong cheng zong gong si di shi san jian she gong si	136
+中国石油化工股份有限公司安徽阜阳石油分公司	zhong guo shi you hua gong gu fen you xian gong si an hui fu yang shi you fen gong si	140
+中国石油化工股份有限公司巴陵分公司	zhong guo shi you hua gong gu fen you xian gong si ba ling fen gong si	58
+中铁四局集团建筑工程有限公司	zhong tie si ju ji tuan jian zhu gong cheng you xian gong si	9

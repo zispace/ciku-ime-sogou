@@ -1,0 +1,233 @@
+# 词库名称: 网游-诸侯
+# 词库分类: 其它
+# 词库描述: 继《新魔界》、《生肖传说》上线后，上海鸿利数码（金酷游戏）发布了第三款新作《诸侯》。《诸侯》的故事架空在中国商、周、汉时期，配以厚重的国风舞台，用唯美的奇幻风格再现东方战国烽火乱世的一面。 更多《诸侯》信息请浏览 http://xin.766.com/
+# 词条样例: 霸王卸甲、百步穿杨、苍鬼之晶核、出击要塞、刀枪不入、法术遏制
+# 解析词数: 226
+# 解析异常: 0
+
+霸王卸甲	ba wang xie jia	226
+百步穿杨	bai bu chuan yang	225
+爆裂箭	bao lie jian	223
+暴烈射击	bao lie she ji	224
+变形金工	bian xing jin gong	222
+布料	bu liao	221
+苍鬼之晶核	cang gui zhi jing he	220
+苍鬼之鳞	cang gui zhi lin	219
+苍鬼之魄	cang gui zhi po	218
+赤铁矿石	chi tie kuang shi	217
+炽焰焚烧	chi yan fen shao	216
+出击要塞	chu ji yao sai	215
+春申君	chun shen jun	214
+刺攻	ci gong	213
+大食幻镜	da shi huan jing	212
+刀枪不入	dao qiang bu ru	211
+毒性浸染	du xing jin ran	210
+夺势之伤	duo shi zhi shang	209
+法术遏制	fa shu e zhi	208
+方士	fang shi	207
+飞檐盗	fei yan dao	206
+飞檐宵小	fei yan xiao xiao	205
+高山流水	gao shan liu shui	204
+骨都侯	gu dou hou	202
+鼓起龙吟	gu qi long yin	203
+光芒之矢	guang mang zhi shi	201
+河伯	he bo	200
+横扫千军	heng sao qian jun	199
+荒魂之晶核	huang hun zhi jing he	198
+荒魂之鳞	huang hun zhi lin	197
+荒魂之魄	huang hun zhi po	196
+黄麻	huang ma	194
+荒滩幼狼	huang tan you lang	195
+辉煌箭雨	hui huang jian yu	193
+火尾牛	huo wei niu	192
+基础自护	ji chu zi hu	191
+机关类	ji guan lei	190
+机关麒麟兽	ji guan qi lin shou	189
+技能等级	ji neng deng ji	186
+技能类型	ji neng lei xing	185
+技能描述	ji neng miao shu	184
+技能名称	ji neng ming cheng	183
+极速冲刺	ji su chong ci	188
+疾影连击	ji ying lian ji	187
+剑风之怒	jian feng zhi nu	182
+剑卷狂风	jian juan kuang feng	181
+剑麻	jian ma	180
+剑气震荡	jian qi zhen dang	179
+脚部	jiao bu	178
+戒指	jie zhi	177
+尽绝之悟	jin jue zhi wu	176
+晶核	jing he	175
+精英	jing ying	174
+酒池肉林	jiu chi rou lin	171
+九天之鳞	jiu tian zhi lin	173
+九天之魄	jiu tian zhi po	172
+聚灵之环	ju ling zhi huan	170
+绝命追魂	jue ming zhui hun	168
+绝杀聚击	jue sha ju ji	167
+绝杀流矢	jue sha liu shi	166
+绝杀强压	jue sha qiang ya	165
+绝杀升华	jue sha sheng hua	164
+绝杀御体	jue sha yu ti	163
+掘冢盗	jue zhong dao	169
+开天武圣	kai tian wu sheng	162
+孔林卫	kong lin wei	160
+恐禽	kong qin	161
+狂暴之心	kuang bao zhi xin	159
+矿石	kuang shi	157
+狂涛战神	kuang tao zhan shen	158
+雷霆之怒	lei ting zhi nu	156
+类型	lei xing	155
+礼贤天下	li xian tian xia	154
+猎人	lie ren	149
+烈日怒爆	lie ri nu bao	153
+烈日之极	lie ri zhi ji	152
+烈日之融	lie ri zhi rong	151
+劣铜矿石	lie tong kuang shi	150
+灵动光环	ling dong guang huan	147
+灵动之盾	ling dong zhi dun	146
+玲珑之心	ling long zhi xin	148
+灵逝神消	ling shi shen xiao	145
+灵之禅心	ling zhi chan xin	143
+灵之飓风	ling zhi ju feng	144
+六道之鳞	liu dao zhi lin	141
+六道之魄	liu dao zhi po	140
+流光之灼	liu guang zhi zhuo	142
+六玄矿石	liu xuan kuang shi	139
+龙吟九天	long yin jiu tian	138
+楼船水士	lou chuan shui shi	137
+鲁班船屋二层	lu ban chuan wu er ceng	136
+鲁班船屋三层	lu ban chuan wu san ceng	135
+鲁班船屋一层	lu ban chuan wu yi ceng	134
+鲁班流足	lu ban liu zu	133
+鲁班锁	lu ban suo	132
+罗刹之泣	luo cha zhi qi	131
+洛邑	luo yi	130
+魅影随行	mei ying sui xing	1
+蒙冲勇夫	meng chong yong fu	129
+靡歌伎	mi ge ji	128
+秘籍	mi ji	127
+密室灯客	mi shi deng ke	126
+棉花	mian hua	125
+妙笔长卷	miao bi chang juan	124
+冥华之晶核	ming hua zhi jing he	6
+冥华之鳞	ming hua zhi lin	5
+冥华之魄	ming hua zhi po	4
+漠北狼	mo bei lang	121
+漠北凶狼	mo bei xiong lang	120
+魔法防护	mo fa fang hu	123
+魔怪类	mo guai lei	122
+凝真飞射	ning zhen fei she	119
+怒不可遏	nu bu ke e	118
+炮烙	pao luo	117
+披风	pi feng	116
+平阳	ping yang	115
+破空王者	po kong wang zhe	114
+强击	qiang ji	113
+强势出击	qiang shi chu ji	112
+倾力一击	qing li yi ji	110
+青铜矿石	qing tong kuang shi	111
+人剑合一	ren jian he yi	109
+人类	ren lei	108
+日月湖	ri yue hu	107
+塞北响马	sai bei xiang ma	106
+三界之晶核	san jie zhi jing he	105
+三界之鳞	san jie zhi lin	104
+三界之魄	san jie zhi po	103
+闪电风暴	shan dian feng bao	101
+山魅	shan mei	102
+商文龟	shang wen gui	100
+射术精湛	she shu jing zhan	99
+射术修炼	she shu xiu lian	98
+神出鬼没	shen chu gui mo	96
+深度自护	shen du zi hu	97
+神嚎之箭	shen hao zhi jian	95
+神龙之怒	shen long zhi nu	94
+生命回复	sheng ming hui fu	93
+生命祝福	sheng ming zhu fu	92
+生生不息	sheng sheng bu xi	91
+圣之禅心	sheng zhi chan xin	90
+嗜血玄咒	shi xue xuan zhou	89
+嗜血之心	shi xue zhi xin	88
+手部	shou bu	87
+兽类	shou lei	84
+首领	shou ling	86
+首饰	shou shi	85
+束缚之箭	shu fu zhi jian	83
+水攻	shui gong	82
+水葫芦	shui hu lu	81
+泰山	tai shan	80
+泰山脚	tai shan jiao	79
+天子陵	tian zi ling	78
+铁壁军势	tie bi jun shi	77
+铜皮铁骨	tong pi tie gu	76
+头部	tou bu	75
+突发之势	tu fa zhi shi	74
+土攻	tu gong	72
+突如其来	tu ru qi lai	73
+弯弓满射	wan gong man she	71
+万箭穿心	wan jian chuan xin	70
+王翦	wang jian	69
+亡命顿觉	wang ming dun jue	68
+亡命匪	wang ming fei	67
+唯吾独尊	wei wu du zun	66
+稳尸婆	wen shi po	65
+武钢车	wu gang che	62
+无可循形	wu ke xun xing	64
+武器	wu qi	61
+武士	wu shi	60
+雾银矿石	wu yin kuang shi	59
+无终谷	wu zhong gu	63
+西晓枫	xi xiao feng	58
+下遍无终	xia bian wu zhong	57
+项链	xiang lian	55
+祥龙之魂	xiang long zhi hun	56
+消失	xiao shi	54
+逍遥至尊	xiao yao zhi zun	3
+邪意侵袭	xie yi qin xi	53
+心凝神聚	xin ning shen ju	51
+新手引导	xin shou yin dao	52
+心智迷失	xin zhi mi shi	50
+胸部	xiong bu	45
+凶魔之晶核	xiong mo zhi jing he	49
+凶魔之鳞	xiong mo zhi lin	48
+凶魔之魄	xiong mo zhi po	47
+匈奴游兵	xiong nu you bing	44
+凶鲟	xiong xun	46
+旋风斩	xuan feng zhan	41
+悬棺尸	xuan guan shi	43
+悬丝魔骸	xuan si mo hai	42
+玄天国师	xuan tian guo shi	40
+玄阴之箭	xuan yin zhi jian	39
+眩之光芒	xuan zhi guang mang	38
+血鹫	xue jiu	37
+迅捷光韵	xun jie guang yun	36
+亚麻	ya ma	35
+雁门关	yan men guan	34
+腰部	yao bu	33
+意外冲动	yi wai chong dong	32
+隐世乱名	yin shi luan ming	31
+英雄林	ying xiong lin	30
+幽魅之晶核	you mei zhi jing he	29
+幽魅之鳞	you mei zhi lin	28
+幽魅之魄	you mei zhi po	27
+俞伯牙	yu bo ya	26
+狱道之晶核	yu dao zhi jing he	23
+狱道之鳞	yu dao zhi lin	22
+狱道之魄	yu dao zhi po	21
+御剑自如	yu jian zi ru	25
+御龙棉花	yu long mian hua	24
+浴血拼杀	yu xue pin sha	20
+月华散射	yue hua san she	19
+殒命之伤	yun ming zhi shang	2
+斩攻	zhan gong	18
+斩杀	zhan sha	17
+真龙颠覆	zhen long dian fu	16
+正阳之击	zheng yang zhi ji	15
+致命留滞	zhi ming liu zhi	14
+致阴之击	zhi yin zhi ji	13
+重剑狂击	zhong jian kuang ji	12
+主动性技能	zhu dong xing ji neng	10
+逐日羽神	zhu ri yu shen	11
+锥心刺骨	zhui xin ci gu	9
+自弹自唱	zi tan zi chang	8
+自由意志	zi you yi zhi	7

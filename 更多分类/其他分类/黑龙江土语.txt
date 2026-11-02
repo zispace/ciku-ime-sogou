@@ -1,0 +1,161 @@
+# 词库名称: 黑龙江土语
+# 词库分类: 其他
+# 词库描述: 东北土语。
+# 词条样例: 打腰、格路、贴晌、小嘎、出门子
+# 解析词数: 154
+# 解析异常: 0
+
+拔犟眼子	ba jiang yan zi	45
+笆篱子	ba li zi	131
+扒瞎	ba xia	87
+掰不开镊子	bai bu kai nie zi	41
+掰扯掰扯	bai che bai che	88
+白话	bai hua	117
+半儿剌	ban er la	80
+绑丁	bang ding	121
+傍儿啦	bang er la	79
+包了儿	bao le er	55
+奔儿咕死	ben er gu si	64
+波了盖	bo le gai	14
+脖立盖儿	bo li gai er	132
+不叫玩意儿	bu jiao wan yi er	57
+不是好饼	bu shi hao bing	73
+不着调	bu zhao diao	22
+踩咕贬低	cai gu bian di	58
+岔纰	cha pi	104
+唱蹦蹦	chang beng beng	147
+敞亮	chang liang	1
+充大瓣蒜	chong da ban suan	54
+出门子	chu men zi	138
+打罢刀	da ba dao	137
+大拉乎吃的	da la hu chi de	118
+大眼儿瞪小眼儿	da yan er deng xiao yan er	49
+打腰	da yao	146
+大嘴抹哈儿	da zui mo ha er	63
+戴眼罩	dai yan zhao	60
+倒血霉	dao xue mei	32
+得了巴嗖	de liao ba sou	28
+地出溜儿	di chu liu er	70
+嘀嗒孙儿	di da sun er	67
+地缸	di gang	69
+丁坝儿	ding ba er	96
+叮当二五	ding dang er wu	26
+断捻儿	duan nian er	42
+多攒	duo cuan	21
+多暂	duo zan	152
+嗯哪	en na	120
+二八肯	er ba ken	16
+二了喝地	er le he di	17
+耳雷子	er lei zi	66
+二椅子	er yi zi	9
+浮溜浮溜地	fu liu fu liu di	93
+嘎哒	ga da	150
+嘎了骨气	ga le gu qi	3
+嘎牛	ga niu	106
+干哈	gan ha	149
+赶趟	gan tang	126
+岗尖儿	gang jian er	92
+隔路	ge lu	19
+格路	ge lu	144
+葛哪儿	ge na er	20
+哥能	ge neng	15
+个央人	ge yang ren	125
+各应	ge ying	12
+硌应	ge ying	2
+各这儿	ge zhe er	151
+隔着锅台上炕	ge zhe guo tai shang kang	35
+艮不溜丢的	gen bu liu diu de	112
+狗屁不是	gou pi bu shi	36
+咕涌	gu yong	13
+管够儿	guan gou er	90
+鬼魔哈赤眼	gui mo ha chi yan	102
+横是	heng shi	108
+忽悠欺骗	hu you qi pian	5
+划魂儿	hua hun er	103
+即葛	ji ge	10
+鸡头掰脸	ji tou bai lian	44
+急眼	ji yan	110
+界壁儿	jie bi er	99
+撅子	jue zi	135
+可劲儿	ke jin er	82
+可劲造	ke jing zao	119
+吭呲瘪肚	keng ci bie du	8
+拉倒	la dao	111
+拉脸造	la lian zao	61
+拉松套	la song tao	40
+老板子	lao ban zi	141
+老鼻子	lao bi zi	122
+老鼻子了	lao bi zi le	91
+老灯	lao deng	74
+老嘎达	lao ga da	77
+老赶	lao gan	136
+老末喀嗤眼	lao mo ka chi yan	29
+利亮儿	li liang er	113
+利整儿	li zheng er	34
+连汤水不涝地	lian tang shui bu lao di	33
+麻溜的	ma liu de	129
+埋汰	mai tai	24
+铆劲	mao jin	81
+毛楞	mao leng	127
+冒泡	mao pao	86
+冒漾	mao yang	38
+没脉了	mei mai le	52
+没门儿	mei men er	76
+没跑儿	mei pao er	51
+灭火儿	mie huo er	37
+磨叽	mo ji	23
+瑙哄	nao hong	11
+泥了够的	ni le gou de	6
+尿性	niao xing	27
+跑腿子	pao tui zi	139
+匹儿片儿	pi er pian er	109
+起根	qi gen	154
+欠儿蹬	qian er deng	7
+日头爷儿	ri tou ye er	133
+三孙子	san sun zi	72
+傻了巴叽	sha le ba ji	18
+煞楞	sha leng	128
+上眼药儿	shang yan yao er	59
+收秋儿	shou qiu er	39
+甩剂子	shuai ji zi	47
+死乞白列	si qi bai lie	105
+损种	sun zhong	71
+体登人	ti deng ren	124
+贴晌	tie shang	143
+秃橹反涨	tu lu fan zhang	98
+秃撸扣	tu lu kou	85
+外屋地	wai wu di	115
+喂大罗	wei da luo	116
+五把超儿	wu ba chao er	65
+乌了巴突的	wu le ba tu de	114
+舞舞扎扎	wu wu zha zha	25
+西里马哈儿	xi li ma ha er	43
+小的溜儿地	xiao de liu er di	31
+小店儿	xiao dian er	101
+小嘎	xiao ga	142
+小嘎豆子	xiao ga dou zi	78
+小抠儿	xiao kou er	134
+邪乎	xie hu	89
+星崩儿	xing beng er	30
+醒腔儿	xing qiang er	48
+熊色	xiong se	56
+血招没有	xue zhao mei you	50
+丫蛋儿	ya dan er	75
+压根儿	ya gen er	95
+夜个儿	ye ge er	153
+也兴	ye xing	100
+有老主腰子	you lao zhu yao zi	107
+有两把刷子	you liang ba shua zi	53
+远点山的	yuan dian shan de	4
+贼副词	zei fu ci	83
+贼亮	zei liang	97
+扎古扎古	zha gu zha gu	145
+沾包儿	zhan bao er	62
+粘帘子	zhan lian zi	123
+掌包的	zhang bao de	140
+张三儿	zhang san er	130
+这嘎达	zhe ga da	84
+这嘎哒	zhe ga da	148
+这套号儿的	zhe tao hao er de	68
+整个浪儿	zheng ge lang er	94
+支棱毛儿	zhi leng mao er	46

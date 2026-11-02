@@ -1,0 +1,59 @@
+# 词库名称: 通灵王
+# 词库分类: 其它
+# 词库描述: 因为发现居然没有通灵王的词库，所以就自己建了一个，欢迎大家用于捉虫
+# 词条样例: 恐山安娜、阿弥陀流真空佛陀斩、阿弥陀流后光刃、麻仓木乃、玉村玉绪、木刀之龙
+# 解析词数: 52
+# 解析异常: 0
+
+阿弥陀流大后光刃	a mi tuo liu da hou guang ren	42
+阿弥陀流后光刃	a mi tuo liu hou guang ren	43
+阿弥陀流真空佛陀斩	a mi tuo liu zhen kong fo tuo zhan	44
+阿弥陀丸	a mi tuo wan	46
+爱丽莎法斯特	ai li sha fa si te	30
+毕莉卡	bi li ka	11
+超灵体	chao ling ti	45
+道丹	dao dan	21
+道兰	dao lan	20
+道莲	dao lian	25
+道润	dao run	19
+道元	dao yuan	15
+碓冰狼神	dui bing lang shen	13
+发奋丘温泉队	fa fen qiu wen quan dui	35
+法兰肯斯坦	fa lan ken si tan	29
+法斯特世	fa si te shi	31
+附身合体	fu shen he ti	7
+黄金中华斩舞	huang jin zhong hua zhan wu	22
+霍洛霍洛	huo luo huo luo	14
+可洛洛	ke luo luo	12
+恐山安娜	kong shan an na	48
+李白龙	li bai long	18
+李塞鲁达塞尔	li sai lu da sai er	28
+利亚姆达塞尔	li ya mu da sai er	27
+麻仓干久	ma cang gan jiu	41
+麻仓好	ma cang hao	51
+麻仓茎子	ma cang jing zi	40
+麻仓木乃	ma cang mu nai	38
+麻仓叶	ma cang ye	50
+麻仓叶明	ma cang ye ming	39
+麻仓叶王	ma cang ye wang	49
+马孙	ma sun	24
+猫又股宗	mao you gu zong	47
+媒介	mei jie	1
+木刀之龙	mu dao zhi long	34
+帕契族	pa qi zu	3
+前鬼后鬼	qian gui hou gui	9
+巧克力爱情	qiao ke li ai qing	10
+丧助	sang zhu	33
+沙问	sha wen	16
+通灵王	tong ling wang	52
+巫力	wu li	6
+巫力值	wu li zhi	5
+席巴	xi ba	8
+蜥蜴郎	xi yi lang	32
+小山田万太	xiao shan tian wan tai	36
+叶问	ye wen	17
+阴阳术	yin yang shu	2
+玉村玉绪	yu cun yu xu	37
+与幽灵共舞的少年	yu you ling gong wu de shao nian	4
+珍达塞尔	zhen da sai er	26
+中华斩舞	zhong hua zhan wu	23

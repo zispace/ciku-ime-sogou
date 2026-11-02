@@ -1,0 +1,69 @@
+# 词库名称: 证据制度和理论词库
+# 词库分类: 其他
+# 词库描述: 证据制度和理论词库
+# 词条样例: 法定证据理论、自由心证、有罪推定、无罪推定、证据的保全
+# 解析词数: 62
+# 解析异常: 0
+
+被告人的供述和辩解	bei gao ren de gong shu he bian jie	9
+被害人陈述	bei hai ren chen shu	7
+辩护证据	bian hu zheng ju	15
+串供	chuan gong	33
+传来证据	chuan lai zheng ju	13
+调取证据	diao qu zheng ju	40
+对质	dui zhi	37
+法定证据理论	fa ding zheng ju li lun	58
+法定证据制定	fa ding zheng ju zhi ding	60
+广义物证	guang yi wu zheng	25
+鉴定结论	jian ding jie lun	4
+鉴定书	jian ding shu	3
+间接证据	jian jie zheng ju	10
+举证责任	ju zheng ze ren	48
+勘验检查笔录	kan yan jian cha bi lu	2
+控诉证据	kong su zheng ju	16
+口供	kou gong	8
+内心确信	nei xin que xin	56
+派生证据	pai sheng zheng ju	12
+攀供	pan gong	32
+人证	ren zheng	28
+视听资料	shi ting zi liao	1
+实物证据	shi wu zheng ju	26
+书证	shu zheng	22
+提供辨认	ti gong bian ren	38
+物证	wu zheng	23
+无罪推定	wu zui tui ding	46
+无罪证据	wu zui zheng ju	17
+狭义物证	xia yi wu zheng	24
+形式证据制度	xing shi zheng ju zhi du	59
+刑讯逼供	xing xun bi gong	36
+询问笔录	xun wen bi lu	5
+哑巴证人	ya ba zheng ren	19
+言词证据	yan ci zheng ju	27
+诱供	you gong	34
+有罪推定	you zui tui ding	47
+有罪证据	you zui zheng ju	18
+原件	yuan jian	20
+原始证据	yuan shi zheng ju	14
+原物	yuan wu	21
+证据	zheng ju	62
+证据充分	zheng ju chong fen	41
+证据的保全	zheng ju de bao quan	44
+证据的审查判断	zheng ju de shen cha pan duan	43
+证据的收集	zheng ju de shou ji	45
+证据分类	zheng ju fen lei	30
+证据类别	zheng ju lei bie	31
+证据确实	zheng ju que shi	42
+证据效力	zheng ju xiao li	53
+证据学	zheng ju xue	61
+证据种类	zheng ju zhong lei	29
+证明	zheng ming	55
+证明对象	zheng ming dui xiang	50
+证明范围	zheng ming fan wei	49
+证明力	zheng ming li	54
+证明义务	zheng ming yi wu	51
+证明责任	zheng ming ze ren	52
+证人证言	zheng ren zheng yan	6
+指供	zhi gong	35
+直接证据	zhi jie zheng ju	11
+质证	zhi zheng	39
+自由心证	zi you xin zheng	57

@@ -1,0 +1,105 @@
+# 词库名称: 国际刑法法规、判例与事件
+# 词库分类: 其他
+# 词库描述: 法规、判例、事件
+# 词条样例: 苏美尔法典、阿帕斯檀赦法经、圣训、格拉奇教令集、教会法大全
+# 解析词数: 98
+# 解析异常: 0
+
+阿米斯塔德案	a mi si ta de an	69
+阿帕斯檀赦法经	a pa si tan she fa jing	93
+埃及青少年法	ai ji qing shao nian fa	1
+盎格鲁印度法典	ang ge lu yin du fa dian	70
+班贝格刑法典	ban bei ge xing fa dian	54
+鲍米斯法	bao mi si fa	66
+北安普顿诏令	bei an pu dun zhao ling	76
+北德意志联邦刑法典	bei de yi zhi lian bang xing fa dian	52
+彼得一世军律	bi de yi shi jun lv	28
+伯力审判	bo li shen pan	34
+惩办叛乱者法令	cheng ban pan luan zhe fa ling	62
+德拉古法	de la gu fa	90
+东京审判	dong jing shen pan	35
+俄罗斯帝国法律全书	e luo si di guo fa lv quan shu	27
+儿童与少年保护条例	er tong yu shao nian bao hu tiao li	6
+法经印度	fa jing yin du	95
+法老敕令	fa lao chi ling	89
+反社会党人非常法	fan she hui dang ren fei chang fa	55
+废奴法案	fei nu fa an	72
+格拉奇教令集	ge la qi jiao ling ji	84
+格列高利九世教令集	ge lie gao li jiu shi jiao ling ji	83
+公事方御定书	gong shi fang yu ding shu	46
+公议	gong yi	85
+古兰经	gu lan jing	88
+关于建立特别刑事法庭的法令	guan yu jian li te bie xing shi fa ting de fa ling	63
+关于习惯犯罪的法律	guan yu xi guan fan zui de fa lv	78
+关于嫌疑犯的法令	guan yu xian yi fan de fa ling	60
+国会纵火案	guo hui zong huo an	49
+国社党刑法之觉书	guo she dang xing fa zhi jue shu	50
+汉穆拉比法典	han mu la bi fa dian	98
+加洛林纳法典	jia luo lin na fa dian	53
+教会法大全	jiao hui fa da quan	82
+军事刑罚条例	jun shi xing fa tiao li	26
+克拉灵顿诏令	ke la ling dun zhao ling	77
+莱比锡审判	lai bi xi shen pan	48
+类比	lei bi	86
+累犯惩治法	lei fan cheng zhi fa	56
+六大法令	liu da fa ling	71
+六四九年会典	liu si jiu nian hui dian	29
+罗马尼亚社会主义共和国刑法典	luo ma ni ya she hui zhu yi gong he guo xing fa dian	15
+罗斯真理	luo si zhen li	33
+美国联邦刑法典	mei guo lian bang xing fa dian	67
+模范刑法典	mo fan xing fa dian	65
+摩奴法典	mo nu fa dian	91
+那罗陀法典	na luo tuo fa dian	92
+纽伦堡审审判	niu lun bao shen shen pan	47
+诺夫哥罗得审判法规	nuo fu ge luo de shen pan fa gui	32
+诺曼底大习惯法	nuo man di da xi guan fa	79
+乔达摩法经	qiao da mo fa jing	94
+轻犯罪法	qing fan zui fa	36
+青少年法	qing shao nian fa	13
+青少年法典	qing shao nian fa dian	2
+青少年犯教养法	qing shao nian fan jiao yang fa	8
+青少年刑法	qing shao nian xing fa	3
+日本少年法	ri ben shao nian fa	12
+撒利克法典	sa li ke fa dian	80
+三月敕令	san yue chi ling	64
+圣训	sheng xun	87
+司考特判决案	si kao te pan jue an	68
+斯里兰卡少年法	si li lan ka shao nian fa	11
+思想犯保护观察法	si xiang fan bao hu guan cha fa	38
+苏俄劳动改造法典	su e lao dong gai zao fa dian	20
+苏联各加盟共和国刑事立法基本原则	su lian ge jia meng gong he guo xing shi li fa ji ben yuan ze	21
+苏联和各加盟共和国刑事立法纲要	su lian he ge jia meng gong he guo xing shi li fa gang yao	19
+苏联和各加盟共和国刑事诉讼纲要	su lian he ge jia meng gong he guo xing shi su song gang yao	18
+苏美尔法典	su mei er fa dian	96
+天主教会法典	tian zhu jiao hui fa dian	81
+未成年人保护法	wei cheng nian ren bao hu fa	5
+未成年人事务委员会条例	wei cheng nian ren shi wu wei yuan hui tiao li	7
+乌尔纳姆法典	wu er na mu fa dian	97
+匈牙利青少年法	xiong ya li qing shao nian fa	4
+血腥立法	xue xing li fa	74
+血腥审判	xue xing shen pan	73
+严禁国积垄断法令	yan jin guo ji long duan fa ling	61
+一八六八年暂行刑律	yi ba liu ba nian zan xing xing lv	45
+一八六四年审判条例	yi ba liu si nian shen pan tiao li	57
+一八七年新律纲领	yi ba qi nian xin lv gang ling	44
+一八七四年改定律例	yi ba qi si nian gai ding lv li	43
+一八七一年德国刑法典	yi ba qi yi nian de guo xing fa dian	51
+一八四九年戒严法	yi ba si jiu nian jie yan fa	58
+一八四五年惩罚和矫正治罪律	yi ba si wu nian cheng fa he jiao zheng zhi zui lv	25
+一八一年法国刑法典	yi ba yi nian fa guo xing fa dian	59
+一二七五年威斯敏斯特条例	yi er qi wu nian wei si min si te tiao li	75
+一九二二年苏俄刑法典	yi jiu er er nian su e xing fa dian	23
+一九二三年苏俄刑事诉讼法典	yi jiu er san nian su e xing shi su song fa dian	22
+一九六一年苏俄刑法典	yi jiu liu yi nian su e xing fa dian	17
+一九六一年苏俄刑事诉讼法典	yi jiu liu yi nian su e xing shi su song fa dian	16
+一九七年日本刑法典	yi jiu qi nian ri ben xing fa dian	40
+一九三年刑律	yi jiu san nian xing lv	24
+一四九七年律书	yi si jiu qi nian lv shu	31
+一五五年律书	yi wu wu nian lv shu	30
+英国青少年法	ying guo qing shao nian fa	9
+在监人处遇最低标准规则	zai jian ren chu yu zui di biao zhun gui ze	14
+战时刑事特别法	zhan shi xing shi te bie fa	37
+治安警察法	zhi an jing cha fa	41
+治安维持法	zhi an wei chi fa	39
+治罪法	zhi zui fa	42
+中央少年法	zhong yang shao nian fa	10

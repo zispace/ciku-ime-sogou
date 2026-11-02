@@ -1,0 +1,68 @@
+# 词库名称: 2007年新番动画一览
+# 词库分类: 其它
+# 词库描述: 2007年新番动画一览 欢迎补充 2007年1-12月新番一览
+# 词条样例: 彩云国物、钢铁神杰、怪物王女、黑之契约者、初音岛
+# 解析词数: 61
+# 解析异常: 0
+
+暗夜魔法使	an ye mo fa shi	61
+彩云国物	cai yun guo wu	60
+彩云国物语	cai yun guo wu yu	59
+虫之歌	chong zhi ge	58
+初瓣	chu ban	57
+初音岛	chu yin dao	56
+东京魔人学园剑风帖	dong jing mo ren xue yuan jian feng tie	55
+风之圣痕	feng zhi sheng hen	54
+钢铁三国	gang tie san guo	53
+钢铁三国志	gang tie san guo zhi	52
+钢铁神杰	gang tie shen jie	51
+钢铁神杰克	gang tie shen jie ke	50
+怪化猫	guai hua mao	49
+怪物王女	guai wu wang nv	48
+光明之泪	guang ming zhi lei	47
+鬼泣	gui qi	46
+黑之契约	hei zhi qi yue	45
+黑之契约者	hei zhi qi yue zhe	44
+魂兽	hun shou	43
+机动战士高达	ji dong zhan shi gao da	42
+机神大战	ji shen da zhan	41
+剑豪生死斗	jian hao sheng si dou	40
+僵尸借贷	jiang shi jie dai	39
+交响情人梦	jiao xiang qing ren meng	38
+精灵守护人	jing ling shou hu ren	35
+京四郎和	jing si lang he	37
+京四郎和永远的天空	jing si lang he yong yuan de tian kong	36
+巨型方程式	ju xing fang cheng shi	34
+绝望	jue wang	33
+君吻	jun wen	32
+濑户之花嫁	lai hu zhi hua jia	1
+蓝兰岛漂	lan lan dao piao	31
+蓝兰岛漂流记	lan lan dao piao liu ji	30
+零之使魔	ling zhi shi mo	29
+龙龙	long long	28
+龙鸣	long ming	27
+龙之命运	long zhi ming yun	26
+萌之英语	meng zhi ying yu	25
+魔法使借贷公司	mo fa shi jie dai gong si	24
+魔人	mo ren	14
+南家三姐妹	nan jia san jie mei	23
+偶像大师	ou xiang da shi	22
+七色星露	qi se xing lu	21
+守护甜心	shou hu tian xin	20
+双月之骑士	shuang yue zhi qi shi	19
+桃华月惮	tao hua yue dan	18
+天翔少女	tian xiang shao nv	17
+同人创作	tong ren chuang zuo	16
+维纳斯	wei na si	15
+我的女神	wo de nv shen	13
+新勇者莱汀	xin yong zhe lai ting	12
+幸运星	xing yun xing	11
+旋风管家	xuan feng guan jia	10
+学美向前冲	xue mei xiang qian chong	9
+一骑当千	yi qi dang qian	8
+永生之酒	yong sheng zhi jiu	7
+再见绝望先生	zai jian jue wang xian sheng	6
+战斗之翼	zhan dou zhi yi	5
+竹刀少女	zhu dao shao nv	4
+灼眼的夏娜	zhuo yan de xia na	3
+最终试验鲸鱼	zui zhong shi yan jing yu	2

@@ -1,0 +1,114 @@
+# 词库名称: 诺奇公司门店名称
+# 词库分类: 其他
+# 词库描述: 这是我公司日常需要用到的门店名称，请审核。
+# 词条样例: 晋江陈埭店、惠安中新店、南安长安店、漳州鑫荣店、泉港海景店、福安鹤祥店
+# 解析词数: 107
+# 解析异常: 0
+
+安庆金华联人民店	an qing jin hua lian ren min dian	39
+安庆宜城店	an qing yi cheng dian	40
+安庆雨润店	an qing yu run dian	41
+常德临江店	chang de lin jiang dian	17
+常德文苑店	chang de wen yuan dian	18
+长乐锦江店	chang le jin jiang dian	87
+常熟海虞店	chang shu hai yu dian	51
+常熟梅李店	chang shu mei li dian	53
+德化浔中店	de hua xun zhong dian	94
+德清兴康店	de qing xing kang dian	5
+东台鼓楼店	dong tai gu lou dian	49
+佛山张槎店	fo shan zhang cha dian	76
+福安鹤祥店	fu an he xiang dian	89
+福鼎海丰店	fu ding hai feng dian	90
+福清融城店	fu qing rong cheng dian	97
+福州鼓山店	fu zhou gu shan dian	82
+福州汇达店	fu zhou hui da dian	75
+福州晋安店	fu zhou jin an dian	56
+抚州马家山店	fu zhou ma jia shan dian	28
+福州杨桥店	fu zhou yang qiao dian	74
+福州中亭街店	fu zhou zhong ting jie dian	55
+赣州海会店	gan zhou hai hui dian	11
+赣州鹭江店	gan zhou lu jiang dian	12
+涵江武夷店	han jiang wu yi dian	73
+杭州大润发富阳店	hang zhou da run fa fu yang dian	1
+杭州好又多凤起店	hang zhou hao you duo feng qi dian	2
+杭州下沙店	hang zhou xia sha dian	3
+惠安崇武店	hui an chong wu dian	93
+惠安中新店	hui an zhong xin dian	103
+吉安鹭州店	ji an lu zhou dian	6
+建瓯仓长店	jian ou cang chang dian	79
+建阳财富店	jian yang cai fu dian	66
+晋江安海店	jin jiang an hai dian	92
+晋江宝龙店	jin jiang bao long dian	81
+晋江陈埭店	jin jiang chen dai dian	107
+晋江深沪店	jin jiang shen hu dian	57
+晋江阳光店	jin jiang yang guang dian	54
+晋江迎宾店	jin jiang ying bin dian	106
+晋江英林店	jin jiang ying lin dian	95
+进贤世豪店	jin xian shi hao dian	32
+景德镇名仕店	jing de zhen ming shi dian	29
+九江华宝店	jiu jiang hua bao dian	36
+九江庐峰店	jiu jiang lu feng dian	35
+龙岩龙川店	long yan long chuan dian	88
+南安长安店	nan an chang an dian	102
+南安官桥店	nan an guan qiao dian	67
+南安洪濑店	nan an hong lai dian	69
+南安仑苍店	nan an lun cang dian	58
+南安梅山店	nan an mei shan dian	68
+南安水头店	nan an shui tou dian	77
+南昌大润发恒茂店	nan chang da run fa heng mao dian	27
+南昌二七店	nan chang er qi dian	33
+南昌莲塘店	nan chang lian tang dian	37
+南昌苏圃店	nan chang su pu dian	30
+南昌桃苑店	nan chang tao yuan dian	38
+南昌系马桩店	nan chang xi ma zhuang dian	31
+南京南湖店	nan jing nan hu dian	46
+南京瑞金店	nan jing rui jin dian	48
+南京新街口店	nan jing xin jie kou dian	47
+南康蓉江店	nan kang rong jiang dian	10
+南平马坑店	nan ping ma keng dian	80
+宁德城东店	ning de cheng dong dian	91
+宁德南一店	ning de nan yi dian	60
+莆田东大店	pu tian dong da dian	59
+莆田梅园店	pu tian mei yuan dian	85
+泉港海景店	quan gang hai jing dian	96
+泉州城西店	quan zhou cheng xi dian	86
+泉州津淮店	quan zhou jin huai dian	105
+泉州清濛店	quan zhou qing meng dian	100
+瑞昌鑫发店	rui chang xin fa dian	34
+瑞金时代店	rui jin shi dai dian	9
+沙县府西店	sha xian fu xi dian	98
+汕头东厦店	shan tou dong sha dian	64
+上海大润发曹安店	shang hai da run fa cao an dian	23
+上海家乐福川沙店	shang hai jia le fu chuan sha dian	19
+上海家乐福徐泾店	shang hai jia le fu xu jing dian	21
+上海龙茗店	shang hai long ming dian	26
+上海申北店	shang hai shen bei dian	22
+上海物美虹口店	shang hai wu mei hong kou dian	20
+上杭北环店	shang hang bei huan dian	83
+邵武闽福店	shao wu min fu dian	78
+石狮福兴店	shi shi fu xing dian	65
+石狮连发店	shi shi lian fa dian	63
+宿迁大润发宿城店	su qian da run fa su cheng dian	43
+台州路桥店	tai zhou lu qiao dian	4
+泰州溱潼店	tai zhou qin tong dian	44
+吴江鲈乡店	wu jiang lu xiang dian	50
+吴江盛泽店	wu jiang sheng ze dian	52
+厦门金尚店	xia men jin shang dian	61
+厦门南山店	xia men nan shan dian	72
+厦门文园店	xia men wen yuan dian	104
+霞浦福宁店	xia pu fu ning dian	70
+仙游龙仙店	xian you long xian dian	84
+湘潭河东店	xiang tan he dong dian	13
+新余站前店	xin yu zhan qian dian	8
+徐州华地店	xu zhou hua di dian	42
+扬中江州店	yang zhong jiang zhou dian	45
+宜春联华店	yi chun lian hua dian	7
+永安大同店	yong an da tong dian	99
+岳阳南湖店	yue yang nan hu dian	14
+岳阳桥西店	yue yang qiao xi dian	16
+岳阳站前店	yue yang zhan qian dian	15
+张家港长安店	zhang jia gang chang an dian	25
+张家港锦丰店	zhang jia gang jin feng dian	24
+漳浦绥安店	zhang pu sui an dian	62
+漳州龙文店	zhang zhou long wen dian	71
+漳州鑫荣店	zhang zhou xin rong dian	101

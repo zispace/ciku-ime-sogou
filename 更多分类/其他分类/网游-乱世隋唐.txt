@@ -1,0 +1,283 @@
+# 词库名称: 网游-乱世隋唐
+# 词库分类: 其它
+# 词库描述: 《乱世隋唐》是北京畅思得科技自主研发的一款以隋唐历史为背景的大型战争策略游戏。 更多《乱世隋唐》信息请浏览 http://xin.766.com/
+# 词条样例: 白虎腰带、白虎铠甲、白玉挂饰、奔袭、笔管枪、兵器铺
+# 解析词数: 276
+# 解析异常: 0
+
+白虎护手	bai hu hu shou	276
+白虎铠甲	bai hu kai jia	271
+白虎套装	bai hu tao zhuang	275
+白虎头盔	bai hu tou kui	274
+白虎腰带	bai hu yao dai	273
+白虎战靴	bai hu zhan xue	272
+白玉挂饰	bai yu gua shi	270
+白玉戒指	bai yu jie zhi	269
+白玉项链	bai yu xiang lian	268
+暴击	bao ji	266
+保命术	bao ming shu	267
+奔袭	ben xi	265
+笔管枪	bi guan qiang	264
+碧玺挂饰	bi xi gua shi	263
+碧玺戒指	bi xi jie zhi	262
+碧玺项链	bi xi xiang lian	261
+镔铁锏	bin tie jian	2
+兵器铺	bing qi pu	260
+兵种	bing zhong	259
+兵种科技	bing zhong ke ji	258
+搏击术	bo ji shu	257
+步兵营	bu bing ying	256
+采石技术	cai shi ji shu	255
+仓库保护	cang ku bao hu	254
+操练	cao lian	253
+草原	cao yuan	252
+长枪兵	chang qiang bing	251
+车兵营	che bing ying	250
+城防加固	cheng fang jia gu	249
+城防科技	cheng fang ke ji	248
+城守	cheng shou	247
+斥候	chi hou	245
+赤铜锤	chi tong chui	246
+冲城车	chong cheng che	244
+冲锋术	chong feng shu	243
+冲杀	chong sha	242
+刺杀术	ci sha shu	241
+存储技术	cun chu ji shu	240
+丹药房	dan yao fang	239
+刀盾兵	dao dun bing	238
+倒钩	dao gou	237
+丁大锤	ding da chui	236
+杜月娥	du yue e	235
+盾墙	dun qiang	234
+伐木技术	fa mu ji shu	233
+防具店	fang ju dian	231
+方雨正	fang yu zheng	232
+凤头斧	feng tou fu	230
+复仇	fu chou	228
+俘虏	fu lu	229
+高山	gao shan	227
+格挡术	ge dang shu	225
+格斗术	ge dou shu	224
+歌舞坊	ge wu fang	226
+耕作技术	geng zuo ji shu	223
+弓箭兵	gong jian bing	221
+工事修复	gong shi xiu fu	222
+挂饰	gua shi	69
+鬼斧	gui fu	220
+滚石	gun shi	219
+黑衣卫	hei yi wei	218
+红缨枪	hong ying qiang	217
+厚甲	hou jia	216
+厚皮	hou pi	215
+后勤补给	hou qin bu gei	214
+胡二娘	hu er niang	213
+护国大将军	hu guo da jiang jun	208
+胡郎中	hu lang zhong	212
+湖泊	hu po	211
+护手	hu shou	73
+虎头棒	hu tou bang	210
+虎头斧	hu tou fu	209
+护卫	hu wei	207
+护腰	hu yao	74
+皇宫	huang gong	206
+皇上	huang shang	205
+浑铁枪	hun tie qiang	204
+混元棒	hun yuan bang	203
+火箭	huo jian	201
+活血	huo xue	202
+机动轮	ji dong lun	200
+急风步法	ji feng bu fa	197
+机警	ji jing	199
+寄卖行	ji mai hang	195
+机敏	ji min	198
+急行	ji xing	196
+加固	jia gu	194
+驾驭技术	jia yu ji shu	193
+鉴宝人	jian bao ren	191
+践踏	jian ta	190
+健体	jian ti	189
+坚毅	jian yi	192
+建筑技术	jian zhu ji shu	188
+戒指	jie zhi	71
+进攻型武将	jin gong xing wu jiang	185
+金老板	jin lao ban	187
+金装锏	jin zhuang jian	186
+精工	jing gong	184
+精木	jing mu	183
+锯齿枪	ju chi qiang	181
+居民改善	ju min gai shan	182
+军师	jun shi	180
+军事科技	jun shi ke ji	179
+军营	jun ying	178
+铠甲	kai jia	75
+开山棒	kai shan bang	177
+抗击术	kang ji shu	176
+科技分类	ke ji fen lei	175
+科技名称	ke ji ming cheng	174
+科技推广	ke ji tui guang	173
+快攻	kuai gong	172
+狼牙锤	lang ya chui	171
+老金匠	lao jin jiang	170
+雷公锤	lei gong chui	169
+李辅	li fu	167
+梨花枪	li hua qiang	168
+李强	li qiang	166
+李左浩	li zuo hao	165
+练兵技能	lian bing ji neng	159
+敛财	lian cai	161
+连发术	lian fa shu	164
+连击	lian ji	163
+连弩车	lian nu che	162
+炼铁技术	lian tie ji shu	160
+良工	liang gong	158
+料敌	liao di	157
+流氓	liu mang	156
+柳叶刀	liu ye dao	155
+陆师傅	lu shi fu	154
+轮换	lun huan	153
+轮射	lun she	152
+马行	ma xing	151
+马贼	ma zei	150
+梅花刀	mei hua dao	149
+瞄准术	miao zhun shu	148
+明甲	ming jia	147
+内政	nei zheng	146
+怒吼	nu hou	145
+叛军	pan jun	144
+叛军营寨	pan jun ying zhai	143
+蟠龙锏	pan long jian	1
+佩剑	pei jian	68
+裴孝基	pei xiao ji	142
+平原	ping yuan	141
+骑兵营	qi bing ying	139
+期伯符	qi bo fu	140
+骑马术	qi ma shu	138
+骑射兵	qi she bing	137
+骑射术	qi she shu	136
+钱老板	qian lao ban	135
+强盗	qiang dao	133
+强化	qiang hua	132
+强化伤害	qiang hua shang hai	131
+强力	qiang li	130
+强身	qiang shen	129
+枪阵护法	qiang zhen hu fa	134
+乔公公	qiao gong gong	128
+巧匠	qiao jiang	127
+擒拿术	qin na shu	126
+轻甲	qing jia	118
+青龙护手	qing long hu shou	125
+青龙铠甲	qing long kai jia	120
+青龙套装	qing long tao zhuang	124
+青龙头盔	qing long tou kui	123
+青龙腰带	qing long yao dai	122
+青龙战靴	qing long zhan xue	121
+轻骑兵	qing qi bing	117
+青铜斧	qing tong fu	119
+轻装	qing zhuang	116
+求生术	qiu sheng shu	115
+全应元	quan ying yuan	114
+韧性	ren xing	113
+软甲	ruan jia	112
+森林	sen lin	111
+沙漠	sha mo	110
+山贼	shan zei	109
+尚书省	shang shu sheng	108
+神秘人	shen mi ren	107
+神农	shen nong	106
+生铁棒	sheng tie bang	105
+市场交易	shi chang jiao yi	103
+饰品店	shi pin dian	104
+熟铜锏	shu tong jian	102
+水鬼	shui gui	101
+税收管理	shui shou guan li	100
+松石挂饰	song shi gua shi	99
+松石戒指	song shi jie zhi	98
+松石项链	song shi xiang lian	97
+孙老板	sun lao ban	96
+田黄挂饰	tian huang gua shi	88
+田黄戒指	tian huang jie zhi	87
+田黄项链	tian huang xiang lian	86
+天狼棒	tian lang bang	95
+天狼护手	tian lang hu shou	94
+天狼铠甲	tian lang kai jia	89
+天狼套装	tian lang tao zhuang	93
+天狼头盔	tian lang tou kui	92
+天狼腰带	tian lang yao dai	91
+天狼战靴	tian lang zhan xue	90
+铁板斧	tie ban fu	85
+铁戟兵	tie ji bing	83
+铁匠铺	tie jiang pu	84
+挺刺术	ting ci shu	82
+童满生	tong man sheng	81
+头盔	tou kui	76
+投石车	tou shi che	79
+投石术	tou shi shu	78
+偷袭	tou xi	80
+投掷	tou zhi	77
+土地管理	tu di guan li	64
+突袭	tu xi	65
+王伯寒	wang bo han	63
+王二	wang er	62
+王谏之	wang jian zhi	60
+王掌柜	wang zhang gui	61
+无尘道长	wu chen dao zhang	58
+无敌	wu di	57
+吴老板	wu lao ban	55
+武器	wu qi	67
+武器类别	wu qi lei bie	54
+武器名称	wu qi ming cheng	53
+乌铁锤	wu tie chui	59
+无影枪	wu ying qiang	56
+项链	xiang lian	70
+响马贼	xiang ma zei	52
+小红	xiao hong	51
+协同	xie tong	50
+行军技术	xing jun ji shu	49
+玄武护手	xuan wu hu shou	48
+玄武铠甲	xuan wu kai jia	43
+玄武套装	xuan wu tao zhuang	47
+玄武头盔	xuan wu tou kui	46
+玄武腰带	xuan wu yao dai	45
+玄武战靴	xuan wu zhan xue	44
+雪片刀	xue pian dao	41
+学习研思	xue xi yan si	42
+雁翅刀	yan chi dao	37
+严谷平	yan gu ping	40
+掩护	yan hu	39
+演武	yan wu	38
+杨松	yang song	36
+瑶儿	yao er	35
+医疗技术	yi liao ji shu	34
+银装锏	yin zhuang jian	33
+游击	you ji	32
+游弋	you yi	31
+鱼鳞刀	yu lin dao	29
+鱼尾斧	yu wei fu	28
+虞向南	yu xiang nan	30
+圆阵护法	yuan zhen hu fa	27
+悦来客栈	yue lai ke zhan	26
+云游僧	yun you seng	25
+杂货店	za huo dian	24
+战场急救	zhan chang ji jiu	23
+战靴	zhan xue	72
+侦查技术	zhen cha ji shu	22
+震山锤	zhen shan chui	21
+振威大将军	zhen wei da jiang jun	20
+致命术	zhi ming shu	19
+制造技术	zhi zao ji shu	18
+重骑兵	zhong qi bing	16
+忠勇大将军	zhong yong da jiang jun	17
+主将	zhu jiang	9
+朱雀护手	zhu que hu shou	15
+朱雀铠甲	zhu que kai jia	10
+朱雀套装	zhu que tao zhuang	14
+朱雀头盔	zhu que tou kui	13
+朱雀腰带	zhu que yao dai	12
+朱雀战靴	zhu que zhan xue	11
+装备类别	zhuang bei lei bie	8
+装备名称	zhuang bei ming cheng	7
+撞击术	zhuang ji shu	6
+紫晶挂饰	zi jing gua shi	5
+紫晶戒指	zi jing jie zhi	4
+紫晶项链	zi jing xiang lian	3
+坐骑	zuo qi	66

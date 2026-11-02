@@ -1,0 +1,70 @@
+# 词库名称: 斯诺克词库
+# 词库分类: 其他
+# 词库描述: 没找到斯诺克的词库，给所有喜欢斯诺克的朋友建一个
+# 词条样例: 叫球、架杆、两库、中杆、温布利大师赛
+# 解析词数: 63
+# 解析异常: 0
+
+百分杆	bai fen gan	14
+薄底袋	bao di dai	35
+薄球	bao qiu	37
+薄中袋	bao zhong dai	36
+北爱尔兰杯	bei ai er lan bei	42
+边库	bian ku	59
+长台	chang tai	40
+长台进攻	chang tai jin gong	39
+超分	chao fen	55
+吃库	chi ku	57
+底袋	di dai	62
+低杆	di gan	50
+底库	di ku	60
+点杆	dian gan	33
+丁俊晖	ding jun hui	4
+兜球	dou qiu	48
+翻袋	fan dai	47
+粉球	fen qiu	30
+粉球点	fen qiu dian	26
+傅家俊	fu jia jun	3
+黑球点	hei qiu dian	25
+黑球挑战赛	hei qiu tiao zhan sai	44
+皇家钟表大赛	huang jia zhong biao da sai	43
+黄球	huang qiu	27
+架杆	jia gan	56
+叫球	jiao qiu	58
+咖啡球	ka fei qiu	28
+尅球	ke qiu	52
+空杆	kong gan	20
+拉杆	la gan	18
+蓝球	lan qiu	29
+两库	liang ku	53
+梁文博	liang wen bo	2
+刘闯	liu chuang	1
+落袋	luo dai	46
+罗尼奥沙利文	luo ni ao sha li wen	10
+马耳他杯资格赛	ma er ta bei zi ge sai	15
+马克塞尔比	ma ke sai er bi	5
+马克威廉姆斯	ma ke wei lian mu si	8
+偏杆	pian gan	17
+世界台球联合会	shi jie tai qiu lian he hui	22
+世界职业台球联盟	shi jie zhi ye tai qiu lian meng	21
+摔袋	shuai dai	12
+斯蒂芬亨德利	si di fen heng de li	11
+斯蒂芬马奎尔	si di fen ma kui er	7
+缩杆	suo gan	16
+贴库	tie ku	23
+贴球	tie qiu	32
+推杆	tui gan	19
+威尔士公开赛	wei er shi gong kai sai	41
+围球	wei qiu	24
+温布利大师赛	wen bu li da shi sai	45
+五十步笑百步	wu shi bu xiao bai bu	38
+无意识救球	wu yi shi jiu qiu	31
+下球	xia qiu	13
+肖恩墨菲	xiao en mo fei	6
+一库	yi ku	54
+约翰希金斯	yue han xi jin si	9
+扎干	zha gan	34
+障碍球	zhang ai qiu	51
+中袋	zhong dai	61
+中杆	zhong gan	49
+组合球	zu he qiu	63

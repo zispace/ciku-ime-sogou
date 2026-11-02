@@ -1,0 +1,212 @@
+# 词库名称: 网游-自在飞车
+# 词库分类: 其它
+# 词库描述: 《自在飞车》是盛大游戏2010年力推次世代赛车网游大作 更多《自在飞车》信息请浏览 http://xin.766.com/
+# 词条样例: 昂贵的报名费、北欧小镇、贝尔的意外、毕加风险投资的褒奖、参数、查找内运河
+# 解析词数: 205
+# 解析异常: 0
+
+安妮	an ni	205
+昂贵的报名费	ang gui de bao ming fei	203
+拜师的考验	bai shi de kao yan	202
+帮助小流氓	bang zhu xiao liu mang	201
+贝尔	bei er	199
+贝尔的意外	bei er de yi wai	198
+贝尔的指示	bei er de zhi shi	197
+被录用的保安	bei lu yong de bao an	196
+北欧小镇	bei ou xiao zhen	200
+毕加风险投资的褒奖	bi jia feng xian tou zi de bao jiang	195
+捕风者	bu feng zhe	32
+布雷斯塔荒漠	bu lei si ta huang mo	193
+不正常的市场价格	bu zheng chang de shi chang jia ge	194
+参加预选赛	can jia yu xuan sai	192
+参数	can shu	191
+叉头	cha tou	47
+查找内运河	cha zhao nei yun he	190
+超跑车	chao pao che	133
+车彩	che cai	187
+车辆长度	che liang chang du	186
+趁热打铁	chen re da tie	185
+城市竞速	cheng shi jing su	184
+虫虫	chong chong	46
+初到天使之城	chu dao tian shi zhi cheng	183
+初级	chu ji	182
+传动	chuan dong	178
+促销员的愿望	cu xiao yuan de yuan wang	177
+大包围	da bao wei	176
+大黄蜂	da huang feng	125
+戴伦	dai lun	175
+戴伦的刁难	dai lun de diao nan	173
+戴伦的陷阱	dai lun de xian jing	172
+氮气加速器	dan qi jia su qi	171
+得到伽马引擎	de dao ga ma yin qing	169
+底盘灯	di pan deng	168
+地图	di tu	167
+丢失的钱包	diu shi de qian bao	166
+端木存希	duan mu cun xi	165
+翻牌卡	fan pai ka	164
+费雷迪	fei lei di	162
+费雷迪的诱骗	fei lei di de you pian	160
+废弃河道	fei qi he dao	163
+风力丛林	feng li cong lin	159
+风险投资商的贷款	feng xian tou zi shang de dai kuan	158
+佛瑞德	fo rui de	157
+福克	fu ke	124
+嘎米	ga mi	156
+高级	gao ji	155
+高山伐木场	gao shan fa mu chang	154
+告诉明道	gao su ming dao	153
+告知阮经天	gao zhi ruan jing tian	152
+公园	gong yuan	181
+公园区	gong yuan qu	161
+公主	gong zhu	45
+公子	gong zi	44
+海诺	hai nuo	151
+海诺的考验	hai nuo de kao yan	150
+黑暗前的等待	hei an qian de deng dai	149
+荒漠中的燃油系统	huang mo zhong de ran you xi tong	148
+回报嘉白俐	hui bao jia bai li	146
+恢复信心	hui fu xin xin	147
+级可开启	ji ke kai qi	85
+纪念章碎片	ji nian zhang sui pian	170
+极速星尘的秘密	ji su xing chen de mi mi	145
+嘉白俐	jia bai li	144
+嘉白俐的计划	jia bai li de ji hua	143
+加入毕加风险投资	jia ru bi jia feng xian tou zi	142
+坚固度	jian gu du	141
+检举中山龙	jian ju zhong shan long	139
+艰苦的三连冠	jian ku de san lian guan	140
+江南水乡	jiang nan shui xiang	138
+奖品被盗	jiang pin bei dao	137
+轿车	jiao che	135
+缴纳保证金	jiao na bao zheng jin	136
+金币卡	jin bi ka	130
+经验卡	jing yan ka	129
+卡尔文	ka er wen	128
+喇叭卡	la ba ka	127
+蓝冠	lan guan	76
+猎手	lie shou	126
+领路者	ling lu zhe	43
+龙灯广场	long deng guang chang	180
+龙灯广场的风波	long deng guang chang de feng bo	122
+龙灯广场区	long deng guang chang qu	102
+垄断中的市场	long duan zhong de shi chang	121
+陆子浩	lu zi hao	120
+轮胎	lun tai	119
+轮胎半径	lun tai ban jing	118
+轮胎宽度	lun tai kuan du	117
+卖不出去的纪念品	mai bu chu qu de ji nian pin	116
+迈克埃尔	mai ke ai er	115
+梦幻车	meng huan che	131
+孟生	meng sheng	114
+孟生的调查	meng sheng de diao cha	113
+名称	ming cheng	87
+明道	ming dao	112
+明道的帮助	ming dao de bang zhu	111
+明道的承诺	ming dao de cheng nuo	110
+明道的收留	ming dao de shou liu	109
+明道的责怪	ming dao de ze guai	108
+明道的嘱咐	ming dao de zhu fu	107
+年度特级驾照考试	nian du te ji jia zhao kao shi	106
+浓缩氮气	nong suo dan qi	72
+女神广场	nv shen guang chang	204
+潘杰	pan jie	105
+跑车	pao che	134
+佩雷拉	pei lei la	103
+佩雷拉的阴影	pei lei la de yin ying	101
+配色器	pei se qi	104
+普鲁斯	pu lu si	100
+普鲁斯的秘密	pu lu si de mi mi	99
+强化涡轮卡	qiang hua wo lun ka	98
+青藏高原	qing zang gao yuan	97
+丘陵赛道	qiu ling sai dao	93
+秋名山	qiu ming shan	96
+秋名山上行	qiu ming shan shang xing	95
+秋名山下行	qiu ming shan xia xing	94
+曲柄连杆机构的调查	qu bing lian gan ji gou de diao cha	92
+任务名称	ren wu ming cheng	91
+阮经天	ruan jing tian	90
+赛车	sai che	132
+赛车名称	sai che ming cheng	89
+赛道	sai dao	88
+赛道竞速	sai dao jing su	86
+赛道类型	sai dao lei xing	83
+赛事时刻的临近	sai shi shi ke de lin jin	82
+三号秘密文件	san hao mi mi wen jian	81
+三条赛道的试炼	san tiao sai dao de shi lian	80
+少爷	shao ye	42
+神秘的毕加风险	shen mi de bi jia feng xian	79
+升级到级	sheng ji dao ji	78
+圣兰科	sheng lan ke	75
+世尊	shi zun	77
+收集	shou ji	73
+收集奥利斯涡轮增压器	shou ji ao li si wo lun zeng ya qi	71
+双子星	shuang zi xing	179
+双子星区	shuang zi xing qu	174
+速龙	su long	31
+贪婪的促销员	tan lan de cu xiao yuan	70
+特级引擎出世	te ji yin qing chu shi	69
+藤原	teng yuan	123
+提速卡	ti su ka	68
+天使赛车场	tian shi sai che chang	67
+天使之城最高荣誉	tian shi zhi cheng zui gao rong yu	66
+偷取图纸	tou qu tu zhi	65
+完成一次城市竞速	wan cheng yi ci cheng shi jing su	64
+完成一次自由竞速	wan cheng yi ci zi you jing su	63
+完整的飚车纪念章	wan zheng de biao che ji nian zhang	62
+维兰尼	wei lan ni	41
+尾翼	wei yi	61
+闻极速星尘之风	wen ji su xing chen zhi feng	60
+我不是汽车制造师	wo bu shi qi che zhi zao shi	58
+涡轮增压器	wo lun zeng ya qi	59
+物价局的批复	wu jia ju de pi fu	57
+物价局局长	wu jia ju ju zhang	56
+小流氓的回忆	xiao liu mang de hui yi	54
+小流氓的请求	xiao liu mang de qing qiu	53
+小茜	xiao qian	52
+小茜的好姐妹	xiao qian de hao jie mei	51
+小茜的提醒	xiao qian de ti xing	50
+消失的极速星尘	xiao shi de ji su xing chen	55
+新手	xin shou	49
+新星	xin xing	48
+修复纪念章	xiu fu ji nian zhang	40
+悬挂	xuan gua	39
+悬挂长度	xuan gua chang du	38
+悬挂硬度	xuan gua ying du	37
+寻求解决方法	xun qiu jie jue fang fa	36
+寻找传说中的汽车制造大师	xun zhao chuan shuo zhong de qi che zhi zao da shi	35
+寻找失落的引擎系统	xun zhao shi luo de yin qing xi tong	34
+雅格	ya ge	74
+眼镜蛇	yan jing she	33
+扬眉吐气	yang mei tu qi	29
+夜上海	ye shang hai	28
+一张购物券	yi zhang gou wu quan	27
+引擎	yin qing	26
+引擎盖	yin qing gai	25
+赢得奖杯	ying de jiang bei	24
+幽灵	you ling	30
+运河区	yun he qu	188
+晕晕的长胡子老头	yun yun de zhang hu zi lao tou	23
+再来找我	zai lai zhao wo	22
+糟糕的食品价格	zao gao de shi pin jia ge	20
+遭遇冷眼	zao yu leng yan	21
+怎样进行车辆装配	zen yang jin xing che liang zhuang pei	19
+战争遗址	zhan zheng yi zhi	18
+长胡子老头	zhang hu zi lao tou	189
+招揽商业奇才	zhao lan shang ye qi cai	17
+招募卡尔文	zhao mu ka er wen	16
+招募佩雷拉	zhao mu pei lei la	15
+招聘保安	zhao pin bao an	14
+真的弄错了	zhen de nong cuo le	13
+中级	zhong ji	12
+中山龙	zhong shan long	11
+中山龙的徒弟	zhong shan long de tu di	10
+转向角度	zhuan xiang jiao du	8
+专业	zhuan ye	9
+装备重量	zhuang bei zhong liang	7
+追赶抢劫犯	zhui gan qiang jie fan	6
+子浩的大意	zi hao de da yi	5
+子皓的感谢	zi hao de gan xie	4
+自由竞速	zi you jing su	84
+自由之都	zi you zhi du	3
+最大扭力	zui da niu li	2
+最大速度	zui da su du	1

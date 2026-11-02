@@ -1,0 +1,66 @@
+# 词库名称: 全国专利服务机构
+# 词库分类: 其他
+# 词库描述: 无
+# 词条样例: 大连万友专利事务所、黑龙江牡丹江辉明专利产品研究所、发思特专利事务所、衡阳科创专利发展有限公司、广东世纪专利事务所
+# 解析词数: 59
+# 解析异常: 0
+
+北京集佳商标专利事务所福建办事处	bei jing ji jia shang biao zhuan li shi wu suo fu jian ban shi chu	18
+北京集佳专利商标事务所驻晋江办事处	bei jing ji jia zhuan li shang biao shi wu suo zhu jin jiang ban shi chu	6
+北京科龙环宇专利事务所	bei jing ke long huan yu zhuan li shi wu suo	34
+北京市第三专利代理事务所	bei jing shi di san zhuan li dai li shi wu suo	29
+北京市商标专利事务所	bei jing shi shang biao zhuan li shi wu suo	23
+北京专利事务所	bei jing zhuan li shi wu suo	9
+大连科技专利代理有限责任公司	da lian ke ji zhuan li dai li you xian ze ren gong si	11
+大连万友专利事务所	da lian wan you zhuan li shi wu suo	55
+东莞市专利事务所	dong guan shi zhuan li shi wu suo	33
+发思特专利事务所	fa si te zhuan li shi wu suo	49
+抚州地区专利事务所	fu zhou di qu zhuan li shi wu suo	53
+赣州地区专利事务所	gan zhou di qu zhuan li shi wu suo	19
+广东省惠州市专利事务所	guang dong sheng hui zhou shi zhuan li shi wu suo	52
+广东省专利事务所	guang dong sheng zhuan li shi wu suo	50
+广东世纪专利事务所	guang dong shi ji zhuan li shi wu suo	46
+广州市勋园专利开发有限公司	guang zhou shi xun yuan zhuan li kai fa you xian gong si	10
+广州专利城有限公司	guang zhou zhuan li cheng you xian gong si	36
+杭州国泰专利技术开发有限公司	hang zhou guo tai zhuan li ji shu kai fa you xian gong si	38
+杭州市专利事务所	hang zhou shi zhuan li shi wu suo	14
+河南省专利信息	he nan sheng zhuan li xin xi	15
+黑龙江牡丹江辉明专利产品研究所	hei long jiang mu dan jiang hui ming zhuan li chan pin yan jiu suo	54
+黑龙江省绥化地区专利事务所	hei long jiang sheng sui hua di qu zhuan li shi wu suo	41
+衡阳科创专利发展有限公司	heng yang ke chuang zhuan li fa zhan you xian gong si	48
+湖北阳新县新奇特专利产品开发公司	hu bei yang xin xian xin qi te zhuan li chan pin kai fa gong si	37
+华东师大专利事务所	hua dong shi da zhuan li shi wu suo	31
+吉林市吉泰建筑专利技术发展有限公司分公司	ji lin shi ji tai jian zhu zhuan li ji shu fa zhan you xian gong si fen gong si	27
+机械工业部上海专利事务所	ji xie gong ye bu shang hai zhuan li shi wu suo	39
+茂名市升龙专利开发有限公司	mao ming shi sheng long zhuan li kai fa you xian gong si	4
+南开大学专利事务所	nan kai da xue zhuan li shi wu suo	51
+内蒙古赤峰市专利事务所	nei meng gu chi feng shi zhuan li shi wu suo	3
+宁波市专利管理处	ning bo shi zhuan li guan li chu	21
+宁波市专利事务所	ning bo shi zhuan li shi wu suo	20
+宁波专利服务部	ning bo zhuan li fu wu bu	47
+瑞安市专利事务所	rui an shi zhuan li shi wu suo	26
+汕头专利信息	shan tou zhuan li xin xi	24
+上海东亚专利事务所	shang hai dong ya zhuan li shi wu suo	56
+上海纺织专利咨询服务中心	shang hai fang zhi zhuan li zi xun fu wu zhong xin	42
+上海科技情报所专利事务所	shang hai ke ji qing bao suo zhuan li shi wu suo	35
+上海市专利技术服务有限公司	shang hai shi zhuan li ji shu fu wu you xian gong si	5
+上海市专利技术公司	shang hai shi zhuan li ji shu gong si	58
+上海水产专利事务所	shang hai shui chan zhuan li shi wu suo	7
+上饶地区专利事务所	shang rao di qu zhuan li shi wu suo	17
+绍兴市专利事务所	shao xing shi zhuan li shi wu suo	22
+深圳南方专利开发有限公司	shen zhen nan fang zhuan li kai fa you xian gong si	1
+深圳睿智专利事务所	shen zhen rui zhi zhuan li shi wu suo	2
+苏州创元专利事务所	su zhou chuang yuan zhuan li shi wu suo	16
+唐山华恒专利事务所	tang shan hua heng zhuan li shi wu suo	13
+西安高新专利有限公司	xi an gao xin zhuan li you xian gong si	40
+小松专利事务所	xiao song zhuan li shi wu suo	30
+永新专利商标代理有限公司	yong xin zhuan li shang biao dai li you xian gong si	45
+张家界市专利事务所	zhang jia jie shi zhuan li shi wu suo	12
+浙江神雕专利实业有限公司长沙分公司	zhe jiang shen diao zhuan li shi ye you xian gong si chang sha fen gong si	44
+浙江省专利事务所	zhe jiang sheng zhuan li shi wu suo	28
+中国商标专利事务所	zhong guo shang biao zhuan li shi wu suo	57
+中国专利技术博览会	zhong guo zhuan li ji shu bo lan hui	32
+中国专利信息网	zhong guo zhuan li xin xi wang	59
+中信专利事务所	zhong xin zhuan li shi wu suo	25
+专利工作室	zhuan li gong zuo shi	43
+专利权人万望喜	zhuan li quan ren wan wang xi	8

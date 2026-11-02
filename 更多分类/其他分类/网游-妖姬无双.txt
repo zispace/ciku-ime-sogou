@@ -1,0 +1,251 @@
+# 词库名称: 网游-妖姬无双
+# 词库分类: 其它
+# 词库描述: 《妖姬无双》为一款玄幻武侠类的RPG网页网游 更多《妖姬无双》信息请浏览 http://xin.766.com/
+# 词条样例: 暗月、碧烟巾、冰防、苍生、藏地衣、常妖衣
+# 解析词数: 244
+# 解析异常: 0
+
+暗防	an fang	244
+暗月	an yue	243
+百毒不侵	bai du bu qin	242
+被动	bei dong	241
+奔日护腕	ben ri hu wan	240
+碧璃	bi li	239
+碧烟巾	bi yan jin	238
+冰防	bing fang	237
+步屐鞋	bu ji xie	236
+裁月	cai yue	235
+蚕丝裤	can si ku	234
+藏地衣	cang di yi	232
+苍生	cang sheng	233
+常妖衣	chang yao yi	231
+沉风冠	chen feng guan	229
+辰光	chen guang	230
+承光	cheng guang	227
+程鹏鞋	cheng peng xie	228
+持久	chi jiu	226
+赤琉护腕	chi liu hu wan	225
+叱山护腕	chi shan hu wan	13
+魑魍衣	chi wang yi	1
+雏鱼裤	chu yu ku	224
+粹毒巾	cui du jin	223
+道法自然	dao fa zi ran	222
+道鸣心法	dao ming xin fa	221
+道无止境	dao wu zhi jing	220
+等级	deng ji	219
+地白鞋	di bai xie	218
+蝶恋	die lian	217
+定持	ding chi	216
+洞察万物	dong cha wan wu	215
+洞冥腕	dong ming wan	214
+斗转星移	dou zhuan xing yi	213
+毒蝉衣	du chan yi	212
+毒防	du fang	211
+毒攻	du gong	210
+毒影附身	du ying fu shen	209
+法攻	fa gong	208
+凡品	fan pin	207
+芳龄永继	fang ling yong ji	206
+方士	fang shi	204
+芳霞腕	fang xia wan	205
+防御	fang yu	203
+飞羽靴	fei yu xue	202
+风鳞袍	feng lin pao	201
+凤天	feng tian	200
+凤羽腿甲	feng yu tui jia	199
+伏魔刀法	fu mo dao fa	198
+辅助	fu zhu	197
+古光腿甲	gu guang tui jia	196
+蛊师	gu shi	195
+光耀	guang yao	194
+鬼域	gui yu	193
+鬼域怪物	gui yu guai wu	192
+海市蜃楼	hai shi shen lou	191
+寒冰玫瑰	han bing mei gui	190
+豪侠	hao xia	189
+洪荒	hong huang	187
+虹霞裤	hong xia ku	188
+红颜不老	hong yan bu lao	186
+幻境琴音	huan jing qin yin	184
+环月	huan yue	185
+荒水袍	huang shui pao	183
+皇泽	huang ze	182
+晖阳	hui yang	9
+魂殇巾	hun shang jin	181
+火防	huo fang	180
+惑魅巾	huo mei jin	178
+霍气冠	huo qi guan	177
+火邪护腕	huo xie hu wan	179
+极品	ji pin	176
+济柔冠	ji rou guan	175
+见龙卸甲	jian long xie jia	173
+剪水	jian shui	174
+洁心袍	jie xin pao	172
+婕妤	jie yu	11
+戒指	jie zhi	171
+金钢不坏	jin gang bu huai	170
+惊鸿腕	jing hong wan	169
+井月心法	jing yue xin fa	168
+绝尘	jue chen	167
+绝品	jue pin	166
+绝域	jue yu	165
+绝域怪物	jue yu guai wu	164
+君归	jun gui	163
+君临天下	jun lin tian xia	162
+龛酒巾	kan jiu jin	7
+跨尘鞋	kua chen xie	161
+狂侠	kuang xia	160
+蓝色妖姬	lan se yao ji	159
+类别	lei bie	157
+雷防	lei fang	158
+类型	lei xing	156
+离恨	li hen	155
+炼蛊调毒	lian gu tiao du	153
+莲晶袍	lian jing pao	154
+良品	liang pin	152
+亮水鞋	liang shui xie	150
+两仪四象	liang yi si xiang	151
+烈焰飞刃	lie yan fei ren	149
+鳞波腕	lin bo wan	148
+灵麒靴	ling qi xue	145
+菱纱鞋	ling sha xie	147
+灵犀腿甲	ling xi tui jia	146
+流碧冠	liu bi guan	143
+硫蚀衣	liu shi yi	144
+龙藏靴	long cang xue	142
+龙鼓靴	long gu xue	141
+龙鸣腿甲	long ming tui jia	140
+胧月腕	long yue wan	8
+龙鬃裤	long zong ku	139
+炉方冠	lu fang guan	138
+罗生	luo sheng	136
+绿幽衣	lv you yi	137
+芒星	mang xing	135
+魅魔	mei mo	2
+萌晖	meng hui	134
+灭灵刀法	mie ling dao fa	133
+灭域地图	mie yu di tu	132
+灭域怪物	mie yu guai wu	131
+名称	ming cheng	128
+冥皇	ming huang	17
+明印	ming yin	130
+鸣莺袍	ming ying pao	129
+冥域	ming yu	16
+冥域怪	ming yu guai	15
+冥紫衣	ming zi yi	14
+慕白裤	mu bai ku	127
+袅烟冠	niao yan guan	5
+凝碧	ning bi	126
+怒风护腕	nu feng hu wan	125
+盘龙腿甲	pan long tui jia	124
+破虏	po lu	123
+破虏刀法	po lu dao fa	122
+破怒腿甲	po nu tui jia	121
+普度众生	pu du zhong sheng	120
+绮罗裤	qi luo ku	10
+其他	qi ta	119
+奇侠	qi xia	118
+千锤百炼	qian chui bai lian	117
+千蛊衣	qian gu yi	116
+乾罗巾	qian luo jin	115
+强化	qiang hua	114
+青翎衣	qing ling yi	112
+擎天	qing tian	108
+青瞳	qing tong	113
+清修鞋	qing xiu xie	111
+清阳袍	qing yang pao	110
+清月	qing yue	109
+穹苍冠	qiong cang guan	6
+裘云袍	qiu yun pao	4
+若耶腿甲	ruo ye tui jia	107
+散仙	san xian	106
+刹罗	sha luo	105
+煞世护腕	sha shi hu wan	104
+上品	shang pin	103
+射华袍	she hua pao	100
+蛇头巾	she tou jin	102
+摄心巾	she xin jin	101
+神光靴	shen guang xue	98
+深幽腕	shen you wan	99
+生冥	sheng ming	97
+圣缘鞋	sheng yuan xie	96
+十步一杀	shi bu yi sha	95
+手镯	shou zhuo	94
+殊途同归	shu tu tong gui	93
+属性	shu xing	92
+属性说明	shu xing shuo ming	91
+霜华	shuang hua	90
+霜雪冠	shuang xue guan	89
+丝纶冠	si lun guan	88
+随风	sui feng	87
+随机抽取	sui ji chou qu	86
+随机生成	sui ji sheng cheng	85
+锁心	suo xin	84
+踏空鞋	ta kong xie	83
+天绝	tian jue	82
+天青腕	tian qing wan	81
+天人合一	tian ren he yi	80
+天师	tian shi	79
+天仙	tian xian	78
+天羽	tian yu	77
+娲女靴	wa nv xue	12
+万夫莫敌	wan fu mo di	76
+望舒	wang shu	75
+物防	wu fang	71
+物攻	wu gong	70
+五雷正法	wu lei zheng fa	73
+物品品阶	wu pin pin jie	69
+五气朝元	wu qi chao yuan	72
+巫师	wu shi	74
+息戈止战	xi ge zhi zhan	68
+羲和	xi he	3
+侠士	xia shi	67
+项链	xiang lian	64
+祥纹袍	xiang wen pao	65
+香霄腕	xiang xiao wan	66
+晓腾靴	xiao teng xue	63
+邪王	xie wang	61
+蝎纹巾	xie wen jin	62
+心环	xin huan	60
+星辰	xing chen	59
+星辉裤	xing hui ku	58
+悬壶济世	xuan hu ji shi	57
+玄仙裤	xuan xian ku	56
+鸦羽护腕	ya yu hu wan	55
+阳明	yang ming	54
+耀世	yao shi	53
+伊人	yi ren	52
+异士	yi shi	49
+逸侠	yi xia	50
+易行腿甲	yi xing tui jia	51
+印天	yin tian	45
+阴阳盈缺	yin yang ying que	48
+阴域地图	yin yu di tu	47
+阴域怪物	yin yu guai wu	46
+萤火腕	ying huo wan	44
+影击	ying ji	43
+影舞翩然	ying wu pian ran	42
+御风	yu feng	37
+羽刹	yu sha	40
+玉溪靴	yu xi xue	39
+鱼跃靴	yu yue xue	41
+玉渍腿甲	yu zi tui jia	38
+月冷	yue leng	36
+月芒	yue mang	35
+月萌	yue meng	34
+云缎裤	yun duan ku	33
+云体风身	yun ti feng shen	32
+造型展示	zao xing zhan shi	31
+斩妖除魔	zhan yao chu mo	30
+战意霸体	zhan yi ba ti	29
+真人	zhen ren	28
+镇远	zhen yuan	27
+职业	zhi ye	26
+中流砥柱	zhong liu di zhu	25
+主动	zhu dong	22
+逐凤	zhu feng	24
+逐浪	zhu lang	23
+卓金护腕	zhuo jin hu wan	21
+紫光护腕	zi guang hu wan	20
+紫影魅魔	zi ying mei mo	19
+作为主防御	zuo wei zhu fang yu	18

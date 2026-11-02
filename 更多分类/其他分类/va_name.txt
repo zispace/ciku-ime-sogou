@@ -1,0 +1,141 @@
+# 词库名称: va_name
+# 词库分类: 其他
+# 词库描述: ·········
+# 词条样例: 郑勒鍻、元丽英、郑勒杰、周蕙、朱铭捷
+# 解析词数: 134
+# 解析异常: 0
+
+安踏	an ta	57
+敖丁松	ao ding song	23
+蔡东东	cai dong dong	31
+曾俊杰	ceng jun jie	93
+曾启凡	ceng qi fan	49
+茶市街	cha shi jie	79
+陈斌	chen bin	9
+陈春建	chen chun jian	18
+陈德光	chen de guang	118
+陈德辉	chen de hui	117
+陈建明	chen jian ming	30
+陈见青	chen jian qing	1
+陈杰	chen jie	124
+陈丽	chen li	116
+陈露	chen lu	115
+陈贤旺	chen xian wang	45
+邓理文	deng li wen	15
+邓文亮	deng wen liang	33
+二一七路	er yi qi lu	75
+冯佳	feng jia	114
+付淑培	fu shu pei	6
+付天奇	fu tian qi	125
+甘兴	gan xing	113
+高一班丫丫丫丫丫丫丫丫	gao yi ban ya ya ya ya ya ya ya ya	52
+工行宿舍	gong hang su she	74
+龚凯	gong kai	27
+龚文斌	gong wen bin	20
+顾英俊	gu ying jun	26
+官兴	guan xing	112
+官雪梅	guan xue mei	111
+官友珍	guan you zhen	126
+光泽县地名丫丫丫丫丫丫丫丫	guang ze xian di ming ya ya ya ya ya ya ya ya	82
+杭川	hang chuan	73
+杭川镇	hang chuan zhen	72
+杭头街	hang tou jie	81
+何丽	he li	25
+何文	he wen	2
+何艳萍	he yan ping	34
+洪伟	hong wei	110
+胡浩然	hu hao ran	5
+胡佳	hu jia	109
+虎跳	hu tiao	71
+华乔	hua qiao	70
+黄斐艺	huang fei yi	21
+黄光辰	huang guang chen	36
+黄俊	huang jun	4
+黄力凯	huang li kai	108
+黄氏网吧	huang shi wang ba	55
+黄卫宁	huang wei ning	7
+江露	jiang lu	107
+江臻	jiang zhen	106
+金斗街	jin dou jie	80
+空后	kong hou	69
+雷安平	lei an ping	44
+李斌	li bin	43
+李冰冰	li bing bing	51
+李超	li chao	105
+李坊	li fang	68
+李金凤	li jin feng	11
+良雨	liang yu	104
+廖思辉	liao si hui	38
+廖思娟	liao si juan	37
+林超	lin chao	103
+林达	lin da	102
+林侃	lin kan	101
+林威	lin wei	14
+林旭东	lin xu dong	8
+林雨	lin yu	50
+凌云网吧	ling yun wang ba	54
+刘丽红	liu li hong	32
+刘宗华	liu zong hua	48
+鸾凤乡	luan feng xiang	67
+罗亮	luo liang	100
+罗强斌	luo qiang bin	22
+罗晓岚	luo xiao lan	87
+罗颖颖	luo ying ying	17
+聂小勇	nie xiao yong	85
+坪山路	ping shan lu	76
+坪山小学	ping shan xiao xue	66
+前街	qian jie	65
+人名丫丫丫丫丫丫丫丫	ren ming ya ya ya ya ya ya ya ya	121
+三仙亭	san xian ting	64
+桑城	sang cheng	56
+桑城网吧	sang cheng wang ba	53
+石静宜	shi jing yi	19
+孙微	sun wei	13
+涂丽丽	tu li li	24
+王海辉	wang hai hui	83
+王婧	wang jing	88
+王万春	wang wan chun	3
+王小娇	wang xiao jiao	42
+汪兴	wang xing	99
+王志红	wang zhi hong	39
+危宏伟	wei hong wei	98
+魏凯琳	wei kai lin	97
+危平辉	wei ping hui	46
+威先明	wei xian ming	35
+文昌路	wen chang lu	78
+温小玲	wen xiao ling	12
+伍丹	wu dan	16
+吴海娜	wu hai na	47
+吴鹏	wu peng	96
+吴平	wu ping	95
+吴晓琴	wu xiao qin	41
+席名琪	xi ming qi	84
+谢梦龙	xie meng long	86
+雄新宇	xiong xin yu	94
+徐国磊	xu guo lei	29
+叶泉	ye quan	123
+叶崟旸	ye yin yang	122
+元丽英	yuan li ying	130
+元时兰	yuan shi lan	129
+寨里	zhai li	63
+张剑	zhang jian	10
+张俊彪	zhang jun biao	40
+张振华	zhang zhen hua	92
+赵诚慧	zhao cheng hui	91
+镇岭	zhen ling	62
+镇岭街	zhen ling jie	61
+镇岭小学	zhen ling xiao xue	60
+郑道光	zheng dao guang	133
+郑海	zheng hai	90
+郑娇	zheng jiao	132
+郑康	zheng kang	128
+郑勒鍻	zheng le jie	134
+郑勒杰	zheng le jie	127
+郑自榕	zheng zi rong	131
+止马	zhi ma	59
+中山路	zhong shan lu	77
+中山台	zhong shan tai	58
+周蕙	zhou hui	120
+周扬	zhou yang	89
+朱铭捷	zhu ming jie	119
+朱晓琴	zhu xiao qin	28

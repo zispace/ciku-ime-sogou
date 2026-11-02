@@ -1,0 +1,76 @@
+# 词库名称: 财务用语-山2
+# 词库分类: 其他
+# 词库描述: 2007年9月上传
+# 词条样例: 资产负债表、坏帐准备、库存油料、未分配利润、供油
+# 解析词数: 69
+# 解析异常: 0
+
+城市建设税	cheng shi jian she shui	39
+存货	cun huo	48
+待抵扣增值税进项税金	dai di kou zeng zhi shui jin xiang shui jin	53
+二运集团石化分公司	er yun ji tuan shi hua fen gong si	56
+防洪费	fang hong fei	37
+费用明细表	fei yong ming xi biao	24
+福利费转增利润数利润实绩	fu li fei zhuan zeng li run shu li run shi ji	25
+各挂靠单位油料款	ge gua kao dan wei you liao kuan	59
+工会经费	gong hui jing fei	29
+工商银行帐户	gong shang yin hang zhang hu	63
+供油	gong you	5
+购油款	gou you kuan	49
+坏帐准备	huai zhang zhun bei	58
+恢复供油	hui fu gong you	4
+货币资金	huo bi zi jin	66
+机油销售收入	ji you xiao shou shou ru	18
+交通银行帐户	jiao tong yin hang zhang hu	62
+教育经费附加	jiao yu jing fei fu jia	36
+进销差价缩小	jin xiao cha jia suo xiao	0
+库存油料	ku cun you liao	46
+会计报表说明	kuai ji bao biao shuo ming	68
+利润减少的主要原因	li run jian shao de zhu yao yuan yin	8
+利润总额	li run zong e	26
+荔湾加油站	li wan jia you zhan	69
+联营协议到期	lian ying xie yi dao qi	7
+临时供油	lin shi gong you	2
+临时借款	lin shi jie kuan	31
+零售收入	ling shou shou ru	22
+流动资金	liu dong zi jin	32
+毛利	mao li	16
+批发价格继续上调而零售价未同步上调	pi fa jia ge ji xu shang tiao er ling shou jia wei tong bu shang tiao	1
+其他未交款	qi ta wei jiao kuan	38
+其他应付款	qi ta ying fu kuan	35
+其它应收款	qi ta ying shou kuan	57
+商品损耗费	shang pin sun hao fei	11
+调整坏帐准备年初数	tiao zheng huai zhang zhun bei nian chu shu	30
+未分配利润	wei fen pei li run	27
+未交税金	wei jiao shui jin	41
+未开支的工资额	wei kai zhi de gong zi e	42
+现金	xian jin	65
+限量	xian liang	3
+销售成品油总量	xiao shou cheng pin you zong liang	20
+银行存款	yin hang cun kuan	64
+应付工资	ying fu gong zi	43
+应交增值税	ying jiao zeng zhi shui	40
+应收帐款	ying shou zhang kuan	61
+营业费用	ying ye fei yong	14
+营业室借备用金	ying ye shi jie bei yong jin	54
+油车	you che	33
+油料盘亏额	you liao pan kui e	10
+油料运输费支出	you liao yun shu fei zhi chu	12
+油销售	you xiao shou	19
+预付	yu fu	51
+预付账款	yu fu zhang kuan	52
+预收各挂靠单位的油料款	yu shou ge gua kao dan wei de you liao kuan	44
+预收账款	yu shou zhang kuan	45
+月末应收	yue mo ying shou	60
+越秀燃化部	yue xiu ran hua bu	55
+运输费	yun shu fei	13
+在途油料	zai tu you liao	47
+职工教育经费	zhi gong jiao yu jing fei	28
+直调收入	zhi tiao shou ru	21
+中国石油化工股分有限公司广州石油分公司	zhong guo shi you hua gong gu fen you xian gong si guang zhou shi you fen gong si	50
+中石化广州公司	zhong shi hua guang zhou gong si	6
+主营业务成本	zhu ying ye wu cheng ben	17
+主营业务收入	zhu ying ye wu shou ru	23
+资产负债表	zi chan fu zhai biao	67
+总公司借款	zong gong si jie kuan	34
+综合毛利率	zong he mao li lv	15

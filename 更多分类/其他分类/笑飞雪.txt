@@ -1,0 +1,262 @@
+# 词库名称: 笑飞雪
+# 词库分类: 其他
+# 词库描述: 个人专用
+# 词条样例: 红字、以前年度损益调整、管理前台、网点、系统参数
+# 解析词数: 255
+# 解析异常: 0
+
+按季	an ji	214
+按季通报	an ji tong bao	44
+安全性原则	an quan xing yuan ze	141
+按月评分	an yue ping fen	45
+白条抵库	bai tiao di ku	22
+办理业务	ban li ye wu	131
+办理银行账户	ban li yin hang zhang hu	133
+保管人	bao guan ren	240
+保证人	bao zheng ren	232
+本票	ben piao	193
+不合规机构	bu he gui ji gou	129
+财产	cai chan	63
+财务收支	cai wu shou zhi	61
+财政性	cai zheng xing	13
+财政专员办	cai zheng zhuan yuan ban	14
+操作的正确性	cao zuo de zheng que xing	2
+操作员钱箱	cao zuo yuan qian xiang	234
+查询查复格式报文	cha xun cha fu ge shi bao wen	162
+查询书或查复书	cha xun shu huo cha fu shu	155
+拆封	chai feng	51
+撤销	che xiao	189
+冲正指令	chong zheng zhi ling	148
+抽换	chou huan	50
+出库	chu ku	225
+出纳人员	chu na ren yuan	18
+出票人账户是否有足够支付的款项	chu piao ren zhang hu shi fou you zu gou zhi fu de kuan xiang	76
+大小额支付系统	da xiao e zhi fu xi tong	205
+贷款业务错账冲正	dai kuan ye wu cuo zhang chong zheng	251
+单证主钱箱	dan zheng zhu qian xiang	190
+当面点清	dang mian dian qing	35
+当日或次日	dang ri huo ci ri	187
+当日至迟下一个法定工作日上午	dang ri zhi chi xia yi ge fa ding gong zuo ri shang wu	209
+登记手续	deng ji shou xu	52
+登记注销	deng ji zhu xiao	19
+第一联	di yi lian	177
+抵债资产	di zhai zi chan	15
+调拨	diao bo	224
+定额本票不定额本票	ding e ben piao bu ding e ben piao	186
+定期贷记	ding qi dai ji	145
+定期借记业务	ding qi jie ji ye wu	142
+二级分行监督中心	er ji fen hang jian du zhong xin	107
+防潮	fang chao	58
+防尘	fang chen	57
+防盗	fang dao	60
+防火	fang huo	59
+防有害生物	fang you hai sheng wu	56
+非金融机构	fei jin rong ji gou	183
+非银行金融机构之间	fei yin hang jin rong ji gou zhi jian	32
+分类合并	fen lei he bing	69
+分散接入	fen san jie ru	118
+浮动幅度	fu dong fu du	253
+付款人与收款人	fu kuan ren yu shou kuan ren	156
+更改和撤销	geng gai he che xiao	80
+公安部信息中心	gong an bu xin xi zhong xin	122
+功能设计	gong neng she ji	153
+管理前台	guan li qian tai	244
+光盘	guang pan	119
+国家处理中心	guo jia chu li zhong xin	166
+国库资金借记划拨	guo ku zi jin jie ji hua bo	143
+合规性	he gui xing	90
+合规性校验	he gui xing jiao yan	127
+红蓝字同方向	hong lan zi tong fang xiang	29
+红字	hong zi	250
+红字冲正	hong zi chong zheng	34
+后领用	hou ling yong	228
+换人复点	huan ren fu dian	24
+换人复核	huan ren fu he	37
+汇出汇划	hui chu hui hua	169
+汇票到期日	hui piao dao qi ri	215
+汇入信息类报文	hui ru xin xi lei bao wen	168
+回执信息	hui zhi xin xi	158
+基本存款账户	ji ben cun kuan zhang hu	222
+机构管理	ji gou guan li	100
+机构号	ji gou hao	175
+机构签到	ji gou qian dao	3
+稽核	ji he	21
+计划部门	ji hua bu men	174
+及时逐级上报变更申请	ji shi zhu ji shang bao bian geng shen qing	8
+集中核算	ji zhong he suan	12
+监交	jian jiao	74
+交换提入票据录入入账处理	jiao huan ti ru piao ju lu ru ru zhang chu li	180
+借方凭证附件	jie fang ping zheng fu jian	176
+借记	jie ji	206
+借记回执期满	jie ji hui zhi qi man	171
+借款人	jie kuan ren	233
+借走	jie zou	49
+金额	jin e	42
+金融机构	jin rong ji gou	182
+净借记限额	jing jie ji xian e	197
+拒绝处理	ju jue chu li	147
+拒绝受理通知书	ju jue shou li tong zhi shu	85
+拒绝受理证明	ju jue shou li zheng ming	77
+科目结转对照表	ke mu jie zhuan dui zhao biao	30
+会计报表	kuai ji bao biao	70
+会计档案保管	kuai ji dang an bao guan	20
+会计分录	kuai ji fen lu	31
+会计机构负责人	kuai ji ji gou fu ze ren	54
+会计凭证	kuai ji ping zheng	72
+会计账簿	kuai ji zhang bu	71
+蓝字	lan zi	249
+蓝字补结	lan zi bu jie	33
+蓝字反方向	lan zi fan fang xiang	28
+利率代码	li lv dai ma	254
+联网核查系统	lian wang he cha xi tong	128
+量化考核	liang hua kao he	46
+临时签退手续	lin shi qian tui shou xu	5
+流动性风险	liu dong xing feng xian	136
+录入	lu ru	87
+录入员	lu ru yuan	237
+内部传递	nei bu chuan di	25
+内部核算业务	nei bu he suan ye wu	11
+内部凭证传递	nei bu ping zheng chuan di	7
+内外账务	nei wai zhang wu	62
+挪用库款	nuo yong ku kuan	23
+耦合性原则	ou he xing yuan ze	140
+批量包	pi liang bao	198
+凭证识别	ping zheng shi bie	103
+其他会计资料	qi ta kuai ji zi liao	73
+其他凭证	qi ta ping zheng	200
+其他商业银行	qi ta shang ye yin hang	194
+其他营业网点或上级机构	qi ta ying ye wang dian huo shang ji ji gou	121
+其他营业支出	qi ta ying ye zhi chu	188
+钱箱现金结数单	qian xiang xian jin jie shu dan	6
+签章不符合规定	qian zhang bu fu he gui ding	75
+清算账户	qing suan zhang hu	146
+人行票据交换所	ren hang piao ju jiao huan suo	117
+人总行	ren zong hang	211
+日间调整即时生效	ri jian tiao zheng ji shi sheng xiao	202
+日志管理	ri zhi guan li	98
+入库	ru ku	226
+扫描仪	sao miao yi	112
+上级机构	shang ji ji gou	125
+上级行会计部门	shang ji xing kuai ji bu men	65
+设备提示信息	she bei ti shi xin xi	161
+审核	shen he	86
+省行财务会计处	sheng hang cai wu kuai ji chu	245
+省行验印中心	sheng hang yan yin zhong xin	108
+实时借记	shi shi jie ji	144
+实物票据凭证	shi wu piao ju ping zheng	92
+使用单位	shi yong dan wei	243
+收款人	shou kuan ren	43
+收款人委托银行	shou kuan ren wei tuo yin hang	191
+授权	shou quan	213
+数字签名	shu zi qian ming	115
+双边轧差	shuang bian zha cha	150
+双签制	shuang qian zhi	196
+双人临柜	shuang ren lin gui	38
+谁使用	shui shi yong	246
+算头不算尾	suan tou bu suan wei	39
+提出行	ti chu xing	88
+提回的票据影像	ti hui de piao ju ying xiang	93
+贴现	tie xian	184
+同城贷记支付	tong cheng dai ji zhi fu	163
+同城和异地均能使用	tong cheng he yi di jun neng shi yong	185
+同城借记支付	tong cheng jie ji zhi fu	170
+统一标准	tong yi biao zhun	47
+涂画	tu hua	48
+退出系统	tui chu xi tong	241
+退票回执	tui piao hui zhi	78
+外借	wai jie	55
+完成钱箱签退	wan cheng qian xiang qian tui	4
+完整性	wan zheng xing	89
+网点	wang dian	239
+未按规定及时贷记持票人账户延压客户资金的	wei an gui ding ji shi dai ji chi piao ren zhang hu yan ya ke hu zi jin de	255
+违规支付记录	wei gui zhi fu ji lu	84
+为客户办理业务	wei ke hu ban li ye wu	132
+文明礼貌	wen ming li mao	217
+问题清楚	wen ti qing chu	218
+系统参数	xi tong can shu	238
+系统设置	xi tong she zhi	96
+系统运行	xi tong yun xing	94
+系统运行情况	xi tong yun xing qing kuang	9
+下一个法定工作日	xia yi ge fa ding gong zuo ri	157
+先急后缓	xian ji hou huan	26
+先入库	xian ru ku	229
+先外后内	xian wai hou nei	27
+相关接口规范	xiang guan jie kou gui fan	120
+小额支付	xiao e zhi fu	116
+小额支付系统	xiao e zhi fu xi tong	149
+小额支票圈存截留登记信息	xiao e zhi piao quan cun jie liu deng ji xin xi	159
+销毁	xiao hui	223
+信用风险	xin yong feng xian	137
+业务查询	ye wu cha xun	10
+业务处理	ye wu chu li	105
+业务处理流程	ye wu chu li liu cheng	124
+业务管理	ye wu guan li	207
+业务管理相分离	ye wu guan li xiang fen li	152
+业务回执处理	ye wu hui zhi chu li	109
+业务计费	ye wu ji fei	134
+业务截止通知	ye wu jie zhi tong zhi	210
+业务配置	ye wu pei zhi	97
+业务主管	ye wu zhu guan	236
+异地的借记支付业务	yi di de jie ji zhi fu ye wu	165
+异地业务	yi di ye wu	204
+一户一清	yi hu yi qing	36
+以前年度损益调整	yi qian nian du sun yi tiao zheng	248
+银行机构代码	yin hang ji gou dai ma	130
+银行预留印鉴	yin hang yu liu yin jian	17
+银行账户实名制	yin hang zhang hu shi ming zhi	123
+印鉴核验	yin jian he yan	114
+印鉴类型	yin jian lei xing	111
+影像信息交换	ying xiang xin xi jiao huan	110
+营业网点	ying ye wang dian	216
+营业网点用户终端	ying ye wang dian yong hu zhong duan	106
+用户管理	yong hu guan li	101
+有查必复	you cha bi fu	219
+有利于商业银行流动性管理	you li yu shang ye yin hang liu dong xing guan li	138
+有疑必查	you yi bi cha	220
+预留印鉴	yu liu yin jian	82
+逾期	yu qi	16
+与人行非直联	yu ren hang fei zhi lian	172
+与人行直联	yu ren hang zhi lian	173
+再使用	zai shi yong	227
+再贴现	zai tie xian	181
+增加网络带宽	zeng jia wang luo dai kuan	126
+轧差	zha cha	199
+债务人	zhai wu ren	231
+展期后的到期日	zhan qi hou de dao qi ri	252
+账户查询	zhang hu cha xun	102
+账户信息	zhang hu xin xi	83
+真实完整	zhen shi wan zheng	66
+真实性	zhen shi xing	91
+正确核算加强监督强化服务	zheng que he suan jia qiang jian du qiang hua fu wu	68
+正式公文介绍	zheng shi gong wen jie shao	53
+支持货币政策的实施	zhi chi huo bi zheng ce de shi shi	139
+止付	zhi fu	81
+支付交易序号	zhi fu jiao yi xu hao	212
+支付密码	zhi fu mi ma	167
+支付业务撤销退回止付与冲正	zhi fu ye wu che xiao tui hui zhi fu yu chong zheng	135
+支付业务类报文	zhi fu ye wu lei bao wen	154
+支付最终性	zhi fu zui zhong xing	164
+直接参与者和特许参与者	zhi jie can yu zhe he te xu can yu zhe	208
+支票	zhi piao	179
+支票领用登记簿	zhi piao ling yong deng ji bu	40
+纸质凭证	zhi zhi ping zheng	79
+中国人民银行	zhong guo ren min yin hang	203
+中国人民银行规定的其他支付业务	zhong guo ren min yin hang gui ding de qi ta zhi fu ye wu	160
+重要空白凭证使用登记簿	zhong yao kong bai ping zheng shi yong deng ji bu	41
+逐笔	zhu bi	201
+逐笔审核授权并签字	zhu bi shen he shou quan bing qian zi	1
+注册程序	zhu ce cheng xu	113
+主管	zhu guan	67
+主钱箱	zhu qian xiang	235
+专用存款账户	zhuan yong cun kuan zhang hu	221
+转账	zhuan zhang	192
+转账银行汇票	zhuan zhang yin hang hui piao	195
+准贷证	zhun dai zheng	230
+字典管理	zi dian guan li	99
+资金	zi jin	64
+自纠信息	zi jiu xin xi	178
+资料审核	zi liao shen he	104
+总行	zong hang	247
+综合业务系统专用机	zong he ye wu xi tong zhuan yong ji	95
+组包发送	zu bao fa song	151
+作废	zuo fei	242

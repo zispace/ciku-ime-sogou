@@ -1,0 +1,113 @@
+# 词库名称: 名将三国
+# 词库分类: 其它
+# 词库描述: 以网友牙牙的为基础，删除了不常用的技能名称。
+# 词条样例: 朱雀、钝器、轻甲、狂战、铁指环、棱节棍
+# 解析词数: 106
+# 解析异常: 0
+
+霸刀	ba dao	97
+霸王	ba wang	85
+白河之战	bai he zhi zhan	36
+白虎	bai hu	104
+白马之战	bai ma zhi zhan	6
+白色	bai se	51
+蔡瑁	cai mao	15
+曹操	cao cao	11
+草船借箭	cao chuan jie jian	32
+曹仁	cao ren	18
+长安守卫战	chang an shou wei zhan	63
+长坂坡突围战	chang ban po tu wei zhan	35
+长剑	chang jian	101
+赤壁之战	chi bi zhi zhan	40
+淳于琼	chun yu qiong	23
+大剑	da jian	102
+当阳桥守卫战	dang yang qiao shou wei zhan	34
+典韦	dian wei	27
+董卓	dong zhuo	57
+董卓歼灭战	dong zhuo jian mie zhan	64
+钝器	dun qi	100
+反董卓联盟	fan dong zhuo lian meng	42
+飞刀	fei dao	82
+高顺	gao shun	28
+官渡之战	guan du zhi zhan	3
+关卡	guan qia	73
+关卡名	guan qia ming	39
+广宗之战	guang zong zhi zhan	71
+郭嘉	guo jia	21
+郭汜	guo si	53
+虎牢关	hu lao guan	68
+华容道	hua rong dao	29
+华雄	hua xiong	59
+黄巾之乱	huang jin zhi luan	43
+火烧博望坡	huo shao bo wang po	38
+火烧赤壁	huo shao chi bi	30
+火烧洛阳	huo shao luo yang	67
+火烧新野	huo shao xin ye	37
+技师	ji shi	74
+冀州决战	ji zhou jue zhan	2
+借东风	jie dong feng	31
+巨拳	ju quan	91
+狂战	kuang zhan	98
+蓝色	lan se	49
+棱节棍	leng jie gun	92
+李傕	li jue	54
+李儒	li ru	55
+洛阳帝陵	luo yang di ling	66
+吕布	lv bu	58
+绿色	lv se	45
+玫瑰	mei gui	80
+名将三国	ming jiang san guo	106
+魔刃	mo ren	95
+魔羽	mo yu	75
+皮甲	pi jia	78
+霹雳弹	pi li dan	79
+破军	po jun	87
+普通装备	pu tong zhuang bei	52
+濮阳之战	pu yang zhi zhan	10
+七杀	qi sha	88
+强化装备	qiang hua zhuang bei	50
+轻甲	qing jia	99
+青龙	qing long	105
+曲阳之战	qu yang zhi zhan	72
+拳套	quan tao	94
+三江口之战	san jiang kou zhi zhan	33
+升龙拳	sheng long quan	83
+寿春之战	shou chun zhi zhan	7
+汜水关	si shui guan	69
+所属章节	suo shu zhang jie	44
+贪狼	tan lang	86
+套装	tao zhuang	46
+天翔	tian xiang	77
+铁爪	tie zhao	90
+铁指环	tie zhi huan	93
+统一北方	tong yi bei fang	41
+突袭长安	tu xi chang an	65
+宛城之战	wan cheng zhi zhan	9
+望月斩	wang yue zhan	89
+文丑	wen chou	24
+武圣	wu sheng	96
+稀有装备	xi you zhuang bei	48
+夏侯惇	xia hou dun	20
+夏侯杰	xia hou jie	16
+下邳之战	xia pi zhi zhan	8
+项羽	xiang yu	56
+许褚	xu chu	19
+徐晃	xu huang	12
+牙牙	ya ya	1
+延津之战	yan jin zhi zhan	5
+颜良	yan liang	25
+邺城守卫战	ye cheng shou wei zhan	70
+夜袭乌巢	ye xi wu chao	4
+影杀	ying sha	76
+袁绍	yuan shao	22
+袁术	yuan shu	26
+张宝	zhang bao	61
+张郃	zhang he	17
+张角	zhang jiao	60
+张梁	zhang liang	62
+张辽	zhang liao	13
+张允	zhang yun	14
+重甲	zhong jia	84
+朱雀	zhu que	103
+朱雀翎	zhu que ling	81
+紫色	zi se	47

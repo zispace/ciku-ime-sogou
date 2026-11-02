@@ -1,0 +1,216 @@
+# 词库名称: 吴语词库1
+# 词库分类: 其他
+# 词库描述: 吴语常用词汇
+# 词条样例: 唻嘞、勿是、晓叻、咸伊、吤横
+# 解析词数: 209
+# 解析异常: 0
+
+挨挨	ai ai	184
+矮脚鼓	ai jiao gu	183
+矮卵泡	ai luan pao	182
+把尖行头	ba jian xing tou	71
+把模	ba mo	69
+白蒲蒲	bai pu pu	179
+白雪雪	bai xue xue	177
+白眼	bai yan	178
+半雌雄	ban ci xiong	67
+半生冷熟	ban sheng leng shu	68
+傍娘讲	bang niang jiang	180
+笨脚笨手	ben jiao ben shou	176
+壁角弄头	bi jiao nong tou	72
+变至	bian zhi	209
+玻璃碎	bo li sui	70
+差记犯阴	cha ji fan yin	36
+昶记	chang ji	165
+赤熬熬	chi ao ao	159
+痴柴疯	chi chai feng	37
+赤利利	chi li li	153
+赤彘肉	chi zhi rou	157
+簇角落新	cu jiao luo xin	35
+大缸碗	da gang wan	143
+呆大	dai da	4
+道道	dao dao	152
+道道时	dao dao shi	151
+岛地	dao di	45
+捣粢碗	dao zi wan	44
+地地	di di	147
+地栿	di fu	146
+渧汤溚卤	di tang da lu	42
+刁刁弯弯	diao diao wan wan	41
+胴肛	dong gang	19
+抖乱	dou luan	43
+肚才	du cai	141
+笃咾	du lao	190
+肚脏	du zang	142
+多讲多话	duo jiang duo hua	40
+烦难	fan nan	32
+范子	fan zi	31
+覅得	fiao de	6
+弗七弗八	fu qi fu ba	133
+弗三弗四	fu san fu si	135
+弗识	fu shi	204
+呒头埭	fu tou dai	89
+弗五弗六	fu wu fu liu	134
+弗做声响	fu zuo sheng xiang	132
+筻廊	gang lang	129
+筻竹	gang zhu	131
+搞七捻三	gao qi nian san	130
+个伐	ge fa	106
+嗰伐	ge fa	105
+吤横	ge heng	191
+吤呣	ge mou	201
+羹瓢	geng piao	107
+狗嘴猢狲面	gou zui hu sun mian	171
+关衫	guan shan	102
+鬼捣捣	gui dao dao	100
+鬼捣十七	gui dao shi qi	101
+嚡横	hai heng	66
+嚡里	hai li	185
+豪骚	hao sao	64
+横直	heng zhi	29
+煳孔	hu kong	27
+花头百出	hua tou bai chu	128
+慌里八张	huang li ba zhang	127
+镬鏊肥	huo ao fei	28
+徛徛隑隑	ji ji ai ai	140
+记加记	ji jia ji	175
+鸡子	ji zi	174
+假弗知	jia fu zhi	103
+家头	jia tou	104
+疥橱	jie chu	109
+介耷	jie da	194
+疥刀	jie dao	108
+结棍	jie gun	170
+介呣	jie mou	202
+介体	jie ti	199
+近疵眼	jin ci yan	138
+静支支	jing zhi zhi	112
+靠个	kao ge	99
+靠嗰	kao ge	98
+扣昶	kou chang	163
+扣好	kou hao	162
+阔臀	kuo tun	97
+唻嘞	lai lei	208
+朗爽	lang shuang	94
+老三老四	lao san lao si	95
+肋脦	le de	93
+嘞耷	lei da	207
+肋脎	lei sa	200
+拢共	long gong	91
+陆耷	lu da	192
+噜里八苏	lu li ba su	90
+乱头肮脏	luan tou ang zang	92
+盲疵眼	mang ci yan	88
+门子	men zi	84
+明份	ming fen	82
+蓦临头	mo lin tou	87
+末碎	mo sui	86
+木性性	mu xing xing	81
+木知木觉	mu zhi mu jue	80
+捻捻撮撮	nian nian cuo cuo	76
+嬲娘嫳种	niao niang pie zhong	77
+牌头	pai tou	181
+七冲八跌	qi chong ba die	161
+气道	qi dao	167
+七倒八歪斜	qi dao ba wai xie	158
+起早颗星	qi zao ke xing	166
+恰叻	qia le	160
+千斤拔	qian jin ba	164
+清徛白等	qing ji bai deng	155
+青挤挤	qing ji ji	156
+清势势	qing shi shi	154
+蛐蟮	qu shan	96
+人条	ren tiao	75
+日昼	ri zhou	13
+日昼饭	ri zhou fan	11
+日昼头	ri zhou tou	12
+桑乌	sang wu	51
+磉砧板	sang zhen ban	52
+煞甲	sha jia	50
+晒台	shai tai	55
+上横头	shang heng tou	21
+上落	shang luo	23
+上下三代	shang xia san dai	22
+什伲	shen ni	1
+神之糊之	shen zhi hu zhi	111
+生成	sheng cheng	53
+生劲	sheng jing	54
+实地	shi di	117
+实定	shi ding	116
+实笃笃	shi du du	113
+事干	shi gan	26
+十三	shi san	115
+十三点	shi san dian	114
+手末节头	shou mo jie tou	46
+孰解	shu jie	110
+司必林	si bi lin	56
+四亲六眷	si qin liu juan	58
+死拙拙	si zhuo zhuo	57
+太阳角	tai yang jiao	39
+堂地	tang di	150
+糖梗	tang geng	149
+体酿	ti niang	198
+调泰	tiao tai	144
+条直	tiao zhi	145
+头路	tou lu	148
+偷眼张望	tou yan zhang wang	38
+晚头	wan tou	7
+味道	wei dao	83
+我俚	wo li	187
+我伊	wo yi	188
+无空闲头	wu kong xian tou	30
+乌墨烂绞	wu mo lan jiao	34
+屋人相	wu ren xiang	33
+勿是	wu shi	206
+物事	wu shi	85
+勿用	wu yong	205
+嬉戏	xi xi	2
+咸尔	xian er	197
+闲废饶舌	xian fei rao she	65
+咸伊	xian yi	196
+相劳	xiang lao	186
+相叻	xiang le	18
+祥芊	xiang qian	118
+相像	xiang xiang	49
+晓咾	xiao lao	189
+晓叻	xiao le	203
+消卵嫳闲	xiao luan pie xian	47
+小气耙力	xiao qi ba li	48
+渫淋	xie lin	136
+哑佬	ya lao	73
+晏界	yan jie	15
+晏界头	yan jie tou	14
+眼泪鼻头涕	yan lei bi tou ti	79
+眼望望	yan wang wang	78
+洋钿	yang dian	63
+洋伞	yang san	59
+洋油	yang you	62
+洋油灯	yang you deng	61
+洋芋艿	yang yu nai	60
+要旧	yao jiu	126
+夜饭	ye fan	9
+夜阑	ye lan	3
+夜叻	ye le	8
+伊耷	yi da	193
+一色一样	yi se yi yang	125
+一塌刮子	yi ta gua zi	124
+应份	ying fen	123
+有讲呒讲	you jiang fu jiang	121
+幽猫幽	you mao you	120
+有阘相	you ta xiang	122
+幽滋	you zi	119
+玉艾花	yu ai hua	74
+杂格伦等	za ge lun deng	20
+唣份记	zao fen ji	195
+唣个	zao ge	25
+唣嗰	zao ge	24
+早界	zao jie	17
+早界头	zao jie tou	16
+张头望脑	zhang tou wang nao	173
+照人学样	zhao ren xue yang	172
+值叻	zhi le	139
+昼饭	zhou fan	10
+逐眼	zhu yan	137
+戆大	zhuang da	5
+捉下巴涎	zhuo xia ba xian	168
+嘴哺	zui bu	169

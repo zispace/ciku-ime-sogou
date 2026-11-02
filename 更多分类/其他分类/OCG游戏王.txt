@@ -1,0 +1,66 @@
+# 词库名称: OCG游戏王
+# 词库分类: 其他
+# 词库描述: 无
+# 词条样例: 卡套、怪兽区、卡组区、额外卡组、等级
+# 解析词数: 59
+# 解析异常: 0
+
+必发效果	bi fa xiao guo	10
+除外区	chu wai qu	47
+等级	deng ji	45
+地形卡区	di xing ka qu	49
+地形魔法	di xing mo fa	21
+额外卡组	e wai ka zu	48
+反击陷阱	fan ji xian jing	15
+反转效果	fan zhuan xiao guo	35
+翻转效果	fan zhuan xiao guo	36
+反转召唤	fan zhuan zhao huan	24
+覆盖	fu gai	27
+古代的机械	gu dai de ji xie	1
+怪兽区	guai shou qu	54
+怪物区域	guai wu qu yu	55
+光道	guang dao	5
+规则效果	gui ze xiao guo	30
+后场	hou chang	56
+即时诱发效果	ji shi you fa xiao guo	31
+剑斗兽	jian dou shou	4
+解放	jie fang	28
+决斗	jue dou	13
+决斗场	jue dou chang	58
+卡号	ka hao	41
+卡名	ka ming	46
+卡套	ka tao	59
+卡组区	ka zu qu	50
+连锁	lian suo	14
+六武众	liu wu zhong	6
+秘仪之力	mi yi zhi li	3
+魔法陷阱区域	mo fa xian jing qu yu	53
+魔陷区	mo xian qu	52
+墓地	mu di	51
+念动力	nian dong li	42
+普通魔法	pu tong mo fa	23
+普通陷阱	pu tong xian jing	17
+启动效果	qi dong xiao guo	34
+前场	qian chang	57
+融合怪兽	rong he guai shou	39
+伤判阶段	shang pan jie duan	12
+属性	shu xing	44
+速攻魔法	su gong mo fa	18
+特殊召唤	te shu zhao huan	25
+通常怪兽	tong chang guai shou	40
+通常召唤	tong chang zhao huan	26
+同调怪兽	tong diao guai shou	7
+效果怪兽	xiao guo guai shou	37
+选发效果	xuan fa xiao guo	11
+仪式怪兽	yi shi guai shou	38
+仪式魔法	yi shi mo fa	19
+永续魔法	yong xu mo fa	20
+永续陷阱	yong xu xian jing	16
+永续效果	yong xu xiao guo	32
+诱发效果	you fa xiao guo	33
+优先发动	you xian fa dong	9
+优先权	you xian quan	8
+云魔物	yun mo wu	2
+召唤	zhao huan	29
+种族	zhong zu	43
+装备魔法	zhuang bei mo fa	22

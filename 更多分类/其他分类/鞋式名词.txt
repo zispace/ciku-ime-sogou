@@ -1,0 +1,74 @@
+# 词库名称: 鞋式名词
+# 词库分类: 其他
+# 词库描述: 鞋式名词
+# 词条样例: 阿斯塔那出土东晋织成履、六合履、蛮靴、皮扎、套式皮鞋
+# 解析词数: 67
+# 解析异常: 0
+
+阿斯塔那出土东晋织成履	a si ta na chu tu dong jin zhi cheng lv	66
+阿斯塔那出土唐代锦鞋	a si ta na chu tu tang dai jin xie	43
+苞屦	bao ju	21
+不借	bu jie	65
+尘香履	chen xiang lv	42
+赤舄	chi xi	20
+鞮	di	45
+雕花皮鞋	diao hua pi xie	64
+凤头鞋	feng tou xie	41
+复舄	fu xi	19
+革華	ge hua	40
+葛屦	ge ju	18
+蛤壳耳式皮鞋	ge ke er shi pi xie	62
+革履	ge lv	63
+弓鞋	gong xie	39
+虎头鞋	hu tou xie	17
+屐	ji	24
+菅屩	jian jue	3
+健身鞋	jian shen xie	38
+金舄	jin xi	16
+屦	ju	46
+屩	jue	67
+屩鼻	jue bi	44
+利屣	li xi	37
+礼鞾	li xue	60
+六缝靴	liu feng xue	15
+鲁风鞋	lu feng xie	14
+六合履	lu he lv	59
+芦花靴	lu hua xue	36
+络鞮	luo di	35
+履	lv	58
+麻鞋	ma xie	13
+蛮靴	man xue	57
+芒屩	mang jue	34
+猫头鞋	mao tou xie	12
+茅靴	mao xue	56
+蒙靴	meng xue	33
+木屐	mu ji	11
+牛皮直缝靴	niu pi zhi feng xue	55
+暖靴	nuan xue	32
+跑凌鞋	pao ling xie	10
+皮扎	pi zha	54
+蒲履	pu lv	31
+跂蹻	qi jiao	25
+岐头履	qi tou lv	47
+青年式皮鞋	qing nian shi pi xie	9
+靸鞋	sa xie	23
+绳菲	sheng fei	53
+四眼式皮鞋	si yan shi pi xie	30
+素头式皮鞋	su tou shi pi xie	8
+鞜	ta	1
+套式皮鞋	tao shi pi xie	52
+五香豆式皮鞋	wu xiang dou shi pi xie	29
+舄	xi	22
+屣	xi	2
+线鞋	xian xie	7
+香槟式皮鞋	xiang bin shi pi xie	51
+鞋	xie	28
+谢公屐	xie gong ji	6
+绣鞋	xiu xie	50
+靴	xue	27
+紃屦	xun ju	61
+圆口一带式皮鞋	yuan kou yi dai shi pi xie	49
+鸳鸯履	yuan yang lv	5
+重台履	zhong tai lv	26
+珠履	zhu lv	4
+遵王履	zun wang lv	48

@@ -1,0 +1,100 @@
+# 词库名称: 彩票
+# 词库分类: 其他
+# 词库描述: 彩票相关，福彩，体彩
+# 词条样例: 中国福利彩票发行管理中心、倒三七、福彩、中福彩数据处理中心
+# 解析词数: 93
+# 解析异常: 0
+
+保底奖金	bao di jiang jin	4
+彩票	cai piao	74
+彩票交易处理	cai piao jiao yi chu li	57
+彩票流水号	cai piao liu shui hao	52
+彩票事务处理	cai piao shi wu chu li	56
+彩票随机码	cai piao sui ji ma	50
+彩票特征码	cai piao te zheng ma	51
+彩票注数	cai piao zhu shu	63
+彩票注销率	cai piao zhu xiao lv	19
+超级乐透彩票	chao ji le tou cai piao	68
+重码	chong ma	12
+重码率	chong ma lv	11
+大乐透	da le tou	85
+单式投注	dan shi tou zhu	35
+胆拖投注	dan tuo tou zhu	33
+单注金额	dan zhu jin e	65
+当期奖金	dang qi jiang jin	15
+倒三七	dao san qi	87
+地市发行中心	di shi fa xing zhong xin	77
+电脑福利彩票	dian nao fu li cai piao	72
+电脑即开型彩票	dian nao ji kai xing cai piao	66
+兑奖	dui jiang	21
+兑奖期	dui jiang qi	47
+多期滚出销售额	duo qi gun chu xiao shou e	43
+多期滚入销售额	duo qi gun ru xiao shou e	42
+多期票	duo qi piao	46
+发行站	fa xing zhan	76
+福彩	fu cai	89
+福彩中心	fu cai zhong xin	82
+浮动奖	fu dong jiang	24
+浮动奖金	fu dong jiang jin	14
+福利彩票	fu li cai piao	73
+复式投注	fu shi tou zhu	34
+公益彩票	gong yi cai piao	91
+固定奖	gu ding jiang	26
+固定奖金总额	gu ding jiang jin zong e	25
+国家体育彩票管理中心	guo jia ti yu cai piao guan li zhong xin	92
+基诺型彩票	ji nuo xing cai piao	67
+基数组合	ji shu zu he	32
+机选投注	ji xuan tou zhu	36
+奖池	jiang chi	13
+奖等	jiang deng	27
+奖等中奖率	jiang deng zhong jiang lv	23
+奖金	jiang jin	28
+交易处理	jiao yi chu li	58
+开奖	kai jiang	16
+开奖号码	kai jiang hao ma	59
+垮奖	kua jiang	1
+乐透	le tou	90
+乐透型彩票	le tou xing cai piao	69
+理论中奖概率	li lun zhong jiang gai lv	29
+派彩	pai cai	17
+弃奖	qi jiang	18
+七乐彩	qi le cai	86
+期派彩额	qi pai cai e	44
+期销售额	qi xiao shou e	45
+全国联销	quan guo lian xiao	84
+日销售额	ri xiao shou e	8
+省级发行中心	sheng ji fa xing zhong xin	78
+省中心	sheng zhong xin	81
+数据光盘刻录	shu ju guang pan ke lu	5
+数字型彩票	shu zi xing cai piao	70
+双色球	shuang se qiu	88
+特别奖	te bie jiang	3
+特权参数	te quan can shu	38
+调节基金	tiao jie ji jin	49
+投注	tou zhu	64
+投注号码	tou zhu hao ma	60
+投注机	tou zhu ji	71
+投注站	tou zhu zhan	75
+投注总额	tou zhu zong e	61
+投注总数	tou zhu zong shu	62
+玩法	wan fa	55
+无效彩票	wu xiao cai piao	6
+系统后台	xi tong hou tai	9
+系统前台	xi tong qian tai	10
+销售期	xiao shou qi	48
+新期初始化	xin qi chu shi hua	41
+幸运奖	xing yun jiang	2
+摇奖	yao jiang	22
+游戏	you xi	54
+游戏参数	you xi can shu	39
+游戏规则	you xi gui ze	53
+有效彩票	you xiao cai piao	7
+政策参数	zheng ce can shu	40
+中彩中心	zhong cai zhong xin	83
+中福彩数据处理中心	zhong fu cai shu ju chu li zhong xin	79
+中福彩中心	zhong fu cai zhong xin	80
+中国福利彩票发行管理中心	zhong guo fu li cai piao fa xing guan li zhong xin	93
+中奖	zhong jiang	31
+中奖率	zhong jiang lv	30
+注销	zhu xiao	20
+自选投注	zi xuan tou zhu	37

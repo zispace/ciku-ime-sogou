@@ -1,0 +1,134 @@
+# 词库名称: 网游-蓝海战记
+# 词库分类: 其它
+# 词库描述: 是一款以大航海时代为故事背景的卡通风格网游。玩家会在一个童话般的奇妙世界中，华丽、复古的背景下，展开幻想世界的冒险。 更多《蓝海战记》信息请浏览 http://xin.766.com/
+# 词条样例: 装甲舰、魔法道具、急救舰、西洋剑、洛斯比
+# 解析词数: 127
+# 解析异常: 0
+
+暗月神殿	an yue shen dian	43
+百灵谷	bai ling gu	111
+百灵谷海滩	bai ling gu hai tan	63
+百鸟之路	bai niao zhi lu	75
+被可使用的植物	bei ke shi yong de zhi wu	54
+被污染的植物	bei wu ran de zhi wu	7
+笨笨	ben ben	101
+变异蛙	bian yi wa	64
+长枪	chang qiang	106
+臭皮	chou pi	104
+粗糙的蛇神雕像	cu cao de she shen diao xiang	15
+大坏蛋	da huai dan	69
+大蜜蜂	da mi feng	76
+大蘑菇	da mo gu	72
+单手剑	dan shou jian	109
+倒塌的山洞	dao ta de shan dong	27
+地牢大师	di lao da shi	32
+嘟嘟鸡	du du ji	79
+独眼蝙蝠	du yan bian fu	19
+短剑	duan jian	118
+恶魔谷	e mo gu	82
+发霉的蘑菇人	fa mei de mo gu ren	11
+伐木场	fa mu chang	65
+发怒的花瓣岩蜥	fa nu de hua ban yan xi	57
+飞脚的紫翼蝙蝠	fei jiao de zi yi bian fu	41
+废弃的哨所	fei qi de shao suo	91
+匪徒窝点	fei tu wo dian	13
+风之岭	feng zhi ling	96
+风之原野	feng zhi yuan ye	49
+腐烂的树人	fu lan de shu ren	48
+芙兰的树人	fu lan de shu ren	55
+贵族	gui zu	126
+蛤蟆	ha ma	61
+骸骨图腾	hai gu tu teng	28
+嚎叫的紫翼蝙蝠	hao jiao de zi yi bian fu	26
+红狐狸	hong hu li	47
+红狐狸雕像	hong hu li diao xiang	30
+红狐狸守卫	hong hu li shou wei	46
+轰击舰	hong ji jian	122
+鸿基舰	hong ji jian	105
+红色房间	hong se fang jian	12
+狐狸洞	hu li dong	110
+狐狸警卫	hu li jing wei	35
+狐狸岭	hu li ling	44
+狐狸笼	hu li long	37
+狐狸哨兵	hu li shao bing	36
+花瓣岩蜥	hua ban yan xi	58
+荒草山谷	huang cao shan gu	112
+饥饿的原始野猪	ji e de yuan shi ye zhu	99
+急救舰	ji jiu jian	121
+舰船防御力	jian chuan fang yu li	5
+舰船机动力	jian chuan ji dong li	2
+舰船速度	jian chuan su du	3
+金贝瀑布	jin bei pu bu	100
+巨大的狐狸洞	ju da de hu li dong	81
+卡迪夫废矿	ka di fu fei kuang	20
+卡利金	ka li jin	68
+可实用的植物	ke shi yong de zhi wu	52
+狂暴的狐狸哨兵	kuang bao de hu li shao bing	42
+矿工休息区	kuang gong xiu xi qu	14
+垃圾场	la ji chang	40
+蓝狐拉诺尔	lan hu la nuo er	33
+力大无穷的嘟嘟鸡	li da wu qiong de du du ji	78
+力大无穷的屁屁熊	li da wu qiong de pi pi xiong	88
+陆行鹦鹉	lu xing ying wu	93
+洛斯比	luo si bi	113
+蛮暴的野猪人	man bao de ye zhu ren	50
+蛮暴的原始野猪	man bao de yuan shi ye zhu	98
+魔弹炮	mo dan pao	25
+魔导石	mo dao shi	116
+魔法道具	mo fa dao ju	114
+魔法具	mo fa ju	115
+蘑菇	mo gu	73
+蘑菇采集场	mo gu cai ji chang	80
+蘑菇公公	mo gu gong gong	70
+蘑菇婆婆	mo gu po po	71
+木材加工厂	mu cai jia gong chang	94
+木架子	mu jia zi	84
+泥蛙	ni wa	62
+女王蜂	nv wang feng	103
+炮攻击力	pao gong ji li	6
+炮击爆击率	pao ji bao ji lv	4
+屁屁熊	pi pi xiong	90
+屁屁熊标枪手	pi pi xiong biao qiang shou	83
+屁屁熊稻草像	pi pi xiong dao cao xiang	95
+屁屁熊投掷手	pi pi xiong tou zhi shou	89
+日出峰	ri chu feng	53
+生病的树人	sheng bing de shu ren	8
+圣使	sheng shi	124
+树精曼德尔	shu jing man de er	66
+双枪	shuang qiang	107
+双手剑	shuang shou jian	108
+双尾血狐	shuang wei xue hu	67
+死神	si shen	102
+死亡之音	si wang zhi yin	10
+探险者	tan xian zhe	125
+特殊技能攻击力	te shu ji neng gong ji li	1
+突击舰	tu ji jian	120
+西洋剑	xi yang jian	117
+蜥蜴谷	xi yi gu	60
+小嘟嘟	xiao du du	77
+小蜜蜂	xiao mi feng	92
+小蘑菇	xiao mo gu	74
+凶暴的独眼蝙蝠	xiong bao de du yan bian fu	16
+凶狠的紫翼蝙蝠	xiong hen de zi yi bian fu	24
+凶猛的陆行鹦鹉	xiong meng de lu xing ying wu	85
+凶猛的屁屁熊投掷手	xiong meng de pi pi xiong tou zhi shou	87
+鼹鼠监工	yan shu jian gong	9
+鼹鼠矿工	yan shu kuang gong	17
+鼹鼠探险家	yan shu tan xian jia	18
+岩蜥	yan xi	59
+野猪警卫	ye zhu jing wei	21
+野猪人	ye zhu ren	51
+野猪人警卫	ye zhu ren jing wei	29
+野猪人猎手	ye zhu ren lie shou	38
+野猪人战士	ye zhu ren zhan shi	31
+野猪王	ye zhu wang	34
+野猪战士	ye zhu zhan shi	22
+印第安黑狐狸	yin di an hei hu li	45
+萤火虫之湖	ying huo chong zhi hu	56
+幼小的紫翼蝙蝠	you xiao de zi yi bian fu	23
+鱼雷舰	yu lei jian	119
+原始野猪	yuan shi ye zhu	97
+运酒车	yun jiu che	86
+战士	zhan shi	127
+装甲舰	zhuang jia jian	123
+紫翼蝙蝠	zi yi bian fu	39

@@ -1,0 +1,120 @@
+# 词库名称: 药监部门词库
+# 词库分类: 其他
+# 词库描述: 此词库为药监部门工作人员常用词库。 以后会不断增添。
+# 词条样例: 执法、行政处罚、限期改正、吊销、药品
+# 解析词数: 113
+# 解析异常: 0
+
+案件	an jian	21
+案件移送审批表	an jian yi song shen pi biao	37
+案件移送书	an jian yi song shu	36
+保护	bao hu	81
+笔录	bi lu	19
+标签	biao qian	66
+查封	cha feng	29
+查封扣押物品	cha feng kou ya wu pin	27
+撤案	che an	18
+陈述	chen shu	15
+程序	cheng xu	79
+抽验	chou yan	55
+处方药	chu fang yao	77
+当场	dang chang	7
+调查笔录	diao cha bi lu	33
+吊销	diao xiao	102
+罚款	fa kuan	106
+罚没款	fa mo kuan	1
+放射性药品	fang she xing yao pin	84
+非处方药	fei chu fang yao	76
+分类	fen lei	75
+分期	fen qi	3
+封条	feng tiao	25
+附录	fu lu	72
+告知书	gao zhi shu	16
+格式	ge shi	51
+公文	gong wen	113
+管理	guan li	89
+规定	gui ding	78
+规范	gui fan	52
+合议	he yi	20
+换发	huan fa	53
+回执	hui zhi	5
+集体讨论	ji ti tao lun	12
+假劣药品	jia lie yao pin	44
+假药	jia yao	46
+监督	jian du	111
+缴纳	jiao na	2
+解除	jie chu	22
+戒毒	jie du	71
+警告	jing gao	103
+精神药品	jing shen yao pin	86
+经营范围	jing ying fan wei	93
+经营许可证	jing ying xu ke zheng	98
+举报登记表	ju bao deng ji biao	35
+咖啡因	ka fei yin	60
+扣押	kou ya	28
+立案申请表	li an shen qing biao	34
+劣药	lie yao	45
+麻黄素	ma huang su	70
+麻醉哟品	ma zui yo pin	87
+没收物品凭证	mo shou wu pin ping zheng	11
+配制	pei zhi	62
+批复	pi fu	49
+批准文号	pi zhun wen hao	50
+清单	qing dan	10
+请示	qing shi	48
+人员	ren yuan	109
+申辩	shen bian	14
+审批表	shen pi biao	26
+生产许可证	sheng chan xu ke zheng	99
+生产质量	sheng chan zhi liang	59
+市场	shi chang	112
+食品药品监督理局	shi pin yao pin jian du li ju	91
+实施	shi shi	90
+事先	shi xian	17
+试行	shi xing	74
+说明书	shuo ming shu	65
+送达	song da	6
+条例	tiao li	88
+听证	ting zheng	9
+通知书	tong zhi shu	30
+伪劣商品	wei lie shang pin	38
+无菌	wu jun	57
+物品清单	wu pin qing dan	24
+现场检查笔录	xian chang jian cha bi lu	32
+限期改正	xian qi gai zheng	105
+先行登记保存物品	xian xing deng ji bao cun wu pin	31
+行政保护	xing zheng bao hu	64
+行政处罚	xing zheng chu fa	107
+行政处理	xing zheng chu li	23
+行政复议法	xing zheng fu yi fa	42
+行政强制措施	xing zheng qiang zhi cuo shi	108
+行政诉讼法	xing zheng su song fa	41
+行政执法文书	xing zheng zhi fa wen shu	54
+延期	yan qi	4
+药品	yao pin	100
+药品包装	yao pin bao zhuang	67
+药品管理法	yao pin guan li fa	92
+药品经营质量管理规范	yao pin jing ying zhi liang guan li gui fan	69
+药品生产质量管理规范	yao pin sheng chan zhi liang guan li gui fan	68
+野生药材	ye sheng yao cai	83
+意见书	yi jian shu	8
+移交	yi jiao	39
+医疗机构	yi liao ji gou	97
+医疗器械	yi liao qi xie	95
+医疗用毒性药品	yi liao yong du xing yao pin	85
+医疗制剂	yi liao zhi ji	96
+移送	yi song	40
+营业执照	ying ye zhi zhao	101
+有效期	you xiao qi	94
+逾期不改正	yu qi bu gai zheng	104
+暂行	zan xing	73
+执法	zhi fa	110
+制剂	zhi ji	63
+质量管理规范	zhi liang guan li gui fan	61
+质量监督	zhi liang jian du	56
+制售	zhi shou	47
+重大案件	zhong da an jian	13
+中药材	zhong yao cai	80
+注册	zhu ce	58
+专有标识	zhuan you biao zhi	43
+资源	zi yuan	82

@@ -1,0 +1,97 @@
+# 词库名称: 写作准备名词
+# 词库分类: 其他
+# 词库描述: 写作准备名词
+# 词条样例: 才、感受、体验、感觉、泛览
+# 解析词数: 90
+# 解析异常: 0
+
+八面受敌法	ba mian shou di fa	4
+比较	bi jiao	82
+表现能力	biao xian neng li	12
+表象记忆	biao xiang ji yi	29
+捕捉	bu zhuo	77
+才	cai	89
+才气	cai qi	60
+才情	cai qing	61
+才学	cai xue	62
+测读法	ce du fa	47
+抄读法	chao du fa	45
+出入	chu ru	71
+大感觉	da gan jue	50
+胆	dan	87
+德	de	90
+读改稿	du gai gao	46
+读书	du shu	74
+顿悟	dun wu	65
+发现力	fa xian li	40
+泛览	fan lan	73
+分层次法	fen ceng ci fa	26
+感觉	gan jue	76
+感情积累	gan qing ji lei	6
+感受	gan shou	79
+共鸣	gong ming	68
+观察	guan cha	85
+观察笔记	guan cha bi ji	34
+观察点	guan cha dian	54
+观察力	guan cha li	41
+鉴别力	jian bie li	39
+精读	jing du	72
+局部感	ju bu gan	51
+力	li	86
+立脚点	li jiao dian	53
+领悟	ling wu	66
+美学思想	mei xue si xiang	23
+妙悟	miao wu	67
+判断力	pan duan li	38
+切磋法	qie cuo fa	44
+情感记忆	qing gan ji yi	31
+情感体验	qing gan ti yan	33
+情绪	qing xu	59
+情绪记忆	qing xu ji yi	32
+认识积累	ren shi ji lei	8
+人物积累	ren wu ji lei	7
+审美理想	shen mei li xiang	22
+审美能力	shen mei neng li	20
+审美趣味	shen mei qu wei	21
+审美心理结构	shen mei xin li jie gou	2
+审美心理因素	shen mei xin li yin su	1
+审美眼光	shen mei yan guang	19
+生活	sheng huo	57
+识	shi	88
+视点	shi dian	81
+识度	shi du	64
+识见	shi jian	63
+世界观	shi jie guan	43
+思考	si kao	83
+思维力	si wei li	36
+素材积累	su cai ji lei	9
+体察	ti cha	84
+体验	ti yan	78
+透视	tou shi	80
+问难	wen nan	69
+文体感	wen ti gan	35
+想象力	xiang xiang li	37
+小感觉	xiao gan jue	49
+写读法	xie du fa	48
+写作基本功	xie zuo ji ben gong	3
+欣赏能力	xin shang neng li	13
+形象记忆	xing xiang ji yi	30
+艺术才能	yi shu cai neng	15
+艺术初感	yi shu chu gan	27
+艺术感觉	yi shu gan jue	28
+艺术素养	yi shu su yang	16
+艺术天才	yi shu tian cai	11
+艺术通感	yi shu tong gan	14
+艺术欣赏	yi shu xin shang	25
+艺术修养	yi shu xiu yang	18
+优游渐积法	you you jian ji fa	5
+语感	yu gan	58
+阅历	yue li	55
+责任感	ze ren gan	42
+知觉	zhi jue	75
+知识	zhi shi	56
+知识储备	zhi shi chu bei	10
+自悟	zi wu	70
+总体感	zong ti gan	52
+作家气质	zuo jia qi zhi	17
+作家修养	zuo jia xiu yang	24

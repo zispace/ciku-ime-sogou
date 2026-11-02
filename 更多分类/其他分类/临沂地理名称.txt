@@ -1,0 +1,150 @@
+# 词库名称: 临沂地理名称
+# 词库分类: 其他
+# 词库描述: 临沂地理名称
+# 词条样例: 兰山、罗庄、河东、河东区、郯城县
+# 解析词数: 143
+# 解析异常: 0
+
+安居街	an ju jie	5
+八一路	ba yi lu	101
+北关	bei guan	109
+北外环	bei wai huan	74
+北园路	bei yuan lu	39
+祊河	beng he	117
+滨河大道	bin he da dao	108
+滨河路	bin he lu	107
+苍山	cang shan	135
+苍山县	cang shan xian	122
+成才路	cheng cai lu	38
+东兴路	dong xing lu	1
+费县	fei xian	131
+费县县	fei xian xian	118
+凤凰大街	feng huang da jie	10
+府前街	fu qian jie	4
+工业大道	gong ye da dao	82
+官驿街	guan yi jie	27
+果园路	guo yuan lu	41
+海关路	hai guan lu	62
+河东	he dong	140
+河东区	he dong qu	127
+宏大路	hong da lu	80
+红旗路	hong qi lu	48
+虹桥街	hong qiao jie	12
+湖南崖	hu nan ya	15
+即丘路	ji qiu lu	104
+解放路	jie fang lu	47
+金桥街	jin qiao jie	9
+金雀山	jin que shan	72
+金雀山八路	jin que shan ba lu	56
+金雀山二路	jin que shan er lu	69
+金雀山九路	jin que shan jiu lu	54
+金雀山六路	jin que shan liu lu	60
+金雀山路	jin que shan lu	71
+金雀山七路	jin que shan qi lu	58
+金雀山三路	jin que shan san lu	67
+金雀山四路	jin que shan si lu	65
+金雀山五路	jin que shan wu lu	63
+金雀山一路	jin que shan yi lu	70
+金坛路	jin tan lu	66
+金源路	jin yuan lu	64
+九曲	jiu qu	25
+聚才二路	ju cai er lu	33
+聚才六路	ju cai liu lu	29
+聚才路	ju cai lu	34
+聚才三路	ju cai san lu	32
+聚才四路	ju cai si lu	31
+聚才五路	ju cai wu lu	30
+莒南	ju nan	134
+莒南县	ju nan xian	121
+开阳路	kai yang lu	52
+开源路	kai yuan lu	92
+考棚街	kao peng jie	45
+兰山	lan shan	142
+兰山区	lan shan qu	129
+岚兖	lan yan	23
+琅琊王路	lang ya wang lu	84
+临册路	lin ce lu	22
+临沭	lin shu	133
+临沭县	lin shu xian	120
+临西八路	lin xi ba lu	83
+临西二路	lin xi er lu	95
+临西九路	lin xi jiu lu	81
+临西六路	lin xi liu lu	87
+临西七路	lin xi qi lu	85
+临西三路	lin xi san lu	93
+临西十二路	lin xi shi er lu	77
+临西十路	lin xi shi lu	79
+临西十三路	lin xi shi san lu	76
+临西十四路	lin xi shi si lu	75
+临西十一路	lin xi shi yi lu	78
+临西四路	lin xi si lu	91
+临西五路	lin xi wu lu	89
+临西一路	lin xi yi lu	97
+临沂	lin yi	143
+临沂市	lin yi shi	130
+柳青河	liu qing he	110
+龙潭街	long tan jie	14
+罗庄	luo zhuang	141
+罗庄去	luo zhuang qu	128
+蒙山大道	meng shan da dao	88
+蒙阴	meng yin	139
+蒙阴县	meng yin xian	126
+南坊	nan fang	26
+南外环	nan wai huan	73
+平安路	ping an lu	68
+平邑	ping yi	132
+平邑县	ping yi xian	119
+启阳路	qi yang lu	51
+前十街	qian shi jie	36
+清河北路	qing he bei lu	59
+清河南路	qing he nan lu	57
+青龙河	qing long he	111
+青年路	qing nian lu	46
+人民大街	ren min da jie	3
+商城路	shang cheng lu	94
+盛庄	sheng zhuang	21
+盛庄东路	sheng zhuang dong lu	20
+盛庄西路	sheng zhuang xi lu	19
+师专后街	shi zhuan hou jie	35
+沭河	shu he	114
+双岭路	shuang ling lu	28
+双桥街	shuang qiao jie	13
+双月园	shuang yue yuan	18
+双月园北路	shuang yue yuan bei lu	17
+双月园南路	shuang yue yuan nan lu	16
+水安路	shui an lu	42
+水田路	shui tian lu	43
+顺安路	shun an lu	6
+顺和路	shun he lu	8
+顺政路	shun zheng lu	7
+宋王庄路	song wang zhuang lu	86
+涑河	su he	116
+郯城	tan cheng	138
+郯城县	tan cheng xian	125
+陶然路	tao ran lu	61
+桃源街	tao yuan jie	2
+桃园路	tao yuan lu	40
+通达路	tong da lu	96
+洗砚池街	xi yan chi jie	44
+羲之路	xi zhi lu	98
+陷泥河	xian ni he	112
+新华二路	xin hua er lu	99
+新华路	xin hua lu	100
+兴隆路	xing long lu	90
+兖石铁路	yan shi tie lu	24
+沂河	yi he	115
+沂河路	yi he lu	53
+沂蒙路	yi meng lu	102
+沂南	yi nan	137
+沂南县	yi nan xian	124
+沂沭河	yi shu he	113
+沂水	yi shui	136
+沂水县	yi shui xian	123
+沂州路	yi zhou lu	103
+银桥街	yin qiao jie	11
+银雀山	yin que shan	50
+银雀山路	yin que shan lu	49
+永盛路	yong sheng lu	55
+育才路	yu cai lu	37
+中丘路	zhong qiu lu	105
+祝丘路	zhu qiu lu	106

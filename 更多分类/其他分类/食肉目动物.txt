@@ -1,0 +1,58 @@
+# 词库名称: 食肉目动物
+# 词库分类: 其他
+# 词库描述: 食肉目动物
+# 词条样例: 白鼬、豹猫、赤狐、黄鼬、青鼬
+# 解析词数: 51
+# 解析异常: 0
+
+艾鼬	ai you	51
+白鼬	bai you	50
+斑灵猫	ban ling mao	9
+豹猫	bao mao	49
+藏狐	cang hu	48
+长颌带狸	chang he dai li	5
+赤狐	chi hu	47
+丛林猫	cong lin mao	8
+大斑灵猫	da ban ling mao	4
+大灵猫	da ling mao	7
+大熊猫	da xiong mao	6
+貂熊	diao xiong	46
+狗獾	gou huan	45
+黑熊	hei xiong	44
+红颊獴	hong jia meng	10
+虎鼬	hu you	43
+花面狸	hua mian li	12
+黄腹鼬	huang fu you	11
+黄鼬	huang you	42
+江獭	jiang ta	41
+金猫	jin mao	40
+伶鼬	ling you	39
+马来熊	ma lai xiong	13
+缅甸鼬獾	mian dian you huan	3
+漠猫	mo mao	38
+青鼬	qing you	37
+缺齿伶鼬	que chi ling you	2
+沙狐	sha hu	36
+猞猁	she li	35
+石貂	shi diao	34
+食蟹獴	shi xie meng	14
+水獭	shui ta	33
+兔狲	tu sun	32
+纹鼬	wen you	31
+香鼬	xiang you	30
+小艾鼬	xiao ai you	18
+小齿狸	xiao chi li	17
+小灵猫	xiao ling mao	16
+小熊猫	xiao xiong mao	15
+小爪水獭	xiao zhao shui ta	1
+熊狸	xiong li	21
+雪豹	xue bao	20
+野猫	ye mao	29
+椰子狸	ye zi li	19
+鼬獾	you huan	28
+鱼猫	yu mao	27
+云豹	yun bao	26
+云猫	yun mao	25
+猪獾	zhu huan	24
+紫貂	zi diao	23
+棕熊	zong xiong	22

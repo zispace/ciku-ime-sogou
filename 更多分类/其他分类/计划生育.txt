@@ -1,0 +1,59 @@
+# 词库名称: 计划生育
+# 词库分类: 其他
+# 词库描述: 关于计生系统自用
+# 词条样例: 计生、社会抚养费、澧县、澧澹、澧南
+# 解析词数: 52
+# 解析异常: 0
+
+涔南	cen nan	40
+常德	chang de	23
+长沙	chang sha	22
+车溪	che xi	18
+陈昌玉	chen chang yu	7
+大坪	da ping	24
+大堰当	da yan dang	41
+道河	dao he	11
+洞市	dong shi	14
+方石坪	fang shi ping	16
+复兴厂	fu xing chang	32
+甘溪滩	gan xi tan	34
+古丈	gu zhang	19
+官垸	guan yuan	31
+黄道华	huang dao hua	2
+火连坡	huo lian po	35
+计划生育	ji hua sheng yu	51
+计生	ji sheng	50
+吉首	ji shou	21
+金罗	jin luo	10
+九垸	jiu yuan	30
+雷公塔	lei gong ta	27
+澧澹	li dan	44
+澧东	li dong	39
+澧南	li nan	38
+澧县	li xian	46
+澧阳	li yang	45
+流动人口	liu dong ren kou	25
+流管	liu guan	26
+卢华	lu hua	1
+码头铺	ma tou pu	15
+梦溪	meng xi	28
+彭孟雄	peng meng xiong	5
+卿渐伟	qing jian wei	4
+人口和计划生育	ren kou he ji hua sheng yu	52
+如东	ru dong	13
+社会抚养费	she hui fu yang fei	47
+双龙	shuang long	43
+太青	tai qing	36
+谭弘发	tan hong fa	6
+王家厂	wang jia chang	17
+小渡口	xiao du kou	29
+盐井	yan jing	42
+杨成英	yang cheng ying	3
+宜万	yi wan	9
+永丰	yong feng	12
+永顺	yong shun	20
+闸口	zha kou	33
+张公庙	zhang gong miao	37
+中武	zhong wu	8
+综合治理	zong he zhi li	49
+综治	zong zhi	48

@@ -1,0 +1,98 @@
+# 词库名称: 北航软硕战管班
+# 词库分类: 其他
+# 词库描述: 战管班
+# 词条样例: 北京航空航天大学软件学院、自主招生、领导力与执行力、营销管理、企业文化建设与团队沟通
+# 解析词数: 91
+# 解析异常: 0
+
+北航软件学院学生履历	bei hang ruan jian xue yuan xue sheng lv li	40
+北航软硕	bei hang ruan shuo	89
+北京航空航天大学软件学院	bei jing hang kong hang tian da xue ruan jian xue yuan	91
+北邮	bei you	1
+本科毕业证书	ben ke bi ye zheng shu	45
+博士生导师	bo shi sheng dao shi	12
+柴跃廷	chai yue ting	2
+产业信息化建设篇	chan ye xin xi hua jian she pian	69
+陈伟	chen wei	5
+陈禹六	chen yu liu	7
+成本管理	cheng ben guan li	70
+成功塑造阳光心态	cheng gong su zao yang guang xin tai	52
+传统文化精髓	chuan tong wen hua jing sui	47
+创新管理	chuang xin guan li	32
+创新管理与企业变革	chuang xin guan li yu qi ye bian ge	82
+崔新健	cui xin jian	17
+电子版	dian zi ban	41
+电子政务	dian zi zheng wu	65
+对策论	dui ce lun	62
+范玉顺	fan yu shun	15
+风险管理	feng xian guan li	71
+服务管理	fu wu guan li	72
+副主任	fu zhu ren	13
+高级工商管理篇	gao ji gong shang guan li pian	83
+个人简历	ge ren jian li	42
+工程硕士学位证书	gong cheng shuo shi xue wei zheng shu	84
+公共基础篇	gong gong ji chu pian	63
+公司治理	gong si zhi li	76
+供需链管理	gong xu lian guan li	66
+管理精粹篇	guan li jing cui pian	74
+国民教育序列	guo min jiao yu xu lie	46
+国学智慧	guo xue zhi hui	48
+姜彦福	jiang yan fu	28
+近期正面免冠一寸同版照片	jin qi zheng mian mian guan yi cun tong ban zhao pian	43
+金占明	jin zhan ming	35
+荆建林	jing jian lin	20
+科技英语写作与沟通	ke ji ying yu xie zuo yu gou tong	60
+李继延	li ji yan	26
+李清	li qing	8
+领导力与执行力	ling dao li yu zhi xing li	81
+流程重组与企业信息化	liu cheng chong zu yu qi ye xin xi hua	67
+刘冀生	liu ji sheng	34
+论文答辩	lun wen da bian	55
+论文写作	lun wen xie zuo	56
+彭剑锋	peng jian feng	24
+品牌战略管理	pin pai zhan lue guan li	54
+企业流程重组	qi ye liu cheng chong zu	9
+企业文化建设与团队沟通	qi ye wen hua jian she yu tuan dui gou tong	77
+企业文化与团队沟通	qi ye wen hua yu tuan dui gou tong	22
+企业战略管理	qi ye zhan lue guan li	80
+清华大学东门液晶大楼	qing hua da xue dong men ye jing da lou	39
+人力资源管理	ren li zi yuan guan li	79
+绳鹏	sheng peng	19
+世宁大厦	shi ning da sha	37
+史文月	shi wen yue	4
+硕士成果篇	shuo shi cheng guo pian	58
+孙路宏	sun lu hong	18
+投融资分析	tou rong zi fen xi	75
+网络化制造研究室主任	wang luo hua zhi zao yan jiu shi zhu ren	10
+网络信息安全	wang luo xin xi an quan	53
+网络信息检索与收集利用	wang luo xin xi jian suo yu shou ji li yong	51
+吴贵生	wu gui sheng	31
+现代企业信息化管理的新机遇和新挑战	xian dai qi ye xin xi hua guan li de xin ji yu he xin tiao zhan	49
+现代物流与电子商务	xian dai wu liu yu dian zi shang wu	3
+现在集成制造系统工程技术研究中心	xian zai ji cheng zhi zao xi tong gong cheng ji shu yan jiu zhong xin	14
+项目管理	xiang mu guan li	73
+项目投资回报分析方法	xiang mu tou zi hui bao fen xi fang fa	50
+新产品开发与协同设计方法	xin chan pin kai fa yu xie tong she ji fang fa	64
+信息技术战略管理	xin xi ji shu zhan lue guan li	68
+许晓平	xu xiao ping	29
+学士学位证书	xue shi xue wei zheng shu	44
+学院路	xue yuan lu	38
+杨爱华	yang ai hua	6
+营销管理	ying xiao guan li	78
+英语	ying yu	61
+有效提升领导力成功实现变革	you xiao ti sheng ling dao li cheng gong shi xian bian ge	27
+袁立	yuan li	16
+战管班	zhan guan ban	88
+战略管理	zhan lue guan li	36
+战略管理与产业信息化工程硕士高管班	zhan lue guan li yu chan ye xin xi hua gong cheng shuo shi gao guan ban	90
+战略人力资源管理	zhan lue ren li zi yuan guan li	25
+甄源泰	zhen yuan tai	23
+政治	zheng zhi	59
+直接攻读硕士学位	zhi jie gong du shuo shi xue wei	85
+周培玉	zhou pei yu	33
+专业工程实践	zhuan ye gong cheng shi jian	57
+卓越领导力	zhuo yue ling dao li	30
+自动化系系统集成研究所	zi dong hua xi xi tong ji cheng yan jiu suo	11
+自主命题	zi zhu ming ti	87
+自主招生	zi zhu zhao sheng	86
+邹广文	zou guang wen	21

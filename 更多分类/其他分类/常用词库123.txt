@@ -1,0 +1,138 @@
+# 词库名称: 常用词库123
+# 词库分类: 其他
+# 词库描述: 常用词库123
+# 词条样例: 必读、巴黎圣母院、离骚、宝窟、约翰
+# 解析词数: 131
+# 解析异常: 0
+
+安妮	an ni	109
+巴金	ba jin	2
+巴黎圣母院	ba li sheng mu yuan	123
+巴蜀	ba shu	61
+白居易	bai ju yi	93
+百态	bai tai	39
+班级目标	ban ji mu biao	48
+班级文化	ban ji wen hua	50
+宝窟	bao ku	116
+必读	bi du	124
+变了	bian le	45
+编年	bian nian	126
+编年体	bian nian ti	125
+别传	bie zhuan	58
+冰心	bing xin	5
+冰原	bing yuan	72
+不理想	bu li xiang	40
+侧影	ce ying	86
+长寿	chang shou	119
+砥砺	di li	35
+迪斯科	di si ke	10
+典志	dian zhi	127
+喋血	die xue	103
+东瀛	dong ying	29
+恩仇	en chou	79
+犯错误	fan cuo wu	44
+飞向	fei xiang	6
+封神	feng shen	64
+风中	feng zhong	82
+高祖	gao zu	83
+孤女	gu nv	108
+古诗文	gu shi wen	32
+古文观止	gu wen guan zhi	74
+怪杰	guai jie	120
+管理外	guan li wai	52
+郭沫若	guo mo ruo	4
+河上	he shang	53
+黑影	hei ying	97
+横空出世	heng kong chu shi	55
+红烛	hong zhu	129
+后传	hou zhuan	66
+黄庭坚	huang ting jian	89
+济公	ji gong	65
+纪晓岚	ji xiao lan	91
+金色	jin se	9
+惊世	jing shi	102
+角斗	jue dou	34
+抗联	kang lian	56
+苦菜花	ku cai hua	81
+蓝球	lan qiu	1
+兰色	lan se	25
+立国兴邦	li guo xing bang	54
+李清照	li qing zhao	88
+离骚	li sao	118
+历险记	li xian ji	111
+聊斋志异	liao zhai zhi yi	71
+林海雪原	lin hai xue yuan	99
+鲁滨逊	lu bin xun	113
+绿林	lu lin	95
+名译	ming yi	31
+女杰	nv jie	60
+判若两人	pan ruo liang ren	43
+评传	ping zhuan	73
+七色	qi se	78
+奇游	qi you	63
+趣话	qu hua	131
+日子里	ri zi li	8
+睿智	rui zhi	36
+三国志	san guo zhi	13
+散文选	san wen xuan	117
+三言二拍	san yan er pai	67
+山海	shan hai	16
+山海经	shan hai jing	17
+山菊花	shan ju hua	57
+神农	shen nong	26
+圣母	sheng mu	122
+诗抄	shi chao	100
+史记	shi ji	15
+诗经	shi jing	85
+诗文	shi wen	130
+师友	shi you	59
+手术刀	shou shu dao	18
+书画家	shu hua jia	19
+宋庆龄	song qing ling	77
+苏轼	su shi	21
+隋唐	sui tang	62
+随想	sui xiang	28
+随想曲	sui xiang qu	27
+所罗门	suo luo men	115
+泰戈尔	tai ge er	121
+太湖	tai hu	22
+太难	tai nan	106
+太祖	tai zu	84
+探案	tan an	11
+探秘	tan mi	12
+探奇	tan qi	24
+唐白虎	tang bai hu	92
+汤姆	tang mu	112
+唐三彩	tang san cai	96
+陶渊明	tao yuan ming	90
+天问	tian wen	128
+托尔斯泰	tuo er si tai	94
+外国文学	wai guo wen xue	76
+文学名著	wen xue ming zhu	98
+文学史	wen xue shi	107
+吴承恩	wu cheng en	87
+乌苏里江	wu su li jiang	23
+先贤	xian xian	37
+相配	xiang pei	41
+消磨时光	xiao mo shi guang	46
+修身	xiu shen	7
+徐光启	xu guang qi	20
+选读	xuan du	33
+岩里	yan li	105
+岩里杨	yan li yang	104
+杨家	yang jia	70
+杨家将	yang jia jiang	69
+叶圣陶	ye sheng tao	3
+艺苑	yi yuan	38
+有约	you yue	80
+岳飞	yue fei	68
+约翰	yue han	114
+蛰伏	zhe fu	42
+争雄	zheng xiong	101
+之光	zhi guang	47
+之国	zhi guo	30
+之梦	zhi meng	110
+中国文学	zhong guo wen xue	75
+重要举措	zhong yao ju cuo	49
+资治通鉴	zi zhi tong jian	14
+做准备	zuo zhun bei	51

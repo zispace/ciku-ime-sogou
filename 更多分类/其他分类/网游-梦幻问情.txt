@@ -1,0 +1,134 @@
+# 词库名称: 网游-梦幻问情
+# 词库分类: 其它
+# 词库描述: 更多《网游-梦幻问情》信息请浏览 http://xin.766.com/
+# 词条样例: 白色武器、变异铁翅将军、变异脏蜘蛛、铂金、大力神、洞穴监视者
+# 解析词数: 127
+# 解析异常: 0
+
+白色武器	bai se wu qi	127
+帮派建设	bang pai jian she	126
+宝石	bao shi	125
+碧云宫	bi yun gong	124
+变异哼哼	bian yi heng heng	123
+变异火蝇	bian yi huo ying	122
+变异金甲卫士	bian yi jin jia wei shi	121
+变异食人花	bian yi shi ren hua	120
+变异铁翅将军	bian yi tie chi jiang jun	119
+变异脏蜘蛛	bian yi zang zhi zhu	118
+冰雪	bing xue	117
+铂金	bo jin	116
+草叶精王	cao ye jing wang	115
+禅木	chan mu	2
+超炫萌宠	chao xuan meng chong	114
+成色	cheng se	113
+初级导师	chu ji dao shi	112
+大力神	da li shen	111
+钓鱼打猎	diao yu da lie	110
+洞穴监视者	dong xue jian shi zhe	109
+翡翠	fei cui	1
+副本等级	fu ben deng ji	108
+副本掉落	fu ben diao luo	107
+副本流程	fu ben liu cheng	106
+副本名称	fu ben ming cheng	105
+副本入口	fu ben ru kou	104
+副本首领	fu ben shou ling	103
+副本探险	fu ben tan xian	102
+鬼泣之城四层	gui qi zhi cheng si ceng	101
+护手	hu shou	100
+护手和护足	hu shou he hu zu	99
+护胸	hu xiong	98
+护足	hu zu	97
+华彩变身	hua cai bian shen	96
+黄玉	huang yu	95
+火系学派	huo xi xue pai	94
+戒指	jie zhi	93
+金锭	jin ding	92
+金箭	jin jian	91
+进入等级	jin ru deng ji	89
+金系学派	jin xi xue pai	90
+烈焰谷	lie yan gu	88
+林小林	lin xiao lin	87
+流水套装的武器	liu shui tao zhuang de wu qi	86
+绿色武器	lv se wu qi	85
+玛瑙	ma nao	84
+毛坯	mao pi	83
+莫行镇	mo xing zhen	82
+木系学派	mu xi xue pai	81
+纳兰城	na lan cheng	80
+怒炎	nu yan	79
+骑宠合成	qi chong he cheng	76
+骑宠水晶容器	qi chong shui jing rong qi	75
+祈祷宝石	qi dao bao shi	77
+奇迹宝石	qi ji bao shi	78
+伤害	shang hai	74
+神剑门	shen jian men	73
+石碑	shi bei	71
+时空之塔	shi kong zhi ta	70
+失落园地	shi luo yuan di	72
+饰品	shi pin	69
+守护仙人	shou hu xian ren	66
+首饰合成宝石	shou shi he cheng bao shi	68
+首饰装备合成的宝石	shou shi zhuang bei he cheng de bao shi	67
+水系学派	shui xi xue pai	65
+孙莫行	sun mo xing	64
+太古青蛛	tai gu qing zhu	63
+太古穴居蛛	tai gu xue ju zhu	62
+太古雪熊	tai gu xue xiong	61
+铁锭	tie ding	60
+铁定	tie ding	59
+头盔	tou kui	58
+土系学派	tu xi xue pai	57
+万年玄蛇	wan nian xuan she	56
+武器	wu qi	55
+武器成色	wu qi cheng se	54
+武器及装备	wu qi ji zhuang bei	53
+五行学说	wu xing xue shuo	52
+稀有	xi you	51
+稀有级别	xi you ji bie	50
+下品红宝石	xia pin hong bao shi	49
+项链	xiang lian	48
+小怪掉落	xiao guai diao luo	47
+小僵尸王	xiao jiang shi wang	46
+行坤	xing kun	45
+修罗殿	xiu luo dian	44
+修者外衣	xiu zhe wai yi	43
+修者之护符	xiu zhe zhi hu fu	42
+修者之戒	xiu zhe zhi jie	41
+修者之盔	xiu zhe zhi kui	40
+修者之圈	xiu zhe zhi quan	39
+玄冥岭	xuan ming ling	38
+穴监视者	xue jian shi zhe	37
+一等碧玉	yi deng bi yu	36
+一等仙石	yi deng xian shi	35
+一等星石	yi deng xing shi	34
+遗水深井	yi shui shen jing	32
+一至	yi zhi	33
+阴暗洞窟	yin an dong ku	31
+银锭	yin ding	30
+永结同心	yong jie tong xin	29
+优秀	you xiu	28
+渔嫂	yu sao	27
+远古森林	yuan gu sen lin	19
+元素师的神器	yuan su shi de shen qi	26
+元素师护手	yuan su shi hu shou	25
+元素师护足	yuan su shi hu zu	24
+元素师外套	yuan su shi wai tao	23
+元素师之盔	yuan su shi zhi kui	22
+元素武者	yuan su wu zhe	21
+元素峡谷	yuan su xia gu	20
+月牙湾	yue ya wan	18
+增益	zeng yi	17
+障碍	zhang ai	16
+招魂鬼使	zhao hun gui shi	15
+珍贵	zhen gui	14
+珍贵级别	zhen gui ji bie	13
+珍贵套装的修者护手	zhen gui tao zhuang de xiu zhe hu shou	12
+珍贵套装的修者护足	zhen gui tao zhuang de xiu zhe hu zu	11
+珍贵套装的修者头盔	zhen gui tao zhuang de xiu zhe tou kui	10
+珍贵套装的修者外衣	zhen gui tao zhuang de xiu zhe wai yi	9
+珍贵修者的神器	zhen gui xiu zhe de shen qi	8
+珍珠	zhen zhu	7
+中品红宝石	zhong pin hong bao shi	6
+装备	zhuang bei	5
+紫色套装武器	zi se tao zhuang wu qi	4
+钻石	zuan shi	3

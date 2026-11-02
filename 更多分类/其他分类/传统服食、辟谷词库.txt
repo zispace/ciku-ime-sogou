@@ -1,0 +1,247 @@
+# 词库名称: 传统服食、辟谷词库
+# 词库分类: 其他
+# 词库描述: 传统服食、辟谷词库
+# 词条样例: 七急、人芝、小饵黄金法、飞节芝
+# 解析词数: 240
+# 解析异常: 0
+
+安期枣	an qi zao	142
+八不可	ba bu ke	238
+八方	ba fang	237
+白符芝	bai fu zhi	156
+白石英	bai shi ying	157
+白云芝	bai yun zhi	158
+辟谷避荒方	bi gu bi huang fang	9
+薜荔汤	bi li tang	3
+鼻涕丸	bi ti wan	6
+不死草	bu si cao	213
+参成芝	can cheng zhi	67
+餐芝饵石	can zhi er shi	2
+草还丹	cao hai dan	62
+菖蒲	chang pu	29
+菖蒲根	chang pu gen	28
+车马芝	che ma zhi	202
+吃草方	chi cao fang	150
+赤色鱼	chi se yu	132
+赤云芝	chi yun zhi	133
+雌黄	ci huang	8
+雌雄丸	ci xiong wan	7
+丹醴	dan li	192
+丹鱼	dan yu	193
+地黄	di huang	152
+度世九丹	du shi jiu dan	43
+独摇芝	du yao zhi	52
+饵柏实方	er bai shi fang	48
+饵服桂法	er fu gui fa	50
+饵茯苓方	er fu ling fang	47
+饵服雄黄法	er fu xiong huang fa	49
+饵黄金法	er huang jin fa	46
+饵松柏叶	er song bai ye	51
+饵雄朱	er xiong zhu	45
+返魂树	fan hun shu	127
+返魂香	fan hun xiang	126
+返生香	fan sheng xiang	128
+樊桃芝	fan tao zhi	4
+飞节芝	fei jie zhi	223
+风后四扇散	feng hou si shan san	188
+凤葵草	feng kui cao	187
+风生兽	feng sheng shou	189
+服柏实法	fu bai shi fa	78
+服丹禁忌	fu dan jin ji	92
+服丹禁食	fu dan jin shi	91
+服丹宜食	fu dan yi shi	93
+服地黄方	fu di huang fang	83
+服饵真珠法	fu er zhen zhu fa	73
+服茯苓法	fu fu ling fa	76
+服枸杞根方	fu gou qi gen fang	77
+服金	fu jin	79
+服巨胜法	fu ju sheng fa	98
+茯苓	fu ling	61
+服六戊气法	fu liu wu qi fa	90
+服气	fu qi	96
+服气绝粒	fu qi jue li	95
+服日华	fu ri hua	97
+服乳法	fu ru fa	80
+服石节度	fu shi jie du	87
+服石禁忌	fu shi jin ji	86
+服石禁食	fu shi jin shi	85
+服食松叶	fu shi song ye	74
+服石髓法	fu shi sui fa	84
+服术法	fu shu fa	88
+符水断谷	fu shui duan gu	21
+服松柏法	fu song bai fa	82
+服松脂方	fu song zhi fang	81
+服天门冬方	fu tian men dong fang	100
+服乌麻法	fu wu ma fa	94
+服五云法	fu wu yun fa	99
+服药养食	fu yao yang shi	75
+服银法	fu yin fa	72
+服玉	fu yu	89
+甘谷水	gan gu shui	178
+甘始法	gan shi fa	177
+枸杞根	gou qi gen	66
+谷道	gu dao	124
+龟台王母四童散	gui tai wang mu si tong san	129
+鬼芝	gui zhi	56
+寒食散	han shi san	12
+和剂	he ji	71
+河炼法	he lian fa	69
+黑芝	hei zhi	14
+胡麻饭	hu ma fan	63
+华芝	hua zhi	144
+槐子	huai zi	11
+黄精	huang jing	24
+黄精膏方	huang jing gao fang	23
+黄连	huang lian	25
+黄龙芝	huang long zhi	26
+黄蘖檀桓芝	huang nie tan huan zhi	22
+鸡子丹法	ji zi dan fa	121
+建木芝	jian mu zhi	68
+交梨火枣	jiao li huo zao	143
+金浆	jin jiang	104
+金浆玉醴	jin jiang yu li	103
+金汋	jin que	105
+金屑	jin xie	102
+金液	jin ye	101
+金茵芝	jin yin zhi	107
+瑾瑜	jin yu	5
+金芝	jin zhi	106
+惊魂香	jing hun xiang	19
+九炼变骨丹	jiu lian bian gu dan	234
+巨胜	ju sheng	196
+绝谷	jue gu	39
+绝粒	jue li	38
+菌芝	jun zhi	27
+开食	kai shi	222
+立成丹	li cheng dan	155
+骊山老母绝谷麦饭术	li shan lao mu jue gu mai fan shu	30
+炼服石英法	lian fu shi ying fa	42
+两仪子饵黄金法	liang yi zi er huang jin fa	131
+灵飞散	ling fei san	123
+六反	liu fan	186
+龙肝瓜	long gan gua	165
+龙虎石	long hu shi	163
+龙虎水	long hu shui	164
+龙衔芝	long xian zhi	162
+龙仙芝	long xian zhi	166
+龙爪薤	long zhao xie	167
+露醴	lu li	1
+麻母芝	ma mu zhi	20
+脉望	mai wang	44
+妙香丸	miao xiang wan	122
+明茎草	ming jing cao	109
+木梨	mu li	211
+木渠芝	mu qu zhi	210
+木威喜芝	mu wei xi zhi	212
+南岳真人赤松子枸杞煎丸	nan yue zhen ren chi song zi gou qi jian wan	65
+南烛草木	nan zhu cao mu	64
+牛角芝	niu jiao zhi	195
+彭君麋角粉方	peng jun mi jiao fen fang	17
+七急	qi ji	239
+七明九光芝	qi ming jiu guang zhi	240
+千岁蝙蝠	qian sui bian fu	226
+千岁括木	qian sui kuo mu	227
+千岁灵龟	qian sui ling gui	228
+千岁燕	qian sui yan	225
+青精饭	qing jing fan	114
+青精上仙灵方	qing jing shang xian ling fang	115
+青灵芝	qing ling zhi	118
+青米	qing mi	119
+青云芝	qing yun zhi	120
+青粘	qing zhan	116
+青烛之津	qing zhu zhi jin	117
+却老方	que lao fang	134
+人形茯苓	ren xing fu ling	235
+人芝	ren zhi	236
+如来停厨法门	ru lai ting chu fa men	137
+乳石	ru shi	108
+茹芝却粒	ru zhi que li	60
+三无疑	san wu yi	233
+三秀	san xiu	231
+三芝草	san zhi cao	232
+神蛾	shen e	40
+神仙绝谷食气经	shen xian jue gu shi qi jing	41
+石桂芝	shi gui zhi	173
+石硫赤	shi liu chi	170
+石硫丹	shi liu dan	171
+石硫黄芝	shi liu huang zhi	169
+石蜜芝	shi mi zhi	168
+石脑芝	shi nao zhi	172
+石士十忌	shi shi shi ji	176
+食术	shi shu	55
+食松实	shi song shi	53
+食杏仁法	shi xing ren fa	54
+石芝	shi zhi	174
+石中黄子	shi zhong huang zi	175
+术	shu	180
+术饼	shu bing	179
+吮乳汁	shun ru zhi	130
+思脾神	si pi shen	58
+四神丹	si shen dan	161
+松气炼砂	song qi lian sha	112
+松脂	song zhi	111
+松子	song zi	113
+太清飞仙法	tai qing fei xian fa	199
+太清行气符	tai qing xing qi fu	198
+太上巨胜腴煮五石英法	tai shang ju sheng yu zhu wu shi ying fa	200
+太乙禹余粮	tai yi yu yu liang	201
+天父地母七精散	tian fu di mu qi jing san	214
+天门冬	tian men dong	215
+铁胤	tie yin	33
+吞石子	tun shi zi	136
+万年芝	wan nian zhi	229
+万岁蟾蜍	wan sui chan chu	230
+王母河车方	wang mu he che fang	216
+未央丸	wei yang wan	181
+文始先生绝谷方	wen shi xian sheng jue gu fang	197
+五德芝	wu de zhi	203
+五候	wu hou	204
+五加	wu jia	208
+五灵章	wu ling zhang	206
+五石散	wu shi san	209
+五味子	wu wei zi	205
+乌银	wu yin	194
+五芝	wu zhi	207
+夏姬杏金丹方	xia ji xing jin dan fang	34
+仙桃	xian tao	159
+仙药	xian yao	160
+翔鸡菱	xiang ji ling	13
+小饵黄金法	xiao er huang jin fa	224
+消五云	xiao wu yun	32
+雄黄	xiong huang	18
+休粮	xiu liang	147
+休粮方	xiu liang fang	146
+休粮诀	xiu liang jue	145
+玄鹿	xuan lu	154
+玄真	xuan zhen	153
+阳丹阴炼	yang dan yin lian	141
+药饵	yao er	59
+遥香草	yao xiang cao	10
+夜光芝	ye guang zhi	70
+阴丹	yin dan	140
+阴丹阳炼	yin dan yang lian	139
+因谷断谷	yin gu duan gu	151
+阴炼龙虎石	yin lian long hu shi	138
+引石散	yin shi san	185
+饮松子方	yin song zi fang	125
+涌泉方	yong quan fang	31
+玉	yu	184
+玉屑	yu xie	182
+禹余粮	yu yu liang	57
+玉脂芝	yu zhi zhi	183
+远志	yuan zhi	135
+月精芝	yue jing zhi	190
+月芝	yue zhi	191
+云浆	yun jiang	217
+云母	yun mu	220
+云母长生断谷丸方	yun mu chang sheng duan gu wan fang	219
+云母芝	yun mu zhi	218
+云子	yun zi	221
+枣核	zao he	110
+掌中芥	zhang zhong jie	15
+真人驻年藕华方	zhen ren zhu nian ou hua fang	36
+真珠	zhen zhu	35
+朱草芝	zhu cao zhi	148
+珠尘	zhu chen	37
+竹笋	zhu sun	149
+紫珠芝	zi zhu zhi	16

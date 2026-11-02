@@ -1,0 +1,67 @@
+# 词库名称: 银行资产
+# 词库分类: 其他
+# 词库描述: 银行考试
+# 词条样例: 能够顺利、基本变现、当前中国、存在着、地方性的
+# 解析词数: 60
+# 解析异常: 0
+
+不发达	bu fa da	3
+不健全	bu jian quan	6
+不良债权	bu liang zhai quan	39
+不先进	bu xian jin	16
+不想管	bu xiang guan	25
+处置	chu zhi	44
+存在着	cun zai zhe	56
+当前中国	dang qian zhong guo	57
+第二个难点	di er ge nan dian	22
+地方性的	di fang xing de	48
+地方政府	di fang zheng fu	46
+第一个难点	di yi ge nan dian	54
+动力源	dong li yuan	30
+而言	er yan	18
+尴尬的局面	gan ga de ju mian	23
+合理定价	he li ding jia	11
+会使	hui shi	36
+基本变现	ji ben bian xian	58
+机制	ji zhi	37
+交易市场	jiao yi shi chang	4
+金融工程技术	jin rong gong cheng ji shu	15
+金融机构	jin rong ji gou	47
+金融市场环境	jin rong shi chang huan jing	20
+金融债权	jin rong zhai quan	13
+金融资产的	jin rong zi chan de	2
+进行	jin xing	12
+进行变现	jin xing bian xian	33
+开始发展	kai shi fa zhan	14
+两大难点	liang da nan dian	55
+另一方面	ling yi fang mian	9
+没有	mei you	34
+没有明确	mei you ming que	42
+没有权利管	mei you quan li guan	27
+目前的	mu qian de	19
+目前对	mu qian dui	51
+能够顺利	neng gou shun li	59
+能力较弱	neng li jiao ruo	10
+牵头清算	qian tou qing suan	45
+清收处置	qing shou chu zhi	38
+全国性	quan guo xing	41
+缺乏对	que fa dui	31
+缺乏相应	que fa xiang ying	21
+人民银行	ren min yin hang	40
+市场需求量	shi chang xu qiu liang	1
+陷入	xian ru	29
+想管的人	xiang guan de ren	28
+信贷资产	xin dai zi chan	5
+信用制度	xin yong zhi du	7
+要使资产	yao shi zi chan	60
+有权的人	you quan de ren	26
+有问题商业银行	you wen ti shang ye yin hang	50
+由于	you yu	8
+债券管理	zhai quan guan li	53
+这么个	zhe me ge	24
+这样划分	zhe yang hua fen	49
+主管部门	zhu guan bu men	43
+主体分散	zhu ti fen san	52
+资产定价手段	zi chan ding jia shou duan	17
+资金援助者	zi jin yuan zhu zhe	35
+足够权利	zu gou quan li	32

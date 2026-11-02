@@ -1,0 +1,171 @@
+# 词库名称: 网游-大战舰
+# 词库分类: 其它
+# 词库描述: 更多《网游-大战舰》信息请浏览 http://xin.766.com/
+# 词条样例: 爱勒贝拉、贝德维尔、爱尔莎、初级舰、奥瑟
+# 解析词数: 164
+# 解析异常: 0
+
+阿尔德隆	a er de long	164
+阿芙拉	a fu la	163
+爱尔莎	ai er sha	160
+爱勒贝拉	ai le bei la	159
+艾丽卡	ai li ka	162
+艾琳娜	ai lin na	161
+安德莉亚	an de li ya	158
+奥利弗	ao li fu	157
+奥瑟	ao se	156
+贝德维尔	bei de wei er	155
+玻色子跳跃爆弹	bo shai zi tiao yue bao dan	154
+补给舰	bu ji jian	153
+采集工厂	cai ji gong chang	152
+超重型战列舰	chao zhong xing zhan lie jian	151
+虫洞反应炉	chong dong fan ying lu	150
+储存舱	chu cun cang	148
+初级舰	chu ji jian	149
+大型舰	da xing jian	147
+大型舰理论	da xing jian li lun	146
+弹道武器技术	dan dao wu qi ji shu	143
+单一素粒子装甲	dan yi su li zi zhuang jia	145
+单装机炮	dan zhuang ji pao	144
+地质学	di zhi xue	142
+定向能武器技术	ding xiang neng wu qi ji shu	141
+对行星武器技术	dui xing xing wu qi ji shu	140
+发射装置	fa she zhuang zhi	139
+梵贝克	fan bei ke	4
+反物质湮灭推进引擎	fan wu zhi yan mie tui jin yin qing	138
+反阳子炮	fan yang zi pao	137
+反应装甲	fan ying zhuang jia	136
+防御对抗	fang yu dui kang	135
+辅控装备	fu kong zhuang bei	134
+高速舰	gao su jian	133
+高速舰理论	gao su jian li lun	132
+高文	gao wen	131
+工业理论	gong ye li lun	130
+光装甲	guang zhuang jia	129
+光子鱼雷发射管	guang zi yu lei fa she guan	128
+海伦	hai lun	127
+航空母舰	hang kong mu jian	126
+赫蒂	he di	123
+核脉冲引擎	he mai chong yin qing	125
+核融合弹电磁投射炮	he rong he dan dian ci tou she pao	124
+黑洞导弹	hei dong dao dan	122
+护盾技术	hu dun ji shu	121
+护盾再生系统	hu dun zai sheng xi tong	120
+霍华德	huo hua de	119
+积层装甲	ji ceng zhuang jia	115
+击沉榜	ji chen bang	118
+机动时空爆雷	ji dong shi kong bao lei	117
+机雷发射器	ji lei fa she qi	116
+加雷思	jia lei si	114
+歼星舰	jian xing jian	113
+舰载机技术	jian zai ji ji shu	112
+舰载强击雷击艇机舱	jian zai qiang ji lei ji ting ji cang	111
+舰载斯巴达尼恩机舱	jian zai si ba da ni en ji cang	110
+舰载王尔古雷机舱	jian zai wang er gu lei ji cang	109
+胶质奧利哈康装甲	jiao zhi ao li ha kang zhuang jia	108
+紧急姿势控制系统	jin ji zi shi kong zhi xi tong	107
+精炼工厂	jing lian gong chang	106
+精炼技术	jing lian ji shu	105
+军团实力榜	jun tuan shi li bang	104
+凯瑟琳	kai se lin	103
+可曾记得爱	ke ceng ji de ai	99
+可动式连装凝集光炮	ke dong shi lian zhuang ning ji guang pao	100
+科技需求	ke ji xu qiu	102
+科莱明	ke lai ming	101
+克莉丝汀	ke li si ting	98
+空洞模式	kong dong mo shi	97
+莱恩	lai en	96
+兰达	lan da	95
+兰迪	lan di	94
+雷射氢弹头导弹	lei she qing dan tou dao dan	93
+雷神之锤	lei shen zhi chui	92
+粒子炮	li zi pao	91
+琳达	lin da	90
+陆军	lu jun	89
+罗杰	luo jie	88
+玛丽安	ma li an	87
+名称	ming cheng	86
+纳米机器人工厂	na mi ji qi ren gong chang	85
+纳米紧急修理机器人	na mi jin ji xiu li ji qi ren	84
+尼尔	ni er	83
+尼古拉斯	ni gu la si	82
+尼姆引擎	ni mu yin qing	81
+贫铀装甲弹轨道炮	pin you zhuang jia dan gui dao pao	80
+钱德斯	qian de si	79
+强袭输送舰	qiang xi shu song jian	78
+乔安娜	qiao an na	77
+轻型舰	qing xing jian	76
+轻型舰理论	qing xing jian li lun	75
+轻型教练舰	qing xing jiao lian jian	74
+轻型驱逐舰	qing xing qu zhu jian	73
+轻型巡洋舰	qing xing xun yang jian	72
+轻型战列舰	qing xing zhan lie jian	71
+人形机动兵器	ren xing ji dong bing qi	70
+莎拉	sha la	69
+胜利科技	sheng li ke ji	68
+史蒂文	shi di wen	66
+时空歪曲场	shi kong wai qu chang	67
+势力贡献榜	shi li gong xian bang	65
+输送舰	shu song jian	64
+思兼	si jian	61
+斯坦利	si tan li	63
+斯图尔特	si tu er te	62
+死星核心	si xing he xin	60
+钛矿采集工厂	tai kuang cai ji gong chang	3
+钛矿精炼工厂	tai kuang jing lian gong chang	2
+钛矿精炼技术	tai kuang jing lian ji shu	1
+泰丽莎	tai li sha	59
+陶瓷装甲	tao ci zhuang jia	58
+特殊舰	te shu jian	57
+通过精神干扰以	tong guo jing shen gan rao yi	56
+投下式反物质炸弹	tou xia shi fan wu zhi zha dan	55
+突击攻略舰	tu ji gong lue jian	54
+突击护卫舰	tu ji hu wei jian	53
+突击舰	tu ji jian	52
+突击驱逐舰	tu ji qu zhu jian	51
+突击型要塞舰	tu ji xing yao sai jian	50
+推进技术	tui jin ji shu	49
+托马斯	tuo ma si	48
+歪曲装甲	wai qu zhuang jia	47
+外太空娱乐设置	wai tai kong yu le she zhi	46
+维多利亚	wei duo li ya	45
+维拉妮卡	wei la ni ka	44
+文森特	wen sen te	43
+物理学	wu li xue	41
+武器理论	wu qi li lun	42
+希贝儿	xi bei er	40
+相转移炮	xiang zhuan yi pao	39
+相转移引擎	xiang zhuan yi yin qing	38
+星门雷达	xing men lei da	37
+行星级激光加农炮	xing xing ji ji guang jia nong pao	36
+行星级能量护盾	xing xing ji neng liang hu dun	35
+行星间通讯技术	xing xing jian tong xun ji shu	34
+行星间通讯卫星	xing xing jian tong xun wei xing	33
+行星系规模化造舰设施	xing xing xi gui mo hua zao jian she shi	32
+研究所	yan jiu suo	31
+伊芳	yi fang	30
+因果律置换	yin guo lv zhi huan	29
+引力火控雷达	yin li huo kong lei da	28
+娱乐设施	yu le she shi	27
+娱乐市场	yu le shi chang	26
+运输舰	yun shu jian	25
+造舰厂	zao jian chang	24
+珍妮芙	zhen ni fu	23
+制导武器技术	zhi dao wu qi ji shu	19
+殖民舱	zhi min cang	22
+殖民科技	zhi min ke ji	21
+指向性杰夫粒子	zhi xiang xing jie fu li zi	20
+重力防壁	zhong li fang bi	16
+重力加速轨道炮	zhong li jia su gui dao pao	15
+中性磁场护罩	zhong xing ci chang hu zhao	18
+重型攻略舰	zhong xing gong lue jian	14
+重型猎潜舰	zhong xing lie qian jian	13
+重型巡洋舰	zhong xing xun yang jian	12
+重型要塞舰	zhong xing yao sai jian	11
+重型战列舰	zhong xing zhan lie jian	10
+中性子光束炮	zhong xing zi guang shu pao	17
+贮运	zhu yun	9
+装甲技术	zhuang jia ji shu	8
+撞角	zhuang jiao	7
+自爆	zi bao	6
+综合实力榜	zong he shi li bang	5

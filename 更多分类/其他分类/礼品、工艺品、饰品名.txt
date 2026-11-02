@@ -1,0 +1,60 @@
+# 词库名称: 礼品、工艺品、饰品名
+# 词库分类: 其他
+# 词库描述: 礼品、工艺品、饰品
+# 词条样例: 头饰、脚饰、吊饰、油画、石英表
+# 解析词数: 53
+# 解析异常: 0
+
+贝雕	bei diao	17
+布老虎	bu lao hu	6
+草编	cao bian	2
+车模型	che mo xing	21
+穿刺饰	chuan ci shi	47
+灯笼	deng long	11
+电子表	dian zi biao	36
+吊饰	diao shi	49
+风筝	feng zheng	12
+根雕	gen diao	14
+工艺伞	gong yi san	9
+工艺钟	gong yi zhong	27
+骨雕	gu diao	16
+挂表	gua biao	34
+挂链	gua lian	22
+挂钟	gua zhong	29
+国画	guo hua	41
+花鼓	hua gu	5
+画框	hua kuang	37
+怀表	huai biao	33
+火柴	huo chai	24
+脚饰	jiao shi	50
+镜框	jing kuang	39
+军表	jun biao	32
+卡通表	ka tong biao	31
+扣饰	kou shi	48
+礼品工艺品饰品名	li pin gong yi pin shi pin ming	53
+脸谱	lian pu	10
+柳编	liu bian	3
+木偶	mu ou	7
+闹钟	nao zhong	30
+皮影	pi ying	8
+石雕	shi diao	19
+石英表	shi ying biao	35
+手机袋	shou ji dai	44
+手机绳	shou ji sheng	43
+手机座	shou ji zuo	42
+手饰	shou shi	51
+太阳镜	tai yang jing	45
+藤编	teng bian	1
+铜雕	tong diao	13
+头饰	tou shi	52
+相框	xiang kuang	38
+牙雕	ya diao	15
+烟斗	yan dou	25
+烟盒	yan he	26
+腰饰	yao shi	46
+油画	you hua	40
+玉雕	yu diao	18
+竹编	zhu bian	4
+竹木雕	zhu mu diao	20
+烛台	zhu tai	23
+座钟	zuo zhong	28

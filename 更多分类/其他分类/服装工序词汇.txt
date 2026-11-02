@@ -1,0 +1,62 @@
+# 词库名称: 服装工序词汇
+# 词库分类: 其他
+# 词库描述: 服装工序大全
+# 词条样例: 拼后育克、前育克压线、后育克压线、门里襟贴衬子、上领画线
+# 解析词数: 55
+# 解析异常: 0
+
+摆缝拷边	bai feng kao bian	36
+包烫门里襟	bao tang men li jin	43
+包烫小领并划线	bao tang xiao ling bing hua xian	41
+袋盖压双线	dai gai ya shuang xian	21
+袋盖压线	dai gai ya xian	20
+订袋盖	ding dai gai	19
+订栋缝立体袋	ding dong feng li ti dai	17
+订后袋	ding hou dai	18
+订口袋	ding kou dai	45
+订裤袢	ding ku pan	3
+订洗唛	ding xi ma	31
+栋缝拷边	dong feng kao bian	29
+栋缝双针	dong feng shuang zhen	28
+栋缝压线	dong feng ya xian	27
+复领子夹尺码	fu ling zi jia chi ma	48
+复腰	fu yao	6
+勾袋盖修翻	gou dai gai xiu fan	22
+后裆拷边	hou dang kao bian	13
+后裆压线	hou dang ya xian	11
+后翘拷边	hou qiao kao bian	25
+后翘双针	hou qiao shuang zhen	23
+后翘压线	hou qiao ya xian	24
+后育克拷边	hou yu ke kao bian	37
+后育克压线	hou yu ke ya xian	52
+剪商标尺码	jian shang biao chi ma	39
+卷下摆	juan xia bai	33
+卷袖口	juan xiu kou	34
+门里襟贴衬子	men li jin tie chen zi	44
+门里襟压线	men li jin ya xian	42
+内裆拷边	nei dang kao bian	8
+拼摆缝	pin bai feng	32
+拼栋缝	pin dong feng	30
+拼后裆	pin hou dang	14
+拼后翘	pin hou qiao	26
+拼后育克	pin hou yu ke	54
+拼肩缝	pin jian feng	46
+拼内裆	pin nei dang	9
+拼前裆	pin qian dang	16
+拼前育克	pin qian yu ke	55
+前裆拷边	qian dang kao bian	15
+前裆压门巾线	qian dang ya men jin xian	10
+前裆压线	qian dang ya xian	12
+前育克拷边	qian yu ke kao bian	38
+前育克压线	qian yu ke ya xian	53
+上领画线	shang ling hua xian	40
+上领压线	shang ling ya xian	50
+上腰并放裤袢	shang yao bing fang ku pan	7
+烫口袋	tang kou dai	2
+烫腰	tang yao	1
+袖子拷边	xiu zi kao bian	35
+腰上口压线	yao shang kou ya xian	4
+腰中压线一道	yao zhong ya xian yi dao	5
+装领子	zhuang ling zi	49
+装袖子	zhuang xiu zi	47
+做领子全部	zuo ling zi quan bu	51

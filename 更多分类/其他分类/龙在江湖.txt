@@ -1,0 +1,90 @@
+# 词库名称: 龙在江湖
+# 词库分类: 其他
+# 词库描述: 合肥市政工程类
+# 词条样例: 市政工程、畅通一环工程、畅通一环工程办公室、连续梁、市政府
+# 解析词数: 83
+# 解析异常: 0
+
+泵站	beng zhan	76
+标段	biao duan	70
+畅通一环工程	chang tong yi huan gong cheng	80
+畅通一环工程办公室	chang tong yi huan gong cheng ban gong shi	79
+大建办	da jian ban	64
+第三方检测	di san fang jian ce	58
+第三方巡视	di san fang xun shi	60
+地下	di xia	37
+电力电缆	dian li dian lan	39
+电力排管	dian li pai guan	51
+电信	dian xin	36
+二灰	er hui	33
+二灰碎石	er hui sui shi	32
+二灰碎石基层	er hui sui shi ji ceng	31
+辅道	fu dao	14
+阜阳路	fu yang lu	11
+该段	gai duan	71
+杆管线	gan guan xian	52
+钢板	gang ban	44
+钢材	gang cai	45
+钢筋	gang jin	68
+钢筋混凝土	gang jin hun ning tu	67
+钢箱梁	gang xiang liang	55
+高架桥	gao jia qiao	56
+更好更快	geng hao geng kuai	2
+工程	gong cheng	82
+工地规定	gong di gui ding	72
+供电	gong dian	73
+公交	gong jiao	23
+公交公司	gong jiao gong si	22
+管杆线	guan gan xian	53
+合肥市大建办	he fei shi da jian ban	63
+合肥市重点工程建设管理局	he fei shi zhong dian gong cheng jian she guan li ju	81
+基础	ji chu	26
+积极稳妥	ji ji wen tuo	5
+计量支付	ji liang zhi fu	8
+级配碎石级配碎石底基层	ji pei sui shi ji pei sui shi di ji ceng	30
+监理	jian li	18
+建委	jian wei	62
+交口	jiao kou	4
+解决	jie jue	1
+尽快解决	jin kuai jie jue	6
+沥青	li qing	47
+沥青底层	li qing di ceng	29
+沥青混凝土	li qing hun ning tu	46
+沥青面层	li qing mian ceng	28
+连续梁	lian xu liang	69
+亮化	liang hua	49
+路灯	lu deng	34
+绿化	lv hua	50
+慢车道	man che dao	13
+慢行一体	man xing yi ti	20
+帽梁	mao liang	7
+美化	mei hua	48
+宁国路	ning guo lu	9
+桥梁	qiao liang	43
+人行天桥	ren hang tian qiao	77
+弱电	ruo dian	38
+施工	shi gong	17
+市委	shi wei	66
+市政府	shi zheng fu	65
+市政工程	shi zheng gong cheng	83
+市政工程质量监督站	shi zheng gong cheng zhi liang jian du zhan	59
+曙光路	shu guang lu	10
+水稳基层	shui wen ji ceng	21
+梯道	ti dao	25
+砼基层	tong ji ceng	27
+通讯	tong xun	35
+污水	wu shui	74
+下穿段	xia chuan duan	42
+下穿桥	xia chuan qiao	78
+现浇	xian jiao	24
+线路	xian lu	41
+箱涵	xiang han	19
+箱梁	xiang liang	54
+相邻	xiang lin	40
+业主	ye zhu	16
+又好又快	you hao you kuai	3
+雨水	yu shui	75
+张洼路	zhang wa lu	12
+质监站	zhi jian zhan	61
+主道	zhu dao	15
+桩基	zhuang ji	57

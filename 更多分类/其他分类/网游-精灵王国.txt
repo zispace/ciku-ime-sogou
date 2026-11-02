@@ -1,0 +1,95 @@
+# 词库名称: 网游-精灵王国
+# 词库分类: 其它
+# 词库描述: 精灵王国Online——天空游戏自主研发的回合制童话网游大作。游戏囊括所有传统回合制经典系统与玩法，并首创全新SNS养成功能。玩家可以在上千个熟悉的经典童话剧情中穿梭
+# 词条样例: 欧文、牧师、艾琳娜、特丽萨、魔法、速度
+# 解析词数: 88
+# 解析异常: 0
+
+爱丽丝王城	ai li si wang cheng	35
+艾琳娜	ai lin na	80
+成长率	cheng zhang lv	7
+宠物等级	chong wu deng ji	17
+宠物性别	chong wu xing bie	16
+大爆炸	da bao zha	48
+斗气斩	dou qi zhan	52
+躲避	duo bi	70
+恶狼洞层	e lang dong ceng	33
+法攻	fa gong	73
+法攻资质	fa gong zi zhi	4
+法力	fa li	13
+法力上限	fa li shang xian	18
+法力祝福	fa li zhu fu	58
+法师	fa shi	85
+法术暴击	fa shu bao ji	66
+法术攻击力	fa shu gong ji li	21
+法术精通	fa shu jing tong	51
+法术连击	fa shu lian ji	62
+法杖	fa zhang	30
+反击	fan ji	65
+防御	fang yu	69
+防御力	fang yu li	20
+防御祝福	fang yu zhu fu	53
+防御资质	fang yu zi zhi	3
+菲奥娜	fei ao na	86
+根骨	gen gu	10
+弓手	gong shou	79
+护卫	hu wei	56
+怀表河	huai biao he	37
+回旋击	hui xuan ji	60
+基础精灵类别	ji chu jing ling lei bie	14
+箭雨	jian yu	42
+戒指	jie zhi	23
+精灵之森	jing ling zhi sen	32
+剧毒箭	ju du jian	40
+卡斯帕	ka si pa	78
+裤子	ku zi	27
+连击	lian ji	63
+连续斩	lian xu zhan	54
+帽子	mao zi	26
+命中	ming zhong	72
+魔法	mo fa	76
+魔法箭	mo fa jian	39
+魔法球	mo fa qiu	49
+魔叶斩	mo ye zhan	50
+牧师	mu shi	82
+欧文	ou wen	84
+敲击	qiao ji	47
+权杖	quan zhang	29
+塞丽娜	sai li na	83
+三只小猪高地	san zhi xiao zhu gao di	34
+上衣	shang yi	28
+神罚	shen fa	45
+圣光术	sheng guang shu	44
+生命	sheng ming	75
+生命上限	sheng ming shang xian	19
+生命祝福	sheng ming zhu fu	55
+生命资质	sheng ming zi zhi	6
+圣神新星	sheng shen xin xing	46
+寿命	shou ming	8
+手套	shou tao	25
+水晶湖	shui jing hu	36
+瞬间移动	shun jian yi dong	59
+四职业学院	si zhi ye xue yuan	31
+速度	su du	71
+速度资质	su du zi zhi	2
+特丽萨	te li sa	77
+兔子洞村	tu zi dong cun	38
+文森特	wen sen te	81
+物攻	wu gong	74
+物攻资质	wu gong zi zhi	5
+物理暴击	wu li bao ji	67
+物理攻击力	wu li gong ji li	22
+武器精通	wu qi jing tong	61
+悟性	wu xing	9
+项链	xiang lian	1
+携带等级	xie dai deng ji	15
+鞋子	xie zi	24
+亚瑟	ya se	87
+要害狙击	yao hai ju ji	41
+隐藏属性	yin cang shu xing	68
+战士	zhan shi	88
+杖击	zhang ji	43
+招架	zhao jia	64
+忠诚	zhong cheng	12
+重击	zhong ji	57
+种族	zhong zu	11

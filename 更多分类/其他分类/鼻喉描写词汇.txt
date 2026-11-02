@@ -1,0 +1,75 @@
+# 词库名称: 鼻喉描写词汇
+# 词库分类: 其他
+# 词库描述: 鼻喉描写词
+# 词条样例: 喉结、结喉、咽喉、鼻喉描写词
+# 解析词数: 68
+# 解析异常: 0
+
+鼻翅儿	bi chi er	40
+鼻窦	bi dou	64
+鼻喉描写词	bi hou miao xie ci	68
+鼻尖	bi jian	53
+鼻尖沁汗	bi jian qin han	12
+鼻孔	bi kong	63
+鼻口朝天	bi kou chao tian	1
+鼻梁	bi liang	65
+鼻梁高耸	bi liang gao song	15
+鼻梁挺高	bi liang ting gao	5
+鼻梁挺直	bi liang ting zhi	20
+鼻梁微拱	bi liang wei gong	10
+鼻梁子	bi liang zi	42
+鼻流鲜血	bi liu xian xue	7
+鼻毛很长	bi mao hen chang	6
+鼻腔	bi qiang	52
+鼻青脸肿	bi qing lian zhong	19
+鼻如悬胆	bi ru xuan dan	11
+鼻涕	bi ti	46
+鼻涕流淌	bi ti liu tang	16
+鼻头	bi tou	66
+鼻洼	bi wa	62
+鼻洼子	bi wa zi	41
+鼻歪脸肿	bi wai lian zhong	8
+鼻翼	bi yi	61
+鼻翼煽动	bi yi shan dong	4
+鼻翼微鼓	bi yi wei gu	13
+鼻翼翕动	bi yi xi dong	2
+鼻正口方	bi zheng kou fang	17
+鼻直口方	bi zhi kou fang	18
+鼻子	bi zi	67
+鼻子平塌	bi zi ping ta	14
+鼻子眼儿	bi zi yan er	22
+扁鼻子	bian bi zi	32
+扁桃体	bian tao ti	24
+扁桃腺	bian tao xian	25
+长鼻梁	chang bi liang	30
+朝天鼻	chao tian bi	34
+翻鼻孔	fan bi kong	26
+高鼻	gao bi	50
+高鼻蓝眼	gao bi lan yan	21
+高鼻梁	gao bi liang	33
+红鼻子	hong bi zi	23
+喉结	hou jie	56
+喉咙	hou long	58
+喉头	hou tou	60
+结喉	jie hou	55
+酒糟鼻	jiu zao bi	43
+酒渣鼻	jiu zha bi	44
+宽鼻阔嘴	kuan bi kuo zui	9
+翘鼻子	qiao bi zi	31
+肉鼻子	rou bi zi	27
+嗓子	sang zi	57
+狮子鼻	shi zi bi	36
+耸动鼻子	song dong bi zi	3
+蒜头鼻	suan tou bi	35
+塌鼻	ta bi	51
+塌鼻梁	ta bi liang	37
+涕泗	ti si	45
+挺直	ting zhi	49
+小舌	xiao she	54
+秀美	xiu mei	48
+咽喉	yan hou	59
+鹰鼻	ying bi	47
+鹰钩鼻	ying gou bi	29
+鹰勾鼻	ying gou bi	38
+鹰爪鼻	ying zhao bi	39
+鹰嘴鼻	ying zui bi	28

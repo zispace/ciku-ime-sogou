@@ -1,0 +1,159 @@
+# 词库名称: 企业名称一
+# 词库分类: 其他
+# 词库描述: 企业名称
+# 词条样例: 亚泰、瑞元、大理出租、大交高快、大交旅游车分公司、大理恒久
+# 解析词数: 152
+# 解析异常: 0
+
+安安用车	an an yong che	8
+鞍马出行	an ma chu xing	41
+斑马快跑	ban ma kuai pao	14
+帮邦行	bang bang xing	2
+保交	bao jiao	118
+保交行	bao jiao hang	33
+北京有限公司大理分公司	bei jing you xian gong si da li fen gong si	65
+北京有限公司南涧分公司	bei jing you xian gong si nan jian fen gong si	56
+宾川县民途出行有限责任公司	bin chuan xian min tu chu xing you xian ze ren gong si	58
+彩云通	cai yun tong	27
+曹操出行	cao cao chu xing	45
+茶花	cha hua	144
+出行	chu xing	30
+大交二分公司	da jiao er fen gong si	141
+大交高快	da jiao gao kuai	143
+大交货运	da jiao huo yun	112
+大交集团	da jiao ji tuan	115
+大交旅游车分公司	da jiao lv you che fen gong si	137
+大交三分公司	da jiao san fen gong si	140
+大交四分公司	da jiao si fen gong si	139
+大交五分公司	da jiao wu fen gong si	138
+大交一分公司	da jiao yi fen gong si	142
+大理阿鹏	da li a peng	148
+大理鞍马智行科技有限公司	da li an ma zhi xing ke ji you xian gong si	79
+大理安然	da li an ran	136
+大理安然旅游客运有限责任公司	da li an ran lv you ke yun you xian ze ren gong si	105
+大理保交运输有限公司	da li bao jiao yun shu you xian gong si	75
+大理茶花旅游汽车有限公司	da li cha hua lv you qi che you xian gong si	104
+大理晨龙	da li chen long	135
+大理出租	da li chu zu	147
+大理丰顺医疗废物处置有限公司	da li feng shun yi liao fei wu chu zhi you xian gong si	84
+大理公交	da li gong jiao	114
+大理古城汽车	da li gu cheng qi che	130
+大理恒安物流运输有限公司	da li heng an wu liu yun shu you xian gong si	85
+大理恒久	da li heng jiu	134
+大理及小雨汽车科技有限公司	da li ji xiao yu qi che ke ji you xian gong si	59
+大理金舟	da li jin zhou	122
+大理金舟旅游客运有限公司	da li jin zhou lv you ke yun you xian gong si	101
+大理力立科技有限公司	da li li li ke ji you xian gong si	71
+大理领行智享科技有限公司	da li ling xing zhi xiang ke ji you xian gong si	72
+大理龙山	da li long shan	133
+大理龙山汽车运输有限公司	da li long shan qi che yun shu you xian gong si	100
+大理旅游集散中心有限公司	da li lv you ji san zhong xin you xian gong si	87
+大理旅游集团	da li lv you ji tuan	131
+大理旅游集团有限责任公司	da li lv you ji tuan you xian ze ren gong si	103
+大理民途出行有限责任公司	da li min tu chu xing you xian ze ren gong si	64
+大理民途科技有限公司	da li min tu ke ji you xian gong si	77
+大理汽车集团	da li qi che ji tuan	145
+大理汽车集团运输有限公司	da li qi che ji tuan yun shu you xian gong si	106
+大理睿邦科技有限公司	da li rui bang ke ji you xian gong si	66
+大理盛智易联科技有限公司	da li sheng zhi yi lian ke ji you xian gong si	82
+大理市北行信息科技有限公司	da li shi bei xing xin xi ke ji you xian gong si	76
+大理市婉美科技有限公司	da li shi wan mei ke ji you xian gong si	73
+大理驷马网络科技有限公司	da li si ma wang luo ke ji you xian gong si	74
+大理途健旅游客运有限公司	da li tu jian lv you ke yun you xian gong si	90
+大理小牛快跑网络科技有限公司	da li xiao niu kuai pao wang luo ke ji you xian gong si	81
+大理循途	da li xun tu	129
+大理循途旅游汽车有限公司	da li xun tu lv you qi che you xian gong si	94
+大理优途达科技有限公司	da li you tu da ke ji you xian gong si	70
+大理有限公司	da li you xian gong si	69
+大理优迅汽车服务有限公司	da li you xun qi che fu wu you xian gong si	68
+大理优翼科技有限公司	da li you yi ke ji you xian gong si	61
+大理优于行客运服务有限公司	da li you yu xing ke yun fu wu you xian gong si	60
+大理云旅	da li yun lv	128
+大理云旅旅游汽车有限公司	da li yun lv lv you qi che you xian gong si	98
+大理云缦	da li yun man	123
+大理云缦旅游汽车有限责任公司	da li yun man lv you qi che you xian ze ren gong si	96
+大理运通	da li yun tong	127
+大理运通运输有限责任公司	da li yun tong yun shu you xian ze ren gong si	99
+大理云禧旅游客运有限公司	da li yun xi lv you ke yun you xian gong si	89
+大理中驰物流有限公司	da li zhong chi wu liu you xian gong si	83
+大理子一科技有限公司	da li zi yi ke ji you xian gong si	78
+滴滴出行	di di chu xing	29
+滇约出行	dian yue chu xing	39
+洱海环保	er hai huan bao	149
+洱源米土巴巴科技有限公司	er yuan mi tu ba ba ke ji you xian gong si	50
+洱源县星源汽车服务有限公司	er yuan xian xing yuan qi che fu wu you xian gong si	80
+洱源云滴科技有限公司	er yuan yun di ke ji you xian gong si	51
+飞马打车	fei ma da che	11
+丰顺医疗废物	feng shun yi liao fei wu	109
+风韵出行	feng yun chu xing	42
+福伴出行	fu ban chu xing	23
+贵州小蜜蜂汽车租赁有限公司	gui zhou xiao mi feng qi che zu lin you xian gong si	53
+果橙打车	guo cheng da che	17
+鹤庆安捷出行有限公司	he qing an jie chu xing you xian gong si	48
+恒安	heng an	110
+环洱海	huan er hai	126
+环洱海大理旅游有限公司	huan er hai da li lv you you xian gong si	88
+汇国	hui guo	111
+集散中心	ji san zhong xin	132
+及时用车	ji shi yong che	4
+剑川民途出行有限责任公司	jian chuan min tu chu xing you xian ze ren gong si	49
+江南出行	jiang nan chu xing	6
+金潮物流	jin chao wu liu	146
+玖玖约车	jiu jiu yue che	9
+快巴士	kuai ba shi	121
+快巴士客运大理有限公司	kuai ba shi ke yun da li you xian gong si	93
+快达用车	kuai da yong che	1
+力力出行	li li chu xing	25
+礼帽岀行	li mao chu xing	7
+旅程约车	lv cheng yue che	18
+弥渡民途出行有限公司	mi du min tu chu xing you xian gong si	57
+秒秒帮	miao miao bang	3
+民途出行	min tu chu xing	37
+南涧民途出行科技有限公司	nan jian min tu chu xing ke ji you xian gong si	55
+七彩筋斗云	qi cai jin dou yun	22
+清风飞扬	qing feng fei yang	113
+任行约车	ren hang yue che	13
+如祺出行	ru qi chu xing	26
+瑞元	rui yuan	150
+首汽约车	shou qi yue che	47
+天顺	tian shun	151
+途健	tu jian	117
+途途行	tu tu xing	15
+湍棚	tuan peng	120
+万峰畅行	wan feng chang xing	10
+婉美出行	wan mei chu xing	31
+万顺叫车	wan shun jiao che	38
+网路出行	wang lu chu xing	12
+巍山民途科技有限公司	wei shan min tu ke ji you xian gong si	54
+禧诺	xi nuo	119
+禧诺云南旅游汽车有限公司	xi nuo yun nan lv you qi che you xian gong si	92
+享道出行	xiang dao chu xing	20
+小牛快跑	xiao niu kuai pao	43
+小搜出行	xiao sou chu xing	19
+携程用车	xie cheng yong che	46
+亚泰	ya tai	152
+阳光出行	yang guang chu xing	34
+易惠出行	yi hui chu xing	28
+亿启出行	yi qi chu xing	5
+悠途出行	you tu chu xing	24
+优迅快车	you xun kuai che	21
+约车	yue che	44
+云滴出行	yun di chu xing	36
+云龙分公司	yun long fen gong si	52
+云南泊联	yun nan bo lian	125
+云南泊联运输有限公司	yun nan bo lian yun shu you xian gong si	95
+云南出行	yun nan chu xing	32
+云南大理交通运输集团公司	yun nan da li jiao tong yun shu ji tuan gong si	102
+云南大理中运汽车贸易有限公司	yun nan da li zhong yun qi che mao yi you xian gong si	86
+云南玖玖网行服务管理有限公司	yun nan jiu jiu wang hang fu wu guan li you xian gong si	63
+云南快客运输服务有限公司	yun nan kuai ke yun shu fu wu you xian gong si	62
+云南睿连	yun nan rui lian	124
+云南睿连交通运输有限责任公司	yun nan rui lian jiao tong yun shu you xian ze ren gong si	97
+云南湍棚汽车销售服务有限公司	yun nan tuan peng qi che xiao shou fu wu you xian gong si	91
+云南小搜出行科技有限公司	yun nan xiao sou chu xing ke ji you xian gong si	67
+云能行约车	yun neng xing yue che	35
+云禧	yun xi	116
+昭阳出行	zhao yang chu xing	16
+中驰物流	zhong chi wu liu	107
+中运	zhong yun	108
+子一出行	zi yi chu xing	40

@@ -1,0 +1,303 @@
+# 词库名称: 自建短语
+# 词库分类: 其他
+# 词库描述: 随身携带
+# 词条样例: 报告、本科、人群、病例、病理
+# 解析词数: 296
+# 解析异常: 0
+
+报告	bao gao	294
+北京	bei jing	291
+本科	ben ke	290
+毕业生	bi ye sheng	289
+毕业学校	bi ye xue xiao	288
+变化	bian hua	286
+扁桃体炎	bian tao ti yan	287
+编制	bian zhi	285
+病例	bing li	280
+病理	bing li	279
+博士	bo shi	278
+产权	chan quan	277
+肠套叠	chang tao die	276
+车坛	che tan	275
+承办	cheng ban	274
+成人	cheng ren	273
+吃共振	chi gong zhen	272
+初级	chu ji	268
+床位数	chuang wei shu	260
+存档	cun dang	251
+大豆子	da dou zi	250
+大会	da hui	247
+大型	da xing	249
+大学	da xue	248
+单位	dan wei	245
+档案	dang an	244
+的诊断	de zhen duan	243
+等级	deng ji	241
+第七届	di qi jie	239
+第一	di yi	240
+电脑网	dian nao wang	237
+调研	diao yan	236
+动力	dong li	232
+儿科	er ke	230
+放疗	fang liao	218
+放射	fang she	221
+防止	fang zhi	219
+防治	fang zhi	220
+分布	fen bu	209
+妇产	fu chan	205
+副高	fu gao	202
+福建	fu jian	201
+腹腔镜	fu qiang jing	206
+附属	fu shu	204
+附属医院	fu shu yi yuan	203
+副主任医师	fu zhu ren yi shi	200
+肝病科	gan bing ke	195
+感染	gan ran	196
+干线	gan xian	194
+岗位	gang wei	192
+高等	gao deng	184
+高级论坛	gao ji lun tan	183
+公司	gong si	178
+骨科	gu ke	167
+管理	guan li	159
+管理所	guan li suo	158
+规范化	gui fan hua	155
+硅谷	gui gu	154
+国际	guo ji	140
+国际冠心病	guo ji guan xin bing	139
+海峡	hai xia	134
+海燕	hai yan	133
+杭州	hang zhou	128
+号码	hao ma	126
+核医学	he yi xue	124
+护理	hu li	118
+呼吸	hu xi	119
+患病情况	huan bing qing kuang	117
+汇总	hui zong	116
+获奖	huo jiang	115
+季度	ji du	111
+纪建松	ji jian song	104
+基金	ji jin	102
+及临床意义	ji lin chuang yi yi	101
+激酶	ji mei	100
+技术	ji shu	114
+技术员	ji shu yuan	113
+技术员技师	ji shu yuan ji shi	112
+及新进展	ji xin jin zhan	110
+急性	ji xing	109
+继续	ji xu	108
+继续教育	ji xu jiao yu	107
+继续教育部	ji xu jiao yu bu	106
+级以下	ji yi xia	105
+急诊	ji zhen	103
+建方	jian fang	99
+监护	jian hu	97
+建军	jian jun	95
+健康	jian kang	94
+检验	jian yan	98
+兼职	jian zhi	96
+奖励	jiang li	89
+讲习所	jiang xi suo	90
+教程	jiao cheng	88
+交流	jiao liu	85
+教育	jiao yu	87
+教育部	jiao yu bu	86
+金华	jin hua	79
+进修	jin xiu	81
+缙云	jin yun	80
+经验	jing yan	71
+康复	kang fu	48
+科技进步	ke ji jin bu	40
+科技局	ke ji ju	39
+科技信息网	ke ji xin xi wang	41
+科教科	ke jiao ke	38
+科室	ke shi	44
+科学	ke xue	43
+科学技术	ke xue ji shu	42
+口腔	kou qiang	37
+昆明	kun ming	36
+老师	lao shi	35
+理疗	li liao	30
+丽水	li shui	34
+丽水市	li shui shi	33
+丽水市人民政府	li shui shi ren min zheng fu	32
+李永明	li yong ming	31
+临床	lin chuang	29
+临床疗效	lin chuang liao xiao	27
+临床研究	lin chuang yan jiu	28
+流行病学调查	liu xing bing xue diao cha	26
+录用	lu yong	25
+论文	lun wen	24
+论著	lun zhu	23
+轮转	lun zhuan	22
+螺旋	luo xuan	21
+麻醉	ma zui	20
+慢病	man bing	19
+门户	men hu	18
+门诊	men zhen	17
+泌尿	mi niao	16
+名称	ming cheng	15
+南京	nan jing	14
+南京医科大学	nan jing yi ke da xue	13
+脑电	nao dian	12
+脑外	nao wai	11
+内分泌	nei fen mi	10
+内径	nei jing	9
+培训	pei xun	8
+皮肤	pi fu	7
+普外	pu wai	6
+起搏	qi bo	5
+其他	qi ta	4
+齐小萍	qi xiao ping	3
+器械	qi xie	2
+其中	qi zhong	1
+强生	qiang sheng	296
+情况	qing kuang	295
+全国	quan guo	293
+全国腹腔镜	quan guo fu qiang jing	292
+人力资源	ren li zi yuan	281
+人群	ren qun	284
+人文社会	ren wen she hui	283
+人员	ren yuan	282
+上岗考试培训	shang gang kao shi pei xun	270
+上岗证配孙	shang gang zheng pei sun	271
+上海	shang hai	269
+社区	she qu	267
+摄影	she ying	266
+申报	shen bao	265
+身份证	shen fen zheng	264
+神经内	shen jing nei	262
+肾内	shen nei	261
+沈阳	shen yang	263
+市场	shi chang	259
+师范	shi fan	257
+十色	shi se	258
+实习	shi xi	256
+收集	shou ji	255
+数据	shu ju	253
+输血	shu xue	254
+硕士	shuo shi	252
+素素	su su	246
+太平洋	tai ping yang	242
+糖尿病	tang niao bing	238
+体检	ti jian	235
+体重	ti zhong	234
+填写	tian xie	233
+推拿	tui na	231
+外壳分会	wai ke fen hui	228
+外科治疗	wai ke zhi liao	227
+外七	wai qi	226
+外五	wai wu	229
+完成	wan cheng	225
+万方	wan fang	224
+网络	wang luo	222
+网易	wang yi	223
+卫生	wei sheng	217
+卫生厅	wei sheng ting	216
+韦铁民	wei tie min	215
+危险	wei xian	214
+卫校	wei xiao	213
+微笑	wei xiao	212
+委员会	wei yuan hui	211
+温州	wen zhou	210
+系统	xi tong	208
+厦门	xia men	207
+项目	xiang mu	199
+小儿	xiao er	198
+消化	xiao hua	197
+协和	xie he	193
+心电图	xin dian tu	191
+新进展	xin jin zhan	187
+心脑血管	xin nao xue guan	186
+心内	xin nei	185
+信息	xin xi	190
+心血管	xin xue guan	189
+心脏	xin zang	188
+姓名	xing ming	181
+形式	xing shi	182
+胸外	xiong wai	180
+徐民	xu min	179
+学分会	xue fen hui	173
+学历	xue li	168
+学术	xue shu	177
+学术会议	xue shu hui yi	176
+学术讲座	xue shu jiang zuo	175
+学术论坛	xue shu lun tan	174
+学校	xue xiao	172
+血压	xue ya	171
+血液	xue ye	170
+学院	xue yuan	169
+亚洲	ya zhou	166
+研究	yan jiu	162
+眼科	yan ke	161
+演示	yan shi	165
+研讨会	yan tao hui	164
+研修班	yan xiu ban	163
+央视	yang shi	160
+药剂	yao ji	156
+药学	yao xue	157
+医科大学	yi ke da xue	143
+医疗	yi liao	142
+以上	yi shang	153
+医师	yi shi	152
+医务人员	yi wu ren yuan	151
+医学	yi xue	150
+医学会	yi xue hui	147
+医学院	yi xue yuan	149
+医学杂志	yi xue za zhi	148
+医用设备	yi yong she bei	146
+医院	yi yuan	145
+抑制剂	yi zhi ji	144
+因素	yin su	141
+应届	ying jie	135
+影响	ying xiang	138
+影协	ying xie	137
+营养	ying yang	136
+咏冬	yong dong	131
+用工	yong gong	130
+用人	yong ren	132
+优秀	you xiu	129
+预测	yu ce	127
+院长	yuan zhang	125
+月度	yue du	123
+云南	yun nan	122
+杂志	za zhi	121
+在线	zai xian	120
+浙江	zhe jiang	93
+浙江省	zhe jiang sheng	92
+浙江卫生信息	zhe jiang wei sheng xin xi	91
+诊断	zhen duan	84
+针灸	zhen jiu	83
+正高	zheng gao	82
+职称	zhi cheng	78
+指导	zhi dao	75
+职工	zhi gong	74
+治疗	zhi liao	72
+知识	zhi shi	77
+指数	zhi shu	76
+职业	zhi ye	73
+中国	zhong guo	66
+中华	zhong hua	65
+中华医学会	zhong hua yi xue hui	64
+中级	zhong ji	63
+肿瘤	zhong liu	61
+肿内	zhong nei	60
+中心医院	zhong xin yi yuan	70
+中药方	zhong yao fang	69
+中医	zhong yi	68
+中医药网	zhong yi yao wang	67
+中专	zhong zhuan	62
+主办	zhu ban	59
+主料	zhu liao	53
+主任医师	zhu ren yi shi	58
+主题	zhu ti	57
+朱雅非	zhu ya fei	56
+住院	zhu yuan	55
+主治医师	zhu zhi yi shi	54
+专科	zhuan ke	50
+专科学校	zhuan ke xue xiao	49
+专业技术	zhuan ye ji shu	51
+专业人员	zhuan ye ren yuan	52
+自然	zi ran	47
+自然科学	zi ran ke xue	46
+总数	zong shu	45

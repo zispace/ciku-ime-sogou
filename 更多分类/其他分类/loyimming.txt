@@ -1,0 +1,197 @@
+# 词库名称: loyimming
+# 词库分类: 其他
+# 词库描述: 考试专用
+# 词条样例: 海八东路、海八西路、南九路、海五路、海三路
+# 解析词数: 190
+# 解析异常: 0
+
+北村公路	bei cun gong lu	75
+北海大道	bei hai da dao	47
+北海路	bei hai lu	80
+北湖二路	bei hu er lu	153
+北环东路	bei huan dong lu	85
+博爱中路	bo ai zhong lu	104
+渤海路	bo hai lu	77
+长堤路	chang di lu	112
+长青路	chang qing lu	71
+朝安路	chao an lu	114
+朝乐路	chao le lu	111
+朝阳路	chao yang lu	56
+城西路	cheng xi lu	32
+城中路	cheng zhong lu	149
+大正路	da zheng lu	144
+丹桂路	dan gui lu	17
+登山大道	deng shan da dao	115
+电站路	dian zhan lu	148
+丁字路	ding zi lu	36
+东风工业大道	dong feng gong ye da dao	21
+东湖路	dong hu lu	79
+东宁大街	dong ning da jie	45
+杜鹃路	du juan lu	82
+凤山东路	feng shan dong lu	1
+凤山西路	feng shan xi lu	3
+凤山中路	feng shan zhong lu	2
+佛罗路	fo luo lu	156
+佛平路	fo ping lu	168
+府前路	fu qian lu	151
+甘桥路	gan qiao lu	150
+港口路	gang kou lu	158
+工业大道	gong ye da dao	94
+观光路	guan guang lu	7
+广佛公路	guang fo gong lu	89
+广州西环高速	guang zhou xi huan gao su	91
+桂丹路	gui dan lu	155
+桂澜路	gui lan lu	169
+桂畔路	gui pan lu	20
+海八东路	hai ba dong lu	189
+海八西路	hai ba xi lu	188
+海八中路	hai ba zhong lu	190
+海傍北路	hai bang bei lu	67
+海二路	hai er lu	172
+海辉路	hai hui lu	170
+海六路	hai liu lu	176
+海七路	hai qi lu	177
+海三路	hai san lu	173
+海四路	hai si lu	174
+海五路	hai wu lu	175
+海一路	hai yi lu	171
+河村大道	he cun da dao	52
+河东中心路	he dong zhong xin lu	61
+和桂路	he gui lu	18
+洪湖路	hong hu lu	74
+洪圣村路	hong sheng cun lu	131
+宏威路	hong wei lu	87
+红星路	hong xing lu	106
+红星一路	hong xing yi lu	105
+环城路	huan cheng lu	4
+环山大道	huan shan da dao	117
+环市北路	huan shi bei lu	10
+环市西路	huan shi xi lu	9
+环镇北路	huan zhen bei lu	63
+环镇路	huan zhen lu	70
+环镇南路	huan zhen nan lu	72
+黄海路	huang hai lu	81
+辉海路	hui hai lu	84
+建设路	jian she lu	8
+建设西路	jian she xi lu	34
+建设中路	jian she zhong lu	33
+建文南路	jian wen nan lu	25
+建文中路	jian wen zhong lu	24
+建中路	jian zhong lu	145
+江滨二路	jiang bin er lu	127
+江滨路	jiang bin lu	128
+江南路	jiang nan lu	97
+江浦西路	jiang pu xi lu	116
+教育路	jiao yu lu	133
+解放路	jie fang lu	46
+金城路	jin cheng lu	28
+金沙大道	jin sha da dao	126
+锦岩路	jin yan lu	6
+九江大道	jiu jiang da dao	146
+旧伦羊路	jiu lun yang lu	48
+旧云良路	jiu yun liang lu	19
+康乐路	kang le lu	62
+科技大道东	ke ji da dao dong	101
+科普中路	ke pu zhong lu	103
+里水大道	li shui da dao	58
+里水工业大道	li shui gong ye da dao	53
+联窖大道	lian jiao da dao	100
+龙达路	long da lu	92
+龙升北路	long sheng bei lu	26
+伦常路	lun chang lu	50
+伦大路	lun da lu	37
+伦宣路	lun xuan lu	38
+罗穆路	luo mu lu	102
+洛浦路	luo pu lu	143
+绿景路	lv jing lu	44
+民富路	min fu lu	96
+民强路	min qiang lu	110
+民强中路	min qiang zhong lu	124
+明达路	ming da lu	142
+南八路	nan ba lu	179
+南港路	nan gang lu	159
+南桂东路	nan gui dong lu	167
+南桂西路	nan gui xi lu	166
+南海大道北	nan hai da dao bei	187
+南海大道南	nan hai da dao nan	185
+南海大道中	nan hai da dao zhong	186
+南海路	nan hai lu	88
+南湖路	nan hu lu	90
+南湖一路	nan hu yi lu	154
+南九路	nan jiu lu	178
+南六路	nan liu lu	181
+南七路	nan qi lu	180
+南四路	nan si lu	183
+南五路	nan wu lu	182
+南兴六路	nan xing liu lu	161
+南一路	nan yi lu	184
+南苑路	nan yuan lu	35
+培教路	pei jiao lu	39
+鄱阳路	po yang lu	86
+奇腾路	qi teng lu	140
+歧西路	qi xi lu	83
+樵高公路	qiao gao gong lu	118
+樵高路	qiao gao lu	119
+樵华大道	qiao hua da dao	125
+樵江路	qiao jiang lu	147
+樵金公路	qiao jin gong lu	120
+轻纺大道	qing fang da dao	121
+人民路	ren min lu	141
+荣阳北路	rong yang bei lu	69
+荣阳路	rong yang lu	41
+儒林东路	ru lin dong lu	138
+儒林路	ru lin lu	139
+儒林西路	ru lin xi lu	137
+上西大道	shang xi da dao	132
+狮城路	shi cheng lu	109
+书院路	shu yuan lu	27
+松安路	song an lu	40
+穗盐路	sui yan lu	60
+太平东路	tai ping dong lu	136
+太平西路	tai ping xi lu	135
+泰山路	tai shan lu	157
+体育路	ti yu lu	99
+文魁东路	wen kui dong lu	68
+文明路	wen ming lu	113
+文兴路	wen xing lu	65
+西湖路	xi hu lu	78
+西宁大街	xi ning da jie	64
+西圣路	xi sheng lu	134
+夏塘路	xia tang lu	54
+新城大道	xin cheng da dao	93
+新堤东路	xin di dong lu	129
+新堤西路	xin di xi lu	130
+新二路	xin er lu	164
+新丰路	xin feng lu	42
+新桂北路	xin gui bei lu	11
+新湖一路	xin hu yi lu	152
+新基二路	xin ji er lu	13
+新基路	xin ji lu	15
+新基三路	xin ji san lu	12
+新基一路	xin ji yi lu	14
+新伦羊路	xin lun yang lu	49
+新宁路	xin ning lu	5
+新三路	xin san lu	163
+新四路	xin si lu	162
+新兴路	xin xing lu	57
+新一路	xin yi lu	165
+盐步大道	yan bu da dao	59
+盐步直街	yan bu zhi jie	66
+沿江北路	yan jiang bei lu	22
+沿江西路	yan jiang xi lu	55
+沿江中路	yan jiang zhong lu	23
+银城路	yin cheng lu	31
+迎宾路	ying bin lu	122
+永安路	yong an lu	160
+永泰路	yong tai lu	51
+圆东路	yuan dong lu	98
+云桂路	yun gui lu	16
+运通路	yun tong lu	123
+占地路	zhan di lu	43
+振兴路	zhen xing lu	95
+政和北路	zheng he bei lu	30
+政和中路	zheng he zhong lu	29
+政仁路	zheng ren lu	108
+政通中路	zheng tong zhong lu	107
+中北路	zhong bei lu	73
+中南路	zhong nan lu	76

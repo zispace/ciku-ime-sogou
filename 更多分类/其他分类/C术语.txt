@@ -1,0 +1,162 @@
+# 词库名称: C术语
+# 词库分类: 其他
+# 词库描述: 12341324
+# 词条样例: 三类、传输层、应用层、六类、负载
+# 解析词数: 155
+# 解析异常: 0
+
+半双工	ban shuang gong	53
+报头	bao tou	61
+报文	bao wen	129
+本地优先级	ben di you xian ji	99
+比特	bi te	133
+边界	bian jie	75
+标签	biao qian	3
+表示层	biao shi ceng	141
+超文本传送协议	chao wen ben chuan song xie yi	30
+超五类	chao wu lei	152
+重发布	chong fa bu	114
+重分发	chong fen fa	113
+传输层	chuan shu ceng	140
+闯入	chuang ru	41
+次末节	ci mo jie	121
+带宽	dai kuan	128
+单播	dan bo	31
+等价负载均衡	deng jia fu zai jun heng	108
+地址	di zhi	87
+地址族	di zhi zu	119
+点到点	dian dao dian	83
+电信	dian xin	9
+度量值	du liang zhi	111
+对等体	dui deng ti	84
+多路访问	duo lu fang wen	82
+多跳	duo tiao	85
+泛洪	fan hong	35
+反掩码	fan yan ma	65
+访问控制列表	fang wen kong zhi lie biao	52
+非等价负载均衡	fei deng jia fu zai jun heng	107
+非骨干	fei gu gan	79
+非广播多路访问	fei guang bo duo lu fang wen	100
+分布层	fen bu ceng	76
+封装	feng zhuang	137
+服务提供商	fu wu ti gong shang	45
+负载	fu zai	138
+负载均衡	fu zai jun heng	109
+公认必遵	gong ren bi zun	94
+公认自决	gong ren zi jue	95
+骨干	gu gan	80
+管理距离	guan li ju li	112
+管制	guan zhi	104
+广播	guang bo	34
+光纤	guang xian	25
+广域网	guang yu wang	18
+过滤	guo lv	68
+核心层	he xin ceng	78
+后继	hou ji	105
+华为	hua wei	15
+环回口	huan hui kou	2
+会话层	hui hua ceng	142
+汇聚层	hui ju ceng	77
+集成商	ji cheng shang	43
+集成整形	ji cheng zheng xing	101
+计费	ji fei	147
+即时更新	ji shi geng xin	115
+集线器	ji xian qi	56
+交换机	jiao huan ji	73
+校验和	jiao yan he	26
+解封装	jie feng zhuang	136
+接入层	jie ru ceng	74
+拒绝服务	ju jue fu wu	38
+局域网	ju yu wang	19
+开销	kai xiao	127
+客户	ke hu	42
+可靠性	ke kao xing	125
+可行后继	ke xing hou ji	106
+快速以太网	kuai su yi tai wang	22
+扩展团体	kuo zhan tuan ti	89
+扩展团体属性	kuo zhan tuan ti shu xing	88
+联合通信	lian he tong xin	7
+链路	lian lu	131
+联通	lian tong	10
+邻接表	lin jie biao	118
+令牌环	ling pai huan	69
+浏览器	liu lan qi	27
+六类	liu lei	151
+流量整形	liu liang zheng xing	102
+路由器	lu you qi	81
+路由协议	lu you xie yi	67
+路由选择协议	lu you xuan ze xie yi	63
+密文	mi wen	46
+面向连接	mian xiang lian jie	135
+明文	ming wen	47
+末节	mo jie	122
+默认路由	mo ren lu you	39
+内部网关协议	nei bu wang guan xie yi	36
+桥接	qiao jie	28
+全双工	quan shuang gong	54
+缺省路由	que sheng lu you	40
+任播	ren bo	33
+任选不可传递	ren xuan bu ke chuan di	92
+任选可传递	ren xuan ke chuan di	93
+锐捷	rui jie	13
+三层交换机	san ceng jiao huan ji	20
+三类	san lei	155
+身份验证	shen fen yan zheng	149
+生成树	sheng cheng shu	62
+适配器	shi pei qi	50
+授权	shou quan	148
+数据包	shu ju bao	130
+数据链路层	shu ju lian lu ceng	144
+双工方式	shuang gong fang shi	55
+双绞线	shuang jiao xian	24
+水平分割	shui ping fen ge	116
+思科	si ke	16
+四类	si lei	154
+跳数	tiao shu	110
+同步	tong bu	98
+团体	tuan ti	90
+团体属性	tuan ti shu xing	91
+外部网关协议	wai bu wang guan xie yi	37
+外层标签	wai ceng biao qian	4
+完全次末节	wan quan ci mo jie	123
+完全末节	wan quan mo jie	124
+网段	wang duan	150
+网络安全	wang luo an quan	146
+网络层	wang luo ceng	143
+网络设备	wang luo she bei	72
+网络拓扑	wang luo tuo pu	5
+网桥	wang qiao	29
+网通	wang tong	8
+五类	wu lei	153
+无类	wu lei	49
+物理层	wu li ceng	145
+无连接	wu lian jie	134
+下一跳	xia yi tiao	1
+星型总线	xing xing zong xian	21
+虚链接	xu lian jie	58
+虚拟局域网	xu ni ju yu wang	6
+延迟	yan chi	126
+以太网	yi tai wang	23
+以太网交换机	yi tai wang jiao huan ji	57
+映射	ying she	86
+应用层	ying yong ceng	139
+拥塞控制	yong se kong zhi	70
+有类	you lei	48
+优先级	you xian ji	117
+语音	yu yin	132
+运营商	yun ying shang	44
+瞻博	zhan bo	14
+帐号	zhang hao	51
+帧头	zhen tou	60
+帧尾	zhen wei	59
+帧中继	zhen zhong ji	71
+整形	zheng xing	103
+终端	zhong duan	96
+中国移动	zhong guo yi dong	11
+中间系统	zhong jian xi tong	97
+中兴	zhong xing	12
+子接口	zi jie kou	120
+自适应	zi shi ying	17
+子网掩码	zi wang yan ma	66
+自治域系统	zi zhi yu xi tong	64
+组播	zu bo	32

@@ -1,0 +1,136 @@
+# 词库名称: 铁路公安专业词库
+# 词库分类: 其他
+# 词库描述: 我是一名服务于西部边陲、南疆铁路线上的人民警察，从事文秘工作。为方便自己和同行使用，本人特意建立该词库，并长期进行完善。我将从南疆铁路开始，一步步完善属于我们铁路警察自己的搜狗词库。
+# 词条样例: 南疆线、吐库二线、阿图什、西格尔、柯坪、帕满
+# 解析词数: 129
+# 解析异常: 0
+
+阿克苏	a ke su	113
+阿拉沟	a la gou	69
+阿图什	a tu shi	122
+艾支线	ai zhi xian	126
+巴楚	ba chu	118
+八棵树	ba ke shu	86
+巴仑台	ba lun tai	80
+八盘磨	ba pan mo	121
+拔闸瓦钎	ba zha wa qian	47
+摆放	bai fang	46
+摆放道砟	bai fang dao zha	43
+摆放障碍	bai fang zhang ai	44
+北富铁路	bei fu tie lu	16
+北富线	bei fu xian	15
+北疆铁路	bei jiang tie lu	25
+北疆线	bei jiang xian	24
+策达雅	ce da ya	97
+拆盗	chai dao	42
+拆盗铁路器材	chai dao tie lu qi cai	41
+拆盗线路设施	chai dao xian lu she shi	40
+大台	da tai	81
+大西沟	da xi gou	82
+德代沟	de dai gou	71
+德文托盖	de wen tuo gai	72
+俄霍布拉克	e huo bu la ke	3
+二八台	er ba tai	101
+格库铁路	ge ku tie lu	8
+格库线	ge ku xian	7
+关闭折角塞门	guan bi zhe jiao sai men	50
+国光	guo guang	68
+哈尔格	ha er ge	75
+哈临铁路	ha lin tie lu	28
+哈临线	ha lin xian	27
+哈让古	ha rang gu	79
+和静	he jing	85
+红岭	hong ling	62
+红岭线	hong ling xian	127
+红山渠	hong shan qu	59
+机动车抢越道口	ji dong che qiang yue dao kou	33
+既有线	ji you xian	125
+金银川	jin yin chuan	115
+精伊霍	jing yi huo	29
+喀尔干特	ka er gan te	65
+喀和铁路	ka he tie lu	12
+喀和线	ka he xian	11
+卡拉玉儿衮	ka la yu er gun	111
+喀什	ka shi	123
+柯坪	ke ping	116
+库阿复线	ku a fu xian	13
+库北	ku bei	92
+库车	ku che	104
+库俄铁路	ku e tie lu	6
+库俄线	ku e xian	5
+库尔勒	ku er le	91
+库格铁路	ku ge tie lu	10
+库格线	ku ge xian	9
+库林阿曼	ku lin a man	70
+库鲁克	ku lu ke	95
+奎北铁路	kui bei tie lu	18
+奎北线	kui bei xian	17
+奎先隧道	kui xian sui dao	2
+临河	lin he	26
+龙盘	long pan	57
+路外伤亡	lu wai shang wang	31
+轮台	lun tai	100
+煤专线	mei zhuan xian	4
+莫嘎图	mo ga tu	84
+南疆铁路	nan jiang tie lu	14
+南疆线	nan jiang xian	129
+帕满	pa man	112
+三角地	san jiao di	114
+上星光	shang xing guang	77
+牲畜挡道	sheng chu dang dao	38
+牲畜侵线	sheng chu qin xian	39
+牲畜转场	sheng chu zhuan chang	37
+胜利桥	sheng li qiao	76
+塔拉克	ta la ke	99
+塔什店	ta shen dian	90
+特尔塔克	te er ta ke	107
+提拉车钩	ti la che gou	49
+天桥南	tian qiao nan	83
+铁路交通事故	tie lu jiao tong shi gu	32
+铁泉	tie quan	58
+吐库二线	tu ku er xian	128
+吐鲁番	tu lu fan	56
+托克逊	tuo ke xun	60
+望布	wang bu	61
+五道班	wu dao ban	119
+乌精二线	wu jing er xian	21
+乌精铁路	wu jing tie lu	23
+乌精线	wu jing xian	22
+五类案件	wu lei an jian	53
+乌斯特	wu si te	74
+乌准铁路	wu zhun tie lu	20
+乌准线	wu zhun xian	19
+西格尔	xi ge er	120
+西延线	xi yan xian	124
+夏格泽	xia ge ze	66
+下星光	xia xing guang	78
+线路案件	xian lu an jian	52
+线路治安	xian lu zhi an	54
+咸水沟	xian shui gou	109
+肖	xiao	93
+肖塔	xiao ta	94
+新和	xin he	105
+幸福滩	xing fu tan	87
+行人侵线	xing ren qin xian	35
+行人上道	xing ren shang dao	34
+星源	xing yuan	67
+牙哈	ya ha	103
+雅克拉	ya ke la	102
+焉耆	yan qi	88
+羊塔克库都克	yang ta ke ku dou ke	108
+阳霞	yang xia	98
+野云沟	ye yun gou	96
+一间房	yi jian fang	117
+依斯克苏	yi si ke su	106
+鱼儿沟	yu er gou	63
+玉儿衮	yu er gun	110
+扎和萨拉	zha he sa la	73
+闸瓦钎	zha wa qian	48
+折角塞门	zhe jiao sai men	51
+珍珠泉	zhen zhu quan	55
+置障	zhi zhang	45
+中吉乌铁路	zhong ji wu tie lu	30
+中天山隧道	zhong tian shan sui dao	1
+转场路线	zhuan chang lu xian	36
+紫泥泉	zi ni quan	89
+祖鲁木台	zu lu mu tai	64

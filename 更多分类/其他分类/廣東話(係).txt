@@ -1,0 +1,134 @@
+# 词库名称: 廣東話(係)
+# 词库分类: 其他
+# 词库描述: 佢、乜、嘅、嬲、係。。。。。。
+# 词条样例: 呢啲事、哽係、唔係、唔係啫、咁啱嘅
+# 解析词数: 127
+# 解析异常: 0
+
+嗌救命	ai jiu ming	108
+捱夜	ai ye	64
+畀面	bi mian	38
+边度	bian du	101
+搏命	bo ming	50
+擦鞋	ca xie	24
+差池	cha chi	49
+扯猫尾	che mao wei	10
+车衫	che shan	53
+黐孖筋	chi ma jin	9
+舂瘟鸡	chong wen ji	19
+仇口	chou kou	40
+出粮	chu liang	68
+大出血	da chu xie	15
+大嚿衰	da huo shuai	110
+得闲	de xian	37
+第次	di ci	97
+第日	di ri	98
+点解	dian jie	99
+跌眼镜	die yan jing	16
+掟煲	ding bao	27
+笃背脊	du bei ji	6
+屙尿	e niao	118
+返工	fan gong	72
+放飞机	fang fei ji	5
+咁好	gan hao	94
+咁啱嘅	gan yan ge	109
+咁样	gan yang	100
+搞掂	gao dian	67
+搞弯	gao wan	66
+嗰啲	ge di	115
+嗰度	ge du	102
+隔篱	ge li	28
+嘅嘢	ge ye	127
+哽係	geng xi	120
+寡佬	gua lao	91
+挂住	gua zhu	29
+鬼打鬼	gui da gui	8
+好夹	hao jia	26
+后底乸	hou di na	90
+后生女	hou sheng nv	80
+后生仔	hou sheng zai	81
+几多	ji duo	95
+基佬	ji lao	84
+夹手夹脚	jia shou jia jiao	52
+就手	jiu shou	65
+开片	kai pian	25
+看更	kan geng	58
+冚家铲	kan jia chan	125
+捞边行	lao bian hang	61
+老姑婆	lao gu po	85
+老坑	lao keng	87
+老千	lao qian	82
+老细	lao xi	83
+老嘢	lao ye	86
+老友记	lao you ji	41
+靓女	liang nv	78
+靓仔	liang zai	79
+撩是斗非	liao shi dou fei	113
+轮更	lun geng	59
+马仔	ma zai	74
+冇几何	mao ji he	36
+冇相干	mao xiang gan	35
+秘捞	mi lao	45
+咪走	mi zou	121
+乜嘢	mie ye	96
+摸门钉	mo men ding	14
+呢啲事	ne di shi	123
+呢度	ne du	103
+你哋	ni di	106
+拗交	niu jiao	124
+拍拖	pai tuo	30
+抛浪头	pao lang tou	11
+炮仗颈	pao zhang jing	7
+契弟	qi di	88
+七国咁乱	qi guo gan luan	1
+起屋	qi wu	57
+契爷	qi ye	93
+契仔	qi zi	92
+倾偈	qing ji	32
+佢哋	qu di	105
+人哋	ren di	104
+人工	ren gong	69
+人客	ren ke	43
+入嚟	ru li	111
+三姑六婆	san gu liu po	2
+三口六面	san kou liu mian	3
+臊虾	sao xia	75
+生埗	sheng bu	42
+食死猫	shi si mao	12
+事头婆	shi tou po	73
+收工	shou gong	71
+手瓜硬	shou gua ying	18
+手信	shou xin	44
+熟手	shu shou	54
+熟行	shu xing	55
+松人	song ren	47
+太子爷	tai zi ye	89
+踢晒脚	ti shai jiao	13
+托大脚	tuo da jiao	39
+揾工	wen gong	63
+揾食	wen shi	70
+我哋	wo di	122
+唔话得	wu hua de	33
+唔觉意	wu jue yi	34
+唔係	wu xi	119
+唔係啫	wu xi ze	117
+细路	xi lu	77
+细仔	xi zi	76
+眼瞓	yan fen	112
+啱心水	yan xin shui	116
+一担担	yi dan dan	20
+一镬泡	yi huo pao	22
+一镬熟	yi huo shu	21
+一脚踢	yi jiao ti	60
+一仆一碌	yi pu yi lu	4
+一身蚁	yi shen yi	23
+有嘢睇	you ye di	114
+甴曱	you yue	126
+郁动	yu dong	107
+早唞	zao dou	31
+执死鸡	zhi si ji	17
+执头执尾	zhi tou zhi wei	51
+抓车	zhua che	56
+撞板	zhuang ban	48
+走人	zou ren	46
+做嘢	zuo ye	62

@@ -1,0 +1,148 @@
+# 词库名称: 网游-南帝北丐
+# 词库分类: 其它
+# 词库描述: 更多《网游-南帝北丐》信息请浏览 http://xin.766.com/
+# 词条样例: 八荒六合、传音搜魂、慈航普度、大理区域、大漠戈壁、大宋区域
+# 解析词数: 141
+# 解析异常: 0
+
+黯然销魂掌	an ran xiao hun zhang	1
+八荒六合	ba huang lu he	141
+白眉鹰爪	bai mei ying zhao	140
+棒打双狗	bang da shuang gou	139
+渤泥岛	bo ni dao	138
+藏剑山	cang jian shan	137
+长乐帮众	chang le bang zhong	136
+长乐高手	chang le gao shou	135
+冲灵剑	chong ling jian	134
+传音搜魂	chuan yin sou hun	133
+慈航普度	ci hang pu du	132
+翠玉林	cui yu lin	131
+大理	da li	130
+大理关卡	da li guan qia	129
+大理疆域	da li jiang yu	128
+大理区域	da li qu yu	127
+大漠戈壁	da mo ge bi	126
+大宋疆域	da song jiang yu	125
+大宋区域	da song qu yu	124
+荻花宫	di hua gong	5
+独孤九剑	du gu jiu jian	123
+断魂崖	duan hun ya	122
+梵音寺	fan yin si	2
+疯魔棍法	feng mo gun fa	121
+佛法古刹	fo fa gu cha	120
+伏魔棍法	fu mo gun fa	119
+丐帮	gai bang	7
+古墓	gu mu	117
+孤注一掷	gu zhu yi zhi	118
+还施水阁	hai shi shui ge	111
+寒冰绵掌	han bing mian zhang	116
+贺兰古径	he lan gu jing	115
+护殿门庭	hu dian men ting	114
+护塔圣僧	hu ta sheng seng	113
+华山	hua shan	112
+皇陵墓口	huang ling mu kou	110
+剑门关	jian men guan	109
+剑气凌霄	jian qi ling xiao	108
+剑心湖	jian xin hu	107
+金国疆域	jin guo jiang yu	106
+金国区域	jin guo qu yu	105
+金铃银锁	jin ling yin suo	104
+金钟罩	jin zhong zhao	103
+金主城	jin zhu cheng	102
+绝情谷	jue qing gu	101
+亢龙有悔	kang long you hui	100
+狂龙山	kuang long shan	99
+琅环玉洞	lang huan yu dong	98
+两仪剑	liang yi jian	97
+辽国疆域	liao guo jiang yu	96
+烈风集	lie feng ji	95
+临安府	lin an fu	94
+凌波微步	ling bo wei bu	93
+灵鹫宫	ling jiu gong	91
+灵蛇岛	ling she dao	92
+龙门	long men	90
+龙门客栈	long men ke zhan	89
+龙泉关卡	long quan guan qia	88
+楼兰废墟	lou lan fei xu	87
+乱石冢	luan shi zhong	86
+罗汉伏虎	luo han fu hu	85
+曼陀山庄	man tuo shan zhuang	83
+满星宫	man xing gong	84
+蒙古疆域	meng gu jiang yu	82
+明教	ming jiao	81
+鸣沙山	ming sha shan	80
+南戈壁	nan ge bi	79
+南家村	nan jia cun	78
+南沙滩	nan sha tan	77
+南贤居	nan xian ju	76
+南贤山庄	nan xian shan zhuang	75
+廿四桥	nian si qiao	6
+盘木拳	pan mu quan	74
+飘渺峰	piao miao feng	73
+飘渺天山	piao miao tian shan	72
+平安客栈	ping an ke zhan	71
+破旧关隘	po jiu guan ai	70
+菩提诀	pu ti jue	69
+奇侠山庄	qi xia shan zhuang	68
+乾坤大挪移	qian kun da nuo yi	67
+驱蛇棍法	qu she gun fa	66
+三仙剑	san xian jian	65
+山庄大殿	shan zhuang da dian	64
+少林	shao lin	63
+舍利塔	she li ta	62
+神行百变	shen xing bai bian	61
+圣火令	sheng huo ling	59
+生死符	sheng si fu	60
+市集	shi ji	57
+狮子吼	shi zi hou	58
+素心剑法	su xin jian fa	56
+太行古径	tai hang gu jing	55
+桃花源	tao hua yuan	54
+逃跑和防御	tao pao he fang yu	53
+天枫十郎	tian feng shi lang	52
+天火焚身	tian huo fen shen	51
+天机石府	tian ji shi fu	50
+天龙寺	tian long si	49
+天罗地网	tian luo di wang	48
+天山折梅手	tian shan zhe mei shou	47
+吐蕃皇宫	tu fan huang gong	45
+吐蕃荒漠	tu fan huang mo	46
+吐蕃疆域	tu fan jiang yu	44
+吐蕃区域	tu fan qu yu	43
+吐蕃主城	tu fan zhu cheng	42
+万安寺	wan an si	41
+万安塔	wan an ta	40
+韦陀棍法	wei tuo gun fa	39
+无量山	wu liang shan	38
+西夏城	xi xia cheng	37
+西夏疆域	xi xia jiang yu	36
+西夏猎林	xi xia lie lin	35
+西夏区域	xi xia qu yu	34
+西夏王城	xi xia wang cheng	33
+西夏王陵	xi xia wang ling	32
+襄阳关卡	xiang yang guan qia	31
+萧峰	xiao feng	30
+小无相功	xiao wu xiang gong	29
+逍遥	xiao yao	4
+逍遥游	xiao yao you	3
+新手岛	xin shou dao	28
+新手岛区域	xin shou dao qu yu	27
+星宿海	xing xiu hai	26
+迅影残	xun ying can	25
+燕京城	yan jing cheng	24
+雁门关	yan men guan	22
+燕子坞	yan zi wu	23
+瑶池冰湖	yao chi bing hu	21
+药王庄	yao wang zhuang	20
+逸影关	yi ying guan	18
+遗址废墟	yi zhi fei xu	19
+玉蜂针	yu feng zhen	17
+玉女心经	yu nv xin jing	16
+玉融洞	yu rong dong	15
+玉虚峰	yu xu feng	14
+怨天怒目	yuan tian nu mu	13
+云中镇	yun zhong zhen	12
+针灸术	zhen jiu shu	11
+周伯通	zhou bo tong	10
+逐风扶柳	zhu feng fu liu	9
+紫霞神功	zi xia shen gong	8

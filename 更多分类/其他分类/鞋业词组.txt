@@ -1,0 +1,105 @@
+# 词库名称: 鞋业词组
+# 词库分类: 其他
+# 词库描述: 这是一个专业用语鞋业生产方面的字库、词库。
+# 词条样例: 鞋身万能、车大面里补强、车后上片、反口里压线、贴眼套补强、车舌前卫
+# 解析词数: 98
+# 解析异常: 0
+
+保底	bao di	43
+包海绵	bao hai mian	76
+车大面里补强	che da mian li bu qiang	97
+车反口里	che fan kou li	79
+车后上片	che hou shang pian	90
+车后套	che hou tao	88
+车内鞋头	che nei xie tou	53
+车舌吊带	che she diao dai	72
+车舌里标	che she li biao	60
+车舌前卫	che she qian wei	93
+车舌商标	che she shang biao	62
+车舌饰片	che she shi pian	61
+车鞋头	che xie tou	83
+车眼套	che yan tao	82
+车眼套包边	che yan tao bao bian	54
+车腰片	che yao pian	87
+冲裁	chong cai	42
+冲孔	chong kong	74
+抽包边双面胶	chou bao bian shuang mian jiao	55
+锤领口	chui ling kou	57
+单针	dan zhen	49
+定型	ding xing	63
+反口里压线	fan kou li ya xian	80
+翻鞋舌	fan xie she	69
+固定饰片	gu ding shi pian	51
+固定织带	gu ding zhi dai	91
+后跟拼缝	hou gen pin feng	95
+后套旁片	hou tao pang pian	86
+后套饰片	hou tao shi pian	89
+画帮心	hua bang xin	15
+画后下片	hua hou xia pian	16
+画护眼	hua hu yan	14
+画口门	hua kou men	13
+画领口片	hua ling kou pian	21
+画内头	hua nei tou	17
+画舌盖片上	hua she gai pian shang	10
+画舌盖片下	hua she gai pian xia	9
+画外头	hua wai tou	18
+画鞋身里	hua xie shen li	12
+画鞋身外	hua xie shen wai	11
+剪线	jian xian	65
+件资	jian zi	46
+接鞋舌	jie xie she	67
+口围反接	kou wei fan jie	58
+领口反接	ling kou fan jie	59
+铆帮心	mao bang xin	27
+铆后下片	mao hou xia pian	26
+铆护眼	mao hu yan	22
+铆口门	mao kou men	25
+铆鞋身内	mao xie shen nei	24
+铆鞋身外	mao xie shen wai	23
+跑边	pao bian	75
+喷胶	pen jiao	78
+清尾	qing wei	45
+舌缝合	she feng he	70
+舌上片	she shang pian	47
+舌饰片	she shi pian	71
+舌压线	she ya xian	68
+饰片反接	shi pian fan jie	52
+双针	shuang zhen	50
+烫前衬	tang qian chen	39
+贴帮心补强	tie bang xin bu qiang	35
+贴港宝	tie gang bao	77
+贴后套	tie hou tao	85
+贴后下片补强	tie hou xia pian bu qiang	36
+贴护眼补强	tie hu yan bu qiang	37
+贴口门补强	tie kou men bu qiang	32
+贴口围补强	tie kou wei bu qiang	56
+贴领口补强	tie ling kou bu qiang	31
+贴内头补强	tie nei tou bu qiang	38
+贴前衬	tie qian chen	30
+贴鞋身内补强	tie xie shen nei bu qiang	34
+贴鞋身外补强	tie xie shen wai bu qiang	33
+贴眼套补强	tie yan tao bu qiang	94
+头叉拼缝	tou cha pin feng	96
+洗画线	xi hua xian	66
+鞋舌万能	xie she wan neng	64
+鞋身万能	xie shen wan neng	98
+鞋头饰片	xie tou shi pian	84
+鞋头万能	xie tou wan neng	48
+薪资	xin zi	44
+削帮心	xue bang xin	7
+削后下片	xue hou xia pian	5
+削护眼	xue hu yan	4
+削口门	xue kou men	40
+削领口片	xue ling kou pian	1
+削内头	xue nei tou	6
+削舌上片	xue she shang pian	41
+削鞋身内	xue xie shen nei	3
+削鞋身外	xue xie shen wai	2
+削鞋头	xue xie tou	8
+眼套饰片	yan tao shi pian	92
+眼套修片	yan tao xiu pian	81
+腰片修边	yao pian xiu bian	73
+印鞋身里	yin xie shen li	20
+印鞋头里	yin xie tou li	19
+折内头	zhe nei tou	29
+折外头	zhe wai tou	28

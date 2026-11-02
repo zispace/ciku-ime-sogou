@@ -1,0 +1,59 @@
+# 词库名称: 建筑
+# 词库分类: 其他
+# 词库描述: 建筑专业名词，不断更新中……
+# 词条样例: 施工图、工程施工、施工管理经验、建筑工程管理条例、质量评定标准
+# 解析词数: 52
+# 解析异常: 0
+
+按效果图	an xiao guo tu	19
+板吊顶	ban diao ding	30
+编制依据	bian zhi yi ju	52
+穿线工程	chuan xian gong cheng	17
+大堂天花	da tang tian hua	4
+灯箱片	deng xiang pian	0
+地面	di mian	39
+地面地砖铺砌	di mian di zhuan pu qi	32
+电气	dian qi	38
+电气配关	dian qi pei guan	18
+阀门安装	fa men an zhuang	12
+防滑地砖	fang hua di zhuan	26
+房间吊顶	fang jian diao ding	34
+干手器	gan shou qi	23
+各层办公室	ge ceng ban gong shi	21
+工程施工	gong cheng shi gong	47
+公共走道	gong gong zou dao	6
+工期目标	gong qi mu biao	10
+花岗岩铺砌	hua gang yan pu qi	28
+环境管理体系	huan jing guan li ti xi	42
+环境污染	huan jing wu ran	36
+给排水	ji pai shui	40
+建筑工程管理条例	jian zhu gong cheng guan li tiao li	43
+建筑装饰装修	jian zhu zhuang shi zhuang xiu	41
+精装工程	jing zhuang gong cheng	20
+框架结构	kuang jia jie gou	8
+楼梯扶手	lou ti fu shou	27
+楼梯间	lou ti jian	7
+楼梯踏步	lou ti ta bu	29
+铝合金	lv he jin	31
+铝塑料	lv su liao	2
+民用建筑	min yong jian zhu	37
+内墙釉面砖	nei qiang you mian zhuan	25
+配电箱	pei dian xiang	16
+墙面装饰	qiang mian zhuang shi	33
+轻钢龙骨	qing gang long gu	3
+轻伤事故率	qing shang shi gu lv	9
+弱电配管	ruo dian pei guan	15
+上下水管	shang xia shui guan	14
+设计方案	she ji fang an	50
+施工管理经验	shi gong guan li jing yan	45
+施工图	shi gong tu	49
+水嘴	shui zui	13
+图集	tu ji	48
+卫生间隔断	wei sheng jian ge duan	24
+现场勘查资料	xian chang kan cha zi liao	44
+一层大堂	yi ceng da tang	22
+造型风格	zao xing feng ge	5
+造型天花	zao xing tian hua	1
+招标文件	zhao biao wen jian	51
+质量评定标准	zhi liang ping ding biao zhun	35
+质量体系	zhi liang ti xi	46

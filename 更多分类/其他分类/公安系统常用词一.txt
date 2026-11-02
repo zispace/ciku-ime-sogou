@@ -1,0 +1,180 @@
+# 词库名称: 公安系统常用词一
+# 词库分类: 其他
+# 词库描述: 公安系统常用词一
+# 词条样例: 干部、工作、提拔干部、公安、尝试
+# 解析词数: 173
+# 解析异常: 0
+
+爱岗敬业	ai gang jing ye	88
+安排	an pai	53
+班子	ban zi	43
+报名	bao ming	108
+本人	ben ren	109
+必须实行	bi xu shi xing	165
+表率作用	biao shuai zuo yong	45
+部分	bu fen	69
+层次	ceng ci	32
+尝试	chang shi	156
+程序	cheng xu	130
+出击	chu ji	28
+大胆	da dan	157
+搭建	da jian	73
+待遇	dai yu	49
+单位	dan wei	55
+党委	dang wei	10
+党政领导干部选拔任用工作条例	dang zheng ling dao gan bu xuan ba ren yong gong zuo tiao li	167
+调动	diao dong	96
+对他们	dui ta men	126
+对于	dui yu	144
+二是	er shi	121
+发挥	fa hui	46
+奋发向上	fen fa xiang shang	65
+分局机关	fen ju ji guan	116
+奉献	feng xian	90
+付出	fu chu	125
+副大队长	fu da dui zhang	51
+符合	fu he	113
+副科级	fu ke ji	68
+副所长	fu suo chang	52
+副主任	fu zhu ren	107
+副主任科员	fu zhu ren ke yuan	76
+干部	gan bu	170
+干成事	gan cheng shi	92
+岗位	gang wei	137
+搞活	gao huo	24
+高配	gao pei	140
+各分局	ge fen ju	57
+个人得失	ge ren de shi	47
+给出	gei chu	86
+根基	gen ji	18
+根据	gen ju	54
+公安	gong an	162
+公安队伍	gong an dui wu	160
+公安工作	gong an gong zuo	34
+公安局	gong an ju	171
+公开竞争	gong kai jing zheng	136
+工作	gong zuo	169
+鼓励	gu li	97
+关怀	guan huai	103
+规定	gui ding	4
+过去	guo qu	62
+汗水	han shui	123
+好坏	hao huai	16
+后顾之忧	hou gu zhi you	37
+基层	ji ceng	120
+基础	ji chu	17
+激活	ji huo	27
+积极性	ji ji xing	87
+坚持	jian chi	155
+奖励	jiang li	122
+教导员	jiao dao yuan	148
+解决	jie jue	39
+近两年来	jin liang nian lai	172
+进入	jin ru	134
+进行	jin xing	158
+精神	jing shen	89
+竞争上岗	jing zheng shang gang	164
+具备	ju bei	77
+局党委	ju dang wei	104
+决定着	jue ding zhe	15
+考察	kao cha	131
+考虑	kao lv	40
+考试	kao shi	133
+科员	ke yuan	106
+老民警	lao min jing	119
+两年	liang nian	142
+领导干部	ling dao gan bu	1
+领导岗位	ling dao gang wei	67
+另一方面	ling yi fang mian	127
+没有	mei you	60
+民警	min jing	110
+民主测评	min zhu ce ping	132
+拿出	na chu	138
+那些	na xie	95
+能干事	neng gan shi	93
+年龄	nian ling	115
+派出所	pai chu suo	118
+配备	pei bei	42
+配齐	pei qi	59
+平台	ping tai	71
+起着	qi zhe	13
+棋子	qi zi	26
+千条线	qian tiao xian	22
+切入点	qie ru dian	9
+全面	quan mian	29
+全盘	quan pan	25
+全身心	quan shen xin	36
+缺职	que zhi	56
+认可	ren ke	128
+任劳任怨	ren lao ren yuan	48
+任用	ren yong	112
+认真贯彻执行	ren zhen guan che zhi xing	168
+荣立	rong li	79
+入手	ru shou	8
+三等功	san deng gong	78
+三是	san shi	101
+上面	shang mian	23
+实际	shi ji	159
+市局	shi ju	117
+市局机关	shi ju ji guan	3
+使用	shi yong	146
+首先	shou xian	41
+四个优待	si ge you dai	153
+四是	si shi	75
+思想政治工作	si xiang zheng zhi gong zuo	6
+所队班子	suo dui ban zi	58
+所队长	suo dui zhang	149
+他们	ta men	145
+逃犯	tao fan	81
+特殊	te shu	161
+提拔	ti ba	147
+提拔干部	ti ba gan bu	166
+体现	ti xian	105
+条件	tiao jian	111
+同时	tong shi	31
+投入到	tou ru dao	35
+突出	tu chu	44
+突破口	tu po kou	5
+推出	tui chu	70
+网上	wang shang	82
+为了	wei le	98
+文章	wen zhang	173
+牺牲	xi sheng	91
+下面	xia mian	21
+嫌疑人	xian yi ren	85
+想干事	xiang gan shi	94
+辛勤	xin qin	124
+需要	xu yao	141
+一方面	yi fang mian	129
+一根针	yi gen zhen	19
+已经	yi jing	143
+以上	yi shang	84
+一是	yi shi	152
+一直	yi zhi	80
+因素	yin su	14
+勇挑重担	yong tiao zhong dan	63
+勇于竞争	yong yu jing zheng	64
+勇于拼搏	yong yu pin bo	66
+优待	you dai	151
+有功人员	you gong ren yuan	99
+优秀	you xiu	74
+由于	you yu	61
+原则上	yuan ze shang	2
+战线	zhan xian	30
+照顾	zhao gu	102
+针对	zhen dui	163
+政绩	zheng ji	100
+政治待遇	zheng zhi dai yu	38
+至关重要	zhi guan zhong yao	12
+职级	zhi ji	50
+直接	zhi jie	135
+职位	zhi wei	139
+只有	zhi you	20
+之中	zhi zhong	33
+周岁	zhou sui	114
+主持工作	zhu chi gong zuo	150
+抓获	zhua huo	83
+自我展示	zi wo zhan shi	72
+做到	zuo dao	154
+作为	zuo wei	7
+作用	zuo yong	11

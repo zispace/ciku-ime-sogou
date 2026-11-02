@@ -1,0 +1,242 @@
+# 词库名称: 网游-一代天骄
+# 词库分类: 其它
+# 词库描述: 更多《网游-一代天骄》信息请浏览 http://xin.766.com/
+# 词条样例: 霸下显圣、兵种、步兵鳞甲、步弓兵、仓库、产地
+# 解析词数: 235
+# 解析异常: 0
+
+暗堂	an tang	235
+靶场	ba chang	234
+霸下显圣	ba xia xian sheng	233
+白虎至尊	bai hu zhi zun	232
+暴击	bao ji	231
+狴犴显圣	bi an xian sheng	8
+兵系	bing xi	230
+兵营	bing ying	229
+兵种	bing zhong	228
+步兵钢甲	bu bing gang jia	226
+步兵鳞甲	bu bing lin jia	225
+步兵皮甲	bu bing pi jia	224
+步兵锁甲	bu bing suo jia	223
+步兵硬皮甲	bu bing ying pi jia	222
+补给	bu gei	227
+步弓兵	bu gong bing	221
+步弓兵训练	bu gong bing xun lian	220
+采石场	cai shi chang	219
+仓库	cang ku	218
+产地	chan di	217
+长戟兵	chang ji bing	212
+长戟兵训练	chang ji bing xun lian	211
+长矛兵	chang mao bing	216
+长矛兵训练	chang mao bing xun lian	215
+长枪兵	chang qiang bing	214
+长枪兵训练	chang qiang bing xun lian	213
+嘲风显圣	chao feng xian sheng	210
+城堡	cheng bao	209
+城堡时代	cheng bao shi dai	208
+城墙	cheng qiang	207
+城镇中心	cheng zhen zhong xin	206
+斥侯	chi hou	205
+斥候骑兵训练	chi hou qi bing xun lian	204
+螭吻显圣	chi wen xian sheng	1
+冲锋	chong feng	203
+重装铁骑	chong zhuang tie qi	13
+重装铁骑训练	chong zhuang tie qi xun lian	12
+初级反间谍术	chu ji fan jian die shu	202
+初级集结术	chu ji ji jie shu	201
+初级间谍术	chu ji jian die shu	200
+粗制火药粉	cu zhi huo yao fen	199
+大剑师	da jian shi	198
+大剑师训练	da jian shi xun lian	197
+大炮	da pao	196
+大型箭塔阵	da xing jian ta zhen	195
+大型拉货马车	da xing la huo ma che	194
+大型商会	da xing shang hui	193
+弹道学	dan dao xue	192
+低级军官培训	di ji jun guan pei xun	191
+地窖	di jiao	190
+帝王	di wang	189
+帝王时代	di wang shi dai	188
+伐木场	fa mu chang	187
+房屋	fang wu	186
+防御建筑	fang yu jian zhu	185
+封建	feng jian	184
+封建时代	feng jian shi dai	183
+复合材料塔身	fu he cai liao ta shen	182
+负屭显圣	fu xi xian sheng	181
+负载	fu zai	180
+钢制步兵武器	gang zhi bu bing wu qi	179
+钢制骑兵武器	gang zhi qi bing wu qi	178
+钢制枪炮	gang zhi qiang pao	177
+高级反间谍术	gao ji fan jian die shu	176
+高级集结术	gao ji ji jie shu	175
+高级间谍术	gao ji jian die shu	174
+高级军官培训	gao ji jun guan pei xun	173
+攻击	gong ji	172
+弓弩	gong nu	171
+贯穿	guan chuan	170
+黑暗	hei an	169
+黑暗时代	hei an shi dai	168
+后勤	hou qin	167
+护卫	hu wei	166
+花费	hua fei	165
+化学	hua xue	164
+黄金	huang jin	163
+火炮	huo pao	162
+火炮研究	huo pao yan jiu	161
+火枪	huo qiang	160
+火枪手	huo qiang shou	159
+火枪手训练	huo qiang shou xun lian	158
+火之神威	huo zhi shen wei	157
+几何学	ji he xue	155
+急行军	ji xing jun	156
+加固木质塔身	jia gu mu zhi ta shen	154
+剑兵	jian bing	151
+溅射	jian she	148
+剑士	jian shi	150
+剑士训练	jian shi xun lian	149
+箭塔	jian ta	153
+箭塔研究	jian ta yan jiu	152
+建筑	jian zhu	147
+将领培养	jiang ling pei yang	146
+金矿	jin kuang	145
+禁卫	jin wei	143
+金之神威	jin zhi shen wei	144
+精钢步兵武器	jing gang bu bing wu qi	140
+精钢箭头	jing gang jian tou	139
+精钢骑兵武器	jing gang qi bing wu qi	138
+精钢枪炮	jing gang qiang pao	137
+警戒塔	jing jie ta	127
+警戒塔研究	jing jie ta yan jiu	126
+劲弩兵	jing nu bing	142
+劲弩兵训练	jing nu bing xun lian	141
+精锐骆驼兵	jing rui luo tuo bing	136
+精锐骑射手	jing rui qi she shou	135
+精锐轻骑兵	jing rui qing qi bing	134
+精锐重骑	jing rui zhong qi	133
+精锐重骑训练	jing rui zhong qi xun lian	132
+精铁步兵武器	jing tie bu bing wu qi	131
+精铁骑兵武器	jing tie qi bing wu qi	130
+精铁枪炮	jing tie qiang pao	129
+精英军官培养	jing ying jun guan pei yang	128
+巨型箭塔阵	ju xing jian ta zhen	125
+巨型商会	ju xing shang hui	124
+军事指挥所	jun shi zhi hui suo	123
+科技	ke ji	122
+炼金	lian jin	120
+联盟会所	lian meng hui suo	121
+烈性火药	lie xing huo yao	119
+劣质火药	lie zhi huo yao	118
+骆驼	luo tuo	117
+骆驼兵	luo tuo bing	116
+骆驼兵训练	luo tuo bing xun lian	115
+马车	ma che	114
+马弓	ma gong	113
+马厩	ma jiu	112
+毛驴	mao lv	111
+民兵	min bing	110
+民兵训练	min bing xun lian	109
+命中	ming zhong	108
+木材	mu cai	107
+木箭头	mu jian tou	106
+木之神威	mu zhi shen wei	105
+木质塔身	mu zhi ta shen	104
+泥制塔身	ni zhi ta shen	103
+农场	nong chang	102
+弩兵	nu bing	6
+弩兵训练	nu bing xun lian	5
+弩机	nu ji	4
+弩炮	nu pao	3
+帕米拉战术	pa mi la zhan shu	101
+炮塔	pao ta	100
+炮塔研究	pao ta yan jiu	99
+蒲牢显圣	pu lao xian sheng	98
+骑兵钢甲	qi bing gang jia	97
+骑兵鳞甲	qi bing lin jia	96
+骑兵皮甲	qi bing pi jia	95
+骑兵锁甲	qi bing suo jia	94
+骑兵硬皮甲	qi bing ying pi jia	93
+骑射手	qi she shou	92
+骑射手训练	qi she shou xun lian	91
+骑士	qi shi	90
+骑士训练	qi shi xun lian	89
+器械工厂	qi xie gong chang	88
+千里马	qian li ma	87
+强化精钢枪炮	qiang hua jing gang qiang pao	85
+枪戟	qiang ji	86
+强力弓弦	qiang li gong xian	84
+青龙至尊	qing long zhi zun	83
+轻骑	qing qi	82
+轻骑兵	qing qi bing	81
+轻骑兵训练	qing qi bing xun lian	80
+囚牛显圣	qiu niu xian sheng	79
+射击孔	she ji kong	78
+射手厚皮甲	she shou hou pi jia	77
+射手鳞甲	she shou lin jia	76
+射手皮甲	she shou pi jia	75
+射手软皮甲	she shou ruan pi jia	74
+射手硬皮甲	she shou ying pi jia	73
+神龙显圣	shen long xian sheng	72
+生命	sheng ming	71
+市场	shi chang	65
+时代	shi dai	68
+石头	shi tou	70
+食物	shi wu	67
+实心火药	shi xin huo yao	66
+石制塔身	shi zhi ta shen	69
+手推独轮车	shou tui du lun che	64
+守卫塔	shou wei ta	63
+守卫塔研究	shou wei ta yan jiu	62
+水之神威	shui zhi shen wei	61
+四象至尊	si xiang zhi zun	60
+速度	su du	59
+狻猊显圣	suan ni xian sheng	7
+特技	te ji	58
+藤甲兵	teng jia bing	57
+藤甲兵训练	teng jia bing xun lian	56
+铁匠铺	tie jiang pu	55
+铁质步兵武器	tie zhi bu bing wu qi	53
+铁质箭头	tie zhi jian tou	52
+铁制骑兵武器	tie zhi qi bing wu qi	54
+通商地图	tong shang di tu	51
+铜质步兵武器	tong zhi bu bing wu qi	48
+铜质箭头	tong zhi jian tou	47
+铜制箭头	tong zhi jian tou	50
+铜制骑兵武器	tong zhi qi bing wu qi	49
+投石	tou shi	46
+投石车	tou shi che	45
+投石机	tou shi ji	44
+土之神威	tu zhi shen wei	43
+校场	xiao chang	39
+消耗统帅值	xiao hao tong shuai zhi	42
+小型箭塔阵	xiao xing jian ta zhen	41
+小型商会	xiao xing shang hui	40
+玄武至尊	xuan wu zhi zun	38
+学院	xue yuan	37
+驯马术	xun ma shu	36
+睚毗显圣	ya pi xian sheng	2
+营建处	ying jian chu	35
+运载	yun zai	34
+战矛	zhan mao	33
+战矛兵	zhan mao bing	32
+战矛兵训练	zhan mao bing xun lian	31
+指环	zhi huan	30
+掷矛战士	zhi mao zhan shi	29
+掷矛战士训练	zhi mao zhan shi xun lian	28
+致密火药	zhi mi huo yao	27
+中级反间谍术	zhong ji fan jian die shu	26
+中级集结术	zhong ji ji jie shu	25
+中级间谍书	zhong ji jian die shu	24
+中级间谍术	zhong ji jian die shu	23
+中级军官培训	zhong ji jun guan pei xun	22
+重剑武士	zhong jian wu shi	18
+重剑武士训练	zhong jian wu shi xun lian	17
+重骑	zhong qi	16
+中型箭塔阵	zhong xing jian ta zhen	21
+重型弩炮	zhong xing nu pao	14
+中型商会	zhong xing shang hui	20
+重型投石车	zhong xing tou shi che	15
+中型投石车	zhong xing tou shi che	19
+朱雀至尊	zhu que zhi zun	11
+铸铁枪炮	zhu tie qiang pao	10
+资源需求	zi yuan xu qiu	9

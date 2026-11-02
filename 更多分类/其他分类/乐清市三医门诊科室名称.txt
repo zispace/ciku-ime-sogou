@@ -1,0 +1,61 @@
+# 词库名称: 乐清市三医门诊科室名称
+# 词库分类: 其他
+# 词库描述: 医院门诊科室名称
+# 词条样例: 康复科、中西医内科、肠道门诊、内科专家门诊、精神科门诊
+# 解析词数: 54
+# 解析异常: 0
+
+病理切片室	bing li qie pian shi	10
+病理涂片室	bing li tu pian shi	9
+产科门诊	chan ke men zhen	1
+肠道门诊	chang dao men zhen	50
+肠镜室	chang jing shi	12
+超声室超室	chao sheng shi chao shi	19
+超声室脑超室	chao sheng shi nao chao shi	18
+动态心电图室	dong tai xin dian tu shi	16
+耳鼻喉科门诊	er bi hou ke men zhen	34
+儿科急诊	er ke ji zhen	32
+儿科门诊	er ke men zhen	33
+发热呼吸道门诊	fa re hu xi dao men zhen	52
+方便门诊	fang bian men zhen	36
+妇科门诊	fu ke men zhen	3
+妇科专家门诊	fu ke zhuan jia men zhen	2
+肝炎门诊	gan yan men zhen	51
+高血压门诊	gao xue ya men zhen	47
+化验室	hua yan shi	8
+急诊骨科	ji zhen gu ke	29
+急诊内科	ji zhen nei ke	31
+急诊手外科	ji zhen shou wai ke	28
+急诊外科	ji zhen wai ke	30
+精神科门诊	jing shen ke men zhen	38
+康复科	kang fu ke	54
+老年病门诊	lao nian bing men zhen	46
+门诊换药室	men zhen huan yao shi	26
+门诊手术室	men zhen shou shu shi	27
+门诊西药房	men zhen xi yao fang	23
+门诊中药房	men zhen zhong yao fang	24
+门诊注射室	men zhen zhu she shi	25
+泌尿外科门诊	mi niao wai ke men zhen	41
+免疫化验	mian yi hua yan	5
+脑电图室	nao dian tu shi	15
+内镜室	nei jing shi	14
+内科门诊	nei ke men zhen	49
+内科专家门诊	nei ke zhuan jia men zhen	44
+气管镜室	qi guan jing shi	11
+肾内科	shen nei ke	45
+生化化验	sheng hua hua yan	6
+糖尿病门诊	tang niao bing men zhen	48
+疼痛门诊	teng tong men zhen	37
+外科门诊	wai ke men zhen	42
+外科专家门诊	wai ke zhuan jia men zhen	43
+胃镜室	wei jing shi	13
+细菌培养室	xi jun pei yang shi	4
+心电图室	xin dian tu shi	17
+心理咨询门诊	xin li zi xun men zhen	39
+眼科门诊	yan ke men zhen	35
+一般化验	yi ban hua yan	7
+影像科室	ying xiang ke shi	20
+肿瘤科门诊	zhong liu ke men zhen	40
+中西医内科	zhong xi yi nei ke	53
+中医门诊	zhong yi men zhen	22
+中医伤科	zhong yi shang ke	21

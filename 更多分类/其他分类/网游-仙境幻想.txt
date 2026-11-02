@@ -1,0 +1,148 @@
+# 词库名称: 网游-仙境幻想
+# 词库分类: 其它
+# 词库描述: 《仙境幻想》是由昆仑在线开发的一款以冒险、魔法、失落文明构建的大型魔幻题材2D角色扮演类即时战斗游戏。 更多《仙境幻想》信息请浏览 http://xin.766.com/
+# 词条样例: 被动技能、冰冻、初级治疗药剂、次级治疗药剂、大地腰带、法老的面具
+# 解析词数: 141
+# 解析异常: 0
+
+安全帽	an quan mao	141
+爆击	bao ji	140
+被动技能	bei dong ji neng	139
+冰冻	bing dong	138
+冰咆哮	bing pao xiao	137
+冰雪战甲	bing xue zhan jia	136
+彩虹披肩	cai hong pi jian	135
+初级治疗药剂	chu ji zhi liao yao ji	134
+次级恢复药剂	ci ji hui fu yao ji	133
+次级治疗药剂	ci ji zhi liao yao ji	132
+大地腰带	da di yao dai	131
+大虾套餐	da xia tao can	130
+毒箭	du jian	129
+毒蛇之灵束腰	du she zhi ling shu yao	128
+毒蝎皮靴	du xie pi xue	127
+多重箭	duo chong jian	126
+恶魔之靴	e mo zhi xue	125
+法老的面具	fa lao de mian ju	124
+法师	fa shi	123
+法杖武器	fa zhang wu qi	122
+梵帝大陆	fan di da lu	2
+菲斯沙漠	fei si sha mo	121
+辅助技能	fu zhu ji neng	120
+割裂	ge lie	119
+弓箭手	gong jian shou	118
+弓箭武器	gong jian wu qi	117
+果酱面包	guo jiang mian bao	116
+哈尼斯长弓	ha ni si chang gong	115
+哈尼斯法杖	ha ni si fa zhang	114
+哈尼斯弯刀	ha ni si wan dao	113
+海盗战靴	hai dao zhan xue	112
+海洋护手	hai yang hu shou	111
+黑色头盔	hei se tou kui	110
+护盾弯弓	hu dun wan gong	109
+唤醒	huan xing	108
+回避	hui bi	107
+会心一击	hui xin yi ji	106
+火墙	huo qiang	105
+火球	huo qiu	104
+火焰之晶项链	huo yan zhi jing xiang lian	103
+继承指环	ji cheng zhi huan	99
+基础属性	ji chu shu xing	101
+击退箭	ji tui jian	102
+极效治疗药剂	ji xiao zhi liao yao ji	100
+剑气击	jian qi ji	96
+坚强体质	jian qiang ti zhi	98
+简易短弓	jian yi duan gong	97
+绛红手套	jiang hong shou tao	3
+戒指	jie zhi	95
+静止陷阱	jing zhi xian jing	92
+精准	jing zhun	94
+精准之弓	jing zhun zhi gong	93
+菌菇套餐	jun gu tao can	91
+狂暴	kuang bao	90
+盔甲	kui jia	89
+傀儡铠甲	kui lei kai jia	88
+莱茵大陆	lai yin da lu	87
+蓝晶法杖	lan jing fa zhang	86
+雷电	lei dian	85
+雷电头盔	lei dian tou kui	84
+连射箭	lian she jian	83
+猎杀者	lie sha zhe	81
+烈焰之魂披肩	lie yan zhi hun pi jian	82
+龙心项链	long xin xiang lian	80
+梦幻之空项链	meng huan zhi kong xiang lian	79
+秘银长剑	mi yin chang jian	78
+命中	ming zhong	77
+魔法盾	mo fa dun	73
+魔法飞弹	mo fa fei dan	72
+魔法能量	mo fa neng liang	71
+魔晄板斧	mo huang ban fu	76
+魔晄长弓	mo huang chang gong	75
+魔晄法杖	mo huang fa zhang	74
+木乃伊裹手	mu nai yi guo shou	70
+木偶手套	mu ou shou tao	69
+纳加小蛮腰	na jia xiao man yao	68
+帕迪亚束腰	pa di ya shu yao	67
+披风	pi feng	66
+普鲁姆披风	pu lu mu pi feng	65
+奇异的凉鞋	qi yi de liang xie	64
+强效恢复药剂	qiang xiao hui fu yao ji	63
+强效治疗药剂	qiang xiao zhi liao yao ji	62
+容情披风	rong qing pi feng	60
+熔岩指环	rong yan zhi huan	61
+三连射	san lian she	59
+森林法杖	sen lin fa zhang	58
+沙漠弯刀	sha mo wan dao	57
+珊瑚腰带	shan hu yao dai	56
+闪金之戒	shan jin zhi jie	55
+射手暴击	she shou bao ji	53
+蛇蝎外衣	she xie wai yi	54
+什锦果汁	shi jin guo zhi	52
+试炼护手	shi lian hu shou	51
+试炼头巾	shi lian tou jin	50
+试炼项圈	shi lian xiang quan	49
+试炼之剑	shi lian zhi jian	48
+试炼之戒	shi lian zhi jie	47
+手套	shou tao	46
+水晶吊坠	shui jing diao zhui	45
+水晶之护	shui jing zhi hu	44
+甜蜜之戒	tian mi zhi jie	43
+跳跃击	tiao yue ji	42
+铁臂长弓	tie bi chang gong	41
+头盔	tou kui	40
+王者长靴	wang zhe chang xue	39
+武器	wu qi	36
+巫师之杖	wu shi zhi zhang	38
+巫术披肩	wu shu pi jian	37
+先王的护手	xian wang de hu shou	35
+项链	xiang lian	34
+邪能戒指	xie neng jie zhi	33
+新兵长剑	xin bing chang jian	32
+新手披风	xin shou pi feng	31
+新手外衣	xin shou wai yi	30
+新手腰带	xin shou yao dai	29
+新手之靴	xin shou zhi xue	28
+心之项链	xin zhi xiang lian	27
+腥红法杖	xing hong fa zhang	26
+需求等级	xu qiu deng ji	25
+需求职业	xu qiu zhi ye	24
+学徒木杖	xue tu mu zhang	22
+鳕鱼套餐	xue yu tao can	1
+靴子	xue zi	23
+巡逻者长靴	xun luo zhe chang xue	21
+腰带	yao dai	20
+野性咆哮头盔	ye xing pao xiao tou kui	19
+夜行衣	ye xing yi	18
+衣服	yi fu	17
+硬皮手套	ying pi shou tao	15
+硬皮外衣	ying pi wai yi	14
+营养套餐	ying yang tao can	16
+勇士长剑	yong shi chang jian	13
+幽魂胸甲	you hun xiong jia	12
+鱼人誓言之戒	yu ren shi yan zhi jie	11
+战斗魔法药剂	zhan dou mo fa yao ji	10
+战士	zhan shi	9
+章鱼腰带	zhang yu yao dai	8
+治疗药剂	zhi liao yao ji	7
+重击	zhong ji	6
+装备位置	zhuang bei wei zhi	5
+自然之力头盔	zi ran zhi li tou kui	4

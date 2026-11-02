@@ -1,0 +1,60 @@
+# 词库名称: 制冷学词库
+# 词库分类: 其他
+# 词库描述: 与专业有关的词库
+# 词条样例: 冷凝器、活塞式压缩机、涡旋式压缩机、非共沸、冷库
+# 解析词数: 53
+# 解析异常: 0
+
+氨制冷剂	an zhi leng ji	32
+安装座	an zhuang zuo	2
+不锈钢板	bu xiu gang ban	24
+抽芯螺钉	chou xin luo ding	11
+低温	di wen	36
+端板	duan ban	8
+非共沸	fei gong fei	40
+风机盘管加新风系统	feng ji pan guan jia xin feng xi tong	30
+封头	feng tou	9
+氟利昂	fu li ang	31
+负压	fu ya	1
+格栅	ge shan	39
+共沸	gong fei	41
+换热器	huan re qi	49
+回风口	hui feng kou	38
+汇集管	hui ji guan	14
+活塞式压缩机	huo sai shi ya suo ji	46
+减震器	jian zhen qi	3
+节流阀	jie liu fa	48
+进气管	jin qi guan	13
+肋片	lei pian	26
+冷库	leng ku	35
+冷凝器	leng ning qi	52
+冷凝压力	leng ning ya li	7
+离心泵	li xin beng	21
+离心风机	li xin feng ji	28
+螺杆式压缩机	luo gan shi ya suo ji	44
+铝翅片	lv chi pian	27
+铆螺母	mao luo mu	12
+毛细管	mao xi guan	50
+膨胀机构	peng zhang ji gou	47
+平流	ping liu	19
+热气旁通	re qi pang tong	4
+散热片	san re pian	17
+铜管	tong guan	25
+土建库	tu jian ku	33
+湍流	tuan liu	20
+紊流	wen liu	18
+涡旋式压缩机	wo xuan shi ya suo ji	45
+无缝钢管	wu feng gang guan	23
+新风口	xin feng kou	37
+型管	xing guan	10
+压比	ya bi	5
+压缩机	ya suo ji	51
+有缝钢管	you feng gang guan	22
+蒸发器	zheng fa qi	53
+蒸发压力	zheng fa ya li	6
+支管	zhi guan	15
+直管	zhi guan	16
+制冷剂	zhi leng ji	42
+轴流风机	zhou liu feng ji	29
+转子式压缩机	zhuan zi shi ya suo ji	43
+装配式冷库	zhuang pei shi leng ku	34

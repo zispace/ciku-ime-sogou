@@ -1,0 +1,284 @@
+# 词库名称: 各种符号表情
+# 词库分类: 其它
+# 词库描述: 各种符号表情
+# 词条样例: 好尴尬、尴尬的笑、头昏眼花、呆滞的眼神、不知道你在什麼、搔头疑惑
+# 解析词数: 277
+# 解析异常: 0
+
+阿达	a da	170
+哀哀叫	ai ai jiao	158
+爱困的	ai kun de	251
+哀伤的脸	ai shang de lian	42
+熬夜变熊猫	ao ye bian xiong mao	65
+掰掰	bai bai	237
+绑辫子的女孩	bang bian zi de nv hai	58
+抱歉两手张开高举投降状	bao qian liang shou zhang kai gao ju tou xiang zhuang	110
+暴牙的人	bao ya de ren	195
+被吓坏了吓得瞠目结舌	bei xia huai le xia de cheng mu jie she	29
+鼻毛跑出来了	bi mao pao chu lai le	60
+表达爱意	biao da ai yi	247
+表情篇	biao qing pian	225
+啵一个	bo yi ge	246
+不妙了	bu miao le	185
+不以为然	bu yi wei ran	239
+不知道啦	bu zhi dao la	151
+不知道你在什麼	bu zhi dao ni zai shen mo	264
+擦汗	ca han	171
+惨了	can le	16
+超级感动眼泪不停	chao ji gan dong yan lei bu ting	227
+超级羞羞	chao ji xiu xiu	243
+沉思说穿了呆滞状况	chen si shuo chuan le dai zhi zhuang kuang	269
+嗤之以鼻	chi zhi yi bi	174
+崇拜的眼神眼睛为之一亮	chong bai de yan shen yan jing wei zhi yi liang	253
+抽烟中	chou yan zhong	85
+刺眼	ci yan	182
+错愕的表情	cuo e de biao qing	56
+大鼻子小眼睛的人	da bi zi xiao yan jing de ren	57
+大叫	da jiao	12
+打瞌睡	da ke shui	248
+戴了副眼镜	dai le fu yan jing	214
+呆滞的眼神	dai zhi de yan shen	268
+旦喝咖啡	dan he ka fei	86
+单翘一边眉	dan qiao yi bian mei	31
+当然	dang ran	187
+动物篇	dong wu pian	146
+动作篇	dong zuo pian	189
+嘟嘴	du zui	7
+嘟嘴你都不理我	du zui ni dou bu li wo	52
+对不起啦	dui bu qi la	198
+嗯嗯	en en	191
+嗯哼	en heng	165
+嗯思考中	en si kao zhong	235
+嗯原来如此	en yuan lai ru ci	20
+发生啥事	fa sheng sha shi	262
+放个炸弹炸人啦	fang ge zha dan zha ren la	105
+放屁	fang pi	68
+粉无奈粉悲情	fen wu nai fen bei qing	71
+感动	gan dong	219
+感动的	gan dong de	231
+感动感动	gan dong gan dong	226
+尴尬	gan ga	276
+尴尬的笑	gan ga de xiao	273
+尴尬的笑啊好尴尬啊	gan ga de xiao a hao gan ga a	67
+刚睡醒	gang shui xing	213
+刚睡醒的脸	gang shui xing de lian	43
+给你下跪	gei ni xia gui	55
+给你一个飞吻	gei ni yi ge fei wen	172
+给你一拳	gei ni yi quan	168
+骨头	gu tou	125
+乖还含个奶嘴哦	guai hai han ge nai zui o	212
+圭列怎麼酱	gui lie zen mo jiang	270
+哈哈	ha ha	11
+哈哈大笑	ha ha da xiao	35
+害怕无助	hai pa wu zhu	34
+好吵好吵	hao chao hao chao	89
+好刺激	hao ci ji	257
+好尴尬	hao gan ga	274
+好感人唷	hao gan ren yo	230
+好啦	hao la	153
+好冷喔	hao leng wo	183
+好酸呀	hao suan ya	66
+好听的音乐	hao ting de yin yue	50
+好痛	hao tong	87
+好险	hao xian	10
+很尴尬	hen gan ga	277
+很没劲无耐的意思	hen mei jin wu nai de yi si	76
+很想睡觉哩	hen xiang shui jiao li	159
+很郁卒	hen yu zu	24
+狐狸	hu li	130
+呼噜呼噜	hu lu hu lu	180
+滑稽的微笑	hua ji de wei xiao	36
+花束	hua shu	121
+怀疑的眼神	huai yi de yan shen	272
+怀疑喔	huai yi wo	205
+慌慌张张	huang huang zhang zhang	149
+昏倒	hun dao	181
+加油	jia you	203
+加油两手紧握拳头高举	jia you liang shou jin wo quan tou gao ju	116
+见到偶像眼睛为之一亮	jian dao ou xiang yan jing wei zhi yi liang	252
+见钱眼开	jian qian yan kai	215
+奸笑	jian xiao	21
+紧张	jin zhang	101
+紧张的脸	jin zhang de lian	97
+惊讶	jing ya	256
+啾亲一个发出啾的声音	jiu qin yi ge fa chu jiu de sheng yin	102
+举手欢呼	ju shou huan hu	82
+咖啡杯	ka fei bei	126
+看不到眼睛被摭住了	kan bu dao yan jing bei zhi zhu le	106
+看到鬼就是看到鬼了嘛	kan dao gui jiu shi kan dao gui le ma	90
+看起来颇为气愤	kan qi lai po wei qi fen	22
+烤丸子	kao wan zi	124
+烤鱼	kao yu	145
+可爱的蝙蝠	ke ai de bian fu	84
+可爱的笑脸	ke ai de xiao lian	45
+蝌蚪	ke dou	131
+可恶手扠腰	ke wu shou cha yao	184
+空洞	kong dong	2
+口真尴尬	kou zhen gan ga	156
+快乐	kuai le	6
+快逃嘿嘿	kuai tao hei hei	176
+来根烟吧	lai gen yan ba	173
+老虎	lao hu	136
+老人家	lao ren jia	62
+累了又眯眼又打呵欠的	lei le you mi yan you da he qian de	113
+哩公啥哇听无啦	li gong sha wa ting wu la	263
+哩马搬搬蛮	li ma ban ban man	193
+连发飞拳	lian fa fei quan	169
+脸红了啦	lian hong le la	211
+了解	liao jie	234
+流泪感动	liu lei gan dong	228
+流眼泪的样子	liu yan lei de yang zi	229
+麻花辫女孩	ma hua bian nv hai	207
+麻雀	ma que	128
+骂人的话	ma ren de hua	19
+满脸春风	man lian chun feng	53
+满眼都是钱	man yan dou shi qian	39
+茫茫然的表情	mang mang ran de biao qing	33
+毛毛虫	mao mao chong	139
+猫咪喵	mao mi miao	75
+没错	mei cuo	18
+玫瑰花	mei gui hua	122
+眉头紧皱有点生气了	mei tou jin zhou you dian sheng qi le	114
+没有听到耳朵遮住了	mei you ting dao er duo zhe zhu le	115
+默默相对	mo mo xiang dui	192
+目瞪口呆	mu deng kou dai	255
+拿彩球	na cai qiu	179
+南方四贱客阿尼	nan fang si jian ke a ni	73
+脑中一片空白	nao zhong yi pian kong bai	217
+你不要命啦	ni bu yao ming la	233
+你好	ni hao	166
+你是谁	ni shi shui	150
+你说得很清楚我听得很模糊	ni shuo de hen qing chu wo ting de hen mo hu	25
+你说的这个问题嗯我想想看	ni shuo de zhe ge wen ti en wo xiang xiang kan	26
+念昏了头	nian hun le tou	216
+偶生气了	ou sheng qi le	49
+螃蟹	pang xie	143
+屁股	pi gu	72
+期待状	qi dai zhuang	186
+气得掉眼泪	qi de diao yan lei	152
+其他的状况	qi ta de zhuang kuang	241
+乾杯杯子碰杯子	qian bei bei zi peng bei zi	104
+枪毙	qiang bi	197
+亲一个	qin yi ge	95
+亲一个吧	qin yi ge ba	51
+亲一个发出啾的声音	qin yi ge fa chu jiu de sheng yin	100
+请问	qing wen	222
+情绪篇	qing xu pian	167
+去那里呀	qu na li ya	202
+人拜托	ren bai tuo	4
+人拜托啦	ren bai tuo la	238
+人拜托两手作拜拜状	ren bai tuo liang shou zuo bai bai zhuang	99
+人大咪咪	ren da mi mi	48
+人家才没有	ren jia cai mei you	161
+日文好好休息用於睡前	ri wen hao hao xiu xi yong yu shui qian	107
+搔头疑惑	sao tou yi huo	261
+伤脑筋的意思	shang nao jin de yi si	259
+伤心的脸哭泣的脸	shang xin de lian ku qi de lian	118
+什麼什麼告诉我吧	shen mo shen mo gao su wo ba	221
+什麼事啊	shen mo shi a	224
+什麼意思	shen mo yi si	265
+胜利	sheng li	40
+生气	sheng qi	17
+生气的脸	sheng qi de lian	41
+生气的意思	sheng qi de yi si	98
+狮子	shi zi	135
+受不了受不了	shou bu liao shou bu liao	93
+受到打击	shou dao da ji	155
+双手握拳表示加油努力之意	shuang shou wo quan biao shi jia you nu li zhi yi	83
+睡觉	shui jiao	5
+水母	shui mu	133
+睡著了啦	shui zhu le la	111
+死相	si xiang	200
+送你一束花	song ni yi shu hua	245
+太阳眼镜	tai yang yan jing	119
+讨厌	tao yan	14
+听随身听	ting sui shen ting	88
+听无就是听不懂意思啦	ting wu jiu shi ting bu dong yi si la	266
+头昏脑胀搞不清	tou hun nao zhang gao bu qing	44
+头昏眼花	tou hun yan hua	271
+偷偷的自满	tou tou de zi man	164
+凸比中指	tu bi zhong zhi	194
+凸很生气非常生气	tu hen sheng qi fei chang sheng qi	47
+吐舌头笑	tu she tou xiao	23
+凸凸比中指	tu tu bi zhong zhi	70
+凸凸两只中指喔	tu tu liang zhi zhong zhi wo	69
+凸凸猪头	tu tu zhu tou	3
+哇出现了	wa chu xian le	218
+哇哈哈大笑三声	wa ha ha da xiao san sheng	108
+晚安就是晚安罗	wan an jiu shi wan an luo	109
+万岁	wan sui	13
+微笑	wei xiao	163
+问候篇	wen hou pian	204
+我放弃	wo fang qi	160
+我疯了	wo feng le	175
+喔嗨唷	wo hai yo	196
+蜗牛	wo niu	140
+我生气罗	wo sheng qi luo	157
+我想睡啦	wo xiang shui la	249
+喔耶	wo ye	201
+喔有点儿惊到	wo you dian er jing dao	30
+无奈	wu nai	8
+乌鸦	wu ya	134
+乌鸦乌鸦飞过去表示冷场无趣	wu ya wu ya fei guo qu biao shi leng chang wu qu	64
+吓一跳	xia yi tiao	54
+献上	xian shang	242
+献上最可爱的笑	xian shang zui ke ai de xiao	92
+想睡觉了的意思	xiang shui jiao le de yi si	250
+想睡了	xiang shui le	61
+像樱桃小丸子的条码无奈的意思	xiang ying tao xiao wan zi de tiao ma wu nai de yi si	81
+小白兔	xiao bai tu	129
+笑打招呼	xiao da zhao hu	223
+小剪刀	xiao jian dao	120
+笑脸	xiao lian	46
+小猫咪	xiao mao mi	138
+幸福	xing fu	9
+幸福吗	xing fu ma	199
+幸福呢	xing fu ne	147
+羞羞	xiu xiu	244
+羞羞脸	xiu xiu lian	208
+嘘别吵偶让偶思考一下	xu bie chao ou rang ou si kao yi xia	236
+呀比	ya bi	154
+讶异的	ya yi de	258
+眼睛一亮	yan jing yi liang	209
+要你管	yao ni guan	162
+也是乾杯杯子相碰	ye shi qian bei bei zi xiang peng	103
+耶耶	ye ye	15
+一副郁卒的样子	yi fu yu zu de yang zi	32
+疑惑	yi huo	1
+一脸苦瓜	yi lian ku gua	94
+疑问的脸	yi wen de lian	96
+一一秘密嘘	yi yi mi mi xu	240
+一一锐利的眼神	yi yi rui li de yan shen	260
+有八字胡哦	you ba zi hu o	37
+有点儿无奈	you dian er wu nai	28
+有好感的意思	you hao gan de yi si	112
+有话快说	you hua kuai shuo	188
+鱿鱼	you yu	142
+鱼儿鱼儿水中游	yu er yu er shui zhong you	77
+鱼骨头	yu gu tou	144
+元气娃娃	yuan qi wa wa	80
+约束手指打勾勾有像吧	yue shu shou zhi da gou gou you xiang ba	117
+晕倒不省人事	yun dao bu xing ren shi	254
+杂物篇	za wu pian	127
+载著耳机听音乐	zai zhu er ji ting yin yue	59
+暂停	zan ting	178
+造成冷乾笑	zao cheng leng qian xiao	267
+糟糕被发现了	zao gao bei fa xian le	177
+怎麼会这样	zen mo hui zhe yang	220
+炸弹	zha dan	123
+蟑螂	zhang lang	132
+章鱼	zhang yu	141
+这个问题嘛我却不这麼想	zhe ge wen ti ma wo que bu zhe mo xiang	27
+真尴尬	zhen gan ga	275
+睁大眼瞪你	zheng da yan deng ni	79
+正戴著耳机听音乐呢	zheng dai zhu er ji ting yin yue ne	63
+皱眉头	zhou mei tou	210
+祝好梦	zhu hao meng	91
+猪头	zhu tou	78
+猪猪	zhu zhu	137
+装死的猪仔	zhuang si de zhu zai	74
+装蒜	zhuang suan	232
+诅咒你	zu zhou ni	190
+嘴角上扬的微笑	zui jiao shang yang de wei xiao	38
+作鬼脸	zuo gui lian	206
+做什麼啦	zuo shen mo la	148

@@ -1,0 +1,71 @@
+# 词库名称: 福州讯华
+# 词库分类: 其他
+# 词库描述: 福州讯华专用字库
+# 词条样例: 福州讯华信息技术有限公司、核心电脑、关系科、社保业务入口、个人账户、戴静
+# 解析词数: 64
+# 解析异常: 0
+
+陈波	chen bo	41
+戴峰	dai feng	48
+戴静	dai jing	46
+单位编码	dan wei bian ma	14
+登录宝	deng lu bao	60
+登录宝到期	deng lu bao dao qi	39
+地税采集器	di shui cai ji qi	6
+地税电脑编码	di shui dian nao bian ma	8
+地税数据	di shui shu ju	3
+地税业务入口	di shui ye wu ru kou	56
+福州讯华	fu zhou xun hua	49
+福州讯华信息技术有限公司	fu zhou xun hua xin xi ji shu you xian gong si	64
+个人编码	ge ren bian ma	13
+个人缴费信息查询	ge ren jiao fei xin xi cha xun	23
+个人账户	ge ren zhang hu	53
+个帐分解	ge zhang fen jie	54
+工伤生育入口	gong shang sheng yu ru kou	57
+关系科	guan xi ke	61
+国税业务入口	guo shui ye wu ru kou	55
+核心电脑	he xin dian nao	63
+黄丹	huang dan	43
+黄威	huang wei	44
+基础数据	ji chu shu ju	51
+基础数据比对	ji chu shu ju bi dui	2
+减少参保人员	jian shao can bao ren yuan	18
+缴费基数	jiao fei ji shu	52
+缴费数据比对	jiao fei shu ju bi dui	1
+离职名单	li zhi ming dan	28
+离职人员	li zhi ren yuan	26
+林帆	lin fan	45
+林侃	lin kan	42
+流动窗口	liu dong chuang kou	31
+年服务费	nian fu wu fei	40
+批量减员	pi liang jian yuan	9
+批量增员	pi liang zeng yuan	10
+企业数据	qi ye shu ju	5
+社保	she bao	62
+社保数据	she bao shu ju	4
+社保业务入口	she bao ye wu ru kou	58
+社保中心表格下载	she bao zhong xin biao ge xia zai	20
+社保中心动态	she bao zhong xin dong tai	21
+社保中心政策	she bao zhong xin zheng ce	22
+社保综合查询	she bao zong he cha xun	59
+数据状态	shu ju zhuang tai	15
+税务登记号	shui wu deng ji hao	7
+退休人员待遇调整	tui xiu ren yuan dai yu tiao zheng	32
+退休人员花名册	tui xiu ren yuan hua ming ce	35
+退休人员信息查询	tui xiu ren yuan xin xi cha xun	24
+网上申报	wang shang shen bao	37
+下载目录	xia zai mu lu	12
+续缴服务费	xu jiao fu wu fei	38
+虚拟库	xu ni ku	30
+验证失败	yan zheng shi bai	11
+在职名单	zai zhi ming dan	29
+在职人员	zai zhi ren yuan	27
+在职人员花名册	zai zhi ren yuan hua ming ce	36
+在职人员基础数据	zai zhi ren yuan ji chu shu ju	33
+在职人员缴费基数	zai zhi ren yuan jiao fei ji shu	34
+在职人员名单	zai zhi ren yuan ming dan	50
+在职人员信息变更	zai zhi ren yuan xin xi bian geng	16
+在职人员信息查询	zai zhi ren yuan xin xi cha xun	25
+增加参保人员	zeng jia can bao ren yuan	19
+增加首次参保人员	zeng jia shou ci can bao ren yuan	17
+张总	zhang zong	47

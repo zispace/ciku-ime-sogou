@@ -1,0 +1,100 @@
+# 词库名称: 网游-镜花缘
+# 词库分类: 其它
+# 词库描述: 《镜花缘》是一款背景内容基于中国古典小说《镜花缘》的同名2.5D在线角色扮演游戏。 更多《镜花缘》信息请浏览 http://xin.766.com/
+# 词条样例: 百花谷、宠物复活药、宠物回蓝药、宠物回血药、道无边、二连击
+# 解析词数: 93
+# 解析异常: 0
+
+奥义	ao yi	92
+百花谷	bai hua gu	91
+爆裂一击	bao lie yi ji	90
+庇佑	bi you	89
+冰冻三尺	bing dong san chi	88
+冲锋	chong feng	87
+宠物复活药	chong wu fu huo yao	86
+宠物回蓝药	chong wu hui lan yao	85
+宠物回血药	chong wu hui xue yao	84
+宠物活力丸	chong wu huo li wan	83
+重铸晶石	chong zhu jing shi	4
+除魔心诀	chu mo xin jue	82
+大笨熊	da ben xiong	81
+大海螺	da hai luo	80
+道士	dao shi	79
+道无边	dao wu bian	78
+凋零方士	diao ling fang shi	77
+二连击	er lian ji	76
+法力爆燃	fa li bao ran	75
+繁花方士	fan hua fang shi	74
+反击	fan ji	73
+方士	fang shi	72
+飞影	fei ying	71
+甘露水	gan lu shui	70
+功德圆满	gong de yuan man	69
+海螺	hai luo	68
+海王城	hai wang cheng	67
+花晶石	hua jing shi	66
+回蓝药瓶	hui lan yao ping	65
+回血药瓶	hui xue yao ping	64
+火符咒	huo fu zhou	63
+急救药瓶	ji jiu yao ping	61
+机械城	ji xie cheng	62
+剑灵武者	jian ling wu zhe	59
+贱猫叽	jian mao ji	60
+精骨	jing gu	58
+经验魔瓶	jing yan mo ping	56
+精致锻造石	jing zhi duan zao shi	57
+囧马	jiong ma	93
+九色鹿	jiu se lu	55
+狂轮舞	kuang lun wu	54
+扩充背包	kuo chong bei bao	53
+两面国	liang mian guo	52
+灵骨	ling gu	51
+灵魂锁链	ling hun suo lian	50
+岭南港	ling nan gang	49
+龙猫	long mao	48
+迷踪行者	mi zong xing zhe	47
+魔法飞弹	mo fa fei dan	46
+魔咒	mo zhou	45
+木马	mu ma	44
+凝息	ning xi	43
+女儿国	nv er guo	42
+女仆装	nv pu zhuang	41
+破军令	po jun ling	40
+普通锻造石	pu tong duan zao shi	39
+七彩云	qi cai yun	38
+气无量	qi wu liang	37
+强烈一击	qiang lie yi ji	36
+三连击	san lian ji	35
+闪攻咒	shan gong zhou	34
+闪灵	shan ling	33
+狩猎行者	shou lie xing zhe	2
+兽神山	shou shen shan	32
+霜花石	shuang hua shi	31
+霜无痕	shuang wu hen	30
+水镜道人	shui jing dao ren	29
+水手服	shui shou fu	28
+四连击	si lian ji	27
+随无形	sui wu xing	26
+昙花诀	tan hua jue	1
+糖果城	tang guo cheng	25
+特大	te da	24
+特殊修理石	te shu xiu li shi	23
+挑逗	tiao dou	22
+铁骨	tie gu	21
+完美锻造石	wan mei duan zao shi	20
+微型	wei xing	19
+物品的名字	wu pin de ming zi	17
+武者	wu zhe	18
+仙骨	xian gu	16
+小蓬莱	xiao peng lai	15
+行者	xing zhe	14
+修身令	xiu shen ling	13
+蓄势待发	xu shi dai fa	12
+雪人国	xue ren guo	10
+学生装	xue sheng zhuang	11
+血御武者	xue yu wu zhe	9
+迅疾	xun ji	8
+愈合术	yu he shu	7
+运筹	yun chou	6
+执事装	zhi shi zhuang	5
+追火道人	zhui huo dao ren	3

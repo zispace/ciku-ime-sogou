@@ -1,0 +1,166 @@
+# 词库名称: 全国家电名称
+# 词库分类: 其他
+# 词库描述: 自己做了自己上班好用 家电名称等等
+# 词条样例: 海尔彩电、海尔微波炉、海尔空调、海尔油烟机、海信冰箱、康佳电视
+# 解析词数: 159
+# 解析异常: 0
+
+爱德电饭锅	ai de dian fan guo	73
+爱德电气锅	ai de dian qi guo	72
+爱德电水壶	ai de dian shui hu	71
+爱德豆浆机	ai de dou jiang ji	70
+爱多洗衣机	ai duo xi yi ji	111
+爱宁电饼铛	ai ning dian bing cheng	69
+澳柯玛冰柜	ao ke ma bing gui	47
+奥克斯空调	ao ke si kong tiao	115
+奥林巴斯数码相机	ao lin ba si shu ma xiang ji	17
+奥普浴霸	ao pu yu ba	74
+奥旭打火炉	ao xu da huo lu	63
+奥旭消毒柜	ao xu xiao du gui	60
+奥旭油烟机	ao xu you yan ji	67
+波导手机	bo dao shou ji	20
+步步高电话机	bu bu gao dian hua ji	11
+长虹彩电	chang hong cai dian	128
+长虹电视	chang hong dian shi	129
+长虹手机	chang hong shou ji	49
+长虹油烟机	chang hong you yan ji	64
+超人电须刀	chao ren dian xu dao	9
+超人电熨斗	chao ren dian yun dou	104
+超人毛球修剪器	chao ren mao qiu xiu jian qi	7
+创维彩电	chuang wei cai dian	126
+创维电视	chuang wei dian shi	127
+戴尔电脑	dai er dian nao	54
+德意打火炉	de yi da huo lu	61
+德意油烟机	de yi you yan ji	65
+方正笔记本电脑	fang zheng bi ji ben dian nao	19
+方正电脑显示器	fang zheng dian nao xian shi qi	36
+飞雕换气扇	fei diao huan qi shan	76
+飞雕浴霸	fei diao yu ba	77
+飞利浦电须刀	fei li pu dian xu dao	8
+富士宝电磁炉	fu shi bao dian ci lu	97
+富士宝电饭煲	fu shi bao dian fan bao	96
+富士宝空调扇	fu shi bao kong tiao shan	98
+富士宝榨汁机	fu shi bao zha zhi ji	95
+格力电水壶	ge li dian shui hu	112
+格力空调	ge li kong tiao	113
+海尔	hai er	159
+海尔冰柜	hai er bing gui	130
+海尔冰箱	hai er bing xiang	158
+海尔彩电	hai er cai dian	156
+海尔电脑	hai er dian nao	58
+海尔电脑家用显示器	hai er dian nao jia yong xian shi qi	6
+海尔电脑显示器	hai er dian nao xian shi qi	5
+海尔电脑音箱	hai er dian nao yin xiang	25
+海尔电视	hai er dian shi	150
+海尔电熨斗	hai er dian yun dou	48
+海尔空调	hai er kong tiao	154
+海尔燃气灶	hai er ran qi zao	152
+海尔热水器	hai er re shui qi	151
+海尔微波炉	hai er wei bo lu	155
+海尔吸尘器	hai er xi chen qi	153
+海尔洗衣机	hai er xi yi ji	157
+海尔油烟机	hai er you yan ji	149
+海佳洗衣机	hai jia xi yi ji	119
+海信	hai xin	148
+海信冰箱	hai xin bing xiang	147
+海信彩电	hai xin cai dian	145
+海信电脑	hai xin dian nao	57
+海信电脑显示器	hai xin dian nao xian shi qi	35
+海信电视	hai xin dian shi	146
+海信空调	hai xin kong tiao	143
+海信洗衣机	hai xin xi yi ji	144
+宏基电脑家用显示器	hong ji dian nao jia yong xian shi qi	4
+红心电熨斗	hong xin dian yun dou	106
+华帝打火炉	hua di da huo lu	108
+华帝油烟机	hua di you yan ji	109
+华生风扇	hua sheng feng shan	107
+惠普电脑	hui pu dian nao	53
+惠普电脑显示器	hui pu dian nao xian shi qi	33
+佳能摄像机	jia neng she xiang ji	21
+佳能数码相机	jia neng shu ma xiang ji	16
+金士顿存储卡	jin shi dun cun chu ka	23
+九阳电磁炉	jiu yang dian ci lu	99
+九阳电气锅	jiu yang dian qi guo	79
+九阳豆浆机	jiu yang dou jiang ji	100
+九阳果汁机	jiu yang guo zhi ji	102
+九阳料理机	jiu yang liao li ji	101
+九阳紫砂锅	jiu yang zi sha guo	78
+康地电脑桌	kang di dian nao zhuo	40
+康佳	kang jia	141
+康佳冰箱	kang jia bing xiang	139
+康佳彩电	kang jia cai dian	140
+康佳电视	kang jia dian shi	142
+康佳洗衣机	kang jia xi yi ji	137
+柯达数码相机	ke da shu ma xiang ji	15
+浪木净水器	lang mu jing shui qi	103
+浪木饮水机	lang mu yin shui ji	105
+老板打火炉	lao ban da huo lu	62
+老板消毒柜	lao ban xiao du gui	59
+老板油烟机	lao ban you yan ji	66
+利仁电饼铛	li ren dian bing cheng	68
+联想笔记本电脑	lian xiang bi ji ben dian nao	18
+联想电脑	lian xiang dian nao	52
+联想电脑家用显示器	lian xiang dian nao jia yong xian shi qi	3
+联想电脑显示器	lian xiang dian nao xian shi qi	32
+联想手机	lian xiang shou ji	50
+美的电磁炉	mei di dian ci lu	94
+美的电饭煲	mei di dian fan bao	93
+美的电饭锅	mei di dian fan guo	92
+美的电气锅	mei di dian qi guo	80
+美的电水壶	mei di dian shui hu	83
+美的豆浆机	mei di dou jiang ji	85
+美的风扇	mei di feng shan	91
+美的加湿器	mei di jia shi qi	86
+美的净化器	mei di jing hua qi	87
+美的净水器	mei di jing shui qi	89
+美的空调	mei di kong tiao	114
+美的吸尘器	mei di xi chen qi	88
+美的消毒柜	mei di xiao du gui	81
+美的饮水机	mei di yin shui ji	90
+美的浴霸	mei di yu ba	82
+美的榨汁机	mei di zha zhi ji	84
+明基数码相机	ming ji shu ma xiang ji	14
+纳伟仕音响	na wei shi yin xiang	41
+尼康数码相机	ni kang shu ma xiang ji	13
+纽曼充电器	niu man chong dian qi	38
+纽曼闪盘	niu man shan pan	39
+纽曼移动硬盘	niu man yi dong ying pan	2
+诺基亚手机	nuo ji ya shou ji	10
+七喜电脑	qi xi dian nao	56
+七喜电脑显示器	qi xi dian nao xian shi qi	31
+清华同方电脑	qing hua tong fang dian nao	55
+清华同方电脑显示器	qing hua tong fang dian nao xian shi qi	34
+容声冰箱	rong sheng bing xiang	138
+荣事达洗衣机	rong shi da xi yi ji	118
+三星冰箱	san xing bing xiang	136
+三星彩电	san xing cai dian	133
+三星电视	san xing dian shi	134
+三星键盘	san xing jian pan	1
+三星手机	san xing shou ji	51
+三星洗衣机	san xing xi yi ji	135
+桑普浴霸	sang pu yu ba	75
+史密斯热水器	shi mi si re shui qi	110
+水仙洗衣机	shui xian xi yi ji	125
+松下液晶彩电	song xia ye jing cai dian	124
+苏泊尔电磁炉	su bo er dian ci lu	46
+苏泊尔电饭煲	su bo er dian fan bao	45
+苏泊尔电水壶	su bo er dian shui hu	43
+苏泊尔电压力锅	su bo er dian ya li guo	44
+索尼记忆棒	suo ni ji yi bang	22
+索尼数码包	suo ni shu ma bao	37
+索尼数码相机	suo ni shu ma xiang ji	12
+索尼液晶彩电	suo ni ye jing cai dian	30
+王牌彩电	wang pai cai dian	123
+王牌彩电挂架	wang pai cai dian gua jia	28
+王牌电视	wang pai dian shi	121
+王牌液晶彩电底座	wang pai ye jing cai dian di zuo	29
+西门子冰箱	xi men zi bing xiang	132
+西门子打火炉	xi men zi da huo lu	26
+西门子洗衣机	xi men zi xi yi ji	131
+西门子油烟机	xi men zi you yan ji	27
+夏普彩电	xia pu cai dian	122
+夏普电视	xia pu dian shi	120
+小天鹅洗衣机	xiao tian e xi yi ji	117
+小鸭洗衣机	xiao ya xi yi ji	116
+兄弟传真机	xiong di chuan zhen ji	42
+亚都加湿器	ya du jia shi qi	24

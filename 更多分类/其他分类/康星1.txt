@@ -1,0 +1,86 @@
+# 词库名称: 康星1
+# 词库分类: 其他
+# 词库描述: 客户
+# 词条样例: 顺德正扬、广州兴达、小榄永雄、花都华安、海南美都
+# 解析词数: 79
+# 解析异常: 0
+
+博海双丰	bo hai shuang feng	47
+苍南灵溪	cang nan ling xi	5
+长沙强业	chang sha qiang ye	60
+潮州孙冰	chao zhou sun bing	17
+郴州办事处	chen zhou ban shi chu	53
+郴州惠而浦	chen zhou hui er pu	46
+成都新继发	cheng du xin ji fa	1
+重庆胡乔林	chong qing hu qiao lin	35
+达州久源	da zhou jiu yuan	21
+东莞海畅	dong guan hai chang	4
+鄂州亮平	e zhou liang ping	38
+佛山忠联	fo shan zhong lian	69
+福州东冉	fu zhou dong ran	29
+赣州四平	gan zhou si ping	27
+高要丰盈	gao yao feng ying	33
+广西玉林正威	guang xi yu lin zheng wei	57
+广州办事处	guang zhou ban shi chu	79
+广州汇固	guang zhou hui gu	2
+广州兴达	guang zhou xing da	75
+贵阳居美	gui yang ju mei	16
+桂洲供销社	gui zhou gong xiao she	74
+哈尔滨腾岳	ha er bin teng yue	11
+海南美都	hai nan mei dou	61
+鹤岗宏益	he gang hong yi	50
+河源光华	he yuan guang hua	56
+贺州恒大	he zhou heng da	14
+贺州鸿运	he zhou hong yun	12
+衡阳珠晖	heng yang zhu hui	8
+湖南宁远大洋	hu nan ning yuan da yang	42
+湖州豪达	hu zhou hao da	20
+花都华安	hua du hua an	62
+怀化姜海峰	huai hua jiang hai feng	34
+惠州大顺	hui zhou da shun	31
+嘉兴广乐	jia xing guang le	44
+江门办事处	jiang men ban shi chu	78
+江西吉安光明	jiang xi ji an guang ming	26
+揭阳鸿达	jie yang hong da	55
+昆明鸿德	kun ming hong de	24
+耒阳迅达	lei yang xun da	45
+廉江珠峰	lian jiang zhu feng	58
+龙川金马	long chuan jin ma	30
+龙岩精博	long yan jing bo	59
+陆丰信赖	lu feng xin lai	23
+茂名富美	mao ming fu mei	70
+南宁顺兴	nan ning shun xing	37
+宁波万家乐	ning bo wan jia le	15
+番禺办事处	pan yu ban shi chu	77
+莆田涵祥	pu tian han xiang	3
+清远飞隆	qing yuan fei long	73
+清远天湖	qing yuan tian hu	63
+泉州铭丽	quan zhou ming li	52
+容桂专卖店	rong gui zhuan mai dian	65
+三明侨兴	san ming qiao xing	7
+汕头广电	shan tou guang dian	72
+山西运城	shan xi yun cheng	39
+邵东新世纪	shao dong xin shi ji	54
+韶关康正	shao guan kang zheng	68
+深圳办事处	shen zhen ban shi chu	71
+顺德正扬	shun de zheng yang	76
+台州邦太	tai zhou bang tai	32
+万州汇丰	wan zhou hui feng	13
+威海名洋	wei hai ming yang	25
+温州安力	wen zhou an li	43
+梧州雄鹰	wu zhou xiong ying	36
+厦门盛虹	xia men sheng hong	51
+小榄永雄	xiao lan yong xiong	66
+兴宁粤兴	xing ning yue xing	28
+徐州金圣	xu zhou jin sheng	9
+阳春金和	yang chun jin he	41
+阳西协发	yang xi xie fa	40
+义乌新虹	yi wu xin hong	22
+英德金海	ying de jin hai	49
+永州家家乐	yong zhou jia jia le	10
+增城华达	zeng cheng hua da	6
+湛江鑫科	zhan jiang xin ke	64
+漳州华燕	zhang zhou hua yan	48
+郑州郭元朋	zheng zhou guo yuan peng	18
+珠海中浩	zhu hai zhong hao	67
+株洲江南	zhu zhou jiang nan	19

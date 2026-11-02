@@ -1,0 +1,161 @@
+# 词库名称: 网游-昆仑
+# 词库分类: 其它
+# 词库描述: 《昆仑Online》是一款2.5D大型多人在线角色扮演类网络游戏，以大多数中国人都熟悉的中国远古部落战争为素材 更多《昆仑》信息请浏览 http://xin.766.com/
+# 词条样例: 冰尘符、冰凌幻境、冰玄风暴、冰玉障、穿纵术、地缚咒
+# 解析词数: 154
+# 解析异常: 0
+
+被动技能	bei dong ji neng	152
+北冥	bei ming	153
+冰尘符	bing chen fu	151
+冰镜迷宫	bing jing mi gong	150
+冰牢狱	bing lao yu	149
+冰莲刺	bing lian ci	148
+冰凌幻境	bing ling huan jing	147
+冰玄风暴	bing xuan feng bao	146
+冰玉障	bing yu zhang	145
+般若神罚	bo re shen fa	154
+超度灵魂	chao du ling hun	144
+穿云索命	chuan yun suo ming	143
+穿纵术	chuan zong shu	142
+胆中箭	dan zhong jian	141
+地缚九寒	di fu jiu han	140
+地缚咒	di fu zhou	139
+东原有巢氏	dong yuan you chao shi	138
+斗战狮子吼	dou zhan shi zi hou	137
+度苦难经	du ku nan jing	136
+渡因业火	du yin ye huo	135
+断流诀	duan liu jue	134
+法乘万里	fa cheng wan li	133
+法球技能	fa qiu ji neng	132
+法眼明心	fa yan ming xin	131
+反击	fan ji	130
+非凡战意	fei fan zhan yi	129
+复仇	fu chou	127
+伏虎势	fu hu shi	128
+缚足律	fu zu lv	126
+灌灵术	guan ling shu	124
+惯性	guan xing	125
+鸿鸣箭	hong ming jian	123
+后羿	hou yi	122
+花开顷刻	hua kai qing ke	121
+慧根	hui gen	120
+浑元击	hun yuan ji	119
+浑元灵甲	hun yuan ling jia	118
+火符咒	huo fu zhou	116
+火灵乾坤	huo ling qian kun	115
+火舌刺	huo she ci	114
+火神洞窟	huo shen dong ku	113
+活血术	huo xue shu	117
+火焰障	huo yan zhang	112
+疾风符	ji feng fu	111
+寂灭咒	ji mie zhou	110
+绞杀	jiao sha	109
+金刚战甲	jin gang zhan jia	108
+禁武律	jin wu lv	107
+禁足	jin zu	106
+荆棘诀	jing ji jue	105
+精髓转换	jing sui zhuan huan	104
+九息愈气	jiu xi yu qi	103
+九幽	jiu you	102
+苦厄相转	ku e xiang zhuan	101
+昆仑	kun lun	100
+力根	li gen	99
+莲花刺	lian hua ci	98
+炼身补气	lian shen bu qi	97
+燎原之势	liao yuan zhi shi	96
+烈焰风暴	lie yan feng bao	95
+灵能符	ling neng fu	94
+灵啸诀	ling xiao jue	93
+流星箭	liu xing jian	92
+龙焰符	long yan fu	91
+罗汉流星	luo han liu xing	90
+漫天飞花	man tian fei hua	88
+满月弓	man yue gong	89
+敏锐	min rui	87
+名称	ming cheng	86
+南疆	nan jiang	85
+凝神	ning shen	84
+破胆吼	po dan hou	83
+破釜沉舟	po fu chen zhou	82
+菩提	pu ti	81
+菩提道场	pu ti dao chang	79
+菩提辟佑	pu ti pi you	80
+气穴箭	qi xue jian	78
+千里心相	qian li xin xiang	77
+潜渊诀	qian yuan jue	76
+强筋术	qiang jin shu	75
+燃烧咒	ran shao zhou	74
+入水符	ru shui fu	73
+三重炙炎	san chong zhi yan	69
+三界护法	san jie hu fa	72
+三界金轮	san jie jin lun	71
+三昧真火	san mei zhen huo	70
+散樱	san ying	68
+闪战诀	shan zhan jue	67
+舍生忘死	she sheng wang si	66
+神力赐	shen li ci	65
+石锁	shi suo	64
+疏经咒	shu jing zhou	63
+水蛇鳞	shui she lin	62
+四象洞天	si xiang dong tian	60
+四相归一	si xiang gui yi	61
+太白	tai bai	59
+太霄罚咒	tai xiao fa zhou	58
+太霄神罚	tai xiao shen fa	57
+桃源洞天	tao yuan dong tian	56
+天罡八门破	tian gang ba men po	55
+天罡霸气	tian gang ba qi	54
+天罡摧骨	tian gang cui gu	53
+天罡涅槃	tian gang nie pan	52
+天罡碎骨	tian gang sui gu	51
+天罡铁骨	tian gang tie gu	50
+天罡铁躯	tian gang tie qu	49
+天竺法咒	tian zhu fa zhou	48
+铁布衫	tie bu shan	47
+铁牛	tie niu	46
+吐焰咒	tu yan zhou	45
+顽强	wan qiang	44
+无常罚环	wu chang fa huan	43
+无常罚咒	wu chang fa zhou	42
+无常劫	wu chang jie	41
+五定箭	wu ding jian	39
+无疾苦道	wu ji ku dao	40
+五力心经	wu li xin jing	38
+五行洞天	wu xing dong tian	37
+五蕴皆空	wu yun jie kong	36
+吸灵炙炎	xi ling zhi yan	34
+西夷	xi yi	35
+蝎毒钩	xie du gou	33
+心不受浊	xin bu shou zhuo	32
+星数影舞	xing shu ying wu	31
+刑天	xing tian	30
+蓄力箭	xu li jian	29
+玄冰塔	xuan bing ta	28
+雁翎展	yan ling zhan	27
+鹞子闪	yao zi shan	1
+野蛮冲锋	ye man chong feng	26
+一线穿	yi xian chuan	25
+一阳金刚指	yi yang jin gang zhi	24
+阴阳眼	yin yang yan	23
+游龙翻飞	you long fan fei	20
+幽影血毒	you ying xue du	22
+幽影烟障	you ying yan zhang	21
+玉带护体	yu dai hu ti	19
+玉钉符	yu ding fu	18
+愈合心经	yu he xin jing	15
+御火灵风	yu huo ling feng	17
+御灵傀儡	yu ling kui lei	16
+战斗心得	zhan dou xin de	14
+战神护佑	zhan shen hu you	13
+召唤灵兽	zhao huan ling shou	12
+召灵术	zhao ling shu	11
+震山碎骨吼	zhen shan sui gu hou	8
+真武战甲	zhen wu zhan jia	10
+真仙内经	zhen xian nei jing	9
+智慧心经	zhi hui xin jing	7
+主动释放技能	zhu dong shi fang ji neng	5
+诸法空相	zhu fa kong xiang	6
+浊尘缚咒	zhuo chen fu zhou	4
+紫雾屏障	zi wu ping zhang	3
+紫幽箭	zi you jian	2

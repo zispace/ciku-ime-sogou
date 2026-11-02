@@ -1,0 +1,166 @@
+# 词库名称: 图书业务用词
+# 词库分类: 其他
+# 词库描述: 图书业务专用
+# 词条样例: 北京光海文化用品有限公司、实洋、动销率、滞销、副本量
+# 解析词数: 159
+# 解析异常: 0
+
+凹印	ao yin	103
+白板纸	bai ban zhi	98
+白卡纸	bai ka zhi	97
+版权	ban quan	120
+版式	ban shi	12
+北京光海文化用品有限公司	bei jing guang hai wen hua yong pin you xian gong si	159
+北京老客	bei jing lao ke	153
+北京老柯	bei jing lao ke	152
+北区	bei qu	134
+编辑	bian ji	23
+编审	bian shen	14
+编译	bian yi	16
+插图	cha tu	10
+常销	chang xiao	146
+畅销	chang xiao	145
+超商	chao shang	58
+朝阳北路	chao yang bei lu	124
+朝阳区	chao yang qu	125
+大美百科全书	da mei bai ke quan shu	150
+盗版	dao ban	119
+低幼读物	di you du wu	87
+店中店	dian zhong dian	57
+定价	ding jia	113
+定王台	ding wang tai	127
+动销率	dong xiao lv	147
+二类教材	er lei jiao cai	56
+二渠道	er qu dao	61
+儿童书	er tong shu	88
+儿童文学	er tong wen xue	83
+发行部	fa xing bu	158
+发行所	fa xing suo	139
+发行委托书	fa xing wei tuo shu	70
+翻版	fan ban	5
+返点	fan dian	155
+范例	fan li	26
+凡例	fan li	25
+仿宣	fang xuan	35
+副本量	fu ben liang	142
+高亮铜版纸	gao liang tong ban zhi	39
+工具书	gong ju shu	89
+挂历	gua li	47
+挂图	gua tu	49
+管理	guan li	76
+馆配	guan pei	59
+柜组	gui zu	65
+国际展览中心	guo ji zhan lan zhong xin	121
+海淀图书城	hai dian tu shu cheng	128
+函套	han tao	117
+荷兰板	he lan ban	45
+蝴蝶页	hu die ye	28
+护封	hu feng	107
+环衬	huan chen	29
+绘本	hui ben	86
+绘图	hui tu	11
+机宣	ji xuan	36
+加放	jia fang	1
+假精装	jia jing zhuang	44
+胶订	jiao ding	33
+校对	jiao dui	24
+教辅	jiao fu	79
+胶片	jiao pian	4
+金箍棒书店	jin gu bang shu dian	154
+进修	jin xiu	53
+京丰宾馆	jing feng bin guan	141
+菊开	ju kai	94
+卡通	ka tong	84
+开本	kai ben	114
+考级	kao ji	54
+考试	kao shi	55
+珂罗版	ke luo ban	102
+拉页	la ye	93
+勒口	le kou	108
+励志	li zhi	77
+连锁	lian suo	64
+镂空	lou kong	90
+码洋	ma yang	157
+门市	men shi	66
+苗苗书屋	miao miao shu wu	151
+模切	mo qie	91
+南区	nan qu	135
+内封	nei feng	30
+年历	nian li	48
+配送	pei song	63
+批销中心	pi xiao zhong xin	138
+拼版	pin ban	3
+平乐园	ping le yuan	130
+铺货率	pu huo lv	148
+晒版	shai ban	6
+上版	shang ban	2
+社科	she ke	78
+神话	shen hua	81
+省店	sheng dian	69
+圣经纸	sheng jing zhi	100
+市店	shi dian	68
+世界动物图鉴	shi jie dong wu tu jian	116
+实洋	shi yang	156
+手绘	shou hui	85
+手宣	shou xuan	37
+书脊	shu ji	110
+书口	shu kou	109
+丝网印刷	si wang yin shua	101
+索线	suo xian	34
+索引	suo yin	27
+烫金	tang jin	105
+淘宝网	tao bao wang	122
+特种纸	te zhong zhi	96
+甜水园北里	tian shui yuan bei li	126
+铜版纸	tong ban zhi	43
+同步教辅	tong bu jiao fu	72
+通县	tong xian	129
+图书大厦	tu shu da sha	137
+图文	tu wen	9
+凸印	tu yin	104
+托福	tuo fu	51
+托业	tuo ye	50
+拖页	tuo ye	92
+文史哲	wen shi zhe	73
+无敌英语语法	wu di ying yu yu fa	149
+无光铜板纸	wu guang tong ban zhi	40
+无线胶订	wu xian jiao ding	32
+西南物流	xi nan wu liu	136
+西区	xi qu	133
+系统发行	xi tong fa xing	60
+县店	xian dian	67
+线装	xian zhuang	31
+新华书店	xin hua shu dian	140
+心理学	xin li xue	75
+玄幻文学	xuan huan wen xue	82
+宣纸	xuan zhi	38
+雪光铜版纸	xue guang tong ban zhi	42
+亚光铜版纸	ya guang tong ban zhi	41
+样本缴送	yang ben jiao song	71
+腰封	yao feng	106
+姚家园	yao jia yuan	131
+译者	yi zhe	19
+译著	yi zhu	15
+印前	yin qian	8
+寓言	yu yan	80
+责编	ze bian	21
+责任编辑	ze ren bian ji	22
+展示厅	zhan shi ting	132
+折手	zhe shou	111
+哲学	zhe xue	74
+真精装	zhen jing zhuang	118
+制版	zhi ban	7
+职称考试	zhi cheng kao shi	52
+滞销	zhi xiao	143
+直销	zhi xiao	144
+皱纹纸	zhou wen zhi	95
+主编	zhu bian	13
+主渠道	zhu qu dao	62
+著者	zhu zhe	18
+装帧	zhuang zhen	112
+字典纸	zi dian zhi	99
+自立书架	zi li shu jia	46
+自然包	zi ran bao	123
+总编	zong bian	20
+最好的幼儿百科	zui hao de you er bai ke	115
+作者	zuo zhe	17

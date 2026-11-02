@@ -1,0 +1,218 @@
+# 词库名称: 真女神转身 By：牙牙
+# 词库分类: 其它
+# 词库描述: O(∩_∩)O哈哈~
+# 词条样例: 枪械技能、枪手型、辅助型、杉并、饰品类、手套类
+# 解析词数: 211
+# 解析异常: 0
+
+阿修罗之气	a xiu luo zhi qi	144
+八尺琼勾玉	ba chi qiong gou yu	93
+暴虐之颚	bao nue zhi e	152
+贝瑞塔	bei rui ta	49
+必杀回避术	bi sha hui bi shu	120
+必杀弱化术	bi sha ruo hua shu	135
+病毒解除术	bing du jie chu shu	110
+长距离狙射	chang ju li ju she	168
+超强力纤维长裤赤	chao qiang li xian wei chang ku chi	16
+超强力纤维夹克	chao qiang li xian wei jia ke	32
+沉静术	chen jing shu	115
+纯净之戒	chun jing zhi jie	89
+大车轮	da che lun	173
+大和手甲	da he shou jia	68
+大回复术	da hui fu shu	104
+达人之架势	da ren zhi jia shi	165
+刀剑狂热者	dao jian kuang re zhe	164
+刀匠	dao jiang	184
+刀熟练	dao shou lian	162
+等离子剑	deng li zi jian	61
+等离子来福枪	deng li zi lai fu qiang	44
+敌对术	di dui shu	122
+第三	di san	85
+第三庇护所	di san bi hu suo	190
+洞察装置	dong cha zhuang zhi	1
+毒蛇窥伺	du she kui si	137
+耳环	er huan	83
+法师型	fa shi xing	209
+防弹背心赤青绿	fang dan bei xin chi qing lv	38
+防弹裤赤黒青	fang dan ku chi hei qing	20
+防弹帽	fang dan mao	4
+防护鞋	fang hu xie	77
+粉碎者	fen sui zhe	58
+蜂巢扫射	feng chao sao she	136
+封魔术	feng mo shu	128
+封魔印解除术	feng mo yin jie chu shu	105
+复活术	fu huo shu	103
+附魔回复	fu mo hui fu	181
+辅助型	fu zhu xing	208
+工匠型	gong jiang xing	207
+工作裤	gong zuo ku	23
+孤月斩击	gu yue zhan ji	177
+广击战士	guang ji zhan shi	179
+广域必杀回避术	guang yu bi sha hui bi shu	114
+广域大回复术	guang yu da hui fu shu	102
+广域回复术	guang yu hui fu shu	109
+广域魔防弱化术	guang yu mo fang ruo hua shu	132
+广域物防强化术	guang yu wu fang qiang hua shu	112
+广域物防弱化术	guang yu wu fang ruo hua shu	126
+虎彻刀	hu che dao	62
+琥珀的项链	hu po de xiang lian	94
+皇帝银	huang di yin	52
+回复术	hui fu shu	111
+混乱术	hun luan shu	130
+获得来源	huo de lai yuan	92
+火光闪躲	huo guang shan duo	148
+火焰歼灭器	huo yan jian mie qi	47
+基础防御	ji chu fang yu	153
+基础攻击	ji chu gong ji	167
+基础闪躲	ji chu shan duo	151
+基础射击	ji chu she ji	172
+忌咒回复	ji zhou hui fu	187
+尖刺杖	jian ci zhang	55
+间谍装置	jian die zhuang zhi	7
+坚硬头盔	jian ying tou kui	5
+结界术	jie jie shu	116
+街头衬衫	jie tou chen shan	37
+金刚杖	jin gang zhang	57
+金属护手	jin shu hu shou	72
+近战技能	jin zhan ji neng	206
+颈环	jing huan	99
+狙击手	ju ji shou	170
+巨龙之尾	ju long zhi wei	176
+开口短袖上衣	kai kou duan xiu shang yi	41
+开山刀	kai shan dao	66
+可爱帽子	ke ai mao zi	9
+快乐板机	kuai le ban ji	141
+宽松上衣	kuan song shang yi	42
+啦啦队短裤	la la dui duan ku	18
+狼牙棒	lang ya bang	56
+泪之耳环	lei zhi er huan	82
+力量上升	li liang shang sheng	166
+连续攻击	lian xu gong ji	163
+凉鞋	liang xie	79
+流星锤	liu xing chui	59
+柳叶刀	liu ye dao	64
+龙尾攻击	long wei gong ji	178
+落妖精	luo yao jing	87
+落妖精首领	luo yao jing shou ling	86
+麻痹解除术	ma bi jie chu shu	107
+马靴	ma xue	80
+毛线衣黒	mao xian yi hei	34
+魅惑术	mei huo shu	124
+梦幻布青	meng huan bu qing	17
+梦幻铠青	meng huan kai qing	33
+猛烈攻击	meng lie gong ji	145
+名称	ming cheng	100
+魔崩忌咒法师	mo beng ji zhou fa shi	188
+魔弹射手	mo dan she shou	182
+魔法技能	mo fa ji neng	204
+魔防强化术	mo fang qiang hua shu	117
+魔防弱化术	mo fang ruo hua shu	127
+魔攻强化术	mo gong qiang hua shu	119
+魔攻弱化术	mo gong ruo hua shu	133
+魔力上升	mo li shang sheng	131
+抹杀者	mo sha zhe	139
+莫辛纳甘	mo xin na gan	45
+南部式	nan bu shi	53
+牛仔裤	niu zai ku	24
+女仕帽	nv shi mao	8
+女王权杖	nv wang quan zhang	54
+女用短衫	nv yong duan shan	40
+皮制护手	pi zhi hu shou	71
+皮质颈链	pi zhi jing lian	96
+皮制项链	pi zhi xiang lian	95
+破坏忌咒法师	po huai ji zhou fa shi	185
+骑士护目镜	qi shi hu mu jing	6
+七武士	qi wu shi	140
+强打防御	qiang da fang yu	154
+枪匠	qiang jiang	183
+强力防御	qiang li fang yu	156
+枪手型	qiang shou xing	210
+枪械技能	qiang xie ji neng	205
+枪械狂热者	qiang xie kuang re zhe	169
+切肉刀	qie rou dao	65
+清道夫	qing dao fu	51
+轻快拖鞋	qing kuai tuo xie	75
+轻身鞋	qing shen xie	73
+融合师	rong he shi	180
+锐利射手	rui li she shou	186
+弱化消除术	ruo hua xiao chu shu	113
+三段式裙	san duan shi qun	22
+沙漠之鹰	sha mo zhi ying	48
+杉并	shan bing	193
+上泉	shang quan	160
+上装	shang zhuang	199
+身轻如燕绿桃	shen qing ru yan lv tao	25
+身轻如燕青	shen qing ru yan qing	26
+圣都	sheng dou	84
+圣莲净化枪	sheng lian jing hua qiang	46
+式改装型	shi gai zhuang xing	50
+石化闪躲	shi hua shan duo	146
+时髦运动鞋	shi mao yun dong xie	74
+饰品类	shi pin lei	203
+手套类	shou tao lei	201
+束缚术	shu fu shu	129
+双手长剑	shuang shou chang jian	63
+睡眠术	shui mian shu	125
+速度上升	su du shang sheng	171
+坦克护腿	tan ke hu tui	10
+坦克装甲	tan ke zhuang jia	27
+体力上升	ti li shang sheng	157
+天堂之门	tian tang zhi men	143
+头部	tou bu	197
+突击长裤黄	tu ji chang ku huang	13
+突击长裤青	tu ji chang ku qing	12
+突击长裤紫	tu ji chang ku zi	11
+突击队头盔	tu ji dui tou kui	2
+突击护甲黄	tu ji hu jia huang	28
+突击战士	tu ji zhan shi	189
+万能防御	wan neng fang yu	159
+物防强化术	wu fang qiang hua shu	123
+物防弱化术	wu fang ruo hua shu	101
+物攻强化术	wu gong qiang hua shu	118
+物攻弱化术	wu gong ruo hua shu	134
+武器	wu qi	200
+武藏	wu zang	158
+吸魔闪躲	xi mo shan duo	147
+细刷毛衣	xi shua mao yi	43
+下装	xia zhuang	198
+小次郎	xiao ci lang	161
+小可爱	xiao ke ai	36
+鞋子类	xie zi lei	202
+新手任务	xin shou ren wu	196
+新宿	xin su	91
+新宿巴别塔	xin su ba bie ta	191
+休闲服茶	xiu xian fu cha	35
+牙牙	ya ya	0
+野外求生背心青薄黄	ye wai qiu sheng bei xin qing bo huang	39
+野外求生裤青绿	ye wai qiu sheng ku qing lv	21
+野性长裤浓绿黒	ye xing chang ku nong lv hei	19
+异变解除术	yi bian jie chu shu	108
+异常解除术	yi chang jie chu shu	106
+银戒指	yin jie zhi	90
+银制牌	yin zhi pai	98
+银制项链	yin zhi xiang lian	97
+影缝螺旋	ying feng luo xuan	174
+硬皮鞋	ying pi xie	76
+萤石	ying shi	88
+幽鬼手套	you gui shou tao	69
+运动鞋	yun dong xie	81
+运气上升	yun qi shang sheng	150
+战车护手	zhan che hu shou	70
+战车护腿黄青	zhan che hu tui huang qing	14
+战车护腿青黄	zhan che hu tui qing huang	15
+战车头盔	zhan che tou kui	3
+战车装甲黄青	zhan che zhuang jia huang qing	30
+战车装甲青黄	zhan che zhuang jia qing huang	31
+战锤	zhan chui	60
+战斗夹克	zhan dou jia ke	29
+战斗手套	zhan dou shou tao	67
+战斗鞋	zhan dou xie	78
+战士型	zhan shi xing	211
+震撼防御	zhen han fang yu	155
+震撼闪躲	zhen han shan duo	149
+智力上升	zhi li shang sheng	121
+支线任务	zhi xian ren wu	194
+中野	zhong ye	192
+主线任务	zhu xian ren wu	195
+自爆	zi bao	142
+最大提升	zui da ti sheng	175

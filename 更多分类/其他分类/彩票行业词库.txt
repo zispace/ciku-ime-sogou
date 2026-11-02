@@ -1,0 +1,94 @@
+# 词库名称: 彩票行业词库
+# 词库分类: 其它
+# 词库描述: 彩票行业词汇，大家理性使用
+# 词条样例: 中国福利彩票、双色球、快乐、七乐彩、佣金、开奖周期
+# 解析词数: 87
+# 解析异常: 0
+
+安心购彩守护行动	an xin gou cai shou hu xing dong	37
+半全场胜平负	ban quan chang sheng ping fu	6
+倍投	bei tou	57
+比分	bi fen	27
+超级大乐透	chao ji da le tou	87
+代销店	dai xiao dian	77
+代销店编号	dai xiao dian bian hao	18
+代销者	dai xiao zhe	21
+代销证	dai xiao zheng	20
+单式	dan shi	60
+胆拖	dan tuo	58
+定胆	ding dan	2
+顶呱刮	ding gua gua	84
+兑奖	dui jiang	70
+兑奖枪	dui jiang qiang	10
+二连号	er lian hao	30
+发行费	fa xing fei	66
+发行机构	fa xing ji gou	16
+返奖率	fan jiang lv	68
+非理性购彩	fei li xing gou cai	40
+浮动奖金	fu dong jiang jin	65
+复式	fu shi	59
+高质量发展	gao zhi liang fa zhan	41
+公益金	gong yi jin	67
+公益捐赠	gong yi juan zeng	13
+购彩者权益保护	gou cai zhe quan yi bao hu	38
+固定奖级	gu ding jiang ji	63
+固定奖金	gu ding jiang jin	64
+刮刮乐	gua gua le	52
+观摩开奖	guan mo kai jiang	33
+滚存	gun cun	61
+合规销售	he gui xiao shou	48
+和值	he zhi	45
+即开兑奖枪	ji kai dui jiang qiang	11
+即开票	ji kai piao	25
+即开型彩票	ji kai xing cai piao	24
+基诺型彩票	ji nuo xing cai piao	7
+机选	ji xuan	1
+监管机构	jian guan ji gou	14
+奖池	jiang chi	62
+奖期	jiang qi	73
+开奖周期	kai jiang zhou qi	74
+快乐	kuai le	80
+乐透型彩票	le tou xing cai piao	9
+乐小星	le xiao xing	36
+冷号	leng hao	51
+理性购彩	li xing gou cai	39
+排列	pai lie	85
+平均遗漏	ping jun yi lou	3
+期号	qi hao	72
+弃奖	qi jiang	69
+七乐彩	qi le cai	79
+渠道布设	qu dao bu she	75
+热号	re hao	50
+任选九场	ren xuan jiu chang	26
+三连号	san lian hao	29
+杀号	sha hao	46
+实体店	shi ti dian	78
+实体店编号	shi ti dian bian hao	19
+守号	shou hao	53
+数字型彩票	shu zi xing cai piao	8
+双色球	shuang se qiu	81
+缩水	suo shui	42
+投注	tou zhu	71
+投注站	tou zhu zhan	23
+网络售彩	wang luo shou cai	44
+相约体彩	xiang yue ti cai	34
+销售机构	xiao shou ji gou	15
+销售员	xiao shou yuan	22
+销售终端	xiao shou zhong duan	12
+星彩	xing cai	86
+异地兑奖	yi di dui jiang	43
+益动京城	yi dong jing cheng	35
+遗漏值	yi lou zhi	49
+佣金	yong jin	76
+责任彩票	ze ren cai piao	47
+展示体验中心	zhan shi ti yan zhong xin	17
+直选	zhi xuan	54
+中国福利彩票	zhong guo fu li cai piao	82
+中国体育彩票	zhong guo ti yu cai piao	83
+追加	zhui jia	56
+总进球	zong jin qiu	28
+组六	zu liu	31
+组三	zu san	32
+组选	zu xuan	55
+最大遗漏	zui da yi lou	5
+最小遗漏	zui xiao yi lou	4

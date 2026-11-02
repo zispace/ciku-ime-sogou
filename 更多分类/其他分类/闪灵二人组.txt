@@ -1,0 +1,297 @@
+# 词库名称: 闪灵二人组
+# 词库分类: 其它
+# 词库描述: * 人物姓名，弥补多数词库只有全名没有简称的缺点 * 人物封号、绰号 * 招数名称、团体、流派 * 其他常见专属名词
+# 词条样例: 银次、闪灵、美堂、运送屋、雷电小子
+# 解析词数: 290
+# 解析异常: 0
+
+阿久津俊介	a jiu jin jun jie	102
+阿蛮	a man	276
+安东尼必死康提	an dong ni bi si kang ti	87
+暗禁闭	an jin bi	75
+安琪拉	an qi la	30
+巴比伦城	ba bi lun cheng	128
+巴比伦市	ba bi lun shi	127
+百兽拟态	bai shou ni tai	100
+保护屋	bao hu wu	285
+爆炎香	bao yan xiang	59
+悖徳之城	bei de zhi cheng	140
+悖徳之都	bei de zhi du	141
+贝鲁特线	bei lu te xian	126
+卑弥呼	bei mi hu	271
+被诅咒的骑士	bei zu zhou de qi shi	123
+表风鸟院	biao feng niao yuan	63
+冰虎	bing hu	51
+波儿	bo er	274
+不动	bu dong	267
+不动琢磨	bu dong zuo mo	266
+不现之眼	bu xian zhi yan	119
+布衣术	bu yi shu	226
+藏人	cang ren	180
+草之介	cao zhi jie	2
+豺狼医生	chai lang yi sheng	259
+蝉丸	chan wan	165
+超越者	chao yue zhe	113
+赤目水弦太	chi mu shui xian tai	76
+赤尸	chi shi	181
+赤尸先生	chi shi xian sheng	94
+赤尸藏人	chi shi zang ren	179
+赤死香	chi si xiang	28
+虫灭香	chong mie xiang	56
+春龙华	chun long hua	36
+春木	chun mu	239
+春木薰流	chun mu xun liu	237
+春树	chun shu	199
+催眠香	cui mian xiang	57
+村雨流	cun yu liu	152
+村雨流流击波	cun yu liu liu ji bo	31
+村雨流拳术	cun yu liu quan shu	151
+村雨流旋风掌	cun yu liu xuan feng zhang	32
+大极石	da ji shi	68
+德鲁	de lu	205
+德鲁凯撒	de lu kai sa	206
+嫡罗	di luo	27
+雕衣九门	diao yi jiu men	83
+东风鸟院	dong feng niao yuan	65
+东风院	dong feng yuan	138
+东风院祭藏	dong feng yuan ji cang	136
+冬木	dong mu	248
+冬木士度	dong mu shi du	249
+毒蜂	du feng	173
+夺还	duo huan	252
+夺还屋	duo huan wu	287
+夺还小组	duo huan xiao zu	288
+俄耳甫斯	e er fu si	42
+恶鬼之战	e gui zhi zhan	108
+饿狼拟	e lang ni	99
+恶魔右手	e mo you shou	207
+芳香魔女	fang xiang mo nv	142
+绯影	fei ying	195
+飞针高手	fei zhen gao shou	7
+飞针十兵卫	fei zhen shi bing wei	74
+凤凰飞翔	feng huang fei xiang	5
+风鸟院	feng niao yuan	148
+风鸟院花月	feng niao yuan hua yue	149
+风鸟院流	feng niao yuan liu	147
+风鸟院流弦术	feng niao yuan liu xian shu	146
+风鸟院夜半	feng niao yuan ye ban	13
+凤仙花	feng xian hua	117
+风雅	feng ya	109
+腐蚀香	fu shi xiang	54
+刚猿拟	gang yuan ni	96
+歌舞伎町	ge wu ji ding	121
+工藤卑弥呼	gong teng bei mi hu	270
+工藤邪马人	gong teng xie ma ren	268
+观察者	guan cha zhe	73
+鬼里人	gui li ren	234
+鬼魔罗	gui mo luo	233
+海温	hai wen	203
+黑茧	hei jian	6
+黑鸟院	hei niao yuan	139
+黑鸟院舞矢	hei niao yuan wu shi	12
+黑鸟院夜半	hei niao yuan ye ban	14
+黑鸟院游利	hei niao yuan you li	11
+黑针	hei zhen	114
+黑蜘蛛	hei zhi zhu	158
+红弦	hong xian	35
+湖柳	hu liu	169
+湖柳水爬	hu liu shui pa	167
+虎爪拟	hu zhao ni	98
+花月	hua yue	150
+幻舟	huan zhou	163
+灰色怪盗	hui se guai dao	220
+火生留	huo sheng liu	19
+火炎香	huo yan xiang	60
+祭藏	ji cang	137
+疾风之王	ji feng zhi wang	272
+妓女蜘蛛	ji nv zhi zhu	160
+加贺美京司	jia he mei jing si	176
+间久部	jian jiu bu	174
+笕流	jian liu	232
+笕流针术	jian liu zhen shu	231
+笕十兵卫	jian shi bing wei	230
+笕朔罗	jian shuo luo	229
+茧玉之盾	jian yu zhi dun	118
+茧玉之槛	jian yu zhi jian	43
+皆传	jie chuan	78
+镜尸	jing shi	212
+镜形而	jing xing er	178
+镜中的卑弥呼	jing zhong de bei mi hu	26
+剧毒淑女	ju du shu nv	258
+军舰岛	jun jian dao	44
+俊树	jun shu	154
+凯撒	kai sa	204
+狂奔先生	kuang ben xian sheng	264
+来栖	lai qi	202
+兰仙扇	lan xian shan	23
+雷帝	lei di	261
+雷电小子	lei dian xiao zi	280
+雷公小弟	lei gong xiao di	279
+雷米尔	lei mi er	39
+雷神托尔	lei shen tuo er	256
+里风鸟院	li feng niao yuan	64
+里新宿	li xin su	120
+鎌多	lian duo	156
+鎌多十郎	lian duo shi lang	157
+铃木龙童	ling mu long tong	262
+伶奈	ling nai	255
+零之广场	ling zhi guang chang	95
+刘邦	liu bang	241
+流击波	liu ji bo	33
+刘孟焰	liu meng yan	50
+流水之刃	liu shui zhi ren	69
+楼兰舞踏鞭	lou lan wu ta bian	72
+鲁西法	lu xi fa	218
+螺堂	luo tang	133
+螺堂连	luo tang lian	132
+螺堂源水	luo tang yuan shui	130
+马车号造	ma che hao zao	265
+马克贝斯	ma ke bei si	175
+玛利亚	ma li ya	224
+蛮尸	man shi	211
+蛮受	man shou	92
+蛮银	man yin	215
+猫拟	mao ni	91
+美隶	mei li	159
+美堂	mei tang	277
+美堂蛮	mei tang man	275
+弥勒	mi le	197
+弥勒椿	mi le chun	186
+弥勒绯影	mi le fei ying	189
+弥勒奇罗罗	mi le qi luo luo	185
+弥勒时贞	mi le shi zhen	188
+弥勒夏彦	mi le xia yan	190
+弥勒雪彦	mi le xue yan	184
+弥勒一族	mi le yi zu	124
+弥勒右狂	mi le you kuang	187
+弥勒紫纹	mi le zi wen	183
+魔里人	mo li ren	235
+魔女皇后	mo nv huang hou	223
+魔女狩猎	mo nv shou lie	221
+摩神猎马	mo shen lie ma	82
+摩神绮女	mo shen qi nv	81
+鸟翔拟	niao xiang ni	80
+七个弥勒	qi ge mi le	125
+奇罗罗	qi luo luo	192
+七头目	qi tou mu	29
+千羽黑鹤之舞	qian yu hei he zhi wu	4
+抢夺屋	qiang duo wu	284
+丘比特之塔	qiu bi te zhi ta	45
+秋木	qiu mu	242
+秋木刘邦	qiu mu liu bang	240
+人面果	ren mian guo	105
+赛蝶	sai die	172
+三骑士	san qi shi	84
+沙利耶	sha li ye	46
+闪光支配者	shan guang zhi pei zhe	97
+闪灵	shan ling	289
+闪灵二人组	shan ling er ren zu	290
+上层居民	shang ceng ju min	62
+蛇咬	she yao	93
+神的记述	shen de ji shu	217
+深山幻舟	shen shan huan zhou	164
+神之子	shen zhi zi	208
+圣痕	sheng hen	9
+士度	shi du	247
+十花	shi hua	216
+氏家	shi jia	20
+氏家火生留	shi jia huo sheng liu	18
+尸镜	shi jing	213
+尸蛮	shi man	210
+十三弦	shi san xian	25
+史特拉迪巴	shi te la di ba	103
+十円小弟	shi yuan xiao di	47
+时贞	shi zhen	194
+兽笛	shou di	101
+狩猎魔女	shou lie mo nv	222
+受诅咒的骑士	shou zu zhou de qi shi	122
+耍弦的	shua xian de	115
+水城夏实	shui cheng xia shi	253
+水爬	shui pa	168
+朔罗	shuo luo	228
+死报星	si bao xing	37
+四木族	si mu zu	236
+四天王	si tian wang	79
+四弦	si xian	3
+四弦草之介	si xian cao zhi jie	1
+太极石	tai ji shi	67
+天堂之门	tian tang zhi men	10
+天野	tian ye	283
+天野银次	tian ye yin ci	281
+天子峰	tian zi feng	135
+天子峰猛	tian zi feng meng	134
+统合者	tong he zhe	8
+土龙拟	tu long ni	70
+退化香	tui hua xiang	58
+托拉斯智囊团	tuo la si zhi nang tuan	71
+玩弦的	wan xian de	116
+王波儿	wang bo er	273
+忘却香	wang que xiang	53
+涡龙焰	wo long yan	24
+巫毒之王	wu du zhi wang	85
+巫毒之子	wu du zhi zi	86
+无量新月	wu liang xin yue	48
+无名院	wu ming yuan	170
+无名院赛蝶	wu ming yuan sai die	171
+雾人	wu ren	161
+舞矢	wu shi	16
+无限城	wu xian cheng	129
+无闸先生	wu zha xian sheng	263
+西风鸟院	xi feng niao yuan	66
+夏木	xia mu	245
+夏木亚纹	xia mu ya wen	243
+夏实	xia shi	254
+夏彦	xia yan	196
+仙洞	xian dong	41
+仙洞伶奈	xian dong ling nai	40
+弦术	xian shu	145
+弦术师	xian shu shi	144
+鲜血小丑	xian xue xiao chou	201
+弦之花月	xian zhi hua yue	104
+弦咒缚	xian zhou fu	107
+小姬笕流	xiao ji jian liu	227
+小姬笕流布衣术	xiao ji jian liu bu yi shu	225
+笑师	xiao shi	200
+笑师春树	xiao shi chun shu	198
+小圆	xiao yuan	219
+邪马人	xie ma ren	269
+邪眼	xie yan	209
+邪眼男	xie yan nan	260
+邪眼之王	xie yan zhi wang	257
+形而	xing er	177
+旋风掌	xuan feng zhang	34
+血红十字架	xue hong shi zi jia	112
+血红之盾	xue hong zhi dun	110
+血红之剑	xue hong zhi jian	111
+雪彦	xue yan	191
+薰流	xun liu	238
+驯兽师	xun shou shi	246
+亚纹	ya wen	244
+夜半	ye ban	15
+叶条	ye tiao	21
+叶条夜	ye tiao ye	22
+业障	ye zhang	88
+银次	yin ci	282
+银蛮	yin man	214
+音羽	yin yu	251
+音羽圆	yin yu yuan	250
+影胧	ying long	89
+永远国度	yong yuan guo du	38
+右狂	you kuang	193
+游利	you li	17
+有量圆月	you liang yuan yue	49
+雨流	yu liu	155
+雨流俊树	yu liu jun shu	153
+欲灭香	yu mie xiang	55
+猿拟	yuan ni	90
+源水	yuan shui	131
+运送屋	yun song wu	286
+战栗贵公子	zhan li gui gong zi	278
+蜘蛛雾人	zhi zhu wu ren	162
+中传	zhong chuan	77
+中间人	zhong jian ren	143
+咒刺绣	zhou ci xiu	106
+灼龙	zhuo long	52
+紫纹	zi wen	182
+奏蝉丸	zou chan wan	166
+钻石灰尘	zuan shi hui chen	61

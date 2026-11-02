@@ -1,0 +1,72 @@
+# 词库名称: 游戏王卡组名称全集
+# 词库分类: 其他
+# 词库描述: 游戏王卡组名称全集，由本人自己维护。
+# 词条样例: 斗魂、骚骚虫、大和神、法老的化身、达尔克
+# 解析词数: 65
+# 解析异常: 0
+
+暗黑暗杀者	an hei an sha zhe	57
+暗黑共鸣者	an hei gong ming zhe	33
+暗黑链齿怪	an hei lian chi guai	31
+暗黑终结龙	an hei zhong jie long	15
+暗灵使	an ling shi	51
+冰结界之龙	bing jie jie zhi long	2
+超能破坏者	chao neng po huai zhe	45
+达尔克	da er ke	50
+大和神	da he shen	59
+大块石人	da kuai shi ren	30
+氮素同调士	dan su tong diao shi	24
+氮素战士	dan su zhan shi	10
+斗魂	dou hun	62
+多块石人	duo kuai shi ren	9
+多米诺	duo mi nuo	63
+法老的化身	fa lao de hua shen	56
+废品坠击	fei pin zhui ji	64
+光道祭司	guang dao ji si	49
+光辉终结龙	guang hui zhong jie long	14
+滚滚球	gun gun qiu	37
+合成龙	he cheng long	36
+护盾战士	hu dun zhan shi	27
+寂寂虫	ji ji chong	60
+机雷化	ji lei hua	18
+机械兔	ji xie tu	52
+剑斗兽	jian dou shou	47
+简易调和	jian yi tiao he	65
+进化光焰	jin hua guang yan	20
+金华猫	jin hua mao	58
+精神防护者	jing shen fang hu zhe	41
+精神界恶魔	jing shen jie e mo	13
+精神脑魔	jing shen nao mo	38
+狂球破碎爪	kuang qiu po sui zhao	19
+螺丝刺猬	luo si ci wei	25
+秘学家	mi xue jia	39
+魔力人造人	mo li ren zao ren	12
+牡蛎大王	mu li da wang	53
+念动攻击者	nian dong gong ji zhe	44
+念力墙蜗	nian li qiang wo	43
+念力司令官	nian li si ling guan	42
+女忍战士	nv ren zhan shi	55
+喷霞虫	pen xia chong	3
+骑斗	qi dou	46
+骚骚虫	sao sao chong	61
+神枪龙	shen qiang long	1
+神禽王亚力克特	shen qin wang ya li ke te	21
+十手武士	shi shou wu shi	34
+手铐龙	shou kao long	35
+双盾防护者	shuang dun fang hu zhe	32
+双管手枪龙	shuang guan shou qiang long	54
+死体守卫者	si ti shou wei zhe	26
+天眼通	tian yan tong	40
+乌尔贝鲁姆	wu er bei lu mu	5
+小块石人	xiao kuai shi ren	28
+新宇大贤者	xin yu da xian zhe	22
+新宇之怒	xin yu zhi nu	17
+星尘龙	xing chen long	11
+炎界魔神	yan jie mo shen	4
+一击推进士	yi ji tui jin shi	23
+伊洛金异虫	yi luo jin yi chong	16
+灾亡兽	zai wang shou	6
+真红魔龙	zhen hong mo long	8
+珍妮丝	zhen ni si	48
+正义盟军	zheng yi meng jun	7
+中块石人	zhong kuai shi ren	29

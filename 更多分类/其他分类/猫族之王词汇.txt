@@ -1,0 +1,71 @@
+# 词库名称: 猫族之王词汇
+# 词库分类: 其他
+# 词库描述: 写小说用的
+# 词条样例: 丛林矮人、古精灵上位精灵、虎人、狼人、熊人
+# 解析词数: 64
+# 解析异常: 0
+
+爱尔诺龙	ai er nuo long	17
+安科索雪域	an ke suo xue yu	12
+暗元素人	an yuan su ren	24
+暗之龙	an zhi long	15
+奥拉丁帝国	ao la ding di guo	7
+半精灵人	ban jing ling ren	51
+半兽人族	ban shou ren zu	62
+贝尔人	bei er ren	56
+冰元素人	bing yuan su ren	26
+伯尔人	bo er ren	58
+博帕斯帝国	bo pa si di guo	13
+赤龙	chi long	20
+丛林矮人	cong lin ai ren	54
+法恩思帝国	fa en si di guo	11
+法尤特龙	fa you te long	18
+费洛森森林	fei luo sen sen lin	2
+风元素人	feng yuan su ren	28
+狗身半兽人	gou shen ban shou ren	38
+古精灵上位精灵	gu jing ling shang wei jing ling	53
+光元素人	guang yuan su ren	27
+光之龙	guang zhi long	16
+海巨人	hai ju ren	21
+赫尔塔帝国	he er ta di guo	10
+虎人	hu ren	49
+狐人	hu ren	43
+火元素人	huo yuan su ren	31
+巨龙族	ju long zu	59
+巨人族	ju ren zu	60
+克罗特帝国	ke luo te di guo	5
+克曼基人	ke man ji ren	57
+库塞克大荒原	ku sai ke da huang yuan	1
+狼人	lang ren	48
+狼身半兽人	lang shen ban shou ren	39
+雷元素人	lei yuan su ren	25
+两蜥人	liang xi ren	32
+鹿身半兽人	lu shen ban shou ren	35
+洛克大沙漠	luo ke da sha mo	4
+马身半兽人	ma shen ban shou ren	36
+猫人	mao ren	45
+木精灵	mu jing ling	52
+萨帕塔高原	sa pa ta gao yuan	14
+森林巨人	sen lin ju ren	22
+山丘矮人	shan qiu ai ren	55
+蛇身半兽人	she shen ban shou ren	37
+狮人	shi ren	50
+狮身半兽人	shi shen ban shou ren	40
+兽人族	shou ren zu	63
+鼠人	shu ren	42
+水元素人	shui yuan su ren	29
+斯帝肯龙	si di ken long	19
+斯迈平原	si mai ping yuan	6
+松斯特帝国	song si te di guo	3
+特那平原	te na ping yuan	9
+土元素人	tu yuan su ren	30
+维辛斯大平原	wei xin si da ping yuan	8
+蜥蜴人	xi yi ren	33
+熊人	xiong ren	47
+岩石巨人	yan shi ju ren	23
+羊头人	yang tou ren	44
+翼人	yi ren	41
+鹰身半兽人	ying shen ban shou ren	34
+元素人族	yuan su ren zu	61
+云泽斯大陆	yun ze si da lu	64
+猪头人	zhu tou ren	46

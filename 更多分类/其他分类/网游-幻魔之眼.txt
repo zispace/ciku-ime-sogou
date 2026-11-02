@@ -1,0 +1,83 @@
+# 词库名称: 网游-幻魔之眼
+# 词库分类: 其它
+# 词库描述: 幻魔之眼是首款宠物兵器网游，以具有大厦、地铁、树林的城市为背景，动作打斗为主要内容，融合了角色扮演要素的3D格斗网游 更多《幻魔之眼》信息请浏览 http://xin.766.com/
+# 词条样例: 波特、伯特、长剑、沉默型、吹嘘型、多才多艺的女博士
+# 解析词数: 76
+# 解析异常: 0
+
+伯特	bo te	75
+波特	bo te	76
+长剑	chang jian	74
+沉默型	chen mo xing	73
+吹嘘型	chui xu xing	72
+纯洁型	chun jie xing	71
+地下水道	di xia shui dao	70
+断魂刀	duan hun dao	68
+断月斩	duan yue zhan	67
+多才多艺的女博士	duo cai duo yi de nv bo shi	66
+多血质型	duo xue zhi xing	65
+飞龙在天	fei long zai tian	64
+风雷无双	feng lei wu shuang	63
+服装店老板	fu zhuang dian lao ban	62
+高傲型	gao ao xing	61
+公园	gong yuan	60
+贯雷杀	guan lei sha	59
+鬼脚七	gui jiao qi	58
+鬼神	gui shen	57
+骸龙	hai long	56
+豪杰	hao jie	55
+琥珀	hu po	1
+慧空	hui kong	53
+慧明	hui ming	52
+回旋刀	hui xuan dao	54
+火翼	huo yi	51
+疾风十字刀	ji feng shi zi dao	50
+金渡	jin du	49
+精灵	jing ling	48
+老人	lao ren	47
+了尘	le chen	43
+雷暴	lei bao	46
+雷神之锤	lei shen zhi chui	45
+冷静型	leng jing xing	44
+裂空	lie kong	42
+猎杀者	lie sha zhe	41
+琉璃	liu li	40
+露娜	lu na	39
+露娜的父亲	lu na de fu qin	38
+落叶斩	luo ye zhan	37
+迷踪影	mi zong ying	36
+魔兽	mo shou	35
+怒风剑	nu feng jian	34
+霹雳	pi li	33
+破浪刀	po lang dao	32
+奇械	qi xie	31
+千年伯爵	qian nian bo jue	30
+清纯型	qing chun xing	29
+热血型	re xue xing	28
+三连击	san lian ji	27
+桑榆	sang yu	26
+食品商人	shi pin shang ren	25
+曙光基地	shu guang ji di	24
+顺从型	shun cong xing	23
+顺劈斩	shun pi zhan	22
+苏木	su mu	21
+淘气型	tao qi xing	20
+特维指挥官	te wei zhi hui guan	19
+天督	tian du	18
+天空骑士	tian kong qi shi	17
+调皮型	tiao pi xing	69
+无影脚	wu ying jiao	16
+小伯特	xiao bo te	13
+小波特	xiao bo te	14
+小伯特的父亲	xiao bo te de fu qin	12
+嚣张型	xiao zhang xing	15
+邪猫王	xie mao wang	11
+旋风腿	xuan feng tui	10
+玄月刀	xuan yue dao	9
+燕双飞	yan shuang fei	8
+耀星	yao xing	7
+勇士	yong shi	6
+语风	yu feng	5
+郁金夫人	yu jin fu ren	4
+镇压	zhen ya	3
+珠宝商人	zhu bao shang ren	2

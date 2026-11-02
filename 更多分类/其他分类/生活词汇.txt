@@ -1,0 +1,61 @@
+# 词库名称: 生活词汇
+# 词库分类: 其它
+# 词库描述: 个人高频词语
+# 词条样例: 丶紫色绒静弦、躺地板、莫勒班、小吾、组毛、女神的拯救
+# 解析词数: 54
+# 解析异常: 0
+
+阿特	a te	41
+绑腿	bang tui	38
+宝藏箱子	bao zang xiang zi	10
+北极星奏鸣曲	bei ji xing zou ming qu	7
+别激活	bie ji huo	34
+彩虹附魔卷	cai hong fu mo juan	14
+船墓	chuan mu	45
+锤娘	chui niang	23
+纯白染色剂	chun bai ran se ji	16
+纯黑染色剂	chun hei ran se ji	17
+丶紫色绒静弦	dian zi se rong jing xian	54
+盾娘	dun niang	24
+蒽蒽	en en	4
+法杖	fa zhang	29
+反引力风暴	fan yin li feng bao	5
+放大招	fang da zhao	39
+菲欧娜	fei ou na	32
+附魔卷	fu mo juan	20
+光辉突击	guang hui tu ji	8
+角力	jue li	9
+卡鲁	ka lu	27
+凯伊	kai yi	26
+凯子	kai zi	25
+库汉	ku han	49
+镰刀娘	lian dao niang	43
+烈士塔	lie shi ta	33
+龙泪	long lei	22
+洛奇英雄传	luo qi ying xiong zhuan	52
+罗切斯特	luo qie si te	48
+洛英	luo ying	51
+魔法粉	mo fa fen	13
+莫勒班	mo le ban	47
+茉莉花附魔卷	mo li hua fu mo juan	15
+女神的拯救	nv shen de zheng jiu	36
+噢噢	o o	2
+欧克拉的尖牙	ou ke la de jian ya	21
+炮鲁	pao lu	31
+疲劳药水	pi lao yao shui	40
+强化石	qiang hua shi	19
+染色剂	ran se ji	18
+赏金目标	shang jin mu biao	11
+速度救我	su du jiu wo	35
+躺地板	tang di ban	50
+无尽之刃	wu jin zhi ren	6
+小吾	xiao wu	42
+新月岛	xin yue dao	46
+伊菲	yi fei	28
+在副本	zai fu ben	1
+战镰	zhan lian	44
+肿么了	zhong me le	3
+祝福魔粉	zhu fu mo fen	12
+柱鲁	zhu lu	30
+紫色绒静弦	zi se rong jing xian	53
+组毛	zu mao	37

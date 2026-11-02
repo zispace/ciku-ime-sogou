@@ -1,0 +1,231 @@
+# 词库名称: 传统方术中杂术词汇
+# 词库分类: 其他
+# 词库描述: 传统方术中杂术词汇
+# 词条样例: 入地而没、飞灵八方术、飞登木星、飞登五星法、飞登火星
+# 解析词数: 224
+# 解析异常: 0
+
+艾虎	ai hu	165
+艾人	ai ren	166
+按天庭法	an tian ting fa	81
+白虎七变法	bai hu qi bian fa	154
+搬运术	ban yun shu	25
+宝照法	bao zhao fa	83
+北海术	bei hai shu	160
+奔辰	ben chen	113
+变化术	bian hua shu	84
+兵解	bing jie	126
+步罡踏斗	bu gang ta dou	128
+步三纲	bu san gang	130
+步天纲	bu tian gang	129
+藏形匿影术	cang xing ni ying shu	2
+测人隐事	ce ren yin shi	69
+彻视	che shi	125
+乘蹻	cheng jiao	58
+乘虚御空术	cheng xu yu kong shu	57
+叱石成羊	chi shi cheng yang	159
+出入无间	chu ru wu jian	158
+出神	chu shen	155
+出有入无术	chu you ru wu shu	157
+刺地成井	ci di cheng jing	109
+慈石悬井	ci shi xuan jing	20
+雌雄剑	ci xiong jian	19
+蹙面为翁	cu mian wei weng	3
+撮壤为山	cuo rang wei shan	12
+撮土为丸	cuo tu wei wan	13
+倒行法	dao xing fa	56
+倒悬	dao xuan	55
+登刀梯	deng dao ti	28
+登六绝	deng liu jue	27
+洞见五脏	dong jian wu zang	72
+洞视	dong shi	71
+渡水不用舟	du shui bu yong zhou	32
+断脚相续	duan jiao xiang xu	45
+断桥复续	duan qiao fu xu	46
+断舌复续	duan she fu xu	47
+饵钓于盘	er diao yu pan	74
+耳视目听	er shi mu ting	152
+耳闻千里	er wen qian li	151
+反行法	fan xing fa	184
+飞步	fei bu	215
+飞登火星	fei deng huo xing	209
+飞登金星	fei deng jin xing	208
+飞登木星	fei deng mu xing	211
+飞登水星	fei deng shui xing	212
+飞登土星	fei deng tu xing	213
+飞登五星法	fei deng wu xing fa	210
+飞剑	fei jian	207
+飞解脱网	fei jie tuo wang	206
+飞灵八方术	fei ling ba fang shu	214
+分身术	fen shen shu	180
+分形	fen xing	181
+拂童法	fu tong fa	110
+服雾法	fu wu fa	88
+割脉碎头	ge mai sui tou	29
+古镜	gu jing	164
+谷仙术	gu xian shu	120
+还形烛	hai xing zhu	131
+含笑为妇	han xiao wei fu	121
+劾鬼魅	he gui mei	85
+合众鱼鳖	he zhong yu bie	136
+虎豹耕耘	hu bao geng yun	102
+呼甲戌神	hu jia xu shen	99
+呼甲子神	hu jia zi shen	100
+虎蹻	hu jiao	101
+壶中术	hu zhong shu	64
+划地成火坑	hua di cheng huo keng	148
+画地为河	hua di wei he	106
+化虎术	hua hu shu	182
+划江成路	hua jiang cheng lu	147
+画瓦	hua wa	108
+画瓦作龟	hua wa zuo gui	107
+化形	hua xing	183
+幻茶	huan cha	169
+换骨	huan gu	59
+幻化	huan hua	173
+幻伎	huan ji	171
+幻人	huan ren	174
+幻术	huan shu	172
+幻戏	huan xi	170
+换心	huan xin	60
+回背	hui bei	141
+回晨转玄术	hui chen zhuan xuan shu	140
+回风术	hui feng shu	142
+灰人	hui ren	150
+火遁	huo dun	178
+火解	huo jie	177
+火术	huo shu	179
+寄打	ji da	41
+剪帛为蝶	jian bo wei die	42
+见地下物	jian di xia wu	189
+见鬼术	jian gui shu	188
+剑解	jian jie	73
+剪纸为日	jian zhi wei ri	44
+剪纸为鱼	jian zhi wei yu	43
+解形	jie xing	23
+解形遁变法	jie xing dun bian fa	22
+金遁	jin dun	91
+金解	jin jie	90
+金镜	jin jing	89
+金人代形	jin ren dai xing	93
+金水分形	jin shui fen xing	92
+九寸明镜	jiu cun ming jing	222
+踞地为儿	ju di wei er	11
+拘录	ju lu	103
+枯树复生	ku shu fu sheng	80
+老君明照法	lao jun ming zhao fa	146
+立规之法	li gui zhi fa	153
+六鼻镜	liu bi jing	176
+龙蹻	long jiao	161
+密器开花	mi qi kai hua	40
+明灯内观法	ming deng nei guan fa	98
+明镜洞鉴	ming jing dong jian	96
+明照法	ming zhao fa	97
+摩镜药	mo jing yao	6
+摩照法	mo zhao fa	7
+墨汁咒符	mo zhi zhou fu	9
+墨子术	mo zi shu	10
+木遁	mu dun	203
+木解	mu jie	202
+木神	mu shen	204
+内观照法	nei guan zhao fa	190
+蹑六纪	nie liu ji	5
+诺皋	nuo gao	53
+偶人	ou ren	48
+霹雳木	pi li mu	1
+七童卧斗法	qi tong wo dou fa	224
+青蚨还钱	qing fu huan qian	112
+顷刻开花	qing ke kai hua	87
+取物	qu wu	111
+逡巡酒	qun xun jiu	51
+忍寒暑	ren han shu	115
+日行千里	ri xing qian li	186
+日月镜	ri yue jing	187
+肉身不倒	rou shen bu dao	139
+入地而没	ru di er mei	223
+三蹻	san jiao	220
+三里雾	san li wu	221
+少君术	shao jun shu	191
+摄魂	she hun	26
+神游	shen you	66
+神杖法	shen zhang fa	68
+神枕法	shen zhen fa	67
+升斗法	sheng dou fa	185
+石敢当	shi gan dang	162
+始皇方镜	shi huang fang jing	82
+尸解	shi jie	216
+束带入火	shu dai ru huo	132
+术画	shu hua	163
+漱水灭火	shu shui mie huo	17
+水遁	shui dun	168
+水解	shui jie	167
+四规之道	si gui zhi dao	156
+诵五兵名	song wu bing ming	70
+算心术	suan xin shu	18
+缩地术	suo di shu	15
+缩龙成寸	suo long cheng cun	16
+桃汤	tao tang	63
+桃枝	tao zhi	62
+通天犀角	tong tian xi jiao	52
+吐丹	tu dan	145
+土遁	tu dun	219
+土解	tu jie	218
+吞刀吐火	tun dao tu huo	127
+丸泥为马	wan ni wei ma	217
+卧斗	wo dou	105
+五遁	wu dun	194
+五鬼搬运法	wu gui ban yun fa	199
+无疾镜	wu ji jing	205
+五解	wu jie	192
+五雷法	wu lei fa	193
+五里雾	wu li wu	200
+五神人	wu shen ren	198
+五神通	wu shen tong	197
+五通神	wu tong shen	196
+五脱	wu tuo	195
+五行术	wu xing shu	201
+吸金药	xi jin yao	143
+席水而坐	xi shui er zuo	54
+溪水逆流	xi shui ni liu	21
+檄召术	xi zhao shu	4
+啸聚群雀	xiao ju qun que	50
+形解销化	xing jie xiao hua	133
+行六害	xing liu hai	144
+兴云起火	xing yun qi huo	135
+兴云起雾	xing yun qi wu	134
+炫惑之术	xuan huo zhi shu	65
+削楫为脯	xue ji wei pu	78
+噀酒	xun jiu	8
+佯死	yang si	94
+以酒灭火	yi jiu mie huo	175
+役雷术	yi lei shu	122
+易貌	yi mao	95
+役使六丁	yi shi liu ding	124
+役使六丁神女	yi shi liu ding shen nv	123
+移灾	yi zai	49
+隐地八术	yin di ba shu	39
+隐景儛天术	yin jing wu tian shu	35
+隐沦	yin lun	37
+隐沦飞霄术	yin lun fei xiao shu	36
+隐身术	yin shen shu	38
+隐循解形	yin xun jie xing	34
+荧火丸	ying huo wan	79
+游仙枕	you xian zhen	30
+游月宫	you yue gong	31
+禹步	yu bu	75
+鱼龙立现	yu long li xian	86
+枣木飞车	zao mu fei che	104
+掌心雷	zhang xin lei	33
+照虚耗	zhao xu hao	24
+磔犬止风	zhe quan zhi feng	14
+纸月	zhi yue	114
+执杖成林	zhi zhang cheng lin	149
+钟馗捉鬼图	zhong kui zhuo gui tu	76
+种木生瓜	zhong mu sheng gua	77
+竹杖治病	zhu zhang zhi bing	138
+酌水为酒	zhuo shui wei jiu	61
+自解	zi jie	137
+坐见八极	zuo jian ba ji	119
+坐空虚	zuo kong xu	116
+坐在立亡	zuo zai li wang	118
+坐致行厨	zuo zhi xing chu	117

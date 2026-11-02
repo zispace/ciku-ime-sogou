@@ -1,0 +1,93 @@
+# 词库名称: 乡村医生协会
+# 词库分类: 其他
+# 词库描述: 隐峰乡村医生协会专用
+# 词条样例: 杨寨村、欢喜村、黄龙村、宝月村、农科村
+# 解析词数: 86
+# 解析异常: 0
+
+宝月村	bao yue cun	74
+蔡刚	cai gang	47
+曾显东	ceng xian dong	61
+曾显军	ceng xian jun	60
+陈春华	chen chun hua	35
+陈文福	chen wen fu	32
+段照龙	duan zhao long	48
+福泉村	fu quan cun	78
+福田村	fu tian cun	65
+高皇村	gao huang cun	73
+韩城村	han cheng cun	75
+红桥村	hong qiao cun	69
+胡云	hu yun	54
+欢喜村	huan xi cun	80
+黄龙村	huang long cun	77
+黄仁福	huang ren fu	43
+黄仕福	huang shi fu	41
+黄天丽	huang tian li	37
+黄天生	huang tian sheng	44
+湔江村	jian jiang cun	79
+建设村	jian she cun	72
+雷鸣	lei ming	53
+雷旭芝	lei xu zhi	36
+雷雪梅	lei xue mei	46
+雷志华	lei zhi hua	51
+雷洲建	lei zhou jian	55
+李廷旭	li ting xu	56
+廖洪芝	liao hong zhi	31
+廖明强	liao ming qiang	59
+刘光全	liu guang quan	33
+刘华	liu hua	45
+刘章菊	liu zhang ju	62
+陆萍	lu ping	39
+梅远生	mei yuan sheng	40
+碾河村	nian he cun	64
+农科村	nong ke cun	71
+盘龙村	pan long cun	67
+青滩村	qing tan cun	68
+庆云村	qing yun cun	86
+寿增村	shou zeng cun	83
+双槐村	shuang huai cun	70
+塔南村	ta nan cun	76
+唐明德	tang ming de	58
+唐统才	tang tong cai	49
+天台村	tian tai cun	66
+万和村	wan he cun	85
+吴成波	wu cheng bo	57
+新建村	xin jian cun	84
+徐元东	xu yuan dong	63
+杨丽	yang li	50
+杨雨明	yang yu ming	34
+杨寨村	yang zhai cun	82
+姚果	yao guo	42
+隐峰镇福泉村福田卫生二站	yin feng zhen fu quan cun fu tian wei sheng er zhan	5
+隐峰镇福泉村福田卫生三站	yin feng zhen fu quan cun fu tian wei sheng san zhan	4
+隐峰镇福泉村福田卫生一站	yin feng zhen fu quan cun fu tian wei sheng yi zhan	6
+隐峰镇福泉村碾河卫生站	yin feng zhen fu quan cun nian he wei sheng zhan	3
+隐峰镇欢喜村卫生站	yin feng zhen huan xi cun wei sheng zhan	10
+隐峰镇黄龙村卫生二站	yin feng zhen huang long cun wei sheng er zhan	1
+隐峰镇黄龙村卫生一站	yin feng zhen huang long cun wei sheng yi zhan	2
+隐峰镇湔江村盘龙卫生二站	yin feng zhen jian jiang cun pan long wei sheng er zhan	8
+隐峰镇湔江村盘龙卫生一站	yin feng zhen jian jiang cun pan long wei sheng yi zhan	9
+隐峰镇湔江村天台卫生站	yin feng zhen jian jiang cun tian tai wei sheng zhan	7
+隐峰镇庆云村庆云卫生二站	yin feng zhen qing yun cun qing yun wei sheng er zhan	29
+隐峰镇庆云村庆云卫生一站	yin feng zhen qing yun cun qing yun wei sheng yi zhan	30
+隐峰镇庆云村塔南卫生二站	yin feng zhen qing yun cun ta nan wei sheng er zhan	27
+隐峰镇庆云村塔南卫生三站	yin feng zhen qing yun cun ta nan wei sheng san zhan	26
+隐峰镇庆云村塔南卫生一站	yin feng zhen qing yun cun ta nan wei sheng yi zhan	28
+隐峰镇寿增村农科卫生二站	yin feng zhen shou zeng cun nong ke wei sheng er zhan	19
+隐峰镇寿增村农科卫生三站	yin feng zhen shou zeng cun nong ke wei sheng san zhan	18
+隐峰镇寿增村农科卫生一站	yin feng zhen shou zeng cun nong ke wei sheng yi zhan	20
+隐峰镇寿增村双槐卫生二站	yin feng zhen shou zeng cun shuang huai wei sheng er zhan	16
+隐峰镇寿增村双槐卫生一站	yin feng zhen shou zeng cun shuang huai wei sheng yi zhan	17
+隐峰镇万和村宝月卫生站	yin feng zhen wan he cun bao yue wei sheng zhan	23
+隐峰镇万和村韩城卫生二站	yin feng zhen wan he cun han cheng wei sheng er zhan	24
+隐峰镇万和村韩城卫生一站	yin feng zhen wan he cun han cheng wei sheng yi zhan	25
+隐峰镇新建村高皇卫生站	yin feng zhen xin jian cun gao huang wei sheng zhan	22
+隐峰镇新建村建设卫生站	yin feng zhen xin jian cun jian she wei sheng zhan	21
+隐峰镇杨寨村红桥卫生站	yin feng zhen yang zhai cun hong qiao wei sheng zhan	14
+隐峰镇杨寨村卫生站	yin feng zhen yang zhai cun wei sheng zhan	15
+隐峰镇忠元村青滩卫生站	yin feng zhen zhong yuan cun qing tan wei sheng zhan	11
+隐峰镇忠元村卫生二站	yin feng zhen zhong yuan cun wei sheng er zhan	12
+隐峰镇忠元村卫生一站	yin feng zhen zhong yuan cun wei sheng yi zhan	13
+尹显清	yin xian qing	52
+忠元村	zhong yuan cun	81
+周成芳	zhou cheng fang	38

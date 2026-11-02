@@ -1,0 +1,101 @@
+# 词库名称: 数字大写
+# 词库分类: 其他
+# 词库描述: 大写数字
+# 词条样例: 壹、肆、陆、玖、肆拾
+# 解析词数: 94
+# 解析异常: 0
+
+捌	ba	87
+捌佰	ba bai	68
+捌佰万	ba bai wan	40
+捌分	ba fen	13
+捌角	ba jiao	3
+捌仟	ba qian	59
+捌仟万	ba qian wan	31
+捌拾	ba shi	77
+捌万	ba wan	50
+捌亿	ba yi	22
+贰	er	93
+贰佰	er bai	74
+贰佰万	er bai wan	46
+贰分	er fen	19
+贰角	er jiao	9
+贰仟	er qian	65
+贰仟万	er qian wan	37
+贰拾	er shi	83
+贰万	er wan	56
+贰亿	er yi	28
+玖	jiu	86
+玖佰	jiu bai	67
+玖佰万	jiu bai wan	39
+玖分	jiu fen	12
+玖角	jiu jiao	2
+玖仟	jiu qian	58
+玖仟万	jiu qian wan	30
+玖拾	jiu shi	76
+玖万	jiu wan	49
+玖亿	jiu yi	21
+零	ling	85
+零分	ling fen	11
+零角	ling jiao	1
+陆佰	liu bai	70
+陆佰万	liu bai wan	42
+陆仟	liu qian	61
+陆仟万	liu qian wan	33
+陆拾	liu shi	79
+陆万	liu wan	52
+陆亿	liu yi	24
+陆	lu	89
+陆分	lu fen	15
+陆角	lu jiao	5
+柒	qi	88
+柒佰	qi bai	69
+柒佰万	qi bai wan	41
+柒分	qi fen	14
+柒角	qi jiao	4
+柒仟	qi qian	60
+柒仟万	qi qian wan	32
+柒拾	qi shi	78
+柒万	qi wan	51
+柒亿	qi yi	23
+叁	san	92
+叁佰	san bai	73
+叁佰万	san bai wan	45
+叁分	san fen	18
+叁角	san jiao	8
+叁仟	san qian	64
+叁仟万	san qian wan	36
+叁拾	san shi	82
+叁万	san wan	55
+叁亿	san yi	27
+拾万	shi wan	48
+肆	si	91
+肆佰	si bai	72
+肆佰万	si bai wan	44
+肆分	si fen	17
+肆角	si jiao	7
+肆仟	si qian	63
+肆仟万	si qian wan	35
+肆拾	si shi	81
+肆万	si wan	54
+肆亿	si yi	26
+伍	wu	90
+伍佰	wu bai	71
+伍佰万	wu bai wan	43
+伍分	wu fen	16
+伍角	wu jiao	6
+伍仟	wu qian	62
+伍仟万	wu qian wan	34
+伍拾	wu shi	80
+伍万	wu wan	53
+伍亿	wu yi	25
+壹	yi	94
+壹佰	yi bai	75
+壹佰万	yi bai wan	47
+壹分	yi fen	20
+壹角	yi jiao	10
+壹仟	yi qian	66
+壹仟万	yi qian wan	38
+壹拾	yi shi	84
+壹万	yi wan	57
+壹亿	yi yi	29

@@ -1,0 +1,212 @@
+# 词库名称: 安卓：矩阵潜袭
+# 词库分类: 其它
+# 词库描述: 桌游《安卓：矩阵潜袭》的词库。包含所有卡牌的正式中文名称和游戏中使用了的专用词汇
+# 词条样例: 矩阵潜袭、研发中心、操控器、肢体伤害、信用点、中转
+# 解析词数: 205
+# 解析异常: 0
+
+阿多尼斯营销计划	a duo ni si ying xiao ji hua	121
+阿米蒂奇代码破解	a mi di qi dai ma po jie	126
+半机械人	ban ji xie ren	44
+变脸者	bian lian zhe	170
+病毒	bing du	7
+冰墙	bing qiang	70
+财阀们的忠诚	cai fa men de zhong cheng	105
+操控器	cao kong qi	200
+测试暗门	ce shi an men	152
+查封账户	cha feng zhang hu	91
+拆解式潜袭	chai jie shi qian xi	178
+场所	chang suo	3
+程序	cheng xu	15
+赤松内存芯片	chi song nei cun xin pian	141
+创造美好世界	chuang zao mei hao shi jie	80
+创造未来	chuang zao wei lai	123
+存储栈	cun chu zhan	199
+待宰羔羊	dai zai gao yang	161
+档案库	dang an ku	202
+低劣	di lie	2
+迪燃	di ran	145
+豆茎授权金	dou jing shou quan jin	75
+渡边秋太郎	du bian qiu tai lang	97
+读取	du qu	184
+短路	duan lu	11
+短路模块	duan lu mo kuai	12
+对冲基金	dui chong ji jin	63
+堆阵	dui zhen	198
+恶意收购	e yi shou gou	79
+反叛者	fan pan zhe	181
+防火墙	fang huo qiang	59
+防卫	fang wei	38
+防卫转包合同	fang wei zhuan bao he tong	77
+废除	fei chu	182
+飞龙	fei long	168
+分解	fen jie	13
+分解模块	fen jie mo kuai	14
+伏击	fu ji	35
+腐蚀者	fu shi zhe	174
+改造	gai zao	20
+改装	gai zhuang	144
+戈尔迪之刃	ge er di zhi ren	136
+个性化定制	ge xing hua ding zhi	139
+工具箱	gong ju xiang	138
+工作	gong zuo	21
+观察者	guan cha zhe	48
+管理员	guan li yuan	27
+管线	guan xian	133
+广告	guang gao	36
+归档的记忆	gui dang de ji yi	119
+哈德良之墙	ha de liang zhi qiang	71
+哈斯	ha si	124
+哈斯生化	ha si sheng hua	125
+海姆达尔	hai mu da er	116
+黑魔典籍	hei mo dian ji	175
+黑色行动	hei se xing dong	30
+红鲱鱼	hong fei yu	84
+后台	hou tai	6
+幻境所的货物	huan jing suo de huo wu	117
+毁灭者	hui mie zhe	54
+灰色行动	hui se xing dong	31
+辉夜港的货物	hui ye gang de huo wu	73
+混合矿业公司	hun he kuang ye gong si	65
+极光	ji guang	155
+激进的助理	ji jin de zhu li	120
+寄生虫	ji sheng chong	169
+既视感	ji shi gan	179
+加速版本测试	jia su ban ben ce shi	122
+焦土政策	jiao tu zheng ce	74
+交易	jiao yi	33
+校正	jiao zheng	142
+解码	jie ma	9
+解码模块	jie ma mo kuai	10
+接入全球保卫组	jie ru quan qiu bao wei zu	127
+揭示	jie shi	185
+金甲虫计划	jin jia chong ji hua	107
+警报	jing bao	57
+静电墙	jing dian qiang	60
+荆棘墙	jing ji qiang	98
+巨灵	ju ling	172
+巨型企业	ju xing qi ye	46
+矩阵分析者	ju zhen fen xi zhe	86
+矩阵潜袭	ju zhen qian xi	205
+巨作	ju zuo	135
+凯特	kai te	146
+可重生信用点	ke chong sheng xin yong dian	190
+空梯管理局信号源	kong ti guan li ju xin hao yuan	89
+控制台	kong zhi tai	17
+狂界酒吧	kuang jie jiu ba	165
+狂热式入侵	kuang re shi ru qin	177
+扩张	kuo zhang	39
+雷姆利亚破解机	lei mu li ya po jie ji	157
+门禁	men jin	56
+谜团	mi tuan	62
+脑部伤害	nao bu shang hai	197
+脑伤	nao shang	196
+内线操作	nei xian cao zuo	159
+逆法者	ni fa zhe	164
+匿名信息	ni ming xin xi	92
+女座头市	nv zuo tou shi	115
+培养基	pei yang ji	171
+偏导器	pian dao qi	50
+屏障	ping zhang	55
+破坏	po huai	22
+破解器	po jie qi	201
+破烂的房间	po lan de fang jian	150
+破门槌	po men chui	137
+潜入	qian ru	130
+潜袭	qian xi	23
+强制谈判	qiang zhi tan pan	76
+区域	qu yu	25
+全套	quan tao	106
+人间会社	ren jian hui she	110
+人脉	ren mai	28
+忍者	ren zhe	153
+日美裔	ri mei yi	108
+肉伤	rou shang	192
+赛博补给器	sai bo bu gei qi	176
+杀伤	sha shang	52
+设施	she shi	34
+射手	she shou	72
+蛇蝎美人	she xie mei ren	154
+神符试验项目	shen fu shi yan xiang mu	94
+神经电磁脉冲	shen jing dian ci mai chong	104
+神经枢武士刀	shen jing shu wu shi dao	99
+圣地亚哥	sheng di ya ge	163
+生化人	sheng hua ren	53
+生化人劳工	sheng hua ren lao gong	118
+升级	sheng ji	29
+圣加州城际电网	sheng jia zhou cheng ji dian wang	83
+胜券在握	sheng quan zai wo	129
+时点	shi dian	189
+事件	shi jian	24
+事务	shi wu	32
+实验性数据	shi yan xing shu ju	111
+收费站	shou fei zhan	85
+狩猎者	shou lie zhe	61
+数据暗雷	shu ju an lei	100
+数据商贩	shu ju shang fan	149
+数据乌鸦	shu ju wu ya	87
+数据吸食虫	shu ju xi shi chong	173
+私人防卫军	si ren fang wei jun	66
+塑形者	su xing zhe	147
+锁定	suo ding	186
+特别订单	te bie ding dan	158
+特性	te xing	47
+突发新闻	tu fa xin wen	93
+兔穴	tu xue	140
+团队清道夫	tuan dui qing dao fu	112
+万色草	wan se cao	128
+网盾	wang dun	134
+网际传媒	wang ji chuan mei	96
+亡命徒	wang ming tu	156
+网伤	wang shang	194
+网域伤害	wang yu shang hai	195
+维克托	wei ke tuo	114
+威兰	wei lan	81
+威兰财团	wei lan cai tuan	82
+伪造激活指令	wei zao ji huo zhi ling	160
+陷阱	xian jing	49
+销毁	xiao hui	183
+心理图像分析	xin li tu xiang fen xi	90
+芯片	xin pian	18
+信用点	xin yong dian	191
+信元传送门	xin yuan chuan song men	102
+虚假目标	xu jia mu biao	148
+虚拟	xu ni	4
+悬赏通告	xuan shang tong gao	78
+旋转炮塔	xuan zhuan pao ta	113
+研发中心	yan fa zhong xin	203
+研究	yan jiu	41
+研究工作站	yan jiu gong zuo zhan	68
+议案	yi an	42
+异类	yi lei	26
+伊索的典当铺	yi suo de dian dang pu	132
+银行任职	yin hang ren zhi	151
+硬件	ying jian	19
+影子	ying zi	69
+诱饵	you er	101
+犹格	you ge	167
+幽灵分部	you ling fen bu	88
+优先征用	you xian zheng yong	67
+预知	yu zhi	103
+远程	yuan cheng	1
+原创	yuan chuang	40
+原生人	yuan sheng ren	43
+凿墙者	zao qiang zhe	166
+造物者之眼	zao wu zhe zhi yan	143
+噪音	zao yin	180
+账户虹吸	zhang hu hong xi	162
+掌上营销计划	zhang shang ying xiao ji hua	64
+智能模块	zhi neng mo kuai	8
+肢体伤害	zhi ti shang hai	193
+制造新闻	zhi zao xin wen	95
+中转	zhong zhuan	187
+中转器	zhong zhuan qi	16
+转基因人	zhuan ji yin ren	45
+追踪	zhui zong	188
+追踪者	zhui zong zhe	51
+资产	zi chan	37
+自毁结构体	zi hui jie gou ti	131
+子进程	zi jin cheng	58
+自我进化	zi wo jin hua	109
+资源	zi yuan	5
+总部	zong bu	204

@@ -1,0 +1,142 @@
+# 词库名称: 可爱符号
+# 词库分类: 其它
+# 词库描述: 这是一些可爱的表情符号
+# 词条样例: 辫子、鼻毛、益o便秘、包在我身上、啵啵、哎哟哟
+# 解析词数: 135
+# 解析异常: 0
+
+哎哟哟	ai yo yo	135
+凹凸曼	ao tu man	134
+拜托啦人	bai tuo la ren	131
+抱抱	bao bao	129
+抱抱爻	bao bao yao	130
+包在我身上	bao zai wo shen shang	128
+鄙视你	bi shi ni	124
+辫子	bian zi	126
+瘪嘴	bie zui	17
+冰天雪地掩面泪奔	bing tian xue di yan mian lei ben	82
+啵啵	bo bo	123
+不吃	bu chi	14
+不懂	bu dong	122
+不是我干的	bu shi wo gan de	119
+不屑	bu xie	118
+不要	bu yao	117
+擦眼泪	ca yan lei	115
+惨了	can le	116
+叉腰	cha yao	22
+抽泣	chou qi	114
+呆滞	dai zhi	111
+等等我我我	deng deng wo wo wo	110
+低落	di luo	108
+低头	di tou	107
+点头	dian tou	109
+嘟嘴	du zui	105
+对不起	dui bu qi	106
+呃被发现了	e bei fa xian le	127
+呃我	e wo	12
+飞吻	fei wen	103
+乀乀去去去	fu fu qu qu qu	60
+嘎嘎嘎	ga ga ga	102
+干杯	gan bei	101
+高实在是高	gao shi zai shi gao	100
+告状	gao zhuang	99
+歌啦啦啦	ge la la la	89
+跟你说厚	gen ni shuo hou	98
+狗狗	gou gou	97
+鼓掌	gu zhang	4
+鼓掌鼓掌	gu zhang gu zhang	3
+咳咳	hai hai	10
+含泪挥手帕	han lei hui shou pa	133
+好吧	hao ba	96
+好香	hao xiang	9
+好主意	hao zhu yi	95
+喝西北风彡	he xi bei feng san	21
+呼唤	hu huan	94
+呼幸好幸好	hu xing hao xing hao	37
+挥手帕	hui shou pa	132
+就你	jiu ni	93
+就你好了	jiu ni hao le	28
+就是他	jiu shi ta	27
+举手	ju shou	92
+看好你哦	kan hao ni o	91
+靠什么东西	kao shen me dong xi	55
+苦恼	ku nao	86
+困揉眼睛	kun rou yan jing	87
+啦啦啦	la la la	84
+来呀挑衅	lai ya tiao xin	85
+冷笑	leng xiao	81
+楞住	leng zhu	5
+两罐纸星星	liang guan zhi xing xing	11
+铃铃铃	ling ling ling	73
+没办法	mei ban fa	80
+没人在哦	mei ren zai o	79
+媚眼	mei yan	31
+咪咪人	mi mi ren	20
+秘密一一	mi mi yi yi	6
+咩哈哈哈哈	mie ha ha ha ha	77
+蔑视	mie shi	76
+皿哪里跑	min na li pao	74
+摸摸头	mo mo tou	75
+那边那个	na bian na ge	26
+你给我回来	ni gei wo hui lai	23
+你回来啦	ni hui lai la	71
+捏耳朵	nie er duo	70
+怕怕爻	pa pa yao	67
+拍手拍手	pai shou pai shou	69
+拍桌狂笑	pai zhuo kuang xiao	68
+丬别走啊	pan bie zou a	125
+飘飘然	piao piao ran	65
+乒乓球	ping pang qiu	66
+起床	qi chuang	64
+起床啦	qi chuang la	62
+期待	qi dai	61
+去下厕厕	qu xia ce ce	45
+彡彡衰	san san shuai	53
+闪人	shan ren	57
+伤心	shang xin	83
+神啊	shen a	56
+是不是你	shi bu shi ni	72
+失落	shi luo	54
+手指戳戳	shou zhi chuo chuo	112
+手肘戳戳	shou zhou chuo chuo	113
+他不起来	ta bu qi lai	120
+太好笑了	tai hao xiao le	40
+逃命啊	tao ming a	52
+讨厌啦	tao yan la	51
+陶醉	tao zui	1
+天旋地转	tian xuan di zhuan	24
+天助我也彡	tian zhu wo ye san	50
+偷看	tou kan	49
+偷拍	tou pai	48
+凸皿靠	tu min kao	90
+推推起床啦	tui tui qi chuang la	63
+拖走	tuo zou	47
+万岁	wan sui	46
+喂饭	wei fan	15
+围观	wei guan	44
+吻别	wen bie	13
+我不看	wo bu kan	121
+我错了	wo cuo le	43
+我回来啦	wo hui lai la	42
+我来了	wo lai le	41
+我忍	wo ren	59
+我闪	wo shan	58
+无力扶墙壁	wu li fu qiang bi	2
+无奈	wu nai	7
+呜呜呜	wu wu wu	88
+享受	xiang shou	8
+消失	xiao shi	39
+邪恶	xie e	38
+心神不宁	xin shen bu ning	36
+欣慰	xin wei	35
+噎死	ye si	18
+噎住	ye zhu	19
+哟西	yo xi	16
+有了	you le	34
+有人吗	you ren ma	78
+运动囧囧囧囧	yun dong jiong jiong jiong jiong	33
+糟糕	zao gao	32
+这个呃	zhe ge e	104
+振奋	zhen fen	30
+振作	zhen zuo	29
+皱眉	zhou mei	25

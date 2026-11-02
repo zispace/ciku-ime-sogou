@@ -1,0 +1,187 @@
+# 词库名称: 网游-坦克世界
+# 词库分类: 其它
+# 词库描述: 更多《网游-坦克世界》信息请浏览 http://xin.766.com/
+# 词条样例: 奥斯丁勋章、阿肯斯勋章、波佩勋章、夺旗手、布尔德勋章
+# 解析词数: 180
+# 解析异常: 0
+
+阿肯斯勋章	a ken si xun zhang	178
+阿拉曼	a la man	41
+埃勒斯堡	ai le si bao	177
+埃里	ai li	176
+埃里哈罗夫	ai li ha luo fu	14
+安斯克	an si ke	175
+奥巴姆勋章	ao ba mu xun zhang	174
+奥利克勋章	ao li ke xun zhang	173
+奥斯丁勋章	ao si ding xun zhang	172
+巴顿三	ba dun san	55
+比洛特勋章	bi luo te xun zhang	171
+波佩勋章	bo pei xun zhang	170
+布尔德勋章	bu er de xun zhang	168
+不死鸟	bu si niao	169
+超级潘兴	chao ji pan xing	56
+超潘	chao pan	37
+大急救箱	da ji jiu xiang	167
+大维修箱	da wei xiu xiang	166
+弹药架损伤	dan yao jia sun shang	165
+德国车	de guo che	51
+德系	de xi	48
+德系车	de xi che	47
+点灯	dian deng	7
+电台	dian tai	164
+杜米特鲁勋章	du mi te lu xun zhang	26
+蹲坑懦夫卡	dun keng nuo fu ka	59
+夺旗手	duo qi shou	163
+夺旗战	duo qi zhan	42
+二级	er ji	162
+法丁勋章	fa ding xun zhang	158
+发动机	fa dong ji	161
+发动机寿命	fa dong ji shou ming	160
+发动机转速表	fa dong ji zhuan su biao	159
+法国车	fa guo che	53
+法系	fa xi	44
+反坦克	fan tan ke	64
+防崩落内衬	fang beng luo nei chen	157
+费迪南	fei di nan	156
+福熙	fu xi	57
+福煦	fu xu	36
+负重轮	fu zhong lun	60
+改进炮控系统	gai jin pao kong xi tong	155
+敢死队员	gan si dui yuan	154
+钢铁丛林	gang tie cong lin	20
+高克勋章	gao ke xun zhang	31
+格兰特	ge lan te	153
+工程	gong cheng	179
+攻防战	gong fang zhan	43
+工具箱	gong ju xiang	152
+公羊	gong yang	151
+哈罗恩勋章	ha luo en xun zhang	150
+哈罗夫	ha luo fu	149
+海岸争霸	hai an zheng ba	148
+黑豹	hei bao	147
+黑炮	hei pao	8
+后置炮塔	hou zhi pao ta	54
+湖边的角逐	hu bian de jue zhu	146
+护旗手	hu qi shou	143
+护士	hu shi	62
+虎式自行火炮	hu shi zi xing huo pao	145
+虎王	hu wang	144
+黄峰	huang feng	140
+黄蜂	huang feng	141
+荒蛮之地	huang man zhi di	19
+荒漠小镇	huang mo xiao zhen	142
+黄鼠狼	huang shu lang	139
+火凤凰	huo feng huang	138
+火力支援	huo li zhi yuan	137
+火炮	huo pao	136
+极地冰原	ji di bing yuan	17
+级房	ji fang	9
+寂静海岸	ji jing hai an	21
+尖兵	jian bing	135
+静默眼位	jing mo yan wei	1
+救家	jiu jia	10
+卡累利阿	ka lei li a	134
+卡罗诺夫勋章	ka luo nuo fu xun zhang	133
+卡洛斯勋章	ka luo si xun zhang	132
+凯斯勋章	kai si xun zhang	131
+抗线	kang xian	3
+可口可乐	ke kou ke le	127
+科马林	ke ma lin	129
+柯尼斯勋章	ke ni si xun zhang	130
+可宁汉姆	ke ning han mu	126
+科宁汉姆	ke ning han mu	128
+坑马林	keng ma lin	58
+口粮	kou liang	125
+拉德利勋章	la de li xun zhang	33
+拉格兰勋章	la ge lan xun zhang	27
+拉斯威利	la si wei li	124
+拉维尼克勋章	la wei ni ke xun zhang	123
+老鼠夹子	lao shu jia zi	122
+雷哈瓦希莱洛勋章	lei ha wa xi lai luo xun zhang	30
+雷克斯克勋章	lei ke si ke xun zhang	121
+猎豹	lie bao	120
+猎虎	lie hu	119
+领土战	ling tu zhan	13
+领主	ling zhu	39
+鲁别克	lu bie ke	118
+履带	lv dai	117
+玛蒂尔达	ma di er da	116
+马利诺夫卡	ma li nuo fu ka	115
+美国车	mei guo che	52
+美系	mei xi	46
+美系车	mei xi che	45
+穆勒万卡	mu le wan ka	113
+慕尼黑	mu ni hei	40
+牧师	mu shi	114
+尼克斯勋章	ni ke si xun zhang	29
+帕斯库奇勋章	pa si ku qi xun zhang	28
+潘兴	pan xing	112
+炮塔	pao ta	111
+炮王	pao wang	110
+普尔勋章	pu er xun zhang	32
+普罗霍洛夫卡	pu luo huo luo fu ka	109
+其他坦克	qi ta tan ke	108
+汽油	qi you	107
+轻坦	qing tan	65
+丘吉尔	qiu ji er	106
+燃油滤清器	ran you lv qing qi	105
+荣誉称号	rong yu cheng hao	104
+肉侦	rou zhen	6
+三级	san ji	103
+三秃子	san tu zi	38
+山猫	shan mao	102
+神炮手	shen pao shou	101
+伸缩炮	shen suo pao	12
+胜利之门	sheng li zhi men	18
+十次战斗	shi ci zhan dou	100
+史诗荣誉勋章	shi shi rong yu xun zhang	99
+输弹机	shu dan ji	98
+水套	shui tao	97
+四级	si ji	95
+斯特拉特福	si te la te fu	16
+斯图亚特	si tu ya te	96
+速度占家	su du zhan jia	4
+苏系	su xi	50
+苏系车	su xi che	49
+坦克	tan ke	94
+坦克克星	tan ke ke xing	93
+坦克猎手	tan ke lie shou	92
+特级战斗嘉奖	te ji zhan dou jia jiang	24
+特殊成就	te shu cheng jiu	91
+突击炮	tu ji pao	90
+瓦伦丁	wa lun ding	89
+韦斯特菲尔德	wei si te fei er de	15
+威特曼勋章	wei te man xun zhang	88
+伪装网	wei zhuang wang	87
+稳垂	wen chui	61
+无限联	wu xian lian	11
+锡墨尔斯多夫	xi mo er si duo fu	86
+蟋蟀	xi shuai	67
+小修理工具	xiao xiu li gong ju	85
+小医疗袋	xiao yi liao dai	84
+小镇争夺战	xiao zhen zheng duo zhan	83
+谢尔曼	xie er man	82
+幸运之星	xing yun zhi xing	81
+兄弟连	xiong di lian	34
+修复速度	xiu fu su du	80
+修复损坏的装备	xiu fu sun huai de zhuang bei	79
+巡逻兵	xun luo bing	25
+野蜂	ye feng	78
+野牛	ye niu	77
+一号	yi hao	2
+隐身者	yin shen zhe	76
+勇士	yong shi	75
+早期实验车	zao qi shi yan che	74
+战场精英	zhan chang jing ying	35
+战车高两个级别	zhan che gao liang ge ji bie	73
+战斗嘉奖	zhan dou jia jiang	23
+战绩荣誉勋章	zhan ji rong yu xun zhang	72
+侦查	zhen cha	5
+侦察坦克	zhen cha tan ke	71
+重炮手	zhong pao shou	70
+中坦	zhong tan	63
+重坦	zhong tan	66
+州际公路	zhou ji gong lu	22
+追猎者	zhui lie zhe	69
+自动灭火器	zi dong mie huo qi	68
+自行火炮	zi xing huo pao	180

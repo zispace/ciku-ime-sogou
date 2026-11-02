@@ -1,0 +1,76 @@
+# 词库名称: 开心宝贝
+# 词库分类: 其它
+# 词库描述: 开心宝贝是长篇品牌动画系列，2010年开始播出，原名开心超人，预计制作312集，每集13分钟。由黄伟明担任导演，该片立足幽默搞笑的剧情。讲述了在神奇的“星星球”上，开心超人、甜心超人、花心超人和粗心超人四个可爱的小超人，与“大大怪将军”和“小小怪下士”代表的邪恶力量奋勇斗争，寻找五色神奇宝石的故事。
+# 词条样例: 开心超人、小小怪、伽罗、电视机校长、蟑螂、特务J
+# 解析词数: 69
+# 解析异常: 0
+
+阿卡斯	a ka si	59
+百事通	bai shi tong	54
+磁爆跟踪弹	ci bao gen zong dan	29
+磁力追踪弹	ci li zhui zong dan	32
+粗心超人	cu xin chao ren	65
+粗心飞弹	cu xin fei dan	34
+粗心火箭炮	cu xin huo jian pao	33
+粗心聚能激光炮	cu xin ju neng ji guang pao	27
+粗心霹雳弹	cu xin pi li dan	28
+粗心强力盾牌	cu xin qiang li dun pai	31
+大大怪	da da guai	62
+灯灯	deng deng	57
+灯泡老板	deng pao lao ban	58
+电视机校长	dian shi ji xiao zhang	55
+粉色机械石	fen se ji xie shi	13
+分身术	fen shen shu	48
+古人小心	gu ren xiao xin	37
+黑博士	hei bo shi	1
+黑色机械石	hei se ji xie shi	39
+红色机械石	hong se ji xie shi	8
+花心超人	hua xin chao ren	66
+花心磁力	hua xin ci li	26
+花心磁力链	hua xin ci li lian	24
+花心磁力钻	hua xin ci li zuan	23
+花心机车侠	hua xin ji che xia	19
+花心无敌钻	hua xin wu di zuan	25
+幻影双刀	huan ying shuang dao	42
+幻影铁拳	huan ying tie quan	43
+伽罗	jia luo	60
+开天辟地斩	kai tian pi di zhan	41
+开心超人	kai xin chao ren	69
+开心光线	kai xin guang xian	6
+开心回力镖	kai xin hui li biao	5
+开心机车侠	kai xin ji che xia	9
+开心铁拳	kai xin tie quan	7
+开心铁拳白刃式	kai xin tie quan bai ren shi	4
+开心往前飞	kai xin wang qian fei	2
+蓝色机械石	lan se ji xie shi	11
+李门	li men	53
+凌波微微步	ling bo wei wei bu	47
+龙旋风	long xuan feng	3
+绿色机械石	lv se ji xie shi	12
+麦果超人	mai guo chao ren	50
+叛逆小心	pan ni xiao xin	36
+轻功踩物飞	qing gong cai wu fei	22
+山水有相逢	shan shui you xiang feng	56
+少龙	shao long	51
+瞬间移动	shun jian yi dong	44
+缩骨功	suo gu gong	49
+桃子姐姐	tao zi jie jie	63
+甜心保护罩	tian xin bao hu zhao	18
+甜心超人	tian xin chao ren	68
+甜心攻击波	tian xin gong ji bo	16
+甜心机车侠	tian xin ji che xia	14
+甜心泡泡	tian xin pao pao	17
+天真小心	tian zhen xiao xin	38
+铁砂掌	tie sha zhang	15
+无敌磁力钻	wu di ci li zuan	21
+无极磁力拳粗心机车侠	wu ji ci li quan cu xin ji che xia	20
+小小怪	xiao xiao guai	61
+小心超人	xiao xin chao ren	67
+小心分身	xiao xin fen shen	46
+小心机车侠	xiao xin ji che xia	10
+小心激光	xiao xin ji guang	45
+小心瞬斩	xiao xin shun zhan	40
+邪恶小心	xie e xiao xin	35
+悬浮地雷阵	xuan fu di lei zhen	30
+宅博士	zhai bo shi	64
+蟑螂	zhang lang	52

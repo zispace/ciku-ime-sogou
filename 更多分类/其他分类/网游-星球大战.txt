@@ -1,0 +1,90 @@
+# 词库名称: 网游-星球大战
+# 词库分类: 其它
+# 词库描述: 星球大战，策略游戏的终结者，2010年扛鼎之作 更多《星球大战》信息请浏览 http://xin.766.com/
+# 词条样例: 抵抗、地质中心、攻击、光棱坦克、基石中心、级防
+# 解析词数: 83
+# 解析异常: 0
+
+兵种名	bing zhong ming	83
+仓库	cang ku	82
+帝国议会	di guo yi hui	79
+抵抗	di kang	81
+地质中心	di zhi zhong xin	80
+防御	fang yu	78
+攻城	gong cheng	77
+攻击	gong ji	76
+光棱坦克	guang leng tan ke	75
+核变压所	he bian ya suo	74
+核电厂	he dian chang	73
+核能	he neng	72
+核研究所	he yan jiu suo	71
+护卫舰	hu wei jian	70
+皇宫	huang gong	69
+恢复	hui fu	68
+级防	ji fang	65
+级攻	ji gong	64
+基石	ji shi	67
+基石中心	ji shi zhong xin	66
+坚钢	jian gang	63
+建造时间	jian zao shi jian	62
+建筑公署	jian zhu gong shu	61
+节能中心	jie neng zhong xin	60
+经济	jing ji	58
+精炼中心	jing lian zhong xin	59
+巨型重型坦克	ju xing zhong xing tan ke	57
+军备中心	jun bei zhong xin	56
+科技中心	ke ji zhong xin	55
+科学	ke xue	54
+空军兵种	kong jun bing zhong	53
+空军基地	kong jun ji di	52
+空军基地要求	kong jun ji di yao qiu	51
+陆军兵种	lu jun bing zhong	50
+陆军基地	lu jun ji di	49
+陆军基地要求	lu jun ji di yao qiu	48
+陆战	lu zhan	47
+描述说明	miao shu shuo ming	46
+名称	ming cheng	45
+耐久	nai jiu	44
+能量护盾	neng liang hu dun	43
+迫击炮	pai ji pao	41
+破盾坦克	po dun tan ke	42
+强击	qiang ji	40
+强破坦克	qiang po tan ke	39
+驱逐舰	qu zhu jian	38
+人口	ren kou	37
+圣堂舞者	sheng tang wu zhe	36
+水晶	shui jing	35
+水晶厂	shui jing chang	34
+水晶和	shui jing he	33
+速度	su du	32
+太空	tai kong	30
+太空港口	tai kong gang kou	29
+泰坦母舰	tai tan mu jian	31
+特技	te ji	28
+提纯中心	ti chun zhong xin	27
+体积	ti ji	26
+条件	tiao jian	25
+突击舰	tu ji jian	24
+突击战车	tu ji zhan che	23
+外交中心	wai jiao zhong xin	22
+维护费	wei hu fei	21
+无太空	wu tai kong	20
+无畏舰	wu wei jian	19
+星尘	xing chen	18
+星尘管道	xing chen guan dao	17
+星尘网	xing chen wang	16
+修理机器	xiu li ji qi	15
+巡逻舰	xun luo jian	14
+巡逻战车	xun luo zhan che	13
+研究	yan jiu	12
+隐蔽空港	yin bi kong gang	11
+隐秘军营	yin mi jun ying	10
+英雄旅馆	ying xiong lv guan	9
+战列舰	zhan lie jian	8
+侦查中心	zhen cha zhong xin	7
+治愈	zhi yu	6
+重型坦克	zhong xing tan ke	5
+装甲战车	zhuang jia zhan che	4
+资源	zi yuan	3
+资源市场	zi yuan shi chang	2
+总督府	zong du fu	1

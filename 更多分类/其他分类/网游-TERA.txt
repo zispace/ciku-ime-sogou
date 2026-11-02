@@ -1,0 +1,241 @@
+# 词库名称: 网游-TERA
+# 词库分类: 其它
+# 词库描述: 《TERA》由 Bluehole Studio 研发，Bluehole 为原本NCsoft《天堂 3》开发团队脱离NCsoft 后自行成立的研发工作室 更多《TERA》信息请浏览 http://xin.766.com/
+# 词条样例: 缠绕攻击、残暴徽章、巴穆皮鲁山丘、持续、爆炸球、催眠
+# 解析词数: 234
+# 解析异常: 0
+
+阿曼	a man	234
+艾琳	ai lin	7
+巴拉卡	ba la ka	233
+巴穆皮鲁山丘	ba mu pi lu shan qiu	232
+爆裂区	bao lie qu	6
+爆炸球	bao zha qiu	231
+背部一击	bei bu yi ji	230
+必杀的反击	bi sha de fan ji	3
+必杀的纹章	bi sha de wen zhang	2
+必杀的一击	bi sha de yi ji	1
+冰钻术	bing zuan shu	229
+波波利	bo bo li	228
+捕获	bu huo	227
+残暴	can bao	226
+残暴徽章	can bao hui zhang	225
+缠绕攻击	chan rao gong ji	224
+嘲讽	chao feng	223
+惩戒障幕	cheng jie zhang mu	222
+惩戒之光	cheng jie zhi guang	221
+持续	chi xu	220
+冲锋	chong feng	219
+冲击怒吼	chong ji nu hou	218
+重生之风	chong sheng zhi feng	40
+仇恨意志	chou hen yi zhi	217
+催眠	cui mian	216
+催眠球	cui mian qiu	215
+大地之怒	da di zhi nu	214
+大机器	da ji qi	15
+大师	da shi	213
+大师徽章	da shi hui zhang	212
+地狱火	di yu huo	211
+斗士	dou shi	5
+毒刃攻击	du ren gong ji	210
+断斩	duan zhan	209
+盾牌防御	dun pai fang yu	208
+盾牌猛击	dun pai meng ji	207
+多重射击	duo chong she ji	206
+堕落诅咒	duo luo zu zhou	205
+恶魔避难所	e mo bi nan suo	33
+反抗怒吼	fan kang nu hou	204
+防御冲刺	fang yu chong ci	203
+愤怒结界	fen nu jie jie	201
+愤怒诱发	fen nu you fa	200
+奋勇之伤	fen yong zhi shang	202
+疯狂之丘	feng kuang zhi qiu	199
+复活	fu huo	197
+抚慰之光	fu wei zhi guang	198
+钢铁意志	gang tie yi zhi	196
+高等精灵	gao deng jing ling	195
+攻击结界	gong ji jie jie	194
+弓箭手	gong jian shou	193
+弓手	gong shou	14
+鼓舞士气	gu wu shi qi	192
+贯穿射击	guan chuan she ji	191
+光之惩罚	guang zhi cheng fa	190
+海盗窟	hai dao ku	13
+黑暗集团	hei an ji tuan	32
+黑暗集团总部	hei an ji tuan zong bu	31
+黑暗集团总部恶魔避难所	hei an ji tuan zong bu e mo bi nan suo	30
+后跳	hou tiao	189
+湖泊之子	hu po zhi zi	188
+护卫	hu wei	187
+护卫徽章	hu wei hui zhang	186
+缓速之箭	huan su zhi jian	185
+回避	hui bi	183
+恢复祝福	hui fu zhu fu	184
+混乱诅咒	hun luan zu zhou	182
+活力攻击	huo li gong ji	181
+火球术	huo qiu shu	180
+火焰炸弹	huo yan zha dan	179
+火焰之柱	huo yan zhi zhu	178
+技能名称	ji neng ming cheng	175
+技能图标	ji neng tu biao	174
+疾跑	ji pao	176
+祭司	ji si	12
+集中射击	ji zhong she ji	177
+假死	jia si	171
+加速	jia su	173
+加速徽章	jia su hui zhang	172
+剑斗士	jian dou shi	29
+尖端打击	jian duan da ji	169
+剑刃乱舞	jian ren luan wu	167
+减速	jian su	168
+坚毅护盾	jian yi hu dun	170
+紧急回避	jin ji hui bi	166
+紧急闪避	jin ji shan bi	165
+净化	jing hua	158
+净化之风	jing hua zhi feng	157
+精灵师	jing ling shi	4
+精神	jing shen	164
+精神抽取	jing shen chou qu	163
+精神徽章	jing shen hui zhang	162
+精准	jing zhun	161
+精准徽章	jing zhun hui zhang	160
+精准射击	jing zhun she ji	159
+救赎	jiu shu	156
+救赎徽章	jiu shu hui zhang	155
+救赎祝福	jiu shu zhu fu	28
+巨人谷	ju ren gu	11
+惧之波	ju zhi bo	154
+绝壁海盗巢穴	jue bi hai dao chao xue	152
+决斗大师	jue dou da shi	153
+卡斯达利	ka si da li	27
+卡斯达利卡	ka si da li ka	26
+卡斯达利族	ka si da li zu	25
+凯尔多鲁城	kai er duo lu cheng	151
+凯斯塔尼	kai si ta ni	150
+凯斯塔尼卡	kai si ta ni ka	149
+克隆之影	ke long zhi ying	148
+快踢	kuai ti	147
+狂暴	kuang bao	146
+狂暴斩	kuang bao zhan	145
+狂暴战士	kuang bao zhan shi	10
+狂吼	kuang hou	144
+狂热降临	kuang re jiang lin	143
+狂战士	kuang zhan shi	142
+雷霆一击	lei ting yi ji	141
+冷却时间	leng que shi jian	140
+力量祝福	li liang zhu fu	139
+联邦	lian bang	9
+连击	lian ji	138
+连击徽章	lian ji hui zhang	137
+连锁攻击	lian suo gong ji	136
+连踢	lian ti	135
+连续攻击	lian xu gong ji	134
+玫瑰之城	mei gui zhi cheng	24
+玫瑰之城卡斯达利卡	mei gui zhi cheng ka si da li ka	23
+猛毒陷阱	meng du xian jing	133
+猛击	meng ji	132
+猛烈突进	meng lie tu jin	131
+敏捷祝福	min jie zhu fu	130
+無慈悲	mo ci bei	8
+魔法盾	mo fa dun	129
+魔法师	mo fa shi	128
+魔力抽取	mo li chou qu	127
+魔力激活	mo li ji huo	126
+魔力之盾	mo li zhi dun	125
+魔女之城	mo nv zhi cheng	124
+牧师	mu shi	123
+努力	nu li	122
+努力徽章	nu li hui zhang	121
+叛乱的平原	pan luan de ping yuan	120
+咆哮击	pao xiao ji	119
+平定	ping ding	118
+破盾重击	po dun zhong ji	117
+破坏契约	po huai qi yue	116
+破甲攻击	po jia gong ji	115
+破灭光弹	po mie guang dan	114
+普通射击	pu tong she ji	113
+祈祷治疗	qi dao zhi liao	112
+崎岖峡谷	qi qu xia gu	18
+起身攻击	qi shen gong ji	111
+枪骑士	qiang qi shi	110
+强制转身	qiang zhi zhuan shen	109
+轻快攻击	qing kuai gong ji	108
+人类	ren lei	107
+忍耐祝福	ren nai zhu fu	106
+杀戮意志	sha lu yi zhi	105
+闪避射击	shan bi she ji	104
+闪电陷阱	shan dian xian jing	103
+闪光弹	shan guang dan	102
+伤害	shang hai	101
+射击标记	she ji biao ji	99
+蛇之岛	she zhi dao	100
+身强体壮	shen qiang ti zhuang	98
+神圣爆发	shen sheng bao fa	97
+神圣领域	shen sheng ling yu	96
+神速结界	shen su jie jie	95
+神之山谷	shen zhi shan gu	22
+生命之球	sheng ming zhi qiu	94
+施法时间	shi fa shi jian	93
+石化之光	shi hua zhi guang	92
+时间	shi jian	91
+时间徽章	shi jian hui zhang	90
+守护誓言	shou hu shi yan	89
+双手剑舞	shuang shou jian wu	88
+瞬间移动	shun jian yi dong	87
+说明	shuo ming	86
+速度	su du	85
+速度徽章	su du hui zhang	84
+速射	su she	83
+塔钢神殿	ta gang shen dian	82
+挑衅怒吼	tiao xin nu hou	81
+跳跃攻击	tiao yue gong ji	80
+铁拳之雨	tie quan zhi yu	79
+痛苦结界	tong ku jie jie	78
+屠戮者	tu lu zhe	21
+屠杀者	tu sha zhe	20
+退后之步	tui hou zhi bu	77
+忘却之森	wang que zhi sen	76
+韦利卡城	wei li ka cheng	75
+武器防御	wu qi fang yu	74
+雾之岛	wu zhi dao	73
+吸血攻击	xi xue gong ji	72
+吸血结界	xi xue jie jie	71
+蓄力攻击	xu li gong ji	69
+虚弱	xu ruo	70
+旋风斩	xuan feng zhan	68
+眩晕陷阱	xuan yun xian jing	66
+旋转利刃	xuan zhuan li ren	67
+学习等级	xue xi deng ji	65
+亚鲁瑞曼西亚城	ya lu rui man xi ya cheng	64
+亚曼	ya man	17
+野蛮溪谷	ye man xi gu	63
+一刀两断	yi dao liang duan	62
+遗忘的巨人城市	yi wang de ju ren cheng shi	61
+吟唱	yin chang	60
+隐忍	yin ren	59
+勇气	yong qi	58
+勇气徽章	yong qi hui zhang	57
+愉快之旅	yu kuai zhi lv	56
+雨林沙滩	yu lin sha tan	16
+元素法师	yuan su fa shi	55
+元素射击	yuan su she ji	54
+援助	yuan zhu	53
+援助徽章	yuan zhu hui zhang	52
+再生祝福	zai sheng zhu fu	51
+战斗速度	zhan dou su du	19
+战魂	zhan hun	50
+战士	zhan shi	49
+召唤同伴	zhao huan tong ban	48
+致命	zhi ming	47
+致命徽章	zhi ming hui zhang	46
+治愈术	zhi yu shu	45
+治愈之风	zhi yu zhi feng	44
+治愈之光	zhi yu zhi guang	43
+重击	zhong ji	42
+重剑武士	zhong jian wu shi	41
+蛛网诱捕	zhu wang you bu	39
+专注	zhuan zhu	38
+专注徽章	zhuan zhu hui zhang	37
+专注射击	zhuan zhu she ji	36
+追捕	zhui bu	35
+追捕徽章	zhui bu hui zhang	34

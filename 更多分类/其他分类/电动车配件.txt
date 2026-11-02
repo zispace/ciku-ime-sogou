@@ -1,0 +1,174 @@
+# 词库名称: 电动车配件
+# 词库分类: 其他
+# 词库描述: 电动车配件
+# 词条样例: 新日、云燕、费用、调速把、前刹车线
+# 解析词数: 167
+# 解析异常: 0
+
+鞍座	an zuo	106
+不退	bu tui	19
+菜筐	cai kuang	52
+长线	chang xian	10
+车体护板	che ti hu ban	76
+车体护板装饰件	che ti hu ban zhuang shi jian	62
+车体左护板	che ti zuo hu ban	111
+充电器	chong dian qi	139
+传感助力器	chuan gan zhu li qi	53
+磁王	ci wang	94
+磁王单速	ci wang dan su	83
+磁王双动力	ci wang shuang dong li	95
+单动力	dan dong li	18
+挡风板	dang feng ban	88
+挡风玻璃	dang feng bo li	66
+挡风工具箱盖	dang feng gong ju xiang gai	70
+刀彩轮	dao cai lun	96
+灯泡	deng pao	144
+电池	dian chi	133
+电池盒	dian chi he	41
+电池盒底托	dian chi he di tuo	30
+电池盒护板	dian chi he hu ban	65
+电池盒滑板	dian chi he hua ban	47
+电池盒滑道	dian chi he hua dao	130
+电池盒手柄	dian chi he shou bing	27
+电池盒右盖	dian chi he you gai	28
+电池盒左盖	dian chi he zuo gai	29
+电池右盖板	dian chi you gai ban	38
+电池左盖板	dian chi zuo gai ban	39
+电机	dian ji	107
+电机锁	dian ji suo	137
+电源锁	dian yuan suo	136
+电源线	dian yuan xian	135
+断电把	duan dian ba	154
+短线	duan xian	9
+反光镜	fan guang jing	110
+方孔	fang kong	97
+飞轮	fei lun	124
+费用	fei yong	157
+丰白	feng bai	167
+风华一号	feng hua yi hao	12
+风行	feng xing	156
+风雅	feng ya	158
+风雅后尾灯	feng ya hou wei deng	151
+辐条	fu tiao	108
+高速	gao su	24
+高效	gao xiao	25
+工具箱	gong ju xiang	112
+工具箱反射器	gong ju xiang fan she qi	69
+工具箱盖	gong ju xiang gai	82
+过期	guo qi	15
+含喇叭	han la ba	31
+后边条	hou bian tiao	64
+后搁脚	hou ge jiao	117
+后减震	hou jian zhen	125
+后脚踏板	hou jiao ta ban	60
+后泥瓦	hou ni wa	143
+后刹车线	hou sha che xian	149
+后视镜	hou shi jing	155
+后尾灯	hou wei deng	57
+后尾连接条	hou wei lian jie tiao	63
+后尾箱	hou wei xiang	122
+后右转向灯	hou you zhuan xiang deng	146
+后左转向灯	hou zuo zhuan xiang deng	147
+护网	hu wang	74
+继电器	ji dian qi	91
+脚瞪	jiao deng	85
+桔黄	ju huang	7
+开关	kai guan	37
+开关总成	kai guan zong cheng	109
+控制器	kong zhi qi	152
+喇叭闪光器	la ba shan guang qi	32
+立管罩	li guan zhao	78
+联体喇叭	lian ti la ba	99
+链条	lian tiao	90
+链条右护板	lian tiao you hu ban	33
+链条左护板	lian tiao zuo hu ban	34
+亮黑	liang hei	2
+铃木红	ling mu hong	14
+流星	liu xing	162
+流星九代	liu xing jiu dai	114
+面板装饰件	mian ban zhuang shi jian	84
+摩灯	mo deng	77
+磨砂黑	mo sha hei	4
+磨砂红	mo sha hong	3
+磨砂蓝	mo sha lan	5
+内挡风	nei dang feng	131
+内挡风盖	nei dang feng gai	61
+内胎	nei tai	105
+平叉右护板	ping cha you hu ban	55
+普通	pu tong	71
+旗舰	qi jian	161
+旗舰三代	qi jian san dai	134
+前叉	qian cha	113
+前大灯	qian da deng	148
+前挡风板	qian dang feng ban	89
+前鼓刹	qian gu sha	80
+前毂刹	qian gu sha	26
+前轮	qian lun	81
+前面板	qian mian ban	86
+前泥瓦	qian ni wa	73
+前刹车线	qian sha che xian	150
+前围	qian wei	132
+曲柄	qu bing	142
+锐舰	rui jian	160
+三角装	san jiao zhuang	46
+三圈饰件	san quan shi jian	43
+闪橙	shan cheng	6
+闪光器	shan guang qi	126
+闪红	shan hong	1
+闪紫兰	shan zi lan	11
+升级版	sheng ji ban	23
+双动力	shuang dong li	93
+四合一	si he yi	75
+随动闸	sui dong zha	103
+损坏	sun huai	20
+损坏不退	sun huai bu tui	21
+天津	tian jin	166
+调速把	tiao su ba	153
+头罩	tou zhao	138
+外胎	wai tai	104
+弯嘴	wan zui	22
+维护	wei hu	8
+尾箱底	wei xiang di	36
+尾箱附件	wei xiang fu jian	35
+尾箱盖	wei xiang gai	56
+尾箱盖装饰件	wei xiang gai zhuang shi jian	145
+无刷	wu shua	129
+无锁芯	wu suo xin	17
+五星轮	wu xing lun	92
+小鞍座	xiao an zuo	102
+小天使	xiao tian shi	13
+小王子	xiao wang zi	42
+新日	xin ri	165
+仪表	yi biao	141
+仪表罩	yi biao zhao	58
+银白	yin bai	159
+右边条	you bian tiao	44
+右边条三圈饰件	you bian tiao san quan shi jian	119
+右链盖	you lian gai	51
+右链盖装饰件	you lian gai zhuang shi jian	67
+语音	yu yin	164
+语音提示器	yu yin ti shi qi	40
+远舰二代	yuan jian er dai	127
+圆孔	yuan kong	98
+圆圈电镀件	yuan quan dian du jian	50
+云燕	yun yan	163
+云燕五号	yun yan wu hao	128
+战神	zhan shen	87
+帐篷	zhang peng	101
+涨闸	zhang zha	72
+中心罩	zhong xin zhao	121
+中心罩压条	zhong xin zhao ya tiao	68
+中轴	zhong zhou	123
+中轴护板	zhong zhou hu ban	79
+中轴右护板	zhong zhou you hu ban	120
+中轴右护板三角装	zhong zhou you hu ban san jiao zhuang	118
+中轴左护板	zhong zhou zuo hu ban	49
+助力器	zhu li qi	140
+转换器	zhuan huan qi	100
+转向开关	zhuan xiang kai guan	116
+追风轮	zhui feng lun	16
+左边条	zuo bian tiao	45
+左车体护板	zuo che ti hu ban	115
+左护板	zuo hu ban	48
+左平叉护板	zuo ping cha hu ban	54
+座桶	zuo tong	59

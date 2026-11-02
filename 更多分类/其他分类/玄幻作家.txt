@@ -1,0 +1,64 @@
+# 词库名称: 玄幻作家
+# 词库分类: 其它
+# 词库描述: 玄幻小说词库
+# 词条样例: 刀法、谪仙、魔性、神仙、剑法
+# 解析词数: 57
+# 解析异常: 0
+
+宝器	bao qi	16
+宝药	bao yao	5
+鞭法	bian fa	44
+不可能	bu ke neng	3
+刀法	dao fa	45
+动手	dong shou	10
+法诀	fa jue	50
+法力	fa li	51
+法器	fa qi	15
+法阵	fa zhen	26
+凡品	fan pin	19
+高手	gao shou	20
+功法	gong fa	48
+黄金巨龙	huang jin ju long	34
+黄金神龙	huang jin shen long	33
+极品	ji pin	17
+剑法	jian fa	46
+剑诀	jian jue	49
+精品	jing pin	18
+巨龙	ju long	35
+灵力	ling li	55
+灵药	ling yao	6
+魔化	mo hua	38
+魔龙	mo long	31
+魔性	mo xing	40
+魔血	mo xue	39
+你是谁	ni shi shui	9
+你在说一句	ni zai shuo yi ju	2
+菩提老祖	pu ti lao zu	30
+枪法	qiang fa	47
+强者	qiang zhe	22
+如来	ru lai	29
+如来佛祖	ru lai fo zu	28
+弱者	ruo zhe	21
+神龙	shen long	37
+神器	shen qi	14
+神仙	shen xian	43
+神药	shen yao	4
+圣龙	sheng long	36
+圣神巨龙	sheng shen ju long	32
+说道	shuo dao	57
+他是谁	ta shi shui	7
+晚上	wan shang	23
+危险	wei xian	13
+问道	wen dao	56
+我是谁	wo shi shui	8
+仙人	xian ren	42
+小心	xiao xin	12
+元气	yuan qi	53
+早晨	zao chen	25
+谪仙	zhe xian	41
+阵法	zhen fa	27
+真气	zhen qi	52
+真元	zhen yuan	54
+中年	zhong nian	24
+走吧	zou ba	11
+走哪去	zou na qu	1

@@ -1,0 +1,121 @@
+# 词库名称: 玩的 吃的 用的 歌手 演员
+# 词库分类: 其他
+# 词库描述: 包括好多呀
+# 词条样例: 肯德基、武林外传、汉堡、橙汁、方中信
+# 解析词数: 114
+# 解析异常: 0
+
+埃菲尔铁塔	ai fei er tie ta	55
+爱国者	ai guo zhe	34
+保剑锋	bao jian feng	96
+柏林	bo lin	56
+蔡琴	cai qin	71
+陈楚生	chen chu sheng	68
+陈坤	chen kun	80
+陈毅	chen yi	64
+成龙	cheng long	76
+橙汁	cheng zhi	103
+楚濂	chu lian	97
+窗帘	chuang lian	18
+崔始源	cui shi yuan	23
+道光	dao guang	2
+德国	de guo	57
+德克士	de ke shi	112
+电脑	dian nao	21
+电扇	dian shan	14
+多尔衮	duo er gun	45
+范金亮	fan jin liang	81
+范前一	fan qian yi	83
+方正	fang zheng	31
+方中信	fang zhong xin	102
+房祖名	fang zu ming	77
+费云帆	fei yun fan	101
+枫丹白露宫	feng dan bai lu gong	53
+风扇	feng shan	13
+福林	fu lin	46
+歌曲	ge qu	19
+故宫	gu gong	51
+光绪	guang xu	1
+汉堡	han bao	106
+韩庚	han geng	24
+汉武帝	han wu di	41
+皇太极	huang tai ji	49
+惠普	hui pu	30
+吉杰	ji jie	65
+蒋意涵	jiang yi han	92
+巨无霸	ju wu ba	105
+开皇之治	kai huang zhi zhi	11
+凯旋门	kai xuan men	54
+可乐	ke le	104
+克里姆林宫	ke li mu lin gong	52
+肯德基	ken de ji	113
+李世民	li shi min	3
+李小璐	li xiao lu	87
+李幼斌	li you bin	85
+李宇春	li yu chun	74
+李渊	li yuan	9
+梨园	li yuan	10
+李云龙	li yun long	60
+联想	lian xiang	32
+刘浩云	liu hao yun	78
+陆涛	lu tao	89
+麦当劳	mai dang lao	114
+毛泽东	mao ze dong	63
+米饭	mi fan	26
+米莱	mi lai	88
+迷信的小葵	mi xin de xiao kui	25
+纽曼	niu man	33
+努尔哈赤	nu er ha chi	47
+苹果	ping guo	29
+普罗旺斯	pu luo wang si	59
+溥仪	pu yi	43
+秦岚	qin lan	98
+秦始皇	qin shi huang	42
+三星	san xing	22
+沈阳	shen yang	50
+手机	shou ji	20
+薯条	shu tiao	107
+舜娟	shun juan	94
+顺治	shun zhi	48
+四川	si chuan	109
+宋佳	song jia	84
+苏醒	su xing	70
+隋文帝	sui wen di	6
+隋炀帝	sui yang di	7
+太平公主	tai ping gong zhu	12
+唐睿宗	tang rui zong	35
+唐太宗	tang tai zong	40
+唐玄宗	tang xuan zong	39
+汤镇宗	tang zhen zong	37
+唐中宗	tang zhong zong	36
+土豆	tu dou	27
+土豆网	tu dou wang	28
+拓跋宏	tuo ba hong	8
+王珞丹	wang luo dan	91
+汪绿萍	wang lv ping	95
+汪紫菱	wang zi ling	99
+魏晨	wei chen	69
+威海	wei hai	110
+武林外传	wu lin wai zhuan	108
+武则天	wu ze tian	38
+夏琳	xia lin	90
+薛佳凝	xue jia ning	75
+阎崇年	yan chong nian	44
+阳光	yang guang	5
+杨坚	yang jian	4
+杨晓芸	yang xiao yun	86
+异度	yi du	111
+英国	ying guo	58
+张晨光	zhang chen guang	93
+张嘉倪	zhang jia ni	100
+张杰	zhang jie	67
+张靓颖	zhang liang ying	72
+张少杰	zhang shao jie	79
+张淑艳	zhang shu yan	82
+张悬	zhang xuan	66
+周笔畅	zhou bi chang	73
+周恩来	zhou en lai	62
+朱德	zhu de	61
+珠链	zhu lian	15
+珠帘	zhu lian	17
+竹帘	zhu lian	16

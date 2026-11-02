@@ -1,0 +1,81 @@
+# 词库名称: 粤语词库，广东话
+# 词库分类: 其他
+# 词库描述: 白话专用，广东人使用最好，记住是广东人先好用。我会尽力去搜索其他粤语用语，请多多使用。
+# 词条样例: 做咩、叼啊、有屁用、哇靠、唔得
+# 解析词数: 74
+# 解析异常: 0
+
+帮托	bang tuo	16
+逼人地	bi ren di	57
+边度	bian du	58
+抽低你	chou di ni	8
+大锅	da guo	41
+得啦	de la	65
+得闲	de xian	51
+等我搞定再讲	deng wo gao ding zai jiang	34
+睇甘	di gan	1
+第日倾过	di ri qing guo	45
+点解	dian jie	72
+叼啊	diao a	73
+顶你个肺啊	ding ni ge fei a	53
+都系	du xi	56
+对唔住	dui wu zhu	14
+咁寸	gan cun	15
+咁耐噶	gan nai ga	7
+咁岩噶	gan yan ga	27
+甘样	gan yang	68
+好唔好使啊	hao wu hao shi a	46
+距叫做	ju jiao zuo	22
+口水多过茶	kou shui duo guo cha	6
+捞佬	lao lao	10
+冇野	mao ye	2
+眯吵	mi chao	23
+米吵	mi chao	36
+眯住	mi zhu	21
+米住	mi zhu	35
+咩啊	mie a	55
+咩姐	mie jie	62
+呢件	ne jian	31
+呢个	ni ge	25
+你好野	ni hao ye	17
+你做紧咩啊	ni zuo jin mie a	50
+扑街	pu jie	19
+傻佬	sha lao	11
+衰仔	shuai zi	9
+体紧电影	ti jin dian ying	26
+同埋	tong mai	60
+哇靠	wa kao	61
+玩野啊	wan ye a	49
+搵紧	wen jin	40
+搵紧嘢	wen jin ye	20
+搵紧资料	wen jin zi liao	33
+唔得	wu de	59
+唔该	wu gai	30
+唔该晒	wu gai shai	18
+唔好	wu hao	47
+唔记得	wu ji de	42
+唔系	wu xi	48
+系啊	xi a	71
+系度	xi du	52
+系咁先	xi gan xian	28
+系啦	xi la	70
+系唔系好使	xi wu xi hao shi	69
+训觉	xun jue	4
+寻晚	xun wan	3
+眼训	yan xun	5
+样衰	yang shuai	13
+依个	yi ge	37
+一阵	yi zhen	12
+有屁用	you pi yong	67
+又唔系	you wu xi	44
+整也	zheng ye	64
+仲有	zhong you	66
+仲有哩	zhong you li	38
+仲有捏	zhong you nie	29
+做紧乜啊	zuo jin mie a	24
+做紧也	zuo jin ye	43
+做紧也啊	zuo jin ye a	54
+做咩	zuo mie	74
+做乜野	zuo mie ye	32
+做咩也	zuo mie ye	39
+做晒啦	zuo shai la	63

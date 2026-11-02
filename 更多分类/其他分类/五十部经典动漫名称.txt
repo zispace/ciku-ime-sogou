@@ -1,0 +1,57 @@
+# 词库名称: 五十部经典动漫名称
+# 词库分类: 其他
+# 词库描述: 五十部最强动漫 别的也没找 不过这五十个足够大多数人用了 整整五十部啊，只有一部中国《宝莲灯》入围 其余都是日货 唉 伤心啊~~~！！
+# 词条样例: 火影忍者、七龙珠、旋风管家、结界师、虹猫蓝兔七侠传
+# 解析词数: 50
+# 解析异常: 0
+
+奥特曼	ao te man	37
+宝莲灯	bao lian deng	4
+彩云国物语	cai yun guo wu yu	28
+宠物小精灵	chong wu xiao jing ling	33
+大剑	da jian	44
+倒霉熊	dao mei xiong	31
+地狱少女	di yu shao nv	2
+风之圣痕	feng zhi sheng hen	34
+高达	gao da	35
+灌篮高手	guan lan gao shou	42
+海贼王	hai zei wang	48
+黑之契约者	hei zhi qi yue zhe	22
+虹猫蓝兔七侠传	hong mao lan tu qi xia zhuan	17
+火影忍者	huo ying ren zhe	50
+机器猫	ji qi mao	36
+结界师	jie jie shi	26
+柯南	ke nan	47
+蜡笔小新	la bi xiao xin	43
+濑户之花嫁	lai hu zhi hua jia	12
+蓝兰岛漂流记	lan lan dao piao liu ji	13
+浪客剑心	lang ke jian xin	7
+罗密欧与朱丽叶	luo mi ou yu zhu li ye	1
+麦兜	mai dou	10
+猫和老鼠	mao he lao shu	41
+美少女战士	mei shao nv zhan shi	25
+娜娜	na na	32
+棋魂	qi hun	23
+七龙珠	qi long zhu	45
+千与千寻	qian yu qian xun	20
+驱魔少年	qu mo shao nian	29
+犬夜叉	quan ye cha	39
+全职猎人	quan zhi lie ren	30
+少年阴阳师	shao nian yin yang shi	24
+圣斗士	sheng dou shi	38
+史上最强弟子兼一	shi shang zui qiang di zi jian yi	21
+数码宝贝	shu ma bao bei	14
+水果篮子	shui guo lan zi	8
+死神	si shen	49
+天上天下	tian shang tian xia	5
+网球王子	wang qiu wang zi	46
+小鲤鱼历险记	xiao li yu li xian ji	40
+幸运星	xing yun xing	19
+旋风管家	xuan feng guan jia	27
+一骑当千	yi ji dang qian	18
+银魂	yin hun	16
+樱兰高校男公关部	ying lan gao xiao nan gong guan bu	3
+樱桃小丸子	ying tao xiao wan zi	6
+幽游白书	you you bai shu	15
+中华小当家	zhong hua xiao dang jia	9
+足球小将	zu qiu xiao jiang	11

@@ -1,0 +1,112 @@
+# 词库名称: 单位铁路工程施工
+# 词库分类: 其他
+# 词库描述: 在铁路工程建设中长用单位名称和地址
+# 词条样例: 安全管理、邱益庭、总工程师、张泽云、张云霞
+# 解析词数: 105
+# 解析异常: 0
+
+安全管理	an quan guan li	104
+安全管理方针劳务安全管理制度	an quan guan li fang zhen lao wu an quan guan li zhi du	86
+安全技术	an quan ji shu	80
+安全技术交低	an quan ji shu jiao di	79
+安全培训消防危险品作业环境防护	an quan pei xun xiao fang wei xian pin zuo ye huan jing fang hu	75
+安全事故分析制度防火防盗防尘毒	an quan shi gu fen xi zhi du fang huo fang dao fang chen du	73
+拜拜晚安	bai bai wan an	49
+保定	bao ding	33
+保健医去	bao jian yi qu	56
+不够朋友不介意去	bu gou peng you bu jie yi qu	57
+不讲益气	bu jiang yi qi	53
+不骄傲	bu jiao ao	55
+不是在	bu shi zai	58
+部长主任	bu zhang zhu ren	92
+吃点药	chi dian yao	21
+吃饭没有	chi fan mei you	64
+厨房卫生间	chu fang wei sheng jian	5
+大醋	da cu	6
+大家好我想死你们了	da jia hao wo xiang si ni men le	59
+电磁炉	dian ci lu	1
+丁福娥	ding fu e	87
+段秋生	duan qiu sheng	102
+多喝水	duo he shui	20
+多买点好吃的	duo mai dian hao chi de	10
+高俊峰	gao jun feng	96
+挂吊瓶	gua diao ping	23
+过年好	guo nian hao	15
+好了你忙吧在天聊	hao le ni mang ba zai tian liao	48
+好我马上去	hao wo ma shang qu	11
+很久没见了在忙什么	hen jiu mei jian le zai mang shen me	47
+环境卫生	huan jing wei sheng	66
+回大丁家了	hui da ding jia le	41
+济南	ji nan	24
+机械设备管理	ji xie she bei guan li	74
+既有线施工	ji you xian shi gong	69
+贾学鹏	jia xue peng	98
+贾玉树	jia yu shu	99
+讲社会道德讲话要文明	jiang she hui dao de jiang hua yao wen ming	52
+教育会议	jiao yu hui yi	70
+景菊	jing ju	29
+景霞	jing xia	28
+昆明	kun ming	25
+劳保用品发放制度	lao bao yong pin fa fang zhi du	84
+刘业军	liu ye jun	97
+路上注意安全少喝点酒	lu shang zhu yi an quan shao he dian jiu	17
+马上回来	ma shang hui lai	12
+买点鸡鱼	mai dian ji yu	9
+买点青菜	mai dian qing cai	7
+买点肉	mai dian rou	8
+没礼貌	mei li mao	51
+你感冒好了	ni gan mao hao le	46
+桥梁施工	qiao liang shi gong	81
+邱益庭	qiu yi ting	100
+全家人都很好么	quan jia ren dou hen hao me	38
+山东滨州	shan dong bin zhou	37
+上咱姐那去么	shang zan jie na qu me	42
+什么时候回家	shen me shi hou hui jia	40
+什么时候回去	shen me shi hou hui qu	39
+施工用电安全管理安全检查突发事件应急措施	shi gong yong dian an quan guan li an quan jian cha tu fa shi jian ying ji cuo shi	83
+石家庄	shi jia zhuang	34
+输液	shu ye	22
+双人床	shuang ren chuang	4
+水保环保	shui bao huan bao	68
+隧道施工	sui dao shi gong	82
+唐家	tang jia	32
+特种作业人员上岗制度	te zhong zuo ye ren yuan shang gang zhi du	85
+土石方爆破	tu shi fang bao po	72
+晚上好	wan shang hao	65
+微波炉电烤箱	wei bo lu dian kao xiang	2
+危险复杂工程技术交低	wei xian fu za gong cheng ji shu jiao di	78
+危险源辩识	wei xian yuan bian shi	71
+文明施工环境卫生	wen ming shi gong huan jing wei sheng	77
+我马上忙完了	wo ma shang mang wan liao	13
+我睡觉了	wo shui jiao le	50
+我晚上睡不着觉	wo wan shang shui bu zhao jue	61
+我现在有点事请少等一会再和你联系	wo xian zai you dian shi qing shao deng yi hui zai he ni lian xi	62
+喜爱转云	xi ai zhuan yun	89
+现在家里冷么	xian zai jia li leng me	44
+现在家里热么	xian zai jia li re me	43
+现在身体好吗	xian zai shen ti hao ma	45
+小芹	xiao qin	88
+小王家	xiao wang jia	31
+杨光明	yang guang ming	94
+阳信	yang xin	36
+要谦虚	yao qian xu	54
+液晶电视	ye jing dian shi	3
+在忙什么	zai mang shen me	63
+早点回家	zao dian hui jia	16
+灶戸懂家	zao hu dong jia	30
+早上起不来	zao shang qi bu lai	60
+泽文泽武	ze wen ze wu	26
+泽霞	ze xia	27
+张金芳	zhang jin fang	103
+张云霞	zhang yun xia	90
+张泽云	zhang ze yun	91
+张著阳	zhang zhu yang	95
+职业健康	zhi ye jian kang	67
+中铁十九局集团有限公司广昆铁路工程指挥部第二项目部	zhong tie shi jiu ju ji tuan you xian gong si guang kun tie lu gong cheng zhi hui bu di er xiang mu bu	105
+祝你春节愉快身体健康	zhu ni chun jie yu kuai shen ti jian kang	14
+注意安全	zhu yi an quan	18
+注意信息	zhu yi xin xi	19
+淄博	zi bo	35
+总工程师	zong gong cheng shi	93
+邹品信	zou pin xin	101
+组织体系人员责任制全员岗位责任制	zu zhi ti xi ren yuan ze ren zhi quan yuan gang wei ze ren zhi	76

@@ -1,0 +1,63 @@
+# 词库名称: 方便自己用
+# 词库分类: 其他
+# 词库描述: 方便自己用
+# 词条样例: 哈尔滨市博学科技发展有限公司、隔断办公桌椅、数字化探究实验成套设备、无锡商业职业技术学院、华美达
+# 解析词数: 56
+# 解析异常: 0
+
+曹牧	cao mu	11
+陈青	chen qing	7
+德州市经济开发区康博大道	de zhou shi jing ji kai fa qu kang bo da dao	47
+凳架铁质喷塑	deng jia tie zhi pen su	28
+董前生	dong qian sheng	22
+高教教学仪器装备	gao jiao jiao xue yi qi zhuang bei	43
+隔断办公桌椅	ge duan ban gong zhuo yi	53
+公共营养师	gong gong ying yang shi	34
+国产金属镀锌黑板	guo chan jin shu du xin hei ban	52
+哈尔滨市博学科技发展有限公司	ha er bin shi bo xue ke ji fa zhan you xian gong si	56
+哈尔滨市南岗区凤翥街	ha er bin shi nan gang qu feng zhu jie	55
+哈尔滨市南岗支行新纪元分理处	ha er bin shi nan gang zhi hang xin ji yuan fen li chu	54
+豪华五轮升降转椅	hao hua wu lun sheng jiang zhuan yi	33
+弧形升降	hu xing sheng jiang	51
+华美达	hua mei da	38
+宦里	huan li	12
+季小聪	ji xiao cong	16
+江苏省诚信教学设备有限公司	jiang su sheng cheng xin jiao xue she bei you xian gong si	46
+孟周俊	meng zhou jun	21
+耐酸碱	nai suan jian	31
+烹饪工艺与营养	peng ren gong yi yu ying yang	37
+烹调师	peng tiao shi	36
+普教教学仪器装备	pu jiao jiao xue yi qi zhuang bei	42
+邱涯敏	qiu ya min	24
+三聚氰胺板	san ju qing an ban	29
+沙伟	sha wei	25
+山东现代教具有限公司	shan dong xian dai jiao ju you xian gong si	48
+数字化电子电工实验室	shu zi hua dian zi dian gong shi yan shi	45
+数字化探究实验成套设备	shu zi hua tan jiu shi yan cheng tao she bei	41
+塑钢结构	su gang jie gou	32
+索蕊	suo rui	20
+唐宝珠	tang bao zhu	19
+唐新星	tang xin xing	23
+铜镀铬瓷芯	tong du ge ci xin	30
+王成东	wang cheng dong	2
+汪飞	wang fei	10
+王立祥	wang li xiang	3
+王志晶	wang zhi jing	5
+王志伟	wang zhi wei	9
+威盛亚	wei sheng ya	49
+无锡华美达广场酒店	wu xi hua mei da guang chang jiu dian	39
+无锡商业职业技术学院	wu xi shang ye zhi ye ji shu xue yuan	40
+夏斌	xia bin	27
+咸国斌	xian guo bin	6
+咸艳	xian yan	1
+徐云云	xu yun yun	13
+徐周	xu zhou	17
+严万江	yan wan jiang	26
+印图	yin tu	15
+张天化	zhang tian hua	8
+张又之	zhang you zhi	14
+张玉良	zhang yu liang	18
+中级烹调师	zhong ji peng tiao shi	35
+中小学劳技实验室	zhong xiao xue lao ji shi yan shi	44
+中小学生教辅资料	zhong xiao xue sheng jiao fu zi liao	50
+周冬梅	zhou dong mei	4

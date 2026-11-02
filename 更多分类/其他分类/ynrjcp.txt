@@ -1,0 +1,189 @@
+# 词库名称: ynrjcp
+# 词库分类: 其他
+# 词库描述: fdfsdfsdfdfdsfs
+# 词条样例: 篱笆葱香鱼、布依烤鲈鱼、毛血旺、蒜泥广东菜心、干巴煸藕丝
+# 解析词数: 182
+# 解析异常: 0
+
+百果烩百合	bai guo hui bai he	176
+百果煨排骨	bai guo wei pai gu	116
+白灼广东菜心	bai zhuo guang dong cai xin	81
+板栗煨排骨	ban li wei pai gu	110
+冰梅瓜条	bing mei gua tiao	44
+冰镇百合	bing zhen bai he	127
+冰镇苦瓜	bing zhen ku gua	131
+布依烤鲈鱼	bu yi kao lu yu	175
+茶香牛肉	cha xiang niu rou	177
+潮式卤水拼	chao shi lu shui pin	36
+刺身三纹鱼品北极贝	ci shen san wen yu pin bei ji bei	7
+葱花饼	cong hua bing	19
+脆香鹌鹑	cui xiang an chun	147
+傣味水煮鱼	dai wei shui zhu yu	64
+傣味鱼皮	dai wei yu pi	133
+冬瓜炖排骨	dong gua dun pai gu	20
+剁椒桂鱼	duo jiao gui yu	1
+剁椒武昌鱼	duo jiao wu chang yu	10
+蕃茄炖排骨	fan qie dun pai gu	103
+翡翠锅仔	fei cui guo zi	137
+蜂窝玉米	feng wo yu mi	153
+富贵洋芋	fu gui yang yu	149
+干巴煸藕丝	gan ba bian ou si	164
+干锅兔	gan guo tu	54
+干锅洋芋	gan guo yang yu	50
+干锅仔姜牛蛙	gan guo zi jiang niu wa	55
+干香五花肉	gan xiang wu hua rou	58
+宫爆牛蛙	gong bao niu wa	67
+功夫娃娃菜	gong fu wa wa cai	166
+桂花虎掌菌	gui hua hu zhang jun	92
+鬼火怒	gui huo nu	43
+锅贴	guo tie	17
+锅仔黄豆腐牛肉	guo zi huang dou fu niu rou	138
+锅仔脱骨鸭掌	guo zi tuo gu ya zhang	51
+锅仔系列	guo zi xi lie	144
+锅仔鲜花椒乌鸡	guo zi xian hua jiao wu ji	53
+锅仔鸭肠粉丝	guo zi ya chang fen si	140
+海带煨排骨	hai dai wei pai gu	30
+黑白双脆	hei bai shuang cui	152
+湖南酱板鸭	hu nan jiang ban ya	33
+花生煨猪脚	hua sheng wei zhu jiao	117
+黄焖臭豆腐	huang men chou dou fu	168
+黄焖鸡腰	huang men ji yao	159
+皇中皇	huang zhong huang	106
+火烧厚干巴	huo shao hou gan ba	91
+火烧茄子	huo shao qie zi	129
+火腿扒菜心	huo tui ba cai xin	93
+火腿煮苦菜	huo tui zhu ku cai	111
+吉祥如意	ji xiang ru yi	11
+鸡汁翡翠	ji zhi fei cui	88
+鸡汁萝卜丝	ji zhi luo bo si	29
+尖椒臭豆腐	jian jiao chou dou fu	79
+姜芽牛肉片	jiang ya niu rou pian	126
+金椒爆龙须	jin jiao bao long xu	87
+金牌烧鹅	jin pai shao e	34
+金玉满堂	jin yu man tang	8
+金玉满堂两菜一盘装	jin yu man tang liang cai yi pan zhuang	5
+金针菇肥牛卷	jin zhen gu fei niu juan	157
+金汁娃娃菜	jin zhi wa wa cai	82
+京都片皮鸭	jing du pian pi ya	47
+韭菜拌薄荷	jiu cai ban bo he	40
+韭菜炒笋丝	jiu cai chao sun si	165
+韭菜黄豆腐	jiu cai huang dou fu	171
+酒香鸵鸟肉	jiu xiang tuo niao rou	182
+烤鸭	kao ya	9
+口水猪蹄	kou shui zhu ti	154
+扣香芋	kou xiang yu	25
+苦菜煲排骨	ku cai bao pai gu	135
+苦菜炒百合	ku cai chao bai he	180
+苦菜烩山药	ku cai hui shan yao	78
+苦菜荞面汤	ku cai qiao mian tang	113
+苦瓜炒板栗	ku gua chao ban li	89
+辣子片片鱼	la zi pian pian yu	73
+篱笆茨菇片	li ba ci gu pian	148
+篱笆葱香鱼	li ba cong xiang yu	179
+凉拌黑笋	liang ban hei sun	132
+凉拌金海菇	liang ban jin hai gu	38
+凉拌金针菇	liang ban jin zhen gu	46
+凉拌毛肚	liang ban mao du	124
+凉菜烧腊	liang cai shao la	134
+凉火腿大	liang huo tui da	123
+卤水鹅翅	lu shui e chi	35
+卤水鹅头	lu shui e tou	120
+卤水鹅掌	lu shui e zhang	119
+芦笋炒山药	lu sun chao shan yao	86
+萝卜酥	luo bo su	13
+绿豆莲藕排骨煲	lv dou lian ou pai gu bao	21
+玛拉糕	ma la gao	95
+毛血旺	mao xue wang	174
+毛芋头煮白菜	mao yu tou zhu bai cai	104
+美味焦肝	mei wei jiao gan	146
+米汤青菜钵	mi tang qing cai bo	114
+蜜汁叉烧	mi zhi cha shao	122
+蜜汁排骨	mi zhi pai gu	37
+面点	mian dian	102
+民族砣砣肉	min zu tuo tuo rou	151
+南瓜饼	nan gua bing	16
+牛鞭烧凤爪	niu bian shao feng zhao	158
+糯米莲枣	nuo mi lian zao	167
+千张肉	qian zhang rou	107
+荞饼	qiao bing	101
+芹香茶树菇	qin xiang cha shu gu	156
+清蒸多宝鱼	qing zheng duo bao yu	6
+清蒸厚干巴	qing zheng hou gan ba	24
+雀巢掌中宝	que chao zhang zhong bao	65
+三百煲猪肚	san bai bao zhu du	48
+三七火腿鸡	san qi huo tui ji	115
+三羊开泰	san yang kai tai	4
+三只小羊	san zhi xiao yang	3
+烧味拼	shao wei pin	121
+生态小黄瓜	sheng tai xiao huang gua	125
+石锅黑笋乌鸡	shi guo hei sun wu ji	49
+石锅羊排	shi guo yang pai	52
+蔬菜包	shu cai bao	100
+爽口辣米鸡	shuang kou la mi ji	130
+水煎包	shui jian bao	98
+水饺牛肉	shui jiao niu rou	141
+水晶扣南瓜	shui jing kou nan gua	108
+水淹菜拌粉丝	shui yan cai ban fen si	41
+水煮黄蜡丁	shui zhu huang la ding	85
+水煮腰花	shui zhu yao hua	155
+松仁菜心	song ren cai xin	75
+素炒三鲜	su chao san xian	62
+素炒相思菜	su chao xiang si cai	76
+酥肉豆尖汤	su rou dou jian tang	22
+酥肉炖黑皮子	su rou dun hei pi zi	105
+酥子包	su zi bao	18
+酸菜洋芋片汤	suan cai yang yu pian tang	26
+酸辣海蜇头	suan la hai zhe tou	42
+酸辣厥根粉	suan la jue gen fen	39
+蒜泥广东菜心	suan ni guang dong cai xin	170
+酸汤毛肚	suan tang mao du	70
+酸汤面块	suan tang mian kuai	94
+酸汤五花肉	suan tang wu hua rou	28
+太子鸡腰	tai zi ji yao	69
+桃仁炒木耳	tao ren chao mu er	172
+特色锅仔牛肉	te se guo zi niu rou	139
+天麻药膳鸡	tian ma yao shan ji	32
+天桥排骨	tian qiao pai gu	162
+铁板包将豆腐	tie ban bao jiang dou fu	143
+铁板茄子船	tie ban qie zi chuan	56
+土豆烧牛尾	tu dou shao niu wei	63
+瓦罐营养靓汤	wa guan ying yang liang tang	118
+佤族烤豆腐	wa zu kao dou fu	142
+现点豆花	xian dian dou hua	23
+鲜花醉芦荟	xian hua zui lu hui	27
+鲜椒肚条	xian jiao du tiao	68
+鲜肉包	xian rou bao	99
+香菜拌木耳	xiang cai ban mu er	128
+乡村洋芋	xiang cun yang yu	169
+香蕉饼	xiang jiao bing	97
+香辣驴肉丝	xiang la lv rou si	145
+香辣神仙蟹	xiang la shen xian xie	2
+香酥羊肉	xiang su yang rou	161
+香酥银线鱼	xiang su yin xian yu	80
+香芋卷	xiang yu juan	96
+香芋芝麻角	xiang yu zhi ma jiao	14
+小炒黄牛肉	xiao chao huang niu rou	72
+小炒罗非鱼	xiao chao luo fei yu	66
+小炒羊肉	xiao chao yang rou	160
+小葱火腿洋芋条	xiao cong huo tui yang yu tiao	83
+小饭豆酸汤	xiao fan dou suan tang	112
+小瓜焖洋芋	xiao gua men yang yu	74
+小煎鸡	xiao jian ji	163
+逍遥鸡	xiao yao ji	181
+宣威小炒	xuan wei xiao chao	71
+盐焗田螺	yan ju tian luo	90
+盐水黄豆腐	yan shui huang dou fu	84
+彝家老肝	yi jia lao gan	173
+一品蛋酥	yi pin dan su	12
+玉米饼	yu mi bing	15
+炸菜	zha cai	150
+炸黄豆腐	zha huang dou fu	60
+炸蚂蚱	zha ma zha	61
+炸牦牛干巴	zha mao niu gan ba	59
+炸三拼	zha san pin	57
+珍珠萝卜丝	zhen zhu luo bo si	77
+蒸炖菜	zheng dun cai	109
+芝麻笋尖	zhi ma sun jian	45
+竹笋脆肚干锅鸡	zhu sun cui du gan guo ji	136
+竹笋焖牛尾	zhu sun men niu wei	178
+滋补煨甲鱼	zi bu wei jia yu	31

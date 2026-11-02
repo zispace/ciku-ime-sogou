@@ -1,0 +1,249 @@
+# 词库名称: 囧在紫禁城
+# 词库分类: 其他
+# 词库描述: 个人写作专用
+# 词条样例: 囧在紫禁城、阿玛大人、额娘大人、四爷、十四爷
+# 解析词数: 242
+# 解析异常: 0
+
+阿玛大人	a ma da ren	237
+爱新觉罗玄烨	ai xin jue luo xuan ye	136
+爱新觉罗胤禩	ai xin jue luo yin si	71
+八贝勒	ba bei le	184
+八贝勒爷	ba bei le ye	186
+八弟	ba di	198
+八福晋	ba fu jin	15
+八哥	ba ge	207
+八斤	ba jin	38
+八九	ba jiu	95
+八十四	ba shi si	96
+八王爷	ba wang ye	188
+八爷	ba ye	230
+碧棠	bi tang	101
+表妹	biao mei	108
+玻璃鞋	bo li xie	69
+彩锦	cai jin	77
+侧福晋	ce fu jin	16
+诚善	cheng shan	4
+床单	chuang dan	118
+翠花同志	cui hua tong zhi	238
+大阿哥	da a ge	193
+大氅	da chang	78
+大福晋	da fu jin	24
+大哥	da ge	212
+大将军王	da jiang jun wang	110
+大萌神	da meng shen	1
+大清皇子	da qing huang zi	68
+大爷	da ye	227
+耽美	dan mei	88
+荡漾	dang yang	117
+捣碜	dao chen	56
+道台	dao tai	63
+德妃	de fei	148
+嫡福晋	di fu jin	17
+嫡长子	di zhang zi	9
+额娘大人	e niang da ren	236
+恩佑寺	en you si	64
+二阿哥	er a ge	192
+二弟	er di	202
+二哥	er ge	211
+二爷	er ye	228
+弗兰肯大柱	fu lan ken da zhu	234
+夫妻成长日记	fu qi cheng zhang ri ji	131
+副团长	fu tuan zhang	3
+腐血	fu xue	87
+鸽派	ge pai	7
+耿碧棠	geng bi tang	102
+孤灯	gu deng	73
+滚床单	gun chuang dan	119
+郭络罗氏	guo luo luo shi	140
+郭络罗想容	guo luo luo xiang rong	99
+郭络罗月心	guo luo luo yue xin	100
+黑貂大裘	hei diao da qiu	46
+黑貂皮裘	hei diao pi qiu	45
+黑貂裘	hei diao qiu	47
+黑桃王后	hei tao wang hou	141
+黑熊皮氅子	hei xiong pi chang zi	44
+弘晖	hong hui	174
+弘均	hong jun	172
+弘历	hong li	171
+弘时	hong shi	173
+红手镯	hong shou zhuo	86
+皇阿玛	huang a ma	43
+皇八子	huang ba zi	157
+皇次子	huang ci zi	160
+皇九子	huang jiu zi	156
+皇三子	huang san zi	159
+皇十三子	huang shi san zi	154
+皇十四子	huang shi si zi	153
+皇十子	huang shi zi	155
+皇四子	huang si zi	158
+皇长子	huang zhang zi	161
+惠妃	hui fei	151
+悔离爱妻觅封候	hui li ai qi mi feng hou	41
+火狐大氅	huo hu da chang	79
+火狐皮大氅	huo hu pi da chang	80
+吉祥物	ji xiang wu	2
+健气正太	jian qi zheng tai	121
+奸情	jian qing	134
+将军王	jiang jun wang	109
+囧在紫禁城	jiong zai zi jin cheng	242
+九贝子	jiu bei zi	183
+九表哥	jiu biao ge	107
+九弟	jiu di	197
+九福晋	jiu fu jin	22
+九哥	jiu ge	206
+九十三	jiu shi san	91
+九十四	jiu shi si	94
+九爷	jiu ye	232
+康熙大人	kang xi da ren	137
+坤宁宫	kun ning gong	59
+老八	lao ba	216
+老大	lao da	220
+老二	lao er	219
+老九	lao jiu	215
+老婆大人	lao po da ren	42
+老三	lao san	218
+老十三	lao shi san	221
+老十四	lao shi si	223
+老四	lao si	217
+老学究	lao xue jiu	75
+李副斑竹	li fu ban zhu	12
+李氏	li shi	13
+良妃	liang fei	145
+凛冽	lin lie	70
+鲁八斤	lu ba jin	39
+鲁格瓦	lu ge wa	37
+鲁家妹子	lu jia mei zi	31
+鲁小妹	lu xiao mei	27
+鲁丫头	lu ya tou	32
+萝莉正太	luo li zheng tai	120
+猫小喵	mao xiao miao	239
+美攻	mei gong	128
+美攻大人	mei gong da ren	241
+敏妃	min fei	139
+名儿	ming er	60
+名侦探鲁八斤	ming zhen tan lu ba jin	40
+某恶女	mou e nv	114
+某腐女	mou fu nv	113
+某萝莉	mou luo li	112
+某美攻	mou mei gong	127
+某熟男	mou shu nan	125
+某诱受	mou you shou	126
+某御姐	mou yu jie	115
+某宅女	mou zhai nv	116
+某正太	mou zheng tai	123
+纳兰贵妃	na lan gui fei	150
+纳兰氏	na lan shi	149
+拿破仑同学	na po lun tong xue	235
+年副斑竹	nian fu ban zhu	11
+年羹尧	nian geng yao	5
+年氏	nian shi	14
+年希尧	nian xi yao	6
+女神	nv shen	144
+佩山玄玉剑	pei shan xuan yu jian	48
+千山钓雪室	qian shan diao xue shi	83
+千总	qian zong	62
+强受正太	qiang shou zheng tai	122
+清茶	qing cha	49
+清粥	qing zhou	50
+权臣	quan chen	76
+三阿哥	san a ge	191
+三弟	san di	201
+三哥	san ge	210
+三爷	san ye	226
+纱窗	sha chuang	72
+神武门	shen wu men	58
+生母	sheng mu	152
+十贝勒	shi bei le	181
+十贝子	shi bei zi	182
+十弟	shi di	196
+十福晋	shi fu jin	21
+十哥	shi ge	205
+十三	shi san	214
+十三阿哥	shi san a ge	178
+十三贝子	shi san bei zi	180
+十三弟	shi san di	195
+十三福晋	shi san fu jin	19
+十三哥	shi san ge	204
+十三十四	shi san shi si	93
+十三爷	shi san ye	225
+十四	shi si	213
+十四阿哥	shi si a ge	177
+十四贝子	shi si bei zi	179
+十四弟	shi si di	194
+十四福晋	shi si fu jin	20
+十四哥	shi si ge	203
+十四爷	shi si ye	224
+十爷	shi ye	231
+手机牌	shou ji pai	111
+淑母大人	shu mu da ren	147
+熟男	shu nan	124
+数字军团	shu zi jun tuan	26
+霜雾	shuang wu	54
+四阿哥	si a ge	190
+四八	si ba	92
+四贝勒	si bei le	185
+四贝勒爷	si bei le ye	187
+四弟	si di	200
+四福晋	si fu jin	23
+四哥	si ge	209
+四九	si jiu	90
+四十三	si shi san	97
+四王爷	si wang ye	189
+四爷	si ye	229
+太子妃	tai zi fei	18
+太子哥哥	tai zi ge ge	85
+禟表哥	tang biao ge	106
+禟心	tang xin	132
+瓦儿	wa er	34
+瓦丫头	wa ya tou	33
+王道	wang dao	89
+卫氏	wei shi	143
+文渊阁	wen yuan ge	74
+我的胤禩之印	wo de yin si zhi yin	81
+我花斋	wo hua zhai	84
+五弟	wu di	199
+无敌美攻	wu di mei gong	129
+五哥	wu ge	208
+无死角帅哥同学	wu si jiao shuai ge tong xue	130
+乌雅氏	wu ya shi	146
+想容	xiang rong	105
+乡下妹	xiang xia mei	30
+乡下妹团长	xiang xia mei tuan zhang	29
+小白同学	xiao bai tong xue	133
+小女儿	xiao nv er	55
+小三	xiao san	176
+小数字军团	xiao shu zi jun tuan	25
+小四	xiao si	175
+小瓦	xiao wa	35
+小瓦儿	xiao wa er	36
+星星眼	xing xing yan	10
+玄烨	xuan ye	135
+削长	xue chang	52
+削瘦	xue shou	51
+眼镜娘姐姐	yan jing niang jie jie	103
+宜妃	yi fei	142
+一三五四四三一四五零零	yi san wu si si san yi si wu ling ling	57
+逸闲堂	yi xian tang	82
+胤褀	yin qi	166
+胤礽	yin reng	169
+胤褆	yin shi	170
+胤禩	yin si	165
+胤禟	yin tang	164
+胤禵	yin ti	162
+胤祥	yin xiang	163
+胤禛	yin zhen	167
+胤祉	yin zhi	168
+鹰派	ying pai	8
+诱受同学	you shou tong xue	240
+月亮的西边	yue liang de xi bian	65
+月心	yue xin	104
+在太阳的东边	zai tai yang de dong bian	66
+在太阳的东边月亮的西边	zai tai yang de dong bian yue liang de xi bian	67
+泽近表妹	ze jin biao mei	28
+张大婶	zhang da shen	233
+章佳氏	zhang jia shi	138
+真八斤同学	zhen ba jin tong xue	98
+正太	zheng tai	222
+指骨	zhi gu	53
+粽子	zong zi	61

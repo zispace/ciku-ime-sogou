@@ -1,0 +1,80 @@
+# 词库名称: 网游-大秦伏魔录
+# 词库分类: 其它
+# 词库描述: 《大秦伏魔录》是由北京鑫讯连达科技有限公司自主研发的一款大型3DMMRPG网络游戏、更多《大秦伏魔录》信息请浏览 http://xin.766.com/
+# 词条样例: 法力再生、法师、飞矢、冰锥术、大都市
+# 解析词数: 73
+# 解析异常: 0
+
+白虎	bai hu	73
+摆摊区	bai tan qu	72
+冰露	bing lu	71
+冰锥术	bing zhui shu	70
+采矿区	cai kuang qu	69
+冲锋	chong feng	68
+楚国	chu guo	67
+大都市	da du shi	66
+钓鱼区	diao yu qu	65
+定心	ding xin	64
+毒牙	du ya	63
+法力再生	fa li zai sheng	61
+伐木区	fa mu qu	62
+法师	fa shi	60
+返回	fan hui	59
+防御战士	fang yu zhan shi	58
+飞矢	fei shi	57
+奋力一击	fen li yi ji	56
+封步斩	feng bu zhan	55
+感悟	gan wu	54
+攻击	gong ji	53
+攻击法师	gong ji fa shi	52
+攻击战士	gong ji zhan shi	51
+弓箭手	gong jian shou	50
+弓手	gong shou	49
+寒冰护盾	han bing hu dun	47
+韩国	han guo	48
+虎击	hu ji	46
+恢复法师	hui fu fa shi	45
+减速射击	jian su she ji	44
+锯齿射击	ju chi she ji	43
+历练	li lian	42
+连射	lian she	41
+烈火符	lie huo fu	40
+烈火护盾	lie huo hu dun	39
+洛阳	luo yang	38
+冥思	ming si	4
+冥想	ming xiang	3
+魔法刃	mo fa ren	37
+魔神攻	mo shen gong	36
+弩手	nu shou	2
+破甲射击	po jia she ji	35
+祈祷	qi dao	33
+齐国	qi guo	34
+麒麟	qi lin	1
+气刃	qi ren	32
+强健	qiang jian	31
+秦国	qin guo	30
+青龙	qing long	29
+三连珠	san lian zhu	28
+闪避训练	shan bi xun lian	27
+闪电护盾	shan dian hu dun	26
+闪电箭	shan dian jian	25
+商业区	shang ye qu	24
+双扣箭	shuang kou jian	23
+瞬移术	shun yi shu	22
+撕裂	si lie	21
+魏国	wei guo	20
+五大灵兽	wu da ling shou	19
+修行	xiu xing	18
+玄武	xuan wu	17
+血气方刚	xue qi fang gang	16
+燕国	yan guo	15
+偃月斩	yan yue zhan	5
+隐逸村	yin yi cun	14
+战士	zhan shi	13
+赵国	zhao guo	12
+针刺机关	zhen ci ji guan	11
+震荡击	zhen dang ji	10
+种植区	zhong zhi qu	9
+周王室	zhou wang shi	8
+朱雀	zhu que	7
+自然融合	zi ran rong he	6

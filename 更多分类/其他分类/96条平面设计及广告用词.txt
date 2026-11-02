@@ -1,0 +1,131 @@
+# 词库名称: 96条平面设计及广告用词
+# 词库分类: 其他
+# 词库描述: 广告、平面设计等专业用词 例如：广告公司、广告摄影、广告灯箱、广告礼品、广告衫、广告设备、 ‖游魂落寞‖
+# 词条样例: 我们的讲师、展开工具展开栏、完美工具展开栏、图形的基本修改与图形涂抹、实例操作
+# 解析词数: 124
+# 解析异常: 0
+
+不重复访问者	bu chong fu fang wen zhe	32
+不干胶	bu gan jiao	4
+菜谱	cai pu	3
+层压卡	ceng ya ka	13
+出片	chu pian	41
+从外部置入位图	cong wai bu zhi ru wei tu	84
+打印	da yin	15
+代金卡	dai jin ka	10
+代金券	dai jin quan	9
+电子刊物	dian zi kan wu	35
+雕刻	diao ke	5
+定向	ding xiang	33
+动画制作	dong hua zhi zuo	77
+段落文本	duan luo wen ben	105
+对齐和分布对象	dui qi he fen bu dui xiang	102
+对象的变换	dui xiang de bian huan	97
+对象管理器与系列软件	dui xiang guan li qi yu xi lie ruan jian	80
+对象结合与分离	dui xiang jie he yu fen li	99
+发光字	fa guang zi	6
+访客量	fang ke liang	31
+非规则图形绘制工具	fei gui ze tu xing hui zhi gong ju	113
+分页	fen ye	46
+复核	fu he	43
+广东	guang dong	57
+广告	guang gao	56
+广告布	guang gao bu	39
+广告灯	guang gao deng	38
+广告灯箱	guang gao deng xiang	52
+广告公司	guang gao gong si	54
+广告管理	guang gao guan li	28
+广告机	guang gao ji	37
+广告礼品	guang gao li pin	51
+广告浏览	guang gao liu lan	30
+广告伞	guang gao san	55
+广告衫	guang gao shan	50
+广告设备	guang gao she bei	49
+广告摄影	guang gao she ying	53
+广告网络	guang gao wang luo	29
+光膜	guang mo	16
+国际航班	guo ji hang ban	71
+国际货运	guo ji huo yun	70
+国际机票	guo ji ji piao	72
+国际贸易	guo ji mao yi	69
+国际品质	guo ji pin zhi	74
+国际域名注册	guo ji yu ming zhu ce	73
+海报	hai bao	48
+焊接修剪与交叉对象	han jie xiu jian yu jiao cha dui xiang	23
+基本图形绘制与属性控制	ji ben tu xing hui zhi yu shu xing kong zhi	119
+荚膜	jia mo	40
+将矢量图转换为位图与设置	jiang shi liang tu zhuan huan wei wei tu yu she zhi	83
+交互式变形工具	jiao hu shi bian xing gong ju	92
+交互式封套工具	jiao hu shi feng tao gong ju	91
+交互式立体工具	jiao hu shi li ti gong ju	90
+交互式轮廓工具	jiao hu shi lun kuo gong ju	93
+交互式填充工具	jiao hu shi tian chong gong ju	87
+交互式调和工具	jiao hu shi tiao he gong ju	94
+交互式透明工具	jiao hu shi tou ming gong ju	88
+交互式网格填充	jiao hu shi wang ge tian chong	86
+交互式阴影工具	jiao hu shi yin ying gong ju	89
+交互式展开式工具	jiao hu shi zhan kai shi gong ju	95
+金卡	jin ka	12
+精确裁剪	jing que cai jian	96
+矩形工具展开栏	ju xing gong ju zhan kai lan	118
+快捷键与基本操作	kuai jie jian yu ji ben cao zuo	120
+美术文本	mei shu wen ben	108
+每行动成本	mei xing dong cheng ben	26
+名片	ming pian	14
+年糕	nian gao	61
+排版	pai ban	47
+排列对象	pai lie dui xiang	101
+喷绘	pen hui	22
+平面设计	ping mian she ji	62
+千印象费用	qian yin xiang fei yong	36
+曲线工具	qu xian gong ju	112
+群组和解散群组对象	qun zu he jie san qun zu dui xiang	100
+柔美与性感	rou mei yu xing gan	75
+审核	shen he	44
+审计	shen ji	42
+实例操作	shi li cao zuo	109
+受众过滤	shou zhong guo lv	34
+属性栏设置	shu xing lan she zhi	122
+丝网印刷	si wang yin shua	24
+送厂校对	song chang jiao dui	45
+锁定与解锁对象	suo ding yu jie suo dui xiang	98
+条幅	tiao fu	21
+条形码的添加	tiao xing ma de tian jia	78
+挑选工具	tiao xuan gong ju	114
+图库	tu ku	66
+图片	tu pian	64
+图片下载	tu pian xia zai	63
+图书	tu shu	68
+图书设备	tu shu she bei	67
+图形的变换与组合	tu xing de bian huan yu zu he	103
+图形的基本修改与图形涂抹	tu xing de ji ben xiu gai yu tu xing tu mo	110
+图形的选择	tu xing de xuan ze	111
+图形工作站	tu xing gong zuo zhan	65
+图形与文字的样式	tu xing yu wen zi de yang shi	104
+椭圆工具展开栏	tuo yuan gong ju zhan kai lan	117
+完美工具展开栏	wan mei gong ju zhan kai lan	115
+网幅广告	wang fu guang gao	27
+位图操作	wei tu cao zuo	85
+位图滤镜操作	wei tu lv jing cao zuo	81
+位图转换矢量图	wei tu zhuan huan shi liang tu	76
+文档属性	wen dang shu xing	123
+文字工具与排版	wen zi gong ju yu pai ban	106
+文字与路径的结合	wen zi yu lu jing de jie he	107
+我们的讲师	wo men de jiang shi	124
+吸塑	xi su	1
+显示屏	xian shi ping	7
+像纸	xiang zhi	19
+效果一位图的颜色调整	xiao guo yi wei tu de yan se tiao zheng	82
+销售	xiao shou	25
+写真	xie zhen	20
+幸运鸟	xing yun niao	60
+选项设置	xuan xiang she zhi	121
+亚膜	ya mo	18
+压膜	ya mo	17
+页面与图层管理	ye mian yu tu ceng guan li	79
+银卡	yin ka	11
+印刷	yin shua	2
+幼儿教育	you er jiao yu	58
+幼儿园	you er yuan	59
+展架	zhan jia	8
+展开工具展开栏	zhan kai gong ju zhan kai lan	116

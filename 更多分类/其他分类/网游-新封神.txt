@@ -1,0 +1,204 @@
+# 词库名称: 网游-新封神
+# 词库分类: 其它
+# 词库描述: 更多《新封神》信息请浏览 http://xin.766.com/
+# 词条样例: 穿心锁、阐教兵种、阐教投石车、碧水犀、朝堂
+# 解析词数: 197
+# 解析异常: 0
+
+霸王弓	ba wang gong	197
+白额虎	bai e hu	196
+百炼刀	bai lian dao	195
+百战套装	bai zhan tao zhuang	194
+避水金睛兽	bi shui jin jing shou	192
+碧水犀	bi shui xi	193
+藏宝阁	cang bao ge	190
+仓库	cang ku	191
+阐教	chan jiao	189
+阐教兵种	chan jiao bing zhong	188
+阐教投石车	chan jiao tou shi che	187
+朝堂	chao tang	186
+城墙	cheng qiang	185
+承影剑	cheng ying jian	184
+赤霄剑	chi xiao jian	183
+赤雉	chi zhi	182
+初始法术攻击	chu shi fa shu gong ji	181
+初始武术攻击	chu shi wu shu gong ji	180
+穿心锁	chuan xin suo	179
+穿杨弓	chuan yang gong	178
+穿云刀	chuan yun dao	177
+打神鞭	da shen bian	176
+大周	da zhou	175
+大周兵种	da zhou bing zhong	174
+大周投石车	da zhou tou shi che	173
+道场	dao chang	172
+地宫	di gong	171
+地狮	di shi	170
+点将台	dian jiang tai	169
+雕石坊	diao shi fang	168
+恶兵	e bing	167
+恩泽庐	en ze lu	166
+法宝	fa bao	165
+翻天印	fan tian yin	164
+防御	fang yu	163
+飞鱼	fei yu	162
+凤凰	feng huang	161
+缚龙索	fu long suo	160
+高级募兵所	gao ji mu bing suo	159
+果毅套装	guo yi tao zhuang	158
+悍匪	han fei	157
+汗血马	han xue ma	156
+黑山老妖	hei shan lao yao	155
+鸿鹄	hong hu	154
+虎贲兵	hu ben bing	151
+护城河	hu cheng he	149
+虎蛟	hu jiao	150
+虎精	hu jing	153
+虎头金刀	hu tou jin dao	152
+花斑豹	hua ban bao	148
+华盖套装	hua gai tao zhuang	146
+花狐貂	hua hu diao	147
+化蛇	hua she	145
+黄金圣堂	huang jin sheng tang	144
+黄狮精	huang shi jing	143
+混元金斗	hun yuan jin dou	142
+混元伞	hun yuan san	141
+火尖枪	huo jian qiang	140
+集市	ji shi	139
+箭楼	jian lou	138
+角端玉佩	jiao duan yu pei	136
+蛟龙	jiao long	2
+截教	jie jiao	135
+截教兵种	jie jiao bing zhong	134
+截教投石车	jie jiao tou shi che	133
+金貂刀	jin diao dao	127
+金甲武士	jin jia wu shi	132
+金蛟剪	jin jiao jian	128
+金毛吼	jin mao hou	131
+近卫套装	jin wei tao zhuang	126
+金吾套装	jin wu tao zhuang	130
+金眼神莺	jin yan shen ying	129
+精工营	jing gong ying	124
+鲸龙	jing long	125
+九环刀	jiu huan dao	123
+九龙神火罩	jiu long shen huo zhao	122
+九天仙鹤	jiu tian xian he	121
+巨蟒怪	ju mang guai	117
+巨木坊	ju mu fang	120
+巨阙剑	ju que jian	118
+巨犀	ju xi	119
+军事建筑	jun shi jian zhu	116
+开天珠	kai tian zhu	115
+客栈	ke zhan	114
+捆仙绳	kun xian sheng	113
+类别	lei bie	112
+冷月刀	leng yue dao	111
+粮田	liang tian	110
+林场	lin chang	109
+灵宝弓	ling bao gong	107
+灵光殿	ling guang dian	106
+灵力	ling li	105
+玲珑宝塔	ling long bao ta	108
+龙泉剑	long quan jian	104
+龙舌弓	long she gong	103
+龙纹玉佩	long wen yu pei	102
+龙骧铁骑	long xiang tie qi	100
+龙鱼	long yu	101
+鸾鸟	luan niao	3
+落魂钟	luo hun zhong	99
+落日弓	luo ri gong	98
+秘法阵	mi fa zhen	97
+灭魂刀	mie hun dao	96
+民兵	min bing	95
+敏捷	min jie	94
+明光套装	ming guang tao zhuang	93
+墨麒麟	mo qi lin	92
+募兵所	mu bing suo	91
+内政建筑	nei zheng jian zhu	90
+女娲神像	nv wa shen xiang	89
+破山剑	po shan jian	88
+七宝金莲	qi bao jin lian	86
+栖凤崖	qi feng ya	87
+七星套装	qi xing tao zhuang	85
+祈愿台	qi yuan tai	84
+乾坤尺	qian kun chi	83
+乾坤弓	qian kun gong	82
+乾坤圈	qian kun quan	81
+巧工院	qiao gong yuan	80
+亲兵	qin bing	79
+青锋剑	qing feng jian	78
+清风套装	qing feng tao zhuang	76
+清净琉璃瓶	qing jing liu li ping	75
+青牛	qing niu	77
+三清神殿	san qing shen dian	74
+山魈	shan xiao	73
+神臂弓	shen bi gong	72
+神兵	shen bing	71
+神火飞鸦	shen huo fei ya	70
+神箭手	shen jian shou	69
+神农院	shen nong yuan	68
+生命值	sheng ming zhi	67
+狮吼套装	shi hou tao zhuang	65
+石矿	shi kuang	64
+使用等级	shi yong deng ji	63
+师鱼	shi yu	66
+太极图	tai ji tu	62
+饕餮玉佩	tao tie yu pei	1
+特殊建筑	te shu jian zhu	61
+天福玉佩	tian fu yu pei	60
+天罡套装	tian gang tao zhuang	58
+天师套装	tian shi tao zhuang	59
+铁嘴神鹰	tie zui shen ying	57
+铜矿	tong kuang	54
+同盟阁	tong meng ge	55
+通天仙塔	tong tian xian ta	56
+屠龙刀	tu long dao	53
+拓木弓	tuo mu gong	52
+万石弓	wan shi gong	51
+五福灵兽	wu fu ling shou	48
+武馆	wu guan	50
+五火七翎扇	wu huo qi ling shan	47
+武器名称	wu qi ming cheng	49
+五色神牛	wu se shen niu	46
+犀角弓	xi jiao gong	45
+细粮坊	xi liang fang	43
+犀牛	xi niu	44
+仙灵套装	xian ling tao zhuang	42
+降魔杵	xiang mo chu	137
+校军场	xiao jun chang	41
+邪道士	xie dao shi	40
+杏黄旗	xing huang qi	39
+旋龟	xuan gui	37
+玄甲套装	xuan jia tao zhuang	36
+玄铁剑	xuan tie jian	35
+轩辕剑	xuan yuan jian	38
+雁翎刀	yan ling dao	33
+演武场	yan wu chang	34
+野狼	ye lang	32
+医馆	yi guan	31
+驿所	yi suo	5
+隐龙涧	yin long jian	30
+鹰扬套装	ying yang tao zhuang	29
+幽冥剑	you ming jian	28
+羽林卫	yu lin wei	27
+玉面龙驹	yu mian long ju	26
+玉麒麟	yu qi lin	25
+云霜剑	yun shuang jian	24
+云纹玉佩	yun wen yu pei	23
+云霞兽	yun xia shou	22
+斩马刀	zhan ma dao	21
+震天弓	zhen tian gong	19
+真武套装	zhen wu tao zhuang	20
+狰狞	zheng ning	18
+蜘蛛精	zhi zhu jing	17
+中立生灵	zhong li sheng ling	16
+众生之泉	zhong sheng zhi quan	15
+周天大阵	zhou tian da zhen	14
+纣王仆从	zhou wang pu cong	4
+诛仙大阵	zhu xian da zhen	13
+铸造坊	zhu zao fang	12
+紫电剑	zi dian jian	10
+紫金八卦刀	zi jin ba gua dao	9
+紫金龙	zi jin long	8
+紫雷锤	zi lei chui	7
+紫微套装	zi wei tao zhuang	6
+资源建筑	zi yuan jian zhu	11

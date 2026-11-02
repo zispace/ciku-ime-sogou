@@ -1,0 +1,62 @@
+# 词库名称: 越剧词库
+# 词库分类: 其他
+# 词库描述: 越剧hc戏友专用词库
+# 词条样例: 公子、团团转、绍百、美人
+# 解析词数: 55
+# 解析异常: 0
+
+白马	bai ma	54
+包头	bao tou	23
+贝贝	bei bei	38
+毕派	bi pai	7
+唱腔	chang qiang	13
+翠翠	cui cui	43
+大官人	da guan ren	48
+大面	da mian	29
+大眼	da yan	37
+旦旦	dan dan	30
+二爷	er ye	36
+范派	fan pai	9
+芳华	fang hua	33
+傅派	fu pai	4
+高靴	gao xue	18
+公子	gong zi	47
+护领	hu ling	19
+花旦	hua dan	31
+华华	hua hua	44
+老旦	lao dan	27
+老生	lao sheng	28
+勒头	le tou	17
+流派	liu pai	12
+陆派	lu pai	8
+吕派	lv pai	2
+马儿	ma er	52
+马马	ma ma	53
+美人	mei ren	45
+梅子	mei zi	35
+女王	nv wang	49
+戚派	qi pai	3
+青衣	qing yi	24
+上越	shang yue	41
+绍百	shao bai	39
+身段	shen duan	14
+甩发	shuai fa	22
+水裤	shui ku	20
+水袖	shui xiu	15
+水衣	shui yi	21
+太白马	tai bai ma	55
+头套	tou tao	16
+团团	tuan tuan	51
+团团转	tuan tuan zhuan	50
+王派	wang pai	5
+武旦	wu dan	26
+武生	wu sheng	25
+小陈	xiao chen	42
+小生	xiao sheng	32
+徐派	xu pai	11
+尹派	yin pai	10
+有爱	you ai	34
+袁派	yuan pai	1
+掌门妖	zhang men yao	46
+浙百	zhe bai	40
+竺派	zhu pai	6

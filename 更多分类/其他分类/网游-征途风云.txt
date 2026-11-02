@@ -1,0 +1,249 @@
+# 词库名称: 网游-征途风云
+# 词库分类: 其它
+# 词库描述: 《征途风云》是一款全新主题概念的网页游戏 更多《征途风云》信息请浏览 http://xin.766.com/
+# 词条样例: 八队闯将、白耳兵法、白银、白英、碧玺、兵种说明
+# 解析词数: 242
+# 解析异常: 0
+
+八队闯将	ba dui chuang jiang	241
+八级合成石	ba ji he cheng shi	240
+白耳兵	bai er bing	239
+白耳兵法	bai er bing fa	238
+白杆兵	bai gan bing	237
+白杆兵法	bai gan bing fa	236
+白金矿	bai jin kuang	235
+白金矿石	bai jin kuang shi	234
+白马精兵法	bai ma jing bing fa	233
+白马义从	bai ma yi cong	232
+白银	bai yin	231
+白英	bai ying	230
+碧玺	bi xi	229
+兵法	bing fa	228
+兵种	bing zhong	227
+兵种名称	bing zhong ming cheng	226
+兵种说明	bing zhong shuo ming	225
+兵种图片	bing zhong tu pian	224
+步兵	bu bing	223
+材料	cai liao	222
+长枪兵	chang qiang bing	221
+长枪兵法	chang qiang bing fa	220
+车下虎士	che xia hu shi	219
+沉香	chen xiang	218
+出师附表	chu shi fu biao	217
+川贝	chuan bei	216
+闯王令	chuang wang ling	215
+丹阳兵	dan yang bing	214
+等级	deng ji	213
+地竞戒指	di jing jie zhi	212
+地竞天狮	di jing tian shi	211
+地竞战戟	di jing zhan ji	209
+地竞战甲	di jing zhan jia	210
+地镗兵	di tang bing	207
+地膛诀	di tang jue	208
+冬虫夏草	dong chong xia cao	206
+盾牌兵	dun pai bing	205
+二级合成石	er ji he cheng shi	204
+翡翠矿	fei cui kuang	3
+翡翠矿石	fei cui kuang shi	2
+翡翠矿石御魔木	fei cui kuang shi yu mo mu	1
+飞熊军	fei xiong jun	203
+府骑兵	fu qi bing	200
+斧钺兵	fu yue bing	202
+斧钺兵法	fu yue bing fa	201
+甘草	gan cao	199
+戈兵	ge bing	198
+戈兵兵法	ge bing bing fa	197
+弓兵	gong bing	196
+弓骑兵法	gong qi bing fa	195
+枸杞	gou qi	7
+古神木	gu shen mu	193
+鼓舞	gu wu	194
+关宁铁骑	guan ning tie qi	192
+汉帝国	han di guo	188
+汉家雄兵	han jia xiong bing	187
+寒铁矿	han tie kuang	191
+寒铁矿石	han tie kuang shi	190
+寒铁木	han tie mu	189
+皓石	hao shi	4
+黑宝石	hei bao shi	186
+红宝石	hong bao shi	185
+红木	hong mu	184
+虎豹兵符	hu bao bing fu	183
+虎豹骑	hu bao qi	182
+虎贲弓兵	hu ben gong bing	179
+虎符	hu fu	181
+虎骨	hu gu	180
+黄宝石	huang bao shi	178
+黄巾贼	huang jin zei	177
+黄连	huang lian	176
+基础步兵	ji chu bu bing	175
+基础弓兵	ji chu gong bing	174
+基础骑兵	ji chu qi bing	173
+基础资源	ji chu zi yuan	172
+戟骑兵	ji qi bing	5
+剑兵	jian bing	171
+剑兵兵法	jian bing bing fa	170
+建章兵	jian zhang bing	169
+劫营兵法	jie ying bing fa	168
+劫营骑	jie ying qi	167
+金币	jin bi	166
+劲臂兵	jin bi bing	162
+锦帆贼	jin fan zei	163
+金矿石	jin kuang shi	165
+金枪篇	jin qiang pian	164
+惊天神铠	jing tian shen kai	161
+惊天天狮	jing tian tian shi	160
+惊天项链	jing tian xiang lian	159
+惊天战戟	jing tian zhan ji	158
+九级合成石	jiu ji he cheng shi	157
+巨鹿九略	ju lu jiu lue	156
+儁乂兵法	jun yi bing fa	242
+蓝宝石	lan bao shi	155
+连弩兵	lian nu bing	154
+粮食	liang shi	153
+辽东铁骑	liao dong tie qi	152
+辽东铁骑兵法	liao dong tie qi bing fa	151
+灵芝	ling zhi	150
+六典	liu dian	148
+六级合成石	liu ji he cheng shi	147
+六韬三略	liu tao san lue	146
+流云木	liu yun mu	149
+龙血矿	long xue kuang	145
+龙血矿石	long xue kuang shi	144
+绿宝石	lv bao shi	143
+马夫	ma fu	142
+蛮兵	man bing	141
+蛮兵兵法	man bing bing fa	140
+孟德略	meng de lue	137
+孟德新书	meng de xin shu	136
+蒙古游骑	meng gu you qi	138
+灭天龙驹	mie tian long ju	135
+灭天玉佩	mie tian yu pei	134
+灭天战戟	mie tian zhan ji	133
+灭天战铠	mie tian zhan kai	132
+名称	ming cheng	130
+明帝国	ming di guo	131
+陌刀兵	mo dao bing	129
+冒顿骑兵	mo du qi bing	139
+木材	mu cai	128
+楠木	nan mu	6
+弩兵	nu bing	9
+怒斩	nu zhan	127
+蓬莱阁凯歌	peng lai ge kai ge	126
+枇杷	pi pa	8
+琵琶	pi pa	125
+平天龙驹	ping tian long ju	124
+平天玉佩	ping tian yu pei	123
+平天战戟	ping tian zhan ji	122
+平天战铠	ping tian zhan kai	121
+破羌札记	po qiang zha ji	120
+骑兵	qi bing	117
+七级合成石	qi ji he cheng shi	118
+戚家军	qi jia jun	119
+强弓兵	qiang gong bing	116
+强弩兵	qiang nu bing	115
+强弩兵法	qiang nu bing fa	114
+怯薛军	qie xue jun	113
+秦帝国	qin di guo	112
+轻骑兵	qing qi bing	110
+青州兵	qing zhou bing	111
+人参	ren shen	109
+三级合成石	san ji he cheng shi	108
+山越兵	shan yue bing	107
+山越腾	shan yue teng	106
+神策营	shen ce ying	105
+神射兵	shen she bing	104
+生死咒	sheng si zhou	103
+石材	shi cai	101
+十级合成石	shi ji he cheng shi	102
+水晶矿	shui jing kuang	100
+水晶矿石	shui jing kuang shi	99
+四级合成石	si ji he cheng shi	98
+宿卫虎骑	su wei hu qi	97
+所需的特殊资源	suo xu de te shu zi yuan	96
+所需资源	suo xu zi yuan	95
+太平要术之妖兵篇	tai ping yao shu zhi yao bing pian	94
+檀木	tan mu	93
+檀木木	tan mu mu	92
+唐帝国	tang di guo	91
+特殊资源	te shu zi yuan	90
+藤甲兵	teng jia bing	89
+藤甲兵法	teng jia bing fa	88
+天宝军	tian bao jun	87
+天宝山兵略	tian bao shan bing lue	86
+天骄口令	tian jiao kou ling	85
+天骄诏书	tian jiao zhao shu	84
+天麻	tian ma	83
+天下碧玉	tian xia bi yu	82
+天下战刀	tian xia zhan dao	81
+天下战虎	tian xia zhan hu	80
+天下战甲	tian xia zhan jia	79
+天择宝刀	tian ze bao dao	78
+天择玉佩	tian ze yu pei	77
+天择战虎	tian ze zhan hu	76
+天择战铠	tian ze zhan kai	75
+铁戟兵	tie ji bing	71
+铁戟兵法	tie ji bing fa	70
+铁矿	tie kuang	74
+铁矿石	tie kuang shi	73
+铁木	tie mu	72
+铜矿石	tong kuang shi	69
+图片	tu pian	66
+突骑兵	tu qi bing	68
+突骑兵法	tu qi bing fa	67
+瓦岗军	wa gang jun	65
+瓦岗盟约	wa gang meng yue	64
+无当飞军	wu dang fei jun	63
+五级合成石	wu ji he cheng shi	59
+武穆手记	wu mu shou ji	62
+武骑兵	wu qi bing	61
+武骑兵法	wu qi bing fa	60
+西楚军	xi chu jun	58
+西凉铁骑	xi liang tie qi	57
+先登死士	xian deng si shi	56
+先登死士书	xian deng si shi shu	55
+陷阵兵法	xian zhen bing fa	54
+陷阵营	xian zhen ying	53
+象兵	xiang bing	52
+象兵兵法	xiang bing bing fa	51
+效果	xiao guo	50
+兴霸后书	xing ba hou shu	49
+兴霸纪要	xing ba ji yao	48
+玄甲军	xuan jia jun	47
+玄铁矿	xuan tie kuang	46
+玄铁矿石	xuan tie kuang shi	45
+血精石	xue jing shi	44
+血战	xue zhan	43
+杨家将	yang jia jiang	42
+一级合成石	yi ji he cheng shi	41
+银矿	yin kuang	40
+银矿石	yin kuang shi	39
+硬木	ying mu	38
+游骑兵	you qi bing	35
+幽州突骑	you zhou tu qi	37
+幽州突起兵法	you zhou tu qi bing fa	36
+御地宝刀	yu di bao dao	33
+御地地狮	yu di di shi	32
+御地玉佩	yu di yu pei	31
+御地战铠	yu di zhan kai	30
+羽林兵	yu lin bing	34
+御魔木	yu mo mu	29
+御人宝剑	yu ren bao jian	28
+御人地狮	yu ren di shi	27
+御人戒指	yu ren jie zhi	26
+御人战甲	yu ren zhan jia	25
+元戎弩兵	yuan rong nu bing	24
+元戎弩兵兵法	yuan rong nu bing bing fa	23
+袁氏兵法	yuan shi bing fa	22
+月光石	yue guang shi	20
+岳家军	yue jia jun	21
+云笛箭令	yun di jian ling	19
+云台军	yun tai jun	18
+云台义盟书	yun tai yi meng shu	17
+真武矿石	zhen wu kuang shi	16
+治疗	zhi liao	15
+重剑兵	zhong jian bing	14
+重骑兵	zhong qi bing	13
+紫玉	zi yu	12
+紫竹木	zi zhu mu	11
+钻石	zuan shi	10

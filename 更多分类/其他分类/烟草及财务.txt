@@ -1,0 +1,60 @@
+# 词库名称: 烟草及财务
+# 词库分类: 其他
+# 词库描述: 由于工作需要经常打和烟草及烟草财务相关的词汇，但是现在搜狗拼音还没有所以创见此词库，希望大家一起来丰富她。
+# 词条样例: 陈烟、复烤厂、卷烟线、采购、库存数
+# 解析词数: 53
+# 解析异常: 0
+
+板烟	ban yan	51
+报损单	bao sun dan	10
+采购	cai gou	38
+采购计划	cai gou ji hua	37
+采购论证	cai gou lun zheng	34
+采购申请单	cai gou shen qing dan	39
+陈化库	chen hua ku	49
+陈烟	chen yan	50
+出库单	chu ku dan	18
+初烟	chu yan	52
+待处单	dai chu dan	9
+调拨	diao bo	13
+辅发验货单	fu fa yan huo dan	11
+复烤	fu kao	48
+复烤厂	fu kao chang	47
+辅料	fu liao	31
+辅料损耗	fu liao sun hao	30
+梗丝	geng si	24
+供货商	gong huo shang	19
+工艺	gong yi	3
+供应商	gong ying shang	23
+国产丝束	guo chan si shu	16
+机电部	ji dian bu	6
+计算方式	ji suan fang shi	21
+咀棒	ju bang	5
+卷包	juan bao	42
+卷烟	juan yan	44
+卷烟线	juan yan xian	45
+卷烟纸	juan yan zhi	15
+库存	ku cun	36
+库存数	ku cun shu	35
+料香	liao xiang	1
+领料单	ling liao dan	33
+铝箔纸	lv bo zhi	14
+派差单	pai chai dan	40
+派差书	pai chai shu	41
+配方	pei fang	4
+入库单	ru ku dan	17
+送检单	song jian dan	8
+调剂	tiao ji	25
+投料	tou liao	2
+退料单	tui liao dan	32
+物料档案	wu liao dang an	29
+物料类型	wu liao lei xing	22
+销售论证	xiao shou lun zheng	12
+烟梗	yan geng	26
+烟丝	yan si	27
+烟叶	yan ye	28
+烟叶类型	yan ye lei xing	20
+业务单	ye wu dan	53
+原料部	yuan liao bu	7
+制丝	zhi si	43
+制丝线	zhi si xian	46

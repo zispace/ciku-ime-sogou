@@ -1,0 +1,250 @@
+# 词库名称: 网游-水晶物语
+# 词库分类: 其它
+# 词库描述: 更多《网游-水晶物语》信息请浏览 http://xin.766.com/
+# 词条样例: 爱之、霸王的、豹之、壁之、冰之、才智的
+# 解析词数: 243
+# 解析异常: 0
+
+爱之	ai zhi	243
+安逸的	an yi de	242
+闇之	an zhi	9
+暗之	an zhi	241
+傲慢的	ao man de	240
+霸王的	ba wang de	239
+暴虐的	bao nue de	237
+宝藏猎人	bao zang lie ren	238
+豹之	bao zhi	236
+壁之	bi zhi	235
+镖之	biao zhi	4
+彪之	biao zhi	234
+冰蓝的	bing lan de	233
+冰之	bing zhi	232
+波之	bo zhi	231
+才智的	cai zhi de	230
+才子的	cai zi de	229
+苍龙的	cang long de	228
+潮之	chao zhi	227
+尘之	chen zhi	226
+丞相的	cheng xiang de	15
+诚之	cheng zhi	224
+城之	cheng zhi	225
+赤蛟的	chi jiao de	222
+赤龙的	chi long de	223
+蚩尤的	chi you de	3
+充沛的	chong pei de	221
+仇怨的	chou yuan de	220
+春之	chun zhi	219
+纯之	chun zhi	218
+刺客的	ci ke de	217
+刺眼的	ci yan de	216
+大学城	da xue cheng	215
+淡蓝的	dan lan de	213
+胆之	dan zhi	214
+道之	dao zhi	212
+地理系	di li xi	211
+地之	di zhi	210
+地质研究	di zhi yan jiu	209
+电光的	dian guang de	208
+冬之	dong zhi	207
+斗之	dou zhi	206
+盾之	dun zhi	205
+鳄之	e zhi	1
+飞扬的	fei yang de	204
+锋利的	feng li de	202
+丰盈的	feng ying de	203
+风之	feng zhi	201
+佛之	fo zhi	200
+复仇的	fu chou de	198
+服饰研究	fu shi yan jiu	199
+钢之	gang zhi	197
+弓之	gong zhi	196
+钩之	gou zhi	195
+孤傲的	gu ao de	194
+光影塔罗牌	guang ying ta luo pai	193
+光之	guang zhi	192
+诡诈的	gui zha de	191
+海蓝的	hai lan de	190
+海之	hai zhi	189
+豪杰的	hao jie de	188
+豪雄的	hao xiong de	187
+濠之	hao zhi	14
+黑之	hei zhi	186
+宏之	hong zhi	185
+呼啸的	hu xiao de	184
+虎之	hu zhi	182
+护之	hu zhi	181
+湖之	hu zhi	183
+华丽的	hua li de	180
+幻影的	huan ying de	179
+幻之	huan zhi	178
+毁天的	hui tian de	177
+火龙的	huo long de	176
+火神的	huo shen de	175
+火石的	huo shi de	174
+机电系	ji dian xi	173
+寂之	ji zhi	172
+甲之	jia zhi	171
+健康的	jian kang de	166
+坚忍的	jian ren de	170
+奸雄的	jian xiong de	168
+坚之	jian zhi	169
+箭之	jian zhi	167
+焦热的	jiao re de	165
+教授的	jiao shou de	161
+狡黠的	jiao xia de	162
+胶之	jiao zhi	164
+骄纵的	jiao zong de	163
+荆轲的	jing ke de	160
+井之	jing zhi	159
+巨龙的	ju long de	157
+举人的	ju ren de	158
+绝望的	jue wang de	156
+铠之	kai zhi	5
+亢龙的	kang long de	155
+壳之	ke zhi	154
+空之	kong zhi	153
+狂傲的	kuang ao de	152
+狂怒的	kuang nu de	151
+狼王的	lang wang de	150
+浪之	lang zhi	149
+冷傲的	leng ao de	148
+冷峻的	leng jun de	147
+冷酷的	leng ku de	146
+冷艳的	leng yan de	145
+李广的	li guang de	144
+历史系	li shi xi	143
+炼金术士	lian jin shu shi	142
+炼之	lian zhi	141
+裂空的	lie kong de	140
+烈之	lie zhi	139
+林之	lin zhi	138
+灵魂的	ling hun de	135
+凌厉的	ling li de	137
+凌霄的	ling xiao de	136
+灵之	ling zhi	134
+龙神的	long shen de	133
+乱之	luan zhi	131
+洛基的	luo ji de	130
+吕布的	lv bu de	132
+猫之	mao zhi	129
+猛之	meng zhi	128
+灭地的	mie di de	127
+灭之	mie zhi	126
+名将的	ming jiang de	125
+命世的	ming shi de	124
+墨之	mo zhi	123
+谋之	mou zhi	122
+木之	mu zhi	121
+南极雪原	nan ji xue yuan	120
+逆之	ni zhi	119
+怒龙的	nu long de	118
+诺亚	nuo ya	117
+盘旋的	pan xuan de	116
+烹饪研究	peng ren yan jiu	115
+屏之	ping zhi	114
+破穹的	po qiong de	113
+珀之	po zhi	11
+气之	qi zhi	112
+乾坤的	qian kun de	111
+潜龙的	qian long de	110
+墙之	qiang zhi	109
+勤奋的	qin fen de	107
+秦末风云	qin mo feng yun	108
+倾城的	qing cheng de	106
+倾国的	qing guo de	105
+情之	qing zhi	104
+秋之	qiu zhi	103
+仁之	ren zhi	102
+刃之	ren zhi	101
+日之	ri zhi	100
+柔之	rou zhi	99
+睿智的	rui zhi de	6
+撒旦的	sa dan de	98
+杀戮的	sha lu de	97
+沙之	sha zhi	96
+山之	shan zhi	95
+神盾的	shen dun de	94
+神秘埃及	shen mi ai ji	93
+圣光校园	sheng guang xiao yuan	92
+圣力的	sheng li de	91
+圣贤的	sheng xian de	90
+噬之	shi zhi	89
+水产研究	shui chan yan jiu	88
+水之	shui zhi	87
+瞬之	shun zhi	86
+宿命的	su ming de	85
+碎虚的	sui xu de	84
+邃之	sui zhi	13
+隼之	sun zhi	2
+太极的	tai ji de	83
+探花的	tan hua de	82
+炭之	tan zhi	81
+腾之	teng zhi	80
+体育系	ti yu xi	79
+天才的	tian cai de	78
+天赋的	tian fu de	77
+天罡的	tian gang de	72
+天蓝的	tian lan de	76
+天使的	tian shi de	75
+天王的	tian wang de	74
+天之	tian zhi	73
+铜锣湾	tong luo wan	71
+土之	tu zhi	70
+豚之	tun zhi	7
+陀枪的	tuo qiang de	69
+王室的	wang shi de	68
+无俦的	wu chou de	62
+无敌的	wu di de	67
+无间的	wu jian de	66
+无双的	wu shuang de	65
+无影的	wu ying de	64
+雾之	wu zhi	61
+无之	wu zhi	63
+侠客的	xia ke de	60
+夏之	xia zhi	59
+仙之	xian zhi	57
+先知的	xian zhi de	58
+枭雄的	xiao xiong de	10
+骁勇的	xiao yong de	12
+新生夏令营	xin sheng xia ling ying	56
+信之	xin zhi	54
+心之	xin zhi	55
+星之	xing zhi	53
+雄厚的	xiong hou de	52
+雄壮的	xiong zhuang de	51
+秀才的	xiu cai de	50
+虚之	xu zhi	49
+玄龙的	xuan long de	48
+血魔的	xue mo de	47
+血之	xue zhi	46
+亚马逊丛林	ya ma xun cong lin	45
+炎龙的	yan long de	44
+燕之	yan zhi	43
+阳之	yang zhi	42
+医学系	yi xue xi	41
+义之	yi zhi	39
+毅之	yi zhi	40
+音乐系	yin yue xi	38
+寅之	yin zhi	37
+影之	ying zhi	36
+佑之	you zhi	35
+雨之	yu zhi	34
+御之	yu zhi	32
+玉之	yu zhi	33
+怨恨的	yuan hen de	31
+云之	yun zhi	30
+寨之	zhai zhi	29
+针之	zhen zhi	28
+植物研究	zhi wu yan jiu	27
+重工研究	zhong gong yan jiu	25
+忠之	zhong zhi	26
+胄之	zhou zhi	8
+诸葛的	zhu ge de	24
+柱之	zhu zhi	23
+状元的	zhuang yuan de	22
+灼热的	zhuo re de	21
+自然的	zi ran de	20
+自在的	zi zai de	19
+诅咒的	zu zhou de	18
+钻石的	zuan shi de	17
+醉之	zui zhi	16

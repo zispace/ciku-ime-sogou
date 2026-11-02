@@ -1,0 +1,61 @@
+# 词库名称: 铁路机务段
+# 词库分类: 其他
+# 词库描述: 某局某段
+# 词条样例: 沈局吉段、京局京西段、哈局三段、京局南段
+# 解析词数: 54
+# 解析异常: 0
+
+成局贵段	cheng ju gui duan	11
+成局渝段	cheng ju yu duan	10
+广局广段	guang ju guang duan	2
+广铁衡段	guang tie heng duan	1
+广铁沙段	guang tie sha duan	3
+哈局齐段	ha ju qi duan	54
+哈局三段	ha ju san duan	53
+呼局包段	hu ju bao duan	9
+济局济段	ji ju ji duan	40
+济局济段青	ji ju ji duan qing	39
+集通大段	ji tong da duan	4
+京局保段	jing ju bao duan	41
+京局承段	jing ju cheng duan	44
+京局丰段	jing ju feng duan	45
+京局津段	jing ju jin duan	47
+京局京段	jing ju jing duan	49
+京局京西段	jing ju jing xi duan	48
+京局南段	jing ju nan duan	43
+京局柔段	jing ju rou duan	46
+京局庄段	jing ju zhuang duan	42
+昆局昆段	kun ju kun duan	8
+兰局兰段	lan ju lan duan	7
+柳局南段	liu ju nan duan	5
+青藏宁段	qing zang ning duan	6
+上局蚌段	shang ju bang duan	23
+上局阜段	shang ju fu duan	24
+上局福段	shang ju fu duan	16
+上局杭段	shang ju hang duan	29
+上局杭州北	shang ju hang zhou bei	25
+上局合段	shang ju he duan	32
+上局合段浦	shang ju he duan pu	31
+上局沪段	shang ju hu duan	34
+上局淮段	shang ju huai duan	22
+上局金段	shang ju jin duan	20
+上局南段	shang ju nan duan	17
+上局宁东段	shang ju ning dong duan	26
+上局宁段	shang ju ning duan	27
+上局浦段	shang ju pu duan	33
+上局饶段	shang ju rao duan	19
+上局邵段	shang ju shao duan	15
+上局芜段	shang ju wu duan	21
+上局向段	shang ju xiang duan	18
+上局翔段	shang ju xiang duan	28
+上局鹰段	shang ju ying duan	13
+上局永段	shang ju yong duan	14
+上局甬段	shang ju yong duan	30
+沈局吉段	shen ju ji duan	51
+沈局沈段	shen ju shen duan	50
+沈局长段	shen ju zhang duan	52
+太局太段	tai ju tai duan	37
+太局原段	tai ju yuan duan	38
+西局西段	xi ju xi duan	12
+郑局宝段	zheng ju bao duan	35
+郑局郑段	zheng ju zheng duan	36

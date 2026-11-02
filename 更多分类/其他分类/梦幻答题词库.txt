@@ -1,0 +1,140 @@
+# 词库名称: 梦幻答题词库
+# 词库分类: 其他
+# 词库描述: 梦幻三届题专用
+# 词条样例: 远上寒山石径斜、刘禹锡、韩愈、月下独酌、蚊子
+# 解析词数: 133
+# 解析异常: 0
+
+安史之乱	an shi zhi luan	35
+白堤	bai di	30
+白马寺	bai ma si	33
+步兵校尉	bu bing xiao wei	23
+步辇图	bu nian tu	56
+捕蛇者说	bu she zhe shuo	57
+岑参	cen shen	13
+长安	chang an	36
+程知节	cheng zhi jie	22
+春江水暖鸭先知	chun jiang shui nuan ya xian zhi	122
+春望	chun wang	59
+春宵一刻值千金	chun xiao yi ke zhi qian jin	132
+此恨绵绵无绝期	ci hen mian mian wu jue qi	1
+刺猬	ci wei	18
+大唐西域记	da tang xi yu ji	60
+打造技巧	da zao ji qiao	5
+狄仁杰	di ren jie	83
+杜甫	du fu	125
+杜工部	du gong bu	67
+杜康	du kang	113
+杜牧	du mu	64
+杜如晦	du ru hui	91
+方寸山	fang cun shan	21
+房玄龄	fang xuan ling	90
+广陵散	guang ling san	119
+郭子仪	guo zi yi	78
+海啸	hai xiao	116
+韩愈	han yu	123
+豪放派	hao fang pai	102
+浩然	hao ran	17
+花钿	hua dian	106
+怀素	huai su	97
+黄巢	huang chao	96
+黄河之水天上来	huang he zhi shui tian shang lai	108
+贾岛	jia dao	89
+健身术	jian shen shu	12
+鉴真	jian zhen	86
+江南春	jiang nan chun	52
+狡猾	jiao hua	27
+教师	jiao shi	111
+金刚经	jin gang jing	53
+来俊臣	lai jun chen	84
+蓝田日暖玉生烟	lan tian ri nuan yu sheng yan	48
+浪淘风簸自天涯	lang tao feng bo zi tian ya	131
+李白	li bai	128
+李淳风	li chun feng	77
+李绩	li ji	88
+李林甫	li lin fu	85
+李商隐	li shang yin	65
+李渊	li yuan	95
+炼金术	lian jin shu	20
+凌烟阁	ling yan ge	41
+柳公权	liu gong quan	75
+柳永	liu yong	100
+刘禹锡	liu yu xi	124
+柳宗元	liu zong yuan	129
+禄东赞	lu dong zan	82
+庐山	lu shan	38
+骆宾王	luo bin wang	94
+洛阳	luo yang	40
+每个月	mei ge yue	26
+麋鹿	mi lu	120
+妙笔	miao bi	115
+茉莉花	mo li hua	114
+魔王寨	mo wang zhai	19
+霓裳羽衣舞	ni shang yu yi wu	107
+平行线	ping xing xian	103
+瀑布	pu bu	28
+菩萨蛮	pu sa man	3
+普陀山	pu tuo shan	8
+千古一帝	qian gu yi di	109
+千里江陵一日还	qian li jiang ling yi ri huan	51
+强身术	qiang shen shu	2
+秦琼	qin qiong	93
+秦王	qin wang	71
+三别	san bie	55
+三番四次	san fan si ci	118
+山河险峻	shan he xian jun	15
+上官婉儿	shang guan wan er	73
+诗圣	shi sheng	126
+师说	shi shuo	58
+诗仙	shi xian	127
+叔宝	shu bao	92
+蜀道难	shu dao nan	11
+谁家新燕啄春泥	shui jia xin yan zhuo chun ni	46
+松赞干布	song zan gan bu	81
+苏轼	su shi	104
+孙思邈	sun si miao	70
+泰山	tai shan	39
+太上老君	tai shang lao jun	14
+陶渊明	tao yuan ming	10
+滕王阁序	teng wang ge xu	54
+吐蕃	tu bo	44
+推背图	tui bei tu	76
+瓦岗寨	wa gang zhai	42
+万条垂下绿丝绦	wan tiao chui xia lv si tao	49
+婉约派	wan yue pai	101
+王维	wang wei	63
+渭城朝雨邑轻尘	wei cheng chao yu yi qing chen	130
+魏征	wei zheng	79
+温度计	wen du ji	29
+蚊子	wen zi	117
+吴道子	wu dao zi	69
+五柳先生	wu liu xian sheng	61
+五言绝句	wu yan jue ju	34
+西安	xi an	37
+细雨	xi yu	110
+西洲曲	xi zhou qu	16
+相对论	xiang dui lun	24
+相见时难别亦难	xiang jian shi nan bie yi nan	45
+香山居士	xiang shan ju shi	62
+小弦切切如私语	xiao xian qie qie ru si yu	50
+小小虎	xiao xiao hu	25
+玄武门	xuan wu men	43
+薛仁贵	xue ren gui	68
+晏婴	yan ying	87
+颜真卿	yan zhen qing	74
+杨玉环	yang yu huan	99
+一鸣惊人	yi ming jing ren	105
+医生	yi sheng	112
+一行	yi xing	66
+冤魂不散	yuan hun bu san	4
+远上寒山石径斜	yuan shang han shan shi jing xie	133
+月下独酌	yue xia du zhuo	121
+枣树	zao shu	32
+张先	zhang xian	7
+张旭	zhang xu	98
+张仲景	zhang zhong jing	9
+贞观	zhen guan	31
+只是近黄昏	zhi shi jin huang hun	6
+褚遂良	zhu sui liang	72
+朱温	zhu wen	80
+自将磨洗认前朝	zi jiang mo xi ren qian chao	47

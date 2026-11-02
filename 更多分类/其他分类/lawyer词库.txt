@@ -1,0 +1,82 @@
+# 词库名称: lawyer词库
+# 词库分类: 其他
+# 词库描述: 自用的小东东
+# 词条样例: 被告、合议庭、郑州市管城回族区人民法院、郑州市中级人民法院、中华人民共和国最高人民法院公告
+# 解析词数: 75
+# 解析异常: 0
+
+被撤销的合同	bei che xiao de he tong	7
+被告	bei gao	72
+被上诉人	bei shang su ren	70
+财产保全措施	cai chan bao quan cuo shi	46
+残疾赔偿金	can ji pei chang jin	27
+承诺	cheng nuo	18
+诚实信用原则	cheng shi xin yong yuan ze	17
+怠于行使其到期债权	dai yu xing shi qi dao qi zhai quan	3
+当事人应当按照约定全面履行自己的义务	dang shi ren ying dang an zhao yue ding quan mian lv xing zi ji de yi wu	5
+放弃其到期债权	fang qi qi dao qi zhai quan	2
+附生效期限的合同	fu sheng xiao qi xian de he tong	13
+附生效条件的合同	fu sheng xiao tiao jian de he tong	14
+抚养费	fu yang fei	25
+格式条款	ge shi tiao kuan	15
+共同危险行为	gong tong wei xian xing wei	21
+关于确定民事侵权精神损害赔偿责任若干问题的解释	guan yu que ding min shi qin quan jing shen sun hai pei chang ze ren ruo gan wen ti de jie shi	22
+河南省高级人民法院	he nan sheng gao ji ren min fa yuan	60
+合议庭	he yi ting	67
+后期治疗费	hou qi zhi liao fei	30
+护理费	hu li fei	32
+交通费	jiao tong fei	31
+拒绝债务人提前履行债务	ju jue zhai wu ren ti qian lv xing zhai wu	4
+具有撤销权的当事人	ju you che xiao quan de dang shi ren	10
+劳动部关于实行劳动合同制度若干问题的通知	lao dong bu guan yu shi xing lao dong he tong zhi du ruo gan wen ti de tong zhi	36
+劳动和社会保障部办公厅关于对事实劳动关系解除是否应该支付经济补偿金问题的复函	lao dong he she hui bao zhang bu ban gong ting guan yu dui shi shi lao dong guan xi jie chu shi fou ying gai zhi fu jing ji bu chang jin wen ti de fu han	37
+劳动争议	lao dong zheng yi	57
+劳动争议发生之日	lao dong zheng yi fa sheng zhi ri	55
+赔偿权利人	pei chang quan li ren	24
+赔偿义务人	pei chang yi wu ren	23
+赔偿责任	pei chang ze ren	20
+起诉书	qi su shu	44
+全面履行原则	quan mian lv xing yuan ze	16
+人民陪审员	ren min pei shen yuan	47
+人身损害赔偿	ren shen sun hai pei chang	34
+上诉人	shang su ren	71
+上诉书	shang su shu	43
+社会保险费征缴暂行条例	she hui bao xian fei zheng jiao zan xing tiao li	39
+审判员	shen pan yuan	48
+审判长	shen pan zhang	49
+授权委托书	shou quan wei tuo shu	42
+死亡赔偿金	si wang pei chang jin	26
+违反劳动法有关劳动合同规定的赔偿办法	wei fan lao dong fa you guan lao dong he tong gui ding de pei chang ban fa	35
+无偿转让财产	wu chang zhuan rang cai chan	1
+无效的合同	wu xiao de he tong	8
+先予执行	xian yu zhi xing	45
+要约	yao yue	19
+医疗费	yi liao fei	33
+因解除或者终止	yin jie chu huo zhe zhong zhi	52
+因重大误解订立的	yin zhong da wu jie ding li de	12
+营养费	ying yang fei	29
+用人单位	yong ren dan wei	53
+原告	yuan gao	73
+原审被告	yuan shen bei gao	68
+原审原告	yuan shen yuan gao	69
+在订立合同时显失公平的	zai ding li he tong shi xian shi gong ping de	11
+在劳动关系存续期间	zai lao dong guan xi cun xu qi jian	54
+郑州市二七区人民法院	zheng zhou shi er qi qu ren min fa yuan	65
+郑州市管城回族区人民法院	zheng zhou shi guan cheng hui zu qu ren min fa yuan	62
+郑州市惠济区人民法院	zheng zhou shi hui ji qu ren min fa yuan	63
+郑州市金水区人民法院	zheng zhou shi jin shui qu ren min fa yuan	66
+郑州市中级人民法院	zheng zhou shi zhong ji ren min fa yuan	61
+郑州市中原区人民法院	zheng zhou shi zhong yuan qu ren min fa yuan	64
+知道或者应当知道	zhi dao huo zhe ying dang zhi dao	9
+中华人民共和国合同法	zhong hua ren min gong he guo he tong fa	74
+中华人民共和国劳动法	zhong hua ren min gong he guo lao dong fa	56
+中华人民共和国民事诉讼法	zhong hua ren min gong he guo min shi su song fa	75
+中华人民共和国企业劳动争议处理条例	zhong hua ren min gong he guo qi ye lao dong zheng yi chu li tiao li	50
+中华人民共和国行政复议法	zhong hua ren min gong he guo xing zheng fu yi fa	40
+中华人民共和国行政诉讼法	zhong hua ren min gong he guo xing zheng su song fa	41
+中华人民共和国最高人民法院公告	zhong hua ren min gong he guo zui gao ren min fa yuan gong gao	58
+住院伙食补助费	zhu yuan huo shi bu zhu fei	28
+主张权利之日	zhu zhang quan li zhi ri	51
+自始没有法律约束力	zi shi mei you fa lv yue shu li	6
+最高人民法院关于民事诉讼证据的若干规定	zui gao ren min fa yuan guan yu min shi su song zheng ju de ruo gan gui ding	38
+最高人民法院关于审理劳动争议案件适用法律若干问题的解释二	zui gao ren min fa yuan guan yu shen li lao dong zheng yi an jian shi yong fa lv ruo gan wen ti de jie shi er	59

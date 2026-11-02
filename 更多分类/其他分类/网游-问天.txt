@@ -1,0 +1,205 @@
+# 词库名称: 网游-问天
+# 词库分类: 其它
+# 词库描述: 《问天OL》是由迅雷网络技术有限公司独家代理运营(盛科达人娱乐有限公司自主研发)的2.5D大型多人在线角色扮演类游戏。 更多《问天》信息请浏览 http://xin.766.com/
+# 词条样例: 百战无伤、辟邪、备注、保底符、冰覆衣
+# 解析词数: 198
+# 解析异常: 0
+
+埃及艳后	ai ji yan hou	198
+八卦阵	ba gua zhen	196
+八面玲珑	ba mian ling long	197
+百战无伤	bai zhan wu shang	195
+帮会	bang hui	194
+保底符	bao di fu	193
+保底符包	bao di fu bao	192
+背包扩展符文	bei bao kuo zhan fu wen	191
+备注	bei zhu	190
+庇护	bi hu	189
+辟邪	bi xie	188
+冰覆衣	bing fu yi	187
+仓库扩展符文	cang ku kuo zhan fu wen	186
+拆分石	chai fen shi	185
+长安	chang an	183
+常胜将军	chang sheng jiang jun	184
+嘲讽	chao feng	182
+潮汐战神	chao xi zhan shen	181
+潮汐之怒	chao xi zhi nu	180
+程度	cheng du	179
+惩戒之杖	cheng jie zhi zhang	178
+赤灵狐	chi ling hu	177
+稠密浓缩胶包	chou mi nong suo jiao bao	176
+传说	chuan shuo	175
+刺足	ci zu	174
+打孔石	da kong shi	173
+打孔石包	da kong shi bao	172
+德胜寨	de sheng zhai	171
+等级	deng ji	170
+钓鱼大师	diao yu da shi	169
+东方贵族	dong fang gui zu	168
+独孤求败	du gu qiu bai	167
+短木弓	duan mu gong	166
+反曲弓	fan qu gong	165
+防御重视	fang yu zhong shi	164
+封印箭	feng yin jian	163
+复活卷	fu huo juan	161
+福州	fu zhou	162
+钢坯包	gang pi bao	160
+高级木料包	gao ji mu liao bao	159
+高碳钢包	gao tan gang bao	158
+工布	gong bu	157
+弓手标记	gong shou biao ji	156
+古玩杖	gu wan zhang	154
+鼓舞	gu wu	155
+灌篮高手	guan lan gao shou	153
+海盗巨舰	hai dao ju jian	152
+海贼宝藏	hai zei bao zang	151
+寒冰诀	han bing jue	150
+寒蝉鸣泣	han chan ming qi	149
+寒毒刺骨	han du ci gu	148
+汗血马	han xue ma	147
+豪华摊位	hao hua tan wei	146
+合成胶包	he cheng jiao bao	145
+厚皮包	hou pi bao	144
+厚质丝绸包	hou zhi si chou bao	143
+虎哮	hu xiao	142
+虎牙突刺	hu ya tu ci	141
+皇陵	huang ling	140
+回魂灯	hui hun deng	138
+灰烬使者	hui jin shi zhe	139
+婚礼服	hun li fu	137
+火焰风暴	huo yan feng bao	136
+疾跑	ji pao	134
+急速射击	ji su she ji	135
+坚甲	jian jia	133
+箭师	jian shi	132
+交际类	jiao ji lei	131
+进攻重视	jin gong zhong shi	129
+金条	jin tiao	130
+兢兢业业	jing jing ye ye	128
+精良	jing liang	127
+精致的石板包	jing zhi de shi ban bao	126
+精致皮包	jing zhi pi bao	125
+精珠	jing zhu	124
+究极商人	jiu ji shang ren	123
+绝世高手	jue shi gao shou	121
+决战骊山	jue zhan li shan	122
+开拓者	kai tuo zhe	120
+康定	kang ding	119
+枯木杖	ku mu zhang	118
+浪漫情缘	lang man qing yuan	117
+雷霆	lei ting	116
+利矛	li mao	115
+炼狱	lian yu	114
+辽东	liao dong	112
+疗伤	liao shang	113
+烈火弓	lie huo gong	110
+裂空	lie kong	111
+灵力爆发	ling li bao fa	109
+灵力再生	ling li zai sheng	108
+灵气战甲	ling qi zhan jia	107
+灵巧	ling qiao	106
+龙舌	long she	105
+龙崖峰	long ya feng	104
+龙崖口	long ya kou	103
+龙吟	long yin	102
+麻痹毒箭	ma bi du jian	101
+毛绸包	mao chou bao	100
+名称	ming cheng	99
+魔池之水	mo chi zhi shui	97
+魔法攻击	mo fa gong ji	96
+磨石粉包	mo shi fen bao	98
+木料精华包	mu liao jing hua bao	95
+奈落镜	nai luo jing	94
+楠木剑	nan mu jian	2
+脑残天才	nao can tian cai	93
+碾压者	nian ya zhe	92
+凝聚	ning ju	91
+浓缩胶包	nong suo jiao bao	90
+排行类	pai hang lei	89
+普通	pu tong	88
+强化石	qiang hua shi	87
+强化石包	qiang hua shi bao	86
+强壮	qiang zhuang	85
+勤学苦练	qin xue ku lian	84
+青铜剑	qing tong jian	83
+琼州	qiong zhou	82
+任务	ren wu	81
+荣誉	rong yu	80
+睿智	rui zhi	1
+散射箭	san she jian	79
+闪电爆发	shan dian bao fa	78
+神匠锤	shen jiang chui	77
+神灵	shen ling	76
+胜邪	sheng xie	75
+圣言	sheng yan	74
+势可敌国	shi ke di guo	72
+嗜血旋风	shi xue xuan feng	71
+狮子吼	shi zi hou	73
+收集粮草	shou ji liang cao	70
+赎罪符	shu zui fu	69
+水爆竹	shui bao zhu	68
+瞬击	shun ji	67
+丝绸之路	si chou zhi lu	66
+丝缎包	si duan bao	65
+死亡符咒	si wang fu zhou	64
+死亡骑士	si wang qi shi	63
+死亡宣告	si wang xuan gao	62
+素质	su zhi	61
+随身药店卡	sui shen yao dian ka	60
+碎石包	sui shi bao	59
+碳火木包	tan huo mu bao	58
+特殊	te shu	57
+天下第一	tian xia di yi	56
+天下无双	tian xia wu shuang	55
+痛苦符咒	tong ku fu zhou	54
+屠戮者	tu lu zhe	53
+万夫莫敌	wan fu mo di	50
+完美	wan mei	51
+顽强	wan qiang	52
+王者	wang zhe	49
+巫毒爆炸	wu du bao zha	48
+乌海	wu hai	47
+乌海任务	wu hai ren wu	46
+无惑	wu huo	45
+武神斩	wu shen zhan	42
+无瑕	wu xia	43
+武学奇材	wu xue qi cai	41
+无影	wu ying	44
+西凉	xi liang	40
+细皮包	xi pi bao	39
+仙鹤	xian he	38
+邪灵入侵活动	xie ling ru qin huo dong	37
+信息	xin xi	36
+雄霸一方	xiong ba yi fang	35
+休闲风格	xiu xian feng ge	34
+蓄力射击	xu li she ji	33
+玄铁包	xuan tie bao	32
+玄武洞	xuan wu dong	31
+玄武守护使者	xuan wu shou hu shi zhe	30
+玄武外交官	xuan wu wai jiao guan	29
+血池之水	xue chi zhi shui	28
+血鹰	xue ying	27
+焰灵觉醒	yan ling jue xing	25
+炎魔之死	yan mo zhi si	26
+妖师	yao shi	24
+移形幻影	yi xing huan ying	23
+影斩	ying zhan	22
+勇士	yong shi	21
+邮差	you chai	20
+渔网	yu wang	19
+远程仓库	yuan cheng cang ku	18
+月神石	yue shen shi	17
+月神石包	yue shen shi bao	16
+云游商人	yun you shang ren	15
+战场勇士	zhan chang yong shi	13
+斩杀者	zhan sha zhe	14
+战神现世	zhan shen xian shi	12
+治国安邦	zhi guo an bang	10
+只手遮天	zhi shou zhe tian	11
+众志成城	zhong zhi cheng cheng	9
+逐月弓	zhu yue gong	8
+装备信息	zhuang bei xin xi	6
+庄园管家	zhuang yuan guan jia	7
+卓越	zhuo yue	5
+紫气法杖	zi qi fa zhang	4
+自然保护	zi ran bao hu	3

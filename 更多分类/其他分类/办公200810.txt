@@ -1,0 +1,249 @@
+# 词库名称: 办公2008 10
+# 词库分类: 其他
+# 词库描述: 办公2008 10
+# 词条样例: 周涛、王世训、范继珍、孔令玉、张本立
+# 解析词数: 242
+# 解析异常: 0
+
+班建宁	ban jian ning	185
+鲍洪祥	bao hong xiang	127
+毕鹏程	bi peng cheng	213
+卞玉杰	bian yu jie	214
+步士金	bu shi jin	130
+蔡成全	cai cheng quan	229
+曹景群	cao jing qun	79
+曾祥林	ceng xiang lin	14
+常文法	chang wen fa	10
+陈国华	chen guo hua	73
+陈士乾	chen shi qian	44
+程大志	cheng da zhi	82
+程守全	cheng shou quan	159
+程贤顺	cheng xian shun	66
+崔洪刚	cui hong gang	100
+崔兆岩	cui zhao yan	151
+戴洪祥	dai hong xiang	152
+杜庆节	du qing jie	234
+杜毓	du yu	110
+范继珍	fan ji zhen	233
+冯集鹏	feng ji peng	223
+付元彬	fu yuan bin	25
+高春来	gao chun lai	116
+高建革	gao jian ge	41
+高新区政法处	gao xin qu zheng fa chu	131
+高永汉	gao yong han	200
+高志祥	gao zhi xiang	17
+葛仲谦	ge zhong qian	56
+宫德力	gong de li	125
+谷传光	gu chuan guang	154
+谷峪	gu yu	194
+关升英	guan sheng ying	55
+郭建忠	guo jian zhong	108
+国庆启	guo qing qi	187
+韩相吉	han xiang ji	146
+郝峰	hao feng	193
+郝建国	hao jian guo	148
+贺锋	he feng	114
+贺永红	he yong hong	78
+何正	he zheng	220
+侯端敏	hou duan min	99
+侯晓滨	hou xiao bin	84
+胡安宇	hu an yu	38
+胡桂生	hu gui sheng	227
+胡凯	hu kai	123
+黄弟清	huang di qing	186
+济东	ji dong	136
+贾庆忠	jia qing zhong	215
+贾如轩	jia ru xuan	150
+嘉祥	jia xiang	22
+检委会专职委员	jian wei hui zhuan zhi wei yuan	16
+江成	jiang cheng	91
+姜瑞鹏	jiang rui peng	147
+江心田	jiang xin tian	104
+姜新周	jiang xin zhou	50
+姜元峰	jiang yuan feng	113
+金乡	jin xiang	24
+靳亚	jin ya	115
+孔凡勇	kong fan yong	141
+孔令玉	kong ling yu	232
+孔伟	kong wei	190
+孔为民	kong wei min	93
+孔祥安	kong xiang an	3
+孔祥河	kong xiang he	205
+孔祥立	kong xiang li	12
+类秀芹	lei xiu qin	211
+李长胜	li chang sheng	77
+李根和	li gen he	6
+李光善	li guang shan	181
+李国	li guo	197
+李景鹏	li jing peng	230
+李良品	li liang pin	210
+李培宪	li pei xian	219
+李鹏	li peng	164
+李平	li ping	47
+李如安	li ru an	139
+李锐	li rui	43
+李卫东	li wei dong	165
+里彦	li yan	135
+李彦东	li yan dong	128
+李彦冬	li yan dong	65
+李永生	li yong sheng	238
+李志锋	li zhi feng	61
+李志红	li zhi hong	35
+李志坚	li zhi jian	48
+梁山	liang shan	18
+梁忠凯	liang zhong kai	171
+林望山	lin wang shan	224
+刘长军	liu chang jun	162
+刘成文	liu cheng wen	98
+刘德新	liu de xin	5
+刘汉瑞	liu han rui	196
+刘宏武	liu hong wu	195
+刘继祥	liu ji xiang	208
+刘宽亮	liu kuan liang	188
+柳民歌	liu min ge	240
+刘仍宽	liu reng kuan	117
+刘森	liu sen	89
+刘书寅	liu shu yin	177
+刘文炳	liu wen bing	143
+刘晓彬	liu xiao bin	168
+刘砚秋	liu yan qiu	157
+刘志	liu zhi	124
+刘志勇	liu zhi yong	107
+娄元信	lou yuan xin	67
+罗心光	luo xin guang	83
+吕东风	lv dong feng	217
+吕文柱	lv wen zhu	209
+吕中泉	lv zhong quan	70
+马长军	ma chang jun	23
+马庆池	ma qing chi	239
+马文波	ma wen bo	7
+马新志	ma xin zhi	156
+马玉涛	ma yu tao	63
+孟凡永	meng fan yong	2
+孟祥刚	meng xiang gang	69
+潘耀振	pan yao zhen	153
+庞新贤	pang xin xian	237
+钱欣红	qian xin hong	212
+乔培战	qiao pei zhan	202
+秦存华	qin cun hua	94
+邱宝	qiu bao	58
+曲阜	qu fu	33
+荣民	rong min	199
+商建设	shang jian she	74
+邵继臻	shao ji zhen	34
+佘春明	she chun ming	72
+石爱作	shi ai zuo	85
+石翠杰	shi cui jie	52
+市国家安全局	shi guo jia an quan ju	134
+石卫东	shi wei dong	20
+市政法委	shi zheng fa wei	133
+市综治办	shi zong zhi ban	132
+泗水	si shui	32
+宋继民	song ji min	120
+宋学京	song xue jing	144
+宋昭君	song zhao jun	62
+苏峰	su feng	121
+隋代东	sui dai dong	138
+孙东海	sun dong hai	27
+孙东浦	sun dong pu	169
+孙琪	sun qi	75
+孙守刚	sun shou gang	102
+孙铁军	sun tie jun	182
+孙迎	sun ying	109
+孙兆忠	sun zhao zhong	42
+谭仕侃	tan shi kan	161
+唐庆华	tang qing hua	235
+田生	tian sheng	203
+田淑芳	tian shu fang	45
+田振岭	tian zhen ling	142
+田志锋	tian zhi feng	87
+王爱新	wang ai xin	54
+王宝海	wang bao hai	86
+王保军	wang bao jun	189
+王兵	wang bing	160
+王纯涛	wang chun tao	60
+王桂柱	wang gui zhu	51
+王健	wang jian	106
+王瑞礼	wang rui li	39
+王慎恩	wang shen en	149
+王世训	wang shi xun	241
+王贤明	wang xian ming	226
+王沿勃	wang yan bo	111
+王宜海	wang yi hai	191
+王玉峰	wang yu feng	201
+王聿连	wang yu lian	172
+王作运	wang zuo yun	8
+魏洪才	wei hong cai	155
+微山	wei shan	28
+魏世绵	wei shi mian	49
+魏晓国	wei xiao guo	167
+汶上	wen shang	19
+吴德群	wu de qun	37
+吴元山	wu yuan shan	236
+奚传建	xi chuan jian	9
+息诉罢访	xi su ba fang	71
+谢继承	xie ji cheng	112
+谢瑞臣	xie rui chen	46
+谢英莲	xie ying lian	206
+徐继东	xu ji dong	57
+徐杰	xu jie	68
+许锦明	xu jin ming	158
+许可	xu ke	80
+徐世杰	xu shi jie	103
+许文祥	xu wen xiang	179
+徐兴华	xu xing hua	40
+玄志祥	xuan zhi xiang	225
+颜景臣	yan jing chen	145
+颜世勤	yan shi qin	222
+阎循省	yan xun sheng	118
+兖州	yan zhou	36
+杨德荣	yang de rong	221
+杨庆红	yang qing hong	59
+杨汝进	yang ru jin	4
+杨迎东	yang ying dong	126
+殷宪龙	yin xian long	173
+鱼台	yu tai	26
+翟晓阳	zhai xiao yang	184
+翟中凯	zhai zhong kai	29
+张本立	zhang ben li	228
+张波	zhang bo	204
+张成振	zhang cheng zhen	178
+张怀亮	zhang huai liang	129
+张继民	zhang ji min	95
+张建民	zhang jian min	21
+张晋柱	zhang jin zhu	119
+张军	zhang jun	180
+张开朗	zhang kai lang	97
+张雷	zhang lei	1
+张林成	zhang lin cheng	231
+张鲁光	zhang lu guang	192
+张庆建	zhang qing jian	53
+张瑞山	zhang rui shan	216
+张胜明	zhang sheng ming	88
+张术平	zhang shu ping	105
+张思海	zhang si hai	176
+张希来	zhang xi lai	137
+张显龙	zhang xian long	11
+张晓玉	zhang xiao yu	81
+张修斌	zhang xiu bin	198
+张义	zhang yi	122
+张义民	zhang yi min	174
+张则伟	zhang ze wei	170
+张增军	zhang zeng jun	166
+张振川	zhang zhen chuan	101
+张作宜	zhang zuo yi	175
+赵传荣	zhao chuan rong	13
+赵栋	zhao dong	183
+赵东升	zhao dong sheng	92
+赵贵龙	zhao gui long	218
+赵继刚	zhao ji gang	31
+郑培兵	zheng pei bing	207
+周光平	zhou guang ping	163
+周桂萍	zhou gui ping	76
+周浩	zhou hao	64
+周涛	zhou tao	242
+周为东	zhou wei dong	140
+周亚军	zhou ya jun	15
+祝金焕	zhu jin huan	96
+朱庆安	zhu qing an	90
+邹城	zou cheng	30

@@ -1,0 +1,259 @@
+# 词库名称: 传统房中术词汇
+# 词库分类: 其他
+# 词库描述: 传统房中术词汇
+# 词条样例: 十机、十修、八浅二深、八道、九法
+# 解析词数: 252
+# 解析异常: 0
+
+嗌干咽唾	ai gan yan tuo	16
+安气	an qi	155
+八道	ba dao	243
+八浅二深	ba qian er shen	245
+八益	ba yi	244
+百闭	bai bi	176
+白驳	bai bo	186
+白虎腾	bai hu teng	185
+白马茎	bai ma jing	187
+曝鳃鱼	bao sai yu	3
+保真膏	bao zhen gao	81
+背飞凫	bei fei fu	88
+闭固	bi gu	158
+闭精	bi jing	157
+闭精守一	bi jing shou yi	156
+补导之术	bu dao zhi shu	125
+补脑还元术	bu nao huan yuan shu	124
+采气	cai qi	109
+采气之道	cai qi zhi dao	108
+采阴补阳	cai yin bu yang	107
+采战	cai zhan	106
+蚕缠绵	can chan mian	64
+侧勾	ce gou	112
+侧摇	ce yao	111
+蝉附	chan fu	10
+沉香合	chen xiang he	126
+畜血	chu xue	54
+春潮	chun chao	90
+萃仙丸	cui xian wan	49
+大喜乐	da xi le	229
+大卒之征	da zu zhi zheng	230
+待赢	dai ying	78
+丹穴凤游	dan xue feng you	209
+道体	dao ti	24
+地忌	di ji	178
+定顷	ding qing	97
+动机	dong ji	179
+夺脉	duo mai	177
+耳珠丹	er zhu dan	173
+发杀觜	fa sha zui	180
+房内	fang nei	91
+房中闭气	fang zhong bi qi	96
+房中补益	fang zhong bu yi	94
+房中导引	fang zhong dao yin	95
+房中微旨	fang zhong wei zhi	92
+房中药物	fang zhong yao wu	93
+翡翠交	fei cui jiao	11
+肺气来至	fei qi lai zhi	105
+凤将雏	feng jiang chu	208
+凤翔	feng xiang	207
+辅导之术	fu dao zhi shu	43
+固精	gu jing	117
+骨气不至	gu qi bu zhi	85
+骨气来至	gu qi lai zhi	84
+闺丹	gui dan	69
+鬼交	gui jiao	79
+龟溺	gui ni	130
+龟腾	gui teng	129
+孩儿含乳	hai er han ru	67
+还精补脑	hai jing bu nao	141
+还精复液	hai jing fu ye	140
+海鸥翔	hai ou xiang	53
+合机	he ji	166
+鹤交颈	he jiao jing	5
+和沫	he mo	113
+合气	he qi	167
+和气不至	he qi bu zhi	115
+和志	he zhi	114
+红蝙蝠	hong bian fu	147
+红铅	hong qian	148
+虎步	hu bu	119
+黄帝杂禁忌法	huang di za jin ji fa	46
+黄河逆流	huang he ni liu	47
+会机	hui ji	168
+火龙符	huo long fu	204
+火子	huo zi	205
+骥骋足	ji cheng zu	1
+积气	ji qi	62
+肌气不至	ji qi bu zhi	165
+交股	jiao gu	163
+交接过度	jiao jie guo du	161
+交接侵饱	jiao jie qin bao	160
+交接侵酒	jiao jie qin jiu	159
+交接术	jiao jie shu	162
+交其两股	jiao qi liang gu	164
+教胎	jiao tai	48
+接而勿施	jie er wu shi	44
+接手	jie shou	45
+借厅	jie ting	61
+金刚楔	jin gang xie	116
+筋气来至	jin qi lai zhi	29
+精上补脑	jing shang bu nao	7
+精欲	jing yu	6
+九法	jiu fa	238
+九九之道	jiu jiu zhi dao	240
+九浅一深	jiu qian yi shen	239
+九殃	jiu yang	237
+九一之术	jiu yi zhi shu	241
+举身迫人	ju shen po ren	71
+绝气	jue qi	66
+尻动	kao dong	181
+快欲	kuai yu	128
+鹍鸡临场	kun ji lin chang	15
+雷电之子	lei dian zhi zi	18
+利藏	li cang	136
+炼阴	lian yin	72
+两脚拘人	liang jiao ju ren	142
+两手抱人	liang shou bao ren	143
+临坛竹	lin tan zhu	87
+六九之数	liu jiu zhi shu	206
+龙翻	long fan	194
+龙宛转	long wan zhuan	195
+鹿角	lu jiao	35
+鸾双舞	luan shuang wu	38
+驴驹媚	lv ju mei	123
+马摇蹄	ma yao ti	226
+猫鼠同穴	mao shu tong xue	40
+媚草	mei cao	22
+媚蝶	mei die	21
+媚药	mei yao	23
+男女俱仙	nan nv ju xian	137
+逆流	ni liu	70
+泥水丹法	ni shui dan fa	98
+怕老婆草	pa lao po cao	101
+庞降	pang jiang	100
+彭祖术	peng zu shu	32
+脾气来至	pi qi lai zhi	25
+偏僻	pian pi	39
+平踊	ping yong	198
+气机	qi ji	211
+麒麟角	qi lin jiao	2
+七日一新方	qi ri yi xin fang	252
+七伤	qi shang	247
+气上面热	qi shang mian re	212
+七损	qi sun	246
+气泄	qi xie	210
+强骨	qiang gu	20
+琴弦	qin xian	31
+情机	qing ji	34
+秋狗	qiu gou	83
+鹊脑	que nao	17
+人忌	ren ji	242
+肉气来至	rou qi lai zhi	172
+乳坚鼻汗	ru jian bi han	110
+弱入强出	ruo ru qiang chu	50
+三春驴	san chun lv	234
+三峰采战	san feng cai zhan	232
+三忌	san ji	235
+三厘散	san li san	233
+三十法	san shi fa	236
+砂俘	sha fu	89
+山羊对树	shan yang dui shu	227
+上勾	shang gou	228
+舌溥而滑	she pu er hua	171
+身布纵	shen bu zong	133
+神气不至	shen qi bu zhi	68
+肾气来至	shen qi lai zhi	118
+伸其两肶	shen qi liang pi	134
+申缱绻	shen qian quan	192
+伸肘	shen zhou	135
+生还	sheng huan	188
+生机	sheng ji	189
+石锸	shi cha	193
+十动	shi dong	251
+十机	shi ji	250
+失机	shi ji	190
+时机	shi ji	138
+石女	shi nv	199
+食乳对炉	shi ru dui lu	77
+十势	shi shi	248
+十修	shi xiu	249
+双修法	shuang xiu fa	201
+顺风旗	shun feng qi	80
+死还	si hai	175
+死往生返	si wang sheng fan	174
+四至	si zhi	191
+素女道	su nv dao	65
+天忌	tian ji	225
+调脉	tiao mai	51
+秃鸡散	tu ji san	131
+兔吮毫	tu shun hao	104
+畏机	wei ji	86
+握固不泻	wo gu bu xie	33
+五不男	wu bu nan	222
+五不女	wu bu nv	223
+五常	wu chang	217
+五观	wu guan	221
+五劳虚损	wu lao xu sun	220
+五女法	wu nv fa	224
+五音	wu yin	218
+五欲	wu yu	216
+五欲之征	wu yu zhi zheng	215
+五征	wu zheng	219
+戏道	xi dao	146
+下汐股湿	xia xi gu shi	231
+心气来至	xin qi lai zhi	203
+心欲	xin yu	202
+徐抱	xu bao	59
+徐操	xu cao	56
+叙绸缪	xu chou mou	76
+徐呴	xu gou	58
+徐撼	xu han	57
+徐毛	xu mao	60
+蓄气	xu qi	19
+玄蝉附	xuan chan fu	182
+玄溟鹏翥	xuan ming peng zhu	183
+玄素术	xuan su shu	184
+血竭	xue jie	169
+血气来至	xue qi lai zhi	170
+演揲	yan die	8
+偃盖松	yan gai song	41
+燕同心	yan tong xin	4
+阳机	yang ji	154
+养性交接术	yang xing jiao jie shu	73
+养阳家	yang yang jia	75
+养阴	yang yin	74
+野马跃	ye ma yue	42
+溢精	yi jing	12
+以人疗人	yi ren liao ren	200
+益液	yi ye	52
+意欲	yi yu	13
+阴道	yin dao	149
+引地达天	yin di da tian	214
+阴能疲阳	yin neng pi yang	151
+淫羊	yin yang	37
+淫羊藿	yin yang huo	36
+阴阳之病	yin yang zhi bing	153
+阴液滑	yin ye hua	150
+阴欲	yin yu	152
+饮玉浆	yin yu jiang	132
+吟猿抱树	yin yuan bao shu	139
+鱼按鳞	yu an lin	102
+玉闭坚精	yu bi jian jing	197
+鱼比目	yu bi mu	103
+御妇人术	yu fu ren shu	26
+御女神道	yu nv shen dao	27
+玉泉	yu quan	196
+猿搏	yuan bo	14
+鸳鸯合	yuan yang he	55
+运气	yun qi	144
+云雨双修	yun yu shuang xiu	213
+斩白龙	zhan bai long	120
+张腹	zhang fu	122
+振动	zhen dong	63
+治气	zhi qi	99
+智时	zhi shi	28
+直踵	zhi zhong	121
+蜘蛛膏	zhi zhu gao	9
+重服之子	zhong fu zhi zi	82
+助情香	zhu qing xiang	127
+紫金铃	zi jin ling	30
+走马	zou ma	145

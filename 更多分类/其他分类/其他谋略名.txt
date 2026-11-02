@@ -1,0 +1,58 @@
+# 词库名称: 其他谋略名
+# 词库分类: 其他
+# 词库描述: 其他谋略名词
+# 词条样例: 八戒请猴王、反迟为疾、田忌赛马、老马识途、杀狗劝夫
+# 解析词数: 51
+# 解析异常: 0
+
+按图索骥	an tu suo ji	24
+八戒请猴王	ba jie qing hou wang	50
+避害就利	bi hai jiu li	1
+陈子昂扬名术	chen zi ang yang ming shu	27
+触类相驳	chu lei xiang bo	3
+厝火积薪	cuo huo ji xin	19
+掉包计	diao bao ji	14
+反迟为疾	fan chi wei ji	48
+歌杀明月	ge sha ming yue	5
+含糊其词	han hu qi ci	32
+毁籍救人	hui ji jiu ren	4
+极而言之	ji er yan zhi	30
+将错就错	jiang cuo jiu cuo	25
+借力致胜	jie li zhi sheng	17
+借人之口	jie ren zhi kou	18
+老马识途	lao ma shi tu	40
+李代桃僵	li dai tao jiang	36
+两面三刀	liang mian san dao	35
+棉里藏针	mian li cang zhen	7
+弄假成真	nong jia cheng zhen	37
+旁敲侧击	pang qiao ce ji	21
+欺人媚人	qi ren mei ren	8
+欺以其方	qi yi qi fang	9
+巧妙退婚	qiao miao tui hun	43
+巧破盗印案	qiao po dao yin an	44
+请君入瓮	qing jun ru weng	22
+杀狗劝夫	sha gou quan fu	39
+商鞅催眠	shang yang cui mian	15
+田忌赛马	tian ji sai ma	41
+迢免于祸	tiao mian yu huo	26
+偷梁换柱	tou liang huan zhu	11
+投其所好	tou qi suo hao	33
+投石问路	tou shi wen lu	34
+无言答案	wu yan da an	49
+献可替否	xian ke ti fou	6
+悬权而动	xuan quan er dong	13
+一鸣惊人	yi ming jing ren	51
+以墨驱客	yi mo qu ke	46
+以情制情	yi qing zhi qing	47
+以佯掩实	yi yang yan shi	45
+用敌尊己	yong di zun ji	42
+诱敌分裂	you di fen lie	20
+寓理于事	yu li yu shi	16
+欲取故予	yu qu gu yu	12
+张冠李戴	zhang guan li dai	31
+知而不知	zhi er bu zhi	28
+指桑骂槐	zhi sang ma huai	23
+众辱却谗	zhong ru que chan	38
+贮粟得金	zhu su de jin	29
+装聋作哑	zhuang long zuo ya	10
+醉翁之意不在酒	zui weng zhi yi bu zai jiu	2

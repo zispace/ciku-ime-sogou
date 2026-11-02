@@ -1,0 +1,174 @@
+# 词库名称: ジ哖尐輕誑ヅ
+# 词库分类: 其他
+# 词库描述: 544
+# 词条样例: 清楚、班长、帮我、不是、不再
+# 解析词数: 167
+# 解析异常: 0
+
+阿牙路	a ya lu	167
+白酒	bai jiu	164
+班长	ban zhang	163
+帮我	bang wo	162
+保健	bao jian	161
+边江	bian jiang	160
+别见笑	bie jian xiao	159
+不懂	bu dong	156
+不管	bu guan	154
+不会	bu hui	150
+不见	bu jian	149
+不久	bu jiu	146
+不看	bu kan	144
+不能	bu neng	143
+不是	bu shi	158
+不太	bu tai	157
+不信	bu xin	155
+不要	bu yao	153
+不用	bu yong	152
+不再	bu zai	151
+不知	bu zhi	148
+不知道	bu zhi dao	147
+不准	bu zhun	145
+陈翠灵	chen cui ling	141
+出差	chu chai	138
+出来	chu lai	137
+出门	chu men	136
+大哥	da ge	129
+大家	da jia	128
+大嫂	da sao	130
+打字	da zi	127
+单元	dan yuan	125
+电脑	dian nao	123
+电信	dian xin	124
+都是	dou shi	121
+多难	duo nan	118
+恩爱	en ai	117
+二哥	er ge	116
+儿子	er zi	115
+发了	fa le	113
+反正	fan zheng	111
+方林	fang lin	110
+父母	fu mu	104
+刚才	gang cai	98
+刚学	gang xue	97
+高考	gao kao	95
+给了	gei le	94
+给您	gei nin	93
+工资	gong zi	91
+工作	gong zuo	90
+沟通	gou tong	89
+鼓励	gu li	88
+过的	guo de	80
+郭连升	guo lian sheng	79
+哈密	ha mi	78
+孩子	hai zi	77
+汉族	han zu	76
+好的	hao de	74
+呵呵	he he	73
+和你	he ni	72
+很多	hen duo	71
+很好	hen hao	70
+很久	hen jiu	69
+很慢	hen man	68
+后天	hou tian	65
+胡建春	hu jian chun	64
+坏了	huai le	63
+慧慧	hui hui	60
+几句	ji ju	59
+家里好吗	jia li hao ma	55
+家谱	jia pu	54
+家族	jia zu	56
+江华	jiang hua	51
+节目	jie mu	49
+今年	jin nian	46
+今天	jin tian	48
+紧张	jin zhang	47
+经理	jing li	44
+舅妈	jiu ma	42
+娟娟	juan juan	40
+看到	kan dao	37
+可能	ke neng	33
+可以	ke yi	34
+快乐	kuai le	28
+老板	lao ban	27
+老总	lao zong	26
+乐乐	le le	25
+莉莉	li li	23
+丽丽	li li	24
+联络	lian luo	22
+了解	liao jie	20
+聊聊	liao liao	19
+聊天	liao tian	21
+吕方超	lv fang chao	18
+吕剑	lv jian	17
+吕林江	lv lin jiang	16
+买衣服	mai yi fu	15
+忙什么呢	mang shen me ni	14
+没什么	mei shen me	13
+每天	mei tian	12
+没有	mei you	11
+那人	na ren	10
+男孩	nan hai	9
+你工作忙	ni gong zuo mang	7
+你好	ni hao	6
+你们	ni men	5
+你说	ni shuo	8
+女孩	nv hai	3
+女士	nv shi	4
+胖子	pang zi	2
+朋友	peng you	1
+青菜	qing cai	166
+清楚	qing chu	165
+三娘	san niang	142
+上班	shang ban	140
+上网	shang wang	139
+什么	shen me	135
+世界	shi jie	133
+试试	shi shi	134
+熟悉	shu xi	132
+睡觉	shui jiao	131
+苏琴	su qin	126
+跳舞	tiao wu	122
+听不到	ting bu dao	120
+图片	tu pian	119
+外边	wai bian	114
+晚上	wan shang	112
+我们	wo men	108
+我市	wo shi	109
+乌鲁木齐市	wu lu mu qi shi	107
+下岗	xia gang	105
+下线	xia xian	106
+现金	xian jin	103
+想想	xiang xiang	102
+小范	xiao fan	101
+小姜	xiao jiang	99
+小文	xiao wen	100
+新疆	xin jiang	96
+徐秀春	xu xiu chun	92
+也是	ye shi	87
+衣服	yi fu	83
+一个	yi ge	82
+以后	yi hou	81
+以前	yi qian	86
+意思	yi si	85
+一听	yi ting	84
+有事吗	you shi ma	75
+在家	zai jia	67
+再见	zai jian	66
+怎么	zen me	62
+怎么样	zen me yang	61
+长大	zhang da	57
+张权荣	zhang quan rong	58
+找情人	zhao qing ren	53
+这个	zhe ge	52
+真的	zhen de	50
+知道	zhi dao	45
+众汇小区	zhong hui xiao qu	43
+祝你快乐	zhu ni kuai le	41
+转变	zhuan bian	39
+准备	zhun bei	38
+自己	zi ji	36
+资料	zi liao	35
+组成	zu cheng	32
+组词	zu ci	31
+做什么	zuo shen me	30
+昨天	zuo tian	29

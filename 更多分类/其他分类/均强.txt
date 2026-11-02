@@ -1,0 +1,161 @@
+# 词库名称: 均强
+# 词库分类: 其他
+# 词库描述: 均強詞庫
+# 词条样例: 均豪精密、群錄、高雄辦事處、製造部、裝配現場
+# 解析词数: 154
+# 解析异常: 0
+
+變電站	bian dian zhan	109
+蔡飛龍	cai fei long	63
+財務	cai wu	126
+曹婷婷	cao ting ting	43
+常莉莉	chang li li	15
+陳高飛	chen gao fei	75
+陳立民	chen li min	56
+陳龍	chen long	101
+程沖	cheng chong	71
+仇廣法	chou an fa	85
+仇志成	chou zhi cheng	57
+鄧伶	deng ling	9
+趙強	diao jiang	100
+趙森森	diao sen sen	59
+丁道新	ding dao xin	61
+丁懐菊	ding huai ju	31
+樊華	fan hua	106
+方佳鳳	fang jia feng	39
+方建東	fang jian dong	6
+方志萍	fang zhi ping	28
+傅其忠	fu qi zhong	26
+高峰	gao feng	14
+高級主管辦公室	gao ji zhu guan ban gong shi	141
+高滿誠	gao man cheng	45
+高雄辦事處	gao xiong ban shi chu	146
+工程部	gong cheng bu	103
+顧春元	gu chun yuan	58
+顧加林	gu jia lin	20
+管理部	guan li bu	132
+郭建剛	guo jian gang	70
+郭易	guo yi	36
+何秉泓	he bing hong	50
+何效錕	he xiao gun	62
+胡國峰	hu guo feng	3
+黃文	huang wen	88
+紀泉鍾	ji quan zhong	40
+簡嵩祥	jian song xiang	51
+姜婧	jiang jing	138
+蔣鵬	jiang peng	83
+均豪	jun hao	152
+均豪精密	jun hao jing mi	151
+均強	jun jiang	154
+均強機械	jun jiang ji xie	153
+均碩	jun shuo	147
+均準	jun zhun	148
+客服部	ke fu bu	93
+老張	lao zhang	108
+雷英鵬	lei ying peng	23
+李藏珍	li cang zhen	19
+李麗	li li	119
+李慶超	li qing chao	111
+廉虓	lian xiao	131
+繆飛球	liao fei qiu	112
+林志鏈	lin zhi lian	144
+劉小進	liu xiao jin	18
+劉義飛	liu yi fei	116
+劉玉霞	liu yu xia	34
+劉元達	liu yuan da	82
+劉正國	liu zheng guo	10
+盧玲	lu ling	41
+陸銘	lu ming	37
+盧笑聞	lu xiao wen	143
+羅峰	luo feng	7
+羅和平	luo he ping	72
+駱曉燕	luo xiao yan	47
+馬賀	ma he	53
+馬陽甫	ma yang fu	55
+門衛	men wei	110
+孟洪平	meng hong ping	99
+孟祥飛	meng xiang fei	117
+苗蓓蓓	miao bei bei	133
+潘智瓏	pan zhi long	92
+彭暉	peng hui	8
+品保中心	pin bao zhong xin	135
+錢程	qian cheng	81
+錢龍兵	qian long bing	94
+錢奇鍵	qian qi jian	87
+錢霞平	qian xia ping	128
+群錄	qun lu	149
+沙鵬	sha peng	97
+湯迎春	shang ying chun	66
+設計部	she ji bu	33
+沈偉峰	shen wei feng	125
+沈振敏	shen zhen min	77
+師小娟	shi xiao juan	1
+孫勝利	sun sheng li	2
+譚建兵	tan jian bing	98
+唐慧峰	tang hui feng	5
+唐黎美	tang li mei	121
+王成	wang cheng	49
+王丹	wang dan	24
+王峰	wang feng	30
+王國飛	wang guo fei	17
+王建設	wang jian she	102
+王祿寶	wang lu bao	35
+王蘇雲	wang su yun	46
+王天隆	wang tian long	139
+王習鵬	wang xi peng	84
+王雪松	wang xue song	104
+韋創	wei chuang	89
+魏山	wei shan	68
+韋煒	wei wei	54
+吳國成	wu guo cheng	38
+吳建針	wu jian zhen	11
+吳焱	wu yan	65
+吳玉麒	wu yu qi	29
+新竹	xin zhu	150
+薪資室	xin zi shi	142
+行銷部	xing xiao bu	52
+邢雪良	xing xue liang	137
+徐冬妹	xu dong mei	120
+徐惠	xu hui	105
+徐雪華	xu xue hua	13
+徐彐華	xu xue hua	12
+薛春鵬	xue chun peng	21
+閻琦	yan qi	22
+楊冠東	yang guan dong	27
+楊蘭仙	yang lan xian	134
+楊晴	yang qing	123
+楊向東	yang xiang dong	73
+姚旻	yao min	130
+業長春	ye chang chun	25
+殷亞東	yin ya dong	69
+庾武渟	yu wu ting	129
+余燕	yu yan	124
+綜合會議室	zeng he hui yi shi	115
+張發棟	zhang bo dong	96
+張才和	zhang cai he	107
+張華江	zhang hua jiang	79
+張劍波	zhang jian bo	64
+張杰	zhang jie	86
+張晟蘋	zhang sheng pin	76
+張淑麗	zhang shu li	42
+張偉	zhang wei	74
+張永康	zhang yong kang	4
+張永妹	zhang yong mei	118
+鄭凱	zheng kai	32
+製造部	zhi zao bu	140
+周建德	zhou jian de	60
+周磊	zhou lei	78
+周敏	zhou min	90
+周燕平	zhou yan ping	67
+周耀	zhou yao	127
+周中玲	zhou zhong ling	80
+朱海琴	zhu hai qin	95
+朱佳佳	zhu jia jia	44
+褚晶石	zhu jing shi	16
+助理	zhu li	91
+朱欣凡	zhu xin fan	48
+裝配現場	zhuang pei xian chang	136
+資財部	zi cai bu	122
+資訊	zi xun	114
+資訊課	zi xun ke	113
+總經理室	zong jing li shi	145

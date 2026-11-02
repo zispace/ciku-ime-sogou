@@ -1,0 +1,87 @@
+# 词库名称: 检察用语
+# 词库分类: 其他
+# 词库描述: 检察部门及检察用语
+# 词条样例: 副检察长、检委会、检委会办公室、人监办、政治部
+# 解析词数: 80
+# 解析异常: 0
+
+案管	an guan	6
+案管处	an guan chu	8
+案管工作	an guan gong zuo	7
+案管科	an guan ke	9
+案件监督管理处	an jian jian du guan li chu	10
+案件监督管理科	an jian jian du guan li ke	11
+报备案	bao bei an	19
+初查	chu cha	17
+督查	du cha	12
+二科	er ke	41
+法警大队	fa jing da dui	51
+反渎部门	fan du bu men	43
+反渎局	fan du ju	44
+反渎职侵权局	fan du zhi qin quan ju	45
+反贪部门	fan tan bu men	46
+反贪局	fan tan ju	47
+反贪污贿赂局	fan tan wu hui lu ju	48
+副检察长	fu jian cha zhang	79
+公诉部门	gong su bu men	36
+公诉处	gong su chu	34
+公诉科	gong su ke	33
+公诉厅	gong su ting	35
+纪检监察	ji jian jian cha	70
+纪检监察部门	ji jian jian cha bu men	69
+纪检组	ji jian zu	71
+纪检组长	ji jian zu chang	16
+监察室	jian cha shi	68
+检察委员会	jian cha wei yuan hui	77
+检察长	jian cha zhang	80
+检察长助理	jian cha zhang zhu li	78
+监所部门	jian suo bu men	32
+监所处	jian suo chu	5
+监所检察处	jian suo jian cha chu	29
+监所检察科	jian suo jian cha ke	30
+监所检察厅	jian suo jian cha ting	31
+监所厅	jian suo ting	4
+检委会	jian wei hui	76
+检委会办公室	jian wei hui ban gong shi	75
+检务督察	jian wu du cha	50
+检务督察委员会	jian wu du cha wei yuan hui	49
+检务公开	jian wu gong kai	22
+警务科	jing wu ke	52
+举报中心	ju bao zhong xin	60
+控告申诉检察处	kong gao shen su jian cha chu	64
+控告申诉检察科	kong gao shen su jian cha ke	63
+控告申诉检察厅	kong gao shen su jian cha ting	65
+控申部门	kong shen bu men	61
+控申处	kong shen chu	15
+控申科	kong shen ke	62
+控申厅	kong shen ting	14
+民事行政检察处	min shi xing zheng jian cha chu	56
+民事行政检察科	min shi xing zheng jian cha ke	55
+民事行政检察厅	min shi xing zheng jian cha ting	57
+民行部门	min xing bu men	53
+民行处	min xing chu	13
+民行科	min xing ke	54
+齐备	qi bei	18
+人监办	ren jian ban	72
+人民监督员	ren min jian du yuan	74
+人民监督员办公室	ren min jian du yuan ban gong shi	73
+刑赔办	xing pei ban	58
+刑事赔偿办公室	xing shi pei chang ban gong shi	59
+一科	yi ke	42
+预防处	yu fang chu	2
+预防科	yu fang ke	3
+预防厅	yu fang ting	1
+预防委	yu fang wei	23
+侦查监督部门	zhen cha jian du bu men	40
+侦查监督处	zhen cha jian du chu	37
+侦查监督科	zhen cha jian du ke	38
+侦查监督厅	zhen cha jian du ting	39
+政治部	zheng zhi bu	66
+政治处	zheng zhi chu	67
+职务犯罪预防部门	zhi wu fan zui yu fang bu men	24
+职务犯罪预防处	zhi wu fan zui yu fang chu	25
+职务犯罪预防科	zhi wu fan zui yu fang ke	27
+职务犯罪预防厅	zhi wu fan zui yu fang ting	26
+驻所检察室	zhu suo jian cha shi	28
+自侦	zi zhen	20
+自侦案件	zi zhen an jian	21

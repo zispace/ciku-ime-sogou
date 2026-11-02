@@ -1,0 +1,249 @@
+# 词库名称: 建筑专业词库
+# 词库分类: 其他
+# 词库描述: 建筑专业词库，QQ:449079674
+# 词条样例: 标准一览表、花岗岩铺砌、轻钢龙骨、台钻、射钉枪
+# 解析词数: 242
+# 解析异常: 0
+
+暗藏灯带	an cang deng dai	198
+刨痕	bao hen	26
+苯磺酰氯	ben huang xian lv	15
+扁钢	bian gang	74
+边缘吻合	bian yuan wen he	64
+变赭	bian zhe	59
+编制依据	bian zhi yi ju	242
+标准一览表	biao zhun yi lan biao	236
+玻璃丝布	bo li si bu	12
+材料分配存放	cai liao fen pei cun fang	136
+仓库搭建	cang ku da jian	128
+操行可移动架	cao xing ke yi dong jia	148
+测量吊杆	ce liang diao gan	80
+测量放线	ce liang fang xian	123
+侧面垂直度	ce mian chui zhi du	21
+插座	cha zuo	214
+掺合料	chan he liao	53
+坼架子	che jia zi	94
+承载龙骨	cheng zai long gu	78
+抽查射钉	chou cha she ding	77
+穿线工程	chuan xian gong cheng	216
+窗楣	chuang mei	30
+锤印	chui yin	24
+搭架子	da jia zi	102
+搭建	da jian	125
+大理石拼花工艺	da li shi pin hua gong yi	194
+大理石铺切	da li shi pu qie	93
+大平锹	da ping qiao	50
+单元板分配	dan yuan ban fen pei	134
+灯槽	deng cao	69
+灯具	deng ju	213
+灯盘	deng pan	70
+灯箱片	deng xiang pian	199
+涤纶无纺布	di lun wu fang bu	13
+地面波化	di mian bo hua	106
+地面地砖铺砌	di mian di zhuan pu qi	229
+地面工程	di mian gong cheng	234
+滴水线	di shui xian	63
+地砖	di zhuan	146
+电刨	dian bao	159
+电锤	dian chui	173
+电剪刀	dian jian dao	152
+电锯	dian ju	172
+电气配关	dian qi pei guan	217
+垫铅垫	dian qian dian	65535
+电钻	dian zuan	174
+吊顶面板	diao ding mian ban	113
+吊挂件	diao gua jian	79
+掉角	diao jiao	22
+吊筋	diao jin	75
+跌级造型	die ji zao xing	200
+叠级造型	die ji zao xing	197
+鼎峙铝板	ding zhi lv ban	98
+镀铬龙头	du ge long tou	0
+断裂	duan lie	131
+蹲式大便器	dun shi da bian qi	4
+阀门安装	fa men an zhuang	209
+泛白	fan bai	8
+泛黄发花	fan huang fa hua	60
+防潮层	fang chao ceng	117
+房间吊顶	fang jian diao ding	231
+防雾车边境	fang wu che bian jing	89
+防锈处理	fang xiu chu li	81
+分格条	fen ge tiao	42
+粉线包	fen xian bao	44
+干挂大理石	gan gua da li shi	114
+干手器	gan shou qi	221
+杠横	gang heng	32
+钢龙骨	gang long gu	183
+钢丝刷	gang si shua	46
+高密度板	gao mi du ban	141
+隔墙封纸	ge qiang feng zhi	111
+隔墙轻龙骨	ge qiang qing long gu	116
+公共走道	gong gong zou dao	204
+勾缝	gou feng	104
+固定件	gu ding jian	120
+刮腻子	gua ni zi	179
+管钳子	guan qian zi	65534
+柜对角线	gui dui jiao xian	20
+硅胶	gui jiao	137
+阂留缝	he liu feng	19
+黑金沙麻石	hei jin sha ma shi	195
+横管弯曲度	heng guan wan qu du	65533
+烘手器	hong shou qi	87
+虹吸喷射	hong xi pen she	2
+花岗岩	hua gang yan	144
+花岗岩铺砌	hua gang yan pu qi	226
+化学螺栓	hua xue luo shuan	122
+缓凝剂	huan ning ji	14
+基层木龙骨	ji ceng mu long gu	119
+基层清理	ji ceng qing li	124
+给排水	ji pai shui	235
+监管工程师	jian guan gong cheng shi	182
+监控安装	jian kong an zhuang	96
+建设部令	jian she bu ling	233
+建筑主体	jian zhu zhu ti	184
+胶合板	jiao he ban	142
+角磨机	jiao mo ji	169
+脚手架	jiao shou jia	126
+交验	jiao yan	90
+胶渍	jiao zi	5
+接缝高低偏差	jie feng gao di pian cha	71
+接缝平直	jie feng ping zhi	67
+金属板开孔	jin shu ban kai kong	68
+经纬仪	jing wei yi	175
+精装工程	jing zhuang gong cheng	219
+聚氨脂	ju an zhi	17
+聚氨脂防	ju an zhi fang	86
+可光情况	ke guang qing kuang	207
+空鼓	kong gu	58
+空压机	kong ya ji	165
+筷子笔	kuai zi bi	45
+框架结构	kuang jia jie gou	205
+矿棉	kuang mian	139
+矿棉板	kuang mian ban	192
+矿渣水泥	kuang zha shui ni	56
+捆扎牢固	kun za lao gu	147
+拉结力	la jie li	76
+磷酸	lin suan	16
+令便器	ling bian qi	1
+流坠	liu zhui	11
+拢规矩	long gui ju	39
+楼梯扶手	lou ti fu shou	225
+楼梯踏步	lou ti ta bu	227
+楼装饰改造	lou zhuang shi gai zao	206
+铝板材	lv ban cai	180
+铝格栅	lv ge shan	193
+铝合金板吊顶	lv he jin ban diao ding	228
+铝扣板	lv kou ban	138
+铝塑板安装	lv su ban an zhuang	107
+铝塑料	lv su liao	201
+毛刺	mao ci	25
+门厅前踏步	men ting qian ta bu	220
+米黄石	mi huang shi	196
+面石膏板	mian shi gao ban	110
+抹底层灰	mo di ceng hui	37
+抹滴水线	mo di shui xian	33
+抹灰饼	mo hui bing	38
+抹灰工	mo hui gong	48
+木基层	mu ji ceng	118
+内墙釉面砖	nei qiang you mian zhuan	223
+排气扇	pai qi shan	212
+配电箱	pei dian xiang	215
+喷壶	pen hu	43
+棚顶内管线	peng ding nei guan xian	99
+膨胀螺丝	peng zhang luo si	185
+平尺板	ping chi ban	61
+平直偏差	ping zhi pian cha	72
+破化砖	po hua zhuan	188
+气钉枪	qi ding qiang	164
+起分格条	qi fen ge tiao	34
+起毛	qi mao	132
+戗槎	qiang cha	27
+墙桂阳角	qiang gui yang jiao	62
+墙面刮腻子	qiang mian gua ni zi	109
+墙面贴瓷砖	qiang mian tie ci zhuan	112
+墙面砖	qiang mian zhuan	145
+墙面装饰工程	qiang mian zhuang shi gong cheng	230
+切割机	qie ge ji	171
+轻钢	qing gang	203
+轻钢龙骨	qing gang long gu	202
+清扫打蜡	qing sao da la	91
+缺棱	que leng	23
+人货梯卸架子	ren huo ti xie jia zi	135
+乳胶漆	ru jiao qi	190
+软毛刷	ruan mao shua	47
+弱电配管	ruo dian pei guan	211
+筛子	shai zi	51
+扇翘	shan qiao	18
+上下水支管	shang xia shui zhi guan	177
+射钉枪	she ding qiang	163
+设计方案	she ji fang an	241
+设计效果图	she ji xiao guo tu	218
+渗色	shen se	10
+石材纲龙骨	shi cai gang long gu	100
+石材勾缝	shi cai gou feng	92
+石膏板	shi gao ban	191
+施工管理经验	shi gong guan li jing yan	238
+施工实施	shi gong shi shi	127
+施工图	shi gong tu	240
+石灰淋制	shi hui lin zhi	55
+手动试压泵	shou dong shi ya beng	149
+受力角度	shou li jiao du	130
+手枪钻	shou qiang zuan	167
+熟化时间	shu hua shi jian	54
+刷乳胶漆	shua ru jiao qi	178
+水	shui	154
+水泥浆	shui ni jiang	115
+水准仪	shui zhun yi	176
+水嘴	shui zui	208
+榫槽	sun cao	28
+台钻	tai zuan	168
+弹线分格	tan xian fen ge	35
+套方	tao fang	40
+套丝机	tao si ji	161
+填嵌密实	tian qian mi shi	65
+图集	tu ji	239
+图纸会审	tu zhi hui shen	186
+外加剂	wai jia ji	52
+外立面	wai li mian	187
+外露排水管	wai lu pai shui guan	3
+弯管器	wan guan qi	150
+万用表	wan yong biao	157
+卫生间防滑地砖铺砌	wei sheng jian fang hua di zhuan pu qi	224
+卫生间隔断	wei sheng jian ge duan	222
+卫生间洁具	wei sheng jian jie ju	210
+污垢	wu gou	6
+细部装修	xi bu zhuang xiu	103
+细木工板	xi mu gong ban	143
+吸声板	xi sheng ban	85
+现场办公室	xian chang ban gong shi	129
+现场勘查资料	xian chang kan cha zi liao	237
+橡皮锤	xiang pi chui	57
+小平锹	xiao ping qiao	49
+楔形塞尺	xie xing sai chi	66
+悬臂现象	xuan bi xian xiang	73
+悬吊重物	xuan diao zhong wu	83
+压力泵	ya li beng	155
+檐口	yan kou	31
+咬底	yao di	9
+仪	yi	153
+隐蔽工程	yin bi gong cheng	181
+油脂	you zhi	7
+预留孔洞	yu liu kong dong	84
+预埋件	yu mai jian	121
+雨棚	yu peng	29
+元盘电锯	yuan pan dian ju	170
+原水磨石	yuan shui mo shi	189
+云石切割机	yun shi qie ge ji	166
+錾子	zan zi	41
+造型天花	zao xing tian hua	97
+皂液盒	zao ye he	88
+兆欧表	zhao ou biao	156
+折皱	zhe zhou	133
+质量评定	zhi liang ping ding	232
+直流氩弧焊机	zhi liu ya hu han ji	160
+纸面石膏板	zhi mian shi gao ban	140
+中层灰	zhong ceng hui	36
+柱面干挂石材	zhu mian gan gua shi cai	95
+柱内管线配置	zhu nei guan xian pei zhi	101
+砖铺切	zhuan pu qie	105
+自攻螺钉	zi gong luo ding	82

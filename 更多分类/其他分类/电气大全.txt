@@ -1,0 +1,198 @@
+# 词库名称: 电气大全
+# 词库分类: 其他
+# 词库描述: 电气自动化
+# 词条样例: 三相、施耐德、桥架、异步、西门子
+# 解析词数: 191
+# 解析异常: 0
+
+安培	an pei	108
+备用电源	bei yong dian yuan	39
+避雷带	bi lei dai	26
+变比	bian bi	77
+变电站	bian dian zhan	97
+变频器	bian pin qi	168
+变送器	bian song qi	170
+变压器	bian ya qi	169
+并联电容器	bing lian dian rong qi	143
+参考值	can kao zhi	76
+差压变送器	cha ya bian song qi	7
+传递函数	chuan di han shu	72
+传感器	chuan gan qi	171
+单电源	dan dian yuan	41
+单机无穷大系统	dan ji wu qiong da xi tong	84
+单馈线	dan kui xian	52
+单线图	dan xian tu	56
+刀闸	dao zha	138
+等电位	deng dian wei	150
+等效电阻	deng xiao dian zu	18
+低压	di ya	174
+电机	dian ji	181
+电机主轴承	dian ji zhu zhou cheng	27
+电接近开关	dian jie jin kai guan	32
+电抗	dian kang	82
+电抗器	dian kang qi	142
+电缆	dian lan	188
+电流	dian liu	183
+电气	dian qi	191
+电气设备	dian qi she bei	178
+电容器	dian rong qi	144
+电网	dian wang	99
+电压	dian ya	184
+电压等级	dian ya deng ji	128
+电压互感器	dian ya hu gan qi	75
+电压稳定	dian ya wen ding	103
+电阻	dian zu	81
+叠加定理	die jia ding li	17
+动态	dong tai	85
+镀锌扁钢	du xin bian gang	151
+短路	duan lu	182
+额定	e ding	78
+发电厂	fa dian chang	139
+仿真分析	fang zhen fen xi	73
+分接头	fen jie tou	137
+分析法	fen xi fa	14
+分闸线圈	fen zha xian quan	25
+负荷持续时间曲线	fu he chi xu shi jian qu xian	65
+负荷曲线	fu he qu xian	66
+辐射系统	fu she xi tong	44
+负序阻抗	fu xu zu kang	121
+钢柱	gang zhu	159
+高顶值	gao ding zhi	90
+葛兰头	ge lan tou	6
+隔离开关箱	ge li kai guan xiang	4
+供电点	gong dian dian	46
+功角	gong jiao	129
+功率	gong lv	130
+功率因数	gong lv yin shu	131
+固定串联电容补偿	gu ding chuan lian dian rong bu chang	104
+故障	gu zhang	95
+故障切除时间	gu zhang qie chu shi jian	92
+光纤	guang xian	2
+合闸线圈站	he zha xian quan zhan	24
+恒定磁通	heng ding ci tong	16
+互联系统	hu lian xi tong	69
+环形馈线	huan xing kui xian	45
+混沌电路	hun dun dian lu	19
+基础钢筋	ji chu gang jin	157
+机端	ji duan	87
+机端电压控制	ji duan dian ya kong zhi	83
+基尔霍夫电流定律	ji er huo fu dian liu ding lv	21
+基尔霍夫电压定律	ji er huo fu dian ya ding lv	22
+基尔霍夫定律	ji er huo fu ding lv	23
+激励	ji li	12
+极限切除时间	ji xian qie chu shi jian	91
+夹芯板	jia xin ban	162
+尖峰负荷	jian feng fu he	67
+建筑电气	jian zhu dian qi	148
+交变磁通	jiao bian ci tong	15
+交接点	jiao jie dian	47
+接地螺栓	jie di luo shuan	153
+接地网	jie di wang	149
+接地线	jie di xian	186
+接户线路	jie hu xian lu	48
+接口	jie kou	1
+接闪器	jie shan qi	160
+接线鼻子	jie xian bi zi	167
+静态	jing tai	86
+可靠焊接	ke kao han jie	152
+空载电流	kong zai dian liu	124
+空载损耗	kong zai sun hao	127
+馈线	kui xian	53
+浪涌避雷器	lang yong bi lei qi	28
+励磁电流	li ci dian liu	117
+励磁器	li ci qi	107
+零序阻抗	ling xu zu kang	120
+马鞍形管卡	ma an xing guan ka	5
+马达	ma da	30
+模拟量	mo ni liang	173
+母线	mu xian	141
+能量输送	neng liang shu song	101
+千乏	qian fa	112
+千伏	qian fu	110
+千伏安	qian fu an	111
+千米	qian mi	109
+千瓦	qian wa	113
+千瓦时	qian wa shi	114
+强行励磁	qiang xing li ci	89
+桥架	qiao jia	187
+轻钢	qing gang	164
+容量	rong liang	134
+三绕组变压器	san rao zu bian ya qi	146
+三相	san xiang	185
+三相故障	san xiang gu zhang	93
+三相系统图	san xiang xi tong tu	57
+上限	shang xian	116
+升压变压器	sheng ya bian ya qi	106
+施工图	shi gong tu	147
+施耐德	shi nai de	176
+失去同步	shi qu tong bu	71
+输电系统	shu dian xi tong	105
+输电线	shu dian xian	140
+输送带	shu song dai	31
+树形系统	shu xing xi tong	43
+数字量	shu zi liang	172
+双电源供电	shuang dian yuan gong dian	40
+双回同杆并架	shuang hui tong gan bing jia	98
+双绕组变压器	shuang rao zu bian ya qi	145
+瞬态分量	shun tai fen liang	13
+套管	tao guan	29
+梯形电路	ti xing dian lu	20
+铁损	tie sun	126
+同步	tong bu	179
+铜损	tong sun	125
+通讯接口	tong xun jie kou	3
+土建	tu jian	155
+网格系统	wang ge xi tong	42
+无功	wu gong	135
+无功补偿	wu gong bu chang	96
+无功电能	wu gong dian neng	63
+无功负载	wu gong fu zai	119
+无功损耗	wu gong sun hao	132
+屋面	wu mian	163
+西门子	xi men zi	177
+系统标称电压	xi tong biao cheng dian ya	62
+系统负荷	xi tong fu he	68
+系统结构图	xi tong jie gou tu	55
+系统连接	xi tong lian jie	54
+系统图	xi tong tu	59
+系统运行图	xi tong yun xing tu	58
+下降率	xia jiang lv	74
+下降特性	xia jiang te xing	80
+下限	xia xian	115
+现场总线	xian chang zong xian	166
+线对地电压	xian dui di dian ya	61
+线路补偿器	xian lu bu chang qi	88
+线路段	xian lu duan	50
+线路分隔段	xian lu fen ge duan	49
+斜率	xie lv	79
+虚地	xu di	11
+虚断	xu duan	10
+压型钢板	ya xing gang ban	161
+摇摆	yao bai	70
+液力耦合器	ye li ou he qi	8
+液体电阻启动器	ye ti dian zu qi dong qi	9
+仪表	yi biao	189
+异步	yi bu	180
+引下线	yin xia xian	158
+有功	you gong	136
+有功电能	you gong dian neng	64
+有功负载	you gong fu zai	118
+有功损耗	you gong sun hao	133
+裕度	yu du	94
+圆钢	yuan gang	154
+暂态稳定	zan tai wen ding	102
+照明平面图	zhao ming ping mian tu	165
+正序阻抗	zheng xu zu kang	122
+支线	zhi xian	51
+中性点不接地系统	zhong xing dian bu jie di xi tong	37
+中性点接地方式	zhong xing dian jie di fang shi	38
+中性点位移电压	zhong xing dian wei yi dian ya	60
+中性点消弧线圈接地系统	zhong xing dian xiao hu xian quan jie di xi tong	33
+中性点谐振接地系统	zhong xing dian xie zhen jie di xi tong	34
+中性点直接接地系统	zhong xing dian zhi jie jie di xi tong	36
+中性点阻抗接地系统	zhong xing dian zu kang jie di xi tong	35
+中压	zhong ya	175
+装机容量	zhuang ji rong liang	100
+自动化	zi dong hua	190
+自然接地体	zi ran jie di ti	156
+阻抗	zu kang	123

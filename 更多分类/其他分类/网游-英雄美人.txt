@@ -1,0 +1,262 @@
+# 词库名称: 网游-英雄美人
+# 词库分类: 其它
+# 词库描述: 《英雄美人之将军令》是一款大型2D精品武侠网游，秉承着全新的设计理念，开创国内网游之先河，采用英雄、美人两个不同视角来诠释游戏 更多 英雄美人 信息请浏览 http://xin.766.com/
+# 词条样例: 物理攻击、百步穿杨、狮子吼、破釜沉舟、神灵附身、玉石俱焚
+# 解析词数: 255
+# 解析异常: 0
+
+傲天真诀	ao tian zhen jue	212
+百步穿杨	bai bu chuan yang	244
+摆摊系统	bai tan xi tong	62
+暴雨梨花	bao yu li hua	188
+被动技能	bei dong ji neng	248
+倍经验丹	bei jing yan dan	14
+冰冷雪原	bing leng xue yuan	84
+捕字碟	bu zi die	91
+采集技能	cai ji ji neng	59
+材料	cai liao	57
+残梦无双剑	can meng wu shuang jian	231
+残影决	can ying jue	230
+苍龙搅海	cang long jiao hai	241
+车骑将军	che qi jiang jun	150
+惩恶扬善	cheng e yang shan	115
+称号系统	cheng hao xi tong	42
+冲锋	chong feng	246
+宠物卦阵	chong wu gua zhen	70
+宠物获得	chong wu huo de	68
+宠物进阶	chong wu jin jie	71
+宠物强化	chong wu qiang hua	69
+宠物融血	chong wu rong xue	72
+宠物系统	chong wu xi tong	73
+仇人	chou ren	55
+传送	chuan song	245
+传送技能	chuan song ji neng	204
+大将军	da jiang jun	148
+大衍天遁术	da yan tian dun shu	205
+胆大包天	dan da bao tian	113
+道技能	dao ji neng	48
+地下八门	di xia ba men	29
+洞穴	dong xue	4
+斗转星移	dou zhuan xing yi	196
+督军校尉	du jun xiao wei	160
+躲避	duo bi	129
+恶鬼噬心	e gui shi xin	172
+法盾精修	fa dun jing xiu	171
+法术辅助	fa shu fu zhu	226
+法术攻击	fa shu gong ji	243
+防御力	fang yu li	134
+凤凰坐骑	feng huang zuo qi	123
+俸禄系统	feng lu xi tong	36
+副手	fu shou	128
+罡风诀	gang feng jue	200
+戈壁山寨	ge bi shan zhai	82
+戈壁山寨秘道	ge bi shan zhai mi dao	23
+攻击力	gong ji li	144
+宫四层	gong si ceng	26
+固本培元	gu ben pei yuan	189
+固若金汤	gu ruo jin tang	251
+古岳沙丘	gu yue sha qiu	83
+官衔称号	guan xian cheng hao	41
+鬼府副本	gui fu fu ben	182
+归元剑气	gui yuan jian qi	215
+国家的意义	guo jia de yi yi	8
+国家系统	guo jia xi tong	12
+寒冰甲胄	han bing jia zhou	193
+号系统	hao xi tong	40
+好友关	hao you guan	51
+好友系统	hao you xi tong	56
+横扫千军	heng sao qian jun	253
+虎贲中郎将	hu ben zhong lang jiang	157
+湖底	hu di	5
+湖底洞穴	hu di dong xue	101
+湖底洞穴二	hu di dong xue er	100
+湖底洞穴三	hu di dong xue san	2
+湖底洞穴四	hu di dong xue si	3
+湖底洞穴五	hu di dong xue wu	6
+护甲	hu jia	133
+护体金针术	hu ti jin zhen shu	180
+护腕	hu wan	125
+缓兵之计	huan bing zhi ji	252
+黄金天罡兽	huang jin tian gang shou	121
+疾风剑气	ji feng jian qi	216
+将技能	jiang ji neng	46
+交易系统	jiao yi xi tong	67
+戒指	jie zhi	141
+近战	jin zhan	161
+精神上限	jing shen shang xian	138
+聚灵诀	ju ling jue	198
+乐于助人	le yu zhu ren	114
+离晶寒霜符	li jing han shuang fu	203
+离晶永冻诀	li jing yong dong jue	194
+涟漪岛	lian yi dao	106
+聊天系统	liao tian xi tong	93
+临时	lin shi	53
+临危不惧	lin wei bu ju	240
+龙神敕令	long shen chi ling	195
+龙神护体	long shen hu ti	202
+楼兰地宫	lou lan di gong	86
+楼兰古国	lou lan gu guo	87
+楼兰古国地图	lou lan gu guo di tu	79
+楼兰旧址	lou lan jiu zhi	85
+落银残霜剑	luo yin can shuang jian	229
+盟友	meng you	54
+秘宫副本	mi gong fu ben	184
+妙手回春	miao shou hui chun	177
+灭天真诀	mie tian zhen jue	211
+命中	ming zhong	127
+魔法	mo fa	142
+魔御	mo yu	132
+凝冰诀	ning bing jue	199
+凝神诀	ning shen jue	206
+怒气爆点	nu qi bao dian	232
+拍卖系统	pai mai xi tong	64
+盘仙洞	pan xian dong	99
+盘仙洞二层	pan xian dong er ceng	95
+盘仙洞三层	pan xian dong san ceng	96
+盘仙洞四层	pan xian dong si ceng	97
+盘仙洞五层	pan xian dong wu ceng	98
+盘仙洞一层	pan xian dong yi ceng	94
+澎湖岛	peng hu dao	105
+披风	pi feng	130
+披荆斩棘	pi jing zhan ji	255
+偏将	pian jiang	165
+骠骑将军	piao qi jiang jun	149
+屏蔽	ping bi	52
+平远将军	ping yuan jiang jun	152
+破胆	po dan	247
+破釜沉舟	po fu chen zhou	239
+破军道	po jun dao	89
+破魔秘法	po mo mi fa	175
+普通交易	pu tong jiao yi	61
+七星返魂	qi xing fan hun	176
+七星迷踪剑	qi xing mi zong jian	223
+气血沸腾	qi xue fei teng	249
+千佛	qian fo	167
+乾坤符法	qian kun fu fa	197
+乾天火元符	qian tian huo yuan fu	210
+强击金针术	qiang ji jin zhen shu	179
+清心诀	qing xin jue	169
+群岛	qun dao	107
+人参果	ren shen guo	13
+任务	ren wu	108
+任务称号	ren wu cheng hao	39
+任务系统	ren wu xi tong	38
+任务指南	ren wu zhi nan	109
+日精轮	ri jing lun	227
+弱国	ruo guo	9
+弱国任务	ruo guo ren wu	10
+三昧真火	san mei zhen huo	207
+杀气封喉	sha qi feng hou	233
+神灵附身	shen ling fu shen	238
+神行百变	shen xing bai bian	224
+生活技能	sheng huo ji neng	60
+升级速递	sheng ji su di	92
+生命值	sheng ming zhi	136
+试炼洞窟二层	shi lian dong ku er ceng	7
+试炼洞窟一层	shi lian dong ku yi ceng	80
+试炼副本	shi lian fu ben	187
+弒杀剑气	shi sha jian qi	219
+狮子吼	shi zi hou	242
+守城勇士	shou cheng yong shi	110
+霜月沙丘	shuang yue sha qiu	30
+双月圣使	shuang yue sheng shi	111
+瞬身剑	shun shen jian	213
+司空岛	si kong dao	103
+踏云望月犀	ta yun wang yue xi	120
+太极护身诀	tai ji hu shen jue	170
+太监总管	tai jian zong guan	153
+泰山压顶	tai shan ya ding	192
+桃花	tao hua	104
+体力上限	ti li shang xian	162
+天渡灵宝	tian du ling bao	37
+天将附体	tian jiang fu ti	234
+天罗地网	tian luo di wang	222
+天女冰洞	tian nv bing dong	34
+天女冰洞二层	tian nv bing dong er ceng	32
+天女冰洞三层	tian nv bing dong san ceng	33
+天女冰洞四层	tian nv bing dong si ceng	35
+天女冰洞一	tian nv bing dong yi	31
+天市系统	tian shi xi tong	65
+头盔	tou kui	131
+王城	wang cheng	90
+王城地图	wang cheng di tu	78
+望都城	wang du cheng	159
+望都城的英雄	wang du cheng de ying xiong	117
+望都城地图	wang du cheng di tu	1
+忘情谷	wang qing gu	76
+忘情谷地图	wang qing gu di tu	75
+往生剑气	wang sheng jian qi	217
+卫将军	wei jiang jun	151
+无忌岛	wu ji dao	102
+物理	wu li	143
+物理辅助	wu li fu zhu	250
+物理攻击	wu li gong ji	254
+武器	wu qi	145
+五气朝元	wu qi chao yuan	190
+五禽戏虎	wu qin xi hu	191
+无情践踏	wu qing jian ta	235
+武卫将军	wu wei jiang jun	154
+侠技能	xia ji neng	47
+仙师弟子	xian shi di zi	118
+仙之雅鹤	xian zhi ya he	122
+项链	xiang lian	137
+香溪村	xiang xi cun	164
+香溪村地图	xiang xi cun di tu	74
+香溪村勇士	xiang xi cun yong shi	116
+骁骑将军	xiao qi jiang jun	155
+晓月连环剑	xiao yue lian huan jian	225
+鞋子	xie zi	124
+醒神剑气	xing shen jian qi	214
+行云流水	xing yun liu shui	166
+玄罡法盾	xuan gang fa dun	174
+玄冥巫术	xuan ming wu shu	168
+玄天	xuan tian	27
+玄天宫二层	xuan tian gong er ceng	24
+玄天公三层	xuan tian gong san ceng	25
+玄天公五层	xuan tian gong wu ceng	28
+玄天宫一层	xuan tian gong yi ceng	81
+寻狐副本	xun hu fu ben	186
+睚眦必报	ya zi bi bao	236
+炎阳残星诀	yan yang can xing jue	201
+药技能	yao ji neng	49
+药王神鼎	yao wang shen ding	178
+衣服	yi fu	135
+易系统	yi xi tong	63
+饮魂	yin hun	220
+阴阳镜	yin yang jing	173
+勇武山寨	yong wu shan zhai	185
+邮件系统	you jian xi tong	66
+御风引雷诀	yu feng yin lei jue	209
+御灵剑气	yu ling jian qi	218
+狱魔	yu mo	22
+狱魔山	yu mo shan	88
+狱魔山地图	yu mo shan di tu	77
+狱魔山三层	yu mo shan san ceng	17
+狱魔山四层	yu mo shan si ceng	18
+狱魔塔顶层	yu mo ta ding ceng	183
+狱魔塔二层	yu mo ta er ceng	16
+狱魔塔六层	yu mo ta liu ceng	20
+狱魔塔七层	yu mo ta qi ceng	21
+狱魔塔五层	yu mo ta wu ceng	19
+狱魔塔一层	yu mo ta yi ceng	15
+玉佩	yu pei	126
+玉石俱焚	yu shi ju fen	237
+远古副本	yuan gu fu ben	181
+远征将军杨玄机	yuan zheng jiang jun yang xuan ji	158
+月影残空剑	yue ying can kong jian	221
+战神麒麟	zhan shen qi lin	119
+征东将军陈昊	zheng dong jiang jun chen hao	163
+征远将军杨玄机	zheng yuan jiang jun yang xuan ji	156
+致命	zhi ming	139
+职业技能	zhi ye ji neng	50
+制造技能	zhi zao ji neng	58
+忠肝义胆	zhong gan yi dan	112
+重击	zhong ji	140
+转国	zhuan guo	11
+装备基本属性	zhuang bei ji ben shu xing	146
+装备名称	zhuang bei ming cheng	147
+追星逐月	zhui xing zhu yue	228
+紫气朝真诀	zi qi chao zhen jue	208
+组队分配	zu dui fen pei	44
+组队系统	zu dui xi tong	45
+组建队伍	zu jian dui wu	43

@@ -1,0 +1,61 @@
+# 词库名称: 西检公诉词库
+# 词库分类: 其他
+# 词库描述: 西华县人民检察院公诉部门常用词汇
+# 词条样例: 移送起诉案件审查报告、向本院移送审查起诉、告知犯罪嫌疑人、告知被害人、有权委托诉讼代理人、依法讯问了犯罪嫌疑人
+# 解析词数: 54
+# 解析异常: 0
+
+案件材料	an jian cai liao	47
+案件侦破简要过程	an jian zhen po jian yao guo cheng	26
+被告人供述和辩解	bei gao ren gong shu he bian jie	22
+被害人陈述	bei hai ren chen shu	21
+本案已审查完毕	ben an yi shen cha wan bi	34
+彼此相互印证	bi ci xiang hu yin zheng	15
+补充侦查	bu chong zhen cha	2
+承办本案的检察人员	cheng ban ben an de jian cha ren yuan	38
+承办人认为	cheng ban ren ren wei	6
+出生于	chu sheng yu	31
+犯罪事实清楚	fan zui shi shi qing chu	13
+告知被害人	gao zhi bei hai ren	40
+告知犯罪嫌疑人	gao zhi fan zui xian yi ren	42
+根据本案的事实	gen ju ben an de shi shi	9
+公安部门物证检验报告	gong an bu men wu zheng jian yan bao gao	18
+公诉	gong su	52
+公诉科	gong su ke	53
+和有关法律规定	he you guan fa lv gui ding	7
+检察员	jian cha yuan	50
+经审查核实	jing shen cha he shi	24
+来源合法	lai yuan he fa	16
+起诉意见书	qi su yi jian shu	46
+其他诉讼参与人	qi ta su song can yu ren	32
+其行为已触犯	qi xing wei yi chu fan	5
+请依法判处	qing yi fa pan chu	1
+认定上述事实的事实和证据是	ren ding shang shu shi shi de shi shi he zheng ju shi	23
+伤情鉴定结论	shang qing jian ding jie lun	19
+上述证据客观真实	shang shu zheng ju ke guan zhen shi	17
+审查结论及处理意见	shen cha jie lun ji chu li yi jian	10
+审查了全部案件材料	shen cha le quan bu an jian cai liao	35
+审查认定的事实和证据	shen cha ren ding de shi shi he zheng ju	25
+身份证号码为	shen fen zheng hao ma wei	30
+提起公诉	ti qi gong su	51
+听取了被害人的意见	ting qu le bei hai ren de yi jian	36
+西华县公安局	xi hua xian gong an ju	28
+西华县人民检察院公诉科	xi hua xian ren min jian cha yuan gong su ke	54
+现报告如下	xian bao gao ru xia	33
+现场勘查笔录	xian chang kan cha bi lu	20
+现押于西华县看守所	xian ya yu xi hua xian kan shou suo	27
+向本院移送审查起诉	xiang ben yuan yi song shen cha qi su	44
+形成了完整的证据体系	xing cheng le wan zheng de zheng ju ti xi	14
+依法讯问了犯罪嫌疑人	yi fa xun wen le fan zui xian yi ren	37
+以上报告请审示	yi shang bao gao qing shen shi	4
+移送起诉	yi song qi su	49
+移送起诉案件审查报告	yi song qi su an jian shen cha bao gao	48
+移送审查起诉	yi song shen cha qi su	45
+依照刑事诉讼法第	yi zhao xing shi su song fa di	43
+因涉嫌	yin she xian	29
+有权委托辩护人	you quan wei tuo bian hu ren	41
+有权委托诉讼代理人	you quan wei tuo su song dai li ren	39
+侦查终结	zhen cha zhong jie	3
+证据等实际情况	zheng ju deng shi ji qing kuang	8
+证据确实充分	zheng ju que shi chong fen	12
+足以认定	zu yi ren ding	11

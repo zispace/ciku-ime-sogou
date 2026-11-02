@@ -1,0 +1,109 @@
+# 词库名称: 雀安知词库大全
+# 词库分类: 其他
+# 词库描述: 个人使用
+# 词条样例: 万拾斤、王玉言、王冬冬、王长亮、田雪雷
+# 解析词数: 102
+# 解析异常: 0
+
+班主任郭善超	ban zhu ren guo shan chao	9
+蔡卫瑞	cai wei rui	13
+曹东涛	cao dong tao	19
+陈娟	chen juan	61
+陈瑞红	chen rui hong	59
+陈晓萌	chen xiao meng	60
+陈友朋	chen you peng	62
+陈远彬	chen yuan bin	63
+杜海轮	du hai lun	57
+冯文飞	feng wen fei	85
+高付萱	gao fu xuan	23
+郭宝丽	guo bao li	29
+郭文博	guo wen bo	30
+韩莹莹	han ying ying	12
+化学老师郭善超	hua xue lao shi guo shan chao	4
+贾易鹏	jia yi peng	22
+金海龙	jin hai long	43
+金瑾	jin jin	42
+康恒	kang heng	20
+李超杰	li chao jie	71
+厉春豹	li chun bao	86
+李梦文	li meng wen	70
+李攀	li pan	74
+历史老师崔箫	li shi lao shi cui xiao	2
+李献超	li xian chao	73
+李尧	li yao	75
+厉玉龙	li yu long	87
+李云猛	li yun meng	72
+刘彩霞	liu cai xia	65
+刘宁杰	liu ning jie	67
+刘攀	liu pan	66
+刘西	liu xi	68
+刘洋	liu yang	69
+娄光辉	lou guang hui	35
+娄鲲鹏	lou kun peng	36
+娄霖清	lou lin qing	33
+娄攀峰	lou pan feng	32
+娄瑞敏	lou rui min	34
+马崔	ma cui	100
+马凤华	ma feng hua	98
+马龙	ma long	99
+马瑞芳	ma rui fang	97
+毛红敏	mao hong min	11
+苗盼盼	miao pan pan	38
+奈文青	nai wen qing	37
+潘鑫	pan xin	16
+祁站东	qi zhan dong	76
+乔书涛	qiao shu tao	79
+任宁	ren ning	78
+任亚丽	ren ya li	77
+尚纪昌	shang ji chang	40
+尚肖杰	shang xiao jie	39
+申艳涛	shen yan tao	82
+生物老师王艳丽	sheng wu lao shi wang yan li	3
+时蒙	shi meng	10
+数学老师田静	shu xue lao shi tian jing	7
+孙广磊	sun guang lei	88
+汤志强	tang zhi qiang	64
+田利敏	tian li min	83
+田雪雷	tian xue lei	84
+万拾斤	wan shi jin	102
+王长亮	wang chang liang	92
+王翠翠	wang cui cui	81
+王冬冬	wang dong dong	93
+王漫漫	wang man man	91
+王鹏飞	wang peng fei	95
+王青青	wang qing qing	89
+王行	wang xing	94
+王玉言	wang yu yan	96
+王智慧	wang zhi hui	90
+魏宝松	wei bao song	14
+物理老师娄国营	wu li lao shi lou guo ying	5
+吴永军	wu yong jun	56
+肖宏伟	xiao hong wei	58
+徐龙	xu long	21
+姚俊清	yao jun qing	31
+英语老师武杰	ying yu lao shi wu jie	6
+游胜军	you sheng jun	15
+游威威	you wei wei	18
+于婷婷	yu ting ting	101
+语文老师赵小飞	yu wen lao shi zhao xiao fei	8
+袁东旭	yuan dong xu	24
+翟金辉	zhai jin hui	17
+张博	zhang bo	52
+张会艳	zhang hui yan	48
+张静	zhang jing	51
+张军龙	zhang jun long	53
+张朋娟	zhang peng juan	49
+张琦	zhang qi	54
+张清瑞	zhang qing rui	46
+张素振	zhang su zhen	44
+张艳杰	zhang yan jie	47
+张艳丽	zhang yan li	50
+张一迅	zhang yi xun	45
+张余	zhang yu	55
+赵芳芳	zhao fang fang	27
+赵方方	zhao fang fang	28
+赵少鹏	zhao shao peng	26
+赵欣欣	zhao xin xin	25
+政治老师高明安	zheng zhi lao shi gao ming an	1
+周伟昊	zhou wei hao	41
+朱海港	zhu hai gang	80

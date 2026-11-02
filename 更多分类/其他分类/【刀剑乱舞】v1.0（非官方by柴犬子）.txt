@@ -1,0 +1,114 @@
+# 词库名称: 【刀剑乱舞】v1.0（非官方by柴犬子）
+# 词库分类: 其他
+# 词库描述: 【非官方】20150202更新v1.0。收录DMM页游《刀剑乱舞》的相关词条，一些常见neta词也将逐步补充。欢迎审神者们交流使用。（by柴犬子）
+# 词条样例: 食切丸、胁差cha、短刀、三日月宗近、歌仙兼定
+# 解析词数: 107
+# 解析异常: 0
+
+爱情骗子	ai qing pian zi	19
+爱染国俊	ai ran guo jun	76
+备前国	bei qian guo	27
+本丸	ben wan	45
+长船	chang chuan	49
+冲田组	chong tian zu	9
+出阵	chu zhen	44
+次郎太刀	ci lang tai dao	95
+打刀	da dao	103
+大和国	da he guo	25
+大和守安定	da he shou an ding	71
+大俱利伽罗	da ju li jia luo	63
+大太刀	da tai dao	101
+刀剑乱舞	dao jian luan wu	107
+刀解	dao jie	39
+刀帐	dao zhang	20
+刀装	dao zhuang	38
+砥石	di shi	34
+赌刀	du dao	18
+短刀	duan dao	105
+锻刀	duan dao	40
+方阵	fang zhen	3
+蜂须贺虎徹	feng xu he hu che	64
+肝刀	gan dao	17
+歌仙兼定	ge xian jian ding	92
+古备前	gu bei qian	51
+骨喰藤四郎	gu can teng si lang	84
+和泉守兼定	he quan shou jian ding	70
+鹤丸国永	he wan guo yong	60
+鹤翼阵	he yi zhen	5
+横队阵	heng dui zhen	4
+厚藤四郎	hou teng si lang	80
+虎徹	hu che	46
+绘马	hui ma	10
+回想	hui xiang	21
+加州清光	jia zhou qing guang	72
+兼定	jian ding	48
+兼桑	jian sang	69
+江雪左文字	jiang xue zuo wen zi	57
+结成	jie cheng	41
+今剑	jin jian	89
+景趣	jing qu	22
+堀川	ku chuan	47
+堀川国广	ku chuan guo guang	65
+捞刀	lao dao	16
+冷却材	leng que cai	35
+栗口田	li kou tian	54
+链结	lian jie	32
+陆奥守吉行	lu ao shou ji xing	68
+乱藤四郎	luan teng si lang	79
+美浓国	mei nong guo	24
+鸣狐	ming hu	87
+鸣狐鸣狐鸣	ming hu ming hu ming	86
+木炭	mu tan	37
+内番	nei fan	31
+逆行阵	ni xing zhen	1
+鲶尾藤四郎	nian wei teng si lang	85
+平野藤四郎	ping ye teng si lang	83
+前田藤四郎	qian tian teng si lang	82
+青江	qing jiang	50
+蜻蛉切	qing ling qie	58
+秋田藤四郎	qiu tian teng si lang	81
+日课	ri ke	30
+三日月宗近	san ri yue zong jin	99
+三条	san tiao	52
+山城国	shan cheng guo	28
+山伏国广	shan fu guo guang	66
+山姥切国广	shan lao qie guo guang	67
+审神者	shen shen zhe	106
+石切丸	shi qie wan	91
+食切丸	shi qie wan	90
+狮子王	shi zi wang	61
+手入	shou ru	33
+索敌	suo di	14
+太刀	tai dao	102
+太郎太刀	tai lang tai dao	96
+薙刀	ti dao	100
+同田贯正国	tong tian guan zheng guo	56
+土方组	tu fang zu	8
+推图	tui tu	15
+万屋	wan wu	23
+五虎退	wu hu tui	78
+相州国	xiang zhou guo	26
+小狐丸	xiao hu wan	98
+笑面青江	xiao mian qing jiang	88
+小夜左文字	xiao ye zuo wen zi	73
+胁差	xie cha	104
+玄不救非	xuan bu jiu fei	11
+玄学公式	xuan xue gong shi	12
+压切长谷部	ya qie chang gu bu	62
+雁行阵	yan hang zhen	2
+演练	yan lian	42
+岩融	yan rong	59
+药研藤四郎	yao yan teng si lang	77
+依赖札	yi lai zha	7
+一期一振	yi qi yi zhen	97
+莺丸	ying wan	93
+萤丸	ying wan	94
+玉钢	yu gang	36
+鱼鳞阵	yu lin zhen	6
+御手杵	yu shou chu	55
+远征	yuan zheng	43
+战绩	zhan ji	29
+真剑必杀	zhen jian bi sha	13
+烛台切光忠	zhu tai qie guang zhong	75
+宗三左文字	zong san zuo wen zi	74
+左文字	zuo wen zi	53

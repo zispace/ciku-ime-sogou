@@ -1,0 +1,68 @@
+# 词库名称: 手机品牌-蔡京晶制作
+# 词库分类: 其他
+# 词库描述: 手机品牌-蔡京晶制作 QQ:580648 TEL:13886676112 Email:admin@520012.cn http://www.520012.cn
+# 词条样例: 诺基亚、飞利浦、松下、东芝、唯开
+# 解析词数: 61
+# 解析异常: 0
+
+阿尔卡特	a er ka te	56
+爱立信	ai li xin	55
+奥盛	ao sheng	7
+奔迈	ben mai	53
+波导	bo dao	38
+步步高	bu bu gao	2
+长虹	chang hong	4
+大显	da xian	30
+迪比特	di bi te	40
+东信	dong xin	29
+东芝	dong zhi	45
+多普达	duo pu da	39
+飞利浦	fei li pu	57
+海尔	hai er	31
+海信	hai xin	34
+华硕	hua shuo	10
+华为	hua wei	5
+技嘉	ji jia	3
+杰特	jie te	15
+金立	jin li	24
+京瓷	jing ci	47
+康佳	kang jia	32
+科健	ke jian	33
+酷派	ku pai	12
+浪潮	lang chao	21
+乐华	le hua	22
+联想	lian xiang	35
+凌锐	ling rui	9
+明基	ming ji	18
+明基西门子	ming ji xi men zi	1
+摩托罗拉	mo tuo luo la	60
+南方高科	nan fang gao ke	28
+诺基亚	nuo ji ya	61
+清华紫光	qing hua zi guang	14
+日产	ri chan	50
+萨基姆	sa ji mu	54
+三菱	san ling	49
+三星	san xing	52
+三洋	san yang	46
+桑达	sang da	23
+厦华	sha hua	36
+首信	shou xin	26
+数源	shu yuan	13
+斯达康	si da kang	6
+松下	song xia	51
+索尼	suo ni	48
+索尼爱立信	suo ni ai li xin	58
+天诺思	tian nuo si	41
+天时达	tian shi da	19
+托普	tuo pu	8
+万利达	wan li da	20
+唯开	wei kai	44
+西门子	xi men zi	59
+夏普	xia pu	43
+夏新	xia xin	37
+熊猫	xiong mao	25
+伊诺	yi nuo	42
+伊势亚	yi shi ya	11
+宇达电通	yu da dian tong	16
+中电	zhong dian	17
+中兴	zhong xing	27

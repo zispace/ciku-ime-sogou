@@ -1,0 +1,68 @@
+# 词库名称: JJPM
+# 词库分类: 其他
+# 词库描述: JJPM
+# 词条样例: 洛社、和晶、锦绣苑、吴敏
+# 解析词数: 61
+# 解析异常: 0
+
+曹雅红	cao ya hong	36
+陈昊	chen hao	24
+陈琳	chen lin	16
+陈志英	chen zhi ying	1
+丁皓	ding hao	29
+东河	dong he	53
+东河花园	dong he hua yuan	57
+董乃灵	dong nai ling	41
+多友	duo you	52
+广益	guang yi	55
+广益佳苑	guang yi jia yuan	58
+韩慧	han hui	19
+韩建勋	han jian xun	7
+汉江路	han jiang lu	51
+和晶	he jing	44
+华士钢	hua shi gang	33
+黄晓峰	huang xiao feng	31
+佳苑	jia yuan	54
+姜毅	jiang yi	28
+锦绣苑	jin xiu yuan	49
+科虹	ke hong	45
+李芳	li fang	20
+林超	lin chao	5
+陆丹	lu dan	38
+卢教仁	lu jiao ren	26
+芦宁	lu ning	35
+陆晓红	lu xiao hong	23
+洛社	luo she	50
+吕亮	lv liang	10
+南站街道	nan zhan jie dao	46
+倪鸣桔	ni ming ju	15
+潘炜	pan wei	4
+邱枫	qiu feng	39
+润龙	run long	47
+邵小洁	shao xiao jie	32
+邵奕	shao yi	27
+沈云	shen yun	13
+汤茴	tang hui	25
+万彬彬	wan bin bin	8
+王杰	wang jie	3
+王茂兴	wang mao xing	30
+王小马	wang xiao ma	14
+吴龙华	wu long hua	42
+吴敏	wu min	43
+五星	wu xing	56
+五星家园	wu xing jia yuan	59
+项健	xiang jian	6
+新梁溪	xin liang xi	61
+徐佳洲	xu jia zhou	12
+叙康里	xu kang li	48
+徐玉萍	xu yu ping	40
+薛国全	xue guo quan	21
+晏凤洲	yan feng zhou	18
+杨开秀	yang kai xiu	2
+杨鹏丽	yang peng li	9
+颐和湾	yi he wan	60
+虞磊	yu lei	11
+张金玉	zhang jin yu	34
+赵新	zhao xin	17
+祝建裕	zhu jian yu	37
+朱文龙	zhu wen long	22

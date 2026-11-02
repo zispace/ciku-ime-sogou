@@ -1,0 +1,76 @@
+# 词库名称: 机战[srw]
+# 词库分类: 其他
+# 词库描述: 机战
+# 词条样例: 龍卷斬舰刀、斩神陆甲剑、天上天下動念无双劍、计都羅侯劍
+# 解析词数: 69
+# 解析异常: 0
+
+阿拉德	a la de	36
+艾尔扎姆	ai er zha mu	39
+艾克塞琳	ai ke sai lin	37
+安藤正树	an teng zheng shu	25
+奥拉护盾	ao la hu dun	19
+奥拉力	ao la li	20
+奥拉战机	ao la zhan ji	18
+巴尔西昂	ba er xi ang	53
+巴尔西奥尼	ba er xi ao ni	52
+巴利亚防护屏障	ba li ya fang hu ping zhang	16
+白河愁	bai he chou	26
+暴走幽灵	bao zou you ling	54
+比安博士	bi an bo shi	24
+曾伽	ceng ga	41
+超级机器人大战	chao ji ji qi ren da zhan	68
+大曾伽	da ceng ga	47
+大雷凤	da lei feng	45
+大龍卷	da long juan	46
+弹幕火网	dan mu huo wang	7
+独行轻骑兵	du xing qing qi bing	44
+夺魂者	duo hun zhe	42
+飞越巅峰	fei yue dian feng	64
+浮游炮	fu you pao	5
+盖塔	gai ta	66
+盖塔射线	gai ta she xian	4
+盖修贝斯特	gai xiu bei si te	48
+高达	gao da	65
+高达尼姆合金	gao da ni mu he jin	3
+古林彩	gu lin cai	32
+古林舞	gu lin wu	29
+古伦加斯特	gu lun jia si te	51
+光剑	guang jian	13
+光束盾	guang shu dun	12
+核融合弹	he rong he tan	21
+黑洞炮	hei dong pao	10
+活动盾片	huo dong dun pian	17
+计都羅侯劍	ji dou luo hou jian	61
+机战	ji zhan	69
+精灵浮游炮	jing ling fu you pao	8
+绝对领域	jue dui ling yu	22
+狂战士系统	kuang zhan shi xi tong	11
+拉托妮	la tuo ni	28
+莱	lai	33
+雷切尔	lei qie er	40
+粒子光束	li zi guang shu	14
+龍卷斬舰刀	long juan zhan jian dao	63
+龍卷斬舰刀逸骑刀闪	long juan zhan jian dao yi qi dao shan	62
+魔神	mo shen	67
+全金属狂潮	quan jin shu kuang chao	2
+扰乱幕	rao luan mu	15
+人型骑兵	ren xing qi bing	50
+塞奥拉	sai ao la	35
+闪光系统	shan guang xi tong	6
+四神真火八卦阵	si shen zhen huo ba gua zhen	56
+天上天下動念爆碎劍	tian shang tian xia dong nian bao sui jian	60
+天上天下動念无双劍	tian shang tian xia dong nian wu shuang jian	59
+天上天下一击必杀炮	tian shang tian xia yi ji bi sha pao	58
+天上天下一击必杀炮改	tian shang tian xia yi ji bi sha pao gai	57
+维蕾达	wei lei da	30
+卫星激光炮	wei xing ji guang pao	9
+夏茵	xia yin	27
+响介	xiang jie	38
+修克拜因	xiu ke bai yin	49
+阳电子炮	yang dian zi pao	23
+伊达隆圣	yi da long sheng	34
+英格拉姆	ying ge la mu	31
+影镜	ying jing	43
+宇宙骑士	yu zhou qi shi	1
+斩神陆甲剑	zhan shen lu jia jian	55

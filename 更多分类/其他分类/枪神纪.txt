@@ -1,0 +1,283 @@
+# 词库名称: 枪神纪
+# 词库分类: 其它
+# 词库描述: 腾讯首款第三人称射击类游戏
+# 词条样例: 枪神纪、哈克斯、莱恩、枪神、导弹
+# 解析词数: 276
+# 解析异常: 0
+
+艾拉	ai la	189
+安包	an bao	21
+暗金传说	an jin chuan shuo	245
+安娜	an na	260
+霸体	ba ti	117
+包给我	bao gei wo	17
+爆破	bao po	173
+爆破模式	bao po mo shi	247
+爆头	bao tou	50
+抱团	bao tuan	211
+宝箱	bao xiang	71
+背刺	bei ci	152
+背刺系	bei ci xi	98
+本杰明	ben jie ming	75
+鞭子	bian zi	102
+冰封系	bing feng xi	224
+补给	bu gei	123
+补给器	bu gei qi	226
+踩点	cai dian	36
+苍蓝	cang lan	244
+拆包	chai bao	209
+城市模式	cheng shi mo shi	163
+持续燃烧	chi xu ran shao	237
+冲刺	chong ci	239
+冲刺斩	chong ci zhan	47
+冲锋	chong feng	149
+冲锋斩	chong feng zhan	109
+充能	chong neng	122
+抽脸	chou lian	46
+抽身上	chou shen shang	45
+传送出口	chuan song chu kou	124
+传送器	chuan song qi	126
+传送入口	chuan song ru kou	125
+吹飞	chui fei	147
+纯爷们	chun ye men	235
+催化弹	cui hua dan	86
+大弹药包	da dan yao bao	54
+大道	da dao	6
+大盾	da dun	137
+大精力包	da jing li bao	56
+打炮	da pao	107
+大神	da shen	3
+大叔	da shu	198
+大血包	da xue bao	59
+弹药包	dan yao bao	63
+单职业战	dan zhi ye zhan	168
+导弹	dao dan	270
+刀锋	dao feng	275
+刀妹	dao mei	204
+倒走墙	dao zou qiang	42
+第三人称射击类游戏	di san ren cheng she ji lei you xi	257
+点爆奶包	dian bao nai bao	140
+堵门	du men	25
+盾包	dun bao	142
+盾奶	dun nai	199
+夺宝	duo bao	169
+二段跳	er duan tiao	241
+二级	er ji	128
+翻滚	fan gun	233
+范围系	fan wei xi	221
+放大盾	fang da dun	26
+放盾	fang dun	210
+放盾堵门	fang dun du men	24
+防御系	fang yu xi	92
+放置	fang zhi	119
+飞行	fei xing	234
+疯狂撕咬	feng kuang si yao	105
+高能制空弹	gao neng zhi kong dan	85
+高压气爆	gao ya qi bao	148
+格斗系	ge dou xi	225
+给盾	gei dun	15
+跟踪炮	gen zong pao	93
+工程	gong cheng	194
+工程师	gong cheng shi	267
+攻防	gong fang	178
+攻防模式	gong fang mo shi	253
+钩子	gou zi	110
+鬼袭	gui xi	116
+哈克斯	ha ke si	263
+骇客	hai ke	174
+骇客行动	hai ke xing dong	248
+黑房	hei fang	255
+黑色幽灵	hei se you ling	154
+红外透视	hong wai tou shi	133
+红外预警	hong wai yu jing	151
+猴子	hou zi	203
+护盾	hu dun	143
+护盾系	hu dun xi	218
+欢乐夺宝	huan le duo bao	170
+恢复	hui fu	114
+回收	hui shou	121
+火猴子	huo hou zi	4
+火箭跳	huo jian tiao	135
+火箭跳跃	huo jian tiao yue	136
+火女	huo nv	202
+火炮	huo pao	108
+火焰系	huo yan xi	97
+极地探路者	ji di tan lu zhe	161
+急救包	ji jiu bao	65
+急救器	ji jiu qi	82
+机枪	ji qiang	271
+疾速圣枪	ji su sheng qiang	157
+加盾	jia dun	16
+家里有人	jia li you ren	2
+家里有死人	jia li you si ren	1
+家里有死人先到先得	jia li you si ren xian dao xian de	207
+解码加速器	jie ma jia su qi	77
+金币袋	jin bi dai	13
+精力包	jing li bao	57
+精确施救	jing que shi jiu	141
+举大盾	ju da dun	27
+举盾	ju dun	28
+狙击	ju ji	269
+狙娘	ju niang	197
+绝对零度	jue dui ling du	99
+军团	jun tuan	187
+卡点	ka dian	39
+卡位	ka wei	38
+开大盾	kai da dun	29
+开黑	kai hei	185
+开镜	kai jing	232
+开炮	kai pao	106
+开小盾	kai xiao dun	30
+看包	kan bao	208
+看点	kan dian	35
+看二点	kan er dian	33
+科技遥控枪	ke ji yao kong qiang	80
+克劳斯	ke lao si	188
+空中接力	kong zhong jie li	150
+酷跑	ku pao	164
+酷跑模式	ku pao mo shi	165
+快速反击	kuai su fan ji	134
+狂暴	kuang bao	118
+狂化	kuang hua	112
+狂蟒迷踪	kuang mang mi zong	162
+莱恩	lai en	259
+兰德	lan de	262
+蓝狙	lan ju	158
+连狙	lian ju	195
+连狙系	lian ju xi	220
+练习模式	lian xi mo shi	250
+炼狱鞭	lian yu bian	103
+烈焰	lie yan	273
+琳琅天上	lin lang tian shang	256
+零号	ling hao	155
+榴弹	liu dan	268
+榴弹跳	liu dan tiao	131
+榴弹跳跃	liu dan tiao yue	132
+榴弹系	liu dan xi	216
+遛公爵	liu gong jue	66
+遛怪	liu guai	68
+遛女王	liu nv wang	67
+遛尸	liu shi	70
+遛吸血鬼	liu xi xue gui	69
+楼顶	lou ding	10
+楼上	lou shang	11
+洛里安	luo li an	190
+马卡洛夫	ma ka luo fu	212
+盲狙	mang ju	52
+猫小萌	mao xiao meng	213
+美娜	mei na	264
+灭掉刀锋	mie diao dao feng	206
+灭掉狙击	mie diao ju ji	205
+莫西雅	mo xi ya	261
+暮光	mu guang	177
+暮光模式	mu guang mo shi	251
+纳米急救器	na mi ji jiu qi	83
+奶包	nai bao	144
+奶妈	nai ma	236
+怒化	nu hua	113
+炮台	pao tai	228
+喷漆	pen qi	76
+匹配	pi pei	183
+匹配赛	pi pei sai	254
+平板	ping ban	18
+平台	ping tai	9
+普朗克	pu lang ke	156
+漆夜之刃	qi ye zhi ren	153
+抢金币袋	qiang jin bi dai	12
+枪神	qiang shen	266
+枪神纪	qiang shen ji	276
+枪神模式	qiang shen mo shi	252
+情报卡	qing bao ka	73
+情报箱	qing bao xiang	72
+轻便系	qing bian xi	96
+燃烧催化弹	ran shao cui hua dan	87
+绕后	rao hou	40
+人机	ren ji	176
+人梯	ren ti	22
+散弹枪	san dan qiang	88
+三级	san ji	127
+闪避	shan bi	240
+神刀	shen dao	193
+神猴	shen hou	192
+神狙	shen ju	191
+审判者	shen pan zhe	265
+声波枪	sheng bo qiang	90
+守点	shou dian	34
+手枪系	shou qiang xi	223
+兽医	shou yi	201
+束魂链	shu hun lian	111
+甩刀	shuai dao	49
+甩棍	shuai gun	81
+甩狙	shuai ju	53
+双枪	shuang qiang	274
+瞬狙	shun ju	51
+套盾	tao dun	14
+腾讯	teng xun	258
+天梯	tian ti	181
+天梯赛	tian ti sai	182
+挑战	tiao zhan	166
+挑战模式	tiao zhan mo shi	167
+偷包	tou bao	19
+偷点	tou dian	32
+偷二点	tou er dian	31
+透视	tou shi	229
+突进	tu jin	238
+团队竞技	tuan dui jing ji	180
+团竞	tuan jing	179
+微冲系	wei chong xi	222
+无间	wu jian	175
+无间竞技	wu jian jing ji	249
+吸血爪	xi xue zhao	100
+下包	xia bao	20
+霰弹枪	xian dan qiang	89
+小弹药包	xiao dan yao bao	55
+小道	xiao dao	5
+小盾	xiao dun	139
+小精力包	xiao jing li bao	58
+小血包	xiao xue bao	61
+小血瓶	xiao xue ping	62
+猩红猎杀	xing hong lie sha	246
+蓄力	xu li	231
+旋律	xuan lv	115
+血包	xue bao	60
+血奶	xue nai	200
+压家	ya jia	23
+压制	ya zhi	41
+遥控枪	yao kong qiang	79
+一夫当关	yi fu dang guan	138
+一级	yi ji	129
+医生	yi sheng	272
+引爆	yin bao	230
+隐身	yin shen	243
+饮血	yin xue	104
+影遁	ying dun	101
+勇士	yong shi	159
+勇士意志	yong shi yi zhi	160
+幽浮	you fu	227
+约瑟夫	yue se fu	74
+砸脸	za lian	44
+砸身上	za shen shang	43
+粘弹	zhan dan	214
+粘弹系	zhan dan xi	215
+占点	zhan dian	37
+战斗系	zhan dou xi	91
+战队	zhan dui	186
+粘弹跳	zhan tan tiao	130
+召回	zhao hui	120
+正面背刺	zheng mian bei ci	48
+制空弹	zhi kong dan	84
+治疗	zhi liao	145
+治疗系	zhi liao xi	217
+重击左轮	zhong ji zuo lun	78
+终结者	zhong jie zhe	171
+终结者行动	zhong jie zhe xing dong	172
+重狙	zhong ju	196
+重狙系	zhong ju xi	219
+中路	zhong lu	8
+中门	zhong men	7
+重型系	zhong xing xi	95
+追踪系	zhui zong xi	94
+灼烧	zhuo shao	146
+灼烧医疗包	zhuo shao yi liao bao	64
+走墙	zou qiang	242
+组队	zu dui	184

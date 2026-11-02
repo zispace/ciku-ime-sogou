@@ -1,0 +1,115 @@
+# 词库名称: 运营商名称
+# 词库分类: 其他
+# 词库描述: 通信运营商名称
+# 词条样例: 中国联合通信有限公司、四川联通、成都联通、自贡联通、资阳联通
+# 解析词数: 108
+# 解析异常: 0
+
+阿坝藏族羌族自治州电信	a ba zang zu qiang zu zi zhi zhou dian xin	45
+阿坝藏族羌族自治州联通	a ba zang zu qiang zu zi zhi zhou lian tong	87
+阿坝藏族羌族自治州铁通	a ba zang zu qiang zu zi zhi zhou tie tong	3
+阿坝藏族羌族自治州网通	a ba zang zu qiang zu zi zhi zhou wang tong	24
+阿坝藏族羌族自治州移动	a ba zang zu qiang zu zi zhi zhou yi dong	66
+巴中电信	ba zhong dian xin	55
+巴中联通	ba zhong lian tong	97
+巴中铁通	ba zhong tie tong	13
+巴中网通	ba zhong wang tong	34
+巴中移动	ba zhong yi dong	76
+成都电信	cheng du dian xin	63
+成都联通	cheng du lian tong	105
+成都铁通	cheng du tie tong	21
+成都网通	cheng du wang tong	42
+成都移动	cheng du yi dong	84
+达州电信	da zhou dian xin	58
+达州联通	da zhou lian tong	100
+达州铁通	da zhou tie tong	16
+达州网通	da zhou wang tong	37
+达州移动	da zhou yi dong	79
+德阳电信	de yang dian xin	44
+德阳联通	de yang lian tong	86
+德阳铁通	de yang tie tong	2
+德阳网通	de yang wang tong	23
+德阳移动	de yang yi dong	65
+甘孜藏族自治州电信	gan zi zang zu zi zhi zhou dian xin	46
+甘孜藏族自治州联通	gan zi zang zu zi zhi zhou lian tong	88
+甘孜藏族自治州铁通	gan zi zang zu zi zhi zhou tie tong	4
+甘孜藏族自治州网通	gan zi zang zu zi zhi zhou wang tong	25
+甘孜藏族自治州移动	gan zi zang zu zi zhi zhou yi dong	67
+广安电信	guang an dian xin	56
+广安联通	guang an lian tong	98
+广安铁通	guang an tie tong	14
+广安网通	guang an wang tong	35
+广安移动	guang an yi dong	77
+广元电信	guang yuan dian xin	43
+广元联通	guang yuan lian tong	85
+广元铁通	guang yuan tie tong	1
+广元网通	guang yuan wang tong	22
+广元移动	guang yuan yi dong	64
+乐山电信	le shan dian xin	50
+乐山联通	le shan lian tong	92
+乐山铁通	le shan tie tong	8
+乐山网通	le shan wang tong	29
+乐山移动	le shan yi dong	71
+凉山彝族自治州电信	liang shan yi zu zi zhi zhou dian xin	48
+凉山彝族自治州联通	liang shan yi zu zi zhi zhou lian tong	90
+凉山彝族自治州铁通	liang shan yi zu zi zhi zhou tie tong	6
+凉山彝族自治州网通	liang shan yi zu zi zhi zhou wang tong	27
+凉山彝族自治州移动	liang shan yi zu zi zhi zhou yi dong	69
+泸州电信	lu zhou dian xin	54
+泸州联通	lu zhou lian tong	96
+泸州铁通	lu zhou tie tong	12
+泸州网通	lu zhou wang tong	33
+泸州移动	lu zhou yi dong	75
+眉山电信	mei shan dian xin	49
+眉山联通	mei shan lian tong	91
+眉山铁通	mei shan tie tong	7
+眉山网通	mei shan wang tong	28
+眉山移动	mei shan yi dong	70
+绵阳电信	mian yang dian xin	60
+绵阳联通	mian yang lian tong	102
+绵阳铁通	mian yang tie tong	18
+绵阳网通	mian yang wang tong	39
+绵阳移动	mian yang yi dong	81
+南充电信	nan chong dian xin	59
+南充联通	nan chong lian tong	101
+南充铁通	nan chong tie tong	17
+南充网通	nan chong wang tong	38
+南充移动	nan chong yi dong	80
+内江电信	nei jiang dian xin	52
+内江联通	nei jiang lian tong	94
+内江铁通	nei jiang tie tong	10
+内江网通	nei jiang wang tong	31
+内江移动	nei jiang yi dong	73
+攀枝花电信	pan zhi hua dian xin	62
+攀枝花联通	pan zhi hua lian tong	104
+攀枝花铁通	pan zhi hua tie tong	20
+攀枝花网通	pan zhi hua wang tong	41
+攀枝花移动	pan zhi hua yi dong	83
+四川联通	si chuan lian tong	106
+遂宁电信	sui ning dian xin	57
+遂宁联通	sui ning lian tong	99
+遂宁铁通	sui ning tie tong	15
+遂宁网通	sui ning wang tong	36
+遂宁移动	sui ning yi dong	78
+雅安电信	ya an dian xin	47
+雅安联通	ya an lian tong	89
+雅安铁通	ya an tie tong	5
+雅安网通	ya an wang tong	26
+雅安移动	ya an yi dong	68
+宜宾电信	yi bin dian xin	53
+宜宾联通	yi bin lian tong	95
+宜宾铁通	yi bin tie tong	11
+宜宾网通	yi bin wang tong	32
+宜宾移动	yi bin yi dong	74
+中国联合通信有限公司	zhong guo lian he tong xin you xian gong si	107
+中国联通	zhong guo lian tong	108
+自贡电信	zi gong dian xin	61
+自贡联通	zi gong lian tong	103
+自贡铁通	zi gong tie tong	19
+自贡网通	zi gong wang tong	40
+自贡移动	zi gong yi dong	82
+资阳电信	zi yang dian xin	51
+资阳联通	zi yang lian tong	93
+资阳铁通	zi yang tie tong	9
+资阳网通	zi yang wang tong	30
+资阳移动	zi yang yi dong	72

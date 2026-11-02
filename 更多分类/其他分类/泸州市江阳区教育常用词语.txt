@@ -1,0 +1,79 @@
+# 词库名称: 泸州市江阳区教育常用词语
+# 词库分类: 其他
+# 词库描述: 泸州市江阳区教育常用词语
+# 词条样例: 初中化学、初中思品、高中英语、高中数学、泸南中学
+# 解析词数: 72
+# 解析异常: 0
+
+班会	ban hui	5
+办学特色	ban xue te se	24
+参选条件	can xuan tiao jian	43
+长江学校	chang jiang xue xiao	50
+朝会	chao hui	4
+城乡教育均衡发展	cheng xiang jiao yu jun heng fa zhan	15
+初评	chu ping	36
+初中地理	chu zhong di li	72
+初中化学	chu zhong hua xue	68
+初中历史	chu zhong li shi	65
+初中生物	chu zhong sheng wu	66
+初中数学	chu zhong shu xue	69
+初中思品	chu zhong si pin	64
+初中物理	chu zhong wu li	70
+初中信息技术	chu zhong xin xi ji shu	67
+初中英语	chu zhong ying yu	63
+初中语文	chu zhong yu wen	71
+创先争优	chuang xian zheng you	1
+高中地理	gao zhong di li	60
+高中历史	gao zhong li shi	62
+高中数学	gao zhong shu xue	59
+高中英语	gao zhong ying yu	61
+各中小学	ge zhong xiao xue	42
+管理条例	guan li tiao li	28
+规范培训	gui fan pei xun	26
+和谐校园	he xie xiao yuan	3
+黄月桂	huang yue gui	9
+获奖	huo jiang	39
+继续教育	ji xu jiao yu	27
+江阳教育论坛	jiang yang jiao yu lun tan	17
+江阳教育网	jiang yang jiao yu wang	35
+江阳区政府	jiang yang qu zheng fu	13
+江阳职高	jiang yang zhi gao	40
+教培中心	jiao pei zhong xin	55
+教培中心六楼学术厅	jiao pei zhong xin liu lou xue shu ting	58
+教研活动	jiao yan huo dong	18
+教研培训中心	jiao yan pei xun zhong xin	31
+开幕式	kai mu shi	2
+科研强区	ke yan qiang qu	29
+科研信息室	ke yan xin xi shi	32
+况场中学	kuang chang zhong xue	49
+蓝田中学	lan tian zhong xue	57
+邻玉	lin yu	7
+泸化中学	lu hua zhong xue	51
+泸南中学	lu nan zhong xue	54
+泸县二中	lu xian er zhong	47
+泸州七中	lu zhou qi zhong	56
+泸州十中	lu zhou shi zhong	45
+泸州外国语学校	lu zhou wai guo yu xue xiao	53
+派出所	pai chu suo	6
+区教育局	qu jiao yu ju	11
+区政协	qu zheng xie	12
+三星教育宾馆	san xing jiao yu bin guan	52
+上报资料	shang bao zi liao	38
+申请表	shen qing biao	37
+石岭学校	shi ling xue xiao	48
+十七大精神	shi qi da jing shen	16
+实验中学	shi yan zhong xue	46
+网络互动教研	wang luo hu dong jiao yan	25
+微型课题	wei xing ke ti	44
+校级领导	xiao ji ling dao	23
+许建国	xu jian guo	10
+研究报告	yan jiu bao gao	30
+一式一份	yi shi yi fen	33
+幼儿园	you er yuan	41
+优质课	you zhi ke	20
+远程教育	yuan cheng jiao yu	19
+袁小平	yuan xiao ping	21
+张方正	zhang fang zheng	14
+张敏	zhang min	8
+纸质资料	zhi zhi zi liao	34
+中层干部	zhong ceng gan bu	22

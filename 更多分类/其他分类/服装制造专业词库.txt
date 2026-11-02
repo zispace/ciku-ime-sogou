@@ -1,0 +1,100 @@
+# 词库名称: 服装制造专业词库
+# 词库分类: 其他
+# 词库描述: 做服装的可以用到
+# 词条样例: 底边起、短裆、领外口松、双轨接线、水渍
+# 解析词数: 93
+# 解析异常: 0
+
+背衩搭叠过	bei cha da die guo	93
+背衩豁开	bei cha huo kai	92
+边缘缺棉	bian yuan que mian	91
+驳口不直	bo kou bu zhi	90
+驳头反翘	bo tou fan qiao	89
+驳头起皱	bo tou qi zhou	88
+驳头外口紧	bo tou wai kou jin	87
+驳头外口松	bo tou wai kou song	86
+尺码不符	chi ma bu fu	85
+串口不直	chuan kou bu zhi	84
+袋盖不直	dai gai bu zhi	83
+袋盖反翘	dai gai fan qiao	82
+袋盖反吐	dai gai fan tu	81
+袋口角起皱	dai kou jiao qi zhou	80
+袋口裂	dai kou lie	79
+单耗	dan hao	4
+裆缝断线	dang feng duan xian	78
+底边起	di bian qi	77
+底领里起皱	di ling li qi zhou	76
+底领伸出	di ling shen chu	75
+底领缩进	di ling suo jin	74
+底领外露	di ling wai lu	73
+底上线不合	di shang xian bu he	6
+吊脚	diao jiao	72
+短裆	duan dang	71
+翻吐	fan tu	7
+缝头	feng tou	8
+缝制不良	feng zhi bu liang	70
+工艺单	gong yi dan	5
+绗棉起皱	hang mian qi zhou	69
+后裆下垂	hou dang xia chui	68
+后领窝起涌	hou ling wo qi yong	67
+后身起吊	hou shen qi diao	66
+极光	ji guang	65
+夹裆	jia dang	64
+夹底	jia di	1
+夹圈	jia quan	2
+脚口不齐	jiao kou bu qi	63
+裤脚前后	ku jiao qian hou	62
+拉链起皱	la lian qi zhou	61
+里襟里起皱	li jin li qi zhou	60
+领卡脖	ling ka bo	59
+领离脖	ling li bo	58
+领面紧	ling mian jin	57
+领面起泡	ling mian qi pao	56
+领面松	ling mian song	55
+领外口紧	ling wai kou jin	54
+领外口松	ling wai kou song	53
+领窝不平	ling wo bu ping	52
+毛头	mao tou	51
+前浪不平	qian lang bu ping	50
+前袖缝外翻	qian xiu feng wai fan	49
+裙裥豁开	qun jian huo kai	48
+裙浪不匀	qun lang bu yun	47
+裙身吊	qun shen diao	46
+色差	se cha	45
+商检	shang jian	44
+绱袖不圆	shang xiu bu yuan	43
+省尖起泡	sheng jian qi pao	42
+双轨接线	shuang gui jie xian	41
+水渍	shui zi	40
+损耗	sun hao	3
+塌肩	ta jian	39
+塌胸	ta xiong	38
+烫迹线内撇	tang ji xian nei pie	36
+烫迹线外撇	tang ji xian wai pie	35
+倘领偏斜	tang ling pian xie	37
+跳针	tiao zhen	34
+褪色	tui se	33
+污渍	wu zi	32
+洗水不良	xi shui bu liang	31
+线路偏移	xian lu pian yi	30
+线头	xian tou	29
+小肩起皱	xiao jian qi zhou	28
+绣花不良	xiu hua bu liang	27
+锈迹	xiu ji	20
+袖口起皱	xiu kou qi zhou	26
+袖里拧	xiu li ning	25
+袖隆缝起皱	xiu long feng qi zhou	24
+袖隆起	xiu long qi	23
+袖子偏后	xiu zi pian hou	22
+袖子偏前	xiu zi pian qian	21
+絮棉不均	xu mian bu jun	19
+腰缝起皱	yao feng qi zhou	18
+腰缝下口	yao feng xia kou	17
+腰头探出	yao tou tan chu	16
+熨烫不良	yun tang bu liang	15
+止口不直	zhi kou bu zhi	14
+止口反翘	zhi kou fan qiao	13
+止口反吐	zhi kou fan tu	12
+止口豁	zhi kou huo	11
+止口缩角	zhi kou suo jiao	10
+止口下部搭叠过多	zhi kou xia bu da die guo duo	9

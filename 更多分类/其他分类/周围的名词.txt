@@ -1,0 +1,196 @@
+# 词库名称: 周围的名词
+# 词库分类: 其他
+# 词库描述: 我周围的人的名和地名
+# 词条样例: 张正心、樊本满、牡丹江、马骏、方慧娟
+# 解析词数: 189
+# 解析异常: 0
+
+艾凯	ai kai	173
+安双	an shuang	106
+白玉佳	bai yu jia	105
+保安	bao an	153
+柴东海	chai dong hai	22
+陈妍	chen yan	20
+迟松风	chi song feng	101
+崔程	cui cheng	95
+崔健	cui jian	94
+戴博文	dai bo wen	93
+狄鹤鹏	di he peng	131
+刁翎	diao ling	157
+董海博	dong hai bo	92
+杜玉	du yu	120
+鄂壮壮	e zhuang zhuang	89
+樊本满	fan ben man	164
+樊智文	fan zhi wen	165
+方慧娟	fang hui juan	91
+冯海明	feng hai ming	130
+高海楠	gao hai nan	170
+高宏利	gao hong li	171
+高记	gao ji	96
+高金翠	gao jin cui	43
+高金娥	gao jin e	44
+高雨	gao yu	90
+高玉娟	gao yu juan	88
+顾正平	gu zheng ping	135
+韩光	han guang	168
+郝心	hao xin	167
+赫英男	he ying nan	124
+建堂	jian tang	155
+蒋宇鹏	jiang yu peng	102
+解莹智	jie ying zhi	86
+金凤云	jin feng yun	17
+金鑫	jin xin	16
+康明明	kang ming ming	85
+冷哲新	leng zhe xin	104
+李春孝	li chun xiao	83
+李镝铓	li di mang	80
+李殿冒	li dian mao	72
+李海龙	li hai long	142
+李海威	li hai wei	141
+李红军	li hong jun	23
+李佳霖	li jia lin	108
+李君宁	li jun ning	24
+李琳娜	li lin na	133
+李世龙	li shi long	82
+李新龙	li xin long	81
+李易峰	li yi feng	68
+栗银伟	li yin wei	79
+李永斌	li yong bin	162
+栗增财	li zeng cai	78
+林口	lin kou	156
+林永	lin yong	139
+刘长印	liu chang yin	77
+刘大伟	liu da wei	143
+刘贵庭	liu gui ting	125
+刘海彬	liu hai bin	189
+刘海波	liu hai bo	152
+刘海风	liu hai feng	147
+刘海阔	liu hai kuo	148
+刘海亮	liu hai liang	188
+刘海涛	liu hai tao	149
+刘海岩	liu hai yan	126
+刘海洋	liu hai yang	151
+刘海英	liu hai ying	146
+刘海洲	liu hai zhou	150
+刘洪宇	liu hong yu	36
+刘会臣	liu hui chen	48
+刘会福	liu hui fu	49
+刘会军	liu hui jun	47
+刘会林	liu hui lin	46
+刘会武	liu hui wu	45
+刘佳明	liu jia ming	183
+刘静	liu jing	50
+刘丽	liu li	54
+刘立言	liu li yan	76
+柳亮	liu liang	1
+刘明明	liu ming ming	145
+刘平	liu ping	52
+刘伟	liu wei	144
+刘翔宇	liu xiang yu	129
+刘新雷	liu xin lei	75
+刘燕	liu yan	51
+刘英	liu ying	53
+刘哲良	liu zhe liang	74
+马骏	ma jun	123
+马骏龙	ma jun long	114
+梅琳	mei lin	103
+梅占文	mei zhan wen	67
+莫记超	mo ji chao	18
+牟经纬	mou jing wei	181
+牡丹江	mu dan jiang	154
+潘月琳	pan yue lin	134
+庞明亮	pang ming liang	66
+裴蕾	pei lei	172
+朴晓丹	pu xiao dan	121
+齐国超	qi guo chao	160
+齐文汉	qi wen han	161
+齐文娟	qi wen juan	158
+齐欣欣	qi xin xin	159
+钱昕	qian xin	65
+曲天慧	qu tian hui	21
+邵明强	shao ming qiang	99
+邵润强	shao run qiang	100
+沈晓岑	shen xiao cen	111
+宋鹏飞	song peng fei	64
+隋记鹏	sui ji peng	63
+孙长霞	sun chang xia	25
+孙佳	sun jia	175
+孙硕	sun shuo	137
+孙晓楠	sun xiao nan	62
+唐吾男	tang wu nan	122
+田震	tian zhen	61
+王博	wang bo	15
+王超	wang chao	11
+王东	wang dong	13
+王冬馨	wang dong xin	119
+王凤磊	wang feng lei	128
+王凤宇	wang feng yu	127
+王刚	wang gang	12
+王海	wang hai	14
+王惠南	wang hui nan	138
+王铭伟	wang ming wei	10
+王清	wang qing	19
+王睿	wang rui	69
+王瑞奇	wang rui qi	97
+王雨	wang yu	186
+王宇	wang yu	187
+吴昊	wu hao	163
+吴启彬	wu qi bin	140
+吴忠贤	wu zhong xian	60
+吴紫微	wu zi wei	9
+肖宏	xiao hong	8
+谢林	xie lin	178
+谢云	xie yun	177
+谢云鹏	xie yun peng	176
+徐健	xu jian	98
+徐明远	xu ming yuan	118
+徐爽	xu shuang	136
+徐翔戊	xu xiang wu	7
+玄龙	xuan long	174
+闫得志	yan de zhi	29
+闫永庆	yan yong qing	185
+闫玉慧	yan yu hui	28
+杨明	yang ming	59
+姚大风	yao da feng	56
+姚金库	yao jin ku	55
+姚斯文	yao si wen	57
+姚文	yao wen	58
+衣宏岩	yi hong yan	166
+游旋	you xuan	6
+尤洋	you yang	180
+于百禾	yu bai he	182
+于淼	yu miao	184
+于强	yu qiang	107
+于洋	yu yang	42
+云宇	yun yu	5
+扎西顿珠	zha xi dun zhu	70
+战喜超	zhan xi chao	117
+战喜明	zhan xi ming	116
+张博	zhang bo	41
+张春生	zhang chun sheng	40
+张达磐	zhang da pan	132
+张殿菲	zhang dian fei	71
+张鸿莹	zhang hong ying	112
+张慧影	zhang hui ying	26
+张继承	zhang ji cheng	27
+张靖华	zhang jing hua	110
+张晶晶	zhang jing jing	39
+张磊	zhang lei	38
+张美华	zhang mei hua	109
+张鹏	zhang peng	37
+张庭	zhang ting	87
+张永军	zhang yong jun	113
+张哲	zhang zhe	73
+张正心	zhang zheng xin	179
+赵昆	zhao kun	35
+赵文娟	zhao wen juan	4
+郑春燕	zheng chun yan	34
+周致鑫	zhou zhi xin	33
+朱成玉	zhu cheng yu	84
+朱琳	zhu lin	32
+朱伟东	zhu wei dong	169
+朱旭	zhu xu	3
+朱莹莹	zhu ying ying	31
+朱月	zhu yue	2
+朱镇伟	zhu zhen wei	115
+祖红	zu hong	30

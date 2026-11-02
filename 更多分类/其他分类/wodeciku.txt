@@ -1,0 +1,110 @@
+# 词库名称: wodeciku
+# 词库分类: 其他
+# 词库描述: y
+# 词条样例: 机关事务管理局为四川地震灾区捐款名单、蔡锦贤张子渊、梁华坚李锦洪、谢小耀戴巧兰、叶玉宾何勇
+# 解析词数: 103
+# 解析异常: 0
+
+蔡锦贤张子渊	cai jin xian zhang zi yuan	100
+蔡启思黄小勇	cai qi si huang xiao yong	80
+曾东燕张枝	ceng dong yan zhang zhi	97
+曾裕文梁炽根	ceng yu wen liang chi gen	3
+柴桂香伍启康	chai gui xiang wu qi kang	68
+陈丰年罗沃文	chen feng nian luo wo wen	65
+陈强东程凤雪	chen qiang dong cheng feng xue	43
+陈荣丽李照容	chen rong li li zhao rong	15
+陈希严东明	chen xi yan dong ming	63
+程伟明韦艳香	cheng wei ming wei yan xiang	96
+邓锦荣欧进茂	deng jin rong ou jin mao	64
+费以兵熊声高	fei yi bing xiong sheng gao	77
+冯荣花陈明	feng rong hua chen ming	98
+甘长娣钟妹孙	gan chang di zhong mei sun	6
+郭满球邹辉玉	guo man qiu zou hui yu	8
+合计元	he ji yuan	1
+何云王世刚	he yun wang shi gang	94
+候亚嫚曹震	hou ya man cao zhen	83
+胡飞卢绮凤	hu fei lu qi feng	45
+华成军周义福	hua cheng jun zhou yi fu	62
+黄发娇陈龙梅	huang fa jiao chen long mei	21
+黄惠清陈奎元	huang hui qing chen kui yuan	37
+黄兰周长球	huang lan zhou chang qiu	79
+黄卫娟梁汉全	huang wei juan liang han quan	4
+黄晓先戚兰茂	huang xiao xian qi lan mao	78
+黄艳芬杨晓玲	huang yan fen yang xiao ling	35
+黄永佳梁朝祯	huang yong jia liang chao zhen	55
+黄志生武鸣安	huang zhi sheng wu ming an	101
+机关事务管理局为四川地震灾区捐款名单	ji guan shi wu guan li ju wei si chuan di zhen zai qu juan kuan ming dan	103
+蒋其良李银春	jiang qi liang li yin chun	46
+局退休养干部职工	ju tui xiu yang gan bu zhi gong	9
+邝丝仙罗秀全	kuang si xian luo xiu quan	20
+蓝青张瑞荣	lan qing zhang rui rong	87
+雷志江詹四妹	lei zhi jiang zhan si mei	14
+李海燕韦庆武	li hai yan wei qing wu	23
+李建生吴朝荣	li jian sheng wu zhao rong	28
+李鹏程吴传庆	li peng cheng wu chuan qing	93
+李永梅陈宝玲	li yong mei chen bao ling	18
+梁炳超胡少彬	liang bing chao hu shao bin	75
+梁凤兰黄纯梅	liang feng lan huang chun mei	29
+梁海明梁新怡	liang hai ming liang xin yi	56
+梁华坚李锦洪	liang hua jian li jin hong	91
+梁梦欣谢家梅	liang meng xin xie jia mei	31
+梁妙卿叶兰	liang miao qing ye lan	22
+梁伟洪李军	liang wei hong li jun	67
+梁友华闫小勇	liang you hua yan xiao yong	76
+林振英潮芳	lin zhen ying chao fang	11
+卢凤群何英	lu feng qun he ying	33
+骆妃桃詹银英	luo fei tao zhan yin ying	2
+罗志军彭兴平	luo zhi jun peng xing ping	52
+麦群英赵秀容	mai qun ying zhao xiu rong	32
+毛秀红彭静	mao xiu hong peng jing	36
+年惠峰无署名	nian hui feng wu shu ming	10
+牛秀环刘建文	niu xiu huan liu jian wen	26
+潘卫忠周德春	pan wei zhong zhou de chun	48
+彭惠元张少辉	peng hui yuan zhang shao hui	66
+彭月旺余洁玲	peng yue wang yu jie ling	12
+阮良宝阳小满	ruan liang bao yang xiao man	71
+谭圣国周嫦好	tan sheng guo zhou chang hao	13
+王安全翟磊	wang an quan zhai lei	90
+王栋凌浩	wang dong ling hao	84
+王伟帆张平丽	wang wei fan zhang ping li	40
+韦以权刘风华	wei yi quan liu feng hua	95
+吴成乐黄炜	wu cheng le huang wei	74
+伍凤兰杨妙金	wu feng lan yang miao jin	34
+吴建明陈启安	wu jian ming chen qi an	49
+吴建新黄海宁	wu jian xin huang hai ning	50
+吴锦钊杨玉元	wu jin zhao yang yu yuan	51
+吴少华麦志军	wu shao hua mai zhi jun	69
+吴小英李敏娜	wu xiao ying li min na	7
+夏海英谢党恩	xia hai ying xie dang en	38
+夏司文冯树勇	xia si wen feng shu yong	92
+冼容根梁文芳	xian rong gen liang wen fang	5
+向锋程凤爱	xiang feng cheng feng ai	42
+谢小耀戴巧兰	xie xiao yao dai qiao lan	88
+姓名金额元姓名金额元	xing ming jin e yuan xing ming jin e yuan	102
+熊招德庞文波	xiong zhao de pang wen bo	61
+杨嫦娥麦爱芬	yang chang e mai ai fen	19
+杨帆陈丽红	yang fan chen li hong	17
+杨凌吴玉珍	yang ling wu yu zhen	16
+杨明敏谭逢信	yang ming min tan feng xin	82
+杨献辉吴世伟	yang xian hui wu shi wei	27
+叶冠理张惠英	ye guan li zhang hui ying	44
+叶玲琴贺永福	ye ling qin he yong fu	24
+叶玉宾何勇	ye yu bin he yong	86
+易群富劳学明	yi qun fu lao xue ming	39
+庾宝安唐爱群	yu bao an tang ai qun	58
+张财锋张汉明	zhang cai feng zhang han ming	72
+张立刘莲凤	zhang li liu lian feng	30
+张平朱伟其	zhang ping zhu wei qi	54
+张奇峰张浚深	zhang qi feng zhang jun shen	53
+张卫东何伟健	zhang wei dong he wei jian	70
+张文山欧阳锦祥	zhang wen shan ou yang jin xiang	73
+张新明卓国昌	zhang xin ming zhuo guo chang	59
+张友明李祥	zhang you ming li xiang	57
+张志敏刘美锋	zhang zhi min liu mei feng	47
+赵宝良朱变芳	zhao bao liang zhu bian fang	41
+郑华森张志豪	zheng hua sen zhang zhi hao	81
+郑有勇谭光春	zheng you yong tan guang chun	89
+钟少红刘珍祥	zhong shao hong liu zhen xiang	99
+钟霞陈金桥	zhong xia chen jin qiao	85
+周建强麦耀辉	zhou jian qiang mai yao hui	60
+朱令赵桂明	zhu ling zhao gui ming	25

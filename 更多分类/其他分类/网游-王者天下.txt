@@ -1,0 +1,102 @@
+# 词库名称: 网游-王者天下
+# 词库分类: 其它
+# 词库描述: 更多《网游-王者天下》信息请浏览 http://xin.766.com/
+# 词条样例: 步兵系、查看、反击、反击秘籍、放弃、辅助系
+# 解析词数: 95
+# 解析异常: 0
+
+步兵系	bu bing xi	95
+步将	bu jiang	94
+查看	cha kan	93
+嘲讽	chao feng	92
+嘲讽秘籍	chao feng mi ji	91
+乘风	cheng feng	90
+乘风秘籍	cheng feng mi ji	89
+摧毁	cui hui	88
+大喝	da he	87
+大喝秘籍	da he mi ji	86
+多重	duo chong	85
+多重秘籍	duo chong mi ji	84
+反击	fan ji	83
+反击秘籍	fan ji mi ji	82
+放弃	fang qi	81
+辅助系	fu zhu xi	80
+甘露	gan lu	79
+甘露秘籍	gan lu mi ji	78
+格挡	ge dang	77
+格挡秘籍	ge dang mi ji	76
+弓兵系	gong bing xi	75
+弓将	gong jiang	74
+鼓舞	gu wu	73
+鼓舞秘籍	gu wu mi ji	72
+横扫	heng sao	71
+横扫秘籍	heng sao mi ji	70
+虎符	hu fu	68
+湖泊	hu po	69
+火矢	huo shi	67
+火矢秘籍	huo shi mi ji	66
+急行	ji xing	65
+急行秘籍	ji xing mi ji	64
+坚韧	jian ren	63
+坚韧秘籍	jian ren mi ji	62
+坚守	jian shou	61
+坚守秘籍	jian shou mi ji	60
+践踏	jian ta	59
+践踏秘籍	jian ta mi ji	58
+箭雨	jian yu	57
+箭雨秘籍	jian yu mi ji	56
+江湖方士	jiang hu fang shi	55
+铠甲	kai jia	1
+矿山	kuang shan	54
+雷暴	lei bao	53
+雷暴秘籍	lei bao mi ji	52
+立盾	li dun	51
+立盾秘籍	li dun mi ji	50
+连弩	lian nu	49
+连弩秘籍	lian nu mi ji	48
+灵敏	ling min	47
+灵敏秘籍	ling min mi ji	46
+流寇	liu kou	45
+乱舞	luan wu	44
+乱舞秘籍	luan wu mi ji	43
+掠夺	lue duo	42
+猛攻	meng gong	41
+猛攻秘籍	meng gong mi ji	40
+瞄准	miao zhun	39
+瞄准秘籍	miao zhun mi ji	38
+怒吼	nu hou	37
+怒吼秘籍	nu hou mi ji	36
+派遣	pai qian	35
+叛军	pan jun	34
+平原	ping yuan	33
+破胆	po dan	32
+破胆秘籍	po dan mi ji	31
+骑兵系	qi bing xi	30
+骑将	qi jiang	29
+枪兵系	qiang bing xi	28
+枪将	qiang jiang	27
+枪阵	qiang zhen	26
+枪阵秘籍	qiang zhen mi ji	25
+全将	quan jiang	24
+森林	sen lin	23
+山岭	shan ling	22
+神骏	shen jun	21
+神骏秘籍	shen jun mi ji	20
+神秘商人	shen mi shang ren	19
+市井隐士	shi jing yin shi	18
+收藏	shou cang	17
+探索	tan suo	16
+铁匠	tie jiang	15
+头盔	tou kui	14
+武器	wu qi	13
+宣战	xuan zhan	12
+寻访	xun fang	11
+英勇	ying yong	10
+英勇秘籍	ying yong mi ji	9
+营寨	ying zhai	8
+占领	zhan ling	7
+侦察	zhen cha	5
+侦查	zhen cha	6
+阵法	zhen fa	4
+珠宝商	zhu bao shang	3
+坐骑	zuo qi	2

@@ -1,0 +1,68 @@
+# 词库名称: 重庆交通大学05地质工程
+# 词库分类: 其它
+# 词库描述: 重庆交通大学05级地质工程专业的人名
+# 词条样例: 朱大体、韩崇蛟、黄荀、孙超、李彦鹏、胡汉才
+# 解析词数: 61
+# 解析异常: 0
+
+陈林	chen lin	28
+陈卫	chen wei	37
+陈兴彪	chen xing biao	4
+程锋	cheng feng	1
+党玮	dang wei	35
+邓富扬	deng fu yang	51
+邓鑫	deng xin	52
+董章雨	dong zhang yu	11
+范康	fan kang	45
+郭奇	guo qi	42
+韩崇蛟	han chong jiao	60
+何晓英	he xiao ying	33
+胡汉才	hu han cai	54
+黄孝军	huang xiao jun	31
+黄荀	huang xun	46
+靖丙强	jing bing qiang	3
+李俊杰	li jun jie	26
+李书程	li shu cheng	6
+李彦鹏	li yan peng	59
+李勇	li yong	32
+李元春	li yuan chun	25
+李泽发	li ze fa	7
+刘红辉	liu hong hui	50
+刘虎队	liu hu dui	17
+刘建桥	liu jian qiao	23
+刘苹	liu ping	10
+刘太训	liu tai xun	27
+刘伟	liu wei	55
+刘宇罡	liu yu gang	24
+刘泽波	liu ze bo	56
+马德君	ma de jun	18
+毛玲玲	mao ling ling	34
+牛闻捷	niu wen jie	30
+彭冲	peng chong	49
+任倩倩	ren qian qian	36
+沈昌军	shen chang jun	21
+申敬一	shen jing yi	8
+施有俊	shi you jun	2
+宋超霖	song chao lin	48
+苏承金	su cheng jin	15
+苏开朗	su kai lang	14
+苏兴礼	su xing li	5
+孙超	sun chao	57
+唐辉	tang hui	22
+王大春	wang da chun	13
+汪金才	wang jin cai	40
+王宁波	wang ning bo	41
+王森	wang sen	29
+王晓理	wang xiao li	16
+温辉波	wen hui bo	20
+向芃坤	xiang peng kun	43
+熊锐	xiong rui	19
+熊文亮	xiong wen liang	39
+许邹	xu zou	9
+杨盛	yang sheng	44
+易飞	yi fei	58
+袁诚	yuan cheng	38
+周峻亦	zhou jun yi	47
+周杨	zhou yang	53
+朱传斌	zhu chuan bin	12
+朱大体	zhu da ti	61

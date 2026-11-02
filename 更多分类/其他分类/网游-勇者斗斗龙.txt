@@ -1,0 +1,194 @@
+# 词库名称: 网游-勇者斗斗龙
+# 词库分类: 其它
+# 词库描述: 《勇者斗斗龙》是一款特色鲜明的国产网游大作，游戏采用网游数码独创的“粒子碰撞编辑平台”和DirectX技术制作的引擎，以3D引擎制作2D画面，画面表现更为细腻，战斗感更为逼真，爽快。 更多《勇者斗斗龙》信息请浏览 http://xin.766.com/
+# 词条样例: 魔剑士、狂战士、机械师、主教、生命偷取、寂静之域
+# 解析词数: 187
+# 解析异常: 0
+
+暴风护盾	bao feng hu dun	147
+暴风雪	bao feng xue	157
+爆裂弹	bao lie dan	89
+爆破	bao po	129
+豹之速度	bao zhi su du	79
+被动技能	bei dong ji neng	162
+冰结之心	bing jie zhi xin	11
+冰棱护甲	bing leng hu jia	47
+冰原	bing yuan	36
+不眠之息	bu mian zhi xi	12
+嘲讽	chao feng	49
+沉默射击	chen mo she ji	86
+沉默术	chen mo shu	177
+沉睡之沙	chen shui zhi sha	28
+迟缓射击	chi huan she ji	112
+重生	chong sheng	31
+大地护盾	da di hu dun	146
+大地之爪	da di zhi zhao	43
+大裂解术	da lie jie shu	34
+单手武器精通	dan shou wu qi jing tong	55
+地震术	di zhen shu	155
+定点射击	ding dian she ji	84
+毒雾喷射	du wu pen she	137
+盾牌精通	dun pai jing tong	54
+多重射击	duo chong she ji	95
+法力反噬傀儡	fa li fan shi kui lei	124
+法力燃烧	fa li ran shao	68
+法术	fa shu	179
+风化冲击	feng hua chong ji	93
+风之核心	feng zhi he xin	133
+复活术	fu huo shu	18
+复原术	fu yuan shu	9
+钢刺傀儡	gang ci kui lei	128
+钢铁祷言	gang tie dao yan	58
+钢铁守护	gang tie shou hu	48
+格挡	ge dang	44
+格罗姆之怒	ge luo mu zhi nu	151
+格罗姆之爪	ge luo mu zhi zhao	142
+光之庇护	guang zhi bi hu	57
+海妖女之歌	hai yao nv zhi ge	27
+寒冰护盾	han bing hu dun	145
+寒冰箭	han bing jian	163
+横扫千军	heng sao qian jun	105
+护卫	hu wei	52
+狐之狡诈	hu zhi jiao zha	78
+虎之力量	hu zhi li liang	81
+混乱术	hun luan shu	167
+火球术	huo qiu shu	164
+火山	huo shan	37
+火焰风暴	huo yan feng bao	158
+火焰喷射	huo yan pen she	139
+火之核心	huo zhi he xin	135
+寂静之域	ji jing zhi yu	169
+集束射击	ji shu she ji	83
+机械师	ji xie shi	184
+加速术	jia su shu	67
+解除封锁傀儡	jie chu feng suo kui lei	120
+荆棘傀儡	jing ji kui lei	126
+精密机械	jing mi ji xie	127
+静心术	jing xin shu	22
+精准射击	jing zhun she ji	111
+巨熊形态	ju xiong xing tai	102
+恐怖哀嚎	kong bu ai hao	170
+空间转移	kong jian zhuan yi	38
+恐惧射击	kong ju she ji	85
+恐惧术	kong ju shu	178
+控制连锁傀儡	kong zhi lian suo kui lei	125
+枯竭冲击	ku jie chong ji	94
+狂野射击	kuang ye she ji	118
+狂野之怒	kuang ye zhi nu	109
+狂战士	kuang zhan shi	186
+连环爆破	lian huan bao po	119
+连环闪电	lian huan shan dian	156
+连续反季	lian xu fan ji	53
+猎豹形态	lie bao xing tai	101
+烈焰护盾	lie yan hu dun	150
+烈焰连环斩	lie yan lian huan zhan	41
+灵魂保护	ling hun bao hu	3
+灵魂抽取	ling hun chou qu	33
+灵魂连接	ling hun lian jie	171
+灵魂引导	ling hun yin dao	32
+落石术	luo shi shu	159
+美杜沙之凝视	mei du sha zhi ning shi	26
+猛虎形态	meng hu xing tai	103
+瞄准射击	miao zhun she ji	82
+魔导炮专精	mo dao pao zhuan jing	87
+魔法崩解	mo fa beng jie	172
+魔剑士	mo jian shi	187
+魔力转移	mo li zhuan yi	15
+魔蚀冲击	mo shi chong ji	91
+炮术士	pao shu shi	185
+破甲射击	po jia she ji	115
+驱散封锁傀儡	qu san feng suo kui lei	121
+痊愈术	quan yu shu	10
+群体豹之速度	qun ti bao zhi su du	70
+群体毒雾喷射	qun ti du wu pen she	130
+群体法力燃烧	qun ti fa li ran shao	65
+群体复原术	qun ti fu yuan shu	2
+群体狐之狡诈	qun ti hu zhi jiao zha	72
+群体虎之力量	qun ti hu zhi li liang	75
+群体火焰喷射	qun ti huo yan pen she	132
+群体静心术	qun ti jing xin shu	16
+群体痊愈术	qun ti quan yu shu	1
+群体酸液喷射	qun ti suan ye pen she	131
+群体枭之睿智	qun ti xiao zhi rui zhi	71
+群体熊之坚韧	qun ti xiong zhi jian ren	74
+群体移除诅咒	qun ti yi chu zu zhou	7
+群体再生术	qun ti zai sheng shu	14
+群体治疗术	qun ti zhi liao shu	21
+熔岩护甲	rong yan hu jia	46
+肉体撕裂	rou ti si lie	100
+弱智射击	ruo zhi she ji	114
+沙罗曼之怒	sha luo man zhi nu	154
+沙罗曼之刃	sha luo man zhi ren	144
+闪电束	shan dian shu	160
+伤害反转陷阱	shang hai fan zhuan xian jing	122
+神圣护盾	shen sheng hu dun	61
+神圣制裁	shen sheng zhi cai	4
+神佑	shen you	62
+圣盾	sheng dun	45
+圣光冲击	sheng guang chong ji	23
+圣光祷言	sheng guang dao yan	73
+圣疗	sheng liao	50
+圣灵祈祷	sheng ling qi dao	63
+生命怒吼	sheng ming nu hou	98
+生命偷取	sheng ming tou qu	173
+圣言使	sheng yan shi	183
+圣言术	sheng yan shu	69
+石化术	shi hua shu	166
+石碎之壁	shi sui zhi bi	13
+兽王怒吼	shou wang nu hou	96
+衰老冲击	shuai lao chong ji	90
+衰弱射击	shuai ruo she ji	116
+霜寒刺杀	shuang han ci sha	40
+双手武器精通	shuang shou wu qi jing tong	108
+睡眠术	shui mian shu	168
+水之核心	shui zhi he xin	136
+顺势斩	shun shi zhan	107
+酸液喷射	suan ye pen she	138
+碎裂弹	sui lie dan	88
+替身	ti shen	29
+挑衅	tiao xin	51
+突刺	tu ci	106
+土之核心	tu zhi he xin	134
+吞噬术	tun shi shu	175
+王者祝福	wang zhe zhu fu	66
+温蒂妮之箭	wen di ni zhi jian	141
+温蒂妮之息	wen di ni zhi xi	153
+希鲁芙之刺	xi lu fu zhi ci	143
+希鲁芙之息	xi lu fu zhi xi	152
+吸能冲击	xi neng chong ji	92
+牺牲	xi sheng	6
+吸血鬼之触	xi xue gui zhi chu	165
+贤者祝福	xian zhe zhu fu	64
+消融术	xiao rong shu	176
+枭之睿智	xiao zhi rui zhi	77
+心灵屏障	xin ling ping zhang	60
+信仰羽翼	xin yang yu yi	8
+熊之坚韧	xiong zhi jian ren	80
+蓄势攻击	xu shi gong ji	39
+旋风斩	xuan feng zhan	42
+血肉吞噬	xue rou tun shi	99
+言灵之力	yan ling zhi li	19
+阳炎	yang yan	110
+移除诅咒	yi chu zu zhou	17
+医疗光辉	yi liao guang hui	5
+英勇之势	ying yong zhi shi	20
+愈合	yu he	30
+愈合祷言	yu he dao yan	59
+远程武器精通	yuan cheng wu qi jing tong	117
+元素护盾	yuan su hu dun	149
+元素悸动	yuan su ji dong	161
+元素使	yuan su shi	182
+元素掌控	yuan su zhang kong	148
+再生术	zai sheng shu	24
+战斗怒吼	zhan dou nu hou	97
+斩杀	zhan sha	104
+震荡射击	zhen dang she ji	113
+制裁祷言	zhi cai dao yan	56
+治疗反转陷阱	zhi liao fan zhuan xian jing	123
+治疗术	zhi liao shu	25
+咒能掌控	zhou neng zhang kong	35
+咒术士	zhou shu shi	180
+主动技能	zhu dong ji neng	140
+祝福术	zhu fu shu	76
+主教	zhu jiao	181
+诅咒术	zu zhou shu	174

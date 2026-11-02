@@ -1,0 +1,76 @@
+# 词库名称: 航空摄影测量遥感
+# 词库分类: 其他
+# 词库描述: 空域批准协调、测绘等。
+# 词条样例: 武指航管处、昆指航管科、天河机场、菜坝机场、应山机场
+# 解析词数: 69
+# 解析异常: 0
+
+安检	an jian	40
+曝光速度优先	bao guang su du you xian	28
+曝光值	bao guang zhi	25
+保山机场	bao shan ji chang	44
+北进	bei jin	34
+布点	bu dian	5
+补飞	bu fei	33
+菜坝机场	cai ba ji chang	57
+测区	ce qu	31
+成空航管处	cheng kong hang guan chu	64
+重叠度	chong die du	19
+刺点	ci dian	4
+大托铺	da tuo pu	65
+东进	dong jin	37
+管调	guan tiao	67
+光化机场	guang hua ji chang	45
+广空航管处	guang kong hang guan chu	63
+光圈优先	guang quan you xian	29
+海拉瓦	hai la wa	23
+海压高	hai ya gao	1
+航高	hang gao	39
+航间距	hang jian ju	30
+航汽	hang qi	18
+航摄仪	hang she yi	12
+航向重叠	hang xiang chong die	9
+黄花机场	huang hua ji chang	58
+近台	jin tai	14
+柯达胶卷	ke da jiao juan	24
+空军处	kong jun chu	60
+昆指航管科	kun zhi hang guan ke	61
+潞西机场	lu xi ji chang	43
+罗定机场	luo ding ji chang	50
+滤光因子	lv guang yin zi	27
+盲降	mang jiang	16
+芒市机场	mang shi ji chang	42
+美兰机场	mei lan ji chang	49
+绵阳机场	mian yang ji chang	46
+南进	nan jin	36
+内业	nei ye	7
+判图	pan tu	2
+旁向重叠	pang xiang chong die	8
+倾角	qing jiao	10
+青山机场	qing shan ji chang	56
+区调	qu tiao	68
+三锐	san rui	13
+沙市机场	sha shi ji chang	54
+摄区	she qu	32
+天河机场	tian he ji chang	59
+调绘	tiao hui	3
+调机	tiao ji	17
+外业	wai ye	6
+温江机场	wen jiang ji chang	48
+文山机场	wen shan ji chang	41
+巫家坝机场	wu jia ba ji chang	55
+武指航管处	wu zhi hang guan chu	62
+西进	xi jin	35
+像幅	xiang fu	22
+像主点	xiang zhu dian	21
+猇亭机场	xiao ting ji chang	51
+新津机场	xin jin ji chang	47
+许家坪机场	xu jia ping ji chang	52
+旋偏角	xuan pian jiao	11
+应山机场	ying shan ji chang	53
+远台	yuan tai	15
+云量	yun liang	38
+站调	zhan tiao	69
+主点	zhu dian	20
+逐点曝光	zhu dian bao guang	26
+总调	zong tiao	66

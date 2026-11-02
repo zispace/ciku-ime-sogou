@@ -1,0 +1,78 @@
+# 词库名称: 南京话
+# 词库分类: 其他
+# 词库描述: 一般般南京话
+# 词条样例: 茅斯、小儿阔、眺子、癞大古子
+# 解析词数: 71
+# 解析异常: 0
+
+阿行啊	a xing a	70
+挨地嘛	ai di ma	1
+哎油	ai you	40
+包卢	bao lu	56
+搓簸	cuo bo	50
+大乱	da luan	4
+东升	dong sheng	28
+抖吊	dou diao	31
+恩正	en zheng	38
+二胡卵子	er hu luan zi	44
+二胰子	er yi zi	6
+烦不了	fan bu liao	43
+犯嫌	fan xian	69
+干么斯啊	gan me si a	71
+孤苏	gu su	24
+刮刮	gua gua	7
+乖乖隆地冬	guai guai long di dong	27
+鬼转经	gui zhuan jing	16
+喝混沌	he hun dun	2
+喝七麻乌地	he qi ma wu di	64
+喝人拔辣地	he ren ba la di	66
+河歪	he wai	15
+胡里八涂	hu li ba tu	60
+活比丑	huo bi chou	42
+活丑	huo chou	19
+活闹鬼	huo nao gui	47
+夹生	jia sheng	25
+靠实地哎	kao shi di ai	5
+磕基头	ke ji tou	52
+癞大古子	lai da gu zi	54
+来丝	lai si	21
+老巴子	lao ba zi	23
+老瓜子	lao gua zi	49
+茅斯	mao si	53
+么的	me de	61
+孟非	meng fei	29
+木里十故	mu li shi gu	10
+哪块	na kuai	58
+拿桥	na qiao	9
+你想花我	ni xiang hua wo	13
+盘东	pan dong	35
+盘膝	pan xi	36
+秦淮医院上三楼有病你找刘教授	qin huai yi yuan shang san lou you bing ni zhao liu jiao shou	34
+人五人六	ren wu ren liu	12
+搔包	sao bao	8
+韶得一比	shao de yi bi	39
+神过到唠	shen guo dao lao	14
+湿哒	shi da	37
+刷括	shua kuo	22
+甩子	shuai zi	45
+耸样	song yang	41
+算活拉倒	suan huo la dao	17
+随家仓	sui jia cang	30
+胎器	tai qi	63
+眺子	tiao zi	55
+笤走	tiao zou	51
+脱鼻龙	tuo bi long	48
+窝赖	wo lai	67
+乌七麻喝地	wu qi ma he di	65
+小儿阔	xiao er kuo	62
+小杆子	xiao gan zi	33
+小乱	xiao luan	3
+小炮子	xiao pao zi	26
+兴得一头夥子	xing de yi tou huo zi	18
+一得儿	yi de er	59
+癔怪拔辣地	yi guai ba la di	68
+一米多高	yi mi duo gao	46
+喳吧螺丝	zha ba luo si	11
+瘴乌	zhang wu	20
+正二八经	zheng er ba jing	32
+作死	zuo si	57

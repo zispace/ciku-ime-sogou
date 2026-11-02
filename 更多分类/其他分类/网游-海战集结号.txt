@@ -1,0 +1,180 @@
+# 词库名称: 网游-海战集结号
+# 词库分类: 其它
+# 词库描述: 《海战集结号》是一款幻想风格3D海战类第三人称射击游戏。 更多《海战集结号》信息请浏览 http://xin.766.com/
+# 词条样例: 刺刀SS、瞭望员、刺刀DD、艾芳瑟琳、白旗
+# 解析词数: 173
+# 解析异常: 0
+
+阿拉斯加级巡洋舰	a la si jia ji xun yang jian	172
+艾芳瑟琳	ai fang se lin	171
+奥利比	ao li bi	170
+霸王	ba wang	169
+白旗	bai qi	168
+北风之神	bei feng zhi shen	167
+北卡罗来纳级战列舰	bei ka luo lai na ji zhan lie jian	166
+俾斯麦级战列舰	bi si mai ji zhan lie jian	65530
+重生药水	chong sheng yao shui	65535
+初始技能	chu shi ji neng	164
+初始属性	chu shi shu xing	163
+穿甲	chuan jia	162
+传说级船长	chuan shuo ji chuan zhang	161
+船长	chuan zhang	160
+吹雪级	chui xue ji	159
+刺刀	ci dao	157
+磁铁	ci tie	158
+粗制刺刀	cu zhi ci dao	155
+粗制飞鸟	cu zhi fei niao	153
+粗制风暴	cu zhi feng bao	152
+粗制钢雨	cu zhi gang yu	150
+粗制毁灭	cu zhi hui mie	149
+粗制火龙	cu zhi huo long	148
+粗制剑鱼	cu zhi jian yu	147
+粗制金刚	cu zhi jin gang	145
+粗制巨浪	cu zhi ju lang	144
+粗制猎豹	cu zhi lie bao	142
+粗制灭天	cu zhi mie tian	141
+粗制卫士	cu zhi wei shi	140
+粗制漩涡	cu zhi xuan wo	136
+粗制银狼	cu zhi yin lang	139
+粗制勇士	cu zhi yong shi	138
+粗制战神	cu zhi zhan shen	137
+淬火	cui huo	134
+大副	da fu	133
+大和级战列舰	da he ji zhan lie jian	132
+大炮	da pao	131
+弹药箱	dan yao xiang	130
+导弹	dao dan	129
+吨位	dun wei	128
+二副	er fu	127
+发射间隔	fa she jian ge	126
+菲艾斯	fei ai si	125
+飞鸟	fei niao	124
+费雪	fei xue	123
+风暴	feng bao	122
+风之子	feng zhi zi	121
+复仇	fu chou	118
+弗莱切驱逐舰	fu lai qie qu zhu jian	119
+扶桑级战列舰	fu sang ji zhan lie jian	120
+钢盔	gang kui	117
+钢雨	gang yu	116
+高级船长	gao ji chuan zhang	115
+隔水	ge shui	114
+购买方式	gou mai fang shi	113
+孤胆英雄	gu dan ying xiong	112
+管数	guan shu	111
+海神	hai shen	110
+胡德号战列巡洋舰	hu de hao zhan lie xun yang jian	108
+护甲	hu jia	107
+换挡速度	huan dang su du	106
+毁灭	hui mie	105
+毁天灭地	hui tian mie di	104
+火龙	huo long	103
+技能名	ji neng ming	99
+机器人	ji qi ren	102
+集中	ji zhong	101
+集中火力	ji zhong huo li	100
+加速装置	jia su zhuang zhi	98
+舰炮	jian pao	96
+舰炮武器	jian pao wu qi	95
+健一	jian yi	97
+剑鱼	jian yu	94
+金币	jin bi	93
+金刚	jin gang	92
+金刚级战列巡洋舰	jin gang ji zhan lie xun yang jian	91
+精度	jing du	90
+飓风	ju feng	65527
+狙击	ju ji	89
+巨浪	ju lang	88
+苦工	ku gong	87
+快速填装器	kuai su tian zhuang qi	86
+狂热	kuang re	85
+狂战士	kuang zhan shi	84
+老头	lao tou	83
+雷公	lei gong	82
+雷神之锤	lei shen zhi chui	81
+类型	lei xing	80
+力量	li liang	79
+瞭望员	liao wang yuan	165
+猎豹	lie bao	77
+烈焰	lie yan	78
+邻家女孩	lin jia nv hai	76
+领航官	ling hang guan	74
+灵敏	ling min	75
+轮机官	lun ji guan	73
+蒙大拿级战列舰	meng da na ji zhan lie jian	72
+迷魂弹	mi hun dan	71
+灭天	mie tian	70
+敏捷	min jie	69
+名称	ming cheng	68
+缪拉	miu la	65528
+纳尔逊级战列舰	na er xun ji zhan lie jian	67
+南安普顿巡洋舰	nan an pu dun xun yang jian	66
+逆鳞	ni lin	65
+宁海级轻型巡洋舰	ning hai ji qing xing xun yang jian	63
+女海军	nv hai jun	62
+泼妇	po fu	61
+破浪	po lang	60
+潜力	qian li	57
+潜艇	qian ting	56
+潜艇的	qian ting de	55
+潜艇鱼雷	qian ting yu lei	54
+潜艇专用鱼雷	qian ting zhuan yong yu lei	53
+钱箱	qian xiang	58
+乔治五世级战列舰	qiao zhi wu shi ji zhan lie jian	52
+青龙	qing long	51
+驱逐舰	qu zhu jian	49
+驱逐舰鱼雷	qu zhu jian yu lei	48
+驱逐舰专用鱼雷	qu zhu jian zhuan yong yu lei	47
+神罚	shen fa	46
+神炮手	shen pao shou	45
+神悦	shen yue	44
+生存意志	sheng cun yi zhi	42
+声纳浮标	sheng na fu biao	43
+狮级战列舰	shi ji zhan lie jian	41
+水手	shui shou	40
+宋级潜艇	song ji qian ting	39
+特型	te xing	38
+天谴	tian qian	37
+天神下凡	tian shen xia fan	36
+铁壁	tie bi	35
+图标	tu biao	34
+望远镜	wang yuan jing	33
+威力	wei li	32
+卫士	wei shi	30
+维修扳手	wei xiu ban shou	31
+武器官	wu qi guan	29
+细雪	xi xue	28
+夏洛特	xia luo te	27
+现代级驱逐舰	xian dai ji qu zhu jian	25
+现代级型驱逐舰	xian dai ji xing qu zhu jian	26
+小炮	xiao pao	24
+谢尔伦	xie er lun	23
+兴登堡	xing deng bao	22
+型潜艇	xing qian ting	173
+修理	xiu li	21
+漩涡	xuan wo	65529
+巡洋舰	xun yang jian	20
+眼力	yan li	19
+氧气筒	yang qi tong	18
+衣阿华级战列舰	yi a hua ji zhan lie jian	16
+伊丽莎白级战列舰	yi li sha bai ji zhan lie jian	17
+遗忘药水	yi wang yao shui	15
+银狼	yin lang	14
+永久价格	yong jiu jia ge	13
+勇士	yong shi	12
+鱼雷	yu lei	11
+鱼雷武器	yu lei wu qi	10
+元宝	yuan bao	9
+元级潜艇	yuan ji qian ting	8
+越战越勇	yue zhan yue yong	7
+杂役	za yi	6
+战列舰	zhan lie jian	5
+战神	zhan shen	4
+真视	zhen shi	3
+指挥官	zhi hui guan	2
+智力	zhi li	1
+中炮	zhong pao	0
+逐日	zhu ri	65534
+专家级船长	zhuan jia ji chuan zhang	65533
+转向	zhuan xiang	65532
+壮汉舰长	zhuang han jian zhang	65531

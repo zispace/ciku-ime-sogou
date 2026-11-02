@@ -1,0 +1,268 @@
+# 词库名称: 2010年网游名单
+# 词库分类: 其它
+# 词库描述: 更多《网络游戏》信息请浏览 http://xin.766.com/
+# 词条样例: 幻想世界、西游、仙侠传、沧海、成吉思汗、宠物王国
+# 解析词数: 261
+# 解析异常: 0
+
+艾尔之光	ai er zhi guang	257
+暗夜传说	an ye chuan shuo	256
+八仙过海	ba xian guo hai	255
+百年战争	bai nian zhan zheng	254
+百战堂	bai zhan tang	253
+碧雪情天	bi xue qing tian	252
+沧海	cang hai	250
+苍生	cang sheng	251
+长江七号	chang jiang qi hao	249
+超级西西三国	chao ji xi xi san guo	248
+成吉思汗	cheng ji si han	247
+宠物王国	chong wu wang guo	246
+宠物小精灵	chong wu xiao jing ling	245
+传世群英传	chuan shi qun ying zhuan	244
+创誓记	chuang shi ji	242
+创世西游	chuang shi xi you	243
+春秋争霸	chun qiu zheng ba	241
+大话水浒	da hua shui hu	240
+大话仙剑	da hua xian jian	239
+大话轩辕	da hua xuan yuan	238
+大明龙权	da ming long quan	237
+大秦天下	da qin tian xia	236
+大唐豪侠外传	da tang hao xia wai zhuan	235
+大唐无双	da tang wu shuang	234
+地牢骑士团	di lao qi shi tuan	233
+第七区	di qi qu	232
+帝王	di wang	231
+丢丢	diu diu	230
+东邪西毒	dong xie xi du	229
+东游记	dong you ji	228
+独孤九剑	du gu jiu jian	227
+夺宝传世	duo bao chuan shi	226
+恶魔法则	e mo fa ze	225
+凡人修仙传	fan ren xiu xian chuan	224
+飞天风云	fei tian feng yun	223
+风色幻想	feng se huan xiang	221
+封神榜	feng shen bang	222
+凤舞天骄	feng wu tian jiao	220
+盖娅战记	gai ya zhan ji	219
+股市大亨	gu shi da heng	217
+古域	gu yu	218
+广东十虎	guang dong shi hu	216
+哈姆宝宝	ha mu bao bao	215
+海魂	hai hun	214
+海之梦	hai zhi meng	213
+红楼梦	hong lou meng	212
+红颜	hong yan	211
+华夏前传	hua xia qian zhuan	210
+幻境国度	huan jing guo du	209
+幻魔之眼	huan mo zhi yan	208
+幻想封神	huan xiang feng shen	207
+幻想世界	huan xiang shi jie	261
+极光世界	ji guang shi jie	205
+极速轮滑	ji su lun hua	204
+激战海陆空	ji zhan hai lu kong	206
+剑仙	jian xian	203
+剑雨天下	jian yu tian xia	202
+江湖行	jiang hu xing	201
+街头篮球	jie tou lan qiu	199
+界王	jie wang	198
+劲唱团	jin chang tuan	196
+金刚号	jin gang hao	197
+镜花缘	jing hua yuan	192
+精灵牧场	jing ling mu chang	193
+精灵乐章	jing ling yue zhang	194
+晶铁之门	jing tie zhi men	195
+九鼎传说	jiu ding chuan shuo	191
+九界	jiu jie	190
+巨刃	ju ren	188
+聚仙	ju xian	189
+绝地反击	jue di fan ji	187
+绝对火力	jue dui huo li	186
+绝对女神	jue dui nv shen	185
+军魂	jun hun	184
+开创世纪	kai chuang shi ji	183
+开心大陆	kai xin da lu	182
+开心果	kai xin guo	181
+开心星球	kai xin xing qiu	180
+昆仑	kun lun	179
+蓝海战记	lan hai zhan ji	178
+篮球经理世界	lan qiu jing li shi jie	177
+狼队	lang dui	176
+浪漫唐	lang man tang	175
+浪漫西游	lang man xi you	174
+雷电	lei dian	173
+炼狱	lian yu	172
+亮剑	liang jian	171
+聊个斋	liao ge zhai	170
+聊斋	liao zhai	169
+猎国	lie guo	168
+猎刃	lie ren	167
+六道	liu dao	165
+流星蝴蝶剑	liu xing hu die jian	166
+龙的传人	long de chuan ren	164
+龙魂	long hun	163
+龙腾世界	long teng shi jie	162
+龙腾世界战场版	long teng shi jie zhan chang ban	161
+龙之谷	long zhi gu	160
+乱世	luan shi	158
+洛汗	luo han	157
+绿色征途	lv se zheng tu	159
+冒险大陆	mao xian da lu	156
+梦幻传奇	meng huan chuan qi	155
+梦幻迪士尼	meng huan di shi ni	154
+梦幻江湖	meng huan jiang hu	153
+梦幻聊斋	meng huan liao zhai	152
+梦幻魔兽	meng huan mo shou	151
+梦幻骑士	meng huan qi shi	150
+梦幻情天	meng huan qing tian	149
+梦幻群侠传	meng huan qun xia zhuan	148
+梦幻蜀山	meng huan shu shan	147
+梦幻问情	meng huan wen qing	146
+梦回山海	meng hui shan hai	145
+梦三国	meng san guo	144
+梦想岛	meng xiang dao	143
+灭神	mie shen	142
+名将三国	ming jiang san guo	141
+魔盗	mo dao	140
+魔幻世界	mo huan shi jie	139
+魔界	mo jie	138
+魔界传说	mo jie chuan shuo	137
+魔力宝贝	mo li bao bei	136
+魔龙战纪	mo long zhan ji	135
+魔骑士	mo qi shi	134
+魔神无双	mo shen wu shuang	133
+纳雅外传	na ya wai zhuan	132
+诺亚传说	nuo ya chuan shuo	131
+蓬莱	peng lai	130
+飘邈之旅	piao miao zhi lv	129
+七剑	qi jian	128
+岐山	qi shan	4
+奇侠传	qi xia zhuan	127
+倩女幽魂	qian nv you hun	5
+秦伤	qin shang	126
+倾国倾城	qing guo qing cheng	125
+拳霸天下	quan ba tian xia	122
+拳皇世界	quan huang shi jie	121
+全民足球	quan min zu qiu	124
+全球使命	quan qiu shi ming	123
+热血昆仑	re xue kun lun	120
+热血骑士	re xue qi shi	119
+热血世界	re xue shi jie	118
+热血天下	re xue tian xia	117
+三国	san guo	116
+三国群英传	san guo qun ying zhuan	115
+三国斩	san guo zhan	114
+三界奇缘	san jie qi yuan	113
+上古神殿	shang gu shen dian	112
+上古世界	shang gu shi jie	111
+上海滩	shang hai tan	110
+神兵传奇	shen bing chuan qi	109
+神雕	shen diao	108
+神鬼世界	shen gui shi jie	107
+神话	shen hua	106
+神话风云	shen hua feng yun	105
+神魔传	shen mo chuan	104
+神魔大陆	shen mo da lu	103
+神墓	shen mu	102
+神武	shen wu	101
+神武逍遥外传	shen wu xiao yao wai zhuan	100
+神仙	shen xian	99
+神仙传	shen xian chuan	98
+盛大版剑网	sheng da ban jian wang	97
+圣魔之血	sheng mo zhi xue	96
+圣域传说	sheng yu chuan shuo	95
+十二封印	shi er feng yin	94
+十虎	shi hu	93
+时空战记	shi kong zhan ji	90
+石器传	shi qi chuan	92
+石器时代	shi qi shi dai	91
+守护传说	shou hu chuan shuo	89
+兽血沸腾	shou xue fei teng	88
+兽血外传	shou xue wai zhuan	87
+蜀山神话	shu shan shen hua	86
+水浒传	shui hu zhuan	84
+水晶物语	shui jing wu yu	85
+坦克世界	tan ke shi jie	83
+桃花源记	tao hua yuan ji	82
+特勤队	te qin dui	81
+天朝	tian chao	80
+天工物语	tian gong wu yu	79
+天境	tian jing	78
+天龙八部	tian long ba bu	77
+天命	tian ming	76
+天外飞仙	tian wai fei xian	75
+天下争霸	tian xia zheng ba	74
+天翼决	tian yi jue	73
+天源	tian yuan	72
+天之痕	tian zhi hen	71
+天之翼	tian zhi yi	70
+天子传奇	tian zi chuan qi	69
+铁血星球	tie xue xing qiu	68
+通灵王	tong ling wang	67
+童梦	tong meng	66
+屠魔	tu mo	65
+完美世界经典版	wan mei shi jie jing dian ban	64
+万王之王	wan wang zhi wang	63
+网球宝贝	wang qiu bao bei	61
+王权	wang quan	62
+问道神龙变	wen dao shen long bian	60
+问情	wen qing	59
+武林至尊	wu lin zhi zun	58
+武灵诀	wu ling jue	57
+武神	wu shen	56
+舞型舞秀	wu xing wu xiu	55
+嬉戏飞车	xi xi fei che	1
+西西仙境	xi xi xian jing	54
+西夏	xi xia	53
+西游	xi you	260
+西游记	xi you ji	52
+西游天下	xi you tian xia	51
+侠道金刚	xia dao jin gang	50
+侠客行	xia ke xing	49
+侠义世界	xia yi shi jie	48
+仙剑神曲	xian jian shen qu	47
+仙境	xian jing	259
+仙侣奇缘	xian lv qi yuan	46
+仙魔	xian mo	45
+仙途	xian tu	44
+仙侠传	xian xia chuan	258
+仙元天下	xian yuan tian xia	43
+仙尊	xian zun	42
+降龙之剑	xiang long zhi jian	200
+逍遥界	xiao yao jie	2
+新封印传说	xin feng yin chuan shuo	41
+星辰变	xing chen bian	40
+星空传奇	xing kong chuan qi	39
+星空之恋	xing kong zhi lian	38
+星战	xing zhan	37
+星座	xing zuo	36
+星座物语	xing zuo wu yu	35
+轩辕传奇	xuan yuan chuan qi	34
+迅游世界	xun you shi jie	33
+炎黄	yan huang	32
+翼魂	yi hun	29
+易三国	yi san guo	30
+倚天剑与屠龙刀	yi tian jian yu tu long dao	31
+英雄联盟	ying xiong lian meng	27
+英雄美人	ying xiong mei ren	28
+英雄美人将军令	ying xiong mei ren jiang jun ling	26
+英雄年代	ying xiong nian dai	25
+英雄往事	ying xiong wang shi	24
+佣兵天下	yong bing tian xia	23
+永久基地	yong jiu ji di	22
+勇士	yong shi	21
+勇者斗斗龙	yong zhe dou dou long	20
+勇者之歌	yong zhe zhi ge	19
+御龙在天	yu long zai tian	18
+远征	yuan zheng	17
+月影传说	yue ying chuan shuo	16
+战地之王	zhan di zhi wang	15
+战斗足球	zhan dou zu qiu	14
+战国后传	zhan guo hou zhuan	13
+真爱西游	zhen ai xi you	12
+真女神转生	zhen nv shen zhuan sheng	11
+峥嵘天下	zheng rong tian xia	3
+征途	zheng tu	10
+中华英雄	zhong hua ying xiong	9
+众神之战	zhong shen zhi zhan	8
+自在飞车	zi zai fei che	7
+醉逍遥	zui xiao yao	6

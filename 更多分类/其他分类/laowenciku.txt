@@ -1,0 +1,61 @@
+# 词库名称: laowenciku
+# 词库分类: 其他
+# 词库描述: 统一思想 振奋精神
+# 词条样例: 同志们、各位处长、主任、月日、落实
+# 解析词数: 54
+# 解析异常: 0
+
+安全生产	an quan sheng chan	38
+安全生产工作	an quan sheng chan gong zuo	14
+表明	biao ming	22
+不同的角度	bu tong de jiao du	31
+传达	chuan da	11
+大家	da jia	34
+党组	dang zu	18
+多年实践	duo nian shi jian	2
+发言	fa yan	35
+刚才	gang cai	53
+刚刚参加	gang gang can jia	20
+各地政府	ge di zheng fu	3
+各位处长	ge wei chu zhang	52
+各自	ge zi	32
+工作	gong zuo	37
+贯彻	guan che	45
+国家总局	guo jia zong ju	19
+很多观点	hen duo guan dian	24
+很好	hen hao	36
+很有见地的	hen you jian di de	23
+胡锦涛总书记	hu jin tao zong shu ji	49
+会上	hui shang	9
+会议	hui yi	12
+讲话	jiang hua	7
+解读了	jie du le	10
+结合	jie he	33
+进一步	jin yi bu	40
+局长	ju zhang	8
+科学发展观	ke xue fa zhan guan	43
+扩大	kuo da	16
+理论中心组	li lun zhong xin zu	17
+落实	luo shi	44
+全面阐述	quan mian chan shu	1
+全系统	quan xi tong	5
+确实下了一番功夫	que shi xia le yi fan gong fu	21
+认真总结	ren zhen zong jie	6
+深入的思考	shen ru de si kao	25
+思考题	si kao ti	27
+提出	ti chu	29
+统一思想	tong yi si xiang	42
+同志们	tong zhi men	54
+五个	wu ge	28
+学习	xue xi	50
+学习培训班	xue xi pei xun ban	15
+以及相关部门	yi ji xiang guan bu men	4
+月日	yue ri	48
+振奋精神	zhen fen jing shen	41
+中央党校	zhong yang dang xiao	47
+重要讲话精神	zhong yao jiang hua jing shen	46
+主任	zhu ren	51
+总局	zong ju	30
+做好	zuo hao	39
+作了	zuo le	26
+座谈会	zuo tan hui	13

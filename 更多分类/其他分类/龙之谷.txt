@@ -1,0 +1,287 @@
+# 词库名称: 龙之谷
+# 词库分类: 其它
+# 词库描述: 网络龙之谷Dragon nest细胞词库
+# 词条样例: 玛纳科地、龙之谷、贡献者、版本零点一、游乐三六零、哥布林
+# 解析词数: 280
+# 解析异常: 0
+
+阿尔凯恩	a er kai en	154
+阿南娜	a nan na	143
+阿诺德	a nuo de	169
+艾德琳	ai de lin	147
+暗夜精灵	an ye jing ling	259
+版本零点三	ban ben ling dian san	1
+爆击	bao ji	5
+宝林	bao lin	162
+贝利	bei li	140
+冰刃	bing ren	55
+伯恩施坦	bo en shi tan	168
+补丁人偶	bu ding ren ou	38
+不归之路	bu gui zhi lu	223
+不死之身	bu si zhi shen	191
+仓库看守	cang ku kan shou	127
+操作高手	cao zuo gao shou	201
+操作之神	cao zuo zhi shen	198
+巢穴	chao xue	256
+沉睡者神殿	chen shui zhe shen dian	215
+称号	cheng hao	20
+成就	cheng jiu	209
+称谓职业	cheng wei zhi ye	135
+成员	cheng yuan	119
+冲锋	chong feng	93
+冲锋踢	chong feng ti	89
+冲锋斩	chong feng zhan	92
+冲击波	chong ji bo	104
+充能飞弹	chong neng fei dan	43
+锤击	chui ji	45
+催眠	cui mian	51
+村长	cun zhang	128
+达尔西	da er xi	165
+大富豪	da fu hao	204
+大师	da shi	208
+戴安娜	dai an na	177
+戴卡德	dai ka de	141
+黛西	dai xi	170
+倒滑	dao hua	65
+道具	dao ju	37
+道林	dao lin	175
+盗墓者	dao mu zhe	270
+倒踢	dao ti	98
+邓肯	deng ken	176
+地标	di biao	111
+狄金森	di jin sen	166
+地下墓穴	di xia mu xue	267
+电光箭	dian guang jian	67
+定身术	ding shen shu	66
+斗气爆发	dou qi bao fa	103
+斗气护体	dou qi hu ti	91
+斗气净化	dou qi jing hua	101
+毒云	du yun	54
+短弓	duan gong	41
+堆满落叶的湖岸	dui man luo ye de hu an	251
+盾冲	dun chong	70
+盾挡	dun dang	72
+多段射击	duo duan she ji	86
+多恩	duo en	159
+多莉丝	duo li si	150
+多诺万	duo nuo wan	151
+二连射	er lian she	88
+翻滚	fan gun	99
+反击	fan ji	46
+防御力	fang yu li	4
+飞龙之翼	fei long zhi yi	26
+飞身踢	fei shen ti	77
+飞艇工程师	fei ting gong cheng shi	116
+飞腿	fei tui	95
+副本	fu ben	243
+福古斯	fu gu si	152
+复活币	fu huo bi	258
+浮空	fu kong	263
+浮空调整	fu kong tiao zheng	90
+辅助攻击力	fu zhu gong ji li	7
+盖尔	gai er	158
+冈格罗族	gang ge luo zu	275
+高级弓箭手	gao ji gong jian shou	134
+高级魔法师	gao ji mo fa shi	132
+高级牧师	gao ji mu shi	131
+高级战士	gao ji zhan shi	133
+哥布林	ge bu lin	277
+弓箭手	gong jian shou	114
+贡献者	gong xian zhe	276
+古代神殿	gu dai shen dian	272
+古代神殿发掘场	gu dai shen dian fa jue chang	240
+古代神殿遗迹	gu dai shen dian yi ji	241
+贵族	gui zu	178
+海洛德	hai luo de	173
+黑牛	hei niu	172
+黑曜石	hei yao shi	35
+红宝石	hong bao shi	33
+红色印章	hong se yin zhang	211
+护手	hu shou	40
+滑步挥破	hua bu hui po	61
+滑步旋落	hua bu xuan luo	58
+还击	huan ji	63
+黄水晶	huang shui jing	36
+回避达人	hui bi da ren	202
+挥击	hui ji	48
+灰色废墟	hui se fei xu	245
+回旋踢	hui xuan ti	80
+会长	hui zhang	120
+活动向导	huo dong xiang dao	126
+火墙	huo qiang	52
+火焰虫	huo yan chong	57
+基本攻击力	ji ben gong ji li	8
+机动队	ji dong dui	29
+疾风的寒铁	ji feng de han tie	28
+疾风的小妖精	ji feng de xiao yao jing	27
+寂静修道院	ji jing xiu dao yuan	227
+寂静修道院回廊	ji jing xiu dao yuan hui lang	226
+寂静修道院正殿	ji jing xiu dao yuan zheng dian	225
+技能	ji neng	108
+疾闪	ji shan	75
+践踏	jian ta	64
+箭筒	jian tong	39
+见习生	jian xi sheng	207
+箭雨	jian yu	83
+杰克	jie ke	156
+杰梅因	jie mei yin	146
+杰妮	jie ni	160
+精锐士兵	jing rui shi bing	117
+聚能射击	ju neng she ji	85
+凯德拉关卡	kai de la guan qia	244
+凯文	kai wen	142
+科林	ke lin	139
+克林德	ke lin de	145
+狂暴野兽的巢穴	kuang bao ye shou de chao xue	217
+狂风森林	kuang feng sen lin	247
+狂风森林神殿	kuang feng sen lin shen dian	242
+狂战士	kuang zhan shi	197
+蓝宝石	lan bao shi	34
+雷昂纳多	lei ang na duo	164
+莉莉	li li	174
+力量灵气	li liang ling qi	68
+连击加成	lian ji jia cheng	10
+连锁闪电	lian suo shan dian	69
+凌空暴击	ling kong bao ji	105
+流浪者哥布林	liu lang zhe ge bu lin	260
+流星雨	liu xing yu	50
+龙穴	long xue	279
+龙之谷	long zhi gu	280
+鲁伯特	lu bo te	138
+鲁克	lu ke	137
+落雷	luo lei	73
+落肘	luo zhou	97
+旅行家	lv xing jia	192
+马里安殿堂	ma li an dian tang	231
+玛纳科地	ma na ke di	278
+冒险家公会	mao xian jia gong hui	121
+梅伊	mei yi	148
+米诺陶	mi nuo tao	265
+米诺陶诺斯	mi nuo tao nuo si	264
+敏捷	min jie	6
+魔法防御力	mo fa fang yu li	3
+魔法山脊	mo fa shan ji	253
+魔法师	mo fa shi	112
+魔法师之路	mo fa shi zhi lu	232
+魔法研究所	mo fa yan jiu suo	228
+牧师	mu shi	113
+墓穴	mu xue	238
+墓穴集会场	mu xue ji hui chang	237
+墓穴征服者	mu xue zheng fu zhe	187
+墓穴终结者	mu xue zhong jie zhe	179
+耐久度	nai jiu du	21
+碾压	nian ya	47
+牛皮	niu pi	25
+牛头人	niu tou ren	266
+帕雷丽娜安息处	pa lei li na an xi chu	230
+佩奥里斯塔	pei ao li si ta	229
+破碎骷髅	po sui ku lou	262
+普雷丽镇	pu lei li zhen	252
+祈祷着安息处	qi dao zhe an xi chu	214
+起身踢	qi shen ti	78
+起身斩	qi shen zhan	96
+其他	qi ta	23
+钱德勒	qian de le	149
+强大之斗士	qiang da zhi dou shi	30
+强化达人	qiang hua da ren	203
+让牛头怪颤抖的	rang niu tou guai chan dou de	181
+任务	ren wu	212
+融解森林	rong jie sen lin	249
+入口	ru kou	110
+赛德瑞	sai de rui	155
+扫堂腿	sao tang tui	79
+森林圣域	sen lin sheng yu	219
+杀敌数量	sha di shu liang	15
+闪现	shan xian	49
+商人	shang ren	130
+神殿礼拜堂	shen dian li bai tang	239
+审判之拳	shen pan zhi quan	59
+深渊难度	shen yuan nan du	9
+圣光十字	sheng guang shi zi	60
+升龙斩	sheng long zhan	106
+圣域中心	sheng yu zhong xin	218
+时间奖励	shi jian jiang li	11
+食人魔杀手	shi ren mo sha shou	199
+石像鬼终结者	shi xiang gui zhong jie zhe	183
+狮蝎处决者	shi xie chu jue zhe	195
+狮蝎猎人	shi xie lie ren	194
+狮蝎杀手	shi xie sha shou	196
+狮蝎屠杀者	shi xie tu sha zhe	193
+守护者	shou hu zhe	206
+兽人战士	shou ren zhan shi	274
+霜冻	shuang dong	53
+霜风森林	shuang feng sen lin	233
+霜风森林战士	shuang feng sen lin zhan shi	189
+霜风峡谷	shuang feng xia gu	234
+水晶谷	shui jing gu	248
+死亡森林	si wang sen lin	213
+塔拉	ta la	157
+叹息峡谷	tan xi xia gu	224
+逃脱	tao tuo	44
+特洛	te luo	269
+藤蔓陷阱	teng wan xian jing	82
+踢飞	ti fei	94
+提摩西	ti mo xi	136
+铁匠	tie jiang	129
+铜币	tong bi	19
+通关时间	tong guan shi jian	14
+突击兵	tu ji bing	185
+突击哥布林	tu ji ge bu lin	261
+退魔师	tui mo shi	182
+托马斯	tuo ma si	161
+托希	tuo xi	167
+卫兵	wei bing	124
+纹章学者	wen zhang xue zhe	125
+物品分解机	wu pin fen jie ji	17
+无畏的	wu wei de	184
+袭击者	xi ji zhe	257
+袭击者巢穴	xi ji zhe chao xue	222
+袭击者埋伏点	xi ji zhe mai fu dian	221
+吸血蝙蝠	xi xie bian fu	268
+下劈	xia pi	62
+详细信息	xiang xi xin xi	22
+消耗品商人	xiao hao pin shang ren	118
+小牛皮	xiao niu pi	24
+小型弓	xiao xing gong	16
+小妖精老爷爷	xiao yao jing lao ye ye	123
+新手	xin shou	188
+辛西亚	xin xi ya	163
+休伯特	xiu bo te	144
+修道院征服者	xiu dao yuan zheng fu zhe	186
+虚晃一枪	xu huang yi qiang	76
+旋风	xuan feng	102
+旋风踢	xuan feng ti	74
+旋风腿	xuan feng tui	87
+旋身击	xuan shen ji	56
+雪霜坡道	xue shuang po dao	250
+迅矢连射	xun shi lian she	81
+寻找香水	xun zhao xiang shui	210
+遗忘寺院	yi wang si yuan	216
+伊西琳	yi xi lin	171
+遗址	yi zhi	271
+阴影森林	yin ying sen lin	246
+阴影森林山	yin ying sen lin shan	235
+阴影森林小径	yin ying sen lin xiao jing	236
+阴影森林战士	yin ying sen lin zhan shi	190
+鹰眼	ying yan	84
+勇士	yong shi	205
+游乐	you le	2
+尤利娅	you li ya	153
+游戏地图	you xi di tu	254
+邮箱	you xiang	18
+优秀生	you xiu sheng	180
+遭到入侵的圣域	zao dao ru qin de sheng yu	220
+战士	zhan shi	115
+遮阴森林	zhe yin sen lin	273
+侦察兵	zhen cha bing	122
+真空连爆	zhen kong lian bao	100
+正门	zheng men	109
+治愈	zhi yu	71
+重勾拳	zhong gou quan	107
+装备	zhuang bei	42
+装备称号	zhuang bei cheng hao	31
+字形状	zi xing zhuang	255
+组队数量	zu dui shu liang	12
+组合技达人	zu he ji da ren	200
+钻石	zuan shi	32
+最大连击	zui da lian ji	13

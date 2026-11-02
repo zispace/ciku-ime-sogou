@@ -1,0 +1,86 @@
+# 词库名称: 橱柜术语
+# 词库分类: 其他
+# 词库描述: 橱柜术语
+# 词条样例: 台上柜、拉挡、天然石、金刚石、厨房设施
+# 解析词数: 79
+# 解析异常: 0
+
+吧台	ba tai	71
+吧台支撑	ba tai zhi cheng	49
+半高柜	ban gao gui	75
+餐室厨房	can shi chu fang	9
+操作厨房	cao zuo chu fang	10
+操作台	cao zuo tai	33
+厨房家具	chu fang jia ju	6
+厨房设备	chu fang she bei	5
+厨房设施	chu fang she shi	7
+厨用冰箱	chu yong bing xiang	29
+锤击丝	chui ji si	51
+炊事操作工序	chui shi cao zuo gong xu	13
+单元柜	dan yuan gui	27
+刀叉盒	dao cha he	46
+地柜	di gui	79
+底柜	di gui	77
+地腿	di tui	67
+吊柜	diao gui	78
+吊码	diao ma	52
+堵头	du tou	53
+高柜	gao gui	76
+挂杆	gua gan	54
+挂件	gua jian	55
+管线区	guan xian qu	1
+管线组合	guan xian zu he	11
+后背板	hou bei ban	38
+滑轨	hua gui	69
+给水管	ji shui guan	20
+假门	jia men	43
+家用厨房设备	jia yong chu fang she bei	16
+家用整体厨房	jia yong zheng ti chu fang	15
+铰链	jiao lian	70
+金刚石	jin gang shi	24
+酒架	jiu jia	45
+烤漆板	kao qi ban	60
+烤箱	kao xiang	28
+拉挡	la dang	40
+拉篮	la lan	57
+拉手	la shou	68
+拉条	la tiao	39
+龙头	long tou	58
+铝箔	lv bo	50
+盲板	mang ban	42
+美玉石	mei yu shi	25
+门板	men ban	41
+蒙特利	meng te li	23
+米箱	mi xiang	48
+模数协调	mo shu xie tiao	12
+排水管	pai shui guan	19
+排油烟机	pai you yan ji	21
+起居餐室厨房	qi ju can shi chu fang	8
+气瓶托	qi ping tuo	47
+嵌入式	qian ru shi	30
+切角柜	qie jiao gui	44
+燃气管	ran qi guan	18
+人体工程学	ren ti gong cheng xue	14
+人造板	ren zao ban	64
+人造石	ren zao shi	65
+赛雅人造板	sai ya ren zao ban	22
+三聚氰胺板	san ju qing an ban	62
+三聚氰胺双饰面人造板	san ju qing an shuang shi mian ren zao ban	61
+三连接件	san lian jie jian	37
+生美石	sheng mei shi	26
+收纳得	shou na de	56
+双饰板	shuang shi ban	63
+水槽	shui cao	59
+水槽柜	shui cao gui	73
+台上柜	tai shang gui	74
+台座	tai zuo	3
+踢脚板	ti jiao ban	66
+天然石	tian ran shi	35
+洗涤池	xi di chi	2
+洗涤台	xi di tai	4
+洗碗机	xi wan ji	31
+消毒柜	xiao du gui	32
+延米	yan mi	17
+预埋件	yu mai jian	36
+灶台	zao tai	34
+灶台柜	zao tai gui	72

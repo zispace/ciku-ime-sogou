@@ -1,0 +1,110 @@
+# 词库名称: 广海
+# 词库分类: 其他
+# 词库描述: 广海话
+# 词条样例: 扑街、丐个、拧个、你偶架、味好先
+# 解析词数: 103
+# 解析异常: 0
+
+北门头	bei men tou	77
+鼻屎	bi shi	58
+到丐	dao gai	65
+到乃	dao nai	66
+到时先算	dao shi xian suan	64
+睇到	di dao	31
+睇见	di jian	32
+哋囖	di luo	93
+叼你	diao ni	90
+叼态	diao tai	60
+耳屎	er shi	57
+丐个	gai ge	89
+丐时	gai shi	75
+葛码	ge ma	3
+广海	guang hai	94
+广中	guang zhong	80
+好耐	hao nai	63
+好衰	hao shuai	61
+好天	hao tian	62
+黑晚	hei wan	97
+几吖	ji a	74
+几浩	ji hao	23
+几钱	ji qian	73
+几时	ji shi	86
+讲架	jiang jia	81
+讲笑咩	jiang xiao mie	99
+剧哋	ju di	33
+剧葛	ju ge	4
+剧话	ju hua	20
+剧讲	ju jiang	13
+俊儒	jun ru	103
+靠囖	kao luo	92
+靓女	liang nv	12
+靓仔	liang zai	11
+冇吖	mao a	45
+冇讲	mao jiang	40
+冇乜	mao mie	42
+冇钱	mao qian	41
+冇晒	mao shai	38
+冇时间	mao shi jian	39
+冇野	mao ye	43
+冇造	mao zao	44
+乜话	mie hua	98
+乜名	mie ming	84
+乃葛	nai ge	2
+乃个	nai ge	67
+乃系	nai xi	68
+你哋	ni di	71
+你葛	ni ge	6
+你话	ni hua	18
+你讲	ni jiang	15
+你讲晒了嘛	ni jiang shai le ma	37
+你靠讲葛得葛啦	ni kao jiang ge de ge la	10
+你偶架	ni ou jia	87
+拧个	ning ge	88
+扑街	pu jie	100
+桥中	qiao zhong	79
+琴晚	qin wan	96
+倾下计	qing xia ji	35
+区哋	qu di	70
+区葛	qu ge	5
+区话	qu hua	19
+区讲	qu jiang	14
+去乃捞	qu nai lao	34
+去死	qu si	82
+屎忽眼	shi hu yan	56
+屎头	shi tou	101
+十字街	shi zi jie	78
+谁哋	shui di	9
+谁葛	shui ge	8
+谁话	shui hua	1
+天早	tian zao	95
+味好先	wei hao xian	85
+我哋	wo di	72
+我葛	wo ge	7
+我话	wo hua	17
+我讲	wo jiang	16
+吾比	wu bi	51
+吾得	wu de	46
+吾得闲	wu de xian	48
+吾哋	wu di	47
+吾好	wu hao	49
+吾去	wu qu	52
+吾识	wu shi	50
+吾洗	wu xi	55
+吾系	wu xi	54
+吾系码	wu xi ma	53
+西界尾	xi jie wei	76
+系了尼	xi le ni	21
+系囖	xi luo	91
+系咪	xi mi	22
+咸家产	xian jia chan	102
+眼屎	yan shi	59
+有病	you bing	25
+有冇	you mao	24
+有乜	you mie	30
+有尼	you ni	27
+有钱	you qian	29
+有时	you shi	28
+有野	you ye	26
+阵间	zhen jian	69
+真码假	zhen ma jia	36
+做乜	zuo mie	83

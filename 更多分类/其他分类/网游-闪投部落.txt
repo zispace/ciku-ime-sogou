@@ -1,0 +1,226 @@
+# 词库名称: 网游-闪投部落
+# 词库分类: 其它
+# 词库描述: 《闪投部落》是国内第一款投射对战3D网络游戏。 更多《闪投部落》信息请浏览 http://xin.766.com/
+# 词条样例: 巨龙趾、丝线、爱情印记、王朝宝箱、火焰精华
+# 解析词数: 219
+# 解析异常: 0
+
+爱情印记	ai qing yin ji	201
+爱神护体	ai shen hu ti	200
+爱神套装	ai shen tao zhuang	199
+霸气冲天	ba qi chong tian	198
+霸王套装	ba wang tao zhuang	197
+保护毒素	bao hu du su	196
+变形术猪	bian xing shu zhu	195
+冰火融合	bing huo rong he	194
+冰霜力量	bing shuang li liang	193
+冰炎释放	bing yan shi fang	192
+财神	cai shen	191
+超人	chao ren	190
+橙色铭文	cheng se ming wen	189
+橙元素	cheng yuan su	42
+迟钝灵符	chi dun ling fu	187
+迟缓术	chi huan shu	186
+吃人果冻	chi ren guo dong	188
+赤色铭文	chi se ming wen	185
+炽天使	chi tian shi	184
+炽天使宝箱	chi tian shi bao xiang	183
+赤元素	chi yuan su	41
+崇高能量	chong gao neng liang	181
+充能套装	chong neng tao zhuang	182
+宠物名	chong wu ming	180
+重装套装	chong zhuang tao zhuang	7
+大地力量	da di li liang	178
+大恶魔	da e mo	177
+达高	da gao	179
+大力丸	da li wan	176
+第八套	di ba tao	171
+第二套	di er tao	170
+地精	di jing	175
+第九套	di jiu tao	169
+地雷	di lei	174
+第六套	di liu tao	168
+第七套	di qi tao	167
+第三套	di san tao	166
+第十套	di shi tao	165
+第十一套	di shi yi tao	164
+第四套	di si tao	163
+第五套	di wu tao	162
+第一套	di yi tao	161
+地狱斗兽场	di yu dou shou chang	173
+地狱烈焰	di yu lie yan	172
+电路病毒	dian lu bing du	160
+掉宝几率	diao bao ji lv	159
+定时炸弹	ding shi zha dan	158
+洞穴斗兽场	dong xue dou shou chang	157
+毒气弹	du qi dan	156
+多彩线	duo cai xian	216
+多重重炮	duo chong zhong pao	155
+堕天使	duo tian shi	154
+堕天使宝箱	duo tian shi bao xiang	153
+恶臭弹	e chou dan	152
+恶魔斗兽场	e mo dou shou chang	151
+防御者套装	fang yu zhe tao zhuang	150
+肥猫	fei mao	149
+愤怒印记	fen nu yin ji	148
+愤怒者套装	fen nu zhe tao zhuang	147
+风之力量	feng zhi li liang	146
+光辉套装	guang hui tao zhuang	145
+光芒能量	guang mang neng liang	144
+鬼魂	gui hun	143
+合成物	he cheng wu	131
+黑龙宝箱	hei long bao xiang	142
+黑龙女	hei long nv	141
+黑龙人宝箱	hei long ren bao xiang	140
+护体	hu ti	139
+花妖之吻	hua yao zhi wen	138
+黄色铭文	huang se ming wen	137
+黄元素	huang yuan su	61
+毁天灭地	hui tian mie di	136
+混乱爆裂	hun luan bao lie	135
+火毒齐发	huo du qi fa	134
+火凤凰	huo feng huang	133
+火龙人	huo long ren	130
+火焰冲撞	huo yan chong zhuang	129
+火焰精华	huo yan jing hua	211
+火焰力量	huo yan li liang	128
+火焰微粒	huo yan wei li	210
+火焰元素	huo yan yuan su	209
+激光重炮	ji guang zhong pao	126
+技能等级	ji neng deng ji	125
+祭祀套装	ji si tao zhuang	124
+机械力量	ji xie li liang	127
+加速鞋	jia su xie	123
+加血	jia xue	122
+减速墨水	jian su mo shui	121
+减速诅咒	jian su zu zhou	120
+剑冢宝箱	jian zhong bao xiang	119
+金鱼钩	jin yu gou	118
+荆棘密布	jing ji mi bu	117
+精灵	jing ling	116
+精灵力量	jing ling li liang	115
+精灵魔女	jing ling mo nv	114
+精灵套装	jing ling tao zhuang	113
+精灵珠	jing ling zhu	208
+巨龙趾	ju long zhi	215
+狂暴	kuang bao	112
+狂暴套装	kuang bao tao zhuang	111
+狂暴印记	kuang bao yin ji	110
+篮框	lan kuang	108
+蓝色铭文	lan se ming wen	109
+蓝元素	lan yuan su	60
+雷电	lei dian	107
+离子光束	li zi guang shu	106
+灵珠	ling zhu	207
+龙趾	long zhi	214
+龙族斗兽场	long zu dou shou chang	105
+绿鸟	lv niao	104
+绿色铭文	lv se ming wen	103
+绿元素	lv yuan su	39
+媚魔	mei mo	102
+猛毒攻心	meng du gong xin	101
+迷乱诅咒	mi luan zu zhou	100
+妙手回春	miao shou hui chun	99
+名称	ming cheng	202
+魔法套装	mo fa tao zhuang	98
+魔法印记	mo fa yin ji	97
+魔界宝箱	mo jie bao xiang	96
+魔能战士套装	mo neng zhan shi tao zhuang	95
+魔女神套装	mo nv shen tao zhuang	94
+魔战神套装	mo zhan shen tao zhuang	93
+能量	neng liang	92
+逆天套装	ni tian tao zhuang	91
+黏人炸弹	nian ren zha dan	1
+宁静灵符	ning jing ling fu	90
+怒气药水	nu qi yao shui	89
+喷火	pen huo	88
+魄力能量	po li neng liang	87
+普渡众生	pu du zhong sheng	86
+七彩飘带	qi cai piao dai	85
+七彩线	qi cai xian	217
+气定弹	qi ding dan	82
+祈福套装	qi fu tao zhuang	83
+气灵珠	qi ling zhu	206
+七色铭文	qi se ming wen	84
+强袭光柱	qiang xi guang zhu	81
+强袭套装	qiang xi tao zhuang	80
+青色铭文	qing se ming wen	79
+清爽药丸	qing shuang yao wan	78
+青元素	qing yuan su	40
+全闪光弹	quan shan guang dan	77
+扰乱	rao luan	76
+熔岩宝箱	rong yan bao xiang	75
+熔岩斗兽场	rong yan dou shou chang	74
+三味真火	san wei zhen huo	219
+杀戮套装	sha lu tao zhuang	73
+闪光弹	shan guang dan	72
+舍我其谁	she wo qi shui	71
+神鬼套装	shen gui tao zhuang	70
+神灵珠	shen ling zhu	205
+神龙趾	shen long zhi	213
+神龙足印	shen long zu yin	69
+圣灵宠物	sheng ling chong wu	132
+圣灵珠	sheng ling zhu	218
+生命值	sheng ming zhi	68
+圣女套装	sheng nv tao zhuang	67
+圣日印记	sheng ri yin ji	66
+噬骨狂毒	shi gu kuang du	64
+石头	shi tou	65
+守护者套装	shou hu zhe tao zhuang	59
+手套	shou tao	63
+树精	shu jing	58
+树人催眠	shu ren cui mian	57
+树妖猛刺	shu yao meng ci	56
+衰减术	shuai jian shu	55
+双头巨人宝箱	shuang tou ju ren bao xiang	54
+水之力量	shui zhi li liang	53
+死神	si shen	52
+死神宝箱	si shen bao xiang	51
+死神套装	si shen tao zhuang	50
+死神印记	si shen yin ji	49
+丝线	si xian	212
+索命者套装	suo ming zhe tao zhuang	48
+所需材料	suo xu cai liao	47
+天使斗兽场	tian shi dou shou chang	46
+天使套装	tian shi tao zhuang	45
+统治者套装	tong zhi zhe tao zhuang	44
+头盔	tou kui	43
+图标	tu biao	38
+图钉	tu ding	37
+图纸名称	tu zhi ming cheng	36
+万能板	wan neng ban	35
+万能药丸	wan neng yao wan	34
+王朝宝箱	wang chao bao xiang	203
+无敌	wu di	33
+无力诅咒	wu li zu zhou	32
+无上配方	wu shang pei fang	31
+武神护体	wu shen hu ti	30
+武者套装	wu zhe tao zhuang	29
+陷害牢笼	xian hai lao long	28
+小野猫	xiao ye mao	27
+邪魔宝箱	xie mo bao xiang	26
+兴奋剂	xing fen ji	24
+星星之火	xing xing zhi huo	25
+修行者套装	xiu xing zhe tao zhuang	23
+序号	xu hao	22
+雪怪	xue guai	21
+炎爆火球	yan bao huo qiu	19
+岩浆水蛇	yan jiang shui she	20
+妖姬套装	yao ji tao zhuang	18
+移动速度	yi dong su du	17
+印记	yin ji	15
+隐身术	yin shen shu	16
+御空套装	yu kong tao zhuang	14
+原生火焰	yuan sheng huo yan	204
+战神护体	zhan shen hu ti	13
+战神套装	zhan shen tao zhuang	12
+战争使者套装	zhan zheng shi zhe tao zhuang	11
+征战者套装	zheng zhan zhe tao zhuang	10
+秩序者套装	zhi xu zhe tao zhuang	8
+职业	zhi ye	9
+装备	zhuang bei	6
+子母弹	zi mu dan	4
+自然力量	zi ran li liang	3
+自然之刺	zi ran zhi ci	2
+紫色铭文	zi se ming wen	5
+紫元素	zi yuan su	62

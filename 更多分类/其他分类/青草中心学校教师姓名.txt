@@ -1,0 +1,80 @@
+# 词库名称: 青草中心学校教师姓名
+# 词库分类: 其它
+# 词库描述: 教师姓名
+# 词条样例: 徐建平、姚贵祥、何四海、姚捍东、黄六四
+# 解析词数: 73
+# 解析异常: 0
+
+陈继东	chen ji dong	51
+陈荣富	chen rong fu	37
+陈叔文	chen shu wen	56
+陈文	chen wen	49
+陈文彦	chen wen yan	9
+陈霞	chen xia	33
+陈贤斌	chen xian bin	41
+陈贤圣	chen xian sheng	42
+陈贤祥	chen xian xiang	21
+陈新宇	chen xin yu	32
+程霞云	cheng xia yun	22
+邓高奇	deng gao qi	18
+冯卫星	feng wei xing	6
+丰幼林	feng you lin	63
+高治国	gao zhi guo	30
+桂高潮	gui gao chao	59
+桂迎春	gui ying chun	25
+何四海	he si hai	61
+何学志	he xue zhi	44
+胡爱卿	hu ai qing	43
+胡桂来	hu gui lai	17
+华跃武	hua yue wu	67
+黄六四	huang liu si	55
+蒋春生	jiang chun sheng	20
+姜永新	jiang yong xin	60
+李超	li chao	36
+李正友	li zheng you	65
+刘胜明	liu sheng ming	35
+刘银巧	liu yin qiao	7
+刘玉莲	liu yu lian	16
+鲁川燕	lu chuan yan	5
+鲁怀杰	lu huai jie	53
+鲁鹏麟	lu peng lin	52
+鲁普生	lu pu sheng	24
+鲁旭阳	lu xu yang	23
+毛才全	mao cai quan	8
+潘先进	pan xian jin	58
+邱来发	qiu lai fa	69
+邱五三	qiu wu san	11
+邱晓明	qiu xiao ming	54
+盛高翔	sheng gao xiang	71
+孙春慧	sun chun hui	45
+汪大才	wang da cai	4
+汪和平	wang he ping	57
+汪荷香	wang he xiang	14
+汪腊华	wang la hua	26
+汪敏	wang min	47
+王生杰	wang sheng jie	12
+汪淑珍	wang shu zhen	13
+汪松杰	wang song jie	64
+汪涛	wang tao	15
+吴海燕	wu hai yan	1
+吴丽丽	wu li li	3
+徐建国	xu jian guo	28
+徐建平	xu jian ping	66
+徐龙飞	xu long fei	34
+徐造明	xu zao ming	72
+徐竹青	xu zhu qing	10
+严宪生	yan xian sheng	68
+姚贵祥	yao gui xiang	62
+姚捍东	yao han dong	73
+叶国成	ye guo cheng	19
+叶书红	ye shu hong	39
+叶文生	ye wen sheng	70
+叶跃进	ye yue jin	50
+张新宇	zhang xin yu	31
+郑超美	zheng chao mei	2
+郑尧中	zheng yao zhong	40
+朱昌权	zhu chang quan	27
+朱昌泽	zhu chang ze	48
+朱瑰璠	zhu gui fan	46
+朱国胜	zhu guo sheng	38
+朱菊英	zhu ju ying	29

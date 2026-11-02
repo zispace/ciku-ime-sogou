@@ -1,0 +1,206 @@
+# 词库名称: 鸣潮3.0后
+# 词库分类: 其他
+# 词库描述: 常用关键词
+# 词条样例: 吟霖、凌阳、釉瑚、丹瑾、桃祈
+# 解析词数: 199
+# 解析异常: 0
+
+爱弥斯	ai mi si	38
+安可	an ke	190
+黯原	an yuan	160
+奥古斯塔	ao gu si ta	174
+白芷	bai zhi	196
+贝币	bei bi	63
+玻色星仪	bo se xing yi	74
+不熄的裁决	bu xi de cai jue	142
+残像	can xiang	99
+残象聚落	can xiang ju luo	153
+残星扼拊爪匠	can xing e fu zhao jiang	132
+残星会	can xing hui	11
+残星餮餍袖匠	can xing tie yan xiu jiang	133
+残星刑锯帽匠	can xing xing ju mao jiang	134
+残振珊瑚	can zhen shan hu	61
+常驻池	chang zhu chi	103
+朝月清辉照孤城	chao yue qing hui zhao gu cheng	1
+炽霞	chi xia	179
+存帧	cun zhen	16
+达妮娅	da ni ya	166
+达妮娅玩偶	da ni ya wan ou	85
+丹瑾	dan jin	183
+低链	di lian	25
+二次共鸣	er ci gong ming	51
+二链	er lian	31
+耳畔苍翎响远音	er pan cang ling xiang yuan yin	5
+非定义光谱	fei ding yi guang pu	131
+绯雪	fei xue	167
+封存地	feng cun di	158
+浮金波纹	fu jin bo wen	67
+浮声沉兵	fu sheng chen bing	129
+符文烁醒之刻	fu wen shuo xing zhi ke	130
+高链	gao lian	24
+共鸣促剂	gong ming cu ji	57
+共鸣解放	gong ming jie fang	108
+共鸣链	gong ming lian	52
+共鸣能量	gong ming neng liang	40
+故锁旧契囚执念	gu suo jiu qi qiu zhi nian	4
+光驰向更深处	guang chi xiang geng shen chu	79
+海维夏	hai wei xia	139
+海虚	hai xu	23
+合轴	he zhou	22
+黑潮云	hei chao yun	152
+恒黯之原	heng an zhi yuan	156
+虹音塔	hong yin ta	47
+唤取	huan qu	105
+唤声涡纹	huan sheng wo wen	118
+瑝览类书	huang lan lei shu	43
+回音频段	hui yin pin duan	62
+寂静断崖	ji jing duan ya	157
+羁旅印章	ji lv yin zhang	80
+觊日者的指尖	ji ri zhe de zhi jian	143
+集谐偏移	ji xie pian yi	72
+集谐响应	ji xie xiang ying	112
+忌炎	ji yan	193
+鉴心	jian xin	192
+剪心辑梦之影	jian xin ji meng zhi ying	91
+胶片	jiao pian	18
+结晶波片	jie jing bo pian	65
+今汐	jin xi	195
+景燃	jing ran	35
+啾噜头像	jiu lu tou xiang	82
+聚爆	ju bao	70
+矩阵	ju zhen	13
+军策府	jun ce fu	44
+卡池	ka chi	104
+卡卡罗	ka ka luo	191
+卡提希娅	ka ti xi ya	176
+勘探悖论之域	kan tan bei lun zhi yu	95
+科考摩托	ke kao mo tuo	121
+快速协奏	kuai su xie zou	109
+拉海洛	la hai luo	162
+镭射切变	lei she qie bian	77
+丽贝卡	li bei ka	164
+琳奈	lin nai	172
+凌阳	ling yang	188
+流金溯真之式	liu jin su zhen zhi shi	149
+六链	liu lian	27
+陆赫斯	lu he si	170
+露西	lu xi	165
+炉芯机骸	lu xin ji hai	138
+轮椅轴	lun yi zhou	21
+落日堤屿	luo ri di yu	159
+洛瑟菈	luo se la	168
+罗伊冰原	luo yi bing yuan	155
+脉冲协臂	mai chong xie bi	75
+满链	man lian	26
+梦魇亚当重锤	meng yan ya dang zhong chui	8
+梦州	meng zhou	7
+迷胧幻蛾	mi long huan e	92
+密音筒	mi yin tong	56
+鸣潮	ming chao	199
+冥扉的欢觑	ming fei de huan qu	144
+莫宁	mo ning	171
+莫特斐	mo te fei	180
+木纹残片	mu wen can pian	58
+能源核心	neng yuan he xin	54
+逆光跃彩之约	ni guang yue cai zhi yue	150
+呢绒梦莫宁	ni rong meng mo ning	84
+凝素领域	ning su ling yu	50
+偏谐值	pian xie zhi	39
+偏谐值累积效率	pian xie zhi lei ji xiao lv	110
+漂泊者	piao bo zhe	198
+绮梦织者	qi meng zhi zhe	86
+牵引	qian yin	69
+强袭终结者	qiang xi zhong jie zhe	114
+清宵	qing xiao	36
+秋水	qiu shui	177
+全息战略	quan xi zhan lue	115
+全息战略同步	quan xi zhan lue tong bu	94
+荣耀之丘	rong yao zhi qiu	161
+肉鸽	rou ge	14
+散华	san hua	178
+三链	san lian	30
+深空联合研究院	shen kong lian he yan jiu yuan	96
+声骸	sheng hai	107
+声痕	sheng hen	106
+声匣	sheng xia	59
+噬影人悲戚	shi ying ren bei qi	135
+噬影人狂喜	shi ying ren kuang xi	136
+噬影人喜忧	shi ying ren xi you	137
+守岸人	shou an ren	185
+数据坞	shu ju wu	53
+霜渐	shuang jian	71
+霜信花	shuang xin hua	141
+双子蕈星	shuang zi xun xing	140
+四链	si lian	29
+碎梦亡鬼之魇	sui meng wang gui zhi yan	9
+穗穗	sui sui	37
+隧者工学部	sui zhe gong xue bu	97
+岁主	sui zhu	12
+锁瞑	suo ming	33
+索诺拉	suo nuo la	49
+探历礼记	tan li li ji	117
+桃祈	tao qi	182
+调谐器	tiao xie qi	55
+通用辅	tong yong fu	19
+突破材料	tu po cai liao	100
+维里奈	wei li nai	189
+未选择的梦	wei xuan ze de meng	122
+我们生而眺望	wo men sheng er tiao wang	124
+无可替代的回忆	wu ke ti dai de hui yi	83
+五链	wu lian	28
+无妄之羽	wu wang zhi yu	145
+呜呜物流	wu wu wu liu	116
+无音区	wu yin qu	154
+无音者	wu yin zhe	98
+西格莉卡	xi ge li ka	169
+夏空	xia kong	175
+限定池	xian ding chi	102
+仙音寒芒镇云关	xian yin han mang zhen yun guan	2
+相里要	xiang li yao	184
+相位涟漪	xiang wei lian yi	76
+效应奶	xiao ying nai	20
+谐度破坏技	xie du po huai ji	68
+谐度破坏增幅	xie du po huai zeng fu	111
+协奏能量	xie zou neng liang	41
+辛吉勒姆	xin ji le mu	93
+心月狐	xin yue hu	34
+心之海	xin zhi hai	48
+心之集域	xin zhi ji yu	15
+星构寻辉之环	xing gou xun hui zhi huan	151
+星矩竞速赛	xing ju jing su sai	10
+星炬学院	xing ju xue yuan	163
+星声	xing sheng	64
+星星的记忆	xing xing de ji yi	120
+玄方地界	xuan fang di jie	46
+玄翎秧秧	xuan ling yang yang	6
+赝作的矮星	yan zuo de ai xing	89
+秧秧	yang yang	197
+溢彩荧辉	yi cai ying hui	148
+一链	yi lian	32
+一庭六州	yi ting liu zhou	45
+异相冠顶苍隼	yi xiang guan ding cang sun	87
+异相炉芯机骸	yi xiang lu xin ji hai	88
+异相声骸浮灵偶	yi xiang sheng hai fu ling ou	119
+吟霖	yin lin	194
+影面颠倒的兔影	ying mian dian dao de tu ying	125
+影下不落的黄金	ying xia bu luo de huang jin	127
+釉瑚	you hu	186
+幽境今人亦独行	you jing jin ren yi du xing	3
+尤诺	you nuo	173
+余波珊瑚	yu bo shan hu	60
+源能机锋	yuan neng ji feng	78
+渊武	yuan wu	181
+再鸣潮音	zai ming chao yin	81
+昭日译注	zhao ri yi zhu	146
+折枝	zhe zhi	187
+震谐偏移	zhen xie pian yi	73
+震谐响应	zhen xie xiang ying	113
+重击	zhong ji	17
+中枢信号塔	zhong shu xin hao ta	42
+周本	zhou ben	101
+宙算仪轨	zhou suan yi gui	147
+铸潮波纹	zhu chao bo wen	66
+诸星密语	zhu xing mi yu	128
+灼霜	zhuo shuang	90
+自星海尽处回响	zi xing hai jin chu hui xiang	123
+昨夜群星	zuo ye qun xing	126

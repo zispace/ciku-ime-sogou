@@ -1,0 +1,113 @@
+# 词库名称: 大陆法系犯罪构成词库
+# 词库分类: 其他
+# 词库描述: 也是中国刑法分支一部分
+# 词条样例: 犯罪构成要件要素、行为客体、心神耗弱、行为理论、最先原因说
+# 解析词数: 106
+# 解析异常: 0
+
+安乐死	an le si	45
+安死术	an si shu	44
+保护客体	bao hu ke ti	103
+被害人同意的行为	bei hai ren tong yi de xing wei	37
+必要条件说	bi yao tiao jian shuo	86
+不确定的故意	bu que ding de gu yi	19
+不作为犯因果关系否定说	bu zuo wei fan yin guo guan xi fou ding shuo	69
+不作为犯因果关系肯定说	bu zuo wei fan yin guo guan xi ken ding shuo	70
+超法规的违法阻却事由	chao fa gui de wei fa zu que shi you	62
+超法规阻却责任事由	chao fa gui zu que ze ren shi you	30
+纯正当行为	chun zheng dang xing wei	52
+存在论的行为概念	cun zai lun de xing wei gai nian	96
+逮捕现行犯行为	dai bu xian xing fan xing wei	53
+得承诺不为罪原则	de cheng nuo bu wei zui yuan ze	40
+定型的因果关系说	ding xing de yin guo guan xi shuo	72
+动力条件说	dong li tiao jian shuo	84
+法定职务行为	fa ding zhi wu xing wei	56
+法益权衡原则	fa yi quan heng yuan ze	60
+犯罪构成要件要素	fan zui gou cheng yao jian yao su	106
+犯罪意思	fan zui yi si	21
+概括的故意	gai kuo de gu yi	18
+概然性说	gai ran xing shuo	5
+构成要件的因果关系说	gou cheng yao jian de yin guo guan xi shuo	73
+构成要件符合性	gou cheng yao jian fu he xing	105
+故意论	gu yi lun	29
+观念主义	guan nian zhu yi	25
+基于被害者承诺的行为	ji yu bei hai zhe cheng nuo de xing wei	42
+基于推定被害者承诺的行为	ji yu tui ding bei hai zhe cheng nuo de xing wei	41
+价值论的行为概念	jia zhi lun de xing wei gai nian	95
+决定条件说	jue ding tiao jian shuo	85
+可罚性	ke fa xing	3
+客观违法性论	ke guan wei fa xing lun	66
+客观相当因果关系说	ke guan xiang dang yin guo guan xi shuo	79
+劳动争议行为	lao dong zheng yi xing wei	46
+目的行为论	mu di xing wei lun	98
+普通过失	pu tong guo shi	13
+期待可能性理论	qi dai ke neng xing li lun	4
+权利义务行为	quan li yi wu xing wei	55
+确定的故意	que ding de gu yi	20
+人格责任论的行为概念	ren ge ze ren lun de xing wei gai nian	94
+认识主义	ren shi zhu yi	27
+容忍说	rong ren shuo	6
+擅自代管行为	shan zi dai guan xing wei	39
+社会相当性原则	she hui xiang dang xing yuan ze	61
+溯及禁止论	su ji jin zhi lun	74
+特别过失	te bie guo shi	9
+特定义务者的紧急避难	te ding yi wu zhe de jin ji bi nan	36
+条件因果关系说	tiao jian yin guo guan xi shuo	93
+未必的故意	wei bi de gu yi	16
+违法性	wei fa xing	67
+危险关系条件说	wei xian guan xi tiao jian shuo	71
+无认识过失	wu ren shi guo shi	15
+无因管理行为	wu yin guan li xing wei	38
+希望主义	xi wang zhu yi	24
+相当因果关系说	xiang dang yin guo guan xi shuo	81
+心神耗弱	xin shen hao ruo	102
+心神丧失	xin shen sang shi	101
+行为的机能	xing wei de ji neng	100
+行为客体	xing wei ke ti	104
+行为理论	xing wei li lun	99
+业务过失	ye wu guo shi	12
+一般过失	yi ban guo shi	8
+依法合行为	yi fa he xing wei	58
+医疗行为	yi liao xing wei	43
+一身的阻却处罚事由	yi shen de zu que chu fa shi you	1
+意思主义	yi si zhu yi	22
+义务冲突原则	yi wu chong tu yuan ze	59
+意欲主义	yi yu zhu yi	23
+因果关系中断说	yin guo guan xi zhong duan shuo	77
+因果突变	yin guo tu bian	75
+因果行为论	yin guo xing wei lun	97
+有认识过失	you ren shi guo shi	14
+优势条件说	you shi tiao jian shuo	83
+有责性	you ze xing	34
+预见主义	yu jian zhu yi	26
+原因条件区别说	yuan yin tiao jian qu bie shuo	91
+原因因果关系说	yuan yin yin guo guan xi shuo	92
+允许的危险行为	yun xu de wei xian xing wei	47
+责任更新说	ze ren geng xin shuo	76
+责任论	ze ren lun	28
+责任形式	ze ren xing shi	32
+责任要素	ze ren yao su	33
+择一的故意	ze yi de gu yi	17
+折衷不作为犯因果关系说	zhe zhong bu zuo wei fan yin guo guan xi shuo	68
+折衷相当因果关系说	zhe zhong xiang dang yin guo guan xi shuo	78
+正当化事由	zheng dang hua shi you	63
+正当业务行为	zheng dang ye wu xing wei	51
+直接原因说	zhi jie yuan yin shuo	89
+职务行为	zhi wu xing wei	54
+执行命令行为	zhi xing ming ling xing wei	57
+重大过失轻微过失	zhong da guo shi qing wei guo shi	10
+重过失轻过失	zhong guo shi qing guo shi	11
+主观违法性论	zhu guan wei fa xing lun	65
+主观相当因果关系说	zhu guan xiang dang yin guo guan xi shuo	80
+注意义务	zhu yi yi wu	7
+自救行为	zi jiu xing wei	50
+自损行为	zi sun xing wei	48
+自招危险	zi zhao wei xian	35
+自助行为	zi zhu xing wei	49
+阻却处罚事由	zu que chu fa shi you	2
+阻却违法事由	zu que wei fa shi you	64
+阻却责任事由	zu que ze ren shi you	31
+最后条件说	zui hou tiao jian shuo	88
+最先原因说	zui xian yuan yin shuo	90
+最有力条件说	zui you li tiao jian shuo	82
+最终原因说	zui zhong yuan yin shuo	87

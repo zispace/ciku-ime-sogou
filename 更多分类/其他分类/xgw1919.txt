@@ -1,0 +1,60 @@
+# 词库名称: xgw1919
+# 词库分类: 其他
+# 词库描述: 个人专用
+# 词条样例: 金银岗、大彭砦、张家堰、潘家砦、郑店、荣家砦
+# 解析词数: 53
+# 解析异常: 0
+
+八家砦	ba jia zhai	3
+巴山砦	ba shan zhai	11
+白庙集	bai miao ji	34
+曾庙	ceng miao	44
+长安集	chang an ji	41
+长兴集	chang xing ji	27
+朝阳寺	chao yang si	33
+大黄湾	da huang wan	5
+大简湾	da jian wan	30
+大彭砦	da peng zhai	51
+大邱湾	da qiu wan	2
+东门砦	dong men zhai	40
+方安集	fang an ji	45
+冯家河	feng jia he	10
+官家砦	guan jia zhai	22
+关文岗	guan wen gang	14
+胡家集	hu jia ji	24
+护林岗	hu lin gang	17
+金银岗	jin yin gang	53
+李集街	li ji jie	50
+六家砦	liu jia zhai	20
+刘家砦	liu jia zhai	21
+龙须河	long xu he	49
+民安集	min an ji	29
+民丰	min feng	26
+民兴	min xing	28
+潘家砦	pan jia zhai	47
+泡桐店	pao tong dian	19
+彭家冲	peng jia chong	7
+彭家岗	peng jia gang	16
+棋杆熊	qi gan xiong	52
+仁和集	ren he ji	46
+荣家砦	rong jia zhai	39
+上古寺	shang gu si	36
+石塘	shi tang	43
+宋家集	song jia ji	4
+汤邱湾	tang qiu wan	15
+铁江湾	tie jiang wan	13
+五显庙	wu xian miao	25
+小任湾	xiao ren wan	23
+新庙	xin miao	31
+徐家岗	xu jia gang	38
+仰山庙	yang shan miao	18
+袁李湾	yuan li wan	12
+张家堰	zhang jia yan	48
+钊家砦	zhao jia zhai	1
+珍珠岭	zhen zhu ling	9
+郑店	zheng dian	42
+郑林湾	zheng lin wan	6
+驻程岗	zhu cheng gang	8
+驻家河	zhu jia he	35
+朱铺	zhu pu	37
+作京城	zuo jing cheng	32

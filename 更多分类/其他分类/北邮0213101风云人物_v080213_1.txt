@@ -1,0 +1,101 @@
+# 词库名称: 北邮0213101风云人物_v080213_1
+# 词库分类: 其他
+# 词库描述: 无
+# 词条样例: 鹿鞭、赵璐璐、班长、峰鞭、翁云鹤
+# 解析词数: 94
+# 解析异常: 0
+
+阿剌伯变态大叔	a la bo bian tai da shu	24
+阿拉伯变态大叔	a la bo bian tai da shu	9
+阿毛	a mao	77
+阿猫	a mao	36
+阿虚	a xu	71
+八戒	ba jie	22
+班长	ban zhang	90
+鼻哥	bi ge	27
+博尔迪	bo er di	10
+崔凯峰	cui kai feng	86
+大老鼠	da lao shu	48
+大叔	da shu	25
+大旋	da xuan	37
+大旋风	da xuan feng	38
+戴浩	dai hao	28
+队长	dui zhang	69
+樊荣	fan rong	32
+峰鞭	feng bian	88
+冯红义	feng hong yi	43
+副主席	fu zhu xi	87
+刚鞭	gang bian	14
+河马	he ma	80
+贺秃	he tu	16
+胡宾	hu bin	34
+精精	jing jing	74
+晶晶姑娘	jing jing gu niang	73
+科学怪鱼	ke xue guai yu	4
+科学麻子	ke xue ma zi	3
+科学系列	ke xue xi lie	2
+老头	lao tou	46
+老头马子	lao tou ma zi	20
+李浩	li hao	75
+黎叔	li shu	31
+刘敬家	liu jing jia	79
+刘晓	liu xiao	12
+鹿鞭	lu bian	94
+罗狗	luo gou	7
+罗狗新龙	luo gou xin long	8
+骆驼	luo tuo	17
+罗新龙	luo xin long	6
+吕维涵	lv wei han	53
+马工叉	ma gong cha	44
+马小年	ma xiao nian	1
+毛鞭	mao bian	76
+鸟鞭	niao bian	85
+牛杰	niu jie	70
+禽兽	qin shou	61
+如花	ru hua	23
+散打王	san da wang	45
+散打王马子	san da wang ma zi	19
+珊珊鞭	shan shan bian	66
+沈琦鞭	shen qi bian	68
+沈琦峰	shen qi feng	67
+天啊天啊	tian a tian a	5
+挺哥	ting ge	13
+蛙鞭	wa bian	15
+王的男人	wang de nan ren	91
+王珊珊	wang shan shan	65
+王喆	wang zhe	35
+魏胖子	wei pang zi	63
+魏笑雨	wei xiao yu	62
+温鞭	wen bian	92
+温兴华	wen xing hua	89
+翁云鹤	weng yun he	84
+我爷	wo ye	11
+县官	xian guan	18
+小樊	xiao fan	33
+肖俊杰	xiao jun jie	26
+小胖	xiao pang	64
+小屁	xiao pi	29
+小强	xiao qiang	83
+小芹	xiao qin	59
+小禽	xiao qin	60
+小旋	xiao xuan	40
+小旋风	xiao xuan feng	41
+旭鞭	xu bian	57
+徐强	xu qiang	81
+杨黎	yang li	30
+叶枫	ye feng	72
+叶佥昱	ye qian yu	50
+叶叔	ye shu	52
+叶叔叔	ye shu shu	51
+曱甴	yue you	82
+章翔	zhang xiang	58
+张旭	zhang xu	56
+赵璐璐	zhao lu lu	93
+郑晨	zheng chen	47
+智障大旋风	zhi zhang da xuan feng	39
+智障小旋风	zhi zhang xiao xuan feng	42
+吱吱	zhi zhi	49
+肿脸	zhong lian	55
+肿脸姑姑	zhong lian gu gu	54
+猪头老乡	zhu tou lao xiang	21
+主席	zhu xi	78

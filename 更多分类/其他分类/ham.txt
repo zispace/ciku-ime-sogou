@@ -1,0 +1,57 @@
+# 词库名称: ham
+# 词库分类: 其他
+# 词库描述: 现在玩业余无线电的人越来越多，许多专业术语经常用到，所以有必要建一个词库。
+# 词条样例: 信号报告、苗子、业余无线电、业余无线电台执照、下边带
+# 解析词数: 50
+# 解析异常: 0
+
+艾可慕	ai ke mu	22
+八木天线	ba mu tian xian	36
+八重洲	ba zhong zhou	31
+北峰	bei feng	28
+测向	ce xiang	18
+差频	cha pin	19
+车台	che tai	42
+电脑写频	dian nao xie pin	24
+合路器	he lu qi	13
+火腿	huo tui	47
+基地台	ji di tai	41
+健伍	jian wu	29
+卡边	ka bian	14
+馈管	kui guan	16
+馈线	kui xian	17
+扩频	kuo pin	8
+免许频率	mian xu pin lv	3
+苗子	miao zi	48
+莫尔斯码	mo er si ma	12
+欧讯	ou xun	27
+频率	pin lv	21
+全频	quan pin	7
+上边带	shang bian dai	38
+声控差转板	sheng kong cha zhuan ban	10
+手动置频	shou dong zhi pin	25
+手咪	shou mi	11
+手台	shou tai	43
+双工器	shuang gong qi	34
+天线撂倒器	tian xian liao dao qi	23
+调幅抑制比	tiao fu yi zhi bi	1
+调频	tiao pin	39
+通联	tong lian	50
+同轴高增益天线	tong zhou gao zeng yi tian xian	32
+威泰克斯	wei tai ke si	30
+吸盘	xi pan	15
+下边带	xia bian dai	37
+写频	xie pin	26
+信标	xin biao	9
+信号报告	xin hao bao gao	49
+信噪比	xin zao bi	2
+哑音	ya yin	5
+哑音片	ya yin pian	4
+业余无线电	ye yu wu xian dian	46
+业余无线电操作证	ye yu wu xian dian cao zuo zheng	45
+业余无线电台执照	ye yu wu xian dian tai zhi zhao	44
+折合振子天线	zhe he zhen zi tian xian	35
+直频	zhi pin	20
+中继台	zhong ji tai	40
+驻波比	zhu bo bi	6
+驻波表	zhu bo biao	33

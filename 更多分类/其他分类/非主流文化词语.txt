@@ -1,0 +1,85 @@
+# 词库名称: 非主流文化词语
+# 词库分类: 其他
+# 词库描述: 欢迎补充！
+# 词条样例: 腐女、网语、吊车尾、范跑跑、快闪族
+# 解析词数: 78
+# 解析异常: 0
+
+按部就班	an bu jiu ban	23
+巴巴变	ba ba bian	73
+白音格力	bai yin ge li	53
+北京欢迎你	bei jing huan ying ni	11
+奔奔族	ben ben zu	72
+避孕套	bi yun tao	71
+避孕药	bi yun yao	70
+别碰我的男朋友	bie peng wo de nan peng you	2
+步步惊心	bu bu jing xin	22
+蔡骏	cai jun	78
+彩信相册	cai xin xiang ce	52
+测孕纸	ce yun zhi	69
+次贷危机	ci dai wei ji	51
+大漠谣	da mo yao	37
+吊车尾	diao che wei	68
+二代身份证	er dai shen fen zheng	29
+范跑跑	fan pao pao	67
+非主流	fei zhu liu	66
+腐女	fu nv	77
+芙蓉姐姐	fu rong jie jie	50
+鬼眼新娘	gui yan xin niang	21
+郭敬明经典语录	guo jing ming jing dian yu lu	5
+海师大艳照门	hai shi da yan zhao men	13
+很好很强大	hen hao hen qiang da	28
+很黄很暴力	hen huang hen bao li	27
+画魂道	hua hun dao	36
+华南虎照片事件	hua nan hu zhao pian shi jian	4
+极品公子	ji pin gong zi	20
+即时通讯	ji shi tong xun	49
+姜岩	jiang yan	76
+节能减排	jie neng jian pai	48
+京沪高速铁路	jing hu gao su tie lu	12
+快闪族	kuai shan zu	65
+两性生活史	liang xing sheng huo shi	10
+路金波	lu jin bo	64
+蛮荒记	man huang ji	35
+秘密社团	mi mi she tuan	47
+慕容雪村	mu rong xue cun	46
+木子美	mu zi mei	63
+痞子蔡	pi zi cai	62
+七界传说	qi jie chuan shuo	19
+人民心疼你	ren min xin teng ni	9
+伤心至死	shang xin zhi si	18
+神墓	shen mu	56
+什锦八宝饭	shi jin ba bao fan	26
+搜狐相册	sou hu xiang ce	45
+贪吃蛇大战	tan chi she da zhan	8
+坦克宝贝	tan ke bao bei	17
+腾讯相册	teng xun xiang ce	44
+天剑	tian jian	55
+天涯相册	tian ya xiang ce	43
+跳跳堂	tiao tiao tang	34
+跳跃之门	tiao yue zhi men	16
+哇塞	wa sai	75
+绾青丝	wan qing si	33
+网络三缺一	wang luo san que yi	7
+王千源事件	wang qian yuan shi jian	25
+网易泡泡	wang yi pao pao	42
+网易相册	wang yi xiang ce	41
+网友相册	wang you xiang ce	40
+网语	wang yu	74
+我爱你一生	wo ai ni yi sheng	24
+巫临异世	wu lin yi shi	15
+吴锡桑	wu xi sang	61
+信长之野望	xin chang zhi ye wang	6
+新社会	xin she hui	32
+新天上碑	xin tian shang bei	14
+新郑和	xin zheng he	31
+修炼魅力女人	xiu lian mei li nv ren	3
+雅虎相册	ya hu xiang ce	39
+颜文字	yan wen zi	60
+艳照门	yan zhao men	59
+一个馒头引发的血案	yi ge man tou yin fa de xue an	1
+又拍网	you pai wang	58
+战牌坊	zhan pai fang	30
+中国网民	zhong guo wang min	38
+周鸿祎	zhou hong yi	57
+诛仙	zhu xian	54

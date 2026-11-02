@@ -1,0 +1,118 @@
+# 词库名称: 蜜蜂仔的米业
+# 词库分类: 其他
+# 词库描述: 米业名词及品牌
+# 词条样例: 五丰行、华美、华泰、东禄兴、捷通、卓帆
+# 解析词数: 111
+# 解析异常: 0
+
+澳之星	ao zhi xing	2
+百搭米	bai da mi	53
+白燕牌	bai yan pai	13
+葆健油粘	bao jian you zhan	31
+北大荒	bei da huang	29
+昌皇	chang huang	81
+大成	da cheng	98
+大润发	da run fa	8
+大益	da yi	89
+得实	de shi	35
+顶上	ding shang	71
+东百	dong bai	1
+东禄兴	dong lu xing	104
+富源	fu yuan	95
+高盈丰	gao ying feng	111
+广百	guang bai	4
+广生林	guang sheng lin	109
+好有米	hao you mi	17
+宏城	hong cheng	103
+鸿福翔	hong fu xiang	90
+红水晶	hong shui jing	52
+鸿雁	hong yan	78
+华美	hua mei	108
+华泰	hua tai	106
+华通	hua tong	85
+吉之岛	ji zhi dao	6
+嘉雪	jia xue	75
+简约组合	jian yue zu he	38
+尖仔	jian zi	60
+捷通	jie tong	100
+金百合	jin bai he	42
+金蝶	jin die	70
+金舫	jin fang	62
+锦华	jin hua	83
+金葵	jin kui	10
+金麟	jin lin	63
+金妹	jin mei	49
+金泰象	jin tai xiang	69
+金豚	jin tun	11
+金象牌	jin xiang pai	72
+金熊	jin xiong	37
+金盈	jin ying	94
+口口	kou kou	44
+蓝绿紫	lan lv zi	40
+乐购	le gou	7
+利雅高	li ya gao	88
+靓虾王	liang xia wang	21
+岭南人家	ling nan ren jia	20
+龙佑	long you	36
+马坝油粘	ma ba you zhan	9
+漫哈浓香	man ha nong xiang	43
+美和	mei he	74
+孟乍隆	meng zha long	46
+米皇坊	mi huang fang	33
+咪佬	mi lao	30
+明达	ming da	101
+明宏	ming hong	102
+茉莉香米	mo li xiang mi	66
+品牌	pin pai	47
+清莱	qing lai	45
+琼利	qiong li	76
+润诚	run cheng	93
+圣白象	sheng bai xiang	39
+胜佳	sheng jia	5
+食尚鲜方	shi shang xian fang	80
+水晶	shui jing	51
+丝苗	si miao	61
+素可泰	su ke tai	16
+苏吝	su lin	12
+遂安	sui an	99
+穗穗平安	sui sui ping an	24
+穗香	sui xiang	48
+泰宝	tai bao	65
+泰国香米	tai guo xiang mi	73
+泰和牌	tai he pai	67
+泰稷	tai ji	34
+泰金香	tai jin xiang	41
+太粮	tai liang	32
+泰太妙厨	tai tai miao chu	15
+泰象	tai xiang	64
+泰香	tai xiang	68
+泰象莲花	tai xiang lian hua	22
+特等	te deng	26
+特选精米	te xuan jing mi	57
+天香	tian xiang	59
+万和兴	wan he xing	105
+万顺达	wan shun da	91
+文明商场	wen ming shang chang	84
+五常贡米	wu chang gong mi	27
+五丰行	wu feng xing	110
+乌汶	wu wen	18
+小农粘	xiao nong zhan	58
+信安	xin an	92
+汛大	xun da	86
+一德字	yi de zi	107
+一品农庄	yi pin nong zhuang	28
+银隆	yin long	77
+银粘	yin zhan	23
+银珠	yin zhu	50
+樱城	ying cheng	54
+盈佳	ying jia	87
+永升	yong sheng	79
+友谊	you yi	3
+油粘	you zhan	25
+御香龙品	yu xiang long pin	19
+粤宝	yue bao	56
+月光稻	yue guang dao	14
+粤之香	yue zhi xiang	55
+志茂	zhi mao	96
+钟氏	zhong shi	82
+卓帆	zhuo fan	97

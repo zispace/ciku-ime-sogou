@@ -1,0 +1,201 @@
+# 词库名称: 网游-仙剑
+# 词库分类: 其它
+# 词库描述: 更多《网游-仙剑》信息请浏览 http://xin.766.com/
+# 词条样例: 被动、采集、迟行咒、穿冲气诀、地面范围、蝶寝冬霜
+# 解析词数: 194
+# 解析异常: 0
+
+霸气合	ba qi he	194
+白蛇意志	bai she yi zhi	193
+被动	bei dong	192
+波泱缚	bo yang fu	191
+采集	cai ji	190
+采矿	cai kuang	189
+彩丝缚	cai si fu	188
+迟行咒	chi xing zhou	187
+叱咤	chi zha	4
+初到杭州	chu dao hang zhou	186
+穿冲气诀	chuan chong qi jue	185
+穿云指	chuan yun zhi	184
+地龙守势	di long shou shi	183
+地面	di mian	182
+地面范围	di mian fan wei	181
+蝶寝冬霜	die qin dong shuang	180
+蝶思秋雨	die si qiu yu	179
+蝶舞春风	die wu chun feng	178
+蝶衣舞者	die yi wu zhe	177
+蝶迎夏阳	die ying xia yang	176
+毒蛇拦路	du she lan lu	175
+渡血术	du xue shu	172
+毒牙锁喉	du ya suo hou	174
+毒牙钻	du ya zuan	173
+队友单体	dui you dan ti	171
+二式撕心	er shi si xin	170
+飞狐探云手	fei hu tan yun shou	169
+飞蛇逐日	fei she zhu ri	168
+飞霞彩丝	fei xia cai si	167
+酆都城	feng du cheng	7
+风灵化天术	feng ling hua tian shu	166
+风灵寄体	feng ling ji ti	165
+风灵狂飒咒	feng ling kuang sa zhou	164
+缝纫	feng ren	162
+风云激荡	feng yun ji dang	163
+浮梦之舞	fu meng zhi wu	161
+固元术	gu yuan shu	159
+古之巴国	gu zhi ba guo	160
+浩然玄罡	hao ran xuan gang	158
+狐步残形	hu bu can xing	157
+狐谋算计	hu mou suan ji	156
+汇灵	hui ling	154
+会神香	hui shen xiang	155
+活步诀	huo bu jue	153
+火灵炽炎咒	huo ling chi yan zhou	151
+火灵化天术	huo ling hua tian shu	150
+火灵寄体	huo ling ji ti	149
+活脉	huo mai	152
+技能名称	ji neng ming cheng	147
+疾行	ji xing	148
+夹尾势	jia wei shi	146
+剑穿日月	jian chuan ri yue	145
+剑分阴阳	jian fen yin yang	144
+剑罡	jian gang	138
+剑凌玄黄	jian ling xuan huang	143
+剑煞	jian sha	142
+剑侠	jian xia	141
+剑游太虚	jian you tai xu	140
+剑走乾坤	jian zou qian kun	139
+精怪秘境	jing guai mi jing	136
+惊落霆	jing luo ting	137
+聚心术	ju xin shu	135
+聚元诀	ju yuan jue	134
+卷残云	juan can yun	133
+雷灵掣电咒	lei ling che dian zhou	132
+雷灵化天术	lei ling hua tian shu	131
+雷灵寄体	lei ling ji ti	130
+雷霆震怒	lei ting zhen nu	129
+类型	lei xing	128
+冷却时间	leng que shi jian	127
+炼器	lian qi	126
+练气士	lian qi shi	125
+两仪剑气	liang yi jian qi	124
+灵爆咒	ling bao zhou	123
+灵狐食日	ling hu shi ri	122
+灵狐夜隐	ling hu ye yin	121
+灵击咒	ling ji zhou	120
+灵破咒	ling po zhou	119
+灵气障	ling qi zhang	118
+灵蛇出洞	ling she chu dong	117
+灵蛇刀客	ling she dao ke	116
+灵蛇蜕幻	ling she tui huan	115
+灵蛇舞动	ling she wu dong	114
+灵噬咒	ling shi zhou	113
+灵血挪移	ling xue nuo yi	112
+灵震咒	ling zhen zhou	111
+流尘彩丝	liu chen cai si	110
+六式蔽空	liu shi bi kong	108
+流云之舞	liu yun zhi wu	109
+乱葬岗	luan zang gang	107
+罗织乾坤	luo zhi qian kun	106
+莽蛇归山	mang she gui shan	105
+媚眼势	mei yan shi	104
+猛蛇望月	meng she wang yue	103
+灭魂击	mie hun ji	102
+冥蛇炼月	ming she lian yue	8
+目标	mu biao	101
+目标单体	mu biao dan ti	100
+霓裳彩衣	ni chang cai yi	99
+逆鳞	ni lin	98
+逆血汇灵	ni xue hui ling	97
+蹑足势	nie zu shi	2
+凝神诀	ning shen jue	96
+凝视	ning shi	95
+怒叱	nu chi	94
+盘根缠	pan gen chan	93
+破甲咒	po jia zhou	92
+气合	qi he	91
+气合同归	qi he tong gui	90
+气环动止	qi huan dong zhi	89
+气疗术	qi liao shu	88
+气灵幻化	qi ling huan hua	87
+沁露鳞粉	qin lu lin fen	85
+禽形咒	qin xing zhou	86
+青蛇缠身	qing she chan shen	84
+穹苍天惊震	qiong cang tian jing zhen	3
+软筋香	ruan jin xiang	83
+三式断意	san shi duan yi	82
+山龙攻势	shan long gong shi	81
+伤害	shang hai	80
+摄魂	she hun	77
+蛇音鬼嘲	she yin gui chao	79
+蛇影随形	she ying sui xing	78
+施放时间	shi fang shi jian	76
+试炼洞窟	shi lian dong ku	74
+蚀魔香	shi mo xiang	75
+鼠洞	shu dong	72
+赎魂舞	shu hun wu	73
+水灵寒冰咒	shui ling han bing zhou	71
+水灵化天术	shui ling hua tian shu	70
+水灵寄体	shui ling ji ti	69
+瞬发	shun fa	68
+说明	shuo ming	67
+四式绝气	si shi jue qi	66
+太乙破龙鸣	tai yi po long ming	65
+天遁术	tian dun shu	64
+天狐吞月	tian hu tun yue	63
+通劲诀	tong jin jue	62
+土灵化天术	tu ling hua tian shu	61
+土灵寄体	tu ling ji ti	60
+土灵流砂咒	tu ling liu sha zhou	59
+推手	tui shou	58
+万蛇刀势	wan she dao shi	57
+五彩鳞粉	wu cai lin fen	55
+无极	wu ji	56
+五灵师	wu ling shi	54
+五式伤动	wu shi shang dong	53
+五玄真力	wu xuan zhen li	52
+袭人香	xi ren xiang	51
+仙灵幻境	xian ling huan jing	49
+先天气合	xian tian qi he	50
+陷垠鎏	xian yin liu	48
+香踪觅	xiang zong mi	47
+消业术	xiao ye shu	46
+邪念势	xie nian shi	45
+馨风之舞	xin feng zhi wu	6
+行云小步	xing yun xiao bu	44
+玄华玉气贯	xuan hua yu qi guan	43
+玄灵嫁衣	xuan ling jia yi	42
+玄气内劲	xuan qi nei jin	41
+玄气易血	xuan qi yi xue	40
+学习等级	xue xi deng ji	39
+耀灵术	yao ling shu	38
+冶铁	ye tie	37
+一式破体	yi shi po ti	36
+移形换位	yi xing huan wei	35
+意转天枢	yi zhuan tian shu	34
+隐式	yin shi	33
+隐式碍	yin shi ai	32
+隐式敕	yin shi chi	18
+隐式宕	yin shi dang	20
+隐式惰	yin shi duo	31
+隐式厄	yin shi e	30
+隐式惶	yin shi huang	29
+隐式惑	yin shi huo	28
+隐式劫	yin shi jie	27
+隐式竭	yin shi jie	26
+隐式掠	yin shi lue	25
+隐式煞	yin shi sha	24
+隐式殇	yin shi shang	19
+隐式妄	yin shi wang	23
+隐式扬	yin shi yang	22
+隐式滞	yin shi zhi	21
+萦魂之舞	ying hun zhi wu	5
+悠然香	you ran xiang	17
+雩虹鳞粉	yu hong lin fen	1
+狱蛇解	yu she jie	16
+元灵归心术	yuan ling gui xin shu	15
+元灵晋体	yuan ling jin ti	14
+诈死势	zha si shi	13
+招架	zhao jia	12
+主动	zhu dong	11
+自身	zi shen	10
+自身范围	zi shen fan wei	9

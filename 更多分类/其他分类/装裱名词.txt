@@ -1,0 +1,91 @@
+# 词库名称: 装裱名词
+# 词库分类: 其他
+# 词库描述: 装裱名词
+# 词条样例: 反复托、画心托纸、三色式装裱、通景屏、托法
+# 解析词数: 84
+# 解析异常: 0
+
+包首	bao shou	84
+裱褙	biao bei	29
+裱背十三科	biao bei shi san ke	57
+册页	ce ye	56
+长卷	chang juan	28
+褫画	chi hua	1
+搭杆	da gan	83
+大托	da tuo	55
+吊屏	diao ping	27
+斗方	dou fang	82
+对联	dui lian	54
+二色式装裱	er se shi zhuang biao	26
+反复托	fan fu tuo	81
+飞衬	fei chen	53
+废肩	fei jian	80
+飞托	fei tuo	25
+复背	fu bei	52
+复画	fu hua	24
+复托	fu tuo	79
+挂绳	gua sheng	51
+挂轴	gua zhou	23
+海幔	hai man	50
+海幕	hai mu	78
+横卷	heng juan	22
+横披	heng pi	77
+蝴蝶装	hu die zhuang	49
+画杆	hua gan	21
+画心托纸	hua xin tuo zhi	76
+画轴	hua zhou	48
+潢治	huang zhi	30
+匠	jiang	20
+揭裱	jie biao	75
+锦眉	jin mei	47
+京裱	jing biao	19
+镜片	jing pian	73
+惊绳	jing sheng	74
+镜心	jing xin	45
+惊燕带	jing yan dai	46
+经折式	jing zhe shi	18
+卷轴	juan zhou	17
+立轴	li zhou	72
+命纸	ming zhi	44
+配纸	pei zhi	16
+屏板	ping ban	71
+全色	quan se	43
+染古	ran gu	15
+三色式装裱	san se shi zhuang biao	70
+诗堂	shi tang	14
+湿托	shi tuo	42
+手卷	shou juan	69
+苏裱	su biao	41
+套边	tao bian	13
+通景屏	tong jing ping	68
+推蓬式	tui peng shi	40
+托	tuo	12
+托法	tuo fa	67
+托料	tuo liao	39
+托镶料	tuo xiang liao	11
+尾纸	wei zhi	66
+小托	xiao tuo	38
+宣和式圈小边	xuan he shi quan xiao bian	10
+宣和装	xuan he zhuang	65
+砑画	ya hua	2
+一色式装裱	yi se shi zhuang biao	37
+引首	yin shou	9
+玉池	yu chi	64
+折扇面	zhe shan mian	36
+直托	zhi tuo	8
+纸镶绫边	zhi xiang ling bian	63
+中堂	zhong tang	35
+轴头	zhou tou	7
+转边	zhuan bian	62
+装	zhuang	34
+装背	zhuang bei	6
+装背匠	zhuang bei jiang	61
+撞边	zhuang bian	58
+装裱	zhuang biao	31
+装褾	zhuang biao	5
+装褫	zhuang chi	3
+装池	zhuang chi	33
+装潢	zhuang huang	4
+装潢手	zhuang huang shou	59
+装治	zhuang zhi	60
+装轴	zhuang zhou	32

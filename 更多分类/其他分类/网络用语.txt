@@ -1,0 +1,142 @@
+# 词库名称: 网络用语
+# 词库分类: 其他
+# 词库描述: 我参与的词库 我提交的记录
+# 词条样例: 楼主、小吧主、楼上的、楼下的、天联世纪
+# 解析词数: 135
+# 解析异常: 0
+
+暗黑之门	an hei zhi men	7
+八八	ba ba	108
+霸王大陆	ba wang da lu	70
+吧主	ba zhu	132
+版主	ban zhu	133
+宝贝坦克	bao bei tan ke	33
+飚车	biao che	67
+布里斯托探险队	bu li si tuo tan xian dui	4
+布鲁布鲁卡卡	bu lu bu lu ka ka	35
+苍天	cang tian	93
+超级乐者	chao ji le zhe	49
+超级跑跑	chao ji pao pao	97
+超级武林大富翁	chao ji wu lin da fu weng	36
+超级舞者	chao ji wu zhe	82
+赤壁	chi bi	14
+春秋	chun qiu	83
+大话西游	da hua xi you	95
+第九城市	di jiu cheng shi	122
+顶贴	ding tie	135
+丢丢球	diu diu qiu	25
+风火之旅	feng huo zhi lv	18
+疯狂赛车	feng kuang sai che	48
+封神榜	feng shen bang	86
+封印传说	feng yin chuan shuo	20
+风云	feng yun	64
+副版主	fu ban zhu	131
+富甲西游	fu jia xi you	21
+功夫世界	gong fu shi jie	16
+管理员	guan li yuan	129
+光通	guang tong	116
+光宇华夏	guang yu hua xia	113
+光之国度	guang zhi guo du	30
+合金战纪	he jin zhan ji	29
+华夏	hua xia	79
+欢乐数码	huan le shu ma	110
+幻想	huan xiang	63
+黄易	huang yi	15
+嘉游	jia you	114
+剑侠情缘	jian xia qing yuan	80
+江湖	jiang hu	74
+街头篮球	jie tou lan qiu	56
+金山	jin shan	125
+锦天科技	jin tian ke ji	106
+劲乐团	jin yue tuan	75
+惊天动地	jing tian dong di	91
+劲舞世界	jing wu shi jie	8
+劲舞团	jing wu tuan	87
+九城	jiu cheng	123
+久游网	jiu you wang	43
+巨人	ju ren	32
+开创世纪	kai chuang shi ji	23
+凯旋	kai xuan	54
+李振铭	li zhen ming	92
+烈焰飞雪	lie yan fei xue	24
+龙骑士	long qi shi	31
+龙腾世界	long teng shi jie	5
+楼上的	lou shang de	127
+楼下的	lou xia de	126
+楼主	lou zhu	134
+乱世王权	luan shi wang quan	2
+乱武	luan wu	26
+冒险岛	mao xian dao	51
+盟邦	meng bang	109
+梦幻古龙	meng huan gu long	10
+梦幻国度	meng huan guo du	47
+梦幻西游	meng huan xi you	84
+密传	mi chuan	52
+命运	ming yun	78
+魔力宝贝	mo li bao bei	81
+摩力游	mo li you	104
+魔兽世界	mo shou shi jie	60
+魔域	mo yu	53
+炮炮火枪手	pao pao huo qiang shou	99
+跑跑卡丁车	pao pao ka ding che	68
+泡泡堂	pao pao tang	85
+奇迹	qi ji	55
+奇迹世界	qi ji shi jie	73
+热血江湖	re xue jiang hu	69
+三国	san guo	45
+三国群英传	san guo qun ying zhuan	57
+神迹	shen ji	88
+神泣	shen qi	65
+盛大	sheng da	42
+盛大网络	sheng da wang luo	44
+生肖传说	sheng xiao chuan shuo	9
+圣传	sheng zhuan	22
+世纪天成	shi ji tian cheng	124
+世嘉	shi jia	115
+史克威尔艾尼克斯	shi ke wei er ai ni ke si	100
+时空之泪	shi kong zhi lei	27
+十面埋伏	shi mian mai fu	94
+水浒	shui hu	76
+搜狐	sou hu	120
+特勤队	te qin dui	40
+特种部队	te zhong bu dui	37
+腾讯	teng xun	117
+天黑请闭眼	tian hei qing bi yan	6
+天联世纪	tian lian shi ji	121
+天龙八部	tian long ba bu	46
+天晴	tian qing	119
+天晴数码	tian qing shu ma	118
+天堂	tian tang	62
+天游	tian you	39
+挑战	tiao zhan	77
+铁血迷情	tie xue mi qing	1
+童年	tong nian	13
+完美世界	wan mei shi jie	58
+网域	wang yu	111
+网元网	wang yuan wang	41
+蜗牛舞街区	wo niu wu jie qu	38
+舞街区	wu jie qu	96
+武林外传	wu lin wai zhuan	59
+希望	xi wang	66
+小吧主	xiao ba zhu	130
+笑闹天宫	xiao nao tian gong	12
+新浪	xin lang	107
+新石器	xin shi qi	61
+新蜀山剑侠	xin shu shan jian xia	11
+新天翼之链	xin tian yi zhi lian	98
+雄霸天下	xiong ba tian xia	34
+迅雷舞街区	xun lei wu jie qu	90
+寻仙	xun xian	72
+炎黄传说	yan huang chuan shuo	19
+一起玩	yi qi wan	112
+倚天	yi tian	50
+永恒之塔	yong heng zhi ta	3
+遊戲新幹線	you hu xin gan xian	103
+游戏新干线	you xi xin gan xian	102
+悠游网	you you wang	101
+征途	zheng tu	89
+支持	zhi chi	128
+纸客帝国	zhi ke di guo	17
+中广	zhong guang	105
+诛仙	zhu xian	71
+卓越之剑	zhuo yue zhi jian	28

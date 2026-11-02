@@ -1,0 +1,63 @@
+# 词库名称: 网店交流
+# 词库分类: 其他
+# 词库描述: 网店交流语言
+# 词条样例: 欢迎光临、我现在有事、我要吃饭了、电脑、财付通
+# 解析词数: 56
+# 解析异常: 0
+
+不包	bu bao	30
+不好意思啊	bu hao yi si a	50
+不还价	bu huan jia	1
+不能	bu neng	28
+不清楚	bu qing chu	15
+不容易	bu rong yi	2
+不行	bu xing	27
+财付通	cai fu tong	40
+重启	chong qi	46
+灯泡	deng pao	8
+低档	di dang	24
+电脑	dian nao	47
+高档	gao dang	22
+公司	gong si	35
+故障	gu zhang	45
+光线	guang xian	11
+还行	hai xing	25
+好的	hao de	26
+欢迎光临	huan ying guang lin	55
+汇款	hui kuan	37
+交易方法	jiao yi fang fa	38
+距离	ju li	12
+看不见	kan bu jian	14
+看不清	kan bu qing	13
+可以	ke yi	29
+快递	kuai di	36
+离开一会	li kai yi hui	51
+亮度	liang du	10
+明暗	ming an	6
+模糊	mo hu	16
+耐用	nai yong	4
+您好	nin hao	56
+片薄	pian bao	19
+片厚	pian hou	20
+平邮	ping you	31
+请稍等	qing shao deng	53
+清晰度	qing xi du	17
+日光灯	ri guang deng	9
+容易	rong yi	3
+申通快递	shen tong kuai di	34
+死机	si ji	44
+太阳	tai yang	7
+网银	wang yin	39
+我现在有事	wo xian zai you shi	52
+我要吃饭了	wo yao chi fan le	49
+我要下网了	wo yao xia wang le	48
+我正忙着	wo zheng mang zhe	54
+一般	yi ban	21
+有什么问题吗	you shen me wen ti ma	42
+邮政快递	you zheng kuai di	32
+圆通快递	yuan tong kuai di	33
+在线	zai xian	43
+支付宝	zhi fu bao	41
+质量	zhi liang	18
+纸张	zhi zhang	5
+中档	zhong dang	23

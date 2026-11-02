@@ -1,0 +1,99 @@
+# 词库名称: dota人物，道具
+# 词库分类: 其他
+# 词库描述: dota的人物道具别名，是大家游戏时习惯的英雄道具简约叫法，多是两个字。
+# 词条样例: 火枪、冰女、隐形刺客、德鲁伊、蛇发
+# 解析词数: 92
+# 解析异常: 0
+
+白牛	bai niu	40
+半人马	ban ren ma	64
+变体	bian ti	84
+冰女	bing nv	88
+兵线	bing xian	3
+潮汐	chao xi	44
+沉默	chen mo	49
+大炮	da pao	9
+德鲁伊	de lu yi	79
+敌法	di fa	61
+电魂	dian hun	69
+点金	dian jin	13
+毒龙	du long	70
+恶魔巫医	e mo wu yi	56
+防守	fang shou	5
+风杖	feng zhang	11
+斧王	fu wang	37
+钢背猪	gang bei zhu	89
+狗头	gou tou	26
+骨法	gu fa	45
+骨弓	gu gong	72
+光法	guang fa	46
+黑暗	hei an	60
+蝴蝶	hu die	17
+幻影	huan ying	50
+幻影刀	huan ying dao	18
+毁灭	hui mie	28
+辉耀	hui yao	25
+混沌	hun dun	53
+火枪	huo qiang	90
+假腿	jia tui	12
+剑圣	jian sheng	78
+筋骨	jin gu	7
+精华	jing hua	24
+剧毒	ju du	55
+巨魔	ju mo	67
+骷髅王	ku lou wang	75
+狂战	kuang zhan	19
+拉兵线	la bing xian	2
+狼人	lang ren	52
+雷神	lei shen	10
+炼金	lian jin	33
+灵魂	ling hun	86
+流浪	liu lang	80
+龙骑士	long qi shi	62
+掠夺	lue duo	16
+落煞	luo sha	8
+梅肯	mei ken	22
+猛犸	meng ma	54
+秘法	mi fa	20
+谜团	mi tuan	47
+末日	mo ri	87
+牧师	mu shi	31
+那加	na jia	82
+牛头	niu tou	83
+全能	quan neng	59
+散夜	san ye	23
+沙王	sha wang	92
+山丘	shan qiu	85
+赏金	shang jin	63
+蛇发	she fa	77
+圣殿指环	sheng dian zhi huan	4
+兽王	shou wang	91
+树人	shu ren	48
+术士	shu shi	27
+刷新	shua xin	15
+双头龙	shuang tou long	34
+死灵法师	si ling fa shi	42
+死灵书	si ling shu	21
+死骑	si qi	35
+死亡先知	si wang xian zhi	57
+痛苦女王	tong ku nv wang	73
+痛苦之源	tong ku zhi yuan	43
+屠夫	tu fu	41
+拖兵线	tuo bing xian	1
+巫医	wu yi	29
+小歪	xiao wai	66
+熊猫	xiong mao	65
+虚空	xu kong	71
+血魔	xue mo	36
+羊刀	yang dao	14
+夜魔	ye mo	76
+隐形刺客	yin xing ci ke	81
+影魔	ying mo	38
+幽鬼	you gui	30
+育母	yu mu	51
+渔人	yu ren	74
+月女	yue nv	32
+月骑	yue qi	68
+折磨	zhe mo	58
+蜘蛛	zhi zhu	39
+装甲	zhuang jia	6

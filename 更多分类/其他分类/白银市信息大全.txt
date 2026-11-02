@@ -1,0 +1,223 @@
+# 词库名称: 白银市信息大全
+# 词库分类: 其他
+# 词库描述: 官方推荐，344个省市人文地理信息。来源于地图搜索数据，按照网民输入习惯精心筛选使用最多的词条，包含城市地名、方言、交通、购物、餐饮等各种信息，您的城市专属词库。
+# 词条样例: 平川、大肉面、定西、木你、到兰州、兰州了
+# 解析词数: 216
+# 解析异常: 0
+
+白银	bai yin	211
+白银的	bai yin de	149
+白银饭店	bai yin fan dian	57
+白银公司	bai yin gong si	59
+白银监狱	bai yin jian yu	17
+白银了	bai yin le	145
+白银吗	bai yin ma	53
+白银呢	bai yin ne	84
+白银区	bai yin qu	96
+白银人	bai yin ren	48
+白银市	bai yin shi	159
+白银西	bai yin xi	52
+北滩	bei tan	89
+北滩乡	bei tan xiang	24
+北湾镇	bei wan zhen	22
+变不来	bian bu lai	105
+草窝滩	cao wo tan	32
+草窝滩镇	cao wo tan zhen	9
+长通厂	chang tong chang	37
+吃上些	chi shang xie	138
+出单亲家庭	chu dan qin jia ting	2
+除以上	chu yi shang	33
+从兰州	cong lan zhou	168
+大方都	da fang dou	44
+打拉池	da la chi	56
+大芦	da lu	79
+大芦乡	da lu xiang	16
+大肉面	da rou mian	213
+大十字	da shi zi	204
+大水头	da shui tou	67
+到白银	dao bai yin	103
+到甘肃	dao gan su	98
+到兰州	dao lan zhou	200
+定西	ding xi	209
+东山路	dong shan lu	134
+东升乡	dong sheng xiang	39
+东湾	dong wan	173
+东湾镇	dong wan zhen	26
+对对的	dui dui de	189
+二十一冶	er shi yi ye	38
+福利区	fu li qu	127
+尕爹	ga die	125
+甘沟	gan gou	117
+甘南州	gan nan zhou	95
+甘肃白银	gan su bai yin	68
+甘肃省	gan su sheng	207
+甘肃省白银市	gan su sheng bai yin shi	27
+甘肃移动	gan su yi dong	99
+甘州区	gan zhou qu	130
+高湾乡	gao wan xiang	20
+公一	gong yi	112
+郭城	guo cheng	158
+国芳百盛	guo fang bai sheng	86
+旱平川	han ping chuan	64
+好着来	hao zhe lai	186
+好着没	hao zhe mei	195
+河西学院	he xi xue yuan	166
+合作市	he zuo shi	97
+黑兰州	hei lan zhou	161
+红水	hong shui	167
+回白银	hui bai yin	87
+会宁	hui ning	202
+会宁的	hui ning de	71
+会宁县	hui ning xian	82
+会师楼	hui shi lou	43
+会师镇	hui shi zhen	30
+家对	jia dui	206
+家世界	jia shi jie	190
+家算了	jia suan le	119
+蒋家湾	jiang jia wan	74
+奖学金和助学金	jiang xue jin he zhu xue jin	7
+进村进社	jin cun jin she	122
+金鱼公园	jin yu gong yuan	34
+靖煤	jing mei	45
+经全班	jing quan ban	8
+景泰	jing tai	215
+景泰的	jing tai de	72
+景泰县	jing tai xian	83
+靖远	jing yuan	199
+靖远的	jing yuan de	70
+靖远四中	jing yuan si zhong	14
+靖远县	jing yuan xian	92
+靖远羊羔肉	jing yuan yang gao rou	214
+靠前者	kao qian zhe	6
+可笑不	ke xiao bu	185
+矿一中	kuang yi zhong	143
+来白银	lai bai yin	75
+兰理工	lan li gong	110
+兰州军区	lan zhou jun qu	123
+兰州了	lan zhou le	198
+兰州吗	lan zhou ma	144
+兰州呢	lan zhou ne	177
+兰州商学院	lan zhou shang xue yuan	147
+联村联户	lian cun lian hu	63
+临潭	lin tan	136
+刘川乡	liu chuan xiang	21
+陇南	long nan	201
+芦阳	lu yang	102
+芦阳镇	lu yang zhen	28
+每日甘肃	mei ri gan su	42
+糜滩	mi tan	55
+糜滩乡	mi tan xiang	10
+面片子	mian pian zi	155
+木就	mu jiu	187
+木你	mu ni	203
+那笨笨	na ben ben	153
+南山剑	nan shan jian	1
+你好着没	ni hao zhe mei	120
+你咋的呢	ni za de ne	139
+你在白银	ni zai bai yin	69
+你在兰州	ni zai lan zhou	178
+年钱	nian qian	172
+牛大碗	niu da wan	133
+诺心	nuo xin	176
+欧式街	ou shi jie	124
+盘旋路	pan xuan lu	181
+啤酒摊	pi jiu tan	150
+平堡	ping bao	47
+平川	ping chuan	216
+平川的	ping chuan de	62
+平川区	ping chuan qu	85
+苹果街	ping guo jie	46
+破烦的	po fan de	182
+破烦死了	po fan si le	156
+强湾	qiang wan	65
+庆城	qing cheng	191
+去白银	qu bai yin	90
+去兰州	qu lan zhou	196
+去兰州了	qu lan zhou le	106
+如规定	ru gui ding	5
+三角花园	san jiao hua yuan	164
+三滩	san tan	114
+三姊妹	san zi mei	148
+山丹	shan dan	197
+上兰州	shang lan zhou	142
+糁饭	shen fan	60
+寿鹿山	shou lu shan	51
+双联	shuang lian	170
+水川	shui chuan	131
+水川镇	shui chuan zhen	23
+水泉	shui quan	180
+四个山	si ge shan	73
+四龙路	si long lu	41
+四龙镇	si long zhen	25
+寺滩乡	si tan xiang	15
+搜浩	sou hao	91
+桃花山	tao hua shan	179
+条山	tiao shan	101
+铁木山	tie mu shan	212
+铜城	tong cheng	171
+铜业公司	tong ye gong si	19
+头不对	tou bu dui	111
+头不合适	tou bu he shi	129
+头寨	tou zhai	50
+王家山	wang jia shan	115
+王岘	wang xian	36
+魏矿	wei kuang	78
+为民富民	wei min fu min	18
+我不可笑	wo bu ke xiao	132
+我兰州	wo lan zhou	140
+我去兰州	wo qu lan zhou	109
+我在白银	wo zai bai yin	80
+我在兰州	wo zai lan zhou	183
+武川	wu chuan	194
+五佛	wu fo	88
+五合	wu he	162
+五合乡	wu he xiang	29
+吴家川	wu jia chuan	54
+乌兰山	wu lan shan	58
+乌兰镇	wu lan zhen	113
+五一街	wu yi jie	146
+西北师大	xi bei shi da	165
+西峰	xi feng	208
+西峰区	xi feng qu	108
+喜泉镇	xi quan zhen	13
+闲的呢	xian de ne	175
+闲着来	xian zhe lai	116
+相同名次	xiang tong ming ci	3
+向阳村	xiang yang cun	107
+新堡子	xin bu zi	94
+新墩	xin dun	126
+行呢么	xing ne me	141
+羊羔肉	yang gao rou	157
+冶力关	ye li guan	160
+一条山镇	yi tiao shan zhen	11
+一万名	yi wan ming	169
+银光	yin guang	193
+银光公司	yin guang gong si	12
+银山路	yin shan lu	93
+永丰街	yong feng jie	66
+友好路	you hao lu	135
+袁占亭	yuan zhan ting	49
+云锦苑	yun jin yuan	35
+咋料	za liao	174
+咋去呢	za qu ne	152
+咋送	za song	192
+在白银	zai bai yin	128
+在会宁	zai hui ning	81
+在景泰	zai jing tai	61
+在靖远	zai jing yuan	77
+在兰州	zai lan zhou	205
+在平川	zai ping chuan	76
+在张掖	zai zhang ye	118
+张家川	zhang jia chuan	121
+张晓彦	zhang xiao yan	40
+张掖	zhang ye	210
+张掖的	zhang ye de	137
+张掖人	zhang ye ren	104
+张掖市	zhang ye shi	154
+中川	zhong chuan	184
+钟鼓楼	zhong gu lou	188
+中泉	zhong quan	163
+种田乡	zhong tian xiang	4
+卓尼	zhuo ni	151
+资格后	zi ge hou	31
+最低折	zui di zhe	100

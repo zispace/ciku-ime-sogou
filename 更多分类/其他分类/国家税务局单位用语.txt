@@ -1,0 +1,199 @@
+# 词库名称: 国家税务局单位用语
+# 词库分类: 其他
+# 词库描述: 单位常用词语
+# 词条样例: 纳税人税种登记表、核准执业证件、纳税人存款帐户帐号报告表、申请受理、税源管理部门
+# 解析词数: 192
+# 解析异常: 0
+
+办税服务厅	ban shui fu wu ting	178
+变更登记	bian geng deng ji	164
+财务专用章或发票专用章印模发票验旧	cai wu zhuan yong zhang huo fa piao zhuan yong zhang yin mo fa piao yan jiu	98
+长期停业	chang qi ting ye	2
+陈述申辩笔录	chen shu shen bian bi lu	35
+处理意见书	chu li yi jian shu	127
+储蓄存款利息所得扣缴个人所得税	chu xu cun kuan li xi suo de kou jiao ge ren suo de shui	48
+储蓄存款利息所得扣缴个人所得税报告表储蓄存款利息所得税纳税申报	chu xu cun kuan li xi suo de kou jiao ge ren suo de shui bao gao biao chu xu cun kuan li xi suo de shui na shui shen bao	47
+代监开发票分户明细账	dai jian kai fa piao fen hu ming xi zhang	88
+代开发票分户明细帐	dai kai fa piao fen hu ming xi zhang	82
+代开发票分类明细帐	dai kai fa piao fen lei ming xi zhang	81
+代开发票情况统计表	dai kai fa piao qing kuang tong ji biao	83
+代开普通发票申请审批表	dai kai pu tong fa piao shen qing shen pi biao	92
+代开增值税专用发票缴纳税款申报单税票作废	dai kai zeng zhi shui zhuan yong fa piao jiao na shui kuan shen bao dan shui piao zuo fei	73
+代开增值税专用发票申请表	dai kai zeng zhi shui zhuan yong fa piao shen qing biao	80
+代征代扣	dai zheng dai kou	49
+代征代扣结报单	dai zheng dai kou jie bao dan	46
+代征范围	dai zheng fan wei	54
+代征期限	dai zheng qi xian	52
+代征税款的缴库期限	dai zheng shui kuan de jiao ku qi xian	51
+登记证正副本	deng ji zheng zheng fu ben	161
+典型调查情况登记簿	dian xing diao cha qing kuang deng ji bu	22
+定额公示	ding e gong shi	21
+定期定额	ding qi ding e	145
+定期定额个体工商户税纳税分月汇总申报表	ding qi ding e ge ti gong shang hu shui na shui fen yue hui zong shen bao biao	14
+定期定额户自行申报申请变更纳税定额表核定定额	ding qi ding e hu zi xing shen bao shen qing bian geng na shui ding e biao he ding ding e	25
+法定代表人居民身份证号码	fa ding dai biao ren ju min shen fen zheng hao ma	158
+法定代表人业主	fa ding dai biao ren ye zhu	184
+罚款	fa kuan	152
+发票及证件缴销	fa piao ji zheng jian jiao xiao	135
+发票缴销登记表	fa piao jiao xiao deng ji biao	138
+发票缴销情况分户情况统计表	fa piao jiao xiao qing kuang fen hu qing kuang tong ji biao	70
+发票缴销情况分类统计表	fa piao jiao xiao qing kuang fen lei tong ji biao	71
+发票联记帐联存根联	fa piao lian ji zhang lian cun gen lian	87
+发票领购簿	fa piao ling gou bu	150
+发票审验缴销岗	fa piao shen yan jiao xiao gang	106
+发票验旧报告表	fa piao yan jiu bao gao biao	97
+防伪税控	fang wei shui kong	120
+房屋土地车船情况登记表财务会计制度及核算软件备案报告书	fang wu tu di che chuan qing kuang deng ji biao cai wu kuai ji zhi du ji he suan ruan jian bei an bao gao shu	182
+非正常户处理	fei zheng chang hu chu li	113
+非正常户认定登记表	fei zheng chang hu ren ding deng ji biao	116
+封存未使用完的发票	feng cun wei shi yong wan de fa piao	151
+告知后超过三日处罚的可不作陈述申辩笔录	gao zhi hou chao guo san ri chu fa de ke bu zuo chen shu shen bian bi lu	34
+个体工商户	ge ti gong shang hu	43
+个体工商户定额核定汇总审批表	ge ti gong shang hu ding e he ding hui zong shen pi biao	19
+个体工商户定额核定审批表	ge ti gong shang hu ding e he ding shen pi biao	20
+个体工商户定期定额	ge ti gong shang hu ding qi ding e	27
+个体工商户税收定期定额管理办法	ge ti gong shang hu shui shou ding qi ding e guan li ban fa	24
+公告	gong gao	115
+工商行政管理	gong shang xing zheng guan li	144
+工商营业执照	gong shang ying ye zhi zhao	189
+归档	gui dang	165
+国家税务局系统行政性收费专用收据	guo jia shui wu ju xi tong xing zheng xing shou fei zhuan yong shou ju	93
+核定定额通知书	he ding ding e tong zhi shu	18
+核实	he shi	175
+核准	he zhun	141
+核准执业证件	he zhun zhi ye zheng jian	188
+货物劳务清单	huo wu lao wu qing dan	89
+稽查	ji cha	137
+稽核比对	ji he bi dui	64
+计税依据	ji shui yi ju	53
+简易处罚	jian yi chu fa	38
+缴款期限	jiao kuan qi xian	11
+结清	jie qing	155
+金税工程	jin shui gong cheng	108
+金税卡核准	jin shui ka he zhun	119
+经办人	jing ban ren	75
+经营地点	jing ying di dian	39
+居民身份证	ju min shen fen zheng	183
+居民身份证或其他有效身份证件号码	ju min shen fen zheng huo qi ta you xiao shen fen zheng jian hao ma	40
+扣缴义务人登记表	kou jiao yi wu ren deng ji biao	157
+两簿	liang bu	28
+漏管户	lou guan hu	174
+履行纳税义务	lv xing na shui yi wu	103
+纳税检查报告表	na shui jian cha bao gao biao	132
+纳税检查情况	na shui jian cha qing kuang	131
+纳税检查情况详细说明	na shui jian cha qing kuang xiang xi shuo ming	130
+纳税人	na shui ren	179
+纳税人编码	na shui ren bian ma	171
+纳税人存款帐户帐号报告表	na shui ren cun kuan zhang hu zhang hao bao gao biao	181
+纳税人名称	na shui ren ming cheng	8
+纳税人票种核定申请审批表	na shui ren piao zhong he ding shen qing shen pi biao	101
+纳税人识别号	na shui ren shi bie hao	41
+纳税人税种登记表	na shui ren shui zhong deng ji biao	190
+纳税申报类	na shui shen bao lei	13
+票表稽核	piao biao ji he	65
+票款结报手册	piao kuan jie bao shou ce	50
+普通发票	pu tong fa piao	76
+普通发票检查报告表	pu tong fa piao jian cha bao gao biao	128
+企业所得税检查报告表	qi ye suo de shui jian cha bao gao biao	126
+欠税	qian shui	105
+欠税税种	qian shui shui zhong	45
+欠税余额和当期新发生的欠税金额	qian shui yu e he dang qi xin fa sheng de qian shui jin e	44
+清缴税款	qing jiao shui kuan	125
+取消一般纳税人资格	qu xiao yi ban na shui ren zi ge	69
+认定资格	ren ding zi ge	122
+申报	shen bao	15
+申报期限	shen bao qi xian	10
+申报征收岗	shen bao zheng shou gang	147
+身份证复印件	shen fen zheng fu yin jian	90
+审核审批	shen he shen pi	143
+申请受理	shen qing shou li	180
+适用税目	shi yong shui mu	166
+失踪纳税人公告	shi zong na shui ren gong gao	104
+首次领购发票申请审批表	shou ci ling gou fa piao shen qing shen pi biao	99
+双方介绍信	shuang fang jie shao xin	91
+税控两费收取	shui kong liang fei shou qu	95
+税款清缴	shui kuan qing jiao	136
+税票重打	shui piao zhong da	72
+税票作废	shui piao zuo fei	94
+税收管理员	shui shou guan li yuan	173
+税收优惠	shui shou you hui	107
+税务登记	shui wu deng ji	191
+税务登记变更表	shui wu deng ji bian geng biao	163
+税务登记管理岗	shui wu deng ji guan li gang	177
+税务登记证复印件	shui wu deng ji zheng fu yin jian	79
+税务登记证正副本	shui wu deng ji zheng zheng fu ben	149
+税务机关代开统一发票	shui wu ji guan dai kai tong yi fa piao	86
+税务机关发放的原税务登记资料	shui wu ji guan fa fang de yuan shui wu deng ji zi liao	162
+税务事项通知书	shui wu shi xiang tong zhi shu	134
+税务违法案件审查终结报告	shui wu wei fa an jian shen cha zhong jie bao gao	29
+税务文书传递卡和税务文书附送资料清单	shui wu wen shu chuan di ka he shui wu wen shu fu song zi liao qing dan	169
+税务文书附送资料清单	shui wu wen shu fu song zi liao qing dan	159
+税务文书领取通知单	shui wu wen shu ling qu tong zhi dan	160
+税务行政处罚决定书	shui wu xing zheng chu fa jue ding shu	33
+税务行政处罚事项告知书	shui wu xing zheng chu fa shi xiang gao zhi shu	36
+税务行政许可申请表	shui wu xing zheng xu ke shen qing biao	102
+税源管理部门	shui yuan guan li bu men	176
+税源管理岗	shui yuan guan li gang	172
+税源管理科意见	shui yuan guan li ke yi jian	7
+税种登记	shui zhong deng ji	170
+四票	si piao	66
+送达	song da	114
+调整税额	tiao zheng shui e	16
+停复业提前复业报告书	ting fu ye ti qian fu ye bao gao shu	156
+停业复业	ting ye fu ye	148
+未达起征点通知书	wei da qi zheng dian tong zhi shu	17
+委托代征	wei tuo dai zheng	58
+委托代征税款登记表	wei tuo dai zheng shui kuan deng ji biao	56
+委托代征税款协议书	wei tuo dai zheng shui kuan xie yi shu	57
+委托代征税款证书	wei tuo dai zheng shui kuan zheng shu	55
+文书受理回执单	wen shu shou li hui zhi dan	142
+现金票证汇	xian jin piao zheng hui	84
+享受税收优惠	xiang shou shui shou you hui	123
+销号	xiao hao	118
+销货方	xiao huo fang	77
+巡查	xun cha	146
+询问调查笔录	xun wen diao cha bi lu	30
+询问通知书	xun wen tong zhi shu	31
+延期缴纳税款	yan qi jiao na shui kuan	61
+延期缴纳税款申请审批表	yan qi jiao na shui kuan shen qing shen pi biao	60
+业主姓名	ye zhu xing ming	42
+一般处罚	yi ban chu fa	32
+一般纳税人	yi ban na shui ren	74
+一般纳税人证书复印件	yi ban na shui ren zheng shu fu yin jian	78
+一般纳税人资格	yi ban na shui ren zi ge	121
+依法分立	yi fa fen li	3
+依法合并	yi fa he bing	5
+依法兼并	yi fa jian bing	4
+依法解散	yi fa jie san	6
+依法破产	yi fa po chan	1
+银行开户登记证号	yin hang kai hu deng ji zheng hao	9
+应纳税款	ying na shui kuan	154
+有关合同章程协议书及复印件	you guan he tong zhang cheng xie yi shu ji fu yin jian	186
+逾期未改正的	yu qi wei gai zheng de	109
+逾期未申报	yu qi wei shen bao	111
+预算分配比例	yu suan fen pei bi li	167
+预算科目	yu suan ke mu	168
+原件及复印件	yuan jian ji fu yin jian	187
+月份营业情况典型调查表	yue fen ying ye qing kuang dian xing diao cha biao	23
+责令限改	ze ling xian gai	110
+责令限期改正通知书	ze ling xian qi gai zheng tong zhi shu	37
+增值税申报小规模纳税人申报	zeng zhi shui shen bao xiao gui mo na shui ren shen bao	68
+增值税一般纳税人申报	zeng zhi shui yi ban na shui ren shen bao	67
+增值税专用发票存根联明细表	zeng zhi shui zhuan yong fa piao cun gen lian ming xi biao	63
+增值税专用发票抵扣联明细表	zeng zhi shui zhuan yong fa piao di kou lian ming xi biao	62
+增值税专用发票检查报告表	zeng zhi shui zhuan yong fa piao jian cha bao gao biao	129
+增值税专用发票领购单	zeng zhi shui zhuan yong fa piao ling gou dan	96
+征管科	zheng guan ke	192
+征期	zheng qi	112
+征收项目分类	zheng shou xiang mu fen lei	12
+滞纳金	zhi na jin	153
+中华人民共和国税收征收管理法实施细则	zhong hua ren min gong he guo shui shou zheng shou guan li fa shi shi xi ze	59
+注销清算	zhu xiao qing suan	133
+注销税务登记	zhu xiao shui wu deng ji	140
+注销税务登记申请审批表	zhu xiao shui wu deng ji shen qing shen pi biao	139
+注销税务登记通知书	zhu xiao shui wu deng ji tong zhi shu	117
+准予税务行政许可决定书领取发票领购簿	zhun yu shui wu xing zheng xu ke jue ding shu ling qu fa piao ling gou bu	100
+自行申报	zi xing shen bao	26
+自用纳税人结存清理	zi yong na shui ren jie cun qing li	85
+综合业务科	zong he ye wu ke	124
+组织机构统一代码证书及复印件	zu zhi ji gou tong yi dai ma zheng shu ji fu yin jian	185

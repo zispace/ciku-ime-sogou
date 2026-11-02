@@ -1,0 +1,59 @@
+# 词库名称: 邓小平理论总论名词
+# 词库分类: 其他
+# 词库描述: 邓小平理论总论名词
+# 词条样例: 斯大林、毛泽东、周恩来、刘少奇、三个代表重要思想
+# 解析词数: 52
+# 解析异常: 0
+
+辩证唯物主义	bian zheng wei wu zhu yi	29
+陈云	chen yun	41
+邓小平	deng xiao ping	42
+邓小平党的建设思想	deng xiao ping dang de jian she si xiang	2
+邓小平教育思想	deng xiao ping jiao yu si xiang	9
+邓小平经济思想	deng xiao ping jing ji si xiang	12
+邓小平军事思想	deng xiao ping jun shi si xiang	5
+邓小平科技思想	deng xiao ping ke ji si xiang	10
+邓小平理论	deng xiao ping li lun	36
+邓小平理论在实践中的发展	deng xiao ping li lun zai shi jian zhong de fa zhan	1
+邓小平理论总论名词	deng xiao ping li lun zong lun ming ci	52
+邓小平民族思想	deng xiao ping min zu si xiang	6
+邓小平统一战线思想	deng xiao ping tong yi zhan xian si xiang	3
+邓小平外交思想	deng xiao ping wai jiao si xiang	4
+邓小平文化思想	deng xiao ping wen hua si xiang	8
+邓小平文艺思想	deng xiao ping wen yi si xiang	7
+邓小平哲学思想	deng xiao ping zhe xue si xiang	13
+邓小平政治思想	deng xiao ping zheng zhi si xiang	11
+第二次飞跃理论成果	di er ci fei yue li lun cheng guo	33
+第三次飞跃理论成果	di san ci fei yue li lun cheng guo	32
+第一次飞跃理论成果	di yi ci fei yue li lun cheng guo	34
+恩格斯	en ge si	50
+共产主义	gong chan zhu yi	15
+经济基础	jing ji ji chu	19
+科学社会主义	ke xue she hui zhu yi	16
+空想社会主义	kong xiang she hui zhu yi	14
+历史唯物主义	li shi wei wu zhu yi	28
+历史唯心主义	li shi wei xin zhu yi	26
+列宁	lie ning	49
+列宁主义	lie ning zhu yi	38
+刘少奇	liu shao qi	45
+马克思	ma ke si	51
+马克思列宁主义	ma ke si lie ning zhu yi	39
+马克思主义	ma ke si zhu yi	40
+马克思主义哲学	ma ke si zhu yi zhe xue	30
+马克思主义政治经济学	ma ke si zhu yi zheng zhi jing ji xue	23
+毛泽东	mao ze dong	47
+毛泽东思想	mao ze dong si xiang	37
+任弼时	ren bi shi	43
+三个代表重要思想	san ge dai biao zhong yao si xiang	35
+上层建筑	shang ceng jian zhu	18
+上层建筑适应经济基础发展状况的规律	shang ceng jian zhu shi ying jing ji ji chu fa zhan zhuang kuang de gui lv	17
+生产关系	sheng chan guan xi	21
+生产关系适应生产力发展状况的规律	sheng chan guan xi shi ying sheng chan li fa zhan zhuang kuang de gui lv	20
+生产力	sheng chan li	22
+斯大林	si da lin	48
+唯物主义历史观	wei wu zhu yi li shi guan	27
+唯心主义历史观	wei xin zhu yi li shi guan	25
+哲学	zhe xue	31
+政治经济学	zheng zhi jing ji xue	24
+周恩来	zhou en lai	46
+朱德	zhu de	44

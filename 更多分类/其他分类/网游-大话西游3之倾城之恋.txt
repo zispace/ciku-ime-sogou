@@ -1,0 +1,185 @@
+# 词库名称: 网游-大话西游3之倾城之恋
+# 词库分类: 其它
+# 词库描述: 更多《网游-大话西游3之倾城之恋》信息请浏览 http://xin.766.com/
+# 词条样例: 白发送黑发、白鹤仙人、百日眠、催眠咒、大唐官府、大唐马拉松
+# 解析词数: 178
+# 解析异常: 0
+
+白发送黑发	bai fa song hei fa	178
+白骨洞	bai gu dong	177
+白鹤仙人	bai he xian ren	176
+白晶晶	bai jing jing	175
+百日眠	bai ri mian	174
+宝象国	bao xiang guo	173
+程咬金	cheng yao jin	171
+成长	cheng zhang	172
+楚楚可怜	chu chu ke lian	170
+传功师傅	chuan gong shi fu	169
+春三十娘	chun san shi niang	168
+此情可待	ci qing ke dai	167
+催眠咒	cui mian zhou	166
+催情大法	cui qing da fa	165
+大唐官府	da tang guan fu	164
+大唐马拉松	da tang ma la song	163
+当头棒喝	dang tou bang he	162
+等级要求	deng ji yao qiu	161
+蝶翼	die yi	160
+东海龙宫	dong hai long gong	159
+断肠烈散	duan chang lie san	158
+夺命勾魂	duo ming gou hun	157
+法术名称	fa shu ming cheng	156
+翻江倒海	fan jiang dao hai	155
+方寸山	fang cun shan	154
+飞砂走石	fei sha zou shi	153
+风尘三侠	feng chen san xia	150
+风雷暗涌	feng lei an yong	149
+风雷万钧	feng lei wan jun	148
+封魔地宫	feng mo di gong	152
+封印古墓	feng yin gu mu	151
+风中的传说	feng zhong de chuan shuo	147
+扶摇殿	fu yao dian	146
+感恩的心	gan en de xin	145
+广寒盛宴	guang han sheng yan	144
+含情脉脉	han qing mo mo	143
+鹤顶红粉	he ding hong fen	142
+鹤羽银针	he yu yin zhen	141
+黑大王	hei da wang	140
+黑风洞	hei feng dong	139
+黑风突刺	hei feng tu ci	138
+红莲之舞	hong lian zhi wu	137
+红蔷	hong qiang	136
+红袖添香	hong xiu tian xiang	135
+红颜美人多薄命	hong yan mei ren duo bo ming	134
+狐不归	hu bu gui	133
+画地囹圄	hua di ling yu	131
+画魂	hua hun	130
+化生寺	hua sheng si	129
+华衣锦	hua yi jin	132
+惠岸行者	hui an xing zhe	127
+回合数	hui he shu	128
+混世魔王斩	hun shi mo wang zhan	126
+疾风破月	ji feng po yue	125
+唧唧歪歪	ji ji wai wai	7
+技能阶数	ji neng jie shu	124
+家书万金	jia shu wan jin	123
+江州三痴	jiang zhou san chi	122
+蛟龙出海	jiao long chu hai	2
+金蛇狂舞	jin she kuang wu	121
+镜中梦	jing zhong meng	120
+酒逢知己	jiu feng zhi ji	118
+九龙护体	jiu long hu ti	119
+瞌睡咒	ke shui zhou	3
+孔雀东南飞	kong que dong nan fei	117
+老兵的回忆	lao bing de hui yi	116
+雷霆霹雳	lei ting pi li	115
+离魂咒	li hun zhou	114
+练功区任务	lian gong qu ren wu	111
+莲舞轻步	lian wu qing bu	113
+炼狱深渊	lian yu shen yuan	112
+六阳神火	liu yang shen huo	110
+龙卷水击	long juan shui ji	109
+龙啸九天	long xiao jiu tian	108
+落花啼雀	luo hua ti que	107
+卖艺	mai yi	106
+媚灵狐	mei ling hu	105
+门派学习	men pai xue xi	104
+迷魂醉	mi hun zui	103
+摩昂太子	mo ang tai zi	102
+魔音摄心	mo yin she xin	101
+目标数	mu biao shu	99
+慕容	mu rong	100
+男人	nan ren	98
+男仙	nan xian	97
+男妖	nan yao	96
+闹天庭任务	nao tian ting ren wu	95
+拈花一笑	nian hua yi xiao	94
+年少的梦	nian shao de meng	93
+女人	nv ren	92
+女仙	nv xian	91
+女妖	nv yao	90
+女中豪杰	nv zhong hao jie	89
+盘丝洞	pan si dong	88
+蟠桃盛会	pan tao sheng hui	1
+盼姻缘	pan yin yuan	87
+朋友之争	peng you zhi zheng	86
+琵琶传唱	pi pa chuan chang	85
+皮影仙	pi ying xian	84
+普渡众生	pu du zhong sheng	82
+菩提师祖	pu ti shi zu	83
+普陀山	pu tuo shan	81
+七巧	qi qiao	80
+钱非万能	qian fei wan neng	78
+牵小牛	qian xiao niu	79
+倾城之恋	qing cheng zhi lian	75
+清风	qing feng	74
+轻风细语	qing feng xi yu	76
+青衫隐隐	qing shan yin yin	77
+日月无光	ri yue wu guang	73
+如沐春风	ru mu chun feng	72
+三昧真火	san mei zhen huo	71
+森罗云海	sen luo yun hai	70
+杀破狼	sha po lang	69
+蛇蝎美人	she xie mei ren	68
+失心狂乱	shi xin kuang luan	67
+收服叛军	shou fu pan jun	66
+水玲珑	shui ling long	65
+四国使者	si guo shi zhe	64
+四龙朝阳	si long zhao yang	63
+四面楚歌	si mian chu ge	62
+缩地大法	suo di da fa	61
+所在地点	suo zai di dian	60
+太乙生风	tai yi sheng feng	59
+澹台却邪	tan tai que xie	5
+陶工的梦	tao gong de meng	57
+桃之夭夭	tao zhi yao yao	58
+天蚕丝阵	tian can si zhen	56
+天地不应	tian di bu ying	55
+天地正气	tian di zheng qi	54
+天花乱坠	tian hua luan zhui	53
+天罗地网	tian luo di wang	52
+天山雪	tian shan xue	51
+天涯末路	tian ya mo lu	50
+天涯飘雪	tian ya piao xue	49
+天摇地动	tian yao di dong	48
+万毒攻心	wan du gong xin	47
+万象心生	wan xiang xin sheng	46
+问心	wen xin	45
+武才人	wu cai ren	42
+无悔无怨	wu hui wu yuan	44
+五雷轰顶	wu lei hong ding	40
+无名业火	wu ming ye huo	43
+五庄观	wu zhuang guan	39
+武尊神	wu zun shen	41
+仙族	xian zu	38
+销魂蚀骨	xiao hun shi gu	37
+潇湘	xiao xiang	6
+逍遥游	xiao yao you	4
+心魔任务	xin mo ren wu	36
+玄天姬	xuan tian ji	35
+玄野	xuan ye	34
+玄阴之火	xuan yin zhi huo	33
+阎罗试炼	yan luo shi lian	31
+阎罗王	yan luo wang	30
+阎罗追命	yan luo zhui ming	29
+岩巫洞	yan wu dong	32
+扬威西域	yang wei xi yu	28
+瑶池	yao chi	26
+妖族	yao zu	27
+掖庭宫	ye ting gong	25
+疑兵之计	yi bing zhi ji	23
+一千年以后	yi qian nian yi hou	24
+易水寒	yi shui han	22
+影舞	ying wu	21
+幽冥地府	you ming di fu	20
+雨恨烟愁	yu hen yan chou	19
+羽化飞升	yu hua fei sheng	18
+御前比武	yu qian bi wu	17
+御前科举	yu qian ke ju	16
+怨天尤人	yuan tian you ren	15
+陨仙洞府	yun xian dong fu	14
+湛卢之剑	zhan lu zhi jian	13
+朱邪铁勒	zhu xie tie le	12
+追魂迷香	zhui hun mi xiang	11
+追神摄魄	zhui shen she po	10
+捉鬼任务	zhuo gui ren wu	9
+自怨自艾	zi yuan zi yi	8

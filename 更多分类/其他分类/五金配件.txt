@@ -1,0 +1,72 @@
+# 词库名称: 五金配件
+# 词库分类: 其他
+# 词库描述: 灯
+# 词条样例: 老树红、底罩、大牙圈、三线圈、吸顶盘、红古
+# 解析词数: 65
+# 解析异常: 0
+
+八角珠	ba jiao zhu	37
+白瓷沙	bai ci sha	27
+白沙	bai sha	28
+半玉	ban yu	23
+扁方管	bian fang guan	16
+扁管	bian guan	17
+吹罩	chui zhao	47
+大头针	da tou zhen	36
+大牙圈	da ya quan	56
+灯罩	deng zhao	62
+滴水	di shui	38
+底罩	di zhao	61
+电泳金	dian yong jin	14
+对角弯	dui jiao wan	20
+二级凹盘	er ji ao pan	7
+法国金	fa guo jin	51
+方格圈	fang ge quan	3
+方管	fang guan	18
+飞碟	fei die	60
+枫叶片	feng ye pian	42
+橄榄圈	gan lan quan	33
+光头母	guang tou mu	58
+红古	hong gu	53
+黄沙	huang sha	29
+机压	ji ya	22
+拉丝罩	la si zhao	44
+老树红	lao shu hong	48
+螺丝	luo si	2
+铝合金	lv he jin	11
+美的	mei di	59
+奶白	nai bai	32
+牛腿	niu tui	40
+平面弯	ping mian wan	21
+青古	qing gu	52
+青光	qing guang	30
+全牙	quan ya	43
+全玉	quan yu	24
+三线圈	san xian quan	57
+手工罩	shou gong zhao	45
+树脂	shu zhi	12
+水滴	shui di	39
+四叶花	si ye hua	34
+酸洗	suan xi	31
+碗公	wan gong	26
+弯管	wan guan	64
+网形	wang xing	41
+无光黑	wu guang hei	49
+吸顶	xi ding	5
+吸顶盘	xi ding pan	65
+香槟银	xiang bin yin	50
+新斜边盘	xin xie bian pan	4
+亚克力	ya ke li	13
+压罩	ya zhao	46
+叶片	ye pian	63
+英国金	ying guo jin	1
+圆管	yuan guan	19
+圆弧	yuan hu	25
+圆环	yuan huan	35
+圆角	yuan jiao	10
+圆头吸顶	yuan tou xi ding	6
+珍珠黑	zhen zhu hei	54
+直边盘	zhi bian pan	8
+直管	zhi guan	55
+直角	zhi jiao	9
+锥管	zhui guan	15

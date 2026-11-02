@@ -1,0 +1,140 @@
+# 词库名称: 网游-热斗传说
+# 词库分类: 其它
+# 词库描述: 更多《网游-热斗传说》信息请浏览 http://xin.766.com/
+# 词条样例: 草绿色篮球鞋、干枯的芭蕉扇、飞刀、独角兽、超级、超能宝贝
+# 解析词数: 133
+# 解析异常: 0
+
+暗忍	an ren	133
+被封印的火焰护腕	bei feng yin de huo yan hu wan	132
+避暑山庄	bi shu shan zhuang	131
+冰镯	bing zhuo	130
+草绿色篮球鞋	cao lv se lan qiu xie	129
+超级	chao ji	128
+超能宝贝	chao neng bao bei	127
+橙色触角	cheng se chu jiao	126
+橙色篮球鞋	cheng se lan qiu xie	125
+大往生流道场	da wang sheng liu dao chang	124
+单手斧	dan shou fu	123
+地狱红炎护腕	di yu hong yan hu wan	122
+独角兽	du jiao shou	121
+飞刀	fei dao	120
+粉色拳套	fen se quan tao	119
+粉色热斗蝴蝶结	fen se re dou hu die jie	118
+粉色运动鞋	fen se yun dong xie	117
+浮游大酒店	fu you da jiu dian	116
+干枯的芭蕉扇	gan ku de ba jiao shan	115
+钢管	gang guan	114
+钢铁侠	gang tie xia	113
+古代遗迹	gu dai yi ji	112
+冠军金腰带	guan jun jin yao dai	111
+冠军铜腰带	guan jun tong yao dai	110
+冠军银腰带	guan jun yin yao dai	109
+光束剑	guang shu jian	108
+黑色火焰护腕	hei se huo yan hu wan	107
+红色火焰护腕	hong se huo yan hu wan	106
+红色拳套	hong se quan tao	105
+红色热斗徽章	hong se re dou hui zhang	104
+红蛛臂	hong zhu bi	103
+呼啦圈	hu la quan	102
+虎王	hu wang	101
+虎王狼人	hu wang lang ren	100
+幻角马	huan jiao ma	99
+幻角马独角兽	huan jiao ma du jiao shou	98
+幻角兽独角兽	huan jiao shou du jiao shou	97
+黄金拳王手套	huang jin quan wang shou tao	96
+黄色火焰护腕	huang se huo yan hu wan	95
+火箭炮	huo jian pao	94
+急速列车	ji su lie che	93
+间谍	jian die	92
+间谍特工	jian die te gong	91
+简装手炮	jian zhuang shou pao	90
+街斗模式	jie dou mo shi	89
+竞技模式	jing ji mo shi	88
+旧拳套	jiu quan tao	87
+巨斧	ju fu	83
+狙击手	ju ji shou	86
+狙击手突击兵	ju ji shou tu ji bing	85
+巨剑	ju jian	82
+居民街区	ju min jie qu	84
+巨岩人	ju yan ren	81
+军团指挥室	jun tuan zhi hui shi	80
+铠武士	kai wu shi	3
+蓝底沙球	lan di sha qiu	79
+蓝色触角	lan se chu jiao	78
+蓝色拳套	lan se quan tao	77
+蓝色热斗蝴蝶结	lan se re dou hu die jie	76
+蓝色热斗徽章	lan se re dou hui zhang	75
+蓝蛛臂	lan zhu bi	74
+浪漫海滩	lang man hai tan	72
+狼人	lang ren	73
+雷刺	lei ci	71
+练习用跆拳服	lian xi yong tai quan fu	70
+两枚装	liang mei zhuang	69
+流星锤	liu xing chui	68
+绿色触角	lv se chu jiao	67
+绿色热斗徽章	lv se re dou hui zhang	66
+绿色运动鞋	lv se yun dong xie	65
+绿蛛臂	lv zhu bi	64
+魔法师	mo fa shi	63
+魔法师超能宝贝	mo fa shi chao neng bao bei	62
+魔拉大圣堂	mo la da sheng tang	61
+能天使装	neng tian shi zhuang	60
+女侠	nv xia	59
+普通激光刀具包	pu tong ji guang dao ju bao	58
+潜水舰舱	qian shui jian cang	57
+强化型手榴弹腰带	qiang hua xing shou liu dan yao dai	56
+拳法家	quan fa jia	54
+拳法家武道家	quan fa jia wu dao jia	53
+权天使装	quan tian shi zhuang	55
+热斗传说	re dou chuan shuo	2
+热斗传说新手卡	re dou chuan shuo xin shou ka	1
+赛亚人	sai ya ren	52
+赛亚人巨岩人	sai ya ren ju yan ren	51
+散打王	san da wang	48
+三连斩	san lian zhan	50
+三闪	san shan	49
+深蓝色篮球鞋	shen lan se lan qiu xie	47
+神之左手	shen zhi zuo shou	46
+升降机	sheng jiang ji	45
+实况擂台	shi kuang lei tai	44
+守护模式	shou hu mo shi	39
+手榴弹	shou liu dan	42
+手榴弾	shou liu dan	43
+手榴弹腰带	shou liu dan yao dai	41
+手枪	shou qiang	40
+摔角甜心	shuai jiao tian xin	38
+衰弱的神之左手	shuai ruo de shen zhi zuo shou	37
+双刃巨斧	shuang ren ju fu	36
+所有职业	suo you zhi ye	35
+太空竞技场	tai kong jing ji chang	34
+特工	te gong	33
+特种手榴弹腰带	te zhong shou liu dan yao dai	32
+铁甲剑	tie jia jian	31
+铁牛角	tie niu jiao	30
+铜牛角	tong niu jiao	29
+突击手	tu ji shou	28
+玩具锤	wan ju chui	27
+未来实验室	wei lai shi yan shi	26
+武道家	wu dao jia	24
+舞蹈家	wu dao jia	21
+舞蹈家舞娘	wu dao jia wu niang	20
+武将	wu jiang	23
+武将女侠	wu jiang nv xia	22
+舞娘	wu niang	19
+无涂装	wu tu zhuang	25
+仙境峡谷	xian jing xia gu	18
+修行模式	xiu xing mo shi	17
+岩石	yan shi	16
+音乐俱乐部	yin yue ju le bu	15
+影忍	ying ren	13
+影忍暗忍	ying ren an ren	12
+英雄披风	ying xiong pi feng	14
+幼龙爪	you long zhua	11
+原始丛林	yuan shi cong lin	10
+炸弹	zha dan	9
+钟楼	zhong lou	8
+自爆者	zi bao zhe	6
+紫色热斗蝴蝶结	zi se re dou hu die jie	7
+棕色运动鞋	zong se yun dong xie	5
+座天使装	zuo tian shi zhuang	4

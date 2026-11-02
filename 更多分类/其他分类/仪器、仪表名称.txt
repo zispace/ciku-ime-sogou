@@ -1,0 +1,61 @@
+# 词库名称: 仪器、仪表名称
+# 词库分类: 其他
+# 词库描述: 仪器、仪表名称
+# 词条样例: 圆度仪、硬度计、浊度计、声级计、棱镜
+# 解析词数: 54
+# 解析异常: 0
+
+百分表	bai fen biao	13
+采样器	cai yang qi	45
+测厚仪	ce hou yi	2
+场强仪	chang qiang yi	26
+滴定仪	di ding yi	49
+地上衡	di shang heng	22
+吊秤	diao cheng	20
+定量秤	ding liang cheng	18
+定硫仪	ding liu yi	44
+放大镜	fang da jing	32
+分光仪	fen guang yi	34
+高度计	gao du ji	1
+光度计	guang du ji	28
+光谱仪	guang pu yi	29
+轨道衡	gui dao heng	16
+计价秤	ji jia cheng	15
+减压器	jian ya qi	6
+经纬仪	jing wei yi	31
+卷尺	juan chi	9
+棱镜	leng jing	36
+粒度仪	li du yi	41
+量规	liang gui	14
+量热仪	liang re yi	42
+流量计	liu liang ji	5
+滤光片	lv guang pian	37
+煤气表	mei qi biao	3
+粘度计	nian du ji	50
+浓度计	nong du ji	51
+配料秤	pei liao cheng	19
+皮带秤	pi dai cheng	21
+平衡机	ping heng ji	53
+千分表	qian fen biao	12
+千分尺	qian fen chi	10
+色差计	se cha ji	33
+色谱仪	se pu yi	48
+声级计	sheng ji ji	43
+示波器	shi bo qi	25
+水表	shui biao	4
+水分计	shui fen ji	47
+水准仪	shui zhun yi	30
+台秤	tai cheng	17
+透镜	tou jing	35
+望远镜	wang yuan jing	39
+显微镜	xian wei jing	40
+压力表	ya li biao	7
+压力计	ya li ji	8
+夜视仪	ye shi yi	38
+仪表盒	yi biao he	24
+仪表盘	yi biao pan	23
+硬度计	ying du ji	52
+游标卡尺	you biao ka chi	11
+圆度仪	yuan du yi	54
+折射仪	zhe she yi	27
+浊度计	zhuo du ji	46

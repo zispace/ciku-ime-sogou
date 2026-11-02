@@ -1,0 +1,149 @@
+# 词库名称: 飞信词库
+# 词库分类: 其他
+# 词库描述: 飞信词库
+# 词条样例: 飞客、飞信金牌、飞信活动、飞信积分
+# 解析词数: 142
+# 解析异常: 0
+
+标签页	biao qian ye	36
+表情	biao qing	65
+操作日志	cao zuo ri zhi	13
+长短信	chang duan xin	66
+充值卡	chong zhi ka	116
+等级	deng ji	137
+登录模式	deng lu mo shi	58
+电话会议	dian hua hui yi	70
+定时短信	ding shi duan xin	90
+动感地带	dong gan di dai	22
+抖动	dou dong	63
+断点续传	duan dian xu chuan	74
+短信客户端	duan xin ke hu duan	92
+短信群发	duan xin qun fa	67
+短信在线	duan xin zai xian	88
+多人会话	duo ren hui hua	78
+飞客	fei ke	129
+飞客空间	fei ke kong jian	125
+飞客排行	fei ke pai hang	123
+飞客频道	fei ke pin dao	119
+飞信	fei xin	142
+飞信帮助	fei xin bang zhu	98
+飞信答疑	fei xin da yi	96
+飞信等级	fei xin deng ji	136
+飞信服务	fei xin fu wu	50
+飞信官网	fei xin guan wang	141
+飞信号	fei xin hao	8
+飞信好友	fei xin hao you	47
+飞信活动	fei xin huo dong	140
+飞信积分	fei xin ji fen	138
+飞信家园	fei xin jia yuan	85
+飞信奖牌	fei xin jiang pai	135
+飞信金牌	fei xin jin pai	134
+飞信客服	fei xin ke fu	97
+飞信空间	fei xin kong jian	124
+飞信论坛	fei xin lun tan	99
+飞信密码	fei xin mi ma	16
+飞信群	fei xin qun	114
+飞信群组	fei xin qun zu	115
+飞信社区	fei xin she qu	95
+飞信铜牌	fei xin tong pai	132
+飞信学历	fei xin xue li	80
+飞信学堂	fei xin xue tang	83
+飞信夜市	fei xin ye shi	84
+飞信银牌	fei xin yin pai	133
+飞信砖块	fei xin zhuan kuai	86
+公开手机号	gong kai shou ji hao	7
+关闭飞信	guan bi fei xin	5
+关键字	guan jian zi	126
+好群推荐	hao qun tui jian	103
+好友关系	hao you guan xi	48
+好友列表	hao you lie biao	42
+黑名单管理	hei ming dan guan li	1
+话费	hua fei	117
+活动场	huo dong chang	104
+积分	ji fen	139
+积分频道	ji fen pin dao	131
+即时消息	ji shi xiao xi	79
+家园等级	jia yuan deng ji	82
+家园装饰	jia yuan zhuang shi	81
+界面风格	jie mian feng ge	24
+截屏	jie ping	62
+截图	jie tu	61
+精简窗口	jing jian chuang kou	10
+开通飞信	kai tong fei xin	6
+客户端	ke hu duan	94
+冷酷到底	leng ku dao di	23
+历史消息	li shi xiao xi	60
+离线	li xian	44
+联机登录	lian ji deng lu	55
+联谊群	lian yi qun	107
+聊天记录	liao tian ji lu	59
+聊友	liao you	45
+列表显示	lie biao xian shi	41
+密码保护	mi ma bao hu	15
+昵称	ni cheng	38
+批量操作	pi liang cao zuo	20
+评论	ping lun	121
+屏显名称	ping xian ming cheng	34
+强制短信	qiang zhi duan xin	89
+强制更新	qiang zhi geng xin	12
+权限	quan xian	35
+群短信	qun duan xin	30
+群发	qun fa	69
+群发短信	qun fa duan xin	68
+群发文件	qun fa wen jian	75
+群公告	qun gong gao	29
+群会话	qun hui hua	26
+群活动	qun huo dong	105
+群简介	qun jian jie	28
+群空间	qun kong jian	112
+群论坛	qun lun tan	108
+群名称	qun ming cheng	33
+群内论坛	qun nei lun tan	109
+群内昵称	qun nei ni cheng	25
+群能力	qun neng li	31
+群相册	qun xiang ce	110
+群消息	qun xiao xi	27
+群形象	qun xing xiang	32
+群友秀	qun you xiu	101
+群展示	qun zhan shi	102
+群组	qun zu	113
+群组空间	qun zu kong jian	111
+群组频道	qun zu pin dao	106
+群组首页	qun zu shou ye	100
+热度	re du	128
+闪屏	shan ping	64
+社区	she qu	87
+身份验证	shen fen yan zheng	21
+适配	shi pei	9
+手机操作系统	shou ji cao zuo xi tong	91
+手机好友	shou ji hao you	46
+手机客户端	shou ji ke hu duan	93
+手机语聊	shou ji yu liao	71
+速配交友	su pei jiao you	17
+随机速配	sui ji su pei	3
+添加	tian jia	54
+条件速配	tiao jian su pei	4
+头像	tou xiang	37
+退订	tui ding	49
+推荐文章	tui jian wen zhang	120
+脱机	tuo ji	57
+脱机登录	tuo ji deng lu	56
+网络设置	wang luo she zhi	11
+文件传输	wen jian chuan shu	77
+文件共享	wen jian gong xiang	73
+文章排行	wen zhang pai hang	122
+文章热度	wen zhang re du	127
+我的飞客	wo de fei ke	118
+我的积分	wo de ji fen	130
+无缝连接	wu feng lian jie	19
+系统消息	xi tong xiao xi	14
+显示模式	xian shi mo shi	40
+心情短语	xin qing duan yu	39
+邀请好友开通飞信	yao qing hao you kai tong fei xin	53
+移动文件	yi dong wen jian	76
+语聊	yu liao	72
+在线状态	zai xian zhuang tai	43
+注销	zhu xiao	52
+注销登录	zhu xiao deng lu	51
+综合通信	zong he tong xin	18
+最近联系人	zui jin lian xi ren	2

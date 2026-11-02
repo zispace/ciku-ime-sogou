@@ -1,0 +1,223 @@
+# 词库名称: 网游-重生界
+# 词库分类: 其它
+# 词库描述: 更多《重生界》信息请浏览 http://xin.766.com/
+# 词条样例: 埃及艳后、备注、冰覆衣、冰雪幽魂、采集灌木、彩羽
+# 解析词数: 216
+# 解析异常: 0
+
+埃及艳后	ai ji yan hou	216
+八卦阵	ba gua zhen	214
+霸火	ba huo	213
+八面玲珑	ba mian ling long	215
+百战无伤	bai zhan wu shang	212
+保底符	bao di fu	211
+保底符包	bao di fu bao	210
+背包扩展符文	bei bao kuo zhan fu wen	209
+备注	bei zhu	208
+庇护	bi hu	207
+辟邪	bi xie	206
+冰覆衣	bing fu yi	205
+冰晶玄龟	bing jing xuan gui	204
+冰雪幽魂	bing xue you hun	203
+采集灌木	cai ji guan mu	202
+采集矿物	cai ji kuang wu	201
+采集皮脂	cai ji pi zhi	200
+彩羽	cai yu	199
+仓库扩展符文	cang ku kuo zhan fu wen	198
+拆分石	chai fen shi	197
+长安	chang an	195
+常胜将军	chang sheng jiang jun	196
+嘲讽	chao feng	194
+潮汐战神	chao xi zhan shen	193
+程度	cheng du	192
+惩戒之杖	cheng jie zhi zhang	191
+赤灵狐	chi ling hu	190
+宠物名	chong wu ming	189
+稠密浓缩胶包	chou mi nong suo jiao bao	188
+传说	chuan shuo	187
+刺足	ci zu	186
+大祭司	da ji si	183
+打孔石	da kong shi	185
+打孔石包	da kong shi bao	184
+德胜寨	de sheng zhai	182
+等级	deng ji	181
+地府特使	di fu te shi	180
+钓鱼大师	diao yu da shi	179
+东方贵族	dong fang gui zu	178
+独孤求败	du gu qiu bai	177
+短木弓	duan mu gong	176
+反曲弓	fan qu gong	175
+防御重视	fang yu zhong shi	174
+飞龙骑将	fei long qi jiang	173
+封印箭	feng yin jian	172
+复活卷	fu huo juan	170
+福州	fu zhou	171
+钢坯包	gang pi bao	169
+高级木料包	gao ji mu liao bao	168
+高碳钢包	gao tan gang bao	167
+工布	gong bu	166
+弓手标记	gong shou biao ji	165
+古玩杖	gu wan zhang	163
+鼓舞	gu wu	164
+灌篮高手	guan lan gao shou	162
+鬼王	gui wang	161
+海盗巨舰	hai dao ju jian	160
+寒冰诀	han bing jue	159
+寒蝉鸣泣	han chan ming qi	158
+寒毒刺骨	han du ci gu	157
+汗血马	han xue ma	156
+豪华摊位	hao hua tan wei	155
+合成胶包	he cheng jiao bao	154
+合成物品	he cheng wu pin	153
+厚皮包	hou pi bao	152
+厚质丝绸包	hou zhi si chou bao	151
+虎哮	hu xiao	150
+虎牙突刺	hu ya tu ci	149
+黄巢	huang chao	148
+皇陵	huang ling	146
+黄天大将	huang tian da jiang	147
+回魂灯	hui hun deng	144
+灰烬使者	hui jin shi zhe	145
+婚礼服	hun li fu	143
+火焰风暴	huo yan feng bao	142
+疾跑	ji pao	140
+急速射击	ji su she ji	141
+箭术师	jian shu shi	139
+进攻重视	jin gong zhong shi	137
+金条	jin tiao	138
+兢兢业业	jing jing ye ye	136
+精良	jing liang	135
+精致的石板包	jing zhi de shi ban bao	134
+精致皮包	jing zhi pi bao	133
+精珠	jing zhu	132
+究极商人	jiu ji shang ren	131
+绝世高手	jue shi gao shou	130
+开锁技术	kai suo ji shu	129
+开拓者	kai tuo zhe	128
+康定	kang ding	127
+控灵师	kong ling shi	126
+骷髅国王	ku lou guo wang	1
+枯木杖	ku mu zhang	125
+浪漫情缘	lang man qing yuan	124
+雷霆	lei ting	123
+力量	li liang	121
+利矛	li mao	122
+炼狱	lian yu	120
+辽东	liao dong	118
+疗伤	liao shang	119
+烈火弓	lie huo gong	116
+裂空	lie kong	117
+灵力爆发	ling li bao fa	115
+灵力再生	ling li zai sheng	114
+灵气战甲	ling qi zhan jia	113
+灵巧	ling qiao	112
+龙舌	long she	111
+龙崖峰	long ya feng	110
+龙崖口	long ya kou	109
+龙吟	long yin	108
+麻痹毒箭	ma bi du jian	107
+毛绸包	mao chou bao	106
+敏捷	min jie	105
+名称	ming cheng	104
+魔池之水	mo chi zhi shui	102
+魔法攻击	mo fa gong ji	101
+魔法攻击力	mo fa gong ji li	100
+磨石粉包	mo shi fen bao	103
+木料精华包	mu liao jing hua bao	99
+奈落境	nai luo jing	98
+楠木剑	nan mu jian	3
+脑残天才	nao can tian cai	97
+碾压者	nian ya zhe	96
+凝聚	ning ju	95
+浓缩胶包	nong suo jiao bao	94
+普通	pu tong	93
+强化石	qiang hua shi	92
+强化石包	qiang hua shi bao	91
+强壮	qiang zhuang	90
+勤学苦练	qin xue ku lian	89
+青铜剑	qing tong jian	88
+琼州	qiong zhou	87
+睿智	rui zhi	2
+散射箭	san she jian	86
+沙虫王	sha chong wang	85
+闪电爆发	shan dian bao fa	84
+神虎洞	shen hu dong	83
+神匠锤	shen jiang chui	82
+神灵	shen ling	81
+胜邪	sheng xie	80
+圣言	sheng yan	79
+势可敌国	shi ke di guo	77
+嗜血旋风	shi xue xuan feng	76
+狮子吼	shi zi hou	78
+赎罪符	shu zui fu	75
+水爆竹	shui bao zhu	74
+瞬击	shun ji	73
+丝缎包	si duan bao	72
+死亡符咒	si wang fu zhou	71
+死亡骑士	si wang qi shi	70
+死亡宣告	si wang xuan gao	69
+搜魂使	sou hun shi	68
+素质	su zhi	67
+随身药店卡	sui shen yao dian ka	66
+碎石包	sui shi bao	65
+碳火木包	tan huo mu bao	64
+体质	ti zhi	63
+天下无双	tian xia wu shuang	62
+痛苦符咒	tong ku fu zhou	61
+屠戮者	tu lu zhe	60
+万夫莫敌	wan fu mo di	57
+完美	wan mei	58
+顽强	wan qiang	59
+王者	wang zhe	56
+巫毒爆炸	wu du bao zha	55
+乌海	wu hai	54
+乌海玄武祭坛	wu hai xuan wu ji tan	53
+无惑	wu huo	52
+物理攻击	wu li gong ji	46
+物理攻击力	wu li gong ji li	45
+武神斩	wu shen zhan	49
+武田船长	wu tian chuan zhang	48
+无瑕	wu xia	50
+武学奇材	wu xue qi cai	47
+无影	wu ying	51
+西凉	xi liang	44
+犀苜	xi mu	43
+细皮包	xi pi bao	42
+仙鹤	xian he	41
+雄霸一方	xiong ba yi fang	40
+修罗王	xiu luo wang	38
+休闲风格	xiu xian feng ge	39
+蓄力射击	xu li she ji	37
+玄铁包	xuan tie bao	36
+玄武洞	xuan wu dong	35
+玄武守护使者	xuan wu shou hu shi zhe	34
+玄武外交官	xuan wu wai jiao guan	33
+血池之水	xue chi zhi shui	31
+雪怪之王	xue guai zhi wang	32
+血鹰	xue ying	30
+妖术师	yao shu shi	29
+移形幻影	yi xing huan ying	28
+影斩	ying zhan	27
+勇士	yong shi	26
+邮差	you chai	25
+渔网	yu wang	24
+远程仓库	yuan cheng cang ku	22
+原始巨熊	yuan shi ju xiong	23
+月神石	yue shen shi	21
+月神石包	yue shen shi bao	20
+云游商人	yun you shang ren	19
+战场勇士	zhan chang yong shi	17
+斩杀者	zhan sha zhe	18
+战神现世	zhan shen xian shi	16
+治国安邦	zhi guo an bang	12
+智力	zhi li	13
+致命一击几率	zhi ming yi ji ji lv	14
+只手遮天	zhi shou zhe tian	15
+众志成城	zhong zhi cheng cheng	11
+逐月弓	zhu yue gong	10
+装备信息	zhuang bei xin xi	8
+庄园管家	zhuang yuan guan jia	9
+卓越	zhuo yue	7
+紫气法杖	zi qi fa zhang	6
+自然保护	zi ran bao hu	5
+坐骑名称	zuo qi ming cheng	4

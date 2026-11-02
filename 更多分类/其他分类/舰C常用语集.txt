@@ -1,0 +1,239 @@
+# 词库名称: 舰C常用语集
+# 词库分类: 其它
+# 词库描述: 什么都不是啦~
+# 词条样例: 远征、妖怪猫吊、欧提、火力、对空、装甲
+# 解析词数: 232
+# 解析异常: 0
+
+阿贺野	a he ye	68
+阿贺野级	a he ye ji	69
+阿武隈	a wu wei	78
+爱宕	ai dang	107
+白露	bai lu	34
+白露级	bai lu ji	35
+白雪	bai xue	49
+爆雷	bao lei	193
+爆战	bao zhan	207
+被害担当	bei hai dan dang	138
+北上	bei shang	89
+比睿	bi rui	173
+俾斯麦	bi si mai	149
+俾斯麦级	bi si mai ji	150
+编成	bian cheng	211
+滨风	bin feng	13
+波斯猫	bo si mao	148
+不幸姐妹	bu xing jie mei	163
+不知火	bu zhi huo	19
+苍龙	cang long	143
+长波	chang bo	6
+长良	chang liang	84
+长良级	chang liang ji	85
+长门	chang men	158
+长门级	chang men ji	159
+长喵	chang miao	157
+长月	chang yue	55
+朝潮	chao chao	25
+朝潮级	chao chao ji	26
+赤城	chi cheng	146
+初春	chu chun	39
+初春级	chu chun ji	40
+初风	chu feng	17
+出货	chu huo	145
+初霜	chu shuang	36
+初雪	chu xue	48
+川内	chuan nei	76
+川内级	chuan nei ji	77
+吹雪	chui xue	50
+吹雪级	chui xue ji	51
+丛云	cong yun	46
+村雨	cun yu	31
+大潮	da chao	24
+大凤	da feng	135
+大和	da he	153
+大和级	da he ji	154
+大建	da jian	230
+大建轻巡	da jian qing xun	64
+大井	da jing	88
+大口径主炮	da kou jing zhu pao	203
+大傻	da sha	174
+单造航舰	dan zao hang jian	147
+单造轻母	dan zao qing mu	134
+岛风	dao feng	4
+岛风级	dao feng ji	5
+赌船	du chuan	232
+赌装备	du zhuang bei	231
+对空	dui kong	217
+对空电探	dui kong dian tan	196
+对空番长	dui kong fan chang	105
+对空机铳	dui kong ji chong	198
+对水上电探	dui shui shang dian tan	197
+多摩	duo mo	90
+二傻	er sha	172
+反潜番长	fan qian fan chang	82
+反潜女王	fan qian nv wang	70
+飞龙	fei long	142
+非提	fei ti	223
+飞鹰	fei ying	127
+飞鹰级	fei ying ji	128
+凤翔	feng xiang	133
+敷波	fu bo	42
+扶桑	fu sang	165
+扶桑级	fu sang ji	166
+改造	gai zao	214
+高角炮	gao jiao pao	199
+高速战舰	gao su zhan jian	177
+高雄	gao xiong	108
+高雄级	gao xiong ji	109
+皐月	gao yue	57
+工厂	gong chang	213
+谷风	gu feng	12
+古鹰	gu ying	119
+古鹰级	gu ying ji	120
+鬼怒	gui nu	79
+贵族轻巡	gui zu qing xun	63
+航空巡洋舰	hang kong xun yang jian	121
+航战	hang zhan	189
+黑潮	hei chao	18
+荒潮	huang chao	22
+火力	huo li	219
+矶波	ji bo	45
+加古	jia gu	118
+加贺	jia he	144
+甲母	jia mu	184
+舰爆	jian bao	209
+舰攻	jian gong	210
+舰战	jian zhan	208
+舰侦	jian zhen	206
+金刚	jin gang	175
+金刚级	jin gang ji	176
+酒匂	jiu xiong	66
+菊月	ju yue	54
+卷云	juan yun	7
+空母	kong mu	187
+雷巡	lei xun	181
+雷装	lei zhuang	218
+利根	li gen	97
+利根级	li gen ji	98
+凉风	liang feng	27
+绫波	ling bo	43
+绫波级	ling bo ji	44
+铃谷	ling gu	100
+龙田	long tian	93
+龙骧	long xiang	132
+陆奥	lu ao	156
+马路油	ma lu you	3
+马如玉	ma ru yu	2
+满潮	man chao	23
+猫娘	mao niang	1
+卯月	mao yue	58
+美提	mei ti	222
+弥生	mi sheng	59
+妙高	miao gao	113
+妙高级	miao gao ji	114
+名取	ming qu	81
+摩耶	mo ye	106
+木曾	mu ceng	87
+睦月	mu yue	61
+睦月级	mu yue ji	62
+那珂	na ke	73
+那智	na zhi	112
+耐久	nai jiu	215
+能代	neng dai	65
+鸟海	niao hai	104
+欧提	ou ti	225
+浦风	pu feng	14
+千代田	qian dai tian	123
+潜水舰	qian shui jian	178
+千岁	qian sui	124
+千岁级	qian sui ji	125
+抢号	qiang hao	221
+轻母	qing mu	186
+轻巡	qing xun	182
+青叶	qing ye	116
+青叶级	qing ye ji	117
+球磨	qiu mo	91
+球磨级	qiu mo ji	92
+秋云	qiu yun	10
+驱逐舰	qu zhu jian	179
+日向	ri xiang	160
+肉奥	rou ao	155
+入渠	ru qu	212
+如月	ru yue	60
+瑞凤	rui feng	129
+瑞鹤	rui he	137
+若叶	ruo ye	37
+三日月	san ri yue	53
+三式弹	san shi dan	191
+三式套装	san shi tao zhuang	195
+三隈	san wei	101
+山城	shan cheng	164
+神通	shen tong	74
+深雪	shen xue	47
+试麦狂魔	shi mai kuang mo	167
+矢矧	shi shen	67
+时雨	shi yu	33
+时雨改二	shi yu gai er	32
+刷闪	shua shan	227
+双大	shuang da	220
+水爆	shui bao	204
+水上机母舰	shui shang ji mu jian	185
+水听	shui ting	194
+水侦	shui zhen	205
+损管	sun guan	192
+隼鹰	sun ying	126
+天津风	tian jin feng	15
+天龙	tian long	94
+天龙级	tian long ji	95
+望月	wang yue	52
+文月	wen yue	56
+雾岛	wu dao	169
+五段进化	wu duan jin hua	122
+舞风	wu feng	11
+五十铃	wu shi ling	83
+五月雨	wu yue yu	28
+武藏	wu zang	151
+夕立	xi li	30
+夕立改二	xi li gai er	29
+夕云	xi yun	8
+夕云级	xi yun ji	9
+夕张	xi zhang	71
+夕张级	xi zhang ji	72
+祥凤	xiang feng	130
+祥凤级	xiang feng ji	131
+翔鹤	xiang he	139
+翔鹤级	xiang he ji	140
+晓级	xiao ji	41
+小口径主炮	xiao kou jing zhu pao	201
+小天使	xiao tian shi	170
+小学生	xiao xue sheng	180
+熊岛	xiong dao	168
+熊野	xiong ye	99
+雪风	xue feng	16
+压码头	ya ma tou	152
+亚提	ya ti	224
+阳炎	yang yan	20
+阳炎级	yang yan ji	21
+妖怪猫吊	yao guai mao diao	226
+夜战笨蛋	ye zhan ben dan	75
+夜战魔王	ye zhan mo wang	86
+衣笠	yi li	115
+伊势	yi shi	161
+伊势级	yi shi ji	162
+由良	you liang	80
+羽黑	yu hei	110
+鱼雷	yu lei	200
+远征	yuan zheng	228
+战舰	zhan jian	190
+榛名	zhen ming	171
+正航	zheng hang	188
+中口径主炮	zhong kou jing zhu pao	202
+重巡	zhong xun	183
+筑摩	zhu mo	96
+装甲	zhuang jia	216
+装甲空母	zhuang jia kong mu	136
+资材	zi cai	229
+子日	zi ri	38
+足柄	zu bing	111
+最强轻母	zui qiang qing mu	141
+最上	zui shang	102
+最上级	zui shang ji	103

@@ -1,0 +1,129 @@
+# 词库名称: 舰娘
+# 词库分类: 其他
+# 词库描述: 日本DMM运营的卡牌类网页游戏
+# 词条样例: 苍龙、金刚、山城、武藏、长门
+# 解析词数: 122
+# 解析异常: 0
+
+阿贺野	a he ye	57
+阿武隈	a wu wei	62
+爱宕	ai dang	83
+白露	bai lu	30
+白雪	bai xue	41
+北上	bei shang	70
+比睿	bi rui	121
+俾斯麦	bi si mai	110
+滨风	bin feng	10
+不知火	bu zhi huo	18
+苍龙	cang long	107
+长波	chang bo	4
+长良	chang liang	67
+长门	chang men	114
+长月	chang yue	46
+朝潮	chao chao	23
+赤城	chi cheng	109
+初春	chu chun	34
+初风	chu feng	16
+初霜	chu shuang	31
+初雪	chu xue	40
+川内	chuan nei	61
+吹雪	chui xue	42
+春雨	chun yu	26
+丛云	cong yun	38
+村雨	cun yu	28
+大潮	da chao	22
+大淀	da dian	53
+大凤	da feng	103
+大和	da he	112
+大井	da jing	69
+大鲸	da jing	99
+岛风	dao feng	1
+多摩	duo mo	71
+飞龙	fei long	106
+飞鹰	fei ying	96
+凤翔	feng xiang	101
+敷波	fu bo	35
+扶桑	fu sang	118
+高雄	gao xiong	84
+皐月	gao yue	48
+谷风	gu feng	9
+古鹰	gu ying	92
+鬼怒	gui nu	63
+黑潮	hei chao	17
+荒潮	huang chao	20
+矶波	ji bo	37
+矶风	ji feng	11
+加古	jia gu	91
+加贺	jia he	108
+金刚	jin gang	122
+酒匂	jiu xiong	54
+菊月	ju yue	45
+卷云	juan yun	5
+利根	li gen	76
+凉风	liang feng	24
+绫波	ling bo	36
+铃谷	ling gu	78
+龙田	long tian	73
+龙骧	long xiang	100
+陆奥	lu ao	113
+满潮	man chao	21
+卯月	mao yue	49
+弥生	mi sheng	50
+妙高	miao gao	88
+名取	ming qu	65
+摩耶	mo ye	82
+木曾	mu ceng	68
+睦月	mu yue	52
+那珂	na ke	59
+那智	na zhi	87
+能代	neng dai	56
+鸟海	niao hai	81
+浦风	pu feng	12
+千代田	qian dai tian	93
+千岁	qian sui	94
+清霜	qing shuang	2
+青叶	qing ye	90
+球磨	qiu mo	72
+秋云	qiu yun	7
+日向	ri xiang	115
+如月	ru yue	51
+瑞凤	rui feng	97
+瑞鹤	rui he	104
+若叶	ruo ye	32
+三日月	san ri yue	44
+三隈	san wei	79
+山城	shan cheng	117
+神通	shen tong	60
+深雪	shen xue	39
+时津风	shi jin feng	13
+矢矧	shi shen	55
+时雨	shi yu	29
+隼鹰	sun ying	95
+天津风	tian jin feng	14
+天龙	tian long	74
+望月	wang yue	43
+文月	wen yue	47
+雾岛	wu dao	119
+舞风	wu feng	8
+五十铃	wu shi ling	66
+五月雨	wu yue yu	25
+武藏	wu zang	111
+夕立	xi li	27
+夕云	xi yun	6
+夕张	xi zhang	58
+祥凤	xiang feng	98
+翔鹤	xiang he	105
+熊野	xiong ye	77
+雪风	xue feng	15
+阳炎	yang yan	19
+衣笠	yi li	89
+伊势	yi shi	116
+由良	you liang	64
+羽黑	yu hei	85
+云龙	yun long	102
+早霜	zao shuang	3
+榛名	zhen ming	120
+筑摩	zhu mo	75
+子日	zi ri	33
+足柄	zu bing	86
+最上	zui shang	80

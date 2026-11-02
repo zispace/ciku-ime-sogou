@@ -1,0 +1,30 @@
+# 词库名称: 七龙珠gt
+# 词库分类: 其它
+# 词库描述: 动漫
+# 词条样例: 孙悟空、卡卡罗特、布玛、孙悟饭、短笛、小林
+# 解析词数: 23
+# 解析异常: 0
+
+贝吉塔	bei ji ta	21
+比克	bi ke	8
+布尔玛	bu er ma	17
+布玛	bu ma	18
+达尔	da er	22
+短笛	duan di	7
+卡卡罗特	ka ka luo te	19
+克林	ke lin	6
+琪琪	qi qi	16
+撒旦	sa dan	2
+孙悟饭	sun wu fan	14
+孙悟空	sun wu kong	20
+孙悟天	sun wu tian	12
+特兰克斯	te lan ke si	11
+特南克斯	te nan ke si	10
+天神	tian shen	3
+天天	tian tian	4
+悟饭	wu fan	15
+悟空	wu kong	23
+悟天	wu tian	13
+悟天克斯	wu tian ke si	9
+小芳	xiao fang	1
+小林	xiao lin	5

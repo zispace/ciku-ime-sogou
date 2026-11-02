@@ -1,0 +1,12 @@
+# 词库名称: 全职高手人物
+# 词库分类: 其它
+# 词库描述: 全职不解释
+# 词条样例: 王大眼王杰希、口黄少天、唐柔、周泽楷、苏沐橙
+# 解析词数: 5
+# 解析异常: 0
+
+口黄少天	kou huang shao tian	4
+苏沐橙	su mu cheng	1
+唐柔	tang rou	3
+王大眼王杰希	wang da yan wang jie xi	5
+周泽楷	zhou ze kai	2

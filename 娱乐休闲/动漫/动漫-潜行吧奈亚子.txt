@@ -1,0 +1,83 @@
+# 词库名称: 动漫-潜行吧奈亚子
+# 词库分类: 其它
+# 词库描述: 动漫-潜行吧奈亚子
+# 词条样例: 儿恵、阿澄佳奈、八坂赖子、抱枕、大首领、钉宫理惠
+# 解析词数: 76
+# 解析异常: 0
+
+阿澄佳奈	a cheng jia nai	73
+八坂赖子	ba ban lai zi	72
+八坂真寻	ba ban zhen xun	71
+抱枕	bao zhen	70
+被触摸的圣域	bei chu mo de sheng yu	68
+北村州识	bei cun zhou shi	69
+初恋	chu lian	67
+大桥隆昭	da qiao long zhao	66
+大首领	da shou ling	65
+钉宫理惠	ding gong li hui	64
+动画本篇	dong hua ben pian	63
+动画制作	dong hua zhi zuo	62
+恩田和典	en tian he dian	61
+儿恵	er hui	75
+儿子	er zi	74
+逢空万太	feng kong wan tai	60
+宫崎诚司	gong qi cheng si	58
+工作室	gong zuo shi	59
+谷东	gu dong	57
+狐印	hu yin	56
+继续么	ji xu me	55
+检定	jian ding	53
+监督	jian du	54
+脚本	jiao ben	52
+金田朋子	jin tian peng zi	49
+角色扮演	jue se ban yan	51
+角色原案	jue se yuan an	50
+酷子	ku zi	47
+莲太	lian tai	45
+料理	liao li	44
+铃木隆辅	ling mu long fu	43
+露西	lu xi	42
+美少女游戏	mei shao nv you xi	41
+奈亚夫	nai ya fu	40
+奈亚子	nai ya zi	39
+诺丁思	nuo ding si	38
+片冈	pian gang	37
+企画	qi hua	36
+潜行吧	qian xing ba	35
+潜行吧奈亚子	qian xing ba nai ya zi	34
+潜行吧奈亚子动画先行	qian xing ba nai ya zi dong hua xian xing	33
+少女的恋爱情绪	shao nv de lian ai qing xu	32
+松本真弓	song ben zhen gong	31
+松来未佑	song lai wei you	29
+松来未祐	song lai wei you	30
+速买会	su mai hui	28
+特别协力	te bie xie li	27
+土桥康成	tu qiao kang cheng	25
+图形设计	tu xing she ji	26
+文库	wen ku	76
+无尽的圣诞	wu jin de sheng dan	24
+喜多村英梨	xi duo cun ying li	22
+西山司	xi shan si	23
+象太君	xiang tai jun	21
+小早川进	xiao zao chuan jin	20
+协力	xie li	19
+须藤友纪	xu teng you ji	18
+岩崎裕子	yan qi yu zi	17
+伊苏动	yi su dong	16
+因为不是人类	yin wei bu shi ren lei	15
+音响监督	yin xiang jian du	12
+音乐	yin yue	13
+音楽	yin yue	14
+原纱友里	yuan sha you li	11
+原作	yuan zuo	10
+原作脚本	yuan zuo jiao ben	9
+乐音社	yue yin she	46
+早坂昌彦音响监督	zao ban chang yan yin xiang jian du	8
+真寻	zhen xun	7
+制片人	zhi pian ren	6
+制片人助理	zhi pian ren zhu li	5
+制作	zhi zuo	4
+忠诚心	zhong cheng xin	3
+主题歌	zhu ti ge	2
+総指挥	zong zhi hui	48
+作画	zuo hua	1

@@ -1,0 +1,32 @@
+# 词库名称: 热门动漫网站
+# 词库分类: 其它
+# 词库描述: 收集整理热门动漫网站
+# 词条样例: 百度动漫图片目录、东西论坛社、动漫无限、盒子动漫、贪婪大陆、闲人动漫
+# 解析词数: 25
+# 解析异常: 0
+
+百度动漫图片目录	bai du dong man tu pian mu lu	25
+动漫歌曲试听	dong man ge qu shi ting	23
+动漫国动漫网	dong man guo dong man wang	22
+动漫嘉年华	dong man jia nian hua	21
+动漫无限	dong man wu xian	20
+动漫下载	dong man xia zai	19
+动漫下载动漫花园	dong man xia zai dong man hua yuan	18
+动漫原创卡通之窗	dong man yuan chuang ka tong zhi chuang	17
+动漫周边	dong man zhou bian	16
+东西论坛社	dong xi lun tan she	24
+枫雪动漫	feng xue dong man	14
+盒子动漫	he zi dong man	13
+极影	ji ying	12
+凯神网	kai shen wang	11
+时尚动漫	shi shang dong man	15
+搜狐动漫频道	sou hu dong man pin dao	10
+贪婪大陆	tan lan da lu	9
+腾讯动漫频道	teng xun dong man pin dao	8
+闲人动漫	xian ren dong man	7
+新浪卡通动漫	xin lang ka tong dong man	6
+新闻漫画网	xin wen man hua wang	5
+有妖气漫画	you yao qi man hua	4
+中国动画网	zhong guo dong hua wang	3
+中国动漫网	zhong guo dong man wang	2
+中国漫画网	zhong guo man hua wang	1

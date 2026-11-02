@@ -1,0 +1,101 @@
+# 词库名称: 动漫-这个是僵尸吗
+# 词库分类: 其它
+# 词库描述: 动漫-这个是僵尸吗
+# 词条样例: 星川、夜之王、本名、编集、川口正幸、待田堂子
+# 解析词数: 94
+# 解析异常: 0
+
+阿里耶尔	a li ye er	89
+八寻裕子	ba xun yu zi	88
+北爪英子	bei zhao ying zi	87
+本名	ben ming	86
+编集	bian ji	85
+川口正幸	chuan kou zheng xing	84
+春奈	chun nai	83
+撮影监督	cuo ying jian du	82
+大先生	da xian sheng	81
+待田堂子	dai tian tang zi	80
+动画制作	dong hua zhi zuo	78
+东润一	dong run yi	79
+二学期	er xue qi	77
+辅助设计	fu zhu she ji	76
+高桥伸也	gao qiao shen ye	75
+和路塞伊斯	he lu sai yi si	74
+合田彩	he tian cai	73
+黑尔萨兹	hei er sa zi	72
+辉罗罗	hui luo luo	71
+吉田	ji tian	70
+吉田友纪	ji tian you ji	69
+吉野裕行	ji ye yu xing	68
+假面	jia mian	66
+加奈美	jia nai mei	67
+间淳司岛	jian chun si dao	64
+间岛淳司	jian dao chun si	63
+监督	jian du	65
+脚本	jiao ben	62
+金元寿子	jin yuan shou zi	60
+京子	jing zi	58
+角色设计	jue se she ji	61
+克莉丝	ke li si	94
+泷泽树	long ze shu	2
+梅尔	mei er	57
+美名	mei ming	56
+美术监督	mei shu jian du	55
+米迦逻	mi jia luo	54
+妙子	miao zi	53
+木村心一	mu cun xin yi	52
+木村一心	mu cun yi xin	51
+能登麻美子	neng deng ma mei zi	50
+昵称	ni cheng	1
+平松	ping song	49
+平松妙子	ping song miao zi	48
+青木智由纪	qing mu zhi you ji	47
+清水爱	qing shui ai	46
+日笠阳子	ri li yang zi	45
+萨拉斯	sa la si	44
+萨拉斯巴迪	sa la si ba di	43
+塞拉	sai la	42
+塞拉菲姆	sai la fei mu	41
+三原	san yuan	40
+三原加奈美	san yuan jia nai mei	39
+色彩设计	se cai she ji	38
+森本浩文	sen ben hao wen	37
+森田繁	sen tian fan	36
+山口理恵	shan kou li hui	35
+上江洲诚	shang jiang zhou cheng	34
+市仓敬	shi cang jing	32
+柿岛伸次	shi dao shen ci	33
+首领	shou ling	31
+属性傲娇	shu xing ao jiao	30
+水原薫	shui yuan xun	29
+寺岛拓笃	si dao tuo du	28
+松村正宏	song cun zheng hong	27
+田村	tian cun	26
+田头忍	tian tou ren	25
+未公开	wei gong kai	24
+物品设计	wu pin she ji	23
+系列构成	xi lie gou cheng	22
+下村	xia cun	93
+下屋则子	xia wu ze zi	21
+相川	xiang chuan	92
+相川歩	xiang chuan bu	20
+星川	xing chuan	91
+星川辉罗罗	xing chuan hui luo luo	19
+修德罗姆	xiu de luo mu	18
+岩永悦宜	yan yong yue yi	17
+野崎圭一	ye qi gui yi	16
+野水伊织	ye shui yi zhi	15
+夜之王	ye zhi wang	90
+伊藤静	yi teng jing	14
+音楽	yin yue	13
+音楽制作	yin yue zhi zuo	12
+友纪	you ji	9
+优克里伍德	you ke li wu de	11
+优库里伍德	you ku li wu de	10
+原作	yuan zuo	8
+这个是僵尸吗	zhe ge shi jiang shi ma	7
+织户	zhi hu	5
+织戸	zhi hu	6
+制片人	zhi pian ren	4
+制作阵容	zhi zuo zhen rong	3
+総作画监督	zong zuo hua jian du	59

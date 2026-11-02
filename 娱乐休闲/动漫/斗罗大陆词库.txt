@@ -1,0 +1,21 @@
+# 词库名称: 斗罗大陆词库
+# 词库分类: 其它
+# 词库描述: 斗罗大陆的所有热词！
+# 词条样例: 大师、马红俊、斗罗大陆、宁荣荣、唐三
+# 解析词数: 14
+# 解析异常: 0
+
+奥斯卡	ao si ka	7
+白沉香	bai chen xiang	6
+大师	da shi	3
+戴沐白	dai mu bai	11
+斗罗大陆	dou luo da lu	14
+独孤博	du gu bo	5
+柳二龙	liu er long	1
+马红俊	ma hong jun	9
+宁荣荣	ning rong rong	8
+唐三	tang san	13
+武魂	wu hun	4
+小舞	xiao wu	12
+玉小刚	yu xiao gang	2
+朱竹清	zhu zhu qing	10

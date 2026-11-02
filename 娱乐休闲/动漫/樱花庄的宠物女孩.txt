@@ -1,0 +1,32 @@
+# 词库名称: 樱花庄的宠物女孩
+# 词库分类: 其它
+# 词库描述: 关于樱花庄的各类用词及人物名称，欢迎补充！
+# 词条样例: 樱花庄的宠物女孩、上井草美咲、姫宫伊织、神田优子、神田明子、饭田绫乃
+# 解析词数: 25
+# 解析异常: 0
+
+长谷栞奈	chang gu kan nai	14
+赤坂龙之介	chi ban long zhi jie	17
+饭田绫乃	fan tian ling nai	9
+沟口凯吉	gou kou kai ji	23
+皓皓	hao hao	3
+丽塔爱因兹渥司	li ta ai yin zi wo si	16
+千石千寻	qian shi qian xun	13
+青山七海	qing shan qi hai	20
+三鹰仁	san ying ren	18
+色彩改变的世界	se cai gai bian de shi jie	1
+上井草风香	shang jing cao feng xiang	12
+上井草美咲	shang jing cao mei xiao	19
+商业游戏企画	shang ye you xi qi hua	2
+神田空太	shen tian kong tai	22
+神田明子	shen tian ming zi	10
+神田优子	shen tian you zi	11
+水高	shui gao	7
+水明	shui ming	6
+藤泽和希	teng ze he xi	8
+鸭志田一	ya zhi tian yi	24
+夜之帝王	ye zhi di wang	4
+樱花庄	ying hua zhuang	5
+樱花庄的宠物女孩	ying hua zhuang de chong wu nv hai	25
+姫宫伊织	zhen gong yi zhi	15
+椎名真白	zhui ming zhen bai	21

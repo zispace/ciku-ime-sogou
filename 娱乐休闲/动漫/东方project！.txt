@@ -1,0 +1,21 @@
+# 词库名称: 东方project！
+# 词库分类: 其它
+# 词库描述: 感觉少了这个就不行呢DA☆ZE！
+# 词条样例: 赛钱箱、迷你八卦炉、三途河、再思之道、命莲寺、隙间的折叠伞
+# 解析词数: 14
+# 解析异常: 0
+
+符卡	fu ka	6
+迷你八卦炉	mi ni ba gua lu	13
+命莲寺	ming lian si	8
+魔导书	mo dao shu	12
+赛钱箱	sai qian xiang	14
+三途河	san tu he	10
+闪避布	shan bi bu	4
+天狗的玩具相机	tian gou de wan ju xiang ji	3
+隙间	xi jian	2
+隙间的折叠伞	xi jian de zhe die san	1
+御币	yu bi	7
+再思之道	zai si zhi dao	9
+制御棒	zhi yu bang	11
+终符	zhong fu	5

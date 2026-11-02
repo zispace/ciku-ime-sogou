@@ -1,0 +1,24 @@
+# 词库名称: 火影
+# 词库分类: 其它
+# 词库描述: 火影世界
+# 词条样例: 宇智波富岳、小樱、木叶丸、小李、伊鲁卡、手鞠
+# 解析词数: 17
+# 解析异常: 0
+
+阿凯	a kai	11
+第三代火影	di san dai huo ying	12
+纲手	gang shou	7
+静音	jing yin	8
+卡卡西	ka ka xi	10
+鹿丸	lu wan	3
+鸣人	ming ren	15
+木叶丸	mu ye wan	13
+犬冢牙	quan zhong ya	5
+手鞠	shou ju	1
+小李	xiao li	9
+小樱	xiao ying	14
+伊鲁卡	yi lu ka	4
+宇智波富岳	yu zhi bo fu yue	17
+宇智波佐助	yu zhi bo zuo zhu	16
+月光疾风	yue guang ji feng	6
+自来也	zi lai ye	2

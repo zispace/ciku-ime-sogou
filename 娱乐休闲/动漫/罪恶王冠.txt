@@ -1,0 +1,55 @@
+# 词库名称: 罪恶王冠
+# 词库分类: 其它
+# 词库描述: 就是罪恶王冠，你想干嘛？
+# 词条样例: 恙神涯、楪祈、樱满真名、校条祭、寒川谷寻、草间花音
+# 解析词数: 48
+# 解析异常: 0
+
+阿尔戈	a er ge	22
+安德雷罗文	an de lei luo wen	28
+绷带	beng dai	12
+匕首	bi shou	13
+仓知	cang zhi	39
+草间花音	cao jian hua yin	33
+城户研二	cheng hu yan er	40
+大剑	da jian	14
+达利尔杨	da li er yang	29
+大云	da yun	41
+丹依格曼	dan yi ge man	31
+供奉院	gong feng yuan	17
+供奉院老翁	gong feng yuan lao weng	27
+供奉院亚里沙	gong feng yuan ya li sha	37
+古恩	gu en	30
+寒川谷寻	han chuan gu xun	35
+寒川润	han chuan run	34
+魂馆飒太	hun guan sa tai	36
+剪刀	jian dao	11
+结晶	jie jing	7
+茎道修一郎	jing dao xiu yi lang	24
+启示录	qi shi lu	16
+起源之石	qi yuan zhi shi	6
+杀人狂达利尔	sha ren kuang da li er	8
+失落的圣诞	shi luo de sheng dan	18
+十字架	shi zi jia	5
+四分仪	si fen yi	42
+特殊病毒灾害应变局	te shu bing du zai hai ying bian ju	20
+天王州第一高中	tian wang zhou di yi gao zhong	19
+王之力	wang zhi li	9
+温柔的王	wen rou de wang	3
+无情的王	wu qing de wang	2
+筱宫绫濑	xiao gong ling lai	44
+校条祭	xiao tiao ji	38
+嘘界巴鲁兹诚	xu jie ba lu zi cheng	32
+虚空	xu kong	15
+虚空等级制度	xu kong deng ji zhi du	4
+眼睛	yan jing	10
+恙神涯	yang shen ya	47
+楪祈	ye qi	46
+樱满	ying man	23
+樱满春夏	ying man chun xia	25
+樱满集	ying man ji	48
+樱满玄周	ying man xuan zhou	26
+樱满真名	ying man zhen ming	45
+月岛阿尔戈	yue dao a er ge	43
+葬仪社	zang yi she	21
+罪恶王冠	zui e wang guan	1

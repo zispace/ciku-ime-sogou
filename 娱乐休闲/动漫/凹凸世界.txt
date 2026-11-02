@@ -1,0 +1,20 @@
+# 词库名称: 凹凸世界
+# 词库分类: 其它
+# 词库描述: 凹凸世界名字
+# 词条样例: 格瑞、紫堂幻、烈斩、嘉吹、丹尼尔、星月刃
+# 解析词数: 13
+# 解析异常: 0
+
+安没马	an mei ma	5
+丹尼尔	dan ni er	2
+格瑞	ge rui	12
+嘉吹	jia chui	6
+嘉德罗斯	jia de luo si	13
+凯莉	kai li	3
+雷没船	lei mei chuan	4
+烈斩	lie zhan	8
+蒙特祖玛	meng te zu ma	11
+神通棍	shen tong gun	9
+小斯巴达	xiao si ba da	7
+星月刃	xing yue ren	1
+紫堂幻	zi tang huan	10

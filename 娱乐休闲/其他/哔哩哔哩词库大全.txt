@@ -1,0 +1,14 @@
+# 词库名称: 哔哩哔哩词库大全
+# 词库分类: 其它
+# 词库描述: 建一个b站词库请大家补充
+# 词条样例: 诸葛村夫、哔哩哔哩乾杯、哦啦哦啦哦啦、葛平、阿婆主
+# 解析词数: 7
+# 解析异常: 0
+
+阿婆主	a po zhu	3
+哔哩哔哩乾杯	bi li bi li qian bei	2
+葛平	ge ping	4
+哦啦哦啦哦啦	o la o la o la	7
+乾杯	qian bei	1
+诸葛村夫	zhu ge cun fu	5
+诸葛琴魔	zhu ge qin mo	6

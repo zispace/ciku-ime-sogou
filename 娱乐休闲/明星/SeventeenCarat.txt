@@ -1,0 +1,78 @@
+# 词库名称: Seventeen Carat
+# 词库分类: 明星
+# 词库描述: kpop男团seventeen词库
+# 词条样例: 崔胜澈、哒嘟、次队、尹战神、次花、丝丝
+# 解析词数: 71
+# 解析异常: 0
+
+啵哝	bo nong	9
+博士	bo shi	14
+灿宝	can bao	5
+澈哩	che li	69
+次钓	ci diao	52
+次队	ci dui	66
+次花	ci hua	60
+次混	ci hun	7
+次镜	ci jing	40
+次忙	ci mang	1
+次美	ci mei	57
+次魅	ci mei	29
+次面	ci mian	24
+次十环	ci shi huan	18
+次舞	ci wu	46
+次制	ci zhi	34
+崔瀚率	cui han lv	11
+崔韩率	cui han lv	10
+崔胜澈	cui sheng che	70
+哒嘟	da du	67
+道兼	dao jian	21
+道兼米	dao jian mi	20
+福袋子	fu dai zi	41
+夫胜宽	fu sheng kuan	17
+哈尼	ha ni	64
+哈尼嘿	ha ni hei	62
+洪知秀	hong zhi xiu	59
+虎浪嘿	hu lang hei	47
+济州岛小橘子	ji zhou dao xiao ju zi	13
+金珉奎	jin min kui	28
+净汉尼	jing han ni	63
+俊尼	jun ni	54
+克拉	ke la	71
+酷酷	ku ku	68
+老铁	lao tie	31
+李灿	li can	6
+李硕珉	li shuo min	23
+李索命	li suo ming	19
+李知勋	li zhi xun	39
+荔枝勋	li zhi xun	38
+门俊飞	men jun fei	55
+珉不乐	min bu le	25
+珉奎	min kui	27
+明浩	ming hao	30
+权呼吸	quan hu xi	48
+权首长	quan shou zhang	49
+权顺荣	quan shun rong	51
+全圆佑	quan yuan you	45
+茸茸	rong rong	50
+撒浪嘿努比	sa lang hei nu bi	2
+胜宽	sheng kuan	16
+水獭国王	shui ta guo wang	3
+硕米	shuo mi	22
+丝丝	si si	53
+甜甜	tian tian	15
+文俊辉	wen jun hui	56
+窝努	wo nu	43
+呜叽	wu ji	37
+呜哇嘿	wu wa hei	35
+小八	xiao ba	32
+小啵	xiao bo	8
+小葵	xiao kui	26
+咻咻	xiu xiu	58
+徐明浩	xu ming hao	33
+尹净汉	yin jing han	65
+音乐之神	yin yue zhi shen	36
+尹战神	yin zhan shen	61
+圆佑	yuan you	44
+圆圆	yuan yuan	42
+战争贩子	zhan zheng fan zi	12
+钻石尖尖	zuan shi jian jian	4

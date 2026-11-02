@@ -1,0 +1,12 @@
+# 词库名称: 初音殿下
+# 词库分类: 其它
+# 词库描述: 全是初音殿下喵~
+# 词条样例: 天下第一公主喵、公主殿下喵、音殿喵、初音殿下喵、音公主喵
+# 解析词数: 5
+# 解析异常: 0
+
+初音殿下喵	chu yin dian xia miao	2
+公主殿下喵	gong zhu dian xia miao	4
+天下第一公主喵	tian xia di yi gong zhu miao	5
+音殿喵	yin dian miao	3
+音公主喵	yin gong zhu miao	1

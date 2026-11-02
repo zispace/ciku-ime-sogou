@@ -1,0 +1,49 @@
+# 词库名称: 秦时明月-动漫
+# 词库分类: 其它
+# 词库描述: 玄机科技出的动漫，秦时明月，我发现没有完整的词库，所以建一个方便用。
+# 词条样例: 百步飞剑、万里长城、高月、天明、荆天明、扶澈
+# 解析词数: 42
+# 解析异常: 0
+
+百步飞剑	bai bu fei jian	42
+苍狼王	cang lang wang	13
+赤练	chi lian	9
+大叔	da shu	17
+大司命	da si ming	8
+盗跖	dao zhi	4
+东皇太一	dong huang tai yi	5
+扶澈	fu che	24
+伏念	fu nian	12
+盖聂	gai nie	16
+高月	gao yue	36
+机关兽	ji guan shou	2
+姬如千泷	ji ru qian long	34
+荆轲	jing ke	27
+荆天明	jing tian ming	25
+巨子	ju zi	1
+君临天下	jun lin tian xia	38
+兰月	lan yue	31
+丽姬	li ji	26
+李斯	li si	22
+六剑奴	liu jian nu	18
+龙腾万里	long teng wan li	37
+明月	ming yue	33
+墨眉	mo mei	3
+少司命	shao si ming	7
+少羽	shao yu	19
+石兰	shi lan	30
+噬牙狱	shi ya yu	15
+天明	tian ming	28
+万里长城	wan li chang cheng	39
+卫庄	wei zhuang	14
+项少羽	xiang shao yu	20
+夜尽天明	ye jin tian ming	41
+嬴政	ying zheng	23
+羽兰	yu lan	32
+羽明	yu ming	29
+月儿	yue er	35
+月神	yue shen	6
+赵高	zhao gao	21
+诸子百家	zhu zi bai jia	40
+子房	zi fang	10
+子明	zi ming	11

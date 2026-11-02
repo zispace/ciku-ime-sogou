@@ -1,0 +1,19 @@
+# 词库名称: 行星范
+# 词库分类: 明星
+# 词库描述: .............行星饭专用............
+# 词条样例: 金钟仁、朴灿烈、边伯贤、张艺兴、黄子韬
+# 解析词数: 12
+# 解析异常: 0
+
+边伯贤	bian bo xian	7
+嘟景秀	du jing xiu	9
+黄子韬	huang zi tao	3
+金俊绵	jin jun mian	6
+金秀敏	jin xiu min	5
+金钟大	jin zhong da	8
+金钟仁	jin zhong ren	4
+鹿晗	lu han	12
+朴灿烈	pu can lie	2
+吴世勋	wu shi xun	1
+吴亦凡	wu yi fan	11
+张艺兴	zhang yi xing	10

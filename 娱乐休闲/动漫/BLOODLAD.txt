@@ -1,0 +1,65 @@
+# 词库名称: BLOOD LAD
+# 词库分类: 其它
+# 词库描述: 故事讲述了吸血鬼少年史塔兹为了帮助不小心闯入魔界但被一个入侵者的手下吃掉，变成了鬼魂的柳冬实复活而展开的一系列故事。
+# 词条样例: 史塔兹、赏金猎人、魔界东部地区、寺岛拓笃、狼男
+# 解析词数: 58
+# 解析异常: 0
+
+岸尾大辅	an wei da fu	8
+白川周作	bai chuan zhou zuo	24
+坂口涌久	ban kou yong jiu	54
+贝鲁	bei lu	36
+贝罗斯	bei luo si	11
+布拉德查理斯塔兹	bu la de cha li si ta zi	56
+布拉兹	bu la zi	17
+布里德卡特塞拉惠美	bu li de ka te sai la hui mei	43
+大福	da fu	35
+稻田彻	dao tian che	20
+迪克	di ke	34
+第三只眼	di san zhi yan	29
+殿堂魔界	dian tang mo jie	18
+殿堂魔族	dian tang mo zu	2
+豆次郎	dou ci lang	28
+逢坂良太	feng ban liang tai	55
+弗兰	fu lan	12
+弗兰肯斯坦	fu lan ken si tan	21
+高尔	gao er	9
+海德拉贝鲁	hai de la bei lu	44
+海德拉海兹	hai de la hai zi	3
+海德拉尼鲁	hai de la ni lu	7
+黑之门帘	hei zhi men lian	39
+横田健治	heng tian jian zhi	22
+空间旅行	kong jian lv xing	41
+空间魔术师	kong jian mo shu shi	42
+狼男	lang nan	46
+丽兹	li zi	16
+丽兹的玩具箱	li zi de wan ju xiang	15
+柳冬实	liu dong shi	50
+米须太一	mi xu tai yi	33
+模仿秀的吉田	mo fang xiu de ji tian	32
+魔界东部地区	mo jie dong bu di qu	51
+魔界西部地区	mo jie xi bu di qu	26
+魔素	mo su	1
+奈茵	nai yin	5
+帕普拉东阿基姆	pa pu la dong e ji mu	19
+潘多阿伊姆	pan duo a yi mu	14
+奇基	qi ji	25
+浅野真澄	qian ye zhen cheng	10
+人间界	ren jian jie	38
+人体复生之书	ren ti fu sheng zhi shu	37
+三石琴乃	san shi qin nai	4
+莎蒂	sha di	30
+山本和臣	shan ben he chen	31
+赏金猎人	shang jin lie ren	40
+神授之力	shen shou zhi li	45
+史塔兹	shi ta zi	53
+寺岛拓笃	si dao tuo du	47
+托比	tuo bi	23
+梶裕贵	wei yu gui	6
+乌鲁夫	wu lu fu	48
+吸血处男	xi xue chu nan	52
+小玉有起	xiao yu you qi	57
+血意少年	xue yi shao nian	58
+野水伊织	ye shui yi zhi	49
+游佐浩二	you zuo hao er	13
+斋藤千和	zhai teng qian he	27

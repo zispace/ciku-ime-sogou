@@ -1,0 +1,129 @@
+# 词库名称: 汽车美容
+# 词库分类: 汽车
+# 词库描述: 汽车美容行业内常用词汇
+# 词条样例: 卡普、考赫、斋魔、卡洛克、小亿、蒸汽机
+# 解析词数: 122
+# 解析异常: 0
+
+阿迪帅	a di shuai	112
+本之	ben zhi	83
+表板蜡	biao ban la	88
+博高	bo gao	75
+博拉	bo la	116
+玻璃镀膜	bo li du mo	80
+玻璃抛光	bo li pao guang	81
+玻璃清洁剂	bo li qing jie ji	70
+玻璃去油膜	bo li qu you mo	79
+超细纤维毛巾	chao xi xian wei mao jin	19
+车蜡	che la	97
+乘境	cheng jing	87
+吹风机	chui feng ji	66
+纯净镀晶	chun jing du jing	5
+粗抛	cu pao	57
+大金	da jin	11
+迪来铂	di lai bo	111
+镀晶维护	du jing wei hu	28
+二氧化硅	er yang hua gui	96
+发泡壶	fa pao hu	107
+发泡网	fa pao wang	101
+封体	feng ti	73
+腐蚀	fu shi	51
+氟素	fu su	12
+柑橘	gan ju	23
+柑橘洗车液	gan ju xi che ye	22
+干砂	gan sha	54
+光之晕	guang zhi yun	3
+滑度	hua du	16
+划痕	hua hen	40
+化学小子	hua xue xiao zi	82
+还原	huan yuan	61
+火球	huo qiu	119
+积泰可	ji tai ke	122
+吉漾	ji yang	115
+极月	ji yue	41
+碱性	jian xing	49
+尖嘴盖	jian zui gai	85
+镜面还原	jing mian huan yuan	60
+聚合物	ju he wu	95
+卡洛克	ka luo ke	113
+卡普	ka pu	120
+考赫	kao he	117
+科赫	ke he	118
+快速护理	kuai su hu li	43
+蜡棉	la mian	38
+利优比	li you bi	102
+亮度	liang du	18
+龙卷风	long juan feng	103
+轮毂清洁剂	lun gu qing jie ji	35
+轮胎清洁剂	lun tai qing jie ji	34
+曼泽纳	man ze na	65
+美工刀	mei gong dao	64
+美光	mei guang	121
+膜面护理	mo mian hu li	63
+莫氏镀晶	mo shi du jing	6
+抛穿	pao chuan	52
+抛光打蜡	pao guang da la	44
+喷抽机	pen chou ji	105
+喷雾封体	pen wu feng ti	42
+喷嘴	pen zui	100
+品尼高	pin ni gao	74
+漆面清洁剂	qi mian qing jie ji	71
+漆清	qi qing	72
+热风机	re feng ji	67
+瑞堃	rui kun	84
+润度	run du	17
+三合一	san he yi	56
+三佳	san jia	25
+砂纸	sha zhi	53
+珊瑚绒毛巾	shan hu rong mao jin	99
+上光	shang guang	30
+神宝	shen bao	68
+施工性	shi gong xing	13
+师匠	shi jiang	62
+仕叶草	shi ye cao	98
+收水巾	shou shui jin	20
+水砂	shui sha	55
+水渍去除剂	shui zi qu chu ji	69
+水渍啫喱	shui zi ze li	26
+烁尔	shuo er	108
+酸碱中和	suan jian zhong he	47
+酸性	suan xing	50
+酸性洗车液	suan xing xi che ye	27
+钛蜡	tai la	91
+特氟龙	te fu long	90
+铁粉去除剂	tie fen qu chu ji	29
+同步镀晶	tong bu du jing	9
+脱脂剂	tuo zhi ji	37
+脱脂洗车液	tuo zhi xi che ye	36
+威臣	wei chen	2
+威颂	wei song	1
+雾化壶	wu hua hu	106
+细节刷	xi jie shua	93
+细抛	xi pao	59
+小辫子	xiao bian zi	21
+小娟	xiao juan	24
+小亿	xiao yi	110
+新格	xin ge	92
+行走系统	xing zou xi tong	109
+炫动博士	xuan dong bo shi	33
+雅洁车饰	ya jie che shi	86
+艳度	yan du	15
+研磨	yan mo	46
+氧化层	yang hua ceng	10
+氧化铈	yang hua shi	77
+壹号镀晶	yi hao du jing	8
+油膜膏	you mo gao	76
+油膜去除剂	you mo qu chu ji	78
+预洗	yu xi	32
+增艳	zeng yan	14
+斋魔	zhai mo	114
+遮盖	zhe gai	39
+蒸汽机	zheng qi ji	104
+正洗	zheng xi	31
+置换	zhi huan	45
+织物镀晶	zhi wu du jing	7
+织物镀膜	zhi wu du mo	4
+中抛	zhong pao	58
+中性	zhong xing	48
+棕榈蜡	zong lv la	94
+鬃毛刷	zong mao shua	89

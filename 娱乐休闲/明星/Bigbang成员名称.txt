@@ -1,0 +1,14 @@
+# 词库名称: Bigbang成员名称
+# 词库分类: 明星
+# 词库描述: 韩国明星
+# 词条样例: 胜腻、大声、胜利、东永裴、权志龙
+# 解析词数: 7
+# 解析异常: 0
+
+大声	da sheng	4
+东永裴	dong yong pei	2
+鸡涌	ji yong	3
+权志龙	quan zhi long	7
+胜利	sheng li	5
+胜腻	sheng ni	1
+太阳	tai yang	6

@@ -1,0 +1,31 @@
+# 词库名称: 刀剑神域—妖精之舞篇
+# 词库分类: 其它
+# 词库描述: 莉法、桐谷直叶等
+# 词条样例: 莉法、桐谷直叶、精灵王奥伯龙、西格鲁特、尤金、影精灵
+# 解析词数: 24
+# 解析异常: 0
+
+暗精灵	an jing ling	5
+暗魔法	an mo fa	13
+长田伸一	chang tian shen yi	19
+大地精灵	da di jing ling	8
+翡翠之都	fei cui zhi du	2
+风精灵	feng jing ling	11
+光之精灵	guang zhi jing ling	12
+火精灵	huo jing ling	10
+精灵王奥伯龙	jing ling wang ao bo long	22
+雷根	lei gen	20
+莉法	li fa	24
+猫妖	mao yao	4
+世界树	shi jie shu	14
+水精灵	shui jing ling	9
+朔夜	shuo ye	17
+司伊鲁班	si yi lu ban	1
+桐谷直叶	tong gu zhi ye	23
+西格鲁特	xi ge lu te	18
+小矮妖	xiao ai yao	3
+须乡伸之	xu xiang shen zhi	21
+亚丽莎露	ya li sha lu	16
+音乐精灵	yin yue jing ling	6
+影精灵	ying jing ling	7
+尤金	you jin	15

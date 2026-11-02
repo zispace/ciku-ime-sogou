@@ -1,0 +1,57 @@
+# 词库名称: 全职猎人
+# 词库分类: 其它
+# 词库描述: 就喜欢呗
+# 词条样例: 操作系、小岗、嘉路多、伊路米、强化系
+# 解析词数: 50
+# 解析异常: 0
+
+比丝姬	bi si ji	40
+变化系	bian hua xi	34
+剥罗裂夫	bo luo lie fu	9
+操作系	cao zuo xi	33
+除念师	chu nian shi	25
+大天使的呼吸	da tian shi de hu xi	3
+范克斯	fan ke si	14
+放出系	fang chu xi	32
+费淋漓	fei lin li	10
+飞坦	fei tan	11
+高托比	gao tuo bi	19
+古罗洛	gu luo luo	21
+古拿比加	gu na bi jia	42
+幻影军团	huan ying jun tuan	6
+基路亚	ji lu ya	45
+疾速	ji su	26
+嘉路多	jia lu duo	43
+里昂里奥	li ang li ao	41
+玛兹	ma zi	20
+美登	mei deng	39
+米路奇	mi lu qi	46
+尼迪罗	ni di luo	38
+念力	nian li	37
+帕路达	pa lu da	12
+奇运亚力山大	qi yun ya li shan da	5
+强化系	qiang hua xi	36
+沙勒古	sha le gu	18
+山道士	shan dao shi	8
+珊妮斯	shan ni si	23
+上坊	shang fang	17
+史道化	shi dao hua	48
+实现系	shi xian xi	35
+四大行	si da hang	30
+特质系	te zhi xi	31
+团长	tuan zhang	15
+文滋	wen zi	7
+西索	xi suo	22
+小岗	xiao gang	50
+谢诺	xie nuo	49
+信长	xin chang	16
+亚路嘉	ya lu jia	44
+伊路米	yi lu mi	47
+一坪之海岸线	yi ping zhi hai an xian	2
+右直拳	you zhi quan	27
+欲望岛	yu wang dao	28
+云古	yun gu	29
+炸弹魔	zha dan mo	1
+至津九	zhi jin jiu	13
+支配者的祝福	zhi pei zhe de zhu fu	4
+自我治愈	zi wo zhi yu	24

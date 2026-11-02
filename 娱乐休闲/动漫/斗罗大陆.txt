@@ -1,0 +1,19 @@
+# 词库名称: 斗罗大陆
+# 词库分类: 其它
+# 词库描述: 给所有喜欢斗罗大陆的人，让我们祝福三舞，沐竹，奥宁和马香
+# 词条样例: 独孤博、奥斯卡爱宁荣荣、沐竹、马红俊爱白沉香、奥宁
+# 解析词数: 12
+# 解析异常: 0
+
+奥宁	ao ning	7
+奥斯卡爱宁荣荣	ao si ka ai ning rong rong	8
+戴沐白爱朱竹清	dai mu bai ai zhu zhu qing	10
+斗罗大陆	dou luo da lu	4
+独孤博	du gu bo	2
+马红俊爱白沉香	ma hong jun ai bai chen xiang	6
+马香	ma xiang	5
+沐竹	mu zhu	9
+三舞	san wu	11
+唐家三少	tang jia san shao	3
+唐门	tang men	1
+唐三爱小舞	tang san ai xiao wu	12

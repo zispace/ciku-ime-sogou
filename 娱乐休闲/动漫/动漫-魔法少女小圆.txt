@@ -1,0 +1,75 @@
+# 词库名称: 动漫-魔法少女小圆
+# 词库分类: 其它
+# 词库描述: 动漫-魔法少女小圆
+# 词条样例: 楽音舎、滝沢、导演、地区、稲叶邦彦、谷口淳一郎
+# 解析词数: 68
+# 解析异常: 0
+
+阿部望	a bu wang	65
+岸田隆宏	an tian long hong	64
+巴麻美	ba ma mei	63
+编集	bian ji	62
+编剧	bian ju	61
+苍树梅	cang shu mei	60
+撮影监督	cuo ying jian du	59
+大原盛仁	da yuan sheng ren	58
+导演	dao yan	57
+稲叶邦彦	dao ye bang yan	53
+地区	di qu	56
+动画制作	dong hua zhi zuo	55
+动作设计	dong zuo she ji	54
+高桥美香	gao qiao mei xiang	52
+谷口淳一郎	gu kou chun yi lang	51
+鬼哭街	gui ku jie	50
+鹤冈阳太	he gang yang tai	49
+化物语	hua wu yu	48
+加藤英美里	jia teng ying mei li	47
+监督	jian du	46
+江藤慎一郎	jiang teng shen yi lang	45
+脚本	jiao ben	44
+角色设计	jue se she ji	43
+角色原案	jue se yuan an	42
+柯赛特的肖像	ke sai te de xiao xiang	40
+玲音	ling yin	39
+滝沢	long ze	66
+鹿目圆香	lu mu yuan xiang	38
+美术监督	mei shu jian du	37
+美树沙耶加	mei shu sha ye jia	35
+美树沙耶香	mei shu sha ye xiang	34
+美术设定	mei shu she ding	36
+魔法少女魔户香	mo fa shao nv mo hu xiang	33
+魔法少女小圆	mo fa shao nv xiao yuan	32
+牧孝雄	mu xiao xiong	31
+女主角鹿目	nv zhu jue lu mu	30
+丘比	qiu bi	29
+人设与声优	ren she yu sheng you	28
+人物设计	ren wu she ji	27
+日本	ri ben	26
+日比野仁	ri bi ye ren	25
+色彩设计	se cai she ji	24
+沙耶之歌	sha ye zhi ge	23
+设计稿设计	she ji gao she ji	22
+神谷智大	shen gu zhi da	21
+水桥	shui qiao	20
+水桥香织	shui qiao xiang zhi	19
+松原理恵	song yuan li hui	18
+梶浦由记	wei pu you ji	68
+无头骑士异闻录	wu tou qi shi yi wen lu	17
+喜多村英梨	xi duo cun ying li	16
+系列构成	xi lie gou cheng	15
+向阳素描	xiang yang su miao	14
+晓美焰	xiao mei yan	13
+新房与虚渊玄合作	xin fang yu xu yuan xuan he zuo	12
+新房昭之	xin fang zhao zhi	11
+虚渊玄	xu yuan xuan	10
+音响监督	yin xiang jian du	7
+音响制作	yin xiang zhi zuo	6
+音乐	yin yue	8
+音楽	yin yue	9
+悠木碧	you mu bi	5
+原作	yuan zuo	4
+原作者	yuan zuo zhe	3
+楽音舎	yue yin she	67
+斋藤千和	zhai teng qian he	2
+主要配音	zhu yao pei yin	1
+総作画监督	zong zuo hua jian du	41

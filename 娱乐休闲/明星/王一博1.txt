@@ -1,0 +1,41 @@
+# 词库名称: 王一博1
+# 词库分类: 明星
+# 词库描述: 称呼
+# 词条样例: 王酷盖、王一宝、王甜甜、博哥、弟弟、博弟
+# 解析词数: 34
+# 解析异常: 0
+
+阿博	a bo	13
+爱心痣	ai xin zhi	6
+白牡丹	bai mu dan	32
+百香果	bai xiang guo	5
+啵啵	bo bo	34
+博帝	bo di	18
+博弟	bo di	19
+博哥	bo ge	21
+博君一肖	bo jun yi xiao	8
+博君一肖是真的	bo jun yi xiao shi zhen de	7
+弟弟	di di	20
+狗崽崽	gou zai zai	26
+没有时间哭	mei you shi jian ku	2
+王杰	wang jie	17
+王酷盖	wang ku gai	30
+王老师	wang lao shi	28
+王那个啵	wang na ge bo	10
+王内个啵	wang nei ge bo	22
+王牛牛	wang niu niu	23
+王天天	wang tian tian	14
+王甜甜	wang tian tian	27
+王小舟	wang xiao zhou	25
+王岩羊	wang yan yang	24
+王一宝	wang yi bao	29
+王一博肖战	wang yi bo xiao zhan	11
+我爱你	wo ai ni	3
+我爱你灵魂有火	wo ai ni ling hun you huo	1
+小宝	xiao bao	15
+肖那个战	xiao na ge zhan	9
+小王子	xiao wang zi	31
+耶啵	ye bo	33
+一博哥	yi bo ge	12
+战哥弟弟爱你	zhan ge di di ai ni	4
+猪猪	zhu zhu	16

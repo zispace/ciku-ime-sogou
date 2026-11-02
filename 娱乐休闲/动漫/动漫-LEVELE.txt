@@ -1,0 +1,60 @@
+# 词库名称: 动漫-LEVEL E
+# 词库分类: 其它
+# 词库描述: 动漫-LEVEL E
+# 词条样例: 冨樫义博、艾尔、彩色小学生战士们、导演、多古拉、高冢正也
+# 解析词数: 53
+# 解析异常: 0
+
+艾尔	ai er	52
+彩色小学生战士们	cai se xiao xue sheng zhan shi men	51
+朝比奈拓见	chao bi nai tuo jian	50
+出版社	chu ban she	49
+出品时间	chu pin shi jian	48
+单行本册数	dan xing ben ce shu	47
+导演	dao yan	46
+地区	di qu	45
+动画制作	dong hua zhi zuo	44
+多古拉	duo gu la	43
+冨樫义博	fu jian yi bo	53
+高冢正也	gao zhong zheng ye	42
+戈拉夫特	ge la fu te	40
+哥林队员	ge lin dui yuan	41
+花田十辉	hua tian shi hui	39
+计划	ji hua	28
+集英社	ji ying she	38
+嘉娜	jia na	37
+加藤敏幸	jia teng min xing	36
+江户川美步	jiang hu chuan mei bu	34
+江戸川美歩	jiang hu chuan mei bu	35
+接触	jie chu	27
+浪川大辅	lang chuan da fu	33
+立花老师	li hua lao shi	32
+立木文彦	li mu wen yan	31
+梁邦彦	liang bang yan	30
+灵异	ling yi	29
+露娜	lu na	26
+露娜公主	lu na gong zhu	25
+玛度	ma du	24
+马古拉	ma gu la	23
+马鹿	ma lu	22
+明坂聪美	ming ban cong mei	21
+旁白	pang bai	20
+其他译名	qi ta yi ming	19
+人物设计	ren wu she ji	18
+日本	ri ben	17
+沙德队员	sha de dui yuan	15
+莎姬公主	sha ji gong zhu	16
+沙祖多玛虫	sha zu duo ma chong	14
+筒井雪隆	tong jing xue long	13
+外文名	wai wen ming	12
+王子	wang zi	11
+细谷佳正	xi gu jia zheng	9
+系列构成	xi lie gou cheng	10
+音乐	yin yue	8
+制作人员	zhi zuo ren yuan	7
+中川翔子	zhong chuan xiang zi	6
+中文名	zhong wen ming	5
+竹田逸子	zhu tian yi zi	4
+子安武人	zi an wu ren	3
+总作画监督	zong zuo hua jian du	2
+作者	zuo zhe	1

@@ -1,0 +1,14 @@
+# 词库名称: 蛋糕甜心美美族
+# 词库分类: 其它
+# 词库描述: 蛋糕甜心的可爱家族！
+# 词条样例: 香草爱丽、慕斯比比、香草艾丽美丽、香巧蒂尔、慕斯比比真萌
+# 解析词数: 7
+# 解析异常: 0
+
+可爱	ke ai	2
+蓝雀安琪	lan que an qi	6
+慕斯比比	mu si bi bi	7
+慕斯比比真萌	mu si bi bi zhen meng	3
+香草爱丽	xiang cao ai li	5
+香草艾丽美丽	xiang cao ai li mei li	1
+香巧蒂尔	xiang qiao di er	4

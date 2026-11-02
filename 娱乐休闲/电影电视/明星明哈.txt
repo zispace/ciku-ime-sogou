@@ -1,0 +1,13 @@
+# 词库名称: 明星明哈
+# 词库分类: 电影电视
+# 词库描述: 明星名
+# 词条样例: 鞠婧祎、王鹤棣、沈月、张雪迎、蔡徐坤、梁靖康
+# 解析词数: 6
+# 解析异常: 0
+
+蔡徐坤	cai xu kun	2
+鞠婧祎	ju jing yi	6
+梁靖康	liang jing kang	1
+沈月	shen yue	4
+王鹤棣	wang he di	5
+张雪迎	zhang xue ying	3

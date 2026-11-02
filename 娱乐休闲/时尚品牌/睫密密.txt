@@ -1,0 +1,11 @@
+# 词库名称: 睫密密
+# 词库分类: 时尚品牌
+# 词库描述: 睫密密是新一代睫毛增长液品牌
+# 词条样例: 睫密密、美黛国际、睫密密睫毛增长液、睫密密睫毛滋养液、睫密密jomey
+# 解析词数: 4
+# 解析异常: 0
+
+睫密密	jie mi mi	4
+睫密密睫毛增长液	jie mi mi jie mao zeng zhang ye	2
+睫密密睫毛滋养液	jie mi mi jie mao zi yang ye	1
+美黛国际	mei dai guo ji	3

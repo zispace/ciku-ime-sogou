@@ -1,0 +1,33 @@
+# 词库名称: 幸运星
+# 词库分类: 其它
+# 词库描述: 幸运星
+# 词条样例: 柊司、黑井奈那子、田村日和、帕特莉西亚马汀、泉总次郎、泉彼方
+# 解析词数: 26
+# 解析异常: 0
+
+白石稔	bai shi ren	4
+成实唯	cheng shi wei	19
+峰岸绫乃	feng an ling nai	15
+高良美幸	gao liang mei xing	21
+高良由香里	gao liang you xiang li	6
+黑井奈那子	hei jing nai na zi	20
+陵樱学园	ling ying xue yuan	25
+拿去吧水手服	na qu ba shui shou fu	2
+帕特莉西亚马汀	pa te li xi ya ma ting	13
+泉彼方	quan bi fang	11
+泉此方	quan ci fang	24
+泉总次郎	quan zong ci lang	12
+日下部美纱绪	ri xia bu mei sha xu	14
+三十路岬	san shi lu jia	1
+田村日和	tian cun ri he	16
+小神晶	xiao shen jing	5
+小早川优	xiao zao chuan you	18
+幸运星	xing yun xing	26
+兄泽命斗	xiong ze ming dou	3
+岩崎南	yan qi nan	17
+柊祭	zhong ji	7
+柊镜	zhong jing	23
+柊美纪	zhong mei ji	9
+柊祈	zhong qi	8
+柊司	zhong si	22
+柊忠雄	zhong zhong xiong	10

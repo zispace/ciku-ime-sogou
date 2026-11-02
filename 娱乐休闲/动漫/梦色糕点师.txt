@@ -1,0 +1,38 @@
+# 词库名称: 梦色糕点师
+# 词库分类: 其它
+# 词库描述: 梦色糕点师词库~~O(∩_∩)O
+# 词条样例: 坚野真、香草、天王寺麻理、甜点精灵、圣玛丽学院
+# 解析词数: 31
+# 解析异常: 0
+
+安利留卡斯	an li liu ka si	12
+安堂千乃介	an tang qian nai jie	23
+薄荷	bo he	3
+吊车尾组合	diao che wei zu he	14
+蜂蜜大人	feng mi da ren	16
+糕点师	gao dian shi	25
+花房五月	hua fang wu yue	24
+加藤留美	jia teng liu mei	11
+坚野真	jian ye zhen	29
+精灵女王	jing ling nv wang	26
+咖啡	ka fei	18
+栗子	li zi	17
+奶糖	nai tang	19
+强尼	qiang ni	10
+巧克力	qiao ke li	20
+山岸柠檬	shan an ning meng	4
+圣玛丽花园	sheng ma li hua yuan	1
+圣玛丽学院	sheng ma li xue yuan	27
+甜点精灵	tian dian jing ling	28
+甜点王国	tian dian wang guo	15
+天王寺麻理	tian wang si ma li	13
+天野草莓	tian ye cao mei	31
+天野茂	tian ye mao	7
+天野莓	tian ye mei	30
+天野美智子	tian ye mei zhi zi	5
+天野杏子	tian ye xing zi	6
+天野枣	tian ye zao	8
+完美糕点	wan mei gao dian	2
+香草	xiang cao	21
+小城美夜	xiao cheng mei ye	22
+玉米	yu mi	9

@@ -1,0 +1,15 @@
+# 词库名称: 绝宠妖妃邪王太闷骚
+# 词库分类: 其它
+# 词库描述: 根据绝宠妖妃邪王太闷骚小说所创建的词库！
+# 词条样例: 司御天、巫行云、司刹天、火鹤国、叶珞
+# 解析词数: 8
+# 解析异常: 0
+
+风无释	feng wu shi	2
+风无忧	feng wu you	1
+火鹤国	huo he guo	3
+司刹天	si sha tian	4
+司御天	si yu tian	7
+巫勾玉	wu gou yu	5
+巫行云	wu xing yun	6
+叶珞	ye luo	8

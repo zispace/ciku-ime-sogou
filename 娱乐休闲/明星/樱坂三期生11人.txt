@@ -1,0 +1,17 @@
+# 词库名称: 樱坂三期生11人
+# 词库分类: 明星
+# 词库描述: 樱坂三期生11人
+# 词条样例: 石森璃花、遠藤理子、小田倉麗奈、小島凪紗、谷口愛季、中嶋優月
+# 解析词数: 10
+# 解析异常: 0
+
+村井優	cun jing you	3
+村山美羽	cun shan mei yu	2
+的野美青	de ye mei qing	5
+谷口愛季	gu kou ai ji	7
+山下瞳月	shan xia tong yue	1
+石森璃花	shi sen li hua	10
+向井純葉	xiang jing chun ye	4
+小田倉麗奈	xiao tian cang li nai	8
+遠藤理子	yuan teng li zi	9
+中嶋優月	zhong dao you yue	6

@@ -1,0 +1,12 @@
+# 词库名称: 麦咭
+# 词库分类: 其它
+# 词库描述: 金鹰卡通卫视IP形象
+# 词条样例: 麦咭、麦咭机器人、麦咭智能机器人、麦咭儿童智能机器人、金鹰卡通麦咭
+# 解析词数: 5
+# 解析异常: 0
+
+金鹰卡通麦咭	jin ying ka tong mai ji	1
+麦咭	mai ji	5
+麦咭儿童智能机器人	mai ji er tong zhi neng ji qi ren	2
+麦咭机器人	mai ji ji qi ren	4
+麦咭智能机器人	mai ji zhi neng ji qi ren	3

@@ -1,0 +1,17 @@
+# 词库名称: 虚幻勇士
+# 词库分类: 其它
+# 词库描述: 虚幻勇士
+# 词条样例: 任杰、霍兰、陈迪、李奇、夏之纳
+# 解析词数: 10
+# 解析异常: 0
+
+陈迪	chen di	6
+董美娃	dong mei wa	7
+霍兰	huo lan	8
+兰科	lan ke	10
+李奇	li qi	5
+任杰	ren jie	4
+夏之纳	xia zhi na	9
+小威	xiao wei	2
+虚幻勇士	xu huan yong shi	1
+尤慧子	you hui zi	3

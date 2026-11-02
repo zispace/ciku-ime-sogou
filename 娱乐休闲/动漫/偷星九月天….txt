@@ -1,0 +1,25 @@
+# 词库名称: 偷星九月天 。。
+# 词库分类: 其它
+# 词库描述: 《偷星九月天》是在《知音漫客》连载的大人气国产漫画，作者为新生代漫画创作者周洪滨、范晓松（小松）等人。作品讲述了由大盗九月天盗走主人公琉星家紫微星宝石而引发的与千年古国古悉兰、各种神秘组织相关的冒险故事。作品风格跨度较大，褒贬不一。
+# 词条样例: 琉星、路西法、冰之沧月、地狱之手、卡伦卡亚、黑月岛
+# 解析词数: 18
+# 解析异常: 0
+
+冰之沧月	bing zhi cang yue	13
+地狱之手	di yu zhi shou	6
+地狱之血	di yu zhi xue	10
+堕天使	duo tian shi	3
+古悉兰王室	gu xi lan wang shi	7
+黑星皇戒指	hei xing huang jie zhi	9
+黑月岛	hei yue dao	1
+黑月铁骑	hei yue tie qi	8
+红酒	hong jiu	12
+九月天	jiu yue tian	18
+卡伦卡亚	ka lun ka ya	5
+琉星	liu xing	17
+路西法	lu xi fa	14
+十二星宫塔	shi er xing gong ta	2
+十月	shi yue	16
+文曲武曲	wen qu wu qu	15
+学院	xue yuan	4
+元素针	yuan su zhen	11

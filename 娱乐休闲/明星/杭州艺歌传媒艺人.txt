@@ -1,0 +1,12 @@
+# 词库名称: 杭州艺歌传媒艺人
+# 词库分类: 明星
+# 词库描述: 杭州艺歌传媒艺人
+# 词条样例: 赵筱筱、演员赵筱筱、新疆演员赵筱筱、模特赵筱筱、车模大赛赵筱筱
+# 解析词数: 5
+# 解析异常: 0
+
+车模大赛赵筱筱	che mo da sai zhao xiao xiao	1
+模特赵筱筱	mo te zhao xiao xiao	2
+新疆演员赵筱筱	xin jiang yan yuan zhao xiao xiao	3
+演员赵筱筱	yan yuan zhao xiao xiao	4
+赵筱筱	zhao xiao xiao	5

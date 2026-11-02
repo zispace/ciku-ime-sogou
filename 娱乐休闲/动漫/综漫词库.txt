@@ -1,0 +1,75 @@
+# 词库名称: 综漫词库
+# 词库分类: 其他
+# 词库描述: 小林家的龙女仆、食戟之灵、轻音少女、辉夜大小姐想让我告白、猪头少年不会梦到兔女郎
+# 词条样例: 托尔、双叶理央、梓川花枫、丰滨和香、四宫辉夜、白银圭
+# 解析词数: 68
+# 解析异常: 0
+
+艾露玛	ai lu ma	65
+奥田直	ao tian zhi	36
+柏木渚	bai mu zhu	48
+白银圭	bai yin gui	50
+北条美代子	bei tiao mei dai zi	22
+才川莉可	cai chuan li ke	64
+仓濑真由美	cang lai zhen you mei	2
+川岛丽	chuan dao li	20
+川上小姐	chuan shang xiao jie	35
+大友京子	da you jing zi	49
+大御堂文绪	da yu tang wen xu	26
+丰滨和香	feng bin he xiang	56
+峰之崎八重子	feng zhi qi ba zhong zi	4
+高唯	gao wei	6
+宫野朱里	gong ye zhu li	8
+古贺朋绘	gu he peng hui	60
+河口纪美	he kou ji mei	34
+吉野悠姬	ji ye you ji	27
+纪之国宁宁	ji zhi guo ning ning	23
+榎本圆	jia ben yuan	18
+角崎泷	jiao qi long	14
+康娜	kang na	67
+柯萝伊	ke luo yi	63
+梁井芽爱	liang jing ya ai	17
+铃木纯	ling mu chun	38
+泷谷真	long gu zhen	62
+露科亚	lu ke ya	66
+露西雨果	lu xi yu guo	5
+木久知园果	mu jiu zhi yuan guo	13
+牧之原翔子	mu zhi yuan xiang zi	55
+平泽唯	ping ze wei	45
+平泽忧	ping ze you	41
+齐藤堇	qi teng jin	37
+千表夏芽	qian biao xia ya	10
+千表嬂嬒	qian biao zhi hui	9
+茜久保桃	qian jiu bao tao	24
+乾日向子	qian ri xiang zi	16
+秋山澪	qiu shan ling	44
+山中佐和子	shan zhong zuo he zi	39
+榊凉子	shen liang zi	28
+双叶理央	shuang ye li yang	59
+水户郁魅	shui hu yu mei	29
+水原冬美	shui yuan dong mei	15
+四宫辉夜	si gong hui ye	54
+四条帝	si tiao di	47
+藤原萌叶	teng yuan meng ye	46
+藤原千花	teng yuan qian hua	53
+薙切爱丽丝	ti qie ai li si	30
+薙切绘里奈	ti qie hui li nai	33
+薙切蕾欧诺拉	ti qie lei ou nuo la	11
+田井中律	tian jing zhong lv	43
+田所惠	tian suo hui	32
+托尔	tuo er	68
+汐见润	xi jian run	12
+西园和音	xi yuan he yin	7
+小金井亚纪	xiao jin jing ya ji	1
+小林龙胆	xiao lin long dan	25
+新户绯沙子	xin hu fei sha zi	31
+伊井野弥子	yi jing ye mi zi	51
+樱岛麻衣	ying dao ma yi	61
+早坂爱	zao ban ai	52
+真锅和	zhen guo he	40
+贞冢奈央	zhen zhong nai yang	21
+中百舌鸟绢	zhong bai she niao juan	3
+中野梓	zhong ye zi	42
+梓川枫	zi chuan feng	58
+梓川花枫	zi chuan hua feng	57
+佐佐木由爱	zuo zuo mu you ai	19

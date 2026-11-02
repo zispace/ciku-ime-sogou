@@ -1,0 +1,27 @@
+# 词库名称: 奥奇传说-五王
+# 词库分类: 其它
+# 词库描述: 五王酷爱下载啊~
+# 词条样例: 圣帝释天、森罗灵王阿瑞斯、灵阿瑞斯、诺亚、小天
+# 解析词数: 20
+# 解析异常: 0
+
+阿瑞	a rui	16
+阿修	a xiu	19
+苍穹圣王帝释天	cang qiong sheng wang di shi tian	2
+帝释天	di shi tian	10
+焚天战神龙炎	fen tian zhan shen long yan	1
+灵阿瑞斯	ling a rui si	7
+龙炎	long yan	11
+魔修尔	mo xiu er	8
+诺亚	nuo ya	15
+森罗灵王阿瑞斯	sen luo ling wang a rui si	3
+神盾阿瑞斯	shen dun a rui si	12
+神诺亚	shen nuo ya	9
+审判天神诺亚	shen pan tian shen nuo ya	4
+神拳阿瑞斯	shen quan a rui si	13
+圣帝释天	sheng di shi tian	5
+小诺	xiao nuo	20
+小天	xiao tian	17
+小炎	xiao yan	18
+修尔	xiu er	14
+战龙炎	zhan long yan	6

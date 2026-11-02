@@ -1,0 +1,12 @@
+# 词库名称: 三枚真果
+# 词库分类: 电影电视
+# 词库描述: 优酷自频道主的名称，新浪微博博主名称
+# 词条样例: 三枚真果、三枚真果自频道、三枚真果优酷自频道、三枚真果新浪微博、三枚真果微博
+# 解析词数: 5
+# 解析异常: 0
+
+三枚真果	san mei zhen guo	5
+三枚真果微博	san mei zhen guo wei bo	1
+三枚真果新浪微博	san mei zhen guo xin lang wei bo	2
+三枚真果优酷自频道	san mei zhen guo you ku zi pin dao	3
+三枚真果自频道	san mei zhen guo zi pin dao	4

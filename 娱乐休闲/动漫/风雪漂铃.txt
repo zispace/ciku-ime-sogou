@@ -1,0 +1,13 @@
+# 词库名称: 风雪漂铃
+# 词库分类: 守护甜心
+# 词库描述: 动漫
+# 词条样例: 会长是女仆大人、初音、犬夜叉、死神、进击的巨人
+# 解析词数: 6
+# 解析异常: 0
+
+初音	chu yin	5
+黑执事	hei zhi shi	2
+会长是女仆大人	hui zhang shi nv pu da ren	1
+进击的巨人	jin ji de ju ren	4
+犬夜叉	quan ye cha	6
+死神	si shen	3

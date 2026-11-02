@@ -1,0 +1,99 @@
+# 词库名称: 新世纪福音战士
+# 词库分类: 其它
+# 词库描述: 新世纪福音战士名词词库
+# 词条样例: 赤木律子、碇源度、初号机、二号机、绫波丽、真心为你
+# 解析词数: 92
+# 解析异常: 0
+
+阿米沙尔	a mi sha er	5
+庵野秀明	an ye xiu ming	71
+巴迪尔	ba di er	17
+八号机	ba hao ji	79
+暴走	bao zou	12
+残酷天使的行动纲领	can ku tian shi de xing dong gang ling	48
+赤木律子	chi mu lv zi	90
+初号机	chu hao ji	86
+第二次冲击	di er ci chong ji	8
+第二适合者	di er shi he zhe	59
+迪拉克之海	di la ke zhi hai	19
+第三次冲击	di san ci chong ji	7
+第三适合者	di san shi he zhe	58
+第三新东京市	di san xin dong jing shi	49
+第四适合者	di si shi he zhe	57
+第五适合者	di wu shi he zhe	56
+第一适合者	di yi shi he zhe	60
+碇唯	ding wei	87
+碇源度	ding yuan du	88
+碇真嗣	ding zhen si	89
+洞木光	dong mu guang	64
+冬月耕造	dong yue geng zao	67
+冬月幸增	dong yue xing zeng	53
+二号机	er hao ji	85
+福音战士新剧场版	fu yin zhan shi xin ju chang ban	46
+葛城美里	ge cheng mei li	91
+宫村优子	gong cun you zi	61
+魂之轮回	hun zhi lun hui	47
+基路议长	ji lu yi zhang	66
+加持良治	jia chi liang zhi	65
+迦基尔	jia ji er	33
+精神崩溃	jing shen beng kui	10
+绝对领域	jue dui ling yu	37
+卡巴拉生命之树	ka ba la sheng ming zhi shu	1
+恐怖天使	kong bu tian shi	24
+空天使	kong tian shi	26
+朗基努斯之枪	lang ji nu si zhi qiang	9
+雷里尔	lei li er	20
+雷米尔	lei mi er	38
+雷天使	lei tian shi	39
+莉莉丝	li li si	44
+李林	li lin	2
+力天使	li tian shi	16
+林原惠美	lin yuan hui mei	63
+绫波丽	ling bo li	77
+零号机	ling hao ji	84
+马特里尔	ma te li er	27
+明日香	ming ri xiang	78
+摩砂雪	mo sha xue	72
+鸟天使	niao tian shi	14
+七号机	qi hao ji	80
+人类补完计划	ren lei bu wan ji hua	52
+日本战略自卫队	ri ben zhan lue zi wei dui	92
+萨哈魁尔	sa ha kui er	25
+萨基尔	sa ji er	42
+塞路尔	sai lu er	15
+三号机	san hao ji	83
+三石琴乃	san shi qin nai	62
+三贤人	san xian ren	22
+桑德枫	sang de feng	29
+式波明日香兰格蕾	shi bo ming ri xiang lan ge lei	54
+失控	shi kong	11
+水天使	shui tian shi	43
+四号机	si hao ji	82
+死与新生	si yu xin sheng	75
+塔布里斯	ta bu li si	3
+胎天使	tai tian shi	30
+天堂之门	tian tang zhi men	50
+天鹰战士	tian ying zhan shi	73
+同步率	tong bu lv	36
+五号机	wu hao ji	81
+夏姆榭尔	xia mu xie er	40
+霰天使	xian tian shi	18
+新世纪福音战士	xin shi ji fu yin zhan shi	76
+亚当	ya dang	45
+亚拉尔	ya la er	13
+阳电子炮	yang dian zi pao	35
+夜天使	ye tian shi	21
+伊洛尔	yi luo er	23
+伊斯拉斐尔	yi si la fei er	31
+音乐天使	yin yue tian shi	32
+雨天使	yu tian shi	28
+鱼天使	yu tian shi	34
+贞本义行	zhen ben yi xing	70
+真希波	zhen xi bo	68
+真心为你	zhen xin wei ni	74
+昼天使	zhou tian shi	41
+渚薰	zhu xun	69
+子宫天使	zi gong tian shi	6
+自由天使	zi you tian shi	4
+惣流明日香兰格蕾	zong liu ming ri xiang lan ge lei	55
+最终教条	zui zhong jiao tiao	51

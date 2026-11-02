@@ -1,0 +1,70 @@
+# 词库名称: 聊个斋
+# 词库分类: 其它
+# 词库描述: 广州摩摩欧信息技术有限公司(mmo)www.momoou.com 首款3d回合创新网游，以《聊斋志异》为故事蓝本，8月3日开启首次封测。
+# 词条样例: 拂尘、机关猛禽、机关炮车八型、机关炮车三型、镜中仙、九格宫
+# 解析词数: 63
+# 解析异常: 0
+
+慈恩寺	ci en si	63
+大符仙	da fu xian	62
+大沙妖	da sha yao	61
+洞天	dong tian	60
+斗转星移	dou zhuan xing yi	59
+萼绿华	e lv hua	5
+方丈山神	fang zhang shan shen	58
+方丈仙山	fang zhang xian shan	57
+奉香老道	feng xiang lao dao	56
+拂尘	fu chen	55
+符仙	fu xian	54
+高铃响	gao ling xiang	53
+姑射仙子	gu ye xian zi	52
+壶中仙	hu zhong xian	51
+机关猛禽	ji guan meng qin	50
+机关炮车八型	ji guan pao che ba xing	49
+机关炮车三型	ji guan pao che san xing	48
+机关凶禽	ji guan xiong qin	47
+镜中仙	jing zhong xian	46
+九格宫	jiu ge gong	45
+兰若密境	lan re mi jing	44
+聊个斋	liao ge zhai	43
+灵术排	ling shu pai	42
+鹿皮翁	lu pi weng	41
+梅灵玉	mei ling yu	40
+密道巡逻者	mi dao xun luo zhe	39
+冥想气血	ming xiang qi xue	6
+摩摩欧	mo mo ou	38
+蓬莱山神	peng lai shan shen	37
+蓬莱仙山	peng lai xian shan	36
+普通兽骨图	pu tong shou gu tu	35
+清科虎阳	qing ke hu yang	34
+如意符	ru yi fu	33
+散仙	san xian	32
+山神任务	shan shen ren wu	31
+蜃气精	shen qi jing	2
+蜃气妖	shen qi yao	1
+蔬仙	shu xian	30
+缩铃水	suo ling shui	29
+太乙仙	tai yi xian	28
+贪玩的童子	tan wan de tong zi	27
+天木香	tian mu xiang	26
+退妖符	tui yao fu	25
+万藏山	wan cang shan	24
+王安	wang an	23
+王子乔	wang zi qiao	22
+问道仙山	wen dao xian shan	21
+武器段位	wu qi duan wei	20
+武术暴击	wu shu bao ji	19
+武术攻击	wu shu gong ji	18
+武术排	wu shu pai	17
+仙山贡献度	xian shan gong xian du	16
+仙术暴击	xian shu bao ji	15
+仙术攻击	xian shu gong ji	14
+仙术排	xian shu pai	13
+仙源礼包	xian yuan li bao	12
+阴生	yin sheng	11
+瀛洲山神	ying zhou shan shen	4
+瀛洲仙山	ying zhou xian shan	3
+悠游小仙	you you xiao xian	10
+院桥仙山	yuan qiao xian shan	9
+真仙	zhen xian	8
+自动换排	zi dong huan pai	7

@@ -1,0 +1,12 @@
+# 词库名称: 风恋晚
+# 词库分类: 其它
+# 词库描述: 《风起苍岚》漫画女主角
+# 词条样例: 风恋晚、风起苍岚、小晚、搓衣板、小晚师妹
+# 解析词数: 5
+# 解析异常: 0
+
+搓衣板	cuo yi ban	2
+风恋晚	feng lian wan	5
+风起苍岚	feng qi cang lan	4
+小晚	xiao wan	3
+小晚师妹	xiao wan shi mei	1

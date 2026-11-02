@@ -1,0 +1,98 @@
+# 词库名称: 阿福
+# 词库分类: 其它
+# 词库描述: 阿福词汇
+# 词条样例: 黑虎掏心、二龙戏珠、蛇形步、莲花飘、猫转身、骡子踢腿
+# 解析词数: 91
+# 解析异常: 0
+
+暴龙振翅飞翔	bao long zhen chi fei xiang	28
+仓鼠上车轮	cang shu shang che lun	7
+豺狼捕兔	chai lang bu tu	49
+超行星燃烧	chao xing xing ran shao	21
+打虎式	da hu shi	18
+大象踢腿	da xiang ti tui	70
+袋鼠跳	dai shu tiao	20
+地震拳	di zhen quan	26
+电眼逼人	dian yan bi ren	68
+饿狼前进	e lang qian jin	64
+二龙戏珠	er long xi zhu	89
+飞鹤捕虾	fei he bu xia	78
+飞龙在天	fei long zai tian	15
+飞天陲	fei tian chui	83
+飞天猴巧夺宝盒	fei tian hou qiao duo bao he	44
+飞象踩老鼠	fei xiang cai lao shu	34
+飞鹰展翅	fei ying zhan chi	39
+愤怒的章鱼	fen nu de zhang yu	59
+凤凰奔月	feng huang ben yue	31
+弗拉明戈舞步	fu la ming ge wu bu	84
+黑虎捕食困小羊	hei hu bu shi kun xiao yang	50
+黑虎掠过秃鹰	hei hu lue guo tu ying	67
+黑虎掏心	hei hu tao xin	91
+轰雷拳	hong lei quan	23
+猴子爬树	hou zi pa shu	5
+虎落鹰背	hu luo ying bei	22
+虎爪吃布丁	hu zhao chi bu ding	47
+狡兔出击	jiao tu chu ji	36
+鲸鱼摆尾	jing yu bai wei	57
+飓风踢	ju feng ti	27
+巨斧砍大树	ju fu kan da shu	54
+老鼠偷奶酪	lao shu tou nai lao	42
+老鼠走迷宫	lao shu zou mi gong	43
+老鹰展翅	lao ying zhan chi	13
+镰刀扫地	lian dao sao di	61
+莲花飘	lian hua piao	86
+猎豹飞奔	lie bao fei ben	52
+羚羊飞跃	ling yang fei yue	51
+羚羊起跳	ling yang qi tiao	3
+流星毁灭	liu xing hui mie	30
+流星连打山	liu xing lian da shan	24
+龙卷风摧毁停车场	long juan feng cui hui ting che chang	29
+龙虾爪	long xia zhao	74
+龙抓手	long zhua shou	9
+螺丝卷	luo si juan	63
+骡子踢腿	luo zi ti tui	75
+马尾拍苍蝇	ma wei pai cang ying	62
+猫抖水	mao dou shui	80
+猫落地	mao luo di	82
+猫转身	mao zhuan shen	79
+牡蛎壳	mu li ke	72
+脑袋砸核桃	nao dai za he tao	56
+怒鸦飞行	nu ya fei xing	8
+怒鸦起飞	nu ya qi fei	66
+劈山掌	pi shan zhang	55
+泼猴发功	po hou fa gong	60
+青鱼绝杀	qing yu jue sha	35
+扫堂腿	sao tang tui	19
+鲨鱼吃鱼	sha yu chi yu	32
+鲨鱼吞饵	sha yu tun er	41
+山羊爬山	shan yang pa shan	2
+蛇拳出动	she quan chu dong	10
+蛇形步	she xing bu	87
+狮子拜天	shi zi bai tian	53
+树獭踢腿	shu ta ti tui	45
+双风贯耳	shuang feng guan er	17
+水牛打老鼠	shui niu da lao shu	40
+睡熊猛醒	shui xiong meng xing	65
+碎瓜拳	sui gua quan	14
+泰山压顶	tai shan ya ding	90
+螳螂拳	tang lang quan	88
+螳螂神拳	tang lang shen quan	37
+腾空飞脚	teng kong fei jiao	11
+土拨鼠掷鼬鼠	tu bo shu zhi you shu	33
+兔子拳	tu zi quan	76
+顽猴神功	wan hou shen gong	38
+我成了瘸腿鹅	wo cheng le que tui e	12
+乌龟拳	wu gui quan	46
+乌鸦坐飞机	wu ya zuo fei ji	71
+犀牛狂奔	xi niu kuang ben	4
+小行星带	xiao xing xing dai	25
+小鱼水中游	xiao yu shui zhong you	58
+蝎子掌	xie zi zhang	85
+猩猩折枝	xing xing zhe zhi	77
+熊掌出击	xiong zhang chu ji	81
+熊捉鲑鱼	xiong zhuo gui yu	6
+眼镜蛇	yan jing she	73
+鹞鹰落地	yao ying luo di	48
+一虎杀两羊	yi hu sha liang yang	69
+鹰爪功	ying zhao gong	16
+蜘蛛吃苍蝇	zhi zhu chi cang ying	1

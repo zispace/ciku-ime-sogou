@@ -1,0 +1,12 @@
+# 词库名称: 彩红天堂
+# 词库分类: 守护甜心
+# 词库描述: 我的皮肤最好
+# 词条样例: 我的皮肤最好、我的皮肤最可爱、我的皮肤最美丽、请大家一定要来看、一定要哦
+# 解析词数: 5
+# 解析异常: 0
+
+请大家一定要来看	qing da jia yi ding yao lai kan	2
+我的皮肤最好	wo de pi fu zui hao	5
+我的皮肤最可爱	wo de pi fu zui ke ai	4
+我的皮肤最美丽	wo de pi fu zui mei li	3
+一定要哦	yi ding yao o	1

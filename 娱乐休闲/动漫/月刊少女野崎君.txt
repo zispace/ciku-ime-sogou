@@ -1,0 +1,61 @@
+# 词库名称: 月刊少女野崎君
+# 词库分类: 其它
+# 词库描述: 高中女生佐仓千代好不容易提起勇气向同年级的野崎梅太郎告白，得到的却是野崎的亲笔签名，和“要不要来我家？”的邀请。佐仓虽然对意料之外的展开感到困惑，却还是带着期待来到野崎家，没想到等着她的却是漫画原稿，不知不觉间就顺着野崎的指示开始进行涂黑作业。到这时佐仓才发现野崎是知名少女漫画家。
+# 词条样例: 椿泉、史克威尔艾尼克斯、河野次郎、桥本由香利、安元洋贵、小泽亚李
+# 解析词数: 54
+# 解析异常: 0
+
+安元洋贵	an yuan yang gui	41
+川澄绫子	chuan cheng ling zi	9
+椿泉	chun quan	54
+都由香里	dou you xiang li	10
+冈本信彦	gang ben xin yan	32
+宫前剑	gong qian jian	15
+宫野真守	gong ye zhen shou	3
+谷口淳一郎	gu kou chun yi lang	50
+河野次郎	he ye ci lang	48
+间岛淳司	jian dao chun si	27
+堀政行	ku zheng xing	29
+来恋爱吧	lai lian ai ba	34
+濑尾结月	lai wei jie yue	18
+濑尾辽介	lai wei liao jie	7
+浪川大辅	lang chuan da fu	24
+狸猫	li mao	11
+铃木三郎	ling mu san lang	4
+鹿岛游	lu dao you	22
+麻美子	ma mei zi	2
+美少女游戏	mei shao nv you xi	30
+萌爱	meng ai	5
+梦野咲子	meng ye xiao zi	37
+木村良平	mu cun liang ping	23
+前野蜜也	qian ye mi ye	13
+桥本由香利	qiao ben you xiang li	44
+若松博隆	ruo song bo long	25
+三宅健太	san zhai jian tai	14
+三宅麻理惠	san zhai ma li hui	1
+声乐部里的罗蕾莱	sheng yue bu li de luo lei lai	17
+史克威尔艾尼克斯	shi ke wei er ai ni ke si	52
+松浦知惠	song pu zhi hui	21
+松尾衡	song wei heng	45
+武宫	wu gong	46
+戏剧部	xi ju bu	26
+西明日香	xi ming ri xiang	39
+小千代	xiao qian dai	6
+小野大辅	xiao ye da fu	12
+小野友树	xiao ye you shu	28
+小御御	xiao yu yu	31
+小泽亚李	xiao ze ya li	38
+学园中的王子大人	xue yuan zhong de wang zi da ren	19
+野崎梅太郎	ye qi mei tai lang	43
+野崎同学	ye qi tong xue	53
+野崎真由	ye qi zhen you	8
+伊藤邦彦	yi teng bang yan	47
+御子柴实琴	yu zi chai shi qin	33
+月刊少女罗曼史	yue kan shao nv luo man shi	35
+泽城美雪	ze cheng mei xue	16
+中村能子	zhong cun neng zi	51
+中村悠一	zhong cun you yi	42
+中原麻衣	zhong yuan ma yi	20
+竹下良平	zhu xia liang ping	49
+佐仓	zuo cang	36
+佐仓千代	zuo cang qian dai	40

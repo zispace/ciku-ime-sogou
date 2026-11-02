@@ -1,0 +1,12 @@
+# 词库名称: 陶昕然
+# 词库分类: 明星
+# 词库描述: 大陆女演员
+# 词条样例: 姓名陶昕然、生日月日、身高、后宫甄嬛传饰演安陵容、黛玉传饰演探春
+# 解析词数: 5
+# 解析异常: 0
+
+黛玉传饰演探春	dai yu zhuan shi yan tan chun	1
+后宫甄嬛传饰演安陵容	hou gong zhen huan zhuan shi yan an ling rong	2
+身高	shen gao	3
+生日月日	sheng ri yue ri	4
+姓名陶昕然	xing ming tao xin ran	5

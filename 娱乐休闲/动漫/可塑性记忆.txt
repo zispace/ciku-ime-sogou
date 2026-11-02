@@ -1,0 +1,54 @@
+# 词库名称: 可塑性记忆
+# 词库分类: 其它
+# 词库描述: 作品背景为智能机器人普及后的近未来，故事的主线为描绘智能机器人的恋爱故事。
+# 词条样例: 菊池爱、藤原佳幸、中岛千明、第一终端服务、谷裕司
+# 解析词数: 47
+# 解析异常: 0
+
+艾拉	ai la	27
+爱美	ai mei	15
+安全公司	an quan gong si	3
+奥利维亚	ao li wei ya	5
+拜真之介	bai zhen zhi jie	8
+赤崎千夏	chi qi qian xia	24
+川口正明	chuan kou zheng ming	40
+蛋包饭之日	dan bao fan zhi ri	16
+第一终端服务	di yi zhong duan fu wu	31
+渡边祐记	du bian you ji	30
+渡边悦启	du bian yue qi	36
+飞田展男	fei tian zhan nan	10
+丰口惠美	feng kou hui mei	20
+高桥武之	gao qiao wu zhi	39
+公司	gong si	32
+谷裕司	gu yu si	37
+海松艾露	hai song ai lu	14
+横山克	heng shan ke	43
+菅原静贵	jian yuan jing gui	1
+津田健次郎	jin tian jian ci lang	2
+菊池爱	ju chi ai	42
+绢岛满	juan dao man	25
+康斯坦斯	kang si tan si	19
+林直孝	lin zhi xiao	47
+玛莎	ma sha	6
+内匠靖明	nei jiang jing ming	28
+缥康隆	piao kang long	7
+平木大辅	ping mu da fu	35
+人型智能机器人	ren xing zhi neng ji qi ren	4
+日野聪	ri ye cong	18
+桑乃实香月	sang nai shi xiang yue	21
+桑野贵文	sang ye gui wen	38
+山野边孝雄	shan ye bian xiao xiong	12
+上坂堇	shang ban jin	13
+石黑启	shi hei qi	41
+矢作纱友里	shi zuo sha you li	22
+水柿司	shui shi si	29
+塑料内存条	su liao nei cun tiao	46
+藤原佳幸	teng yuan jia xing	45
+土器连	tu qi lian	9
+土屋正纪	tu wu zheng ji	34
+小山恭正	xiao shan gong zheng	33
+雪莉	xue li	17
+雨宫天	yu gong tian	26
+扎克	zha ke	23
+中岛千明	zhong dao qian ming	44
+佐佐木惠梨	zuo zuo mu hui li	11

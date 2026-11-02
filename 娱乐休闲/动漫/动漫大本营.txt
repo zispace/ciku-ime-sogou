@@ -1,0 +1,19 @@
+# 词库名称: 动漫大本营
+# 词库分类: 其它
+# 词库描述: 一枚动漫迷在此（而且是小马迷）
+# 词条样例: 黑执事、鬼灯的冷彻、终结的炽天使、闪电十一人go、轻音少女、家庭教师
+# 解析词数: 12
+# 解析异常: 0
+
+鬼灯的冷彻	gui deng de leng che	11
+黑执事	hei zhi shi	12
+家庭教师	jia ting jiao shi	1
+名侦探柯南	ming zhen tan ke nan	9
+侵略乌贼娘	qin lue wu zei niang	5
+请问今天要来点兔子吗	qing wen jin tian yao lai dian tu zi ma	10
+轻音少女	qing yin shao nv	3
+犬夜叉	quan ye cha	2
+闪电十一人	shan dian shi yi ren	4
+王牌御史	wang pai yu shi	8
+小马宝莉	xiao ma bao li	6
+终结的炽天使	zhong jie de chi tian shi	7

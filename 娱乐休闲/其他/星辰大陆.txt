@@ -1,0 +1,13 @@
+# 词库名称: 星辰大陆
+# 词库分类: 其它
+# 词库描述: 星辰大陆
+# 词条样例: 晨星、辰晶、辰师、辰冕、辰士
+# 解析词数: 6
+# 解析异常: 0
+
+辰晶	chen jing	4
+辰冕	chen mian	5
+辰士	chen shi	1
+辰师	chen shi	2
+晨星	chen xing	3
+星辰大陆	xing chen da lu	6

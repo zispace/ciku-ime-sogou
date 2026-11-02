@@ -1,0 +1,12 @@
+# 词库名称: 丽颖
+# 词库分类: 明星
+# 词库描述: 明星
+# 词条样例: 杉杉来了、陆贞传奇、追鱼传奇、错点鸳鸯、啦啦啦啦啦
+# 解析词数: 5
+# 解析异常: 0
+
+错点鸳鸯	cuo dian yuan yang	2
+啦啦啦啦啦	la la la la la	1
+陆贞传奇	lu zhen chuan qi	4
+杉杉来了	shan shan lai le	5
+追鱼传奇	zhui yu chuan qi	3

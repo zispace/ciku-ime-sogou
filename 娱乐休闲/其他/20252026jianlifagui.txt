@@ -1,0 +1,282 @@
+# 词库名称: 20252026jianlifagui
+# 词库分类: 其它
+# 词库描述: jianlifagui
+# 词条样例: 相关制度、监理单位、质量控制、进度控制、服务活动、中国特色
+# 解析词数: 275
+# 解析异常: 0
+
+安全生产	an quan sheng chan	262
+报告报送	bao gao bao song	119
+保护国家	bao hu guo jia	53
+保证工程项目	bao zheng gong cheng xiang mu	49
+保值增值	bao zhi zeng zhi	210
+必须招标	bi xu zhao biao	232
+编制确定	bian zhi que ding	159
+标底评标	biao di ping biao	157
+表决权足以	biao jue quan zu yi	18
+标准变化	biao zhun bian hua	137
+标准规定	biao zhun gui ding	7
+标准评选	biao zhun ping xuan	156
+采购单项	cai gou dan xiang	1
+采购范围	cai gou fan wei	224
+采购招标	cai gou zhao biao	160
+材料采购	cai liao cai gou	46
+材料货物	cai liao huo wu	2
+财务预算	cai wu yu suan	150
+参照执行	can zhao zhi xing	106
+策划资金	ce hua zi jin	215
+产能过剩	chan neng guo sheng	73
+产品品种	chan pin pin zhong	138
+产权非专利	chan quan fei zhuan li	95
+偿还债务	chang huan zhai wu	176
+偿还资产	chang huan zi chan	211
+成果特别	cheng guo te bie	86
+城建单项	cheng jian dan xiang	9
+城市轨道交通	cheng shi gui dao jiao tong	81
+持有股份	chi you gu fen	21
+筹备组建	chou bei zu jian	202
+筹措建设	chou cuo jian she	214
+筹措建设资金	chou cuo jian she zi jin	186
+抽回信用	chou hui xin yong	98
+初步设计	chu bu she ji	184
+出资资格	chu zi zi ge	92
+达到标准	da dao biao zhun	6
+大型基础设施	da xing ji chu she shi	45
+大中型基建	da zhong xing ji jian	193
+代表组成	dai biao zu cheng	203
+贷款援助	dai kuan yuan zhu	225
+贷款债务	dai kuan zhai wu	148
+单位编制	dan wei bian zhi	154
+单位职责	dan wei zhi ze	240
+单项工程	dan xiang gong cheng	142
+低估高新技术	di gu gao xin ji shu	87
+地位出资额	di wei chu zi e	25
+电解铝水泥	dian jie lv shui ni	71
+电力必要条件	dian li bi yao tiao jian	63
+定员定额	ding yuan ding e	122
+董事会决定	dong shi hui jue ding	134
+董事会聘任	dong shi hui pin ren	115
+董事会审查	dong shi hui shen cha	165
+独立性	du li xing	247
+多晶硅其他	duo jing gui qi ta	67
+法定职责	fa ding zhi ze	261
+法规评估	fa gui ping gu	89
+法律地位	fa lv di wei	245
+法律法规	fa lv fa gui	253
+法律责任	fa lv ze ren	244
+发展基础	fa zhan ji chu	59
+范围规定	fan wei gui ding	33
+方针按时	fang zhen an shi	174
+非债务性	fei zhai wu xing	104
+分厂原企	fen chang yuan qi	189
+分公司设	fen gong si she	190
+服务活动	fu wu huo dong	260
+服务性	fu wu xing	249
+改革委令	gai ge wei ling	32
+改革委相关	gai ge wei xiang guan	35
+概算范围	gai suan fan wei	143
+概算调整	gai suan tiao zheng	135
+概算文件	gai suan wen jian	183
+港口沿海	gang kou yan hai	80
+高级管理人员	gao ji guan li ren yuan	171
+个体私营	ge ti si ying	107
+工程范围	gong cheng fan wei	242
+工程监理	gong cheng jian li	275
+工程建设	gong cheng jian she	252
+工程设计	gong cheng she ji	164
+工程项目	gong cheng xiang mu	231
+公共利益	gong gong li yi	43
+公平性	gong ping xing	246
+公司重新	gong si chong xin	191
+公司设立	gong si she li	197
+公司资本	gong si zi ben	24
+工业玉米	gong ye yu mi	66
+工艺流程	gong yi liu cheng	169
+公益性	gong yi xing	105
+公用事业	gong yong shi ye	229
+公众安全	gong zhong an quan	42
+工资福利	gong zi fu li	121
+股本总额	gu ben zong e	19
+固定资产	gu ding zi chan	112
+股东会股东大会	gu dong hui gu dong da hui	17
+股份有限	gu fen you xian	195
+股份有限公司	gu fen you xian gong si	20
+管理基本	guan li ji ben	220
+管理人员	guan li ren yuan	113
+关系社会	guan xi she hui	44
+规定比例	gui ding bi li	85
+规范行为	gui fan xing wei	218
+国际组织	guo ji zu zhi	227
+国家发展	guo jia fa zhan	36
+国家融资	guo jia rong zi	38
+国有企业	guo you qi ye	28
+国有资金	guo you zi jin	228
+行业钢铁	hang ye gang tie	72
+合同估算价	he tong gu suan jia	8
+合同管理	he tong guan li	271
+合同管理制	he tong guan li zhi	223
+合同文件	he tong wen jian	250
+基本保障	ji ben bao zhang	58
+基本原则	ji ben yuan ze	62
+机场房地产	ji chang fang di chan	77
+基础货币	ji chu huo bi	97
+基础设施	ji chu she shi	230
+机构法律	ji gou fa lv	90
+计划落实	ji hua luo shi	181
+计划目标	ji hua mu biao	56
+计划企业	ji hua qi ye	125
+计划组织	ji hua zu zhi	147
+技术土地	ji shu tu di	94
+钾肥除外	jia fei chu wai	64
+监理单位	jian li dan wei	269
+建设保证	jian she bao zheng	54
+建设标准	jian she biao zhun	167
+建设单位	jian she dan wei	270
+建设基础设施	jian she ji chu she shi	12
+建设进度	jian she jin du	151
+建设生产	jian she sheng chan	118
+焦炭黄磷	jiao tan huang lin	68
+交通基础	jiao tong ji chu	83
+解聘高级	jie pin gao ji	114
+进度控制	jin du kong zhi	265
+进行招标	jin xing zhao biao	4
+经济效益	jing ji xiao yi	50
+经营性	jing ying xing	108
+经营性工程	jing ying xing gong cheng	216
+经营债务	jing ying zhai wu	212
+决算归还	jue suan gui huan	149
+决议重大影响	jue yi zhong da ying xiang	16
+竣工验收	jun gong yan shou	178
+开发保障性	kai fa bao zhang xing	76
+开工报告	kai gong bao gao	180
+勘察设计	kan cha she ji	251
+可行性研究	ke xing xing yan jiu	201
+科学性	ke xue xing	248
+控股主导	kong gu zhu dao	26
+来源比例	lai yuan bi li	234
+利益提高	li yi ti gao	51
+煤炭电石	mei tan dian shi	70
+内部机构	nei bu ji gou	124
+内河航运	nei he hang yun	79
+能源交通	neng yuan jiao tong	11
+年度投资	nian du tou zi	182
+派遣专职	pai qian zhuan zhi	188
+培训人员	pei xun ren yuan	128
+批准授权处理	pi zhun shou quan chu li	132
+聘任解聘	pin ren jie pin	173
+铺底流动资金	pu di liu dong zi jin	101
+强制监理	qiang zhi jian li	243
+全部部分	quan bu bu fen	41
+全过程负责	quan guo cheng fu ze	209
+全面负责	quan mian fu ze	206
+认缴出资额	ren jiao chu zi e	102
+人民币以上	ren min bi yi shang	30
+人员职责	ren yuan zhi ze	239
+商品住房	shang pin zhu fang	74
+设备材料	she bei cai liao	161
+设备选型	she bei xuan xing	168
+社会公共	she hui gong gong	52
+社会化	she hui hua	61
+设计局部	she ji ju bu	141
+设计调整	she ji tiao zheng	136
+设立筹备	she li chou bei	205
+设施项目	she shi xiang mu	82
+设置劳动	she zhi lao dong	123
+审核上报	shen he shang bao	185
+深加工化肥	shen jia gong hua fei	65
+审批成立	shen pi cheng li	199
+申请报告	shen qing bao gao	177
+生产经营	sheng chan jing ying	175
+生产准备	sheng chan zhun bei	129
+施工单项	shi gong dan xiang	3
+施工队伍	shi gong dui wu	162
+施工监理	shi gong jian li	163
+施工阶段	shi gong jie duan	268
+实际支配	shi ji zhi pei	13
+事件报告	shi jian bao gao	130
+试生产	shi sheng chan	127
+实施控制	shi shi kong zhi	146
+实施年度	shi shi nian du	153
+实施前提	shi shi qian ti	255
+实施生产	shi shi sheng chan	213
+实施依据	shi shi yi ju	254
+实物工业	shi wu gong ye	96
+事业单位	shi ye dan wei	27
+使用国有	shi yong guo you	40
+使用权作价	shi yong quan zuo jia	93
+所有者权益	suo you zhe quan yi	100
+调整生产	tiao zheng sheng chan	140
+铁合金烧碱	tie he jin shao jian	69
+铁路公路	tie lu gong lu	78
+通信水利	tong xin shui li	10
+通知规定	tong zhi gui ding	109
+投标中标	tou biao zhong biao	155
+投资方派	tou zi fang pai	204
+投资风险	tou zi feng xian	208
+投资工期	tou zi gong qi	145
+投资关系	tou zi guan xi	15
+投资项目	tou zi xiang mu	111
+投资用款	tou zi yong kuan	152
+投资约束	tou zi yue shu	219
+外国政府	wai guo zheng fu	226
+完成工程	wan cheng gong cheng	55
+委托授权	wei tuo shou quan	259
+委托职责	wei tuo zhi ze	241
+文件明确	wen jian ming que	34
+五十以上	wu shi yi shang	22
+相关制度	xiang guan zhi du	274
+相互关联	xiang hu guan lian	222
+相互支持	xiang hu zhi chi	221
+项目董事会	xiang mu dong shi hui	237
+项目法人	xiang mu fa ren	273
+项目法人责任制	xiang mu fa ren ze ren zhi	238
+项目资本金	xiang mu zi ben jin	235
+项目总经理	xiang mu zong jing li	236
+协调关系	xie tiao guan xi	263
+协议安排	xie yi an pai	14
+新设立子	xin she li zi	192
+信息管理	xin xi guan li	264
+信息统计	xin xi tong ji	117
+行为主体	xing wei zhu ti	256
+性质能力	xing zhi neng li	139
+一条龙管理	yi tiao long guan li	207
+有限责任	you xian ze ren	196
+有效控制	you xiao kong zhi	57
+预算资金	yu suan zi jin	31
+预验收拟订	yu yan shou ni ding	126
+原审批单位	yuan shen pi dan wei	133
+原有企业	yuan you qi ye	194
+造价控制	zao jia kong zhi	266
+占投资额	zhan tou zi e	29
+招标方案	zhao biao fang an	158
+招标投标	zhao biao tou biao	272
+招标投标制	zhao biao tou biao zhi	233
+政府投资	zheng fu tou zi	217
+质量境内进行	zhi liang jing nei jin xing	48
+质量控制	zhi liang kong zhi	267
+质量批准	zhi liang pi zhun	144
+之一必须	zhi yi bi xu	5
+重大紧急	zhong da jin ji	131
+重大问题	zhong da wen ti	179
+中国特色	zhong guo te se	257
+重要设备	zhong yao she bei	47
+住房普通	zhu fang pu tong	75
+转让出资	zhuan rang chu zi	99
+专项考核	zhuan xiang kao he	187
+专业化服务	zhuan ye hua fu wu	258
+专业化机构	zhuan ye hua ji gou	60
+资本金到位	zi ben jin dao wei	198
+资本金制度	zi ben jin zhi du	110
+资产评估	zi chan ping gu	91
+资金投资	zi jin tou zi	39
+资金投资者	zi jin tou zi zhe	103
+资金项目	zi jin xiang mu	37
+资料提请	zi liao ti qing	116
+总额百分之	zong e bai fen zhi	23
+总额城市	zong e cheng shi	84
+总经理提名	zong jing li ti ming	172
+总图布置	zong tu bu zhi	166
+组建方案	zu jian fang an	200
+组织编制	zu zhi bian zhi	170
+组织后评价	zu zhi hou ping jia	120
+作价高估	zuo jia gao gu	88

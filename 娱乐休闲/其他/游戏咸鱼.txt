@@ -1,0 +1,22 @@
+# 词库名称: 游戏咸鱼
+# 词库分类: 其它
+# 词库描述: 游戏回复
+# 词条样例: 什么是双系统、手柄一对、手柄腕带一对、手柄握把一个、客户不回消息如何应对、哪里发货
+# 解析词数: 15
+# 解析异常: 0
+
+包含哪些配件	bao han na xie pei jian	13
+充电器一个	chong dian qi yi ge	8
+电视底座一个	dian shi di zuo yi ge	9
+发什么快递	fa shen me kuai di	5
+国行和外版的区别	guo hang he wai ban de qu bie	1
+河南周口发货	he nan zhou kou fa huo	2
+客户不回消息如何应对	ke hu bu hui xiao xi ru he ying dui	6
+哪里发货	na li fa huo	3
+能安装那些游戏	neng an zhuang na xie you xi	14
+能送哪些小配件	neng song na xie xiao pei jian	7
+什么是双系统	shen me shi shuang xi tong	15
+手柄腕带一对	shou bing wan dai yi dui	11
+手柄握把一个	shou bing wo ba yi ge	10
+手柄一对	shou bing yi dui	12
+顺丰包邮	shun feng bao you	4

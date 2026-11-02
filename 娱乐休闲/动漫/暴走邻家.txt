@@ -1,0 +1,22 @@
+# 词库名称: 暴走邻家
+# 词库分类: 其它
+# 词库描述: 暴走邻家
+# 词条样例: 靓亮、陈迪、烛天、徐婷、唐楠楠
+# 解析词数: 15
+# 解析异常: 0
+
+陈迪	chen di	11
+嚯呀	huo ya	3
+极乐鸟	ji le niao	2
+靓亮	liang liang	8
+陆任嘉	lu ren jia	5
+绿水母	lv shui mu	1
+庶岚	shu lan	13
+司空际	si kong ji	7
+司坤	si kun	4
+唐楠楠	tang nan nan	6
+万千娇	wan qian jiao	12
+徐婷	xu ting	10
+张小菲	zhang xiao fei	15
+赵屡虫	zhao lv chong	9
+烛天	zhu tian	14

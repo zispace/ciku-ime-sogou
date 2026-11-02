@@ -1,0 +1,20 @@
+# 词库名称: 黑塔利亚
+# 词库分类: 其它
+# 词库描述: APH专属词库，可修改
+# 词条样例: 黑塔利亚、本田菊、琼斯、柯克兰、布拉金夫斯基、贝什米特
+# 解析词数: 13
+# 解析异常: 0
+
+阿尔弗雷德	a er fu lei de	10
+贝什米特	bei shen mi te	3
+本田菊	ben tian ju	11
+布拉金夫斯基	bu la jin fu si ji	5
+费里西安诺	fei li xi an nuo	2
+黑塔利亚	hei ta li ya	13
+柯克兰	ke ke lan	7
+路德维希	lu de wei xi	4
+琼斯	qiong si	9
+瓦尔加斯	wa er jia si	1
+王耀	wang yao	12
+亚瑟	ya se	8
+伊万	yi wan	6

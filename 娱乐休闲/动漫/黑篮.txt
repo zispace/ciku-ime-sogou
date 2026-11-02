@@ -1,0 +1,14 @@
+# 词库名称: 黑篮
+# 词库分类: 其它
+# 词库描述: 黑子的篮球
+# 词条样例: 黄黑、黑篮、青黄、黑青、青黑
+# 解析词数: 7
+# 解析异常: 0
+
+黑黄	hei huang	6
+黑篮	hei lan	7
+黑青	hei qing	3
+黄黑	huang hei	5
+青黑	qing hei	4
+青黄	qing huang	1
+青火	qing huo	2

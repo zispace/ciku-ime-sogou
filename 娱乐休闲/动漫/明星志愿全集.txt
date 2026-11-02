@@ -1,0 +1,110 @@
+# 词库名称: 明星志愿全集
+# 词库分类: 其它
+# 词库描述: 明星志愿的词库
+# 词条样例: 方若绮、欧凯文、王瑞恩、郝友乾、温宁珊、苏嫚君
+# 解析词数: 103
+# 解析异常: 0
+
+翱翔天际	ao xiang tian ji	71
+彩虹影业	cai hong ying ye	30
+蔡雅淑	cai ya shu	32
+陈革非	chen ge fei	6
+陈奕夫	chen yi fu	53
+城仲瑄	cheng zhong xuan	25
+纯真年代	chun zhen nian dai	1
+大侠金牌	da xia jin pai	11
+丹尼斯	dan ni si	82
+杜司臣	du si chen	21
+杜云芊	du yun qian	63
+范晓爱	fan xiao ai	89
+方若绮	fang ruo qi	103
+风敏乐团	feng min yue tuan	9
+腐女之爱	fu nv zhi ai	19
+高明权	gao ming quan	52
+高雄	gao xiong	50
+耿言颢	geng yan hao	55
+公主的协奏曲	gong zhu de xie zou qu	3
+古芊菁	gu qian jing	96
+关古威	guan gu wei	91
+豪门爱恋	hao men ai lian	5
+郝友乾	hao you qian	98
+贺总	he zong	72
+华丽诗篇	hua li shi pian	7
+华扬公司	hua yang gong si	8
+混小子	hun xiao zi	38
+季青平	ji qing ping	61
+纪翔	ji xiang	80
+纪薰	ji xun	79
+加贺大泽	jia he da ze	68
+结局未完	jie ju wei wan	46
+金皓薰	jin hao xun	81
+金萱媛	jin xuan yuan	59
+井蕾	jing lei	36
+钜子经纪	ju zi jing ji	24
+康皓	kang hao	34
+克烈斯	ke lie si	66
+浪漫赌注	lang man du zhu	4
+黎华	li hua	102
+莉铃	li ling	54
+林芬芬	lin fen fen	78
+林立翔	lin li xiang	77
+林妮雯	lin ni wen	94
+聆香	ling xiang	57
+路风	lu feng	84
+路敏	lu min	85
+马丽安	ma li an	70
+马秋慧	ma qiu hui	40
+马智文	ma zhi wen	41
+梦登丰美容机构	meng deng feng mei rong ji gou	28
+明星闯通关	ming xing chuang tong guan	15
+明星志愿闯通关	ming xing zhi yuan chuang tong guan	42
+摩登时代	mo deng shi dai	10
+莫叔	mo shu	48
+莫筱筠	mo xiao jun	95
+穆勒家族	mu le jia zu	12
+慕容和希	mu rong he xi	26
+欧宝娱乐城	ou bao yu le cheng	37
+欧凯文	ou kai wen	100
+欧怡青	ou yi qing	65
+彭胡	peng hu	51
+钱有富	qian you fu	60
+乔亚影业	qiao ya ying ye	29
+清水翔太	qing shui xiang tai	13
+求爱事务所	qiu ai shi wu suo	16
+桑禾蓓	sang he bei	76
+沈惟真	shen wei zhen	27
+圣心慈善院	sheng xin ci shan yuan	31
+史蒂芬	shi di fen	83
+苏嫚君	su man jun	86
+孙小美	sun xiao mei	14
+甜美小红帽装	tian mei xiao hong mao zhuang	17
+甜蜜乐章	tian mi yue zhang	45
+天晴	tian qing	75
+童靖阳	tong jing yang	92
+王洁安	wang jie an	39
+王瑞恩	wang rui en	99
+卫亚	wei ya	58
+温宁珊	wen ning shan	97
+希奇	xi qi	23
+席若芸	xi ruo yun	101
+夏以军	xia yi jun	20
+萧依莉	xiao yi li	87
+新名纱雪	xin ming sha xue	67
+星光咏叹调	xing guang yong tan diao	2
+星光圆舞曲	xing guang yuan wu qu	44
+星星公主	xing xing gong zhu	90
+徐世杰	xu shi jie	22
+杨安妤	yang an yu	64
+姚子奇	yao zi qi	74
+姚子莹	yao zi ying	73
+艺能天王	yi neng tian wang	49
+银色幻想曲	yin se huan xiang qu	43
+永振电视	yong zhen dian shi	62
+诱惑女神晨袍	you huo nv shen chen pao	18
+游戏恋曲	you xi lian qu	47
+袁佩琪	yuan pei qi	33
+原少纬	yuan shao wei	56
+甄红	zhen hong	88
+钟湘	zhong xiang	35
+周映彤	zhou ying tong	69
+朱莉	zhu li	93

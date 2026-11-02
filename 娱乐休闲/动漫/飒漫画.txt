@@ -1,0 +1,68 @@
+# 词库名称: 飒漫画
+# 词库分类: 其它
+# 词库描述: 看标题不就知道咯~~~
+# 词条样例: 飒丝、刘飒、嘻哈奇侠传、只有我能看见你、呛辣校园俏女生、爆笑水晶球
+# 解析词数: 61
+# 解析异常: 0
+
+爱斯拉	ai si la	32
+白玫	bai mei	2
+爆笑水晶球	bao xiao shui jing qiu	44
+包子	bao zi	60
+比西	bi xi	56
+超现实游戏	chao xian shi you xi	5
+程翦星	cheng jian xing	20
+楚燕离	chu yan li	19
+端木千凝	duan mu qian ning	21
+多路卡	duo lu ka	27
+蛾幻翼	e huan yi	39
+搞笑测测你	gao xiao ce ce ni	46
+葛琪琪	ge qi qi	42
+咕啾组	gu jiu zu	55
+哈纳哈纳	ha na ha na	57
+寒程	han cheng	13
+红蔷	hong qiang	3
+花子	hua zi	54
+家有大狗	jia you da gou	50
+加油大魔王	jia you da mo wang	47
+菊音	ju yin	17
+柯伦	ke lun	1
+可莫奇	ke mo qi	28
+狂奔大冒险	kuang ben da mao xian	7
+黎水瑶	li shui yao	18
+林小多	lin xiao duo	37
+刘飒	liu sa	58
+蝼飞刃	lou fei ren	38
+露比和比西	lu bi he bi xi	9
+洛克奇拉	luo ke qi la	26
+毛小蒙	mao xiao meng	43
+美型妖精大混战	mei xing yao jing da hun zhan	6
+迷梦绮罗的故事匣子	mi meng qi luo de gu shi xia zi	22
+米小羊	mi xiao yang	25
+冥羽心	ming yu xin	40
+呛辣校园俏女生	qiang la xiao yuan qiao nv sheng	48
+呛嘻	qiang xi	34
+呛嘻呛嘻百变秀	qiang xi qiang xi bai bian xiu	35
+飒漫画	sa man hua	61
+飒漫画特优班	sa man hua te you ban	11
+飒丝	sa si	59
+飒舞天霁	sa wu tian ji	10
+沙拉曼	sha la man	33
+上官帅	shang guan shuai	41
+蛇小莩	she xiao piao	31
+石小魔	shi xiao mo	23
+我是一个坏小孩	wo shi yi ge huai xiao hai	45
+嘻哈奇侠传	xi ha qi xia zhuan	52
+嘻哈小天才	xi ha xiao tian cai	53
+小柯	xiao ke	15
+小幸	xiao xing	30
+小寻	xiao xun	16
+杨咪宝	yang mi bao	24
+伊库	yi ku	29
+樱彩	ying cai	14
+尤洛	you luo	12
+月华玫瑰杀	yue hua mei gui sha	4
+只有我能看见你	zhi you wo neng kan jian ni	49
+朱珠	zhu zhu	36
+撞上天敌二次方	zhuang shang tian di er ci fang	51
+追梦进行时	zhui meng jin xing shi	8

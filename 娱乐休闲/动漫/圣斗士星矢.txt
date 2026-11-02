@@ -1,0 +1,24 @@
+# 词库名称: 圣斗士星矢
+# 词库分类: 其它
+# 词库描述: 词库
+# 词条样例: 紫龙、加隆、迪斯马斯古、艾奥罗斯、修罗、阿布罗狄
+# 解析词数: 17
+# 解析异常: 0
+
+阿布罗狄	a bu luo di	1
+阿尔德巴朗	a er de ba lang	12
+艾奥里亚	ai ao li ya	8
+艾奥罗斯	ai ao luo si	4
+冰河	bing he	16
+迪斯马斯古	di si ma si gu	9
+加隆	jia long	10
+卡妙	ka miao	2
+米罗	mi luo	5
+撒加	sa jia	11
+沙加	sha jia	7
+童虎	tong hu	6
+星矢	xing shi	17
+修罗	xiu luo	3
+雅典娜	ya dian na	13
+一辉	yi hui	14
+紫龙	zi long	15

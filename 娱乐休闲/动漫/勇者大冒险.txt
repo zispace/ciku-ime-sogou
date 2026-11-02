@@ -1,0 +1,39 @@
+# 词库名称: 勇者大冒险
+# 词库分类: 其它
+# 词库描述: 动漫勇者大冒险词条
+# 词条样例: 郁垒之力、张老邪、鬼曼童、炎帝之矢、精卫之喙、王鬼曼童
+# 解析词数: 32
+# 解析异常: 0
+
+阿赛尔秦	a sai er qin	30
+埃及	ai ji	4
+安岩	an yan	31
+恶魔	e mo	1
+丰绅殷德	feng shen yin de	23
+高棉王墓	gao mian wang mu	9
+鬼曼童	gui man tong	18
+和陵	he ling	10
+荷鲁斯	he lu si	8
+荷鲁斯之眼	he lu si zhi yan	6
+和珅	he shen	22
+精卫之喙	jing wei zhi hui	16
+惊蛰	jing zhe	29
+龙傲娇	long ao jiao	19
+龙傲天	long ao tian	20
+曼童仙	man tong xian	13
+毛蛋	mao dan	7
+神荼	shen tu	32
+神荼之力	shen tu zhi li	27
+神之血	shen zhi xue	15
+失落之地	shi luo zhi di	12
+狮身人面像	shi shen ren mian xiang	3
+锁龙井	suo long jing	11
+王鬼曼童	wang gui man tong	14
+王胖子	wang pang zi	24
+血书	xue shu	21
+炎帝之矢	yan di zhi shi	17
+一百英尺下的美味	yi bai ying chi xia de mei wei	2
+勇者大冒险	yong zhe da mao xian	5
+郁垒神荼之力	yu lei shen tu zhi li	26
+郁垒之力	yu lei zhi li	28
+张老邪	zhang lao xie	25

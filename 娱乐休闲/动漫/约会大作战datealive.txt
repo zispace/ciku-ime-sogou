@@ -1,0 +1,100 @@
+# 词库名称: 约会大作战datealive
+# 词库分类: 其它
+# 词库描述: 日本动漫（轻小说）datealive的常用词
+# 词条样例: 夜刀神十香、八舞夕弦、七罪、狂三、十香
+# 解析词数: 93
+# 解析异常: 0
+
+艾伦	ai lun	63
+艾扎克	ai zha ke	24
+鏖杀公	ao sha gong	56
+八舞	ba wu	88
+八舞夕弦	ba wu xi xian	86
+八舞耶俱矢	ba wu ye ju shi	87
+暴虐公	bao nue gong	55
+本条二亚	ben tiao er ya	50
+冰结傀儡	bing jie kui lei	48
+崇宫真那	chong gong zhen na	30
+村雨令音	cun yu ling yin	83
+第八精灵	di ba jing ling	4
+第二精灵	di er jing ling	10
+第九精灵	di jiu jing ling	3
+第六精灵	di liu jing ling	6
+第七精灵	di qi jing ling	5
+第三精灵	di san jing ling	9
+第十精灵	di shi jing ling	2
+第四精灵	di si jing ling	8
+第五精灵	di wu jing ling	7
+第一精灵	di yi jing ling	11
+殿町宏人	dian ting hong ren	25
+反转体	fan zhuan ti	52
+佛拉克西纳斯	fo la ke xi na si	66
+冈峰美纪惠	gang feng mei ji hui	27
+冈峰珠惠	gang feng zhu hui	26
+贯穿者	guan chuan zhe	43
+幻影	huan ying	35
+或守鞠奈	huo shou ju nai	61
+或守鞠亚	huo shou ju ya	60
+精灵	jing ling	71
+飓风骑士	ju feng qi shi	44
+橘公司	ju gong si	68
+绝灭天使	jue mie tian shi	51
+卡巴拉生命树	ka ba la sheng ming shu	23
+刻刻帝	ke ke di	62
+空间震	kong jian zhen	69
+狂三	kuang san	77
+狂战士	kuang zhan shi	45
+拉塔斯托克	la ta si tuo ke	67
+来禅高中	lai chan gao zhong	1
+雷霆圣堂	lei ting sheng tang	31
+令音	ling yin	72
+灵装	ling zhuang	70
+美九	mei jiu	74
+梦魇	meng yan	47
+逆卡巴拉邪恶树	ni ka ba la xie e shu	22
+嗫告篇帙	nie gao pian zhi	36
+女巫	nv wu	41
+破军歌姬	po jun ge ji	40
+七罪	qi zui	84
+千变万化镜	qian bian wan hua jing	37
+琴里	qin li	78
+神威灵装八番	shen wei ling zhuang ba fan	14
+神威灵装二番	shen wei ling zhuang er fan	20
+神威灵装九番	shen wei ling zhuang jiu fan	13
+神威灵装六番	shen wei ling zhuang liu fan	16
+神威灵装七番	shen wei ling zhuang qi fan	15
+神威灵装三番	shen wei ling zhuang san fan	19
+神威灵装十番	shen wei ling zhuang shi fan	12
+神威灵装四番	shen wei ling zhuang si fan	18
+神威灵装五番	shen wei ling zhuang wu fan	17
+神威灵装一番	shen wei ling zhuang yi fan	21
+神无月恭平	shen wu yue gong ping	82
+士道	shi dao	80
+实妹	shi mei	29
+时崎狂三	shi qi kuang san	90
+十香	shi xiang	79
+束缚者	shu fu zhe	42
+四糸乃	si mi nai	91
+四糸奈	si mi nai	64
+天闻角川	tian wen jiao chuan	57
+万由里	wan you li	58
+五河琴里	wu he qin li	89
+五河士道	wu he shi dao	93
+无家可归者	wu jia ke gui zhe	34
+夕弦	xi xian	75
+显现装置	xian xian zhuang zhi	65
+星宫六喰	xing gong liu can	38
+凶祸乐园	xiong huo le yuan	33
+赝造魔女	yan zao mo nv	39
+夜刀神十香	ye dao shen shi xiang	92
+耶俱矢	ye ju shi	76
+义妹	yi mei	28
+隐居者	yin ju zhe	46
+诱宵美九	you xiao mei jiu	85
+园神凛祢	yuan shen lin mi	59
+园神凛绪	yuan shen lin xu	32
+鸢一折纸	yuan yi zhe zhi	81
+折纸	zhe zhi	73
+终焉之剑	zhong yan zhi jian	54
+灼烂歼鬼	zhuo lan jian gui	49
+最后之剑	zui hou zhi jian	53

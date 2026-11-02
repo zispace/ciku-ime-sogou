@@ -1,0 +1,12 @@
+# 词库名称: 想着想着流泪了
+# 词库分类: 其它
+# 词库描述: 想着也许情不自禁就会哭
+# 词条样例: 百伶百俐不了、笑笑心情会好、吃吃烦恼甩掉、瞧瞧卷子太差了、看看镜子长得太好
+# 解析词数: 5
+# 解析异常: 0
+
+百伶百俐不了	bai ling bai li bu liao	5
+吃吃烦恼甩掉	chi chi fan nao shuai diao	3
+看看镜子长得太好	kan kan jing zi zhang de tai hao	1
+瞧瞧卷子太差了	qiao qiao juan zi tai cha le	2
+笑笑心情会好	xiao xiao xin qing hui hao	4

@@ -1,0 +1,74 @@
+# 词库名称: 动漫-食梦者玛莉
+# 词库分类: 其它
+# 词库描述: 动漫-食梦者玛莉
+# 词条样例: 河波千鹤、美术监督、雾岛咲、人物设定、玛利
+# 解析词数: 67
+# 解析异常: 0
+
+安琪	an qi	67
+奥庆一	ao qing yi	50
+白根秀树	bai gen xiu shu	49
+本山哲	ben shan zhe	48
+编集	bian ji	66
+出品时间	chu pin shi jian	47
+川田绅司	chuan tian shen si	46
+从梦的彼暗那里	cong meng de bi an na li	45
+撮影监督	cuo ying jian du	65
+灯塔	deng ta	44
+动画制作	dong hua zhi zuo	64
+冈本信彦	gang ben xin yan	43
+光凪由衣	guang zhi you yi	63
+河波千鹤	he bo qian he	62
+黒泽豊	hei ze li	1
+监督	jian du	61
+剑之鞘	jian zhi qiao	42
+精神增幅器	jing shen zeng fu qi	41
+橘勇鱼	ju yong yu	51
+力量	li liang	40
+路过的小丑	lu guo de xiao chou	39
+玛利	ma li	60
+茅野爱衣	mao ye ai yi	38
+美术监督	mei shu jian du	59
+梦喰	meng can	37
+梦魔	meng mo	36
+梦与希望	meng yu xi wang	35
+梦与现实	meng yu xian shi	34
+牛木义隆	niu mu yi long	33
+秋谷智子	qiu gu zhi zi	32
+人物设定	ren wu she ding	58
+任性	ren xing	31
+三叶	san ye	30
+色彩设计	se cai she ji	57
+山内重保	shan nei chong bao	29
+少年少女	shao nian shao nv	28
+是梦而已	shi meng er yi	24
+食梦者的工作	shi meng zhe de gong zuo	26
+食梦者玛利	shi meng zhe ma li	25
+石田美由纪	shi tian mei you ji	27
+松本健治	song ben jian zhi	23
+昙花一现	tan hua yi xian	2
+藤井昌宏	teng jing chang hong	22
+藤原梦路	teng yuan meng lu	56
+藤原启治	teng yuan qi zhi	21
+徒花	tu hua	20
+吞噬之光	tun shi zhi guang	19
+外文名	wai wen ming	18
+我思故我在	wo si gu wo zai	17
+雾岛咲	wu dao xiao	55
+系列构成	xi lie gou cheng	54
+西山茂	xi shan mao	16
+眼前的透明	yan qian de tou ming	15
+夜之暴君	ye zhi bao jun	14
+伊濑茉莉也	yi lai mo li ye	13
+音响监督	yin xiang jian du	52
+音楽	yin yue	53
+勇猛的二步	yong meng de er bu	12
+远藤绫	yuan teng ling	9
+原作	yuan zuo	11
+原作者	yuan zuo zhe	10
+致死迷宫	zhi si mi gong	7
+植田佳奈	zhi tian jia nai	8
+中田让治	zhong tian rang zhi	6
+紫闪月下	zi shan yue xia	5
+最初的一部	zui chu de yi bu	4
+佐仓绫音	zuo cang ling yin	3

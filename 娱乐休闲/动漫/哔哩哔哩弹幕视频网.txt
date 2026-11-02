@@ -1,0 +1,14 @@
+# 词库名称: 哔哩哔哩弹幕视频网
+# 词库分类: 其它
+# 词库描述: 哔哩哔哩弹幕视频网，又叫做哔哩哔哩动画，简称B站。
+# 词条样例: 拜年祭、哔哩哔哩干杯、周末放映室、小分队、周刊哔哩哔哩排行榜
+# 解析词数: 7
+# 解析异常: 0
+
+拜年祭	bai nian ji	6
+哔哩哔哩干杯	bi li bi li gan bei	7
+四大欠王	si da qian wang	2
+小分队	xiao fen dui	5
+周刊哔哩哔哩排行榜	zhou kan bi li bi li pai hang bang	4
+周末放映室	zhou mo fang ying shi	3
+诸葛琴魔	zhu ge qin mo	1

@@ -1,0 +1,52 @@
+# 词库名称: DC漫画
+# 词库分类: 其它
+# 词库描述: DC漫画中的词语 名称
+# 词条样例: 克拉克肯特、丑爷、奥利尔奎恩、哈尔乔丹、黑亚当、沙赞
+# 解析词数: 45
+# 解析异常: 0
+
+阿卡汉姆	a ka han mu	18
+阿卡姆疯人院	a ka mu feng ren yuan	17
+奥利尔奎恩	ao li er kui en	37
+巴里艾伦	ba li ai lun	24
+蝙蝠侠	bian fu xia	45
+布鲁斯韦恩	bu lu si wei en	43
+超人	chao ren	44
+丑爷	chou ye	39
+大都会	da du hui	20
+戴安娜	dai an na	41
+法外者	fa wai zhe	10
+飞翔的格雷森	fei xiang de ge lei sen	4
+甘瑟	gan se	29
+格雷森	ge lei sen	5
+格鲁特	ge lu te	26
+哥谭	ge tan	19
+哈尔乔丹	ha er qiao dan	36
+哈莉奎恩	ha li kui en	38
+黑亚当	hei ya dang	28
+红灯军团	hong deng jun tuan	32
+红头罩	hong tou zhao	9
+黄灯侠	huang deng xia	33
+火星猎人	huo xing lie ren	11
+杰森	jie sen	3
+克拉克肯特	ke la ke ken te	42
+蓝灯军团	lan deng jun tuan	7
+蓝灯侠	lan deng xia	31
+路易斯莱恩	lu yi si lai en	22
+罗伊哈伯	luo yi ha bo	2
+绿灯军团	lv deng jun tuan	14
+绿灯侠	lv deng xia	35
+七灯军团	qi deng jun tuan	13
+丧钟	sang zhong	12
+杀人鳄	sha ren e	16
+沙赞	sha zan	27
+闪电侠	shan dian xia	25
+守望者	shou wang zhe	30
+死亡射手	si wang she shou	15
+索恩	suo en	23
+小丑	xiao chou	40
+星火	xing huo	8
+星蓝石	xing lan shi	34
+星球日报	xing qiu ri bao	21
+夜翼	ye yi	6
+逐星女	zhu xing nv	1

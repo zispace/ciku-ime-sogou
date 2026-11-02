@@ -1,0 +1,30 @@
+# 词库名称: APH
+# 词库分类: 其它
+# 词库描述: 黑塔利亚
+# 词条样例: 魔法小棒棒、豆丁意呆利、意大利、美国、阿尔、耀君
+# 解析词数: 23
+# 解析异常: 0
+
+阿尔	a er	12
+阿米	a mi	4
+豆丁意呆利	dou ding yi dai li	15
+法叔	fa shu	9
+弗雷德	fu lei de	11
+工口大使	gong kou da shi	17
+黑塔利亚	hei ta li ya	21
+柯克兰	ke ke lan	22
+路德	lu de	1
+露西亚	lu xi ya	3
+美国	mei guo	13
+眉毛	mei mao	20
+魔法小棒棒	mo fa xiao bang bang	16
+琼斯	qiong si	10
+绅士	shen shi	5
+司康	si kang	19
+死扛	si kang	18
+王耀	wang yao	8
+亚蒂	ya di	23
+亚瑟	ya se	6
+耀君	yao jun	7
+意大利	yi da li	14
+意呆利	yi dai li	2

@@ -1,0 +1,14 @@
+# 词库名称: 最美的时光
+# 词库分类: 电影电视
+# 词库描述: 电视剧
+# 词条样例: 许怜霜、张钧甯、徐秋、陆励成、宋翊
+# 解析词数: 7
+# 解析异常: 0
+
+陆励成	lu li cheng	6
+宋翊	song yi	3
+苏蔓	su man	7
+许怜霜	xu lian shuang	5
+徐秋	xu qiu	4
+张钧甯	zhang jun ning	2
+钟汉良	zhong han liang	1

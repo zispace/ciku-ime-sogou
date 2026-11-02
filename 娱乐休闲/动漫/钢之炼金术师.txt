@@ -1,0 +1,78 @@
+# 词库名称: 钢之炼金术师
+# 词库分类: 其它
+# 词库描述: 钢炼的一些。。。
+# 词条样例: 钢之炼金术师、爱德华艾尔利克、豆丁、阿尔方斯艾尔利克、阿尔、马斯修兹
+# 解析词数: 71
+# 解析异常: 0
+
+阿尔	a er	65
+阿尔方斯艾尔利克	a er fang si ai er li ke	66
+阿姆斯特朗	a mu si te lang	55
+阿姆斯壮	a mu si zhuang	54
+阿姆斯壮少将	a mu si zhuang shao jiang	53
+爱德	ai de	68
+爱德华艾尔利克	ai de hua ai er li ke	69
+艾丽西亚	ai li xi ya	56
+邦霍恩海姆	bang huo en hai mu	42
+布莱达	bu lai da	46
+布利古兹山	bu li gu zi shan	3
+达布利斯	da bu li si	8
+大佐	da zuo	61
+戴比尔兹奈斯特酒吧	dai bi er zi nai si te jiu ba	2
+等价交换	deng jia jiao huan	32
+东部城市	dong bu cheng shi	11
+豆丁	dou ding	67
+恩维	en wei	19
+法尔曼	fa er man	44
+菲利	fei li	45
+钢炼	gang lian	70
+钢之炼金术师	gang zhi lian jin shu shi	71
+格拉托尼	ge la tuo ni	20
+格雷西亚	ge lei xi ya	57
+格利德	ge li de	21
+光之霍恩海姆	guang zhi huo en hai mu	41
+哈勃克	ha bo ke	47
+合成兽	he cheng shou	28
+荒川弘	huang chuan hong	1
+机械铠	ji xie kai	26
+金布拉德雷	jin bu la de lei	52
+金布利	jin bu li	51
+卡洛伊湖	ka luo yi hu	5
+拉斯	la si	17
+拉斯特	la si te	22
+拉修巴雷	la xiu ba lei	7
+兰芳	lan fang	36
+里森普尔	li sen pu er	12
+丽莎霍克艾	li sha huo ke ai	60
+利什布鲁村	li shen bu lu cun	13
+炼丹术	lian dan shu	30
+炼金术基础理论	lian jin shu ji chu li lun	35
+罗伊马斯坦古	luo yi ma si tan gu	64
+玛丽亚罗斯	ma li ya luo si	43
+马斯修兹	ma si xiu zi	58
+普莱特	pu lai te	16
+全既是一	quan ji shi yi	33
+人体炼成	ren ti lian cheng	29
+人造人	ren zao ren	27
+萨斯福德	sa si fu de	6
+圣特拉尔	sheng te la er	10
+斯卡	si ka	48
+斯洛斯	si luo si	18
+温莉洛克贝尔	wen li luo ke bei er	50
+无能	wu neng	62
+贤者之石	xian zhe zhi shi	31
+小梅	xiao mei	37
+新奥普汀	xin ao pu ting	9
+兴国	xing guo	23
+亚美斯多利斯	ya mei si duo li si	15
+焰之炼金术师	yan zhi lian jin shu shi	63
+姚麟	yao lin	39
+姚林	yao lin	40
+一既是全	yi ji shi quan	34
+伊修巴尔	yi xiu ba er	25
+伊修巴尔人	yi xiu ba er ren	24
+依兹米	yi zi mi	49
+尤斯维尔炭矿	you si wei er tan kuang	14
+约克岛	yue ke dao	4
+张梅	zhang mei	38
+中尉	zhong wei	59

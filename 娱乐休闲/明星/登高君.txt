@@ -1,0 +1,12 @@
+# 词库名称: 登高君
+# 词库分类: 明星
+# 词库描述: 登高君，微博教育博主，知名少儿教育、家庭教育网红
+# 词条样例: 登高君、网红登高君、教育登高君、登高君老师、登高君哥哥
+# 解析词数: 5
+# 解析异常: 0
+
+登高君	deng gao jun	5
+登高君哥哥	deng gao jun ge ge	1
+登高君老师	deng gao jun lao shi	2
+教育登高君	jiao yu deng gao jun	3
+网红登高君	wang hong deng gao jun	4

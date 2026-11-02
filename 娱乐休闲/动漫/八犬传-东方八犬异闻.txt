@@ -1,0 +1,37 @@
+# 词库名称: 八犬传-东方八犬异闻-
+# 词库分类: 其它
+# 词库描述: 喜欢八犬传-东方八犬异闻-这部动漫的亲们看过来！
+# 词条样例: 犬川庄介、犬田小文吾、犬阪毛野、犬村大角、尾崎要、睦月
+# 解析词数: 30
+# 解析异常: 0
+
+阿部美幸	a bu mei xing	28
+八房	ba fang	11
+八犬传	ba quan chuan	30
+浜路	bang lu	15
+村雨	cun yu	13
+大冢村	da zhong cun	2
+东方八犬异闻	dong fang ba quan yi wen	29
+绯冢那智	fei zhong na zhi	17
+观月绫音	guan yue ling yin	16
+华月	hua yue	6
+九重	jiu chong	9
+里见莉芳	li jian li fang	19
+明珠	ming zhu	3
+目诡	mu gui	12
+睦月	mu yue	14
+犬阪毛野	quan ban mao ye	23
+犬川庄介	quan chuan zhuang jie	26
+犬村雏衣	quan cun chu yi	5
+犬村大角	quan cun da jiao	21
+犬村仪清	quan cun yi qing	4
+犬江仁	quan jiang ren	20
+犬山道节	quan shan dao jie	22
+犬饲现八	quan si xian ba	25
+犬田小文吾	quan tian xiao wen wu	24
+犬冢信乃	quan zhong xin nai	27
+四兽神	si shou shen	1
+尾崎要	wei qi yao	18
+五狐	wu hu	10
+雪女	xue nv	8
+叶月	ye yue	7

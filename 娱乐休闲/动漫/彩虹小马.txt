@@ -1,0 +1,45 @@
+# 词库名称: 彩虹小马
+# 词库分类: 其它
+# 词库描述: 彩虹小马常用名词和译名
+# 词条样例: 露娜、暮光闪闪、苹果杰克、云宝、萍琪派、小蝠
+# 解析词数: 38
+# 解析异常: 0
+
+阿杰	a jie	33
+奥塔克维娅	ao ta ke wei ya	10
+巴布斯	ba bu si	14
+白银勺勺	bai yin shao shao	15
+车厘子	che li zi	21
+雌驹	ci ju	7
+大麦	da mai	20
+飞板璐	fei ban lu	23
+高蹄	gao ti	8
+公马	gong ma	4
+露娜	lu na	35
+马来车往	ma lai che wang	1
+没有马	mei you ma	2
+暮光闪闪	mu guang shan shan	34
+母马	mu ma	3
+涅克斯	nie ke si	13
+苹果杰克	ping guo jie ke	32
+萍琪	ping qi	29
+萍琪派	ping qi pai	28
+瑞瑞	rui rui	27
+赛蕾斯蒂娅	sai lei si di ya	36
+斯派克	si pai ke	17
+甜贝尔	tian bei er	22
+维尼尔	wei ni er	11
+小霸王	xiao ba wang	12
+小蝶	xiao die	26
+小蝠	xiao fu	25
+小马	xiao ma	38
+小马国	xiao ma guo	37
+小马镇	xiao ma zhen	18
+小萍花	xiao ping hua	24
+雄驹	xiong ju	5
+以蹄覆面	yi ti fu mian	9
+幼驹	you ju	6
+玉珠冠冠	yu zhu guan guan	16
+云宝	yun bao	31
+云宝黛西	yun bao dai xi	30
+中心城	zhong xin cheng	19

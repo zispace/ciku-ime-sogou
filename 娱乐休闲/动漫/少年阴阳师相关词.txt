@@ -1,0 +1,29 @@
+# 词库名称: 少年阴阳师相关词
+# 词库分类: 其它
+# 词库描述: 动漫 少年阴阳师 内相关词语
+# 词条样例: 布都之御灵、钩召、归命、神之手、成就吉祥
+# 解析词数: 22
+# 解析异常: 0
+
+不动明王	bu dong ming wang	1
+布都之御灵	bu dou zhi yu ling	8
+不净忿怒	bu jing fen nu	21
+成就吉祥	cheng jiu ji xiang	18
+此气非我气	ci qi fei wo qi	15
+此声非我声	ci sheng fei wo sheng	14
+此手非握手	ci shou fei wo shou	17
+此息非我息	ci xi fei wo xi	16
+钩召	gou zhao	19
+归命	gui ming	22
+普遍	pu bian	4
+全在高天之原	quan zai gao tian zhi yuan	13
+神之气	shen zhi qi	10
+神之手	shen zhi shou	12
+神之息	shen zhi xi	11
+神之音	shen zhi yin	9
+十卧剑	shi wo jian	7
+天地玄冥	tian di xuan ming	5
+推破	tui po	20
+无上行神	wu shang xing shen	6
+诸佛	zhu fo	2
+诸金刚	zhu jin gang	3

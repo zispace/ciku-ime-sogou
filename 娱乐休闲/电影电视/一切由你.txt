@@ -1,0 +1,12 @@
+# 词库名称: 一切由你
+# 词库分类: 电影电视
+# 词库描述: 试试看
+# 词条样例: 盛夏晚晴天、机械师、理发师、第一滴血、上海滩
+# 解析词数: 5
+# 解析异常: 0
+
+第一滴血	di yi di xue	2
+机械师	ji xie shi	4
+理发师	li fa shi	3
+上海滩	shang hai tan	1
+盛夏晚晴天	sheng xia wan qing tian	5

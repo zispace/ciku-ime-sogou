@@ -1,0 +1,108 @@
+# 词库名称: 古剑奇谭音乐全名称
+# 词库分类: 其它
+# 词库描述: 古剑奇谭原声音乐名称
+# 词条样例: 雪暖晴岚、君自兰芳、云音泛天、霜天晓角、竟夕相思、犹记多情
+# 解析词数: 101
+# 解析异常: 0
+
+暗涛	an tao	76
+碧波洞天	bi bo dong tian	40
+彩云追月	cai yun zhui yue	22
+沧海龙吟	cang hai long yin	79
+长风破浪	chang feng po lang	39
+长亭离怨	chang ting li yuan	85
+楚天变	chu tian bian	9
+道法无边	dao fa wu bian	10
+道法无边变调	dao fa wu bian bian diao	37
+对酒当歌	dui jiu dang ge	61
+芳华如梦	fang hua ru meng	5
+芳华如梦变调	fang hua ru meng bian diao	33
+飞花点翠	fei hua dian cui	52
+凤鸣榣山	feng ming yao shan	101
+凤尾丝竹	feng wei si zhu	43
+凤尾丝竹变调	feng wei si zhu bian diao	12
+寒宫惊梦	han gong jing meng	29
+寒宫惊梦变调	han gong jing meng bian diao	1
+寒山远黛	han shan yuan dai	54
+红莲劫焰	hong lian jie yan	32
+红莲劫焰变调	hong lian jie yan bian diao	4
+湖天春色	hu tian chun se	41
+花月春风	hua yue chun feng	18
+幻魔梦魇	huan mo meng yan	59
+荒原魂泣	huang yuan hun qi	49
+荒原魂泣变调	huang yuan hun qi bian diao	21
+悔夜残恨	hui ye can hen	83
+祭神偈	ji shen ji	57
+剑歌行	jian ge xing	56
+剑歌行变调	jian ge xing bian diao	80
+剑魄琴心	jian po qin xin	78
+剑舞红袖	jian wu hong xiu	97
+剑舞红袖变调	jian wu hong xiu bian diao	73
+剑影残心	jian ying can xin	34
+江山如歌	jiang shan ru ge	81
+劫烬吟	jie jin yin	88
+劫烬吟变调	jie jin yin bian diao	65
+禁魔咒	jin mo zhou	14
+禁魔咒变调	jin mo zhou bian diao	44
+竟夕相思	jing xi xiang si	89
+竟夕相思变调	jing xi xiang si bian diao	67
+君临天下	jun lin tian xia	70
+君自兰芳	jun zi lan fang	98
+君自兰芳变调	jun zi lan fang bian diao	75
+雷霆虚空	lei ting xu kong	28
+离亭燕	li ting yan	7
+暮草秋忆	mu cao qiu yi	58
+暮鼓晨钟	mu gu chen zhong	16
+平沙落雁	ping sha luo yan	60
+破魔咒	po mo zhou	48
+破魔咒变调	po mo zhou bian diao	20
+破阵乐	po zhen le	50
+破阵乐变调	po zhen le bian diao	24
+绮珊幻舞	qi shan huan wu	31
+青冥剑誓	qing ming jian shi	100
+青冥剑誓变调	qing ming jian shi bian diao	77
+清馨戏蝶	qing xin xi die	74
+清馨戏蝶变调	qing xin xi die bian tiao	96
+秋夜悲思	qiu ye bei si	23
+群妖舞	qun yao wu	15
+日月同辉	ri yue tong hui	92
+如意令	ru yi ling	84
+逝水	shi shui	93
+霜天晓角	shuang tian xiao jiao	91
+霜天晓角变调	shuang tian xiao jiao bian diao	69
+霜月幻夜	shuang yue huan ye	11
+霜月幻夜变调	shuang yue huan ye bian diao	38
+天朝礼乐	tian chao li yue	46
+天朝礼乐变调	tian chao li yue bian diao	45
+天净沙	tian jing sha	53
+铁柱镇妖	tie zhu zhen yao	13
+雾魇梦华	wu yan meng hua	2
+相见欢	xiang jian huan	82
+相见欢变调	xiang jian huan bian diao	64
+星河涛声	xing he tao sheng	27
+杏叶书香	xing ye shu xiang	3
+旭日初照	xu ri chu zhao	63
+旭日初照变调	xu ri chu zhao bian diao	90
+血戮	xue lu	36
+雪暖晴岚	xue nuan qing lan	99
+榣山遗韵	yao shan yi yun	26
+榣山遗韵变调	yao shan yi yun bian diao	55
+异域幽音	yi yu you yin	42
+犹记多情	you ji duo qing	87
+犹记多情变调	you ji duo qing bian diao	66
+幽夜苍茫	you ye cang mang	30
+幽夜苍茫变调	you ye cang mang bian diao	62
+渔樵唱晚	yu qiao chang wan	19
+渔樵唱晚变调	yu qiao chang wan bian diao	47
+远古回声	yuan gu hui sheng	51
+远古回声变调	yuan gu hui sheng bian diao	25
+云音泛天	yun yin fan tian	94
+云音泛天变调	yun yin fan tian bian diao	71
+云隐仙踪	yun yin xian zong	17
+云隐仙踪变调	yun yin xian zong bian diao	8
+云涌天壁	yun yong tian bi	6
+载酒行	zai jiu hang	86
+载酒行变调	zai jiu hang bian diao	68
+中皇晴雪	zhong huang qing xue	35
+醉饮千觞	zui yin qian shang	72
+醉饮千觞变调	zui yin qian shang bian diao	95

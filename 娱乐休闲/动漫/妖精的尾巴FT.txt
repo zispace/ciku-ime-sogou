@@ -1,0 +1,39 @@
+# 词库名称: 妖精的尾巴FT
+# 词库分类: 其它
+# 词库描述: 妖精的尾巴漫画
+# 词条样例: 艾露莎、露西、哈比、级魔导士、雷神众、初代会长
+# 解析词数: 32
+# 解析异常: 0
+
+艾露莎	ai lu sha	30
+初代会长	chu dai hui zhang	15
+葛吉尔	ge ji er	28
+格雷	ge lei	31
+公会	gong hui	21
+哈比	ha bi	26
+黑魔导士	hei mo dao shi	13
+红莲爆炎刃	hong lian bao yan ren	4
+会长	hui zhang	24
+火龙的剑角	huo long de jian jiao	7
+火龙的咆哮	huo long de pao xiao	10
+火龙的铁拳	huo long de tie quan	8
+火龙的翼击	huo long de yi ji	6
+级魔导士	ji mo dao shi	23
+杰尔夫	jie er fu	14
+杰拉尔	jie la er	19
+拉库萨斯	la ku sa si	17
+雷龙的方天戟	lei long de fang tian ji	2
+雷神众	lei shen zhong	16
+露西	lu xi	29
+米斯顿葛	mi si dun ge	18
+灭龙奥义	mie long ao yi	9
+灭龙魔法师	mie long mo fa shi	20
+魔导四轮车	mo dao si lun che	22
+魔女之罪	mo nv zhi zui	12
+纳兹	na zi	32
+天一神之甲	tian yi shen zhi jia	1
+温蒂	wen di	27
+夏露露	xia lu lu	25
+妖精的尾巴	yao jing de wei ba	11
+业魔铁龙剑	ye mo tie long jian	3
+照破天空穿	zhao po tian kong chuan	5

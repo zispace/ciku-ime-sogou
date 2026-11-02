@@ -1,0 +1,37 @@
+# 词库名称: VOCALOID各种名词
+# 词库分类: 其它
+# 词库描述: VOCALOID咩~
+# 词条样例: 初音、初音未来、镜音铃、下田麻美、节奏、巡音流歌
+# 解析词数: 30
+# 解析异常: 0
+
+编辑器	bian ji qi	30
+冰山	bing shan	6
+冰山清辉	bing shan qing hui	5
+初音	chu yin	27
+初音未来	chu yin wei lai	26
+歌爱	ge ai	8
+歌爱雪	ge ai xue	7
+歌手音	ge shou yin	2
+合成引擎	he cheng yin qing	28
+节奏	jie zou	18
+镜音	jing yin	23
+镜音连	jing yin lian	21
+镜音铃	jing yin ling	22
+橘子	ju zi	19
+猫村	mao cun	4
+猫村伊吕波	mao cun yi lv bo	3
+年月日	nian yue ri	24
+女声	nv sheng	10
+浅川悠	qian chuan you	13
+日语	ri yu	11
+声优歌手	sheng you ge shou	9
+藤田咲	teng tian xiao	25
+下田麻美	xia tian ma mei	20
+杏音鸟音	xing yin niao yin	1
+巡音	xun yin	16
+巡音流歌	xun yin liu ge	15
+巡音露卡	xun yin lu ka	14
+音域	yin yu	17
+音源库	yin yuan ku	29
+中岛爱	zhong dao ai	12

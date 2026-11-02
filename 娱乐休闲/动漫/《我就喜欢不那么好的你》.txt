@@ -1,0 +1,17 @@
+# 词库名称: 《我就喜欢 不那么好的你》
+# 词库分类: 北京
+# 词库描述: 人气值MAX的畅销书作家周宏翔的力作，一部走心
+# 词条样例: 我就喜欢不那么好的你、陪你从校服穿到婚纱、执手陪你待天明、穷尽一生做不完一场梦、邱乾梦、我爱你
+# 解析词数: 10
+# 解析异常: 0
+
+房子是租来的但生活不是	fang zi shi zu lai de dan sheng huo bu shi	8
+陪你从校服穿到婚纱	pei ni cong xiao fu chuan dao hun sha	7
+穷尽一生做不完一场梦	qiong jin yi sheng zuo bu wan yi chang meng	5
+邱乾梦	qiu qian meng	4
+所有的不开心都是要收费的	suo you de bu kai xin dou shi yao shou fei de	9
+我爱你	wo ai ni	3
+我就喜欢不那么好的你	wo jiu xi huan bu na me hao de ni	10
+我喜欢你	wo xi huan ni	2
+我想你了	wo xiang ni le	1
+执手陪你待天明	zhi shou pei ni dai tian ming	6

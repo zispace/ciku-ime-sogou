@@ -1,0 +1,15 @@
+# 词库名称: 无人机
+# 词库分类: 模型
+# 词库描述: 黄石蜂鸟航拍工作室
+# 词条样例: 无人机、单旋翼、固定翼、多旋翼、六旋翼
+# 解析词数: 8
+# 解析异常: 0
+
+八旋翼	ba xuan yi	1
+单旋翼	dan xuan yi	5
+多旋翼	duo xuan yi	4
+固定翼	gu ding yi	7
+六旋翼	liu xuan yi	2
+扑翼	pu yi	6
+四旋翼	si xuan yi	3
+无人机	wu ren ji	8

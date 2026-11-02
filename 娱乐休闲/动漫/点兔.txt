@@ -1,0 +1,55 @@
+# 词库名称: 点兔
+# 词库分类: 其他
+# 词库描述: 《请问您今天要来点兔子吗？》相关词汇
+# 词条样例: 点兔、保登心爱、智乃、理世、桐间纱路、青山
+# 解析词数: 48
+# 解析异常: 0
+
+白日梦咖啡店	bai ri meng ka fei dian	10
+保登面包房	bao deng mian bao fang	19
+保登摩卡	bao deng mo ka	28
+保登千代子	bao deng qian dai zi	12
+保登心爱	bao deng xin ai	46
+变成兔子的咖啡师	bian cheng tu zi de ka fei shi	30
+点兔	dian tu	47
+冬优	dong you	20
+豆馅	dou xian	17
+风衣叶冬优	feng yi ye dong you	21
+甘兔庵	gan tu an	5
+结良	jie liang	26
+狂野小子	kuang ye xiao zi	1
+理世	li shi	41
+隆宏	long hong	14
+麻耶	ma ye	35
+奈津惠	nai jin hui	34
+千代子	qian dai zi	11
+千夜	qian ye	39
+青山	qing shan	33
+青山翠	qing shan cui	31
+青山蓝山	qing shan lan shan	32
+请问您今天要来点兔子吗	qing wen nin jin tian yao lai dian tu zi ma	48
+纱路	sha lu	37
+神沙夏明	shen sha xia ming	25
+神沙映月	shen sha ying yue	23
+世界变成了咖啡屋	shi jie bian cheng le ka fei wu	7
+狩手结良	shou shou jie liang	27
+提比	ti bi	18
+天空咖啡馆	tian kong ka fei guan	6
+天天座理世	tian tian zuo li shi	42
+条河麻耶	tiao he ma ye	36
+桐间纱路	tong jian sha lu	38
+未来拼图	wei lai pin tu	8
+夏明	xia ming	24
+香风隆宏	xiang feng long hong	15
+香风咲	xiang feng xiao	13
+香风智乃	xiang feng zhi nai	44
+小豆队	xiao dou dui	2
+小豆子队	xiao dou zi dui	3
+心爱	xin ai	45
+心动泡芙	xin dong pao fu	9
+野雁	ye yan	16
+映月	ying yue	22
+宇治松千夜	yu zhi song qian ye	40
+真手凛	zhen shou lin	29
+智麻惠队	zhi ma hui dui	4
+智乃	zhi nai	43

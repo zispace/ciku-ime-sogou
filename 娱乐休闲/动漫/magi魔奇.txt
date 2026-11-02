@@ -1,0 +1,29 @@
+# 词库名称: magi魔奇
+# 词库分类: 其它
+# 词库描述: magi里的人物
+# 词条样例: 紅玉、阿拉丁、辛巴達、賈法爾、馬斯魯爾、烏戈
+# 解析词数: 22
+# 解析异常: 0
+
+阿拉丁	a la ding	13
+阿里巴巴	a li ba ba	14
+阿蒙	a meng	6
+白龍	bai long	21
+白瑛	bai ying	20
+紅霸	gong ba	19
+紅明	gong ming	16
+紅炎	gong yan	17
+紅玉	gong yu	18
+賈法爾	gu fa er	11
+列拉金	lie la jin	5
+馬斯魯爾	ma si lu er	10
+摩兒迦娜	mo er jia na	15
+皮斯緹	pi si ti	9
+裘達爾	qiu da er	22
+斯芬托斯	si fen tuo si	2
+緹特斯	ti te si	3
+烏戈	wu ge	4
+夏魯魯坎	xia lu lu kan	8
+辛巴達	xin ba da	12
+雅姆萊哈	ya mu lai ha	7
+扎赫莎德	zha he sha de	1

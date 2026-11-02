@@ -1,0 +1,23 @@
+# 词库名称: 《灵气复苏与工业革命》
+# 词库分类: 其它
+# 词库描述: 个人小说常见名词与人物2023.3.23
+# 词条样例: 叶萦素、伍长、什长、营正、营副、卫正
+# 解析词数: 16
+# 解析异常: 0
+
+佰长	bai chang	6
+将军	jiang jun	1
+江泠萝	jiang ling luo	10
+林挽茵	lin wan yin	11
+沈茑墨	shen niao mo	12
+什长	shi zhang	8
+苏修道	su xiu dao	16
+苏修房	su xiu fang	15
+苏修路	su xiu lu	14
+屯长	tun zhang	7
+卫副	wei fu	2
+卫正	wei zheng	3
+伍长	wu zhang	9
+叶萦素	ye ying su	13
+营副	ying fu	4
+营正	ying zheng	5

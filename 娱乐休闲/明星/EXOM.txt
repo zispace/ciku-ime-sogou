@@ -1,0 +1,14 @@
+# 词库名称: EXOM
+# 词库分类: 明星
+# 词库描述: EXOM成员张艺兴，LAY的简称
+# 词条样例: 张小嫁、蛋蛋、兴兴、兴坨、张艺兴
+# 解析词数: 7
+# 解析异常: 0
+
+蛋蛋	dan dan	3
+兴坨	xing tuo	5
+兴兴	xing xing	6
+兴伢子	xing ya zi	4
+张小嫁	zhang xiao jia	2
+张艺兴	zhang yi xing	7
+张总一生推	zhang zong yi sheng tui	1

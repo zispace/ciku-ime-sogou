@@ -1,0 +1,95 @@
+# 词库名称: 抖音运营
+# 词库分类: 其它
+# 词库描述: 抖音运营相关词汇
+# 词条样例: 账号权重、后期制作、热门话题、粉丝互动、直播间运营、电商运营
+# 解析词数: 88
+# 解析异常: 0
+
+拔草	ba cao	54
+白牌	bai pai	57
+爆款	bao kuan	48
+爆款视频	bao kuan shi pin	81
+标品	biao pin	59
+标签	biao qian	77
+憋单	bie dan	70
+蹭粉	ceng fen	46
+橱窗带货	chu chuang dai huo	37
+垂类	chui lei	53
+达人合作	da ren he zuo	39
+达人相似	da ren xiang si	19
+带货实时热播榜	dai huo shi shi re bo bang	4
+带节奏	dai jie zou	68
+电商运营	dian shang yun ying	74
+叠加推荐	die jia tui jian	6
+抖音电商罗盘	dou yin dian shang luo pan	7
+抖音短视频信息流	dou yin duan shi pin xin xi liu	1
+抖音算法	dou yin suan fa	80
+抖音挑战赛	dou yin tiao zhan sai	5
+抖音小店	dou yin xiao dian	14
+抖音字幕	dou yin zi mu	2
+放单	fang dan	16
+非标品	fei biao pin	58
+粉丝互动	fen si hu dong	76
+粉丝画像	fen si hua xiang	87
+粉丝团	fen si tuan	8
+福袋超级福袋	fu dai chao ji fu dai	10
+公域流量	gong yu liu liang	66
+后期制作	hou qi zhi zuo	82
+互关	hu guan	50
+话术	hua shu	15
+话题度	hua ti du	44
+脚本撰写	jiao ben zhuan xie	84
+精选联盟	jing xuan lian meng	12
+巨量百应	ju liang bai ying	26
+巨量千川	ju liang qian chuan	28
+巨量算数	ju liang suan shu	23
+巨量星图	ju liang xing tu	25
+巨量学	ju liang xue	22
+巨量引擎	ju liang yin qing	27
+巨量云图	ju liang yun tu	24
+矩阵	ju zhen	52
+控评	kong ping	69
+徕卡定向	lai ka ding xiang	18
+利润款	li run kuan	60
+流量池	liu liang chi	42
+流量入口	liu liang ru kou	3
+内容调性	nei rong diao xing	38
+起号	qi hao	36
+七天螺旋起号	qi tian luo xuan qi hao	35
+千人千面	qian ren qian mian	64
+权重	quan zhong	33
+热榜	re bang	51
+热门	re men	45
+热门话题	re men hua ti	78
+日不落直播间	ri bu luo zhi bo jian	71
+商家体验分	shang jia ti yan fen	9
+商品橱窗	shang pin chu chuang	13
+商品点击率	shang pin dian ji lv	63
+商品转化率	shang pin zhuan hua lv	62
+视频拍摄	shi pin pai she	83
+数据指标	shu ju zhi biao	73
+私域流量	si yu liu liang	65
+算法	suan fa	34
+随心推	sui xin tui	21
+通投	tong tou	17
+投流	tou liu	56
+推荐机制	tui jian ji zhi	79
+完播率	wan bo lv	29
+限流断流	xian liu duan liu	32
+小风车	xiao feng che	67
+选题策划	xuan ti ce hua	85
+养号	yang hao	47
+音浪抖币	yin lang dou bi	11
+引流	yin liu	49
+引流款	yin liu kuan	61
+引流码	yin liu ma	41
+用户定向	yong hu ding xiang	20
+用户留存	yong hu liu cun	72
+账号定位	zhang hao ding wei	88
+账号权重	zhang hao quan zhong	86
+直播广场	zhi bo guang chang	30
+直播间运营	zhi bo jian yun ying	75
+直播切片	zhi bo qie pian	40
+直播推荐	zhi bo tui jian	31
+种草	zhong cao	55
+转粉率	zhuan fen lv	43

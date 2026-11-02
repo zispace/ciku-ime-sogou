@@ -1,0 +1,12 @@
+# 词库名称: 高健钦
+# 词库分类: 流行音乐
+# 词库描述: 网络红人，因为外貌可爱迷人，被网友称为妖娆小天王。
+# 词条样例: 高健钦、妖娆小天王、青青菜、网络红人、可爱萌人
+# 解析词数: 5
+# 解析异常: 0
+
+高健钦	gao jian qin	5
+可爱萌人	ke ai meng ren	1
+青青菜	qing qing cai	3
+网络红人	wang luo hong ren	2
+妖娆小天王	yao rao xiao tian wang	4

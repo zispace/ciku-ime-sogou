@@ -1,0 +1,12 @@
+# 词库名称: 陈伟良音乐人
+# 词库分类: 明星
+# 词库描述: 陈伟良是网络歌手，独立音乐人，
+# 词条样例: 陈伟良、陈伟良音乐人、陈伟良歌手、歌手陈伟良、音乐人陈伟良
+# 解析词数: 5
+# 解析异常: 0
+
+陈伟良	chen wei liang	5
+陈伟良歌手	chen wei liang ge shou	3
+陈伟良音乐人	chen wei liang yin yue ren	4
+歌手陈伟良	ge shou chen wei liang	2
+音乐人陈伟良	yin yue ren chen wei liang	1

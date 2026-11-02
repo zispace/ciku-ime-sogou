@@ -1,0 +1,19 @@
+# 词库名称: 龙珠Z
+# 词库分类: 其它
+# 词库描述: 龙珠Z的各种词语
+# 词条样例: 孙悟饭、弗利萨、卡卡罗特、超级赛亚人、超级赛亚人之二
+# 解析词数: 12
+# 解析异常: 0
+
+贝吉塔	bei ji ta	8
+比克	bi ke	2
+超级赛亚人	chao ji sai ya ren	11
+超级赛亚人之二	chao ji sai ya ren zhi er	10
+超级赛亚人之三	chao ji sai ya ren zhi san	9
+超级赛亚人之神	chao ji sai ya ren zhi shen	1
+多多利亚	duo duo li ya	3
+弗利萨	fu li sa	4
+卡卡罗特	ka ka luo te	12
+克林	ke lin	5
+孙悟饭	sun wu fan	7
+孙悟空	sun wu kong	6

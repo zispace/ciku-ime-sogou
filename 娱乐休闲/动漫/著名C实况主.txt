@@ -1,0 +1,21 @@
+# 词库名称: 著名C实况主
+# 词库分类: 其它
+# 词库描述: 为方便打出各种大大的名字
+# 词条样例: 蛋宝、籽岷、猫乐、默寒、知足
+# 解析词数: 14
+# 解析异常: 0
+
+阿神	a shen	4
+大雪	da xue	10
+蛋宝	dan bao	12
+红叔	hong shu	14
+老皮	lao pi	3
+猫乐	mao le	2
+默寒	mo han	8
+五歌	wu ge	6
+舞秋风	wu qiu feng	5
+炎黄	yan huang	9
+钥匙	yao shi	1
+雨伞	yu san	11
+知足	zhi zu	7
+籽岷	zi min	13

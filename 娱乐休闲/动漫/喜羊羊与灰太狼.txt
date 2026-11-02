@@ -1,0 +1,42 @@
+# 词库名称: 喜羊羊与灰太狼
+# 词库分类: 其它
+# 词库描述: 喜羊羊与灰太狼词库 暂时只包括主要角色和主要系列
+# 词条样例: 喜羊羊与灰太狼、慢羊羊、灰太狼、古古怪界大作战、羊羊运动会、牛气冲天
+# 解析词数: 35
+# 解析异常: 0
+
+白牛国王	bai niu guo wang	13
+打打	da da	2
+蛋蛋	dan dan	3
+咚咚锵	dong dong qiang	8
+沸羊羊	fei yang yang	28
+古古怪界大作战	gu gu guai jie da zuo zhan	26
+黑牛队长	hei niu dui zhang	12
+黑牛国王	hei niu guo wang	11
+红太狼	hong tai lang	30
+花羊羊	hua yang yang	14
+灰太狼	hui tai lang	29
+寄生牛	ji sheng niu	9
+记忆大盗	ji yi da dao	6
+蕉太狼	jiao tai lang	18
+抗震救灾公益片	kang zhen jiu zai gong yi pian	20
+抗震救灾宣传片	kang zhen jiu zai xuan chuan pian	21
+快羊羊	kuai yang yang	16
+懒羊羊	lan yang yang	27
+慢羊羊	man yang yang	32
+美美	mei mei	4
+美羊羊	mei yang yang	33
+牛气冲天	niu qi chong tian	23
+暖暖	nuan nuan	1
+暖羊羊	nuan yang yang	22
+彭恰恰	peng qia qia	10
+软绵绵	ruan mian mian	31
+天神	tian shen	15
+喜喜	xi xi	5
+喜羊羊	xi yang yang	34
+喜羊羊与灰太狼	xi yang yang yu hui tai lang	35
+喜羊羊与灰太狼之记忆大盗	xi yang yang yu hui tai lang zhi ji yi da dao	7
+喜羊羊与灰太狼之牛气冲天	xi yang yang yu hui tai lang zhi niu qi chong tian	24
+西域刀羊	xi yu dao yang	17
+羊羊运动会	yang yang yun dong hui	25
+拥抱春天	yong bao chun tian	19

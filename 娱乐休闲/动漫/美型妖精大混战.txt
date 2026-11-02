@@ -1,0 +1,25 @@
+# 词库名称: 美型妖精大混战
+# 词库分类: 其它
+# 词库描述: 美型
+# 词条样例: 胡仙仙、霉小兔、裘央、祭璃雪、白小晶
+# 解析词数: 18
+# 解析异常: 0
+
+白小晶	bai xiao jing	11
+胡仙仙	hu xian xian	14
+祭璃风	ji li feng	18
+祭璃花	ji li hua	17
+祭璃雪	ji li xue	16
+祭璃月	ji li yue	15
+祭氏	ji shi	4
+迦藏	jia cang	1
+迦紫	jia zi	2
+令狐玉	ling hu yu	6
+琉璃幻国	liu li huan guo	5
+霉小兔	mei xiao tu	13
+苗喵喵	miao miao miao	10
+莫毒姑	mo du gu	9
+蒲飞贞	pu fei zhen	7
+裘央	qiu yang	8
+淘子水晶	tao zi shui jing	12
+紫金	zi jin	3

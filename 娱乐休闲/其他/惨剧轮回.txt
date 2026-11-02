@@ -1,0 +1,72 @@
+# 词库名称: 惨剧轮回
+# 词库分类: 其它
+# 词库描述: 桌游《惨剧轮回》（Tragedy Looper）的神秘岛桌游代理版本词条
+# 词条样例: 传谣人、主谋、剧作家、主人公、叙述者
+# 解析词数: 65
+# 解析异常: 0
+
+必定无视友好	bi ding wu shi you hao	11
+不安定因子	bu an ding yin zi	21
+不安扩散	bu an kuo san	6
+不安临界	bu an lin jie	27
+不安限度	bu an xian du	28
+惨剧轮回	can ju lun hui	60
+初始区域	chu shi qu yu	45
+传谣人	chuan yao ren	65
+蠢火	chun huo	1
+粪本	fen ben	15
+狗斗	gou dou	19
+狗斗本	gou dou ben	18
+官本	guan ben	3
+关键人物	guan jian ren wu	5
+横向移动	heng xiang yi dong	53
+横移	heng yi	52
+回合结束阶段	hui he jie shu jie duan	30
+交叉移动	jiao cha yi dong	47
+解谜本	jie mi ben	17
+禁行区域	jin xing qu yu	46
+禁止不安	jin zhi bu an	56
+禁止密谋	jin zhi mi mou	58
+禁止移动	jin zhi yi dong	59
+禁止友好	jin zhi you hao	57
+剧本集	ju ben ji	2
+剧作家	ju zuo jia	63
+剧作家能力阶段	ju zuo jia neng li jie duan	32
+傀儡无视友好	kui lei wu shi you hao	10
+傀儡之线	kui lei zhi xian	9
+轮回结束	lun hui jie shu	39
+轮回开始	lun hui kai shi	38
+轮限	lun xian	43
+模仿犯	mo fang fan	23
+强制能力	qiang zhi neng li	34
+任意能力	ren yi neng li	35
+上下移动	shang xia yi dong	48
+身份特性	shen fen te xing	36
+失败条件	shi bai tiao jian	37
+士的宁毒液	shi de ning du ye	7
+事件阶段	shi jian jie duan	29
+竖移	shu yi	51
+双压	shuang ya	13
+所在版图	suo zai ban tu	44
+廷达罗斯之嗅	ting da luo si zhi xiu	22
+推槽	tui cao	26
+推理本	tui li ben	16
+伪造事件	wei zao shi jian	14
+伪装自杀	wei zhuang zi sha	8
+无视友好	wu shi you hao	12
+下一轮回	xia yi lun hui	40
+斜向移动	xie xiang yi dong	55
+斜移	xie yi	50
+叙述者	xu shu zhe	61
+异因子	yi yin zi	20
+因果之绊	yin guo zhi ban	24
+友好能力	you hao neng li	33
+主谋	zhu mou	64
+主人公	zhu ren gong	62
+主人公能力阶段	zhu ren gong neng li jie duan	31
+诸神之骰	zhu shen zhi tou	25
+自制本	zi zhi ben	4
+纵向移动	zong xiang yi dong	54
+最终轮回	zui zhong lun hui	41
+最终日	zui zhong ri	42
+左右移动	zuo you yi dong	49

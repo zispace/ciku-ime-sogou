@@ -1,0 +1,12 @@
+# 词库名称: 风沢空
+# 词库分类: 其它
+# 词库描述: 美丽，闪亮，奇幻，梦幻
+# 词条样例: 卷卷卷轻飘飘、梦幻的话语说不停、奇幻的世界万物苏醒、握紧双手昂首挺胸、快飞上夜空烟花中是你的笑容
+# 解析词数: 5
+# 解析异常: 0
+
+卷卷卷轻飘飘	juan juan juan qing piao piao	5
+快飞上夜空烟花中是你的笑容	kuai fei shang ye kong yan hua zhong shi ni de xiao rong	1
+梦幻的话语说不停	meng huan de hua yu shuo bu ting	4
+奇幻的世界万物苏醒	qi huan de shi jie wan wu su xing	3
+握紧双手昂首挺胸	wo jin shuang shou ang shou ting xiong	2

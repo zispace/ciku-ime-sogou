@@ -1,0 +1,57 @@
+# 词库名称: 动漫-FRACTALE
+# 词库分类: 其它
+# 词库描述: 动漫-FRACTALE
+# 词条样例: 克雷恩、编集、道具设计、地区、东浩纪
+# 解析词数: 50
+# 解析异常: 0
+
+安莉	an li	50
+编集	bian ji	49
+编剧	bian ju	48
+出品公司	chu pin gong si	47
+出品时间	chu pin shi jian	46
+道具设计	dao ju she ji	44
+导演	dao yan	45
+地区	di qu	43
+东浩纪	dong hao ji	42
+动画制作	dong hua zhi zuo	41
+芙琉奈	fu liu nai	2
+冈田麿里	gang tian mi li	40
+鹤冈阳太	he gang yang tai	39
+花泽香菜	hua ze xiang cai	38
+机械设定	ji xie she ding	37
+袈裟丸绘美	jia sha wan hui mei	1
+脚本	jiao ben	36
+津田美波	jin tian mei bo	35
+井口裕香	jing kou yu xiang	34
+克雷恩	ke lei en	33
+林勇雄	lin yong xiong	32
+鹿野草平	lu ye cao ping	31
+美术监督	mei shu jian du	30
+奈莎	nai sha	29
+坪根健太郎	ping gen jian tai lang	28
+其他译名	qi ta yi ming	27
+浅沼晋太郎	qian zhao jin tai lang	26
+人物设计	ren wu she ji	25
+人物原案	ren wu yuan an	24
+日本	ri ben	23
+色彩设定	se cai she ding	22
+山本	shan ben	21
+山本宽	shan ben kuan	20
+摄影监督	she ying jian du	19
+石黒晴嗣	shi hei qing si	18
+田代雅	tian dai ya	17
+田代雅子	tian dai ya zi	16
+田中裕介	tian zhong yu jie	15
+外文名	wai wen ming	14
+系列构成	xi lie gou cheng	13
+小林优	xiao lin you	12
+迅达	xun da	11
+音响监督	yin xiang jian du	9
+音乐	yin yue	10
+原创故事	yuan chuang gu shi	8
+原作者	yuan zuo zhe	7
+制作协力	zhi zuo xie li	6
+中岛和子	zhong dao he zi	5
+主要配音	zhu yao pei yin	4
+总作画监督	zong zuo hua jian du	3

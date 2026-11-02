@@ -1,0 +1,12 @@
+# 词库名称: 闲庄
+# 词库分类: 其它
+# 词库描述: 特定词语
+# 词条样例: 和局、庄赢、闲赢、庄赢无对、闲赢无对
+# 解析词数: 5
+# 解析异常: 0
+
+和局	he ju	5
+闲赢	xian ying	3
+闲赢无对	xian ying wu dui	1
+庄赢	zhuang ying	4
+庄赢无对	zhuang ying wu dui	2

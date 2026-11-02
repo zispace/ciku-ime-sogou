@@ -1,0 +1,67 @@
+# 词库名称: 交响诗篇
+# 词库分类: 其它
+# 词库描述: 动漫《交响诗篇》的词库，欢迎大家一起补充~
+# 词条样例: 兰顿、多米尼克、希尔德、马修、基杰特、莫里斯
+# 解析词数: 60
+# 解析异常: 0
+
+阿德洛克	a de luo ke	21
+阿克塞尔	a ke sai er	38
+阿弥坨驱动器	a mi tuo qu dong qi	27
+爱之夏	ai zhi xia	19
+安妮莫奈	an ni mo nai	55
+卜陀落	bu tuo luo	35
+不要哀求	bu yao ai qiu	12
+彩虹满载	cai hong man zai	31
+查尔斯	cha er si	40
+出云舰	chu yun jian	7
+戴安	dai an	39
+地壳变动	di qiao bian dong	13
+杜伊	du yi	56
+多米尼克	duo mi ni ke	54
+飞鱼	fei yu	6
+冈吉	gang ji	47
+骨头社	gu tou she	25
+光粒子	guang li zi	18
+哈普	ha pu	53
+滑空	hua kong	16
+魂魄驱动器	hun po qu dong qi	32
+霍兰德	huo lan de	57
+基杰特	ji jie te	48
+吉田健一	ji tian jian yi	26
+金枝	jin zhi	17
+绝望症	jue wang zheng	3
+科拉利安	ke la li an	34
+兰顿	lan dun	58
+林克	lin ke	41
+零式	ling shi	29
+马修	ma xiu	51
+梅特尔	mei te er	42
+蒙多吉	meng duo ji	49
+米夏	mi xia	50
+莫里斯	mo li si	43
+尼尔瓦修	ni er wa xiu	30
+诺鲁布	nuo lu bu	36
+乔布斯	qiao bu si	45
+若是如此	ruo shi ru ci	10
+萨斯顿	sa si dun	22
+珊瑚岩	shan hu yan	24
+斯托纳	si tuo na	44
+塔尔荷	ta er he	1
+塔州军	ta zhou jun	14
+塔州联邦军	ta zhou lian bang jun	15
+提普特里	ti pu te li	8
+威尔	wei er	20
+沃兹	wo zi	46
+希尔德	xi er de	52
+贤人会议	xian ren hui yi	5
+学会争取	xue hui zheng qu	11
+优酱	you jiang	59
+优莱卡	you lai ka	60
+月光州	yue guang zhou	33
+约束之地	yue shu zhi di	23
+展翅队	zhan chi dui	4
+指令簇	zhi ling cu	2
+终式	zhong shi	28
+终有所获	zhong you suo huo	9
+佐久夜	zuo jiu ye	37

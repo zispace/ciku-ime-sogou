@@ -1,0 +1,86 @@
+# 词库名称: 广播剧
+# 词库分类: 其它
+# 词库描述: 广播剧名、主役、平台
+# 词条样例: 谷江山、魅影之声、姜广涛、景向谁依、声工厂
+# 解析词数: 79
+# 解析异常: 0
+
+薄棠	bo tang	58
+蔡娜	cai na	54
+陈冠豪	chen guan hao	16
+陈怡帆	chen yi fan	41
+催音乖	cui yin guai	63
+范馨源	fan xin yuan	61
+傅婷云	fu ting yun	64
+顾辰	gu chen	69
+谷江山	gu jiang shan	79
+瀚墨	han mo	14
+韩啸	han xiao	57
+浩天	hao tian	35
+何烁	he shuo	8
+贺文潇	he wen xiao	60
+瑚琏	hu lian	3
+胡良伟	hu liang wei	33
+胡正健	hu zheng jian	39
+黄嘉炜	huang jia wei	32
+季子樱	ji zi ying	5
+家康	jia kang	43
+贾诩	jia xu	17
+煎蛋饼饼	jian dan bing bing	10
+姜广涛	jiang guang tao	77
+景向谁依	jing xiang shui yi	76
+倔强的小红	jue jiang de xiao hong	55
+老师	lao shi	71
+落子成玉	lao zi cheng yu	65
+李翰林	li han lin	62
+李嘉祥	li jia xiang	21
+李雅琦	li ya qi	36
+李彦丰	li yan feng	19
+林予曦	lin yu xi	75
+刘李桥	liu li qiao	15
+刘曼	liu man	44
+刘明月	liu ming yue	53
+柳凄	liu qi	28
+刘知否	liu zhi fou	38
+陆饮溪	lu yin xi	66
+洛樱	luo ying	40
+落樱	luo ying	27
+魅影之声	mei ying zhi sheng	78
+木楠筝北	mu nan zheng bei	2
+拿拿	na na	56
+胖雪人	pang xue ren	31
+七胖	qi pang	47
+三天	san tian	50
+三羊	san yang	30
+山新	shan xin	37
+伤洛	shang luo	20
+沈念如	shen nian ru	48
+声工厂	sheng gong chang	74
+诗浩	shi hao	4
+时远	shi yuan	73
+孙睿扬	sun rui yang	25
+瞳音	tong yin	23
+万舒心	wan shu xin	49
+王泓臻	wang hong zhen	46
+文森	wen sen	1
+夏觅尘	xia mi chen	22
+肖璟	xiao jing	24
+萧秋子	xiao qiu zi	51
+小神仙	xiao shen xian	18
+续续点灯	xu xu dian deng	13
+夜渡于野	ye du yu ye	11
+叶知秋	ye zhi qiu	59
+弋凡	yi fan	12
+依若熏	yi ruo xun	52
+由越	you yue	67
+余昌宇	yu chang yu	7
+余昊威	yu hao wei	26
+云鹤追	yun he zhui	68
+云惟一	yun wei yi	29
+张恩泽	zhang en ze	9
+张思王之	zhang si wang zhi	34
+赵梦娇	zhao meng jiao	42
+赵爽	zhao shuang	70
+赵熠彤	zhao yi tong	45
+朱婧	zhu jing	6
+主役	zhu yi	72

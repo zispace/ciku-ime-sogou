@@ -1,0 +1,15 @@
+# 词库名称: EVA 新世纪福音战士
+# 词库分类: 其它
+# 词库描述: 动漫新世纪福音战士
+# 词条样例: 初号机、绫波丽、碘真嗣、人类补完计划、使徒、莉莉丝
+# 解析词数: 8
+# 解析异常: 0
+
+初号机	chu hao ji	8
+碘真嗣	dian zhen si	5
+莉莉丝	li li si	2
+绫波丽	ling bo li	6
+明日香	ming ri xiang	7
+人类补完计划	ren lei bu wan ji hua	4
+使徒	shi tu	3
+惣流明日香兰格雷	zong liu ming ri xiang lan ge lei	1

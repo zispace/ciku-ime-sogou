@@ -1,0 +1,61 @@
+# 词库名称: 狗与剪刀的正确用法
+# 词库分类: 其它
+# 词库描述: 故事围绕以腊肠犬身体复活的爱书人春海和人，以及以剪刀为凶器的S女作家夏野雾姫展开。
+# 词条样例: 藤卷萤、九连访塔执笔战、槙士、高桥幸雄、依田一、后藤政则
+# 解析词数: 54
+# 解析异常: 0
+
+阿澄佳奈	a cheng jia nai	25
+北村直树	bei cun zhi shu	34
+本地大辅	ben di da fu	39
+本田弥生	ben tian mi sheng	18
+本田文夫	ben tian wen fu	22
+本田樱	ben tian ying	20
+彩虹咖喱	cai hong ga li	50
+春海和人	chun hai he ren	30
+春海园香	chun hai yuan xiang	26
+大川透	da chuan tou	21
+大泽愁山	da ze chou shan	16
+大泽映见	da ze ying jian	14
+槙士	dian shi	51
+渡辺淳	du dao chun	31
+饭室笑子	fan shi xiao zi	38
+高桥幸雄	gao qiao xing xiong	47
+高山昌子	gao shan chang zi	42
+根元岁三	gen yuan sui san	45
+更伊俊介	geng yi jun jie	49
+锅岛哲弘	guo dao zhe hong	48
+后藤政则	hou teng zheng ze	43
+姬荻红叶	ji di hong ye	10
+加隈亚衣	jia wei ya yi	13
+井口裕香	jing kou yu xiang	5
+井上麻里奈	jing shang ma li nai	27
+九连访塔执笔战	jiu lian fang ta zhi bi zhan	52
+久原阳子	jiu yuan yang zi	37
+铃木寿枝	ling mu shou zhi	35
+茅野爱衣	mao ye ai yi	9
+纳谷僚介	na gu liao jie	41
+内田真礼	nei tian zhen li	19
+千叶朋弘	qian ye peng hong	40
+芹泽优	qin ze you	11
+秋山忍	qiu shan ren	54
+秋月真岸	qiu yue zhen an	12
+犬饲洁	quan si jie	4
+森部佐茅	sen bu zuo mao	8
+氏家诚	shi jia cheng	36
+石冢运升	shi zhong yun sheng	15
+松田彬人	song tian bin ren	32
+藤卷萤	teng juan ying	53
+五十岚裕美	wu shi lan yu mei	17
+夏野雾姬	xia ye wu ji	28
+小山力也	xiao shan li ye	1
+伊藤静	yi teng jing	23
+依田一	yi tian yi	44
+樱井孝宏	ying jing xiao hong	29
+羽多野渉	yu duo ye she	3
+斋藤千和	zhai teng qian he	7
+斋藤朱里	zhai teng zhu li	33
+柊铃菜	zhong ling cai	24
+中原冬至	zhong yuan dong zhi	2
+住谷夕树	zhu gu xi shu	6
+佐藤阳子	zuo teng yang zi	46

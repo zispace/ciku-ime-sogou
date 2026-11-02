@@ -1,0 +1,33 @@
+# 词库名称: 复仇者
+# 词库分类: 其它
+# 词库描述: 复仇者漫画
+# 词条样例: 托尼斯塔克、鹰眼、钢铁侠、夜魔侠、小黄蜂
+# 解析词数: 26
+# 解析异常: 0
+
+阿瑞斯	a rui si	15
+惩罚者	cheng fa zhe	10
+钢铁侠	gang tie xia	25
+亥伯龙	hai bo long	2
+浩克	hao ke	20
+黑豹	hei bao	7
+黑寡妇	hei gua fu	23
+红浩克	hong hao ke	21
+浪人	lang ren	12
+里德理查德兹	li de li cha de zi	6
+绿巨人	lv ju ren	24
+美国队长	mei guo dui zhang	26
+那摩	na mo	8
+尼克弗瑞	ni ke fu rui	17
+史蒂夫罗杰斯	shi di fu luo jie si	19
+石头人	shi tou ren	4
+托尼斯塔克	tuo ni si ta ke	18
+希尔	xi er	16
+小黄蜂	xiao huang feng	14
+夜魔侠	ye mo xia	9
+蚁人	yi ren	13
+隐形女	yin xing nv	5
+鹰眼	ying yan	22
+宇宙队长	yu zhou dui zhang	1
+蜘蛛侠	zhi zhu xia	11
+重力侠	zhong li xia	3

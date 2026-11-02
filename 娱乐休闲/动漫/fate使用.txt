@@ -1,0 +1,28 @@
+# 词库名称: fate 使用
+# 词库分类: 其它
+# 词库描述: fate的一些东西
+# 词条样例: 伊斯坎达尔、索拉娜泽莱索非亚莉、美狄亚、金闪闪、赫拉格勒斯
+# 解析词数: 21
+# 解析异常: 0
+
+阿尔托莉雅	a er tuo li ya	19
+哈桑萨巴赫	ha sang sa ba he	2
+海格力斯	hai ge li si	18
+赫拉格勒斯	he la ge le si	17
+吉尔伽美什	ji er jia mei shi	20
+吉尔斯德莱斯	ji er si de lai si	13
+间桐雁夜	jian tong yan ye	8
+金闪闪	jin shan shan	21
+肯尼斯艾尔梅洛伊阿其波卢德	ken ni si ai er mei luo yi a qi bo lu de	12
+兰斯洛特	lan si luo te	14
+美狄亚	mei di ya	16
+美杜莎	mei du sha	15
+神威车轮	shen wei che lun	5
+索拉	suo la	11
+索拉娜泽莱索非亚莉	suo la na ze lai suo fei ya li	10
+韦伯维尔维特	wei bo wei er wei te	6
+言峰绮礼	yan feng qi li	3
+遥远的蹂躏制霸	yao yuan de rou lin zhi ba	4
+伊斯坎达尔	yi si kan da er	7
+月灵髓液	yue ling sui ye	9
+佐佐木小次郎	zuo zuo mu xiao ci lang	1

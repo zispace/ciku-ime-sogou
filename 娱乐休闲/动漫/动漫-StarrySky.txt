@@ -1,0 +1,100 @@
+# 词库名称: 动漫-Starry Sky
+# 词库分类: 其它
+# 词库描述: 动漫-Starry Sky
+# 词条样例: 白银樱士郎、保志总一朗、成濑诚、地球、东月锡也、二年生
+# 解析词数: 93
+# 解析异常: 0
+
+岸尾	an wei	93
+岸尾大辅	an wei da fu	92
+白鸟弥彦	bai niao mi yan	91
+白银樱士郎	bai yin ying shi lang	90
+宝瓶座	bao ping zuo	87
+保志总一朗	bao zhi zong yi lang	88
+保志総一朗	bao zhi zong yi lang	89
+北斗星	bei dou xing	86
+不知火一树	bu zhi huo yi shu	85
+成濑诚	cheng lai cheng	84
+春季	chun ji	83
+大海	da hai	82
+代永翼	dai yong yi	81
+地球	di qiu	80
+冬季	dong ji	77
+东月	dong yue	79
+东月锡也	dong yue xi ye	78
+二年生	er nian sheng	76
+福山润	fu shan run	75
+柑子修吾	gan zi xiu wu	74
+高野康弘	gao ye kang hong	73
+宫地龙之	gong di long zhi	72
+宫地龙之介	gong di long zhi jie	71
+宫野真守	gong ye zhen shou	70
+海王星	hai wang xing	69
+和泉崇嗣	he quan chong si	68
+琥太郎老师的大姐	hu tai lang lao shi de da jie	2
+火星	huo xing	67
+吉野裕行	ji ye yu xing	66
+金久保誉	jin jiu bao yu	65
+近藤隆	jin teng long	63
+金星	jin xing	64
+橘守生	ju shou sheng	1
+堀江一真	ku jiang yi zhen	3
+梨本拓矢	li ben tuo shi	62
+铃村健一	ling cun jian yi	61
+绿川光	lv chuan guang	60
+木瀬梓	mu lai zi	59
+木星	mu xing	58
+木之濑梓	mu zhi lai zi	57
+平川大辅	ping chuan da fu	56
+七海哉太	qi hai zai tai	55
+青空飒斗	qing kong sa dou	54
+秋季	qiu ji	53
+犬饲隆文	quan si long wen	52
+忍成	ren cheng	51
+日野聪	ri ye cong	50
+三年生	san nian sheng	49
+杉山纪彰	shan shan ji zhang	48
+杉田智和	shan tian zhi he	47
+山羊座	shan yang zuo	46
+神谷浩史	shen gu hao shi	45
+神话科	shen hua ke	44
+神乐坂四季	shen le ban si ji	43
+室女座	shi nv zuo	40
+石田彰	shi tian zhang	42
+柿野眞古都	shi ye zhen gu du	41
+水岛郁	shui dao yu	38
+水嶋郁	shui dao yu	39
+水星	shui xing	37
+寺岛拓笃	si dao tuo du	36
+粟田谦介	su tian qian jie	35
+太阳	tai yang	34
+太阳系	tai yang xi	33
+天空	tian kong	32
+天王星	tian wang xing	31
+天文科	tian wen ke	30
+天羽翼	tian yu yi	29
+土萌羊	tu meng yang	28
+土星	tu xing	27
+西洋占星术科	xi yang zhan xing shu ke	26
+锡也	xi ye	25
+夏季	xia ji	24
+小西克幸	xiao xi ke xing	23
+小熊伸也	xiao xiong shen ye	22
+小野大辅	xiao ye da fu	21
+小野友树	xiao ye you shu	20
+行星	xing xing	15
+星咏科	xing yong ke	19
+星月琥春	xing yue hu chun	18
+星月琥太郎	xing yue hu tai lang	17
+星座科	xing zuo ke	16
+学年	xue nian	14
+阳日直狮	yang ri zhi shi	13
+夜久月子	ye jiu yue zi	12
+游佐浩二	you zuo hao er	11
+宇宙科	yu zhou ke	10
+月亮	yue liang	9
+折笠爱	zhe li ai	8
+折笠富美子	zhe li fu mei zi	7
+中村悠一	zhong cun you yi	6
+走变态路线的学长	zou bian tai lu xian de xue zhang	5
+诹访部顺一	zou fang bu shun yi	4

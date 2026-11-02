@@ -1,0 +1,15 @@
+# 词库名称: 利艾
+# 词库分类: 其它
+# 词库描述: 利艾、艾伦、兵长、利威尔、利艾赛高、利艾王道、利艾一生推生一堆、为利艾献出心脏
+# 词条样例: 利艾一生推生一堆、利艾赛高、利艾王道、利威尔、艾伦
+# 解析词数: 8
+# 解析异常: 0
+
+艾伦	ai lun	7
+兵长	bing zhang	1
+利艾	li ai	8
+利艾赛高	li ai sai gao	5
+利艾王道	li ai wang dao	4
+利艾一生推生一堆	li ai yi sheng tui sheng yi dui	3
+利威尔	li wei er	6
+为利艾献出心脏	wei li ai xian chu xin zang	2

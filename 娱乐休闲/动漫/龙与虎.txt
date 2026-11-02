@@ -1,0 +1,44 @@
+# 词库名称: 龙与虎
+# 词库分类: 其它
+# 词库描述: 动漫
+# 词条样例: 高须泰子、小鹦、狩野堇、龙虎斗、掌中萌虎
+# 解析词数: 37
+# 解析异常: 0
+
+北村启子	bei cun qi zi	18
+北村祐作	bei cun you zuo	29
+便当的秘诀	bian dang de mi jue	2
+橙色少女心	cheng se shao nv xin	1
+川岛亚美	chuan dao ya mei	30
+春田浩次	chun tian hao ci	23
+村濑	cun lai	17
+大桥高校	da qiao gao xiao	11
+大原沙耶香	da yuan sha ye xiang	4
+钉宫理惠	ding gong li hui	8
+逢坂大河	feng ban da he	32
+逢坂陆郎	feng ban lu lang	20
+逢坂夕	feng ban xi	19
+富家幸太	fu jia xing tai	15
+高须龙儿	gao xu long er	33
+高须泰子	gao xu tai zi	28
+间岛淳司	jian dao chun si	9
+堀江由衣	ku jiang you yi	7
+恋洼百合	lian wa bai he	26
+龙儿	long er	13
+龙虎斗	long hu dou	36
+龙与虎	long yu hu	37
+木原麻耶	mu yuan ma ye	22
+能登久光	neng deng jiu guang	24
+狩野堇	shou ye jin	25
+狩野樱	shou ye ying	16
+泰泰	tai tai	12
+田中理惠	tian zhong li hui	3
+喜多村英梨	xi duo cun ying li	6
+香椎奈奈子	xiang zhui nai nai zi	21
+小鹦	xiao ying	27
+幸福的樱色龙卷风	xing fu de ying se long juan feng	10
+野岛裕史	ye dao yu shi	5
+掌中老虎	zhang zhong lao hu	14
+掌中萌虎	zhang zhong meng hu	35
+栉枝实乃梨	zhi zhi shi nai li	31
+竹宫悠由子	zhu gong you you zi	34

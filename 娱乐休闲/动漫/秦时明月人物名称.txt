@@ -1,0 +1,49 @@
+# 词库名称: 秦时明月人物名称
+# 词库分类: 其它
+# 词库描述: 月饼们的称呼
+# 词条样例: 姬如、天明、项少羽、子房、颜良、大司命
+# 解析词数: 42
+# 解析异常: 0
+
+阿雪	a xue	8
+白凤	bai feng	14
+班老头	ban lao tou	7
+兵家	bing jia	19
+赤练	chi lian	13
+大司命	da si ming	26
+大铁锤	da tie chui	5
+端木蓉	duan mu rong	16
+扶澈	fu che	37
+伏念	fu nian	27
+扶苏	fu su	1
+盖聂	gai nie	2
+高渐离	gao jian li	9
+高月	gao yue	42
+鬼谷子	gui gu zi	3
+姬如	ji ru	40
+巨子	ju zi	6
+李斯	li si	35
+良殿	liang dian	15
+六剑奴	liu jian nu	32
+墨家	mo jia	18
+千泷	qian long	39
+儒家	ru jia	20
+少司命	shao si ming	25
+天明	tian ming	38
+卫庄	wei zhuang	12
+项少羽	xiang shao yu	33
+小高	xiao gao	10
+星魂	xing hun	24
+徐夫子	xu fu zi	4
+雪女	xue nv	11
+颜良	yan liang	29
+颜路	yan lu	28
+阴阳家	yin yang jia	21
+嬴政	ying zheng	36
+月儿	yue er	41
+月神	yue shen	23
+云中君	yun zhong jun	22
+张良	zhang liang	31
+赵高	zhao gao	34
+子房	zi fang	30
+纵横家	zong heng jia	17

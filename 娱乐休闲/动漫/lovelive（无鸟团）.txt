@@ -1,0 +1,112 @@
+# 词库名称: lovelive（无鸟团）
+# 词库分类: 其他
+# 词库描述: 更新至莲之空105（未更新鸟团）
+# 词条样例: 南小鸟、园田海未、矢泽妮可、渡边曜、津岛善子、小原鞠莉
+# 解析词数: 105
+# 解析异常: 0
+
+艾玛维尔德	ai ma wei er de	80
+安养寺姫芽	an yang si zhen ya	61
+百生吟子	bai sheng yin zi	63
+朝香果林	chao xiang guo lin	84
+村上奈津实	cun shang nai jin shi	36
+村野沙耶香	cun ye sha ye xiang	68
+大西亚玖璃	da xi ya jiu li	40
+大熊和奏	da xiong he zou	25
+大泽瑠璃乃	da ze liu li nai	65
+德井青空	de jing qing kong	50
+东条希	dong tiao xi	99
+渡边曜	du bian yao	92
+法元明菜	fa yuan ming cai	2
+饭田里穗	fan tian li sui	53
+逢田梨香子	feng tian li xiang zi	48
+高坂穗乃果	gao ban sui nai guo	105
+高槻加奈子	gao gui jia nai zi	43
+高海千歌	gao hai qian ge	96
+高咲侑	gao xiao you	9
+宫下爱	gong xia ai	83
+桂城泉	gui cheng quan	60
+鬼头明里	gui tou ming li	35
+鬼冢夏美	gui zhong xia mei	70
+国木田花丸	guo mu tian hua wan	90
+黑泽黛雅	hei ze dai ya	93
+黑泽露比	hei ze lu bi	88
+花宫初奈	hua gong chu nai	22
+绘森彩	hui sen cai	24
+岬奈子	jia nai zi	30
+菅叶和	jian ye he	20
+降幡爱	jiang fan ai	41
+津岛善子	jin dao shan zi	91
+近江彼方	jin jiang bi fang	82
+进藤天音	jin teng tian yin	16
+久保田未梦	jiu bao tian wei meng	37
+久保由利香	jiu bao you li xiang	51
+来栖凛	lai qi lin	17
+岚千砂都	lan qian sha dou	76
+林鼓子	lin gu zi	7
+铃木爱奈	ling mu ai nai	42
+铃原希实	ling yuan xi shi	27
+鹿角理亚	lu jiao li ya	58
+鹿角圣良	lu jiao sheng liang	59
+米女芽衣	mi nv ya yi	72
+米娅泰勒	mi ya tai le	11
+楠木灯	nan mu deng	34
+楠田亚衣奈	nan tian ya yi nai	52
+南条爱乃	nan tiao ai nai	56
+南小鸟	nan xiao niao	103
+内田彩	nei tian cai	55
+内田秀	nei tian xiu	3
+佩顿尚未	pei dun shang wei	29
+平安名堇	ping an ming jin	75
+齐藤朱夏	qi teng zhu xia	45
+前田佳织里	qian tian jia zhi li	38
+青山渚	qing shan zhu	28
+日野下花帆	ri ye xia hua fan	69
+若菜四季	ruo cai si ji	71
+塞拉斯柳田莉林费尔特	sai la si liu tian li lin fei er te	8
+三船栞子	san chuan kan zi	12
+三森铃子	san sen ling zi	54
+三宅美羽	san zhai mei yu	15
+涩谷香音	se gu xiang yin	78
+上原步梦	shang yuan bu meng	87
+矢野妃菜喜	shi ye fei cai xi	1
+矢泽妮可	shi ze ni ke	97
+松浦果南	song pu guo nan	94
+薮岛朱音	sou dao zhu yin	26
+唐可可	tang ke ke	77
+藤岛慈	teng dao ci	64
+天王寺璃奈	tian wang si li nai	79
+田野麻美	tian ye ma mei	14
+田中千惠美	tian zhong qian hui mei	32
+徒町小铃	tu ding xiao ling	62
+西木野真姬	xi mu ye zhen ji	100
+夕雾缀理	xi wu zhui li	66
+相良茉优	xiang liang mo you	39
+小宫有纱	xiao gong you sha	46
+小林爱香	xiao lin ai xiang	44
+小泉花阳	xiao quan hua yang	98
+小泉萌香	xiao quan meng xiang	4
+小原鞠莉	xiao yuan ju li	89
+新田惠海	xin tian hui hai	57
+星空凛	xing kong lin	101
+绚濑绘里	xuan lai hui li	104
+叶山风花	ye shan feng hua	18
+叶月恋	ye yue lian	74
+野中心菜	ye zhong xin cai	6
+伊波杏树	yi bo xing shu	49
+伊达小百合	yi da xiao bai he	31
+乙宗梢	yi zong shao	67
+樱坂雫	ying ban na	85
+樱井阳菜	ying jing yang cai	19
+樱内梨子	ying nei li zi	95
+樱小路希奈子	ying xiao lu xi nai zi	73
+优木雪菜	you mu xue cai	81
+榆井希实	yu jing xi shi	23
+园田海未	yuan tian hai wei	102
+月音粉	yue yin fen	5
+指出毬亚	zhi chu qiu ya	33
+钟岚珠	zhong lan zhu	10
+中须霞	zhong xu xia	86
+诹访奈奈香	zou fang nai nai xiang	47
+佐藤日向	zuo teng ri xiang	13
+佐佐木琴子	zuo zuo mu qin zi	21

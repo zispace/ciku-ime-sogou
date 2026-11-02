@@ -1,0 +1,35 @@
+# 词库名称: 元气少女缘结神
+# 词库分类: 其它
+# 词库描述: 元气少女缘结神中的人物
+# 词条样例: 御影、猫田亚美、龙王宿傩、沼皇女、乙比古、鬼切
+# 解析词数: 28
+# 解析异常: 0
+
+鞍马	an ma	24
+岸尾大辅	an wei da fu	10
+巴卫	ba wei	27
+大久保	da jiu bao	5
+恶罗王	e luo wang	15
+冈本信彦	gang ben xin yan	12
+高桥广树	gao qiao guang shu	6
+鬼切	gui qie	18
+虎彻	hu che	19
+矶部	ji bu	16
+堀江由衣	ku jiang you yi	7
+浪川大辅	lang chuan da fu	8
+立花慎之介	li hua shen zhi jie	13
+龙王宿傩	long wang su nuo	22
+猫田亚美	mao tian ya mei	23
+青竹	qing zhu	17
+瑞希	rui xi	26
+三森铃子	san sen ling zi	14
+森嶋秀太	sen dao xiu tai	2
+市濑秀和	shi lai xiu he	3
+石田彰	shi tian zhang	11
+桃园奈奈生	tao yuan nai nai sheng	28
+新子夏代	xin zi xia dai	4
+乙比古	yi bi gu	20
+御影	yu ying	25
+沼皇女	zhao huang nv	21
+诹访部顺一	zou fang bu shun yi	1
+佐藤聪美	zuo teng cong mei	9

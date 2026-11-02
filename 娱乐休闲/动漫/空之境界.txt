@@ -1,0 +1,61 @@
+# 词库名称: 空之境界
+# 词库分类: 其它
+# 词库描述: 空之境界
+# 词条样例: 杀人考察前、伽蓝之洞、矛盾螺旋、两仪、苍崎橙子、苍崎
+# 解析词数: 54
+# 解析异常: 0
+
+阿鲁巴	a lu ba	30
+八卦	ba gua	7
+白纯里绪	bai chun li xu	18
+坂本真绫	ban ben zhen ling	43
+苍崎	cang qi	37
+苍崎橙子	cang qi cheng zi	38
+橙子	cheng zi	36
+凑启太	cou qi tai	13
+俯瞰风景	fu kan feng jing	48
+干也	gan ye	40
+黑桐	hei tong	41
+黑桐干也	hei tong gan ye	42
+黑桐鲜花	hei tong xian hua	35
+黄路美纱夜	huang lu mei sha ye	21
+荒耶	huang ye	32
+荒耶宗莲	huang ye zong lian	33
+橘佳织	ju jia zhi	12
+科尔奈利乌斯阿鲁巴	ke er nai li wu si a lu ba	31
+空之境界	kong zhi jing jie	54
+濑尾静音	lai wei jing yin	17
+两仪	liang yi	44
+两仪式	liang yi shi	45
+两仪未那	liang yi wei na	10
+铃村健一	ling cun jian yi	39
+矛盾螺旋	mao dun luo xuan	47
+魔术师	mo shu shi	5
+奈须	nai xu	9
+能登麻美子	neng deng ma mei zi	22
+浅上	qian shang	24
+浅上藤乃	qian shang teng nai	25
+伽蓝之洞	qie lan zhi dong	50
+秋隆	qiu long	15
+秋巳大辅	qiu si da fu	16
+杀人考察	sha ren kao cha	53
+杀人考察后	sha ren kao cha hou	51
+杀人考察前	sha ren kao cha qian	52
+杀人魔	sha ren mo	1
+藤乃	teng nai	23
+田中理惠	tian zhong li hui	26
+痛觉残留	tong jue can liu	49
+忘却录音	wang que lu yin	46
+未来福音	wei lai fu yin	2
+雾绘	wu hui	27
+巫条	wu tiao	28
+巫条雾绘	wu tiao wu hui	29
+无痛症	wu tong zheng	6
+鲜花	xian hua	34
+玄雾皋月	xuan wu gao yue	20
+学人	xue ren	14
+臙条巴	yan tiao ba	19
+叶山英雄	ye shan ying xiong	11
+月姬	yue ji	4
+炸弹魔	zha dan mo	3
+直死之魔眼	zhi si zhi mo yan	8

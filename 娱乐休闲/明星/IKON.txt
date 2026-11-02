@@ -1,0 +1,13 @@
+# 词库名称: ＩＫＯＮ
+# 词库分类: 明星
+# 词库描述: ＢＩＧＢＡＮＧ ＷＩＮＮＥＲ ＥＸＯ
+# 词条样例: 崔胜贤、宋闵浩、李胜勋、金知元、金韩彬
+# 解析词数: 6
+# 解析异常: 0
+
+崔胜贤	cui sheng xian	6
+金韩彬	jin han bin	4
+金知元	jin zhi yuan	1
+李胜勋	li sheng xun	3
+权志龙	quan zhi long	5
+宋闵浩	song min hao	2

@@ -1,0 +1,46 @@
+# 词库名称: 幸运四叶草
+# 词库分类: 其它
+# 词库描述: 幸运四叶草
+# 词条样例: 树多村健作、柿原澈也、东纯平、乃村健次、铃木琢磨
+# 解析词数: 39
+# 解析异常: 0
+
+朝见水辉	chao jian shui hui	38
+赤石修	chi shi xiu	37
+川津太彦	chuan jin tai yan	36
+大久保博子	da jiu bao bo zi	35
+东纯平	dong chun ping	34
+东雄平	dong xiong ping	33
+戸松遥	hu song yao	39
+铃木琢磨	ling mu zuo mo	32
+泷川茜	long chuan qian	1
+乃村健次	nai cun jian ci	31
+平田裕香	ping tian yu xiang	30
+千川北国民小学	qian chuan bei guo min xiao xue	29
+千田圭一郎	qian tian gui yi lang	28
+入野自由	ru ye zi you	27
+神田朱未	shen tian zhu wei	26
+圣泉女学园	sheng quan nv xue yuan	25
+柿原澈也	shi yuan che ye	24
+树多村光	shu duo cun guang	23
+树多村健作	shu duo cun jian zuo	22
+树多村君江	shu duo cun jun jiang	21
+水上恭子	shui shang gong zi	20
+四叶草	si ye cao	19
+四叶游戏	si ye you xi	18
+下屋则子	xia wu ze zi	17
+星秀学园	xing xiu xue yuan	16
+幸运四叶草	xing yun si ye cao	15
+野沢雅子	ye ze ya zi	14
+樱井孝宏	ying jing xiao hong	13
+园部好德	yuan bu hao de	12
+月岛红叶	yue dao hong ye	11
+月岛清次	yue dao qing ci	9
+月岛青叶	yue dao qing ye	10
+月岛若叶	yue dao ruo ye	8
+月岛洋子	yue dao yang zi	7
+月岛一叶	yue dao yi ye	6
+真殿光昭	zhen dian guang zhao	5
+志堂理沙	zhi tang li sha	4
+志堂英太郎	zhi tang ying tai lang	3
+中西大气	zhong xi da qi	2

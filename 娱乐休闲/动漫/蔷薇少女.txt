@@ -1,0 +1,50 @@
+# 词库名称: 蔷薇少女
+# 词库分类: 其它
+# 词库描述: 蔷薇少女词库哦
+# 词条样例: 水银灯、金丝雀、苍星石、真红、冥冥、拨弦
+# 解析词数: 43
+# 解析异常: 0
+
+爱丽丝	ai li si	6
+爱丽丝游戏	ai li si you xi	24
+安妮奥迪露	an ni ao di lu	11
+柏叶巴	bai ye ba	20
+拨弦	bo xian	29
+不转动樱田纯	bu zhuan dong ying tian chun	21
+苍星石	cang xing shi	40
+草笛美子	cao di mei zi	16
+雏莓	chu mei	38
+翠星石	cui xing shi	41
+店长	dian zhang	17
+父亲大人	fu qin da ren	1
+果铃	guo ling	25
+荷里耶	he li ye	26
+结菱二叶	jie ling er ye	12
+结菱一叶	jie ling yi ye	13
+金丝雀	jin si que	42
+拉普拉斯之魔	la pu la si zhi mo	15
+雷比卡	lei bi ka	27
+梅冈	mei gang	9
+媒介	mei jie	33
+梦之园丁	meng zhi yuan ding	31
+冥冥	ming ming	30
+鸟海皆人	niao hai jie ren	10
+皮箱	pi xiang	2
+齐藤	qi teng	18
+潜意识之海	qian yi shi zhi hai	4
+蔷薇戒指	qiang wei jie zhi	7
+蔷薇少女	qiang wei shao nv	8
+蔷薇圣母	qiang wei sheng mu	34
+蔷薇水晶	qiang wei shui jing	37
+蔷薇之尾	qiang wei zhi wei	32
+人工精灵	ren gong jing ling	3
+人偶	ren ou	23
+柿崎惠	shi qi hui	19
+水银灯	shui yin deng	43
+水之梦	shui zhi meng	28
+小道具	xiao dao ju	14
+雪华绮晶	xue hua qi jing	36
+樱田纪	ying tian ji	35
+真红	zhen hong	39
+之领域	zhi ling yu	5
+转动樱田纯	zhuan dong ying tian chun	22

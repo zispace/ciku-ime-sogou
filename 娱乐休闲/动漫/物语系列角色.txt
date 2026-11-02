@@ -1,0 +1,44 @@
+# 词库名称: 物语系列角色
+# 词库分类: 其它
+# 词库描述: 西尾维新作品
+# 词条样例: 战场原黑仪、千石抚子、阿良良木月火、卧烟伊豆湖、德拉曼兹路基、斧乃木余接
+# 解析词数: 37
+# 解析异常: 0
+
+阿良良木火怜	a liang liang mu huo lian	29
+阿良良木历	a liang liang mu li	37
+阿良良木月火	a liang liang mu yue huo	28
+艾比所特	ai bi suo te	22
+八九寺真宵	ba jiu si zhen xiao	32
+贝木泥舟	bei mu ni zhou	26
+德拉曼兹路基	de la man zi lu ji	21
+斧乃木余接	fu nai mu yu jie	19
+黑羽川	hei yu chuan	16
+花鸟楼花	hua niao lou hua	9
+姬丝秀忒雅赛劳拉莉昂刃下心	ji si xiu tei ya sai lao la li ang ren xia xin	35
+苛虎	ke hu	15
+蛞蝓豆腐	kuo yu dou fu	1
+蜡烛泽	la zhu ze	8
+迷牛	mi niu	5
+奇洛金卡达	qi luo jin ka da	20
+千石抚子	qian shi fu zi	30
+忍野咩咩	ren ye mie mie	27
+忍野忍	ren ye ren	36
+忍野扇	ren ye shan	18
+日伞	ri san	10
+瑞鸟	rui niao	7
+蛇切绳	she qie sheng	3
+神原骏河	shen yuan jun he	31
+手折正弦	shou zhe zheng xian	23
+死尸累生死郎	si shi lei sheng si lang	17
+围猎火蜂	wei lie huo feng	2
+卧烟伊豆湖	wo yan yi dou hu	24
+卧烟远江	wo yan yuan jiang	11
+朽绳	xiu sheng	13
+影缝余弦	ying feng yu xian	25
+羽川翼	yu chuan yi	33
+雨魔	yu mo	4
+战场原黑仪	zhan chang yuan hei yi	34
+障猫	zhang mao	14
+沼地蜡花	zhao di la hua	12
+重蟹	zhong xie	6

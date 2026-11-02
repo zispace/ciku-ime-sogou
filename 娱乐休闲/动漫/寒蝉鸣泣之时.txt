@@ -1,0 +1,45 @@
+# 词库名称: 寒蝉鸣泣之时
+# 词库分类: 其它
+# 词库描述: to爱寒蝉的所有亲~
+# 词条样例: 秋蝉鸣泣之时、古手梨花、梨花、园崎魅音、古手、古手羽入
+# 解析词数: 38
+# 解析异常: 0
+
+北条	bei tiao	6
+北条沙都子	bei tiao sha dou zi	8
+北条悟史	bei tiao wu shi	4
+雏见泽	chu jian ze	12
+高野	gao ye	18
+高野三四	gao ye san si	20
+古手	gu shou	23
+古手梨花	gu shou li hua	35
+古手樱花	gu shou ying hua	15
+古手羽入	gu shou yu ru	21
+圭一	gui yi	9
+鬼隐	gui yin	2
+寒蝉	han chan	36
+寒蝉鸣泣之时	han chan ming qi zhi shi	38
+蕾娜	lei na	27
+梨花	li hua	34
+礼奈	li nai	28
+龙宫	long gong	24
+龙宫蕾娜	long gong lei na	26
+龙宫礼奈	long gong li nai	29
+鹿骨市	lu gu shi	13
+绵流	mian liu	3
+奈落之花	nai luo zhi hua	1
+前原	qian yuan	10
+前原圭一	qian yuan gui yi	11
+秋蝉鸣泣之时	qiu chan ming qi zhi shi	37
+三四	san si	16
+沙都子	sha dou zi	7
+水利大坝	shui li da ba	31
+悟史	wu shi	5
+樱花	ying hua	14
+鹰野	ying ye	17
+鹰野三四	ying ye san si	19
+羽入	yu ru	22
+园崎	yuan qi	25
+园崎家	yuan qi jia	30
+园崎魅音	yuan qi mei yin	33
+园崎诗音	yuan qi shi yin	32

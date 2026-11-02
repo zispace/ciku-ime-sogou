@@ -1,0 +1,24 @@
+# 词库名称: 美妙旋律
+# 词库分类: 其它
+# 词库描述: 美妙旋律术语词库。不包括美妙天堂。
+# 词条样例: 三棱镜跳跃、棱镜跳跃、赤井眼镜姐、高峰美音、鲜果篮子、棱石商店
+# 解析词数: 17
+# 解析异常: 0
+
+赤井眼镜哥	chi jing yan jing ge	10
+赤井眼镜姐	chi jing yan jing jie	11
+春音爱良	chun yin ai liang	9
+多面才艺表演	duo mian cai yi biao yan	17
+高峰美音	gao feng mei yin	8
+棱镜表演	leng jing biao yan	16
+棱镜明星	leng jing ming xing	3
+棱镜世界	leng jing shi jie	12
+棱镜跳跃	leng jing tiao yue	14
+棱石	leng shi	7
+棱石包	leng shi bao	2
+棱石商店	leng shi shang dian	1
+美妙旋律	mei miao xuan lv	13
+三棱镜跳跃	san leng jing tiao yue	15
+未来之星	wei lai zhi xing	5
+鲜果篮子	xian guo lan zi	4
+星光时尚秀	xing guang shi shang xiu	6

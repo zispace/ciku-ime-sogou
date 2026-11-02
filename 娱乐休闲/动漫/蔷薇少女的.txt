@@ -1,0 +1,90 @@
+# 词库名称: 蔷薇少女的
+# 词库分类: 其它
+# 词库描述: 额。。。
+# 词条样例: 蔷薇少女梦见、蔷薇少女序章、樱田纯、金丝雀、翠星石、雏莓
+# 解析词数: 83
+# 解析异常: 0
+
+爱丽丝	ai li si	76
+白崎	bai qi	57
+柏叶巴	bai ye ba	64
+贝莉贝尔	bei li bei er	9
+贝铃	bei ling	6
+哔支卡	bi zhi ka	30
+拨弦	bo xian	31
+拨奏	bo zou	23
+苍星石	cang xing shi	70
+苍星组	cang xing zu	41
+草笛美子	cao di mei zi	58
+柴崎元治	chai qi yuan zhi	63
+雏莓	chu mei	68
+雏莓派	chu mei pai	43
+翠的梦境	cui de meng jing	26
+翠星石	cui xing shi	71
+父亲大人	fu qin da ren	48
+哥特萝莉	ge te luo li	47
+果铃	guo ling	7
+荷莉	he li	16
+荷里	he li	13
+荷莉耶	he li ye	17
+荷里野	he li ye	14
+红茶党	hong cha dang	42
+霍莉艾	huo li ai	12
+霍米耶	huo mi ye	11
+结菱二叶	jie ling er ye	61
+结菱一叶	jie ling yi ye	62
+金丝雀	jin si que	72
+崛江	jue jiang	15
+库库	ku ku	56
+库库侦探	ku ku zhen tan	1
+拉普拉斯之魔	la pu la si zhi mo	55
+蓝碧嘉	lan bi jia	21
+蓝皮卡	lan pi ka	18
+琅碧卡	lang bi ka	19
+雷必卡	lei bi ka	20
+雷比卡	lei bi ka	22
+领域	ling yu	54
+罗真	luo zhen	78
+莓大福	mei da fu	2
+媒介	mei jie	52
+莓铃	mei ling	8
+枚枚	mei mei	37
+渼渼	mei mei	33
+玫玫	mei mei	38
+美美	mei mei	39
+冥冥	ming ming	36
+皮奇卡诺	pi qi ka nuo	29
+皮箱	pi xiang	49
+契约	qi yue	75
+潜意识之海	qian yi shi zhi hai	50
+蔷薇戒指	qiang wei jie zhi	53
+蔷薇少女	qiang wei shao nv	83
+蔷薇少女梦见	qiang wei shao nv meng jian	81
+蔷薇少女序章	qiang wei shao nv xu zhang	80
+蔷薇圣母	qiang wei sheng mu	77
+蔷薇水晶	qiang wei shui jing	67
+蔷薇乙女	qiang wei yi nv	82
+人偶	ren ou	79
+沙贝尔	sha bei er	4
+莎比尔	sha bi er	5
+世界树	shi jie shu	51
+柿崎惠	shi qi hui	60
+水银党	shui yin dang	44
+水银灯	shui yin deng	73
+水之梦	shui zhi meng	25
+苏德绿姆	su de lv mu	28
+苏蒂姆	su di mu	24
+甜美洛丽塔	tian mei luo li ta	45
+甜蜜梦境	tian mi meng jing	27
+涂鸦	tu ya	3
+小惠	xiao hui	59
+小铃	xiao ling	10
+小美	xiao mei	32
+雪华绮晶	xue hua qi jing	66
+芽芽	ya ya	35
+樱田纯	ying tian chun	74
+樱田纪	ying tian ji	65
+优雅哥特贵族	you ya ge te gui zu	46
+真红	zhen hong	69
+真红女王	zhen hong nv wang	40
+主席	zhu xi	34

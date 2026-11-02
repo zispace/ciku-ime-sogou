@@ -1,0 +1,38 @@
+# 词库名称: 我们仍未知道那天所看见的花的名字
+# 词库分类: 其它
+# 词库描述: 人物名称，昵称。剧集名称。片头片尾曲名称
+# 词条样例: 久川铁道、本间芽衣子、安鸣、面码、本间聪志、超平和Busters
+# 解析词数: 31
+# 解析异常: 0
+
+安城鸣子	an cheng ming zi	29
+安鸣	an ming	23
+白色的系丝带的连衣裙	bai se de xi si dai de lian yi qun	10
+本间聪志	ben jian cong zhi	15
+本间学	ben jian xue	14
+本间芽衣子	ben jian ya yi zi	25
+本间伊伦	ben jian yi lun	16
+波波	bo bo	20
+超和平破坏者	chao he ping po huai zhe	13
+鹤见知利子	he jian zhi li zi	27
+鹤子	he zi	21
+久川铁道	jiu chuan tie dao	26
+蓝书签	lan shu qian	3
+面码	mian ma	18
+那朵花	na duo hua	1
+那朵在夏天绽放的花	na duo zai xia tian zhan fang de hua	4
+你给我的所有年后版	ni gei wo de suo you nian hou ban	2
+请忘记不要忘记	qing wang ji bu yao wang ji	9
+仁太	ren tai	24
+松雪集	song xue ji	28
+宿海笃	su hai du	17
+宿海仁太	su hai ren tai	30
+未闻花名	wei wen hua ming	31
+我不知道	wo bu zhi dao	7
+雪集	xue ji	22
+寻找芽间会议	xun zhao ya jian hui yi	11
+芽间	ya jian	19
+芽间和大家一起	ya jian he da jia yi qi	6
+烟火	yan huo	5
+勇者芽间	yong zhe ya jian	12
+真正的愿望	zhen zheng de yuan wang	8

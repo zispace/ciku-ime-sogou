@@ -1,0 +1,16 @@
+# 词库名称: 婧麒
+# 词库分类: 时尚品牌
+# 词库描述: 婧麒是一家孕妇装品牌。具有一定的知名度。
+# 词条样例: 婧麒防辐射服、婧麒防辐射孕妇装、婧麒官网、婧麒旗舰店、意大利婧麒
+# 解析词数: 9
+# 解析异常: 0
+
+婧麟	jing lin	2
+婧麒	jing qi	3
+婧麒防辐射服	jing qi fang fu she fu	9
+婧麒防辐射孕妇装	jing qi fang fu she yun fu zhuang	8
+婧麒官网	jing qi guan wang	7
+婧麒旗舰店	jing qi qi jian dian	6
+倩麟	qian lin	1
+意大利婧麒	yi da li jing qi	5
+意大利惊奇	yi da li jing qi	4

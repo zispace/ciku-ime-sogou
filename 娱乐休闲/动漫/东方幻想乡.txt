@@ -1,0 +1,13 @@
+# 词库名称: 东方幻想乡
+# 词库分类: 其它
+# 词库描述: 幻想乡系列
+# 词条样例: 幽幽子、蕾米莉亚、八云紫、芙兰朵露、八坂神奈子
+# 解析词数: 6
+# 解析异常: 0
+
+八坂神奈子	ba ban shen nai zi	4
+八云紫	ba yun zi	3
+芙兰朵露	fu lan duo lu	6
+魂魄妖梦	hun po yao meng	1
+蕾米莉亚	lei mi li ya	5
+幽幽子	you you zi	2

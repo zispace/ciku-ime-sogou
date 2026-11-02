@@ -1,0 +1,13 @@
+# 词库名称: 董伟
+# 词库分类: 数学
+# 词库描述: 董伟的个人词库
+# 词条样例: 海景路、何江莲、河南省鹤壁市淇滨区长江路大辛庄号、海口房产管理信息系统、海口市房产管理局、海口海迈科技有限公司
+# 解析词数: 6
+# 解析异常: 0
+
+海景路	hai jing lu	5
+海口房产管理信息系统	hai kou fang chan guan li xin xi xi tong	4
+海口海迈科技有限公司	hai kou hai mai ke ji you xian gong si	3
+海口内网	hai kou nei wang	2
+海口市房产管理局	hai kou shi fang chan guan li ju	1
+何江莲	he jiang lian	6

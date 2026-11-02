@@ -1,0 +1,77 @@
+# 词库名称: 动漫-GOSICK
+# 词库分类: 其它
+# 词库描述: 动漫-GOSICK
+# 词条样例: 艾薇儿、布莱恩、动画制作、互联网提供协调员、沢城
+# 解析词数: 70
+# 解析异常: 0
+
+艾薇儿	ai wei er	69
+编集	bian ji	68
+布莱德利	bu lai de li	45
+布莱恩	bu lai en	67
+布洛瓦	bu luo wa	44
+仓桥静男	cang qiao jing nan	43
+场景设定	chang jing she ding	66
+出版社	chu ban she	42
+川元和浩	chuan yuan he hao	41
+大川透	da chuan tou	39
+定松刚	ding song gang	38
+动画制作	dong hua zhi zuo	65
+冨冈隆司	fu gang long si	40
+富冈隆司	fu gang long si	37
+盖洛	gai luo	36
+冈田磨里	gang tian mo li	35
+钢之炼金术师	gang zhi lian jin shu shi	34
+根谷美智子	gen gu mei zhi zi	32
+古本真由子	gu ben zhen you zi	31
+古雷温	gu lei wen	64
+骨头社御用画师	gu tou she yu yong hua shi	30
+黑执事吸血鬼骑士	hei zhi shi xi xue gui qi shi	29
+互联网提供协调员	hu lian wang ti gong xie tiao yuan	63
+监督	jian du	62
+江口拓也	jiang kou tuo ye	28
+角川书店	jiao chuan shu dian	27
+角川文库	jiao chuan wen ku	26
+近藤由美子	jin teng you mei zi	25
+京田知己	jing tian zhi ji	24
+久城一弥	jiu cheng yi mi	60
+角色原案	jue se yuan an	61
+柯蒂丽亚	ke di li ya	59
+堀江由衣	ku jiang you yi	1
+类别	lei bie	23
+鹿野优以	lu ye you yi	22
+罗斯可	luo si ke	21
+美术监督	mei shu jian du	58
+木内秀信	mu nei xiu xin	20
+难波日登志	nan bo ri deng zhi	19
+人设	ren she	57
+日本哥伦比亚	ri ben ge lun bi ya	18
+赛西尔	sai xi er	17
+赛西尔教师	sai xi er jiao shi	56
+色彩设计	se cai she ji	55
+摄影监督	she ying jian du	54
+苏菲	su fei	53
+蘇菲	su fei	16
+推理	tui li	15
+维多莉加	wei duo li jia	14
+维多利加	wei duo li jia	13
+武田日向	wu tian ri xiang	12
+系列构成	xi lie gou cheng	52
+吸血姬美夕	xi xue ji mei xi	33
+岩沢	yan ze	11
+音响监督	yin xiang jian du	49
+音响效果	yin xiang xiao guo	48
+音乐	yin yue	51
+音乐制作	yin yue zhi zuo	50
+樱庭一树	ying ting yi shu	10
+悠木碧	you mu bi	9
+原口升	yuan kou sheng	8
+原作	yuan zuo	7
+沢城	ze cheng	70
+泽城美雪	ze cheng mei xue	6
+斋藤千和	zhai teng qian he	5
+制作	zhi zuo	47
+中川幸太郎	zhong chuan xing tai lang	4
+竹内志保	zhu nei zhi bao	3
+总作画监督	zong zuo hua jian du	46
+作者	zuo zhe	2

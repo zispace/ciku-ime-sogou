@@ -1,0 +1,14 @@
+# 词库名称: 误入修界
+# 词库分类: 电影电视
+# 词库描述: 小说用词
+# 词条样例: 秦如雪、崔童、安彤、九幽玉蝶、项易航
+# 解析词数: 7
+# 解析异常: 0
+
+安彤	an tong	2
+崔童	cui tong	4
+东方不理	dong fang bu li	3
+九幽玉蝶	jiu you yu die	5
+柳元艺	liu yuan yi	1
+秦如雪	qin ru xue	6
+项易航	xiang yi hang	7

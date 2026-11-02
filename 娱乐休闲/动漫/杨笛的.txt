@@ -1,0 +1,12 @@
+# 词库名称: 杨笛的~~
+# 词库分类: 其它
+# 词库描述: 新人，多多指教
+# 词条样例: 东京食尸鬼、防弹少年团、漫画斗罗大陆、漫画神印王座、漫画斗破苍穹
+# 解析词数: 5
+# 解析异常: 0
+
+东京食尸鬼	dong jing shi shi gui	5
+防弹少年团	fang dan shao nian tuan	4
+漫画斗罗大陆	man hua dou luo da lu	3
+漫画斗破苍穹	man hua dou po cang qiong	1
+漫画神印王座	man hua shen yin wang zuo	2

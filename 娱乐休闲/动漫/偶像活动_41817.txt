@@ -1,0 +1,19 @@
+# 词库名称: 偶像活动~
+# 词库分类: 其它
+# 词库描述: 动漫偶像活动的名词（人名等词语哟~）
+# 词条样例: 一之濑枫、雾矢葵、冴草纪伊、音城塞拉、星宫草莓
+# 解析词数: 12
+# 解析异常: 0
+
+北大路樱	bei da lu ying	7
+风沢空	feng ze kong	2
+冴草纪伊	hu cao ji yi	3
+姬里玛利亚	ji li ma li ya	1
+神崎美月	shen qi mei yue	5
+藤堂尤里加	teng tang you li jia	8
+雾矢葵	wu shi kui	11
+星宫草莓	xing gong cao mei	12
+一之濑枫	yi zhi lai feng	6
+音城塞拉	yin cheng sai la	4
+有栖川乙女	you qi chuan yi nv	9
+紫吹兰	zi chui lan	10

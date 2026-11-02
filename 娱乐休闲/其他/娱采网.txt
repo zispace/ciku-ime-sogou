@@ -1,0 +1,12 @@
+# 词库名称: 娱采网
+# 词库分类: 其它
+# 词库描述: 娱采网词库
+# 词条样例: 娱采网、娱采新闻网、娱采网新闻、娱乐新闻采访网、娱采网娱乐新闻
+# 解析词数: 5
+# 解析异常: 0
+
+娱采网	yu cai wang	5
+娱采网新闻	yu cai wang xin wen	3
+娱采网娱乐新闻	yu cai wang yu le xin wen	1
+娱采新闻网	yu cai xin wen wang	4
+娱乐新闻采访网	yu le xin wen cai fang wang	2

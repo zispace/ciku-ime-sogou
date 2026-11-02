@@ -1,0 +1,62 @@
+# 词库名称: 小马驹之友谊魔法
+# 词库分类: 其它
+# 词库描述: 小马大法好
+# 词条样例: 瑞瑞、诚实元素、魔法元素、善良元素、露娜公主、石灰姐
+# 解析词数: 55
+# 解析异常: 0
+
+杯糕	bei gao	18
+彩虹黛西	cai hong dai xi	33
+彩虹工厂	cai hong gong chang	27
+彩虹摇滚	cai hong yao gun	30
+诚实元素	cheng shi yuan su	48
+大妈脸又出来吓人	da ma lian you chu lai xia ren	12
+大师姐	da shi jie	2
+电锯小蝶	dian ju xiao die	23
+飞板露	fei ban lu	17
+黑暗六同人	hei an liu tong ren	21
+黑晶王	hei jing wang	8
+欢笑元素	huan xiao yuan su	45
+慷慨元素	kang kai yuan su	44
+莉莉瑞瑞	li li rui rui	22
+露娜公主	lu na gong zhu	41
+马国妹子	ma guo mei zi	31
+毛毛马	mao mao ma	6
+梦魇之月	meng yan zhi yue	5
+魔法元素	mo fa yuan su	47
+暮光剪剪	mu guang jian jian	24
+暮光闪闪	mu guang shan shan	51
+苹果杰克	ping guo jie ke	52
+萍卡美娜戴安派	ping ka mei na dai an pai	32
+萍琪派	ping qi pai	50
+去月亮	qu yue liang	19
+瑞瑞	rui rui	54
+塞雷斯迪亚公主	sai lei si di ya gong zhu	42
+塞壬三姐妹	sai ren san jie mei	4
+色公主	se gong zhu	28
+善良元素	shan liang yuan su	43
+烧闪卫	shao shan wei	1
+神秘博士	shen mi bo shi	38
+石灰姐	shi hui jie	37
+送去彩虹工厂	song qu cai hong gong chang	13
+甜贝尔	tian bei er	16
+玩家露娜	wan jia lu na	29
+我的小马驹	wo de xiao ma ju	10
+无序	wu xu	39
+小呆	xiao dai	36
+小蝶	xiao die	53
+小鸡露	xiao ji lu	14
+小露娜	xiao lu na	20
+小马大法好	xiao ma da fa hao	35
+小马驹之友谊魔法	xiao ma ju zhi you yi mo fa	11
+小马迷	xiao ma mi	34
+小萍花	xiao ping hua	15
+邪茧	xie jian	7
+谐律精华	xie lv jing hua	49
+友谊是魔法	you yi shi mo fa	9
+余晖烁烁	yu hui shuo shuo	3
+云宝黛西	yun bao dai xi	55
+韵律公主	yun lv gong zhu	40
+纸杯蛋糕	zhi bei dan gao	26
+忠诚元素	zhong cheng yuan su	46
+醉酒杰克	zui jiu jie ke	25

@@ -1,0 +1,12 @@
+# 词库名称: 刘亦彤
+# 词库分类: 明星
+# 词库描述: 刘亦彤 95年新晋女演员
+# 词条样例: 刘亦彤、模特刘亦彤、演员刘亦彤、刘亦彤女演员、魔鬼身材刘亦彤
+# 解析词数: 5
+# 解析异常: 0
+
+刘亦彤	liu yi tong	5
+刘亦彤女演员	liu yi tong nv yan yuan	2
+魔鬼身材刘亦彤	mo gui shen cai liu yi tong	1
+模特刘亦彤	mo te liu yi tong	4
+演员刘亦彤	yan yuan liu yi tong	3

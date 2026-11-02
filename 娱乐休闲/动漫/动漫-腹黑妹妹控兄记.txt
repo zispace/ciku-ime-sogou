@@ -1,0 +1,87 @@
+# 词库名称: 动漫-腹黑妹妹控兄记
+# 词库分类: 其它
+# 词库描述: 动漫-腹黑妹妹控兄记
+# 词条样例: 草野红壹、大原沙耶香、祐璃、单行本册数、出品时间
+# 解析词数: 80
+# 解析异常: 0
+
+白石凉子	bai shi liang zi	80
+菜香	cai xiang	78
+彩叶	cai ye	79
+草野红壱	cao ye hong yi	77
+草野红壹	cao ye hong yi	76
+出版社	chu ban she	75
+出品时间	chu pin shi jian	74
+大场小由里	da chang xiao you li	73
+大原沙耶香	da yuan sha ye xiang	72
+单行本册数	dan xing ben ce shu	70
+刀语	dao yu	69
+地区	di qu	68
+荻原秀树	di yuan xiu shu	4
+动画监督	dong hua jian du	67
+动画制作	dong hua zhi zuo	66
+丰永利行	feng yong li xing	65
+腹黑妹妹控兄记	fu hei mei mei kong xiong ji	64
+钢壳都市雷吉欧斯	gang ke du shi lei ji ou si	63
+高梨	gao li	62
+高梨菜菜香	gao li cai cai xiang	61
+高梨家	gao li jia	60
+高梨奈绪	gao li nai xu	59
+高梨修辅	gao li xiu fu	58
+高梨修司	gao li xiu si	57
+宫本丽	gong ben li	56
+轰八千代	hong ba qian dai	55
+荒浪和沙	huang lang he sha	54
+鶺鴒女神	ji ling nv shen	1
+加藤春华	jia teng chun hua	52
+监督	jian du	51
+交响情人梦	jiao xiang qing ren meng	50
+近藤茧佳	jin teng jian jia	48
+井上麻里奈	jing shang ma li nai	47
+角色设计	jue se she ji	49
+科学超电磁炮	ke xue chao dian ci pao	46
+肯普法	ken pu fa	45
+会计	kuai ji	53
+豊永利行	li yong li xing	5
+连载	lian zai	44
+绫崎飒	ling qi sa	3
+龙之峰帝人	long zhi feng di ren	43
+奈绪	nai xu	42
+楠原寻乃	nan yuan xun nai	2
+平山円瀬戸之花嫁	ping shan yuan lai hu zhi hua jia	41
+企画	qi hua	39
+其他译名	qi ta yi ming	40
+染谷真子	ran gu zhen zi	38
+染红的街道	ran hong de jie dao	37
+日本	ri ben	36
+入江正一	ru jiang zheng yi	35
+森山敦	sen shan dun	34
+山根义隆	shan gen yi long	33
+守护猫娘绯鞠	shou hu mao niang fei ju	32
+双叶社	shuang ye she	31
+孙蕊	sun rui	30
+泰瑞丝缇娜	tai rui si ti na	29
+土浦	tu pu	28
+土浦彩叶	tu pu cai ye	27
+外文名	wai wen ming	26
+无头骑士异闻录	wu tou qi shi yi wen lu	25
+喜多村英梨	xi duo cun ying li	24
+系列构成	xi lie gou cheng	23
+虾名恭范	xia ming gong fan	22
+小春	xiao chun	21
+修辅	xiu fu	20
+修司	xiu si	19
+旋风管家	xuan feng guan jia	18
+学园默示录	xue yuan mo shi lu	17
+音响监督	yin xiang jian du	15
+音楽制作	yin yue zhi zuo	16
+祐璃	you li	71
+由依	you yi	14
+袁术	yuan shu	12
+元永庆太郎	yuan yong qing tai lang	13
+原作	yuan zuo	11
+月海	yue hai	10
+中村绘里子	zhong cun hui li zi	9
+中文名	zhong wen ming	8
+主要配音	zhu yao pei yin	7
+作者	zuo zhe	6

@@ -1,0 +1,42 @@
+# 词库名称: 丹特丽安的书架
+# 词库分类: 其它
+# 词库描述: 丹特丽安的书架
+# 词条样例: 赎罪之书、拉斐尔的书架、连理之书、丹特丽安的书架、博士
+# 解析词数: 35
+# 解析异常: 0
+
+博士	bo shi	29
+雏形之书	chu xing zhi shu	22
+催眠之书	cui mian zhi shu	16
+妲丽安	da li an	33
+丹特丽安的书架	dan te li an de shu jia	35
+等价之书	deng jia zhi shu	20
+独裁者之书	du cai zhe zhi shu	21
+读姬	du ji	31
+焚书官	fen shu guan	32
+幻稿	huan gao	23
+换魂之书	huan hun zhi shu	25
+幻书	huan shu	28
+黄昏之书	huang hun zhi shu	4
+火蜥蜴的刻印之书	huo xi yi de ke yin zhi shu	27
+间隙之书	jian xi zhi shu	10
+柩之书	jiu zhi shu	9
+拉斐尔的书架	la fei er de shu jia	30
+乐园之书	le yuan zhi shu	7
+连接之书	lian jie zhi shu	11
+连理之书	lian li zhi shu	24
+龙树玉稿	long shu yu gao	26
+燃烧的黄金珠全集	ran shao de huang jin zhu quan ji	15
+人化之书	ren hua zhi shu	8
+睿智之书	rui zhi zhi shu	6
+赎罪之书	shu zui zhi shu	17
+胎儿之书	tai er zhi shu	18
+天寿之书	tian shou zhi shu	2
+忘却之书	wang que zhi shu	19
+王之书	wang zhi shu	5
+香神经疏	xiang shen jing shu	12
+修安东尼迪斯瓦德	xiu an dong ni di si wa de	34
+血统之书	xue tong zhi shu	3
+殷王神鉴	yin wang shen jian	13
+至高调理冥想书	zhi gao tiao li ming xiang shu	1
+智者的石板	zhi zhe de shi ban	14

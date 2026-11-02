@@ -1,0 +1,22 @@
+# 词库名称: 未闻花名/那朵花/我们仍未知道那天所见花的名字
+# 词库分类: 其它
+# 词库描述: 不全敬请补充
+# 词条样例: 本间芽衣子、面码、面麻、仁太、安城鸣子、女装男
+# 解析词数: 15
+# 解析异常: 0
+
+安城鸣子	an cheng ming zi	10
+本间	ben jian	6
+本间芽衣子	ben jian ya yi zi	15
+波波	bo bo	7
+花名未闻	hua ming wei wen	3
+面码	mian ma	14
+面麻	mian ma	13
+那朵花	na duo hua	5
+女装男	nv zhuang nan	1
+仁太	ren tai	12
+仁碳	ren tan	11
+未闻花名	wei wen hua ming	4
+我们仍未知道那天所见花的名字	wo men reng wei zhi dao na tian suo jian hua de ming zi	2
+雪集	xue ji	8
+知利子	zhi li zi	9

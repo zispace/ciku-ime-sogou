@@ -1,0 +1,14 @@
+# 词库名称: 鬼灭
+# 词库分类: 其他
+# 词库描述: 鬼灭之刃同人小说人名小说创造需要
+# 词条样例: 小芭內、炼狱杏寿郎、杏寿郎、嘴平伊之助、伊之助
+# 解析词数: 7
+# 解析异常: 0
+
+炼狱杏寿郎	lian yu xing shou lang	4
+善逸	shan yi	6
+我妻善逸	wo qi shan yi	7
+小芭內	xiao ba nei	5
+杏寿郎	xing shou lang	3
+伊之助	yi zhi zhu	1
+嘴平伊之助	zui ping yi zhi zhu	2

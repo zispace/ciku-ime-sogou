@@ -1,0 +1,60 @@
+# 词库名称: 花样明星（星梦天使/偶像宣言）
+# 词库分类: 其它
+# 词库描述: 星梦天使 偶像宣言 花样明星 请多支持哈~
+# 词条样例: 月岛星璃、水瓶座、巨蟹座、风真宙人、奈仔
+# 解析词数: 53
+# 解析异常: 0
+
+白羊座	bai yang zuo	29
+村西社长	cun xi she zhang	18
+蒂娜加兰	di na jia lan	3
+鲷鱼烧	diao yu shao	28
+东山社长	dong shan she zhang	14
+风真宙人	feng zhen zhou ren	38
+观月光	guan yue guang	36
+黑木旭	hei mu xu	7
+花咲子红	hua xiao zi hong	32
+花样明星	hua yang ming xing	48
+久住小春	jiu zhu xiao chun	1
+巨蟹座	ju xie zuo	43
+可丽饼	ke li bing	23
+露娜小姐	lu na xiao jie	6
+麻央	ma yang	9
+美央	mei yang	8
+摩羯座	mo jie zuo	39
+奈雅	nai ya	24
+奈夜	nai ye	25
+奈仔	nai zai	42
+南茜	nan qian	13
+尼克	ni ke	33
+偶像革命	ou xiang ge ming	51
+偶像宣言	ou xiang xuan yan	52
+日渡星司	ri du xing si	40
+闪亮革命	shan liang ge ming	49
+闪闪亮亮	shan shan liang liang	2
+双鱼座	shuang yu zuo	31
+双子座	shuang zi zuo	37
+水瓶座	shui ping zuo	35
+速水雾也	su shui wu ye	16
+藤堂吹雪	teng tang chui xue	12
+天川泉	tian chuan quan	17
+雾泽葵	wu ze kui	30
+希良梨的革命	xi liang li de ge ming	50
+小仓惠理菜	xiao cang hui li cai	19
+小风	xiao feng	21
+小呼	xiao hu	22
+小麻吕	xiao ma lv	15
+小妙	xiao miao	26
+小奈	xiao nai	41
+小洋	xiao yang	27
+星梦天使	xing meng tian shi	53
+雪野乃绘疏	xue ye nai hui shu	34
+雨宫岚	yu gong lan	10
+月岛丽	yue dao li	5
+月岛乌拉拉	yue dao wu la la	4
+月岛希良梨	yue dao xi liang li	46
+月岛星昂	yue dao xing ang	11
+月岛星璃	yue dao xing li	45
+月岛星琉	yue dao xing liu	47
+月日	yue ri	44
+云井霞	yun jing xia	20

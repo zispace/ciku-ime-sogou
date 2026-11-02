@@ -1,0 +1,32 @@
+# 词库名称: 侠岚人物
+# 词库分类: 其它
+# 词库描述: 动漫主题《侠岚》，有人物、殿名、零，欢迎使用。
+# 词条样例: 弋痕夕、归海、露露、乐羊、辰月
+# 解析词数: 25
+# 解析异常: 0
+
+碧婷	bi ting	20
+辰月	chen yue	25
+迟天殿	chi tian dian	9
+归海	gui hai	19
+假叶	jia ye	5
+钧天殿	jun tian dian	6
+乐羊	le yang	11
+露露	lu lu	16
+七魄	qi po	3
+千钧	qian jun	23
+扰龙	rao long	18
+三魂	san hun	2
+山鬼谣	shan gui yao	14
+石坐	shi zuo	12
+万零之王	wan ling zhi wang	1
+五败	wu bai	4
+巫马	wu ma	13
+玄天殿	xuan tian dian	8
+弋痕夕	yi hen xi	22
+游不动	you bu dong	21
+幽天殿	you tian dian	7
+云丹	yun dan	17
+辗迟	zhan chi	24
+阵殿使	zhen dian shi	10
+钟黎	zhong li	15

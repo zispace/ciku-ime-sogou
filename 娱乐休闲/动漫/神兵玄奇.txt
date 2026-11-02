@@ -1,0 +1,34 @@
+# 词库名称: 神兵玄奇
+# 词库分类: 其它
+# 词库描述: 港漫黄玉郎《神兵玄奇》
+# 词条样例: 袁家宝、南宫问天、南宫铁心、问天、玄天邪帝、执念障
+# 解析词数: 27
+# 解析异常: 0
+
+冰雹	bing bao	7
+帝恨	di hen	14
+东方铁心	dong fang tie xin	2
+风暴	feng bao	6
+虎魄刀	hu po dao	12
+黄玉郎	huang yu lang	26
+火凤凰	huo feng huang	22
+烈火	lie huo	5
+灭地	mie di	4
+南宫铁心	nan gong tie xin	20
+南宫问天	nan gong wen tian	21
+破海	po hai	9
+山崩	shan beng	8
+神兵玄奇	shen bing xuan qi	27
+十全魔兵	shi quan mo bing	11
+吞天	tun tian	3
+吞天灭地七大限	tun tian mie di qi da xian	10
+问菜	wen cai	18
+问天	wen tian	19
+温伟强	wen wei qiang	24
+西门秀树	xi men xiu shu	1
+玄天邪帝	xuan tian xie di	17
+燕王	yan wang	16
+玉皇朝	yu huang chao	25
+袁家宝	yuan jia bao	23
+执念障	zhi nian zhang	13
+卓不凡	zhuo bu fan	15

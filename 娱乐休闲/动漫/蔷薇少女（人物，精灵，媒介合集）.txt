@@ -1,0 +1,32 @@
+# 词库名称: 蔷薇少女（人物，精灵，媒介合集）
+# 词库分类: 其它
+# 词库描述: 所有人物名称，精灵名称，媒介
+# 词条样例: 金丝雀、苍星石、雏莓、冥冥、拨弦、莎比尔
+# 解析词数: 25
+# 解析异常: 0
+
+柏叶巴	bai ye ba	6
+拨弦	bo xian	16
+苍星石	cang xing shi	22
+雏莓	chu mei	20
+翠星石	cui xing shi	23
+荷莉耶	he li ye	13
+金丝雀	jin si que	24
+拉普拉斯之魔	la pu la si zhi mo	1
+琅碧卡	lang bi ka	14
+罗真	luo zhen	3
+莓铃	mei ling	12
+冥冥	ming ming	17
+蔷薇	qiang wei	10
+蔷薇圣母	qiang wei sheng mu	9
+蔷薇水晶	qiang wei shui jing	18
+莎比尔	sha bi er	11
+柿崎惠	shi qi hui	5
+水银灯	shui yin deng	25
+水之梦	shui zhi meng	15
+小美	xiao mei	4
+雪华绮晶	xue hua qi jing	19
+樱田纯	ying tian chun	8
+樱田纪	ying tian ji	7
+真红	zhen hong	21
+侦探库库	zhen tan ku ku	2

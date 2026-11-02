@@ -1,0 +1,23 @@
+# 词库名称: 梦色糕点师词库
+# 词库分类: 其它
+# 词库描述: 哦哦，梦色的糕点师
+# 词条样例: 沙龙玛丽、安利留斯卡、香草、咖啡、薄荷
+# 解析词数: 16
+# 解析异常: 0
+
+安利留斯卡	an li liu si ka	9
+安堂千乃介	an tang qian nai jie	15
+薄荷	bo he	3
+花房五月	hua fang wu yue	14
+坚野真	jian ye zhen	13
+咖啡	ka fei	7
+奶糖	nai tang	6
+巧克力	qiao ke li	5
+沙龙玛丽	sha long ma li	1
+山岸柠檬	shan an ning meng	10
+桃子	tao zi	2
+天王寺麻里	tian wang si ma li	11
+天野草莓	tian ye cao mei	16
+香草	xiang cao	8
+小城美夜	xiao cheng mei ye	12
+玉米	yu mi	4

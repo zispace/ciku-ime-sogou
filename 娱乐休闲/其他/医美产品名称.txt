@@ -1,0 +1,31 @@
+# 词库名称: 医美产品名称
+# 词库分类: 其它
+# 词库描述: 医美产品名称大全
+# 词条样例: 乔雅登雅致支ml、乔雅登盈致支ml、塑妍萃mg、普丽妍T白色mg、悦雅颜珍珠mg、回颜臻mg
+# 解析词数: 24
+# 解析异常: 0
+
+爱芙美胶原面膜盒	ai fu mei jiao yuan mian mo he	7
+安得健注射胶原酶单位支	an de jian zhu she jiao yuan mei dan wei zhi	10
+安益生胶原酶单位	an yi sheng jiao yuan mei dan wei	11
+贝丽菲尔	bei li fei er	22
+迪玛丝缇牛奶酸一盒	di ma si ti niu nai suan yi he	14
+弗缦	fu man	24
+韩夫麻贴片盒	han fu ma tie pian he	5
+捷隆玻璃酸酶单位瓶盒	jie long bo li suan mei dan wei ping he	9
+珂珂妃儿牛奶酸	ke ke fei er niu nai suan	13
+米诺瓦蛋白线大线根	mi nuo wa dan bai xian da xian gen	4
+米诺瓦蛋白线小线根	mi nuo wa dan bai xian xiao xian gen	3
+欧迪玛丝缇牛奶酸一盒	ou di ma si ti niu nai suan yi he	1
+普立蒙根包	pu li meng gen bao	2
+千容美溶解酶单位	qian rong mei rong jie mei dan wei	8
+芮元	rui yuan	23
+术唯可水光针械三	shu wei ke shui guang zhen xie san	12
+杏枝山祛斑妆字	xing zhi shan qu ban zhuang zi	18
+伊肤泉驻颜精华组	yi fu quan zhu yan jing hua zu	15
+易可美瓷肌瓶瓶	yi ke mei ci ji ping ping	19
+易可美新肌瓶瓶	yi ke mei xin ji ping ping	20
+医妍雅械二面膜盒	yi yan ya xie er mian mo he	6
+悦白三型胶原冻干源码瓶一盒	yue bai san xing jiao yuan dong gan yuan ma ping yi he	17
+悦白十七型胶原冻干源码瓶一盒	yue bai shi qi xing jiao yuan dong gan yuan ma ping yi he	16
+悦龄塑雅悦支	yue ling su ya yue zhi	21

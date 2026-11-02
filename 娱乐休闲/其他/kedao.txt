@@ -1,0 +1,11 @@
+# 词库名称: kedao
+# 词库分类: 其它
+# 词库描述: kedao
+# 词条样例: 客道、南讯软件、客道精灵、客道小精灵、客道K
+# 解析词数: 4
+# 解析异常: 0
+
+客道	ke dao	4
+客道精灵	ke dao jing ling	2
+客道小精灵	ke dao xiao jing ling	1
+南讯软件	nan xun ruan jian	3

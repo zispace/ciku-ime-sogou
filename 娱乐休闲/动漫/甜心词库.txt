@@ -1,0 +1,12 @@
+# 词库名称: 甜心词库
+# 词库分类: 其它
+# 词库描述: 我叫意兜兜♀甜心，我有一个甜心词库！
+# 词条样例: 欢迎来到甜心词库、我为你推荐许多动画、你期待吗、那你就往下看吧、祝你愉快
+# 解析词数: 5
+# 解析异常: 0
+
+欢迎来到甜心词库	huan ying lai dao tian xin ci ku	5
+那你就往下看吧	na ni jiu wang xia kan ba	2
+你期待吗	ni qi dai ma	3
+我为你推荐许多动画	wo wei ni tui jian xu duo dong hua	4
+祝你愉快	zhu ni yu kuai	1

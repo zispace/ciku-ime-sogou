@@ -1,0 +1,21 @@
+# 词库名称: 偶像活动
+# 词库分类: 其它
+# 词库描述: 偶像活动
+# 词条样例: 星宫濑治、有栖川乙女、雾矢葵、星宫草莓、姬里玛利亚
+# 解析词数: 14
+# 解析异常: 0
+
+北大路樱	bei da lu ying	11
+风沢空	feng ze kong	4
+冴草纪伊	hu cao ji yi	5
+姬里玛利亚	ji li ma li ya	3
+神谷紫菀	shen gu zi wan	2
+神崎美月	shen qi mei yue	8
+藤堂尤里卡	teng tang you li ka	9
+雾矢葵	wu shi kui	13
+星宫草莓	xing gong cao mei	14
+星宫濑治	xing gong lai zhi	1
+一之濑枫	yi zhi lai feng	10
+音城赛拉	yin cheng sai la	6
+有栖川乙女	you qi chuan yi nv	7
+紫吹兰	zi chui lan	12

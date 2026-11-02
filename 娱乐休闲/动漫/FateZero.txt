@@ -1,0 +1,24 @@
+# 词库名称: Fate/Zero
+# 词库分类: 其它
+# 词库描述: Fate/Zero的词条，欢迎大家来补充！
+# 词条样例: 远坂时臣、远坂凛、卫宫切嗣、伊斯坎达尔、言峰绮礼、兰斯洛特
+# 解析词数: 17
+# 解析异常: 0
+
+阿尔托莉雅	a er tuo li ya	14
+迪木卢多奥迪那	di mu lu duo ao di na	5
+恩奇都	en qi dou	4
+哈桑萨巴克	ha sang sa ba ke	6
+吉尔加美什	ji er jia mei shen	17
+吉尔斯德莱斯	ji er si de lai si	3
+间桐雁夜	jian tong yan ye	8
+间桐樱	jian tong ying	7
+肯尼斯艾尔梅洛伊	ken ni si ai er mei luo yi	2
+兰斯洛特	lan si luo te	9
+韦伯维尔维特	wei bo wei er wei te	11
+卫宫切嗣	wei gong qie si	13
+言峰绮礼	yan feng qi li	10
+伊斯坎达尔	yi si kan da er	12
+雨生龙之介	yu sheng long zhi jie	1
+远坂凛	yuan ban lin	15
+远坂时臣	yuan ban shi chen	16

@@ -1,0 +1,35 @@
+# 词库名称: 东京暗鸦、野良神
+# 词库分类: 其它
+# 词库描述: 主要是一些动漫的名称和动漫里的人物
+# 词条样例: 大连寺铃鹿、蜘蛛丸、相马多轨子、百枝天马、花泽香菜、安元洋贵
+# 解析词数: 28
+# 解析异常: 0
+
+阿刀冬儿	a dao dong er	25
+安元洋贵	an yuan yang gui	13
+百枝天马	bai zhi tian ma	18
+北斗	bei dou	17
+仓桥京子	cang qiao jing zi	23
+大黑	da hei	3
+大连寺铃鹿	da lian si ling lu	24
+大友阵	da you zhen	22
+东京暗鸦	dong jing an ya	28
+花泽香菜	hua ze xiang cai	15
+木村良平	mu cun liang ping	14
+毘沙门	pi sha men	1
+石川界人	shi chuan jie ren	16
+土御门春虎	tu yu men chun hu	27
+土御门夏目	tu yu men xia mu	26
+喜多村英梨	xi duo cun ying li	11
+相马多轨子	xiang ma duo gui zi	19
+小福	xiao fu	4
+雪音	xue yin	6
+夜叉丸	ye cha wan	20
+夜斗	ye dou	8
+野良	ye liang	5
+野良神	ye liang shen	9
+壹岐日和	yi qi ri he	7
+游佐浩二	you zuo hao er	10
+兆麻	zhao ma	2
+蜘蛛丸	zhi zhu wan	21
+佐仓绫音	zuo cang ling yin	12

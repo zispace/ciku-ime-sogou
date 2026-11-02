@@ -1,0 +1,27 @@
+# 词库名称: ToHeart2
+# 词库分类: 其它
+# 词库描述: 动漫
+# 词条样例: 副班长、姬百合珊瑚、久寿川学姐、露西、玛丽娅、向坂环
+# 解析词数: 20
+# 解析异常: 0
+
+菜菜子	cai cai zi	20
+草壁优季	cao bi you ji	1
+长濑	chang lai	19
+副班长	fu ban zhang	18
+哈露哈露	ha lu ha lu	17
+环姐	huan jie	16
+姬百合	ji bai he	15
+姬百合珊瑚	ji bai he shan hu	14
+久寿川学姐	jiu shou chuan xue jie	13
+琉璃	liu li	12
+露西	lu xi	11
+玛丽娅	ma li ya	10
+美露法	mei lu fa	9
+千千	qian qian	8
+珊瑚	shan hu	7
+十波由真	shi bo you zhen	6
+向坂环	xiang ban huan	5
+小满	xiao man	4
+小牧郁乃	xiao mu yu nai	3
+雄二	xiong er	2

@@ -1,0 +1,15 @@
+# 词库名称: 冰糖炖雪梨CP
+# 词库分类: 电影电视
+# 词库描述: 冰糖炖雪梨tswl香蜜团队打造，又甜又燃，张新成吴倩一脸绝配，本哥太苏，疯狂安利啊啊啊
+# 词条样例: 黎语冰棠雪、夏梦欢廖振宇、胖子老叶、周染边澄、金教练马经理、大蒋张阅微
+# 解析词数: 8
+# 解析异常: 0
+
+褚教练徐教练	chu jiao lian xu jiao lian	4
+大蒋张阅微	da jiang zhang yue wei	2
+金教练马经理	jin jiao lian ma jing li	3
+黎语冰棠雪	li yu bing tang xue	8
+胖子老叶	pang zi lao ye	6
+夏梦欢廖振宇	xia meng huan liao zhen yu	7
+喻言单身咩	yu yan dan shen mie	1
+周染边澄	zhou ran bian cheng	5

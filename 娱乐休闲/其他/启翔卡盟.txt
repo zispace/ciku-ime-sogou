@@ -1,0 +1,12 @@
+# 词库名称: 启翔卡盟
+# 词库分类: 其它
+# 词库描述: 公司名字 工作室名字 希望审核通过 谢谢
+# 词条样例: 启翔卡盟、启翔网络、启翔、张启翔、启翔网络科技
+# 解析词数: 5
+# 解析异常: 0
+
+启翔	qi xiang	3
+启翔卡盟	qi xiang ka meng	5
+启翔网络	qi xiang wang luo	4
+启翔网络科技	qi xiang wang luo ke ji	1
+张启翔	zhang qi xiang	2

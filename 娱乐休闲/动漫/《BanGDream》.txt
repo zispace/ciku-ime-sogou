@@ -1,0 +1,75 @@
+# 词库名称: 《BanG Dream!》
+# 词库分类: 新番
+# 词库描述: 少女乐队企划《BanG Dream!》中的常用词 包含mygo和mujica
+# 词条样例: 高松灯、长崎素世、丰川祥子、三角初华、爱音、椎名
+# 解析词数: 68
+# 解析异常: 0
+
+爱音	ai yin	58
+八潮瑠唯	ba chao liu wei	16
+八幡海铃	ba fan hai ling	55
+白金燐子	bai jin lin zi	33
+白鹭千圣	bai lu qian sheng	18
+邦邦	bang bang	45
+邦高祖	bang gao zu	44
+北泽育美	bei ze yu mei	30
+冰川纱夜	bing chuan sha ye	36
+仓田真白	cang tian zhen bai	22
+长崎素世	chang qi su shi	67
+纯田真奈	chun tian zhen nai	50
+从来没有觉得开心过	cong lai mei you jue de kai xin guo	8
+凑友希那	cou you xi na	37
+都筑诗船	dou zhu shi chuan	43
+二叶筑紫	er ye zhu zi	19
+飞鸟山	fei niao shan	5
+飞鸟山公园	fei niao shan gong yuan	4
+丰川祥子	feng chuan xiang zi	66
+高松灯	gao song deng	68
+广町七深	guang ding qi shen	20
+海铃	hai ling	54
+和奏瑞依	he zou rui yi	12
+户山香澄	hu shan xiang cheng	42
+花咲川	hua xiao chuan	3
+花园妙	hua yuan miao	41
+黄瓜睦	huang gua mu	10
+今井莉莎	jin jing li sha	35
+鸠谷米歇尔	jiu gu mi xie er	15
+濑田薰	lai tian xun	31
+蓝色章鱼	lan se zhang yu	9
+乐奈	le nai	56
+立希	li xi	51
+灵感菇	ling gan gu	11
+美竹兰	mei zhu lan	25
+米歇尔	mi xie er	28
+喵梦	miao meng	65
+喵梦亲	miao meng qin	64
+牛込里美	niu yu li mei	40
+偶捏该	ou nie gai	7
+千早爱音	qian zao ai yin	59
+青叶摩卡	qing ye mo ka	24
+若麦	ruo mai	47
+若叶睦	ruo ye mu	63
+三角初华	san jiao chu hua	62
+三角初音	san jiao chu yin	61
+山吹沙绫	shan chui sha ling	39
+上原绯玛丽	shang yuan fei ma li	23
+市谷有咲	shi gu you xiao	38
+松原花音	song yuan hua yin	29
+甜甜圈女士	tian tian quan nv shi	49
+桐谷透子	tong gu tou zi	21
+偷摸零	tou mo ling	60
+哇达西	wa da xi	6
+丸山彩	wan shan cai	27
+弦卷心	xian juan xin	32
+要乐奈	yao le nai	57
+祐天寺	you tian si	46
+祐天寺若麦	you tian si ruo mai	48
+羽丘	yu qiu	1
+羽丘麻美	yu qiu ma mei	26
+宇田川亚子	yu tian chuan ya zi	34
+月之森	yue zhi sen	2
+朝日六花	zhao ri liu hua	14
+椎名	zhui ming	52
+椎名立希	zhui ming li xi	53
+佐仓杏子	zuo cang xing zi	17
+佐藤益木	zuo teng yi mu	13

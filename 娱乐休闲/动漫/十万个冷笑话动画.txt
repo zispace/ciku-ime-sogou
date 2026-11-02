@@ -1,0 +1,13 @@
+# 词库名称: 十万个冷笑话动画
+# 词库描述: 十冷的词库
+# 词条样例: 百分百被空手接白刃、福禄小金刚、转笔战士、女王大人、狗狗侠
+# 解析词数: 7
+# 解析异常: 0
+
+百分百被空手接白刃	bai fen bai bei kong shou jie bai ren	5
+大便超人	da bian chao ren	4
+福禄小金刚	fu lu xiao jin gang	6
+狗狗侠	gou gou xia	3
+女王大人	nv wang da ren	7
+十冷	shi leng	1
+转笔战士	zhuan bi zhan shi	2

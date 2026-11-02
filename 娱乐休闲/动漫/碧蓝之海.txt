@@ -1,0 +1,97 @@
+# 词库名称: 碧蓝之海
+# 词库分类: 新番
+# 词库描述: 碧蓝之海专用词库
+# 词条样例: 小栞、今村耕平、耕平、奈奈华、吉原爱菜
+# 解析词数: 90
+# 解析异常: 0
+
+阿梓	a zi	70
+爱菜	ai cai	74
+安西前辈	an xi qian bei	11
+白川教授	bai chuan jiao shou	7
+北原	bei yuan	89
+北原栞	bei yuan kan	87
+北原伊织	bei yuan yi zhi	90
+碧蓝之海	bi lan zhi hai	59
+滨冈梓	bin gang zi	72
+菜摘	cai zhai	14
+川奈	chuan nai	55
+大桥理慧	da qiao li hui	30
+大人	da ren	62
+登志夫	deng zhi fu	76
+东学长	dong xue zhang	8
+毒岛	du dao	28
+毒岛大人	du dao da ren	27
+毒岛樱子	du dao ying zi	26
+饭田加奈子	fan tian jia nai zi	20
+饭田摩耶	fan tian mo ye	42
+干式潜水服	gan shi qian shui fu	57
+耕平	geng ping	83
+宫古岛	gong gu dao	6
+工藤	gong teng	21
+工藤会长	gong teng hui zhang	22
+工学部	gong xue bu	5
+古手川	gu shou chuan	81
+古手川登志夫	gu shou chuan deng zhi fu	77
+古手川奈奈华	gu shou chuan nai nai hua	79
+古手川千纱	gu shou chuan qian sha	82
+瀚海	han hai	46
+航路酒吧	hang lu jiu ba	12
+横手前辈	heng shou qian bei	10
+横手武雄	heng shou wu xiong	9
+惠子	hui zi	15
+吉原爱菜	ji yuan ai cai	75
+加奈子	jia nai zi	19
+今村	jin cun	84
+今村耕平	jin cun geng ping	85
+绝缘破坏性实验	jue yuan po huai xing shi yan	3
+可燃水	ke ran shui	31
+理慧	li hui	29
+铃木惠子	ling mu hui zi	16
+摩耶	mo ye	63
+奈奈华	nai nai hua	78
+浓妆怪	nong zhuang guai	45
+千纱	qian sha	80
+潜水社	qian shui she	58
+青海女子大学	qing hai nv zi da xue	40
+清子	qing zi	17
+人渣群	ren zha qun	1
+山本	shan ben	50
+山本真一郎	shan ben zhen yi lang	39
+神尾清子	shen wei qing zi	18
+生命之水	sheng ming zhi shui	61
+湿式潜水服	shi shi qian shui fu	56
+时田	shi tian	69
+时田前辈	shi tian qian bei	67
+时田信治	shi tian xin zhi	43
+时田学长	shi tian xue zhang	65
+寿龙次郎	shou long ci lang	44
+寿前辈	shou qian bei	66
+寿学长	shou xue zhang	68
+水树夏夜	shui shu xia ye	64
+斯皮亚图斯	si pi ya tu si	41
+藤原	teng yuan	47
+藤原健太	teng yuan jian tai	36
+万年准教授	wan nian zhun jiao shou	35
+乌龙茶	wu long cha	60
+夏比冲击	xia bi chong ji	4
+小栞	xiao kan	86
+野岛	ye dao	49
+野岛元	ye dao yuan	38
+伊豆	yi dou	54
+伊豆春祭	yi dou chun ji	52
+伊豆大学	yi dou da xue	53
+伊豆秋祭	yi dou qiu ji	51
+乙矢	yi shi	23
+乙矢尚海	yi shi shang hai	24
+伊织	yi zhi	88
+樱子	ying zi	25
+永世准教授	yong shi zhun jiao shou	34
+右代宫永世	you dai gong yong shi	32
+由纪	you ji	13
+御手洗	yu shou xi	48
+御手洗优	yu shou xi you	37
+真圆度测定	zhen yuan du ce ding	2
+妆尸兽	zhuang shi shou	73
+准教授	zhun jiao shou	33
+梓学姐	zi xue jie	71

@@ -1,0 +1,32 @@
+# 词库名称: 加油大魔王
+# 词库分类: 其它
+# 词库描述: 加魔的
+# 词条样例: 蜜莉、小雷、麦文安格尔、星魂之大贤者、森林魔法学院、世界树
+# 解析词数: 25
+# 解析异常: 0
+
+安格尔	an ge er	14
+保保奇	bao bao qi	1
+冰冷的泪中	bing leng de lei zhong	6
+拉拉奇	la la qi	2
+老师	lao shi	20
+雷桑	lei sang	18
+雷桑德尔拉	lei sang de er la	21
+麦文	mai wen	13
+麦文安格尔	mai wen an ge er	15
+蜜莉	mi li	17
+蜜莉嘉瑞	mi li jia rui	19
+莩兰乌多斯	piao lan wu duo si	25
+萨普	sa pu	3
+萨普怀特曼	sa pu huai te man	4
+森林魔法学院	sen lin mo fa xue yuan	9
+沙拉曼	sha la man	22
+沙拉曼达法尔	sha la man da fa er	24
+世界树	shi jie shu	8
+小雷	xiao lei	16
+小莩	xiao piao	23
+星魂之大魔王	xing hun zhi da mo wang	12
+星魂之大贤者	xing hun zhi da xian zhe	11
+银星之贤者	yin xing zhi xian zhe	10
+英格威家族	ying ge wei jia zu	5
+炙热的心中	zhi re de xin zhong	7

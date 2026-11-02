@@ -1,0 +1,12 @@
+# 词库名称: 梦幻之心
+# 词库分类: 守护甜心
+# 词库描述: 拥有一颗充满着梦幻的心
+# 词条样例: 甜心、梦幻之心、乱世倾心、星梦、梦的起航
+# 解析词数: 5
+# 解析异常: 0
+
+乱世倾心	luan shi qing xin	3
+梦的起航	meng de qi hang	1
+梦幻之心	meng huan zhi xin	4
+甜心	tian xin	5
+星梦	xing meng	2

@@ -1,0 +1,51 @@
+# 词库名称: NEW GAME!
+# 词库分类: 其他
+# 词库描述: 《NEW GAME!》
+# 词条样例: 八神光、日笠阳子、篠田初、户田惠、樱宁宁、阿波根海子
+# 解析词数: 44
+# 解析异常: 0
+
+阿波根海子	a bo gen hai zi	26
+八神光	ba shen guang	41
+大和田仁美	da he tian ren mei	13
+得能正太郎	de neng zheng tai lang	3
+饭岛结音	fan dao jie yin	31
+芳文美术大学	fang wen mei shu da xue	11
+芳文社	fang wen she	12
+飞鹰跃动	fei ying yue dong	10
+高田忧希	gao tian you xi	42
+海子	hai zi	25
+红叶	hong ye	16
+户田惠	hu tian hui	32
+结音	jie yin	30
+精灵物语	jing ling wu yu	9
+克莉丝汀	ke li si ting	21
+凉风青叶	liang feng qing ye	44
+铃木亚理沙	ling mu ya li sha	15
+泷本日富美	long ben ri fu mei	36
+泷本一二三	long ben yi er san	37
+茅野爱衣	mao ye ai yi	38
+鸣海燕	ming hai yan	14
+名冢佳织	ming zhong jia zhi	20
+千夏	qian xia	1
+青叶	qing ye	43
+日富美	ri fu mei	35
+日高千夏	ri gao qian xia	2
+日笠阳子	ri li yang zi	40
+森永千才	sen yong qian cai	24
+山口爱	shan kou ai	34
+山田	shan tian	6
+石见舞菜香	shi jian wu cai xiang	18
+水云	shui yun	5
+死亡破坏球	si wang po huai qiu	7
+索菲亚	suo fei ya	8
+望月红叶	wang yue hong ye	17
+喜多村英梨	xi duo cun ying li	22
+篠田初	xiao tian chu	33
+星川萤	xing chuan ying	19
+叶月雫	ye yue na	23
+樱宁宁	ying ning ning	28
+远山伦	yuan shan lun	39
+朝日奈丸佳	zhao ri nai wan jia	27
+竹尾步美	zhu wei bu mei	29
+宗次郎	zong ci lang	4

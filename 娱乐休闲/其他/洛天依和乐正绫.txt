@@ -1,0 +1,12 @@
+# 词库名称: 洛天依和乐正绫
+# 词库分类: 其它
+# 词库描述: 、。
+# 词条样例: 洛天依、乐正绫、红和蓝、蓝白条纹事件、秋山澪
+# 解析词数: 5
+# 解析异常: 0
+
+红和蓝	hong he lan	3
+蓝白条纹事件	lan bai tiao wen shi jian	2
+洛天依	luo tian yi	5
+秋山澪	qiu shan ling	1
+乐正绫	yue zheng ling	4

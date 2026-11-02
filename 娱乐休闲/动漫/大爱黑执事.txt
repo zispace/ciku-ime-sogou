@@ -1,0 +1,42 @@
+# 词库名称: 大爱黑执事
+# 词库分类: 其它
+# 词库描述: 我爱塞夏……
+# 词条样例: 格雷尔、红夫人、梅琳、夏尔、索玛、格子
+# 解析词数: 35
+# 解析异常: 0
+
+阿巴莱恩	a ba lai en	15
+阿格尼	a ge ni	16
+安吉拉	an ji la	13
+安洁莉娜	an jie li na	23
+巴鲁多	ba lu duo	28
+布鲁托	bu lu tuo	26
+多尔子爵	duo er zi jue	1
+恶魔	e mo	11
+凡多姆海威	fan duo mu hai wei	30
+菲尼	fei ni	27
+格雷尔	ge lei er	21
+格子	ge zi	20
+汉娜	han na	7
+黑执事	hei zhi shi	35
+红夫人	hong fu ren	24
+开膛手杰克	kai tang shou jie ke	4
+克劳德	ke lao de	8
+蓝猫	lan mao	18
+梅琳	mei lin	29
+米卡利斯	mi ka li si	33
+虐杀天使	nue sha tian shi	12
+契约	qi yue	6
+塞巴斯蒂安	sai ba si di an	34
+塞巴斯酱	sai ba si jiang	2
+塞夏	sai xia	32
+死神镰刀	si shen lian dao	3
+索玛	suo ma	17
+托兰西	tuo lan xi	9
+威廉	wei lian	19
+夏尔	xia er	31
+亚洛斯	ya luo si	10
+亚修	ya xiu	14
+伊莉莎白	yi li sha bai	25
+葬仪屋	zang yi wu	22
+走马灯剧场	zou ma deng ju chang	5

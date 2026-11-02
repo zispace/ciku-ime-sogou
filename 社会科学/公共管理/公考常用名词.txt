@@ -1,0 +1,17 @@
+# 词库名称: 公考常用名词
+# 词库分类: 公共管理
+# 词库描述: 公考常用名词，暂时只有资料分析常用名词
+# 词条样例: 基期、基期差值、现期差值、增长额、增长率、两期比值差
+# 解析词数: 10
+# 解析异常: 0
+
+基期	ji qi	10
+基期比值	ji qi bi zhi	9
+基期差值	ji qi cha zhi	8
+两期比值差	liang qi bi zhi cha	2
+两期比值增长率	liang qi bi zhi zeng zhang lv	1
+现期	xian qi	7
+现期比值	xian qi bi zhi	6
+现期差值	xian qi cha zhi	5
+增长额	zeng zhang e	4
+增长率	zeng zhang lv	3

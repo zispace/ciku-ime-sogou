@@ -1,0 +1,223 @@
+# 词库名称: 防灾减灾救灾常用词
+# 词库分类: 公共管理
+# 词库描述: 自然灾害、防灾 减灾 救灾常用法规、词语
+# 词条样例: 补助资金、财政部、草原火灾、城市内涝、次生灾害、倒损住房
+# 解析词数: 216
+# 解析异常: 0
+
+保险机制	bao xian ji zhi	216
+保险理赔	bao xian li pei	215
+避难场所	bi nan chang suo	214
+冰雹	bing bao	213
+病虫害	bing chong hai	212
+部门协作	bu men xie zuo	210
+补助资金	bu zhu zi jin	211
+财政拨款	cai zheng bo kuan	209
+财政部	cai zheng bu	208
+财政支持	cai zheng zhi chi	207
+草原火灾	cao yuan huo zai	206
+城市内涝	cheng shi nei lao	205
+储备库	chu bei ku	204
+慈善会	ci shan hui	203
+次生灾害	ci sheng zai hai	202
+村委会	cun wei hui	201
+大数据分析	da shu ju fen xi	200
+倒损住房	dao sun zhu fang	199
+倒塌房屋	dao ta fang wu	198
+地方各级人民政府	di fang ge ji ren min zheng fu	196
+地方政府	di fang zheng fu	195
+地理信息	di li xin xi	194
+低温冷冻	di wen leng dong	197
+地震	di zhen	193
+地震安全性评价管理条例	di zhen an quan xing ping jia guan li tiao li	192
+地质灾害	di zhi zai hai	191
+电力设施	dian li she shi	190
+冬春救助	dong chun jiu zhu	189
+发改委	fa gai wei	188
+法规制度	fa gui zhi du	187
+防洪法	fang hong fa	186
+防洪工程	fang hong gong cheng	185
+防灾减灾	fang zai jian zai	184
+防灾减灾救灾体制机制改革	fang zai jian zai jiu zai ti zhi ji zhi gai ge	183
+防震减灾法	fang zhen jian zai fa	182
+分散安置	fen san an zhi	181
+风暴潮	feng bao chao	180
+风险评估	feng xian ping gu	179
+干旱	gan han	178
+高温热浪	gao wen re lang	177
+工程修复	gong cheng xiu fu	176
+公募基金会	gong mu ji jin hui	174
+工业和信息化部	gong ye he xin xi hua bu	175
+过渡安置	guo du an zhi	159
+国际合作	guo ji he zuo	173
+国际援助	guo ji yuan zhu	172
+国家发展和改革委员会	guo jia fa zhan he gai ge wei yuan hui	171
+国家航天局	guo jia hang tian ju	170
+国家减灾委	guo jia jian zai wei	169
+国家减灾委员会	guo jia jian zai wei yuan hui	168
+国家林业和草原局	guo jia lin ye he cao yuan ju	167
+国家市场监督管理总局	guo jia shi chang jian du guan li zong ju	166
+国家统计局	guo jia tong ji ju	165
+国家突发公共事件总体应急预案	guo jia tu fa gong gong shi jian zong ti ying ji yu an	164
+国家卫生健康委员会	guo jia wei sheng jian kang wei yuan hui	163
+国家自然灾害救助应急预案	guo jia zi ran zai hai jiu zhu ying ji yu an	162
+国家综合防灾减灾规划	guo jia zong he fang zai jian zai gui hua	161
+国务院	guo wu yuan	160
+海啸	hai xiao	158
+洪涝	hong lao	156
+红十字会	hong shi zi hui	157
+滑坡	hua po	155
+恢复重建	hui fu chong jian	153
+恢复规划	hui fu gui hua	154
+火山喷发	huo shan pen fa	152
+基层信息员	ji ceng xin xi yuan	151
+基层组织	ji ceng zu zhi	150
+基础设施	ji chu she shi	149
+技术标准	ji shu biao zhun	147
+集中安置	ji zhong an zhi	148
+监测网络	jian ce wang luo	146
+监测预警	jian ce yu jing	145
+监督检查	jian du jian cha	144
+交通设施	jiao tong she shi	143
+救援车辆	jiu yuan che liang	142
+救援船舶	jiu yuan chuan bo	141
+救援队伍	jiu yuan dui wu	140
+救援飞机	jiu yuan fei ji	139
+救援机制	jiu yuan ji zhi	138
+救援人员	jiu yuan ren yuan	137
+救援物资	jiu yuan wu zi	136
+救援装备	jiu yuan zhuang bei	135
+救灾捐赠	jiu zai juan zeng	134
+救灾物资	jiu zai wu zi	133
+救助标准	jiu zhu biao zhun	132
+救助对象	jiu zhu dui xiang	131
+救助政策	jiu zhu zheng ce	130
+救助资金	jiu zhu zi jin	129
+居委会	ju wei hui	128
+巨灾保险	ju zai bao xian	127
+军地联动	jun di lian dong	126
+军地协同	jun di xie tong	125
+科技应用	ke ji ying yong	124
+科技支撑	ke ji zhi cheng	123
+跨区域联动	kua qu yu lian dong	122
+林草局	lin cao ju	121
+临时住所	lin shi zhu suo	120
+民政部	min zheng bu	119
+泥石流	ni shi liu	118
+农业保险	nong ye bao xian	117
+农业农村部	nong ye nong cun bu	116
+培训演练	pei xun yan lian	115
+气象法	qi xiang fa	114
+全国灾害信息员队伍建设	quan guo zai hai xin xi yuan dui wu jian she	113
+人道主义	ren dao zhu yi	112
+人工智能	ren gong zhi neng	111
+森林火灾	sen lin huo zai	110
+山洪	shan hong	109
+伤亡人员	shang wang ren yuan	108
+商务部	shang wu bu	107
+商业保险	shang ye bao xian	106
+社会保险	she hui bao xian	105
+社会捐赠	she hui juan zeng	104
+社会力量	she hui li liang	103
+社会组织	she hui zu zhi	102
+生活救助	sheng huo jiu zhu	101
+生态环境部	sheng tai huan jing bu	100
+生物灾害	sheng wu zai hai	99
+受灾群众	shou zai qun zhong	98
+受灾人员冬春生活救助工作规范	shou zai ren yuan dong chun sheng huo jiu zhu gong zuo gui fan	97
+数据采集	shu ju cai ji	96
+数据共享	shu ju gong xiang	95
+水利部	shui li bu	94
+水利设施	shui li she shi	93
+损坏房屋	sun huai fang wu	92
+损失评估	sun shi ping gu	91
+损失统计	sun shi tong ji	90
+台风	tai feng	89
+通信设施	tong xin she shi	88
+突发事件应对法	tu fa shi jian ying dui fa	87
+卫星遥感	wei xing yao gan	86
+文化和旅游部	wen hua he lv you bu	85
+物联网	wu lian wang	83
+物流体系	wu liu ti xi	82
+无人机	wu ren ji	84
+物资保障	wu zi bao zhang	81
+物资储备	wu zi chu bei	80
+物资调拨	wu zi tiao bo	79
+消防法	xiao fang fa	78
+信息报送	xin xi bao song	77
+信息共享	xin xi gong xiang	76
+宣传教育	xuan chuan jiao yu	75
+雪灾	xue zai	74
+因灾倒塌	yin zai dao ta	73
+应急保障	ying ji bao zhang	72
+应急避难	ying ji bi nan	71
+应急处置	ying ji chu zhi	70
+应急队伍	ying ji dui wu	69
+应急管理	ying ji guan li	68
+应急管理部	ying ji guan li bu	67
+应急管理部门	ying ji guan li bu men	66
+应急机制	ying ji ji zhi	65
+应急救援	ying ji jiu yuan	64
+应急救助	ying ji jiu zhu	63
+应急联动	ying ji lian dong	62
+应急评估	ying ji ping gu	60
+应急平台	ying ji ping tai	61
+应急体系	ying ji ti xi	59
+应急通道	ying ji tong dao	58
+应急通信	ying ji tong xin	57
+应急物资	ying ji wu zi	56
+应急响应	ying ji xiang ying	55
+应急演练	ying ji yan lian	54
+应急预案	ying ji yu an	53
+应急指挥	ying ji zhi hui	52
+应急资金	ying ji zi jin	51
+预警系统	yu jing xi tong	50
+遇险人员	yu xian ren yuan	49
+灾害调查	zai hai diao cha	39
+灾害防治	zai hai fang zhi	48
+灾害风险	zai hai feng xian	47
+灾害管理	zai hai guan li	46
+灾害监测	zai hai jian ce	45
+灾害救援	zai hai jiu yuan	44
+灾害救助	zai hai jiu zhu	43
+灾害类型	zai hai lei xing	42
+灾害评估	zai hai ping gu	41
+灾害普查	zai hai pu cha	40
+灾害统计	zai hai tong ji	38
+灾害信息	zai hai xin xi	37
+灾害信息员队伍	zai hai xin xi yuan dui wu	36
+灾害应急	zai hai ying ji	35
+灾害预警	zai hai yu jing	34
+灾后补偿	zai hou bu chang	33
+灾后重建	zai hou chong jian	30
+灾后恢复	zai hou hui fu	32
+灾后评估	zai hou ping gu	31
+灾民生活	zai min sheng huo	29
+灾情报告	zai qing bao gao	28
+灾情监测	zai qing jian ce	27
+灾情评估	zai qing ping gu	26
+灾情统计	zai qing tong ji	25
+灾种防治	zai zhong fang zhi	24
+灾种分级	zai zhong fen ji	23
+灾种分类	zai zhong fen lei	22
+灾种预案	zai zhong yu an	21
+责任落实	ze ren luo shi	20
+政策落实	zheng ce luo shi	19
+政府责任	zheng fu ze ren	18
+指挥系统	zhi hui xi tong	17
+志愿者	zhi yuan zhe	16
+中国地震局	zhong guo di zhen ju	15
+中国红十字会总会	zhong guo hong shi zi hui zong hui	14
+中国气象局	zhong guo qi xiang ju	13
+中国人民解放军	zhong guo ren min jie fang jun	12
+中国人民武装警察部队	zhong guo ren min wu zhuang jing cha bu dui	11
+住房重建	zhu fang chong jian	8
+住房倒塌	zhu fang dao ta	10
+住房和城乡建设部	zhu fang he cheng xiang jian she bu	9
+专家团队	zhuan jia tuan dui	7
+转移安置	zhuan yi an zhi	6
+资金分配	zi jin fen pei	5
+自然灾害	zi ran zai hai	4
+自然灾害救助条例	zi ran zai hai jiu zhu tiao li	3
+自然灾害情况统计调查制度	zi ran zai hai qing kuang tong ji diao cha zhi du	2
+自然资源部	zi ran zi yuan bu	1

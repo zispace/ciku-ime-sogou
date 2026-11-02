@@ -1,0 +1,12 @@
+# 词库名称: 天地缘
+# 词库分类: 其它
+# 词库描述: 山东天地缘酒业有限公司
+# 词条样例: 天地缘、天地缘酒业、天地缘实业、天地缘集团、中国天地缘
+# 解析词数: 5
+# 解析异常: 0
+
+天地缘	tian di yuan	5
+天地缘集团	tian di yuan ji tuan	2
+天地缘酒业	tian di yuan jiu ye	4
+天地缘实业	tian di yuan shi ye	3
+中国天地缘	zhong guo tian di yuan	1

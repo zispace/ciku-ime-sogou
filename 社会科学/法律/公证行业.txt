@@ -1,0 +1,17 @@
+# 词库名称: 公证行业
+# 词库分类: 法律
+# 词库描述: 公证人员通用词库
+# 词条样例: 公证行业、公证人员、公证员、公证员助理、公证书
+# 解析词数: 10
+# 解析异常: 0
+
+公民身份号码	gong min shen fen hao ma	5
+公民身份证件编号	gong min shen fen zheng jian bian hao	3
+公证行业	gong zheng hang ye	10
+公证人员	gong zheng ren yuan	9
+公证书	gong zheng shu	6
+公证员	gong zheng yuan	8
+公证员助理	gong zheng yuan zhu li	7
+户籍注销证明	hu ji zhu xiao zheng ming	2
+亲属关系证明表	qin shu guan xi zheng ming biao	4
+委托书	wei tuo shu	1

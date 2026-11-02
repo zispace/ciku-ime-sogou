@@ -1,0 +1,13 @@
+# 词库名称: 农业推广专业词汇
+# 词库分类: 其它
+# 词库描述: 农业推广专业词汇
+# 词条样例: 创新扩散、农业推广、农业科技、技术创新、型曲线
+# 解析词数: 6
+# 解析异常: 0
+
+创新扩散	chuang xin kuo san	5
+技术创新	ji shu chuang xin	4
+农技站	nong ji zhan	2
+农业科技	nong ye ke ji	3
+农业推广	nong ye tui guang	6
+型曲线	xing qu xian	1

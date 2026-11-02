@@ -1,0 +1,26 @@
+# 词库名称: 教育局股室
+# 词库分类: 教育教学
+# 词库描述: 教育局股室名称
+# 词条样例: 职成股、计财股、项目管理办、教研室、隆林各族自治县教育局
+# 解析词数: 19
+# 解析异常: 0
+
+安稳办	an wen ban	11
+电教站	dian jiao zhan	12
+工委办	gong wei ban	17
+计财股	ji cai gu	14
+纪检监察室	ji jian jian cha shi	6
+基教股	ji jiao gu	16
+绩效办	ji xiao ban	5
+教研室	jiao yan shi	3
+隆林各族自治县教育局	long lin ge zu zi zhi xian jiao yu ju	1
+人事股	ren shi gu	18
+审计股	shen ji gu	8
+师训办	shi xun ban	2
+体卫艺	ti wei yi	7
+项目管理办	xiang mu guan li ban	19
+语委办	yu wei ban	9
+招生办	zhao sheng ban	13
+职成股	zhi cheng gu	15
+支教办	zhi jiao ban	10
+资助办	zi zhu ban	4

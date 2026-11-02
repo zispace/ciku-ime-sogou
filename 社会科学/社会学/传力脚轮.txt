@@ -1,0 +1,19 @@
+# 词库名称: 传力脚轮
+# 词库分类: 社会学
+# 词库描述: 佛山市传力脚轮制造有限公司，位于佛山市顺德区北滘镇黄涌工业区，是一家集研发、生产、销售的专业脚轮生产厂家，公司拥有先进的生产设备和检测设备，完善的生产管理制度和严格的检测流程。公司经过多年的发展，从OEM代工生产到自主研发经营自有品牌“传力脚轮”，我们积累了多年的研发和生产经验并逐步发展成熟，为生产出造型美观，转动灵活，坚固耐用的脚轮产品提供了重要保障。 传力脚轮，传递动力，选择传力，见证实力。“
+# 词条样例: 万向脚轮、固定脚轮、定向脚轮、轻型脚轮、广东脚轮、佛山脚轮
+# 解析词数: 12
+# 解析异常: 0
+
+定向脚轮	ding xiang jiao lun	9
+佛山脚轮	fo shan jiao lun	3
+固定脚轮	gu ding jiao lun	10
+广东脚轮	guang dong jiao lun	4
+航空箱脚轮	hang kong xiang jiao lun	1
+活动脚轮	huo dong jiao lun	11
+脚轮厂家	jiao lun chang jia	5
+轻型脚轮	qing xing jiao lun	6
+万向脚轮	wan xiang jiao lun	12
+万向轮	wan xiang lun	2
+中型脚轮	zhong xing jiao lun	7
+重型脚轮	zhong xing jiao lun	8

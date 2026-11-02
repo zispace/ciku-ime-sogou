@@ -1,0 +1,12 @@
+# 词库名称: 新能源行业词
+# 词库分类: 经济学
+# 词库描述: 光伏行业、新能源行业经常提到的一些词汇
+# 词条样例: 中国领先一把、光伏革命、新能源革命、第三次工业革命在中国、中国第三次工业革命
+# 解析词数: 5
+# 解析异常: 0
+
+第三次工业革命在中国	di san ci gong ye ge ming zai zhong guo	2
+光伏革命	guang fu ge ming	4
+新能源革命	xin neng yuan ge ming	3
+中国第三次工业革命	zhong guo di san ci gong ye ge ming	1
+中国领先一把	zhong guo ling xian yi ba	5

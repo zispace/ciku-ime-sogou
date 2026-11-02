@@ -1,0 +1,13 @@
+# 词库名称: 私募基金
+# 词库分类: 金融保险
+# 词库描述: 基金公司
+# 词条样例: 深圳融启、融启基金、融启、融启金控、融启财富
+# 解析词数: 6
+# 解析异常: 0
+
+前海融启	qian hai rong qi	5
+融启	rong qi	6
+融启财富	rong qi cai fu	1
+融启基金	rong qi ji jin	2
+融启金控	rong qi jin kong	4
+深圳融启	shen zhen rong qi	3

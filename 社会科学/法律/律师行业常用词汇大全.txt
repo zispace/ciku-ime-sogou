@@ -1,0 +1,16 @@
+# 词库名称: 律师行业常用词汇大全
+# 词库分类: 法律
+# 词库描述: 律师同仁们的实用词库
+# 词条样例: 市中级人民法院、最高人民法院、民商、法律、法规
+# 解析词数: 9
+# 解析异常: 0
+
+法规	fa gui	6
+法律	fa lv	7
+律师	lv shi	9
+民商	min shang	4
+省高级人民法院	sheng gao ji ren min fa yuan	2
+市中级人民法院	shi zhong ji ren min fa yuan	1
+司法	si fa	8
+司法解释	si fa jie shi	5
+最高人民法院	zui gao ren min fa yuan	3

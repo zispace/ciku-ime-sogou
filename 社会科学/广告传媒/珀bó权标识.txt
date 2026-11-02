@@ -1,0 +1,12 @@
+# 词库名称: 珀bó权标识
+# 词库分类: 广告传媒
+# 词库描述: 上海珀权标识是一家专业从事甲级写字楼、商业地产、企事业单位、医疗机构、教育机构、星级酒店等标识导向系统规划、设计、制造的专业性标识公司。客户至上！服务至上！珀权标识真诚地期待与您合作，利用自身专业化的优势，美化您的企业形象，创造标识导向系统存在的价值。
+# 词条样例: 上海珀权标识有限公司、上海导向标识规划设计、上海导向标识制造安装、上海标识标牌设计制造安装、上海广告牌设计制作安装
+# 解析词数: 5
+# 解析异常: 0
+
+上海标识标牌设计制造安装	shang hai biao zhi biao pai she ji zhi zao an zhuang	2
+上海导向标识规划设计	shang hai dao xiang biao zhi gui hua she ji	4
+上海导向标识制造安装	shang hai dao xiang biao zhi zhi zao an zhuang	3
+上海广告牌设计制作安装	shang hai guang gao pai she ji zhi zuo an zhuang	1
+上海珀权标识有限公司	shang hai po quan biao zhi you xian gong si	5

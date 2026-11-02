@@ -1,0 +1,12 @@
+# 词库名称: 网博科技
+# 词库分类: 其它
+# 词库描述: 珠海网博信息科技股份有限公司
+# 词条样例: 珠海网博信息科技股份有限公司、网博科技、珠海网博、网博、珠海网博科技
+# 解析词数: 5
+# 解析异常: 0
+
+网博	wang bo	2
+网博科技	wang bo ke ji	4
+珠海网博	zhu hai wang bo	3
+珠海网博科技	zhu hai wang bo ke ji	1
+珠海网博信息科技股份有限公司	zhu hai wang bo xin xi ke ji gu fen you xian gong si	5

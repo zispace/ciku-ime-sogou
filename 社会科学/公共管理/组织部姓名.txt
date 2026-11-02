@@ -1,0 +1,273 @@
+# 词库名称: 组织部姓名
+# 词库分类: 个人专用
+# 词库描述: 组织部姓名
+# 词条样例: 李强、廖霆、颜永祥、曾明全、张明明、董茂成
+# 解析词数: 266
+# 解析异常: 0
+
+昂川	ang chuan	190
+白皓	bai hao	188
+蔡锦川	cai jin chuan	156
+蔡苗	cai miao	80
+曹杨	cao yang	154
+曾从钦	ceng cong qin	140
+曾健	ceng jian	189
+曾兴中	ceng xing zhong	160
+陈皑	chen ai	131
+陈斌	chen bin	212
+陈波	chen bo	75
+陈凡	chen fan	231
+陈厚生	chen hou sheng	221
+陈林	chen lin	63
+陈明	chen ming	216
+陈如剑	chen ru jian	109
+陈有树	chen you shu	237
+陈政	chen zheng	29
+程政	cheng zheng	264
+邓传东	deng chuan dong	59
+邓敏	deng min	61
+邓前卫	deng qian wei	152
+丁应虎	ding ying hu	256
+董大华	dong da hua	251
+董茂成	dong mao cheng	248
+杜紫平	du zi ping	33
+范崇宁	fan chong ning	17
+范学平	fan xue ping	203
+方丽君	fang li jun	89
+冯兵	feng bing	257
+冯涛	feng tao	60
+傅婷	fu ting	172
+高一川	gao yi chuan	166
+葛燎原	ge liao yuan	11
+古利奇	gu li qi	207
+古文伟	gu wen wei	85
+郭朝辉	guo chao hui	214
+郭晓霞	guo xiao xia	107
+韩显聪	han xian cong	71
+何舰	he jian	93
+何俊	he jun	81
+何利明	he li ming	184
+何龙海	he long hai	36
+何强	he qiang	201
+何世宗	he shi zong	223
+何文毅	he wen yi	249
+何跃	he yue	239
+洪家宁	hong jia ning	125
+侯荣	hou rong	153
+胡红	hu hong	182
+胡岷	hu min	51
+胡明镜	hu ming jing	134
+黄滨	huang bin	95
+黄洪浪	huang hong lang	15
+黄继军	huang ji jun	263
+黄将	huang jiang	38
+黄洁	huang jie	110
+黄静	huang jing	238
+黄强	huang qiang	50
+黄修国	huang xiu guo	244
+黄云华	huang yun hua	178
+黄泽江	huang ze jiang	106
+贾利华	jia li hua	117
+蒋刚	jiang gang	26
+蒋世林	jiang shi lin	1
+蒋伟	jiang wei	108
+蒋晓波	jiang xiao bo	100
+赖青	lai qing	16
+兰亚宾	lan ya bin	102
+郎红	lang hong	92
+雷经纬	lei jing wei	146
+李川	li chuan	228
+李春林	li chun lin	217
+李德勋	li de xun	162
+李德勇	li de yong	159
+李华	li hua	176
+李怀强	li huai qiang	37
+李康	li kang	245
+李力	li li	167
+李林	li lin	150
+李敏	li min	14
+黎明	li ming	35
+李强	li qiang	265
+李勤	li qin	120
+李戎	li rong	141
+李蓉铃	li rong ling	58
+李仕华	li shi hua	127
+李涛	li tao	187
+李廷根	li ting gen	259
+李万铮	li wan zheng	9
+李文庆	li wen qing	44
+李筱	li xiao	122
+李学焦	li xue jiao	13
+李亚	li ya	149
+李毅	li yi	113
+李勇	li yong	158
+李志刚	li zhi gang	126
+梁廷江	liang ting jiang	116
+廖霆	liao ting	261
+廖益萍	liao yi ping	242
+林纲	lin gang	67
+林伦菊	lin lun ju	211
+林敏	lin min	171
+林世全	lin shi quan	124
+凌生平	ling sheng ping	243
+刘畅	liu chang	202
+刘昌权	liu chang quan	83
+刘朝平	liu chao ping	240
+刘岗	liu gang	114
+刘海昌	liu hai chang	255
+刘虹	liu hong	18
+刘吉斌	liu ji bin	258
+刘炯	liu jiong	69
+刘鹏翔	liu peng xiang	222
+刘松柏	liu song bai	48
+刘文华	liu wen hua	186
+刘晓	liu xiao	138
+刘晓朵	liu xiao duo	54
+刘筱萍	liu xiao ping	177
+刘毅	liu yi	225
+刘渊春	liu yuan chun	213
+刘中伯	liu zhong bo	34
+刘中国	liu zhong guo	64
+卢孝祥	lu xiao xiang	200
+卢勇	lu yong	42
+陆振华	lu zhen hua	21
+罗才源	luo cai yuan	77
+罗国书	luo guo shu	49
+罗若飞	luo ruo fei	101
+罗云	luo yun	62
+吕晓莉	lv xiao li	32
+马利春	ma li chun	5
+聂洪康	nie hong kang	181
+聂军	nie jun	147
+欧阳	ou yang	119
+彭兵	peng bing	76
+彭正琦	peng zheng qi	19
+卿琳	qing lin	91
+青云	qing yun	173
+邱东林	qiu dong lin	229
+屈锡文	qu xi wen	197
+任春琼	ren chun qiong	79
+任敏玲	ren min ling	164
+任兴江	ren xing jiang	105
+申华林	shen hua lin	78
+沈军	shen jun	233
+沈雪峰	shen xue feng	144
+世斌	shi bin	118
+帅胤	shuai yin	163
+宋开云	song kai yun	247
+宋亮	song liang	74
+孙北方	sun bei fang	219
+孙重光	sun chong guang	2
+孙广运	sun guang yun	82
+孙怀勇	sun huai yong	234
+孙践	sun jian	111
+孙小川	sun xiao chuan	195
+孙元毅	sun yuan yi	121
+谭堃	tan kun	180
+谭贤伟	tan xian wei	90
+唐界平	tang jie ping	87
+唐浪生	tang lang sheng	22
+唐桥	tang qiao	65
+唐益林	tang yi lin	132
+陶学周	tao xue zhou	155
+田贵荣	tian gui rong	94
+童叔刚	tong shu gang	157
+庹利华	tuo li hua	99
+万强	wan qiang	218
+万云江	wan yun jiang	103
+王邦兴	wang bang xing	6
+王宾	wang bin	198
+王光柱	wang guang zhu	3
+王辉	wang hui	73
+王剑明	wang jian ming	30
+王可	wang ke	23
+王力平	wang li ping	7
+王历智	wang li zhi	224
+王萍	wang ping	241
+王青春	wang qing chun	145
+王体全	wang ti quan	183
+王晓华	wang xiao hua	56
+王毅	wang yi	46
+魏红英	wei hong ying	170
+文霞	wen xia	208
+翁毅	weng yi	235
+吴开华	wu kai hua	43
+伍小兵	wu xiao bing	168
+吴勇	wu yong	12
+吴永刚	wu yong gang	210
+夏敏	xia min	70
+肖金虎	xiao jin hu	104
+肖敏	xiao min	260
+谢德龙	xie de long	128
+谢杰	xie jie	24
+谢明均	xie ming jun	84
+熊鸣	xiong ming	191
+许磊	xu lei	52
+徐晓利	xu xiao li	45
+许勇	xu yong	143
+徐昭华	xu zhao hua	206
+严晋川	yan jin chuan	8
+闫景丽	yan jing li	86
+颜永祥	yan yong xiang	254
+杨聪	yang cong	161
+杨发成	yang fa cheng	194
+杨卫建	yang wei jian	148
+杨旭东	yang xu dong	199
+杨学东	yang xue dong	165
+叶光明	ye guang ming	169
+叶盛	ye sheng	236
+叶永刚	ye yong gang	209
+易从	yi cong	57
+应元均	ying yuan jun	136
+游开余	you kai yu	31
+于滨	yu bin	27
+于晨曦	yu chen xi	25
+余凤荣	yu feng rong	142
+余继红	yu ji hong	193
+余江	yu jiang	123
+余维金	yu wei jin	53
+余湛	yu zhan	227
+袁兵	yuan bing	28
+袁洪民	yuan hong min	139
+岳启东	yue qi dong	174
+曾明全	zeng ming quan	253
+詹桦	zhan hua	112
+张红	zhang hong	230
+张华全	zhang hua quan	226
+张辉	zhang hui	66
+张家园	zhang jia yuan	133
+张健	zhang jian	232
+张建华	zhang jian hua	205
+张洁	zhang jie	96
+张林	zhang lin	185
+张明明	zhang ming ming	252
+张乃富	zhang nai fu	20
+张平	zhang ping	266
+张琦	zhang qi	115
+张世炜	zhang shi wei	4
+张文兵	zhang wen bing	41
+张玺乾	zhang xi qian	98
+张毅	zhang yi	88
+张勇	zhang yong	192
+张永红	zhang yong hong	204
+赵光普	zhao guang pu	135
+赵文年	zhao wen nian	250
+赵修正	zhao xiu zheng	97
+赵屹峰	zhao yi feng	40
+赵勇	zhao yong	137
+赵运明	zhao yun ming	179
+郑学忠	zheng xue zhong	215
+郑耀银	zheng yao yin	10
+周青	zhou qing	196
+周世纯	zhou shi chun	175
+周文武	zhou wen wu	47
+周小林	zhou xiao lin	220
+周小平	zhou xiao ping	246
+周仪文	zhou yi wen	39
+周永富	zhou yong fu	130
+朱莉	zhu li	262
+朱强	zhu qiang	72
+朱志刚	zhu zhi gang	151
+卓友成	zhuo you cheng	68
+左成业	zuo cheng ye	55
+左江	zuo jiang	129

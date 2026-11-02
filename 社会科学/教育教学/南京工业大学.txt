@@ -1,0 +1,14 @@
+# 词库名称: 南京工业大学
+# 词库分类: 教育教学
+# 词库描述: 南京工业大学
+# 词条样例: 厚学、沉毅、南工大之工业革命、大盘鸡、笃行
+# 解析词数: 7
+# 解析异常: 0
+
+沉毅	chen yi	2
+大盘鸡	da pan ji	6
+笃行	du xing	3
+厚学	hou xue	4
+明德	ming de	1
+南工大之工业革命	nan gong da zhi gong ye ge ming	5
+南京工业大学	nan jing gong ye da xue	7

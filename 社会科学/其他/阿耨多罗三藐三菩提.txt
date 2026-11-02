@@ -1,0 +1,12 @@
+# 词库名称: 阿耨多罗三藐三菩提
+# 词库分类: 其它
+# 词库描述: 心经
+# 词条样例: 阿耨多罗三藐三菩提、菩提萨婆诃、观自在菩萨、般若波罗蜜多、苦集灭道
+# 解析词数: 5
+# 解析异常: 0
+
+阿耨多罗三藐三菩提	a nou duo luo san miao san pu ti	5
+般若波罗蜜多	bo re bo luo mi duo	2
+观自在菩萨	guan zi zai pu sa	3
+苦集灭道	ku ji mie dao	1
+菩提萨婆诃	pu ti sa po he	4

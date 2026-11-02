@@ -1,0 +1,12 @@
+# 词库名称: 韩梦雨
+# 词库分类: 名家名作
+# 词库描述: 韩梦雨，内地男歌手，代表作《青春言辞》等
+# 词条样例: 青春言辞、青春不毕业、韩梦雨、歌手韩梦雨、安徽亳州韩梦雨
+# 解析词数: 5
+# 解析异常: 0
+
+安徽亳州韩梦雨	an hui bo zhou han meng yu	1
+歌手韩梦雨	ge shou han meng yu	2
+韩梦雨	han meng yu	3
+青春不毕业	qing chun bu bi ye	4
+青春言辞	qing chun yan ci	5

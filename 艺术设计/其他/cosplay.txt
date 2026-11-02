@@ -1,0 +1,16 @@
+# 词库名称: cosplay
+# 词库分类: 其它
+# 词库描述: coser专用
+# 词条样例: 内景、后期、后勤、摄影、外景
+# 解析词数: 9
+# 解析异常: 0
+
+后期	hou qi	5
+后勤	hou qin	4
+假毛	jia mao	9
+美瞳	mei tong	8
+内景	nei jing	2
+摄影	she ying	6
+外景	wai jing	3
+正片	zheng pian	1
+妆娘	zhuang niang	7

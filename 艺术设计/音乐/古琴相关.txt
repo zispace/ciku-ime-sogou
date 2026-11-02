@@ -1,0 +1,302 @@
+# 词库名称: 古琴相关
+# 词库分类: 其他
+# 词库描述: 古琴相关
+# 词条样例: 钢弦古琴、按音、实音、音韵、中和之音、清微淡远
+# 解析词数: 295
+# 解析异常: 0
+
+欸乃	ai nai	221
+欸乃一声山水绿	ai nai yi sheng shan shui lv	15
+按音	an yin	288
+按音吟	an yin yin	266
+白居易	bai ju yi	32
+白雪	bai xue	96
+碧涧流泉	bi jian liu quan	84
+冰裂断纹	bing lie duan wen	114
+伯牙	bo ya	148
+伯牙鼓琴	bo ya gu qin	38
+部件	bu jian	113
+蔡世远	cai shi yuan	136
+蔡文姬	cai wen ji	141
+蔡邕	cai yong	146
+操缦抚弦	cao man fu xian	51
+查阜西	cha fu xi	194
+长门怨	chang men yuan	222
+长清	chang qing	97
+长啸倚松风	chang xiao yi song feng	21
+陈长林	chen chang lin	183
+承尘	cheng chen	245
+成公亮	cheng gong liang	132
+澄怀味象	cheng huai wei xiang	55
+承露	cheng lu	246
+赤壁赋	chi bi fu	14
+酬张少府	chou zhang shao fu	23
+川派	chuan pai	201
+此时无声胜有声	ci shi wu sheng sheng you sheng	30
+撮挑	cuo tiao	263
+大还阁琴谱	da hai ge qin pu	161
+大还阁琴谱序	da hai ge qin pu xu	155
+大胡笳	da hu jia	208
+大圣遗音	da sheng yi yin	105
+淡泊明志	dan bo ming zhi	77
+淡然无欲	dan ran wu yu	70
+道器合一	dao qi he yi	53
+捣衣	dao yi	224
+洞庭秋思	dong ting qiu si	220
+独坐弹琴	du zuo tan qin	29
+独坐幽篁里	du zuo you huang li	25
+断纹	duan wen	238
+顿挫	dun cuo	264
+反复自咏	fan fu zi yong	28
+泛音	fan yin	290
+泛音击	fan yin ji	268
+凤鸣琴	feng ming qin	101
+凤求凰	feng qiu huang	209
+凤求凰琴	feng qiu huang qin	100
+风入松	feng ru song	218
+风宣玄品	feng xuan xuan pin	172
+凤沼	feng zhao	256
+钢弦古琴	gang xian gu qin	293
+高山	gao shan	232
+高山流水	gao shan liu shui	65
+龚一	gong yi	188
+古法斫制	gu fa zhuo zhi	110
+古今琴录	gu jin qin lu	160
+顾梅羹	gu mei geng	180
+古朴浑厚	gu pu hun hou	80
+古琴	gu qin	295
+鼓琴而歌	gu qin er ge	40
+古琴考略	gu qin kao lue	163
+古琴斫琴师	gu qin zhuo qin shi	176
+鼓瑟吹笙	gu se chui sheng	45
+古音遗韵	gu yin yi yun	278
+古音正宗	gu yin zheng zong	165
+关雎	guan ju	49
+管平湖	guan ping hu	193
+管平湖古琴谱	guan ping hu gu qin pu	185
+关山月	guan shan yue	227
+广陵派	guang ling pai	205
+广陵散	guang ling san	235
+归去来辞	gui qu lai ci	90
+滚拂	gun fu	265
+郭沫若	guo mo ruo	142
+号钟	hao zhong	103
+合板	he ban	111
+和而不同	he er bu tong	54
+鹤鸣九皋	he ming jiu gao	215
+和者皆为之泣	he zhe jie wei zhi qi	11
+和子由渑池怀旧	he zi you mian chi huai jiu	9
+胡笳十八拍	hu jia shi ba pai	217
+滑音	hua yin	272
+黄宗贤	huang zong xian	179
+灰胎	hui tai	237
+徽位	hui wei	291
+击鼓鸣琴	ji gu ming qin	1
+嵇康	ji kang	145
+蕉庵琴谱	jiao an qin pu	167
+焦尾	jiao wei	243
+焦尾琴	jiao wei qin	107
+蕉叶纹漆	jiao ye wen qi	117
+碣石调幽兰	jie shi tiao you lan	214
+金粉	jin fen	121
+进复	jin fu	270
+金陵派	jin ling pai	196
+禁邪归正	jin xie gui zheng	35
+静以修身	jing yi xiu shen	78
+酒狂	jiu kuang	228
+九霄环佩	jiu xiao huan pei	106
+九嶷派	jiu yi pai	199
+客有吹洞箫者	ke you chui dong xiao zhe	13
+乐者乐也	le zhe le ye	43
+李白	li bai	6
+礼记乐记	li ji le ji	44
+离骚	li sao	216
+李祥霆	li xiang ting	187
+列子	lie zi	39
+临风而歌	lin feng er ge	12
+岭南派	ling nan pai	202
+岭南琴谱	ling nan qin pu	166
+流水	liu shui	233
+柳宗元	liu zong yuan	20
+龙池	long chi	252
+龙池凤沼	long chi feng zhao	244
+龙翔操	long xiang cao	219
+龙龈	long yin	257
+鹿角灰	lu jiao hui	242
+鹿鸣	lu ming	92
+轮指	lun zhi	273
+螺钿	luo dian	119
+绿绮琴	lv qi qin	104
+梅庵派	mei an pai	203
+梅花三弄	mei hua san nong	234
+抹挑	mo tiao	275
+楠木	nan mu	125
+猱滑	nao hua	271
+宁静致远	ning jing zhi yuan	76
+牛毛断纹	niu mao duan wen	115
+鸥鹭忘机	ou lu wang ji	212
+泡桐	pao tong	124
+琵琶行	pi pa xing	31
+平沙落雁	ping sha luo yan	230
+普庵咒	pu an zhou	211
+溥雪斋	pu xue zhai	191
+齐物论	qi wu lun	41
+七弦琴	qi xian qin	292
+泣颜回	qi yan hui	206
+气韵	qi yun	281
+乾隆斫琴法	qian long zhuo qin fa	109
+嵌螺钿	qian luo dian	236
+樵歌	qiao ge	87
+琴操	qin cao	152
+琴禅	qin chan	60
+琴道	qin dao	59
+琴德	qin de	61
+琴底	qin di	261
+琴额	qin e	251
+琴赋	qin fu	34
+琴徽	qin hui	254
+琴技	qin ji	56
+琴肩	qin jian	250
+琴经	qin jing	151
+琴论	qin lun	153
+琴律	qin lv	150
+琴面	qin mian	262
+琴瑟在御	qin se zai yu	48
+琴史	qin shi	154
+琴书大全	qin shu da quan	156
+琴尾	qin wei	248
+琴弦	qin xian	260
+琴学	qin xue	57
+琴学备要	qin xue bei yao	149
+琴学初津	qin xue chu jin	162
+琴学丛书	qin xue cong shu	164
+琴腰	qin yao	249
+琴艺	qin yi	58
+琴以载道	qin yi zai dao	52
+琴音	qin yin	276
+琴苑要录	qin yuan yao lu	158
+琴者禁也	qin zhe jin ye	36
+琴者心也	qin zhe xin ye	64
+琴轸	qin zhen	259
+情归流水	qing gui liu shui	66
+清和雅正	qing he ya zheng	79
+清微淡远	qing wei dan yuan	279
+轻微淡远	qing wei dan yuan	82
+秋鸿	qiu hong	213
+秋籁琴	qiu lai qin	98
+人生如梦	ren sheng ru meng	8
+阮籍	ruan ji	144
+散音	san yin	289
+散音抹	san yin mo	267
+杉木	sha mu	126
+山居吟	shan ju yin	89
+蛇腹断纹	she fu duan wen	116
+神奇秘谱	shen qi mi pu	174
+生漆	sheng qi	123
+声无哀乐论	sheng wu ai yue lun	33
+诗经	shi jing	50
+十三徽	shi san hui	253
+实音	shi yin	284
+守一	shou yi	71
+熟漆	shu qi	122
+双弹	shuang dan	274
+司马相如	si ma xiang ru	140
+思贤操	si xian cao	93
+丝弦古琴	si xian gu qin	294
+苏轼	su shi	10
+苏武思君	su wu si jun	210
+孙克强	sun ke qiang	131
+太古遗音	tai gu yi yin	173
+弹琴复长啸	tan qin fu chang xiao	24
+弹琴看流水	tan qin kan liu shui	4
+弹琴看月色	tan qin kan yue se	22
+唐宋旧制	tang song jiu zhi	108
+天人合一	tian ren he yi	75
+天闻阁琴谱	tian wen ge qin pu	168
+桐木	tong mu	128
+桐木面	tong mu mian	241
+万壑松	wan he song	99
+王维	wang wei	27
+王羲之	wang xi zhi	143
+卫仲乐	wei zhong le	182
+文王操	wen wang cao	91
+我有嘉宾	wo you jia bin	46
+吴景略	wu jing lue	195
+吴派	wu pai	198
+吴文光	wu wen guang	189
+乌夜啼	wu ye ti	225
+五知斋琴谱	wu zhi zhai qin pu	170
+西麓堂琴统	xi lu tang qin tong	171
+西蜀派	xi shu pai	197
+小胡笳	xiao hu jia	207
+晓汲清湘燃楚竹	xiao ji qing xiang ran chu zhu	17
+潇湘水云	xiao xiang shui yun	226
+小雅	xiao ya	47
+谢导秀	xie dao xiu	130
+心斋	xin zhai	73
+兴来忘世情	xing lai wang shi qing	3
+杏庄太音续谱	xing zhuang tai yin xu pu	169
+髹漆	xiu qi	239
+虚静	xu jing	74
+徐匡华	xu kuang hua	181
+徐立孙	xu li sun	129
+徐上瀛	xu shang ying	134
+虚音	xu yin	285
+雅乐	ya yue	277
+雅正之声	ya zheng zhi sheng	81
+烟销日出不见人	yan xiao ri chu bu jian ren	16
+雁足	yan zu	255
+阳春	yang chun	95
+阳春白雪	yang chun bai xue	94
+阳春堂琴谱	yang chun tang qin pu	159
+阳关三叠	yang guan san die	231
+杨守敬	yang shou jing	184
+杨雄	yang xiong	139
+杨宗稷	yang zong ji	192
+姚丙炎	yao bing yan	190
+以道养心	yi dao yang xin	68
+忆故人	yi gu ren	223
+猗兰操	yi lan cao	85
+以声化情	yi sheng hua qing	69
+一尊还酹江月	yi zun hai lei jiang yue	7
+银粉	yin fen	120
+音韵	yin yun	282
+音正心安	yin zheng xin an	63
+咏怀诗	yong huai shi	2
+渔歌	yu ge	88
+渔樵问答	yu qiao wen da	229
+玉磬	yu qing	102
+虞山派	yu shan pai	204
+玉石镶嵌	yu shi xiang qian	118
+渔翁	yu weng	19
+渔翁夜傍西岩宿	yu weng ye bang xi yan su	18
+余音	yu yin	283
+余音绕梁	yu yin rao liang	62
+与友人泛舟	yu you ren fan zhou	5
+岳山	yue shan	258
+査阜西	zha fu xi	177
+张孔山	zhang kong shan	133
+张子谦	zhang zi qian	186
+招隐	zhao yin	86
+轸池	zhen chi	247
+正音	zheng yin	286
+志在高山	zhi zai gao shan	67
+志在高山流水	zhi zai gao shan liu shui	37
+中和之音	zhong he zhi yin	280
+中正平和	zhong zheng ping he	83
+钟子期	zhong zi qi	147
+朱长文	zhu chang wen	137
+诸城派	zhu cheng pai	200
+祝凤鸣	zhu feng ming	178
+竹里馆	zhu li guan	26
+朱权	zhu quan	138
+祝允明	zhu yun ming	135
+庄子	zhuang zi	42
+斫琴	zhuo qin	112
+斫琴流派	zhuo qin liu pai	175
+梓木	zi mu	127
+梓木底	zi mu di	240
+自远堂琴谱	zi yuan tang qin pu	157
+走手	zou shou	269
+走音	zou yin	287
+坐忘	zuo wang	72

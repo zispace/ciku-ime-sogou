@@ -1,0 +1,18 @@
+# 词库名称: CG行业
+# 词库分类: 其他
+# 词库描述: CG行业专用名词与软件网址
+# 词条样例: 卡线、倒角、渲染、动画师、绑定师、模型网
+# 解析词数: 11
+# 解析异常: 0
+
+绑定师	bang ding shi	5
+倒角	dao jiao	10
+电脑图形学	dian nao tu xing xue	3
+动画师	dong hua shi	6
+环境遮蔽	huan jing zhe bi	9
+角色模型师	jue se mo xing shi	4
+卡线	ka xian	11
+蓝图	lan tu	8
+模型网	mo xing wang	1
+渲染	xuan ran	7
+翼狐网	yi hu wang	2

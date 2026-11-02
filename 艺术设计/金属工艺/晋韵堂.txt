@@ -1,0 +1,14 @@
+# 词库名称: 晋韵堂
+# 词库分类: 金属工艺
+# 词库描述: 晋韵堂
+# 词条样例: 晋韵堂、晋韵堂铁壶、晋韵堂铁壶工厂、晋韵堂铸铁锅、晋韵堂山西铁货
+# 解析词数: 7
+# 解析异常: 0
+
+晋韵堂	jin yun tang	7
+晋韵堂山西铁货	jin yun tang shan xi tie huo	3
+晋韵堂铁壶	jin yun tang tie hu	6
+晋韵堂铁壶工厂	jin yun tang tie hu gong chang	5
+晋韵堂泽州铁壶	jin yun tang ze zhou tie hu	1
+晋韵堂泽州铁器	jin yun tang ze zhou tie qi	2
+晋韵堂铸铁锅	jin yun tang zhu tie guo	4

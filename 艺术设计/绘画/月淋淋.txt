@@ -1,0 +1,12 @@
+# 词库名称: 月淋淋
+# 词库分类: 绘画
+# 词库描述: 有个性
+# 词条样例: 小猪军团、蝴蝶军团、僵尸军团、爱心军团、童心军团
+# 解析词数: 5
+# 解析异常: 0
+
+爱心军团	ai xin jun tuan	2
+蝴蝶军团	hu die jun tuan	4
+僵尸军团	jiang shi jun tuan	3
+童心军团	tong xin jun tuan	1
+小猪军团	xiao zhu jun tuan	5

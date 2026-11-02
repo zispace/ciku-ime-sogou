@@ -1,0 +1,8 @@
+# 词库名称: 英语绘画词汇
+# 词库分类: 绘画
+# 词库描述: 英语绘画词汇，应有尽有~~ O(∩_∩)O~~
+# 词条样例: 灰白色offwhite、烟灰色smokygray、红色red、雪白色snowywhite、淡紫色lavender、紫红mauve
+# 解析词数: 1
+# 解析异常: 0
+
+中文英文	zhong wen ying wen	1

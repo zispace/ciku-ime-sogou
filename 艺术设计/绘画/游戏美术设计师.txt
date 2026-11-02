@@ -1,0 +1,107 @@
+# 词库名称: 游戏美术设计师
+# 词库分类: 绘画
+# 词库描述: 游戏美术设计师专用词库
+# 词条样例: 云纹边框、朱红主色、皮影元素、鎏金线条、湿笔触质感、水墨粒子
+# 解析词数: 100
+# 解析异常: 0
+
+版描边	ban miao bian	85
+暴击飘字	bao ji piao zi	56
+倍率标识	bei lv biao zhi	48
+布料质感	bu liao zhi gan	35
+菜单栏	cai dan lan	20
+缠枝纹样	chan zhi wen yang	86
+场景化界面	chang jing hua jie mian	39
+车况数据	che kuang shu ju	5
+城墙纹理	cheng qiang wen li	63
+触控热区	chu kong re qu	33
+窗口化按钮	chuang kou hua an niu	12
+氮气条	dan qi tiao	10
+单位堆叠标识	dan wei dui die biao zhi	60
+等级进度条	deng ji jin du tiao	54
+底部导航	di bu dao hang	24
+动态腮红	dong tai sai hong	71
+多窗口切换	duo chuang kou qie huan	15
+飞檐轮廓	fei yan lun kuo	91
+分屏界面	fen ping jie mian	19
+高分辨率适配	gao fen bian lv shi pei	16
+滚轮滚动区	gun lun gun dong qu	17
+横屏全景	heng ping quan jing	22
+回合数面板	hui he shu mian ban	70
+计时面板	ji shi mian ban	7
+加速按钮	jia su an niu	4
+渐变高光	jian bian gao guang	80
+键盘快捷键提示	jian pan kuai jie jian ti shi	14
+金属纹理	jin shu wen li	44
+经验条	jing yan tiao	50
+卷轴界面	juan zhou jie mian	99
+军用配色	jun yong pei se	37
+卡通图标	ka tong tu biao	81
+抗性面板	kang xing mian ban	46
+科技树界面	ke ji shu jie mian	66
+夸张造型	kua zhang zao xing	79
+快捷键图标	kuai jie jian tu biao	21
+快捷栏	kuai jie lan	30
+联盟图标	lian meng tu biao	64
+领地地图	ling di di tu	67
+鎏金线条	liu jin xian tiao	93
+毛绒质感	mao rong zhi gan	77
+拟物按钮	ni wu an niu	34
+排名显示	pai ming xian shi	8
+皮革质感	pi ge zhi gan	43
+皮影元素	pi ying yuan su	94
+漂移计分	piao yi ji fen	6
+气泡对话框	qi pao dui hua kuang	75
+枪械图标	qiang xie tu biao	42
+青黛配色	qing dai pei se	88
+圈次计数器	quan ci ji shu qi	1
+全屏模式按钮	quan ping mo shi an niu	13
+赛道地图	sai dao di tu	9
+伤害数字	shang hai shu zi	55
+湿笔触质感	shi bi chu zhi gan	92
+适配圆角	shi pei yuan jiao	28
+士气值仪表盘	shi qi zhi yi biao pan	59
+手绘线条	shou hui xian tiao	76
+手势操作区	shou shi cao zuo qu	29
+收益弹窗	shou yi tan chuang	45
+鼠标悬浮效果	shu biao xuan fu xiao guo	18
+竖屏布局	shu ping bu ju	32
+竖屏弹窗	shu ping tan chuang	23
+属性图标	shu xing tu biao	53
+数值	shu zhi	49
+数值面板	shu zhi mian ban	57
+衰减数值	shuai jian shu zhi	47
+水墨粒子	shui mo li zi	89
+水墨晕染	shui mo yun ran	100
+速度表	su du biao	11
+榫卯布局	sun mao bu ju	98
+弹窗精简	tan chuang jing jian	26
+童话边框	tong hua bian kuang	78
+童趣字体	tong qu zi ti	74
+涂鸦纹理	tu ya wen li	82
+外交面板	wai jiao mian ban	61
+细节纹理	xi jie wen li	36
+下拉菜单	xia la cai dan	25
+显示	xian shi	3
+小屏优化	xiao ping you hua	27
+写实字体	xie shi zi ti	41
+悬浮图标	xuan fu tu biao	31
+阴影层次	yin ying ceng ci	40
+圆角控件	yuan jiao kong jian	72
+圆润按钮	yuan run an niu	83
+云纹边框	yun wen bian kuang	97
+战报弹窗	zhan bao tan chuang	68
+战力显示	zhan li xian shi	52
+战术面板	zhan shu mian ban	38
+阵营徽章	zhen ying hui zhang	69
+征兵按钮	zheng bing an niu	65
+指令菜单	zhi ling cai dan	62
+朱红主色	zhu hong zhu se	96
+竹简排版	zhu jian pai ban	87
+篆刻印章	zhuan ke yin zhang	90
+篆体字体	zhuan ti zi ti	95
+装备数值	zhuang bei shu zhi	51
+撞色搭配	zhuang se da pei	84
+撞色阴影	zhuang se yin ying	73
+资源进度条	zi yuan jin du tiao	58
+最佳圈速	zui jia quan su	2

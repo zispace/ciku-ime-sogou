@@ -1,0 +1,127 @@
+# 词库名称: EXO
+# 词库分类: 明星
+# 词库描述: EXO 12名成员的名字及外号 会及时更新！~
+# 词条样例: 吴凡、凡凡、凡锅、吴翻译、京城鹿少、鹿哥
+# 解析词数: 120
+# 解析异常: 0
+
+八卦兴	ba gua xing	75
+白白	bai bai	37
+白久	bai jiu	12
+白年糕	bai nian gao	5
+白少女	bai shao nv	32
+白贤	bai xian	38
+白眼忙内	bai yan mang nei	6
+爆料兴	bao liao xing	72
+边白	bian bai	36
+卞白贤	bian bai xian	40
+边伯贤	bian bo xian	39
+灿妮儿	can ni er	25
+灿七岁	can qi sui	23
+抽贤	chou xian	35
+村花	cun hua	33
+呆萌兴	dai meng xing	74
+蛋蛋	dan dan	78
+裆爷	dang ye	50
+迪欧	di ou	59
+都暻秀	dou jing xiu	62
+度哥	du ge	61
+嘟君	du jun	60
+嘟麻麻	du ma ma	57
+度庆洙	du qing zhu	63
+凡凡	fan fan	113
+凡锅	fan guo	111
+凡亲	fan qin	112
+凡爷	fan ye	110
+功夫灿	gong fu can	24
+哈尼鹿	ha ni lu	90
+黑钟	hei zhong	55
+黄子韬	huang zi tao	22
+鸡毛灿	ji mao can	27
+金包子	jin bao zi	68
+金大开	jin da kai	51
+金俊勉	jin jun mian	48
+金俊绵	jin jun mian	49
+金珉硕	jin min shuo	69
+金温柔	jin wen rou	44
+金小开	jin xiao kai	52
+金小绵	jin xiao mian	45
+金钟大	jin zhong da	66
+金钟仁	jin zhong ren	56
+京城鹿少	jing cheng lu shao	103
+惊恐嘟	jing kong du	58
+酒窝暖男	jiu wo nuan nan	70
+卷毛鹿	juan mao lu	92
+开儿	kai er	54
+开爷	kai ye	53
+孔雀哥哥	kong que ge ge	21
+雷雷	lei lei	80
+鹿八岁	lu ba sui	99
+鹿哥	lu ge	102
+鹿晗	lu han	104
+鹿鹿	lu lu	88
+鹿亲	lu qin	95
+鹿羊羊	lu yang yang	93
+鹿爷	lu ye	97
+鹿英俊	lu ying jun	96
+鹿总	lu zong	98
+玛丽莲萌鹿	ma li lian meng lu	101
+忙内	mang nei	11
+萌娜丽莎	meng na li sha	100
+绵队	mian dui	43
+绵儿	mian er	41
+绵哥	mian ge	47
+绵妈	mian ma	42
+绵少	mian shao	46
+敏敏	min min	67
+牛大龙	niu da long	115
+牛仔哥	niu zai ge	118
+牛仔仔	niu zai zai	116
+暖男鹿	nuan nan lu	89
+皮卡橙	pi ka cheng	64
+苹果鹿	ping guo lu	94
+朴灿烈	pu can lie	30
+朴美人	pu mei ren	29
+倩倩	qian qian	65
+清晨鹿	qing chen lu	87
+色魂	se hun	10
+色勋	se xun	9
+少女桃	shao nv tao	18
+世勋	shi xun	13
+薯片哥	shu pian ge	82
+泰迪灿	tai di can	28
+桃宝贝	tao bao bei	16
+桃大王	tao da wang	20
+桃儿	tao er	15
+桃老板	tao lao ban	17
+桃三岁	tao san sui	19
+天使鹿	tian shi lu	91
+吴二凡	wu er fan	105
+吴凡	wu fan	119
+吴翻译	wu fan yi	106
+吴皇	wu huang	114
+吴会飞	wu hui fei	109
+吴年糕	wu nian gao	3
+吴暖男	wu nuan nan	107
+吴三岁	wu san sui	108
+吴色魂	wu se hun	1
+吴世勋	wu shi xun	14
+吴世子	wu shi zi	2
+吴亦凡	wu yi fan	120
+小奶包	xiao nai bao	4
+笑容王子	xiao rong wang zi	26
+兴坨	xing tuo	84
+兴兴	xing xing	81
+兴兴哥	xing xing ge	79
+兴伢子	xing ya zi	83
+勋儿	xun er	8
+眼线担当	yan xian dan dang	31
+硬照小王子	ying zhao xiao wang zi	7
+仔哥	zai ge	117
+张呆呆	zhang dai dai	76
+张二兴	zhang er xing	73
+张加帅	zhang jia shuai	85
+张萌萌	zhang meng meng	77
+张五岁阿	zhang wu sui a	71
+张艺兴	zhang yi xing	86
+拽贤	zhuai xian	34

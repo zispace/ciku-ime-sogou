@@ -1,0 +1,60 @@
+# 词库名称: 风云
+# 词库分类: 动漫
+# 词库描述: 该字库是关于香港漫画风云中的名词做的补充。
+# 词条样例: 易风、玄阴十二剑、排云掌、撕天排云、神风动
+# 解析词数: 53
+# 解析异常: 0
+
+傲寒六绝	ao han liu jue	36
+败亡之剑	bai wang zhi jian	13
+步惊云	bu jing yun	46
+步天	bu tian	49
+痴断肠	chi duan chang	9
+大同剑	da tong jian	14
+大邪王	da xie wang	30
+断浪	duan lang	44
+断帅	duan shuai	3
+横眉冷	heng mei leng	8
+怀空	huai kong	24
+怀灭	huai mie	23
+皇影	huang ying	2
+剑留痕	jian liu hen	19
+剑流星	jian liu xing	18
+剑流云	jian liu yun	17
+劫蟒	jie mang	12
+惊寂	jing ji	35
+九狼逐日	jiu lang zhu ri	20
+绝无神	jue wu shen	5
+绝心	jue xin	6
+困愁城	kun chou cheng	11
+雷厉风行	lei li feng xing	38
+龙元	long yuan	21
+马荣成	ma rong cheng	26
+慕应雄	mu ying xiong	15
+聂风	nie feng	53
+怒问天	nu wen tian	10
+排云掌	pai yun zhang	40
+破军	po jun	51
+秦霜	qin shuang	52
+三分归元气	san fen gui yuan qi	31
+僧皇	seng huang	7
+杀破狼	sha po lang	43
+神锋	shen feng	48
+神风动	shen feng dong	37
+十强武者	shi qiang wu zhe	28
+撕天排云	si tian pai yun	39
+贪狼	tan lang	34
+天池十二煞	tian chi shi er sha	47
+天命刀	tian ming dao	29
+天刃	tian ren	33
+天霜拳	tian shuang quan	16
+铁狂屠	tie kuang tu	22
+无名	wu ming	45
+武无敌	wu wu di	27
+小武	xiao wu	42
+雄霸	xiong ba	32
+玄阴十二剑	xuan yin shi er jian	41
+颜盈	yan ying	4
+易风	yi feng	50
+隐剑流	yin jian liu	1
+郑问	zheng wen	25

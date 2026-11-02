@@ -1,0 +1,107 @@
+# 词库名称: hhhh
+# 词库分类: 电视
+# 词库描述: hhhhh
+# 词条样例: 阿狗阿猫、阿弥陀佛、阿世取容、熟视无睹、挨肩搭背
+# 解析词数: 100
+# 解析异常: 0
+
+阿鼻地狱	a bi di yu	100
+阿狗阿猫	a gou a mao	99
+阿姑阿翁	a gu a weng	98
+阿家阿翁	a jia a weng	97
+阿娇金屋	a jiao jin wu	96
+阿猫阿狗	a mao a gou	95
+哀哀父母	ai ai fu mu	83
+哀哀欲绝	ai ai yu jue	82
+爱别离苦	ai bie li ku	11
+哀兵必胜	ai bing bi sheng	81
+爱博而情不专	ai bo er qing bu zhuan	10
+爱不忍释	ai bu ren shi	9
+爱不释手	ai bu shi shou	8
+爱才如渴	ai cai ru ke	7
+爱财如命	ai cai ru ming	4
+爱才如命	ai cai ru ming	6
+爱才若渴	ai cai ruo ke	5
+挨冻受饿	ai dong shou e	33
+哀而不伤	ai er bu shang	80
+挨风缉缝	ai feng ji feng	32
+捱风缉缝	ai feng ji feng	19
+爱富嫌贫	ai fu xian pin	3
+哀感天地	ai gan tian di	79
+哀感顽艳	ai gan wan yan	78
+哀感中年	ai gan zhong nian	77
+哀告宾服	ai gao bin fu	76
+爱国如家	ai guo ru jia	2
+爱鹤失众	ai he shi zhong	1
+哀鸿遍地	ai hong bian di	75
+哀鸿遍野	ai hong bian ye	44
+哀毁骨立	ai hui gu li	43
+哀毁瘠立	ai hui ji li	42
+挨家挨户	ai jia ai hu	31
+挨肩并足	ai jian bing zu	30
+挨肩擦膀	ai jian ca bang	29
+挨肩擦背	ai jian ca bei	28
+挨肩擦脸	ai jian ca lian	27
+挨肩搭背	ai jian da bei	26
+挨肩叠背	ai jian die bei	25
+哀梨蒸食	ai li zheng shi	41
+挨门逐户	ai men zhu hu	24
+哀莫大于心死	ai mo da yu xin si	40
+蔼然可亲	ai ran ke qin	13
+蔼然仁者	ai ran ren zhe	12
+矮人观场	ai ren guan chang	18
+矮人看场	ai ren kan chang	17
+矮人看戏	ai ren kan xi	16
+捱三顶四	ai san ding si	21
+挨三顶五	ai san ding wu	23
+捱三顶五	ai san ding wu	20
+挨山塞海	ai shan sai hai	22
+哀声叹气	ai sheng tan qi	39
+唉声叹气	ai sheng tan qi	34
+哀丝豪竹	ai si hao zhu	38
+哀思如潮	ai si ru chao	37
+哀天叫地	ai tian jiao di	36
+哀痛欲绝	ai tong yu jue	35
+矮子观场	ai zi guan chang	15
+矮子看戏	ai zi kan xi	14
+阿弥陀佛	e mi tuo fo	94
+阿其所好	e qi suo hao	93
+阿世盗名	e shi dao ming	91
+阿世媚俗	e shi mei su	90
+阿世取容	e shi qu rong	89
+阿时趋俗	e shi qu su	92
+阿意取容	e yi qu rong	88
+阿谀谄媚	e yu chan mei	87
+阿谀奉承	e yu feng cheng	85
+阿谀逢迎	e yu feng ying	86
+阿谀取容	e yu qu rong	84
+守正不挠	shou zheng bu nao	59
+守正不桡	shou zheng bu rao	58
+收之桑榆	shou zhi sang yu	57
+受制于人	shou zhi yu ren	56
+寿终正寝	shou zhong zheng qin	55
+守株待兔	shou zhu dai tu	54
+手足重茧	shou zu chong jian	53
+手足胼胝	shou zu pian zhi	52
+手足失措	shou zu shi cuo	51
+手足无措	shou zu wu cuo	50
+首足异处	shou zu yi chu	49
+手足异处	shou zu yi chu	48
+手足之情	shou zu zhi qing	47
+数白论黄	shu bai lun huang	46
+束贝含犀	shu bei han xi	45
+束身就缚	shu shen jiu fu	74
+束身受命	shu shen shou ming	73
+殊深轸念	shu shen zhen nian	72
+束身自爱	shu shen zi ai	71
+束身自好	shu shen zi hao	70
+束身自修	shu shen zi xiu	69
+书声朗朗	shu sheng lang lang	67
+书声琅琅	shu sheng lang lang	68
+书生之见	shu sheng zhi jian	66
+熟视无睹	shu shi wu du	65
+鼠屎汙羹	shu shi wu geng	63
+鼠屎污羹	shu shi wu geng	64
+漱石枕流	shu shi zhen liu	62
+束手待毙	shu shou dai bi	61
+束手待死	shu shou dai si	60

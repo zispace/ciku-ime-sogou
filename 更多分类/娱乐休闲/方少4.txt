@@ -1,0 +1,71 @@
+# 词库名称: 方少4
+# 词库分类: 汽车
+# 词库描述: 可以改装房车的车型
+# 词条样例: 依维柯欧胜中轴、大通V八零短轴、大通V八零轴距、福特新全顺短轴、福特新全顺轴距、新世代全顺短轴
+# 解析词数: 64
+# 解析异常: 0
+
+长安跨越	chang an kua yue	26
+长安轻卡	chang an qing ka	9
+长安睿行	chang an rui xing	27
+长轴高顶	chang zhou gao ding	3
+长轴中顶	chang zhou zhong ding	4
+超高顶	chao gao ding	2
+大运轻卡	da yun qing ka	11
+东风多利卡	dong feng duo li ka	19
+东风凯普特	dong feng kai pu te	18
+东风御风	dong feng yu feng	33
+东风御风短轴	dong feng yu feng duan zhou	46
+东风御风中轴	dong feng yu feng zhong zhou	44
+东风御风轴	dong feng yu feng zhou	45
+东风御风轴距	dong feng yu feng zhou ju	43
+短轴低顶	duan zhou di ding	8
+短轴中顶	duan zhou zhong ding	7
+福特全顺	fu te quan shun	36
+福特新全顺短轴	fu te xin quan shun duan zhou	58
+福特新全顺中轴	fu te xin quan shun zhong zhou	56
+福特新全顺轴距	fu te xin quan shun zhou ju	57
+福田奥铃	fu tian ao ling	25
+福田欧马可	fu tian ou ma ke	24
+福田图雅诺	fu tian tu ya nuo	31
+加高	jia gao	1
+江淮骏铃	jiang huai jun ling	23
+江淮帅铃	jiang huai shuai ling	22
+江淮星锐	jiang huai xing rui	32
+江淮星锐长轴	jiang huai xing rui chang zhou	39
+江淮星锐短轴	jiang huai xing rui duan zhou	42
+江淮星锐中轴	jiang huai xing rui zhong zhou	40
+江淮星锐轴距	jiang huai xing rui zhou ju	41
+江铃福顺	jiang ling fu shun	34
+江铃福顺长轴	jiang ling fu shun chang zhou	47
+江铃福顺短轴	jiang ling fu shun duan zhou	50
+江铃福顺中轴	jiang ling fu shun zhong zhou	48
+江铃福顺轴距	jiang ling fu shun zhou ju	49
+江铃凯运	jiang ling kai yun	21
+江铃顺达	jiang ling shun da	20
+解放虎威	jie fang hu wei	17
+金杯大海狮	jin bei da hai shi	29
+金杯海狮	jin bei hai shi	30
+金杯轻卡	jin bei qing ka	10
+庆铃五十铃	qing ling wu shi ling	13
+陕汽德龙	shan qi de long	14
+五菱征程	wu ling zheng cheng	28
+新世代全顺	xin shi dai quan shun	35
+新世代全顺长轴	xin shi dai quan shun chang zhou	51
+新世代全顺短轴	xin shi dai quan shun duan zhou	55
+新世代全顺中轴	xin shi dai quan shun zhong zhou	53
+新世代全顺轴	xin shi dai quan shun zhou	52
+新世代全顺轴距	xin shi dai quan shun zhou ju	54
+依维柯得意	yi wei ke de yi	37
+依维柯得意长轴	yi wei ke de yi chang zhou	59
+依维柯得意短轴	yi wei ke de yi duan zhou	61
+依维柯得意轴距	yi wei ke de yi zhou ju	60
+依维柯欧胜	yi wei ke ou sheng	38
+依维柯欧胜短轴	yi wei ke ou sheng duan zhou	64
+依维柯欧胜中轴	yi wei ke ou sheng zhong zhou	62
+依维柯欧胜轴距	yi wei ke ou sheng zhou ju	63
+跃进轻卡	yue jin qing ka	12
+重汽悍将	zhong qi han jiang	15
+重汽豪沃	zhong qi hao wo	16
+中轴高顶	zhong zhou gao ding	5
+中轴中顶	zhong zhou zhong ding	6

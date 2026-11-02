@@ -1,0 +1,185 @@
+# 词库名称: 圣斗士星矢 冥王神话 TheLostCanvas
+# 词库分类: 圣斗士
+# 词库描述: 包括冥王神话LC中的人名和招式名（含通译和港译），不包括星座名和星宿名等，建议和http://pinyin.sogou.com/dict/cell.php?id=12477词库一起使用。 截止170话的应该是全了吧……欢迎补完。
+# 词条样例: 车田正美、手代木史织、天马、勇卡斯、史昂、薛安
+# 解析词数: 178
+# 解析异常: 0
+
+阿鲁巴非卡	a lu ba fei ka	111
+阿鲁迪巴	a lu di ba	157
+阿释靡达	a shi mi da	137
+阿释密达	a shi mi da	138
+阿斯普洛斯	a si pu luo si	151
+爱德华	ai de hua	43
+艾尔斯特	ai er si te	120
+艾尔熙德	ai er xi de	121
+艾亚哥斯	ai ya ge si	71
+暗黑香氛	an hei xiang fen	40
+奥涅依洛斯	ao nie yi luo si	84
+巴连达因	ba lian da yin	29
+巴璐蒂塔	ba lu di ta	1
+拜奥雷特	bai ao lei te	62
+白礼	bai li	101
+碧亚克	bi ya ke	56
+波塞冬	bo sai dong	18
+布雷里奥	bu lei li ao	165
+车田正美	che tian zheng mei	177
+赤色巨星	chi se ju xing	125
+虫绳索阵	chong sheng suo zhen	37
+虫足带	chong zu dai	38
+达古拉斯	da gu la si	167
+达拿都斯	da na du si	88
+德弗特洛斯	de fu te luo si	150
+等离子闪电光速拳	deng li zi shan dian guang su quan	139
+砥草	di cao	22
+笛捷尔	di jie er	117
+迪捷奴	di jie nu	116
+地狱咆哮	di yu pao xiao	53
+地狱同行	di yu tong hang	50
+独角飞奔	du jiao fei ben	169
+独角兽飞奔	du jiao shou fei ben	170
+噩梦声呐	e meng sheng na	4
+法拉奥	fa la ao	33
+费多尔	fei duo er	60
+费烈基斯	fei lie ji si	54
+飞跃巨石	fei yue ju shi	118
+弗列基亚斯	fu lie ji ya si	55
+哥顿	ge dun	24
+格雷高	ge lei gao	34
+哈古雷尔	ha gu lei er	100
+哈斯加度	ha si jia du	154
+哈斯加特	ha si jia te	156
+幻塔索斯	huan ta suo si	82
+皇家恶魔玫瑰	huang jia e mo mei gui	109
+皇家魔宫玫瑰	huang jia mo gong mei gui	110
+辉火	hui huo	66
+吉保	ji bao	48
+极光处刑	ji guang chu xing	114
+基加特	ji jia te	42
+积尸气鬼苍焰	ji shi qi gui cang yan	144
+积尸气魂葬破	ji shi qi hun zang po	143
+积尸气冥界波	ji shi qi ming jie bo	147
+积尸气如意灵临	ji shi qi ru yi ling lin	21
+积尸气转灵波	ji shi qi zhuan ling bo	98
+迦楼罗振翅	jia lou luo zhen chi	69
+巨斧碎击	ju fu sui ji	23
+巨蟹钳杀	ju xie qian sha	145
+巨型号角	ju xing hao jiao	153
+巨翼翔风	ju yi xiang feng	75
+绝焰安达里士	jue yan an da li shi	9
+均衡诅咒	jun heng zu zhou	32
+卡尔迪亚	ka er di ya	128
+卡路狄亚	ka lu di ya	129
+卡卢希亚	ka lu xi ya	13
+卡奇斯	ka qi si	166
+卡戎	ka rong	31
+恐怖天命	kong bu tian ming	85
+奎恩	kui en	26
+拉达曼迪斯	la da man di si	74
+莱米	lai mi	39
+勒命尖叫	le ming jian jiao	57
+雷古鲁斯	lei gu lu si	142
+磷气	lin qi	146
+六道轮回	liu dao lun hui	135
+路拿	lu na	11
+路尼	lu ni	10
+庐山百龙霸	lu shan bai long ba	131
+庐山龙飞翔	lu shan long fei xiang	130
+马尼戈特	ma ni ge te	148
+梦幻四神	meng huan si shen	5
+米诺斯	mi nuo si	79
+米若斯	mi ruo si	78
+冥王神话	ming wang shen hua	178
+墨菲斯	mo fei si	81
+魔鬼毒玫瑰	mo gui du mei gui	107
+尼奥比	ni ao bi	41
+尼告鲁斯	ni gao lu si	141
+帕尔蒂塔	pa er di ta	2
+帕露缇达	pa lu ti da	12
+潘多拉	pan duo la	19
+切希尔	qie xi er	44
+丘布	qiu bu	49
+让叶	rang ye	164
+日冕疾风	ri mian ji feng	65
+萨莎	sa sha	175
+塞琳莎	sai lin sha	95
+赛奇	sai qi	103
+瑟拉菲娜	se la fei na	14
+沙罗	sha luo	94
+闪电光速拳	shan dian guang su quan	140
+深红刺针	shen hong ci zhen	126
+深红荆棘	shen hong jing ji	104
+神圣之柱	shen sheng zhi zhu	15
+深渊恐惧	shen yuan kong ju	86
+圣辰闪耀脉冲	sheng chen shan yao mai chong	122
+圣剑	sheng jian	119
+史昂	shi ang	162
+施捷冯斯	shi jie feng si	123
+食人鱼玫瑰	shi ren yu mei gui	108
+史坦德	shi tan de	51
+手代木史织	shou dai mu shi zhi	176
+守护符之牢笼	shou hu fu zhi lao long	99
+守护者之神谕	shou hu zhe zhi shen yu	80
+曙光女神之宽恕	shu guang nv shen zhi kuan shu	113
+水镜	shui jing	67
+水晶墙	shui jing qiang	158
+死亡信使	si wang xin shi	47
+锁魂永生纹	suo hun yong sheng wen	64
+塔那托斯	ta na tuo si	87
+泰坦新星	tai tan xin xing	152
+提纳奥	ti na ao	93
+天鹫喷射风	tian jiu pen she feng	68
+天空霸邪魑魅魍魉	tian kong ba xie chi mei wang liang	133
+天马	tian ma	174
+天马彗星拳	tian ma hui xing quan	172
+天马流星拳	tian ma liu xing quan	173
+甜蜜巧克力	tian mi qiao ke li	3
+天魔降伏	tian mo xiang fu	136
+天舞宝轮	tian wu bao lun	134
+童虎	tong hu	132
+维奥雷特	wei ao lei te	63
+韦伯	wei bo	45
+维罗妮卡	wei luo ni ka	35
+温柏	wen bai	46
+希多鲁	xi duo lu	59
+西捷	xi jie	102
+西路费都	xi lu fei dou	28
+希普诺斯	xi pu nuo si	90
+希绪弗斯	xi xu fu si	124
+翔翼轰鸣	xiang yi hong ming	72
+星辰傀儡线	xing chen kui lei xian	77
+星尘旋转	xing chen xuan zhuan	159
+猩红毒针	xing hong du zhen	127
+星屑旋转功	xing xie xuan zhuan gong	160
+休普诺斯	xiu pu nuo si	91
+修普诺斯	xiu pu nuo si	7
+旋转铁桨	xuan zhuan tie jiang	30
+薛安	xue an	161
+血花刀剪	xue hua dao jian	25
+血腥白玫瑰	xue xing bai mei gui	105
+血腥玫瑰	xue xing mei gui	106
+雅柏菲卡	ya bai fei ka	8
+亚杜拉	ya du la	96
+亚尔迪巴朗	ya er di ba lang	155
+亚伦	ya lun	92
+雅帕菲卡	ya pa fei ka	112
+亚特拉	ya te la	97
+压制尖叫	ya zhi jian jiao	58
+湮灭穹风	yan mie qiong feng	27
+杳马	yao ma	20
+耶人	ye ren	171
+伊刻罗斯	yi ke luo si	83
+异域放逐	yi yu fang zhu	89
+银河幻灭	yin he huan mie	70
+银河星爆	yin he xing bao	149
+影缝	ying feng	61
+永恒睡眠	yong heng shui mian	6
+勇卡斯	yong ka si	168
+尤尼迪	you ni di	17
+尤尼提	you ni ti	16
+由素莉华	you su li hua	163
+宇宙提线木偶	yu zhou ti xian mu ou	76
+哲洛斯	zhe luo si	36
+震鸣地狱	zhen ming di yu	52
+钻石星尘	zuan shi xing chen	115
+最大警戒	zui da jing jie	73

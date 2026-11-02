@@ -1,0 +1,70 @@
+# 词库名称: 09年汽车词库11月版
+# 词库分类: 汽车
+# 词库描述: 本词库特点： 1.几乎涵盖汽车界所有车名术语等 2.让你在汽车网发帖更加畅快 3.大家支持本人的词库吧，本人的词库每月会创建一个，给你第一时间的汽车资讯
+# 词条样例: 奇瑞、比亚迪、绚丽、丰田、雷克萨斯、布加迪
+# 解析词数: 63
+# 解析异常: 0
+
+安全带	an quan dai	25
+安全带插销	an quan dai cha xiao	23
+安全气囊	an quan qi nang	26
+八个喇叭	ba ge la ba	13
+百分之九十	bai fen zhi jiu shi	24
+百公里加速	bai gong li jia su	45
+百公里油耗	bai gong li you hao	44
+宝马	bao ma	49
+奔驰	ben chi	53
+本田	ben tian	31
+比亚迪	bi ya di	60
+波罗	bo luo	40
+布加迪	bu jia di	47
+长城	chang cheng	58
+抄袭	chao xi	59
+大众	da zhong	43
+单碟播放	dan die bo fang	14
+东方之子	dong fang zhi zi	62
+多碟播放	duo die bo fang	15
+飞度	fei du	29
+风范	feng fan	28
+丰田	feng tian	51
+福瑞迪	fu rui di	19
+国三	guo san	6
+国四	guo si	5
+好词库	hao ci ku	2
+混合动力车	hun he dong li che	8
+混血车	hun xue che	9
+嘉峪	jia yu	54
+进口车	jin kou che	10
+尽在本人	jin zai ben ren	1
+精灵	jing ling	56
+酷尚	ku shang	38
+酷熊	ku xiong	55
+朗逸	lang yi	42
+雷克萨斯	lei ke sa si	50
+迈腾	mai teng	36
+梅赛德斯	mei sai de si	52
+欧三	ou san	4
+欧四	ou si	3
+帕萨特	pa sa te	35
+排放标准	pai fang biao zhun	7
+跑车	pao che	48
+气囊不开	qi nang bu kai	22
+奇瑞	qi rui	63
+瑞虎	rui hu	61
+上海大众	shang hai da zhong	32
+思迪	si di	27
+思域	si yu	20
+速腾	su teng	37
+途欢	tu huan	39
+威驰	wei chi	21
+威龙	wei long	46
+无钥匙	wu yao shi	17
+新宝来	xin bao lai	41
+新领驭	xin ling yu	34
+绚丽	xuan li	57
+轩逸	xuan yi	18
+雅阁	ya ge	30
+一键启动	yi jian qi dong	16
+一汽大众	yi qi da zhong	33
+真皮座椅	zhen pi zuo yi	12
+自主品牌	zi zhu pin pai	11

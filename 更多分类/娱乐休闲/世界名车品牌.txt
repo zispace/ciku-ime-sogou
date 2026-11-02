@@ -1,0 +1,93 @@
+# 词库名称: 世界名车品牌
+# 词库分类: 汽车
+# 词库描述: 这里有最丰富的世界名车品牌
+# 词条样例: 阿斯顿马丁、路虎、通用、克莱斯勒、悍马
+# 解析词数: 86
+# 解析异常: 0
+
+阿尔法罗密欧	a er fa luo mi ou	3
+阿斯顿马丁	a si dun ma ding	84
+奥迪	ao di	67
+宝马	bao ma	68
+保时捷	bao shi jie	66
+奔驰	ben chi	70
+本田	ben tian	25
+比亚迪	bi ya di	59
+标志	biao zhi	61
+别克	bie ke	80
+宾利	bin li	81
+布加迪	bu jia di	60
+长安	chang an	5
+长城	chang cheng	16
+长丰猎豹	chang feng lie bao	58
+昌河	chang he	4
+大发	da fa	44
+大宇	da yu	15
+大众	da zhong	65
+道奇	dao qi	73
+东风	dong feng	10
+法拉利	fa la li	30
+飞碟	fei die	57
+菲亚特	fei ya te	27
+丰田	feng tian	24
+风行	feng xing	55
+福迪	fu di	56
+福特	fu te	79
+哈飞	ha fei	8
+悍马	han ma	71
+红旗	hong qi	13
+华普	hua pu	45
+黄海	huang hai	48
+吉利	ji li	42
+吉普	ji pu	72
+江淮	jiang huai	40
+江铃	jiang ling	39
+捷豹	jie bao	41
+解放	jie fang	7
+金杯	jin bei	46
+凯迪拉克	kai di la ke	78
+克莱斯勒	ke lai si le	76
+兰博基尼	lan bo ji ni	28
+劳斯莱斯	lao si lai si	86
+雷克萨斯	lei ke sa si	23
+雷诺	lei nuo	62
+力帆	li fan	36
+莲花	lian hua	37
+林肯	lin ken	75
+铃木	ling mu	17
+凌志	ling zhi	1
+路虎	lu hu	82
+罗孚	luo fu	83
+玛莎拉蒂	ma sha la di	29
+马自达	ma zi da	22
+迈巴赫	mai ba he	69
+美洲虎	mei zhou hu	85
+名爵	ming jue	35
+尼桑	ni sang	2
+欧宝	ou bao	63
+讴歌	ou ge	43
+奇瑞	qi rui	11
+起亚	qi ya	32
+庆铃	qing ling	33
+日产	ri chan	20
+荣威	rong wei	54
+三菱	san ling	21
+世爵	shi jue	53
+双龙	shuang long	14
+斯巴鲁	si ba lu	19
+斯柯达	si ke da	64
+通用	tong yong	77
+沃尔沃	wo er wo	26
+五菱	wu ling	6
+五十铃	wu shi ling	38
+无线	wu xian	12
+现代	xian dai	18
+雪弗兰	xue fu lan	74
+雪铁龙	xue tie long	31
+一汽	yi qi	9
+依维柯	yi wei ke	34
+英菲尼迪	ying fei ni di	49
+中华	zhong hua	47
+中顺	zhong shun	52
+众泰	zhong tai	50
+中兴	zhong xing	51

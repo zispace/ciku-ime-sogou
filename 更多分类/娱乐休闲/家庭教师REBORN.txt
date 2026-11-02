@@ -1,0 +1,302 @@
+# 词库名称: 家庭教师REBORN
+# 词库分类: 家庭教师Reborn
+# 词库描述: 家庭教师REBORN
+# 词条样例: 狱寺、六道骸、雲雀恭弥、恭弥、雷之守护者、晴之守护者
+# 解析词数: 295
+# 解析异常: 0
+
+阿尔克巴雷诺	a er ke ba lei nuo	197
+阿纲	a gang	222
+爱丽丝	ai li si	2
+艾斯托拉涅欧家族	ai si tuo la nie ou jia zu	50
+安翠欧	an cui ou	209
+暗杀部队	an sha bu dui	71
+巴吉尔	ba ji er	235
+巴吉鲁	ba ji lu	236
+巴利安	ba li an	239
+巴伊沙納	ba yi sha na	10
+白纲	bai gang	215
+白骸	bai hai	216
+白兰	bai lan	217
+白魔咒	bai mo zhou	5
+白云	bai yun	214
+半彭哥列指环	ban peng ge lie zhi huan	88
+棒球笨蛋	bang qiu ben dan	200
+暴蛇烈霸	bao she lie ba	33
+爆炸头	bao zha tou	135
+贝尔	bei er	141
+贝尔菲戈尔	bei er fei ge er	142
+被诅咒的婴儿	bei zu zhou de ying er	67
+碧安琪	bi an qi	238
+碧洋琪	bi yang qi	237
+兵器匣	bing qi xia	19
+并盛	bing sheng	246
+并盛中学	bing sheng zhong xue	247
+波维诺	bo wei nuo	130
+波维诺家族	bo wei nuo jia zu	131
+不良少年	bu liang shao nian	78
+彩虹之子	cai hong zhi zi	66
+草壁	cao bi	224
+超直感	chao zhi gan	166
+城岛犬	cheng dao quan	171
+赤炎之矢	chi yan zhi shi	18
+初代	chu dai	96
+初代首领	chu dai shou ling	92
+畜生道	chu sheng dao	256
+初雾	chu wu	95
+初云	chu yun	94
+蠢牛	chun niu	133
+大空指环	da kong zhi huan	165
+大人蓝波	da ren lan bo	104
+大人一平	da ren yi ping	105
+迪诺	di nuo	226
+地狱道	di yu dao	258
+地獄戒指	di yu jie zhi	29
+电狐	dian hu	15
+電擊角	dian ji jiao	60
+电击皮肤	dian ji pi fu	132
+动物匣	dong wu xia	20
+多玛佐家族	duo ma zuo jia zu	97
+饿鬼道	e gui dao	257
+繁吹雨	fan chui yu	44
+饭田利信	fan tian li xin	198
+憤怒之炎	fen nu zhi yan	62
+风纪委员会	feng ji wei yuan hui	250
+风纪委员长	feng ji wei yuan zhang	249
+凤梨头	feng li tou	83
+风太	feng tai	181
+复仇者监狱	fu chou zhe jian yu	182
+浮萍拐	fu ping guai	59
+附身弹	fu shen dan	149
+纲吉	gang ji	221
+纲君	gang jun	219
+剛之炎	gang zhi yan	55
+高桥广树	gao qiao guang shu	170
+高桥広树	gao qiao guang shu	169
+高三元	gao san yuan	75
+哥拉莫斯卡	ge la mo si ka	124
+恭弥	gong mi	284
+古羅	gu luo	13
+国分优香里	guo fen you xiang li	203
+骸纲	hai gang	282
+骸幻想	hai huan xiang	9
+海军潜水奇袭部队	hai jun qian shui qi xi bu dui	86
+骸鹰	hai ying	126
+骸云	hai yun	283
+骸云王道	hai yun wang dao	191
+汉我流	han wo liu	17
+黑川花	hei chuan hua	110
+黑魔咒	hei mo zhou	6
+黑手党	hei shou dang	243
+黑手党乐园	hei shou dang le yuan	87
+黑曜	hei yao	186
+黑曜军	hei yao jun	183
+黑曜篇	hei yao pian	184
+黑曜中学	hei yao zhong xue	185
+花椰菜怪物	hua ye cai guai wu	107
+幻海牛	huan hai niu	11
+幻觉	huan jue	1
+幻骑士	huan qi shi	233
+幻术士	huan shu shi	232
+幻术师	huan shu shi	231
+吉留涅羅	ji liu nie luo	7
+吉留涅羅家族	ji liu nie luo jia zu	26
+基西尼亞	ji xi ni ya	12
+极限	ji xian	121
+极限太阳	ji xian tai yang	119
+極限英格拉姆	ji xian ying ge la mu	35
+集英社	ji ying she	80
+加百罗涅家族	jia bai luo nie jia zu	114
+家光	jia guang	188
+鲛冲击	jiao chong ji	36
+鮫特攻	jiao te gong	37
+鮫之牙	jiao zhi ya	38
+饺子拳	jiao zi quan	102
+杰索家族	jie suo jia zu	25
+津嘉	jin jia	24
+近藤隆	jin teng long	199
+津田健次郎	jin tian jian ci lang	178
+井上优	jing shang you	201
+京子	jing zi	266
+車軸雨	ju zhou yu	47
+可乐尼诺	ke le ni nuo	227
+骷髅	ku lou	228
+库洛姆	ku luo mu	230
+库洛姆骷髅	ku luo mu ku lou	229
+拉尔	la er	194
+拉尔米尔琪	la er mi er qi	195
+蓝波	lan bo	269
+蓝波大人	lan bo da ren	68
+兰恰	lan qia	151
+岚之火焰	lan zhi huo yan	158
+岚之守护者	lan zhi shou hu zhe	280
+岚之指环	lan zhi zhi huan	164
+兰兹阿	lan zi a	152
+了平	le ping	267
+雷電裝填	lei dian zhuang tian	61
+雷欧	lei ou	74
+雷之火焰	lei zhi huo yan	156
+雷之守护者	lei zhi shou hu zhe	278
+雷之指环	lei zhi zhi huan	162
+里包恩	li bao en	270
+豊永利行	li yong li xing	175
+列恩	lie en	193
+列维	lie wei	129
+列维尔坦	lie wei er tan	72
+零地点突破	ling di dian tu po	54
+零地点突破初代版本	ling di dian tu po chu dai ban ben	52
+零地点突破改	ling di dian tu po gai	53
+零届点突破	ling jie dian tu po	51
+六道	liu dao	290
+六道骸	liu dao hai	289
+六道轮回	liu dao lun hui	259
+留客雨	liu ke yu	45
+路斯利亚	lu si li ya	118
+路西利亚	lu xi li ya	117
+罗马利奥	luo ma li ao	225
+罗密欧	luo mi ou	234
+玛雷戒指	ma lei jie zhi	21
+玛蒙	ma meng	140
+梅洛尼基地	mei luo ni ji di	16
+门外顾问	men wai gu wen	90
+米爾菲歐雷	mi er fei ou lei	64
+迷恋樱花	mi lian ying hua	192
+密鲁菲奥雷	mi lu fei ao lei	244
+密鲁菲欧雷	mi lu fei ou lei	245
+莫斯卡	mo si ka	123
+莫斯卡王	mo si ka wang	122
+木内秀信	mu nei xiu xin	177
+内藤龙祥	nei teng long xiang	98
+逆卷雨	ni juan yu	46
+彭哥列	peng ge lie	274
+彭格列	peng ge lie	273
+彭哥列指环	peng ge lie zhi huan	241
+彭格列指环	peng ge lie zhi huan	242
+蓬蓬头	peng peng tou	134
+凭依弹	ping yi dan	150
+千蛇烈霸	qian she lie ba	34
+千种	qian zhong	172
+千紫毒萬紅	qian zi du wan gong	58
+乔托	qiao tuo	93
+切爾貝羅	qie er bei luo	8
+晴之火焰	qing zhi huo yan	155
+晴之守护者	qing zhi shou hu zhe	277
+晴之指环	qing zhi zhi huan	161
+秋雨	qiu yu	42
+拳击笨蛋	quan ji ben dan	120
+群聚	qun ju	77
+人间道	ren jian dao	254
+溶解毒櫻餅	rong jie du ying bing	57
+柔之炎	rou zhi yan	56
+入江正一	ru jiang zheng yi	213
+三叉戟	san cha ji	252
+三叉戟夏马尔	san cha ji xia ma er	100
+三浦春	san pu chun	264
+山本	shan ben	292
+山本刚	shan ben gang	113
+山本武	shan ben wu	291
+山纲	shan gang	206
+山狱	shan yu	260
+山芋	shan yu	261
+柿本	shi ben	173
+柿本千种	shi ben qian zhong	174
+食草动物	shi cao dong wu	76
+十代目	shi dai mu	272
+十代首领	shi dai shou ling	271
+时光旅行	shi guang lv xing	210
+史卡鲁	shi ka lu	85
+市瀬秀和	shi lai xiu he	202
+十年后火箭炮	shi nian hou huo jian pao	263
+十年後火箭筒	shi nian hou huo jian tong	63
+十年后篇	shi nian hou pian	70
+十年火箭炮	shi nian huo jian pao	262
+时雨苍燕流	shi yu cang yan liu	139
+时雨金时	shi yu jin shi	138
+双拐	shuang guai	251
+斯贝尔比	si bei er bi	73
+四劍	si jian	30
+斯夸罗	si kua luo	136
+斯帕纳	si pa na	223
+死气弹	si qi dan	205
+死气火焰	si qi huo yan	204
+死气丸	si qi wan	89
+死气状态	si qi zhuang tai	99
+太猿	tai yuan	180
+叹息弹	tan xi dan	91
+特殊弹	te shu dan	148
+天道	tian dao	253
+天野明	tian ye ming	218
+跳马	tiao ma	115
+跳马迪诺	tiao ma di nuo	116
+同音动漫	tong yin dong man	112
+筒子定时炸弹	tong zi ding shi zha dan	103
+威尔蒂	wei er di	84
+未来篇	wei lai pian	69
+委员长	wei yuan zhang	248
+蜈蚣戒指	wu gong jie zhi	28
+五月雨	wu yue yu	48
+雾之火焰	wu zhi huo yan	153
+雾之守护者	wu zhi shou hu zhe	275
+雾之指环	wu zhi zhi huan	159
+匣兵器	xia bing qi	22
+夏玛尔	xia ma er	143
+夏马尔	xia ma er	146
+夏玛鲁	xia ma lu	145
+夏马鲁	xia ma lu	144
+匣子	xia zi	23
+相扑大会	xiang pu da hui	111
+小春	xiao chun	265
+小麻雀	xiao ma que	82
+篠突雨	xiao tu yu	43
+小正	xiao zheng	211
+形状记忆	xing zhuang ji yi	168
+修罗道	xiu luo dao	255
+嘘嘘老太婆	xu xu lao tai po	108
+嘘嘘婆婆	xu xu po po	109
+燕特攻	yan te gong	40
+炎之鐵槌	yan zhi tie chui	32
+燕之嘴	yan zhi zui	39
+妖话	yao hua	3
+咬杀	yao sha	128
+野猿	ye yuan	106
+一平	yi ping	268
+医生夏马尔	yi sheng xia ma er	101
+隱密戒指	yin mi jie zhi	27
+映照雨	ying zhao yu	41
+有毒料理	you du liao li	196
+右眼	you yan	49
+狱纲	yu gang	207
+雨猫头鹰	yu mao tou ying	14
+狱寺	yu si	295
+狱寺凖人	yu si zhun ren	293
+雨之火焰	yu zhi huo yan	157
+雨之守护者	yu zhi shou hu zhe	279
+雨之指环	yu zhi zhi huan	163
+云豆	yun dou	127
+云纲	yun gang	208
+云雀	yun que	288
+雲雀	yun que	287
+云雀恭弥	yun que gong mi	285
+雲雀恭弥	yun que gong mi	286
+云雀前辈	yun que qian bei	65
+云雀学长	yun que xue zhang	81
+晕樱症	yun ying zheng	125
+云之火焰	yun zhi huo yan	154
+云之守护者	yun zhi shou hu zhe	276
+云之指环	yun zhi zhi huan	160
+沢田	ze tian	220
+沢田纲吉	ze tian gang ji	281
+沢田家光	ze tian jia guang	189
+沢田家康	ze tian jia kang	190
+沢田奈奈	ze tian nai nai	187
+战斗技能	zhan dou ji neng	4
+粘写	zhan xie	31
+正一	zheng yi	212
+指环争夺战	zhi huan zheng duo zhan	240
+中村太亮	zhong cun tai liang	176
+周刊少年	zhou kan shao nian	79
+竹内顺子	zhu nei shun zi	179
+竹寿司	zhu shou si	137
+凖人	zhun ren	294
+最强排名	zui qiang pai ming	167
+左右手	zuo you shou	147

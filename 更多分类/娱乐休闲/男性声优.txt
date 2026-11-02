@@ -1,0 +1,106 @@
+# 词库名称: 男性声优
+# 词库分类: 动漫
+# 词库描述: 基本上比较有名的男声优都收进去了~
+# 词条样例: 樱井孝宏、下野纮、鸟海浩辅、中村悠一、保志总一朗
+# 解析词数: 99
+# 解析异常: 0
+
+阿部敦	a bu dun	7
+岸尾	an wei	77
+岸尾大辅	an wei da fu	95
+安元洋贵	an yuan yang gui	72
+保村真	bao cun zhen	13
+保志总一朗	bao zhi zong yi lang	82
+成濑诚	cheng lai cheng	92
+成田剑	cheng tian jian	30
+川田绅司	chuan tian shen si	15
+大川透	da chuan tou	64
+代永翼	dai yong yi	70
+荻原秀树	di yuan xiu shu	34
+飞田展男	fei tian zhan nan	69
+福山润	fu shan run	94
+冈野浩介	gang ye hao jie	2
+高瀬右光	gao lai you guang	28
+高桥广树	gao qiao guang shu	49
+高桥直纯	gao qiao zhi chun	58
+宫田幸季	gong tian xing ji	57
+宫野真守	gong ye zhen shou	81
+古谷彻	gu gu che	50
+谷山纪章	gu shan ji zhang	27
+关俊彦	guan jun yan	60
+关智一	guan zhi yi	75
+桧山修之	gui shan xiu zhi	89
+黑田崇矢	hei tian chong shi	25
+花轮英司	hua lun ying si	16
+花田光	hua tian guang	14
+吉野裕行	ji ye yu xing	53
+菅沼久義	jian zhao jiu yi	29
+结城比吕	jie cheng bi lv	83
+近藤隆	jin teng long	41
+井上和彦	jing shang he yan	48
+堀江一真	ku jiang yi zhen	12
+堀内贤雄	ku nei xian xiong	74
+浪川大辅	lang chuan da fu	76
+立花慎之介	li hua shen zhi jie	26
+立木文彦	li mu wen yan	11
+铃村健一	ling cun jian yi	84
+铃木达央	ling mu da yang	67
+铃木千寻	ling mu qian xun	85
+绿川光	lv chuan guang	99
+内田夕夜	nei tian xi ye	23
+鸟海浩辅	niao hai hao fu	87
+平川大辅	ping chuan da fu	71
+坪井智浩	ping jing zhi hao	22
+平田广明	ping tian guang ming	31
+千叶进步	qian ye jin bu	66
+千叶一伸	qian ye yi shen	8
+日野聪	ri ye cong	3
+入野自由	ru ye zi you	9
+若本规夫	ruo ben gui fu	37
+三木真一郎	san mu zhen yi lang	56
+三宅健太	san zhai jian tai	5
+森川智之	sen chuan zhi zhi	98
+森久保祥太郎	sen jiu bao xiang tai lang	21
+山口胜平	shan kou sheng ping	32
+杉山纪彰	shan shan ji zhang	17
+杉田智和	shan tian zhi he	47
+上田陽司	shang tian yang si	24
+神谷浩史	shen gu hao shi	55
+神奈延年	shen nai yan nian	40
+石川英郎	shi chuan ying lang	42
+石田彰	shi tian zhang	97
+柿原彻也	shi yuan che ye	91
+水岛大宙	shui dao da zhou	46
+寺島拓篤	si dao tuo du	6
+私市淳	si shi chun	10
+松本保典	song ben bao dian	51
+速水奖	su shui jiang	65
+泰勇气	tai yong qi	18
+藤原启治	teng yuan qi zhi	19
+田中秀幸	tian zhong xiu xing	33
+梶裕貴	wei yu gui	38
+武内健	wu nei jian	54
+下野纮	xia ye hong	93
+小山力也	xiao shan li ye	36
+小杉十郎太	xiao shan shi lang tai	73
+小西克幸	xiao xi ke xing	68
+小野坂昌也	xiao ye ban chang ye	52
+小野大辅	xiao ye da fu	78
+岩田光央	yan tian guang yang	45
+盐泽兼人	yan ze jian ren	39
+野岛健儿	ye dao jian er	63
+野岛裕史	ye dao yu shi	62
+伊藤健太郎	yi teng jian tai lang	44
+一条和矢	yi tiao he shi	4
+樱井孝宏	ying jing xiao hong	96
+游佐浩二	you zuo hao er	80
+羽多野涉	yu duo ye she	61
+远近孝一	yuan jin xiao yi	20
+置鲇龙太郎	zhi nian long tai lang	88
+中村悠一	zhong cun you yi	86
+中井和哉	zhong jing he zai	43
+中田让治	zhong tian rang zhi	1
+中原茂	zhong yuan mao	59
+子安武人	zi an wu ren	90
+诹访部顺一	zou fang bu shun yi	79
+佐佐木望	zuo zuo mu wang	35

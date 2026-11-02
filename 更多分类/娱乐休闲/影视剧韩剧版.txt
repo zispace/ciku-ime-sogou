@@ -1,0 +1,81 @@
+# 词库名称: 影视剧韩剧版
+# 词库分类: 电视
+# 词库描述: 韩剧
+# 词条样例: 达子的春天、恋爱偏差值、巴黎恋人、天桥风云、澡堂老板家的男人们
+# 解析词数: 74
+# 解析异常: 0
+
+爱上大明星	ai shang da ming xing	5
+爱上女主播	ai shang nv zhu bo	74
+爱在哈佛	ai zai ha fo	30
+巴黎恋人	ba li lian ren	38
+百万新娘	bai wan xin niang	34
+背后的男人	bei hou de nan ren	55
+悲伤恋歌	bei shang lian ge	69
+大长今	da chang jin	66
+大和拜金女	da he bai jin nv	10
+大和抚子	da he fu zi	11
+大小姐们	da xiao jie men	35
+达子的春天	da zi de chun tian	45
+冬季恋歌	dong ji lian ge	68
+对不起我爱你	dui bu qi wo ai ni	29
+阁楼男女	ge lou nan nv	73
+汉城情缘	han cheng qing yuan	42
+黑道奶爸	hei dao nai ba	25
+红豆女之恋	hong dou nv zhi lian	70
+黄手帕	huang shou pa	65
+灰姑娘	hui gu niang	32
+婚礼	hun li	57
+火花	huo hua	63
+火热青春	huo re qing chun	26
+极道鲜师	ji dao xian shi	24
+加油金顺	jia you jin shun	49
+九尾狐外传	jiu wei hu wai zhuan	44
+看了又看	kan le you kan	62
+蓝色生死恋	lan se sheng si lian	71
+浪漫满屋	lang man man wu	40
+恋爱偏差值	lian ai pian cha zhi	1
+恋爱世纪	lian ai shi ji	13
+恋爱之神	lian ai zhi shen	8
+洛城生死恋	luo cheng sheng si lian	47
+律师情人	lv shi qing ren	28
+妈妈姐姐	ma ma jie jie	53
+美丽的日子	mei li de ri zi	27
+美味关系	mei wei guan xi	3
+明成皇后	ming cheng huang hou	52
+明朗少女成功记	ming lang shao nv cheng gong ji	67
+命运之恋	ming yun zhi lian	19
+魔女的条件	mo nv de tiao jian	20
+沐浴阳光	mu yu yang guang	72
+女人天下	nv ren tian xia	51
+泡沫爱情	pao mo ai qing	56
+乞丐王子	qi gai wang zi	50
+悄悄爱上你	qiao qiao ai shang ni	7
+亲爱的你	qin ai de ni	22
+情定大饭店	qing ding da fan dian	60
+青青草	qing qing cao	23
+人鱼小姐	ren yu xiao jie	59
+生命花永恒之美	sheng ming hua yong heng zhi mei	33
+世界最爱是爸爸	shi jie zui ai shi ba ba	17
+水晶鞋	shui jing xie	41
+顺风妇产科	shun feng fu chan ke	61
+四姐妹	si jie mei	36
+天国的阶梯	tian guo de jie ti	46
+天桥风云	tian qiao feng yun	31
+同窗会	tong chuang hui	14
+通向婚纱之路	tong xiang hun sha zhi lu	15
+同一屋檐下	tong yi wu yan xia	16
+我的名字叫金三顺	wo de ming zi jiao jin san shun	48
+西洋古董洋果子店	xi yang gu dong yang guo zi dian	9
+夏日香气	xia ri xiang qi	39
+新贵公子	xin gui gong zi	43
+星的声音	xing de sheng yin	6
+星梦奇缘	xing meng qi yuan	58
+星之金币	xing zhi jin bi	12
+阳光普照下	yang guang pu zhao xia	4
+医道	yi dao	2
+医家兄弟	yi jia xiong di	37
+澡堂老板家的男人们	zao tang lao ban jia de nan ren men	64
+真昼之月	zhen zhou zhi yue	21
+正在恋爱中	zheng zai lian ai zhong	54
+只属于我的女神	zhi shu yu wo de nv shen	18

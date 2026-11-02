@@ -1,0 +1,220 @@
+# 词库名称: 乱马
+# 词库分类: 动漫
+# 词库描述: 竟然还没有乱马的-0-
+# 词条样例: 乱马、风林馆、天道、天道道场、玄毛、姬玄毛
+# 解析词数: 213
+# 解析异常: 0
+
+阿罗哈	a luo ha	16
+阿修罗溺泉	a xiu luo ni quan	106
+八宝大华轮	ba bao da hua lun	160
+八宝零钱反击	ba bao ling qian fan ji	31
+八宝零钱奉还	ba bao ling qian feng huan	30
+八宝齐	ba bao qi	161
+八宝球篮园杀	ba bao qiu lan yuan sha	113
+八宝十圆杀	ba bao shi yuan sha	115
+八宝五十圆杀	ba bao wu shi yuan sha	114
+八宝五圆杀	ba bao wu yuan sha	116
+八宝斋	ba bao zhai	164
+霸海狂花	ba hai kuang hua	8
+白鸟拳	bai niao quan	13
+白鸟梓	bai niao zi	120
+宝来山	bao lai shan	33
+爆破点穴	bao po dian xue	167
+爆碎点穴	bao sui dian xue	51
+毕兰	bi lan	81
+不死鸟丸	bu si niao wan	52
+茶月	cha yue	111
+雏子	chu zi	118
+春眠香	chun mian xiang	9
+大文字煎太郎	da wen zi jian tai lang	109
+带刀	dai dao	151
+地狱摇篮	di yu yao lan	35
+东风	dong feng	133
+东风医师	dong feng yi shi	132
+都大路茶月	dou da lu cha yue	112
+都仙仙	dou xian xian	110
+赌王	du wang	77
+毒药使者	du yao shi zhe	95
+二宫雏子	er gong chu zi	119
+二之宫雏子	er zhi gong chu zi	58
+肥鹅肝绝技	fei e gan jue ji	37
+飞龙冰突破	fei long bing tu po	85
+飞龙降临弹	fei long jiang lin dan	91
+飞龙升天破	fei long sheng tian po	87
+飞龙仰天破	fei long yang tian po	84
+凤凰剑	feng huang jian	24
+凤凰山	feng huang shan	5
+疯狂绘马	feng kuang hui ma	11
+风林馆	feng lin guan	206
+风林馆高校	feng lin guan gao xiao	178
+风林馆高校的苍雷	feng lin guan gao xiao de cang lei	148
+风林馆高中	feng lin guan gao zhong	205
+高桥	gao qiao	57
+高桥留美子	gao qiao liu mei zi	56
+格斗猪相扑部屋	ge dou zhu xiang pu bu wu	128
+宫娃娃	gong wa wa	117
+公纹	gong wen	72
+公纹道场	gong wen dao chang	71
+公纹龙	gong wen long	73
+宫一小夏	gong yi xiao xia	61
+哈布	ha bu	93
+海千拳	hai qian quan	188
+海月滨	hai yue bin	6
+海之家	hai zhi jia	26
+海之拳	hai zhi quan	68
+海之泉	hai zhi quan	70
+和风男溺泉	he feng nan ni quan	48
+贺沐志	he mu zhi	146
+黑玫瑰吹雪	hei mei gui chui xue	135
+黑玫瑰小太刀	hei mei gui xiao tai dao	136
+黑猪溺泉	hei zhu ni quan	168
+红翼	hong yi	78
+蝴蝶乱舞	hu die luan wu	18
+火车王	huo che wang	67
+火车王金之介	huo che wang jin zhi jie	66
+火车王流	huo che wang liu	65
+火中天津甘栗拳	huo zhong tian jin gan li quan	154
+姬佳香	ji jia xiang	184
+姬乱马	ji luan ma	210
+姬乱子	ji luan zi	207
+即席男溺泉	ji xi nan ni quan	49
+姬玄毛	ji xuan mao	196
+佳香	jia xiang	186
+剑道部	jian dao bu	149
+结缘之竹	jie yuan zhi zhu	7
+借债女王	jie zhai nv wang	22
+借债王	jie zhai wang	23
+锦乃蝶	jin nai die	19
+今条麻理子	jin tiao ma li zi	105
+锦之蝶	jin zhi die	63
+九能	jiu neng	153
+九能带刀	jiu neng dai dao	152
+九能小太刀	jiu neng xiao tai dao	139
+久远寺	jiu yuan si	143
+久远寺右京	jiu yuan si you jing	142
+惧猫症	ju mao zheng	89
+抗水肥皂	kang shui fei zao	46
+可伦	ke lun	155
+恐猫症	kong mao zheng	88
+裤袜太郎	ku wa tai lang	125
+兰兰	lan lan	123
+乐京齐	le jing qi	64
+雷门手鞠	lei men shou ju	101
+雷小莉	lei xiao li	99
+力之源	li zhi yuan	15
+连裤袜流星脚	lian ku wa liu xing jiao	36
+良牙	liang ya	170
+良子	liang zi	47
+琳珂	lin ke	96
+林婷	lin ting	104
+铃铃	ling ling	124
+龙精飞翔	long jing fei xiang	92
+龙之须	long zhi xu	83
+鹭之宫飞鸟	lu zhi gong fei niao	94
+乱马	luan ma	212
+乱子	luan zi	209
+麻子	ma zi	75
+猫饭店	mao fan dian	156
+猫魔铃	mao mo ling	43
+猫溺泉	mao ni quan	157
+猫拳	mao quan	90
+美食者肥鹅肝	mei shi zhe fei e gan	39
+美味肥鹅肝	mei wei fei e gan	38
+猛虎高飞车	meng hu gao fei che	86
+猛虎落地势	meng hu luo di shi	187
+萌珠	meng zhu	107
+沐斯	mu si	147
+沐志	mu zhi	145
+男溺泉	nan ni quan	50
+溺泉	ni quan	192
+娘溺泉	niang ni quan	190
+怒发天	nu fa tian	21
+女杰族	nv jie zu	158
+女嫌香	nv xian xiang	55
+砒珂	pi ke	97
+贫力虚脱灸	pin li xu tuo jiu	44
+破恋洞	po lian dong	27
+蒲兰慕	pu lan mu	82
+齐八宝	qi ba bao	162
+七笑拳	qi xiao quan	1
+钱天道	qian tian dao	172
+钱小靡	qian xiao mi	180
+钱小茜	qian xiao qian	201
+钱小霞	qian xiao xia	175
+拳印	quan yin	42
+萨夫郎	sa fu lang	3
+三千院帝	san qian yuan di	122
+珊璞	shan pu	159
+山千拳	shan qian quan	189
+山之家	shan zhi jia	25
+山之拳	shan zhi quan	69
+圣刀满愿丸	sheng dao man yuan wan	40
+胜锦	sheng jin	126
+狮子咆哮弹	shi zi pao xiao dan	166
+手鞠	shou ju	100
+碎爆点穴	sui bao dian xue	165
+岁月菇	sui yue gu	12
+天道	tian dao	204
+天道道场	tian dao dao chang	203
+天道家	tian dao jia	183
+天道美	tian dao mei	182
+天道茜	tian dao qian	202
+天道霞	tian dao xia	177
+天道早云	tian dao zao yun	174
+铁炮豆	tie pao dou	10
+樋熊虎次郎	tong xiong hu ci lang	2
+童子溺泉	tong zi ni quan	62
+徒手孝行乱打	tu shou xiao xing luan da	14
+涂鸦神力	tu ya shen li	41
+文玮明	wen wei ming	108
+无差别格斗	wu cha bie ge dou	195
+五寸钉	wu cun ding	79
+五寸钉光	wu cun ding guang	80
+无敌镜	wu di jing	28
+武藏小金	wu zang xiao jin	102
+向良牙	xiang liang ya	169
+响良牙	xiang liang ya	171
+相思伞	xiang si san	17
+小莉	xiao li	98
+小美	xiao mei	181
+小靡	xiao mi	179
+小乃东风	xiao nai dong feng	134
+小茜	xiao qian	200
+小太刀	xiao tai dao	138
+小霞	xiao xia	176
+小右煎饼店	xiao you jian bing dian	60
+邪灸	xie jiu	45
+熊猫溺泉	xiong mao ni quan	191
+许大夫	xu dai fu	59
+许医师	xu yi shi	131
+玄马	xuan ma	199
+玄毛	xuan mao	197
+雪嫌	xue xian	54
+鸭子溺泉	ya zi ni quan	144
+燕右京	yan you jing	141
+游带刀	you dai dao	150
+右京	you jing	140
+游小刀	you xiao dao	137
+瑜明	yu ming	121
+雨太郎	yu tai lang	103
+月涡蛇	yue wo she	4
+云龙	yun long	127
+云龙明	yun long ming	130
+云龙亚加利	yun long ya jia li	129
+早乙女	zao yi nv	213
+早乙女佳香	zao yi nv jia xiang	185
+早乙女流	zao yi nv liu	194
+早乙女乱马	zao yi nv luan ma	211
+早乙女乱子	zao yi nv luan zi	208
+早乙女玄马	zao yi nv xuan ma	198
+早云	zao yun	173
+斋八宝	zhai ba bao	163
+战斗之铠	zhan dou zhi kai	34
+珍兽王	zhen shou wang	29
+真之介	zhen zhi jie	74
+至仁宗达	zhi ren zong da	76
+止水桶	zhi shui tong	32
+指压拳	zhi ya quan	53
+咒泉乡	zhou quan xiang	193
+竹铲子	zhu chan zi	20

@@ -1,0 +1,194 @@
+# 词库名称: 「火影忍者」
+# 词库分类: 动漫
+# 词库描述: 火影忍者的细胞词库，不断更新ing。
+# 词条样例: 旋涡玖辛奈、宇智波美琴、宇智波止水、李洛克
+# 解析词数: 187
+# 解析异常: 0
+
+阿斯玛	a si ma	158
+艾米利亚	ai mi li ya	32
+鞍马八云	an ma ba yun	103
+八尾大蛇	ba wei da she	21
+八云	ba yun	41
+百合之神	bai he zhi shen	42
+北斗	bei dou	100
+冰雨	bing yu	35
+并足雷同	bing zu lei tong	111
+波风皆人	bo feng jie ren	184
+波风水门	bo feng shui men	185
+赤胴铠	chi dong kai	17
+赤砂之蝎	chi sha zhi xie	4
+赤铜铠	chi tong kai	113
+赤丸	chi wan	61
+赤星	chi xing	52
+雏田	chu tian	161
+春奈	chun nai	45
+春野樱	chun ye ying	174
+次郎坊	ci lang fang	10
+丛云	cong yun	40
+大蛇丸	da she wan	19
+达兹纳	da zi na	114
+带土	dai tu	179
+迪达拉	di da la	3
+地陆	di lu	89
+地马	di ma	55
+地雅	di ya	46
+丁次	ding ci	152
+多斯	duo si	134
+多由也	duo you ye	13
+二大仙人	er da xian ren	67
+二尾猫又	er wei mao you	27
+风魔屉目	feng mo ti mu	57
+风云姬	feng yun ji	29
+干柿鬼鲛	gan shi gui jiao	5
+甘笋	gan sun	58
+纲手	gang shou	149
+钢子铁	gang zi tie	109
+鬼灯满月	gui deng man yue	83
+鬼灯水月	gui deng shui yue	84
+鬼郎丸	gui lang wan	14
+蛤蟆吉	ha ma ji	73
+蛤蟆健	ha ma jian	70
+蛤蟆龙	ha ma long	72
+蛤蟆文太	ha ma wen tai	77
+海德	hai de	33
+海老蔵	hai lao zang	90
+黑丸	hei wan	59
+红叶	hong ye	44
+幻幽丸	huan you wan	9
+惠比斯	hui bi si	115
+灰丸三兄弟	hui wan san xiong di	60
+加琉罗	jia liu luo	91
+剑三隅	jian san yu	112
+角都	jiao dou	6
+津奈美	jin nai mei	92
+井野	jing ye	154
+静音	jing yin	126
+九尾妖狐	jiu wei yao hu	20
+菊助	ju zhu	43
+君麻吕	jun ma lv	15
+卡多	ka duo	107
+卡卡西	ka ka xi	171
+堪九郎	kan jiu lang	147
+蛞蝓	kuo yu	75
+兰丸	lan wan	120
+雷牙	lei ya	121
+垒雅	lei ya	48
+李洛克	li luo ke	169
+连歌	lian ge	47
+镰鼬	lian you	66
+六道仙人	liu dao xian ren	78
+六尾雷兽	liu wei lei shou	23
+六助	liu zhu	82
+鹿丸	lu wan	156
+绿儿	lv er	131
+绿青葵	lv qing kui	119
+马基	ma ji	145
+猫婆婆	mao po po	80
+妙木山大蛤蟆	miao mu shan da ha ma	68
+明黄	ming huang	130
+鸣人	ming ren	186
+冥头	ming tou	94
+木叶丸	mu ye wan	132
+奈良鹿丸	nai liang lu wan	157
+奈良四角	nai liang si jiao	104
+奈露古依	nai lu gu yi	31
+宁次	ning ci	166
+佩恩	pei en	1
+旗木卡卡西	qi mu ka ka xi	172
+旗木朔茂	qi mu shuo mao	88
+七尾貉	qi wei hao	22
+千代	qian dai	143
+千手大和	qian shou da he	142
+千手大藏	qian shou da zang	141
+千手纲手	qian shou gang shou	150
+千手绳树	qian shou sheng shu	116
+千手柱间	qian shou zhu jian	97
+秋道丁次	qiu dao ding ci	153
+秋道丁座	qiu dao ding zuo	105
+犬冢花	quan zhong hua	98
+犬冢牙	quan zhong ya	160
+犬冢爪	quan zhong zhao	99
+忍龟	ren gui	64
+忍猫	ren mao	62
+忍犬	ren quan	65
+忍猿	ren yuan	63
+日向雏田	ri xiang chu tian	162
+日向花火	ri xiang hua huo	136
+日向宁次	ri xiang ning ci	167
+日向日差	ri xiang ri cha	137
+日向日足	ri xiang ri zu	138
+萨克	sa ke	133
+三连星	san lian xing	53
+三尾矶怃	san wei ji wu	26
+森乃伊比喜	sen nai yi bi xi	128
+山城青叶	shan cheng qing ye	110
+山椒婆婆	shan jiao po po	81
+山中亥一	shan zhong hai yi	106
+山中井野	shan zhong jing ye	155
+涉木	she mu	37
+神月出云	shen yue chu yun	108
+深作仙人	shen zuo xian ren	71
+手鞠	shou ju	146
+水木	shui mu	124
+水无月白	shui wu yue bai	122
+水烟	shui yan	36
+斯麦尔	si mai er	102
+四尾鼠鲛	si wei shu jiao	25
+桃地再不斩	tao di zai bu zhan	123
+特穆金	te mu jin	30
+天天	tian tian	168
+铁臂蛤蟆	tie bi ha ma	69
+铁血凯	tie xue kai	170
+团藏	tuan cang	139
+豚豚	tun tun	74
+托斯	tuo si	16
+万蛇	wan she	76
+我爱罗	wo ai luo	148
+五寸钉	wu cun ding	49
+乌顿	wu dun	129
+五尾彭侯	wu wei peng hou	24
+雾雨	wu yu	34
+夕日红	xi ri hong	165
+夏日	xia ri	101
+夏日星	xia ri xing	54
+香燐	xiang lin	86
+小楠	xiao nan	2
+小樱	xiao ying	173
+玄能	xuan neng	50
+旋涡玖辛奈	xuan wo jiu xin nai	183
+漩涡鸣人	xuan wo ming ren	187
+雪姬	xue ji	38
+药师兜	yao shi dou	18
+夜叉丸	ye cha wan	117
+业头	ye tou	93
+伊鲁卡	yi lu ka	125
+一尾守鹤	yi wei shou he	28
+右近	you jin	11
+由良	you liang	135
+油女志乃	you nv zhi nai	164
+渔火	yu huo	51
+御手洗红豆	yu shou xi hong dou	127
+宇智波斑	yu zhi bo ban	8
+宇智波带土	yu zhi bo dai tu	180
+宇智波富岳	yu zhi bo fu yue	177
+宇智波美琴	yu zhi bo mei qin	178
+宇智波鼬	yu zhi bo you	7
+宇智波止水	yu zhi bo zhi shui	176
+宇智波佐助	yu zhi bo zuo zhu	182
+猿飞阿斯玛	yuan fei a si ma	159
+猿飞新之助	yuan fei xin zhi zhu	87
+猿飞佐助	yuan fei zuo zhu	96
+月光疾风	yue guang ji feng	118
+云海	yun hai	39
+志保	zhi bao	95
+志乃	zhi nai	163
+止水	zhi shui	175
+重吾	zhong wu	85
+朱鹭	zhu lu	56
+竹取君麻吕	zhu qu jun ma lv	144
+自来也	zi lai ye	151
+紫苑	zi yuan	79
+左近	zuo jin	12
+佐井	zuo jing	140
+佐助	zuo zhu	181

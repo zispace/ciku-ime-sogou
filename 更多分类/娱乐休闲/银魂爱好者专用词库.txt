@@ -1,0 +1,107 @@
+# 词库名称: 银魂爱好者专用词库
+# 词库分类: 动漫
+# 词库描述: 铁杆银魂饭专用词库！写银他妈同人必用哟~！
+# 词条样例: 阿银、假发、高杉晋助、神乐、土方十四郎、伊丽莎白
+# 解析词数: 100
+# 解析异常: 0
+
+阿妙	a miao	86
+阿银	a yin	85
+阿音	a yin	23
+巴菲冷糕	ba fei leng gao	61
+百音	bai yin	22
+白羽凌风	bai yu ling feng	19
+坂本辰马	ban ben chen ma	79
+坂田银时	ban tian yin shi	96
+北大路齐	bei da lu qi	54
+长谷川泰三	chang gu chuan tai san	27
+冲高	chong gao	8
+冲桂	chong gui	7
+冲神	chong shen	48
+冲田三叶	chong tian san ye	1
+冲田总悟	chong tian zong wu	99
+冲土	chong tu	47
+冲威	chong wei	4
+醋昆布	cu kun bu	63
+醋力巴菲	cu li ba fei	62
+村麻纱	cun ma sha	55
+蛋黄酱	dan huang jiang	76
+登势婆婆	deng shi po po	11
+定春	ding chun	41
+东城步	dong cheng bu	91
+洞爷湖	dong ye hu	69
+队士	dui shi	58
+多串君	duo chuan jun	18
+绯色晴空	fei se qing kong	20
+副长	fu chang	72
+甘党	gan dang	13
+高冲	gao chong	9
+高桂	gao gui	28
+高杉晋助	gao shan jin zhu	89
+高天原	gao tian yuan	64
+歌舞伎町	ge wu ji ding	66
+歌舞伎町女王	ge wu ji ding nv wang	65
+工场长	gong chang chang	77
+桂小太郎	gui xiao tai lang	90
+河上万齐	he shang wan qi	87
+红樱	hong ying	56
+激辣鲜贝	ji la xian bei	10
+几松	ji song	80
+假发	jia fa	82
+近妙	jin miao	38
+金时	jin shi	67
+近藤勋	jin teng xun	97
+近土	jin tu	35
+九妙	jiu miao	32
+卷子	juan zi	15
+来岛又子	lai dao you zi	88
+柳生九兵卫	liu sheng jiu bing wei	92
+陆奥	lu ao	78
+美乃滋	mei nai zi	75
+南户粹	nan hu cui	53
+屁怒络	pi nu luo	40
+屁怒絽	pi nu lv	17
+青葱	qing cong	46
+攘夷志士	rang yi zhi shi	60
+山崎退	shan qi tui	98
+神乐	shen le	94
+神威	shen wei	3
+十四	shi si	68
+双神	shuang shen	5
+寺门通	si men tong	26
+寺门通亲卫队队长	si men tong qin wei dui dui zhang	25
+松近	song jin	34
+松平片栗虎	song ping pian li hu	33
+天然卷	tian ran juan	14
+吐槽	tu cao	57
+土冲	tu chong	45
+土方十四郎	tu fang shi si lang	100
+土方特制饭	tu fang te zhi fan	74
+土三	tu san	37
+土神	tu shen	36
+土新	tu xin	24
+土银	tu yin	44
+万高	wan gao	29
+万事屋	wan shi wu	59
+威冲	wei chong	6
+西野掴	xi ye guai	52
+小九	xiao jiu	83
+小银	xiao yin	16
+新神	xin shen	31
+星海坊主	xing hai fang zhu	2
+伊定	yi ding	43
+一番队长	yi fan dui zhang	71
+伊丽莎白	yi li sha bai	84
+银八	yin ba	39
+银高	yin gao	30
+银桂	yin gui	42
+银妙	yin miao	50
+银神	yin shen	51
+银时	yin shi	21
+银土	yin tu	49
+御登势	yu deng shi	12
+宇治银时饭	yu zhi yin shi fan	70
+真选组	zhen xuan zu	73
+志村妙	zhi cun miao	93
+志村新八	zhi cun xin ba	95
+总悟	zong wu	81

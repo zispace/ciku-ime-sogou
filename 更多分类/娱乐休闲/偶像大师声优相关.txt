@@ -1,0 +1,208 @@
+# 词库名称: 偶像大师声优相关
+# 词库分类: 其他
+# 词库描述: 偶像大师系列（日语：アイドルマスター、英语：THE IDOLM@STER），是日本万代南梦宫娱乐旗下以偶像培育为主题的游戏及多媒体企划，现已发展出六大主要子系列及其他子系列。
+# 词条样例: 平田宏美、钉宫理惠、高桥智秋、大桥彩香、下地紫野
+# 解析词数: 201
+# 解析异常: 0
+
+阿部里果	a bu li guo	70
+爱美	ai mei	90
+安济知佳	an ji zhi jia	54
+安野希世乃	an ye xi shi nai	122
+安斋由香里	an zhai you xiang li	169
+八卷安奈	ba juan an nai	46
+白石晴香	bai shi qing xiang	41
+北原沙咥香	bei yuan sha xi xiang	35
+滨崎奈奈	bin qi nai nai	72
+薄井友里	bo jing you li	19
+部花凛	bu hua lin	48
+长岛光那	chang dao guang na	155
+长谷川明子	chang gu chuan ming zi	199
+长江里加	chang jiang li jia	144
+长野佑纪	chang ye you ji	116
+长月葵	chang yue kui	24
+朝井彩加	chao jing cai jia	161
+赤崎千夏	chi qi qian xia	106
+川村玲奈	chuan cun ling nai	21
+川口莉奈	chuan kou li nai	28
+春濑夏实	chun lai xia shi	123
+春咲暖	chun xiao nuan	15
+春野菜菜美	chun ye cai cai mei	118
+村川梨衣	cun chuan li yi	85
+村田绫香	cun tian ling xiang	11
+大关英里	da guan ying li	77
+大空直美	da kong zhi mei	182
+大木咲绘子	da mu xiao hui zi	134
+大坪由佳	da ping you jia	184
+大桥彩香	da qiao cai xiang	188
+稻川英里	dao chuan ying li	80
+钉宫理惠	ding gong li hui	195
+东山奈央	dong shan nai yang	157
+都丸千代	dou wan qian dai	185
+渡部惠子	du bu hui zi	65
+渡部优衣	du bu you yi	68
+杜野真子	du ye zhen zi	119
+二之宫唯	er zhi gong wei	147
+饭田光	fan tian guang	22
+饭田友子	fan tian you zi	135
+富田美忧	fu tian mei you	128
+福原绫香	fu yuan ling xiang	158
+冈咲美保	gang xiao mei bao	31
+高桥花林	gao qiao hua lin	133
+高桥李依	gao qiao li yi	4
+高桥未奈美	gao qiao wei nai mei	73
+高桥智秋	gao qiao zhi qiu	194
+高森奈津美	gao sen nai jin mei	172
+高田忧希	gao tian you xi	111
+高野麻美	gao ye ma mei	171
+古贺葵	gu he kui	13
+关根瞳	guan gen tong	53
+关口理咲	guan kou li xiao	173
+和久井优	he jiu jing you	34
+河濑茉希	he lai mo xi	129
+和气杏未	he qi xing wei	114
+河野日和	he ye ri he	42
+黑木穗乃香	hei mu sui nai xiang	45
+黑泽朋世	hei ze peng shi	121
+户松遥	hu song yao	8
+户田惠美	hu tian hui mei	71
+花谷麻妃	hua gu ma fei	176
+花井美春	hua jing mei chun	98
+花守由美里	hua shou you mei li	97
+花岩香奈	hua yan xiang nai	20
+花泽香菜	hua ze xiang cai	9
+会泽纱弥	hui ze sha mi	179
+集贝花	ji bei hua	112
+佳村遥	jia cun yao	108
+嘉山未纱	jia shan wei sha	136
+菅沼千纱	jian zhao qian sha	50
+角元明日香	jiao yuan ming ri xiang	76
+结名美月	jie ming mei yue	49
+今井麻美	jin jing ma mei	200
+今井麻夏	jin jing ma xia	152
+近藤玲奈	jin teng ling nai	52
+近藤唯	jin teng wei	66
+津田美波	jin tian mei bo	183
+金子有希	jin zi you xi	124
+金子真由美	jin zi zhen you mei	177
+井上穗乃花	jing shang sui nai hua	145
+久野美咲	jiu ye mei xiao	101
+驹形友梨	ju xing you li	89
+蓝原琴美	lan yuan qin mei	175
+立花理香	li hua li xiang	170
+立花日菜	li hua ri cai	110
+凉本秋穗	liang ben qiu sui	38
+铃木绘理	ling mu hui li	113
+铃木实里	ling mu shi li	150
+泷田树里	long tian shu li	189
+卢婷	lu ting	137
+麻仓桃	ma cang tao	86
+茅原实里	mao yuan shi li	3
+梅泽惠	mei ze hui	159
+末柄里惠	mo bing li hui	62
+木村珠莉	mu cun zhu li	109
+木户衣吹	mu hu yi chui	82
+牧野由依	mu ye you yi	163
+南早纪	nan zao ji	55
+内田真礼	nei tian zhen li	141
+女声优吃	nv sheng you chi	2
+平山笑美	ping shan xiao mei	79
+平田宏美	ping tian hong mei	196
+七濑紬	qi lai chou	17
+齐藤佑圭	qi teng you gui	75
+浅仓杏美	qian cang xing mei	197
+前川凉子	qian chuan liang zi	43
+千菅春香	qian jian chun xiang	143
+浅见香月	qian jian xiang yue	12
+青木瑠璃子	qing mu liu li zi	153
+青木志贵	qing mu zhi gui	130
+仁后真耶子	ren hou zhen ye zi	198
+日高里菜	ri gao li cai	5
+若林直美	ruo lin zhi mei	193
+三川华月	san chuan hua yue	27
+三瓶由布子	san ping you bu zi	7
+三宅麻理惠	san zhai ma li hui	165
+森下来奈	sen xia lai nai	126
+山本希望	shan ben xi wang	107
+山村响	shan cun xiang	25
+山根绮	shan gen qi	29
+山口立花子	shan kou li hua zi	69
+山崎遥	shan qi yao	92
+山下七海	shan xia qi hai	120
+上坂堇	shang ban jin	132
+上田丽奈	shang tian li nai	78
+神谷早矢佳	shen gu zao shi jia	95
+生田辉	sheng tian hui	103
+声优吃	sheng you chi	1
+市之濑加那	shi zhi lai jia na	146
+松井惠理子	song jing hui li zi	156
+松崎丽	song qi li	105
+松田彩音	song tian cai yin	14
+松田飒水	song tian sa shui	115
+松永茜	song yong qian	94
+藤本彩花	teng ben cai hua	178
+藤井幸代	teng jing xing dai	63
+藤田茜	teng tian qian	186
+田边留依	tian bian liu yi	154
+田村奈央	tian cun nai yang	91
+田嶌纱兰	tian dao sha lan	32
+田所梓	tian suo zi	84
+天野聪美	tian ye cong mei	162
+天音缘	tian yin yuan	10
+田泽茉纯	tian ze mo chun	99
+田中理惠	tian zhong li hui	6
+田中有纪	tian zhong you ji	37
+桐谷蝶蝶	tong gu die die	58
+土屋李央	tu wu li yang	33
+丸冈和佳奈	wan gang he jia nai	39
+五十岚裕美	wu shi lan yu mei	168
+希水汐	xi shui xi	47
+夏川椎菜	xia chuan zhui cai	83
+下地紫野	xia di zi ye	187
+下田麻美	xia tian ma mei	192
+香里有佐	xiang li you zuo	56
+小笠原早纪	xiao li yuan zao ji	74
+小鹿奈绪	xiao lu nai xu	23
+小森结梨	xiao sen jie li	164
+小市真琴	xiao shi zhen qin	131
+小岩井小鸟	xiao yan jing xiao niao	87
+小泽丽那	xiao ze li na	26
+新田日和	xin tian ri he	167
+幸村惠理	xing cun hui li	36
+星希成奏	xing xi cheng zou	96
+阳高真白	yang gao zhen bai	16
+野村香菜子	ye cun xiang cai zi	59
+野口百合	ye kou bai he	117
+伊达朱里纱	yi da zhu li sha	100
+伊藤美来	yi teng mei lai	60
+伊藤舞音	yi teng wu yin	18
+樱咲千依	ying xiao qian yi	138
+永井真里子	yong jing zhen li zi	40
+雨宫天	yu gong tian	67
+郁原优	yu yuan you	81
+原嶋灯	yuan dao deng	61
+原凉子	yuan liang zi	127
+原纱友里	yuan sha you li	125
+渕上舞	yuan shang wu	140
+原田彩枫	yuan tian cai feng	151
+原田瞳	yuan tian tong	104
+原由实	yuan you shi	190
+原优子	yuan you zi	102
+早见沙织	zao jian sha zhi	142
+沼仓爱美	zhao cang ai mei	191
+照井春佳	zhao jing chun jia	180
+肇田茉优	zhao tian mo you	51
+芝崎典子	zhi qi dian zi	44
+中村绘里子	zhong cun hui li zi	201
+中村温姬	zhong cun wen ji	57
+中岛由贵	zhong dao you gui	160
+种崎敦美	zhong qi dun mei	181
+种田梨沙	zhong tian li sha	88
+中泽美奈	zhong ze mei nai	139
+洲崎绫	zhou qi ling	149
+竹达彩奈	zhu da cai nai	166
+紫月杏朱彩	zi yue xing zhu cai	30
+诹访彩花	zou fang cai hua	64
+佐仓薰	zuo cang xun	174
+佐藤利奈	zuo teng li nai	93
+佐藤亚美菜	zuo teng ya mei cai	148

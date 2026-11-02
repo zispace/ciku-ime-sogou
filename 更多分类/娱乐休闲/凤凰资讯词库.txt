@@ -1,0 +1,77 @@
+# 词库名称: 凤凰资讯词库
+# 词库分类: 电视
+# 词库描述: 包含凤凰资讯台新闻中经常出现的词汇
+# 词条样例: 红党、平可夫、阁揆、陈文茜、垦丁
+# 解析词数: 70
+# 解析异常: 0
+
+爱河	ai he	62
+奥步	ao bu	60
+蹩脚	bie jiao	59
+博瑞光	bo rui guang	38
+布希	bu xi	48
+草山行馆	cao shan xing guan	8
+曾永权	ceng yong quan	68
+陈文茜	chen wen qian	54
+党团	dang tuan	22
+第三势力	di san shi li	25
+电电公会	dian dian gong hui	3
+独派大佬	du pai da lao	36
+阁揆	ge kui	58
+骇客赵少康	hai ke zhao shao kang	41
+何亮亮	he liang liang	14
+红党	hong dang	67
+胡忠信	hu zhong xin	56
+加盖儿	jia gai er	12
+蒋经国	jiang jing guo	11
+蒋纬国	jiang wei guo	10
+焦佑钧	jiao you jun	2
+解码陈文茜	jie ma chen wen qian	45
+介寿路	jie shou lu	9
+金改	jin gai	18
+金控	jin kong	17
+金元外交	jin yuan wai jiao	26
+金主	jin zhu	39
+景行长安街	jing xing chang an jie	43
+九二共识	jiu er gong shi	29
+橘党	ju dang	49
+垦丁	ken ding	52
+揽镜自鉴	lan jing zi jian	1
+李远哲	li yuan zhe	70
+林益世	lin yi shi	63
+陆资	lu zi	53
+玛鋉鱼港	ma su yu gang	21
+梅党	mei dang	51
+尼尔森报道	ni er sen bao dao	57
+纽伦港	niu lun gang	69
+拼经济	pin jing ji	31
+平可夫	ping ke fu	66
+平日包机	ping ri bao ji	4
+七海行馆	qi hai xing guan	7
+切割	qie ge	61
+全力消毒	quan li xiao du	35
+全民最大党	quan min zui da dang	5
+上杜下谢又连庄	shang du xia xie you lian zhuang	30
+赏坚团	shang jian tuan	65
+沈富雄	shen fu xiong	37
+时事亮亮点	shi shi liang liang dian	46
+四不一没有	si bu yi mei you	33
+讨党产	tao dang chan	16
+文道非常道	wen dao fei chang dao	42
+文茜小妹大	wen qian xiao mei da	40
+吴伯雄	wu bo xiong	34
+西瓜效应	xi gua xiao ying	50
+新光三越	xin guang san yue	47
+行馆	xing guan	6
+型男风潮	xing nan feng chao	13
+选举全垒打	xuan ju quan lei da	19
+一党全拿	yi dang quan na	64
+一中各表	yi zhong ge biao	28
+援助交际橘党	yuan zhu jiao ji ju dang	24
+越洋喊话	yue yang han hua	15
+张显耀	zhang xian yao	23
+赵少康	zhao shao kang	55
+震海听风录	zhen hai ting feng lu	44
+智库	zhi ku	27
+周守训	zhou shou xun	20
+组阁	zu ge	32

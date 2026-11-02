@@ -1,0 +1,92 @@
+# 词库名称: 轿车品牌
+# 词库分类: 汽车
+# 词库描述: 欢迎补充
+# 词条样例: 宝来牌、宝马牌、长城牌、东南牌、哈飞牌
+# 解析词数: 85
+# 解析异常: 0
+
+奥德赛牌	ao de sai pai	28
+奥迪牌	ao di pai	85
+宝来牌	bao lai pai	84
+宝马牌	bao ma pai	83
+北斗星牌	bei dou xing pai	27
+北京现代牌	bei jing xian dai pai	13
+比亚迪牌	bi ya di pai	26
+别克牌	bie ke pai	82
+波罗牌	bo luo pai	81
+长安奥拓牌	chang an ao tuo pai	6
+长安牌	chang an pai	79
+长城牌	chang cheng pai	78
+昌河牌	chang he pai	80
+大发牌	da fa pai	76
+达路牌	da lu pai	77
+东风标致牌	dong feng biao zhi pai	12
+东风牌	dong feng pai	75
+东风日产牌	dong feng ri chan pai	11
+东风雪铁龙牌	dong feng xue tie long pai	5
+东南牌	dong nan pai	74
+飞度牌	fei du pai	73
+菲亚特牌	fei ya te pai	25
+风神牌	feng shen pai	71
+丰田牌	feng tian pai	72
+福克斯牌	fu ke si pai	24
+福特牌	fu te pai	70
+高尔夫牌	gao er fu pai	23
+高尔牌	gao er pai	69
+阁萝牌	ge luo pai	68
+哈飞牌	ha fei pai	67
+海马牌	hai ma pai	66
+豪情牌	hao qing pai	65
+红旗牌	hong qi pai	64
+吉利美日牌	ji li mei ri pai	10
+吉利牌	ji li pai	63
+嘉年华牌	jia nian hua pai	22
+江淮牌	jiang huai pai	62
+江铃牌	jiang ling pai	61
+江南奥拓牌	jiang nan ao tuo pai	4
+江南牌	jiang nan pai	60
+捷达牌	jie da pai	59
+杰士达牌	jie shi da pai	21
+晶锐牌	jing rui pai	58
+骏逸牌	jun yi pai	57
+凯迪拉克牌	kai di la ke pai	9
+开迪牌	kai di pai	56
+克莱斯勒牌	ke lai si le pai	8
+朗风牌	lang feng pai	55
+朗逸牌	lang yi pai	54
+力帆牌	li fan pai	52
+骊威牌	li wei pai	53
+利亚纳牌	li ya na pai	20
+马自达牌	ma zi da pai	19
+迈腾牌	mai teng pai	51
+梅赛德斯奔驰牌	mei sai de si ben chi pai	1
+蒙迪欧牌	meng di ou pai	18
+名爵牌	ming jue pai	50
+明锐牌	ming rui pai	49
+帕萨特牌	pa sa te pai	17
+骐达牌	qi da pai	47
+奇瑞牌	qi rui pai	48
+起亚牌	qi ya pai	46
+秦川福莱尔牌	qin chuan fu lai er pai	2
+荣威牌	rong wei pai	45
+三菱牌	san ling pai	44
+桑塔纳牌	sang ta na pai	16
+神龙富康牌	shen long fu kang pai	3
+思迪牌	si di pai	43
+思域牌	si yu pai	42
+速腾牌	su teng pai	41
+天籁牌	tian lai pai	40
+威乐牌	wei le pai	39
+威志牌	wei zhi pai	38
+威姿牌	wei zi pai	37
+沃尔沃牌	wo er wo pai	15
+夏利牌	xia li pai	36
+轩逸牌	xuan yi pai	35
+雪佛兰牌	xue fo lan pai	14
+雅阁牌	ya ge pai	34
+颐达牌	yi da pai	33
+一汽佳星牌	yi qi jia xing pai	7
+英伦牌	ying lun pai	32
+跃进牌	yue jin pai	31
+云雀牌	yun que pai	30
+中华牌	zhong hua pai	29

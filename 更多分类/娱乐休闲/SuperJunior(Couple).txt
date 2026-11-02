@@ -1,0 +1,79 @@
+# 词库名称: SuperJunior(Couple)
+# 词库分类: 明星
+# 词库描述: 与SUJU成员任何有关的词等等
+# 词条样例: 狸猫、金希澈、天使、利特、大云
+# 解析词数: 72
+# 解析异常: 0
+
+曹圭贤	cao gui xian	30
+崔始源	cui shi yuan	40
+大云	da yun	57
+地主	di zhu	61
+东海	dong hai	41
+恩赫	en he	46
+范海	fan hai	5
+庚宝	geng bao	60
+庚澈	geng che	26
+庚范	geng fan	12
+庚海	geng hai	13
+公主	gong zhu	65
+官配	guan pei	28
+圭贤	gui xian	29
+海旭	hai xu	4
+韩庚	han geng	62
+赫澈	he che	14
+赫海	he hai	24
+赫敏	he min	7
+赫特	he te	6
+赫兔	he tu	8
+基范	ji fan	32
+金厉旭	jin li xu	37
+金起范	jin qi fan	34
+金希澈	jin xi che	67
+金英云	jin ying yun	56
+金钟云	jin zhong yun	59
+李东海	li dong hai	43
+李赫宰	li he zai	47
+狸猫	li mao	54
+李晟敏	li sheng min	50
+利特	li te	71
+梨涡	li wo	69
+厉旭	li xu	36
+乱配	luan pei	20
+朴正洙	pu zheng zhu	72
+起范	qi fan	33
+强澈	qiang che	15
+强敏	qiang min	10
+强仁	qiang ren	55
+强特	qiang te	27
+强兔	qiang tu	9
+强心脏	qiang xin zang	2
+肉肉	rou rou	51
+杀人微笑	sha ren wei xiao	31
+申东熙	shen dong xi	53
+神童	shen tong	52
+晟敏	sheng min	49
+始源	shi yuan	39
+四辑大卖	si ji da mai	1
+特澈	te che	19
+特儿	te er	68
+特海	te hai	16
+天使	tian shi	70
+兔子	tu zi	48
+王爷	wang ye	44
+希澈	xi che	66
+希大	xi da	63
+贤敏	xian min	21
+贤特	xian te	18
+贤兔	xian tu	22
+贤旭	xian xu	3
+小萌	xiao meng	35
+小面额	xiao mian e	38
+小鱼儿	xiao yu er	42
+妖孽	yao nie	64
+艺声	yi sheng	58
+艺特	yi te	17
+艺旭	yi xu	23
+银赫	yin he	45
+源范	yuan fan	25
+源庚	yuan geng	11

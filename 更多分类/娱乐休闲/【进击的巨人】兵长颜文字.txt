@@ -1,0 +1,204 @@
+# 词库名称: 【进击的巨人】兵长颜文字
+# 词库分类: 新番
+# 词库描述: 2333拿给大家玩的。第一次创建要是玩坏了请无视~ 词条来自网络~~
+# 词条样例: 正常的兵长、讲话的兵长、卖萌的兵长、傲娇的兵长、屮皿森气的兵长、反映了身高的兵长
+# 解析词数: 197
+# 解析异常: 0
+
+哎哟哟	ai yo yo	138
+奥特曼	ao te man	137
+凹凸曼	ao tu man	136
+拜托啦人	bai tuo la ren	132
+抱抱	bao bao	130
+抱抱爻	bao bao yao	131
+包在我身上	bao zai wo shen shang	129
+鼻毛	bi mao	125
+鄙视你	bi shi ni	124
+辫子	bian zi	127
+瘪嘴	bie zui	12
+冰天雪地掩面泪奔	bing tian xue di yan mian lei ben	186
+啵啵	bo bo	123
+不吃	bu chi	141
+不懂	bu dong	122
+不满	bu man	13
+不是我干的	bu shi wo gan de	119
+不屑	bu xie	118
+不要	bu yao	117
+擦眼泪	ca yan lei	114
+财神爷	cai shen ye	116
+惨了	can le	115
+叉腰	cha yao	21
+吃我一鞭	chi wo yi bian	14
+吃药	chi yao	113
+冲出皿	chong chu min	112
+抽泣	chou qi	111
+臭蚊子	chou wen zi	102
+穿墙过去	chuan qiang guo qu	110
+呆滞	dai zhi	106
+淡定	dan ding	105
+当然	dang ran	104
+刀疤	dao ba	103
+等等我我我	deng deng wo wo wo	101
+低落	di luo	99
+低头	di tou	98
+点头	dian tou	100
+嘟嘴	du zui	95
+对不起	dui bu qi	97
+呃被发现了	e bei fa xian le	128
+呃我	e wo	10
+翻桌	fan zhuo	92
+防御一	fang yu yi	93
+飞吻	fei wen	91
+分裂	fen lie	88
+风魔法	feng mo fa	90
+乀乀去去去	fu fu qu qu qu	155
+复活	fu huo	85
+扶眼镜	fu yan jing	84
+嘎嘎嘎	ga ga ga	83
+干杯	gan bei	82
+高实在是高	gao shi zai shi gao	81
+告状	gao zhuang	80
+歌啦啦啦	ge la la la	70
+跟你说厚	gen ni shuo hou	79
+狗狗	gou gou	78
+鼓掌	gu zhang	4
+鼓掌鼓掌	gu zhang gu zhang	3
+咳咳	hai hai	192
+含泪挥手帕	han lei hui shou pa	134
+好吧	hao ba	77
+好苦	hao ku	191
+好香	hao xiang	8
+好主意	hao zhu yi	76
+河马	he ma	74
+喝西北风彡	he xi bei feng san	20
+黑客帝国下腰	hei ke di guo xia yao	75
+呼唤	hu huan	73
+呼幸好幸好	hu xing hao xing hao	43
+幻影术	huan ying shu	86
+挥手帕	hui shou pa	133
+火箭筒发射皿口口口	huo jian tong fa she min kou kou kou	72
+击掌人	ji zhang ren	196
+金盾	jin dun	96
+就你	jiu ni	71
+就你好了	jiu ni hao le	29
+就是他	jiu shi ta	28
+举手	ju shou	195
+举手投降	ju shou tou xiang	53
+看好你哦	kan hao ni o	194
+看我忍者镖卍卍卍卍卍卍	kan wo ren zhe biao wan wan wan wan wan wan	153
+靠什么东西	kao shen me dong xi	145
+苦恼	ku nao	69
+困揉眼睛	kun rou yan jing	189
+啦啦啦	la la la	187
+来啊挑衅	lai a tiao xin	56
+来呀挑衅	lai ya tiao xin	188
+冷笑	leng xiao	185
+楞住	leng zhu	184
+脸红掩面	lian hong yan mian	183
+两罐纸星星	liang guan zhi xing xing	9
+列队	lie dui	182
+铃铃铃	ling ling ling	171
+没办法	mei ban fa	181
+没人在哦	mei ren zai o	180
+媚眼	mei yan	32
+咪咪人	mi mi ren	177
+秘密一一	mi mi yi yi	176
+咩哈哈哈哈	mie ha ha ha ha	179
+蔑视	mie shi	178
+皿哪里跑	min na li pao	172
+命苦	ming ku	175
+膜拜	mo bai	174
+摸摸头	mo mo tou	173
+那边那个	na bian na ge	27
+你给我回来	ni gei wo hui lai	23
+你回来啦	ni hui lai la	168
+溺水	ni shui	167
+捏耳朵	nie er duo	166
+怕怕爻	pa pa yao	163
+拍手拍手	pai shou pai shou	165
+拍桌狂笑	pai zhuo kuang xiao	164
+丬别走啊	pan bie zou a	126
+飘飘然	piao piao ran	162
+乒乓球	ping pang qiu	67
+起床	qi chuang	161
+起床啦	qi chuang la	159
+期待	qi dai	158
+亲亲	qin qin	157
+去去去	qu qu qu	156
+去下厕厕	qu xia ce ce	143
+人拜佛	ren bai fo	135
+人击掌	ren ji zhang	197
+忍术隐人人	ren shu yin ren ren	39
+撒花	sa hua	152
+散弹发射一	san dan fa she yi	151
+彡彡衰	san san shuai	63
+闪人	shan ren	148
+伤心	shang xin	149
+射箭	she jian	147
+神啊	shen a	146
+是不是你	shi bu shi ni	170
+石化	shi hua	66
+视力表旦呃	shi li biao dan e	65
+失落	shi luo	64
+手榴弹	shou liu dan	15
+手指戳戳	shou zhi chuo chuo	108
+手肘戳戳	shou zhou chuo chuo	109
+死亡中	si wang zhong	62
+他不起来	ta bu qi lai	120
+台大鼻子	tai da bi zi	107
+太好笑了	tai hao xiao le	47
+逃命啊	tao ming a	59
+讨厌啦	tao yan la	58
+陶醉	tao zui	1
+天旋地转	tian xuan di zhuan	24
+天助我也彡	tian zhu wo ye san	57
+偷看	tou kan	55
+偷拍	tou pai	54
+凸艹皿艹	tu ao min ao	5
+凸皿靠	tu min kao	193
+推推起床啦	tui tui qi chuang la	160
+拖走	tuo zou	52
+卍超强风扇吹	wan chao qiang feng shan chui	89
+万岁	wan sui	144
+喂饭	wei fan	142
+围观	wei guan	140
+吻别	wen bie	139
+我不看	wo bu kan	121
+我错了	wo cuo le	51
+我回来啦	wo hui lai la	50
+我来了	wo lai le	49
+握拳	wo quan	48
+我忍	wo ren	154
+我闪	wo shan	150
+无敌	wu di	16
+无敌影分身	wu di ying fen shen	87
+无力扶墙壁	wu li fu qiang bi	2
+无奈	wu nai	6
+呜呜呜	wu wu wu	190
+无影脚口	wu ying jiao kou	60
+享受	xiang shou	7
+小孩	xiao hai	61
+消失	xiao shi	46
+小新	xiao xin	45
+邪恶	xie e	44
+心神不宁	xin shen bu ning	42
+欣慰	xin wei	41
+噎死	ye si	18
+噎住	ye zhu	19
+一念咒	yi nian zhou	169
+一畏罪自杀	yi wei zui zi sha	22
+隐身	yin shen	38
+鹰钩鼻	ying gou bi	40
+哟西	yo xi	11
+有了	you le	37
+有人吗	you ren ma	68
+御风凌	yu feng ling	36
+运动囧囧囧囧	yun dong jiong jiong jiong jiong	35
+糟糕	zao gao	34
+炸弹	zha dan	33
+这个呃	zhe ge e	94
+振奋	zhen fen	31
+振作	zhen zuo	30
+痣长毛	zhi chang mao	26
+皱眉	zhou mei	25
+醉拳口	zui quan kou	17

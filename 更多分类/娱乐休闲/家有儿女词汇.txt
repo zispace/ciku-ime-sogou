@@ -1,0 +1,83 @@
+# 词库名称: 家有儿女词汇
+# 词库分类: 电视
+# 词库描述: 家有儿女的词汇，我每天更新，希望大家不要搞乱了
+# 词条样例: 杨紫、家有儿女、孙桂田、陈征、胡一统
+# 解析词数: 76
+# 解析异常: 0
+
+爸爸是高手	ba ba shi gao shou	19
+半杯牛奶	ban bei niu nai	31
+藏不住的秘密	cang bu zhu de mi mi	33
+炒作	chao zuo	25
+陈征	chen zheng	66
+迟到的表扬	chi dao de biao yang	7
+戴明明	dai ming ming	59
+第四个孩子	di si ge hai zi	13
+第一名的诱惑	di yi ming de you huo	20
+飞来的鲜花	fei lai de xian hua	1
+高亚麟	gao ya lin	71
+好爸爸	hao ba ba	38
+好爸爸坏爸爸	hao ba ba huai ba ba	15
+胡一统	hu yi tong	60
+家有儿女	jia you er nv	73
+家有儿女二	jia you er nv er	44
+家有儿女三	jia you er nv san	43
+家有儿女四	jia you er nv si	42
+家有儿女一	jia you er nv yi	45
+家有神探	jia you shen tan	34
+键盘	jian pan	57
+见义智为	jian yi zhi wei	2
+角马的故事	jiao ma de gu shi	32
+借鞋风波	jie xie feng bo	29
+警报	jing bao	30
+句号	ju hao	61
+距离	ju li	27
+老妈谢谢你	lao ma xie xie ni	35
+老师来家访	lao shi lai jia fang	23
+礼尚往来	li shang wang lai	10
+林好	lin hao	65
+林宁	lin ning	47
+刘梅	liu mei	53
+刘星	liu xing	50
+马书良	ma shu liang	67
+猫鼠之争	mao shu zhi zheng	37
+母亲的礼物	mu qin de li wu	26
+宁丹琳	ning dan lin	76
+胖婶	pang shen	58
+全家福	quan jia fu	39
+如此防范	ru ci fang fan	22
+如何面对	ru he mian dui	12
+尚西山	shang xi shan	55
+盛超	sheng chao	62
+鼠标	shu biao	56
+谁干的	shui gan de	24
+谁能相信我	shui neng xiang xin wo	17
+宋丹丹	song dan dan	72
+随手关灯	sui shou guan deng	3
+孙桂田	sun gui tian	68
+添个大件儿	tian ge da jian er	28
+外星人	wai xing ren	4
+文兴宇	wen xing yu	69
+我的野蛮父亲	wo de ye man fu qin	36
+无处可逃	wu chu ke tao	16
+洗床单	xi chuang dan	14
+夏东海	xia dong hai	54
+下马威上	xia ma wei shang	41
+下马威下	xia ma wei xia	40
+夏雪	xia xue	52
+夏雨	xia yu	51
+小汇报	xiao hui bao	18
+小雪	xiao xue	49
+小雨	xiao yu	48
+杨丽晓	yang li xiao	46
+杨紫	yang zi	75
+一诺千金	yi nuo qian jin	5
+艺术镜框	yi shu jing kuang	8
+阴差阳错	yin cha yang cuo	21
+英雄气概	ying xiong qi gai	11
+尤浩然	you hao ran	70
+远方来客	yuan fang lai ke	6
+张海燕	zhang hai yan	64
+张一山	zhang yi shan	74
+张逸文	zhang yi wen	63
+智慧刘星	zhi hui liu xing	9

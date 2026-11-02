@@ -1,0 +1,647 @@
+# 词库名称: 个人动漫词库
+# 词库分类: 动漫
+# 词库描述: 如题，个人动漫词库
+# 词条样例: 国崎往人、雾岛佳乃、伊藤诚、桂心、花园花铃
+# 解析词数: 640
+# 解析异常: 0
+
+阿尔托莉亚	a er tuo li ya	347
+阿妮亚	a ni ya	330
+阿休福德	a xiu fu de	323
+爱丽丝	ai li si	470
+爱丽丝菲尔	ai li si fei er	344
+傲娇	ao jiao	44
+奥义	ao yi	198
+奥义乱舞	ao yi luan wu	197
+八宝齐	ba bao qi	476
+八神和麻	ba shen he ma	411
+八意永琳	ba yi yong lin	460
+八云橙	ba yun cheng	472
+八云蓝	ba yun lan	473
+百合	bai he	41
+白河静流	bai he jing liu	563
+白河莹	bai he ying	564
+白蕗更	bai lu geng	13
+白石稔	bai shi ren	589
+白童子	bai tong zi	289
+白尾	bai wei	524
+白夜	bai ye	285
+百足	bai zu	219
+坂井千草	ban jing qian cao	376
+坂井悠二	ban jing you er	379
+坂上智代	ban shang zhi dai	551
+斑尾	ban wei	525
+半妖	ban yao	238
+爆流破	bao liu po	234
+爆碎牙	bao sui ya	230
+鴇羽巧海	bao yu qiao hai	394
+鴇羽舞衣	bao yu wu yi	407
+北川润	bei chuan run	567
+北条君	bei tiao jun	220
+北条秋时	bei tiao qiu shi	266
+北条沙都子	bei tiao sha dou zi	357
+本命	ben ming	151
+崩坏	beng huai	130
+必杀死	bi sha si	102
+表纸	biao zhi	171
+病气	bing qi	90
+冰山冷面受	bing shan leng mian shou	95
+播磨拳儿	bo mo quan er	434
+不可逆	bu ke ni	125
+布里坦尼亚	bu li tan ni ya	328
+苍龙破	cang long po	279
+苍崎橙子	cang qi cheng zi	342
+苍崎青子	cang qi qing zi	490
+仓田佐祐理	cang tian zuo you li	565
+苍星石	cang xing shi	597
+草太	cao tai	264
+叉叉	cha cha	295
+刹那猛丸	cha na meng wan	209
+柴废	chai fei	55
+长门有希	chang men you xi	583
+常盘恭子	chang pan gong zi	426
+朝比奈实玖瑠	chao bi nai shi jiu liu	582
+朝倉純一	chao cang chun yi	364
+朝仓凉子	chao cang liang zi	580
+朝倉音夢	chao cang yin meng	363
+超越时空的思念	chao yue shi kong de si nian	284
+赤木律子	chi mu lv zi	511
+池速人	chi su ren	371
+池田成	chi tian cheng	217
+池田繁美	chi tian fan mei	215
+赤月知佳	chi yue zhi jia	602
+赤子	chi zi	259
+初号机	chu hao ji	10
+初回特典	chu hui te dian	181
+雏苺	chu mei	599
+触手	chu shou	33
+除妖师	chu yao shi	297
+川澄舞	chuan cheng wu	573
+川添珠姫	chuan tian zhu zhen	361
+春日部咲	chun ri bu xiao	369
+纯血种	chun xue zhong	11
+雌雄同体	ci xiong tong ti	64
+丛云牙	cong yun ya	298
+翠星石	cui xing shi	598
+大爱	da ai	83
+大道寺知世	da dao si zhi shi	445
+大道楢马	da dao you ma	383
+大好	da hao	82
+大叔受	da shu shou	77
+大叔音	da shu yin	53
+大小姐	da xiao jie	133
+耽美	dan mei	70
+刀刀斋	dao dao zhai	247
+登场	deng chang	177
+鳥飼葉月	diao si ye yue	353
+钉宫病	ding gong bing	29
+碇元渡	ding yuan du	512
+碇真嗣	ding zhen si	453
+动画总监	dong hua zong jian	169
+冬胜平	dong sheng ping	554
+斗鬼神	dou gui shen	299
+斗牙王	dou ya wang	248
+楯祐一	dun you yi	395
+恶搞	e gao	193
+恶俗	e su	192
+二宫雏子	er gong chu zi	452
+贰号机	er hao ji	8
+放送	fang song	57
+翡翠	fei cui	494
+飞来骨	fei lai gu	302
+飞刃血爪	fei ren xue zhao	235
+飞妖蛾	fei yao e	210
+绯樱闲	fei ying xian	14
+分镜表	fen jing biao	162
+風花真白	feng hua zhen bai	400
+风间京子	feng jian jing zi	412
+风间信二	feng jian xin er	425
+风穴	feng xue	267
+封印之矢	feng yin zhi shi	224
+风之伤	feng zhi shang	280
+腹黑	fu hei	101
+腹黑攻	fu hei gong	100
+腹黑控	fu hei kong	37
+腹黑受	fu hei shou	99
+芙兰朵露	fu lan duo lu	466
+腐能量	fu neng liang	71
+腐女	fu nv	195
+腐女子	fu nv zi	194
+浮气	fu qi	75
+冈崎朋也	gang qi peng ye	559
+冈崎渚	gang qi zhu	349
+钢牙	gang ya	315
+高坂真琴	gao ban zhen qin	370
+高町奈叶	gao ding nai ye	618
+高桥留美子	gao qiao liu mei zi	283
+高野晶	gao ye jing	430
+葛城美里	ge cheng mei li	510
+葛木宗一郎	ge mu zong yi lang	499
+戈薇	ge wei	314
+攻君	gong jun	98
+工口	gong kou	119
+攻略	gong lue	54
+公式站	gong shi zhan	58
+攻受逆转	gong shou ni zhuan	66
+工藤新一	gong teng xin yi	543
+弓塚五月	gong zhong wu yue	491
+古河渚	gu he zhu	558
+谷口	gu kou	578
+古泉一树	gu quan yi shu	581
+故事设定	gu shi she ding	166
+古手梨花	gu shou li hua	356
+刮网刀	gua wang dao	168
+怪蜀黍	guai shu shu	116
+怪叔叔	guai shu shu	118
+观月歌帆	guan yue ge fan	437
+鬼畜	gui chu	36
+鬼畜攻	gui chu gong	63
+桂雏菊	gui chu ju	607
+贵岛沙希	gui dao sha xi	605
+鬼梗	gui geng	614
+鬼女	gui nv	205
+桂心	gui xin	625
+桂言叶	gui yan ye	631
+鬼蜘蛛	gui zhi zhu	307
+国木田	guo mu tian	577
+国崎往人	guo qi wang ren	640
+和魂	he hun	245
+鹤屋	he wu	579
+黑田光	hei tian guang	627
+黑主灰阎	hei zhu hui yan	22
+黑主优姬	hei zhu you ji	27
+红莲之蓬莱岛	hong lian zhi peng lai dao	211
+红美铃	hong mei ling	454
+互攻	hu gong	60
+琥珀	hu po	493
+画集	hua ji	146
+花园花铃	hua yuan hua ling	624
+荒魂	huang hun	246
+灰刀坊	hui dao fang	206
+火鼠裘	huo shu qiu	276
+結城奈緒	ji cheng nai xu	399
+激萌	ji meng	152
+基诺	ji nuo	329
+吉田一美	ji tian yi mei	377
+机械设定	ji xie she ding	161
+加持良治	jia chi liang zhi	509
+家饭	jia fan	84
+家里蹲	jia li dun	120
+加藤乙女	jia teng yi nv	628
+架院晓	jia yuan xiao	20
+间桐慎二	jian tong shen er	502
+间桐樱	jian tong ying	506
+江户川柯南	jiang hu chuan ke nan	542
+娇蛮	jiao man	141
+娇蛮娘	jiao man niang	140
+桔梗	jie geng	306
+杰雷米亚	jie lei mi ya	324
+金刚枪破	jin gang qiang po	233
+金丝雀	jin si que	595
+净化之矢	jing hua zhi shi	225
+京乐春水	jing le chun shui	545
+镜中的梦幻城	jing zhong de meng huan cheng	212
+玖兰枢	jiu lan shu	28
+玖兰树里	jiu lan shu li	23
+玖兰悠	jiu lan you	24
+九能带刀	jiu neng dai dao	475
+九能小太刀	jiu neng xiao tai dao	483
+九条和音	jiu tiao he yin	623
+九条姫香	jiu tiao zhen xiang	622
+久我神	jiu wo shen	621
+久远七瀬	jiu yuan qi lai	409
+久远寺右京	jiu yuan si you jing	484
+剧场版	ju chang ban	128
+剧场版动画	ju chang ban dong hua	173
+菊川雪之	ju chuan xue zhi	402
+菊地真	ju di zhen	389
+桔殿	ju dian	263
+橘亘	ju gen	606
+巨乳控	ju ru kong	108
+橘雾香	ju wu xiang	410
+卡卡西	ka ka xi	537
+卡莲	ka lian	338
+可兰	ke lan	451
+克劳夫	ke lao fu	604
+克劳维斯	ke lao wei si	332
+可鲁贝洛斯	ke lu bei luo si	438
+柯妮莉亚	ke ni li ya	335
+珂赛特	ke sai te	447
+口胡	kou hu	105
+瀬戸灿	lai hu can	613
+濑户豪三郎	lai hu hao san lang	611
+濑津美	lai jin mei	560
+蓝堂英	lan tang ying	21
+雷光	lei guang	1
+蕾米莉亚	lei mi li ya	468
+雷诺	lei nuo	489
+蕾丝控	lei si kong	38
+立花利奈	li hua li nai	415
+里陶	li tao	204
+李小狼	li xiao lang	442
+里叶	li ye	633
+炼骨	lian gu	253
+恋声癖	lian sheng pi	85
+量产机	liang chan ji	7
+凉宫春日	liang gong chun ri	584
+猎奇	lie qi	34
+凌波丽	ling bo li	5
+綾波丽	ling bo li	515
+綾波零	ling bo ling	514
+零号机	ling hao ji	9
+灵力	ling li	277
+铃木空羽	ling mu kong yu	382
+绫崎飒	ling qi sa	610
+铃仙	ling xian	463
+铃音	ling yin	619
+菱沼义仁	ling zhao yi ren	216
+柳洞一成	liu dong yi cheng	500
+六条章子	liu tiao zhang zi	616
+柳也	liu ye	634
+龙宫礼奈	long gong li nai	355
+龙鳞铁碎牙	long lin tie sui ya	232
+鲁鲁	lu lu	341
+鲁鲁修	lu lu xiu	340
+路易丝	lu yi si	585
+鷺沢陽子	lu ze yang zi	396
+鹭之宫伊澄	lu zhi gong yi cheng	608
+萝卜控	luo bo kong	184
+萝卜体	luo bo ti	186
+萝莉	luo li	144
+萝莉控	luo li kong	185
+萝莉音	luo li yin	51
+罗罗	luo luo	327
+裸飘	luo piao	113
+玛格特洛伊德	ma ge te luo yi de	469
+玛丽安奴皇妃	ma li an nu huang fei	334
+玛利亚	ma li ya	609
+麻生夏海	ma sheng xia hai	354
+满潮永澄	man chao yong cheng	612
+蛮骨	man gu	255
+猫耳控	mao er kong	109
+美坂栞	mei ban kan	572
+美坂香里	mei ban xiang li	569
+美袋命	mei dai ming	406
+妹控	mei kong	48
+魅魉丸	mei liang wan	288
+美人攻	mei ren gong	79
+美缀綾子	mei zhui ling zi	498
+梦幻的白夜	meng huan de bai ye	286
+萌娘	meng niang	123
+萌神	meng shen	73
+弥勒	mi le	319
+面瘫	mian tan	129
+冥道	ming dao	231
+冥道残月破	ming dao can yue po	278
+冥加	ming jia	292
+明日香	ming ri xiang	6
+墨村利守	mo cun li shou	522
+墨村良守	mo cun liang shou	527
+墨村修史	mo cun xiu shi	521
+墨村重守	mo cun zhong shou	523
+沐丝	mu si	481
+木叶丸	mu ye wan	535
+木之本抚子	mu zhi ben fu zi	439
+木之本桃矢	mu zhi ben tao shi	444
+木之本藤隆	mu zhi ben teng long	440
+木之本樱	mu zhi ben ying	446
+娜娜莉	na na li	333
+奈殿	nai dian	290
+奈良鹿丸	nai liang lu wan	533
+奈落	nai luo	318
+脑残	nao can	124
+逆发结罗	ni fa jie luo	270
+逆生长	ni sheng zhang	65
+逆转	ni zhuan	126
+年下攻	nian xia gong	188
+扭蛋	niu dan	147
+女仆装	nv pu zhuang	121
+女王受	nv wang shou	62
+女王样	nv wang yang	32
+女王诱受	nv wang you shou	89
+潘斯特太郎	pan si te tai lang	448
+蓬莱山辉夜	peng lai shan hui ye	459
+贫乳	pin ru	112
+平贺才人	ping he cai ren	586
+平胸	ping xiong	111
+破魔	po mo	229
+破魔箭	po mo jian	228
+破魔之箭	po mo zhi jian	227
+破魔之矢	po mo zhi shi	226
+七宝	qi bao	273
+奇魂	qi hun	244
+七人队	qi ren dui	256
+七夜	qi ye	343
+千鸟要	qian niao yao	427
+千叶纪梨乃	qian ye ji li nai	360
+乾有彥	qian you yan	492
+强攻强受	qiang gong qiang shou	190
+强攻弱受	qiang gong ruo shou	191
+蔷薇水晶	qiang wei shui jing	596
+青木康直	qing mu kang zhi	214
+青年音	qing nian yin	52
+清浦刹那	qing pu cha na	629
+球球	qiu qiu	603
+秋叶原	qiu ye yuan	156
+萩原雪歩	qiu yuan xue bu	391
+秋月律子	qiu yue lv zi	388
+曲魂	qu hun	241
+趣味	qu wei	81
+泉彼方	quan bi fang	351
+泉此方	quan ci fang	592
+犬大将	quan da jiang	310
+犬犬	quan quan	296
+犬饲真琴	quan si zhen qin	617
+全妖	quan yao	237
+犬妖	quan yao	249
+犬夜叉	quan ye cha	312
+热血少年攻	re xue shao nian gong	94
+人偶	ren ou	148
+人器	ren qi	203
+人气	ren qi	176
+人设	ren she	150
+人物设定	ren wu she ding	167
+日高法子	ri gao fa zi	213
+日暮戈薇	ri mu ge wei	311
+日暮篱	ri mu li	262
+日暮神社	ri mu shen she	221
+日向雏田	ri xiang chu tian	534
+容姿端正	rong zi duan zheng	61
+如月千早	ru yue qian zao	385
+瑞穗	rui sui	43
+弱攻强受	ruo gong qiang shou	189
+弱气	ruo qi	91
+赛璐璐片	sai lu lu pian	160
+散魂铁爪	san hun tie zhao	236
+色指定	se zhi ding	164
+森宫苍乃	sen gong cang nai	422
+森宫依人	sen gong yi ren	424
+杀殿	sha dian	272
+杀生丸	sha sheng wan	313
+珊瑚	shan hu	320
+山口胜平	shan kou sheng ping	281
+珊璞	shan pu	485
+杉浦碧	shan pu bi	401
+山田花太郎	shan tian hua tai lang	544
+扇要	shan yao	322
+山中井野	shan zhong jing ye	532
+上白泽慧音	shang bai ze hui yin	464
+上原睦月	shang yuan mu yue	368
+上原塔子	shang yuan ta zi	418
+少女养成	shao nv yang cheng	131
+设定资料集	she ding zi liao ji	175
+蛇骨	she gu	308
+射命丸文	she ming wan wen	457
+神川茧子	shen chuan jian zi	420
+神久夜	shen jiu ye	268
+神乐	shen le	317
+神奈备命	shen nai bei ming	635
+神崎黎人	shen qi li ren	393
+神田百合菜	shen tian bai he cai	520
+神尾观铃	shen wei guan ling	639
+神尾晴子	shen wei qing zi	637
+神无	shen wu	316
+神隐	shen yin	74
+神作	shen zuo	46
+声优	sheng you	172
+食骨之井	shi gu zhi jing	222
+十六夜	shi liu ye	269
+十六夜咲夜	shi liu ye xiao ye	471
+辻堂刚史	shi tang gang shi	419
+尸舞乌	shi wu wu	218
+石月真名	shi yue zhen ming	421
+手办	shou ban	149
+守东春彦	shou dong chun yan	615
+受君	shou jun	97
+熟女控	shu nv kong	106
+蜀黍	shu shu	117
+双海亜美	shuang hai ya mei	387
+双海真美	shuang hai zhen mei	386
+双马尾	shuang ma wei	137
+双面人头杖	shuang mian ren tou zhang	300
+睡骨	shui gu	254
+水濑名雪	shui lai ming xue	352
+水瀬名雪	shui lai ming xue	574
+水瀬秋子	shui lai qiu zi	568
+水瀬伊织	shui lai yi zhi	390
+水银灯	shui yin deng	600
+朔响	shuo xiang	380
+四斗神	si dou shen	208
+四方茉莉	si fang mo li	423
+死会	si hui	182
+死魂虫	si hun chong	223
+四魂碎片	si hun sui pian	202
+四魂之玉	si hun zhi yu	304
+四季映姬	si ji ying ji	455
+斯卡蕾特	si ka lei te	467
+锁骨控	suo gu kong	39
+藤村大河	teng cun da he	505
+藤林椋	teng lin liang	555
+藤林杏	teng lin xing	556
+藤木源之介	teng mu yuan zhi jie	541
+藤乃静留	teng nai jing liu	404
+藤原妹红	teng yuan mei hong	458
+天道靡	tian dao mi	478
+天道茜	tian dao qian	487
+天道霞	tian dao xia	479
+天道早云	tian dao zao yun	480
+天海春香	tian hai chun xiang	392
+天目一个	tian mu yi ge	375
+天然呆	tian ran dai	139
+天生牙	tian sheng ya	301
+天下霸道之剑	tian xia ba dao zhi jian	309
+天野美汐	tian ye mei xi	566
+田中栄太	tian zhong rong tai	374
+调教	tiao jiao	35
+铁碎牙	tie sui ya	303
+同好	tong hao	86
+同人	tong ren	155
+同人女	tong ren nv	154
+同人志	tong ren zhi	170
+吐槽	tu cao	136
+吐槽王	tu cao wang	134
+吐槽员	tu cao yuan	135
+土见禀	tu jian bing	365
+土师圭吾	tu shi gui wu	414
+推倒	tui dao	127
+万年受	wan nian shou	96
+王道	wang dao	80
+伪百合	wei bai he	40
+卫宫切嗣	wei gong qie si	501
+卫宫士郎	wei gong shi lang	508
+违和感	wei he gan	45
+尾久崎晶	wei jiu qi jing	398
+维蕾塔	wei lei ta	331
+伪娘	wei niang	122
+卫藤芽生	wei teng ya sheng	367
+伪物	wei wu	30
+猥亵大叔	wei xie da shu	93
+我爱罗	wo ai luo	529
+五寸钉光	wu cun ding guang	449
+雾岛佳乃	wu dao jia nai	638
+雾岛圣	wu dao sheng	636
+舞方香菜	wu fang xiang cai	561
+雾骨	wu gu	252
+五郎丸柊子	wu lang wan zhong zi	413
+无料	wu liao	178
+巫女	wu nv	274
+无双	wu shuang	260
+乌丸大路	wu wan da lu	435
+乌丸雾火	wu wan wu huo	620
+悟心鬼	wu xin gui	261
+西囯	xi guo	250
+喜緑江美里	xi lu jiang mei li	576
+系色望	xi se wang	587
+西田甲斐	xi tian jia fei	548
+西田理咲	xi tian li xiao	549
+吸血鬼	xi xue gui	12
+西园寺世界	xi yuan si shi jie	630
+下克上	xia ke shang	187
+夏莉	xia li	337
+夏娜	xia na	378
+响良牙	xiang liang ya	482
+相良宗介	xiang liang zong jie	428
+相摩希	xiang mo xi	562
+相沢祐一	xiang ze you yi	570
+小电	xiao dian	103
+霄风	xiao feng	2
+小攻	xiao gong	114
+篠宫由香里	xiao gong you xiang li	408
+小可	xiao ke	441
+小铃	xiao ling	294
+绡露露	xiao lu lu	326
+小鸟桃叶	xiao niao tao ye	366
+小神明	xiao shen ming	588
+小受	xiao shou	115
+小野冢小町	xiao ye zhong xiao ding	456
+篠原明里	xiao yuan ming li	593
+邪见	xie jian	293
+邪气	xie qi	257
+心水	xin shui	87
+杏本诗歌	xing ben shi ge	416
+幸村俊夫	xing cun jun fu	557
+幸魂	xing hun	243
+星野	xing ye	362
+凶骨	xiong gu	251
+兄控	xiong kong	47
+绪方真竹	xu fang zhen zhu	373
+漩涡鸣人	xuan wo ming ren	539
+雪村静江	xue cun jing jiang	518
+雪村时音	xue cun shi yin	526
+雪村时子	xue cun shi zi	519
+雪乃五月	xue nai wu yue	282
+岩仓玲音	yan cang ling yin	350
+言峰绮礼	yan feng qi li	504
+眼镜控	yan jing kong	110
+眼镜娘	yan jing niang	138
+言灵	yan ling	240
+阎正守	yan zheng shou	516
+妖刀	yao dao	207
+妖化	yao hua	199
+妖狼族	yao lang zu	200
+药屋大助	yao wu da zhu	417
+叶月	ye yue	546
+伊吹萃香	yi chui cui xiang	465
+伊吹风子	yi chui feng zi	552
+依莉雅	yi li ya	503
+伊良子清玄	yi liang zi qing xuan	540
+依鲁卡	yi lu ka	536
+乙女游戏	yi nv you xi	132
+伊藤诚	yi teng cheng	632
+一条	yi tiao	18
+一条可怜	yi tiao ke lian	429
+一条拓麻	yi tiao tuo ma	19
+一之濑琴美	yi zhi lai qin mei	348
+一之濑琴盈	yi zhi lai qin ying	553
+一之濑野乃	yi zhi lai ye nai	550
+阴刀	yin dao	201
+因幡	yin fan	461
+银骨	yin gu	305
+银他妈	yin ta ma	92
+隐之王	yin zhi wang	3
+映像特典	ying xiang te dian	180
+应援	ying yuan	56
+有爱	you ai	104
+尤菲	you fei	325
+尤菲米亚	you fei mi ya	339
+由良	you liang	528
+诱受	you shou	69
+优昙华院	you tan hua yuan	462
+幼驯染	you xun ran	42
+玉城	yu cheng	321
+御姐	yu jie	143
+御姐控	yu jie kong	107
+御姐音	yu jie yin	49
+御灵丸	yu ling wan	287
+御神木	yu shen mu	265
+御堂宁	yu tang ning	474
+予约缔切日	yu yue di qie ri	179
+御宅	yu zhai	158
+御宅文化	yu zhai wen hua	157
+御宅族	yu zhai zu	159
+宇智波鼬	yu zhi bo you	530
+宇智波佐助	yu zhi bo zuo zhu	538
+远坂葵	yuan ban kui	346
+远坂凛	yuan ban lin	507
+远坂时臣	yuan ban shi chen	345
+原画	yuan hua	145
+元气	yuan qi	72
+园崎魅音	yuan qi mei yin	359
+园崎诗音	yuan qi shi yin	358
+源千佳子	yuan qian jia zi	381
+远山佳代	yuan shan jia dai	547
+远矢莉磨	yuan shi li mo	15
+远野贵树	yuan ye gui shu	594
+远野秋叶	yuan ye qiu ye	495
+远野志贵	yuan ye zhi gui	496
+月城雪兔	yue cheng xue tu	443
+月宫亚由	yue gong ya you	575
+云龙明	yun long ming	450
+云母	yun mu	291
+再起不能	zai qi bu neng	88
+早乙女佳香	zao yi nv jia xiang	477
+早乙女乱马	zao yi nv luan ma	488
+早乙女玄马	zao yi nv xuan ma	486
+早园留佳	zao yuan liu jia	16
+沢渡真琴	ze du zhen qin	571
+沢近爱理	ze jin ai li	432
+泽永泰介	ze yong tai jie	626
+宅男	zhai nan	196
+瘴气	zhang qi	271
+召唤	zhao huan	31
+真红	zhen hong	601
+镇魂	zhen hun	239
+真嗣	zhen si	4
+真田紫子	zhen tian zi zi	397
+正太	zheng tai	142
+正太攻	zheng tai gong	78
+正太控	zheng tai kong	183
+正太音	zheng tai yin	50
+制服情节	zhi fu qing jie	76
+直魂	zhi hun	242
+支葵千里	zhi kui qian li	17
+志士尾限	zhi shi wei xian	517
+制作担当	zhi zuo dan dang	163
+塚本八云	zhong ben ba yun	433
+塚本天满	zhong ben tian man	436
+柊镜	zhong jing	590
+柊司	zhong si	591
+周边	zhou bian	165
+周防美琴	zhou fang mei qin	431
+主催	zhu cui	59
+朱雀	zhu que	336
+主役	zhu yi	153
+珠洲城遥	zhu zhou cheng yao	403
+锥生零	zhui sheng ling	26
+锥生一缕	zhui sheng yi lv	25
+自来也	zi lai ye	531
+梓山之弓	zi shan zhi gong	275
+宗方名瀬	zong fang ming lai	384
+总攻	zong gong	67
+惣流明日香	zong liu ming ri xiang	513
+总受	zong shou	68
+宗像詩帆	zong xiang shi fan	405
+最猛胜	zui meng sheng	258
+作画监督	zuo hua jian du	174
+佐藤启作	zuo teng qi zuo	372
+佐佐木小次郎	zuo zuo mu xiao ci lang	497

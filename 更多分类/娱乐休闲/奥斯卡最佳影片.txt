@@ -1,0 +1,93 @@
+# 词库名称: 奥斯卡最佳影片
+# 词库分类: 电影
+# 词库描述: 奥斯卡最佳影片 (1-73届)
+# 词条样例: 大饭店、叛舰喋血记、宾虚、炎热的夜晚、教父续集
+# 解析词数: 86
+# 解析异常: 0
+
+阿甘正传	a gan zheng zhuan	17
+阿拉伯的劳伦斯	a la bo de lao lun si	49
+安妮霍尔	an ni huo er	34
+奥利弗	ao li fu	43
+巴顿将军	ba dun jiang jun	41
+百老汇的旋律	bai lao hui de xuan lv	85
+百万美元宝贝	bai wan mei yuan bao bei	2
+北非谍影	bei fei die ying	68
+宾虚	bin xu	52
+沉默的羔羊	chen mo de gao yang	20
+大饭店	da fan dian	82
+当代奸雄	dang dai jian xiong	62
+法国贩毒网	fa guo fan du wang	40
+飞越疯人院	fei yue feng ren yuan	36
+福雷斯特冈普	fu lei si te gang pu	16
+浮生如梦	fu sheng ru meng	76
+甘地	gan di	29
+歌舞大王齐格菲	ge wu da wang qi ge fei	78
+公寓	gong yu	51
+桂河大桥	gui he da qiao	54
+哈姆雷特	ha mu lei te	63
+蝴蝶梦	hu die meng	73
+环球旅行八十天	huan qiu lv xing ba shi tian	55
+黄金时代	huang jin shi dai	65
+彗星美人	hui xing mei ren	61
+火的战车	huo de zhan che	30
+教父	jiao fu	39
+教父续集	jiao fu xu ji	37
+惊世未了缘	jing shi wei liao yuan	14
+角斗士	jue dou shi	7
+君子协定	jun zi xie ding	64
+卡萨布兰卡	ka sa bu lan ka	69
+克莱默夫妇	ke lai mo fu fu	32
+猎鹿人	lie lu ren	33
+乱世春秋	luan shi chun qiu	81
+乱世佳人	luan shi jia ren	75
+洛奇	luo qi	35
+马蒂	ma di	56
+美国丽人	mei guo li ren	8
+美丽心灵	mei li xin ling	6
+米尼弗夫人	mi ni fu fu ren	71
+末代皇帝	mo dai huang di	24
+莫扎特	mo zha te	27
+母女情深	mu nv qing shen	28
+叛舰喋血记	pan jian die xue ji	79
+骗	pian	38
+飘	piao	74
+普通人	pu tong ren	31
+琪琪	qi qi	53
+青山翠谷	qing shan cui gu	72
+沙翁情史	sha weng qing shi	9
+杀无赦	sha wu she	19
+失去的周末	shi qu de zhou mo	66
+泰坦尼克号	tai tan ni ke hao	11
+汤姆琼斯	tang mu qiong si	48
+铁达尼号	tie da ni hao	10
+王者无敌	wang zhe wu di	3
+为戴茜小姐开车	wei dai qian xiao jie kai che	22
+午夜牛郎	wu ye niu lang	42
+西区故事	xi qu gu shi	50
+西线无战事	xi xian wu zhan shi	84
+戏中之王	xi zhong zhi wang	59
+辛德勒的名单	xin de le de ming dan	18
+炎热的夜晚	yan re de ye wan	44
+窈窕淑女	yao tiao shu nv	47
+野战排	ye zhan pai	25
+翼	yi	86
+一个美国人在巴黎	yi ge mei guo ren zai ba li	60
+一夜风流	yi ye feng liu	80
+音乐之声	yin yue zhi sheng	46
+英国病人	ying guo bing ren	13
+英伦情人	ying lun qing ren	12
+永垂不朽	yong chui bu xiu	58
+勇敢的心	yong gan de xin	15
+永远走红的人	yong yuan zou hong de ren	45
+与狼共舞	yu lang gong wu	21
+雨人	yu ren	23
+与我同行	yu wo tong hang	67
+在江边	zai jiang bian	57
+指环王	zhi huan wang	4
+芝加哥	zhi jia ge	5
+忠勇之家	zhong yong zhi jia	70
+撞车	zhuang che	1
+壮志千秋	zhuang zhi qian qiu	83
+走出非洲	zou chu fei zhou	26
+左拉传	zuo la chuan	77

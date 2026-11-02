@@ -1,0 +1,272 @@
+# 词库名称: 女优词库
+# 词库分类: 电影
+# 词库描述: 收集了大概290个女优的名字，感谢xumi 和六月的帮助
+# 词条样例: 爱田由、安惠美、宝生舞、滨崎步、滨野裕子
+# 解析词数: 265
+# 解析异常: 0
+
+爱田由	ai tian you	265
+安倍麻美	an bei ma mei	260
+安倍夏美	an bei xia mei	258
+安惠美	an hui mei	263
+安齐美绪	an qi mei xu	255
+安田美沙子	an tian mei sha zi	264
+安田沙耶香	an tian sha ye xiang	259
+安西广子	an xi guang zi	262
+奥菜惠	ao cai hui	261
+奥山千世	ao shan qian shi	257
+奥田佳菜子	ao tian jia cai zi	256
+白木蓮	bai mu lian	242
+白石美帆	bai shi mei fan	254
+白石日和	bai shi ri he	9
+阪本三佳	ban ben san jia	24
+伴都美子	ban dou mei zi	245
+坂井优美	ban jing you mei	247
+浜田翔子	bang tian xiang zi	243
+宝生舞	bao sheng wu	253
+北乃紀伊	bei nai ji yi	20
+北乃纪伊	bei nai ji yi	244
+北山惠理	bei shan hui li	246
+本杉美香	ben shan mei xiang	248
+本上真奈美	ben shang zhen nai mei	252
+本田真步	ben tian zhen bu	249
+滨崎步	bin qi bu	251
+滨野裕子	bin ye yu zi	250
+仓木麻衣	cang mu ma yi	240
+草薙纯	cao ti chun	222
+柴田亞由美	chai tian ya you mei	224
+长坂仁惠	chang ban ren hui	239
+长谷部优	chang gu bu you	241
+长谷川京子	chang gu chuan jing zi	234
+常盘贵子	chang pan gui zi	238
+长崎莉奈	chang qi li nai	230
+成膳任	cheng shan ren	228
+城山未帆	cheng shan wei fan	226
+池端忍	chi duan ren	225
+持田香织	chi tian xiang zhi	223
+川村亚纪	chuan cun ya ji	237
+川村由纪	chuan cun you ji	233
+川岛和津实	chuan dao he jin shi	231
+川島令美	chuan dao ling mei	229
+川原洋子	chuan yuan yang zi	227
+村木麻弥	cun mu ma mi	221
+村田和美	cun tian he mei	232
+村田阳子	cun tian yang zi	236
+大城美和	da cheng mei he	214
+大出美幸	da chu mei xing	220
+大谷允保	da gu yun bao	219
+大久保麻梨子	da jiu bao ma li zi	218
+大內亞里沙	da nei ya li sha	210
+大石惠	da shi hui	213
+大野干代	da ye gan dai	211
+大友	da you	212
+大塚愛	da zhong ai	215
+岛本里沙	dao ben li sha	217
+岛田沙罗	dao tian sha luo	216
+二宫步美	er gong bu mei	209
+饭岛爱	fan dao ai	208
+饭洼五月	fan wa wu yue	207
+风野舞子	feng ye wu zi	15
+福冈亚也香	fu gang ya ye xiang	206
+冈部玲子	gang bu ling zi	201
+高见美香	gao jian mei xiang	196
+高木梓	gao mu zi	199
+高崎优美	gao qi you mei	202
+高橋愛	gao qiao ai	194
+高树玛利亚	gao shu ma li ya	11
+根本晴美	gen ben qing mei	197
+宮里明那	gong li ming na	200
+工藤里纱	gong teng li sha	195
+工藤友美	gong teng you mei	203
+观月亚理莎	guan yue ya li sha	205
+广末凉子	guang mo liang zi	204
+国仲凉子	guo zhong liang zi	193
+海江田純子	hai jiang tian chun zi	192
+和希沙也	he xi sha ye	186
+黑川芽以	hei chuan ya yi	183
+黑天美礼	hei tian mei li	188
+黑羽夏奈子	hei yu xia nai zi	190
+后藤香南子	hou teng xiang nan zi	187
+后藤亚美	hou teng ya mei	185
+後籐亞美	hou teng ya mei	21
+后藤真希	hou teng zhen xi	191
+华彩那奈	hua cai na nai	184
+花井美里	hua jing mei li	189
+吉冈美穗	ji gang mei sui	182
+吉井怜	ji jing lian	171
+矶山沙耶香	ji shan sha ye xiang	173
+吉田吉深	ji tian ji shen	180
+吉田里深	ji tian li shen	157
+吉田千晃	ji tian qian huang	166
+吉田亚咲	ji tian ya xiao	172
+姬野爱	ji ye ai	5
+吉野纱香	ji ye sha xiang	167
+榎本加奈子	jia ben jia nai zi	165
+加贺美早纪	jia he mei zao ji	155
+嘉门洋子	jia men yang zi	74
+加纳则子	jia na ze zi	163
+加藤纪子	jia teng ji zi	181
+嘉阳爱子	jia yang ai zi	164
+间宫广	jian gong guang	174
+江川有未	jiang chuan you wei	168
+结城翼	jie cheng yi	158
+金泽明子	jin ze ming zi	169
+金子沙耶香	jin zi sha ye xiang	159
+井川遥	jing chuan yao	235
+井上和香	jing shang he xiang	170
+井上由里奈	jing shang you li nai	161
+鷲巣绫乃	jiu chao ling nai	162
+酒井法子	jiu jing fa zi	179
+酒井若菜	jiu jing ruo cai	178
+酒井瑛里	jiu jing ying li	177
+久纱野水萌	jiu sha ye shui meng	175
+久住小春	jiu zhu xiao chun	156
+菊川怜	ju chuan lian	176
+崛北真希	jue bei zhen xi	160
+堀内奈奈	ku nei nai nai	154
+濑户朝香	lai hu chao xiang	38
+濑户早妃	lai hu zao fei	151
+来栖淳子	lai qi chun zi	147
+立花里子	li hua li zi	14
+栗田梨子	li tian li zi	144
+绫濑遥	ling lai yao	153
+铃木绘美	ling mu hui mei	145
+玲木美生	ling mu mei sheng	142
+铃木亚美	ling mu ya mei	152
+柳明日香	liu ming ri xiang	149
+六条华	liu tiao hua	148
+柳沼淳子	liu zhao chun zi	143
+瀧澤乃南	long shi nai nan	23
+龙泽乃南	long ze nai nan	150
+龙泽沙织	long ze sha zhi	146
+绿川茜	lv chuan qian	2
+梅宫真纱子	mei gong zhen sha zi	75
+美依旗由美	mei yi qi you mei	139
+末永佳子	mo yong jia zi	134
+末永遥	mo yong yao	140
+木村衣里	mu cun yi li	138
+木下亞由美	mu xia ya you mei	141
+南明奈	nan ming nai	137
+内山理名	nei shan li ming	136
+内藤阳子	nei teng yang zi	135
+片濑麻路	pian lai ma lu	129
+片瀨那奈	pian lai na nai	133
+平井理央	ping jing li yang	130
+平井玛利亚	ping jing ma li ya	10
+平山淩	ping shan ling	132
+平田裕香	ping tian yu xiang	131
+畦地令子	qi di ling zi	198
+七森美江	qi sen mei jiang	127
+齐藤美穂	qi teng mei sui	123
+浅见伶奈	qian jian ling nai	122
+前原爱	qian yuan ai	126
+桥本丽香	qiao ben li xiang	128
+青木明香	qing mu ming xiang	121
+青田典子	qing tian dian zi	125
+取池奈奈	qu chi nai nai	120
+曲山英里	qu shan ying li	124
+入江纱绫	ru jiang sha ling	118
+若槻千夏	ruo gui qian xia	119
+三尺真奈美	san chi zhen nai mei	101
+三津谷叶子	san jin gu ye zi	105
+森下千里	sen xia qian li	116
+山本彩乃	shan ben cai nai	88
+山本惠美	shan ben hui mei	98
+山本早织	shan ben zao zhi	96
+山本梓	shan ben zi	104
+山崎真实	shan qi zhen shi	85
+上戸彩	shang hu cai	115
+上杉梨華	shang shan li hua	16
+上杉里香	shang shan li xiang	86
+上原多香子	shang yuan duo xiang zi	114
+上原绫	shang yuan ling	103
+神谷姬	shen gu ji	92
+神谷凉	shen gu liang	89
+神乐坂惠	shen le ban hui	90
+神崎惠	shen qi hui	93
+深田恭子	shen tian gong zi	117
+矢部美穗	shi bu mei sui	100
+石川梨華	shi chuan li hua	84
+市川由一	shi chuan you yi	112
+矢吹春奈	shi chui chun nai	106
+市井紗耶香	shi jing sha ye xiang	22
+石井亚美	shi jing ya mei	95
+时田夏子	shi tian xia zi	99
+矢田亚希子	shi tian ya xi zi	113
+矢野美和子	shi ye mei he zi	94
+矢野未希子	shi ye wei xi zi	91
+释由美子	shi you mei zi	107
+水谷樱	shui gu ying	102
+水谷櫻	shui gu ying	17
+水野春树	shui ye chun shu	26
+松岛菜菜子	song dao cai cai zi	111
+松岛枫	song dao feng	12
+松金洋子	song jin yang zi	108
+松居彩	song ju cai	97
+松木里菜	song mu li cai	110
+松浦亚弥	song pu ya mi	109
+松原溪	song yuan xi	87
+太田千惠	tai tian qian hui	78
+太由加上子	tai you jia shang zi	76
+藤本绫	teng ben ling	83
+藤本美貴	teng ben mei gui	82
+藤原纪香	teng yuan ji xiang	81
+天海麗	tian hai li	77
+田中丽奈	tian zhong li nai	80
+樋口真未	tong kou zhen wei	79
+武藤兰	wu teng lan	13
+细川直美	xi chuan zhi mei	56
+西村美保	xi cun mei bao	51
+夏川纯	xia chuan chun	58
+相乐纪子	xiang le ji zi	53
+香里奈	xiang li nai	71
+相马茜	xiang ma qian	72
+相泽仁美	xiang ze ren mei	54
+小阪由佳	xiao ban you jia	63
+小倉遙	xiao cang yao	18
+小仓优子	xiao cang you zi	73
+小池荣子	xiao chi rong zi	70
+小川薰	xiao chuan xun	66
+小岛由梨	xiao dao you li	65
+小町桃子	xiao ding tao zi	28
+小峰由衣	xiao feng you yi	7
+小林惠美	xiao lin hui mei	62
+小桥惠	xiao qiao hui	64
+小泉瑠美	xiao quan liu mei	25
+小松彩夏	xiao song cai xia	67
+小向美奈子	xiao xiang mei nai zi	69
+小野奈美	xiao ye nai mei	61
+小野真弓	xiao ye zhen gong	68
+小泽玛利亚	xiao ze ma li ya	8
+新山千春	xin shan qian chun	55
+杏小百合	xing xiao bai he	60
+星野流宇	xing ye liu yu	19
+星野亚纪	xing ye ya ji	57
+熊田曜子	xiong tian yao zi	59
+须藤宽子	xu teng kuan zi	52
+岩井七世	yan jing qi shi	40
+岩佐真悠子	yan zuo zhen you zi	47
+伊東美咲	yi dong mei xiao	50
+一户奈美	yi hu nai mei	43
+伊藤佳奈	yi teng jia nai	45
+樱井由美	ying jing you mei	41
+樱庭彩	ying ting cai	3
+优香	you xiang	49
+宇田川绫子	yu tian chuan ling zi	44
+原理子	yuan li zi	46
+原史奈	yuan shi nai	48
+远藤明子	yuan teng ming zi	42
+原田麻衣	yuan tian ma yi	39
+远野春希	yuan ye chun xi	1
+早川桃华	zao chuan tao hua	29
+泽尻惠理香	ze kao hui li xiang	32
+真锅薰	zhen guo xun	30
+仲村美羽	zhong cun mei yu	33
+中村知世	zhong cun zhi shi	27
+中岛美嘉	zhong dao mei jia	37
+仲根霞	zhong gen xia	35
+中山美穗	zhong shan mei sui	36
+中野美奈	zhong ye mei nai	4
+中野千夏	zhong ye qian xia	6
+诸冈爱美	zhu gang ai mei	34
+左仓真衣	zuo cang zhen yi	31

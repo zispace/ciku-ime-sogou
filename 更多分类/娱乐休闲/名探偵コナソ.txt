@@ -1,0 +1,67 @@
+# 词库名称: 名探偵コナソ
+# 词库分类: 动漫
+# 词库描述: 一些柯南中的常用詞。
+# 词条样例: 怪盗基德、毛利兰、新兰永远在一起、黑羽盗一
+# 解析词数: 60
+# 解析异常: 0
+
+阿笠博士	a li bo shi	27
+艾里娜	ai li na	32
+白马探	bai ma tan	4
+白鸟任三郎	bai niao ren san lang	23
+贝尔摩得	bei er mo de	13
+本堂瑛佑	ben tang ying you	20
+波本	bo ben	17
+赤井秀一	chi jing xiu yi	22
+冲野洋子	chong ye yang zi	2
+房江	fang jiang	9
+妃英理	fei ying li	38
+服部平藏	fu bu ping cang	1
+服部平次	fu bu ping ci	40
+伏特加	fu te jia	15
+高木涉	gao mu she	25
+高山南	gao shan nan	5
+工藤新一	gong teng xin yi	58
+工藤新一纽约事件	gong teng xin yi niu yue shi jian	57
+工藤新一纽约事件解决篇	gong teng xin yi niu yue shi jian jie jue pian	56
+工藤优作	gong teng you zuo	11
+宫野厚司	gong ye hou si	33
+宫野明美	gong ye ming mei	34
+宫野志保	gong ye zhi bao	35
+怪盗	guai dao	44
+怪盗基德	guai dao ji de	45
+怪盗基德的惊异空中步行	guai dao ji de de jing yi kong zhong bu xing	46
+黑麦酒	hei mai jiu	14
+黑羽盗一	hei yu dao yi	42
+黑羽快斗	hei yu kuai dou	43
+灰原哀	hui yuan ai	36
+基德	ji de	47
+吉田步美	ji tian bu mei	31
+江户川柯南	jiang hu chuan ke nan	59
+京极真	jing ji zhen	12
+铃木园子	ling mu yuan zi	37
+毛利大叔	mao li da shu	53
+毛利兰	mao li lan	55
+毛利小五郎	mao li xiao wu lang	51
+毛利小五郎的冒充者	mao li xiao wu lang de mao chong zhe	52
+毛利侦探事务所	mao li zhen tan shi wu suo	54
+名侦探柯南	ming zhen tan ke nan	60
+目暮十三	mu mu shi san	26
+千叶警部	qian ye jing bu	3
+琴酒	qin jiu	16
+青山刚昌	qing shan gang chang	6
+少年侦探团	shao nian zhen tan tuan	28
+水无伶奈	shui wu ling nai	21
+松田阵平	song tian zhen ping	8
+藤峰有希子	teng feng you xi zi	10
+小岛元太	xiao dao yuan tai	29
+新出智明	xin chu zhi ming	7
+新兰永恒	xin lan yong heng	50
+新兰永远在一起	xin lan yong yuan zai yi qi	48
+圆谷光彦	yuan gu guang yan	30
+远山和叶	yuan shan he ye	39
+詹姆斯约翰	zhan mu si yue han	18
+支持新兰	zhi chi xin lan	49
+中森青子	zhong sen qing zi	41
+朱蒂	zhu di	19
+佐藤美和子	zuo teng mei he zi	24

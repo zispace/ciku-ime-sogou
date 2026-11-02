@@ -1,0 +1,90 @@
+# 词库名称: 宫崎骏映画馆
+# 词库分类: 动漫
+# 词库描述: 宫崎骏映画馆（www.totoroclub.net）贡献的最专业最权威宫崎骏相关词库。
+# 词条样例: 宫崎骏、吉卜力、吉卜力工作室、三鹰之森、铃木敏夫
+# 解析词数: 83
+# 解析异常: 0
+
+阿尔卑斯山的少女海蒂	a er bei si shan de shao nv hai di	63
+安藤雅司	an teng ya si	32
+百变狸猫	bai bian li mao	46
+百濑义行	bai lai yi xing	38
+白蛇传	bai she zhuan	66
+保田道世	bao tian dao shi	36
+侧耳倾听	ce er qing ting	11
+大提琴手高修	da ti qin shou gao xiu	49
+大侦探福尔摩斯	da zhen tan fu er mo si	22
+德间康快	de jian kang kuai	70
+德间书店	de jian shu dian	69
+地海传说	di hai chuan shuo	3
+点点滴滴的回忆	dian dian di di de hui yi	47
+东映动画	dong ying dong hua	71
+二马力	er ma li	73
+二马力会社	er ma li hui she	72
+法兰德斯之犬	fa lan de si zhi quan	26
+飞天红猪侠	fei tian hong zhu xia	15
+风之谷	feng zhi gu	58
+佛兰德斯之犬	fo lan de si zhi quan	25
+高坂希太郎	gao ban xi tai lang	35
+高老	gao lao	67
+高畑勲	gao tian xun	68
+宫老	gong lao	82
+宫崎敬介	gong qi jing jie	31
+宫崎骏	gong qi jun	83
+宫崎骏映画馆	gong qi jun ying hua guan	81
+宫崎吾朗	gong qi wu lang	74
+古城之谜	gu cheng zhi mi	18
+哈尔的移动城堡	ha er de yi dong cheng bao	5
+海潮之声	hai chao zhi sheng	13
+红发少女安	hong fa shao nv an	23
+红猪	hong zhu	16
+吉卜力	ji bo li	80
+吉卜力传说	ji bo li chuan shuo	7
+吉卜力工作室	ji bo li gong zuo shi	79
+加德战记	jia de zhan ji	2
+近藤胜也	jin teng sheng ye	39
+近藤喜文	jin teng xi wen	40
+久石让	jiu shi rang	45
+卡里奥斯特罗城	ka li ao si te luo cheng	59
+拉普塔	la pu ta	55
+邻居家的山田君	lin ju jia de shan tian jun	10
+铃木敏夫	ling mu min fu	75
+柳川掘割物语	liu chuan jue ge wu yu	50
+龙龙与忠狗	long long yu zhong gou	27
+龙猫	long mao	64
+鲁邦三世	lu bang san shi	60
+猫的报恩	mao de bao en	6
+魔女宅急便	mo nv zhai ji bian	54
+男鹿和雄	nan lu he xiong	43
+平成狸合战	ping cheng li he zhan	12
+千与千寻	qian yu qian xun	52
+千与千寻的神隐	qian yu qian xun de shen yin	8
+三千里寻母记	san qian li xun mu ji	28
+三鹰	san ying	78
+三鹰之森	san ying zhi sen	77
+三鹰之森美术馆	san ying zhi sen mei shu guan	76
+森田宏幸	sen tian hong xing	42
+山本二三	shan ben er san	37
+生命是黑暗中闪烁的光	sheng ming shi hei an zhong shan shuo de guang	57
+岁月的童话	sui yue de tong hua	17
+太田朱美	tai tian zhu mei	30
+太阳王子	tai yang wang zi	65
+天空之城	tian kong zhi cheng	56
+田中直哉	tian zhong zhi zai	34
+听到涛声	ting dao tao sheng	14
+童年的点点滴滴	tong nian de dian dian di di	48
+望月智充	wang yue zhi chong	41
+未来少年柯南	wei lai shao nian ke nan	61
+未来少年科南	wei lai shao nian ke nan	21
+我的邻居山田君	wo de lin ju shan tian jun	9
+武重洋二	wu chong yang er	33
+小田部羊一	xiao tian bu yang yi	29
+星野康二	xing ye kang er	44
+熊猫家族	xiong mao jia zu	19
+熊猫小熊猫	xiong mao xiao xiong mao	20
+悬崖上的金鱼公主	xuan ya shang de jin yu gong zhu	1
+寻母三千里	xun mu san qian li	62
+萤火虫之墓	ying huo chong zhi mu	51
+幽灵公主	you ling gong zhu	53
+忠犬报恩	zhong quan bao en	24
+种山原的夜	zhong shan yuan de ye	4

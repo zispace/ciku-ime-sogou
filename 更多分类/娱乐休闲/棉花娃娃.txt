@@ -1,0 +1,94 @@
+# 词库名称: 棉花娃娃
+# 词库分类: 其它
+# 词库描述: 棉花娃娃相关专业词汇
+# 词条样例: 有属性、无属性、正常体、普毛、洗水兔毛、提确
+# 解析词数: 87
+# 解析异常: 0
+
+背长	bei chang	57
+被狙	bei ju	4
+不拆	bu chai	19
+补款	bu kuan	22
+补邮	bu you	23
+厂娃	chang wa	9
+成团	cheng tuan	30
+抽碎褶	chou sui zhe	48
+大货	da huo	41
+打卡娃	da ka wa	58
+打理	da li	5
+打样	da yang	46
+代拍	dai pai	65
+点数	dian shu	12
+掉落	diao luo	68
+二舅	er jiu	6
+二样	er yang	44
+返口	fan kou	49
+非流团不退款	fei liu tuan bu tui kuan	70
+缝份	feng fen	52
+海鲜市场	hai xian shi chang	7
+海星体	hai xing ti	83
+互宣	hu xuan	14
+阶梯价	jie ti jia	1
+接团	jie tuan	26
+净样	jing yang	50
+开团	kai tuan	32
+空气娃	kong qi wa	17
+流产	liu chan	2
+流团	liu tuan	72
+裸娃	luo wa	60
+蚂蚁体	ma yi ti	82
+毛样	mao yang	51
+胖胖体	pang pang ti	84
+跑单	pao dan	69
+拼团	pin tuan	31
+普毛	pu mao	79
+普入	pu ru	28
+柔软丝	rou ruan si	74
+三样	san yang	43
+晒娃	shai wa	59
+兽体	shou ti	80
+数调	shu tiao	67
+薯条	shu tiao	3
+刷花兔毛	shua hua tu mao	76
+私生	si sheng	8
+送审	song shen	11
+送样	song yang	13
+特典	te dian	27
+提确	ti que	71
+头围	tou wei	56
+兔毛	tu mao	78
+团子	tuan zi	81
+臀围	tun wei	53
+娃爸	wa ba	33
+娃妈	wa ma	63
+娃咪	wa mi	62
+尾款	wei kuan	21
+无耳有尾	wu er you wei	35
+无骨	wu gu	38
+无属性	wu shu xing	86
+洗水兔毛	xi shui tu mao	77
+现货	xian huo	16
+先入	xian ru	29
+胸围	xiong wei	55
+宣娃	xuan wa	15
+压明线	ya ming xian	47
+养娃	yang wa	64
+腰围	yao wei	54
+一娃一衣	yi wa yi yi	20
+一样	yi yang	45
+姨姨	yi yi	61
+有耳无尾	you er wu wei	36
+有耳有尾	you er you wei	37
+有骨	you gu	39
+有属性	you shu xing	87
+余粮	yu liang	24
+余量	yu liang	25
+预售	yu shou	73
+语音装置	yu yin zhuang zhi	34
+炸毛	zha mao	75
+正常体	zheng chang ti	85
+直出	zhi chu	10
+质检	zhi jian	40
+终样	zhong yang	42
+转单	zhuan dan	18
+自证	zi zheng	66

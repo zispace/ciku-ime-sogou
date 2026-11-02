@@ -1,0 +1,71 @@
+# 词库名称: 快乐男声
+# 词库分类: 电视
+# 词库描述: 快乐男声名称列表（赛区10强）
+# 词条样例: 俞灏明、苏醒、刘洲成、陆虎、邓超
+# 解析词数: 64
+# 解析异常: 0
+
+阿穆	a mu	61
+艾尼瓦尔江	ai ni wa er jiang	28
+蔡思涛	cai si tao	45
+陈楚生	chen chu sheng	64
+陈石	chen shi	50
+程堃	cheng kun	33
+邓安奇	deng an qi	14
+邓超	deng chao	48
+方勃焱	fang bo yan	20
+方东方	fang dong fang	9
+高炜	gao wei	36
+龚格尔	gong ge er	30
+顾晓宇	gu xiao yu	5
+古宜佳	gu yi jia	11
+关启祥	guan qi xiang	7
+郭彪	guo biao	47
+湖南卫视	hu nan wei shi	55
+吉杰	ji jie	53
+蒋春萌	jiang chun meng	17
+快乐男声	kuai le nan sheng	57
+雷诺儿	lei nuo er	31
+李恭	li gong	18
+李林	li lin	35
+李茂	li mao	41
+梁齐	liang qi	43
+刘洲成	liu zhou cheng	52
+陆虎	lu hu	49
+罗凯楠	luo kai nan	12
+马雪阳	ma xue yang	46
+平安	ping an	38
+沈星瑜	shen xing yu	2
+苏醒	su xing	60
+孙晓亮	sun xiao liang	4
+索轩	suo xuan	29
+汤群	tang qun	25
+王灿	wang can	23
+王栎鑫	wang li xin	59
+王晰	wang xi	37
+王霄阳	wang xiao yang	1
+王铮亮	wang zheng liang	54
+魏晨	wei chen	58
+文阳	wen yang	32
+翁航融	weng hang rong	34
+吴双	wu shuang	6
+席佳川	xi jia chuan	24
+徐鸣飞	xu ming fei	40
+杨帆	yang fan	39
+姚可思	yao ke si	15
+姚思寅	yao si yin	42
+姚政	yao zheng	51
+俞灏明	yu hao ming	62
+于洪军	yu hong jun	22
+于卿	yu qing	13
+曾文瀚	zeng wen han	26
+曾文力	zeng wen li	10
+张杰	zhang jie	63
+张沛	zhang pei	8
+张琪	zhang qi	19
+张远	zhang yuan	56
+钟卓	zhong zhuo	16
+周冠宇	zhou guan yu	27
+周路明	zhou lu ming	44
+朱晨辰	zhu chen chen	3
+朱岩	zhu yan	21

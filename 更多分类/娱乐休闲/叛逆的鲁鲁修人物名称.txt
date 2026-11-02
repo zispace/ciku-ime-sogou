@@ -1,0 +1,141 @@
+# 词库名称: 叛逆的鲁鲁修人物名称
+# 词库分类: 叛逆的鲁鲁修
+# 词库描述: RT 找了找，只有一个……觉得不全
+# 词条样例: 黑色的骑士团、日本解放战线、樱石、超高温导体、超电磁式榴散弹枪炮、特派
+# 解析词数: 134
+# 解析异常: 0
+
+阿基德	a ji de	8
+阿兰	a lan	63
+阿利耶斯	a li ye si	49
+阿什弗德	a shen fu de	15
+阿什福德	a shen fu de	45
+阿什福德学园	a shen fu de xue yuan	18
+阿修雷	a xiu lei	1
+巴雷里	ba lei li	57
+巴特雷	ba te lei	70
+被夺走的假面	bei duo zou de jia mian	33
+卜部巧雪	bu bu qiao xue	85
+布里塔尼亚	bu li ta ni ya	77
+布里塔尼亚万岁	bu li ta ni ya wan sui	35
+不列颠	bu lie dian	78
+草璧	cao bi	121
+查尔斯	cha er si	31
+查鲁鲁	cha lu lu	32
+朝比奈省悟	chao bi nai xing wu	86
+超电磁式榴散弹枪炮	chao dian ci shi liu san dan qiang pao	118
+超高温导体	chao gao wen dao ti	120
+成濑幸也	cheng lai xing ye	6
+成田攻防战	cheng tian gong fang zhan	110
+赤羽	chi yu	130
+大和同盟	da he tong meng	29
+达里奥	da li ao	132
+达瓦肯	da wa ken	72
+迪特哈尔特	di te ha er te	82
+敌我信号识别系统	di wo xin hao shi bie xi tong	60
+反物质	fan wu zhi	115
+辐射波动	fu she bo dong	105
+古拉维	gu la wei	56
+哈里	ha li	126
+黑色的骑士团	hei se de qi shi tuan	125
+黑色骑士团	hei se qi shi tuan	21
+红莲二式	hong lian er shi	114
+红莲起舞	hong lian qi wu	113
+红月卡莲	hong yue ka lian	94
+华莲	hua lian	50
+皇女和魔女	huang nv he mo nv	38
+皇神乐耶	huang shen le ye	10
+吉尔福德	ji er fu de	26
+吉田	ji tian	61
+蒋丽华	jiang li hua	9
+杰雷米亚	jie lei mi ya	14
+杰米雷亚	jie mi lei ya	66
+京都六家	jing du liu jia	101
+井上	jing shang	104
+觉醒的白色骑士	jue xing de bai se qi shi	64
+卡莲	ka lian	93
+克里西	ke li xi	53
+克洛维斯	ke luo wei si	19
+柯内莉娅	ke nei li ya	24
+科内莉娅	ke nei li ya	41
+库洛维斯	ku luo wei si	71
+拉吉斯坦	la ji si tan	127
+拉库夏塔	la ku xia ta	96
+拉斯洛	la si luo	59
+兰佩鲁迪	lan pei lu di	95
+兰斯洛特	lan si luo te	65
+雷光	lei guang	119
+蕾拉	lei la	7
+雷鲁斯	lei lu si	52
+里巴鲁	li ba lu	73
+利特	li te	20
+利瓦尔	li wa er	17
+黎星刻	li xing ke	11
+鲁鲁	lu lu	134
+鲁路修	lu lu xiu	13
+罗伊德	luo yi de	97
+玛丽安娜	ma li an na	98
+玛丽安娜皇妃	ma li an na huang fei	48
+米蕾	mi lei	81
+米蕾塔	mi lei ta	108
+名誉不里塔尼亚人	ming yu bu li ta ni ya ren	68
+魔神诞生之日	mo shen dan sheng zhi ri	74
+娜娜	na na	103
+娜娜莉	na na li	80
+那佐	na zuo	54
+妮娜	ni na	44
+尼娜	ni na	16
+片濑少将	pian lai shao jiang	100
+其名为零	qi ming wei ling	40
+琼罗	qiong luo	2
+丘艾尔	qiu ai er	42
+人形自在战斗装甲骑	ren xing zi zai zhan dou zhuang jia qi	76
+人形自在装甲骑	ren xing zi zai zhuang jia qi	27
+日本解放战线	ri ben jie fang zhan xian	124
+塞西尔	sai xi er	51
+衫山	shan shan	109
+扇要	shan yao	84
+神圣布里塔尼亚帝国	shen sheng bu li ta ni ya di guo	79
+史麦拉斯	shi mai la si	3
+史佩萨	shi pei sa	62
+枢木玄武	shu mu xuan wu	67
+枢木朱雀	shu mu zhu que	90
+苏菲	su fei	47
+特别派遣向导技术部	te bie pai qian xiang dao ji shu bu	106
+特派	te pai	117
+藤堂	teng tang	39
+藤堂镜志朗	teng tang jing zhi lang	87
+藤堂中校	teng tang zhong xiao	112
+桐原泰三	tong yuan tai san	102
+托雷斯	tuo lei si	131
+维根	wei gen	58
+维蕾塔	wei lei ta	89
+沃龙	wo long	129
+袭击科内莉娅	xi ji ke nei li ya	30
+夏利	xia li	91
+夏利和枪口	xia li he qiang kou	99
+仙波	xian bo	43
+仙波崚河	xian bo leng he	22
+香坂绫乃	xiang ban ling nai	4
+向导兵器	xiang dao bing qi	55
+咲世子	xiao shi zi	88
+休妲菲尔特	xiu da fei er te	92
+修乃泽尔	xiu nai ze er	25
+修奈泽尔	xiu nai ze er	28
+休塔特非鲁特	xiu ta te fei lu te	46
+亚瑟	ya se	34
+伊史塔	yi shi ta	128
+樱石	ying shi	122
+永田	yong tian	69
+尤菲	you fei	36
+尤菲丽雅	you fei li ya	23
+尤菲米亚	you fei mi ya	37
+玉城	yu cheng	111
+玉城真一郎	yu cheng zhen yi lang	83
+斩击包围阵	zhan ji bao wei zhen	107
+詹姆斯议长	zhan mu si yi zhang	123
+正义的使者	zheng yi de shi zhe	116
+直人	zhi ren	133
+周香菱	zhou xiang ling	12
+朱雀	zhu que	75
+佐山流	zuo shan liu	5

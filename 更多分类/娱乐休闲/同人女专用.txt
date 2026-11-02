@@ -1,0 +1,61 @@
+# 词库名称: 同人女专用
+# 词库分类: 读书
+# 词库描述: 同人女专用词汇
+# 词条样例: 诱攻、强攻、弱受、鬼畜攻、病气受、虚攻实受
+# 解析词数: 54
+# 解析异常: 0
+
+白痴攻	bai chi gong	2
+病气受	bing qi shou	45
+冰山攻	bing shan gong	51
+穿越攻	chuan yue gong	23
+纯零	chun ling	14
+纯一	chun yi	13
+耽美狼	dan mei lang	37
+帝王攻	di wang gong	32
+帝王受	di wang shou	31
+反攻	fan gong	9
+反推	fan tui	10
+父攻子受	fu gong zi shou	21
+腹黑攻	fu hei gong	52
+腐龄	fu ling	35
+腐女	fu nv	36
+父子	fu zi	16
+父子文	fu zi wen	24
+攻受兼备	gong shou jian bei	7
+鬼畜攻	gui chu gong	46
+互攻	hu gong	15
+零号	ling hao	27
+美攻	mei gong	28
+美受	mei shou	29
+年上	nian shang	19
+年上攻	nian shang gong	18
+年下	nian xia	20
+年下攻	nian xia gong	33
+女王受	nv wang shou	30
+千年的小攻万年的受	qian nian de xiao gong wan nian de shou	6
+强攻	qiang gong	50
+强受	qiang shou	49
+清水	qing shui	17
+清水文	qing shui wen	25
+弱攻	ruo gong	48
+弱受	ruo shou	47
+同人男	tong ren nan	34
+同人女	tong ren nv	38
+推倒	tui dao	12
+万年攻	wan nian gong	1
+万年受	wan nian shou	5
+伪攻	wei gong	43
+伪受	wei shou	44
+小攻	xiao gong	40
+小受	xiao shou	39
+虚攻实受	xu gong shi shou	42
+虚受实攻	xu shou shi gong	41
+压倒	ya dao	11
+宜攻宜受	yi gong yi shou	8
+一号	yi hao	26
+诱攻	you gong	54
+诱受	you shou	53
+鸳攻鸯受	yuan gong yang shou	3
+子攻父受	zi gong fu shou	22
+自攻自受	zi gong zi shou	4

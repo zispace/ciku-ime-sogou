@@ -1,0 +1,110 @@
+# 词库名称: 放羊的星星
+# 词库分类: 电视
+# 词库描述: 07收视第一的台湾偶像剧&lt;放羊的星星&gt; 关键词
+# 词条样例: 對望、陪我在、留住紀念、眼角的漩渦、韓文版
+# 解析词数: 103
+# 解析异常: 0
+
+阿肯	a ken	68
+阿星	a xing	43
+暗飆	an biao	90
+百日生活條款	bai ri sheng huo tiao kuan	65
+白紗窗	bai sha chuang	87
+發哥	bo ge	7
+曾孝	ceng xiao	49
+單身戒	chan shen jie	62
+單身戒指	chan shen jie zhi	63
+超完美戀愛大全	chao wan mei lian ai da quan	10
+陳為民	chen wei min	55
+初體驗	chu ti yan	99
+大哥慶	da ge qing	6
+趙十三	diao shi san	13
+賭命賽車	du ming sai ju	66
+對望	dui wang	101
+耳鑽	er zuan	72
+範建	fan jian	48
+放羊	fang yang	102
+放羊的阿星	fang yang de a xing	3
+放羊的星星	fang yang de xing xing	103
+光明	guang ming	82
+光明舅	guang ming jiu	81
+光明舅舅	guang ming jiu jiu	80
+韓文版	han wen ban	86
+韓志胤	han zhi yin	79
+號牢房	hao lao fang	98
+何寶珠	he bao zhu	50
+何俊明	he jun ming	14
+洪小玲	hong xiao ling	57
+華麗的悲傷	hua li de bei shang	96
+會把愛掛在心上	hui ba ai gua zai xin shang	29
+火雞跳豔舞	huo ji tiao yan wu	21
+極速愛情	ji su ai qing	89
+雞鴨凡尼	ji ya fan ni	2
+堅強分手	jian jiang fen shou	93
+金善美	jin shan mei	61
+就算給我	jiu suan gei wo	27
+喀什米爾藍寶石	ka shi mi er lan bao shi	20
+李威	li wei	56
+立威廉	li wei lian	58
+李雅微	li ya wei	15
+戀愛必殺技	lian ai bi sha ji	8
+鏈人	lian ren	64
+林志穎	lin zhi ying	59
+劉荷娜	liu he na	60
+榴櫣王子	liu lian wang zi	46
+六婆	liu po	53
+留住紀念	liu zhu ji nian	95
+慢熱筆記	man re bi ji	88
+滿天的星光	man tian de xing guang	28
+猛男增訂版	meng nan zeng ding ban	9
+明日鄉	ming ri xiang	47
+摩穀鴿血紅寶石	mo gu ge xue gong bao shi	73
+你的愛的力量	ni de ai de li liang	35
+你是否一樣	ni shi fou yi yang	30
+歐懷民	ou huai min	76
+歐雅若	ou ya ruo	78
+歐總監	ou zong jian	44
+陪我在	pei wo zai	97
+如何飛向	ru he fei xiang	34
+三姑	san gu	54
+三連彎	san lian wan	5
+身旁	shen pang	22
+聖戰路西法	sheng zhan lu xi fa	92
+十三哥	shi san ge	12
+天騏	tian qi	67
+天堂上的星星	tian tang shang de xing xing	94
+我等候的願望	wo deng hou de yuan wang	38
+我們的紀念	wo men de ji nian	100
+我們只能對望	wo men zhi neng dui wang	41
+我只想換你	wo zhi xiang huan ni	25
+吳仁耀	wu ren yao	51
+吳嫂	wu sao	4
+午宴	wu yan	1
+夏之星	xia zhi xing	84
+像流星耀眼卻會墜忘	xiang liu xing yao yan que hui zhui wang	36
+相信愛不會說謊	xiang xin ai bu hui shui huang	40
+像一顆千裏外的星光	xiang yi ke qian li wai de xing guang	42
+小美霜淇淋	xiao mei shuang qi lin	11
+眼角的漩渦	yan jiao de xuan guo	91
+遙不可及的遠方	yao bu ke ji de yuan fang	33
+遙遠的星光	yao yuan de xing guang	32
+一千個願望	yi qian ge yuan wang	26
+一直陪在我	yi zhi pei zai wo	23
+一直陪在我身旁	yi zhi pei zai wo shen pang	24
+詐欺犯	zha qi fan	69
+這顆十塊錢的星星在我心中比鑽石還要珍貴	zhe ke shi kuai qian de xing xing zai wo xin zhong bi zuan shi hai yao zhen gui	19
+鄭董事	zheng dong shi	74
+鄭克群	zheng ke qun	75
+只能凝望	zhi neng ning wang	31
+只是分開收藏	zhi shi fen kai shou cang	39
+仲華	zhong hua	18
+仲華董事	zhong hua dong shi	17
+仲家	zhong jia	45
+仲天俊	zhong tian jun	83
+仲天騏	zhong tian qi	85
+仲天騏和夏之星	zhong tian qi he xia zhi xing	70
+仲威	zhong wei	77
+仲夏夜之星	zhong xia ye zhi xing	71
+仲志胤	zhong zhi yin	16
+豬肉榮	zhu rou rong	52
+總是失望	zong shi shi wang	37

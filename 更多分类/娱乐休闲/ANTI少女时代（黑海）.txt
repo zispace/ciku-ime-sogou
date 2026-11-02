@@ -1,0 +1,77 @@
+# 词库名称: ANTI少女时代（黑海）
+# 词库分类: 明星
+# 词库描述: 这是一个关于少女时代的词条（ANTI）版， 里面包括咱们黑海亲们常用的对夫人们的爱称。
+# 词条样例: 大腿时代、骚娘时代、传绯闻、苔藓、不要脸时代
+# 解析词数: 70
+# 解析异常: 0
+
+阿焦	a jiao	20
+矮子	ai zi	52
+抱大腿	bao da tui	59
+抱大腿时代	bao da tui shi dai	61
+变性人	bian xing ren	37
+不要脸时代	bu yao lian shi dai	62
+抄袭	chao xi	57
+传绯闻	chuan fei wen	58
+崔秀英	cui xiu ying	15
+大妈时代	da ma shi dai	64
+大腿时代	da tui shi dai	63
+大肿脸	da zhong lian	4
+大嘴	da zui	14
+斗鸡眼	dou ji yan	51
+夫人	fu ren	66
+龟龟	gui gui	33
+鬼侄女	gui zhi nv	32
+黑海	hei hai	69
+黑色海洋	hei se hai yang	70
+黑真猪	hei zhen zhu	26
+黑猪	hei zhu	25
+黄哥	huang ge	40
+黄美英	huang mei ying	41
+黄呕吧	huang ou ba	38
+甲醇	jia chun	3
+焦姐	jiao jie	19
+杰死卡	jie si ka	43
+杰西卡	jie xi ka	49
+金泰妍	jin tai yan	56
+金孝渊	jin xiao yuan	11
+九只鸡	jiu zhi ji	67
+卡姐	ka jie	46
+卡婶	ka shen	45
+李顺圭	li shun gui	34
+李秀满	li xiu man	1
+林允儿	lin yun er	24
+马脸	ma lian	36
+忙内	mang nei	2
+门板	men ban	16
+门面	men mian	17
+权侑莉	quan you li	29
+人猿	ren yuan	9
+润鹅	run e	23
+润娥	run e	22
+桑尼	sang ni	30
+骚娘时代	sao niang shi dai	60
+少女时代	shao nv shi dai	68
+屎卡	shi ka	44
+死卡	si ka	47
+苔藓	tai xian	55
+太咸	tai xian	54
+踢翻泥	ti fan ni	39
+歪下巴	wai xia ba	42
+咸咸	xian xian	53
+香蕉	xiang jiao	21
+小乌龟	xiao wu gui	31
+笑猿	xiao yuan	8
+鞋拔子脸	xie ba zi lian	18
+徐贤	xu xian	7
+徐珠贤	xu zhu xian	6
+有力	you li	28
+油腻	you ni	27
+猿猿	yuan yuan	10
+长脸	zhang lian	35
+整容时代	zheng rong shi dai	65
+郑秀妍	zheng xiu yan	48
+猪嫌	zhu xian	5
+嘴哥	zui ge	12
+最无用的队长	zui wu yong de dui zhang	50
+嘴嘴	zui zui	13

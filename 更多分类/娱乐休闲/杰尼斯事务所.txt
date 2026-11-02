@@ -1,0 +1,241 @@
+# 词库名称: 杰尼斯事务所
+# 词库分类: 明星
+# 词库描述: J家艺人名字 PS： 1.全汉字的名字（中日交杂的没有） 2.除日文汉字外，其他汉字都是简体字 3.Jr.及期间限定组合艺人的名字也有，但只是尽我所知
+# 词条样例: 饭野长见、青山孝史、涩柿队、本木雅弘、卫后浩一、田原真彦
+# 解析词数: 234
+# 解析异常: 0
+
+阿部亮平	a bu liang ping	25
+岸本慎太郎	an ben shen tai lang	91
+安东心	an dong xin	36
+安井谦太郎	an jing qian tai lang	13
+安田章大	an tian zhang da	124
+八乙女光	ba yi nv guang	107
+坂本昌行	ban ben chang xing	152
+浜中文一	bang zhong wen yi	1
+北公次	bei gong ci	229
+北山宏光	bei shan hong guang	104
+本木雅弘	ben mu ya hong	221
+滨田崇裕	bin tian chong yu	7
+滨田一男	bin tian yi nan	185
+滨中文一	bin zhong wen yi	5
+冰雪王子合唱团	bing xue wang zi he chang tuan	92
+布川敏和	bu chuan min he	222
+仓本郁	cang ben yu	169
+草彅刚	cao jian gang	160
+草野博纪	cao ye bo ji	130
+曾我泰久	ceng wo tai jiu	219
+长谷川纯	chang gu chuan chun	16
+长濑智也	chang lai zhi ye	153
+长野博	chang ye bo	151
+辰巳雄大	chen si xiong da	58
+城岛茂	cheng dao mao	157
+成田昭次	cheng tian zhao ci	210
+赤坂晃	chi ban huang	204
+赤间直哉	chi jian zhi zai	180
+池田优	chi tian you	51
+赤西仁	chi xi ren	120
+川村陵	chuan cun ling	55
+船曳健太	chuan ye jian tai	177
+村上信五	cun shang xin wu	125
+大阪俊介	da ban jun jie	186
+大仓忠义	da cang zhong yi	122
+大久保彰将	da jiu bao zhang jiang	176
+大森隼	da sen sun	41
+大野智	da ye zhi	143
+大泽树生	da ze shu sheng	207
+大冢佑哉	da zhong you zai	88
+稲见友刚	dao jian you gang	39
+稲叶光	dao ye guang	49
+稻垣吾郎	dao yuan wu lang	161
+淀川由浩	dian chuan you hao	21
+町田慎吾	ding tian shen wu	66
+东京小子	dong jing xiao zi	158
+东山纪之	dong shan ji zhi	191
+渡辺翔太	du dao xiang tai	29
+二宫和也	er gong he ye	140
+二阶堂高嗣	er jie tang gao si	98
+饭田恭平	fan tian gong ping	174
+饭野长见	fan ye chang jian	232
+风间俊介	feng jian jun jie	17
+冨冈健翔	fu gang jian xiang	44
+福士申树	fu shi shen shu	48
+福田悠太	fu tian you tai	59
+冈本圭人	gang ben gui ren	112
+冈本健一	gang ben jian yi	213
+冈田苍生	gang tian cang sheng	86
+冈田准一	gang tian zhun yi	148
+高地优吾	gao di you wu	166
+高木雄也	gao mu xiong ye	109
+高木延秀	gao mu yan xiu	197
+高桥竜	gao qiao long	47
+高桥一也	gao qiao yi ye	212
+高畑岬	gao tian jia	171
+宫城俊太	gong cheng jun tai	190
+宫舘凉太	gong guan liang tai	27
+宫田俊哉	gong tian jun zai	102
+古川荣司	gu chuan rong si	195
+古屋畅一	gu wu chang yi	184
+光源氏	guang yuan shi	209
+龟梨和也	gui li he ye	121
+国分博	guo fen bo	187
+国分太一	guo fen tai yi	155
+河合郁人	he he yu ren	77
+横山裕	heng shan yu	127
+横尾渉	heng wei she	101
+户冢祥太	hu zhong xiang tai	78
+加贺八郎	jia he ba lang	218
+加藤成亮	jia teng cheng liang	131
+加藤幸宏	jia teng xing hong	57
+江木俊夫	jiang mu jun fu	227
+江田刚	jiang tian gang	56
+锦户亮	jin hu liang	133
+近畿小子	jin ji xiao zi	146
+今井龙世	jin jing long shi	50
+今井翼	jin jing yi	136
+近藤真彦	jin teng zhen yan	215
+锦织一清	jin zhi yi qing	192
+京本大我	jing ben da wo	14
+井上瑞稀	jing shang rui xi	83
+井之原快彦	jing zhi yuan kuai yan	150
+菊池风磨	ju chi feng mo	96
+菊冈正展	ju gang zheng zhan	4
+堀之内竜也	ku zhi nei long ye	87
+栗田恵	li tian hui	89
+林翔太	lin xiang tai	52
+柳泽超	liu ze chao	200
+龙兴直弥	long xing zhi mi	42
+滝野雄	long ye xiong	43
+泷与翼	long yu yi	138
+泷泽秀明	long ze xiu ming	137
+路易斯杰西	lu yi si jie xi	167
+米村大滋郎	mi cun da zi lang	22
+米花刚史	mi hua gang shi	65
+木村拓哉	mu cun tuo zai	162
+牧野紘二	mu ye hong er	18
+男斗呼组	nan dou hu zu	214
+内博贵	nei bo gui	132
+内海光司	nei hai guang si	208
+鲇川太阳	nian chuan tai yang	172
+千贺健永	qian he jian yong	103
+千崎凉太	qian qi liang tai	2
+前田耕阳	qian tian geng yang	211
+浅香航大	qian xiang hang da	175
+千野葵	qian ye kui	82
+桥本凉	qiao ben liang	84
+桥本良亮	qiao ben liang liang	79
+青井辉彦	qing jing hui yan	233
+青山孝史	qing shan xiao shi	228
+萩谷慧悟	qiu gu hui wu	73
+秋山纯	qiu shan chun	189
+秋山大河	qiu shan da he	45
+忍者	ren zhe	201
+三宅健	san zhai jian	147
+涩柿队	se shi dui	224
+森本龙太郎	sen ben long tai lang	111
+森本慎太郎	sen ben shen tai lang	168
+森田刚	sen tian gang	149
+森田美勇人	sen tian mei yong ren	74
+山本淳一	shan ben chun yi	205
+山本亮太	shan ben liang tai	53
+山口达也	shan kou da ye	156
+山崎熏太	shan qi xun tai	3
+山田凉介	shan tian liang jie	115
+山下拓海	shan xia tuo hai	46
+山下翔央	shan xia xiang yang	173
+山下智久	shan xia zhi jiu	135
+上里亮太	shang li liang tai	19
+上田龙也	shang tian long ye	117
+少年队	shao nian dui	194
+涉谷昴	she gu mao	126
+神山智洋	shen shan zhi yang	72
+神田宪征	shen tian xian zheng	37
+深泽辰哉	shen ze chen zai	30
+室将也	shi jiang ye	9
+室龙规	shi long gui	11
+室龙太	shi long tai	10
+石垣大佑	shi yuan da you	24
+守屋亮佑	shou wu liang you	40
+手越佑也	shou yue you ye	128
+松本光平	song ben guang ping	178
+松本润	song ben run	139
+松本幸大	song ben xing da	54
+松村北斗	song cun bei dou	164
+松岛聪	song dao cong	94
+松冈昌宏	song gang chang hong	154
+松崎佑介	song qi you jie	60
+薮宏太	sou hong tai	106
+堂本刚	tang ben gang	144
+堂本光一	tang ben guang yi	145
+藤谷太辅	teng gu tai fu	100
+藤家和依	teng jia he yi	23
+藤井流星	teng jing liu xing	71
+田口淳之介	tian kou chun zhi jie	119
+田原真彦	tian yuan zhen yan	216
+田中圣	tian zhong sheng	118
+田中树	tian zhong shu	165
+桐山照史	tong shan zhao shi	80
+丸山隆平	wan shan long ping	123
+丸山智生	wan shan zhi sheng	35
+卫后浩一	wei hou hao yi	217
+五关晃一	wu guan huang yi	75
+屋良朝幸	wu liang chao xing	64
+武内幸太朗	wu nei xing tai lang	62
+西本京平	xi ben jing ping	170
+喜多川扩	xi duo chuan kuo	234
+喜多见英明	xi duo jian ying ming	181
+乡广美	xiang guang mei	225
+香取慎吾	xiang qu shen wu	159
+相叶雅纪	xiang ye ya ji	141
+小场贤	xiao chang xian	182
+小泷望	xiao long wang	67
+小山庆一郎	xiao shan qing yi lang	134
+小野寺一希	xiao ye si yi xi	26
+小原裕贵	xiao yuan yu gui	188
+新垣佑斗	xin yuan you dou	68
+星野正树	xing ye zheng shu	179
+岩本照	yan ben zhao	31
+药丸裕英	yao wan yu ying	223
+叶成龙	ye cheng long	93
+野村义男	ye cun yi nan	220
+野田优也	ye tian you ye	63
+野泽佑树	ye ze you shu	32
+伊藤拓美	yi teng tuo mei	34
+伊藤政式	yi teng zheng shi	6
+伊野尾慧	yi ye wei hui	108
+樱井翔	ying jing xiang	142
+有冈大贵	you gang da gui	110
+羽场友纪	yu chang you ji	85
+玉森裕太	yu sen yu tai	99
+远藤直人	yuan teng zhi ren	198
+原知宏	yuan zhi hong	183
+越冈裕贵	yue gang yu gui	61
+增田贵久	zeng tian gui jiu	129
+增田良	zeng tian liang	12
+真家浩美	zhen jia hao mei	231
+真田佑马	zhen tian you ma	33
+正木慎也	zheng mu shen ye	199
+植草克秀	zhi cao ke xiu	193
+植草裕太	zhi cao yu tai	15
+志贺泰伸	zhi he tai shen	196
+织茂政夫	zhi mao zheng fu	226
+知念侑李	zhi nian you li	114
+中村岭亜	zhong cun ling ya	90
+中岛健人	zhong dao jian ren	97
+中岛裕翔	zhong dao yu xiang	113
+重冈大毅	zhong gang da yi	69
+中谷良	zhong gu liang	230
+中间淳太	zhong jian chun tai	81
+中江川力也	zhong jiang chuan li ye	20
+中居正广	zhong ju zheng guang	163
+中山优马	zhong shan you ma	105
+中田大智	zhong tian da zhi	8
+冢田僚一	zhong tian liao yi	76
+中丸雄一	zhong wan xiong yi	116
+竹本慎平	zhu ben shen ping	70
+诸星克己	zhu xing ke ji	206
+佐久间大介	zuo jiu jian da jie	28
+佐藤敦启	zuo teng dun qi	203
+佐藤骏	zuo teng jun	38
+佐藤寛之	zuo teng kuan zhi	202
+佐藤胜利	zuo teng sheng li	95

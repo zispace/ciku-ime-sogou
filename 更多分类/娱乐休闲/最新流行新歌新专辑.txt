@@ -1,0 +1,187 @@
+# 词库名称: 最新流行新歌 新专辑
+# 词库分类: 流行音乐
+# 词库描述: 来自搜狗音乐的最新歌名top180，每周更新。
+# 词条样例: 等你下课
+# 解析词数: 180
+# 解析异常: 0
+
+阿刁	a diao	169
+阿尔山的姑娘	a er shan de gu niang	87
+爱出发	ai chu fa	112
+爱很简单	ai hen jian dan	52
+爱拼才会赢	ai pin cai hui ying	58
+爱情转移	ai qing zhuan yi	36
+爱是你我	ai shi ni wo	51
+爱我别走	ai wo bie zou	43
+爱我的人和我爱的人	ai wo de ren he wo ai de ren	22
+爱要坦荡荡	ai yao tan dang dang	6
+把悲伤留给自己	ba bei shang liu gei zi ji	40
+背对背拥抱	bei dui bei yong bao	7
+被风吹过的夏天	bei feng chui guo de xia tian	3
+病变	bing bian	156
+不得不爱	bu de bu ai	39
+不是因为寂寞才想你	bu shi yin wei ji mo cai xiang ni	32
+擦肩而过	ca jian er guo	10
+草原情哥哥	cao yuan qing ge ge	88
+差一步	cha yi bu	178
+超级英雄	chao ji ying xiong	55
+成都	cheng du	173
+宠爱吖	chong ai a	131
+春天里	chun tian li	18
+从你的全世界路过	cong ni de quan shi jie lu guo	59
+大梦想家	da meng xiang jia	116
+大雁	da yan	82
+大约在冬季	da yue zai dong ji	24
+带你去旅行	dai ni qu lv xing	172
+当你孤单你会想起谁	dang ni gu dan ni hui xiang qi shei	12
+倒带	dao dai	56
+等待	deng dai	13
+等你等了那么久	deng ni deng le na me jiu	148
+等你下课	deng ni xia ke	180
+等一分钟	deng yi fen zhong	69
+懂你	dong ni	23
+动物森林	dong wu sen lin	97
+恩典	en dian	149
+二零三	er ling san	130
+返老还童	fan lao huan tong	79
+放过自己	fang guo zi ji	92
+非酋	fei qiu	63
+芬芳一生	fen fang yi sheng	119
+感觉自己是巨星	gan jue zi ji shi ju xing	128
+刚刚好	gang gang hao	65
+刚好遇见你	gang hao yu jian ni	161
+告白气球	gao bai qi qiu	157
+歌在飞	ge zai fei	38
+故乡游	gu xiang you	118
+广岛之恋	guang dao zhi lian	35
+广东爱情故事	guang dong ai qing gu shi	174
+光辉岁月	guang hui sui yue	47
+过火	guo huo	28
+浩瀚	hao han	104
+好想你	hao xiang ni	154
+很久很久以后	hen jiu hen jiu yi hou	99
+红尘情歌	hong chen qing ge	150
+红昭愿	hong zhao yuan	75
+后来	hou lai	21
+狐狸	hu li	83
+花开月正圆	hua kai yue zheng yuan	81
+画心	hua xin	34
+灰色	hui se	141
+煎熬	jian ao	17
+剑心	jian xin	107
+降心掌	jiang xin zhang	164
+今天你要嫁给我	jin tian ni yao jia gei wo	60
+空白格	kong bai ge	1
+空空如也	kong kong ru ye	162
+口是心非	kou shi xin fei	5
+哭砂	ku sha	102
+老男孩	lao nan hai	68
+离歌	li ge	37
+凉凉	liang liang	165
+领悟	ling wu	106
+慢慢	man man	76
+玫瑰花的葬礼	mei gui hua de zang li	49
+没离开过	mei li kai guo	166
+美丽心情	mei li xin qing	2
+没那么简单	mei na me jian dan	29
+明天你好	ming tian ni hao	113
+魔法城堡	mo fa cheng bao	114
+模特	mo te	124
+那么爱你为什么	na me ai ni wei shen me	4
+那片星空那片海	na pian xing kong na pian hai	151
+南城	nan cheng	77
+你把我灌醉	ni ba wo guan zui	30
+你还要我怎样	ni hai yao wo zen yang	46
+逆流成河	ni liu cheng he	159
+逆战	ni zhan	109
+泡沫	pao mo	67
+平底锅吃鸡摇	ping di guo chi ji yao	142
+启程	qi cheng	100
+青春	qing chun	123
+青春修炼手册	qing chun xiu lian shou ce	117
+请记住我	qing ji zhu wo	127
+全世界宣布爱你	quan shi jie xuan bu ai ni	85
+如果有一天我变得很有钱	ru guo you yi tian wo bian de hen you qian	120
+如果这都不算爱	ru guo zhe dou bu suan ai	26
+三十出头	san shi chu tou	137
+伤感情歌	shang gan qing ge	147
+上海滩	shang hai tan	25
+少女与海	shao nv yu hai	135
+舍不得	she bu de	53
+什么歌	shen me ge	179
+盛夏	sheng xia	125
+剩下的盛夏	sheng xia de sheng xia	110
+说散就散	shuo san jiu san	175
+思慕	si mu	14
+他不懂	ta bu dong	8
+体面	ti mian	176
+天后	tian hou	132
+天下	tian xia	108
+天下无敌张哲瀚	tian xia wu di zhang zhe han	62
+听海	ting hai	61
+听说爱情回来过	ting shuo ai qing hui lai guo	16
+万水千山总是情	wan shui qian shan zong shi qing	144
+王妃	wang fei	54
+往事只能回味	wang shi zhi neng hui wei	145
+文爱	wen ai	152
+温柔的奇迹	wen rou de qi ji	96
+我的歌声里	wo de ge sheng li	41
+我的滑板鞋	wo de hua ban xie	15
+我的蒙古马	wo de meng gu ma	86
+我的未来不是梦	wo de wei lai bu shi meng	9
+我多喜欢你你会知道	wo duo xi huan ni ni hui zhi dao	140
+我很快乐	wo hen kuai le	19
+我可以抱你吗	wo ke yi bao ni ma	31
+我们不一样	wo men bu yi yang	84
+我们的时光	wo men de shi guang	115
+我们都一样	wo men dou yi yang	105
+我们之间	wo men zhi jian	177
+我要你	wo yao ni	94
+我只在乎你	wo zhi zai hu ni	146
+无问	wu wen	129
+无问西东	wu wen xi dong	136
+夏夜星空海	xia ye xing kong hai	20
+像风一样	xiang feng yi yang	80
+想你	xiang ni	133
+像我这样的人	xiang wo zhe yang de ren	168
+项羽虞姬	xiang yu yu ji	126
+消愁	xiao chou	171
+小公主	xiao gong zhu	74
+小酒窝	xiao jiu wo	71
+小苹果	xiao ping guo	72
+小情歌	xiao qing ge	44
+小星星	xiao xing xing	42
+小雨	xiao yu	66
+新不了情	xin bu liao qing	45
+新贵妃醉酒	xin gui fei zui jiu	57
+心墙	xin qiang	33
+信仰之名	xin yang zhi ming	111
+星月	xing yue	78
+勋章鹿晗	xun zhang lu han	73
+仰望星空	yang wang xing kong	103
+夜空中最亮的星	ye kong zhong zui liang de xing	143
+一场游戏一场梦	yi chang you xi yi chang meng	11
+一程山路	yi cheng shan lu	122
+一晃就老了	yi huang jiu lao le	138
+意料之中	yi liao zhi zhong	121
+一人饮酒醉	yi ren yin jiu zui	163
+一趟	yi tang	134
+一万个舍不得	yi wan ge she bu de	93
+隐形的翅膀	yin xing de chi bang	70
+樱花树下的约定	ying hua shu xia de yue ding	153
+勇气	yong qi	50
+雨后人去楼也空	yu hou ren qu lou ye kong	139
+愿得一人心	yuan de yi ren xin	48
+原来你什么都不想要	yuan lai ni shen me dou bu xiang yao	27
+远走高飞	yuan zou gao fei	158
+再见前任	zai jian qian ren	155
+再见只是陌生人	zai jian zhi shi mo sheng ren	90
+在人间	zai ren jian	167
+站在草原望北京	zhan zai cao yuan wang bei jing	89
+真的不容易	zhen de bu rong yi	91
+追光者	zhui guang zhe	170
+自己	zi ji	95
+最好的安排	zui hao de an pai	98
+最美的太阳	zui mei de tai yang	101
+最美情侣	zui mei qing lv	160
+最熟悉的陌生人	zui shu xi de mo sheng ren	64

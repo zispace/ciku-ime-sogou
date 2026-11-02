@@ -1,0 +1,64 @@
+# 词库名称: 死神BLEACH（人物篇）
+# 词库分类: 电视
+# 词库描述: 死神的词条，完整版（除了几个邦德的名字） 注意：只到破面之前
+# 词条样例: 浅野启吾、志波空鹤、茶渡泰虎、金彦
+# 解析词数: 57
+# 解析异常: 0
+
+阿散井恋次	a san jing lian ci	24
+斑目一角	ban mu yi jiao	7
+邦德	bang de	3
+狛村左阵	bo cun zuo zhen	23
+草鹿八千流	cao lu ba qian liu	13
+茶渡泰虎	cha du tai hu	52
+雏森桃	chu sen tao	26
+大前田希千代	da qian tian xi qian dai	33
+东仙要	dong xian yao	18
+浮竹十四郎	fu zhu shi si lang	10
+更木剑八	geng mu jian ba	14
+桧佐木修兵	gui zuo mu xiu bing	17
+黑崎夏梨	hei qi xia li	51
+黑崎一护	hei qi yi hu	56
+黑崎一心	hei qi yi xin	50
+黑崎游子	hei qi you zi	49
+虎彻勇音	hu che yong yin	29
+魂	hun	45
+吉良伊鹤	ji liang yi he	31
+金彦	jin yan	39
+京乐春水	jing le chun shui	20
+井上织姬	jing shang zhi ji	54
+蓝染总右介	lan ran zong you jie	27
+绫濑川弓亲	ling lai chuan gong qin	6
+卯之花烈	mao zhi hua lie	30
+涅茧利	nie jian li	12
+涅音无	nie yin wu	11
+浦原喜助	pu yuan xi zhu	36
+浅野启吾	qian ye qi wu	48
+日番谷冬狮郎	ri fan gu dong shi lang	16
+山本元柳斋重国	shan ben yuan liu zhai zhong guo	35
+山田花太郎	shan tian hua tai lang	8
+射场铁左卫门	she chang tie zuo wei men	22
+甚太	shen tai	43
+石田雨龙	shi tian yu long	53
+市丸银	shi wan yin	32
+狩矢神	shou shi shen	1
+兕丹坊	si dan fang	5
+四枫院夜一	si feng yuan ye yi	37
+死神	si shen	57
+松本乱菊	song ben luan ju	15
+碎峰	sui feng	34
+铁齐	tie qi	44
+相马芳野	xiang ma fang ye	2
+小岛水色	xiao dao shui se	47
+小雨	xiao yu	42
+朽木白哉	xiu mu bai zai	25
+朽木露琪亚	xiu mu lu qi ya	55
+一贯坂慈楼坊	yi guan ban ci lou fang	21
+伊江村八十千和	yi jiang cun ba shi qian he	28
+伊势七绪	yi shi qi xu	19
+一之濑真树	yi zhi lai zhen shu	4
+银彦	yin yan	38
+有沢龙贵	you ze long gui	46
+志波海燕	zhi bo hai yan	9
+志波空鹤	zhi bo kong he	40
+志波岩鹫	zhi bo yan jiu	41

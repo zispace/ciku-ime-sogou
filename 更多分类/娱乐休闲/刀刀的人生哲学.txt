@@ -1,0 +1,63 @@
+# 词库名称: 刀刀的人生哲学
+# 词库分类: 动漫
+# 词库描述: 刀刀，我喜欢的一只小狗，它的头很大，它的话很幽默，它的生活很哲学……
+# 词条样例: 我是恋爱了么、就让爱把我点亮吧、就这样被你驯服、又是雨季我去你的梦里打伞、就让我在树上呆着吧等秋天和落叶一起飞
+# 解析词数: 56
+# 解析异常: 0
+
+啊没什么我只是想说一个让自己激动的词	a mei shen me wo zhi shi xiang shuo yi ge rang zi ji ji dong de ci	27
+爱或以爱的名义一切都在我抽身以后上演	ai huo yi ai de ming yi yi qie dou zai wo chou shen yi hou shang yan	48
+爱情很短叹息很长	ai qing hen duan tan xi hen chang	44
+别人到底是什么	bie ren dao di shi shen me	22
+不是说万有引力吗为什么我心里还有太多的石头落不了地	bu shi shuo wan you yin li ma wei shen me wo xin li hai you tai duo de shi tou luo bu liao di	24
+点上灯笼跟着萤火虫在夜里找梦	dian shang deng long gen zhe ying huo chong zai ye li zhao meng	9
+风过了就过了不要再想了	feng guo le jiu guo le bu yao zai xiang liao	33
+光着身子说假话总是不自然的	guang zhe shen zi shuo jia hua zong shi bu zi ran de	3
+记得的才是活过	ji de de cai shi huo guo	16
+就让爱把我点亮吧	jiu rang ai ba wo dian liang ba	55
+就让我在树上呆着吧等秋天和落叶一起飞	jiu rang wo zai shu shang dai zhe ba deng qiu tian he luo ye yi qi fei	39
+就这样被你驯服	jiu zhe yang bei ni xun fu	54
+快乐总是那么容易变质	kuai le zong shi na me rong yi bian zhi	36
+老天忘记给我翅膀于是我用幻想飞翔	lao tian wang ji gei wo chi bang yu shi wo yong huan xiang fei xiang	35
+两只狗的浪漫加起来会是一场灾难	liang zhi gou de lang man jia qi lai hui shi yi chang zai nan	45
+面对寂寞你就是寂寞	mian dui ji mo ni jiu shi ji mo	17
+你看不见上帝上帝也看不见你么	ni kan bu jian shang di shang di ye kan bu jian ni me	20
+你说在夜幕来临时是天先黑还是地先黑	ni shuo zai ye mu lai lin shi shi tian xian hei hai shi di xian hei	21
+你一个人对着电脑笑周围的人对着你笑	ni yi ge ren dui zhe dian nao xiao zhou wei de ren dui zhe ni xiao	4
+朋友为什么总是放在一块就咬分开一会就想	peng you wei shen me zong shi fang zai yi kuai jiu yao fen kai yi hui jiu xiang	23
+钱为何物直叫人生死相许	qian wei he wu zhi jiao ren sheng si xiang xu	10
+秋风起了树叶落了唉连蜘蛛也上吊了	qiu feng qi le shu ye luo le ai lian zhi zhu ye shang diao le	42
+人为什么非要等到成了花痴才肯笑得无边无际	ren wei shen me fei yao deng dao cheng le hua chi cai ken xiao de wu bian wu ji	25
+人也许只是表情动物	ren ye xu zhi shi biao qing dong wu	13
+生活就是和一些狗一些事的相遇	sheng huo jiu shi he yi xie gou yi xie shi de xiang yu	15
+生活在别处	sheng huo zai bie chu	18
+生是这喧嚣的漩涡死是漩涡寂寞的宿命	sheng shi zhe xuan xiao de xuan wo si shi xuan wo ji mo de su ming	14
+听人说四十而不活幸好一条狗不用那么久	ting ren shuo si shi er bu huo xing hao yi tiao gou bu yong na me jiu	12
+突然狂吠是月亮太圆是风声太大是你太遥远	tu ran kuang fei shi yue liang tai yuan shi feng sheng tai da shi ni tai yao yuan	47
+推着巨石西西蒂斯可以不死我只能坚持	tui zhe ju shi xi xi di si ke yi bu si wo zhi neng jian chi	1
+我不看天空很久了	wo bu kan tian kong hen jiu le	6
+我不是在无所事事我是在消化	wo bu shi zai wu suo shi shi wo shi zai xiao hua	32
+我不叹息了时间肯停下来吗	wo bu tan xi le shi jian ken ting xia lai ma	38
+我就是我的作品	wo jiu shi wo de zuo pin	8
+我们说的地平线古人叫它天涯	wo men shuo de di ping xian gu ren jiao ta tian ya	5
+我是恋爱了么	wo shi lian ai liao me	56
+我是有用的么	wo shi you yong de me	26
+我无法不是我自己	wo wu fa bu shi wo zi ji	7
+我已经记不起等到流星以后要干什么还好有个等待也不错	wo yi jing ji bu qi deng dao liu xing yi hou yao gan shen me hai hao you ge deng dai ye bu cuo	37
+象一杯打翻的咖啡在空中无可挽回	xiang yi bei da fan de ka fei zai kong zhong wu ke wan hui	28
+小鸟落在我身上会不会痒痒	xiao niao luo zai wo shen shang hui bu hui yang yang	19
+星星不过是颗足够远的石头	xing xing bu guo shi ke zu gou yuan de shi tou	30
+一颗眼泪掉下来	yi ke yan lei diao xia lai	43
+一条狗其实不孤单想一条狗才孤单	yi tiao gou qi shi bu gu dan xiang yi tiao gou cai gu dan	49
+拥抱你像水溶化在水里	yong bao ni xiang shui rong hua zai shui li	51
+有时候女人不讲道理基本上是因为爱你	you shi hou nv ren bu jiang dao li ji ben shang shi yin wei ai ni	53
+又是雨季我去你的梦里打伞	you shi yu ji wo qu ni de meng li da san	46
+鱼什么时候来是鱼的事	yu shen me shi hou lai shi yu de shi	29
+月色这么美叫我如何是好	yue se zhe me mei jiao wo ru he shi hao	2
+在草地上坐了一下午看太阳渐暮送鸟儿归途站起身绿了屁股	zai cao di shang zuo le yi xia wu kan tai yang jian mu song niao er gui tu zhan qi shen lv le pi gu	34
+在某一天快乐在某一天忧伤	zai mou yi tian kuai le zai mou yi tian you shang	11
+在你眼睛的深潭里就此划不出来了	zai ni yan jing de shen tan li jiu ci hua bu chu lai le	50
+站到了蒙克的桥上却在沉默里悲伤	zhan dao le meng ke de qiao shang que zai chen mo li bei shang	41
+只要你不反对我宁愿在你的脑海里挣扎	zhi yao ni bu fan dui wo ning yuan zai ni de nao hai li zheng zha	52
+只要我不醒来世界就不存在	zhi yao wo bu xing lai shi jie jiu bu cun zai	31
+走上阳台听风吹动信纸的声音	zou shang yang tai ting feng chui dong xin zhi de sheng yin	40

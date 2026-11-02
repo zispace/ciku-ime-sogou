@@ -1,0 +1,165 @@
+# 词库名称: 神探狄仁杰
+# 词库分类: 电视
+# 词库描述: 神探狄仁杰123部都有 BY：芳随燕飞 QQ：815393255
+# 词条样例: 李二、曾泰、神探狄仁杰、狄春、于风
+# 解析词数: 158
+# 解析异常: 0
+
+豹冲	bao chong	17
+变灵	bian ling	106
+曾泰	ceng tai	141
+常妈妈	chang ma ma	31
+春儿	chun er	20
+春香	chun xiang	132
+淳于珊珊	chun yu shan shan	2
+崔亮	cui liang	47
+达勒哈	da le ha	98
+邓通	deng tong	42
+狄春	di chun	147
+狄胖子	di pang zi	12
+狄仁杰	di ren jie	157
+狄如燕	di ru yan	128
+动灵	dong ling	105
+董璇	dong xuan	3
+杜二	du er	76
+方九	fang jiu	36
+方谦	fang qian	149
+房哲	fang zhe	69
+封可言	feng ke yan	45
+冯屠户	feng tu hu	19
+冯万春	feng wan chun	78
+风扬	feng yang	63
+葛彪	ge biao	43
+葛斌	ge bin	87
+葛天霸	ge tian ba	48
+葛亚清	ge ya qing	53
+葛亚云	ge ya yun	54
+郭老鲁	guo lao lu	23
+哈日勒	ha ri le	99
+何夫人	he fu ren	41
+何竟	he jing	44
+何五奇	he wu qi	52
+何云	he yun	130
+犼强	hou qiang	15
+虎敬晖	hu jing hui	155
+虎云	hu yun	28
+桓斌	huan bin	90
+黄胜彦	huang sheng yan	83
+黄文越	huang wen yue	77
+黄真	huang zhen	102
+虺文忠	hui wen zhong	95
+季虎	ji hu	32
+吉利可汗	ji li ke han	121
+甲瓦	jia wa	62
+剑灵	jian ling	108
+姜昕言	jiang xin yan	8
+蛟刚	jiao gang	16
+金木兰	jin mu lan	154
+锦娘	jin niang	73
+拉扎	la zha	61
+兰香	lan xiang	84
+老鸨	lao bao	64
+里长	li chang	21
+李昌鹤	li chang he	101
+李二	li er	148
+李乖乖	li guai guai	14
+李楷固	li kai gu	123
+李朗	li lang	117
+李显	li xian	150
+李元芳	li yuan fang	156
+李长史	li zhang shi	66
+梁冠华	liang guan hua	11
+廖文清	liao wen qing	68
+林永忠	lin yong zhong	81
+刘查理	liu cha li	140
+刘传林	liu chuan lin	138
+刘大	liu da	137
+龙风	long feng	37
+鲁成	lu cheng	92
+陆大有	lu da you	143
+鲁吉英	lu ji ying	57
+吕中	lv zhong	9
+梅香	mei xiang	58
+默啜	mo chuo	104
+魔灵	mo ling	107
+宁氏	ning shi	50
+宁无双	ning wu shuang	49
+潘越	pan yue	113
+庞四	pang si	35
+彭春	peng chun	33
+彭秋	peng qiu	24
+齐虎	qi hu	114
+钱雁秋	qian yan qiu	5
+丘静	qiu jing	122
+曲虹霓	qu hong ni	1
+权善才	quan shan cai	120
+仁阔	ren kuo	115
+如燕	ru yan	127
+闪灵	shan ling	110
+神探狄仁杰	shen tan di ren jie	158
+申韬	shen tao	112
+宋无极	song wu ji	97
+苏宏晖	su hong hui	100
+苏显儿	su xian er	129
+孙副将	sun fu jiang	96
+孙喜望	sun xi wang	40
+太平公主	tai ping gong zhu	133
+太子	tai zi	151
+王锴	wang kai	67
+王蔷	wang qiang	72
+王铁汉	wang tie han	119
+王五	wang wu	134
+王孝杰	wang xiao jie	126
+王知远	wang zhi yuan	131
+王周	wang zhou	26
+薇儿	wei er	71
+温开	wen kai	80
+文清	wen qing	51
+乌骑施	wu qi shi	103
+武三思	wu san si	144
+吴顺	wu shun	88
+吴四	wu si	86
+吴司马	wu si ma	60
+吴头儿	wu tou er	30
+吴文登	wu wen deng	46
+吴祥	wu xiang	82
+吴益之	wu yi zhi	145
+武则天	wu ze tian	152
+肖豹	xiao bao	111
+小凤	xiao feng	93
+小惠	xiao hui	75
+小娟	xiao juan	65
+小兰	xiao lan	29
+小梅	xiao mei	94
+小清	xiao qing	55
+肖清芳	xiao qing fang	124
+小桃	xiao tao	70
+小云	xiao yun	79
+须乾	xu qian	4
+许世德	xu shi de	136
+血灵	xue ling	109
+薛青麟	xue qing lin	74
+燕儿	yan er	59
+阎氏	yan shi	39
+严守诚	yan shou cheng	22
+杨芳	yang fang	116
+杨九成	yang jiu cheng	34
+姚崇	yao chong	18
+莹玉	ying yu	139
+于风	yu feng	153
+余忠	yu zhong	25
+元芳	yuan fang	13
+袁天罡	yuan tian gang	91
+云姑	yun gu	56
+张春	zhang chun	135
+张环	zhang huan	118
+张柬之	zhang jian zhi	146
+张老四	zhang lao si	142
+张伸	zhang shen	27
+张贤拱	zhang xian gong	89
+张义	zhang yi	85
+张子健	zhang zi jian	10
+赵文翙	zhao wen hui	125
+赵志刚	zhao zhi gang	6
+祝延平	zhu yan ping	7
+宗主	zong zhu	38

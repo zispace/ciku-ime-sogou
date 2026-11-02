@@ -1,0 +1,65 @@
+# 词库名称: 自用1111
+# 词库分类: 古玩
+# 词库描述: 自用
+# 词条样例: 啊啊啊啊杂啊啊啊aaaazaaaa、阿甘agan、阿尼ani、阿斯多夫asdf、阿姨ayiay、啊杂啊啊杂啊啊啊啊啊啊啊azaaazaaaaaaaa
+# 解析词数: 58
+# 解析异常: 0
+
+暗暗	an an	58
+百联东方广场	bai lian dong fang guang chang	57
+百闻不如一见	bai wen bu ru yi jian	56
+报送	bao song	55
+兵来将挡水来土掩	bing lai jiang dang shui lai tu yan	54
+不关你的事	bu guan ni de shi	53
+车到山前必有路	che dao shan qian bi you lu	52
+吃一堑长一智	chi yi qian zhang yi zhi	51
+船到桥头自然直	chuan dao qiao tou zi ran zhi	50
+春蚕到死丝方尽	chun can dao si si fang jin	49
+此地无银三百两	ci di wu yin san bai liang	48
+但使龙城飞将在	dan shi long cheng fei jiang zai	47
+到时	dao shi	46
+读万卷书行万里路	du wan juan shu xing wan li lu	45
+独在异乡为异客	du zai yi xiang wei yi ke	44
+方为人上人	fang wei ren shang ren	43
+福尔摩斯探案	fu er mo si tan an	42
+过五关斩六将	guo wu guan zhan liu jiang	41
+哈哈哈哈哈哈哈	ha ha ha ha ha ha ha	40
+海内存知己天涯若比邻	hai nei cun zhi ji tian ya ruo bi lin	39
+含蓄	han xu	38
+忽如一夜春风来	hu ru yi ye chun feng lai	37
+藿香正气水	huo xiang zheng qi shui	36
+嫁鸡随鸡嫁狗随狗	jia ji sui ji jia gou sui gou	35
+较量	jiao liang	34
+癞蛤蟆想吃天鹅肉	lai ha ma xiang chi tian e rou	33
+两岸猿声啼不住	liang an yuan sheng ti bu zhu	32
+落红不是无情物	luo hong bu shi wu qing wu	31
+妈了个逼的	ma le ge bi de	30
+莫愁前路无知己	mo chou qian lu wu zhi ji	29
+尼古拉斯凯奇	ni gu la si kai qi	28
+千里江陵一日还	qian li jiang ling yi ri huan	27
+轻舟已过万重山	qing zhou yi guo wan chong shan	26
+人不犯我我不犯人	ren bu fan wo wo bu fan ren	25
+人生自古谁无死	ren sheng zi gu shui wu si	24
+三十功名尘与土	san shi gong ming chen yu tu	23
+傻子	sha zi	22
+山爱夕阳时	shan ai xi yang shi	21
+闪着泪光的决定	shan zhe lei guang de jue ding	20
+少壮不努力老大徒伤悲	shao zhuang bu nu li lao da tu shang bei	19
+胜败乃兵家常事	sheng bai nai bing jia chang shi	18
+事不关己高高挂起	shi bu guan ji gao gao gua qi	17
+史密斯夫妇	shi mi si fu fu	16
+体育史	ti yu shi	15
+停车坐爱枫林晚	ting che zuo ai feng lin wan	14
+往事不堪回首	wang shi bu kan hui shou	13
+问君能有几多愁	wen jun neng you ji duo chou	12
+无边落木萧萧下	wu bian luo mu xiao xiao xia	11
+无可奈何花落去	wu ke nai he hua luo qu	10
+喜羊羊与灰太狼	xi yang yang yu hui tai lang	9
+湘阴县第一中学	xiang yin xian di yi zhong xue	8
+一分耕耘一分收获	yi fen geng yun yi fen shou huo	7
+羽球	yu qiu	6
+朝辞白帝彩云间	zhao ci bai di cai yun jian	5
+正是江南好风景	zheng shi jiang nan hao feng jing	4
+知人知面不知心	zhi ren zhi mian bu zhi xin	3
+中枢神经系统	zhong shu shen jing xi tong	2
+竹怜新雨后	zhu lian xin yu hou	1

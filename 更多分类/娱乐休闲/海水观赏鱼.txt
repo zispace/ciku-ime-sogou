@@ -1,0 +1,75 @@
+# 词库名称: 海水观赏鱼
+# 词库分类: 宠物
+# 词库描述: 海水观赏鱼
+# 词条样例: 白鹦哥、草莓、短翅蝙蝠、黑白关刀、红海黄金蝶
+# 解析词数: 68
+# 解析异常: 0
+
+白鹦哥	bai ying ge	68
+草莓	cao mei	67
+长鳍蝙蝠	chang qi bian fu	66
+长须狮子鱼	chang xu shi zi yu	65
+大西洋神仙	da xi yang shen xian	64
+大眼黑鲷	da yan hei diao	63
+刀片鱼	dao pian yu	62
+短翅蝙蝠	duan chi bian fu	61
+法国神仙	fa guo shen xian	60
+粉蓝倒吊	fen lan dao diao	59
+狗鲨	gou sha	58
+古巴三色龙	gu ba san se long	57
+黑白关刀	hei bai guan dao	56
+黑白龙	hei bai long	55
+黑横带鲷	hei heng dai diao	54
+黑炮弹	hei pao dan	53
+红边蝙蝠	hong bian bian fu	52
+红海关刀	hong hai guan dao	51
+红海黄金蝶	hong hai huang jin die	50
+红横带龙	hong heng dai long	49
+红龙	hong long	48
+红闪电神仙	hong shan dian shen xian	47
+红尾蝶	hong wei die	46
+虎皮蝶	hu pi die	45
+黄背蓝肚神仙	huang bei lan du shen xian	42
+皇帝神仙	huang di shen xian	44
+黄点龙	huang dian long	41
+黄肚蓝魔鬼	huang du lan mo gui	40
+黄狗头	huang gou tou	39
+皇后神仙	huang hou shen xian	43
+黄火箭	huang huo jian	38
+黄三角倒吊	huang san jiao dao diao	37
+黄尾蓝魔鬼	huang wei lan mo gui	36
+黄尾鲈	huang wei lu	35
+黄新娘	huang xin niang	34
+火焰虾	huo yan xia	33
+鸡心倒吊	ji xin dao diao	32
+尖嘴青龙	jian zui qing long	31
+金圈神仙	jin quan shen xian	30
+蓝倒吊	lan dao diao	29
+蓝面神仙	lan mian shen xian	28
+蓝魔鬼	lan mo gui	27
+蓝线雀	lan xian que	26
+雷达	lei da	25
+六间神仙	liu jian shen xian	24
+六线妞妞	liu xian niu niu	23
+马鞍神仙	ma an shen xian	22
+蒙面神仙	meng mian shen xian	21
+木瓜鱼	mu gua yu	20
+女王神仙	nv wang shen xian	19
+喷射机	pen she ji	18
+清洁虾	qing jie xia	17
+拳师虾	quan shi xia	16
+日本婆	ri ben po	15
+三点白火焰神仙	san dian bai huo yan shen xian	14
+三间火箭蝶	san jian huo jian die	13
+三色龙	san se long	12
+双色草莓	shuang se cao mei	11
+条纹鲷	tiao wen diao	10
+霞蝶	xia die	9
+小丑鱼	xiao chou yu	8
+一点蝶	yi dian die	7
+鸳鸯炮弹	yuan yang pao dan	6
+月光蝶	yue guang die	5
+珍珠蝶	zhen zhu die	4
+珍珠狗头	zhen zhu gou tou	3
+紫色倒吊	zi se dao diao	2
+紫印鱼	zi yin yu	1

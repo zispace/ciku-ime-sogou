@@ -1,0 +1,294 @@
+# 词库名称: 女装品牌
+# 词库分类: 时尚品牌
+# 词库描述: 我能收集到的女装就这些，大家有知道的，请补充！
+# 词条样例: 卓影、雪歌、紫淑、美释、独美、佐伊
+# 解析词数: 287
+# 解析异常: 0
+
+阿蒂尔	a di er	145
+阿连妮	a lian ni	177
+阿玛杰恩	a ma jie en	54
+阿依莲	a yi lian	128
+阿枝	a zhi	285
+艾迪米嘉	ai di mi jia	38
+艾迪雅格	ai di ya ge	72
+艾尔菲丝	ai er fei si	70
+艾嘉奇	ai jia qi	160
+瑷纬纬	ai wei wei	152
+爱伊美	ai yi mei	157
+安黛儿	an dai er	166
+澳布兰鑫	ao bu lan xin	75
+奥迪美诗	ao di mei shi	48
+奥菲曼	ao fei man	104
+澳菲妮	ao fei ni	156
+澳尼卡	ao ni ka	180
+傲丝度	ao si du	189
+奥特玛	ao te ma	93
+芭蒂娜	ba di na	161
+巴迈隆	ba mai long	111
+芭茜蒂伊西格	ba qian di yi xi ge	13
+百丰利	bai feng li	137
+柏姬	bai ji	264
+佰秀	bai xiu	224
+班腾阿卡佩拉	ban teng a ka pei la	16
+比丽恩	bi li en	102
+缤诺诗	bin nuo shi	186
+帛姿	bo zi	254
+布石	bu shi	286
+采轩	cai xuan	278
+超成	chao cheng	191
+虫虫	chong chong	268
+传奇	chuan qi	215
+纯爱	chun ai	261
+翠柏	cui bai	218
+大威	da wei	262
+黛尔曼	dai er man	94
+黛妮维珂	dai ni wei ke	74
+丹典	dan dian	277
+丹赛尔	dan sai er	100
+丹诗格尔	dan shi ge er	47
+道明拼	dao ming pin	155
+邓皓	deng hao	216
+帝尔	di er	222
+狄美琳达	di mei lin da	64
+迪赛尼斯尤可卡蜜儿	di sai ni si you ke ka mi er	5
+蒂维娅	di wei ya	144
+迪洋纳	di yang na	135
+蝶飞儿	die fei er	99
+蝶苑	die yuan	197
+顶呱呱	ding gua gua	92
+东之俊	dong zhi jun	125
+逗号	dou hao	205
+独美	du mei	282
+敦奴	dun nu	214
+法依笛	fa yi di	108
+发运	fa yun	231
+范多伦	fan duo lun	174
+凡恩	fan en	238
+凡琳蒂	fan lin di	176
+妨塋子	fang ying zi	121
+芳姿	fang zi	241
+菲柏雅	fei bai ya	132
+菲概念	fei gai nian	84
+菲兰秀	fei lan xiu	87
+斐洛	fei luo	204
+风土人情	feng tu ren qing	65
+风物	feng wu	201
+风之翼	feng zhi yi	138
+嘎斯非儿	ga si fei er	49
+歌力思	ge li si	85
+歌娃	ge wa	208
+格温多琳	ge wen duo lin	42
+格子坊	ge zi fang	90
+谷度	gu du	251
+瑰旎	gui ni	190
+瀚博	han bo	247
+韩俪	han li	213
+汉维丽	han wei li	91
+杭樱	hang ying	271
+豪奢	hao she	232
+豪鹰	hao ying	284
+赫伽尔苑	he jia er yuan	55
+红唇	hong chun	235
+红菱艳	hong ling yan	101
+红蚂蚁	hong ma yi	183
+红玫瑰	hong mei gui	158
+红拾	hong shi	198
+蝴蝶秀	hu die xiu	78
+花思薇	hua si wei	98
+话题	hua ti	273
+花也幕	hua ye mu	95
+慧兰	hui lan	270
+惠苑	hui yuan	246
+慧之芳	hui zhi fang	179
+吉蒂舜唯迎政	ji di shun wei ying zheng	17
+极蓝	ji lan	196
+及米唐	ji mi tang	77
+姬丝曼鲨鱼	ji si man sha yu	30
+纪优希	ji you xi	96
+佳采	jia cai	275
+嘉伊诺	jia yi nuo	169
+嘉州红	jia zhou hong	167
+娇姿宝	jiao zi bao	114
+姐弟	jie di	234
+杰妮贝娣	jie ni bei di	51
+杰丝碧尔冰之女表面红袖坊	jie si bi er bing zhi nv biao mian hong xiu fang	4
+杰西尼	jie xi ni	170
+瑾儿	jin er	195
+金福来	jin fu lai	141
+锦衣多	jin yi duo	80
+京金	jing jin	228
+婧麒	jing qi	3
+九美	jiu mei	223
+俊友	jun you	239
+卡尔丽港归	ka er li gang gui	36
+卡佛连金仕侨	ka fo lian jin shi qiao	22
+卡索	ka suo	192
+凯安娜	kai an na	140
+凯迩艾唯都埃迪拉	kai er ai wei dou ai di la	6
+开曼维尔	kai man wei er	58
+凯撒	kai sa	242
+凯撒贝雷	kai sa bei lei	67
+可尔妮佩吉	ke er ni pei ji	25
+可媚	ke mei	212
+科尚	ke shang	256
+铿锵玫瑰	keng qiang mei gui	69
+扣扣	kou kou	194
+况珈兒	kuang jia er	113
+拉莎诺	la sha nuo	171
+莱姿	lai zi	245
+兰恩	lan en	225
+浪吉雅白领丽人	lang ji ya bai ling li ren	7
+浪漫一身	lang man yi shen	66
+蕾丽达	lei li da	109
+雷姿巴特	lei zi ba te	50
+黎黎	li li	227
+梨人坊	li ren fang	187
+俪思	li si	260
+亮衣点	liang yi dian	178
+靓月	liang yue	240
+龙润	long run	259
+露黛尔	lu dai er	82
+露滴	lu di	248
+露丝小姐南夕	lu si xiao jie nan xi	15
+马赛弗	ma sai fu	116
+玛玮丝	ma wei si	134
+麦克龙	mai ke long	97
+曼芭	man ba	257
+曼诺比菲	man nuo bi fei	31
+曼娅奴	man ya nu	136
+美岛	mei dao	243
+美加思伊佳俪	mei jia si yi jia li	18
+美仑美奂	mei lun mei huan	63
+美芊妮	mei qian ni	129
+美释	mei shi	272
+美之尚	mei zhi shang	86
+美之印象	mei zhi yin xiang	71
+梅子布衣	mei zi bu yi	61
+蒙佳丽	meng jia li	79
+蒙乐丝	meng le si	127
+梦米兰	meng mi lan	181
+梦妮莎	meng ni sha	185
+梦妮丝	meng ni si	112
+梦奴娇	meng nu jiao	103
+梦之牛	meng zhi niu	124
+蒙卓诗	meng zhuo shi	164
+梦姿莉莎	meng zi li sha	43
+米诺可七分美	mi nuo ke qi fen mei	14
+米茜尔	mi qian er	182
+妙帛	miao bo	202
+喵喵	miao miao	203
+名兰世家	ming lan shi jia	73
+名衣扬	ming yi yang	139
+茉琳	mo lin	229
+慕诗	mu shi	217
+涅薇纳百怡行	nie wei na bai yi xing	19
+诺积琦	nuo ji qi	153
+欧迪尼亚	ou di ni ya	39
+欧洁	ou jie	279
+欧娜达	ou na da	76
+欧奈珂	ou nai ke	83
+帕奇龙	pa qi long	120
+普普风	pu pu feng	149
+琦伦	qi lun	237
+旗牌王	qi pai wang	89
+千慧佳人	qian hui jia ren	62
+千秋月	qian qiu yue	122
+千师达	qian shi da	173
+乾祥	qian xiang	1
+乾祥服饰	qian xiang fu shi	2
+巧菲	qiao fei	211
+俏佳人	qiao jia ren	142
+巧锦	qiao jin	258
+清逸一枝秀	qing yi yi zhi xiu	29
+秋水伊人	qiu shui yi ren	44
+確美利	que mei li	123
+三彩	san cai	199
+三娣嘉忆	san di jia yi	52
+莎桦迪卡	sha hua di ka	60
+莎维雅淑之会	sha wei ya shu zhi hui	23
+沙与沫	sha yu mo	175
+珊尔丽雪	shan er li xue	46
+圣巴藜	sheng ba li	159
+圣衣妮	sheng yi ni	110
+十八淑女坊	shi ba shu nv fang	33
+诗彩坊金顶服饰	shi cai fang jin ding fu shi	11
+诗凡吉	shi fan ji	165
+诗琴画衣梦泰泽	shi qin hua yi meng tai ze	12
+孰衣尚时彩韵睐	shu yi shang shi cai yun lai	10
+丝扣舞蝶	si kou wu die	41
+斯沫斯唯	si mo si wei	40
+斯浓	si nong	281
+岁月如歌	sui yue ru ge	45
+岁月物语	sui yue wu yu	53
+索玛	suo ma	209
+塔西尼	ta xi ni	106
+台绣	tai xiu	193
+唐果	tang guo	276
+天兰	tian lan	266
+天马	tian ma	220
+天姿特	tian zi te	162
+图腾	tu teng	249
+威兰西	wei lan xi	130
+韦茜丹莉	wei qian dan li	28
+纬丝隆	wei si long	143
+伟丝雯	wei si wen	148
+五色	wu se	226
+仙雀	xian que	230
+祥利人	xiang li ren	117
+香然	xiang ran	265
+香玉儿	xiang yu er	147
+笑莲	xiao lian	207
+新阳	xin yang	263
+炫色	xuan se	252
+宣因紫葡萄	xuan yin zi pu tao	27
+雪歌	xue ge	274
+雅嘉图	ya jia tu	81
+娅诗琦	ya shi qi	146
+雅维维迪拉亚	ya wei wei di la ya	20
+雅维维蘭紋	ya wei wei lan wen	35
+娅萱沃尔西	ya xuan wo er xi	24
+雅莹	ya ying	250
+衣本目	yi ben mu	105
+衣丁目	yi ding mu	118
+伊歌菲尔一扬	yi ge fei er yi yang	8
+益爵	yi jue	244
+伊丽艾儿	yi li ai er	32
+依丽达	yi li da	168
+伊莲达	yi lian da	151
+伊裳	yi shang	115
+伊尚秀	yi shang xiu	131
+依尚秀	yi shang xiu	88
+依诗秋	yi shi qiu	188
+伊思佩尔可可儿	yi si pei er ke ke er	9
+衣索	yi suo	267
+伊索拉	yi suo la	154
+易特路	yi te lu	163
+衣欣	yi xin	200
+亿羊纯	yi yang chun	184
+依依不舍	yi yi bu she	37
+依之乡	yi zhi xiang	126
+尹美尔	yin mei er	172
+英第爱纳	ying di ai na	59
+盈佳	ying jia	287
+樱木	ying mu	210
+尤妩	you wu	236
+雨辉	yu hui	221
+玉清世家伊题	yu qing shi jia yi ti	21
+语轩	yu xuan	219
+云丽	yun li	255
+造寸	zao cun	233
+泽黛佳伊	ze dai jia yi	56
+增致牛仔	zeng zhi niu zai	57
+珍心	zhen xin	206
+真怡美	zhen yi mei	107
+贞珍雅迪尔	zhen zhen ya di er	34
+卓多姿	zhuo duo zi	133
+倬逸雅	zhuo yi ya	119
+卓影	zhuo ying	283
+姊妹港美集	zi mei gang mei ji	26
+紫淑	zi shu	269
+自由玫瑰	zi you mei gui	68
+自由鸟	zi you niao	150
+佐富	zuo fu	253
+佐伊	zuo yi	280

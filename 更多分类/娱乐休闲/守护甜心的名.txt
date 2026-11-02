@@ -1,0 +1,60 @@
+# 词库名称: 守护甜心的名
+# 词库分类: 动漫
+# 词库描述: 守护甜心
+# 词条样例: 日奈森亚梦、藤咲抚子、藤咲凪彦、相马空海、真城璃茉、复活社
+# 解析词数: 53
+# 解析异常: 0
+
+阿夜	a ye	21
+边里唯世	bian li wei shi	48
+变身	bian shen	12
+大地	da di	25
+戴雅	dai ya	28
+二阶堂悠	er jie tang you	35
+方块	fang kuai	30
+复活社	fu huo she	39
+坏蛋	huai dan	8
+坏甜心	huai tian xin	7
+绘琉	hui liu	18
+几梦	ji meng	2
+结木弥耶	jie mu mi ye	44
+阶砖	jie zhuan	29
+库塔	ku ta	16
+拉米拉	la mi la	15
+美琪	mei qi	32
+胚胎	pei tai	9
+皮皮	pi pi	24
+奇迹	qi ji	27
+日奈森纺	ri nai sen fang	51
+日奈森绿	ri nai sen lv	50
+日奈森亚梦	ri nai sen ya meng	52
+三条海里	san tiao hai li	41
+三条由加里	san tiao you jia li	34
+守护蛋	shou hu dan	11
+守护甜心	shou hu tian xin	53
+守护者	shou hu zhe	49
+手鞠	shou ju	26
+藤咲抚彦	teng xiao fu yan	46
+藤咲抚子	teng xiao fu zi	47
+天河司	tian he si	40
+唯梦	wei meng	1
+武藏	wu zang	22
+嘻嘻	xi xi	23
+相马空海	xiang ma kong hai	45
+小兰	xiao lan	33
+小闪	xiao shan	3
+小丝	xiao si	31
+心灵之蛋	xin ling zhi dan	10
+星名一臣	xing ming yi chen	6
+星那歌呗	xing na ge bei	37
+星那奏子	xing na zou zi	5
+形象改造	xing xiang gai zao	13
+修莱亚	xiu lai ya	14
+雪贝	xue bei	17
+依琉	yi liu	20
+依鲁	yi lu	19
+月咏歌呗	yue yong ge bei	36
+月咏或斗	yue yong huo dou	4
+月咏几斗	yue yong ji dou	38
+真城璃茉	zhen cheng li mo	43
+真城璃舞	zhen cheng li wu	42

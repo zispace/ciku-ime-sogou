@@ -1,0 +1,178 @@
+# 词库名称: 家庭教师Reborn！（通常版）
+# 词库分类: 动漫
+# 词库描述: 家庭教师的词库啦~ 希望同好踊跃下载囧... 内容为人名物名什么的... 于是说时间不够只能先写一些... 以后一定准时更新的！
+# 词条样例: 恭弥、云雀恭弥、迪诺、骸大、死气弹、跳马
+# 解析词数: 171
+# 解析异常: 0
+
+阿尔柯巴雷诺	a er ke ba lei nuo	84
+爱哭鬼蓝波	ai ku gui lan bo	93
+艾斯托拉涅欧	ai si tuo la nie ou	129
+安翠欧	an cui ou	141
+巴吉尔	ba ji er	80
+巴兹	ba zi	71
+白兰	bai lan	12
+白兰氏鸡精	bai lan shi ji jing	9
+暴风雨之戒	bao feng yu zhi jie	25
+贝尔	bei er	43
+贝尔菲哥尔	bei er fei ge er	44
+碧洋琪	bi yang qi	109
+并盛	bing sheng	65
+并盛町	bing sheng ding	61
+并盛国中	bing sheng guo zhong	63
+并盛校歌	bing sheng xiao ge	144
+并盛中学	bing sheng zhong xue	64
+并中风纪委员长	bing zhong feng ji wei yuan zhang	149
+并中校庆日	bing zhong xiao qing ri	62
+彩虹婴儿	cai hong ying er	98
+城岛犬	cheng dao quan	76
+畜生道	chu sheng dao	133
+大谷美贵	da gu mei gui	53
+大空指环	da kong zhi huan	48
+稲村优奈	dao cun you nai	58
+迪诺	di nuo	167
+帝王攻	di wang gong	8
+地狱道	di yu dao	135
+迪云	di yun	166
+电击角	dian ji jiao	90
+电气角	dian qi jiao	91
+电气体质	dian qi ti zhi	92
+杜尔	du er	4
+毒蝎	du xie	107
+毒蝎子	du xie zi	106
+多玛佐	duo ma zuo	33
+饿鬼道	e gui dao	134
+饭田利信	fan tian li xin	140
+凤梨教主	feng li jiao zhu	139
+凤梨头	feng li tou	137
+凤梨王子	feng li wang zi	138
+风太	feng tai	102
+豊永利行	feng yong li xing	77
+浮萍拐	fu ping guai	147
+附身弹	fu shen tan	128
+纲吉	gang ji	160
+恭弥	gong mi	170
+国分优香里	guo fen you xiang li	126
+骸大	hai da	163
+骸纲	hai gang	162
+骸样	hai yang	164
+骸云	hai yun	19
+黑川花	hei chuan hua	54
+黑曜	hei yao	52
+黑曜中学	hei yao zhong xue	51
+吉田仁美	ji tian ren mei	55
+极限太阳	ji xian tai yang	110
+加百罗涅	jia bai luo nie	34
+剑帝	jian di	5
+戒指争夺战	jie zhi zheng duo zhan	49
+近藤隆	jin teng long	150
+津田健次郎	jin tian jian ci lang	86
+井上优	jing shang you	120
+京子	jing zi	15
+卡鲁卡沙	ka lu ka sha	36
+可乐尼路	ke le ni lu	16
+可乐尼洛	ke le ni luo	85
+库洛姆	ku luo mu	123
+库洛姆骷髅	ku luo mu ku lou	122
+拉尔	la er	83
+蓝波	lan bo	151
+兰奇亚	lan qi ya	74
+岚之戒	lan zhi jie	26
+雷守	lei shou	94
+雷之戒	lei zhi jie	21
+雷之守护者	lei zhi shou hu zhe	95
+里包恩	li bao en	156
+鎌苅健太	lian yi jian tai	142
+了平	liao ping	14
+列恩	lie en	97
+六道骸	liu dao hai	165
+鲁斯里亚	lu si li ya	40
+伦迦	lun jia	29
+玛门	ma men	39
+曼格斯塔	man ge si ta	31
+米尔奇	mi er qi	82
+密鲁菲奥雷	mi lu fei ao lei	2
+密鲁菲欧雷	mi lu fei ou lei	3
+木内秀信	mu nei xiu xin	111
+内藤玲	nei teng ling	75
+内藤龙祥	nei teng long xiang	32
+潘迪拉	pan di la	30
+彭哥列	peng ge lie	67
+批评弹	pi ping tan	100
+平野贵裕	ping ye gui yu	70
+前田刚	qian tian gang	73
+晴守	qing shou	112
+晴之戒	qing zhi jie	23
+晴之守护者	qing zhi shou hu zhe	113
+人间道	ren jian dao	131
+入江正一	ru jiang zheng yi	7
+三叉戟	san cha ji	136
+三瓶由布子	san ping you bu zi	101
+三浦春	san pu chun	57
+山本的球棒	shan ben de qiu bang	121
+山本刚	shan ben gang	117
+山本武	shan ben wu	152
+山芋	shan yu	114
+深见梨加	shen jian li jia	59
+胜矢	sheng shi	104
+柿本千种	shi ben qian zhong	78
+食草性动物	shi cao xing dong wu	145
+十代目	shi dai mu	50
+石井翔子	shi jing xiang zi	72
+史卡鲁	shi ka lu	35
+史库瓦罗	shi ku wa luo	45
+市瀬秀和	shi lai xiu he	115
+十年后火箭炮	shi nian hou huo jian pao	89
+十年后火箭筒	shi nian hou huo jian tong	87
+十年后炮	shi nian hou pao	88
+十年火箭炮	shi nian huo jian pao	13
+史佩尔毕	shi pei er bi	46
+时雨苍燕流	shi yu cang yan liu	119
+时雨金时	shi yu jin shi	118
+甩拐	shuai guai	146
+死气	si qi	66
+死气弹	si qi tan	157
+死气丸	si qi wan	79
+寺狱	si yu	158
+叹息弹	tan xi tan	99
+特式	te shi	10
+天界道	tian jie dao	130
+天空之戒	tian kong zhi jie	27
+天野	tian ye	69
+天野娘	tian ye niang	68
+田中理恵	tian zhong li hui	108
+跳马	tiao ma	155
+跳马迪诺	tiao ma di nuo	17
+兔子姬	tu zi ji	127
+瓦利亚	wa li ya	47
+威尔帝	wei er di	28
+雾守	wu shou	37
+雾之戒	wu zhi jie	20
+雾之守护者	wu zhi shou hu zhe	38
+夏大叔	xia da shu	103
+夏马尔	xia ma er	105
+小春	xiao chun	56
+小言纲	xiao yan gang	125
+小言弹	xiao yan tan	18
+小言状态	xiao yan zhuang tai	124
+小正	xiao zheng	6
+修罗道	xiu luo dao	132
+燕特攻	yan te gong	11
+咬杀	yao sha	148
+一平	yi ping	154
+雨手	yu shou	41
+狱寺隼人	yu si sun ren	153
+雨之戒	yu zhi jie	24
+雨之守护者	yu zhi shou hu zhe	42
+云豆	yun dou	143
+雲雀	yun que	171
+雲雀恭弥	yun que gong mi	169
+云雀恭弥	yun que gong mi	168
+云之戒	yun zhi jie	22
+泽田	ze tian	161
+泽田纲吉	ze tian gang ji	159
+泽田家光	ze tian jia guang	81
+沢田家康	ze tian jia kang	1
+泽田奈奈	ze tian nai nai	60
+竹内顺子	zhu nei shun zi	96
+竹寿司	zhu shou si	116

@@ -1,0 +1,62 @@
+# 词库名称: 死亡笔记
+# 词库分类: 动漫
+# 词库描述: 死亡笔记本的词汇
+# 词条样例: 夜神月、弥海砂、宇生田、相泽周市、伊出英基
+# 解析词数: 55
+# 解析异常: 0
+
+艾巴	ai ba	37
+出目川	chu mu chuan	44
+贷问山澈	dai wen shan che	1
+迪艾里莫利罗	di ai li mo li luo	38
+第二基拉	di er ji la	3
+第二奇拿	di er qi na	2
+渡	du	48
+火口	huo kou	13
+火口卿介	huo kou qing jie	34
+基拉	ji la	5
+间木照子	jian mu zhao zi	45
+卡尔史奈达	ka er shi nai da	20
+恐田奇一郎	kong tian qi yi lang	17
+雷姆	lei mu	52
+雷彭巴	lei peng ba	47
+里斯达	li si da	23
+硫克	liu ke	53
+罗渣	luo zha	28
+玛利肯活	ma li ken huo	36
+梅罗	mei luo	21
+美莎	mei sha	16
+魅上	mei shang	14
+魅上照	mei shang zhao	18
+弥	mi	10
+米哈尔基尔	mi ha er ji er	22
+弥海砂	mi hai sha	54
+模木	mo mu	7
+模木完造	mo mu wan zao	40
+奈南川	nai nan chuan	15
+奈南川零司	nai nan chuan ling si	29
+南空直美	nan kong zhi mei	46
+尼亚	ni ya	27
+奇拿	qi na	4
+三堂芯吾	san tang xin wu	26
+树多正彦	shu duo zheng yan	32
+松田	song tian	9
+松田桃太	song tian tao tai	42
+韦迪	wei di	35
+尾尾井刚	wei wei jing gang	33
+西斯	xi si	19
+夏露里特娜	xia lu li te na	24
+相泽	xiang ze	8
+相泽周市	xiang ze zhou shi	41
+心脏麻痹	xin zang ma bi	6
+叶鸟新义	ye niao xin yi	25
+夜神	ye shen	12
+夜神幸子	ye shen xing zi	50
+夜神月	ye shen yue	55
+夜神妆裕	ye shen zhuang yu	49
+夜神总一郎	ye shen zong yi lang	51
+伊出英基	yi chu ying ji	39
+鹰桥锐一	ying qiao rui yi	30
+宇生田	yu sheng tian	43
+纸村英	zhi cun ying	31
+妆裕	zhuang yu	11

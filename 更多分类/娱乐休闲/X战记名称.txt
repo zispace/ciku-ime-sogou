@@ -1,0 +1,88 @@
+# 词库名称: X战记名称
+# 词库分类: 动漫
+# 词库描述: X战记名称
+# 词条样例: 天之龙、地之龙、约定之日、皇昴流、伊势神宫、暗藏巫女
+# 解析词数: 81
+# 解析异常: 0
+
+暗藏巫女	an cang wu nv	69
+北都	bei dou	37
+背信	bei xin	3
+苍轨征一狼	cang gui zheng yi lang	63
+草雉	cao zhi	40
+传说	chuan shuo	1
+地之龙	di zhi long	80
+电脑	dian nao	17
+丁姬	ding ji	34
+东京巴比伦	dong jing ba bi lun	73
+斗织	dou zhi	25
+封真	feng zhen	55
+高野	gao ye	18
+高野的星见	gao ye de xing jian	65
+庚姬	geng ji	33
+归还	gui huan	12
+鬼咒岚	gui zhou lan	71
+皇北都	huang bei dou	35
+皇昴流	huang mao liu	74
+火炼	huo lian	47
+集结	ji jie	11
+结界	jie jie	77
+境界	jing jie	14
+玖月牙晓	jiu yue ya xiao	41
+空汰	kong tai	67
+苦闷	ku men	8
+恋歌	lian ge	5
+炼狱	lian yu	6
+流浪	liu lang	4
+昴流	mao liu	72
+猫依护刃	mao yi hu ren	59
+梦见	meng jian	22
+哪吒	ne zha	49
+七封印	qi feng yin	78
+七御史	qi yu shi	56
+浅黄笙吾	qian huang sheng wu	36
+犬鬼	quan gui	57
+飒姬	sa ji	44
+飒姬八头司	sa ji ba tou si	43
+三峰神社	san feng shen she	58
+纱夜	sha ye	28
+神体	shen ti	68
+神威	shen wei	76
+守护	shou hu	10
+司狼神威	si lang shen wei	75
+嗣摩子	si mo zi	61
+宿命	su ming	19
+碎轨	sui gui	62
+桃生封真	tao sheng feng zhen	53
+桃生镜护	tao sheng jing hu	24
+桃生纱夜	tao sheng sha ye	26
+天地	tian di	2
+添星	tian xing	16
+天之龙	tian zhi long	81
+夏澄火炼	xia cheng huo lian	64
+霞月	xia yue	48
+小鸟	xiao niao	54
+小鸟桃生	xiao niao tao sheng	32
+新生	xin sheng	7
+星史郎	xing shi lang	51
+虚无	xu wu	9
+选择	xuan ze	13
+伊势神宫	yi shi shen gong	70
+阴阳	yin yang	15
+影贽	ying zhi	30
+影挚	ying zhi	20
+樱冢护	ying zhong hu	50
+樱冢星史郎	ying zhong xing shi lang	52
+由花	you hua	60
+游人	you ren	45
+游人麒饲	you ren qi si	46
+有洙川空汰	you zhu chuan kong tai	66
+约定之日	yue ding zhi ri	79
+约束	yue shu	21
+再会	zai hui	23
+占梦	zhan meng	38
+占梦能力	zhan meng neng li	39
+真神	zhen shen	29
+真神斗织	zhen shen dou zhi	31
+真神时鼓	zhen shen shi gu	27
+志勇草雉	zhi yong cao zhi	42

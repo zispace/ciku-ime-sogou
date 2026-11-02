@@ -1,0 +1,78 @@
+# 词库名称: 家庭教师词库
+# 词库分类: 动漫
+# 词库描述: 家庭教师的词库，随便打的一点~因为是本人专用的，所以添加了点自己用的东西，如果不介意的话就下来用吧。
+# 词条样例: 家庭教师、里包恩、魔神幻、笹川了平、黑川花
+# 解析词数: 71
+# 解析异常: 0
+
+艾达	ai da	18
+艾丽斯	ai li si	19
+暗指环	an zhi huan	30
+暗之守护者	an zhi shou hu zhe	23
+奥斯卡	ao si ka	13
+奥兹	ao zi	20
+巴吉尔	ba ji er	53
+巴利安	ba li an	38
+白兰	bai lan	42
+贝尔菲戈尔	bei er fei ge er	44
+碧洋琪	bi yang qi	63
+布雷克	bu lei ke	16
+城岛犬	cheng dao quan	50
+大空守护者	da kong shou hu zhe	29
+大空指环	da kong zhi huan	37
+迪诺	di nuo	59
+二叶	er ye	2
+风太	feng tai	57
+恭弥	gong mi	7
+黑川花	hei chuan hua	61
+基尔巴特	ji er ba te	14
+家庭教师	jia ting jiao shi	71
+可乐尼洛	ke le ni luo	52
+库洛姆髑髅	ku luo mu du lou	49
+蓝波	lan bo	65
+岚指环	lan zhi huan	36
+岚之守护者	lan zhi shou hu zhe	28
+泪奔	lei ben	10
+雷指环	lei zhi huan	32
+雷之守护者	lei zhi shou hu zhe	24
+里包恩	li bao en	70
+列维尔坦	lie wei er tan	47
+六道骸	liu dao hai	40
+路斯利亚	lu si li ya	46
+玛蒙	ma meng	45
+魔神幻	mo shen huan	68
+内藤龙祥	nei teng long xiang	56
+拍桌	pai zhuo	11
+彭格列	peng ge lie	39
+晴指环	qing zhi huan	34
+晴之守护者	qing zhi shou hu zhe	26
+入江正一	ru jiang zheng yi	43
+三浦春	san pu chun	62
+山本武	shan ben wu	66
+柿本千种	shi ben qian zhong	51
+斯贝尔比斯夸罗	si bei er bi si kua luo	48
+威利多	wei li duo	5
+雾指环	wu zhi huan	31
+夏萝	xia luo	15
+夏马尔	xia ma er	58
+掀桌	xian zhuo	12
+小贝	xiao bei	6
+小光	xiao guang	1
+小骸	xiao hai	9
+小幻	xiao huan	22
+小基	xiao ji	17
+小利	xiao li	3
+小威	xiao wei	4
+一平	yi ping	60
+银爪	yin zhao	21
+尤尼	you ni	41
+狱寺隼人	yu si sun ren	67
+雨指环	yu zhi huan	35
+雨之守护者	yu zhi shou hu zhe	27
+云雀	yun que	8
+云雀恭弥	yun que gong mi	64
+云指环	yun zhi huan	33
+云之守护者	yun zhi shou hu zhe	25
+沢田纲吉	ze tian gang ji	69
+沢田家光	ze tian jia guang	54
+沢田奈奈	ze tian nai nai	55

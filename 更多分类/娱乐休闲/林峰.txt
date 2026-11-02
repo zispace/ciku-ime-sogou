@@ -1,0 +1,69 @@
+# 词库名称: 林峰
+# 词库分类: 明星
+# 词库描述: 林峰的电影，电视剧的名字
+# 词条样例: 太极、少年四大名捕、无情、齐宽、花花世界花家姐、谈情说案
+# 解析词数: 62
+# 解析异常: 0
+
+爱情新呼吸	ai qing xin hu xi	22
+白蛇传说	bai she zhuan shuo	7
+别恋	bie lian	1
+不速之约	bu su zhi yue	52
+布衣神相	bu yi shen xiang	24
+程亮	cheng liang	19
+程骞	cheng qian	2
+大唐双龙传	da tang shuang long zhuan	32
+丁善行	ding shan xing	37
+段晓星	duan xiao xing	61
+翡翠明珠	fei cui ming zhu	3
+风行烈	feng xing lie	25
+覆雨翻云	fu yu fan yun	26
+甘永好	gan yong hao	15
+海星	hai xing	13
+花花世界花家姐	hua hua shi jie hua jia jie	50
+华振邦	hua zhen bang	17
+皇甫少华	huang fu shao hua	39
+回到三国	hui dao san guo	60
+江上游	jiang shang you	43
+蒋奕	jiang yi	49
+金世遗	jin shi yi	35
+景博	jing bo	47
+寇仲	kou zhong	31
+赖药儿	lai yao er	23
+乐斌	le bin	53
+雷霆扫毒	lei ting sao du	46
+凌裕风	ling yu feng	4
+流年岁月	liu nian sui yue	38
+律政新人王	lv zheng xin ren wang	54
+美味风云	mei wei feng yun	28
+美味情缘	mei wei qing yuan	44
+孟磊	meng lei	33
+纳兰东	na lan dong	11
+男人如衣服	nan ren ru yi fu	10
+女人不易做	nv ren bu yi zuo	56
+齐百恒	qi bai heng	29
+齐宽	qi kuan	55
+少年四大名捕	shao nian si da ming bu	58
+岁月风云	sui yue feng yun	18
+邰风	tai feng	51
+太极	tai ji	62
+谈情说案	tan qing shuo an	48
+溏心风暴	tang xin feng bao	20
+溏心风暴之家好月圆	tang xin feng bao zhi jia hao yue yuan	16
+天涯侠医	tian ya xia yi	30
+完美嫁衣抱抱俏佳人	wan mei jia yi bao bao qiao jia ren	5
+韦世乐	wei shi le	45
+无情	wu qing	57
+徐凯	xu kai	21
+许仙	xu xian	6
+血荐轩辕	xue jian xuan yuan	34
+寻秦记	xun qin ji	42
+杨延德	yang yan de	8
+游学澧	you xue li	27
+云海玉弓缘	yun hai yu gong yuan	36
+再生缘	zai sheng yuan	40
+摘星之旅	zhai xing zhi lv	14
+赵盘	zhao pan	41
+忠烈杨家将	zhong lie yang jia jiang	9
+诸葛亮	zhu ge liang	59
+紫钗奇缘	zi chai qi yuan	12

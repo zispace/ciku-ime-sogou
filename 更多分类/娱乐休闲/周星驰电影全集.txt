@@ -1,0 +1,62 @@
+# 词库名称: 周星驰电影全集
+# 词库分类: 电影
+# 词库描述: 喜欢周星驰，哈哈
+# 词条样例: 龙的传人、功夫、漫画威龙、百变星君、家有喜事、赌侠II上海滩赌圣
+# 解析词数: 55
+# 解析异常: 0
+
+百变星君	bai bian xing jun	54
+捕风浪子	bu feng lang zi	12
+长江七号	chang jiang qi hao	1
+大内密探凌凌发	da nei mi tan ling ling fa	53
+赌圣	du sheng	52
+赌侠	du xia	51
+赌侠凌上海滩赌圣	du xia ling shang hai tan du sheng	50
+风雨同路	feng yu tong lu	49
+咖喱辣椒	ga li la jiao	42
+功夫	gong fu	48
+国产凌凌漆	guo chan ling ling qi	47
+豪门夜宴	hao men ye yan	46
+回魂夜	hui hun ye	45
+济公	ji gong	44
+家有喜事	jia you xi shi	55
+江湖最后一个大佬	jiang hu zui hou yi ge da lao	7
+九品芝麻官	jiu pin zhi ma guan	43
+九品芝麻官白面包青天	jiu pin zhi ma guan bai mian bao qing tian	2
+流氓差婆	liu mang cha po	10
+龙的传人	long de chuan ren	41
+龙凤茶楼	long feng cha lou	6
+龙在天涯	long zai tian ya	8
+鹿鼎记	lu ding ji	3
+鹿鼎记辣椒皇城争霸	lu ding ji la jiao huang cheng zheng ba	39
+鹿鼎记辣椒神龙教	lu ding ji la jiao shen long jiao	40
+鹿鼎记神龙教	lu ding ji shen long jiao	4
+漫画威龙	man hua wei long	38
+霹雳先锋	pi li xian feng	11
+破坏之王	po huai zhi wang	37
+千王之王	qian wang zhi wang	36
+情圣	qing sheng	35
+群星会	qun xing hui	34
+少林足球	shao lin zu qiu	33
+审死官	shen si guan	32
+食神	shi shen	30
+师兄撞鬼	shi xiong zhuang gui	31
+算死草	suan si cao	29
+唐伯虎点秋香	tang bo hu dian qiu xiang	28
+逃学威龙鬼龙过鸡年	tao xue wei long gui long guo ji nian	27
+逃学威龙鬼神嘴风云	tao xue wei long gui shen zui feng yun	25
+逃学威龙鬼眼中钉	tao xue wei long gui yan zhong ding	26
+望夫成龙	wang fu cheng long	24
+无敌幸运星	wu di xing yun xing	23
+武状元苏乞儿	wu zhuang yuan su qi er	22
+喜剧之王	xi ju zhi wang	19
+西游记第回之月光宝盒	xi you ji di hui zhi yue guang bao he	21
+西游记完结篇之仙履奇缘	xi you ji wan jie pian zhi xian lv qi yuan	20
+小偷阿星	xiao tou a xing	18
+新精武门	xin jing wu men	17
+行运一条龙	xing yun yi tiao long	16
+一本漫画闯天涯	yi ben man hua chuang tian ya	15
+一本漫画走天下	yi ben man hua zou tian xia	5
+义胆群英	yi dan qun ying	9
+整蛊专家	zheng gu zhuan jia	14
+最佳女婿	zui jia nv xu	13

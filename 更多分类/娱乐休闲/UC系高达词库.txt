@@ -1,0 +1,193 @@
+# 词库名称: UC系高达词库
+# 词库分类: 动漫
+# 词库描述: 应为看到没有UC高达的词库，所以就做了这个东西。 因为时间有限，所以只写上了自己想得到的，应该说是很不全的。 希望大家都来充实它。谢谢。 ＰＳ：第一次做词库，还望各位高手指教。
+# 词条样例: 柯瓦特罗、夏亚、红色、基连
+# 解析词数: 186
+# 解析异常: 0
+
+阿布萨拉斯	a bu sa la si	41
+阿布撒拉斯	a bu sa la si	40
+阿尔比昂级	a er bi ang ji	24
+阿克西斯	a ke xi si	138
+阿历克斯	a li ke si	60
+阿姆罗	a mu luo	186
+阿纳贝尔卡托	a na bei er ka tuo	153
+阿纳海姆	a na hai mu	133
+爱娜	ai na	146
+奥迪沙作战	ao di sha zuo zhan	9
+奥古	ao gu	140
+巴尼	ba ni	155
+白狼	bai lang	163
+白色独角兽	bai se du jiao shou	184
+白色恶魔	bai se e mo	185
+白色木马	bai se mu ma	28
+白色要塞	bai se yao sai	29
+百式	bai shi	32
+半固定框架	ban gu ding kuang jia	120
+本土防卫用	ben tu fang wei yong	97
+标准驾驶舱	biao zhun jia shi cang	82
+布莱德	bu lai de	183
+超高张力钢	chao gao zhang li gang	123
+超级高达	chao ji gao da	39
+赤色彗星	chi se hui xing	181
+重装型	chong zhuang xing	95
+初期量产型	chu qi liang chan xing	105
+村雨凤	cun yu feng	166
+大魔	da mo	75
+导爆索	dao bao suo	114
+第二次新吉恩战争	di er ci xin ji en zhan zheng	5
+迪拉兹	di la zi	149
+迪拉兹舰队	di la zi jian dui	136
+地球联邦	di qiu lian bang	141
+第一次新吉恩战争	di yi ci xin ji en zhan zheng	6
+斗士	dou shi	69
+独眼巨人队	du yan ju ren dui	175
+多兹鲁	duo zi lu	172
+飞行试验型	fei xing shi yan xing	85
+冯布劳恩	feng bu lao en	19
+浮游飞翅炮	fu you fei chi pao	117
+浮游炮	fu you pao	118
+钢加农	gang jia nong	53
+钢坦克	gang tan ke	54
+高达开发计划	gao da kai fa ji hua	132
+高达尼姆合金	gao da ni mu he jin	124
+高机动型	gao ji dong xing	96
+高扎古	gao zha gu	76
+固定框架	gu ding kuang jia	121
+光束剑	guang shu jian	108
+光束军刀	guang shu jun dao	107
+龟霸	gui ba	67
+哈曼	ha man	168
+核心战斗机	he xin zhan dou ji	122
+黑色三连星	hei se san lian xing	176
+红色	hong se	180
+红色角马	hong se jiao ma	34
+后期型	hou qi xing	90
+花园丽	hua yuan li	165
+黄金百式	huang jin bai shi	31
+活动框架	huo dong kuang jia	119
+火神炮	huo shen pao	80
+吉恩	ji en	59
+吉恩公国	ji en gong guo	137
+吉恩号	ji en hao	58
+基克罗格	ji ke luo ge	63
+基连	ji lian	170
+吉姆	ji mu	62
+吉姆加农	ji mu jia nong	61
+姬西莉娅	ji xi li ya	171
+机械臂	ji xie bi	112
+贾布罗	jia bu luo	18
+贾布罗降下作战	jia bu luo jiang xia zuo zhan	8
+加大魔	jia da mo	74
+加里波第	jia li bo di	70
+加乌级空母	jia wu ji kong mu	22
+姜高文	jiang gao wen	143
+捷多	jie duo	145
+杰钢	jie gang	44
+金米岛	jin mi dao	10
+精神感应高达	jing shen gan ying gao da	37
+玖阿格	jiu a ge	66
+狙击型	ju ji xing	91
+崛起吧国民	jue qi ba guo min	4
+卡碧尼	ka bi ni	33
+卡尔玛	ka er ma	173
+卡缪	ka miu	167
+凯拉姆级	kai la mu ji	23
+凯普法	kai pu fa	52
+克莉丝	ke li si	157
+克莉丝蒂娜	ke li si di na	156
+柯特罗	ke te luo	178
+柯瓦特罗	ke wa te luo	177
+口袋里的战争	kou dai li de zhan zheng	15
+拉格林	la ge lin	25
+拉拉辛	la la xin	150
+蓝色命运	lan se ming yun	35
+老虎	lao hu	73
+量产型	liang chan xing	88
+灵格斯	ling ge si	45
+陆战用	lu zhan yong	101
+麦哲伦级	mai zhe lun ji	30
+玫瑰人生号	mei gui ren sheng hao	20
+米加光束炮	mi jia guang shu pao	127
+米加粒子炮	mi jia li zi pao	128
+米诺夫斯基	mi nuo fu si ji	129
+魔蟹	mo xie	65
+木星船团	mu xing chuan tuan	135
+南极条约	nan ji tiao yue	12
+尼娜	ni na	154
+炮击型	pao ji xing	92
+普露兹	pu lu zi	144
+浦木宏	pu mu hong	151
+强化人	qiang hua ren	111
+乔尼莱汀	qiao ni lai ting	161
+全方位推进型玉兰	quan fang wei tui jin xing yu lan	50
+全天周驾驶舱	quan tian zhou jia shi cang	84
+全天周荧屏	quan tian zhou ying ping	83
+全装甲	quan zhuang jia	109
+全装甲高达	quan zhuang jia gao da	55
+全装甲高达艾利克斯	quan zhuang jia gao da ai li ke si	36
+热带型	re dai xing	93
+塞可缪	sai ke miu	130
+塞茜莉	sai qian li	159
+三倍	san bei	179
+三联装对舰导弹	san lian zhuang dui jian dao dan	115
+沙漠战用	sha mo zhan yong	104
+沙扎比	sha zha bi	46
+深红闪电	shen hong shan dian	160
+石斛兰	shi hu lan	48
+是男人就开扎古	shi nan ren jiu kai zha gu	1
+试作型	shi zuo xing	99
+试作型高达	shi zuo xing gao da	78
+水中用	shui zhong yong	100
+松永真	song yong zhen	164
+酸浆果	suan jiang guo	49
+所罗门的白狼	suo luo men de bai lang	162
+所罗门的噩梦	suo luo men de e meng	152
+所罗门海域	suo luo men hai yu	142
+汤金索德	tang jin suo de	174
+特装型	te zhuang xing	87
+提坦斯	ti tan si	139
+天马级	tian ma ji	27
+铁球	tie qiu	43
+铁球改	tie qiu gai	42
+武器荚仓	wu qi jia cang	116
+武器库	wu qi ku	113
+西布克	xi bu ke	158
+西罗	xi luo	147
+希罗	xi luo	148
+夏亚	xia ya	182
+夏亚专用型	xia ya zhuan yong xing	86
+先行量产型	xian xing liang chan xing	106
+线性座椅	xian xing zuo yi	81
+小型融合炉	xiao xing rong he lu	79
+新吉恩	xin ji en	134
+新人类	xin ren lei	110
+星辰回忆录	xing chen hui yi lu	14
+星一号作战	xing yi hao zuo zhan	7
+雄蕊	xiong rui	47
+亚加玛级	ya jia ma ji	26
+亚历山大里亚级	ya li shan da li ya ji	21
+伊夫里特	yi fu li te	71
+一年战争	yi nian zhan zheng	16
+影子高达	ying zi gao da	38
+勇士	yong shi	72
+玉兰	yu lan	51
+宇宙世纪	yu zhou shi ji	17
+宇宙用	yu zhou yong	98
+月面都市	yue mian du shi	131
+月神二号	yue shen er hao	11
+月神钛合金	yue shen tai he jin	125
+扎比	zha bi	169
+扎古	zha gu	77
+战术核弹	zhan shu he dan	126
+战蟹	zhan xie	68
+这片海域是地狱	zhe pian hai yu shi di yu	3
+这是我太过年轻时犯下的错误	zhe shi wo tai guo nian qing shi fan xia de cuo wu	2
+镇暴型	zhen bao xing	89
+侦察型	zhen cha xing	103
+指挥官专用机	zhi hui guan zhuan yong ji	102
+殖民卫星	zhi min wei xing	13
+支援型	zhi yuan xing	94
+自护	zi hu	57
+自护号	zi hu hao	56
+佐寇克	zuo kou ke	64

@@ -1,0 +1,273 @@
+# 词库名称: Evangelion
+# 词库分类: 动漫
+# 词库描述: 新世纪福音战士 Neon Genesis Evangelion
+# 词条样例: 同步率、死海文书、插入栓、第一脑神经科、朗基努斯长枪、音速矛
+# 解析词数: 266
+# 解析异常: 0
+
+暗黑圣堂	an hei sheng tang	163
+庵野	an ye	107
+庵野老痞子	an ye lao pi zi	93
+庵野秀明	an ye xiu ming	219
+巴比伦之囚	ba bi lun zhi qiu	18
+八岛	ba dao	39
+白之月	bai zhi yue	245
+波粒二象性	bo li er xiang xing	47
+补完计划	bu wan ji hua	91
+补完计画	bu wan ji hua	90
+不响的电话	bu xiang de dian hua	148
+残酷天使	can ku tian shi	73
+残酷天使的行动纲领	can ku tian shi de xing dong gang ling	126
+残酷天使纲领	can ku tian shi gang ling	72
+插入栓	cha ru shuan	260
+超纯管	chao chun guan	5
+赤木律子	chi mu lv zi	210
+赤木尚子	chi mu shang zi	204
+赤木直子	chi mu zhi zi	122
+炽天使	chi tian shi	85
+赤土之禊	chi tu zhi xi	234
+次世代实验	ci shi dai shi yan	14
+大森俊之	da sen jun zhi	24
+第二次冲击	di er ci chong ji	170
+第二适格者	di er shi ge zhe	137
+第二新东京市	di er xin dong jing shi	75
+第三次冲击	di san ci chong ji	232
+第三适格者	di san shi ge zhe	136
+第三新东京市	di san xin dong jing shi	266
+第四适格者	di si shi ge zhe	135
+第五适格者	di wu shi ge zhe	118
+地下都市	di xia du shi	175
+第一次冲击	di yi ci chong ji	171
+第一脑神经科	di yi nao shen jing ke	258
+第一适格者	di yi shi ge zhe	138
+电木树脂	dian mu shu zhi	248
+碇唯	ding wei	203
+顶叶	ding ye	52
+碇元渡	ding yuan du	209
+碇源度	ding yuan du	79
+碇元堂	ding yuan tang	78
+碇原堂	ding yuan tang	121
+碇真嗣	ding zhen si	214
+碇真治	ding zhen zhi	169
+冬二	dong er	111
+洞木光	dong mu guang	201
+冬月	dong yue	115
+冬月幸增	dong yue xing zeng	208
+东治	dong zhi	160
+盾构	dun gou	44
+二子山	er zi shan	40
+发令所	fa ling suo	242
+梵蒂冈条约	fan di gang tiao yue	13
+反应堆	fan ying dui	38
+泛用人形决战兵器	fan yong ren xing jue zhan bing qi	22
+飞鸟	fei niao	161
+酚醛树脂	fen quan shu zhi	131
+福音战士	fu yin zhan shi	56
+感觉皮层	gan jue pi ceng	49
+钢铁的女友	gang tie de nv you	158
+高桥洋子	gao qiao yang zi	215
+高震动粒子刀	gao zhen dong li zi dao	250
+高周波粒子刀	gao zhou bo li zi dao	76
+葛城美里	ge cheng mei li	213
+宫村优子	gong cun you zi	229
+关智一	guan zhi yi	225
+光学捕捉	guang xue bu zhuo	48
+国际环境机关	guo ji huan jing ji guan	17
+海马体	hai ma ti	53
+航空爆雷	hang kong bao lei	15
+鹤卷和哉	he juan he zai	150
+鹤巻和哉	he juan he zai	217
+河蟹	he xie	64
+黑暗中之月	hei an zhong zhi yue	61
+黑之月	hei zhi yue	246
+护卫舰	hu wei jian	127
+坏天气	huai tian qi	104
+谎言与沉默	huang yan yu chen mo	140
+魂之轮回	hun zhi lun hui	109
+魂之媒介	hun zhi mei jie	241
+羁绊	ji ban	42
+机动式轨道卫星	ji dong shi gui dao wei xing	16
+基路洛仑兹	ji lu luo lun zi	205
+基路议长	ji lu yi zhang	89
+积雨云	ji yu yun	32
+加持	jia chi	114
+加持良治	jia chi liang zhi	207
+加粒子炮	jia li zi pao	46
+减速剂	jian su ji	37
+箭猪	jian zhu	172
+结城比吕	jie cheng bi lv	223
+京子	jing zi	1
+拘束器	ju shu qi	156
+绝对领域	jue dui ling yu	166
+决战在第三新东京市	jue zhan zai di san xin dong jing shi	147
+卡巴拉生命之树	ka ba la sheng ming zhi shu	128
+抗加离子炮盾	kang jia li zi pao dun	254
+烤路	kao lu	60
+克莱因空间	ke lai yin kong jian	27
+恐怖天使	kong bu tian shi	184
+空天使	kong tian shi	185
+口唇期	kou chun qi	29
+夸克	kua ke	25
+快去创造奇迹	kuai qu chuang zao qi ji	63
+傀儡系统	kui lei xi tong	259
+朗基努斯长枪	lang ji nu si chang qiang	255
+老碇	lao ding	124
+雷天使	lei tian shi	190
+莉莉丝	li li si	110
+李林	li lin	195
+力天使	li tian shi	181
+量产	liang chan	97
+林原惠	lin yuan hui	117
+林原惠美	lin yuan hui mei	71
+绫波	ling bo	58
+绫波丽	ling bo li	212
+绫波丽育成计划	ling bo li yu cheng ji hua	157
+灵魂物质	ling hun wu zhi	141
+灵魂之屋	ling hun zhi wu	236
+铃木俊二	ling mu jun er	139
+铃原冬二	ling yuan dong er	113
+六分仪源度	liu fen yi yuan du	82
+六分仪元堂	liu fen yi yuan tang	77
+路西法	lu xi fa	84
+路西菲尔	lu xi fei er	83
+律子	lv zi	116
+马葛	ma ge	168
+美里	mei li	102
+美丽的天使	mei li de tian shi	62
+明日香	ming ri xiang	211
+漠然轻寒	mo ran qing han	66
+摩砂雪	mo sha xue	218
+陌生的天花板	mo sheng de tian hua ban	151
+你白痴啊	ni bai chi a	197
+尼布甲尼撒	ni bu jia ni sa	19
+鸟天使	niao tian shi	180
+颞叶	nie ye	51
+凝胶	ning jiao	249
+痞子庵	pi zi an	106
+平流层	ping liu ceng	33
+瓶装的思念	ping zhuang de si nian	164
+瓶子	ping zi	68
+破坏本能	po huai ben neng	30
+扑倒	pu dao	69
+奇迹的价值是	qi ji de jia zhi shi	142
+强罗绝对防御线	qiang luo jue dui fang yu xian	3
+侵蚀型	qin shi xing	9
+轻寒	qing han	67
+青叶	qing ye	98
+青叶茂	qing ye mao	198
+驱逐舰	qu zhu jian	237
+人工进化研究所	ren gong jin hua yan jiu suo	257
+人类补完计划	ren lei bu wan ji hua	265
+人类补完委员会	ren lei bu wan wei yuan hui	231
+人类进化研究所	ren lei jin hua yan jiu suo	4
+人类制造的东西	ren lei zhi zao de dong xi	146
+人造人福音战士	ren zao ren fu yin zhan shi	120
+日向	ri xiang	100
+日向庚	ri xiang geng	200
+熔岩潜行者	rong yan qian xing zhe	144
+蠕动	ru dong	23
+三石琴乃	san shi qin nai	228
+三贤人	san xian ren	119
+三贤人超级计算机系统	san xian ren chao ji ji suan ji xi tong	2
+山寺宏一	shan si hong yi	226
+尚子	shang zi	112
+生化武器	sheng hua wu qi	130
+生命果实	sheng ming guo shi	239
+生命之树	sheng ming zhi shu	240
+声纳	sheng na	35
+生物力场	sheng wu li chang	194
+生物武器	sheng wu wu qi	247
+式波	shi bo	21
+式波明日香	shi bo ming ri xiang	20
+十个原质	shi ge yuan zhi	86
+适格者	shi ge zhe	174
+适合者	shi he zhe	261
+事后处理	shi hou chu li	7
+石田彰	shi tian zhang	222
+使徒	shi tu	264
+使徒袭来	shi tu xi lai	152
+使徒新生	shi tu xin sheng	133
+收秘回路	shou mi hui lu	10
+水狐狸	shui hu li	70
+水天使	shui tian shi	192
+死海古卷	si hai gu juan	74
+死海文书	si hai wen shu	262
+死与新生	si yu xin sheng	176
+胎儿天使	tai er tian shi	187
+特务机关	te wu ji guan	105
+天国的记忆	tian guo de ji yi	108
+甜蜜的死亡	tian mi de si wang	103
+天鹰战士	tian ying zhan shi	220
+同步率	tong bu lv	263
+同调率	tong diao lv	94
+通过之仪式	tong guo zhi yi shi	233
+樋口真嗣	tong kou zhen si	149
+土的气味	tu de qi wei	11
+为你现出真心	wei ni xian chu zhen xin	132
+雾岛	wu dao	96
+雾岛真名	wu dao zhen ming	173
+屋岛作战	wu dao zuo zhan	41
+武藏	wu zang	159
+霞天使	xia tian shi	182
+相田	xiang tian	155
+相田剑介	xiang tian jian jie	202
+小碇	xiao ding	125
+新剧场版	xin ju chang ban	153
+新世纪福音战士	xin shi ji fu yin zhan shi	221
+新世纪天鹰战士	xin shi ji tian ying zhan shi	167
+新世纪污钱计划	xin shi ji wu qian ji hua	92
+心在瞬间重叠了	xin zai shun jian chong die le	145
+信志	xin zhi	162
+形而上	xing er shang	26
+杏仁核	xing ren he	54
+绪方惠美	xu fang hui mei	230
+虚假的神	xu jia de shen	12
+亚当	ya dang	193
+亚当计划	ya dang ji hua	57
+岩男润子	yan nan run zi	227
+阳电子步枪	yang dian zi bu qiang	252
+阳电子炮	yang dian zi pao	251
+耶利哥之墙	ye li ge zhi qiang	34
+夜天使	ye tian shi	183
+伊吹	yi chui	101
+伊吹玛亚	yi chui ma ya	199
+音速矛	yin su mao	253
+音乐天使	yin yue tian shi	188
+雨天使	yu tian shi	186
+鱼天使	yu tian shi	189
+雨夜因绫	yu ye yin ling	59
+源度	yuan du	81
+元堂	yuan tang	80
+原质	yuan zhi	87
+月下人静	yue xia ren jing	165
+运动皮层	yun dong pi ceng	50
+在静止的黑暗中	zai jing zhi de hei an zhong	143
+增益	zeng yi	55
+战斗服	zhan dou fu	235
+战略自卫队	zhan lue zi wei dui	256
+赵亚龙	zhao ya long	65
+贞本义行	zhen ben yi xing	216
+真名	zhen ming	95
+真心为你	zhen xin wei ni	177
+正电子炮	zheng dian zi pao	43
+正规实用型	zheng gui shi yong xing	8
+智慧果实	zhi hui guo shi	238
+直子	zhi zi	99
+终极大垂直沟	zhong ji da chui zhi gou	243
+终极泛用人型决战兵器	zhong ji fan yong ren xing jue zhan bing qi	196
+中心法则	zhong xin fa ze	129
+中心之树	zhong xin zhi shu	88
+中央大深度垂直沟	zhong yang da shen du chui zhi gou	6
+中央教条	zhong yang jiao tiao	154
+昼天使	zhou tian shi	191
+渚薰	zhu xun	206
+子安武人	zi an wu ren	224
+子宫天使	zi gong tian shi	179
+自我构成物	zi wo gou cheng wu	28
+自我意象	zi wo yi xiang	31
+自行臼炮	zi xing jiu pao	45
+自由天使	zi you tian shi	178
+惣流明日香兰格雷	zong liu ming ri xiang lan ge lei	123
+最后的死者	zui hou de si zhe	134
+最终教条	zui zhong jiao tiao	244
+作战服	zuo zhan fu	36

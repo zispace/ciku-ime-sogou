@@ -1,0 +1,288 @@
+# 词库名称: 动漫BL相关
+# 词库分类: 动漫
+# 词库描述: 嗯...这个除了CP以外就什么都包括了... 比如说一些人名....其它不是耽美的动漫相关~如果小七在编辑的过程中发现~ 也会补上的..... 如果小七遗漏了什么~还请众位亲提醒~ 小七是新浪的邮箱~o(∩_∩)o~~~
+# 词条样例: 叶好、杀阴、好叶、鼬鸣、叶莲、佐鸣
+# 解析词数: 281
+# 解析异常: 0
+
+艾撒	ai sa	214
+暗表	an biao	23
+昂穆	ang mu	206
+昂撒	ang sa	207
+八净	ba jing	254
+八空	ba kong	253
+白蓝	bai lan	109
+白恋	bai lian	135
+白日	bai ri	110
+白五爷	bai wu ye	32
+白一	bai yi	132
+白玉堂	bai yu tang	37
+白昭	bai zhao	52
+坂高	ban gao	54
+坂银	ban yin	55
+冰妙	bing miao	209
+冰瞬	bing shun	208
+不二菊	bu er ju	146
+不二越	bu er yue	147
+布豪	bu hao	94
+藏飞	cang fei	98
+策瑜	ce yu	66
+长银	chang yin	61
+彻地鼠	che di shu	45
+城加	cheng jia	7
+冲神	chong shen	60
+穿山鼠	chuan shan shu	44
+春浮	chun fu	117
+春勘	chun kan	24
+大豆	da dou	240
+大石菊	da shi ju	144
+德哈	de ha	174
+迪布	di bu	218
+迪修	di xiu	219
+帝修	di xiu	175
+豆尔	dou er	238
+尔豆	er dou	239
+翻江鼠	fan jiang shu	43
+翡幸	fei xing	20
+凤冥	feng ming	160
+封神	feng shen	17
+服部平次	fu bu ping ci	179
+副长	fu chang	71
+浮日	fu ri	118
+浮一	fu yi	119
+高桂	gao gui	58
+高银	gao yin	57
+葛鸟	ge niao	125
+葛伊	ge yi	133
+工和	gong he	4
+光亮	guang liang	247
+鬼江	gui jiang	65
+鬼鼬	gui you	266
+海豆	hai dou	237
+海豪	hai hao	96
+韩二爷	han er ye	35
+韩章	han zhang	40
+豪烈	hao lie	93
+好叶	hao ye	265
+和太	he tai	88
+黑白猫	hei bai mao	77
+黑江	hei jiang	204
+黑羽快斗	hei yu kuai dou	180
+轰莲	hong lian	262
+虎龙	hu long	74
+花魁猫	hua kui mao	47
+花流	hua liu	234
+画影	hua ying	29
+晃健	huang jian	5
+霍莲	huo lian	260
+迹不二	ji bu er	171
+迹越	ji yue	168
+迹冢	ji zhong	167
+迹塚	ji zhong	166
+加城	jia cheng	8
+加光	jia guang	243
+兼八	jian ba	6
+将九	jiang jiu	21
+蒋平	jiang ping	38
+蒋四爷	jiang si ye	33
+焦孙	jiao sun	49
+锦毛鼠	jin mao shu	42
+净八	jing ba	255
+京浮	jing fu	116
+净三	jing san	256
+卡贝	ka bei	131
+卡豪	ka hao	97
+卡伊	ka yi	274
+孔保	kong bao	200
+孔陆	kong lu	106
+孔有	kong you	201
+库月	ku yue	197
+快白	kuai bai	177
+快斗	kuai dou	181
+快新	kuai xin	183
+赖天	lai tian	18
+蓝白	lan bai	115
+蓝浮	lan fu	120
+蓝乌	lan wu	127
+蓝银	lan yin	134
+雷酷	lei ku	194
+莲轰	lian hong	261
+莲霍	lian huo	259
+怜助	lian zhu	100
+亮光	liang guang	246
+烈豪	lie hao	95
+流花	liu hua	235
+柳生仁	liu sheng ren	163
+龙青	long qing	73
+隆撒	long sa	220
+龙太	long tai	76
+卢大爷	lu da ye	36
+卢方	lu fang	41
+陆孔	lu kong	105
+鲁孔	lu kong	79
+陆权	lu quan	78
+路索	lu suo	248
+陆统	lu tong	103
+蛮银	man yin	140
+猫鼠	mao shu	50
+茂智	mao zhi	83
+糜稽	mi ji	184
+米妙	mi miao	213
+弥杀	mi sha	280
+妙冰	miao bing	210
+妙米	miao mi	211
+鸣我	ming wo	269
+鸣佐	ming zuo	275
+魔王保	mo wang bao	202
+穆沙	mu sha	233
+穆史	mu shi	232
+哪空	na kong	252
+南侠	nan xia	28
+南侠展昭	nan xia zhan zhao	27
+宁鸣	ning ming	272
+牛穆	niu mu	231
+平次	ping ci	178
+平新	ping xin	182
+浦夜	pu ye	112
+奇杰	qi jie	196
+乾海	qian hai	143
+乾柳	qian liu	156
+切慈	qie ci	158
+切丸慈	qie wan ci	157
+青涩的果实	qing se de guo shi	190
+青藏高原哭丧队队长魔音敏	qing zang gao yuan ku sang dui dui zhang mo yin min	31
+泉此方	quan ci fang	72
+忍不二	ren bu er	172
+仁柳生	ren liu sheng	164
+忍岳	ren yue	161
+撒艾	sa ai	227
+撒昂	sa ang	221
+撒布	sa bu	222
+撒隆	sa long	229
+撒米	sa mi	226
+撒妙	sa miao	224
+撒穆	sa mu	230
+撒沙	sa sha	228
+撒修	sa xiu	225
+撒鱼	sa yu	223
+塞夏	sai xia	1
+三净	san jing	257
+三空	san kong	258
+森石	sen shi	14
+沙弥	sha mi	281
+沙妙	sha miao	215
+沙穆	sha mu	217
+杀犬	sha quan	25
+沙撒	sha sa	216
+杀阴	sha yin	278
+杉铃	shan ling	11
+蛇佐	she zuo	271
+申老	shen lao	91
+神乐酱	shen le jiang	69
+石保	shi bao	13
+十花	shi hua	138
+石菊	shi ju	145
+市日	shi ri	126
+尸银	shi yin	136
+鼠猫	shu mao	51
+鼠猫王道	shu mao wang dao	26
+双树	shuang shu	3
+双藤	shuang teng	2
+孙焦	sun jiao	48
+索路	suo lu	249
+索香	suo xiang	251
+太和	tai he	89
+太龙	tai long	75
+太吕	tai lv	102
+太蒙	tai meng	67
+桃雪	tao xue	199
+桃月	tao yue	198
+筒井	tong jing	244
+童史	tong shi	205
+土冲	tu chong	82
+土银	tu yin	63
+团酷	tuan ku	195
+丸慈	wan ci	159
+望普	wang pu	90
+王游戏	wang you xi	22
+我鸣	wo ming	270
+武辅	wu fu	86
+武和	wu he	87
+乌萩	wu qiu	130
+武贤	wu xian	85
+西杰	xi jie	192
+西团	xi tuan	191
+西伊	xi yi	193
+仙流	xian liu	236
+香索	xiang suo	250
+萧伊	xiao yi	124
+邪昭	xie zhao	30
+新八几	xin ba ji	70
+幸不二	xing bu er	169
+星柳	xing liu	101
+星昴	xing mao	16
+修迪	xiu di	212
+修弓	xiu gong	128
+修夜	xiu ye	176
+徐庆	xu qing	39
+徐三爷	xu san ye	34
+玄亮	xuan liang	81
+焰钢	yan gang	241
+叶好	ye hao	264
+叶莲	ye lian	263
+夜碎	ye sui	113
+伊	yi	185
+伊耳谜	yi er mi	186
+伊耳迷	yi er mi	187
+一弓	yi gong	129
+伊桂	yi gui	59
+伊角	yi jiao	242
+一恋	yi lian	114
+伊路谜	yi lu mi	188
+伊路迷	yi lu mi	189
+一雨	yi yu	111
+翼枣	yi zao	107
+银白	yin bai	123
+阴刀	yin dao	277
+银高	yin gao	56
+银桂	yin gui	62
+银吉	yin ji	122
+银蛮	yin man	139
+阴杀	yin sha	279
+银土	yin tu	64
+樱铃	ying ling	15
+有保	you bao	203
+鼬鸣	you ming	267
+友鹰	you ying	19
+鼬佐	you zuo	268
+裕观	yu guan	162
+雨花	yu hua	137
+瑜亮	yu liang	80
+玉杨	yu yang	92
+越不二	yue bu er	149
+越迹	yue ji	150
+越菊	yue ju	148
+越前龙雅	yue qian long ya	141
+越前南次郎	yue qian nan ci lang	142
+越冢	yue zhong	152
+越塚	yue zhong	151
+云亮	yun liang	104
+再白	zai bai	273
+枣流	zao liu	108
+扎伊	zha yi	121
+斎青	zhai qing	9
+昭白	zhao bai	53
+真幸	zhen xing	165
+智茂	zhi mao	84
+冢不二	zhong bu er	173
+塚不二	zhong bu er	170
+冢迹	zhong ji	154
+塚迹	zhong ji	153
+塚越	zhong yue	155
+助怜	zhu lian	99
+朱修	zhu xiu	68
+诹铃	zou ling	10
+诹鲇	zou nian	12
+钻天鼠	zuan tian shu	46
+佐光	zuo guang	245
+佐鸣	zuo ming	276

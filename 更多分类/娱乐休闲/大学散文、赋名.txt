@@ -1,0 +1,98 @@
+# 词库名称: 大学散文、赋名
+# 词库分类: 读书
+# 词库描述: 大学散文、赋名
+# 词条样例: 楚狂接舆、寡人之于国也、逍遥游、晏子使楚、苏武传
+# 解析词数: 91
+# 解析异常: 0
+
+报任安书	bao ren an shu	76
+报孙会宗书	bao sun hui zong shu	75
+北山移文	bei shan yi wen	63
+沧浪亭记	cang lang ting ji	26
+长沮桀溺耦而耕	chang ju jie ni ou er geng	87
+长门赋并序	chang men fu bing xu	7
+陈情事表	chen qing shi biao	70
+楚狂接舆	chu kuang jie yu	88
+答谢中书书	da xie zhong shu shu	62
+代徐敬业传檄天下文	dai xu jing ye chuan xi tian xia wen	58
+登大雷岸与妹书	deng da lei an yu mei shu	64
+登楼赋	deng lou fu	6
+吊古战场文	diao gu zhan chang wen	56
+对楚王问	dui chu wang wen	8
+肥水之战	fei shui zhi zhan	38
+焚驴志	fen lv zhi	32
+风赋	feng fu	9
+复鲁絜非书	fu lu xie fei shu	14
+革命军序	ge ming jun xu	10
+孤愤	gu fen	78
+钴鉧潭记	gu mu tan ji	49
+钴鉧潭西小丘记	gu mu tan xi xiao qiu ji	48
+寡人之于国也	gua ren zhi yu guo ye	85
+观巴黎油画记	guan ba li you hua ji	13
+观潮	guan chao	33
+寒花葬志	han hua zang zhi	25
+河水龙门	he shui long men	61
+恨赋	hen fu	3
+后出师表	hou chu shi biao	73
+虎丘	hu qiu	22
+黄州快哉亭记	huang zhou kuai zai ting ji	34
+黄州新建小竹楼记	huang zhou xin jian xiao zhu lou ji	45
+记承天寺夜游	ji cheng tian si ye you	36
+祭妹文	ji mei wen	17
+祭十二郎文	ji shi er lang wen	52
+祭石曼卿文	ji shi man qing wen	41
+谏太宗十思疏	jian tai zong shi si shu	59
+谏逐客书	jian zhu ke shu	77
+江水三峡	jiang shui san xia	60
+进学解	jin xue jie	55
+酒德颂	jiu de song	71
+痀偻承蜩	ju lou cheng tiao	80
+兰亭集序	lan ting ji xu	67
+李姬传	li ji chuan	21
+泷冈阡表	long gang qian biao	42
+隆中对	long zhong dui	69
+洛神赋	luo shen fu	5
+卖柑者言	mai gan zhe yan	28
+梅圣俞诗集序	mei sheng yu shi ji xu	43
+民为贵	min wei gui	84
+鸣机夜课图记	ming ji ye ke tu ji	16
+墨池记	mo chi ji	39
+朋党论	peng dang lun	44
+前赤壁赋	qian chi bi fu	1
+钱神论	qian shen lun	68
+秦士录	qin shi lu	29
+秋水	qiu shui	82
+日喻	ri yu	37
+上枢密韩太尉书	shang shu mi han tai wei shu	35
+始得西山宴游记	shi de xi shan yan you ji	50
+世说新语	shi shuo xin yu	65
+室语	shi yu	19
+送董邵南游河北序	song dong shao nan you he bei xu	53
+送李愿归盘谷序	song li yuan gui pan gu xu	54
+送秦中诸人引	song qin zhong zhu ren yin	31
+苏武传	su wu chuan	74
+滕王阁序	teng wang ge xu	57
+五柳先生传	wu liu xian sheng chuan	66
+习惯说	xi guan shuo	11
+逍遥游	xiao yao you	83
+小园赋	xiao yuan fu	2
+胸中之竹	xiong zhong zhi zhu	18
+徐文长传	xu wen chang chuan	23
+燕昭王求士	yan zhao wang qiu shi	90
+晏子使楚	yan zi shi chu	79
+译天演论自序	yi tian yan lun zi xu	12
+英雄之言	ying xiong zhi yan	47
+游媚笔泉记	you mei bi quan ji	15
+与山巨源绝交书	yu shan ju yuan jue jiao shu	72
+月赋	yue fu	4
+越妇言	yue fu yan	46
+阅江楼记	yue jiang lou ji	30
+越巫	yue wu	27
+运斤成风	yun jin cheng feng	81
+张益州画像记	zhang yi zhou hua xiang ji	40
+召公谏厉王弭谤	zhao gong jian li wang mi bang	89
+郑伯克段于鄢	zheng bo ke duan yu yan	91
+治安疏	zhi an shu	24
+种树郭橐驼传	zhong shu guo tuo tuo chuan	51
+周忠介公遗事	zhou zhong jie gong yi shi	20
+子路从而后	zi lu cong er hou	86

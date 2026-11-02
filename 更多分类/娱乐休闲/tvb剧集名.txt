@@ -1,0 +1,103 @@
+# 词库名称: tvb剧集名
+# 词库分类: 电视
+# 词库描述: TVB 剧集
+# 词条样例: 隔世追凶、足秤老婆八两夫、下一站彩虹、冥约
+# 解析词数: 96
+# 解析异常: 0
+
+阿旺新传	a wang xin zhuan	29
+爱情全保	ai qing quan bao	38
+本草药王	ben cao yao wang	31
+布衣神相	bu yi shen xiang	13
+潮爆大状	chao bao da zhuang	44
+楚汉骄雄	chu han jiao xiong	77
+创世纪	chuang shi ji	9
+大唐双龙传	da tang shuang long zhuan	87
+点只贼贼贼捉贼	dian zhi zei zei zei zhuo zei	20
+栋笃神探	dong du shen tan	86
+东方之珠	dong fang zhi zhu	33
+独臂刀	du bi dao	59
+赌场风云	du chang feng yun	32
+夺命真夫	duo ming zhen fu	25
+翻新大少	fan xin da shao	28
+翡翠恋曲	fei cui lian qu	93
+飞短留长父子兵	fei duan liu chang fu zi bing	40
+肥田喜事	fei tian xi shi	34
+肥田囍事	fei tian xi shi	17
+凤凰四重奏	feng huang si chong zou	37
+凤舞香罗	feng wu xiang luo	84
+佛山赞师父	fo shan zan shi fu	30
+佛山赞先生	fo shan zan xian sheng	55
+覆雨翻云	fu yu fan yun	67
+隔世追凶	ge shi zhui xiong	88
+黄土大地	huang tu da di	50
+灰色轨迹	hui se gui ji	70
+婚姻乏术	hun yin fa shu	18
+火舞黄沙	huo wu huang sha	41
+家有一宝	jia you yi bao	75
+建筑有情人	jian zhu you qing ren	3
+惊艳一枪	jing yan yi qiang	76
+酒店风云	jiu dian feng yun	27
+开心宾馆	kai xin bin guan	57
+老冯日记	lao feng ri ji	42
+老婆大人	lao po da ren	63
+廉政行动	lian zheng xing dong	91
+灵幻魅影	ling huan mei ying	62
+楼住有情人	lou zhu you qing ren	35
+迷情家族	mi qing jia zu	48
+妙手仁心	miao shou ren xin	69
+明日骄阳	ming ri jiao yang	60
+冥约	ming yue	95
+男人之苦	nan ren zhi ku	39
+女人唔易做	nv ren wu yi zuo	43
+青出于篮	qing chu yu lan	85
+情迷黑森林	qing mi hei sen lin	24
+人间蒸发	ren jian zheng fa	52
+人生马戏团	ren sheng ma xi tuan	45
+色欲都市	se yu du shi	51
+杀机前线	sha ji qian xian	61
+少年四大名捕	shao nian si da ming bu	7
+施公查案	shi gong cha an	49
+施公奇案	shi gong qi an	47
+十兄弟	shi xiong di	66
+水浒无间道	shui hu wu jian dao	79
+随时候命	sui shi hou ming	53
+溏心风暴	tang xin feng bao	5
+溏心风暴之家好月圆	tang xin feng bao zhi jia hao yue yuan	4
+天地豪情	tian di hao qing	10
+天幕下的恋人	tian mu xia de lian ren	14
+甜孙爷爷	tian sun ye ye	22
+天涯侠医	tian ya xia yi	73
+甜言蜜语	tian yan mi yu	2
+铁血保镖	tie xue bao biao	46
+同捞同煲	tong lao tong bao	68
+陀枪师姐	tuo qiang shi jie	96
+我的野蛮奶奶	wo de ye man nai nai	58
+我师傅系黄飞鸿	wo shi fu xi huang fei hong	21
+西厢奇缘	xi xiang qi yuan	78
+下一站彩虹	xia yi zhan cai hong	92
+写意人生	xie yi ren sheng	8
+心花放	xin hua fang	72
+心慌心郁逐个捉	xin huang xin yu zhu ge zhuo	82
+心理心裏有个谜	xin li xin li you ge mi	16
+刑事情报科	xing shi qing bao ke	36
+秀才遇著兵	xiu cai yu zhu bing	23
+悬案追凶	xuan an zhui xiong	80
+血荐轩辕	xue jian xuan yuan	94
+学警雄心	xue jing xiong xin	71
+鸭寮街的金蛋	ya liao jie de jin dan	81
+胭脂水粉	yan zhi shui fen	54
+窈窕熟女	yao tiao shu nv	26
+野蛮奶奶大战戈师奶	ye man nai nai da zhan ge shi nai	12
+疑情别恋	yi qing bie lian	1
+一屋两家三姓人	yi wu liang jia san xing ren	89
+游剑江湖	you jian jiang hu	56
+与敌同行	yu di tong hang	6
+御用闲人	yu yong xian ren	65
+月沉江南	yue chen jiang nan	64
+争霸	zheng ba	19
+争分夺秒	zheng fen duo miao	74
+珠光宝气	zhu guang bao qi	11
+转世惊情	zhuan shi jing qing	15
+追魂交易	zhui hun jiao yi	83
+足秤老婆八两夫	zu cheng lao po ba liang fu	90

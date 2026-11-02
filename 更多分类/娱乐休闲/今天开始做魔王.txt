@@ -1,0 +1,58 @@
+# 词库名称: 今天开始做魔王
+# 词库分类: 动漫
+# 词库描述: 第一次尝试做得不好请谅解
+# 词条样例: 涉谷有利、古音达鲁、浚达、莫鲁极夫、涉谷胜利
+# 解析词数: 51
+# 解析异常: 0
+
+白乌鸦	bai wu ya	10
+保鲁夫拉姆	bao lu fu la mu	49
+贝克	bei ke	14
+贝利耶斯	bei li ye si	12
+贝亚多丽丝	bei ya duo li si	25
+村田建	cun tian jian	44
+大史马隆	da shi ma long	8
+地之果	di zhi guo	2
+冻土之劫火	dong tu zhi jie huo	1
+恩蒂娜	en di na	17
+冯保罗特古音达鲁	feng bao luo te gu yin da lu	33
+冯比利特保鲁夫拉姆	feng bi li te bao lu fu la mu	34
+冯卡贝茹妮亚妮西娜	feng ka bei ru ni ya ni xi na	24
+冯克莱斯特卿浚达	feng ke lai si te qing jun da	31
+冯威恩科特利恩吉	feng wei en ke te li en ji	20
+风之终	feng zhi zhong	3
+芙琳	fu lin	15
+古兰茨阿达尔贝鲁特	gu lan ci a da er bei lu te	22
+古利塞拉卿盖恩休伯尔修普	gu li sai la qing gai en xiu bo er xiu pu	32
+古音达鲁	gu yin da lu	48
+杰池莉尔婕莉	jie chi li er jie li	27
+杰内乌斯	jie nei wu si	11
+禁忌之箱	jin ji zhi xiang	5
+今天开始做魔王	jin tian kai shi zuo mo wang	51
+镜之水底	jing zhi shui di	4
+浚达	jun da	45
+卡罗利亚	ka luo li ya	6
+克蕾塔	ke lei ta	37
+孔拉德	kong la de	47
+雷芬	lei fen	19
+魔笛	mo di	41
+莫鲁极夫	mo lu ji fu	42
+萨拉雷基	sa la lei ji	13
+涉谷美子	she gu mei zi	39
+涉谷胜利	she gu sheng li	38
+涉谷胜马	she gu sheng ma	40
+涉谷有利	she gu you li	50
+史蒂芬芬巴利	shi di fen fen ba li	26
+双黑大贤者	shuang hei da xian zhe	29
+苏珊娜茱丽亚	su shan na zhu li ya	23
+威拉乡孔拉德	wei la xiang kong la de	36
+乌露莉珂	wu lu li ke	18
+西斯科利夫	xi si ke li fu	21
+小史马隆	xiao shi ma long	7
+修特菲尔	xiu te fei er	35
+亚路哈德	ya lu ha de	16
+亚尼西娜	ya ni xi na	43
+伊扎拉	yi zha la	30
+尤扎克	you zha ke	46
+真魔国	zhen mo guo	9
+真王	zhen wang	28

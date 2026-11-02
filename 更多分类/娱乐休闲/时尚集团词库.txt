@@ -1,0 +1,288 @@
+# 词库名称: 时尚集团词库
+# 词库分类: 时尚品牌
+# 词库描述: 时尚集团词库
+# 词条样例: 时尚伊人、座驾、华夏地理、奥迪杂志、男士健康、秦勤
+# 解析词数: 281
+# 解析异常: 0
+
+阿迪达斯	a di da si	150
+阿尔法罗密欧	a er fa luo mi ou	111
+阿里斯顿	a li si dun	49
+阿曼尼	a man ni	185
+阿斯顿马丁	a si dun ma ding	110
+爱玛仕	ai ma shi	155
+爱慕	ai mu	145
+安利	an li	171
+安娜苏	an na su	159
+奥德臣	ao de chen	153
+奥迪	ao di	134
+奥迪杂志	ao di za zhi	275
+奥林巴斯	ao lin ba si	57
+奥索卡	ao suo ka	147
+巴宝莉	ba bao li	164
+芭比布朗	ba bi bu lang	181
+百达裴丽	bai da pei li	90
+百年龄	bai nian ling	96
+班提酒业	ban ti jiu ye	68
+宝马	bao ma	137
+保时捷	bao shi jie	102
+报喜鸟	bao xi niao	152
+宝资	bao zi	162
+北京现代途胜	bei jing xian dai tu sheng	124
+贝令妃	bei ling fei	182
+北欧风情	bei ou feng qing	34
+奔驰	ben chi	138
+本田	ben tian	122
+本田日产	ben tian ri chan	109
+碧欧泉	bi ou quan	201
+彪马	biao ma	149
+别克	bie ke	104
+宾利	bin li	115
+伯爵	bo jue	99
+博世	bo shi	48
+蔡瀛	cai ying	237
+常娟	chang juan	220
+陈碧松	chen bi song	227
+陈谊	chen yi	212
+宠爱之名	chong ai zhi ming	173
+楚朗	chu lang	21
+大范宁	da fan ning	13
+达芬奇	da fen qi	35
+戴姆勒	dai mu le	119
+道奇凯领	dao qi kai ling	125
+德红梅	de hong mei	229
+邓禄普	deng lu pu	123
+登喜路	deng xi lu	156
+迪奥	di ao	209
+蒂芙尼	di fu ni	47
+鼎佳国际	ding jia guo ji	74
+杜雷斯	du lei si	41
+发朵	fa duo	175
+法拉利	fa la li	133
+梵克雅宝	fan ke ya bao	45
+范思哲	fan si zhe	157
+菲拉格慕	fei la ge mu	161
+飞利浦	fei li pu	55
+芬迪	fen di	163
+丰田	feng tian	136
+芙莱莎	fu lai sha	33
+傅琳	fu lin	217
+富隆酒业	fu long jiu ye	84
+福特	fu te	135
+高夫	gao fu	199
+格力普	ge li pu	66
+哥伦比尼	ge lun bi ni	31
+古琦	gu qi	165
+古越龙山黄酒	gu yue long shan huang jiu	86
+海尔	hai er	54
+海蓝之谜	hai lan zhi mi	180
+汉和	han he	67
+好管家	hao guan jia	269
+郝宁	hao ning	221
+豪雅表	hao ya biao	100
+赫莲娜	he lian na	186
+花梨	hua li	6
+华伦天奴	hua lun tian nu	154
+华硕	hua shuo	56
+华夏地理	hua xia di li	277
+黄辉	huang hui	214
+汇菱	hui ling	69
+惠普	hui pu	63
+汇源果汁	hui yuan guo zhi	24
+纪梵希	ji fan xi	190
+吉列	ji lie	42
+吉普	ji pu	103
+家美乐	jia mei le	172
+佳能	jia neng	52
+佳泰兴业	jia tai xing ye	71
+蒋雷	jiang lei	250
+娇兰	jiao lan	198
+娇韵诗	jiao yun shi	189
+捷豹	jie bao	101
+捷成洋酒	jie cheng yang jiu	76
+杰卡斯葡萄酒	jie ka si pu tao jiu	81
+杰尼亚	jie ni ya	140
+杰士邦	jie shi bang	40
+金利来	jin li lai	144
+精工	jing gong	97
+劲旅	jing lv	3
+骏德酒业	jun de jiu ye	72
+卡地亚	ka di ya	46
+卡尔文克莱恩	ka er wen ke lai en	158
+凯迪拉克	kai di la ke	139
+科宝博洛尼	ke bao bo luo ni	29
+克莱斯勒	ke lai si le	132
+科勒	ke le	28
+莱珀妮	lai po ni	183
+蓝博基尼	lan bo ji ni	114
+兰蔻	lan kou	206
+兰芝	lan zhi	191
+浪琴	lang qin	92
+劳斯莱斯	lao si lai si	116
+雷达	lei da	94
+雷克萨斯	lei ke sa si	108
+李崇华	li chong hua	230
+理肤泉	li fu quan	188
+李军	li jun	243
+李维斯	li wei si	142
+李晓娟	li xiao juan	259
+李永适	li yong shi	255
+联想	lian xiang	53
+梁朝辉	liang chao hui	246
+廖敏	liao min	233
+林明谦	lin ming qian	228
+刘江	liu jiang	236
+刘蓉	liu rong	242
+刘勇超	liu yong chao	256
+刘阅微	liu yue wei	261
+路虎	lu hu	127
+露华浓	lu hua nong	194
+路璐	lu lu	248
+路易威登	lu yi wei deng	168
+罗博报告	luo bo bao gao	267
+马爹利	ma die li	89
+马艳丽	ma yan li	254
+迈巴赫	mai ba he	118
+美宝莲	mei bao lian	195
+美标	mei biao	27
+美国星座	mei guo xing zuo	65
+美克美家	mei ke mei jia	37
+玫琳凯	mei lin kai	202
+梅赛德斯	mei sai de si	120
+美食与美酒	mei shi yu mei jiu	276
+美夏葡萄酒	mei xia pu tao jiu	80
+梦特娇	meng te jiao	151
+摩托罗拉	mo tuo luo la	64
+耐克	nai ke	148
+男人装	nan ren zhuang	268
+男士健康	nan shi jian kang	271
+尼康	ni kang	58
+尼太格皮草	ni tai ge pi cao	141
+妮维雅	ni wei ya	192
+诺基亚	nuo ji ya	51
+欧宝	ou bao	117
+讴歌	ou ge	107
+欧莱雅	ou lai ya	203
+欧米茄	ou mi jia	93
+欧珀莱	ou po lai	197
+欧舒丹	ou shu dan	170
+派乐酒业	pai le jiu ye	75
+潘箭	pan jian	253
+潘婷	pan ting	174
+彭澎	peng peng	210
+苹果	ping guo	62
+普拉达	pu la da	167
+葡萄酒	pu tao jiu	82
+七彩小鱼	qi cai xiao yu	9
+齐唯	qi wei	2
+倩碧	qian bi	204
+乾祥	qian xiang	20
+乾祥服饰	qian xiang fu shi	19
+乾祥服饰旗舰店	qian xiang fu shi qi jian dian	18
+强生	qiang sheng	193
+壳牌	qiao pai	121
+乔治阿玛尼	qiao zhi a ma ni	166
+乔治百龄坛	qiao zhi bai ling tan	87
+秦勤	qin qin	264
+雀巢	que chao	23
+人头马	ren tou ma	88
+人头马干邑	ren tou ma gan yi	79
+三星	san xing	59
+神露酒业	shen lu jiu ye	70
+圣罗兰	sheng luo lan	160
+施华洛世奇	shi hua luo shi qi	44
+石静柯	shi jing ke	244
+时尚芭莎	shi shang ba sha	274
+时尚家居	shi shang jia ju	273
+时尚健康	shi shang jian kang	272
+时尚旅游	shi shang lv you	270
+时尚时间	shi shang shi jian	279
+时尚先生	shi shang xian sheng	280
+时尚伊人	shi shang yi ren	281
+瘦马	shou ma	226
+斯巴鲁森林人	si ba lu sen lin ren	126
+丝芙兰	si fu lan	169
+思魅欧泊莱	si mei ou bo lai	177
+斯沃琪	si wo qi	91
+苏芒	su mang	223
+孙福强	sun fu qiang	252
+孙雅君	sun ya jun	231
+索尼	suo ni	61
+索尼爱立信	suo ni ai li xin	60
+索亚特	suo ya te	112
+泰诺健	tai nuo jian	26
+唐正一	tang zheng yi	245
+桃乐丝	tao le si	77
+天梭	tian suo	95
+通用	tong yong	106
+万宝龙	wan bao long	143
+王锋	wang feng	257
+王海波	wang hai bo	234
+王抒今	wang shu jin	222
+王晓枫	wang xiao feng	225
+汪洋	wang yang	258
+王媛	wang yuan	215
+王月	wang yue	239
+威娜	wei na	176
+薇姿	wei zi	200
+文洁	wen jie	219
+沃尔沃	wo er wo	131
+五彩石	wu cai shi	7
+吴泓	wu hong	266
+西门子	xi men zi	50
+席梦思	xi meng si	32
+希思黎	xi si li	178
+西亚特	xi ya te	113
+暇步士	xia bu shi	146
+夏图	xia tu	30
+香奈儿	xiang nai er	207
+萧邦	xiao bang	98
+小狗儿	xiao gou er	12
+小黄鱼	xiao huang yu	10
+小鱼儿	xiao yu er	11
+写意空间	xie yi kong jian	36
+新潮电子酒窖	xin chao dian zi jiu jiao	85
+徐聪	xu cong	216
+徐广宇	xu guang yu	251
+徐洁民	xu jie min	247
+徐巍	xu wei	262
+轩尼诗	xuan ni shi	78
+雪佛兰	xue fo lan	105
+雪花啤酒	xue hua pi jiu	22
+薛嵛	xue yu	240
+寻范	xun fan	5
+雅诗兰黛	ya shi lan dai	208
+殷红	yan hong	213
+炎焱妖	yan yan yao	17
+炎焱妖服饰	yan yan yao fu shi	16
+炎焱妖服饰旗舰店	yan yan yao fu shi qi jian dian	15
+炎焱妖旗舰店	yan yan yao qi jian dian	14
+宜家	yi jia	39
+伊利	yi li	25
+伊丽莎白雅顿	yi li sha bai ya dun	179
+依诺维绅	yi nuo wei shen	38
+一汽大众	yi qi da zhong	129
+一汽丰田	yi qi feng tian	128
+逸鼠顿	yi shu dun	1
+殷智贤	yin zhi xian	235
+英菲尼迪	ying fei ni di	130
+英翔宇	ying xiang yu	224
+由东往西	you dong wang xi	73
+雨花石	yu hua shi	8
+余辉	yu hui	232
+玉兰油	yu lan you	196
+羽西	yu xi	184
+张琳	zhang lin	263
+张米	zhang mi	218
+张念军	zhang nian jun	211
+张晓冬	zhang xiao dong	260
+张媛	zhang yuan	238
+张稚玉	zhang zhi yu	241
+植村秀	zhi cun xiu	187
+钟宁	zhong ning	249
+中堂	zhong tang	4
+中意葡萄酒展	zhong yi pu tao jiu zhan	83
+周大福	zhou da fu	43
+朱航	zhu hang	265
+资生堂	zi sheng tang	205
+座驾	zuo jia	278

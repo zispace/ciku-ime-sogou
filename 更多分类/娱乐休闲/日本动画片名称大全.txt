@@ -1,0 +1,102 @@
+# 词库名称: 日本动画片名称大全
+# 词库分类: 动漫
+# 词库描述: 我辛辛苦苦总结出来的，本词库摘自《动漫大百科》海外动画1.
+# 词条样例: 沉默的未知、安寿与厨房王丸、摇滚新乐团、黑血兄弟、黑猫
+# 解析词数: 95
+# 解析异常: 0
+
+阿倍魔法桥商品店	a bei mo fa qiao shang pin dian	86
+阿尔卑斯少女海蒂	a er bei si shao nv hai di	88
+啊吗咪草莓蛋	a ma mi cao mei dan	87
+阿兹漫画大王	a zi man hua da wang	92
+安寿与厨房王丸	an shou yu chu fang wang wan	85
+暗夜第六感	an ye di liu gan	83
+暗与帽子与书之旅人	an yu mao zi yu shu zhi lv ren	81
+暗之末裔	an zhi mo yi	82
+巴得利奥西游记	ba de li ao xi you ji	72
+霸王大系龙骑士	ba wang da xi long qi shi	71
+百变之星	bai bian zhi xing	68
+白色猎人	bai se lie ren	70
+白蛇传	bai she zhuan	69
+拜托老师	bai tuo lao shi	64
+拜托双子星	bai tuo shuang zi xing	63
+宝岛	bao dao	62
+爆裂天使	bao lie tian shi	61
+备长炭	bei chang tan	59
+北斗神拳	bei dou shen quan	60
+笨笨森林日志	ben ben sen lin ri zhi	58
+碧奇魂	bi qi hun	56
+玻璃假面	bo li jia mian	55
+玻璃舰队	bo li jian dui	53
+不可思议之海的娜迪亚	bu ke si yi zhi hai de na di ya	52
+彩云国物语	cai yun guo wu yu	42
+苍穹的巨龙	cang qiong de ju long	40
+苍穹之法夫纳	cang qiong zhi fa fu na	41
+苍之传说	cang zhi chuan shuo	38
+苍之流星	cang zhi liu xing	37
+草莓棉花糖	cao mei mian hua tang	36
+侧耳倾听	ce er qing ting	35
+超时空要塞	chao shi kong yao sai	33
+沉默的未知	chen mo de wei zhi	91
+成惠的世界	cheng hui de shi jie	32
+橙露	cheng lu	30
+城市猎人	cheng shi lie ren	31
+铳梦	chong meng	27
+虫师	chong shi	29
+宠物小精灵	chong wu xiao jing ling	28
+穿长靴的猫	chuan chang xue de mao	26
+传说巨神伊汀	chuan shuo ju shen yi ting	24
+穿越时空的少女	chuan yue shi kong de shao nv	25
+创圣之阿克艾利欧	chuang sheng zhi a ke ai li ou	22
+创圣之大天使	chuang sheng zhi da tian shi	23
+纯情房东俏房客	chun qing fang dong qiao fang ke	21
+聪明的一休	cong ming de yi xiu	20
+大都会	da du hui	15
+逮捕令	dai bu ling	14
+倒凶十将传	dao xiong shi jiang chuan	12
+地海传奇	di hai chuan qi	11
+地球少女阿周娜	di qiu shao nv a zhou na	7
+地球少女亚尔琼娜	di qiu shao nv ya er qiong na	8
+地球守护灵	di qiu shou hu ling	6
+地狱老师	di yu lao shi	3
+地狱少女	di yu shao nv	4
+地狱先生奴米	di yu xian sheng nu mi	1
+地狱先生神眉	di yu xian sheng shen mei	2
+电脑都市	dian nao du shi	43
+吊车尾动物	diao che wei dong wu	57
+恶男杰特	e nan jie te	48
+反叛的鲁鲁修	fan pan de lu lu xiu	50
+风云足球	feng yun zu qiu	39
+盖德战记	gai de zhan ji	10
+钢铁神兵	gang tie shen bing	73
+格雷少年	ge lei shao nian	17
+黑猫	hei mao	77
+黑血兄弟	hei xue xiong di	78
+皇家双妹唛	huang jia shuang mei ma	13
+机动刑事	ji dong xing shi	44
+卡莱多之星	ka lai duo zhi xing	66
+雷霆守护者	lei ting shou hu zhe	9
+灵魂力量	ling hun li liang	74
+梦幻街少女	meng huan jie shao nv	34
+女装骑士	nv zhuang qi shi	51
+苹果核战记	ping guo he zhan ji	94
+千面女郎	qian mian nv lang	54
+青春草莓蛋	qing chun cao mei dan	84
+驱魔少年	qu mo shao nian	18
+赏金猎人	shang jin lie ren	49
+守护我们的地球	shou hu wo men de di qiu	5
+水星领航员	shui xing ling hang yuan	93
+死神	si shen	76
+死亡笔记	si wang bi ji	19
+天国之门	tian guo zhi men	46
+天空序曲	tian kong xu qu	95
+天使怪盗	tian shi guai dao	16
+甜心战士	tian xin zhan shi	45
+万花筒之星	wan hua tong zhi xing	67
+新人类那米亚	xin ren lei na mi ya	79
+星梦美少女	xing meng mei shao nv	65
+血战	xue zhan	75
+摇滚新乐团	yao gun xin yue tuan	80
+银色的水生	yin se de shui sheng	90
+银色的苏摩神	yin se de su mo shen	89
+宇宙牛仔	yu zhou niu zai	47

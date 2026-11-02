@@ -1,0 +1,138 @@
+# 词库名称: 百家讲坛
+# 词库分类: 电影电视
+# 词库描述: 百家讲坛系列名
+# 词条样例: 清十二帝疑案、我读经典之我读先秦诸子、于丹庄子心得、汉代风云人物项羽吕后、王立群读史记、刘邦
+# 解析词数: 131
+# 解析异常: 0
+
+班墨传奇	ban mo chuan qi	103
+鲍鹏山新说水浒	bao peng shan xin shuo shui hu	31
+变色手录制中	bian se shou lu zhi zhong	80
+长恨歌	chang hen ge	95
+慈禧	ci xi	82
+大明第一谋臣刘伯温	da ming di yi mou chen liu bo wen	71
+大明嘉靖往事	da ming jia jing wang shi	5
+大明名臣	da ming ming chen	20
+大隋王朝	da sui wang chao	94
+大太监李连英	da tai jian li lian ying	110
+道光与鸦片战争	dao guang yu ya pian zhan zheng	46
+点燃心灵的烛光	dian ran xin ling de zhu guang	81
+东汉开国	dong han kai guo	4
+二战人物	er zhan ren wu	69
+范蠡	fan li	77
+非常抉择	fei chang jue ze	51
+风雨张居正	feng yu zhang ju zheng	19
+个个击破	ge ge ji po	50
+汉代风云人物	han dai feng yun ren wu	125
+汉代风云人物项羽吕后	han dai feng yun ren wu xiang yu lv hou	118
+汉代国策风云	han dai guo ce feng yun	48
+汉武帝	han wu di	116
+红旗渠的故事	hong qi qu de gu shi	47
+湖光魅影	hu guang mei ying	53
+胡雪岩的启示	hu xue yan de qi shi	33
+换肾风波	huan shen feng bo	7
+回首开国大典	hui shou kai guo da dian	25
+解读弟子规	jie du di zi gui	101
+解读三字经	jie du san zi jing	106
+解放战争	jie fang zhan zheng	24
+揭秘飞天神箭	jie mi fei tian shen jian	40
+揭秘食人蚁	jie mi shi ren yi	13
+揭秘祖传蛇药	jie mi zu chuan she yao	22
+金戈铁马辛弃疾	jin ge tie ma xin qi ji	26
+金正昆谈现代礼仪	jin zheng kun tan xian dai li yi	100
+救时宰相于谦	jiu shi zai xiang yu qian	16
+抗日名将杨靖宇	kang ri ming jiang yang jing yu	98
+抗倭英雄戚继光	kang wo ying xiong qi ji guang	18
+康熙大帝	kang xi da di	128
+恐龙公墓	kong long gong mu	21
+孔庆东看武侠小说	kong qing dong kan wu xia xiao shuo	66
+孔子是怎样炼成的	kong zi shi zen yang lian cheng de	30
+孔子眼中的仁义礼孝	kong zi yan zhong de ren yi li xiao	49
+苦命皇帝咸丰	ku ming huang di xian feng	44
+老子与百姓生活	lao zi yu bai xing sheng huo	59
+李清照	li qing zhao	90
+李斯	li si	78
+李煜	li yu	27
+梨子的营养	li zi de ying yang	87
+两宋风云	liang song feng yun	29
+刘邦	liu bang	114
+刘心武揭秘红楼梦	liu xin wu jie mi hong lou meng	67
+陆游的故事	lu you de gu shi	61
+吕不韦	lv bu wei	79
+马瑞芳说聊斋	ma rui fang shuo liao zhai	58
+毛孩之谜	mao hai zhi mi	38
+美味毒药	mei wei du yao	39
+明十七帝疑案	ming shi qi di yi an	74
+明亡清兴六十年	ming wang qing xing liu shi nian	129
+末代皇帝	mo dai huang di	43
+千古中医故事之扁鹊	qian gu zhong yi gu shi zhi bian que	75
+千古中医故事之华佗	qian gu zhong yi gu shi zhi hua tuo	111
+千古中医故事之李时珍	qian gu zhong yi gu shi zhi li shi zhen	104
+千古中医故事之孙思邈	qian gu zhong yi gu shi zhi sun si miao	108
+千年头骨之谜	qian nian tou gu zhi mi	10
+秦始皇	qin shi huang	115
+清官海瑞	qing guan hai rui	17
+情暖生命	qing nuan sheng ming	54
+清十二帝疑案	qing shi er di yi an	130
+肉石秘闻	rou shi mi wen	2
+塞北三朝	sai bei san zhao	28
+神秘的蚂蚁山	shen mi de ma yi shan	6
+史前疑案	shi qian yi an	1
+双面人	shuang mian ren	56
+苏轼	su shi	91
+太平公主	tai ping gong zhu	96
+太岁疑云	tai sui yi yun	23
+唐伯虎	tang bo hu	62
+唐高宗真相	tang gao zong zhen xiang	84
+唐诗的故事李白杜甫	tang shi de gu shi li bai du fu	92
+唐宋八大家	tang song ba da jia	88
+天价瓷片	tian jia ci pian	8
+天降残片	tian jiang can pian	42
+天使爱美丽	tian shi ai mei li	55
+王立群读史记	wang li qun du shi ji	117
+王树增解读淮海战役	wang shu zeng jie du huai hai zhan yi	131
+为地球把脉	wei di qiu ba mai	11
+文化大革命	wen hua da ge ming	9
+文景之治	wen jing zhi zhi	113
+我的老师季羡林	wo de lao shi ji xian lin	102
+我读经典之独特的启蒙	wo du jing dian zhi du te de qi meng	105
+我读经典之感悟孔孟	wo du jing dian zhi gan wu kong meng	109
+我读经典之解析韩非子	wo du jing dian zhi jie xi han fei zi	76
+我读经典之君子与小人	wo du jing dian zhi jun zi yu xiao ren	83
+我读经典之论语的魅力	wo du jing dian zhi lun yu de mei li	64
+我读经典之毛佩琦七解中庸	wo du jing dian zhi mao pei qi qi jie zhong yong	72
+我读经典之明经读史感悟人生	wo du jing dian zhi ming jing du shi gan wu ren sheng	127
+我读经典之强势由人	wo du jing dian zhi qiang shi you ren	112
+我读经典之我读先秦诸子	wo du jing dian zhi wo du xian qin zhu zi	123
+我读经典之无形中的指引	wo du jing dian zhi wu xing zhong de zhi yin	60
+我读经典之有用与无用	wo du jing dian zhi you yong yu wu yong	68
+我读经典之在成长中感悟	wo du jing dian zhi zai cheng zhang zhong gan wu	119
+我读经典之庄子的人生境界	wo du jing dian zhi zhuang zi de ren sheng jing jie	89
+武则天	wu ze tian	97
+西学东渐	xi xue dong jian	70
+先秦诸子百家争鸣	xian qin zhu zi bai jia zheng ming	124
+小科的心事	xiao ke de xin shi	57
+新解三十六计	xin jie san shi liu ji	93
+心瘾难除	xin yin nan chu	37
+玄武门之变	xuan wu men zhi bian	86
+玄奘西游记	xuan zang xi you ji	107
+寻找水蛛	xun zhao shui zhu	12
+杨子荣	yang zi rong	99
+易经的奥秘	yi jing de ao mi	32
+易中天品三国	yi zhong tian pin san guo	126
+楹联的故事	ying lian de gu shi	63
+喻大华评说嘉庆王朝	yu da hua ping shuo jia qing wang chao	45
+于丹论语感悟	yu dan lun yu gan wu	120
+于丹论语心得	yu dan lun yu xin de	122
+于丹庄子心得	yu dan zhuang zi xin de	121
+与鲸共舞	yu jing gong wu	14
+曾国藩家书	zeng guo fan jia shu	15
+贞观之治	zhen guan zhi zhi	85
+珍珠产崽之迷	zhen zhu chan zai zhi mi	52
+郑和下西洋六百年祭	zheng he xia xi yang liu bai nian ji	73
+中国神舟七号	zhong guo shen zhou qi hao	41
+中国四大爱情传奇	zhong guo si da ai qing chuan qi	36
+周岭解密曹雪芹	zhou ling jie mi cao xue qin	35
+追踪无明火	zhui zong wu ming huo	3
+走近鲁迅	zou jin lu xun	65
+奏折的秘密	zou zhe de mi mi	34

@@ -1,0 +1,209 @@
+# 词库名称: lovelive！ school idol project
+# 词库分类: 新番
+# 词库描述: 我们是loveliver！
+# 词条样例: 高坂穗乃果、穗乃果、果果、火龙果、小鸟的点心、园田海未
+# 解析词数: 202
+# 解析异常: 0
+
+爱爱	ai ai	36
+爱保会	ai bao hui	37
+爱喵	ai miao	32
+爱如阳光	ai ru yang guang	101
+爱上你万岁	ai shang ni wan sui	107
+保底	bao di	82
+爆肝	bao gan	87
+宝物	bao wu	99
+被天使群殴	bei tian shi qun ou	21
+笨蛋千歌	ben dan qian ge	67
+玻璃花园	bo li hua yuan	95
+不夜城之舞	bu ye cheng zhi wu	104
+彩彩	cai cai	186
+打歌	da ge	88
+大叔喵	da shu miao	31
+单抽	dan chou	85
+单抽大法	dan chou da fa	84
+徳井青空	de jing qing kong	139
+德君	de jun	138
+等级	deng ji	73
+地元爱	di yuan ai	4
+东条希	dong tiao xi	154
+渡边咻斯顿	du bian xiu si dun	39
+渡边曜	du bian yao	61
+二年级	er nian ji	134
+二年生	er nian sheng	69
+二年组	er nian zu	133
+饭田里穗	fan tian li sui	169
+废校	fei xiao	129
+非洲人	fei zhou ren	91
+逢田梨香子	feng tian li xiang zi	48
+逢田文明	feng tian wen ming	47
+肝活动	gan huo dong	86
+肛吧露比	gang ba lu bi	52
+告白日和	gao bai ri he	96
+高坂穗乃果	gao ban sui nai guo	202
+高槻加奈子	gao gui jia nai zi	35
+高海千歌	gao hai qian ge	121
+狗粮	gou liang	79
+孤独地狱	gu du di yu	13
+孤独天堂	gu du tian tang	12
+果厨	guo chu	196
+果果	guo guo	200
+果皇	guo huang	199
+国立音乃木阪学院	guo li yin nai mu ban xue yuan	125
+国木田花丸	guo mu tian hua wan	117
+果南	guo nan	62
+海厨	hai chu	180
+海哥哥	hai ge ge	181
+海未	hai wei	183
+海爷	hai ye	182
+黑泽黛雅	hei ze dai ya	51
+黑泽姐妹	hei ze jie mei	53
+黑泽露比	hei ze lu bi	54
+花厨	hua chu	163
+花阳	hua yang	166
+花阳亲	hua yang qin	164
+花阳阳	hua yang yang	165
+欢乐保底小火车	huan le bao di xiao huo che	7
+绘厨	hui chu	157
+绘里	hui li	159
+辉夜城之舞	hui ye cheng zhi wu	103
+会长	hui zhang	158
+火龙果	huo long guo	198
+姬厨	ji chu	173
+机关枪	ji guan qiang	8
+机票	ji piao	3
+鸡胗	ji zhen	175
+降幡爱	jiang fan ai	30
+降幡职人	jiang fan zhi ren	29
+教徒	jiao tu	112
+饺子花园	jiao zi hua yuan	18
+津岛善子	jin dao shan zi	118
+津岛夜羽	jin dao ye yu	57
+久保百合花	jiu bao bai he hua	162
+九人	jiu ren	128
+九人厨	jiu ren chu	127
+鞠莉	ju li	55
+觉醒	jue xing	77
+可爱妮可的女子之道	ke ai ni ke de nv zi zhi dao	92
+恐龙	kong long	194
+空丸	kong wan	71
+空丸跳心	kong wan tiao xin	2
+李狗酱	li gou jiang	64
+梨子	li zi	65
+恋爱的按钮	lian ai de an niu	109
+恋爱的纽扣	lian ai de niu kou	110
+练习	lian xi	80
+凛厨	lin chu	170
+凛凛凛	lin lin lin	14
+凛喵	lin miao	171
+铃木爱喵	ling mu ai miao	33
+铃木爱奈	ling mu ai nai	34
+龙抓手	long zhua shou	151
+满怀爱意接近你	man huai ai yi jie jin ni	108
+每日精选	mei ri jing xuan	75
+梦门	meng men	10
+梦梦梦	meng meng meng	25
+梦想之门	meng xiang zhi men	11
+南哥	nan ge	63
+南酱	nan jiang	155
+南琴梨	nan qin li	192
+楠田亚衣奈	nan tian ya yi nai	148
+南条爱乃	nan tiao ai nai	156
+南小鸟	nan xiao niao	193
+内田彩	nei tian cai	187
+妮厨	ni chu	140
+妮可	ni ke	145
+妮可妮	ni ke ni	143
+妮可妮可妮	ni ke ni ke ni	142
+你怎么可能会有女朋友	ni zen me ke neng hui you nv peng you	168
+鸟厨	niao chu	189
+殴打天使	ou da tian shi	20
+偶像研究部	ou xiang yan jiu bu	130
+欧洲人	ou zhou ren	90
+仆光	pu guang	16
+浦之星女子学院	pu zhi xing nv zi xue yuan	115
+绮罗翼	qi luo yi	124
+齐藤朱夏	qi teng zhu xia	41
+千歌	qian ge	66
+亲爱的	qin ai de	5
+琴梨	qin li	190
+琴梨厨	qin li chu	188
+酋长	qiu zhang	89
+日替	ri ti	22
+日替曲	ri ti qu	76
+日天歌	ri tian ge	15
+日香	ri xiang	144
+如今的我们	ru jin de wo men	106
+三梦	san meng	26
+三年级	san nian ji	132
+三年生	san nian sheng	68
+三年组	san nian zu	131
+三森铃子	san sen ling zi	179
+森森森	sen sen sen	178
+纱人	sha ren	42
+神教	shen jiao	113
+实现吧我们的梦想	shi xian ba wo men de meng xiang	114
+十一连	shi yi lian	83
+矢泽妮可	shi ze ni ke	147
+矢泽日香	shi ze ri xiang	146
+谁来救救我	shui lai jiu jiu wo	161
+水团	shui tuan	72
+丝娃娃	si wa wa	44
+松浦果南	song pu guo nan	119
+碎奶果	sui nai guo	197
+穗乃果	sui nai guo	201
+特训	te xun	78
+跳山羊	tiao shan yang	1
+跳绳	tiao sheng	93
+统堂英玲奈	tong tang ying ling nai	123
+丸子	wan zi	56
+未来的某一天	wei lai de mou yi tian	102
+未来门票	wei lai men piao	6
+微热机关枪	wei re ji guan qiang	9
+微笑小香香	wei xiao xiao xiang xiang	141
+无梦之梦不是梦	wu meng zhi meng bu shi meng	94
+希厨	xi chu	149
+希酱	xi jiang	152
+希魔王	xi mo wang	150
+西木野真姬	xi mu ye zhen ji	177
+小宫有纱	xiao gong you sha	43
+小林爱香	xiao lin ai xiang	38
+小鸟	xiao niao	191
+小鸟的点心	xiao niao de dian xin	185
+小泉花阳	xiao quan hua yang	167
+小希	xiao xi	153
+小原鞠莉	xiao yuan ju li	116
+校园偶像	xiao yuan ou xiang	137
+小真姬	xiao zhen ji	174
+硝子花园	xiao zi hua yuan	17
+笑姿女子道	xiao zi nv zi dao	19
+新田惠海	xin tian hui hai	195
+杏病	xing bing	49
+星空凛	xing kong lin	172
+咻咔咻	xiu ka xiu	40
+绚濑绘里	xuan lai hui li	160
+学生会	xue sheng hui	126
+演唱会	yan chang hui	74
+曜酱	yao jiang	60
+曜曜	yao yao	59
+夜羽	ye yu	58
+伊波杏树	yi bo xing shu	50
+一年级	yi nian ji	136
+一年生	yi nian sheng	70
+一年组	yi nian zu	135
+乙女式恋爱塾	yi nv shi lian ai shu	97
+一生一念	yi sheng yi nian	28
+一心一教	yi xin yi jiao	111
+银莲花	yin lian hua	23
+银莲花之心	yin lian hua zhi xin	24
+樱內梨子	ying nei li zi	120
+优木杏树	you mu xing shu	122
+园田海未	yuan tian hai wei	184
+招募	zhao mu	81
+这就是我们的奇迹	zhe jiu shi wo men de qi ji	98
+真姬	zhen ji	176
+终将听到青春的声音	zhong jiang ting dao qing chun de sheng yin	105
+重要宝物	zhong yao bao wu	100
+诹访奈奈香	zou fang nai nai xiang	46
+诹访七香	zou fang qi xiang	45
+钻石公主的忧郁	zuan shi gong zhu de you yu	27

@@ -1,0 +1,70 @@
+# 词库名称: 秦时明月
+# 词库分类: 动漫
+# 词库描述: 秦时明月爱好者专用词库~~~~~~
+# 词条样例: 白凤、班老头、伏念、高渐离、公输仇
+# 解析词数: 63
+# 解析异常: 0
+
+百步飞剑	bai bu fei jian	63
+白凤	bai feng	62
+白凤凰	bai feng huang	61
+班老头	ban lao tou	60
+苍狼王	cang lang wang	59
+赤炼	chi lian	58
+大结局	da jie ju	56
+大铁锤	da tie chui	57
+盗跖	dao zhi	55
+端木蓉	duan mu rong	54
+范增	fan zeng	53
+非攻	fei gong	51
+风萧萧兮易水寒	feng xiao xiao xi yi shui han	52
+伏念	fu nian	50
+盖聂	gai nie	47
+高渐离	gao jian li	49
+高月	gao yue	48
+公输仇	gong shu chou	46
+黑麒麟	hei qi lin	45
+黑煞风	hei sha feng	44
+机关无双	ji guan wu shuang	43
+荆轲	jing ke	36
+荆轲外传	jing ke wai zhuan	35
+荆天明	jing tian ming	42
+丽姬	li ji	41
+李斯	li si	40
+蟒鞭林	mang bian lin	39
+墨家禁地	mo jia jin di	38
+墨家巨子	mo jia ju zi	37
+霹雳火	pi li huo	34
+秦始皇	qin shi huang	33
+秦时明月	qin shi ming yue	32
+仁者无敌	ren zhe wu di	31
+鲨齿	sha chi	30
+双锤山	shuang chui shan	28
+水寒	shui han	27
+太阿	tai a	21
+太子丹	tai zi dan	26
+田光	tian guang	25
+天问	tian wen	24
+万里长城	wan li chang cheng	23
+亡秦必楚	wang qin bi chu	22
+卫庄	wei zhuang	20
+无双鬼	wu shuang gui	18
+无相	wu xiang	19
+无相剑术	wu xiang jian shu	17
+项梁	xiang liang	16
+项少羽	xiang shao yu	29
+徐夫子	xu fu zi	15
+徐母	xu mu	14
+序章	xu zhang	1
+雪霁	xue ji	13
+雪女	xue nv	12
+夜尽天明	ye jin tian ming	11
+一剑断喉	yi jian duan hou	10
+隐蝠	yin fu	9
+阴阳家	yin yang jia	8
+嬴政	ying zheng	7
+虞姬	yu ji	6
+渊虹	yuan hong	5
+怨血鲨齿	yuan xue sha chi	4
+月神	yue shen	3
+诸子百家	zhu zi bai jia	2

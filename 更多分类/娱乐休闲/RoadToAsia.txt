@@ -1,0 +1,65 @@
+# 词库名称: Road To Asia
+# 词库分类: 明星
+# 词库描述: rta
+# 词条样例: 刘俊麟、浩子、小浩、浩仔、浩宝宝、小肥
+# 解析词数: 58
+# 解析异常: 0
+
+冰冰	bing bing	17
+冰哥	bing ge	18
+川普宝宝	chuan pu bao bao	25
+大硬币	da ying bi	45
+呆子	dai zi	11
+二师兄	er shi xiong	3
+二水	er shui	7
+乖宝宝	guai bao bao	37
+浩宝宝	hao bao bao	42
+浩哥	hao ge	43
+浩浩	hao hao	41
+浩仔	hao zai	44
+浩纸	hao zhi	46
+浩子	hao zi	48
+何熠飞	he yi fei	54
+贱贱的花美男	jian jian de hua mei nan	10
+俊麟	jun lin	27
+俊麟儿	jun lin er	22
+俊爷	jun ye	23
+老大	lao da	38
+李鹤	li he	53
+麟儿	lin er	21
+麟爷	lin ye	20
+六大只	liu da zhi	1
+刘火药	liu huo yao	24
+刘俊麟	liu jun lin	55
+刘老盐	liu lao yan	19
+前嶋佑赞	qian dao you zan	52
+前田紘利	qian tian hong li	51
+邱日勇	qiu ri yong	50
+帅冰	shuai bing	13
+素颜王子	su yan wang zi	8
+五小只	wu xiao zhi	2
+小肥	xiao fei	40
+小浩	xiao hao	47
+小浩子	xiao hao zi	36
+小盐	xiao yan	28
+小溢	xiao yi	35
+小猪猪	xiao zhu zhu	6
+小左	xiao zuo	33
+徐浩	xu hao	58
+徐小浩殿下	xu xiao hao dian xia	39
+幺儿	yao er	26
+溢宝	yi bao	34
+元冰	yuan bing	15
+元冰王子	yuan bing wang zi	12
+张晓枫	zhang xiao feng	49
+朱二贱	zhu er jian	9
+朱水	zhu shui	5
+猪头冰	zhu tou bing	16
+朱元冰	zhu yuan bing	57
+珠圆玉润饼	zhu yuan yu run bing	4
+朱朱	zhu zhu	14
+左宝儿	zuo bao er	30
+左二	zuo er	29
+左少	zuo shao	32
+左小溢	zuo xiao yi	31
+左溢	zuo yi	56

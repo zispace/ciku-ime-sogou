@@ -1,0 +1,176 @@
+# 词库名称: ACG宅腐常用语
+# 词库分类: 动漫
+# 词库描述: ACG宅腐常用语，不定期不完中......Orz
+# 词条样例: 腐女、恶俗、强攻强受、萝卜体、映像特典
+# 解析词数: 169
+# 解析异常: 0
+
+傲娇	ao jiao	17
+百合	bai he	14
+本命	ben ming	124
+崩坏	beng huai	103
+必杀死	bi sha si	75
+表纸	biao zhi	144
+病气	bing qi	63
+冰山冷面受	bing shan leng mian shou	68
+不可逆	bu ke ni	98
+柴废	chai fei	28
+初回特典	chu hui te dian	154
+触手	chu shou	6
+雌雄同体	ci xiong tong ti	37
+大爱	da ai	56
+大好	da hao	55
+大叔受	da shu shou	50
+大叔音	da shu yin	26
+大小姐	da xiao jie	106
+耽美	dan mei	43
+登场	deng chang	150
+动画总监	dong hua zong jian	142
+恶搞	e gao	166
+恶俗	e su	165
+放送	fang song	30
+分镜表	fen jing biao	135
+腹黑	fu hei	74
+腹黑攻	fu hei gong	73
+腹黑控	fu hei kong	10
+腹黑受	fu hei shou	72
+腐能量	fu neng liang	44
+腐女	fu nv	168
+腐女子	fu nv zi	167
+浮气	fu qi	48
+攻君	gong jun	71
+工口	gong kou	92
+攻略	gong lue	27
+公式站	gong shi zhan	31
+攻受逆转	gong shou ni zhuan	39
+故事设定	gu shi she ding	139
+刮网刀	gua wang dao	141
+怪蜀黍	guai shu shu	89
+怪叔叔	guai shu shu	91
+鬼畜	gui chu	9
+鬼畜攻	gui chu gong	36
+互攻	hu gong	33
+画集	hua ji	119
+激萌	ji meng	125
+机械设定	ji xie she ding	134
+家饭	jia fan	57
+家里蹲	jia li dun	93
+娇蛮	jiao man	114
+娇蛮娘	jiao man niang	113
+剧场版	ju chang ban	101
+剧场版动画	ju chang ban dong hua	146
+巨乳控	ju ru kong	81
+口胡	kou hu	78
+蕾丝控	lei si kong	11
+恋声癖	lian sheng pi	58
+猎奇	lie qi	7
+萝卜控	luo bo kong	157
+萝卜体	luo bo ti	159
+萝莉	luo li	117
+萝莉控	luo li kong	158
+萝莉音	luo li yin	24
+裸飘	luo piao	86
+萝太	luo tai	1
+猫耳控	mao er kong	82
+美攻强受	mei gong qiang shou	2
+妹控	mei kong	21
+美人攻	mei ren gong	52
+萌娘	meng niang	96
+萌神	meng shen	46
+面瘫	mian tan	102
+脑残	nao can	97
+逆生长	ni sheng zhang	38
+逆转	ni zhuan	99
+年下攻	nian xia gong	161
+扭蛋	niu dan	120
+女仆装	nv pu zhuang	94
+女王受	nv wang shou	35
+女王样	nv wang yang	5
+女王诱受	nv wang you shou	62
+贫乳	pin ru	85
+平胸	ping xiong	84
+强攻强受	qiang gong qiang shou	163
+强攻弱受	qiang gong ruo shou	164
+青年音	qing nian yin	25
+秋叶原	qiu ye yuan	129
+趣味	qu wei	54
+热血少年攻	re xue shao nian gong	67
+人偶	ren ou	121
+人气	ren qi	149
+人设	ren she	123
+人物设定	ren wu she ding	140
+容姿端正	rong zi duan zheng	34
+瑞穗	rui sui	16
+弱攻强受	ruo gong qiang shou	162
+弱气	ruo qi	64
+赛璐璐片	sai lu lu pian	133
+色指定	se zhi ding	137
+少女养成	shao nv yang cheng	104
+设定资料集	she ding zi liao ji	148
+神隐	shen yin	47
+神作	shen zuo	19
+声优	sheng you	145
+手办	shou ban	122
+受君	shou jun	70
+熟女控	shu nv kong	79
+蜀黍	shu shu	90
+双马尾	shuang ma wei	110
+死会	si hui	155
+锁骨控	suo gu kong	12
+天然呆	tian ran dai	112
+调教	tiao jiao	8
+同好	tong hao	59
+同人	tong ren	128
+同人女	tong ren nv	127
+同人志	tong ren zhi	143
+吐槽	tu cao	109
+吐槽王	tu cao wang	107
+吐槽员	tu cao yuan	108
+推倒	tui dao	100
+万年受	wan nian shou	69
+王道	wang dao	53
+伪百合	wei bai he	13
+违和感	wei he gan	18
+伪娘	wei niang	95
+伪物	wei wu	3
+猥亵大叔	wei xie da shu	66
+无料	wu liao	151
+下克上	xia ke shang	160
+小电	xiao dian	76
+小攻	xiao gong	87
+小受	xiao shou	88
+心水	xin shui	60
+兄控	xiong kong	20
+眼镜控	yan jing kong	83
+眼镜娘	yan jing niang	111
+乙女游戏	yi nv you xi	105
+银他妈	yin ta ma	65
+映像特典	ying xiang te dian	153
+应援	ying yuan	29
+有爱	you ai	77
+诱受	you shou	42
+幼驯染	you xun ran	15
+御姐	yu jie	116
+御姐控	yu jie kong	80
+御姐音	yu jie yin	22
+予约缔切日	yu yue di qie ri	152
+御宅	yu zhai	131
+御宅文化	yu zhai wen hua	130
+御宅族	yu zhai zu	132
+原画	yuan hua	118
+元气	yuan qi	45
+再起不能	zai qi bu neng	61
+宅男	zhai nan	169
+召唤	zhao huan	4
+正太	zheng tai	115
+正太攻	zheng tai gong	51
+正太控	zheng tai kong	156
+正太音	zheng tai yin	23
+制服情节	zhi fu qing jie	49
+制作担当	zhi zuo dan dang	136
+周边	zhou bian	138
+主催	zhu cui	32
+主役	zhu yi	126
+总攻	zong gong	40
+总受	zong shou	41
+作画监督	zuo hua jian du	147

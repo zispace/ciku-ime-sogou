@@ -1,0 +1,105 @@
+# 词库名称: 宠物品牌词库
+# 词库分类: 宠物
+# 词库描述: 覆盖宠物主粮、零食、保健品、洗护、用品五大类目主流品牌
+# 词条样例: 进口主粮、皇家、渴望、纽顿、国产主粮、弗列加特
+# 解析词数: 98
+# 解析异常: 0
+
+阿飞和巴弟	a fei he ba di	70
+爱肯拿	ai ken na	94
+爱立方	ai li fang	64
+爱丽思	ai li si	36
+爱犬岛	ai quan dao	47
+百利	bai li	93
+宝路	bao lu	11
+倍内菲	bei nei fei	71
+贝适安	bei shi an	31
+比乐	bi le	80
+博莱恩	bo lai en	21
+博乐丹	bo le dan	85
+伯纳天纯	bo na tian chun	81
+布兰德	bu lan de	59
+超宠爱	chao chong ai	27
+超可信	chao ke xin	22
+诚实一口	cheng shi yi kou	77
+齿能	chi neng	60
+宠熙	chong xi	17
+纯粹	chun cui	68
+纯刻	chun ke	15
+大宠爱	da chong ai	25
+戴维斯	dai wei si	46
+巅峰	dian feng	90
+东边	dong bian	16
+豆柴	dou chai	8
+多美洁	duo mei jie	43
+福来恩	fu lai en	26
+福莱希	fu lai xi	33
+弗列加特	fu lie jia te	82
+高爷家	gao ye jia	66
+格伦仕宝	ge lun shi bao	44
+谷登	gu deng	54
+冠能	guan neng	97
+贵族	gui zu	3
+海乐妙	hai le miao	24
+海洋之星	hai yang zhi xing	86
+黑鼻头	hei bi tou	18
+红狗	hong gou	57
+华元	hua yuan	1
+皇家	huang jia	98
+霍曼	huo man	38
+江小傲	jiang xiao ao	76
+金故	jin gu	7
+绝魅	jue mei	40
+爵宴	jue yan	62
+克莉斯汀森	ke li si ting sen	49
+渴望	ke wang	95
+快乐一爪	kuai le yi zhao	9
+拉夫威尔	la fu wei er	34
+来旺兄弟	lai wang xiong di	30
+蓝氏	lan shi	73
+朗诺	lang nuo	65
+雷米高	lei mi gao	51
+领先	ling xian	78
+路斯	lu si	61
+麦德氏	mai de shi	55
+麦富迪	mai fu di	83
+麦高臣	mai gao chen	28
+猫博士	mao bo shi	19
+美士	mei shi	89
+妙多乐	miao duo le	13
+沐森堂	mu sen tang	41
+那非普	na fei pu	42
+奶思	nai si	69
+尼可信	ni ke xin	23
+纽翠斯	niu cui si	91
+纽顿	niu dun	92
+欧恩焙	ou en bei	88
+帕特	pa te	75
+佩玛思特	pei ma si te	84
+皮蛋	pi dan	14
+萨沙	sa sha	53
+生生不息	sheng sheng bu xi	74
+狮王	shi wang	2
+素力高	su li gao	10
+它主义	ta zhu yi	35
+汤恩贝	tang en bei	72
+特瑞仕	te rui shi	29
+添赐力	tian ci li	6
+天衡宝	tian heng bao	87
+顽皮	wan pi	67
+丸味	wan wei	63
+网易严选	wang yi yan xuan	58
+卫宠	wei chong	20
+伟嘉	wei jia	12
+未卡	wei ka	37
+维克	wei ke	52
+卫仕	wei shi	56
+希尔斯	xi er si	96
+鲜朗	xian lang	79
+小宠	xiao chong	50
+小佩	xiao pei	39
+星记	xing ji	32
+雪貂留香	xue diao liu xiang	45
+伊珊娜	yi shan na	48
+原粹	yuan cui	4
+原粹时代	yuan cui shi dai	5

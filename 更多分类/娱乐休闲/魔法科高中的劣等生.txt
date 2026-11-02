@@ -1,0 +1,275 @@
+# 词库名称: 魔法科高中的劣等生
+# 词库分类: 新番
+# 词库描述: 2014年4月新番
+# 词条样例: 魔法科高校的劣等生、佐岛勤、大黑龙也、中村悠一、精灵之眼、三尖戟
+# 解析词数: 268
+# 解析异常: 0
+
+阿里夏亨	a li xia heng	57
+艾里欧特米勒	ai li ou te mi le	74
+安吉莉娜谢尔兹	an ji li na xie er zi	211
+八代	ba dai	105
+八幡	ba fan	83
+巴哈姆特	ba ha mu te	56
+巴拉特钱德勒坎恩	ba la te qian de le kan en	65
+八朔	ba shuo	84
+爆裂	bao lie	117
+北山雫	bei shan na	216
+倍速反弹	bei su fan tan	179
+悲叹之河	bei tan zhi he	245
+冰雾神域	bing wu shen yu	246
+冰炎地狱	bing yan di yu	248
+簿羽蜻蜓	bu yu qing ting	232
+柴田美月	chai tian mei yue	239
+辰巳钢太郎	chen si gang tai lang	167
+陈祥山	chen xiang shan	124
+重组	chong zu	258
+臭氧循环	chou yang xun huan	59
+村濑步	cun lai bu	162
+大川透	da chuan tou	140
+大地红军	da di hong jun	68
+大黑龙也	da hei long ye	263
+大蛇丸	da she wan	240
+大亚联合军	da ya lian he jun	125
+大原崇	da yuan chong	208
+丹下樱	dan xia ying	132
+第八高校	di ba gao xiao	45
+第二高校	di er gao xiao	51
+第九高校	di jiu gao xiao	44
+地雷源	di lei yuan	192
+地裂	di lie	226
+第六高校	di liu gao xiao	47
+地鸣	di ming	227
+第七高校	di qi gao xiao	46
+第三高校	di san gao xiao	50
+第四高校	di si gao xiao	49
+第五高校	di wu gao xiao	48
+第一高校	di yi gao xiao	52
+电子魔女	dian zi mo nv	134
+冻火	dong huo	247
+动态空中机雷	dong tai kong zhong ji lei	212
+渡边摩利	du bian mo li	176
+独立魔装大队	du li mo zhuang da dui	142
+对抗魔法	dui kang mo fa	17
+多重观察	duo chong guan cha	177
+二阶堂	er jie tang	95
+二科生	er ke sheng	42
+二木	er mu	112
+二年级双七篇	er nian ji shuang qi pian	6
+二瓶	er ping	94
+发散系魔法	fa san xi mo fa	36
+飞行魔法	fei xing mo fa	257
+风间玄信	feng jian xuan xin	141
+服部刑部少丞笵藏	fu bu xing bu shao cheng fan cang	195
+浮游术式	fu you shu shi	217
+高频刃	gao pin ren	186
+个别情报体	ge bie qing bao ti	25
+共鸣	gong ming	259
+共振破坏	gong zhen po huai	214
+古式魔法	gu shi mo fa	30
+光井穗乃香	guang jing sui nai xiang	221
+光速咏唱	guang su yong chang	255
+光学迷彩	guang xue mi cai	219
+黑羽文弥	hei yu wen mi	151
+黑羽亚夜子	hei yu ya ye zi	153
+横浜骚乱篇	heng bang sao luan pian	9
+户松遥	hu song yao	184
+花泽香菜	hua ze xiang cai	180
+幻冲	huan chong	260
+幻影魔法	huan ying mo fa	218
+回忆篇	hui yi pian	3
+吉安希利邬斯	ji an xi li wu si	76
+吉田干比古	ji tian gan bi gu	231
+吉祥寺真红郎	ji xiang si zhen hong lang	163
+迦楼罗炎	jia lou luo yan	222
+加速系魔法	jia su xi mo fa	41
+加重系魔法	jia zhong xi mo fa	40
+叫唤地狱	jiao huan di yu	164
+精灵之眼	jing ling zhi yan	256
+井上麻里奈	jing shang ma li nai	175
+井上喜久子	jing shang xi jiu zi	155
+九重八云	jiu chong ba yun	131
+九岛	jiu dao	104
+九岛光宣	jiu dao guang xuan	101
+九岛烈	jiu dao lie	103
+九岛真言	jiu dao zhen yan	102
+九鬼	jiu gui	82
+九头见	jiu tou jian	81
+九校戦篇	jiu xiao zhan pian	11
+聚合系魔法	ju he xi mo fa	37
+卡拉施米特	ka la shi mi te	58
+空气甲胄	kong qi jia zhou	182
+来访者篇	lai fang zhe pian	7
+雷童子	lei tong zi	228
+里美昴	li mei mao	201
+利维坦	li wei tan	73
+连壁方阵	lian bi fang zhen	170
+列昂尼德肯德拉切科	lie ang ni de ken de la qie ke	69
+领域干涉	ling yu gan she	18
+灵子	ling zi	21
+灵子放射光过敏症	ling zi fang she guang guo min zheng	237
+六本木	liu ben mu	88
+六角	liu jiao	90
+柳连	liu lian	137
+六乡	liu xiang	89
+刘云德	liu yun de	67
+六冢	liu zhong	107
+乱发	luan fa	225
+罗兰巴特	luo lan ba te	72
+吕刚虎	lv gang hu	123
+米吉尔迪亚斯	mi ji er di ya si	62
+明智英美	ming zhi ying mei	202
+魔弹	mo dan	200
+魔弹射手	mo dan she shou	178
+魔法科高校	mo fa ke gao xiao	53
+魔法科高校的劣等生	mo fa ke gao xiao de lie deng sheng	267
+魔法科高校的少男少女	mo fa ke gao xiao de shao nan shao nv	1
+魔法科高校劣等生	mo fa ke gao xiao lie deng sheng	268
+魔人暗斗篇	mo ren an dou pian	2
+摩醯首罗	mo xi shou luo	264
+木村良平	mu cun liang ping	194
+木灵迷路	mu ling mi lu	229
+内山夕实	nei shan xi shi	243
+霹雳塔	pi li ta	66
+平河千秋	ping he qian qiu	203
+七宝	qi bao	87
+七宝琢磨	qi bao zuo mo	120
+七草	qi cao	106
+七草弘一	qi cao hong yi	147
+七草泉美	qi cao quan mei	145
+七草香澄	qi cao xiang cheng	146
+七草真由美	qi cao zhen you mei	181
+起动式	qi dong shi	23
+七濑	qi lai	85
+七夕	qi xi	86
+七贤人	qi xian ren	54
+千代田花音	qian dai tian hua yin	193
+千叶艾莉卡	qian ye ai li ka	244
+千叶寿和	qian ye shou he	144
+千叶修次	qian ye xiu ci	143
+情报强化	qing bao qiang hua	19
+情报体次元	qing bao ti ci yuan	24
+壬生纱耶香	ren sheng sha ye xiang	185
+日笠阳子	ri li yang zi	152
+入学篇	ru xue pian	12
+三尖戟	san jian ji	252
+三日月	san ri yue	93
+三矢	san shi	111
+森崎骏	sen qi jun	209
+山津波	shan jin bo	242
+山津波燕返	shan jin bo yan fan	241
+杉田智和	shan tian zhi he	187
+山中幸典	shan zhong xing dian	136
+伸地迷宫	shen di mi gong	189
+神焰沉爆	shen yan chen bao	64
+深渊	shen yuan	63
+声子迈射	sheng zi mai she	213
+师补十八家	shi bu shi ba jia	98
+施法干扰	shi fa gan rao	20
+释放系魔法	shi fang xi mo fa	34
+噬人之虎	shi ren zhi hu	122
+十三使徒	shi san shi tu	77
+十三束钢	shi san shu gang	206
+十山	shi shan	80
+十师族	shi shi zu	119
+失数家系	shi shu jia xi	79
+十文字	shi wen zi	100
+十文字克人	shi wen zi ke ren	172
+市原铃音	shi yuan ling yin	169
+始源码	shi yuan ma	161
+守护者	shou hu zhe	261
+暑假篇	shu jia pian	10
+术式辅助演算机	shu shi fu zhu yan suan ji	26
+术式解散	shu shi jie san	15
+术式解体	shu shi jie ti	16
+水晶眼	shui jing yan	236
+水雾炸弹	shui wu zha dan	70
+水蜘蛛	shui zhi zhu	254
+司波达也	si bo da ye	265
+司波龙郎	si bo long lang	154
+司波深雪	si bo shen xue	250
+司波深夜	si bo shen ye	157
+司波小百合	si bo xiao bai he	128
+寺岛拓笃	si dao tuo du	234
+四叶	si ye	110
+四叶深夜	si ye shen ye	109
+四叶元造	si ye yuan zao	160
+四叶真夜	si ye zhen ye	159
+松冈祯丞	song gang zhen cheng	165
+速裂弹	su lie dan	205
+孙美玲	sun mei ling	126
+梭姆查伊班纳克	suo mu cha yi ban na ke	55
+藤林响子	teng lin xiang zi	135
+提线木偶	ti xian mu ou	204
+田丸笃志	tian wan du zhi	230
+铁壁	tie bi	99
+同步线性融合	tong bu xian xing rong he	61
+桐原武明	tong yuan wu ming	188
+童子斩	tong zi zhan	173
+土遁陷阱	tu dun xian jing	223
+托拉斯西尔弗	tuo la si xi er fu	129
+忘却之河的支配者	wang que zhi he de zhi pei zhe	156
+威廉马克罗德	wei lian ma ke luo de	60
+伪装行列	wei zhuang hang lie	210
+五轮	wu lun	108
+五轮澪	wu lun ling	121
+五十里启	wu shi li qi	190
+五头	wu tou	92
+无头龙	wu tou long	127
+五味	wu wei	91
+无系统魔法	wu xi tong mo fa	32
+西城雷欧哈鲁特	xi cheng lei ou ha lu te	235
+吸收系魔法	xi shou xi mo fa	35
+系统外魔法	xi tong wai mo fa	31
+想子	xiang zi	22
+小笠原早纪	xiao li yuan zao ji	197
+小通连	xiao tong lian	233
+小野遥	xiao ye yao	133
+心灵存在使役魔法	xin ling cun zai shi yi mo fa	14
+新人战篇	xin ren zhan pian	5
+新垣樽助	xin yuan zun zhu	138
+学生会长选举篇	xue sheng hui zhang xuan ju pian	4
+迅发	xun fa	207
+巽悠衣子	xun you yi zi	215
+压斩	ya zhan	174
+夜之女王	ye zhi nv wang	158
+蚁地狱	yi di yu	224
+移动系魔法	yi dong xi mo fa	39
+伊果安德烈维齐贝佐布拉佐夫	yi guo an de lie wei qi bei zuo bu la zuo fu	71
+一科生	yi ke sheng	43
+一色	yi se	96
+一条	yi tiao	118
+一条豪毅	yi tiao hao yi	116
+一条将辉	yi tiao jiang hui	166
+一条琉璃	yi tiao liu li	113
+一条美登里	yi tiao mei deng li	115
+一条茜	yi tiao qian	114
+一之仓	yi zhi cang	97
+樱井水波	ying jing shui bo	148
+樱井穗波	ying jing sui bo	150
+桜小路红叶	ying xiao lu hong ye	199
+雨宫天	yu gong tian	220
+远藤绫	yuan teng ling	149
+云散雾消	yun san wu xiao	253
+早见沙织	zao jian sha zhi	249
+沢木碧	ze mu bi	183
+战闘级	zhan dou ji	29
+战略级	zhan lue ji	27
+战略级魔法师	zhan lue ji mo fa shi	78
+战术级	zhan shu ji	28
+振动地雷	zhen dong di lei	191
+振动系魔法	zhen dong xi mo fa	38
+真田繁留	zhen tian fan liu	139
+知觉系魔法	zhi jue xi mo fa	33
+质量爆散	zhi liang bao san	251
+置鲇龙太郎	zhi nian long tai lang	130
+中村悠一	zhong cun you yi	262
+重金属爆散	zhong jin shu bao san	75
+中条梓	zhong tiao zi	198
+中原麻衣	zhong yuan ma yi	168
+追忆篇	zhui yi pian	8
+梓弓	zi gong	196
+自我加速术式	zi wo jia su shu shi	13
+诹访部顺一	zou fang bu shun yi	171
+佐岛勤	zuo dao qin	266
+佐藤聪美	zuo teng cong mei	238

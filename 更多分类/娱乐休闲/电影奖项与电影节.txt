@@ -1,0 +1,83 @@
+# 词库名称: 电影奖项与电影节
+# 词库分类: 电影
+# 词库描述: 无
+# 词条样例: 奥斯卡奖、威尼斯电影节、韩国青龙电影节、电影艺术节
+# 解析词数: 76
+# 解析异常: 0
+
+奥斯卡奖	ao si ka jiang	76
+奥斯卡金像奖	ao si ka jin xiang jiang	65
+奥斯卡影帝	ao si ka ying di	74
+柏林电影节	bo lin dian ying jie	73
+长春电影节	chang chun dian ying jie	72
+大众电影百花奖	da zhong dian ying bai hua jiang	61
+第八届大众电影百花奖	di ba jie da zhong dian ying bai hua jiang	50
+第八届中国电影金鸡奖	di ba jie zhong guo dian ying jin ji jiang	49
+第二届大众电影百花奖	di er jie da zhong dian ying bai hua jiang	48
+第二届上海国际电影节	di er jie shang hai guo ji dian ying jie	47
+第二届中国长春电影节	di er jie zhong guo chang chun dian ying jie	46
+第二届中国电影金鸡奖	di er jie zhong guo dian ying jin ji jiang	45
+第二十届大众电影百花奖	di er shi jie da zhong dian ying bai hua jiang	17
+第届东京国际电影节	di jie dong jing guo ji dian ying jie	20
+第届金鸡百花电影奖	di jie jin ji bai hua dian ying jiang	21
+第届台湾电影金马奖	di jie tai wan dian ying jin ma jiang	18
+第届威尼斯电影节	di jie wei ni si dian ying jie	51
+第届香港电影金像奖	di jie xiang gang dian ying jin xiang jiang	19
+第九届大众电影百花奖	di jiu jie da zhong dian ying bai hua jiang	44
+第九届中国电影金鸡奖	di jiu jie zhong guo dian ying jin ji jiang	43
+第六届大众电影百花奖	di liu jie da zhong dian ying bai hua jiang	42
+第六届上海国际电影节	di liu jie shang hai guo ji dian ying jie	41
+第六届中国电影金鸡奖	di liu jie zhong guo dian ying jin ji jiang	40
+第七届大众电影百花奖	di qi jie da zhong dian ying bai hua jiang	39
+第七届中国电影金鸡奖	di qi jie zhong guo dian ying jin ji jiang	38
+第三届大众电影百花奖	di san jie da zhong dian ying bai hua jiang	37
+第三届上海国际电影节	di san jie shang hai guo ji dian ying jie	36
+第三届中国长春电影节	di san jie zhong guo chang chun dian ying jie	35
+第三届中国电影金鸡奖	di san jie zhong guo dian ying jin ji jiang	34
+第十八届大众电影百花奖	di shi ba jie da zhong dian ying bai hua jiang	16
+第十八届中国电影金鸡奖	di shi ba jie zhong guo dian ying jin ji jiang	15
+第十二届中国电影金鸡奖	di shi er jie zhong guo dian ying jin ji jiang	14
+第十届中国电影金鸡奖	di shi jie zhong guo dian ying jin ji jiang	33
+第十九届大众电影百花奖	di shi jiu jie da zhong dian ying bai hua jiang	13
+第十九届中国电影金鸡奖	di shi jiu jie zhong guo dian ying jin ji jiang	12
+第十六届大众电影百花奖	di shi liu jie da zhong dian ying bai hua jiang	11
+第十六届中国电影金鸡奖	di shi liu jie zhong guo dian ying jin ji jiang	10
+第十七届大众电影百花奖	di shi qi jie da zhong dian ying bai hua jiang	9
+第十七届中国电影金鸡奖	di shi qi jie zhong guo dian ying jin ji jiang	8
+第十三届大众电影百花奖	di shi san jie da zhong dian ying bai hua jiang	7
+第十三届中国电影金鸡奖	di shi san jie zhong guo dian ying jin ji jiang	6
+第十四届大众电影百花奖	di shi si jie da zhong dian ying bai hua jiang	5
+第十四届中国电影金鸡奖	di shi si jie zhong guo dian ying jin ji jiang	4
+第十五届大众电影百花奖	di shi wu jie da zhong dian ying bai hua jiang	3
+第十五届中国电影金鸡奖	di shi wu jie zhong guo dian ying jin ji jiang	2
+第十一届中国电影金鸡奖	di shi yi jie zhong guo dian ying jin ji jiang	1
+第四届大众电影百花奖	di si jie da zhong dian ying bai hua jiang	32
+第四届上海国际电影节	di si jie shang hai guo ji dian ying jie	31
+第四届中国长春电影节	di si jie zhong guo chang chun dian ying jie	30
+第四届中国电影金鸡奖	di si jie zhong guo dian ying jin ji jiang	29
+第五届大众电影百花奖	di wu jie da zhong dian ying bai hua jiang	28
+第五届上海国际电影节	di wu jie shang hai guo ji dian ying jie	27
+第五届中国电影金鸡奖	di wu jie zhong guo dian ying jin ji jiang	26
+第一届大众电影百花奖	di yi jie da zhong dian ying bai hua jiang	25
+第一届上海国际电影节	di yi jie shang hai guo ji dian ying jie	24
+第一届中国长春电影节	di yi jie zhong guo chang chun dian ying jie	23
+第一届中国电影金鸡奖	di yi jie zhong guo dian ying jin ji jiang	22
+电影艺术节	dian ying yi shu jie	71
+韩国青龙电影节	han guo qing long dian ying jie	60
+戛纳电影节	jia na dian ying jie	70
+金鸡百花电影节	jin ji bai hua dian ying jie	59
+金酸梅奖	jin suan mei jiang	75
+卡罗维法利电影节	ka luo wei fa li dian ying jie	54
+开罗电影节	kai luo dian ying jie	69
+美国电影电视金球奖	mei guo dian ying dian shi jin qiu jiang	53
+蒙特利尔电影节	meng te li er dian ying jie	58
+莫斯科电影节	mo si ke dian ying jie	64
+上海电影节	shang hai dian ying jie	68
+圣丹斯电影节	sheng dan si dian ying jie	63
+圣塞巴斯蒂安电影节	sheng sai ba si di an dian ying jie	52
+台北电影节	tai bei dian ying jie	67
+威尼斯电影节	wei ni si dian ying jie	62
+香港电影金像奖	xiang gang dian ying jin xiang jiang	57
+中国电影百花奖	zhong guo dian ying bai hua jiang	56
+中国电影金鸡奖	zhong guo dian ying jin ji jiang	55
+珠海电影节	zhu hai dian ying jie	66

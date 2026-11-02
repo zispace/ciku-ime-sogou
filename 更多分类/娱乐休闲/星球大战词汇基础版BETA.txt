@@ -1,0 +1,92 @@
+# 词库名称: 星球大战词汇基础版BETA
+# 词库分类: 电影
+# 词库描述: Tribute to www.STARWARSCHINA.com 献给热爱《星球大战》的人们，并向starwarschina论坛的朋友致敬。 by zihengcao(&quot;czhkun&quot;in BBS of starwarschina) 星球大战词汇基础版BETA 参考资料：星球大战 中文databank http://starwars.vicp.net/databank/bbs_list.jsp?bbsPageNo=1 （版权归该论坛所有，引用请注明出处） email: zihengcao@inbox.com MSN: czh_ck@hotmail.com
+# 词条样例: 梅斯温杜、欧比旺、肯诺比、卢克天行者、汉索罗
+# 解析词数: 85
+# 解析异常: 0
+
+阿米达拉	a mi da la	69
+阿纳金	a na jin	74
+阿纳金天行者	a na jin tian xing zhe	72
+奥德兰	ao de lan	34
+白卜廷	bai bo ting	64
+白普廷	bai pu ting	63
+班萨	ban sa	39
+贝斯坪	bei si ping	33
+本肯诺比	ben ken nuo bi	76
+超级战斗机器人	chao ji zhan dou ji qi ren	35
+楚巴卡	chu ba ka	49
+达斯	da si	61
+达斯摩尔	da si mo er	54
+达斯维达	da si wei da	59
+达斯维德	da si wei de	58
+达斯西迪厄斯	da si xi di e si	62
+帝国反击战	di guo fan ji zhan	8
+杜库	du ku	52
+杜库伯爵	du ku bo jue	53
+刚嘎人	gang ga ren	21
+共和国突击舰	gong he guo tu ji jian	14
+共和国突击炮艇	gong he guo tu ji pao ting	11
+共和国巡洋舰	gong he guo xun yang jian	13
+汉索罗	han suo luo	67
+毁灭者机器人	hui mie zhe ji qi ren	36
+基阿迪曼迪	ji a di man di	82
+吉奥诺西斯人	ji ao nuo xi si ren	22
+基特费斯托	ji te fei si tuo	75
+加加宾克斯	jia jia bin ke si	48
+贾米拉女王	jia mi la nv wang	46
+绝地大反击	jue di da fan ji	7
+绝地归来	jue di gui lai	5
+绝地圣殿	jue di sheng dian	26
+绝地武士团	jue di wu shi tuan	23
+绝地星际战斗机	jue di xing ji zhan dou ji	20
+卡米诺	ka mi nuo	25
+克隆军队	ke long jun dui	24
+克隆人的进攻	ke long ren de jin gong	6
+克隆战争	ke long zhan zheng	10
+科洛桑	ke luo sang	32
+科洛桑星球	ke luo sang xing qiu	31
+肯诺比	ken nuo bi	77
+魁刚金	kui gang jin	80
+拉马苏	la ma su	43
+莱娅奥格纳	lai ya ao ge na	56
+蓝多卡瑞辛	lan duo ka rui xin	47
+莉娅公主	li ya gong zhu	55
+卢克天行者	lu ke tian xing zhe	68
+梅斯温杜	mei si wen du	85
+纳布	na bu	27
+纳布皇家星际飞船	na bu huang jia xing ji fei chuan	16
+纳布皇家巡洋舰	na bu huang jia xun yang jian	15
+纳布星球	na bu xing qiu	28
+纳布一号	na bu yi hao	17
+纳布一号战斗机	na bu yi hao zhan dou ji	18
+纽特冈睿	niu te gang rui	44
+奴隶一号	nu li yi hao	12
+欧比旺	ou bi wang	78
+欧比旺肯诺比	ou bi wang ken nuo bi	79
+欧文拉斯	ou wen la si	42
+帕德美	pa de mei	70
+帕德美阿米达拉	pa de mei a mi da la	71
+帕尓帕丁	pa er pa ding	65
+普尔帕廷	pu er pa ting	66
+千年隼	qian nian sun	19
+乔巴卡	qiao ba ka	50
+莎克提	sha ke ti	81
+斯瑞皮欧	si rui pi ou	37
+死星	si xing	30
+死星二号	si xing er hao	29
+塔金	ta jin	45
+天行者	tian xing zhe	73
+维德大人	wei de da ren	57
+温杜	wen du	83
+温杜大师	wen du da shi	84
+西迪厄斯	xi di e si	60
+西斯的复仇	xi si de fu chou	4
+新希望	xin xi wang	9
+星球大战词汇基础版子恒曹二零零八年九月七日于广州	xing qiu da zhan ci hui ji chu ban zi heng cao er ling ling ba nian jiu yue qi ri yu guang zhou	1
+尤达	you da	41
+尤达大师	you da da shi	40
+幽灵的威胁	you ling de wei xie	3
+云城	yun cheng	2
+战斗机器人	zhan dou ji qi ren	38
+詹高费特	zhan gao fei te	51

@@ -1,0 +1,79 @@
+# 词库名称: 灼眼的夏娜词库
+# 词库分类: 动漫
+# 词库描述: 灼眼的夏娜中所涉及到的人名以及名词
+# 词条样例: 阿拉斯托尔、炎发灼眼的讨伐者、存在之力、零时迷子、圣痕
+# 解析词数: 72
+# 解析异常: 0
+
+阿拉斯托尔	a la si tuo er	66
+爱染他	ai ran ta	5
+爱染自	ai ran zi	6
+坂井贯太郎	ban jing guan tai lang	43
+坂井千草	ban jing qian cao	42
+坂井悠二	ban jing you er	71
+暴君	bao jun	10
+彩飘菲蕾丝	cai piao fei lei si	56
+存在之力	cun zai zhi li	61
+存在之泉	cun zai zhi quan	41
+大命诗篇	da ming shi pian	40
+悼词咏手	dao ci yong shou	8
+调律师	diao lv shi	25
+顶之座	ding zhi zuo	47
+多米诺	duo mi nuo	39
+法利亚格尼	fa li ya ge ni	38
+仮装舞踏会	fan zhuang wu ta hui	2
+封绝	feng jue	54
+高桥弥七郎	gao qiao mi qi lang	1
+赫卡特	he ka te	37
+红世	hong shi	52
+红世之徒	hong shi zhi tu	51
+红世之王	hong shi zhi wang	50
+坏刃	huai ren	28
+火炬	huo ju	60
+火雾战士	huo wu zhan shi	45
+祭礼之蛇	ji li zhi she	36
+吉田一美	ji tian yi mei	70
+戒禁	jie jin	35
+近卫史菜	jin wei shi cai	34
+卡梅尔	ka mei er	19
+卡姆辛	ka mu xin	33
+拉米	la mi	32
+燐子	lin zi	53
+零时迷子	ling shi mi zi	59
+琉璃坛	liu li tan	44
+螺旋的风琴	luo xuan de feng qin	31
+马可西亚斯	ma ke xi ya si	7
+玛乔丽铎	ma qiao li duo	9
+密斯提斯	mi si ti si	30
+千变	qian bian	4
+清澄之棺	qing cheng zhi guan	26
+蹂躏的爪牙	rou lin de zhao ya	62
+萨布拉克	sa bu la ke	29
+圣痕	sheng hen	57
+提亚马特	ti ya ma te	23
+天目一个	tian mu yi ge	27
+天破壌碎	tian po rang sui	24
+天壤之劫火	tian rang zhi jie huo	49
+田中荣太	tian zhong rong tai	67
+田中栄太	tian zhong rong tai	22
+外界宿	wai jie su	21
+万条仕手	wan tiao shi shou	58
+威尔艾米娜	wei er ai mi na	20
+戏睡乡	xi shui xiang	11
+夏娜	xia na	72
+幸福扣扳机	xing fu kou ban ji	46
+星黎殿	xing li dian	55
+修德耐	xiu de nai	3
+绪方真竹	xu fang zhen zhu	69
+炎发灼眼的讨伐者	yan fa zhuo yan de tao fa zhe	65
+岩楹院	yan ying yuan	16
+永久的陷阱	yong jiu de xian jing	17
+永远的恋人	yong yuan de lian ren	18
+御崎市	yu qi shi	13
+约定的二人	yue ding de er ren	15
+约翰	yue han	14
+葬式之钟	zang shi zhi zhong	12
+贽殿遮那	zhi dian zhe na	48
+自在法	zi zai fa	63
+自在式	zi zai shi	64
+佐藤启作	zuo teng qi zuo	68

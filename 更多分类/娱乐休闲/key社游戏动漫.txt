@@ -1,0 +1,119 @@
+# 词库名称: key社游戏动漫
+# 词库分类: 动漫
+# 词库描述: key的专用词库 包括air kanon clannad 星之梦 其他key作品收集词语中...
+# 词条样例: 藤林杏、芳野祐介、岡崎直幸、春原阳平、春原芽衣
+# 解析词数: 112
+# 解析异常: 0
+
+坂上智代	ban shang zhi dai	112
+北川润	bei chuan run	67
+仓桥里美	cang qiao li mei	33
+仓田佐祐理	cang tian zuo you li	71
+长森瑞佳	chang sen rui jia	25
+潮鸣	chao ming	50
+城岛司	cheng dao si	14
+川澄舞	chuan cheng wu	72
+春原芽衣	chun yuan ya yi	101
+春原阳平	chun yuan yang ping	104
+等风的日子	deng feng de ri zi	52
+二木佳奈多	er mu jia nai duo	28
+芳野祐介	fang ye you jie	97
+废墟猎人	fei xu lie ren	59
+冈崎朋也	gang qi peng ye	107
+岡崎朋也	gang qi peng ye	108
+岡崎史乃	gang qi shi nai	92
+岡崎汐	gang qi xi	93
+岡崎直幸	gang qi zhi xing	94
+冈崎渚	gang qi zhu	1
+宫沢谦吾	gong ze qian wu	29
+宮沢有纪宁	gong ze you ji ning	103
+古贺茜	gu he qian	30
+古河秋生	gu he qiu sheng	99
+古河早苗	gu he zao miao	98
+古河渚	gu he zhu	109
+古式美雪	gu shi mei xue	38
+光坂高校	guang ban gao xiao	57
+光坂高中	guang ban gao zhong	91
+广濑真希	guang lai zhen xi	20
+光玉	guang yu	90
+国崎往人	guo qi wang ren	81
+海星	hai xing	55
+河南子	he nan zi	3
+井之原真人	jing zhi yuan zhen ren	42
+狂热海星	kuang re hai xing	54
+来谷唯湖	lai gu wei hu	39
+里村茜	li cun qian	21
+柳也	liu ye	84
+鹿沼叶子	lu zhao ye zi	9
+麻枝准	ma zhi zhun	37
+美坂栞	mei ban kan	49
+美坂汐里	mei ban xi li	70
+美坂香里	mei ban xiang li	69
+名仓友里	ming cang you li	6
+名仓由衣	ming cang you yi	10
+南条纱江子	nan tiao sha jiang zi	13
+能美	neng mei	41
+能美科多缭卡	neng mei ke duo liao ka	40
+鸟之诗	niao zhi shi	89
+七濑留美	qi lai liu mei	24
+青空	qing kong	88
+三岛吾朗	san dao wu lang	32
+三枝叶留佳	san zhi ye liu jia	45
+森见由香	sen jian you xiang	31
+上月澪	shang yue ling	23
+神北小毬	shen bei xiao qiu	46
+神奈备命	shen nai bei ming	85
+深山雪见	shen shan xue jian	19
+神尾观铃	shen wei guan ling	83
+神尾晴子	shen wei qing zi	82
+水濑名雪	shui lai ming xue	65
+水瀬名雪	shui lai ming xue	66
+水瀬秋子	shui lai qiu zi	64
+巳间良祐	si jian liang you	7
+巳间晴香	si jian qing xiang	11
+藤林椋	teng lin liang	110
+藤林杏	teng lin xing	111
+天野美汐	tian ye mei xi	62
+天沢未夜子	tian ze wei ye zi	8
+天沢未悠	tian ze wei you	5
+天沢郁未	tian ze yu wei	12
+土豆	tu dou	78
+雾岛佳乃	wu dao jia nai	77
+雾岛圣	wu dao sheng	76
+西园美鱼	xi yuan mei yu	44
+夏影	xia ying	86
+相乐美佐枝	xiang le mei zuo zhi	102
+相沢祐一	xiang ze you yi	68
+小坂由起子	xiao ban you qi zi	15
+小空	xiao kong	80
+小满	xiao man	79
+小智	xiao zhi	2
+幸村俊夫	xing cun jun fu	95
+星相馆	xing xiang guan	58
+星野梦美	xing ye meng mei	60
+星之歌	xing zhi ge	51
+星之梦	xing zhi meng	61
+雪之少女	xue zhi shao nv	75
+演剧部	yan ju bu	56
+耶拿小姐	ye na xiao jie	35
+夜想	ye xiang	53
+伊吹风子	yi chui feng zi	105
+伊吹公子	yi chui gong zi	96
+一之濑琴美	yi zhi lai qin mei	106
+鹰文	ying wen	4
+柚木诗子	you mu shi zi	17
+月宫雅	yue gong ya	74
+月宫亚由	yue gong ya you	73
+月童	yue tong	87
+枣恭介	zao gong jie	43
+枣铃	zao ling	47
+沢渡真琴	ze du zhen qin	63
+招潮蟹	zhao chao xie	34
+折戸伸治	zhe hu shen zhi	36
+折原浩平	zhe yuan hao ping	26
+直枝理树	zhi zhi li shu	48
+柊勝平	zhong sheng ping	100
+住井护	zhu jing hu	16
+朱鹭户沙耶	zhu lu hu sha ye	27
+椎名华穗	zhui ming hua sui	18
+椎名茧	zhui ming jian	22

@@ -1,0 +1,82 @@
+# 词库名称: 霹靂布袋戲
+# 词库分类: 电视
+# 词库描述: 霹靂系列 乃因每齣劇名皆有「霹靂」二字得稱，以1984年「霹靂城」為最初創始，然現為大家所熟悉認知的霹靂布袋戲，係指1988年「霹靂金光」以降，以素還真一角作為主線衍生發展的天下武林故事。霹靂系列由「十車書」黃強華職司編劇、「八音才子」黃文擇統籌口白，從「霹靂金光」、「霹靂眼」、「霹靂至尊」一路鋪陳而下，至2006年「霹靂奇象」計已播出一千餘集，為霹靂國際多媒體的主幹布袋戲。
+# 词条样例: 霹靂金光、霹靂至尊、霹靂孔雀令、霹靂天闕、霹靂幽靈箭第一部
+# 解析词数: 75
+# 解析异常: 0
+
+伯藏主	bo cang zhu	15
+不二做	bu er zuo	5
+東宮神璽	dong gong shen xi	2
+伏嬰師	fu ying shi	9
+華顏無道	hua yan mo dao	21
+劍聖	jian sheng	24
+京極鬼彥	jing ji gui yan	7
+九禍	jiu huo	19
+絕凌笙	jue ling sheng	3
+軍神	jun shen	31
+六禍蒼龍	liu huo cang long	27
+墨塵音	mo chen yin	30
+莫召奴	mo zhao nu	22
+霹靂兵燹	pi li bing xian	47
+霹靂兵燹之刀戟戡魔錄	pi li bing xian zhi dao ji kan mo lu	39
+霹靂刀鋒	pi li dao feng	46
+霹靂風暴	pi li feng bao	57
+霹靂烽火錄	pi li feng huo lu	58
+霹靂封靈島	pi li feng ling dao	48
+霹靂烽雲	pi li feng yun	66
+霹靂皇朝之龍城聖影	pi li huang chao zhi long cheng sheng ying	41
+霹靂皇朝之鍘龑史	pi li huang chao zhi zha yan shi	36
+霹靂皇龍紀	pi li huang long ji	37
+霹靂劍魂	pi li jian hun	71
+霹靂劍蹤	pi li jian zong	40
+霹靂劫	pi li jie	69
+霹靂劫之闍城血印	pi li jie zhi du cheng xue yin	43
+霹靂劫之末世錄	pi li jie zhi mo shi lu	42
+霹靂金光	pi li jin guang	75
+霹靂九皇座	pi li jiu huang zuo	44
+霹靂開疆紀	pi li kai jiang ji	35
+霹靂孔雀令	pi li kong que ling	72
+霹靂狂刀	pi li kuang dao	64
+霹靂狂刀之創世狂人	pi li kuang dao zhi chuang shi kuang ren	56
+霹靂雷霆	pi li lei ting	55
+霹靂謎城	pi li mei cheng	38
+霹靂神州	pi li shen zhou	34
+霹靂天命	pi li tian ming	65
+霹靂天闕	pi li tian que	68
+霹靂圖騰	pi li tu teng	50
+霹靂外傳之葉小釵傳奇	pi li wai chuan zhi ye xiao cha chuan qi	61
+霹靂王朝	pi li wang chao	63
+霹靂眼	pi li yan	74
+霹靂異數	pi li yi shu	70
+霹靂異數之龍圖霸業	pi li yi shu zhi long tu ba ye	49
+霹靂異數之萬里征途	pi li yi shu zhi wan li zheng tu	45
+霹靂英雄榜	pi li ying xiong bang	59
+霹靂英雄榜之風起雲湧二	pi li ying xiong bang zhi feng qi yun yong er	52
+霹靂英雄榜之風起雲湧一	pi li ying xiong bang zhi feng qi yun yong yi	53
+霹靂英雄榜之江湖血路	pi li ying xiong bang zhi jiang hu xue lu	54
+霹靂英雄榜之爭王記	pi li ying xiong bang zhi zheng wang ji	51
+霹靂幽靈箭第二部	pi li you ling jian di er bu	60
+霹靂幽靈箭第一部	pi li you ling jian di yi bu	62
+霹靂至尊	pi li zhi zun	73
+霹靂紫脈線	pi li zi mai xian	67
+拳皇	quan huang	17
+如月影	ru yue ying	11
+神鶴佐木	shen he zuo mu	10
+神無月	shen mo yue	18
+嗜殺者	shi sha zhe	8
+素還真	su hai zhen	28
+泰逢	tai feng	12
+天草二十六	tian cao er shi liu	16
+吞佛童子	tun fo tong zi	26
+問天譴	wen tian qian	14
+舞先姬	wu xian ji	1
+簫中劍	xiao zhong jian	25
+軒轅不敗	xuan yuan bu bai	29
+岩堂將軍	yan tang jiang jun	13
+銀鍠朱武	yin huang zhu wu	33
+月漩渦	yue xuan guo	6
+昭穆尊	zhao mu zun	4
+赭杉軍	zhe shan jun	32
+真田龍政	zhen tian long zheng	23
+朱聞蒼日	zhu wen cang ri	20

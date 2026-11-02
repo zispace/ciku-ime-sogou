@@ -1,0 +1,143 @@
+# 词库名称: 世界犬种大全
+# 词库分类: 宠物
+# 词库描述: 包括世界所有犬种名称（搜狗拼音输入法自带的除外），以美国AKC注册的148种犬为基础，外加民间俗称和别称的犬种，精确无误，提供给需要者。另外有一些犬是“梗”类犬，“梗”字应为反犬旁加更，因为无此字，所以凡是“梗”类犬没有包含在内，估计有十几种吧。 ------毛凤麟 欢迎访问我的网站：maofenglin.com
+# 词条样例: 爱尔兰雪达犬、爱斯基摩犬、斑点犬、比利时粗毛猎犬、标准史柔查
+# 解析词数: 136
+# 解析异常: 0
+
+阿富汗猎犬	a fu han lie quan	136
+阿拉斯加雪橇犬	a la si jia xue qiao quan	135
+爱尔兰猎狼犬	ai er lan lie lang quan	134
+爱尔兰软毛梗	ai er lan ruan mao geng	23
+爱尔兰塞特犬	ai er lan sai te quan	133
+爱尔兰水猎犬	ai er lan shui lie quan	132
+爱尔兰雪达犬	ai er lan xue da quan	131
+爱斯基摩犬	ai si ji mo quan	130
+安娜图牧羊犬	an na tu mu yang quan	129
+奥达猎犬	ao da lie quan	128
+澳洲牧牛犬	ao zhou mu niu quan	127
+澳洲牧羊犬	ao zhou mu yang quan	126
+斑点犬	ban dian quan	125
+贝吉生犬	bei ji sheng quan	124
+贝林登梗	bei lin deng geng	22
+贝林顿梗	bei lin dun geng	21
+比格犬	bi ge quan	123
+比利时粗毛猎犬	bi li shi cu mao lie quan	122
+比利时玛利诺犬	bi li shi ma li nuo quan	121
+比利时牧羊犬	bi li shi mu yang quan	120
+比利时坦比连犬	bi li shi tan bi lian quan	119
+比雄	bi xiong	81
+标准史柔查	biao zhun shi rou cha	118
+宾波基	bin bo ji	40
+伯德梗	bo de geng	20
+伯恩山	bo en shan	117
+波兰低地牧羊犬	bo lan di di mu yang quan	116
+波利犬	bo li quan	115
+伯瑞犬	bo rui quan	114
+波索尔	bo suo er	113
+布列塔尼猎犬	bu lie ta ni lie quan	112
+查理士王小猎犬	cha li shi wang xiao lie quan	111
+大丹犬	da dan quan	110
+达克斯猎犬	da ke si lie quan	109
+大麦町犬	da mai ding quan	108
+大瑞士山地犬	da rui shi shan di quan	107
+大型史柔查	da xing shi rou cha	106
+德国短毛指示犬	de guo duan mao zhi shi quan	104
+德国刚毛指示犬	de guo gang mao zhi shi quan	103
+都柏文犬	dou bai wen quan	100
+斗牛马士提夫犬	dou niu ma shi ti fu quan	101
+短脚长身梗	duan jiao chang shen geng	19
+短毛猎狐梗	duan mao lie hu geng	18
+法国老虎犬	fa guo lao hu quan	99
+法兰德斯畜牧犬	fa lan de si xu mu quan	98
+法老王猎犬	fa lao wang lie quan	97
+芬兰猎犬	fen lan lie quan	96
+刚毛指示格里芬犬	gang mao zhi shi ge li fen quan	95
+哥顿塞特犬	ge dun sai te quan	94
+格雷伊猎犬	ge lei yi lie quan	93
+哥威斯犬	ge wei si quan	92
+古代长须牧羊犬	gu dai chang xu mu yang quan	91
+古代英国牧羊犬	gu dai ying guo mu yang quan	90
+哈利犬	ha li quan	89
+哈威那	ha wei na	88
+荷兰毛狮犬	he lan mao shi quan	87
+黑褐猎浣熊犬	hei he lie huan xiong quan	86
+蝴蝶犬	hu die quan	85
+湖畔梗	hu pan geng	17
+惠比特	hui bi te	84
+杰克拉西尔梗	jie ke la xi er geng	16
+金毛寻回犬	jin mao xun hui quan	83
+京叭	jing ba	82
+卷毛比雄	juan mao bi xiong	80
+卷毛寻回犬	juan mao xun hui quan	79
+卡狄根	ka di gen	39
+卡南犬	ka nan quan	78
+凯安梗	kai an geng	15
+凯利兰梗	kai li lan geng	14
+克伦伯犬	ke lun bo quan	77
+可蒙犬	ke meng quan	76
+拉布拉多寻回猎犬	la bu la duo xun hui lie quan	75
+拉萨犬	la sa quan	74
+老虎犬	lao hu quan	73
+猎狐犬	lie hu quan	65
+罗得西亚脊背犬	luo de xi ya ji bei quan	72
+罗秦犬	luo qin quan	71
+洛威拿	luo wei na	70
+马尔济斯	ma er ji si	69
+马士提夫犬	ma shi ti fu quan	68
+曼彻斯特梗	man che si te geng	12
+美国可卡	mei guo ke ka	67
+美国猎狐犬	mei guo lie hu quan	66
+美国史特富郡	mei guo shi te fu jun	11
+美国水猎犬	mei guo shui lie quan	63
+米格鲁	mi ge lu	62
+迷你贝吉格里芬凡丁犬	mi ni bei ji ge li fen fan ding quan	61
+迷你杜宾	mi ni du bin	60
+迷你史柔查	mi ni shi rou cha	59
+迷你雪纳瑞	mi ni xue na rui	10
+纽芬兰犬	niu fen lan quan	58
+牛头梗	niu tou geng	13
+诺里奇梗	nuo li qi geng	8
+挪威梗	nuo wei geng	9
+挪威猎麋犬	nuo wei lie mi quan	57
+平毛寻回犬	ping mao xun hui quan	56
+普罗特猎犬	pu luo te lie quan	55
+葡萄牙水犬	pu tao ya shui quan	54
+乞沙比克猎犬	qi sha bi ke lie quan	53
+秋田犬	qiu tian quan	52
+拳师犬	quan shi quan	51
+日本犬	ri ben quan	50
+萨卢基犬	sa lu ji quan	49
+塞式猎犬	sai shi lie quan	48
+史毕诺犬	shi bi nuo quan	47
+史柔查	shi rou cha	105
+舒柏奇犬	shu bai qi quan	46
+水猎犬	shui lie quan	64
+斯塔福郡斗牛	si ta fu jun dou niu	7
+松鼠犬	song shu quan	45
+苏格兰猎鹿犬	su ge lan lie lu quan	44
+田野猎犬	tian ye lie quan	43
+万能梗	wan neng geng	6
+威尔士梗	wei er shi geng	5
+威尔士激飞猎犬	wei er shi ji fei lie quan	41
+威尔士柯基	wei er shi ke ji	38
+威玛猎犬	wei ma lie quan	37
+威斯拉犬	wei si la quan	42
+西巴犬	xi ba quan	36
+西伯利亚雪橇犬	xi bo li ya xue qiao quan	35
+西部高地梗	xi bu gao di geng	3
+喜乐蒂牧羊犬	xi le di mu yang quan	34
+西里汉梗	xi li han geng	2
+西藏猎犬	xi zang lie quan	33
+寻血猎犬	xun xue lie quan	32
+亚伯丁梗	ya bo ding geng	4
+依比沙猎犬	yi bi sha lie quan	30
+意大利格雷伊猎犬	yi da li ge lei yi lie quan	31
+英国可卡	ying guo ke ka	29
+英国猎狐犬	ying guo lie hu quan	28
+英国塞特犬	ying guo sai te quan	27
+英国玩赏可卡	ying guo wan shang ke ka	26
+约克夏梗	yue ke xia geng	1
+指示犬	zhi shi quan	102
+中国冠毛犬	zhong guo guan mao quan	25
+中国沙皮犬	zhong guo sha pi quan	24

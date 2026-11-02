@@ -1,0 +1,209 @@
+# 词库名称: 最全网舞人名
+# 词库分类: 动漫
+# 词库描述: 包含51~511的各校正选名字和昵称 因为DBOY,PureBOYS和电影版部分成员都来自网舞,所以我也将他们的名字 也一起添加进来了
+# 词条样例: 青木坚治、青山草太、森山荣治、寿太、大树、夕辉寿太
+# 解析词数: 202
+# 解析异常: 0
+
+阿部	a bu	94
+岸谷五朗	an gu wu lang	10
+八神莲	ba shen lian	118
+阪本奖悟	ban ben jiang wu	64
+浜尾京介	bang wei jing jie	134
+北村荣基	bei cun rong ji	122
+北代高士	bei dai gao shi	74
+本乡奏多	ben xiang zou duo	19
+柄本时生	bing ben shi sheng	15
+草太	cao tai	187
+长内正树	chang nei zheng shu	48
+城田优	cheng tian you	108
+池上翔马	chi shang xiang ma	50
+川本稜	chuan ben leng	166
+川久保雄基	chuan jiu bao xiong ji	150
+川田穣二	chuan tian rang er	85
+川隅美慎	chuan yu mei shen	76
+川原一马	chuan yuan yi ma	96
+春川恭亮	chun chuan gong liang	149
+村井良大	cun jing liang da	103
+大白兔	da bai tu	78
+大河元気	da he yuan qi	145
+大口兼悟	da kou jian wu	95
+大山真志	da shan zhen zhi	34
+大树	da shu	200
+大竹佑季	da zhu you ji	83
+蛋蛋	dan dan	195
+渡辺大辅	du bian da fu	155
+渡邉将史	du bian jiang shi	51
+渡辺哲	du bian zhe	9
+渡部紘士	du bu hong shi	161
+碓井将大	dui jing jiang da	27
+多多	duo duo	18
+饭泉学	fan quan xue	39
+豊田裕也	feng tian yu ye	56
+豊永利行	feng yong li xing	141
+福山圣二	fu shan sheng er	55
+冈本雄辉	gang ben xiong hui	65
+髙木俊	gao mu jun	152
+高木心平	gao mu xin ping	199
+高崎翔太	gao qi xiang tai	45
+高桥里央	gao qiao li yang	37
+高桥龙辉	gao qiao long hui	170
+高桥优太	gao qiao you tai	109
+工桑	gong sang	182
+紅葉美緒	gong ye mei xu	5
+宫野真守	gong ye zhen shou	127
+构井晃道	gou jing huang dao	44
+古川雄大	gu chuan xiong da	192
+棺原卓磨	guan yuan zhuo mo	116
+广瀬友右	guang lai you you	68
+河合龙之介	he he long zhi jie	100
+和树	he shu	201
+和田秦右	he tian qin you	2
+和田正人	he tian zheng ren	98
+河原田巧也	he yuan tian qiao ye	41
+戸田慎吾	hu tian shen wu	4
+晃二	huang er	177
+荒木宏文	huang mu hong wen	114
+磯贝龙虎	ji bei long hu	42
+加藤和树	jia teng he shu	202
+加藤良辅	jia teng liang fu	113
+加藤庆佑	jia teng qing you	20
+加治将树	jia zhi jiang shu	176
+兼崎健太郎	jian qi jian tai lang	163
+江口紘一	jiang kou hong yi	66
+将树	jiang shu	175
+今井恒允	jin jing heng yun	121
+进藤学	jin teng xue	71
+鲸井康介	jing jing kang jie	129
+井上正大	jing shang zheng da	123
+久保田悠来	jiu bao tian you lai	157
+鷲见亮	jiu jian liang	167
+堀田胜	ku tian sheng	158
+瀬戸康史	lai hu kang shi	172
+瀬戸右介	lai hu you jie	47
+李涌恩	li yong en	46
+鎌苅健太	lian yi jian tai	142
+林明寛	lin ming kuan	53
+林野健志	lin ye jian zhi	70
+林伊织	lin yi zhi	87
+铃木淳评	ling mu chun ping	14
+铃木裕树	ling mu yu shu	77
+柳浩太郎	liu hao tai lang	186
+柳下大	liu xia da	81
+柳泽贵彦	liu ze gui yan	153
+滝川英治	long chuan ying zhi	190
+滝口幸广	long kou xing guang	69
+龙少	long shao	99
+马场彻	ma chang che	174
+马场良马	ma chang liang ma	126
+麻圣	ma sheng	136
+麻生	ma sheng	135
+毛利友哉	mao li you zai	131
+米山雄太	mi shan xiong tai	32
+米叔	mi shu	162
+木戸邑弥	mu hu yi mi	120
+牧田哲也	mu tian zhe ye	146
+南瓜	nan gua	139
+南圭介	nan gui jie	140
+内藤大希	nei teng da xi	84
+平井浩基	ping jing hao ji	67
+平田裕一郎	ping tian yu yi lang	62
+平野良	ping ye liang	119
+崎本大海	qi ben da hai	25
+桥本汰斗	qiao ben tai dou	75
+青柳塁斗	qing liu lei dou	115
+青木坚治	qing mu jian zhi	184
+青山草太	qing shan cao tai	188
+清水良太郎	qing shui liang tai lang	73
+秋山真太郎	qiu shan zhen tai lang	193
+三上真史	san shang zhen shi	26
+森本亮治	sen ben liang zhi	189
+森川次朗	sen chuan ci lang	112
+森山荣治	sen shan rong zhi	194
+山冲勇辉	shan chong yong hui	6
+山川和俊	shan chuan he jun	12
+山田谅	shan tian liang	63
+山中敦史	shan zhong dun shi	11
+上岛雪夫	shang dao xue fu	59
+少女	shao nv	143
+辻本右树	shi ben you shu	60
+石井元气	shi jing yuan qi	13
+矢崎广	shi qi guang	88
+石桥裕辅	shi qiao yu fu	130
+寿里	shou li	165
+寿太	shou tai	196
+树苗	shu miao	92
+树树	shu shu	90
+水田航生	shui tian hang sheng	33
+丝木健太	si mu jian tai	22
+松村武司	song cun wu si	43
+松冈佑季	song gang you ji	82
+松井靖幸	song jing jing xing	151
+松崎裕	song qi yu	58
+藤原右规	teng yuan you gui	164
+桐山涟	tong shan lian	86
+土屋裕一	tu wu yu yi	89
+团子	tuan zi	106
+丸山隼	wan shan sun	173
+丸子	wan zi	171
+王子	wang zi	117
+五十嵐隼士	wu shi lan sun shi	30
+武田航平	wu tian hang ping	21
+细贝圭	xi bei gui	57
+西村光明	xi cun guang ming	1
+夕辉寿太	xi hui shou tai	197
+汐崎儿	xi qi er	72
+西山丈也	xi shan zhang ye	36
+夕子	xi zi	191
+郷本直也	xiang ben zhi ye	61
+相叶弘树	xiang ye hong shu	93
+小白兔	xiao bai tu	79
+小大	xiao da	80
+小谷嘉一	xiao gu jia yi	110
+篠谷圣	xiao gu sheng	101
+小鲸鱼	xiao jing yu	128
+小笠原大晃	xiao li yuan da huang	52
+小柳	xiao liu	185
+篠田光亮	xiao tian guang liang	156
+小通	xiao tong	132
+小西	xiao xi	180
+小西大树	xiao xi da shu	181
+小西晃二	xiao xi huang er	178
+小西辽生	xiao xi liao sheng	179
+小相叶	xiao xiang ye	91
+小野健斗	xiao ye jian dou	102
+小野田龙之介	xiao ye tian long zhi jie	3
+小一	xiao yi	168
+小永	xiao yong	159
+新井裕介	xin jing yu jie	49
+心平	xin ping	198
+延山信弘	yan shan xin hong	111
+塩泽英真	yan ze ying zhen	107
+伊礼彼方	yi li bi fang	147
+一太郎	yi tai lang	169
+伊藤翼	yi teng yi	54
+樱田通	ying tian tong	133
+永岡卓也	yong gang zhuo ye	23
+永山	yong shan	160
+原将明	yuan jiang ming	154
+元気	yuan qi	144
+远藤雄弥	yuan teng xiong mi	125
+载宁龙二	zai ning long er	17
+增田俊树	zeng tian jun shu	7
+斎藤	zhai teng	124
+斎藤工	zhai teng gong	183
+张乙紘	zhang yi hong	138
+植野堀之	zhi ye ku zhi	38
+植原卓也	zhi yuan zhuo ye	148
+中川真吾	zhong chuan zhen wu	29
+中村昌也	zhong cun chang ye	28
+中村优一	zhong cun you yi	31
+中河内雅贵	zhong he nei ya gui	97
+中江大树	zhong jiang da shu	16
+中山麻圣	zhong shan ma sheng	137
+足立理	zu li li	105
+足猫	zu mao	104
+佐木喜英	zuo mu xi ying	40
+佐藤雄一	zuo teng xiong yi	24
+佐藤永典	zuo teng yong dian	35
+佐野大树	zuo ye da shu	8

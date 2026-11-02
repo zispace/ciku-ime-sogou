@@ -1,0 +1,82 @@
+# 词库名称: 10年新番[不断更新]
+# 词库分类: 新番
+# 词库描述: 包括1月TV版,剧场版,OVA.
+# 词条样例: 遥远时空中永无止境的命运、空之音、守护猫娘绯鞠、向阳素描、搞笑漫画日和、花丸幼稚园
+# 解析词数: 75
+# 解析异常: 0
+
+棒球大联盟	bang qiu da lian meng	44
+笨蛋测验召唤兽	ben dan ce yan zhao huan shou	70
+变身公主偶像	bian shen gong zhu ou xiang	39
+变态研讨会	bian tai yan tao hui	14
+薄樱鬼	bo ying gui	34
+传说中勇者的传说	chuan shuo zhong yong zhe de chuan shuo	15
+大神与七位伙伴	da shen yu qi wei huo ban	10
+但丁的地狱之旅	dan ding de di yu zhi lv	50
+刀语	dao yu	61
+动画电影版	dong hua dian ying ban	56
+东之伊甸	dong zhi yi dian	53
+高达三国传	gao da san guo chuan	43
+搞笑漫画日和	gao xiao man hua ri he	63
+古城荆棘王	gu cheng jing ji wang	24
+怪盗丽娅	guai dao li ya	65
+管家后宫学园	guan jia hou gong xue yuan	72
+光环最后一战	guang huan zui hou yi zhan	51
+光之美少女	guang zhi mei shao nv	60
+和殿下一起	he dian xia yi qi	20
+呼风唤雨的我的新娘	hu feng huan yu de wo de xin niang	27
+滑头鬼之孙	hua tou gui zhi sun	18
+花丸幼稚园	hua wan you zhi yuan	62
+荒川爆笑团	huang chuan bao xiao tuan	42
+会长是女仆	hui zhang shi nv pu	47
+机动战士高达第一卷	ji dong zhan shi gao da di yi juan	49
+机器猫大雄的人鱼大海战	ji qi mao da xiong de ren yu da hai zhan	54
+借东西的小人阿丽埃蒂	jie dong xi de xiao ren a li ai di	17
+空之音	kong zhi yin	73
+凉宫春日的消失	liang gong chun ri de xiao shi	55
+迷糊餐厅	mi hu can ting	38
+迷途猫	mi tu mao	35
+魔法少女奈叶剧场版	mo fa shao nv nai ye ju chang ban	57
+逆转监督	ni zhuan jian du	40
+破刃之剑	po ren zhi jian	22
+枪神	qiang shen	25
+亲吻姐姐	qin wen jie jie	30
+青春	qing chun	74
+轻音少女第二季	qing yin shao nv di er ji	36
+秋日天空	qiu ri tian kong	3
+拳王创世纪影道编	quan wang chuang shi ji ying dao bian	45
+人间失格	ren jian shi ge	59
+三人混战	san ren hun zhan	7
+闪光的夜间袭击	shan guang de ye jian xi ji	37
+神隐之狼	shen yin zhi lang	66
+圣诞之吻	sheng dan zhi wen	9
+圣痕炼金士	sheng hen lian jin shi	64
+尸鬼	shi gui	11
+世纪末超自然学院	shi ji mo chao zi ran xue yuan	12
+守护猫娘绯鞠	shou hu mao niang fei ju	71
+数码暴龙交错战争	shu ma bao long jiao cuo zhan zheng	1
+四畳半神话大系	si die ban shen hua da xi	32
+天空的遇难船	tian kong de yu nan chuan	28
+玩伴猫耳娘	wan ban mao er niang	4
+王牌投手振臂高挥	wang pai tou shou zhen bi gao hui	46
+妄想学生会	wang xiang xue sheng hui	6
+文学少女	wen xue shao nv	23
+我是御宅上班族	wo shi yu zhai shang ban zu	52
+无法逃离的背叛	wu fa tao li de bei pan	31
+无头骑士异闻录	wu tou qi shi yi wen lu	68
+吸血鬼同盟	xi xue gui tong meng	69
+夏娃的时间	xia wa de shi jian	29
+仙乐传说迪赛雅兰篇	xian yue chuan shuo di sai ya lan pian	21
+向阳素描	xiang yang su miao	67
+小蜜蜂勇气的旋律	xiao mi feng yong qi de xuan lv	16
+星际宝贝一起最高的朋友	xing ji bao bei yi qi zui gao de peng you	2
+学园默示录	xue yuan mo shi lu	13
+遥远时空中永无止境的命运	yao yuan shi kong zhong yong wu zhi jing de ming yun	75
+一骑当千	yi qi dang qian	48
+银魂红樱篇	yin hun hong ying pian	26
+游戏王超融合超越时空的羁绊	you xi wang chao rong he chao yue shi kong de ji ban	58
+真恋姬无双	zhen lian ji wu shuang	5
+真恋姫无双乙女大乱	zhen lian zhen wu shuang yi nv da luan	41
+祝福之钟	zhu fu zhi zhong	8
+装甲骑兵幻影篇	zhuang jia qi bing huan ying pian	19
+最后大魔王	zui hou da mo wang	33

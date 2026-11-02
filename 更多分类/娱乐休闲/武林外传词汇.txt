@@ -1,0 +1,145 @@
+# 词库名称: 武林外传词汇
+# 词库分类: 电影电视
+# 词库描述: 电视剧《武林外传》的补充词汇（2008.01.02）
+# 词条样例: 白翠萍、包大仁、雌雄双煞、翠微山、灯市街、杜子俊
+# 解析词数: 138
+# 解析异常: 0
+
+白翠萍	bai cui ping	138
+白驼山壮骨粉	bai tuo shan zhuang gu fen	137
+白玉汤	bai yu tang	136
+扮猪吃虎	ban zhu chi hu	135
+包大仁	bao da ren	134
+奔雷剑法	ben lei jian fa	133
+必胜阁	bi sheng ge	132
+赤焰狂魔	chi yan kuang mo	131
+雌雄双煞	ci xiong shuang sha	130
+翠微山	cui wei shan	129
+盗圣	dao sheng	128
+盗帅	dao shuai	127
+灯市街	deng shi jie	126
+肚白	du bai	124
+杜子俊	du zi jun	125
+断指轩辕	duan zhi xuan yuan	123
+夺命剪刀脚	duo ming jian dao jiao	122
+二胖	er pang	121
+范大娘	fan da niang	120
+芙蓉惊涛掌	fu rong jing tao zhang	119
+恭长张	gong chang zhang	117
+公孙乌龙	gong sun wu long	118
+寡妇刀	gua fu dao	116
+关西无极刀	guan xi wu ji dao	115
+关中大侠	guan zhong da xia	114
+龟壳神功	gui qiao shen gong	113
+滚钉板	gun ding ban	112
+郭巨侠	guo ju xia	111
+郭蔷薇	guo qiang wei	110
+韩娟	han juan	109
+郝掌柜	hao zhang gui	108
+河盗	he dao	106
+何掌门	he zhang men	107
+黑风寨	hei feng zhai	105
+黑虎闹心	hei hu nao xin	104
+恒山一只耳	heng shan yi zhi er	103
+洪师傅	hong shi fu	102
+侯三	hou san	101
+扈十娘	hu shi niang	100
+花心成性	hua xin cheng xing	99
+缉盗指南	ji dao zhi nan	95
+鸡王争霸赛	ji wang zheng ba sai	98
+姬无病	ji wu bing	97
+姬无命	ji wu ming	96
+吉祥如意团圆球	ji xiang ru yi tuan yuan qiu	94
+江小道	jiang xiao dao	93
+焦桐卫	jiao tong wei	92
+金湘玉	jin xiang yu	91
+金银二老	jin yin er lao	90
+惊涛掌	jing tao zhang	89
+九香迷魂散	jiu xiang mi hun san	88
+绝世清官	jue shi qing guan	87
+咔叭交响乐	ka ba jiao xiang yue	86
+孔赋	kong fu	85
+口红行动	kou hong xing dong	84
+葵花点穴手	kui hua dian xue shou	83
+葵花解穴手	kui hua jie xue shou	82
+葵花派	kui hua pai	81
+老钱	lao qian	80
+老邢	lao xing	79
+雷老五	lei lao wu	78
+李大嘴	li da zui	77
+李秀莲	li xiu lian	76
+凌腾云	ling teng yun	75
+柳星雨	liu xing yu	74
+柳月云	liu yue yun	73
+龙门镖局	long men biao ju	72
+娄知县	lou zhi xian	71
+陆一鸣	lu yi ming	70
+马卓子	ma zhuo zi	69
+麦得劳	mai de lao	68
+美滴很	mei di hen	67
+美丽不打折	mei li bu da zhe	1
+摸骨	mo gu	66
+莫小宝	mo xiao bao	65
+慕容嫣	mu rong yan	64
+慕容子	mu rong zi	63
+南宫残花	nan gong can hua	62
+平谷一点红	ping gu yi dian hong	61
+七舅姥爷	qi jiu lao ye	60
+七侠镇	qi xia zhen	59
+钱夫人	qian fu ren	58
+清风	qing feng	57
+邱小冬	qiu xiao dong	56
+赛貂婵	sai diao chan	55
+杀青散	sha qing san	54
+傻缺	sha que	53
+善茬	shan cha	52
+上官云顿	shang guan yun dun	51
+尚儒客栈	shang ru ke zhan	50
+十八里铺	shi ba li pu	49
+石敢死	shi gan si	48
+时间委员会	shi jian wei yuan hui	47
+淑淑淑芬芬芬	shu shu shu fen fen fen	46
+四大长老	si da zhang lao	45
+嵩山左姥姥	song shan zuo lao lao	44
+泰瑞宝	tai rui bao	43
+桃花剑	tao hua jian	42
+佟伯达	tong bo da	40
+同福客栈	tong fu ke zhan	41
+佟石头	tong shi tou	39
+佟掌柜	tong zhang gui	38
+旺德福	wang de fu	37
+瘟鸡	wen ji	36
+我太富	wo tai fu	35
+吴守义	wu shou yi	34
+西凉河	xi liang he	33
+贤内助指南	xian nei zhu zhi nan	32
+小翠	xiao cui	31
+小郭姐姐	xiao guo jie jie	30
+小六	xiao liu	29
+小青	xiao qing	28
+谢步东	xie bu dong	27
+血淋淋的真相	xie lin lin de zhen xiang	21
+谢仲达	xie zhong da	26
+心灵老鸭汤	xin ling lao ya tang	25
+邢育森	xing yu sen	24
+虚招子	xu zhao zi	23
+玄铁菜刀	xuan tie cai dao	22
+迅雷刀法	xun lei dao fa	20
+燕小六	yan xiao liu	19
+杨蕙兰	yang hui lan	18
+怡红楼	yi hong lou	17
+殷十三	yin shi san	16
+油爆枇杷	you bao pi pa	15
+岳松涛	yue song tao	14
+贼祖宗	zei zu zong	13
+展红绫	zhan hong ling	12
+展堂	zhan tang	11
+掌柜滴	zhang gui di	10
+指如疾风	zhi ru ji feng	8
+知与读	zhi yu du	9
+周敦儒	zhou dun ru	7
+诸葛孔方	zhu ge kong fang	6
+祝小芸	zhu xiao yun	5
+追风	zhui feng	4
+子夜迷魂香	zi ye mi hun xiang	3
+左家庄	zuo jia zhuang	2

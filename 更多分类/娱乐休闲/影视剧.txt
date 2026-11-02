@@ -1,0 +1,99 @@
+# 词库名称: 影视剧
+# 词库分类: 电影
+# 词库描述: 影视剧大全
+# 词条样例: 暗算、孝庄秘史、康熙王朝、少年天子、武林外传
+# 解析词数: 92
+# 解析异常: 0
+
+爱了散了	ai le san le	75
+暗算	an suan	87
+白发魔女	bai fa mo nv	5
+白求恩	bai qiu en	4
+半路夫妻	ban lu fu qi	34
+碧血剑	bi xue jian	41
+不要跟陌生人说话	bu yao gen mo sheng ren shuo hua	50
+长恨歌	chang hen ge	55
+大汉天子	da han tian zi	83
+大明宫词	da ming gong ci	69
+大清后宫之还君明珠	da qing hou gong zhi hai jun ming zhu	91
+大宅门	da zhai men	46
+当婚姻走到尽头	dang hun yin zou dao jin tou	20
+当家的女人	dang jia de nv ren	23
+敌后武工队	di hou wu gong dui	61
+地下交通站	di xia jiao tong zhan	64
+房前屋后	fang qian wu hou	77
+给点阳光就灿烂	gei dian yang guang jiu can lan	6
+关中女人	guan zhong nv ren	21
+和平年代	he ping nian dai	22
+黑冰	hei bing	85
+黑洞	hei dong	86
+红楼梦	hong lou meng	10
+红罂粟	hong ying su	88
+红蜘蛛	hong zhi zhu	89
+徽娘宛心	hui niang wan xin	56
+魂断楼兰	hun duan lou lan	11
+家事如天	jia shi ru tian	47
+家有九凤	jia you jiu feng	76
+金粉世家	jin fen shi jia	57
+金色年华	jin se nian hua	53
+京华烟云	jing hua yan yun	59
+九品芝麻官	jiu pin zhi ma guan	31
+康熙王朝	kang xi wang chao	81
+康熙微服私访记	kang xi wei fu si fang ji	44
+控辩双方	kong bian shuang fang	16
+狼毒花	lang du hua	92
+浪漫的事	lang man de shi	28
+刘老根	liu lao gen	66
+鹿鼎记	lu ding ji	90
+梦回清河	meng hui qing he	24
+明天我不是羔羊	ming tian wo bu shi gao yang	51
+拿什么拯救你	na shen me zheng jiu ni	49
+女人不哭	nv ren bu ku	54
+牵手	qian shou	84
+钱王	qian wang	45
+乔家大院	qiao jia da yuan	27
+情定爱情海	qing ding ai qing hai	72
+情深深雨溕溕	qing shen shen yu meng meng	73
+人面桃花	ren mian tao hua	19
+三国演义	san guo yan yi	7
+上海风云	shang hai feng yun	32
+少年天子	shao nian tian zi	80
+射雕英雄传	she diao ying xiong zhuan	43
+神雕侠侣	shen diao xia lv	42
+十兄弟	shi xiong di	29
+书剑恩仇录	shu jian en chou lu	37
+双凤楼	shuang feng lou	26
+水浒传	shui hu zhuan	9
+死不瞑目	si bu ming mu	48
+天龙八部	tian long ba bu	39
+天若有情	tian ruo you qing	70
+铁齿铜牙纪晓岚	tie chi tong ya ji xiao lan	65
+铁道游击队	tie dao you ji dui	62
+铁色高原	tie se gao yuan	33
+危情实录	wei qing shi lu	15
+沃土	wo tu	13
+卧薪尝胆	wo xin chang dan	18
+武林外传	wu lin wai zhuan	78
+梧桐雨	wu tong yu	74
+无盐女	wu yan nv	52
+西游记	xi you ji	8
+侠客行	xia ke hang	36
+香樟树	xiang zhang shu	30
+笑傲江湖	xiao ao jiang hu	38
+小兵张嘎	xiao bing zhang ga	63
+孝庄秘史	xiao zhuang mi shi	82
+新上海滩	xin shang hai tan	35
+雪山飞狐	xue shan fei hu	40
+哑巴新娘	ya ba xin niang	60
+杨门虎将	yang men hu jiang	2
+倚天屠龙记	yi tian tu long ji	1
+玉卿嫂	yu qing sao	58
+宰相刘罗锅	zai xiang liu luo guo	67
+真爱之百万新娘	zhen ai zhi bai wan xin niang	68
+贞观长歌	zhen guan chang ge	79
+贞观之治	zhen guan zhi zhi	3
+真相	zhen xiang	17
+重案六组	zhong an liu zu	71
+中国式离婚	zhong guo shi li hun	25
+中国刑警	zhong guo xing jing	14
+诅咒	zu zhou	12

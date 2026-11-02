@@ -1,0 +1,149 @@
+# 词库名称: 死神·樱兰高校·金色的琴弦1
+# 词库分类: 动漫
+# 词库描述: 我觉得偶做的这个应该是最全面的了····
+# 词条样例: 流刃若火、石田雨龙、清音、死神
+# 解析词数: 142
+# 解析异常: 0
+
+阿散井恋次	a san jing lian ci	103
+岸尾大辅	an wei da fu	70
+安元洋贵	an yuan yang gui	73
+坂本真绫	ban ben zhen ling	113
+本田贵子	ben tian gui zi	75
+狛村队长	bo cun dui zhang	78
+狛村左阵	bo cun zuo zhen	13
+茶渡泰虎	cha du tai hu	136
+仛助	cha zhu	122
+紬屋雨	chou wu yu	52
+雏森桃	chu sen tao	107
+川上友子	chuan shang you zi	29
+椿鬼	chun gui	76
+慈楼坊	ci lou fang	8
+大川透	da chuan tou	33
+大前田希千和	da qian tian xi qian he	28
+大原	da yuan	60
+大冢明夫	da zhong ming fu	5
+稲田彻	dao tian che	12
+钉宫理惠	ding gong li hui	68
+队长大人	dui zhang da ren	79
+飞梅	fei mei	105
+飞田展男	fei tian zhan nan	44
+风花水月	feng hua shui yue	106
+凤镜夜	feng jing ye	118
+蜂梢绫	feng shao ling	128
+福利多	fu li duo	37
+福山润	fu shan run	90
+高木礼子	gao mu li zi	92
+宫田幸季	gong tian xing ji	20
+宫野真守	gong ye zhen shou	112
+谷山纪章	gu shan ji zhang	91
+孤天斩盾我拒绝	gu tian zhan dun wo ju jue	132
+古泽彻	gu ze che	16
+鬼道之烈火炮	gui dao zhi lie huo pao	82
+黑崎夏梨	hei qi xia li	59
+黑崎一护	hei qi yi hu	138
+黑崎一心	hei qi yi xin	62
+黑崎游子	hei qi you zi	58
+黑崎真咲	hei qi zhen xiao	61
+虎彻勇音	hu che yong yin	23
+虎音	hu yin	125
+花刈甚太	hua yi shen tai	53
+火无菊	huo wu ju	71
+吉良伊鹤	ji liang yi he	121
+吉罗晓彦	ji luo xiao yan	94
+加地葵	jia di kui	95
+樫井笙人	jian jing sheng ren	27
+将贵	jiang gui	14
+金色的琴弦	jin se de qin xian	98
+井上织姬	jing shang zhi ji	137
+久川绫	jiu chuan ling	24
+空气炮	kong qi pao	83
+蓝染总佑介	lan ran zong you jie	108
+理吉中井	li ji zhong jing	15
+莉莉	li li	69
+莉玲	li ling	46
+梁田清之	liang tian qing zhi	54
+流刃若火	liu ren ruo huo	130
+毛利前辈	mao li qian bei	116
+梅严	mei yan	65
+灭却师	mie que shi	133
+咆哮吧狒狒王蛇尾丸	pao xiao ba fei fei wang she wei wan	99
+浦原喜助	pu yuan xi zhu	57
+齐木美帆	qi mu mei fan	36
+千本樱	qian ben ying	102
+千本樱景严	qian ben ying jing yan	101
+青山穣	qing shan rang	21
+清音	qing yin	126
+雀蜂	que feng	127
+日野香穗子	ri ye xiang sui zi	93
+三木真一郎	san mu zhen yi lang	56
+森川智之	sen chuan zhi zhi	72
+山本元柳斋	shan ben yuan liu zhai	131
+山本元柳斋重国	shan ben yuan liu zhai zhong guo	32
+山口太郎	shan kou tai lang	30
+杉山纪彰	shan shan ji zhang	74
+山田花太郎	shan tian hua tai lang	80
+杉田智和	shan tian zhi he	42
+射场铁左	she chang tie zuo	11
+蛇尾丸	she wei wan	100
+神枪	shen qiang	123
+胜生真沙子	sheng sheng zhen sha zi	40
+生天目仁美	sheng tian mu ren mei	3
+始解	shi jie	140
+石田雨龙	shi tian yu long	135
+市丸银	shi wan yin	124
+狩矢神	shou shi shen	34
+双胞胎	shuang bao tai	110
+四大贵族	si da gui zu	89
+兕丹坊	si dan fang	7
+四枫院夜一	si feng yuan ye yi	48
+死神	si shen	142
+速水奖	su shui jiang	19
+碎蜂	sui feng	129
+藤冈春绯	teng gang chun fei	114
+田清之魂	tian qing zhi hun	64
+甜心前辈	tian xin qian bei	117
+万解	wan jie	141
+卫门西凛太郎	wei men xi lin tai lang	10
+握菱铁斋	wo ling tie zhai	55
+下屋则子	xia wu ze zi	51
+相马芳野	xiang ma fang ye	41
+香穗	xiang sui	97
+小菖	xiao chang	67
+小小的翅膀	xiao xiao de chi bang	111
+咲野俊介	xiao ye jun jie	38
+馨	xin	109
+朽木白哉	xiu mu bai zai	104
+朽木家	xiu mu jia	88
+须王环	xu wang huan	119
+雪野五月	xue ye wu yue	47
+夜一先生	ye yi xian sheng	50
+野猪	ye zhu	84
+一贯坂	yi guan ban	9
+伊江村八十千和	yi jiang cun ba shi qian he	22
+医疗小队	yi liao xiao dui	81
+伊势七绪	yi shi qi xu	4
+樱川朝惠	ying chuan chao hui	66
+樱井敏治	ying jing min zhi	1
+樱井孝宏	ying jing xiao hong	25
+樱兰高中	ying lan gao zhong	120
+游佐浩二	you zuo hao er	26
+宇田川	yu tian chuan	35
+宇田川稜	yu tian chuan leng	39
+圆乘寺辰房	yuan cheng si chen fang	2
+月森莲	yue sen lian	96
+藏人	zang ren	45
+斋藤志郎	zhai teng zhi lang	49
+斩月	zhan yue	134
+真殿光昭	zhen dian guang zhao	63
+之芭	zhi ba	43
+志波海燕	zhi bo hai yan	86
+志波空鹤	zhi bo kong he	85
+志波一族	zhi bo yi zu	87
+置鲇龙太郎	zhi nian long tai lang	17
+植之冢光邦	zhi zhi zhong guang bang	115
+中多和宏京乐春水	zhong duo he hong jing le chun shui	6
+终结	zhong jie	139
+冢田正昭	zhong tian zheng zhao	31
+佐久间红美	zuo jiu jian hong mei	18
+佐佐木修兵	zuo zuo mu xiu bing	77

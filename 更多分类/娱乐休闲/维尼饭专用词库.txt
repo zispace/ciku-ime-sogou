@@ -1,0 +1,278 @@
+# 词库名称: 维尼饭专用词库
+# 词库分类: 明星
+# 词库描述: 维尼饭和Khuntorian专属词库。
+# 词条样例: 维尼夫妇死忠饭、私生饭、我愿长醉不复醒、爱豆、百度维尼夫妇吧、尼小坤
+# 解析词数: 271
+# 解析异常: 0
+
+阿宝	a bao	176
+爱宝乐园加勒比海湾水上世界	ai bao le yuan jia le bi hai wan shui shang shi jie	100
+爱宝乐园恐怖屋	ai bao le yuan kong bu wu	28
+爱豆	ai dou	261
+爱频率	ai pin lv	131
+百度维尼夫妇吧	bai du wei ni fu fu ba	260
+百年黑醋	bai nian hei cu	26
+百日入住新家	bai ri ru zhu xin jia	3
+棒球试球	bang qiu shi qiu	1
+宝露露事件	bao lu lu shi jian	224
+北京市舞蹈大赛	bei jing shi wu dao da sai	180
+北舞三年级休学中	bei wu san nian ji xiu xue zhong	181
+补身汤	bu shen tang	39
+残酷史前奏曲	can ku shi qian zou qu	24
+蚕室棒球场开球	can shi bang qiu chang kai qiu	50
+昌原公演	chang yuan gong yan	123
+朝鲜日报专访	chao xian ri bao zhuan fang	43
+成为好爸爸之路	cheng wei hao ba ba zhi lu	166
+出发梦之队	chu fa meng zhi dui	133
+传递爱心便当	chuan di ai xin bian dang	156
+崔华静的电台	cui hua jing de dian tai	116
+崔江熙的提高音量	cui jiang xi de ti gao yin liang	83
+崔阳乐的飞镖赛	cui yang le de fei biao sai	22
+大神们	da shen men	197
+灯牌巡场	deng pai xun chang	211
+第一次夫妇旅行	di yi ci fu fu lv xing	171
+咚咚	dong dong	112
+东京伝说	dong jing yun shuo	97
+二哥推特	er ge tui te	217
+分析帝	fen xi di	195
+夫妇代言	fu fu dai yan	92
+夫妇开球	fu fu kai qiu	104
+夫妇同台	fu fu tong tai	250
+釜山见面会	fu shan jian mian hui	114
+釜山演唱会	fu shan yan chang hui	129
+釜山演唱会后台突袭	fu shan yan chang hui hou tai tu xi	63
+告白信	gao bai xin	223
+高雄大韩流演唱会	gao xiong da han liu yan chang hui	80
+歌谣大战	ge yao da zhan	160
+怪人宋	guai ren song	9
+广告采访访问	guang gao cai fang fang wen	127
+国际夫妇	guo ji fu fu	193
+哈困娜塔塔	ha kun na ta ta	198
+韩版旅行期刊	han ban lv xing qi kan	105
+韩流奥林匹克	han liu ao lin pi ke	82
+韩流庆祝节目	han liu qing zhu jie mu	173
+函数图	han shu tu	234
+好朋友事件	hao peng you shi jian	208
+鹤洞公园	he dong gong yuan	70
+合作舞台	he zuo wu tai	159
+黑饭	hei fan	266
+弘大	hong da	73
+弘益大学门前拍摄	hong yi da xue men qian pai she	187
+后台待机室	hou tai dai ji shi	91
+湖南卫视成人礼晚会	hu nan wei shi cheng ren li wan hui	30
+湖南卫视跨年演唱会连线	hu nan wei shi kua nian yan chang hui lian xian	76
+湖南卫视连线	hu nan wei shi lian xian	240
+华欣海滩	hua xin hai tan	58
+花腰新娘	hua yao xin niang	16
+回归特辑	hui gui te ji	98
+鸡血	ji xue	218
+济州岛新罗酒店	ji zhou dao xin luo jiu dian	56
+济洲岛之恋	ji zhou dao zhi lian	150
+加勒比海主题乐园	jia le bi hai zhu ti le yuan	27
+家务王甄选	jia wu wang zhen xuan	21
+假想结婚节目	jia xiang jie hun jie mu	205
+假想结婚生活	jia xiang jie hun sheng huo	186
+剪刀手	jian dao shou	247
+江边乐天超市采购	jiang bian le tian chao shi cai gou	59
+江南驾照考场	jiang nan jia zhao kao chang	68
+酱油瓶	jiang you ping	248
+江原道民宿	jiang yuan dao min su	71
+江原道铁原	jiang yuan dao tie yuan	49
+姐姐真漂亮	jie jie zhen piao liang	5
+金达莱营地	jin da lai ying di	55
+金正恩的巧克力	jin zheng en de qiao ke li	128
+九折饭	jiu zhe fan	93
+巨星生存	ju xing sheng cun	33
+跨年演唱会首尔连线	kua nian yan chang hui shou er lian xian	11
+坤爸	kun ba	178
+坤多利亚	kun duo li ya	256
+困儿	kun er	36
+坤女婿	kun nv xu	191
+坤推特	kun tui te	216
+困托利亚	kun tuo li ya	258
+劳模花美男	lao mo hua mei nan	35
+俩宝	lia bao	237
+练习生弱者淘汰赛	lian xi sheng ruo zhe tao tai sai	32
+卢洪哲电台	lu hong zhe dian tai	88
+鹭梁津炒年糕店	lu liang jin chao nian gao dian	66
+罗德奥街	luo de ao jie	45
+麻袋	ma dai	252
+麻袋旅	ma dai lv	219
+马尔代夫蜜月之旅	ma er dai fu mi yue zhi lv	140
+满地粉红	man di fen hong	253
+忙内	mang nei	226
+毛毛虫名字儿	mao mao chong ming zi er	228
+妹妹傻瓜	mei mei sha gua	34
+没有手夫妇	mei you shou fu fu	200
+迷你宝来相片	mi ni bao lai xiang pian	29
+明日的棒球之王	ming ri de bang qiu zhi wang	147
+明星金钟	ming xing jin zhong	185
+某一天心诉说着	mou yi tian xin su shuo zhe	6
+纳凉特辑	na liang te ji	199
+纳凉特辑拍摄	na liang te ji pai she	62
+奶教联合	nai jiao lian he	259
+南山之旅	nan shan zhi lv	170
+男神	nan shen	221
+尼灿	ni can	175
+尼坤	ni kun	235
+尼坤体	ni kun ti	42
+尼萌萌	ni meng meng	37
+尼日葵	ni ri kui	177
+你是此生最美景	ni shi ci sheng zui mei jing	264
+你洗坤	ni xi kun	254
+尼小坤	ni xiao kun	255
+年末舞台	nian mo wu tai	251
+年终夫妇合作舞台	nian zhong fu fu he zuo wu tai	153
+妞米兔	niu mi tu	204
+偶像的帝王芭提雅特辑	ou xiang de di wang ba ti ya te ji	106
+偶像军团红了她	ou xiang jun tuan hong le ta	31
+皮托利亚	pi tuo li ya	257
+坡州出版城亚洲中心	po zhou chu ban cheng ya zhou zhong xin	53
+朴庆林广播	pu qing lin guang bo	103
+朴素贤	pu su xian	84
+七日的奇迹	qi ri de qi ji	117
+茜米	qian mi	18
+签名事件	qian ming shi jian	243
+茜尼	qian ni	203
+茜茜	qian qian	213
+强心脏	qiang xin zang	118
+乔迁宴客	qiao qian yan ke	2
+青春不败	qing chun bu bai	121
+清凉里	qing liang li	72
+清溪川外婆腌菜	qing xi chuan wai po yan cai	51
+权儿	quan er	230
+全天候	quan tian hou	231
+热带惊雷	re dai jing lei	38
+热血男儿	re xue nan er	41
+人气歌谣	ren qi ge yao	90
+人气赏	ren qi shang	109
+日本大阪演唱会	ri ben da ban yan chang hui	79
+日本福冈演唱会	ri ben fu gang yan chang hui	99
+日韩音乐疯	ri han yin yue feng	125
+汝矣岛	ru yi dao	74
+汝矣岛结婚典礼	ru yi dao jie hun dian li	46
+软体公主	ruan ti gong zhu	13
+三寺春	san si chun	17
+三星洞	san xing dong	69
+三星演唱会	san xing yan chang hui	119
+傻瓜坤	sha gua kun	212
+傻帽	sha mao	249
+山东青岛	shan dong qing dao	182
+上午团	shang wu tuan	232
+少时	shao shi	174
+神童朴奎利的深深打破	shen tong pu kui li de shen shen da po	102
+沈阳行	shen yang xing	115
+生菜的战争	sheng cai de zhan zheng	142
+世界夫妇	shi jie fu fu	188
+水上乐园广告拍摄	shui shang le yuan guang gao pai she	48
+说唱传授	shuo chang chuan shou	25
+思念团	si nian tuan	210
+私生饭	si sheng fan	265
+四字成语对决	si zi cheng yu dui jue	155
+宋尼	song ni	202
+宋茜	song qian	236
+宋茜茜	song qian qian	14
+宋阳光	song yang guang	207
+泰国炒粉	tai guo chao fen	96
+泰国的家里拜访	tai guo de jia li bai fang	89
+泰国旅游局新闻发布会	tai guo lv you ju xin wen fa bu hui	124
+泰国婆家拜访	tai guo po jia bai fang	161
+泰国婆家初见面	tai guo po jia chu jian mian	162
+泰国王子	tai guo wang zi	220
+泰国形象大使	tai guo xing xiang da shi	40
+泰国之旅	tai guo zhi lv	158
+台球之神	tai qiu zhi shen	143
+台湾大韩流演唱会	tai wan da han liu yan chang hui	126
+糖醋肉大餐	tang cu rou da can	163
+塘厦	tang xia	8
+天动事件	tian dong shi jian	245
+天使坤	tian shi kun	179
+玩卡丁车后吃炒年糕	wan ka ding che hou chi chao nian gao	167
+王道饭	wang dao fan	192
+伟大的诞生	wei da de dan sheng	107
+维多利亚	wei duo li ya	120
+唯饭	wei fan	267
+维尼博	wei ni bo	225
+维尼夫妇	wei ni fu fu	271
+维尼夫妇初相遇纪念日	wei ni fu fu chu xiang yu ji nian ri	138
+维尼夫妇共同主持	wei ni fu fu gong tong zhu chi	78
+维尼夫妇婚礼纪念日	wei ni fu fu hun li ji nian ri	135
+维尼夫妇戒指求婚纪念日	wei ni fu fu jie zhi qiu hun ji nian ri	136
+维尼夫妇开球	wei ni fu fu kai qiu	44
+维尼夫妇两周年纪念日	wei ni fu fu liang zhou nian ji nian ri	134
+维尼夫妇热血饭	wei ni fu fu re xue fan	270
+维尼夫妇死忠饭	wei ni fu fu si zhong fan	268
+维尼夫妇同台主持	wei ni fu fu tong tai zhu chi	77
+维尼夫妇一百天录影	wei ni fu fu yi bai tian lu ying	61
+维尼夫妇一周年婚纱照	wei ni fu fu yi zhou nian hun sha zhao	146
+维尼夫妇一周年纪念日	wei ni fu fu yi zhou nian ji nian ri	137
+维尼夫妇真爱	wei ni fu fu zhen ai	238
+维尼们	wei ni men	229
+维尼男饭	wei ni nan fan	209
+维尼热血饭	wei ni re xue fan	269
+维尼死忠饭	wei ni si zhong fan	227
+维尼同台出席	wei ni tong tai chu xi	111
+维尼真爱	wei ni zhen ai	239
+温居料理	wen ju liao li	57
+我结	wo jie	242
+我结中毛毛虫	wo jie zhong mao mao chong	75
+我老公的釜山演唱会	wo lao gong de fu shan yan chang hui	165
+我们变成夫妇了	wo men bian cheng fu fu le	172
+我们的幸福时光	wo men de xing fu shi guang	139
+我们结婚了	wo men jie hun le	241
+我们去逃亡了	wo men qu tao wang le	164
+我们是记者	wo men shi ji zhe	149
+我愿长醉不复醒	wo yuan chang zui bu fu xing	263
+五花肉	wu hua rou	214
+舞台突袭	wu tai tu xi	157
+武藏小山道馆	wu zang xiao shan dao guan	19
+武藏小山圆顶商店街	wu zang xiao shan yuan ding shang dian jie	20
+细节帝	xi jie di	196
+狎鸥亭	xia ou ting	65
+狎鸥亭拍摄婚纱照	xia ou ting pai she hun sha zhao	47
+下午团	xia wu tuan	233
+现在我除了她没有别人	xian zai wo chu le ta mei you bie ren	85
+香蕉灿	xiang jiao can	95
+小黑猫	xiao hei mao	201
+小黑屋	xiao hei wu	67
+小热裤	xiao re ku	262
+小水晶	xiao shui jing	94
+小宋	xiao song	15
+消息搬运帝	xiao xi ban yun di	194
+小鱼饼	xiao yu bing	184
+新春亚洲行韩国站	xin chun ya zhou xing han guo zhan	10
+新加坡韩流演唱会	xin jia po han liu yan chang hui	113
+新手料理师	xin shou liao li shi	152
+玄英的正午时光	xuan ying de zheng wu shi guang	101
+雅加达演唱会	ya jia da yan chang hui	81
+雅音	ya yin	7
+演唱会后约会	yan chang hui hou yue hui	64
+演艺大赏	yan yi da shang	110
+演艺家中介访问	yan yi jia zhong jie fang wen	132
+演艺通信	yan yi tong xin	122
+野兽团	ye shou tuan	215
+一年零三个月	yi nian ling san ge yue	183
+一日美食记者任务	yi ri mei shi ji zhe ren wu	54
+乙旺里海水浴场	yi wang li hai shui yu chang	60
+一位受赏	yi wei shou shang	86
+一周的恋人	yi zhou de lian ren	23
+一周恋人	yi zhou lian ren	244
+尹美莱夫妇	yin mei lai fu fu	141
+营养中心餐厅	ying yang zhong xin can ting	52
+有妇男	you fu nan	222
+游艇约会	you ting yue hui	4
+与亚当夫妇约会	yu ya dang fu fu yue hui	169
+原州滑雪场公演	yuan zhou hua xue chang gong yan	108
+招待国家选手	zhao dai guo jia xuan shou	148
+真爱党	zhen ai dang	206
+郑善姬电台	zheng shan ji dian tai	87
+纸条事件	zhi tiao shi jian	246
+制作意大利面	zhi zuo yi da li mian	154
+中国成员	zhong guo cheng yuan	189
+中国姐姐	zhong guo jie jie	12
+中泰混血儿	zhong tai hun xue er	190
+最佳充电	zui jia chong dian	144
+最佳婚礼	zui jia hun li	145
+最佳驾驶员	zui jia jia shi yuan	151
+最强夫妇恐怖特辑	zui qiang fu fu kong bu te ji	168
+左手无名指上的指甲	zuo shou wu ming zhi shang de zhi jia	130

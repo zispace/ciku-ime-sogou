@@ -1,0 +1,97 @@
+# 词库名称: 安达充
+# 词库分类: 动漫
+# 词库描述: 由安达充主题论坛友情制作 http://cf.yycomic.net
+# 词条样例: 安达勉、城山、义明、食客
+# 解析词数: 90
+# 解析异常: 0
+
+安达	an da	67
+安达充	an da chong	66
+安达勉	an da mian	84
+白夏	bai xia	19
+棒球英豪	bang qiu ying hao	79
+北野京太郎	bei ye jing tai lang	14
+比吕	bi lv	86
+城山	cheng shan	76
+赤石	chi shi	43
+村木	cun mu	22
+大和	da he	11
+达也	da ye	89
+大知	da zhi	4
+大竹文雄	da zhu wen xiong	54
+单行本	dan xing ben	32
+岛田	dao tian	1
+岛修	dao xiu	51
+东雄平	dong xiong ping	38
+二之宫	er zhi gong	9
+高杉勇作	gao shan yong zuo	53
+古屋	gu wu	5
+关和明	guan he ming	13
+广田胜利	guang tian sheng li	36
+圭介	gui jie	10
+国见	guo jian	87
+国见比吕	guo jian bi lv	63
+好逑双物语	hao qiu shuang wu yu	78
+和也	he ye	88
+黑木武	hei mu wu	41
+虹色辣椒	hong se la jiao	33
+岬新一	jia xin yi	48
+间崎	jian qi	25
+箭艺	jian yi	68
+久米	jiu mi	12
+橘英雄	ju ying xiong	82
+里美梓	li mei zi	35
+里山活树	li shan huo shu	50
+龙旺	long wang	29
+龙一	long yi	26
+鹿岛	lu dao	24
+冒险少年	mao xian shao nian	18
+美树本伸	mei shu ben shen	40
+美雪	mei xue	83
+明和	ming he	71
+明青学园	ming qing xue yuan	16
+木根	mu gen	74
+木根龙太郎	mu gen long tai lang	52
+齐藤	qi teng	6
+千川	qian chuan	73
+千田圭一郎	qian tian gui yi lang	56
+芹泽	qin ze	3
+荣京	rong jing	72
+荣泉	rong quan	7
+若松	ruo song	28
+三原佐知子	san yuan zuo zhi zi	21
+上衫	shang shan	90
+上衫达也	shang shan da ye	65
+上衫和也	shang shan he ye	64
+食客	shi ke	80
+矢内清美	shi nei qing mei	20
+树多村光	shu duo cun guang	47
+水森	shui sen	23
+松平孝太郎	song ping xiao tai lang	44
+土风舞	tu feng wu	69
+文化祭	wen hua ji	70
+我爱芳邻	wo ai fang lin	15
+西村	xi cun	42
+小仓	xiao cang	39
+新见克也	xin jian ke ye	55
+新田	xin tian	60
+新田明男	xin tian ming nan	59
+星秀	xing xiu	30
+幸运四叶草	xing yun si ye cao	34
+兄代父职	xiong dai fu zhi	27
+绪方刚	xu fang gang	49
+须见工	xu jian gong	17
+亚美	ya mei	8
+野田	ye tian	81
+野田敦	ye tian dun	61
+一话	yi hua	31
+义明	yi ming	75
+雨宫	yu gong	85
+雨宫雅玲	yu gong ya ling	62
+裕司	yu si	2
+月形耕平	yue xing geng ping	37
+支仓三木雄	zhi cang san mu xiong	46
+志水仁	zhi shui ren	45
+最后的冠军	zui hou de guan jun	77
+佐川	zuo chuan	58
+佐川周二	zuo chuan zhou er	57

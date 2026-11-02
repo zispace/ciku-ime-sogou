@@ -1,0 +1,76 @@
+# 词库名称: 死神辞书
+# 词库分类: 动漫
+# 词库描述: 死神辞书，我的就是你的。
+# 词条样例: 志波岩鹫、黑崎夏梨、黑崎游子、茶渡泰虎
+# 解析词数: 69
+# 解析异常: 0
+
+阿散井恋次	a san jing lian ci	68
+白雷	bai lei	3
+狛村左阵	bo cun zuo zhen	23
+苍火坠	cang huo zhui	1
+草鹿八千留	cao lu ba qian liu	48
+茶渡泰虎	cha du tai hu	56
+赤火炮	chi huo pao	2
+紬屋雨	chou wu yu	35
+雏森桃	chu sen tao	47
+大前田希千代	da qian tian xi qian dai	28
+缚道	fu dao	4
+浮竹	fu zhu	43
+浮竹十四郎	fu zhu shi si lang	42
+更木剑八	geng mu jian ba	55
+观音寺	guan yin si	33
+鬼道	gui dao	6
+黑崎夏梨	hei qi xia li	63
+黑崎一护	hei qi yi hu	64
+黑崎一心	hei qi yi xin	61
+黑崎游子	hei qi you zi	62
+黑崎真咲	hei qi zhen xiao	60
+红姬	hong ji	7
+花太郎	hua tai lang	26
+花刈甚太	hua yi shen tai	36
+荒巻真木造	huang juan zhen mu zao	20
+吉良	ji liang	59
+假面	jia mian	14
+假面军团	jia mian jun tuan	15
+健根	jian gen	31
+京乐春水	jing le chun shui	22
+井上织姫	jing shang zhi zhen	66
+蓝染	lan ran	25
+蓝染惣右介	lan ran zong you jie	24
+龙贵	long gui	41
+露琪亚	lu qi ya	69
+茂雄	mao xiong	32
+涅茧利	nie jian li	19
+破道	po dao	5
+破面	po mian	16
+浦原喜助	pu yuan xi zhu	65
+千本樱	qian ben ying	9
+千鹤	qian he	39
+浅田启吾	qian tian qi wu	37
+日番谷冬狮郎	ri fan gu dong shi lang	49
+山本元柳斋	shan ben yuan liu zhai	45
+山田花太郎	shan tian hua tai lang	46
+石田雨龙	shi tian yu long	67
+市丸银	shi wan yin	17
+瞬步	shun bu	11
+四枫院夜一	si feng yuan ye yi	51
+死神	si shen	13
+松本乱菊	song ben luan ju	18
+碎蜂	sui feng	44
+桃原	tao yuan	30
+铁齐	tie qi	34
+卐解	wan jie	12
+小岛水色	xiao dao shui se	38
+袖白雪	xiu bai xue	8
+朽木白哉	xiu mu bai zai	58
+朽木露琪亚	xiu mu lu qi ya	57
+一番队	yi fan dui	29
+伊势七绪	yi shi qi xu	21
+勇音	yong yin	27
+有泽龙贵	you ze long gui	40
+斩魄刀	zhan po dao	10
+斩月	zhan yue	54
+志波海燕	zhi bo hai yan	52
+志波空鶴	zhi bo kong he	50
+志波岩鹫	zhi bo yan jiu	53

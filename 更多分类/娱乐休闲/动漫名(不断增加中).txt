@@ -1,0 +1,94 @@
+# 词库名称: 动漫名(不断增加中)
+# 词库分类: 动漫
+# 词库描述: 不是很全呐.希望大家给补充.如果喜欢.就下载下来吧.嘿嘿嘿嘿嘿
+# 词条样例: 火影忍者、海贼王、游戏王、飞轮少年、凉宫春日的忧郁
+# 解析词数: 87
+# 解析异常: 0
+
+爱丽丝学园	ai li si xue yuan	58
+百变小樱	bai bian xiao ying	34
+不可思议的游戏	bu ke si yi de you xi	57
+超魔神英雄传	chao mo shen ying xiong zhuan	55
+虫师	chong shi	65
+宠物小精灵	chong wu xiao jing ling	56
+虫之歌	chong zhi ge	64
+大剑	da jian	53
+地狱少女	di yu shao nv	72
+东京猫猫	dong jing mao mao	52
+飞轮少年	fei lun shao nian	73
+风之少女艾米莉	feng zhi shao nv ai mi li	51
+风之圣痕	feng zhi sheng hen	50
+钢铁三国志	gang tie san guo zhi	47
+钢之炼金术师	gang zhi lian jin shu shi	63
+高达	gao da	81
+灌篮高手	guan lan gao shou	49
+鬼眼狂刀	gui yan kuang dao	48
+海贼王	hai zei wang	85
+黑之契约者	hei zhi qi yue zhe	62
+幻影少年	huan ying shao nian	6
+火影忍者	huo ying ren zhe	86
+家庭教师	jia ting jiao shi	45
+健康全裸游泳社	jian kang quan luo you yong she	41
+僵尸借贷	jiang shi jie dai	42
+结界师	jie jie shi	44
+今天开始做魔王	jin tian kai shi zuo mo wang	69
+金田一少年事件簿	jin tian yi shao nian shi jian bu	43
+军曹	jun cao	46
+濑户之花嫁	lai hu zhi hua jia	38
+浪客剑心	lang ke jian xin	70
+凉宫春日的忧郁	liang gong chun ri de you yu	71
+零之使魔	ling zhi shi mo	39
+龙珠	long zhu	40
+乱马	luan ma	37
+名侦探柯南	ming zhen tan ke nan	82
+魔法少女奈叶	mo fa shao nv nai ye	35
+南家三姐妹	nan jia san jie mei	33
+叛逆的鲁鲁修	pan ni de lu lu xiu	74
+棋魂	qi hun	68
+蔷薇少女	qiang wei shao nv	36
+驱魔少年	qu mo shao nian	77
+全金属狂潮	quan jin shu kuang chao	32
+犬夜叉	quan ye cha	67
+全职猎人	quan zhi lie ren	66
+热带雨林的爆笑生活	re dai yu lin de bao xiao sheng huo	30
+人型电脑天使心	ren xing dian nao tian shi xin	31
+人鱼的旋律	ren yu de xuan lv	29
+闪灵二人组	shan ling er ren zu	25
+少年阴阳师	shao nian yin yang shi	76
+神风怪盗贞德	shen feng guai dao zhen de	24
+噬魂师	shi hun shi	4
+史上最强弟子兼一	shi shang zui qiang di zi jian yi	27
+史上最强新娘	shi shang zui qiang xin niang	54
+数码宝贝	shu ma bao bei	2
+数码暴龙	shu ma bao long	26
+水果篮子	shui guo lan zi	28
+死神	si shen	87
+死亡笔记	si wang bi ji	75
+天地无用	tian di wu yong	20
+天上天下	tian shang tian xia	23
+天使怪盗	tian shi guai dao	21
+天使禁猎区	tian shi jin lie qu	22
+通灵王	tong ling wang	61
+完美小姐进化论	wan mei xiao jie jin hua lun	17
+网球王子	wang qiu wang zi	80
+武器种族传说	wu qi zhong zu chuan shuo	19
+武装炼金	wu zhuang lian jin	18
+吸血鬼骑士	xi xue gui qi shi	5
+新世纪福音战士	xin shi ji fu yin zhan shi	13
+幸运星	xing yun xing	14
+秀逗魔导士	xiu dou mo dao shi	1
+旋风管家	xuan feng guan jia	15
+寻找满月	xun zhao man yue	16
+妖精的旋律	yao jing de xuan lv	79
+一骑当千	yi ji dang qian	11
+银河英雄传说	yin he ying xiong chuan shuo	7
+银魂	yin hun	60
+隐之王	yin zhi wang	3
+樱兰高校男公关部	ying lan gao xiao nan gong guan bu	59
+游戏王	you xi wang	78
+幽游白书	you you bai shu	10
+月面兔兵器米娜	yue mian tu bing qi mi na	12
+再见绝望先生	zai jian jue wang xian sheng	8
+植木的法则	zhi mu de fa ze	9
+灼眼的夏娜	zhuo yan de xia na	83
+最游记	zui you ji	84

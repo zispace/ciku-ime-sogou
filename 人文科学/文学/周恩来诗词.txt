@@ -1,0 +1,92 @@
+# 词库名称: 周恩来诗词
+# 词库分类: 诗词歌赋
+# 词库描述: 周恩来经典诗词
+# 词条样例: 极目青郊外、樱花红陌上、茫茫大陆起风云、举国昏沉岂足云、邃密群科济世穷、难酬蹈海亦英雄
+# 解析词数: 85
+# 解析异常: 0
+
+百炼千锤斗士风	bai lian qian chui dou shi feng	50
+白头休志短	bai tou xiu zhi duan	7
+博浪踵相踪	bo lang zhong xiang zong	81
+持螯下酒话当年	chi ao xia jiu hua dang nian	42
+虫声唧唧不堪闻	chong sheng ji ji bu kan wen	72
+春日偶成二首	chun ri ou cheng er shou	85
+次皞如夫子伤时事原韵	ci hao ru fu zi shang shi shi yuan yun	76
+村残草木深	cun can cao mu shen	12
+村望	cun wang	14
+大江歌罢掉头东	da jiang ge ba diao tou dong	70
+大乐天抱小乐天	da le tian bao xiao le tian	65
+待得归农功满日	dai de gui nong gong man ri	39
+道义争担敢息肩	dao yi zheng dan gan xi jian	40
+东风催异客	dong feng cui yi ke	36
+粉身碎骨英雄气	fen shen sui gu ying xiong qi	51
+烽火连岁月	feng huo lian sui yue	9
+负笈津门岂偶然	fu ji jin men qi ou ran	44
+感时勿落泪	gan shi wu luo lei	11
+孤雁入寥天	gu yan ru liao tian	22
+观时热血浓	guan shi re xue nong	57
+国破山河在	guo po shan he zai	13
+华年惜绿鬓	hua nian xi lv bin	60
+华师尽扫列强日	hua shi jin sao lie qiang ri	2
+患除贺更新	huan chu he geng xin	6
+欢迎和追念	huan ying he zhui nian	52
+急流让尔贤	ji liu rang er xian	24
+极目青郊外	ji mu qing jiao wai	84
+江南一叶	jiang nan yi ye	17
+捷报飞传告鳌翁	jie bao fei chuan gao ao weng	1
+捷书抵万金	jie shu di wan jin	8
+举国昏沉岂足云	ju guo hun chen qi zu yun	74
+君独著先鞭	jun du zhu xian bian	26
+临歧意怅然	lin qi yi chang ran	20
+柳叶绿池边	liu ye lv chi bian	79
+茫茫大陆起风云	mang mang da lu qi feng yun	75
+扪虱倾谈惊四座	men shi qing tan jing si zuo	43
+面壁十年图破壁	mian bi shi nian tu po bi	68
+难酬蹈海亦英雄	nan chou dao hai yi ying xiong	67
+南浦唱骊歌	nan pu chang li ge	35
+其二	qi er	37
+其三	qi san	28
+其一	qi yi	46
+千古奇冤	qian gu qi yuan	18
+群鸦恋晚树	qun ya lian wan shu	23
+上天入地建奇功	shang tian ru di jian qi gong	48
+誓叫寇惊心	shi jiao kou jing xin	10
+诗思飞何处	shi si fei he chu	54
+双乐天图	shuang le tian tu	66
+送蓬仙兄返里有感	song peng xian xiong fan li you gan	47
+邃密群科济世穷	sui mi qun ke ji shi qiong	69
+他年预卜买邻钱	ta nian yu bu mai lin qian	38
+同侪争疾走	tong chai zheng ji zou	27
+同室操戈	tong shi cao ge	16
+为江南死国难者志哀	wei jiang nan si guo nan zhe zhi ai	19
+惟有交游旧	wei you jiao you jiu	21
+吾侪争见九州同	wu chai zheng jian jiu zhou tong	3
+无成惭画虎	wu cheng can hua hu	56
+无题大江歌罢掉头东	wu ti da jiang ge ba diao tou dong	71
+无题华年惜绿鬓	wu ti hua nian xi lv bin	61
+午夜啸青锋	wu ye xiao qing feng	59
+嘻嘻哈哈乐一天	xi xi ha ha le yi tian	64
+献翁	xian weng	5
+险夷不变应尝胆	xian yi bu bian ying chang dan	41
+相逢萍水亦前缘	xiang feng ping shui yi qian yuan	45
+相煎何急	xiang jian he ji	15
+相思又一年	xiang si you yi nian	77
+消魂梦一柯	xiao hun meng yi ke	33
+欣喜前尘影	xin xi qian chen ying	30
+星离成恨事	xing li cheng hen shi	32
+学道雄心淡	xue dao xiong xin dan	58
+烟霾布正浓	yan mai bu zheng nong	83
+燕子声声里	yan zi sheng sheng li	78
+一天不见小乐天	yi tian bu jian xiao le tian	63
+一天想煞大乐天	yi tian xiang sha da le tian	62
+因缘文字多	yin yuan wen zi duo	29
+樱花红陌上	ying hua hong mo shang	80
+有待爱潜龙	you dai ai qian long	55
+云散奈愁何	yun san nai chou he	31
+云山几万重	yun shan ji wan zhong	53
+战火洗劫万室空	zhan huo xi jie wan shi kong	4
+中原方逐鹿	zhong yuan fang zhu lu	82
+转眼人千里	zhuan yan ren qian li	34
+走石飞沙留侠迹	zou shi fei sha liu xia ji	49
+最是伤心秋又到	zui shi shang xin qiu you dao	73
+作嫁怜侬拙	zuo jia lian nong zhuo	25

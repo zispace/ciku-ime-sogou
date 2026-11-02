@@ -1,0 +1,15 @@
+# 词库名称: 金庸武侠小说女主角姓名
+# 词库分类: 武侠
+# 词库描述: 不是很全面，希望有更多的金庸武侠爱好者一起编辑
+# 词条样例: 钟灵、水笙、袁紫衣、程灵素、王语嫣
+# 解析词数: 8
+# 解析异常: 0
+
+程灵素	cheng ling su	8
+凌霜华	ling shuang hua	4
+苗若兰	miao ruo lan	6
+木婉清	mu wan qing	2
+水笙	shui sheng	5
+王语嫣	wang yu yan	3
+袁紫衣	yuan zi yi	7
+钟灵	zhong ling	1

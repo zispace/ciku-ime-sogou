@@ -1,0 +1,12 @@
+# 词库名称: 冷风诗词集
+# 词库分类: 诗词歌赋
+# 词库描述: 冷风诗词集是郭冷风所著
+# 词条样例: 冷风诗词、冷风诗词集、郭起鹭、郭博瀛、博赢网络
+# 解析词数: 5
+# 解析异常: 0
+
+博赢网络	bo ying wang luo	1
+郭博瀛	guo bo ying	2
+郭起鹭	guo qi lu	3
+冷风诗词	leng feng shi ci	5
+冷风诗词集	leng feng shi ci ji	4

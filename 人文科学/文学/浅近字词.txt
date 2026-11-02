@@ -1,0 +1,13 @@
+# 词库名称: 浅近字词
+# 词库分类: 实用写作
+# 词库描述: 添加一些写作常用的浅近字词
+# 词条样例: 白云深深、漱雪碎玉、古静如素、默然许久、微风扑面
+# 解析词数: 6
+# 解析异常: 0
+
+白云深深	bai yun shen shen	2
+古静如素	gu jing ru su	6
+孤绝苍翠	gu jue cang cui	1
+默然许久	mo ran xu jiu	5
+漱雪碎玉	shu xue sui yu	3
+微风扑面	wei feng pu mian	4

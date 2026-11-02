@@ -1,0 +1,13 @@
+# 词库名称: 古代名篇
+# 词库分类: 诗词歌赋
+# 词库描述: 古代名篇
+# 词条样例: 洛神赋、逍遥游、易经、道德经、谏逐客书
+# 解析词数: 6
+# 解析异常: 0
+
+道德经	dao de jing	3
+谏逐客书	jian zhu ke shu	5
+洛神赋	luo shen fu	6
+滕王阁序	teng wang ge xu	4
+逍遥游	xiao yao you	2
+易经	yi jing	1

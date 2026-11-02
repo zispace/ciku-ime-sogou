@@ -1,0 +1,12 @@
+# 词库名称: 风雨无阻
+# 词库分类: 奇幻玄幻
+# 词库描述: 创作！
+# 词条样例: 幻漠沙海、龙方、风灵草、雷王决、凝真境
+# 解析词数: 5
+# 解析异常: 0
+
+风灵草	feng ling cao	3
+幻漠沙海	huan mo sha hai	5
+雷王决	lei wang jue	2
+龙方	long fang	4
+凝真境	ning zhen jing	1

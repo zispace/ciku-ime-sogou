@@ -1,0 +1,276 @@
+# 词库名称: 张衡诗选
+# 词库分类: 诗词歌赋
+# 词库描述: 张衡诗词精选
+# 词条样例: 天地烟煴、百卉含蘤、精魂回移、杨柳何依依、怨诗、猗猗秋兰植彼中阿
+# 解析词数: 269
+# 解析异常: 0
+
+阿滥堆中唤客愁	a lan dui zhong huan ke chou	3
+蔼蔼多士	ai ai duo shi	52
+翱翔萃我枝	ao xiang cui wo zhi	253
+百卉含蘤	bai hui han hua	264
+百年终有尽	bai nian zhong you jin	233
+百鸟自南归	bai niao zi nan gui	254
+白首齐生	bai shou qi sheng	67
+拜像见须眉	bai xiang jian xu mei	221
+白云增梦思	bai yun zeng meng si	219
+班马传纪	ban ma chuan ji	60
+薄言采藻	bo yan cai zao	21
+不才勉自竭	bu cai mian zi jie	117
+不损廪饩	bu sun lin xi	18
+不惜药成仙	bu xi yao cheng xian	214
+参赞经纬	can zan jing wei	74
+侧身北望涕沾巾	ce shen bei wang ti zhan jin	127
+侧身东望涕沾翰	ce shen dong wang ti zhan han	148
+侧身南望涕沾襟	ce shen nan wang ti zhan jin	141
+侧身西望涕沾裳	ce shen xi wang ti zhan shang	134
+长夜泉台黑	chang ye quan tai hei	187
+超轶姚姒	chao yi yao si	56
+陈君昨从江右归	chen jun zuo cong jiang you gui	175
+驰骋帝轨	chi cheng di gui	44
+蚩蚩熙熙	chi chi xi xi	87
+重屋丹绮	chong wu dan qi	50
+畴克大庇	chou ke da bi	12
+绸缪主中馈	chou mou zhu zhong kui	115
+出入槐市	chu ru huai shi	14
+处子怀春	chu zi huai chun	261
+出足弃履	chu zu qi lv	26
+川竭珠逃	chuan jie zhu tao	35
+榱桷得宜	cui jue de yi	17
+萃于山趾	cui yu shan zhi	180
+大火流兮草虫鸣	da huo liu xi cao chong ming	96
+道不坠地	dao bu zhui di	24
+道隐冥默	dao yin ming mo	89
+道有中否	dao you zhong fou	40
+得充君后房	de chong jun hou fang	120
+德星难再聚	de xing nan zai ju	226
+鞮芬以狄香	di fen yi di xiang	108
+典谟训话	dian mo xun hua	79
+椟破玉毁	du po yu hui	34
+堆案盈几	dui an ying ji	46
+二妙手谁抗	er miao shou shui kang	197
+尔雅同风	er ya tong feng	59
+二月冰寒水不流	er yue bing han shui bu liu	207
+繁霜降兮草木零	fan shuang jiang xi cao mu ling	95
+非此乔木	fei ci qiao mu	13
+非我宗匠	fei wo zong jiang	11
+分付蓼花风	fen fu liao hua feng	228
+奉礼助蒸尝	feng li zhu zheng chang	114
+风流委靡	feng liu wei mi	64
+负蛉口耳	fu ling kou er	28
+干霄危石噀飞湍	gan xiao wei shi xun fei tuan	243
+高下华灯光	gao xia hua deng guang	106
+歌浩浩阳春发	ge hao hao yang chun fa	257
+歌皇皇者凤	ge huang huang zhe feng	183
+歌惊雄逝兮孤雌翔	ge jing xiong shi xi gu ci xiang	240
+歌天地烟煴	ge tian di yin yun	266
+躬服仁义	gong fu ren yi	76
+公死可无憾	gong si ke wu han	193
+古木千章荫浅滩	gu mu qian zhang yin qian tan	244
+观鹳雅鸦	guan guan ya ya	31
+寒鸿初动塞云收	han hong chu dong sai yun shou	4
+汉兴购求	han xing gou qiu	63
+浩浩阳春发	hao hao yang chun fa	256
+好画如逢不论价	hao hua ru feng bu lun jia	154
+何当乘兴去相寻	he dang cheng xing qu xiang xun	153
+何为怀忧心烦劳	he wei huai you xin fan lao	144
+何为怀忧心烦惋	he wei huai you xin fan wan	123
+何为怀忧心烦怏	he wei huai you xin fan yang	137
+何为怀忧心烦纡	he wei huai you xin fan yu	130
+何物坏宅	he wu huai zhai	39
+何须满百龄	he xu man bai ling	190
+何以报之明月珠	he yi bao zhi ming yue zhu	132
+何以报之青玉案	he yi bao zhi qing yu wan	125
+何以报之双玉盘	he yi bao zhi shuang yu pan	139
+何以报之英琼瑶	he yi bao zhi ying qiong yao	146
+鸿蒙拊髀	hong meng fu bi	84
+皇皇者凤	huang huang zhe feng	182
+回首家园春色断	hui shou jia yuan chun se duan	206
+混沌未死	hun dun wei si	90
+浑浑无拟	hun hun wu ni	78
+记得吴江归棹晚	ji de wu jiang gui zhao wan	2
+际海薄天	ji hai bo tian	55
+吉事有祥	ji shi you xiang	178
+肩摩踵接	jian mo zhong jie	15
+贱妾职所当	jian qie zhi suo dang	116
+结绳而治	jie sheng er zhi	86
+精魂夺鬼工	jing hun duo gui gong	234
+精魂回移	jing hun hui yi	260
+经揭日月	jing jie ri yue	73
+景趣无穷来宛转	jing qu wu qiong lai wan zhuan	163
+经史阁四言诗	jing shi ge si yan shi	92
+惊雄逝兮孤雌翔	jing xiong shi xi gu ci xiang	239
+鸠工损资	jiu gong sun zi	19
+九流说铃	jiu liu shuo ling	71
+酒旗摇曳朝日晴	jiu qi yao ye zhao ri qing	169
+雎鸠相和	ju jiu xiang he	262
+君家旧住桥子东	jun jia jiu zhu qiao zi dong	159
+君视黄金犹土苴	jun shi huang jin you tu ju	155
+凯声已过赫连台	kai sheng yi guo he lian tai	201
+客忆芹边脍	ke yi qin bian kuai	224
+恐栗若探汤	kong li ruo tan tang	118
+孔墙巍巍	kong qiang wei wei	51
+口诵臆记	kou song yi ji	66
+兰薰颜冉	lan xun yan ran	43
+乐莫斯夜乐	le mo si ye le	99
+列图陈枕张	lie tu chen zhen zhang	104
+临归风兮思故乡	lin gui feng xi si gu xiang	238
+林下何人扫落花	lin xia he ren sao luo hua	164
+六根清净缘	liu gen qing jing yuan	216
+六经大奋	liu jing da fen	62
+龙潭瀑布泉	long tan pu bu quan	245
+鲁壁阐秘	lu bi chan mi	68
+芦花风外一声秋	lu hua feng wai yi sheng qiu	1
+鲁鱼亥豕	lu yu hai shi	30
+路远莫致倚踟蹰	lu yuan mo zhi yi chi chu	131
+路远莫致倚惆怅	lu yuan mo zhi yi chou chang	138
+路远莫致倚逍遥	lu yuan mo zhi yi xiao yao	145
+路远莫致倚增叹	lu yuan mo zhi yi zeng tan	124
+乱世没吾宁	luan shi mei wu ning	191
+乱掷珍珠落玉盘	luan zhi zhen zhu luo yu pan	241
+轮奂有炜	lun huan you wei	16
+马图鸟迹	ma tu niao ji	83
+美人赠我貂襜褕	mei ren zeng wo diao chan yu	133
+美人赠我金错刀	mei ren zeng wo jin cuo dao	147
+美人赠我锦绣段	mei ren zeng wo jin xiu duan	126
+美人赠我琴琅玕	mei ren zeng wo qin lang gan	140
+孟母之子	meng mu zhi zi	22
+妙笔原知归北苑	miao bi yuan zhi gui bei yuan	160
+鸣鹤交颈	ming he jiao jing	263
+没齿焉可忘	mo chi yan ke wang	98
+鸥疑侧脑眠	ou yi ce nao mian	212
+排签插架	pai qian cha jia	47
+彷佛文字	pang fo wen zi	82
+篇壒燬	pian ai hui	32
+其二	qi er	227
+起废者谁	qi fei zhe shui	23
+凄其野人奠	qi qi ye ren dian	211
+其三	qi san	218
+其一	qi yi	236
+祇知心是佛	qi zhi xin shi fo	215
+秦灰小厄	qin hui xiao e	69
+清晨访我叙契阔	qing chen fang wo xu qi kuo	173
+清沟名父子	qing gou ming fu zi	199
+情好新交接	qing hao xin jiao jie	119
+秋菊荐寒泉	qiu ju jian han quan	210
+秋为期兮时已征	qiu wei qi xi shi yi zheng	94
+群玉之府	qun yu zhi fu	49
+如何淑明	ru he shu ming	259
+入门惟水竹	ru men wei shui zhu	222
+洒扫清枕席	sa sao qing zhen xi	109
+塞下曲二首	sai xia qu er shou	209
+三两人家住溪曲	san liang ren jia zhu xi qu	170
+森森乔木含清风	sen sen qiao mu han qing feng	158
+声教渐被	sheng jiao jian bei	54
+世济其美	shi ji qi mei	8
+使节勋名孰与同	shi jie xun ming shu yu tong	156
+十万军储括地来	shi wan jun chu kuo di lai	203
+史严辞事	shi yan ci shi	72
+诗愿言不获	shi yuan yan bu huo	269
+手持锦轴徵余题	shou chi jin zhou zheng yu ti	172
+授受一理	shou shou yi li	80
+疏篱老屋带烟霞	shu li lao wu dai yan xia	166
+舒向校雠	shu xiang jiao chou	61
+属玉鵁鶄聚暖沙	shu yu xiao jing ju nuan sha	167
+孰主张是	shu zhu zhang shi	10
+水晶帘下谁安女	shui jing lian xia shui an nv	242
+谁凿七窈	shui zao qi yao	85
+四愁诗	si chou shi	151
+四大假合相	si da jia he xiang	217
+思美人兮愁屏营	si mei ren xi chou bing ying	93
+斯图精致非寻常	si tu jing zhi fei xun chang	161
+思为莞蒻席	si wei guan ruo xi	113
+宋三百年	song san bai nian	57
+素女为我师	su nv wei wo shi	103
+岁忽值龙蛇	sui hu zhi long she	194
+虽曰幽深厥美弥嘉	sui yue you shen jue mei mi jia	249
+孙寻膝上饴	sun xun xi shang yi	223
+索看新收古名画	suo kan xin shou gu ming hua	152
+叹大火流兮草虫鸣	tan da huo liu xi cao chong ming	97
+坛荒杏老	tan huang xing lao	37
+天地烟煴	tian di yin yun	265
+天方章猿鹤	tian fang zhang yuan he	195
+天老教轩皇	tian lao jiao xuan huang	100
+天生素王	tian sheng su wang	77
+天殒少微星	tian yun shao wei xing	188
+同声歌	tong sheng ge	122
+同心离居绝我中肠	tong xin li ju jue wo zhong chang	246
+通玄知时	tong xuan zhi shi	181
+挽陈东湖先生清沟名父子	wan chen dong hu xian sheng qing gou ming fu zi	200
+挽陈东湖先生三首	wan chen dong hu xian sheng san shou	237
+忘筌舍蹄	wang quan she ti	27
+忘我实多	wang wo shi duo	258
+惟此东邑	wei ci dong yi	53
+惟汉之祺	wei han zhi qi	177
+闻笛	wen di	5
+闻说屠耆归命早	wen shuo tu qi gui ming zao	202
+文未丧天	wen wei sang tian	25
+文郁雕跂	wen yu diao qi	88
+我所思兮在桂林	wo suo si xi zai gui lin	143
+我所思兮在汉阳	wo suo si xi zai han yang	136
+我所思兮在太山	wo suo si xi zai tai shan	150
+我所思兮在雁门	wo suo si xi zai yan men	129
+我闻其声载坐载起	wo wen qi sheng zai zuo zai qi	247
+吾父亦丁丑	wu fu yi ding chou	220
+物忌太盛	wu ji tai sheng	41
+五经之笥	wu jing zhi si	48
+吾生未有涯	wu sheng wei you ya	192
+无语慰飘零	wu yu wei piao ling	184
+西风吹木叶	xi feng chui mu ye	185
+羲轩勋华	xi xuan xun hua	81
+宪章祖述	xian zhang zu shu	75
+逍遥兜率宫	xiao yao dou shuai gong	230
+邂逅承际会	xie hou cheng ji hui	121
+薤露重兴悲	xie lu chong xing bei	225
+休声日流	xiu sheng ri liu	7
+玄黄氤氲	xuan huang yin yun	91
+沿袭世次	yan xi shi ci	58
+杨柳何依依	yang liu he yi yi	255
+一池沤水意	yi chi ou shui yi	229
+衣解巾粉御	yi jie jin fen yu	105
+一抹岚光见平远	yi mo lan guang jian ping yuan	162
+仪态盈万方	yi tai ying wan fang	102
+一翁颠未华	yi weng dian wei hua	196
+猗猗秋兰植彼中阿	yi yi qiu lan zhi bi zhong a	251
+颍川世系年应远	ying chuan shi xi nian ying yuan	157
+用广陈君以画徵题	yong guang chen jun yi hua zheng ti	176
+墉鼠穴虺	yong shu xue hui	36
+有馥其芳有黄其葩	you fu qi fang you huang qi pa	250
+幽林鬼火青	you lin gui huo qing	186
+有人掩泪独登楼	you ren yan lei du deng lou	205
+有士抱器	you shi bao qi	38
+悠悠羌管动边愁	you you qiang guan dong bian chou	208
+於彼沼沚	yu bi zhao zhi	20
+与道终始	yu dao zhong shi	6
+与帝邀期	yu di yao qi	179
+玉洁曾史	yu jie ceng shi	42
+鱼泣衔沙立	yu qi xian sha li	213
+羽书忽动塞垣开	yu shu hu dong sai yuan kai	204
+欲往从之梁父艰	yu wang cong zhi liang fu jian	149
+欲往从之陇阪长	yu wang cong zhi long ban chang	135
+欲往从之湘水深	yu wang cong zhi xiang shui shen	142
+欲往从之雪雰雰	yu wang cong zhi xue fen fen	128
+渔舟来往烟波绿	yu zhou lai wang yan bo lv	168
+元龙豪气如虹霓	yuan long hao qi ru hong ni	174
+圆满缺陷世	yuan man que xian shi	231
+远山近山凡几簇	yuan shan jin shan fan ji cu	171
+怨诗	yuan shi	252
+愿为罗衾帱	yuan wei luo qin chou	111
+愿言不获	yuan yan bu huo	268
+云封灵寿杖	yun feng ling shou zhang	189
+在上卫风霜	zai shang wei feng shuang	110
+在下蔽匡床	zai xia bi kuang chuang	112
+藻饰皇猷	zao shi huang you	45
+真病药无功	zhen bing yao wu gong	235
+枝叶扶疏	zhi ye fu shu	65
+之子之远我劳如何	zhi zi zhi yuan wo lao ru he	248
+众夫希所见	zhong fu xi suo jian	101
+重户结金扃	zhong hu jie jin jiong	107
+终然永思	zhong ran yong si	267
+竹边有客烧新笋	zhu bian you ke shao xin sun	165
+炷灯拭案	zhu deng shi an	33
+诸相等成空	zhu xiang deng cheng kong	232
+诸子疣赘	zhu zi you zhui	70
+斲轮糟粕	zhuo lun zao po	29
+浊世福人家	zhuo shi fu ren jia	198
+祖有令德	zu you ling de	9

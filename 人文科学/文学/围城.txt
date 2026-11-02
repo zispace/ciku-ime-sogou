@@ -1,0 +1,13 @@
+# 词库名称: 围城
+# 词库分类: 经典名著
+# 词库描述: 钱钟书老师的围城中涉猎到的一些词汇。
+# 词条样例: 方鸿渐、钱钟书、围城、唐晓芙、苏文纨、鲍小姐
+# 解析词数: 6
+# 解析异常: 0
+
+鲍小姐	bao xiao jie	1
+方鸿渐	fang hong jian	6
+钱钟书	qian zhong shu	5
+苏文纨	su wen wan	2
+唐晓芙	tang xiao fu	3
+围城	wei cheng	4

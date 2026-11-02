@@ -1,0 +1,65 @@
+# 词库名称: 物流语言
+# 词库分类: 日常
+# 词库描述: 物流
+# 词条样例: 分批预计明天左右、分批预计大后天左右、核实、忽略、可以了
+# 解析词数: 58
+# 解析异常: 0
+
+不发	bu fa	58
+单号规格日期子单无卸出记录	dan hao gui ge ri qi zi dan wu xie chu ji lu	2
+电商要求退回	dian shang yao qiu tui hui	57
+短语编辑	duan yu bian ji	56
+分批预计大后天左右	fen pi yu ji da hou tian zuo you	53
+分批预计后天左右	fen pi yu ji hou tian zuo you	54
+分批预计明天左右	fen pi yu ji ming tian zuo you	55
+改地址	gai di zhi	52
+改网点	gai wang dian	51
+改信息	gai xin xi	50
+核实	he shi	49
+忽略	hu lue	48
+客户不发	ke hu bu fa	46
+客户拒收	ke hu ju shou	47
+可以了	ke yi le	45
+拦截	lan jie	44
+拦截退回	lan jie tui hui	43
+联系不上快递员已发问题件询问	lian xi bu shang kuai di yuan yi fa wen ti jian xun wen	42
+偏远不发	pian yuan bu fa	41
+签收底单	qian shou di dan	37
+取消	qu xiao	40
+取消拦截	qu xiao lan jie	38
+取消退回	qu xiao tui hui	39
+上门加收多不发	shang men jia shou duo bu fa	36
+退回	tui hui	35
+网点偏远	wang dian pian yuan	33
+网点自提	wang dian zi ti	32
+我们联系下网点核实	wo men lian xi xia wang dian he shi	30
+无费用已修改	wu fei yong yi xiu gai	31
+无扫码已删单	wu sao ma yi shan dan	29
+修复试送如有问题及时通知我司	xiu fu shi song ru you wen ti ji shi tong zhi wo si	28
+修改	xiu gai	27
+已处理完结	yi chu li wan jie	15
+已处理暂存	yi chu li zan cun	14
+已催派	yi cui pai	21
+已催网点尽快派送	yi cui wang dian jin kuai pai song	20
+已到厂	yi dao chang	22
+已登记撤销	yi deng ji che xiao	17
+已登记拦截	yi deng ji lan jie	19
+已登记退回	yi deng ji tui hui	18
+已告知网点	yi gao zhi wang dian	16
+已删单	yi shan dan	23
+已是撤销状态	yi shi che xiao zhuang tai	6
+已是删单状态	yi shi shan dan zhuang tai	5
+已通知退回	yi tong zhi tui hui	8
+已通知网点	yi tong zhi wang dian	9
+已通知网点派送	yi tong zhi wang dian pai song	7
+已修改	yi xiu gai	26
+已修改地址	yi xiu gai di zhi	24
+已修改网点	yi xiu gai wang dian	25
+已修改无费用	yi xiu gai wu fei yong	3
+已询问网点待回复	yi xun wen wang dian dai hui fu	4
+预计大后天左右	yu ji da hou tian zuo you	11
+预计后天左右	yu ji hou tian zuo you	12
+预计今天下午或明天左右	yu ji jin tian xia wu huo ming tian zuo you	10
+预计明天左右	yu ji ming tian zuo you	13
+再试下	zai shi xia	1
+知悉	zhi xi	34

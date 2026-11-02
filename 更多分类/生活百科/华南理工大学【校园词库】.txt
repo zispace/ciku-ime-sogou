@@ -1,0 +1,124 @@
+# 词库名称: 华南理工大学【校园词库】
+# 词库分类: 校园词库
+# 词库描述: 官方推荐，2013年全新高校词库。
+# 词条样例: 中山像、逸夫工程馆、研分会、学术大讲堂、学六、新之地
+# 解析词数: 117
+# 解析异常: 0
+
+百步梯	bai bu ti	11
+北八	bei ba	12
+北二	bei er	13
+北二饭堂	bei er fan tang	14
+北九	bei jiu	15
+北六	bei liu	16
+北区足球场	bei qu zu qiu chang	17
+北三	bei san	18
+北三宿舍	bei san su she	19
+北十	bei shi	20
+北十八	bei shi ba	21
+北十二	bei shi er	22
+北十七	bei shi qi	23
+北十三	bei shi san	24
+北十四	bei shi si	25
+北十五	bei shi wu	26
+北十一	bei shi yi	27
+北四	bei si	28
+北雪湘园	bei xue xiang yuan	29
+辩论赛	bian lun sai	7
+产学研	chan xue yan	2
+创新班	chuang xin ban	5
+大夫山	da fu shan	8
+电力杯	dian li bei	30
+电力学院	dian li xue yuan	31
+电四	dian si	32
+电信节	dian xin jie	33
+电子与信息	dian zi yu xin xi	34
+电子与信息学院	dian zi yu xin xi xue yuan	35
+东莞庄	dong guan zhuang	36
+风采秀	feng cai xiu	37
+妇委	fu wei	38
+感动华园	gan dong hua yuan	1
+广交会	guang jiao hui	3
+华工	hua gong	39
+华工大	hua gong da	40
+华工生活区	hua gong sheng huo qu	41
+华工站	hua gong zhan	42
+华工之歌	hua gong zhi ge	43
+华工主页	hua gong zhu ye	44
+华南理工	hua nan li gong	45
+华南理工大学	hua nan li gong da xue	46
+华南木棉	hua nan mu mian	47
+化赛	hua sai	50
+华学	hua xue	48
+华越	hua yue	49
+环教组	huan jiao zu	51
+计联	ji lian	54
+机汽	ji qi	52
+机汽学院	ji qi xue yuan	53
+记者团	ji zhe tuan	6
+建甲	jian jia	55
+讲座票	jiang zuo piao	56
+交通大楼	jiao tong da lou	57
+经济与贸易学院	jing ji yu mao yi xue yuan	58
+就业在线	jiu ye zai xian	59
+科普协会	ke pu xie hui	60
+酷男	ku nan	61
+酷男大赛	ku nan da sai	62
+快乐班级	kuai le ban ji	63
+励吾	li wu	65
+励吾科技大楼	li wu ke ji da lou	66
+励吾楼	li wu lou	67
+李元元	li yuan yuan	64
+临干	lin gan	68
+麟鸿楼	lin hong lou	69
+南北校	nan bei xiao	70
+南网杯	nan wang bei	71
+南秀村	nan xiu cun	72
+女工部	nv gong bu	73
+轻工与食品学院	qing gong yu shi pin xue yuan	74
+热二	re er	75
+热一	re yi	76
+日语社	ri yu she	77
+三人篮球	san ren lan qiu	10
+生活部	sheng huo bu	9
+世纪木棉	shi ji mu mian	78
+穗石	sui shi	79
+涂健	tu jian	80
+土交	tu jiao	81
+土木与交通学院	tu mu yu jiao tong xue yuan	82
+文艺花会	wen yi hua hui	83
+五山	wu shan	85
+五山路	wu shan lu	86
+五山校区	wu shan xiao qu	87
+无协	wu xie	84
+西二十	xi er shi	88
+西二十一	xi er shi yi	89
+西湖苑	xi hu yuan	90
+西湖之声	xi hu zhi sheng	91
+西十	xi shi	92
+西十九	xi shi jiu	93
+西十六	xi shi liu	94
+西十七	xi shi qi	95
+西十五	xi shi wu	96
+西秀村	xi xiu cun	97
+校友楼	xiao you lou	98
+校园价	xiao yuan jia	99
+新之地	xin zhi di	100
+学六	xue liu	101
+学术大讲堂	xue shu da jiang tang	102
+研分会	yan fen hui	105
+研六	yan liu	106
+烟水亭	yan shui ting	103
+烟水亭论坛	yan shui ting lun tan	104
+研团委	yan tuan wei	107
+研五	yan wu	108
+研运会	yan yun hui	109
+逸夫工程馆	yi fu gong cheng guan	111
+逸夫科学馆	yi fu ke xue guan	112
+逸夫人文馆	yi fu ren wen guan	113
+艺术美食协会	yi shu mei shi xie hui	110
+院际足球赛	yuan ji zu qiu sai	114
+院运会	yuan yun hui	4
+智控	zhi kong	115
+智育	zhi yu	116
+中山像	zhong shan xiang	117

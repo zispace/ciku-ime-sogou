@@ -1,0 +1,60 @@
+# 词库名称: 湖南师范大学【校园词库】
+# 词库分类: 校园词库
+# 词库描述: 官方推荐，2013年全新高校词库。
+# 词条样例: 周頔、朱景林、朱蝶、至善楼、左家垅
+# 解析词数: 53
+# 解析异常: 0
+
+达人学社	da ren xue she	4
+堕落街	duo luo jie	3
+二里半	er li ban	5
+高师楼	gao shi lou	6
+汉韵学社	han yun xue she	7
+红火餐馆	hong huo can guan	2
+湖南人事考试	hu nan ren shi kao shi	8
+湖南人事考试网	hu nan ren shi kao shi wang	9
+湖南师大二里半	hu nan shi da er li ban	10
+湖南师大教务处	hu nan shi da jiao wu chu	11
+湖南师大教务管理系统	hu nan shi da jiao wu guan li xi tong	12
+湖南师大图书馆	hu nan shi da tu shu guan	13
+湖南师大医学院	hu nan shi da yi xue yuan	14
+湖南师范大学教务处	hu nan shi fan da xue jiao wu chu	15
+湖南师范大学教务管理系统	hu nan shi fan da xue jiao wu guan li xi tong	16
+湖南师范大学树达学院	hu nan shi fan da xue shu da xue yuan	17
+湖南师范大学图书馆	hu nan shi fan da xue tu shu guan	18
+湖南师范大学医学院	hu nan shi fan da xue yi xue yuan	19
+江边宿舍	jiang bian su she	20
+流浪的三毛	liu lang de san mao	21
+柳叶洲	liu ye zhou	1
+麓谷	lu gu	22
+农家学舍	nong jia xue she	23
+树达学院	shu da xue yuan	24
+桃花坪	tao hua ping	25
+桃子湖	tao zi hu	26
+伟大的世尊	wei da de shi zun	27
+物理与信息科学学院	wu li yu xin xi ke xue xue yuan	28
+物信院	wu xin yuan	29
+翔网	xiang wang	30
+翔网工作站	xiang wang gong zuo zhan	31
+新民路	xin min lu	32
+星网	xing wang	33
+学社联	xue she lian	34
+章典	zhang dian	38
+张公岭	zhang gong ling	35
+张明犀	zhang ming xi	36
+张青津	zhang qing jin	37
+兆海	zhao hai	39
+赵江娜	zhao jiang na	40
+至善楼	zhi shan lou	41
+钟宣淑	zhong xuan shu	43
+中一班	zhong yi ban	42
+周頔	zhou di	44
+周容	zhou rong	45
+周树	zhou shu	46
+周昱波	zhou yu bo	47
+朱蝶	zhu die	48
+朱景林	zhu jing lin	49
+总镉	zong ge	50
+总锰	zong meng	51
+总砷	zong shen	52
+左家垅	zuo jia long	53

@@ -1,0 +1,68 @@
+# 词库名称: 高二B9学生名单
+# 词库分类: 教育类
+# 词库描述: 学生名单
+# 词条样例: 罗胜、蔡珍、朱素婷、张伟、张凯
+# 解析词数: 61
+# 解析异常: 0
+
+白启帆	bai qi fan	48
+蔡珍	cai zhen	58
+柴厚君	chai hou jun	31
+陈绵	chen mian	39
+陈瑶	chen yao	52
+崔江	cui jiang	61
+范全伦	fan quan lun	21
+方兵	fang bing	41
+冯双	feng shuang	40
+付强	fu qiang	19
+高维	gao wei	24
+郝萱	hao xuan	23
+郝媛媛	hao yuan yuan	57
+何盼	he pan	12
+贺星	he xing	17
+何志伟	he zhi wei	35
+胡雅琪	hu ya qi	47
+黄博文	huang bo wen	8
+黄鹏	huang peng	54
+江帮杰	jiang bang jie	36
+李丹丹	li dan dan	20
+梁兰玉	liang lan yu	11
+刘静	liu jing	28
+刘坤	liu kun	27
+柳云龙	liu yun long	42
+罗胜	luo sheng	59
+吕冬云	lv dong yun	60
+吕阳	lv yang	37
+聂纪	nie ji	46
+聂力	nie li	33
+牛双梅	niu shuang mei	25
+乔文	qiao wen	1
+宋勇	song yong	38
+苏帆迪	su fan di	10
+王恩	wang en	3
+王峰	wang feng	7
+王晗	wang han	50
+王华翠	wang hua cui	51
+王康	wang kang	15
+王鹏	wang peng	2
+王洋	wang yang	6
+吴巾	wu jin	32
+肖珊	xiao shan	26
+肖珍	xiao zhen	13
+徐雷	xu lei	4
+闫艳	yan yan	49
+杨盼	yang pan	53
+余芬	yu fen	18
+岳琳	yue lin	34
+岳帅	yue shuai	55
+张凯	zhang kai	43
+张利智	zhang li zhi	5
+张同欠	zhang tong qian	9
+张伟	zhang wei	44
+张伟剑	zhang wei jian	29
+张优	zhang you	22
+张正	zhang zheng	16
+赵成	zhao cheng	14
+赵晶晶	zhao jing jing	30
+郑玉龙	zheng yu long	56
+朱素婷	zhu su ting	45

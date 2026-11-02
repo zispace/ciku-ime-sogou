@@ -1,0 +1,58 @@
+# 词库名称: 上海师范大学【校园词库】
+# 词库分类: 校园词库
+# 词库描述: 官方推荐，2013年全新高校词库。
+# 词条样例: 人文与传播学院、人文与传播、石龙区政府、法政学生会、上海师大、徐汇校区
+# 解析词数: 51
+# 解析异常: 0
+
+爱心学校	ai xin xue xiao	31
+车管会	che guan hui	14
+大盘鸡拌面	da pan ji ban mian	43
+大庾县	da yu xian	11
+第六园区	di liu yuan qu	23
+东部礼堂	dong bu li tang	27
+法政学生会	fa zheng xue sheng hui	36
+法制节	fa zhi jie	8
+奉炮公路	feng pao gong lu	28
+奉贤校区	feng xian xiao qu	32
+福泉苑	fu quan yuan	4
+国际艺术节	guo ji yi shu jie	37
+海思路	hai si lu	18
+虹漕南路	hong cao nan lu	25
+环保知识竞赛	huan bao zhi shi jing sai	47
+绩点课	ji dian ke	15
+机械国内	ji xie guo nei	29
+教苑楼	jiao yuan lou	9
+康健园	kang jian yuan	6
+南桥汽车站	nan qiao qi che zhan	41
+女大学生创业	nv da xue sheng chuang ye	46
+钦州南路	qin zhou nan lu	26
+青年团校	qing nian tuan xiao	20
+人文与传播	ren wen yu chuan bo	40
+人文与传播学院	ren wen yu chuan bo xue yuan	51
+上海师大	shang hai shi da	35
+上海师范	shang hai shi fan	34
+上海师范大学	shang hai shi fan da xue	49
+上海市奉贤区	shang hai shi feng xian qu	48
+上海市桂林路	shang hai shi gui lin lu	45
+上师大	shang shi da	19
+实践章	shi jian zhang	16
+石林景区	shi lin jing qu	21
+石龙区	shi long qu	12
+石龙区政府	shi long qu zheng fu	38
+苏州人事考试网	su zhou ren shi kao shi wang	50
+体化楼	ti hua lou	5
+田林路	tian lin lu	17
+外宾楼	wai bin lou	7
+文苑楼	wen yuan lou	13
+小音乐厅	xiao yin yue ting	22
+信机	xin ji	1
+信息与机电	xin xi yu ji dian	44
+徐汇校区	xu hui xiao qu	33
+学思湖畔	xue si hu pan	30
+学思卡	xue si ka	10
+一教	yi jiao	2
+印社	yin she	3
+政治心理学	zheng zhi xin li xue	42
+智力心理学	zhi li xin li xue	39
+咨询馆员	zi xun guan yuan	24

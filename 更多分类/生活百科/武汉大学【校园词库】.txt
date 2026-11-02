@@ -1,0 +1,225 @@
+# 词库名称: 武汉大学【校园词库】
+# 词库分类: 校园词库
+# 词库描述: 官方推荐，2013年全新高校词库。
+# 词条样例: 武汉大学图书馆、动力与机械学院、武汉大学本科生、武汉大学出版社、武汉大学文学院、武汉大学古籍所
+# 解析词数: 218
+# 解析异常: 0
+
+安全保障义务	an quan bao zhang yi wu	171
+八一路	ba yi lu	53
+北三区	bei san qu	29
+变形金刚	bian xing jin gang	6
+测绘技能大赛	ce hui ji neng da sai	173
+测绘学院	ce hui xue yuan	129
+茶港	cha gang	13
+茶港小区	cha gang xiao qu	103
+城设	cheng she	10
+城市设计学院	cheng shi she ji xue yuan	198
+重生之平行线	chong sheng zhi ping xing xian	178
+创新之旅	chuang xin zhi lv	78
+创意阅读	chuang yi yue du	123
+春英诗社	chun ying shi she	85
+大型活动部	da xing huo dong bu	137
+第二临床学院	di er lin chuang xue yuan	187
+第一临床学院	di yi lin chuang xue yuan	194
+电与电能	dian yu dian neng	67
+东湖边	dong hu bian	42
+东湖分校	dong hu fen xiao	118
+东湖路	dong hu lu	49
+东湖南路	dong hu nan lu	100
+东湖新村	dong hu xin cun	125
+东湖学院	dong hu xue yuan	98
+东湖之滨	dong hu zhi bin	87
+动机院	dong ji yuan	38
+动力与机械	dong li yu ji xie	162
+动力与机械学院	dong li yu ji xie xue yuan	216
+法律文化节	fa lv wen hua jie	142
+法硕联盟论坛	fa shuo lian meng lun tan	192
+分手神器	fen shou shen qi	1
+风光村	feng guang cun	40
+枫园	feng yuan	21
+风云学子	feng yun xue zi	88
+服饰大赛	fu shi da sai	119
+工学部	gong xue bu	64
+公益协会	gong yi xie hui	102
+广八路	guang ba lu	56
+桂操	gui cao	11
+桂园	gui yuan	20
+桂园餐厅	gui yuan can ting	72
+桂园九舍	gui yuan jiu she	82
+桂园三舍	gui yuan san she	74
+国际交流部	guo ji jiao liu bu	158
+国际交流营	guo ji jiao liu ying	167
+国际软件学院	guo ji ruan jian xue yuan	185
+国立武汉大学	guo li wu han da xue	197
+国软	guo ruan	16
+洪山礼堂	hong shan li tang	122
+洪山天河	hong shan tian he	76
+弘毅讲堂	hong yi jiang tang	101
+弘毅学堂	hong yi xue tang	93
+后勤保障部	hou qin bao zhang bu	145
+湖北省武汉大学	hu bei sheng wu han da xue	204
+湖滨	hu bin	23
+湖滨七舍	hu bin qi she	89
+湖滨十二舍	hu bin shi er she	146
+湖滨十舍	hu bin shi she	75
+湖滨食堂	hu bin shi tang	113
+湖滨一舍	hu bin yi she	71
+湖七	hu qi	9
+火炬杯	huo ju bei	37
+建筑与音乐	jian zhu yu yin yue	164
+讲座网	jiang zuo wang	50
+讲座主题	jiang zuo zhu ti	90
+讲座资源分享	jiang zuo zi yuan fen xiang	191
+交通桥	jiao tong qiao	33
+教五	jiao wu	22
+教务部	jiao wu bu	62
+教学实验大楼	jiao xue shi yan da lou	181
+科研办公室	ke yan ban gong shi	153
+跨学科论坛	kua xue ke lun tan	148
+老斋舍	lao zhai she	25
+乐天城	le tian cheng	46
+历史社会学	li shi she hui xue	140
+历史文化节	li shi wen hua jie	160
+理学楼	li xue lou	54
+理研会	li yan hui	34
+凌波门	ling bo men	52
+珞珈	luo jia	17
+珞珈讲坛	luo jia jiang tan	116
+珞珈论坛	luo jia lun tan	95
+珞珈山	luo jia shan	63
+珞珈山水	luo jia shan shui	131
+珞珈山下	luo jia shan xia	86
+珞珈山站	luo jia shan zhan	112
+珞珈山庄	luo jia shan zhuang	99
+珞珈学院	luo jia xue yuan	96
+珞狮北路	luo shi bei lu	109
+珞源国学社	luo yuan guo xue she	149
+梅操	mei cao	18
+明珠园	ming zhu yuan	44
+南方电网技术	nan fang dian wang ji shu	174
+南三区	nan san qu	32
+南厅	nan ting	8
+汽车概论	qi che gai lun	120
+琴台大剧院	qin tai da ju yuan	155
+青楼	qing lou	2
+青年传媒	qing nian chuan mei	92
+青年传媒集团	qing nian chuan mei ji tuan	177
+情人坡	qing ren po	3
+人文班	ren wen ban	39
+人文馆	ren wen guan	57
+人文馆主厅	ren wen guan zhu ting	152
+人文科学试验班	ren wen ke xue shi yan ban	210
+日期计算器	ri qi ji suan qi	151
+三环公寓	san huan gong yu	73
+三里镇	san li zhen	30
+三峡晚报	san xia wan bao	94
+摄影测量	she ying ce liang	128
+诗画中心	shi hua zhong xin	66
+十七舍	shi qi she	27
+视听部	shi ting bu	31
+十五舍	shi wu she	35
+数学基地班	shu xue ji di ban	156
+水电系	shui dian xi	28
+水工结构工程	shui gong jie gou gong cheng	195
+水果湖	shui guo hu	59
+水利水电学院	shui li shui dian xue yuan	200
+水苑	shui yuan	7
+四大名嘴	si da ming zui	114
+宋卿体育馆	song qing ti yu guan	163
+素质教育讲堂	su zhi jiao yu jiang tang	189
+田园小观园	tian yuan xiao guan yuan	159
+土木建筑工程	tu mu jian zhu gong cheng	182
+网易校园招聘	wang yi xiao yuan zhao pin	172
+未来网	wei lai wang	60
+文华剧社	wen hua ju she	70
+文理学部	wen li xue bu	132
+武测	wu ce	19
+武昌区	wu chang qu	61
+武昌学生	wu chang xue sheng	97
+武大	wu da	24
+武大本科生	wu da ben ke sheng	161
+武大地图	wu da di tu	77
+武大化院	wu da hua yuan	91
+武大讲座网	wu da jiang zuo wang	165
+武大教务部	wu da jiao wu bu	169
+武大门口	wu da men kou	111
+武大生科	wu da sheng ke	80
+武大图书馆	wu da tu shu guan	170
+武大网络中心	wu da wang luo zhong xin	186
+武大校史	wu da xiao shi	81
+武大校园网	wu da xiao yuan wang	147
+武大选课系统	wu da xuan ke xi tong	180
+武大邮箱	wu da you xiang	107
+武大自强网	wu da zi qiang wang	157
+武汉大学	wu han da xue	134
+武汉大学报	wu han da xue bao	150
+武汉大学本科生	wu han da xue ben ke sheng	215
+武汉大学出版社	wu han da xue chu ban she	213
+武汉大学法学院	wu han da xue fa xue yuan	209
+武汉大学工学部	wu han da xue gong xue bu	214
+武汉大学古籍所	wu han da xue gu ji suo	202
+武汉大学讲座网	wu han da xue jiang zuo wang	212
+武汉大学教务部	wu han da xue jiao wu bu	217
+武汉大学图书馆	wu han da xue tu shu guan	218
+武汉大学文学院	wu han da xue wen xue yuan	207
+武汉大学学生会	wu han da xue xue sheng hui	208
+武汉大学研究生	wu han da xue yan jiu sheng	206
+武汉大学医学部	wu han da xue yi xue bu	211
+武汉大学邮箱	wu han da xue you xiang	179
+武汉大学招聘会	wu han da xue zhao pin hui	201
+武汉大学自强网	wu han da xue zi qiang wang	205
+武汉东湖学院	wu han dong hu xue yuan	193
+武汉美术馆	wu han mei shu guan	143
+武汉市武昌区	wu han shi wu chang qu	188
+武汉图书馆	wu han tu shu guan	138
+物质力量	wu zhi li liang	68
+西方美术鉴赏	xi fang mei shu jian shang	176
+西方政治制度	xi fang zheng zhi zhi du	184
+校大门	xiao da men	36
+消费社会学	xiao fei she hui xue	141
+小观园	xiao guan yuan	58
+晓红哥	xiao hong ge	5
+校会快帮	xiao hui kuai bang	69
+校史研究会	xiao shi yan jiu hui	135
+谢梦非	xie meng fei	4
+新编大学英语	xin bian da xue ying yu	196
+新部委	xin bu wei	26
+信管学子网	xin guan xue zi wang	168
+信管院	xin guan yuan	47
+新闻院	xin wen yuan	51
+信息管理学院	xin xi guan li xue yuan	199
+信息生命周期	xin xi sheng ming zhou qi	175
+信息学部	xin xi xue bu	133
+星湖园	xing hu yuan	45
+遥感信息	yao gan xin xi	104
+遥感学院	yao gan xue yuan	115
+仪器仪表工程	yi qi yi biao gong cheng	183
+艺术学习	yi shu xue xi	105
+艺术学系	yi shu xue xi	121
+饮食营养	yin shi ying yang	65
+印刷与包装系	yin shua yu bao zhuang xi	190
+樱顶	ying ding	15
+樱花大道	ying hua da dao	126
+樱花大厦	ying hua da sha	106
+樱花之家	ying hua zhi jia	124
+樱园	ying yuan	12
+友谊广场	you yi guang chang	110
+宇宙新概念	yu zhou xin gai nian	166
+运行与控制	yun xing yu kong zhi	154
+掌上武大	zhang shang wu da	108
+张之洞路	zhang zhi dong lu	83
+哲学基地班	zhe xue ji di ban	144
+哲学学院	zhe xue xue yuan	127
+哲院	zhe yuan	14
+真趣书社	zhen qu shu she	79
+正常蓄水位	zheng chang xu shui wei	139
+政管院	zheng guan yuan	48
+植物世界	zhi wu shi jie	117
+中国社会思想史	zhong guo she hui si xiang shi	203
+中南医院	zhong nan yi yuan	130
+中南院	zhong nan yuan	43
+自强茶馆	zi qiang cha guan	84
+自强网	zi qiang wang	55
+紫阳路	zi yang lu	41
+资源组织部	zi yuan zu zhi bu	136

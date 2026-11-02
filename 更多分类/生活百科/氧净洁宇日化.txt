@@ -1,0 +1,13 @@
+# 词库名称: 氧净——洁宇日化
+# 词库分类: 日常
+# 词库描述: 工作用
+# 词条样例: 多功能、洗衣氧、活性氧、活氧彩漂粉、柠檬酸除垢剂
+# 解析词数: 6
+# 解析异常: 0
+
+多功能	duo gong neng	6
+活性氧	huo xing yang	3
+活氧彩漂粉	huo yang cai piao fen	2
+柠檬酸除垢剂	ning meng suan chu gou ji	1
+浓缩高效	nong suo gao xiao	4
+洗衣氧	xi yi yang	5

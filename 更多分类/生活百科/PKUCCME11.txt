@@ -1,0 +1,113 @@
+# 词库名称: PKUCCME11
+# 词库分类: 办公文教
+# 词库描述: namelist
+# 词条样例: 陈阳、陈洒、柴志刚、蔡晓生、杜然
+# 解析词数: 106
+# 解析异常: 0
+
+毕烨	bi ye	106
+蔡康	cai kang	105
+蔡沛君	cai pei jun	104
+蔡晓生	cai xiao sheng	103
+蔡元博	cai yuan bo	102
+曹程	cao cheng	101
+柴志刚	chai zhi gang	100
+车兴	che xing	99
+陈铖	chen cheng	98
+陈洪亮	chen hong liang	97
+陈其伟	chen qi wei	96
+陈洒	chen sa	95
+陈文龙	chen wen long	94
+陈阳	chen yang	93
+成波	cheng bo	92
+程庆辉	cheng qing hui	91
+窦锦虎	dou jin hu	90
+杜然	du ran	89
+段洪超	duan hong chao	88
+冯鲍盛	feng bao sheng	87
+付赫	fu he	86
+高琛	gao chen	85
+古婵	gu chan	84
+顾菁	gu jing	83
+顾均	gu jun	82
+郭芸帆	guo yun fan	81
+郝伟	hao wei	80
+胡翠云	hu cui yun	79
+胡墨	hu mo	78
+纪梅	ji mei	77
+纪清清	ji qing qing	76
+蒋美玲	jiang mei ling	74
+江新鹏	jiang xin peng	75
+柯俊	ke jun	73
+匡瑶	kuang yao	72
+雷震	lei zhen	71
+李晨曦	li chen xi	70
+李瑽	li cong	69
+李弘扬	li hong yang	68
+李腾	li teng	67
+李先江	li xian jiang	66
+李扬	li yang	65
+李洋	li yang	64
+栗则	li ze	62
+李泽繁	li ze fan	63
+梁思思	liang si si	61
+林豪	lin hao	60
+林小欢	lin xiao huan	59
+刘婧	liu jing	58
+刘旺旺	liu wang wang	57
+刘向晔	liu xiang ye	56
+刘小琛	liu xiao chen	55
+刘莹	liu ying	54
+刘振兴	liu zhen xing	53
+娄舒洁	lou shu jie	52
+骆周扬	luo zhou yang	51
+吕安	lv an	50
+吕广明	lv guang ming	49
+马宾	ma bin	48
+马荣芳	ma rong fang	47
+马志勇	ma zhi yong	46
+毛囡囡	mao nan nan	45
+聂绩	nie ji	44
+潘菲	pan fei	43
+潘金龙	pan jin long	42
+潘宇	pan yu	41
+彭鸣	peng ming	40
+石文娟	shi wen juan	39
+孙耿	sun geng	38
+孙文静	sun wen jing	37
+谭伟	tan wei	36
+唐沛	tang pei	35
+王安东	wang an dong	34
+王春丽	wang chun li	33
+王天祎	wang tian yi	32
+王文宾	wang wen bin	31
+王尧	wang yao	30
+王耀宗	wang yao zong	29
+吴国骄	wu guo jiao	28
+相雨	xiang yu	27
+肖剑白	xiao jian bai	26
+肖先金	xiao xian jin	25
+信跃龙	xin yue long	24
+徐磊	xu lei	23
+徐文丽	xu wen li	22
+徐艳双	xu yan shuang	21
+杨承锋	yang cheng feng	20
+杨烽	yang feng	19
+杨熠	yang yi	18
+杨颛维	yang zhuan wei	17
+禹钢	yu gang	15
+于潇	yu xiao	16
+袁铭宏	yuan ming hong	14
+张昊	zhang hao	12
+张帅	zhang shuai	11
+张文涛	zhang wen tao	10
+张弦	zhang xian	9
+张行	zhang xing	13
+张祎玮	zhang yi wei	8
+张振宇	zhang zhen yu	7
+赵博	zhao bo	6
+赵蔷	zhao qiang	5
+赵志远	zhao zhi yuan	4
+周瀚洋	zhou han yang	3
+朱琳	zhu lin	2
+卓峻峭	zhuo jun qiao	1

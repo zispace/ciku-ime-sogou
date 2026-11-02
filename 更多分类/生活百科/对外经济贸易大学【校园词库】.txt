@@ -1,0 +1,92 @@
+# 词库名称: 对外经济贸易大学【校园词库】
+# 词库分类: 校园词库
+# 词库描述: 官方推荐，2013年全新高校词库。
+# 词条样例: 营销学原理、长江铁路网、比较合同法、就业见习部、对外经济、张家路口
+# 解析词数: 85
+# 解析异常: 0
+
+笨叔	ben shu	5
+比较合同法	bi jiao he tong fa	80
+滨水名庭	bin shui ming ting	38
+策宣	ce xuan	2
+策宣部	ce xuan bu	20
+长江铁路网	chang jiang tie lu wang	81
+诚信楼	cheng xin lou	24
+第五俱乐部	di wu ju le bu	77
+对外经济	dui wai jing ji	73
+法律学社	fa lv xue she	35
+感动惠园	gan dong hui yuan	36
+国际文化节	guo ji wen hua jie	85
+国贸学社	guo mao xue she	52
+虹远	hong yuan	14
+宏远楼	hong yuan lou	21
+虹远楼	hong yuan lou	33
+虹远小广场	hong yuan xiao guang chang	84
+户档留校	hu dang liu xiao	40
+华侨学院	hua qiao xue yuan	46
+汇康	hui kang	9
+汇康公寓	hui kang gong yu	58
+会客厅	hui ke ting	29
+汇美	hui mei	10
+汇美公寓	hui mei gong yu	70
+汇文公寓	hui wen gong yu	60
+惠新	hui xin	11
+惠新东街	hui xin dong jie	75
+惠园	hui yuan	8
+惠园特快	hui yuan te kuai	41
+惠园之声	hui yuan zhi sheng	34
+汇智	hui zhi	7
+惠中大道	hui zhong da dao	45
+交替口译	jiao ti kou yi	37
+结课周	jie ke zhou	19
+金融院	jin rong yuan	28
+金渝川菜	jin yu chuan cai	61
+经贸院	jing mao yuan	31
+就业见习部	jiu ye jian xi bu	76
+两线联盟	liang xian lian meng	53
+龙捷	long jie	3
+蚂蚁车协	ma yi che xie	54
+贸大	mao da	15
+贸大实践	mao da shi jian	43
+贸易大学	mao yi da xue	74
+南粥北面	nan zhou bei mian	66
+宁远	ning yuan	13
+宁远大厅	ning yuan da ting	62
+宁远楼	ning yuan lou	25
+清远楼	qing yuan lou	16
+求真楼	qiu zhen lou	23
+商务翻译	shang wu fan yi	65
+商务口译	shang wu kou yi	64
+社科苑	she ke yuan	18
+审核报销	shen he bao xiao	48
+视听中心	shi ting zhong xin	67
+事务官	shi wu guan	22
+首都经济	shou du jing ji	68
+首经贸	shou jing mao	32
+刷寝	shua qin	1
+刷听力	shua ting li	27
+朔风林响	shuo feng lin xiang	39
+体舞	ti wu	4
+听力教室	ting li jiao shi	69
+外经贸大学	wai jing mao da xue	78
+外洽会	wai qia hui	17
+西部协会	xi bu xie hui	59
+香港发展史	xiang gang fa zhan shi	79
+湘西往事	xiang xi wang shi	63
+校友讲坛	xiao you jiang tan	47
+行知学会	xing zhi xue hui	57
+学前一年	xue qian yi nian	56
+研会主页	yan hui zhu ye	49
+银行对账	yin hang dui zhang	51
+应统	ying tong	6
+营销学原理	ying xiao xue yuan li	83
+英语学院	ying yu xue yuan	72
+鱼化石	yu hua shi	26
+援外项目	yuan wai xiang mu	50
+斋藤俊行	zhai teng jun xing	44
+张家路口	zhang jia lu kou	71
+召唤笔记	zhao huan bi ji	42
+政论	zheng lun	12
+智能辅导	zhi neng fu dao	55
+志愿团	zhi yuan tuan	30
+中美关系史	zhong mei guan xi shi	82

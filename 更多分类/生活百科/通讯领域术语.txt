@@ -1,0 +1,62 @@
+# 词库名称: 通讯领域术语
+# 词库分类: 教育类
+# 词库描述: 通讯领域常见词汇
+# 词条样例: 蓝牙技术无线耳机接听、高保真、全球移动通信系统、改进数据率GSM服务即增强型数据传输的全球演进技术、通用移动电信系统、时分多址
+# 解析词数: 55
+# 解析异常: 0
+
+薄膜晶体管型	bo mo jing ti guan xing	3
+步话机	bu hua ji	25
+彩色超扭曲向列型	cai se chao niu qu xiang lie xing	5
+长期演进	chang qi yan jin	42
+超级移动个人电脑	chao ji yi dong ge ren dian nao	27
+超宽带无线通信	chao kuan dai wu xian tong xin	37
+超扭曲向列型	chao niu qu xiang lie xing	6
+充值卡	chong zhi ka	16
+储值卡	chu zhi ka	17
+传输控制网络通讯协议	chuan shu kong zhi wang luo tong xun xie yi	18
+大型电子显示器	da xing dian zi xian shi qi	9
+第三代移动通信技术	di san dai yi dong tong xin ji shu	51
+短信服务	duan xin fu wu	24
+多媒体信息服务	duo mei ti xin xi fu wu	23
+发光二极管	fa guang er ji guan	10
+服务提供商具体是指电信增值业务提供商	fu wu ti gong shang ju ti shi zhi dian xin zeng zhi ye wu ti gong shang	22
+改进数据率业务服务即增强型数据传输的全球演进技术	gai jin shu ju lv ye wu fu wu ji zeng qiang xing shu ju chuan shu de quan qiu yan jin ji shu	47
+高保真	gao bao zhen	54
+高速上行链路分组接入	gao su shang xing lian lu fen zu jie ru	43
+高速下行链路分组接入	gao su xia xing lian lu fen zu jie ru	44
+个人接入系统	ge ren jie ru xi tong	29
+个人手提移动电话系统	ge ren shou ti yi dong dian hua xi tong	28
+个人数字助理掌上电脑	ge ren shu zi zhu li zhang shang dian nao	26
+客户身份识别卡	ke hu shen fen shi bie ka	21
+宽带码多分址	kuan dai ma duo fen zhi	46
+蓝牙技术无线耳机接听	lan ya ji shu wu xian er ji jie ting	55
+码分多址	ma fen duo zhi	40
+漫游	man you	15
+扭曲向列型	niu qu xiang lie xing	7
+全球定位系统	quan qiu ding wei xi tong	31
+全球通	quan qiu tong	30
+全球移动通信系统	quan qiu yi dong tong xin xi tong	50
+三维	san wei	11
+时分多址	shi fen duo zhi	41
+时分同步码分多址	shi fen tong bu ma fen duo zhi	38
+数码摄像机	shu ma she xiang ji	12
+双层超扭曲向列型	shuang ceng chao niu qu xiang lie xing	4
+同步码分多址	tong bu ma fen duo zhi	39
+通用分组无线业务	tong yong fen zu wu xian ye wu	49
+通用移动电信系统	tong yong yi dong dian xin xi tong	45
+微波存取全球互通	wei bo cun qu quan qiu hu tong	34
+未来通用无线环境研究计划	wei lai tong yong wu xian huan jing yan jiu ji hua	32
+无线保真	wu xian bao zhen	35
+无线局域网	wu xian ju yu wang	36
+无线局域网鉴别和保密基础结构	wu xian ju yu wang jian bie he bao mi ji chu jie gou	33
+无线应用协议	wu xian ying yong xie yi	19
+下一代的网络架构协议多媒体系统	xia yi dai de wang luo jia gou xie yi duo mei ti xi tong	13
+下一代通信网络	xia yi dai tong xin wang luo	52
+液晶显示	ye jing xian shi	8
+移动梦网	yi dong meng wang	48
+用户识别卡	yong hu shi bie ka	20
+有机薄膜晶体管液晶显示器	you ji bo mo jing ti guan ye jing xian shi qi	2
+有机发光显示器	you ji fa guang xian shi qi	1
+语音提示	yu yin ti shi	14
+中国下一代互联网	zhong guo xia yi dai hu lian wang	53

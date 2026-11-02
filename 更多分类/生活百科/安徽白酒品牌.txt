@@ -1,0 +1,63 @@
+# 词库名称: 安徽白酒品牌
+# 词库分类: 饮食
+# 词库描述: 安徽各类白酒品牌
+# 词条样例: 御尊口子窖、精品口子坊、口子特曲、特贡种子酒、皇家金种子
+# 解析词数: 56
+# 解析异常: 0
+
+安徽特供皖酒王	an hui te gong wan jiu wang	37
+传世经典家酒	chuan shi jing dian jia jiu	23
+地蕴醉三秋	di yun zui san qiu	44
+二星级迎驾贡酒	er xing ji ying jia gong jiu	9
+高炉家酒	gao lu jia jiu	22
+高炉窖	gao lu jiao	21
+和谐高炉家酒	he xie gao lu jia jiu	25
+皇家金种子	huang jia jin zhong zi	39
+佳品口子坊	jia pin kou zi fang	50
+精品口子坊	jing pin kou zi fang	51
+精品皖酒	jing pin wan jiu	27
+口子大曲	kou zi da qu	49
+口子佳酿	kou zi jia niang	47
+口子特曲	kou zi te qu	48
+老槽房	lao cao fang	19
+老高炉	lao gao lu	20
+老口子	lao kou zi	46
+木盒百年	mu he bai nian	34
+木盒皖酒王	mu he wan jiu wang	35
+普皖	pu wan	26
+柔和经典种子酒	rou he jing dian zhong zi jiu	43
+柔和种子酒	rou he zhong zi jiu	42
+三年窖百年皖酒	san nian jiao bai nian wan jiu	33
+三星级百年迎驾	san xing ji bai nian ying jia	1
+三星级迎驾贡酒	san xing ji ying jia gong jiu	10
+十年窖百年皖酒	shi nian jiao bai nian wan jiu	31
+十年老窖	shi nian lao jiao	38
+水晶家酒	shui jing jia jiu	24
+四星级百年迎驾	si xing ji bai nian ying jia	2
+四星级迎驾贡酒	si xing ji ying jia gong jiu	11
+特醇精品皖酒	te chun jing pin wan jiu	28
+特贡种子酒	te gong zhong zi jiu	40
+天蕴醉三秋	tian yun zui san qiu	45
+铁盒皖酒王	tie he wan jiu wang	36
+皖国春秋	wan guo chun qiu	30
+皖国原酒	wan guo yuan jiu	29
+五年窖百年皖酒	wu nian jiao bai nian wan jiu	32
+五年口子窖	wu nian kou zi jiao	56
+五星级迎驾贡酒	wu xing ji ying jia gong jiu	13
+祥和种子酒	xiang he zhong zi jiu	41
+迎驾	ying jia	14
+迎驾贡酒十五年窖藏	ying jia gong jiu shi wu nian jiao cang	3
+迎驾窖藏	ying jia jiao cang	7
+迎驾酒坊	ying jia jiu fang	6
+迎驾酒庄	ying jia jiu zhuang	5
+迎驾特醇	ying jia te chun	17
+迎驾新金星	ying jia xin jin xing	18
+迎驾新银星	ying jia xin yin xing	15
+迎驾银星	ying jia yin xing	8
+迎驾糟坊	ying jia zao fang	4
+迎驾之星	ying jia zhi xing	16
+御尊口子窖	yu zun kou zi jiao	55
+真藏贰拾口子窖	zhen cang er shi kou zi jiao	53
+珍藏品五星级迎驾贡酒	zhen cang pin wu xing ji ying jia gong jiu	12
+真藏拾年口子窖	zhen cang shi nian kou zi jiao	54
+珍品口子坊	zhen pin kou zi fang	52

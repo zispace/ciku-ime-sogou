@@ -1,0 +1,130 @@
+# 词库名称: 量学术语
+# 词库分类: 金融投资类
+# 词库描述: 没有需要的说明
+# 词条样例: 量价合一、十二字令、小倍阳、庄在散先、缩量柱、平量柱
+# 解析词数: 123
+# 解析异常: 0
+
+凹底淘金	ao di tao jin	89
+凹峰淘金	ao feng tao jin	88
+凹口平衡线	ao kou ping heng xian	35
+凹口淘金	ao kou tao jin	90
+百日低量群	bai ri di liang qun	25
+倍量不穿	bei liang bu chuan	79
+倍量过左峰	bei liang guo zuo feng	95
+倍量伸缩	bei liang shen suo	29
+倍量柱	bei liang zhu	111
+兵临城下	bing lin cheng xia	77
+长腿踩线	chang tui cai xian	92
+长阳矮柱	chang yang ai zhu	91
+长阴短柱	chang yin duan zhu	93
+大胆入	da dan ru	116
+大阳线实底	da yang xian shi di	54
+大阳线实顶	da yang xian shi ding	55
+大阴线实底	da yin xian shi di	53
+大阴线虚底	da yin xian xu di	52
+单枪小霸王	dan qiang xiao ba wang	45
+单向胜	dan xiang sheng	59
+灯塔线	deng ta xian	70
+低量柱	di liang zhu	106
+地龙抬头	di long tai tou	41
+跌破高量底	die po gao liang di	50
+盯三防四	ding san fang si	75
+发烧柱	fa shao zhu	61
+分时量波	fen shi liang bo	14
+峰顶精准线	feng ding jing zhun xian	33
+峰顶线	feng ding xian	39
+伏击涨停	fu ji zhang ting	22
+高量不破	gao liang bu po	80
+高量柱	gao liang zhu	110
+谷底精准线	gu di jing zhun xian	34
+谷底线	gu di xian	38
+过左峰	guo zuo feng	96
+黄金仓	huang jin cang	99
+黄金道	huang jin dao	97
+黄金劫	huang jin jie	98
+黄金十字架	huang jin shi zi jia	32
+黄金梯	huang jin ti	100
+黄金线	huang jin xian	101
+黄金柱	huang jin zhu	105
+黄金柱接力	huang jin zhu jie li	2
+回踩黄金线	hui cai huang jin xian	67
+回踩精准线	hui cai jing zhun xian	68
+回踩确认	hui cai que ren	4
+极阴次阳	ji yin ci yang	83
+价升量缩	jia sheng liang suo	94
+假阳真阴	jia yang zhen yin	84
+假阴真阳	jia yin zhen yang	85
+价在量先	jia zai liang xian	113
+价柱	jia zhu	122
+将军柱	jiang jun zhu	104
+蛟龙	jiao long	9
+接力小双阳	jie li xiao shuang yang	87
+金线战法	jin xian zhan fa	47
+金线支撑	jin xian zhi cheng	3
+颈线位突破	jing xian wei tu po	57
+精准线	jing zhun xian	69
+九阴真经	jiu yin zhen jing	18
+恐龙波	kong long bo	13
+量波	liang bo	15
+量级变化	liang ji bian hua	48
+量价背离	liang jia bei li	7
+量价合一	liang jia he yi	121
+量价同步	liang jia tong bu	6
+量线	liang xian	40
+量性转化	liang xing zhuan hua	49
+量柱	liang zhu	123
+量柱逃顶术	liang zhu tao ding shu	16
+零号基因	ling hao ji yin	82
+龙行虎步	long xing hu bu	8
+卖在买先	mai zai mai xian	114
+牛股量形	niu gu liang xing	20
+牛股三绝	niu gu san jue	19
+飘龙	piao long	12
+飘龙入云	piao long ru yun	43
+平衡线	ping heng xian	37
+平量柱	ping liang zhu	107
+平斜交叉	ping xie jiao cha	73
+潜龙	qian long	10
+三日不破	san ri bu po	23
+三日定性	san ri ding xing	56
+三日确认	san ri que ren	5
+三先规律	san xian gui lv	115
+三线战法	san xian zhan fa	31
+刹车换挡	sha che huan dang	78
+十二字令	shi er zi ling	120
+十月怀胎	shi yue huai tai	64
+双剑霸天下	shuang jian ba tian xia	46
+双向胜	shuang xiang sheng	60
+四维看盘	si wei kan pan	30
+缩量百低	suo liang bai di	26
+缩量二一	suo liang er yi	27
+缩量三一	suo liang san yi	28
+缩量柱	suo liang zhu	109
+太极线	tai ji xian	71
+梯量柱	ti liang zhu	108
+替领战法	ti ling zhan fa	21
+梯四战法	ti si zhan fa	74
+天龙吸水	tian long xi shui	44
+跳空不补	tiao kong bu bu	81
+突破点确认	tu po dian que ren	1
+突破高量顶	tu po gao liang ding	51
+突破颈线位	tu po jing xian wei	58
+王牌柱	wang pai zhu	102
+卧底矮将军	wo di ai jiang jun	86
+卧龙	wo long	11
+卧龙爬梯	wo long pa ti	42
+五五法则	wu wu fa ze	17
+现场直憋	xian chang zhi bie	76
+小倍阳	xiao bei yang	117
+斜衡线	xie heng xian	36
+休克疗法	xiu ke liao fa	62
+阳胜进	yang sheng jin	119
+一剑封喉	yi jian feng hou	72
+一朝分娩	yi zhao fen mian	63
+阴胜出	yin sheng chu	118
+元帅柱	yuan shuai zhu	103
+站稳高量顶	zhan wen gao liang ding	24
+涨停基因	zhang ting ji yin	66
+涨停密码	zhang ting mi ma	65
+庄在散先	zhuang zai san xian	112

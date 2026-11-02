@@ -1,0 +1,72 @@
+# 词库名称: 集美大学【校园词库】
+# 词库分类: 校园词库
+# 词库描述: 官方推荐，2013年全新高校词库。
+# 词条样例: 新师、学乐思、鱼坛、心舟、渔科
+# 解析词数: 65
+# 解析异常: 0
+
+鳌园	ao yuan	1
+北辰山	bei chen shan	2
+蔡塘	cai tang	3
+诚毅	cheng yi	4
+诚毅学院	cheng yi xue yuan	65
+岛内	dao nei	5
+第六社区	di liu she qu	6
+第四社区	di si she qu	7
+第五社区	di wu she qu	8
+第五组团	di wu zu tuan	9
+点操	dian cao	10
+二市	er shi	11
+航海技术	hang hai ji shu	12
+航海学	hang hai xue	13
+航海学院	hang hai xue yuan	14
+集大	ji da	15
+集大勤工	ji da qin gong	16
+集美	ji mei	17
+集美大道	ji mei da dao	18
+集美大学	ji mei da xue	19
+集美大学教务处	ji mei da xue jiao wu chu	20
+集美区	ji mei qu	21
+集美中学	ji mei zhong xue	22
+集友楼	ji you lou	23
+嘉庚公园	jia geng gong yuan	24
+嘉庚路	jia geng lu	25
+嘉庚体育馆	jia geng ti yu guan	64
+进岛	jin dao	26
+就业会	jiu ye hui	27
+克立	ke li	28
+莲坂	lian ban	29
+六社区	liu she qu	30
+龙舟池	long zhou chi	31
+吕厝	lv cuo	32
+三组团	san zu tuan	33
+商船系	shang chuan xi	34
+尚大	shang da	35
+尚大楼	shang da lou	36
+尚忠楼	shang zhong lou	37
+石鼓路	shi gu lu	38
+瘦肉羹	shou rou geng	39
+水产学院	shui chan xue yuan	40
+思北	si bei	41
+四组团	si zu tuan	42
+孙厝	sun cuo	43
+孙厝路口	sun cuo lu kou	44
+五社区	wu she qu	45
+五组团	wu zu tuan	46
+厦门北	xia men bei	47
+新师	xin shi	49
+心舟	xin zhou	48
+兴才	xing cai	50
+学村	xue cun	51
+学乐思	xue le si	52
+浔江	xun jiang	53
+椰风寨	ye feng zhai	54
+印斗路	yin dou lu	58
+印斗路口	yin dou lu kou	59
+银江路	yin jiang lu	55
+引桐	yin tong	56
+引桐楼	yin tong lou	57
+渔科	yu ke	61
+鱼坛	yu tan	60
+育志楼	yu zhi lou	62
+月明楼	yue ming lou	63

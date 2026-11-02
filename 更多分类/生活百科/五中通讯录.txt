@@ -1,0 +1,145 @@
+# 词库名称: 五中通讯录
+# 词库分类: 日常
+# 词库描述: 五中通讯录
+# 词条样例: 陈慧玲、包雅玲、陈阳锋、陈晓红、陈晶晶
+# 解析词数: 138
+# 解析异常: 0
+
+包雅玲	bao ya ling	138
+蔡巧铃	cai qiao ling	137
+蔡庆龙	cai qing long	136
+蔡婉玲	cai wan ling	135
+蔡晓斌	cai xiao bin	134
+陈碧辉	chen bi hui	132
+陈禾谷	chen he gu	131
+陈慧玲	chen hui ling	130
+陈慧民	chen hui min	129
+陈晶晶	chen jing jing	128
+陈景丽	chen jing li	127
+陈丽宏	chen li hong	126
+陈丽娜	chen li na	125
+陈玲玲	chen ling ling	124
+陈荣昆	chen rong kun	123
+陈娴	chen xian	122
+陈晓红	chen xiao hong	121
+陈阳锋	chen yang feng	120
+陈义超	chen yi chao	119
+陈毅凤	chen yi feng	118
+陈志坚	chen zhi jian	117
+程茹雪	cheng ru xue	116
+戴钦彪	dai qin biao	115
+戴耀中	dai yao zhong	114
+董黎芳	dong li fang	113
+杜伟毅	du wei yi	112
+冯雁	feng yan	111
+傅子宏	fu zi hong	110
+郭梅开	guo mei kai	109
+郭少燕	guo shao yan	108
+郭书琳	guo shu lin	107
+韩彦	han yan	106
+洪裕馨	hong yu xin	105
+洪志协	hong zhi xie	104
+黄宝忠	huang bao zhong	103
+黄冰龙	huang bing long	102
+黄贵源	huang gui yuan	101
+黄丽丽	huang li li	100
+黄秋霜	huang qiu shuang	99
+黄水山	huang shui shan	98
+黄小平	huang xiao ping	97
+黄晓思	huang xiao si	96
+江美玲	jiang mei ling	95
+江培儒	jiang pei ru	94
+蒋秋香	jiang qiu xiang	93
+康丽丽	kang li li	92
+康汀治	kang ting zhi	91
+柯晓芳	ke xiao fang	90
+赖紫玲	lai zi ling	89
+兰福香	lan fu xiang	88
+李彩红	li cai hong	87
+李次暖	li ci nuan	86
+李东	li dong	85
+李凡	li fan	84
+李佳阳	li jia yang	83
+李锦扬	li jin yang	82
+李水成	li shui cheng	81
+李水情	li shui qing	80
+林碧华	lin bi hua	79
+林国章	lin guo zhang	78
+林杰凤	lin jie feng	77
+林金亮	lin jin liang	76
+林秋平	lin qiu ping	75
+林蓉蓉	lin rong rong	74
+林雅瑜	lin ya yu	73
+林燕青	lin yan qing	72
+林有玉	lin you yu	71
+刘丽妮	liu li ni	70
+刘晓榕	liu xiao rong	69
+刘晓云	liu xiao yun	68
+骆明忠	luo ming zhong	67
+骆旭文	luo xu wen	66
+倪际超	ni ji chao	65
+倪莹莹	ni ying ying	64
+潘春红	pan chun hong	63
+潘婉婧	pan wan jing	62
+潘自强	pan zi qiang	61
+彭丹菲	peng dan fei	60
+彭露	peng lu	59
+彭泽宁	peng ze ning	58
+邱爱娟	qiu ai juan	57
+邱杏韵	qiu xing yun	56
+苏彩云	su cai yun	55
+苏锡鹏	su xi peng	54
+苏永榕	su yong rong	53
+王家添	wang jia tian	51
+王俊滨	wang jun bin	50
+王琼珠	wang qiong zhu	49
+王瑞金	wang rui jin	48
+王维蓉	wang wei rong	47
+王文锋	wang wen feng	46
+王雅森	wang ya sen	45
+王晔茜	wang ye qian	44
+汪艺婷	wang yi ting	52
+王志红	wang zhi hong	43
+危祎平	wei yi ping	42
+吴连标	wu lian biao	41
+吴培玲	wu pei ling	40
+吴清秀	wu qing xiu	39
+吴婉清	wu wan qing	38
+谢玲玲	xie ling ling	37
+许慧文	xu hui wen	36
+许鹭榕	xu lu rong	35
+许绵绵	xu mian mian	34
+许素贞	xu su zhen	33
+闫红霞	yan hong xia	32
+颜秀玉	yan xiu yu	31
+颜瑜瑜	yan yu yu	30
+杨培锋	yang pei feng	29
+姚素芬	yao su fen	28
+叶传杰	ye chuan jie	27
+叶堃鹏	ye kun peng	26
+叶志聪	ye zhi cong	25
+余锦斌	yu jin bin	24
+余菁菁	yu jing jing	23
+曾丹	zeng dan	133
+詹良材	zhan liang cai	22
+张东燕	zhang dong yan	21
+张红珠	zhang hong zhu	20
+张慧菊	zhang hui ju	19
+张剑锋	zhang jian feng	18
+张菊霞	zhang ju xia	17
+张俊民	zhang jun min	16
+张秋红	zhang qiu hong	15
+张天心	zhang tian xin	14
+张玉萍	zhang yu ping	13
+郑桂玲	zheng gui ling	12
+郑梅珍	zheng mei zhen	11
+郑伟江	zheng wei jiang	10
+郑小明	zheng xiao ming	9
+郑亚鸿	zheng ya hong	8
+郑怡	zheng yi	7
+郑玉滨	zheng yu bin	6
+郑云琼	zheng yun qiong	5
+朱云帆	zhu yun fan	4
+庄凤彩	zhuang feng cai	3
+庄丽瑜	zhuang li yu	2
+卓添水	zhuo tian shui	1

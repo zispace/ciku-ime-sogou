@@ -1,0 +1,128 @@
+# 词库名称: 新华字典第十版
+# 词库分类: 办公文教
+# 词库描述: 新华字典第十版
+# 词条样例: 阿王、阿姨、阿昌族、腌臜、悲哀、默哀
+# 解析词数: 121
+# 解析异常: 0
+
+阿昌族	a chang zu	116
+阿大	a da	121
+阿根	a gen	120
+阿公	a gong	118
+阿妹	a mei	119
+阿姨	a yi	117
+腌臜	a za	115
+皑皑白雪	ai ai bai xue	96
+挨打	ai da	101
+叆叇	ai dai	70
+挨饿	ai e	102
+爱干净	ai gan jing	78
+爱辉	ai hui	71
+瑷珲	ai hui	72
+爱集体荣誉	ai ji ti rong yu	76
+挨家查问	ai jia cha wen	106
+娭毑	ai jie	103
+碍口	ai kou	65
+爱劳动	ai lao dong	77
+哀怜	ai lian	109
+挨骂	ai ma	100
+暧昧	ai mei	69
+欸乃	ai nai	92
+欸乃一声山水绿	ai nai yi sheng shan shui lv	91
+哀其不幸	ai qi bu xing	108
+蔼然可亲	ai ran ke qin	89
+爱人民	ai ren min	81
+挨日子	ai ri zi	99
+碍事	ai shi	64
+碍手碍脚	ai shou ai jiao	63
+哎呀	ai ya	114
+哎哟	ai yo	113
+爱游泳	ai you yong	79
+挨着号叫	ai zhe hao jiao	105
+挨着一条河	ai zhe yi tiao he	104
+艾滋病	ai zi bing	84
+爱祖国	ai zu guo	82
+按兵不动	an bing bu dong	24
+按部就班	an bu jiu ban	22
+鹌鹑	an chun	40
+俺村	an cun	36
+暗淡	an dan	8
+安电灯	an dian deng	48
+按电铃	an dian ling	26
+安定	an ding	62
+埯豆	an dou	33
+铵根	an gen	37
+埯瓜	an gua	34
+暗号	an hao	7
+安居乐业	an ju le ye	60
+安康	an kang	55
+鮟鱇	an kang	43
+按理说	an li shuo	23
+谙练	an lian	38
+按脉	an mai	27
+俺们	an men	35
+安民告示	an min gao shi	58
+按摩	an mo	25
+安能如此	an neng ru ci	46
+安排	an pai	50
+安培	an pei	45
+案情	an qing	13
+安全	an quan	57
+黯然	an ran	2
+黯然泪下	an ran lei xia	1
+暗杀	an sha	6
+安神	an shen	59
+桉树	an shu	44
+庵堂	an tang	41
+按图索骥	an tu suo ji	21
+安心	an xin	61
+安营扎寨	an ying zha zhai	49
+按语	an yu	20
+暗于知己	an yu zhi ji	3
+安置	an zhi	52
+暗中摸索	an zhong mo suo	9
+安装	an zhuang	51
+鞍子	an zi	42
+悲哀	bei ai	112
+备案	bei an	18
+狴犴	bi an	32
+编者按	bian zhe an	19
+别挨磨了	bie ai mo le	98
+不谙水性	bu an shui xing	39
+尘埃	chen ai	107
+痴騃	chi ai	97
+而今安在	er jin an zai	47
+犯案	fan an	12
+方兴未艾	fang xing wei ai	86
+肝癌	gan ai	94
+海岸	hai an	29
+和蔼	he ai	90
+河岸	he an	31
+江岸	jiang an	30
+举案齐眉	ju an qi mei	10
+嫪毐	lao ai	93
+令嫒	ling ai	74
+令爱	ling ai	73
+明于知彼	ming yu zhi bi	4
+默哀	mo ai	110
+暮霭	mu ai	87
+平安	ping an	56
+破案	po an	11
+气量狭隘	qi liang xia ai	66
+少艾	shao ai	85
+提案	ti an	16
+铁爱生锈	tie ai sheng xiu	75
+胃癌	wei ai	95
+伟岸	wei an	28
+五卅惨案	wu sa can an	14
+喜怒哀乐	xi nu ai le	111
+狭隘	xia ai	68
+心中暗喜	xin zhong an xi	5
+要隘	yao ai	67
+议案	yi an	15
+拥军爱民	yong jun ai min	83
+友爱	you ai	80
+有案可查	you an ke cha	17
+云霭	yun ai	88
+治安	zhi an	54
+转危为安	zhuan wei wei an	53

@@ -1,0 +1,84 @@
+# 词库名称: 郑州大学【校园词库】
+# 词库分类: 校园词库
+# 词库描述: 官方推荐，2013年全新高校词库。
+# 词条样例: 郑州大学新校区、郑大新校区、郑大新区南门、郑大新区、郑大家园吧、新南站
+# 解析词数: 77
+# 解析异常: 0
+
+爱心站	ai xin zhan	7
+八里沟	ba li gou	1
+北操	bei cao	8
+北操场	bei cao chang	9
+泊月	bo yue	10
+泊月长廊	bo yue chang lang	11
+二七区	er qi qu	12
+高师	gao shi	13
+工科院	gong ke yuan	14
+核五院	he wu yuan	15
+核心教学区	he xin jiao xue qu	16
+荷园	he yuan	17
+红专路	hong zhuan lu	18
+化工与能源学院	hua gong yu neng yuan xue yuan	19
+家园吧	jia yuan ba	20
+聚英园	ju ying yuan	22
+菊园	ju yuan	21
+科学大道	ke xue da dao	23
+莲花市场	lian hua shi chang	24
+柳园	liu yuan	25
+陇海路	long hai lu	26
+旅游管理学院	lv you guan li xue yuan	27
+美方课	mei fang ke	29
+眉湖	mei hu	28
+密九	mi jiu	30
+渑池	mian chi	6
+馍菜汤	mo cai tang	31
+南餐厅	nan can ting	32
+南操	nan cao	33
+农业路	nong ye lu	34
+欧洲街	ou zhou jie	35
+平顶山	ping ding shan	2
+茄汁面	qie zhi mian	36
+沁春园	qin chun yuan	37
+瑞达路	rui da lu	38
+三附院	san fu yuan	39
+扇形广场	shan xing guang chang	40
+盛和苑	sheng he yuan	43
+生物工程系	sheng wu gong cheng xi	41
+生物馆	sheng wu guan	42
+始祖山	shi zu shan	44
+数学馆	shu xue guan	45
+水环	shui huan	46
+水环楼	shui huan lou	47
+水利与环境学院	shui li yu huan jing xue yuan	48
+四附院	si fu yuan	49
+松园	song yuan	50
+挑战杯	tiao zhan bei	4
+外教楼	wai jiao lou	51
+万客来	wan ke lai	52
+维权中心	wei quan zhong xin	53
+文讯部	wen xun bu	54
+五附院	wu fu yuan	55
+物工	wu gong	56
+物理工程学院	wu li gong cheng xue yuan	57
+物理馆	wu li guan	58
+西亚斯	xi ya si	59
+西亚斯国际学院	xi ya si guo ji xue yuan	60
+新南站	xin nan zhan	61
+新郑	xin zheng	62
+新郑市	xin zheng shi	63
+学生工作网	xue sheng gong zuo wang	64
+学务处	xue wu chu	65
+云台山	yun tai shan	5
+郑大	zheng da	66
+郑大工学院	zheng da gong xue yuan	67
+郑大家园	zheng da jia yuan	68
+郑大家园吧	zheng da jia yuan ba	69
+郑大校园网	zheng da xiao yuan wang	70
+郑大新区	zheng da xin qu	71
+郑大新区南门	zheng da xin qu nan men	72
+郑大新校区	zheng da xin xiao qu	73
+郑大主页	zheng da zhu ye	74
+郑州大学	zheng zhou da xue	75
+郑州大学新校区	zheng zhou da xue xin xiao qu	76
+中原路	zhong yuan lu	77
+驻马店	zhu ma dian	3

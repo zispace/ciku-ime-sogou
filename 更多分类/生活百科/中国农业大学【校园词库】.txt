@@ -1,0 +1,77 @@
+# 词库名称: 中国农业大学【校园词库】
+# 词库分类: 校园词库
+# 词库描述: 官方推荐，2013年全新高校词库。
+# 词条样例: 中农大、研楼、烟院、颐三、新综合楼
+# 解析词数: 70
+# 解析异常: 0
+
+安河桥北	an he qiao bei	1
+八家村	ba jia cun	2
+百旺	bai wang	3
+定向赛	ding xiang sai	4
+动物医学院	dong wu yi xue yuan	5
+峰云	feng yun	6
+峰云社	feng yun she	7
+公二	gong er	9
+公三	gong san	10
+工院	gong yuan	8
+公主楼	gong zhu lou	11
+计网中心	ji wang zhong xin	12
+静淑苑	jing shu yuan	13
+旧教	jiu jiao	14
+柯炳生	ke bing sheng	15
+绿脉	lv mai	16
+民权门	min quan men	17
+民主楼	min zhu lou	18
+农大东区	nong da dong qu	19
+农大东校区	nong da dong xiao qu	20
+农大附中	nong da fu zhong	21
+农大西区	nong da xi qu	22
+农建	nong jian	23
+农学楼	nong xue lou	24
+农研会	nong yan hui	25
+农院	nong yuan	26
+葡工	pu gong	27
+清华东路	qing hua dong lu	28
+人发	ren fa	29
+人发讲坛	ren fa jiang tan	30
+人发学院	ren fa xue yuan	31
+人发院	ren fa yuan	32
+人文与发展学院	ren wen yu fa zhan xue yuan	33
+社稷报	she ji bao	34
+食报	shi bao	37
+食品楼	shi pin lou	38
+实验站	shi yan zhan	36
+食院	shi yuan	39
+食院报告厅	shi yuan bao gao ting	40
+石元春	shi yuan chun	35
+水利与土木工程学院	shui li yu tu mu gong cheng xue yuan	41
+素协	su xie	42
+天秀花园	tian xiu hua yuan	43
+天秀路	tian xiu lu	44
+土化楼	tu hua lou	45
+晚训	wan xun	46
+王子楼	wang zi lou	47
+五色土	wu se tu	48
+戏剧团	xi ju tuan	50
+曦之	xi zhi	49
+肖家河	xiao jia he	52
+小月河	xiao yue he	51
+信电	xin dian	56
+信电楼	xin dian lou	57
+信电院	xin dian yuan	58
+新生风采大赛	xin sheng feng cai da sai	53
+信息与电气工程学院	xin xi yu dian qi gong cheng xue yuan	59
+新综	xin zong	54
+新综合楼	xin zong he lou	55
+研楼	yan lou	61
+烟院	yan yuan	60
+颐三	yi san	62
+颐园	yi yuan	63
+院选课	yuan xuan ke	64
+挚友社	zhi you she	65
+中国农大	zhong guo nong da	66
+中国农业大学	zhong guo nong ye da xue	67
+中农大	zhong nong da	68
+中以楼	zhong yi lou	69
+烛光社	zhu guang she	70

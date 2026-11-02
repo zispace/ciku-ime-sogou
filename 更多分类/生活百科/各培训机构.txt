@@ -1,0 +1,67 @@
+# 词库名称: 各培训机构
+# 词库分类: 教育类
+# 词库描述: 常见教育机构
+# 词条样例: 大工尹科技发展有限公司、武汉软件产业基地、武大珞珈学苑、誉天教育、优迈科技
+# 解析词数: 60
+# 解析异常: 0
+
+奥升电脑学校	ao sheng dian nao xue xiao	2
+奥兴教育	ao xing jiao yu	19
+北大青鸟	bei da qing niao	20
+博创数码	bo chuang shu ma	21
+大工尹科技发展有限公司	da gong yin ke ji fa zhan you xian gong si	60
+达内科技	da nei ke ji	22
+东方标准	dong fang biao zhun	23
+动漫英才	dong man ying cai	24
+东软	dong ruan	3
+高科电脑	gao ke dian nao	25
+弘博国软	hong bo guo ruan	4
+湖北工业大学	hu bei gong ye da xue	47
+湖北经济技术专修学院	hu bei jing ji ji shu zhuan xiu xue yuan	57
+湖北美院动画学院	hu bei mei yuan dong hua xue yuan	52
+华师影视动画	hua shi ying shi dong hua	48
+华育国际	hua yu guo ji	26
+华中职校	hua zhong zhi xiao	27
+华卓游戏学院	hua zhuo you xi xue yuan	49
+嘉禾美图	jia he mei tu	28
+江通动画	jiang tong dong hua	29
+教育	jiao yu	1
+精英工程	jing ying gong cheng	30
+九州学堂	jiu zhou xue tang	31
+理工大动画	li gong da dong hua	46
+领袖前程	ling xiu qian cheng	32
+美国硅谷	mei guo gui gu	33
+软帝	ruan di	5
+软通	ruan tong	6
+瑞琪	rui qi	7
+瑞特	rui te	8
+深圳软件行业协会	shen zhen ruan jian hang ye xie hui	53
+深圳市计算机行业协会	shen zhen shi ji suan ji hang ye xie hui	58
+斯瑞教育	si rui jiao yu	35
+思远教育	si yuan jiao yu	34
+万通电脑	wan tong dian nao	36
+文达电脑	wen da dian nao	37
+文华教育	wen hua jiao yu	38
+武大珞珈学苑	wu da luo jia xue yuan	50
+武大模具	wu da mu ju	39
+武大鹏程	wu da peng cheng	40
+武汉大学培训中心	wu han da xue pei xun zhong xin	54
+武汉软件产业基地	wu han ruan jian chan ye ji di	55
+武汉游戏学院	wu han you xi xue yuan	51
+新澳	xin ao	9
+新东方	xin dong fang	12
+新华电脑	xin hua dian nao	41
+新世纪	xin shi ji	13
+新时空	xin shi kong	45
+新思维	xin si wei	14
+易思博	yi si bo	15
+引航思科	yin hang si ke	42
+银河教育	yin he jiao yu	10
+英诺维	ying nuo wei	16
+英泰学院	ying tai xue yuan	11
+优迈科技	you mai ke ji	43
+誉天教育	yu tian jiao yu	44
+正奇龙	zheng qi long	17
+指南针	zhi nan zhen	18
+中国计算机函授学院	zhong guo ji suan ji han shou xue yuan	56
+中科湖北教育培训中心	zhong ke hu bei jiao yu pei xun zhong xin	59

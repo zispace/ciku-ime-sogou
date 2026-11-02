@@ -1,0 +1,106 @@
+# 词库名称: 南塘中学教师姓名
+# 词库分类: 办公文教
+# 词库描述: 南塘中学教师姓名
+# 词条样例: 彭玉芳、韩琳娟、王荣滨、文日纯、王新忠、张威
+# 解析词数: 99
+# 解析异常: 0
+
+蔡丙兰	cai bing lan	16
+蔡立勤	cai li qin	15
+曾春红	ceng chun hong	3
+曾繁星	ceng fan xing	30
+曾桂华	ceng gui hua	39
+曾晓斌	ceng xiao bin	12
+陈德	chen de	70
+陈庆跃	chen qing yue	14
+陈绍经	chen shao jing	97
+陈天威	chen tian wei	96
+陈小石	chen xiao shi	55
+陈妍	chen yan	23
+成玉锦	cheng yu jin	58
+邓诗荣	deng shi rong	81
+傅利江	fu li jiang	79
+傅太平	fu tai ping	36
+韩琳娟	han lin juan	94
+黄金	huang jin	47
+黄俊香	huang jun xiang	61
+黄莉	huang li	35
+黄倩	huang qian	20
+黄玉田	huang yu tian	53
+赖存钦	lai cun qin	74
+赖昆吉	lai kun ji	67
+李民	li min	78
+黎晓婷	li xiao ting	22
+李旭辉	li xu hui	75
+梁彩霞	liang cai xia	85
+廖礼忠	liao li zhong	19
+廖梅琳	liao mei lin	64
+刘改	liu gai	32
+刘洪生	liu hong sheng	43
+刘金亚	liu jin ya	33
+刘菁	liu jing	54
+刘景传	liu jing chuan	26
+刘乐民	liu le min	62
+刘丽琴	liu li qin	73
+刘全	liu quan	84
+刘诗文	liu shi wen	71
+刘淑华	liu shu hua	2
+刘席沛	liu xi pei	7
+刘晓刚	liu xiao gang	68
+龙星明	long xing ming	51
+罗爱华	luo ai hua	77
+罗德林	luo de lin	83
+罗红亮	luo hong liang	63
+罗亮波	luo liang bo	50
+罗琴琴	luo qin qin	86
+罗艳珍	luo yan zhen	52
+马雪梅	ma xue mei	48
+彭玉芳	peng yu fang	98
+尚慧梅	shang hui mei	91
+苏红	su hong	92
+汤冬梅	tang dong mei	89
+唐小玲	tang xiao ling	13
+唐瑶	tang yao	11
+万文龙	wan wen long	45
+王芳玉	wang fang yu	37
+王鸿斌	wang hong bin	76
+王红华	wang hong hua	21
+王敏	wang min	80
+王荣滨	wang rong bin	90
+王新忠	wang xin zhong	87
+文日纯	wen ri chun	88
+肖红梅	xiao hong mei	24
+肖继红	xiao ji hong	18
+肖京	xiao jing	31
+谢定胜	xie ding sheng	25
+谢光明	xie guang ming	17
+谢会伟	xie hui wei	29
+谢久晖	xie jiu hui	1
+谢菊兰	xie ju lan	65
+谢米荣	xie mi rong	93
+谢明华	xie ming hua	46
+谢明辉	xie ming hui	4
+谢石梅	xie shi mei	60
+谢为民	xie wei min	66
+谢晓明	xie xiao ming	6
+谢星明	xie xing ming	49
+熊琦	xiong qi	40
+徐小燕	xu xiao yan	57
+杨春明	yang chun ming	5
+杨宜	yang yi	38
+叶忠作	ye zhong zuo	8
+尹福荣	yin fu rong	28
+余初才	yu chu cai	99
+曾云	zeng yun	59
+湛礼倍	zhan li bei	72
+张朝涛	zhang chao tao	95
+张国球	zhang guo qiu	44
+张威	zhang wei	82
+钟龙	zhong long	69
+钟美红	zhong mei hong	9
+钟敏	zhong min	42
+钟人杰	zhong ren jie	10
+钟松辉	zhong song hui	27
+钟雅娟	zhong ya juan	56
+钟艳	zhong yan	34
+钟逸雯	zhong yi wen	41

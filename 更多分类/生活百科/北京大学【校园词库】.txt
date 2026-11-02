@@ -1,0 +1,216 @@
+# 词库名称: 北京大学【校园词库】
+# 词库分类: 校园词库
+# 词库描述: 官方推荐，2013年全新高校词库。
+# 词条样例: 北大医学部、北大教学网、北大图书馆、理科一号楼、世界电影史、学术科创部
+# 解析词数: 209
+# 解析异常: 0
+
+埃及学	ai ji xue	87
+百讲	bai jiang	46
+百年讲堂	bai nian jiang tang	176
+百团大战	bai tuan da zhan	10
+百周年	bai zhou nian	120
+半分利	ban fen li	11
+北大杯	bei da bei	125
+北大地图	bei da di tu	151
+北大东门	bei da dong men	175
+北大教学网	bei da jiao xue wang	207
+北大篮协	bei da lan xie	136
+北大六院	bei da liu yuan	152
+北大人	bei da ren	124
+北大图书馆	bei da tu shu guan	206
+北大未名	bei da wei ming	174
+北大西门	bei da xi men	167
+北大学生	bei da xue sheng	163
+北大医学部	bei da yi xue bu	209
+北大医院	bei da yi yuan	183
+北大邮箱	bei da you xiang	155
+北大猪肉哥	bei da zhu rou ge	9
+北阁	bei ge	38
+贝公楼	bei gong lou	3
+北京大	bei jing da	121
+北京大圩	bei jing da xu	153
+北京大学	bei jing da xue	187
+北京论坛	bei jing lun tan	162
+北配殿	bei pei dian	72
+北医	bei yi	57
+北医图书馆	bei yi tu shu guan	194
+本研	ben yan	28
+碧水蓝天杯	bi shui lan tian bei	189
+病理楼	bing li lou	94
+病生理	bing sheng li	114
+博实	bo shi	40
+博雅塔	bo ya ta	8
+餐饮中心	can yin zhong xin	159
+草岚子胡同	cao lan zi hu tong	193
+操统	cao tong	24
+畅春	chang chun	36
+畅春新园	chang chun xin yuan	184
+畅春园	chang chun yuan	133
+常代表	chang dai biao	83
+大类平台	da lei ping tai	144
+大学医学部	da xue yi xue bu	202
+党培	dang pei	33
+党团日	dang tuan ri	86
+地概	di gai	29
+地空	di kong	47
+地空学院	di kong xue yuan	171
+地震概论	di zhen gai lun	165
+东方斯卡拉	dong fang si ka la	201
+读书课	du shu ke	80
+二体	er ti	34
+发布厅	fa bu ting	103
+法律导论	fa lv dao lun	158
+犯罪通论	fan zui tong lun	160
+高团	gao tuan	17
+耕读社	geng du she	117
+公事部	gong shi bu	73
+公卫楼	gong wei lou	100
+馆务会	guan wu hui	67
+光华人	guang hua ren	105
+国法院	guo fa yuan	84
+国关楼	guo guan lou	61
+国合	guo he	32
+国际合作部	guo ji he zuo bu	208
+国交部	guo jiao bu	85
+国政概	guo zheng gai	88
+海淀路	hai dian lu	97
+海淀桥	hai dian qiao	126
+海淀桥北	hai dian qiao bei	182
+海闻	hai wen	35
+海子角	hai zi jiao	58
+核查员	he cha yuan	91
+合购	he gou	43
+花园北路	hua yuan bei lu	161
+计概	ji gai	49
+机构库	ji gou ku	59
+机构知识库	ji gou zhi shi ku	192
+计算概论	ji suan gai lun	180
+季羡林	ji xian lin	13
+教宣办	jiao xuan ban	71
+教学网	jiao xue wang	131
+金杯电工	jin bei dian gong	143
+经学史	jing xue shi	82
+经原	jing yuan	48
+静园草坪	jing yuan cao ping	6
+九田	jiu tian	31
+凯原楼	kai yuan lou	108
+康博斯	kang bo si	127
+康美乐	kang mei yue	128
+康盛园	kang sheng yuan	77
+康西	kang xi	5
+来北大	lai bei da	129
+朗润园	lang run yuan	99
+老化学楼	lao hua xue lou	145
+老生物楼	lao sheng wu lou	169
+理教	li jiao	52
+理科二号楼	li ke er hao lou	199
+理科五号楼	li ke wu hao lou	200
+理科一号楼	li ke yi hao lou	204
+两办	liang ban	39
+廖凯原楼	liao kai yuan lou	140
+临湖轩	lin hu xuan	7
+林校路	lin xiao lu	92
+龙螭吻	long chi wen	93
+伦理委员会	lun li wei yuan hui	198
+逻辑导论	luo ji dao lun	154
+麻糬	ma shu	15
+猫协	mao xie	22
+面食部	mian shi bu	111
+南配殿	nan pei dian	109
+农园	nong yuan	51
+平统	ping tong	27
+普化	pu hua	45
+普化实验	pu hua shi yan	157
+奇特影院	qi te ying yuan	168
+敲报告	qiao bao gao	70
+勤之	qin zhi	18
+区永曦	qu yong xi	79
+人口研究所	ren kou yan jiu suo	190
+儒行社	ru xing she	63
+儒学史	ru xue shi	64
+软微	ruan wei	26
+赛克勒	sai ke le	12
+三角地	san jiao di	130
+骚子营	sao zi ying	115
+山鹰社	shan ying she	119
+尚透社	shang tou she	110
+勺园	shao yuan	50
+社心	she xin	30
+圣摩尔	sheng mo er	112
+圣人楼	sheng ren lou	4
+食街	shi jie	44
+世界电影史	shi jie dian ying shi	197
+时尚书屋	shi shang shu wu	135
+师生缘	shi sheng yuan	104
+手语班	shou yu ban	76
+数算	shu suan	42
+数算实习	shu suan shi xi	139
+硕博杯	shuo bo bei	122
+思修论文	si xiu lun wen	149
+讨论报告	tao lun bao gao	164
+天原集团	tian yuan ji tuan	147
+佟园	tong yuan	14
+团体部	tuan ti bu	89
+拓神	tuo shen	20
+外文楼	wai wen lou	75
+万柳	wan liu	54
+万柳公寓	wan liu gong yu	178
+万柳中路	wan liu zhong lu	181
+万众楼	wan zhong lou	62
+未名	wei ming	56
+蔚秀园	wei xiu yuan	101
+文计	wen ji	37
+五四奖学金	wu si jiang xue jin	191
+细胞楼	xi bao lou	68
+西侧门	xi ce men	81
+西方美术史	xi fang mei shu shi	205
+系友会	xi you hui	69
+湘食记	xiang shi ji	90
+小白房	xiao bai fang	123
+小超之家	xiao chao zhi jia	166
+小吊梨汤	xiao diao li tang	173
+小西门	xiao xi men	1
+校友桥	xiao you qiao	2
+校长基金	xiao zhang ji jin	172
+新生物楼	xin sheng wu lou	148
+新闻发布厅	xin wen fa bu ting	203
+新传社	xin zhuan she	74
+星杯传说	xing bei chuan shuo	138
+宣调	xuan tiao	16
+宣调部	xuan tiao bu	66
+学术科创部	xue shu ke chuang bu	196
+燕北园	yan bei yuan	106
+燕南园	yan nan yuan	116
+燕园	yan yuan	55
+燕园草木	yan yuan cao mu	142
+燕园情	yan yuan qing	118
+阳光大厅	yang guang da ting	170
+阳光乐府	yang guang yue fu	156
+遥感楼	yao gan lou	113
+逸夫二楼	yi fu er lou	177
+颐和园路	yi he yuan lu	186
+怡兴园	yi xing yuan	60
+医学部	yi xue bu	134
+医英	yi ying	21
+艺园	yi yuan	41
+永夜狂歌	yong ye kuang ge	146
+预编译命令	yu bian yi ming ling	188
+原创分	yuan chuang fen	78
+元培	yuan pei	53
+元培学院	yuan pei xue yuan	179
+院友会	yuan you hui	65
+云英语	yun ying yu	96
+早卡	zao ka	23
+哲导	zhe dao	19
+哲学楼	zhe xue lou	107
+政经哲	zheng jing zhe	102
+直隶会馆	zhi li hui guan	137
+智能系	zhi neng xi	98
+智学苑	zhi xue yuan	95
+中关村西	zhong guan cun xi	141
+中关新园	zhong guan xin yuan	185
+中关园	zhong guan yuan	132
+中乐学社	zhong le xue she	150
+中心实验楼	zhong xin shi yan lou	195
+中咨	zhong zi	25

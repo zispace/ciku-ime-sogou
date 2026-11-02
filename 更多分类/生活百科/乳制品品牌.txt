@@ -1,0 +1,103 @@
+# 词库名称: 乳制品品牌
+# 词库分类: 饮食
+# 词库描述: 乳制品品牌
+# 词条样例: 国林、晨光、恒顶、皇冠、健力
+# 解析词数: 96
+# 解析异常: 0
+
+阿尔曼	a er man	48
+艾仁	ai ren	96
+澳牛	ao niu	91
+百果佳	bai guo jia	47
+百吉福	bai ji fu	46
+百美佳	bai mei jia	45
+百强	bai qiang	90
+宝素力	bao su li	44
+北大荒	bei da huang	43
+贝因美	bei yin mei	42
+炳章	bing zhang	92
+伯顿	bo dun	89
+长富	chang fu	88
+晨光	chen guang	87
+丹麦阿拉	dan mai a la	17
+帝威斯	di wei si	41
+东方海川	dong fang hai chuan	16
+多佳	duo jia	86
+法国百吉福	fa guo bai ji fu	4
+法国保健然索巴兰	fa guo bao jian ran suo ba lan	1
+凤祥食品	feng xiang shi pin	15
+福羊牌	fu yang pai	40
+格兰比亚	ge lan bi ya	14
+光明	guang ming	85
+国脚	guo jiao	83
+国林	guo lin	94
+国珍	guo zhen	95
+国足	guo zu	84
+好胃到	hao wei dao	38
+好为尔	hao wei er	39
+恒顶	heng ding	82
+华吉	hua ji	81
+欢心美	huan xin mei	37
+皇冠	huang guan	80
+皇世	huang shi	79
+惠民飞天	hui min fei tian	13
+健力	jian li	78
+健美牌	jian mei pai	36
+金澳	jin ao	77
+金西湖	jin xi hu	35
+君乐	jun le	76
+凯银	kai yin	75
+康派尔	kang pai er	34
+科劳	ke lao	74
+蓝维	lan wei	73
+崂山	lao shan	57
+龙丹	long dan	72
+龙丹奶粉	long dan nai fen	12
+绿净	lv jing	71
+美国美恩	mei guo mei en	11
+美乐多	mei le duo	33
+蒙利来	meng li lai	32
+妙朵朵奶茶	miao duo duo nai cha	3
+妙缘	miao yuan	70
+牛格格	niu ge ge	31
+诺多纯美	nuo duo chun mei	10
+普瑞斯汀	pu rui si ting	9
+启源	qi yuan	69
+强人	qiang ren	68
+擒雕牌	qin diao pai	30
+情中情	qing zhong qing	29
+人人高	ren ren gao	28
+荣氏	rong shi	67
+赛上金	sai shang jin	27
+三鹿	san lu	66
+陕西桂花	shan xi gui hua	8
+圣元	sheng yuan	65
+双江牌	shuang jiang pai	26
+双喜	shuang xi	64
+索康	suo kang	63
+台味	tai wei	62
+太子乐	tai zi le	25
+唐正	tang zheng	61
+天果	tian guo	60
+天山雪	tian shan xue	24
+天香	tian xiang	59
+完达山	wan da shan	23
+旺旺	wang wang	58
+窝夫小子	wo fu xiao zi	7
+西部金牛牌	xi bu jin niu pai	2
+喜歪歪	xi wai wai	22
+夏进	xia jin	56
+新华	xin hua	55
+雪域之舟	xue yu zhi zhou	6
+雪原情	xue yuan qing	21
+雅洁	ya jie	54
+亚林	ya lin	93
+燕牌	yan pai	53
+椰夫牌	ye fu pai	20
+益膳房	yi shan fang	19
+祐康	you kang	52
+又一喜	you yi xi	18
+玉波	yu bo	51
+智纯	zhi chun	50
+庄园	zhuang yuan	49
+庄园假日	zhuang yuan jia ri	5

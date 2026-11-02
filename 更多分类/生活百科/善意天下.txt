@@ -1,0 +1,197 @@
+# 词库名称: 善意天下
+# 词库分类: 日常
+# 词库描述: 人名
+# 词条样例: 姓名、高建文、贺福才、李宝增、高文国、侯文军
+# 解析词数: 190
+# 解析异常: 0
+
+安二兵	an er bing	31
+鲍树宝	bao shu bao	32
+曹保福	cao bao fu	85
+曹建伟	cao jian wei	169
+曹文平	cao wen ping	58
+陈金贵	chen jin gui	54
+陈利清	chen li qing	36
+陈明珠	chen ming zhu	27
+陈永红	chen yong hong	94
+成改平	cheng gai ping	183
+崔平平	cui ping ping	150
+崔小胜	cui xiao sheng	101
+党彦斌	dang yan bin	28
+邓文凯	deng wen kai	81
+董锁红	dong suo hong	164
+董文灵	dong wen ling	120
+董云军	dong yun jun	144
+董云启	dong yun qi	137
+杜燕平	du yan ping	65
+樊明珠	fan ming zhu	62
+高爱星	gao ai xing	130
+高保明	gao bao ming	160
+高长青	gao chang qing	10
+高长元	gao chang yuan	17
+高根连	gao gen lian	74
+高虎照	gao hu zhao	59
+高建文	gao jian wen	179
+高锦宏	gao jin hong	18
+高军	gao jun	63
+高文国	gao wen guo	173
+葛祥明	ge xiang ming	138
+耿晓平	geng xiao ping	25
+巩建柱	gong jian zhu	52
+郭爱珍	guo ai zhen	12
+郭成武	guo cheng wu	40
+郭光明	guo guang ming	15
+郭继昌	guo ji chang	6
+郭七日	guo qi ri	41
+郭荣	guo rong	103
+郭五日	guo wu ri	47
+郭永兵	guo yong bing	39
+韩铁锁	han tie suo	148
+郝国平	hao guo ping	23
+郝明生	hao ming sheng	11
+郝志强	hao zhi qiang	82
+贺福才	he fu cai	178
+何先兆	he xian zhao	115
+侯宝明	hou bao ming	134
+侯恩伟	hou en wei	75
+侯建光	hou jian guang	140
+侯文军	hou wen jun	172
+胡根生	hu gen sheng	163
+胡胜平	hu sheng ping	154
+胡晓东	hu xiao dong	37
+胡晓晋	hu xiao jin	8
+黄卫峰	huang wei feng	60
+霍文平	huo wen ping	43
+贾恒利	jia heng li	157
+康奋明	kang fen ming	71
+李宝增	li bao zeng	177
+李福生	li fu sheng	50
+李国胜	li guo sheng	147
+李红才	li hong cai	64
+李建军	li jian jun	22
+李金生	li jin sheng	3
+李俊林	li jun lin	26
+李俊生	li jun sheng	146
+李美生	li mei sheng	56
+李庆	li qing	86
+李秀龙	li xiu long	131
+李玉彬	li yu bin	35
+李渊文	li yuan wen	128
+李月峰	li yue feng	139
+李增玉	li zeng yu	118
+李祖宽	li zu kuan	141
+廉建明	lian jian ming	153
+梁大宝	liang da bao	33
+梁二宝	liang er bao	61
+梁冯五	liang feng wu	30
+梁明玉	liang ming yu	98
+梁三宝	liang san bao	84
+梁文检	liang wen jian	49
+梁向瑞	liang xiang rui	96
+梁新生	liang xin sheng	182
+梁玉平	liang yu ping	66
+刘宝琴	liu bao qin	175
+刘春顺	liu chun shun	162
+刘宏波	liu hong bo	104
+刘怀生	liu huai sheng	87
+刘建清	liu jian qing	9
+刘耀明	liu yao ming	4
+马海江	ma hai jiang	186
+马建臣	ma jian chen	125
+马永耀	ma yong yao	122
+孟刚	meng gang	155
+孟根成	meng gen cheng	68
+孟贵强	meng gui qiang	159
+棋友	qi you	5
+秦润梅	qin run mei	132
+任冬平	ren dong ping	119
+任国华	ren guo hua	142
+任晋葆	ren jin bao	78
+任世奎	ren shi kui	19
+申建军	shen jian jun	53
+石海斌	shi hai bin	185
+史海志	shi hai zhi	121
+宋改花	song gai hua	165
+宋玉	song yu	34
+孙宝文	sun bao wen	45
+谭二喜	tan er xi	124
+田来旺	tian lai wang	42
+田永永	tian yong yong	76
+王宝爱	wang bao ai	57
+王东明	wang dong ming	51
+王建军	wang jian jun	107
+王建平	wang jian ping	129
+王俊	wang jun	174
+王连根	wang lian gen	89
+王群	wang qun	90
+王仁贵	wang ren gui	2
+王四狗	wang si gou	20
+王相平	wang xiang ping	46
+王晓东	wang xiao dong	70
+王小平	wang xiao ping	187
+王延明	wang yan ming	1
+王月琴	wang yue qin	21
+王泽平	wang ze ping	181
+魏海光	wei hai guang	13
+温晓辉	wen xiao hui	7
+武久清	wu jiu qing	170
+武生丰	wu sheng feng	117
+武生鹏	wu sheng peng	108
+武树华	wu shu hua	99
+武四宝	wu si bao	72
+吴伟勇	wu wei yong	126
+武永耀	wu yong yao	100
+武振华	wu zhen hua	158
+武周记	wu zhou ji	127
+肖学光	xiao xue guang	44
+姓名	xing ming	190
+徐恩平	xu en ping	176
+许忠民	xu zhong min	14
+薛凤芝	xue feng zhi	29
+薛建军	xue jian jun	136
+薛明亮	xue ming liang	145
+薛勇	xue yong	67
+杨海利	yang hai li	110
+杨俊平	yang jun ping	114
+杨瑞明	yang rui ming	135
+杨润香	yang run xiang	161
+杨三平	yang san ping	180
+叶冬平	ye dong ping	97
+于树礼	yu shu li	91
+岳新林	yue xin lin	152
+岳忠孝	yue zhong xiao	95
+翟敏	zhai min	168
+张安辉	zhang an hui	149
+张宝珍	zhang bao zhen	55
+张春泉	zhang chun quan	151
+张大玉	zhang da yu	123
+张东柱	zhang dong zhu	188
+张二宝女	zhang er bao nv	102
+张福明	zhang fu ming	105
+张国新	zhang guo xin	79
+张海亮	zhang hai liang	92
+张贺英	zhang he ying	166
+张宏海	zhang hong hai	143
+张虎	zhang hu	171
+张建飞	zhang jian fei	93
+张金龙	zhang jin long	77
+张景贵	zhang jing gui	156
+张康亮	zhang kang liang	69
+张灵泉	zhang ling quan	83
+张启萍	zhang qi ping	133
+张谦繁	zhang qian fan	16
+张闻喜	zhang wen xi	189
+张孝珍	zhang xiao zhen	38
+张新云	zhang xin yun	88
+张旭志	zhang xu zhi	111
+张耀正	zhang yao zheng	73
+张永兵	zhang yong bing	116
+张永吉	zhang yong ji	167
+张治贵	zhang zhi gui	106
+张志平	zhang zhi ping	24
+张子杰	zhang zi jie	112
+赵宝瑞	zhao bao rui	80
+赵建中	zhao jian zhong	184
+赵亚峰	zhao ya feng	48
+赵永红	zhao yong hong	109
+朱清茂	zhu qing mao	113

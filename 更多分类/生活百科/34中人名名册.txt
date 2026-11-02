@@ -1,0 +1,168 @@
+# 词库名称: 34中人名名册
+# 词库分类: 教育类
+# 词库描述: 南京三十四中学人员名册
+# 词条样例: 杨乃琴、张群方、周国泉、喻新元
+# 解析词数: 161
+# 解析异常: 0
+
+安会云	an hui yun	56
+卞正平	bian zheng ping	68
+蔡红霞	cai hong xia	3
+曾晓宁	ceng xiao ning	26
+陈旻	chen min	70
+陈秋月	chen qiu yue	16
+陈苏清	chen su qing	34
+程骥	cheng ji	121
+崔霞	cui xia	125
+崔燕	cui yan	77
+达巍	da wei	6
+戴咸	dai xian	135
+杜秀	du xiu	131
+方宝南	fang bao nan	4
+方映人	fang ying ren	57
+冯小仙	feng xiao xian	161
+郭维艳	guo wei yan	148
+何明鑫	he ming xin	130
+胡娟	hu juan	109
+胡宁	hu ning	122
+胡雪梅	hu xue mei	59
+黄元莉	huang yuan li	69
+季建秀	ji jian xiu	86
+季晓兵	ji xiao bing	111
+江红	jiang hong	25
+姜莉	jiang li	42
+蒋宁	jiang ning	67
+金淑媛	jin shu yuan	44
+金晓芳	jin xiao fang	152
+经广荣	jing guang rong	132
+井永斌	jing yong bin	13
+孔令高	kong ling gao	73
+蓝家声	lan jia sheng	75
+朗德静	lang de jing	134
+李晨	li chen	19
+李丹	li dan	17
+李定武	li ding wu	138
+李冬	li dong	60
+李建成	li jian cheng	114
+李乐	li le	71
+李鹏	li peng	30
+李若涛	li ruo tao	139
+李潇	li xiao	18
+梁伟	liang wei	48
+刘红星	liu hong xing	150
+刘俊	liu jun	144
+刘丽	liu li	154
+刘明英	liu ming ying	129
+刘群贤	liu qun xian	112
+刘婷	liu ting	47
+刘薇	liu wei	153
+刘文秋	liu wen qiu	159
+刘希珊	liu xi shan	66
+刘晓玉	liu xiao yu	97
+刘晓钟	liu xiao zhong	20
+刘延华	liu yan hua	103
+娄淑	lou shu	45
+鲁国霞	lu guo xia	29
+陆艳	lu yan	2
+吕晨麟	lv chen lin	106
+马宁娜	ma ning na	14
+马夏牧	ma xia mu	8
+毛迪	mao di	126
+孟其蔚	meng qi wei	136
+潘晓萱	pan xiao xuan	156
+普伟	pu wei	1
+邱孟员	qiu meng yuan	49
+任爱萍	ren ai ping	43
+申思玥	shen si yue	62
+盛婷婷	sheng ting ting	11
+宋爽悦	song shuang yue	93
+宋婷宇	song ting yu	79
+苏嘉	su jia	36
+孙旻	sun min	10
+孙娅璇	sun ya xuan	128
+孙兆芬	sun zhao fen	100
+唐爱萍	tang ai ping	94
+唐卫星	tang wei xing	108
+陶明斌	tao ming bin	63
+陶鹏	tao peng	32
+滕雯	teng wen	31
+田萌	tian meng	89
+童保安	tong bao an	35
+童非	tong fei	41
+屠晓鹰	tu xiao ying	145
+万翠竹	wan cui zhu	21
+王爱国	wang ai guo	61
+王芬	wang fen	72
+王国华	wang guo hua	98
+王海慧	wang hai hui	58
+王洪霞	wang hong xia	88
+王华	wang hua	80
+王佳	wang jia	105
+王江宏	wang jiang hong	137
+王浚	wang jun	101
+王蕾颖	wang lei ying	99
+王苗	wang miao	96
+王薇	wang wei	151
+王鑫堔	wang xin shen	81
+王秀莲	wang xiu lian	24
+王瑶	wang yao	110
+王咏鸣	wang yong ming	119
+王园	wang yuan	9
+吴海霞	wu hai xia	46
+吴明成	wu ming cheng	85
+吴平	wu ping	74
+吴杨	wu yang	140
+吴义平	wu yi ping	127
+吴玉梅	wu yu mei	117
+夏冰	xia bing	65
+项腊梅	xiang la mei	149
+肖桂勤	xiao gui qin	12
+谢怀宁	xie huai ning	115
+许露	xu lu	64
+徐婷婷	xu ting ting	40
+徐祥	xu xiang	7
+徐昕洁	xu xin jie	78
+许志玲	xu zhi ling	92
+宣震	xuan zhen	124
+薛福贵	xue fu gui	116
+阎粉娥	yan fen e	52
+严宏伟	yan hong wei	91
+颜士林	yan shi lin	120
+杨娟	yang juan	38
+杨军强	yang jun qiang	102
+杨乃琴	yang nai qin	143
+杨琼华	yang qiong hua	23
+姚文华	yao wen hua	53
+叶妍	ye yan	55
+尹宁	yin ning	113
+尤佳琪	you jia qi	142
+虞海荣	yu hai rong	76
+余其祥	yu qi xiang	133
+喻新元	yu xin yuan	160
+余璇	yu xuan	104
+俞艳	yu yan	51
+于延圣	yu yan sheng	15
+张成荣	zhang cheng rong	155
+张加龙	zhang jia long	118
+张林	zhang lin	107
+张玲	zhang ling	39
+张群方	zhang qun fang	146
+张瑞萍	zhang rui ping	37
+章申	zhang shen	95
+张晓慧	zhang xiao hui	5
+张渝宁	zhang yu ning	147
+赵霞	zhao xia	33
+郑文青	zheng wen qing	87
+仲芳	zhong fang	27
+周波	zhou bo	157
+周国泉	zhou guo quan	158
+周江	zhou jiang	82
+周连珍	zhou lian zhen	84
+周伟	zhou wei	28
+周文卿	zhou wen qing	22
+周霞生	zhou xia sheng	90
+周远萍	zhou yuan ping	83
+朱峰恒	zhu feng heng	50
+朱卉斌	zhu hui bin	141
+朱亚静	zhu ya jing	54
+朱源辉	zhu yuan hui	123

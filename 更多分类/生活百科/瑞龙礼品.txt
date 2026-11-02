@@ -1,0 +1,91 @@
+# 词库名称: 瑞龙礼品
+# 词库分类: 礼品
+# 词库描述: 南京瑞龙礼品公司 手机:13851629934 -13451850131 传真:025-52243556 网址：http://www.njrllp.cn 邮箱：njrllp@yahoo.cn 地址：南京市秦淮区凤游寺6号304
+# 词条样例: 南京瑞龙礼品、南京礼品公司、南京工艺品、南京云锦、史努比、迪士尼
+# 解析词数: 84
+# 解析异常: 0
+
+办公摆件	ban gong bai jian	38
+办公礼品	ban gong li pin	60
+杯子	bei zi	11
+辟邪	bi xie	25
+标牌	biao pai	13
+茶具	cha ju	2
+促销品	cu xiao pin	1
+迪士尼	di shi ni	66
+迪斯尼	di si ni	65
+电子礼品	dian zi li pin	50
+公司福利礼品	gong si fu li li pin	40
+工艺品	gong yi pin	3
+挂历	gua li	14
+奖杯	jiang bei	18
+奖牌	jiang pai	19
+金属工艺品	jin shu gong yi pin	37
+卡包	ka bao	12
+开瓶器	kai ping qi	9
+南京办公礼品	nan jing ban gong li pin	59
+南京办公用品	nan jing ban gong yong pin	58
+南京杯子	nan jing bei zi	54
+南京笔记本	nan jing bi ji ben	57
+南京辟邪	nan jing bi xie	26
+南京促销礼品	nan jing cu xiao li pin	56
+南京促销品	nan jing cu xiao pin	79
+南京电子礼品	nan jing dian zi li pin	49
+南京工艺礼品	nan jing gong yi li pin	62
+南京工艺品	nan jing gong yi pin	80
+南京挂历	nan jing gua li	16
+南京广告赠品	nan jing guang gao zeng pin	52
+南京会议礼品	nan jing hui yi li pin	42
+南京开瓶器	nan jing kai ping qi	10
+南京礼品	nan jing li pin	82
+南京礼品包装	nan jing li pin bao zhuang	74
+南京礼品厂	nan jing li pin chang	30
+南京礼品大世界	nan jing li pin da shi jie	36
+南京礼品代理	nan jing li pin dai li	32
+南京礼品代理商	nan jing li pin dai li shang	33
+南京礼品店	nan jing li pin dian	76
+南京礼品公司	nan jing li pin gong si	81
+南京礼品贸易公司	nan jing li pin mao yi gong si	55
+南京礼品生产商	nan jing li pin sheng chan shang	27
+南京礼品网	nan jing li pin wang	72
+南京礼品有限公司	nan jing li pin you xian gong si	75
+南京礼品制造	nan jing li pin zhi zao	28
+南京礼品制作	nan jing li pin zhi zuo	29
+南京皮具	nan jing pi ju	51
+南京品牌礼品	nan jing pin pai li pin	31
+南京庆典礼品	nan jing qing dian li pin	41
+南京瑞龙礼品	nan jing rui long li pin	83
+南京瑞龙礼品大世界	nan jing rui long li pin da shi jie	35
+南京瑞龙礼品公司	nan jing rui long li pin gong si	73
+南京商务礼品	nan jing shang wu li pin	68
+南京商务礼品公司	nan jing shang wu li pin gong si	43
+南京市礼品	nan jing shi li pin	77
+南京市礼品公司	nan jing shi li pin gong si	61
+南京鼠标垫	nan jing shu biao dian	7
+南京鼠标垫盘	nan jing shu biao dian pan	5
+南京水晶	nan jing shui jing	78
+南京水晶笔筒	nan jing shui jing bi tong	24
+南京水晶奖杯	nan jing shui jing jiang bei	21
+南京水晶礼品	nan jing shui jing li pin	63
+南京水晶烟缸	nan jing shui jing yan gang	23
+南京台历	nan jing tai li	17
+南京特色	nan jing te se	48
+南京特色礼品	nan jing te se li pin	71
+南京云锦	nan jing yun jin	70
+南京云锦礼品	nan jing yun jin li pin	69
+南京最大的礼品公司	nan jing zui da de li pin gong si	4
+瑞龙礼品	rui long li pin	84
+瑞龙礼品大世界	rui long li pin da shi jie	34
+史努比	shi nu bi	67
+鼠标垫	shu biao dian	6
+水晶	shui jing	64
+水晶奖杯	shui jing jiang bei	20
+水晶烟缸	shui jing yan gang	22
+台历	tai li	15
+小电器	xiao dian qi	53
+钥匙扣	yao shi kou	8
+云锦	yun jin	47
+云锦礼品	yun jin li pin	46
+云锦领带	yun jin ling dai	45
+云锦套装	yun jin tao zhuang	44
+紫砂茶具	zi sha cha ju	39

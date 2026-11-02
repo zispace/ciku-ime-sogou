@@ -1,0 +1,137 @@
+# 词库名称: ndp
+# 词库分类: 日常
+# 词库描述: 个人
+# 词条样例: 马涛、孙波、孙杰、田小东、佟永强、徐传祥
+# 解析词数: 130
+# 解析异常: 0
+
+薄层	bao ceng	72
+保存	bao cun	68
+保存了	bao cun le	54
+本层	ben ceng	53
+彼此	bi ci	66
+表层	biao ceng	64
+剥采比	bo cai bi	55
+不踩	bu cai	71
+不错	bu cuo	70
+不错吧	bu cuo ba	69
+不错呀	bu cuo ya	67
+不错哟	bu cuo yo	65
+曾志勇	ceng zhi yong	63
+陈忠伟	chen zhong wei	56
+窦毅	dou yi	112
+发展	fa zhan	74
+发张	fa zhang	75
+发这个	fa zhe ge	73
+翻渣	fan zha	85
+反正	fan zheng	81
+放着	fang zhe	77
+防止	fang zhi	76
+粉质	fen zhi	84
+粉状	fen zhuang	80
+缝制	feng zhi	83
+复制	fu zhi	82
+辅助	fu zhu	78
+服装	fu zhuang	79
+该房屋	gai fang wu	38
+刚复印	gang fu yin	42
+高峰	gao feng	44
+高峰期	gao feng qi	43
+高峰强度	gao feng qiang du	40
+高风压	gao feng ya	48
+高素嵬	gao su wei	111
+耿计计	geng ji ji	129
+供风	gong feng	47
+勾缝剂	gou feng ji	39
+姑夫	gu fu	45
+谷玉梅	gu yu mei	110
+规范	gui fan	46
+规范化法规	gui fan hua fa gui	41
+几点下班	ji dian xia ban	4
+节点	jie dian	2
+进洞	jin dong	5
+进度	jin du	1
+经典图文	jing dian tu wen	3
+李葆丰	li bao feng	62
+李冀刚	li ji gang	128
+刘峰	liu feng	127
+卢磊	lu lei	126
+罗新云	luo xin yun	109
+马柏坤	ma bai kun	125
+马涛	ma tao	124
+拿到钱	na dao qian	104
+哪的	na de	103
+难道	nan dao	101
+男的	nan de	98
+难的	nan de	100
+难度	nan du	94
+内端	nei duan	88
+你到底爱	ni dao di ai	90
+你到学校	ni dao xue xiao	87
+你的	ni de	102
+你店	ni dian	95
+拟定	ni ding	93
+你懂得	ni dong de	86
+你多	ni duo	96
+年代	nian dai	99
+年多	nian duo	92
+聂达鹏	nie da peng	130
+聂达平	nie da ping	91
+捏到哦	nie dao o	89
+女的	nv de	97
+期盼回复	qi pan hui fu	49
+其培	qi pei	50
+清坡	qing po	52
+渠坡	qu po	51
+石武军	shi wu jun	108
+孙波	sun bo	123
+孙杰	sun jie	122
+孙渭宝	sun wei bao	121
+田小东	tian xiao dong	120
+佟永强	tong yong qiang	119
+拓素霞	tuo su xia	118
+王栋	wang dong	107
+王盼	wang pan	117
+王向阳	wang xiang yang	61
+王亚波	wang ya bo	60
+吴帅	wu shuai	59
+徐传祥	xu chuan xiang	116
+闫周文	yan zhou wen	115
+占地	zhan di	31
+长大	zhang da	18
+长得	zhang de	21
+长的	zhang de	29
+张栋梁	zhang dong liang	22
+张文勇	zhang wen yong	58
+赵春	zhao chun	114
+找到	zhao dao	24
+招的	zhao de	36
+照的	zhao de	25
+着地	zhao di	7
+赵剑光	zhao jian guang	106
+赵露蓢	zhao lu lang	105
+这代	zhe dai	11
+这地方	zhe di fang	10
+震旦	zhen dan	23
+振捣器	zhen dao qi	35
+真的	zhen de	32
+振动	zhen dong	20
+振动碾	zhen dong nian	13
+镇墩	zhen dun	15
+知道	zhi dao	30
+知道不	zhi dao bu	17
+值得	zhi de	16
+指定	zhi ding	27
+支洞	zhi dong	37
+只洞口	zhi dong kou	33
+支墩	zhi dun	9
+中导洞	zhong dao dong	28
+中的标	zhong de biao	6
+重点	zhong dian	26
+中墩	zhong dun	8
+众多	zhong duo	19
+周维江	zhou wei jiang	113
+主洞	zhu dong	34
+主动防护	zhu dong fang hu	12
+转到	zhuan dao	14
+左立富	zuo li fu	57

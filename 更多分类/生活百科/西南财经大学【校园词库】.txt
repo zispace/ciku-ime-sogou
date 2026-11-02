@@ -1,0 +1,131 @@
+# 词库名称: 西南财经大学【校园词库】
+# 词库分类: 校园词库
+# 词库描述: 官方推荐，2013年全新高校词库。
+# 词条样例: 西南财经大学、经济学基地班、会计理论与实务、体育教学研究部、经济信息工程
+# 解析词数: 124
+# 解析异常: 0
+
+白塔湖	bai ta hu	45
+保险学院	bao xian xue yuan	81
+本科生科研竞赛	ben ke sheng ke yan jing sai	121
+丙等奖学金	bing deng jiang xue jin	106
+博学园	bo xue yuan	53
+博学院	bo xue yuan	49
+财大	cai da	1
+草堂茗香	cao tang ming xiang	78
+成都市天气预报	cheng du shi tian qi yu bao	123
+成都市温江区	cheng du shi wen jiang qu	118
+诚园	cheng yuan	38
+重庆农商行	chong qing nong shang hang	91
+大学城西	da xue cheng xi	80
+笃行园	du xing yuan	52
+抚琴西路	fu qin xi lu	70
+公选课	gong xuan ke	2
+管理咨询大赛	guan li zi xun da sai	114
+光华	guang hua	3
+光华杯	guang hua bei	62
+光华村	guang hua cun	56
+光华村街西	guang hua cun jie xi	96
+光华平台	guang hua ping tai	75
+光华校区	guang hua xiao qu	76
+光华园	guang hua yuan	64
+国际报告厅	guo ji bao gao ting	102
+慧园	hui yuan	41
+货金	huo jin	37
+基地班	ji di ban	5
+济民广场	ji min guang chang	68
+假期实践报告	jia qi shi jian bao gao	110
+健康活力大赛	jian kang huo li da sai	117
+健康舞	jian kang wu	48
+金强大学城	jin qiang da xue cheng	98
+金融工程部	jin rong gong cheng bu	87
+金融四班	jin rong si ban	66
+金融学院	jin rong xue yuan	6
+金沙车站	jin sha che zhan	82
+金双	jin shuang	33
+金统	jin tong	28
+经济信息工程	jing ji xin xi gong cheng	112
+经济学基地班	jing ji xue ji di ban	115
+经济学院	jing ji xue yuan	7
+经贸外语学院	jing mao wai yu xue yuan	109
+经世楼	jing shi lou	61
+经数	jing shu	35
+经外	jing wai	24
+科创园区	ke chuang yuan qu	72
+科讨会	ke tao hui	55
+会计理论与实务	kuai ji li lun yu shi wu	122
+会计学院	kuai ji xue yuan	4
+困生	kun sheng	30
+礼仪文化大赛	li yi wen hua da sai	108
+柳湖	liu hu	23
+柳林	liu lin	42
+柳林校区	liu lin xiao qu	83
+柳台	liu tai	39
+矛盾文学奖	mao dun wen xue jiang	100
+敏园	min yuan	31
+明辨园	ming bian yuan	59
+农政	nong zheng	25
+人民商场	ren min shang chang	73
+榕园	rong yuan	8
+三味	san wei	34
+三味堂	san wei tang	58
+闪亮之星	shan liang zhi xing	77
+商业银行学	shang ye yin hang xue	104
+慎思园	shen si yuan	9
+市场营销管理	shi chang ying xiao guan li	116
+双选会	shuang xuan hui	10
+双学士学位	shuang xue shi xue wei	101
+双语实验班	shuang yu shi yan ban	99
+四川省分行	si chuan sheng fen hang	93
+松园	song yuan	11
+腾骧楼	teng xiang lou	51
+体育教学研究部	ti yu jiao xue yan jiu bu	120
+体育经济与管理	ti yu jing ji yu guan li	124
+天府学院	tian fu xue yuan	84
+挑战杯	tiao zhan bei	12
+铁门坎	tie men kan	54
+通博楼	tong bo lou	63
+统计学	tong ji xue	14
+统计学院	tong ji xue yuan	15
+通识	tong shi	13
+通识教育学院	tong shi jiao yu xue yuan	111
+通识学院	tong shi xue yuan	69
+网络技术部	wang luo ji shu bu	105
+文化素质课	wen hua su zhi ke	97
+文会书院	wen hui shu yuan	67
+温江	wen jiang	44
+温江区	wen jiang qu	65
+文艺部	wen yi bu	16
+舞动嘉年华	wu dong jia nian hua	88
+五谷堂	wu gu tang	57
+五月诗存	wu yue shi cun	74
+西财	xi cai	43
+西南财大	xi nan cai da	85
+西南财经	xi nan cai jing	86
+西南财经大	xi nan cai jing da	95
+西南财经大学	xi nan cai jing da xue	119
+西南财经的	xi nan cai jing de	92
+消费经济学	xiao fei jing ji xue	103
+校网	xiao wang	17
+心理班会	xin li ban hui	79
+信园	xin yuan	27
+修读计划	xiu du ji hua	71
+学超	xue chao	36
+学广	xue guang	26
+学生实验超市	xue sheng shi yan chao shi	113
+学术部	xue shu bu	18
+学研会	xue yan hui	60
+颐德楼	yi de lou	50
+乙等奖学金	yi deng jiang xue jin	107
+毅园	yi yuan	32
+迎新晚会	ying xin wan hui	19
+优品道	you pin dao	46
+早课	zao ke	20
+招新	zhao xin	21
+证期	zheng qi	29
+职业发展部	zhi ye fa zhan bu	89
+智园	zhi yuan	40
+致知园	zhi zhi yuan	47
+中级电算化	zhong ji dian suan hua	94
+中级管理学	zhong ji guan li xue	90
+竹园	zhu yuan	22

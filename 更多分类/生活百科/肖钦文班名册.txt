@@ -1,0 +1,62 @@
+# 词库名称: 肖钦文班名册
+# 词库分类: 办公文教
+# 词库描述: 名单
+# 词条样例: 骆羿宇、王玉丰、刘瑞麟、郑贤锐、唐硕、毕可炜
+# 解析词数: 55
+# 解析异常: 0
+
+毕可炜	bi ke wei	38
+曹弘芊	cao hong qian	3
+曾靖博	ceng jing bo	33
+陈晓蕾	chen xiao lei	24
+陈逸飞	chen yi fei	34
+陈一源	chen yi yuan	50
+储广新	chu guang xin	45
+代康哲	dai kang zhe	54
+戴宁凯	dai ning kai	55
+代晓睿	dai xiao rui	22
+付佳琦	fu jia qi	9
+傅荣骏	fu rong jun	52
+甘宇臻	gan yu zhen	17
+胡佩莹	hu pei ying	27
+黄心璇	huang xin xuan	20
+纪开来	ji kai lai	49
+贾琦睿	jia qi rui	29
+江晨奕	jiang chen yi	41
+蒋依涵	jiang yi han	19
+李承翰	li cheng han	46
+李沁璇	li qin xuan	15
+李文龙	li wen long	40
+刘航	liu hang	30
+刘嘉航	liu jia hang	36
+刘瑞麟	liu rui lin	43
+刘腾宇	liu teng yu	32
+刘馨蔚	liu xin wei	10
+刘英浩	liu ying hao	7
+刘子恒	liu zi heng	37
+刘梓漪	liu zi yi	23
+鲁泽天	lu ze tian	44
+骆羿宇	luo yi yu	51
+彭麟茜	peng lin qian	14
+钱隆	qian long	31
+宋佳盼	song jia pan	13
+宋语鑫	song yu xin	11
+汤皓宇	tang hao yu	8
+唐硕	tang shuo	39
+王楚琪	wang chu qi	5
+王玉丰	wang yu feng	47
+肖宁志	xiao ning zhi	1
+肖钦文	xiao qin wen	28
+肖子昂	xiao zi ang	35
+谢汶轩	xie wen xuan	6
+徐雪婧	xu xue jing	21
+杨苓萱	yang ling xuan	16
+杨煜昕	yang yu xin	18
+尹文凯	yin wen kai	53
+余佩瑶	yu pei yao	26
+张诗鏐	zhang shi liu	25
+张舒冉	zhang shu ran	2
+张宇婷	zhang yu ting	12
+赵为哲	zhao wei zhe	48
+郑贤锐	zheng xian rui	42
+宗心成	zong xin cheng	4

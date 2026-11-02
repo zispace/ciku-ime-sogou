@@ -1,0 +1,142 @@
+# 词库名称: K线形态大全
+# 词库分类: 金融投资类
+# 词库描述: 用于金融K线形态名称
+# 词条样例: 十字星、十字线、螺旋桨线、一字涨停线、射击之星、字线
+# 解析词数: 135
+# 解析异常: 0
+
+包线	bao xian	100
+跛脚阳线	bo jiao yang xian	41
+长十字线	chang shi zi xian	134
+晨星	chen xing	78
+穿刺线	chuan ci xian	94
+锤头线	chui tou xian	126
+锤子线	chui zi xian	127
+大阳线	da yang xian	118
+大阴线	da yin xian	115
+淡友反攻	dan you fan gong	91
+倒锤头线	dao chui tou xian	120
+倒锤子线	dao chui zi xian	121
+岛形底	dao xing di	26
+岛形顶	dao xing ding	17
+底部岛形反转	di bu dao xing fan zhuan	27
+低档五连阳	di dang wu lian yang	53
+低位五连阳	di wei wu lian yang	52
+吊颈线	diao jing xian	124
+顶部岛形反转	ding bu dao xing fan zhuan	18
+对称三角形	dui chen san jiao xing	13
+多方尖兵	duo fang jian bing	39
+多方炮	duo fang pao	57
+高位五连阴	gao wei wu lian yin	51
+光脚阳线	guang jiao yang xian	109
+光脚阴线	guang jiao yin xian	107
+光头光脚阳线	guang tou guang jiao yang xian	112
+光头光脚阴线	guang tou guang jiao yin xian	111
+光头阳线	guang tou yang xian	110
+光头阴线	guang tou yin xian	108
+好友反攻	hao you fan gong	88
+黑三兵	hei san bing	66
+黑三卒	hei san zu	65
+红三兵	hong san bing	70
+缓缓下跌形	huan huan xia die xing	44
+黄昏十字星	huang hun shi zi xing	73
+黄昏之星	huang hun zhi xing	74
+假三阳	jia san yang	40
+矩形整理	ju xing zheng li	8
+看跌吞没	kan die tun mo	99
+看跌孕线	kan die yun xian	96
+看涨吞没	kan zhang tun mo	101
+看涨孕线	kan zhang yun xian	98
+看涨捉腰带线	kan zhang zhuo yao dai xian	102
+空方尖兵	kong fang jian bing	38
+空方炮	kong fang pao	55
+扩散三角形	kuo san san jiao xing	11
+喇叭形	la ba xing	10
+连续下跌三颗星	lian xu xia die san ke xing	50
+两阳夹一阴	liang yang jia yi yin	56
+两阴夹一阳	liang yin jia yi yang	54
+菱形整理	ling xing zheng li	9
+流星线	liu xing xian	122
+螺旋桨	luo xuan jiang	132
+螺旋桨线	luo xuan jiang xian	131
+绵绵阴跌形	mian mian yin die xing	45
+镊子底	nie zi di	87
+镊子顶	nie zi ding	84
+镊子线	nie zi xian	82
+平底线	ping di xian	85
+平顶线	ping ding xian	83
+平头底部	ping tou di bu	86
+启明之星	qi ming zhi xing	76
+潜伏底	qian fu di	28
+潜伏顶	qian fu ding	19
+倾盆大雨	qing pen da yu	90
+冉冉上升形	ran ran shang sheng xing	46
+揉搓线	rou cuo xian	81
+三白兵	san bai bing	68
+三重底	san chong di	31
+三重顶	san chong ding	21
+三个白武士	san ge bai wu shi	69
+三乌鸦	san wu ya	64
+三线打击	san xian da ji	34
+三阳开泰	san yang kai tai	67
+三只乌鸦	san zhi wu ya	63
+扇形	shan xing	1
+上吊线	shang diao xian	125
+上升旗形	shang sheng qi xing	7
+上升三部曲	shang sheng san bu qu	60
+上升三法	shang sheng san fa	61
+上升三角形	shang sheng san jiao xing	15
+上升通道	shang sheng tong dao	3
+上升楔形	shang sheng xie xing	5
+上影阳线	shang ying yang xian	106
+上影阴线	shang ying yin xian	105
+上涨分离	shang zhang fen li	80
+上涨尽头线	shang zhang jin tou xian	36
+上涨两颗星	shang zhang liang ke xing	72
+上涨受阻	shang zhang shou zu	43
+上涨停顿	shang zhang ting dun	42
+射击之星	she ji zhi xing	123
+身怀六甲	shen huai liu jia	97
+升势鹤鸦缺口	sheng shi he ya que kou	37
+十字线	shi zi xian	133
+十字星	shi zi xing	135
+收敛三角形	shou lian san jiao xing	12
+曙光初现	shu guang chu xian	93
+双重底	shuang chong di	32
+双重顶	shuang chong ding	22
+双飞乌鸦	shuang fei wu ya	62
+双针探底	shuang zhen tan di	24
+塔形底	ta xing di	25
+塔形顶	ta xing ding	16
+跳空三连阳	tiao kong san lian yang	49
+跳空三连阴	tiao kong san lian yin	48
+头肩底	tou jian di	33
+头肩顶	tou jian ding	23
+乌云盖顶	wu yun gai ding	92
+下跌分离	xia die fen li	79
+下跌尽头线	xia die jin tou xian	35
+下跌三部曲	xia die san bu qu	58
+下跌三颗星	xia die san ke xing	71
+下降旗形	xia jiang qi xing	6
+下降三法	xia jiang san fa	59
+下降三角形	xia jiang san jiao xing	14
+下降通道	xia jiang tong dao	2
+下降楔形	xia jiang xie xing	4
+下影阳线	xia ying yang xian	104
+下影阴线	xia ying yin xian	103
+小阳线	xiao yang xian	116
+小阴线	xiao yin xian	113
+形底	xing di	30
+旭日东升	xu ri dong sheng	89
+徐徐上升形	xu xu shang sheng xing	47
+一字跌停线	yi zi die ting xian	128
+一字线	yi zi xian	130
+一字涨停线	yi zi zhang ting xian	129
+阴线孕十字线	yin xian yun shi zi xian	95
+圆弧底	yuan hu di	29
+圆弧顶	yuan hu ding	20
+早晨十字星	zao chen shi zi xing	75
+早晨之星	zao chen zhi xing	77
+中阳线	zhong yang xian	117
+中阴线	zhong yin xian	114
+字线	zi xian	119

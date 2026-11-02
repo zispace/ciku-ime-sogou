@@ -1,0 +1,162 @@
+# 词库名称: 北方民族大学
+# 词库分类: 教育类
+# 词库描述: 北方民族大学的专有词汇，包括校领导名称、机构设置、各学院名称、领导名称
+# 词条样例: 李小宁、张春雨、直属、民族院校
+# 解析词数: 155
+# 解析异常: 0
+
+白光珍	bai guang zhen	23
+保文星	bao wen xing	35
+北方民族大学	bei fang min zu da xue	152
+北方语言研究院	bei fang yu yan yan jiu yuan	122
+蔡静之	cai jing zhi	39
+材料科学与工程学院	cai liao ke xue yu gong cheng xue yuan	28
+曹冲凌	cao chong ling	97
+陈华	chen hua	11
+陈永平	chen yong ping	81
+程少林	cheng shao lin	83
+党委宣传部	dang wei xuan chuan bu	141
+党委组织部	dang wei zu zhi bu	142
+电气信息工程学院	dian qi xin xi gong cheng xue yuan	42
+丁明俊	ding ming jun	95
+丁万录	ding wan lu	77
+东华尔丹	dong hua er dan	109
+法学院	fa xue yuan	56
+冯祖洪	feng zu hong	80
+高桂莲	gao gui lian	60
+高建国	gao jian guo	30
+高岳林	gao yue lin	32
+高宗池	gao zong chi	96
+耿贵宏	geng gui hong	25
+管理学院	guan li xue yuan	69
+国际合作交流处	guo ji he zuo jiao liu chu	124
+国家民族事务委员会	guo jia min zu shi wu wei yuan hui	155
+国有资产管理处	guo you zi chan guan li chu	125
+海金宝	hai jin bao	14
+韩叶盛	han ye sheng	115
+何丰	he feng	34
+贺钧	he jun	98
+后勤处	hou qin chu	133
+虎恩典	hu en dian	38
+化学与化学工程学院	hua xue yu hua xue gong cheng xue yuan	20
+黄立峰	huang li feng	114
+黄永东	huang yong dong	29
+基础教学部	ji chu jiao xue bu	13
+计划财务处	ji hua cai wu chu	126
+纪监审办公室	ji jian shen ban gong shi	140
+计算机科学与工程学院	ji suan ji ke xue yu gong cheng xue yuan	37
+纪振奇	ji zhen qi	62
+教务处	jiao wu chu	128
+教学科研工作评估处	jiao xue ke yan gong zuo ping gu chu	123
+解皓	jie hao	3
+精品课程	jing pin ke cheng	116
+景兆玺	jing zhao xi	99
+科研处	ke yan chu	136
+雷崇民	lei chong min	145
+李春光	li chun guang	93
+李济民	li ji min	31
+李丕祺	li pi qi	54
+李强	li qiang	79
+李生信	li sheng xin	63
+李伟	li wei	151
+李晓东	li xiao dong	50
+李小宁	li xiao ning	147
+李岩青	li yan qing	82
+梁威	liang wei	73
+梁旭红	liang xu hong	53
+刘斌	liu bin	71
+刘芬	liu fen	15
+刘宏	liu hong	36
+刘连根	liu lian gen	59
+刘炜	liu wei	41
+刘小棣	liu xiao di	43
+鲁慎	lu shen	68
+吕国安	lv guo an	107
+马海平	ma hai ping	108
+马泉山	ma quan shan	26
+马少刚	ma shao gang	91
+马腾	ma teng	58
+马晓刚	ma xiao gang	7
+马小华	ma xiao hua	19
+马玉龙	ma yu long	103
+闵文义	min wen yi	144
+民族院校	min zu yuan xiao	153
+潘义田	pan yi tian	4
+潘自力	pan zi li	90
+祁利民	qi li min	18
+强金成	qiang jin cheng	105
+人事处	ren shi chu	129
+任维桢	ren wei zhen	149
+任贤	ren xian	22
+任志军	ren zhi jun	70
+商学院	shang xue yuan	76
+佘成刚	she cheng gang	52
+社会学与民族学研究所	she hui xue yu min zu xue yan jiu suo	121
+设计艺术学院	she ji yi shu xue yuan	47
+沈学军	shen xue jun	102
+生命科学与工程学院	sheng ming ke xue yu gong cheng xue yuan	24
+束锡红	shu xi hong	2
+数值计算与工程应用研究所	shu zhi ji suan yu gong cheng ying yong yan jiu suo	119
+思想政治理论课教学部	si xiang zheng zhi li lun ke jiao xue bu	8
+孙力	sun li	6
+体育教学部	ti yu jiao xue bu	5
+田宏印	tian hong yin	85
+田俊忠	tian jun zhong	12
+统战部	tong zhan bu	127
+图书馆	tu shu guan	132
+团委	tuan wei	139
+外国语学院	wai guo yu xue yuan	61
+外语网络教学	wai yu wang luo jiao xue	117
+万自如	wan zi ru	101
+王长义	wang chang yi	88
+王村	wang cun	110
+王福平	wang fu ping	40
+王刚	wang gang	92
+王海岩	wang hai yan	57
+王建伟	wang jian wei	67
+网络管理中心	wang luo guan li zhong xin	131
+网络教学平台	wang luo jiao xue ping tai	118
+王润虎	wang run hu	45
+王晓娥	wang xiao e	94
+王永和	wang yong he	112
+文史学院	wen shi xue yuan	66
+吴澜尔	wu lan er	27
+吴学忠	wu xue zhong	74
+武宇林	wu yu lin	1
+武兆辉	wu zhao hui	9
+席宁山	xi ning shan	113
+校办公室	xiao ban gong shi	143
+信息与计算科学学院	xin xi yu ji suan ke xue xue yuan	33
+邢拴民	xing shuan min	87
+许钟宁	xu zhong ning	65
+学报编辑部	xue bao bian ji bu	130
+学生处	xue sheng chu	138
+学生工作部	xue sheng gong zuo bu	137
+岩画与西夏文献中心	yan hua yu xi xia wen xian zhong xin	120
+研究生处	yan jiu sheng chu	135
+闫丽君	yan li jun	86
+杨敏	yang min	148
+杨占河	yang zhan he	44
+音乐舞蹈学院	yin yue wu dao xue yuan	51
+预科教育学院	yu ke jiao yu xue yuan	16
+袁媛	yuan yuan	48
+张春梅	zhang chun mei	10
+张春雨	zhang chun yu	150
+张虎生	zhang hu sheng	84
+张建人	zhang jian ren	104
+张静	zhang jing	55
+张维民	zhang wei min	100
+张学东	zhang xue dong	75
+赵海燕	zhao hai yan	21
+赵杰	zhao jie	146
+赵茜	zhao qian	89
+招生就业处	zhao sheng jiu ye chu	134
+赵志军	zhao zhi jun	111
+郑新宁	zheng xin ning	106
+直属	zhi shu	154
+周爱兰	zhou ai lan	72
+周立夏	zhou li xia	78
+朱桂花	zhu gui hua	17
+朱战涛	zhu zhan tao	49
+左宏阁	zuo hong ge	64
+左力光	zuo li guang	46

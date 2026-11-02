@@ -1,0 +1,143 @@
+# 词库名称: 西南交通大学词库
+# 词库分类: 教育类
+# 词库描述: 西南交通大学常用词汇
+# 词条样例: 扬华斋、交大东园、大学生俱乐部、电气馆、二号教学楼
+# 解析词数: 136
+# 解析异常: 0
+
+安全工程	an quan gong cheng	37
+材料成型及控制工程	cai liao cheng xing ji kong zhi gong cheng	61
+材料科学与工程	cai liao ke xue yu gong cheng	63
+材料科学与工程学院	cai liao ke xue yu gong cheng xue yuan	107
+曹建猷	cao jian you	1
+测绘工程	ce hui gong cheng	40
+测控技术与仪器	ce kong ji shu yu yi qi	57
+车辆工程	che liang gong cheng	58
+成人教育学院	cheng ren jiao yu xue yuan	102
+城市规划	cheng shi gui hua	44
+传播学	chuan bo xue	77
+大学生俱乐部	da xue sheng ju le bu	127
+德语	de yu	80
+地理信息系统	di li xin xi xi tong	69
+地质工程	di zhi gong cheng	64
+电气工程及其自动化	dian qi gong cheng ji qi zi dong hua	55
+电气工程学院	dian qi gong cheng xue yuan	115
+电气馆	dian qi guan	124
+电子科学与技术	dian zi ke xue yu ji shu	49
+电子商务	dian zi shang wu	19
+电子信息工程	dian zi xin xi gong cheng	53
+电子信息科学与技术	dian zi xin xi ke xue yu ji shu	68
+峨眉校区	e mei xiao qu	11
+二号教学楼	er hao jiao xue lou	119
+法学	fa xue	84
+法语	fa yu	78
+工程管理	gong cheng guan li	23
+工程结构分析	gong cheng jie gou fen xi	30
+工程科学研究院	gong cheng ke xue yan jiu yuan	93
+工程力学	gong cheng li xue	31
+公共管理	gong gong guan li	18
+公共管理学院	gong gong guan li xue yuan	92
+工商管理	gong shang guan li	22
+工业工程	gong ye gong cheng	24
+工业设计	gong ye she ji	60
+顾宜孙	gu yi sun	2
+广告学	guang gao xue	76
+国际经济与贸易	guo ji jing ji yu mao yi	86
+汉语言文学	han yu yan wen xue	82
+环境工程	huan jing gong cheng	38
+环境科学与工程学院	huan jing ke xue yu gong cheng xue yuan	110
+黄寿恒	huang shou heng	3
+黄万里	huang wan li	4
+绘画	hui hua	74
+计算机科学与技术	ji suan ji ke xue yu ji shu	51
+计算机软件	ji suan ji ruan jian	46
+机械工程学院	ji xie gong cheng xue yuan	116
+机械馆	ji xie guan	125
+机械设计制造及其自动化	ji xie she ji zhi zao ji qi zi dong hua	62
+加拿大高等教育基础部	jia na da gao deng jiao yu ji chu bu	94
+建筑环境与设备工程	jian zhu huan jing yu she bei gong cheng	42
+建筑学	jian zhu xue	45
+建筑学院	jian zhu xue yuan	106
+交大北园	jiao da bei yuan	130
+交大东园	jiao da dong yuan	129
+交大南园	jiao da nan yuan	131
+交通工程	jiao tong gong cheng	34
+交通设备信息工程	jiao tong she bei xin xi gong cheng	32
+交通运输	jiao tong yun shu	35
+交通运输学院	jiao tong yun shu xue yuan	111
+金融学	jin rong xue	85
+景观建筑设计	jing guan jian zhu she ji	41
+经济管理学院	jing ji guan li xue yuan	113
+经济学	jing ji xue	87
+九里校区	jiu li xiao qu	13
+眷诚斋	juan cheng zhai	136
+会计学	kuai ji xue	21
+理学院	li xue yuan	108
+林同炎	lin tong yan	8
+零号楼	ling hao lou	122
+罗忠忱	luo zhong chen	5
+旅游管理	lv you guan li	20
+旅游学院	lv you xue yuan	104
+茅以升	mao yi sheng	10
+南风餐厅	nan feng can ting	128
+牵引动力国家重点实验室	qian yin dong li guo jia zhong dian shi yan shi	88
+热能与动力工程	re neng yu dong li gong cheng	56
+人文社会科学学院	ren wen she hui ke xue xue yuan	112
+日语	ri yu	79
+软件工程	ruan jian gong cheng	47
+软件学院	ruan jian xue yuan	100
+三号教学楼	san hao jiao xue lou	118
+森林资源保护与游憩	sen lin zi yuan bao hu yu you qi	27
+山海关北洋铁路官学堂	shan hai guan bei yang tie lu guan xue tang	17
+生物工程	sheng wu gong cheng	29
+生物工程学院	sheng wu gong cheng xue yuan	98
+生物信息学	sheng wu xin xi xue	70
+生物医学工程	sheng wu yi xue gong cheng	48
+数学系	shu xue xi	90
+数学与应用数学	shu xue yu ying yong shu xue	72
+思想政治教育教学研究部	si xiang zheng zhi jiao yu jiao xue yan jiu bu	96
+唐山交通大学	tang shan jiao tong da xue	16
+唐山铁道学院	tang shan tie dao xue yuan	15
+体育工作部	ti yu gong zuo bu	95
+天佑斋	tian you zhai	134
+统计学	tong ji xue	65
+通信工程	tong xin gong cheng	52
+土木工程	tu mu gong cheng	43
+土木工程学院	tu mu gong cheng xue yuan	117
+土木馆	tu mu guan	126
+外国语学院	wai guo yu xue yuan	109
+网络工程	wang luo gong cheng	50
+网络教育学院	wang luo jiao yu xue yuan	101
+伍镜湖	wu jing hu	6
+物流工程	wu liu gong cheng	33
+物流学院	wu liu xue yuan	91
+西南交通大学	xi nan jiao tong da xue	14
+犀浦校区	xi pu xiao qu	12
+消防工程	xiao fang gong cheng	28
+心理研究与咨询中心	xin li yan jiu yu zi xun zhong xin	89
+信息安全	xin xi an quan	67
+信息管理与信息系统	xin xi guan li yu xin xi xi tong	25
+信息科学与技术学院	xin xi ke xue yu ji shu xue yuan	114
+信息楼	xin xi lou	123
+信息与计算科学	xin xi yu ji suan ke xue	71
+学生三食堂	xue sheng san shi tang	132
+学生一食堂	xue sheng yi shi tang	133
+扬华斋	yang hua zhai	135
+遥感科学与技术	yao gan ke xue yu ji shu	39
+药学院	yao xue yuan	103
+逸夫馆	yi fu guan	121
+一号教学楼	yi hao jiao xue lou	120
+艺术设计	yi shu she ji	73
+艺术与传播学院	yi shu yu chuan bo xue yuan	105
+音乐表演	yin yue biao yan	75
+应用力学与工程系	ying yong li xue yu gong cheng xi	99
+应用心理学	ying yong xin li xue	66
+英语	ying yu	81
+载运系	zai yun xi	97
+詹天佑	zhan tian you	9
+政治学与行政学	zheng zhi xue yu xing zheng xue	83
+制药工程	zhi yao gong cheng	36
+制造工程	zhi zao gong cheng	59
+中药学	zhong yao xue	26
+竺可桢	zhu ke zhen	7
+自动化	zi dong hua	54

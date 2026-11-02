@@ -1,0 +1,274 @@
+# 词库名称: 博生能产品名称
+# 词库分类: 美容护肤
+# 词库描述: 博生能词库含有博生能和艾纳菲品牌下所有产品名称，菜菜制作QQ：123418112；微信：caibo521
+# 词条样例: 水感透白洗颜乳、蔡波、千机变、植萃鲜活美肌水、植萃悦肌赋活乳
+# 解析词数: 267
+# 解析异常: 0
+
+艾纳菲	ai na fei	266
+白金花漾日夜娇宠眼霜	bai jin hua yang ri ye jiao chong yan shuang	51
+保湿修复尊贵套	bao shi xiu fu zun gui tao	31
+背部三焦舒压养生课程	bei bu san jiao shu ya yang sheng ke cheng	21
+倍活泉精华	bei huo quan jing hua	81
+玻尿酸精纯原液	bo niao suan jing chun yuan ye	258
+博生能	bo sheng neng	267
+补水系列亲肤净颜洁面摩丝	bu shui xi lie qin fu jing yan jie mian mo si	96
+蔡波	cai bo	265
+菜菜	cai cai	263
+纯美活力按摩乳	chun mei huo li an mo ru	8
+纯美活力洁面乳	chun mei huo li jie mian ru	10
+纯美活力净肤面膜	chun mei huo li jing fu mian mo	11
+纯美活力亮肤膜粉	chun mei huo li liang fu mo fen	5
+纯美活力玫瑰水	chun mei huo li mei gui shui	9
+纯美活力嫩肤面膜	chun mei huo li nen fu mian mo	7
+纯美活力舒缓膜粉	chun mei huo li shu huan mo fen	6
+纯美活力水晶膜	chun mei huo li shui jing mo	3
+纯美活力滋养乳	chun mei huo li zi yang ru	4
+纯美雪冰修复者喱	chun mei xue bing xiu fu zhe li	2
+瓷白保湿液	ci bai bao shi ye	105
+瓷白美肌面膜	ci bai mei ji mian mo	104
+瓷白日夜修护凝露	ci bai ri ye xiu hu ning lu	107
+瓷白修护精华乳	ci bai xiu hu jing hua ru	106
+蒂婉斯芭暖能舒活套装	di wan si ba nuan neng shu huo tao zhuang	140
+动感防晒太阳乳	dong gan fang shai tai yang ru	47
+多元修护精纯素	duo yuan xiu hu jing chun su	234
+多元修护美肌液	duo yuan xiu hu mei ji ye	235
+多元修护美肌组合	duo yuan xiu hu mei ji zu he	236
+光感奇迹美白面膜	guang gan qi ji mei bai mian mo	247
+光感奇迹美白日霜	guang gan qi ji mei bai ri shuang	249
+光感奇迹美白晚霜	guang gan qi ji mei bai wan shuang	248
+光感优白按摩乳	guang gan you bai an mo ru	172
+光感优白洁面乳	guang gan you bai jie mian ru	177
+光感优白精华水	guang gan you bai jing hua shui	176
+光感优白精华液	guang gan you bai jing hua ye	175
+光感优白面膜	guang gan you bai mian mo	171
+光感优白日霜	guang gan you bai ri shuang	174
+光感优白晚霜	guang gan you bai wan shuang	173
+光感优白新肌套装	guang gan you bai xin ji tao zhuang	178
+光感臻白按摩乳	guang gan zhen bai an mo ru	182
+光感臻白洁面乳	guang gan zhen bai jie mian ru	187
+光感臻白精纯粉	guang gan zhen bai jing chun fen	185
+光感臻白精华液	guang gan zhen bai jing hua ye	183
+光感臻白美肤液	guang gan zhen bai mei fu ye	186
+光感臻白面膜	guang gan zhen bai mian mo	180
+光感臻白膜粉	guang gan zhen bai mo fen	179
+光感臻白日霜	guang gan zhen bai ri shuang	181
+光感臻白雪肤素	guang gan zhen bai xue fu su	184
+光感智慧修颜乳	guang gan zhi hui xiu yan ru	255
+光感智能防晒乳	guang gan zhi neng fang shai ru	254
+海洋矿物活泉喷雾	hai yang kuang wu huo quan pen wu	95
+海洋珍萃多效修颜乳	hai yang zhen cui duo xiao xiu yan ru	88
+海洋珍萃赋活晚霜	hai yang zhen cui fu huo wan shuang	91
+海洋珍萃恒颜凝霜	hai yang zhen cui heng yan ning shuang	92
+海洋珍萃凝时焕采组合	hai yang zhen cui ning shi huan cai zu he	33
+海洋珍萃瀑水霜	hai yang zhen cui pu shui shuang	93
+海洋珍萃柔肤啫喱	hai yang zhen cui rou fu ze li	94
+海洋珍萃眼部抚痕精华乳	hai yang zhen cui yan bu fu hen jing hua ru	90
+黑头导出液	hei tou dao chu ye	117
+黑头净化膜	hei tou jing hua mo	116
+黑头净美肌特护套装	hei tou jing mei ji te hu tao zhuang	118
+红血丝修护精致套	hong xue si xiu hu jing zhi tao	28
+幻彩流星防晒凝乳	huan cai liu xing fang shai ning ru	48
+焕颜紧致微雕乳	huan yan jin zhi wei diao ru	62
+肩颈舒通养护套	jian jing shu tong yang hu tao	26
+娇宠智慧眼霜	jiao chong zhi hui yan shuang	243
+紧致控油面膜贴	jin zhi kong you mian mo tie	69
+金钻矿物防晒乳	jin zuan kuang wu fang shai ru	45
+金钻靓白防护粉饼	jin zuan liang bai fang hu fen bing	44
+净白解码防护日霜	jing bai jie ma fang hu ri shuang	99
+净白解码密集修护面膜	jing bai jie ma mi ji xiu hu mian mo	97
+净白解码调理液	jing bai jie ma tiao li ye	102
+净白解码休眠冰晶	jing bai jie ma xiu mian bing jing	100
+净痘平衡急救霜	jing dou ping heng ji jiu shuang	71
+净痘平衡修复液	jing dou ping heng xiu fu ye	72
+净化消印菁华霜	jing hua xiao yin jing hua shuang	70
+晶钻舒纹眼霜	jing zuan shu wen yan shuang	14
+抗衰系列美肌特润修护精华	kang shuai xi lie mei ji te run xiu hu jing hua	66
+控油系列控油清毒洁面乳	kong you xi lie kong you qing du jie mian ru	73
+灵悦能量启动精油	ling yue neng liang qi dong jing you	149
+灵悦平衡精油	ling yue ping heng jing you	142
+灵悦香氛沐浴乳	ling yue xiang fen mu yu ru	143
+灵悦香氛乳	ling yue xiang fen ru	144
+灵悦月光石	ling yue yue guang shi	141
+流金岁月眼部御龄套装	liu jin sui yue yan bu yu ling tao zhuang	159
+芦荟蓓护啫哩	lu hui bei hu ze li	56
+绿茶全身磨砂啫哩	lv cha quan shen mo sha ze li	38
+绿精灵修复啫哩	lv jing ling xiu fu ze li	57
+满月灵悦精油	man yue ling yue jing you	146
+毛孔紧致柔肤面膜	mao kong jin zhi rou fu mian mo	68
+毛孔紧致套	mao kong jin zhi tao	24
+毛孔紧致隐形露	mao kong jin zhi yin xing lu	67
+毛孔细致液	mao kong xi zhi ye	115
+美白防护粉饼	mei bai fang hu fen bing	43
+玫瑰美肌水	mei gui mei ji shui	86
+美生源精华	mei sheng yuan jing hua	75
+美生源菁华霜	mei sheng yuan jing hua shuang	74
+美生源水晶膜	mei sheng yuan shui jing mo	76
+美生源套装	mei sheng yuan tao zhuang	35
+美颜匙支	mei yan chi zhi	160
+美颜匙支丝柔眼膜	mei yan chi zhi si rou yan mo	151
+明眸璀璨全效护理套装	ming mou cui can quan xiao hu li tao zhuang	130
+明眸胶原眼膜	ming mou jiao yuan yan mo	126
+明眸紧致按摩乳	ming mou jin zhi an mo ru	128
+明眸全效眼霜	ming mou quan xiao yan shuang	125
+明眸疏悦精油	ming mou shu yue jing you	129
+明眸新生眼膜	ming mou xin sheng yan mo	127
+明眸眼霜	ming mou yan shuang	15
+嫩白修颜霜	nen bai xiu yan shuang	49
+逆时空金纯驻颜套	ni shi kong jin chun zhu yan tao	18
+凝采净白解码套	ning cai jing bai jie ma tao	36
+凝采净白修护精华	ning cai jing bai xiu hu jing hua	101
+凝采净白修护晚霜	ning cai jing bai xiu hu wan shuang	98
+凝时恒美赋活晚霜	ning shi heng mei fu huo wan shuang	244
+凝时恒美精华液	ning shi heng mei jing hua ye	246
+凝时恒美青春日霜	ning shi heng mei qing chun ri shuang	245
+暖宫温煦精油	nuan gong wen xu jing you	135
+千机变	qian ji bian	264
+沁爽醒肤防晒喷雾	qin shuang xing fu fang shai pen wu	46
+青春多肽	qing chun duo tai	55
+青春活氧喷乳	qing chun huo yang pen ru	83
+青春精华肌底液	qing chun jing hua ji di ye	89
+清痘无痕全效护理套装	qing dou wu hen quan xiao hu li tao zhuang	25
+轻透美白屏护乳	qing tou mei bai ping hu ru	50
+柔澈泡沫洁面乳	rou che pao mo jie mian ru	60
+柔敏安肤液	rou min an fu ye	1
+柔敏系列舒妍洁肤凝露	rou min xi lie shu yan jie fu ning lu	80
+三重氧能套	san chong yang neng tao	34
+上弦月排毒精油	shang xian yue pai du jing you	147
+身体紧致按摩油	shen ti jin zhi an mo you	40
+身体舒悦按摩油	shen ti shu yue an mo you	39
+身体系列紧肤修护啫哩	shen ti xi lie jin fu xiu hu ze li	42
+生姜温养精油	sheng jiang wen yang jing you	136
+生物美肌修复套	sheng wu mei ji xiu fu tao	17
+生长多肽	sheng zhang duo tai	54
+时光秘钥肌底面膜	shi guang mi yao ji di mian mo	262
+时光锁娇颜紧致精华	shi guang suo jiao yan jin zhi jing hua	65
+舒活排毒精油	shu huo pai du jing you	137
+舒沁矿泉美肌水	shu qin kuang quan mei ji shui	79
+舒柔特护悦肌套	shu rou te hu yue ji tao	124
+舒柔新生悦肌霜	shu rou xin sheng yue ji shuang	119
+舒柔悦肌按摩乳	shu rou yue ji an mo ru	121
+舒柔悦肌洁面啫喱	shu rou yue ji jie mian ze li	123
+舒柔悦肌精华水	shu rou yue ji jing hua shui	122
+舒柔悦肌修护面膜	shu rou yue ji xiu hu mian mo	120
+舒润安肤修护面膜	shu run an fu xiu hu mian mo	237
+舒妍新生护肤组合	shu yan xin sheng hu fu zu he	77
+舒悦瞬时修护面膜	shu yue shun shi xiu hu mian mo	78
+水磁场活氧美肌套装	shui ci chang huo yang mei ji tao zhuang	32
+水动力保湿精萃美容液	shui dong li bao shi jing cui mei rong ye	87
+水动力保湿精萃套	shui dong li bao shi jing cui tao	29
+水动力光采赋颜套装	shui dong li guang cai fu yan tao zhuang	30
+水分子保湿喷雾	shui fen zi bao shi pen wu	85
+水份子营养乳液	shui fen zi ying yang ru ye	84
+水感保湿按摩乳	shui gan bao shi an mo ru	192
+水感保湿导水膜	shui gan bao shi dao shui mo	191
+水感保湿洁面乳	shui gan bao shi jie mian ru	194
+水感保湿精华液	shui gan bao shi jing hua ye	189
+水感保湿晶体膜	shui gan bao shi jing ti mo	190
+水感保湿美容液	shui gan bao shi mei rong ye	193
+水感玻尿酸原液	shui gan bo niao suan yuan ye	201
+水感赋活按摩乳	shui gan fu huo an mo ru	199
+水感赋活保湿面膜	shui gan fu huo bao shi mian mo	198
+水感赋活保湿乳霜	shui gan fu huo bao shi ru shuang	197
+水感赋活保湿液	shui gan fu huo bao shi ye	203
+水感赋活洁面乳	shui gan fu huo jie mian ru	204
+水感赋活精华液	shui gan fu huo jing hua ye	200
+水感赋活泡泡面膜	shui gan fu huo pao pao mian mo	202
+水感透白保湿套装	shui gan tou bai bao shi tao zhuang	195
+水感透白洗颜乳	shui gan tou bai xi yan ru	260
+水盒弹力特润霜	shui he tan li te run shuang	61
+水满分保湿精华液	shui man fen bao shi jing hua ye	252
+水满分活泉瀑水霜	shui man fen huo quan pu shui shuang	250
+水满分活泉滋养霜	shui man fen huo quan zi yang shuang	238
+水满分清润保湿液	shui man fen qing run bao shi ye	253
+水满分全日保湿乳	shui man fen quan ri bao shi ru	251
+水漾新生晚安面膜	shui yang xin sheng wan an mian mo	261
+水莹滴露	shui ying di lu	82
+丝滑脱毛膏	si hua tuo mao gao	41
+四阶焕活乳泡膜	si jie huan huo ru pao mo	232
+四阶焕能按摩乳	si jie huan neng an mo ru	227
+四阶焕能洁面乳	si jie huan neng jie mian ru	229
+四阶焕能精华液	si jie huan neng jing hua ye	223
+四阶焕能面膜	si jie huan neng mian mo	226
+四阶焕能乳	si jie huan neng ru	225
+四阶焕能啫喱	si jie huan neng ze li	228
+四阶精纯面膜	si jie jing chun mian mo	230
+四阶美白按摩乳	si jie mei bai an mo ru	215
+四阶美白洁面乳	si jie mei bai jie mian ru	216
+四阶美白精华液	si jie mei bai jing hua ye	212
+四阶美白日霜	si jie mei bai ri shuang	214
+四阶美白晚霜	si jie mei bai wan shuang	213
+四阶美肌培育方程式	si jie mei ji pei yu fang cheng shi	233
+四阶美容液	si jie mei rong ye	231
+四阶美颜霜	si jie mei yan shuang	224
+四阶新生按摩乳	si jie xin sheng an mo ru	210
+四阶新生洁面乳	si jie xin sheng jie mian ru	211
+四阶新生精华液	si jie xin sheng jing hua ye	206
+四阶新生面膜	si jie xin sheng mian mo	209
+四阶新生日霜	si jie xin sheng ri shuang	208
+四阶新生晚霜	si jie xin sheng wan shuang	207
+四阶修护按摩乳	si jie xiu hu an mo ru	221
+四阶修护洁面乳	si jie xiu hu jie mian ru	222
+四阶修护精华液	si jie xiu hu jing hua ye	217
+四阶修护面膜	si jie xiu hu mian mo	220
+四阶修护日霜	si jie xiu hu ri shuang	219
+四阶修护晚霜	si jie xiu hu wan shuang	218
+丝柔面膜粒	si rou mian mo li	196
+塑颜方程式	su yan fang cheng shi	20
+岁月无痕颈部修护套装	sui yue wu hen jing bu xiu hu tao zhuang	27
+弹力焕采蚕丝眼膜	tan li huan cai can si yan mo	13
+弹力精华乳	tan li jing hua ru	63
+套盒蜕生瓷白修复套	tao he tui sheng ci bai xiu fu tao	37
+蜕生瓷白修复按摩乳	tui sheng ci bai xiu fu an mo ru	111
+蜕生瓷白修复洁面乳	tui sheng ci bai xiu fu jie mian ru	114
+蜕生瓷白修复面膜	tui sheng ci bai xiu fu mian mo	108
+蜕生瓷白修复面贴膜	tui sheng ci bai xiu fu mian tie mo	103
+蜕生瓷白修复日霜	tui sheng ci bai xiu fu ri shuang	110
+蜕生瓷白修复晚霜	tui sheng ci bai xiu fu wan shuang	109
+蜕生瓷白修复液	tui sheng ci bai xiu fu ye	113
+蜕生瓷白修复元素	tui sheng ci bai xiu fu yuan su	112
+温感启动按摩蜡	wen gan qi dong an mo la	139
+温暖能量仪	wen nuan neng liang yi	132
+温暖能量柱	wen nuan neng liang zhu	133
+温暖香氛乳	wen nuan xiang fen ru	134
+温暖足浴草本精华	wen nuan zu yu cao ben jing hua	138
+温暖足浴套盆膜袋	wen nuan zu yu tao pen mo dai	131
+下弦月温养精油	xia xian yue wen yang jing you	145
+新肌源焕颜面膜	xin ji yuan huan yan mian mo	163
+新肌源减龄晚霜	xin ji yuan jian ling wan shuang	164
+新肌源洁面乳	xin ji yuan jie mian ru	169
+新肌源紧致凝乳	xin ji yuan jin zhi ning ru	166
+新肌源精纯液	xin ji yuan jing chun ye	167
+新肌源美容液	xin ji yuan mei rong ye	168
+新肌源凝时减龄套装	xin ji yuan ning shi jian ling tao zhuang	170
+新肌源凝时日霜	xin ji yuan ning shi ri shuang	165
+新肌源青春眼霜	xin ji yuan qing chun yan shuang	161
+新肌源塑颜面膜	xin ji yuan su yan mian mo	162
+新月固本精油	xin yue gu ben jing you	148
+修复伴侣	xiu fu ban lv	58
+雪颜双重亮白眼霜	xue yan shuang chong liang bai yan shuang	53
+眼部沙龙专业套装	yan bu sha long zhuan ye tao zhuang	23
+眼部系列眼部紧致精华液	yan bu xi lie yan bu jin zhi jing hua ye	16
+御龄恒美眼霜	yu ling heng mei yan shuang	242
+御龄舒活眼膜粉	yu ling shu huo yan mo fen	154
+御龄舒纹眼霜	yu ling shu wen yan shuang	153
+御龄新生眼膜	yu ling xin sheng yan mo	155
+御龄眼部赋颜露	yu ling yan bu fu yan lu	152
+御龄眼部紧致乳	yu ling yan bu jin zhi ru	156
+御龄眼部精华液	yu ling yan bu jing hua ye	241
+御龄眼部舒活	yu ling yan bu shu huo	158
+御龄眼部弹力露	yu ling yan bu tan li lu	157
+院装系列纯美修护精华液	yuan zhuang xi lie chun mei xiu hu jing hua ye	12
+月光宝盒灵悦能量套装	yue guang bao he ling yue neng liang tao zhuang	150
+臻爱铂金眼部尊贵套装	zhen ai bo jin yan bu zun gui tao zhuang	22
+臻贵鱼子恒美精华液	zhen gui yu zi heng mei jing hua ye	64
+植萃活机微震眼霜	zhi cui huo ji wei zhen yan shuang	52
+植萃净肌卸妆油	zhi cui jing ji xie zhuang you	240
+植萃鲜活美肌水	zhi cui xian huo mei ji shui	259
+植萃元气修护乳液	zhi cui yuan qi xiu hu ru ye	59
+植萃悦肌赋活乳	zhi cui yue ji fu huo ru	256
+植萃悦肌健肤液	zhi cui yue ji jian fu ye	257
+植萃悦肌修护霜	zhi cui yue ji xiu hu shuang	239
+智能光感臻白套装	zhi neng guang gan zhen bai tao zhuang	188
+智能水感赋活套装	zhi neng shui gan fu huo tao zhuang	205
+竹碳净颜套	zhu tan jing yan tao	19

@@ -1,0 +1,92 @@
+# 词库名称: 天津大学【校园词库】
+# 词库分类: 校园词库
+# 词库描述: 官方推荐，2013年全新高校词库。
+# 词条样例: 天津大学办公网、电气与自动化、北洋合唱团、天津市南开区、北洋大讲堂
+# 解析词数: 85
+# 解析异常: 0
+
+鞍山西道	an shan xi dao	58
+办公网	ban gong wang	1
+北五村	bei wu cun	38
+北洋	bei yang	2
+北洋大讲堂	bei yang da jiang tang	71
+北洋大学堂	bei yang da xue tang	63
+北洋广场	bei yang guang chang	55
+北洋合唱团	bei yang he chang tuan	70
+北洋科学楼	bei yang ke xue lou	67
+北洋艺术团	bei yang yi shu tuan	66
+北洋园	bei yang yuan	31
+博学苑	bo xue yuan	32
+材料分析方法	cai liao fen xi fang fa	75
+材料学院	cai liao xue yuan	3
+产品研发中心	chan pin yan fa zhong xin	74
+春园	chun yuan	4
+大饼鸡蛋	da bing ji dan	20
+电气与自动化	dian qi yu zi dong hua	77
+二斋	er zhai	25
+管理与经济学部	guan li yu jing ji xue bu	85
+海光寺	hai guang si	46
+化工学院	hua gong xue yuan	5
+环境学院	huan jing xue yuan	6
+会议楼	hui yi lou	39
+机械学院	ji xie xue yuan	7
+健康工程	jian kang gong cheng	51
+建筑学院	jian zhu xue yuan	8
+津塔	jin ta	21
+静海县	jing hai xian	45
+经济学部	jing ji xue bu	54
+敬业湖	jing ye hu	33
+精仪学院	jing yi xue yuan	57
+科技处	ke ji chu	9
+科图	ke tu	28
+六里台	liu li tai	42
+龙井里	long jing li	37
+南开区	nan kai qu	50
+女生社	nv sheng she	30
+鹏翔公寓	peng xiang gong yu	59
+七里台	qi li tai	48
+青促	qing cu	24
+青年湖	qing nian hu	40
+青年文化促进会	qing nian wen hua cu jin hui	81
+仁爱	ren ai	10
+仁爱读书会	ren ai du shu hui	62
+三斋	san zhai	22
+社会调查培训生	she hui diao cha pei xun sheng	82
+社研会	she yan hui	41
+时代数码广场	shi dai shu ma guang chang	78
+实践队	shi jian dui	11
+蜀香家园	shu xiang jia yuan	53
+硕博连读	shuo bo lian du	12
+四季村	si ji cun	43
+四斋	si zhai	26
+太雷班	tai lei ban	34
+桃花堤	tao hua di	35
+天大	tian da	13
+天大办公网	tian da ban gong wang	73
+天大宿舍	tian da su she	60
+天大图书馆	tian da tu shu guan	72
+天大学报	tian da xue bao	52
+天大研究生	tian da yan jiu sheng	65
+天津大学	tian jin da xue	61
+天津大学办公网	tian jin da xue ban gong wang	83
+天津大学图书馆	tian jin da xue tu shu guan	84
+天津大学学报	tian jin da xue xue bao	76
+天津市南开区	tian jin shi nan kai qu	80
+天津新东方	tian jin xin dong fang	68
+天南楼	tian nan lou	44
+团泊	tuan bo	27
+团泊新城	tuan bo xin cheng	56
+卫津路	wei jin lu	49
+五斋	wu zhai	23
+西湖村	xi hu cun	47
+校史馆	xiao shi guan	14
+新园村	xin yuan cun	36
+学工部	xue gong bu	15
+学湖里	xue hu li	29
+学三	xue san	16
+学生社团团委	xue sheng she tuan tuan wei	79
+学五	xue wu	17
+学一	xue yi	18
+院级分党校	yuan ji fen dang xiao	64
+重点实验室	zhong dian shi yan shi	19
+中新生态城	zhong xin sheng tai cheng	69

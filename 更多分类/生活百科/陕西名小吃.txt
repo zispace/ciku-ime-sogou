@@ -1,0 +1,72 @@
+# 词库名称: 陕西名小吃
+# 词库分类: 饮食
+# 词库描述: 陕西名小吃名称，欢迎大家添加，已飨口福。
+# 词条样例: 岐山臊子面、腊汁肉、三原蓼花糖、老童家腊羊肉、黄桂稠酒
+# 解析词数: 65
+# 解析异常: 0
+
+安康米酒	an kang mi jiu	6
+宝鸡茶酥	bao ji cha su	36
+菜豆腐节节	cai dou fu jie jie	20
+菜豆腐稀饭	cai dou fu xi fan	10
+长武锅盔	chang wu guo kui	44
+扯面	che mian	46
+大荔带把肘子	da li dai ba zhou zi	33
+定边羊羔肉	ding bian yang gao rou	59
+粉汤羊血	fen tang yang xue	51
+粉蒸牛羊肉	fen zheng niu yang rou	50
+蜂蜜凉棕子	feng mi liang zong zi	13
+凤翔豆花泡馍	feng xiang dou hua pao mo	40
+凤翔腊驴肉	feng xiang la lv rou	38
+扶风鹿羔馍	fu feng lu gao mo	39
+富平太后饼	fu ping tai hou bing	32
+罐茶	guan cha	19
+韩城羊肉饸饹	han cheng yang rou he ge	34
+汉中梆梆面	han zhong bang bang mian	8
+葫芦鸡	hu lu ji	24
+葫芦头	hu lu tou	65
+黄桂稠酒	huang gui chou jiu	47
+贾三灌汤包子	jia san guan tang bao zi	56
+饺子宴	jiao zi yan	15
+炕炕馍	kang kang mo	5
+腊肉	la rou	18
+腊汁肉	la zhi rou	57
+老童家腊羊肉	lao tong jia la yang rou	54
+陇县马蹄酥	long xian ma ti su	43
+卤面	lu mian	1
+麻食	ma shi	2
+美原酥饺	mei yuan su jiao	31
+米皮	mi pi	23
+密汁南瓜	mi zhi nan gua	27
+面皮	mian pi	22
+宁强王家核桃饼	ning qiang wang jia he tao bing	7
+牛肉泡馍	niu rou pao mo	64
+牛羊肉干层油酥饼	niu yang rou gan ceng you su bing	48
+岐山挂面	qi shan gua mian	42
+岐山锅盔	qi shan guo kui	37
+岐山面皮	qi shan mian pi	41
+岐山臊子面	qi shan sao zi mian	62
+钱钱饭	qian qian fan	25
+乾县锅盔	qian xian guo kui	45
+荞面饸饹	qiao mian he ge	49
+秦镇米皮	qin zhen mi pi	52
+热面皮	re mian pi	21
+塞上香哪	sai shang xiang na	60
+三原蓼花糖	san yuan liao hua tang	55
+商芝肉	shang zhi rou	9
+石子馍	shi zi mo	30
+手抓羊肉	shou zhua yang rou	58
+水晶饼	shui jing bing	53
+水盆羊肉	shui pen yang rou	35
+潼关鲶鱼汤	tong guan nian yu tang	29
+王婆麻辣鸡	wang po ma la ji	3
+西安油酥饼	xi an you su bing	16
+西乡牛肉干	xi xiang niu rou gan	17
+羊肉泡馍	yang rou pao mo	63
+洋芋檫檫	yang yu cha cha	26
+羊杂碎	yang za sui	11
+油糕	you gao	12
+油馍馍	you mo mo	28
+榆林豆腐	yu lin dou fu	61
+甑糕	zeng gao	14
+蒸面	zheng mian	4

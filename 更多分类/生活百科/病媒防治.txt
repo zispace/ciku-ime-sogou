@@ -1,0 +1,163 @@
+# 词库名称: 病媒防治
+# 词库分类: 办公文教
+# 词库描述: 虫害治理病媒防治相关词库
+# 词条样例: 一行业大类词、虫害防治、鼠害防治、白蚁防治、臭虫防治、四害消杀
+# 解析词数: 156
+# 解析异常: 0
+
+安全操作	an quan cao zuo	21
+安全高效	an quan gao xiao	11
+白蛉	bai ling	124
+白蚁	bai yi	99
+白蚁防治	bai yi fang zhi	149
+病媒考核	bing mei kao he	14
+病媒密度控制	bing mei mi du kong zhi	16
+病媒生物	bing mei sheng wu	155
+病媒生物防制服务	bing mei sheng wu fang zhi fu wu	30
+捕鼠笼	bu shu long	52
+餐饮虫害防治	can yin chong hai fang zhi	41
+仓储粮食害虫	cang chu liang shi hai chong	106
+苍蝇	cang ying	127
+长效保障	chang xiao bao zhang	9
+潮虫	chao chong	109
+超低容量喷雾	chao di rong liang pen wu	84
+超低容量喷雾器	chao di rong liang pen wu qi	57
+持续性管控	chi xu xing guan kong	70
+持证上岗	chi zheng shang gang	22
+持证团队	chi zheng tuan dui	4
+虫害防治	chong hai fang zhi	153
+臭虫	chou chong	113
+臭虫防治	chou chong fang zhi	146
+除四害服务	chu si hai fu wu	42
+床虱	chuang shi	112
+创卫达标	chuang wei da biao	15
+德国小蠊	de guo xiao lian	120
+定期消杀	ding qi xiao sha	46
+蠹虫	du chong	95
+蛾蠓	e meng	125
+二常见害虫名称精准词	er chang jian hai chong ming cheng jing zhun ci	138
+饵剂灭杀	er ji mie sha	83
+防护装备	fang hu zhuang bei	49
+防鼠设施	fang shu she shi	74
+防蚊设施	fang wen she shi	73
+防蝇设施	fang ying she shi	72
+飞虫	fei chong	123
+飞虫防治	fei chong fang zhi	145
+粉剂	fen ji	62
+粉剂处理	fen ji chu li	81
+粉螨	fen man	102
+封堵防入侵	feng du fang ru qin	75
+缝隙处理	feng xi chu li	80
+服务	fu wu	29
+工厂虫害控制	gong chang chong hai kong zhi	37
+公共场所消杀	gong gong chang suo xiao sha	31
+公共卫生消杀	gong gong wei sheng xiao sha	142
+谷盗	gu dao	104
+果蝇	guo ying	126
+褐家鼠	he jia shu	134
+红火蚁	hong huo yi	117
+化学防治	hua xue fang zhi	91
+环保达标	huan bao da biao	20
+环境防治	huan jing fang zhi	89
+环境消杀	huan jing xiao sha	141
+黄胸鼠	huang xiong shu	133
+季度防治	ji du fang zhi	45
+家白蚁	jia bai yi	97
+家鼠	jia shu	135
+家庭除虫	jia ting chu chong	32
+监测预警	jian ce yu jing	77
+建筑工地消杀	jian zhu gong di xiao sha	33
+胶饵防治	jiao er fang zhi	82
+酒店虫害防治	jiu dian chong hai fang zhi	40
+颗粒剂	ke li ji	61
+科学防治	ke xue fang zhi	7
+空间喷洒	kong jian pen sa	86
+空间喷雾剂	kong jian pen wu ji	64
+快速响应	kuai su xiang ying	2
+老鼠	lao shu	136
+六资质标准合规词	liu zi zhi biao zhun he gui ci	28
+绿色环保	lv se huan bao	10
+马陆	ma lu	108
+蚂蚁	ma yi	118
+麦蛾	mai e	103
+螨虫防治	man chong fang zhi	147
+美洲大蠊	mei zhou da lian	119
+密度监测	mi du jian ce	76
+米象	mi xiang	105
+灭鼠饵剂	mie shu er ji	66
+灭鼠站	mie shu zhan	55
+灭蚊灯	mie wen deng	51
+灭蝇灯	mie ying deng	50
+灭蟑胶饵	mie zhang jiao er	67
+木蜂	mu feng	94
+木质建筑害虫	mu zhi jian zhu hai chong	100
+年度承包	nian du cheng bao	44
+啮齿动物	nie chi dong wu	130
+啮齿类	nie chi lei	137
+爬虫防治	pa chong fang zhi	144
+爬行害虫	pa xing hai chong	122
+七宣传营销常用词	qi xuan chuan ying xiao chang yong ci	13
+散白蚁	san bai yi	98
+三防治技术与方法	san fang zhi ji shu yu fang fa	93
+杀虫喷雾器	sha chong pen wu qi	58
+商超防治	shang chao fang zhi	35
+上门服务	shang men fu wu	3
+上门消杀	shang men xiao sha	47
+生物防治	sheng wu fang zhi	90
+施工资质	shi gong zi zhi	24
+食品安全要求	shi pin an quan yao qiu	18
+食品厂虫害管理	shi pin chang chong hai guan li	34
+虱子	shi zi	114
+售后保障	shou hou bao zhang	1
+鼠害防治	shu hai fang zhi	152
+鼠类	shu lei	131
+书虱	shu shi	101
+水乳剂	shui ru ji	60
+四害消杀	si hai xiao sha	139
+四药剂与器械	si yao ji yu qi xie	69
+天牛	tian niu	96
+跳蚤	tiao zao	115
+跳蚤防治	tiao zao fang zhi	148
+微胶囊剂	wei jiao nang ji	59
+卫生标准	wei sheng biao zhun	17
+卫生飞虫	wei sheng fei chong	129
+卫生害虫防治	wei sheng hai chong fang zhi	143
+卫生杀虫剂	wei sheng sha chong ji	68
+卫生许可证	wei sheng xu ke zheng	25
+蚊蝇防治	wen ying fang zhi	151
+蚊子	wen zi	128
+五服务与场景词	wu fu wu yu chang jing ci	48
+蜈蚣	wu gong	111
+无害化处理	wu hai hua chu li	19
+物理防治	wu li fang zhi	92
+无死角消杀	wu si jiao xiao sha	5
+物业消杀	wu ye xiao sha	36
+消毒灭菌	xiao du mie jun	140
+小黄家蚁	xiao huang jia yi	116
+小家鼠	xiao jia shu	132
+消杀服务	xiao sha fu wu	43
+消杀资质	xiao sha zi zhi	26
+学校病媒防治	xue xiao bing mei fang zhi	39
+熏蒸剂	xun zheng ji	63
+烟雾机	yan wu ji	56
+烟雾熏蒸	yan wu xun zheng	85
+一次处理长期防护	yi ci chu li chang qi fang hu	8
+一行业大类词	yi hang ye da lei ci	156
+医院消杀	yi yuan xiao sha	38
+有害生物防治	you hai sheng wu fang zhi	154
+有害生物防制机构	you hai sheng wu fang zhi ji gou	27
+蚰蜒	you yan	110
+预防性防治	yu fang xing fang zhi	71
+源头根除	yuan tou gen chu	6
+源头治理	yuan tou zhi li	78
+粘鼠板	zhan shu ban	54
+粘蟑板	zhan zhang ban	53
+蟑螂	zhang lang	121
+蟑螂防治	zhang lang fang zhi	150
+滞留喷洒	zhi liu pen sa	87
+滞留喷洒剂	zhi liu pen sa ji	65
+蜘蛛	zhi zhu	107
+专业培训	zhuan ye pei xun	23
+专业消杀	zhuan ye xiao sha	12
+孳生地治理	zi sheng di zhi li	79
+综合防治	zong he fang zhi	88

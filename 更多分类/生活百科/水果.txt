@@ -1,0 +1,60 @@
+# 词库名称: 水果
+# 词库分类: 饮食
+# 词库描述: 各种水果
+# 词条样例: 葡萄、琵琶、芭乐、桃子
+# 解析词数: 53
+# 解析异常: 0
+
+芭蕉	ba jiao	27
+芭乐	ba le	19
+百香果	bai xiang guo	17
+菠萝	bo luo	30
+草莓	cao mei	44
+车厘子	che li zi	10
+冬枣	dong zao	15
+番石榴	fan shi liu	20
+凤梨	feng li	52
+甘蔗	gan zhe	36
+桂圆	gui yuan	29
+哈密瓜	ha mi gua	23
+红柿	hong shi	6
+黄桃	huang tao	8
+火龙果	huo long guo	49
+桔子	ju zi	50
+橘子	ju zi	25
+莱姆	lai mu	11
+荔枝	li zhi	38
+李子	li zi	31
+梨子	li zi	32
+柳丁	liu ding	26
+榴莲	liu lian	35
+龙眼	long yan	46
+芒果	mang guo	43
+蜜柑	mi gan	24
+猕猴桃	mi hou tao	5
+木瓜	mu gua	40
+柠檬	ning meng	33
+蟠桃	pan tao	7
+琵琶	pi pa	37
+苹果	ping guo	53
+葡萄	pu tao	48
+葡萄柚	pu tao you	14
+脐橙	qi cheng	3
+奇异果	qi yi guo	4
+山竺	shan zhu	18
+释迦	shi jia	28
+石榴	shi liu	22
+水晶枣	shui jing zao	1
+水蜜桃	shui mi tao	21
+桃子	tao zi	47
+西瓜	xi gua	45
+西印度樱桃	xi yin du ying tao	9
+西柚	xi you	13
+香瓜	xiang gua	41
+香蕉	xiang jiao	51
+鸭梨	ya li	2
+杨梅	yang mei	34
+樱桃	ying tao	42
+尤克力	you ke li	12
+柚子	you zi	39
+枣子	zao zi	16

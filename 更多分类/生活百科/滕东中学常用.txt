@@ -1,0 +1,156 @@
+# 词库名称: 滕东中学常用
+# 词库分类: 办公文教
+# 词库描述: 仅限本区域学校使用
+# 词条样例: 张文斌、张杰、宋于静、田广立、周传丽
+# 解析词数: 149
+# 解析异常: 0
+
+陈凡继	chen fan ji	5
+陈慧卿	chen hui qing	20
+陈雪华	chen xue hua	89
+陈艳	chen yan	60
+崔华	cui hua	81
+单庆生	dan qing sheng	18
+单云年	dan yun nian	102
+党艺娟	dang yi juan	71
+丁云	ding yun	80
+董延兵	dong yan bing	127
+杜桂芝	du gui zhi	75
+杜静	du jing	108
+段卫东	duan wei dong	33
+冯磊	feng lei	45
+冯媛君	feng yuan jun	118
+付志娟	fu zhi juan	26
+甘建新	gan jian xin	143
+甘宜雷	gan yi lei	11
+高民	gao min	112
+高守振	gao shou zhen	64
+顾栋	gu dong	105
+郭继云	guo ji yun	61
+郭健	guo jian	48
+韩金英	han jin ying	139
+韩艳	han yan	39
+郝尔新	hao er xin	73
+何春玲	he chun ling	32
+何莹	he ying	149
+侯廷芬	hou ting fen	53
+胡海洋	hu hai yang	47
+黄孝恒	huang xiao heng	54
+焦宏伟	jiao hong wei	103
+金开锋	jin kai feng	146
+金亚婷	jin ya ting	19
+孔凡玲	kong fan ling	111
+孔彦	kong yan	35
+李成芸	li cheng yun	100
+李冬梅	li dong mei	95
+李继彦	li ji yan	56
+李君玲	li jun ling	65
+李其红	li qi hong	107
+李士恩	li shi en	145
+李涛	li tao	14
+李文英	li wen ying	27
+李祥明	li xiang ming	116
+李自胜	li zi sheng	129
+梁西典	liang xi dian	94
+廖培旗	liao pei qi	43
+刘冰	liu bing	86
+刘广明	liu guang ming	91
+刘恒东	liu heng dong	113
+刘近兰	liu jin lan	82
+刘晶	liu jing	123
+刘琳琳	liu lin lin	90
+刘梅	liu mei	10
+刘书来	liu shu lai	58
+刘书美	liu shu mei	109
+刘晓贝	liu xiao bei	124
+刘召斌	liu zhao bin	88
+龙莉	long li	137
+吕海燕	lv hai yan	23
+马桂珍	ma gui zhen	15
+马洪亮	ma hong liang	16
+马洪儒	ma hong ru	134
+马健	ma jian	136
+马丽	ma li	6
+马龙华	ma long hua	130
+马昭杰	ma zhao jie	117
+满振锋	man zhen feng	37
+孟淑文	meng shu wen	138
+孟尉	meng wei	28
+闵玲	min ling	76
+闵祥兰	min xiang lan	135
+明文兰	ming wen lan	38
+聂存茜	nie cun qian	125
+裴田田	pei tian tian	29
+秦来超	qin lai chao	67
+秦岩	qin yan	41
+任洪英	ren hong ying	36
+任笑乐	ren xiao le	7
+任泽美	ren ze mei	24
+商庆慧	shang qing hui	114
+尚同红	shang tong hong	59
+尚同晶	shang tong jing	57
+史新文	shi xin wen	68
+宋均友	song jun you	25
+宋于静	song yu jing	131
+苏世君	su shi jun	85
+孙爱娣	sun ai di	74
+孙开琦	sun kai qi	49
+孙茂喜	sun mao xi	31
+孙清翠	sun qing cui	101
+孙延清	sun yan qing	87
+田广立	tian guang li	147
+王次喜	wang ci xi	51
+王宏伟	wang hong wei	79
+王开允	wang kai yun	99
+王珂	wang ke	46
+王婷婷	wang ting ting	126
+王巍	wang wei	42
+王欣萍	wang xin ping	120
+王志平	wang zhi ping	69
+韦德敏	wei de min	8
+魏红	wei hong	50
+吴瑞英	wu rui ying	70
+吴魏	wu wei	40
+吴云平	wu yun ping	92
+吴云霞	wu yun xia	13
+许大宇	xu da yu	22
+徐红梅	xu hong mei	77
+徐化超	xu hua chao	98
+徐素	xu su	30
+徐学良	xu xue liang	106
+徐义新	xu yi xin	119
+薛勇	xue yong	142
+颜培津	yan pei jin	52
+闫业梅	yan ye mei	93
+杨国清	yang guo qing	121
+杨恒哲	yang heng zhe	55
+杨列相	yang lie xiang	115
+杨敏	yang min	72
+杨勇	yang yong	84
+殷宪国	yin xian guo	17
+俞凌会	yu ling hui	21
+翟德杰	zhai de jie	110
+张成浩	zhang cheng hao	2
+张桂芹	zhang gui qin	96
+张红	zhang hong	83
+张杰	zhang jie	144
+张娟	zhang juan	62
+张俊刚	zhang jun gang	44
+张帅	zhang shuai	140
+张朔	zhang shuo	128
+张伟	zhang wei	4
+张文斌	zhang wen bin	141
+张燕	zhang yan	97
+张贻锦	zhang yi jin	1
+赵逢卫	zhao feng wei	12
+赵功平	zhao gong ping	66
+赵敬宝	zhao jing bao	34
+赵霞	zhao xia	148
+郑桢桢	zheng zhen zhen	3
+钟家雨	zhong jia yu	78
+钟瑞平	zhong rui ping	63
+周斌	zhou bin	104
+周传丽	zhou chuan li	133
+周茂杰	zhou mao jie	9
+朱梦秋	zhu meng qiu	132
+朱绍龙	zhu shao long	122

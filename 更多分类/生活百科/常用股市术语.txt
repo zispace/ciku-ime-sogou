@@ -1,0 +1,67 @@
+# 词库名称: 常用股市术语
+# 词库分类: 理财
+# 词库描述: 3．牛市：股市前景乐观，股票价格持续上升的行情。 熊市：前途暗淡，股票普遍持续下跌的行情。 多头：投资人预期未来价格上涨，以目前价格买入一定数量的股票等价格上 涨后，高价卖出，从而赚取差价利润的交易行为，特点为先买后卖的交易行为。 空头：预期未来行情下跌，将手中股票按目前价格卖出，待行情下跌后买进， 获得差价利润。其特点为先卖后买的交易行为。
+# 词条样例: 多头、抬轿、均价、收盘价、盘档
+# 解析词数: 60
+# 解析异常: 0
+
+补空	bu kong	1
+场内交易	chang nei jiao yi	17
+场外交易	chang wai jiao yi	16
+筹码	chou ma	39
+低开	di kai	26
+短多	duan duo	48
+对敲	dui qiao	40
+多翻空	duo fan kong	50
+多杀多	duo sha duo	42
+多头	duo tou	56
+多头陷阱	duo tou xian jing	20
+反弹	fan tan	54
+浮多	fu duo	10
+高开	gao kai	25
+割肉	ge rou	46
+惯压	guan ya	5
+护盘	hu pan	6
+换手率	huan shou lv	29
+回档	hui dang	7
+建仓	jian cang	13
+均价	jun jia	22
+空翻多	kong fan duo	49
+空头	kong tou	55
+空头陷阱	kong tou xian jing	19
+利多	li duo	60
+利空	li kong	59
+买压	mai ya	8
+卖压	mai ya	9
+内盘	nei pan	24
+牛市	niu shi	58
+盘档	pan dang	4
+盘整	pan zheng	53
+骗线	pian xian	34
+平仓	ping cang	30
+平开	ping kai	27
+抢帽子	qiang mao zi	3
+热门股	re men gu	41
+散户	san hu	14
+实多	shi duo	11
+收盘价	shou pan jia	15
+死多头	si duo tou	51
+死空头	si kong tou	52
+踏空	ta kong	38
+抬轿	tai jiao	43
+套牢	tao lao	45
+填权	tian quan	21
+跳空	tiao kong	2
+跳水	tiao shui	37
+停板	ting ban	32
+外盘	wai pan	23
+洗盘	xi pan	31
+现手	xian shou	28
+熊市	xiong shi	57
+溢价发行	yi jia fa xing	18
+阴跌	yin die	33
+诱多	you duo	36
+诱空	you kong	35
+斩仓	zhan cang	47
+总市值	zong shi zhi	12
+坐轿	zuo jiao	44

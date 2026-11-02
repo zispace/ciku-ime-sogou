@@ -1,0 +1,107 @@
+# 词库名称: 董宇辉
+# 词库分类: 日常
+# 词库描述: 董宇辉以及相关词条
+# 词条样例: 与辉同行、安安、宇辉、董玉琢、董董、肖浩森
+# 解析词数: 100
+# 解析异常: 0
+
+安安	an an	95
+爆款单品	bao kuan dan pin	12
+北京基地	bei jing ji di	28
+彪哥	biao ge	94
+产地溯源	chan di su yuan	16
+长歌有和	chang ge you he	37
+成林	cheng lin	1
+传熙	chuan xi	96
+带货一哥	dai huo yi ge	38
+第三方品牌	di san fang pin pai	11
+顶流主播	ding liu zhu bo	39
+董董	dong dong	88
+董哥	dong ge	91
+董老师	dong lao shi	92
+董宇辉	dong yu hui	100
+董宇辉的朋友	dong yu hui de peng you	9
+董宇辉直播间	dong yu hui zhi bo jian	32
+董玉琢	dong yu zhuo	89
+抖音直播	dou yin zhi bo	13
+公益直播	gong yi zhi bo	15
+郭萍艳	guo ping yan	80
+含辉量	han hui liang	4
+汉森	han sen	81
+泓廷	hong ting	72
+胡志鹏	hu zhi peng	85
+辉哥	hui ge	26
+兰知春序	lan zhi chun xu	98
+兰知春序菲菲	lan zhi chun xu fei fei	75
+兰知春序泓廷	lan zhi chun xu hong ting	74
+兰知春序真真	lan zhi chun xu zhen zhen	76
+兰知春序直播间	lan zhi chun xu zhi bo jian	31
+兰知春序主创请开麦	lan zhi chun xu zhu chuang qing kai mai	47
+栗潇潇	li xiao xiao	87
+马骞	ma qian	2
+盼盼	pan pan	97
+鹏鹏	peng peng	84
+山东文旅专场	shan dong wen lv zhuan chang	29
+双语带货	shuang yu dai huo	19
+双语带货主播	shuang yu dai huo zhu bo	41
+潼关董宇辉	tong guan dong yu hui	3
+同学	tong xue	8
+文化直播	wen hua zhi bo	22
+文化主播	wen hua zhu bo	40
+文旅直播	wen lv zhi bo	20
+吴婧菲菲菲	wu jing fei fei fei	73
+西安基地	xi an ji di	27
+小贝	xiao bei	77
+肖浩森	xiao hao sen	82
+潇潇	xiao xiao	86
+小作文风波	xiao zuo wen feng bo	18
+新年乐享会	xin nian le xiang hui	44
+徐传熙	xu chuan xi	79
+许盼	xu pan	83
+宇辉	yu hui	93
+宇辉老师	yu hui lao shi	90
+与辉同行	yu hui tong hang	99
+与辉同行安安	yu hui tong hang an an	69
+与辉同行彪哥	yu hui tong hang biao ge	68
+与辉同行传熙	yu hui tong hang chuan xi	70
+与辉同行创始人	yu hui tong hang chuang shi ren	43
+与辉同行定制品	yu hui tong hang ding zhi pin	7
+与辉同行董董	yu hui tong hang dong dong	62
+与辉同行董哥	yu hui tong hang dong ge	65
+与辉同行董老师	yu hui tong hang dong lao shi	66
+与辉同行董玉琢	yu hui tong hang dong yu zhuo	63
+与辉同行抖音号	yu hui tong hang dou yin hao	34
+与辉同行菲菲	yu hui tong hang fei fei	49
+与辉同行郭萍艳	yu hui tong hang guo ping yan	54
+与辉同行汉森	yu hui tong hang han sen	55
+与辉同行泓廷	yu hui tong hang hong ting	48
+与辉同行胡志鹏	yu hui tong hang hu zhi peng	59
+与辉同行栗潇潇	yu hui tong hang li xiao xiao	61
+与辉同行盼盼	yu hui tong hang pan pan	71
+与辉同行鹏鹏	yu hui tong hang peng peng	58
+与辉同行破万卷	yu hui tong hang po wan juan	45
+与辉同行小贝	yu hui tong hang xiao bei	51
+与辉同行消费者	yu hui tong hang xiao fei zhe	10
+与辉同行肖浩森	yu hui tong hang xiao hao sen	56
+与辉同行潇潇	yu hui tong hang xiao xiao	60
+与辉同行徐传熙	yu hui tong hang xu chuan xi	53
+与辉同行许盼	yu hui tong hang xu pan	57
+与辉同行宇辉	yu hui tong hang yu hui	67
+与辉同行宇辉老师	yu hui tong hang yu hui lao shi	64
+与辉同行阅山河	yu hui tong hang yue shan he	46
+与辉同行张贝贝	yu hui tong hang zhang bei bei	52
+与辉同行账号	yu hui tong hang zhang hao	33
+与辉同行真真	yu hui tong hang zhen zhen	50
+与辉同行直播间	yu hui tong hang zhi bo jian	35
+与辉同行主播团	yu hui tong hang zhu bo tuan	24
+宇辉团队	yu hui tuan dui	25
+阅山河专场	yue shan he zhuan chang	30
+张贝贝	zhang bei bei	78
+直播带货	zhi bo dai huo	14
+知识带货主播	zhi shi dai huo zhu bo	42
+知识直播	zhi shi zhi bo	23
+主播排班表	zhu bo pai ban biao	6
+助农直播	zhu nong zhi bo	21
+专场预告	zhuan chang yu gao	5
+专场直播	zhuan chang zhi bo	17
+子三省	zi san xing	36

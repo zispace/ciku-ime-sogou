@@ -1,0 +1,107 @@
+# 词库名称: 小辛
+# 词库分类: 教育类
+# 词库描述: 学校名称
+# 词条样例: 中国人民大学、中国矿业大学、北京中医药大学、北京联合大学旅游学院、中华女子学院
+# 解析词数: 100
+# 解析异常: 0
+
+北方工业大学	bei fang gong ye da xue	76
+北京财贸职业学院	bei jing cai mao zhi ye xue yuan	63
+北京城市学院	bei jing cheng shi xue yuan	31
+北京大学	bei jing da xue	99
+北京大学医学部	bei jing da xue yi xue bu	89
+北京第二外国语学院	bei jing di er wai guo yu xue yuan	46
+北京电影学院	bei jing dian ying xue yuan	60
+北京电子科技学院	bei jing dian zi ke ji xue yuan	36
+北京电子科技职业学院	bei jing dian zi ke ji zhi ye xue yuan	65
+北京服装学院	bei jing fu zhuang xue yuan	49
+北京工商大学	bei jing gong shang da xue	72
+北京工业大学	bei jing gong ye da xue	68
+北京工业大学通州分校	bei jing gong ye da xue tong zhou fen xiao	32
+北京航空航天大学	bei jing hang kong hang tian da xue	98
+北京化工大学	bei jing hua gong da xue	73
+北京机械工业学院	bei jing ji xie gong ye xue yuan	40
+北京建筑工程学院	bei jing jian zhu gong cheng xue yuan	47
+北京交通大学	bei jing jiao tong da xue	91
+北京科技大学	bei jing ke ji da xue	85
+北京科技职业学院	bei jing ke ji zhi ye xue yuan	27
+北京理工大学	bei jing li gong da xue	93
+北京联合大学	bei jing lian he da xue	67
+北京联合大学旅游学院	bei jing lian he da xue lv you xue yuan	39
+北京联合大学应用文理学院	bei jing lian he da xue ying yong wen li xue yuan	51
+北京林业大学	bei jing lin ye da xue	81
+北京农学院	bei jing nong xue yuan	45
+北京青年政治学院	bei jing qing nian zheng zhi xue yuan	42
+北京师范大学	bei jing shi fan da xue	94
+北京石油化工学院	bei jing shi you hua gong xue yuan	53
+北京体育大学	bei jing ti yu da xue	66
+北京外国语大学	bei jing wai guo yu da xue	92
+北京舞蹈学院	bei jing wu dao xue yuan	44
+北京物资学院	bei jing wu zi xue yuan	55
+北京信息工程学院	bei jing xin xi gong cheng xue yuan	61
+北京印刷学院	bei jing yin shua xue yuan	54
+北京邮电大学	bei jing you dian da xue	95
+北京语言大学	bei jing yu yan da xue	79
+北京中医药大学	bei jing zhong yi yao da xue	71
+对外经济贸易大学	dui wai jing ji mao yi da xue	90
+防灾科技学院	fang zai ke ji xue yuan	38
+国际关系学院	guo ji guan xi xue yuan	41
+国家法官学院	guo jia fa guan xue yuan	34
+华北电力大学	hua bei dian li da xue	84
+华北科技学院	hua bei ke ji xue yuan	52
+京人民警察学院	jing ren min jing cha xue yuan	88
+军事医学科学院	jun shi yi xue ke xue yuan	29
+南开大学	nan kai da xue	25
+清华大学	qing hua da xue	100
+石油大学	shi you da xue	74
+首都经济贸易大学	shou du jing ji mao yi da xue	78
+首都师范大学	shou du shi fan da xue	82
+首都体育学院	shou du ti yu xue yuan	33
+首都医科大学	shou du yi ke da xue	69
+首钢工学院	shou gang gong xue yuan	56
+天津财经大学	tian jin cai jing da xue	18
+天津城市建设学院	tian jin cheng shi jian she xue yuan	13
+天津大学	tian jin da xue	26
+天津对外贸易职业学院	tian jin dui wai mao yi zhi ye xue yuan	1
+天津工程师范学院	tian jin gong cheng shi fan xue yuan	11
+天津工业大学	tian jin gong ye da xue	23
+天津广播电视大学	tian jin guang bo dian shi da xue	12
+天津科技大学	tian jin ke ji da xue	15
+天津理工大学	tian jin li gong da xue	17
+天津美术学院	tian jin mei shu xue yuan	10
+天津农学院	tian jin nong xue yuan	14
+天津企业管理培训中心	tian jin qi ye guan li pei xun zhong xin	7
+天津轻工职业技术学院	tian jin qing gong zhi ye ji shu xue yuan	6
+天津商学院宝德职业技术学院	tian jin shang xue yuan bao de zhi ye ji shu xue yuan	5
+天津商业大学	tian jin shang ye da xue	21
+天津师范大学	tian jin shi fan da xue	24
+天津体育学院	tian jin ti yu xue yuan	9
+天津外国语学院	tian jin wai guo yu xue yuan	20
+天津医科大学	tian jin yi ke da xue	22
+天津音乐学院	tian jin yin yue xue yuan	16
+天津职业大学	tian jin zhi ye da xue	3
+天津中德职业技术学院	tian jin zhong de zhi ye ji shu xue yuan	2
+天津中医学院	tian jin zhong yi xue yuan	8
+天狮职业技术学院	tian shi zhi ye ji shu xue yuan	4
+外交学院	wai jiao xue yuan	62
+中国传媒大学	zhong guo chuan mei da xue	58
+中国地质大学	zhong guo di zhi da xue	86
+中国防卫科技学院	zhong guo fang wei ke ji xue yuan	50
+中国矿业大学	zhong guo kuang ye da xue	77
+中国劳动关系学院	zhong guo lao dong guan xi xue yuan	37
+中国民用航空学院	zhong guo min yong hang kong xue yuan	19
+中国农业大学	zhong guo nong ye da xue	80
+中国青年政治学院	zhong guo qing nian zheng zhi xue yuan	64
+中国人民大学	zhong guo ren min da xue	97
+中国人民公安大学	zhong guo ren min gong an da xue	70
+中国社会科学院研究生院	zhong guo she hui ke xue yuan yan jiu sheng yuan	30
+中国戏曲学院	zhong guo xi qu xue yuan	35
+中国协和医科大学	zhong guo xie he yi ke da xue	48
+中国音乐学院	zhong guo yin yue xue yuan	43
+中国政法大学	zhong guo zheng fa da xue	96
+中华女子学院	zhong hua nv zi xue yuan	28
+中央财经大学	zhong yang cai jing da xue	87
+中央广播电视大学	zhong yang guang bo dian shi da xue	75
+中央民族大学	zhong yang min zu da xue	83
+中央戏剧学院	zhong yang xi ju xue yuan	57
+中央音乐学院	zhong yang yin yue xue yuan	59

@@ -1,0 +1,272 @@
+# 词库名称: 各地糖果罐头小食品
+# 词库分类: 饮食
+# 词库描述: 各地糖果罐头小食品
+# 词条样例: 参苓粉饼干、北京米花糖、麦维素饼干、北京市
+# 解析词数: 265
+# 解析异常: 0
+
+鹌鹑蛋罐头	an chun dan guan tou	215
+鹌鹑蛋面包	an chun dan mian bao	227
+安徽省	an hui sheng	147
+桉叶糖	an ye tang	179
+八步红瓜子	ba bu hong gua zi	66
+百草梨膏糖	bai cao li gao tang	182
+白橙糖	bai cheng tang	38
+百合罐头	bai he guan tou	230
+白糖云片糕	bai tang yun pian gao	158
+百折酥糖	bai zhe su tang	35
+北京米花糖	bei jing mi hua tang	258
+北京蜜饯果脯	bei jing mi jian guo fu	263
+北京市	bei jing shi	264
+冰片糖	bing pian tang	81
+冰糖	bing tang	21
+冰糖葫芦	bing tang hu lu	255
+波波糖	bo bo tang	15
+薄荷饼糖	bo he bing tang	199
+补骨饼干	bu gu bing gan	187
+补血酥糖	bu xue su tang	22
+采芝斋糖果	cai zhi zhai tang guo	168
+参苓粉饼干	can ling fen bing gan	253
+蚕蛹罐头	can yong guan tou	224
+长岛海鲜罐头	chang dao hai xian guan tou	191
+长治山楂饼	chang zhi shan zha bing	231
+城隍庙五香豆	cheng huang miao wu xiang dou	175
+重庆芝麻片	chong qing zhi ma pian	43
+川贝柠檬李	chuan bei ning meng li	68
+刺梨夹心饼干	ci li jia xin bing gan	14
+脆松糖	cui song tang	162
+寸金	cun jin	61
+大白兔奶糖	da bai tu nai tang	183
+大石四季仔	da shi si ji zi	78
+蛋形巧克力	dan xing qiao ke li	178
+道口烧鸡罐头	dao kou shao ji guan tou	185
+岛山米糖	dao shan mi tang	125
+低糖蜜饯	di tang mi jian	34
+淀粉软糖	dian fen ruan tang	188
+丁香榄	ding xiang lan	150
+豆面酥糖	dou mian su tang	259
+杜任酥糖	du ren su tang	120
+多味果	duo wei guo	88
+儿童钙质饼干	er tong gai zhi bing gan	18
+蜂蜜蛋白奶糖	feng mi dan bai nai tang	206
+蜂蜜麻糖	feng mi ma tang	242
+蜂王软糖	feng wang ruan tang	200
+凤尾鱼罐头	feng wei yu guan tou	173
+佛手蜜饯	fo shou mi jian	26
+富川蜜枣	fu chuan mi zao	69
+福建省	fu jian sheng	123
+符离鸡罐头	fu li ji guan tou	141
+茯苓饼干	fu ling bing gan	117
+疳积糕	gan ji gao	127
+甘青宁新藏五省区	gan qing ning xin cang wu sheng qu	5
+藁城贡面	gao cheng gong mian	238
+高粱饴糖	gao liang yi tang	167
+高邮董糖	gao you dong tang	157
+各地糖果罐头小食品	ge di tang guo guan tou xiao shi pin	265
+恭城柿饼	gong cheng shi bing	71
+枸杞和发菜烤麸罐头	gou qi he fa cai kao fu guan tou	1
+骨髓肝酱罐头	gu sui gan jiang guan tou	208
+骨髓壮	gu sui zhuang	193
+怪味胡豆	guai wei hu dou	49
+冠生牌糖果	guan sheng pai tang guo	42
+广东省海南省	guang dong sheng hai nan sheng	86
+广灵五香瓜子	guang ling wu xiang gua zi	229
+广式蜜饯	guang shi mi jian	82
+广西壮族自治区	guang xi zhuang zu zi zhi qu	76
+桂花楂糕	gui hua zha gao	152
+桂林酥糖	gui lin su tang	75
+贵州省	gui zhou sheng	16
+哈尔滨面包	ha er bin mian bao	198
+哈密瓜汁罐头	ha mi gua zhi guan tou	2
+海螺罐头	hai luo guan tou	216
+好吃来瓜子	hao chi lai gua zi	177
+河北省	he bei sheng	243
+和菜罐头	he cai guan tou	95
+合川桃片	he chuan tao pian	50
+河南省	he nan sheng	189
+黑龙江省	hei long jiang sheng	207
+红豆酱	hong dou jiang	192
+红糖米花糖	hong tang mi hua tang	31
+红虾酥心糖	hong xia su xin tang	214
+红鹰牌海底鸡	hong ying pai hai di ji	106
+湖北省	hu bei sheng	101
+湖南省	hu nan sheng	94
+化核加应子	hua he jia ying zi	122
+花生酥心糖	hua sheng su xin tang	129
+怀来杏脯	huai lai xing pu	237
+皇宫牛肉软罐头	huang gong niu rou ruan guan tou	170
+黄桃罐头	huang tao guan tou	219
+黄岩桔饼	huang yan ju bing	134
+吉林省	ji lin sheng	213
+江北花生粘	jiang bei hua sheng zhan	41
+江帆牌巧克力酒心糖	jiang fan pai qiao ke li jiu xin tang	204
+江津米花糖	jiang jin mi hua tang	52
+江苏省	jiang su sheng	169
+姜糖	jiang tang	56
+江西省	jiang xi sheng	131
+金糕	jin gao	256
+金钩蛋卷	jin gou dan juan	64
+金黄蜜枣	jin huang mi zao	97
+金桔花	jin jie hua	90
+金桔丝	jin jie si	37
+金牛牌奶油蛋卷	jin niu pai nai you dan juan	239
+金狮奶糖	jin shi nai tang	201
+金丝琥珀蜜枣	jin si hu po mi zao	142
+金丝蜜枣	jin si mi zao	135
+金塘李蜜饯	jin tang li mi jian	133
+金溪藕丝糖	jin xi ou si tang	130
+靖县蜜饯	jing xian mi jian	91
+酒心巧克力	jiu xin qiao ke li	261
+砍花糖	kan hua tang	203
+可可栗子糖	ke ke li zi tang	249
+空心魁面	kong xin kui mian	96
+琅琊酥糖	lang ya su tang	146
+醪糟罐头	lao zao guan tou	17
+栗羊羹	li yang geng	247
+连城地瓜干	lian cheng di gua gan	114
+廉州桂圆肉	lian zhou gui yuan rou	67
+辽宁省	liao ning sheng	223
+疗效水果罐头	liao xiao shui guo guan tou	124
+疗效糖果	liao xiao tang guo	246
+辽阳塔糖	liao yang ta tang	221
+临洮酥糖	lin tao su tang	4
+鲮鱼罐头	ling yu guan tou	77
+龙虾酥糖	long xia su tang	257
+龙须糖	long xu tang	3
+芦笋罐头	lu sun guan tou	218
+滦河米糖	luan he mi tang	241
+罗岗话梅	luo gang hua mei	80
+绿叶薄荷糖	lv ye bo he tang	160
+旅游便宴罐头	lv you bian yan guan tou	19
+旅游罐头	lv you guan tou	140
+妈妈蔬菜蛋卷	ma ma shu cai dan juan	107
+麻酥糖	ma su tang	137
+麦胚饼干	mai pei bing gan	210
+麦维素饼干	mai wei su bing gan	254
+蜜桂花生糖	mi gui hua sheng tang	59
+棉花糖	mian hua tang	100
+棉花糖和桔片冻糖	mian hua tang he ju pian dong tang	54
+绵竹桔片冻糖	mian zhu ju pian dong tang	53
+名酒酒心巧克力	ming jiu jiu xin qiao ke li	138
+明心糖	ming xin tang	145
+木洞晒枣	mu dong shai zao	25
+纳溪泡糖	na xi pao tang	45
+奶酪软糖	nai lao ruan tang	48
+奶油花生米	nai you hua sheng mi	151
+奶油花生糖	nai you hua sheng tang	36
+奶油球糖和荔枝硬糖	nai you qiu tang he li zhi ying tang	55
+内江蜜饯	nei jiang mi jian	29
+内江药疗蜜饯	nei jiang yao liao mi jian	28
+内蒙古自治区	nei meng gu zi zhi qu	228
+宁乡蜜饯	ning xiang mi jian	89
+牛奶朱古力	niu nai zhu gu li	262
+牛尾汤罐头	niu wei tang guan tou	225
+欧斯麦蛋卷礼盒	ou si mai dan juan li he	109
+苹果脯和核桃仁罐头	ping guo pu he he tao ren guan tou	232
+苹果沙司罐头	ping guo sha si guan tou	217
+萍乡花果	ping xiang hua guo	128
+蒲江猪油米花糖	pu jiang zhu you mi hua tang	30
+麒福礼盒	qi fu li he	110
+强儿钙	qiang er gai	23
+青岛高粱饴	qing dao gao liang yi	196
+清水鲜人参罐头	qing shui xian ren shen guan tou	209
+肉松面包	rou song mian bao	62
+如皋董糖	ru gao dong tang	156
+山东省	shan dong sheng	197
+山黄皮系列糖果	shan huang pi xi lie tang guo	74
+陕西省	shan xi sheng	65
+山西省	shan xi sheng	235
+山楂饴糖	shan zha yi tang	205
+上海饼干	shang hai bing gan	180
+上海蜜饯	shang hai mi jian	181
+上海市	shang hai shi	184
+苕酥糖	shao su tang	47
+沈阳白冰糖	shen yang bai bing tang	220
+什锦米饭罐头	shi jin mi fan guan tou	103
+什锦南糖	shi jin nan tang	240
+食珍桔红糕	shi zhen ju hong gao	118
+寿星桔蜜饯	shou xing ju mi jian	27
+双灯牌糖果	shuang deng pai tang guo	119
+水晶软糖	shui jing ruan tang	195
+水晶楂糕	shui jing zha gao	153
+四川省	si chuan sheng	60
+四鲜烤麸罐头	si xian kao fu guan tou	171
+松花饼干	song hua bing gan	39
+苏稽米花糖	su ji mi hua tang	32
+苏式蜜饯	su shi mi jian	154
+苏州话梅	su zhou hua mei	149
+酸蘑罐头	suan mo guan tou	236
+绥阳空心面	sui yang kong xin mian	13
+太和桃脯	tai he tao pu	144
+台湾省	tai wan sheng	111
+糖桂花	tang gui hua	24
+糖米花和糯米饼	tang mi hua he nuo mi bing	73
+糖水荔枝罐头	tang shui li zhi guan tou	112
+糖水洋梨罐头	tang shui yang li guan tou	190
+特味果汁糖	te wei guo zhi tang	251
+体力架饼干	ti li jia bing gan	84
+天府花生	tian fu hua sheng	33
+天府花生酥糖	tian fu hua sheng su tang	58
+田鸡油软糖	tian ji you ruan tang	211
+天津糕条	tian jin gao tiao	245
+天津市	tian jin shi	250
+统管糖	tong guan tang	159
+通海豆末糖	tong hai dou mo tang	10
+通三益秋梨膏	tong san yi qiu li gao	260
+巍山蜜饯	wei shan mi jian	7
+温江酥糖	wen jiang su tang	51
+窝丝糖	wo si tang	57
+武汉软糖	wu han ruan tang	99
+无核糖枣	wu he tang zao	234
+武穴酥糖	wu xue su tang	98
+梧州蜜枣	wu zhou mi zao	72
+五字牌桔子硬糖	wu zi pai ju zi ying tang	164
+西瓜酱罐头	xi gua jiang guan tou	172
+喜年来食品	xi nian lai shi pin	105
+厦门鱼皮花生	xia men yu pi hua sheng	115
+咸金枣	xian jin zao	116
+咸味奶油糖	xian wei nai you tang	9
+香菇肉酱罐头	xiang gu rou jiang guan tou	113
+香蕉软糖	xiang jiao ruan tang	222
+湘莲罐头	xiang lian guan tou	87
+香酥米糖	xiang su mi tang	126
+香酥全鸡和烤全鸭罐头	xiang su quan ji he kao quan ya guan tou	148
+香油米花糖	xiang you mi hua tang	40
+小豆羹	xiao dou geng	212
+小孩酥糖	xiao hai su tang	166
+新长发糖炒栗子	xin chang fa tang chao li zi	176
+新东阳素食面筋	xin dong yang su shi mian jin	108
+新奇爆米花	xin qi bao mi hua	104
+杏圆饼干	xing yuan bing gan	161
+徐舍小酥糖	xu she xiao su tang	155
+宣城蜜枣	xuan cheng mi zao	143
+燕麦片	yan mai pian	226
+洋葱泥罐头	yang cong ni guan tou	102
+阳高杏脯	yang gao xing pu	233
+杨梅罐头	yang mei guan tou	132
+椰子酱和椰子糖	ye zi jiang he ye zi tang	85
+优质杏仁酥	you zhi xing ren su	165
+玉兰牌蛋黄圆	yu lan pai dan huang yuan	44
+玉林茶泡	yu lin cha pao	70
+鱼皮花生	yu pi hua sheng	252
+玉溪水晶蜜饯	yu xi shui jing mi jian	8
+源和堂蜜饯	yuan he tang mi jian	121
+沅陵酥糖	yuan ling su tang	93
+鸳鸯夹心饼	yuan yang jia xin bing	83
+岳南泡糖	yue nan pao tang	46
+云南省	yun nan sheng	12
+云腿罐头	yun tui guan tou	6
+云腿奶糖	yun tui nai tang	11
+湛江威化饼	zhan jiang wei hua bing	79
+浙江省	zhe jiang sheng	139
+震远同玫瑰酥糖	zhen yuan tong mei gui su tang	136
+芷江藕心香糖	zhi jiang ou xin xiang tang	92
+芝麻酥球	zhi ma su qiu	248
+芝麻酥糖	zhi ma su tang	194
+芝麻酥心糖	zhi ma su xin tang	63
+中菜罐头	zhong cai guan tou	244
+中国名菜软罐头	zhong guo ming cai ruan guan tou	174
+中江挂面	zhong jiang gua mian	20
+周口宴席套菜罐头	zhou kou yan xi tao cai guan tou	186
+紫梅软糖和大虾糖	zi mei ruan tang he da xia tang	202
+粽子糖	zong zi tang	163

@@ -1,0 +1,155 @@
+# 词库名称: 马坡中学
+# 词库分类: 教育类
+# 词库描述: 这是我校教师文章常用词语大全。希望能给大家带来方便。
+# 词条样例: 许彩娥、杜文波、薛东、焦园园
+# 解析词数: 148
+# 解析异常: 0
+
+白雪	bai xue	112
+毕学军	bi xue jun	87
+蔡莉	cai li	31
+陈建东	chen jian dong	15
+陈荣辉	chen rong hui	126
+陈西领	chen xi ling	142
+陈艳玲	chen yan ling	33
+陈艳侠	chen yan xia	125
+程宪峰	cheng xian feng	118
+崔彩侠	cui cai xia	105
+萃星中学	cui xing zhong xue	4
+崔艳丽	cui yan li	134
+单磊	dan lei	32
+单秀娟	dan xiu juan	26
+丁方	ding fang	29
+丁馨	ding xin	127
+董万书	dong wan shu	70
+杜丽丽	du li li	110
+杜文波	du wen bo	133
+杜文龙	du wen long	77
+端凡侠	duan fan xia	91
+冯金远	feng jin yuan	59
+付金芝	fu jin zhi	94
+郭明媚	guo ming mei	124
+贺云华	he yun hua	75
+侯敏芝	hou min zhi	60
+胡昌所	hu chang suo	47
+胡敬敏	hu jing min	71
+黄海荣	huang hai rong	62
+蒋莉	jiang li	41
+焦园园	jiao yuan yuan	135
+李彩侠	li cai xia	56
+李昌娥	li chang e	12
+李超	li chao	14
+李川	li chuan	102
+李广芒	li guang mang	8
+李洪印	li hong yin	50
+李洪振	li hong zhen	72
+李怀东	li huai dong	46
+李会	li hui	136
+李金华	li jin hua	66
+李金星	li jin xing	78
+李静	li jing	20
+李萍	li ping	129
+李庆宏	li qing hong	16
+李淑兰	li shu lan	111
+李侠	li xia	54
+李新	li xin	36
+历玉祥	li yu xiang	88
+梁瑞啟	liang rui qi	103
+刘后文	liu hou wen	83
+刘培松	liu pei song	27
+刘培贤	liu pei xian	48
+刘庆	liu qing	131
+刘庆兰	liu qing lan	61
+刘微	liu wei	144
+刘效坤	liu xiao kun	82
+刘孝侠	liu xiao xia	13
+刘秀侠	liu xiu xia	42
+刘学升	liu xue sheng	22
+刘亦婷	liu yi ting	1
+刘元东	liu yuan dong	98
+刘忠海	liu zhong hai	85
+卢淑红	lu shu hong	84
+马敏	ma min	95
+马坡镇中心中学	ma po zhen zhong xin zhong xue	6
+马坡中学	ma po zhong xue	5
+茅元亮	mao yuan liang	69
+孟超	meng chao	81
+孟凡修	meng fan xiu	120
+孟淑萍	meng shu ping	40
+孟宪娥	meng xian e	86
+孟玉	meng yu	106
+潘艺莉	pan yi li	43
+彭伟	peng wei	137
+濮金素	pu jin su	9
+秦秀	qin xiu	115
+秦叙	qin xu	67
+秦允常	qin yun chang	146
+秦允赞	qin yun zan	63
+秦兆勤	qin zhao qin	55
+邱子田	qiu zi tian	52
+冉令宏	ran ling hong	116
+荣敬文	rong jing wen	114
+宋成伟	song cheng wei	74
+孙成龙	sun cheng long	123
+孙刚	sun gang	107
+孙素菊	sun su ju	93
+唐艳	tang yan	30
+铜山县教育局	tong shan xian jiao yu ju	2
+铜山县马坡镇中心中学	tong shan xian ma po zhen zhong xin zhong xue	3
+王保雷	wang bao lei	35
+王博	wang bo	100
+王呈云	wang cheng yun	147
+王杜鹃	wang du juan	44
+王峰	wang feng	119
+王后斌	wang hou bin	11
+王伟	wang wei	121
+王玉	wang yu	58
+魏先泰	wei xian tai	148
+魏新芳	wei xin fang	128
+夏永佑	xia yong you	19
+谢学君	xie xue jun	117
+许彩娥	xu cai e	141
+许知林	xu zhi lin	101
+薛东	xue dong	139
+薛伟	xue wei	57
+杨杰	yang jie	28
+杨瑞侠	yang rui xia	104
+杨阳	yang yang	34
+叶永民	ye yong min	96
+尹晓丽	yin xiao li	113
+于发侠	yu fa xia	49
+苑侠	yuan xia	90
+苑玉森	yuan yu sen	64
+章古才	zhang gu cai	73
+张广春	zhang guang chun	53
+章浩	zhang hao	65
+张洪良	zhang hong liang	145
+张金华	zhang jin hua	92
+张琳	zhang lin	138
+张敏	zhang min	37
+张文	zhang wen	17
+张运华	zhang yun hua	109
+张振宇	zhang zhen yu	143
+张子诚	zhang zi cheng	80
+赵爱云	zhao ai yun	38
+赵成然	zhao cheng ran	25
+赵后亮	zhao hou liang	79
+赵阶书	zhao jie shu	45
+赵阶柱	zhao jie zhu	140
+赵娟	zhao juan	132
+赵小鹏	zhao xiao peng	21
+赵莹	zhao ying	108
+郑高峰	zheng gao feng	23
+郑培	zheng pei	18
+支有贵	zhi you gui	68
+支有帅	zhi you shuai	97
+支有栓	zhi you shuan	7
+周园园	zhou yuan yuan	39
+朱本成	zhu ben cheng	24
+朱开平	zhu kai ping	122
+朱开展	zhu kai zhan	99
+朱培静	zhu pei jing	89
+朱述敏	zhu shu min	76
+朱武	zhu wu	10
+朱小涛	zhu xiao tao	130
+宗方	zong fang	51

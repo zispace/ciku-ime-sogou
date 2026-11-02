@@ -1,0 +1,60 @@
+# 词库名称: 团结实验2026级3班
+# 词库分类: 办公文教
+# 词库描述: 班级学生姓名
+# 词条样例: 陈芯怡、呼悠涵、黄天羽、贾皓然、李柏楠、李泽霖
+# 解析词数: 53
+# 解析异常: 0
+
+常航轩	chang hang xuan	53
+陈新浩	chen xin hao	51
+陈芯怡	chen xin yi	52
+程子炜	cheng zi wei	50
+窦子天	dou zi tian	49
+方奕菲	fang yi fei	48
+呼悠涵	hu you han	47
+黄天羽	huang tian yu	46
+贾皓然	jia hao ran	45
+李柏楠	li bai nan	44
+李家乐	li jia le	43
+李可馨	li ke xin	42
+李翌楠	li yi nan	41
+李颖儿	li ying er	40
+李泽霖	li ze lin	39
+刘明睿	liu ming rui	38
+刘骁睿	liu xiao rui	37
+刘星尘	liu xing chen	36
+刘艺彤	liu yi tong	35
+刘奕阳	liu yi yang	34
+毛紫涵	mao zi han	33
+米小米	mi xiao mi	32
+宁林曦	ning lin xi	31
+牛俊博	niu jun bo	30
+潘艺礴	pan yi bo	29
+强翌乐	qiang yi le	28
+秦思琪	qin si qi	27
+任祐萱	ren you xuan	26
+宋欣沂	song xin yi	25
+苏柯天	su ke tian	24
+孙艺涵	sun yi han	23
+王浩森	wang hao sen	21
+王嘉婧	wang jia jing	20
+王舒涵	wang shu han	19
+王天悦	wang tian yue	18
+汪星月	wang xing yue	22
+王子杨	wang zi yang	17
+王梓扬	wang zi yang	16
+魏成蹊	wei cheng xi	15
+文嘉熙	wen jia xi	14
+巫迪	wu di	13
+谢培琰	xie pei yan	12
+徐梓菡	xu zi han	11
+杨莫凡	yang mo fan	10
+尹梓墨	yin zi mo	9
+于嘉毅	yu jia yi	8
+余奕锘	yu yi nuo	7
+张家泽语	zhang jia ze yu	6
+张培煊	zhang pei xuan	5
+赵艺鸣	zhao yi ming	4
+周辰烨	zhou chen ye	3
+朱纯熙	zhu chun xi	2
+朱子茗	zhu zi ming	1

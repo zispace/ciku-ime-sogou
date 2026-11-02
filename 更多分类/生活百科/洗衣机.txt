@@ -1,0 +1,14 @@
+# 词库名称: 洗衣机
+# 词库分类: 家用电器
+# 词库描述: 前封门 包装 说明书 把手 控制 显示 标贴
+# 词条样例: 包装、说明书、把手、显示、标贴
+# 解析词数: 7
+# 解析异常: 0
+
+把手	ba shou	4
+包装	bao zhuang	6
+标贴	biao tie	1
+控制	kong zhi	3
+前封门	qian feng men	7
+说明书	shuo ming shu	5
+显示	xian shi	2

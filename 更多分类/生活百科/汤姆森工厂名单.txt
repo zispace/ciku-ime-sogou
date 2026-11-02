@@ -1,0 +1,205 @@
+# 词库名称: 汤姆森工厂名单
+# 词库分类: 日常
+# 词库描述: 汤姆森工厂名单
+# 词条样例: 刘利敏、胡伟、周培荣、高圣凤、祁天全、杨建
+# 解析词数: 198
+# 解析异常: 0
+
+暴金山	bao jin shan	17
+别磊	bie lei	13
+曹红宾	cao hong bin	3
+曹欢	cao huan	157
+曹龙涛	cao long tao	159
+曾祥	ceng xiang	113
+陈海清	chen hai qing	5
+陈琳	chen lin	21
+陈平	chen ping	55
+陈世勇	chen shi yong	52
+陈耀	chen yao	50
+陈以立	chen yi li	87
+陈振海	chen zhen hai	32
+陈志利	chen zhi li	132
+陈中坤	chen zhong kun	58
+程小伟	cheng xiao wei	36
+丛靓	cong liang	45
+代尚兵	dai shang bing	138
+邓居兵	deng ju bing	161
+邓曼妮	deng man ni	173
+丁军	ding jun	22
+杜锋	du feng	60
+杜林	du lin	158
+房媛	fang yuan	18
+冯琴	feng qin	137
+冯商	feng shang	70
+高圣凤	gao sheng feng	189
+高双	gao shuang	24
+高顺英	gao shun ying	62
+高翔	gao xiang	10
+高星	gao xing	69
+高兴海	gao xing hai	74
+龚继明	gong ji ming	61
+龚弯	gong wan	124
+龚雪	gong xue	63
+苟开菊	gou kai ju	46
+顾骏峰	gu jun feng	177
+郭海庆	guo hai qing	42
+韩红	han hong	122
+韩晓军	han xiao jun	44
+郝凤芝	hao feng zhi	103
+郝魏魏	hao wei wei	149
+何美华	he mei hua	117
+贺声洲	he sheng zhou	160
+贺云龙	he yun long	14
+胡军	hu jun	33
+胡伟	hu wei	195
+胡亚林	hu ya lin	147
+华欢	hua huan	119
+黄红	huang hong	64
+黄红芳	huang hong fang	123
+黄巧平	huang qiao ping	180
+黄瑞	huang rui	151
+黄谢军	huang xie jun	53
+贾然	jia ran	48
+江傲	jiang ao	121
+江长桦	jiang chang hua	66
+蒋健	jiang jian	190
+江世萍	jiang shi ping	1
+江涛	jiang tao	116
+蒋振峰	jiang zhen feng	112
+焦波	jiao bo	174
+柯涛	ke tao	110
+孔德兵	kong de bing	146
+孔德荣	kong de rong	136
+冷子雄	leng zi xiong	96
+李超	li chao	77
+李冬冬	li dong dong	185
+李东旭	li dong xu	29
+李多银	li duo yin	26
+李海燕	li hai yan	197
+李俊	li jun	105
+李军红	li jun hong	164
+李磊	li lei	114
+李强	li qiang	109
+李三军	li san jun	8
+李淑荣	li shu rong	148
+李霞	li xia	155
+李艳丽	li yan li	169
+李杨	li yang	51
+李银双	li yin shuang	84
+李志涛	li zhi tao	196
+梁福英	liang fu ying	192
+廖波	liao bo	140
+林国伟	lin guo wei	72
+刘钡钡	liu bei bei	152
+刘彬	liu bin	94
+刘利敏	liu li min	198
+刘宁	liu ning	83
+刘琴	liu qin	145
+刘夏	liu xia	2
+刘兴根	liu xing gen	54
+卢泽兰	lu ze lan	102
+马晓黎	ma xiao li	150
+毛波	mao bo	6
+梅汉明	mei han ming	75
+梅文俊	mei wen jun	167
+梅秀庆	mei xiu qing	47
+孟娟	meng juan	100
+闵星	min xing	98
+明昌辉	ming chang hui	141
+欧阳金成	ou yang jin cheng	154
+平长明	ping chang ming	20
+祁天全	qi tian quan	183
+权芳	quan fang	99
+任吉仙	ren ji xian	156
+任智敏	ren zhi min	40
+沈惠芹	shen hui qin	56
+史崇礼	shi chong li	4
+孙畅俊	sun chang jun	25
+孙飞龙	sun fei long	128
+孙林涛	sun lin tao	38
+孙少俊	sun shao jun	59
+孙世盛	sun shi sheng	31
+陶力	tao li	111
+陶熊	tao xiong	106
+田忠意	tian zhong yi	176
+涂聪	tu cong	65
+涂芹	tu qin	144
+万勇	wan yong	41
+王安兴	wang an xing	28
+王彩璇	wang cai xuan	165
+汪长威	wang chang wei	133
+王二鹏	wang er peng	11
+王锋	wang feng	35
+王凤云	wang feng yun	191
+王洪亮	wang hong liang	23
+王磊	wang lei	16
+王丽	wang li	126
+汪利兵	wang li bing	184
+汪敏	wang min	163
+王明华	wang ming hua	80
+王攀	wang pan	181
+王平	wang ping	104
+王瞬贻	wang shun yi	188
+王裕文	wang yu wen	15
+王兆伟	wang zhao wei	186
+吴晨晨	wu chen chen	166
+吴俊凤	wu jun feng	178
+吴念	wu nian	143
+夏红梅	xia hong mei	139
+夏善华	xia shan hua	101
+肖大林	xiao da lin	73
+肖琪	xiao qi	170
+肖荣武	xiao rong wu	179
+肖志强	xiao zhi qiang	129
+谢晓云	xie xiao yun	171
+姓名	xing ming	172
+熊静	xiong jing	153
+徐超本	xu chao ben	78
+徐汉英	xu han ying	43
+杨璨	yang can	9
+杨建	yang jian	182
+扬梨红	yang li hong	93
+杨顺利	yang shun li	86
+杨涛	yang tao	135
+杨威	yang wei	82
+杨小亮	yang xiao liang	162
+杨晓雪	yang xiao xue	88
+姚翻	yao fan	12
+余丽花	yu li hua	125
+余涛	yu tao	76
+于秀娟	yu xiu juan	81
+袁兆魏	yuan zhao wei	108
+詹军伟	zhan jun wei	79
+张丙浩	zhang bing hao	85
+张波	zhang bo	49
+张成春	zhang cheng chun	19
+张寒寒	zhang han han	107
+张红兵	zhang hong bing	27
+张环芳	zhang huan fang	90
+张会琴	zhang hui qin	131
+张建宇	zhang jian yu	175
+张平	zhang ping	67
+张婷婷	zhang ting ting	95
+张维	zhang wei	92
+张兴辉	zhang xing hui	187
+张兴荣	zhang xing rong	142
+张勇	zhang yong	39
+张贞贞	zhang zhen zhen	89
+张忠玉	zhang zhong yu	118
+郑英杰	zheng ying jie	37
+周寒梅	zhou han mei	127
+周浩	zhou hao	30
+周莉	zhou li	97
+周培荣	zhou pei rong	193
+周培友	zhou pei you	57
+周勤	zhou qin	134
+周少云	zhou shao yun	194
+周文利	zhou wen li	34
+周贤升	zhou xian sheng	115
+周泽丹	zhou ze dan	91
+周志强	zhou zhi qiang	68
+朱翠玲	zhu cui ling	168
+朱坤	zhu kun	120
+朱中杏	zhu zhong xing	71
+朱作虎	zhu zuo hu	7
+邹婷	zou ting	130

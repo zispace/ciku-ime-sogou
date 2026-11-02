@@ -1,0 +1,69 @@
+# 词库名称: 中国海洋大学【校园词库】
+# 词库分类: 校园词库
+# 词库描述: 官方推荐，2013年全新高校词库。
+# 词条样例: 中联广场、中国海洋大学、中国海洋、鱼山路、医药学院、信院北楼
+# 解析词数: 62
+# 解析异常: 0
+
+百丽广场	bai li guang chang	1
+保密学院	bao mi xue yuan	2
+北九水	bei jiu shui	3
+浮山	fu shan	4
+浮山校区	fu shan xiao qu	5
+海岸咖啡	hai an ka fei	6
+海大	hai da	7
+海大崂山校区	hai da lao shan xiao qu	8
+海大书店	hai da shu dian	9
+海大图书馆	hai da tu shu guan	10
+海大之声	hai da zhi sheng	11
+海大助学在线	hai da zhu xue zai xian	12
+海尔路	hai er lu	13
+海洋地球科学学院	hai yang di qiu ke xue xue yuan	14
+海洋环境学院	hai yang huan jing xue yuan	15
+海洋生命学院	hai yang sheng ming xue yuan	16
+海之子	hai zhi zi	17
+红岛路	hong dao lu	18
+基础教学中心	ji chu jiao xue zhong xin	19
+军概	jun gai	20
+康惠达	kang hui da	21
+崂山	lao shan	22
+崂山校区	lao shan xiao qu	23
+李村	li cun	24
+六二楼	liu er lou	25
+旅游学社	lv you xue she	26
+闽江路	min jiang lu	27
+齐东路	qi dong lu	28
+青春风采大赛	qing chun feng cai da sai	29
+青岛工学院	qing dao gong xue yuan	30
+青岛学院	qing dao xue yuan	31
+实践奖学金	shi jian jiang xue jin	32
+四校门	si xiao men	33
+四助	si zhu	34
+松岭路	song ling lu	35
+维客广场	wei ke guang chang	36
+物理海洋学	wu li hai yang xue	38
+五子顶	wu zi ding	37
+香港东路	xiang gang dong lu	39
+校庆杯	xiao qing bei	41
+校友卡	xiao you ka	42
+小鱼山	xiao yu shan	40
+辛家庄	xin jia zhuang	44
+心晴协会	xin qing xie hui	43
+信院北楼	xin yuan bei lou	45
+行远楼	xing yuan lou	46
+徐家麦岛	xu jia mai dao	47
+学权	xue quan	48
+阳光使者	yang guang shi zhe	49
+夜宵厅	ye xiao ting	50
+一二餐	yi er can	51
+医药学院	yi yao xue yuan	52
+鱼山	yu shan	53
+鱼山路	yu shan lu	54
+鱼山校区	yu shan xiao qu	55
+远洋广场	yuan yang guang chang	56
+悦读协会	yue du xie hui	57
+悦协	yue xie	58
+中国海洋	zhong guo hai yang	59
+中国海洋大学	zhong guo hai yang da xue	60
+中联广场	zhong lian guang chang	61
+综艺部	zong yi bu	62

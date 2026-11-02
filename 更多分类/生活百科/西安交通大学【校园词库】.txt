@@ -1,0 +1,110 @@
+# 词库名称: 西安交通大学【校园词库】
+# 词库分类: 校园词库
+# 词库描述: 官方推荐，2013年全新高校词库。
+# 词条样例: 西安交通大学、净土大经科注、能源动力系统、经济与金融、交大电脑城、西安电视台
+# 解析词数: 103
+# 解析异常: 0
+
+爱霸词典	ai ba ci dian	64
+百姓厨房	bai xing chu fang	71
+北二楼	bei er lou	28
+崇实	chong shi	14
+崇实书院	chong shi shu yuan	53
+春江书院	chun jiang shu yuan	56
+电气学院	dian qi xue yuan	1
+电信学院	dian xin xue yuan	2
+东花园	dong hua yuan	36
+东南门	dong nan men	3
+飞饭	fei fan	21
+桂卜统	gui bu tong	44
+红叶影城	hong ye ying cheng	55
+机械学院	ji xie xue yuan	4
+交大电脑城	jiao da dian nao cheng	90
+交大教务处	jiao da jiao wu chu	89
+交大南门	jiao da nan men	80
+交大新闻网	jiao da xin wen wang	85
+交大一附院	jiao da yi fu yuan	88
+交大之星	jiao da zhi xing	72
+金禾	jin he	17
+经济与金融	jing ji yu jin rong	91
+经济与金融学院	jing ji yu jin rong xue yuan	103
+经金	jing jin	16
+经金学院	jing jin xue yuan	59
+净土大经科注	jing tu da jing ke zhu	96
+康桥苑	kang qiao yuan	45
+康三	kang san	18
+老乡杯	lao xiang bei	30
+立丰国际	li feng guo ji	70
+利果社	li guo she	29
+南草坪	nan cao ping	39
+南门	nan men	5
+南洋书院	nan yang shu yuan	61
+南阳书院	nan yang shu yuan	54
+能动学院	neng dong xue yuan	77
+能源动力系统	neng yuan dong li xi tong	95
+彭康	peng kang	24
+彭康书院	peng kang shu yuan	74
+彭康之夜	peng kang zhi ye	62
+启德书院	qi de shu yuan	67
+骑行天下	qi xing tian xia	66
+勤工助学办公室	qin gong zhu xue ban gong shi	101
+人居学院	ren ju xue yuan	52
+沙坡	sha po	23
+沙坡村	sha po cun	51
+陕西旅游集团	shan xi lv you ji tuan	97
+少年班	shao nian ban	6
+十佳党支部	shi jia dang zhi bu	86
+书院	shu yuan	7
+硕班	shuo ban	12
+思源奖学金	si yuan jiang xue jin	92
+腾飞杯	teng fei bei	40
+腾飞塔	teng fei ta	35
+王野村	wang ye cun	34
+韦二街	wei er jie	46
+文治	wen zhi	25
+文治书院	wen zhi shu yuan	73
+西安电视台	xi an dian shi tai	87
+西安交大	xi an jiao da	83
+西安交大附中	xi an jiao da fu zhong	94
+西安交大教务处	xi an jiao da jiao wu chu	102
+西安交通	xi an jiao tong	82
+西安交通大学	xi an jiao tong da xue	98
+西安市地税局	xi an shi di shui ju	93
+西安市咸宁西路	xi an shi xian ning xi lu	100
+西北医院	xi bei yi yuan	57
+西部证券	xi bu zheng quan	69
+西交菩提	xi jiao pu ti	65
+西食堂	xi shi tang	50
+西一楼	xi yi lou	33
+咸宁路	xian ning lu	32
+咸宁西路	xian ning xi lu	81
+宪梓堂	xian zi tang	48
+小豆花	xiao dou hua	42
+小康桥	xiao kang qiao	27
+新尚	xin shang	19
+信息室	xin xi shi	43
+幸福蓝海	xing fu lan hai	8
+兴庆	xing qing	26
+兴庆宫	xing qing gong	47
+兴庆公园	xing qing gong yuan	79
+兴庆路	xing qing lu	38
+兴庆校区	xing qing xiao qu	63
+行政部部长	xing zheng bu bu zhang	84
+学硕	xue shuo	9
+学院都市	xue yuan du shi	60
+学长团	xue zhang tuan	31
+雁塔西路	yan ta xi lu	78
+雁翔	yan xiang	15
+雁翔路	yan xiang lu	41
+医电	yi dian	13
+义务家教进社区	yi wu jia jiao jin she qu	99
+医学院	yi xue yuan	10
+友谊东路	you yi dong lu	68
+预答辩	yu da bian	11
+原支架	yuan zhi jia	37
+知心网	zhi xin wang	49
+仲英	zhong ying	22
+仲英书院	zhong ying shu yuan	75
+朱雀大街	zhu que da jie	76
+宗濂	zong lian	20
+宗濂书院	zong lian shu yuan	58

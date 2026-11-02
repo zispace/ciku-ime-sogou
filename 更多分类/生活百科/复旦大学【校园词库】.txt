@@ -1,0 +1,154 @@
+# 词库名称: 复旦大学【校园词库】
+# 词库分类: 校园词库
+# 词库描述: 官方推荐，2013年全新高校词库。
+# 词条样例: 材料科学系、复旦图书馆、国际金融系、团委艺术团、法医病理学、生命科学史
+# 解析词数: 147
+# 解析异常: 0
+
+爱乐协会	ai yue xie hui	81
+北欧中心	bei ou zhong xin	92
+北食	bei shi	14
+本超	ben chao	27
+本食	ben shi	33
+碧江路	bi jiang lu	48
+部助	bu zhu	12
+材料科学系	cai liao ke xue xi	146
+查验中心	cha yan zhong xin	89
+晨锻	chen duan	3
+程设	cheng she	25
+大家沙龙	da jia sha long	121
+大桥五线	da qiao wu xian	90
+旦复旦兮	dan fu dan xi	96
+旦苑	dan yuan	9
+东安路	dong an lu	68
+东辅	dong fu	1
+东辅楼	dong fu lou	54
+多厅	duo ting	19
+法医病理学	fa yi bing li xue	130
+法医学系	fa yi xue xi	85
+法哲学原理	fa zhe xue yuan li	139
+枫林路	feng lin lu	60
+枫林校区	feng lin xiao qu	120
+复旦剧社	fu dan ju she	118
+复旦青年	fu dan qing nian	107
+复旦图书馆	fu dan tu shu guan	140
+复旦学生网	fu dan xue sheng wang	144
+复旦学院	fu dan xue yuan	124
+复旦研究生	fu dan yan jiu sheng	138
+复旦邮箱	fu dan you xiang	125
+干事之星	gan shi zhi xing	73
+骨干志愿者	gu gan zhi yuan zhe	142
+光草	guang cao	36
+光华楼	guang hua lou	69
+国际金融系	guo ji jin rong xi	133
+国年路	guo nian lu	52
+国权北路	guo quan bei lu	122
+国权路	guo quan lu	64
+国史概要	guo shi gai yao	105
+国务学院	guo wu xue yuan	101
+邯郸路	han dan lu	70
+邯郸校区	han dan xiao qu	117
+核素扫描	he su sao miao	88
+黑料	hei liao	35
+华山医院	hua shan yi yuan	126
+化西	hua xi	6
+江湾	jiang wan	41
+江湾体育场	jiang wan ti yu chang	147
+江湾校区	jiang wan xiao qu	113
+角模型	jiao mo xing	46
+结业晚会	jie ye wan hui	98
+近纲	jin gang	26
+金山医院	jin shan yi yuan	104
+景谷路	jing gu lu	44
+经济物理	jing ji wu li	84
+克卿	ke qing	32
+克卿书院	ke qing shu yuan	108
+兰州一拉	lan zhou yi la	94
+老逸夫楼	lao yi fu lou	83
+乐斋读书记	le zhai du shu ji	141
+李达三楼	li da san lou	82
+礼品屋	li pin wu	57
+立人生物楼	li ren sheng wu lou	143
+理图	li tu	34
+联谊寝室	lian yi qin shi	111
+六模	liu mo	17
+漫吧	man ba	8
+美研中心	mei yan zhong xin	78
+明道楼	ming dao lou	51
+模拟中队	mo ni zhong dui	77
+南超	nan chao	16
+南食	nan shi	28
+南娱	nan yu	20
+培西楼	pei xi lou	45
+普物实验	pu wu shi yan	102
+前程协会	qian cheng xie hui	93
+青志部	qing zhi bu	58
+青志活动	qing zhi huo dong	71
+人才工程	ren cai gong cheng	106
+人事科领导	ren shi ke ling dao	134
+三号湾	san hao wan	56
+三思社	san si she	43
+上医	shang yi	29
+社会学导论	she hui xue dao lun	136
+社委办	she wei ban	62
+社政	she zheng	2
+生导	sheng dao	5
+生命科学史	sheng ming ke xue shi	129
+生物二楼	sheng wu er lou	99
+十大红人	shi da hong ren	91
+书店怪谈	shu dian guai tan	79
+刷段	shua duan	31
+刷锻	shua duan	24
+四天宝寺	si tian bao si	74
+松花江路	song hua jiang lu	128
+松江鲈鱼	song jiang lu yu	112
+苏嘉铁路	su jia tie lu	72
+腾飞书院	teng fei shu yuan	95
+体锻	ti duan	21
+体教部	ti jiao bu	61
+团挂	tuan gua	4
+团委艺术团	tuan wei yi shu tuan	132
+望道	wang dao	11
+文博系	wen bo xi	53
+我旦	wo dan	15
+武川路	wu chuan lu	67
+武东路	wu dong lu	66
+吴家店镇	wu jia dian zhen	75
+武警班	wu jing ban	59
+西辅楼	xi fu lou	50
+西语社	xi yu she	42
+曦园	xi yuan	10
+曦源	xi yuan	13
+相辉堂	xiang hui tang	65
+新江湾城	xin jiang wan cheng	100
+新生之星	xin sheng zhi xing	114
+新院	xin yuan	38
+星空讲坛	xing kong jiang tan	115
+选课指导	xuan ke zhi dao	87
+学号邮箱	xue hao you xiang	123
+学生广场	xue sheng guang chang	119
+学委办	xue wei ban	55
+学邮	xue you	39
+学助	xue zhu	7
+叶楼	ye lou	30
+叶耀珍楼	ye yao zhen lou	116
+逸夫科技楼	yi fu ke ji lou	145
+医科馆	yi ke guan	47
+医学院路	yi xue yuan lu	110
+友朋小吃	you peng xiao chi	76
+早锻	zao duan	22
+张江校区	zhang jiang xiao qu	109
+肇嘉浜路	zhao jia bang lu	127
+正大体育馆	zheng da ti yu guan	131
+政肃路	zheng su lu	63
+正态性检验	zheng tai xing jian yan	137
+政治传播	zheng zhi chuan bo	103
+治道楼	zhi dao lou	49
+志德	zhi de	23
+志德书院	zhi de shu yuan	86
+直研	zhi yan	40
+周浦	zhou pu	37
+主持精英班	zhu chi jing ying ban	135
+主持人团	zhu chi ren tuan	97
+助辅	zhu fu	18
+主席联会	zhu xi lian hui	80

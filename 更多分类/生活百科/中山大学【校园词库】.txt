@@ -1,0 +1,219 @@
+# 词库名称: 中山大学【校园词库】
+# 词库分类: 校园词库
+# 词库描述: 官方推荐，2013年全新高校词库。
+# 词条样例: 中山大学南方学院、中山楼、中心花坛、资讯文化节、助学社
+# 解析词数: 212
+# 解析异常: 0
+
+爱盟	ai meng	6
+爱情树	ai qing shu	7
+爱心同盟	ai xin tong meng	8
+爱心助学协会	ai xin zhu xue xie hui	9
+爱助	ai zhu	10
+百团	bai tuan	11
+博济	bo ji	12
+博济论坛	bo ji lun tan	13
+博济在线	bo ji zai xian	14
+博学笃行	bo xue du xing	15
+博雅班	bo ya ban	16
+博雅学院	bo ya xue yuan	17
+长学制	chang xue zhi	18
+传设院	chuan she yuan	19
+创红	chuang hong	20
+春晖园	chun hui yuan	21
+达标赛	da biao sai	22
+大学城北	da xue cheng bei	23
+地环大楼	di huan da lou	24
+地院	di yuan	25
+东校	dong xiao	26
+翻院	fan yuan	27
+丰盛堂	feng sheng tang	28
+服务周	fu wu zhou	29
+格致园	ge zhi yuan	30
+公必	gong bi	31
+公财	gong cai	32
+公教	gong jiao	33
+管理学系	guan li xue xi	34
+海珠区	hai zhu qu	35
+红评	hong ping	36
+后勤办	hou qin ban	37
+华美路	hua mei lu	38
+环院	huan yuan	39
+惠佳	hui jia	42
+回迁	hui qian	40
+回迁杯	hui qian bei	41
+假草	jia cao	43
+毽协	jian xie	44
+讲学厅	jiang xue ting	45
+九科	jiu ke	46
+康乐村	kang le cun	47
+康乐园	kang le yuan	48
+空调卡	kong tiao ka	49
+快乐多	kuai le duo	50
+蓝信封	lan xin feng	51
+乐元素	le yuan su	52
+荔八	li ba	55
+李长路	li chang lu	53
+理工院	li gong yuan	54
+荔九	li jiu	56
+荔园	li yuan	57
+梁銶琚堂	liang qiu ju tang	58
+梁治湖	liang zhi hu	59
+岭南学院	ling nan xue yuan	60
+岭院	ling yuan	61
+鹭江	lu jiang	62
+鹭江站	lu jiang zhan	63
+绿叶社	lv ye she	65
+旅院	lv yuan	64
+蜜兜	mi dou	66
+明德园	ming de yuan	67
+明二	ming er	68
+明一	ming yi	69
+南方学院	nan fang xue yuan	70
+屏东	ping dong	71
+蒲园	pu yuan	72
+岐关车	qi guan che	73
+岐关车站	qi guan che zhan	74
+棋苑	qi yuan	75
+求进	qiu jin	76
+全员大会	quan yuan da hui	77
+榕八	rong ba	80
+榕二	rong er	81
+榕广	rong guang	82
+荣光堂	rong guang tang	78
+榕九	rong jiu	83
+榕六	rong liu	84
+榕偏	rong pian	85
+榕七	rong qi	86
+榕十	rong shi	87
+荣叔	rong shu	79
+榕一	rong yi	88
+榕园	rong yuan	89
+三余社	san yu she	90
+商外	shang wai	91
+社人院	she ren yuan	92
+慎九	shen jiu	93
+慎六	shen liu	94
+慎十	shen shi	95
+慎思	shen si	96
+慎思园	shen si yuan	97
+慎五	shen wu	98
+生活园	sheng huo yuan	99
+时步	shi bu	100
+实践营	shi jian ying	101
+数计院	shu ji yuan	102
+四校区	si xiao qu	103
+宿管姐姐	su guan jie jie	104
+岁月湖	sui yue hu	105
+探协	tan xie	106
+通软	tong ruan	107
+网宣	wang xuan	108
+网宣部	wang xuan bu	109
+维纳斯歌手大赛	wei na si ge shou da sai	3
+文化室	wen hua shi	111
+文科楼	wen ke lou	2
+温泉镇	wen quan zhen	110
+文数	wen shu	112
+伍舜德	wu shun de	113
+下渡路	xia du lu	114
+小北门	xiao bei men	4
+校友协会	xiao you xie hui	115
+新港西路	xin gang xi lu	117
+新华学院	xin hua xue yuan	118
+信科男	xin ke nan	119
+信科院	xin ke yuan	120
+心理学社	xin li xue she	116
+信宣	xin xuan	121
+杏林阁	xing lin ge	122
+学习大厅	xue xi da ting	123
+亚太研究院	ya tai yan jiu yuan	124
+雁行社	yan hang she	125
+药学院	yao xue yuan	5
+怡乐路	yi le lu	127
+逸仙	yi xian	128
+逸仙班	yi xian ban	129
+逸仙泉	yi xian quan	130
+逸仙时空	yi xian shi kong	131
+医学教务处	yi xue jiao wu chu	126
+隐湖	yin hu	132
+英才节	ying cai jie	133
+英慧	ying hui	134
+营协	ying xie	136
+英语大厅	ying yu da ting	135
+赢在中大	ying zai zhong da	137
+永芳堂	yong fang tang	138
+有美助学金	you mei zhu xue jin	140
+悠然居	you ran ju	139
+预见习	yu jian xi	141
+园东区	yuan dong qu	142
+院风	yuan feng	143
+院系风采大赛	yuan xi feng cai da sai	144
+院系际	yuan xi ji	145
+院系赛	yuan xi sai	146
+院运会	yuan yun hui	1
+粤协	yue xie	147
+招协	zhao xie	148
+政务学院	zheng wu xue yuan	149
+政务院	zheng wu yuan	150
+至二	zhi er	153
+志欢	zhi huan	161
+至九	zhi jiu	154
+智君	zhi jun	163
+智科	zhi ke	164
+智朗	zhi lang	165
+至七	zhi qi	155
+至三	zhi san	156
+智珊	zhi shan	166
+至善园	zhi shan yuan	157
+至十	zhi shi	158
+至四	zhi si	159
+执信南路	zhi xin nan lu	151
+执信中学	zhi xin zhong xue	152
+秩序组	zhi xu zu	162
+至一	zhi yi	160
+中大	zhong da	167
+中大爱情树	zhong da ai qing shu	168
+中大北门	zhong da bei men	169
+中大博济	zhong da bo ji	171
+中大波及	zhong da bo ji	170
+中大东门	zhong da dong men	172
+中大法学院	zhong da fa xue yuan	173
+中大附近	zhong da fu jin	174
+中大附小	zhong da fu xiao	175
+中大附中	zhong da fu zhong	176
+中大管院	zhong da guan yuan	177
+中大教务	zhong da jiao wu	178
+中大教务处	zhong da jiao wu chu	179
+中大教务系统	zhong da jiao wu xi tong	180
+中大码头	zhong da ma tou	181
+中大南校	zhong da nan xiao	182
+中大南校区	zhong da nan xiao qu	183
+中大棋苑	zhong da qi yuan	184
+中大青年	zhong da qing nian	185
+中大人	zhong da ren	186
+中大图书馆	zhong da tu shu guan	187
+中大网络	zhong da wang luo	188
+中大网络电视	zhong da wang luo dian shi	189
+中大站	zhong da zhan	190
+中法核	zhong fa he	191
+中法核学院	zhong fa he xue yuan	192
+中山大	zhong shan da	193
+中山大学	zhong shan da xue	194
+中山大学南方学院	zhong shan da xue nan fang xue yuan	195
+中山大学新华学院	zhong shan da xue xin hua xue yuan	196
+中山二路	zhong shan er lu	197
+中山楼	zhong shan lou	198
+中山医学院	zhong shan yi xue yuan	199
+中文堂	zhong wen tang	200
+中心花坛	zhong xin hua tan	201
+珠海校区	zhu hai xiao qu	202
+竹贤阁	zhu xian ge	204
+助学社	zhu xue she	205
+珠影	zhu ying	203
+专必	zhuan bi	206
+专业展	zhuan ye zhan	207
+资管	zi guan	208
+紫皇月铃	zi huang yue ling	211
+紫荆诗社	zi jing shi she	212
+资讯管理学院	zi xun guan li xue yuan	209
+资讯文化节	zi xun wen hua jie	210

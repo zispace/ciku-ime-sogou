@@ -1,0 +1,56 @@
+# 词库名称: 五金电镀颜色
+# 词库分类: 其他
+# 词库描述: 广东金 无毒广东金 黑 亮黑
+# 词条样例: 广东金、半哑黑、青铜、青铜拉丝、黑茶金、绿茶金
+# 解析词数: 49
+# 解析异常: 0
+
+半亚白	ban ya bai	20
+半亚粉	ban ya fen	14
+半哑黑	ban ya hei	45
+半亚卡其	ban ya ka qi	17
+半亚蓝	ban ya lan	15
+半亚绿	ban ya lv	13
+半亚米	ban ya mi	21
+半亚杏	ban ya xing	16
+半亚紫	ban ya zi	19
+半亚棕	ban ya zong	18
+玻璃	bo li	2
+茶金	cha jin	40
+茶金拉丝	cha jin la si	35
+二元仿金	er yuan fang jin	28
+铬色	ge se	29
+古金	gu jin	34
+古铜	gu tong	32
+广东金	guang dong jin	49
+黑茶金	hei cha jin	38
+红茶金	hong cha jin	37
+红古铜	hong gu tong	31
+黄古铜	huang gu tong	30
+亮茶金	liang cha jin	39
+亮古金	liang gu jin	33
+亮黑	liang hei	47
+绿茶金	lv cha jin	36
+喷漆	pen qi	22
+浅黑	qian hei	24
+浅灰	qian hui	23
+浅金	qian jin	25
+青铜	qing tong	42
+青铜拉丝	qing tong la si	41
+全亚白	quan ya bai	11
+全亚粉	quan ya fen	5
+全哑黑	quan ya hei	44
+全亚卡其	quan ya ka qi	8
+全亚蓝	quan ya lan	6
+全亚绿	quan ya lv	4
+全亚米	quan ya mi	12
+全亚杏	quan ya xing	7
+全亚紫	quan ya zi	10
+全亚棕	quan ya zong	9
+三元仿金	san yuan fang jin	27
+沙金	sha jin	26
+无毒白	wu du bai	43
+无毒广东金	wu du guang dong jin	48
+无毒黑	wu du hei	46
+亚克力	ya ke li	3
+月光彩	yue guang cai	1

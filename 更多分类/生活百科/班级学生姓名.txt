@@ -1,0 +1,175 @@
+# 词库名称: 班级学生姓名
+# 词库分类: 教育类
+# 词库描述: 班级学生的名字，
+# 词条样例: 何月、朱俊文、解秋平、仇磊、李翔
+# 解析词数: 168
+# 解析异常: 0
+
+昂宁宁	ang ning ning	62
+卞礼民	bian li min	18
+卜凯	bo kai	126
+卜星远	bo xing yuan	88
+卜雪	bo xue	31
+蔡方程	cai fang cheng	44
+蔡鑫	cai xin	87
+曹建宇	cao jian yu	147
+曹颖	cao ying	26
+常磊	chang lei	64
+陈程	chen cheng	14
+陈龙	chen long	84
+陈强	chen qiang	29
+沈庆岚	chen qing lan	139
+仇菁	chou jing	43
+仇磊	chou lei	164
+仇舒	chou shu	118
+崔海峰	cui hai feng	131
+戴东民	dai dong min	19
+丁晶	ding jing	63
+丁月	ding yue	9
+丁志文	ding zhi wen	49
+范雪梅	fan xue mei	138
+房掅	fang qian	156
+冯晨	feng chen	116
+付鑫燕	fu xin yan	59
+高慧	gao hui	53
+高敏捷	gao min jie	93
+高青青	gao qing qing	30
+高星	gao xing	78
+葛森	ge sen	144
+顾传鑫	gu chuan xin	65
+管超	guan chao	120
+何月	he yue	161
+胡月	hu yue	152
+黄迪	huang di	137
+焦久荣	jiao jiu rong	102
+解秋平	jie qiu ping	166
+居琴	ju qin	55
+李达	li da	104
+李梦倩	li meng qian	155
+李鹏	li peng	7
+李萍	li ping	15
+李山明	li shan ming	34
+李爽	li shuang	10
+李婷婷	li ting ting	6
+李喜	li xi	127
+李翔	li xiang	160
+李晓彤	li xiao tong	50
+李瑶	li yao	96
+梁茜	liang qian	12
+刘慧	liu hui	162
+刘建祥	liu jian xiang	111
+刘晶	liu jing	38
+刘晶晶	liu jing jing	101
+刘玲	liu ling	21
+刘树文	liu shu wen	122
+刘亚乔	liu ya qiao	158
+刘燕	liu yan	107
+垄飞	long fei	71
+陆明峰	lu ming feng	57
+罗亚杰	luo ya jie	28
+吕金凯	lv jin kai	76
+马宝	ma bao	67
+马琳	ma lin	22
+毛静	mao jing	45
+孟晴	meng qing	105
+潘斌	pan bin	132
+攀慧	pan hui	90
+攀莉	pan li	98
+潘青	pan qing	95
+攀雪	pan xue	11
+潘钰	pan yu	145
+祁慧	qi hui	54
+秦露	qin lu	136
+任浩	ren hao	70
+任鹏飞	ren peng fei	60
+邵荣兵	shao rong bing	75
+佘其玲	she qi ling	8
+沈钰	shen yu	24
+沈云	shen yun	157
+帅伟	shuai wei	74
+孙斌	sun bin	150
+孙进	sun jin	129
+孙娟	sun juan	91
+孙涛	sun tao	140
+孙婷婷	sun ting ting	72
+孙宇	sun yu	163
+孙玉刚	sun yu gang	17
+孙远元	sun yuan yuan	33
+唐浩	tang hao	141
+唐建国	tang jian guo	125
+汤娟娟	tang juan juan	40
+唐玮	tang wei	97
+汤洋	tang yang	89
+陶茂盛	tao mao sheng	2
+童杰	tong jie	119
+童祝	tong zhu	149
+王董	wang dong	154
+王恒颖	wang heng ying	79
+王红清	wang hong qing	83
+王家帅	wang jia shuai	92
+王晋森	wang jin sen	110
+王静	wang jing	52
+王默然	wang mo ran	142
+王奇宇	wang qi yu	86
+王圣	wang sheng	16
+王璇	wang xuan	56
+王亚军	wang ya jun	94
+王瑶	wang yao	113
+王迎春	wang ying chun	165
+王宇	wang yu	85
+吴宏竹	wu hong zhu	146
+武生卫	wu sheng wei	20
+吴婷婷	wu ting ting	112
+吴小兵	wu xiao bing	36
+吴艳	wu yan	134
+夏标	xia biao	77
+夏逸程	xia yi cheng	13
+徐传亮	xu chuan liang	109
+徐冬梅	xu dong mei	47
+徐昊	xu hao	148
+徐浩	xu hao	25
+徐婷	xu ting	121
+许悦	xu yue	135
+薛梅	xue mei	80
+闫凯	yan kai	123
+杨帆	yang fan	114
+杨静	yang jing	100
+杨宁通	yang ning tong	1
+印长健	yin chang jian	73
+尤晨	you chen	151
+袁刚	yuan gang	61
+臧娇娇	zang jiao jiao	99
+章金海	zhang jin hai	39
+张敬	zhang jing	106
+张乔运	zhang qiao yun	68
+张磬	zhang qing	66
+张涛	zhang tao	133
+张彦	zhang yan	115
+张瑶	zhang yao	128
+张正璇	zhang zheng xuan	3
+赵维付	zhao wei fu	37
+郑婧	zheng jing	35
+周菲	zhou fei	41
+周峰	zhou feng	124
+周吉	zhou ji	27
+周俊峰	zhou jun feng	5
+周靓	zhou liang	42
+周思玮	zhou si wei	117
+周谈天	zhou tan tian	51
+周伟	zhou wei	130
+周元元	zhou yuan yuan	58
+周云飞	zhou yun fei	153
+朱嘉盛	zhu jia sheng	82
+褚佳艳	zhu jia yan	23
+褚静	zhu jing	46
+竺君	zhu jun	103
+朱俊文	zhu jun wen	168
+朱亮	zhu liang	48
+竺美玲	zhu mei ling	32
+朱蓉蓉	zhu rong rong	159
+褚爽	zhu shuang	108
+褚旭悦	zhu xu yue	4
+竺银	zhu yin	143
+朱志莹	zhu zhi ying	81
+宗伟	zong wei	69
+邹庆国	zou qing guo	167

@@ -1,0 +1,64 @@
+# 词库名称: 报考志愿用词
+# 词库分类: 教育类
+# 词库描述: 希望大家来添加
+# 词条样例: 报名、二批次、伤疤、填涂要求、2B
+# 解析词数: 57
+# 解析异常: 0
+
+报名	bao ming	57
+报名表	bao ming biao	2
+报名资格审查	bao ming zi ge shen cha	34
+毕业学校	bi ye xue xiao	38
+不服从	bu fu cong	14
+采集	cai ji	46
+大学	da xue	17
+第二志愿	di er zhi yuan	31
+第一志愿	di yi zhi yuan	32
+二批次	er pi ci	28
+服从	fu cong	13
+高考移民	gao kao yi min	53
+高血压	gao xue ya	10
+高中学籍电子注册	gao zhong xue ji dian zi zhu ce	36
+公示工作	gong shi gong zuo	39
+规定	gui ding	56
+国防生	guo fang sheng	23
+国家二级	guo jia er ji	19
+国家一级	guo jia yi ji	20
+汉考民	han kao min	43
+合格	he ge	44
+狐臭	hu chou	7
+户籍学籍	hu ji xue ji	37
+会考成绩	hui kao cheng ji	45
+居民身份证核查	ju min shen fen zheng he cha	35
+具体信息	ju ti xin xi	47
+军队院校招收学员体格检查标准	jun dui yuan xiao zhao shou xue yuan ti ge jian cha biao zhun	5
+军检	jun jian	49
+军校生	jun xiao sheng	24
+零批次	ling pi ci	33
+免费师范生	mian fei shi fan sheng	25
+民考汉	min kao han	42
+民族	min zu	16
+平行志愿	ping xing zhi yuan	30
+普通高等学校招生体检工作指导意见	pu tong gao deng xue xiao zhao sheng ti jian gong zuo zhi dao yi jian	12
+签字笔	qian zi bi	1
+色弱	se ruo	11
+伤疤	shang ba	6
+体检	ti jian	50
+体育生	ti yu sheng	22
+填涂要求	tian tu yao qiu	4
+统调	tong tiao	15
+往届高中毕业生	wang jie gao zhong bi ye sheng	54
+信访举报	xin fang ju bao	41
+心肌病	xin ji bing	8
+信息卡	xin xi ka	3
+性疾病	xing ji bing	9
+学籍档案	xue ji dang an	52
+学院	xue yuan	18
+一批次	yi pi ci	29
+艺术类	yi shu lei	26
+应届高中毕业生	ying jie gao zhong bi ye sheng	55
+运动员	yun dong yuan	21
+招生办公室	zhao sheng ban gong shi	51
+政策宣传	zheng ce xuan chuan	40
+政审	zheng shen	48
+专科零批次	zhuan ke ling pi ci	27

@@ -1,0 +1,74 @@
+# 词库名称: 哈尔滨工业大学【校园词库】
+# 词库分类: 校园词库
+# 词库描述: 官方推荐，2013年全新高校词库。
+# 词条样例: 牛奶妹、八公寓、西大桥、哈工大威海、哈工大
+# 解析词数: 67
+# 解析异常: 0
+
+八公寓	ba gong yu	54
+诚意楼	cheng yi lou	18
+电视厅	dian shi ting	35
+东大直街	dong da zhi jie	15
+二校区	er xiao qu	58
+二学区	er xue qu	20
+反馈杆	fan kui gan	7
+繁荣街	fan rong jie	22
+复华	fu hua	48
+功夫到家	gong fu dao jia	31
+公绪金	gong xu jin	12
+官场风流	guan chang feng liu	42
+规格严格	gui ge yan ge	41
+贵新街	gui xin jie	9
+哈工大	ha gong da	67
+哈工大威海	ha gong da wei hai	59
+海川社	hai chuan she	25
+汉广街	han guang jie	26
+航天馆	hang tian guan	14
+航天学院	hang tian xue yuan	57
+合欢团	he huan tuan	55
+横头山	heng tou shan	46
+红博	hong bo	24
+环翠区	huan cui qu	52
+火结晶	huo jie jing	34
+基础学部	ji chu xue bu	51
+教化	jiao hua	5
+金海滩	jin hai tan	17
+经区	jing qu	30
+科工院	ke gong yuan	16
+科学园	ke xue yuan	63
+乐学网	le xue wang	40
+南苑	nan yuan	3
+牛奶妹	niu nai mei	49
+七公寓	qi gong yu	53
+沁芳园	qin fang yuan	6
+清影	qing ying	4
+燃烧所	ran shao suo	19
+社会计算	she hui ji suan	13
+实验学院	shi yan xue yuan	39
+市政系	shi zheng xi	32
+市政学院	shi zheng xue yuan	28
+谈和平	tan he ping	10
+糖厂街	tang chang jie	29
+特殊奖学金	te shu jiang xue jin	11
+通达街	tong da jie	33
+威海校区	wei hai xiao qu	37
+文化西路	wen hua xi lu	64
+文化西路二号	wen hua xi lu er hao	36
+西大桥	xi da qiao	56
+西大直街	xi da zhi jie	66
+西霞口	xi xia kou	23
+西苑宾馆	xi yuan bin guan	21
+新活动中心	xin huo dong zhong xin	44
+新技术楼	xin ji shu lou	50
+学子门	xue zi men	1
+一匡街	yi kuang jie	61
+一校区	yi xiao qu	62
+影片社	ying pian she	27
+樱桃橘	ying tao ju	38
+营业日报	ying ye ri bao	43
+张昊春	zhang hao chun	45
+正心	zheng xin	65
+正心楼	zheng xin lou	47
+主楼广场	zhu lou guang chang	8
+紫丁香	zi ding xiang	60
+自选食堂	zi xuan shi tang	2

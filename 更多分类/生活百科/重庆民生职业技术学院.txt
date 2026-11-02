@@ -1,0 +1,263 @@
+# 词库名称: 重庆民生职业技术学院
+# 词库分类: 教育类
+# 词库描述: 重庆民生职业技术学院专用词库。包括专业名称、专业课程、常用人名等。欢迎师生共同完善！
+# 词条样例: 合川区草街镇、应用外语系、重庆民生职业技术学院、社会大学
+# 解析词数: 256
+# 解析异常: 0
+
+办公自动化	ban gong zi dong hua	230
+版式设计	ban shi she ji	201
+包装设计	bao zhuang she ji	200
+壁挂设计与制作	bi gua she ji yu zhi zuo	173
+壁画	bi hua	184
+编程基础	bian cheng ji chu	125
+编织设计与制作	bian zhi she ji yu zhi zuo	188
+标志设计	biao zhi she ji	204
+病毒与黑客的防范	bing du yu hei ke de fang fan	115
+病毒与黑客防范	bing du yu hei ke fang fan	121
+布艺设计与制作	bu yi she ji yu zhi zuo	174
+财务会计	cai wu kuai ji	143
+餐饮部运行与管理	can yin bu yun xing yu guan li	169
+陈利生	chen li sheng	59
+重庆民生学院	chong qing min sheng xue yuan	255
+重庆民生职业技术学院	chong qing min sheng zhi ye ji shu xue yuan	256
+重庆民生职业技术学院学生通讯社	chong qing min sheng zhi ye ji shu xue yuan xue sheng tong xun she	20
+重庆社会大学	chong qing she hui da xue	254
+重庆市民办教育协会	chong qing shi min ban jiao yu xie hui	1
+党支部书记会议	dang zhi bu shu ji hui yi	18
+导游	dao you	219
+德译汉	de yi han	100
+德语国家概况	de yu guo jia gai kuang	103
+徳语教研室	de yu jiao yan shi	26
+德语应用文写作	de yu ying yong wen xie zuo	92
+电工与电子技术基础	dian gong yu dian zi ji shu ji chu	154
+电梯原理结构与运行	dian ti yuan li jie gou yu yun xing	150
+电子商务认证	dian zi shang wu ren zheng	113
+电子信息系	dian zi xin xi xi	249
+定额原理	ding e yuan li	137
+读书活动月	du shu huo dong yue	4
+多媒体设计基础	duo mei ti she ji ji chu	110
+法译汉	fa yi han	95
+法语国家概况	fa yu guo jia gai kuang	97
+法语教研室	fa yu jiao yan shi	27
+法语应用文写作	fa yu ying yong wen xie zuo	93
+饭店财物管理	fan dian cai wu guan li	167
+翻译理论与实践	fan yi li lun yu shi jian	104
+防火墙技术	fang huo qiang ji shu	120
+方文全	fang wen quan	76
+房屋建筑学	fang wu jian zhu xue	140
+方镛	fang yong	87
+服饰配件与制作	fu shi pei jian yu zhi zuo	181
+服装概论	fu zhuang gai lun	177
+服装工艺	fu zhuang gong yi	182
+服装结构制图	fu zhuang jie gou zhi tu	183
+服装设计	fu zhuang she ji	242
+服装设计师	fu zhuang she ji shi	224
+干部会	gan bu hui	19
+工程估价	gong cheng gu jia	138
+工程结构	gong cheng jie gou	135
+工程经济管理系	gong cheng jing ji guan li xi	248
+工程经济与管理	gong cheng jing ji yu guan li	142
+工程力学	gong cheng li xue	136
+工程项目管理	gong cheng xiang mu guan li	139
+工程造价	gong cheng zao jia	238
+工程制图与计算机绘图	gong cheng zhi tu yu ji suan ji hui tu	156
+公共课教研室	gong gong ke jiao yan shi	33
+公共空间设计	gong gong kong jian she ji	185
+公共英语课教研小组	gong gong ying yu ke jiao yan xiao zu	30
+工会委员	gong hui wei yuan	23
+工会小组	gong hui xiao zu	24
+管理学	guan li xue	144
+广告设计	guang gao she ji	223
+广告心理学	guang gao xin li xue	107
+国画	guo hua	194
+国家计算机等级考试	guo jia ji suan ji deng ji kao shi	6
+国家奖学金	guo jia jiang xue jin	218
+国家励志奖学金	guo jia li zhi jiang xue jin	217
+国家助学金	guo jia zhu xue jin	216
+汉译德	han yi de	101
+汉译法	han yi fa	96
+汉译西	han yi xi	99
+行管科	hang guan ke	55
+郝位军	hao wei jun	79
+合川区草街镇	he chuan qu cao jie zhen	251
+互联网技术及应用	hu lian wang ji shu ji ying yong	130
+胡章兰	hu zhang lan	83
+胡宗荣	hu zong rong	70
+华川厂	hua chuan chang	50
+华川医院	hua chuan yi yuan	51
+环境景观设计	huan jing jing guan she ji	186
+环境艺术设计	huan jing yi shu she ji	243
+慧园	hui yuan	41
+霍立浦	huo li pu	85
+基础图案	ji chu tu an	195
+计算机辅助设计	ji suan ji fu zhu she ji	205
+计算机数学	ji suan ji shu xue	112
+计算机网络技术	ji suan ji wang luo ji shu	237
+计算机系统安全与保密	ji suan ji xi tong an quan yu bao mi	119
+计算机应用	ji suan ji ying yong	141
+计算机在物业管理中的应用	ji suan ji zai wu ye guan li zhong de ying yong	152
+计算机中心	ji suan ji zhong xin	58
+计算机组成原理	ji suan ji zu cheng yuan li	134
+计算机组网	ji suan ji zu wang	117
+机械工程基础	ji xie gong cheng ji chu	155
+建筑电气及控制	jian zhu dian qi ji kong zhi	151
+建筑给排水工程	jian zhu gei pai shui gong cheng	148
+建筑工程基础	jian zhu gong cheng ji chu	153
+教务处	jiao wu chu	56
+教学秘书会	jiao xue mi shu hui	16
+解放思想扩大开放大讨论	jie fang si xiang kuo da kai fang da tao lun	8
+靳海林	jin hai lin	67
+酒店管理	jiu dian guan li	241
+开园	kai yuan	45
+开园食堂	kai yuan shi tang	38
+康乐服务与管理	kang le fu wu yu guan li	168
+客房部运行与管理	ke fang bu yun xing yu guan li	171
+可视化程序设计	ke shi hua cheng xu she ji	128
+蜡染设计与制作	la ran she ji yu zhi zuo	190
+蓝印花布设计与制作	lan yin hua bu she ji yu zhi zuo	189
+雷小松	lei xiao song	77
+李仕海	li shi hai	86
+李文成	li wen cheng	90
+李学春	li xue chun	88
+李彦儒	li yan ru	78
+李玥	li yue	66
+刘一富	liu yi fu	73
+六艺庄	liu yi zhuang	49
+六艺庄八舍	liu yi zhuang ba she	47
+六艺庄九舍	liu yi zhuang jiu she	46
+六艺庄十二舍	liu yi zhuang shi er she	48
+楼宇自动化	lou yu zi dong hua	149
+罗世全	luo shi quan	89
+旅游电子商务	lv you dian zi shang wu	166
+旅游工艺品设计与制作	lv you gong yi pin she ji yu zhi zuo	244
+旅游管理	lv you guan li	240
+旅游管理系	lv you guan li xi	246
+旅游社交礼仪	lv you she jiao li yi	160
+旅游市场营销	lv you shi chang ying xiao	162
+旅游心理学	lv you xin li xue	163
+旅游资源开发与规划	lv you zi yuan kai fa yu gui hua	159
+面料设计与制作	mian liao she ji yu zhi zuo	180
+面料学	mian liao xue	179
+描绘技法	miao hui ji fa	206
+民办教育促进法	min ban jiao yu cu jin fa	52
+民间美术	min jian mei shu	211
+民生教育集团	min sheng jiao yu ji tuan	11
+民族服饰鉴赏与风采	min zu fu shi jian shang yu feng cai	178
+明园	ming yuan	42
+泥塑	ni su	193
+排版设计	pai ban she ji	106
+平面构成	ping mian gou cheng	213
+平面设计师	ping mian she ji shi	225
+企业形象设计	qi ye xing xiang she ji	199
+嵌入式系统技术与应用	qian ru shi xi tong ji shu yu ying yong	129
+前厅部运行与管理	qian ting bu yun xing yu guan li	172
+勤工俭学领导小组	qin gong jian xue ling dao xiao zu	36
+青年教师讲课大赛	qing nian jiao shi jiang ke da sai	3
+冉隆惠	ran long hui	68
+冉新明	ran xin ming	63
+染织图案设计	ran zhi tu an she ji	175
+三才庄	san cai zhuang	40
+三维动画设计	san wei dong hua she ji	109
+色彩	se cai	214
+色彩构成	se cai gou cheng	212
+社会大学	she hui da xue	253
+社会实践	she hui shi jian	198
+师德师风建设	shi de shi feng jian she	15
+师德师风教育月	shi de shi feng jiao yu yue	9
+视觉传达艺术设计	shi jue chuan da yi shu she ji	245
+室内设计师	shi nei she ji shi	226
+时装画技法	shi zhuang hua ji fa	176
+书籍装帧设计	shu ji zhuang zhen she ji	197
+数据库结构	shu ju ku jie gou	133
+思想道德修养与法律基础	si xiang dao de xiu yang yu fa lv ji chu	34
+思想政治理论课	si xiang zheng zhi li lun ke	35
+思想政治理论课教研小组	si xiang zheng zhi li lun ke jiao yan xiao zu	32
+素描	su miao	215
+唐志兴	tang zhi xing	65
+陶行知	tao xing zhi	252
+陶艺设计与制作	tao yi she ji yu zhi zuo	192
+体育教研组	ti yu jiao yan zu	31
+听说读写译	ting shuo du xie yi	91
+通风与空调技术	tong feng yu kong tiao ji shu	147
+土木工程制图	tu mu gong cheng zhi tu	145
+图形创意	tu xing chuang yi	207
+图形图像学基础	tu xing tu xiang xue ji chu	108
+图形图像制作	tu xing tu xiang zhi zuo	235
+团委学生会	tuan wei xue sheng hui	21
+万传德	wan chuan de	75
+王俊昌	wang jun chang	60
+网络安全工程师	wang luo an quan gong cheng shi	227
+网络安全实践	wang luo an quan shi jian	124
+网络操作系统	wang luo cao zuo xi tong	132
+网络工程师	wang luo gong cheng shi	229
+网络管理	wang luo guan li	114
+网络数据库	wang luo shu ju ku	131
+网络通信技术	wang luo tong xin ji shu	127
+王晓平	wang xiao ping	64
+网页设计	wang ye she ji	203
+网页设计师	wang ye she ji shi	228
+网页设计与制作	wang ye she ji yu zhi zuo	111
+汪沂	wang yi	71
+网站建设与安全	wang zhan jian she yu an quan	116
+微机组装和故障分析	wei ji zu zhuang he gu zhang fen xi	118
+五福庄	wu fu zhuang	39
+物业管理员	wu ye guan li yuan	222
+物业设备管理	wu ye she bei guan li	146
+物业设施管理	wu ye she shi guan li	239
+武育秦	wu yu qin	61
+西班牙语国家概况	xi ban ya yu guo jia gai kuang	102
+西班牙语应用文写作	xi ban ya yu ying yong wen xie zuo	94
+西译汉	xi yi han	98
+现代汉语与普通话	xian dai han yu yu pu tong hua	165
+庠园	xiang yuan	43
+信息安全概论	xin xi an quan gai lun	123
+信息安全技术	xin xi an quan ji shu	236
+新校区建设	xin xiao qu jian she	2
+行录设计	xing lu she ji	196
+熊笃	xiong du	62
+徐淑琴	xu shu qin	72
+徐志伦	xu zhi lun	81
+学生科	xue sheng ke	57
+杨兴才	yang xing cai	82
+姚学渊	yao xue yuan	69
+艺术设计系	yi shu she ji xi	250
+迎新工作领导小组	ying xin gong zuo ling dao xiao zu	14
+应用徳语	ying yong de yu	234
+应用法语	ying yong fa yu	231
+应用密码学技术	ying yong mi ma xue ji shu	122
+应用外语系	ying yong wai yu xi	247
+应用文写作	ying yong wen xie zuo	29
+应用西班牙语	ying yong xi ban ya yu	232
+应用英语	ying yong ying yu	233
+英语国家概况	ying yu guo jia gai kuang	105
+英语教研室	ying yu jiao yan shi	28
+英语应用能力等级考试	ying yu ying yong neng li deng ji kao shi	7
+院办	yuan ban	54
+袁明儒	yuan ming ru	84
+院务委员	yuan wu wei yuan	12
+院务委员会	yuan wu wei yuan hui	13
+扎染设计与制作	za ran she ji yu zhi zuo	191
+造价员	zao jia yuan	220
+展示设计	zhan shi she ji	202
+张一璠	zhang yi fan	74
+招生就业办公室	zhao sheng jiu ye ban gong shi	37
+郑声莲	zheng sheng lian	80
+政治学习	zheng zhi xue xi	17
+智园	zhi yuan	44
+中共重庆民生职业技术学院委员会	zhong gong chong qing min sheng zhi ye ji shu xue yuan wei yuan hui	25
+中国风物特产与饮食	zhong guo feng wu te chan yu yin shi	170
+中国共青团重庆民生职业技术学院委员会	zhong guo gong qing tuan chong qing min sheng zhi ye ji shu xue yuan wei yuan hui	22
+中国古代建筑与园林	zhong guo gu dai jian zhu yu yuan lin	158
+中国历史文化与民俗	zhong guo li shi wen hua yu min su	161
+中国书画欣赏	zhong guo shu hua xin shang	157
+中级电工	zhong ji dian gong	221
+竹木雕刻	zhu mu diao ke	187
+抓党建促三风建三高	zhua dang jian cu san feng jian san gao	10
+专升本考试	zhuan sheng ben kao shi	5
+专业英语	zhuan ye ying yu	164
+转制	zhuan zhi	53
+装饰基础	zhuang shi ji chu	210
+装饰色彩写生	zhuang shi se cai xie sheng	209
+字体设计	zi ti she ji	208
+组网技术与网络管理	zu wang ji shu yu wang luo guan li	126

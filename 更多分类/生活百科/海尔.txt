@@ -1,0 +1,66 @@
+# 词库名称: 海尔
+# 词库分类: 家用电器
+# 词库描述: 海尔售后专用
+# 词条样例: 首次来电安装、跳闸、上门、联系、抱怨、空调
+# 解析词数: 59
+# 解析异常: 0
+
+包修期	bao xiu qi	11
+抱怨	bao yuan	52
+备用件	bei yong jian	2
+变频空调	bian pin kong tiao	41
+冰箱异味	bing xiang yi wei	16
+波轮洗衣机	bo lun xi yi ji	45
+不排水	bu pai shui	57
+不制冷	bu zhi leng	24
+成套家电	cheng tao jia dian	28
+地区	di qu	48
+电冰箱	dian bing xiang	46
+电话	dian hua	55
+电热水器	dian re shui qi	26
+多次服务	duo ci fu wu	19
+多次来电	duo ci lai dian	20
+发票	fa piao	35
+服务	fu wu	51
+服务态度	fu wu tai du	18
+工作异常	gong zuo yi chang	15
+滚筒洗衣机	gun tong xi yi ji	44
+国家规定	guo jia gui ding	13
+国美	guo mei	38
+回电时间	hui dian shi jian	33
+机械冰箱	ji xie bing xiang	6
+家用空调	jia yong kong tiao	10
+紧急信息	jin ji xin xi	32
+进水管	jin shui guan	3
+具备安装条件	ju bei an zhuang tiao jian	50
+卡萨帝	ka sa di	8
+开箱不合格	kai xiang bu he ge	22
+空调	kong tiao	43
+冷柜	leng gui	36
+联系	lian xi	53
+内部处理	nei bu chu li	30
+去前联系	qu qian lian xi	39
+燃热水器	ran re shui qi	27
+三包政策	san bao zheng ce	12
+三菱	san ling	4
+上门	shang men	54
+首次来电安装	shou ci lai dian an zhuang	59
+双宽冰箱	shuang kuan bing xiang	5
+苏宁	su ning	37
+太阳能热水器	tai yang neng re shui qi	25
+跳闸	tiao zha	56
+统帅	tong shuai	7
+脱水进水	tuo shui jin shui	1
+无氟变频空调	wu fu bian pin kong tiao	40
+无氟空调	wu fu kong tiao	42
+系统	xi tong	14
+洗衣机	xi yi ji	47
+洗衣机异味	xi yi ji yi wei	17
+遥控器	yao kong qi	9
+要求上门	yao qiu shang men	31
+已到货	yi dao huo	49
+已提示收费	yi ti shi shou fei	29
+预约时间	yu yue shi jian	34
+噪音大	zao yin da	23
+质量事故	zhi liang shi gu	21
+咨询	zi xun	58

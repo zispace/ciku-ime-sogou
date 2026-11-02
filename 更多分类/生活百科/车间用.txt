@@ -1,0 +1,195 @@
+# 词库名称: 车间用
+# 词库分类: 习俗
+# 词库描述: 车间常用人名 产品颜色
+# 词条样例: 张学晨、王仕忠、郜景初、宋元霞、钟伟森、唐宏伟
+# 解析词数: 188
+# 解析异常: 0
+
+蔡翠翠	cai cui cui	149
+曾红梅	ceng hong mei	161
+茶利香	cha li xiang	140
+柴彥红	chai yan hong	40
+陈莲花	chen lian hua	60
+陈龙兵	chen long bing	173
+陈荣	chen rong	112
+陈亚周	chen ya zhou	109
+陈勇	chen yong	73
+陈永琴	chen yong qin	79
+陈玉恒	chen yu heng	113
+仇小丽	chou xiao li	94
+邓华卒	deng hua zu	97
+邓三妹	deng san mei	121
+邓泽飞	deng ze fei	125
+段该会	duan gai hui	164
+段秋玲	duan qiu ling	61
+放假	fang jia	16
+方宗启	fang zong qi	114
+冯连芳	feng lian fang	81
+付秀团	fu xiu tuan	25
+郜景初	gao jing chu	180
+高有生	gao you sheng	165
+龚金凤	gong jin feng	175
+龚金有	gong jin you	115
+顾秀芬	gu xiu fen	159
+顾秀华	gu xiu hua	160
+关丽梅	guan li mei	80
+桂建华	gui jian hua	20
+桂献进	gui xian jin	146
+郭楠楠	guo nan nan	131
+郭延和	guo yan he	187
+郭政芳	guo zheng fang	96
+何昌雪	he chang xue	141
+何成彪	he cheng biao	137
+何英	he ying	29
+后段	hou duan	14
+侯腾飞	hou teng fei	22
+皇何芝	huang he zhi	76
+黄辉	huang hui	92
+黄强	huang qiang	95
+黄术平	huang shu ping	65
+皇信珍	huang xin zhen	120
+季云先	ji yun xian	53
+贾想丽	jia xiang li	163
+姜銮	jiang luan	44
+姜明杰	jiang ming jie	154
+蒋云梅	jiang yun mei	91
+金属红	jin shu hong	1
+柯乃眉	ke nai mei	78
+旷金花	kuang jin hua	117
+雷建高	lei jian gao	34
+李崇安	li chong an	155
+李海林	li hai lin	167
+李俊林	li jun lin	50
+李浪平	li lang ping	103
+李世宏	li shi hong	77
+李旭凤	li xu feng	82
+李亚飞	li ya fei	64
+李义	li yi	130
+李站伟	li zhan wei	123
+梁聪	liang cong	23
+梁慧扬	liang hui yang	26
+梁家伟	liang jia wei	89
+梁增恒	liang zeng heng	148
+梁朝阳	liang zhao yang	188
+刘金英	liu jin ying	145
+刘茂连	liu mao lian	186
+刘涛	liu tao	176
+刘武	liu wu	27
+刘业棠	liu ye tang	118
+刘张群	liu zhang qun	21
+卢青山	lu qing shan	132
+鲁新华	lu xin hua	85
+骆安	luo an	90
+罗丛起	luo cong qi	147
+罗辉玉	luo hui yu	127
+吕海艳	lv hai yan	39
+吕文娟	lv wen juan	98
+马春香	ma chun xiang	68
+马建东	ma jian dong	19
+马世昌	ma shi chang	18
+马文鹏	ma wen peng	100
+马喜红	ma xi hong	150
+马彦平	ma yan ping	110
+毛国良	mao guo liang	66
+莫秀珍	mo xiu zhen	144
+穆涛	mu tao	157
+潘孔南	pan kong nan	49
+潘立建	pan li jian	136
+彭志刚	peng zhi gang	45
+苹果白	ping guo bai	8
+前段	qian duan	15
+覃幼才	qin you cai	54
+请假	qing jia	17
+邱艳丽	qiu yan li	83
+邵连群	shao lian qun	168
+实色橙	shi se cheng	6
+实色粉	shi se fen	11
+实色黄	shi se huang	13
+实色蓝	shi se lan	12
+实色冷灰	shi se leng hui	4
+实色玫红	shi se mei hong	2
+宋义朴	song yi pu	162
+宋元霞	song yuan xia	179
+苏冬梅	su dong mei	36
+孙会	sun hui	42
+谭朝科	tan chao ke	51
+唐朝生	tang chao sheng	169
+唐宏伟	tang hong wei	170
+田帅	tian shuai	74
+透明橙	tou ming cheng	3
+透明蓝	tou ming lan	10
+王帮梅	wang bang mei	63
+王广辉	wang guang hui	143
+王卉宇	wang hui yu	166
+王江风	wang jiang feng	129
+王乐宾	wang le bin	87
+王乐明	wang le ming	99
+汪强强	wang qiang qiang	101
+王秋舜	wang qiu shun	62
+王群花	wang qun hua	47
+王仕忠	wang shi zhong	183
+汪双喜	wang shuang xi	152
+王文亮	wang wen liang	105
+王细棉	wang xi mian	84
+王小培	wang xiao pei	142
+王小霞	wang xiao xia	38
+王早转	wang zao zhuan	102
+王子斌	wang zi bin	28
+韦宝	wei bao	156
+魏春林	wei chun lin	30
+魏纪林	wei ji lin	104
+韦建上	wei jian shang	37
+韦俊思	wei jun si	93
+魏妮妮	wei ni ni	134
+韦威	wei wei	57
+韦振勇	wei zhen yong	128
+吴明明	wu ming ming	33
+吴日红	wu ri hong	116
+吴士才	wu shi cai	70
+吴同杰	wu tong jie	69
+吴宇林	wu yu lin	135
+肖红桃	xiao hong tao	181
+肖益才	xiao yi cai	107
+谢刚宁	xie gang ning	67
+谢家龙	xie jia long	111
+谢胜金	xie sheng jin	31
+新银灰	xin yin hui	5
+徐成	xu cheng	133
+徐军强	xu jun qiang	88
+杨兵	yang bing	126
+杨德富	yang de fu	124
+杨光梅	yang guang mei	52
+杨静	yang jing	43
+杨亮峰	yang liang feng	153
+杨启遗	yang qi yi	46
+杨乾坤	yang qian kun	139
+杨向海	yang xiang hai	108
+杨向宗	yang xiang zong	178
+杨雪梅	yang xue mei	172
+杨营锋	yang ying feng	32
+叶丹	ye dan	55
+易爱军	yi ai jun	56
+易锦玉	yi jin yu	177
+游盼盼	you pan pan	59
+余桂文	yu gui wen	151
+余振松	yu zhen song	58
+袁清兰	yuan qing lan	122
+张德泽	zhang de ze	106
+张登旺	zhang deng wang	75
+张刚丹	zhang gang dan	35
+张金虎	zhang jin hu	48
+张时姣	zhang shi jiao	119
+张双喜	zhang shuang xi	24
+张小兵	zhang xiao bing	41
+张学晨	zhang xue chen	184
+张意	zhang yi	182
+张永萍	zhang yong ping	86
+钟丽娟	zhong li juan	158
+钟伟森	zhong wei sen	171
+钟燕玲	zhong yan ling	71
+周稳良	zhou wen liang	185
+周信	zhou xin	72
+周颖	zhou ying	174
+珠光蓝	zhu guang lan	7
+珠光绿	zhu guang lv	9
+朱勇	zhu yong	138

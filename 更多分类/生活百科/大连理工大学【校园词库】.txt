@@ -1,0 +1,141 @@
+# 词库名称: 大连理工大学【校园词库】
+# 词库分类: 校园词库
+# 词库描述: 官方推荐，2013年全新高校词库。
+# 词条样例: 大工图书馆、骷髅魔导师、森林动物园、环球军事网、创新园大厦
+# 解析词数: 134
+# 解析异常: 0
+
+安盛	an sheng	9
+八角楼	ba jiao lou	33
+班导生	ban dao sheng	21
+棒棰岛	bang chui dao	32
+报国企业行	bao guo qi ye hang	124
+北山	bei shan	13
+北山公寓	bei shan gong yu	70
+滨海路	bin hai lu	51
+冰峪沟	bing yu gou	46
+伯川图书馆	bo chuan tu shu guan	130
+材料馆	cai liao guan	37
+创新园	chuang xin yuan	39
+创新院	chuang xin yuan	20
+创新园大厦	chuang xin yuan da sha	123
+创院	chuang yuan	1
+大服楼	da fu lou	48
+大工	da gong	14
+大工吧	da gong ba	15
+大工教务处	da gong jiao wu chu	121
+大工就业	da gong jiu ye	94
+大工就业网	da gong jiu ye wang	134
+大工酷儿	da gong ku er	108
+大工魔方	da gong mo fang	103
+大工桥	da gong qiao	35
+大工图书馆	da gong tu shu guan	125
+大工学报	da gong xue bao	85
+大黑楼	da hei lou	49
+大黑山	da hei shan	53
+大连地区	da lian di qu	88
+大连理工	da lian li gong	118
+大连晚报	da lian wan bao	63
+大龙哥哥	da long ge ge	112
+大有恬园	da you tian yuan	98
+电信学部	dian xin xue bu	101
+二馆	er guan	3
+二考	er kao	4
+峰岚杯	feng lan bei	43
+副级队长	fu ji dui zhang	73
+付家庄	fu jia zhuang	41
+福佳足球场	fu jia zu qiu chang	120
+甘井子	gan jing zi	54
+甘井子区	gan jing zi qu	117
+钢笔论坛	gang bi lun tan	74
+港工	gang gong	6
+高尔基路	gao er ji lu	57
+高丽园	gao li yuan	25
+高新园区	gao xin yuan qu	115
+工业生态	gong ye sheng tai	62
+挂职手册	gua zhi shou ce	59
+管经	guan jing	10
+管经学部	guan jing xue bu	75
+海边烧烤	hai bian shao kao	105
+和平广场	he ping guang chang	116
+黑楼	hei lou	8
+后勤宾馆	hou qin bin guan	86
+化工综合楼	hua gong zong he lou	122
+化环生	hua huan sheng	42
+华为厅	hua wei ting	26
+环球军事网	huan qiu jun shi wang	131
+级队会	ji dui hui	40
+级队委	ji dui wei	30
+建艺	jian yi	7
+教育书店	jiao yu shu dian	77
+解放广场	jie fang guang chang	99
+锦辉商城	jin hui shang cheng	60
+金钱柜	jin qian gui	31
+金石滩	jin shi tan	52
+金州新区	jin zhou xin qu	79
+可乐山洞	ke le shan dong	69
+骷髅魔导师	ku lou mo dao shi	129
+理工宾馆	li gong bin guan	102
+理工东门	li gong dong men	58
+理论研究会	li lun yan jiu hui	127
+凌工路	ling gong lu	56
+凌水镇	ling shui zhen	34
+令希图书馆	ling xi tu shu guan	126
+龙王塘	long wang tang	44
+绿窗	lv chuang	2
+马兰广场	ma lan guang chang	80
+魔方小镇	mo fang xiao zhen	106
+母校行	mu xiao xing	27
+南宫一路	nan gong yi lu	64
+牛角山	niu jiao shan	38
+攀登杯	pan deng bei	24
+普兰店	pu lan dian	47
+旗帜在线	qi zhi zai xian	66
+千优寝室	qian you qin shi	95
+青泥洼	qing ni wa	45
+青泥洼桥	qing ni wa qiao	109
+人文学部	ren wen xue bu	91
+三级队	san ji dui	18
+三农学社	san nong xue she	84
+森林动物园	sen lin dong wu yuan	133
+山上礼堂	shan shang li tang	110
+社挂	she gua	5
+社区挂职	she qu gua zhi	89
+生命学部	sheng ming xue bu	76
+实践班	shi jian ban	28
+食品物流	shi pin wu liu	68
+四级队	si ji dui	17
+天健网	tian jian wang	19
+铁山西路	tie shan xi lu	114
+通宵给电	tong xiao gei dian	97
+团建活动	tuan jian huo dong	67
+团委在线	tuan wei zai xian	104
+王大论坛	wang da lun tan	83
+网刊	wang kan	12
+网络学刊	wang luo xue kan	61
+惟有中华	wei you zhong hua	107
+文明杯	wen ming bei	22
+西安路	xi an lu	50
+西便门	xi bian men	29
+西部校区	xi bu xiao qu	111
+西山一条街	xi shan yi tiao jie	132
+希望广场	xi wang guang chang	82
+香炉礁	xiang lu jiao	36
+香洲花园	xiang zhou hua yuan	71
+小班讨论	xiao ban tao lun	87
+校园嘉年华	xiao yuan jia nian hua	128
+校园门户	xiao yuan men hu	72
+新新宾馆	xin xin bin guan	90
+新新广场	xin xin guang chang	96
+星海浴场	xing hai yu chang	81
+宣传调研部	xuan chuan diao yan bu	119
+研教楼	yan jiao lou	55
+阳光天堂	yang guang tian tang	78
+一馆	yi guan	11
+友好广场	you hao guang chang	100
+月汇报	yue hui bao	16
+运载学部	yun zai xue bu	92
+在大工	zai da gong	23
+赵记老铺	zhao ji lao pu	65
+制表日期	zhi biao ri qi	93
+中心食堂	zhong xin shi tang	113

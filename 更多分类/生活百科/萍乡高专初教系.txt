@@ -1,0 +1,60 @@
+# 词库名称: 萍乡高专初教系
+# 词库分类: 办公文教
+# 词库描述: 初教系各类名称及班级等等
+# 词条样例: 高等教育、学生分会、新闻部、办公室、宣传部、寝工部
+# 解析词数: 53
+# 解析异常: 0
+
+办公室	ban gong shi	41
+部长	bu zhang	31
+蔡江华	cai jiang hua	12
+曹金萍	cao jin ping	13
+陈明丽	chen ming li	1
+陈伟萍	chen wei ping	17
+初等教育	chu deng jiao yu	53
+初等教育系	chu deng jiao yu xi	47
+初教	chu jiao	27
+初教系	chu jiao xi	48
+定向	ding xiang	22
+副书记	fu shu ji	44
+干事	gan shi	29
+高等教育	gao deng jiao yu	51
+高建宏	gao jian hong	4
+龚跃莲	gong yue lian	8
+贺新光	he xin guang	16
+活动部	huo dong bu	34
+纪保部	ji bao bu	36
+赖榕	lai rong	18
+劳生部	lao sheng bu	37
+刘娟	liu juan	9
+刘太德	liu tai de	6
+刘霞	liu xia	19
+萍乡	ping xiang	52
+萍乡高等专科学校	ping xiang gao deng zhuan ke xue xiao	49
+萍乡高专	ping xiang gao zhuan	50
+寝工部	qin gong bu	38
+邱仁根	qiu ren gen	2
+史小力	shi xiao li	7
+数学	shu xue	25
+体育部	ti yu bu	39
+童明均	tong ming jun	3
+团总支	tuan zong zhi	46
+文娱部	wen yu bu	33
+邬穗萍	wu sui ping	14
+系干	xi gan	30
+小教	xiao jiao	23
+新闻部	xin wen bu	42
+徐海燕	xu hai yan	10
+宣传部	xuan chuan bu	40
+学前	xue qian	28
+学生分会	xue sheng fen hui	45
+学习部	xue xi bu	32
+英语	ying yu	24
+英语和信息技术	ying yu he xin xi ji shu	21
+虞江勇	yu jiang yong	5
+语文	yu wen	26
+张芦菲	zhang lu fei	15
+张娜	zhang na	11
+执委	zhi wei	43
+中专	zhong zhuan	20
+组织部	zu zhi bu	35

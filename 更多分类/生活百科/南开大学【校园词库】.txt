@@ -1,0 +1,96 @@
+# 词库名称: 南开大学【校园词库】
+# 词库分类: 校园词库
+# 词库描述: 官方推荐，2013年全新高校词库。
+# 词条样例: 国乐相声协会、亚洲无码转帖区、南开区卫津路、物流工程硕士、爱心俱乐部
+# 解析词数: 89
+# 解析异常: 0
+
+爱心俱乐部	ai xin ju le bu	76
+艾跃进	ai yue jin	14
+八里台	ba li tai	54
+八宿	ba su	25
+白堤路	bai di lu	52
+百项	bai xiang	34
+百项工程	bai xiang gong cheng	66
+滨江道	bin jiang dao	11
+伯苓	bo ling	23
+伯苓班	bo ling ban	40
+伯苓楼	bo ling lou	49
+财政学系	cai zheng xue xi	58
+大饼鸡蛋	da bing ji dan	68
+地藏论坛	di zang lun tan	65
+东艺	dong yi	28
+二食堂	er shi tang	8
+二主	er zhu	35
+范孙楼	fan sun lou	48
+方楼	fang lou	24
+分子所	fen zi suo	38
+复旦门	fu dan men	36
+公司财务学	gong si cai wu xue	75
+国际经济研究所	guo ji jing ji yan jiu suo	86
+国经所	guo jing suo	46
+国经系	guo jing xi	42
+国乐相声协会	guo yue xiang sheng xie hui	78
+汉语言文化学院	han yu yan wen hua xue yuan	87
+汉院	han yuan	29
+宏达街	hong da jie	50
+化学楼	hua xue lou	3
+化学学院	hua xue xue yuan	6
+环渤海新闻网	huan bo hai xin wen wang	81
+经济学院	jing ji xue yuan	18
+经研所	jing yan suo	41
+九宿	jiu su	20
+科贸大厦	ke mao da sha	69
+口琴协会	kou qin xie hui	60
+类课	lei ke	31
+历史学院	li shi xue yuan	17
+马基	ma ji	7
+马列学院	ma lie xue yuan	62
+马蹄湖	ma ti hu	43
+蒙民伟楼	meng min wei lou	64
+南大	nan da	12
+南开	nan kai	13
+南开大	nan kai da	45
+南开大学	nan kai da xue	72
+南开大学商学院	nan kai da xue shang xue yuan	89
+南开大学图书馆	nan kai da xue tu shu guan	88
+南开大学文学院	nan kai da xue wen xue yuan	84
+南开青年报社	nan kai qing nian bao she	80
+南开区卫津路	nan kai qu wei jin lu	82
+南开人	nan kai ren	44
+南开之光	nan kai zhi guang	59
+青志协	qing zhi xie	2
+儒西	ru xi	33
+儒苑	ru yuan	27
+三食	san shi	32
+商学院	shang xue yuan	19
+商院	shang yuan	10
+省身楼	sheng shen lou	37
+生物站	sheng wu zhan	39
+十宿	shi su	26
+数院	shu yuan	5
+双修	shuang xiu	9
+泰达图书馆	tai da tu shu guan	74
+泰达学院	tai da xue yuan	70
+泰丰公园	tai feng gong yuan	63
+天津分行	tian jin fen hang	67
+天津图书馆	tian jin tu shu guan	77
+团校	tuan xiao	1
+卫津路	wei jin lu	55
+物流工程硕士	wu liu gong cheng shuo shi	79
+五四论文	wu si lun wen	57
+五宿	wu su	21
+西南村	xi nan cun	53
+西区公寓	xi qu gong yu	71
+校长杯	xiao zhang bei	16
+新疆阿勒泰地区	xin jiang a le tai di qu	83
+亚洲无码转帖区	ya zhou wu ma zhuan tie qu	85
+艳阳路	yan yang lu	47
+药学院	yao xue yuan	4
+谊园	yi yuan	22
+迎水道	ying shui dao	51
+迎水道校区	ying shui dao xiao qu	73
+鱼酷	yu ku	15
+浴园	yu yuan	30
+运河文化	yun he wen hua	56
+政府学院	zheng fu xue yuan	61

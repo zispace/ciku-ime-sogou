@@ -1,0 +1,117 @@
+# 词库名称: 同济大学【校园词库】
+# 词库分类: 校园词库
+# 词库描述: 官方推荐，2013年全新高校词库。
+# 词条样例: 同济大学化学系、中德工程学院、曹安公路、嘉定校区、中信泰富、公告点评
+# 解析词数: 110
+# 解析异常: 0
+
+安亭	an ting	10
+安亭北	an ting bei	21
+安亭镇	an ting zhen	28
+北安跨	bei an kua	46
+北安线	bei an xian	45
+曹安	cao an	9
+曹安公路	cao an gong lu	97
+曹安路	cao an lu	50
+曹杨路	cao yang lu	56
+昌吉东路	chang ji dong lu	83
+场中路	chang zhong lu	55
+赤峰路	chi feng lu	60
+打虎山路	da hu shan lu	74
+德研所	de yan suo	19
+第五街	di wu jie	35
+电信楼	dian xin lou	42
+东方律师网	dong fang lv shi wang	100
+短驳车	duan bo che	47
+汾阳路	fen yang lu	32
+复大	fu da	7
+复大医院	fu da yi yuan	89
+干训楼	gan xun lou	31
+高科西路	gao ke xi lu	81
+公告点评	gong gao dian ping	93
+国康路	guo kang lu	33
+虹中路	hong zhong lu	40
+沪北	hu bei	5
+沪西	hu xi	4
+沪西校区	hu xi xiao qu	77
+沪宜公路	hu yi gong lu	68
+黄渡	huang du	8
+济学上海	ji xue shang hai	67
+嘉定	jia ding	11
+嘉定区	jia ding qu	61
+嘉定外卖	jia ding wai mai	84
+嘉定校区	jia ding xiao qu	96
+嘉定新城	jia ding xin cheng	73
+嘉定一中	jia ding yi zhong	72
+嘉定之星	jia ding zhi xing	71
+加氢站	jia qing zhan	13
+嘉松北路	jia song bei lu	80
+嘉松线	jia song xian	26
+江苏大厦	jiang su da sha	63
+江杨南路	jiang yang nan lu	87
+交通所	jiao tong suo	25
+结构所	jie gou suo	34
+经纬楼	jing wei lou	37
+联合广场	lian he guang chang	78
+临汾路	lin fen lu	24
+临虹路	lin hong lu	44
+密云路	mi yun lu	57
+攀岩馆	pan yan guan	22
+汽车学院	qi che xue yuan	1
+桥梁馆	qiao liang guan	30
+秦教授	qin jiao shou	41
+乳山路	ru shan lu	23
+瑞安楼	rui an lou	51
+三好坞	san hao wu	39
+上海办	shang hai ban	53
+上海校园	shang hai xiao yuan	64
+神光分析	shen guang fen xi	94
+生态楼	sheng tai lou	29
+四平路	si ping lu	62
+四平路校区	si ping lu xiao qu	102
+铁岭路	tie ling lu	52
+听雨楼	ting yu lou	12
+同济	tong ji	2
+同济大厦	tong ji da sha	69
+同济大学	tong ji da xue	98
+同济大学化学系	tong ji da xue hua xue xi	108
+同济大学图书馆	tong ji da xue tu shu guan	110
+同济大学选课网	tong ji da xue xuan ke wang	109
+同济嘉定	tong ji jia ding	85
+同济科技园	tong ji ke ji yuan	99
+同济青年	tong ji qing nian	79
+同济图书馆	tong ji tu shu guan	103
+同济新村	tong ji xin cun	91
+同济选课	tong ji xuan ke	92
+同济选课网	tong ji xuan ke wang	101
+同济院	tong ji yuan	54
+土木大楼	tu mu da lou	86
+文远楼	wen yuan lou	15
+西北四	xi bei si	20
+西北五楼	xi bei wu lou	66
+西北一楼	xi bei yi lou	75
+西南八	xi nan ba	38
+西南八楼	xi nan ba lou	65
+西南二	xi nan er	18
+西南九	xi nan jiu	27
+西南一楼	xi nan yi lou	76
+信息技术管理部	xin xi ji shu guan li bu	107
+行政南楼	xing zheng nan lou	82
+选课网	xuan ke wang	58
+岩土楼	yan tu lou	43
+杨宏梅	yang hong mei	49
+业务管理部门	ye wu guan li bu men	106
+一卡通	yi ka tong	3
+预备部	yu bei bu	17
+云通楼	yun tong lou	36
+彰武	zhang wu	6
+彰武路	zhang wu lu	59
+真南路	zhen nan lu	48
+中德工程学院	zhong de gong cheng xue yuan	105
+中德学院	zhong de xue yuan	90
+中环百联	zhong huan bai lian	70
+中信泰富	zhong xin tai fu	95
+中信泰富广场	zhong xin tai fu guang chang	104
+中意班	zhong yi ban	14
+中意学院	zhong yi xue yuan	88
+总裁室	zong cai shi	16

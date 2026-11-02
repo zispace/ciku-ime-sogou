@@ -1,0 +1,268 @@
+# 词库名称: K线形态名称大全
+# 词库分类: 金融投资类
+# 词库描述: 自编。欢迎使用和补充
+# 词条样例: 单根K线名称、大阳线、中阴线、光头光脚阴线、长阳线
+# 解析词数: 261
+# 解析异常: 0
+
+八连阳	ba lian yang	164
+八连阴	ba lian yin	163
+并列阳线	bing lie yang xian	210
+并列阴线	bing lie yin xian	209
+不回补缺口	bu hui bu que kou	105
+测量缺口	ce liang que kou	114
+长上影阳线	chang shang ying yang xian	222
+长上影阴线	chang shang ying yin xian	221
+长十字星	chang shi zi xing	242
+长腿十字线	chang tui shi zi xian	229
+长下影阳线	chang xia ying yang xian	220
+长下影阴线	chang xia ying yin xian	219
+长阳线	chang yang xian	247
+长阴线	chang yin xian	246
+持续缺口	chi xu que kou	115
+穿头破脚线	chuan tou po jiao xian	225
+窗口形态	chuang kou xing tai	193
+锤头线	chui tou xian	236
+刺透形态	ci tou xing tai	202
+大阳线	da yang xian	259
+大阴线	da yin xian	258
+淡友反攻	dan you fan gong	213
+倒锤头线	dao chui tou xian	235
+岛形反转	dao xing fan zhuan	154
+岛形反转雏形	dao xing fan zhuan chu xing	192
+岛形缺口	dao xing que kou	110
+底部岛形反转	di bu dao xing fan zhuan	42
+底部反转	di bu fan zhuan	44
+底部放量阳线	di bu fang liang yang xian	40
+底部放量阴线	di bu fang liang yin xian	38
+底部吞没	di bu tun mo	46
+底部孕线	di bu yun xian	48
+地天板	di tian ban	23
+低位锤头线	di wei chui tou xian	52
+低位流星线	di wei liu xing xian	50
+低位十字星	di wei shi zi xing	54
+跌穿均线	die chuan jun xian	101
+跌破均线	die po jun xian	103
+顶部岛形反转	ding bu dao xing fan zhuan	43
+顶部反转	ding bu fan zhuan	45
+顶部放量阳线	ding bu fang liang yang xian	41
+顶部放量阴线	ding bu fang liang yin xian	39
+顶部吞没	ding bu tun mo	47
+顶部孕线	ding bu yun xian	49
+短十字星	duan shi zi xing	241
+断头铡刀	duan tou zha dao	68
+短阳线	duan yang xian	245
+短阴线	duan yin xian	244
+对称三角形	dui chen san jiao xing	121
+多重底	duo chong di	142
+多重顶	duo chong ding	141
+多方炮	duo fang pao	160
+多头排列启动	duo tou pai lie qi dong	58
+二板定龙头	er ban ding long tou	16
+反包板	fan bao ban	21
+纺锤线	fang chui xian	232
+放量长阳	fang liang chang yang	5
+放量长阴	fang liang chang yin	4
+放量突破	fang liang tu po	7
+放量下跌	fang liang xia die	1
+复合头肩底	fu he tou jian di	148
+复合头肩顶	fu he tou jian ding	147
+高位锤头线	gao wei chui tou xian	53
+高位流星线	gao wei liu xing xian	51
+高位十字星	gao wei shi zi xing	55
+光脚阳线	guang jiao yang xian	251
+光脚阴线	guang jiao yin xian	250
+光头光脚阳线	guang tou guang jiao yang xian	249
+光头光脚阴线	guang tou guang jiao yin xian	248
+光头阳线	guang tou yang xian	253
+光头阴线	guang tou yin xian	252
+好友反攻	hao you fan gong	214
+黑三鸦	hei san ya	190
+黑云压城	hei yun ya cheng	33
+红三兵	hong san bing	191
+烘云托月	hong yun tuo yue	67
+黄昏之星	huang hun zhi xing	183
+黄金交叉	huang jin jiao cha	90
+回补缺口	hui bu que kou	106
+回踩均线	hui cai jun xian	102
+回马枪	hui ma qiang	28
+假跌破	jia die po	8
+假突破	jia tu po	9
+尖底	jian di	140
+尖顶	jian ding	139
+蛟龙出海	jiao long chu hai	69
+竭尽跳空	jie jin tiao kong	108
+金山谷	jin shan gu	87
+九阳神功	jiu yang shen gong	162
+九阴真经	jiu yin zhen jing	161
+矩形整理	ju xing zheng li	132
+均线背离	jun xian bei li	71
+均线缠绕	jun xian chan rao	79
+均线多头发散	jun xian duo tou fa san	81
+均线多头排列	jun xian duo tou pai lie	94
+均线发散	jun xian fa san	95
+均线共振	jun xian gong zhen	97
+均线乖离	jun xian guai li	73
+均线拐头	jun xian guai tou	84
+均线回抽	jun xian hui chou	74
+均线金叉	jun xian jin cha	92
+均线空头发散	jun xian kong tou fa san	80
+均线空头排列	jun xian kong tou pai lie	93
+均线粘合	jun xian nian he	96
+均线粘合向上发散	jun xian nian he xiang shang fa san	66
+均线粘合向下发散	jun xian nian he xiang xia fa san	65
+均线扭转	jun xian niu zhuan	85
+均线翘头	jun xian qiao tou	83
+均线死叉	jun xian si cha	91
+均线突破	jun xian tu po	75
+均线托举	jun xian tuo ju	78
+均线吻别	jun xian wen bie	70
+均线修复	jun xian xiu fu	72
+均线压制	jun xian ya zhi	99
+均线支撑	jun xian zhi cheng	98
+均线助跌	jun xian zhu die	76
+均线助涨	jun xian zhu zhang	77
+均线走平	jun xian zou ping	82
+看跌吞没	kan die tun mo	203
+看涨吞没	kan zhang tun mo	204
+空方炮	kong fang pao	159
+空头排列启动	kong tou pai lie qi dong	57
+空中加油	kong zhong jia you	32
+扩散三角形	kuo san san jiao xing	120
+喇叭口底	la ba kou di	136
+喇叭口顶	la ba kou ding	135
+老鸭头	lao ya tou	31
+连续跳空三阳	lian xu tiao kong san yang	156
+连续跳空三阴	lian xu tiao kong san yin	155
+流星线	liu xing xian	234
+龙回头	long hui tou	29
+龙回头战法	long hui tou zhan fa	15
+龙头形态	long tou xing tai	11
+墓碑十字线	mu bei shi zi xian	231
+母子线	mu zi xian	197
+镊子底	nie zi di	199
+镊子顶	nie zi ding	200
+骗线	pian xian	10
+平头底	ping tou di	211
+平头顶	ping tou ding	212
+普通缺口	pu tong que kou	117
+旗形整理	qi xing zheng li	130
+强转弱	qiang zhuan ruo	19
+蜻蜓十字线	qing ting shi zi xian	230
+弱转强	ruo zhuan qiang	20
+三白兵	san bai bing	188
+三重底	san chong di	144
+三重顶	san chong ding	143
+三川底	san chuan di	178
+三角形整理	san jiao xing zheng li	124
+三颗星	san ke xing	167
+三空阳线	san kong yang xian	175
+三空阴线	san kong yin xian	176
+三连阳	san lian yang	186
+三连阴	san lian yin	185
+三内部上涨	san nei bu shang zhang	172
+三内部下跌	san nei bu xia die	171
+三山顶	san shan ding	177
+三胎鸦	san tai ya	174
+三外部上涨	san wai bu shang zhang	170
+三外部下跌	san wai bu xia die	169
+三线打击	san xian da ji	168
+三星形态	san xing xing tai	173
+三阳开泰	san yang kai tai	187
+三只乌鸦	san zhi wu ya	189
+上吊线	shang diao xian	233
+上升旗形	shang sheng qi xing	129
+上升三法	shang sheng san fa	180
+上升三角形	shang sheng san jiao xing	123
+上升楔形	shang sheng xie xing	126
+上下影阳线	shang xia ying yang xian	218
+上下影阴线	shang xia ying yin xian	217
+上涨抵抗形	shang zhang di kang xing	158
+身怀六甲	shen huai liu jia	198
+市场俗称与别名	shi chang su cheng yu bie ming	37
+实体阳线	shi ti yang xian	224
+实体阴线	shi ti yin xian	223
+十字黄昏星	shi zi huang hun xing	181
+十字星	shi zi xing	243
+十字早晨星	shi zi zao chen xing	182
+首板战法	shou ban zhan fa	17
+收敛三角形	shou lian san jiao xing	119
+首阴战法	shou yin zhan fa	18
+曙光初现	shu guang chu xian	216
+衰竭缺口	shuai jie que kou	113
+双底	shuang di	146
+双顶	shuang ding	145
+双响炮	shuang xiang pao	27
+死亡谷	si wang gu	86
+死亡交叉	si wang jiao cha	89
+缩量回调	suo liang hui tiao	6
+缩量上涨	suo liang shang zhang	2
+缩量十字星	suo liang shi zi xing	3
+塔形底	ta xing di	138
+塔形顶	ta xing ding	137
+逃逸缺口	tao yi que kou	107
+天地板	tian di ban	22
+跳空缺口名称	tiao kong que kou ming cheng	118
+跳空上涨	tiao kong shang zhang	208
+跳空下跌	tiao kong xia die	207
+头肩底	tou jian di	150
+头肩顶	tou jian ding	149
+突破均线	tu po jun xian	100
+突破缺口	tu po que kou	116
+突破跳空	tu po tiao kong	109
+陀螺线	tuo luo xian	228
+五连阳	wu lian yang	166
+五连阴	wu lian yin	165
+乌云盖顶	wu yun gai ding	215
+乌云压顶	wu yun ya ding	201
+下跌抵抗形	xia die di kang xing	157
+下降旗形	xia jiang qi xing	128
+下降三法	xia jiang san fa	179
+下降三角形	xia jiang san jiao xing	122
+下降楔形	xia jiang xie xing	125
+仙人指路	xian ren zhi lu	36
+线位置形态名称	xian wei zhi xing tai ming cheng	56
+向上缺口	xiang shang que kou	112
+向上跳空	xiang shang tiao kong	195
+箱体整理	xiang ti zheng li	131
+向下缺口	xiang xia que kou	111
+向下跳空	xiang xia tiao kong	194
+小阳线	xiao yang xian	255
+小阴线	xiao yin xian	254
+楔形整理	xie xing zheng li	127
+形反转	xing fan zhuan	151
+旭日初升	xu ri chu sheng	34
+旭日东升	xu ri dong sheng	35
+鸭头形态	ya tou xing tai	30
+阳包阴	yang bao yin	206
+阳线	yang xian	261
+妖股形态	yao gu xing tai	12
+一阳穿多线	yi yang chuan duo xian	62
+一阳穿三线	yi yang chuan san xian	64
+一阳穿四线	yi yang chuan si xian	63
+一阴破多线	yi yin po duo xian	59
+一阴破三线	yi yin po san xian	61
+一阴破四线	yi yin po si xian	60
+一字跌停	yi zi die ting	237
+一字线	yi zi xian	239
+一字涨停	yi zi zhang ting	238
+阴包阳	yin bao yang	205
+银山谷	yin shan gu	88
+阴线	yin xian	260
+圆弧底	yuan hu di	153
+圆弧顶	yuan hu ding	152
+孕十字线	yun shi zi xian	226
+孕线	yun xian	227
+孕育线	yun yu xian	196
+早晨之星	zao chen zhi xing	184
+站上均线	zhan shang jun xian	104
+涨停复制	zhang ting fu zhi	25
+涨停回马枪	zhang ting hui ma qiang	24
+涨停双响炮	zhang ting shuang xiang pao	26
+中阳线	zhong yang xian	257
+中阴线	zhong yin xian	256
+字上涨	zi shang zhang	14
+字下跌	zi xia die	13
+字线	zi xian	240
+钻石底	zuan shi di	134
+钻石顶	zuan shi ding	133

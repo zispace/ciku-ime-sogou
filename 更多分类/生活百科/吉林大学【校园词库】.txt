@@ -1,0 +1,170 @@
+# 词库名称: 吉林大学【校园词库】
+# 词库分类: 校园词库
+# 词库描述: 官方推荐，2013年全新高校词库。
+# 词条样例: 竹四、竹三、竹六、竹二、珠海学院、幽草
+# 解析词数: 163
+# 解析异常: 0
+
+爱草堂	ai cao tang	1
+白求恩医学院	bai qiu en yi xue yuan	2
+百团纳新	bai tuan na xin	4
+白院	bai yuan	3
+长影	chang ying	5
+重庆路	chong qing lu	152
+春园	chun yuan	7
+萃文	cui wen	8
+萃文楼	cui wen lou	9
+党校办公室	dang xiao ban gong shi	10
+地球科学学院	di qiu ke xue xue yuan	11
+第四饭堂	di si fan tang	15
+地探	di tan	12
+地探学院	di tan xue yuan	13
+地质宫	di zhi gong	14
+电子科学与工程学院	dian zi ke xue yu gong cheng xue yuan	16
+电子学院	dian zi xue yuan	17
+东荣	dong rong	18
+二学历	er xue li	19
+鸽子楼	ge zi lou	20
+工农广场	gong nong guang chang	21
+桂六	gui liu	22
+桂七	gui qi	23
+桂三	gui san	24
+桂四	gui si	25
+桂五	gui wu	26
+桂一	gui yi	27
+和平校区	he ping xiao qu	28
+红旗街	hong qi jie	29
+化药	hua yao	30
+环境与资源学院	huan jing yu zi yuan xue yuan	31
+惠雅	hui ya	32
+基本奖学金	ji ben jiang xue jin	35
+基础园区	ji chu yuan qu	36
+吉大	ji da	37
+吉大法学院	ji da fa xue yuan	38
+吉大就业网	ji da jiu ye wang	39
+吉大学报	ji da xue bao	40
+吉大燕子	ji da yan zi	41
+吉大一院	ji da yi yuan	42
+机电男	ji dian nan	33
+吉林大学	ji lin da xue	43
+吉林大学法学院	ji lin da xue fa xue yuan	44
+吉林大学管理学院	ji lin da xue guan li xue yuan	45
+吉林大学化学学院	ji lin da xue hua xue xue yuan	46
+吉林大学经济学院	ji lin da xue jing ji xue yuan	47
+吉林大学商学院	ji lin da xue shang xue yuan	48
+吉林大学数学学院	ji lin da xue shu xue xue yuan	49
+吉林大学体育学院	ji lin da xue ti yu xue yuan	50
+吉林大学网络中心	ji lin da xue wang luo zhong xin	51
+吉林大学物理学院	ji lin da xue wu li xue yuan	52
+吉林大学行政学院	ji lin da xue xing zheng xue yuan	53
+吉林大学学报	ji lin da xue xue bao	54
+吉林大学研究生院	ji lin da xue yan jiu sheng yuan	55
+机械科学与工程学院	ji xie ke xue yu gong cheng xue yuan	34
+吉珠	ji zhu	56
+建设工程学院	jian she gong cheng xue yuan	57
+建设街	jian she jie	58
+交通楼	jiao tong lou	59
+经信	jing xin	60
+经信报告厅	jing xin bao gao ting	61
+菁园	jing yuan	62
+净月潭	jing yue tan	63
+卡伦湖	ka lun hu	64
+快团网	kuai tuan wang	65
+匡亚明	kuang ya ming	66
+匡亚明楼	kuang ya ming lou	67
+理化楼	li hua lou	70
+李四光	li si guang	68
+李四光楼	li si guang lou	69
+麦氏楼	mai shi lou	71
+梅六	mei liu	72
+梅三	mei san	73
+梅四	mei si	74
+梅五	mei wu	75
+梅一	mei yi	76
+南湖大路	nan hu da lu	77
+南湖广场	nan hu guang chang	78
+南岭	nan ling	79
+南岭校区	nan ling xiao qu	80
+南六	nan liu	81
+南五	nan wu	82
+南苑二公寓	nan yuan er gong yu	83
+南苑二舍	nan yuan er she	84
+南苑六舍	nan yuan liu she	85
+南苑三公寓	nan yuan san gong yu	86
+南苑三舍	nan yuan san she	87
+南苑四舍	nan yuan si she	88
+南苑五舍	nan yuan wu she	89
+南苑一舍	nan yuan yi she	90
+汽车工程学院	qi che gong cheng xue yuan	91
+汽研	qi yan	92
+前进大街	qian jin da jie	93
+前进广场	qian jin guang chang	94
+前卫北区	qian wei bei qu	95
+前卫南区	qian wei nan qu	96
+前卫南校	qian wei nan xiao	97
+前卫校区	qian wei xiao qu	98
+人民大街	ren min da jie	99
+榕九	rong jiu	100
+榕六	rong liu	101
+榕十	rong shi	102
+榕五	rong wu	103
+榕一	rong yi	104
+三公寓	san gong yu	105
+三灶	san zao	106
+盛客	sheng ke	107
+十二公寓	shi er gong yu	108
+十公寓	shi gong yu	109
+十阶	shi jie	110
+十一公寓	shi yi gong yu	111
+水工楼	shui gong lou	112
+唐敖庆	tang ao qing	113
+唐敖庆楼	tang ao qing lou	114
+同为社	tong wei she	116
+通信工程学院	tong xin gong cheng xue yuan	115
+文化广场	wen hua guang chang	117
+文四	wen si	118
+文苑三舍	wen yuan san she	119
+文苑四舍	wen yuan si she	120
+文苑一舍	wen yuan yi she	121
+物流系	wu liu xi	123
+五月花广场	wu yue hua guang chang	122
+西朝阳路	xi chao yang lu	124
+西民主大街	xi min zhu da jie	156
+先锋论坛	xian feng lun tan	125
+小泉居	xiao quan ju	126
+新北方	xin bei fang	128
+新饭堂	xin fan tang	129
+新疆街	xin jiang jie	130
+新民	xin min	131
+新民大街	xin min da jie	132
+新民广场	xin min guang chang	133
+新民校区	xin min xiao qu	134
+莘子园	xin zi yuan	127
+行政系	xing zheng xi	135
+修正路	xiu zheng lu	136
+许瀚	xu han	138
+徐思佳	xu si jia	137
+学子卡	xue zi ka	139
+亚泰大街	ya tai da jie	140
+阳光志愿者协会	yang guang zhi yuan zhe xie hui	141
+易达	yi da	144
+仪电	yi dian	142
+逸夫教学楼	yi fu jiao xue lou	145
+倚澜观邸	yi lan guan di	143
+幽草	you cao	146
+油页岩	you ye yan	147
+友谊会馆	you yi hui guan	148
+院优秀学生	yuan you xiu xue sheng	149
+展涛	zhan tao	150
+朝阳校区	zhao yang xiao qu	6
+哲学社会学院	zhe xue she hui xue yuan	151
+竹八	zhu ba	154
+竹二	zhu er	155
+珠海学院	zhu hai xue yuan	153
+竹六	zhu liu	157
+竹七	zhu qi	158
+竹三	zhu san	159
+竹四	zhu si	160
+竹一	zhu yi	161
+卓信	zhuo xin	162
+坐场	zuo chang	163

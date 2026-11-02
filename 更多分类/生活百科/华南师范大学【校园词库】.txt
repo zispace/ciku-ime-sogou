@@ -1,0 +1,101 @@
+# 词库名称: 华南师范大学【校园词库】
+# 词库分类: 校园词库
+# 词库描述: 官方推荐，2013年全新高校词库。
+# 词条样例: 学南、语言生、中山大道、政行、转校门
+# 解析词数: 94
+# 解析异常: 0
+
+北征	bei zheng	2
+财特	cai te	3
+大学生之家	da xue sheng zhi jia	4
+党务中心	dang wu zhong xin	5
+东阶梯	dong jie ti	6
+东十	dong shi	7
+干培	gan pei	8
+告别杯	gao bie bei	9
+公关实践部	gong guan shi jian bu	11
+工疗站	gong liao zhan	10
+公实	gong shi	12
+公实部	gong shi bu	13
+管二	guan er	14
+管三	guan san	15
+管四	guan si	16
+管五	guan wu	17
+管一	guan yi	18
+光电节	guang dian jie	19
+翰园	han yuan	20
+化环	hua huan	37
+华南师大	hua nan shi da	21
+华南师大报	hua nan shi da bao	22
+华南师范	hua nan shi fan	23
+华南师范大学	hua nan shi fan da xue	24
+华师	hua shi	25
+华师百科	hua shi bai ke	26
+华师本部	hua shi ben bu	27
+华师大学城	hua shi da xue cheng	28
+华师后院	hua shi hou yuan	29
+华师教务处	hua shi jiao wu chu	30
+华师南海	hua shi nan hai	31
+华师树洞	hua shi shu dong	32
+华师头条	hua shi tou tiao	33
+华师西门	hua shi xi men	34
+华师在线	hua shi zai xian	35
+华师增院	hua shi zeng yuan	36
+欢送杯	huan song bei	38
+级会	ji hui	39
+计机	ji ji	40
+兼班	jian ban	41
+教科办	jiao ke ban	42
+教信	jiao xin	43
+教学处	jiao xue chu	44
+开放学院	kai fang xue yuan	45
+康大	kang da	46
+美食坊	mei shi fang	47
+模拟课堂	mo ni ke tang	48
+南海校区	nan hai xiao qu	49
+南海学院	nan hai xue yuan	50
+楠园	nan yuan	51
+启航杯	qi hang bei	52
+勤管	qin guan	53
+三操汇演	san cao hui yan	54
+扫舞盲	sao wu mang	55
+石牌	shi pai	60
+石牌东	shi pai dong	61
+石牌校区	shi pai xiao qu	62
+狮山	shi shan	56
+狮山大学城	shi shan da xue cheng	57
+狮山镇	shi shan zhen	58
+十校联谊社区	shi xiao lian yi she qu	59
+手球馆	shou qiu guan	63
+数科	shu ke	64
+宿保部	su bao bu	65
+宿文节	su wen jie	66
+陶园	tao yuan	67
+体科	ti ke	68
+网编部	wang bian bu	69
+西区田径场	xi qu tian jing chang	70
+西三	xi san	71
+西五路	xi wu lu	72
+新陶园	xin tao yuan	73
+信协	xin xie	74
+宣策	xuan ce	75
+宣策部	xuan ce bu	76
+学北	xue bei	77
+学南	xue nan	78
+学南四栋	xue nan si dong	79
+学年评优	xue nian ping you	80
+阳光体育节	yang guang ti yu jie	81
+雍园	yong yuan	82
+语言生	yu yan sheng	83
+圆形广场	yuan xing guang chang	84
+粤教版	yue jiao ban	85
+增城学院	zeng cheng xue yuan	86
+增院	zeng yuan	87
+镇龙	zhen long	88
+政行	zheng xing	89
+政行学院	zheng xing xue yuan	90
+中山大道	zhong shan da dao	91
+中山大道西	zhong shan da dao xi	92
+主席团	zhu xi tuan	1
+转校门	zhuan xiao men	93
+综合班	zong he ban	94

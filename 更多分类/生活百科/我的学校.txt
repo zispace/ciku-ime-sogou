@@ -1,0 +1,257 @@
+# 词库名称: 我的学校
+# 词库分类: 教育类
+# 词库描述: 学生名单
+# 词条样例: 胡稳锋、刘旭、王银、王帅
+# 解析词数: 250
+# 解析异常: 0
+
+艾时武	ai shi wu	73
+艾云	ai yun	208
+包艳萍	bao yan ping	220
+毕蕾	bi lei	160
+蔡高峰	cai gao feng	28
+蔡晶	cai jing	157
+曹德林	cao de lin	27
+曹可心	cao ke xin	190
+曹莎	cao sha	156
+曹雪凇	cao xue song	159
+曹杨玉	cao yang yu	56
+曾凡雄	ceng fan xiong	91
+曾锋林	ceng feng lin	227
+陈芳	chen fang	166
+陈方圆	chen fang yuan	250
+陈静茹	chen jing ru	219
+陈松林	chen song lin	112
+陈志高	chen zhi gao	84
+陈尊	chen zun	34
+成纷芬	cheng fen fen	165
+程虹	cheng hong	218
+程鹏	cheng peng	202
+成善银	cheng shan yin	33
+程胜华	cheng sheng hua	83
+崔家松	cui jia song	62
+崔祥云	cui xiang yun	196
+但锟	dan kun	195
+但平请	dan ping qing	61
+邓士兴	deng shi xing	50
+邓婉蓉	deng wan rong	184
+邓先锋	deng xian feng	244
+邓永新	deng yong xin	106
+丁金元	ding jin yuan	25
+丁明鑫	ding ming xin	155
+丁琴	ding qin	154
+丁然	ding ran	238
+丁文才	ding wen cai	26
+董平萍	dong ping ping	172
+董贤兵	dong xian bing	39
+冬学友	dong xue you	101
+段建国	duan jian guo	68
+樊婷雅	fan ting ya	226
+樊孝容	fan xiao rong	90
+方芳	fang fang	178
+方艳华	fang yan hua	103
+付超迪	fu chao di	237
+高观福	gao guan fu	105
+高乃信	gao nai xin	243
+龚秀敏	gong xiu min	17
+关浩	guan hao	123
+郭道国	guo dao guo	96
+郭进场	guo jin chang	38
+郭利娅	guo li ya	171
+郭小虎	guo xiao hu	232
+韩莉	han li	170
+韩明喜	han ming xi	37
+何伟	he wei	122
+胡道君	hu dao jun	121
+胡品权	hu pin quan	36
+胡珊	hu shan	120
+胡水荣	hu shui rong	111
+胡稳锋	hu wen feng	249
+胡志丹	hu zhi dan	169
+黄成龙	huang cheng long	189
+黄发忠	huang fa zhong	89
+黄会发	huang hui fa	24
+黄建	huang jian	225
+黄雷	huang lei	153
+黄奇军	huang qi jun	55
+黄清香	huang qing xiang	67
+黄勇峰	huang yong feng	201
+惠材修	hui cai xiu	88
+惠晓虹	hui xiao hong	224
+家长姓名	jia zhang xing ming	113
+蒋苏瑶	jiang su yao	152
+蒋孝本	jiang xiao ben	23
+金建国	jin jian guo	72
+金玲	jin ling	207
+雷兵兵	lei bing bing	236
+雷顺义	lei shun yi	110
+雷应齐	lei ying qi	99
+雷勇	lei yong	248
+李芳	li fang	183
+李桂荣	li gui rong	85
+李佳瓴	li jia ling	182
+李建芳	li jian fang	151
+李坤江	li kun jiang	87
+李兰	li lan	119
+李丽	li li	223
+李培	li pei	206
+李倩雅	li qian ya	177
+李清	li qing	222
+李瑞蓉	li rui rong	158
+李少华	li shao hua	49
+李少军	li shao jun	48
+李涛	li tao	242
+李向军	li xiang jun	95
+李孝祖	li xiao zu	43
+李洋	li yang	231
+李永	li yong	22
+廖刀成	liao dao cheng	60
+廖国勇	liao guo yong	194
+刘长文	liu chang wen	109
+刘佳丽	liu jia li	70
+刘静	liu jing	205
+刘晶	liu jing	118
+刘旭	liu xu	247
+陆宏桥	lu hong qiao	150
+卢晶晶	lu jing jing	164
+卢祥春	lu xiang chun	32
+陆晓华	lu xiao hua	21
+罗聪	luo cong	200
+罗会华	luo hui hua	66
+罗时明	luo shi ming	69
+罗珍珍	luo zhen zhen	204
+马丹	ma dan	176
+马增银	ma zeng yin	42
+梅方芳	mei fang fang	117
+明建雨	ming jian yu	214
+聂慧婷	nie hui ting	149
+聂运年	nie yun nian	20
+宁莹	ning ying	148
+宁子和	ning zi he	19
+欧阳芳	ou yang fang	163
+欧阳应兵	ou yang ying bing	31
+彭姣	peng jiao	147
+彭先源	peng xian yuan	18
+平述高	ping shu gao	235
+平作义	ping zuo yi	98
+齐安新	qi an xin	234
+秦乐	qin le	146
+荣光凯	rong guang kai	47
+荣红俊	rong hong jun	181
+沈芬芳	shen fen fang	145
+石金龙	shi jin long	16
+石震	shi zhen	144
+司展	si zhan	241
+孙建国	sun jian guo	78
+孙琦	sun qi	213
+覃素勤	tan su qin	15
+覃婷	tan ting	143
+田爱会	tian ai hui	217
+田轴	tian zhou	80
+王朝忠	wang chao zhong	82
+王春娥	wang chun e	104
+汪和平	wang he ping	59
+王慧丽	wang hui li	45
+王火球	wang huo qiu	54
+王进	wang jin	230
+王金波	wang jin bo	81
+王良俊	wang liang jun	14
+王龙程	wang long cheng	142
+王茂均	wang mao jun	108
+王茂林	wang mao lin	97
+王美云	wang mei yun	180
+王品	wang pin	116
+王倩	wang qian	168
+王淑梅	wang shu mei	8
+王帅	wang shuai	246
+汪顺启	wang shun qi	193
+王太成	wang tai cheng	107
+王婷	wang ting	216
+王银	wang yin	245
+王勇	wang yong	233
+王永贵	wang yong gui	35
+王正祥	wang zheng xiang	94
+王智	wang zhi	167
+王志刚	wang zhi gang	188
+王中祥	wang zhong xiang	46
+魏大飞	wei da fei	86
+魏汉高	wei han gao	102
+魏佳佳	wei jia jia	221
+魏仁巍	wei ren wei	240
+吴富金	wu fu jin	12
+吴怀登	wu huai deng	13
+吴萍萍	wu ping ping	141
+吴三云	wu san yun	93
+吴晓琴	wu xiao qin	140
+吴雄	wu xiong	229
+吴扬威	wu yang wei	199
+吴银坤	wu yin kun	65
+谢焕堂	xie huan tang	11
+谢利锋	xie li feng	139
+谢明丽	xie ming li	138
+谢清员	xie qing yuan	10
+熊礼华	xiong li hua	9
+熊义文	xiong yi wen	137
+徐发章	xu fa zhang	77
+徐国洪	xu guo hong	228
+徐奕	xu yi	212
+许玉俊	xu yu jun	162
+徐云根	xu yun gen	92
+许召绍	xu zhao shao	30
+闫国玉	yan guo yu	58
+闫立刚	yan li gang	192
+杨超	yang chao	239
+杨丹	yang dan	136
+杨凤清	yang feng qing	71
+杨欢	yang huan	211
+杨柳	yang liu	175
+杨明亮	yang ming liang	76
+杨双江	yang shuang jiang	41
+杨新平	yang xin ping	7
+杨育萌	yang yu meng	135
+姚冬云	yao dong yun	75
+姚凤	yao feng	210
+余彪	yu biao	187
+余澈	yu che	53
+虞涛	yu tao	198
+俞薇	yu wei	179
+於向荣	yu xiang rong	40
+虞云发	yu yun fa	64
+袁本安	yuan ben an	6
+袁婷	yuan ting	134
+詹金龙	zhan jin long	5
+詹悦	zhan yue	133
+张弛	zhang chi	186
+张德荣	zhang de rong	3
+张海	zhang hai	132
+张吉斌	zhang ji bin	131
+张昆山	zhang kun shan	4
+张良显	zhang liang xian	52
+张念	zhang nian	115
+张琪	zhang qi	130
+张书智	zhang shu zhi	2
+张田幸美	zhang tian xing mei	215
+张小华	zhang xiao hua	100
+张晓姗	zhang xiao shan	129
+张娅菊	zhang ya ju	79
+张燕	zhang yan	128
+张一姗	zhang yi shan	127
+张玉媚	zhang yu mei	174
+张云虎	zhang yun hu	1
+赵德庆	zhao de qing	44
+赵桂东	zhao gui dong	63
+赵欢	zhao huan	173
+赵永双	zhao yong shuang	197
+郑群雅	zheng qun ya	209
+郑姗姗	zheng shan shan	126
+郑淑娟	zheng shu juan	203
+郑照水	zheng zhao shui	74
+钟静文	zhong jing wen	125
+周呈贵	zhou cheng gui	51
+周海丽	zhou hai li	114
+周四产	zhou si chan	185
+周璇	zhou xuan	124
+朱光顺	zhu guang shun	57
+朱红伟	zhu hong wei	191
+卓君	zhuo jun	161
+卓万福	zhuo wan fu	29

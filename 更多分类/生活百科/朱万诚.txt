@@ -1,0 +1,69 @@
+# 词库名称: 朱万诚
+# 词库分类: 日常
+# 词库描述: 朱万诚的词典
+# 词条样例: 朱万诚、周凯欣、李婷、杨拼、罗子健、李绍文
+# 解析词数: 62
+# 解析异常: 0
+
+安卓手机	an zhuo shou ji	1
+百度	bai du	41
+陈超	chen chao	24
+陈仕铭	chen shi ming	33
+戴小子	dai xiao zi	57
+导航	dao hang	4
+地图	di tu	5
+董庆伟	dong qing wei	18
+谷歌	gu ge	35
+何玉兰	he yu lan	55
+黄晨晨	huang chen chen	23
+黄俊	huang jun	28
+黄志豪	huang zhi hao	51
+李丽娟	li li juan	31
+李绍文	li shao wen	47
+李婷	li ting	56
+陆慧慧	lu hui hui	58
+陆勤阳	lu qin yang	17
+罗子健	luo zi jian	48
+倪丽	ni li	15
+你是	ni shi	44
+诺基亚	nuo ji ya	6
+氢氧化钠	qing yang hua na	42
+人呢崩殂啦	ren ne beng cu la	38
+日志	ri zhi	39
+阮子良	ruan zi liang	50
+塞班手机	sai ban shou ji	2
+什么	shen me	43
+沈蓉	shen rong	14
+史梅	shi mei	54
+手机软件	shou ji ruan jian	3
+搜狐	sou hu	36
+搜狐谷歌	sou hu gu ge	37
+唐晓伟	tang xiao wei	27
+陶贤宝	tao xian bao	19
+滕青	teng qing	7
+童文超	tong wen chao	25
+万蕊	wan rui	32
+王露露	wang lu lu	12
+王孟成	wang meng cheng	49
+汪萍萍	wang ping ping	10
+王瑞	wang rui	26
+相册	xiang ce	40
+晓得了	xiao de le	45
+徐峰	xu feng	9
+徐光义	xu guang yi	34
+许磊	xu lei	20
+徐娜	xu na	61
+杨拼	yang pin	52
+杨文净	yang wen jing	21
+有木有	you mu you	46
+余秦	yu qin	53
+余育林	yu yu lin	59
+张婧雯	zhang jing wen	16
+张梦琴	zhang meng qin	13
+张松柏	zhang song bai	8
+赵露	zhao lu	11
+赵梦雅	zhao meng ya	22
+郑玉童	zheng yu tong	29
+周凯欣	zhou kai xin	60
+周伟	zhou wei	30
+朱万诚	zhu wan cheng	62

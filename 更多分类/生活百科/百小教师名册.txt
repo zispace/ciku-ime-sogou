@@ -1,0 +1,91 @@
+# 词库名称: 百小教师名册
+# 词库分类: 教育类
+# 词库描述: 教师名册
+# 词条样例: 郑建伟、陈建明、张瑜、徐孟秋、李丹
+# 解析词数: 84
+# 解析异常: 0
+
+陈爱萍	chen ai ping	48
+陈婵	chen chan	47
+陈建明	chen jian ming	82
+陈静环	chen jing huan	10
+陈纳	chen na	28
+陈淑珊	chen shu shan	8
+陈雪茹	chen xue ru	32
+程联春	cheng lian chun	79
+单婕	dan jie	62
+单雯	dan wen	11
+范尔欢	fan er huan	42
+樊希聪	fan xi cong	2
+方吟吟	fang yin yin	84
+胡万屏	hu wan ping	40
+黄成惠	huang cheng hui	16
+黄菁	huang jing	21
+黄墨痕	huang mo hen	20
+黄晓佳	huang xiao jia	70
+黄晓静	huang xiao jing	22
+金建萍	jin jian ping	23
+金晶	jin jing	45
+金盛瑶	jin sheng yao	68
+柯海萍	ke hai ping	7
+李碧	li bi	75
+李丹	li dan	72
+李飞雪	li fei xue	41
+林晨欢	lin chen huan	51
+林海津	lin hai jin	6
+林建华	lin jian hua	54
+刘海昵	liu hai ni	56
+柳洁	liu jie	1
+刘佩蓉	liu pei rong	27
+刘淑君	liu shu jun	76
+陆明洁	lu ming jie	69
+潘蕉蕉	pan jiao jiao	17
+潘萌慧	pan meng hui	52
+潘晓红	pan xiao hong	63
+阮蓓蕾	ruan bei lei	4
+阮积慧	ruan ji hui	71
+舒云云	shu yun yun	58
+苏露	su lu	26
+王蓓	wang bei	44
+王海若	wang hai ruo	37
+王李武	wang li wu	66
+王强	wang qiang	50
+王逸娴	wang yi xian	25
+翁爱眉	weng ai mei	18
+吴丹	wu dan	15
+夏明辉	xia ming hui	77
+项化如	xiang hua ru	29
+徐洪波	xu hong bo	49
+徐孟秋	xu meng qiu	80
+徐蓉	xu rong	57
+徐闪	xu shan	39
+许婷婷	xu ting ting	24
+徐婷婷	xu ting ting	67
+徐卫东	xu wei dong	35
+徐秀真	xu xiu zhen	33
+严文婕	yan wen jie	31
+杨威	yang wei	74
+叶美美	ye mei mei	13
+叶婷婷	ye ting ting	53
+叶薇	ye wei	64
+叶笑萍	ye xiao ping	14
+尤志华	you zhi hua	43
+虞慧燕	yu hui yan	46
+余亦化	yu yi hua	9
+张慈爱	zhang ci ai	61
+张婕	zhang jie	30
+张小玲	zhang xiao ling	5
+张晓胜	zhang xiao sheng	38
+章煦	zhang xu	36
+张瑜	zhang yu	81
+张郁科	zhang yu ke	19
+赵晨晨	zhao chen chen	73
+赵菁	zhao jing	60
+郑持真	zheng chi zhen	34
+郑宏萍	zheng hong ping	3
+郑建伟	zheng jian wei	83
+周海鲲	zhou hai kun	55
+周曙	zhou shu	78
+周英如	zhou ying ru	65
+朱伯虎	zhu bo hu	12
+朱彩霞	zhu cai xia	59

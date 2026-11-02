@@ -1,0 +1,88 @@
+# 词库名称: 上海大学【校园词库】
+# 词库分类: 校园词库
+# 词库描述: 官方推荐，2013年全新高校词库。
+# 词条样例: 数字艺术招生办、成才服务中心、上海大学选课、嘉定客运中心、上大广播台、上大教务处
+# 解析词数: 81
+# 解析异常: 0
+
+宝山	bao shan	3
+宝山区	bao shan qu	20
+宝山校区	bao shan xiao qu	60
+成才服务中心	cheng cai fu wu zhong xin	75
+城中路	cheng zhong lu	19
+大宁国际	da ning guo ji	26
+大学村	da xue cun	5
+大学生村	da xue sheng cun	25
+党建部部长	dang jian bu bu zhang	65
+共和新路	gong he xin lu	59
+广延	guang yan	1
+广延路	guang yan lu	17
+广中路	guang zhong lu	18
+宏基广场	hong ji guang chang	45
+环化楼	huan hua lou	6
+机自学院	ji zi xue yuan	56
+嘉定北站	jia ding bei zhan	54
+嘉定客运中心	jia ding ke yun zhong xin	71
+嘉定天气	jia ding tian qi	24
+教学一览	jiao xue yi lan	23
+锦秋路	jin qiu lu	13
+聚丰园	ju feng yuan	11
+聚丰园路	ju feng yuan lu	58
+乐乎	le hu	2
+乐乎社区	le hu she qu	44
+理财社	li cai she	35
+马戏城	ma xi cheng	40
+南陈路	nan chen lu	15
+泮池	pan chi	33
+平型关路	ping xing guan lu	55
+祁连山路	qi lian shan lu	46
+钱校长	qian xiao zhang	36
+日新楼	ri xin lou	42
+上大	shang da	4
+上大广播台	shang da guang bo tai	70
+上大教务处	shang da jiao wu chu	68
+上大路	shang da lu	21
+上海大学	shang hai da xue	62
+上海大学财务处	shang hai da xue cai wu chu	77
+上海大学教务处	shang hai da xue jiao wu chu	81
+上海大学就业网	shang hai da xue jiu ye wang	78
+上海大学图书馆	shang hai da xue tu shu guan	79
+上海大学选课	shang hai da xue xuan ke	72
+上海大学站	shang hai da xue zhan	67
+上海嘉定	shang hai jia ding	29
+上海马戏城	shang hai ma xi cheng	69
+上海市宝山区	shang hai shi bao shan qu	74
+上海校园	shang hai xiao yuan	30
+商贸协会	shang mao xie hui	27
+首日教育	shou ri jiao yu	57
+数码学院	shu ma xue yuan	49
+数码艺术	shu ma yi shu	47
+数码艺术学院	shu ma yi shu xue yuan	73
+数字艺术招生办	shu zi yi shu zhao sheng ban	80
+思道修	si dao xiu	41
+塔城路	ta cheng lu	14
+汤包馆	tang bao guan	34
+图报厅	tu bao ting	9
+伟长楼	wei chang lou	39
+文博楼	wen bo lou	7
+文达楼	wen da lou	10
+文荟楼	wen hui lou	8
+武保处	wu bao chu	38
+西部小区	xi bu xiao qu	50
+西南片	xi nan pian	37
+悉尼工商	xi ni gong shang	53
+悉尼工商学院	xi ni gong shang xue yuan	76
+悉商	xi shang	31
+行健楼	xing jian lou	16
+行建楼	xing jian lou	12
+延长路	yan chang lu	22
+延长路站	yan chang lu zhan	51
+延长校区	yan chang xiao qu	61
+延长中路	yan chang zhong lu	28
+研究生社区	yan jiu sheng she qu	63
+泳联志愿者	yong lian zhi yuan zhe	64
+闸北	zha bei	32
+闸北公园	zha bei gong yuan	52
+闸北区	zha bei qu	43
+中国家园网	zhong guo jia yuan wang	66
+自强学院	zi qiang xue yuan	48

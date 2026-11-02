@@ -1,0 +1,72 @@
+# 词库名称: 虹口区中小学校名
+# 词库分类: 教育类
+# 词库描述: 虹口区中小学校名：小学41所，中学27所。
+# 词条样例: 凉城第二小学、广灵路小学、四川北路第二小学、多伦路第二小学、四川北路第一小学
+# 解析词数: 65
+# 解析异常: 0
+
+保定路第一小学	bao ding lu di yi xiao xue	43
+北虹初级中学	bei hong chu ji zhong xue	22
+北郊学校	bei jiao xue xiao	35
+长青学校	chang qing xue xiao	33
+澄衷初级中学	cheng zhong chu ji zhong xue	10
+崇明路小学	chong ming lu xiao xue	37
+丹徒路小学	dan tu lu xiao xue	44
+第二中心小学	di er zhong xin xiao xue	40
+第二中心小学分校	di er zhong xin xiao xue fen xiao	47
+第六中心小学	di liu zhong xin xiao xue	55
+第一中心小学	di yi zhong xin xiao xue	27
+东余杭路小学	dong yu hang lu xiao xue	45
+多伦路第二小学	duo lun lu di er xiao xue	49
+丰镇中学	feng zhen zhong xue	9
+复兴实验中学	fu xing shi yan zhong xue	24
+广灵路小学	guang ling lu xiao xue	54
+广中路小学	guang zhong lu xiao xue	56
+广中中学	guang zhong zhong xue	13
+海南中学	hai nan zhong xue	8
+海宁路第一小学	hai ning lu di yi xiao xue	38
+虹口初级中学	hong kou chu ji zhong xue	16
+虹口区第三中心小学	hong kou qu di san zhong xin xiao xue	31
+虹口区第四中心小学	hong kou qu di si zhong xin xiao xue	30
+虹口区丰镇路第一小学	hong kou qu feng zhen lu di yi xiao xue	36
+虹口区教育学院附属中学	hong kou qu jiao yu xue yuan fu shu zhong xue	21
+红旗小学	hong qi xiao xue	61
+宏星小学	hong xing xiao xue	26
+华东师大一附中实验小学	hua dong shi da yi fu zhong shi yan xiao xue	29
+霍山路小学	huo shan lu xiao xue	42
+继光初级中学	ji guang chu ji zhong xue	17
+建江中学	jian jiang zhong xue	7
+江湾初级中学	jiang wan chu ji zhong xue	2
+金沙中学	jin sha zhong xue	11
+丽英小学	li ying xiao xue	25
+凉城第二小学	liang cheng di er xiao xue	63
+凉城第三小学	liang cheng di san xiao xue	64
+凉城第四小学	liang cheng di si xiao xue	65
+凉城第一小学	liang cheng di yi xiao xue	62
+柳营路小学	liu ying lu xiao xue	53
+鲁迅初级中学	lu xun chu ji zhong xue	14
+密云路小学	mi yun lu xiao xue	60
+民办虹口新时代实验学校	min ban hong kou xin shi dai shi yan xue xiao	19
+培华中学	pei hua zhong xue	12
+曲阳第二中学	qu yang di er zhong xue	23
+曲阳第三小学	qu yang di san xiao xue	57
+曲阳四小	qu yang si xiao	32
+上海培新学校	shang hai pei xin xue xiao	18
+上海市第五中学	shang hai shi di wu zhong xue	5
+上海市华东师大一附中实验中学	shang hai shi hua dong shi da yi fu zhong shi yan zhong xue	20
+实验中学	shi yan zhong xue	4
+四川北路第二小学	si chuan bei lu di er xiao xue	51
+四川北路第一小学	si chuan bei lu di yi xiao xue	48
+四平中学	si ping zhong xue	3
+唐山路第一小学	tang shan lu di yi xiao xue	41
+唐山中学	tang shan zhong xue	6
+天水路小学	tian shui lu xiao xue	39
+同心路小学	tong xin lu xiao xue	52
+祥德路小学	xiang de lu xiao xue	59
+新市学校	xin shi xue xiao	34
+幸福四平实验小学	xing fu si ping shi yan xiao xue	28
+运光第二小学	yun guang di er xiao xue	58
+运光第二中学	yun guang di er zhong xue	15
+张桥路小学	zhang qiao lu xiao xue	46
+钟山初级中学	zhong shan chu ji zhong xue	1
+中州路小学	zhong zhou lu xiao xue	50

@@ -1,0 +1,90 @@
+# 词库名称: 食品、饮料名
+# 词库分类: 饮食
+# 词库描述: 食品、饮料名
+# 词条样例: 香菇、稻谷、草莓、桃
+# 解析词数: 83
+# 解析异常: 0
+
+白茶	bai cha	49
+白灵菇	bai ling gu	57
+保健茶	bao jian cha	54
+冰糖	bing tang	26
+菠萝	bo luo	73
+菜籽油	cai zi you	30
+草菇	cao gu	58
+草莓	cao mei	83
+橙	cheng	78
+葱	cong	9
+醋	cu	13
+大米	da mi	46
+稻谷	dao gu	70
+动物油	dong wu you	28
+豆油	dou you	31
+鹅肉	e rou	34
+方便米粉	fang bian mi fen	6
+方便面	fang bian mian	7
+方便粥	fang bian zhou	5
+方糖	fang tang	25
+粉皮	fen pi	43
+粉丝	fen si	44
+柑桔	gan ju	79
+高粱	gao liang	68
+狗肉	gou rou	41
+桂圆	gui yuan	71
+果酱	guo jiang	18
+果蔬汁	guo shu zhi	22
+黑茶	hei cha	50
+猴头菇	hou tou gu	64
+花茶	hua cha	52
+花鸡腿菇	hua ji tui gu	60
+花生油	hua sheng you	32
+黄茶	huang cha	48
+灰树	hui shu	61
+火腿	huo tui	2
+鸡精	ji jing	15
+鸡肉	ji rou	36
+姬松茸	ji song rong	59
+姜	jiang	11
+酱油	jiang you	12
+金针菇	jin zhen gu	65
+咖啡	ka fei	21
+辣椒	la jiao	8
+梨	li	76
+荔枝	li zhi	81
+鹿肉	lu rou	39
+绿茶	lv cha	53
+驴肉	lv rou	40
+米粉	mi fen	45
+面粉	mian fen	47
+蘑菇	mo gu	56
+木耳	mu er	55
+牛肉	niu rou	38
+枇杷	pi pa	69
+平菇	ping gu	63
+苹果	ping guo	80
+葡萄	pu tao	75
+青茶	qing cha	51
+肉罐头	rou guan tou	4
+砂糖	sha tang	27
+食盐	shi yan	14
+速溶茶	su rong cha	20
+蒜	suan	10
+糖浆	tang jiang	24
+桃	tao	82
+调和油	tiao he you	29
+调味酱	tiao wei jiang	19
+调味油	tiao wei you	17
+兔肉	tu rou	33
+味精	wei jing	16
+香肠	xiang chang	3
+香菇	xiang gu	66
+香蕉	xiang jiao	74
+鸭肉	ya rou	35
+腌腊肉	yan la rou	1
+羊肉	yang rou	37
+饮用水	yin yong shui	23
+柚	you	77
+玉米	yu mi	67
+枣	zao	72
+猪肉	zhu rou	42
+竹荪	zhu sun	62

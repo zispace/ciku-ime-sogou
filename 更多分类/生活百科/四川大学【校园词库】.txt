@@ -1,0 +1,251 @@
+# 词库名称: 四川大学【校园词库】
+# 词库分类: 校园词库
+# 词库描述: 官方推荐，2013年全新高校词库。
+# 词条样例: 单项二等奖学金、信息检索与利用、综合三等奖学金、生物技术基地班、四川大学法学院、人民南路三段
+# 解析词数: 244
+# 解析异常: 0
+
+巴蜀文化	ba shu wen hua	110
+白家镇	bai jia zhen	52
+百联天府	bai lian tian fu	121
+北园	bei yuan	32
+北园六舍	bei yuan liu she	119
+北园三舍	bei yuan san she	126
+北园一舍	bei yuan yi she	107
+拨号器	bo hao qi	70
+不高山	bu gao shan	65
+材料班	cai liao ban	44
+长桥	chang qiao	24
+成都地区	cheng du di qu	138
+成都市地图	cheng du shi di tu	187
+成都市武侯区	cheng du shi wu hou qu	220
+成都外国语	cheng du wai guo yu	180
+川大	chuan da	37
+川大附近	chuan da fu jin	139
+川大附小	chuan da fu xiao	111
+川大花园	chuan da hua yuan	116
+川大江安	chuan da jiang an	127
+川大教务处	chuan da jiao wu chu	203
+川大锦城	chuan da jin cheng	145
+川大路	chuan da lu	62
+川大旅游	chuan da lv you	88
+川大图书馆	chuan da tu shu guan	205
+川大望江	chuan da wang jiang	130
+川大学子	chuan da xue zi	125
+创就	chuang jiu	15
+创新学分	chuang xin xue fen	1
+创业就业促进部	chuang ye jiu ye cu jin bu	229
+春熙团	chun xi tuan	49
+从磨子桥	cong mo zi qiao	136
+单项二等	dan xiang er deng	117
+单项二等奖	dan xiang er deng jiang	191
+单项二等奖学金	dan xiang er deng jiang xue jin	237
+单项一等奖学金	dan xiang yi deng jiang xue jin	238
+第四大街	di si da jie	152
+第一理科楼	di yi li ke lou	186
+电气信息学院	dian qi xin xi xue yuan	226
+电子科技园	dian zi ke ji yuan	184
+电子信息学院	dian zi xin xi xue yuan	2
+调度自动化	diao du zi dong hua	179
+东园	dong yuan	31
+东园九舍	dong yuan jiu she	108
+东园五舍	dong yuan wu she	133
+都培田	dou pei tian	51
+多媒体协管员	duo mei ti xie guan yuan	212
+二号运动场	er hao yun dong chang	192
+二基楼	er ji lou	61
+法医学院	fa yi xue yuan	101
+纺织学报	fang zhi xue bao	93
+沸城	fei cheng	14
+飞扬俱乐部	fei yang ju le bu	185
+附二院	fu er yuan	64
+感动川大	gan dong chuan da	124
+高分子学院	gao fen zi xue yuan	206
+高研所	gao yan suo	54
+格桑泽仁	ge sang ze ren	155
+工兵五号	gong bing wu hao	129
+公事管	gong shi guan	43
+规培	gui pei	20
+桂溪公交站	gui xi gong jiao zhan	195
+郭家桥	guo jia qiao	57
+国民经济管理	guo min jing ji guan li	224
+国学巷	guo xue xiang	48
+核动力院	he dong li yuan	134
+何师烧烤	he shi shao kao	95
+红瓦寺	hong wa si	80
+华西	hua xi	34
+华西坝	hua xi ba	74
+华西公卫	hua xi gong wei	131
+华西口腔	hua xi kou qiang	160
+华西口腔医学院	hua xi kou qiang yi xue yuan	239
+华西口腔医院	hua xi kou qiang yi yuan	221
+华西临床	hua xi lin chuang	147
+华西校区	hua xi xiao qu	167
+华西药学	hua xi yao xue	92
+华西药学院	hua xi yao xue yuan	207
+华西医学	hua xi yi xue	140
+华西医学中心	hua xi yi xue zhong xin	211
+华西医院	hua xi yi yuan	169
+化学基地班	hua xue ji di ban	194
+化学与健康	hua xue yu jian kang	181
+花园影城	hua yuan ying cheng	113
+活动室	huo dong shi	3
+活水公园	huo shui gong yuan	100
+基础教学楼	ji chu jiao xue lou	202
+基地班	ji di ban	4
+基法	ji fa	16
+基教	ji jiao	25
+计算机学院	ji suan ji xue yuan	5
+加工四班	jia gong si ban	91
+建环学院	jian huan xue yuan	150
+建筑与环境	jian zhu yu huan jing	197
+建筑与环境学院	jian zhu yu huan jing xue yuan	240
+江安	jiang an	35
+江岸	jiang an	29
+江安河	jiang an he	56
+江安花园	jiang an hua yuan	135
+江安校区	jiang an xiao qu	170
+江岸小区	jiang an xiao qu	156
+锦城	jin cheng	33
+锦城学院	jin cheng xue yuan	163
+近代化学	jin dai hua xue	122
+近代化学基础	jin dai hua xue ji chu	215
+锦江学院	jin jiang xue yuan	149
+金龙长城	jin long chang cheng	96
+九眼桥	jiu yan qiao	75
+考古研究所	kao gu yan jiu suo	176
+科华北路	ke hua bei lu	166
+科华路	ke hua lu	53
+科华南路	ke hua nan lu	94
+科华中路	ke hua zhong lu	120
+兰草北口水	lan cao bei kou shui	190
+老八教	lao ba jiao	41
+历史世界	li shi shi jie	90
+联合班	lian he ban	40
+连续提取法	lian xu ti qu fa	174
+临医导论	lin yi dao lun	87
+临医之风	lin yi zhi feng	132
+林荫街	lin yin jie	67
+冒菜	mao cai	6
+毛英才	mao ying cai	58
+秘书组织部	mi shu zu zhi bu	182
+明远湖	ming yuan hu	63
+莫名塘	mo ming tang	47
+磨子村	mo zi cun	50
+磨子桥	mo zi qiao	83
+磨子桥站	mo zi qiao zhan	104
+奶茶西施	nai cha xi shi	162
+男六舍	nan liu she	42
+南宁晚报	nan ning wan bao	86
+南宴人家	nan yan ren jia	112
+南一段	nan yi duan	77
+牛肉馆	niu rou guan	60
+青春广场	qing chun guang chang	159
+轻纺	qing fang	27
+轻纺学院	qing fang xue yuan	137
+轻纺与食品	qing fang yu shi pin	200
+轻纺与食品学院	qing fang yu shi pin xue yuan	241
+青广	qing guang	26
+青桐文学社	qing tong wen xue she	173
+人民南路	ren min nan lu	168
+人民南路三段	ren min nan lu san duan	227
+赛格广场	sai ge guang chang	97
+三八广场	san ba guang chang	148
+三台一中	san tai yi zhong	102
+上影国际	shang ying guo ji	141
+生物技术基地班	sheng wu ji shu ji di ban	233
+生物药剂	sheng wu yao ji	105
+生物治疗	sheng wu zhi liao	144
+时代凯瑞	shi dai kai rui	115
+时代天街	shi dai tian jie	85
+石羊场	shi yang chang	68
+石羊场公交站	shi yang chang gong jiao zhan	219
+数学学院	shu xue xue yuan	7
+双流县	shuang liu xian	78
+水报	shui bao	21
+水上报告厅	shui shang bao gao ting	199
+四川大学	si chuan da xue	172
+四川大学报	si chuan da xue bao	177
+四川大学法学院	si chuan da xue fa xue yuan	232
+四川大学教务处	si chuan da xue jiao wu chu	243
+四川大学锦城	si chuan da xue jin cheng	210
+四川大学图书馆	si chuan da xue tu shu guan	244
+四川大学望江	si chuan da xue wang jiang	213
+四川大学学报	si chuan da xue xue bao	223
+四川大学学工部	si chuan da xue xue gong bu	235
+四川教师资格证	si chuan jiao shi zi ge zheng	228
+思创大学	si chuang da xue	106
+泰国公主	tai guo gong zhu	153
+棠湖公园	tang hu gong yuan	109
+桃林公寓	tao lin gong yu	154
+图情档	tu qing dang	38
+图志	tu zhi	22
+望江	wang jiang	36
+望江公园	wang jiang gong yuan	158
+望江楼	wang jiang lou	82
+望江楼公园	wang jiang lou gong yuan	183
+望江路	wang jiang lu	66
+望江校区	wang jiang xiao qu	171
+望江医院	wang jiang yi yuan	114
+围管办	wei guan ban	39
+围合	wei he	28
+围合分团委	wei he fen tuan wei	193
+卫生检验	wei sheng jian yan	146
+文科楼	wen ke lou	8
+文新学院	wen xin xue yuan	165
+文星镇	wen xing zhen	73
+文学人类学	wen xue ren lei xue	188
+文学与新闻	wen xue yu xin wen	201
+文学与新闻学院	wen xue yu xin wen xue yuan	242
+武侯区	wu hou qu	81
+物理基地班	wu li ji di ban	196
+物理学基地班	wu li xue ji di ban	216
+物理学院	wu li xue yuan	9
+吴玉章学院	wu yu zhang xue yuan	204
+西博会	xi bo hui	72
+西航港	xi hang gang	46
+系统评价	xi tong ping jia	161
+县物资局	xian wu zi ju	89
+小北门	xiao bei men	79
+校车站	xiao che zhan	69
+校内网络电视	xiao nei wang luo dian shi	218
+校史展览馆	xiao shi zhan lan guan	189
+协同拨号器	xie tong bo hao qi	208
+协同通信拨号器	xie tong tong xin bo hao qi	231
+新闻综合频道	xin wen zong he pin dao	209
+信息检索与利用	xin xi jian suo yu li yong	236
+馨心社	xin xin she	55
+馨苑食府	xin yuan shi fu	84
+形教	xing jiao	30
+行教	xing jiao	23
+形教课	xing jiao ke	71
+行知协会	xing zhi xie hui	103
+熊猫金卡	xiong mao jin ka	142
+学府	xue fu	10
+学府影城	xue fu ying cheng	157
+研分会	yan fen hui	11
+一环路南一段	yi huan lu nan yi duan	225
+一环南路	yi huan nan lu	128
+医检	yi jian	19
+艺术码头	yi shu ma tou	123
+医学管理处	yi xue guan li chu	178
+医学技术	yi xue ji shu	143
+医学信息工程	yi xue xin xi gong cheng	222
+医药企业管理	yi yao qi ye guan li	214
+与核技术	yu he ji shu	118
+岳府街	yue fu jie	45
+章灵寺	zhang ling si	76
+证券物理学	zheng quan wu li xue	198
+支部风采大赛	zhi bu feng cai da sai	217
+制革	zhi ge	18
+制药一班	zhi yao yi ban	98
+制造学院	zhi zao xue yuan	164
+中国二重	zhong guo er chong	99
+粥底	zhou di	17
+粥底火锅	zhou di huo guo	151
+助教	zhu jiao	12
+竹林村	zhu lin cun	59
+综合二等奖	zong he er deng jiang	175
+综合二等奖学金	zong he er deng jiang xue jin	230
+综合楼	zong he lou	13
+综合三等奖学金	zong he san deng jiang xue jin	234

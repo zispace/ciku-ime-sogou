@@ -1,0 +1,74 @@
+# 词库名称: 葡萄酒专业词汇
+# 词库分类: 饮食
+# 词库描述: 我希望我提供的信息对葡萄酒爱好者和从业人员有所帮助，最起码可以得到更专业的葡萄酒词汇输入！
+# 词条样例: 古埃及、品酒、品尝、勃艮第葡萄酒包装、中国葡萄酒
+# 解析词数: 67
+# 解析异常: 0
+
+阿尔萨斯	a er sa si	3
+波尔多	bo er duo	33
+勃艮第葡萄酒包装	bo gen di pu tao jiu bao zhuang	62
+薄弱莱	bo ruo lai	13
+产区	chan qu	63
+沉淀	chen dian	36
+单宁	dan ning	61
+二氧化碳浸渍法	er yang hua tan jin zi fa	65
+法国	fa guo	35
+法国葡萄酒	fa guo pu tao jiu	34
+古埃及	gu ai ji	58
+红葡萄酒鉴赏手册	hong pu tao jiu jian shang shou ce	31
+后味	hou wei	57
+鉴赏	jian shang	4
+旧世界	jiu shi jie	42
+旧世界葡萄酒	jiu shi jie pu tao jiu	41
+酒香	jiu xiang	7
+口感	kou gan	59
+拉菲	la fei	45
+历史	li shi	60
+罗纳河	luo na he	30
+螺旋盖	luo xuan gai	12
+蒙特斯	meng te si	14
+木塞	mu sai	38
+酿酒	niang jiu	6
+诺亚方舟	nuo ya fang zhou	10
+帕克	pa ke	47
+配菜	pei cai	8
+品尝	pin chang	56
+品酒	pin jiu	54
+品酒词汇	pin jiu ci hui	51
+品酒会	pin jiu hui	53
+品酒师	pin jiu shi	52
+品质	pin zhi	55
+瓶子	ping zi	32
+普羅旺斯	pu luo wang si	40
+葡萄	pu tao	27
+葡萄酒	pu tao jiu	25
+葡萄酒产区	pu tao jiu chan qu	22
+葡萄酒词汇	pu tao jiu ci hui	15
+葡萄酒品尝	pu tao jiu pin chang	21
+葡萄酒品质	pu tao jiu pin zhi	20
+葡萄酒评分	pu tao jiu ping fen	17
+葡萄酒评论	pu tao jiu ping lun	16
+葡萄酒书	pu tao jiu shu	24
+葡萄酒书籍	pu tao jiu shu ji	23
+葡萄酒网站	pu tao jiu wang zhan	18
+葡萄酒文化	pu tao jiu wen hua	19
+葡萄牙	pu tao ya	26
+起泡酒	qi pao jiu	9
+气泡酒	qi pao jiu	37
+莎当妮	sha dang ni	29
+圣经	sheng jing	50
+搜索	sou suo	44
+外观	wai guan	49
+五大酒庄	wu da jiu zhuang	64
+西班牙	xi ban ya	11
+香槟	xiang bin	1
+香港葡萄酒	xiang gang pu tao jiu	67
+新世界葡萄酒	xin shi jie pu tao jiu	43
+醒酒	xing jiu	5
+学习葡萄酒	xue xi pu tao jiu	48
+颜色	yan shai	2
+意大利	yi da li	46
+智利	zhi li	39
+中国葡萄酒	zhong guo pu tao jiu	66
+著名葡萄酒	zhu ming pu tao jiu	28

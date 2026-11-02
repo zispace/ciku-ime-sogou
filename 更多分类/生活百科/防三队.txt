@@ -1,0 +1,122 @@
+# 词库名称: 防三队
+# 词库分类: 办公文教
+# 词库描述: 快速录入
+# 词条样例: 余大铃、唐东强、曹令钦、罗兴、唐厅、彭勇刚
+# 解析词数: 115
+# 解析异常: 0
+
+安永坤	an yong kun	60
+卞章桥	bian zhang qiao	83
+蔡玉龙	cai yu long	71
+曹令钦	cao ling qin	113
+曹现伟	cao xian wei	91
+陈大贵	chen da gui	22
+陈丽辉	chen li hui	86
+陈永涛	chen yong tao	25
+陈玉洪	chen yu hong	66
+程池	cheng chi	50
+代勇	dai yong	69
+代宇	dai yu	78
+邓清	deng qing	85
+邓小波	deng xiao bo	14
+范发彬	fan fa bin	15
+甘军军	gan jun jun	12
+甘伟云	gan wei yun	29
+高华剑	gao hua jian	6
+勾朝发	gou chao fa	84
+郭举仁	guo ju ren	36
+郭珂	guo ke	96
+郝振兵	hao zhen bing	98
+何振学	he zhen xue	82
+何中平	he zhong ping	34
+胡刚涛	hu gang tao	30
+胡江南	hu jiang nan	72
+胡永	hu yong	41
+黄昌洪	huang chang hong	16
+黄静	huang jing	58
+黄荣	huang rong	18
+黄烨	huang ye	31
+黄忠祥	huang zhong xiang	51
+贾少毅	jia shao yi	92
+贾毅	jia yi	99
+蒋辉	jiang hui	32
+金毅	jin yi	3
+李成元	li cheng yuan	20
+李衡	li heng	93
+李军	li jun	77
+李克兴	li ke xing	65
+李世刚	li shi gang	40
+李小勇	li xiao yong	55
+林维松	lin wei song	57
+刘长龙	liu chang long	9
+刘刚	liu gang	35
+刘洪贵	liu hong gui	45
+刘贤	liu xian	28
+龙洋	long yang	49
+罗刚	luo gang	5
+罗国	luo guo	76
+罗兴	luo xing	108
+罗杏	luo xing	10
+毛宇航	mao yu hang	103
+孟天雷	meng tian lei	17
+孟天仁	meng tian ren	11
+穆仁强	mu ren qiang	47
+潘文俊	pan wen jun	23
+彭勇	peng yong	54
+彭勇刚	peng yong gang	102
+阮正江	ruan zheng jiang	39
+阮正军	ruan zheng jun	52
+尚亚宾	shang ya bin	111
+申文	shen wen	7
+孙强	sun qiang	64
+唐东强	tang dong qiang	114
+唐光文	tang guang wen	81
+唐少军	tang shao jun	87
+唐厅	tang ting	105
+唐贤淼	tang xian miao	100
+陶祥国	tao xiang guo	2
+万昌勇	wan chang yong	44
+王晨	wang chen	107
+王春杰	wang chun jie	95
+王德平	wang de ping	75
+王杰	wang jie	109
+王明福	wang ming fu	73
+王太贵	wang tai gui	80
+汪太奎	wang tai kui	74
+王万军	wang wan jun	97
+王维军	wang wei jun	43
+王兴军	wang xing jun	62
+王永烨	wang yong ye	1
+王宇	wang yu	112
+吴从荣	wu cong rong	13
+吴道尧	wu dao yao	53
+吴俐频	wu li pin	56
+吴文坤	wu wen kun	26
+吴祥	wu xiang	38
+吴宇	wu yu	24
+肖富贵	xiao fu gui	33
+辛拴明	xin shuan ming	21
+杨启利	yang qi li	8
+杨腾祥	yang teng xiang	90
+余大铃	yu da ling	115
+袁洪	yuan hong	101
+袁庆学	yuan qing xue	59
+袁维松	yuan wei song	68
+袁兴阳	yuan xing yang	104
+曾凡勇	zeng fan yong	46
+张登银	zhang deng yin	27
+张纪城	zhang ji cheng	110
+张杰	zhang jie	4
+张锦兴	zhang jin xing	94
+张雷	zhang lei	88
+张龙	zhang long	79
+张平	zhang ping	61
+张伟	zhang wei	89
+张兴海	zhang xing hai	70
+张毅	zhang yi	48
+张勇	zhang yong	63
+张正军	zhang zheng jun	19
+赵国宏	zhao guo hong	67
+赵伟	zhao wei	37
+郑兴兴	zheng xing xing	42
+周海俊	zhou hai jun	106

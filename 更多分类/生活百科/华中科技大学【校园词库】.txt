@@ -1,0 +1,172 @@
+# 词库名称: 华中科技大学【校园词库】
+# 词库分类: 校园词库
+# 词库描述: 官方推荐，2013年全新高校词库。
+# 词条样例: 紫菘、中心操场、韵苑路口、韵苑、韵体、院十大
+# 解析词数: 165
+# 解析异常: 0
+
+爱广	ai guang	3
+百景	bai jing	5
+百景园	bai jing yuan	6
+白云黄鹤	bai yun huang he	4
+毕业杯	bi ye bei	7
+毕业泼水节	bi ye po shui jie	1
+冰岩	bing yan	8
+船海	chuan hai	9
+点团队	dian tuan dui	10
+东八楼	dong ba lou	11
+东八舍	dong ba she	12
+东二楼	dong er lou	13
+东二区	dong er qu	14
+东二舍	dong er she	15
+东教工	dong jiao gong	16
+东九	dong jiu	17
+东九湖	dong jiu hu	18
+东九舍	dong jiu she	19
+动力楼	dong li lou	36
+东六楼	dong liu lou	20
+东六舍	dong liu she	21
+东七楼	dong qi lou	22
+东七舍	dong qi she	23
+东三楼	dong san lou	24
+东三区	dong san qu	25
+东三舍	dong san she	26
+东十二	dong shi er	27
+东十一	dong shi yi	28
+东十一楼	dong shi yi lou	29
+东四楼	dong si lou	30
+东五楼	dong wu lou	31
+东小门	dong xiao men	32
+东校门	dong xiao men	33
+东一楼	dong yi lou	34
+东一舍	dong yi she	35
+断弦	duan xian	37
+非人仁者	fei ren ren zhe	38
+高兴亮	gao xing liang	39
+根叔	gen shu	40
+公主楼	gong zhu lou	2
+关山口	guan shan kou	41
+光电实验室	guang dian shi yan shi	42
+光谷体育馆	guang gu ti yu guan	43
+还则会么	hai ze hui me	53
+航空路	hang kong lu	44
+化成天下	hua cheng tian xia	52
+华工杯	hua gong bei	45
+华科	hua ke	46
+华科男	hua ke nan	47
+华中科大	hua zhong ke da	48
+华中科技	hua zhong ke ji	49
+华中科技大	hua zhong ke ji da	50
+华中科技大学	hua zhong ke ji da xue	51
+集贸	ji mao	54
+佳园路	jia yuan lu	55
+建规	jian gui	57
+建规学院	jian gui xue yuan	58
+简朴菜	jian pu cai	56
+教七舍	jiao qi she	59
+金福盛	jin fu sheng	60
+炬力杯	ju li bei	61
+绝望坡	jue wang po	62
+科技十佳	ke ji shi jia	63
+控制系	kong zhi xi	64
+李培根	li pei gen	65
+亮胜楼	liang sheng lou	66
+鲁磨路	lu mo lu	67
+珞瑜路	luo yu lu	68
+煤燃烧	mei ran shao	69
+美食屋	mei shi wu	70
+明德厚学	ming de hou xue	72
+名人园	ming ren yuan	71
+南二楼	nan er lou	73
+南二门	nan er men	74
+南二舍	nan er she	75
+南六楼	nan liu lou	76
+南三楼	nan san lou	77
+南三门	nan san men	78
+南三舍	nan san she	79
+南五楼	nan wu lou	80
+南一楼	nan yi lou	81
+南一舍	nan yi she	82
+漂流书会	piao liu shu hui	83
+启明班	qi ming ban	85
+启明学院	qi ming xue yuan	86
+七校联合	qi xiao lian he	84
+沁苑	qin yuan	87
+青年园	qing nian yuan	88
+求是杯	qiu shi bei	89
+三早	san zao	90
+社会公益奖	she hui gong yi jiang	91
+师表奖	shi biao jiang	92
+锁石	suo shi	93
+特色团日	te se tuan ri	94
+特团	te tuan	95
+同歌同行	tong ge tong xing	96
+同济校区	tong ji xiao qu	97
+图像所	tu xiang suo	98
+网络办	wang luo ban	99
+文华学院	wen hua xue yuan	100
+文体奖学金	wen ti jiang xue jin	101
+武研所	wu yan suo	102
+西八楼	xi ba lou	103
+西操	xi cao	104
+西二舍	xi er she	105
+西九	xi jiu	106
+西九楼	xi jiu lou	107
+西九舍	xi jiu she	108
+西六楼	xi liu lou	109
+西六舍	xi liu she	110
+西七舍	xi qi she	111
+西三楼	xi san lou	112
+西三舍	xi san she	113
+西十二	xi shi er	114
+西十二楼	xi shi er lou	115
+西十六舍	xi shi liu she	116
+西十五舍	xi shi wu she	117
+西十一舍	xi shi yi she	118
+西体	xi ti	119
+西五	xi wu	120
+西五楼	xi wu lou	121
+西五舍	xi wu she	122
+西一	xi yi	123
+西一区	xi yi qu	124
+西一舍	xi yi she	125
+先进制造大楼	xian jin zhi zao da lou	126
+校歌男	xiao ge nan	127
+校三标	xiao san biao	128
+校园文化节	xiao yuan wen hua jie	129
+新屋熊	xin wu xiong	130
+学位门	xue wei men	131
+学子苑	xue zi yuan	132
+研创	yan chuang	133
+阳光俱乐部	yang guang ju le bu	134
+叶麻店	ye ma dian	135
+义工部	yi gong bu	138
+医管院	yi guan yuan	136
+医药卫生管理学院	yi yao wei sheng guan li xue yuan	137
+永冠杯	yong guan bei	139
+喻家山	yu jia shan	140
+喻晓之巅	yu xiao zhi dian	141
+喻园	yu yuan	142
+喻园晨光	yu yuan chen guang	143
+喻园广播	yu yuan guang bo	144
+喻园小区	yu yuan xiao qu	145
+喻园之声	yu yuan zhi sheng	146
+院十大	yuan shi da	148
+远征协会	yuan zheng xie hui	147
+韵体	yun ti	149
+韵苑	yun yuan	150
+韵苑公寓	yun yuan gong yu	151
+韵苑路口	yun yuan lu kou	152
+韵苑五栋	yun yuan wu dong	153
+韵苑学生公寓	yun yuan xue sheng gong yu	164
+中操	zhong cao	154
+中心操场	zhong xin cao chang	155
+中影天河	zhong ying tian he	156
+种子班	zhong zi ban	157
+种子杯	zhong zi bei	158
+自强标兵	zi qiang biao bing	162
+自强奖学金	zi qiang jiang xue jin	163
+紫菘	zi song	160
+紫菘公寓	zi song gong yu	161
+资助网	zi zhu wang	159
+醉晚亭	zui wan ting	165

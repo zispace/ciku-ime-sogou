@@ -1,0 +1,135 @@
+# 词库名称: 重庆交通大学
+# 词库分类: 教育类
+# 词库描述: 重庆交通大学相关的词汇 包括校领导名称、机构设置、各学院名称、领导名称、重点实验室、学术刊物、学校专业介绍
+# 词条样例: 党委书记、党委副书记、黄明、校纪委领导、财经学院
+# 解析词数: 128
+# 解析异常: 0
+
+财经学院	cai jing xue yuan	111
+材料科学与工程	cai liao ke xue yu gong cheng	48
+材料物理	cai liao wu li	44
+财务处	cai wu chu	76
+测绘工程	ce hui gong cheng	46
+车辆工程	che liang gong cheng	24
+重庆交大工程勘察设计院	chong qing jiao da gong cheng kan cha she ji yuan	63
+重庆交大江南大学城置业公司	chong qing jiao da jiang nan da xue cheng zhi ye gong si	71
+重庆交通大学	chong qing jiao tong da xue	128
+重庆交通大学学报	chong qing jiao tong da xue xue bao	5
+重庆市结构工程重点实验室	chong qing shi jie gou gong cheng zhong dian shi yan shi	2
+重庆西南水运工程科学研究所	chong qing xi nan shui yun gong cheng ke xue yan jiu suo	77
+船舶与海洋工程	chuan bo yu hai yang gong cheng	29
+大坪分部管理委员会	da ping fen bu guan li wei yuan hui	65
+党委副书记	dang wei fu shu ji	125
+党委书记	dang wei shu ji	127
+党委宣传统战部	dang wei xuan chuan tong zhan bu	94
+党委学生工作部	dang wei xue sheng gong zuo bu	89
+党委职能机构	dang wei zhi neng ji gou	101
+党委组织部	dang wei zu zhi bu	97
+地理信息系统	di li xin xi xi tong	37
+地质工程	di zhi gong cheng	38
+电气工程与自动化	dian qi gong cheng yu zi dong hua	23
+电子信息工程	dian zi xin xi gong cheng	16
+发展规划处	fa zhan gui hua chu	70
+附属及附设机构	fu shu ji fu she ji gou	75
+干部培训信息管理系统	gan bu pei xun xin xi guan li xi tong	96
+港口航道与海岸工程	gang kou hang dao yu hai an gong cheng	42
+高等教育研究所	gao deng jiao yu yan jiu suo	93
+工程管理	gong cheng guan li	36
+工程力学	gong cheng li xue	45
+工商管理	gong shang guan li	35
+工业设计	gong ye she ji	25
+管理学院	guan li xue yuan	115
+广播电视新闻学	guang bo dian shi xin wen xue	12
+广告学	guang gao xue	10
+国际合作与交流处	guo ji he zuo yu jiao liu chu	60
+国际经济与贸易	guo ji jing ji yu mao yi	18
+国有资产管理处	guo you zi chan guan li chu	72
+航海技术	hang hai ji shu	28
+航海学院	hang hai xue yuan	107
+航运管理	hang yun guan li	27
+河海学院	he hai xue yuan	116
+后勤服务总公司	hou qin fu wu zong gong si	73
+环境科学	huan jing ke xue	39
+黄明	huang ming	123
+基本建设处	ji ben jian she chu	68
+基础教育部	ji chu jiao yu bu	105
+机电与汽车工程学院	ji dian yu qi che gong cheng xue yuan	113
+计算机科学与技术	ji suan ji ke xue yu ji shu	17
+计算机与信息学院	ji suan ji yu xin xi xue yuan	112
+纪委办公室	ji wei ban gong shi	92
+机械电子工程	ji xie dian zi gong cheng	22
+机械设计制造及其自动化	ji xie she ji zhi zao ji qi zi dong hua	26
+继续教育学院	ji xu jiao yu xue yuan	102
+监察处	jian cha chu	91
+建筑学	jian zhu xue	47
+教辅及业务技术机构	jiao fu ji ye wu ji shu ji gou	100
+交通工程	jiao tong gong cheng	31
+交通运输	jiao tong yun shu	32
+交通运输学院	jiao tong yun shu xue yuan	114
+教务处	jiao wu chu	81
+教学管理系统	jiao xue guan li xi tong	80
+教学科研园区建设办公室	jiao xue ke yan yuan qu jian she ban gong shi	69
+教育技术中心	jiao yu ji shu zhong xin	98
+经济学	jing ji xue	19
+科技处	ke ji chu	78
+会计学	kuai ji xue	21
+李宝娣	li bao di	118
+理论与应用力学	li lun yu ying yong li xue	43
+离退休工作处	li tui xiu gong zuo chu	87
+理学院	li xue yuan	108
+刘伦	liu lun	126
+轮机工程	lun ji gong cheng	30
+旅游管理	lv you guan li	13
+南迁工作办公室	nan qian gong zuo ban gong shi	67
+桥梁结构工程交通行业交通部重点实验室	qiao liang jie gou gong cheng jiao tong hang ye jiao tong bu zhong dian shi yan shi	3
+群团组织	qun tuan zu zhi	56
+人事处	ren shi chu	83
+人文学院	ren wen xue yuan	109
+人武保卫处	ren wu bao wei chu	64
+日元贷款办公室	ri yuan dai kuan ban gong shi	57
+山区桥梁结构与材料教育部工程研究中心	shan qu qiao liang jie gou yu cai liao jiao yu bu gong cheng yan jiu zhong xin	1
+社会科学部	she hui ke xue bu	106
+审计处	shen ji chu	74
+市场营销	shi chang ying xiao	20
+实验教学及设备管理处	shi yan jiao xue ji she bei guan li chu	58
+数学与应用数学	shu xue yu ying yong shu xue	8
+水利水电工程	shui li shui dian gong cheng	40
+唐伯明	tang bo ming	124
+体育部	ti yu bu	104
+通信工程	tong xin gong cheng	15
+土木工程	tu mu gong cheng	49
+土木建筑学院	tu mu jian zhu xue yuan	117
+图书馆	tu shu guan	95
+外国语学院	wai guo yu xue yuan	110
+物流管理	wu liu guan li	33
+物资采供中心	wu zi cai gong zhong xin	61
+校党政办公室	xiao dang zheng ban gong shi	99
+校工会	xiao gong hui	54
+校纪委领导	xiao ji wei ling dao	120
+校纪委书记	xiao ji wei shu ji	119
+校科协	xiao ke xie	51
+校属科研机构	xiao shu ke yan ji gou	79
+校团委	xiao tuan wei	52
+校行政领导	xiao xing zheng ling dao	121
+校医院	xiao yi yuan	55
+信息管理与信息系统	xin xi guan li yu xin xi xi tong	34
+信息与计算科学	xin xi yu ji suan ke xue	9
+行政职能机构	xing zheng zhi neng ji gou	85
+学生慧园小区	xue sheng hui yuan xiao qu	84
+学生菁园小区	xue sheng jing yuan xiao qu	88
+学生社区管理机构	xue sheng she qu guan li ji gou	90
+学生雅园小区	xue sheng ya yuan xiao qu	86
+学生知园小区	xue sheng zhi yuan xiao qu	82
+学术刊物	xue shu kan wu	7
+学校专业介绍	xue xiao zhuan ye jie shao	50
+研究生部	yan jiu sheng bu	62
+艺术设计	yi shu she ji	11
+应用技术学院	ying yong ji shu xue yuan	103
+应用数学和力学	ying yong shu xue he li xue	6
+英语	ying yu	14
+幼儿园	you er yuan	53
+招生及毕业生就业工作处	zhao sheng ji bi ye sheng jiu ye gong zuo chu	66
+重点实验室	zhong dian shi yan shi	4
+周直	zhou zhi	122
+资产管理公司	zi chan guan li gong si	59
+资源环境与城乡规划管理	zi yuan huan jing yu cheng xiang gui hua guan li	41

@@ -1,0 +1,109 @@
+# 词库名称: 北京邮电大学【校园词库】
+# 词库分类: 校园词库
+# 词库描述: 官方推荐，2013年全新高校词库。
+# 词条样例: 宏福校区、枫蓝国际、明光桥北、征兵体检、北邮附近
+# 解析词数: 102
+# 解析异常: 0
+
+百花节	bai hua jie	50
+办公布告栏	ban gong bu gao lan	100
+北邮	bei you	37
+北邮附近	bei you fu jin	87
+北邮教务	bei you jiao wu	93
+北邮人	bei you ren	74
+北邮人论坛	bei you ren lun tan	102
+北邮人社区	bei you ren she qu	101
+北邮通	bei you tong	46
+北邮学报	bei you xue bao	76
+布告栏	bu gao lan	68
+炒邮网	chao you wang	61
+大果粒	da guo li	4
+大街网	da jie wang	5
+德育分	de yu fen	6
+电子工程学院	dian zi gong cheng xue yuan	7
+电子院	dian zi yuan	66
+多天线	duo tian xian	47
+枫蓝国际	feng lan guo ji	96
+枫叶红	feng ye hong	60
+福旺居	fu wang ju	64
+工信部	gong xin bu	8
+工学	gong xue	9
+光研院	guang yan yuan	55
+宏富	hong fu	29
+宏福	hong fu	36
+宏福校区	hong fu xiao qu	86
+鸿通楼	hong tong lou	57
+惠风餐厅	hui feng can ting	2
+蓟门桥东	ji men qiao dong	90
+计算机院	ji suan ji yuan	92
+教二	jiao er	10
+教工	jiao gong	11
+教三	jiao san	1
+教一	jiao yi	12
+今典花园	jin dian hua yuan	88
+阚凯力	kan kai li	3
+科研楼	ke yan lou	13
+篮俱杯	lan ju bei	43
+老食堂	lao shi tang	14
+楼上楼	lou shang lou	63
+码农	ma nong	15
+玛依食府	ma yi shi fu	27
+明光村	ming guang cun	56
+明光楼	ming guang lou	67
+明光桥	ming guang qiao	73
+明光桥北	ming guang qiao bei	97
+明光桥东	ming guang qiao dong	94
+明光桥南	ming guang qiao nan	95
+求职论坛	qiu zhi lun tan	83
+人文学院	ren wen xue yuan	16
+时光广场	shi guang guang chang	85
+世纪讲坛	shi ji jiang tan	80
+世纪学院	shi ji xue yuan	89
+首都大侠	shou du da xia	78
+输出第一	shu chu di yi	79
+四大名捕	si da ming bu	26
+四夕水	si xi shui	54
+太阳卡	tai yang ka	38
+通信	tong xin	17
+通信工程	tong xin gong cheng	18
+通信网	tong xin wang	70
+通信展	tong xin zhan	58
+通原	tong yuan	34
+网研院	wang yan yuan	65
+五月鲜花	wu yue xian hua	91
+西土城	xi tu cheng	72
+西土城路	xi tu cheng lu	98
+小松林	xiao song lin	62
+校务办	xiao wu ban	41
+校长杯	xiao zhang bei	25
+新科研楼	xin ke yan lou	19
+新食堂	xin shi tang	20
+信通	xin tong	35
+信通院	xin tong yuan	71
+信息黄埔	xin xi huang pu	77
+杏坛路	xing tan lu	59
+学八	xue ba	30
+学九	xue jiu	28
+学六	xue liu	32
+学六楼	xue liu lou	45
+学三	xue san	21
+学三楼	xue san lou	52
+学生布告栏	xue sheng bu gao lan	99
+学十	xue shi	31
+学十公寓	xue shi gong yu	75
+学十楼	xue shi lou	22
+学十三	xue shi san	69
+学十一	xue shi yi	51
+学术办	xue shu ban	39
+学四	xue si	33
+学四楼	xue si lou	49
+学五	xue wu	23
+学一楼	xue yi lou	44
+学苑超市	xue yuan chao shi	82
+学苑居	xue yuan ju	53
+学院日	xue yuan ri	40
+研究院	yan jiu yuan	24
+野人帮	ye ren bang	48
+院务办	yuan wu ban	42
+征兵体检	zheng bing ti jian	84
+智慧校园	zhi hui xiao yuan	81

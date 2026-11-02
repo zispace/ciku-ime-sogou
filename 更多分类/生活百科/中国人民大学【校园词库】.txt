@@ -1,0 +1,121 @@
+# 词库名称: 中国人民大学【校园词库】
+# 词库分类: 校园词库
+# 词库描述: 官方推荐，2013年全新高校词库。
+# 词条样例: 品知人大、财金、天地人大、青人、纪宝成、汉青
+# 解析词数: 114
+# 解析异常: 0
+
+北区食堂	bei qu shi tang	42
+泊星地	bo xing di	86
+财金	cai jin	107
+财政金融学院	cai zheng jin rong xue yuan	96
+曾湘泉	ceng xiang quan	23
+创新实验计划	chuang xin shi yan ji hua	63
+电子阅览室	dian zi yue lan shi	114
+东风六楼	dong feng liu lou	52
+东风七楼	dong feng qi lou	53
+风险控制部	feng xian kong zhi bu	8
+高礼	gao li	66
+歌影	ge ying	43
+歌影年华	ge ying nian hua	29
+歌之翼	ge zhi yi	7
+管理之星	guan li zhi xing	69
+国管	guo guan	56
+国学院	guo xue yuan	92
+汉青	han qing	98
+红二楼	hong er lou	70
+红三楼	hong san lou	79
+红一楼	hong yi lou	62
+汇贤	hui xian	81
+汇贤居	hui xian ju	15
+纪宝成	ji bao cheng	99
+集天	ji tian	84
+教二草坪	jiao er cao ping	24
+接力杯	jie li bei	18
+劳动人事	lao dong ren shi	54
+劳动人事学院	lao dong ren shi xue yuan	87
+劳关	lao guan	60
+劳关班	lao guan ban	1
+劳人	lao ren	94
+劳人院	lao ren yuan	77
+明德广场	ming de guang chang	32
+明德主楼	ming de zhu lou	59
+农发院	nong fa yuan	51
+培训一楼	pei xun yi lou	16
+品二	pin er	90
+品六	pin liu	103
+品三	pin san	19
+品四	pin si	67
+品五	pin wu	50
+品一	pin yi	88
+品园	pin yuan	112
+品园二楼	pin yuan er lou	10
+品园六楼	pin yuan liu lou	58
+品园一楼	pin yuan yi lou	37
+品知	pin zhi	108
+品知人大	pin zhi ren da	109
+青人	qing ren	101
+青人视频	qing ren shi pin	3
+清史所	qing shi suo	47
+求是楼	qiu shi lou	73
+求是石	qiu shi shi	25
+人大电影协会	ren da dian ying xie hui	11
+人大法学院	ren da fa xue yuan	33
+人大商学院	ren da shang xue yuan	45
+人大图书馆	ren da tu shu guan	68
+人大西门	ren da xi men	105
+人口班	ren kou ban	20
+人口学系	ren kou xue xi	17
+人民大学	ren min da xue	113
+人民大学西门	ren min da xue xi men	97
+人民大学站	ren min da xue zhan	21
+日知社	ri zhi she	26
+如论	ru lun	100
+如论讲堂	ru lun jiang tang	44
+商学楼	shang xue lou	30
+社工促进会	she gong cu jin hui	27
+社会学班	she hui xue ban	9
+社会与人口学院	she hui yu ren kou xue yuan	80
+社人	she ren	95
+世纪馆	shi ji guan	106
+数字人大	shu zi ren da	102
+水穿石	shui chuan shi	48
+天地人大	tian di ren da	104
+天使食府	tian shi shi fu	22
+团学办	tuan xue ban	55
+万泉河路	wan quan he lu	34
+网络新闻社	wang luo xin wen she	31
+网新	wang xin	93
+网新社	wang xin she	12
+吴珏	wu jue	61
+贤进楼	xian jin lou	36
+校史研究室	xiao shi yan jiu shi	57
+校友记	xiao you ji	74
+校园文化部	xiao yuan wen hua bu	2
+新闻楼	xin wen lou	4
+心宇社	xin yu she	46
+邢效斌	xing xiao bin	13
+学子居	xue zi ju	83
+逸夫会议中心	yi fu hui yi zhong xin	14
+一勺池	yi shao chi	78
+宜园	yi yuan	75
+张嘉宇	zhang jia yu	38
+知二	zhi er	71
+职发	zhi fa	76
+知三	zhi san	35
+知四	zhi si	82
+知味苑	zhi wei yuan	28
+知五	zhi wu	72
+知行	zhi xing	111
+知行二楼	zhi xing er lou	89
+知行三楼	zhi xing san lou	64
+知行四楼	zhi xing si lou	39
+知行五	zhi xing wu	5
+知行五楼	zhi xing wu lou	91
+知行一楼	zhi xing yi lou	85
+职业发展中心	zhi ye fa zhan zhong xin	49
+知一	zhi yi	65
+中关村大街	zhong guan cun da jie	110
+中区食堂	zhong qu shi tang	40
+紫金大厦	zi jin da sha	6
+紫藤园	zi teng yuan	41

@@ -1,0 +1,58 @@
+# 词库名称: 东营市实验中学学生姓名
+# 词库分类: 日常
+# 词库描述: 人名
+# 词条样例: 刘博文、谭一飒、郭心悦、王梦迪、张煦芊、董一鸣
+# 解析词数: 51
+# 解析异常: 0
+
+蔡世博	cai shi bo	1
+陈昱竹	chen yu zhu	15
+陈展桐	chen zhan tong	9
+程志豪	cheng zhi hao	45
+崔浩良	cui hao liang	27
+崔汇仑	cui hui lun	24
+邓玉慧	deng yu hui	6
+董一鸣	dong yi ming	34
+冯格蕾地	feng ge lei di	36
+谷雨瑄	gu yu xuan	7
+郭心悦	guo xin yue	43
+郭子湘	guo zi xiang	8
+韩露白	han lou bai	10
+黄辽睿	huang liao rui	13
+纪淑涵	ji shu han	40
+康润焕	kang run huan	38
+李炳润	li bing run	11
+李一凡	li yi fan	14
+李子超	li zi chao	29
+刘博文	liu bo wen	51
+刘箐翔	liu jing xiang	46
+刘雅楠	liu ya nan	2
+刘悦欣	liu yue xin	3
+马佳宁	ma jia ning	25
+庞吉凯	pang ji kai	31
+秦鹭赢	qin lu ying	30
+时铭宇	shi ming yu	33
+宋雅涵	song ya han	19
+宋梓阳	song zi yang	12
+苏启越	su qi yue	23
+谭轩宇	tan xuan yu	48
+谭一飒	tan yi sa	44
+田佳鑫	tian jia xin	20
+王梦迪	wang meng di	42
+王明硕	wang ming shuo	35
+王文轩	wang wen xuan	50
+王学智	wang xue zhi	37
+王一心	wang yi xin	17
+吴晓雨	wu xiao yu	41
+徐启鑫	xu qi xin	47
+杨晗锐	yang han rui	18
+杨若茜	yang ruo qian	21
+于子康	yu zi kang	28
+袁文芮	yuan wen rui	16
+张嘉琪	zhang jia qi	5
+张举臣	zhang ju chen	26
+张欣悦	zhang xin yue	4
+张煦芊	zhang xu qian	39
+周睿智	zhou rui zhi	32
+周彦龙	zhou yan long	49
+周以诺	zhou yi nuo	22

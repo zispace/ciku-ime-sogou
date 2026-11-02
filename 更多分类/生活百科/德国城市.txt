@@ -1,0 +1,57 @@
+# 词库名称: 德国城市
+# 词库分类: 旅游
+# 词库描述: 涉外旅游往往涉及很多境外城市名称，我就来整理下吧
+# 词条样例: 海德堡、特里尔市、波茨坦、汉诺威、波恩
+# 解析词数: 50
+# 解析异常: 0
+
+埃尔富特	ai er fu te	33
+埃森	ai sen	32
+安贝格	an bei ge	28
+奥格斯堡	ao ge si bao	30
+巴登巴登	ba deng ba deng	26
+巴伐利亚州	ba fa li ya zhou	1
+巴特萨罗夫	ba te sa luo fu	27
+比勒费尔德	bi le fei er de	16
+波茨坦	bo ci tan	43
+波恩	bo en	41
+柏林	bo lin	2
+不来梅	bu lai mei	39
+不伦瑞克	bu lun rui ke	40
+达姆施塔特	da mu shi ta te	5
+德累斯顿	de lei si dun	22
+杜塞尔多夫	du sai er duo fu	49
+杜伊斯堡	du yi si bao	17
+多特蒙德	duo te meng de	31
+腓特烈斯哈芬	fei te lie si ha fen	10
+弗赖堡	fu lai bao	23
+哈勒	ha le	34
+海德堡	hai de bao	47
+海利根达姆	hai li gen da mu	15
+汉诺威	han nuo wei	42
+卡尔斯鲁厄	ka er si lu e	36
+卡塞尔	ka sai er	37
+开姆尼茨	kai mu ni ci	24
+康斯坦茨	kang si tan ci	25
+科特布斯	ke te bu si	14
+莱比锡	lai bi xi	9
+郎道	lang dao	18
+罗森海姆	luo sen hai mu	12
+罗依特林根	luo yi te lin gen	13
+吕贝克	lv bei ke	35
+吕德茨海姆	lv de ci hai mu	50
+马格德堡	ma ge de bao	4
+曼海姆	man hai mu	19
+美因茨	mei yin ci	11
+明斯特	ming si te	21
+慕尼黑	mu ni hei	3
+纽伦堡	niu lun bao	48
+诺依斯	nuo yi si	7
+普福尔茨海姆	pu fu er ci hai mu	20
+萨尔布吕肯	sa er bu lv ken	8
+斯图加特	si tu jia te	46
+特里尔市	te li er shi	45
+魏玛	wei ma	44
+威斯巴登	wei si ba deng	29
+乌尔姆	wu er mu	38
+辛德芬根	xin de fen gen	6

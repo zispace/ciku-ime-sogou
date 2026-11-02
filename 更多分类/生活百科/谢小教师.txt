@@ -1,0 +1,151 @@
+# 词库名称: 谢小教师
+# 词库分类: 教育类
+# 词库描述: 名单
+# 词条样例: 张荣、王大秀、黄玲玲、朱红英、张艳
+# 解析词数: 144
+# 解析异常: 0
+
+敖华明	ao hua ming	65
+白英	bai ying	136
+曾娴瑜	ceng xian yu	135
+陈国强	chen guo qiang	132
+陈静秋	chen jing qiu	143
+陈文梅	chen wen mei	71
+陈燕	chen yan	115
+陈瑜	chen yu	109
+代成容	dai cheng rong	28
+代开明	dai kai ming	3
+代丽娟	dai li juan	62
+邓健	deng jian	102
+邓丽	deng li	37
+丁杰	ding jie	16
+丁伟健	ding wei jian	34
+杜朝秀	du chao xiu	138
+杜渝红	du yu hong	96
+段蔚梅	duan wei mei	36
+封庆	feng qing	11
+甘艳红	gan yan hong	12
+高波	gao bo	133
+谷艳	gu yan	125
+桂燕	gui yan	33
+郭华	guo hua	69
+郭旗	guo qi	38
+韩晴渝	han qing yu	101
+何军	he jun	105
+贺琼	he qiong	87
+洪霞	hong xia	100
+胡城乡	hu cheng xiang	41
+胡文彬	hu wen bin	46
+黄玲玲	huang ling ling	139
+黄朴	huang pu	79
+蒋红	jiang hong	55
+赖世惠	lai shi hui	47
+雷云桂	lei yun gui	61
+李昌渝	li chang yu	124
+李洪琴	li hong qin	94
+李洁	li jie	95
+李葵	li kui	117
+李琦	li qi	123
+李晓琼	li xiao qiong	60
+李云竹	li yun zhu	9
+李征	li zheng	42
+廖娅莉	liao ya li	64
+刘冬梅	liu dong mei	119
+刘激静	liu ji jing	86
+刘希娅	liu xi ya	68
+刘焰	liu yan	32
+刘燕	liu yan	80
+罗金玉	luo jin yu	70
+罗利佳	luo li jia	22
+罗其燕	luo qi yan	20
+罗诗会	luo shi hui	57
+罗世维	luo shi wei	114
+罗伟	luo wei	50
+罗雪莲	luo xue lian	52
+马春	ma chun	49
+马丹	ma dan	129
+马杰	ma jie	84
+毛樱	mao ying	5
+莫春莉	mo chun li	8
+牟丹	mou dan	74
+欧宏	ou hong	26
+彭彦林	peng yan lin	113
+彭政	peng zheng	76
+亓婷	qi ting	18
+钱智	qian zhi	17
+瞿泽君	qu ze jun	31
+任路艳	ren lu yan	116
+荣雪梅	rong xue mei	118
+施立	shi li	4
+石瑛英	shi ying ying	122
+苏公棻	su gong fen	144
+苏敏	su min	43
+孙正英	sun zheng ying	107
+谭美	tan mei	44
+唐静	tang jing	92
+陶燕	tao yan	66
+滕强强	teng qiang qiang	1
+童立韵	tong li yun	130
+万李	wan li	131
+万木丹	wan mu dan	112
+王大秀	wang da xiu	141
+王琴	wang qin	120
+王歆	wang xin	45
+王娅	wang ya	58
+王英	wang ying	7
+王莹	wang ying	30
+文光会	wen guang hui	10
+巫静	wu jing	97
+伍丽霞	wu li xia	54
+吴曼	wu man	89
+吴清琼	wu qing qiong	140
+吴晴漪	wu qing yi	91
+吴世昌	wu shi chang	6
+吴瑕	wu xia	29
+吴永栋	wu yong dong	51
+鲜春	xian chun	35
+肖璐	xiao lu	99
+肖颖	xiao ying	103
+谢典	xie dian	93
+严梅	yan mei	40
+杨必亮	yang bi liang	39
+杨春燕	yang chun yan	108
+杨帆	yang fan	19
+杨光荣	yang guang rong	121
+杨静	yang jing	2
+杨丽	yang li	85
+杨玲	yang ling	88
+杨倩	yang qian	24
+杨姗姗	yang shan shan	98
+杨永财	yang yong cai	111
+杨媛	yang yuan	78
+叶波	ye bo	72
+余登玲	yu deng ling	27
+余官英	yu guan ying	134
+余素珍	yu su zhen	82
+岳婷	yue ting	63
+张家茜	zhang jia qian	25
+张静	zhang jing	23
+张丽	zhang li	48
+张力	zhang li	15
+张凌凌	zhang ling ling	81
+张荣	zhang rong	142
+张翔	zhang xiang	73
+张艳	zhang yan	128
+张燕	zhang yan	110
+赵春花	zhao chun hua	77
+赵东	zhao dong	104
+赵丽	zhao li	127
+赵晓岚	zhao xiao lan	83
+赵晓敏	zhao xiao min	53
+赵小琴	zhao xiao qin	13
+郑继	zheng ji	14
+郑未	zheng wei	56
+郑臻	zheng zhen	67
+周晋丹	zhou jin dan	90
+周梅	zhou mei	126
+周咏	zhou yong	21
+周于琳	zhou yu lin	75
+周政敏	zhou zheng min	106
+朱红英	zhu hong ying	137
+邹贤莲	zou xian lian	59

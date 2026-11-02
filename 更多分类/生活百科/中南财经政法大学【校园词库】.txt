@@ -1,0 +1,102 @@
+# 词库名称: 中南财经政法大学【校园词库】
+# 词库分类: 校园词库
+# 词库描述: 官方推荐，2013年全新高校词库。
+# 词条样例: 中南财经政法大学、环湖、南湖校区、浓情中南、中南财大、临湖
+# 解析词数: 95
+# 解析异常: 0
+
+爱心部	ai xin bu	7
+爱心事业部	ai xin shi ye bu	27
+边管	bian guan	45
+博文杯	bo wen bei	82
+财经政法	cai jing zheng fa	78
+财经政法大学	cai jing zheng fa da xue	76
+财税史	cai shui shi	16
+财政税务学院	cai zheng shui wu xue yuan	34
+茶山刘	cha shan liu	89
+道德文明奖	dao de wen ming jiang	50
+德协	de xie	19
+东林外庐	dong lin wai lu	6
+东山头	dong shan tou	87
+法商研究	fa shang yan jiu	24
+法通	fa tong	62
+法学通论	fa xue tong lun	47
+共响	gong xiang	35
+管理学通论	guan li xue tong lun	26
+管通	guan tong	57
+光谷音乐节	guang gu yin yue jie	17
+弘博路	hong bo lu	43
+环湖	huan hu	93
+环湖公寓	huan hu gong yu	60
+环湖六栋	huan hu liu dong	2
+会院	hui yuan	66
+交谊舞大赛	jiao yi wu da sai	20
+津发	jin fa	73
+津发小区	jin fa xiao qu	36
+金融之星	jin rong zhi xing	3
+九孔桥	jiu kong qiao	30
+旧体	jiu ti	65
+康腾杯	kang teng bei	23
+临湖	lin hu	77
+临湖公寓	lin hu gong yu	9
+临湖四栋	lin hu si dong	10
+庙山小区	miao shan xiao qu	42
+南湖春	nan hu chun	32
+南湖大道	nan hu da dao	61
+南湖会堂	nan hu hui tang	70
+南湖南路	nan hu nan lu	83
+南湖南路一号	nan hu nan lu yi hao	55
+南湖王子	nan hu wang zi	4
+南湖校区	nan hu xiao qu	92
+浓情	nong qing	91
+浓情中南	nong qing zhong nan	90
+桥楼	qiao lou	68
+清水园	qing shui yuan	31
+清水源	qing shui yuan	41
+山北杨	shan bei yang	59
+苫良	shan liang	11
+上尚	shang shang	63
+上尚造型	shang shang zao xing	12
+声之韵	sheng zhi yun	69
+收发中心	shou fa zhong xin	18
+首义	shou yi	75
+送毕	song bi	79
+送毕晚会	song bi wan hui	25
+统数	tong shu	44
+文波	wen bo	84
+文澜	wen lan	81
+文澜楼	wen lan lou	13
+文澜新闻网	wen lan xin wen wang	14
+文泉	wen quan	80
+文泉楼	wen quan lou	48
+文泰	wen tai	94
+文泰楼	wen tai lou	21
+文潭楼	wen tan lou	33
+文体佳绩奖	wen ti jia ji jiang	28
+文添	wen tian	64
+文治楼	wen zhi lou	51
+武汉学院	wu han xue yuan	39
+五羊广场	wu yang guang chang	37
+希贤杯	xi xian bei	54
+希贤岭	xi xian ling	38
+小南湖	xiao nan hu	52
+晓南湖	xiao nan hu	67
+校志协	xiao zhi xie	53
+信息网络部	xin xi wang luo bu	15
+新小康	xin xiao kang	40
+新小康协会	xin xiao kang xie hui	5
+刑事司法	xing shi si fa	29
+刑事司法学院	xing shi si fa xue yuan	58
+刑司	xing si	71
+杨奔	yang ben	49
+以案说法	yi an shuo fa	46
+涨渡湖	zhang du hu	22
+政院路	zheng yuan lu	74
+中和信	zhong he xin	1
+中南财大	zhong nan cai da	88
+中南财经	zhong nan cai jing	86
+中南财经政法	zhong nan cai jing zheng fa	85
+中南财经政法大学	zhong nan cai jing zheng fa da xue	95
+中南大	zhong nan da	72
+中南在线	zhong nan zai xian	8
+中原楼	zhong yuan lou	56

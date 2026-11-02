@@ -1,0 +1,73 @@
+# 词库名称: 山东政法学院警官学院
+# 词库分类: 教育类
+# 词库描述: 为山东政法学院警官学院常用词
+# 词条样例: 一中队二区队、区队长、一中队一区队、三区队
+# 解析词数: 66
+# 解析异常: 0
+
+操行量化	cao xing liang hua	3
+陈阳	chen yang	41
+传统文化	chuan tong wen hua	11
+创品牌专业	chuang pin pai zhuan ye	54
+德育规划	de yu gui hua	14
+队列会操	dui lie hui cao	13
+二区队	er qu dui	58
+二中队	er zhong dui	64
+冯硕	feng shuo	30
+高季鹏	gao ji peng	38
+公续亮	gong xu liang	24
+郭静	guo jing	18
+韩磊	han lei	16
+韩帅	han shuai	34
+韩小龙	han xiao long	42
+郝鹏	hao peng	20
+黄佳君	huang jia jun	44
+纪保	ji bao	47
+纪保部长	ji bao bu zhang	49
+纪保委员	ji bao wei yuan	48
+建精品学院	jian jing pin xue yuan	53
+监狱学	jian yu xue	51
+金波	jin bo	33
+寇宇	kou yu	36
+李金忠	li jin zhong	22
+离校	li xiao	2
+量化成绩	liang hua cheng ji	4
+量化考核	liang hua kao he	5
+刘承明	liu cheng ming	17
+留宿	liu su	1
+刘学梅	liu xue mei	19
+吕恺	lv kai	28
+内务	nei wu	9
+聂微	nie wei	45
+区队长	qu dui zhang	52
+三区队	san qu dui	57
+山东政法学院警官学院	shan dong zheng fa xue yuan jing guan xue yuan	66
+山东政法学院警官学院团总支	shan dong zheng fa xue yuan jing guan xue yuan tuan zong zhi	6
+双学活动	shuang xue huo dong	12
+四区队	si qu dui	56
+宋浩	song hao	32
+苏浩	su hao	29
+孙金东	sun jin dong	15
+孙宪立	sun xian li	46
+田泽兰	tian ze lan	35
+王昌春	wang chang chun	23
+吴晓龙	wu xiao long	26
+袭著君	xi zhu jun	43
+夏国瑞	xia guo rui	25
+辛大为	xin da wei	40
+徐存伟	xu cun wei	21
+严而不死活而不乱	yan er bu si huo er bu luan	55
+杨健	yang jian	31
+杨盛明	yang sheng ming	37
+杨学武	yang xue wu	7
+一区队	yi qu dui	59
+一中队	yi zhong dui	65
+一中队二区队	yi zhong dui er qu dui	62
+一中队三区队	yi zhong dui san qu dui	61
+一中队四区队	yi zhong dui si qu dui	60
+一中队一区队	yi zhong dui yi qu dui	63
+袁清华	yuan qing hua	39
+张文静	zhang wen jing	27
+中队团学干部	zhong dui tuan xue gan bu	10
+中队长	zhong dui zhang	50
+总务办	zong wu ban	8

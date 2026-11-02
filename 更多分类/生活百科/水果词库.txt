@@ -1,0 +1,100 @@
+# 词库名称: 水果词库
+# 词库分类: 饮食
+# 词库描述: 欢迎补充
+# 词条样例: 杏仁、苹果、苹果皮、杏子、酸橙
+# 解析词数: 93
+# 解析异常: 0
+
+白果	bai guo	46
+板栗	ban li	69
+槟榔子	bing lang zi	84
+菠萝	bo luo	7
+醋粟	cu su	61
+袋装水果	dai zhuang shui guo	47
+砀山梨	dang shan li	59
+干果	gan guo	55
+柑桔	gan ju	26
+柑桔皮	gan ju pi	12
+橄榄	gan lan	13
+公爵樱桃	gong jue ying tao	54
+罐头水果	guan tou shui guo	75
+桂圆	gui yuan	31
+桂圆肉	gui yuan rou	29
+哈密瓜	ha mi gua	39
+海棠果	hai tang guo	80
+黑莓	hei mei	77
+黑樱桃	hei ying tao	23
+红橙	hong cheng	76
+坚果	jian guo	17
+坚果壳	jian guo ke	15
+坚果仁	jian guo ren	16
+金桔	jin jie	62
+烂果	lan guo	57
+梨	li	9
+李杏	li xing	5
+荔枝	li zhi	33
+荔枝皮	li zhi pi	32
+李子	li zi	6
+栗子	li zi	70
+龙眼	long yan	30
+龙眼肉	long yan rou	28
+芒果	mang guo	25
+毛桃	mao tao	56
+猕猴桃	mi hou tao	67
+木瓜	mu gua	11
+柠檬	ning meng	34
+欧查果	ou cha guo	24
+蟠桃	pan tao	51
+枇杷	pi pa	27
+苹果	ping guo	91
+苹果核	ping guo he	90
+苹果皮	ping guo pi	88
+苹果汁	ping guo zhi	89
+葡萄	pu tao	44
+葡萄核	pu tao he	41
+葡萄皮	pu tao pi	42
+葡萄汁	pu tao zhi	43
+脐橙	qi cheng	19
+青梅	qing mei	40
+仁	ren	35
+肉质果	rou zhi guo	50
+桑椹	sang shen	22
+沙枣	sha zao	14
+山核桃	shan he tao	66
+山毛榉坚果	shan mao ju jian guo	81
+山楂	shan zha	37
+山楂果	shan zha guo	38
+石榴	shi liu	4
+柿子	shi zi	8
+水果词汇	shui guo ci hui	93
+水果商	shui guo shang	48
+水蜜桃	shui mi tao	36
+酸橙	suan cheng	78
+桃子	tao zi	10
+甜瓜	tian gua	20
+文旦	wen dan	2
+无花果	wu hua guo	53
+西洋李子	xi yang li zi	60
+鲜荔枝	xian li zhi	49
+香瓜	xiang gua	21
+香蕉	xiang jiao	83
+香蕉皮	xiang jiao pi	82
+杏核	xing he	85
+杏仁	xing ren	92
+杏肉	xing rou	86
+杏子	xing zi	87
+杨梅	yang mei	1
+杨桃	yang tao	74
+椰奶	ye nai	64
+椰子	ye zi	65
+椰子汁	ye zi zhi	63
+银杏	yin xing	45
+樱桃	ying tao	73
+樱桃核	ying tao he	72
+樱桃肉	ying tao rou	71
+油桃	you tao	18
+柚子	you zi	3
+越桔	yue jie	79
+枣	zao	68
+枣核	zao he	58
+榛子	zhen zi	52

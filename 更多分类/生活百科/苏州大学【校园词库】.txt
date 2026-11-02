@@ -1,0 +1,64 @@
+# 词库名称: 苏州大学【校园词库】
+# 词库分类: 校园词库
+# 词库描述: 官方推荐，2013年全新高校词库。
+# 词条样例: 苏大独墅湖校区、凤凰传媒学院、江苏省苏州市、独墅湖高教区、苏大东校区、王健法学院
+# 解析词数: 57
+# 解析异常: 0
+
+白鹭园	bai lu yuan	14
+白马涧	bai ma jian	9
+材化部	cai hua bu	19
+沧浪区	cang lang qu	24
+醋坊桥	cu fang qiao	8
+东吴饭店	dong wu fan dian	28
+东吴桥	dong wu qiao	13
+独墅湖高教区	du shu hu gao jiao qu	50
+独墅湖校区	du shu hu xiao qu	47
+独墅湖影剧院	du shu hu ying ju yuan	53
+凤凰传媒	feng huang chuan mei	27
+凤凰传媒学院	feng huang chuan mei xue yuan	52
+葑门	feng men	4
+附一院	fu yi yuan	22
+干将东路	gan jiang dong lu	31
+干将路	gan jiang lu	16
+干将西路	gan jiang xi lu	26
+高教区	gao jiao qu	23
+观前	guan qian	7
+后庄	hou zhuang	5
+江苏省苏州市	jiang su sheng su zhou shi	51
+科文中心	ke wen zhong xin	36
+乐桥	le qiao	2
+李公堤	li gong di	15
+邻里中心	lin li zhong xin	32
+凌云楼	ling yun lou	17
+仁爱路	ren ai lu	20
+三香路	san xiang lu	12
+石橋	shi qiao	1
+十全街	shi quan jie	21
+十梓街	shi zi jie	25
+苏大北校区	su da bei xiao qu	39
+苏大东校区	su da dong xiao qu	46
+苏大独墅湖	su da du shu hu	40
+苏大独墅湖校区	su da du shu hu xiao qu	54
+苏大附一院	su da fu yi yuan	38
+苏大图书馆	su da tu shu guan	45
+苏大研究生	su da yan jiu sheng	42
+苏大研究生部	su da yan jiu sheng bu	48
+苏州百姓网	su zhou bai xing wang	43
+苏州大学	su zhou da xue	37
+苏州大学东校区	su zhou da xue dong xiao qu	56
+苏州大学独墅湖	su zhou da xue du shu hu	55
+苏州大学学报	su zhou da xue xue bao	49
+苏州地图	su zhou di tu	34
+苏州公交	su zhou gong jiao	35
+苏州汽车站	su zhou qi che zhan	41
+天平山	tian ping shan	18
+王健法学院	wang jian fa xue yuan	44
+文星广场	wen xing guang chang	33
+文正教务	wen zheng jiao wu	29
+文正学院	wen zheng xue yuan	30
+文综楼	wen zong lou	10
+物科院	wu ke yuan	11
+西交利物浦大学	xi jiao li wu pu da xue	57
+相门	xiang men	6
+斜塘	xie tang	3

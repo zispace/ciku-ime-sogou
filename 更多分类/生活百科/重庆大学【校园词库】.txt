@@ -1,0 +1,111 @@
+# 词库名称: 重庆大学【校园词库】
+# 词库分类: 校园词库
+# 词库描述: 官方推荐，2013年全新高校词库。
+# 词条样例: 重庆大学、虎溪、虎溪校区、兰园、欣阳广场、黑山谷
+# 解析词数: 104
+# 解析异常: 0
+
+百舍	bai she	75
+半更	ban geng	74
+半月楼	ban yue lou	68
+苍梧县	cang wu xian	42
+城科	cheng ke	61
+城科院	cheng ke yuan	81
+城市建设与环境工程	cheng shi jian she yu huan jing gong cheng	21
+城市科技学院	cheng shi ke ji xue yuan	34
+重庆大学	chong qing da xue	104
+重庆大学城	chong qing da xue cheng	26
+重庆大学城市科技学院	chong qing da xue cheng shi ke ji xue yuan	69
+重庆大学虎溪校区	chong qing da xue hu xi xiao qu	52
+重庆大学就业信息网	chong qing da xue jiu ye xin xi wang	56
+重庆大学美视电影学院	chong qing da xue mei shi dian ying xue yuan	19
+重庆大学数字图书馆	chong qing da xue shu zi tu shu guan	29
+重庆大学图书馆	chong qing da xue tu shu guan	14
+重庆大学团委	chong qing da xue tuan wei	4
+重庆大学学报	chong qing da xue xue bao	2
+重庆大学学工部	chong qing da xue xue gong bu	20
+重庆大学研究生	chong qing da xue yan jiu sheng	13
+重庆大学研究生院	chong qing da xue yan jiu sheng yuan	65
+重庆地区	chong qing di qu	27
+重庆地图	chong qing di tu	55
+重庆电力公司	chong qing dian li gong si	9
+重庆公交	chong qing gong jiao	67
+重庆科技馆	chong qing ke ji guan	7
+重庆市沙坪坝区	chong qing shi sha ping ba qu	41
+重庆天气	chong qing tian qi	73
+重庆图书馆	chong qing tu shu guan	3
+重庆银行	chong qing yin hang	77
+重邮信科	chong you xin ke	12
+动力工程学院	dong li gong cheng xue yuan	8
+二综	er zong	79
+歌乐	ge le	44
+歌乐山	ge le shan	97
+工培中心	gong pei zhong xin	25
+光电工程学院	guang dian gong cheng xue yuan	48
+光电之星	guang dian zhi xing	6
+汉渝路	han yu lu	78
+黑山谷	hei shan gu	86
+弘深	hong shen	80
+弘深学院	hong shen xue yuan	17
+虎溪	hu xi	102
+虎溪杯	hu xi bei	1
+虎溪共享	hu xi gong xiang	87
+沪西校区	hu xi xiao qu	32
+虎溪校区	hu xi xiao qu	94
+虎溪镇	hu xi zhen	15
+煌华	huang hua	37
+建管学院	jian guan xue yuan	72
+建设管理	jian she guan li	51
+建设管理与房地产学院	jian she guan li yu fang di chan xue yuan	54
+建筑城规学院	jian zhu cheng gui xue yuan	11
+建专	jian zhuan	40
+科研训练计划	ke yan xun lian ji hua	24
+兰园	lan yuan	90
+老子哲学	lao zi zhe xue	28
+丽苑	li yuan	35
+麦香园	mai xiang yuan	70
+贸行	mao xing	92
+贸行学院	mao xing xue yuan	64
+贸易与行政学院	mao yi yu xing zheng xue yuan	59
+美视	mei shi	62
+美视电影学院	mei shi dian ying xue yuan	71
+煤院	mei yuan	38
+民主湖	min zhu hu	101
+民主湖论坛	min zhu hu lun tan	63
+民主湖资源站	min zhu hu zi yuan zhan	5
+明珠湖	ming zhu hu	76
+凝眸行动	ning mou xing dong	84
+奇火锅	qi huo guo	47
+汽研院	qi yan yuan	39
+清水江	qing shui jiang	58
+三峡广场	san xia guang chang	99
+沙坪坝	sha ping ba	103
+沙坪坝区	sha ping ba qu	100
+沙杨路	sha yang lu	85
+沙正街	sha zheng jie	95
+沙中路	sha zhong lu	83
+生命科学研究	sheng ming ke xue yan jiu	16
+石门大桥	shi men da qiao	31
+十舍	shi she	89
+似家心怡	si jia xin yi	18
+松林坡	song lin po	45
+松四	song si	60
+松一	song yi	53
+文学与新闻传媒学院	wen xue yu xin wen chuan mei xue yuan	33
+熙街	xi jie	93
+小龙坎	xiao long kan	82
+协信	xie xin	91
+欣阳广场	xin yang guang chang	88
+羊皮书	yang pi shu	43
+赢在重大	ying zai zhong da	46
+优异生	you yi sheng	66
+重大教务	zhong da jiao wu	96
+重大教务网	zhong da jiao wu wang	49
+重大教学	zhong da jiao xue	98
+重大教学网	zhong da jiao xue wang	22
+重大就业信息网	zhong da jiu ye xin xi wang	50
+重大数字图书馆	zhong da shu zi tu shu guan	10
+重大图书馆	zhong da tu shu guan	57
+重大新闻网	zhong da xin wen wang	30
+重大中门	zhong da zhong men	36
+综合实验大楼	zong he shi yan da lou	23

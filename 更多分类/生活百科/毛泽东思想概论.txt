@@ -1,0 +1,85 @@
+# 词库名称: 毛泽东思想概论
+# 词库分类: 教育类
+# 词库描述: 毛泽东思想概论中的词语
+# 词条样例: 相互联系、不可避免、明确立场、工农革命、革命武装
+# 解析词数: 78
+# 解析异常: 0
+
+爱国民主人士	ai guo min zhu ren shi	58
+必要条件	bi yao tiao jian	70
+不可避免	bu ke bi mian	71
+残酷剥削	can ku bo xue	42
+大国沙文主义	da guo sha wen zhu yi	62
+第五次反围剿	di wu ci fan wei jiao	24
+封建军阀	feng jian jun fa	12
+辅助农工	fu zhu nong gong	48
+各个歼灭	ge ge jian mie	27
+革命武装	ge ming wu zhuang	65
+根本大法	gen ben da fa	30
+共存共荣	gong cun gong rong	14
+工农革命	gong nong ge ming	66
+工农民主统一战线	gong nong min zhu tong yi zhan xian	21
+官僚资本主义	guan liao zi ben zhu yi	2
+国共合作	guo gong he zuo	17
+国际地位	guo ji di wei	69
+国民革命联合战线	guo min ge ming lian he zhan xian	22
+好好学习	hao hao xue xi	45
+好好学习天天向上	hao hao xue xi tian tian xiang shang	46
+合乎逻辑	he hu luo ji	60
+和平共处五项原则	he ping gong chu wu xiang yuan ze	55
+和平建国	he ping jian guo	43
+互不干涉内政	hu bu gan she nei zheng	51
+互不侵犯	hu bu qin fan	52
+互相监督	hu xiang jian du	16
+基本方针	ji ben fang zhen	7
+集中兵力	ji zhong bing li	26
+歼灭敌人	jian mie di ren	34
+蒋家王朝	jiang jia wang chao	25
+进步势力	jin bu shi li	19
+精华所在	jing hua suo zai	1
+经济利益	jing ji li yi	3
+九一八事变	jiu yi ba shi bian	39
+具体问题具体分析	ju ti wen ti ju ti fen xi	68
+抗日民族统一战线	kang ri min zu tong yi zhan xian	20
+克己为公	ke ji wei gong	13
+立场观点方法	li chang guan dian fang fa	10
+联俄联共	lian e lian gong	47
+领土主权	ling tu zhu quan	53
+马恩列斯	ma en lie si	74
+矛盾统一	mao dun tong yi	72
+毛泽东思想概论	mao ze dong si xiang gai lun	75
+民族资产阶级	min zu zi chan jie ji	9
+明确立场	ming que li chang	67
+内线外线	nei xian wai xian	37
+亲子教育	qin zi jiao yu	4
+全国人民代表大会	quan guo ren min dai biao da hui	56
+全面进攻	quan mian jin gong	36
+人民民主统一战线	ren min min zhu tong yi zhan xian	23
+人民民主专政	ren min min zhu zhuan zheng	59
+三个臭皮匠	san ge chou pi jiang	31
+三个世界	san ge shi jie	61
+三十六计	san shi liu ji	32
+双百方针	shuang bai fang zhen	63
+思想概论	si xiang gai lun	76
+苏维埃	su wei ai	50
+台盟中央	tai meng zhong yang	8
+统战工作	tong zhan gong zuo	11
+顽固势力	wan gu shi li	18
+万隆会议	wan long hui yi	54
+无产阶级专政	wu chan jie ji zhuan zheng	57
+五卅惨案	wu sa can an	40
+五三惨案	wu san can an	41
+相互联系	xiang hu lian xi	73
+有理有力有节	you li you li you jie	64
+迂回战术	yu hui zhan shu	33
+战略防御	zhan lue fang yu	28
+战略进攻	zhan lue jin gong	29
+战略战术	zhan lue zhan shu	38
+政策措施	zheng ce cuo shi	5
+政治纲领	zheng zhi gang ling	6
+政治特权	zheng zhi te quan	44
+政治协商	zheng zhi xie shang	15
+重点进攻	zhong dian jin gong	35
+中华苏维埃	zhong hua su wei ai	49
+追求真理	zhui qiu zhen li	77
+自学考试大纲	zi xue kao shi da gang	78

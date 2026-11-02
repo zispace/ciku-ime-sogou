@@ -1,0 +1,85 @@
+# 词库名称: 3班4班学生名单
+# 词库分类: 办公文教
+# 词库描述: 管理班级
+# 词条样例: 马妍熙、路子涵、黄佳欣、王嘉菁、徐嘉悦
+# 解析词数: 78
+# 解析异常: 0
+
+包艺涵	bao yi han	24
+曾朝政	ceng chao zheng	52
+车一萱	che yi xuan	15
+陈锦徽	chen jin hui	66
+陈俊溢	chen jun yi	49
+陈宇星	chen yu xing	65
+邓博杰	deng bo jie	71
+董佳欢	dong jia huan	14
+东锦华	dong jin hua	33
+杜方然	du fang ran	5
+杜骁袁	du xiao yuan	26
+冯鹏展	feng peng zhan	64
+高国豪	gao guo hao	4
+郭帅良	guo shuai liang	22
+郭怡涵	guo yi han	23
+黄佳欣	huang jia xin	75
+贾冠儒	jia guan ru	39
+李浩源	li hao yuan	46
+李佳敏	li jia min	54
+李晋泽	li jin ze	60
+李甜甜	li tian tian	28
+李宇娟	li yu juan	2
+李紫漠	li zi mo	16
+刘建霆	liu jian ting	17
+刘锦彤	liu jin tong	8
+刘栩诚	liu xu cheng	36
+刘亚宁	liu ya ning	19
+刘泽轩	liu ze xuan	57
+路子涵	lu zi han	76
+骆誉满	luo yu man	55
+马妍熙	ma yan xi	78
+孟嘉琪	meng jia qi	44
+孟怡茜	meng yi qian	63
+孟依彤	meng yi tong	56
+孟煜杰	meng yu jie	31
+苗轩溥	miao xuan pu	1
+牛丽娜	niu li na	30
+潘意龙	pan yi long	7
+齐奥泽	qi ao ze	11
+戚宇帆	qi yu fan	58
+邵鸿泽	shao hong ze	21
+宋少虎	song shao hu	51
+孙佳慧	sun jia hui	62
+田健旗	tian jian qi	25
+田梓琳	tian zi lin	69
+王凡硕	wang fan shuo	47
+王佳成	wang jia cheng	12
+王佳慧	wang jia hui	67
+王嘉菁	wang jia jing	72
+王腾辉	wang teng hui	45
+王子涵	wang zi han	53
+韦泽宇	wei ze yu	10
+吴思瑜	wu si yu	43
+武子雄	wu zi xiong	32
+谢舒帆	xie shu fan	50
+谢子浩	xie zi hao	18
+徐嘉悦	xu jia yue	68
+许志彬	xu zhi bin	13
+杨玺琳	yang xi lin	48
+杨以清	yang yi qing	41
+杨雨佳	yang yu jia	40
+姚则君	yao ze jun	74
+袁楚婷	yuan chu ting	9
+翟梓萌	zhai zi meng	59
+张珂静瑜	zhang ke jing yu	37
+张乐萱	zhang le xuan	73
+张曼淇	zhang man qi	29
+张梦婷	zhang meng ting	42
+张雅婷	zhang ya ting	6
+张钰德	zhang yu de	70
+赵熙子	zhao xi zi	20
+赵馨蕊	zhao xin rui	3
+赵艳姿	zhao yan zi	27
+郑沁儿	zheng qin er	61
+钟依珊	zhong yi shan	35
+周己森	zhou ji sen	38
+朱俊宇	zhu jun yu	34
+左诗雯	zuo shi wen	77

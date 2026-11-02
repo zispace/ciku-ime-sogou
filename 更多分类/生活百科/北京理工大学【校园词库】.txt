@@ -1,0 +1,101 @@
+# 词库名称: 北京理工大学【校园词库】
+# 词库分类: 校园词库
+# 词库描述: 官方推荐，2013年全新高校词库。
+# 词条样例: 宝香柠花园、深秋歌会、宇航学院、硕博小区、网络教室、机车学院
+# 解析词数: 94
+# 解析异常: 0
+
+报告厅一	bao gao ting yi	74
+宝香柠花园	bao xiang ning hua yuan	89
+北理	bei li	36
+北理工	bei li gong	68
+北理人	bei li ren	61
+北理猪	bei li zhu	58
+北理珠	bei li zhu	64
+北食堂	bei shi tang	52
+毕业展	bi ye zhan	17
+表白墙	biao bai qiang	21
+大二新生	da er xin sheng	71
+大学道	da xue dao	45
+德育答辩	de yu da bian	84
+电子赛	dian zi sai	43
+夺命坡	duo ming po	57
+复兴门内	fu xing men nei	72
+共青杯	gong qing bei	38
+共青讲堂	gong qing jiang tang	69
+共青在线	gong qing zai xian	73
+工学会	gong xue hui	40
+官塘	guan tang	28
+国际赛车场	guo ji sai che chang	94
+海载	hai zai	33
+化工楼	hua gong lou	63
+话剧团	hua ju tuan	20
+环湖赛	huan hu sai	49
+火锅面	huo guo mian	24
+机车楼	ji che lou	59
+机车男	ji che nan	53
+机车学院	ji che xue yuan	76
+极速之星	ji su zhi xing	81
+节能车	jie neng che	15
+金凤路	jin feng lu	66
+京工	jing gong	29
+京苑	jing yuan	27
+理教	li jiao	3
+荔枝园	li zhi yuan	56
+良乡	liang xiang	35
+良乡大学城	liang xiang da xue cheng	91
+良乡校区	liang xiang xiao qu	82
+留香苑	liu xiang yuan	41
+陆委会	lu wei hui	47
+妙汇	miao hui	26
+南方软件园	nan fang ruan jian yuan	93
+南门烤翅	nan men kao chi	12
+南食堂	nan shi tang	50
+宁唐	ning tang	34
+宁堂	ning tang	31
+求是楼	qiu shi lou	55
+三义庙	san yi miao	65
+深秋歌会	shen qiu ge hui	85
+沈阳展	shen yang zhan	42
+圣诞舞会	sheng dan wu hui	16
+世邦	shi bang	30
+石桥驿站	shi qiao yi zhan	78
+硕博小区	shuo bo xiao qu	80
+四季常青藤	si ji chang qing teng	87
+四通桥	si tong qiao	22
+唐家湾	tang jia wan	67
+通识	tong shi	4
+同乡会	tong xiang hui	1
+团委会议室	tuan wei hui yi shi	90
+网络教室	wang luo jiao shi	79
+魏公村	wei gong cun	5
+为公桥	wei gong qiao	62
+文化祭	wen hua ji	54
+五号院	wu hao yuan	46
+吴文梅	wu wen mei	60
+小豆浆	xiao dou jiang	37
+小南门	xiao nan men	6
+小祝修车	xiao zhu xiu che	14
+心理月	xin li yue	39
+新食堂	xin shi tang	7
+信息楼	xin xi lou	8
+心之音	xin zhi yin	44
+学术文化月	xue shu wen hua yue	86
+研工委	yan gong wei	48
+摇滚节	yao gun jie	19
+一饭二楼	yi fan er lou	75
+一饭一楼	yi fan yi lou	70
+艺术楼	yi shu lou	9
+宇航学院	yu hang xue yuan	83
+院党课	yuan dang ke	2
+早读	zao du	25
+早课	zao ke	10
+质管部	zhi guan bu	51
+中关村校区	zhong guan cun xiao qu	88
+中教	zhong jiao	32
+中食堂	zhong shi tang	11
+中心花园	zhong xin hua yuan	13
+中心教学楼	zhong xin jiao xue lou	92
+中邮时代	zhong you shi dai	77
+珠海学院	zhu hai xue yuan	18
+紫竹院	zi zhu yuan	23

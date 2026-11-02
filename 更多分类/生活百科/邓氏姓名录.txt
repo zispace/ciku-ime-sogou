@@ -1,0 +1,78 @@
+# 词库名称: 邓氏姓名录
+# 词库分类: 日常
+# 词库描述: 邓氏姓名录
+# 词条样例: 邓俪瑞、邓瑞芊、邓诗瑞、邓纹瑞、邓蓓瑞
+# 解析词数: 71
+# 解析异常: 0
+
+邓安瑞	deng an rui	44
+邓蓓瑞	deng bei rui	70
+邓贝瑞	deng bei rui	65
+邓伯兔	deng bo tu	67
+邓晨瑞	deng chen rui	51
+邓辰炜	deng chen wei	29
+邓诚靓	deng cheng liang	14
+邓逞靓	deng cheng liang	19
+邓丞靓	deng cheng liang	15
+邓呈靓	deng cheng liang	21
+邓成靓	deng cheng liang	17
+邓承靓	deng cheng liang	16
+邓承亮	deng cheng liang	8
+邓诚炜	deng cheng wei	33
+邓成炜	deng cheng wei	34
+邓承炜	deng cheng wei	32
+邓楚颐	deng chu yi	37
+邓关谊	deng guan yi	4
+邓广欢	deng guang huan	35
+邓广垠	deng guang yin	39
+邓瀚戎	deng han rong	42
+邓涵瑞	deng han rui	69
+邓浩驰	deng hao chi	41
+邓恒瑞	deng heng rui	66
+邓鸿斗	deng hong dou	24
+邓集涛	deng ji tao	23
+邓集滔	deng ji tao	22
+邓锦瑞	deng jin rui	50
+邓净晨	deng jing chen	28
+邓来鸿	deng lai hong	12
+邓来弘	deng lai hong	9
+邓俪瑞	deng li rui	58
+邓靓承	deng liang cheng	10
+邓靓毓	deng liang yu	13
+邓潞瑞	deng lu rui	71
+邓茜瑞	deng qian rui	55
+邓瑞涵	deng rui han	68
+邓瑞芊	deng rui qian	54
+邓瑞茜	deng rui qian	53
+邓瑞瑞	deng rui rui	52
+邓睿瑞	deng rui rui	47
+邓瑞诗	deng rui shi	56
+邓瑞彤	deng rui tong	45
+邓瑞童	deng rui tong	46
+邓若瑞	deng ruo rui	59
+邓晟靓	deng sheng liang	18
+邓诗瑞	deng shi rui	57
+邓天炜	deng tian wei	36
+邓伟晨	deng wei chen	30
+邓炜晨	deng wei chen	31
+邓伟铎	deng wei duo	60
+邓炜铎	deng wei duo	63
+邓伟炜	deng wei wei	27
+邓炜伟	deng wei wei	26
+邓雯瑞	deng wen rui	64
+邓汶瑞	deng wen rui	61
+邓纹瑞	deng wen rui	62
+邓孝岚	deng xiao lan	48
+邓孝薇	deng xiao wei	38
+邓孝为	deng xiao wei	40
+邓孝贤	deng xiao xian	43
+邓孝萱	deng xiao xuan	49
+邓馨谊	deng xin yi	1
+邓心谊	deng xin yi	7
+邓新谊	deng xin yi	2
+邓欣谊	deng xin yi	3
+邓谊燃	deng yi ran	6
+邓谊芯	deng yi xin	5
+邓佑禧	deng you xi	25
+邓毓靓	deng yu liang	11
+邓聿伟	deng yu wei	20

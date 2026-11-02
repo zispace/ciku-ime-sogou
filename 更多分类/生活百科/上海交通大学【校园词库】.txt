@@ -1,0 +1,273 @@
+# 词库名称: 上海交通大学【校园词库】
+# 词库分类: 校园词库
+# 词库描述: 官方推荐，2013年全新高校词库。
+# 词条样例: 教学信息服务网、媒体与设计学院、胜利石油管理局、领袖精英培训营、上海交通大学、航空航天学院
+# 解析词数: 266
+# 解析异常: 0
+
+爱心屋	ai xin wu	1
+巴黎高科	ba li gao ke	186
+板大	ban da	53
+班风大赛	ban feng da sai	176
+板主	ban zhu	45
+宝钢研究院	bao gang yan jiu yuan	213
+包图	bao tu	68
+北一门	bei yi men	98
+冰火四季	bing huo si ji	180
+博极医源	bo ji yi yuan	145
+博雅厅	bo ya ting	112
+沧源路	cang yuan lu	119
+操作系统教程	cao zuo xi tong jiao cheng	239
+产研院	chan yan yuan	90
+陈瑞球	chen rui qiu	120
+陈瑞球楼	chen rui qiu lou	196
+重庆南路	chong qing nan lu	208
+重生之资源大亨	chong sheng zhi zi yuan da heng	260
+船舶海洋	chuan bo hai yang	167
+船建	chuan jian	72
+船建学院	chuan jian xue yuan	188
+船院	chuan yuan	46
+创新与创业	chuang xin yu chuang ye	234
+春申路	chun shen lu	97
+村夫烤鱼	cun fu kao yu	147
+大接力	da jie li	104
+大学物理教程	da xue wu li jiao cheng	243
+当代外语研究	dang dai wai yu yan jiu	245
+党团活动室	dang tuan huo dong shi	232
+第六人民医院	di liu ren min yi yuan	252
+电群	dian qun	39
+电信群楼	dian xin qun lou	197
+东川	dong chuan	74
+东川路	dong chuan lu	143
+东川路站	dong chuan lu zhan	178
+东区大转盘	dong qu da zhuan pan	231
+东上	dong shang	54
+东上院	dong shang yuan	127
+东下	dong xia	55
+东下院	dong xia yuan	130
+东中	dong zhong	70
+东中院	dong zhong yuan	134
+东转	dong zhuan	61
+多元思维模型	duo yuan si wei mo xing	244
+饿了么	e le me	140
+二餐	er can	2
+二医	er yi	40
+二专	er zhuan	3
+法华	fa hua	66
+法华校区	fa hua xiao qu	160
+法华镇	fa hua zhen	91
+法华镇路	fa hua zhen lu	194
+法科特班	fa ke te ban	159
+副指导员	fu zhi dao yuan	183
+尕头仔	ga tou zai	84
+概念沙龙	gai nian sha long	177
+工导	gong dao	43
+光彪楼	guang biao lou	136
+光标楼	guang biao lou	118
+光体	guang ti	51
+广元西路	guang yuan xi lu	201
+国妇婴	guo fu ying	89
+哈乐	ha le	67
+海科院	hai ke yuan	93
+喊楼	han lou	4
+涵泽湖	han ze hu	92
+航空航天学院	hang kong hang tian xue yuan	249
+合肥楼	he fei lou	80
+合肥路	he fei lu	116
+核工院	he gong yuan	106
+虹桥枢纽	hong qiao shu niu	198
+沪闵路	hu min lu	123
+华坪路	hua ping lu	94
+华山路	hua shan lu	137
+淮海西路	huai hai xi lu	193
+机导	ji dao	48
+基电	ji dian	62
+机动学院	ji dong xue yuan	209
+鸡锅锅	ji guo guo	105
+吉姆利得	ji mu li de	195
+机图	ji tu	38
+机械与动力	ji xie yu dong li	226
+机械与动力工程	ji xie yu dong li gong cheng	262
+剑川路	jian chuan lu	139
+建国东路	jian guo dong lu	156
+建国中路	jian guo zhong lu	179
+教超	jiao chao	5
+交大财务	jiao da cai wu	153
+交大东校区	jiao da dong xiao qu	220
+交大法学院	jiao da fa xue yuan	219
+交大闵行校区	jiao da min hang xiao qu	242
+交大葡萄	jiao da pu tao	181
+交大图书馆	jiao da tu shu guan	236
+交大学报	jiao da xue bao	173
+交大学生	jiao da xue sheng	172
+交大医学院	jiao da yi xue yuan	237
+交大邮箱	jiao da you xiang	204
+教学服务	jiao xue fu wu	163
+教学信息	jiao xue xin xi	205
+教学信息服务网	jiao xue xin xi fu wu wang	266
+教学信息网	jiao xue xin xi wang	229
+金联	jin lian	35
+金融联合会	jin rong lian he hui	215
+经济信息学	jing ji xin xi xue	216
+菁菁大使	jing jing da shi	157
+菁菁堂	jing jing tang	138
+凯原	kai yuan	41
+凯原法学院	kai yuan fa xue yuan	235
+科协	ke xie	6
+老妈厨房	lao ma chu fang	169
+老行政楼	lao xing zheng lou	185
+雷锋学社	lei feng xue she	187
+励志讲坛	li zhi jiang tan	206
+联读班	lian du ban	100
+联合杯	lian he bei	108
+联合学院	lian he xue yuan	168
+联院	lian yuan	58
+领袖精英培训营	ling xiu jing ying pei xun ying	256
+六院	liu yuan	7
+六院迎新	liu yuan ying xin	171
+隆信行	long xin xing	107
+卢湾	lu wan	75
+卢湾小区	lu wan xiao qu	152
+绿茵风暴	lv yin feng bao	146
+马德秀	ma de xiu	126
+玛纳卡	ma na ka	99
+媒设	mei she	76
+媒设学院	mei she xue yuan	170
+媒体与设计	mei ti yu she ji	224
+媒体与设计学院	mei ti yu she ji xue yuan	259
+密西根学院	mi xi gen xue yuan	225
+密院	mi yuan	50
+庙门	miao men	56
+闵行	min hang	78
+闵行公园	min hang gong yuan	182
+闵行交大	min hang jiao da	189
+闵行区	min hang qu	142
+闵行区东川路	min hang qu dong chuan lu	247
+闵行校区	min hang xiao qu	211
+闵莘线	min xin xian	102
+木兰楼	mu lan lou	121
+南体	nan ti	71
+农生	nong sheng	65
+农生学院	nong sheng xue yuan	162
+农生院	nong sheng yuan	113
+农业与生物学院	nong ye yu sheng wu xue yuan	263
+番禺大厦	pan yu da sha	184
+番禺路	pan yu lu	135
+破冰会	po bing hui	88
+七莘路	qi xin lu	115
+钱馆	qian guan	37
+青马党校	qing ma dang xiao	200
+秋水书社	qiu shui shu she	155
+群楼	qun lou	47
+人文艺术研究院	ren wen yi shu yan jiu yuan	258
+任选课	ren xuan ke	8
+入阵兰陵王	ru zhen lan ling wang	217
+软件学院	ruan jian xue yuan	9
+软院	ruan yuan	10
+瑞金医院	rui jin yi yuan	192
+上海交大	shang hai jiao da	212
+上海交大教学	shang hai jiao da jiao xue	251
+上海交大图书馆	shang hai jiao da tu shu guan	265
+上海交大医学院	shang hai jiao da yi xue yuan	264
+上海交大邮箱	shang hai jiao da you xiang	248
+上海交通	shang hai jiao tong	210
+上海交通大学	shang hai jiao tong da xue	254
+上海闵行	shang hai min hang	174
+上海市东川路	shang hai shi dong chuan lu	246
+上海市科委	shang hai shi ke wei	214
+上海市闵行区	shang hai shi min hang qu	253
+上院	shang yuan	73
+社总	she zong	49
+生活园区	sheng huo yuan qu	199
+生科导	sheng ke dao	132
+胜利石油管理局	sheng li shi you guan li ju	257
+生物药学楼	sheng wu yao xue lou	230
+试点班	shi dian ban	133
+十一连	shi yi lian	87
+数理方法	shu li fang fa	203
+蜀乡村	shu xiang cun	124
+水墨社区	shui mo she qu	149
+水源杯	shui yuan bei	110
+四餐	si can	11
+四膜虫	si mo chong	86
+思源湖	si yuan hu	129
+思源湖畔	si yuan hu pan	165
+思政老师	si zheng lao shi	202
+松闵线	song min xian	103
+素拓	su tuo	12
+特班	te ban	36
+体验式培训	ti yan shi pei xun	227
+体总	ti zong	57
+体总杯	ti zong bei	109
+天使路	tian shi lu	85
+挑战杯	tiao zhan bei	13
+铁生馆	tie sheng guan	131
+通识	tong shi	14
+投条	tou tiao	42
+团改金	tuan gai jin	125
+推荐信	tui jian xin	15
+拖鞋门	tuo xie men	141
+万镇	wan zhen	34
+文科处	wen ke chu	96
+文选楼	wen xuan lou	95
+五餐	wu can	16
+物理实验楼	wu li shi yan lou	218
+物理系	wu li xi	18
+五院	wu yuan	17
+西部阳光社	xi bu yang guang she	233
+西南某高校	xi nan mou gao xiao	228
+系统院	xi tong yuan	79
+西阳社	xi yang she	101
+下院	xia yuan	64
+现代医学导论	xian dai yi xue dao lun	240
+向明中学	xiang ming zhong xue	151
+校青志队	xiao qing zhi dui	150
+信工	xin gong	19
+新疆餐厅	xin jiang can ting	164
+莘松路	xin song lu	82
+新体	xin ti	69
+新图	xin tu	33
+新行政楼	xin xing zheng lou	190
+莘庄	xin zhuang	77
+莘庄地铁站	xin zhuang di tie zhan	222
+徐汇校区	xu hui xiao qu	207
+徐家汇站	xu jia hui zhan	148
+宣怀大道	xuan huai da dao	144
+宣中	xuan zhong	52
+学代会	xue dai hui	20
+学服	xue fu	63
+学工信息	xue gong xin xi	161
+学联	xue lian	21
+学术活动中心	xue shu huo dong zhong xin	250
+学指委	xue zhi wei	122
+研二楼	yan er lou	117
+演马街道办事处	yan ma jie dao ban shi chu	255
+研一楼	yan yi lou	111
+研总	yan zong	60
+研总会	yan zong hui	83
+阳光大使团	yang guang da shi tuan	221
+阳光剧社	yang guang ju she	154
+阳光厅	yang guang ting	81
+姚明	yao ming	32
+野外生存协会	ye wai sheng cun xie hui	241
+野协	ye xie	44
+音乐剧社	yin yue ju she	158
+英语周会	ying yu zhou hui	175
+永平路	yong ping lu	114
+预答辩	yu da bian	22
+豫园	yu yuan	23
+院庆	yuan qing	24
+园区志愿者	yuan qu zhi yuan zhe	223
+院衫	yuan shan	25
+站庆	zhan qing	59
+蓁蓁楼	zhen zhen lou	128
+直研	zhi yan	26
+致远	zhi yuan	27
+致远学院	zhi yuan xue yuan	191
+中美物流研究院	zhong mei wu liu yan jiu yuan	261
+中山南一路	zhong shan nan yi lu	238
+中院	zhong yuan	28
+助教	zhu jiao	29
+助学部	zhu xue bu	30
+自由港	zi you gang	31
+总办公厅	zong ban gong ting	166

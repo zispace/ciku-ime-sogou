@@ -1,0 +1,76 @@
+# 词库名称: 北京航空航天大学【校园词库】
+# 词库分类: 校园词库
+# 词库描述: 官方推荐，2013年全新高校词库。
+# 词条样例: 北航研究生、未来花园、小班邮箱、中期实践、机器人所、樱落时节
+# 解析词数: 69
+# 解析异常: 0
+
+保密检查	bao mi jian cha	59
+北大工学院	bei da gong xue yuan	66
+北海学院	bei hai xue yuan	58
+北航	bei hang	7
+北航北海	bei hang bei hai	53
+北航北门	bei hang bei men	49
+北航青年	bei hang qing nian	48
+北航沙河	bei hang sha he	38
+北航社联	bei hang she lian	43
+北航团委	bei hang tuan wei	47
+北航学报	bei hang xue bao	39
+北航研究生	bei hang yan jiu sheng	69
+本科教务办	ben ke jiao wu ban	68
+晨兴剧场	chen xing ju chang	33
+大班会	da ban hui	23
+大班论坛	da ban lun tan	41
+大班委	da ban wei	24
+大班邮箱	da ban you xiang	61
+大运村	da yun cun	26
+大众足球	da zhong zu qiu	44
+动力学报	dong li xue bao	42
+发种规则	fa zhong gui ze	37
+飞豹杯	fei bao bei	9
+分研会	fen yan hui	8
+芙蓉楼	fu rong lou	15
+高等工程	gao deng gong cheng	36
+工训中心	gong xun zhong xin	29
+航空馆	hang kong guan	18
+航模队	hang mo dui	11
+合一厅	he yi ting	10
+机器人所	ji qi ren suo	55
+就业工作部	jiu ye gong zuo bu	65
+军理考试	jun li kao shi	45
+军乐连	jun yue lian	16
+考期	kao qi	6
+凌峰社	ling feng she	21
+绿园	lv yuan	2
+沙河校区	sha he xiao qu	62
+沙河站	sha he zhan	19
+山队	shan dui	4
+团员评议	tuan yuan ping yi	46
+未来花园	wei lai hua yuan	63
+为民楼	wei min lou	22
+唯实大厦	wei shi da sha	34
+无人机所	wu ren ji suo	28
+五院	wu yuan	1
+向北航行	xiang bei hang xing	35
+向党推优	xiang dang tui you	52
+小班委	xiao ban wei	13
+小班邮箱	xiao ban you xiang	57
+小飞协	xiao fei xie	12
+小教官	xiao jiao guan	14
+小军训	xiao jun xun	17
+新主	xin zhu	5
+新主楼	xin zhu lou	25
+学术交流厅	xue shu jiao liu ting	67
+岩队	yan dui	3
+研究性报告	yan jiu xing bao gao	64
+樱落时节	ying luo shi jie	51
+迎新专刊	ying xin zhuan kan	27
+优班答辩	you ban da bian	60
+优团答辩	you tuan da bian	30
+职场话题	zhi chang hua ti	40
+职场饮食	zhi chang yin shi	31
+知行北楼	zhi xing bei lou	54
+中期实践	zhong qi shi jian	56
+中铁四院	zhong tie si yuan	32
+粥饼面饭	zhou bing mian fan	50
+足球社	zu qiu she	20

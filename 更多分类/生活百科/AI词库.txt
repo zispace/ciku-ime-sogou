@@ -1,0 +1,111 @@
+# 词库名称: ＡＩ词库
+# 词库分类: 日常
+# 词库描述: 说明
+# 词条样例: 健硕人体、动态姿势、珍珠耳环、三角光、干草垛
+# 解析词数: 104
+# 解析异常: 0
+
+暗调背景	an diao bei jing	94
+白露茉莉	bai lu mo li	60
+白桃撞奶	bai tao zhuang nai	79
+百香果酸奶紫米露	bai xiang guo suan nai zi mi lu	45
+百香果养乐多	bai xiang guo yang le duo	36
+百香茉莉	bai xiang mo li	32
+爆打柠漫山茶	bao da ning man shan cha	3
+爆打柠檬红茶	bao da ning meng hong cha	2
+冰美式	bing mei shi	21
+波霸奶茶	bo ba nai cha	78
+伯芽奶茉	bo ya nai mo	59
+布雷奥利奥	bu lei ao li ao	71
+布雷椰果奶	bu lei ye guo nai	70
+草莓啵啵酸奶	cao mei bo bo suan nai	30
+草莓冻冻养乐多	cao mei dong dong yang le duo	41
+草莓奶茶	cao mei nai cha	67
+草莓脏脏	cao mei zang zang	57
+超浓提拉米苏	chao nong ti la mi su	75
+橙漫山茶花	cheng man shan cha hua	12
+翠玉大红袍	cui yu da hong pao	80
+动态姿势	dong tai zi shi	103
+多肉青葡提	duo rou qing pu ti	28
+粉红佳人	fen hong jia ren	31
+氛围渲染	fen wei xuan ran	88
+干草垛	gan cao duo	91
+古典美	gu dian mei	99
+桂花酒酿小	gui hua jiu niang xiao	73
+桂里妃鲜乳茶	gui li fei xian ru cha	7
+哈密瓜脏脏	ha mi gua zang zang	58
+荷兰室内景	he lan shi nei jing	96
+黑糖奶茶	hei tang nai cha	82
+宏大场景	hong da chang jing	84
+红椰拿铁	hong ye na tie	18
+厚乳拿铁	hou ru na tie	19
+健硕人体	jian shuo ren ti	104
+焦糖烤奶	jiao tang kao nai	81
+焦糖玛奇朵	jiao tang ma qi duo	14
+金砖炭烤奶	jin zhuan tan kao nai	74
+蓝空拿铁	lan kong na tie	17
+蓝莓奶茶	lan mei nai cha	65
+蓝莓酸奶紫米露	lan mei suan nai zi mi lu	46
+老年肖像	lao nian xiao xiang	93
+罗汉果茉莉	luo han guo mo li	6
+绿野仙踪	lv ye xian zong	23
+满杯金菠萝	man bei jin bo luo	24
+满杯桑葚葡萄	man bei sang shen pu tao	27
+满山橙漫雪	man shan cheng man xue	9
+芒果啵啵养乐多	mang guo bo bo yang le duo	40
+芒果布丁	mang guo bu ding	52
+芒果老酸奶	mang guo lao suan nai	25
+芒果奶茶	mang guo nai cha	64
+芒果酸奶紫米	mang guo suan nai zi mi	47
+芒果脏脏	mang guo zang zang	56
+懑杯莓梅	men bei mei mei	26
+梦幻茉莉	meng huan mo li	34
+朦胧的自然光影	meng long de zi ran guang ying	90
+蜜瓜果奶	mi gua guo nai	55
+密集线条	mi ji xian tiao	86
+蜜桃多肉养乐多	mi tao duo rou yang le duo	38
+抹茶紫米露	mo cha zi mi lu	43
+摩卡	mo ka	15
+茉莉橙多	mo li cheng duo	29
+墨韵竹香	mo yun zhu xiang	61
+牛奶布丁	niu nai bu ding	51
+糯柠轻乳茶	nuo ning qing ru cha	10
+糯香柠檬茶	nuo xiang ning meng cha	5
+女性肖像	nv xing xiao xiang	89
+葡萄果奶	pu tao guo nai	54
+葡萄椰椰养乐多	pu tao ye ye yang le duo	39
+奇异养乐多	qi yi yang le duo	37
+柔和	rou he	100
+柔和光感	rou he guang gan	87
+三角光	san jiao guang	95
+山茶花轻乳茶	shan cha hua qing ru cha	11
+烧仙草	shao xian cao	77
+圣母像	sheng mu xiang	101
+生椰拿铁	sheng ye na tie	20
+双皮奶	shuang pi nai	53
+睡莲	shui lian	92
+酸角美式	suan jiao mei shi	13
+酸角柠檬茶	suan jiao ning meng cha	1
+酸奶紫米露	suan nai zi mi lu	50
+泰式奶红	tai shi nai hong	69
+泰式奶绿	tai shi nai lv	68
+天香玫瑰	tian xiang mei gui	62
+丸子布雷啵啵奶茶	wan zi bu lei bo bo nai cha	72
+西瓜甘露	xi gua gan lu	22
+西瓜奶茶	xi gua nai cha	63
+西斯廷式构图	xi si ting shi gou tu	102
+西柚茉莉	xi you mo li	35
+香草拿铁	xiang cao na tie	16
+香柠养乐多	xiang ning yang le duo	42
+香浓太古奶	xiang nong tai gu nai	76
+香芋奶茶	xiang yu nai cha	66
+香芋紫米露	xiang yu zi mi lu	49
+鸭屎香宝藏茶	ya shi xiang bao zang cha	8
+鸭屎香柠檬茶	ya shi xiang ning meng cha	4
+杨枝甘露	yang zhi gan lu	48
+诱惑茉莉	you huo mo li	33
+鱼眼透视	yu yan tou shi	85
+原味奶茶	yuan wei nai cha	83
+原味酸奶紫米露	yuan wei suan nai zi mi lu	44
+圆形构图	yuan xing gou tu	98
+珍珠耳环	zhen zhu er huan	97

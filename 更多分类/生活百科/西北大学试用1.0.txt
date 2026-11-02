@@ -1,0 +1,206 @@
+# 词库名称: 西北大学试用1.0
+# 词库分类: 教育类
+# 词库描述: 内部测试使用，我会不断改进。
+# 词条样例: 中国思想文化、文学院、经济管理学院、应用社会科学系、国际文化交流学院
+# 解析词数: 199
+# 解析异常: 0
+
+白永秀	bai yong xiu	88
+北校区	bei xiao qu	173
+北洋工学院	bei yang gong xue yuan	176
+曹珍	cao zhen	31
+陈丹玲	chen dan ling	46
+陈峰	chen feng	76
+陈刚	chen gang	52
+陈苓	chen ling	64
+陈石珍	chen shi zhen	159
+陈宗兴	chen zong xing	146
+城市与资源学系	cheng shi yu zi yuan xue xi	183
+程顺有	cheng shun you	62
+虫虫乐园	chong chong le yuan	179
+崔亚丽	cui ya li	81
+崔智林	cui zhi lin	69
+大陆动力学	da lu dong li xue	3
+党委书记	dang wei shu ji	136
+党小红	dang xiao hong	10
+地质学系	di zhi xue xi	184
+董丁诚	dong ding cheng	137
+董云鹏	dong yun peng	65
+范代娣	fan dai di	72
+分析科学研究所	fen xi ke xue yan jiu suo	196
+冯建军	feng jian jun	28
+冯乔	feng qiao	54
+符俊辉	fu jun hui	117
+傅铜	fu tong	163
+高鸿	gao hong	108
+高山	gao shan	99
+耿信笃	geng xin du	104
+巩重起	gong chong qi	149
+公共管理学院	gong gong guan li xue yuan	187
+宫自杰	gong zi jie	139
+光子学与光电子技术研究所	guang zi xue yu guang dian zi ji shu yan jiu suo	195
+郭安林	guo an lin	121
+国际文化交流学院	guo ji wen hua jiao liu xue yuan	181
+国家微检测系统工程技术研究中心	guo jia wei jian ce xi tong gong cheng ji shu yan jiu zhong xin	192
+郭旗	guo qi	20
+郭琦	guo qi	150
+韩健	han jian	37
+郝克刚	hao ke gang	147
+何炼成	he lian cheng	96
+赫英	he ying	128
+侯伯宇	hou bo yu	107
+侯外庐	hou wai lu	152
+侯洵	hou xun	101
+胡庶华	hu shu hua	160
+胡正海	hu zheng hai	98
+华洪	hua hong	49
+惠泱河	hui yang he	82
+贾敬芬	jia jing fen	100
+经济管理学院	jing ji guan li xue yuan	188
+康卫东	kang wei dong	58
+赖琏	lai lian	158
+赖绍聪	lai shao cong	67
+劳南	lao nan	2
+李传令	li chuan ling	39
+李浩	li hao	79
+李继红	li ji hong	56
+李军锋	li jun feng	135
+李文厚	li wen hou	125
+李仪祉	li yi zhi	162
+李永项	li yong xiang	14
+林晋炎	lin jin yan	53
+林牧	lin mu	140
+刘池阳	liu chi yang	116
+刘春雷	liu chun lei	30
+刘端棻	liu duan fen	151
+刘洪福	liu hong fu	122
+刘季洪	liu ji hong	156
+刘建军	liu jian jun	94
+刘良	liu liang	112
+刘林玉	liu lin yu	51
+刘生福	liu sheng fu	40
+柳小明	liu xiao ming	24
+刘养杰	liu yang jie	61
+刘晔	liu ye	22
+柳益群	liu yi qun	120
+刘永义	liu yong yi	142
+刘源发	liu yuan fa	105
+陆关祥	lu guan xiang	42
+罗金海	luo jin hai	47
+罗静兰	luo jing lan	109
+骆正乾	luo zheng qian	8
+马劲风	ma jing feng	50
+马来	ma lai	75
+马师儒	ma shi ru	155
+马骁	ma xiao	15
+孟变龙	meng bian long	16
+苗建宇	miao jian yu	63
+木香园	mu xiang yuan	133
+南方海相	nan fang hai xiang	193
+南校区	nan xiao qu	171
+彭树智	peng shu zhi	97
+蒲仁海	pu ren hai	57
+钱鸿钧	qian hong jun	165
+曲安京	qu an jing	77
+屈长征	qu chang zheng	74
+屈红军	qu hong jun	48
+曲志浩	qu zhi hao	131
+任战利	ren zhan li	83
+软件职业技术学院	ruan jian zhi ye ji shu xue yuan	180
+三秦	san qin	5
+陕西大学堂	shan xi da xue tang	177
+沈光隆	shen guang long	129
+石康杰	shi kang jie	102
+史启祯	shi qi zhen	91
+石油英才之母	shi you ying cai zhi mu	170
+史真	shi zhen	87
+舒德干	shu de gan	126
+宋焕彩	song huan cai	164
+宋纪蓉	song ji rong	70
+苏贯之	su guan zhi	141
+孙来九	sun lai jiu	103
+孙平	sun ping	138
+孙淑兰	sun shu lan	18
+孙卫	sun wei	118
+孙勇	sun yong	144
+太白北路	tai bai bei lu	4
+唐宗薰	tang zong xun	1
+桃园校区	tao yuan xiao qu	172
+体育教研部	ti yu jiao yan bu	182
+田新红	tian xin hong	32
+屠仁守	tu ren shou	169
+王凤仪	wang feng yi	161
+汪海燕	wang hai yan	26
+王家鼎	wang jia ding	68
+王建其	wang jian qi	23
+王居里	wang ju li	59
+王康	wang kang	33
+王润兰	wang run lan	60
+王森林	wang sen lin	12
+王戍堂	wang shu tang	106
+王亚玲	wang ya ling	21
+王焰	wang yan	43
+王尧宇	wang yao yu	84
+王珍	wang zhen	17
+王震亮	wang zhen liang	66
+王忠民	wang zhong min	145
+魏君奇	wei jun qi	6
+韦苇	wei wei	89
+文博学院	wen bo xue yuan	190
+文化遗产学院	wen hua yi chan xue yuan	189
+文学院	wen xue yuan	191
+吴柏林	wu bo lin	7
+吴大羽	wu da yu	143
+吴汉宁	wu han ning	111
+吴树棻	wu shu fen	168
+西安临时大学	xi an lin shi da xue	175
+西北联合大学	xi bei lian he da xue	174
+现代教育技术中心	xian dai jiao yu ji shu zhong xin	178
+现代物理研究所	xian dai wu li yan jiu suo	198
+谢婉丽	xie wan li	35
+薛祥煦	xue xiang xu	130
+闫宏涛	yan hong tao	85
+阎宏涛	yan hong tao	80
+杨颖	yang ying	29
+杨钟健	yang zhong jian	154
+杨宙康	yang zhou kang	157
+姚安平	yao an ping	25
+尹凤娟	yin feng juan	113
+应用社会科学系	ying yong she hui ke xue xi	185
+喻明新	yu ming xin	34
+于在平	yu zai ping	119
+袁洪林	yuan hong lin	38
+岳劼恒	yue jie heng	153
+岳乐平	yue le ping	123
+张成立	zhang cheng li	114
+张凤翙	zhang feng hui	166
+张复新	zhang fu xin	127
+张国伟	zhang guo wei	132
+张宏法	zhang hong fa	19
+张金功	zhang jin gong	55
+张美华	zhang mei hua	93
+张岂之	zhang qi zhi	148
+张秋华	zhang qiu hua	11
+张炜	zhang wei	134
+张文鹏	zhang wen peng	90
+张小会	zhang xiao hui	41
+张小莉	zhang xiao li	45
+张兴亮	zhang xing liang	73
+张云翔	zhang yun xiang	110
+张祖训	zhang zu xun	92
+赵红格	zhao hong ge	36
+赵宏伟	zhao hong wei	13
+赵军艳	zhao jun yan	27
+赵柳	zhao liu	78
+赵荣	zhao rong	71
+知识产权学院	zhi shi chan quan xue yuan	186
+中东研究所	zhong dong yan jiu suo	197
+中国思想文化	zhong guo si xiang wen hua	199
+中国西部经济发展研究中心	zhong guo xi bu jing ji fa zhan yan jiu zhong xin	194
+周鼎武	zhou ding wu	124
+周立发	zhou li fa	115
+周明全	zhou ming quan	86
+周伟洲	zhou wei zhou	95
+周镛	zhou yong	167
+朱坤显	zhu kun xian	9
+朱玉双	zhu yu shuang	44

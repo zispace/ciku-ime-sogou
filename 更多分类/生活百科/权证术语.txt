@@ -1,0 +1,75 @@
+# 词库名称: 权证术语
+# 词库分类: 理财
+# 词库描述: 专业权证名词
+# 词条样例: 股本权证、最后交易日、杠杆、行权比例、价内价值
+# 解析词数: 68
+# 解析异常: 0
+
+百慕大权证	bai mu da quan zheng	63
+宝钢认购	bao gang ren gou	41
+备兑权证	bei dui quan zheng	67
+成交密集区	cheng jiao mi ji qu	3
+持仓过夜	chi cang guo ye	21
+大单吞吃	da dan tun chi	20
+蝶式权证	die shi quan zheng	30
+定价模型	ding jia mo xing	29
+对冲值	dui chong zhi	9
+阿胶认购	e jiao ren gou	5
+赣粤认购	gan yue ren gou	48
+钢钒认购	gang fan ren gou	40
+杠杆	gang gan	60
+杠杆比率	gang gan bi lv	11
+高位横盘震荡	gao wei heng pan zhen dang	1
+葛洲认购	ge zhou ren gou	18
+公司权证	gong si quan zheng	13
+股本权证	gu ben quan zheng	68
+国安认购	guo an ren gou	39
+国电认购	guo dian ren gou	43
+急速拉升	ji su la sheng	22
+价内价值	jia nei jia zhi	56
+价内权证	jia nei quan zheng	28
+假突破	jia tu po	23
+价外权证	jia wai quan zheng	27
+监管规费	jian guan gui fei	15
+康美认购	kang mei ren gou	42
+历史波动率	li shi bo dong lv	32
+马钢认购	ma gang ren gou	54
+美式权证	mei shi quan zheng	65
+末日轮	mo ri lun	31
+拟发行分离债上市公司	ni fa xing fen li zhai shang shi gong si	55
+牛熊证	niu xiong zheng	33
+欧式权证	ou shi quan zheng	66
+盘面语言	pan mian yu yan	19
+平价权证	ping jia quan zheng	26
+青啤认购	qing pi ren gou	44
+权证风险揭示书	quan zheng feng xian jie shi shu	17
+认沽权证	ren gu quan zheng	64
+日照认购	ri zhao ren gou	50
+上穿均价线	shang chuan jun jia xian	25
+上港认购	shang gang ren gou	45
+上汽认购	shang qi ren gou	49
+深高认购	shen gao ren gou	51
+剩余期限	sheng yu qi xian	12
+石化认购	shi hua ren gou	46
+时间价值	shi jian jia zhi	57
+涡轮	wo lun	34
+武钢认购	wu gang ren gou	52
+下穿均价线	xia chuan jun jia xian	24
+行权比例	xing quan bi li	59
+行权股票过户费	xing quan gu piao guo hu fei	16
+行权价	xing quan jia	6
+行权价格	xing quan jia ge	58
+行权起始日	xing quan qi shi ri	62
+衍生权证	yan sheng quan zheng	14
+隐含波动率	yin han bo dong lv	36
+引伸波幅	yin shen bo fu	35
+优先配售	you xian pei shou	4
+有效杠杆比率	you xiao gang gan bi lv	10
+远离均价线	yuan li jun jia xian	2
+云化认购	yun hua ren gou	53
+正股市价	zheng gu shi jia	8
+中签	zhong qian	37
+中兴认购	zhong xing ren gou	38
+中远认购	zhong yuan ren gou	47
+最后交易日	zui hou jiao yi ri	61
+最新行权价	zui xin hang quan jia	7

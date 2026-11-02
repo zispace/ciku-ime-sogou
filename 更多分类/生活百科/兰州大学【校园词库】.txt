@@ -1,0 +1,124 @@
+# 词库名称: 兰州大学【校园词库】
+# 词库分类: 校园词库
+# 词库描述: 官方推荐，2013年全新高校词库。
+# 词条样例: 兰州大学学工网、兰州大学睿视网、兰州大学医学院、大气科学学院、哲学社会学院、兰大图书馆
+# 解析词数: 117
+# 解析异常: 0
+
+白塔山	bai ta shan	51
+本部	ben bu	1
+草科	cao ke	20
+草科院	cao ke yuan	45
+草业学院	cao ye xue yuan	65
+城关区	cheng guan qu	62
+创新创业	chuang xin chuang ye	89
+萃英	cui ying	19
+萃英门	cui ying men	27
+翠英山	cui ying shan	55
+萃英山	cui ying shan	39
+大气科学基地班	da qi ke xue ji di ban	113
+大气科学学院	da qi ke xue xue yuan	107
+大气院	da qi yuan	44
+达协	da xie	17
+东岗西路	dong gang xi lu	81
+二分部	er fen bu	42
+二级精华奖励	er ji jing hua jiang li	102
+二院	er yuan	2
+方德会议中心	fang de hui yi zhong xin	100
+飞云楼	fei yun lou	47
+甘肃兰州	gan su lan zhou	87
+甘肃省兰州大学	gan su sheng lan zhou da xue	110
+甘肃省兰州市	gan su sheng lan zhou shi	108
+甘肃省人事厅	gan su sheng ren shi ting	101
+皋兰路	gao lan lu	33
+管理院	guan li yuan	38
+国学活动月	guo xue huo dong yue	95
+核院	he yuan	16
+后市场	hou shi chang	61
+华亭县	hua ting xian	29
+会宁路	hui ning lu	50
+基地班	ji di ban	3
+继院	ji yuan	18
+将军园	jiang jun yuan	36
+将军院	jiang jun yuan	40
+经济院	jing ji yuan	41
+口腔院	kou qiang yuan	31
+兰大	lan da	25
+兰大二院	lan da er yuan	86
+兰大教务处	lan da jiao wu chu	98
+兰大教务在线	lan da jiao wu zai xian	104
+兰大绿队	lan da lv dui	78
+兰大睿视	lan da rui shi	85
+兰大首页	lan da shou ye	76
+兰大图书馆	lan da tu shu guan	99
+兰大学报	lan da xue bao	68
+兰大学工网	lan da xue gong wang	96
+兰大一院	lan da yi yuan	84
+兰大邮箱	lan da you xiang	77
+兰大主页	lan da zhu ye	73
+兰州大	lan zhou da	52
+兰州大学	lan zhou da xue	92
+兰州大学法学院	lan zhou da xue fa xue yuan	109
+兰州大学教务处	lan zhou da xue jiao wu chu	116
+兰州大学睿视网	lan zhou da xue rui shi wang	112
+兰州大学图书馆	lan zhou da xue tu shu guan	117
+兰州大学文学院	lan zhou da xue wen xue yuan	115
+兰州大学学工网	lan zhou da xue xue gong wang	114
+兰州大学医学院	lan zhou da xue yi xue yuan	111
+兰州地图	lan zhou di tu	66
+兰州公交	lan zhou gong jiao	67
+兰州市	lan zhou shi	63
+兰州天气	lan zhou tian qi	75
+兰州团购	lan zhou tuan gou	74
+兰州晚报	lan zhou wan bao	64
+历史院	li shi yuan	48
+隆基班	long ji ban	35
+绿队	lv dui	22
+麦积山路	mai ji shan lu	70
+南关十字	nan guan shi zi	71
+牛肉面	niu rou mian	4
+盘旋路	pan xuan lu	60
+盘旋路南口	pan xuan lu nan kou	97
+齐云楼	qi yun lou	46
+睿视	rui shi	23
+三级精华奖励	san ji jing hua jiang li	103
+三角城	san jiao cheng	26
+社会生态学	she hui sheng tai xue	94
+生物学基地班	sheng wu xue ji di ban	105
+视野广场	shi ye guang chang	72
+暑期实践	shu qi shi jian	5
+双选会	shuang xuan hui	6
+水浒团	shui hu tuan	34
+天山堂	tian shan tang	57
+天水路	tian shui lu	53
+天水南路	tian shui nan lu	88
+文史学社	wen shi xue she	80
+闻欣堂	wen xin tang	49
+武都路	wu du lu	32
+物理院	wu li yuan	58
+西北书城	xi bei shu cheng	69
+西北望	xi bei wang	59
+西关十字	xi guan shi zi	82
+戏影	xi ying	15
+新闻院	xin wen yuan	7
+信息院	xin xi yuan	8
+徐家山	xu jia shan	54
+学生标兵	xue sheng biao bing	83
+雁滩	yan tan	21
+药学院	yao xue yuan	9
+医师华佗	yi shi hua tuo	79
+艺术院	yi shu yuan	56
+医学校区	yi xue xiao qu	91
+一院	yi yuan	10
+英才杯	ying cai bei	28
+榆中	yu zhong	24
+榆中校区	yu zhong xiao qu	90
+哲社院	zhe she yuan	37
+哲学社会学院	zhe xue she hui xue yuan	106
+政治院	zheng zhi yuan	43
+至善杯	zhi shan bei	30
+助学金	zhu xue jin	11
+资环	zi huan	12
+资环院	zi huan yuan	13
+资源共享区	zi yuan gong xiang qu	93
+资源环境学院	zi yuan huan jing xue yuan	14

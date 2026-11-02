@@ -1,0 +1,59 @@
+# 词库名称: 暨南大学【校园词库】
+# 词库分类: 校园词库
+# 词库描述: 官方推荐，2013年全新高校词库。
+# 词条样例: 阳光爱心队、校委会、师大暨大、外招生部、周转楼
+# 解析词数: 52
+# 解析异常: 0
+
+川味坊	chuan wei fang	1
+春晖苑	chun hui yuan	2
+第二文科楼	di er wen ke lou	3
+笃行楼	du xing lou	4
+国防大厦	guo fang da sha	5
+华侨医院	hua qiao yi yuan	6
+华文学院	hua wen xue yuan	7
+华医	hua yi	8
+黄埔大道	huang pu da dao	9
+黄埔大道西	huang pu da dao xi	10
+暨大	ji da	11
+暨大北门	ji da bei men	12
+暨南	ji nan	13
+暨南大学	ji nan da xue	14
+暨南大学教务处	ji nan da xue jiao wu chu	15
+暨南大学图书馆	ji nan da xue tu shu guan	16
+暨南风	ji nan feng	17
+暨南花园	ji nan hua yuan	18
+暨南人	ji nan ren	19
+暨南园	ji nan yuan	20
+教学大楼	jiao xue da lou	21
+金陵苑	jin ling yuan	22
+金四	jin si	23
+凯乐会	kai le hui	24
+来文	lai wen	25
+绿青	lv qing	26
+梦想杯	meng xiang bei	27
+南海楼	nan hai lou	29
+内招生	nei zhao sheng	28
+品策	pin ce	30
+旗队	qi dui	31
+前山路	qian shan lu	32
+日月湖	ri yue hu	33
+师大暨大	shi da ji da	34
+师大暨大站	shi da ji da zhan	35
+石牌东	shi pai dong	36
+瘦狗岭	shou gou ling	37
+瘦狗岭路	shou gou ling lu	38
+苏州苑	su zhou yuan	39
+统筹委	tong chou wei	40
+土风舞	tu feng wu	41
+外招	wai zhao	42
+外招生	wai zhao sheng	43
+外招生部	wai zhao sheng bu	44
+小罗马	xiao luo ma	45
+校委会	xiao wei hui	46
+兴安超市	xing an chao shi	47
+形象之星	xing xiang zhi xing	48
+阳光爱心队	yang guang ai xin dui	49
+中惠熙元	zhong hui xi yuan	50
+周转楼	zhou zhuan lou	51
+珠院	zhu yuan	52

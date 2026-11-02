@@ -1,0 +1,68 @@
+# 词库名称: 闽南语标注
+# 词库分类: 习俗
+# 词库描述: 闽南语标注
+# 词条样例: 跋杯、袂歹、毋甭、毋知影、顶摆、伫咧
+# 解析词数: 61
+# 解析异常: 0
+
+阿嬷	a mo	30
+腌臜	a za	6
+暗晡	an bu	15
+按呢	an ne	5
+跋杯	ba bei	59
+跋倒	ba dao	20
+跋筊	ba jiao	48
+查甫	cha fu	28
+查某	cha mou	27
+趁钱	chen qian	3
+顶摆	ding bai	52
+读册	du ce	47
+粪扫	fen sao	35
+泔糜	gan mi	61
+柑仔得	gan zai de	12
+佮意	ge yi	11
+哈呛	ha qiang	26
+颔管	han guan	58
+好佳哉	hao jia zai	10
+呵咾	he lao	37
+红的	hong de	31
+会挃	hui zhi	36
+家己	jia ji	2
+焦燥	jiao zao	44
+尻川	kao chuan	25
+落伫	luo zhu	33
+袂歹	mei dai	57
+目睭	mu zhou	9
+囡仔	nan zai	41
+囝仔	nan zi	43
+覫见	pang jian	51
+迄个	qi ge	32
+骹踏车	qiao ta che	1
+骹头趺	qiao tou fu	13
+凊彩	qing cai	23
+清气	qing qi	45
+秋凊	qiu qing	34
+偌济	ruo ji	49
+啥物	sha wu	22
+捎捎	shao shao	38
+食糜	shi mi	14
+手囊	shou nang	21
+铁佗	tie tuo	17
+同姒	tong si	19
+涂豆	tu dou	40
+佗落	tuo luo	29
+未用咧	wei yong lie	16
+毋捌	wu ba	24
+毋甭	wu beng	55
+毋过	wu guo	56
+毋知	wu zhi	54
+毋知影	wu zhi ying	53
+譀譀	xian xian	42
+腥臊	xing sao	46
+爻爻	yao yao	60
+野侪	ye chai	8
+佚陶	yi tao	18
+知影	zhi ying	4
+伫咧	zhu lie	50
+拄着	zhu zhe	7
+姊妹	zi mei	39

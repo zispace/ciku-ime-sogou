@@ -1,0 +1,80 @@
+# 词库名称: 东北大学【校园词库】
+# 词库分类: 校园词库
+# 词库描述: 官方推荐，2013年全新高校词库。
+# 词条样例: 校内网登陆、基础学院、青城山镇、汉卿会堂、方形广场、清风在线
+# 解析词数: 73
+# 解析异常: 0
+
+八棵树	ba ke shu	23
+必剩派	bi sheng pai	22
+毕委会	bi wei hui	25
+彩电塔	cai dian ta	19
+采矿馆	cai kuang guan	34
+材冶	cai ye	15
+材冶学院	cai ye xue yuan	61
+成都东软	cheng du dong ruan	68
+创声	chuang sheng	11
+东北大圩	dong bei da xu	46
+东北大学	dong bei da xue	70
+东软	dong ruan	17
+东软大道	dong ruan da dao	65
+东软学院	dong ruan xue yuan	66
+二舍东	er she dong	28
+法库	fa ku	16
+方形广场	fang xing guang chang	62
+管理楼	guan li lou	32
+管院团校	guan yuan tuan xiao	41
+国家手册	guo jia shou ce	40
+汉卿会堂	han qing hui tang	63
+号巷	hao xiang	8
+黄金学院	huang jin xue yuan	54
+浑河	hun he	14
+基础学院	ji chu xue yuan	67
+机电馆	ji dian guan	37
+计科系	ji ke xi	38
+吉良吉影	ji liang ji ying	49
+教学观	jiao xue guan	31
+教学馆	jiao xue guan	33
+剧院风云	ju yuan feng yun	43
+绝版赏析	jue ban shang xi	47
+快铁站	kuai tie zhan	26
+老体育馆	lao ti yu guan	58
+辽宁联通	liao ning lian tong	51
+马路湾	ma lu wan	30
+觅仙路	mi xian lu	24
+南湖公园	nan hu gong yuan	69
+宁硕	ning shuo	7
+青城山镇	qing cheng shan zhen	64
+清风在线	qing feng zai xian	56
+青年大街	qing nian da jie	59
+青软	qing ruan	9
+软测	ruan ce	13
+软信	ruan xin	4
+三好街	san hao jie	39
+三号巷	san hao xiang	20
+沈阳公交	shen yang gong jiao	44
+十舍	shi she	2
+十一纬路	shi yi wei lu	50
+蜀香鱼府	shu xiang yu fu	60
+税法学	shui fa xue	18
+外卖久久	wai mai jiu jiu	55
+外推考试	wai tui kao shi	52
+文法	wen fa	1
+五爱	wu ai	3
+五五体育场	wu wu ti yu chang	71
+戏曲采风	xi qu cai feng	57
+戏苑百家	xi yuan bai jia	48
+先锋网	xian feng wang	36
+香释	xiang shi	10
+校内网登陆	xiao nei wang deng lu	72
+兴华北街	xing hua bei jie	53
+学促	xue cu	5
+学生城	xue sheng cheng	29
+学术促进会	xue shu cu jin hui	73
+冶金馆	ye jin guan	35
+一舍西	yi she xi	27
+艺轩剧社	yi xuan ju she	42
+造船者	zao chuan zhe	21
+渣系	zha xi	6
+卓越丝路	zhuo yue si lu	45
+资土	zi tu	12

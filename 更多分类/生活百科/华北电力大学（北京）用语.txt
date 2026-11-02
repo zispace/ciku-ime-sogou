@@ -1,0 +1,82 @@
+# 词库名称: 华北电力大学（北京）用语
+# 词库分类: 日常
+# 词库描述: 华北电力大学的学生都来下载了~ 华电三叶草倾情奉献。
+# 词条样例: 教三、常师傅烤鱼、学生会、孵化楼、办网、外网
+# 解析词数: 75
+# 解析异常: 0
+
+爱华电	ai hua dian	32
+办网	ban wang	59
+报告厅	bao gao ting	50
+保研	bao yan	27
+被单	bei dan	38
+北农	bei nong	13
+财会	cai kuai	39
+操场	cao chang	25
+操场路	cao chang lu	26
+测控	ce kong	40
+常师傅烤鱼	chang shi fu kao yu	71
+地下超市	di xia chao shi	8
+地下室	di xia shi	9
+电气	dian qi	44
+电子	dian zi	43
+二号楼	er hao lou	62
+二食堂	er shi tang	21
+孵化楼	fu hua lou	61
+盖饭王	gai fan wang	70
+挂科	gua ke	28
+光合话剧社	guang he hua ju she	56
+过桥米线	guo qiao mi xian	19
+华北电力大学	hua bei dian li da xue	30
+华电论坛	hua dian lun tan	31
+机房	ji fang	1
+计算机	ji suan ji	41
+教三	jiao san	75
+教三报告厅	jiao san bao gao ting	52
+教五	jiao wu	60
+教一	jiao yi	73
+考试	kao shi	29
+控制与计算机	kong zhi yu ji suan ji	46
+口口香	kou kou xiang	68
+篮球场	lan qiu chang	24
+蓝色动力	lan se dong li	55
+蓝色动力合唱团	lan se dong li he chang tuan	54
+兰州老马	lan zhou lao ma	16
+老马拉面	lao ma la mian	14
+礼堂	li tang	49
+林碧英	lin bi ying	48
+刘石	liu shi	47
+绿洲老马	lv zhou lao ma	15
+麻辣烫	ma la tang	4
+美意港湾	mei yi gang wan	17
+面包房	mian bao fang	5
+奶茶	nai cha	3
+人人	ren ren	36
+软件	ruan jian	42
+三号楼	san hao lou	64
+三食堂	san shi tang	20
+三叶草	san ye cao	67
+社联	she lian	34
+师生便利店	shi sheng bian li dian	7
+实验室	shi yan shi	72
+手语	shou yu	37
+手语社	shou yu she	35
+水房	shui fang	6
+天天比萨	tian tian bi sa	18
+通宵自习室	tong xiao zi xi shi	11
+通自	tong zi	10
+团委	tuan wei	33
+外卖	wai mai	69
+外网	wai wang	58
+下课	xia ke	2
+学生会	xue sheng hui	65
+演出	yan chu	53
+一号楼	yi hao lou	63
+一食堂	yi shi tang	22
+一笑堂	yi xiao tang	57
+职协	zhi xie	66
+主楼	zhu lou	74
+主楼礼堂	zhu lou li tang	51
+自动化	zi dong hua	45
+自习室	zi xi shi	12
+足球场	zu qiu chang	23

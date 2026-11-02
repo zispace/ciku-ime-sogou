@@ -1,0 +1,99 @@
+# 词库名称: 建筑#部件名称
+# 词库分类: 教育类
+# 词库描述: 建筑#部件名称
+# 词条样例: 玻璃幕墙、地沟、地面、实木门、木门
+# 解析词数: 92
+# 解析异常: 0
+
+板式楼梯	ban shi lou ti	1
+玻璃门	bo li men	61
+玻璃幕墙	bo li mu qiang	92
+不锈钢扶手	bu xiu gang fu shou	17
+窗套	chuang tao	89
+垂花门	chui hua men	50
+单跑楼梯	dan pao lou ti	12
+地板	di ban	88
+地沟	di gou	87
+地基	di ji	48
+地梁	di liang	84
+地面	di mian	86
+地坪	di ping	85
+吊顶	diao ding	83
+顶棚	ding peng	82
+防火卷帘	fang huo juan lian	80
+防火墙	fang huo qiang	81
+钢窗	gang chuang	79
+钢楼梯	gang lou ti	15
+钢门	gang men	78
+钢木楼梯	gang mu lou ti	13
+隔断	ge duan	59
+固定窗	gu ding chuang	66
+弧形楼梯	hu xing lou ti	4
+基础	ji chu	58
+剪力墙	jian li qiang	57
+剪式楼梯	jian shi lou ti	7
+卷帘门	juan lian men	56
+栏杆	lan gan	23
+勒脚	le jiao	55
+梁式楼梯	liang shi lou ti	2
+楼板	lou ban	54
+楼面	lou mian	53
+楼梯	lou ti	19
+楼梯扶手	lou ti fu shou	16
+螺旋楼梯	luo xuan lou ti	6
+铝合金玻璃门	lv he jin bo li men	71
+铝合金门	lv he jin men	72
+门套	men tao	90
+门头	men tou	91
+模压门	mo ya men	73
+木窗	mu chuang	77
+木扶手	mu fu shou	18
+木栏杆	mu lan gan	22
+木楼梯	mu lou ti	14
+木门	mu men	74
+内墙	nei qiang	52
+女儿墙	nv er qiang	51
+排水沟	pai shui gou	40
+平开门	ping kai men	68
+平屋顶	ping wu ding	33
+坡屋顶	po wu ding	32
+墙基	qiang ji	49
+墙角	qiang jiao	47
+墙面	qiang mian	46
+墙裙	qiang qun	45
+墙身	qiang shen	44
+圈梁	quan liang	43
+三跑楼梯	san pao lou ti	9
+散水	san shui	42
+山墙	shan qiang	41
+上翻门	shang fan men	64
+上悬窗	shang xuan chuang	65
+实木复合门	shi mu fu he men	75
+实木门	shi mu men	76
+双跑楼梯	shuang pao lou ti	10
+塑钢窗	su gang chuang	69
+塑钢门	su gang men	70
+台阶	tai jie	39
+弹簧门	tan huang men	60
+踢脚	ti jiao	38
+天窗	tian chuang	37
+天沟	tian gou	36
+天花板	tian hua ban	35
+铁栏杆	tie lan gan	21
+铁艺栏杆	tie yi lan gan	20
+推拉窗	tui la chuang	67
+推拉门	tui la men	62
+外墙	wai qiang	34
+屋架	wu jia	31
+屋面板	wu mian ban	30
+消防楼梯	xiao fang lou ti	8
+休息平台	xiu xi ping tai	3
+檐沟	yan gou	29
+檐口	yan kou	28
+阳台	yang tai	27
+雨蓬	yu peng	26
+雨罩	yu zhao	25
+圆弧楼梯	yuan hu lou ti	5
+折叠门	zhe die men	63
+遮阳板	zhe yang ban	24
+直跑楼梯	zhi pao lou ti	11

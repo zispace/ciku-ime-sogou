@@ -1,0 +1,213 @@
+# 词库名称: 厦门大学【校园词库】
+# 词库分类: 校园词库
+# 词库描述: 官方推荐，2013年全新高校词库。
+# 词条样例: 厦门大学图书馆、物理与机电工程、公共事务学院、旅游客运码头、厦大漳州校区、艾利斯顿学院
+# 解析词数: 206
+# 解析异常: 0
+
+艾利斯顿	ai li si dun	145
+艾利斯顿学院	ai li si dun xue yuan	193
+白城沙滩	bai cheng sha tan	110
+辩班	bian ban	7
+辩社	bian she	5
+博饼	bo bing	26
+步行广场	bu xing guang chang	158
+财社	cai she	4
+财务系	cai wu xi	58
+财务学系	cai wu xue xi	106
+财务综合岗	cai wu zong he gang	164
+财政金融系	cai zheng jin rong xi	186
+财政系	cai zheng xi	89
+策划学	ce hua xue	56
+大报告厅	da bao gao ting	156
+大嶝岛	da deng dao	50
+大径村	da jing cun	92
+大同水泥厂	da tong shui ni chang	166
+党委党校	dang wei dang xiao	125
+第一码头	di yi ma tou	150
+电子商务系	dian zi shang wu xi	184
+独辫子	du bian zi	39
+笃博广场	du bo guang chang	102
+法专	fa zhuan	8
+方环海	fang huan hai	67
+丰庭	feng ting	23
+风雨球馆	feng yu qiu guan	157
+浮宫	fu gong	6
+福建省厦门市	fu jian sheng xia men shi	197
+福建漳州	fu jian zhang zhou	153
+芙蓉餐厅	fu rong can ting	129
+芙蓉二	fu rong er	38
+芙蓉湖	fu rong hu	95
+芙蓉九	fu rong jiu	70
+芙蓉六	fu rong liu	36
+芙蓉十三	fu rong shi san	112
+芙蓉四	fu rong si	52
+芙蓉隧道	fu rong sui dao	116
+芙蓉五	fu rong wu	72
+芙蓉一	fu rong yi	76
+干训班	gan xun ban	65
+公共事务学院	gong gong shi wu xue yuan	198
+故宫路	gu gong lu	49
+鼓浪	gu lang	15
+鼓浪文学社	gu lang wen xue she	165
+管科工程	guan ke gong cheng	144
+管理科学系	guan li ke xue xi	181
+国际经贸系	guo ji jing mao xi	178
+海滨新区	hai bin xin qu	103
+海外华文教育	hai wai hua wen jiao yu	195
+海峡导报	hai xia dao bao	138
+海洋楼	hai yang lou	75
+海洋与环境学院	hai yang yu huan jing xue yuan	202
+航空系	hang kong xi	83
+豪嘉基	hao jia ji	79
+禾祥西路	he xiang xi lu	113
+湖滨南路	hu bin nan lu	122
+湖里山	hu li shan	48
+胡里山	hu li shan	53
+化学报告厅	hua xue bao gao ting	174
+环校跑	huan xiao pao	90
+火山岛	huo shan dao	74
+鸡蛋汉堡	ji dan han bao	121
+计划统计系	ji hua tong ji xi	185
+嘉庚	jia geng	29
+嘉庚二	jia geng er	33
+嘉庚学院	jia geng xue yuan	161
+加走湖	jia zou hu	69
+建南	jian nan	1
+建南大礼堂	jian nan da li tang	187
+将军祠	jiang jun ci	43
+教秘	jiao mi	24
+教务哥	jiao wu ge	42
+金融之声	jin rong zhi sheng	104
+静迹动漫社	jing ji dong man she	171
+九龙江	jiu long jiang	63
+克立楼	ke li lou	71
+科研二	ke yan er	37
+科艺中心	ke yi zhong xin	124
+客运码头	ke yun ma tou	133
+老虎城	lao hu cheng	78
+凌云二	ling yun er	57
+龙海	long hai	27
+龙海市	long hai shi	94
+龙文区	long wen qu	68
+龙岩一中	long yan yi zhong	128
+卢嘉锡楼	lu jia xi lou	108
+鹭江道	lu jiang dao	62
+轮渡码头	lun du ma tou	114
+绿野协会	lv ye xie hui	130
+旅游客运码头	lv you ke yun ma tou	196
+猫箱	mao xiang	11
+南光食堂	nan guang shi tang	2
+南炮台	nan pao tai	54
+南普陀	nan pu tuo	96
+南强考网	nan qiang kao wang	127
+南区食堂	nan qu shi tang	109
+南洋研究院	nan yang yan jiu yuan	168
+囊萤	nang ying	21
+嫩苗杯	nen miao bei	32
+能源研究院	neng yuan yan jiu yuan	173
+普照寺	pu zhao si	55
+前埔	qian pu	16
+勤业餐厅	qin ye can ting	3
+三家村	san jia cun	81
+厦青	sha qing	22
+烧烤城	shao kao cheng	60
+少林棍	shao lin gun	73
+社联会	she lian hui	82
+省中心	sheng zhong xin	41
+食汇堂	shi hui tang	47
+实践规划部	shi jian gui hua bu	170
+事务学院	shi wu xue yuan	105
+数媒一班	shu mei yi ban	107
+思北路口	si bei lu kou	119
+思明南路	si ming nan lu	160
+思明区	si ming qu	98
+台湾研究院	tai wan yan jiu yuan	169
+陶韵社	tao yun she	44
+通信工程系	tong xin gong cheng xi	183
+投洽会	tou qia hui	64
+外文学院	wai wen xue yuan	159
+网经	wang jing	10
+卫检	wei jian	20
+文灶	wen zao	12
+文正楼	wen zheng lou	40
+物理机电	wu li ji dian	147
+物理与机电	wu li yu ji dian	175
+物理与机电工程	wu li yu ji dian gong cheng	201
+物流管理系	wu liu guan li xi	176
+五缘湾	wu yuan wan	88
+西北拉面	xi bei la mian	115
+西梦	xi meng	18
+厦大	xia da	31
+厦大白城	xia da bai cheng	155
+厦大本部	xia da ben bu	137
+厦大附中	xia da fu zhong	120
+厦大嘉庚	xia da jia geng	149
+厦大教务	xia da jiao wu	117
+厦大教务处	xia da jiao wu chu	190
+厦大青年	xia da qing nian	140
+厦大通	xia da tong	51
+厦大图书馆	xia da tu shu guan	188
+厦大西村	xia da xi cun	151
+厦大校庆	xia da xiao qing	123
+厦大学生	xia da xue sheng	143
+厦大学生公寓	xia da xue sheng gong yu	199
+厦大医学院	xia da yi xue yuan	167
+厦大医院	xia da yi yuan	148
+厦大漳校	xia da zhang xiao	139
+厦大漳州校区	xia da zhang zhou xiao qu	194
+厦大资源港	xia da zi yuan gang	180
+厦禾路	xia he lu	66
+厦门财政局	xia men cai zheng ju	179
+厦门大圩	xia men da xu	146
+厦门大学	xia men da xue	163
+厦门大学法学院	xia men da xue fa xue yuan	204
+厦门大学嘉庚	xia men da xue jia geng	191
+厦门大学教务处	xia men da xue jiao wu chu	206
+厦门大学图书馆	xia men da xue tu shu guan	205
+厦门大学医学院	xia men da xue yi xue yuan	203
+厦门岛	xia men dao	80
+厦门地图	xia men di tu	135
+厦门公交	xia men gong jiao	136
+厦门国贸	xia men guo mao	101
+厦门火车站	xia men huo che zhan	177
+厦门嘉庚	xia men jia geng	100
+厦门金逸	xia men jin yi	126
+厦门日报	xia men ri bao	142
+厦门市	xia men shi	99
+厦门天气	xia men tian qi	152
+仙岳路	xian yue lu	46
+翔安校区	xiang an xiao qu	131
+芗城	xiang cheng	19
+芗城区	xiang cheng qu	87
+向阳坊	xiang yang fang	84
+象屿	xiang yu	9
+小报告厅	xiao bao gao ting	154
+校会学术部	xiao hui xue shu bu	172
+校选	xiao xuan	25
+新闻传播系	xin wen chuan bo xi	182
+学生机构	xue sheng ji gou	134
+亚南院	ya nan yuan	61
+鸭肉粥	ya rou zhou	35
+医疗保险中心	yi liao bao xian zhong xin	192
+雨宫	yu gong	17
+月亮桥	yue liang qiao	45
+曾厝垵	zeng cuo an	91
+曾厝安	zeng cuo an	34
+漳校	zhang xiao	28
+漳州	zhang zhou	30
+漳州港	zhang zhou gang	93
+漳州开发区	zhang zhou kai fa qu	189
+漳州市	zhang zhou shi	97
+漳州师院	zhang zhou shi yuan	132
+漳州天气	zhang zhou tian qi	141
+漳州校区	zhang zhou xiao qu	162
+漳州一中	zhang zhou yi zhong	111
+珍珠湾	zhen zhu wan	86
+知识资源	zhi shi zi yuan	118
+中国核电信息网	zhong guo he dian xin xi wang	200
+中华城	zhong hua cheng	77
+主三	zhu san	14
+主一	zhu yi	13
+自钦楼	zi qin lou	85
+资源港	zi yuan gang	59

@@ -1,0 +1,391 @@
+# 词库名称: 文翁实验学校2010级学生名单
+# 词库分类: 教育类
+# 词库描述: 文翁实验学校2010级学生名单
+# 词条样例: 曾丽、孔韵之、董佳佩、胡郭宇、刘安慧
+# 解析词数: 384
+# 解析异常: 0
+
+安顺涛	an shun tao	107
+白静	bai jing	199
+蔡群	cai qun	155
+蔡伟	cai wei	264
+曹刚	cao gang	113
+曾朝羽	ceng chao yu	142
+曾成	ceng cheng	74
+曾成凯	ceng cheng kai	31
+曾冬创	ceng dong chuang	325
+曾丽	ceng li	382
+车宇	che yu	266
+陈步实	chen bu shi	319
+陈诚	chen cheng	45
+陈嘉伟	chen jia wei	370
+陈敬文	chen jing wen	221
+陈磊	chen lei	28
+陈龙	chen long	73
+陈敏芝	chen min zhi	318
+陈倩	chen qian	94
+陈尚元	chen shang yuan	85
+陈姝秀	chen shu xiu	353
+陈婷婷	chen ting ting	66
+陈雯婷	chen wen ting	92
+陈晓艺	chen xiao yi	151
+陈鑫	chen xin	240
+陈艳秋	chen yan qiu	236
+陈阳	chen yang	249
+陈杨敏	chen yang min	340
+陈杨心	chen yang xin	348
+陈杨歆	chen yang xin	136
+陈瑶	chen yao	282
+陈银强	chen yin qiang	219
+陈雨	chen yu	132
+陈韵杰	chen yun jie	84
+程德	cheng de	16
+程钒	cheng fan	301
+程琳	cheng lin	104
+程雪	cheng xue	115
+程友	cheng you	335
+崔鑫健	cui xin jian	189
+代冰	dai bing	161
+代程	dai cheng	262
+代丹	dai dan	378
+代攀	dai pan	218
+代玉帆	dai yu fan	8
+邓霞	deng xia	59
+刁琴玉	diao qin yu	207
+董慧	dong hui	337
+董佳丽	dong jia li	182
+董佳佩	dong jia pei	376
+董婷	dong ting	150
+董远鑫	dong yuan xin	57
+董紫旭	dong zi xu	41
+杜林	du lin	145
+杜琼	du qiong	56
+樊涛	fan tao	117
+范正为	fan zheng wei	359
+方伟	fang wei	15
+冯庆文	feng qing wen	114
+冯威	feng wei	39
+伏黛雯	fu dai wen	220
+付飞耀	fu fei yao	255
+干劲	gan jin	333
+干久露	gan jiu lu	33
+干玺	gan xi	238
+高静	gao jing	284
+高志鹏	gao zhi peng	193
+龚文玲	gong wen ling	322
+古家丽	gu jia li	278
+古怡	gu yi	217
+郭慧玉	guo hui yu	111
+郭金飞	guo jin fei	341
+郭静文	guo jing wen	78
+郭琳琳	guo lin lin	187
+郭璐	guo lu	184
+郭伟俊	guo wei jun	23
+郭洋	guo yang	130
+郭翼	guo yi	110
+郭颖	guo ying	296
+郭虞琴	guo yu qin	196
+韩墨轩	han mo xuan	273
+韩文丽	han wen li	330
+何超	he chao	7
+何超琼	he chao qiong	344
+贺贵	he gui	327
+何辉	he hui	109
+贺佳丽	he jia li	349
+何曼莎	he man sha	34
+侯嘉瑶	hou jia yao	160
+胡郭宇	hu guo yu	375
+胡豪	hu hao	241
+胡静	hu jing	277
+胡珂	hu ke	235
+胡琴	hu qin	134
+黄陈颢	huang chen hao	201
+黄继瑶	huang ji yao	329
+黄娟	huang juan	374
+黄梅	huang mei	95
+黄萍	huang ping	179
+黄茜	huang qian	358
+黄倩	huang qian	244
+黄强	huang qiang	250
+黄庆杰	huang qing jie	361
+黄申瑞	huang shen rui	229
+黄童	huang tong	357
+黄文超	huang wen chao	48
+黄晓君	huang xiao jun	90
+黄小芡	huang xiao qian	158
+黄星禹	huang xing yu	226
+黄颖	huang ying	232
+贾钖婷	jia yang ting	292
+江怀宗	jiang huai zong	139
+江山	jiang shan	214
+解焰康	jie yan kang	36
+康安忠	kang an zhong	22
+康静	kang jing	288
+康涛	kang tao	212
+孔令渠	kong ling qu	227
+孔韵之	kong yun zhi	381
+赖成祥	lai cheng xiang	321
+兰戈	lan ge	185
+兰光豪	lan guang hao	102
+兰光辉	lan guang hui	67
+雷兴霜	lei xing shuang	350
+雷颖	lei ying	141
+雷宇	lei yu	18
+雷志强	lei zhi qiang	157
+冷继雄	leng ji xiong	347
+李丹丹	li dan dan	190
+李东	li dong	65
+李浩	li hao	126
+李佳慧	li jia hui	24
+李江亮	li jiang liang	258
+李洁	li jie	345
+李凯	li kai	360
+李科	li ke	53
+李琳	li lin	194
+李龙	li long	76
+李茂	li mao	309
+李妮容	li ni rong	204
+李琪文	li qi wen	152
+李倩雯	li qian wen	171
+李强	li qiang	5
+李汝欢	li ru huan	89
+李瑞	li rui	50
+李婷	li ting	363
+李旺	li wang	173
+李文强	li wen qiang	10
+李文文	li wen wen	198
+李雪	li xue	253
+李雪涛	li xue tao	135
+李洋	li yang	2
+李杨东	li yang dong	168
+李莹	li ying	180
+黎玉婷	li yu ting	97
+李志鹏	li zhi peng	51
+李志强	li zhi qiang	70
+梁德文	liang de wen	138
+梁高珲	liang gao hun	307
+廖博	liao bo	101
+廖彩薇	liao cai wei	308
+廖青	liao qing	202
+林佳欣	lin jia xin	143
+凌志威	ling zhi wei	87
+刘安慧	liu an hui	366
+刘安儒	liu an ru	44
+刘超	liu chao	103
+刘川	liu chuan	30
+刘郭龙	liu guo long	26
+刘嘉	liu jia	169
+刘建武	liu jian wu	82
+刘露	liu lu	272
+刘露矫	liu lu jiao	352
+刘茂	liu mao	174
+刘明凯	liu ming kai	315
+刘娜	liu na	298
+刘倩	liu qian	274
+刘强	liu qiang	68
+刘世鹏	liu shi peng	108
+刘童思阳	liu tong si yang	96
+刘鑫阳	liu xin yang	223
+刘雪	liu xue	334
+刘瑶	liu yao	177
+刘颖	liu ying	206
+刘颖琦	liu ying qi	203
+刘玉婷	liu yu ting	246
+罗春艳	luo chun yan	83
+骆金利	luo jin li	63
+罗青	luo qing	75
+罗婷	luo ting	300
+罗振洲	luo zhen zhou	166
+马世光	ma shi guang	46
+马莹	ma ying	38
+马玉	ma yu	93
+毛恩东	mao en dong	259
+牟凯	mou kai	287
+彭超	peng chao	257
+彭佳敏	peng jia min	332
+彭礼勇	peng li yong	106
+彭倩	peng qian	80
+彭月	peng yue	116
+彭志祥	peng zhi xiang	172
+蒲瑶瑶	pu yao yao	79
+乔露慧	qiao lu hui	328
+谯易军	qiao yi jun	286
+邱倩芸	qiu qian yun	364
+邱世超	qiu shi chao	32
+全文涛	quan wen tao	205
+任宇	ren yu	289
+邵林	shao lin	365
+史文兵	shi wen bing	162
+帅怀志	shuai huai zhi	211
+帅佳慧	shuai jia hui	291
+帅鹏宸	shuai peng chen	324
+帅伟明	shuai wei ming	343
+帅雪	shuai xue	336
+帅杨	shuai yang	368
+帅正川	shuai zheng chuan	131
+帅紫莹	shuai zi ying	331
+宋彩凤	song cai feng	88
+宋倪梦	song ni meng	43
+苏鹏	su peng	367
+苏未	su wei	295
+孙帝	sun di	123
+孙广飞	sun guang fei	251
+谭帅	tan shuai	153
+谭爽	tan shuang	369
+谭松兴	tan song xing	230
+唐海燕	tang hai yan	183
+唐瑶	tang yao	163
+滕军	teng jun	47
+田玲玲	tian ling ling	233
+王曾建	wang ceng jian	270
+王成虎	wang cheng hu	351
+王聪	wang cong	316
+王富权	wang fu quan	280
+王刚	wang gang	122
+王嘉	wang jia	299
+王洁谨	wang jie jin	362
+王可	wang ke	213
+王科	wang ke	81
+王亮	wang liang	339
+王龙杰	wang long jie	49
+王强	wang qiang	1
+王清依	wang qing yi	267
+王思文	wang si wen	209
+王欣	wang xin	98
+王绪东	wang xu dong	317
+王翼	wang yi	306
+王勇	wang yong	133
+王友	wang you	3
+王鱼浩	wang yu hao	383
+王宇玲	wang yu ling	58
+王元	wang yuan	144
+王朝霞	wang zhao xia	256
+魏燕	wei yan	164
+吴海	wu hai	170
+吴红莲	wu hong lian	112
+吴加林	wu jia lin	37
+吴建强	wu jian qiang	200
+吴俊	wu jun	72
+吴莉	wu li	342
+吴倩	wu qian	225
+吴锐旭	wu rui xu	42
+武天阳	wu tian yang	21
+吴晓梅	wu xiao mei	165
+吴欣	wu xin	356
+巫艳	wu yan	243
+吴宇	wu yu	124
+吴玉娇	wu yu jiao	293
+夏潇悦	xia xiao yue	197
+向梅	xiang mei	323
+肖杰	xiao jie	119
+肖科	xiao ke	99
+肖罗惠	xiao luo hui	140
+肖文静	xiao wen jing	303
+谢超	xie chao	304
+谢大为	xie da wei	100
+谢虹	xie hong	279
+谢佳	xie jia	263
+谢茂怡	xie mao yi	311
+谢瑶	xie yao	71
+谢银	xie yin	159
+邢琳琳	xing lin lin	285
+徐安洋	xu an yang	25
+徐浩	xu hao	371
+徐晶	xu jing	346
+徐玲	xu ling	269
+徐敏	xu min	222
+徐文杰	xu wen jie	55
+徐雪忆	xu xue yi	242
+徐永川	xu yong chuan	208
+薛涛	xue tao	52
+严梁智	yan liang zhi	338
+严强	yan qiang	105
+严曦	yan xi	176
+颜雪	yan xue	210
+严玉鲜	yan yu xian	127
+严月	yan yue	245
+杨长剑	yang chang jian	19
+杨长军	yang chang jun	62
+杨丹	yang dan	252
+杨含	yang han	192
+杨佳	yang jia	313
+杨杰	yang jie	384
+杨康	yang kang	20
+杨柯	yang ke	9
+杨琳	yang lin	125
+杨林辉	yang lin hui	128
+杨美晨	yang mei chen	167
+杨培	yang pei	314
+杨茜	yang qian	60
+杨思梦	yang si meng	86
+杨雯	yang wen	231
+杨文静	yang wen jing	380
+杨闫琪	yang yan qi	175
+杨洋	yang yang	188
+杨莹	yang ying	224
+杨永芳	yang yong fang	248
+杨宇	yang yu	379
+杨韵怡	yang yun yi	120
+杨治鹏	yang zhi peng	12
+叶帆	ye fan	302
+叶盈	ye ying	29
+易春艳	yi chun yan	149
+易静文	yi jing wen	254
+易磊	yi lei	181
+易美玲	yi mei ling	146
+易思敏	yi si min	154
+易文静	yi wen jing	64
+易秀	yi xiu	228
+易颖	yi ying	320
+易永良	yi yong liang	271
+殷玲	yin ling	191
+尹小琳	yin xiao lin	261
+余豪	yu hao	312
+余杰	yu jie	35
+余洁	yu jie	216
+余磊	yu lei	61
+喻熙然	yu xi ran	148
+余兴洛	yu xing luo	265
+袁成	yuan cheng	297
+袁梦	yuan meng	372
+袁宁	yuan ning	40
+袁青	yuan qing	294
+苑群英	yuan qun ying	137
+袁文博	yuan wen bo	276
+袁野	yuan ye	260
+曾国豪	zeng guo hao	13
+张波	zhang bo	6
+张昌忠	zhang chang zhong	14
+张成坤	zhang cheng kun	247
+张欢	zhang huan	355
+张兰星	zhang lan xing	147
+张黎	zhang li	69
+张林	zhang lin	91
+张强	zhang qiang	11
+张婷	zhang ting	377
+张婉丽	zhang wan li	283
+张伟	zhang wei	275
+张卫	zhang wei	237
+张文泉	zhang wen quan	17
+张筱芳	zhang xiao fang	281
+张雪依	zhang xue yi	77
+张亚兰	zhang ya lan	305
+张艳	zhang yan	186
+张易	zhang yi	215
+赵娟	zhao juan	121
+赵晓丹	zhao xiao dan	326
+赵悦	zhao yue	27
+钟成凤	zhong cheng feng	129
+周才元	zhou cai yuan	118
+周洁	zhou jie	234
+周俊	zhou jun	354
+周君言	zhou jun yan	373
+周凯	zhou kai	268
+周丽	zhou li	178
+周年军	zhou nian jun	239
+周雅婷	zhou ya ting	310
+周瑜	zhou yu	195
+朱立	zhu li	290
+祝明锐	zhu ming rui	4
+朱文斌	zhu wen bin	156
+朱志宇	zhu zhi yu	54

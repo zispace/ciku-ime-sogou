@@ -1,0 +1,61 @@
+# 词库名称: 上海科学技术职业学院
+# 词库分类: 教育类
+# 词库描述: 上海科学技术职业学院
+# 词条样例: 经济与管理系、计算机信息管理、商务管理、汽车运用技术
+# 解析词数: 54
+# 解析异常: 0
+
+安防网络技术	an fang wang luo ji shu	4
+安防系统工程	an fang xi tong gong cheng	9
+安全防范技术	an quan fang fan ji shu	47
+毕业综合实践	bi ye zong he shi jian	1
+程序设计基础	cheng xu she ji ji chu	12
+大学英语	da xue ying yu	17
+单片机原理及应用	dan pian ji yuan li ji ying yong	13
+电力电子技术	dian li dian zi ji shu	8
+电路基础	dian lu ji chu	22
+电气控制	dian qi kong zhi	11
+电子电工	dian zi dian gong	3
+电子感测技术	dian zi gan ce ji shu	20
+电子设备维修技术	dian zi she bei wei xiu ji shu	2
+高等数学	gao deng shu xue	21
+公益劳动	gong yi lao dong	15
+会展策划与管理	hui zhan ce hua yu guan li	31
+机电一体化技术	ji dian yi ti hua ji shu	40
+计算机技术系	ji suan ji ji shu xi	46
+计算机网络技术	ji suan ji wang luo ji shu	45
+计算机信息管理	ji suan ji xin xi guan li	44
+计算机应用基础	ji suan ji ying yong ji chu	18
+金工实习	jin gong shi xi	14
+经济与管理系	jing ji yu guan li xi	38
+酒店管理	jiu dian guan li	33
+可编程片上系统	ke bian cheng pian shang xi tong	6
+旅游管理	lv you guan li	34
+模拟电子技术	mo ni dian zi ji shu	24
+汽车工程系	qi che gong cheng xi	42
+汽车运用技术	qi che yun yong ji shu	41
+人力资源管理	ren li zi yuan guan li	32
+人文与社会科学系	ren wen yu she hui ke xue xi	30
+软件技术	ruan jian ji shu	43
+上海科技学院	shang hai ke ji xue yuan	53
+上海科学技术职业学院	shang hai ke xue ji shu zhi ye xue yuan	54
+上海市嘉定区金沙路	shang hai shi jia ding qu jin sha lu	52
+商务管理	shang wu guan li	37
+社会工作	she hui gong zuo	27
+市场营销	shi chang ying xiao	36
+数控技术	shu kong ji shu	39
+数字逻辑器件与系统	shu zi luo ji qi jian yu xi tong	23
+思想道德修养与法律基础	si xiang dao de xiu yang yu fa lv ji chu	19
+通信技术	tong xin ji shu	50
+通信与电子信息系	tong xin yu dian zi xin xi xi	51
+微电子技术	wei dian zi ji shu	49
+物流管理	wu liu guan li	35
+形势与政策	xing shi yu zheng ce	16
+应用电子技术	ying yong dian zi ji shu	48
+应用日语	ying yong ri yu	28
+应用艺术设计	ying yong yi shu she ji	25
+应用英语	ying yong ying yu	29
+智能卡与条型码技术	zhi neng ka yu tiao xing ma ji shu	5
+职业素质教育	zhi ye su zhi jiao yu	10
+专业英语	zhuan ye ying yu	7
+装潢艺术设计	zhuang huang yi shu she ji	26

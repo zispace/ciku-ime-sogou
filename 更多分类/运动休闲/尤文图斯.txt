@@ -1,0 +1,82 @@
+# 词库名称: 尤文图斯
+# 词库分类: 足球
+# 词库描述: 尤文图斯历史及现役球员
+# 词条样例: 孔比、皮耶罗、德尚、福图纳托、因扎吉
+# 解析词数: 75
+# 解析异常: 0
+
+阿尔米隆	a er mi long	28
+阿里亚乌多	a li ya wu duo	3
+阿毛里	a mao li	11
+埃克达尔	ai ke da er	10
+奥利维拉	ao li wei la	23
+巴乔	ba qiao	75
+鲍尔森	bao er sen	1
+贝拉尔迪	bei la er di	17
+贝特加	bei te jia	74
+比林德利	bi lin de li	20
+博克西奇	bo ke xi qi	73
+博尼佩尔蒂	bo ni pei er di	70
+博涅克	bo nie ke	72
+博宁塞尼亚	bo ning sai ni ya	71
+布冯	bu feng	68
+布拉西	bu la xi	25
+布雷迪	bu lei di	69
+查尔斯	cha er si	65
+德切利	de qie li	8
+德尚	de shang	62
+蒂亚戈	di ya ge	26
+范斯特拉坦	fan si te la tan	16
+福图纳托	fu tu na tuo	61
+格里格拉	ge li ge la	19
+吉奥文科	ji ao wen ke	7
+基耶利尼	ji ye li ni	22
+贾尔尼	jia er ni	56
+卡布里尼	ka bu li ni	67
+卡莫拉内西	ka mo la nei xi	24
+卡纳瓦罗	ka na wa luo	36
+考西奥	kao xi ao	66
+克里西托	ke li xi tuo	14
+克里希托	ke li xi tuo	35
+科内泽维奇	ke nei ze wei qi	6
+孔比	kong bi	64
+拉什	la shi	50
+拉瓦内利	la wa nei li	40
+劳德鲁普	lao de lu pu	55
+罗西	luo xi	51
+马尔基奥尼	ma er ji ao ni	33
+马尔基西奥	ma er ji xi ao	34
+梅尔贝里	mei er bei li	9
+莫利纳罗	mo li na luo	21
+穆图	mu tu	54
+内德维德	nei de wei de	53
+诺切里诺	nuo qie li nuo	27
+诺文布雷	nuo wen bu lei	15
+帕拉迪诺	pa la di nuo	31
+帕斯夸托	pa si kua tuo	2
+皮耶罗	pi ye luo	63
+普拉蒂尼	pu la di ni	52
+齐达内	qi da nei	41
+乔文科	qiao wen ke	4
+萨拉斯	sa la si	38
+萨拉耶塔	sa la ye ta	30
+萨利哈米季奇	sa li ha mi ji qi	29
+斯基拉奇	si ji la qi	59
+斯腾达尔多	si teng da er duo	12
+塔尔德利	ta er de li	47
+特雷泽盖	te lei ze gai	45
+图拉姆	tu la mu	46
+维埃拉	wei ai la	39
+维埃里	wei ai li	43
+维亚利	wei ya li	44
+西雷阿	xi lei a	49
+西索科	xi suo ke	13
+西沃里	xi wo li	48
+亚昆塔	ya kun ta	32
+伊布拉希莫维奇	yi bu la xi mo wei qi	58
+伊亚戈	yi ya ge	5
+因扎吉	yin zha ji	57
+赞布罗塔	zan bu luo ta	37
+泽比纳	ze bi na	18
+詹蒂莱	zhan di lai	60
+佐夫	zuo fu	42

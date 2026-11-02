@@ -1,0 +1,78 @@
+# 词库名称: 意大利国际米兰
+# 词库分类: 足球
+# 词库描述: 意大利国际米兰足球俱乐部专用词组，包括球队老板、主要股东、管理层、教练、一线队、青年队名单，包括球员外号和中国球迷取的中国式昵称如萨队（队长萨内蒂），球队总部、训练基地、主场所在地。
+# 词条样例: 欧洲女皇、穆里尼奥、国际米兰青岛足球学校、巴洛特里、老莫拉蒂
+# 解析词数: 71
+# 解析异常: 0
+
+阿德	a de	21
+阿德里亚诺	a de li ya nuo	20
+安德雷欧利	an de lei ou li	58
+奥宾纳	ao bin na	8
+奥兰多尼	ao lan duo ni	7
+巴洛特里	ba luo te li	61
+贝利	bei li	1
+贝隆	bei long	44
+倍耐力	bei nai li	70
+比利莫拉蒂	bi li mo la di	53
+博尔佐尼	bo er zuo ni	59
+布尔迪索	bu er di suo	11
+超级马里奥	chao ji ma li ao	62
+大巴雷西	da ba lei xi	71
+大国际	da guo ji	68
+达考特	da kao te	12
+达科特	da ke te	13
+大马	da ma	4
+德扬	de yang	25
+杜里尼大街	du li ni da jie	51
+法切蒂	fa qie di	29
+费戈	fei ge	23
+国际米兰青岛足球学校	guo ji mi lan qing dao zu qiu xue xiao	63
+国米	guo mi	40
+吉梅内斯	ji mei nei si	19
+坎比亚索	kan bi ya suo	9
+科尔多巴	ke er duo ba	30
+克雷斯波	ke lei si bo	10
+克鲁斯	ke lu si	22
+夸雷斯马	kua lei si ma	33
+老莫拉蒂	lao mo la di	56
+里瓦斯	li wa si	3
+马特拉齐	ma te la qi	6
+马特拉奇	ma te la qi	5
+马佐拉	ma zuo la	57
+麦克斯维尔	mai ke si wei er	24
+麦肯	mai ken	16
+麦孔	mai kong	17
+曼奇尼	man qi ni	35
+曼乔	man qiao	36
+梅阿查	mei a cha	48
+蒙塔里	meng ta li	32
+米哈	mi ha	43
+米哈大叔	mi ha da shu	42
+米兰德比	mi lan de bi	46
+米兰体育报	mi lan ti yu bao	64
+莫拉蒂	mo la di	54
+穆里尼奥	mu li ni ao	66
+穆帅	mu shuai	65
+内拉组里	nei la zu li	50
+欧洲女皇	ou zhou nv huang	67
+皮内蒂纳	pi nei di na	49
+萨队	sa dui	27
+萨拉斯石油公司	sa la si shi you gong si	52
+萨穆埃尔	sa mu ai er	2
+萨内蒂	sa nei di	28
+塞萨尔	sai sa er	18
+桑顿	sang dun	60
+圣西罗	sheng xi luo	47
+斯坦科维奇	si tan ke wei qi	26
+特隆凯蒂	te long kai di	69
+托尔多	tuo er duo	31
+维埃拉	wei ai la	15
+维埃里	wei ai li	41
+维黑	wei hei	14
+小曼奇尼	xiao man qi ni	34
+小莫拉蒂	xiao mo la di	55
+伊布	yi bu	38
+伊布拉	yi bu la	37
+伊布拉希莫维奇	yi bu la xi mo wei qi	39
+意大利德比	yi da li de bi	45

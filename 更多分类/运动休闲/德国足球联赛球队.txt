@@ -1,0 +1,85 @@
+# 词库名称: 德国足球联赛球队
+# 词库分类: 足球
+# 词库描述: 收录德甲、德乙的全部球队的名称以及部分地区联赛的球队名称。
+# 词条样例: 汉诺威96、美因茨、卡尔斯鲁厄、汉堡二队、塔恩豪森
+# 解析词数: 78
+# 解析异常: 0
+
+爱登踢球者	ai deng ti qiu zhe	38
+奥厄	ao e	50
+奥芬巴赫踢球者	ao fen ba he ti qiu zhe	46
+奥格斯堡	ao ge si bao	53
+奥斯纳布吕克	ao si na bu lv ke	40
+巴贝尔斯堡	ba bei er si bao	7
+柏林赫塔	bai lin he ta	69
+柏林赫塔二队	bai lin he ta er dui	24
+拜罗伊特	bai luo yi te	20
+拜仁慕尼黑	bai ren mu ni hei	75
+比勒费尔德	bi le fei er de	67
+波鸿	bo hong	71
+柏林联盟	bo lin lian meng	30
+柏林网球	bo lin wang qiu	18
+布格豪森	bu ge hao sen	43
+不来梅港	bu lai mei gang	5
+不伦瑞克	bu lun rui ke	42
+德尔布吕克	de er bu lv ke	19
+德累斯顿迪纳摩	de lei si dun di na mo	35
+杜塞尔多夫	du sai er duo fu	32
+杜伊斯堡	du yi si bao	57
+多特蒙德	duo te meng de	70
+多特蒙德二队	duo te meng de er dui	28
+法兰克福	fa lan ke fu	65
+费尔伯特	fei er bo te	2
+菲尔特	fei er te	55
+弗赖堡	fu lai bao	56
+格拉	ge la	9
+汉堡	han bao	72
+汉堡二队	han bao er dui	36
+汉诺威	han nuo wei	68
+汉莎罗斯托克	han sha luo si tuo ke	58
+红白阿伦	hong bai a lun	29
+红白爱尔福特	hong bai ai er fu te	31
+红白埃森	hong bai ai sen	45
+洪堡	hong bao	11
+基尔	ji er	27
+卡尔斯鲁厄	ka er si lu e	59
+开姆尼茨	kai mu ni ci	6
+凯泽斯劳滕	kai ze si lao teng	54
+科布伦茨	ke bu lun ci	48
+科隆	ke long	51
+克洛蓬堡	ke luo peng bao	12
+科特布斯	ke te bu si	66
+勒沃库森	le wo ku sen	74
+勒沃库森二队	le wo ku sen er dui	25
+罗斯巴赫	luo si ba he	3
+罗斯托克二队	luo si tuo ke er dui	17
+吕贝克	lv bei ke	33
+马格德堡	ma ge de bao	39
+美因茨	mei yin ci	63
+门兴	men xing	61
+门兴格拉德巴赫	men xing ge la de ba he	60
+门兴格拉德巴赫二队	men xing ge la de ba he er dui	26
+慕尼黑	mu ni hei	52
+纽伦堡	niu lun bao	73
+帕德博恩	pa de bo en	49
+皮尔马森斯	pi er ma sen si	13
+普富伦多夫	pu fu lun duo fu	4
+萨尔	sa er	10
+萨尔布吕肯	sa er bu lv ken	1
+桑德豪森	sang de hao sen	22
+沙尔克	sha er ke	77
+圣保利	sheng bao li	41
+斯图加特	si tu jia te	78
+斯图加特踢球者	si tu jia te ti qiu zhe	8
+塔恩豪森	ta en hao sen	15
+威廉港	wei lian gang	23
+威斯特法利亚黑讷	wei si te fa li ya hei ne	21
+翁特哈兴	weng te ha xing	44
+沃尔夫斯堡	wo er fu si bao	64
+武珀塔尔	wu po ta er	37
+锡根	xi gen	14
+亚琛	ya chen	62
+亚琛二队	ya chen er dui	16
+耶拿	ye na	47
+云达不来梅	yun da bu lai mei	76
+云达不来梅二队	yun da bu lai mei er dui	34

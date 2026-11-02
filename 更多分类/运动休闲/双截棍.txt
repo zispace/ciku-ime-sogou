@@ -1,0 +1,96 @@
+# 词库名称: 双截棍
+# 词库分类: 健身
+# 词库描述: 双截棍名词
+# 词条样例: 世界双节棍协会、正劈棍、劈棍、白蛇吐信
+# 解析词数: 89
+# 解析异常: 0
+
+白蛇吐信	bai she tu xin	82
+背部	bei bu	39
+侧逆舞花	ce ni wu hua	51
+侧前舞花	ce qian wu hua	52
+侧舞花	ce wu hua	56
+大臂	da bi	46
+大鹏展翅	da peng zhan chi	9
+单棍发力	dan gun fa li	79
+单棍反弹	dan gun fan tan	78
+单棍换手	dan gun huan shou	77
+单棍抛棍	dan gun pao gun	76
+单棍套路	dan gun tao lu	75
+单棍舞花	dan gun wu hua	74
+单棍转棍	dan gun zhuan gun	73
+定势	ding shi	28
+二节棍	er jie gun	87
+反弹	fan tan	33
+钢棍	gang gun	22
+关节	guan jie	35
+棍长	gun chang	17
+换手	huan shou	32
+夹棍	jia gun	26
+肩侧	jian ce	37
+脚底	jiao di	40
+颈侧	jing ce	36
+倦鸟知返	juan niao zhi fan	13
+狂龙乱舞	kuang long luan wu	7
+李小龙	li xiao long	86
+链长	lian chang	18
+连动弹棍	lian dong tan gun	60
+灵龙双截棍	ling long shuang jie gun	1
+流星赶月	liu xing gan yue	16
+龙魂双截棍	long hun shuang jie gun	2
+螺旋花	luo xuan hua	55
+猛虎下山	meng hu xia shan	8
+木棍	mu gun	19
+逆侧舞花	ni ce wu hua	53
+逆上舞花	ni shang wu hua	49
+逆下舞花	ni xia wu hua	47
+抛棍	pao gun	31
+泡沫棍	pao mo gun	21
+劈棍	pi gun	72
+平掌转棍	ping zhang zhuan gun	80
+前舞花	qian wu hua	57
+柔中带刚	rou zhong dai gang	6
+扫棍	sao gun	68
+上舞花	shang wu hua	59
+世界双节棍协会	shi jie shuang jie gun xie hui	81
+收棍	shou gun	27
+手掌	shou zhang	44
+双节棍	shuang jie gun	88
+双截棍	shuang jie gun	89
+双手擎天	shuang shou qing tian	85
+顺侧舞花	shun ce wu hua	54
+顺上舞花	shun shang wu hua	50
+顺下舞花	shun xia wu hua	48
+塑料棍	su liao gun	20
+苏秦背剑	su qin bei jian	83
+弹棍	tan gun	61
+体前	ti qian	34
+挑棍	tiao gun	65
+同手抛棍	tong shou pao gun	30
+威震八方	wei zhen ba fang	10
+乌龙翻腾	wu long fan teng	84
+下舞花	xia wu hua	58
+先斩后奏	xian zhan hou zou	11
+橡胶棍	xiang jiao gun	23
+小臂	xiao bi	45
+小腿	xiao tui	41
+斜劈	xie pi	24
+行礼	xing li	25
+喧宾夺主	xuan bin duo zhu	15
+雪花盖顶	xue hua gai ding	12
+腰侧	yao ce	42
+腰后	yao hou	38
+夜光双截棍	ye guang shuang jie gun	5
+腋下	ye xia	43
+异手抛棍	yi shou pao gun	29
+银龙双截棍	yin long shuang jie gun	3
+银焰双截棍	yin yan shuang jie gun	4
+右扫棍	you sao gun	66
+右斜劈棍	you xie pi gun	69
+右斜挑棍	you xie tiao gun	62
+正劈棍	zheng pi gun	71
+正挑棍	zheng tiao gun	64
+左扫棍	zuo sao gun	67
+左斜劈棍	zuo xie pi gun	70
+左斜挑棍	zuo xie tiao gun	63
+左右逢源	zuo you feng yuan	14

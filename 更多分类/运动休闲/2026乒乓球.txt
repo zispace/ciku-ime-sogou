@@ -1,0 +1,137 @@
+# 词库名称: 2026乒乓球
+# 词库分类: 乒乓球
+# 词库描述: 2026现役乒乓球运动员
+# 词条样例: 孙颖莎、伊丽莎贝塔萨马拉、石洵瑶、黄愉偼、刘叡潾、朱雨玲
+# 解析词数: 130
+# 解析异常: 0
+
+阿德里安拉森福	a de li an la sen fu	60
+阿德里安娜迪亚兹	a de li an na di ya zi	69
+爱德华约内斯库	ai de hua yue nei si ku	4
+艾利克斯勒布伦	ai li ke si le bu lun	40
+埃利亚斯拉内弗	ai li ya si la nei fu	59
+艾琳叶	ai lin ye	67
+安德烈娅德拉戈曼	an de lie ya de la ge man	87
+安德斯林德	an de si lin de	57
+安东卡尔伯格	an dong ka er bo ge	39
+安娜赫西	an na he xi	84
+安宰贤	an zai xian	20
+奥黛丽扎里夫	ao dai li zha li fu	100
+奥拉西奥西福恩特斯	ao la xi ao xi fu en te si	5
+奥玛阿萨尔	ao ma a sa er	52
+贝内迪克特杜达	bei nei di ke te du da	8
+伯纳黛特斯佐科斯	bo na dai te si zuo ke si	127
+曾尖	ceng jian	93
+长崎美柚	chang qi mei you	117
+陈颢桦	chen hao hua	26
+陈幸同	chen xing tong	114
+陈熠	chen yi	97
+陈伊依	chen yi yi	110
+陈垣宇	chen yuan yu	13
+陈昭澐	chen zhao yun	79
+达科约奇克	da ke yue qi ke	41
+大藤沙月	da teng sha yue	105
+丹尼尔特兰	dan ni er te lan	42
+单晓娜	dan xiao na	86
+德烈贝特斯迈尔	de lie bei te si mai er	19
+迪博泊雷特	di bo bo lei te	7
+迪米特里奥恰洛夫	di mi te li ao qia luo fu	53
+蒂娜梅谢芙	di na mei xie fu	124
+杜凯琹	du kai qin	119
+费利克斯勒布伦	fei li ke si le bu lun	48
+弗拉迪斯拉夫乌尔苏	fu la di si la fu wu er su	29
+弗拉维安科顿	fu la wei an ke dun	61
+付玉	fu yu	72
+高承睿	gao cheng rui	47
+高桥布鲁娜	gao qiao bu lu na	108
+郭冠宏	guo guan hong	31
+汉娜高达	han na gao da	118
+韩莹	han ying	96
+横井咲樱	heng jing xiao ying	102
+户上隼辅	hu shang sun fu	24
+黄愉偼	huang yu jie	116
+黄镇廷	huang zhen ting	46
+吉村真晴	ji cun zhen qing	15
+基里尔格拉斯门科	ji li er ge la si men ke	50
+杰西卡雷耶斯莱	jie xi ka lei ye si lai	71
+金娜英	jin na ying	76
+卡纳克贾哈	ka na ke jia ha	23
+夸德里阿鲁纳	kua de li a lu na	18
+蒯曼	kuai man	81
+李恩惠	li en hui	104
+力廉巴德	li lian ba de	3
+莉娅拉科瓦奇	li ya la ke wa qi	109
+利亚姆皮切福特	li ya mu pi qie fu te	11
+李昱谆	li yu zhun	83
+梁吉善	liang ji shan	2
+梁夏银	liang xia yin	101
+林诗栋	lin shi dong	33
+林文政	lin wen zheng	58
+林昀儒	lin yun ru	32
+刘叡潾	liu rui lin	115
+刘杨子	liu yang zi	128
+卢博米尔扬察里克	lu bo mi er yang cha li ke	10
+卢伟	lu wei	51
+马尔加里塔佩索茨	ma er jia li ta pei suo ci	99
+玛尼卡巴特拉	ma ni ka ba te la	103
+曼纳弗维卡诗塔卡	man na fu wei ka shi ta ka	62
+美国大满贯丨男单正赛签表	mei guo da man guan shu nan dan zheng sai qian biao	65
+美国大满贯丨女单正赛签表	mei guo da man guan shu nv dan zheng sai qian biao	130
+米洛什雷德齐姆斯基	mi luo shen lei de qi mu si ji	38
+娜塔莉娅巴约	na ta li ya ba yue	92
+南丹纳雷什	nan dan na lei shen	14
+尼娜米特兰姆	ni na mi te lan mu	126
+帕特里克弗朗西斯卡	pa te li ke fu lang xi si ka	27
+彭郁涵	peng yu han	85
+朴康贤	pu kang xian	34
+普莉蒂卡帕瓦	pu li di ka pa wa	111
+乔鲍安德拉	qiao bao an de la	55
+桥本帆乃香	qiao ben fan nai xiang	73
+乔塞弗里德	qiao se fu li de	54
+覃予萱	qin yu xuan	120
+邱党	qiu dang	56
+若奥格拉尔多	ruo ao ge la er duo	44
+莎宾温特	sha bin wen te	121
+沙提安加纳纳塞卡兰	sha ti an jia na na sai ka lan	35
+邵杰妮	shao jie ni	125
+申裕斌	shen yu bin	74
+石洵瑶	shi xun yao	122
+斯莉嘉阿库拉	si li jia a ku la	107
+松岛辉空	song dao hui kong	49
+孙颖莎	sun ying sha	129
+汤姆贾维斯	tang mu jia wei si	22
+特鲁斯莫雷加德	te lu si mo lei jia de	17
+田中佑汰	tian zhong you tai	36
+托米斯拉夫普卡	tuo mi si la fu pu ka	28
+瓦拉迪米尔希德仁科	wa la di mi er xi de ren ke	6
+王艾米	wang ai mi	88
+王楚钦	wang chu qin	64
+王曼昱	wang man yu	66
+王艺迪	wang yi di	98
+温瑞博	wen rui bo	9
+吴晙诚	wu jun cheng	21
+西蒙高茨	xi meng gao ci	37
+夏洛特卢茨	xia luo te lu ci	75
+肖瑶茜	xiao yao qian	77
+篠塚大登	xiao zhong da deng	12
+娅莎诗维妮格尔帕德	ya sha shi wei ni ge er pa de	112
+叶伊恬	ye yi tian	91
+伊丽莎贝塔萨马拉	yi li sha bei ta sa ma la	123
+伊莲娜扎哈里亚	yi lian na zha ha li ya	80
+伊藤美诚	yi teng mei cheng	89
+尤利安奇里塔	you li an qi li ta	43
+雨果卡尔德拉诺	yu guo ka er de la nuo	16
+宇田幸矢	yu tian xing shi	30
+袁嘉楠	yuan jia nan	94
+约纳坦格罗特	yue na tan ge luo te	45
+早田希娜	zao tian xi na	90
+张安	zhang an	95
+张本美和	zhang ben mei he	82
+张本智和	zhang ben zhi he	1
+张墨	zhang mo	78
+张禹珍	zhang yu zhen	25
+郑怡静	zheng yi jing	70
+周启豪	zhou qi hao	63
+朱芊曦	zhu qian xi	106
+朱雨玲	zhu yu ling	113
+佐藤瞳	zuo teng tong	68

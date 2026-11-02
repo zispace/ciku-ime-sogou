@@ -1,0 +1,64 @@
+# 词库名称: NBA球队名
+# 词库分类: 篮球
+# 词库描述: 给大家普及一下。 因为我是篮球迷~~~~~~ ！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！！
+# 词条样例: 多伦多猛龙、菲尼克斯太阳、克里夫兰骑士、犹他爵士、丹佛掘金、波特兰开拓者
+# 解析词数: 57
+# 解析异常: 0
+
+奥兰多魔术	ao lan duo mo shu	37
+波士顿凯尔特人	bo shi dun kai er te ren	57
+波特兰开拓者	bo te lan kai tuo zhe	40
+步行者	bu xing zhe	18
+达拉斯小牛	da la si xiao niu	32
+丹佛掘金	dan fo jue jin	41
+底特律活塞	di te lv huo sai	48
+多伦多猛龙	duo lun duo meng long	54
+费城人	fei cheng ren	28
+菲尼克斯太阳	fei ni ke si tai yang	51
+公牛	gong niu	16
+国王	guo wang	23
+湖人	hu ren	24
+华盛顿奇才	hua sheng dun qi cai	36
+黄蜂	huang feng	5
+灰熊	hui xiong	2
+火箭	huo jian	3
+活塞	huo sai	19
+金州勇士	jin zhou yong shi	50
+掘金	jue jin	12
+爵士	jue shi	13
+凯尔特人	kai er te ren	27
+开拓者	kai tuo zhe	11
+克里夫兰骑士	ke li fu lan qi shi	44
+快船	kuai chuan	20
+老鹰	lao ying	7
+雷霆	lei ting	1
+洛杉矶湖人	luo shan ji hu ren	53
+洛杉矶快船	luo shan ji kuai chuan	49
+迈阿密热火	mai a mi re huo	38
+孟菲斯灰熊	meng fei si hui xiong	29
+猛龙	meng long	25
+密尔沃基雄鹿	mi er wo ji xiong lu	46
+明尼苏达森林狼	ming ni su da sen lin lang	43
+魔术	mo shu	9
+尼克斯	ni ke si	26
+纽约尼克斯	niu yue ni ke si	55
+奇才	qi cai	8
+骑士	qi shi	15
+热火	re huo	10
+萨克拉门托国王	sa ke la men tuo guo wang	52
+森林狼	sen lin lang	14
+山猫	shan mao	6
+圣安东尼奥马刺	sheng an dong ni ao ma ci	31
+太阳	tai yang	22
+西雅图超音速	xi ya tu chao yin su	39
+夏洛特山猫	xia luo te shan mao	34
+小牛	xiao niu	4
+新奥尔良黄蜂	xin ao er liang huang feng	33
+新泽西网	xin ze xi wang	56
+雄鹿	xiong lu	17
+休斯敦火箭	xiu si dun huo jian	30
+亚特兰大老鹰	ya te lan da lao ying	35
+印第安纳步行者	yin di an na bu xing zhe	47
+勇士	yong shi	21
+犹他爵士	you ta jue shi	42
+芝加哥公牛	zhi jia ge gong niu	45

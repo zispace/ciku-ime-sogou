@@ -1,0 +1,100 @@
+# 词库名称: 运动、休闲词库
+# 词库分类: 健身
+# 词库描述: 运动、休闲词库
+# 词条样例: 健身椅、踏步机、健腹器、哑铃、睡袋
+# 解析词数: 93
+# 解析异常: 0
+
+棒球帽	bang qiu mao	30
+背包	bei bao	80
+冰袋	bing dai	81
+冰鞋	bing xie	9
+长椅	chang yi	53
+充气泵	chong qi beng	63
+充气床	chong qi chuang	51
+充气沙发	chong qi sha fa	50
+宠物窝	chong wu wo	31
+筹码	chou ma	37
+登山表	deng shan biao	71
+登山扣	deng shan kou	77
+登山绳	deng shan sheng	68
+登山鞋	deng shan xie	14
+登山杖	deng shan zhang	70
+吊床	diao chuang	74
+钓鱼帽	diao yu mao	26
+飞行鞋	fei xing xie	12
+橄榄球帽	gan lan qiu mao	28
+高尔夫球	gao er fu qiu	4
+高尔夫球车	gao er fu qiu che	2
+高尔夫球袋	gao er fu qiu dai	5
+高尔夫球钉	gao er fu qiu ding	1
+高尔夫球杆	gao er fu qiu gan	3
+高尔夫球帽	gao er fu qiu mao	29
+高尔夫鞋	gao er fu xie	13
+国际象棋	guo ji xiang qi	34
+呼拉圈	hu la quan	82
+滑板	hua ban	10
+滑雪板	hua xue ban	8
+滑雪靴	hua xue xue	7
+滑雪杖	hua xue zhang	69
+急救包	ji jiu bao	64
+急救箱	ji jiu xiang	65
+健腹器	jian fu qi	89
+健身车	jian shen che	87
+健身球	jian shen qiu	88
+健身椅	jian shen yi	93
+卡丁车	ka ding che	49
+拉力器	la li qi	86
+篮球鞋	lan qiu xie	17
+练功鞋	lian gong xie	11
+麻将	ma jiang	32
+麻将桌	ma jiang zhuo	39
+慢跑鞋	man pao xie	19
+木炭	mu tan	58
+攀登架	pan deng jia	42
+跑步机	pao bu ji	91
+碰碰车	peng peng che	48
+扑克	pu ke	36
+棋牌桌	qi pai zhuo	40
+跷跷板转椅	qiao qiao ban zhuan yi	44
+球服	qiu fu	21
+球裤	qiu ku	20
+秋千	qiu qian	43
+赛车帽	sai che mao	27
+沙滩席	sha tan xi	67
+沙滩椅	sha tan yi	52
+烧烤叉	shao kao cha	59
+烧烤架	shao kao jia	61
+烧烤炉	shao kao lu	62
+烧烤网	shao kao wang	60
+手电筒	shou dian tong	79
+甩脂机	shuai zhi ji	92
+睡袋	shui dai	75
+水壶	shui hu	66
+踏步机	ta bu ji	90
+淘气堡	tao qi bao	45
+套圈	tao quan	41
+跳床	tiao chuang	84
+跳绳	tiao sheng	83
+骰子	tou zi	38
+望远镜	wang yuan jing	78
+围棋	wei qi	35
+舞蹈鞋	wu dao xie	18
+行军床	xing jun chuang	56
+雪镜	xue jing	6
+哑铃	ya ling	85
+摇摆机	yao bai ji	46
+野营灯	ye ying deng	73
+泳裤	yong ku	22
+泳装	yong zhuang	23
+游戏棋	you xi qi	33
+游泳帽	you yong mao	24
+运动鞋	yun dong xie	15
+帐篷	zhang peng	76
+折叠床	zhe die chuang	57
+折叠椅	zhe die yi	54
+折叠桌	zhe die zhuo	55
+指南针	zhi nan zhen	72
+自行车帽	zi xing che mao	25
+组合滑梯	zu he hua ti	47
+足球鞋	zu qiu xie	16

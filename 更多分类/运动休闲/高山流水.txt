@@ -1,0 +1,216 @@
+# 词库名称: 高山流水
+# 词库分类: 健身
+# 词库描述: 太极拳
+# 词条样例: 陈氏太极拳老架二路、陈氏太极剑、陈式太极拳老架一路、虚灵顶劲
+# 解析词数: 209
+# 解析异常: 0
+
+八门劲别	ba men jing bie	196
+白鹤亮翅	bai he liang chi	62
+摆脚跌岔	bai jiao die cha	33
+白猿献果	bai yuan xian guo	26
+白云盖顶	bai yun gai ding	6
+抱头推山	bao tou tui shan	41
+掤捋挤按採挒肘靠	bing luo ji an cai lie zhou kao	197
+不偏不倚	bu pian bu yi	132
+侧圆	ce yuan	147
+缠丝	chan si	182
+陈卜	chen bo	115
+陈长兴	chen chang xing	112
+陈发科	chen fa ke	108
+沉肩坠肘	chen jian zhui zhou	192
+陈立清	chen li qing	101
+陈品三	chen pin san	109
+陈青萍	chen qing ping	111
+陈石山	chen shi shan	79
+陈氏太极春秋大刀	chen shi tai ji chun qiu da dao	200
+陈氏太极刀	chen shi tai ji dao	201
+陈氏太极剑	chen shi tai ji jian	202
+陈式太极拳	chen shi tai ji quan	209
+陈氏太极拳	chen shi tai ji quan	208
+陈式太极拳竞赛套路	chen shi tai ji quan jing sai tao lu	203
+陈式太极拳老架二路	chen shi tai ji quan lao jia er lu	206
+陈氏太极拳老架二路	chen shi tai ji quan lao jia er lu	207
+陈式太极拳老架一路	chen shi tai ji quan lao jia yi lu	205
+陈氏太极拳老架一路	chen shi tai ji quan lao jia yi lu	204
+陈氏太极扇	chen shi tai ji shan	198
+陈王廷	chen wang ting	114
+陈小旺	chen xiao wang	105
+陈小星	chen xiao xing	104
+陈鑫	chen xin	110
+陈瑜	chen yu	102
+陈照奎	chen zhao kui	106
+陈照丕	chen zhao pi	107
+陈正雷	chen zheng lei	103
+陈奏庭	chen zou ting	113
+程炳钢	cheng bing gang	68
+川字步	chuan zi bu	122
+春秋大刀	chun qiu da dao	199
+摧刚炼柔	cui gang lian rou	142
+单鞭	dan bian	63
+当头炮	dang tou pao	19
+裆走下弧	dang zou xia hu	150
+倒卷肱	dao juan gong	54
+倒骑龙	dao qi long	11
+顶劲	ding jing	145
+顶劲领起来	ding jing ling qi lai	144
+翻身二起	fan shen er qi	47
+非圆即弧	fei yuan ji hu	153
+冯志强	feng zhi qiang	98
+盖步云手	gai bu yun shou	30
+刚柔相济	gang rou xiang ji	127
+高其武	gao qi wu	76
+高探马	gao tan ma	53
+顾留馨	gu liu xin	95
+挂面脚	gua mian jiao	28
+裹鞭	guo bian	16
+郭召平	guo zhao ping	69
+含胸	han xiong	190
+含胸塌腰	han xiong ta yao	191
+郝为真	hao wei zhen	83
+黑虎搜山	hei hu sou shan	5
+后招	hou zhao	38
+忽雷架	hu lei jia	116
+护心拳	hu xin quan	46
+黄河三搅水	huang he san jiao shui	12
+击地锤	ji di chui	48
+尖裆	jian dang	155
+肩与胯合	jian yu kua he	168
+脚尖内扣	jiao jian nei kou	123
+节节贯串	jie jie guan chuan	128
+进步云手	jin bu yun shou	31
+金刚捣碓	jin gang dao dui	66
+金鸡独立	jin ji du li	32
+筋与骨合	jin yu gu he	163
+井阑直入	jing lan zhi ru	14
+井栏直入	jing lan zhi ru	13
+开裆贵圆	kai dang gui yuan	157
+阚桂香	kan gui xiang	94
+空心拳	kong xin quan	118
+快慢相间	kuai man xiang jian	126
+立身中正	li shen zhong zheng	193
+李亦畲	li yi she	84
+立圆	li yuan	148
+连绵不断	lian mian bu duan	130
+连珠炮	lian zhu pao	18
+领劲	ling jing	146
+六封四闭	liu feng si bi	64
+搂膝拗步	lou xi niu bu	60
+螺旋缠丝	luo xuan chan si	183
+马虹	ma hong	97
+迈步似猫行	mai bu si mao xing	162
+抹眉红	mo mei hong	10
+内缠	nei chan	181
+内三合	nei san he	170
+逆缠	ni chan	176
+逆缠丝	ni chan si	174
+撇身锤	pie shen chui	58
+平弧	ping hu	152
+平圆	ping yuan	149
+铺地锦	pu di jin	23
+气与力合	qi yu li he	164
+前招	qian zhao	39
+前招后招	qian zhao hou zhao	40
+切地龙	qie di long	24
+青龙摆尾	qing long bai wei	1
+青龙出水	qing long chu shui	57
+屈膝松胯	qu xi song kua	188
+全炮锤	quan pao chui	15
+全佑	quan you	86
+雀地龙	que di long	25
+日套三环	ri tao san huan	8
+如环无端	ru huan wu duan	129
+如临深渊	ru lin shen yuan	160
+如履薄冰	ru lv bo bing	161
+三合	san he	171
+三节	san jie	173
+三七分力	san qi fen li	159
+扫堂腿	sao tang tui	9
+闪通背	shan tong bei	59
+山西中医学院陈式太极拳协会	shan xi zhong yi xue yuan chen shi tai ji quan xie hui	78
+山西中医学院陈氏太极拳协会	shan xi zhong yi xue yuan chen shi tai ji quan xie hui	77
+上步七星	shang bu qi xing	22
+上缠	shang chan	179
+上三步	shang san bu	49
+上下相随	shang xia xiang sui	135
+沈家祯	shen jia zhen	96
+十字脚	shi zi jiao	29
+手挥琵琶	shou hui pi pa	20
+手与脚合	shou yu jiao he	166
+双摆莲	shuang bai lian	17
+双推掌	shuang tui zhang	56
+双震脚	shuang zhen jiao	36
+顺缠	shun chan	177
+顺缠丝	shun chan si	175
+四稍	si shao	172
+松活弹抖	song huo tan dou	185
+苏秦背剑	su qin bei jian	7
+孙剑云	sun jian yun	81
+孙禄堂	sun lu tang	82
+孙少云	sun shao yun	80
+孙锁军	sun suo jun	74
+塌裆	ta dang	156
+塌腰	ta yao	189
+弹抖	tan dou	184
+退步跨虎	tui bu kua hu	21
+退步云手	tui bu yun shou	34
+瓦楞掌	wa leng zhang	120
+瓦垅掌	wa long zhang	119
+外缠	wai chan	180
+外三合	wai san he	169
+王俊	wang jun	72
+王西安	wang xi an	100
+无极桩	wu ji zhuang	117
+吴鉴泉	wu jian quan	87
+毋使有凹凸处	wu shi you ao tu chu	138
+毋使有断续处	wu shi you duan xu chu	137
+毋使有缺陷处	wu shi you que xian chu	136
+武禹襄	wu yu xiang	85
+五趾抓地	wu zhi zhua di	186
+下缠	xia chan	178
+下弧	xia hu	151
+夏静娴	xia jing xian	73
+小擒打	xiao qin da	42
+斜行	xie xing	61
+心与意合	xin yu yi he	165
+虚领顶劲	xu ling ding jing	194
+虚灵顶劲	xu ling ding jing	195
+虚实转换	xu shi zhuan huan	158
+旋风脚	xuan feng jiao	45
+掩手肱拳	yan shou gong quan	67
+杨班候	yang ban hou	92
+杨澄甫	yang cheng fu	89
+杨健候	yang jian hou	90
+杨露禅	yang lu chan	93
+杨少候	yang shao hou	91
+杨振铎	yang zhen duo	88
+腰脊	yao ji	125
+野马分鬃	ye ma fen zong	37
+一动无有不动	yi dong wu you bu dong	131
+以气运身	yi qi yun shen	139
+以心行气	yi xin xing qi	140
+迎锋滚闭	ying feng gun bi	4
+涌泉穴虚	yong quan xue xu	187
+用意不用力	yong yi bu yong li	143
+右擦脚	you ca jiao	51
+右蹬一跟	you deng yi gen	44
+玉女穿梭	yu nv chuan suo	35
+圆裆	yuan dang	154
+圆勾手	yuan gou shou	121
+原军	yuan jun	71
+云手	yun shou	65
+在气则滞	zai qi ze zhi	141
+展翅点头	zhan chi dian tou	3
+斩手	zhan shou	43
+张碧海	zhang bi hai	75
+赵怀智	zhao huai zhi	70
+指裆锤	zhi dang chui	27
+钟馗仗剑	zhong kui zhang jian	2
+中正安舒	zhong zheng an shu	133
+肘底看拳	zhou di kan quan	55
+周身相随	zhou shen xiang sui	134
+肘与膝合	zhou yu xi he	167
+朱天才	zhu tian cai	99
+主宰	zhu zai	124
+左擦脚	zuo ca jiao	52
+左蹬一跟	zuo deng yi gen	50

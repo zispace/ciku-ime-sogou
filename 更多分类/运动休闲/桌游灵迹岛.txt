@@ -1,0 +1,44 @@
+# 词库名称: 桌游灵迹岛
+# 词库分类: 休闲牌类
+# 词库描述: 桌游灵迹岛的39个精灵的名称，包括基础游戏和3个扩展游戏
+# 词条样例: 秘径之引、裂空愿景、唤梦之使、没世之雨、幽帷之雾、复仇热瘟
+# 解析词数: 37
+# 解析异常: 0
+
+波光之流	bo guang zhi liu	1
+焚阳烈兽	fen yang lie shou	11
+复仇热瘟	fu chou re wen	21
+负岛寐蛇	fu dao mei she	24
+撼地之舞	han di zhi wu	35
+唤梦之使	huan meng zhi shi	27
+荒野守卫	huang ye shou wei	20
+荒原之诱	huang yuan zhi you	15
+火山暗影	huo shan an ying	9
+烬眼巨兽	jin yan ju shou	14
+裂空愿景	lie kong yuan jing	33
+炉膛守望	lu tang shou wang	12
+掠食之潮	lue shi zhi chao	28
+秘径之引	mi jing zhi yin	34
+密林之眼	mi lin zhi yan	5
+弥天焰影	mi tian yan ying	8
+觅形星光	mi xing xing guang	26
+蔑笑诡灵	mie xiao gui ling	18
+没世之雨	mo shi zhi yu	23
+潜影利齿	qian ying li chi	36
+晴空风灵	qing kong feng ling	6
+闪击之雷	shan ji zhi lei	3
+深岩巨齿	shen yan ju chi	7
+深沼狸猫	shen zhao li mao	4
+生机之岩	sheng ji zhi yan	2
+耸立之根	song li zhi gen	13
+顽抗之石	wan kang zhi shi	19
+蔓生之林	wan sheng zhi lin	16
+响彻之雷	xiang che zhi lei	37
+协动之群	xie dong zhi qun	17
+血涌之塘	xue yong zhi tang	30
+炎阳之视	yan yang zhi shi	32
+野火之心	ye huo zhi xin	25
+幽帷之雾	you wei zhi wu	22
+远古之忆	yuan gu zhi yi	10
+谵妄之音	zhan wang zhi yin	29
+至暗之息	zhi an zhi xi	31

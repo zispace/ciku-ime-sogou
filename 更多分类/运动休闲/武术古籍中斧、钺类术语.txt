@@ -1,0 +1,79 @@
+# 词库名称: 武术古籍中斧、钺类术语
+# 词库分类: 健身
+# 词库描述: 武术古籍中斧、钺类术语
+# 词条样例: 八锡、长柯、方召执、仗钺、仪锽
+# 解析词数: 72
+# 解析异常: 0
+
+八锡	ba xi	71
+把钺	ba yue	39
+秉钺	bing yue	34
+苍玉碾	cang yu nian	40
+长柯	chang ke	64
+持斧	chi fu	22
+持钺	chi yue	21
+大钺	da yue	67
+当阶授	dang jie shou	41
+雕斧	diao fu	2
+方召执	fang zhao zhi	63
+斧	fu	27
+关斧	guan fu	44
+汉斧	han fu	55
+黄钺	huang yue	16
+豁然破散	huo ran po san	1
+将钺	jiang yue	23
+揭斧	jie fu	9
+节钺	jie yue	53
+金斧	jin fu	25
+斤斧	jin fu	60
+金钺	jin yue	24
+狂章	kuang zhang	37
+立紫宸门	li zi chen men	48
+劈阵	pi zhen	4
+劈正	pi zheng	5
+骠骑把钺	piao qi ba yue	6
+戚	qi	12
+戚扬	qi yang	11
+鏚钺	qi yue	3
+千斤斧	qian jin fu	68
+钎钺	qian yue	26
+桥公钺	qiao gong yue	19
+曲壁中设	qu bi zhong she	46
+上揕人胸	shang zhen ren xiong	69
+始皇方斧	shi huang fang fu	29
+饰怒	shi nu	30
+授威	shou wei	14
+授于东户	shou yu dong hu	15
+手钺	shou yue	61
+授钺四七	shou yue si qi	13
+受征	shou zheng	32
+搜林斧	sou lin fu	8
+提钺	ti yue	10
+天钺	tian yue	65
+王斧	wang fu	62
+武钺	wu yue	35
+下斫马足	xia zhuo ma zu	70
+肖斧	xiao fu	38
+小钺	xiao yue	66
+绣斧	xiu fu	18
+玄钺	xuan yue	58
+腰斧	yao fu	7
+仪锽	yi huang	56
+一丈柯	yi zhang ke	72
+用钺	yong yue	47
+右秉	you bing	52
+玉斧	yu fu	51
+玉钺	yu yue	49
+玉柱	yu zhu	50
+月斧	yue fu	59
+斋斧	zhai fu	17
+斩溪桥	zhan xi qiao	28
+杖斧	zhang fu	36
+仗钺	zhang yue	57
+征钺	zheng yue	31
+执铱	zhi yi	42
+执钺	zhi yue	43
+周钺	zhou yue	33
+朱钺	zhu yue	45
+斫云阵	zhuo yun zhen	20
+左钺	zuo yue	54

@@ -1,0 +1,82 @@
+# 词库名称: NBA的球员name~
+# 词库分类: 篮球
+# 词库描述: 嘎嘎
+# 词条样例: 姚明、威尔斯、詹姆斯、斯塔德迈尔、阿伦
+# 解析词数: 75
+# 解析异常: 0
+
+阿尔斯通	a er si tong	71
+阿伦	a lun	60
+艾弗森	ai fu sen	42
+安东尼	an dong ni	41
+奥多姆	ao duo mu	30
+奥尼尔	ao ni er	26
+巴博萨	ba bo sa	4
+巴蒂尔	ba di er	68
+拜纳姆	bai na mu	33
+保罗	bao luo	52
+贝尔	bei er	3
+博格特	bo ge te	16
+布莱恩特	bu lai en te	34
+布朗	bu lang	31
+戴维斯	dai wei si	36
+迪奥	di ao	2
+费舍尔	fei she er	28
+弗朗西斯	fu lang xi si	69
+戈登	ge deng	48
+哈达威	ha da wei	24
+哈里斯	ha li si	46
+哈灵顿	ha ling dun	37
+哈斯勒姆	ha si le mu	23
+海德	hai de	70
+海耶斯	hai ye si	66
+华莱士	hua lai shi	50
+霍华德	huo hua de	43
+吉布森	ji bu sen	56
+基德	ji de	14
+加内特	jia nei te	58
+杰克逊	jie ke xun	38
+卡特	ka te	15
+坎比	kan bi	40
+科比	ke bi	35
+兰多夫	lan duo fu	10
+理查德森	li cha de sen	13
+里德	li de	20
+刘易斯	liu yi si	8
+罗宾逊	luo bin xun	11
+马布里	ma bu li	12
+马丁	ma ding	39
+马里昂	ma li ang	1
+麦蒂	mai di	73
+麦迪	mai di	74
+麦格雷迪	mai ge lei di	75
+梅森	mei sen	19
+米勒	mi le	6
+莫宁	mo ning	25
+穆托姆博	mu tuo mu bo	65
+纳什	na shi	5
+尼尔森	ni er sen	9
+诺维茨基	nuo wei ci ji	45
+诺西奥尼	nuo xi ao ni	49
+佩顿	pei dun	21
+皮尔斯	pi er si	59
+斯科拉	si ke la	67
+斯诺	si nuo	57
+斯塔德迈尔	si ta de mai er	61
+斯塔克豪斯	si ta ke hao si	44
+斯托贾科维奇	si tuo jia ke wei qi	53
+特里	te li	47
+图里亚夫	tu li ya fu	29
+韦德	wei de	27
+威尔斯	wei er si	64
+维拉纽瓦	wei la niu wa	17
+威廉姆斯	wei lian mu si	22
+沃顿	wo dun	32
+辛里奇	xin li qi	51
+休斯	xiu si	54
+姚明	yao ming	72
+伊尔格斯卡斯	yi er ge si ka si	55
+伊格达拉	yi ge da la	7
+易建联	yi jian lian	18
+约翰逊	yue han xun	62
+詹姆斯	zhan mu si	63

@@ -1,0 +1,111 @@
+# 词库名称: hoopchina词库
+# 词库分类: 篮球
+# 词库描述: HOOPCHINA人名，专用名词
+# 词条样例: 一窝小狗、米潇潇、门特、避风塘茶魔、无悔客
+# 解析词数: 104
+# 解析异常: 0
+
+奥贝斯坦	ao bei si tan	102
+巴萨卡	ba sa ka	43
+巴斯盖特堡	ba si gai te bao	44
+芭月晴明	ba yue qing ming	83
+板凳仔	ban deng zi	45
+避风塘茶魔	bi feng tang cha mo	94
+博彩区	bo cai qu	17
+波诡云谲	bo gui yun jue	8
+步行街战报团	bu xing jie zhan bao tuan	26
+尝古	chang gu	13
+超级碗	chao ji wan	57
+翠喜儿爱明明	cui xi er ai ming ming	54
+大狒狒	da fei fei	82
+大魔头	da mo tou	37
+大智慧	da zhi hui	35
+电影社	dian ying she	24
+独立韩秋	du li han qiu	74
+杜王町	du wang ding	16
+鳄鱼	e yu	64
+翻译团	fan yi tuan	31
+肥鹅华丽阁楼	fei e hua li ge lou	71
+肥姨	fei yi	76
+愤怒的奶牛	fen nu de nai niu	91
+疯狂的思考者	feng kuang de si kao zhe	85
+该出手不出手	gai chu shou bu chu shou	51
+功夫宝宝	gong fu bao bao	58
+孤鸿	gu hong	34
+股票联盟	gu piao lian meng	18
+含球	han qiu	73
+黑色郁金香	hei se yu jin xiang	7
+弘历	hong li	1
+红旗下的蛋	hong qi xia de dan	9
+后羿之翼	hou yi zhi yi	79
+惠山泥人王	hui shan ni ren wang	49
+火箭新闻组	huo jian xin wen zu	23
+火星地球	huo xing di qiu	50
+简雍	jian yong	68
+精装小书僮	jing zhuang xiao shu tong	52
+九刀流	jiu dao liu	14
+橘子湖	ju zi hu	3
+掘金施工队	jue jin shi gong dui	21
+篮球犯	lan qiu fan	40
+篮球架子	lan qiu jia zi	75
+篮球上的眼睛	lan qiu shang de yan jing	46
+老赌鬼	lao du gui	59
+老虎伟哥	lao hu wei ge	62
+了了枫叶	liao liao feng ye	56
+林麒	lin qi	81
+楼工团	lou gong tuan	32
+鹿易社	lu yi she	22
+裸胡	luo hu	96
+裸胡老嫖裸桑	luo hu lao piao luo sang	2
+裸桑	luo sang	95
+马六甲	ma liu jia	65
+麦甜	mai tian	38
+门特	men te	98
+米潇潇	mi xiao xiao	100
+明天要涨停	ming tian yao zhang ting	4
+纳萨	na sa	69
+欧洲姐姐	ou zhou jie jie	33
+破瓜区	po gua qu	15
+骑鹅旅行记	qi e lv xing ji	72
+骑士团	qi shi tuan	20
+千猪	qian zhu	97
+荞麦饭	qiao mai fan	89
+情报团	qing bao tuan	28
+青龙瑞士军刀	qing long rui shi jun dao	10
+青龙偃月刀	qing long yan yue dao	90
+三小毛	san xiao mao	42
+闪电开碑手	shan dian kai bei shou	104
+少年马加爵	shao nian ma jia jue	12
+手型不再	shou xing bu zai	60
+鼠宝	shu bao	36
+双鱼座的猫	shuang yu zuo de mao	80
+水瓶王子	shui ping wang zi	99
+司马师	si ma shi	63
+丝茉茉	si mo mo	67
+碎岁新闻社	sui sui xin wen she	29
+童某人	tong mou ren	5
+完颜篮下鼓打	wan yan lan xia gu da	93
+我爱睡	wo ai shui	6
+我是兜兜	wo shi dou dou	84
+无悔客	wu hui ke	87
+无悔图解团	wu hui tu jie tuan	30
+现场团	xian chang tuan	25
+想象竞合犯	xiang xiang jing he fan	39
+小秋	xiao qiu	41
+信陵	xin ling	47
+杨眉儿	yang mei er	88
+一窝小狗	yi wo xiao gou	101
+银墨	yin mo	66
+永进	yong jin	103
+宇长	yu chang	92
+鱼飞门	yu fei men	70
+御飞仙	yu fei xian	77
+张苞	zhang bao	11
+丈二	zhang er	61
+张佳玮	zhang jia wei	48
+中国区原创团	zhong guo qu yuan chuang tuan	19
+中神通	zhong shen tong	55
+珠簾寨主	zhu lian zhai zhu	78
+自得其乐	zi de qi le	53
+紫烟云飘	zi yan yun piao	86
+足球建设部	zu qiu jian she bu	27

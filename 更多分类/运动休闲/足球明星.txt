@@ -1,0 +1,104 @@
+# 词库名称: 足球明星
+# 词库分类: 足球
+# 词库描述: 关于足球明星名字的一个词库
+# 词条样例: 罗纳尔多、尼尔森、劳尔、埃德米尔森、阿帕奇、李云在
+# 解析词数: 97
+# 解析异常: 0
+
+阿德里亚诺	a de li ya nuo	23
+阿帕奇	a pa qi	88
+埃托奥	ai tuo ao	65519
+安德雷	an de lei	7
+安德雷奥利	an de lei ao li	8
+安切诺蒂	an qie nuo di	5
+安贞焕	an zhen huan	82
+奥布莱恩	ao bu lai en	92
+奥多	ao duo	65520
+巴蒂斯图塔	ba di si tu ta	78
+巴拉克	ba la ke	81
+巴乔	ba qiao	65517
+巴特兹	ba te zi	75
+保莱塔	bao lai ta	79
+贝鲁斯科尼	bei lu si ke ni	3
+布冯	bu feng	77
+达科特	da ke te	17
+戴苏克	dai su ke	65
+戴亚耶亚	dai ya ye ya	70
+迪普	di pu	71
+迪伊夫	di yi fu	69
+多诺万	duo nuo wan	74
+菲戈	fei ge	66
+戈麦兹	ge mai zi	62
+哈桑	ha sang	60
+哈桑萨斯	ha sang sa si	63
+郝海东	hao hai dong	67
+亨利	heng li	68
+黄善洪	huang shan hong	64
+加利	jia li	65533
+加利梅	jia li mei	65516
+加利梅扬	jia li mei yang	65521
+加利亚尼	jia li ya ni	2
+加图索	jia tu suo	65532
+江津	jiang jin	59
+金泰映	jin tai ying	58
+居内什	ju nei shi	61
+卡恩	ka en	57
+卡福	ka fu	51
+卡卡	ka ka	4
+卡拉泽	ka la ze	65530
+卡里尼	ka li ni	53
+卡洛斯	ka luo si	54
+卡马拉	ka ma la	50
+卡尼萨雷斯	ka ni sa lei si	55
+卡西利亚斯	ka xi li ya si	65525
+克劳斯	ke lao si	52
+克里纳	ke li na	56
+克鲁兹	ke lu zi	15
+克洛泽	ke luo ze	65518
+库瓦斯	ku wa si	49
+拉莫斯	la mo si	89
+劳尔	lao er	94
+雷科巴	lei ke ba	90
+李云在	li yun zai	83
+鲁斯图	lu si tu	87
+罗比	luo bi	91
+罗比基恩	luo bi ji en	93
+罗比鲁兹	luo bi lu zi	73
+马科斯	ma ke si	45
+马特拉齐	ma te la qi	19
+麦	mai	14
+麦孔	mai kong	16
+梅耶尔	mei ye er	44
+莫伦特兹	mo lun te zi	47
+姆博玛	mu bo ma	46
+内斯塔	nei si ta	65531
+尼尔森	ni er sen	97
+欧文	ou wen	85
+皮尔洛	pi er luo	65535
+皮耶罗	pi ye luo	43
+朴智星	piao zhi xing	42
+齐达内	qi da nei	41
+球星	qiu xing	40
+萨内蒂	sa nei di	22
+萨内赫	sa nei he	39
+塞尔吉尼奥	sai er ji ni ao	1
+塞萨尔	sai sa er	11
+斯利瓦	si li wa	38
+斯坦科维奇	si tan ke wei qi	20
+宋钟国	song zhong guo	34
+苏克	su ke	37
+孙继海	sun ji hai	65526
+索拉里	suo la li	10
+托尔多	tuo er duo	13
+托马森	tuo ma sen	33
+托玛森	tuo ma sen	32
+维埃拉	wei ai la	6
+维埃里	wei ai li	30
+沃勒尔	wo le er	31
+希丁克	xi ding ke	29
+西多夫	xi duo fu	0
+杨晨	yang chen	26
+伊尔汉	yi er han	28
+伊尔汗	yi er han	27
+因扎吉	yin zha ji	65534
+肇俊哲	zhao jun zhe	25

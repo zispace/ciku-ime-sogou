@@ -1,0 +1,88 @@
+# 词库名称: 武术古籍中枪、矛类术语
+# 词库分类: 健身
+# 词库描述: 武术古籍中枪、矛类术语
+# 词条样例: 一丈威、门卫、马上用、左右盘、立矛
+# 解析词数: 81
+# 解析异常: 0
+
+白竿枪	bai gan qiang	62
+百三十斤	bai san shi jin	57
+半段枪	ban duan qiang	67
+标枪	biao qiang	31
+勃卢	bo lu	36
+藏鍦	cang shi	1
+长枪	chang qiang	71
+穿花暂亚	chuan hua zan ya	28
+刺彪	ci biao	49
+赐枪	ci qiang	9
+大矛为铍	da mao wei pi	75
+儋珪枪	dan gui qiang	4
+电矛	dian mao	66
+跌枪	die qiang	8
+斗枪	dou qiang	69
+哥舒半段	ge shu ban duan	25
+工用枪	gong yong qiang	76
+钩釨	gou zi	27
+铦矛	gua mao	14
+裹头无刃	guo tou wu ren	6
+弧枪	hu qiang	44
+激矛	ji mao	2
+交叉	jiao cha	55
+截修鳞	jie xiu lin	5
+金枪	jin qiang	42
+苦叶	ku ye	47
+梨花枪	li hua qiang	16
+利矛	li mao	51
+立矛	li mao	64
+良矛	liang mao	50
+两头施刃	liang tou shi ren	52
+撩战	liao zhan	3
+临阵枪	lin zhen qiang	41
+柳叶	liu ye	30
+绿沉	lv chen	17
+马枪	ma qiang	63
+马上用	ma shang yong	74
+矛端生火	mao duan sheng huo	58
+矛生角	mao sheng jue	60
+矛叶舞矛	mao ye wu mao	59
+门卫	men wei	77
+排枪	pai qiang	18
+前后拒	qian hou ju	38
+前后两矛	qian hou liang mao	39
+酋矛	qiu mao	37
+若羽轻	ruo yu qing	46
+三义	san yi	80
+神矛一指	shen mao yi zhi	32
+殳矛	shu mao	68
+拴子	shuan zi	33
+双刃	shuang ren	70
+顺水枪	shun shui qiang	26
+松椟	song du	43
+檀压绿檀	tan ya lv tan	15
+天矢阴	tian shi yin	73
+铁枪	tie qiang	20
+铁鍦	tie shi	19
+庭中看舞	ting zhong kan wu	35
+突火枪	tu huo qiang	29
+拖枪	tuo qiang	45
+宛鲁	wan lu	48
+亡兵得兵	wang bing de bing	78
+舞枪	wu qiang	7
+无刃枪	wu ren qiang	72
+陷盾	xian dun	24
+挟戈駷马	xie ge song ma	34
+雪峰尖	xue feng jian	13
+舀铁	yao tie	21
+夷矛	yi mao	54
+一丈威	yi zhang wei	81
+用矛	yong mao	61
+御持	yu chi	12
+御副枪	yu fu qiang	11
+羽林枪	yu lin qiang	53
+造矛	zao mao	23
+丈八蛇矛	zhang ba she mao	79
+指我矛	zhi wo mao	22
+重英	zhong ying	40
+朱英	zhu ying	56
+椎枪	zhui qiang	10
+左右盘	zuo you pan	65

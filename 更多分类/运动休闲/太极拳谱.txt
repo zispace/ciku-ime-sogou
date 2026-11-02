@@ -1,0 +1,81 @@
+# 词库名称: 太极拳谱
+# 词库分类: 健身
+# 词库描述: 太极拳论
+# 词条样例: 太极拳论、阴阳之母也、我顺人背谓之粘、动急则急应、由招熟而渐悟懂劲、然非用力日久
+# 解析词数: 74
+# 解析异常: 0
+
+本是舍己从人	ben shi she ji cong ren	8
+不能豁然贯通焉	bu neng huo ran guan tong yan	57
+不能运化者	bu neng yun hua zhe	22
+不偏不倚	bu pian bu yi	54
+察四两拨千斤之句	cha si liang bo qian jin zhi ju	31
+动缓则缓随	dong huan ze huan sui	62
+动急则急应	dong ji ze ji ying	63
+懂劲后	dong jing hou	12
+动之则分	dong zhi ze fen	69
+多误舍近求远	duo wu she jin qiu yuan	7
+而理为一贯	er li wei yi guan	60
+方为懂劲	fang wei dong jing	13
+非关学力而有为也	fei guan xue li er you wei ye	32
+俯之则弥深	fu zhi ze mi shen	49
+概不外	gai bu wai	38
+盖皆由此而及也	gai jie you ci er ji ye	41
+观耄耋御众之形	guan mao die yu zhong zhi xing	29
+忽隐忽现	hu yin hu xian	53
+活似车轮	huo si che lun	26
+渐至从心所欲	jian zhi cong xin suo yu	9
+进之则愈长	jin zhi ze yu chang	48
+静之则合	jing zhi ze he	68
+快何能为	kuai he neng wei	28
+立如秤准	li ru cheng zhun	27
+率皆自为人制	lv jie zi wei ren zhi	21
+慢让快耳	man rang kuai er	36
+每见数年纯功	mei jian shu nian chun gong	23
+谬之千里	miu zhi qian li	1
+默识揣摩	mo shi chuai mo	10
+偏沉则随	pian chen ze sui	25
+气沉丹田	qi chen dan tian	55
+然非用力之久	ran fei yong li zhi jiu	3
+人不知我	ren bu zhi wo	44
+人刚我柔谓之走	ren gang wo rou wei zhi zou	65
+是皆先天自然之能	shi jie xian tian zi ran zhi neng	33
+是为论	shi wei lun	4
+手慢让手快	shou man rang shou kuai	34
+双重则滞	shuang chong ze zhi	24
+双重之病未悟耳	shuang chong zhi bing wei wu er	2
+斯技旁门甚多	si ji pang men shen duo	40
+虽变化万端	sui bian hua wan duan	61
+随曲就伸	sui qu jiu shen	66
+虽势有区别	sui shi you qu bie	39
+所谓差之毫厘	suo wei cha zhi hao li	6
+太极拳论	tai ji quan lun	74
+太极者	tai ji zhe	72
+退之则愈促	tui zhi ze yu cu	47
+王宗岳	wang zong yue	73
+我独知人	wo du zhi ren	43
+我顺人背谓之粘	wo shun ren bei wei zhi zhan	64
+无过不及	wu guo bu ji	67
+无极而生	wu ji er sheng	71
+显非力胜	xian fei li sheng	30
+虚灵顶劲	xu ling ding jing	56
+须知阴阳	xu zhi yin yang	19
+学者不可不详辨焉	xue zhe bu ke bu xiang bian yan	5
+阳不离阴	yang bu li yin	16
+仰之则弥高	yang zhi ze mi gao	50
+一羽不能加	yi yu bu neng jia	46
+阴不离阳	yin bu li yang	15
+阴阳相济	yin yang xiang ji	14
+阴阳之母也	yin yang zhi mu ye	70
+蝇虫不能落	ying chong bu neng luo	45
+英雄所向无敌	ying xiong suo xiang wu di	42
+由懂劲而阶及神明	you dong jing er jie ji shen ming	58
+有力打无力	you li da wu li	35
+由招熟而渐悟懂劲	you zhao shu er jian wu dong jing	59
+右重则右杳	you zhong ze you yao	51
+欲避此病	yu bi ci bing	20
+愈练愈精	yu lian yu jing	11
+粘即是走	zhan ji shi zou	18
+壮欺弱	zhuang qi ruo	37
+走即是粘	zou ji shi zhan	17
+左重则左虚	zuo zhong ze zuo xu	52

@@ -1,0 +1,85 @@
+# 词库名称: 球星名称
+# 词库分类: 足球
+# 词库描述: 这里搜集了一些球星的名称。
+# 词条样例: 罗纳尔迪尼奥、劳尔、罗比基恩、阿帕奇、李云在
+# 解析词数: 78
+# 解析异常: 0
+
+阿帕奇	a pa qi	68
+埃德米尔森	ai de mi er sen	71
+艾托奥	ai tuo ao	66
+安贞焕	an zhen huan	61
+奥布莱恩	ao bu lai en	72
+奥利萨德贝	ao li sa de bei	75
+巴蒂斯图塔	ba di si tu ta	57
+巴拉克	ba la ke	60
+巴特兹	ba te zi	54
+保莱塔	bao lai ta	58
+贝克汉姆	bei ke han mu	55
+布冯	bu feng	56
+布兰科	bu lan ke	59
+戴亚耶亚	dai ya ye ya	49
+稻本润一	dao ben run yi	51
+德拉克鲁兹	de la ke lu zi	52
+迪普	di pu	50
+迪伊夫	di yi fu	48
+多诺万	duo nuo wan	53
+菲戈	fei ge	45
+戈麦兹	ge mai zi	41
+哈坎苏克	ha kan su ke	44
+哈桑萨斯	ha sang sa si	42
+郝海东	hao hai dong	46
+亨利	heng li	47
+黄善洪	huang shan hong	43
+基尔巴尼	ji er ba ni	39
+江津	jiang jin	38
+金泰映	jin tai ying	37
+居内什	ju nei shi	40
+卡恩	ka en	36
+卡福	ka fu	29
+卡里尼	ka li ni	31
+卡洛斯	ka luo si	32
+卡马拉	ka ma la	28
+卡尼萨雷斯	ka ni sa lei si	34
+克劳斯	ke lao si	30
+克里纳	ke li na	35
+克洛斯	ke luo si	33
+库瓦斯	ku wa si	27
+拉莫斯	la mo si	69
+劳尔	lao er	74
+雷克巴	lei ke ba	70
+里瓦尔多	li wa er duo	65
+李云在	li yun zai	62
+鲁斯图	lu si tu	67
+罗比基恩	luo bi ji en	73
+罗纳尔迪尼奥	luo na er di ni ao	76
+罗纳尔多	luo na er duo	78
+马尔蒂尼	ma er di ni	26
+马科斯	ma ke si	23
+梅耶尔	mei ye er	22
+莫伦特兹	mo lun te zi	25
+姆博玛	mu bo ma	24
+尼尔森	ni er sen	77
+诺伊维尔	nuo yi wei er	63
+欧文	ou wen	64
+皮耶罗	pi ye luo	21
+朴智星	piao zhi xing	20
+齐达内	qi da nei	19
+球星	qiu xing	18
+萨内赫	sa nei he	17
+圣克鲁斯	sheng ke lu si	13
+斯科拉里	si ke la li	14
+斯利瓦	si li wa	16
+宋钟国	song zhong guo	12
+苏克	su ke	15
+托马森	tuo ma sen	11
+托玛森	tuo ma sen	10
+维埃里	wei ai li	8
+沃勒尔	wo le er	9
+希丁克	xi ding ke	6
+小罗纳尔多	xiao luo na er duo	7
+杨晨	yang chen	3
+伊尔汉	yi er han	5
+伊尔汗	yi er han	4
+肇俊哲	zhao jun zhe	2
+中田英寿	zhong tian ying shou	1

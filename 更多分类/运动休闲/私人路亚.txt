@@ -1,0 +1,1603 @@
+# 词库名称: 私人路亚
+# 词库分类: 垂钓
+# 词库描述: 路亚常用词条
+# 词条样例: 梭鲈、鳜鱼、蒙古鲌、达氏鲌、鳡鱼
+# 解析词数: 1596
+# 解析异常: 0
+
+阿尔贝托结	a er bei tuo jie	1005
+阿尔布莱特结	a er bu lai te jie	1006
+爱护岸线	ai hu an xian	395
+岸边缺口	an bian que kou	724
+暗草	an cao	712
+岸钓	an diao	836
+岸钓适配	an diao shi pei	90
+按规作钓	an gui zuo diao	425
+安静	an jing	329
+暗流	an liu	755
+安全垂钓	an quan chui diao	393
+岸投竿	an tou gan	1493
+岸投时刻	an tou shi ke	258
+岸投铁板	an tou tie ban	1208
+岸投铁板钓法	an tou tie ban diao fa	826
+岸投渔轮	an tou yu lun	1382
+八字环	ba zi huan	1042
+八字结	ba zi jie	1015
+白斑狗鱼	bai ban gou yu	1548
+摆动下沉	bai dong xia chen	1135
+摆幅	bai fu	1148
+白鲈	bai lu	1589
+白条鱼	bai tiao yu	1578
+摆尾	bai wei	1144
+斑点叉尾鮰	ban dian cha wei hui	1559
+斑点黑鲈	ban dian hei lu	1594
+斑鳜	ban gui	1587
+扳机握把	ban ji wo ba	1470
+半结	ban jie	999
+半口	ban kou	578
+斑鳢	ban li	1565
+斑马摇蚊	ban ma yao wen	31
+半咸水	ban xian shui	693
+搬砖	ban zhuan	484
+绑竿带	bang gan dai	1395
+绑钩结	bang gou jie	1017
+绑钩线	bang gou xian	1026
+绑结方便	bang jie fang bian	123
+棒状铅	bang zhuang qian	1062
+保持安全间距	bao chi an quan jian ju	391
+保护本土鱼	bao hu ben tu yu	414
+保护繁殖期	bao hu fan zhi qi	402
+保护栖息地	bao hu qi xi di	401
+保护水环境	bao hu shui huan jing	394
+包胶铅坠	bao jiao qian zhui	1048
+暴扣	bao kou	342
+保险别针	bao xian bie zhen	1044
+背包钓行	bei bao diao xing	219
+杯底垫线	bei di dian xian	1370
+背风	bei feng	666
+背风岸	bei feng an	664
+北极红点鲑	bei ji hong dian gui	1551
+背浪面	bei lang mian	620
+备用线	bei yong xian	1116
+绷线	beng xian	901
+泵鱼	beng yu	855
+避让航道	bi rang hang dao	388
+避障抛投	bi zhang pao tou	928
+比重	bi zhong	1107
+扁身小胖	bian shen xiao pang	1249
+变速收线	bian su shou xian	923
+便携路亚竿	bian xie lu ya gan	1483
+便于穿线	bian yu chuan xian	122
+便于清洁	bian yu qing jie	94
+编织股数	bian zhi gu shu	1101
+编织紧密	bian zhi jin mi	120
+编织线	bian zhi xian	1126
+表层水温	biao ceng shui wen	703
+表层搜索	biao ceng sou suo	894
+标称卸力	biao cheng xie li	1323
+标点	biao dian	741
+标点党	biao dian dang	495
+标点轮换	biao dian lun huan	476
+标注测试条件	biao zhu ce shi tiao jian	371
+标注适用范围	biao zhu shi yong fan wei	370
+标注数据来源	biao zhu shu ju lai yuan	369
+冰丝虾	bing si xia	43
+玻璃珠	bo li zhu	1035
+波爬	bo pa	1283
+波爬雷蛙	bo pa lei wa	1222
+玻纤竿	bo xian gan	1454
+补刺	bu ci	859
+不交易钓获物	bu jiao yi diao huo wu	403
+布卷木虾	bu juan mu xia	1198
+不跨水域放流	bu kua shui yu fang liu	404
+布里斯托结	bu li si tuo jie	1004
+不攀越护栏	bu pan yue hu lan	386
+不期而遇	bu qi er yu	298
+不强光照射	bu qiang guang zhao she	375
+不扰民	bu rao min	376
+不私入钓区	bu si ru diao qu	385
+不随意放生	bu sui yi fang sheng	405
+不占用航道	bu zhan yong hang dao	387
+踩点	cai dian	466
+参数实测	can shu shi ce	372
+残线回收	can xian hui shou	399
+鲹鱼	can yu	1528
+草边	cao bian	716
+草洞	cao dong	717
+草尖	cao jian	715
+草线	cao xian	714
+草鱼	cao yu	1556
+侧风	ce feng	667
+侧盖	ce gai	1353
+侧抛	ce pao	948
+侧闪	ce shan	1146
+侧卧姿态	ce wo zi tai	1134
+测鱼	ce yu	844
+插节竿	cha jie gan	1499
+插节口	cha jie kou	1475
+插接深度	cha jie shen du	1474
+插节松动	cha jie song dong	1403
+插节稳固	cha jie wen gu	182
+茶色水	cha se shui	681
+拆轮保养	chai lun bao yang	1290
+颤落	chan luo	1139
+缠线	chan xian	1310
+蝉型饵	chan xing er	1270
+颤泳米诺	chan yong mi nuo	1275
+长抽	chang chou	913
+畅快	chang kuai	359
+长鳍金枪鱼	chang qi jin qiang yu	1515
+长舌米诺	chang she mi nuo	1259
+长条铁板	chang tiao tie ban	1204
+长投表现	chang tou biao xian	162
+长吻鮠	chang wen wei	1560
+潮差	chao cha	629
+潮间寻鱼	chao jian xun yu	264
+超快调	chao kuai tiao	1435
+潮流	chao liu	627
+潮落观流	chao luo guan liu	259
+潮目	chao mu	625
+潮起作钓	chao qi zuo diao	260
+超轻功率	chao qing gong lv	1430
+抄头入网	chao tou ru wang	847
+抄网	chao wang	994
+潮位	chao wei	628
+潮汐	chao xi	638
+潮汐表	chao xi biao	626
+抄鱼	chao yu	848
+超重功率	chao zhong gong lv	1424
+晨昏窗口	chen hun chuang kou	552
+晨昏守候	chen hun shou hou	227
+沉降稳定	chen jiang wen ding	105
+沉浸感	chen jin gan	347
+沉木	chen mu	723
+沉水棒饵	chen shui bang er	1187
+沉水米诺	chen shui mi nuo	1266
+沉水木虾	chen shui mu xia	1192
+沉水铅笔	chen shui qian bi	1257
+沉水速度	chen shui su du	1106
+沉水性	chen shui xing	1153
+沉水助投器	chen shui zhu tou qi	7
+晨雾作钓	chen wu zuo diao	247
+成就感	cheng jiu gan	303
+城市近郊	cheng shi jin jiao	224
+称鱼	cheng yu	843
+赤点石斑鱼	chi dian shi ban yu	1533
+持感	chi gan	1414
+齿感	chi gan	1299
+齿轮精密	chi lun jing mi	149
+齿轮咬合	chi lun yao he	1317
+池塘	chi tang	800
+持握舒适	chi wo shu shi	196
+持握稳固	chi wo wen gu	76
+赤眼鳟	chi yan zun	1572
+冲刺	chong ci	523
+虫钩	chong gou	1084
+重新出发	chong xin chu fa	297
+虫型软饵	chong xing ruan er	1225
+虫轴	chong zhou	1354
+抽铁	chou tie	482
+抽停	chou ting	919
+触底	chu di	888
+触底反馈	chu di fan kui	193
+触底咬口	chu di yao kou	573
+触碰感	chu peng gan	561
+出勤	chu qin	469
+出水口	chu shui kou	763
+出线冲击	chu xian chong ji	522
+出线流畅	chu xian liu chang	168
+出线阻力小	chu xian zu li xiao	167
+穿戴救生衣	chuan dai jiu sheng yi	383
+传导清晰	chuan dao qing xi	195
+船钓	chuan diao	835
+传动平稳	chuan dong ping wen	150
+穿软饵	chuan ruan er	871
+船投竿	chuan tou gan	1492
+窗口时段	chuang kou shi duan	639
+垂钓登记	chui diao deng ji	427
+垂钓许可	chui diao xu ke	428
+纯粹快乐	chun cui kuai le	312
+春日溪钓	chun ri xi diao	233
+刺激	ci ji	361
+刺激者	ci ji zhe	38
+磁力刹车	ci li sha che	1338
+磁力旋钮	ci li xuan niu	1333
+磁力重心转移	ci li zhong xin zhuan yi	1179
+刺鱼	ci yu	863
+从容	cong rong	323
+大潮	da chao	631
+大抽	da chou	916
+打窗口	da chuang kou	447
+大饵竿	da er gan	1484
+大饵适配	da er shi pei	85
+打反应	da fan ying	448
+大海鲢	da hai lian	1514
+打结构	da jie gou	446
+大口黑鲈	da kou hei lu	1596
+打频率	da pin lv	450
+大容量线杯	da rong liang xian bei	141
+达氏鲌	da shi bo	1582
+大物	da wu	501
+大物水滴轮	da wu shui di lun	1386
+大西洋鲑	da xi yang gui	1549
+打行程	da xing cheng	449
+大型铅笔	da xing qian bi	1188
+大眼鳜	da yan gui	1586
+大嘴波爬	da zui bo pa	1255
+带簧曲柄钩	dai huang qu bing gou	1082
+带鱼	dai yu	1532
+单钩	dan gou	1092
+单钩改装	dan gou gai zhuang	865
+单钩雷蛙	dan gou lei wa	1220
+单脚导环	dan jiao dao huan	1456
+淡水	dan shui	692
+淡水冲洗	dan shui chong xi	1294
+单丝线	dan si xian	1122
+单向轴承	dan xiang zhou cheng	1358
+单摇臂	dan yao bi	1366
+单叶复合亮片	dan ye fu he liang pian	1213
+挡珠	dang zhu	1033
+倒刺	dao ci	1073
+倒刺鲃	dao ci ba	1573
+倒刺钩	dao ci gou	1079
+倒钓钓组	dao diao diao zu	964
+倒钓钩	dao diao gou	1085
+倒钓铅	dao diao qian	1064
+导环	dao huan	1461
+导环绑线	dao huan bang xian	1439
+导环对齐	dao huan dui qi	1408
+导环磨线	dao huan mo xian	1404
+导环内环	dao huan nei huan	1458
+导环顺滑	dao huan shun hua	185
+导环支架	dao huan zhi jia	1459
+倒树	dao shu	722
+导线规	dao xian gui	1355
+导线轮	dao xian lun	1364
+德州钓组	de zhou diao zu	966
+等口	deng kou	457
+堤岸	di an	779
+底层水温	di ceng shui wen	702
+低潮	di chao	634
+低弹道表现	di dan dao biao xian	174
+低弹道抛投	di dan dao pao tou	937
+低惯性线杯	di guan xing xian bei	142
+低活性	di huo xing	557
+低记忆性	di ji yi xing	131
+低可视性	di ke shi xing	128
+底流	di liu	754
+低模量碳布	di mo liang tan bu	1448
+低溶氧	di rong yang	696
+低速比	di su bi	1328
+低吸水性	di xi shui xing	129
+底线	di xian	1115
+低延展	di yan zhan	135
+点带石斑鱼	dian dai shi ban yu	1534
+电子刹车	dian zi sha che	1336
+钓场规则	diao chang gui ze	422
+钓后复盘	diao hou fu pan	443
+调性	diao xing	1437
+钓行记录	diao xing ji lu	207
+钓友同行	diao you tong hang	216
+跌水	die shui	761
+叠线	die xian	1307
+定层搜索	ding ceng sou suo	893
+定点表现	ding dian biao xian	161
+定点伏击	ding dian fu ji	544
+定点抛投	ding dian pao tou	935
+顶饵	ding er	604
+顶竿	ding gan	906
+顶环	ding huan	1460
+顶流游	ding liu you	520
+钉铅	ding qian	1060
+定位豆	ding wei dou	1031
+定线荡抛	ding xian dang pao	942
+东方狐鲣	dong fang hu jian	1517
+东京钓组	dong jing diao zu	953
+冬日慢钓	dong ri man diao	231
+抖竿	dou gan	910
+陡坎	dou kan	732
+读懂水情	du dong shui qing	451
+独节竿	du jie gan	1504
+读水练习	du shui lian xi	205
+毒蚊	du wen	50
+短抽	duan chou	914
+断竿	duan gan	1400
+断钩	duan gou	813
+断结	duan jie	814
+短口	duan kou	586
+断裂伸长率	duan lie shen chang lv	1109
+断梢	duan shao	1401
+短舌米诺	duan she mi nuo	1260
+断线	duan xian	816
+断线跑鱼	duan xian pao yu	474
+断崖	duan ya	730
+顿口	dun kou	584
+多节竿	duo jie gan	1502
+多云	duo yun	659
+饵长	er chang	1184
+饵环结	er huan jie	1001
+饵宽	er kuan	1183
+饵身	er shen	1182
+饵损	er sun	475
+饵型	er xing	1186
+饵鱼聚集	er yu ju ji	610
+饵鱼散开	er yu san kai	609
+饵鱼逃窜	er yu tao cuan	611
+饵重	er zhong	1185
+饵重范围	er zhong fan wei	1423
+反拨潮	fan bo chao	624
+反光醒目	fan guang xing mu	102
+反手抛	fan shou pao	949
+翻水	fan shui	698
+反向刺鱼	fan xiang ci yu	858
+反应钓法	fan ying diao fa	831
+反应性攻击	fan ying xing gong ji	541
+泛用竿	fan yong gan	1487
+泛用适配	fan yong shi pei	159
+泛用水滴轮	fan yong shui di lun	1388
+防波堤	fang bo di	778
+防波堤路亚	fang bo di lu ya	266
+防缠导环	fang chan dao huan	79
+防缠套	fang chan tao	1027
+纺车党	fang che dang	489
+纺车架	fang che jia	1363
+纺车轮	fang che lun	1393
+防刺钩套	fang ci gou tao	977
+放风筝	fang feng zheng	471
+防腐设计	fang fu she ji	83
+防割手套	fang ge shou tao	969
+防钩刺伤	fang gou ci shang	379
+防挂底	fang gua di	116
+防挂钢丝	fang gua gang si	1020
+防挂铅	fang gua qian	1055
+防滑防跌	fang hua fang die	380
+防滑握把	fang hua wo ba	80
+放空	fang kong	320
+防逆转	fang ni zhuan	1313
+放枪	fang qiang	473
+方舌小胖	fang she xiao pang	1251
+仿生软虾	fang sheng ruan xia	1218
+仿生外形	fang sheng wai xing	113
+仿生眼	fang sheng yan	1170
+防水饵盒	fang shui er he	980
+放松	fang song	331
+防咬套管	fang yao tao guan	1024
+防咬线	fang yao xian	1117
+防撞豆	fang zhuang dou	1030
+非对称铁板	fei dui chen tie ban	1200
+飞蛾亮片	fei e liang pian	21
+废饵回收	fei er hui shou	398
+飞机铅	fei ji qian	1058
+肥水	fei shui	679
+飞蝇钓法	fei ying diao fa	5
+飞蝇钩	fei ying gou	75
+分流	fen liu	756
+分散	fen san	550
+分体握把	fen ti wo ba	1467
+疯狂查理	feng kuang cha li	42
+风浪	feng lang	663
+风起水动	feng qi shui dong	229
+风速	feng su	670
+风向	feng xiang	671
+风阻较低	feng zu jiao di	169
+浮草	fu cao	713
+复合材料竿	fu he cai liao gan	1453
+复合亮片	fu he liang pian	1277
+伏击	fu ji	600
+腹节摇蚊	fu jie yao wen	53
+浮水米诺	fu shui mi nuo	1267
+浮水木虾	fu shui mu xia	1194
+浮水性	fu shui xing	1154
+浮水助投器	fu shui zhu tou qi	9
+蜉蝣毛钩	fu you mao gou	63
+改良八字结	gai liang ba zi jie	1014
+改良克林奇结	gai liang ke lin qi jie	1011
+竿壁	gan bi	1445
+竿长	gan chang	1421
+竿袋	gan dai	1398
+竿根	gan gen	1477
+竿尖点动	gan jian dian dong	564
+竿节	gan jie	1476
+竿节抱死	gan jie bao si	1402
+竿径	gan jing	1443
+橄榄铅	gan lan qian	1057
+竿坯	gan pi	1482
+竿梢	gan shao	1481
+竿梢保护套	gan shao bao hu tao	1396
+竿梢缠线	gan shao chan xian	1405
+竿梢灵敏	gan shao ling min	187
+竿身回弹	gan shen hui tan	1418
+竿身涂装	gan shen tu zhuang	1440
+竿身弯曲	gan shen wan qu	1417
+竿身协调	gan shen xie tiao	188
+干式毛钩	gan shi mao gou	74
+竿体平衡	gan ti ping heng	1412
+竿筒	gan tong	1397
+竿弯弓满	gan wan gong man	337
+竿腰	gan yao	1478
+干蝇钓法	gan ying diao fa	2
+鳡鱼	gan yu	1581
+钢丝防咬	gang si fang yao	117
+钢丝前导	gang si qian dao	1119
+刚性机身	gang xing ji shen	146
+钢珠重心转移	gang zhu zhong xin zhuan yi	1178
+高感度	gao gan du	200
+高活性	gao huo xing	558
+高结节强度	gao jie jie qiang du	134
+高模量碳布	gao mo liang tan bu	1449
+高溶氧	gao rong yang	695
+高速比	gao su bi	1326
+高体鰤	gao ti shi	1522
+格里菲斯	ge li fei si	52
+跟饵	gen er	607
+跟随行为	gen sui xing wei	538
+更换方便	geng huan fang bian	96
+更换尾钩	geng huan wei gou	866
+功率	gong lv	1436
+钩柄	gou bing	1076
+钩号	gou hao	1072
+钩盒	gou he	978
+钩尖	gou jian	1078
+钩尖变钝	gou jian bian dun	810
+钩尖锋利	gou jian feng li	115
+钩尖卷曲	gou jian juan qu	809
+钩尖埋藏	gou jian mai cang	873
+钩尖内弯	gou jian nei wan	1069
+钩尖外翻	gou jian wai fan	1070
+钩距	gou ju	1071
+钩门	gou men	1077
+钩条	gou tiao	1075
+钩位合理	gou wei he li	98
+钩眼	gou yan	1074
+钩住鱼嘴	gou zhu yu zui	530
+骨白色	gu bai se	1159
+固定重心	gu ding zhong xin	1180
+鼓轮	gu lun	1391
+挂草	gua cao	818
+挂底	gua di	819
+挂钩环	gua gou huan	1175
+挂钩器	gua gou qi	1462
+挂树	gua shu	472
+挂线环	gua xian huan	1174
+挂障碍	gua zhang ai	817
+瓜子亮片	gua zi liang pian	22
+贯穿钢丝	guan chuan gang si	114
+关节饵	guan jie er	1273
+管理场练竿	guan li chang lian gan	270
+管理场鳟钓	guan li chang zun diao	820
+管理钓场	guan li diao chang	799
+贯通钢丝饵	guan tong gang si er	1242
+管状软虫	guan zhuang ruan chong	1228
+光倒刺鲃	guang dao ci ba	1574
+光照强度	guang zhao qiang du	676
+规范放流	gui fan fang liu	411
+规范取钩	gui fan qu gou	378
+鳜鱼	gui yu	1588
+滚抛	gun pao	943
+滚珠轴承	gun zhu zhou cheng	1357
+滚珠转环	gun zhu zhuan huan	1041
+滚转	gun zhuan	1145
+过草	guo cao	879
+过坎	guo kan	878
+过石	guo shi	877
+过头抛	guo tou pao	947
+过瘾	guo yin	360
+海岸路亚	hai an lu ya	268
+海边练投	hai bian lian tou	254
+海边微物	hai bian wei wu	263
+海岛钓行	hai dao diao xing	255
+海风作伴	hai feng zuo ban	262
+海鲢	hai lian	1513
+海鲈竿	hai lu gan	1494
+海鲈之旅	hai lu zhi lv	257
+海鲶	hai nian	1512
+海上慢摇	hai shang man yao	249
+海水	hai shui	691
+海水波爬	hai shui bo pa	1189
+海水纺车轮	hai shui fang che lun	1385
+海水适配	hai shui shi pei	88
+海湾	hai wan	787
+海湾晨钓	hai wan chen diao	265
+酣畅	han chang	345
+涵洞	han dong	725
+含饵	han er	581
+航道	hang dao	780
+好奇	hao qi	308
+好友约钓	hao you yue diao	217
+褐菖鲉	he chang you	1536
+河道	he dao	804
+河道巡钓	he dao xun diao	277
+合法垂钓	he fa chui diao	442
+河口	he kou	796
+河鲈	he lu	1593
+河湾	he wan	797
+河湾作钓	he wan zuo diao	280
+核验钓具	he yan diao ju	419
+核验钓区	he yan diao qu	421
+核验时段	he yan shi duan	420
+荷叶区	he ye qu	719
+褐鳟	he zun	1553
+黑斑狗鱼	hei ban gou yu	1547
+黑鲷	hei diao	1541
+黑美人摇蚊	hei mei ren yao wen	24
+横流抛投	heng liu pao tou	929
+红鼓鱼	hong gu yu	1542
+红鳍原鲌	hong qi yuan bo	1584
+红头白身	hong tou bai shen	1156
+红头苍蝇	hong tou cang ying	44
+虹鳟	hong zun	1554
+后握把	hou wo ba	1468
+后卸力	hou xie li	1347
+后重心铁板	hou zhong xin tie ban	1201
+湖岸漫步	hu an man bu	272
+湖边路亚	hu bian lu ya	273
+护巢	hu chao	535
+护竿	hu gan	1399
+湖红点鲑	hu hong dian gui	1550
+狐鲣	hu jian	1518
+湖泊	hu po	803
+虎纹色	hu wen se	1160
+呼吸自然	hu xi zi ran	319
+胡须佬	hu xu lao	1276
+花鲈	hua lu	1545
+滑行饵	hua xing er	1274
+滑鱼	hua yu	498
+缓沉表现	huan chen biao xian	104
+缓沉米诺	huan chen mi nuo	1264
+缓沉木虾	huan chen mu xia	1193
+缓沉助投器	huan chen zhu tou qi	8
+换点	huan dian	464
+环结	huan jie	1002
+缓流	huan liu	771
+缓坡	huan po	731
+环氧涂层	huan yang tu ceng	1438
+黄昏	huang hun	649
+黄昏试饵	huang hun shi er	244
+皇家伍尔夫	huang jia wu er fu	39
+黄鲈	huang lu	1592
+黄鳍鲷	huang qi diao	1540
+黄鳍金枪鱼	huang qi jin qiang yu	1516
+黄颡鱼	huang sang yu	1561
+黄条鰤	huang tiao shi	1523
+黄尾鲴	huang wei gu	1570
+回锅鱼	hui guo yu	496
+回流	hui liu	770
+汇流口	hui liu kou	765
+洄流区	hui liu qu	768
+回收余线	hui shou yu xian	849
+回水湾	hui shui wan	769
+回弹利落	hui tan li luo	192
+回弹迅速	hui tan xun su	191
+回头游	hui tou you	521
+浑水	hun shui	689
+活水	huo shui	773
+活性	huo xing	559
+急缓交界	ji huan jiao jie	760
+急流	ji liu	772
+集群	ji qun	551
+机身材质	ji shen cai zhi	1318
+机身坚固	ji shen jian gu	147
+机身密封	ji shen mi feng	1312
+机械刹车	ji xie sha che	1335
+鸡心别针	ji xin bie zhen	1043
+鲫鱼	ji yu	1557
+甲虫毛钩	jia chong mao gou	66
+假饵	jia er	1288
+加速咬口	jia su yao kou	571
+夹线	jia xian	1304
+检查插节	jian cha cha jie	1407
+坚持	jian chi	304
+剪切流	jian qie liu	766
+减少扰动	jian shao rao dong	400
+减少鱼体损伤	jian shao yu ti sun shang	410
+剪蛙腿	jian wa tui	869
+尖吻鲈	jian wen lu	1543
+剪线器	jian xian qi	988
+剪线钳	jian xian qian	989
+尖嘴雷蛙	jian zui lei wa	1223
+江岸寻鱼	jiang an xun yu	278
+江边路亚	jiang bian lu ya	279
+江河	jiang he	807
+江口	jiang kou	795
+降落伞毛钩	jiang luo san mao gou	54
+降落伞亚当斯	jiang luo san ya dang si	40
+桨尾软鱼	jiang wei ruan yu	1235
+降温	jiang wen	655
+礁岸	jiao an	786
+礁岸探钓	jiao an tan diao	267
+交叉碳布	jiao cha tan bu	1447
+结伴出钓	jie ban chu diao	382
+截饵	jie er	601
+结构区	jie gou qu	740
+结节紧凑	jie jie jin cou	125
+结节磨损	jie jie mo sun	1096
+结节强度	jie jie qiang du	1111
+解锁鱼种	jie suo yu zhong	507
+解压	jie ya	332
+节奏对了	jie zou dui le	452
+节奏易掌握	jie zou yi zhang wo	171
+近岸	jin an	789
+近岸轻钓	jin an qing diao	252
+紧凑收纳	jin cou shou na	180
+禁钓期	jin diao qi	436
+禁钓区	jin diao qu	437
+近海	jin hai	790
+近郊钓行	jin jiao diao xing	223
+金肋兔耳	jin lei tu er	34
+斤鲈	jin lu	503
+金色亮片	jin se liang pian	1162
+进沙	jin sha	1296
+金属振动饵	jin shu zhen dong er	1247
+进水	jin shui	1297
+进水口	jin shui kou	764
+禁渔期	jin yu qi	435
+紧张感	jin zhang gan	350
+静候一口	jing hou yi kou	292
+警戒行为	jing jie xing wei	539
+静水	jing shui	774
+精细钓法	jing xi diao fa	832
+惊喜感	jing xi gan	348
+精准抛投	jing zhun pao tou	178
+救生衣	jiu sheng yi	971
+拒饵	ju er	606
+巨物	ju wu	500
+聚乙烯编织线	ju yi xi bian zhi xian	1125
+卷尾蛆	juan wei qu	1238
+卷尾软鱼	juan wei ruan yu	1234
+卡罗莱纳钓组	ka luo lai na diao zu	965
+开放水域	kai fang shui yu	439
+开竿鱼	kai gan yu	511
+开光	kai guang	485
+开环钳	kai huan qian	990
+开口	kai kou	556
+开口环	kai kou huan	1039
+开口期	kai kou qi	555
+开阔水面	kai kuo shui mian	738
+开张	kai zhang	509
+看口	kan kou	453
+靠岸	kao an	547
+克劳泽小鱼	ke lao ze xiao yu	26
+克林克哈默	ke lin ke ha mo	27
+克林奇结	ke lin qi jie	1012
+科罗拉多叶片	ke luo la duo ye pian	1211
+科学放流	ke xue fang liu	412
+控层	kong ceng	899
+控饵	kong er	900
+控饵练习	kong er lian xi	206
+控饵灵活	kong er ling huo	173
+空军	kong jun	513
+空口	kong kou	577
+控线	kong xian	903
+空心竿梢	kong xin gan shao	1479
+控鱼	kong yu	857
+控鱼器	kong yu qi	995
+库区晨钓	ku qu chen diao	274
+库湾探点	ku wan tan dian	275
+枯枝	ku zhi	721
+快沉表现	kuai chen biao xian	103
+快抽	kuai chou	912
+快抽铁板	kuai chou tie ban	1206
+快抽铁板钓法	kuai chou tie ban diao fa	827
+快速别针	kuai su bie zhen	1045
+快速拍照	kuai su pai zhao	839
+快速收线	kuai su shou xian	921
+快调	kuai tiao	1434
+宽腹曲柄钩	kuan fu qu bing gou	1088
+宽鳍鱲	kuan qi la	1579
+宽体铁板	kuan ti tie ban	1203
+狂拉	kuang la	343
+拉扯感	la che gan	351
+垃圾带走	la ji dai zou	397
+拉力十足	la li shi zu	352
+拉力值	la li zhi	1112
+鱲鱼	la yu	1567
+拉拽感	la zhuai gan	562
+莱氏拟乌贼	lai shi ni wu zei	1511
+蓝点马鲛	lan dian ma jiao	1520
+蓝鳍鲹	lan qi can	1526
+浪边抛投	lang bian pao tou	253
+浪花带	lang hua dai	618
+浪花相伴	lang hua xiang ban	261
+浪脚	lang jiao	619
+浪人鲹	lang ren can	1527
+老鼠饵	lao shu er	1271
+老鱼	lao yu	499
+雷强党	lei qiang dang	490
+雷强钓法	lei qiang diao fa	829
+雷强竿	lei qiang gan	1488
+镭射色	lei she se	1163
+雷蛙	lei wa	1224
+雷雨收竿	lei yu shou gan	384
+冷锋	leng feng	653
+离岸	li an	546
+离岸流	li an liu	623
+离底	li di	887
+离底悬浮	li di xuan fu	548
+离合按钮	li he an niu	1350
+离合器	li he qi	1351
+黎明	li ming	648
+离心刹车	li xin sha che	1337
+鲤鱼	li yu	1558
+连抽	lian chou	917
+连竿	lian gan	462
+连接环	lian jie huan	1040
+连接结	lian jie jie	1018
+连接扣	lian jie kou	1046
+连接牢固	lian jie lao gu	124
+连接弹簧	lian jie tan huang	1023
+连口	lian kou	585
+链尾虫	lian wei chong	1229
+连续咬口	lian xu yao kou	570
+两节竿	liang jie gan	1503
+量力作钓	liang li zuo diao	377
+亮片	liang pian	1279
+两轴轮	liang zhou lun	1390
+临场感	lin chang gan	346
+鳞片纹理	lin pian wen li	1171
+鲮鱼	ling yu	1571
+领域性	ling yu xing	542
+六带鲹	liu dai can	1525
+遛饵	liu er	470
+流缝	liu feng	767
+流水	liu shui	775
+流水控饵	liu shui kong er	822
+流速	liu su	746
+流向	liu xiang	745
+柳叶亮片	liu ye liang pian	1215
+柳叶叶片	liu ye ye pian	1210
+遛鱼	liu yu	856
+龙虾饵	long xia er	1232
+露钩尖	lu gou jian	872
+陆生昆虫毛钩	lu sheng kun chong mao gou	68
+芦苇区	lu wei qu	720
+路亚	lu ya	808
+路亚背包	lu ya bei bao	974
+路亚饵	lu ya er	1287
+路亚竿	lu ya gan	1507
+路亚盒	lu ya he	982
+路亚钳	lu ya qian	996
+路亚日常	lu ya ri chang	208
+鲈鱼竿	lu yu gan	1495
+卵石底	luan shi di	710
+乱石区	luan shi qu	711
+乱石滩	luan shi tan	783
+卵石滩	luan shi tan	784
+卵石溪滩	luan shi xi tan	284
+掠食	lue shi	599
+轮脚	lun jiao	1352
+轮套	lun tao	1289
+轮体刚性	lun ti gang xing	1319
+轮体紧凑	lun ti jin cou	148
+轮座	lun zuo	1473
+轮座稳固	lun zuo wen gu	183
+落潮	luo chao	636
+落点易控	luo dian yi kong	170
+罗非鱼	luo fei yu	1555
+裸露轮座	luo lu lun zuo	1471
+落日余晖	luo ri yu hui	243
+裸体木虾	luo ti mu xia	1197
+螺旋缠绕	luo xuan chan rao	1446
+螺旋桨饵	luo xuan jiang er	1269
+螺旋桨亮片	luo xuan jiang liang pian	19
+螺旋轮座	luo xuan lun zuo	1472
+螺旋下沉	luo xuan xia chen	1140
+绿水	lv shui	680
+旅行竿	lv xing gan	1501
+马鲛鱼	ma jiao yu	1521
+马口鱼	ma kou yu	1580
+码头	ma tou	781
+码头探点	ma tou tan dian	251
+蚂蚁毛钩	ma yi mao gou	67
+满潮	man chao	635
+慢抽	man chou	911
+慢慢进步	man man jin bu	294
+曼氏无针乌贼	man shi wu zhen wu zei	1509
+慢速收线	man su shou xian	922
+慢调	man tiao	1431
+慢拖	man tuo	883
+慢下来	man xia lai	321
+慢摇竿	man yao gan	1490
+慢摇铁板	man yao tie ban	1207
+慢摇铁板钓法	man yao tie ban diao fa	828
+满月	man yue	643
+满足感	man zu gan	302
+猫钓组	mao diao zu	960
+每圈收线量	mei quan shou xian liang	1325
+蒙古鲌	meng gu bo	1583
+猛口	meng kou	341
+麋鹿毛石蛾	mi lu mao shi e	37
+米诺	mi nuo	1285
+米翘	mi qiao	502
+面条虫	mian tiao chong	1231
+明暗交界	ming an jiao jie	674
+明示材质信息	ming shi cai zhi xin xi	365
+明示产品规格	ming shi chan pin gui ge	366
+蘑菇铅头	mo gu qian tou	1053
+暮色路亚	mu se lu ya	242
+木虾	mu xia	1199
+木虾钓法	mu xia diao fa	825
+木虾竿	mu xia gan	1489
+木虾夜钓	mu xia ye diao	256
+拇指控杯	mu zhi kong bei	1330
+拇指压杯	mu zhi ya bei	927
+纳米虫	na mi chong	49
+奶鳜	nai gui	504
+耐候涂层	nai hou tu ceng	81
+耐拉	nai la	136
+奶鲈	nai lu	506
+耐磨	nai mo	137
+奶翘	nai qiao	505
+耐心	nai xin	305
+耐盐雾设计	nai yan wu she ji	82
+南方大口鲶	nan fang da kou nian	1562
+内德钓组	nei de diao zu	961
+内湾	nei wan	792
+能见度	neng jian du	686
+泥底	ni di	707
+逆风	ni feng	668
+逆流抛投	ni liu pao tou	931
+尼龙线	ni long xian	1124
+泥水线	ni shui xian	685
+泥滩	ni tan	782
+鲶鱼	nian yu	1563
+鸟群觅食	niao qun mi shi	593
+鸟山	niao shan	592
+宁静	ning jing	330
+扭线	niu xian	1309
+暖湿气流	nuan shi qi liu	652
+欧洲海鲈	ou zhou hai lu	1544
+帕洛玛结	pa luo ma jie	1013
+排线密度	pai xian mi du	1316
+排线器	pai xian qi	1356
+排线整齐	pai xian zheng qi	143
+盘标点	pan biao dian	477
+鳑鲏	pang pi	1568
+跑饵	pao er	812
+泡棉握把	pao mian wo ba	1464
+泡沫带	pao mo dai	617
+泡沫毛钩	pao mo mao gou	58
+抛投避人	pao tou bi ren	392
+抛投弧线	pao tou hu xian	938
+抛投角度	pao tou jiao du	939
+抛投练习	pao tou lian xi	925
+抛投落点	pao tou luo dian	940
+抛投日记	pao tou ri ji	209
+抛投刹车	pao tou sha che	1339
+抛投顺畅	pao tou shun chang	177
+抛投指套	pao tou zhi tao	967
+陪伴感	pei ban gan	301
+配件齐全	pei jian qi quan	93
+配重钉	pei zhong ding	1059
+配重钩钓组	pei zhong gou diao zu	955
+配重合理	pei zhong he li	97
+配重块	pei zhong kuai	1172
+配重曲柄钩	pei zhong qu bing gou	1081
+偏光镜	pian guang jing	970
+片刻宁静	pian ke ning jing	313
+偏线	pian xian	1306
+漂流控饵	piao liu kong er	823
+飘落泳姿	piao luo yong zi	1141
+平潮	ping chao	633
+平静	ping jing	322
+平水	ping shui	750
+平行抛投	ping xing pao tou	933
+平鲉	ping you	1538
+平振亮片	ping zhen liang pian	20
+破纪录	po ji lu	508
+扑饵	pu er	602
+期待	qi dai	307
+期待感	qi dai gan	349
+启动惯性	qi dong guan xing	1321
+启动顺滑	qi dong shun hua	154
+启动卸力	qi dong xie li	1342
+起竿省力	qi gan sheng li	166
+鲯鳅	qi qiu	1519
+起投轻快	qi tou qing kuai	175
+气压	qi ya	673
+气压变化	qi ya bian hua	672
+铅笔饵	qian bi er	1284
+浅场木虾	qian chang mu xia	1196
+前导长度	qian dao chang du	1095
+前导结	qian dao jie	1019
+前导耐磨	qian dao nai mo	118
+前导线	qian dao xian	1128
+前导线盘	qian dao xian pan	983
+浅挂	qian gua	518
+浅潜米诺	qian qian mi nuo	1262
+浅潜小胖	qian qian xiao pang	1252
+潜深	qian shen	1150
+浅滩	qian tan	737
+浅滩探钓	qian tan tan diao	282
+铅头	qian tou	1054
+铅头钩	qian tou gou	1086
+铅头钩钓组	qian tou gou diao zu	956
+铅头重量	qian tou zhong liang	1049
+前握把	qian wo ba	1469
+浅线杯	qian xian bei	1378
+浅线杯纺车轮	qian xian bei fang che lun	1383
+前卸力	qian xie li	1348
+铅坠	qian zhui	1068
+枪柄竿	qiang bing gan	1505
+强侧闪	qiang ce shan	110
+抢口	qiang kou	582
+强振动	qiang zhen dong	109
+敲底	qiao di	890
+桥墩	qiao dun	726
+翘嘴鲌	qiao zui bo	1585
+切布拉钓组	qie bu la diao zu	958
+切水顺畅	qie shui shun chang	130
+切线	qie xian	815
+惬意	qie yi	328
+亲近自然	qin jin zi ran	318
+亲子观钓	qin zi guan diao	215
+青背色	qing bei se	1157
+清晨	qing chen	650
+清晨一投	qing chen yi tou	248
+轻抽	qing chou	918
+轻饵练习	qing er lian xi	210
+轻饵启动	qing er qi dong	176
+轻饵适配	qing er shi pei	84
+轻功率	qing gong lv	1429
+清浑交界	qing hun jiao jie	684
+清洁导环	qing jie dao huan	1406
+轻口	qing kou	590
+轻量纺车轮	qing liang fang che lun	1384
+轻量化	qing liang hua	199
+轻量线杯	qing liang xian bei	1376
+轻量摇臂	qing liang yao bi	144
+轻量转子	qing liang zhuan zi	145
+晴日出钓	qing ri chu diao	238
+清爽	qing shuang	325
+清水	qing shui	690
+晴天	qing tian	661
+清晰刻度	qing xi ke du	78
+清溪漫钓	qing xi man diao	287
+轻盈持感	qing ying chi gan	198
+轻装出钓	qing zhuang chu diao	220
+秋风起竿	qiu feng qi gan	234
+求口	qiu kou	454
+球尾虫	qiu wei chong	12
+曲柄钩	qu bing gou	1089
+区分主观感受	qu fen zhu guan gan shou	364
+取钩	qu gou	846
+取钩器	qu gou qi	992
+裙丝	qun si	1169
+裙丝柔软	qun si rou ruan	100
+绕线板	rao xian ban	984
+绕线结	rao xian jie	1000
+热爱	re ai	344
+热缩管	re suo guan	1028
+热血	re xue	357
+认真一投	ren zhen yi tou	293
+日出	ri chu	647
+日出开竿	ri chu kai gan	246
+日落	ri luo	646
+融合线	rong he xian	1121
+容线量	rong xian liang	1324
+溶氧	rong yang	697
+入海口	ru hai kou	794
+入门初体验	ru men chu ti yan	213
+如实描述	ru shi miao shu	373
+入水控线	ru shui kong xian	926
+软虫	ruan chong	1240
+软虫胶圈	ruan chong jiao quan	1021
+软饵	ruan er	1241
+软饵操控	ruan er cao kong	163
+软饵袋	ruan er dai	979
+软饵党	ruan er dang	494
+软饵竿	ruan er gan	1486
+软饵固定簧	ruan er gu ding huang	1022
+软饵柔韧	ruan er rou ren	99
+软饵适配	ruan er shi pei	87
+软管	ruan guan	1029
+软木握把	ruan mu wo ba	1465
+软蓑毛钩	ruan suo mao gou	70
+软体雷蛙	ruan ti lei wa	1219
+软体游泳饵	ruan ti you yong er	1190
+软体振动饵	ruan ti zhen dong er	1246
+软硬交界	ruan ying jiao jie	706
+软鱼	ruan yu	1239
+若虫钓法	ruo chong diao fa	3
+若虫毛钩	ruo chong mao gou	72
+弱光时段	ruo guang shi duan	640
+弱光搜索	ruo guang sou suo	228
+三本钩	san ben gou	1090
+扫竿刺鱼	sao gan ci yu	861
+扫水	sao shui	483
+色彩易辨	se cai yi bian	127
+刹车豆	sha che dou	1334
+刹车易调	sha che yi tiao	140
+沙底	sha di	708
+沙梭鱼	sha suo yu	1529
+沙滩	sha tan	785
+沙滩漫钓	sha tan man diao	250
+山谷溪流	shan gu xi liu	283
+山涧寻鱼	shan jian xun yu	288
+山溪	shan xi	805
+山溪探钓	shan xi tan diao	289
+扇形搜索	shan xing sou suo	934
+山野寻溪	shan ye xun xi	222
+上浮	shang fu	1138
+伤口出血	shang kou chu xie	516
+上线器	shang xian qi	986
+上油	shang you	1292
+上脂	shang zhi	1291
+勺形亮片	shao xing liang pian	1217
+舌板	she ban	1177
+舌板角度	she ban jiao du	1176
+摄食窗口	she shi chuang kou	553
+摄食强度	she shi qiang du	532
+摄食性攻击	she shi xing gong ji	540
+涉水钓	she shui diao	834
+涉水裤	she shui ku	973
+涉水评估	she shui ping gu	381
+涉水鞋	she shui xie	972
+舌鳎	she ta	1530
+麝香狗鱼	she xiang gou yu	1546
+深槽	shen cao	735
+深场木虾	shen chang mu xia	1195
+深沟	shen gou	734
+深喉	shen hou	517
+深浅交界	shen qian jiao jie	759
+深潜米诺	shen qian mi nuo	1263
+深潜小胖	shen qian xiao pang	1253
+肾上腺素	shen shang xian su	355
+伸缩路亚竿	shen suo lu ya gan	1500
+深潭	shen tan	736
+深潭试饵	shen tan shi er	281
+深线杯	shen xian bei	1377
+圣迭戈结	sheng die ge jie	1003
+圣胡安虫	sheng hu an chong	29
+生口鱼	sheng kou yu	497
+生态垂钓	sheng tai chui diao	418
+升温	sheng wen	654
+生物多样性	sheng wu duo yang xing	413
+生物饵	sheng wu er	1226
+石斑鱼	shi ban yu	1535
+饰带毛钩	shi dai mao gou	69
+石蛾毛钩	shi e mao gou	64
+失衡	shi heng	515
+实口	shi kou	588
+试口	shi kou	455
+适量取获	shi liang qu huo	417
+实名登记	shi ming deng ji	426
+湿式毛钩	shi shi mao gou	73
+湿手触鱼	shi shou chu yu	841
+适投范围广	shi tou fan wei guang	165
+仕舞长度	shi wu chang du	1420
+实心竿梢	shi xin gan shao	1480
+实心环	shi xin huan	1038
+湿蝇钓法	shi ying diao fa	1
+石蝇毛钩	shi ying mao gou	62
+首次开竿	shou ci kai gan	212
+守点	shou dian	465
+收竿	shou gan	1409
+手感顿挫	shou gan dun cuo	563
+手感拉满	shou gan la man	339
+收竿鱼	shou gan yu	510
+收工	shou gong	468
+收纳便携	shou na bian xie	181
+瘦水	shou shui	678
+收尾半结	shou wei ban jie	998
+收线刺鱼	shou xian ci yu	860
+收线顺滑	shou xian shun hua	156
+收余线	shou yu xian	904
+舒畅	shu chang	326
+属地规定	shu di gui ding	424
+数秒沉降	shu miao chen jiang	898
+树脂若虫	shu zhi ruo chong	55
+刷边	shua bian	481
+刷草	shua cao	480
+刷结构	shua jie gou	479
+甩头	shuai tou	526
+爽感	shuang gan	353
+双钩	shuang gou	1091
+双钩雷蛙	shuang gou lei wa	1221
+双钩响尾蛇	shuang gou xiang wei she	47
+双脚导环	shuang jiao dao huan	1457
+双面饵盒	shuang mian er he	981
+双尾蛆	shuang wei qu	1237
+双摇臂	shuang yao bi	1365
+双叶复合亮片	shuang ye fu he liang pian	1212
+双尤尼结	shuang you ni jie	1009
+水边小憩	shui bian xiao qi	201
+水草区	shui cao qu	718
+水滴党	shui di dang	488
+水滴轮	shui di lun	1392
+水滴铅	shui di qian	1063
+水库	shui ku	802
+水库岸钓	shui ku an diao	276
+水库支汊	shui ku zhi cha	798
+水面饵	shui mian er	1132
+水面翻花	shui mian fan hua	613
+水面铅笔	shui mian qian bi	1258
+水面扰动	shui mian rao dong	1133
+水面声响	shui mian sheng xiang	108
+水面系钓法	shui mian xi diao fa	830
+水面追逐	shui mian zhui zhu	612
+水色	shui se	682
+水生生物保护区	shui sheng sheng wu bao hu qu	431
+水体对流	shui ti dui liu	699
+水体反光	shui ti fan guang	677
+水位	shui wei	749
+水位变化	shui wei bian hua	747
+水位差	shui wei cha	748
+水温	shui wen	704
+水温分层	shui wen fen ceng	700
+水下沟坎	shui xia gou kan	705
+水下孤岛	shui xia gu dao	728
+水下山脊	shui xia shan ji	729
+水下台阶	shui xia tai jie	733
+水银摇蚊	shui yin yao wen	23
+水域公告	shui yu gong gao	423
+水源保护区	shui yuan bao hu qu	432
+水蛭毛钩	shui zhi mao gou	59
+水中解钩	shui zhong jie gou	840
+顺风	shun feng	669
+瞬间失重	shun jian shi zhong	569
+顺流抛投	shun liu pao tou	930
+顺势放线	shun shi fang xian	854
+说明保养要求	shuo ming bao yang yao qiu	367
+说明使用条件	shuo ming shi yong tiao jian	368
+松弛	song chi	334
+松弛感	song chi gan	333
+松线	song xian	1305
+送线	song xian	902
+搜索钓法	sou suo diao fa	833
+速比	su bi	1329
+塑料珠	su liao zhu	1034
+碎浪区	sui lang qu	616
+随走随钓	sui zou sui diao	204
+锁结	suo jie	997
+缩口	suo kou	537
+梭鲈	suo lu	1591
+蓑羽蚂蚁	suo yu ma yi	51
+抬竿	tai gan	907
+太空豆	tai kong dou	1036
+钛丝前导	tai si qian dao	1118
+碳布	tan bu	1452
+碳布吨位	tan bu dun wei	1451
+碳布卷制	tan bu juan zhi	1450
+探底	tan di	889
+探点	tan dian	467
+弹射抛	tan she pao	945
+碳素竿	tan su gan	1455
+探索	tan suo	311
+滩涂	tan tu	788
+碳线	tan xian	1123
+塘边轻钓	tang bian qing diao	271
+塘库	tang ku	801
+替换配件	ti huan pei jian	77
+跳标点	tiao biao dian	478
+跳底	tiao di	892
+挑竿	tiao gan	909
+挑口	tiao kou	536
+跳投	tiao tou	941
+调蛙	tiao wa	868
+条纹鲈	tiao wen lu	1590
+跳虾钓法	tiao xia diao fa	824
+跳线	tiao xian	1308
+挑战自我	tiao zhan zi wo	299
+调整竿角	tiao zheng gan jiao	851
+贴岸流	tie an liu	753
+铁板饵	tie ban er	1280
+铁板竿	tie ban gan	1491
+贴底	tie di	549
+贴底搜索	tie di sou suo	896
+贴底泳姿	tie di yong zi	1136
+贴合手型	tie he shou xing	92
+贴水抛投	tie shui pao tou	936
+停顿收线	ting dun shou xian	920
+停顿咬口	ting dun yao kou	572
+听风观水	ting feng guan shui	316
+停口	ting kou	554
+通心铅	tong xin qian	1056
+铜约翰	tong yue han	33
+透明度	tou ming du	687
+透体饵	tou ti er	1167
+徒步探溪	tu bu tan xi	218
+涂层厚度	tu ceng hou du	1100
+涂层均匀	tu ceng jun yun	119
+涂层线	tu ceng xian	1120
+吐饵	tu er	579
+兔耳若虫	tu er ruo chong	35
+兔毛铅头钩	tu mao qian tou gou	10
+突然松线	tu ran song xian	566
+涂装细致	tu zhuang xi zhi	101
+退水	tui shui	751
+退水期	tui shui qi	742
+吞饵	tun er	580
+脱草	tuo cao	876
+拖底	tuo di	891
+脱钩	tuo gou	528
+脱龟	tuo gui	512
+托口	tuo kou	583
+拖拉机饵	tuo la ji er	1268
+拖跳	tuo tiao	881
+拖停	tuo ting	882
+拖尾	tuo wei	1168
+外海	wai hai	791
+外科结	wai ke jie	1007
+外来物种识别	wai lai wu zhong shi bie	407
+外来种妥善处置	wai lai zhong tuo shan chu zhi	406
+玩大饵	wan da er	486
+弯曲曲线	wan qu qu xian	1416
+弯曲顺畅	wan qu shun chang	189
+玩小饵	wan xiao er	487
+王子若虫	wang zi ruo chong	32
+微抖	wei dou	884
+尾堵	wei du	1463
+微风拂水	wei feng fu shui	230
+维护方便	wei hu fang bian	95
+维基钓组	wei ji diao zu	962
+微铁板	wei tie ban	1205
+微物党	wei wu dang	492
+微物竿	wei wu gan	1498
+微物路亚	wei wu lu ya	838
+微物适配	wei wu shi pei	160
+微物水滴轮	wei wu shui di lun	1389
+微型亮片	wei xing liang pian	18
+微型米诺	wei xing mi nuo	16
+微型软虫	wei xing ruan chong	14
+微型小胖	wei xing xiao pang	15
+尾旋饵	wei xuan er	1243
+未知感	wei zhi gan	310
+稳定张力	wen ding zhang li	853
+文明垂钓	wen ming chui diao	441
+温跃层	wen yue ceng	701
+握把贴手	wo ba tie shou	184
+握丸舒适	wo wan shu shi	139
+无倒刺钩	wu dao ci gou	1080
+误钓处置	wu diao chu zhi	409
+无痕垂钓	wu hen chui diao	396
+乌鳢	wu li	1566
+伍利巴格	wu li ba ge	30
+无铅钓组	wu qian diao zu	963
+无铅配重	wu qian pei zhong	1047
+无舌米诺	wu she mi nuo	1261
+无舌小胖	wu she xiao pang	1248
+无响珠硬饵	wu xiang zhu ying er	1245
+钨珠若虫	wu zhu ruo chong	56
+钨坠	wu zhui	1067
+溪边时光	xi bian shi guang	286
+溪红点鲑	xi hong dian gui	1552
+潟湖	xi hu	793
+细节扎实	xi jie zha shi	91
+细节做工	xi jie zuo gong	186
+溪流	xi liu	806
+溪流党	xi liu dang	491
+溪流竿	xi liu gan	1497
+溪流路亚	xi liu lu ya	837
+溪流适配	xi liu shi pei	89
+溪流微物	xi liu wei wu	290
+溪畔小钓	xi pan xiao diao	285
+洗鳃	xi sai	527
+细身铅笔	xi shen qian bi	1256
+吸水率	xi shui lv	1108
+溪吻虾虎鱼	xi wen xia hu yu	1577
+夕阳收竿	xi yang shou gan	245
+蜥蜴饵	xi yi er	1227
+下班一投	xia ban yi tou	225
+下沉速度	xia chen su du	1151
+虾虎鱼	xia hu yu	1575
+下落截口	xia luo jie kou	574
+下潜	xia qian	1137
+虾色	xia se	1158
+下手抛	xia shou pao	946
+虾型软饵	xia xing ruan er	1233
+夏夜路亚	xia ye lu ya	232
+线杯	xian bei	1379
+线杯蹭线	xian bei ceng xian	1302
+线杯垫片	xian bei dian pian	987
+线杯结	xian bei jie	1016
+线杯口	xian bei kou	1374
+线杯启动	xian bei qi dong	1314
+线杯裙边	xian bei qun bian	1373
+线杯预紧	xian bei yu jin	1332
+线杯余量	xian bei yu liang	1315
+线杯直径	xian bei zhi jing	1372
+线杯重量	xian bei zhong liang	1371
+线杯轴	xian bei zhou	1375
+线杯转速	xian bei zhuan su	1320
+线规卡顿	xian gui ka dun	1301
+线号	xian hao	1113
+线结松脱	xian jie song tuo	811
+先径	xian jing	1441
+线径	xian jing	1114
+线径均匀	xian jing jun yun	126
+限量留鱼	xian liang liu yu	416
+闲适	xian shi	327
+线体抖动	xian ti dou dong	568
+线体横移	xian ti heng yi	567
+线体记忆性	xian ti ji yi xing	1103
+线体磨损	xian ti mo sun	1097
+线体起毛	xian ti qi mao	1098
+线体柔软度	xian ti rou ruan du	1104
+线体柔顺	xian ti rou shun	133
+线体顺滑	xian ti shun hua	121
+线体褪色	xian ti tui shai	1099
+线体硬度	xian ti ying du	1105
+线体圆整	xian ti yuan zheng	132
+线体圆整度	xian ti yuan zheng du	1102
+线重范围	xian zhong fan wei	1422
+向风岸	xiang feng an	665
+橡胶抄网	xiang jiao chao wang	993
+橡胶挡豆	xiang jiao dang dou	1032
+享受当下	xiang shou dang xia	315
+享受过程	xiang shou guo cheng	291
+响尾蛇	xiang wei she	48
+响珠	xiang zhu	1173
+响珠硬饵	xiang zhu ying er	1244
+消波块区	xiao bo kuai qu	777
+小潮	xiao chao	630
+小齿轮	xiao chi lun	1360
+小抽	xiao chou	915
+小口黑鲈	xiao kou hei lu	1595
+小胖饵	xiao pang er	1282
+小有收获	xiao you shou huo	296
+小雨	xiao yu	658
+小鱼毛钩	xiao yu mao gou	60
+小雨轻钓	xiao yu qing diao	236
+小鱼跳水	xiao yu tiao shui	594
+小嘴波爬	xiao zui bo pa	1254
+携带限额	xie dai xian e	429
+卸力	xie li	1349
+卸力报警	xie li bao jing	1340
+卸力放线	xie li fang xian	850
+卸力片	xie li pian	1345
+卸力上限	xie li shang xian	1343
+卸力顺畅	xie li shun chang	153
+卸力调节	xie li tiao jie	1341
+卸力稳定	xie li wen ding	151
+卸力细腻	xie li xi ni	152
+卸力旋钮	xie li xuan niu	1344
+斜切亮片	xie qie liang pian	1216
+泄水口	xie shui kou	762
+卸线器	xie xian qi	985
+斜向抛投	xie xiang pao tou	932
+新手练投	xin shou lian tou	214
+新手易上手	xin shou yi shang shou	158
+心跳加速	xin tiao jia su	356
+新鲜感	xin xian gan	309
+新月	xin yue	642
+兴奋	xing fen	358
+行人优先	xing ren you xian	389
+星形卸力	xing xing xie li	1346
+星夜轻钓	xing ye qing diao	241
+胸包	xiong bao	976
+修剪裙丝	xiu jian qun si	870
+休闲垂钓	xiu xian chui diao	440
+休渔期	xiu yu qi	434
+虚口	xu kou	587
+许氏平鲉	xu shi ping you	1537
+悬浮米诺	xuan fu mi nuo	1265
+悬浮性	xuan fu xing	1152
+悬停	xuan ting	885
+旋转亮片	xuan zhuan liang pian	1278
+血结	xue jie	1008
+巡游	xun you	545
+亚当斯	ya dang si	41
+压倒刺	ya dao ci	864
+压低竿尖	ya di gan jian	852
+压竿	ya gan	908
+牙鲆	ya ping	1531
+压线管	ya xian guan	1037
+鸭子饵	ya zi er	1272
+沿岸流	yan an liu	622
+沿岸搜索	yan an sou suo	203
+延迟刺鱼	yan chi ci yu	862
+盐度	yan du	694
+验竿	yan gan	1411
+盐结晶	yan jie jing	1295
+岩石底	yan shi di	709
+养殖区	yang zhi qu	776
+摇摆频率	yao bai pin lv	1147
+腰包	yao bao	975
+摇臂	yao bi	1369
+摇臂长度	yao bi chang du	1368
+摇臂间隙	yao bi jian xi	1300
+摇臂省力	yao bi sheng li	138
+摇臂握丸	yao bi wo wan	1367
+摇底	yao di	886
+摇竿	yao gan	905
+咬口	yao kou	591
+咬口反馈	yao kou fan kui	194
+腰力	yao li	1415
+腰力充足	yao li chong zu	190
+摇轮阻力	yao lun zu li	1322
+咬铅	yao qian	1065
+咬铅钓组	yao qian diao zu	957
+摇头钓组	yao tou diao zu	954
+摇头铅头	yao tou qian tou	1050
+咬尾	yao wei	576
+摇蚊毛钩	yao wen mao gou	61
+咬线	yao xian	1303
+夜光色	ye guang se	1164
+夜间	ye jian	645
+叶片饵	ye pian er	1214
+夜色微光	ye se wei guang	240
+异常停线	yi chang ting xian	565
+依据产品说明	yi ju chan pin shuo ming	362
+一口定胜负	yi kou ding sheng fu	459
+一人一竿	yi ren yi gan	221
+仪式感	yi shi gan	300
+以实物参数为准	yi shi wu can shu wei zhun	363
+一体握把	yi ti wo ba	1466
+异响	yi xiang	1298
+印第安纳叶片	yin di an na ye pian	1209
+阴干	yin gan	1293
+银鲴	yin gu	1569
+银色亮片	yin se liang pian	1161
+阴天	yin tian	660
+阴天探点	yin tian tan dian	237
+阴影区	yin ying qu	675
+硬饵	ying er	1286
+硬饵操控	ying er cao kong	164
+硬饵党	ying er dang	493
+硬饵竿	ying er gan	1485
+硬饵适配	ying er shi pei	86
+荧光若虫	ying guang ruo chong	46
+荧光色	ying guang se	1165
+迎浪面	ying lang mian	621
+硬体游泳饵	ying ti you yong er	1191
+泳层	yong ceng	1131
+泳层易控	yong ceng yi kong	172
+涌浪	yong lang	662
+泳姿	yong zi	1149
+泳姿稳定	yong zi wen ding	111
+泳姿自然	yong zi zi ran	112
+游动无力	you dong wu li	514
+有口无鱼	you kou wu yu	461
+尤尼结	you ni jie	1010
+右手轮	you shou lun	1380
+游泳铅头	you yong qian tou	1051
+鱿鱼	you yu	1510
+幼鱼保护	you yu bao hu	415
+有鱼无口	you yu wu kou	460
+鱼层	yu ceng	560
+鱼钩	yu gou	1093
+雨后	yu hou	656
+雨后看水	yu hou kan shui	235
+鱼花	yu hua	614
+羽化毛钩	yu hua mao gou	71
+渔获记录	yu huo ji lu	444
+预紧旋钮	yu jin xuan niu	1331
+鱼鳞若虫	yu lin ruo chong	45
+渔轮	yu lun	1394
+羽毛铅头钩	yu mao qian tou gou	11
+鱼鳍露水	yu qi lu shui	596
+鱼群密度	yu qun mi du	533
+鱼群移动	yu qun yi dong	534
+与水相伴	yu shui xiang ban	317
+鱼体翻滚	yu ti fan gun	519
+鱼体闪光	yu ti shan guang	598
+鱼体支撑	yu ti zhi cheng	842
+鱼尾拍水	yu wei pai shui	595
+鱼线	yu xian	1130
+余线长度	yu xian chang du	1094
+鱼线鸣响	yu xian ming xiang	338
+鱼影	yu ying	597
+原地抖动	yuan di dou dong	874
+元径	yuan jing	1442
+远离喧嚣	yuan li xuan xiao	314
+圆球铅	yuan qiu qian	1061
+圆舌小胖	yuan she xiao pang	1250
+原水体放归	yuan shui ti fang gui	408
+远投	yuan tou	179
+远投水滴轮	yuan tou shui di lun	1387
+越钓越懂	yue diao yue dong	295
+月光	yue guang	641
+月鳢	yue li	1564
+月下抛竿	yue xia pao gan	239
+月相	yue xiang	644
+匀速收线	yun su shou xian	924
+允许垂钓水域	yun xu chui diao shui yu	438
+藻华	zao hua	683
+蚱蜢毛钩	zha meng mao gou	65
+炸水	zha shui	615
+炸线	zha xian	1311
+摘钩	zhai gou	845
+摘钩钳	zhai gou qian	991
+障碍穿越	zhang ai chuan yue	880
+障碍区	zhang ai qu	739
+涨潮	zhang chao	637
+涨水	zhang shui	752
+涨水期	zhang shui qi	743
+章鱼	zhang yu	1508
+找口	zhao kou	456
+真鲷	zhen diao	1539
+振动饵	zhen dong er	1281
+震撼	zhen han	354
+针尾虫	zhen wei chong	13
+针尾软鱼	zhen wei ruan yu	1236
+阵雨	zhen yu	657
+正口	zheng kou	529
+正手抛	zheng shou pao	950
+直柄竿	zhi bing gan	1506
+直柄钩	zhi bing gou	1087
+支流	zhi liu	757
+直通钓组	zhi tong diao zu	952
+直尾虫	zhi wei chong	1230
+雉尾若虫	zhi wei ruo chong	36
+直线强度	zhi xian qiang du	1110
+治愈	zhi yu	336
+治愈感	zhi yu gan	335
+之字泳姿	zhi zi yong zi	1142
+钟摆抛	zhong bai pao	944
+中层截口	zhong ceng jie kou	575
+中层搜索	zhong ceng sou suo	895
+中层悬停钓法	zhong ceng xuan ting diao fa	821
+中等功率	zhong deng gong lv	1427
+中调	zhong diao	1432
+重功率	zhong gong lv	1425
+重击感	zhong ji gan	340
+重口	zhong kou	589
+中快调	zhong kuai tiao	1433
+中轻功率	zhong qing gong lv	1428
+中速比	zhong su bi	1327
+中通助投器	zhong tong zhu tou qi	6
+重心后移	zhong xin hou yi	106
+重心靠后	zhong xin kao hou	197
+重心调校	zhong xin tiao jiao	867
+重心位置	zhong xin wei zhi	1413
+重心稳定	zhong xin wen ding	107
+中心重心铁板	zhong xin zhong xin tie ban	1202
+重心转移	zhong xin zhuan yi	1181
+中鱼	zhong yu	531
+中重功率	zhong zhong gong lv	1426
+周末路亚	zhou mo lu ya	226
+昼夜温差	zhou ye wen cha	651
+逐层搜索	zhu ceng sou suo	897
+主齿轮	zhu chi lun	1361
+助钩	zhu gou	1083
+助钩线	zhu gou xian	1025
+珠光色	zhu guang se	1155
+竹荚鱼	zhu jia yu	1524
+主流	zhu liu	758
+助投钓组	zhu tou diao zu	951
+助投飞蝇钓组	zhu tou fei ying diao zu	4
+助投器	zhu tou qi	968
+珠头若虫	zhu tou ruo chong	57
+主线	zhu xian	1129
+注意身后	zhu yi shen hou	390
+主轴	zhu zhou	1359
+转场	zhuan chang	463
+转动轻盈	zhuan dong qing ying	155
+转流	zhuan liu	632
+专注	zhuan zhu	306
+转子	zhuan zi	1362
+装备初体验	zhuang bei chu ti yan	211
+撞饵	zhuang er	603
+装竿	zhuang gan	1410
+桩群	zhuang qun	727
+撞障反弹	zhuang zhang fan tan	875
+锥度	zhui du	1444
+追饵	zhui er	608
+追口	zhui kou	458
+追逐性	zhui zhu xing	543
+浊度	zhuo du	688
+啄饵	zhuo er	605
+子弹铅	zi dan qian	1066
+子陵吻虾虎鱼	zi ling wen xia hu yu	1576
+自然保护区	zi ran bao hu qu	433
+自然课堂	zi ran ke tang	202
+自然色	zi ran se	1166
+子线	zi xian	1127
+自由钓组	zi you diao zu	959
+自在	zi zai	324
+自重	zi zhong	1419
+宗克	zong ke	25
+走狗泳姿	zou gou yong zi	1143
+走水	zou shui	744
+祖格虫	zu ge chong	28
+足球铅头	zu qiu qian tou	1052
+钻草	zuan cao	525
+钻障碍	zuan zhang ai	524
+最小可钓规格	zui xiao ke diao gui ge	430
+鳟鱼场体验	zun yu chang ti yan	269
+鳟鱼竿	zun yu gan	1496
+鳟鱼亮片	zun yu liang pian	17
+尊重隐私	zun zhong yin si	374
+作钓记	zuo diao ji	445
+做工顺滑	zuo gong shun hua	157
+左手轮	zuo shou lun	1381

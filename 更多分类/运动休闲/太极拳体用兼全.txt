@@ -1,0 +1,90 @@
+# 词库名称: 太极拳体用兼全
+# 词库分类: 健身
+# 词库描述: 太极拳体用全书
+# 词条样例: 平行分开、肘尖略垂、彼之部位亦自不稳矣、左手在后、转至右手心向下
+# 解析词数: 83
+# 解析异常: 0
+
+绷法	beng fa	45
+彼之部位亦自不稳矣	bi zhi bu wei yi zi bu wen yi	30
+不可露呆板平直之像	bu ke lu dai ban ping zhi zhi xiang	32
+不可前俯后仰	bu ke qian fu hou yang	77
+不可牵强	bu ke qian qiang	66
+侧贴彼肘节上	ce tie bi zhou jie shang	11
+侧仰左腕	ce yang zuo wan	10
+沉肩垂肘	chen jian chui zhou	76
+此时敌如进攻	ci shi di ru jin gong	4
+此为太极拳预备动作之姿势	ci wei tai ji quan yu bei dong zuo zhi zi shi	56
+第二节	di er jie	55
+第三节	di san jie	29
+第一节	di yi jie	83
+故总名之曰	gu zong ming zhi yue	49
+含胸拔背	han xiong ba bei	78
+后脚伸直	hou jiao shen zhi	39
+即推手所谓黏连贴随	ji tui shou suo wei nian lian tie sui	52
+即以我之腕贴在彼之肘腕中间	ji yi wo zhi wan tie zai bi zhi zhou wan zhong jian	34
+俱根本于此	ju gen ben yu ci	59
+距离与肩相齐	ju li yu jian xiang qi	70
+揽雀尾	lan que wei	48
+揽雀尾绷法	lan que wei beng fa	54
+揽雀尾捋法	lan que wei luo fa	28
+揽雀尾为太极拳体用兼全之总手	lan que wei wei tai ji quan ti yong jian quan zhi zong shou	53
+立定时	li ding shi	82
+两手指尖向前	liang shou zhi jian xiang qian	75
+两足直踏	liang zu zhi ta	72
+平行分开	ping xing fen kai	71
+气沉丹田	qi chen dan tian	68
+其法有四	qi fa you si	47
+屈膝踏实	qu xi ta shi	24
+屈膝坐实	qu xi zuo shi	40
+全身坐在左腿	quan shen zuo zai zuo tui	7
+人皆于此势易为忽略	ren jie yu ci shi yi wei hu lue	61
+设敌人对面用左手击我胸部	she di ren dui mian yong zuo shou ji wo xiong bu	43
+设敌人用左手击我侧肋部	she di ren yong zuo shou ji wo ce lei bu	26
+身亦随之倾斜矣	shen yi sui zhi qing xie yi	1
+身亦同时向右面转	shen yi tong shi xiang you mian zhuan	22
+守我之静	shou wo zhi jing	65
+手心侧向里裹	shou xin ce xiang li guo	17
+手心侧向内	shou xin ce xiang nei	15
+手心向内	shou xin xiang nei	36
+殊不知练法用法	shu bu zhi lian fa yong fa	60
+松腰胯	song yao kua	73
+速将我右肘腕间	su jiang wo you zhou wan jian	12
+随起左足往前踏出一步	sui qi zuo zu wang qian ta chu yi bu	41
+遂为左实右虚	sui wei zuo shi you xu	38
+遂以雀尾比喻手臂	sui yi que wei bi yu shou bi	50
+太极拳起势	tai ji quan qi shi	57
+体用兼全	ti yong jian quan	62
+同时将左手提起至胸前	tong shi jiang zuo shou ti qi zhi xiong qian	37
+头宜正直	tou yi zheng zhi	81
+往复不离不断	wang fu bu li bu duan	51
+望学者首当于此注意为	wang xue zhe shou dang yu ci zhu yi wei	58
+往右前出动	wang you qian chu dong	19
+我即将右足向右前正面踏出	wo ji jiang you zu xiang you qian zheng mian ta chu	25
+我即闪向胸前	wo ji shan xiang xiong qian	3
+我将右足即向右侧分开坐实	wo jiang you zu ji xiang you ce fen kai zuo shi	42
+向左外侧	xiang zuo wai ce	8
+眼随往平看	yan sui wang ping kan	21
+眼向前平视	yan xiang qian ping shi	79
+以待人之动	yi dai ren zhi dong	64
+意含顶劲	yi han ding jing	80
+一任自然	yi ren zi ran	67
+以腕背粘彼之腕背臂上	yi wan bei zhan bi zhi wan bei bi shang	9
+用横劲向前往上绷去	yong heng jing xiang qian wang shang beng qu	33
+右侧捋来则彼之根力拔起	you ce luo lai ze bi zhi gen li ba qi	2
+右脚虚	you jiao xu	5
+由起势	you qi shi	44
+由前势	you qian shi	27
+右手同时圆转	you shou tong shi yuan zhuan	20
+右手在前	you shou zai qian	18
+尤要精神内固	you yao jing shen nei gu	69
+曰绷捋挤按	yue beng luo ji an	46
+则彼之力即为我移动	ze bi zhi li ji wei wo yi dong	31
+则内外合一	ze nei wai he yi	63
+掌心向下	zhang xin xiang xia	74
+肘尖略垂	zhou jian lue chui	35
+转至右手心向下	zhuan zhi you shou xin xiang xia	14
+左脚变虚	zuo jiao bian xu	23
+左脚实	zuo jiao shi	6
+左手心向上时	zuo shou xin xiang shang shi	13
+左手在后	zuo shou zai hou	16

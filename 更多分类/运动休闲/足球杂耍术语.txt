@@ -1,0 +1,76 @@
+# 词库名称: 足球杂耍术语
+# 词库分类: 足球
+# 词库描述: 喜欢足球的朋友，不能少了这些词语呀。 南方有嘉木喜欢足球。
+# 词条样例: 排名、罚下场、停球、预约冲顶、合理冲撞
+# 解析词数: 69
+# 解析异常: 0
+
+八分之一决赛	ba fen zhi yi jue sai	69
+半决赛	ban jue sai	62
+比赛规则	bi sai gui ze	41
+比赛日程	bi sai ri cheng	53
+比赛条例	bi sai tiao li	67
+边界传	bian jie chuan	30
+补位	bu wei	12
+抽签	chou qian	59
+传球	chuan qiu	48
+倒勾球	dao gou qiu	56
+倒三角	dao san jiao	8
+倒踢紫金冠	dao ti zi jin guan	26
+点球	dian qiu	45
+顶球	ding qiu	43
+定位球	ding wei qiu	49
+短传	duan chuan	31
+对不公平裁判的抗议	dui bu gong ping cai pan de kang yi	40
+罚下场	fa xia chang	50
+反越位	fan yue wei	5
+飞铲	fei chan	15
+分组	fen zu	42
+风格	feng ge	64
+鼓掌	gu zhang	33
+关门	guan men	14
+观众的喊声	guan zhong de han sheng	34
+合理冲撞	he li chong zhuang	9
+合理挤位	he li ji wei	10
+黑哨	hei shao	1
+横传	heng chuan	32
+滑铲	hua chan	16
+记分牌	ji fen pai	35
+降级	jiang ji	46
+紧盯	jin ding	29
+禁赛命令	jin sai ming ling	55
+卡位	ka wei	13
+开幕式	kai mu shi	63
+联赛	lian sai	44
+落叶球	luo ye qiu	19
+马赛回旋	ma sai hui xuan	24
+梅开二度	mei kai er du	28
+牛尾巴	niu wei ba	21
+排名	pai ming	54
+球场骚乱	qiu chang sao luan	36
+球票卖完	qiu piao mai wan	39
+取消比赛资格	qu xiao bi sai zi ge	66
+上半场	shang ban chang	38
+伤停补时	shang ting bu shi	2
+勺子	shao zi	20
+身后	shen hou	7
+双鬼拍门	shuang gui pai men	27
+双脚交叉传球	shuang jiao jiao cha chuan qiu	23
+双脚交叉射门	shuang jiao jiao cha she men	22
+死球状态	si qiu zhuang tai	3
+淘汰赛	tao tai sai	58
+踢出界	ti chu jie	51
+停球	ting qiu	47
+突破	tu po	57
+下半场	xia ban chang	37
+协防	xie fang	11
+蝎子摆尾	xie zi bai wei	25
+循环赛	xun huan sai	61
+药检	yao jian	60
+一边倒的比赛	yi bian dao de bi sai	68
+有利无利原则	you li wu li yuan ze	4
+鱼跃	yu yue	18
+预约冲顶	yu yue chong ding	17
+越位	yue wei	6
+运动员的道德	yun dong yuan de dao de	65
+中场休息	zhong chang xiu xi	52

@@ -1,0 +1,62 @@
+# 词库名称: 严新气功
+# 词库分类: 健身
+# 词库描述: 严新气功的专用词库
+# 词条样例: 大道行世、立式、生命科技、站桩
+# 解析词数: 55
+# 解析异常: 0
+
+安静	an jing	31
+八十字	ba shi zi	10
+大道行世	da dao hang shi	48
+大德	da de	16
+德心	de xin	35
+德行	de xing	34
+德性	de xing	33
+定静	ding jing	28
+法基凝化还理练精气神	fa ji ning hua hai li lian jing qi shen	4
+佛无大小	fo wu da xiao	19
+功理功法	gong li gong fa	46
+广才儒释道恭寻师门捷	guang cai ru shi dao gong xun shi men jie	7
+祸兮福兮福兮祸兮	huo xi fu xi fu xi huo xi	22
+九步功	jiu bu gong	39
+九心轮内功	jiu xin lun nei gong	38
+开合常学实迷度奇能真	kai he chang xue shi mi du qi neng zhen	1
+开智功	kai zhi gong	41
+空静	kong jing	26
+立式	li shi	44
+炼功	lian gong	12
+练功	lian gong	11
+练功八十字	lian gong ba shi zi	9
+灵静	ling jing	23
+明静	ming jing	24
+难易不是身意在无有别	nan yi bu shi shen yi zai wu you bie	6
+宁静	ning jing	29
+平常心是道	ping chang xin shi dao	21
+平静	ping jing	30
+上德	shang de	15
+生命科技	sheng ming ke ji	53
+视力保健功	shi li bao jian gong	40
+数术定根通极空玄妙心	shu shu ding gen tong ji kong xuan miao xin	2
+特异功能	te yi gong neng	51
+天下为公	tian xia wei gong	47
+调行聚控变阴阳先后乘	tiao xing ju kong bian yin yang xian hou cheng	3
+童子长寿九步功	tong zi chang shou jiu bu gong	36
+童子功	tong zi gong	37
+卧式	wo shi	42
+下德	xia de	13
+小德	xiao de	14
+心若止水	xin ruo zhi shui	32
+性命利乐正生死爱语舍	xing ming li le zheng sheng si ai yu she	5
+虚静	xu jing	27
+严新	yan xin	55
+严新气功	yan xin qi gong	54
+严新生命科技	yan xin sheng ming ke ji	52
+以德为本	yi de wei ben	50
+以众为亲	yi zhong wei qin	17
+以众为师	yi zhong wei shi	18
+站桩	zhan zhuang	45
+真静	zhen jing	25
+志趣苦益业前握毅悟德	zhi qu ku yi ye qian wo yi wu de	8
+重德为本	zhong de wei ben	49
+众生皆有佛性	zhong sheng jie you fo xing	20
+坐式	zuo shi	43

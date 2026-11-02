@@ -1,0 +1,64 @@
+# 词库名称: 竞技体操
+# 词库分类: 健身
+# 词库描述: 竞技体操的项目.体操比赛中的基本动作 中国体操运动员等....
+# 词条样例: 高低杠、平衡木、何可欣、邓琳琳、李珊珊
+# 解析词数: 57
+# 解析异常: 0
+
+鞍马	an ma	17
+摆动动作	bai dong dong zuo	5
+毕文静	bi wen jing	41
+陈翠婷	chen cui ting	38
+陈一冰	chen yi bing	28
+程菲	cheng fei	50
+单杠	dan gang	13
+邓琳琳	deng lin lin	49
+吊环	diao huan	16
+高低杠	gao di gang	54
+个人体操全能	ge ren ti cao quan neng	2
+滚翻	gun fan	6
+何可欣	he ke xin	51
+黄旭	huang xu	30
+江钰源	jiang yu yuan	52
+竞技体操	jing ji ti cao	57
+静止动作	jing zhi dong zuo	3
+李莉	li li	43
+李宁	li ning	34
+李珊珊	li shan shan	48
+李小鹏	li xiao peng	31
+李小双	li xiao shuang	33
+李娅	li ya	40
+李月久	li yue jiu	25
+刘璇	liu xuan	46
+楼云	lou yun	23
+陆莉	lu li	37
+卢裕富	lu yu fu	24
+罗丽	luo li	42
+马燕红	ma yan hong	44
+平衡木	ping heng mu	53
+手倒立	shou dao li	10
+手翻	shou fan	9
+双杠	shuang gang	14
+水平支撑	shui ping zhi cheng	11
+腾越	teng yue	4
+体操男团	ti cao nan tuan	35
+体操女团	ti cao nv tuan	55
+体操团体	ti cao tuan ti	1
+跳马	tiao ma	15
+童非	tong fei	26
+王崇升	wang chong sheng	22
+王惠莹	wang hui ying	45
+吴国年	wu guo nian	21
+肖钦	xiao qin	29
+肖瑞智	xiao rui zhi	19
+悬垂	xuan chui	8
+旋翻	xuan fan	7
+杨波	yang bo	39
+杨威	yang wei	32
+杨伊琳	yang yi lin	47
+支撑	zhi cheng	12
+中国男团	zhong guo nan tuan	36
+中国女团	zhong guo nv tuan	56
+自由体操	zi you ti cao	18
+邹凯	zou kai	27
+邹利敏	zou li min	20

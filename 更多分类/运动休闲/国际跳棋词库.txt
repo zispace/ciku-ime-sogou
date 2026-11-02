@@ -1,0 +1,131 @@
+# 词库名称: 国际跳棋词库
+# 词库分类: 休闲牌类
+# 词库描述: 国际跳棋，一种古老的棋类游戏。远在古埃及法老时期就已存在，现代国际跳棋是在12世纪定型的。 国际跳棋是由各国的民族跳棋演变而来。其历史源远流长。据史学家研究，跳棋起源于古埃及、古罗马、古希腊等一些国家和地区。在法国卢浮宫博物馆里至今珍藏着狮子和羚羊下跳棋的壁画。但是由于学术的不同看法，考古学家们还无法准确地推断出古跳棋的起源地和传播途径。
+# 词条样例: 计算能力、残局、开局、棋子、中局
+# 解析词数: 124
+# 解析异常: 0
+
+阿维德构思	a wei de gou si	10
+白兵	bai bing	51
+白方	bai fang	55
+白格	bai ge	60
+百格	bai ge	59
+白棋	bai qi	53
+白胜	bai sheng	48
+白先	bai xian	46
+白先胜	bai xian sheng	45
+半开放局面	ban kai fang ju mian	3
+必吃	bi chi	66
+必吃规则	bi chi gui ze	64
+边兵	bian bing	31
+变王	bian wang	103
+边线	bian xian	36
+别特思打击	bie te si da ji	9
+不允许升变规则	bu yun xu sheng bian gui ze	62
+残局	can ju	116
+策略	ce lue	106
+侧翼	ce yi	25
+长翼	chang yi	29
+吃兵	chi bing	93
+吃王	chi wang	98
+吃子	chi zi	102
+大道	da dao	41
+打击	da ji	112
+搭桥打击	da qiao da ji	23
+底线	di xian	38
+钉子局面	ding zi ju mian	2
+短翼	duan yi	28
+兑兵	dui bing	92
+对方	dui fang	58
+兑王	dui wang	97
+兑子	dui zi	101
+多兵	duo bing	83
+多两兵	duo liang bing	81
+多两兵的王	duo liang bing de wang	73
+多两王	duo liang wang	76
+多三兵	duo san bing	80
+多三王	duo san wang	75
+多王	duo wang	78
+多一兵	duo yi bing	82
+多一兵的王	duo yi bing de wang	74
+多一王	duo yi wang	77
+多子	duo zi	85
+法布尔构思	fa bu er gou si	7
+反射打击	fan she da ji	21
+菲利普打击	fei li pu da ji	24
+格子	ge zi	121
+构思	gou si	111
+古典局面	gu dian ju mian	1
+国际跳棋	guo ji tiao qi	124
+国王打击	guo wang da ji	22
+黑兵	hei bing	50
+黑方	hei fang	54
+黑格	hei ge	61
+黑棋	hei qi	52
+黑胜	hei sheng	49
+黑先	hei xian	47
+黑先胜	hei xian sheng	44
+己方	ji fang	57
+计划	ji hua	107
+技术	ji shu	110
+计算	ji suan	109
+计算能力	ji suan neng li	108
+开放局面	kai fang ju mian	4
+开局	kai ju	118
+拉法尔打击	la fa er da ji	15
+莱亨巴赫构思	lai heng ba he gou si	8
+两兵的王	liang bing de wang	68
+轮到白方走棋	lun dao bai fang zou qi	42
+轮到黑方走棋	lun dao hei fang zou qi	43
+落后兵	luo hou bing	34
+米善斯基构思	mi shan si ji gou si	6
+磨盘打击	mo pan da ji	12
+拿破仑打击	na po lun da ji	19
+叛变的兵	pan bian de bing	86
+叛兵	pan bing	87
+弃兵	qi bing	91
+棋盘	qi pan	122
+弃王	qi wang	94
+弃子	qi zi	100
+棋子	qi zi	123
+前哨兵	qian shao bing	32
+瑞士打击	rui shi da ji	5
+三兵的王	san bing de wang	67
+三联道	san lian dao	39
+少兵	shao bing	79
+少两兵的王	shao liang bing de wang	71
+少三兵的王	shao san bing de wang	70
+少一兵的王	shao yi bing de wang	72
+少子	shao zi	84
+升变格	sheng bian ge	37
+升王	sheng wang	104
+施普林盖尔构思	shi pu lin gai er gou si	11
+双重道	shuang chong dao	40
+双方	shuang fang	56
+太极式打击	tai ji shi da ji	17
+梯子打击	ti zi da ji	13
+土耳其打击	tu er qi da ji	14
+弯月打击	wan yue da ji	18
+王棋	wang qi	119
+围攻	wei gong	105
+位置	wei zhi	120
+悬兵	xuan bing	33
+选多	xuan duo	65
+选多规则	xuan duo gui ze	63
+一兵的王	yi bing de wang	69
+有吃必吃	you chi bi chi	89
+有多吃多	you duo chi duo	88
+右翼	you yi	26
+炸弹打击	zha dan da ji	20
+战略	zhan lue	115
+战术	zhan shu	114
+战术组合	zhan shu zu he	113
+直角打击	zhi jiao da ji	16
+中局	zhong ju	117
+中心	zhong xin	30
+中心兵	zhong xin bing	35
+抓王	zhua wang	95
+捉兵	zhuo bing	90
+捉王	zhuo wang	96
+捉子	zhuo zi	99
+左翼	zuo yi	27

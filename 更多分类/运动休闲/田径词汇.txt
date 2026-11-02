@@ -1,0 +1,63 @@
+# 词库名称: 田径词汇
+# 词库分类: 田径
+# 词库描述: 包含田赛和径赛项目单词 ‖游魂落寞‖
+# 词条样例: 标枪、助跑、旋转、铅球
+# 解析词数: 56
+# 解析异常: 0
+
+背跃式跳高	bei yue shi tiao gao	43
+标枪	biao qiang	47
+裁判	cai pan	16
+裁判长	cai pan zhang	15
+长跑	chang pao	28
+长跑运动员	chang pao yun dong yuan	7
+撑杆跳	cheng gan tiao	1
+撑杆跳高	cheng gan tiao gao	50
+冲刺	chong ci	19
+短跑	duan pao	29
+蹲踞式起跑	dun ju shi qi pao	21
+发令员	fa ling yuan	14
+攻栏	gong lan	17
+过杆	guo gan	40
+黄金联赛	huang jin lian sai	34
+交接棒	jiao jie bang	18
+接力赛跑	jie li sai pao	26
+径赛	jing sai	32
+径赛项目	jing sai xiang mu	31
+竞走项目	jing zou xiang mu	23
+跨栏	kua lan	25
+跨栏运动员	kua lan yun dong yuan	22
+链球	lian qiu	46
+领跑者	ling pao zhe	20
+马拉松	ma la song	27
+米栏	mi lan	6
+跑	pao	9
+起跳	qi tiao	41
+七项全能	qi xiang quan neng	44
+铅球	qian qiu	49
+抢跑	qiang pao	12
+赛跑项目	sai pao xiang mu	30
+三级跳	san ji tiao	2
+三级跳远	san ji tiao yuan	52
+室内田径场	shi nei tian jing chang	36
+十项全能	shi xiang quan neng	45
+田径	tian jing	10
+田径场	tian jing chang	37
+田径运动	tian jing yun dong	56
+田径运动员	tian jing yun dong yuan	33
+田赛赛场	tian sai sai chang	35
+田赛项目	tian sai xiang mu	55
+跳高	tiao gao	51
+跳远	tiao yuan	53
+跳跃	tiao yue	4
+跳跃项目	tiao yue xiang mu	54
+跳跃运动	tiao yue yun dong	3
+铁饼	tie bing	48
+投掷	tou zhi	39
+旋转	xuan zhuan	38
+预赛	yu sai	13
+越野跑	yue ye pao	5
+障碍赛跑	zhang ai sai pao	24
+中长跑	zhong chang pao	8
+助跑	zhu pao	42
+最后一圈	zui hou yi quan	11

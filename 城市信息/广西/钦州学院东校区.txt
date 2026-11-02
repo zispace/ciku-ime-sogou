@@ -1,0 +1,12 @@
+# 词库名称: 钦州学院东校区
+# 词库分类: 单位机构名
+# 词库描述: 钦州学院的东校区，位于钦州市育才路9号，邮编：535000。
+# 词条样例: 钦州学院东校区、钦州学院、育才路号、钦州学院分校、钦州广播大学
+# 解析词数: 5
+# 解析异常: 0
+
+钦州广播大学	qin zhou guang bo da xue	1
+钦州学院	qin zhou xue yuan	4
+钦州学院东校区	qin zhou xue yuan dong xiao qu	5
+钦州学院分校	qin zhou xue yuan fen xiao	2
+育才路号	yu cai lu hao	3

@@ -1,0 +1,49 @@
+# 词库名称: 东盟名单
+# 词库分类: 其他
+# 词库描述: 1班
+# 词条样例: 李冰蕾、包开毅、闫子雨、毛思秦、黄昭瑾、郑尊国
+# 解析词数: 42
+# 解析异常: 0
+
+包开毅	bao kai yi	39
+曹家维	cao jia wei	1
+陈柳霏	chen liu fei	32
+陈思彤	chen si tong	18
+陈思阳	chen si yang	6
+陈子欣	chen zi xin	11
+邓文豪	deng wen hao	37
+方梁松	fang liang song	36
+冯柯杰	feng ke jie	22
+傅玥涵	fu yue han	12
+黄德港	huang de gang	38
+黄何涵	huang he han	28
+黄金城	huang jin cheng	40
+黄科越	huang ke yue	5
+黄永豪	huang yong hao	9
+黄昭瑾	huang zhao jin	26
+黄中琳	huang zhong lin	25
+黄宗锐	huang zong rui	17
+蓝悦嘉	lan yue jia	13
+雷恩	lei en	35
+李冰蕾	li bing lei	42
+李思越	li si yue	33
+李心悦	li xin yue	23
+梁轩瑜	liang xuan yu	20
+刘畅	liu chang	34
+刘晋华	liu jin hua	4
+刘羽涵	liu yu han	27
+龙美丞	long mei cheng	8
+罗雨婷	luo yu ting	16
+毛思秦	mao si qin	30
+梅振永	mei zhen yong	2
+欧储霖	ou chu lin	3
+漆蓝欣	qi lan xin	14
+覃子倩	qin zi qian	19
+严栋铭	yan dong ming	41
+闫子雨	yan zi yu	31
+杨璐宁	yang lu ning	10
+杨子淇	yang zi qi	7
+张敖菡	zhang ao han	21
+赵磊	zhao lei	29
+郑尊国	zheng zun guo	24
+周凌菲	zhou ling fei	15

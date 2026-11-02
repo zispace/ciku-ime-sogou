@@ -1,0 +1,13 @@
+# 词库名称: 锑都科技
+# 词库分类: 单位机构名
+# 词库描述: 锑都相关词条
+# 词条样例: 锑都、湖南锑都网络科技、锑都软件、锑都网络科技、锑都网络
+# 解析词数: 6
+# 解析异常: 0
+
+湖南锑都网络科技	hu nan ti dou wang luo ke ji	1
+锑都	ti dou	6
+锑都科技	ti dou ke ji	5
+锑都软件	ti dou ruan jian	4
+锑都网络	ti dou wang luo	3
+锑都网络科技	ti dou wang luo ke ji	2

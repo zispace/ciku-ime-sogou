@@ -1,0 +1,14 @@
+# 词库名称: 南华大学
+# 词库分类: 单位机构名
+# 词库描述: 湖南省衡阳市常胜西路28号
+# 词条样例: 南华人、洪辰公寓、堕落街、卧虎山、核六所
+# 解析词数: 7
+# 解析异常: 0
+
+堕落街	duo luo jie	6
+核六所	he liu suo	4
+弘辰公寓	hong chen gong yu	3
+南华人	nan hua ren	7
+设艺	she yi	1
+卧虎山	wo hu shan	5
+致远园	zhi yuan yuan	2

@@ -1,0 +1,34 @@
+# 词库名称: 新密话
+# 词库分类: 其他
+# 词库描述: 河南省新密市的方言词汇
+# 词条样例: 青屏山、超化寺、西于沟村、雪花山、莫空间
+# 解析词数: 27
+# 解析异常: 0
+
+长乐路	chang le lu	9
+超化寺	chao hua si	21
+大隗镇	da wei zhen	19
+东于沟村	dong yu gou cun	24
+郭岗村	guo gang cun	27
+聚鲜阁烩面	ju xian ge hui mian	26
+开阳路	kai yang lu	3
+李堂村	li tang cun	23
+龙潭路	long tan lu	4
+密州大道	mi zhou da dao	2
+莫空间	mo kong jian	16
+平安路	ping an lu	8
+溱水路	qin shui lu	7
+溱洧水城	qin wei shui cheng	14
+青屏山	qing ping shan	22
+嵩山大道	song shan da dao	6
+西于沟村	xi yu gou cun	20
+想哕	xiang hui	25
+新华路	xin hua lu	5
+新密同城会	xin mi tong cheng hui	17
+新密西西比	xin mi xi xi bi	15
+新密县衙	xin mi xian ya	13
+兴阳线	xing yang xian	12
+雪花山	xue hua shan	18
+永开线	yong kai xian	11
+郑登快速路	zheng deng kuai su lu	10
+中强光年城市广场	zhong qiang guang nian cheng shi guang chang	1

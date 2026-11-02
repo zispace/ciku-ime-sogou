@@ -1,0 +1,16 @@
+# 词库名称: 沙琅
+# 词库分类: 行政区划地名
+# 词库描述: 沙琅，即沙琅镇的简称。为广东省茂名市电白区下辖镇名，广东省中心镇，全国重点镇。长期以来，沙琅一词未被收录，输入“沙琅”时经常会被人误用为同音的“沙朗”。
+# 词条样例: 沙琅圩、沙琅交通、沙琅规划、沙琅花园、沙琅区
+# 解析词数: 9
+# 解析异常: 0
+
+沙琅	sha lang	9
+沙琅规划	sha lang gui hua	4
+沙琅花园	sha lang hua yuan	1
+沙琅交通	sha lang jiao tong	3
+沙琅区	sha lang qu	7
+沙琅新城	sha lang xin cheng	5
+沙琅圩	sha lang xu	6
+沙琅镇	sha lang zhen	8
+沙琅中队	sha lang zhong dui	2

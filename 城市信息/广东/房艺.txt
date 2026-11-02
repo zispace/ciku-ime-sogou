@@ -1,0 +1,12 @@
+# 词库名称: 房艺
+# 词库分类: 单位机构名
+# 词库描述: 房艺
+# 词条样例: 房艺、房艺相店、相店、房学和、房仕诚
+# 解析词数: 5
+# 解析异常: 0
+
+房仕诚	fang shi cheng	1
+房学和	fang xue he	2
+房艺	fang yi	5
+房艺相店	fang yi xiang dian	4
+相店	xiang dian	3

@@ -1,0 +1,14 @@
+# 词库名称: 广州纯镜影视文化传媒有限公司
+# 词库分类: 单位机构名
+# 词库描述: 纯镜文化是一家致力于打造精品影视产品，新媒体的文化公司
+# 词条样例: 纯镜影视文化、纯镜文化、纯镜影视、纯镜影视传媒、纯镜传媒
+# 解析词数: 7
+# 解析异常: 0
+
+纯镜	chun jing	7
+纯镜传媒	chun jing chuan mei	4
+纯镜文化	chun jing wen hua	5
+纯镜文化传媒	chun jing wen hua chuan mei	2
+纯镜影视	chun jing ying shi	6
+纯镜影视传媒	chun jing ying shi chuan mei	1
+纯镜影视文化	chun jing ying shi wen hua	3

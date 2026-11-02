@@ -1,0 +1,193 @@
+# 词库名称: 郑州市地铁站名
+# 词库分类: 道路交通地名
+# 词库描述: 郑州地铁线路完整站点列表（截至2025年12月）
+# 词条样例: 碧沙岗站、人民路站、黄河路站、会展中心站、黄河南路站、龙子湖站
+# 解析词数: 186
+# 解析异常: 0
+
+奥体中心站	ao ti zhong xin zhan	64
+白庙站	bai miao zhan	45
+北二十里铺站	bei er shi li pu zhan	135
+北三环站	bei san huan zhan	159
+碧沙岗站	bi sha gang zhan	181
+博学路站	bo xue lu zhan	141
+常庄站	chang zhuang zhan	62
+城东南路	cheng dong nan lu	110
+城东南路站	cheng dong nan lu zhan	81
+春熙路站	chun xi lu zhan	27
+大石桥站市妇幼保健院	da shi qiao zhan shi fu you bao jian yuan	146
+东大街站	dong da jie zhan	156
+东风路站	dong feng lu zhan	158
+洞林湖站	dong lin hu zhan	65
+冬青街站	dong qing jie zhan	39
+东十里铺站	dong shi li pu zhan	143
+冬雪街站	dong xue jie zhan	26
+东赵站	dong zhao zhan	41
+二里岗站	er li gang zhan	154
+二七广场站	er qi guang chang zhan	177
+儿童医院	er tong yi yuan	94
+儿童医院站	er tong yi yuan zhan	70
+凤凰台站	feng huang tai zhan	144
+丰庆路站	feng qing lu zhan	134
+冯庄	feng zhuang	112
+冯庄站	feng zhuang zhan	83
+福塔东	fu ta dong	102
+福塔东站	fu ta dong zhan	75
+港区北站	gang qu bei zhan	10
+港区会展站	gang qu hui zhan zhan	11
+港区南站	gang qu nan zhan	1
+古玩城站	gu wan cheng zhan	55
+关虎屯站	guan hu tun zhan	157
+果树所站	guo shu suo zhan	123
+海滩寺	hai tan si	117
+海滩寺站	hai tan si zhan	87
+航海东路站	hang hai dong lu zhan	139
+航海广场	hang hai guang chang	111
+航海广场站	hang hai guang chang zhan	82
+河南财经政法大学站	he nan cai jing zheng fa da xue zhan	48
+河南大学新区站	he nan da xue xin qu zhan	167
+河南工业大学站	he nan gong ye da xue zhan	186
+红莲街站	hong lian jie zhan	29
+后河芦站市第八人民医院	hou he lu zhan shi di ba ren min yi yuan	116
+华南城西站	hua nan cheng xi zhan	14
+华南城站	hua nan cheng zhan	13
+华夏大道站	hua xia da dao zhan	22
+花寨站	hua zhai zhan	152
+淮河路站	huai he lu zhan	54
+黄河国家博物馆站	huang he guo jia bo wu guan zhan	47
+黄河路站	huang he lu zhan	174
+黄河南路站	huang he nan lu zhan	171
+惠济区政府站市三院惠济院区	hui ji qu zheng fu zhan shi san yuan hui ji yuan qu	164
+惠济万达站	hui ji wan da zhan	136
+会展中心站	hui zhan zhong xin zhan	172
+贾河站	jia he zhan	166
+贾峪站	jia yu zhan	66
+金达街站	jin da jie zhan	165
+金岱站	jin dai zhan	122
+金融岛北站	jin rong dao bei zhan	132
+金融岛南站	jin rong dao nan zhan	131
+经北二路	jing bei er lu	104
+经北二路站	jing bei er lu zhan	77
+京广北路站	jing guang bei lu zhan	57
+京广南路	jing guang nan lu	113
+京广南路站	jing guang nan lu zhan	84
+京广中路站	jing guang zhong lu zhan	58
+经开第八大街	jing kai di ba da jie	103
+经开第八大街站	jing kai di ba da jie zhan	76
+经开第十七大街站	jing kai di shi qi da jie zhan	138
+经开中心广场	jing kai zhong xin guang chang	107
+经开中心广场站	jing kai zhong xin guang chang zhan	80
+九如路	jiu ru lu	97
+九如路站	jiu ru lu zhan	72
+康宁街	kang ning jie	106
+康宁街站	kang ning jie zhan	79
+科学大道站	ke xue da dao zhan	34
+兰寨站	lan zhai zhan	38
+郎庄站	lang zhuang zhan	120
+老鸦陈站	lao ya chen zhan	137
+莲湖站	lian hu zhan	19
+莲花街站	lian hua jie zhan	31
+柳林站	liu lin zhan	161
+刘庄站	liu zhuang zhan	162
+陇海东路站	long hai dong lu zhan	155
+陇海西路	long hai xi lu	92
+陇海西路站	long hai xi lu zhan	68
+龙湖北站	long hu bei zhan	130
+龙湖中环北站	long hu zhong huan bei zhan	129
+龙湖中环南站	long hu zhong huan nan zhan	128
+龙子湖高校园区站	long zi hu gao xiao yuan qu zhan	49
+龙子湖站	long zi hu zhan	169
+绿博园站	lv bo yuan zhan	25
+绿城广场站	lv cheng guang chang zhan	180
+毛庄站	mao zhuang zhan	163
+孟庄站	meng zhuang zhan	12
+南四环站	nan si huan zhan	150
+南五里堡	nan wu li bao	109
+南五里堡站	nan wu li bao zhan	153
+农业大学站	nong ye da xue zhan	44
+农业东路	nong ye dong lu	98
+农业东路站	nong ye dong lu zhan	127
+农业南路站	nong ye nan lu zhan	173
+圃田西站	pu tian xi zhan	140
+圃田站	pu tian zhan	23
+七里河	qi li he	108
+七里河站	qi li he zhan	124
+秦岭路站	qin ling lu zhan	183
+轻工业大学站	qing gong ye da xue zhan	43
+清明上河园站	qing ming shang he yuan zhan	60
+秋澄街站	qiu cheng jie zhan	28
+人民公园站	ren min gong yuan zhan	145
+人民路站	ren min lu zhan	176
+瑞达路站	rui da lu zhan	33
+沙口路	sha kou lu	118
+沙口路站	sha kou lu zhan	88
+沙门站	sha men zhan	160
+沙窝李站	sha wo li zhan	17
+商鼎路站	shang ding lu zhan	125
+省骨科医院	sheng gu ke yi yuan	105
+省骨科医院站	sheng gu ke yi yuan zhan	78
+省人民医院	sheng ren min yi yuan	115
+省人民医院站	sheng ren min yi yuan zhan	86
+省体育中心站	sheng ti yu zhong xin zhan	149
+十八里河站	shi ba li he zhan	18
+石楠路站	shi nan lu zhan	36
+市体育中心站	shi ti yu zhong xin zhan	170
+市委党校站	shi wei dang xiao zhan	51
+市中心医院	shi zhong xin yi yuan	114
+市中心医院站	shi zhong xin yi yuan zhan	85
+市中医院站	shi zhong yi yuan zhan	52
+双湖大道站	shuang hu da dao zhan	16
+嵩山路站	song shan lu zhan	53
+天健湖站	tian jian hu zhan	40
+铁炉站	tie lu zhan	30
+桐柏南路	tong bai nan lu	93
+桐柏南路站	tong bai nan lu zhan	69
+同乐站	tong le zhan	147
+通泰路站	tong tai lu zhan	142
+王砦站	wang zhai zhan	148
+文苑北路站	wen yuan bei lu zhan	168
+文苑南路站	wen yuan nan lu zhan	24
+梧桐街站	wu tong jie zhan	37
+五一公园	wu yi gong yuan	91
+五一公园站	wu yi gong yuan zhan	67
+五一公园站市中医院	wu yi gong yuan zhan shi zhong yi yuan	182
+西湖文化广场站	xi hu wen hua guang chang zhan	63
+西流湖	xi liu hu	90
+西流湖站	xi liu hu zhan	184
+西四环站	xi si huan zhan	32
+小乔站	xiao qiao zhan	15
+小营站	xiao ying zhan	61
+新港八路站	xin gang ba lu zhan	5
+新港九路站	xin gang jiu lu zhan	6
+新港六路站	xin gang liu lu zhan	4
+新港三路站	xin gang san lu zhan	2
+新港十一路站	xin gang shi yi lu zhan	7
+新港四路站	xin gang si lu zhan	3
+心怡路	xin yi lu	99
+心怡路站	xin yi lu zhan	73
+新郑机场站	xin zheng ji chang zhan	9
+须水站	xu shui zhan	20
+杨君刘站	yang jun liu zhan	59
+杨桥站	yang qiao zhan	21
+姚庄站	yao zhuang zhan	121
+医学院站	yi xue yuan zhan	179
+英才街站	ying cai jie zhan	42
+月季公园	yue ji gong yuan	119
+月季公园站	yue ji gong yuan zhan	89
+站马屯站	zhan ma tun zhan	151
+张家村站	zhang jia cun zhan	133
+郑大科技园站	zheng da ke ji yuan zhan	185
+郑州大学站	zheng zhou da xue zhan	35
+郑州东站	zheng zhou dong zhan	100
+郑州航空工业管理学院站	zheng zhou hang kong gong ye guan li xue yuan zhan	50
+郑州火车站	zheng zhou huo che zhan	178
+郑州火车站西广场	zheng zhou huo che zhan xi guang chang	56
+郑州人民医院站	zheng zhou ren min yi yuan zhan	46
+中央商务区	zhong yang shang wu qu	95
+中央商务区站	zhong yang shang wu qu zhan	126
+众意西路	zhong yi xi lu	96
+众意西路站	zhong yi xi lu zhan	71
+中原福塔	zhong yuan fu ta	101
+中原福塔站	zhong yuan fu ta zhan	74
+紫荆山站	zi jing shan zhan	175
+综合保税区站	zong he bao shui qu zhan	8

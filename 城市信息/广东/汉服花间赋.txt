@@ -1,0 +1,12 @@
+# 词库名称: 汉服花间赋
+# 词库分类: 单位机构名
+# 词库描述: 深圳花间赋汉文化传播
+# 词条样例: 汉服花间赋、花间赋汉服、花间赋、花间赋齐胸襦裙、淘宝花间赋
+# 解析词数: 5
+# 解析异常: 0
+
+汉服花间赋	han fu hua jian fu	5
+花间赋	hua jian fu	3
+花间赋汉服	hua jian fu han fu	4
+花间赋齐胸襦裙	hua jian fu qi xiong ru qun	2
+淘宝花间赋	tao bao hua jian fu	1

@@ -1,0 +1,15 @@
+# 词库名称: 云浮
+# 词库分类: 道路交通地名
+# 词库描述: 云浮市地方名称
+# 词条样例: 茆坡村、宋桂镇、郁南县、连滩镇、白石镇、都城镇
+# 解析词数: 8
+# 解析异常: 0
+
+白石镇	bai shi zhen	4
+都城镇	dou cheng zhen	3
+连滩镇	lian tan zhen	5
+罗定	luo ding	1
+茆坡村	mao po cun	8
+千官镇	qian guan zhen	2
+宋桂镇	song gui zhen	7
+郁南县	yu nan xian	6

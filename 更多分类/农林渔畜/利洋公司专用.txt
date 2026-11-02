@@ -1,0 +1,157 @@
+# 词库名称: 利洋公司专用
+# 词库分类: 渔业
+# 词库描述: 利洋内部常用词库
+# 词条样例: 碧水安、底加氧、福地安、三环净、肥水肽、优肽
+# 解析词数: 150
+# 解析异常: 0
+
+氨氮	an dan	103
+斑节虾	ban jie xia	93
+碧水安	bi shui an	150
+曹金建	cao jin jian	9
+草虾	cao xia	92
+曹泽	cao ze	18
+测试盒	ce shi he	120
+测水	ce shui	107
+肠利康	chang li kang	128
+陈超林	chen chao lin	55
+陈军德	chen jun de	43
+陈宽波	chen kuan bo	17
+陈晓龙	chen xiao long	44
+崔向龙	cui xiang long	36
+大鳌店	da ao dian	80
+打菌	da jun	98
+倒藻	dao zao	109
+敌百虫	di bai chong	101
+底加氧	di jia yang	143
+底居安	di ju an	147
+低聚糖	di ju tang	124
+店长	dian zhang	113
+董帅	dong shuai	8
+都斛店	dou hu dian	84
+杜运森	du yun sen	13
+返底	fan di	108
+肥水肽	fei shui tai	138
+福地安	fu di an	142
+改底	gai di	106
+肝胆康	gan dan kang	130
+干塘	gan tang	96
+高海鹏	gao hai peng	59
+高力氧	gao li yang	144
+公维良	gong wei liang	29
+顾铁磊	gu tie lei	5
+广海店	guang hai dian	85
+鬼虾	gui xia	91
+郭小力	guo xiao li	11
+海晏店	hai yan dian	82
+韩磊	han lei	50
+河蟹	he xie	75
+横山店	heng shan dian	78
+洪建平	hong jian ping	1
+胡军委	hu jun wei	4
+黄朋举	huang peng ju	10
+慧碘	hui dian	145
+活力钙	huo li gai	134
+霍录广	huo lu guang	31
+鸡粪	ji fen	89
+激活	ji huo	133
+继续教育学院	ji xu jiao yu xue yuan	114
+贾宝瑞	jia bao rui	65
+江松松	jiang song song	41
+解毒	jie du	99
+金攀宇	jin pan yu	24
+缙云	jin yun	95
+菌毒出血康	jun du chu xie kang	121
+康鹏飞	kang peng fei	20
+利多精	li duo jing	125
+李风超	li feng chao	72
+李洪海	li hong hai	22
+利菌多	li jun duo	136
+李帅阳	li shuai yang	69
+李志龙	li zhi long	32
+梁顺华	liang shun hua	61
+梁玉辉	liang yu hui	12
+林海洋	lin hai yang	53
+林祥喜	lin xiang xi	25
+刘守春	liu shou chun	47
+刘伟涛	liu wei tao	38
+六乡店	liu xiang dian	76
+刘艳明	liu yan ming	39
+刘洋	liu yang	34
+陆世昌	lu shi chang	26
+罗非鱼	luo fei yu	94
+吕青嵩	lv qing song	67
+麻港店	ma gang dian	77
+马家好	ma jia hao	119
+马老师	ma lao shi	118
+孟雅强	meng ya qiang	27
+南方医科大	nan fang yi ke da	115
+南美白	nan mei bai	105
+南美白对虾	nan mei bai dui xia	104
+宁总	ning zong	117
+跑塘	pao tang	110
+普康	pu kang	129
+钦州店	qin zhou dian	81
+清毒散	qing du san	131
+曲江	qu jiang	48
+三环肥	san huan fei	141
+三环净	san huan jing	140
+三环爽	san huan shuang	139
+尚大龙	shang da long	64
+邵立早	shao li zao	73
+生命素	sheng ming su	127
+生石灰	sheng shi hui	100
+实习生	shi xi sheng	111
+史振东	shi zhen dong	56
+四大家鱼	si da jia yu	90
+司坤	si kun	16
+速解安	su jie an	149
+苏金昌	su jin chang	23
+孙德福	sun de fu	54
+孙建恒	sun jian heng	3
+塘鲺	tang shi	86
+田茂华	tian mao hua	63
+通海口	tong hai kou	79
+王保兴	wang bao xing	33
+王成文	wang cheng wen	66
+王东胜	wang dong sheng	49
+王耀东	wang yao dong	46
+王永义	wang yong yi	58
+王运华	wang yun hua	30
+维肝乐	wei gan le	123
+魏晓宇	wei xiao yu	21
+汶村店	wen cun dian	83
+文占江	wen zhan jiang	19
+吴勇强	wu yong qiang	57
+谢二灵	xie er ling	62
+新威灭	xin wei mie	146
+徐超	xu chao	28
+许腾飞	xu teng fei	2
+亚硝酸	ya xiao suan	102
+氧速保	yang su bao	148
+杨学寿	yang xue shou	45
+尹炜博	yin wei bo	60
+营养快线	ying yang kuai xian	126
+诱食酵母	you shi jiao mu	135
+优肽	you tai	132
+藻安生	zao an sheng	137
+增氧	zeng yang	88
+增氧机	zeng yang ji	87
+张兵	zhang bing	7
+张辉民	zhang hui min	42
+张盼盼	zhang pan pan	70
+张庆阳	zhang qing yang	52
+张秋松	zhang qiu song	14
+张向磊	zhang xiang lei	40
+张小帅	zhang xiao shuai	6
+张亚丽	zhang ya li	68
+张子刚	zhang zi gang	15
+赵小培	zhao xiao pei	71
+正露康	zheng lu kang	122
+政委	zheng wei	116
+周长松	zhou chang song	35
+周立杰	zhou li jie	51
+朱琳	zhu lin	37
+抓虾	zhua xia	97
+专注水产致力于为客户创造价值	zhuan zhu shui chan zhi li yu wei ke hu chuang zao jia zhi	74
+总店长	zong dian chang	112

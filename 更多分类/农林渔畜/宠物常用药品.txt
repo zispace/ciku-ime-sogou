@@ -1,0 +1,769 @@
+# 词库名称: 宠物常用药品
+# 词库分类: 农业
+# 词库描述: 宠物常用药品
+# 词条样例: 彩超生殖、胶片打印、片拍摄、腹腔镜检查、口腔检查、腔内窥镜辅助
+# 解析词数: 762
+# 解析异常: 0
+
+艾艾贴	ai ai tie	477
+艾棒灸分钟	ai bang jiu fen zhong	476
+艾灸材料	ai jiu cai liao	502
+艾灸盒灸	ai jiu he jiu	503
+艾条炙分钟	ai tiao zhi fen zhong	478
+安乐术实施费	an le shu shi shi fei	547
+按摩拉伸	an mo la shen	481
+按摩针灸后按摩	an mo zhen jiu hou an mo	479
+拔倒睫毛双行睫	ba dao jie mao shuang xing jie	286
+拔罐	ba guan	507
+拔牙术恒齿臼齿	ba ya shu heng chi jiu chi	225
+拔牙术恒齿前臼齿	ba ya shu heng chi qian jiu chi	226
+拔牙术恒齿切齿	ba ya shu heng chi qie chi	228
+拔牙术恒齿犬齿	ba ya shu heng chi quan chi	227
+拔牙术臼齿异宠	ba ya shu jiu chi yi chong	221
+拔牙术前臼齿异宠	ba ya shu qian jiu chi yi chong	222
+拔牙术切齿异宠	ba ya shu qie chi yi chong	223
+拔牙术全口	ba ya shu quan kou	224
+拔牙术乳齿前臼齿	ba ya shu ru chi qian jiu chi	229
+拔牙术乳齿切齿	ba ya shu ru chi qie chi	230
+拔牙术乳齿犬齿	ba ya shu ru chi quan chi	231
+白内障超声乳化术	bai nei zhang chao sheng ru hua shu	266
+白内障囊外摘除术	bai nei zhang nang wai zhai chu shu	267
+半椎板切除术	ban zhui ban qie chu shu	160
+保定	bao ding	563
+包茎矫形手术犬	bao jing jiao xing shou shu quan	372
+包扎	bao za	518
+鼻窦冲洗	bi dou chong xi	597
+鼻窦冲洗异宠	bi dou chong xi yi chong	598
+鼻窦额窦切开术	bi dou e dou qie kai shu	329
+臂二头肌肌腱固定术	bi er tou ji ji jian gu ding shu	431
+臂二头肌探查释放	bi er tou ji tan cha shi fang	432
+鼻孔整形	bi kong zheng xing	331
+鼻泪管重建术	bi lei guan chong jian shu	261
+鼻泪管冲洗术	bi lei guan chong xi shu	260
+鼻泪管疏通术	bi lei guan shu tong shu	259
+鼻泪管再造术	bi lei guan zai zao shu	330
+鼻腔镜鼻咽部检查	bi qiang jing bi yan bu jian cha	740
+鼻腔镜检查	bi qiang jing jian cha	741
+鼻腔镜检查采样	bi qiang jing jian cha cai yang	742
+鼻腔镜引导鼻腔异物移除	bi qiang jing yin dao bi qiang yi wu yi chu	739
+鼻腔肉芽肿切除术	bi qiang rou ya zhong qie chu shu	247
+鼻腔肿瘤切除术	bi qiang zhong liu qie chu shu	248
+臂神经丛传导麻醉	bi shen jing cong chuan dao ma zui	535
+鼻饲管	bi si guan	70
+鼻饲管饲喂	bi si guan si wei	559
+鼻氧管放置	bi yang guan fang zhi	454
+鞭毛虫试纸板	bian mao chong shi zhi ban	669
+变态反应皮内测试	bian tai fan ying pi nei ce shi	570
+膑骨脱位侧韧带重建术	bin gu tuo wei ce ren dai chong jian shu	123
+冰敷	bing fu	500
+病理性断指趾	bing li xing duan zhi zhi	309
+玻璃体腔注射	bo li ti qiang zhu she	263
+补办犬证	bu ban quan zheng	91
+布氏杆菌检测	bu shi gan jun jian ce	651
+彩超腹部检查单器官	cai chao fu bu jian cha dan qi guan	761
+彩超生殖	cai chao sheng zhi	762
+彩超眼部检查	cai chao yan bu jian cha	760
+采血袋	cai xie dai	60
+残根取出术	can gen qu chu shu	203
+侧耳道切开术	ce er dao qie kai shu	321
+测血压	ce xue ya	626
+插胃管洗胃	cha wei guan xi wei	596
+拆线费	chai xian fei	511
+产后幼仔处置费	chan hou you zai chu zhi fei	542
+肠道肿瘤切除术	chang dao zhong liu qie chu shu	236
+肠管切除吻合术	chang guan qie chu wen he shu	414
+肠管切开缝合术	chang guan qie kai feng he shu	415
+常规药敏试验	chang gui yao min shi yan	656
+肠扭转术	chang niu zhuan shu	416
+肠袢固定术	chang pan gu ding shu	417
+肠饲管放置	chang si guan fang zhi	452
+肠套叠整复术	chang tao die zheng fu shu	418
+超声波洁牙	chao sheng bo jie ya	191
+超声波洁牙抛光猫	chao sheng bo jie ya pao guang mao	206
+超声波洁牙抛光犬	chao sheng bo jie ya pao guang quan	205
+超声波治疗	chao sheng bo zhi liao	485
+超声刀使用费	chao sheng dao shi yong fei	650
+超声引导	chao sheng yin dao	640
+超声引导水平阻滞	chao sheng yin dao shui ping zu zhi	532
+齿槽骨成形术	chi cao gu cheng xing shu	207
+尺骨截骨矫形术	chi gu jie gu jiao xing shu	100
+持续性血糖监测仪传感器安置	chi xu xing xue tang jian ce yi chuan gan qi an zhi	546
+齿龈脓肿切开引流	chi yin nong zhong qie kai yin liu	209
+冲击波治疗	chong ji bo zhi liao	486
+宠物健康免疫证	chong wu jian kang mian yi zheng	3
+抽腹水	chou fu shui	602
+抽胸水	chou xiong shui	603
+除颤	chu chan	519
+穿刺	chuan ci	610
+穿刺术关节	chuan ci shu guan jie	611
+穿刺术膀胱	chuan ci shu pang guang	612
+垂直耳道切除术	chui zhi er dao qie chu shu	322
+唇裂修补术	chun lie xiu bu shu	211
+催吐	cui tu	557
+大外伤处理	da wai shang chu li	515
+大血管断裂显微吻合术	da xue guan duan lie xian wei wen he shu	391
+单部位扫查	dan bu wei sao cha	754
+胆道再造术	dan dao zai zao shu	406
+单独火化费	dan du huo hua fei	94
+胆管十二指肠空肠吻合术	dan guan shi er zhi chang kong chang wen he shu	407
+胆管支架放置	dan guan zhi jia fang zhi	447
+胆囊切除术	dan nang qie chu shu	408
+导粪管	dao fen guan	69
+导尿管留置	dao niao guan liu zhi	455
+第三眼睑切除术	di san yan jian qie chu shu	296
+第三眼睑腺包埋术	di san yan jian xian bao mai shu	292
+第三眼睑腺固定术	di san yan jian xian gu ding shu	295
+第三眼睑腺切除术	di san yan jian xian qie chu shu	293
+第三眼睑遮盖术	di san yan jian zhe gai shu	294
+骶尾骨阻滞	di wei gu zu zhi	533
+电磁波灸疗贴	dian ci bo jiu liao tie	508
+电磁波理疗	dian ci bo li liao	484
+电磁波谱	dian ci bo pu	483
+碘伏帽	dian fu mao	10
+电解仪使用	dian jie yi shi yong	630
+电解质项	dian jie zhi xiang	702
+电针	dian zhen	505
+电针仪使用	dian zhen yi shi yong	631
+动脉采血	dong mai cai xie	613
+断尾术	duan wei shu	312
+断尾术病理性	duan wei shu bing li xing	310
+断尾术日龄以内	duan wei shu ri ling yi nei	311
+断血线	duan xue xian	307
+腭裂修补术简单	e lie xiu bu shu jian dan	213
+耳睑神经阻滞	er jian shen jing zu zhi	536
+耳血肿开窗术	er xue zhong kai chuang shu	324
+耳血肿切开压迫术	er xue zhong qie kai ya po shu	325
+二氧化碳激光刀使用	er yang hua tan ji guang dao shi yong	644
+放射保定	fang she bao ding	564
+放置引流管条	fang zhi yin liu guan tiao	443
+肺动脉狭窄球囊扩张	fei dong mai xia zhai qiu nang kuo zhang	460
+非吸收缝线	fei xi shou feng xian	38
+肺叶切除术	fei ye qie chu shu	394
+粪便常规检测	fen bian chang gui jian ce	689
+粪便寄生虫检查富集法	fen bian ji sheng chong jian cha fu ji fa	690
+粪便寄生虫检查直接涂片	fen bian ji sheng chong jian cha zhi jie tu pian	691
+粪便染色	fen bian ran se	692
+粪便胰蛋白酶化验	fen bian yi dan bai mei hua yan	693
+封堵器放置	feng du qi fang zhi	463
+腹侧鼓泡截骨术	fu ce gu pao jie gu shu	323
+腹股沟疝修补术	fu gu gou shan xiu bu shu	385
+复健	fu jian	498
+辅料	fu liao	6
+腹膜透析操作	fu mo tou xi cao zuo	545
+腹膜透析管植入术	fu mo tou xi guan zhi ru shu	446
+腹腔导管植入术	fu qiang dao guan zhi ru shu	448
+腹腔灌洗	fu qiang guan xi	593
+腹腔镜检查	fu qiang jing jian cha	748
+腹腔探查术	fu qiang tan cha shu	429
+腹腔注射	fu qiang zhu she	581
+肝门静脉造影不含造影剂	gan men jing mai zao ying bu han zao ying ji	722
+肝内门脉短路封堵	gan nei men mai duan lu feng du	461
+干扰素	gan rao su	73
+肝外门静脉短路套环安置	gan wai men jing mai duan lu tao huan an zhi	401
+干细胞	gan xi bao	74
+肝叶切除术	gan ye qie chu shu	402
+肝脏生化	gan zang sheng hua	705
+肝脏肿瘤切除术	gan zang zhong liu qie chu shu	237
+肛门成形术	gang men cheng xing shu	441
+肛门囊腺冲洗	gang men nang xian chong xi	592
+肛门囊腺摘除术	gang men nang xian zhai chu shu	433
+高分子绷带	gao fen zi beng dai	33
+睾丸复位手术腹腔内	gao wan fu wei shou shu fu qiang nei	373
+睾丸复位手术腹腔外	gao wan fu wei shou shu fu qiang wai	374
+睾丸肿瘤切除术	gao wan zhong liu qie chu shu	233
+睾丸阻滞	gao wan zu zhi	537
+高压氧舱使用费	gao ya yang cang shi yong fei	635
+膈疝修补术	ge shan xiu bu shu	386
+根管治疗单根齿	gen guan zhi liao dan gen chi	215
+根管治疗单根齿犬复杂	gen guan zhi liao dan gen chi quan fu za	196
+根管治疗单根齿犬简单	gen guan zhi liao dan gen chi quan jian dan	176
+根管治疗三根齿	gen guan zhi liao san gen chi	216
+根管治疗三根齿犬复杂	gen guan zhi liao san gen chi quan fu za	194
+根管治疗双根齿	gen guan zhi liao shuang gen chi	217
+根管治疗双根齿犬复杂	gen guan zhi liao shuang gen chi quan fu za	195
+根管治疗髓腔通路	gen guan zhi liao sui qiang tong lu	193
+跟腱断裂修补术	gen jian duan lie xiu bu shu	104
+根尖诱导成型术	gen jian you dao cheng xing shu	181
+工本费	gong ben fei	5
+肱骨髁间骨折	gong gu ke jian gu zhe	127
+肱骨远端粉碎性骨折	gong gu yuan duan fen sui xing gu zhe	128
+弓形虫检查	gong xing chong jian cha	673
+股骨截骨矫形术	gu gu jie gu jiao xing shu	110
+股骨颈骨折固定术	gu gu jing gu zhe gu ding shu	137
+股骨头及颈切除术	gu gu tou ji jing qie chu shu	111
+骨内输液	gu nei shu ye	582
+骨盆骨折内固定术	gu pen gu zhe nei gu ding shu	135
+鼓室引流手术异宠	gu shi yin liu shou shu yi chong	327
+股四头肌释放术	gu si tou ji shi fang shu	430
+骨松质移植	gu song zhi yi zhi	102
+骨髓活检取样单处	gu sui huo jian qu yang dan chu	617
+骨髓细胞学检查	gu sui xi bao xue jian cha	662
+骨移植	gu yi zhi	103
+骨折外固定术	gu zhe wai gu ding shu	147
+灌肠导便	guan chang dao bian	604
+关节骨折内固定术	guan jie gu zhe nei gu ding shu	138
+关节镜检查	guan jie jing jian cha	744
+关节镜检查治疗	guan jie jing jian cha zhi liao	743
+关节融合术	guan jie rong he shu	134
+关节液采集	guan jie ye cai ji	618
+龟甲修补	gui jia xiu bu	98
+龟眼球清洗	gui yan qiu qing xi	600
+龟阴茎截除术	gui yin jing jie chu shu	366
+果糖胺	guo tang an	698
+耗材	hao cai	2
+颌骨骨折牙周夹板固定术	he gu gu zhe ya zhou jia ban gu ding shu	201
+颌下腺摘除术	he xia xian zhai chu shu	320
+虹膜光凝术	hong mo guang ning shu	273
+后节玻璃体切除术	hou jie bo li ti qie chu shu	257
+呼吸机使用费	hu xi ji shi yong fei	646
+滑车加深及胫骨结节移位术	hua che jia shen ji jing gu jie jie yi wei shu	124
+滑车加深术	hua che jia shen shu	125
+滑车置换术	hua che zhi huan shu	126
+换纱布衣小大	huan sha bu yi xiao da	31
+寰枢椎半脱位内固定术	huan shu zhui ban tuo wei nei gu ding shu	163
+换弹力网衣小大	huan tan li wang yi xiao da	30
+换药	huan yao	517
+喙部打磨异宠	hui bu da mo yi chong	548
+会阴部传统造口术	hui yin bu chuan tong zao kou shu	347
+活检组织病理性采样	huo jian zu zhi bing li xing cai yang	623
+活髓截断术	huo sui jie duan shu	182
+活髓牙树脂表面封闭	huo sui ya shu zhi biao mian feng bi	175
+急救费	ji jiu fei	520
+肌肉瓣移植	ji rou ban yi zhi	436
+肌肉注射	ji rou zhu she	587
+脊髓减压术半椎板切除术开窗术	ji sui jian ya shu ban zhui ban qie chu shu kai chuang shu	157
+脊髓开窗术	ji sui kai chuang shu	159
+脊髓液采集	ji sui ye cai ji	619
+脊髓造影不含造影剂	ji sui zao ying bu han zao ying ji	723
+脊髓椎体肿瘤切除术	ji sui zhui ti zhong liu qie chu shu	151
+集体火化	ji ti huo hua	95
+脊椎手术通路	ji zhui shou shu tong lu	469
+贾弟鞭毛虫检测镜检	jia di bian mao chong jian ce jing jian	688
+加热垫使用	jia re dian shi yong	628
+甲状腺肿瘤切除术	jia zhuang xian zhong liu qie chu shu	242
+睑板腺处理	jian ban xian chu li	297
+检测	jian ce	652
+检耳镜检查	jian er jing jian cha	746
+监护仓使用费	jian hu cang shi yong fei	637
+监护室使用费	jian hu shi shi yong fei	636
+间接灸隔姜蒜盐	jian jie jiu ge jiang suan yan	475
+荐髂关节脱位内固定术	jian qia guan jie tuo wei nei gu ding shu	136
+剪切齿	jian qie chi	199
+剪悬指单个	jian xuan zhi dan ge	549
+剪羽异宠	jian yu yi chong	550
+剪趾甲	jian zhi jia	553
+剪趾甲病理	jian zhi jia bing li	552
+剪指甲异宠	jian zhi jia yi chong	551
+交叉配血试验	jiao cha pei xue shi yan	714
+角结膜移植术	jiao jie mo yi zhi shu	276
+角膜板层切除术	jiao mo ban ceng qie chu shu	274
+角膜缝合术	jiao mo feng he shu	278
+角膜格状切开术	jiao mo ge zhuang qie kai shu	280
+角膜清创	jiao mo qing chuang	514
+角膜热成型术	jiao mo re cheng xing shu	281
+胶囊制作大于粒	jiao nang zhi zuo da yu li	499
+胶片打印	jiao pian da yin	757
+结肠部分切除术	jie chang bu fen qie chu shu	420
+结肠固定术	jie chang gu ding shu	419
+结肠全切除术	jie chang quan qie chu shu	421
+截冠牙吸收	jie guan ya xi shou	200
+睫毛电解术	jie mao dian jie shu	289
+结膜瓣拆除术	jie mo ban chai chu shu	305
+结膜瓣遮盖术	jie mo ban zhe gai shu	306
+结膜异物取出术	jie mo yi wu qu chu shu	304
+截肢术	jie zhi shu	99
+金刚砂车针治疗	jin gang sha che zhen zhi liao	279
+进口二联苗	jin kou er lian miao	86
+进口钩端苗	jin kou gou duan miao	90
+进口留置针德国贝朗	jin kou liu zhi zhen de guo bei lang	58
+进口猫三联	jin kou mao san lian	84
+进口猫四联	jin kou mao si lian	83
+进口猫用导尿管	jin kou mao yong dao niao guan	71
+进口犬用导尿管	jin kou quan yong dao niao guan	72
+进口四联苗	jin kou si lian miao	89
+进口一次性皮肤缝合器	jin kou yi ci xing pi fu feng he qi	36
+进口一次性无菌含碘手术贴膜	jin kou yi ci xing wu jun han dian shou shu tie mo	9
+金属冠修复	jin shu guan xiu fu	180
+金属牙冠普通	jin shu ya guan pu tong	218
+颈部食道造瘘术	jing bu shi dao zao lou shu	315
+经巩膜睫状体冷冻术	jing gong mo jie zhuang ti leng dong shu	271
+胫骨截骨矫形术	jing gu jie gu jiao xing shu	112
+胫骨结节撕脱固定术	jing gu jie jie si tuo gu ding shu	113
+静脉采血	jing mai cai xie	616
+静脉采血异宠	jing mai cai xie yi chong	615
+静脉尿路造影不含造影剂	jing mai niao lu zao ying bu han zao ying ji	724
+静脉输液	jing mai shu ye	585
+静脉推注	jing mai tui zhu	586
+静注犬用白蛋白	jing zhu quan yong bai dan bai	82
+静注犬用球蛋白	jing zhu quan yong qiu dan bai	81
+颈椎腹侧开槽术	jing zhui fu ce kai cao shu	156
+局部冲洗	ju bu chong xi	599
+局部封闭注射	ju bu feng bi zhu she	580
+局部麻醉局部神经阻滞	ju bu ma zui ju bu shen jing zu zhi	529
+局部剃毛小中大	ju bu ti mao xiao zhong da	555
+绝育术	jue yu shu	384
+绝育术异宠	jue yu shu yi chong	383
+菌种和耐药性鉴定	jun zhong he nai yao xing jian ding	655
+开腹术	kai fu shu	428
+开腹术通路	kai fu shu tong lu	470
+开颅颅腔减压术	kai lu lu qiang jian ya shu	155
+开颅手术通路	kai lu shou shu tong lu	468
+开胸术肋间	kai xiong shu lei jian	397
+开胸术肋间通路	kai xiong shu lei jian tong lu	473
+开胸术去肋骨	kai xiong shu qu lei gu	396
+开胸术去肋骨通路	kai xiong shu qu lei gu tong lu	472
+开胸术胸骨	kai xiong shu xiong gu	398
+开胸术胸骨通路	kai xiong shu xiong gu tong lu	471
+康复全套不少于项具体遵医嘱	kang fu quan tao bu shao yu xiang ju ti zun yi zhu	487
+烤瓷冠氧化锆	kao ci guan yang hua gao	219
+克氏针	ke shi zhen	1
+克氏针锁定	ke shi zhen suo ding	40
+可吸收单股线	ke xi shou dan gu xian	39
+可吸收缝线	ke xi shou feng xian	37
+口服胶囊	kou fu jiao nang	7
+口腔检查	kou qiang jian cha	747
+口腔瘘管冲洗引流	kou qiang lou guan chong xi yin liu	220
+口腔取异物	kou qiang qu yi wu	562
+口腔肿瘤切除术	kou qiang zhong liu qie chu shu	245
+口腔肿瘤上下颌骨后部分切除	kou qiang zhong liu shang xia he gu hou bu fen qie chu	246
+口腔肿瘤上下颌骨前部分切除	kou qiang zhong liu shang xia he gu qian bu fen qie chu	243
+口腔肿瘤上下颌骨全部切除	kou qiang zhong liu shang xia he gu quan bu qie chu	244
+口腔阻滞处	kou qiang zu zhi chu	538
+髋关节杆重置	kuan guan jie gan chong zhi	105
+髋关节股骨头重置	kuan guan jie gu gu tou chong zhi	106
+髋关节髋臼杯重置	kuan guan jie kuan jiu bei chong zhi	107
+狂犬抗体检查	kuang quan kang ti jian cha	681
+狂犬疫苗	kuang quan yi miao	85
+泪点再造术	lei dian zai zao shu	262
+肋骨骨折内固定术	lei gu gu zhe nei gu ding shu	139
+肋骨骨折外固定术	lei gu gu zhe wai gu ding shu	146
+肋间阻滞	lei jian zu zhi	539
+镭射盘式或笔式取一	lei she pan shi huo bi shi qu yi	482
+冷冻笔使用费	leng dong bi shi yong fei	638
+冷冻枪使用费	leng dong qiang shi yong fei	641
+李凡他试验	li fan ta shi yan	657
+理疗车全天	li liao che quan tian	488
+临时冠树脂修复体大量	lin shi guan shu zhi xiu fu ti da liang	165
+临时冠树脂修复体少量	lin shi guan shu zhi xiu fu ti shao liang	167
+临时冠树脂修复体中量	lin shi guan shu zhi xiu fu ti zhong liang	166
+留置针	liu zhi zhen	57
+留置针埋置动脉	liu zhi zhen mai zhi dong mai	566
+留置针埋置静脉	liu zhi zhen mai zhi jing mai	567
+陆地跑步机复健	lu di pao bu ji fu jian	489
+颅骨钛网修补术	lu gu tai wang xiu bu shu	153
+卵巢肿瘤切除术	luan chao zhong liu qie chu shu	234
+卵巢肿物切除术	luan chao zhong wu qie chu shu	354
+螺纹克氏针	luo wen ke shi zhen	41
+铝膜喷	lv mo pen	512
+猫导尿公	mao dao niao gong	606
+猫导尿母	mao dao niao mu	605
+猫二合一	mao er he yi	682
+猫冠状病毒	mao guan zhuang bing du	685
+猫三联抗体	mao san lian kang ti	678
+猫瘟	mao wen	683
+猫瘟抑制蛋白	mao wen yi zhi dan bai	77
+猫细小病毒抑制蛋白	mao xi xiao bing du yi zhi dan bai	75
+蜜袋鼯去势保留阴囊	mi dai wu qu shi bao liu yin nang	377
+蜜袋鼯去势切除阴囊	mi dai wu qu shi qie chu yin nang	378
+面褶切除术	mian zhe qie chu shu	332
+灭菌创巾	mie jun chuang jin	13
+灭菌检查手套	mie jun jian cha shou tao	16
+灭菌纱布	mie jun sha bu	22
+灭菌手术衣	mie jun shou shu yi	17
+难产助产	nan chan zhu chan	543
+脑脊液理化检查	nao ji ye li hua jian cha	661
+脑脊液细胞学检查	nao ji ye xi bao xue jian cha	660
+脑室分流术	nao shi fen liu shu	164
+脑肿瘤切除术	nao zhong liu qie chu shu	152
+内固定钢板	nei gu ding gang ban	52
+内固定钢板异形板	nei gu ding gang ban yi xing ban	51
+内固定钛合金板大	nei gu ding tai he jin ban da	48
+内固定钛合金板特	nei gu ding tai he jin ban te	47
+内固定钛合金板小	nei gu ding tai he jin ban xiao	50
+内固定钛合金板异形板大	nei gu ding tai he jin ban yi xing ban da	44
+内固定钛合金板异形板特	nei gu ding tai he jin ban yi xing ban te	43
+内固定钛合金板异形板小	nei gu ding tai he jin ban yi xing ban xiao	46
+内固定钛合金板异形板中	nei gu ding tai he jin ban yi xing ban zhong	45
+内固定钛合金板中	nei gu ding tai he jin ban zhong	49
+内窥镜耳镜检查治疗	nei kui jing er jing jian cha zhi liao	738
+内眦成型术	nei zi cheng xing shu	283
+内眦倒睫二氧化碳冷冻	nei zi dao jie er yang hua tan leng dong	285
+黏膜瓣修补单层	nian mo ban xiu bu dan ceng	188
+黏膜瓣修补双层	nian mo ban xiu bu shuang ceng	189
+黏液囊摘除术犬肘关节	nian ye nang zhai chu shu quan zhou guan jie	133
+尿常规	niao chang gui	695
+尿道黏膜脱垂修复	niao dao nian mo tuo chui xiu fu	345
+尿道膀胱颈支架放置	niao dao pang guang jing zhi jia fang zhi	464
+尿道切开术	niao dao qie kai shu	344
+尿道造口术腹腔内腹腔外	niao dao zao kou shu fu qiang nei fu qiang wai	346
+鸟嗉囊缝合	niao su nang feng he	316
+鸟胃切开术	niao wei qie kai shu	427
+尿液比重比重仪	niao ye bi zhong bi zhong yi	694
+尿液沉渣不染色	niao ye chen zha bu ran se	696
+尿液沉渣染色镜检	niao ye chen zha ran se jing jian	697
+凝血二项	ning xue er xiang	713
+凝血四项	ning xue si xiang	712
+脓肿处理	nong zhong chu li	510
+脓肿切开术	nong zhong qie kai shu	439
+欧莎邦药棉	ou sha bang yao mian	23
+判读费	pan du fei	751
+膀胱部分切除术	pang guang bu fen qie chu shu	340
+膀胱冲洗	pang guang chong xi	595
+膀胱腹壁造瘘术	pang guang fu bi zao lou shu	343
+膀胱镜检查	pang guang jing jian cha	734
+膀胱镜检查采样治疗	pang guang jing jian cha cai yang zhi liao	733
+膀胱破裂修补术	pang guang po lie xiu bu shu	341
+膀胱切开术	pang guang qie kai shu	342
+膀胱造影不含造影剂	pang guang zao ying bu han zao ying ji	721
+膀胱摘除术	pang guang zhai chu shu	339
+佩戴不可吸收角膜接触镜	pei dai bu ke xi shou jiao mo jie chu jing	277
+皮瓣移植	pi ban yi zhi	437
+皮肤采样打孔器	pi fu cai yang da kong qi	622
+皮肤药物浸泡	pi fu yao wu jin pao	571
+皮内缝合	pi nei feng he	435
+皮内缝合免拆线	pi nei feng he mian chai xian	509
+皮下浸润镇痛导管安置	pi xia jin run zhen tong dao guan an zhi	568
+皮下输液	pi xia shu ye	583
+皮下注射	pi xia zhu she	588
+皮样囊肿切除术	pi yang nang zhong qie chu shu	290
+脾脏切除术	pi zang qie chu shu	403
+脾脏肿瘤切除术	pi zang zhong liu qie chu shu	239
+皮质醇	pi zhi chun	668
+皮质钉不锈钢	pi zhi ding bu xiu gang	56
+皮质钉钛合金	pi zhi ding tai he jin	55
+片拍摄	pian pai she	755
+片拍摄牙科	pian pai she ya ke	759
+平衡训练	ping heng xun lian	490
+剖腹产	pou fu chan	353
+普通克氏针	pu tong ke shi zhen	42
+普通纱布块	pu tong sha bu kuai	24
+气管插管	qi guan cha guan	565
+气管灌洗采样	qi guan guan xi cai yang	621
+气管镜检查	qi guan jing jian cha	732
+气管镜检查采样	qi guan jing jian cha cai yang	731
+气管切开取异物	qi guan qie kai qu yi wu	393
+气管切开术	qi guan qie kai shu	395
+气管支架植入术	qi guan zhi jia zhi ru shu	456
+气管注射	qi guan zhu she	579
+脐疝修补术	qi shan xiu bu shu	387
+浅层角膜切开术	qian ceng jiao mo qie kai shu	282
+前房穿刺术	qian fang chuan ci shu	269
+前房灌洗术	qian fang guan xi shu	268
+前节玻璃体切除术	qian jie bo li ti qie chu shu	258
+前列腺旁囊肿网膜引流术	qian lie xian pang nang zhong wang mo yin liu shu	350
+前列腺切除术部分	qian lie xian qie chu shu bu fen	348
+前列腺切除术全部	qian lie xian qie chu shu quan bu	349
+前十字韧带囊内修补术人工韧带	qian shi zi ren dai nang nei xiu bu shu ren gong ren dai	115
+前十字韧带囊内修补术自身韧带	qian shi zi ren dai nang nei xiu bu shu zi shen ren dai	117
+前十字韧带囊外修补术人工韧带	qian shi zi ren dai nang wai xiu bu shu ren gong ren dai	114
+前十字韧带囊外修补术自身韧带	qian shi zi ren dai nang wai xiu bu shu zi shen ren dai	116
+腔内窥镜辅助	qiang nei kui jing fu zhu	745
+切口线性阻滞	qie kou xian xing zu zhi	540
+青光眼引流阀植入术	qing guang yan yin liu fa zhi ru shu	255
+清洗耳道	qing xi er dao	590
+球后阻滞	qiu hou zu zhi	534
+球结膜下注射	qiu jie mo xia zhu she	249
+去势术	qu shi shu	382
+去势术猫	qu shi shu mao	380
+去势术异宠	qu shi shu yi chong	379
+去势术阴囊全切	qu shi shu yin nang quan qie	381
+全层角膜移植术	quan ceng jiao mo yi zhi shu	275
+犬导尿公	quan dao niao gong	608
+犬导尿母	quan dao niao mu	607
+全耳道切除术	quan er dao qie chu shu	326
+犬发情期排卵设备检测	quan fa qing qi pai luan she bei jian ce	665
+犬钩端螺旋体抗体检查	quan gou duan luo xuan ti kang ti jian cha	676
+犬冠状病毒检测	quan guan zhuang bing du jian ce	677
+全髋置换术	quan kuan zhi huan shu	108
+犬三联抗体	quan san lian kang ti	679
+犬四合一检查	quan si he yi jian cha	675
+犬瘟病毒快速检测	quan wen bing du kuai su jian ce	687
+犬瘟单抗	quan wen dan kang	80
+犬瘟犬腺病毒	quan wen quan xian bing du	684
+犬瘟细小抗体检测	quan wen xi xiao kang ti jian ce	680
+犬瘟抑制蛋白	quan wen yi zhi dan bai	78
+犬细小病毒快速检测	quan xi xiao bing du kuai su jian ce	686
+犬细小病毒抑制蛋白	quan xi xiao bing du yi zhi dan bai	76
+犬细小单抗	quan xi xiao dan kang	79
+犬悬趾切除术	quan xuan zhi qie chu shu	308
+桡尺骨校正性截骨术	rao chi gu jiao zheng xing jie gu shu	101
+热敷	re fu	501
+人工晶状体植入术	ren gong jing zhuang ti zhi ru shu	265
+人工输尿管绕道术单侧	ren gong shu niao guan rao dao shu dan ce	445
+人工输尿管绕道术双侧	ren gong shu niao guan rao dao shu shuang ce	444
+人工下管喂食异宠	ren gong xia guan wei shi yi chong	560
+人工椎间盘置换	ren gong zhui jian pan zhi huan	149
+妊娠终止术含绝育	ren shen zhong zhi shu han jue yu	352
+软腭部分切除术	ruan e bu fen qie chu shu	328
+腮腺管移植术	sai xian guan yi zhi shu	317
+扫查	sao cha	750
+纱布绷带长	sha bu beng dai chang	28
+纱布绷带短	sha bu beng dai duan	27
+上颌骨骨折内固定术	shang he gu gu zhe nei gu ding shu	142
+上颌犬齿推簧正畸术	shang he quan chi tui huang zheng ji shu	210
+上颌犬齿托槽正畸术	shang he quan chi tuo cao zheng ji shu	212
+伤口缝合	shang kou feng he	513
+上下颌固定钢丝	shang xia he gu ding gang si	177
+上下颌固定树脂	shang xia he gu ding shu zhi	178
+上消化道镜检查异物	shang xiao hua dao jing jian cha yi wu	737
+上消化道镜检查异物复杂	shang xiao hua dao jing jian cha yi wu fu za	736
+舌下腺囊肿切开引流	she xia xian nang zhong qie kai yin liu	319
+舌下腺造瘘术	she xia xian zao lou shu	318
+深度清洗耳道	shen du qing xi er dao	589
+神经组织活检	shen jing zu zhi huo jian	150
+肾切开术	shen qie kai shu	334
+肾上腺肿瘤切除术	shen shang xian zhong liu qie chu shu	235
+肾盂输尿管造影不含造影剂	shen yu shu niao guan zao ying bu han zao ying ji	725
+肾盂引流术	shen yu yin liu shu	335
+肾脏生化	shen zang sheng hua	704
+肾脏肿瘤切除术	shen zang zhong liu qie chu shu	232
+肾摘除术	shen zhai chu shu	333
+生化检测项	sheng hua jian ce xiang	711
+食道裂孔疝修补术	shi dao lie kong shan xiu bu shu	388
+食道切开术颈部	shi dao qie kai shu jing bu	314
+食道切开术胸部	shi dao qie kai shu xiong bu	313
+食道球囊扩张	shi dao qiu nang kuo zhang	459
+食道饲管放置	shi dao si guan fang zhi	457
+食道饲管放置异宠	shi dao si guan fang zhi yi chong	458
+食道造影不含造影剂	shi dao zao ying bu han zao ying ji	730
+石膏	shi gao	35
+室间隔封堵器放置	shi jian ge feng du qi fang zhi	462
+尸体存放费	shi ti cun fang fei	96
+尸体剖检	shi ti pou jian	97
+视网膜复位术	shi wang mo fu wei shu	256
+手工器械洁牙	shou gong qi xie jie ya	190
+手术垫小中大	shou shu dian xiao zhong da	11
+手术器械包复杂	shou shu qi xie bao fu za	632
+手术器械包骨科	shou shu qi xie bao gu ke	634
+手术器械包普通	shou shu qi xie bao pu tong	633
+术后手术衣手工	shu hou shou shu yi shou gong	14
+输尿管切开缝合术	shu niao guan qie kai feng he shu	336
+输尿管吻合术	shu niao guan wen he shu	337
+输尿管异位整复术	shu niao guan yi wei zheng fu shu	338
+输尿管支架植入术	shu niao guan zhi jia zhi ru shu	451
+输血采血	shu xue cai xie	614
+输血操作	shu xue cao zuo	577
+输血袋	shu xue dai	61
+输液泵使用	shu ye beng shi yong	629
+输液泵使用小时小时	shu ye beng shi yong xiao shi xiao shi	642
+输液加温费	shu ye jia wen fei	649
+输液加组	shu ye jia zu	584
+术野消毒小大	shu ye xiao du xiao da	554
+术中二氧化碳检测	shu zhong er yang hua tan jian ce	522
+水疗单次	shui liao dan ci	480
+水疗机复健	shui liao ji fu jian	491
+松动牙拔除术	song dong ya ba chu shu	168
+松动牙夹板固定术	song dong ya jia ban gu ding shu	169
+锁定钉不锈钢	suo ding ding bu xiu gang	54
+锁定钉钛合金	suo ding ding tai he jin	53
+锁肛修复术	suo gang xiu fu shu	434
+弹力绷带	tan li beng dai	29
+糖化血红蛋白	tang hua xue hong dan bai	699
+体腔液检查	ti qiang ye jian cha	658
+投药	tou yao	574
+兔牙齿修整	tu ya chi xiu zheng	170
+兔子龙猫豚鼠全口磨牙异宠	tu zi long mao tun shu quan kou mo ya yi chong	197
+托马斯支架	tuo ma si zhi jia	32
+外阴成形术	wai yin cheng xing shu	360
+外眦切开缝合术	wai zi qie kai feng he shu	284
+网织红细胞检测	wang zhi hong xi bao jian ce	717
+网状石膏绷带	wang zhuang shi gao beng dai	34
+胃部分切除术	wei bu fen qie chu shu	423
+胃肠道造影不含造影剂	wei chang dao zao ying bu han zao ying ji	729
+胃肠道造影套餐	wei chang dao zao ying tao can	727
+胃固定术	wei gu ding shu	424
+卫佳八联苗	wei jia ba lian miao	87
+卫佳五联苗	wei jia wu lian miao	88
+微量泵延长管	wei liang beng yan chang guan	67
+胃扭转整复固定术犬	wei niu zhuan zheng fu gu ding shu quan	425
+胃切开缝合术	wei qie kai feng he shu	426
+喂食异宠	wei shi yi chong	558
+胃饲管放置	wei si guan fang zhi	453
+胃肿瘤切除术	wei zhong liu qie chu shu	240
+雾化治疗	wu hua zhi liao	575
+无菌尿垫	wu jun niao dian	12
+无菌手术手套	wu jun shou shu shou tao	15
+细胞学检查单部位	xi bao xue jian cha dan bu wei	667
+膝关节半月板切除术	xi guan jie ban yue ban qie chu shu	118
+膝关节半月板释放	xi guan jie ban yue ban shi fang	119
+膝关节副韧带修复	xi guan jie fu ren dai xiu fu	120
+膝关节滑车成形术	xi guan jie hua che cheng xing shu	121
+膝关节胫骨结节移位	xi guan jie jing gu jie jie yi wei	122
+吸入麻醉	xi ru ma zui	527
+吸入麻醉追加	xi ru ma zui zhui jia	526
+洗眼	xi yan	601
+吸氧费	xi yang fei	521
+吸引器使用费	xi yin qi shi yong fei	627
+细针抽吸	xi zhen chou xi	591
+下颌骨骨折内固定术	xia he gu gu zhe nei gu ding shu	140
+下颌骨聂关节切除术	xia he gu nie guan jie qie chu shu	141
+下颌犬齿树脂正畸术	xia he quan chi shu zhi zheng ji shu	214
+线检查片拍摄牙科	xian jian cha pian pai she ya ke	758
+纤维桩	xian wei zhuang	171
+消化道镜检查采样	xiao hua dao jing jian cha cai yang	735
+小外伤处理	xiao wai shang chu li	516
+泄殖腔取结石异宠	xie zhi qiang qu jie shi yi chong	359
+泄殖腔整形固定术	xie zhi qiang zheng xing gu ding shu	358
+新办犬证	xin ban quan zheng	93
+心包穿刺术	xin bao chuan ci shu	609
+心包横膈膜疝修补术	xin bao heng ge mo shan xiu bu shu	389
+心电监护	xin dian jian hu	523
+心电图	xin dian tu	625
+心电图小时	xin dian tu xiao shi	624
+心肌钙蛋白	xin ji gai dan bai	700
+心肌酶项	xin ji mei xiang	703
+芯片置入	xin pian zhi ru	556
+新亚甲兰染色	xin ya jia lan ran se	666
+心脏起搏器植入术	xin zang qi bo qi zhi ru shu	467
+型瓣腭裂修复术	xing ban e lie xiu fu shu	192
+形臂使用费	xing bi shi yong fei	639
+型臂透视检查	xing bi tou shi jian cha	756
+型软骨矫正术	xing ruan gu jiao zheng shu	291
+胸壁疝修补术	xiong bi shan xiu bu shu	390
+胸导管结扎术	xiong dao guan jie za shu	392
+胸导管造影不含造影剂	xiong dao guan zao ying bu han zao ying ji	726
+胸腹腔积液采样	xiong fu qiang ji ye cai yang	620
+胸腹水沉渣染色镜检	xiong fu shui chen zha ran se jing jian	659
+胸膜浸润阻滞	xiong mo jin run zu zhi	530
+胸腔导管植入术	xiong qiang dao guan zhi ru shu	449
+胸腔灌洗	xiong qiang guan xi	594
+胸腔镜检查	xiong qiang jing jian cha	749
+胸腔探查术	xiong qiang tan cha shu	399
+胸腺肿瘤摘除术	xiong xian zhong liu zhai chu shu	241
+续办犬证	xu ban quan zheng	92
+血氨	xue an	709
+血常规检测分类	xue chang gui jian ce fen lei	720
+血常规检测激光分类	xue chang gui jian ce ji guang fen lei	719
+血沉	xue chen	710
+血管介入造影	xue guan jie ru zao ying	465
+血管支架放置	xue guan zhi jia fang zhi	466
+血镁	xue mei	708
+血气分析	xue qi fen xi	701
+血糖检测	xue tang jian ce	670
+血涂片检查	xue tu pian jian cha	718
+穴位注射	xue wei zhu she	578
+血细胞计数板计数	xue xi bao ji shu ban ji shu	716
+血型鉴定卡	xue xing jian ding ka	715
+血样离心	xue yang li xin	569
+血液透析操作	xue ye tou xi cao zuo	544
+血液透析仪使用费不含耗材	xue ye tou xi yi shi yong fei bu han hao cai	647
+血脂项	xue zhi xiang	706
+牙槽骨粘连困难牙拔除	ya cao gu zhan lian kun nan ya ba chu	187
+牙齿创伤调合术	ya chi chuang shang tiao he shu	172
+牙齿种植猫	ya chi zhong zhi mao	173
+牙齿种植犬	ya chi zhong zhi quan	174
+氩氦刀	ya hai dao	645
+牙龈成形术牙龈增生切除广泛	ya yin cheng xing shu ya yin zeng sheng qie chu guang fan	185
+牙龈成形术牙龈增生切除局部	ya yin cheng xing shu ya yin zeng sheng qie chu ju bu	186
+牙周翻瓣术全层黏膜瓣	ya zhou fan ban shu quan ceng nian mo ban	183
+牙周翻瓣术信封黏膜瓣	ya zhou fan ban shu xin feng nian mo ban	184
+牙周刮治闭合	ya zhou gua zhi bi he	204
+牙周刮治开放不含瓣	ya zhou gua zhi kai fang bu han ban	202
+眼表面麻醉	yan biao mian ma zui	528
+咽喉取异物	yan hou qu yi wu	561
+眼睑封闭	yan jian feng bi	300
+眼睑缝合术	yan jian feng he shu	301
+眼睑内翻矫正术	yan jian nei fan jiao zheng shu	302
+眼睑内翻暂时矫正术不含耗材	yan jian nei fan zan shi jiao zheng shu bu han hao cai	299
+眼睑外翻矫正术	yan jian wai fan jiao zheng shu	303
+眼睑暂时缝合术	yan jian zan shi feng he shu	298
+眼科手术显微镜使用费	yan ke shou shu xian wei jing shi yong fei	648
+眼内睫状体光凝术	yan nei jie zhuang ti guang ning shu	270
+眼内窥镜睫状体光凝术	yan nei kui jing jie zhuang ti guang ning shu	272
+眼球后注射	yan qiu hou zhu she	251
+眼球内注射	yan qiu nei zhu she	252
+眼球摘除术	yan qiu zhai chu shu	253
+眼球整复术	yan qiu zheng fu shu	254
+叶氏尿道造口术	ye shi niao dao zao kou shu	365
+异宠磨牙	yi chong mo ya	198
+一次性肛表套	yi ci xing gang biao tao	4
+一次性手术帽子	yi ci xing shou shu mao zi	18
+一次性输血过滤器	yi ci xing shu xue guo lv qi	59
+一次性吸管巴氏吸管	yi ci xing xi guan ba shi xi guan	66
+一次性药瓶小	yi ci xing yao ping xiao	8
+一次性注射器	yi ci xing zhu she qi	63
+胰岛素专用注射器	yi dao su zhuan yong zhu she qi	62
+移行龈瓣修复术	yi hang yin ban xiu fu shu	208
+异生睫毛冷冻术	yi sheng jie mao leng dong shu	287
+异位睫毛切除术	yi wei jie mao qie chu shu	288
+胰腺部分切除术	yi xian bu fen qie chu shu	405
+胰腺脓肿清创	yi xian nong zhong qing chuang	404
+胰腺炎试纸板	yi xian yan shi zhi ban	671
+胰腺指标项	yi xian zhi biao xiang	707
+胰腺肿瘤切除术	yi xian zhong liu qie chu shu	238
+义眼植入术	yi yan zhi ru shu	264
+医用三通管	yi yong san tong guan	65
+医用无菌敷贴大	yi yong wu jun fu tie da	19
+医用无菌敷贴小	yi yong wu jun fu tie xiao	21
+医用无菌敷贴中	yi yong wu jun fu tie zhong	20
+衣原体检查	yi yuan ti jian cha	672
+阴道分泌物检测	yin dao fen mi wu jian ce	664
+阴道瘘修复术	yin dao lou xiu fu shu	361
+阴道脱整复术	yin dao tuo zheng fu shu	362
+阴道细胞学检查	yin dao xi bao xue jian cha	663
+阴道增生切除术	yin dao zeng sheng qie chu shu	363
+阴道肿瘤切除术	yin dao zhong liu qie chu shu	364
+隐睾摘除术腹腔内	yin gao zhai chu shu fu qiang nei	375
+隐睾摘除术腹腔外	yin gao zhai chu shu fu qiang wai	376
+阴茎骨骨折内固定术	yin jing gu gu zhe nei gu ding shu	367
+阴茎嵌顿修复术	yin jing qian dun xiu fu shu	368
+阴茎乳头状肿瘤切除术	yin jing ru tou zhuang zhong liu qie chu shu	369
+阴茎体切除术	yin jing ti qie chu shu	370
+引流袋	yin liu dai	64
+引流术	yin liu shu	442
+阴囊环切术	yin nang huan qie shu	371
+硬膜外麻醉	ying mo wai ma zui	541
+永久性右动脉弓结扎术	yong jiu xing you dong mai gong jie za shu	400
+诱导麻醉	you dao ma zui	524
+幽门成形术	you men cheng xing shu	422
+游泳复健	you yong fu jian	497
+圆韧带再造术	yuan ren dai zai zao shu	109
+增强造影	zeng qiang zao ying	752
+障碍行走训练	zhang ai xing zou xun lian	492
+枕骨部分切除术	zhen gu bu fen qie chu shu	154
+针灸	zhen jiu	506
+针灸针	zhen jiu zhen	504
+真菌培养	zhen jun pei yang	654
+真菌荧光染色	zhen jun ying guang ran se	653
+镇痛泵使用费	zhen tong beng shi yong fei	643
+正骨	zheng gu	148
+直肠给药	zhi chang gei yao	576
+直肠固定术	zhi chang gu ding shu	410
+直肠瘘修复术	zhi chang lou xiu fu shu	411
+直肠切除术	zhi chang qie chu shu	412
+直肠脱出整复术	zhi chang tuo chu zheng fu shu	413
+直肠造影不含造影剂	zhi chang zao ying bu han zao ying ji	728
+趾间脓肿切开术	zhi jian nong zhong qie kai shu	440
+趾间腺囊肿切除术	zhi jian xian nang zhong qie chu shu	438
+植入物移除复杂	zhi ru wu yi chu fu za	143
+植入物移除简单仅骨针钢丝	zhi ru wu yi chu jian dan jin gu zhen gang si	145
+植入物移除中等难度	zhi ru wu yi chu zhong deng nan du	144
+支原体检查	zhi yuan ti jian cha	674
+中心静脉导管植入术	zhong xin jing mai dao guan zhi ru shu	450
+中央静脉导管	zhong yang jing mai dao guan	68
+中药粉碎	zhong yao fen sui	493
+中药胶囊制备	zhong yao jiao nang zhi bei	494
+中药外敷	zhong yao wai fu	474
+中医按摩大犬	zhong yi an mo da quan	495
+中医按摩小犬及猫	zhong yi an mo xiao quan ji mao	496
+肘侧韧带固定术	zhou ce ren dai gu ding shu	129
+肘关节侧韧带再造术	zhou guan jie ce ren dai zai zao shu	132
+肘关节内侧冠状突碎裂手术	zhou guan jie nei ce guan zhuang tu sui lie shou shu	131
+肘关节肘突离裂手术	zhou guan jie zhou tu li lie shou shu	130
+注射麻醉全身	zhu she ma zui quan shen	525
+椎骨骨折固定术	zhui gu gu zhe gu ding shu	161
+追加部位	zhui jia bu wei	753
+椎间盘开窗术	zhui jian pan kai chuang shu	158
+椎体牵拉融合术	zhui ti qian la rong he shu	162
+子宫冲洗术	zi gong chong xi shu	355
+子宫卵巢病理性摘除术	zi gong luan chao bing li xing zhai chu shu	351
+子宫脱固定术腹腔内	zi gong tuo gu ding shu fu qiang nei	356
+子宫脱整复术	zi gong tuo zheng fu shu	357
+自家血眼睑封闭	zi jia xue yan jian feng bi	250
+自粘绷带长	zi zhan beng dai chang	26
+自粘绷带短	zi zhan beng dai duan	25
+总胆管切开术	zong dan guan qie kai shu	409
+综合输液费	zong he shu ye fei	573
+综合注射费	zong he zhu she fei	572
+嘴套固定	zui tao gu ding	179
+坐骨神经阻滞	zuo gu shen jing zu zhi	531

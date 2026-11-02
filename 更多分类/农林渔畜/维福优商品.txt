@@ -1,0 +1,124 @@
+# 词库名称: 维福优商品
+# 词库分类: 畜牧业
+# 词库描述: 2026年维福优商品
+# 词条样例: 福优典水产用、氟苯尼考粉水产用、恩诺沙星粉水产用、硫酸新霉素粉水产用、硅藻源水产用、福优藻乐膏
+# 解析词数: 117
+# 解析异常: 0
+
+氨基活力肽	an ji huo li tai	97
+氨基酸钙肥	an ji suan gai fei	96
+拜净	bai jing	108
+碧水解毒安	bi shui jie du an	94
+肠道灵	chang dao ling	36
+超级硫化氢氧化细菌	chao ji liu hua qing yang hua xi jun	59
+超浓缩光合菌	chao nong suo guang he jun	63
+超强分解底改	chao qiang fen jie di gai	54
+除臭解毒底改	chu chou jie du di gai	44
+除锈解毒底改	chu xiu jie du di gai	13
+底安康	di an kang	45
+底倍健	di bei jian	4
+底毒清	di du qing	2
+底锈净	di xiu jing	12
+丁植户	ding zhi hu	35
+恩诺沙星粉水产用	en nuo sha xing fen shui chan yong	105
+二氧化氯粉剂	er yang hua lv fen ji	7
+二氧化氯泡腾片	er yang hua lv pao teng pian	6
+发酵碳源	fa jiao tan yuan	1
+丰虾素	feng xia su	80
+氟苯尼考粉	fu ben ni kao fen	106
+氟苯尼考粉水产用	fu ben ni kao fen shui chan yong	107
+复合碘溶液水产用	fu he dian rong ye shui chan yong	117
+福优安康	fu you an kang	109
+福优底净	fu you di jing	52
+福优典水产用	fu you dian shui chan yong	115
+福优弧净副溶型专用	fu you hu jing fu rong xing zhuan yong	22
+福优弧净弧菌型专用	fu you hu jing hu jun xing zhuan yong	21
+福优甲壳净	fu you jia qiao jing	27
+福优酵母铁硒	fu you jiao mu tie xi	78
+福优菌露	fu you jun lu	66
+福优康	fu you kang	76
+福优康定	fu you kang ding	23
+福优康泰	fu you kang tai	114
+福优氯杀宁	fu you lv sha ning	8
+福优全解	fu you quan jie	92
+福优水靓	fu you shui liang	46
+福优速补	fu you su bu	84
+福优蒜宝	fu you suan bao	101
+福优苔净	fu you tai jing	25
+福优卫可清	fu you wei ke qing	111
+福优纤虫净	fu you xian chong jing	26
+福优硝净	fu you xiao jing	29
+福优藻乐膏	fu you zao le gao	99
+福优臻氧	fu you zhen yang	18
+钙乐维	gai le wei	85
+钙镁晶	gai mei jing	16
+肝胆速康	gan dan su kang	34
+高铁酸钾	gao tie suan jia	48
+硅藻源水产用	gui zao yuan shui chan yong	100
+过氧底安	guo yang di an	9
+海维宁	hai wei ning	102
+虹彩灵	hong cai ling	24
+红体康水产用	hong ti kang shui chan yong	113
+黄金甲	huang jin jia	14
+活菌旺	huo jun wang	70
+缉毒先锋	ji du xian feng	32
+激维安	ji wei an	19
+解毒	jie du	91
+净水解毒灵	jing shui jie du ling	90
+开锅水原液	kai guo shui yuan ye	93
+离子钙	li zi gai	15
+硫酸新霉素粉水产用	liu suan xin mei su fen shui chan yong	104
+绿必得	lv bi de	42
+绿水宝	lv shui bao	89
+纳米黑靓	na mi hei liang	95
+培养基	pei yang ji	62
+葡萄糖多维离子钙	pu tao tang duo wei li zi gai	75
+芪黄多糖	qi huang duo tang	77
+芪黄肝胆素	qi huang gan dan su	33
+千亿芽孢	qian yi ya bao	60
+强力白金	qiang li bai jin	49
+强力拜净	qiang li bai jing	58
+强力粪硫菌	qiang li fen liu jun	61
+清底科力菌	qing di ke li jun	50
+清水芽孢	qing shui ya bao	71
+清水壹号	qing shui yi hao	72
+祛毒分解底改	qu du fen jie di gai	55
+乳酸发酵菌	ru suan fa jiao jun	65
+乳酸福优碳源	ru suan fu you tan yuan	67
+乳酸菌多宝	ru suan jun duo bao	68
+乳酸糖苷钙	ru suan tang gan gai	5
+三维能量钙	san wei neng liang gai	74
+生根长叶宝	sheng gen zhang ye bao	37
+生命素	sheng ming su	82
+生物分解底改	sheng wu fen jie di gai	56
+噬菌净	shi jun jing	73
+水博士	shui bo shi	88
+水草大救星	shui cao da jiu xing	43
+水草科力菌	shui cao ke li jun	39
+水草灵	shui cao ling	41
+水草灵型	shui cao ling xing	40
+水产诱食酵母	shui chan you shi jiao mu	79
+水霉灵水产用	shui mei ling shui chan yong	110
+水清扬	shui qing yang	11
+速效解毒底净	su xiao jie du di jing	53
+速氧片剂	su yang pian ji	10
+铁钾卫士	tie jia wei shi	47
+脱硫底改	tuo liu di gai	57
+维克全清进口	wei ke quan qing jin kou	112
+五黄精华液	wu huang jing hua ye	31
+新底力	xin di li	3
+亚硝快克	ya xiao kuai ke	28
+盐酸多西环素粉水产用	yan suan duo xi huan su fen shui chan yong	103
+氧吧	yang ba	20
+氧化清底安	yang hua qing di an	51
+益根灵	yi gen ling	38
+硬壳宝	ying qiao bao	17
+优矿速补	you kuang su bu	81
+优维碘水产用	you wei dian shui chan yong	116
+玉米发酵剂	yu mi fa jiao ji	64
+原液	yuan ye	69
+藻乐肥	zao le fei	98
+增维强体素	zeng wei qiang ti su	83
+臻牛	zhen niu	87
+臻维乐	zhen wei le	86
+浊水清	zhuo shui qing	30

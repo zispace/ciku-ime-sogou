@@ -1,0 +1,206 @@
+# 词库名称: 除草剂2
+# 词库分类: 农业
+# 词库描述: 除草剂
+# 词条样例: 睛类、甘氨酸、次膦酸类、氟啶草酮、呋草酮、氟咯草酮
+# 解析词数: 199
+# 解析异常: 0
+
+氨基甲酸酯	an ji jia suan zhi	92
+胺基甲酸酯类	an ji jia suan zhi lei	81
+稗草畏	bai cao wei	6
+苯胺灵	ben an ling	76
+苯并呋喃类	ben bing fu nan lei	136
+苯草醚	ben cao mi	37
+苯基吡唑类	ben ji bi zuo lei	142
+苯基哒嗪类	ben ji da qin lei	195
+苯基甲酰胺类	ben ji jia xian an lei	50
+苯基醚类	ben ji mi lei	179
+苯基三唑啉酮类	ben ji san zuo lin tong lei	146
+苯基亚胺类	ben ji ya an lei	159
+苯基杂环类	ben ji za huan lei	182
+苯甲酰胺	ben jia xian an	24
+苯嘧磺草胺	ben mi huang cao an	149
+苯噻酰草胺	ben sai xian cao an	102
+苯氧哒嗪	ben yang da qin	35
+苯唑草酮	ben zuo cao tong	62
+吡草醚	bi cao mi	141
+吡草酮	bi cao tong	65
+吡啶鎓类	bi ding weng lei	85
+吡氟酰草胺	bi fu xian cao an	177
+吡唑草胺	bi zuo cao an	101
+吡唑类	bi zuo lei	66
+吡唑特	bi zuo te	64
+苄草丹	bian cao dan	119
+苄草隆	bian cao long	16
+苄草唑	bian cao zuo	63
+苄基醚	bian ji mi	42
+丙草胺	bing cao an	97
+丙炔草胺	bing que cao an	94
+丙炔噁草酮	bing que e cao tong	152
+丙炔氟草胺	bing que fu cao an	154
+草铵膦	cao an lin	187
+草甘膦	cao gan lin	191
+草枯醚	cao ku mi	167
+超长链脂肪酸合成抑制剂	chao chang lian zhi fang suan he cheng yi zhi ji	140
+除草醚	chu cao mi	161
+次膦酸类	ci lin suan lei	189
+哒草特	da cao te	194
+敌草胺	di cao an	27
+敌草腈	di cao jing	46
+敌草快	di cao kuai	84
+地乐酚	di le fen	70
+地散磷	di san lin	3
+碘苯腈	dian ben jing	196
+丁草胺	ding cao an	109
+丁草敌	ding cao di	127
+丁烯草胺	ding xi cao an	108
+毒草胺	du cao an	96
+噁草酮	e cao tong	151
+噁嗪草酮	e qin cao tong	8
+二苯基杂环类	er ben ji za huan lei	185
+二苯醚类	er ben mi lei	171
+二丙烯草胺	er bing xi cao an	111
+二甲草胺	er jia cao an	105
+二甲吩草胺	er jia fen cao an	104
+二硫代磷酸酯	er liu dai lin suan zhi	4
+二硝酚	er xiao fen	72
+二硝基苯酚类	er xiao ji ben fen lei	73
+伐草快	fa cao kuai	83
+番茄红素环化酶抑制剂	fan qie hong su huan hua mei yi zhi ji	34
+芳胺丙酸	fang an bing suan	26
+芳基甲酸类	fang ji jia suan lei	89
+砜吡草唑	feng bi cao zuo	132
+氟胺草唑	fu an cao zuo	44
+氟吡草酮	fu bi cao tong	59
+氟吡草腙钠盐	fu bi cao zong na yan	88
+氟吡酰草胺	fu bi xian cao an	176
+氟丙咪草酯	fu bing mi cao zhi	157
+呋草黄	fu cao huang	135
+氟草敏	fu cao min	180
+呋草酮	fu cao tong	183
+氟除草醚	fu chu cao mi	164
+氟啶草酮	fu ding cao tong	184
+氟丁酰草胺	fu ding xian cao an	178
+氟咯草酮	fu ge cao tong	181
+氟磺胺草醚	fu huang an cao mi	163
+氟磺酰草胺	fu huang xian cao an	1
+氟嘧硫草酯	fu mi liu cao zhi	148
+氟噻草胺	fu sai cao an	103
+氟烯草酯	fu xi cao zhi	155
+甘氨酸	gan an suan	192
+高效麦草伏	gao xiao mai cao fu	25
+庚酰草胺	geng xian cao an	10
+谷氨酰胺合成酶抑制剂	gu an xian an he cheng mei yi zhi ji	190
+光系统电子转移抑制剂	guang xi tong dian zi zhuan yi yi zhi ji	86
+禾草丹	he cao dan	118
+禾草敌	he cao di	122
+禾草畏	he cao wei	123
+合成酶抑制剂	he cheng mei yi zhi ji	193
+合成抑制剂	he cheng yi zhi ji	175
+环草敌	huan cao di	126
+环庚草醚	huan geng cao mi	41
+环磺酮	huan huang tong	55
+环戊噁草酮	huan wu e cao tong	150
+环氧乙烷类	huan yang yi wan lei	131
+磺苯氟草酮	huang ben fu cao tong	56
+磺草灵	huang cao ling	91
+磺草酮	huang cao tong	57
+甲草胺	jia cao an	112
+甲磺草胺	jia huang cao an	144
+甲基杀草隆	jia ji sha cao long	11
+甲基砷酸钠	jia ji shen suan na	9
+甲硫唑草啉	jia liu zuo cao lin	40
+甲羧除草醚	jia suo chu cao mi	169
+甲氧除草醚	jia yang chu cao mi	168
+甲氧噻草胺	jia yang sai cao an	93
+解偶联剂	jie ou lian ji	74
+睛类	jing lei	199
+腈类	jing lei	48
+克草敌	ke cao di	120
+硫代氨基甲酸酯类	liu dai an ji jia suan zhi lei	128
+氯苯胺灵	lv ben an ling	77
+氯代羧酸类	lv dai suo suan lei	22
+氯硫酰草胺	lv liu xian cao an	47
+氯炔灵	lv que ling	78
+氯乙酰胺类	lv yi xian an lei	114
+茅草枯	mao cao ku	21
+灭草敌	mie cao di	115
+灭草环	mie cao huan	129
+灭草灵	mie cao ling	75
+灭藻醌	mie zao kun	5
+牧草胺	mu cao an	23
+萘丙胺	nai bing an	28
+萘草胺	nai cao an	87
+哌草丹	pai cao dan	125
+哌草磷	pai cao lin	98
+坪草丹	ping cao dan	121
+其他	qi ta	18
+嗪草酸甲酯	qin cao suan jia zhi	153
+壬酸	ren suan	7
+乳氟禾草灵	ru fu he cao ling	162
+三氟草嗪	san fu cao qin	147
+三氟甲基磺酰胺	san fu jia ji huang xian an	2
+三氟羧草醚	san fu suo cao mi	170
+三氟硝草醚	san fu xiao cao mi	166
+三氯乙酸	san lv yi suan	19
+三嗪氟草胺	san qin fu cao an	51
+三酮类	san tong lei	61
+三唑	san zuo	33
+三唑甲酰胺	san zuo jia xian an	45
+莎稗磷	sha bai lin	110
+杀草隆	sha cao long	14
+杀草强	sha cao qiang	32
+杀木膦	sha mu lin	12
+生长素运输抑制剂	sheng zhang su yun shu yi zhi ji	90
+双苯酰草胺	shuang ben xian cao an	29
+双丙氨酰膦	shuang bing an xian lin	188
+双环磺草酮	shuang huan huang cao tong	60
+双酰草胺	shuang xian cao an	79
+双唑草腈	shuang zuo cao jing	143
+四氯丙酸	si lv bing suan	20
+四唑酰草胺	si zuo xian cao an	137
+特乐酚	te le fen	69
+烷基三嗪类	wan ji san qin lei	53
+未知	wei zhi	31
+戊硝酚	wu xiao fen	71
+烯草胺	xi cao an	99
+纤维素合成抑制剂	xian wei su he cheng yi zhi ji	54
+硝磺草酮	xiao huang cao tong	58
+溴苯腈	xiu ben jing	197
+溴丁酰草胺	xiu ding xian cao an	17
+溴酚肟	xiu fen wo	198
+燕麦灵	yan mai ling	80
+野燕枯	ye yan ku	15
+野燕畏	ye yan wei	116
+异丙草胺	yi bing cao an	95
+异丙甲草胺	yi bing jia cao an	100
+乙草胺	yi cao an	113
+异丁草胺	yi ding cao an	107
+异噁草松	yi e cao song	173
+异噁酰草胺	yi e xian cao an	49
+异噁唑草酮	yi e zuo cao tong	67
+异噁唑啉	yi e zuo lin	133
+异恶唑啉酮	yi e zuo lin tong	174
+乙酸氟草醚	yi suan fu cao mi	165
+乙酰胺类	yi xian an lei	30
+乙酰甲草胺	yi xian jia cao an	106
+乙氧苯草胺	yi yang ben cao an	13
+乙氧呋草黄	yi yang fu cao huang	134
+乙氧氟草醚	yi yang fu cao mi	160
+抑制八氢番茄红素脱氢酶	yi zhi ba qing fan qie hong su tuo qing mei	186
+抑制剂	yi zhi ji	172
+抑制剂异噁唑类	yi zhi ji yi e zuo lei	68
+抑制尿黑酸茄尼酯转移酶	yi zhi niao hei suan qie ni zhi zhuan yi mei	36
+抑制丝氨酸苏氨酸蛋白磷酸酶	yi zhi si an suan su an suan dan bai lin suan mei	39
+抑制微管组织	yi zhi wei guan zu zhi	82
+抑制脂肪酸硫酯酶	yi zhi zhi fang suan liu zhi mei	43
+茵草敌	yin cao di	124
+茚草酮	yin cao tong	130
+茵多酸	yin duo suan	38
+吲哚酮草酯	yin duo tong cao zhi	156
+茚嗪氟草胺	yin qin fu cao an	52
+仲草丹	zhong cao dan	117
+唑草胺	zuo cao an	138
+唑草酮	zuo cao tong	145
+唑啶草酮	zuo ding cao tong	158
+唑基甲酰胺	zuo ji jia xian an	139

@@ -1,0 +1,14 @@
+# 词库名称: 冠恒
+# 词库分类: 通信与无线电
+# 词库描述: 公司用
+# 词条样例: 增高架、冠恒、通信杆、地脚螺丝、支撑杆
+# 解析词数: 7
+# 解析异常: 0
+
+地脚螺丝	di jiao luo si	5
+地锚	di mao	6
+冠恒	guan heng	7
+角钢塔	jiao gang ta	3
+通信杆	tong xin gan	4
+增高架	zeng gao jia	1
+支撑杆	zhi cheng gan	2

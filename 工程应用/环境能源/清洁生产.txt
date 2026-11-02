@@ -1,0 +1,13 @@
+# 词库名称: 清洁生产
+# 词库分类: 环境能源
+# 词库描述: 清洁生产相关专用词
+# 词条样例: 尾砂、精矿、精砂、真空过滤机、球磨机、螺旋分级机
+# 解析词数: 6
+# 解析异常: 0
+
+精矿	jing kuang	5
+精砂	jing sha	4
+螺旋分级机	luo xuan fen ji ji	1
+球磨机	qiu mo ji	2
+尾砂	wei sha	6
+真空过滤机	zhen kong guo lv ji	3

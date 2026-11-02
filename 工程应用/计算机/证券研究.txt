@@ -1,0 +1,12 @@
+# 词库名称: 证券研究
+# 词库分类: 人工智能
+# 词库描述: 证券研究
+# 词条样例: 业务定位和应用场景、概念题材、营收构成和占比、竞争对手和市占率、控制权关系
+# 解析词数: 5
+# 解析异常: 0
+
+概念题材	gai nian ti cai	4
+竞争对手和市占率	jing zheng dui shou he shi zhan lv	2
+控制权关系	kong zhi quan guan xi	1
+业务定位和应用场景	ye wu ding wei he ying yong chang jing	5
+营收构成和占比	ying shou gou cheng he zhan bi	3

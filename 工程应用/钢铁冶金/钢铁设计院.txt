@@ -1,0 +1,12 @@
+# 词库名称: 钢铁设计院
+# 词库分类: 钢铁冶金
+# 词库描述: 钢铁企业业务往来
+# 词条样例: 电磁给油器集成、流量传感器、压力传感器、主控柜、电缆线
+# 解析词数: 5
+# 解析异常: 0
+
+电磁给油器集成	dian ci gei you qi ji cheng	5
+电缆线	dian lan xian	1
+流量传感器	liu liang chuan gan qi	4
+压力传感器	ya li chuan gan qi	3
+主控柜	zhu kong gui	2

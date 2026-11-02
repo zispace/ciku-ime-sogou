@@ -1,0 +1,12 @@
+# 词库名称: 小溅
+# 词库分类: 建筑
+# 词库描述: 工程应用语言
+# 词条样例: 道路与桥梁、公路工程隧道、路面基层、排水工程、工程概预算
+# 解析词数: 5
+# 解析异常: 0
+
+道路与桥梁	dao lu yu qiao liang	5
+工程概预算	gong cheng gai yu suan	1
+公路工程隧道	gong lu gong cheng sui dao	4
+路面基层	lu mian ji ceng	3
+排水工程	pai shui gong cheng	2

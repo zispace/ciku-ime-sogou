@@ -1,0 +1,12 @@
+# 词库名称: 河南和青电力工程有限公司
+# 词库分类: 电力电气
+# 词库描述: 河南和青电力工程有限公司
+# 词条样例: 河南和青电力工程有限公司、和青电力、河南和青电力、和青、河南和青
+# 解析词数: 5
+# 解析异常: 0
+
+河南和青	he nan he qing	1
+河南和青电力	he nan he qing dian li	3
+河南和青电力工程有限公司	he nan he qing dian li gong cheng you xian gong si	5
+和青	he qing	2
+和青电力	he qing dian li	4

@@ -1,0 +1,16 @@
+# 词库名称: 统信UOS
+# 词库分类: 软件
+# 词库描述: 统信UOS操作系统相关
+# 词条样例: 统信、统信软件、统信桌面操作系统、磐石、桌面操作系统根社区
+# 解析词数: 9
+# 解析异常: 0
+
+磐石	pan shi	5
+深度科技	shen du ke ji	6
+统信	tong xin	9
+统信开发套件	tong xin kai fa tao jian	2
+统信软件	tong xin ruan jian	8
+统信系统安全接口	tong xin xi tong an quan jie kou	1
+统信学院	tong xin xue yuan	3
+统信桌面操作系统	tong xin zhuo mian cao zuo xi tong	7
+桌面操作系统根社区	zhuo mian cao zuo xi tong gen she qu	4

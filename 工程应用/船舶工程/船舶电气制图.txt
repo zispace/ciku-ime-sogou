@@ -1,0 +1,21 @@
+# 词库名称: 船舶电气制图
+# 词库分类: 船舶工程
+# 词库描述: 本人自用
+# 词条样例: 贴焊、向艉部看、甲板下、俯视图、左视图、肋位号
+# 解析词数: 14
+# 解析异常: 0
+
+俯视图	fu shi tu	8
+俯视图反面	fu shi tu fan mian	6
+后视图	hou shi tu	2
+甲板下	jia ban xia	9
+肋位号	lei wei hao	1
+贴焊	tie han	14
+向艏部看	xiang shou bu kan	13
+向艉部看	xiang wei bu kan	12
+向右舷看	xiang you xian kan	10
+向左舷看	xiang zuo xian kan	11
+仰视图	yang shi tu	7
+右视图	you shi tu	4
+主视图	zhu shi tu	3
+左视图	zuo shi tu	5

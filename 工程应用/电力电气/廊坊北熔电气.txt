@@ -1,0 +1,12 @@
+# 词库名称: 廊坊北熔电气
+# 词库分类: 电力电气
+# 词库描述: 电气热词，行业内经常使用
+# 词条样例: 廊坊北熔电气、北熔电气有限公司、廊坊北熔电气有限公司、中国电气品牌、防风跌落式熔断器
+# 解析词数: 5
+# 解析异常: 0
+
+北熔电气有限公司	bei rong dian qi you xian gong si	4
+防风跌落式熔断器	fang feng die luo shi rong duan qi	1
+廊坊北熔电气	lang fang bei rong dian qi	5
+廊坊北熔电气有限公司	lang fang bei rong dian qi you xian gong si	3
+中国电气品牌	zhong guo dian qi pin pai	2

@@ -1,0 +1,19 @@
+# 词库名称: 抽水蓄能电站
+# 词库分类: 电力电气
+# 词库描述: 抽水蓄能电站基本名词术语
+# 词条样例: 周调节、发电库容、上下水库进出水口、岸塔式进出水口、岸坡式进出水口
+# 解析词数: 12
+# 解析异常: 0
+
+岸坡式进出水口	an po shi jin chu shui kou	1
+岸塔式进出水口	an ta shi jin chu shui kou	2
+侧式进出水口	ce shi jin chu shui kou	4
+抽水蓄能电站	chou shui xu neng dian zhan	12
+发电库容	fa dian ku rong	7
+混合式抽水蓄能电站	hun he shi chou shui xu neng dian zhan	11
+日调节	ri tiao jie	10
+上下水库进出水口	shang xia shui ku jin chu shui kou	5
+输水系统建筑物	shu shui xi tong jian zhu wu	6
+闸门竖井式进出水口	zha men shu jing shi jin chu shui kou	3
+周调节	zhou tiao jie	9
+综合循环效率	zong he xun huan xiao lv	8

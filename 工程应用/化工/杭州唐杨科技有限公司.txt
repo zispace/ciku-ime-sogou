@@ -1,0 +1,12 @@
+# 词库名称: 杭州唐杨科技有限公司
+# 词库分类: 化工
+# 词库描述: 工作专用
+# 词条样例: 评审标准、企业达标标准、标准化要求、主要负责人、评审方法
+# 解析词数: 5
+# 解析异常: 0
+
+标准化要求	biao zhun hua yao qiu	3
+评审标准	ping shen biao zhun	5
+评审方法	ping shen fang fa	1
+企业达标标准	qi ye da biao biao zhun	4
+主要负责人	zhu yao fu ze ren	2

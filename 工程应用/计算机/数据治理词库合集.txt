@@ -1,0 +1,300 @@
+# 词库名称: 数据治理词库合集
+# 词库分类: 其他
+# 词库描述: 数据治理行业的词库，欢迎大家补充。
+# 词条样例: 数据管理、数据资产、元数据、数据分类、参考数据管理
+# 解析词数: 293
+# 解析异常: 0
+
+安全策略制定	an quan ce lue zhi ding	74
+安全审计流程	an quan shen ji liu cheng	77
+安全性审计	an quan xing shen ji	14
+版本管理	ban ben guan li	121
+备份与恢复流程	bei fen yu hui fu liu cheng	88
+本地数据治理委员会	ben di shu ju zhi li wei yuan hui	235
+变革管理	bian ge guan li	264
+变革推动	bian ge tui dong	179
+部署管理	bu shu guan li	118
+参考数据管理	can kao shu ju guan li	276
+操作风险	cao zuo feng xian	5
+操作监控体系	cao zuo jian kong ti xi	82
+操作数据存储	cao zuo shu ju cun chu	95
+成本管理	cheng ben guan li	130
+成本控制	cheng ben kong zhi	30
+成本效益分析	cheng ben xiao yi fen xi	167
+成果评估	cheng guo ping gu	174
+成熟度模型	cheng shu du mo xing	170
+成熟度评估	cheng shu du ping gu	22
+持续改进	chi xu gai jin	173
+处理效率	chu li xiao lv	20
+垂直管理	chui zhi guan li	114
+存储介质选择	cun chu jie zhi xuan ze	89
+存储优化技术	cun chu you hua ji shu	83
+大数据管理	da shu ju guan li	137
+大数据平台	da shu ju ping tai	52
+度量指标	du liang zhi biao	172
+发布管理	fa bu guan li	119
+法规遵从	fa gui zun cong	251
+方法	fang fa	256
+访问控制列表	fang wen kong zhi lie biao	80
+非结构化数据	fei jie gou hua shu ju	187
+分布式管理	fen bu shi guan li	112
+分布式架构	fen bu shi jia gou	100
+分类算法	fen lei suan fa	36
+风险报告	feng xian bao gao	9
+风险管理	feng xian guan li	133
+风险管理计划	feng xian guan li ji hua	29
+风险缓解	feng xian huan jie	160
+风险监控	feng xian jian kong	10
+风险评估	feng xian ping gu	161
+风险识别	feng xian shi bie	162
+风险预警	feng xian yu jing	8
+风险指标	feng xian zhi biao	165
+风险治理框架	feng xian zhi li kuang jia	1
+服务管理	fu wu guan li	116
+复制式模型	fu zhi shi mo xing	246
+改进效果评估	gai jin xiao guo ping gu	11
+高级数据管理专员	gao ji shu ju guan li zhuan yuan	230
+工具	gong ju	257
+工具管理	gong ju guan li	127
+沟通管理	gou tong guan li	124
+沟通计划	gou tong ji hua	177
+关联规则挖掘	guan lian gui ze wa jue	34
+合规	he gui	283
+合规风险	he gui feng xian	6
+合规管理	he gui guan li	134
+合规率	he gui lv	164
+合规性检查	he gui xing jian cha	72
+后期支持	hou qi zhi chi	25
+互操作性标准	hu cao zuo xing biao zhun	54
+回归分析	hui gui fen xi	35
+活动	huo dong	258
+集成模式	ji cheng mo shi	53
+机器学习	ji qi xue xi	190
+机器学习算法	ji qi xue xi suan fa	48
+及时性评估	ji shi xing ping gu	17
+技术风险	ji shu feng xian	4
+技术管理	ji shu guan li	128
+技术数据管理专员	ji shu shu ju guan li zhuan yuan	233
+绩效管理	ji xiao guan li	131
+绩效评估	ji xiao ping gu	171
+绩效指标	ji xiao zhi biao	23
+集中管理	ji zhong guan li	113
+集中式模型	ji zhong shi mo xing	248
+基准比较	ji zhun bi jiao	169
+架构蓝图	jia gou lan tu	107
+架构路线图	jia gou lu xian tu	102
+架构治理	jia gou zhi li	104
+价值管理	jia zhi guan li	132
+价值衡量	jia zhi heng liang	168
+监督	jian du	254
+接口规范	jie kou gui fan	197
+聚类分析	ju lei fen xi	37
+可视化仪表板	ke shi hua yi biao ban	41
+可用性指标	ke yong xing zhi biao	19
+利益相关方分析	li yi xiang guan fang fen xi	178
+利益相关方管理	li yi xiang guan fang guan li	125
+联邦式架构	lian bang shi jia gou	99
+联邦式模型	lian bang shi mo xing	247
+流程优化	liu cheng you hua	126
+流式数据处理	liu shi shu ju chu li	51
+流数据处理	liu shu ju chu li	188
+漏洞管理	lou dong guan li	73
+漏洞扫描	lou dong sao miao	154
+目标	mu biao	260
+内部控制	nei bu kong zhi	159
+培训材料	pei xun cai liao	176
+配置管理	pei zhi guan li	120
+批处理操作	pi chu li cao zuo	85
+批处理集成	pi chu li ji cheng	194
+批处理计算	pi chu li ji suan	50
+企业数据管理专员	qi ye shu ju guan li zhuan yuan	231
+企业数据架构	qi ye shu ju jia gou	111
+人工智能应用	ren gong zhi neng ying yong	40
+商务智能管理	shang wu zhi neng guan li	139
+上线部署	shang xian bu shu	26
+深度学习框架	shen du xue xi kuang jia	39
+身份验证机制	shen fen yan zheng ji zhi	79
+审计跟踪	shen ji gen zong	158
+神经网络模型	shen jing wang luo mo xing	38
+升级管理	sheng ji guan li	135
+声誉风险	sheng yu feng xian	2
+试点项目	shi dian xiang mu	181
+时间规划	shi jian gui hua	31
+事件响应	shi jian xiang ying	157
+实时分析引擎	shi shi fen xi yin qing	43
+实时集成	shi shi ji cheng	195
+实施阶段	shi shi jie duan	175
+实施路线图	shi shi lu xian tu	182
+实施指南	shi shi zhi nan	255
+事务处理管理	shi wu chu li guan li	86
+授权管理	shou quan guan li	78
+首席数据官	shou xi shu ju guan	243
+首席数据管理专员	shou xi shu ju guan li zhuan yuan	229
+数据安全	shu ju an quan	284
+数据安全管理	shu ju an quan guan li	148
+数据安全管理员	shu ju an quan guan li yuan	223
+数据保管人	shu ju bao guan ren	214
+数据标准管理	shu ju biao zhun guan li	151
+数据仓库管理	shu ju cang ku guan li	140
+数据仓库架构	shu ju cang ku jia gou	97
+数据操作管理	shu ju cao zuo guan li	143
+数据抽取	shu ju chou qu	202
+数据存储管理	shu ju cun chu guan li	144
+数据分发模式	shu ju fen fa mo shi	106
+数据分类	shu ju fen lei	278
+数据分区策略	shu ju fen qu ce lue	90
+数据服务化	shu ju fu wu hua	55
+数据复制	shu ju fu zhi	60
+数据管家	shu ju guan jia	240
+数据管理	shu ju guan li	292
+数据管理责任团队	shu ju guan li ze ren tuan dui	236
+数据管理专员	shu ju guan li zhuan yuan	242
+数据归档策略	shu ju gui dang ce lue	87
+数据湖	shu ju hu	192
+数据互操作	shu ju hu cao zuo	274
+数据互操作管理	shu ju hu cao zuo guan li	141
+数据湖架构	shu ju hu jia gou	98
+数据集成	shu ju ji cheng	275
+数据集成管理	shu ju ji cheng guan li	142
+数据集市架构	shu ju ji shi jia gou	96
+数据架构	shu ju jia gou	289
+数据架构管理	shu ju jia gou guan li	146
+数据架构师	shu ju jia gou shi	228
+数据加密技术	shu ju jia mi ji shu	81
+数据加载	shu ju jia zai	200
+数据监护人	shu ju jian hu ren	216
+数据监控机制	shu ju jian kong ji zhi	66
+数据建模管理	shu ju jian mo guan li	145
+数据建模师	shu ju jian mo shi	227
+数据接口管理	shu ju jie kou guan li	56
+数据可视化	shu ju ke shi hua	183
+数据可信度评估	shu ju ke xin du ping gu	63
+数据科学	shu ju ke xue	186
+数据科学管理	shu ju ke xue guan li	138
+数据库管理员	shu ju ku guan li yuan	226
+数据库实例管理	shu ju ku shi li guan li	91
+数据利益相关方	shu ju li yi xiang guan fang	219
+数据联邦	shu ju lian bang	61
+数据流设计	shu ju liu she ji	110
+数据流映射	shu ju liu ying she	199
+数据路由	shu ju lu you	193
+数据伦理	shu ju lun li	282
+数据模型	shu ju mo xing	273
+数据目录	shu ju mu lu	279
+数据迁移	shu ju qian yi	59
+数据清除机制	shu ju qing chu ji zhi	84
+数据清洗流程	shu ju qing xi liu cheng	69
+数据生产者	shu ju sheng chan zhe	217
+数据生命周期	shu ju sheng ming zhou qi	281
+数据受托人	shu ju shou tuo ren	215
+数据所有者	shu ju suo you zhe	241
+数据探索	shu ju tan suo	185
+数据探索工具	shu ju tan suo gong ju	42
+数据同步	shu ju tong bu	196
+数据脱敏方法	shu ju tuo min fang fa	76
+数据挖掘	shu ju wa jue	191
+数据挖掘技术	shu ju wa jue ji shu	49
+数据文化	shu ju wen hua	262
+数据消费者	shu ju xiao fei zhe	218
+数据虚拟化	shu ju xu ni hua	93
+数据血缘	shu ju xue yuan	280
+数据血缘分析	shu ju xue yuan fen xi	103
+数据血缘追踪	shu ju xue yuan zhui zong	58
+数据沿袭分析	shu ju yan xi fen xi	57
+数据隐私	shu ju yin si	285
+数据隐私管理	shu ju yin si guan li	147
+数据战略	shu ju zhan lue	290
+数据整合模式	shu ju zheng he mo shi	105
+数据制度制定	shu ju zhi du zhi ding	152
+数据治理	shu ju zhi li	293
+数据治理办公室	shu ju zhi li ban gong shi	238
+数据治理变革管理	shu ju zhi li bian ge guan li	207
+数据治理倡导者	shu ju zhi li chang dao zhe	220
+数据治理成熟度	shu ju zhi li cheng shu du	267
+数据治理分析师	shu ju zhi li fen xi shi	222
+数据治理风险评	shu ju zhi li feng xian ping	203
+数据治理沟通	shu ju zhi li gou tong	209
+数据治理规划	shu ju zhi li gui hua	213
+数据治理合规检查	shu ju zhi li he gui jian cha	204
+数据治理价值	shu ju zhi li jia zhi	245
+数据治理监控	shu ju zhi li jian kong	211
+数据治理可持续性	shu ju zhi li ke chi xu xing	244
+数据治理框架	shu ju zhi li kuang jia	272
+数据治理路线图	shu ju zhi li lu xian tu	269
+数据治理培训	shu ju zhi li pei xun	208
+数据治理评估	shu ju zhi li ping gu	266
+数据治理审计	shu ju zhi li shen ji	210
+数据治理升级	shu ju zhi li sheng ji	205
+数据治理实施	shu ju zhi li shi shi	212
+数据治理委员会	shu ju zhi li wei yuan hui	239
+数据治理问题管理	shu ju zhi li wen ti guan li	206
+数据治理协调员	shu ju zhi li xie tiao yuan	221
+数据治理原则	shu ju zhi li yuan ze	271
+数据治理运营模型	shu ju zhi li yun ying mo xing	249
+数据治理战略	shu ju zhi li zhan lue	270
+数据治理章程	shu ju zhi li zhang cheng	268
+数据治理指标	shu ju zhi li zhi biao	265
+数据治理指导委员会	shu ju zhi li zhi dao wei yuan hui	237
+数据质量	shu ju zhi liang	286
+数据质量得分	shu ju zhi liang de fen	21
+数据质量分析师	shu ju zhi liang fen xi shi	225
+数据质量管理	shu ju zhi liang guan li	150
+数据质量维度	shu ju zhi liang wei du	71
+数据转换	shu ju zhuan huan	201
+数据资产	shu ju zi chan	291
+数据资产估值	shu ju zi chan gu zhi	250
+数据资产映射	shu ju zi chan ying she	108
+水平管理	shui ping guan li	115
+算法模型	suan fa mo xing	184
+投资回报率	tou zi hui bao lv	166
+图像识别技术	tu xiang shi bie ji shu	45
+推广策略	tui guang ce lue	180
+完整性度量	wan zheng xing du liang	18
+微服务架构	wei fu wu jia gou	92
+威胁建模	wei xie jian mo	153
+文档管理	wen dang guan li	122
+问题管理	wen ti guan li	252
+项目管理	xiang mu guan li	33
+消息队列	xiao xi dui lie	198
+协调型数据管理专员	xie tiao xing shu ju guan li zhuan yuan	232
+验收标准	yan shou biao zhun	27
+业务连续性	ye wu lian xu xing	156
+业务驱动因素	ye wu qu dong yin su	261
+业务数据管理专员	ye wu shu ju guan li zhuan yuan	234
+业务术语表	ye wu shu yu biao	287
+一致性检查	yi zhi xing jian cha	15
+隐私保护策略	yin si bao hu ce lue	75
+隐私保护度	yin si bao hu du	13
+应急计划	ying ji ji hua	7
+用户满意度	yong hu man yi du	163
+优化迭代	you hua die dai	24
+预测分析	yu ce fen xi	189
+预测分析模型	yu ce fen xi mo xing	47
+语音分析工具	yu yin fen xi gong ju	44
+元数据	yuan shu ju	288
+元数据管理	yuan shu ju guan li	149
+元数据管理员	yuan shu ju guan li yuan	224
+原则	yuan ze	259
+云数据管理	yun shu ju guan li	136
+运维管理	yun wei guan li	117
+灾难恢复	zai nan hui fu	155
+战略风险	zhan lue feng xian	3
+治理覆盖率	zhi li fu gai lv	12
+质量报告生成	zhi liang bao gao sheng cheng	67
+质量保证	zhi liang bao zheng	28
+质量度量指标	zhi liang du liang zhi biao	70
+质量改进措施	zhi liang gai jin cuo shi	65
+质量规则定义	zhi liang gui ze ding yi	68
+质量阈值设定	zhi liang yu zhi she ding	64
+质量治理框架	zhi liang zhi li kuang jia	62
+知识管理	zhi shi guan li	123
+执行	zhi xing	253
+中心化架构	zhong xin hua jia gou	101
+主数据管理	zhu shu ju guan li	277
+主数据管理架构	zhu shu ju guan li jia gou	94
+主题域划分	zhu ti yu hua fen	109
+准确性校验	zhun que xing jiao yan	16
+自然语言处理	zi ran yu yan chu li	46
+资源分配	zi yuan fen pei	32
+资源管理	zi yuan guan li	129
+组织变革管理	zu zhi bian ge guan li	263

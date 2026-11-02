@@ -1,0 +1,17 @@
+# 词库名称: 机运工区
+# 词库分类: 其它
+# 词库描述: 111222
+# 词条样例: 主井大门、绕道、泵房、顶盘、中三轨道暗斜井绞车房、上山
+# 解析词数: 10
+# 解析异常: 0
+
+泵房	beng fang	7
+变电所	bian dian suo	2
+顶盘	ding pan	5
+东泵房	dong beng fang	6
+付井大门	fu jing da men	9
+轨道暗斜井绞车房	gui dao an xie jing jiao che fang	3
+绕道	rao dao	8
+上山	shang shan	1
+中三轨道暗斜井绞车房	zhong san gui dao an xie jing jiao che fang	4
+主井大门	zhu jing da men	10

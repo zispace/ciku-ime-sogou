@@ -1,0 +1,40 @@
+# 词库名称: 网络优化工程师前后台（网优）
+# 词库分类: 通信与无线电
+# 词库描述: 网优
+# 词条样例: 时隙、下载速率、上传速率、网络拓扑、冗余、基线
+# 解析词数: 33
+# 解析异常: 0
+
+测试	ce shi	12
+带宽	dai kuan	3
+单验	dan yan	13
+丢包率	diu bao lv	5
+抖动	dou dong	4
+负载均衡	fu zai jun heng	33
+高负荷	gao fu he	32
+基带板	ji dai ban	26
+基线	ji xian	18
+零信任	ling xin ren	11
+漏缆	lou lan	22
+路由协议	lu you xie yi	1
+频谱分析	pin pu fen xi	15
+容量规划	rong liang gui hua	9
+冗余	rong yu	19
+上传速率	shang chuan su lv	28
+升级扩容	sheng ji kuo rong	8
+时隙	shi xi	31
+时延	shi yan	6
+数据质差	shu ju zhi cha	23
+隧道	sui dao	21
+天馈调整	tian kui tiao zheng	30
+天线	tian xian	27
+吞吐量	tun tu liang	7
+吞吐率	tun tu lv	2
+网络拓扑	wang luo tuo pu	20
+无线优化	wu xian you hua	16
+下载速率	xia zai su lv	29
+信道干扰	xin dao gan rao	14
+性能评估	xing neng ping gu	10
+语音质差	yu yin zhi cha	24
+主控板	zhu kong ban	25
+抓包	zhua bao	17

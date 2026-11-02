@@ -1,0 +1,26 @@
+# 词库名称: 改性尼龙
+# 词库分类: 化工
+# 词库描述: 改性尼龙是以尼龙（聚酰胺）为基料，通过物理或化学改性制成的工程塑料颗粒，属于工程塑料中的重要品类。其通过添加玻璃纤维、增韧剂、阻燃剂等助剂或调整工艺参数，形成增强、增韧、耐磨、阻燃、导电等类型，具有高热变形温度、高机械强度、耐化学腐蚀及尺寸稳定性等特点，广泛应用于汽车、机械、电子电气及纺织等领域。
+# 词条样例: 改性工程塑料、增强阻燃尼龙、腾越明星产品、高耐磨尼龙材料、阻燃导电尼龙
+# 解析词数: 19
+# 解析异常: 0
+
+变色尼龙料	bian se ni long liao	4
+改性工程塑料	gai xing gong cheng su liao	19
+改性尼龙	gai xing ni long	18
+高耐磨尼龙材料	gao nai mo ni long cai liao	7
+抗静电尼龙	kang jing dian ni long	10
+耐磨尼龙	nai mo ni long	11
+腾越明星产品	teng yue ming xing chan pin	8
+腾越新材改性尼龙	teng yue xin cai gai xing ni long	2
+腾越新材增强尼龙	teng yue xin cai zeng qiang ni long	1
+徐州腾越新材	xu zhou teng yue xin cai	3
+增强高温尼龙	zeng qiang gao wen ni long	9
+增强尼龙	zeng qiang ni long	17
+增强增韧尼龙	zeng qiang zeng ren ni long	14
+增强阻燃尼龙	zeng qiang zu ran ni long	13
+增韧尼龙	zeng ren ni long	16
+增韧阻燃尼龙	zeng ren zu ran ni long	12
+阻燃导电尼龙	zu ran dao dian ni long	5
+阻燃抗静电尼龙	zu ran kang jing dian ni long	6
+阻燃尼龙	zu ran ni long	15

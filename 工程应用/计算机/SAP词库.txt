@@ -1,0 +1,85 @@
+# 词库名称: SAP词库
+# 词库分类: 软件
+# 词库描述: SAP名词
+# 词条样例: 成本对象、成本中心、利润中心、国家科目表、记账码、字段状态组
+# 解析词数: 78
+# 解析异常: 0
+
+报工	bao gong	37
+备选统驭科目	bei xuan tong yu ke mu	64
+标准价	biao zhun jia	17
+标准价格标记	biao zhun jia ge biao ji	12
+标准价格发布	biao zhun jia ge fa bu	11
+标准价格计算变式	biao zhun jia ge ji suan bian shi	13
+标准清账	biao zhun qing zhang	50
+部分清账	bu fen qing zhang	48
+长期待摊费用	chang qi dai tan fei yong	44
+成本对象	cheng ben dui xiang	78
+成本收集器	cheng ben shou ji qi	42
+成本收集器结算	cheng ben shou ji qi jie suan	28
+成本中心	cheng ben zhong xin	77
+单边凭证	dan bian ping zheng	54
+单级价格差异	dan ji jia ge cha yi	8
+到期日	dao qi ri	61
+对账	dui zhang	52
+多级价格差异	duo ji jia ge cha yi	7
+发票校验	fa piao jiao yan	57
+费用分割	fei yong fen ge	32
+费用分配	fei yong fen pei	34
+费用分摊	fei yong fen tan	33
+费用归集	fei yong gui ji	35
+分割评估	fen ge ping gu	1
+分类账	fen lei zhang	60
+工序	gong xu	40
+工艺路线	gong yi lu xian	41
+工作中心	gong zuo zhong xin	39
+固定资产	gu ding zi chan	46
+国家科目表	guo jia ke mu biao	70
+过账凭证	guo zhang ping zheng	53
+过账期间	guo zhang qi jian	67
+过账日期	guo zhang ri qi	68
+计划参数文件	ji hua can shu wen jian	22
+计算实际作业价格	ji suan shi ji zuo ye jia ge	31
+集团科目表	ji tuan ke mu biao	71
+记账码	ji zhang ma	69
+价格差异	jia ge cha yi	9
+价格差异还原	jia ge cha yi huan yuan	6
+结算	jie suan	26
+结算参数文件	jie suan can shu wen jian	20
+结算规则	jie suan gui ze	38
+科目余额表	ke mu yu e biao	58
+利润中心	li run zhong xin	76
+利润中心价	li run zhong xin jia	15
+利润中心评估	li run zhong xin ping gu	4
+利润中心转移定价	li run zhong xin zhuan yi ding jia	14
+内部订单	nei bu ding dan	75
+批次分割	pi ci fen ge	2
+平行分类账	ping xing fen lei zhang	3
+清账	qing zhang	51
+生产订单	sheng chan ding dan	43
+生产订单结算	sheng chan ding dan jie suan	29
+剩余清账	sheng yu qing zhang	49
+实际成本还原	shi ji cheng ben huan yuan	5
+特别总账标识	te bie zong zhang biao zhi	65
+统驭科目	tong yu ke mu	66
+投资参数文件	tou zi can shu wen jian	23
+网络参数文件	wang luo can shu wen jian	18
+网络作业	wang luo zuo ye	24
+物料分类账	wu liao fen lei zhang	10
+无形资产	wu xing zi chan	45
+项目结算	xiang mu jie suan	27
+销售订单结算	xiao shou ding dan jie suan	25
+移动平均价	yi dong ping jun jia	16
+应收发票	ying shou fa piao	56
+预算参数文件	yu suan can shu wen jian	21
+预制凭证	yu zhi ping zheng	55
+原因代码	yuan yin dai ma	62
+运营科目表	yun ying ke mu biao	72
+在建工程	zai jian gong cheng	47
+状态参数文件	zhuang tai can shu wen jian	19
+字段状态组	zi duan zhuang tai zu	63
+总账	zong zhang	59
+作业计划价格	zuo ye ji hua jia ge	73
+作业价格重估	zuo ye jia ge chong gu	30
+作业类型	zuo ye lei xing	74
+作业类型计划价格	zuo ye lei xing ji hua jia ge	36

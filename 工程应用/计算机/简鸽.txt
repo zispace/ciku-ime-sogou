@@ -1,0 +1,12 @@
+# 词库名称: 简鸽
+# 词库分类: 软件
+# 词库描述: 简鸽词条
+# 词条样例: 简鸽、简鸽通讯录、简鸽移动名片、简鸽名片、移动名片
+# 解析词数: 5
+# 解析异常: 0
+
+简鸽	jian ge	5
+简鸽名片	jian ge ming pian	2
+简鸽通讯录	jian ge tong xun lu	4
+简鸽移动名片	jian ge yi dong ming pian	3
+移动名片	yi dong ming pian	1

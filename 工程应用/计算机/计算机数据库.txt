@@ -1,0 +1,44 @@
+# 词库名称: 计算机数据库
+# 词库分类: 其他
+# 词库描述: gitee.com/EVE-Online/NewEdenStore/blob/develop/database
+# 词条样例: 文档访问定义、小窗口、小配件、输出、知识获取、机器
+# 解析词数: 37
+# 解析异常: 0
+
+半序集	ban xu ji	25
+比特问题	bi te wen ti	18
+标记	biao ji	8
+标签	biao qian	20
+标志	biao zhi	7
+等待光标	deng dai guang biao	4
+对象	dui xiang	17
+分布	fen bu	29
+附加	fu jia	35
+后面的	hou mian de	33
+后退	hou tui	34
+机器	ji qi	19
+结构化文档和数据通用格式	jie gou hua wen dang he shu ju tong yong ge shi	3
+杰克逊方法	jie ke xun fang fa	22
+径向基函数方法	jing xiang ji han shu fang fa	11
+客体	ke ti	14
+目标	mu biao	16
+企业应用集成	qi ye ying yong ji cheng	30
+输出	shu chu	23
+数据库管理系统	shu ju ku guan li xi tong	13
+输入	shu ru	24
+添加	tian jia	36
+调佣约定	tiao yong yue ding	32
+文档访问定义	wen dang fang wen ding yi	31
+无环超图	wu huan chao tu	2
+物体	wu ti	15
+系统管理员	xi tong guan li yuan	10
+小窗口	xiao chuang kou	27
+小配件	xiao pei jian	26
+协调通用时间	xie tiao tong yong shi jian	6
+有效的	you xiao de	5
+扎德模糊逻辑	zha de mo hu luo ji	1
+制表符	zhi biao fu	9
+质量保证	zhi liang bao zheng	12
+知识获取	zhi shi huo qu	21
+追加	zhui jia	37
+组件	zu jian	28

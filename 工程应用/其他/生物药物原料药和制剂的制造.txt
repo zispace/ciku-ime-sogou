@@ -1,0 +1,251 @@
+# 词库名称: 生物药物原料药和制剂的制造
+# 词库分类: 其它
+# 词库描述: 生物药物原料药和制剂的制造常用的生产和工艺词汇
+# 词条样例: 质粒DNA、宿主细胞的转染、主细胞库、抗体纯化、细胞培养技术、下游纯化
+# 解析词数: 244
+# 解析异常: 0
+
+胺基	an ji	138
+氨基酸聚合物链折叠	an ji suan ju he wu lian zhe die	223
+靶蛋白	ba dan bai	130
+半胱氨酸	ban guang an suan	151
+包膜逆转录病毒	bao mo ni zhuan lu bing du	53
+胞内包涵体	bao nei bao han ti	81
+标称分子量截留	biao cheng fen zi liang jie liu	20
+标记基因	biao ji ji yin	104
+表面暴露程度	biao mian bao lu cheng du	213
+表面等离子体共振	biao mian deng li zi ti gong zhen	114
+病毒对数降低值	bing du dui shu jiang di zhi	29
+病毒过滤	bing du guo lv	33
+病毒截留过滤器	bing du jie liu guo lv qi	28
+饼块	bing kuai	162
+伯胺基	bo an ji	216
+波浪生物反应器	bo lang sheng wu fan ying qi	87
+捕获	bu huo	80
+补料分批培养	bu liao fen pi pei yang	85
+操作稳健性	cao zuo wen jian xing	35
+侧链酰胺基团	ce lian xian an ji tuan	157
+差示扫描量热法	cha shi sao miao liang re fa	115
+产物滴度	chan wu di du	93
+超滤和渗滤	chao lv he shen lv	22
+潮霉素	chao mei su	110
+沉降和离心	chen jiang he li xin	74
+成核	cheng he	166
+重组人透明质酸酶	chong zu ren tou ming zhi suan mei	12
+重组腺病毒	chong zu xian bing du	238
+错流过滤	cuo liu guo lv	66
+错误折叠	cuo wu zhe die	178
+大尺寸色谱珠	da chi cun se pu zhu	62
+大型包膜病毒	da xing bao mo bing du	58
+大型生产反应器	da xing sheng chan fan ying qi	86
+蛋白水解	dan bai shui jie	160
+单克隆抗体	dan ke long kang ti	243
+等电点	deng dian dian	181
+等电聚焦	deng dian ju jiao	122
+等渗氯化钠溶液复溶	deng shen lv hua na rong ye fu rong	17
+等渗葡萄糖溶液复溶	deng shen pu tao tang rong ye fu rong	16
+第二轮亚克隆	di er lun ya ke long	91
+缔合状态	di he zhuang tai	113
+低聚体	di ju ti	174
+电穿孔法	dian chuan kong fa	99
+电离常数	dian li chang shu	214
+电容式真空计	dian rong shi zhen kong ji	7
+动态光散射	dong tai guang san she	129
+多克隆抗体	duo ke long kang ti	198
+多模式色谱	duo mo shi se pu	24
+二级结构	er ji jie gou	220
+二聚体	er ju ti	176
+二硫键	er liu jian	201
+二硫苏糖醇	er liu su tang chun	118
+二乙氨基乙基	er yi an ji yi ji	41
+反义寡核苷酸	fan yi gua he gan suan	241
+非酶促糖化	fei mei cu tang hua	137
+酚基	fen ji	144
+分析超速离心	fen xi chao su li xin	135
+分子排阻色谱	fen zi pai zu se pu	133
+脯氨酸	fu an suan	155
+傅里叶变换红外光谱	fu li ye bian huan hong wai guang pu	125
+复溶	fu rong	161
+干扰技术	gan rao ji shu	240
+高蛋白滴度	gao dan bai di du	89
+高分离效率	gao fen li xiao lv	82
+工艺剪切	gong yi jian qie	19
+谷氨酰胺	gu an xian an	158
+固相合成	gu xiang he cheng	6
+关键质量属性	guan jian zhi liang shu xing	3
+胱氨酸	guang an suan	141
+过程分析技术	guo cheng fen xi ji shu	5
+核酸药物	he suan yao wu	10
+恒定区	heng ding qu	200
+候选克隆评价与建库	hou xuan ke long ping jia yu jian ku	90
+互补决定区	hu bu jue ding qu	59
+缓冲液交换技术	huan chong ye jiao huan ji shu	229
+还原糖	huan yuan tang	140
+磺酸基	huang suan ji	37
+混合模式色谱	hun he mo shi se pu	23
+霍夫迈斯特系列	huo fu mai si te xi lie	26
+基线逆转录病毒载量	ji xian ni zhuan lu bing du zai liang	30
+基因	ji yin	103
+基因治疗方法	ji yin zhi liao fang fa	239
+甲氨蝶呤	jia an die ling	96
+加标研究	jia biao yan jiu	31
+甲硫氨酸	jia liu an suan	147
+甲硫氨酸亚砜胺	jia liu an suan ya feng an	95
+剪切应力	jian qie ying li	168
+碱性变体	jian xing bian ti	120
+交联琼脂糖	jiao lian qiong zhi tang	27
+胶体稳定性	jiao ti wen ding xing	172
+截留液	jie liu ye	69
+界面应力	jie mian ying li	165
+精纯	jing chun	77
+净电荷	jing dian he	182
+精制	jing zhi	78
+聚苯乙烯	ju ben yi xi	45
+聚丙烯酰胺	ju bing xi xian an	44
+局部酸浓度过高	ju bu suan nong du guo gao	56
+聚合性质	ju he xing zhi	236
+聚集速率	ju ji su lv	169
+聚集体	ju ji ti	173
+聚甲基丙烯酸酯	ju jia ji bing xi suan zhi	46
+抗体纯化	kang ti chun hua	231
+抗体药物偶联物	kang ti yao wu ou lian wu	242
+抗原结合区	kang yuan jie he qu	199
+可变区	ke bian qu	196
+可开发性评估	ke kai fa xing ping gu	2
+克隆扩增与筛选	ke long kuo zeng yu shai xuan	92
+空化	kong hua	167
+空间折叠	kong jian zhe die	212
+拉曼光谱	la man guang pu	124
+赖氨酸	lai an suan	139
+酪氨酸	lao an suan	145
+离子促变序列	li zi cu bian xu lie	25
+离子交换色谱	li zi jiao huan se pu	51
+离子强度	li zi qiang du	171
+链道酶	lian dao mei	9
+联免疫吸附测定	lian mian yi xi fu ce ding	131
+磷酸钙沉淀法	lin suan gai chen dian fa	100
+磷酸三正丁酯	lin suan san zheng ding zhi	54
+流穿模式	liu chuan mo shi	36
+流化床	liu hua chuang	64
+硫醚	liu mi	146
+流体动力学	liu ti dong li xue	132
+螺旋	luo xuan	211
+慢速注射泵	man su zhu she beng	13
+咪唑基	mi zuo ji	148
+免疫反应蛋白质	mian yi fan ying dan bai zhi	206
+免疫球蛋白	mian yi qiu dan bai	207
+免疫原性	mian yi yuan xing	192
+免疫组织化学	mian yi zu zhi hua xue	197
+目的转基因	mu di zhuan ji yin	107
+囊性纤维化患者	nang xing xian wei hua huan zhe	15
+内源性荧光	nei yuan xing ying guang	127
+凝胶电泳	ning jiao dian yong	180
+凝胶过滤色谱	ning jiao guo lv se pu	134
+凝聚和聚集	ning ju he ju ji	164
+浓度递增	nong du di zeng	97
+培养基的澄清	pei yang ji de cheng qing	75
+膨胀床	peng zhang chuang	63
+皮拉尼真空计	pi la ni zhen kong ji	8
+启动子	qi dong zi	106
+嵌合抗体	qian he kang ti	189
+强阳离子交换树脂	qiang yang li zi jiao huan shu zhi	38
+强阴离子交换树脂	qiang yin li zi jiao huan shu zhi	43
+切向	qie xiang	65
+切向流过滤	qie xiang liu guo lv	21
+亲和色谱	qin he se pu	61
+轻链	qing lian	202
+琼脂糖	qiong zhi tang	47
+巯基	qiu ji	150
+巯基乙醇	qiu ji yi chun	117
+球状蛋白质	qiu zhuang dan bai zhi	205
+去折叠	qu zhe die	179
+染色质开放元件	ran se zhi kai fang yuan jian	101
+热变性	re bian xing	123
+热应力	re ying li	170
+人单克隆抗体	ren dan ke long kang ti	191
+人类致病病毒	ren lei zhi bing bing du	76
+人源化单克隆抗体	ren yuan hua dan ke long kang ti	190
+人源化抗体	ren yuan hua kang ti	188
+人源细胞系	ren yuan xi bao xi	4
+容积产率	rong ji chan lv	88
+溶解度	rong jie du	183
+蠕动泵	ru dong beng	18
+弱阳离子交换树脂	ruo yang li zi jiao huan shu zhi	40
+弱阴离子交换树脂	ruo yin li zi jiao huan shu zhi	42
+三级结构	san ji jie gou	219
+三聚体	san ju ti	175
+三维组装体	san wei zu zhuang ti	222
+色氨酸	se an suan	143
+筛选转染细胞	shai xuan zhuan ran xi bao	98
+上游生产	shang you sheng chan	232
+深层过滤	shen ceng guo lv	73
+深床过滤	shen chuang guo lv	72
+渗透液	shen tou ye	68
+生物物理表征	sheng wu wu li biao zheng	136
+生物药物	sheng wu yao wu	244
+噬菌体展示	shi jun ti zhan shi	185
+鼠白血病病毒	shu bai xue bing bing du	57
+疏水相互作用色谱	shu shui xiang hu zuo yong se pu	52
+双特异性抗体	shuang te yi xing kang ti	194
+水浓度	shui nong du	163
+死端过滤	si duan guo lv	67
+四级结构	si ji jie gou	218
+宿主免疫反应	su zhu mian yi fan ying	193
+宿主细胞的转染	su zhu xi bao de zhuan ran	235
+酸性变体	suan xing bian ti	121
+羧甲基	suo jia ji	39
+羧酸基	suo suan ji	215
+肽键	tai jian	217
+肽链剪切	tai lian jian qie	119
+糖基化	tang ji hua	84
+糖基化谱	tang ji hua pu	83
+梯度洗脱	ti du xi tuo	34
+天冬氨酸	tian dong an suan	156
+天冬酰胺	tian dong xian an	159
+调理作用	tiao li zuo yong	208
+脱酰胺	tuo xian an	154
+外源性荧光	wai yuan xing ying guang	126
+微量热法	wei liang re fa	116
+微滤	wei lv	70
+微针贴片	wei zhen tie pian	1
+物理不稳定性	wu li bu wen ding xing	177
+细胞	xi bao	111
+细胞扩增和表征	xi bao kuo zeng he biao zheng	234
+细胞培养技术	xi bao pei yang ji shu	230
+下游纯化	xia you chun hua	228
+纤维素	xian wei su	48
+纤维状蛋白质	xian wei zhuang dan bai zhi	204
+新型递送装置	xin xing di song zhuang zhi	224
+序列	xu lie	102
+悬滴效应	xuan di xiao ying	55
+血管内皮生长因子	xue guan nei pi sheng zhang yin zi	186
+血浆半衰期	xue jiang ban shuai qi	187
+阳离子交换色谱	yang li zi jiao huan se pu	50
+异常蛋白质	yi chang dan bai zhi	237
+一次性塑料衬里	yi ci xing su liao chen li	14
+异构化	yi gou hua	153
+一级结构	yi ji jie gou	221
+异天冬氨酸	yi tian dong an suan	152
+医源性传播	yi yuan xing chuan bo	32
+吲哚基	yin duo ji	142
+阴离子交换色谱	yin li zi jiao huan se pu	49
+有限稀释克隆	you xian xi shi ke long	94
+预充式注射器	yu chong shi zhu she qi	227
+预充式自动注射笔	yu chong shi zi dong zhu she bi	226
+预灌封注射器	yu guan feng zhu she qi	225
+域抗体	yu kang ti	195
+圆二色谱	yuan er se pu	128
+原位清洗	yuan wei qing xi	60
+载体设计	zai ti she ji	108
+增强子	zeng qiang zi	105
+折叠	zhe die	210
+整个介质深度	zheng ge jie zhi shen du	71
+脂质双层疏水区域	zhi zhi shuang ceng shu shui qu yu	209
+中等分子量化合物	zhong deng fen zi liang hua he wu	11
+中国仓鼠卵巢细胞	zhong guo cang shu luan chao xi bao	112
+中间纯化	zhong jian chun hua	79
+重链	zhong lian	203
+主细胞库	zhu xi bao ku	233
+转基因表达水平	zhuan ji yin biao da shui ping	109
+转基因小鼠	zhuan ji yin xiao shu	184
+组氨酸	zu an suan	149

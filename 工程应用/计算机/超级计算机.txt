@@ -1,0 +1,95 @@
+# 词库名称: 超级计算机
+# 词库分类: 计算机科技
+# 词库描述: 与超级计算机相关的词汇
+# 词条样例: 中央处理器、高速互联网络、冷却系统、功耗管理、基准测试、药物研发
+# 解析词数: 88
+# 解析异常: 0
+
+艾尔文	ai er wen	23
+埃克斯斯卡利伯	ai ke si si ka li bo	31
+编译器	bian yi qi	17
+边缘计算	bian yuan ji suan	8
+并行计算	bing xing ji suan	86
+并行文件系统	bing xing wen jian xi tong	50
+超级计算机中心	chao ji ji suan ji zhong xin	43
+存储系统	cun chu xi tong	82
+大规模并行处理	da gui mo bing xing chu li	55
+大数据分析	da shu ju fen xi	60
+代恩特峰	dai en te feng	25
+地球模拟器	di qiu mo ni qi	29
+顶点	ding dian	35
+分布式计算	fen bu shi ji suan	85
+分布式内存架构	fen bu shi nei cun jia gou	53
+分子动力学	fen zi dong li xue	66
+风冷	feng leng	45
+浮点运算	fu dian yun suan	78
+富士通	fu shi tong	22
+富岳	fu yue	36
+负载均衡	fu zai jun heng	12
+高速互联网络	gao su hu lian wang luo	84
+高性能计算	gao xing neng ji suan	75
+高性能计算中心	gao xing neng ji suan zhong xin	41
+工程模拟	gong cheng mo ni	73
+功耗管理	gong hao guan li	80
+共享内存架构	gong xiang nei cun jia gou	54
+光互连技术	guang hu lian ji shu	48
+国家实验室	guo jia shi yan shi	42
+核聚变研究	he ju bian yan jiu	64
+红杉	hong shan	27
+混合精度计算	hun he jing du ji suan	7
+集群计算	ji qun ji suan	56
+计算机	ji suan ji	30
+计算节点	ji suan jie dian	83
+计算流体力学	ji suan liu ti li xue	68
+计算密度	ji suan mi du	4
+基因测序	ji yin ce xu	70
+基准测试	ji zhun ce shi	77
+检查点重启	jian cha dian chong qi	13
+近似计算	jin si ji suan	6
+可靠性	ke kao xing	3
+可扩展性	ke kuo zhan xing	1
+科学计算	ke xue ji suan	74
+可用性	ke yong xing	2
+浪潮	lang chao	19
+冷却系统	leng que xi tong	81
+利德	li de	32
+联想	lian xiang	21
+量子模拟	liang zi mo ni	69
+米拉	mi la	26
+密码破译	mi ma po yi	63
+能效比	neng xiao bi	5
+排名	pai ming	76
+气象预报	qi xiang yu bao	72
+前沿	qian yan	33
+全局地址空间	quan ju di zhi kong jian	51
+人工智能训练	ren gong zhi neng xun lian	61
+容错机制	rong cuo ji zhi	14
+散热片	san re pian	44
+山脊	shan ji	34
+神威	shen wei	38
+曙光	shu guang	40
+数学库	shu xue ku	16
+水冷技术	shui leng ji shu	47
+太湖之光	tai hu zhi guang	37
+泰坦	tai tan	28
+体系结构	ti xi jie gou	79
+天河	tian he	39
+天体物理学	tian ti wu li xue	65
+图形处理器	tu xing chu li qi	87
+向量处理器	xiang liang chu li qi	57
+消息传递接口	xiao xi chuan di jie kou	52
+性能分析工具	xing neng fen xi gong ju	15
+虚拟化	xu ni hua	10
+药物研发	yao wu yan fa	71
+液浸冷却	ye jin leng que	46
+异构计算	yi gou ji suan	59
+以太网	yi tai wang	49
+英特尔	ying te er	18
+尤金	you jin	24
+油气勘探	you qi kan tan	62
+有限元分析	you xian yuan fen xi	67
+云计算	yun ji suan	9
+众核架构	zhong he jia gou	58
+中科曙光	zhong ke shu guang	20
+中央处理器	zhong yang chu li qi	88
+作业调度	zuo ye diao du	11

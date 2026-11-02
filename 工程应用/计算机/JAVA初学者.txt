@@ -1,0 +1,14 @@
+# 词库名称: JAVA 初学者
+# 词库分类: 软件
+# 词库描述: 初学者 根据自己的习惯来编写的
+# 词条样例: 调用、参数、变量、接口、原因
+# 解析词数: 7
+# 解析异常: 0
+
+变量	bian liang	3
+参数	can shu	4
+调用	diao yong	6
+方法	fang fa	7
+继承	ji cheng	1
+接口	jie kou	5
+原因	yuan yin	2

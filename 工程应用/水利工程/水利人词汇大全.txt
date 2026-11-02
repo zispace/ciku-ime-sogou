@@ -1,0 +1,12 @@
+# 词库名称: 水利人词汇大全
+# 词库分类: 水利工程
+# 词库描述: 主要收集水利水电工程专业词汇
+# 词条样例: 浆砌块石、毛石混凝土、羊脚碾、反滤层、泥质砂岩
+# 解析词数: 5
+# 解析异常: 0
+
+反滤层	fan lv ceng	2
+浆砌块石	jiang qi kuai shi	5
+毛石混凝土	mao shi hun ning tu	4
+泥质砂岩	ni zhi sha yan	1
+羊脚碾	yang jiao nian	3

@@ -1,0 +1,12 @@
+# 词库名称: Java常用词库
+# 词库分类: 互联网
+# 词库描述: Java常用词库
+# 词条样例: 常用、词库、在线、上传、文件
+# 解析词数: 5
+# 解析异常: 0
+
+常用	chang yong	5
+词库	ci ku	4
+上传	shang chuan	2
+文件	wen jian	1
+在线	zai xian	3

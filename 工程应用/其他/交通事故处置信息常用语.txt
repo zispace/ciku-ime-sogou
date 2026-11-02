@@ -1,0 +1,174 @@
+# 词库名称: 交通事故处置信息常用语
+# 词库分类: 其它
+# 词库描述: 交通行业专业术语，提高输入效率
+# 词条样例: 兰海高速公路四川段、成都绕城高速公路、成自泸赤高速公路、雅西高速公路、内宜高速公路、巴陕高速公路
+# 解析词数: 167
+# 解析异常: 0
+
+安全告知	an quan gao zhi	16
+安全评估	an quan ping gu	9
+巴陕高速公路	ba shan gao su gong lu	150
+包茂高速公路四川段	bao mao gao su gong lu si chuan duan	162
+部分车道封闭	bu fen che dao feng bi	84
+车辆可缓慢通行	che liang ke huan man tong xing	78
+车辆可缓慢移动	che liang ke huan man yi dong	71
+车辆漏油	che liang lou you	63
+车辆排队等候	che liang pai dui deng hou	79
+车辆起火	che liang qi huo	104
+车辆无法启动	che liang wu fa qi dong	70
+车辆需灭火	che liang xu mie huo	62
+车辆严重变形	che liang yan zhong bian xing	105
+车辆已拖至停车场	che liang yi tuo zhi ting che chang	24
+成德南高速公路	cheng de nan gao su gong lu	151
+成都第二绕城高速公路	cheng du di er rao cheng gao su gong lu	158
+成都绕城高速公路	cheng du rao cheng gao su gong lu	159
+成都至重庆方向	cheng du zhi chong qing fang xiang	145
+成都至广元方向	cheng du zhi guang yuan fang xiang	136
+成都至乐山方向	cheng du zhi le shan fang xiang	139
+成都至绵阳方向	cheng du zhi mian yang fang xiang	143
+成都至宜宾方向	cheng du zhi yi bin fang xiang	147
+成绵广高速公路	cheng mian guang gao su gong lu	157
+成宜高速公路	cheng yi gao su gong lu	167
+成渝高速公路	cheng yu gao su gong lu	166
+成渝环线高速公路	cheng yu huan xian gao su gong lu	160
+成自泸赤高速公路	cheng zi lu chi gao su gong lu	156
+重庆至成都方向	chong qing zhi cheng du fang xiang	144
+达州至南充方向	da zhou zhi nan chong fang xiang	134
+到达现场	dao da xian chang	7
+第二车道	di er che dao	20
+吊车作业完毕	diao che zuo ye wan bi	39
+发生两辆	fa sheng liang liang	23
+分钟	fen zhong	2
+故障车辆	gu zhang che liang	118
+广元至成都方向	guang yuan zhi cheng du fang xiang	137
+沪蓉高速公路四川段	hu rong gao su gong lu si chuan duan	164
+交通标志损坏	jiao tong biao zhi sun huai	96
+交通管制	jiao tong guan zhi	76
+交通缓行	jiao tong huan xing	82
+交通恢复通行	jiao tong hui fu tong xing	32
+交通恢复正常	jiao tong hui fu zheng chang	33
+交通拥堵	jiao tong yong du	81
+交通中断	jiao tong zhong duan	77
+禁止车辆通行	jin zhi che liang tong xing	74
+京昆高速公路四川段	jing kun gao su gong lu si chuan duan	165
+经现场评估	jing xian chang ping gu	45
+救援人员到位	jiu yuan ren yuan dao wei	37
+救援设备到位	jiu yuan she bei dao wei	38
+救援时间	jiu yuan shi jian	3
+可进行	ke jin xing	11
+可进行清障救援作业	ke jin xing qing zhang jiu yuan zuo ye	43
+可开展	ke kai zhan	6
+可开展清障作业	ke kai zhan qing zhang zuo ye	44
+兰海高速公路四川段	lan hai gao su gong lu si chuan duan	161
+乐山至成都方向	le shan zhi cheng du fang xiang	138
+乐雅高速公路	le ya gao su gong lu	154
+两车均	liang che jun	19
+两车均无法移动	liang che jun wu fa yi dong	72
+两车受损	liang che shou sun	107
+两辆小型客车	liang liang xiao xing ke che	131
+临时交通分流	lin shi jiao tong fen liu	75
+零星散落物	ling xing san luo wu	102
+路灯损坏	lu deng sun huai	95
+路面油污	lu mian you wu	98
+路面障碍物	lu mian zhang ai wu	97
+绵西高速公路	mian xi gao su gong lu	148
+绵阳至成都方向	mian yang zhi cheng du fang xiang	142
+南充至达州方向	nan chong zhi da zhou fang xiang	135
+内江至宜宾方向	nei jiang zhi yi bin fang xiang	133
+内宜高速公路	nei yi gao su gong lu	153
+轻型货车	qing xing huo che	123
+清障车辆到达现场	qing zhang che liang dao da xian chang	46
+清障救援作业	qing zhang jiu yuan zuo ye	48
+清障人员	qing zhang ren yuan	8
+清障人员到达现场	qing zhang ren yuan dao da xian chang	47
+清障作业	qing zhang zuo ye	5
+清障作业完毕	qing zhang zuo ye wan bi	41
+清障作业中	qing zhang zuo ye zhong	42
+全车道封闭	quan che dao feng bi	83
+人轻微受伤	ren qing wei shou shang	116
+人员伤亡已确认	ren yuan shang wang yi que ren	109
+人员已送医	ren yuan yi song yi	111
+人中度受伤	ren zhong du shou shang	115
+人重伤	ren zhong shang	114
+三车受损	san che shou sun	106
+三辆载货汽车	san liang zai huo qi che	129
+厦蓉高速公路四川段	sha rong gao su gong lu si chuan duan	163
+涉事车辆	she shi che liang	121
+涉事人员已登记	she shi ren yuan yi deng ji	25
+事故处置完毕	shi gu chu zhi wan bi	34
+事故调查中	shi gu diao cha zhong	29
+事故责任认定中	shi gu ze ren ren ding zhong	28
+受损车辆	shou sun che liang	119
+遂渝高速公路	sui yu gao su gong lu	152
+拖车作业完毕	tuo che zuo ye wan bi	40
+汶马高速公路	wen ma gao su gong lu	149
+无法移动	wu fa yi dong	18
+无交通拥堵	wu jiao tong yong du	12
+无人员	wu ren yuan	21
+无人员被困	wu ren yuan bei kun	113
+无人员伤亡	wu ren yuan shang wang	117
+无人员生命危险	wu ren yuan sheng ming wei xian	108
+西昌至雅安方向	xi chang zhi ya an fang xiang	140
+现场	xian chang	13
+现场摆控	xian chang bai kong	14
+现场恢复原状	xian chang hui fu yuan zhuang	30
+现场清理完毕	xian chang qing li wan bi	31
+现场无交通拥堵	xian chang wu jiao tong yong du	80
+现场无明火	xian chang wu ming huo	92
+现场无浓烟	xian chang wu nong yan	91
+现场已进行安全评估	xian chang yi jin xing an quan ping gu	56
+现场有明火	xian chang you ming huo	94
+现场有浓烟	xian chang you nong yan	93
+小型客车	xiao xing ke che	22
+小型普通客车	xiao xing pu tong ke che	125
+新能源汽车	xin neng yuan qi che	122
+需车辆拖离	xu che liang tuo li	65
+需吊车作业	xu diao che zuo ye	67
+需货物转运	xu huo wu zhuan yun	64
+需清障救援作业	xu qing zhang jiu yuan zuo ye	69
+需拖车救援	xu tuo che jiu yuan	68
+需现场维修	xu xian chang wei xiu	66
+雅安至西昌方向	ya an zhi xi chang fang xiang	141
+雅西高速公路	ya xi gao su gong lu	155
+已安排人员警戒	yi an pai ren yuan jing jie	54
+已摆放反光锥	yi bai fang fan guang zhui	59
+宜宾至成都方向	yi bin zhi cheng du fang xiang	146
+宜宾至内江方向	yi bin zhi nei jiang fang xiang	132
+已处理路面油污	yi chu li lu mian you wu	49
+已封闭事故现场	yi feng bi shi gu xian chang	52
+医护人员到达现场	yi hu ren yuan dao da xian chang	110
+已记录事故信息	yi ji lu shi gu xin xi	26
+已进行	yi jin xing	10
+已开启警示灯	yi kai qi jing shi deng	58
+已联系相关部门	yi lian xi xiang guan bu men	53
+一辆大型客车	yi liang da xing ke che	128
+一辆面包车	yi liang mian bao che	127
+一辆小型轿车	yi liang xiao xing jiao che	130
+一辆越野车	yi liang yue ye che	126
+已清理现场散落物	yi qing li xian chang san luo wu	51
+已设置警示标志	yi she zhi jing shi biao zhi	60
+已实施交通疏导	yi shi shi jiao tong shu dao	55
+已修复护栏	yi xiu fu hu lan	50
+已移交事故材料	yi yi jiao shi gu cai liao	27
+已做	yi zuo	17
+已做安全告知	yi zuo an quan gao zhi	61
+已做好	yi zuo hao	15
+已做好现场摆控	yi zuo hao xian chang bai kong	57
+右侧护栏损坏	you ce hu lan sun huai	101
+有零星散落物	you ling xing san luo wu	103
+有人员被困	you ren yuan bei kun	112
+预计	yu ji	4
+预计救援时间分钟	yu ji jiu yuan shi jian fen zhong	36
+预计救援时间小时	yu ji jiu yuan shi jian xiao shi	35
+允许车辆借道通行	yun xu che liang jie dao tong xing	73
+占用超车道	zhan yong chao che dao	86
+占用第二车道	zhan yong di er che dao	89
+占用第一车道	zhan yong di yi che dao	88
+占用全部车道	zhan yong quan bu che dao	85
+占用应急车道	zhan yong ying ji che dao	90
+占用主车道	zhan yong zhu che dao	87
+肇事车辆	zhao shi che liang	120
+重型半挂牵引车	zhong xing ban gua qian yin che	124
+中央隔离带损坏	zhong yang ge li dai sun huai	99
+追尾事故	zhui wei shi gu	1
+左侧护栏损坏	zuo ce hu lan sun huai	100

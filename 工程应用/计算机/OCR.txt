@@ -1,0 +1,17 @@
+# 词库名称: OCR
+# 词库分类: 互联网
+# 词库描述: OCR （Optical Character Recognition，光学字符识别）是指电子设备（例如扫描仪或数码相机）检查纸上打印的字符，通过检测暗、亮的模式确定其形状，然后用字符识别方法将形状翻译成计算机文字的过程；即，针对印刷体字符，采用光学的方式将纸质文档中的文字转换成为黑白点阵的图像文件，并通过识别软件将图像中的文字转换成文本格式，供文字处理软件进一步编辑加工的技术。
+# 词条样例: 识别技术、识别、证件识别、银行卡识别、名片识别、车牌识别
+# 解析词数: 10
+# 解析异常: 0
+
+车牌识别	che pai shi bie	4
+名片识别	ming pian shi bie	5
+身份证识别	shen fen zheng shi bie	8
+识别	shi bie	9
+识别技术	shi bie ji shu	10
+图文识别	tu wen shi bie	1
+图像识别	tu xiang shi bie	3
+文档识别	wen dang shi bie	2
+银行卡识别	yin hang ka shi bie	6
+证件识别	zheng jian shi bie	7

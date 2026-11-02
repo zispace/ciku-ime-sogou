@@ -1,0 +1,15 @@
+# 词库名称: 河南万亿宝网络科技有限公司
+# 词库分类: 互联网
+# 词库描述: 河南万亿宝网络科技有限公司是一家集互联网和电子商务为一体的网络科技公司，公司主要经营万亿宝购物网，打造电子商务万亿商铺。
+# 词条样例: 万亿宝网络、万亿宝购物网、万亿宝网络科技、河南万亿宝网络科技、万亿宝电商平台
+# 解析词数: 8
+# 解析异常: 0
+
+河南万亿宝网络科技	he nan wan yi bao wang luo ke ji	5
+万亿宝	wan yi bao	8
+万亿宝电商平台	wan yi bao dian shang ping tai	1
+万亿宝电子商务平台	wan yi bao dian zi shang wu ping tai	2
+万亿宝购物网	wan yi bao gou wu wang	4
+万亿宝商铺	wan yi bao shang pu	3
+万亿宝网络	wan yi bao wang luo	7
+万亿宝网络科技	wan yi bao wang luo ke ji	6

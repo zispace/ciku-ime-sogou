@@ -1,0 +1,12 @@
+# 词库名称: 大数据工具词库
+# 词库分类: 互联网
+# 词库描述: 大数据工具包
+# 词条样例: 新浪微舆情、微舆情、全网事件分析、微博事件分析、微博传播效果分析
+# 解析词数: 5
+# 解析异常: 0
+
+全网事件分析	quan wang shi jian fen xi	3
+微博传播效果分析	wei bo chuan bo xiao guo fen xi	1
+微博事件分析	wei bo shi jian fen xi	2
+微舆情	wei yu qing	4
+新浪微舆情	xin lang wei yu qing	5

@@ -1,0 +1,127 @@
+# 词库名称: 人工智能的工具与平台（有标注）
+# 词库分类: 人工智能
+# 词库描述: 人工智能的工具与平台，不含英文的词，有AI所属的标注
+# 词条样例: 万兴爱画万兴绘画、伙伴云低代码工具、元典智库法律搜索、唱鸭自动作曲唱鸭作曲、天工助手天工
+# 解析词数: 120
+# 解析异常: 0
+
+阿里云百炼阿里智能体	a li yun bai lian a li zhi neng ti	10
+阿里云虚拟数字人阿里数字人	a li yun xu ni shu zi ren a li shu zi ren	9
+百川大模型百川	bai chuan da mo xing bai chuan	62
+百度智能云曦灵百度数字人	bai du zhi neng yun xi ling bai du shu zi ren	61
+白日梦视频	bai ri meng shi pin	64
+百小应百川	bai xiao ying bai chuan	63
+蝉镜数字人	chan jing shu zi ren	38
+唱鸭自动作曲唱鸭作曲	chang ya zi dong zuo qu chang ya zuo qu	106
+触站绘画	chu zhan hui hua	37
+得理法搜法律检索	de li fa sou fa lv jian suo	90
+钉钉阿里协作	ding ding a li xie zuo	15
+钉钉助理钉钉智能体	ding ding zhu li ding ding zhi neng ti	16
+豆包语音豆包语音	dou bao yu yin dou bao yu yin	26
+度加剪辑数字人	du jia jian ji shu zi ren	91
+堆友绘画堆友绘画	dui you hui hua dui you hui hua	104
+飞书智能伙伴飞书智能体	fei shu zhi neng huo ban fei shu zhi neng ti	5
+飞书字节协作	fei shu zi jie xie zuo	4
+飞影数字人飞影数字人	fei ying shu zi ren fei ying shu zi ren	3
+稿定绘画	gao ding hui hua	54
+怪兽数字人数字人	guai shou shu zi ren shu zi ren	88
+硅基智能数字人	gui ji zhi neng shu zi ren	57
+海螺视频海螺视频	hai luo shi pin hai luo shi pin	70
+海螺通用	hai luo tong yong	69
+海绵音乐音乐	hai mian yin yue yin yue	71
+红人蜂数字人数字人	hong ren feng shu zi ren shu zi ren	52
+话知音语音	hua zhi yin yu yin	29
+慧播星数字人	hui bo xing shu zi ren	87
+灰豚数字人数字人	hui tun shu zi ren shu zi ren	68
+伙伴云低代码工具	huo ban yun di dai ma gong ju	113
+即创数字人	ji chuang shu zi ren	109
+简道云低代码工具	jian dao yun di dai ma gong ju	53
+剪界数字人	jian jie shu zi ren	110
+阶跃视频阶跃视频	jie yue shi pin jie yue shi pin	12
+阶跃通用	jie yue tong yong	11
+可图绘画	ke tu hui hua	108
+夸克助手夸克	kua ke zhu shou kua ke	101
+快剪辑视频剪辑	kuai jian ji shi pin jian ji	89
+来画数字人	lai hua shu zi ren	72
+蓝心千询蓝心	lan xin qian xun lan xin	39
+灵境矩阵通用	ling jing ju zhen tong yong	67
+留声画影数字人	liu sheng hua ying shu zi ren	65
+冒泡鸭趣味	mao pao ya qu wei	111
+美图设计室绘画美图绘画	mei tu she ji shi hui hua mei tu hui hua	48
+美图设计室美图设计	mei tu she ji shi mei tu she ji	47
+秘塔搜索秘塔搜索	mi ta sou suo mi ta sou suo	55
+面壁露卡面壁	mian bi lu ka mian bi	8
+妙播数字人	miao bo shu zi ren	99
+秒祝数字人	miao zhu shu zi ren	56
+魔塔智能体魔塔平台	mo ta zhi neng ti mo ta ping tai	2
+魔音工坊语音合成	mo yin gong fang yu yin he cheng	1
+纳米通用	na mi tong yong	51
+牛小影数字人	niu xiao ying shu zi ren	66
+盘古智能体华为智能体	pan gu zhi neng ti hua wei zhi neng ti	60
+奇妙元数字人	qi miao yuan shu zi ren	100
+企业微信微信协作	qi ye wei xin wei xin xie zuo	115
+轻流低代码工具	qing liu di dai ma gong ju	24
+闪剪数字人	shan jian shu zi ren	14
+商汤如影商汤数字人	shang tang ru ying shang tang shu zi ren	105
+石墨文档在线文档	shi mo wen dang zai xian wen dang	58
+数字人克隆分身数字人克隆	shu zi ren ke long fen shen shu zi ren ke long	85
+腾讯混元生图混元生图	teng xun hun yuan sheng tu hun yuan sheng tu	42
+腾讯混元视频腾讯视频	teng xun hun yuan shi pin teng xun shi pin	41
+腾讯混元腾讯	teng xun hun yuan teng xun	40
+腾讯元宝腾讯	teng xun yuan bao teng xun	44
+腾讯元器腾讯智能体	teng xun yuan qi teng xun zhi neng ti	45
+腾讯云代码助手腾讯编程	teng xun yun dai ma zhu shou teng xun bian cheng	46
+腾讯智影腾讯数字人	teng xun zhi ying teng xun shu zi ren	43
+天工助手天工	tian gong zhu shou tian gong	103
+天谱乐音乐	tian pu le yin yue	102
+通义法睿阿里法律	tong yi fa rui a li fa lv	18
+通义灵码阿里编程	tong yi ling ma a li bian cheng	17
+通义千问阿里	tong yi qian wen a li	21
+通义听悟阿里语音	tong yi ting wu a li yu yin	20
+通义万相阿里绘画	tong yi wan xiang a li hui hua	22
+通义万相视频阿里视频	tong yi wan xiang shi pin a li shi pin	23
+通义星尘阿里	tong yi xing chen a li	19
+吐司绘画吐司绘画	tu si hui hua tu si hui hua	107
+万兴爱画万兴绘画	wan xing ai hua wan xing hui hua	117
+万兴播爆数字人	wan xing bo bao shu zi ren	118
+万兴喵影视频剪辑	wan xing miao ying shi pin jian ji	119
+网易伏羲智能体伏羲智能体	wang yi fu xi zhi neng ti fu xi zhi neng ti	49
+网易天音网易音乐	wang yi tian yin wang yi yin yue	50
+问小白问答	wen xiao bai wen da	13
+文心快码百度编程	wen xin kuai ma bai du bian cheng	82
+文心一格百度绘画	wen xin yi ge bai du hui hua	84
+文心一言百度	wen xin yi yan bai du	83
+文心智能体平台百度智能体	wen xin zhi neng ti ping tai bai du zhi neng ti	81
+无界绘画	wu jie hui hua	80
+曦灵数字人百度数字人	xi ling shu zi ren bai du shu zi ren	75
+希曼智能数字人	xi man zhi neng shu zi ren	93
+小冰微软	xiao bing wei ruan	98
+小悟空通用	xiao wu kong tong yong	97
+晓晓百度	xiao xiao bai du	79
+小艺智能体平台华为智能体	xiao yi zhi neng ti ping tai hua wei zhi neng ti	95
+小艺助手华为	xiao yi zhu shou hua wei	96
+讯飞听见讯飞语音转文字	xun fei ting jian xun fei yu yin zhuan wen zi	35
+讯飞星火讯飞	xun fei xing huo xun fei	33
+讯飞星火智能体平台星火智能体	xun fei xing huo zhi neng ti ping tai xing huo zhi neng ti	34
+讯飞虚拟人讯飞数字人	xun fei xu ni ren xun fei shu zi ren	31
+讯飞友伴讯飞智能体	xun fei you ban xun fei zhi neng ti	36
+讯飞语记讯飞笔记	xun fei yu ji xun fei bi ji	30
+讯飞智作讯飞语音	xun fei zhi zuo xun fei yu yin	32
+一帧秒创数字人	yi zhen miao chuang shu zi ren	120
+音虫音频编辑	yin chong yin pin bian ji	6
+音疯音乐	yin feng yin yue	7
+应事通用	ying shi tong yong	92
+有道小采样数字人语音	you dao xiao cai yang shu zi ren yu yin	73
+优视推数字人	you shi tui shu zi ren	114
+有言数字人	you yan shu zi ren	74
+语聚通用	yu ju tong yong	28
+语雀语雀	yu que yu que	27
+元典智库法律搜索	yuan dian zhi ku fa lv sou suo	112
+跃问通用	yue wen tong yong	25
+支付宝百宝箱支付宝智能体	zhi fu bao bai bao xiang zhi fu bao zhi neng ti	86
+知乎直答知乎	zhi hu zhi da zhi hu	59
+智谱绘画智谱绘画	zhi pu hui hua zhi pu hui hua	76
+智谱清言智谱智能体	zhi pu qing yan zhi pu zhi neng ti	77
+智谱清影智谱视频	zhi pu qing ying zhi pu shi pin	78
+中国联通元景万悟联通智能体	zhong guo lian tong yuan jing wan wu lian tong zhi neng ti	116
+左手医生医疗	zuo shou yi sheng yi liao	94

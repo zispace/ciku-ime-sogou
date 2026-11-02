@@ -1,0 +1,16 @@
+# 词库名称: 未来鸟行业词库
+# 词库分类: 互联网
+# 词库描述: 未来鸟行业字库
+# 词条样例: 百度小程序、支付宝小程序、字节小程序、开放平台、接口
+# 解析词数: 9
+# 解析异常: 0
+
+百度小程序	bai du xiao cheng xu	7
+抖音小程序	dou yin xiao cheng xu	6
+接口	jie kou	1
+开放平台	kai fang ping tai	2
+头条小程序	tou tiao xiao cheng xu	3
+微信公众号	wei xin gong zhong hao	9
+微信小程序	wei xin xiao cheng xu	8
+支付宝小程序	zhi fu bao xiao cheng xu	5
+字节小程序	zi jie xiao cheng xu	4

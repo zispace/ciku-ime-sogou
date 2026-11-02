@@ -1,0 +1,136 @@
+# 词库名称: 人工智能的工具与平台（无标注）
+# 词库分类: 人工智能
+# 词库描述: 人工智能的工具与平台，不含英文的，无AI所属的标注
+# 词条样例: 文心一言、小悟空、应事、冒泡鸭、语聚
+# 解析词数: 129
+# 解析异常: 0
+
+阿里云百炼	a li yun bai lian	19
+阿里云虚拟数字人	a li yun xu ni shu zi ren	58
+百川大模型	bai chuan da mo xing	125
+百度智能云曦灵	bai du zhi neng yun xi ling	69
+白日梦	bai ri meng	79
+百小应	bai xiao ying	98
+北电数智新天智能体平台	bei dian shu zhi xin tian zhi neng ti ping tai	6
+蝉镜	chan jing	66
+唱鸭自动作曲	chang ya zi dong zuo qu	40
+触站	chu zhan	84
+得理法搜	de li fa sou	97
+钉钉	ding ding	31
+钉钉助理	ding ding zhu li	12
+豆包语音	dou bao yu yin	38
+度加剪辑	du jia jian ji	59
+堆友绘画	dui you hui hua	91
+飞书	fei shu	29
+飞书智能伙伴	fei shu zhi neng huo ban	11
+飞影数字人	fei ying shu zi ren	54
+稿定	gao ding	93
+怪兽数字人	guai shou shu zi ren	55
+硅基智能	gui ji zhi neng	56
+海螺	hai luo	124
+海螺视频	hai luo shi pin	80
+海绵音乐	hai mian yin yue	44
+浩鲸科技鲸智智能体开发平台	hao jing ke ji jing zhi zhi neng ti kai fa ping tai	3
+红人蜂数字人	hong ren feng shu zi ren	52
+话知音	hua zhi yin	101
+慧播星	hui bo xing	46
+灰豚数字人	hui tun shu zi ren	51
+伙伴云	huo ban yun	25
+即创	ji chuang	62
+简道云	jian dao yun	26
+剪界	jian jie	63
+阶跃	jie yue	116
+阶跃视频	jie yue shi pin	78
+科大国创智能体平台	ke da guo chuang zhi neng ti ping tai	2
+可图	ke tu	92
+夸克助手	kua ke zhu shou	100
+快剪辑	kuai jian ji	76
+来画	lai hua	67
+蓝心千询	lan xin qian xun	104
+灵境矩阵	ling jing ju zhen	112
+留声画影	liu sheng hua ying	49
+冒泡鸭	mao pao ya	118
+美图设计室	mei tu she ji shi	27
+美图设计室绘画	mei tu she ji shi hui hua	90
+秘塔搜索	mi ta sou suo	109
+面壁露卡	mian bi lu ka	115
+妙播	miao bo	72
+秒祝	miao zhu	50
+魔塔智能体	mo ta zhi neng ti	18
+魔音工坊	mo yin gong fang	39
+纳米	na mi	110
+牛小影	niu xiao ying	70
+盘古智能体	pan gu zhi neng ti	15
+奇妙元	qi miao yuan	68
+企业微信	qi ye wei xin	30
+轻流	qing liu	24
+闪剪	shan jian	65
+商汤如影	shang tang ru ying	57
+石墨文档	shi mo wen dang	28
+数字人克隆分身	shu zi ren ke long fen shen	45
+腾讯混元	teng xun hun yuan	106
+腾讯混元生图	teng xun hun yuan sheng tu	89
+腾讯混元视频	teng xun hun yuan shi pin	83
+腾讯元宝	teng xun yuan bao	126
+腾讯元器	teng xun yuan qi	20
+腾讯云代码助手	teng xun yun dai ma zhu shou	32
+腾讯云智能体开发平台	teng xun yun zhi neng ti kai fa ping tai	9
+腾讯智影	teng xun zhi ying	75
+天工助手	tian gong zhu shou	121
+天谱乐	tian pu le	43
+通义法睿	tong yi fa rui	114
+通义灵码	tong yi ling ma	34
+通义千问	tong yi qian wen	128
+通义听悟	tong yi ting wu	105
+通义万相	tong yi wan xiang	94
+通义万相视频	tong yi wan xiang shi pin	82
+通义星尘	tong yi xing chen	117
+吐司绘画	tu si hui hua	87
+拓尔思拓天链智能体平台	tuo er si tuo tian lian zhi neng ti ping tai	4
+万兴爱画	wan xing ai hua	85
+万兴播爆	wan xing bo bao	71
+万兴喵影	wan xing miao ying	77
+网易伏羲智能体	wang yi fu xi zhi neng ti	14
+网易天音	wang yi tian yin	41
+问小白	wen xiao bai	102
+文心快码	wen xin kuai ma	33
+文心一格	wen xin yi ge	95
+文心一言	wen xin yi yan	129
+文心智能体平台	wen xin zhi neng ti ping tai	21
+无界	wu jie	86
+曦灵数字人	xi ling shu zi ren	74
+希曼智能	xi man zhi neng	53
+小冰	xiao bing	120
+小悟空	xiao wu kong	123
+晓晓	xiao xiao	103
+小艺智能体平台	xiao yi zhi neng ti ping tai	10
+小艺助手	xiao yi zhu shou	99
+讯飞听见	xun fei ting jian	35
+讯飞星火	xun fei xing huo	127
+讯飞星火智能体平台	xun fei xing huo zhi neng ti ping tai	17
+讯飞虚拟人	xun fei xu ni ren	73
+讯飞虚拟人交互平台	xun fei xu ni ren jiao hu ping tai	47
+讯飞友伴	xun fei you ban	13
+讯飞语记	xun fei yu ji	22
+讯飞智作	xun fei zhi zuo	37
+一帧秒创	yi zhen miao chuang	64
+音虫	yin chong	36
+音疯	yin feng	42
+应事	ying shi	119
+有道小采样	you dao xiao cai yang	48
+优视推	you shi tui	61
+有言	you yan	60
+语聚	yu ju	111
+语雀	yu que	107
+元典智库	yuan dian zhi ku	96
+跃问	yue wen	122
+支付宝百宝箱	zhi fu bao bai bao xiang	8
+知乎直答	zhi hu zhi da	108
+智谱绘画	zhi pu hui hua	88
+智谱清言	zhi pu qing yan	16
+智谱清影	zhi pu qing ying	81
+致远互联	zhi yuan hu lian	23
+中关村科金得助智能体平台	zhong guan cun ke jin de zhu zhi neng ti ping tai	7
+中国联通元景万悟	zhong guo lian tong yuan jing wan wu	5
+卓世科技零代码行业应用开发平台	zhuo shi ke ji ling dai ma hang ye ying yong kai fa ping tai	1
+左手医生	zuo shou yi sheng	113

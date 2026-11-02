@@ -1,0 +1,77 @@
+# 词库名称: 全屋定制家具
+# 词库分类: 工业设计
+# 词库描述: 全屋定制常用备注词库
+# 词条样例: 入户鞋柜、次卧衣柜书桌、次卧榻榻米、儿童房、儿童房衣柜书桌
+# 解析词数: 70
+# 解析异常: 0
+
+变压器	bian ya qi	16
+餐厅	can ting	69
+侧板同门板颜色	ce ban tong men ban yan se	43
+侧视图	ce shi tu	25
+抽屉	chou ti	32
+橱柜	chu gui	47
+触摸开关	chu mo kai guan	18
+此柜体颜色	ci gui ti yan se	15
+次卧	ci wo	64
+次卧榻榻米	ci wo ta ta mi	61
+次卧衣柜	ci wo yi gui	63
+次卧衣柜书桌	ci wo yi gui shu zhuo	62
+大芯板	da xin ban	9
+灯带	deng dai	19
+多层板	duo ceng ban	13
+儿童房	er tong fang	56
+儿童房榻榻米	er tong fang ta ta mi	53
+儿童房衣柜	er tong fang yi gui	55
+儿童房衣柜书桌	er tong fang yi gui shu zhuo	54
+反弹轨	fan tan gui	4
+反弹器	fan tan qi	35
+俯视图	fu shi tu	28
+格栅背板	ge shan bei ban	30
+挂钩	gua gou	34
+柜门色	gui men se	40
+柜体色	gui ti se	39
+黑框灰玻	hei kuang hui bo	21
+见光板	jian guang ban	29
+见光板颜色同门板	jian guang ban yan se tong men ban	45
+结构图	jie gou tu	26
+金框灰玻	jin kuang hui bo	20
+颗粒板	ke li ban	11
+客厅	ke ting	70
+拉直器	la zhi qi	33
+门板	men ban	31
+门板图	men ban tu	27
+门铰	men jiao	2
+面视图	mian shi tu	22
+柠心板	ning xin ban	10
+欧松板	ou song ban	12
+人体感应开关	ren ti gan ying kai guan	17
+入户鞋柜	ru hu xie gui	68
+三节轨	san jie gui	3
+上柜俯视图	shang gui fu shi tu	24
+上斜切	shang xie qie	37
+收口同门板色	shou kou tong men ban se	14
+同门板色	tong men ban se	41
+托底轨	tuo di gui	5
+下柜俯视图	xia gui fu shi tu	23
+下扣	xia kou	36
+下斜切	xia xie qie	38
+橡木板	xiang mu ban	8
+小房间	xiao fang jian	60
+小房间榻榻米	xiao fang jian ta ta mi	57
+小房间衣柜	xiao fang jian yi gui	59
+小房间衣柜书桌	xiao fang jian yi gui shu zhuo	58
+玄关	xuan guan	46
+阳台柜	yang tai gui	48
+衣通	yi tong	7
+圆柱	yuan zhu	1
+圆柱见光板颜色同门板	yuan zhu jian guang ban yan se tong men ban	44
+造型板	zao xing ban	6
+长辈房	zhang bei fang	52
+长辈房榻榻米	zhang bei fang ta ta mi	49
+长辈房衣柜	zhang bei fang yi gui	51
+长辈房衣柜书桌	zhang bei fang yi gui shu zhuo	50
+主卧	zhu wo	67
+主卧书桌	zhu wo shu zhuo	65
+主卧衣柜	zhu wo yi gui	66
+左右收口同门板颜色	zuo you shou kou tong men ban yan se	42

@@ -1,0 +1,12 @@
+# 词库名称: 工程勘察
+# 词库分类: 建筑
+# 词库描述: 工程勘察类的专业术语等
+# 词条样例: 易溶盐、微风化、中风化、强风化、泥质粉砂岩
+# 解析词数: 5
+# 解析异常: 0
+
+泥质粉砂岩	ni zhi fen sha yan	1
+强风化	qiang feng hua	2
+微风化	wei feng hua	4
+易溶盐	yi rong yan	5
+中风化	zhong feng hua	3

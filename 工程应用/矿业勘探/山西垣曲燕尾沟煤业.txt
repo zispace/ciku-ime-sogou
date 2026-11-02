@@ -1,0 +1,15 @@
+# 词库名称: 山西垣曲燕尾沟煤业
+# 词库分类: 矿业勘探
+# 词库描述: 在山西垣曲燕尾沟煤业公司内部使用。
+# 词条样例: 工作面、燕尾沟煤业、燕尾沟、运输顺槽、切眼
+# 解析词数: 8
+# 解析异常: 0
+
+工作面	gong zuo mian	8
+回风顺槽	hui feng shun cao	6
+切眼	qie yan	5
+燕尾沟	yan wei gou	1
+燕尾沟煤业	yan wei gou mei ye	2
+一采轨道上山	yi cai gui dao shang shan	4
+一采回风上山	yi cai hui feng shang shan	3
+运输顺槽	yun shu shun cao	7

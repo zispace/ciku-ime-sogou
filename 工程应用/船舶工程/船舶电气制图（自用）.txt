@@ -1,0 +1,38 @@
+# 词库名称: 船舶电气制图（自用）
+# 词库分类: 船舶工程
+# 词库描述: 本人用于电气制图的词库（想到哪写到哪，后面补充）
+# 词条样例: 焊在T排下、向艉部看、甲板下、仰视图、左视图
+# 解析词数: 31
+# 解析异常: 0
+
+船艏	chuan shou	6
+船艉	chuan wei	5
+船长甲板	chuan zhang jia ban	10
+底层甲板	di ceng jia ban	17
+俯视图	fu shi tu	25
+俯视图反面	fu shi tu fan mian	23
+后视图	hou shi tu	19
+花钢板甲板	hua gang ban jia ban	16
+机舱上甲板	ji cang shang jia ban	15
+机舱下甲板	ji cang xia jia ban	14
+甲板下	jia ban xia	26
+驾驶甲板	jia shi jia ban	9
+肋位号	lei wei hao	18
+罗经甲板	luo jing jia ban	8
+艏部	shou bu	3
+艏楼甲板	shou lou jia ban	7
+贴焊	tie han	31
+艉部	wei bu	4
+艉楼	wei lou	12
+艉楼甲板	wei lou jia ban	11
+向艏部看	xiang shou bu kan	30
+向艉部看	xiang wei bu kan	29
+向右舷看	xiang you xian kan	27
+向左舷看	xiang zuo xian kan	28
+仰视图	yang shi tu	24
+右视图	you shi tu	21
+右舷	you xian	1
+主甲板	zhu jia ban	13
+主视图	zhu shi tu	20
+左视图	zuo shi tu	22
+左舷	zuo xian	2

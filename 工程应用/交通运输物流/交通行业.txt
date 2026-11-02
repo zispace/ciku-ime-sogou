@@ -1,0 +1,22 @@
+# 词库名称: 交通行业
+# 词库分类: 交通运输物流
+# 词库描述: 交通行业专业术语，提高输入效率
+# 词条样例: 宜宾方向、发生两辆、两车受损、清障救援作业、已做安全告知
+# 解析词数: 15
+# 解析异常: 0
+
+成都至	cheng du zhi	14
+成宜高速公路	cheng yi gao su gong lu	15
+第二车道	di er che dao	5
+发生两辆	fa sheng liang liang	12
+两车均	liang che jun	4
+两车受损	liang che shou sun	9
+清障救援作业	qing zhang jiu yuan zuo ye	2
+无法移动	wu fa yi dong	3
+无人员	wu ren yuan	10
+小型客车	xiao xing ke che	11
+宜宾方向	yi bin fang xiang	13
+已做安全告知	yi zuo an quan gao zhi	1
+右侧护栏损坏	you ce hu lan sun huai	7
+有零星散落物	you ling xing san luo wu	8
+占用应急车道	zhan yong ying ji che dao	6

@@ -1,0 +1,13 @@
+# 词库名称: 致立方
+# 词库分类: 软件
+# 词库描述: 致立方软件是郑州智贸软件科技有限公司研发的连锁店管理软件，应用领域已涉及供应链管理、分销配送零售、会员精准营销、电子商务扩展、CRM客户关系管理、OA协同办公系统等，成功在汽车美容装饰、服装鞋帽、家纺、健身房、美容美发美甲、育婴用品 、建材家居、灯具灯饰、化妆品/礼品、瑜伽会馆、家政、足浴按摩 、通讯电子等行业得以应，用为连锁行业的信息化管理提供了新的管理模式和经验。
+# 词条样例: 致立方软件、致立方汽车美容软件、致立方美容美发软件、致立方服装鞋帽软件、致立方零售连锁软件建材家居版、致立方连锁服务软件
+# 解析词数: 6
+# 解析异常: 0
+
+致立方服装鞋帽软件	zhi li fang fu zhuang xie mao ruan jian	3
+致立方连锁服务软件	zhi li fang lian suo fu wu ruan jian	1
+致立方零售连锁软件建材家居版	zhi li fang ling shou lian suo ruan jian jian cai jia ju ban	2
+致立方美容美发软件	zhi li fang mei rong mei fa ruan jian	4
+致立方汽车美容软件	zhi li fang qi che mei rong ruan jian	5
+致立方软件	zhi li fang ruan jian	6

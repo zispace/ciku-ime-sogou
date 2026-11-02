@@ -1,0 +1,12 @@
+# 词库名称: 靖江中环
+# 词库分类: 化工
+# 词库描述: 靖江中环是靖江市中环化机设备有限公司的简称，靖江中环化机设备有限公司是专业的压力容器、ASME设备和凝结水精处理设备制作和衬胶厂家。
+# 词条样例: 靖江中环、中环化机、靖江中环化机、靖江阿斯泰克、凝结水精处理设备
+# 解析词数: 5
+# 解析异常: 0
+
+靖江阿斯泰克	jing jiang a si tai ke	2
+靖江中环	jing jiang zhong huan	5
+靖江中环化机	jing jiang zhong huan hua ji	3
+凝结水精处理设备	ning jie shui jing chu li she bei	1
+中环化机	zhong huan hua ji	4

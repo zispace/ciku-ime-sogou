@@ -1,0 +1,12 @@
+# 词库名称: 房蚁
+# 词库分类: 互联网
+# 词库描述: 房产中介最新互联网软件
+# 词条样例: 房蚁、房蚁微信公众号、房蚁公众号、收房神器房蚁、房蚁来了
+# 解析词数: 5
+# 解析异常: 0
+
+房蚁	fang yi	5
+房蚁公众号	fang yi gong zhong hao	3
+房蚁来了	fang yi lai le	1
+房蚁微信公众号	fang yi wei xin gong zhong hao	4
+收房神器房蚁	shou fang shen qi fang yi	2

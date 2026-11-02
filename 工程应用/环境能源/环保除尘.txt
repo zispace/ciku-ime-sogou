@@ -1,0 +1,40 @@
+# 词库名称: 环保除尘
+# 词库分类: 环境能源
+# 词库描述: 环保除尘行业常用
+# 词条样例: 输送角度、称重螺旋输送机、电机、南阳防爆、品牌有要求吗、工期着急吗
+# 解析词数: 33
+# 解析异常: 0
+
+表示诚意	biao shi cheng yi	1
+不能优惠了	bu neng you hui le	2
+衬板材质	chen ban cai zhi	15
+衬板厚度	chen ban hou du	14
+称重螺旋输送机	cheng zhong luo xuan shu song ji	27
+电动碟阀	dian dong die fa	4
+电机	dian ji	25
+电机有要求吗	dian ji you yao qiu ma	23
+斗式提升机	dou shi ti sheng ji	7
+多少钱	duo shao qian	3
+付款方式	fu kuan fang shi	19
+工期着急吗	gong qi zhao ji ma	20
+刮板机	gua ban ji	6
+管式螺旋输送机	guan shi luo xuan shu song ji	30
+减速机	jian su ji	26
+搅龙	jiao long	32
+蛟龙	jiao long	18
+螺旋输送机	luo xuan shu song ji	33
+螺旋卸料机	luo xuan xie liao ji	13
+南阳防爆	nan yang fang bao	24
+品牌有要求吗	pin pai you yao qiu ma	22
+壳体厚度	qiao ti hou du	16
+什么时间用	shen me shi jian yong	21
+手动螺旋闸阀	shou dong luo xuan zha fa	10
+手动闸板阀	shou dong zha ban fa	8
+输送角度	shu song jiao du	28
+水平输送	shui ping shu song	29
+通风碟阀	tong feng die fa	5
+型螺旋输送机	xing luo xuan shu song ji	31
+叶轮	ye lun	12
+叶片厚度	ye pian hou du	17
+闸板阀	zha ban fa	9
+轴承	zhou cheng	11

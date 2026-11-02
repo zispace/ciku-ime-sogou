@@ -1,0 +1,49 @@
+# 词库名称: 皮具箱包
+# 词库分类: 其它
+# 词库描述: 皮具箱包生产
+# 词条样例: 中软性、特软、高弹纯胶、回力胶、折边、直边
+# 解析词数: 42
+# 解析异常: 0
+
+巴袋	ba dai	26
+白色	bai se	32
+板扣	ban kou	17
+磅布	bang bu	37
+吹线	chui xian	12
+磁钮	ci niu	14
+打角	da jiao	4
+耳子	er zi	3
+方扣	fang kou	19
+盖头	gai tou	6
+高车	gao che	22
+高弹纯胶	gao tan chun jiao	35
+黑色	hei se	33
+后幅	hou fu	8
+回力胶	hui li jiao	29
+剪线	jian xian	13
+拉窗	la chuang	24
+棉通	mian tong	20
+蘑菇钉	mo gu ding	15
+喷胶	pen jiao	11
+前幅	qian fu	9
+前后幅	qian hou fu	7
+软性	ruan xing	39
+手挽	shou wan	10
+水刺布	shui ci bu	36
+特软	te ruan	38
+同步车	tong bu che	23
+无纺布	wu fang bu	31
+消光	xiao guang	34
+硬片	ying pian	30
+硬性	ying xing	40
+油边	you bian	27
+鱼鳞布	yu lin bu	1
+折边	zhe bian	28
+针通	zhen tong	18
+珍珠棉	zhen zhu mian	2
+直边	zhi bian	25
+中格	zhong ge	5
+中软性	zhong ruan xing	41
+中性	zhong xing	42
+柱车	zhu che	21
+撞钉	zhuang ding	16

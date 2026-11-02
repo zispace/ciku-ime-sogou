@@ -1,0 +1,16 @@
+# 词库名称: 高精密车床
+# 词库分类: 机械工程
+# 词库描述: 精密车床，CNC车床常用词汇
+# 词条样例: 直径、计算机数值控制、螺纹、丝攻、高度
+# 解析词数: 9
+# 解析异常: 0
+
+板牙	ban ya	4
+尺寸	chi cun	2
+高度	gao du	9
+公差	gong cha	1
+攻牙	gong ya	6
+计算机数值控制	ji suan ji shu zhi kong zhi	3
+螺纹	luo wen	7
+丝攻	si gong	5
+直径	zhi jing	8

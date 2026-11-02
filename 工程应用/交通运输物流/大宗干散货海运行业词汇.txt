@@ -1,0 +1,215 @@
+# 词库名称: 大宗干散货海运行业词汇
+# 词库分类: 交通运输物流
+# 词库描述: 大宗干散货物海运行业核心词汇、中度词以及长尾词，为同行以及与客户之间的沟通提供便捷
+# 词条样例: 干散货运输、港口吃水、滞期费、速遣费、散货租船
+# 解析词数: 208
+# 解析异常: 0
+
+岸桥作业	an qiao zuo ye	98
+巴拿马型船	ba na ma xing chuan	191
+班轮运输	ban lun yun shu	124
+报关报检	bao guan bao jian	186
+保险投保	bao xian tou bao	147
+备件供应	bei jian gong ying	41
+波罗的海指数	bo luo di hai zhi shu	132
+不定期船	bu ding qi chuan	123
+舱单申报	cang dan shen bao	187
+舱位确认	cang wei que ren	59
+叉车作业	cha che zuo ye	96
+成本控制	cheng ben kong zhi	136
+船舶拆解	chuan bo chai jie	37
+船舶代理	chuan bo dai li	140
+船舶加油	chuan bo jia you	103
+船舶检修	chuan bo jian xiu	156
+船舶靠泊	chuan bo kao bo	167
+船舶离港	chuan bo li gang	166
+船舶利用率	chuan bo li yong lv	8
+船舶联检	chuan bo lian jian	69
+船舶年检	chuan bo nian jian	80
+船舶配载图	chuan bo pei zai tu	13
+船舶融资	chuan bo rong zi	34
+船舶维护	chuan bo wei hu	155
+船舶稳性	chuan bo wen xing	108
+船舶熏蒸	chuan bo xun zheng	17
+船舶压载	chuan bo ya zai	66
+船舶延误	chuan bo yan wu	125
+船舶证书	chuan bo zheng shu	57
+船舶租赁	chuan bo zu lin	39
+船东	chuan dong	206
+船期查询	chuan qi cha xun	60
+船员换班	chuan yuan huan ban	40
+船员配备	chuan yuan pei bei	154
+纯碱运输	chun jian yun shu	73
+单独海损	dan du hai sun	141
+淡水补给	dan shui bu gei	102
+电放提单	dian fang ti dan	54
+订舱	ding cang	2
+订舱服务	ding cang fu wu	189
+定期租船	ding qi zu chuan	181
+东南亚航线	dong nan ya hang xian	194
+堆场管理	dui chang guan li	68
+堆场容量	dui chang rong liang	200
+多式联运	duo shi lian yun	81
+俄罗斯航线	e luo si hang xian	192
+二手船交易	er shou chuan jiao yi	38
+防雨遮盖	fang yu zhe gai	14
+干散货订舱	gan san huo ding cang	179
+干散货运输	gan san huo yun shu	208
+干舷高度	gan xian gao du	110
+港口吃水	gang kou chi shui	201
+港口检疫	gang kou jian yi	101
+港口评估	gang kou ping gu	24
+港口使费	gang kou shi fei	198
+港口拥堵	gang kou yong du	126
+港口拥堵费	gang kou yong du fei	43
+港口周转率	gang kou zhou zhuan lv	9
+港口作业费	gang kou zuo ye fei	162
+港作拖轮	gang zuo tuo lun	71
+共同海损	gong tong hai sun	142
+供需分析	gong xu fen xi	129
+挂靠港	gua kao gang	117
+关税代缴	guan shui dai jiao	4
+关税政策	guan shui zheng ce	89
+光船租赁	guang chuan zu lin	180
+国际海运	guo ji hai yun	86
+国内海运	guo nei hai yun	85
+海盗防范	hai dao fang fan	104
+海况分析	hai kuang fen xi	105
+海事监管	hai shi jian guan	152
+海事申报	hai shi shen bao	58
+海事仲裁	hai shi zhong cai	33
+海损事故	hai sun shi gu	47
+海运保函	hai yun bao han	53
+海运保险	hai yun bao xian	146
+海运航线	hai yun hang xian	202
+航次租船	hang ci zu chuan	182
+航线调研	hang xian diao yan	25
+航线优化	hang xian you hua	137
+航行安全	hang xing an quan	153
+航行日志	hang xing ri zhi	11
+航行通告	hang xing tong gao	107
+航运淡季	hang yun dan ji	127
+航运法规	hang yun fa gui	32
+航运金融	hang yun jin rong	35
+航运旺季	hang yun wang ji	128
+航运政策	hang yun zheng ce	90
+合同履约	he tong lv yue	63
+衡重检测	heng zhong jian ce	93
+化肥运输	hua fei yun shu	174
+环保要求	huan bao yao qiu	31
+汇率风险	hui lv feng xian	45
+货币贬值附加费	huo bi bian zhi fu jia fei	160
+货差处理	huo cha chu li	48
+货代	huo dai	204
+货损理赔	huo sun li pei	148
+货物防潮	huo wu fang chao	15
+货物集港	huo wu ji gang	122
+货物监卸	huo wu jian xie	150
+货物监装	huo wu jian zhuang	151
+货物配载	huo wu pei zai	188
+货物平仓	huo wu ping cang	67
+货物取样	huo wu qu yang	92
+货物疏港	huo wu shu gang	121
+货运代理	huo yun dai li	139
+货运单证	huo yun dan zheng	56
+货主	huo zhu	205
+积载因数	ji zai yin shu	111
+江海联运	jiang hai lian yun	83
+紧急抢修	jin ji qiang xiu	42
+竞争对手	jing zheng dui shou	23
+客户回访	ke hu hui fang	22
+客户开发	ke hu kai fa	61
+空驶损失费	kong shi sun shi fei	157
+空箱调运	kong xiang diao yun	7
+跨境报关	kua jing bao guan	5
+跨境运输	kua jing yun shu	87
+矿砂运输	kuang sha yun shu	175
+理货报告	li huo bao gao	49
+理货服务	li huo fu wu	149
+理赔流程	li pei liu cheng	46
+粮食运输	liang shi yun shu	176
+磷矿运输	lin kuang yun shu	75
+硫磺运输	liu huang yun shu	74
+龙门吊	long men diao	97
+陆海联运	lu hai lian yun	82
+绿色航运	lv se hang yun	28
+铝土矿运输	lv tu kuang yun shu	76
+码头作业	ma tou zuo ye	168
+锚地待泊	mao di dai bo	100
+锚地检疫	mao di jian yi	70
+贸易壁垒	mao yi bi lei	88
+贸易条款	mao yi tiao kuan	3
+煤炭运输	mei tan yun shu	178
+内河运输	nei he yun shu	84
+配载计划	pei zai ji hua	112
+品质检验	pin zhi jian yan	91
+平安险	ping an xian	145
+气象预报	qi xiang yu bao	106
+燃油成本	ran you cheng ben	44
+燃油附加费	ran you fu jia fei	161
+绕航附加费	rao hang fu jia fei	159
+日韩航线	ri han hang xian	193
+散货船	san huo chuan	207
+散货堆场	san huo dui chang	169
+散货分装	san huo fen zhuang	114
+散货混装	san huo hun zhuang	113
+散货计量	san huo ji liang	94
+散货平仓费	san huo ping cang fei	20
+散货租船	san huo zu chuan	190
+砂石运输	sha shi yun shu	72
+市场调研	shi chang diao yan	62
+市场行情	shi chang hang qing	130
+市场运价	shi chang yun jia	134
+实船收货	shi chuan shou huo	195
+输送带运输	shu song dai yun shu	95
+水泥运输	shui ni yun shu	173
+水渍险	shui zi xian	144
+饲料运输	si liao yun shu	170
+速遣费	su qian fei	196
+速遣费核算	su qian fei he suan	163
+速遣通知	su qian tong zhi	51
+碳排放税	tan pai fang shui	29
+糖料运输	tang liao yun shu	172
+提单背书	ti dan bei shu	55
+提单签发	ti dan qian fa	185
+铁矿石运输	tie kuang shi yun shu	177
+脱硫装置	tuo liu zhuang zhi	30
+旺季附加费	wang ji fu jia fei	158
+无船承运人	wu chuan cheng yun ren	138
+无人理货	wu ren li huo	26
+洗舱费	xi cang fei	18
+洗舱作业	xi cang zuo ye	19
+卸货港	xie huo gang	119
+新船订造	xin chuan ding zao	36
+熏蒸证书	xun zheng zheng shu	16
+压载水置换	ya zai shui zhi huan	65
+一切险	yi qie xian	143
+营销推广	ying xiao tui guang	21
+原木运输	yuan mu yun shu	171
+运费结算	yun fei jie suan	184
+运价谈判	yun jia tan pan	64
+运价指数	yun jia zhi shu	133
+运力短缺	yun li duan que	77
+运力过剩	yun li guo sheng	78
+运力调配	yun li tiao pei	135
+运输	yun shu	1
+载重吨	zai zhong dun	203
+载重线标志	zai zhong xian biao zhi	109
+直达航线	zhi da hang xian	116
+智能港口	zhi neng gang kou	27
+滞期费	zhi qi fei	197
+滞期费计算	zhi qi fei ji suan	164
+滞期通知	zhi qi tong zhi	52
+指数	zhi shu	131
+重箱运输	zhong xiang yun shu	6
+中转港	zhong zhuan gang	118
+中转运输	zhong zhuan yun shu	115
+装货港	zhuang huo gang	120
+装卸记录	zhuang xie ji lu	50
+装卸设备	zhuang xie she bei	99
+装卸时间	zhuang xie shi jian	165
+装卸时间表	zhuang xie shi jian biao	12
+装卸效率	zhuang xie xiao lv	199
+装卸效率评估	zhuang xie xiao lv ping gu	10
+租船合同	zu chuan he tong	183
+租船询价	zu chuan xun jia	79

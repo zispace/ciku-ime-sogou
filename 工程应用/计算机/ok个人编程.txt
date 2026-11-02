@@ -1,0 +1,752 @@
+# 词库名称: ok个人编程
+# 词库分类: 计算机科技
+# 词库描述: ok个人编程
+# 词条样例: 最值问题、覆写、级联更新、修饰字、初始值列表
+# 解析词数: 745
+# 解析异常: 0
+
+按钮	an niu	690
+帮助文件	bang zhu wen jian	456
+保存	bao cun	8
+保存点	bao cun dian	619
+包容	bao rong	649
+备份	bei fen	182
+备份设备	bei fen she bei	6
+备份文件	bei fen wen jian	671
+背景	bei jing	41
+本地的	ben di de	191
+本地码	ben di ma	454
+本机码	ben ji ma	730
+编程	bian cheng	582
+边界检查	bian jie jian cha	324
+边框	bian kuang	471
+遍历	bian li	620
+编连	bian lian	225
+变量	bian liang	198
+编译即时编译	bian yi ji shi bian yi	407
+编译器	bian yi qi	102
+编译期	bian yi qi	670
+编译时	bian yi shi	579
+表达式	biao da shi	426
+标的	biao di	530
+标记	biao ji	370
+表级约束	biao ji yue shu	51
+表述	biao shu	134
+表现	biao xian	581
+标识符	biao zhi fu	689
+别名	bie ming	650
+并发	bing fa	231
+并发机制	bing fa ji zhi	2
+并行	bing xing	719
+不变性	bu bian xing	447
+布尔值	bu er zhi	34
+部件	bu jian	343
+部署	bu shu	205
+菜单	cai dan	583
+采用双字节对字符进行编码	cai yong shuang zi jie dui zi fu jin xing bian ma	562
+参考	can kao	665
+参数	can shu	493
+参数化	can shu hua	364
+参数列表	can shu lie biao	227
+操作	cao zuo	251
+操作符	cao zuo fu	97
+操作系统	cao zuo xi tong	422
+层次结构	ceng ci jie gou	35
+层次式数据	ceng ci shi shu ju	553
+层例	ceng li	645
+插件	cha jian	593
+查询与集成	cha xun yu ji cheng	31
+查找	cha zhao	300
+查找表	cha zhao biao	517
+拆箱	chai xiang	113
+拆箱转换	chai xiang zhuan huan	610
+常量	chang liang	189
+厂商	chang shang	584
+超链接	chao lian jie	55
+超文本标记语言	chao wen ben biao ji yu yan	529
+撤销	che xiao	245
+成分	cheng fen	305
+程序设计	cheng xu she ji	563
+程序员	cheng xu yuan	383
+成员	cheng yuan	243
+成员初始值列表	cheng yuan chu shi zhi lie biao	89
+成员函数	cheng yuan han shu	307
+成员取用运算子	cheng yuan qu yong yun suan zi	333
+池化	chi hua	54
+持久性	chi jiu xing	623
+重定向	chong ding xiang	453
+重构	chong gou	91
+重新定义	chong xin ding yi	260
+重载	chong zai	721
+抽象	chou xiang	246
+抽象的	chou xiang de	186
+抽象基类	chou xiang ji lei	452
+抽象类	chou xiang lei	544
+抽象物	chou xiang wu	240
+抽象性	chou xiang xing	494
+触发器	chu fa qi	470
+处理器	chu li qi	99
+初始化	chu shi hua	248
+初始化列表	chu shi hua lie biao	250
+初始值列表	chu shi zhi lie biao	732
+串行	chuan hang	445
+传输控制协议	chuan shu kong zhi xie yi	329
+创建	chuang jian	161
+窗口	chuang kou	257
+窗口过程	chuang kou guo cheng	410
+窗口函数	chuang kou han shu	361
+窗体	chuang ti	568
+存储过程	cun chu guo cheng	145
+存档文件	cun dang wen jian	295
+存根	cun gen	420
+存取	cun qu	19
+错误日志	cuo wu ri zhi	509
+打包	da bao	153
+大括号	da kuo hao	149
+打印	da yin	348
+打印机	da yin ji	357
+代码访问安全	dai ma fang wen an quan	439
+代码页	dai ma ye	262
+单参函数	dan can han shu	632
+单词	dan ci	268
+单线程	dan xian cheng	229
+单选按钮	dan xuan an niu	647
+当且仅当	dang qie jin dang	504
+导出	dao chu	9
+导入	dao ru	29
+等号操作符	deng hao cao zuo fu	62
+等级	deng ji	585
+登录	deng lu	373
+登录安全模式	deng lu an quan mo shi	617
+递归	di gui	688
+第三方	di san fang	244
+地址	di zhi	641
+地址空间	di zhi kong jian	285
+点操作符	dian cao zuo fu	327
+电子商务	dian zi shang wu	668
+调度	diao du	413
+调度程序	diao du cheng xu	271
+调用	diao yong	612
+调用操作符	diao yong cao zuo fu	684
+迭代	die dai	67
+迭代的	die dai de	107
+迭代器	die dai qi	567
+定义	ding yi	715
+定制	ding zhi	433
+动态超文本标记语言	dong tai chao wen ben biao ji yu yan	628
+动作	dong zuo	81
+独立集	du li ji	252
+断点	duan dian	387
+端对端身份验证	duan dui duan shen fen yan zheng	543
+端口	duan kou	428
+断言	duan yan	394
+对话框	dui hua kuang	103
+队列	dui lie	511
+对齐	dui qi	704
+对象	dui xiang	492
+对象模型	dui xiang mo xing	155
+堆栈	dui zhan	412
+多点委托	duo dian wei tuo	104
+多对多关系	duo dui duo guan xi	173
+多对一关系	duo dui yi guan xi	367
+多任务	duo ren wu	69
+多态	duo tai	287
+多维数据集	duo wei shu ju ji	561
+多线程	duo xian cheng	382
+多线程服务器应用程序	duo xian cheng fu wu qi ying yong cheng xu	207
+多用户	duo yong hu	65
+反复的	fan fu de	460
+泛化的	fan hua de	654
+返回	fan hui	678
+反汇编器	fan hui bian qi	126
+返回类型	fan hui lei xing	114
+返回值	fan hui zhi	90
+反射	fan she	335
+范围	fan wei	203
+泛型	fan xing	516
+仿函数	fang han shu	643
+防火墙	fang huo qiang	401
+方括号	fang kuo hao	378
+访问	fang wen	185
+访问函数	fang wen han shu	298
+访问级别	fang wen ji bie	28
+非受控代码	fei shou kong dai ma	555
+非托管代码	fei tuo guan dai ma	485
+分布式	fen bu shi	20
+分布式查询	fen bu shi cha xun	699
+分布式计算	fen bu shi ji suan	219
+分布式网间应用程序	fen bu shi wang jian ying yong cheng xu	344
+分类	fen lei	440
+分派	fen pai	18
+分配	fen pei	588
+分配器	fen pei qi	385
+分组框	fen zu kuang	449
+封装	feng zhuang	525
+覆盖	fu gai	369
+复合	fu he	636
+复合键	fu he jian	575
+复合索引	fu he suo yin	514
+附加	fu jia	625
+父类	fu lei	194
+服务	fu wu	375
+服务端	fu wu duan	167
+服务器	fu wu qi	270
+覆写	fu xie	742
+复选按钮	fu xuan an niu	679
+复选框	fu xuan kuang	292
+负载平衡	fu zai ping heng	520
+赋值	fu zhi	345
+赋值操作符	fu zhi cao zuo fu	275
+副作用	fu zuo yong	524
+概念	gai nian	317
+纲目结构	gang mu jie gou	476
+高层	gao ceng	256
+高级的	gao ji de	601
+高阶	gao jie	3
+高速缓存	gao su huan cun	627
+高效	gao xiao	146
+隔离级别	ge li ji bie	151
+跟踪	gen zong	147
+工程	gong cheng	101
+工程安排	gong cheng an pai	675
+功能	gong neng	503
+工作切换	gong zuo qie huan	201
+构件	gou jian	170
+构造	gou zao	152
+构造函数	gou zao han shu	206
+构造器	gou zao qi	326
+钩子	gou zi	701
+挂起	gua qi	169
+管道	guan dao	586
+关系数据库	guan xi shu ju ku	143
+光标	guang biao	319
+归档文件	gui dang wen jian	42
+规范	gui fan	376
+规格	gui ge	457
+归还	gui huan	349
+滚动条	gun dong tiao	640
+过程	guo cheng	660
+哈希表	ha xi biao	76
+涵盖	han gai	85
+函数	han shu	522
+函数调用操作符	han shu diao yong cao zuo fu	297
+函数对象	han shu dui xiang	368
+函数模板	han shu mu ban	199
+合格的	he ge de	312
+后台	hou tai	218
+候选键	hou xuan jian	646
+后缀	hou zhui	459
+互操作能力	hu cao zuo neng li	124
+互操作性	hu cao zuo xing	550
+互斥体	hu chi ti	254
+互斥元	hu chi yuan	303
+滑块	hua kuai	536
+花括号	hua kuo hao	342
+环境	huan jing	322
+回滚	hui gun	71
+会话	hui hua	706
+回调	hui tiao	711
+活动的	huo dong de	171
+活锁	huo suo	546
+基本数据结构	ji ben shu ju jie gou	66
+继承	ji cheng	389
+集成	ji cheng	621
+继承机制	ji cheng ji zhi	528
+集成开发环境	ji cheng kai fa huan jing	600
+继承体系	ji cheng ti xi	738
+寄存器	ji cun qi	560
+记号	ji hao	531
+集合	ji he	181
+集合覆盖	ji he fu gai	294
+集合配置	ji he pei zhi	723
+集合与串的问题	ji he yu chuan de wen ti	122
+激活	ji huo	697
+基类	ji lei	521
+基类库	ji lei ku	45
+基类型	ji lei xing	111
+级联更新	ji lian geng xin	740
+级联删除	ji lian shan chu	462
+记录	ji lu	25
+记录集	ji lu ji	311
+机器代码	ji qi dai ma	119
+机器码	ji qi ma	430
+即时更新	ji shi geng xin	465
+基于对象的	ji yu dui xiang de	110
+基于消息的	ji yu xiao xi de	507
+架构	jia gou	356
+加载	jia zai	604
+检查点	jian cha dian	391
+简单对象访问协议	jian dan dui xiang fang wen xie yi	334
+简单邮件传输协议	jian dan you jian chuan shu xie yi	118
+尖括号	jian kuo hao	141
+键列	jian lie	139
+建模	jian mo	556
+建模语言	jian mo yu yan	669
+兼容	jian rong	552
+检索数据	jian suo shu ju	330
+剪贴板	jian tie ban	614
+箭头操作符	jian tou cao zuo fu	720
+健壮	jian zhuang	131
+健壮性	jian zhuang xing	664
+交叉表查询	jiao cha biao cha xun	175
+交互	jiao hu	77
+阶层式数据	jie ceng shi shu ju	39
+结构化查询语言	jie gou hua cha xun yu yan	624
+结果集	jie guo ji	523
+接口	jie kou	37
+接口定义语言	jie kou ding yi yu yan	100
+截屏图	jie ping tu	340
+解释器	jie shi qi	310
+解析	jie xi	12
+解析过程	jie xi guo cheng	437
+解析器	jie xi qi	386
+进程	jin cheng	286
+进度指示器	jin du zhi shi qi	388
+静态	jing tai	59
+句柄	ju bing	473
+局部的	ju bu de	592
+局部对象	ju bu dui xiang	708
+局部特化	ju bu te hua	508
+聚合	ju he	606
+聚集	ju ji	241
+具体的	ju ti de	279
+具体类	ju ti lei	341
+具现化	ju xian hua	117
+具现化实体	ju xian hua shi ti	406
+具现体	ju xian ti	438
+决议	jue yi	379
+拷贝	kao bei	444
+可变的	ke bian de	109
+客户	ke hu	350
+客户端	ke hu duan	461
+客户端应用程序	ke hu duan ying yong cheng xu	404
+客户端游标	ke hu duan you biao	315
+客户机	ke hu ji	142
+客户区	ke hu qu	695
+可经由浏览器访问的应用程序	ke jing you liu lan qi fang wen de ying yong cheng xu	597
+可扩展标记语言	ke kuo zhan biao ji yu yan	499
+可扩展的	ke kuo zhan de	232
+可扩展样式表语言	ke kuo zhan yang shi biao yu yan	265
+可扩展样式表语言转换	ke kuo zhan yang shi biao yu yan zhuan huan	609
+克隆	ke long	692
+可满足性	ke man zu xing	163
+可伸缩的	ke shen suo de	157
+可行的	ke xing de	177
+控件	kong jian	192
+空闲时间	kong xian shi jian	216
+控制台	kong zhi tai	434
+快照	kuai zhao	472
+框架	kuang jia	380
+垃圾回收	la ji hui shou	691
+垃圾收集	la ji shou ji	743
+类层次结构	lei ceng ci jie gou	366
+类厂	lei chang	261
+类定义	lei ding yi	316
+类继承列表	lei ji cheng lie biao	278
+类库	lei ku	179
+类模板	lei mu ban	469
+类模板部分特化	lei mu ban bu fen te hua	622
+类模板特化	lei mu ban te hua	43
+类声明	lei sheng ming	14
+类型	lei xing	140
+类装载器	lei zhuang zai qi	519
+例程	li cheng	681
+链表	lian biao	598
+联合查询	lian he cha xun	488
+连接	lian jie	559
+链接	lian jie	123
+连接池	lian jie chi	626
+连接器	lian jie qi	696
+链接器	lian jie qi	674
+连通分支	lian tong fen zhi	168
+列表	lie biao	130
+列表框	lie biao kuang	644
+列集	lie ji	95
+临时表	lin shi biao	331
+临时对象	lin shi dui xiang	642
+零件	ling jian	371
+浏览器应用	liu lan qi ying yong	398
+枚举	mei ju	40
+枚举成员	mei ju cheng yuan	50
+枚举器	mei ju qi	33
+密封类	mi feng lei	538
+密码	mi ma	667
+面向对象的	mian xiang dui xiang de	633
+描述语言	miao shu yu yan	358
+命令行	ming ling hang	390
+命名参数	ming ming can shu	662
+命名管道	ming ming guan dao	226
+命名空间	ming ming kong jian	144
+名字空间	ming zi kong jian	573
+模糊匹配	mo hu pi pei	526
+模块	mo kuai	158
+默认结果集	mo ren jie guo ji	683
+默认实例	mo ren shi li	537
+默认数据库	mo ren shu ju ku	594
+默认约束	mo ren yue shu	418
+默认值	mo ren zhi	415
+模式	mo shi	75
+模式定义语言	mo shi ding yi yu yan	425
+模式匹配	mo shi pi pei	217
+模板	mu ban	479
+目标	mu biao	283
+目录	mu lu	336
+内存	nei cun	273
+内存泄漏	nei cun xie lou	673
+内建	nei jian	656
+内联	nei lian	188
+内联接	nei lian jie	210
+内联展开	nei lian zhan kai	603
+内置	nei zhi	416
+派发	pai fa	501
+排列	pai lie	15
+派生类	pai sheng lei	204
+排序	pai xu	615
+胖客户端	pang ke hu duan	5
+抛出	pao chu	125
+配置	pei zhi	73
+配置器	pei zhi qi	197
+批处理	pi chu li	532
+匹配	pi pei	589
+评估	ping gu	24
+屏幕	ping mu	108
+平台	ping tai	409
+评注	ping zhu	129
+前滚	qian gun	534
+签名	qian ming	132
+嵌套表	qian tao biao	535
+嵌套查询	qian tao cha xun	339
+嵌套类	qian tao lei	84
+前置声明	qian zhi sheng ming	280
+前缀	qian zhui	247
+切分窗口	qie fen chuang kou	48
+清除	qing chu	233
+清理	qing li	1
+驱动	qu dong	234
+驱动程序	qu dong cheng xu	393
+区间	qu jian	618
+区块	qu kuai	739
+取值函数	qu zhi han shu	354
+全局的	quan ju de	548
+全局对象	quan ju dui xiang	133
+全球唯一标识符	quan qiu wei yi biao zhi fu	17
+缺省	que sheng	78
+缺陷错误	que xian cuo wu	414
+热键	re jian	222
+日历	ri li	184
+日期	ri qi	88
+日志	ri zhi	61
+容器	rong qi	638
+软件	ruan jian	599
+软件开发包	ruan jian kai fa bao	571
+散集	san ji	221
+散列表	san lie biao	282
+筛选	shai xuan	635
+闪存	shan cun	512
+商务	shang wu	174
+上下文	shang xia wen	236
+上限溢位	shang xian yi wei	346
+设备	she bei	724
+设计模式	she ji mo shi	714
+设值函数	she zhi han shu	359
+身份验证	shen fen yan zheng	658
+生成	sheng cheng	74
+生存空间	sheng cun kong jian	56
+声明	sheng ming	127
+生命期	sheng ming qi	115
+实参	shi can	255
+事件	shi jian	466
+事件处理器	shi jian chu li qi	718
+事件驱动的	shi jian qu dong de	569
+实例	shi li	565
+适配器	shi pei qi	249
+视频	shi pin	63
+实体	shi ti	549
+实体化	shi ti hua	510
+视图	shi tu	475
+事务	shi wu	478
+事务回滚	shi wu hui gun	702
+事务日志	shi wu ri zhi	566
+实现	shi xian	483
+实现品	shi xian pin	605
+瘦客户端	shou ke hu duan	301
+受控代码	shou kong dai ma	481
+受控对象	shou kong dui xiang	96
+受控扩充件	shou kong kuo chong jian	299
+寿命	shou ming	196
+授权	shou quan	448
+鼠标	shu biao	304
+数据	shu ju	392
+数据绑定	shu ju bang ding	429
+数据表	shu ju biao	480
+数据操作语言	shu ju cao zuo yu yan	180
+数据成员成员变量	shu ju cheng yuan cheng yuan bian liang	477
+数据对象	shu ju dui xiang	353
+数据关系图	shu ju guan xi tu	318
+数据集	shu ju ji	13
+数据结构	shu ju jie gou	360
+数据库	shu ju ku	680
+数据库对象	shu ju ku dui xiang	120
+数据库工程	shu ju ku gong cheng	408
+数据库管理系统	shu ju ku guan li xi tong	323
+数据库架构	shu ju ku jia gou	220
+数据库脚本	shu ju ku jiao ben	539
+数据库角色	shu ju ku jue se	450
+数据库模式	shu ju ku mo shi	496
+数据库目录	shu ju ku mu lu	309
+数据库所有者	shu ju ku suo you zhe	446
+数据库文件	shu ju ku wen jian	727
+数据连接	shu ju lian jie	648
+数据完整性	shu ju wan zheng xing	542
+数据文件	shu ju wen jian	716
+数据源	shu ju yuan	533
+数据源名称	shu ju yuan ming cheng	365
+数据字典	shu ju zi dian	214
+输入法	shu ru fa	607
+属性	shu xing	60
+数字的	shu zi de	572
+数组	shu zu	26
+刷新	shua xin	30
+刷新数据	shua xin shu ju	590
+双字节字符集	shuang zi jie zi fu ji	395
+死锁	si suo	545
+松散耦合	song san ou he	616
+宿主	su zhu	355
+算法	suan fa	487
+随机数	sui ji shu	72
+随机数生成	sui ji shu sheng cheng	83
+索引	suo yin	264
+弹出式	tan chu shi	491
+特化	te hua	162
+特性	te xing	362
+特征	te zheng	148
+提交	ti jiao	423
+提取	ti qu	137
+体系结构	ti xi jie gou	22
+条款	tiao kuan	38
+调色板	tiao se ban	497
+调试	tiao shi	500
+调试器	tiao shi qi	421
+调制解调器	tiao zhi jie tiao qi	314
+通配符搜索	tong pei fu sou suo	105
+通配符字符	tong pei fu zi fu	629
+通讯	tong xun	735
+统一建模语言	tong yi jian mo yu yan	230
+统一描述	tong yi miao shu	53
+统一字符编码标准	tong yi zi fu bian ma biao zhun	685
+统一资源标识符	tong yi zi yuan biao zhi fu	164
+统一资源定位器	tong yi zi yuan ding wei qi	64
+通用的	tong yong de	541
+通用对象请求中介架构	tong yong dui xiang qing qiu zhong jie jia gou	435
+通用对象文件格式	tong yong dui xiang wen jian ge shi	166
+通用类型系统	tong yong lei xing xi tong	666
+通用算法	tong yong suan fa	464
+通用语言规范	tong yong yu yan gui fan	98
+通用语言基础设施	tong yong yu yan ji chu she shi	587
+头文件	tou wen jian	93
+图标	tu biao	458
+图象	tu xiang	687
+图形界面	tu xing jie mian	36
+推迟	tui chi	352
+退出	tui chu	154
+托管代码	tuo guan dai ma	208
+托管对象	tuo guan dui xiang	468
+托管扩展	tuo guan kuo zhan	263
+外观	wai guan	455
+外键	wai jian	274
+外联接	wai lian jie	397
+完全特化	wan quan te hua	156
+完整性	wan zheng xing	302
+完整性约束	wan zheng xing yue shu	86
+网卡	wang ka	320
+网络	wang luo	223
+网络流	wang luo liu	47
+维护	wei hu	745
+未经处理的	wei jing chu li de	613
+未经限定的	wei jing xian ding de	432
+未经修饰的	wei jing xiu shi de	92
+伪码	wei ma	703
+位图	wei tu	237
+委托	wei tuo	87
+唯一索引	wei yi suo yin	698
+位元组	wei yuan zu	540
+位置查询	wei zhi cha xun	502
+文本	wen ben	713
+文本文件	wen ben wen jian	591
+文档	wen dang	293
+文档对象模型	wen dang dui xiang mo xing	239
+文档类型定义	wen dang lei xing ding yi	267
+文件	wen jian	710
+无限递归	wu xian di gui	734
+无限循环	wu xian xun huan	441
+析构函数	xi gou han shu	659
+析构器	xi gou qi	411
+系统表	xi tong biao	467
+系统数据库	xi tong shu ju ku	602
+下标操作符	xia biao cao zuo fu	443
+下限溢位	xia xian yi wei	253
+线程	xian cheng	150
+线程安全的	xian cheng an quan de	653
+显式	xian shi	57
+显式事务	xian shi shi wu	200
+显式特化	xian shi te hua	676
+线性规划	xian xing gui hua	328
+向导	xiang dao	576
+相等	xiang deng	242
+相等性	xiang deng xing	306
+相关的	xiang guan de	128
+相关联的	xiang guan lian de	290
+向后兼容	xiang hou jian rong	138
+向量	xiang liang	490
+项目	xiang mu	474
+像素	xiang su	682
+向下兼容	xiang xia jian rong	405
+效率	xiao lv	228
+消息	xiao xi	631
+消息队列	xiao xi dui lie	238
+消息环	xiao xi huan	694
+消息接口	xiao xi jie kou	82
+写启用	xie qi yong	663
+协议	xie yi	419
+信息	xin xi	159
+形参	xing can	709
+行集	xing ji	580
+形式参数	xing shi can shu	677
+修饰符	xiu shi fu	23
+修饰字	xiu shi zi	733
+虚函数	xu han shu	554
+序列化	xu lie hua	211
+序列式容器	xu lie shi rong qi	736
+虚拟机	xu ni ji	209
+虚拟内存	xu ni nei cun	224
+选项	xuan xiang	725
+循环	xun huan	655
+压缩	ya suo	363
+验证服务	yan zheng fu wu	52
+业务	ye wu	121
+业务规则	ye wu gui ze	729
+业务逻辑	ye wu luo ji	728
+一般化的	yi ban hua de	717
+异步的	yi bu de	202
+异常	yi chang	399
+异常安全的	yi chang an quan de	176
+异常处理	yi chang chu li	277
+异常处理机制	yi chang chu li ji zhi	160
+异常规范	yi chang gui fan	712
+异常声明	yi chang sheng ming	657
+一对多关系	yi dui duo guan xi	313
+一对一关系	yi dui yi guan xi	400
+一元操作符	yi yuan cao zuo fu	190
+一致性	yi zhi xing	700
+引发	yin fa	693
+引擎	yin qing	259
+隐式	yin shi	135
+隐式事务	yin shi shi wu	518
+引用	yin yong	489
+引用传递	yin yong chuan di	737
+硬编码的	ying bian ma de	486
+硬件	ying jian	4
+硬盘	ying pan	32
+应用编程接口	ying yong bian cheng jie kou	80
+应用程序框架	ying yong cheng xu kuang jia	338
+应用应用程序	ying yong ying yong cheng xu	595
+用户界面	yong hu jie mian	372
+游标	you biao	296
+优先序	you xian xu	574
+右向外联接	you xiang wai lian jie	27
+右值	you zhi	707
+预处理器	yu chu li qi	557
+语法	yu fa	451
+语句	yu ju	289
+语句块	yu ju kuai	570
+语义	yu yi	731
+元编程	yuan bian cheng	7
+远程	yuan cheng	381
+远程请求	yuan cheng qing qiu	70
+源代码	yuan dai ma	527
+圆括号	yuan kuo hao	484
+圆括弧	yuan kuo hu	213
+源码	yuan ma	506
+原生的	yuan sheng de	558
+原始类型	yuan shi lei xing	165
+元数据	yuan shu ju	21
+约束	yue shu	44
+运算符	yun suan fu	396
+运行期	yun xing qi	513
+运行时	yun xing shi	547
+载入	zai ru	551
+造型转换	zao xing zhuan huan	49
+增量更新	zeng liang geng xin	269
+摘要	zhai yao	337
+占位符	zhan wei fu	284
+账户	zhang hu	281
+整合	zheng he	424
+证据	zheng ju	402
+正则表达式	zheng ze biao da shi	639
+支持	zhi chi	94
+值传递	zhi chuan di	178
+只读	zhi du	235
+直接基类	zhi jie ji lei	325
+直接派生类	zhi jie pai sheng lei	276
+值类型	zhi lei xing	442
+质量	zhi liang	347
+指示符	zhi shi fu	291
+只向前的	zhi xiang qian de	193
+只向前游标	zhi xiang qian you biao	611
+只写	zhi xie	212
+执行期	zhi xing qi	68
+执行时	zhi xing shi	183
+指针	zhi zhen	384
+中间层	zhong jian ceng	427
+中间件	zhong jian jian	187
+中间语言	zhong jian yu yan	112
+终结	zhong jie	374
+终结器	zhong jie qi	722
+中介语言	zhong jie yu yan	431
+中括号	zhong kuo hao	332
+主表	zhu biao	215
+主键	zhu jian	505
+注解	zhu jie	272
+注释	zhu shi	652
+转储	zhuan chu	672
+转储文件	zhuan chu wen jian	515
+转型	zhuan xing	564
+转义符	zhuan yi fu	116
+转义码	zhuan yi ma	661
+转义字符	zhuan yi zi fu	705
+状态条	zhuang tai tiao	403
+装箱	zhuang xiang	10
+装箱问题	zhuang xiang wen ti	577
+装箱转换	zhuang xiang zhuan huan	288
+装载	zhuang zai	321
+装载器	zhuang zai qi	16
+子查询	zi cha xun	578
+字典	zi dian	106
+自定义	zi ding yi	377
+字段	zi duan	741
+字段长度	zi duan chang du	637
+子对象	zi dui xiang	686
+字符	zi fu	726
+字符串	zi fu chuan	46
+字符格式	zi fu ge shi	630
+字符集	zi fu ji	634
+子句	zi ju	436
+子类	zi lei	172
+字面常数	zi mian chang shu	596
+字体	zi ti	195
+自省	zi xing	11
+总线	zong xian	136
+组播委托	zu bo wei tuo	258
+组合	zu he	651
+组合键	zu he jian	308
+组合框	zu he kuang	482
+组合索引	zu he suo yin	58
+组件	zu jian	351
+组件对象模型	zu jian dui xiang mo xing	79
+组态	zu tai	495
+最底层的派生类	zui di ceng de pai sheng lei	463
+最值问题	zui zhi wen ti	744
+最终用户	zui zhong yong hu	498
+左向外联接	zuo xiang wai lian jie	417
+作用域	zuo yong yu	266
+左值	zuo zhi	608

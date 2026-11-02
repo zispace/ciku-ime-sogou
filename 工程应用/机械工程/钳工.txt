@@ -1,0 +1,70 @@
+# 词库名称: 钳工
+# 词库分类: 机械工程
+# 词库描述: 钳工题库
+# 词条样例: 钢含碳量比钢高、公差等级最高IT公差等级最低、含义是细牙普通螺纹大经mm螺距mm、半径规属于专用量具、车削细长轴时严禁使用跟刀架、齿轮模数m愈大轮齿就愈大
+# 解析词数: 63
+# 解析异常: 0
+
+安装锯条时锯齿必须向后	an zhuang ju tiao shi ju chi bi xu xiang hou	60
+半径规属于专用量具	ban jing gui shu yu zhuan yong liang ju	59
+表示含铜的黄铜	biao shi han tong de huang tong	61
+部件装配是从基准零件开始的	bu jian zhuang pei shi cong ji zhun ling jian kai shi de	58
+车工在操作中严禁戴手套	che gong zai cao zuo zhong yan jin dai shou tao	57
+车削细长轴时严禁使用跟刀架	che xiao xi chang zhou shi yan jin shi yong gen dao jia	56
+车削细长轴时应使用偏刀切削	che xiao xi chang zhou shi ying shi yong pian dao qie xiao	55
+重合剖面的轮廓线用细实线绘制	chong he pou mian de lun kuo xian yong xi shi xian hui zhi	4
+带传动打滑首先在大带轮上发生	dai chuan dong da hua shou xian zai da dai lun shang fa sheng	54
+单向阀可以用来作背压阀	dan xiang fa ke yi yong lai zuo bei ya fa	53
+倒顺开关的手柄有二个位置	dao shun kai guan de shou bing you er ge wei zhi	52
+电动卷扬机不允许超负荷使用	dian dong juan yang ji bu yun xu chao fu he shi yong	51
+防振基础用于普通机床的安装	fang zhen ji chu yong yu pu tong ji chuang de an zhuang	50
+钢含碳量比钢高	gang han tan liang bi gang gao	62
+公差带的大小由基本偏差决定	gong cha dai de da xiao you ji ben pian cha jue ding	48
+工卡刀量具要放在指定地点	gong ka dao liang ju yao fang zai zhi ding di dian	49
+滚动轴承不能用棉纱来清洗	gun dong zhou cheng bu neng yong mian sha lai qing xi	47
+含碳量小于的铁碳合金叫做钢	han tan liang xiao yu de tie tan he jin jiao zuo gang	46
+花键一般用来传递较小的力矩	hua jian yi ban yong lai chuan di jiao xiao de li ju	45
+划线基准应与设计基准一致	hua xian ji zhun ying yu she ji ji zhun yi zhi	44
+黄铜中含锌量越高其强度越高	huang tong zhong han xin liang yue gao qi qiang du yue gao	43
+锪孔时的进给量应为钻孔时的倍	huo kong shi de jin gei liang ying wei zuan kong shi de bei	42
+基孔制的下偏差为零	ji kong zhi de xia pian cha wei ling	41
+减压回路主要由减压阀组成	jian ya hui lu zhu yao you jian ya fa zu cheng	40
+孔和轴配合时优先选用基孔制	kong he zhou pei he shi you xian xuan yong ji kong zhi	38
+空气压缩机排气温度双缸不超过	kong qi ya suo ji pai qi wen du shuang gang bu chao guo	39
+立体划线需要选择一个划线基准	li ti hua xian xu yao xuan ze yi ge hua xian ji zhun	37
+洛氏硬度值无单位	luo shi ying du zhi wu dan wei	36
+没有防护罩的砂轮也可以使用	mei you fang hu zhao de sha lun ye ke yi shi yong	35
+配划基准是配划工件的装配基准	pei hua ji zhun shi pei hua gong jian de zhuang pei ji zhun	34
+平键装配时允许在键槽中加垫	ping jian zhuang pei shi yun xu zai jian cao zhong jia dian	33
+平面刮刀不能用来刮削外曲面	ping mian gua dao bu neng yong lai gua xiao wai qu mian	32
+曲面刮刀主要用于刮削外曲面	qu mian gua dao zhu yao yong yu gua xiao wai qu mian	31
+热继电器具有热惯性和机械惰性	re ji dian qi ju you re guan xing he ji xie duo xing	30
+润滑油的牌号数值越大粘度越高	run hua you de pai hao shu zhi yue da nian du yue gao	29
+塞尺是标准专用量具	sai chi shi biao zhun zhuan yong liang ju	28
+砂轮机要安装在场地进出口处	sha lun ji yao an zhuang zai chang di jin chu kou chu	27
+设备安装后就可进行空运转试验	she bei an zhuang hou jiu ke jin xing kong yun zhuan shi yan	26
+设备试车时应先高速后低速运转	she bei shi che shi ying xian gao su hou di su yun zhuan	25
+式安全电压之一	shi an quan dian ya zhi yi	63
+碳素合金钢的含碳量一般为	tan su he jin gang de han tan liang yi ban wei	24
+铜和锡的合金称为青铜	tong he xi de he jin cheng wei qing tong	23
+铜和锌的合金称为青铜	tong he xin de he jin cheng wei qing tong	22
+退火可消除工件的内应力	tui huo ke xiao chu gong jian de nei ying li	21
+万能角度尺测量时应装直尺	wan neng jiao du chi ce liang shi ying zhuang zhi chi	20
+万能角度尺可以测量的任何角度	wan neng jiao du chi ke yi ce liang de ren he jiao du	19
+危险品仓库应设办公室	wei xian pin cang ku ying she ban gong shi	18
+蜗杆传动具有自锁作用	wo gan chuan dong ju you zi suo zuo yong	17
+铣齿属于展成法加工	xi chi shu yu zhan cheng fa jia gong	16
+显示剂酒精用于刮削超精平板	xian shi ji jiu jing yong yu gua xiao chao jing ping ban	15
+新装砂轮应修整后使用	xin zhuang sha lun ying xiu zheng hou shi yong	14
+氧气瓶及乙炔瓶要放在一起运送	yang qi ping ji yi que ping yao fang zai yi qi yun song	13
+液压油应有一定的消泡能力	ye ya you ying you yi ding de xiao pao neng li	12
+已加工表面常用石灰水作涂色剂	yi jia gong biao mian chang yong shi hui shui zuo tu se ji	11
+游标卡尺只能直接量出零件外径	you biao ka chi zhi neng zhi jie liang chu ling jian wai jing	10
+圆度的公差带形状是一个圆	yuan du de gong cha dai xing zhuang shi yi ge yuan	9
+圆柱销定位用于不常拆卸的地方	yuan zhu xiao ding wei yong yu bu chang chai xie de di fang	8
+錾槽分割曲线板材时选用扁錾	zan cao fen ge qu xian ban cai shi xuan yong bian zan	7
+錾子在淬火时一般都选用淬黄火	zan zi zai cui huo shi yi ban dou xuan yong cui huang huo	6
+止回阀是一个止逆阀	zhi hui fa shi yi ge zhi ni fa	5
+组合夹具特别适用于新产品试制	zu he jia ju te bie shi yong yu xin chan pin shi zhi	3
+钻相交孔应对基准精确划线	zuan xiang jiao kong ying dui ji zhun jing que hua xian	2
+钻小孔开始进给时进给力要大	zuan xiao kong kai shi jin gei shi jin gei li yao da	1

@@ -1,0 +1,12 @@
+# 词库名称: 蜀雅斋
+# 词库分类: 其它
+# 词库描述: 蜀雅斋 西南文房四宝 字画 传统文化 老字号，由于蜀雅斋这个几个字出现频繁 经常连打不出来 特申请提交
+# 词条样例: 蜀雅斋、蜀雅斋书画社、蜀雅斋装裱社、蜀雅斋字画廊、蜀雅斋文房
+# 解析词数: 5
+# 解析异常: 0
+
+蜀雅斋	shu ya zhai	5
+蜀雅斋书画社	shu ya zhai shu hua she	4
+蜀雅斋文房	shu ya zhai wen fang	1
+蜀雅斋装裱社	shu ya zhai zhuang biao she	3
+蜀雅斋字画廊	shu ya zhai zi hua lang	2

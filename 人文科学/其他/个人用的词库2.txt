@@ -1,0 +1,173 @@
+# 词库名称: 个人用的词库2
+# 词库分类: 其它
+# 词库描述: 个人用的词库2
+# 词条样例: 椎管狭窄、薛斌、薛涛、一口不吃、一句话、一叶
+# 解析词数: 166
+# 解析异常: 0
+
+肠道	chang dao	63
+肠溶片	chang rong pian	64
+肠胃	chang wei	65
+肠炎	chang yan	62
+肤浅	fu qian	51
+肛门	gang men	66
+肛乳头	gang ru tou	67
+跟班	gen ban	55
+跟不上	gen bu shang	53
+跟进	gen jin	57
+跟团	gen tuan	54
+跟我	gen wo	52
+跟着	gen zhe	56
+股份	gu fen	59
+股票	gu piao	58
+股权	gu quan	60
+股市	gu shi	61
+化身	hua shen	49
+化验	hua yan	48
+化妆品	hua zhuang pin	50
+肩部伸展	jian bu shen zhan	47
+肩胛下线	jian jia xia xian	46
+楠竹	nan zhu	160
+聘请	pin qing	70
+聘任日期	pin ren ri qi	69
+史上	shi shang	68
+听不出	ting bu chu	19
+听不出来	ting bu chu lai	20
+听不到	ting bu dao	14
+听不懂	ting bu dong	16
+听不见	ting bu jian	15
+听不了	ting bu liao	18
+听不清	ting bu qing	17
+听出	ting chu	21
+听出来	ting chu lai	33
+听到	ting dao	29
+听懂	ting dong	1
+听懂问题	ting dong wen ti	36
+听歌	ting ge	28
+听歌蓝牙	ting ge lan ya	3
+听过	ting guo	2
+听后	ting hou	11
+听话	ting hua	26
+听见	ting jian	30
+听见兔子叫	ting jian tu zi jiao	23
+听讲	ting jiang	35
+听课	ting ke	10
+听力受损	ting li shou sun	34
+听清	ting qing	7
+听书	ting shu	25
+听说	ting shuo	32
+听说过	ting shuo guo	27
+听她	ting ta	9
+听天由命	ting tian you ming	22
+听听	ting ting	8
+听闻	ting wen	31
+听我	ting wo	6
+听我话	ting wo hua	24
+听医生	ting yi sheng	5
+听音乐	ting yin yue	12
+听雨	ting yu	13
+听着	ting zhe	4
+薪水	xin shui	161
+薛斌	xue bin	163
+薛定谔的猫	xue ding e de mao	164
+薛涛	xue tao	162
+一百	yi bai	74
+一百万	yi bai wan	142
+一半	yi ban	136
+一般	yi ban	77
+一般般	yi ban ban	113
+一般见识	yi ban jian shi	114
+一遍	yi bian	92
+一部分	yi bu fen	131
+一步一步走	yi bu yi bu zou	87
+一场	yi chang	147
+一次	yi ci	121
+一寸强	yi cun qiang	109
+一大半	yi da ban	133
+一大批	yi da pi	132
+一代	yi dai	124
+一呆	yi dai	115
+一袋牛奶	yi dai niu nai	122
+一定	yi ding	76
+一度	yi du	78
+一段	yi duan	152
+一堆	yi dui	155
+一对一	yi dui yi	108
+一朵花	yi duo hua	86
+一份	yi fen	116
+一副	yi fu	126
+一个	yi ge	73
+一个半月	yi ge ban yue	103
+一个人	yi ge ren	101
+一个月	yi ge yue	102
+一共	yi gong	138
+一号	yi hao	148
+一盒	yi he	100
+一盒牛奶	yi he niu nai	75
+一晃	yi huang	91
+一会	yi hui	99
+一级	yi ji	96
+一家	yi jia	140
+一件	yi jian	119
+一脚	yi jiao	125
+一觉	yi jiao	88
+一句话	yi ju hua	156
+一蹶不振	yi jue bu zhen	82
+一口不吃	yi kou bu chi	157
+一匡街	yi kuang jie	150
+一里程	yi li cheng	141
+一两个	yi liang ge	106
+一两年	yi liang nian	105
+一楼	yi lou	110
+一路平安	yi lu ping an	71
+一路顺风	yi lu shun feng	72
+一梦	yi meng	112
+一米	yi mi	153
+一面	yi mian	127
+一模一样	yi mu yi yang	139
+一年前	yi nian qian	135
+一盘饺子	yi pan jiao zi	97
+一片	yi pian	107
+一篇	yi pian	130
+一品鸡	yi pin ji	145
+一起吃	yi qi chi	94
+一起读	yi qi du	93
+一起买	yi qi mai	95
+一枪毙命	yi qiang bi ming	134
+一人	yi ren	146
+一时	yi shi	123
+一台	yi tai	151
+一套	yi tao	104
+一天班	yi tian ban	128
+一天工作	yi tian gong zuo	129
+一团黑	yi tuan hei	83
+一万	yi wan	120
+一碗	yi wan	89
+一味	yi wei	85
+一下	yi xia	118
+一些	yi xie	159
+一些水	yi xie shui	79
+一叶	yi ye	149
+一页	yi ye	117
+一有纠纷	yi you jiu fen	111
+一院	yi yuan	143
+一遭	yi zao	81
+一针	yi zhen	144
+一阵	yi zhen	158
+一整天	yi zheng tian	80
+一致	yi zhi	137
+一直保留	yi zhi bao liu	84
+一种颜色	yi zhong yan se	154
+一周	yi zhou	90
+一尊	yi zun	98
+整出	zheng chu	42
+整改	zheng gai	41
+整改单	zheng gai dan	38
+整个	zheng ge	45
+整合	zheng he	40
+整理	zheng li	44
+整死	zheng si	43
+整天	zheng tian	37
+整完	zheng wan	39
+椎管	zhui guan	166
+椎管狭窄	zhui guan xia zhai	165

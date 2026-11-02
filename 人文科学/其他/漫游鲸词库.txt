@@ -1,0 +1,19 @@
+# 词库名称: 漫游鲸词库
+# 词库分类: 其它
+# 词库描述: 漫游鲸词库
+# 词条样例: 盲收、验收、特征、预计金额、书费、仓库
+# 解析词数: 12
+# 解析异常: 0
+
+仓库	cang ku	1
+鲸币	jing bi	2
+盲收	mang shou	12
+品相	pin xiang	8
+实付金额	shi fu jin e	5
+书费	shu fei	3
+特征	te zheng	7
+验收	yan shou	9
+预计打款	yu ji da kuan	4
+预计金额	yu ji jin e	6
+质检	zhi jian	10
+重量回收	zhong liang hui shou	11

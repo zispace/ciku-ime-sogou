@@ -1,0 +1,26 @@
+# 词库名称: 教育家精神
+# 词库分类: 其它
+# 词库描述: 教育家精神
+# 词条样例: 启智润心、因材施教、躬耕态度、甘于奉献、仁爱之心、弘道追求
+# 解析词数: 19
+# 解析异常: 0
+
+道德情操	dao de qing cao	14
+甘于奉献	gan yu feng xian	6
+躬耕态度	gong geng tai du	8
+弘道追求	hong dao zhui qiu	2
+教育家精神	jiao yu jia jing shen	1
+乐教爱生	le jiao ai sheng	7
+理想信念	li xiang xin nian	17
+启智润心	qi zhi run xin	13
+勤学笃行	qin xue du xing	10
+求是创新	qiu shi chuang xin	9
+仁爱之心	ren ai zhi xin	5
+心有大我	xin you da wo	19
+行为世范	xing wei shi fan	15
+胸怀天下	xiong huai tian xia	4
+言为士则	yan wei shi ze	16
+以文化人	yi wen hua ren	3
+因材施教	yin cai shi jiao	12
+育人智慧	yu ren zhi hui	11
+至诚报国	zhi cheng bao guo	18

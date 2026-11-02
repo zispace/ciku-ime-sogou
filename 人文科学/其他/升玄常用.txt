@@ -1,0 +1,102 @@
+# 词库名称: 升玄常用
+# 词库分类: 其它
+# 词库描述: 升玄常用字词
+# 词条样例: 太初、太初域、元灵、道境、灵境、真境
+# 解析词数: 95
+# 解析异常: 0
+
+宝珠	bao zhu	15
+碧落空歌	bi luo kong ge	25
+步虚	bu xu	71
+步虚三级	bu xu san ji	70
+躔次	chan ci	4
+躔逡	chan qun	2
+传法凭信	chuan fa ping xin	17
+大浮黎土	da fu li tu	24
+丹鼎	dan ding	44
+道境	dao jing	83
+道体	dao ti	75
+登玄	deng xuan	69
+登玄三阶	deng xuan san jie	68
+定神意	ding shen yi	66
+法体	fa ti	77
+感道境	gan dao jing	65
+歌吟应节	ge yin ying jie	33
+光耀大千	guang yao da qian	45
+广亦无垠	guang yi wu yin	13
+合外天机后必炼	he wai tian ji hou bi lian	22
+惠灯	hui deng	51
+慧剑	hui jian	58
+积精累气	ji jing lei qi	67
+剑意锋锐	jian yi feng rui	55
+精气	jing qi	63
+聚成福地灵田	ju cheng fu di ling tian	27
+钧天持衡	jun tian chi heng	1
+亮千灯于一室	liang qian deng yu yi shi	47
+灵风周流	ling feng zhou liu	38
+灵机	ling ji	5
+灵境	ling jing	82
+灵扇	ling shan	40
+灵田	ling tian	30
+内境不出	nei jing bu chu	12
+内境飘荡若有声	nei jing piao dang ruo you sheng	35
+凝神识	ning shen shi	8
+气凝成尘	qi ning cheng chen	28
+如焰跃	ru yan yue	48
+三域	san yu	92
+神剑	shen jian	60
+神识	shen shi	57
+升降有时	sheng jiang you shi	42
+升玄	sheng xuan	95
+升玄无限	sheng xuan wu xian	18
+升玄印	sheng xuan yin	23
+始青变化	shi qing bian hua	26
+似气团	si qi tuan	41
+似山岳	si shan yue	21
+似烛照	si zhu zhao	49
+太初	tai chu	91
+太初体	tai chu ti	76
+太初域	tai chu yu	90
+太始	tai shi	89
+太始体	tai shi ti	78
+太始域	tai shi yu	88
+太素	tai su	87
+太素体	tai su ti	80
+太素域	tai su yu	86
+特性	te xing	56
+天遁神剑	tian dun shen jian	59
+外境不入	wai jing bu ru	11
+无弦	wu xian	36
+息壤	xi rang	32
+弦转节律	xian zhuan jie lv	34
+逍遥扇	xiao yao shan	39
+心灯	xin deng	50
+心地	xin di	31
+性命双修	xing ming shuang xiu	74
+形气	xing qi	73
+形炁	xing qi	7
+形气三关	xing qi san guan	72
+形若黍米	xing ruo shu mi	14
+形体	xing ti	79
+虚化浮黎	xu hua fu li	29
+虚琴	xu qin	37
+玄躔	xuan chan	3
+玄初	xuan chu	94
+玄次	xuan ci	64
+玄光	xuan guang	52
+玄鉴	xuan jian	53
+玄镜	xuan jing	54
+以灯传灯	yi deng chuan deng	46
+遗秘章	yi mi zhang	20
+以炁养形	yi qi yang xing	62
+以心印心	yi xin yin xin	19
+元初	yuan chu	93
+元灵	yuan ling	85
+元始	yuan shi	16
+造化炉	zao hua lu	43
+造化无穷	zao hua wu qiong	9
+择道器	ze dao qi	61
+真境	zhen jing	81
+真宰	zhen zai	84
+筑内境	zhu nei jing	6
+诸天交叠	zhu tian jiao die	10

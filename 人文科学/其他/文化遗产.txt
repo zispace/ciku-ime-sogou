@@ -1,0 +1,21 @@
+# 词库名称: 文化遗产
+# 词库分类: 其它
+# 词库描述: 随着我国改革开放与国际接轨，经济社会日益快速发展，国家对文化遗产工作高度重视，并把文物和民族民间传统文化保护合并通称为国际通称的文化遗产保护。文化遗产包含物质文化遗产（即文物）和非物质文化遗产，此间面广量大，涉及的词语专业性、专有性、特殊性比较突出，因此建立此类别词库十分重要，为研究和热爱此行业的广大人群提供更优的便利。
+# 词条样例: 文化遗产、非物质文化遗产、文物保护、活态性、共享性、活态传承
+# 解析词数: 14
+# 解析异常: 0
+
+传承性	chuan cheng xing	7
+非物质文化遗产	fei wu zhi wen hua yi chan	12
+非物质文化遗产保护	fei wu zhi wen hua yi chan bao hu	9
+非物质文化遗产保护名录	fei wu zhi wen hua yi chan bao hu ming lu	2
+非物质性	fei wu zhi xing	8
+共享性	gong xiang xing	4
+广泛性	guang fan xing	5
+活态传承	huo tai chuan cheng	3
+活态性	huo tai xing	6
+田野调查	tian ye diao cha	1
+文化遗产	wen hua yi chan	14
+文化遗产保护	wen hua yi chan bao hu	11
+文物	wen wu	13
+文物保护	wen wu bao hu	10

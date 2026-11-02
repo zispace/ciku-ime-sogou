@@ -1,0 +1,18 @@
+# 词库名称: 雨色可可【官方推荐】
+# 词库分类: 新番
+# 词库描述: 《雨色可可》是日本的一部有声电子漫画作品，描述以咖啡厅“Rainy color”为中心的大学生们的日常喜剧。
+# 词条样例: 下野紘、宫野真守、天见浩司、平川大辅、雨色可可
+# 解析词数: 11
+# 解析异常: 0
+
+都仓碧	dou cang bi	10
+宫野真守	gong ye zhen shou	1
+古贺紫苑	gu he zi yuan	6
+堀川亮	ku chuan liang	3
+绿川光	lv chuan guang	7
+平川大辅	ping chuan da fu	5
+天见浩司	tian jian hao si	4
+下野紘	xia ye hong	9
+岩濑启一	yan lai qi yi	8
+樱木凉太	ying mu liang tai	2
+雨色可可	yu se ke ke	11

@@ -1,0 +1,21 @@
+# 词库名称: 粗点心战争【官方推荐】
+# 词库分类: 新番
+# 词库描述: 《粗点心战争》是由日本漫画家琴山（コトヤマ）作画的一部以粗点心为题材漫画。讲述了鹿田粗点心店的儿子·九在某一天遇到了喜欢点心的迷之美少女之后，开始乡村“点心之夏”的故事。
+# 词条样例: 粗点心、粗点心战争、远藤豆、阿部敦、远藤沙耶
+# 解析词数: 14
+# 解析异常: 0
+
+阿部敦	a bu dun	9
+粗点心	cu dian xin	11
+粗点心战争	cu dian xin zhan zheng	14
+点心之夏	dian xin zhi xia	12
+铃木达央	ling mu da yang	1
+鹿田粗点心店	lu tian cu dian xin dian	13
+鹿田九	lu tian jiu	10
+鹿田洋	lu tian yang	8
+藤原启治	teng yuan qi zhi	5
+远藤豆	yuan teng dou	2
+远藤沙耶	yuan teng sha ye	4
+沼仓爱美	zhao cang ai mei	3
+枝垂萤	zhi chui ying	7
+竹达彩奈	zhu da cai nai	6

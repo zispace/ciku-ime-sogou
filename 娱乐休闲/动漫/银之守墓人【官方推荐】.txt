@@ -1,0 +1,190 @@
+# 词库名称: 银之守墓人【官方推荐】
+# 词库分类: 其它
+# 词库描述: 网络漫画《银之守墓人》是两点十分动漫（零盟团队）创作，讲述了高中生陆水银莫名进入到了以盗墓为主题的神秘游戏，快来下载吧！
+# 词条样例: 闵寻、零号关卡、姻缘台、铁匠铺、大仓雅彦、齐藤佑圭
+# 解析词数: 183
+# 解析异常: 0
+
+阿波	a bo	18
+阿尔	a er	38
+白发卷毛	bai fa juan mao	156
+暴风眼	bao feng yan	3
+暴击概率	bao ji gai lv	114
+表皮硬度	biao pi ying du	115
+冰晶雪豹	bing jing xue bao	5
+布偶弹	bu ou dan	92
+豺狼	chai lang	132
+嘲讽皇冠	chao feng huang guan	33
+超远程治愈术	chao yuan cheng zhi yu shu	25
+传送戒指	chuan song jie zhi	136
+磁力聚合	ci li ju he	9
+大仓雅彦	da cang ya yan	169
+盗号者	dao hao zhe	94
+盗墓	dao mu	149
+刀鞘	dao qiao	128
+第一滴血	di yi di xue	111
+动态视力	dong tai shi li	117
+锻造师	duan zao shi	61
+翡翠之焱	fei cui zhi yan	163
+狒爷	fei ye	42
+冯小钉	feng xiao ding	27
+福山润	fu shan run	168
+符纹	fu wen	125
+符咒技	fu zhou ji	107
+感知方块	gan zhi fang kuai	60
+攻击力	gong ji li	116
+攻击速度	gong ji su du	122
+骨骼强化	gu ge qiang hua	120
+孤星级	gu xing ji	140
+光环技	guang huan ji	127
+骸骨龙王	hai gu long wang	177
+海苔	hai tai	11
+寒冰光环	han bing guang huan	36
+黑盾	hei dun	82
+黑虎	hei hu	89
+黑甲胄	hei jia zhou	88
+黑刃	hei ren	83
+黑曜石斑鱼号	hei yao shi ban yu hao	28
+红灵弹雨	hong ling dan yu	90
+红绫公主	hong ling gong zhu	91
+红男爵	hong nan jue	8
+鸿英	hong ying	13
+猢狲满堂	hu sun man tang	46
+华羚	hua ling	134
+华沙	hua sha	55
+黄金圣堂	huang jin sheng tang	39
+辉耀镰刀	hui yao lian dao	57
+技能突变	ji neng tu bian	119
+肩甲	jian jia	86
+剑镜替身	jian jing ti shen	98
+金菇圣骑士	jin gu sheng qi shi	178
+竞技	jing ji	147
+橘子	ju zi	23
+觉醒技	jue xing ji	105
+军械官	jun xie guan	17
+凯撒盗团	kai sa dao tuan	29
+空间技能	kong jian ji neng	97
+骷髅骰子	ku lou tou zi	65
+狂沙女神	kuang sha nv shen	81
+矿猿	kuang yuan	172
+蓝琪儿	lan qi er	68
+蓝绍	lan shao	2
+蓝田玉	lan tian yu	158
+老蔡	lao cai	151
+老磊	lao lei	12
+老石	lao shi	24
+黎欧	li ou	14
+梁三郎	liang san lang	160
+梁小武	liang xiao wu	6
+猎金盗团	lie jin dao tuan	159
+猎神狙杀	lie shen ju sha	48
+林古	lin gu	153
+零度火烛	ling du huo zhu	37
+领航员	ling hang yuan	21
+零号关卡	ling hao guan qia	180
+灵魂颤栗	ling hun chan li	52
+零盟	ling meng	145
+零盟团队	ling meng tuan dui	182
+陵兽	ling shou	124
+榴弹火山	liu dan huo shan	1
+六道轮回炮	liu dao lun hui pao	45
+流光疾步	liu guang ji bu	103
+流金幻影	liu jin huan ying	40
+龙门剑境	long men jian jing	179
+笼中鸟	long zhong niao	59
+陆伯	lu bo	56
+陆怜	lu lian	100
+陆水银	lu shui yin	181
+陆游七	lu you qi	137
+洛根	luo gen	155
+马克思泰	ma ke si tai	22
+玛仕达	ma shi da	154
+孟焕	meng huan	150
+米莎	mi sha	41
+眠体质	mian ti zhi	142
+闵寻	min xun	183
+冥王星	ming wang xing	108
+魔剑技	mo jian ji	102
+魔剑士	mo jian shi	104
+沫小琪	mo xiao qi	62
+魔影龙	mo ying long	170
+逆血魔	ni xue mo	139
+暖珠	nuan zhu	63
+炮弹海兵	pao dan hai bing	16
+齐藤佑圭	qi teng you gui	167
+千坟禁地	qian fen jin di	126
+千杀神罗	qian sha shen luo	50
+强化版	qiang hua ban	110
+强化技	qiang hua ji	109
+囚笼钥匙	qiu long yao shi	135
+驱魔风暴	qu mo feng bao	10
+三消斩	san xiao zhan	101
+沙暴送葬	sha bao song zang	76
+沙魔城堡	sha mo cheng bao	79
+沙漠之鹰	sha mo zhi ying	78
+刹血修罗	sha xue xiu luo	75
+沙之干燥	sha zhi gan zao	77
+摄魂精灵	she hun jing ling	53
+神陵科技	shen ling ke ji	99
+神陵武装	shen ling wu zhuang	93
+神魔棍	shen mo gun	49
+石英吐息	shi ying tu xi	162
+石羽缎带	shi yu duan dai	138
+十字要塞	shi zi yao sai	171
+守墓小鬼	shou mu xiao gui	173
+双王链刃	shuang wang lian ren	31
+双子翡翠龙	shuang zi fei cui long	164
+水银弯刀	shui yin wan dao	130
+四方盾	si fang dun	32
+碎颅盗团	sui lu dao tuan	30
+塔魔	ta mo	7
+钛家的管家	tai jia de guan jia	67
+天兵箭刺	tian bing jian ci	44
+天兵杖罚	tian bing zhang fa	43
+条件技	tiao jian ji	112
+铁匠铺	tie jiang pu	174
+铁墓	tie mu	95
+铁墓真	tie mu zhen	96
+同花顺蜈蚣	tong hua shun wu gong	34
+头盔	tou kui	87
+腿甲	tui jia	84
+推理	tui li	146
+武学刀法	wu xue dao fa	129
+西风魔镜	xi feng mo jing	58
+西田望见	xi tian wang jian	165
+夏娅之心	xia ya zhi xin	141
+虾仔	xia zai	4
+小清水亚美	xiao qing shui ya mei	166
+肖斯塔亚	xiao si ta ya	80
+新星水晶塔	xin xing shui jing ta	176
+星马长刀	xing ma chang dao	64
+胸甲	xiong jia	85
+嗅觉	xiu jue	118
+休眠期	xiu mian qi	131
+续命火机	xu ming huo ji	19
+玄幻	xuan huan	148
+血鮟鱇	xue an kang	74
+血海无限	xue hai wu xian	69
+血厚	xue hou	26
+血莲咒印	xue lian zhou yin	70
+血狱盘龙	xue yu pan long	73
+焱龙闹	yan long nao	47
+摇钱树	yao qian shu	133
+野性直觉	ye xing zhi jue	113
+移动速度	yi dong su du	123
+易敏	yi min	15
+伊赛菲亚	yi sai fei ya	35
+依瑟达琳	yi se da lin	54
+银背盗团	yin bei dao tuan	157
+姻缘台	yin yuan tai	175
+幽灵	you ling	143
+游戏大亨	you xi da heng	144
+玉棺	yu guan	51
+玉棺盗团	yu guan dao tuan	161
+狱血刑天	yu xue xing tian	71
+月饼	yue bing	152
+再生力	zai sheng li	121
+赵丹尼	zhao dan ni	20
+召唤技	zhao huan ji	106
+周紫铅	zhou zi qian	66
+坠龙莲弹	zhui long lian dan	72

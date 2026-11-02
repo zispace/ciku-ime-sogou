@@ -1,0 +1,300 @@
+# 词库名称: 赛尔号专用词库【官方推荐】
+# 词库分类: 其它
+# 词库描述: 赛尔号常用词大全
+# 词条样例: 野生精灵、能源采集、能量转换系统、赛尔号教官、蘑菇怪、钢牙鲨
+# 解析词数: 293
+# 解析异常: 0
+
+阿布	a bu	256
+阿克希亚	a ke xi ya	272
+暗影系	an ying xi	261
+暗影爪	an ying zhao	255
+巴多	ba duo	254
+巴尔克	ba er ke	253
+巴法尔	ba fa er	252
+巴鲁斯	ba lu si	251
+巴洛卡	ba luo ka	250
+巴奈特	ba nai te	249
+白光刃	bai guang ren	248
+百万震波	bai wan zhen bo	246
+白雾	bai wu	247
+爆炎烈击	bao yan lie ji	245
+贝尔	bei er	244
+比比鼠	bi bi shu	243
+比波	bi bo	242
+冰系	bing xi	271
+冰之牙	bing zhi ya	241
+波克尔	bo ke er	240
+布布草	bu bu cao	239
+布布花	bu bu hua	238
+布布种子	bu bu zhong zi	237
+草系	cao xi	275
+超级吸取	chao ji xi qu	236
+超强愤怒	chao qiang fen nu	235
+齿突	chi tu	234
+冲顶	chong ding	233
+吹飞	chui fei	232
+催眠粉	cui mian fen	231
+达拉格	da la ge	230
+达莫拉	da mo la	229
+刀叶	dao ye	227
+迪度	di du	226
+迪卢卡	di lu ka	225
+地面系	di mian xi	265
+地下精灵广场	di xia jing ling guang chang	224
+电磁炮	dian ci pao	223
+电光弹	dian guang dan	222
+电光火石	dian guang huo shi	221
+电光轮	dian guang lun	220
+电火花	dian huo hua	219
+电击光束	dian ji guang shu	218
+电击兔	dian ji tu	217
+电流射线	dian liu she xian	216
+电流撞击	dian liu zhuang ji	215
+电气震	dian qi zhen	214
+电闪光	dian shan guang	213
+电闪雷鸣	dian shan lei ming	212
+电系	dian xi	267
+毒饱	du bao	211
+毒粉	du fen	210
+毒气冲击	du qi chong ji	209
+毒气集中	du qi ji zhong	208
+毒雾	du wu	207
+防护罩	fang hu zhao	206
+飞击	fei ji	205
+飞空俯冲	fei kong fu chong	204
+飞空斩	fei kong zhan	203
+飞翔之光	fei xiang zhi guang	202
+飞行系	fei xing xi	269
+飞叶风暴	fei ye feng bao	201
+飞翼连击	fei yi lian ji	200
+飞翼拍击	fei yi pai ji	199
+愤怒意志	fen nu yi zhi	198
+风驰电掣	feng chi dian che	196
+疯狂乱抓	feng kuang luan zhua	194
+封印	feng yin	197
+风之舞	feng zhi wu	195
+钢牙鲨	gang ya sha	277
+钢之爪	gang zhi zhao	193
+高速旋转	gao su xuan zhuan	192
+高速移动	gao su yi dong	191
+高温旋风	gao wen xuan feng	190
+高压水泵	gao ya shui beng	189
+高压水枪	gao ya shui qiang	188
+格格尔	ge ge er	187
+格力姆	ge li mu	186
+格林	ge lin	185
+格鲁奇高	ge lu qi gao	184
+光栅炮	guang shan pao	182
+光源炮	guang yuan pao	183
+哈尔浮	ha er fu	181
+哈尔翼蜂	ha er yi feng	180
+哈莫雷特	ha mo lei te	258
+哈伊卡	ha yi ka	179
+航行日志	hang xing ri zhi	290
+赫尔卡星	he er ka xing	178
+赫尔卡星遗迹	he er ka xing yi ji	177
+核反应系统	he fan ying xi tong	284
+蝴蝶击	hu die ji	175
+胡里亚	hu li ya	176
+花瓣舞	hua ban wu	174
+幻影	huan ying	173
+黄金布布	huang jin bu bu	172
+火箭头槌	huo jian tou chui	171
+火球	huo qiu	170
+火山星	huo shan xing	169
+火山星深处	huo shan xing shen chu	168
+火射八方	huo she ba fang	167
+火十字	huo shi zi	166
+火系	huo xi	273
+火炎贝	huo yan bei	165
+火焰车	huo yan che	164
+火焰喷射	huo yan pen she	163
+火焰碰撞	huo yan peng zhuang	162
+火焰旋涡	huo yan xuan wo	161
+火之牙	huo zhi ya	160
+极电千鸟	ji dian qian niao	156
+急冻兽	ji dong shou	155
+吉尔	ji er	157
+疾风刃	ji feng ren	153
+基罗拉	ji luo la	159
+寄生种子	ji sheng zhong zi	152
+机械师茜茜	ji xie shi qian qian	158
+机械系	ji xie xi	263
+急转连突刺	ji zhuan lian tu ci	154
+剑舞	jian wu	151
+惊雷切	jing lei qie	150
+精灵仓	jing ling cang	149
+精灵伙伴	jing ling huo ban	287
+精灵太空站	jing ling tai kong zhan	148
+精神干涉	jing shen gan she	147
+精神同步	jing shen tong bu	146
+巨型仙人掌	ju xing xian ren zhang	145
+卷紧	juan jin	144
+卡克拉	ka ke la	143
+卡鲁	ka lu	142
+卡鲁克斯	ka lu ke si	141
+卡鲁耶克	ka lu ye ke	140
+卡洛	ka luo	139
+克洛斯星	ke luo si xing	138
+克制	ke zhi	137
+空气切裂	kong qi qie lie	136
+快击	kuai ji	135
+狂暴斗气	kuang bao dou qi	134
+雷电击	lei dian ji	133
+雷光击	lei guang ji	132
+雷祭	lei ji	129
+雷吉姆斯	lei ji mu si	131
+雷吉欧斯	lei ji ou si	130
+雷纳多	lei na duo	264
+雷霆万钧	lei ting wan jun	126
+雷伊	lei yi	268
+雷雨天	lei yu tian	128
+雷之牙	lei zhi ya	127
+里奥斯	li ao si	274
+里诺	li nuo	125
+丽莎布布	li sha bu bu	124
+利牙鱼	li ya yu	123
+利爪尤里安	li zhua you li an	122
+烈火猴	lie huo hou	121
+烈火燎原	lie huo liao yuan	120
+烈焰冲撞	lie yan chong zhuang	118
+烈焰沖撞	lie yan chong zhuang	119
+烈焰猩猩	lie yan xing xing	117
+林克	lin ke	116
+六芒星	liu mang xing	115
+龙王波	long wang bo	114
+龙王灭碎阵	long wang mie sui zhen	113
+龙系	long xi	257
+龙翔击	long xiang ji	112
+龙之怒	long zhi nu	111
+龙之爪	long zhi zhao	110
+卢比	lu bi	109
+鲁加斯	lu jia si	108
+鲁斯王	lu si wang	107
+乱突	luan tu	105
+洛吉拉斯	luo ji la si	101
+罗奇	luo qi	102
+螺旋火焰	luo xuan huo yan	104
+螺旋烈风	luo xuan lie feng	103
+绿光波	lv guang bo	106
+麻痹粉	ma bi fen	100
+冒火	mao huo	98
+毛毛	mao mao	99
+猛攻	meng gong	96
+猛虎连击破	meng hu lian ji po	95
+猛击	meng ji	94
+蒙娜布布	meng na bu bu	97
+猛禽	meng qin	93
+密集火网	mi ji huo wang	89
+米鲁	mi lu	92
+米鲁族	mi lu zu	91
+秘密通道	mi mi tong dao	90
+莫比	mo bi	84
+模仿术	mo fang shu	88
+蘑菇怪	mo gu guai	278
+魔花仙子	mo hua xian zi	87
+魔能风暴	mo neng feng bao	86
+魔狮迪露	mo shi di lu	260
+魔焰猩猩	mo yan xing xing	85
+纳多雷	na duo lei	266
+纳格	na ge	1
+能量储蓄	neng liang chu xu	83
+能量放出	neng liang fang chu	82
+能量吸收	neng liang xi shou	81
+能量转换系统	neng liang zhuan huan xi tong	283
+能源采集	neng yuan cai ji	285
+尼尔	ni er	80
+派鲁基达	pai lu ji da	79
+派鲁克	pai lu ke	78
+派派	pai pai	77
+泡沫光线	pao mo guang xian	76
+霹雳斩	pi li zhan	75
+皮皮	pi pi	74
+谱尼	pu ni	73
+普通系	pu tong xi	259
+奇塔	qi ta	71
+栖息	qi xi	72
+祈雨	qi yu	70
+乾坤一击	qian kun yi ji	69
+强力吸取	qiang li xi qu	68
+切裂	qie lie	67
+轻羽蜂	qing yu feng	66
+热量集合	re liang ji he	65
+扔沙	reng sha	64
+熔火灵猴	rong huo ling hou	63
+溶解液	rong jie ye	62
+赛尔豆	sai er dou	289
+赛尔号飞船	sai er hao fei chuan	292
+赛尔号教官	sai er hao jiao guan	279
+赛尔基地	sai er ji di	288
+赛尔机器人	sai er ji qi ren	293
+赛尔精灵训练营	sai er jing ling xun lian ying	280
+赛尔先锋队	sai er xian feng dui	281
+塞西利亚星	sai xi li ya xing	61
+闪电鼠	shan dian shu	60
+闪光艾斯亚	shan guang ai si ya	59
+闪光菲斯利	shan guang fei si li	58
+闪光尼尔	shan guang ni er	57
+闪光拳	shan guang quan	56
+舍身撞击	she shen zhuang ji	55
+神秘守护	shen mi shou hu	54
+试刀	shi dao	53
+刷怪	shua guai	52
+双管火焰	shuang guan huo yan	51
+双子星	shuang zi xing	50
+水流喷射	shui liu pen she	49
+水枪	shui qiang	48
+水系	shui xi	276
+水之波动	shui zhi bo dong	47
+水之尾	shui zhi wei	46
+瞬雷天闪	shun lei tian shan	45
+索拉	suo la	43
+缩头	suo tou	44
+弹跳踢	tan tiao ti	228
+提亚斯	ti ya si	270
+天雷鼠	tian lei shu	42
+铁臂	tie bi	41
+铁达斯	tie da si	40
+铁头功	tie tou gong	39
+五芒星	wu mang xing	37
+无限连爪	wu xian lian zhao	38
+西萨琉拉	xi sa liu la	36
+稀有精灵	xi you jing ling	35
+先锋队	xian feng dui	34
+小豆芽	xiao dou ya	33
+小火猴	xiao huo hou	32
+小蘑菇	xiao mo gu	31
+辛克	xin ke	30
+辛纳斯	xin na si	29
+星际船员委员会	xing ji chuan yuan wei yuan hui	291
+蓄气	xu qi	28
+玄冰兽	xuan bing shou	25
+旋转冲顶	xuan zhuan chong ding	27
+旋转冲击	xuan zhuan chong ji	26
+讯捷蛹	xun jie yong	24
+燕返	yan fan	22
+炎火猴	yan huo hou	23
+佯攻	yang gong	21
+阳光烈焰	yang guang lie yan	20
+要害攻击	yao hai gong ji	17
+咬碎	yao sui	18
+摇尾巴	yao wei ba	19
+野生精灵	ye sheng jing ling	286
+伊达	yi da	14
+依卢	yi lu	16
+依依	yi yi	15
+伊优	yi you	13
+伊尤达	yi you da	12
+音速拳	yin su quan	11
+影球	ying qiu	10
+勇者之塔	yong zhe zhi ta	9
+幽浮	you fu	8
+尤里安	you li an	7
+尤纳斯	you na si	262
+羽翼飞散	yu yi fei san	6
+云宵星	yun xiao xing	5
+致命撞击	zhi ming zhuang ji	4
+炙热火焰	zhi re huo yan	3
+追尾激光	zhui wei ji guang	2
+资源替换系统	zi yuan ti huan xi tong	282

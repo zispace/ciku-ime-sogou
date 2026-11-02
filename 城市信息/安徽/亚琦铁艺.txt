@@ -1,0 +1,12 @@
+# 词库名称: 亚琦铁艺
+# 词库分类: 单位机构名
+# 词库描述: 公司名称缩写
+# 词条样例: 亚琦铁艺、王美成、亚琦铁艺加工厂、铁艺配件、铁艺制品
+# 解析词数: 5
+# 解析异常: 0
+
+铁艺配件	tie yi pei jian	2
+铁艺制品	tie yi zhi pin	1
+王美成	wang mei cheng	4
+亚琦铁艺	ya qi tie yi	5
+亚琦铁艺加工厂	ya qi tie yi jia gong chang	3

@@ -1,0 +1,176 @@
+# 词库名称: 滨海新区辖管小区
+# 词库分类: 行政区划地名
+# 词库描述: 滨海新区辖管小区
+# 词条样例: 益天花园、天海人和、融基高层、海都花苑鸿基、忆海苑、海韵社区
+# 解析词数: 169
+# 解析异常: 0
+
+爱琴海景东区	ai qin hai jing dong qu	104
+爱琴海景西区	ai qin hai jing xi qu	103
+安吉碧海祥园	an ji bi hai xiang yuan	155
+安康居观海苑	an kang ju guan hai yuan	94
+百合老年公寓	bai he lao nian gong yu	53
+白浪湾社区	bai lang wan she qu	42
+白沙口电站	bai sha kou dian zhan	13
+白银滨海佳苑	bai yin bin hai jia yuan	26
+本钢世纪	ben gang shi ji	88
+碧海华庭北区	bi hai hua ting bei qu	140
+碧海华庭南区	bi hai hua ting nan qu	139
+碧海嘉园	bi hai jia yuan	108
+碧海康居	bi hai kang ju	66
+碧海苑	bi hai yuan	114
+碧海苑社区	bi hai yuan she qu	123
+滨海新区社区辖管信息	bin hai xin qu she qu xia guan xin xi	169
+博泰花园	bo tai hua yuan	93
+长城文华苑	chang cheng wen hua yuan	27
+常瀛花园	chang ying hua yuan	106
+春天海岸	chun tian hai an	3
+大公海岸	da gong hai an	77
+大庆景园	da qing jing yuan	68
+大庆社区	da qing she qu	81
+大庆颐园	da qing yi yuan	69
+第逸园	di yi yuan	137
+东方国际养生园	dong fang guo ji yang sheng yuan	51
+东方海韵	dong fang hai yun	29
+东方社区	dong fang she qu	55
+东海	dong hai	4
+多福山文化养生城一区	duo fu shan wen hua yang sheng cheng yi qu	52
+富海花园	fu hai hua yuan	141
+福海苑	fu hai yuan	126
+福如东海文化园	fu ru dong hai wen hua yuan	128
+富绅海苑	fu shen hai yuan	62
+福缇滴水湾	fu ti di shui wan	17
+福星老年公寓	fu xing lao nian gong yu	46
+各社区辖管小区明细	ge she qu xia guan xiao qu ming xi	168
+观海听涛	guan hai ting tao	50
+观海苑社区	guan hai yuan she qu	101
+海岸嘉景	hai an jia jing	148
+海岸明珠	hai an ming zhu	161
+海岸一号	hai an yi hao	24
+海都花苑东泰	hai du hua yuan dong tai	160
+海都花苑鸿基	hai du hua yuan hong ji	159
+海湖家园	hai hu jia yuan	11
+海晶城	hai jing cheng	100
+海景花园	hai jing hua yuan	84
+海郡小区游艇度假村	hai jun xiao qu you ting du jia cun	14
+海林花园	hai lin hua yuan	9
+海翔花园	hai xiang hua yuan	142
+海洋国际	hai yang guo ji	22
+海洋明珠	hai yang ming zhu	15
+海阳所管辖小区	hai yang suo guan xia xiao qu	16
+海洋御景园	hai yang yu jing yuan	8
+海韵豪庭	hai yun hao ting	150
+海韵山水佳园	hai yun shan shui jia yuan	41
+海韵社区	hai yun she qu	156
+海韵阳光花园	hai yun yang guang hua yuan	133
+海之梦	hai zhi meng	122
+海之韵	hai zhi yun	31
+翰林名苑	han lin ming yuan	37
+航海盛都	hang hai sheng dou	10
+恒兴碧海名居	heng xing bi hai ming ju	154
+红山丽日园	hong shan li ri yuan	87
+宏泰阳光花园	hong tai yang guang hua yuan	121
+湖畔人家	hu pan ren jia	105
+淮河路号	huai he lu hao	124
+假日港湾	jia ri gang wan	23
+假日海景公寓	jia ri hai jing gong yu	78
+假日海景海之缘花苑	jia ri hai jing hai zhi yuan hua yuan	38
+嘉盛苑	jia sheng yuan	79
+家属楼	jia shu lou	1
+嘉兴花园	jia xing hua yuan	158
+加州风情购物广场	jia zhou feng qing gou wu guang chang	136
+江枫花园	jiang feng hua yuan	73
+将军花园	jiang jun hua yuan	132
+教师度假村	jiao shi du jia cun	96
+金长城花园	jin chang cheng hua yuan	57
+金鼎看房团直接点已排查	jin ding kan fang tuan zhi jie dian yi pai cha	34
+金鼎银龙湾	jin ding yin long wan	112
+金孟望海花园	jin meng wang hai hua yuan	149
+锦绣花园	jin xiu hua yuan	111
+锦绣花园东区	jin xiu hua yuan dong qu	110
+康桥蓝湾	kang qiao lan wan	98
+蓝湖	lan hu	2
+蓝湖景苑	lan hu jing yuan	80
+览山亲水居	lan shan qin shui ju	152
+浪花别墅	lang hua bie shu	127
+恋海园	lian hai yuan	109
+临海宜家	lin hai yi jia	125
+龙海丽都	long hai li du	28
+龙海阳光	long hai yang guang	147
+龙悦海景	long yue hai jing	18
+龙韵碧海花园	long yun bi hai hua yuan	162
+鲁兴花园	lu xing hua yuan	86
+明玥度假小区	ming yue du jia xiao qu	97
+明珠海苑	ming zhu hai yuan	130
+齐鲁	qi lu	6
+其他备注信息	qi ta bei zhu xin xi	36
+青银银海园	qing yin yin hai yuan	60
+曲水绿荫	qu shui lv yin	138
+融基高层	rong ji gao ceng	163
+乳海	ru hai	7
+如意花园	ru yi hua yuan	131
+山东外事翻译大学给高校	shan dong wai shi fan yi da xue gei gao xiao	35
+山海名圣	shan hai ming sheng	146
+山海人家	shan hai ren jia	30
+山海天	shan hai tian	47
+山水花都	shan shui hua du	117
+山水嘉园	shan shui jia yuan	48
+山水人家	shan shui ren jia	153
+山译阅海苑	shan yi yue hai yuan	45
+深蓝小城	shen lan xiao cheng	54
+申菱大厦	shen ling da sha	56
+胜利国际	sheng li guo ji	85
+水岸人家	shui an ren jia	143
+水岸新城	shui an xin cheng	102
+四季花园	si ji hua yuan	89
+松海花园	song hai hua yuan	92
+檀香丽湾	tan xiang li wan	40
+特定区域管辖小区	te ding qu yu guan xia xiao qu	33
+天安海景园	tian an hai jing yuan	65
+天安社区	tian an she qu	67
+天海人和	tian hai ren he	164
+天骄府邸	tian jiao fu di	49
+万豪庭海苑	wan hao ting hai yuan	58
+万鑫海梦苑	wan xin hai meng yuan	61
+望海山庄	wang hai shan zhuang	12
+维利亚花园	wei li ya hua yuan	151
+闻涛美域	wen tao mei yu	19
+温馨园	wen xin yuan	72
+香港平远国际城	xiang gang ping yuan guo ji cheng	115
+香格里湾多层	xiang ge li wan duo ceng	120
+香格里湾高层	xiang ge li wan gao ceng	119
+祥隆花园	xiang long hua yuan	116
+新海花园	xin hai hua yuan	74
+兴源度假村	xing yuan du jia cun	82
+秀水雅苑	xiu shui ya yuan	107
+徐家管辖小区	xu jia guan xia xiao qu	32
+旭日佳苑	xu ri jia yuan	90
+旭日社区	xu ri she qu	91
+阳光海岸花园	yang guang hai an hua yuan	64
+阳光近海岸	yang guang jin hai an	5
+益海花园	yi hai hua yuan	63
+忆海苑	yi hai yuan	157
+颐和花园	yi he hua yuan	166
+颐和社区	yi he she qu	167
+艺术村	yi shu cun	71
+益天花园	yi tian hua yuan	165
+益天社区	yi tian she qu	145
+颐中烟草	yi zhong yan cao	70
+银港花园	yin gang hua yuan	21
+银海花园	yin hai hua yuan	95
+银海社区	yin hai she qu	134
+银河海景御花园	yin he hai jing yu hua yuan	129
+银河花园	yin he hua yuan	83
+银泰海景花园	yin tai hai jing hua yuan	39
+银滩假日	yin tan jia ri	135
+银滩之心	yin tan zhi xin	44
+银滩之心度假俱乐部	yin tan zhi xin du jia ju le bu	43
+银滩之心观海苑	yin tan zhi xin guan hai yuan	118
+银之帆	yin zhi fan	76
+雍华苑	yong hua yuan	20
+御宫花园	yu gong hua yuan	144
+悦海嘉园	yue hai jia yuan	75
+月亮湾社区	yue liang wan she qu	113
+云天海景	yun tian hai jing	25
+珍珠湾花园	zhen zhu wan hua yuan	99
+中房蔚蓝海岸	zhong fang wei lan hai an	59

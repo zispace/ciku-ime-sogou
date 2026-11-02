@@ -1,0 +1,12 @@
+# 词库名称: 寒亭一中
+# 词库分类: 单位机构名
+# 词库描述: 是潍坊市寒亭区的一所高中院校，是寒亭的最高学府。
+# 词条样例: 寒亭一中、寒亭、第一中学、寒亭最高学府、寒亭人民的学校
+# 解析词数: 5
+# 解析异常: 0
+
+第一中学	di yi zhong xue	3
+寒亭	han ting	4
+寒亭人民的学校	han ting ren min de xue xiao	1
+寒亭一中	han ting yi zhong	5
+寒亭最高学府	han ting zui gao xue fu	2

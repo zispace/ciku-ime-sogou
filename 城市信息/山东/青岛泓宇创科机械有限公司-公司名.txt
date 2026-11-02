@@ -1,0 +1,12 @@
+# 词库名称: 青岛泓宇创科机械有限公司-公司名
+# 词库分类: 单位机构名
+# 词库描述: 公司名字打不出来，需要一个字一个字的拼，所以来搜狗的平台创建公司名称的词库，一直使用搜狗输入法，是搜狗的忠实用户。希望能够通过审核，在此对您先说声谢谢！
+# 词条样例: 泓宇创科、泓宇创科机械、青岛泓宇创科、青岛泓宇创科机械、青岛泓宇创科机械有限公司
+# 解析词数: 5
+# 解析异常: 0
+
+泓宇创科	hong yu chuang ke	5
+泓宇创科机械	hong yu chuang ke ji xie	4
+青岛泓宇创科	qing dao hong yu chuang ke	3
+青岛泓宇创科机械	qing dao hong yu chuang ke ji xie	2
+青岛泓宇创科机械有限公司	qing dao hong yu chuang ke ji xie you xian gong si	1

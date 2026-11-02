@@ -1,0 +1,12 @@
+# 词库名称: 力捷迅
+# 词库分类: 单位机构名
+# 词库描述: 1. 福建力捷迅药业股份有限公司（国家高新技术企业，GMP认证）； 2. 患者、医生、药店在搜索“力捷迅复方太子参颗粒”时高频输入；
+# 词条样例: 闽东力捷迅、力捷迅药业、力捷迅复方太子参颗粒、力捷迅太子参、力捷迅太子力力
+# 解析词数: 5
+# 解析异常: 0
+
+力捷迅复方太子参颗粒	li jie xun fu fang tai zi shen ke li	3
+力捷迅太子力力	li jie xun tai zi li li	1
+力捷迅太子参	li jie xun tai zi shen	2
+力捷迅药业	li jie xun yao ye	4
+闽东力捷迅	min dong li jie xun	5

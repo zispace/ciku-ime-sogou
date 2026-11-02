@@ -1,0 +1,12 @@
+# 词库名称: 上海鸿隆金属材料有限公司
+# 词库分类: 单位机构名
+# 词库描述: 单位机构名称， 方便更多用户优化搜索形象
+# 词条样例: 上海鸿隆金属材料有限公司、镍基合金、双相钢、耐热钢、哈氏合金
+# 解析词数: 5
+# 解析异常: 0
+
+哈氏合金	ha shi he jin	1
+耐热钢	nai re gang	2
+镍基合金	nie ji he jin	4
+上海鸿隆金属材料有限公司	shang hai hong long jin shu cai liao you xian gong si	5
+双相钢	shuang xiang gang	3

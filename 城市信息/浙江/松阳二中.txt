@@ -1,0 +1,12 @@
+# 词库名称: 松阳二中
+# 词库分类: 单位机构名
+# 词库描述: 这是一所普通高中 学校虽然不大 但历史悠久 战功累累 拥有美术特色 各项成绩优异
+# 词条样例: 松阳二中、松阳县第二中学、二中、上方、古市二中
+# 解析词数: 5
+# 解析异常: 0
+
+二中	er zhong	3
+古市二中	gu shi er zhong	1
+上方	shang fang	2
+松阳二中	song yang er zhong	5
+松阳县第二中学	song yang xian di er zhong xue	4

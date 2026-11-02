@@ -1,0 +1,13 @@
+# 词库名称: 浙江万里学院
+# 词库分类: 单位机构名
+# 词库描述: 大学
+# 词条样例: 万里后街、新概念三楼、女生食堂、万里澡堂、空中花园
+# 解析词数: 6
+# 解析异常: 0
+
+空中花园	kong zhong hua yuan	6
+女生食堂	nv sheng shi tang	2
+钱湖校区	qian hu xiao qu	4
+万里后街	wan li hou jie	5
+万里澡堂	wan li zao tang	1
+新概念三楼	xin gai nian san lou	3

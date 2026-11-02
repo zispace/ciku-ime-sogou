@@ -1,0 +1,12 @@
+# 词库名称: 上海彪奎测控科技有限公司
+# 词库分类: 单位机构名
+# 词库描述: 企业名称，行业用语，字体不好输，经常有人输入，为客户方便输入
+# 词条样例: 上海彪奎、上海彪奎测控、彪奎测控、静力水准仪、静力水准
+# 解析词数: 5
+# 解析异常: 0
+
+彪奎测控	biao kui ce kong	3
+静力水准	jing li shui zhun	1
+静力水准仪	jing li shui zhun yi	2
+上海彪奎	shang hai biao kui	5
+上海彪奎测控	shang hai biao kui ce kong	4

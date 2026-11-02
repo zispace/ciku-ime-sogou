@@ -1,0 +1,12 @@
+# 词库名称: 怘昇
+# 词库分类: 其他
+# 词库描述: 合肥怘昇融媒体文化产业有限公司
+# 词条样例: 合肥怘昇、怘昇融媒体、怘昇文化、安徽怘昇、合肥怘昇融媒体
+# 解析词数: 5
+# 解析异常: 0
+
+安徽怘昇	an hui hu sheng	2
+合肥怘昇	he fei hu sheng	5
+合肥怘昇融媒体	he fei hu sheng rong mei ti	1
+怘昇融媒体	hu sheng rong mei ti	4
+怘昇文化	hu sheng wen hua	3

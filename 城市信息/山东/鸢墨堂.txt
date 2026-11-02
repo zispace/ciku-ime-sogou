@@ -1,0 +1,13 @@
+# 词库名称: 鸢墨堂
+# 词库分类: 单位机构名
+# 词库描述: 鸢墨堂广告设计制作中心，位于鸢都——潍坊；是一家集标志设计、画册设计、企业VI设计、印刷制作及企业策划于一体的广告创意设计机构。
+# 词条样例: 鸢墨堂、鸢墨堂策划、鸢墨堂主、鸢墨堂广告、鸢墨堂制作
+# 解析词数: 6
+# 解析异常: 0
+
+鸢墨堂	yuan mo tang	6
+鸢墨堂策划	yuan mo tang ce hua	3
+鸢墨堂广告	yuan mo tang guang gao	4
+鸢墨堂设计	yuan mo tang she ji	5
+鸢墨堂制作	yuan mo tang zhi zuo	2
+鸢墨堂主	yuan mo tang zhu	1

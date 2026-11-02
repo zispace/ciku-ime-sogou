@@ -1,0 +1,139 @@
+# 词库名称: 山东省内部分地名0723
+# 词库分类: 道路交通地名
+# 词库描述: 山东省内部分地名
+# 词条样例: 清水镇杜行村、山东省广饶县、黄罡镇刘显杨行政村、段庄行政村段庄村、文方寺行政村、家斜李庄
+# 解析词数: 132
+# 解析异常: 0
+
+白沙埠镇诸葛城村	bai sha bu zhen zhu ge cheng cun	9
+北宫东街	bei gong dong jie	36
+柏林庄镇北侯家夼村	bo lin zhuang zhen bei hou jia kuang cun	104
+曹沈庄	cao shen zhuang	72
+曹庄镇常林村	cao zhuang zhen chang lin cun	19
+昌邑市卜庄镇柳家村	chang yi shi bu zhuang zhen liu jia cun	65
+崔家峪镇对荆峪村	cui jia yu zhen dui jing yu cun	20
+崔寨镇周孟村二区	cui zhai zhen zhou meng cun er qu	51
+大岭角沂庄	da ling jiao yi zhuang	96
+大埝街	da nian jie	10
+大埝乡家斜李庄行政村	da nian xiang jia xie li zhuang xing zheng cun	116
+大兴镇后涝枝西村	da xing zhen hou lao zhi xi cun	70
+岱岳区黄前镇黄前街	dai yue qu huang qian zhen huang qian jie	40
+岱岳区山口镇卞石汶村	dai yue qu shan kou zhen bian shi wen cun	84
+德城区迎宾路	de cheng qu ying bin lu	97
+丁坞镇后田何村	ding wu zhen hou tian he cun	31
+东昌府区	dong chang fu qu	25
+董官屯曹海村	dong guan tun cao hai cun	46
+东平镇	dong ping zhen	77
+段庄行政村段庄村	duan zhuang xing zheng cun duan zhuang cun	121
+费家官庄	fei jia guan zhuang	76
+凤凰街道办事处	feng huang jie dao ban shi chu	24
+冯卯镇九老庄村	feng mao zhen jiu lao zhuang cun	106
+高密市柏城镇	gao mi shi bai cheng zhen	34
+馆驿镇曹园村	guan yi zhen cao yuan cun	87
+广饶镇月河西路	guang rao zhen yue he xi lu	126
+郭家店镇河北村	guo jia dian zhen he bei cun	102
+河东区九曲杨庄村	he dong qu jiu qu yang zhuang cun	11
+和君鸭业	he jun ya ye	18
+河口区三义和	he kou qu san yi he	2
+红星新村	hong xing xin cun	56
+后朱营村	hou zhu ying cun	27
+黄堆乡东营村	huang dui xiang dong ying cun	41
+黄罡镇刘显杨行政村	huang gang zhen liu xian yang xing zheng cun	124
+济宁市市中区红星东路	ji ning shi shi zhong qu hong xing dong lu	57
+济阳镇经一路	ji yang zhen jing yi lu	48
+家斜李庄	jia xie li zhuang	115
+蛟龙镇蛟龙前街	jiao long zhen jiao long qian jie	17
+金郝庄乡高庄村	jin hao zhuang xiang gao zhuang cun	74
+莒南县十泉西路	ju nan xian shi quan xi lu	49
+巨野独山镇宋庄村	ju ye du shan zhen song zhuang cun	62
+巨野县	ju ye xian	112
+巨野县麒麟镇东欢口村	ju ye xian qi lin zhen dong huan kou cun	43
+鄄城县	juan cheng xian	5
+莱州市三山岛仓东村	lai zhou shi san shan dao cang dong cun	93
+劳店双井张村	lao dian shuang jing zhang cun	130
+老僧堂乡大杨庄村	lao seng tang xiang da yang zhuang cun	38
+李鹊镇北赵	li que zhen bei zhao	86
+李营镇栗乡村吉祥巷	li ying zhen li xiang cun ji xiang xiang	63
+梁水镇镇朱庄村	liang shui zhen zhen zhu zhuang cun	78
+临朐东城街道弥南村	lin qu dong cheng jie dao mi nan cun	1
+临沂宝德花园	lin yi bao de hua yuan	118
+临沂市面粉厂	lin yi shi mian fen chang	66
+刘寺村	liu si cun	110
+留庄镇	liu zhuang zhen	81
+龙家圈乡石龙官庄村	long jia quan xiang shi long guan zhuang cun	22
+吕官屯乡马庄村	lv guan tun xiang ma zhuang cun	128
+麻店镇孟家湾村	ma dian zhen meng jia wan cun	113
+马口一村东一路	ma kou yi cun dong yi lu	80
+马营乡倪楼村	ma ying xiang ni lou cun	29
+马站镇郭家庙子村	ma zhan zhen guo jia miao zi cun	85
+满庄镇泰星居委会宿舍	man zhuang zhen tai xing ju wei hui su she	54
+南古镇前栗行村	nan gu zhen qian li xing cun	67
+平里店镇保旺姜家	ping li dian zhen bao wang jiang jia	94
+麒麟镇杨堂村	qi lin zhen yang tang cun	125
+清水镇杜行村	qing shui zhen du xing cun	131
+圈里靳家岔河村	quan li jin jia cha he cun	15
+三山岛街道埠南尹家村	san shan dao jie dao bu nan yin jia cun	100
+山东陵县于集田家	shan dong ling xian yu ji tian jia	68
+山东省德州市	shan dong sheng de zhou shi	98
+山东省冠县	shan dong sheng guan xian	132
+山东省广饶县	shan dong sheng guang rao xian	127
+山东省惠民县	shan dong sheng hui min xian	114
+山东省济南市	shan dong sheng ji nan shi	109
+山东省济宁市任城区	shan dong sheng ji ning shi ren cheng qu	64
+山东省济阳县	shan dong sheng ji yang xian	52
+山东省嘉祥县	shan dong sheng jia xiang xian	42
+山东省巨野县	shan dong sheng ju ye xian	129
+山东省巨野县田桥镇	shan dong sheng ju ye xian tian qiao zhen	122
+山东省鄄城县	shan dong sheng juan cheng xian	117
+山东省莱阳市	shan dong sheng lai yang shi	105
+山东省莱州市	shan dong sheng lai zhou shi	95
+山东省莱州市永安路	shan dong sheng lai zhou shi yong an lu	91
+山东省乐陵市	shan dong sheng le ling shi	32
+山东省梁山县	shan dong sheng liang shan xian	88
+山东省梁山县越山南路	shan dong sheng liang shan xian yue shan nan lu	83
+山东省聊城市	shan dong sheng liao cheng shi	26
+山东省聊城市东昌府区	shan dong sheng liao cheng shi dong chang fu qu	79
+山东省临清市	shan dong sheng lin qing shi	75
+山东省临清市裕祥小区	shan dong sheng lin qing shi yu xiang xiao qu	90
+山东省临沭县	shan dong sheng lin shu xian	71
+山东省临沂市	shan dong sheng lin yi shi	12
+山东省沂水县	shan dong sheng yi shui xian	23
+省劳技	sheng lao ji	73
+石门镇界沟村	shi men zhen jie gou cun	14
+石庙子村	shi miao zi cun	33
+双台西化埠	shuang tai xi hua bu	61
+泰安市岱岳区	tai an shi dai yue qu	55
+泰安市泰山区群凤小区	tai an shi tai shan qu qun feng xiao qu	59
+太平镇郝宅村	tai ping zhen hao zhai cun	45
+唐园镇李官寨村	tang yuan zhen li guan zhai cun	13
+陶庙镇韩庄村	tao miao zhen han zhuang cun	50
+田桥侯楼	tian qiao hou lou	123
+万丰阚店	wan feng kan dian	39
+潍城区于河郭家楼村	wei cheng qu yu he guo jia lou cun	35
+潍坊高新技术开发区	wei fang gao xin ji shu kai fa qu	37
+文登西楼	wen deng xi lou	101
+文方寺行政村	wen fang si xing zheng cun	119
+夏张王士店	xia zhang wang shi dian	108
+肖马村新生街	xiao ma cun xin sheng jie	107
+闫什镇西张庄村	yan shen zhen xi zhang zhuang cun	4
+杨础镇杜家黄口村	yang chu zhen du jia huang kou cun	58
+阳谷县寿张镇丁集村	yang gu xian shou zhang zhen ding ji cun	21
+沂水县	yi shui xian	16
+沂水县圈里乡	yi shui xian quan li xiang	28
+银雀东墩村	yin que dong dun cun	103
+于河镇郭家楼村	yu he zhen guo jia lou cun	44
+于河镇莱章村	yu he zhen lai zhang cun	3
+喻屯镇王户村利民街	yu tun zhen wang hu cun li min jie	60
+院东头乡	yuan dong tou xiang	30
+岳程办事处	yue cheng ban shi chu	120
+枣沟头镇大枣沟头村	zao gou tou zhen da zao gou tou cun	7
+枣庄市市中区文化嘉苑	zao zhuang shi shi zhong qu wen hua jia yuan	53
+章缝曹海	zhang feng cao hai	92
+章缝南王堂村	zhang feng nan wang tang cun	89
+章缝前仓集	zhang feng qian cang ji	47
+郑营乡西王尹行政村	zheng ying xiang xi wang yin xing zheng cun	111
+朱桥镇保旺王家村	zhu qiao zhen bao wang wang jia cun	99
+淄博张店	zi bo zhang dian	82
+左营乡马庄村	zuo ying xiang ma zhuang cun	6
+左营乡石庙	zuo ying xiang shi miao	8
+左营乡石庙村	zuo ying xiang shi miao cun	69

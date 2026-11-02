@@ -1,0 +1,12 @@
+# 词库名称: 安徽纺织学院
+# 词库分类: 单位机构名
+# 词库描述: 母校
+# 词条样例: 葛大店、母校、多媒体与网络专业、模特专业、学校好小
+# 解析词数: 5
+# 解析异常: 0
+
+多媒体与网络专业	duo mei ti yu wang luo zhuan ye	3
+葛大店	ge da dian	5
+模特专业	mo te zhuan ye	2
+母校	mu xiao	4
+学校好小	xue xiao hao xiao	1

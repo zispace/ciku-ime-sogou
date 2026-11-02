@@ -1,0 +1,12 @@
+# 词库名称: 上海喜玛拉雅美术馆
+# 词库分类: 单位机构名
+# 词库描述: 上海喜玛拉雅美术馆由证大集团全资建立，前身为创建于2005年的上海证大现代艺术馆，是一个从事艺术展览、教育、收藏、研究、学术交流的民营公益艺术机构。
+# 词条样例: 上海喜玛拉雅美术馆、喜玛拉雅美术馆、喜玛拉雅美中心、上海证大喜玛拉雅美术馆、喜玛拉雅大观舞台
+# 解析词数: 5
+# 解析异常: 0
+
+上海喜玛拉雅美术馆	shang hai xi ma la ya mei shu guan	5
+上海证大喜玛拉雅美术馆	shang hai zheng da xi ma la ya mei shu guan	2
+喜玛拉雅大观舞台	xi ma la ya da guan wu tai	1
+喜玛拉雅美术馆	xi ma la ya mei shu guan	4
+喜玛拉雅美中心	xi ma la ya mei zhong xin	3

@@ -1,0 +1,12 @@
+# 词库名称: 上海科浦科技有限公司
+# 词库分类: 单位机构名
+# 词库描述: 上海科浦科技有限公司相关词条
+# 词条样例: 上海科浦科技有限公司、科浦门窗、上海科浦、科浦科技、上海科浦门窗
+# 解析词数: 5
+# 解析异常: 0
+
+科浦科技	ke pu ke ji	2
+科浦门窗	ke pu men chuang	4
+上海科浦	shang hai ke pu	3
+上海科浦科技有限公司	shang hai ke pu ke ji you xian gong si	5
+上海科浦门窗	shang hai ke pu men chuang	1

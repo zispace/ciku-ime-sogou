@@ -1,0 +1,13 @@
+# 词库名称: 兰州交通大学
+# 词库分类: 单位机构名
+# 词库描述: 兰州交通大学高校词库
+# 词条样例: 玉兰餐厅、桃海公寓、东方公寓、范多旺、党建武、罗维薇
+# 解析词数: 6
+# 解析异常: 0
+
+党建武	dang jian wu	2
+东方公寓	dong fang gong yu	4
+范多旺	fan duo wang	3
+罗维薇	luo wei wei	1
+桃海公寓	tao hai gong yu	5
+玉兰餐厅	yu lan can ting	6

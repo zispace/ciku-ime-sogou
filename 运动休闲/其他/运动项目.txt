@@ -1,0 +1,13 @@
+# 词库名称: 运动项目
+# 词库分类: 其它
+# 词库描述: 极限技巧运动项目
+# 词条样例: 中国剑球、剑球、剑玉、平衡剑球、中国剑玉
+# 解析词数: 6
+# 解析异常: 0
+
+剑球	jian qiu	5
+剑玉	jian yu	6
+平衡剑球	ping heng jian qiu	3
+平衡剑玉	ping heng jian yu	4
+中国剑球	zhong guo jian qiu	2
+中国剑玉	zhong guo jian yu	1

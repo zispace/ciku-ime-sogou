@@ -1,0 +1,82 @@
+# 词库名称: 两轮电动车
+# 词库分类: 其它
+# 词库描述: 欢迎大家一起丰富此条
+# 词条样例: 九号、小牛、雅迪、台铃、新日、博士
+# 解析词数: 75
+# 解析异常: 0
+
+爱玛	ai ma	70
+巴祖卡后减震	ba zu ka hou jian zhen	21
+保护板	bao hu ban	3
+暴力风扇	bao li feng shan	44
+倍耐力	bei nai li	28
+避震器	bi zhen qi	35
+博士	bo shi	61
+操控	cao kong	51
+车架	che jia	52
+充电器	chong dian qi	56
+大单体	da dan ti	37
+大炮	da pao	55
+刀片电池	dao pian dian chi	10
+电机	dian ji	63
+电芯	dian xin	11
+盾挡	dun dang	30
+恶魔	e mo	26
+风扇	feng shan	45
+浮动盘	fu dong pan	4
+固满得	gu man de	15
+后盾	hou dun	31
+华为大炮	hua wei da pao	54
+极核	ji he	74
+减震器	jian zhen qi	34
+九号	jiu hao	75
+控制器	kong zhi qi	62
+锂电池	li dian chi	38
+锂电模块	li dian mo kuai	2
+立马	li ma	66
+链条	lian tiao	40
+凌博	ling bo	60
+龙腾四海	long teng si hai	13
+轮胎	lun tai	42
+绿佳	lv jia	64
+绿源	lv yuan	67
+玛吉斯	ma ji si	29
+满天星轮毂	man tian xing lun gu	8
+米其林	mi qi lin	24
+明哲辐射	ming zhe fu she	17
+摩柯后减震	mo ke hou jian zhen	19
+摩柯前减震	mo ke qian jian zhen	20
+魔斯拉大灯	mo si la da deng	23
+钠离子电池	na li zi dian chi	36
+宁德时代	ning de shi dai	12
+平叉	ping cha	5
+铅酸电池	qian suan dian chi	39
+铅酸计量板	qian suan ji liang ban	1
+取电器	qu dian qi	53
+全顺	quan shun	59
+赛道小螃蟹	sai dao xiao pang xie	16
+三星柱	san xing zhu	7
+刹车片	sha che pian	43
+鲨鱼王	sha yu wang	25
+上泵	shang beng	18
+台铃	tai ling	71
+天使	tian shi	27
+天选之子	tian xuan zhi zi	14
+透镜大灯	tou jing da deng	6
+五星钻豹	wu xing zuan bao	65
+线束	xian shu	46
+小刀	xiao dao	69
+小牛	xiao niu	73
+小螃蟹	xiao pang xie	33
+新日	xin ri	68
+雅迪	ya di	72
+仪表	yi biao	48
+油门	you men	49
+御马电机	yu ma dian ji	9
+远驱	yuan qu	57
+闸把	zha ba	47
+智科	zhi ke	58
+轴承	zhou cheng	41
+转把	zhuan ba	50
+转接码	zhuan jie ma	32
+坐垫	zuo dian	22

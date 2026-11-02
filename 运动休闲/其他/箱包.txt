@@ -1,0 +1,13 @@
+# 词库名称: 箱包
+# 词库分类: 其它
+# 词库描述: 箱包行业专用
+# 词条样例: 印图、内包边、箱规、电绣、旅行包
+# 解析词数: 6
+# 解析异常: 0
+
+电绣	dian xiu	1
+旅行包	lv xing bao	6
+内包边	nei bao bian	5
+外包边	wai bao bian	4
+箱规	xiang gui	3
+印图	yin tu	2

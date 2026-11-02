@@ -1,0 +1,36 @@
+# 词库名称: 跑酷
+# 词库分类: 其它
+# 词库描述: 跑酷亦称作“城市疾走”，城市疾走即Parkour,Parkour诞生于80年代的法国，“Parkour”一跑酷运动一词来自法文的“parcourir”，直译就是“到处跑”当然在其中含义就是“超越障碍训练场”的意思。Parkour把整个城市当作一个大训练场一切围墙、屋顶都成为可以攀爬、穿越的对象 特别是废弃的房屋这项街头疾走极限运动 非常具有观赏性 城市疾走这项街头疾走极限运动。
+# 词条样例: 纯跑、攀爬、前空翻、单手侧过、猩猩跳、纯跑酷
+# 解析词数: 29
+# 解析异常: 0
+
+踩墙侧空翻	cai qiang ce kong fan	2
+踩墙后空翻	cai qiang hou kong fan	5
+踩墙前空翻	cai qiang qian kong fan	4
+城市疾走	cheng shi ji zou	28
+穿越	chuan yue	26
+纯跑	chun pao	15
+纯跑酷	chun pao ku	14
+单立臂	dan li bi	12
+单手侧过	dan shou ce guo	18
+后空翻	hou kong fan	9
+金刚跳	jin gang tiao	25
+空翻	kong fan	10
+懒人跳	lan ren tiao	20
+猫挂	mao gua	16
+猫趴	mao pa	17
+扭身跳	niu shen tiao	21
+攀爬	pan pa	27
+跑酷	pao ku	29
+屁墩跳	pi dun tiao	19
+前空翻	qian kong fan	11
+双金刚跳	shuang jin gang tiao	23
+双立臂	shuang li bi	13
+双猩猩跳	shuang xing xing tiao	22
+推墙后空翻	tui qiang hou kong fan	3
+猩猩跳	xing xing tiao	24
+直体后空翻	zhi ti hou kong fan	1
+转栏杆	zhuan lan gan	8
+转墙	zhuan qiang	6
+转台	zhuan tai	7

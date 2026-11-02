@@ -1,0 +1,27 @@
+# 词库名称: 浙江省宁波市鄞州区章水镇各自然村村名
+# 词库分类: 浙江
+# 词库描述: 本词库收录了浙江省宁波市鄞州区章水镇各自然村村名。
+# 词条样例: 樟村村、郑家村、崔岙村、杜岙村、低坪村、燕麻村
+# 解析词数: 20
+# 解析异常: 0
+
+赤水村	chi shui cun	8
+崔岙村	cui ao cun	17
+大皎村	da jiao cun	12
+低坪村	di ping cun	6
+杜岙村	du ao cun	11
+箭峰村	jian feng cun	5
+李家坑村	li jia keng cun	2
+里梅村	li mei cun	1
+茅镬村	mao huo cun	7
+梅龙村	mei long cun	10
+蜜岩村	mi yan cun	14
+童皎村	tong jiao cun	13
+许岩村	xu yan cun	16
+燕麻村	yan ma cun	3
+樟村村	zhang cun cun	20
+杖锡村	zhang xi cun	4
+章溪村	zhang xi cun	18
+郑家村	zheng jia cun	19
+朱梅村	zhu mei cun	15
+字岩下村	zi yan xia cun	9

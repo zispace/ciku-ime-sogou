@@ -1,0 +1,192 @@
+# 词库名称: 好名字没有了
+# 词库分类: 其他
+# 词库描述: 自己使用的词库
+# 词条样例: 旭辉朗香郡店、招商花园城店、北城三路店、恒大雅苑店、保利观澜店、万科翡翠天麓店
+# 解析词数: 185
+# 解析异常: 0
+
+奥园二期店	ao yuan er qi dian	10
+奥园翡翠天辰店	ao yuan fei cui tian chen dian	132
+奥园盘龙壹号店	ao yuan pan long yi hao dian	76
+巴南曦圆柳镇店	ba nan xi yuan liu zhen dian	182
+半山华府店	ban shan hua fu dian	42
+保利爱尚里店	bao li ai shang li dian	19
+保利观澜店	bao li guan lan dian	168
+保利江上明珠店	bao li jiang shang ming zhu dian	151
+保利香雪店	bao li xiang xue dian	39
+北碚海宇嘉茵苑店	bei bei hai yu jia yin yuan dian	179
+北城三路店	bei cheng san lu dian	172
+北城阳光今典店	bei cheng yang guang jin dian dian	160
+北大资源博雅店	bei da zi yuan bo ya dian	120
+璧兰河店	bi lan he dian	88
+滨江新城墨香庭店	bin jiang xin cheng mo xiang ting dian	143
+布克公馆店	bu ke gong guan dian	110
+财信城市国际店	cai xin cheng shi guo ji dian	98
+财信沙滨城市店	cai xin sha bin cheng shi dian	91
+茶园金科世界店	cha yuan jin ke shi jie dian	93
+长安锦绣城店	chang an jin xiu cheng dian	23
+长嘉汇店	chang jia hui dian	127
+春江花月店	chun jiang hua yue dian	54
+大城小爱店	da cheng xiao ai dian	27
+大渡口区中房店	da du kou qu zhong fang dian	78
+垫江县明悦天街店	dian jiang xian ming yue tian jie dian	178
+电力小区店	dian li xiao qu dian	53
+东方明珠店	dong fang ming zhu dian	1
+东海阿特豪斯店	dong hai a te hao si dian	73
+东海长洲店	dong hai chang zhou dian	6
+东和春天店	dong he chun tian dian	49
+东原香郡店	dong yuan xiang jun dian	94
+都市花园店	du shi hua yuan dian	4
+朵力品道店	duo li pin dao dian	66
+翡翠明珠店	fei cui ming zhu dian	20
+风华大厦店	feng hua da sha dian	60
+凤凰湾店	feng huang wan dian	102
+富力城河畔里店	fu li cheng he pan li dian	133
+富力院士廷店	fu li yuan shi ting dian	169
+涪陵高笋塘店	fu ling gao sun tang dian	109
+富悦景园店	fu yue jing yuan dian	50
+富悦麓山别苑店	fu yue lu shan bie yuan dian	72
+富洲新城店	fu zhou xin cheng dian	71
+港城国际店	gang cheng guo ji dian	87
+高岩路店	gao yan lu dian	12
+公园置尚店	gong yuan zhi shang dian	134
+观府国际店	guan fu guo ji dian	8
+广厦城店	guang sha cheng dian	61
+国奥村店	guo ao cun dian	157
+国际社区店	guo ji she qu dian	32
+国盛三千城店	guo sheng san qian cheng dian	141
+海润国际店	hai run guo ji dian	69
+合川都市花园店	he chuan du shi hua yuan dian	68
+恒大城	heng da cheng	55
+恒大城二店	heng da cheng er dian	90
+恒大嘉州城店	heng da jia zhou cheng dian	13
+恒大绿岛新城店	heng da lv dao xin cheng dian	89
+恒大绿洲店	heng da lv zhou dian	79
+恒大山水城店	heng da shan shui cheng dian	176
+恒大未来城店	heng da wei lai cheng dian	146
+恒大雅苑店	heng da ya yuan dian	171
+鸿恩国际店	hong en guo ji dian	101
+华融现代城店	hua rong xian dai cheng dian	164
+华润二十四城店	hua run er shi si cheng dian	45
+华宇广场店	hua yu guang chang dian	47
+华宇锦绣花城店	hua yu jin xiu hua cheng dian	126
+华宇名都城店	hua yu ming du cheng dian	18
+皇冠自由城店	huang guan zi you cheng dian	31
+回龙湾店	hui long wan dian	29
+汇祥林里店	hui xiang lin li dian	118
+江山樾店	jiang shan yue dian	170
+江与城店	jiang yu cheng dian	77
+金地花园店	jin di hua yuan dian	86
+金港尚城店	jin gang shang cheng dian	28
+金辉城花样派店	jin hui cheng hua yang pai dian	34
+金科花园店	jin ke hua yuan dian	58
+金科廊桥水乡店	jin ke lang qiao shui xiang dian	149
+金科廊桥天都店	jin ke lang qiao tian du dian	155
+金科美邻汇店	jin ke mei lin hui dian	95
+金科十年城店	jin ke shi nian cheng dian	22
+金科天宸店	jin ke tian chen dian	140
+金科天元道店	jin ke tian yuan dao dian	173
+金科西城大院店	jin ke xi cheng da yuan dian	147
+金科小城故事店	jin ke xiao cheng gu shi dian	25
+金科阳光小镇店	jin ke yang guang xiao zhen dian	48
+金茂珑悦里店	jin mao long yue li dian	111
+金砂水岸店	jin sha shui an dian	14
+锦上华庭店	jin shang hua ting dian	3
+金象左右店	jin xiang zuo you dian	41
+金域学府店	jin yu xue fu dian	138
+镜泊西路店	jing bo xi lu dian	158
+巨东青春华庭店	ju dong qing chun hua ting dian	44
+巨龙江山国际店	ju long jiang shan guo ji dian	144
+骏逸蓝山店	jun yi lan shan dian	30
+骏逸新视界店	jun yi xin shi jie dian	84
+康德国会山店	kang de guo hui shan dian	17
+康田漫城店	kang tian man cheng dian	104
+康翔尚岭花园店	kang xiang shang ling hua yuan dian	165
+丽都锦城店	li du jin cheng dian	52
+两江时光店	liang jiang shi guang dian	56
+林荫大道店	lin yin da dao dian	62
+龙湖两江新宸店	long hu liang jiang xin chen dian	129
+龙湖西苑店	long hu xi yuan dian	40
+龙湖源著北区店	long hu yuan zhu bei qu dian	124
+龙湖紫云台店	long hu zi yun tai dian	175
+隆鑫天雨方店	long xin tian yu fang dian	74
+鲁能北渝星城店	lu neng bei yu xing cheng dian	159
+鲁能城中央公馆店	lu neng cheng zhong yang gong guan dian	166
+鲁能领秀城店	lu neng ling xiu cheng dian	135
+鲁能南渝星城店	lu neng nan yu xing cheng dian	92
+鲁能十一街区店	lu neng shi yi jie qu dian	2
+鲁能星城店	lu neng xing cheng dian	26
+泸州碧桂园店	lu zhou bi gui yuan dian	139
+绿城兰园店	lv cheng lan yuan dian	156
+绿地海外滩店	lv di hai wai tan dian	150
+绿港财富广场店	lv gang cai fu guang chang dian	185
+绿韵康城店	lv yun kang cheng dian	16
+名流印象店	ming liu yin xiang dian	113
+鸣琴街店	ming qin jie dian	162
+南岸云满庭店	nan an yun man ting dian	37
+南川金科世界城店	nan chuan jin ke shi jie cheng dian	119
+南方玫瑰城店	nan fang mei gui cheng dian	116
+南方新城店	nan fang xin cheng dian	121
+南开店	nan kai dian	33
+南桥丽景店	nan qiao li jing dian	70
+欧鹏泊雅湾店	ou peng bo ya wan dian	154
+欧鹏中央公园店	ou peng zhong yang gong yuan dian	106
+盘金路店	pan jin lu dian	83
+七季城店	qi ji cheng dian	15
+青枫南路店	qing feng nan lu dian	184
+人民北路店	ren min bei lu dian	107
+人民医院店	ren min yi yuan dian	115
+荣昌金科世界城店	rong chang jin ke shi jie cheng dian	122
+融创凡尔赛店	rong chuang fan er sai dian	96
+融汇半岛店	rong hui ban dao dian	117
+融汇上筑店	rong hui shang zhu dian	97
+融景城店	rong jing cheng dian	81
+融科城	rong ke cheng	38
+融科金湖湾店	rong ke jin hu wan dian	82
+融侨半岛店	rong qiao ban dao dian	9
+融侨城店	rong qiao cheng dian	63
+珊瑚路店	shan hu lu dian	5
+上海城西门店	shang hai cheng xi men dian	181
+上品十六店	shang pin shi liu dian	65
+申佳上海时光店	shen jia shang hai shi guang dian	148
+申烨太阳城店	shen ye tai yang cheng dian	180
+世纪阳光店	shi ji yang guang dian	131
+世茂茂悦府店	shi mao mao yue fu dian	103
+狮子坪店	shi zi ping dian	163
+双碑店	shuang bei dian	174
+水木年华店	shui mu nian hua dian	35
+体育公园店	ti yu gong yuan dian	7
+天邻风景店	tian lin feng jing dian	21
+潼南隆鑫中央大街店	tong nan long xin zhong yang da jie dian	85
+万科城店	wan ke cheng dian	80
+万科翡翠天麓店	wan ke fei cui tian lu dian	167
+万科金色悦城店	wan ke jin se yue cheng dian	105
+望海花园店	wang hai hua yuan dian	24
+西城丽景店	xi cheng li jing dian	57
+香缇漫城店	xiang ti man cheng dian	136
+香缇时光店	xiang ti shi guang dian	123
+象屿两江公元店	xiang yu liang jiang gong yuan dian	75
+协信星都会店	xie xin xing dou hui dian	145
+协信星澜汇店	xie xin xing lan hui dian	142
+旭辉城店	xu hui cheng dian	128
+旭辉朗香郡店	xu hui lang xiang jun dian	183
+雅居乐御宾府店	ya ju le yu bin fu dian	108
+阳光城市广场店	yang guang cheng shi guang chang dian	43
+洋河路店	yang he lu dian	51
+阳明山水店	yang ming shan shui dian	100
+一城龙洲店	yi cheng long zhou dian	64
+银海新城店	yin hai xin cheng dian	130
+雍江御庭店	yong jiang yu ting dian	46
+御府观澜阁店	yu fu guan lan ge dian	67
+御景华庭店	yu jing hua ting dian	125
+御林店	yu lin dian	152
+御龙天峰店	yu long tian feng dian	114
+鸳鸯北路店	yuan yang bei lu dian	11
+约克郡店	yue ke jun dian	112
+越昕辉店	yue xin hui dian	137
+招商花园城店	zhao shang hua yuan cheng dian	177
+中交丽景店	zhong jiao li jing dian	36
+中央华府店	zhong yang hua fu dian	161
+珠江太阳城店	zhu jiang tai yang cheng dian	59
+自贡南湖俊景店	zi gong nan hu jun jing dian	153
+紫御江山店	zi yu jiang shan dian	99

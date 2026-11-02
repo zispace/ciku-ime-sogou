@@ -1,0 +1,73 @@
+# 词库名称: 佛教影视作品
+# 词库分类: 宗教
+# 词库描述: 包括佛教电影、连续剧、动画、纪录片等
+# 词条样例: 静静的嘛呢石、莲花生大士、十殿阎罗、少林寺、寻佛
+# 解析词数: 66
+# 解析异常: 0
+
+宝箧印陀罗尼的故事	bao qie yin tuo luo ni de gu shi	31
+禅说	chan shuo	27
+禅者的脚步百年虚云	chan zhe de jiao bu bai nian xu yun	44
+成佛之路	cheng fo zhi lu	53
+此生不能不认识的一个人	ci sheng bu neng bu ren shi de yi ge ren	6
+大宝法王传奇	da bao fa wang chuan qi	10
+大迦叶尊者	da jia ye zun zhe	15
+大连宝华寺大雄宝殿上梁	da lian bao hua si da xiong bao dian shang liang	9
+达摩祖师	da mo zu shi	54
+大唐西游记	da tang xi you ji	13
+地藏菩萨故事	di zang pu sa gu shi	16
+地藏王	di zang wang	51
+多吃了六个饼	duo chi le liu ge bing	17
+飞来峰济公	fei lai feng ji gong	23
+封神榜	feng shen bang	39
+佛典物语	fo dian wu yu	28
+佛教电视剧	fo jiao dian shi ju	42
+佛教电影	fo jiao dian ying	66
+佛教纪录片	fo jiao ji lu pian	14
+佛陀传	fo tuo chuan	49
+佛陀的一生	fo tuo de yi sheng	18
+观世音传奇	guan shi yin chuan qi	36
+观世音显灵传奇	guan shi yin xian ling chuan qi	55
+观音老母	guan yin lao mu	41
+光目救母	guang mu jiu mu	30
+济公外传	ji gong wai zhuan	45
+济公游记	ji gong you ji	35
+解脱之路	jie tuo zhi lu	4
+净慧老和尚谈元音老人	jing hui lao he shang tan yuan yin lao ren	12
+静静的嘛呢石	jing jing de ma ne shi	62
+九华山	jiu hua shan	46
+九色鹿	jiu se lu	25
+卡通动画	ka tong dong hua	33
+了凡的故事	le fan de gu shi	40
+了凡四訓電影版	le fan si xun dian ying ban	50
+莲华色女的故事	lian hua se nv de gu shi	26
+莲花生大士	lian hua sheng da shi	60
+两个国王	liang ge guo wang	29
+六祖慧能传	liu zu hui neng chuan	63
+隆多嘉措佛爷坐床仪式	long duo jia cuo fo ye zuo chuang yi shi	11
+逆缘	ni yuan	59
+普陀山	pu tuo shan	47
+栖霞寺	qi xia si	65
+前世今生真人真事	qian shi jin sheng zhen ren zhen shi	1
+山西小院	shan xi xiao yuan	58
+少林寺	shao lin si	56
+十殿阎罗	shi dian yan luo	57
+释迦牟尼佛教化的一生	shi jia mou ni fo jiao hua de yi sheng	32
+世尊的诞生到涅槃	shi zun de dan sheng dao nie pan	19
+释尊的故事	shi zun de gu shi	22
+释尊物语	shi zun wu yu	20
+岁苏进才老居士念佛往生劝世的心声	sui su jin cai lao ju shi nian fo wang sheng quan shi de xin sheng	43
+为什么不能吃它们	wei shen me bu neng chi ta men	8
+五岁庵	wu sui an	24
+五台山	wu tai shan	2
+西游记	xi you ji	37
+厦门南普陀寺	xia men nan pu tuo si	3
+新妈妈的恩德	xin ma ma de en de	64
+寻佛	xun fo	52
+业障	ye zhang	61
+一只猪与一只鸡的一生	yi zhi zhu yu yi zhi ji de yi sheng	5
+优波离出家	you bo li chu jia	21
+俞净意公遇灶神记	yu jing yi gong yu zao shen ji	38
+玉琳国师	yu lin guo shi	34
+再世人狗缘	zai shi ren gou yuan	48
+证严法师开示	zheng yan fa shi kai shi	7

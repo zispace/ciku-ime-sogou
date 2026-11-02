@@ -1,0 +1,123 @@
+# 词库名称: yy小说常用词汇
+# 词库分类: 奇幻玄幻
+# 词库描述: 如题yy小说一些常用词汇：什么等级划分，魔法技能之类的。还有yy小说的一些“专业”名词，另附几本网络流行小说名
+# 词条样例: 九天神雷、求扫、无郁闷、神雷、处女
+# 解析词数: 116
+# 解析异常: 0
+
+白色斗气	bai se dou qi	45
+背叛	bei pan	97
+避谷	bi gu	70
+橙色斗气	cheng se dou qi	58
+重生成神	chong sheng cheng shen	3
+初级剑士	chu ji jian shi	59
+初级魔法师	chu ji mo fa shi	21
+处女	chu nv	103
+出窍	chu qiao	75
+大乘	da cheng	71
+大斗师	da dou shi	39
+大剑士	da jian shi	53
+大剑师	da jian shi	49
+大魔导师	da mo dao shi	15
+大魔法师	da mo fa shi	17
+地阶功法	di jie gong fa	67
+斗帝	dou di	32
+斗皇	dou huang	36
+斗灵	dou ling	38
+斗气	dou qi	92
+斗气外放	dou qi wai fang	30
+斗圣	dou sheng	33
+斗师	dou shi	40
+斗王	dou wang	37
+斗者	dou zhe	41
+斗宗	dou zong	35
+斗尊	dou zun	34
+度劫	du jie	72
+非处	fei chu	101
+分神	fen shen	74
+高级剑士	gao ji jian shi	55
+高级魔法师	gao ji mo fa shi	19
+功法	gong fa	64
+合体	he ti	73
+红色斗气	hong se dou qi	60
+花丛任逍遥	hua cong ren xiao yao	2
+黄阶功法	huang jie gong fa	65
+黄色斗气	huang se dou qi	56
+混沌弟子都市逍遥	hun dun di zi du shi xiao yao	6
+火墙术	huo qiang shu	13
+极品家丁	ji pin jia ding	8
+极品战神	ji pin zhan shen	7
+剑神	jian shen	44
+剑圣	jian sheng	47
+剑师	jian shi	51
+见习剑士	jian xi jian shi	61
+见习魔法师	jian xi mo fa shi	22
+结丹	jie dan	69
+金色斗气	jin se dou qi	43
+禁咒	jin zhou	14
+九天神雷	jiu tian shen lei	108
+蓝色斗气	lan se dou qi	50
+炼体	lian ti	86
+灵寂	ling ji	77
+灵力	ling li	89
+漏女	lou nv	93
+绿帽	lv mao	98
+绿色斗气	lv se dou qi	54
+秒杀	miao sha	25
+魔爆破	mo bao po	62
+魔导士	mo dao shi	18
+魔导师	mo dao shi	16
+魔法	mo fa	91
+魔法元素	mo fa yuan su	63
+末日审判	mo ri shen pan	10
+内力	nei li	87
+内视	nei shi	31
+念力	nian li	90
+破鞋	po xie	100
+七彩斗气	qi cai dou qi	42
+青色斗气	qing se dou qi	52
+求扫	qiu sao	105
+全处全收	quan chu quan shou	107
+全系法师	quan xi fa shi	5
+融合	rong he	79
+扫雷	sao lei	104
+神雕	shen diao	94
+神雷	shen lei	109
+神力	shen li	88
+圣魔导师	sheng mo dao shi	9
+数据流	shu ju liu	27
+水幕年华	shui mu nian hua	11
+死女	si nv	96
+送女	song nv	95
+太监	tai jian	102
+天阶功法	tian jie gong fa	68
+万人骑	wan ren qi	99
+王八之气	wang ba zhi qi	115
+无敌	wu di	113
+无雷	wu lei	110
+无限流	wu xian liu	28
+无郁闷	wu yu men	106
+武者	wu zhe	1
+心动	xin dong	78
+修神	xiu shen	84
+修仙	xiu xian	85
+修真	xiu zhen	83
+玄阶功法	xuan jie gong fa	66
+旋照	xuan zhao	80
+亚无敌	ya wu di	111
+一击毙命	yi ji bi ming	26
+异界	yi jie	24
+异能	yi neng	29
+异世	yi shi	23
+以武入道	yi wu ru dao	82
+意淫	yi yin	116
+银色斗气	yin se dou qi	46
+荧光术	ying guang shu	12
+诱惑学院之绝色物语	you huo xue yuan zhi jue se wu yu	4
+郁闷	yu men	112
+元婴	yuan ying	76
+中级剑士	zhong ji jian shi	57
+中级魔法师	zhong ji mo fa shi	20
+筑基	zhu ji	81
+主角	zhu jue	114
+紫色斗气	zi se dou qi	48

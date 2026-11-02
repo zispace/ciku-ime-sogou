@@ -1,0 +1,303 @@
+# 词库名称: 伊斯兰教学说、思潮词库
+# 词库分类: 宗教
+# 词库描述: 伊斯兰教学说、思潮名词术语
+# 词条样例: 德性学、末世说、无方式信条、信仰学
+# 解析词数: 296
+# 解析异常: 0
+
+阿而实	a er shi	167
+阿格勒	a ge le	203
+阿拉穆特教义	a la mu te jiao yi	238
+爱慕	ai mu	108
+安定性	an ding xing	149
+八品天堂	ba pin tian tang	6
+宝座	bao zuo	168
+本分	ben fen	70
+本来	ben lai	174
+本然	ben ran	71
+本体一元论	ben ti yi yuan lun	282
+本为	ben wei	69
+本性	ben xing	173
+本质	ben zhi	178
+本质之美名	ben zhi zhi mei ming	184
+本质之园	ben zhi zhi yuan	177
+笔	bi	164
+不谬性	bu miu xing	91
+参悟	can wu	42
+常道	chang dao	45
+常惺性	chang xing xing	150
+超乘	chao cheng	46
+沉思	chen si	137
+乘	cheng	53
+出神	chu shen	112
+传统学科	chuan tong xue ke	296
+从教	cong jiao	207
+存在单一论	cun zai dan yi lun	283
+存在的单一	cun zai de dan yi	126
+存在论	cun zai lun	278
+达加勒	da jia le	86
+大世界	da shi jie	170
+大隐遁	da yin dun	87
+单一	dan yi	193
+道乘	dao cheng	48
+德性	de xing	175
+德性学	de xing xue	288
+德性之美名	de xing zhi mei ming	186
+第一理智	di yi li zhi	182
+独眼恶魔	du yan e mo	83
+独一	du yi	199
+趸雅四部真经	dun ya si bu zhen jing	14
+法版	fa ban	162
+泛伊斯兰主义	fan yi si lan zhu yi	228
+分别境	fen bie jing	103
+否定词	fou ding ci	139
+复临	fu lin	90
+复生教义	fu sheng jiao yi	235
+古兰经受造说	gu lan jing shou zao shuo	247
+古兰经无始说	gu lan jing wu shi shuo	246
+光	guang	135
+果园十条	guo yuan shi tiao	206
+合一	he yi	196
+合一中寂灭	he yi zhong ji mie	100
+化机	hua ji	41
+幻我	huan wo	145
+回辉说	hui hui shuo	215
+回回说	hui hui shuo	216
+悔悟性	hui wu xing	151
+混合境	hun he jing	104
+获得	huo de	89
+获得说	huo de shuo	272
+霍加派教义	huo jia pai jiao yi	233
+基尔曼尼宇宙论	ji er man ni yu zhou lun	245
+积极理智	ji ji li zhi	181
+寂灭	ji mie	102
+寂灭的寂灭	ji mie de ji mie	99
+贾黑利亚	jia hei li ya	76
+假基督	jia ji du	85
+见认	jian ren	63
+见证单一论	jian zheng dan yi lun	281
+见证的单一	jian zheng de dan yi	125
+教乘	jiao cheng	49
+脚凳	jiao deng	166
+教阶	jiao jie	98
+教门八件原根	jiao men ba jian yuan gen	205
+教统说	jiao tong shuo	214
+教义学	jiao yi xue	294
+教与学原则	jiao yu xue yuan ze	252
+阶段	jie duan	106
+镜	jing	163
+境	jing	105
+净化	jing hua	113
+精神	jing shen	187
+敬畏	jing wei	109
+九天	jiu tian	5
+绝对界	jue dui jie	121
+绝对隐密世界	jue dui yin mi shi jie	123
+凯拉姆	kai la mu	292
+凯拉姆学	kai la mu xue	291
+肯定词	ken ding ci	138
+库恩	ku en	158
+库而西	ku er xi	165
+苦恼	ku nao	141
+库尼卡达尔	ku ni ka da er	160
+礼乘	li cheng	50
+历史周期论	li shi zhou qi lun	242
+理性	li xing	204
+理性学科	li xing xue ke	295
+两大总纲	liang da zong gang	32
+两弓一弦	liang gong yi xian	29
+两海	liang hai	30
+两弧界合	liang hu jie he	28
+两世	liang shi	31
+灵魂	ling hun	156
+灵魂转宿说	ling hun zhuan su shuo	276
+灵性	ling xing	154
+买拉提布	mai la ti bu	80
+麦西赫达加勒	mai xi he da jia le	84
+满足性	man zu xing	148
+昧真	mei zhen	58
+免罪性	mian zui xing	92
+妙界	miao jie	117
+末世说	mo shi shuo	285
+穆罕默德无极	mu han mo de wu ji	57
+穆罕默德真理	mu han mo de zhen li	190
+穆罕默德之光	mu han mo de zhi guang	133
+穆罕默德之路	mu han mo de zhi lu	259
+纳萨斐宇宙论	na sa fei yu zhou lun	243
+内德	nei de	38
+内学	nei xue	221
+尼查尔派教义	ni cha er pai jiao yi	237
+拟人说	ni ren shuo	270
+奴尔	nu er	134
+品尝	pin chang	110
+七层宝矿	qi ceng bao kuang	10
+七层地狱	qi ceng di yu	9
+七段伊玛尼	qi duan yi ma ni	7
+七思惧	qi si ju	8
+七天	qi tian	11
+亲赐	qin ci	54
+清真教说	qing zhen jiao shuo	217
+清真正学	qing zhen zheng xue	223
+清真至理	qing zhen zhi li	209
+区别教义	qu bie jiao yi	271
+曲学	qu xue	211
+权威教义	quan wei jiao yi	236
+人极	ren ji	56
+人仙神鬼说	ren xian shen gui shuo	213
+人性	ren xing	188
+任性	ren xing	152
+认一学	ren yi xue	289
+人主合一	ren zhu he yi	194
+人主合一论	ren zhu he yi lun	264
+认主学	ren zhu xue	287
+肉身说	rou shen shuo	261
+入迷	ru mi	111
+萨法尔	sa fa er	93
+三乘	san cheng	52
+三程	san cheng	51
+三大经学	san da jing xue	210
+三大障碍	san da zhang ai	20
+三大正事	san da zheng shi	21
+三德十行	san de shi hang	19
+三分之德	san fen zhi de	37
+三极之学	san ji zhi xue	212
+三品十条	san pin shi tiao	18
+三生	san sheng	26
+三世	san shi	27
+三时	san shi	25
+三十程	san shi cheng	2
+三心七品	san xin qi pin	24
+三性	san xing	23
+三字归一	san zi gui yi	22
+神爱论	shen ai lun	266
+神光论	shen guang lun	265
+神灵潜入人体说	shen ling qian ru ren ti shuo	275
+神圣	shen sheng	120
+神圣界	shen sheng jie	119
+神圣信条	shen sheng xin tiao	232
+神性	shen xing	189
+神旨	shen zhi	157
+神智	shen zhi	183
+神旨变换说	shen zhi bian huan shuo	277
+神智论	shen zhi lun	267
+神智宇宙论	shen zhi yu zhou lun	244
+圣人德行四十端	sheng ren de xing si shi duan	1
+圣徒崇拜	sheng tu chong bai	78
+十八千世界	shi ba qian shi jie	3
+十六遵行	shi liu zun xing	4
+实在	shi zai	191
+属性	shu xing	176
+属性之美名	shu xing zhi mei ming	185
+数一	shu yi	67
+说情	shuo qing	94
+四大幔帐	si da man zhang	15
+四行	si hang	17
+四统	si tong	16
+似真	si zhen	60
+苏非主义	su fei zhu yi	269
+苏富扬人	su fu yang ren	82
+苏鲁克	su lu ke	79
+宿命论	su ming lun	286
+他	ta	128
+塔基亚	ta ji ya	143
+台伊布教义	tai yi bu jiao yi	234
+讨黑德	tao hei de	195
+陶立嘎	tao li ga	81
+替代说	ti dai shuo	262
+体一	ti yi	66
+天国剧	tian guo ju	240
+天牌	tian pai	161
+天使界	tian shi jie	118
+统一	tong yi	198
+穵哈德特	wa ha de te	192
+外学	wai xue	220
+完满性	wan man xing	146
+完人论	wan ren lun	263
+唯能力论	wei neng li lun	249
+委权说	wei quan shuo	274
+唯信德论	wei xin de lun	248
+无方式信条	wu fang shi xin tiao	284
+五观清	wu guan qing	12
+无间	wu jian	39
+五圣界	wu sheng jie	124
+五圣界说	wu sheng jie shuo	260
+五时三会	wu shi san hui	13
+五项基本原则	wu xiang ji ben yuan ze	251
+无伊玛目教义	wu yi ma mu jiao yi	239
+习惯说	xi guan shuo	273
+喜悦	xi yue	140
+显现	xian xian	114
+现象一元论	xian xiang yi yuan lun	280
+先知无罪教义	xian zhi wu zui jiao yi	255
+相对隐密世界	xiang dui yin mi shi jie	122
+相聚	xiang ju	96
+小世界	xiao shi jie	169
+小隐遁	xiao yin dun	88
+协商	xie shang	77
+心	xin	127
+心见	xin jian	95
+新凯拉姆	xin kai la mu	290
+心灵之眼	xin ling zhi yan	97
+信条	xin tiao	172
+信仰学	xin yang xue	293
+形界	xing jie	115
+续认	xu ren	62
+逊色的伊玛目教义	xun se de yi ma mu jiao yi	256
+一	yi	200
+伊玛目教义	yi ma mu jiao yi	258
+伊玛目无罪教义	yi ma mu wu zui jiao yi	257
+一神论	yi shen lun	268
+伊斯兰复兴	yi si lan fu xing	227
+伊斯兰国家	yi si lan guo jia	75
+伊斯兰教哲学	yi si lan jiao zhe xue	225
+伊斯兰金融	yi si lan jin rong	74
+伊斯兰经济	yi si lan jing ji	72
+伊斯兰经济学	yi si lan jing ji xue	226
+伊斯兰社会主义	yi si lan she hui zhu yi	229
+伊斯兰现代主义	yi si lan xian dai zhu yi	230
+伊斯兰银行	yi si lan yin hang	73
+伊斯兰原教旨主义	yi si lan yuan jiao zhi zhu yi	231
+以体哈德	yi ti ha de	197
+一用学	yi yong xue	222
+易真	yi zhen	59
+意志自由论	yi zhi zi you lun	250
+隐遁教义	yin dun jiao yi	254
+隐秘	yin mi	142
+永存	yong cun	101
+有	you	159
+余光	yu guang	132
+宇宙精神	yu zhou jing shen	180
+宇宙灵魂	yu zhou ling hun	179
+原型界	yuan xing jie	116
+原子论	yuan zi lun	279
+再世说	zai shi shuo	253
+赞许性	zan xu xing	147
+照明	zhao ming	136
+真乘	zhen cheng	47
+真赐	zhen ci	61
+真光	zhen guang	131
+真教说	zhen jiao shuo	218
+真理	zhen li	202
+真我	zhen wo	144
+真一	zhen yi	68
+真忠	zhen zhong	65
+真主世界	zhen zhu shi jie	40
+正变	zheng bian	35
+正教论	zheng jiao lun	219
+正命	zheng ming	34
+正人	zheng ren	36
+正学	zheng xue	224
+至诚之征	zhi cheng zhi zheng	208
+至道	zhi dao	43
+至人	zhi ren	55
+知认	zhi ren	64
+知识	zhi shi	201
+至孝	zhi xiao	33
+止一之光	zhi yi zhi guang	130
+止一之余光	zhi yi zhi yu guang	129
+中道	zhong dao	44
+中断期	zhong duan qi	171
+周期圣职史	zhou qi sheng zhi shi	241
+状态	zhuang tai	107
+自我	zi wo	155
+自性	zi xing	153

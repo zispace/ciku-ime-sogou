@@ -1,0 +1,117 @@
+# 词库名称: 小博士幼儿园
+# 词库分类: 伦理学
+# 词库描述: 2009年幼儿园的学生名单
+# 词条样例: 董佳铭、范文华、鞠广霖、范文静、孔令辉
+# 解析词数: 110
+# 解析异常: 0
+
+毕白昊	bi bai hao	110
+毕莹	bi ying	109
+边北	bian bei	8
+曹政	cao zheng	108
+陈旭	chen xu	107
+大阳坡	da yang po	1
+董佳铭	dong jia ming	106
+董泽峰	dong ze feng	105
+范俊建	fan jun jian	104
+范文华	fan wen hua	103
+范文静	fan wen jing	102
+付莹莹	fu ying ying	101
+高启莱	gao qi lai	100
+高爽	gao shuang	99
+高雪冬	gao xue dong	98
+哈多河	ha duo he	9
+罕达罕	han da han	12
+何旭	he xu	97
+黄文月	huang wen yue	96
+贾赛男	jia sai nan	95
+贾雪	jia xue	94
+鞠广霖	ju guang lin	93
+孔令辉	kong ling hui	92
+来连富	lai lian fu	91
+李非凡	li fei fan	3
+李金阳	li jin yang	90
+李昆山	li kun shan	5
+李婷婷	li ting ting	89
+李想	li xiang	88
+刘岱金	liu dai jin	87
+刘岱鑫	liu dai xin	86
+刘海军	liu hai jun	85
+刘海月	liu hai yue	84
+刘辉	liu hui	83
+刘佳	liu jia	82
+刘美娜	liu mei na	81
+柳青	liu qing	75
+刘双娇	liu shuang jiao	80
+刘双婧	liu shuang jing	79
+刘欣琪	liu xin qi	78
+刘宇	liu yu	77
+刘悦明	liu yue ming	76
+罗成亮	luo cheng liang	74
+马子宸	ma zi chen	73
+毛宁	mao ning	72
+倪丽娟	ni li juan	71
+逄廷辉	pang ting hui	70
+任杰	ren jie	69
+石屹	shi yi	68
+宋浩滨	song hao bin	67
+孙慧妍	sun hui yan	66
+孙婷婷	sun ting ting	65
+孙逊	sun xun	64
+孙忠宝	sun zhong bao	63
+唐雨欣	tang yu xin	62
+田欢	tian huan	61
+洼堤	wa di	11
+洼堤镇	wa di zhen	10
+王	wang	59
+王冰	wang bing	60
+王丽凤	wang li feng	58
+王思慧	wang si hui	57
+王微大	wang wei da	56
+王薇刚	wang wei gang	54
+王薇小	wang wei xiao	55
+王玥	wang yue	53
+王兆亮	wang zhao liang	52
+吴杰	wu jie	51
+吴一然	wu yi ran	50
+吴哲	wu zhe	49
+小博士	xiao bo shi	14
+小博士幼儿园	xiao bo shi you er yuan	13
+徐冰冰	xu bing bing	48
+许丹	xu dan	46
+徐建宇	xu jian yu	47
+许久莲	xu jiu lian	45
+闫国伟	yan guo wei	44
+闫宏亮	yan hong liang	43
+杨海凌	yang hai ling	4
+杨亮亮	yang liang liang	42
+杨萌萌	yang meng meng	41
+杨天慧	yang tian hui	40
+杨天凯	yang tian kai	39
+杨扬	yang yang	38
+尹国利	yin guo li	37
+尤佳慧	you jia hui	36
+于倩文	yu qian wen	35
+于相坤	yu xiang kun	34
+于玉	yu yu	32
+扎兰屯	zha lan tun	7
+扎兰屯市	zha lan tun shi	6
+扎旗	zha qi	2
+张博	zhang bo	33
+张静伟	zhang jing wei	31
+张思雨	zhang si yu	30
+张伟	zhang wei	29
+张莹	zhang ying	28
+张玉涵	zhang yu han	27
+张志刚	zhang zhi gang	26
+赵红玲	zhao hong ling	25
+赵丽杰	zhao li jie	24
+赵敏	zhao min	23
+赵拓新	zhao tuo xin	22
+赵雯	zhao wen	19
+赵莹莹	zhao ying ying	21
+赵语涵	zhao yu han	20
+郑鑫哲	zheng xin zhe	18
+周俊哲	zhou jun zhe	17
+邹鑫宇	zou xin yu	16
+左依婷	zuo yi ting	15

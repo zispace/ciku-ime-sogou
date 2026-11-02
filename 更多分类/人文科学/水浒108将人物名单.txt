@@ -1,0 +1,314 @@
+# 词库名称: 水浒108将人物名单
+# 词库分类: 水浒传
+# 词库描述: 水浒108将人物名单及称号
+# 词条样例: 天立星双枪将董平、天雄星豹子头林冲、天佑星金枪手徐宁、天孤星花和尚鲁智深、天猛星霹雳火秦明、天勇星大刀关胜
+# 解析词数: 307
+# 解析异常: 0
+
+矮脚虎王英	ai jiao hu wang ying	141
+安道全	an dao quan	43
+八臂哪吒项充	ba bi ne zha xiang chong	135
+白花蛇杨春	bai hua she yang chun	126
+白面郎君郑天寿	bai mian lang jun zheng tian shou	125
+百胜将军韩滔	bai sheng jiang jun han tao	157
+鲍旭	bao xu	39
+豹子头林冲	bao zi tou lin chong	193
+病大虫薛永	bing da chong xue yong	115
+病关索杨雄	bing guan suo yang xiong	167
+病尉迟孙立	bing yu chi sun li	160
+蔡福	cai fu	6
+蔡庆	cai qing	5
+操刀鬼曹正	cao dao gui cao zheng	118
+曹正	cao zheng	18
+插翅虎雷横	cha chi hu lei heng	174
+柴进	chai jin	89
+陈达	chen da	27
+赤发鬼刘唐	chi fa gui liu tang	178
+丑郡马宣赞	chou jun ma xuan zan	159
+出洞蛟童威	chu dong jiao tong wei	131
+出林龙邹渊	chu lin long zou yuan	109
+船火儿张横	chuan huo er zhang heng	171
+催命判官李立	cui ming pan guan li li	103
+大刀关胜	da dao guan sheng	194
+打虎将李忠	da hu jiang li zhong	113
+戴宗	dai zong	79
+单廷	dan ting	55
+地走星飞天大圣李衮	de zou xing fei tian da sheng li gun	242
+邓飞	deng fei	50
+地暗星锦豹子杨林	di an xing jin bao zi yang lin	256
+地暴星丧门神鲍旭	di bao xing sang men shen bao xu	247
+地察星青眼虎李云	di cha xing qing yan hu li yun	210
+地猖星毛头星孔明	di chang xing mao tou xing kong ming	245
+地丑星石将军石勇	di chou xing shi jiang jun shi yong	208
+地短星出林龙邹渊	di duan xing chu lin long zou yuan	217
+地恶星没面目焦挺	di e xing mei mian mu jiao ting	209
+地飞星八臂哪吒项充	di fei xing ba bi ne zha xiang chong	243
+地伏星金眼彪施恩	di fu xing jin yan biao shi en	222
+地狗星金毛犬段景住	di gou xing jin mao quan duan jing zhu	199
+地孤星金钱豹子汤隆	di gu xing jin qian bao zi tang long	219
+地耗星白日鼠白胜	di hao xing bai ri shu bai sheng	201
+地阖星火眼狻猊邓飞	di he xing huo yan suan ni deng fei	258
+地会神算子蒋敬	di hui shen suan zi jiang jing	254
+地慧星一丈青扈三娘	di hui xing yi zhang qing hu san niang	248
+地稽星操刀鬼曹正	di ji xing cao dao gui cao zheng	226
+地健星险道神郁保四	di jian xing xian dao shen yu bao si	202
+地角星独角龙邹润	di jiao xing du jiao long zou run	216
+地杰星丑郡马宣赞	di jie xing chou jun ma xuan zan	267
+地捷星花项虎龚旺	di jie xing hua xiang hu gong wang	229
+地进星出洞蛟童威	di jin xing chu dong jiao tong wei	239
+地俊星铁扇子宋清	di jun xing tie shan zi song qing	231
+地空星小霸王周通	di kong xing xiao ba wang zhou tong	220
+地狂星独火星孔亮	di kuang xing du huo xing kong liang	244
+地魁星神机军师朱武	di kui xing shen ji jun shi zhu wu	270
+地乐星铁叫子乐和	di le xing tie jiao zi le he	230
+地理星九尾龟陶宗旺	di li xing jiu wei gui tao zong wang	232
+地劣星活闪婆王定六	di lie xing huo shan po wang ding liu	203
+地灵星神医安道全	di ling xing shen yi an dao quan	251
+地满星玉幡竿孟康	di man xing yu fan gan meng kang	237
+地猛星神火将军魏定国	di meng xing shen huo jiang jun wei ding guo	262
+地明星铁笛仙马麟	di ming xing tie di xian ma lin	240
+地默星混世魔王樊瑞	di mo xing hun shi mo wang fan rui	246
+地魔星云里金刚宋万	di mo xing yun li jin gang song wan	225
+地奴星催命判官李立	di nu xing cui ming pan guan li li	211
+地僻星打虎将李忠	di pi xing da hu jiang li zhong	221
+地辟星摩云金翅欧鹏	di pi xing mo yun jin chi ou peng	259
+地平星铁臂膊蔡福	di ping xing tie bi bo cai fu	213
+地奇星圣水将军单廷	di qi xing sheng shui jiang jun dan ting	263
+地强星锦毛虎燕顺	di qiang xing jin mao hu yan shun	257
+地巧星玉臂匠金大坚	di qiao xing yu bi jiang jin da jian	241
+地囚星旱地忽律朱贵	di qiu xing han di hu lv zhu gui	215
+地全星鬼脸儿杜兴	di quan xing gui lian er du xing	218
+地煞星镇三山黄信	di sha xing zhen san shan huang xin	269
+地兽星紫髯伯皇甫端	di shou xing zi ran bo huang fu duan	250
+地数星小尉迟孙新	di shu xing xiao yu chi sun xin	207
+地速星中箭虎丁得孙	di su xing zhong jian hu ding de sun	228
+地遂星通臂猿侯健	di sui xing tong bi yuan hou jian	236
+地损星一枝花蔡庆	di sun xing yi zhi hua cai qing	212
+地退星翻江蜃童猛	di tui xing fan jiang shen tong meng	238
+地微星矮脚虎王英	di wei xing ai jiao hu wang ying	249
+地威星百胜将军韩滔	di wei xing bai sheng jiang jun han tao	265
+地文星圣手书生萧让	di wen xing sheng shou shu sheng xiao rang	261
+地刑星菜园子张青	di xing xing cai yuan zi zhang qing	205
+地雄星井木犴郝思文	di xiong xing jing mu an hao si wen	266
+地妖星摸著天杜迁	di yao xing mo zhu tian du qian	224
+地异星白面郎君郑天寿	di yi xing bai mian lang jun zheng tian shou	233
+地隐星白花蛇杨春	di yin xing bai hua she yang chun	234
+地阴星母大虫顾大嫂	di yin xing mu da chong gu da sao	206
+地英星天目将彭	di ying xing tian mu jiang peng	264
+地勇星病尉迟孙立	di yong xing bing yu chi sun li	268
+地幽星病大虫薛永	di you xing bing da chong xue yong	223
+地佑星赛仁贵郭盛	di you xing sai ren gui guo sheng	252
+地藏星笑面虎朱富	di zang xing xiao mian hu zhu fu	214
+地贼星鼓上蚤时迁	di zei xing gu shang zao shi qian	200
+地镇星小遮拦穆春	di zhen xing xiao zhe lan mu chun	227
+地正星铁面孔目裴宣	di zheng xing tie mian kong mu pei xuan	260
+地轴星轰天雷凌振	di zhou xing hong tian lei ling zhen	255
+地周星跳涧虎陈达	di zhou xing tiao jian hu chen da	235
+地壮星母夜叉孙二娘	di zhuang xing mu ye cha sun er niang	204
+地佐星小温侯吕方	di zuo xing xiao wen hou lv fang	253
+丁得孙	ding de sun	20
+董平	dong ping	84
+独火星孔亮	du huo xing kong liang	136
+独角龙邹润	du jiao long zou run	108
+杜迁	du qian	16
+杜兴	du xing	10
+短命二郎阮小五	duan ming er lang ruan xiao wu	170
+翻江蜃童猛	fan jiang shen tong meng	130
+樊瑞	fan rui	38
+飞天大圣李衮	fei tian da sheng li gun	134
+公孙胜	gong sun sheng	95
+龚旺	gong wang	21
+关胜	guan sheng	94
+鬼脸儿杜兴	gui lian er du xing	110
+郭盛	guo sheng	44
+旱地忽律朱贵	han di hu lv zhu gui	107
+韩滔	han tao	57
+郝思文	hao si wen	58
+黑旋风李逵	hei xuan feng li kui	177
+轰天雷凌振	hong tian lei ling zhen	147
+侯健	hou jian	28
+呼保义宋江	hu bao yi song jiang	198
+扈三娘	hu san niang	40
+呼延灼	hu yan zhuo	91
+花和尚鲁智深	hua he shang lu zhi shen	186
+花荣	hua rong	90
+花项虎龚旺	hua xiang hu gong wang	121
+皇甫端	huang fu duan	42
+黄信	huang xin	61
+混江龙李俊	hun jiang long li jun	173
+混世魔王樊瑞	hun shi mo wang fan rui	138
+活阎罗阮小七	huo yan luo ruan xiao qi	168
+火眼狻猊邓飞	huo yan suan ni deng fei	150
+急先锋索超	ji xian feng suo chao	180
+蒋敬	jiang jing	46
+将彭	jiang peng	56
+锦豹子杨林	jin bao zi yang lin	148
+金大坚	jin da jian	33
+锦毛虎燕顺	jin mao hu yan shun	149
+金钱豹子汤隆	jin qian bao zi tang long	111
+金枪手徐宁	jin qiang shou xu ning	181
+金眼彪施恩	jin yan biao shi en	114
+井木犴郝思文	jing mu an hao si wen	158
+九尾龟陶宗旺	jiu wei gui tao zong wang	124
+九纹龙史进	jiu wen long shi jin	176
+孔亮	kong liang	36
+孔明	kong ming	37
+浪里白条张顺	lang li bai tiao zhang shun	169
+浪子燕青	lang zi yan qing	163
+乐和	le he	22
+雷横	lei heng	74
+立地太岁阮小二	li di tai sui ruan xiao er	172
+李衮	li gun	34
+李俊	li jun	73
+李逵	li kui	77
+李立	li li	4
+李应	li ying	88
+李云	li yun	3
+李忠	li zhong	13
+两头蛇解珍	liang tou she xie zhen	165
+林冲	lin chong	93
+凌振	ling zhen	47
+刘唐	liu tang	78
+卢俊义	lu jun yi	97
+鲁智深	lu zhi shen	86
+吕方	lv fang	45
+马麟	ma lin	32
+毛头星孔明	mao tou xing kong ming	137
+没面目焦挺	mei mian mu jiao ting	101
+美髯公朱仝	mei ran gong zhu tong	187
+没羽箭张清	mei yu jian zhang qing	183
+没遮拦穆弘	mei zhe lan mu hong	175
+孟康	meng kang	29
+摩云金翅欧鹏	mo yun jin chi ou peng	151
+摸著天杜迁	mo zhu tian du qian	116
+穆春	mu chun	19
+穆弘	mu hong	75
+欧鹏	ou peng	51
+裴宣	pei xuan	52
+霹雳火秦明	pi li huo qin ming	192
+拼命三郎石秀	pin ming san lang shi xiu	166
+扑天李应	pu tian li ying	188
+秦明	qin ming	92
+青面兽杨志	qing mian shou yang zhi	182
+青眼虎李云	qing yan hu li yun	102
+入云龙公孙胜	ru yun long gong sun sheng	195
+阮小二	ruan xiao er	72
+阮小七	ruan xiao qi	68
+阮小五	ruan xiao wu	70
+赛仁贵郭盛	sai ren gui guo sheng	144
+丧门神鲍旭	sang men shen bao xu	139
+神火将军魏定国	shen huo jiang jun wei ding guo	154
+神机军师朱武	shen ji jun shi zhu wu	162
+神行太保戴宗	shen xing tai bao dai zong	179
+神医安道全	shen yi an dao quan	143
+圣手书生萧让	sheng shou shu sheng xiao rang	153
+圣水将军单廷	sheng shui jiang jun dan ting	155
+施恩	shi en	14
+石将军石勇	shi jiang jun shi yong	100
+史进	shi jin	76
+石秀	shi xiu	66
+石勇	shi yong	2
+双鞭呼延灼	shuang bian hu yan zhuo	191
+双枪将董平	shuang qiang jiang dong ping	184
+双尾蝎解宝	shuang wei xie xie bao	164
+水浒人物名单	shui hu ren wu ming dan	307
+宋江	song jiang	98
+宋清	song qing	23
+宋万	song wan	17
+算子蒋敬	suan zi jiang jing	146
+孙立	sun li	60
+孙新	sun xin	1
+索超	suo chao	80
+汤隆	tang long	11
+陶宗旺	tao zong wang	24
+天暗星青面兽杨志	tian an xing qing mian shou yang zhi	290
+天败星活阎罗阮小七	tian bai xing huo yan luo ruan xiao qi	276
+天暴星两头蛇解珍	tian bao xing liang tou she xie zhen	273
+天富星扑天李应	tian fu xing pu tian li ying	296
+天罡星玉麒麟卢俊义	tian gang xing yu qi lin lu jun yi	305
+天孤星花和尚鲁智深	tian gu xing hua he shang lu zhi shen	294
+天贵星小旋风柴进	tian gui xing xiao xuan feng chai jin	297
+天慧星拼命三郎石秀	tian hui xing pin ming san lang shi xiu	274
+天机星智多星吴用	tian ji xing zhi duo xing wu yong	304
+天剑星立地太岁阮小二	tian jian xing li di tai sui ruan xiao er	280
+天捷星没羽箭张清	tian jie xing mei yu jian zhang qing	291
+天究星没遮拦穆弘	tian jiu xing mei zhe lan mu hong	283
+天空星急先锋索超	tian kong xing ji xian feng suo chao	288
+天哭星双尾蝎解宝	tian ku xing shuang wei xie xie bao	272
+天魁星呼保义宋江	tian kui xing hu bao yi song jiang	306
+天牢星病关索杨雄	tian lao xing bing guan suo yang xiong	275
+天立星双枪将董平	tian li xing shuang qiang jiang dong ping	292
+天满星美髯公朱仝	tian man xing mei ran gong zhu tong	295
+天猛星霹雳火秦明	tian meng xing pi li huo qin ming	300
+天目将彭	tian mu jiang peng	156
+天平星船火儿张横	tian ping xing chuan huo er zhang heng	279
+天巧星浪子燕青	tian qiao xing lang zi yan qing	271
+天杀星黑旋风李逵	tian sha xing hei xuan feng li kui	285
+天伤星行者武松	tian shang xing xing zhe wu song	293
+天寿星混江龙李俊	tian shou xing hun jiang long li jun	281
+天速星神行太保戴宗	tian su xing shen xing tai bao dai zong	287
+天损星浪里白条张顺	tian sun xing lang li bai tiao zhang shun	277
+天退星插翅虎雷横	tian tui xing cha chi hu lei heng	282
+天微星九纹龙史进	tian wei xing jiu wen long shi jin	284
+天威星双鞭呼延灼	tian wei xing shuang bian hu yan zhuo	299
+天闲星入云龙公孙胜	tian xian xing ru yun long gong sun sheng	303
+天雄星豹子头林冲	tian xiong xing bao zi tou lin chong	301
+天异星赤发鬼刘唐	tian yi xing chi fa gui liu tang	286
+天英星小李广花荣	tian ying xing xiao li guang hua rong	298
+天勇星大刀关胜	tian yong xing da dao guan sheng	302
+天佑星金枪手徐宁	tian you xing jin qiang shou xu ning	289
+天罪星短命二郎阮小五	tian zui xing duan ming er lang ruan xiao wu	278
+跳涧虎陈达	tiao jian hu chen da	127
+铁臂膊蔡福	tie bi bo cai fu	105
+铁笛仙马麟	tie di xian ma lin	132
+铁叫子乐和	tie jiao zi le he	122
+铁面孔目裴宣	tie mian kong mu pei xuan	152
+铁扇子宋清	tie shan zi song qing	123
+通臂猿侯健	tong bi yuan hou jian	128
+童猛	tong meng	30
+童威	tong wei	31
+王英	wang ying	41
+魏定国	wei ding guo	54
+武松	wu song	85
+吴用	wu yong	96
+项充	xiang chong	35
+小霸王周通	xiao ba wang zhou tong	112
+小李广花荣	xiao li guang hua rong	190
+笑面虎朱富	xiao mian hu zhu fu	106
+萧让	xiao rang	53
+小温侯吕方	xiao wen hou lv fang	145
+小旋风柴进	xiao xuan feng chai jin	189
+小尉迟孙新	xiao yu chi sun xin	99
+小遮拦穆春	xiao zhe lan mu chun	119
+解宝	xie bao	64
+解珍	xie zhen	65
+行者武松	xing zhe wu song	185
+徐宁	xu ning	81
+宣赞	xuan zan	59
+薛永	xue yong	15
+燕青	yan qing	63
+燕顺	yan shun	49
+杨春	yang chun	26
+杨林	yang lin	48
+杨雄	yang xiong	67
+杨志	yang zhi	82
+一丈青扈三娘	yi zhang qing hu san niang	140
+一枝花蔡庆	yi zhi hua cai qing	104
+玉臂匠金大坚	yu bi jiang jin da jian	133
+玉幡竿孟康	yu fan gan meng kang	129
+玉麒麟卢俊义	yu qi lin lu jun yi	197
+云里金刚宋万	yun li jin gang song wan	117
+张横	zhang heng	71
+张清	zhang qing	83
+张顺	zhang shun	69
+镇三山黄信	zhen san shan huang xin	161
+郑天寿	zheng tian shou	25
+智多星吴用	zhi duo xing wu yong	196
+中箭虎丁得孙	zhong jian hu ding de sun	120
+周通	zhou tong	12
+朱贵	zhu gui	7
+朱仝	zhu tong	87
+朱武	zhu wu	62
+紫髯伯皇甫端	zi ran bo huang fu duan	142
+邹润	zou run	8
+邹渊	zou yuan	9

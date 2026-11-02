@@ -1,0 +1,67 @@
+# 词库名称: 幻想小说专用
+# 词库分类: 文学
+# 词库描述: 好多幻想词汇都没有。。我自己创建个词库用吧。。。自己写小说用！所以，即使大家没人用也表骂，自己用的嘛！如果有人觉得有用并且觉得不够，把您知道的词给我说说。也算互相帮助！
+# 词条样例: 魔怪序号、心劫、电之绞索、火舞二重奏、烈火天殒、封焰术
+# 解析词数: 60
+# 解析异常: 0
+
+暗系	an xi	56
+暗之鬼狩	an zhi gui shou	14
+暗之晶石	an zhi jing shi	18
+辰焱	chen yan	7
+地劫	di jie	53
+电之绞索	dian zhi jiao suo	48
+蝶影儿	die ying er	6
+封尘	feng chen	11
+风狐	feng hu	31
+封雪	feng xue	3
+封焰术	feng yan shu	44
+风之晶石	feng zhi jing shi	21
+光系	guang xi	57
+光之晶石	guang zhi jing shi	19
+寒水结界	han shui jie jie	50
+寒星兽	han xing shou	30
+虎猫	hu mao	16
+幻阶	huan jie	29
+火舞二重奏	huo wu er chong zou	47
+火之晶石	huo zhi jing shi	22
+火之束	huo zhi shu	46
+九幽	jiu you	32
+卡纳伽斯	ka na ga si	12
+可玲娜	ke ling na	4
+离火毒	li huo du	41
+烈火天殒	lie huo tian yun	45
+烈焰雨	lie yan yu	33
+灵阶	ling jie	28
+灵弹	ling tan	2
+灵箱	ling xiang	1
+梦星儿	meng xing er	5
+冥界幽术	ming jie you shu	51
+魔怪序号	mo guai xu hao	58
+魔阵	mo zhen	59
+暮雪	mu xue	10
+圈斩	quan zhan	38
+日阶	ri jie	26
+神之念动	shen zhi nian dong	37
+生命晶石	sheng ming jing shi	17
+熟之衰退	shu zhi shuai tui	35
+水之晶石	shui zhi jing shi	23
+碎影	sui ying	9
+天劫	tian jie	54
+天网之御	tian wang zhi yu	49
+土之晶石	tu zhi jing shi	20
+五行衰灭	wu xing shuai mie	36
+巫族	wu zu	15
+心劫	xin jie	52
+刑罚术	xing fa shu	42
+星阶	xing jie	27
+玄冰之刃	xuan bing zhi ren	43
+轩辕阶	xuan yuan jie	24
+摇竹	yao zhu	8
+吟月	yin yue	13
+幽鬼系	you gui xi	55
+御风镰舞	yu feng lian wu	39
+月阶	yue jie	25
+葬吟	zang yin	34
+阵图	zhen tu	60
+字阵	zi zhen	40

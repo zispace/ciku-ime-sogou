@@ -1,0 +1,106 @@
+# 词库名称: 苏洵《六国论》语句
+# 词库分类: 文学
+# 词库描述: 苏洵《六国论》全文语句
+# 词条样例: 战不善、或曰、率赂秦耶、盖失强援、与战胜而得者
+# 解析词数: 99
+# 解析异常: 0
+
+暴秦之欲无厌	bao qin zhi yu wu yan	60
+暴霜露	bao shuang lu	72
+悲夫	bei fu	12
+弊在赂秦	bi zai lu qin	96
+弊在赂秦也	bi zai lu qin ye	86
+并力西向	bing li xi xiang	14
+不赂者以赂者丧	bu lu zhe yi lu zhe sang	90
+不能独完	bu neng du wan	88
+诚不得已	cheng bu de yi	26
+刺客不行	ci ke bu xing	23
+此言得之	ci yan dei zhi	50
+存亡之理	cun wang zhi li	20
+大则得城	da ze de cheng	83
+当与秦相较	dang yu qin xiang jiao	19
+二败而三胜	er bai er san sheng	35
+而秦兵又至矣	er qin bing you zhi yi	62
+而为秦人积威之所劫	er wei qin ren ji wei zhi suo jie	10
+而犹有可以不赂而胜之之势	er you you ke yi bu lu er sheng zhi zhi shi	4
+非兵不利	fei bing bu li	98
+奉之弥繁	feng zhi mi fan	59
+夫六国与秦皆诸侯	fu liu guo yu qin jie zhu hou	6
+盖失强援	gai shi qiang yuan	89
+苟以天下之大	gou yi tian xia zhi da	3
+固不在战矣	gu bu zai zhan yi	74
+故不战而强弱胜负已判矣	gu bu zhan er qiang ruo sheng fu yi pan yi	57
+古人云	gu ren yun	55
+故曰	gu yue	87
+邯郸为郡	han dan wei jun	31
+何哉	he zai	47
+后秦击赵者再	hou qin ji zhao zhe zai	34
+火不灭	huo bu mie	51
+或未易量	huo wei yi liang	18
+或曰	huo yue	93
+洎牧以谗诛	ji mu yi chan zhu	32
+较秦之年得	jiao qin zhi nian de	82
+今日割五城	jin ri ge wu cheng	66
+举以予人	ju yi yu ren	68
+可谓智力孤危	ke wei zhi li gu wei	28
+李牧连却之	li mu lian que zhi	33
+良将锋在	liang jiang feng zai	22
+六国互丧	liu guo hu sang	92
+六国破灭	liu guo po mie	99
+赂秦而力亏	lu qin er li kui	95
+率赂秦耶	lv lu qin ye	91
+明日割十城	ming ri ge shi cheng	65
+能守其土	neng shou qi tu	41
+破灭之道也	po mie zhi dao ye	94
+齐人未尝赂秦	qi ren wei chang lu qin	49
+齐人勿附于秦	qi ren wu fu yu qin	24
+其实百倍	qi shi bai bei	80
+其势弱于秦	qi shi ruo yu qin	5
+起视四境	qi shi si jing	63
+其实亦百倍	qi shi yi bai bei	77
+齐亦不免矣	qi yi bu mian yi	44
+且燕赵处秦革灭殆尽之际	qie yan zhao chu qin ge mie dai jin zhi ji	29
+秦以攻取之外	qin yi gong qu zhi wai	85
+侵之愈急	qin zhi yu ji	58
+然后得一夕安寝	ran hou de yi xi an qin	64
+然则诸侯之地有取胜	ran ze zhu hou zhi di you qu sheng	61
+日削月割	ri xue yue ge	9
+如弃草芥	ru qi cao jie	67
+是故燕虽小国而后亡	shi gu yan sui xiao guo er hou wang	39
+始有远略	shi you yuan lue	42
+是又在六国下矣	shi you zai liu guo xia yi	1
+思厥先祖父	si jue xian zu fu	73
+斯用兵之效也	si yong bing zhi xiao ye	38
+为国者无使为积威之所劫哉	wei guo zhe wu shi wei ji wei zhi suo jie zai	7
+五国既丧	wu guo ji sang	45
+呜呼	wu hu	17
+惜其用武而不终也	xi qi yong wu er bu zhong ye	30
+下而从六国破亡之故事	xia er cong liu guo po wang zhi gu shi	2
+向使三国各爱其地	xiang shi san guo ge ai qi di	25
+小则获邑	xiao ze huo yi	84
+薪不尽	xin bu jin	52
+燕赵之君	yan zhao zhi jun	43
+义不赂秦	yi bu lu qin	40
+以地事秦	yi di shi qin	54
+以赂秦之地封天下之谋臣	yi lu qin zhi di feng tian xia zhi mou chen	16
+以趋于亡	yi qu yu wang	8
+以事秦之心礼天下之奇才	yi shi qin zhi xin li tian xia zhi qi cai	15
+以有尺寸之地	yi you chi cun zhi di	70
+犹抱薪救火	you bao xin jiu huo	53
+有如此之势	you ru ci zhi shi	11
+与赢而不助五国也	yu ying er bu zhu wu guo ye	46
+与战败而亡者	yu zhan bai er wang zhe	78
+与战胜而得者	yu zhan sheng er de zhe	81
+则秦之所大欲	ze qin zhi suo da yu	76
+则胜负之数	ze sheng fu zhi shu	21
+则吾恐秦人食之不得下咽也	ze wu kong qin ren shi zhi bu de xia yan ye	13
+战败而亡	zhan bai er wang	27
+战不善	zhan bu shan	97
+斩荆棘	zhan jing ji	71
+赵尝五战于秦	zhao chang wu zhan yu qin	36
+至丹以荆卿为计始速祸焉	zhi dan yi jing qing wei ji shi su huo yan	37
+至于颠覆理固宜然	zhi yu dian fu li gu yi ran	56
+终继五国迁灭	zhong ji wu guo qian mie	48
+诸侯之所大患	zhu hou zhi suo da huan	75
+诸侯之所亡	zhu hou zhi suo wang	79
+子孙视之不甚惜	zi sun shi zhi bu shen xi	69

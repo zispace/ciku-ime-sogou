@@ -1,0 +1,84 @@
+# 词库名称: 藏传佛教格鲁派师承名号
+# 词库分类: 宗教
+# 词库描述: 是格鲁派历代传承上师的名号汇集
+# 词条样例: 教典派、寂护、调伏军、古萨利、金洲大师
+# 解析词数: 77
+# 解析异常: 0
+
+唉那达里	ai na da li	55
+安慧	an hui	73
+宝贤	bao xian	53
+奔公甲	ben gong jia	37
+博多瓦	bo duo wa	29
+陈那	chen na	72
+促青巴	cu qing ba	12
+措那巴	cuo na ba	17
+道次第派	dao ci di pai	75
+垛巴钦波	duo ba qin bo	26
+法护贤	fa hu xian	14
+佛护	fo hu	59
+岗波巴	gang bo ba	8
+贡巴瓦	gong ba wa	36
+功德光	gong de guang	70
+古萨利	gu sa li	65
+衮巴瓦	gun ba wa	35
+吉布瓦	ji bu wa	21
+寂护	ji hu	74
+迦格瓦	jia ge wa	47
+甲日瓦	jia ri wa	33
+嘉色桑波	jia se sang bo	3
+嘉瓦鞠勒	jia wa ju le	38
+嘉裕瓦	jia yu wa	9
+绛秋仁清	jiang qiu ren qing	44
+教典派	jiao dian pai	77
+教授派	jiao shou pai	76
+杰贡巴	jie gong ba	7
+解脱军	jie tuo jun	69
+戒焰	jie yan	13
+金洲大师	jin zhou da shi	64
+喀热贡穹	ka re gong qiong	34
+廓译师	kuo yi shi	50
+朗喀嘉补	lang ka jia bu	5
+朗日塘巴	lang ri tang ba	25
+柳绒巴	liu rong ba	10
+隆根旺秋	long gen wang qiu	20
+洛卓炯勒	luo zhuo jiong le	39
+洛卓扎	luo zhuo zha	23
+玛达根巴	ma da gen ba	60
+门扎巴	men zha ba	16
+拏错	na cuo	52
+那迦菩提	na jia pu ti	61
+南喀坚赞	nan ka jian zan	2
+内邬苏巴	nei wu su ba	32
+颇章顶巴	po zhang ding ba	28
+菩提光	pu ti guang	51
+恰赤却	qia chi que	45
+恰达敦巴	qia da dun ba	42
+切喀瓦	qie ka wa	22
+清辨	qing bian	58
+却季桑波	que ji sang bo	15
+仁清钦波	ren qing qin bo	11
+绒巴	rong ba	48
+桑杰温敦	sang jie wen dun	6
+桑朴瓦	sang pu wa	41
+桑钦巴	sang qin ba	18
+生根桑波	sheng gen sang bo	4
+释迦光	shi jia guang	71
+释迦弥遮	shi jia mi zhe	62
+狮子贤	shi zi xian	66
+塔玛巴	ta ma ba	31
+提婆	ti po	63
+调伏军	tiao fu jun	67
+妥扎	tuo zha	46
+霞惹瓦	xia re wa	24
+协绕多杰	xie rao duo jie	43
+虚空狮子	xu kong shi zi	30
+虚空幢	xu kong zhuang	1
+勇金刚	yong jin gang	54
+裕氏三昆仲	yu shi san kun zhong	49
+月称	yue cheng	57
+扎迦瓦	zha jia wa	27
+正理杜鹃	zheng li du juan	56
+准珠雍仲	zhun zhu yong zhong	40
+卓瓦贡波	zhuo wa gong bo	19
+最胜军	zui sheng jun	68

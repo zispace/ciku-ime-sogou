@@ -1,0 +1,92 @@
+# 词库名称: 昆明话
+# 词库分类: 语言
+# 词库描述: 昆明话词库
+# 词条样例: 你整喃样、你给吃得啦、板扎、萨还、茅斯
+# 解析词数: 85
+# 解析异常: 0
+
+板扎	ban zha	71
+菜该子	cai gai zi	65
+踩着脚	cai zhe jiao	58
+槽耐	cao nai	41
+岔巴	cha ba	22
+吃曼曼	chi man man	10
+出来玩该	chu lai wan gai	82
+窗风	chuang feng	32
+撮箕	cuo ji	49
+大清八早呢	da qing ba zao ne	62
+大拽拽呢	da zhuai zhuai ne	69
+档头	dang tou	29
+得螺	de luo	33
+掂声气	dian sheng qi	28
+东寺该	dong si gai	12
+抖草	dou cao	35
+兜资鬼火起	dou zi gui huo qi	72
+督是	du shi	63
+躲猫猫	duo mao mao	6
+哆雨	duo yu	53
+给看见	gei kan jian	15
+给认得	gei ren de	16
+给是	gei shi	18
+给是噶	gei shi ga	75
+给听见	gei ting jian	17
+给晓得	gei xiao de	14
+跟楞半倒	gen leng ban dao	34
+鬼哭狼嚎	gui ku lang hao	9
+憨咪日眼	han mi ri yan	78
+好不生生呢	hao bu sheng sheng ne	27
+黑七吗古洞	hei qi ma gu dong	50
+后首	hou shou	56
+豁人	huo ren	36
+尖刚	jian gang	44
+捡豁皮	jian huo pi	26
+昆明话	kun ming hua	66
+老孔雀	lao kong que	42
+理麻	li ma	25
+里首	li shou	57
+偻馊	lou sou	24
+鹿国	lu guo	80
+乱麻麻	luan ma ma	51
+买买散散	mai mai san san	81
+毛烦啦	mao fan la	19
+猫哩儿	mao li er	70
+茅斯	mao si	67
+卯玩啦	mao wan la	5
+卯整啦	mao zheng la	3
+某嘛	mou ma	4
+喃来喃克	nan lai nan ke	60
+呢哈	ne ha	61
+你给吃得啦	ni gei chi de la	84
+你克哪点	ni ke na dian	83
+你想搞喃样	ni xiang gao nan yang	2
+你整喃样	ni zheng nan yang	85
+怕不是	pa bu shi	45
+皮砣	pi tuo	20
+谱气	pu qi	30
+前首	qian shou	55
+枪的	qiang de	43
+认不得	ren bu de	74
+日白扯谎	ri bai che huang	47
+日脓	ri nong	23
+萨还	sa hai	68
+太雀啦	tai que la	38
+太崴啦	tai wai la	39
+太仙啦	tai xian la	37
+蹄砣	ti tuo	79
+条竹	tiao zhu	46
+挺你两砣	ting ni liang tuo	76
+崴货	wai huo	40
+挝球	wo qiu	77
+喔唷	wo yo	54
+西寺巷	xi si xiang	11
+晓不得	xiao bu de	13
+小巷巷	xiao xiang xiang	64
+咋个整	za ge zheng	1
+咂烟	za yan	31
+脏巴拉施	zang ba la shi	52
+真呢是	zhen ni shi	7
+整不成	zheng bu cheng	21
+整点来嘛	zheng dian lai ma	48
+整喃名堂	zheng nan ming tang	59
+整呢是	zheng ni shi	8
+訾得很	zi de hen	73

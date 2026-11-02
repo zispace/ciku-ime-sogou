@@ -1,0 +1,128 @@
+# 词库名称: 起点古典仙侠1.0
+# 词库分类: 文学
+# 词库描述: 包括书名和作者名字 目前更新到前50名，长期更新
+# 词条样例: 萧鼎、鬼雨、仙路烟尘、平民百姓、掌中芥
+# 解析词数: 121
+# 解析异常: 0
+
+安逸	an yi	58
+伯乐	bo le	82
+赤天	chi tian	4
+重生洪荒吾称尊	chong sheng hong huang wu cheng zun	93
+重生之我成了东皇太一	chong sheng zhi wo cheng le dong huang tai yi	47
+大胖子	da pang zi	13
+道缘儒仙	dao yuan ru xian	117
+道藏丹经	dao zang dan jing	20
+帝国上将	di guo shang jiang	112
+地皇传说	di huang chuan shuo	79
+都市神人	du shi shen ren	26
+肥鸭	fei ya	33
+风起紫烟峡	feng qi zi yan xia	43
+风笑天	feng xiao tian	66
+风雨神州之纵横天下	feng yu shen zhou zhi zong heng tian xia	73
+风月	feng yue	18
+孤独漂流	gu du piao liu	78
+顾十	gu shi	19
+管平潮	guan ping chao	110
+鬼道	gui dao	87
+鬼雨	gui yu	116
+海螺	hai luo	44
+昊天筱人	hao tian xiao ren	27
+喝水	he shui	84
+横行修真界	heng xing xiu zhen jie	41
+洪荒过客	hong huang guo ke	64
+洪荒元道	hong huang yuan dao	49
+鸿蒙行者	hong meng xing zhe	23
+鸿蒙宇	hong meng yu	5
+泓玥	hong yue	21
+混元无极太上大道	hun yuan wu ji tai shang da dao	91
+鸡蛋	ji dan	17
+剑仙	jian xian	107
+剑之修真者	jian zhi xiu zhen zhe	106
+金庸隐徒	jin yong yin tu	67
+荆轲守	jing ke shou	42
+九鼎问天录	jiu ding wen tian lu	34
+九界守护神	jiu jie shou hu shen	55
+酒狂	jiu kuang	76
+九脉修神	jiu mai xiu shen	94
+九命狂猫	jiu ming kuang mao	62
+绝对力量	jue dui li liang	70
+蓝色胖熊猫	lan se pang xiong mao	31
+练气之修真者	lian qi zhi xiu zhen zhe	85
+凌空子	ling kong zi	11
+柳暗花溟	liu an hua ming	1
+龙鳞道	long lin dao	108
+绿袍老祖	lv pao lao zu	104
+麻烦	ma fan	56
+梦蝶	meng die	52
+魔极天道	mo ji tian dao	22
+魔教	mo jiao	28
+魔心玄奘	mo xin xuan zang	32
+逆天劫	ni tian jie	68
+蟠龙	pan long	15
+平民百姓	ping min bai xing	105
+破碎永恒	po sui yong heng	75
+七届炼妖路	qi jie lian yao lu	30
+千古风流	qian gu feng liu	72
+枪手	qiang shou	40
+青冥	qing ming	74
+人间仙缘	ren jian xian yuan	16
+人神欲	ren shen yu	69
+深蓝传说	shen lan chuan shuo	39
+神仙也有江湖	shen xian ye you jiang hu	2
+神之初始之大唐	shen zhi chu shi zhi da tang	57
+神之上位者	shen zhi shang wei zhe	10
+圣道无极	sheng dao wu ji	24
+石三	shi san	95
+兽丹浪仙	shou dan lang xian	8
+舒志琪	shu zhi qi	50
+水天阁主	shui tian ge zhu	29
+太古鸿蒙	tai gu hong meng	65
+太古证道	tai gu zheng dao	6
+唐家三少	tang jia san shao	114
+天唱	tian chang	38
+天下第二	tian xia di er	14
+玩酷的剑客	wan ku de jian ke	92
+惟剑为极	wei jian wei ji	12
+惟我独仙	wei wo du xian	115
+我不是申公豹	wo bu shi shen gong bao	35
+卧龙腾云	wo long teng yun	54
+武当门徒	wu dang men tu	53
+无赖群芳谱	wu lai qun fang pu	61
+无相天劫	wu xiang tian jie	46
+武之恋	wu zhi lian	90
+西游封神	xi you feng shen	63
+西游记之我成了唐僧	xi you ji zhi wo cheng le tang seng	45
+仙道厚黑录	xian dao hou hei lu	102
+仙道求索之红尘艳遇	xian dao qiu suo zhi hong chen yan yu	89
+仙佛录	xian fo lu	113
+仙路烟尘	xian lu yan chen	111
+萧鼎	xiao ding	120
+小小	xiao xiao	97
+逍遥天仙传	xiao yao tian xian chuan	37
+逍遥修神行	xiao yao xiu shen xing	100
+邪风曲	xie feng qu	119
+邪阳	xie yang	3
+心在流浪	xin zai liu lang	60
+修针	xiu zhen	83
+修真魔皇	xiu zhen mo huang	59
+雪峰	xue feng	101
+血红	xue hong	118
+野狗	ye gou	88
+叶星	ye xing	99
+异域风流	yi yu feng liu	51
+隐若	yin ruo	86
+阴阳两相仪	yin yang liang xiang yi	9
+优孟衣冠	you meng yi guan	80
+游心浪子	you xin lang zi	25
+欲成仙	yu cheng xian	96
+欲望塔	yu wang ta	81
+辕三	yuan san	48
+远游	yuan you	7
+再起封神之我是申公豹	zai qi feng shen zhi wo shi shen gong bao	36
+掌中芥	zhang zhong jie	103
+中华仙魔路	zhong hua xian mo lu	109
+诛魔弑神	zhu mo shi shen	71
+诛仙	zhu xian	121
+紫金传说	zi jin chuan shuo	98
+子虚	zi xu	77

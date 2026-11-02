@@ -1,0 +1,913 @@
+# 词库名称: 个人小说词库
+# 词库分类: 奇幻玄幻
+# 词库描述: 这是本人小说的词库，大家可以随便看看，欢迎补充。愿意合作编写这个词库和交流小说的朋友请加QQ1499898904
+# 词条样例: 七星龙渊、干将莫邪、钝均、神龙鼎、昆仑镜、崆峒印
+# 解析词数: 906
+# 解析异常: 0
+
+爱神之剑	ai shen zhi jian	827
+爱西丝冯希琳	ai xi si feng xi lin	74
+爱依莎冯希琳	ai yi sha feng xi lin	75
+暗灵箭	an ling jian	479
+暗能大炮	an neng da pao	160
+暗能导引器	an neng dao yin qi	633
+暗能空界炮	an neng kong jie pao	807
+暗能使	an neng shi	255
+暗能炸弹	an neng zha dan	450
+暗日	an ri	744
+暗沙	an sha	721
+暗天令	an tian ling	555
+暗天圣月枪	an tian sheng yue qiang	763
+暗天羽	an tian yu	419
+暗无影	an wu ying	98
+暗夜伯爵	an ye bo jue	253
+暗夜大咏师	an ye da yong shi	243
+暗夜宫廷	an ye gong ting	831
+暗夜宫廷使	an ye gong ting shi	241
+暗之界	an zhi jie	871
+澳大利亚联邦海军总司	ao da li ya lian bang hai jun zong si	146
+八十国集团	ba shi guo ji tuan	163
+白晨	bai chen	65
+百川	bai chuan	754
+百党议政	bai dang yi zheng	16
+百党政治学	bai dang zheng zhi xue	3
+白凤羽	bai feng yu	475
+白虎破空爪	bai hu po kong zhao	734
+白虎天将	bai hu tian jiang	235
+白虎靴	bai hu xue	640
+白魔导师	bai mo dao shi	236
+白燕青	bai yan qing	89
+白夜	bai ye	703
+百战潮	bai zhan chao	73
+暴风之翼	bao feng zhi yi	460
+北方经济同盟会	bei fang jing ji tong meng hui	213
+北之华雪	bei zhi hua xue	646
+本夏大厦	ben xia da sha	19
+本夏会议	ben xia hui yi	20
+本夏联盟	ben xia lian meng	18
+璧月	bi yue	704
+冰封血刃	bing feng xue ren	675
+冰凌	bing ling	709
+冰凝护手	bing ning hu shou	516
+渤海防御圈	bo hai fang yu quan	144
+波涛	bo tao	715
+卜晓雨	bu xiao yu	82
+不妖璧	bu yao bi	535
+彩虹之心	cai hong zhi xin	541
+财商经济学	cai shang jing ji xue	6
+残魂碎心刀	can hun sui xin dao	758
+残无月	can wu yue	100
+残阳帝国诏书	can yang di guo zhao shu	600
+参议长	can yi zhang	186
+残影剑士	can ying jian shi	366
+残月令	can yue ling	560
+残月翼	can yue yi	463
+沧海符	cang hai fu	592
+沧海翼	cang hai yi	464
+苍海之戟	cang hai zhi ji	737
+苍雷	cang lei	72
+苍雷箭	cang lei jian	493
+苍灵云海图	cang ling yun hai tu	548
+苍龙剑	cang long jian	639
+苍穹天剑	cang qiong tian jian	814
+苍穹调	cang qiong tiao	604
+苍天帝剑	cang tian di jian	798
+苍天界	cang tian jie	878
+苍天令	cang tian ling	565
+苍天排行榜	cang tian pai hang bang	620
+苍饮血	cang yin xue	37
+苍之灵	cang zhi ling	741
+操星术师	cao xing shu shi	302
+操星仗	cao xing zhang	811
+长风吹云	chang feng chui yun	94
+长江防线	chang jiang fang xian	171
+长生界	chang sheng jie	837
+常紫星	chang zi xing	121
+潮升	chao sheng	702
+超时空通讯器	chao shi kong tong xun qi	422
+潮夕	chao xi	35
+朝鲜一统	chao xian yi tong	194
+朝鲜战争	chao xian zhan zheng	173
+陈加薪	chen jia xin	114
+陈凌亦	chen ling yi	66
+陈秋羿	chen qiu yi	115
+陈雅然	chen ya ran	80
+晨之晓	chen zhi xiao	789
+承影	cheng ying	898
+赤霄	chi xiao	903
+赤炎爆裂弓	chi yan bao lie gong	696
+重光	chong guang	113
+除魂师	chu hun shi	382
+楚秋凉	chu qiu liang	129
+川村千里	chuan cun qian li	47
+川蜀党	chuan shu dang	219
+传说之国三次元空间	chuan shuo zhi guo san ci yuan kong jian	862
+传说之圣剑	chuan shuo zhi sheng jian	779
+创世	chuang shi	320
+次元终结者	ci yuan zhong jie zhe	312
+错乱时空	cuo luan shi kong	840
+大地颂歌	da di song ge	618
+大地之枪	da di zhi qiang	775
+大海之都亚克兰蒂斯	da hai zhi du ya ke lan di si	170
+大教主	da jiao zhu	294
+大深渊之传承者	da shen yuan zhi chuan cheng zhe	238
+大深渊之谱歌	da shen yuan zhi pu ge	597
+大天空之传承者	da tian kong zhi chuan cheng zhe	239
+大贤者	da xian zhe	250
+大英帝国	da ying di guo	201
+道初法则	dao chu fa ze	631
+道初审判	dao chu shen pan	808
+德意志帝国	de yi zhi di guo	198
+等离子激光炮	deng li zi ji guang pao	685
+等离子凌光剑	deng li zi ling guang jian	656
+等离子零生成建城技术	deng li zi ling sheng cheng jian cheng ji shu	421
+等离子脉冲炮	deng li zi mai chong pao	797
+等离子凝霜枪	deng li zi ning shuang qiang	792
+等离子武器	deng li zi wu qi	159
+帝都北京	di du bei jing	229
+帝都政变	di du zheng bian	226
+帝国监察局	di guo jian cha ju	232
+帝国军部执政会会长	di guo jun bu zhi zheng hui hui zhang	263
+帝国军事委员会	di guo jun shi wei yuan hui	214
+帝国治安局	di guo zhi an ju	231
+帝国执政委员会会长	di guo zhi zheng wei yuan hui hui zhang	262
+地核导弹	di he dao dan	148
+帝王之剑	di wang zhi jian	767
+蝶梦	die meng	68
+蹀血	die xue	658
+丁梓枫	ding zi feng	39
+东俄罗斯联邦	dong e luo si lian bang	203
+东方雪林	dong fang xue lin	26
+东方一	dong fang yi	90
+东华集团	dong hua ji tuan	161
+东皇钟	dong huang zhong	897
+东亚联盟	dong ya lian meng	190
+东之泰岳	dong zhi tai yue	648
+杜影月	du ying yue	93
+断金裂魂刀	duan jin lie hun dao	666
+段立辉	duan li hui	78
+段秋雪	duan qiu xue	92
+钝均	dun jun	899
+遁神银灵子	dun shen yin ling zi	879
+堕天使	duo tian shi	325
+堕天使之翼	duo tian shi zhi yi	456
+法兰西帝国	fa lan xi di guo	199
+反六界	fan liu jie	753
+梵天界	fan tian jie	850
+翻天印	fan tian yin	532
+范午夜	fan wu ye	137
+方凉	fang liang	706
+绯红之眼	fei hong zhi yan	439
+非现实学家	fei xian shi xue jia	287
+非洲合众国	fei zhou he zhong guo	191
+风伯飞廉	feng bo fei lian	884
+风吹倒	feng chui dao	30
+枫华秋木	feng hua qiu mu	81
+封魂师	feng hun shi	328
+枫林界	feng lin jie	867
+风灵符	feng ling fu	589
+风灵间	feng ling jian	849
+风凌琴	feng ling qin	686
+风凌射手	feng ling she shou	292
+风清扬	feng qing yang	71
+风神翼	feng shen yi	465
+封天	feng tian	669
+风无云	feng wu yun	99
+冯希琳	feng xi lin	76
+风影衣	feng ying yi	501
+风之叹息	feng zhi tan xi	818
+覆霜箭	fu shuang jian	492
+伏羲琴	fu xi qin	895
+复写眼	fu xie yan	436
+肝胆两昆仑	gan dan liang kun lun	770
+干将莫邪	gan jiang mo ye	901
+古辰风	gu chen feng	136
+贯日弓	guan ri gong	678
+光暗守护	guang an shou hu	813
+光纹曲折系统	guang wen qu zhe xi tong	154
+光之源	guang zhi yuan	417
+鬼剑士	gui jian shi	409
+鬼王令	gui wang ling	570
+鬼影靴	gui ying xue	523
+国府佐智	guo fu zuo zhi	48
+国际政治学理论	guo ji zheng zhi xue li lun	4
+国家政治学	guo jia zheng zhi xue	5
+海皇	hai huang	260
+海皇怒	hai huang nu	750
+海之界	hai zhi jie	842
+含光	han guang	723
+含光残影剑	han guang can ying jian	739
+寒霜落叶萧	han shuang luo ye xiao	749
+寒霜青竹	han shuang qing zhu	423
+浩天旗	hao tian qi	545
+昊天塔	hao tian ta	890
+昊天图	hao tian tu	546
+皓月星辰甲	hao yue xing chen jia	514
+皓月星宿	hao yue xing xiu	414
+黑暗祭师	hei an ji shi	398
+黑暗圣堂武士	hei an sheng tang wu shi	394
+黑洞护甲	hei dong hu jia	637
+黑魔导师	hei mo dao shi	237
+黑魔剑士	hei mo jian shi	411
+黑魔术师	hei mo shu shi	391
+恒星大炮	heng xing da pao	731
+后羿射日弓	hou yi she ri gong	799
+换灵符	huan ling fu	586
+幻灵箭	huan ling jian	489
+幻灵使	huan ling shi	299
+幻灵妖钢	huan ling yao gang	540
+幻龙盔	huan long kui	507
+幻魔剑士	huan mo jian shi	410
+幻世白书	huan shi bai shu	614
+幻世录	huan shi lu	624
+幻术师	huan shu shi	305
+幻天忍术	huan tian ren shu	615
+幻想杀手	huan xiang sha shou	279
+幻星	huan xing	745
+幻盈刀	huan ying dao	661
+幻樱国	huan ying guo	832
+幻影靴	huan ying xue	518
+黄道十二星图	huang dao shi er xing tu	549
+黄金炼成	huang jin lian cheng	628
+黄金圣光剑	huang jin sheng guang jian	764
+黄金圣剑士	huang jin sheng jian shi	395
+黄浦江学院	huang pu jiang xue yuan	174
+黄泉殿	huang quan dian	848
+黄泉令	huang quan ling	571
+黄泉少主	huang quan shao zhu	269
+黄泉图	huang quan tu	553
+皇天怒	huang tian nu	820
+混沌神官	hun dun shen guan	291
+混沌之天	hun dun zhi tian	838
+混沌之眼	hun dun zhi yan	446
+魂灵师	hun ling shi	297
+混乱	hun luan	321
+火龙符	huo long fu	588
+火神矢	huo shen shi	483
+疾风靴	ji feng xue	520
+机关师	ji guan shi	364
+极光	ji guang	713
+激光防卫网	ji guang fang wei wang	155
+激光轨道卫星	ji guang gui dao wei xing	157
+极光剑	ji guang jian	688
+激光剑	ji guang jian	677
+激光系统	ji guang xi tong	158
+机甲战争	ji jia zhan zheng	150
+吉田秀一	ji tian xiu yi	57
+机械师	ji xie shi	363
+剑皇	jian huang	314
+降雷皇	jiang lei huang	275
+江山万里图	jiang shan wan li tu	552
+江阴舰队	jiang yin jian dui	145
+教皇	jiao huang	295
+结界师	jie jie shi	401
+进化师	jin hua shi	383
+禁忌之眼	jin ji zhi yan	438
+金丝龙纹靴	jin si long wen xue	512
+禁域符	jin yu fu	581
+禁咒师	jin zhou shi	280
+精灵大咏师	jing ling da yong shi	246
+精灵光翼	jing ling guang yi	455
+精灵王	jing ling wang	406
+井上芳雪	jing shang fang xue	45
+九龙甲	jiu long jia	513
+九天玄晶	jiu tian xuan jing	539
+九天玄琴	jiu tian xuan qin	761
+九天镇魂剑	jiu tian zhen hun jian	771
+九天之眼	jiu tian zhi yan	447
+九铉天音琴	jiu xuan tian yin qin	748
+九幽不灭令	jiu you bu mie ling	573
+九幽传令使	jiu you chuan ling shi	334
+九幽贯魂枪	jiu you guan hun qiang	635
+九幽精魄	jiu you jing po	538
+九幽令主	jiu you ling zhu	335
+九幽龙泉剑	jiu you long quan jian	732
+九幽招魂令	jiu you zhao hun ling	568
+九幽招魂使	jiu you zhao hun shi	346
+九幽镇魂塔	jiu you zhen hun ta	596
+九幽转魂使	jiu you zhuan hun shi	326
+九云	jiu yun	699
+九州术士	jiu zhou shu shi	233
+九州轴承	jiu zhou zhou cheng	598
+开山斧	kai shan fu	653
+克洛斯	ke luo si	77
+空间炸弹	kong jian zha dan	472
+空间战争学	kong jian zhan zheng xue	1
+空灵界	kong ling jie	836
+空灵圣君	kong ling sheng jun	254
+空破	kong po	743
+崆峒印	kong tong yin	889
+空之贵族学院	kong zhi gui zu xue yuan	178
+空中足音	kong zhong zu yin	803
+狂狼刃	kuang lang ren	650
+昆仑镜	kun lun jing	892
+拉法埃尔之眼	la fa ai er zhi yan	449
+岚影神剑	lan ying shen jian	785
+老谋深算之集大成者	lao mou shen suan zhi ji da cheng zhe	13
+乐商音	le shang yin	87
+雷龙符	lei long fu	594
+雷鸣龙枪	lei ming long qiang	736
+雷霆剑士	lei ting jian shi	365
+李恒	li heng	120
+李幻晨	li huan chen	83
+李诗薇	li shi wei	79
+理事长	li shi zhang	185
+李曙光	li shu guang	67
+李偲	li si	64
+李云司	li yun si	107
+联邦大会	lian bang da hui	15
+联邦党	lian bang dang	218
+连光弩	lian guang nu	664
+炼魂间	lian hun jian	847
+炼金术士	lian jin shu shi	301
+炼妖壶	lian yao hu	891
+炼狱使	lian yu shi	354
+烈皇	lie huang	729
+裂日箭	lie ri jian	494
+烈日龙枪	lie ri long qiang	738
+裂天枪	lie tian qiang	692
+裂心贯魂枪	lie xin guan hun qiang	694
+烈焰天枪戟	lie yan tian qiang ji	693
+林沐风	lin mu feng	117
+林霜月	lin shuang yue	122
+林云枫	lin yun feng	38
+灵魂大咏师	ling hun da yong shi	245
+灵镜	ling jing	477
+灵脉风水师	ling mai feng shui shi	309
+灵木弓	ling mu gong	654
+铃木会子	ling mu hui zi	56
+凌天翼	ling tian yi	461
+领域	ling yu	806
+凌宇司	ling yu si	127
+凌玉轩	ling yu xuan	133
+凌源之瞳	ling yuan zhi tong	440
+凌云	ling yun	716
+柳晨溪	liu chen xi	141
+六道使	liu dao shi	234
+流光琴	liu guang qin	670
+六幻	liu huan	660
+流火赤金瞳	liu huo chi jin tong	434
+六界之魔剑	liu jie zhi mo jian	778
+六芒穿云弓	liu mang chuan yun gong	683
+流星矢	liu xing shi	487
+六翼暗天使	liu yi an tian shi	282
+龙魂箭	long hun jian	496
+龙魂玉璧	long hun yu bi	579
+龙魂追云弓	long hun zhui yun gong	697
+龙骑士	long qi shi	274
+龙枪破云	long qiang po yun	810
+龙枪士	long qiang shi	284
+龙噬等离子零生成	long shi deng li zi ling sheng cheng	769
+龙尹	long yin	110
+龙吟剑	long yin jian	655
+龙源少主	long yuan shao zhu	268
+龙战士之主	long zhan shi zhi zhu	384
+漏洞突破学	lou dong tu po xue	9
+陆雪涵	lu xue han	104
+陆云天	lu yun tian	102
+乱世谱	luan shi pu	602
+罗马帝国	luo ma di guo	200
+洛阳军政学院	luo yang jun zheng xue yuan	179
+落月弓	luo yue gong	679
+芒光剑	mang guang jian	663
+美利坚帝国	mei li jian di guo	202
+梦境使	meng jing shi	300
+梦七夜	meng qi ye	21
+孟少君	meng shao jun	84
+梦舞琴	meng wu qin	707
+梦心界	meng xin jie	833
+梦云溪	meng yun xi	91
+米卡埃尔之眼	mi ka ai er zhi yan	448
+灭天甲	mie tian jia	519
+冥界	ming jie	873
+冥神的信徒	ming shen de xin tu	341
+冥神剑	ming shen jian	772
+冥神神荼	ming shen shen tu	882
+冥神瞳十方俱焚	ming shen tong shi fang ju fen	830
+冥神郁垒	ming shen yu lei	881
+冥王	ming wang	338
+冥王甲	ming wang jia	622
+冥王令	ming wang ling	569
+明月耀暗夜	ming yue yao an ye	23
+魔笛	mo di	473
+魔法师	mo fa shi	281
+魔幻	mo huan	718
+魔幻旗	mo huan qi	524
+莫皇雅	mo huang ya	101
+魔魂盔	mo hun kui	511
+魔剑士	mo jian shi	412
+魔界	mo jie	872
+魔镜	mo jing	478
+魔龙甲	mo long jia	508
+魔龙左轮枪	mo long zuo lun qiang	724
+末日残阳	mo ri can yang	825
+末日幻想	mo ri huan xiang	822
+末日审判	mo ri shen pan	821
+末日时代八次元空间	mo ri shi dai ba ci yuan kong jian	857
+末日曙光	mo ri shu guang	823
+末日宣言	mo ri xuan yan	619
+末日余晖	mo ri yu hui	824
+末日之翼	mo ri zhi yi	467
+魔神蚩尤	mo shen chi you	888
+魔神甲	mo shen jia	623
+魔神剑	mo shen jian	776
+魔神令	mo shen ling	567
+魔神翼	mo shen yi	468
+魔王	mo wang	337
+魔星后卿	mo xing hou qing	880
+魔云手套	mo yun shou tao	626
+莫正羽	mo zheng yu	95
+木天痕	mu tian hen	135
+奈何珠	nai he zhu	577
+南北内战	nan bei nei zhan	172
+南方商业理事局	nan fang shang ye li shi ju	212
+南方思潮	nan fang si chao	224
+南京国防军	nan jing guo fang jun	188
+南京国防军军长	nan jing guo fang jun jun zhang	14
+南京圣天学院	nan jing sheng tian xue yuan	183
+南京圣云学院	nan jing sheng yun xue yuan	182
+南京特别执政区	nan jing te bie zhi zheng qu	230
+南京学院	nan jing xue yuan	180
+南京医院	nan jing yi yuan	223
+南美联盟	nan mei lian meng	192
+南之蜃楼	nan zhi shen lou	645
+能量学家	neng liang xue jia	286
+逆光	ni guang	746
+逆光翼	ni guang yi	452
+逆天子	ni tian zi	317
+凝雪珠	ning xue zhu	576
+女娲石	nv wa shi	894
+欧洲航天局	ou zhou hang tian ju	147
+欧洲合众国	ou zhou he zhong guo	193
+盘古斧	pan gu fu	896
+破苍	po cang	651
+破甲师	po jia shi	377
+破军	po jun	728
+破空符	po kong fu	591
+破空箭	po kong jian	490
+破魔之矢	po mo zhi shi	491
+破神枪	po shen qiang	695
+破阵师	po zhen shi	376
+破咒师	po zhou shi	378
+七海琉璃剑	qi hai liu li jian	819
+七海龙珠	qi hai long zhu	527
+七界令旗	qi jie ling qi	543
+七界之主	qi jie zhi zhu	362
+齐柯尘	qi ke chen	138
+麒麟角	qi lin jiao	474
+漆绿长枪	qi lv chang qiang	680
+七星龙渊	qi xing long yuan	902
+泣血咒魂	qi xue zhou hun	583
+七元素之扇	qi yuan su zhi shan	432
+七宗罪	qi zong zui	22
+浅川香织	qian chuan xiang zhi	51
+乾坤八卦两仪剑	qian kun ba gua liang yi jian	687
+乾坤荡日箭	qian kun dang ri jian	499
+乾坤道符	qian kun dao fu	595
+乾坤道术师	qian kun dao shu shi	381
+乾坤定天箭	qian kun ding tian jian	498
+乾坤琉璃带	qian kun liu li dai	430
+乾坤破魂箭	qian kun po hun jian	497
+乾坤玉璧	qian kun yu bi	580
+千叶丽子	qian ye li zi	49
+千羽箭	qian yu jian	480
+晴川林	qing chuan lin	109
+青锋	qing feng	672
+清风抚月旗	qing feng fu yue qi	542
+倾歌	qing ge	708
+青龙盔	qing long kui	641
+青木贵子	qing mu gui zi	43
+青木佐和子	qing mu zuo he zi	44
+穹落	qiong luo	605
+穷奇落日	qiong qi luo ri	794
+穷奇落日末日光	qiong qi luo ri mo ri guang	644
+秋津直白	qiu jin zhi bai	50
+秋山智和	qiu shan zhi he	42
+人界	ren jie	870
+仁义无双	ren yi wu shuang	817
+日本革新党	ri ben ge xin dang	208
+日本共和国	ri ben gong he guo	196
+日本九宫道	ri ben jiu gong dao	205
+日本旧派	ri ben jiu pai	209
+日本联邦党	ri ben lian bang dang	206
+日本新派	ri ben xin pai	210
+日本樱舞社	ri ben ying wu she	207
+三司教	san si jiao	293
+三维宇宙立体显现图	san wei yu zhou li ti xian xian tu	431
+三系魔导师	san xi mo dao shi	350
+丧魂	sang hun	720
+山川地理图	shan chuan di li tu	551
+上古卷轴	shang gu juan zhou	599
+上古天神	shang gu tian shen	416
+上海彼苍学院	shang hai bi cang xue yuan	181
+射魂	she hun	330
+神兵谱	shen bing pu	621
+神宫美和	shen gong mei he	53
+神官	shen guan	349
+神幻	shen huan	742
+神寂	shen ji	727
+神迹之国六次元空间	shen ji zhi guo liu ci yuan kong jian	859
+神剑士	shen jian shi	315
+神降令	shen jiang ling	556
+神界	shen jie	875
+神界王	shen jie wang	339
+神龙鼎	shen long ding	893
+审判	shen pan	322
+神射手	shen she shou	307
+神圣大天使	shen sheng da tian shi	283
+神圣大天使之翼	shen sheng da tian shi zhi yi	466
+神圣大天使之羽	shen sheng da tian shi zhi yu	762
+神圣大咏师	shen sheng da yong shi	244
+神圣祭师	shen sheng ji shi	397
+神识之眼	shen shi zhi yan	437
+神算星官	shen suan xing guan	415
+神炎皇	shen yan huang	272
+神炎之羽	shen yan zhi yu	756
+蜃影界	shen ying jie	835
+深渊谱歌师	shen yuan pu ge shi	248
+神之牧师	shen zhi mu shi	386
+神之眼	shen zhi yan	442
+圣歌与魔法二次元空间	sheng ge yu mo fa er ci yuan kong jian	863
+圣光徽	sheng guang hui	504
+圣光师	sheng guang shi	375
+圣光矢	sheng guang shi	485
+圣剑士	sheng jian shi	407
+圣箭士	sheng jian shi	308
+圣界	sheng jie	876
+圣金月夜枪	sheng jin yue ye qiang	751
+圣灵法师	sheng ling fa shi	313
+圣灵使	sheng ling shi	296
+圣灵十字斩	sheng ling shi zi zhan	665
+圣灵天剑士	sheng ling tian jian shi	405
+圣灵之箭	sheng ling zhi jian	484
+圣灵之晶	sheng ling zhi jing	528
+圣灵之森箭	sheng ling zhi sen jian	481
+圣龙	sheng long	264
+圣龙使	sheng long shi	351
+圣魔导师	sheng mo dao shi	358
+圣魔塔	sheng mo ta	509
+圣射	sheng she	360
+圣天使之翼	sheng tian shi zhi yi	457
+圣言导师	sheng yan dao shi	240
+十参谋长	shi can mou zhang	187
+弑魂	shi hun	712
+弑魂使	shi hun shi	285
+世界之树树苗	shi jie zhi shu shu miao	530
+时空大炮	shi kong da pao	759
+时空幻想	shi kong huan xiang	533
+时空界七次元空间	shi kong jie qi ci yuan kong jian	858
+时空禁令	shi kong jin ling	636
+时空破坏者	shi kong po huai zhe	311
+时空神剑	shi kong shen jian	800
+时空使者	shi kong shi zhe	361
+尸神剑	shi shen jian	812
+尸神翼	shi shen yi	459
+十圣人	shi sheng ren	184
+石田秀井	shi tian xiu jing	40
+逝影	shi ying	725
+尸族	shi zu	370
+守护者之光翼	shou hu zhe zhi guang yi	454
+霜寒幽魂	shuang han you hun	815
+水合仙衣	shui he xian yi	429
+水灵符	shui ling fu	593
+水神符	shui shen fu	590
+水神共工	shui shen gong gong	886
+水神矢	shui shen shi	482
+水涛之神	shui tao zhi shen	259
+水之矛	shui zhi mao	793
+撕裂时空	si lie shi kong	816
+撕裂时空之刃	si lie shi kong zhi ren	804
+死灵法师	si ling fa shi	392
+死灵祭师	si ling ji shi	329
+死灵骑士	si ling qi shi	389
+死灵天亡骑	si ling tian wang qi	327
+死神	si shen	343
+死神代理	si shen dai li	342
+死神镰刀	si shen lian dao	809
+司徒尘封	si tu chen feng	118
+司徒晨风	si tu chen feng	116
+司徒通微	si tu tong wei	119
+死亡审判者	si wang shen pan zhe	252
+死星大炮	si xing da pao	768
+松井长政	song jing chang zheng	59
+松井秋时	song jing qiu shi	58
+松山正智	song shan zheng zhi	46
+锁魂珠	suo hun zhu	575
+锁龙鼎	suo long ding	534
+太初	tai chu	791
+太阿	tai e	904
+太空战争理论学	tai kong zhan zheng li lun xue	7
+太平洋防线	tai ping yang fang xian	143
+太清之眼	tai qing zhi yan	444
+太虚龙壁	tai xu long bi	572
+天暗	tian an	36
+天裁	tian cai	352
+天道定律	tian dao ding lv	630
+天道使	tian dao shi	277
+天地护手	tian di hu shou	638
+天地唤灵剑	tian di huan ling jian	801
+天地麒麟枪	tian di qi lin qiang	828
+天帝圣裁	tian di sheng cai	634
+天地宣言	tian di xuan yan	616
+天地召唤禁术书	tian di zhao huan jin shu shu	617
+天缸	tian gang	717
+天河泉水	tian he quan shui	427
+天机录	tian ji lu	611
+天剑士	tian jian shi	408
+天界	tian jie	877
+天界树树苗	tian jie shu shu miao	529
+天空领主	tian kong ling zhu	256
+天狼破军枪	tian lang po jun qiang	783
+天灵符	tian ling fu	587
+天灵神剑	tian ling shen jian	784
+天龙护手	tian long hu shou	506
+天龙鳞	tian long lin	537
+天冥剑士	tian ming jian shi	403
+天冥剑术师	tian ming jian shu shi	344
+天魔暗剑	tian mo an jian	826
+天魔印	tian mo yin	510
+天乾	tian qian	62
+天晴之眼	tian qing zhi yan	445
+天神策	tian shen ce	610
+天神剑	tian shen jian	777
+天神令	tian shen ling	566
+天神翼	tian shen yi	469
+天神战甲	tian shen zhan jia	521
+天神仗	tian shen zhang	760
+天师道袍	tian shi dao pao	522
+天师法剑	tian shi fa jian	691
+天霜神剑	tian shuang shen jian	773
+天堂谱歌师	tian tang pu ge shi	247
+天堂圣骑士	tian tang sheng qi shi	387
+天堂战刀	tian tang zhan dao	682
+天希翼	tian xi yi	124
+天下令	tian xia ling	554
+天下王朝诏书	tian xia wang chao zhao shu	601
+天下召唤师	tian xia zhao huan shi	379
+天星测绘仪	tian xing ce hui yi	433
+天星河	tian xing he	111
+天轩	tian xuan	787
+天玄九霄琴	tian xuan jiu xiao qin	755
+天妖令	tian yao ling	563
+天妖旗	tian yao qi	526
+天音师	tian yin shi	373
+天羽	tian yu	740
+天域段魂	tian yu duan hun	428
+天域风之学院	tian yu feng zhi xue yuan	177
+天域旗	tian yu qi	525
+天域使	tian yu shi	270
+天域水之学院	tian yu shui zhi xue yuan	176
+天域特别执政区	tian yu te bie zhi zheng qu	228
+天羽翼	tian yu yi	453
+天域云之学院	tian yu yun zhi xue yuan	175
+天渊	tian yuan	705
+天元改革	tian yuan gai ge	225
+天渊界	tian yuan jie	839
+天月令	tian yue ling	561
+天云	tian yun	700
+天云丛牙剑	tian yun cong ya jian	788
+天云党	tian yun dang	222
+天云枫	tian yun feng	106
+天泽龙一	tian ze long yi	60
+天之魂	tian zhi hun	418
+天之子	tian zhi zi	318
+通灵镜	tong ling jing	476
+通灵射手	tong ling she shou	298
+通灵之眼	tong ling zhi yan	443
+通物语者	tong wu yu zhe	413
+退魔之剑	tui mo zhi jian	659
+万魂摄心球	wan hun she xin qiu	574
+万魂使	wan hun shi	353
+万龙镜	wan long jing	505
+万魔之刃	wan mo zhi ren	790
+忘尘珠	wang chen zhu	578
+亡灵法师	wang ling fa shi	336
+亡灵摄魂枪	wang ling she hun qiang	689
+亡灵使	wang ling shi	242
+问天	wen tian	662
+五彩幻天翼	wu cai huan tian yi	470
+无尘界	wu chen jie	853
+无尘令	wu chen ling	559
+无尘神剑	wu chen shen jian	780
+无尘天剑士	wu chen tian jian shi	393
+五都计划	wu dou ji hua	227
+武汉军政会	wu han jun zheng hui	220
+无痕甲	wu hen jia	515
+无间炼狱	wu jian lian yu	841
+舞灵扇	wu ling shan	681
+巫术师	wu shu shi	348
+无双圣灵剑	wu shuang sheng ling jian	766
+五行术士	wu xing shu shi	396
+五行术数之集大成者	wu xing shu shu zhi ji da cheng zhe	11
+武夷仙凡界	wu yi xian fan jie	852
+西伯利亚大开发计划	xi bo li ya da kai fa ji hua	189
+西部企业联盟	xi bu qi ye lian meng	211
+西俄罗斯联邦	xi e luo si lian bang	204
+系魂师	xi hun shi	290
+夕落	xi luo	701
+希翼党	xi yi dang	217
+西之碎影	xi zhi sui ying	647
+下村泽野	xia cun ze ye	61
+夏明雪皇	xia ming xue huang	24
+夏星一	xia xing yi	27
+夏阎幽	xia yan you	25
+夏芸绘	xia yun hui	85
+霞之灿	xia zhi can	420
+仙界	xian jie	874
+仙术士	xian shu shi	400
+仙天	xian tian	719
+仙天含光石	xian tian han guang shi	536
+仙天泉水	xian tian quan shui	426
+仙天师	xian tian shi	372
+闲云靴	xian yun xue	502
+仙之锋刃	xian zhi feng ren	690
+翔龙翼	xiang long yi	462
+相沢千秋	xiang ze qian qiu	55
+小狼	xiao lang	132
+小谋略学术	xiao mou lue xue shu	8
+萧岐蒙	xiao qi meng	88
+晓人瞳	xiao ren tong	435
+谢春雨	xie chun yu	125
+谢悠然	xie you ran	34
+邪月	xie yue	711
+心理战争学	xin li zhan zheng xue	2
+心灵破魂珠	xin ling po hun zhu	627
+心灵协约	xin ling xie yue	609
+心梦之歌	xin meng zhi ge	603
+新天界	xin tian jie	843
+星辰	xing chen	112
+星辰剑	xing chen jian	829
+星辰界	xing chen jie	865
+星辰令	xing chen ling	558
+星辰使	xing chen shi	303
+星河党	xing he dang	215
+星河法则	xing he fa ze	632
+星河炮	xing he pao	796
+星际执政官	xing ji zhi zheng guan	265
+星空	xing kong	131
+星神夸父	xing shen kua fu	885
+星术师	xing shu shi	306
+星云党	xing yun dang	216
+星之辉	xing zhi hui	805
+星坠	xing zhui	757
+修芊梓	xiu qian zi	33
+修真界	xiu zhen jie	851
+虚空界	xu kong jie	834
+虚空战犯	xu kong zhan fan	310
+虚空之界五型机关	xu kong zhi jie wu xing ji guan	866
+虚无	xu wu	319
+虚无使者	xu wu shi zhe	359
+虚之灵	xu zhi ling	251
+玄暗堕天使	xuan an duo tian shi	324
+玄冰仗	xuan bing zhang	673
+眩光翼	xuan guang yi	471
+玄金天灵剑	xuan jin tian ling jian	733
+宣琳之弩	xuan lin zhi nu	774
+玄灵甲	xuan ling jia	517
+玄冥魂乐师	xuan ming hun yue shi	345
+轩神	xuan shen	340
+轩神界	xuan shen jie	868
+轩神令	xuan shen ling	557
+轩神翼	xuan shen yi	458
+玄天封域使	xuan tian feng yu shi	267
+玄天禁域使	xuan tian jin yu shi	266
+玄天禁域图	xuan tian jin yu tu	547
+玄天九城	xuan tian jiu cheng	845
+玄天门道	xuan tian men dao	613
+玄天神剑	xuan tian shen jian	786
+玄武甲	xuan wu jia	643
+玄武要塞	xuan wu yao sai	169
+玄幽九城	xuan you jiu cheng	844
+轩辕夏禹剑	xuan yuan xia yu jian	906
+血河图	xue he tu	550
+血红	xue hong	722
+血精灵	xue jing ling	273
+雪涯	xue ya	108
+雪夜落樱枪	xue ye luo ying qiang	765
+血影残光	xue ying can guang	667
+血玉断魂戟	xue yu duan hun ji	698
+雪域风魂	xue yu feng hun	795
+血族	xue zu	371
+亚轨道轰炸机	ya gui dao hong zha ji	156
+严凌枫	yan ling feng	139
+妖皇令	yao huang ling	564
+妖魂师	yao hun shi	374
+妖界	yao jie	869
+妖灵骑士	yao ling qi shi	276
+药神策	yao shen ce	612
+妖神令	yao shen ling	562
+妖术师	yao shu shi	399
+夜不语	ye bu yu	29
+夜寒星	ye han xing	140
+夜舞魅	ye wu mei	123
+夜无雨	ye wu yu	96
+夜无月	ye wu yue	97
+夜浔雨	ye xun yu	128
+夜之谱歌师	ye zhi pu ge shi	249
+夜之奏乐师	ye zhi zou yue shi	257
+移动巨炮	yi dong ju pao	153
+移动要塞	yi dong yao sai	151
+异界异次元空间	yi jie yi ci yuan kong jian	855
+乙水	yi shui	671
+伊藤亮子	yi teng liang zi	52
+翼之魔术师	yi zhi mo shu shi	278
+引导箭	yin dao jian	488
+印度共和国	yin du gong he guo	195
+殷其正	yin qi zheng	126
+阴阳断魂戟	yin yang duan hun ji	676
+阴阳夺魄轮	yin yang duo po lun	735
+阴阳镜	yin yang jing	503
+阴阳师	yin yang shi	368
+阴阳咒术之集大成者	yin yang zhou shu zhi ji da cheng zhe	12
+樱花月	ying hua yue	32
+影剑	ying jian	726
+影剑士	ying jian shi	367
+映月泉水	ying yue quan shui	424
+樱芷月	ying zhi yue	31
+幽魂	you hun	710
+幽魂符	you hun fu	582
+幽魂鬼王	you hun gui wang	332
+幽魂鬼域	you hun gui yu	846
+幽魂剑士	you hun jian shi	404
+幽魂破日弓	you hun po ri gong	747
+幽魂矢	you hun shi	486
+幽空灵	you kong ling	70
+幽冥大祭师	you ming da ji shi	331
+幽冥鬼王	you ming gui wang	333
+幽冥旗	you ming qi	531
+幽冥泉水	you ming quan shui	425
+幽破	you po	500
+幽云剑	you yun jian	657
+幽泽氏	you ze shi	63
+鱼肠	yu chang	900
+御剑师	yu jian shi	402
+御雷符	yu lei fu	584
+御雷师	yu lei shi	388
+雨师屏翳	yu shi ping yi	883
+预言师	yu yan shi	289
+宇宙开拓史一次元空间	yu zhou kai tuo shi yi ci yuan kong jian	864
+宇宙开拓者	yu zhou kai tuo zhe	356
+宇宙终结史九次元空间	yu zhou zhong jie shi jiu ci yuan kong jian	856
+宇宙终结者	yu zhou zhong jie zhe	355
+怨灵君主	yuan ling jun zhu	390
+元素令旗	yuan su ling qi	544
+元素师	yuan su shi	369
+元素主	yuan su zhu	271
+月夜之瞳	yue ye zhi tong	441
+月夜之章	yue ye zhi zhang	608
+月之影	yue zhi ying	258
+云帆	yun fan	668
+云梓寒	yun zi han	105
+云梓涯	yun zi ya	142
+早川夕月	zao chuan xi yue	54
+斩风	zhan feng	714
+战国乱世四次元空间	zhan guo luan shi si ci yuan kong jian	861
+湛卢	zhan lu	905
+战神刑天	zhan shen xing tian	887
+占天师	zhan tian shi	316
+占星师	zhan xing shi	304
+战争机器人	zhan zheng ji qi ren	152
+张瑾云	zhang jin yun	28
+张竣	zhang jun	69
+张凌云	zhang ling yun	134
+召唤师	zhao huan shi	380
+招魂符	zhao hun fu	585
+朝霞	zhao xia	674
+镇魂歌	zhen hun ge	607
+真空导弹	zhen kong dao dan	149
+镇命歌	zhen ming ge	606
+镇山剑	zhen shan jian	649
+阵术师	zhen shu shi	385
+镇天九剑	zhen tian jiu jian	782
+真吾	zhen wu	103
+镇幽九剑	zhen you jiu jian	781
+政治协商会	zheng zhi xie shang hui	17
+止武休兵	zhi wu xiu bing	10
+秩序	zhi xu	323
+中华帝国海战母舰	zhong hua di guo hai zhan mu jian	167
+中华帝国天宫基地	zhong hua di guo tian gong ji di	165
+中华帝国五次元空间	zhong hua di guo wu ci yuan kong jian	860
+中华帝国星际舰队	zhong hua di guo xing ji jian dui	164
+中华帝国星际执政官	zhong hua di guo xing ji zhi zheng guan	166
+中华帝国终极战机	zhong hua di guo zhong ji zhan ji	168
+中华集团	zhong hua ji tuan	162
+中华军政党	zhong hua jun zheng dang	221
+中华联邦	zhong hua lian bang	197
+中华学生会会长	zhong hua xue sheng hui hui zhang	261
+终极科学院士	zhong ji ke xue yuan shi	357
+咒术师	zhou shu shi	288
+咒印师	zhou yin shi	347
+逐雷	zhu lei	684
+朱雀翼	zhu que yi	642
+诸神十二乐章	zhu shen shi er yue zhang	802
+诸神志	zhu shen zhi	625
+逐仙	zhu xian	652
+逐云箭	zhu yun jian	495
+灼日翼	zhuo ri yi	451
+紫晨曦	zi chen xi	130
+自然法则	zi ran fa ze	629
+自然界	zi ran jie	854
+紫薇天劫	zi wei tian jie	752
+紫竹玉笛	zi zhu yu di	730
+佐千秋	zuo qian qiu	86
+佐月秋枫	zuo yue qiu feng	41

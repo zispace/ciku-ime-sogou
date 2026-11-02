@@ -1,0 +1,294 @@
+# 词库名称: 新选组&amp;真选组相关词汇
+# 词库分类: 世界历史
+# 词库描述: 日本幕末时期新选组（及相关作品） &amp; 银魂真选组 相关词汇，正在更新中……
+# 词条样例: 精忠浪士组、壬生狼、倒幕派、佐幕派、攘夷浪士、见廻hui组
+# 解析词数: 287
+# 解析异常: 0
+
+阿岁	a sui	229
+八番队	ba fan dui	259
+白河藩	bai he fan	206
+板仓胜静	ban cang sheng jing	169
+宝藏院流枪术	bao zang yuan liu qiang shu	35
+北辰一刀流	bei chen yi dao liu	39
+弁天台场	bian tian tai chang	92
+薄樱鬼	bo ying gui	55
+参谋	can mou	253
+长洲藩	chang zhou fan	219
+诚字旗	cheng zi qi	115
+池田屋事变	chi tian wu shi bian	90
+池田屋事件	chi tian wu shi jian	91
+冲田	chong tian	211
+冲田三叶	chong tian san ye	4
+冲田宗次郎	chong tian zong ci lang	208
+冲田宗次郎藤原春政	chong tian zong ci lang teng yuan chun zheng	209
+冲田总司	chong tian zong si	213
+冲田总司藤原房良	chong tian zong si teng yuan fang liang	207
+冲田总悟	chong tian zong wu	19
+村麻纱	cun ma sha	20
+大阪力士杀害事件	da ban li shi sha hai shi jian	83
+大河剧	da he ju	57
+大和屋事件	da he wu shi jian	82
+大久保刚	da jiu bao gang	233
+大猩猩	da xing xing	30
+大野次郎右卫门	da ye ci lang you wei men	138
+大垣藩	da yuan fan	144
+大政奉还	da zheng feng huan	120
+蛋黄酱	dan huang jiang	24
+倒幕激进派	dao mu ji jin pai	274
+倒幕派	dao mu pai	278
+岛崎胜太	dao qi sheng tai	234
+岛田魁	dao tian kui	145
+岛原料亭之变	dao yuan liao ting zhi bian	81
+德川家茂	de chuan jia mao	119
+德川幕府	de chuan mu fu	124
+德川庆喜	de chuan qing xi	121
+队长	dui zhang	252
+多串君	duo chuan jun	23
+二番队	er fan dui	265
+二木二郎	er mu er lang	9
+肥前锻冶藤原吉广	fei qian duan ye teng yuan ji guang	50
+副长	fu chang	255
+副长辅助	fu chang fu zhu	250
+副长小姓	fu chang xiao xing	243
+副长助勤	fu chang zhu qin	251
+腹黑	fu hei	17
+伏见鸟羽之战	fu jian niao yu zhi zhan	84
+冈田助右卫门	gang tian zhu you wei men	194
+宫古湾海战	gong gu wan hai zhan	89
+谷昌武	gu chang wu	168
+古典军事	gu dian jun shi	177
+谷三十郎	gu san shi lang	172
+谷三治郎	gu san zhi lang	170
+谷万太郎	gu wan tai lang	167
+关口流柔术	guan kou liu rou shu	46
+函馆的左之助	han guan de zuo zhi zhu	151
+河合耆三郎	he he qi san lang	127
+虎铁	hu tie	49
+会津藩	hui jin fan	240
+会津战争	hui jin zhan zheng	72
+吉村贯一郎	ji cun guan yi lang	141
+激进派	ji jin pai	276
+激录新撰组	ji lu xin zhuan zu	63
+吉田松阴	ji tian song yin	226
+吉田屋	ji tian wu	192
+榎本武扬	jia ben wu yang	102
+加贺清光	jia he qing guang	53
+加农炮	jia nong pao	18
+甲阳镇抚队	jia yang zhen fu dui	80
+甲州流兵法	jia zhou liu bing fa	178
+甲州胜沼之战	jia zhou sheng zhao zhi zhan	74
+监察	jian cha	248
+见回组	jian hui zu	268
+见廻组	jian hui zu	269
+剑术指导	jian shu zhi dao	210
+江户	jiang hu	95
+介错	jie cuo	203
+津藩	jin fan	161
+近江草津	jin jiang cao jin	204
+禁门政变	jin men zheng bian	78
+禁门之变	jin men zhi bian	79
+近藤	jin teng	237
+近藤胜五郎	jin teng sheng wu lang	236
+近藤勇	jin teng yong	239
+近藤勇昌宜	jin teng yong chang yi	238
+近藤周平	jin teng zhou ping	232
+近藤周助	jin teng zhou zhu	235
+靖兵队	jing bing dui	193
+井上	jing shang	174
+井上松五郎	jing shang song wu lang	99
+井上泰助	jing shang tai zhu	173
+井上源二郎	jing shang yuan er lang	12
+井上源三郎	jing shang yuan san lang	175
+警视厅	jing shi ting	33
+京屋	jing wu	106
+鲸屋	jing wu	105
+精忠浪士组	jing zhong lang shi zu	283
+九番队	jiu fan dui	258
+九条河原	jiu tiao he yuan	96
+居合斩	ju he zhan	183
+菊一文字	ju yi wen zi	51
+菊一文字则宗	ju yi wen zi ze zong	52
+局长	ju zhang	256
+局长助勤	ju zhang zhu qin	249
+局中法度	ju zhong fa du	104
+勘定方	kan ding fang	242
+浪客剑心	lang ke jian xin	60
+浪士	lang shi	284
+林五郎左卫门	lin wu lang zuo wei men	148
+铃木大藏	ling mu da zang	136
+铃木三树三郎	ling mu san shu san lang	156
+铃木专右卫门	ling mu zhuan you wei men	132
+六番队	liu fan dui	261
+美乃滋	mei nai zi	21
+明保野亭事件	ming bao ye ting shi jian	77
+明石藩	ming shi fan	186
+墨染事件	mo ran shi jian	87
+幕府	mu fu	123
+幕府的走狗	mu fu de zou gou	2
+幕府军	mu fu jun	108
+母里藩	mu li fan	179
+幕末	mu mo	122
+幕末恋华新撰组	mu mo lian hua xin zhuan zu	62
+幕末志士传	mu mo zhi shi chuan	61
+南部精一	nan bu jing yi	147
+内山彦次郎	nei shan yan ci lang	205
+内藤隼人	nei teng sun ren	227
+鸟羽伏见之战	niao yu fu jian zhi zhan	85
+平间重助	ping jian zhong zhu	98
+平山五郎	ping shan wu lang	100
+七番队	qi fan dui	260
+七条油小路	qi tiao you xiao lu	128
+浅葱色羽织	qian cong se yu zhi	117
+千叶周作	qian ye zhou zuo	220
+切腹	qie fu	202
+芹泽鸭	qin ze ya	218
+青光眼	qing guang yan	22
+清河八郎	qing he ba lang	118
+丘三十郎	qiu san shi lang	11
+攘夷	rang yi	271
+攘夷浪士	rang yi lang shi	272
+攘夷志士	rang yi zhi shi	273
+热血光头男	re xue guang tou nan	7
+壬生	ren sheng	281
+壬生狼	ren sheng lang	282
+壬生浪士始末记	ren sheng lang shi shi mo ji	70
+壬生浪士组	ren sheng lang shi zu	285
+萨摩藩	sa mo fan	176
+萨摩同盟	sa mo tong meng	109
+三番队	san fan dui	264
+三木和泉	san mu he quan	154
+三木三郎	san mu san lang	155
+三浦常三郎	san pu chang san lang	159
+三条大桥制札事件	san tiao da qiao zhi zha shi jian	76
+三叶	san ye	3
+杀手猩猩十三号	sha shou xing xing shi san hao	29
+山口一	shan kou yi	188
+山口裕助	shan kou yu zhu	189
+山南	shan nan	221
+山南敬助	shan nan jing zhu	223
+山南敬助藤原知信	shan nan jing zhu teng yuan zhi xin	222
+山崎烝	shan qi zheng	149
+山形羽织	shan xing yu zhi	116
+杉原忠司	shan yuan zhong si	14
+上野战争	shang ye zhan zheng	71
+神道无念流	shen dao wu nian liu	47
+神明流	shen ming liu	45
+神阴流	shen yin liu	44
+盛冈藩	sheng gang fan	140
+市村辰之助	shi cun chen zhi zhu	125
+市村铁之助	shi cun tie zhi zhu	126
+十番队	shi fan dui	257
+十四	shi si	27
+试卫馆	shi wei guan	280
+试卫馆食客	shi wei guan shi ke	279
+水户藩	shui hu fan	217
+水户学	shui hu xue	129
+税金小偷	shui jin xiao tou	1
+水野弥太郎	shui ye mi tai lang	160
+四番队	si fan dui	263
+司马辽太郎	si ma liao tai lang	113
+松本良顺	song ben liang shun	201
+松本颜良	song ben yan liang	146
+松平栗子	song ping li zi	31
+松平片栗虎	song ping pian li hu	32
+松平容保	song ping rong bao	241
+松前藩	song qian fan	195
+松山藩	song shan fan	171
+松原忠司	song yuan zhong si	182
+榻榻米	ta ta mi	200
+藤堂	teng tang	165
+藤堂凹助	teng tang ao zhu	10
+藤堂高猷	teng tang gao you	162
+藤堂平助	teng tang ping zhu	166
+藤田五郎	teng tian wu lang	184
+天然理心流	tian ran li xin liu	40
+田中伊知	tian zhong yi zhi	214
+同志连名记	tong zhi lian ming ji	56
+土方	tu fang	228
+土方十四郎	tu fang shi si lang	28
+土方岁三	tu fang sui san	231
+土方岁三义丰	tu fang sui san yi feng	230
+土佐藩	tu zuo fan	139
+土佐藩士	tu zuo fan shi	94
+维新派	wei xin pai	277
+尾形俊太郎	wei xing jun tai lang	143
+戊辰战争	wu chen zhan zheng	86
+五番队	wu fan dui	262
+武田观柳斋	wu tian guan liu zhai	180
+武田观念斋	wu tian guan nian zhai	13
+无外流	wu wai liu	38
+西本愿寺	xi ben yuan si	107
+虾夷共和国	xia yi gong he guo	103
+箱馆战争	xiang guan zhan zheng	88
+相马主计	xiang ma zhu ji	224
+香取流棒术	xiang qu liu bang shu	42
+小岛鹿之助	xiao dao lu zhi zhu	114
+小姓	xiao xing	244
+小野藩	xiao ye fan	181
+筱原泰之进	xiao yuan tai zhi jin	142
+新八	xin ba	197
+新德寺	xin de si	216
+新见锦	xin jian jin	215
+心形刀流	xin xing dao liu	41
+新选组	xin xuan zu	287
+新选组颠末记	xin xuan zu dian mo ji	69
+新选组始末记	xin xuan zu shi mo ji	67
+新选组物语	xin xuan zu wu yu	54
+新选组血风录	xin xuan zu xue feng lu	64
+新政府军	xin zheng fu jun	111
+新撰组	xin zhuan zu	286
+新撰组颠末记	xin zhuan zu dian mo ji	68
+新撰组队士墓所	xin zhuan zu dui shi mu suo	150
+新撰组始末记	xin zhuan zu shi mo ji	66
+新撰组血风录	xin zhuan zu xue feng lu	65
+新撰组异闻录	xin zhuan zu yi wen lu	59
+野口健司	ye kou jian si	97
+一刀流	yi dao liu	37
+伊东	yi dong	130
+伊东大藏	yi dong da zang	135
+伊东道场	yi dong dao chang	131
+伊东甲子太郎	yi dong jia zi tai lang	137
+伊东摂津	yi dong she jin	134
+伊东鸭太郎	yi dong ya tai lang	5
+一番队	yi fan dui	266
+一君	yi jun	187
+一马当先先生	yi ma dang xian xian sheng	164
+伊势津藩	yi shi jin fan	163
+伊庭八郎	yi ting ba lang	225
+银魂	yin hun	58
+永仓	yong cang	198
+永仓勘次	yong cang kan ci	196
+永仓新八	yong cang xin ba	199
+永仓新七	yong cang xin qi	16
+油小路	you xiao lu	158
+油小路事件	you xiao lu shi jian	75
+右之	you zhi	6
+宇都宫城之战	yu du gong cheng zhi zhan	73
+御家人	yu jia ren	185
+御陵卫士	yu ling wei shi	267
+宇田兵卫	yu tian bing wei	133
+原田长次	yuan tian chang ci	152
+原田右之助	yuan tian you zhi zhu	8
+原田左之助	yuan tian zuo zhi zhu	153
+宅方十四郎	zhai fang shi si lang	25
+宅十四	zhai shi si	26
+斋藤	zhai teng	190
+斋藤一	zhai teng yi	191
+斋藤终	zhai teng zhong	15
+战船	zhan chuan	48
+彰义队	zhang yi dui	110
+真选组	zhen xuan zu	34
+直心流	zhi xin liu	43
+祉圆山绪	zhi yuan shan xu	101
+志筑藩	zhi zhu fan	157
+中冈慎太郎	zhong gang shen tai lang	93
+种田流枪术	zhong tian liu qiang shu	36
+诸士取调	zhu shi qu tiao	247
+诸士取扱役	zhu shi qu xi yi	245
+诸士调役	zhu shi tiao yi	246
+子母泽宽	zi mu ze kuan	112
+总长	zong chang	254
+总司	zong si	212
+尊王攘夷	zun wang rang yi	270
+佐幕派	zuo mu pai	275

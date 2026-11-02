@@ -1,0 +1,74 @@
+# 词库名称: 希腊地名
+# 词库分类: 历史
+# 词库描述: 常用的希腊地名，如有建议请加QQ：420862227
+# 词条样例: 提洛、科林斯、拉里萨、萨索斯、科孚
+# 解析词数: 67
+# 解析异常: 0
+
+阿尔戈斯	a er ge si	56
+阿瑞斯岛	a rui si dao	25
+阿索斯	a suo si	53
+阿提卡	a ti ka	65
+埃吉那	ai ji na	2
+爱琴海	ai qin hai	48
+奥哈里亚	ao ha li ya	24
+奥林波斯	ao lin bo si	46
+奥林匹亚	ao lin pi ya	62
+伯罗奔尼撒	bo luo ben ni sa	50
+德尔斐	de er fei	63
+得洛斯岛	de luo si dao	23
+法罗斯	fa luo si	22
+腓尼基	fei ni ji	49
+高加索	gao jia suo	21
+哈德良拱门	ha de liang gong men	11
+赫利孔山	he li kong shan	26
+赫利斯邦	he li si bang	12
+基克拉泽斯	ji ke la ze si	16
+卡吕冬	ka lv dong	29
+卡斯塔尼亚	ka si ta ni ya	43
+卡塔得利尔	ka ta de li er	28
+科孚	ke fu	51
+克里特	ke li te	44
+科林斯	ke lin si	58
+克瑞萨	ke rui sa	45
+科斯	ke si	59
+拉里萨	la li sa	57
+拉米亚	la mi ya	18
+莱斯沃斯	lai si wo si	13
+罗得岛	luo de dao	41
+吕底亚	lv di ya	42
+马尔马拉海	ma er ma la hai	27
+马其顿	ma qi dun	40
+迈锡尼	mai xi ni	61
+米蒂利尼	mi di li ni	14
+米克诺斯岛	mi ke nuo si dao	7
+米利都	mi li dou	1
+尼罗河	ni luo he	3
+皮洛斯	pi luo si	32
+萨拉米斯	sa la mi si	38
+萨索斯	sa suo si	52
+塞浦路斯	sai pu lu si	39
+塞萨洛尼基	sai sa luo ni ji	67
+色雷斯	se lei si	33
+色萨利	se sa li	19
+圣山阿索斯	sheng shan e suo si	4
+圣特里尼岛	sheng te li ni dao	8
+斯巴达	si ba da	64
+苏尼翁海岬	su ni weng hai jia	30
+忒拜	te bai	47
+特里波利斯	te li bo li si	17
+特洛亚	te luo ya	37
+特洛伊	te luo yi	54
+提林斯	ti lin si	34
+提洛	ti luo	60
+温泉关	wen quan guan	5
+希俄斯	xi e si	15
+希拉岛	xi la dao	6
+雅典	ya dian	66
+亚细亚	ya xi ya	36
+伊奥尼亚	yi ao ni ya	35
+伊庇鲁斯	yi bi lu si	20
+伊利昂	yi li ang	55
+依里索斯河	yi li suo si he	10
+伊瑞克提翁神殿	yi rui ke ti weng shen dian	9
+伊塔卡岛	yi ta ka dao	31

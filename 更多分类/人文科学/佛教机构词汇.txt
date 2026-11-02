@@ -1,0 +1,76 @@
+# 词库名称: 佛教机构词汇
+# 词库分类: 宗教
+# 词库描述: 包括古代佛教之相关机构、现代佛教之相关机构 含大学、佛学院、民间团体
+# 词条样例: 悲田坊、普通院、义邑、僧祇户、德格印经院
+# 解析词数: 69
+# 解析异常: 0
+
+爱知学院大学	ai zhi xue yuan da xue	11
+巴利圣典协会	ba li sheng dian xie hui	41
+白莲社	bai lian she	66
+悲田坊	bei tian fang	61
+传法院	chuan fa yuan	58
+大谷大学	da gu da xue	47
+大谷探险队	da gu tan xian dui	46
+大日本佛教会	da ri ben fo jiao hui	45
+大正大学	da zheng da xue	48
+德格印经院	de ge yin jing yuan	55
+东国大学	dong guo da xue	22
+东洋大学	dong yang da xue	23
+法身基金会	fa shen ji jin hui	19
+法住学会	fa zhu xue hui	20
+佛教传道协会	fo jiao chuan dao xie hui	25
+佛教大学	fo jiao da xue	26
+佛教星期日学校	fo jiao xing qi ri xue xiao	24
+佛教学	fo jiao xue	28
+佛学院	fo xue yuan	27
+噶玛师利那烂陀佛学院	ga ma shi li na lan tuo fo xue yuan	4
+噶厦	ga xia	54
+高野山大学	gao ye shan da xue	14
+关怀生命协会	guan huai sheng ming xie hui	2
+国际佛教研究协会	guo ji fo jiao yan jiu xie hui	13
+浩浩洞	hao hao dong	16
+花园大学	hua yuan da xue	18
+慧炬	hui ju	8
+金陵刻经处	jin ling ke jing chu	17
+驹泽大学	ju ze da xue	6
+立正大学	li zheng da xue	33
+灵鹫山般若文教基金会	ling jiu shan bo re wen jiao ji jin hui	1
+令知会	ling zhi hui	34
+龙谷大学	long gu da xue	3
+摩诃菩提协会	mo he pu ti xie hui	7
+普通院	pu tong yuan	60
+青苗会	qing miao hui	63
+日本印度学佛教学会	ri ben yin du xue fo jiao xue hui	39
+叡山学院	rui shan xue yuan	5
+三康文化研究所	san kang wen hua yan jiu suo	50
+三时学会	san shi xue hui	51
+僧祇户	seng chi hu	56
+上海佛学书局	shang hai fo xue shu ju	49
+神智协会	shen zhi xie hui	15
+十八檀林	shi ba tan lin	69
+世界佛教青年会	shi jie fo jiao qing nian hui	38
+世界佛教徒友谊会	shi jie fo jiao tu you yi hui	35
+世界宗教研究所	shi jie zong jiao yan jiu suo	37
+世界宗教研究院	shi jie zong jiao yan jiu yuan	36
+施药院	shi yao yuan	62
+寺子屋	si zi wu	65
+檀林	tan lin	53
+天地会	tian di hui	68
+同朋大学	tong peng da xue	30
+武昌佛学院	wu chang fo xue yuan	21
+无尽藏	wu jin cang	59
+西方佛教僧团之友	xi fang fo jiao seng tuan zhi you	29
+新佛教徒同志会	xin fo jiao tu tong zhi hui	10
+译经院	yi jing yuan	52
+义邑	yi yi	57
+印度佛教慈恩会	yin du fo jiao ci en hui	31
+印度佛教协会	yin du fo jiao xie hui	32
+芸亭	yun ting	64
+正仓院	zheng cang yuan	67
+支那内学院	zhi na nei xue yuan	40
+智严学院	zhi yan xue yuan	12
+中国佛教会	zhong guo fo jiao hui	43
+中国佛教协会	zhong guo fo jiao xie hui	42
+中外日报	zhong wai ri bao	44
+种智院大学	zhong zhi yuan da xue	9

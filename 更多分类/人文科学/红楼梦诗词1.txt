@@ -1,0 +1,66 @@
+# 词库名称: 红楼梦诗词1
+# 词库分类: 文学
+# 词库描述: 红楼梦中的诗词，对联……
+# 词条样例: 云空未必空、展眼吊斜晖、千里东风一梦遥、清明涕送江边望、生于末世运偏消
+# 解析词数: 59
+# 解析异常: 0
+
+彩云易散	cai yun yi san	14
+才自精明志自高	cai zi jing ming zhi zi gao	51
+到头谁似一盆兰	dao tou shui si yi pen lan	22
+得志便猖狂	de zhi bian chang kuang	38
+都知爱慕此生才	dou zhi ai mu ci sheng cai	30
+独卧青灯古佛旁	du wo qing deng gu fo pang	32
+多情公子空牵念	duo qing gong zi kong qian nian	9
+二十年来辩是非	er shi nian lai bian shi fei	55
+凡鸟偏从末世来	fan niao pian cong mo shi lai	31
+风流灵巧招人怨	feng liu ling qiao zhao ren yuan	11
+富贵又何为	fu gui you he wei	47
+根并荷花一茎香	gen bing he hua yi jing xiang	4
+虎兔相逢大梦归	hu tu xiang feng da meng gui	52
+霁月难逢	ji yue nan feng	15
+家亡莫论亲	jia wang mo lun qin	26
+金闺花柳质	jin gui hua liu zhi	37
+金簪雪里埋	jin zan xue li mai	56
+堪怜咏絮才	kan lian yong xu cai	58
+堪破三春景不长	kan po san chun jing bu chang	35
+堪羡优伶有福	kan xian you ling you fu	6
+可怜金玉质	ke lian jin yu zhi	41
+可怜绣户侯门女	ke lian xiu hu hou men nv	33
+可叹公子无缘	ke tan gong zi wu yuan	5
+可叹停机德	ke tan ting ji de	59
+空云似桂如兰	kong yun si gui ru lan	7
+榴花开处照宫闱	liu hua kai chu zhao gong wei	54
+漫言不肖皆荣出	man yan bu xiao jie rong chu	17
+偶因济刘氏	ou yin ji liu shi	25
+平生遭际实堪伤	ping sheng zao ji shi kan shang	3
+千里东风一梦遥	qian li dong feng yi meng yao	48
+襁褓之间父母违	qiang bao zhi jian fu mu wei	46
+巧得遇恩人	qiao de yu en ren	24
+情既相逢必主淫	qing ji xiang feng bi zhu yin	18
+清明涕送江边望	qing ming ti song jiang bian wang	49
+情天情海幻情深	qing tian qing hai huan qing shen	19
+如冰水好空相妒	ru bing shui hao kong xiang du	21
+三春争及初春景	san chun zheng ji chu chun jing	53
+身为下贱	shen wei xia jian	12
+生于末世运偏消	sheng yu mo shi yun pian xiao	50
+势败休云贵	shi bai xiu yun gui	27
+寿夭多因毁谤生	shou yao duo yin hui bang sheng	10
+桃李春风结子完	tao li chun feng jie zi wan	23
+枉与他人作笑谈	wang yu ta ren zuo xiao tan	20
+枉自温柔和顺	wang zi wen rou he shun	8
+湘江水逝楚云飞	xiang jiang shui shi chu yun fei	44
+笑向金陵事更哀	xiao xiang jin ling shi geng ai	28
+心比天高	xin bi tian gao	13
+一从二令三人木	yi cong er ling san ren mu	29
+一载赴黄粱	yi zai fu huang liang	36
+玉带林中挂	yu dai lin zhong gua	57
+欲洁何曾洁	yu jie he ceng jie	43
+云空未必空	yun kong wei bi kong	42
+造衅开端实在宁	zao xin kai duan shi zai ning	16
+展眼吊斜晖	zhan yan diao xie hui	45
+致使香魂返故乡	zhi shi xiang hun fan gu xiang	1
+终陷淖泥中	zhong xian nao ni zhong	40
+自从两地生孤木	zi cong liang di sheng gu mu	2
+子系中山狼	zi xi zhong shan lang	39
+缁衣顿改昔年装	zi yi dun gai xi nian zhuang	34

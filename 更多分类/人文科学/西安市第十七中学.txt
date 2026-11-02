@@ -1,0 +1,140 @@
+# 词库名称: 西安市第十七中学
+# 词库分类: 其它
+# 词库描述: 学生名单
+# 词条样例: 屈文静、黎佳、刘家杰、高茁菡、燕紫玉、张航
+# 解析词数: 133
+# 解析异常: 0
+
+鲍亦瑜	bao yi yu	65
+蔡晨阳	cai chen yang	132
+蔡紫萱	cai zi xuan	66
+常静宣	chang jing xuan	86
+陈本辉	chen ben hui	90
+陈楚	chen chu	57
+陈茗豪	chen ming hao	44
+陈子恒	chen zi heng	71
+崔夏彤	cui xia tong	95
+崔雅馨	cui ya xin	39
+董若涵	dong ruo han	70
+杜兆泽宇	du zhao ze yu	25
+段梦圆	duan meng yuan	41
+段思瑶	duan si yao	54
+封涵玉	feng han yu	22
+冯忆轩	feng yi xuan	13
+冯艺泽	feng yi ze	84
+冯园	feng yuan	8
+高健豪	gao jian hao	110
+高茁菡	gao zhuo han	122
+高子昂	gao zi ang	87
+郭浩阳	guo hao yang	52
+郝泽铭	hao ze ming	9
+侯文杰	hou wen jie	40
+胡灏晨	hu hao chen	133
+康宇轩	kang yu xuan	48
+雷智宇	lei zhi yu	37
+雷滋涵	lei zi han	61
+李逢解	li feng jie	20
+李浩泽	li hao ze	80
+黎佳	li jia	125
+李梦凡	li meng fan	114
+李梦惜	li meng xi	93
+李念	li nian	117
+李若惜	li ruo xi	127
+李思涵	li si han	82
+李星舟	li xing zhou	47
+李怡菲	li yi fei	123
+李溢毓	li yi yu	78
+李雨晴	li yu qing	56
+梁翊涵	liang yi han	94
+廖天佑	liao tian you	31
+刘博	liu bo	109
+刘皓轩	liu hao xuan	96
+刘洪江	liu hong jiang	16
+刘家杰	liu jia jie	124
+刘凯瑞	liu kai rui	28
+刘珂心	liu ke xin	100
+刘美晨	liu mei chen	30
+刘芮嘉	liu rui jia	58
+刘若轩	liu ruo xuan	69
+刘欣瑶	liu xin yao	34
+刘杨欣颖	liu yang xin ying	89
+刘泽阳	liu ze yang	104
+刘喆芮	liu zhe rui	68
+卢彩娟	lu cai juan	102
+罗佳康	luo jia kang	85
+吕嘉其	lv jia qi	24
+马浩通	ma hao tong	73
+毛福泉	mao fu quan	42
+毛鑫禄	mao xin lu	76
+穆昶丞	mu chang cheng	101
+乔森	qiao sen	113
+秦万航	qin wan hang	14
+秦一梵	qin yi fan	3
+屈文静	qu wen jing	128
+全鱼博	quan yu bo	120
+任佳敏	ren jia min	29
+沈健	shen jian	130
+史浩宇	shi hao yu	106
+石钦元	shi qin yuan	19
+宋佳斌	song jia bin	63
+隋明燃	sui ming ran	7
+孙天翔	sun tian xiang	79
+滕建华	teng jian hua	50
+万梓轩	wan zi xuan	116
+王楚阳	wang chu yang	38
+王浩宇	wang hao yu	83
+王继锐	wang ji rui	91
+王嘉琦	wang jia qi	62
+汪君浩	wang jun hao	111
+王可欣	wang ke xin	108
+王渃浵	wang luo tong	67
+王思涵	wang si han	60
+王添美	wang tian mei	49
+王文雅	wang wen ya	21
+汪雪瑶	wang xue yao	51
+王宇波	wang yu bo	23
+王紫萱	wang zi xuan	2
+魏子怡	wei zi yi	129
+翁铠杰	weng kai jie	126
+吴宇涵	wu yu han	55
+吴羽涵	wu yu han	45
+夏瑞涵	xia rui han	43
+辛文萱	xin wen xuan	15
+辛智洁	xin zhi jie	17
+薛涵泽	xue han ze	81
+燕紫玉	yan zi yu	119
+杨家浩	yang jia hao	72
+杨沛琪	yang pei qi	105
+尹晓轩	yin xiao xuan	10
+鱼海洋	yu hai yang	46
+余泽宇	yu ze yu	97
+余志梵	yu zhi fan	88
+袁瑞希	yuan rui xi	36
+袁思博	yuan si bo	6
+袁语轩	yuan yu xuan	64
+詹晴	zhan qing	103
+张歌洋	zhang ge yang	18
+张航	zhang hang	118
+张靖旭	zhang jing xu	11
+张利恒	zhang li heng	5
+张梦馨	zhang meng xin	27
+张瑞涵	zhang rui han	107
+张韶涵	zhang shao han	26
+张思晨	zhang si chen	1
+张欣慧	zhang xin hui	131
+张馨怡	zhang xin yi	35
+张宇欣	zhang yu xin	33
+张雨泽	zhang yu ze	4
+张远龙	zhang yuan long	12
+赵鸿博	zhao hong bo	98
+赵欣缘	zhao xin yuan	92
+赵杨欣	zhao yang xin	74
+赵绎荆	zhao yi jing	53
+赵宇泽	zhao yu ze	75
+赵紫熙	zhao zi xi	121
+赵子轩	zhao zi xuan	99
+郑健柏	zheng jian bai	115
+郑凯威	zheng kai wei	59
+周焕杰	zhou huan jie	32
+周易涵	zhou yi han	112
+朱新岳	zhu xin yue	77

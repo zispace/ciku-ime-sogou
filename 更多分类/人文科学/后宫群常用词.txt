@@ -1,0 +1,57 @@
+# 词库名称: 后宫群常用词
+# 词库分类: 历史
+# 词库描述: 创建此词库，只为自己利用方便
+# 词条样例: 贵妃、贵妃娘娘、德妃娘娘、夫人、昭仪
+# 解析词数: 50
+# 解析异常: 0
+
+采女	cai nv	4
+才人	cai ren	10
+常在	chang zai	8
+德妃	de fei	40
+德妃娘娘	de fei niang niang	39
+德仪	de yi	17
+芳仪	fang yi	19
+芬仪	fen yi	18
+夫人	fu ren	38
+更衣	geng yi	3
+贵妃	gui fei	48
+贵妃娘娘	gui fei niang niang	47
+贵嫔	gui pin	23
+贵人	gui ren	11
+皇后	huang hou	50
+皇后娘娘	huang hou niang niang	49
+惠妃	hui fei	44
+惠妃娘娘	hui fei niang niang	43
+婕妤	jie yu	22
+良娣	liang di	12
+良媛	liang yuan	13
+美人	mei ren	9
+勤妃	qin fei	37
+勤妃娘娘	qin fei niang niang	36
+容华	rong hua	21
+淑妃	shu fei	42
+淑妃娘娘	shu fei niang niang	41
+淑容	shu rong	27
+淑仪	shu yi	29
+淑媛	shu yuan	28
+顺仪	shun yi	16
+婉仪	wan yi	20
+舞涓	wu juan	6
+贤妃	xian fei	46
+贤妃娘娘	xian fei niang niang	45
+小仪	xiao yi	15
+小媛	xiao yuan	14
+小主	xiao zhu	1
+秀女	xiu nv	2
+修容	xiu rong	24
+修仪	xiu yi	26
+修媛	xiu yuan	25
+选侍	xuan shi	7
+御女	yu nv	5
+昭容	zhao rong	33
+昭容娘娘	zhao rong niang niang	32
+昭仪	zhao yi	35
+昭仪娘娘	zhao yi niang niang	34
+昭媛	zhao yuan	31
+昭媛娘娘	zhao yuan niang niang	30

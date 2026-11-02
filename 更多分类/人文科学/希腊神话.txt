@@ -1,0 +1,103 @@
+# 词库名称: 希腊神话
+# 词库分类: 文学
+# 词库描述: 希腊神话中的神名，还包括一些神的子女。不包括地名。 如有问题加QQ：420862227
+# 词条样例: 卡俄斯、乌拉诺斯、彭透斯、伊阿佩托斯
+# 解析词数: 96
+# 解析异常: 0
+
+阿波罗	a bo luo	38
+阿尔喀斯	a er ka si	60
+阿尔克墨涅	a er ke mo nie	68
+阿尔忒尼斯	a er te ni si	34
+阿佛洛狄忒	a fo luo di te	36
+阿喀琉斯	a ka liu si	45
+阿科洛厄斯	a ke luo e si	25
+阿克西厄斯	a ke xi e si	24
+阿洛来亚	a luo lai ya	3
+阿瑞斯	a rui si	37
+阿特洛波斯	a te luo bo si	7
+艾莉斯	ai li si	30
+埃特耳	ai te er	86
+埃特拉	ai te la	54
+波吕丢刻斯	bo lv diu ke si	63
+波塞冬	bo se dong	40
+达那厄	da na e	70
+狄俄尼索斯	di e ni suo si	35
+狄克	di ke	12
+厄俄斯	e e si	31
+俄刻阿诺斯	e ke a nuo si	84
+厄利尼厄斯	e li ni e si	1
+厄里斯	e li si	89
+厄洛斯	e luo si	29
+厄帕福斯	e pa fu si	58
+厄瑞涅	e rui nie	11
+法厄同	fa e tong	47
+福柏	fu bai	73
+复仇三女神	fu chou san nv shen	2
+该亚	gai ya	95
+格劳克斯	ge lao ke si	23
+哈迪斯	ha di si	42
+海伦	hai lun	62
+赫尔墨斯	he er mo si	32
+赫淮斯托斯	he huai si tuo si	33
+赫卡忒	he ka te	16
+赫拉	he la	43
+赫拉克勒斯	he la ke le si	67
+赫墨拉	he mo la	85
+卡俄斯	ka e si	96
+卡利斯托	ka li si tuo	61
+卡吕普索	ka lv pu suo	27
+卡斯托尔	ka si tuo er	64
+凯雷斯	kai lei si	88
+科俄斯	ke e si	83
+刻法洛斯	ke fa luo si	48
+克罗诺斯	ke luo nuo si	78
+克洛托	ke luo tuo	9
+克律萨索斯	ke lv sa suo si	51
+克吕滕涅斯特拉	ke lv teng nie si te la	65
+克瑞乌斯	ke rui wu si	82
+拉迪曼提斯	la di man ti si	55
+拉克西斯	la ke xi si	8
+勒达	le da	66
+琉科忒亚	liu ke te ya	21
+美惠三女神	mei hui san nv shen	6
+弥诺斯	mi nuo si	56
+命运三女神	ming yun san nv shen	10
+墨杜萨	mo du sa	52
+摩涅莫绪涅	mo nie mo xu nie	74
+莫伊莱	mo yi lai	87
+耐得斯	nai de si	28
+奈米西斯	nai mi xi si	90
+涅锐伊得斯	nie rui yi de si	20
+欧佛洛绪涅	ou fo luo xu nie	5
+欧罗巴	ou luo ba	57
+欧诺尼亚	ou nuo ni ya	13
+帕尔塞福涅	pa er sai fu nie	41
+佩伽索斯	pei ga suo si	50
+佩琉斯	pei liu si	46
+彭透斯	peng tou si	93
+珀耳修斯	po er xiu si	69
+普罗米修斯	pu luo mi xiu si	80
+瑞亚	rui ya	76
+塞勒涅	sai le nie	19
+塞墨勒	sai mo le	71
+时序三女神	shi xu san nv shen	14
+塔利亚	ta li ya	4
+塔那托斯	ta na tuo si	18
+坦那托斯	tan na tuo si	92
+特俄佛涅	te e fo nie	49
+特里同	te li tong	22
+特弥斯	te mi si	75
+特提斯	te ti si	72
+忒修斯	te xiu si	53
+提亚	ti ya	77
+乌拉诺斯	wu la nuo si	94
+西摩伊斯	xi mo yi si	26
+希普托斯	xi pu tuo si	91
+许佩里翁	xu pei li weng	81
+许普诺斯	xu pu nuo si	17
+绪任克斯	xu ren ke si	15
+雅典娜	ya dian na	39
+伊阿佩托斯	yi a pei tuo si	79
+伊俄	yi e	59
+宙斯	zhou si	44

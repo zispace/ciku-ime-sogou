@@ -1,0 +1,75 @@
+# 词库名称: 教育部公布171个汉语新词
+# 词库分类: 语言
+# 词库描述: 教育部公布171个汉语新词
+# 词条样例: 二时歇业令、半糖夫妻、吊瓶族、二奶专家、科研包工头
+# 解析词数: 68
+# 解析异常: 0
+
+八荣八耻	ba rong ba chi	65
+白奴	bai nu	64
+半糖夫妻	ban tang fu qi	63
+奔奔族	ben ben zu	62
+笔替	bi ti	61
+草根网民	cao gen wang min	60
+车奴	che nu	59
+城市依赖症	cheng shi yi lai zheng	58
+村证房	cun zheng fang	57
+吊瓶族	diao ping zu	56
+丁宠家庭	ding chong jia ting	55
+冻容	dong rong	54
+独二代	du er dai	53
+断背	duan bei	52
+二奶专家	er nai zhuan jia	51
+二时歇业令	er shi xie ye ling	68
+房奴	fang nu	50
+飞鱼族	fei yu zu	49
+福利腐败	fu li fu bai	48
+高薪跳蚤	gao xin tiao zao	47
+公司驻虫	gong si zhu chong	46
+国际高考移民	guo ji gao kao yi min	45
+国六条	guo liu tiao	44
+国十条	guo shi tiao	43
+寒促	han cu	42
+换客	huan ke	41
+灰色技能	hui se ji neng	40
+会议大使	hui yi da shi	39
+奖骚扰	jiang sao rao	38
+脚环鸡	jiao huan ji	37
+考霸	kao ba	35
+科研包工头	ke yan bao gong tou	34
+啃椅族	ken yi zu	33
+赖校族	lai xiao zu	32
+李娅空翻	li ya kong fan	31
+两会博客	liang hui bo ke	30
+垄奴	long nu	29
+裸考	luo kao	28
+美丽垃圾	mei li la ji	27
+蜜月保姆	mi yue bao mu	26
+暖巢管家	nuan chao guan jia	25
+诺亚规则	nuo ya gui ze	24
+跑酷	pao ku	23
+拼客	pin ke	22
+七时代	qi shi dai	67
+擒人节	qin ren jie	21
+求学房	qiu xue fang	20
+群租	qun zu	19
+让票区	rang piao qu	18
+润滑经济	run hua jing ji	17
+三失	san shi	16
+三限房	san xian fang	15
+剩女	sheng nv	14
+世宗	shi zong	13
+熟年	shu nian	12
+她经济	ta jing ji	36
+图书漂移	tu shu piao yi	11
+托业	tuo ye	10
+微笑圈	wei xiao quan	9
+文化低保	wen hua di bao	8
+型社会	xing she hui	66
+熊猫烧香	xiong mao shao xiang	7
+学术超男	xue shu chao nan	6
+压洲	ya zhou	5
+医闹	yi nao	4
+砸票	za piao	3
+择校税	ze xiao shui	2
+职粉	zhi fen	1

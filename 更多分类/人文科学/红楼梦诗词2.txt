@@ -1,0 +1,100 @@
+# 词库名称: 红楼梦诗词2
+# 词库分类: 文学
+# 词库描述: 红楼梦中的诗词对联……
+# 词条样例: 可系身前身后事、满纸荒唐言、都云作者痴、世人都晓神仙好、荒冢一堆草没了、及到多时眼闭了
+# 解析词数: 93
+# 解析异常: 0
+
+白玉为堂金作马	bai yu wei tang jin zuo ma	18
+保不定日后做强梁	bao bu ding ri hou zuo qiang liang	56
+宝鼎茶闲烟尚绿	bao ding cha xian yan shang lv	2
+病如西子胜三分	bing ru xi zi sheng san fen	20
+曾为歌舞场	ceng wei ge wu chang	69
+痴心父母古来多	chi xin fu mu gu lai duo	74
+春梦随云散	chun meng sui yun san	10
+当年笏满床	dang nian hu man chuang	71
+到头来都是为他人做衣裳	dao tou lai dou shi wei ta ren zuo yi shang	46
+东海缺少白玉床	dong hai que shao bai yu chuang	14
+都云作者痴	dou yun zuo zhe chi	87
+阿房宫	e pang gong	17
+反认他乡是故乡	fan ren ta xiang shi gu xiang	48
+芳气袭人是酒香	fang qi xi ren shi jiu xiang	5
+飞花逐水流	fei hua zhu shui liu	9
+粉正香	fen zheng xiang	65
+丰年好大雪	feng nian hao da xue	12
+富贵不知乐业	fu gui bu zhi le ye	37
+腹内原是草莽	fu nei yuan shi cao mang	42
+各自须寻各自门	ge zi xu xun ge zi men	3
+古今不肖无双	gu jin bu xiao wu shuang	32
+古今将相在何方	gu jin jiang xiang zai he fang	83
+何必觅闲愁	he bi mi xian chou	7
+荒冢一堆草没了	huang zhong yi dui cao mei le	82
+及到多时眼闭了	ji dao duo shi yan bi le	79
+寄言纨袴与膏粱	ji yan wan ku yu gao liang	31
+寄言纵儿女	ji yan zong er nv	8
+贾不假	jia bu jia	19
+娇喘微微	jiao chuan wei wei	24
+娇袭一身之病	jiao xi yi shen zhi bing	26
+金满箱	jin man xiang	61
+今嫌紫蟒长	jin xian zi mang chang	50
+今宵红绡帐底卧鸳鸯	jin xiao hong xiao zhang di wo yuan yang	62
+君生日日说恩情	jun sheng ri ri shuo en qing	77
+君死又随人去了	jun si you sui ren qu le	76
+可怜辜负好韶光	ke lian gu fu hao shao guang	35
+可系身前身后事	ke xi shen qian shen hou shi	91
+泪光点点	lei guang dian dian	25
+两弯似蹙非蹙罥烟眉	liang wan si cu fei cu juan yan mei	29
+潦倒不通世务	liao dao bu tong shi wu	41
+龙王来请金陵王	long wang lai qing jin ling wang	13
+陋室空堂	lou shi kong tang	72
+乱烘烘你方唱罢我登场	luan hong hong ni fang chang ba wo deng chang	49
+绿纱今又糊在蓬窗上	lv sha jin you hu zai peng chuang shang	67
+满纸荒唐言	man zhi huang tang yan	89
+莫效此儿形状	mo xiao ci er xing zhuang	30
+那管世人诽谤	na guan shi ren fei bang	38
+哪知自己归来丧训有方	na zhi zi ji gui lai sang xun you fang	57
+嫩寒锁梦因春冷	nen han suo meng yin chun leng	6
+贫穷难耐凄凉	pin qiong nan nai qi liang	36
+倩谁记去做传奇	qian shui ji qu zuo chuan qi	90
+如何两鬓又成霜	ru he liang bin you cheng shuang	64
+三百里	san bai li	16
+三春去后诸方尽	san chun qu hou zhu fang jin	4
+甚荒唐	shen huang tang	47
+世人都晓神仙好	shi ren dou xiao shen xian hao	85
+衰草枯杨	shuai cao ku yang	70
+谁承望流落在烟花巷	shui cheng wang liu luo zai yan hua xiang	54
+谁解其中味	shui jie qi zhong wei	86
+说什么脂正浓	shuo shen me zhi zheng nong	66
+态生两靥之愁	tai sheng liang ye zhi chou	27
+天下无能第一	tian xia wu neng di yi	33
+枉入红尘若许年	wang ru hong chen ruo xu nian	92
+唯有功名忘不了	wei you gong ming wang bu liao	84
+无才可去补苍天	wu cai ke qu bu cang tian	93
+无故寻愁觅恨	wu gu xun chou mi hen	45
+闲静时如姣花照水	xian jing shi ru jiao hua zhao shui	23
+孝顺儿孙谁见了	xiao shun er sun shui jian le	73
+心较比干多一窍	xin jiao bi gan duo yi qiao	21
+行动处似若柳扶风	xing dong chu si ruo liu fu feng	22
+行为偏僻性乖张	xing wei pian pi xing guai zhang	39
+一把辛酸泪	yi ba xin suan lei	88
+一双似喜非喜含露目	yi shuang si xi fei xi han lu mu	28
+银满箱	yin man xiang	60
+因嫌纱帽小	yin xian sha mao xiao	53
+幽窗棋罢指犹凉	you chuang qi ba zhi you liang	1
+有时似傻如狂	you shi si sha ru kuang	44
+于国于家无望	yu guo yu jia wu wang	34
+愚顽怕读文章	yu wan pa du wen zhang	40
+择膏粱	ze gao liang	55
+珍珠如土金如铁	zhen zhu ru tu jin ru tie	11
+正叹他人命不长	zheng tan ta ren ming bu chang	58
+致使锁枷扛	zhi shi suo jia kang	52
+只有儿孙忘不了	zhi you er sun wang bu liao	75
+只有娇妻忘不了	zhi you jiao qi wang bu liao	78
+只有金银忘不了	zhi you jin yin wang bu liao	81
+终朝只恨聚无多	zhong chao zhi hen ju wu duo	80
+住不下金陵一个史	zhu bu xia jin ling yi ge shi	15
+蛛丝儿结满雕梁	zhu si er jie man diao liang	68
+转眼乞丐人皆谤	zhuan yan qi gai ren jie bang	59
+纵然生得好皮囊	zong ran sheng de hao pi nang	43
+昨怜破袄寒	zuo lian po ao han	51
+昨日黄土陇头送白骨	zuo ri huang tu long tou song bai gu	63

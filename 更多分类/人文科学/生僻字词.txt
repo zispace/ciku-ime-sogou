@@ -1,0 +1,118 @@
+# 词库名称: 生僻字词
+# 词库分类: 语言学
+# 词库描述: 收录一些汉语当中的生僻词语。
+# 词条样例: 曲尽画意、憤懑、寥落暗淡、矫袅盘旋、随意赋形
+# 解析词数: 111
+# 解析异常: 0
+
+跋前踬后	ba qian zhi hou	56
+白马过隙	bai ma guo xi	89
+迸溅	beng jian	74
+褊狭	bian xia	108
+不忍卒睹	bu ren zu du	102
+不一而足	bu yi er zu	95
+沧溟	cang ming	67
+苍穹	cang qiong	13
+恻怆	ce chuang	71
+繟然	chan ran	62
+尘寰	chen huan	84
+嗔睨	chen ni	64
+踌躇	chou chu	40
+传神	chuan shen	24
+啜泣	chuo qi	77
+次第	ci di	99
+璀璨	cui can	31
+措词	cuo ci	5
+忉忉	dao dao	69
+动辄	dong zhe	83
+遁逃无影	dun tao wu ying	97
+乏善可陈	fa shan ke chen	87
+粉白黛黑	fen bai dai hei	38
+憤懑	fen men	111
+风光旖旎	feng guang yi ni	47
+风雪在途	feng xue zai tu	96
+傅粉施朱	fu fen shi zhu	36
+馥郁	fu yu	63
+干涸	gan he	29
+拱璧	gong bi	4
+菡萏	han dan	15
+和煦	he xu	18
+觳觫	hu su	45
+觳觫伏罪	hu su fu zui	49
+讳莫如深	hui mo ru shen	103
+灰土抹靥	hui tu mo ye	81
+饥馑	ji jin	110
+霁色	ji se	58
+蹇步	jian bu	66
+骄骢	jiao cong	61
+蛟龙失水	jiao long shi shui	80
+矫袅盘旋	jiao niao pan xuan	107
+津梁	jin liang	7
+鸠形鹄面	jiu xing hu mian	34
+拘泥	ju ni	2
+捐弃	juan qi	3
+矍铄	jue shuo	25
+窠臼	ke jiu	41
+倥偬	kong zong	39
+跬步	kui bu	27
+来鸿	lai hong	26
+老饕	lao tao	11
+潋滟	lian yan	70
+涟漪	lian yi	32
+良莠	liang you	43
+寥廓	liao kuo	106
+寥落暗淡	liao luo an dan	101
+料峭	liao qiao	85
+闾阎	lv yan	68
+耄耋	mao die	14
+魅魍魉	mei wang liang	55
+靡颜腻理	mi yan ni li	37
+绵亘蜿蜒	mian gen wan yan	22
+描金点彩	miao jin dian cai	105
+妙龄	miao ling	6
+倪视	ni shi	92
+凝眸	ning mou	10
+盘虬卧龙	pan qiu wo long	75
+蓬头历齿	peng tou li chi	35
+凄怆	qi chuang	12
+奇葩	qi pa	16
+萋萋	qi qi	59
+翘楚	qiao chu	20
+惬意	qie yi	30
+擎天撼地	qing tian han di	76
+轻烃缝隙	qing ting feng xi	54
+曲尽画意	qu jin hua yi	100
+逡巡	qun xun	42
+冉冉不绝	ran ran bu jue	94
+扰攘	rao rang	91
+傻灵	sha ling	82
+神韵	shen yun	8
+瘦骨嶙峋	shou gu lin xun	78
+摅散	shu san	65
+随意赋形	sui yi fu xing	93
+贪如饕餮	tan ru tao tie	51
+饕餮	tao tie	46
+饕餮之徒	tao tie zhi tu	52
+梼杌饕餮	tao wu tao tie	50
+湍急	tuan ji	23
+婉约	wan yue	17
+逶迤	wei yi	21
+吴侬软语	wu nong ruan yu	88
+熹微	xi wei	19
+熙熙攘攘	xi xi rang rang	73
+消泯	xiao min	109
+销声匿迹	xiao sheng ni ji	98
+谐谑	xie xue	60
+心醉目迷	xin zui mu mi	104
+须臾	xu yu	72
+悬馨	xuan xin	1
+沿革	yan ge	9
+药店飞龙	yao dian fei long	33
+旖旎	yi ni	44
+旖旎风光	yi ni feng guang	48
+阴霾	yin mai	57
+云霞	yun xia	53
+造诣	zao yi	28
+征逐	zheng zhu	79
+栉风沐雨	zhi feng mu yu	86
+捉襟见肘	zhuo jin jian zhou	90

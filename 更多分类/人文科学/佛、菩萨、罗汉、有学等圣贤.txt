@@ -1,0 +1,106 @@
+# 词库名称: 佛、菩萨、罗汉、有学等圣贤
+# 词库分类: 宗教
+# 词库描述: 包括佛、菩萨、罗汉、有学等圣贤
+# 词条样例: 一字金轮、七星如意轮、十佛、三十五佛、上行菩萨
+# 解析词数: 99
+# 解析异常: 0
+
+阿罗汉	a luo han	29
+阿那含	a na han	30
+八大菩萨	ba da pu sa	94
+八字文殊菩萨	ba zi wen shu pu sa	93
+白伞盖佛顶	bai san gai fo ding	49
+白衣观音	bai yi guan yin	50
+半托迦	ban tuo jia	58
+宝生佛	bao sheng fo	2
+本初佛	ben chu fo	51
+宾头卢	bin tou lu	12
+不空成就如来	bu kong cheng jiu ru lai	77
+不空罥索观音	bu kong juan suo guan yin	76
+常不轻菩萨	chang bu qing pu sa	19
+炽盛光佛顶	chi sheng guang fo ding	7
+祇夜多	chi ye duo	23
+大权修理菩萨	da quan xiu li pu sa	79
+大日如来	da ri ru lai	83
+大势至菩萨	da shi zhi pu sa	81
+大随求菩萨	da sui qiu pu sa	80
+大通智胜佛	da tong zhi sheng fo	82
+底沙佛	di sha fo	36
+地藏菩萨	di zang pu sa	48
+东方八佛	dong fang ba fo	33
+多宝佛	duo bao fo	47
+多罗菩萨	duo luo pu sa	46
+阿弥陀佛	e mi tuo fo	28
+佛	fo	42
+佛眼佛母	fo yan fo mu	41
+观世音菩萨	guan shi yin pu sa	1
+迦叶佛	jia ye fo	22
+金刚萨埵	jin gang sa duo	32
+金刚手菩萨	jin gang shou pu sa	31
+拘留孙佛	ju liu sun fo	35
+拘那含牟尼佛	ju na han mou ni fo	34
+君徒钵叹	jun tu bo tan	40
+六字文殊菩萨	liu zi wen shu pu sa	67
+绿度母	lv du mu	13
+忙莽鸡菩萨	mang mang ji pu sa	44
+弥勒菩萨	mi le pu sa	6
+妙见菩萨	miao jian pu sa	39
+内四供养	nei si gong yang	68
+毗卢遮那	pi lu zhe na	24
+毗婆尸佛	pi po shi fo	25
+毗舍浮佛	pi she fu fo	26
+菩萨	pu sa	16
+普贤菩萨	pu xian pu sa	18
+七佛	qi fo	97
+七佛药师	qi fo yao shi	96
+七星如意轮	qi xing ru yi lun	95
+奇央缄来	qi yang jian lai	37
+千手观音	qian shou guan yin	84
+燃灯佛	ran deng fo	8
+日光菩萨	ri guang pu sa	63
+日月灯明佛	ri yue deng ming fo	62
+如意轮观音	ru yi lun guan yin	45
+萨陀波伦菩萨	sa tuo bo lun pu sa	5
+三迦叶	san jia ye	88
+三十五佛	san shi wu fo	86
+三尊佛	san zun fo	87
+上行菩萨	shang xing pu sa	85
+十八罗汉	shi ba luo han	91
+十佛	shi fo	92
+十六罗汉	shi liu luo han	90
+尸弃佛	shi qi fo	78
+十一面观音	shi yi mian guan yin	89
+世自在王佛	shi zi zai wang fo	59
+水月观音	shui yue guan yin	60
+四大声闻	si da sheng wen	55
+四佛	si fo	57
+四菩萨	si pu sa	56
+四亲近菩萨	si qin jin pu sa	52
+四摄菩萨	si she pu sa	54
+四十二贤圣	si shi er xian sheng	53
+昙无竭菩萨	tan wu jie pu sa	9
+天鼓雷音佛	tian gu lei yin fo	66
+退法阿罗汉	tui fa a luo han	20
+威音王佛	wei yin wang fo	27
+文殊师利	wen shu shi li	64
+五百罗汉	wu bai luo han	73
+五大力菩萨	wu da li pu sa	71
+五大虚空藏菩萨	wu da xu kong cang pu sa	69
+五佛	wu fo	75
+无尽意菩萨	wu jin yi pu sa	17
+五十三佛	wu shi san fo	74
+五智如来	wu zhi ru lai	72
+五字文殊菩萨	wu zi wen shu pu sa	70
+贤护菩萨	xian hu pu sa	10
+贤劫千佛	xian jie qian fo	11
+香积佛	xiang ji fo	21
+虚空藏菩萨	xu kong cang pu sa	15
+延命地藏	yan ming di zang	38
+药师如来	yao shi ru lai	3
+药王菩萨	yao wang pu sa	4
+一字金轮	yi zi jin lun	98
+一字文殊	yi zi wen shu	99
+引路菩萨	yin lu pu sa	65
+月光菩萨	yue guang pu sa	61
+住定菩萨	zhu ding pu sa	43
+准提菩萨	zhun ti pu sa	14

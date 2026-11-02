@@ -1,0 +1,76 @@
+# 词库名称: 教会历史-基督教
+# 词库分类: 宗教
+# 词库描述: 从初期教会发展至今，基督教教会历史中所出现的术语，宗派，理念，人名，书名等名词。
+# 词条样例: 蒙召、巴西流、普化差传、化质说、改教家
+# 解析词数: 69
+# 解析异常: 0
+
+阿奎那	a kui na	46
+艾达恩	ai da en	2
+安伯若修	an bo ruo xiu	56
+盎格鲁人	ang ge lu ren	10
+奥格司丁	ao ge si ding	13
+巴科米斯	ba ke mi si	58
+巴西流	ba xi liu	57
+本笃修道会	ben du xiu dao hui	42
+波尼法修	bo ni fa xiu	1
+伯撒	bo sa	29
+布灵格	bu ling ge	27
+斥责异端	chi ze yi duan	17
+慈运理	ci yun li	26
+大贵格利	da gui ge li	14
+道明会	dao ming hui	30
+抵挡异端	di dang yi duan	16
+方济会	fang ji hui	31
+方提尔	fang ti er	8
+改教家	gai jiao jia	53
+哥特文	ge te wen	9
+贵格利七世	gui ge li qi shi	21
+化质说	hua zhi shuo	62
+会众制	hui zhong zhi	34
+基督教要义	ji du jiao yao yi	49
+基督一性说	ji du yi xing shuo	65
+基督一志说	ji du yi zhi shuo	64
+迦克敦信经	jia ke dun xin jing	15
+教皇英诺森三世	jiao huang ying nuo sen san shi	20
+经院哲学	jing yuan zhe xue	51
+开除教籍	kai chu jiao ji	52
+柯伦巴	ke lun ba	5
+柯伦班拿	ke lun ban na	4
+克吕尼革新运动	ke lv ni ge xin yun dong	43
+克吕尼修道院	ke lv ni xiu dao yuan	44
+利欧九世	li ou jiu shi	22
+路德宗	lu de zong	39
+马尔堡信条	ma er bao xin tiao	48
+门诺会	men nuo hui	33
+蒙召	meng zhao	54
+皮平	pi ping	7
+普化差传	pu hua cha chuan	59
+撒沃那柔拉	sa wo na rou la	23
+三誓愿	san shi yuan	55
+沙漠旷野	sha mo kuang ye	60
+圣餐化质说	sheng can hua zhi shuo	61
+圣多明尼克	sheng duo ming ni ke	18
+圣公宗	sheng gong zong	37
+托钵修道	tuo bo xiu dao	40
+维京海盗	wei jing hai dao	11
+威克理夫	wei ke li fu	25
+威利伯罗	wei li bo luo	3
+唯名论	wei ming lun	45
+乌尔班二世	wu er ban er shi	19
+乌非拉	wu fei la	6
+熙笃修道会	xi du xiu dao hui	41
+西敏信条	xi min xin tiao	47
+修道主义	xiu dao zhu yi	69
+修道主义之父	xiu dao zhu yi zhi fu	68
+亚流异端	ya liu yi duan	67
+亚流主义	ya liu zhu yi	66
+亚威浓	ya wei nong	28
+异端裁判所	yi duan cai pan suo	63
+优西比乌	you xi bi wu	12
+约翰胡司	yue han hu si	24
+长老制	zhang lao zhi	35
+长老宗	zhang lao zong	38
+重洗派	zhong xi pai	32
+主教制	zhu jiao zhi	36
+宗教盛典	zong jiao sheng dian	50

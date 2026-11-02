@@ -1,0 +1,108 @@
+# 词库名称: 穆斯林常用语字词库
+# 词库分类: 宗教
+# 词库描述: 知感安拉，今天我来创建穆斯林常用语字词库，希望大家都来下载和补充，谢谢！
+# 词条样例: 回赛俩目、圣人、穆圣、因善安拉、开端章
+# 解析词数: 101
+# 解析异常: 0
+
+阿布杜拉	a bu du la	60
+阿里	a li	64
+阿舒拉	a shu la	35
+艾布拜克尔	ai bu bai ke er	67
+安拉	an la	101
+安拉至大	an la zhi da	3
+安拉至知	an la zhi zhi	2
+奥斯曼	ao si man	65
+保安族	bao an zu	23
+朝觐	chao jin	75
+大能主	da neng zhu	11
+东乡族	dong xiang zu	24
+尔德	er de	86
+尔德节	er de jie	85
+尔萨	er sa	57
+法提哈	fa ti ha	90
+法土买	fa tu mai	87
+奉普慈特慈的安拉之名	feng pu ci te ci de an la zhi ming	7
+奉普慈特慈的安拉之尊名	feng pu ci te ci de an la zhi zun ming	6
+奉普慈特慈的真主之名	feng pu ci te ci de zhen zhu zhi ming	5
+奉普慈特慈的真主之尊名	feng pu ci te ci de zhen zhu zhi zun ming	4
+封斋	feng zhai	84
+古尔邦	gu er bang	81
+古兰	gu lan	44
+皈依	gui yi	17
+哈录乃	ha lu nai	59
+哈萨克族	ha sa ke zu	21
+哈桑	ha sang	52
+海必布	hai bi bu	29
+海蒂撤	hai di che	28
+亥亭	hai ting	32
+黄牛章	huang niu zhang	88
+回赐	hui ci	16
+回赛俩目	hui sai liang mu	98
+回族	hui zu	25
+禁寺	jin si	73
+开端章	kai duan zhang	89
+开斋	kai zhai	83
+开斋节	kai zhai jie	80
+柯尔克孜族	ke er ke zi zu	19
+莱给布	lai gei bu	53
+莱买丹	lai mai dan	38
+礼拜	li bai	69
+礼拜殿	li bai dian	68
+麦地那	mai di na	74
+麦加	mai jia	76
+乜提	mie ti	31
+穆罕默德	mu han mo de	97
+穆萨	mu sa	58
+穆圣	mu sheng	95
+穆斯林	mu si lin	49
+穆斯林在线	mu si lin zai xian	46
+欧麦勒	ou mai le	66
+普慈	pu ci	10
+普慈特慈	pu ci te ci	8
+祈求安拉回赐	qi qiu an la hui ci	15
+祈求真主回赐	qi qiu zhen zhu hui ci	13
+清真寺	qing zhen si	70
+肉孜节	rou zi jie	79
+如果安拉意欲	ru guo an la yi yu	92
+撒拉族	sa la zu	18
+萨利赫	sa li he	61
+赛百布	sai bai bu	30
+赛俩目	sai liang mu	99
+沙特	sha te	77
+沙特阿拉伯	sha te a la bo	78
+圣人	sheng ren	96
+圣寺	sheng si	72
+圣训	sheng xun	43
+苏莱曼	su lai man	62
+索哈百	suo ha bai	63
+塔吉克族	ta ji ke zu	20
+台斯米	tai si mi	91
+陶菲戈	tao fei ge	12
+特慈	te ci	9
+亡人	wang ren	34
+维吾尔族	wei wu er zu	22
+无常	wu chang	33
+先知	xian zhi	94
+雅古柏	ya gu bai	54
+耶海雅	ye hai ya	51
+伊历	yi li	45
+伊斯哈格	yi si ha ge	55
+伊斯兰	yi si lan	48
+伊斯兰教	yi si lan jiao	47
+伊斯玛依莱	yi si ma yi lai	56
+意欲	yi yu	41
+因善安拉	yin shan an la	93
+尤努斯	you nu si	50
+育人圣道	yu ren sheng dao	42
+愿安拉回赐你	yuan an la hui ci ni	1
+远寺	yuan si	71
+宰牲节	zai sheng jie	82
+斋戒	zhai jie	39
+斋月	zhai yue	40
+真主	zhen zhu	100
+真主回赐	zhen zhu hui ci	14
+知感	zhi gan	27
+知感安拉	zhi gan an la	26
+主麻	zhu ma	37
+主麻日	zhu ma ri	36

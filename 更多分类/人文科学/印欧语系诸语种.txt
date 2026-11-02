@@ -1,0 +1,81 @@
+# 词库名称: 印欧语系诸语种
+# 词库分类: 语言
+# 词库描述: 分大语种小语种各若干
+# 词条样例: 印欧语系诸语种、德语、佛兰芒语、阿非利堪斯语、挪威语
+# 解析词数: 74
+# 解析异常: 0
+
+阿尔巴尼亚语	a er ba ni ya yu	50
+阿非利堪斯语	a fei li kan si yu	67
+阿萨姆语	a sa mu yu	19
+爱尔兰语	ai er lan yu	54
+奥里亚语	ao li ya yu	20
+奥塞梯语	ao sai ti yu	30
+白俄罗斯语	bai e luo si yu	47
+保加利亚语	bao jia li ya yu	43
+比哈尔语	bi ha er yu	22
+比利语	bi li yu	3
+俾路支语	bi lu zhi yu	32
+冰岛语	bing dao yu	63
+波兰语	bo lan yu	46
+波斯语	bo si yu	35
+布列塔尼语	bu lie ta ni yu	55
+大语种	da yu zhong	73
+丹麦语	dan mai yu	65
+德语	de yu	71
+俄语	e yu	49
+法罗斯语	fa luo si yu	11
+法语	fa yu	60
+梵语	fan yu	29
+佛兰芒语	fo lan mang yu	68
+弗里西亚语	fu li xi ya yu	13
+盖尔语	gai er yu	53
+古吉拉特语	gu ji la te yu	23
+荷兰语	he lan yu	69
+吉普赛语	ji pu sai yu	2
+加泰隆语	jia tai long yu	10
+捷克语	jie ke yu	45
+克什米尔语	ke shi mi er yu	18
+库尔德语	ku er de yu	33
+拉丁语	la ding yu	62
+拉贾斯坦语	la gu si tan yu	21
+拉托罗曼语	la tuo luo man yu	8
+拉托维亚语	la tuo wei ya yu	38
+莱蒂语	lai di yu	37
+立陶宛语	li tao wan yu	39
+卢萨语	lu sa yu	4
+卢森堡语	lu sen bao yu	12
+罗马尼亚语	luo ma ni ya yu	57
+马尔代夫语	ma er dai fu yu	1
+马拉蒂语	ma la di yu	24
+马其顿语	ma qi dun yu	40
+孟加拉语	meng jia la yu	26
+摩尔达维亚语	mo er da wei ya yu	6
+尼泊尔语	ni bo er yu	17
+挪威语	nuo wei yu	64
+旁遮普语	pang zhe pu yu	25
+普罗旺斯语	pu luo wang si yu	9
+普什图语	pu shi tu yu	34
+葡萄牙语	pu tao ya yu	58
+瑞典语	rui dian yu	66
+撒丁语	sa ding yu	7
+塞尔维亚克罗地亚语	sai er wei ya ke luo di ya yu	42
+僧伽罗语	seng ga luo yu	15
+斯洛伐克语	si luo fa ke yu	44
+斯洛文尼亚语	si luo wen ni ya yu	41
+苏格兰语	su ge lan yu	52
+索布语	suo bu yu	5
+塔吉克语	ta ji ke yu	31
+威尔士语	wei er shi yu	56
+乌尔都语	wu er du yu	27
+乌克兰语	wu ke lan yu	48
+西班牙语	xi ban ya yu	59
+希腊语	xi la yu	51
+小语种	xiao yu zhong	14
+信德语	xin de yu	16
+亚美尼亚语	ya mei ni ya yu	36
+意大利语	yi da li yu	61
+依地语	yi di yu	70
+印地语	yin di yu	28
+印欧语系诸语种	yin ou yu xi zhu yu zhong	74
+英语	ying yu	72

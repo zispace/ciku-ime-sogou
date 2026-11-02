@@ -1,0 +1,132 @@
+# 词库名称: 初中历史与社会+思想品德（主浙江）
+# 词库分类: 中国近现代史
+# 词库描述: 初中历史与社会+思想品德（主浙江）
+# 词条样例: 北京条约、马关条约、辛丑条约、第一次国共合作、革命统一战线、抗日战争时期
+# 解析词数: 125
+# 解析异常: 0
+
+八国联军侵华战争	ba guo lian jun qin hua zhan zheng	115
+八路军新四军	ba lu jun xin si jun	27
+北伐战争时期	bei fa zhan zheng shi qi	111
+北京条约	bei jing tiao yue	121
+闭关锁国	bi guan suo guo	34
+陈独秀李大钊等进步青年	chen du xiu li da zhao deng jin bu qing nian	89
+创新驱动发展战略	chuang xin qu dong fa zhan zhan lue	1
+从可持续发展角度	cong ke chi xu fa zhan jiao du	7
+打倒军阀	da dao jun fa	76
+打倒列强除军阀	da dao lie qiang chu jun fa	110
+道路可持续发展道路	dao lu ke chi xu fa zhan dao lu	8
+邓小平	deng xiao ping	67
+邓小平理论	deng xiao ping li lun	65
+第二次国共合作	di er ci guo gong he zuo	108
+第二次鸦片战争	di er ci ya pian zhan zheng	122
+第二次鸦片战争之后器物层面	di er ci ya pian zhan zheng zhi hou qi wu ceng mian	96
+第一次国共合作	di yi ci guo gong he zuo	112
+第一次鸦片战争	di yi ci ya pian zhan zheng	125
+地主阶级洋务派李鸿章	di zhu jie ji yang wu pai li hong zhang	95
+东汉光武中兴	dong han guang wu zhong xing	46
+对外开放	dui wai kai fang	45
+发展观科学发展观	fa zhan guan ke xue fa zhan guan	9
+发展战略可持续发展战略	fa zhan zhan lue ke chi xu fa zhan zhan lue	11
+翻帝国主义压迫	fan di guo zhu yi ya po	77
+革命统一战线	ge ming tong yi zhan xian	109
+工农革命军	gong nong ge ming jun	31
+工农红军	gong nong hong jun	29
+工作中心转移的会议	gong zuo zhong xin zhuan yi de hui yi	22
+固定答题模式	gu ding da ti mo shi	59
+国共合作宣言发表	guo gong he zuo xuan yan fa biao	103
+合则两利分则两伤	he ze liang li fen ze liang shang	101
+后期马克思主义	hou qi ma ke si zhu yi	87
+甲午中日战争	jia wu zhong ri zhan zheng	119
+坚持改革开放加强国际合作	jian chi gai ge kai fang jia qiang guo ji he zuo	57
+坚持中国共产党的正确领导	jian chi zhong guo gong chan dang de zheng que ling dao	58
+建军节	jian jun jie	32
+减少污染保护环境	jian shao wu ran bao hu huan jing	4
+解放军	jie fang jun	25
+解放战争	jie fang zhan zheng	26
+解放战争时期	jie fang zhan zheng shi qi	104
+结合当时的历史背景来评价	jie he dang shi de li shi bei jing lai ping jia	62
+节约资源提到资源利用率	jie yue zi yuan ti dao zi yuan li yong lv	5
+井冈山会师	jing gang shan hui shi	30
+经济轻徭薄赋	jing ji qing yao bo fu	54
+旧民主主义革命	jiu min zhu zhu yi ge ming	84
+救亡图存富国强兵探索史	jiu wang tu cun fu guo qiang bing tan suo shi	100
+开明的民族政策一视同仁	kai ming de min zu zheng ce yi shi tong ren	51
+开始于隋朝完善于唐朝	kai shi yu sui chao wan shan yu tang chao	52
+抗美援朝	kang mei yuan chao	24
+抗日	kang ri	106
+抗日民族统一战线	kang ri min zu tong yi zhan xian	102
+抗日战争	kang ri zhan zheng	28
+抗日战争胜利	kang ri zhan zheng sheng li	105
+抗日战争时期	kang ri zhan zheng shi qi	107
+科教兴国战略	ke jiao xing guo zhan lue	10
+林则徐睁眼看世界第一人	lin ze xu zheng yan kan shi jie di yi ren	99
+马关条约	ma guan tiao yue	118
+马克思主义	ma ke si zhu yi	78
+毛泽东	mao ze dong	70
+毛泽东思想	mao ze dong si xiang	68
+民主共和	min zhu gong he	91
+明代	ming dai	40
+南昌起义	nan chang qi yi	33
+南京条约	nan jing tiao yue	124
+年八七会议	nian ba qi hui yi	20
+年中国七届二中全会	nian zhong guo qi jie er zhong quan hui	19
+年遵义会议	nian zun yi hui yi	18
+评价历史人物的原则	ping jia li shi ren wu de yuan ze	64
+前期民主科学	qian qi min zhu ke xue	88
+清朝	qing chao	39
+清政府沦为帝国统治中国的工具	qing zheng fu lun wei di guo tong zhi zhong guo de gong ju	113
+全国人大职权性质	quan guo ren da zhi quan xing zhi	14
+全面性	quan mian xing	60
+人才强国战略	ren cai qiang guo zhan lue	2
+人民的地位	ren min de di wei	15
+三民主义	san min zhu yi	82
+世纪的历史性巨变中国	shi ji de li shi xing ju bian zhong guo	73
+史论结合论从史出	shi lun jie he lun cong shi chu	63
+实现经济社会的可持续发展	shi xian jing ji she hui de ke chi xu fa zhan	3
+师夷长技以制夷	shi yi chang ji yi zhi yi	98
+十一届三中全会召开改革开放	shi yi jie san zhong quan hui zhao kai gai ge kai fang	66
+实质发展问题	shi zhi fa zhan wen ti	12
+宋代	song dai	42
+孙中山	sun zhong shan	72
+台湾	tai wan	117
+台湾回归	tai wan hui gui	116
+唐朝	tang chao	56
+唐代	tang dai	43
+唐太宗贞观之治	tang tai zong zhen guan zhi zhi	50
+唐玄宗开元盛世	tang xuan zong kai yuan sheng shi	48
+天津条约	tian jin tiao yue	120
+统一中国为真正的民主共和国	tong yi zhong guo wei zhen zheng de min zhu gong he guo	75
+文化科举制度	wen hua ke ju zhi du	53
+问题通用	wen ti tong yong	13
+无产阶级共产党	wu chan jie ji gong chan dang	79
+五四运动	wu si yun dong	86
+武则天贞观遗风	wu ze tian zhen guan yi feng	49
+西汉	xi han	44
+西汉文景之治	xi han wen jing zhi zhi	47
+香港岛	xiang gang dao	123
+辛丑条约	xin chou tiao yue	114
+辛亥革命	xin hai ge ming	71
+新民主主义革命	xin min zhu zhu yi ge ming	80
+新文化运动思想文化	xin wen hua yun dong si xiang wen hua	90
+新中国成立社会主义社会	xin zhong guo cheng li she hui zhu yi she hui	69
+玄奘西行鉴真东渡	xuan zang xi xing jian zhen dong du	37
+洋务运动	yang wu yun dong	97
+有利于	you li yu	6
+元代	yuan dai	41
+张骞出使西域	zhang qian chu shi xi yu	38
+郑和下西洋	zheng he xia xi yang	35
+政治三省六部制	zheng zhi san xing liu bu zhi	55
+指南针马可波罗来中国	zhi nan zhen ma ke bo luo lai zhong guo	36
+志愿军	zhi yuan jun	23
+中共八大	zhong gong ba da	17
+中共十一届三中全会	zhong gong shi yi jie san zhong quan hui	16
+中国共产党成立	zhong guo gong chan dang cheng li	85
+中华民国临时政府	zhong hua min guo lin shi zheng fu	81
+中华人民共和国中央人民政府	zhong hua ren min gong he guo zhong yang ren min zheng fu	74
+主流性	zhu liu xing	61
+转折性会议	zhuan zhe xing hui yi	21
+资产阶级革命派	zi chan jie ji ge ming pai	92
+资产阶级同盟会	zi chan jie ji tong meng hui	83
+资产阶级维新派	zi chan jie ji wei xin pai	93
+自强求富	zi qiang qiu fu	94

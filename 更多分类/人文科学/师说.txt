@@ -1,0 +1,89 @@
+# 词库名称: 师说
+# 词库分类: 文学
+# 词库描述: 韩愈名篇
+# 词条样例: 古之学者必有师、师者所以传道受业解惑也、人非生而知之者、惑而不从师、嗟乎
+# 解析词数: 82
+# 解析异常: 0
+
+爱其子	ai qi zi	50
+彼童子之师	bi tong zi zhi shi	45
+彼与彼年相若也	bi yu bi nian xiang ruo ye	29
+不耻相师	bu chi xiang shi	35
+不拘于时	bu ju yu shi	4
+道相似也	dao xiang si ye	28
+道之所存	dao zhi suo cun	66
+而耻学于师	er chi xue yu shi	56
+非吾所谓传其道解其惑者也	fei wu suo wei chuan qi dao jie qi huo zhe ye	43
+夫庸知其年之先后生于吾乎	fu yong zhi qi nian zhi xian hou sheng yu wu hu	69
+古之圣人	gu zhi sheng ren	61
+古之学者必有师	gu zhi xue zhe bi you shi	82
+官盛则近谀	guan sheng ze jin yu	26
+好古文	hao gu wen	7
+或不焉	huo bu yan	39
+惑而不从师	huo er bu cong shi	78
+或师焉	huo shi yan	40
+惑矣	huo yi	46
+惑之不解	huo zhi bu jie	41
+嗟乎	jie hu	64
+皆通习之	jie tong xi zhi	5
+今其智乃反不能及	jin qi zhi nai fan bu neng ji	22
+今之众人	jin zhi zhong ren	58
+句读之不知	ju dou zhi bu zhi	42
+君子不齿	jun zi bu chi	23
+孔子师郯子苌弘师襄老聃郯子之徒	kong zi shi tan zi chang hong shi xiang lao dan tan zi zhi tu	19
+孔子曰	kong zi yue	17
+李氏子蟠	li shi zi pan	9
+六艺经传	liu yi jing zhuan	6
+年十七	nian shi qi	8
+其出人也远矣	qi chu ren ye yuan yi	60
+其皆出于此乎	qi jie chu yu ci hu	51
+其可怪也欤	qi ke guai ye yu	21
+其为惑也	qi wei huo ye	77
+其闻道也固先乎吾	qi wen dao ye gu xian hu wu	74
+其闻道也亦先乎吾	qi wen dao ye yi xian hu wu	71
+其下圣人也亦远矣	qi xia sheng ren ye yi yuan yi	57
+其贤不及孔子	qi xian bu ji kong zi	18
+人非生而知之者	ren fei sheng er zhi zhi zhe	80
+如是而已	ru shi er yi	10
+三人行	san ren xing	16
+生乎吾后	sheng hu wu hou	72
+生乎吾前	sheng hu wu qian	75
+圣人无常师	sheng ren wu chang shi	20
+圣人之所以为圣	sheng ren zhi suo yi wei sheng	53
+师不必贤于弟子	shi bu bi xian yu di zi	13
+士大夫之族	shi da fu zhi zu	34
+师道之不传也久矣	shi dao zhi bu chuan ye jiu yi	63
+师道之不复可知矣	shi dao zhi bu fu ke zhi yi	24
+是故弟子不必不如师	shi gu di zi bu bi bu ru shi	14
+是故圣益圣	shi gu sheng yi sheng	55
+是故无贵无贱	shi gu wu gui wu jian	68
+师者所以传道受业解惑也	shi zhe suo yi chuan dao shou ye jie huo ye	81
+师之所存也	shi zhi suo cun ye	65
+授之书而习其句读者	shou zhi shu er xi qi ju du zhe	44
+孰能无惑	shu neng wu huo	79
+术业有专攻	shu ye you zhuan gong	11
+位卑则足羞	wei bei ze zu xiu	27
+闻道有先后	wen dao you xian hou	12
+问之	wen zhi	31
+无长无少	wu chang wu shao	67
+吾从而师之	wu cong er shi zhi	73
+呜呼	wu hu	25
+吾师道也	wu shi dao ye	70
+吾未见其明也	wu wei jian qi ming ye	37
+巫医乐师百工之人	wu yi yue shi bai gong zhi ren	36
+小学而大遗	xiao xue er da yi	38
+学于余	xue yu yu	3
+犹且从师而问焉	you qie cong shi er wen yan	59
+余嘉其能行古道	yu jia qi neng xing gu dao	2
+于其身也	yu qi shen ye	48
+愚人之所以为愚	yu ren zhi suo yi wei yu	52
+欲人之无惑也难矣	yu ren zhi wu huo ye nan yi	62
+愚益愚	yu yi yu	54
+曰师曰弟子云者	yue shi yue di zi yun zhe	33
+则必有我师	ze bi you wo shi	15
+则耻师焉	ze chi shi yan	47
+则群聚而笑之	ze qun ju er xiao zhi	32
+择师而教之	ze shi er jiao zhi	49
+则曰	ze yue	30
+终不解矣	zhong bu jie yi	76
+作师说以贻之	zuo shi shuo yi yi zhi	1

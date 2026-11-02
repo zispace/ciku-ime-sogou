@@ -1,0 +1,77 @@
+# 词库名称: 对联格律
+# 词库分类: 文学
+# 词库描述: 标准格律，用于对联诗歌的平仄输入
+# 词条样例: 仄仄、平仄、平仄平、平平仄仄、仄仄仄平
+# 解析词数: 70
+# 解析异常: 0
+
+平平	ping ping	69
+平平平	ping ping ping	7
+平平平平	ping ping ping ping	5
+平平平平平	ping ping ping ping ping	3
+平平平平平平	ping ping ping ping ping ping	1
+平平平平平平平	ping ping ping ping ping ping ping	15
+平平平平平平平平	ping ping ping ping ping ping ping ping	13
+平平平平平平平平平	ping ping ping ping ping ping ping ping ping	11
+平平平平平平平平平平	ping ping ping ping ping ping ping ping ping ping	9
+平平平仄	ping ping ping ze	56
+平平平仄仄	ping ping ping ze ze	50
+平平平仄仄平平	ping ping ping ze ze ping ping	23
+平平平仄仄平仄	ping ping ping ze ze ping ze	22
+平平仄	ping ping ze	66
+平平仄仄	ping ping ze ze	60
+平平仄仄平	ping ping ze ze ping	51
+平平仄仄平平	ping ping ze ze ping ping	41
+平平仄仄平平仄	ping ping ze ze ping ping ze	30
+平平仄仄仄平	ping ping ze ze ze ping	37
+平平仄仄仄平平	ping ping ze ze ze ping ping	31
+平仄	ping ze	68
+平仄平	ping ze ping	61
+平仄平平	ping ze ping ping	53
+平仄平平平仄	ping ze ping ping ping ze	36
+平仄平平平仄仄	ping ze ping ping ping ze ze	28
+平仄平平仄	ping ze ping ping ze	48
+平仄平平仄仄	ping ze ping ping ze ze	40
+平仄平平仄仄平	ping ze ping ping ze ze ping	25
+平仄仄	ping ze ze	64
+平仄仄平	ping ze ze ping	57
+平仄仄平平	ping ze ze ping ping	45
+平仄仄平平仄	ping ze ze ping ping ze	34
+平仄仄平平仄平	ping ze ze ping ping ze ping	19
+平仄仄平平仄仄	ping ze ze ping ping ze ze	18
+平仄仄平仄	ping ze ze ping ze	44
+仄平	ze ping	67
+仄平平	ze ping ping	63
+仄平平仄	ze ping ping ze	58
+仄平平仄平	ze ping ping ze ping	43
+仄平平仄仄	ze ping ping ze ze	46
+仄平平仄仄平	ze ping ping ze ze ping	33
+仄平平仄仄平平	ze ping ping ze ze ping ping	17
+仄平平仄仄平仄	ze ping ping ze ze ping ze	20
+仄平仄	ze ping ze	62
+仄平仄仄	ze ping ze ze	54
+仄平仄仄平	ze ping ze ze ping	47
+仄平仄仄平平	ze ping ze ze ping ping	39
+仄平仄仄平平仄	ze ping ze ze ping ping ze	26
+仄平仄仄仄平	ze ping ze ze ze ping	35
+仄平仄仄仄平平	ze ping ze ze ze ping ping	27
+仄仄	ze ze	70
+仄仄平	ze ze ping	65
+仄仄平平	ze ze ping ping	59
+仄仄平平平仄	ze ze ping ping ping ze	38
+仄仄平平平仄仄	ze ze ping ping ping ze ze	32
+仄仄平平仄	ze ze ping ping ze	52
+仄仄平平仄仄	ze ze ping ping ze ze	42
+仄仄平平仄仄平	ze ze ping ping ze ze ping	29
+仄仄仄	ze ze ze	8
+仄仄仄平	ze ze ze ping	55
+仄仄仄平平	ze ze ze ping ping	49
+仄仄仄平平仄平	ze ze ze ping ping ze ping	21
+仄仄仄平平仄仄	ze ze ze ping ping ze ze	24
+仄仄仄仄	ze ze ze ze	6
+仄仄仄仄仄	ze ze ze ze ze	4
+仄仄仄仄仄仄	ze ze ze ze ze ze	2
+仄仄仄仄仄仄仄	ze ze ze ze ze ze ze	16
+仄仄仄仄仄仄仄仄	ze ze ze ze ze ze ze ze	14
+仄仄仄仄仄仄仄仄仄	ze ze ze ze ze ze ze ze ze	12
+仄仄仄仄仄仄仄仄仄仄	ze ze ze ze ze ze ze ze ze ze	10

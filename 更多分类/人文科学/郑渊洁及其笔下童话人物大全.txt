@@ -1,0 +1,67 @@
+# 词库名称: 郑渊洁及其笔下童话人物大全
+# 词库分类: 文学
+# 词库描述: 郑渊洁及其笔下童话人物大全，还包括他的家人以及力所能及能找到的有关他的词条！
+# 词条样例: 郑渊洁、舒克贝塔、童话大王、大灰狼画报、皮威
+# 解析词数: 60
+# 解析异常: 0
+
+阿奔	a ben	28
+斑虎	ban hu	13
+鲍尔	bao er	29
+贝塔	bei ta	56
+蔡黑风	cai hei feng	17
+陈明哲	chen ming zhe	34
+臭球	chou qiu	15
+刺猬球	ci wei qiu	37
+大灰狼画报	da hui lang hua bao	49
+大灰狼罗克	da hui lang luo ke	54
+发发经理	fa fa jing li	9
+罐头小人	guan tou xiao ren	30
+鬼怪式	gui guai shi	14
+黑尔大夫	hei er dai fu	19
+虎皮狼	hu pi lang	26
+黄晓伟	huang xiao wei	31
+机器猴	ji qi hou	27
+蝌泥蛙	ke ni wa	35
+孔若君	kong ruo jun	43
+孔志方	kong zhi fang	41
+来克	lai ke	5
+蓝蜻蜓飞行团	lan qing ting fei xing tuan	7
+楞楞	leng leng	1
+李翼展	li yi zhan	40
+李止帝	li zhi di	24
+李止坏	li zhi huai	25
+鲁南南	lu nan nan	48
+鲁西西	lu xi xi	58
+鲁雁	lu yan	47
+洛克	luo ke	44
+罗克	luo ke	55
+梦薇	meng wei	11
+面包博士	mian bao bo shi	8
+墨墨	mo mo	10
+牛魔王	niu mo wang	20
+皮皮鲁	pi pi lu	59
+皮威	pi wei	46
+清道夫	qing dao fu	45
+舒克	shu ke	57
+舒克贝塔	shu ke bei ta	53
+童话大王	tong hua da wang	50
+筒筒先生	tong tong xian sheng	6
+团团	tuan tuan	2
+王雷斗	wang lei dou	33
+小芳	xiao fang	18
+小哥璐	xiao ge lu	4
+雪兔	xue tu	12
+压寨	ya zhai	22
+压寨夫人	ya zhai fu ren	21
+殷静	yin jing	42
+尹双隆	yin shuang long	38
+乐乐乐	yue yue le	3
+张脑脑	zhang nao nao	16
+郑大旗	zheng da qi	51
+郑亚旗	zheng ya qi	52
+郑渊洁	zheng yuan jie	60
+周文君	zhou wen jun	32
+周义	zhou yi	39
+紫鸡蛋	zi ji dan	36
+自由皇帝	zi you huang di	23

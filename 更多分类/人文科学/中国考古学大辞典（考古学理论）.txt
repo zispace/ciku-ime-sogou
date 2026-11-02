@@ -1,0 +1,58 @@
+# 词库名称: 中国考古学大辞典（考古学理论）
+# 词库分类: 考古
+# 词库描述: 中国考古学大辞典（考古学理论）
+# 词条样例: 文化层、文化地层、原始地面、原生地层、倒装地层、扰乱层
+# 解析词数: 51
+# 解析异常: 0
+
+表土层	biao tu ceng	44
+标型器	biao xing qi	16
+标型学	biao xing xue	18
+层位	ceng wei	49
+层位关系	ceng wei guan xi	24
+层位学	ceng wei xue	50
+次生地层	ci sheng di ceng	38
+打破关系	da po guan xi	21
+倒装地层	dao zhuang di ceng	35
+地层单位	di ceng dan wei	23
+地层学	di ceng xue	51
+典型器	dian xing qi	15
+叠压关系	die ya guan xi	22
+堆积	dui ji	48
+二次堆积	er ci dui ji	47
+耕土层	geng tu ceng	43
+夯土层	hang tu ceng	29
+洪积层	hong ji ceng	30
+红烧土堆积层	hong shao tu dui ji ceng	28
+化石层	hua shi ceng	26
+间歇层	jian xie ceng	37
+界面	jie mian	42
+近代层	jin dai ceng	33
+聚落形态考古	ju luo xing tai kao gu	2
+绝对年代	jue dui nian dai	6
+考古学文化	kao gu xue wen hua	5
+考古学文化传播	kao gu xue wen hua chuan bo	1
+考古学文化区系类型理论	kao gu xue wen hua qu xi lei xing li lun	3
+类型学	lei xing xue	19
+埋藏学	mai cang xue	25
+泥炭层	ni tan ceng	27
+器物纹饰	qi wu wen shi	9
+器物组合	qi wu zu he	14
+扰乱层	rao luan ceng	34
+生土	sheng tu	40
+陶器制法	tao qi zhi fa	8
+陶色	tao se	11
+陶系	tao xi	10
+陶质	tao zhi	12
+脱层遗物	tuo ceng yi wu	31
+文化层	wen hua ceng	46
+文化地层	wen hua di ceng	45
+文化谱系	wen hua pu xi	4
+相对年度	xiang dui nian du	7
+形态学	xing tai xue	17
+形制	xing zhi	13
+遗迹开口	yi ji kai kou	20
+遗物脱层	yi wu tuo ceng	32
+遗址文化层堆积间歇层	yi zhi wen hua ceng dui ji jian xie ceng	36
+原生地层	yuan sheng di ceng	39
+原始地面	yuan shi di mian	41

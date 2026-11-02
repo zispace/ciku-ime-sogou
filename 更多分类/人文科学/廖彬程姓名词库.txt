@@ -1,0 +1,71 @@
+# 词库名称: 廖彬程姓名词库
+# 词库分类: 人类学
+# 词库描述: 廖彬程姓名词库
+# 词条样例: 石洪明、向绍升、姜鹏、王猛、谭海林、唐勇
+# 解析词数: 64
+# 解析异常: 0
+
+白鸽	bai ge	14
+白念	bai nian	10
+陈彬	chen bin	52
+陈丹丹	chen dan dan	2
+陈黎明	chen li ming	21
+陈云西	chen yun xi	20
+戴程勇	dai cheng yong	8
+邓小燕	deng xiao yan	37
+葛燕	ge yan	38
+贺龙俊	he long jun	31
+胡叶龙	hu ye long	59
+黄春雷	huang chun lei	45
+黄泽华	huang ze hua	22
+姜凡荣	jiang fan rong	40
+姜鹏	jiang peng	54
+靳英	jin ying	36
+李春玲	li chun ling	43
+李海金	li hai jin	60
+李红艳	li hong yan	41
+李金龙	li jin long	61
+李阳	li yang	25
+廖彬程	liao bin cheng	17
+廖记祥	liao ji xiang	19
+刘成彬	liu cheng bin	55
+刘芳	liu fang	11
+刘辉	liu hui	3
+刘金刚	liu jin gang	53
+刘奎	liu kui	47
+刘林	liu lin	15
+刘仁聪	liu ren cong	35
+刘少林	liu shao lin	7
+刘帅	liu shuai	12
+彭超	peng chao	13
+石洪明	shi hong ming	63
+谭海林	tan hai lin	50
+谭政	tan zheng	29
+唐发超	tang fa chao	57
+唐桂云	tang gui yun	32
+唐江丰	tang jiang feng	30
+唐勇	tang yong	49
+陶世勇	tao shi yong	16
+王海清	wang hai qing	23
+王洪英	wang hong ying	39
+王怀宏	wang huai hong	18
+王美云	wang mei yun	5
+王猛	wang meng	51
+王世琼	wang shi qiong	46
+王勇	wang yong	48
+魏新奇	wei xin qi	44
+文燚	wen yi	4
+吴宏奎	wu hong kui	58
+向春宇	xiang chun yu	27
+向健楠	xiang jian nan	24
+向绍升	xiang shao sheng	56
+向勇	xiang yong	1
+熊国强	xiong guo qiang	26
+熊向峰	xiong xiang feng	9
+熊云	xiong yun	64
+薛松	xue song	6
+杨明高	yang ming gao	62
+余静	yu jing	34
+张宏	zhang hong	33
+周晓庆	zhou xiao qing	42
+朱娟	zhu juan	28

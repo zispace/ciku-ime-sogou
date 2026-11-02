@@ -1,0 +1,92 @@
+# 词库名称: 佛教戒律
+# 词库分类: 宗教
+# 词库描述: 佛教戒律类名词术语
+# 词条样例: 不悭戒、三聚净戒、十重禁戒、十重戒
+# 解析词数: 85
+# 解析异常: 0
+
+安居	an ju	58
+八不净物	ba bu jing wu	84
+八关斋戒	ba guan zhai jie	83
+谤三宝戒	bang san bao jie	2
+别解脱戒	bie jie tuo jie	55
+摈出	bin chu	3
+波罗提木叉	bo luo ti mu cha	37
+波罗提提舍尼	bo luo ti ti she ni	36
+波罗夷	bo luo yi	38
+波逸提	bo yi ti	39
+不悭戒	bu qian jie	71
+不饮酒戒	bu yin jiu jie	70
+持戒	chi jie	32
+持律	chi lv	31
+传戒	chuan jie	15
+定共戒	ding gong jie	42
+非时食	fei shi shi	35
+赴请法	fu qing fa	29
+过午不食	guo wu bu shi	12
+互用罪	hu yong zui	66
+讥嫌戒	ji xian jie	1
+犍度	jian du	13
+戒	jie	54
+戒乘缓急	jie cheng huan ji	49
+结界	jie jie	19
+戒腊	jie la	52
+戒律	jie lv	53
+戒门往生	jie men wang sheng	50
+羯磨	jie mo	7
+戒体	jie ti	51
+九种相戒	jiu zhong xiang jie	85
+具足戒	ju zu jie	45
+开遮	kai zhe	16
+两舌	liang she	46
+六法戒	liu fa jie	65
+律	lv	34
+律仪	lv yi	33
+默摈	mo bin	4
+摩那埵	mo na duo	8
+尼萨耆波逸提	ni sa qi bo yi ti	61
+女犯	nv fan	72
+破戒	po jie	27
+菩萨戒	pu sa jie	18
+绮语	qi yu	9
+三聚净戒	san ju jing jie	74
+三昧耶戒	san mei ye jie	75
+僧残	seng can	10
+沙弥戒	sha mi jie	48
+杀生戒	sha sheng jie	23
+上厕法	shang ce fa	73
+舍戒	she jie	24
+生像	sheng xiang	60
+十重戒	shi chong jie	81
+十重禁戒	shi chong jin jie	78
+十二恶律仪	shi er e lv yi	77
+十戒	shi jie	82
+十三事法	shi san shi fa	80
+十三遮难	shi san zhe nan	79
+食时	shi shi	28
+十四根本堕	shi si gen ben duo	76
+受戒	shou jie	44
+受日法	shou ri fa	43
+四波罗夷法	si bo luo yi fa	62
+四十八轻戒	si shi ba qing jie	63
+随方毗尼	sui fang pi ni	5
+偷盗戒	tou dao jie	26
+偷兰遮	tou lan zhe	25
+突吉罗	tu ji luo	30
+妄语戒	wang yu jie	59
+五百戒	wu bai jie	67
+五分戒	wu fen jie	68
+五戒	wu jie	69
+无漏律仪	wu lou lv yi	20
+邪淫戒	xie yin jie	47
+性戒	xing jie	41
+学处	xue chu	6
+淫戒	yin jie	22
+饮酒戒	yin jiu jie	11
+圆顿戒	yuan dun jie	14
+越三昧耶罪	yue san mei ye zui	17
+遮戒	zhe jie	40
+止持作持	zhi chi zuo chi	64
+众学法	zhong xue fa	21
+自赞毁他	zi zan hui ta	56
+自恣	zi zi	57

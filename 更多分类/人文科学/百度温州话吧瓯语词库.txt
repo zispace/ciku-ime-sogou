@@ -1,0 +1,228 @@
+# 词库名称: 百度温州话吧瓯语词库
+# 词库分类: 语言学
+# 词库描述: 百度温州话吧，瓯语可书写工程的一部分。
+# 词条样例: 下半日、黄昏、日前、十二月、老鼠黄儿、田狗
+# 解析词数: 221
+# 解析异常: 0
+
+阿拉伯货	a la bo huo	12
+阿渠	a qu	8
+阿媛	a yuan	11
+矮凳	ai deng	111
+安耽	an dan	5
+暗洞洞	an dong dong	7
+暗兜	an dou	6
+暗黢黢	an qu qu	4
+爊糕	ao gao	3
+爊汤	ao tang	2
+鏖糟	ao zao	1
+白蚁龙	bai yi long	162
+扳手力	ban shou li	108
+板砧	ban zhen	177
+鼻头	bi tou	76
+鼻头孔	bi tou kong	74
+壁蟹	bi xie	158
+边厢	bian xiang	99
+布帐	bu zhang	33
+菜咸	cai xian	107
+草纸	cao zhi	53
+潮涨	chao zhang	150
+车路	che lu	109
+陈饭	chen fan	170
+赤股臀	chi gu tun	174
+赤里脚	chi li jiao	173
+重午日	chong wu ri	95
+窗门	chuang men	132
+窗门布	chuang men bu	134
+炊虾	chui xia	188
+打哈背	da ha bei	37
+打悔心	da hui xin	136
+大猫	da mao	201
+大舌	da she	75
+单百头	dan bai tou	15
+单块头	dan kuai tou	18
+荡口杯	dang kou bei	122
+地宕	di dang	133
+癫人	dian ren	59
+栋柱	dong zhu	21
+兜兜	dou dou	172
+豆腐软	dou fu ruan	135
+肚排骨	du pai gu	72
+二三月	er san yue	211
+饭里焦	fan li jiao	52
+飞蟢老蠓	fei xi lao meng	202
+符号	fu hao	124
+蜉蚁	fu yi	203
+该日	gai ri	218
+隔壁邻舍	ge bi lin she	49
+咯鸡	ge ji	156
+给人	gei ren	23
+羹调	geng tiao	179
+佝背人	gou bei ren	62
+姑姑	gu gu	87
+股臀	gu tun	78
+光生	guang sheng	51
+后半身	hou ban shen	68
+骺背	hou bei	66
+猴犊儿	hou du er	192
+后生儿	hou sheng er	64
+黄昏	huang hun	217
+火萤光光	huo ying guang guang	195
+鸡咕仅	ji gu jin	200
+鸡卵	ji luan	97
+鲫鱼板	ji yu ban	194
+夹配	jia pei	27
+夹钳儿	jia qian er	24
+家生货	jia sheng huo	178
+家私	jia si	98
+肩胛头	jian jia tou	70
+脚动骨	jiao dong gu	79
+脚肚毛	jiao du mao	80
+脚肚子	jiao du zi	81
+脚胐头	jiao fei tou	82
+绞剪	jiao jian	176
+脚丫弄	jiao ya nong	67
+交椅	jiao yi	22
+庎厨	jie chu	183
+庎刀	jie dao	182
+街路	jie lu	137
+金瓜	jin gua	163
+妗娘儿	jin niang er	118
+妗嬣	jin ning	117
+旧年	jiu nian	213
+九月日	jiu yue ri	209
+口婪水	kou lan shui	60
+口舌	kou she	73
+苦极	ku ji	40
+裤头儿	ku tou er	100
+快怀	kuai huai	34
+快活	kuai huo	35
+拉扎下	la zha xia	28
+烂污泥	lan wu ni	148
+老安	lao an	114
+老媪	lao ao	115
+老菱	lao ling	180
+老嬣	lao ning	116
+老嬣客	lao ning ke	19
+老蛇	lao she	199
+老鼠儿	lao shu er	160
+老鼠黄儿	lao shu huang er	206
+老鼠皮翼	lao shu pi yi	204
+领喉	ling hou	77
+领夹儿	ling jia er	171
+灵清	ling qing	48
+零琐	ling suo	47
+六月天	liu yue tian	210
+聋朵	long duo	61
+路食	lu shi	139
+论场	lun chang	91
+落地生	luo di sheng	106
+落瓜生	luo gua sheng	104
+落火	luo huo	101
+懵讲	meng jiang	57
+面巾	mian jin	123
+面盂	mian yu	151
+明朝	ming chao	216
+瞙瞊	mo dang	63
+木头戏儿	mu tou xi er	146
+囡猪	nan zhu	193
+男子客	nan zi ke	20
+闹热	nao re	154
+娘娘	niang niang	86
+纽珠	niu zhu	125
+炮焰	pao yan	145
+配匼	pei ke	43
+朋友家	peng you jia	141
+撇脚人	pie jiao ren	143
+塀墙	ping qiang	186
+平台	ping tai	138
+前日	qian ri	214
+茄儿	qie er	207
+亲贵	qin gui	89
+亲眷	qin juan	88
+勤力	qin li	41
+青色	qing se	110
+清水	qing shui	50
+泅河儿	qiu he er	94
+訄米丐儿	qiu mi gai er	54
+热起	re qi	103
+热头佛	re tou fo	128
+人客	ren ke	90
+日里	ri li	212
+日前	ri qian	215
+日昼	ri zhou	220
+软冬冬	ruan dong dong	29
+软柔	ruan rou	185
+纱面	sha mian	120
+善鱼	shan yu	196
+烧酒	shao jiu	129
+舍割	she ge	38
+蛇曲	she qu	157
+身体暖	shen ti nuan	102
+生好	sheng hao	83
+生仁	sheng ren	105
+十二月	shi er yue	208
+事干	shi gan	46
+师姑娘	shi gu niang	152
+十块头	shi kuai tou	16
+柿杷	shi pa	167
+石条	shi tiao	65
+事业	shi ye	112
+手节骨	shou jie gu	175
+双生	shuang sheng	155
+水鞋	shui xie	39
+锁开	suo kai	130
+锁匙开	suo shi kai	131
+踏脚车	ta jiao che	184
+太阳佛	tai yang fo	127
+糖霜	tang shuang	140
+田狗	tian gou	205
+天光	tian guang	221
+天罗瓜	tian luo gua	181
+田爬	tian pa	190
+头颈	tou jing	69
+头颈领	tou jing ling	25
+头皮涨	tou pi zhang	119
+兔儿	tu er	197
+团鱼	tuan yu	159
+媠媢	tuo mao	13
+蚊虫	wen chong	161
+五块头	wu kuai tou	17
+五十头	wu shi tou	14
+五香	wu xiang	169
+屋灶间	wu zao jian	144
+下半日	xia ban ri	219
+虾蛄弹	xia gu dan	189
+虾虮	xia ji	166
+嫌憎	xian zeng	85
+相打	xiang da	142
+相能	xiang neng	147
+小水凼	xiao shui dang	164
+鞋拖	xie tuo	153
+心部头	xin bu tou	71
+心头凼	xin tou dang	165
+雪梨	xue li	187
+学堂	xue tang	121
+哑佬	ya lao	55
+鸭卵	ya luan	96
+肴菜	yao cai	26
+音静	yin jing	45
+硬绷绷	ying beng beng	30
+蝤蠓	you meng	198
+有趣像	you qu xiang	56
+媛闺儿	yuan gui er	9
+圆卵卵	yuan luan luan	31
+圆眼	yuan yan	168
+媛子儿	yuan zi er	10
+月光	yue guang	126
+燥热	zao re	92
+涨落	zhang luo	149
+蟑蜢	zhang meng	191
+着衣裳	zhe yi shang	113
+猪栏	zhu lan	58
+转新	zhuan xin	84
+壮肭肭	zhuang na na	32
+桌匼	zhuo ke	44
+着力	zhuo li	36
+自来火	zi lai huo	93
+坐落	zuo luo	42

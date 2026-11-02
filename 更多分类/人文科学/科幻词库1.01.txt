@@ -1,0 +1,284 @@
+# 词库名称: 科幻词库1.01
+# 词库分类: 文学
+# 词库描述: 本词库为科幻词库1.0升级版。加入部分国内作家，近期作品（07、08），以及在科幻世界译文版（08.5）上有作品的日本作家。特别感谢1.0的作者唐烟提供思路。
+# 词条样例: 科幻、阿瑟克拉克、杰克威廉森、威廉吉布森、黑太阳
+# 解析词数: 277
+# 解析异常: 0
+
+阿尔弗雷德	a er fu lei de	268
+阿弩	a nu	24
+阿瑟克拉克	a se ke la ke	274
+阿西莫夫	a xi mo fu	276
+艾萨克阿西莫夫	ai sa ke a xi mo fu	275
+安德	an de	230
+安德的影子	an de de ying zi	228
+安德的游戏	an de de you xi	229
+巴比伦塔	ba bi lun ta	247
+巴比伦五号	ba bi lun wu hao	98
+八十天环游地球	ba shi tian huan you di qiu	105
+霸主的影子	ba zhu de ying zi	227
+百科全书学者	bai ke quan shu xue zhe	251
+被毁灭的人	bei hui mie de ren	200
+贝斯特	bei si te	267
+北野勇作	bei ye yong zuo	22
+变化的位面	bian hua de wei mian	123
+变形金刚	bian xing jin gang	218
+彩虹尽头	cai hong jin tou	241
+长铗	chang jia	50
+超空间	chao kong jian	201
+超能英雄	chao neng ying xiong	101
+超人	chao ren	220
+朝圣者	chao sheng zhe	20
+朝闻道	chao wen dao	48
+超限界	chao xian jie	203
+超新星纪元	chao xin xing ji yuan	175
+陈楸帆	chen qiu fan	37
+迟卉	chi hui	56
+赤淼	chi miao	33
+迟暮鸟语	chi mu niao yu	86
+从地球到月球	cong di qiu dao yue qiu	103
+大史	da shi	15
+大西洋底来的人	da xi yang di lai de ren	80
+带上她的眼睛	dai shang ta de yan jing	92
+档案	dang an	113
+第二基地	di er ji di	256
+帝国双星	di guo shuang xing	139
+地球大炮	di qiu da pao	137
+地球三体组织	di qiu san ti zu zhi	13
+地球往事	di qiu wang shi	120
+地心游记	di xin you ji	138
+掉线	diao xian	60
+丁仪	ding yi	18
+独立日	du li ri	78
+端点星	duan dian xing	253
+发条橙	fa tiao cheng	224
+凡尔纳海洋三部曲	fan er na hai yang san bu qu	74
+反乌托邦	fan wu tuo bang	233
+反物质	fan wu zhi	179
+反物质飞船	fan wu zhi fei chuan	178
+反物质辐射	fan wu zhi fu she	177
+飞氘	fei dao	53
+费尔蒙特中学的流星岁月	fei er meng te zhong xue de liu xing sui yue	239
+飞狼	fei lang	84
+飞跃界	fei yue jie	205
+弗兰肯斯坦	fu lan ken si tan	258
+弗雷德里克	fu lei de li ke	23
+弗诺文奇	fu nuo wen qi	271
+负数与零	fu shu yu ling	71
+钢穴	gang xue	134
+钢印族	gang yin zu	2
+格尔格兰五号	ge er ge lan wu hao	214
+格兰格尔五号	ge lan ge er wu hao	96
+呱啦啦	gua la la	242
+广濑正	guang lai zheng	31
+光晕	guang yun	216
+硅基生命	gui ji sheng ming	152
+贵族们的游戏	gui zu men de you xi	213
+海伯利安	hai bo li an	125
+海底两万里	hai di liang wan li	237
+海豚岛	hai tun dao	190
+海因莱因	hai yin lai yin	269
+韩松	han song	52
+何夕	he xi	263
+黑暗的左手	hei an de zuo shou	260
+黑暗森林	hei an sen lin	162
+黑洞	hei dong	262
+黑色星期五	hei se xing qi wu	95
+黑太阳	hei tai yang	261
+红岸基地	hong an ji di	14
+洪荒世界三部曲	hong huang shi jie san bu qu	28
+蝴蝶效应	hu die xiao ying	155
+化身博士	hua shen bo shi	118
+回到未来	hui dao wei lai	221
+回忆爱玛侬	hui yi ai ma nong	38
+火星叔叔马丁	huo xing shu shu ma ding	79
+基地	ji di	257
+基地边缘	ji di bian yuan	91
+基地前奏	ji di qian zou	117
+基地三部曲	ji di san bu qu	197
+基地与帝国	ji di yu di guo	255
+基地与地球	ji di yu di qiu	90
+机器岛	ji qi dao	102
+寄生前夜	ji sheng qian ye	121
+计算中的上帝	ji suan zhong de shang di	75
+机械公敌	ji xie gong di	85
+基因战争	ji yin zhan zheng	62
+监听员	jian ting yuan	12
+江波	jiang bo	36
+杰克威廉森	jie ke wei lian sen	270
+进入盛夏之门	jin ru sheng xia zhi men	116
+金羊毛	jin yang mao	107
+鲸歌	jing ge	43
+矩阵	ju zhen	163
+开关星	kai guan xing	209
+科幻	ke huan	277
+科幻世界	ke huan shi jie	68
+克苏鲁神话	ke su lu shen hua	76
+恐龙文明三部曲	kong long wen ming san bu qu	198
+傀儡主人	kui lei zhu ren	192
+奎宁	kui ning	54
+拉芙娜	la fu na	210
+拉克是条狗	la ke shi tiao gou	65
+拉拉	la la	59
+类人	lei ren	67
+利伯蒂的远征	li bo di de yuan zheng	140
+黎明世界的机器人	li ming shi jie de ji qi ren	132
+刘慈欣	liu ci xin	265
+柳文扬	liu wen yang	161
+罗伯特索耶	luo bo te suo ye	32
+罗辑	luo ji	11
+罗隆翔	luo long xiang	35
+马克五号	ma ke wu hao	88
+玛丽雪莱	ma li xue lai	272
+马姨	ma yi	158
+迈向基地	mai xiang ji di	89
+漫长的十一小时	man chang de shi yi xiao shi	19
+美国众神	mei guo zhong shen	211
+美丽新世界	mei li xin shi jie	234
+面壁计划	mian bi ji hua	8
+面壁者	mian bi zhe	10
+魔鬼积木	mo gui ji mu	77
+倪匡	ni kuang	135
+你们这些还魂尸	ni men zhe xie huan hun shi	141
+你一生的故事	ni yi sheng de gu shi	170
+爬行界	pa xing jie	204
+霹雳五号	pi li wu hao	81
+霹雳游侠	pi li you xia	83
+平行宇宙	ping xing yu zhou	70
+破壁者	po bi zhe	9
+七重外壳	qi chong wai ke	64
+奇妙的航程	qi miao de hang cheng	133
+气球上的星期五	qi qiu shang de xing qi wu	104
+企业号	qi ye hao	126
+钱莉芳	qian li fang	171
+千年战争	qian nian zhan zheng	217
+青河	qing he	208
+青河舰队	qing he jian dui	207
+球状闪电	qiu zhuang shan dian	174
+全频带阻塞干扰	quan pin dai zu se gan rao	44
+群星我的归宿	qun xing wo de gui su	199
+人类的遗产	ren lei de yi chan	21
+日本沉没	ri ben chen mo	184
+日暮	ri mu	106
+儒勒凡尔纳	ru le fan er na	238
+赛博朋克	sai bo peng ke	232
+三尖树时代	san jian shu shi dai	87
+三体	san ti	173
+沙虫	sha chong	94
+沙漠蚯蚓	sha mo qiu yin	66
+沙丘	sha qiu	151
+沙丘救世主	sha qiu jiu shi zhu	149
+沙丘三部曲	sha qiu san bu qu	150
+杀人证	sha ren zheng	142
+赡养上帝	shan yang shang di	45
+神经浪游者	shen jing lang you zhe	236
+神们自己	shen men zi ji	248
+神秘博士	shen mi bo shi	119
+神秘岛	shen mi dao	143
+审判日	shen pan ri	41
+神圣约法	shen sheng yue fa	26
+深瞳	shen tong	61
+深渊上的火	shen yuan shang de huo	244
+生化危机	sheng hua wei ji	122
+失败主义	shi bai zhu yi	6
+十二猴子	shi er hou zi	223
+石黑达昌	shi hei da chang	29
+时间悖论	shi jian bei lun	182
+时间回旋	shi jian hui xuan	124
+时间机器	shi jian ji qi	183
+时间足够你爱	shi jian zu gou ni ai	193
+世界大战	shi jie da zhan	181
+衰微香料	shuai wei xiang liao	93
+双星	shuang xing	194
+思想钢印	si xiang gang yin	4
+死者代言人	si zhe dai yan ren	225
+索拉利斯星	suo la li si xing	186
+索耶	suo ye	73
+太空堡垒卡拉狄加	tai kong bao lei ka la di jia	111
+太空歌剧	tai kong ge ju	231
+太空漫游	tai kong man you	189
+泰星来客	tai xing lai ke	97
+太阳帆	tai yang fan	176
+碳基生命	tan ji sheng ming	153
+逃跑主义	tao pao zhu yi	5
+特德姜	te de jiang	246
+天幕坠落	tian mu zhui luo	144
+天人	tian ren	206
+天生我材	tian sheng wo cai	40
+天堂的雷霆	tian tang de lei ting	82
+天堂里的喷泉	tian tang li de pen quan	187
+天意	tian yi	172
+天渊	tian yuan	245
+田中芳树	tian zhong fang shu	130
+童年的终结	tong nian de zhong jie	115
+外交豁免权	wai jiao huo mian quan	212
+外星人	wai xing ren	69
+外星屠异	wai xing tu yi	226
+外祖父悖论	wai zu fu bei lun	154
+玩具修理者	wan ju xiu li zhe	167
+万象峰年	wan xiang feng nian	34
+王晋康	wang jin kang	264
+汪淼	wang miao	17
+威尔斯	wei er si	273
+微纪元	wei ji yuan	46
+威廉吉布森	wei lian ji bu sen	266
+卫斯理	wei si li	136
+我机器人	wo ji qi ren	254
+吴岩	wu yan	39
+献给阿尔吉侬的花束	xian gei a er ji nong de hua shu	235
+小川一水	xiao chuan yi shui	30
+小林泰三	xiao lin tai san	168
+小灵通漫游未来	xiao ling tong man you wei lai	165
+小松左京	xiao song zuo jing	185
+谢里克	xie li ke	72
+心灵历史学家	xin ling li shi xue jia	252
+星船伞兵	xing chuan san bing	195
+星丛	xing cong	108
+星河	xing he	51
+星际旅行	xing ji lv xing	127
+星际之门	xing ji zhi men	112
+星舰地球	xing jian di qiu	1
+星门	xing men	202
+星球大战	xing qiu da zhan	146
+星新一	xing xin yi	129
+行星防御理事会	xing xing fang yu li shi hui	3
+循环	xun huan	240
+迅行十载	xun xing shi zai	25
+燕垒生	yan lei sheng	49
+严厉的月亮	yan li de yue liang	191
+姚海军	yao hai jun	58
+叶文洁	ye wen jie	16
+叶永烈	ye yong lie	164
+一日囚	yi ri qiu	160
+异乡异客	yi xiang yi ke	156
+异形	yi xing	128
+异形庇护所	yi xing bi hu suo	109
+异域	yi yu	42
+异镇	yi zhen	100
+银河帝国	yin he di guo	196
+银河奖	yin he jiang	63
+银河系公民	yin he xi gong min	166
+银河系漫游指南	yin he xi man you zhi nan	250
+银河英雄传说	yin he ying xiong chuan shuo	131
+隐身人	yin shen ren	180
+尤里卡镇	you li ka zhen	99
+幽灵五号	you ling wu hao	215
+雨果根斯巴克	yu guo gen si ba ke	57
+雨果奖	yu guo jiang	145
+与拉玛会合	yu la ma hui he	188
+宇宙尽头的餐馆	yu zhou jin tou de can guan	249
+宇宙涟漪中的星球	yu zhou lian yi zhong de xing qiu	27
+远古入侵	yuan gu ru qin	110
+月亮孩子	yue liang hai zi	259
+真名实姓	zhen ming shi xing	243
+郑军	zheng jun	147
+郑文光	zheng wen guang	148
+植花演义	zhi hua yan yi	159
+蜘蛛侠	zhi zhu xia	219
+中国	zhong guo	47
+中国太阳	zhong guo tai yang	55
+终结者	zhong jie zhe	222
+重力使命	zhong li shi ming	114
+庄颜	zhuang yan	7
+自由意志	zi you yi zhi	157
+醉步男	zui bu nan	169

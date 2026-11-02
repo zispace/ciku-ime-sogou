@@ -1,0 +1,92 @@
+# 词库名称: 爵迹词汇
+# 词库分类: 奇幻玄幻
+# 词库描述: 因为很喜欢看爵迹，但是没人创细胞词库。那就我来吧^_^。另外喜欢看的人可以加我QQ442427780.大家一起讨论。
+# 词条样例: 雷恩海域、魂塚、魂器、王爵、海之使徒、天之使徒
+# 解析词数: 85
+# 解析异常: 0
+
+闇翅	an chi	42
+白讯	bai xun	51
+白银祭司	bai yin ji si	47
+半刃巨剑	ban ren ju jian	57
+北之森	bei zhi sen	4
+藏河	cang he	10
+苍雪之牙	cang xue zhi ya	55
+赐印	ci yin	60
+大天使	da tian shi	35
+帝都	di du	81
+第二使徒	di er shi tu	15
+第二王爵	di er wang jue	28
+第六王爵	di liu wang jue	20
+第七王爵	di qi wang jue	18
+第三使徒	di san shi tu	13
+第三王爵	di san wang jue	26
+地使	di shi	34
+第四王爵	di si wang jue	24
+第五王爵	di wu wang jue	22
+第一使徒	di yi shi tu	16
+第一王爵	di yi wang jue	31
+地狱使者	di yu shi zhe	33
+地之使徒	di zhi shi tu	69
+东赫	dong he	36
+二度王爵	er du wang jue	30
+费雷尔	fei lei er	5
+格兰尔特	ge lan er te	80
+格兰仕	ge lan shi	37
+鬼山缝魂	gui shan feng hun	72
+鬼山莲泉	gui shan lian quan	62
+海银	hai yin	54
+海之使徒	hai zhi shi tu	70
+黑闇形态	hei an xing tai	1
+红绸浆果	hong chou jiang guo	2
+红讯	hong xun	50
+回生锁链	hui sheng suo lian	59
+魂力	hun li	48
+魂器	hun qi	78
+魂器同调	hun qi tong diao	39
+魂兽	hun shou	77
+魂塚	hun zhong	79
+吉尔伽美什	ji er jia mei shen	40
+雷恩海域	lei en hai yu	85
+灵魂回路	ling hun hui lu	45
+六度王爵	liu du wang jue	21
+鹿觉	lu jue	12
+路西法	lu xi fa	65
+绿讯	lv xun	49
+米迦勒	mi jia le	66
+七度王爵	qi du wang jue	19
+漆拉	qi la	43
+麒零	qi ling	61
+侵蚀者	qin shi zhe	8
+三度王爵	san du wang jue	27
+杀戮使徒	sha lu shi tu	14
+杀戮王爵	sha lu wang jue	29
+神音	shen yin	64
+深渊回廊	shen yuan hui lang	82
+使徒	shi tu	75
+束海	shu hai	9
+四度王爵	si du wang jue	25
+死灵镜面	si ling jing mian	58
+四象极限	si xiang ji xian	7
+特蕾娅	te lei ya	38
+天赋	tian fu	46
+天格	tian ge	52
+天束幽花	tian shu you hua	63
+天之使徒	tian zhi shi tu	68
+王爵	wang jue	76
+五度王爵	wu du wang jue	23
+雾涅尔	wu nie er	67
+无限魂器同调	wu xian hun qi tong diao	11
+雾隐绿岛	wu yin lv dao	3
+西流尔	xi liu er	17
+希斯雅果实	xi si ya guo shi	44
+西之亚斯蓝帝国	xi zhi ya si lan di guo	84
+心脏	xin zang	83
+修川地藏	xiu chuan di cang	74
+一度王爵	yi du wang jue	32
+伊莲娜	yi lian na	6
+银尘	yin chen	71
+幽冥	you ming	73
+尤图尔遗迹	you tu er yi ji	41
+织梦者	zhi meng zhe	53
+诸神黄昏	zhu shen huang hun	56

@@ -1,0 +1,115 @@
+# 词库名称: 藏传佛教词汇
+# 词库分类: 宗教
+# 词库描述: 加一些术语吧
+# 词条样例: 托巴、六臂祜主、勇父、勇母、兜率百尊、祈竹仁波切
+# 解析词数: 108
+# 解析异常: 0
+
+阿旺扎巴	a wang zha ba	72
+八供	ba gong	85
+本尊海会	ben zun hai hui	67
+遍地香涂鲜妙杂花敷	bian di xiang tu xian miao za hua fu	75
+不共	bu gong	62
+不了义	bu liao yi	50
+财宝天王	cai bao tian wang	25
+长青春科尔寺	chang qing chun ke er si	55
+从今直至菩提永皈依	cong jin zhi zhi pu ti yong gui yi	82
+大白伞盖佛母	da bai san gai fo mu	29
+大臣宝	da chen bao	39
+大乘长净戒	da cheng chang jing jie	86
+大威德	da wei de	13
+大威德金刚	da wei de jin gang	89
+大象宝	da xiang bao	36
+大藏寺	da zang si	94
+大扎活佛	da zha huo fo	64
+灯明女	deng ming nv	40
+兜率百尊	dou lv bai zun	100
+朵玛	duo ma	99
+二十一度母	er shi yi du mu	27
+法器	fa qi	1
+法尊法师	fa zun fa shi	77
+噶当	ga dang	15
+噶举	ga ju	18
+噶举巴	ga ju ba	19
+甘丹赤巴	gan dan chi ba	9
+格鲁巴	ge lu ba	21
+勾招	gou zhao	48
+广轨	guang gui	60
+皈依境	gui yi jing	91
+郭和卿	guo he qing	78
+虹化	hong hua	2
+护法	hu fa	11
+环钏女	huan chuan nv	76
+黄财神	huang cai shen	28
+会供	hui gong	54
+吉祥八宝	ji xiang ba bao	26
+贾曹杰	jia cao jie	71
+跏趺坐	jia fu zuo	42
+嘉瓦	jia wa	31
+将军宝	jiang jun bao	38
+教言	jiao yan	3
+金刚萨埵	jin gang sa duo	12
+金轮宝	jin lun bao	35
+觉囊	jue nang	16
+骏马宝	jun ma bao	37
+开许	kai xu	49
+克珠杰	ke zhu jie	70
+空行	kong hang	103
+拉然巴	la ran ba	90
+了义	le yi	51
+理塘	li tang	56
+联波	lian bo	32
+铃仁波切	ling ren bo qie	65
+六臂祜主	liu bi hu zhu	105
+六座瑜伽	liu zuo yu jia	52
+颅器	lu qi	107
+略轨	lue gui	59
+轮王七珍	lun wang qi zhen	84
+洛桑扎巴	luo sang zha ba	63
+玛哈嘎那	ma ha ga na	106
+密集金刚	mi ji jin gang	87
+米则玛	mi ze ma	61
+那洛空行母	na luo kong xing mu	68
+能海上师	neng hai shang shi	79
+宁	ning	20
+宁玛	ning ma	22
+宁玛巴	ning ma ba	23
+祈请	qi qing	53
+祈竹仁波切	qi zhu ren bo qie	95
+任杰老师	ren jie lao shi	66
+仁钦曲扎	ren qin qu zha	33
+日月轮垫	ri yue lun dian	44
+萨迦	sa jia	17
+赛仓	sai cang	34
+善慧贤名称	shan hui xian ming cheng	41
+上师供	shang shi gong	93
+胜乐金刚	sheng le jin gang	88
+时轮金刚	shi lun jin gang	7
+时轮坛城	shi lun tan cheng	24
+食子	shi zi	98
+四臂观音	si bi guan yin	30
+坛城	tan cheng	10
+托巴	tuo ba	108
+为利有情故愿大觉成	wei li you qing gu yuan da jiao cheng	80
+我以所修施等诸资粮	wo yi suo xiu shi deng zhu zi liang	81
+喜金刚	xi jin gang	6
+夏坝仁波切	xia ba ren bo qie	57
+香巴拉	xiang ba la	5
+香格里拉	xiang ge li la	4
+香供	xiang gong	97
+须弥四洲日月顶庄严	xu mi si zhou ri yue ding zhuang yan	58
+以此所缘诸佛佛土现	yi ci suo yuan zhu fo fo tu xian	74
+一面二臂	yi mian er bi	47
+一面四臂	yi mian si bi	46
+勇父	yong fu	102
+勇母	yong mu	101
+勇士	yong shi	104
+瑜伽士	yu jia shi	14
+圆满报饰	yuan man bao shi	43
+愿诸众生清净佛刹行	yuan zhu zhong sheng qing jing fo sha xing	73
+云供	yun gong	96
+扎西德勒	zha xi de le	8
+诸佛正法贤圣三宝尊	zhu fo zheng fa xian sheng san bao zun	83
+资粮田	zi liang tian	92
+宗喀巴父子三尊	zong ka ba fu zi san zun	69
+宗喀圣教	zong ka sheng jiao	45

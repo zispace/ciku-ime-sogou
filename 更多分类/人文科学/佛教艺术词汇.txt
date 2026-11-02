@@ -1,0 +1,137 @@
+# 词库名称: 佛教艺术词汇
+# 词库分类: 宗教
+# 词库描述: 包括石窟、造像、古迹、绘画艺术、文学、音乐、戏剧、舞蹈等
+# 词条样例: 大谷石佛、大秦景教流行中国碑、孔望山汉代摩崖像、半跏思惟像、卡尔里窟院
+# 解析词数: 130
+# 解析异常: 0
+
+阿波陀那	a bo tuo na	32
+阿弥陀净土变	a mi tuo jing tu bian	86
+阿旃陀石窟	a zhan tuo shi ku	87
+艾罗拉石窟	ai luo la shi ku	101
+安岳磨崖佛像	an yue mo ya fo xiang	105
+巴格石窟	ba ge shi ku	117
+巴利语	ba li yu	50
+巴米扬石窟	ba mi yang shi ku	116
+八思巴文字	ba si ba wen zi	52
+呗	bai	21
+百济观音	bai ji guan yin	103
+半跏思惟像	ban jia si wei xiang	113
+班台斯利	ban tai si li	77
+宝卷	bao juan	4
+宝山石窟	bao shan shi ku	56
+变文	bian wen	2
+变相图	bian xiang tu	54
+炳灵寺石窟	bing ling si shi ku	85
+波罗浮屠	bo luo fu tu	88
+哱囉舞	bo luo wu	22
+伯孜克里克石窟	bo zi ke li ke shi ku	100
+唱导	chang dao	18
+长行	chang xing	33
+呈心偈	cheng xin ji	38
+祇夜	chi ye	29
+辞世偈	ci shi ji	5
+大谷石佛	da gu shi fo	126
+大理国梵像卷	da li guo fan xiang juan	124
+大秦景教流行中国碑	da qin jing jiao liu xing zhong guo bei	123
+大足石刻	da zu shi ke	125
+地狱变	di yu bian	106
+敦煌石窟	dun huang shi ku	73
+法王舞	fa wang wu	34
+法语	fa yu	35
+梵呗	fan bai	16
+梵语	fan yu	15
+梵字	fan zi	17
+飞鸟大佛	fei niao da fo	83
+佛传图	fo chuan tu	98
+佛教碑帖	fo jiao bei tie	95
+佛教混合梵语	fo jiao hun he fan yu	40
+佛教美术	fo jiao mei shu	96
+佛教文学	fo jiao wen xue	43
+佛教戏剧	fo jiao xi ju	41
+佛教音乐	fo jiao yin yue	42
+佛影窟	fo ying ku	97
+佛足石	fo zu shi	99
+干第罗洛颜格朗	gan di luo luo yan ge lang	121
+干第文荼	gan di wen tu	122
+巩县石窟	gong xian shi ku	65
+广元千佛崖	guang yuan qian fo ya	66
+归敬序	gui jing xu	6
+桂林磨崖佛群	gui lin mo ya fo qun	78
+海潮音	hai chao yin	20
+河西石窟	he xi shi ku	89
+和赞	he zan	37
+胡语	hu yu	27
+华严变相	hua yan bian xiang	71
+偈	ji	19
+夹紵像	jia zhu xiang	91
+经变	jing bian	12
+净土教美术	jing tu jiao mei shu	75
+景真八角亭	jing zhen ba jiao ting	72
+臼杵石佛	jiu chu shi fo	102
+卡尔里窟院	ka er li ku yuan	112
+科文	ke wen	28
+克孜尔石窟	ke zi er shi ku	94
+孔望山汉代摩崖像	kong wang shan han dai mo ya xiang	118
+库木土拉石窟	ku mu tu la shi ku	80
+龙门石窟	long men shi ku	60
+龙树山	long shu shan	61
+罗布林卡	luo bu lin ka	57
+马蹄寺石窟	ma ti si shi ku	76
+麦积山石窟	mai ji shan shi ku	74
+弥勒净土变	mi le jing tu bian	59
+磨崖佛	mo ya fo	63
+目连救母	mu lian jiu mu	48
+奈良大佛	nai liang da fo	90
+尼陀那	ni tuo na	49
+拈古	nian gu	36
+毗佛略	pi fo lue	31
+毗婆沙	pi po sha	30
+譬喻	pi yu	3
+普拉克利特语	pu la ke li te yu	13
+七佛偈碑亭	qi fo ji bei ting	128
+七佛通戒偈	qi fo tong jie ji	53
+佉留文	qu liu wen	39
+莎昆妲罗	sha kun da luo	14
+剡溪石佛	shan xi shi fo	82
+圣教序	sheng jiao xu	11
+声明	sheng ming	7
+石佛	shi fo	109
+石窟寺院	shi ku si yuan	108
+石钟山石窟	shi zhong shan shi ku	107
+水宁寺摩崖造像	shui ning si mo ya zao xiang	114
+四睡图	si shui tu	111
+颂古	song gu	10
+檀像	tan xiang	58
+唐蕃会盟碑	tang bo hui meng bei	81
+天龙山石窟	tian long shan shi ku	119
+天梯山石窟	tian ti shan shi ku	120
+吐火罗语	tu huo luo yu	46
+驼山石窟	tuo shan shi ku	64
+万佛堂石窟	wan fo tang shi ku	67
+文殊山石窟	wen shu shan shi ku	115
+吴哥寺	wu ge si	93
+吴哥王城	wu ge wang cheng	92
+五山文学	wu shan wen xue	51
+锡克沁千佛洞	xi ke qin qian fo dong	62
+西藏文	xi zang wen	44
+香偈	xiang ji	25
+响堂山石窟	xiang tang shan shi ku	55
+香语	xiang yu	24
+修多罗	xiu duo luo	23
+须弥山石窟	xu mi shan shi ku	69
+一刀三礼	yi dao san li	130
+一光三尊	yi guang san zun	129
+伊吕波歌	yi lv bo ge	47
+音声佛事	yin sheng fo shi	26
+优波提舍	you bo ti she	8
+优陀那	you tuo na	9
+玉函山石窟	yu han shan shi ku	110
+榆林窟	yu lin ku	68
+云冈石窟	yun gang shi ku	70
+赞	zan	1
+宅磨派	zhai mo pai	104
+旃檀瑞像	zhan tan rui xiang	79
+丈六佛	zhang liu fo	127
+重龙山摩崖造像	zhong long shan mo ya zao xiang	84
+字门	zi men	45

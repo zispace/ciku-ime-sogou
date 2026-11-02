@@ -1,0 +1,119 @@
+# 词库名称: 文刀刀--人名
+# 词库分类: 人类学
+# 词库描述: 前缀r+人名每个字的首字母
+# 词条样例: 刘忠斌、李主任、马成、孟丹江、孟华、马树杰
+# 解析词数: 112
+# 解析异常: 0
+
+卜文胜	bu wen sheng	71
+李志斌	li zhi bin	112
+李主任	li zhu ren	110
+刘忠斌	liu zhong bin	111
+刘中云	liu zhong yun	108
+卢志瑶	lu zhi yao	109
+马成	ma cheng	107
+马建杰	ma jian jie	101
+马克思	ma ke si	99
+马锐	ma rui	96
+马树杰	ma shu jie	94
+马欣本	ma xin ben	89
+马学	ma xue	91
+毛宏声	mao hong sheng	102
+茅庆彬	mao qing bin	97
+毛顺国	mao shun guo	95
+毛文龙	mao wen long	92
+茅向东	mao xiang dong	88
+毛泽东	mao ze dong	86
+孟丹江	meng dan jiang	106
+孟华	meng hua	103
+孟茜	meng qian	98
+秘书长	mi shu zhang	93
+苗勇	miao yong	87
+闵向安	min xiang an	90
+缪飞	miu fei	105
+缪光萍	miu guang ping	104
+缪建银	miu jian yin	100
+莫志祥	mo zhi xiang	85
+倪婧琼	ni jing qiong	82
+倪军	ni jun	84
+倪志玉	ni zhi yu	80
+年志梅	nian zhi mei	81
+聂明	nie ming	83
+潘虹	pan hong	77
+潘建军	pan jian jun	75
+潘月斌	pan yue bin	70
+潘正阳	pan zheng yang	68
+彭东华	peng dong hua	79
+彭刚	peng gang	78
+彭仕耀	peng shi yao	72
+彭中	peng zhong	69
+浦江	pu jiang	76
+濮敏	pu min	74
+蒲明	pu ming	73
+祁德清	qi de qing	65
+戚奕	qi yi	54
+齐跃	qi yue	53
+钱进	qian jin	61
+钱学军	qian xue jun	57
+钱忆玲	qian yi ling	50
+钱奕忠	qian yi zhong	47
+钱云霞	qian yun xia	48
+钱志刚	qian zhi gang	45
+强永和	qiang yong he	52
+乔春国	qiao chun guo	66
+秦蕾	qin lei	59
+秦瑞明	qin rui ming	58
+秦以江	qin yi jiang	51
+邱贵荣	qiu gui rong	63
+裘井岗	qiu jing gang	60
+邱旭明	qiu xu ming	56
+邱泽惠	qiu ze hui	44
+邱总	qiu zong	46
+屈传刚	qu chuan gang	67
+屈辉	qu hui	62
+屈宇	qu yu	49
+权高军	quan gao jun	64
+任汉阳	ren han yang	42
+认清形势	ren qing xing shi	55
+认识到位	ren shi dao wei	28
+任志庚	ren zhi geng	38
+戎卫林	rong wei lin	39
+汝志良	ru zhi liang	37
+阮宝国	ruan bao guo	43
+软任务	ruan ren wu	40
+阮珊	ruan shan	41
+山皓	shan hao	20
+商广宽	shang guang kuan	26
+邵江	shao jiang	12
+佘建淮	she jian huai	9
+沈柏清	shen bai qing	35
+申嘉莲	shen jia lian	6
+沈建华	shen jian hua	7
+施兵兵	shi bing bing	36
+石峰	shi feng	27
+施海满	shi hai man	17
+施海燕	shi hai yan	15
+施晖	shi hui	22
+石健	shi jian	14
+石军	shi jun	11
+施朝阳	shi zhao yang	30
+宋碧涛	song bi tao	34
+宋长健	song chang jian	33
+宋海棠	song hai tang	16
+苏会花	su hui hua	19
+孙灿兴	sun can xing	32
+孙春友	sun chun you	31
+孙丹	sun dan	29
+孙桂林	sun gui lin	25
+孙桂萍	sun gui ping	24
+孙浩	sun hao	21
+孙皓	sun hao	23
+孙厚领	sun hou ling	18
+孙家声	sun jia sheng	3
+孙建洪	sun jian hong	8
+孙建明	sun jian ming	5
+孙洁	sun jie	4
+孙锦富	sun jin fu	10
+孙娟	sun juan	13
+孙克	sun ke	2
+吴千国	wu qian guo	1

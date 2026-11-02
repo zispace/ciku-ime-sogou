@@ -1,0 +1,177 @@
+# 词库名称: 2006年汉语新词语选目~秋枫恋蝶
+# 词库分类: 语言
+# 词库描述: 若要注解，请去我搜狐博客。
+# 词条样例: 白奴、饭替、公司驻虫、灰色技能、卡神
+# 解析词数: 170
+# 解析异常: 0
+
+八荣八耻	ba rong ba chi	170
+白奴	bai nu	169
+白托	bai tuo	168
+白银书	bai yin shu	167
+半糖夫妻	ban tang fu qi	166
+抱抱团	bao bao tuan	165
+抱抱装	bao bao zhuang	164
+奔奔族	ben ben zu	163
+笔替	bi ti	162
+博斗	bo dou	161
+博客话剧	bo ke hua ju	160
+博文	bo wen	159
+草根网民	cao gen wang min	158
+车奴	che nu	157
+成考移民	cheng kao yi min	156
+城市依赖症	cheng shi yi lai zheng	155
+村证房	cun zheng fang	154
+大肚子经济	da du zi jing ji	153
+盗版党	dao ban dang	151
+倒扁	dao bian	152
+等额配比基金	deng e pei bi ji jin	150
+电话门	dian hua men	149
+电子环保亭	dian zi huan bao ting	148
+吊瓶族	diao ping zu	147
+丁宠家庭	ding chong jia ting	146
+动能车	dong neng che	145
+冻容	dong rong	144
+独二代	du er dai	143
+断背	duan bei	142
+二奶专家	er nai zhuan jia	140
+法商	fa shang	139
+返券黄牛	fan quan huang niu	138
+饭替	fan ti	137
+房魔	fang mo	136
+房奴	fang nu	135
+沸腾可乐	fei teng ke le	132
+废统	fei tong	133
+飞鱼族	fei yu zu	134
+分手代理	fen shou dai li	131
+复古学堂	fu gu xue tang	128
+福利腐败	fu li fu bai	130
+感恩红包	gan en hong bao	127
+搞笑	gao xiao	125
+高薪跳蚤	gao xin tiao zao	126
+公司驻虫	gong si zhu chong	124
+谷歌	gu ge	123
+骨性	gu xing	122
+国际高考移民	guo ji gao kao yi min	121
+国六条	guo liu tiao	120
+国十条	guo shi tiao	119
+海缆断网	hai lan duan wang	118
+海绵路	hai mian lu	117
+海啸音	hai xiao yin	116
+寒促	han cu	115
+汉芯造假事件	han xin zao jia shi jian	114
+合吃族	he chi zu	113
+红楼选秀	hong lou xuan xiu	112
+红衫军	hong shan jun	111
+换客	huan ke	110
+回购地	hui gou di	108
+灰色技能	hui se ji neng	109
+会议大使	hui yi da shi	107
+婚嫁大年	hun jia da nian	106
+急婚族	ji hun zu	105
+监控门	jian kong men	104
+奖骚扰	jiang sao rao	102
+江选	jiang xuan	103
+脚环鸡	jiao huan ji	100
+交强险	jiao qiang xian	101
+节奴	jie nu	99
+解说门	jie shuo men	98
+禁电	jin dian	97
+掘客	jue ke	96
+卡神	ka shen	95
+考霸	kao ba	94
+科研包工头	ke yan bao gong tou	93
+啃椅族	ken yi zu	92
+空调	kong tiao	91
+骷髅门	ku lou men	90
+赖校族	lai xiao zu	89
+乐活族	le huo zu	88
+梨花体	li hua ti	87
+李娅空翻	li ya kong fan	86
+两会博客	liang hui bo ke	85
+垄奴	long nu	84
+裸考	luo kao	82
+裸替	luo ti	81
+绿色产房	lv se chan fang	83
+慢活族	man huo zu	79
+美丽垃圾	mei li la ji	78
+迷卡	mi ka	77
+蜜月保姆	mi yue bao mu	76
+秒杀	miao sha	75
+明星枪手	ming xing qiang shou	74
+墓产经济	mu chan jing ji	73
+墓奴	mu nu	72
+年后饭	nian hou fan	71
+暖巢管家	nuan chao guan jia	70
+诺亚规则	nuo ya gui ze	69
+跑酷	pao ku	68
+陪拼族	pei pin zu	67
+捧车族	peng che zu	66
+拼卡	pin ka	65
+拼客	pin ke	64
+擒人节	qin ren jie	62
+轻熟女	qing shu nv	61
+穷人跑	qiong ren pao	60
+求学房	qiu xue fang	59
+群租	qun zu	58
+让票区	rang piao qu	57
+入户育婴师	ru hu yu ying shi	55
+入球	ru qiu	56
+润滑经济	run hua jing ji	54
+三失	san shi	53
+三手病	san shou bing	52
+三限房	san xian fang	51
+三支一扶	san zhi yi fu	50
+晒	shai	49
+晒客	shai ke	48
+上海社保基金案	shang hai she bao ji jin an	47
+剩女	sheng nv	46
+时代	shi dai	63
+十五细则	shi wu xi ze	45
+时歇业令	shi xie ye ling	141
+试药族	shi yao zu	43
+世宗	shi zong	44
+手机幻听症	shou ji huan ting zheng	42
+手机手	shou ji shou	41
+熟年	shu nian	40
+睡眠博客	shui mian bo ke	39
+她经济	ta jing ji	38
+痛快吧	tong kuai ba	37
+土腐败	tu fu bai	35
+图书漂移	tu shu piao yi	36
+囤房捂盘	tun fang wu pan	34
+托业	tuo ye	33
+网络晒衣族	wang luo shai yi zu	32
+威客	wei ke	31
+微笑北京	wei xiao bei jing	30
+微笑圈	wei xiao quan	29
+文化低保	wen hua di bao	28
+文替	wen ti	27
+巫毒娃娃	wu du wa wa	26
+捂盘惜售	wu pan xi shou	25
+新明星学者	xin ming xing xue zhe	24
+新中间阶层	xin zhong jian jie ceng	23
+型社会	xing she hui	80
+熊猫烧香	xiong mao shao xiang	22
+炫富	xuan fu	21
+学术超男	xue shu chao nan	20
+学业预警	xue ye yu jing	19
+压洲	ya zhou	18
+洋腐败	yang fu bai	17
+洋漂族	yang piao zu	16
+移动商街	yi dong shang jie	13
+医闹	yi nao	15
+医诉	yi su	14
+印客	yin ke	12
+游贿	you hui	11
+游戏手	you xi shou	10
+砸票	za piao	9
+择校税	ze xiao shui	8
+证奴	zheng nu	7
+职粉	zhi fen	6
+众包	zhong bao	4
+终统	zhong tong	5
+住房痛苦指数	zhu fang tong ku zhi shu	3
+祝寿螺患者	zhu shou luo huan zhe	129
+装嫩族	zhuang nen zu	2
+作弊克	zuo bi ke	1

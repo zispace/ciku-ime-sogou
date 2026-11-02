@@ -1,0 +1,61 @@
+# 词库名称: 辛弃疾词
+# 词库分类: 文学
+# 词库描述: 辛弃疾比较脍炙人口的词
+# 词条样例: 是他春带愁来、蓦然回首、灯火阑珊处、更能消几番风雨、曹刘
+# 解析词数: 54
+# 解析异常: 0
+
+爱上层楼	ai shang ceng lou	53
+八百里分麾下灸	ba bai li fen hui xia jiu	35
+把吴钩看了	ba wu gou kan le	9
+毕竟东流去	bi jing dong liu qu	48
+不知筋力衰多少	bu zhi jin li shuai duo shao	39
+曹刘	cao liu	4
+春归何处	chun gui he chu	27
+匆匆春又归去	cong cong chun you gui qu	13
+但觉新来懒上楼	dan jue xin lai lan shang lou	38
+稻花香里说丰年	dao hua xiang li shuo feng nian	23
+灯火阑珊处	deng huo lan shan chu	16
+登临意	deng lin yi	7
+更能消几番风雨	geng neng xiao ji fan feng yu	14
+弓如霹雳弦惊	gong ru pi li xian jing	32
+唤取红巾翠袖	huan qu hong jin cui xiu	11
+江晚正愁余	jiang wan zheng chou yu	47
+近来多少华发	jin lai duo shao hua fa	15
+旧时茅店社林边	jiu shi mao dian she lin bian	19
+可怜白发生	ke lian bai fa sheng	29
+可怜无数山	ke lian wu shu shan	50
+阑干拍遍	lan gan pai bian	8
+老大那堪说	lao da na kan shuo	2
+两三点雨山前	liang san dian yu shan qian	20
+了却君王天下事	liao que jun wang tian xia shi	31
+路转溪桥忽见	lu zhuan xi qiao hu jian	18
+马作的卢飞快	ma zuo de lu fei kuai	33
+梦回吹角连营	meng hui chui jiao lian ying	36
+明月别枝惊鹊	ming yue bie zhi jing que	25
+蓦然回首	mo ran hui shou	17
+男儿到死心如铁	nan er dao si xin ru tie	1
+拍手笑沙鸥	pai shou xiao sha ou	45
+七八个星天外	qi ba ge xing tian wai	21
+气吞万里如虎	qi tun wan li ru hu	6
+倩何人	qian he ren	12
+清风半夜鸣蝉	qing feng ban ye ming chan	24
+青山遮不住	qing shan zhe bu zhu	49
+却不解将愁归去	que bu jie jiang chou gui qu	26
+却道天凉好个秋	que dao tian liang hao ge qiu	52
+人道是清光更多	ren dao shi qing guang geng duo	40
+山深闻鹧鸪	shan shen wen zhe gu	46
+少年不识愁滋味	shao nian bu shi chou zi wei	54
+生子当如孙仲谋	sheng zi dang ru sun zhong mou	3
+是他春带愁来	shi ta chun dai chou lai	28
+天下英雄谁敌手	tian xia ying xiong shui di shou	5
+听取蛙声一片	ting qu wa sheng yi pian	22
+揾英雄泪	wen ying xiong lei	10
+五十弦翻塞外声	wu shi xian fan sai wai sheng	34
+西北望长安	xi bei wang chang an	51
+溪头卧剥莲蓬	xi tou wo bo lian peng	42
+一身都是愁	yi shen dou shi chou	44
+嬴得生前身后名	ying de sheng qian shen hou ming	30
+斫去桂婆娑	zhuo qu gui po suo	41
+醉里挑灯看剑	zui li tiao deng kan jian	37
+最喜小儿无赖	zui xi xiao er wu lai	43

@@ -1,0 +1,211 @@
+# 词库名称: 台湾历史事件
+# 词库分类: 历史
+# 词库描述: 台湾历史事件
+# 词条样例: 一清专案、十四名无党籍台湾省议员集体辞职事件、十信事件、八骏事件、大陈岛战役
+# 解析词数: 204
+# 解析异常: 0
+
+艾森豪威尔访问台湾	ai sen hao wei er fang wen tai wan	154
+八二三海战	ba er san hai zhan	195
+八骏事件	ba jun shi jian	192
+八六海战	ba liu hai zhan	193
+八七水灾	ba qi shui zai	194
+柏杨事件	bai yang shi jian	67
+保卫钓鱼岛运动	bao wei diao yu dao yun dong	62
+北埔事件	bei bu shi jian	152
+贝尼澳斯基事件	bei ni ao si ji shi jian	160
+滨田弥兵卫事件	bin tian mi bing wei shi jian	9
+蔡牵事件	cai qian shi jian	7
+蔡显老起义	cai xian lao qi yi	6
+蔡忠恕事件	cai zhong shu shi jian	8
+潮州事件	chao zhou shi jian	2
+陈发起义	chen fa qi yi	92
+陈鼓应事件	chen gu ying shi jian	90
+陈稜访问流求	chen leng fang wen liu qiu	89
+陈立夫等人议案	chen li fu deng ren yi an	93
+陈水扁等入狱欢送会事件	chen shui bian deng ru yu huan song hui shi jian	94
+陈文成命案	chen wen cheng ming an	96
+陈心妇仔事件	chen xin fu zi shi jian	95
+陈周全陈光爱起义	chen zhou quan chen guang ai qi yi	91
+崇武海战	chong wu hai zhan	36
+大陈岛战役	da chen dao zhan yi	187
+大湖农民起义	da hu nong min qi yi	185
+大甲大湖事件	da jia da hu shi jian	188
+大嵙崁斗争	da ke kan dou zheng	184
+大南澳事件	da nan ao shi jian	186
+戴潮春起义	dai chao chun qi yi	1
+第二次雾社事件	di er ci wu she shi jian	32
+第二次中坜事件	di er ci zhong li shi jian	33
+地图事件	di tu shi jian	138
+第一次临时户口调查	di yi ci lin shi hu kou diao cha	34
+第一次中坜事件	di yi ci zhong li shi jian	35
+抵制日本运动	di zhi ri ben yun dong	78
+钓鱼岛事件	diao yu dao shi jian	74
+东港事件	dong gang shi jian	153
+二二八起义	er er ba qi yi	200
+二林事件	er lin shi jian	199
+二一二事件	er yi er shi jian	201
+反洋教运动	fan yang jiao yun dong	158
+凤山事件	feng shan shi jian	159
+高夔事件	gao kui shi jian	47
+高雄反战暴动	gao xiong fan zhan bao dong	49
+高雄事件	gao xiong shi jian	48
+骨宗事件	gu zong shi jian	63
+关帝庙事件	guan di miao shi jian	121
+郭光侯事件	guo guang hou shi jian	46
+郭怀一起义	guo huai yi qi yi	45
+国民党退台后第一次人口普查	guo min dang tui tai hou di yi ci ren kou pu cha	76
+蛤仔难民众抗西起义	ha zi nan min zhong kang xi qi yi	18
+荷兰向台湾出售潜艇事件	he lan xiang tai wan chu shou qian ting shi jian	55
+荷兰殖民者据台	he lan zhi min zhe ju tai	54
+荷西冲突	he xi chong tu	53
+洪纪起义	hong ji qi yi	57
+胡嘉猷陈秋菊林李成抗日事件	hu jia you chen qiu ju lin li cheng kang ri shi jian	66
+湖口兵变	hu kou bing bian	17
+华航事件	hua hang shi jian	126
+黄诚起义	huang cheng qi yi	40
+黄斗奶起义	huang dou nai qi yi	42
+黄教起义	huang jiao qi yi	39
+皇民化运动	huang min hua yun dong	61
+黄位起义	huang wei qi yi	41
+黄植诚驾机起义	huang zhi cheng jia ji qi yi	38
+基隆爆炸事件	ji long bao zha shi jian	43
+蒋介石病故	jiang jie shi bing gu	22
+蒋介石杜勒斯会谈	jiang jie shi du le si hui tan	24
+蒋介石将国库财物偷运台湾	jiang jie shi jiang guo ku cai wu tou yun tai wan	21
+蒋介石在台湾编练新军	jiang jie shi zai tai wan bian lian xin jun	23
+蒋经国任国民党主席	jiang jing guo ren guo min dang zhu xi	19
+蒋经国在美遇刺事件	jiang jing guo zai mei yu ci shi jian	20
+江南命案	jiang nan ming an	120
+噍吧哖事件	jiao ba nian shi jian	3
+解除戒严	jie chu jie yan	12
+金门炮战	jin men pao zhan	75
+九二庄遂中事件	jiu er zhuang sui zhong shi jian	191
+九股美蒋武装特务窜犯大陆事件	jiu gu mei jiang wu zhuang te wu cuan fan da lu shi jian	190
+久留米油库爆炸事件	jiu liu mi you ku bao zha shi jian	183
+开放报禁	kai fang bao jin	176
+开放台湾民众赴大陆探亲	kai fang tai wan min zhong fu da lu tan qin	177
+赖唇起义	lai chun qi yi	16
+雷震案	lei zhen an	15
+李敖事件	li ao shi jian	109
+李大维驾机起义	li da wei jia ji qi yi	113
+李建兴事件	li jian xing shi jian	110
+李石林恭起义	li shi lin gong qi yi	112
+李亚频事件	li ya pin shi jian	111
+梁启超赴台	liang qi chao fu tai	26
+林本源制糖会社事件	lin ben yuan zhi tang hui she shi jian	85
+林大北起义	lin da bei qi yi	87
+林圮埔起义	lin pi pu qi yi	83
+林瓶起义	lin ping qi yi	80
+林少猫事件	lin shao mao shi jian	86
+林爽文起义	lin shuang wen qi yi	79
+林武力学生起义	lin wu li xue sheng qi yi	81
+林永春起义	lin yong chun qi yi	84
+林宅血案	lin zhai xue an	82
+刘德杓起义	liu de biao qi yi	122
+六甲事件	liu jia shi jian	156
+刘却起义	liu que qi yi	123
+六三法撤废运动	liu san fa che fei yun dong	157
+刘自然事件	liu zi ran shi jian	124
+麻豆社抗荷起义	ma dou she kang he qi yi	31
+美船罗发号事件	mei chuan luo fa hao shi jian	58
+美丽岛事件	mei li dao shi jian	59
+苗栗事件	miao li shi jian	88
+民族主义事件	min zu zhu yi shi jian	141
+南投起义	nan tou qi yi	65
+派兵进驻南沙	pai bing jin zhu nan sha	56
+彭明敏事件	peng ming min shi jian	25
+埔里社事件	pu li she shi jian	52
+朴仔脚事件	pu zi jiao shi jian	139
+旗山事件	qi shan shi jian	5
+浅野水泥工厂罢工	qian ye shui ni gong chang ba gong	70
+清朝设置台湾府	qing chao she zhi tai wan fu	27
+清郑和谈	qing zheng he tan	28
+犬羊祸	quan yang huo	168
+日本语中心运动	ri ben yu zhong xin yun dong	161
+扫黑运动	sao hei yun dong	131
+扫黄专案	sao huang zhuan an	132
+施九缎起义	shi jiu duan qi yi	60
+十三颗将星陨落事件	shi san ke jiang xing yun luo shi jian	198
+十四名无党籍台湾省议员集体辞职事件	shi si ming wu dang ji tai wan sheng yi yuan ji ti ci zhi shi jian	197
+十信事件	shi xin shi jian	196
+私立台阳中学事件	si li tai yang zhong xue shi jian	102
+苏澳渔民事件	su ao yu min shi jian	115
+孙立人事件	sun li ren shi jian	117
+太鲁阁斗争	tai lu ge dou zheng	169
+太平公学事件	tai ping gong xue shi jian	170
+台湾重归中国版图	tai wan chong gui zhong guo ban tu	144
+台湾当局收回红毛城	tai wan dang ju shou hui hong mao cheng	148
+台湾国民党当局代表被逐出联合国	tai wan guo min dang dang ju dai biao bei zhu chu lian he guo	146
+台湾建省	tai wan jian sheng	145
+台湾教案	tai wan jiao an	142
+台湾抗英斗争	tai wan kang ying dou zheng	147
+台湾铁工厂全岛性同情罢工	tai wan tie gong chang quan dao xing tong qing ba gong	143
+台湾议会设置运动	tai wan yi hui she zhi yun dong	149
+台中事件	tai zhong shi jian	150
+台中一中事件	tai zhong yi zhong shi jian	151
+陶肯起义	tao ken qi yi	44
+铁国山起义	tie guo shan qi yi	51
+土库事件	tu ku shi jian	189
+吞霄社起义	tun xiao she qi yi	101
+王世杰事件	wang shi jie shi jian	180
+王哲甫案	wang zhe fu an	178
+王字事件	wang zi shi jian	179
+威里社事件	wei li she shi jian	64
+卫温诸葛直访问夷洲	wei wen zhu ge zhi fang wen yi zhou	182
+吴瑳林汶英起义	wu cuo lin wen ying qi yi	104
+吴德福事件	wu de fu shi jian	103
+五二七事件	wu er qi shi jian	172
+五二事件	wu er shi jian	173
+五二四事件	wu er si shi jian	171
+吴福生起义	wu fu sheng qi yi	105
+吴国桢事件	wu guo zhen shi jian	108
+吴球起义	wu qiu qi yi	107
+雾社事件	wu she shi jian	14
+毋忘在莒运动	wu wang zai ju yun dong	155
+吴维泗起义	wu wei si qi yi	106
+五一九绿色行动	wu yi jiu lv se xing dong	174
+西班牙殖民者侵台	xi ban ya zhi min zhe qin tai	136
+惜别宴会事件	xi bie yan hui shi jian	29
+西来庵事件	xi lai an shi jian	137
+乡土文学事件	xiang tu wen xue shi jian	181
+向退职官员批售开垦地事件	xiang tui zhi guan yuan pi shou kai ken di shi jian	127
+萧佛恭事件	xiao fo gong shi jian	37
+新竹大湖事件	xin zhu da hu shi jian	11
+新庄事件	xin zhuang shi jian	10
+许成起义	xu cheng qi yi	119
+许尚杨良斌起义	xu shang yang liang bin qi yi	118
+徐廷泽驾机起义	xu ting ze jia ji qi yi	50
+杨兆事件	yang zhao shi jian	114
+一江山岛战役	yi jiang shan dao zhan yi	203
+一九事件	yi jiu shi jian	204
+宜兰矿工暴动	yi lan kuang gong bao dong	71
+一清专案	yi qing zhuan an	202
+有力者大会	you li zhe da hui	134
+有马晴信事件	you ma qing xin shi jian	133
+余登发案件	yu deng fa an jian	100
+余新民案	yu xin min an	99
+云林大惨案	yun lin da can an	175
+在押战犯武装特务和国民党县团以上党政军特人员被全部特赦释放	zai ya zhan fan wu zhuang te wu he guo min dang xian tuan yi shang dang zheng jun te ren yuan bei quan bu te she shi fang	135
+詹阿瑞黄茂松起义	zhan a rui huang mao song qi yi	13
+张丙起义	zhang bing qi yi	98
+张浩张进察访瑠求	zhang hao zhang jin cha fang liu qiu	97
+樟脑战争	zhang nao zhan zheng	4
+章太炎去台湾	zhang tai yan qu tai wan	30
+招抚琉求	zhao fu liu qiu	77
+赵明河事件	zhao ming he shi jian	68
+郑成功收复台湾	zheng cheng gong shou fu tai wan	73
+郑和至台湾	zheng he zhi tai wan	72
+芷江洽降会谈	zhi jiang qia jiang hui tan	116
+治警事件	zhi jing shi jian	69
+芝山岩事件	zhi shan yan shi jian	140
+中法台湾战争	zhong fa tai wan zhan zheng	162
+中国民主党组党运动	zhong guo min zhu dang zu dang yun dong	164
+中国统一运动	zhong guo tong yi yun dong	163
+中坜事件	zhong li shi jian	165
+中山堂事件	zhong shan tang shi jian	167
+中央民意代表机构改选	zhong yang min yi dai biao ji gou gai xuan	166
+众友会起义	zhong you hui qi yi	125
+朱濆事件	zhu fen shi jian	128
+朱宽求访异俗	zhu kuan qiu fang yi su	129
+朱一贵起义	zhu yi gui qi yi	130

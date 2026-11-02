@@ -1,0 +1,131 @@
+# 词库名称: 国外货币译名
+# 词库分类: 外语
+# 词库描述: 港元 澳门元 人民币元 圆 越南盾 日圆 基普 瑞尔 菲律宾比索 马元 新加坡元
+# 词条样例: 斯里兰卡卢比、缅元、人民币元、泰铢、马尔代夫卢比
+# 解析词数: 124
+# 解析异常: 0
+
+阿尔及利亚第纳尔	a er ji li ya di na er	28
+阿富汗尼	a fu han ni	107
+阿根廷比索	a gen ting bi suo	35
+阿曼里亚尔	a man li ya er	97
+爱尔兰镑	ai er lan bang	71
+埃及镑	ai ji bang	32
+埃斯库多	ai si ku duo	68
+澳大利亚元	ao da li ya yuan	92
+奥地利先令	ao di li xian ling	77
+澳门元	ao men yuan	123
+巴巴多斯元	ba ba duo si yuan	45
+巴哈马元	ba ha ma yuan	50
+巴基斯坦卢比	ba ji si tan lu bi	110
+巴拉圭瓜拉尼	ba la gui gua la ni	34
+巴林第纳尔	ba lin di na er	99
+巴拿马巴波亚	ba na ma ba bo ya	52
+比利时法郎	bi li shi fa lang	74
+比塞塔	bi sai ta	69
+冰岛克朗	bing dao ke lang	87
+博利瓦	bo li wa	43
+玻利维亚比索	bo li wei ya bi suo	37
+布隆迪法郎	bu long di fa lang	8
+赤道几内亚埃奎勒	chi dao ji nei ya ai kui le	16
+丹麦克朗	dan mai ke lang	86
+德拉马克	de la ma ke	61
+多米尼加比索	duo mi ni jia bi suo	47
+法拉西	fa la xi	24
+法郎	fa lang	70
+非共体法郎	fei gong ti fa lang	25
+斐济元	fei ji yuan	90
+菲律宾比索	fei lv bin bi suo	117
+芬兰马克	fen lan ma ke	83
+福林	fu lin	79
+港元	gang yuan	124
+格查尔	ge cha er	57
+哥伦比亚比索	ge lun bi ya bi suo	44
+哥斯达黎加科朗	ge si da li jia ke lang	53
+古巴比索	gu ba bi suo	51
+古德	gu de	48
+圭亚那元	gui ya na yuan	42
+荷兰盾	he lan dun	75
+吉布提法郎	ji bu ti fa lang	14
+几内亚比索	ji nei ya bi suo	23
+几内亚西里	ji nei ya xi li	22
+基普	ji pu	119
+加元	jia yuan	60
+捷克克朗	jie ke ke lang	80
+津巴布韦元	jin ba bu wei yuan	2
+卡塔尔里亚尔	ka ta er li ya er	98
+科多巴	ke duo ba	54
+科摩罗法郎	ke mo luo fa lang	1
+科威特第纳尔	ke wei te di na er	100
+肯尼亚先令	ken ni ya xian ling	12
+兰特	lan te	15
+利昂	li ang	21
+黎巴嫩镑	li ba nen bang	103
+利比里亚元	li bi li ya yuan	20
+利比亚第纳尔	li bi ya di na er	31
+里拉	li la	67
+列弗	lie fu	63
+列克	lie ke	62
+列伊	lie yi	64
+卢比	lu bi	109
+卢布	lu bu	82
+卢森堡法郎	lu sen bao fa lang	73
+卢旺达法郎	lu wang da fa lang	9
+伦皮拉	lun pi la	55
+马达加斯加法郎	ma da jia si jia fa lang	5
+马尔代夫卢比	ma er dai fu lu bi	111
+马耳他镑	ma er ta bang	66
+马克	ma ke	78
+马元	ma yuan	116
+毛里求斯卢比	mao li qiu si lu bi	3
+美元	mei yuan	59
+缅元	mian yuan	113
+摩洛哥迪拉姆	mo luo ge di la mu	27
+墨西哥比索	mo xi ge bi suo	58
+奈拉	nai la	18
+南斯拉夫新第纳尔	nan si la fu xin di na er	65
+尼泊尔卢比	ni bo er lu bi	108
+挪威克朗	nuo wei ke lang	85
+欧元	ou yuan	88
+人民币元	ren min bi yuan	122
+日圆	ri yuan	120
+瑞典克朗	rui dian ke lang	84
+瑞尔	rui er	118
+瑞士法郎	rui shi fa lang	76
+萨尔瓦多科朗	sa er wa duo ke lang	56
+塞地	sai di	19
+塞浦路斯镑	sai pu lu si bang	93
+塞舌尔卢比	sai she er lu bi	4
+斯里兰卡卢比	si li lan ka lu bi	112
+苏丹镑	su dan bang	30
+苏克雷	su ke lei	39
+苏里南盾	su li nan dun	41
+所罗门元	suo luo men yuan	89
+索马里先令	suo ma li xian ling	13
+泰铢	tai zhu	114
+坦桑尼亚先令	tan sang ni ya xian ling	10
+特立尼达多巴哥元	te li ni da duo ba ge yuan	46
+土耳其镑	tu er qi bang	94
+突尼斯第纳尔	tu ni si di na er	29
+乌干达先令	wu gan da xian ling	11
+乌吉亚	wu ji ya	26
+乌拉圭新比索	wu la gui xin bi suo	33
+新加坡元	xin jia po yuan	115
+新克鲁赛罗	xin ke lu sai luo	38
+新索尔	xin suo er	40
+新西兰元	xin xi lan yuan	91
+叙利亚镑	xu li ya bang	104
+亚尔	ya er	101
+牙买加元	ya mai jia yuan	49
+也门第纳尔	ye men di na er	95
+也门里亚尔	ye men li ya er	96
+伊拉克第纳尔	yi la ke di na er	105
+伊朗里亚尔	yi lang li ya er	106
+英镑	ying bang	72
+约旦第纳尔	yue dan di na er	102
+越南盾	yue nan dun	121
+赞比亚克瓦查	zan bi ya ke wa cha	6
+扎伊尔	zha yi er	7
+智利比索	zhi li bi suo	36
+中非金融合作法郎	zhong fei jin rong he zuo fa lang	17
+兹罗提	zi luo ti	81

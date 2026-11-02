@@ -1,0 +1,197 @@
+# 词库名称: 中国古代史词库
+# 词库分类: 历史
+# 词库描述: 中国古代史名词
+# 词条样例: 周、汉、隋、唐、辽
+# 解析词数: 190
+# 解析异常: 0
+
+安史之乱	an shi zhi luan	88
+八旗制度	ba qi zhi du	57
+八王之乱	ba wang zhi luan	99
+八字军抗金	ba zi jun kang jin	32
+百家争鸣	bai jia zheng ming	112
+白莲教起义	bai lian jiao qi yi	23
+北朝	bei chao	165
+北京保卫战	bei jing bao wei zhan	29
+北京人	bei jing ren	151
+杯酒释兵权	bei jiu shi bing quan	37
+北宋	bei song	162
+北宋东京	bei song dong jing	74
+北魏均田制	bei wei jun tian zhi	43
+曹魏屯田制	cao wei tun tian zhi	46
+察举征辟制	cha ju zheng pi zhi	49
+澶渊之盟	chan yuan zhi meng	80
+厂卫	chang wei	156
+陈桥兵变	chen qiao bing bian	81
+陈胜吴广起义	chen sheng wu guang qi yi	20
+城濮之战	cheng pu zhi zhan	119
+赤壁之战	chi bi zhi zhan	100
+楚汉战争	chu han zhan zheng	109
+春秋	chun qiu	174
+达鲁花赤	da lu hua chi	69
+大禹治水	da yu zhi shui	123
+党锢之祸	dang gu zhi huo	103
+东汉	dong han	170
+东晋	dong jin	167
+东林党	dong lin dang	130
+都江堰	du jiang yan	146
+敦煌莫高窟	dun huang mo gao ku	39
+阿房宫	e pang gong	144
+二里头文化	er li tou wen hua	51
+藩镇割据	fan zhen ge ju	87
+方腊起义	fang la qi yi	77
+淝水之战	fei shui zhi zhan	96
+分封制	fen feng zhi	149
+焚书坑儒	fen shu keng ru	111
+府兵制	fu bing zhi	138
+改土归流	gai tu gui liu	56
+甘露之变	gan lu zhi bian	85
+庚戌之变	geng xu zhi bian	64
+官渡之战	guan du zhi zhan	101
+国人暴动	guo ren bao dong	120
+海上之盟	hai shang zhi meng	76
+汉	han	186
+合纵连横	he zong lian heng	113
+鸿门宴	hong men yan	143
+侯景之乱	hou jing zhi luan	95
+宦官专权	huan guan zhuan quan	84
+黄巢起义	huang chao qi yi	83
+黄巾起义	huang jin qi yi	102
+黄天荡战役	huang tian dang zhan yi	31
+火药用于军事	huo yao yong yu jun shi	13
+活字印刷术	huo zi yin shua shu	33
+甲骨文	jia gu wen	150
+交子和会子	jiao zi he hui zi	36
+节度使	jie du shi	135
+金	jin	180
+晋	jin	185
+金瓶掣签	jin ping che qian	54
+金文	jin wen	175
+靖康之耻	jing kang zhi chi	75
+荆轲刺秦王	jing ke ci qin wang	50
+靖难之役	jing nan zhi yi	66
+井田制	jing tian zhi	148
+九品中正制	jiu pin zhong zheng zhi	45
+均田制和租庸调制	jun tian zhi he zu yong diao zhi	2
+郡县制	jun xian zhi	145
+开元之治	kai yuan zhi zhi	89
+开凿大运河	kai zao da yun he	42
+科举制	ke ju zhi	136
+蓝田人	lan tian ren	152
+里甲制度	li jia zhi du	67
+李悝变法	li kui bian fa	117
+骊山陵和兵马俑	li shan ling he bing ma yong	9
+两税法	liang shui fa	134
+辽	liao	181
+绿林赤眉起义	lu lin chi mei qi yi	17
+洛阳石窟	luo yang shi ku	93
+马王堆汉墓	ma wang dui han mu	47
+弭兵大会	mi bing da hui	118
+明	ming	178
+明代小说	ming dai xiao shuo	59
+明代资本主义萌芽	ming dai zi ben zhu yi meng ya	1
+明末农民战争	ming mo nong min zhan zheng	11
+明南京	ming nan jing	129
+明清北京	ming qing bei jing	58
+南朝	nan chao	166
+南书房和军机处	nan shu fang he jun ji chu	4
+南宋	nan song	161
+南宋临安	nan song lin an	71
+内阁与大学士	nei ge yu da xue shi	12
+尼布楚条约	ni bu chu tiao yue	22
+牛李党争	niu li dang zheng	86
+盘庚迁殷	pan geng qian yin	122
+平定三藩之乱	ping ding san fan zhi luan	10
+戚继光抗倭	qi ji guang kang wo	28
+乾嘉学派	qian jia xue pai	53
+怯薛	qie xue	158
+秦	qin	187
+清	qing	177
+清代小说	qing dai xiao shuo	52
+庆历新政	qing li xin zheng	79
+青铜器	qing tong qi	147
+萨尔浒之战	sa er hu zhi zhan	27
+三公九卿	san gong jiu qing	107
+三省六部制	san sheng liu bu zhi	40
+三饷加派	san xiang jia pai	60
+三征噶尔丹	san zheng ga er dan	25
+三征高丽	san zheng gao li	92
+山顶洞人	shan ding dong ren	125
+商	shang	189
+商鞅变法	shang yang bian fa	115
+绍兴和议	shao xing he yi	72
+十六国	shi liu guo	139
+石器时代	shi qi shi dai	127
+丝绸之路	si chou zhi lu	104
+四书五经	si shu wu jing	114
+宋	song	182
+宋词	song ci	160
+宋江起义	song jiang qi yi	78
+算缗和告缗	suan min he gao min	48
+隋	sui	184
+隋末农民起义	sui mo nong min qi yi	14
+孙恩卢循起义	sun en lu xun qi yi	16
+摊丁入亩	tan ding ru mu	55
+唐	tang	183
+唐长安	tang chang an	132
+唐律疏议	tang lv shu yi	90
+唐三彩	tang san cai	133
+唐诗	tang shi	163
+吐蕃	tu bo	164
+土木之变	tu mu zhi bian	65
+推恩令	tui en ling	141
+万里长城	wan li chang cheng	110
+晚明三案	wan ming san an	61
+王安石变法	wang an shi bian fa	34
+王莽改制	wang mang gai zhi	105
+王小波李顺起义	wang xiao bo li shun qi yi	8
+卫所制度	wei suo zhi du	68
+文字狱	wen zi yu	128
+吴楚七国之乱	wu chu qi guo zhi luan	19
+五代十国	wu dai shi guo	82
+五胡	wu hu	168
+吴起变法	wu qi bian fa	116
+武王伐纣	wu wang fa zhou	121
+西汉	xi han	172
+西晋	xi jin	169
+西夏	xi xia	159
+西周	xi zhou	176
+夏	xia	190
+孝文帝改革	xiao wen di gai ge	44
+行省制度	xing sheng zhi du	70
+匈奴	xiong nu	171
+玄武门之变	xuan wu men zhi bian	41
+削藩策	xue fan ce	142
+雅克萨之战	ya ke sa zhi zhan	26
+郾城大捷	yan cheng da jie	73
+阉党	yan dang	155
+盐铁会议	yan tie hui yi	106
+仰韶文化	yang shao wen hua	126
+尧舜禅让	yao shun shan rang	124
+一条鞭法	yi tiao bian fa	62
+营建东都洛阳	ying jian dong du luo yang	15
+永嘉之乱	yong jia zhi luan	98
+鱼鳞图册	yu lin tu ce	63
+元	yuan	179
+元大都	yuan da du	131
+元末红巾军起义	yuan mo hong jin jun qi yi	6
+元谋人	yuan mou ren	153
+元曲	yuan qu	157
+约法三章	yue fa san zhang	108
+云冈石窟	yun gang shi ku	94
+造纸术	zao zhi shu	140
+战国	zhan guo	173
+占田课田和户调制	zhan tian ke tian he hu tiao zhi	3
+张骞出使西域	zhang qian chu shi xi yu	18
+赵州桥	zhao zhou qiao	137
+贞观之治	zhen guan zhi zhi	91
+郑成功收复台湾	zheng cheng gong shou fu tai wan	5
+郑和下西洋	zheng he xia xi yang	30
+指南针用于航海	zhi nan zhen yong yu hang hai	7
+支移和折变	zhi yi he zhe bian	35
+钟相杨幺起义	zhong xiang yang yao qi yi	21
+周	zhou	188
+周世宗改革	zhou shi zong gai ge	38
+总督和巡抚	zong du he xun fu	24
+宗法制	zong fa zhi	154
+祖逖北伐	zu ti bei fa	97

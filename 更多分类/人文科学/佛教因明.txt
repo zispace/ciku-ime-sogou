@@ -1,0 +1,80 @@
+# 词库名称: 佛教因明
+# 词库分类: 宗教
+# 词库描述: 佛教因明学名词术语
+# 词条样例: 三十三过、四不成过、四相违因、一分、同品
+# 解析词数: 73
+# 解析异常: 0
+
+比量	bi liang	63
+比量相违过	bi liang xiang wei guo	62
+遍是宗法性	bian shi zong fa xing	2
+表诠	biao quan	27
+不离过	bu li guo	67
+差别	cha bie	42
+倒离	dao li	23
+法差别相违因	fa cha bie xiang wei yin	28
+法自相相违因	fa zi xiang xiang wei yin	29
+非人	fei ren	25
+合作法	he zuo fa	52
+极成	ji cheng	3
+九句因	jiu ju yin	72
+俱不成过	ju bu cheng guo	21
+俱不极成过	ju bu ji cheng guo	20
+俱不遣	ju bu qian	22
+离作法	li zuo fa	51
+量	liang	5
+两俱不成过	liang ju bu cheng guo	35
+量论	liang lun	4
+六不定过	liu bu ding guo	64
+六因	liu yin	65
+能别不极成过	neng bie bu ji cheng guo	11
+能立	neng li	14
+能立不遣	neng li bu qian	15
+能立法不成	neng li fa bu cheng	12
+七因明	qi yin ming	73
+全分	quan fen	58
+三量	san liang	70
+三十三过	san shi san guo	69
+三支作法	san zhi zuo fa	68
+世间相违过	shi jian xiang wei guo	61
+十四过类	shi si guo lei	71
+似比量	si bi liang	39
+四不成过	si bu cheng guo	60
+似能破	si neng po	38
+似现量	si xian liang	37
+四相违因	si xiang wei yin	59
+似宗九过	si zong jiu guo	36
+随一不成过	sui yi bu cheng guo	1
+所别不极成过	suo bie bu ji cheng guo	30
+所立	suo li	13
+所依不成过	suo yi bu cheng guo	31
+同法喻	tong fa yu	55
+同类因	tong lei yin	54
+同品	tong pin	56
+同品定有性	tong pin ding you xing	53
+无合	wu he	8
+五支作法	wu zhi zuo fa	66
+现量相违过	xian liang xiang wei guo	10
+相符极成过	xiang fu ji cheng guo	24
+一分	yi fen	57
+异品遍无性	yi pin bian wu xing	6
+因	yin	50
+因明八门	yin ming ba men	46
+因明学	yin ming xue	48
+因三相	yin san xiang	49
+因十四过	yin shi si guo	47
+有法差别相违因	you fa cha bie xiang wei yin	44
+有法自相相违因	you fa zi xiang xiang wei yin	45
+犹豫不成过	you yu bu cheng guo	7
+喻	yu	9
+遮诠	zhe quan	26
+真能立	zhen neng li	19
+真能破	zhen neng po	18
+真唯识量	zhen wei shi liang	16
+真现量	zhen xian liang	17
+自教相违过	zi jiao xiang wei guo	41
+自性	zi xing	43
+自语相违过	zi yu xiang wei guo	40
+宗体	zong ti	34
+宗同品	zong tong pin	33
+宗异品	zong yi pin	32

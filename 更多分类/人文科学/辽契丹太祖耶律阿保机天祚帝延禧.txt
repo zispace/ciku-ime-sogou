@@ -1,0 +1,129 @@
+# 词库名称: 辽 契丹 太祖 耶律阿保机 天祚帝 延禧
+# 词库分类: 历史
+# 词库描述: qq 2405168 辽朝 或称大辽或辽国，又称契丹，简称辽，是由契丹人建立的中国历史上的一个少数民族政权。辽朝的原名为契丹国，于916年建立，开国君主为辽太祖耶律阿保机，947年定国号为“辽”，983年曾复更名“契丹”，1066年恢复国号“辽”，直到1125年辽为金所灭
+# 词条样例: 耶律阿保机、耶律延禧、道宗、天祚帝、东临北海
+# 解析词数: 122
+# 解析异常: 0
+
+阿保机创建	a bao ji chuang jian	88
+白龙堆沙漠	bai long dui sha mo	105
+半个世纪	ban ge shi ji	56
+北至克鲁伦河	bei zhi ke lu lun he	104
+渤海国	bo hai guo	76
+采取奴隶制的	cai qu nu li zhi de	27
+才有一个	cai you yi ge	20
+澶渊之盟	chan yuan zhi meng	61
+此后不再有	ci hou bu zai you	59
+此后继续	ci hou ji xu	81
+大的战事	da de zhan shi	58
+带兵南侵	dai bing nan qin	63
+到兴宗	dao xing zong	53
+道宗	dao zong	113
+道宗时期	dao zong shi qi	52
+的发展经过	de fa zhan jing guo	32
+的结果	de jie guo	16
+的起义	de qi yi	47
+的全盛时期	de quan sheng shi qi	54
+的统治	de tong zhi	65
+的统治地位	de tong zhi di wei	38
+等技术都	deng ji shu dou	2
+等九代	deng jiu dai	111
+东北迄	dong bei qi	101
+东临北海	dong lin bei hai	109
+东灭	dong mie	77
+对中原制度	dui zhong yuan zhi du	13
+多方面削弱奴隶制	duo fang mian xue ruo nu li zhi	67
+鄂尔昆河	e er kun he	103
+反抗辽朝	fan kang liao chao	48
+封建化改革	feng jian hua gai ge	17
+妇产医科	fu chan yi ke	4
+甘肃北界	gan su bei jie	96
+甘州回鹘	gan zhou hui hu	78
+各族人民	ge zu ren min	49
+国力主要	guo li zhu yao	29
+汉制	han zhi	11
+河北白沟河	he bei bai gou he	98
+很快取代了	hen kuai qu dai le	40
+皇室内部	huang shi nei bu	51
+几个不同的阶段	ji ge bu tong de jie duan	31
+及今	ji jin	97
+建立后	jian li hou	42
+建立军队	jian li jun dui	85
+较大的发展	jiao da de fa zhan	19
+较为缓慢	jiao wei huan man	23
+接连打败辽王朝	jie lian da bai liao wang chao	41
+今阿尔泰山	jin a er tai shan	107
+今新疆	jin xin jiang	106
+进一步吸收	jin yi bu xi shou	12
+金政权	jin zheng quan	43
+经过世宗	jing guo shi zong	72
+经济发展	jing ji fa zhan	24
+景宗	jing zong	116
+具有较高水平	ju you jiao gao shui ping	1
+历太祖	li tai zu	118
+连绵不断	lian mian bu duan	46
+两国各守旧界	liang guo ge shou jiu jie	60
+辽朝得	liao chao de	15
+辽朝的经济	liao chao de jing ji	21
+辽代社会经济	liao dai she hui jing ji	33
+辽国的	liao guo de	9
+辽亡	liao wang	34
+辽王朝	liao wang chao	45
+辽与北宋对峙	liao yu bei song dui zhi	95
+辽在东北	liao zai dong bei	39
+掠夺式经济	lue duo shi jing ji	26
+穆宗	mu zong	117
+南接山西北部	nan jie shan xi bei bu	99
+南占	nan zhan	75
+年圣宗继位	nian sheng zong ji wei	69
+年天祚帝	nian tian zuo di	37
+年为金所灭	nian wei jin suo mie	91
+奴隶制国家	nu li zhi guo jia	87
+其间他	qi jian ta	64
+其疆域	qi jiang yu	110
+其针灸	qi zhen jiu	6
+前期由于	qian qi you yu	30
+切脉诊法	qie mai zhen fa	5
+确定皇权世袭	que ding huang quan shi xi	86
+确立封建制	que li feng jian zhi	66
+日见衰败	ri jian shuai bai	44
+色楞格河流域	se leng ge he liu yu	102
+圣宗	sheng zong	115
+圣宗在位	sheng zong zai wei	57
+是辽朝	shi liao chao	55
+使辽初	shi liao chu	25
+尸体防腐	shi ti fang fu	3
+是统治	shi tong zhi	94
+实行一系列改革	shi xing yi xi lie gai ge	68
+始于太祖	shi yu tai zu	122
+太宗死后	tai zong si hou	73
+太宗统治时期	tai zong tong zhi shi qi	89
+逃往西夏途中	tao wang xi xia tu zhong	36
+天祚帝	tian zuo di	112
+外兴安岭南麓	wai xing an ling nan lu	100
+为金兵追获	wei jin bing zhui huo	35
+西打倒	xi da dao	79
+西至金山	xi zhi jin shan	108
+向外扩张	xiang wai kuo zhang	80
+兴宗	xing zong	114
+修建都城	xiu jian du cheng	83
+燕云十六州	yan yun shi liu zhou	74
+燕云十六州后	yan yun shi liu zhou hou	14
+也很显著	ye hen xian zhu	7
+耶律阿保机	ye lv a bao ji	121
+耶律延禧	ye lv yan xi	119
+一个王朝	yi ge wang chao	92
+医学成就	yi xue cheng jiu	8
+一再发生	yi zai fa sheng	71
+用于向外扩张	yong yu xiang wai kuo zhang	28
+与宋订立	yu song ding li	62
+在太祖	zai tai zu	90
+这无疑是	zhe wu yi shi	18
+政变频繁	zheng bian pin fan	50
+争夺皇权战争	zheng duo huang quan zhan zheng	70
+直到辽圣宗时期	zhi dao liao sheng zong shi qi	22
+制定法律	zhi ding fa lv	84
+制造文字	zhi zao wen zi	82
+中国北部的	zhong guo bei bu de	93
+终于天祚帝	zhong yu tian zuo di	120
+逐渐完备	zhu jian wan bei	10

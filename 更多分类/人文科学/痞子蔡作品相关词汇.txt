@@ -1,0 +1,130 @@
+# 词库名称: 痞子蔡作品相关词汇
+# 词库分类: 流行作品
+# 词库描述: 蔡智恒（痞子蔡）的小说和出现的人物
+# 词条样例: 爱尔兰咖啡、并不使我的声音变小、蔡志鸿、蔡智宏、曹礼嫣、草食性恐龙
+# 解析词数: 123
+# 解析异常: 0
+
+阿妹	a mei	120
+阿泰	a tai	119
+阿智	a zhi	118
+啊智	a zhi	121
+爱尔兰爱尔兰爱你的兰	ai er lan ai er lan ai ni de lan	117
+爱尔兰咖啡	ai er lan ka fei	116
+板仓雨子	ban cang yu zi	115
+并不使我的声音变小	bing bu shi wo de sheng yin bian xiao	114
+并不使我的舞步停住	bing bu shi wo de wu bu ting zhu	113
+不是你惊异的眼神	bu shi ni jing yi de yan shen	112
+蔡桑	cai sang	111
+蔡智恒	cai zhi heng	109
+蔡志鸿	cai zhi hong	110
+蔡智宏	cai zhi hong	108
+蔡智渊	cai zhi yuan	107
+曹礼嫣	cao li yan	106
+草食性恐龙	cao shi xing kong long	105
+诧异也好	cha yi ye hao	104
+诚品书店	cheng pin shu dian	103
+池塘男孩	chi tang nan hai	102
+传水球	chuan shui qiu	101
+大笨鸟	da ben niao	100
+大石辣儿	da shi la er	99
+大栅栏	da shi lan	98
+第一次的亲密接触	di yi ci de qin mi jie chu	97
+第一次亲密接触	di yi ci qin mi jie chu	96
+而是我被当的流力	er shi wo bei dang de liu li	95
+而是我飞扬的心	er shi wo fei yang de xin	94
+方荃	fang quan	93
+富冈之花	fu gang zhi hua	92
+过儿	guo er	91
+回眸	hui mou	90
+慧珊	hui shan	89
+江边的大笨鸟	jiang bian de da ben niao	87
+将太平洋的水全部倒出	jiang tai ping yang de shui quan bu dao chu	88
+浇不熄我对你的爱情之火	jiao bu xi wo dui ni de ai qing zhi huo	21
+檞寄生	jie ji sheng	123
+惊讶也罢	jing ya ye ba	84
+鲸鱼女孩	jing yu nv hai	86
+鲸鱼女孩池塘男孩	jing yu nv hai chi tang nan hai	85
+橘子学姐	ju zi xue jie	1
+柯志宏	ke zhi hong	83
+孔雀森林	kong que sen lin	82
+李伯森	li bo sen	81
+李珊蓝	li shan lan	80
+凉凉	liang liang	79
+林明菁	lin ming jing	78
+六号美女	liu hao mei nv	75
+刘伟亭	liu wei ting	77
+柳苇庭	liu wei ting	76
+洛神红茶	luo shen hong cha	73
+绿岛小夜曲	lv dao xiao ye qu	74
+曼特宁咖啡	man te ning ka fei	72
+拿铁咖啡	na tie ka fei	71
+你投过来一样的眼神	ni tou guo lai yi yang de yan shen	68
+你真的是欠骂	ni zhen de shi qian ma	67
+暖暖	nuan nuan	66
+痞子蔡	pi zi cai	65
+秦暖暖	qin nuan nuan	64
+请问您要哪种咖啡	qing wen nin yao na zhong ka fei	62
+请问要点茶或咖啡	qing wen yao dian cha huo ka fei	61
+轻舞飞扬	qing wu fei yang	63
+去死吧茱丽叶	qu si ba zhu li ye	60
+饶雪漫	rao xue man	59
+容安	rong an	58
+肉食性恐龙	rou shi xing kong long	57
+如果我还有一天的寿命	ru guo wo hai you yi tian de shou ming	56
+如果我有一千万	ru guo wo you yi qian wan	55
+如果我有一双翅膀	ru guo wo you yi shuang chi bang	54
+疏洪道	shu hong dao	53
+水中的孤坟	shui zhong de gu fen	52
+苏宏道	su hong dao	51
+苏莉芸	su li yun	50
+宿舍被盗了	su she bei dao le	49
+宿舍失火了	su she shi huo le	48
+孙樱	sun ying	47
+所以我并不爱你	suo yi wo bing bu ai ni	46
+天仁	tian ren	44
+天仁的洛神红茶	tian ren de luo shen hong cha	43
+王克	wang ke	42
+围巾	wei jin	41
+我大声的吼着	wo da sheng de hou zhe	40
+我仿佛看到蒋公对我笑	wo fang fu kan dao jiang gong dui wo xiao	39
+我今生无法再见到你	wo jin sheng wu fa zai jian dao ni	45
+我就可以买一栋房子	wo jiu ke yi mai yi dong fang zi	38
+我们都叫她小皮	wo men dou jiao ta xiao pi	37
+我轻轻的舞着	wo qing qing de wu zhe	36
+我要从天堂飞下来看你	wo yao cong tian tang fei xia lai kan ni	70
+我有翅膀吗	wo you chi bang ma	35
+我有一千万吗	wo you yi qian wan ma	34
+我有一天的寿命吗	wo you yi tian de shou ming ma	33
+我至今没有房子	wo zhi jin mei you fang zi	32
+我至今仍不是你的女友	wo zhi jin reng bu shi ni de nv you	31
+吴驰人	wu chi ren	30
+小皮	xiao pi	29
+小雯	xiao wen	27
+小云	xiao yun	28
+辛蒂蕊拉	xin di rui la	26
+信杰	xin jie	25
+绣球	xiu qiu	24
+琇蓉	xiu rong	122
+需要加眼泪吗	xu yao jia yan lei ma	23
+杨秀枝	yang xiu zhi	22
+叶慈	ye ci	20
+叶梅桂	ye mei gui	19
+夜玫瑰	ye mei gui	17
+叶子尧	ye zi yao	18
+亦恕与珂雪	yi shu yu ke xue	15
+遗忘	yi wang	16
+因为让我度烂的	yin wei rang wo du lan de	14
+因为让我轻舞的	yin wei rang wo qing wu de	13
+虞姬	yu ji	12
+遇见自己	yu jian zi ji	9
+雨衣	yu yi	11
+雨子	yu zi	10
+在安静的教室之中	zai an jing de jiao shi zhi zhong	8
+在雪域中	zai xue yu zhong	7
+在雪域中遇见自己	zai xue yu zhong yu jian zi ji	6
+在这拥挤的人流之中	zai zhe yong ji de ren liu zhi zhong	5
+这天我就要做你的女友	zhe tian wo jiu yao zuo ni de nv you	69
+整个太平洋的水	zheng ge tai ping yang de shui	4
+滞洪池	zhi hong chi	3
+周在新	zhou zai xin	2

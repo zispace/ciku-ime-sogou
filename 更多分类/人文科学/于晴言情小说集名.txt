@@ -1,0 +1,61 @@
+# 词库名称: 于晴言情小说集名
+# 词库分类: 文学
+# 词库描述: 于晴言情小说集名
+# 词条样例: 于晴言情小说集名、假如我给你我的心、顽石也点头、小胖的异想天开
+# 解析词数: 54
+# 解析异常: 0
+
+阿宝公主	a bao gong zhu	29
+称霸武林的厨师	cheng ba wu lin de chu shi	31
+痴心只是难懂	chi xin zhi shi nan dong	12
+触不到的爱	chu bu dao de ai	43
+当男人遇上女人	dang nan ren yu shang nv ren	51
+到处是秘密	dao chu shi mi mi	52
+斗妻番外篇	dou qi fan wai pian	34
+独倾君心	du qing jun xin	1
+断指娘子	duan zhi niang zi	36
+非君莫属	fei jun mo shu	6
+凤求凰	feng qiu huang	23
+嗨偷心俏佳人	hai tou xin qiao jia ren	47
+红苹果之恋	hong ping guo zhi lian	42
+蝴蝶笨婢	hu die ben bi	50
+花呆	hua dai	38
+及时行乐	ji shi xing le	2
+吉祥娘	ji xiang niang	5
+家佛请进门	jia fo qing jin men	16
+假如我给你我的心	jia ru wo gei ni wo de xin	46
+金锁姻缘	jin suo yin yuan	27
+浪龙戏凤	lang long xi feng	25
+龙的新娘	long de xin niang	49
+没心没妒	mei xin mei du	17
+聂十郎	nie shi lang	19
+乞儿弄蝶	qi er nong die	28
+妾心璇玑	qie xin xuan ji	20
+亲密宝贝	qin mi bao bei	33
+亲亲我的爱	qin qin wo de ai	41
+请不要把眼光离开	qing bu yao ba yan guang li kai	45
+情惑那西色斯	qing huo na xi se si	13
+情意迟迟	qing yi chi chi	4
+是非分不清	shi fei fen bu qing	37
+宿命	su ming	10
+探花郎	tan hua lang	22
+天官赐福	tian guan ci fu	3
+挽泪	wan lei	9
+顽石也点头	wan shi ye dian tou	53
+万万万岁	wan wan wan sui	7
+为你收藏片片真心	wei ni shou cang pian pian zhen xin	32
+唯心而已	wei xin er yi	18
+我依然恋你如昔	wo yi ran lian ni ru xi	44
+戏潮女	xi chao nv	21
+相公爱我吗	xiang gong ai wo ma	40
+笑闹风云	xiao nao feng yun	14
+小胖的异想天开	xiao pang de yi xiang tian kai	39
+阎王且留人	yan wang qie liu ren	26
+一鸣天下	yi ming tian xia	35
+银兔姑娘	yin tu gu niang	30
+于晴言情小说集名	yu qing yan qing xiao shuo ji ming	54
+原来是你	yuan lai shi ni	48
+愿者上钩	yuan zhe shang gou	8
+只想跟你玩亲亲	zhi xiang gen ni wan qin qin	15
+追夫狂想	zhui fu kuang xiang	11
+追月	zhui yue	24

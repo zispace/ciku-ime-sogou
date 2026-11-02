@@ -1,0 +1,139 @@
+# 词库名称: 大唐帝国
+# 词库分类: 中国古代史
+# 词库描述: 隋唐专业名词
+# 词条样例: 外甥女、太穆皇后、阿舅、刘善心、宇文攸宁、长孙晟
+# 解析词数: 132
+# 解析异常: 0
+
+阿舅	a jiu	125
+阿兰	a lan	27
+阿鸾	a luan	131
+阿摩	a mo	42
+阿柔	a rou	20
+阿润	a run	48
+阿纨	a wan	11
+阿英	a ying	74
+阿萦	a ying	121
+八风	ba feng	35
+北周	bei zhou	130
+表姊	biao zi	47
+柴绍	chai shao	73
+长广公主	chang guang gong zhu	19
+长孙明漪	chang sun ming yi	60
+陈善意	chen shan yi	123
+赐姓	ci xing	99
+大德	da de	1
+大唐盛世	da tang sheng shi	67
+大义公主	da yi gong zhu	118
+道号	dao hao	36
+嫡长女	di zhang nv	109
+牒云氏	die yun shi	85
+窦毅	dou yi	103
+窦昭宁	dou zhao ning	132
+独孤	du gu	77
+独孤伽罗	du gu jia luo	97
+独孤信	du gu xin	95
+杜如晦	du ru hui	53
+段简璧	duan jian bi	23
+段纶	duan lun	24
+樊方	fan fang	66
+樊兴	fan xing	32
+房乔	fang qiao	55
+高密公主	gao mi gong zhu	26
+宫人	gong ren	113
+官奴	guan nu	30
+国葬	guo zang	29
+积庆	ji qing	31
+季晟	ji sheng	61
+家奴	jia nu	84
+近侍	jin shi	115
+堪舆	kan yu	5
+克明	ke ming	52
+乐平公主	le ping gong zhu	106
+吏部尚书	li bu shang shu	39
+李建成	li jian cheng	62
+李敏	li min	104
+李丂	li qiao	38
+里仁	li ren	40
+李世民	li shi min	70
+李玄霸	li xuan ba	2
+李渊	li yuan	79
+李月华	li yue hua	75
+李月舒	li yue shu	21
+李月溪	li yue xi	28
+刘昉	liu fang	90
+刘善心	liu shan xin	124
+刘炫	liu xuan	51
+卢贲	lu ben	112
+娘子关	niang zi guan	72
+牛弘	niu hong	41
+平阳昭公主	ping yang zhao gong zhu	71
+普六茹	pu liu ru	98
+乾伯	qian bo	94
+千金公主	qian jin gong zhu	119
+钱九陇	qian jiu long	4
+青莲	qing lian	50
+庆善宫	qing shan gong	63
+神武公	shen wu gong	101
+士圭	shi gui	65
+叔德	shu de	78
+司武上士	si wu shang shi	111
+太穆皇后	tai mu huang hou	127
+太宗	tai zong	68
+汤饼铺	tang bing pu	56
+天武	tian wu	102
+外甥女	wai sheng nv	128
+万贵妃	wan gui fei	18
+万静姝	wan jing shu	12
+卫国公	wei guo gong	96
+武帝	wu di	129
+鲜卑族	xian bei zu	86
+襄阳公主	xiang yang gong zhu	80
+晓露	xiao lu	9
+晓霜	xiao shuang	10
+小御正	xiao yu zheng	88
+协昭	xie zhao	6
+宣帝	xuan di	108
+玄龄	xuan ling	54
+玄武门之变	xuan wu men zhi bian	69
+薛仁贵	xue ren gui	33
+薛衍	xue yan	8
+阎立本	yan li ben	44
+阎立德	yan li de	45
+阎毗	yan pi	46
+颜之仪	yan zhi yi	93
+杨广	yang guang	43
+杨坚	yang jian	100
+杨丽华	yang li hua	110
+杨师道	yang shi dao	14
+杨豫之	yang yu zhi	13
+掖庭宫	ye ting gong	114
+仪同	yi tong	64
+姨丈	yi zhang	76
+永业	yong ye	3
+宇文阐	yu wen chan	83
+宇文娥英	yu wen e ying	105
+宇文明心	yu wen ming xin	49
+宇文文瑾	yu wen wen jin	81
+宇文邕	yu wen yong	126
+宇文攸宁	yu wen you ning	122
+宇文赟	yu wen yun	107
+宇文招	yu wen zhao	120
+御正下大夫	yu zheng xia dai fu	89
+御正中	yu zheng zhong	91
+元一	yuan yi	37
+云晦	yun hui	87
+章仇太翼	zhang chou tai yi	34
+张宦者	zhang huan zhe	116
+长孙晟	zhang sun sheng	117
+长孙顺德	zhang sun shun de	22
+长孙无忌	zhang sun wu ji	59
+长孙孝政	zhang sun xiao zheng	25
+赵斌	zhao bin	15
+赵慈景	zhao ci jing	17
+赵节	zhao jie	16
+中御伯	zhong yu bo	7
+朱家	zhu jia	57
+朱老翁	zhu lao weng	58
+朱满月	zhu man yue	82
+子升	zi sheng	92

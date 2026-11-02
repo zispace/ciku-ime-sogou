@@ -1,0 +1,148 @@
+# 词库名称: 武侠仙侠写作20080708
+# 词库分类: 文学
+# 词库描述: 写文章嘛，总是感觉太麻烦…… 估计最需要细胞词库的就是写文章的人了，偶用搜狗的时间并不长，自定义的短语也并不多，大家一起来补充吧~恩，主要是武侠仙侠类的
+# 词条样例: 敝帮、带挈、一柄、拍断、皮裘
+# 解析词数: 141
+# 解析异常: 0
+
+阿妈	a ma	47
+俺爸	an ba	66
+俺妈	an ma	65
+百足之虫	bai zu zhi chong	109
+扮猪吃虎	ban zhu chi hu	6
+暴退	bao tui	14
+抱元守一	bao yuan shou yi	105
+敝帮	bi bang	139
+逼得	bi de	106
+敝盟	bi meng	141
+敝派	bi pai	140
+不舍得	bu she de	50
+不相及	bu xiang ji	11
+长篇	chang pian	64
+楚江王	chu jiang wang	56
+出指	chu zhi	13
+纯武侠	chun wu xia	3
+催稿	cui gao	16
+大半夜	da ban ye	89
+打发	da fa	80
+大闺女	da gui nv	62
+大铁枪	da tie qiang	129
+带挈	dai qie	136
+丹术	dan shu	115
+刀芒	dao mang	25
+道派	dao pai	107
+得罪	de zui	94
+蝶花盟	die hua meng	96
+都市王	du shi wang	53
+短篇	duan pian	63
+方兴未艾	fang xing wei ai	134
+飞奔	fei ben	51
+肤浅	fu qian	7
+负手	fu shou	57
+福缘深厚	fu yuan shen hou	100
+干系	gan xi	93
+刚愎	gang bi	20
+够劲	gou jin	28
+棺木	guan mu	31
+国主	guo zhu	60
+寒心	han xin	49
+合卺酒	he jin jiu	120
+何在	he zai	45
+横生	heng sheng	27
+厚厚	hou hou	26
+饥餐渴饮	ji can ke yin	98
+假死	jia si	21
+剑柄	jian bing	30
+坚定	jian ding	85
+截教	jie jiao	99
+尽皆	jin jie	32
+金樽对月	jin zun dui yue	19
+惊惶	jing huang	12
+久等	jiu deng	125
+俱通	ju tong	23
+口角	kou jiao	82
+两女	liang nv	17
+灵珠	ling zhu	4
+没敢	mei gan	75
+没事	mei shi	74
+蓦得	mo de	42
+蓦地	mo di	41
+墨门	mo men	37
+魔由心生	mo you xin sheng	110
+穆贝德	mu bei de	8
+穆护	mu hu	9
+暮宿晓行	mu su xiao xing	97
+妮子	ni zi	18
+偶染风寒	ou ran feng han	137
+拍断	pai duan	130
+皮裘	pi qiu	123
+平等王	ping deng wang	52
+千夫长	qian fu chang	46
+强抢民女	qiang qiang min nv	34
+秦广王	qin guang wang	54
+轻功	qing gong	88
+清闲	qing xian	67
+觑准	qu zhun	132
+全是	quan shi	72
+儒以文非今	ru yi wen fei jin	117
+三江阁	san jiang ge	84
+上坟	shang fen	76
+商榷	shang que	90
+是不是	shi bu shi	91
+事端	shi duan	138
+世间	shi jian	71
+世事	shi shi	70
+倏得	shu de	59
+倏地	shu di	58
+谁知	shui zhi	111
+死而不僵	si er bu jiang	108
+四姐	si jie	121
+四妹	si mei	122
+随即	sui ji	40
+抬杠	tai gang	69
+檀中	tan zhong	126
+天赋秉异	tian fu bing yi	114
+天赋异秉	tian fu yi bing	113
+填坑	tian keng	124
+徒儿	tu er	79
+晚辈	wan bei	77
+未尝	wei chang	1
+文风	wen feng	22
+武版	wu ban	92
+物事	wu shi	29
+侠以武犯禁	xia yi wu fan jin	116
+纤细	xian xi	2
+想必	xiang bi	83
+小腹	xiao fu	81
+虚与委蛇	xu yu wei yi	118
+玄衣	xuan yi	39
+阳跷脉	yang qiao mai	101
+阳维脉	yang wei mai	103
+一辈子	yi bei zi	48
+一遍	yi bian	73
+一柄	yi bing	131
+疑兵之计	yi bing zhi ji	38
+一部分	yi bu fen	133
+一丁点	yi ding dian	61
+一回事	yi hui shi	24
+一模一样	yi mu yi yang	15
+一时间	yi shi jian	33
+阴跷脉	yin qiao mai	102
+阴维脉	yin wei mai	104
+有仇报仇	you chou bao chou	35
+油尽灯枯	you jin deng ku	87
+有用	you yong	78
+有冤报冤	you yuan bao yuan	36
+御下不严	yu xia bu yan	135
+渊停岳峙	yuan ting yue zhi	127
+元婴	yuan ying	5
+在侧	zai ce	43
+湛卢	zhan lu	44
+毡毯	zhan tan	10
+着急	zhao ji	86
+阵子	zhen zi	95
+正宫	zheng gong	68
+支绌	zhi chu	119
+值夜	zhi ye	128
+转轮王	zhuan lun wang	55
+赚便宜	zhuan pian yi	112

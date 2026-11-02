@@ -1,0 +1,161 @@
+# 词库名称: 常用徽州话正字
+# 词库分类: 语言学
+# 词库描述: 徽州，今安徽黄山市、绩溪县及江西婺源县。 徽語又叫徽州話，是一種分佈在新安江流域及周邊以古徽州府為核心區域的漢語方言。在相當長的時期內，被認為是吳語的一個方言，在《中國語言地圖集》出版前後它被承認是漢語中一種獨立方言，但關於其歸屬至今仍有爭議。有觀點指出，徽語與吳語、閩語共同起源于古代江東方言，現代徽語分化于吳語，吳語與徽語可被視為同屬一個方言大區。
+# 词条样例: 细风、冰冻、落雪、温暾水、夜间、先头
+# 解析词数: 154
+# 解析异常: 0
+
+挨夜边	ai ye bian	121
+苞萝	bao luo	112
+畚出	ben chu	68
+鼻孔	bi kong	25
+鼻孔水	bi kong shui	26
+鼻孔眼	bi kong yan	28
+扁荚	bian jia	116
+冰冻	bing dong	149
+伯娘	bo niang	52
+伯爷	bo ye	53
+布翼儿	bu yi er	86
+插米舅	cha mi jiu	55
+晨光早	chen guang zao	119
+吃当昼	chi dang zhou	5
+吃酒	chi jiu	6
+吃零碎	chi ling sui	1
+吃天光	chi tian guang	7
+吃烟	chi yan	4
+吃夜饭	chi ye fan	3
+大后日	da hou ri	132
+大郎	da lang	50
+打露水	da lu shui	147
+大髈	da pang	41
+大前日	da qian ri	130
+打铁个	da tie ge	61
+当昼	dang zhou	127
+弟妇	di fu	48
+弟郎	di lang	49
+点灯星	dian deng xing	84
+跌头发	die tou fa	29
+肚里痛	du li tong	22
+反手	fan shou	36
+阁板	ge ban	81
+阁楼梯	ge lou ti	73
+胳落荚	ge luo jia	27
+阁上	ge shang	83
+阁下	ge xia	82
+滚水	gun shui	142
+蛤蟆	ha ma	93
+河恨	he hen	97
+河螺扁	he luo bian	143
+红苕	hong shao	114
+后日	hou ri	133
+猴狲	hou sun	88
+鸡公	ji gong	103
+鸡母	ji mu	102
+鸡子	ji zi	101
+鸡子糕	ji zi gao	14
+嫁妮	jia ni	12
+肩膊	jian bo	38
+今日	jin ri	136
+井索	jing suo	118
+旧年	jiu nian	138
+酒酿	jiu niang	17
+舅爷	jiu ye	51
+槛窗	kan chuang	80
+拉叭布翼	la ba bu yi	85
+癞宝个	lai bao ge	92
+老朝	lao chao	54
+老太	lao tai	56
+礼拜日	li bai ri	134
+令妹	ling mei	47
+令妹夫	ling mei fu	46
+萝卜鸡子	luo bo ji zi	13
+落苏	luo su	110
+落雪	luo xue	148
+落雨	luo yu	146
+马铃芋	ma ling yu	109
+毛兔儿	mao tu er	87
+每日	mei ri	129
+门后腋	men hou ye	71
+门舌儿	men she er	72
+米羹水	mi geng shui	15
+面糊	mian hu	67
+面盆	mian pen	66
+面盆架	mian pen jia	69
+面嘴	mian zui	42
+明年	ming nian	137
+明日	ming ri	126
+姆妈	mu ma	57
+囡儿	nan er	59
+囡家	nan jia	64
+妮儿	ni er	44
+伲家	ni jia	58
+妮家	ni jia	63
+妮婿	ni xu	43
+牛栏	niu lan	75
+前几年	qian ji nian	123
+前几日	qian ji ri	128
+前日	qian ri	131
+日间	ri jian	141
+日日夜家	ri ri ye jia	124
+日头	ri tou	154
+三十夜	san shi ye	120
+烧酒	shao jiu	16
+蛇鱼	she yu	98
+生瓜	sheng gua	105
+生囡	sheng nan	11
+屎缸	shi gang	76
+十几日	shi ji ri	125
+屎窟	shi ku	32
+屎窟眼	shi ku yan	31
+顺手	shun shou	34
+丝瓜莲	si gua lian	111
+丝瓜菩	si gua pu	18
+四月荚	si yue jia	107
+酸蝎	suan xie	95
+锁匙	suo shi	79
+堂前	tang qian	77
+天光	tian guang	122
+头脑壳	tou nao ke	40
+头下颈	tou xia jing	39
+驼子	tuo zi	23
+蚊虫	wen chong	94
+温暾水	wen tun shui	144
+乌麦	wu mai	108
+物事	wu shi	65
+细白菜	xi bai cai	106
+细病	xi bing	24
+细风	xi feng	150
+细路	xi lu	145
+细米	xi mi	115
+洗面	xi mian	2
+洗面水	xi mian shui	70
+细牛	xi niu	91
+细雪	xi xue	151
+细羊	xi yang	90
+细雨	xi yu	152
+先头	xian tou	139
+小毛鬼	xiao mao gui	60
+小指指儿	xiao zhi zhi er	35
+新妇	xin fu	45
+新郎倌	xin lang guan	10
+新人	xin ren	9
+鸭子	ya zi	100
+晏饭	yan fan	20
+眼泪水	yan lei shui	30
+芫荽菜	yan sui cai	117
+洋幅儿	yang fu er	21
+舀饭	yao fan	8
+夜饭	ye fan	19
+夜间	ye jian	140
+映山红	ying shan hong	104
+鱼子	yu zi	99
+月光	yue guang	153
+灶下	zao xia	78
+折脚	zhe jiao	62
+指甲花	zhi jia hua	113
+指指头儿	zhi zhi tou er	33
+猪栏	zhu lan	74
+竹翼	zhu yi	89
+蛛蛛	zhu zhu	96
+嘴涎水	zui xian shui	37
+昨日	zuo ri	135

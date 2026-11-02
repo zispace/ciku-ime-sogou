@@ -1,0 +1,112 @@
+# 词库名称: 台湾ptt bbs 常用语
+# 词库分类: 网络流行用语
+# 词库描述: ptt.cc 是台湾最热门的交流区。 简单来说这就是台湾年轻人的火星文用语， 欢迎添加或改正！
+# 词条样例: 版标、发卡、图咧、没图没真相、五楼专业、楼正解
+# 解析词数: 105
+# 解析异常: 0
+
+阿宅	a zhai	45
+唉唉	ai ai	31
+八卦版	ba gua ban	61
+版标	ban biao	105
+北七	bei qi	16
+被水桶	bei shui tong	32
+被酸	bei suan	33
+被嘘	bei xu	34
+笨版	ben ban	60
+笨点	ben dian	80
+婊很大	biao hen da	37
+表特	biao te	43
+表特板	biao te ban	42
+补个	bu ge	52
+超爽	chao shuang	20
+超正	chao zheng	40
+承认你就是	cheng ren ni jiu shi	94
+纯推	chun tui	72
+大哭	da ku	27
+大雷	da lei	62
+打枪	da qiang	47
+大推	da tui	73
+大嘘	da xu	23
+发卡	fa ka	100
+发文不附图	fa wen bu fu tu	96
+附图	fu tu	97
+豪洨	hao xiao	19
+黑特	hei te	56
+很雷	hen lei	63
+红姨	hong yi	7
+吼吼	hou hou	30
+虎烂	hu lan	17
+机歪	ji wai	15
+捡肥皂	jian fei zao	83
+金排球	jin pai qiu	13
+金胎哥	jin tai ge	14
+禁语	jin yu	75
+就可	jiu ke	58
+就可板	jiu ke ban	57
+揪咪	jiu mi	29
+科科	ke ke	53
+可以唷	ke yi yo	84
+哭哭	ku ku	26
+狂推	kuang tui	71
+蓝蛆	lan qu	6
+老梗	lao geng	51
+楼不推不行	lou bu tui bu xing	87
+楼救援成功	lou jiu yuan cheng gong	86
+楼正解	lou zheng jie	89
+楼中肯	lou zhong ken	88
+楼专业	lou zhuan ye	90
+马囧	ma jiong	8
+没图没真相	mei tu mei zhen xiang	95
+脑残	nao can	36
+逆推	ni tui	70
+娘炮	niang pao	76
+拍拍	pai pai	25
+泣台	qi tai	1
+牵拖	qian tuo	18
+敲碗	qiao wan	93
+蛆蛆	qu qu	5
+让专业的来	rang zhuan ye de lai	92
+如果是原	ru guo shi yuan	85
+茹丝葵	ru si kui	54
+傻眼	sha yan	55
+闪光	shan guang	101
+山湿	shan shi	77
+耍笨	shua ben	35
+水啦	shui la	12
+水唷	shui yo	11
+俗辣	su la	10
+台肯	tai ken	2
+躺着也	tang zhe ye	49
+跳针	tiao zhen	3
+头嘘	tou xu	24
+图勒	tu le	99
+图咧	tu lie	98
+推爆	tui bao	69
+推签名档	tui qian ming dang	67
+推推	tui tui	74
+推文	tui wen	65
+推一下	tui yi xia	68
+挖靠	wa kao	28
+五楼专业	wu lou zhuan ye	91
+西斯	xi si	78
+笑点	xiao dian	79
+醒醒吧	xing xing ba	46
+嘘文	xu wen	64
+嘘一个	xu yi ge	22
+以下开放	yi xia kai fang	39
+有腐	you fu	102
+有股淡淡	you gu dan dan	82
+有股淡淡的哀伤	you gu dan dan de ai shang	81
+有笑有推	you xiao you tui	66
+啧啧	ze ze	21
+宅宅	zhai zhai	44
+张爸	zhang ba	104
+长知识	zhang zhi shi	59
+郑公	zheng gong	103
+政黑	zheng hei	9
+正妹	zheng mei	41
+吱吱	zhi zhi	4
+中枪	zhong qiang	48
+自婊	zi biao	38
+嘴炮	zui pao	50

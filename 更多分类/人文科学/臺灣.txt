@@ -1,0 +1,54 @@
+# 词库名称: 臺灣
+# 词库分类: 历史地理
+# 词库描述: 中打測試
+# 词条样例: 何喬遠、泰昌元年、雞籠、譽為、遞嬗
+# 解析词数: 47
+# 解析异常: 0
+
+寶島	bao dao	26
+北港	bei gang	1
+北迴歸線	bei hui gui xian	22
+被譽為	bei yu wei	36
+播遷	bo qian	15
+吹拂	chui fu	16
+大員	da yun	41
+遞嬗	di shan	32
+締造	di zao	10
+電子精密製造	dian zi jing mi zhi zao	5
+東蕃	dong fan	39
+爾後	er hou	2
+蕃薯	fan shu	23
+福爾摩沙	fu er mo sha	24
+高峻	gao jun	21
+何喬遠	he jiao yuan	46
+極高度	ji gao du	8
+雞籠	ji long	38
+雞籠山	ji long shan	37
+艱辛	jian xin	44
+精密製造	jing mi zhi zao	4
+鏡山全集	jing shan quan ji	47
+舉世稱羨	ju shi cheng xian	9
+鯤島	kun dao	25
+連雅堂	lian ya tang	42
+埋冤	mai yuan	43
+平埔族	ping pu zu	34
+迄今	qi jin	14
+侵襲	qin xi	17
+臺北	tai bei	28
+台北都會區	tai bei dou kuai qu	11
+臺北市	tai bei shi	27
+泰昌元年	tai chang yuan nian	45
+颱風	tai feng	18
+臺南	tai nan	30
+臺南市	tai nan shi	29
+臺灣	tai wan	31
+台員	tai yun	40
+通訊	tong xun	6
+外匯	wai hui	33
+西部走廊	xi bu zou lang	12
+譽為	yu wei	35
+滯留鋒	zhi liu feng	19
+執牛耳	zhi niu er	3
+製造	zhi zao	7
+諸語	zhu yu	13
+縱谷	zong gu	20

@@ -1,0 +1,219 @@
+# 词库名称: 美的修辞
+# 词库分类: 文学
+# 词库描述: 关于美的修辞词汇
+# 词条样例: 暗送秋波、细润如脂、鬓云乱洒、酥胸半掩、豆蔻华年、春半桃花
+# 解析词数: 212
+# 解析异常: 0
+
+暗送秋波	an song qiu bo	212
+暗香袭人	an xiang xi ren	211
+百般难描	bai ban nan miao	209
+白璧无暇	bai bi wu xia	207
+百媚丛生	bai mei cong sheng	136
+般般入画	ban ban ru hua	210
+半妆美人	ban zhuang mei ren	205
+闭月羞花	bi yue xiu hua	204
+鬓云乱洒	bin yun luan sa	198
+冰肌莹彻	bing ji ying che	203
+冰肌玉肤	bing ji yu fu	202
+薄粉敷面	bo fen fu mian	208
+步履轻盈	bu lv qing ying	206
+灿如春华	can ru chun hua	175
+沉鱼落雁	chen yu luo yan	188
+澄妆影于歌扇	cheng zhuang ying yu ge shan	173
+楚楚动人	chu chu dong ren	191
+楚楚衣衫	chu chu yi shan	196
+出水芙蓉	chu shui fu rong	192
+传金翠杯于素手	chuan jin cui bei yu su shou	170
+春半桃花	chun ban tao hua	194
+春光外泄	chun guang wai xie	189
+唇红齿白	chun hong chi bai	179
+淡扫蛾眉	dan sao e mei	178
+淡雅脱俗	dan ya tuo su	176
+点染曲眉	dian ran qu mei	180
+豆蔻华年	dou kou hua nian	195
+端丽冠绝	duan li guan jue	190
+婀娜小蛮	e nuo xiao man	169
+翻紫摇红	fan zi yao hong	165
+芳菲妩媚	fang fei wu mei	161
+芳香袭人	fang xiang xi ren	157
+芳馨满体	fang xin man ti	156
+粉白黛绿	fen bai dai lv	187
+粉光若腻	fen guang ruo ni	199
+粉腮红润	fen sai hong run	163
+粉藻其姿	fen zao qi zi	167
+粉妆玉琢	fen zhuang yu zhuo	151
+风风韵韵	feng feng yun yun	184
+风鬟雾鬓	feng huan wu bin	153
+风髻雾鬓	feng ji wu bin	183
+风娇水媚	feng jiao shui mei	164
+风流尔雅	feng liu er ya	154
+风流蕴藉	feng liu yun jie	182
+风情万种	feng qing wan zhong	160
+丰容靓饰	feng rong liang shi	186
+丰神冶丽	feng shen ye li	185
+丰盈窈窕	feng ying yao tiao	158
+丰姿绰约	feng zi chuo yue	168
+丰姿尽展	feng zi jin zhan	166
+丰姿冶丽	feng zi ye li	155
+浮翠流丹	fu cui liu dan	181
+芙蓉出水	fu rong chu shui	152
+光艳逼人	guang yan bi ren	149
+瑰姿艳逸	gui zi yan yi	148
+国色天香	guo se tian xiang	150
+含娇细语	han jiao xi yu	143
+含娇倚榻	han jiao yi ta	140
+含情凝睇	han qing ning di	141
+皓齿星眸	hao chi xing mou	139
+皓如凝脂	hao ru ning zhi	145
+红袖添香	hong xiu tian xiang	138
+滑腻似酥	hua ni si su	201
+花颜月貌	hua yan yue mao	144
+花遮柳掩	hua zhe liu yan	137
+花枝招展	hua zhi zhao zhan	147
+画中娇	hua zhong jiao	146
+怀恨阿娇	huai hen a jiao	142
+肌理细腻	ji li xi ni	121
+肌妙肤	ji miao fu	92
+肌若凝脂	ji ruo ning zhi	127
+佳丽	jia li	123
+佳丽美艳之貌	jia li mei yan zhi mao	50
+绛唇映日	jiang chun ying ri	132
+娇滴	jiao di	159
+娇嫩丰盈	jiao nen feng ying	131
+皎如秋月	jiao ru qiu yue	174
+皎若秋月	jiao ruo qiu yue	128
+娇小玲珑	jiao xiao ling long	120
+娇音萦萦	jiao yin ying ying	134
+金屋藏娇	jin wu cang jiao	133
+金枝玉叶	jin zhi yu ye	129
+静如处女	jing ru chu nv	130
+镜中貌	jing zhong mao	125
+开颜发艳	kai yan fa yan	117
+空谷幽兰	kong gu you lan	119
+款步姗姗	kuan bu shan shan	118
+朗目疏眉	lang mu shu mei	107
+梨花带雨	li hua dai yu	103
+丽女盛饰	li nv sheng shi	108
+丽雪红妆	li xue hong zhuang	111
+丽质	li zhi	106
+靓女如云	liang nv ru yun	104
+流光溢彩	liu guang yi cai	105
+柳眉如烟	liu mei ru yan	110
+罗绮文秀	luo qi wen xiu	116
+貌似天仙	mao si tian xian	99
+貌婉心娴	mao wan xin xian	97
+美不胜收	mei bu sheng shou	94
+眉目传情	mei mu chuan qing	95
+眉目如画	mei mu ru hua	101
+美如冠玉	mei ru guan yu	93
+眉似新月	mei si xin yue	115
+媚态如风	mei tai ru feng	114
+朦胧惺忪	meng long xing song	100
+名嫒美姝	ming ai mei shu	102
+明媚妖娆	ming mei yao rao	112
+明眸善睐	ming mou shan lai	113
+明艳端庄	ming yan duan zhuang	98
+眸含秋水	mou han qiu shui	96
+袅袅娜娜	niao niao nuo nuo	90
+袅娜多姿	niao nuo duo zi	6
+浓妆艳裹	nong zhuang yan guo	89
+飘逸	piao yi	46
+气若幽兰	qi ruo you lan	126
+千娇百媚	qian jiao bai mei	85
+俏丽	qiao li	122
+俏丽俊逸	qiao li jun yi	81
+清脆圆滑	qing cui yuan hua	82
+倾国倾城	qing guo qing cheng	88
+清喉娇啭	qing hou jiao zhuan	177
+清眸流盼	qing mou liu pan	79
+琼林玉树	qiong lin yu shu	80
+琼姿花貌	qiong zi hua mao	83
+秋水伊人	qiu shui yi ren	78
+全露天真	quan lu tian zhen	87
+群芳难逐	qun fang nan zhu	77
+柔美飘逸	rou mei piao yi	109
+柔情绰态	rou qing chuo tai	71
+柔桡轻曼	rou rao qing man	70
+柔弱无骨	rou ruo wu gu	75
+柔心弱骨	rou xin ruo gu	74
+如花似玉	ru hua si yu	73
+弱骨纤形	ruo gu xian xing	91
+弱柳扶风	ruo liu fu feng	72
+散衣香于舞风	san yi xiang yu wu feng	172
+色艺双全	se yi shuang quan	193
+韶颜雅容	shao yan ya rong	62
+神清骨秀	shen qing gu xiu	59
+盛服浓妆	sheng fu nong zhuang	67
+盛颜仙姿	sheng yan xian zi	66
+拭珠沥于罗袂	shi zhu li yu luo mei	171
+手可生花	shou ke sheng hua	68
+淑丽韶好	shu li shao hao	61
+淑逸闲华	shu yi xian hua	60
+双目澄澈	shuang mu cheng che	64
+双瞳剪水	shuang tong jian shui	63
+素齿朱唇	su chi zhu chun	65
+酥胸半掩	su xiong ban yan	197
+天生丽质	tian sheng li zhi	58
+天香国艳	tian xiang guo yan	76
+婷婷玉立	ting ting yu li	57
+腕白肌红	wan bai ji hong	49
+微施粉泽	wei shi fen ze	56
+温柔之至	wen rou zhi zhi	54
+温婉柔顺	wen wan rou shun	52
+温雅含蓄	wen ya han xu	51
+舞尽霓裳	wu jin ni chang	55
+妩媚纤弱	wu mei xian ruo	69
+舞态生风	wu tai sheng feng	53
+细润如脂	xi run ru zhi	200
+娴静端庄	xian jing duan zhuang	43
+纤纤素手	xian xian su shou	5
+纤纤玉手	xian xian yu shou	84
+纤指	xian zhi	86
+仙姿玉色	xian zi yu se	35
+香草美人	xiang cao mei ren	39
+香肌玉体	xiang ji yu ti	38
+香娇玉嫩	xiang jiao yu nen	37
+香消玉殒	xiang xiao yu yun	36
+香艳夺目	xiang yan duo mu	44
+小巧玲珑	xiao qiao ling long	48
+笑润初妍	xiao run chu yan	135
+星眸微嗔	xing mou wei chen	45
+杏眼明仁	xing yan ming ren	47
+秀眸惺忪	xiu mou xing song	162
+秀色可餐	xiu se ke can	40
+秀外慧中	xiu wai hui zhong	42
+雪肤花貌	xue fu hua mao	41
+艳美绝伦	yan mei jue lun	19
+艳美绝俗	yan mei jue su	14
+嫣然巧笑	yan ran qiao xiao	27
+艳冶柔媚	yan ye rou mei	24
+掩映生姿	yan ying sheng zi	17
+艳妆华服	yan zhuang hua fu	31
+妍姿俏丽	yan zi qiao li	26
+妍姿妖艳	yan zi yao yan	8
+一串骊珠	yi chuan li zhu	13
+一貌倾城	yi mao qing cheng	12
+一颦一笑	yi pin yi xiao	28
+仪态万千	yi tai wan qian	7
+音似念奴	yin si nian nu	30
+嘤然有声	ying ran you sheng	22
+盈盈惺惺	ying ying xing xing	16
+英姿飒爽	ying zi sa shuang	20
+雍容华贵	yong rong hua gui	18
+雍容雅步	yong rong ya bu	25
+尤物移人	you wu yi ren	32
+优雅闲适	you ya xian shi	23
+幽韵撩人	you yun liao ren	34
+玉骨冰肌	yu gu bing ji	3
+玉面淡拂	yu mian dan fu	15
+玉软花柔	yu ruan hua rou	9
+玉体香肌	yu ti xiang ji	21
+玉体迎风	yu ti ying feng	29
+圆润如玉	yuan run ru yu	33
+月貌花容	yue mao hua rong	10
+月眉星眼	yue mei xing yan	11
+月下影	yue xia ying	124
+珠圆玉润	zhu yuan yu run	4
+灼灼其华	zhuo zhuo qi hua	2
+醉颜微酡	zui yan wei tuo	1

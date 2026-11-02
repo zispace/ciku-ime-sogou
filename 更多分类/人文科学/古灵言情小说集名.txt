@@ -1,0 +1,104 @@
+# 词库名称: 古灵言情小说集名
+# 词库分类: 文学
+# 词库描述: 古灵言情小说集名
+# 词条样例: 生死相许无尽处、出嫁不从夫、拼命三郎、白色天使
+# 解析词数: 97
+# 解析异常: 0
+
+把美眉	ba mei mei	89
+白色天使	bai se tian shi	88
+宝贝姐姐	bao bei jie jie	29
+暴风雨奏鸣曲	bao feng yu zou ming qu	22
+不是搞鬼	bu shi gao gui	40
+丑人多作怪	chou ren duo zuo guai	51
+出嫁必从夫	chu jia bi cong fu	95
+出嫁不从夫	chu jia bu cong fu	92
+出嫁从夫	chu jia cong fu	45
+出嫁该从夫	chu jia gai cong fu	91
+出嫁难从夫	chu jia nan cong fu	90
+出嫁誓从夫	chu jia shi cong fu	93
+出嫁愿从夫	chu jia yuan cong fu	94
+大侠请多指教	da xia qing duo zhi jiao	33
+大野狼绅士	da ye lang shen shi	15
+地下情夫	di xia qing fu	53
+都是温柔惹的祸	dou shi wen rou re de huo	76
+恶羊扑郎	e yang pu lang	68
+恩人请多指教	en ren qing duo zhi jiao	31
+夫君爱穿破鞋	fu jun ai chuan po xie	3
+缚神	fu shen	44
+搞什么鬼	gao shen me gui	41
+哥哥爸爸真伟大	ge ge ba ba zhen wei da	84
+古灵言情小说集名	gu ling yan qing xiao shuo ji ming	97
+鬼面夫君	gui mian fu jun	70
+黑魔王传说	hei mo wang chuan shuo	34
+黑市情妇	hei shi qing fu	73
+火爆甜心	huo bao tian xin	55
+见鬼	jian gui	52
+姐姐宝贝	jie jie bao bei	28
+狂郎傻婢	kuang lang sha bi	61
+拉丁混小子	la ding hun xiao zi	71
+浪漫首部曲	lang man shou bu qu	20
+浪漫之心	lang man zhi xin	38
+浪漫之夜	lang man zhi ye	23
+狼又来了吗	lang you lai le ma	7
+良兄宝妹	liang xiong bao mei	74
+梦世界	meng shi jie	19
+明里赶你暗里救你	ming li gan ni an li jiu ni	10
+男大十九变	nan da shi jiu bian	58
+你是我爸爸	ni shi wo ba ba	80
+娘子请多指教	niang zi qing duo zhi jiao	30
+泡哥哥	pao ge ge	72
+拼命三郎	pin ming san lang	87
+七年之痒	qi nian zhi yang	62
+妻奴	qi nu	67
+亲爱的陌生人	qin ai de mo sheng ren	54
+亲爱的千黛可屯	qin ai de qian dai ke tun	63
+亲亲小可爱	qin qin xiao ke ai	18
+人前躲你人后盼你	ren qian duo ni ren hou pan ni	9
+人生自是有情狂	ren sheng zi shi you qing kuang	46
+肉脚老么万岁	rou jiao lao me wan sui	77
+柔情似水	rou qing si shui	17
+沙漠苍鹰的欲望	sha mo cang ying de yu wang	24
+上天下海守着你	shang tian xia hai shou zhe ni	59
+圣诞奇迹	sheng dan qi ji	39
+生死相许无尽处	sheng si xiang xu wu jin chu	86
+四月一日	si yue yi ri	85
+淘气小紫狐	tao qi xiao zi hu	79
+替身	ti shen	25
+天使与恶魔	tian shi yu e mo	42
+天使之翼	tian shi zhi yi	65
+铁汉追密码	tie han zhui mi ma	96
+贴心妹妹	tie xin mei mei	56
+偷吃蜜糖	tou chi mi tang	66
+偷人	tou ren	16
+脱线小女佣	tuo xian xiao nv yong	57
+我不是猪小妹	wo bu shi zhu xiao mei	5
+我家有个小可怜	wo jia you ge xiao ke lian	60
+我依恋的只有你	wo yi lian de zhi you ni	82
+巫马王	wu ma wang	4
+无巧不成爱	wu qiao bu cheng ai	83
+无怨无悔爱着你	wu yuan wu hui ai zhe ni	75
+喜气洋洋	xi qi yang yang	64
+相公请多指教	xiang gong qing duo zhi jiao	32
+小鬼跑错边	xiao gui pao cuo bian	81
+笑问生死缘	xiao wen sheng si yuan	2
+心疼姊姊	xin teng zi zi	27
+眼里怨你梦里念你	yan li yuan ni meng li nian ni	11
+一家都是宝	yi jia dou shi bao	14
+异星	yi xing	48
+引狼入室	yin lang ru shi	6
+引郎上勾	yin lang shang gou	69
+忧郁回旋曲	you yu hui xuan qu	21
+与君共舞	yu jun gong wu	78
+怨天怨地舍不得怨你	yuan tian yuan di she bu de yuan ni	50
+早安亲爱的	zao an qin ai de	8
+征服者的飨宴	zheng fu zhe de xiang yan	26
+只怕相思苦	zhi pa xiang si ku	43
+只疼你一个人	zhi teng ni yi ge ren	35
+只为你一个人	zhi wei ni yi ge ren	37
+只想爱一个人	zhi xiang ai yi ge ren	47
+只要你一个人	zhi yao ni yi ge ren	36
+捉妖	zhuo yao	49
+最毒男人心	zui du nan ren xin	1
+嘴里骂你心里想你	zui li ma ni xin li xiang ni	12
+左手爱你右手娶你	zuo shou ai ni you shou qu ni	13

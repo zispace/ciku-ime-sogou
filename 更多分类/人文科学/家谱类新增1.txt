@@ -1,0 +1,61 @@
+# 词库名称: 家谱类新增1
+# 词库分类: 人类学
+# 词库描述: 家谱常用词汇
+# 词条样例: 女二、邑庠生、公卒、合葬、公氏卒、木竹窊
+# 解析词数: 54
+# 解析异常: 0
+
+鳌山	ao shan	53
+鼇山	ao shan	52
+昌河	chang he	21
+陈洲	chen zhou	14
+次適	ci shi	47
+大墳山	da fen shan	18
+大嶺	da ling	3
+宕裡	dang li	54
+附父塋	fu fu ying	13
+附父塋右	fu fu ying you	30
+附父塋左	fu fu ying zuo	29
+附母塋	fu mu ying	28
+附祖父塋	fu zu fu ying	11
+附祖塋	fu zu ying	12
+公氏	gong shi	27
+公氏卒	gong shi zu	40
+公卒	gong zu	43
+贵邑	gui yi	7
+合公塋	he gong ying	39
+合葬	he zang	41
+旌表節孝	jing biao jie xiao	17
+郡庠生	jun xiang sheng	44
+老庄后	lao zhuang hou	19
+庐邑	lu yi	22
+庐邑昌河	lu yi chang he	23
+滵漕	mi cao	1
+木竹凹	mu zhu ao	37
+木竹窊	mu zhu wa	38
+女二	nv er	50
+女二长適	nv er chang shi	48
+女三	nv san	49
+女一適	nv yi shi	51
+破堽	po gang	24
+青龙嘴	qing long zui	36
+鹊山	que shan	9
+入祠	ru ci	15
+三適	san shi	46
+石马嶺	shi ma ling	4
+氏卒	shi zu	42
+水竹園	shui zhu yuan	20
+塘窊山	tang wa shan	10
+灣裏	wan li	2
+庠生	xiang sheng	26
+小嶺	xiao ling	5
+小塘凹	xiao tang ao	35
+小塘窊	xiao tang wa	34
+鸦鹊山	ya que shan	8
+邑庠生	yi xiang sheng	45
+載志入祠	zai zhi ru ci	16
+葬附	zang fu	31
+寨嶺	zhai ling	6
+竹栈	zhu zhan	25
+祖姑塋	zu gu ying	33
+祖塋	zu ying	32

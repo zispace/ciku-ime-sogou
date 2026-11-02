@@ -1,0 +1,69 @@
+# 词库名称: 临界纪年 爵迹
+# 词库分类: 文学
+# 词库描述: 临界纪年第一部爵迹里出现的人名和专用名词
+# 词条样例: 苍雪之牙、细长刺剑、诸神黄昏、骨蝶、金斯、托卡
+# 解析词数: 62
+# 解析异常: 0
+
+埃尔斯帝国	ai er si di guo	38
+闇翅	an chi	52
+奥汀大陆	ao ting da lu	42
+白银祭司	bai yin ji si	28
+冰貉	bing he	4
+苍雪之牙	cang xue zhi ya	61
+赐印	ci yin	21
+第二魂兽	di er hun shou	23
+第一魂兽	di yi hun shou	24
+二度王爵	er du wang jue	35
+弗里艾尔帝国	fu li ai er di guo	40
+格兰尔特	ge lan er te	20
+骨蝶	gu die	50
+鬼山缝魂	gui shan feng hun	53
+鬼山莲泉	gui shan lian quan	54
+红日	hong ri	44
+黄金魂雾	huang jin hun wu	13
+黄金雅	huang jin ya	12
+魂器	hun qi	22
+魂兽	hun shou	25
+魂塚	hun zhong	16
+金斯	jin si	47
+爵印	jue yin	26
+雷恩	lei en	1
+莉吉尔	li ji er	49
+六度王爵	liu du wang jue	31
+流娜	liu na	48
+龙渊之盾	long yuan zhi dun	8
+露雅	lu ya	46
+七度王爵	qi du wang jue	30
+麒零	qi ling	62
+棋子	qi zi	15
+三度王爵	san du wang jue	34
+杀戮王爵	sha lu wang jue	29
+神氏家族	shen shi jia zu	43
+神音	shen yin	57
+深渊回廊	shen yuan hui lang	11
+使徒	shi tu	27
+瞬杀	shun sha	17
+四度王爵	si du wang jue	33
+死灵	si ling	7
+死灵镜面	si ling jing mian	10
+天束	tian shu	3
+天束幽花	tian shu you hua	2
+托卡	tuo ka	45
+王爵	wang jue	37
+五度王爵	wu du wang jue	32
+细白色长鞭	xi bai se chang bian	55
+细长刺剑	xi chang ci jian	58
+心脏	xin zang	19
+雪刺	xue ci	59
+雪狼	xue lang	5
+亚斯蓝帝国	ya si lan di guo	41
+一度王爵	yi du wang jue	36
+银尘	yin chen	60
+因德帝国	yin de di guo	39
+银色猎豹	yin se lie bao	6
+幽冥	you ming	14
+预言之源	yu yan zhi yuan	18
+战神之盾	zhan shen zhi dun	9
+织梦者	zhi meng zhe	56
+诸神黄昏	zhu shen huang hun	51

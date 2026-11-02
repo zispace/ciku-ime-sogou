@@ -1,0 +1,144 @@
+# 词库名称: 大宗易周易应用词库
+# 词库分类: 中国哲学
+# 词库描述: 大宗易周易预测，六爻，四柱专用名词
+# 词条样例: 桥路、李洪成、八卦、子丑寅卯辰巳午未申酉戌亥、水火既济、地水师
+# 解析词数: 137
+# 解析异常: 0
+
+暗动	an dong	45
+八卦	ba gua	132
+半合	ban he	51
+变爻	bian yao	44
+并助	bing zhu	11
+策项	ce xiang	9
+常格	chang ge	30
+长生	chang sheng	22
+成败卦	cheng bai gua	5
+持世	chi shi	26
+大宗易海口桥路李洪成	da zong yi hai kou qiao lu li hong cheng	136
+大宗易周易应用	da zong yi zhou yi ying yong	137
+单合单冲组合	dan he dan chong zu he	56
+地风升	di feng sheng	117
+地火明夷	di huo ming yi	113
+地雷复	di lei fu	118
+地山谦	di shan qian	114
+地水师	di shui shi	120
+地天泰	di tian tai	116
+地泽临	di ze lin	115
+动卦	dong gua	47
+动爻	dong yao	46
+断卦	duan gua	18
+兑为泽	dui wei ze	83
+二合	er he	54
+反吟	fan yin	38
+飞神	fei shen	37
+风地观	feng de guan	103
+风火家人	feng huo jia ren	97
+风雷益	feng lei yi	102
+风山渐	feng shan jian	98
+风水涣	feng shui huan	104
+风天小畜	feng tian xiao chu	100
+风泽中孚	feng ze zhong fu	99
+伏神	fu shen	36
+伏吟	fu yin	39
+艮为山	gen wei shan	74
+股市操盘	gu shi cao pan	60
+卦码	gua ma	7
+卦身	gua shen	17
+卦象	gua xiang	16
+归魂	gui hun	34
+会合	hui he	55
+回头克	hui tou ke	32
+回头生	hui tou sheng	33
+火地晋	huo di jin	71
+火风鼎	huo feng ding	69
+火雷噬嗑	huo lei shi ke	70
+火山旅	huo shan lv	66
+火水未济	huo shui wei ji	72
+火天大有	huo tian da you	68
+火泽睽	huo ze kui	67
+甲乙丙丁戊己庚辛壬癸	jia yi bing ding wu ji geng xin ren gui	130
+进退	jin tui	40
+进行时	jin xing shi	10
+静卦	jing gua	49
+静爻	jing yao	48
+坎为水	kan wei shui	128
+空破墓绝	kong po mu jue	41
+坤为地	kun wei di	119
+雷地豫	lei di yu	111
+雷风恒	lei feng heng	109
+雷火丰	lei huo feng	105
+雷山小过	lei shan xiao guo	106
+雷水解	lei shui jie	112
+雷天大壮	lei tian da zhuang	108
+雷泽归妹	lei ze gui mei	107
+李洪成	li hong cheng	134
+离为火	li wei huo	65
+六神	liu shen	25
+六爻	liu yao	64
+六爻风水	liu yao feng shui	62
+六合	lu he	53
+年月日时分	nian yue ri shi fen	14
+旁爻	pang yao	43
+平台	ping tai	31
+起卦	qi gua	19
+乾为天	qian wei tian	92
+桥路	qiao lu	135
+日入卦	ri ru gua	2
+三合	san he	52
+三会	san hui	50
+山地剥	shan di bo	79
+山风蛊	shan feng gu	77
+山火贲	shan huo ben	73
+山雷颐	shan lei yi	78
+山水蒙	shan shui meng	80
+山天大畜	shan tian da chu	76
+山泽损	shan ze sun	75
+神煞	shen sha	23
+生克并助	sheng ke bing zhu	57
+生克权	sheng ke quan	20
+生克制化	sheng ke zhi hua	59
+世应	shi ying	28
+水地比	shui di bi	127
+水风井	shui feng jing	125
+水火既济	shui huo ji ji	121
+水雷屯	shui lei tun	126
+水山蹇	shui shan jian	122
+水天需	shui tian xu	124
+水泽节	shui ze jie	123
+司令	si ling	15
+四柱	si zhu	63
+四柱姓名学	si zhu xing ming xue	61
+特格	te ge	29
+天地否	tian di fou	95
+天风垢	tian feng gou	93
+天火同人	tian huo tong ren	89
+天雷无妄	tian lei wu wang	94
+天山遁	tian shan dun	90
+天水讼	tian shui song	96
+天泽火雷风水山地	tian ze huo lei feng shui shan di	129
+天泽履	tian ze lv	91
+旺相中和衰	wang xiang zhong he shuai	21
+务实卦	wu shi gua	1
+务实卦组合	wu shi gua zu he	3
+务虚卦	wu xu gua	4
+闲爻	xian yao	42
+刑冲合害	xing chong he hai	58
+巽为风	xun wei feng	101
+爻位	yao wei	27
+钥语	yao yu	8
+以宫代世	yi gong dai shi	6
+用神	yong shen	24
+游魂	you hun	35
+月日入卦	yue ri ru gua	13
+泽地萃	ze di cui	87
+泽风大过	ze feng da guo	85
+泽火革	ze huo ge	81
+泽雷随	ze lei sui	86
+泽山咸	ze shan xian	82
+泽水困	ze shui kun	88
+泽天夬	ze tian jue	84
+震为雷	zhen wei lei	110
+值临	zhi lin	12
+周易	zhou yi	133
+子丑寅卯辰巳午未申酉戌亥	zi chou yin mao chen si wu wei shen you xu hai	131

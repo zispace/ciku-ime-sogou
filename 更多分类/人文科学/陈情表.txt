@@ -1,0 +1,109 @@
+# 词库名称: 陈情表
+# 词库分类: 经典名著
+# 词库描述: 111111111
+# 词条样例: 生孩六月、慈父见背、臣少多疾病、至于成立、既无叔伯、晚有儿息
+# 解析词数: 102
+# 解析异常: 0
+
+拜臣郎中	bai chen lang zhong	67
+报刘之日短也	bao liu zhi ri duan ye	17
+本图宦达	ben tu huan da	39
+不矜名节	bu jin ming jie	38
+察臣孝廉	cha chen xiao lian	73
+常在床蓐	chang zai chuang ru	79
+臣不胜犬马怖惧之情	chen bu sheng quan ma bu ju zhi qing	2
+臣待汤药	chen dai tang yao	78
+臣具以表闻	chen ju yi biao wen	61
+臣密今年四十有四	chen mi jin nian si shi you si	20
+臣密言	chen mi yan	102
+臣少多疾病	chen shao duo ji bing	92
+臣生当陨首	chen sheng dang yun shou	4
+臣无祖母	chen wu zu mu	27
+臣以供养无主	chen yi gong yang wu zhu	70
+臣以险衅	chen yi xian xin	101
+臣欲奉诏奔驰	chen yu feng zhao ben chi	53
+臣之进退	chen zhi jin tui	49
+臣之辛苦	chen zhi xin ku	14
+宠命优渥	chong ming you wo	34
+除臣洗马	chu chen xi ma	65
+辞不赴命	ci bu fu ming	69
+辞不就职	ci bu jiu zhi	60
+慈父见背	ci fu jian bei	98
+催臣上道	cui chen shang dao	56
+逮奉圣朝	dai feng sheng chao	76
+但以刘日薄西山	dan yi liu ri bo xi shan	31
+当待东宫	dang dai dong gong	63
+而刘夙婴疾病	er liu su ying ji bing	80
+凡在故老	fan zai gu lao	45
+非臣陨首所能上报	fei chen yun shou suo neng shang bao	62
+非独蜀之人士	fei du shu zhi ren shi	13
+伏惟圣朝	fu wei sheng chao	47
+更相为命	geng xiang wei ming	22
+躬亲抚养	gong qin fu yang	93
+过蒙拔擢	guo meng ba zhuo	35
+后刺史臣荣	hou ci shi chen rong	72
+皇天后土	huang tian hou tu	10
+及二州牧伯	ji er zhou mu bo	12
+既无叔伯	ji wu shu bai	88
+急于星火	ji yu xing huo	54
+谨拜表以闻	jin bai biao yi wen	1
+今臣亡国贱俘	jin chen wang guo jian fu	37
+舅夺母志	jiu duo mu zhi	96
+九岁不行	jiu sui bu xing	91
+举臣秀才	ju chen xiu cai	71
+郡县逼迫	jun xian bi po	57
+况臣孤苦	kuang chen gu ku	43
+历职郎署	li zhi lang shu	40
+零丁孤苦	ling ding gu ku	90
+门衰祚薄	men shuai zuo bo	86
+愍臣孤弱	min chen gu ruo	94
+母孙二人	mu sun er ren	23
+沐浴清化	mu yu qing hua	75
+内无应门五尺之童	nei wu ying men wu chi zhi tong	83
+岂敢盘桓	qi gan pan huan	33
+气息奄奄	qi xi yan yan	30
+前太守臣逵	qian tai shou chen kui	74
+且臣少事伪朝	qie chen shao shi wei chao	41
+茕茕孑立	qiong qiong jie li	82
+人命危浅	ren ming wei qian	29
+生孩六月	sheng hai liu yue	99
+实所共鉴	shi suo gong jian	9
+实为狼狈	shi wei lang bei	48
+是以臣尽节于陛下之日长	shi yi chen jin jie yu bi xia zhi ri chang	18
+是以区区不能废远	shi yi qu qu bu neng fei yuan	21
+庶刘侥幸	shu liu jiao xing	6
+死当结草	si dang jie cao	3
+夙遭闵凶	su zao min xiong	100
+所见明知	suo jian ming zhi	11
+特为尤甚	te wei you shen	42
+听臣微志	ting chen wei zhi	7
+外无期功强近之亲	wai wu qi gong qiang jin zhi qin	84
+晚有儿息	wan you er xi	85
+未尝废离	wei chang fei li	77
+猥以微贱	wei yi wei jian	64
+乌鸟私情	wu niao si qing	16
+无以至今日	wu yi zhi jin ri	26
+无以终余年	wu yi zhong yu nian	24
+行年四岁	xing nian si sui	97
+形影相吊	xing ying xiang diao	81
+寻蒙国恩	xun meng guo en	66
+以孝治天下	yi xiao zhi tian xia	46
+犹蒙矜育	you meng jin yu	44
+有所希冀	you suo xi ji	32
+欲苟顺私情	yu gou shun si qing	51
+愿陛下矜愍愚诚	yuan bi xia jin min yu cheng	8
+愿乞终养	yuan qi zhong yang	15
+责臣逋慢	ze chen bu man	58
+则告诉不许	ze gao su bu xu	50
+则以刘病日笃	ze yi liu bing ri du	52
+朝不虑夕	zhao bu lv xi	28
+诏书切峻	zhao shu qie jun	59
+诏书特下	zhao shu te xia	68
+至微至陋	zhi wei zhi lou	36
+至于成立	zhi yu cheng li	89
+终鲜兄弟	zhong xian xiong di	87
+州司临门	zhou si lin men	55
+卒保余年	zu bao yu nian	5
+祖母刘	zu mu liu	95
+祖母刘今年九十有六	zu mu liu jin nian jiu shi you liu	19
+祖母无臣	zu mu wu chen	25

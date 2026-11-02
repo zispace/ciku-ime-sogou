@@ -1,0 +1,59 @@
+# 词库名称: 佛教掌故
+# 词库分类: 宗教
+# 词库描述: 包括杂语、掌故等
+# 词条样例: 三大阿僧祇劫、工巧明、五色、古格王朝、司命
+# 解析词数: 52
+# 解析异常: 0
+
+阿伽陀药	a ga tuo yao	14
+阿僧祇	a seng chi	15
+阿由多	a you duo	16
+百丈野狐	bai zhang ye hu	28
+百丈野鸭子	bai zhang ye ya zi	27
+波罗王朝	bo luo wang chao	17
+不可说	bu ke shuo	49
+丹田	dan tian	48
+地狱得道	di yu de dao	31
+毒鼓	du gu	18
+方外	fang wai	40
+吠陀时代	fei tuo shi dai	23
+工巧明	gong qiao ming	50
+古格王朝	gu ge wang chao	37
+龟毛兔角	gui mao tu jiao	1
+贵霜王朝	gui shuang wang chao	6
+汗栗驮	han li tuo	29
+笈多王朝	ji duo wang chao	11
+拘卢舍	ju lu she	19
+俱胝	ju zhi	12
+卡丹巴王朝	ka dan ba wang chao	38
+孔雀王朝	kong que wang chao	41
+六种震动	liu zhong zhen dong	43
+龙女成佛	long nv cheng fo	2
+龙象	long xiang	3
+洛叉	luo cha	13
+妙法人	miao fa ren	22
+那由多	na you duo	21
+拈华微笑	nian hua wei xiao	20
+牛头马头	niu tou ma tou	39
+贫者一灯	pin zhe yi deng	10
+弃老国	qi lao guo	7
+佉梨	qu li	24
+如是我闻	ru shi wo wen	30
+三钵罗佉多	san bo luo qu duo	52
+三大阿僧祇劫	san da a seng chi jie	51
+善来	shan lai	9
+善哉	shan zai	8
+四门	si men	35
+四门游观	si men you guan	34
+司命	si ming	36
+天鼓毒鼓	tian gu du gu	42
+卍字	wan zi	32
+五明	wu ming	45
+五色	wu se	47
+五十三参	wu shi san can	44
+五行	wu xing	46
+懈慢国	xie man guo	5
+阎浮檀金	yan fu tan jin	4
+衣座室三轨	yi zuo shi san gui	26
+由旬	you xun	33
+作么生	zuo me sheng	25

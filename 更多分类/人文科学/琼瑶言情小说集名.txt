@@ -1,0 +1,70 @@
+# 词库名称: 琼瑶言情小说集名
+# 词库分类: 文学
+# 词库描述: 琼瑶言情小说集名
+# 词条样例: 爱恨千千万、无语问苍天、烟雨朦朦、窗外、月满西楼
+# 解析词数: 63
+# 解析异常: 0
+
+爱恨千千万	ai hen qian qian wan	62
+白狐	bai hu	52
+悲喜重重	bei xi chong chong	6
+碧云天	bi yun tian	29
+冰儿	bing er	30
+彩霞满天	cai xia man tian	12
+彩云飞	cai yun fei	38
+潮声	chao sheng	40
+船	chuan	41
+窗外	chuang wai	51
+匆匆太匆匆	cong cong tai cong cong	11
+风云再起	feng yun zai qi	8
+鬼丈夫	gui zhang fu	28
+海鸥飞处	hai ou fei chu	27
+寒烟翠	han yan cui	55
+红尘作伴	hong chen zuo ban	4
+几度夕阳红	ji du xi yang hong	39
+剪不断的乡愁	jian bu duan de xiang chou	37
+翦翦风	jian jian feng	47
+金盏花	jin zhan hua	43
+聚散两依依	ju san liang yi yi	45
+浪花	lang hua	26
+浪迹天涯	lang ji tian ya	5
+六个梦	liu ge meng	58
+梅花烙	mei hua lao	31
+梦的衣裳	meng de yi shang	44
+女朋友	nv peng you	36
+青青河边草	qing qing he bian cao	35
+琼瑶言情小说集名	qiong yao yan qing xiao shuo ji ming	63
+秋歌	qiu ge	14
+却上心头	que shang xin tou	46
+燃烧吧火鸟	ran shao ba huo niao	25
+人间有天堂	ren jian you tian tang	60
+人在天涯	ren zai tian ya	13
+生死相许	sheng si xiang xu	7
+失火的天堂	shi huo de tian tang	9
+水灵	shui ling	49
+水深火热	shui shen huo re	1
+水云间	shui yun jian	24
+庭院深深	ting yuan shen shen	54
+菟丝花	tu si hua	56
+望夫崖	wang fu ya	34
+问斜阳	wen xie yang	22
+我的故事	wo de gu shi	10
+我是一片云	wo shi yi pian yun	23
+无语问苍天	wu yu wen cang tian	61
+心有千千结	xin you qian qian jie	21
+新月格格	xin yue ge ge	20
+星河	xing he	48
+幸运草	xing yun cao	59
+雪珂	xue ke	33
+雁儿在林梢	yan er zai lin shao	19
+烟锁重楼	yan suo chong lou	16
+烟雨朦朦	yan yu meng meng	57
+一颗红豆	yi ke hong dou	18
+一帘幽梦	yi lian you meng	53
+阴错阳差	yin cuo yang cha	3
+月满西楼	yue man xi lou	50
+月朦胧鸟朦胧	yue meng long niao meng long	17
+在水一方	zai shui yi fang	32
+真相大白	zhen xiang da bai	2
+紫贝壳	zi bei ke	42
+昨夜之灯	zuo ye zhi deng	15

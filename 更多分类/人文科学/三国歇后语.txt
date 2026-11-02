@@ -1,0 +1,76 @@
+# 词库名称: 三国歇后语
+# 词库分类: 语言
+# 词库描述: 歇后语是汉语独有的文字游戏，将一句话分成两部分来表达某个含义。 今天上传 曹操、关公、刘备、诸葛亮吧。
+# 词条样例: 曹操败走华容道不出所料、曹操用计又奸又滑、曹操做事疑心重、关公开凤眼要杀人
+# 解析词数: 69
+# 解析异常: 0
+
+曹操败走华容道不出所料	cao cao bai zou hua rong dao bu chu suo liao	61
+曹操败走华容道走对了路子	cao cao bai zou hua rong dao zou dui le lu zi	60
+曹操吃鸡肋食之无味弃之可惜	cao cao chi ji lei shi zhi wu wei qi zhi ke xi	68
+曹操割须以己律人	cao cao ge xu yi ji lv ren	56
+曹操杀华佗讳疾忌医	cao cao sha hua tuo hui ji ji yi	65
+曹操杀吕伯奢将错就错	cao cao sha lv bo she jiang cuo jiu cuo	62
+曹操下江南来得凶败得惨	cao cao xia jiang nan lai de xiong bai de can	69
+曹操用计又奸又滑	cao cao yong ji you jian you hua	64
+曹操遇蒋干倒了大霉	cao cao yu jiang gan dao le da mei	67
+曹操战宛城大败而逃	cao cao zhan wan cheng da bai er tao	63
+曹操诸葛亮脾气不一样	cao cao zhu ge liang pi qi bu yi yang	59
+曹操转胎疑心重	cao cao zhuan tai yi xin zhong	58
+曹操作事干干净净	cao cao zuo shi gan gan jing jing	66
+曹操做事疑心重	cao cao zuo shi yi xin zhong	57
+关帝庙里拜观音找错了门	guan di miao li bai guan yin zhao cuo le men	46
+关帝庙里挂观音像名不符实	guan di miao li gua guan yin xiang ming bu fu shi	45
+关帝庙求子踏错了门	guan di miao qiu zi ta cuo le men	51
+关公吃酒看不出来	guan gong chi jiu kan bu chu lai	35
+关公赴会单刀直入	guan gong fu hui dan dao zhi ru	55
+关公喝酒不怕脸红	guan gong he jiu bu pa lian hong	49
+关公进曹营单刀直入	guan gong jin cao ying dan dao zhi ru	39
+关公开凤眼要杀人	guan gong kai feng yan yao sha ren	54
+关公战李逵大刀阔斧	guan gong zhan li kui da dao kuo fu	44
+关公照镜子自觉脸红	guan gong zhao jing zi zi jue lian hong	50
+关羽打喷嚏自我吹嘘	guan yu da pen ti zi wo chui xu	37
+关羽赴宴有胆有魄	guan yu fu yan you dan you po	47
+关羽看春秋一目了然	guan yu kan chun qiu yi mu liao ran	38
+关羽流鼻血红上加红	guan yu liu bi xue hong shang jia hong	36
+关羽卖肉没人敢来	guan yu mai rou mei ren gan lai	53
+关云长放屁不知脸红	guan yun chang fang pi bu zhi lian hong	40
+关云长刮骨疗毒全无痛苦之	guan yun chang gua gu liao du quan wu tong ku zhi	43
+关云长刮骨疗毒若无其事	guan yun chang gua gu liao du ruo wu qi shi	42
+关云长刮骨下棋若无其事	guan yun chang gua gu xia qi ruo wu qi shi	41
+关云长卖豆腐人硬货不硬	guan yun chang mai dou fu ren ying huo bu ying	52
+关云长走麦城大难临头	guan yun chang zou mai cheng da nan lin tou	48
+刘备编草鞋内行	liu bei bian cao xie nei hang	33
+刘备的江山哭出来的	liu bei de jiang shan ku chu lai de	32
+刘备对孔明言计听从	liu bei dui kong ming yan ji ting cong	27
+刘备借荆州有借无还	liu bei jie jing zhou you jie wu huan	28
+刘备卖草鞋本行	liu bei mai cao xie ben hang	26
+刘备三上卧龙岗就请你这个诸葛亮	liu bei san shang wo long gang jiu qing ni zhe ge zhu ge liang	34
+刘备摔孩子刁买人心	liu bei shuai hai zi diao mai ren xin	29
+刘备摔孩子收买人心	liu bei shuai hai zi shou mai ren xin	31
+刘备遇孔明如鱼得水	liu bei yu kong ming ru yu de shui	25
+刘备招亲弄假成真	liu bei zhao qin nong jia cheng zhen	30
+诸葛亮草船借箭用的是疑兵计	zhu ge liang cao chuan jie jian yong de shi yi bing ji	6
+诸葛亮草船借箭有把握	zhu ge liang cao chuan jie jian you ba wo	13
+诸葛亮草船借箭有借无还	zhu ge liang cao chuan jie jian you jie wu huan	4
+诸葛亮唱空城计没办法	zhu ge liang chang kong cheng ji mei ban fa	9
+诸葛亮当军师办法多	zhu ge liang dang jun shi ban fa duo	7
+诸葛亮当军师名副其实	zhu ge liang dang jun shi ming fu qi shi	8
+诸葛亮当军师足智多谋	zhu ge liang dang jun shi zu zhi duo mou	3
+诸葛亮的鹅毛扇神妙莫测	zhu ge liang de e mao shan shen miao mo ce	22
+诸葛亮的锦囊神机妙算	zhu ge liang de jin nang shen ji miao suan	15
+诸葛亮吊孝不是真心	zhu ge liang diao xiao bu shi zhen xin	11
+诸葛亮吊孝装模作样	zhu ge liang diao xiao zhuang mo zuo yang	12
+诸葛亮挥泪斩马谡顾全大局	zhu ge liang hui lei zhan ma su gu quan da ju	19
+诸葛亮借箭有借无还	zhu ge liang jie jian you jie wu huan	20
+诸葛亮隆中对策有先见之明	zhu ge liang long zhong dui ce you xian jian zhi ming	14
+诸葛亮三气周瑜略施小技	zhu ge liang san qi zhou yu lue shi xiao ji	21
+诸葛亮弹琴计上心来	zhu ge liang tan qin ji shang xin lai	23
+诸葛亮玩狗聪明一世糊涂一时	zhu ge liang wan gou cong ming yi shi hu tu yi shi	5
+诸葛亮要丑妻为事业着想	zhu ge liang yao chou qi wei shi ye zhuo xiang	18
+诸葛亮用兵神出鬼没	zhu ge liang yong bing shen chu gui mo	16
+诸葛亮用兵神机妙算	zhu ge liang yong bing shen ji miao suan	1
+诸葛亮用空城计不得已	zhu ge liang yong kong cheng ji bu de yi	10
+诸葛亮招亲才重于貌	zhu ge liang zhao qin cai zhong yu mao	17
+诸葛亮征孟获收收放放	zhu ge liang zheng meng huo shou shou fang fang	24
+诸葛亮治蜀顺应民心	zhu ge liang zhi shu shun ying min xin	2

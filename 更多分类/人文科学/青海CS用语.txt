@@ -1,0 +1,180 @@
+# 词库名称: 青海CS用语
+# 词库分类: 流行新词
+# 词库描述: CS用语
+# 词条样例: 连狙、外场、沙鹰、警基地、中门、买甲
+# 解析词数: 173
+# 解析异常: 0
+
+安包呀	an bao ya	82
+安呀	an ya	110
+拜拜喽	bai bai lou	107
+白钢	bai gang	13
+包匪	bao fei	140
+爆火	bao huo	29
+包在右边	bao zai you bian	108
+包在左边	bao zai zuo bian	109
+爆炸	bao zha	62
+边娃	bian wa	144
+不冲的踢	bu chong de ti	100
+不走的踢	bu zou de ti	101
+侧道	ce dao	159
+侧门	ce men	158
+拆包	chai bao	156
+拆包器	chai bao qi	154
+拆包呀	chai bao ya	81
+超级跳	chao ji tiao	40
+撤退	che tui	18
+冲锋	chong feng	19
+传淡撒着俩	chuan dan sa zhe lia	9
+穿墙	chuan qiang	32
+穿死	chuan si	37
+穿死了	chuan si le	142
+大道	da dao	170
+大鸟	da niao	75
+大喷	da pen	92
+搭人梯	da ren ti	61
+大跳狙	da tiao ju	87
+单喷	dan pen	85
+单挑	dan tiao	127
+敌人	di ren	141
+点射	dian she	57
+定狙	ding ju	95
+顶下	ding xia	70
+顶住	ding zhu	59
+对狙	dui ju	126
+蹲跳	dun tiao	30
+蹲下	dun xia	84
+二楼	er lou	160
+发把大鸟	fa ba da niao	72
+发把枪	fa ba qiang	71
+发来	fa lai	4
+反恐精英	fan kong jing ying	134
+反作弊器	fan zuo bi qi	42
+匪家	fei jia	166
+匪头	fei tou	99
+匪窝	fei wo	34
+匪专	fei zhuan	113
+芬兰之星	fen lan zhi xing	26
+刚才的图	gang cai de tu	111
+钢枪	gang qiang	14
+给把枪	gei ba qiang	36
+跟狙	gen ju	136
+跟我冲	gen wo chong	102
+跟我走	gen wo zou	103
+黑服	hei fu	15
+换个地图	huan ge di tu	79
+换个图	huan ge tu	80
+换图	huan tu	112
+回抄	hui chao	65
+回防	hui fang	51
+毁灭者	hui mie zhe	28
+挤边着吗	ji bian zhe ma	2
+基地	ji di	165
+挤房	ji fang	93
+极限跳跃	ji xian tiao yue	39
+架枪	jia qiang	49
+架梯	jia ti	152
+建房	jian fang	124
+建主	jian zhu	94
+警基地	jing ji di	163
+警家	jing jia	164
+警专	jing zhuan	114
+救场	jiu chang	52
+狙镜	ju jing	171
+卡成边了	ka cheng bian le	147
+开镜	kai jing	43
+恐怖分子	kong bu fen zi	135
+空心狙	kong xin ju	98
+空血	kong xue	33
+窥屏	kui ping	41
+老家	lao jia	74
+老鸟	lao niao	60
+雷区	lei qu	117
+雷炸	lei zha	123
+立体架枪	li ti jia qiang	48
+连狙	lian ju	172
+连喷	lian pen	90
+猎魂骑士	lie hun qi shi	17
+绿道	lv dao	67
+埋包	mai bao	68
+买甲	mai jia	157
+盲狙	mang ju	173
+没钱了	mei qian le	133
+盟国	meng guo	96
+沫沫	mo mo	10
+沫沫大	mo mo da	11
+奶子	nai zi	12
+你妈子皮里屎把给	ni ma zi pi li shi ba gei	8
+你皮犟里撒	ni pi jiang li sa	7
+你谁呀	ni shui ya	104
+鸟狙	niao ju	47
+鸟枪	niao qiang	97
+喷子	pen zi	88
+皮犟	pi jiang	6
+皮犟俩	pi jiang lia	5
+钳子	qian zi	155
+切狙	qie ju	138
+球多俩	qiu duo lia	146
+扔包	reng bao	131
+扔雷	reng lei	130
+日妈妈子	ri ma ma zi	145
+如果没有那就一切免谈	ru guo mei you na jiu yi qie mian tan	106
+如果有那就一切免谈	ru guo you na jiu yi qie mian tan	105
+三发连射	san fa lian she	55
+三楼	san lou	161
+丧尸	sang shi	23
+扫射	sao she	44
+沙漠之鹰	sha mo zhi ying	115
+沙鹰	sha ying	167
+闪光雷	shan guang lei	46
+闪镜	shan jing	73
+闪狙	shan ju	137
+闪雷	shan lei	128
+闪身爆头	shan shen bao tou	58
+上房顶	shang fang ding	116
+尸变	shi bian	24
+守包	shou bao	64
+手雷	shou lei	129
+刷屏	shua ping	38
+刷钱	shua qian	78
+刷下	shua xia	132
+刷一下	shua yi xia	77
+甩狙	shuai ju	139
+甩雷	shuai lei	125
+甩枪	shuai qiang	35
+双发连射	shuang fa lian she	56
+死神	si shen	27
+宿主	su zhu	22
+太片传	tai pian chuan	143
+天台	tian tai	45
+跳狙	tiao ju	119
+跳撒	tiao sa	3
+调重力	tiao zhong li	86
+同盟	tong meng	89
+偷包	tou bao	153
+偷袭	tou xi	69
+外场	wai chang	169
+网太卡	wang tai ka	149
+网太卡了	wang tai ka le	148
+网忒卡	wang tei ka	150
+我皮上打俩	wo pi shang da lia	1
+吸引火力	xi yin huo li	50
+霰弹枪	xian dan qiang	25
+小道	xiao dao	168
+小狙	xiao ju	122
+压枪	ya qiang	31
+掩护	yan hu	21
+烟雾弹	yan wu dan	63
+隐蔽	yin bi	20
+炸服	zha fu	16
+炸主	zha zhu	91
+战队	zhan dui	76
+站起	zhan qi	83
+中门	zhong men	162
+主机	zhu ji	151
+装包	zhuang bao	120
+装雷	zhuang lei	121
+总部	zong bu	66
+作弊的踢	zuo bi de ti	54
+作弊的自己滚	zuo bi de zi ji gun	53
+作弊器	zuo bi qi	118

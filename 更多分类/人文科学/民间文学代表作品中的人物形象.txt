@@ -1,0 +1,111 @@
+# 词库名称: 民间文学代表作品中的人物形象
+# 词库分类: 文学
+# 词库描述: 民间文学代表作品中的人物形象
+# 词条样例: 卜宽、木呷、毛娃、卞亚干塔、计叔
+# 解析词数: 104
+# 解析异常: 0
+
+阿卜杜	a bo du	38
+阿初	a chu	41
+阿当	a dang	42
+阿方	a fang	43
+阿格登巴	a ge deng ba	35
+阿古顿巴	a gu dun ba	36
+阿三	a san	45
+阿诗玛	a shi ma	37
+阿细	a xi	40
+阿一旦	a yi dan	39
+阿扎	a zha	44
+艾甫其里木	ai fu qi li mu	80
+艾里库尔班	ai li ku er ban	81
+安王	an wang	55
+奥桃堆	ao tao dui	3
+巴拉根仓	ba la gen cang	84
+白圭	bai gui	78
+白姐	bai jie	76
+柏洁夫人	bai jie fu ren	23
+白妹	bai mei	77
+白云和尚	bai yun he shang	75
+卞亚干塔	bian ya gan ta	88
+波洪沙	bo hong sha	26
+卜宽	bo kuan	102
+布伯	bu bo	83
+布洛陀	bu luo tuo	82
+岑逊	cen xun	50
+成广	cheng guang	64
+春儿	chun er	24
+达备	da bei	66
+达丽公主	da li gong zhu	65
+达太	da tai	67
+迪万	di wan	32
+杜光辉	du guang hui	53
+段赤诚	duan chi cheng	18
+朵菲	duo fei	61
+尔江	er jiang	74
+尔蔚	er wei	73
+嘎达梅林	ga da mei lin	1
+岗松顿旦	gang song dun dan	48
+岗扎列占王	gang zha lie zhan wang	47
+格萨尔	ge sa er	13
+恒乍绷	heng zha beng	17
+洪古尔	hong gu er	16
+华佗	hua tuo	62
+计叔	ji shu	86
+江格尔	jiang ge er	56
+金城公主	jin cheng gong zhu	27
+金善达	jin shan da	28
+九隆王	jiu long wang	100
+九兄弟	jiu xiong di	101
+勒耶	le ye	7
+雷公	lei gong	2
+李海进	li hai jin	52
+猎人	lie ren	5
+灵芝	ling zhi	46
+刘兰芝	liu lan zhi	58
+刘梅	liu mei	60
+刘三姐	liu san jie	59
+陆本松	lu ben song	34
+卢梅碑	lu mei bei	79
+玛麦	ma mai	54
+曼生	man sheng	6
+毛娃	mao wa	91
+美梅错	mei mei cuo	15
+莫一	mo yi	12
+木必	mu bi	96
+木呷	mu ga	95
+木兰	mu lan	97
+南罕亮	nan han liang	20
+南伦	nan lun	21
+南诏公主	nan zhao gong zhu	19
+尼玛	ni ma	69
+娘阿莎	niang a sha	9
+娘花	niang hua	11
+娘梅	niang mei	10
+侬姣	nong jiao	30
+侬秀	nong xiu	31
+菩圣	pu sheng	8
+七花	qi hua	104
+七仙女	qi xian nv	103
+羌退必波	qiang tui bi bo	25
+庆谷	qing gu	57
+惹地所夫	re di suo fu	4
+山鹰姑娘	shan ying gu niang	99
+述梅	shu mei	33
+水哥	shui ge	85
+司郎拉呷	si lang la ga	70
+王仙姑	wang xian gu	98
+文成公主	wen cheng gong zhu	87
+乌恩	wu en	90
+乌兰巴托尔	wu lan ba tuo er	89
+吴勉	wu mian	49
+西里嘎	xi li ga	68
+肖尼	xiao ni	51
+友蓉	you rong	93
+禹王	yu wang	29
+扎努扎别	zha nu zha bie	92
+召腊玛	zhao la ma	71
+赵如龙	zhao ru long	22
+召树屯	zhao shu tun	72
+支格阿龙	zhi ge a long	94
+珠杜	zhu du	14
+朱腊波提	zhu la bo ti	63

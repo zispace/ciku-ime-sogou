@@ -1,0 +1,101 @@
+# 词库名称: 玄幻小说《开天》
+# 词库分类: 文学
+# 词库描述: 玄幻小说《开天》中的词汇。 http://www.17k.com/html/bookAbout.htm?bid=14866
+# 词条样例: 幻星人神路、上品神器、翻天印、盘古开天斧、女娲补天石
+# 解析词数: 94
+# 解析异常: 0
+
+暗夜暴风剑	an ye bao feng jian	29
+暗夜惊魂刀	an ye jing hun dao	34
+暗夜流星	an ye liu xing	48
+暗夜梦魇枪	an ye meng yan qiang	31
+暗夜四护法	an ye si hu fa	33
+暗夜铁血戟	an ye tie xue ji	27
+八荒八极困神阵法盘	ba huang ba ji kun shen zhen fa pan	60
+暴君	bao jun	6
+宝器	bao qi	91
+碧鸢仙剑	bi yuan xian jian	53
+沧海指环	cang hai zhi huan	63
+苍梧飞剑	cang wu fei jian	55
+蚩尤戟	chi you ji	84
+储物法宝	chu wu fa bao	75
+大风令	da feng ling	25
+大风堂	da feng tang	24
+大幻星宗	da huan xing zong	74
+定风珠	ding feng zhu	39
+东方闻箫	dong fang wen xiao	54
+遁甲塔藏	dun jia ta cang	58
+法器	fa qi	90
+翻天印	fan tian yin	83
+斐邦	fei bang	32
+斐亟	fei ji	28
+飞剑	fei jian	8
+斐屠	fei tu	26
+斐斡	fei wo	30
+焚天飞剑	fen tian fei jian	2
+佛宗	fo zong	45
+伏魔轮	fu mo lun	82
+傅青山	fu qing shan	21
+黑玉葫芦	hei yu hu lu	73
+洪武星	hong wu xing	10
+华龙巫戒	hua long wu jie	62
+幻龙花铃	huan long hua ling	56
+幻星黑戒	huan xing hei jie	76
+幻星人神路	huan xing ren shen lu	94
+黄梁戒指	huang liang jie zhi	70
+黄龙飞剑	huang long fei jian	52
+火灵珠	huo ling zhu	38
+金锋	jin feng	14
+九天炼魂鼎	jiu tian lian hun ding	3
+九幽玲珑塔	jiu you ling long ta	77
+开天	kai tian	89
+开天九宝	kai tian jiu bao	85
+开天令	kai tian ling	1
+空桑瑶碧圣衣	kong sang yao bi sheng yi	57
+澜涛戒指	lan tao jie zhi	68
+狼牙棒	lang ya bang	7
+炼器材料	lian qi cai liao	41
+灵器	ling qi	92
+灵霄飞剑	ling xiao fei jian	59
+流光问蝶	liu guang wen die	19
+龙骧剑	long xiang jian	11
+龙渊剑	long yuan jian	15
+路星遥	lu xing yao	18
+轮回镜	lun hui jing	81
+轮回叹息	lun hui tan xi	44
+冥界	ming jie	43
+魔域	mo yu	47
+女娲补天石	nv wa bu tian shi	79
+盘古开天斧	pan gu kai tian fu	80
+熔星丹鼎准神器	rong xing dan ding zhun shen qi	5
+弱水晶	ruo shui jing	37
+上品宝器	shang pin bao qi	67
+上品灵器	shang pin ling qi	16
+上品神器	shang pin shen qi	86
+神木果	shen mu guo	36
+神器	shen qi	93
+时空转换令	shi kong zhuan huan ling	78
+守护新月	shou hu xin yue	20
+司马临江	si ma lin jiang	9
+天命之轮	tian ming zhi lun	66
+天眼佛眼天地通迴梦通幽捆仙绳	tian yan fo yan tian di tong hui meng tong you kun xian sheng	4
+土灵珠	tu ling zhu	42
+无间级别星耀	wu jian ji bie xing yao	51
+巫星长老	wu xing zhang lao	61
+下品宝器	xia pin bao qi	69
+下品灵器	xia pin ling qi	12
+仙域	xian yu	49
+小圜铘天	xiao huan ye tian	72
+星空真人	xing kong zhen ren	65
+须弥宝座	xu mi bao zuo	46
+璇姬	xuan ji	17
+瑄琅居	xuan lang ju	22
+轩辕剑	xuan yuan jian	87
+巽风诀	xun feng jue	23
+永昼之光	yong zhou zhi guang	50
+有无斋	you wu zhai	13
+终极神器	zhong ji shen qi	88
+中品法器	zhong pin fa qi	40
+中品灵器	zhong pin ling qi	64
+烛龙内丹	zhu long nei dan	35
+准神器	zhun shen qi	71

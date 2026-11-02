@@ -1,0 +1,98 @@
+# 词库名称: 歇后语
+# 词库分类: 语言
+# 词库描述: 本人此次上传的是A字打头的歇后语，以后会陆续加入其他歇后语
+# 词条样例: 阿婆留胡子反常、挨了刀的肥猪不怕滚水烫、矮子涉水适湿当裆、岸边的垂柳为围何河、案上砍骨头干脆利索干脆
+# 解析词数: 91
+# 解析异常: 0
+
+阿斗当官有名无实	a dou dang guan you ming wu shi	91
+阿斗的江山白送	a dou de jiang shan bai song	90
+阿斗式的人物没能耐	a dou shi de ren wu mei neng nai	89
+阿斗太子扶不起来	a dou tai zi fu bu qi lai	88
+阿二当差呆头呆脑	a er dang chai dai tou dai nao	87
+阿二当郎中中医医生没人敢请	a er dang lang zhong zhong yi yi sheng mei ren gan qing	86
+阿二钓黄鳝不上钩	a er diao huang shan bu shang gou	85
+阿奶奶抱孙子老做手	a nai nai bao sun zi lao zuo shou	84
+阿婆的鞋老样子	a po de xie lao yang zi	83
+阿婆留胡子反常	a po liu hu zi fan chang	82
+阿庆嫂倒茶滴水不漏	a qing sao dao cha di shui bu lou	81
+阿驼卖柑大局橘有限	a tuo mai gan da ju ju you xian	80
+挨鞭抽的陀螺滴溜溜转	ai bian chou de tuo luo di liu liu zhuan	79
+挨鞭子不挨棍子吃软不吃硬	ai bian zi bu ai gun zi chi ruan bu chi ying	78
+爱打半边鼓旁敲侧击	ai da ban bian gu pang qiao ce ji	39
+挨打的狗去咬鸡拿别人出气	ai da de gou qu yao ji na bie ren chu qi	77
+挨打的山鸡顾头不顾尾	ai da de shan ji gu tou bu gu wei	76
+挨打的乌龟缩脖子啦	ai da de wu gui suo bo zi la	75
+爱打官司逞英雄穷斗气	ai da guan si cheng ying xiong qiong dou qi	38
+挨刀的瘟鸡难活命性命难保	ai dao de wen ji nan huo ming xing ming nan bao	74
+挨刀的鸭子直了脖	ai dao de ya zi zhi le bo	73
+爱赌贪花好喝酒自弄穷	ai du tan hua hao he jiu zi nong qiong	37
+矮个要贴告示警惕紧贴不高	ai ge yao tie gao shi jing ti jin tie bu gao	63
+爱好跳伞喜从天降	ai hao tiao san xi cong tian jiang	36
+爱喝酒的不给烟投其所好	ai he jiu de bu gei yan tou qi suo hao	35
+爱克斯光照人看透你了	ai ke si guang zhao ren kan tou ni le	34
+挨了巴掌赔不是奴颜媚骨	ai le ba zhang pei bu shi nu yan mei gu	72
+挨了棒的狗垂头丧气气急败坏	ai le bang de gou chui tou sang qi qi ji bai huai	71
+挨了打的鸭子乱窜	ai le da de ya zi luan cuan	70
+挨了刀的肥猪不怕滚水烫	ai le dao de fei zhu bu pa gun shui tang	69
+挨了刀的皮球瘪了	ai le dao de pi qiu bie le	68
+挨了霜的茄子蔫蔫的	ai le shuang de qie zi nian nian de	67
+爱买红绿颜料贪色	ai mai hong lv yan liao tan se	33
+矮人内选将短中抽长	ai ren nei xuan jiang duan zhong chou chang	62
+矮树杈子成不了材	ai shu cha zi cheng bu liao cai	61
+挨霜的韭菜死到眼前	ai shuang de jiu cai si dao yan qian	66
+矮梯子上高房搭不上言檐	ai ti zi shang gao fang da bu shang yan yan	60
+挨着火炉吃海椒辣椒里外发烧	ai zhe huo lu chi hai jiao la jiao li wai fa shao	65
+矮子踩高跷取长补短	ai zi cai gao qiao qu chang bu duan	59
+矮子穿长袍拖拖拉拉	ai zi chuan chang pao tuo tuo la la	58
+矮子打呵欠气儿不长	ai zi da he qian qi er bu chang	57
+矮子打墙只有一半	ai zi da qiang zhi you yi ban	56
+矮子登楼梯步步高升	ai zi deng lou ti bu bu gao sheng	55
+矮子放屁低声下气	ai zi fang pi di sheng xia qi	54
+矮子过河安	ai zi guo he an	53
+矮子看戏人云亦云	ai zi kan xi ren yun yi yun	50
+矮子里头选将军短中取长	ai zi li tou xuan jiang jun duan zhong qu chang	49
+矮子面前说短话惹人多心	ai zi mian qian shuo duan hua re ren duo xin	48
+矮子爬楼梯步步高升	ai zi pa lou ti bu bu gao sheng	47
+矮子爬坡步步高升	ai zi pa po bu bu gao sheng	46
+矮子排队倒数第一	ai zi pai dui dao shu di yi	45
+矮子骑大马上下两难	ai zi qi da ma shang xia liang nan	44
+矮子涉水适湿当裆	ai zi she shui shi shi dang dang	43
+矮子趟河难过	ai zi tang he nan guo	42
+矮子想登天不知天高地厚	ai zi xiang deng tian bu zhi tian gao di hou	41
+矮子坐高凳够不着	ai zi zuo gao deng gou bu zhao	40
+挨揍打呼噜假装不知道	ai zou da hu lu jia zhuang bu zhi dao	64
+案板底下放风筝飞不起来	an ban di xia fang feng zheng fei bu qi lai	17
+案板底下放纸鸢飞不高	an ban di xia fang zhi yuan fei bu gao	16
+案板顶门管得宽	an ban ding men guan de kuan	15
+案板上的擀面杖光棍一条	an ban shang de gan mian zhang guang gun yi tiao	9
+案板上的狗肉上不了席	an ban shang de gou rou shang bu liao xi	14
+案板上的买卖斤斤计较	an ban shang de mai mai jin jin ji jiao	13
+案板上的面团任人欺压	an ban shang de mian tuan ren ren qi ya	12
+案板上的肉任人宰割	an ban shang de rou ren ren zai ge	11
+案板上的鱼挨刀的货任人宰割	an ban shang de yu ai dao de huo ren ren zai ge	10
+案板上砍骨头干脆	an ban shang kan gu tou gan cui	8
+岸边的垂柳为围何河	an bian de chui liu wei wei he he	21
+按别人的脚码买鞋生搬硬套	an bie ren de jiao ma mai xie sheng ban ying tao	30
+按倒的葫芦瓢又起来了	an dao de hu lu piao you qi lai le	29
+按倒牛头喝水办不到	an dao niu tou he shui ban bu dao	28
+暗地里盯梢偷偷摸摸	an di li ding shao tou tou mo mo	24
+暗地里耍拳瞎打一气	an di li shua quan xia da yi qi	23
+按方抓药照办	an fang zhua yao zhao ban	27
+安眠药吃过量不觉醒	an mian yao chi guo liang bu jue xing	32
+按牛头喝水办不到	an niu tou he shui ban bu dao	26
+案上砍骨头干脆利索干脆	an shang kan gu tou gan cui li suo gan cui	7
+岸上看人溺水见死不救	an shang kan ren ni shui jian si bu jiu	20
+岸上捞月白费工夫	an shang lao yue bai fei gong fu	19
+岸上没鱼合河理里	an shang mei yu he he li li	18
+暗屋里穿针难过	an wu li chuan zhen nan guo	22
+安葬埋假棺活哄	an zang mai jia guan huo hong	31
+按住电铃不离手老是想响	an zhu dian ling bu li shou lao shi xiang xiang	25
+肮脏他娘哭一夜肮脏死啦	ang zang ta niang ku yi ye ang zang si la	6
+熬尽了灯油烧心芯	ao jin le deng you shao xin xin	4
+熬稀饭没一颗米白开	ao xi fan mei yi ke mi bai kai	3
+凹下去的鼻子凭平脸	ao xia qu de bi zi ping ping lian	5
+袄袖里失火抖落不了	ao xiu li shi huo dou luo bu liao	2
+袄袖里吞斧子出手就砍	ao xiu li tun fu zi chu shou jiu kan	1
+了心的	le xin de	51
+淹	yan	52

@@ -1,0 +1,58 @@
+# 词库名称: 诸葛青云作品集
+# 词库分类: 文学
+# 词库描述: 诸葛青云武侠小说作品集
+# 词条样例: 百劫孤星、碧玉青萍、大宝传奇、剑道天心、剑海情天
+# 解析词数: 51
+# 解析异常: 0
+
+百劫孤星	bai jie gu xing	50
+北令南幡	bei ling nan fan	49
+碧落红尘	bi luo hong chen	48
+碧玉青萍	bi yu qing ping	47
+大宝传奇	da bao chuan qi	46
+丹凤青霜	dan feng qing shuang	45
+夺魂旗	duo hun qi	43
+翡翠船	fei cui chuan	42
+酆都玉女	feng dou yu nv	41
+孤星冷月寒霜	gu xing leng yue han shuang	40
+鬼头杖	gui tou zhang	4
+浩歌行	hao ge xing	38
+豪侠三尺剑	hao xia san chi jian	39
+红粉霸王	hong fen ba wang	3
+红剑红楼	hong jian hong lou	37
+剑道天心	jian dao tian xin	36
+剑海情天	jian hai qing tian	35
+剑戟公侯	jian ji gong hou	34
+江湖夜雨十年灯	jiang hu ye yu shi nian deng	33
+劫火红莲	jie huo hong lian	32
+金鼎游龙	jin ding you long	31
+金手书生	jin shou shu sheng	30
+九剑群花	jiu jian qun hua	29
+梅花血	mei hua xue	28
+美人如玉剑如虹	mei ren ru yu jian ru hong	2
+墨羽青骢	mo yu qing cong	27
+怒刀之虎	nu dao zhi hu	26
+怒马香车	nu ma xiang che	25
+咆哮红颜	pao xiao hong yan	24
+霹雳蔷薇	pi li qiang wei	23
+俏罗刹	qiao luo cha	22
+生死盟	sheng si meng	21
+书剑春秋	shu jian chun qiu	20
+四海群龙传	si hai qun long chuan	19
+弹剑江湖	tan jian jiang hu	44
+铁板铜琶	tie ban tong pa	18
+铁剑朱痕	tie jian zhu hen	17
+五霸七雄	wu ba qi xiong	16
+五霸图	wu ba tu	15
+武林八修	wu lin ba xiu	14
+武林三凤	wu lin san feng	13
+仙剑山庄	xian jian shan zhuang	12
+血腥苏城	xue xing su cheng	11
+血牙十三	xue ya shi san	10
+一剑光寒十四州	yi jian guang han shi si zhou	9
+一铃半剑	yi ling ban jian	8
+阴阳谷	yin yang gu	7
+玉女黄衫	yu nv huang shan	6
+诸葛青云作品集	zhu ge qing yun zuo pin ji	51
+逐鹿问鼎	zhu lu wen ding	1
+紫电青霜	zi dian qing shuang	5

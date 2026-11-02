@@ -1,0 +1,59 @@
+# 词库名称: 陈青云作品集
+# 词库分类: 文学
+# 词库描述: 陈青云武侠小说作品集
+# 词条样例: 陈青云作品集、残肢令、刀剑金鹰、寒星冷月仇、剑影侠魂
+# 解析词数: 52
+# 解析异常: 0
+
+霸剑集	ba jian ji	51
+病书生	bing shu sheng	50
+彩虹剑影	cai hong jian ying	49
+残人传	can ren chuan	48
+残肢令	can zhi ling	47
+陈青云作品集	chen qing yun zuo pin ji	52
+丑剑客	chou jian ke	46
+刀剑金鹰	dao jian jin ying	45
+毒手佛心	du shou fo xin	44
+飞刀神剑	fei dao shen jian	43
+复仇者	fu chou zhe	42
+怪侠古二少爷	guai xia gu er shao ye	41
+鬼堡	gui bao	40
+鬼脸劫	gui lian jie	39
+寒星冷月仇	han xing leng yue chou	38
+黑儒传	hei ru chuan	37
+挥剑问情	hui jian wen qing	36
+剑傲霜寒	jian ao shuang han	35
+剑影侠魂	jian ying xia hun	34
+江湖三杀手	jiang hu san sha shou	33
+劫火鸳鸯	jie huo yuan yang	32
+金剑曲	jin jian qu	31
+金石盟	jin shi meng	30
+快手	kuai shou	29
+浪子神鹰	lang zi shen ying	28
+冷面客	leng mian ke	27
+女血神	nv xue shen	26
+七巧神刀	qi qiao shen dao	25
+乾坤令	qian kun ling	24
+青山剑客多情女	qing shan jian ke duo qing nv	23
+青衣修罗	qing yi xiu luo	22
+三皇圣君	san huang sheng jun	21
+十剑表雄风	shi jian biao xiong feng	20
+石剑春秋	shi jian chun qiu	19
+死城	si cheng	18
+天涯浪子	tian ya lang zi	17
+天涯侠客	tian ya xia ke	16
+铁笛震武林	tie di zhen wu lin	15
+亡命天涯	wang ming tian ya	14
+武当争雄记	wu dang zheng xiong ji	13
+仙女与杀手	xian nv yu sha shou	12
+血谷幽魂	xue gu you hun	10
+雪剑冰心	xue jian bing xin	11
+血剑狂人	xue jian kuang ren	9
+血帖亡魂记	xue tie wang hun ji	8
+一剑三鹰	yi jian san ying	7
+异乡客	yi xiang ke	6
+阴阳界生死河	yin yang jie sheng si he	5
+英雄长剑女儿情	ying xiong chang jian nv er qing	4
+幽灵门	you ling men	3
+玉剑香车千里花	yu jian xiang che qian li hua	2
+醉书生	zui shu sheng	1

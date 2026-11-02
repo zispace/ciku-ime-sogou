@@ -1,0 +1,97 @@
+# 词库名称: 佛教制度词汇
+# 词库分类: 宗教
+# 词库描述: 包括僧官、寺职、法令、制度等
+# 词条样例: 一宗构、比丘、大慈法王、寺奴
+# 解析词数: 90
+# 解析异常: 0
+
+比丘	bi qiu	78
+比丘尼	bi qiu ni	77
+别当	bie dang	58
+禅师	chan shi	3
+大宝法王	da bao fa wang	82
+大乘法王	da cheng fa wang	84
+大慈法王	da ci fa wang	83
+大德	da de	86
+大行事	da xing shi	85
+道场	dao chang	17
+帝师	di shi	41
+典座	dian zuo	51
+都讲	dou jiang	22
+度牒	du die	40
+度僧制度	du seng zhi du	39
+二十五众	er shi wu zhong	88
+方丈	fang zhang	80
+佛图户	fo tu hu	60
+格西	ge xi	36
+功德使	gong de shi	76
+管长	guan chang	9
+贯首	guan shou	30
+国师	guo shi	33
+和尚	he shang	48
+呼图克图	hu tu ke tu	49
+江湖会	jiang hu hui	63
+戒牒	jie die	57
+戒和尚	jie he shang	56
+居士	ju shi	45
+开山	kai shan	21
+开堂	kai tang	20
+堪布	kan bu	27
+喇嘛	la ma	28
+离檀禁止令	li tan jin zhi ling	2
+两序	liang xu	52
+律师	lv shi	38
+免丁钱	mian ding qian	59
+庙产兴学	miao chan xing xue	8
+内供奉	nei gong feng	81
+年分度者	nian fen du zhe	65
+菩萨僧	pu sa seng	24
+清规	qing gui	32
+日本宗教法人法	ri ben zong jiao fa ren fa	79
+僧兵	seng bing	13
+僧伽	seng ga	14
+僧官制度	seng guan zhi du	10
+僧籍	seng ji	11
+僧科	seng ke	12
+沙弥	sha mi	55
+沙弥尼	sha mi ni	54
+善世院	shan shi yuan	29
+神佛分离	shen fo fen li	35
+神佛习合	shen fo xi he	34
+式叉摩那	shi cha mo na	64
+试经度僧	shi jing du seng	19
+十七条宪法	shi qi tiao xian fa	87
+释氏	shi shi	1
+侍者	shi zhe	53
+首座	shou zuo	37
+寺户	si hu	73
+寺家	si jia	71
+寺奴	si nu	72
+寺请证文	si qing zheng wen	66
+寺社传奏	si she chuan zou	68
+寺社奉行	si she feng xing	69
+寺院法度	si yuan fa du	67
+寺镇	si zhen	70
+四众	si zhong	75
+檀家制度	tan jia zhi du	4
+坛经传宗	tan jing chuan zong	6
+童行	tong xing	25
+童子	tong zi	26
+邬波婆沙	wu bo po sha	16
+邬波驮耶	wu bo tuo ye	15
+行堂	xing tang	62
+虚无僧	xu wu seng	23
+宣政院	xuan zheng yuan	42
+一家一宗制	yi jia yi zong zhi	89
+一宗构	yi zong gou	90
+优婆塞	you po sai	5
+在家	zai jia	74
+贼住	zei zhu	18
+知客	zhi ke	43
+知事	zhi shi	44
+众圣点记	zhong sheng dian ji	31
+周知册	zhou zhi ce	50
+住持	zhu chi	61
+撞钟征收令	zhuang zhong zheng shou ling	7
+宗门改	zong men gai	47
+宗旨人别帐	zong zhi ren bie zhang	46

@@ -1,0 +1,122 @@
+# 词库名称: 彝语文
+# 词库分类: 外语
+# 词库描述: 彝文单字和词组
+# 词条样例: 木勺、被子被盖、夜宵、呻吟、公公岳父姑父
+# 解析词数: 115
+# 解析异常: 0
+
+矮低	ai di	87
+安宁河	an ning he	33
+爸爸父亲	ba ba fu qin	16
+白白地无代价	bai bai de wu dai jia	26
+板鸭	ban ya	44
+被子被盖	bei zi bei gai	113
+本身本人	ben shen ben ren	63
+荸荠	bi qi	54
+表兄弟女称	biao xiong di nv cheng	22
+别的另外其他半	bie de ling wai qi ta ban	29
+陈旧老	chen jiu lao	9
+沉重缓慢	chen zhong huan man	8
+打鼾	da han	108
+打鼾居住地	da han ju zhu di	111
+大木勺	da mu shao	62
+单薄稀疏	dan bo xi shu	88
+淡而无味	dan er wu wei	36
+单衣服	dan yi fu	14
+弟弟男称小叔子嫂称	di di nan cheng xiao shu zi sao cheng	73
+肚子	du zi	65
+柁横梁	duo heng liang	48
+房子屋里家	fang zi wu li jia	81
+父母双亲	fu mu shuang qin	15
+胳肢窝	ga zhi wo	55
+干多指粉之类水分不足	gan duo zhi fen zhi lei shui fen bu zu	37
+刚才	gang cai	61
+公公岳父姑父	gong gong yue fu gu fu	112
+古代很久以前	gu dai hen jiu yi qian	60
+姑姑姑母婆婆岳母	gu gu gu mu po po yue mu	23
+故事传说	gu shi chuan shuo	25
+刮刨器	gua bao qi	53
+过一会儿	guo yi hui er	40
+黑色罪严重	hei se zui yan zhong	10
+很像活像	hen xiang huo xiang	13
+花色	hua se	21
+花色毛杂色	hua se mao za se	32
+回夫家	hui fu jia	43
+吉祥安康	ji xiang an kang	109
+坚硬强大	jian ying qiang da	5
+今天	jin tian	57
+今晚	jin wan	66
+惊梦梦游	jing meng meng you	52
+居处环镜	ju chu huan jing	99
+空的平白的	kong de ping bai de	34
+魁梧庞大	kui wu pang da	3
+困睡眠不足	kun shui mian bu zu	93
+拉肚子	la du zi	64
+老粉去世已生育孩子的人	lao fen qu shi yi sheng yu hai zi de ren	38
+肋部	lei bu	103
+犁浅	li qian	83
+凉冷饮食	liang leng yin shi	2
+绿色	lv se	35
+妈妈的女儿	ma ma de nv er	19
+妈妈母亲	ma ma mu qin	20
+慢慢	man man	46
+慢轻	man qing	47
+梦魇	meng yan	102
+梦呓	meng yi	95
+末尾最后	mo wei zui hou	39
+木勺	mu shao	98
+膀胱	pang guang	89
+贫瘠	pin ji	12
+破旧次品差	po jiu ci pin cha	24
+起床	qi chuang	105
+浅蓝色	qian lan se	31
+清口水梦口水垂涎	qing kou shui meng kou shui chui xian	56
+柔软嫩	rou ruan nen	82
+乳房奶汁	ru fang nai zhi	11
+山羊	shan yang	7
+上面	shang mian	69
+上衣	shang yi	71
+少数	shao shu	76
+少数民族	shao shu min zu	75
+呻吟	shen yin	100
+生水	sheng shui	42
+睡不舒服	shui bu shu fu	96
+睡觉	shui jiao	90
+睡觉时翻身	shui jiao shi fan shen	110
+水浅	shui qian	86
+睡时呻吟	shui shi shen yin	101
+睡醒	shui xing	94
+剃头刀	ti tou dao	67
+头绳	tou sheng	68
+往上上	wang shang shang	77
+我的有存在居住睡觉	wo de you cun zai ju zhu shui jiao	115
+我俩	wo lia	59
+我俩自己	wo lia zi ji	58
+我引述格	wo yin shu ge	72
+我自己	wo zi ji	114
+细线	xi xian	79
+细窄	xi zhai	85
+下向下往下	xia xiang xia wang xia	78
+狭窄	xia zhai	84
+小东西	xiao dong xi	50
+小孩闹瞌睡	xiao hai nao ke shui	91
+小生产孩子	xiao sheng chan hai zi	51
+斜背着	xie bei zhe	49
+兄弟民族	xiong di min zu	74
+驯服红薯	xun fu hong shu	18
+呀感慨	ya gan kai	41
+哑哑学语	ya ya xue yu	1
+鸭子拟声词	ya zi ni sheng ci	45
+夜宵	ye xiao	97
+野性犟指牲口	ye xing jiang zhi sheng kou	4
+一会儿	yi hui er	70
+一模一样	yi mu yi yang	6
+一瞬间	yi shun jian	80
+玉米	yu mi	106
+玉米面干粒	yu mi mian gan li	92
+岳母	yue mu	107
+渣滓废品	zha zi fei pin	30
+只仅仅单独	zhi jin jin dan du	17
+住处睡处	zhu chu shui chu	104
+祖父外祖父老大爷	zu fu wai zu fu lao da ye	28
+祖宗祖先	zu zong zu xian	27

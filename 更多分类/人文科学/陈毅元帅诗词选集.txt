@@ -1,0 +1,102 @@
+# 词库名称: 陈毅元帅诗词选集
+# 词库分类: 文学
+# 词库描述: 伟大的军事家、外交家、诗人——陈毅同志
+# 词条样例: 闽赣路千里、铁军真是铁、余妻肖菊英、不幸牺牲、影去芳踪我不知
+# 解析词数: 95
+# 解析异常: 0
+
+哀哉	ai zai	85
+百花迹已绝	bai hua ji yi jue	49
+半夜松涛动山岳	ban ye song tao dong shan yue	66
+本性能耐寒	ben xing neng nai han	38
+本自无人识	ben zi wu ren shi	44
+不幸牺牲	bu xing xi sheng	88
+蚕娘两万人	can niang liang wan ren	18
+草草送葬	cao cao song zang	87
+长江	chang jiang	26
+长夜不寐起坐写小诗若干段寄兴无端几乎零乱	chang ye bu mei qi zuo xie xiao shi ruo gan duan ji xing wu duan ji hu ling luan	59
+愁人知夜长	chou ren zhi ye chang	9
+创业艰难百战多	chuang ye jian nan bai zhan duo	4
+春花笑吐红	chun hua xiao tu hong	93
+此去泉台招旧部	ci qu quan tai zhao jiu bu	3
+大雪压青松	da xue ya qing song	55
+待到雪化时	dai dao xue hua shi	52
+到处是桑园	dao chu shi sang yuan	19
+东坡胸次广	dong po xiong ci guang	13
+冬夜杂咏	dong ye za yong	62
+断头今日意如何	duan tou jin ri yi ru he	5
+恶其乱朱紫	e qi luan zhu zi	27
+反攻下汀州龙岩年月	fan gong xia ting zhou long yan nian yue	95
+芳影如生随处在	fang ying ru sheng sui chu zai	82
+风霜恶重重	feng shuang e chong chong	39
+风霜其奈何	feng shuang qi nai he	37
+革命生涯都说好	ge ming sheng ya dou shuo hao	75
+工农儿子惯征战	gong nong er zi guan zheng zhan	64
+公社遍故乡	gong she bian gu xiang	20
+共题首	gong ti shou	61
+故乡	gu xiang	21
+含羞草	han xiu cao	36
+红梅	hong mei	51
+红梅不屈服	hong mei bu qu fu	48
+几回读罢几回痴	ji hui du ba ji hui chi	80
+稼轩力如虎	jia xuan li ru hu	12
+检点遗篇几首诗	jian dian yi pian ji shou shi	83
+艰难困苦平常事	jian nan kun ku ping chang shi	73
+旌旗十万斩阎罗	jing qi shi wan zhan yan luo	2
+军前效力死还高	jun qian xiao li si hai gao	74
+乐安宜黄道中闻捷年月	le an yi huang dao zhong wen jie nian yue	71
+隆冬到来时	long dong dao lai shi	50
+鲁连不帝秦	lu lian bu di qin	33
+梅岭三章	mei ling san zhang	6
+闽赣路千里	min gan lu qian li	94
+南国烽烟正十年	nan guo feng yan zheng shi nian	1
+年月军行乐安宜黄道中	nian yue jun xing le an yi huang dao zhong	70
+迄今事满一年不复诠次送登诗刊以博读者一粲	qi jin shi man yi nian bu fu quan ci song deng shi kan yi bo du zhe yi can	58
+千崖万壑供野宿	qian ya wan he gong ye su	68
+青松	qing song	56
+青松挺且直	qing song ting qie zhi	54
+秋菊	qiu ju	41
+秋菊能傲霜	qiu ju neng ao shuang	40
+求者遍山隅	qiu zhe bian shan yu	42
+泉山渺渺汝何之	quan shan miao miao ru he zhi	84
+染丝悲墨子	ran si bei mo zi	29
+人间总比天堂好	ren jian zong bi tian tang hao	79
+人岂能无耻	ren qi neng wu chi	34
+丧偶中年泪更滔	sang ou zhong nian lei geng tao	72
+树树立风雪	shu shu li feng xue	47
+四破铁围奇中奇	si po tie wei qi zhong qi	63
+送葬归来凉月夜	song zang gui lai liang yue ye	76
+宿愿能偿连理枝	su yuan neng chang lian li zhi	78
+田横刎颈死	tian heng wen jing si	32
+铁军真是铁	tie jun zhen shi tie	92
+亡羊	wang yang	31
+亡羊惧岐路	wang yang ju qi lu	30
+闻黄陂大捷敌之第四次围剿被粉碎矣喜赋	wen huang pi da jie di zhi di si ci wei jiao bei fen sui yi xi fu	69
+我亦厌淡红	wo yi yan dan hong	28
+我则异其趣	wo ze yi qi qu	8
+吾读	wu du	16
+吾读长短句	wu du chang duan ju	15
+小序云一九六年冬夜大雪	xiao xu yun yi jiu liu nian dong ye da xue	60
+羊肠鸟道笑津迷	yang chang niao dao xiao jin mi	67
+要知松高洁	yao zhi song gao jie	53
+夜来为诗	ye lai wei shi	86
+一鼓下汀龙	yi gu xia ting long	91
+一九六一年十二月一日仲弘记	yi jiu liu yi nian shi er yue yi ri zhong hong ji	57
+一年八季蚕	yi nian ba ji can	17
+忆亡年秋	yi wang nian qiu	90
+依稀门角见冰姿	yi xi men jiao jian bing zi	81
+一闲	yi xian	11
+一闲对百忙	yi xian dui bai mang	7
+影去芳踪我不知	ying qu fang zong wo bu zhi	77
+有草名含羞	you cao ming han xiu	35
+幽兰	you lan	46
+幽兰在山谷	you lan zai shan gu	45
+有人雄今古	you ren xiong jin gu	25
+游泳渡长江	you yong du chang jiang	24
+余妻肖菊英	yu qi xiao ju ying	89
+宇宙莽苍苍	yu zhou mang cang cang	22
+云此得宽余	yun ci de kuan yu	23
+志士嗟日短	zhi shi jie ri duan	10
+只为馨香重	zhi wei xin xiang zhong	43
+中天月色照须眉	zhong tian yue se zhao xu mei	65
+最喜是苏辛	zui xi shi su xin	14

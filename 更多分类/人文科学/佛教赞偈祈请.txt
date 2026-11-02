@@ -1,0 +1,69 @@
+# 词库名称: 佛教赞偈祈请
+# 词库分类: 宗教
+# 词库描述: 佛教赞偈祈请
+# 词条样例: 阿弥陀佛颂、佛前忏悔偈、三世因果经、观音在之杨枝净水赞
+# 解析词数: 62
+# 解析异常: 0
+
+八吉祥颂	ba ji xiang song	1
+白度母咒	bai du mu zhou	29
+般苦三昧	ban ku san mei	36
+宝鼎赞	bao ding zan	20
+本师释迦牟尼佛	ben shi shi jia mou ni fo	38
+遍告十方	bian gao shi fang	21
+忏悔歌	chan hui ge	53
+忏悔偈	chan hui ji	30
+晨起祈愿文	chen qi qi yuan wen	8
+晨钟偈	chen zhong ji	47
+大回向文	da hui xiang wen	42
+大手印传承祖师祈请文	da shou yin chuan cheng zu shi qi qing wen	16
+大自在祈请文	da zi zai qi qing wen	46
+大自在摄受祈祷文	da zi zai she shou qi dao wen	10
+地藏菩萨礼赞歌	di zang pu sa li zan ge	55
+度母赞	du mu zan	14
+阿弥陀佛颂	e mi tuo fo song	57
+佛前忏悔偈	fo qian chan hui ji	59
+观音大士赞	guan yin da shi zan	6
+观音偈	guan yin ji	35
+观音灵感歌	guan yin ling gan ge	5
+观音菩萨如秋月	guan yin pu sa ru qiu yue	34
+观音菩萨赞	guan yin pu sa zan	7
+观音在之杨枝净水赞	guan yin zai zhi yang zhi jing shui zan	51
+皈依本师释迦牟尼佛	gui yi ben shi shi jia mou ni fo	39
+皈依及发菩提心愿文	gui yi ji fa pu ti xin yuan wen	54
+归依三宝赞	gui yi san bao zan	3
+红莲	hong lian	60
+金刚赞	jin gang zan	40
+净心咒	jing xin zhou	50
+净宗朝暮课诵	jing zong zhao mu ke song	56
+开经偈	kai jing ji	48
+叩钟偈	kou zhong ji	61
+楞严一笑	leng yan yi xiao	33
+礼佛大忏悔文	li fo da chan hui wen	45
+炉香赞	lu xiang zan	22
+毗卢遮那佛咒	pi lu zhe na fo zhou	28
+普巴金刚祈請文	pu ba jin gang qi qing wen	13
+普巴金剛心咒	pu ba jin gang xin zhou	12
+祈请文	qi qing wen	23
+日波益西仁波切祈请文	ri bo yi xi ren bo qie qi qing wen	15
+三皈依	san gui yi	4
+三世因果经	san shi yin guo jing	49
+胜法寂忿意自解脱	sheng fa ji fen yi zi jie tuo	17
+释迦牟尼佛祈请及圣号	shi jia mou ni fo qi qing ji sheng hao	9
+施身法修持仪轨	shi shen fa xiu chi yi gui	11
+思念的故事	si nian de gu shi	18
+苏南嘉措仁波切	su nan jia cuo ren bo qie	32
+陀罗尼	tuo luo ni	27
+文殊颂	wen shu song	2
+五方佛礼赞	wu fang fo li zan	62
+献供赞	xian gong zan	44
+消灾吉祥神咒梵唱	xiao zai ji xiang shen zhou fan chang	26
+药师灌顶咒	yao shi guan ding zhou	25
+药师偈	yao shi ji	52
+藥師琉璃光如來灌顶真言	yao shi liu li guang ru lai guan ding zhen yan	31
+药师如来赞	yao shi ru lai zan	19
+一声佛号一声心	yi sheng fo hao yi sheng xin	24
+浴佛偈	yu fo ji	41
+浴佛赞	yu fo zan	43
+赞佛偈	zan fo ji	58
+赵州禅茶颂	zhao zhou chan cha song	37

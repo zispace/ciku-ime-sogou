@@ -1,0 +1,13 @@
+# 词库名称: 北京新圆明职业学院
+# 词库分类: 单位机构名
+# 词库描述: 北京的一所民办高等职业院校。
+# 词条样例: 北京新元明职业学院、新圆明、新圆明职业学院、新圆明学院、北京新圆明
+# 解析词数: 6
+# 解析异常: 0
+
+北京新圆明	bei jing xin yuan ming	3
+北京新圆明职业学院	bei jing xin yuan ming zhi ye xue yuan	2
+北京艺术传媒职业学院	bei jing yi shu chuan mei zhi ye xue yuan	1
+新圆明	xin yuan ming	6
+新圆明学院	xin yuan ming xue yuan	4
+新圆明职业学院	xin yuan ming zhi ye xue yuan	5

@@ -1,0 +1,127 @@
+# 词库名称: 北邮词典（公共版）
+# 词库分类: 道路交通地名
+# 词库描述: 北邮及周边道路
+# 词条样例: 南丰路、高教园南三街、雁北园、生活服务区、教工餐厅、学生活动中心
+# 解析词数: 120
+# 解析异常: 0
+
+报告厅	bao gao ting	93
+保卫处	bao wei chu	33
+北京邮电大学南门车站	bei jing you dian da xue nan men che zhan	66
+北邮锦江酒店	bei you jin jiang jiu dian	65
+北邮幼儿园	bei you you er yuan	3
+采招办	cai zhao ban	34
+创新楼	chuang xin lou	6
+档案馆	dang an guan	39
+地超	di chao	107
+地下超市	di xia chao shi	108
+东配楼	dong pei lou	91
+风味餐厅	feng wei can ting	105
+高教园南三街	gao jiao yuan nan san jie	115
+工程实验楼	gong cheng shi yan lou	80
+公共教学楼	gong gong jiao xue lou	94
+国脉路	guo mai lu	117
+国脉西路	guo mai xi lu	116
+鸿通楼	hong tong lou	14
+鸿雁路	hong yan lu	118
+后勤处	hou qin chu	35
+回昌路	hui chang lu	114
+蓟门桥	ji men qiao	75
+家属区	jia shu qu	1
+教工餐厅	jiao gong can ting	104
+教九	jiao jiu	60
+教三楼	jiao san lou	13
+教四楼	jiao si lou	27
+教学实验综合楼	jiao xue shi yan zong he lou	90
+教一楼	jiao yi lou	26
+经管楼	jing guan lou	47
+科学会堂	ke xue hui tang	9
+科研楼	ke yan lou	37
+快递站	kuai di zhan	48
+篮球场	lan qiu chang	31
+老干部活动中心	lao gan bu huo dong zhong xin	32
+李白烈士雕像	li bai lie shi diao xiang	8
+理学院	li xue yuan	79
+留学生公寓	liu xue sheng gong yu	59
+马克思主义学院	ma ke si zhu yi xue yuan	81
+明光楼	ming guang lou	2
+明光桥	ming guang qiao	71
+明光桥北车站	ming guang qiao bei che zhan	70
+南丰路	nan feng lu	119
+排球场	pai qiu chang	29
+配电室	pei dian shi	22
+喷泉	pen quan	55
+青年公寓	qing nian gong yu	61
+青年教师公寓	qing nian jiao shi gong yu	38
+全民健身	quan min jian shen	19
+人文学院	ren wen xue yuan	82
+沙河校区	sha he xiao qu	120
+设计艺术学院	she ji yi shu xue yuan	85
+审计处	shen ji chu	21
+生活服务区	sheng huo fu wu qu	109
+师大北路	shi da bei lu	74
+时光广场	shi guang guang chang	40
+数字媒体	shu zi mei ti	86
+体育部	ti yu bu	7
+体育馆	ti yu guan	18
+停车坪	ting che ping	16
+图书馆	tu shu guan	92
+网络空间安全学院	wang luo kong jian an quan xue yuan	88
+网球场	wang qiu chang	30
+物美超市	wu mei chao shi	44
+物业中心	wu ye zhong xin	23
+西土城	xi tu cheng	76
+西土城路	xi tu cheng lu	73
+现代邮政学院	xian dai you zheng xue yuan	84
+小白楼	xiao bai lou	24
+校车车库	xiao che che ku	15
+小松林	xiao song lin	41
+校训石	xiao xun shi	12
+校医院	xiao yi yuan	5
+心理素质教育中心	xin li su zhi jiao yu zhong xin	101
+信通	xin tong	77
+信息楼	xin xi lou	98
+信息与通信工程学院	xin xi yu tong xin gong cheng xue yuan	78
+杏坛路	xing tan lu	72
+杏坛路车站	xing tan lu che zhan	69
+杏坛路南车站	xing tan lu nan che zhan	68
+行政办公楼	xing zheng ban gong lou	25
+学八公寓	xue ba gong yu	56
+学二公寓	xue er gong yu	50
+学二十九公寓	xue er shi jiu gong yu	28
+学九公寓	xue jiu gong yu	62
+学三公寓	xue san gong yu	53
+学生餐厅	xue sheng can ting	95
+学生发展中心	xue sheng fa zhan zhong xin	42
+学生活动中心	xue sheng huo dong zhong xin	103
+学生社区一站式	xue sheng she qu yi zhan shi	111
+学生食堂	xue sheng shi tang	36
+学十公寓	xue shi gong yu	63
+学十六公寓	xue shi liu gong yu	45
+学十三公寓	xue shi san gong yu	49
+学十一公寓	xue shi yi gong yu	64
+学四公寓	xue si gong yu	52
+学五公寓	xue wu gong yu	57
+学一公寓	xue yi gong yu	51
+学苑风味餐厅	xue yuan feng wei can ting	43
+学院楼	xue yuan lou	87
+学院南路	xue yuan nan lu	67
+雁北	yan bei	112
+雁北园	yan bei yuan	113
+雁南	yan nan	97
+雁南园	yan nan yuan	96
+医务室	yi wu shi	110
+音乐喷泉	yin yue pen quan	54
+邮局	you ju	99
+游泳馆	you yong guan	17
+运营商	yun ying shang	100
+智慧教学楼	zhi hui jiao xue lou	89
+中门邮局	zhong men you ju	4
+主楼	zhu lou	10
+主席像	zhu xi xiang	11
+资产处理处	zi chan chu li chu	20
+自动化学院	zi dong hua xue yuan	83
+综合办公楼	zong he ban gong lou	106
+综合服务大厅	zong he fu wu da ting	102
+综合服务楼	zong he fu wu lou	46
+综合食堂	zong he shi tang	58

@@ -1,0 +1,12 @@
+# 词库名称: 河北科技师范大学
+# 词库分类: 单位机构名
+# 词库描述: 大学
+# 词条样例: 生命科技、机械电子、化学工程、教育、财经
+# 解析词数: 5
+# 解析异常: 0
+
+财经	cai jing	1
+化学工程	hua xue gong cheng	3
+机械电子	ji xie dian zi	4
+教育	jiao yu	2
+生命科技	sheng ming ke ji	5

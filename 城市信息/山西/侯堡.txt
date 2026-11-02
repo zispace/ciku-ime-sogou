@@ -1,0 +1,12 @@
+# 词库名称: 侯堡
+# 词库分类: 行政区划地名
+# 词库描述: 这是山西省长治市襄垣县侯堡镇
+# 词条样例: 侯堡是个好地方、山西省长治市襄垣县侯堡镇、侯堡太好玩了、你去过侯堡吗、侯堡的交通不方便
+# 解析词数: 5
+# 解析异常: 0
+
+侯堡的交通不方便	hou bao de jiao tong bu fang bian	1
+侯堡是个好地方	hou bao shi ge hao di fang	5
+侯堡太好玩了	hou bao tai hao wan le	3
+你去过侯堡吗	ni qu guo hou bao ma	2
+山西省长治市襄垣县侯堡镇	shan xi sheng chang zhi shi xiang yuan xian hou bao zhen	4

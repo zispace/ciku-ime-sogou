@@ -1,0 +1,12 @@
+# 词库名称: 太原科技大学
+# 词库分类: 单位机构名
+# 词库描述: 太原科技大学
+# 词条样例: 太原科技大学、环境优美、地理位置险要、理科女神众多、屌丝男士不少
+# 解析词数: 5
+# 解析异常: 0
+
+地理位置险要	di li wei zhi xian yao	3
+屌丝男士不少	diao si nan shi bu shao	1
+环境优美	huan jing you mei	4
+理科女神众多	li ke nv shen zhong duo	2
+太原科技大学	tai yuan ke ji da xue	5

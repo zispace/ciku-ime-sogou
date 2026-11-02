@@ -1,0 +1,112 @@
+# 词库名称: 白沟各小区的名称
+# 词库分类: 其他
+# 词库描述: 白沟
+# 词条样例: 阳光西郡、大名商会、中央公馆、阳光、怡景丁香、天德财富公寓
+# 解析词数: 105
+# 解析异常: 0
+
+爱上城	ai shang cheng	73
+安泰首府	an tai shou fu	1
+白沟医院小区	bai gou yi yuan xiao qu	53
+畅林园	chang lin yuan	17
+大都仕	da dou shi	84
+大名商会	da ming shang hui	100
+德秀苑	de xiu yuan	87
+电力小区	dian li xiao qu	42
+东方帝景	dong fang di jing	63
+东方悦	dong fang yue	18
+凤凰城	feng huang cheng	81
+凤凰华府	feng huang hua fu	7
+富力城	fu li cheng	30
+富力锦绣城	fu li jin xiu cheng	23
+芙蓉里	fu rong li	8
+芙蓉园	fu rong yuan	45
+芙蓉苑	fu rong yuan	96
+芙蓉园教工楼	fu rong yuan jiao gong lou	55
+富润豪庭	fu run hao ting	64
+富润花园	fu run hua yuan	82
+富润花园三期	fu run hua yuan san qi	76
+富润晶典	fu run jing dian	4
+公安小区	gong an xiao qu	40
+金开元	jin kai yuan	72
+金孔雀	jin kong que	60
+金孔雀壹公馆	jin kong que yi gong guan	19
+金正家园	jin zheng jia yuan	57
+京白世贸城	jing bai shi mao cheng	31
+京雄世贸港	jing xiong shi mao gang	21
+凯旋城	kai xuan cheng	97
+坤源小区	kun yuan xiao qu	90
+丽都公寓	li du gong yu	39
+理想城	li xiang cheng	70
+粮站小区	liang zhan xiao qu	37
+领秀铭居	ling xiu ming ju	49
+美林苑	mei lin yuan	51
+美墅家二期	mei shu jia er qi	12
+美墅家三期	mei shu jia san qi	11
+美墅家一期	mei shu jia yi qi	38
+迷你公社	mi ni gong she	67
+名典苑	ming dian yuan	66
+名人芙蓉花园	ming ren fu rong hua yuan	65
+鹏润学府	peng run xue fu	3
+汽配城	qi pei cheng	59
+汽配城小区	qi pei cheng xiao qu	69
+乾城华府	qian cheng hua fu	13
+仁和家园	ren he jia yuan	62
+人民医院家属院	ren min yi yuan jia shu yuan	41
+润景苑	run jing yuan	2
+尚豪国际	shang hao guo ji	35
+商贸城	shang mao cheng	92
+上善花都	shang shan hua du	102
+盛景观澜	sheng jing guan lan	16
+盛景国际	sheng jing guo ji	47
+盛景蓝天	sheng jing lan tian	5
+盛世东城	sheng shi dong cheng	56
+时代第一城	shi dai di yi cheng	83
+世纪星城	shi ji xing cheng	93
+水晶域	shui jing yu	103
+四季花园	si ji hua yuan	50
+速通产业园	su tong chan ye yuan	26
+泰阁建材城	tai ge jian cai cheng	48
+腾冠小区	teng guan xiao qu	54
+天成嘉园	tian cheng jia yuan	101
+天德财富公寓	tian de cai fu gong yu	89
+天德一品	tian de yi pin	88
+土普家园	tu pu jia yuan	79
+土普家园二期	tu pu jia yuan er qi	36
+万和城	wan he cheng	68
+万象国际	wan xiang guo ji	29
+万象花郡	wan xiang hua jun	25
+万象家园	wan xiang jia yuan	14
+万象尊领	wan xiang zun ling	10
+万兴达	wan xing da	24
+王府壹号	wang fu yi hao	28
+王庄别墅	wang zhuang bie shu	43
+梧桐苑	wu tong yuan	75
+西芦天著	xi lu tian zhu	20
+现代城市花园	xian dai cheng shi hua yuan	80
+现代栖园	xian dai qi yuan	85
+箱包二期	xiang bao er qi	46
+香溪美园	xiang xi mei yuan	9
+香邑澜山	xiang yi lan shan	34
+香邑澜庭	xiang yi lan ting	32
+香邑澜湾	xiang yi lan wan	33
+鞋帽城	xie mao cheng	94
+新城花园	xin cheng hua yuan	78
+新中天鞋城	xin zhong tian xie cheng	27
+幸福里	xing fu li	91
+幸福小区	xing fu xiao qu	74
+秀水鼎居	xiu shui ding ju	58
+秀水华庭	xiu shui hua ting	77
+燕北星园	yan bei xing yuan	15
+燕南和府	yan nan he fu	6
+阳光	yang guang	98
+阳光上和	yang guang shang he	71
+阳光西郡	yang guang xi jun	104
+阳光逸景豪庭	yang guang yi jing hao ting	44
+阳光园际荣域	yang guang yuan ji rong yu	61
+怡景丁香	yi jing ding xiang	95
+印象新天地	yin xiang xin tian di	86
+御龙庭	yu long ting	105
+政府小区	zheng fu xiao qu	52
+中央公馆	zhong yang gong guan	99
+紫金台	zi jin tai	22

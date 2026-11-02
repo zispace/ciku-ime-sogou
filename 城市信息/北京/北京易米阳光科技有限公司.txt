@@ -1,0 +1,12 @@
+# 词库名称: 北京易米阳光科技有限公司
+# 词库分类: 单位机构名
+# 词库描述: 主要设计、研发用于儿童日常玩耍的玩具屋设计图及相关周边配件及智能设备的公司。
+# 词条样例: 北京易米阳光科技有限公司、易米阳光科技有限公司、北京易米阳光、易米阳光、易米阳光公司
+# 解析词数: 5
+# 解析异常: 0
+
+北京易米阳光	bei jing yi mi yang guang	3
+北京易米阳光科技有限公司	bei jing yi mi yang guang ke ji you xian gong si	5
+易米阳光	yi mi yang guang	2
+易米阳光公司	yi mi yang guang gong si	1
+易米阳光科技有限公司	yi mi yang guang ke ji you xian gong si	4

@@ -1,0 +1,12 @@
+# 词库名称: 万俄优选
+# 词库分类: 单位机构名
+# 词库描述: 万俄优选是一家中俄国际连锁超市
+# 词条样例: 万俄、万俄优选、万俄优选连锁、万俄优选新零售、万俄优选超市
+# 解析词数: 5
+# 解析异常: 0
+
+万俄	wan e	5
+万俄优选	wan e you xuan	4
+万俄优选超市	wan e you xuan chao shi	1
+万俄优选连锁	wan e you xuan lian suo	3
+万俄优选新零售	wan e you xuan xin ling shou	2

@@ -1,0 +1,15 @@
+# 词库名称: 展览路加油站附属大学
+# 词库分类: 单位机构名
+# 词库描述: 外交部直属的唯一一所培养外交外事、国际问题研究和涉外经济、法律复合型人才的高等学校。
+# 词条样例: 大食堂、清真食堂、外院咖啡馆、红楼、白楼、望岳楼
+# 解析词数: 8
+# 解析异常: 0
+
+白楼	bai lou	2
+大食堂	da shi tang	6
+红楼	hong lou	3
+加油站	jia you zhan	7
+清真食堂	qing zhen shi tang	5
+外院咖啡馆	wai yuan ka fei guan	4
+望岳楼	wang yue lou	1
+展览馆路	zhan lan guan lu	8

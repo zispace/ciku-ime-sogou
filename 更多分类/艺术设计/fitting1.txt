@@ -1,0 +1,94 @@
+# 词库名称: fitting1
+# 词库分类: 刺绣织染
+# 词库描述: fitting part 2
+# 词条样例: 穿起计右侧、现在胳膊抬不起来、腰头做水平、领翻折线要平顺、带袢下移
+# 解析词数: 87
+# 解析异常: 0
+
+侧颈点	ce jing dian	10
+侧颈点空	ce jing dian kong	11
+侧开叉保持	ce kai cha bao chi	49
+侧开叉取消	ce kai cha qu xiao	48
+侧身不要勾勒身形	ce shen bu yao gou le shen xing	80
+侧腰不要上翘	ce yao bu yao shang qiao	44
+穿起计右侧	chuan qi ji you ce	85
+穿起计左侧	chuan qi ji zuo ce	84
+带袢长度随之减短	dai pan chang du sui zhi jian duan	68
+带袢下移	dai pan xia yi	70
+裆点	dang dian	22
+多面料	duo mian liao	24
+胳膊抬不起来	ge bo tai bu qi lai	15
+荷叶边	he ye bian	9
+横绺	heng liu	26
+后大腿	hou da tui	25
+后袋唇下降	hou dai chun xia jiang	83
+后裆不要勾进	hou dang bu yao gou jin	31
+后领领尖左右要做对称	hou ling ling jian zuo you yao zuo dui chen	73
+后片	hou pian	69
+后袖笼弧挖的有点深	hou xiu long hu wa de you dian shen	65
+后袖窿线向外移	hou xiu long xian xiang wai yi	77
+后腰低	hou yao di	37
+后腰高	hou yao gao	38
+后移	hou yi	21
+后育克做水平	hou yu ke zuo shui ping	78
+后育克做直	hou yu ke zuo zhi	47
+肩宽加大	jian kuan jia da	72
+肩宽减小	jian kuan jian xiao	71
+肩斜	jian xie	12
+脚口要向上翘	jiao kou yao xiang shang qiao	54
+脚口做水平	jiao kou zuo shui ping	55
+均匀	jun yun	6
+拉拽	la zhuai	23
+领翻折线要平顺	ling fan zhe xian yao ping shun	74
+领要直	ling yao zhi	3
+龙门宽	long men kuan	19
+龙门窄	long men zhai	20
+门襟不要外翻	men jin bu yao wai fan	79
+內长加长	nei chang jia chang	59
+内长减短	nei chang jian duan	58
+内腿不要起吊	nei tui bu yao qi diao	30
+内腿不要竖绺	nei tui bu yao shu liu	29
+内袖减短	nei xiu jian duan	60
+破缝取消	po feng qu xiao	46
+起浪	qi lang	8
+起浪大一点	qi lang da yi dian	5
+起浪效果要均匀	qi lang xiao guo yao jun yun	4
+前裆不要猫须	qian dang bu yao mao xu	36
+前裆两侧不要出包	qian dang liang ce bu yao chu bao	86
+前裆两侧空	qian dang liang ce kong	34
+前裆直	qian dang zhi	35
+前短后长	qian duan hou chang	52
+前后落差	qian hou luo cha	50
+前后落差保持	qian hou luo cha bao chi	51
+前片不要压胸	qian pian bu yao ya xiong	81
+前腰低	qian yao di	39
+取消袖窿线	qu xiao xiu long xian	67
+竖绺	shu liu	28
+太肥	tai fei	17
+抬胳膊时后背拉拽	tai ge bo shi hou bei la zhuai	64
+太瘦	tai shou	16
+臀围加大	tun wei jia da	33
+外裤长加长	wai ku chang jia chang	57
+外裤长减短	wai ku chang jian duan	56
+外袖加长	wai xiu jia chang	61
+下摆做水平	xia bai zuo shui ping	53
+现在胳膊抬不起来	xian zai ge bo tai bu qi lai	76
+向上掰一点	xiang shang bai yi dian	13
+小腹紧	xiao fu jin	32
+效果	xiao guo	7
+斜绺	xie liu	27
+胸上不要出包	xiong shang bu yao chu bao	75
+袖臂破缝	xiu bi po feng	66
+袖长加长	xiu chang jia chang	63
+袖长减短	xiu chang jian duan	62
+袖根肥	xiu gen fei	1
+袖子整体向上掰	xiu zi zheng ti xiang shang bai	14
+腰带弧裁	yao dai hu cai	2
+腰口做水平	yao kou zuo shui ping	45
+腰头做水平	yao tou zuo shui ping	87
+腰做水平	yao zuo shui ping	40
+以侧面为准	yi ce mian wei zhun	41
+以侧腰为准	yi ce yao wei zhun	42
+以前中为准	yi qian zhong wei zhun	43
+整体维度	zheng ti wei du	18
+左右袋唇高度做一致	zuo you dai chun gao du zuo yi zhi	82

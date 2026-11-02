@@ -1,0 +1,95 @@
+# 词库名称: 扇子词库
+# 词库分类: 艺术
+# 词库描述: 扇子词库
+# 词条样例: 便面、蝉翼扇、鹤扇、雕翎扇
+# 解析词数: 88
+# 解析异常: 0
+
+白骨扇	bai gu shan	88
+碧纱扇	bi sha shan	87
+便面	bian mian	86
+槟榔扇	bing lang shan	85
+博古扇	bo gu shan	84
+不彻头	bu che tou	83
+蝉翼扇	chan yi shan	82
+雕翎扇	diao ling shan	81
+鹅毛扇	e mao shan	80
+方鞠	fang ju	79
+歌扇	ge shan	78
+龚扇	gong shan	76
+宫扇	gong shan	77
+龚扇子	gong shan zi	75
+狗脊扇	gou ji shan	74
+合欢扇	he huan shan	73
+鹤扇	he shan	72
+火画玻璃扇	huo hua bo li shan	71
+九华扇	jiu hua shan	70
+聚骨扇	ju gu shan	69
+聚头扇	ju tou shan	68
+绢扇	juan shan	67
+孔雀羽扇	kong que yu shan	66
+葵织扇	kui zhi shan	65
+凉友	liang you	64
+龙皮扇	long pi shan	63
+轮扇	lun shan	62
+罗扇	luo shan	61
+麦秆扇	mai gan shan	60
+麦秸扇	mai jie shan	59
+麦扇	mai shan	58
+篾丝扇	mie si shan	57
+明代大折扇	ming dai da zhe shan	56
+明代剪纸折扇	ming dai jian zhi zhe shan	55
+明代南京折扇	ming dai nan jing zhe shan	54
+明代吴扇	ming dai wu shan	53
+莫难扇	mo nan shan	52
+南宋雕漆镂空转柄扇	nan song diao qi lou kong zhuan bing shan	51
+南宋竹丝骨团扇	nan song zhu si gu tuan shan	50
+蒲扇	pu shan	49
+掐扇	qia shan	48
+阮氏扇	ruan shi shan	47
+撒扇	sa shan	46
+繖扇	san shan	45
+扇翣	shan sha	44
+扇子	shan zi	43
+水摩骨玉折扇	shui mo gu yu zhe shan	42
+四川竹扇	si chuan zhu shan	41
+松扇	song shan	40
+檀香扇	tan xiang shan	39
+唐代木柄绢扇	tang dai mu bing juan shan	38
+唐诗万字扇	tang shi wan zi shan	37
+特大折扇	te da zhe shan	36
+桐花凤罗扇	tong hua feng luo shan	35
+团扇	tuan shan	34
+纨扇	wan shan	33
+王星记黑纸扇	wang xing ji hei zhi shan	32
+倭扇	wo shan	31
+五明扇	wu ming shan	30
+新会火画葵扇	xin hui huo hua kui shan	29
+新会葵扇	xin hui kui shan	28
+旋风扇	xuan feng shan	27
+雪香扇	xue xiang shan	26
+鸭脚扇	ya jiao shan	25
+摇风	yao feng	23
+腰扇	yao shan	24
+一百零八将画扇	yi bai ling ba jiang hua shan	22
+拥身扇	yong shen shan	21
+油扇	you shan	20
+玉版扇	yu ban shan	18
+羽扇	yu shan	19
+月扇	yue shan	17
+战国竹编扇	zhan guo zhu bian shan	16
+鄣扇	zhang shan	15
+障扇	zhang shan	13
+掌扇	zhang shan	14
+櫂子扇	zhao zi shan	12
+折叠扇	zhe die shan	11
+摺迭扇	zhe die shan	9
+摺叠扇	zhe die shan	8
+折扇	zhe shan	10
+摺扇	zhe shan	7
+雉扇	zhi shan	5
+纸团扇	zhi tuan shan	6
+雉尾扇	zhi wei shan	4
+竹箨画扇	zhu tuo hua shan	3
+自开扇	zi kai shan	2
+椶扇	zong shan	1

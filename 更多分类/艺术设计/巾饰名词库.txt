@@ -1,0 +1,91 @@
+# 词库名称: 巾饰名词库
+# 词库分类: 艺术
+# 词库描述: 巾饰名词库
+# 词条样例: 帞头、额帕、方巾、方山巾、幅巾
+# 解析词数: 84
+# 解析异常: 0
+
+半头帻	ban tou ze	81
+包头巾	bao tou jin	80
+纯阳巾	chun yang jin	79
+搭面	da mian	78
+东坡巾	dong po jin	77
+兜勒	dou le	76
+额帕	e pa	75
+额子	e zi	74
+方巾	fang jin	73
+方山巾	fang shan jin	72
+袱盖巾	fu gai jin	70
+幅巾	fu jin	71
+襆头	fu tou	17
+幞头	fu tou	5
+盖头	gai tou	69
+葛巾	ge jin	68
+纶巾	guan jin	44
+韩公帕	han gong pa	67
+浩然巾	hao ran jin	66
+鞨巾	he jin	1
+黑三郎	hei san lang	65
+胡桃结巾	hu tao jie jin	64
+桦巾	hua jin	3
+华阳巾	hua yang jin	63
+环幅	huan fu	62
+混元巾	hun yuan jin	61
+角巾	jiao jin	60
+解散帻	jie san ze	58
+结衣	jie yi	59
+介帻	jie ze	57
+巾帻	jin ze	55
+巾子	jin zi	56
+卷帻	juan ze	54
+军容头	jun rong tou	53
+空顶帻	kong ding ze	52
+懒收网	lan shou wang	51
+络头	lao tou	43
+乐天巾	le tian jin	50
+林宗巾	lin zong jin	49
+笼巾	long jin	48
+鹿巾	lu jin	47
+鹿皮巾	lu pi jin	46
+绿帻	lv ze	45
+冒絮	mao xu	42
+面纱	mian sha	41
+面衣	mian yi	40
+抹额	mo e	39
+帞头	mo tou	84
+南宋漆纱幞头	nan song qi sha fu tou	38
+帕头	pa tou	37
+飘飘巾	piao piao jin	36
+平上帻	ping shang ze	35
+帩头	qiao tou	83
+幧头	qiao tou	82
+樵头	qiao tou	2
+儒巾	ru jin	34
+软裹	ruan guo	33
+四边净	si bian jing	32
+四方平定巾	si fang ping ding jin	31
+四脚	si jiao	30
+四角方巾	si jiao fang jin	29
+四周巾	si zhou jin	28
+蹋鸱	ta chi	27
+唐巾	tang jin	26
+童子帻	tong zi ze	25
+头盖	tou gai	24
+头巾	tou jin	23
+吐麻克	tu ma ke	22
+网巾	wang jin	21
+文公帕	wen gong pa	20
+乌角巾	wu jiao jin	19
+仙桃巾	xian tao jin	18
+绡头	xiao tou	4
+一统山河	yi tong shan he	16
+一统天和	yi tong tian he	15
+一字巾	yi zi jin	14
+云巾	yun jin	13
+帻	ze	7
+帻巾	ze jin	6
+折角巾	zhe jiao jin	12
+折上巾	zhe shang jin	11
+诸葛巾	zhu ge jin	10
+苎绥	zhu sui	9
+蕞角巾	zui jiao jin	8

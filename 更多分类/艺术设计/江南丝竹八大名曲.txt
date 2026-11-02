@@ -1,0 +1,75 @@
+# 词库名称: 江南丝竹八大名曲
+# 词库分类: 艺术
+# 词库描述: 江南丝竹音乐的八大名曲
+# 词条样例: 支声复调、玉娥郎、慢六板、行街四合、柳青娘
+# 解析词数: 68
+# 解析异常: 0
+
+变奏体结构	bian zou ti jie gou	43
+大型套曲	da xing tao qu	17
+倒装变奏式	dao zhuang bian zou shi	42
+二卖	er mai	11
+放慢加花	fang man jia hua	44
+骨干音	gu gan yin	41
+杭合	hang he	20
+合头	he tou	27
+花板	hua ban	29
+花板三六	hua ban san liu	28
+花六板	hua liu ban	53
+花三六	hua san liu	8
+欢乐歌	huan le ge	45
+技法	ji fa	46
+加花	jia hua	49
+江南好	jiang nan hao	40
+江南锣鼓曲牌	jiang nan luo gu qu pai	26
+节奏顿挫有力	jie zou dun cuo you li	2
+紧急风	jin ji feng	13
+景星云庆	jing xing yun qing	6
+快花六板	kuai hua liu ban	54
+快六板	kuai liu ban	64
+老六板	lao liu ban	56
+老三六	lao san liu	32
+李芳园	li fang yuan	35
+联合成套	lian he cheng tao	23
+联缀	lian zhui	18
+联缀体	lian zhui ti	61
+柳青娘	liu qing niang	63
+流水板	liu shui ban	36
+慢六板	man liu ban	52
+梅花三弄	mei hua san nong	33
+母曲	mu qu	55
+南北派十三套大曲琵琶新谱	nan bei pai shi san tao da qu pi pa xin pu	34
+巧连环	qiao lian huan	15
+庆云板	qing yun ban	5
+三六	san liu	39
+三落	san luo	38
+三卖	san mai	10
+首段悠扬抒情	shou duan you yang shu qing	4
+四合	si he	24
+四合如意	si he ru yi	25
+苏合	su he	21
+头卖	tou mai	12
+尾段热烈兴奋	wei duan re lie xing fen	1
+尾声	wei sheng	62
+五代同堂	wu dai tong tang	51
+五曲同出一宗	wu qu tong chu yi zong	50
+小拜门	xiao bai men	66
+小拜堂	xiao bai tang	16
+行街	xing jie	68
+行街四合	xing jie si he	67
+熏风曲	xun feng qu	48
+扬合	yang he	19
+玉娥郎	yu e lang	65
+虞舜熏风曲	yu shun xun feng qu	47
+原板三六	yuan ban san liu	31
+原始谱	yuan shi pu	37
+云庆	yun qing	7
+云阳板	yun yang ban	14
+争相献技	zheng xiang xian ji	9
+支声复调	zhi sheng fu diao	59
+支声性复调	zhi sheng xing fu diao	60
+支声性复调织体	zhi sheng xing fu diao zhi ti	58
+中板三六	zhong ban san liu	30
+中段明朗活泼	zhong duan ming lang huo po	3
+中花六板	zhong hua liu ban	57
+综合大曲	zong he da qu	22

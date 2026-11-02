@@ -1,0 +1,66 @@
+# 词库名称: super junior
+# 词库分类: 音乐
+# 词库描述: all about 13只~~
+# 词条样例: 利特、恩赫、希澈、基范、丽旭
+# 解析词数: 59
+# 解析异常: 0
+
+北京饭	bei jing fan	1
+崔始源	cui shi yuan	32
+大头	da tou	17
+地主	di zhu	12
+东海	dong hai	56
+恩赫	en he	55
+范范	fan fan	21
+庚宝	geng bao	11
+庚澈	geng che	10
+公主	gong zhu	15
+圭贤	gui xian	43
+韩庚	han geng	52
+赫海	he hai	3
+赫敏	he min	2
+基范	ji fan	50
+金基范	jin ji fan	34
+金丽旭	jin li xu	27
+金历旭	jin li xu	26
+金厉旭	jin li xu	25
+金起范	jin qi fan	33
+金希澈	jin xi che	35
+金英云	jin ying yun	40
+金钟云	jin zhong yun	31
+奎贤	kui xian	42
+李东海	li dong hai	37
+李赫在	li he zai	38
+李晟敏	li sheng min	36
+利特	li te	58
+李特	li te	57
+丽旭	li xu	47
+历旭	li xu	46
+厉旭	li xu	45
+朴正洙	pu zheng zhu	39
+起范	qi fan	49
+强仁	qiang ren	59
+强特	qiang te	6
+申东熙	shen dong xi	30
+神童	shen tong	41
+晟敏	sheng min	44
+十块钱	shi kuai qian	20
+始源	shi yuan	51
+特特	te te	16
+甜南瓜	tian nan gua	22
+希澈	xi che	53
+贤敏	xian min	4
+贤兔	xian tu	5
+小萌	xiao meng	24
+小女王	xiao nv wang	13
+小贤	xiao xian	23
+辛巴	xin ba	18
+辛德瑞拉	xin de rui la	14
+艺声	yi sheng	48
+艺旭	yi xu	7
+银赫	yin he	54
+油桶	you tong	19
+源范	yuan fan	8
+源庚	yuan geng	9
+赵圭贤	zhao gui xian	29
+赵奎贤	zhao kui xian	28

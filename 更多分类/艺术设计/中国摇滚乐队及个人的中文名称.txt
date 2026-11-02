@@ -1,0 +1,163 @@
+# 词库名称: 中国摇滚乐队及个人的中文名称
+# 词库分类: 音乐
+# 词库描述: 限国内……限较知名的……限中文名称…… 用的不爽的地方请多提意见……
+# 词条样例: 何勇、枫岚、谢天笑、颠覆、肆伍
+# 解析词数: 156
+# 解析异常: 0
+
+阿修罗	a xiu luo	42
+鲍家街	bao jia jie	29
+变形虫子	bian xing chong zi	9
+别安	bie an	74
+病蛹	bing yong	61
+波澜童话	bo lan tong hua	124
+部落	bu luo	20
+超级市场	chao ji shi chang	6
+超载	chao zai	51
+重塑雕像的权利	chong su diao xiang de quan li	63
+春秋	chun qiu	142
+崔健	cui jian	156
+达达	da da	75
+大伢	da ya	48
+蛋糕炸弹	dan gao zha dan	64
+捣蛋鬼	dao dan gui	93
+低苦艾	di ku ai	31
+地下婴儿	di xia ying er	152
+颠覆	dian fu	139
+丁武	ding wu	105
+钉子裤	ding zi ku	58
+窦唯	dou wei	155
+赌鬼	du gui	55
+堕天	duo tian	54
+耳光	er guang	84
+二手玫瑰	er shou mei gui	122
+发条橙	fa tiao cheng	46
+反光镜	fan guang jing	11
+凡言	fan yan	4
+废墟	fei xu	21
+飞鱼	fei yu	56
+风滚草	feng gun cao	114
+疯狂收音机	feng kuang shou yin ji	30
+枫岚	feng lan	150
+风林火山	feng lin huo shan	79
+孵化	fu hua	69
+复活	fu huo	83
+高旗	gao qi	50
+挂在盒子上	gua zai he zi shang	10
+过失	guo shi	97
+国王与小鸟	guo wang yu xiao niao	19
+杭天	hang tian	36
+核聚变	he ju bian	62
+何勇	he yong	154
+黑豹	hei bao	104
+黑九月	hei jiu yue	41
+黑阳	hei yang	131
+黑翼	hei yi	33
+后海大鲨鱼	hou hai da sha yu	107
+胡吗个	hu ma ge	7
+记忆芯片	ji yi xin pian	66
+简迷离	jian mi li	101
+镜花缘	jing hua yuan	76
+锯乐队	ju yue dui	85
+军械所	jun xie suo	89
+咖啡因	ka fei yin	125
+卡木堂	ka mu tang	149
+可塑橡皮	ke su xiang pi	35
+来电显示	lai dian xian shi	90
+老街	lao jie	49
+冷血动物	leng xue dong wu	144
+李志	li zhi	103
+荔枝王	li zhi wang	71
+炼狱	lian yu	60
+灵火	ling huo	120
+零壹	ling yi	119
+六道轮回	liu dao lun hui	15
+六翼天使	liu yi tian shi	27
+玛雅	ma ya	136
+美好药店	mei hao yao dian	123
+迷子与女子	mi zi yu nv zi	47
+面孔	mian kong	39
+面条杀手	mian tiao sha shou	87
+冥界	ming jie	3
+魔法妈妈	mo fa ma ma	44
+摩天楼	mo tian lou	98
+莫艳琳	mo yan lin	77
+目击证人	mu ji zheng ren	96
+木马	mu ma	134
+脑刹	nao sha	72
+脑浊	nao zhuo	13
+年轻人最后机会	nian qing ren zui hou ji hui	8
+扭曲的机器	niu qu de ji qi	148
+呕吐	ou tu	2
+彭坦	peng tan	80
+破碎	po sui	137
+破碎声音	po sui sheng yin	115
+潜水艇	qian shui ting	135
+清醒	qing xing	25
+秋红	qiu hong	70
+秋水	qiu shui	91
+秋天的虫子	qiu tian de chong zi	151
+肉树	rou shu	88
+瑞王坟	rui wang fen	95
+沙子	sha zi	28
+山人	shan ren	129
+渗透	shen tou	140
+声音碎片	sheng yin sui pian	112
+声音玩具	sheng yin wan ju	22
+时间机器	shi jian ji qi	18
+瘦人	shou ren	130
+霜冻前夜	shuang dong qian ye	127
+爽子	shuang zi	52
+水晶湖	shui jing hu	118
+肆伍	si wu	138
+苏菲花园	su fei hua yuan	99
+苏阳	su yang	145
+碎瓷	sui ci	24
+索玛	suo ma	82
+塌陷	ta xian	40
+苔藓	tai xian	16
+唐朝	tang chao	106
+糖果怪兽	tang guo guai shou	94
+甜蜜蜜	tian mi mi	43
+天堂	tian tang	37
+天行健	tian xing jian	68
+铁风筝	tie feng zheng	38
+童党	tong dang	34
+痛苦的信仰	tong ku de xin yang	65
+万晓利	wan xiao li	146
+王凡	wang fan	5
+夏午茶	xia wu cha	32
+小熊饼干	xiao xiong bing gan	45
+谢天笑	xie tian xiao	147
+新裤子	xin ku zi	57
+信徒	xin tu	86
+幸福大街	xing fu da jie	108
+许巍	xu wei	100
+血腥高潮	xue xing gao chao	1
+血葬	xue zang	26
+眼镜蛇	yan jing she	14
+野孩子	ye hai zi	109
+液氧罐头	ye yang guan tou	128
+异教徒	yi jiao tu	73
+阴三儿	yin san er	53
+诱导社	you dao she	12
+羽果	yu guo	110
+与人	yu ren	67
+杂音	za yin	111
+再循环	zai xun huan	81
+战斧	zhan fu	113
+战火	zhan huo	116
+张楚	zhang chu	153
+郑钧	zheng jun	102
+制度瓦解	zhi du wa jie	117
+窒息	zhi xi	141
+周韧	zhou ren	23
+周先生	zhou xian sheng	17
+周云蓬	zhou yun peng	133
+周云山	zhou yun shan	132
+紫禁城	zi jin cheng	92
+子夜	zi ye	59
+子曰秋野	zi yue qiu ye	121
+钻石手枪	zuan shi shou qiang	78
+左小祖咒	zuo xiao zu zhou	126
+左右	zuo you	143

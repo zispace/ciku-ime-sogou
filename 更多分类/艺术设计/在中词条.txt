@@ -1,0 +1,70 @@
+# 词库名称: 在中词条
+# 词库分类: 音乐
+# 词库描述: 在中常用词条，欢迎亲们补充(*^__^*) 。
+# 词条样例: 在中、破在、在中OPPA、金九、花宝贝
+# 解析词数: 63
+# 解析异常: 0
+
+阿花	a hua	51
+爱爱	ai ai	10
+宝宝	bao bao	15
+宝贝	bao bei	32
+彩虹音	cai hong yin	5
+抽花	chou hua	40
+抽小孩	chou xiao hai	34
+抽在	chou zai	39
+大爷	da ye	25
+点点	dian dian	33
+发光体	fa guang ti	19
+疯狂外貌	feng kuang wai mao	17
+户主夫人	hu zhu fu ren	22
+花宝贝	hua bao bei	46
+花粉	hua fen	7
+花花	hua hua	54
+金爱爱	jin ai ai	11
+金百合	jin bai he	48
+金宝贝	jin bao bei	47
+金抽抽	jin chou chou	41
+金点点	jin dian dian	44
+金阿九	jin e jiu	1
+金花花	jin hua hua	50
+金九	jin jiu	49
+金蘑菇	jin mo gu	43
+金无敌	jin wu di	20
+金小抽	jin xiao chou	42
+金小在	jin xiao zai	45
+金在俊	jin zai jun	60
+金在中	jin zai zhong	63
+镜子在中	jing zi zai zhong	2
+九公主	jiu gong zhu	28
+九少爷	jiu shao ye	29
+九爷	jiu ye	26
+老公	lao gong	31
+灵魂的歌者	ling hun de ge zhe	16
+玫瑰哥哥	mei gui ge ge	9
+美人	mei ren	8
+某花	mou hua	52
+男孩	nan hai	12
+破花	po hua	55
+破小孩	po xiao hai	35
+破在	po zai	58
+神的孩子	shen de hai zi	21
+视觉冲击	shi jue chong ji	18
+天使在	tian shi zai	24
+我儿子	wo er zi	30
+小抽孩	xiao chou hai	36
+小孩	xiao hai	38
+小花	xiao hua	53
+小九	xiao jiu	27
+小破孩	xiao po hai	37
+小在	xiao zai	59
+妖孽	yao nie	13
+英雄在中	ying xiong zai zhong	62
+在宝	zai bao	14
+在饭	zai fan	6
+在在	zai zai	57
+在中	zai zhong	61
+在中哥	zai zhong ge	56
+郑夫人	zheng fu ren	23
+郑金氏	zheng jin shi	3
+睁眼郑允浩闭眼金在中	zheng yan zheng yun hao bi yan jin zai zhong	4

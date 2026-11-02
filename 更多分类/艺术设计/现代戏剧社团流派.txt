@@ -1,0 +1,78 @@
+# 词库名称: 现代戏剧社团·流派
+# 词库分类: 艺术
+# 词库描述: 现代戏剧社团·流派
+# 词条样例: 北平大学艺术学院戏剧系、复旦剧社、战斗剧社、摩登社、光明剧社
+# 解析词数: 71
+# 解析异常: 0
+
+八一剧团	ba yi ju tuan	44
+苞莉芭剧社	bao li ba ju she	47
+北京人艺戏剧专门学校	bei jing ren yi xi ju zhuan men xue xiao	66
+北平大学艺术学院戏剧系	bei ping da xue yi shu xue yuan xi ju xi	65
+昌底剧社	chang di ju she	40
+春秋剧社	chun qiu ju she	45
+大道剧社	da dao ju she	52
+大夏剧社	da xia ju she	60
+奉天放送广播话剧团	feng tian fang song guang bo hua ju tuan	25
+复旦剧社	fu dan ju she	64
+阜平高街村剧团	fu ping gao jie cun ju tuan	2
+工农红军学校戏剧管理委员会	gong nong hong jun xue xiao xi ju guan li wei yuan hui	51
+工农剧社	gong nong ju she	43
+广东戏剧研究所	guang dong xi ju yan jiu suo	58
+光光剧社	guang guang ju she	41
+光明剧社	guang ming ju she	53
+国际剧团	guo ji ju tuan	7
+国立戏剧专科学校	guo li xi ju zhuan ke xue xiao	29
+孩子剧团	hai zi ju tuan	19
+红旗战号火星剧团	hong qi zhan hao huo xing ju tuan	33
+湖南劳工会女工新剧组	hu nan lao gong hui nv gong xin ju zu	67
+火线剧社	huo xian ju she	13
+开新剧团	kai xin ju tuan	70
+抗敌剧社	kang di ju she	15
+抗敌演剧队	kang di yan ju dui	10
+抗战剧团	kang zhan ju tuan	18
+苦干剧社	ku gan ju she	4
+蓝衣剧团	lan yi ju tuan	50
+骆驼剧社	luo tuo ju she	36
+蚂蚁剧团	ma yi ju tuan	49
+美专剧团	mei zhuan ju tuan	42
+民众戏剧社	min zhong xi ju she	69
+摩登社	mo deng she	57
+磨风剧社	mo feng ju she	35
+南国社	nan guo she	61
+怒吼剧社	nu hou ju she	16
+人民抗日剧社总社	ren min kang ri ju she zong she	27
+三三剧社	san san ju she	39
+上海救亡演剧队	shang hai jiu wang yan ju dui	20
+上海剧艺社	shang hai ju yi she	11
+上海剧院	shang hai ju yuan	32
+上海剧作者协会	shang hai ju zuo zhe xie hui	28
+上海市立戏剧专科学校	shang hai shi li xi ju zhuan ke xue xiao	1
+上海戏剧界救亡协会	shang hai xi ju jie jiu wang xie hui	22
+上海戏剧协社	shang hai xi ju xie she	68
+上海戏剧运动联合会	shang hai xi ju yun dong lian he hui	55
+上海业余剧人协会	shang hai ye yu ju ren xie hui	30
+上海业余戏剧交谊社	shang hai ye yu xi ju jiao yi she	8
+四川省立戏剧学校	si chuan sheng li xi ju xue xiao	9
+四十年代剧社	si shi nian dai ju she	26
+铁马剧社	tie ma ju she	17
+无名剧人协会	wu ming ju ren xie hui	37
+五月花剧社	wu yue hua ju she	46
+西北战地服务团	xi bei zhan di fu wu tuan	21
+戏剧社团流派	xi ju she tuan liu pai	71
+协和剧团	xie he ju tuan	12
+新安旅行团	xin an lv xing tuan	31
+新南剧社	xin nan ju she	24
+辛酉剧社	xin you ju she	62
+血花剧社	xue hua ju she	63
+艺术剧社	yi shu ju she	56
+战斗剧社	zhan dou ju she	59
+战士剧社	zhan shi ju she	54
+中大抗日剧社	zhong da kang ri ju she	48
+中国剧作者协会	zhong guo ju zuo zhe xie hui	23
+中国旅行剧团	zhong guo lv xing ju tuan	34
+中国万岁剧团	zhong guo wan sui ju tuan	6
+中国艺术剧社	zhong guo yi shu ju she	3
+中华剧艺社	zhong hua ju yi she	5
+中华全国戏剧界抗敌协会	zhong hua quan guo xi ju jie kang di xie hui	14
+中央青年剧社	zhong yang qing nian ju she	38

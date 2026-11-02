@@ -1,0 +1,158 @@
+# 词库名称: 张信哲歌曲
+# 词库分类: 音乐
+# 词库描述: 由于本人喜欢张信哲歌曲，所以制作该词库，希望fans补充
+# 词条样例: 雨霖铃、不如归去、难以抗拒你容颜、太想爱你、过火
+# 解析词数: 151
+# 解析异常: 0
+
+阿福	a fu	40
+爱不留	ai bu liu	58
+爱不留背叛	ai bu liu bei pan	86
+爱的证据	ai de zheng ju	22
+爱就一个字	ai jiu yi ge zi	57
+爱情余味	ai qing yu wei	56
+爱如潮水	ai ru chao shui	141
+爱已成风	ai yi cheng feng	45
+爱与折磨	ai yu zhe mo	77
+爱转动	ai zhuan dong	96
+爱罪	ai zui	106
+白月光	bai yue guang	120
+背叛	bei pan	103
+边爱边走	bian ai bian zou	76
+别怕我伤心	bie pa wo shang xin	135
+不变是你永远是我	bu bian shi ni yong yuan shi wo	74
+不曾对你说抱歉	bu ceng dui ni shuo bao qian	71
+不会让你后悔	bu hui rang ni hou hui	15
+不回首	bu hui shou	82
+不如归去	bu ru gui qu	147
+不要对他说	bu yao dui ta shuo	119
+不要回头	bu yao hui tou	55
+不由自主	bu you zi zhu	113
+不做你的爱人	bu zuo ni de ai ren	32
+曾经	ceng jing	114
+曾经爱过	ceng jing ai guo	60
+惩罚	cheng fa	31
+从开始到现在	cong kai shi dao xian zai	128
+错过你错过爱	cuo guo ni cuo guo ai	44
+打造一个希望的城市	da zao yi ge xi wang de cheng shi	72
+单车与跑车	dan che yu pao che	4
+到处留情	dao chu liu qing	127
+等风的旗	deng feng de qi	7
+多想	duo xiang	43
+多心	duo xin	84
+放手	fang shou	91
+风言风语	feng yan feng yu	14
+改变	gai bian	108
+给我一些音乐	gei wo yi xie yin yue	98
+过火	guo huo	134
+很好	hen hao	21
+后悔的藉口	hou hui de jie kou	116
+坏天气	huai tian qi	30
+回来	hui lai	54
+寂寞的冬	ji mo de dong	63
+假行僧	jia xing seng	142
+今夜唱甚么	jin ye chang shen me	90
+今夜唱什么歌	jin ye chang shen me ge	124
+就等着你	jiu deng zhe ni	13
+究竟	jiu jing	53
+九月雨	jiu yue yu	81
+绝不再失去你	jue bu zai shi qu ni	20
+绝情	jue qing	29
+宽容	kuan rong	118
+连根拔去	lian gen ba qu	64
+联想	lian xiang	41
+两个人的森林	liang ge ren de sen lin	28
+两个小孩子	liang ge xiao hai zi	19
+撩拨	liao bo	39
+临别一眼	lin bie yi yan	100
+乱世佳人	luan shi jia ren	145
+麦兜仲有最靓猪腩肉	mai dou zhong you zui liang zhu nan rou	133
+美丽地平线	mei li de ping xian	38
+某某某	mou mou mou	42
+牧羊人	mu yang ren	3
+难道	nan dao	48
+男人说法	nan ren shuo fa	18
+难以抗拒你容颜	nan yi kang ju ni rong yan	138
+你懂吗	ni dong ma	79
+你就这样离开我	ni jiu zhe yang li kai wo	68
+你是唯一	ni shi wei yi	52
+你应该飞的	ni ying gai fei de	110
+你知道应该如何爱着我	ni zhi dao ying gai ru he ai zhe wo	101
+你知道应该如何爱著我	ni zhi dao ying gai ru he ai zhu wo	75
+你最美的会微笑的脸	ni zui mei di hui wei xiao de lian	61
+宁静雪	ning jing xue	151
+怕冷	pa leng	27
+且行且珍惜	qie xing qie zhen xi	105
+情非得已	qing fei de yi	132
+清风世界	qing feng shi jie	143
+晴天	qing tian	109
+求爱	qiu ai	26
+让我的热情改变你	rang wo de re qing gai bian ni	70
+让我忘记你的脸	rang wo wang ji ni de lian	140
+惹尘	re chen	92
+日出之前请将悲伤终结	ri chu zhi qian qing jiang bei shang zhong jie	94
+如果你愿意	ru guo ni yuan yi	51
+上海姑娘	shang hai gu niang	111
+舍不得对不起	she bu de dui bu qi	8
+舍不得你要离开	she bu de ni yao li kai	69
+世界这分钟	shi jie zhe fen zhong	25
+是我非我	shi wo fei wo	146
+受罪	shou zui	93
+说谎	shuo huang	121
+他不爱我	ta bu ai wo	130
+太想爱你	tai xiang ai ni	137
+疼你的心	teng ni de xin	47
+忘了我	wang le wo	115
+忘情忘爱	wang qing wang ai	59
+王子公主	wang zi gong zhu	37
+微风掠过	wei feng lue guo	150
+我的骄傲	wo de jiao ao	97
+我好想	wo hao xiang	9
+我们爱这个错	wo men ai zhe ge cuo	139
+我能相信	wo neng xiang xin	36
+我是真的	wo shi zhen de	104
+我是真的爱你	wo shi zhen de ai ni	136
+我相信	wo xiang xin	17
+我在这里守候	wo zai zhe li shou hou	12
+我真的愿意	wo zhen de yuan yi	99
+我最爱的女人	wo zui ai de nv ren	83
+雾中机场	wu zhong ji chang	6
+习惯寂	xi guan ji	95
+下雪边界	xia xue bian jie	50
+下一个永远	xia yi ge yong yuan	88
+想我的理由	xiang wo de li you	78
+相信相依	xiang xin xiang yi	102
+小木马	xiao mu ma	1
+心爱宝贝	xin ai bao bei	66
+新兵日记	xin bing ri ji	67
+心情卡片	xin qing ka pian	49
+信仰	xin yang	117
+心与心的交点	xin yu xin de jiao dian	73
+要你亲口对我说	yao ni qin kou dui wo shuo	85
+依不舍	yi bu she	46
+一定可以	yi ding ke yi	35
+一个美丽的传说	yi ge mei li de chuan shuo	144
+已经结束了吗	yi jing jie shu le ma	107
+疑问句	yi wen ju	34
+依依不舍	yi yi bu she	11
+因为我爱你	yin wei wo ai ni	10
+用情	yong qing	122
+永远在我身边	yong yuan zai wo shen bian	65
+有个人想我就好	you ge ren xiang wo jiu hao	5
+有一点动心	you yi dian dong xin	123
+忧郁症	you yu zheng	24
+雨后	yu hou	16
+遇见	yu jian	129
+雨霖铃	yu lin ling	148
+远方	yuan fang	112
+月半圆	yue ban yuan	80
+找锁匙	zhao suo chi	23
+真爱一生	zhen ai yi sheng	125
+珍惜	zhen xi	33
+知道	zhi dao	62
+直觉	zhi jue	89
+转机	zhuan ji	149
+最爱是谁	zui ai shi shui	131
+最好的时光	zui hao de shi guang	2
+最伤心是谁	zui shang xin shi shui	87
+做你的男人	zuo ni de nan ren	126

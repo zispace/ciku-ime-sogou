@@ -1,0 +1,63 @@
+# 词库名称: 古典音乐作曲家
+# 词库分类: 艺术
+# 词库描述: 本词库记录从巴洛克时期一直到二十世纪的西方古典音乐作曲家，并不断更新
+# 词条样例: 科雷利、维瓦尔第、塔蒂尼、维塔利、库普兰
+# 解析词数: 56
+# 解析异常: 0
+
+巴赫	ba he	56
+巴托克	ba tuo ke	6
+柏辽兹	bai liao zi	27
+鲍罗丁	bao luo ding	12
+贝多芬	bei duo fen	42
+比才	bi cai	20
+勃拉姆斯	bo la mu si	38
+布鲁克纳	bu lu ke na	25
+柴可夫斯基	chai ke fu si ji	35
+德沃夏克	de wo xia ke	33
+福莱	fu lai	18
+弗朗克	fu lang ke	21
+格里格	ge li ge	22
+格鲁克	ge lu ke	40
+海顿	hai dun	41
+亨德尔	heng de er	52
+亨德密特	heng de mi te	4
+亨德米特	heng de mi te	2
+科雷利	ke lei li	55
+库普兰	ku pu lan	47
+拉摩	la mo	45
+拉威尔	la wei er	7
+理查斯特劳斯	li cha si te lao si	28
+里姆斯基科萨科夫	li mu si ji ke sa ke fu	17
+李斯特	li si te	32
+洛卡泰利	luo ka tai li	50
+罗西尼	luo xi ni	23
+马勒	ma le	29
+门德尔松	men de er song	34
+蒙特威尔第	meng te wei er di	46
+莫扎特	mo zha te	43
+穆索尔斯基	mu suo er si ji	19
+帕莱斯特里纳	pa lai si te li na	48
+普罗科菲耶夫	pu luo ke fei ye fu	10
+普契尼	pu qi ni	26
+商蓬涅耳	shang peng nie er	51
+圣桑	sheng sang	24
+舒伯特	shu bo te	37
+舒曼	shu man	36
+斯美塔那	si mei ta na	15
+斯特拉文斯基	si te la wen si ji	11
+塔蒂尼	ta di ni	53
+泰勒曼	tai le man	44
+唐尼采第	tang ni cai di	16
+瓦格纳	wa ge na	39
+韦伯	wei bo	13
+威尔第	wei er di	30
+维塔利	wei ta li	49
+维瓦尔第	wei wa er di	54
+沃恩威廉斯	wo en wei lian si	5
+西贝柳斯	xi bei liu si	8
+肖邦	xiao bang	31
+肖斯塔科维奇	xiao si ta ke wei qi	9
+雅钠切克	ya na qie ke	1
+亚那切克	ya na qie ke	3
+约翰施特劳斯	yue han shi te lao si	14

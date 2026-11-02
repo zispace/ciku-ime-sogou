@@ -1,0 +1,76 @@
+# 词库名称: 国画技法名词库
+# 词库分类: 艺术
+# 词库描述: 收录有关国画技法的术语，欢迎补充
+# 词条样例: 笔墨、曹衣出水描、衬托、点叶法、斧劈皴
+# 解析词数: 69
+# 解析异常: 0
+
+白描	bai miao	69
+柏树法	bai shu fa	68
+笔断意连	bi duan yi lian	67
+笔墨	bi mo	66
+笔意	bi yi	65
+曹衣出水描	cao yi chu shui miao	64
+层染法	ceng ran fa	63
+衬托	chen tuo	62
+皴法	cun fa	1
+点垛	dian duo	61
+点苔	dian tai	60
+点叶法	dian ye fa	59
+钉头鼠尾描	ding tou shu wei miao	58
+斧劈皴	fu pi cun	57
+橄榄描	gan lan miao	3
+高古游丝描	gao gu you si miao	56
+工笔	gong bi	55
+勾勒	gou le	54
+勾填	gou tian	53
+骨法用笔	gu fa yong bi	52
+烘晕	hong yun	51
+混描	hun miao	50
+积水法	ji shui fa	49
+夹叶法	jia ye fa	48
+减笔描	jian bi miao	46
+兼工带写	jian gong dai xie	47
+界画	jie hua	44
+接染法	jie ran fa	45
+金碧山水	jin bi shan shui	43
+橛头描	jue tou miao	2
+枯柴描	ku chai miao	42
+柳叶描	liu ye miao	41
+鹿角树法	lu jiao shu fa	40
+乱麻皴	luan ma cun	39
+蚂蝗描	ma huang miao	38
+没骨	mei gu	37
+披麻皴	pi ma cun	36
+铺殿折枝	pu dian zhe zhi	35
+浅绛山水	qian jiang shan shui	34
+琴弦描	qin xian miao	33
+青绿山水	qing lv shan shui	32
+青绿山水法	qing lv shan shui fa	31
+三矾九染	san fan jiu ran	30
+十八描	shi ba miao	29
+水口法	shui kou fa	28
+松树法	song shu fa	27
+套染法	tao ran fa	26
+题跋	ti ba	25
+题款	ti kuan	24
+题月	ti yue	23
+铁线描	tie xian miao	22
+吴带曹衣	wu dai cao yi	21
+先铺后染	xian pu hou ran	20
+先染后铺	xian ran hou pu	19
+写意	xie yi	18
+蟹爪树法	xie zhao shu fa	17
+行云流水描	xing yun liu shui miao	16
+徐黄异体	xu huang yi ti	15
+雨点皴	yu dian cun	14
+远山法	yuan shan fa	13
+云头皴	yun tou cun	12
+枣核描	zao he miao	11
+战笔水纹描	zhan bi shui wen miao	10
+折带皴	zhe dai cun	9
+折技	zhe ji	8
+折芦描	zhe lu miao	7
+芝麻皴	zhi ma cun	6
+重彩人物法	zhong cai ren wu fa	5
+竹叶描	zhu ye miao	4

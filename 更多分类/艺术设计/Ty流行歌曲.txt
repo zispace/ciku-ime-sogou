@@ -1,0 +1,208 @@
+# 词库名称: Ty流行歌曲
+# 词库分类: 音乐
+# 词库描述: Ty流行歌曲,不断完善中.....
+# 词条样例: 青花瓷、蒲公英的约定、无双、退后、白色风车
+# 解析词数: 201
+# 解析异常: 0
+
+爱爱	ai ai	90
+爱到底	ai dao di	100
+爱到最后一秒也不委屈	ai dao zui hou yi miao ye bu wei qu	91
+爱的弧度	ai de hu du	89
+爱情悬崖	ai qing xuan ya	149
+爱在西元前	ai zai xi yuan qian	124
+暗号	an hao	136
+安静	an jing	118
+爸我回来了	ba wo hui lai le	125
+白色风车	bai se feng che	184
+半岛铁盒	ban dao tie he	135
+半兽人	ban shou ren	134
+保护你	bao hu ni	101
+背叛	bei pan	103
+本草纲目	ben cao gang mu	188
+别太温柔	bie tai wen rou	24
+波间带	bo jian dai	65
+不独立宣言	bu du li xuan yan	35
+不浪漫的家伙	bu lang man de jia huo	108
+不流泪的机场	bu liu lei de ji chang	69
+不能说的秘密	bu neng shuo de mi mi	192
+不死之身	bu si zhi shen	64
+不屑纪念	bu xie ji nian	16
+彩虹	cai hong	200
+残废	can fei	5
+曹操	cao cao	61
+曹格	cao ge	86
+吵架实录	chao jia shi lu	11
+沉默玩具	chen mo wan ju	112
+翅膀	chi bang	83
+重开机	chong kai ji	22
+吹吹风	chui chui feng	94
+大男人小女孩	da nan ren xiao nv hai	71
+大女人	da nv ren	15
+大舌头	da she tou	20
+单数	dan shu	92
+单挑	dan tiao	72
+倒带	dao dai	116
+第二天堂	di er tian tang	40
+东风破	dong feng po	153
+冻结	dong jie	81
+豆浆油条	dou jiang you tiao	48
+斗牛	dou niu	146
+斗阵俱乐部	dou zhen ju le bu	27
+独白	du bai	75
+断了的弦	duan le de xian	158
+对不起	dui bu qi	117
+发如雪	fa ru xue	178
+发现爱	fa xian ai	70
+泛泛之辈	fan fan zhi bei	18
+反方向的钟	fan fang xiang de zhong	145
+分裂	fen lie	133
+搁浅	ge qian	164
+姑娘	gu niang	114
+刮目相看	gua mu xiang kan	109
+冠军	guan jun	12
+轨迹	gui ji	159
+害怕	hai pa	47
+黑色毛衣	hei se mao yi	177
+黑色幽默	hei se you mo	144
+红模仿	hong mo fang	186
+回不来	hui bu lai	34
+回到过去	hui dao guo qu	132
+会读书	hui du shu	84
+会有那么一天	hui you na me yi tian	76
+火车叨位去	huo che dao wei qu	131
+霍元甲	huo yuan jia	181
+家的名字	jia de ming zi	2
+简单爱	jian dan ai	126
+简简单单	jian jian dan dan	55
+将军	jiang jun	165
+将军令	jiang jun ling	8
+江南	jiang nan	51
+借口	jie kou	167
+解药	jie yao	6
+进化论	jin hua lun	63
+镜子	jing zi	14
+就是我	jiu shi wo	85
+菊花台	ju hua tai	182
+距离	ju li	42
+开不了口	kai bu le kou	121
+开场白	kai chang bai	25
+可爱女人	ke ai nv ren	143
+困兽之斗	kun shou zhi dou	162
+来不及了	lai bu ji le	52
+蓝色风暴	lan se feng bao	179
+浪漫手机	lang man shou ji	175
+老子说	lao zi shuo	1
+两只恋人	liang zhi lian ren	104
+林俊杰	lin jun jie	39
+龙卷风	long juan feng	140
+龙拳	long quan	130
+乱舞春秋	luan wu chun qiu	163
+麦芽糖	mai ya tang	173
+妹妹要快乐	mei mei yao kuai le	95
+美人鱼	mei ren yu	43
+迷迭香	mi die xiang	183
+米兰的小铁匠	mi lan de xiao tie jiang	129
+明天	ming tian	56
+明天过后	ming tian guo hou	9
+默剧	mo ju	4
+木乃伊	mu nai yi	59
+奈斯男孩	nai si nan hai	93
+男佣	nan yong	10
+你的歌	ni de ge	88
+逆鳞	ni lin	174
+你是我的宝贝	ni shi wo de bao bei	102
+你听得到	ni ting de dao	152
+你我之间	ni wo zhi jian	105
+你要的不是我	ni yao de bu shi wo	62
+娘子	niang zi	138
+牛仔很忙	niu zai hen mang	201
+懦夫	nuo fu	156
+女儿家	nv er jia	79
+漂移	piao yi	171
+蒲公英的约定	pu gong ying de yue ding	197
+起床歌	qi chuang ge	97
+起床了	qi chuang liao	49
+七里香	qi li xiang	168
+千里之外	qian li zhi wai	189
+请安静	qing an jing	26
+情歌	qing ge	38
+青花瓷	qing hua ci	199
+情人节快乐	qing ren jie kuai le	107
+晴天	qing tian	155
+让我心动的人	rang wo xin dong de ren	77
+忍者	ren zhe	120
+三年二班	san nian er ban	154
+森林浴	sen lin yu	45
+莎士比亚的天份	sha shi bi ya de tian fen	58
+杀手	sha shou	74
+珊瑚海	shan hu hai	172
+上海一九四三	shang hai yi jiu si san	119
+什么态度	shen me tai du	36
+圣诞分手节	sheng dan fen shou jie	23
+世界末日	shi jie mo ri	115
+世界唯一的你	shi jie wei yi de ni	113
+数到五答应我	shu dao wu da ying wo	111
+熟能生巧	shu neng sheng qiao	66
+双刀	shuang dao	147
+双截棍	shuang jie gun	122
+四面楚歌	si mian chu ge	176
+她的睫毛	ta de jie mao	150
+梯田	ti tian	148
+天使嫉妒的生活	tian shi ji du de sheng huo	98
+天使心	tian shi xin	46
+甜甜的	tian tian de	194
+听不懂没关系	ting bu dong mei guan xi	53
+听妈妈的话	ting ma ma de hua	190
+同一种调调	tong yi zhong diao diao	151
+突然累了	tu ran lei le	57
+退后	tui hou	187
+外婆	wai po	166
+完美主义	wan mei zhu yi	142
+威廉古堡	wei lian gu bao	123
+未完成	wei wan cheng	41
+我不配	wo bu pei	195
+我的地盘	wo de di pan	169
+我的甜蜜蜜	wo de tian mi mi	99
+我有罪	wo you zui	19
+无辜	wu gu	96
+无尽的思念	wu jin de si nian	54
+吴克群	wu ke qun	29
+无双	wu shuang	196
+西界	xi jie	73
+戏剧天才	xi ju tian cai	3
+细数	xi shu	31
+先生你哪位	xian sheng ni na wei	21
+相信无限	xiang xin wu xian	44
+笑我笨	xiao wo ben	110
+心雨	xin yu	185
+幸福黑眼圈	xing fu hei yan quan	32
+星空下的吻	xing kong xia de wen	78
+星晴	xing qing	137
+星球	xing qiu	82
+学不会	xue bu hui	28
+压力	ya li	80
+阳光宅男	yang guang zhai nan	198
+夜的第七章	ye de di qi zhang	191
+夜曲	ye qu	180
+爷爷泡的茶	ye ye pao de cha	128
+以父之名	yi fu zhi ming	157
+一个人两个人	yi ge ren liang ge ren	30
+一路向北	yi lu xiang bei	170
+一千年以后	yi qian nian yi hou	60
+伊斯坦堡	yi si tan bao	139
+一直没发现	yi zhi mei fa xian	37
+印地安老斑鸠	yin di an lao ban jiu	141
+音乐频道	yin yue pin dao	33
+游园会	you yuan hui	161
+整形攻略	zheng xing gong lue	13
+只对你说	zhi dui ni shuo	67
+纸片人	zhi pian ren	7
+止战之殇	zhi zhan zhi shang	160
+周杰伦	zhou jie lun	87
+周星星	zhou xing xing	17
+烛光晚餐	zhu guang wan can	106
+子弹列车	zi dan lie che	50
+自由不变	zi you bu bian	68
+最长的电影	zui chang de dian ying	193
+最后的战役	zui hou de zhan yi	127

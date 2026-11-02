@@ -1,0 +1,79 @@
+# 词库名称: 剪纸、刻纸词库
+# 词库分类: 艺术
+# 词库描述: 剪纸、刻纸名词术语
+# 词条样例: 北朝对猴团花剪纸、背带花、灯笼花、点色剪纸、分色剪纸
+# 解析词数: 72
+# 解析异常: 0
+
+北朝对猴团花剪纸	bei chao dui hou tuan hua jian zhi	72
+北朝对马团花剪纸	bei chao dui ma tuan hua jian zhi	71
+背带花	bei dai hua	70
+彩色剪纸	cai se jian zhi	69
+彩燕	cai yan	68
+潮州剪纸	chao zhou jian zhi	67
+衬色剪纸	chen se jian zhi	66
+窗花	chuang hua	65
+傣族剪纸	dai zu jian zhi	64
+单色剪纸	dan se jian zhi	63
+灯花	deng hua	62
+灯笼花	deng long hua	61
+点色剪纸	dian se jian zhi	60
+顶棚花	ding peng hua	59
+斗色剪纸	dou se jian zhi	58
+斗香花	dou xiang hua	57
+分色剪纸	fen se jian zhi	56
+佛山剪纸	fo shan jian zhi	55
+浮山剪纸	fu shan jian zhi	54
+阜阳剪纸	fu yang jian zhi	53
+高密剪纸	gao mi jian zhi	52
+供花	gong hua	51
+勾绘剪纸	gou hui jian zhi	50
+挂笺	gua jian	49
+挂钱	gua qian	48
+贵州侗族剪纸	gui zhou dong zu jian zhi	47
+贵州剪刺纸	gui zhou jian ci zhi	46
+海伦剪纸	hai lun jian zhi	45
+黑白剪纸	hei bai jian zhi	44
+湖北雕花	hu bei diao hua	43
+绘色剪纸	hui se jian zhi	42
+吉林剪纸	ji lin jian zhi	41
+剪刻纸工艺	jian ke zhi gong yi	40
+剪影	jian ying	39
+剪影印	jian ying yin	38
+剪纸	jian zhi	37
+剪纸影片	jian zhi ying pian	36
+金华剪纸	jin hua jian zhi	35
+金色彩纸剪刻	jin se cai zhi jian ke	34
+金坛刻纸	jin tan ke zhi	33
+刻纸	ke zhi	32
+拉毛剪纸	la mao jian zhi	31
+蜡盘	la pan	30
+礼花	li hua	29
+门彩	men cai	28
+门笺	men jian	27
+木印剪纸	mu yin jian zhi	26
+南京剪纸	nan jing jian zhi	25
+拼色剪纸	pin se jian zhi	24
+墙花	qiang hua	23
+泉州刻纸	quan zhou ke zhi	22
+染色剪纸	ran se jian zhi	21
+陕西剪纸	shan xi jian zhi	20
+唐代人胜剪纸	tang dai ren sheng jian zhi	19
+套色剪纸	tao se jian zhi	18
+填色剪纸	tian se jian zhi	17
+铜写料	tong xie liao	16
+喜花	xi hua	14
+鞋花	xie hua	13
+熏烟剪纸	xun yan jian zhi	12
+延安剪纸	yan an jian zhi	10
+烟台剪纸	yan tai jian zhi	11
+阳刻剪纸	yang ke jian zhi	8
+扬州剪纸	yang zhou jian zhi	9
+衣袖花	yi xiu hua	7
+阴刻剪纸	yin ke jian zhi	6
+蔚县剪纸	yu xian jian zhi	15
+斋牒	zhai die	5
+折叠剪纸	zhe die jian zhi	4
+枕顶花	zhen ding hua	3
+枕花	zhen hua	2
+枕头花	zhen tou hua	1

@@ -1,0 +1,77 @@
+# 词库名称: 周杰伦大全
+# 词库分类: 音乐
+# 词库描述: 关于周杰伦的各种词汇、歌名、专辑名等
+# 词条样例: 黑色幽默、忍者、开不了口、安静、爸我回来了
+# 解析词数: 70
+# 解析异常: 0
+
+爱情悬崖	ai qing xuan ya	24
+爱在西元前	ai zai xi yuan qian	53
+暗号	an hao	43
+安静	an jing	55
+八度空间	ba du kong jian	4
+爸我回来了	ba wo hui lai le	52
+白色风车	bai se feng che	11
+半岛铁盒	ban dao tie he	41
+半兽人	ban shou ren	44
+本草纲目	ben cao gang mu	18
+东风破	dong feng po	20
+斗牛	dou niu	66
+对不起	dui bu qi	54
+反方向的钟	fan fang xiang de zhong	61
+范特西	fan te xi	3
+搁浅	ge qian	39
+黑色幽默	hei se you mo	65
+红模仿	hong mo fang	19
+黄金甲	huang jin jia	9
+回到过去	hui dao guo qu	50
+火车叨位去	huo che dao wei qu	42
+霍元甲	huo yuan jia	8
+简单爱	jian dan ai	51
+将军	jiang jun	37
+借口	jie kou	40
+菊花台	ju hua tai	14
+开不了口	kai bu le kou	56
+可爱女人	ke ai nv ren	70
+困兽之斗	kun shou zhi dou	35
+离开	li kai	47
+龙卷风	long juan feng	62
+龙拳	long quan	45
+乱舞春秋	luan wu chun qiu	32
+迷迭香	mi die xiang	15
+米兰的小铁匠	mi lan de xiao tie jiang	48
+你听得到	ni ting de dao	27
+娘子	niang zi	67
+懦夫	nuo fu	28
+七里香	qi li xiang	31
+千里之外	qian li zhi wai	16
+晴天	qing tian	23
+忍者	ren zhe	60
+三年二班	san nian er ban	22
+上海一九四三	shang hai yi jiu si san	58
+双刀	shuang dao	21
+双截棍	shuang jie gun	59
+她的睫毛	ta de jie mao	25
+梯田	ti tian	29
+听妈妈的话	ting ma ma de hua	10
+同一种调调	tong yi zhong diao diao	26
+退后	tui hou	13
+外婆	wai po	33
+完美主义	wan mei zhu yi	69
+为杰沉沦	wei jie chen lun	5
+威廉古堡	wei lian gu bao	57
+我的地盘	wo de di pan	36
+无与伦比	wu yu lun bi	6
+心雨	xin yu	12
+星晴	xing qing	68
+夜的第七章	ye de di qi zhang	17
+叶惠美	ye hui mei	1
+爷爷泡的茶	ye ye pao de cha	46
+以父之名	yi fu zhi ming	30
+依然范特西	yi ran fan te xi	2
+伊斯坦堡	yi si tan bao	64
+印第安老斑鸠	yin di an lao ban jiu	63
+园游会	yuan you hui	38
+止战之殇	zhi zhan zhi shang	34
+周杰伦	zhou jie lun	7
+最后的战役	zui hou de zhan yi	49

@@ -1,0 +1,101 @@
+# 词库名称: S.H.E歌曲
+# 词库分类: 音乐
+# 词库描述: SHE的歌曲和专辑等等
+# 词条样例: 任家萱、他就是他、幸福留言、爱我的资格、催眠术
+# 解析词数: 94
+# 解析异常: 0
+
+爱呢	ai ne	74
+爱情的海洋	ai qing de hai yang	72
+爱我的资格	ai wo de zi ge	77
+安静了	an jing le	6
+安可	an ke	46
+安全感	an quan gan	49
+白色恋歌	bai se lian ge	68
+半卵期	ban luan qi	65
+半糖主义	ban tang zhu yi	61
+保持微笑	bao chi wei xiao	36
+北欧神话	bei ou shen hua	62
+比你贱	bi ni jian	9
+别说对不起	bie shuo dui bu qi	43
+冰箱	bing xiang	88
+波斯猫	bo si mao	54
+不想长大	bu xiang zhang da	35
+不在场	bu zai chang	37
+不作你的朋友	bu zuo ni de peng you	34
+长相思	chang xiang si	59
+陈嘉桦	chen jia hua	93
+触电	chu dian	27
+催眠术	cui mian shu	76
+大女人主义	da nv ren zhu yi	38
+店小二	dian xiao er	3
+斗牛士之歌	dou niu shi zhi ge	41
+独唱情歌	du chang qing ge	24
+对号入座	dui hao ru zuo	40
+给我多一点	gei wo duo yi dian	81
+好人有好报	hao ren you hao bao	15
+河滨公园	he bin gong yuan	60
+候鸟	hou niao	45
+花都开好了	hua du kai hao le	23
+华研国际	hua yan guo ji	91
+记得要忘记	ji de yao wang ji	79
+金钟罩铁布衫	jin zhong zhao tie bu shan	39
+恋人未满	lian ren wei man	89
+落大雨	luo da yu	58
+绿洲	lv zhou	31
+美丽新世界	mei li xin shi jie	75
+美少女明星	mei shao nv ming xing	64
+魔力	mo li	70
+你还好不好	ni hai hao bu hao	87
+你快乐我随意	ni kuai le wo sui yi	73
+你太诚实	ni tai cheng shi	56
+女孩当自强	nv hai dang zi qiang	7
+女生宿舍	nv sheng su she	90
+奇幻旅程	qi huan lv cheng	55
+青春株式会社	qing chun zhu shi hui she	83
+热带雨林	re dai yu lin	80
+任家萱	ren jia xuan	94
+神枪手	shen qiang shou	29
+十面埋伏	shi mian mai fu	53
+说你爱我	shuo ni ai wo	17
+酸甜	suan tian	1
+他还是不懂	ta hai shi bu dong	52
+他就是他	ta jiu shi ta	85
+替我爱你	ti wo ai ni	86
+田馥甄	tian fu zhen	92
+天灰	tian hui	33
+天亮了	tian liang le	10
+天使在唱歌	tian shi zai chang ge	67
+听袁惟仁弹吉他	ting yuan wei ren dan ji ta	16
+痛快	tong kuai	44
+忘记把你忘记	wang ji ba ni wang ji	84
+围巾	wei jin	78
+我爱烦恼	wo ai fan nao	13
+我爱你	wo ai ni	42
+我和幸福有约定	wo he xing fu you yue ding	66
+我们怎么了	wo men zen me le	26
+我是火星人	wo shi huo xing ren	5
+无可取代	wu ke qu dai	71
+五天四夜	wu tian si ye	50
+五月天	wu yue tian	20
+喜碧夫人时间	xi bi fu ren shi jian	8
+夏天的微笑	xia tian de wei xiao	57
+谢谢你的温柔	xie xie ni de wen rou	19
+谢谢你让我爱过你	xie xie ni rang wo ai guo ni	30
+幸福留言	xing fu liu yan	82
+星光	xing guang	21
+星球	xing qiu	4
+星星之火	xing xing zhi huo	28
+沿海公路的出口	yan hai gong lu de chu kou	11
+一起	yi qi	69
+一起开始的旅程	yi qi kai shi de lv cheng	47
+一眼万年	yi yan wan nian	22
+宇宙小姐	yu zhou xiao jie	12
+远方	yuan fang	63
+月光手札	yue guang shou zha	2
+月桂女神	yue gui nv shen	32
+早安您好	zao an nin hao	14
+找不到	zhao bu dao	51
+中国话	zhong guo hua	18
+茱罗记	zhu luo ji	48
+紫藤花	zi teng hua	25

@@ -1,0 +1,173 @@
+# 词库名称: 刘德华影视、歌曲
+# 词库分类: 音乐
+# 词库描述: 我不是华仔迷 做的不全 还请原谅
+# 词条样例: 皇上保重、火烧岛、猎鹰计划、奇异旅程之真心爱生命、人间爱
+# 解析词数: 166
+# 解析异常: 0
+
+阿飞正传	a fei zheng zhuan	166
+爱不完	ai bu wan	165
+爱的空间	ai de kong jian	164
+爱的连线	ai de lian xian	163
+爱情梦幻号	ai qing meng huan hao	162
+爱人同志	ai ren tong zhi	161
+爱如此神奇	ai ru ci shen qi	160
+爱无知	ai wu zhi	159
+爱意	ai yi	158
+爱在刻骨铭心时	ai zai ke gu ming xin shi	157
+爱之鸟	ai zhi niao	156
+暗战	an zhan	155
+傲气雄鹰	ao qi xiong ying	154
+宝芝林	bao zhi lin	153
+奔向太阳	ben xiang tai yang	152
+笨小孩	ben xiao hai	151
+飙城	biao cheng	150
+不可不信缘	bu ke bu xin yuan	149
+彩云曲	cai yun qu	148
+曾推出大碟	ceng tui chu da die	24
+超级学校霸王	chao ji xue xiao ba wang	147
+冲击天子门生	chong ji tian zi men sheng	146
+川岛芳子	chuan dao fang zi	145
+答案就是你	da an jiu shi ni	144
+大冒险家	da mao xian jia	143
+刀剑笑	dao jian xiao	142
+倒转地球	dao zhuan di qiu	141
+第一茧	di yi jian	140
+订做一个天堂	ding zuo yi ge tian tang	139
+赌城大亨	du cheng da heng	138
+赌城大亨之新哥传奇	du cheng da heng zhi xin ge chuan qi	137
+赌侠	du xia	136
+赌侠大战拉斯维加斯	du xia da zhan la si wei jia si	135
+法内情	fa nei qing	134
+法内情大结局	fa nei qing da jie ju	133
+法外情	fa wai qing	132
+反斗马骝	fan dou ma liu	131
+非常男人	fei chang nan ren	130
+风一样的男子	feng yi yang de nan zi	129
+富贵兵团	fu gui bing tuan	127
+父子情仇	fu zi qing chou	128
+肝胆相照	gan dan xiang zhao	126
+鼓舞	gu wu	125
+黑金	hei jin	124
+黑马王子	hei ma wang zi	123
+轰天龙虎会	hong tian long hu hui	122
+花艇小英雄	hua ting xiao ying xiong	121
+皇上保重	huang shang bao zhong	120
+回到你身边	hui dao ni shen bian	119
+毁灭号地车	hui mie hao di che	118
+混音特攻队	hun yin te gong dui	117
+火烧岛	huo shao dao	116
+极道追踪	ji dao zhui zong	115
+家在香港	jia zai xiang gang	114
+江湖情	jiang hu qing	113
+接触	jie chu	112
+金碟至尊精选	jin die zhi zun jing xuan	111
+惊天十二小时	jing tian shi er xiao shi	110
+精装追女仔	jing zhuang zhui nv zai	109
+九一神雕侠侣	jiu yi shen diao xia lv	107
+绝代双骄	jue dai shuang jiao	106
+来生缘	lai sheng yuan	105
+浪漫情歌篇	lang man qing ge pian	104
+老洞	lao dong	103
+雷老虎	lei lao hu	102
+烈火战车	lie huo zhan che	101
+猎鹰	lie ying	100
+猎鹰计划	lie ying ji hua	99
+龙腾四海	long teng si hai	98
+龙在边缘	long zai bian yuan	97
+龙在江湖	long zai jiang hu	96
+龙之家族	long zhi jia zu	95
+鹿鼎记	lu ding ji	94
+庙街十二少	miao jie shi er shao	93
+摩登如来神掌	mo deng ru lai shen zhang	92
+魔翡翠	mo fei cui	91
+魔域桃源	mo yu tao yuan	90
+母亲的爱	mu qin de ai	89
+你是我的梦	ni shi wo de meng	88
+你是我的女人	ni shi wo de nv ren	87
+你说他是你想嫁的人	ni shuo ta shi ni xiang jia de ren	86
+宁愿我伤心	ning yuan wo shang xin	85
+浓情爱不完	nong qing ai bu wan	84
+暖	nuan	83
+暖暖柔情	nuan nuan rou qing	82
+奇异旅程之真心爱生命	qi yi lv cheng zhi zhen xin ai sheng ming	81
+情感的禁区	qing gan de jin qu	80
+情人专辑	qing ren zhuan ji	79
+情未鸟	qing wei niao	78
+群龙夺宝	qun long duo bao	77
+人海孤鸿	ren hai gu hong	76
+人间爱	ren jian ai	75
+如果你是我的传说	ru guo ni shi wo de chuan shuo	74
+杀手的童话	sha shou de tong hua	73
+神雕侠侣	shen diao xia lv	72
+神雕侠侣之痴心情长剑	shen diao xia lv zhi chi xin qing chang jian	71
+神探父子兵	shen tan fu zi bing	70
+神行太保	shen xing tai bao	69
+省港旗兵	sheng gang qi bing	68
+圣剑天骄	sheng jian tian jiao	67
+十全十美	shi quan shi mei	66
+苏乞儿	su qi er	65
+天长地久	tian chang di jiu	64
+天地雄心	tian di xiong xin	63
+天狼劫	tian lang jie	62
+天若有情	tian ruo you qing	61
+天意	tian yi	60
+天与地	tian yu di	59
+停不了的爱	ting bu liao de ai	58
+同根生	tong gen sheng	57
+投奔怒海	tou ben nu hai	56
+旺角卡门	wang jiao ka men	54
+忘情水	wang qing shui	55
+我爱你	wo ai ni	53
+我和我追逐的梦	wo he wo zhui zhu de meng	52
+五虎将之决裂	wu hu jiang zhi jue lie	51
+五时三十分	wu shi san shi fen	50
+五亿探长雷洛传	wu yi tan zhang lei luo chuan	49
+夏日福星	xia ri fu xing	47
+侠圣	xia sheng	48
+现代爱情恋曲	xian dai ai qing lian qu	46
+相思成	xiang si cheng	45
+小小小警察	xiao xiao xiao jing cha	44
+谢谢你的爱	xie xie ni de ai	43
+心理游戏	xin li you xi	42
+新上海滩	xin shang hai tan	41
+杨家将	yang jia jiang	40
+义胆雄心	yi dan xiong xin	37
+一个人的感觉	yi ge ren de gan jue	39
+一起走过的日	yi qi zou guo de ri	38
+异域	yi yu	36
+因为爱	yin wei ai	35
+英雄好汉	ying xiong hao han	34
+永远爱你	yong yuan ai ni	33
+永远记得你	yong yuan ji de ni	32
+与共龙舞	yu gong long wu	31
+狱中龙	yu zhong long	30
+再次偷欢	zai ci tou huan	29
+在乎您	zai hu nin	25
+再会了	zai hui le	28
+再一次拥抱	zai yi ci yong bao	27
+再战江湖	zai zhan jiang hu	26
+战神传说	zhan shen chuan shuo	23
+真命天子	zhen ming tian zi	22
+真情难收	zhen qing nan shou	21
+真情盼望珍藏版	zhen qing pan wang zhen cang ban	20
+真生	zhen sheng	19
+真我的风采	zhen wo de feng cai	18
+真永远	zhen yong yuan	17
+真挚的朋友	zhen zhi de peng you	16
+整蛊专家	zheng gu zhuan jia	15
+只知道此刻爱你	zhi zhi dao ci ke ai ni	14
+至尊计状元才	zhi zun ji zhuang yuan cai	13
+至尊无上	zhi zun wu shang	12
+至尊无上之永霸天下	zhi zun wu shang zhi yong ba tian xia	11
+中国人	zhong guo ren	10
+中国最後一个太监	zhong guo zui hou yi ge tai jian	9
+中环英雄	zhong huan ying xiong	8
+重头戏	zhong tou xi	7
+专钓大鳄	zhuan diao da e	6
+最佳福星	zui jia fu xing	5
+最佳男朋友	zui jia nan peng you	4
+最佳损友	zui jia sun you	3
+最佳损友闯情关	zui jia sun you chuang qing guan	2
+最怕你跟别人睡	zui pa ni gen bie ren shui	1
+醉拳	zui quan	0

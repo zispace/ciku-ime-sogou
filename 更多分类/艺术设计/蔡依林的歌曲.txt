@@ -1,0 +1,80 @@
+# 词库名称: 蔡依林的歌曲
+# 词库分类: 音乐
+# 词库描述: 应该说比较全了
+# 词条样例: 怪我太年轻、和世界做邻居、你快乐吗、永恒、你还爱我吗、一眼就看见
+# 解析词数: 73
+# 解析异常: 0
+
+爱情三十六计	ai qing san shi liu ji	43
+爱上了一条街	ai shang le yi tiao jie	56
+爱无赦	ai wu she	10
+爆米花的味道	bao mi hua de wei dao	47
+布拉格广场	bu la ge guang chang	49
+猜想	cai xiang	73
+唱这首歌	chang zhe shou ge	61
+唇唇欲动	chun chun yu dong	16
+倒带	dao dai	35
+第一优先	di yi you xian	36
+独占神话	du zhan shen hua	28
+反覆记号	fan fu ji hao	30
+非卖品	fei mai pin	4
+感觉你的存在	gan jue ni de cun zai	54
+孤单的人总说无所谓	gu dan de ren zong shuo wu suo wei	63
+乖猫	guai mao	37
+怪我太年轻	guai wo tai nian qing	71
+海盗	hai dao	40
+好东西	hao dong xi	45
+好想你	hao xiang ni	26
+和世界做邻居	he shi jie zuo lin ju	70
+怀念	huai nian	23
+假面的告白	jia mian de gao bai	51
+假装	jia zhuang	17
+节拍器	jie pai qi	3
+金三角	jin san jiao	2
+今天你要嫁给我	jin tian ni yao jia gei wo	21
+就是爱	jiu shi ai	42
+开场白	kai chang bai	18
+看我变	kan wo bian	52
+空白	kong bai	72
+快有爱	kuai you ai	60
+冷暴力	leng bao li	5
+冷前言	leng qian yan	6
+离人节	li ren jie	12
+马德里不思议	ma de li bu si yi	15
+马甲上的绳索	ma jia shang de sheng suo	46
+墓仔埔也敢去	mu zi pu ye gan qu	20
+你还爱我吗	ni hai ai wo ma	59
+你快乐吗	ni kuai le ma	66
+你是谁	ni shi shui	68
+柠檬草的味道	ning meng cao de wei dao	41
+奴隶船	nu li chuan	50
+怕什么	pa shen me	8
+漂浮	piao fu	62
+骑士精神	qi shi jing shen	44
+情逢敌手	qing feng di shou	24
+日不落	ri bu luo	1
+如果那天你说爱我	ru guo na tian ni shuo ai wo	58
+上街	shang jie	67
+舍不得	she bu de	57
+什么样的爱	shen me yang de ai	65
+始作俑者	shi zuo yong zhe	39
+说爱你	shuo ai ni	53
+酸甜	suan tian	29
+桃花源	tao hua yuan	7
+天空	tian kong	33
+听说爱情回来过	ting shuo ai qing hui lai guo	22
+玩美	wan mei	19
+唯舞独尊	wei wu du zun	25
+我知道你很难过	wo zhi dao ni hen nan guo	69
+舞娘	wu niang	14
+消失的城堡	xiao shi de cheng bao	38
+心形圈	xin xing quan	13
+许愿池的希腊少女	xu yuan chi de xi la shao nv	32
+野蛮游戏	ye man you xi	34
+一个人	yi ge ren	9
+一眼就看见	yi yan jiu kan jian	55
+永恒	yong heng	64
+睁一只眼闭一只眼	zheng yi zhi yan bi yi zhi yan	31
+追杀丘比特	zhui sha qiu bi te	27
+最终话	zui zhong hua	11
+做一天的你	zuo yi tian de ni	48

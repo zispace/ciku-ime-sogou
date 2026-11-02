@@ -1,0 +1,68 @@
+# 词库名称: 二人转演出团体及机构库（一）
+# 词库分类: 艺术
+# 词库描述: 二人转专业系列词库 作者：郑文宇、郑彦清、张玉春 联系QQ：14818014 联系地址：大庆百湖地方戏艺术团
+# 词条样例: 吉林省民间艺术团、舒兰县地方戏队、永吉县地方戏曲艺团、梨树县地方戏剧团、海龙县地方戏剧团
+# 解析词数: 61
+# 解析异常: 0
+
+鞍山曲艺团地方戏队	an shan qu yi tuan di fang xi dui	35
+百湖地方戏艺术团	bai hu di fang xi yi shu tuan	2
+拜泉县民间艺术团	bai quan xian min jian yi shu tuan	55
+北镇县地方戏剧团	bei zhen xian di fang xi ju tuan	23
+长春市艺术研究所	chang chun shi yi shu yan jiu suo	19
+大庆百湖地方戏艺术团	da qing bai hu di fang xi yi shu tuan	3
+大庆地方戏艺术家协会	da qing di fang xi yi shu jia xie hui	1
+大雁戏楼	da yan xi lou	4
+法库县曲艺团	fa ku xian qu yi tuan	29
+抚顺曲艺团地方戏队	fu shun qu yi tuan di fang xi dui	34
+复县民间艺术剧团	fu xian min jian yi shu ju tuan	25
+阜新市曲艺团	fu xin shi qu yi tuan	32
+扶余县民间艺术团	fu yu xian min jian yi shu tuan	46
+哈尔滨市民间艺术团	ha er bin shi min jian yi shu tuan	60
+海龙县地方戏剧团	hai long xian di fang xi ju tuan	45
+海伦县民间艺术团	hai lun xian min jian yi shu tuan	57
+黑龙江省民间艺术剧院地方戏队	hei long jiang sheng min jian yi shu ju yuan di fang xi dui	61
+黑龙江省戏曲学校地方戏科	hei long jiang sheng xi qu xue xiao di fang xi ke	14
+黑龙江省艺术研究所	hei long jiang sheng yi shu yan jiu suo	21
+黑山县地方戏剧团	hei shan xian di fang xi ju tuan	28
+呼兰县莲花合作剧团	hu lan xian lian hua he zuo ju tuan	58
+呼兰县民间艺术团	hu lan xian min jian yi shu tuan	59
+吉林省二人转研究小组	ji lin sheng er ren zhuan yan jiu xiao zu	17
+吉林省二人转艺术家协会	ji lin sheng er ren zhuan yi shu jia xie hui	18
+吉林省吉剧团附设二人转实验队	ji lin sheng ji ju tuan fu she er ren zhuan shi yan dui	52
+吉林省民间艺术团	ji lin sheng min jian yi shu tuan	53
+吉林省戏曲学校地方戏科	ji lin sheng xi qu xue xiao di fang xi ke	13
+吉林省艺术研究所	ji lin sheng yi shu yan jiu suo	20
+锦州市曲艺团地方戏队	jin zhou shi qu yi tuan di fang xi dui	31
+开原县曲艺团	kai yuan xian qu yi tuan	26
+康平县评剧团二人转队	kang ping xian ping ju tuan er ren zhuan dui	22
+梨树县地方戏剧团	li shu xian di fang xi ju tuan	47
+辽宁省二人转研究组	liao ning sheng er ren zhuan yan jiu zu	16
+辽阳市地方戏剧团	liao yang shi di fang xi ju tuan	36
+刘老根大舞台	liu lao gen da wu tai	6
+龙江剧院	long jiang ju yuan	7
+龙江县民间艺术团	long jiang xian min jian yi shu tuan	56
+农村剧团	nong cun ju tuan	42
+沈阳春花剧场	shen yang chun hua ju chang	9
+沈阳曲艺厅	shen yang qu yi ting	8
+沈阳曲艺团地方戏队	shen yang qu yi tuan di fang xi dui	40
+沈阳市二人转研究组	shen yang shi er ren zhuan yan jiu zu	15
+沈阳市群众地方戏剧团	shen yang shi qun zhong di fang xi ju tuan	41
+沈阳市四海升平茶社	shen yang shi si hai sheng ping cha she	10
+沈阳市新新地方戏剧团	shen yang shi xin xin di fang xi ju tuan	39
+沈阳市艺新地方戏剧团	shen yang shi yi xin di fang xi ju tuan	38
+舒兰县地方戏队	shu lan xian di fang xi dui	50
+双城县民间艺术团	shuang cheng xian min jian yi shu tuan	54
+四平市民间艺术团	si ping shi min jian yi shu tuan	51
+洮安县民间艺术团	tao an xian min jian yi shu tuan	44
+铁岭市民间艺术团	tie ling shi min jian yi shu tuan	37
+铁岭县剧团	tie ling xian ju tuan	24
+魏家茶馆	wei jia cha guan	12
+西丰县曲艺队	xi feng xian qu yi dui	27
+新民县地方戏剧团	xin min xian di fang xi ju tuan	30
+辛庄茶社	xin zhuang cha she	11
+伊通县地方戏剧团	yi tong xian di fang xi ju tuan	43
+营口市曲艺团地方戏队	ying kou shi qu yi tuan di fang xi dui	33
+永吉县地方戏曲艺团	yong ji xian di fang xi qu yi tuan	48
+榆树县民间艺术团	yu shu xian min jian yi shu tuan	49
+正大剧场	zheng da ju chang	5

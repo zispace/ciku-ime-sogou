@@ -1,0 +1,57 @@
+# 词库名称: 中国艺术家（音乐理论、表演类）
+# 词库分类: 艺术
+# 词库描述: 本词条记录伟大祖国的艺术家，主要为作曲家，表演艺术家，著名音乐学者等......
+# 词条样例: 吕思清、俞丽拿、王洛宾、谭盾、卞留念
+# 解析词数: 50
+# 解析异常: 0
+
+白玉霜	bai yu shuang	8
+卞留念	bian liu nian	39
+卞祖善	bian zu shan	34
+陈钢	chen gang	19
+陈燮阳	chen xie yang	36
+程砚秋	cheng yan qiu	10
+戴玉强	dai yu qiang	42
+杜鸣心	du ming xin	21
+谷建芬	gu jian fen	17
+关峡	guan xia	37
+何柳堂	he liu tang	6
+贺绿汀	he lv ting	28
+何占豪	he zhan hao	18
+黄蒙拉	huang meng la	47
+朗朗	lang lang	46
+雷振邦	lei zhen bang	20
+李重光	li chong guang	30
+黎锦晖	li jin hui	1
+李叔同	li shu tong	14
+李心草	li xin cao	31
+李云迪	li yun di	45
+廖昌永	liao chang yong	43
+刘天华	liu tian hua	27
+吕思清	lv si qing	50
+吕文成	lv wen cheng	5
+马思聪	ma si cong	25
+茅沅	mao yuan	24
+梅兰芳	mei lan fang	9
+聂耳	nie er	26
+彭家鹏	peng jia peng	32
+三宝	san bao	38
+沈心工	shen xin gong	15
+盛中国	sheng zhong guo	49
+谭盾	tan dun	40
+谭鑫培	tan xin pei	12
+王光祁	wang guang qi	4
+王洛宾	wang luo bin	41
+吴碧霞	wu bi xia	44
+吴祖强	wu zu qiang	22
+冼星海	xian xing hai	29
+萧友梅	xiao you mei	3
+徐沛东	xu pei dong	16
+严老列	yan lao lie	7
+阎肃	yan su	23
+俞丽拿	yu li na	48
+余隆	yu long	35
+曾志忞	zeng zhi min	13
+赵元任	zhao yuan ren	2
+郑晓瑛	zheng xiao ying	33
+周信芳	zhou xin fang	11

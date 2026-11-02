@@ -1,0 +1,94 @@
+# 词库名称: 二人转书目库（一）
+# 词库分类: 艺术
+# 词库描述: 二人转专业系列词库 作者：郑文宇、郑彦清、张玉春 联系QQ：14818014 联系地址：大庆百湖地方戏艺术团
+# 词条样例: 东北民歌、胡景歧二人转演出作品选、王二姐思夫、王宝钏、武松传
+# 解析词数: 87
+# 解析异常: 0
+
+白蛇传	bai she zhuan	66
+包公赔情	bao gong pei qing	67
+包龙图	bao long tu	61
+北曲史料	bei qu shi liao	81
+蹦蹦音乐	beng beng yin yue	18
+春哥上工	chun ge shang gong	86
+打蜜蜂	da mi feng	76
+大庆二人转暨小品佳作选	da qing er ren zhuan ji xiao pin jia zuo xuan	11
+大庆二人转选	da qing er ren zhuan xuan	10
+大曲艺	da qu yi	80
+单学民二人转选	dan xue min er ren zhuan xuan	3
+掉罗卜	diao luo bo	43
+东北蹦蹦音乐	dong bei beng beng yin yue	19
+东北二人转选	dong bei er ren zhuan xuan	53
+东北二人转音乐	dong bei er ren zhuan yin yue	12
+东北民歌	dong bei min ge	85
+东北民歌选	dong bei min ge xuan	87
+东北三省二人转学术研究座谈会专刊	dong bei san sheng er ren zhuan xue shu yan jiu zuo tan hui zhuan kan	22
+二人转传统唱腔汇编	er ren zhuan chuan tong chang qiang hui bian	13
+二人转传统剧目汇编	er ren zhuan chuan tong ju mu hui bian	82
+二人转传统剧目精华本	er ren zhuan chuan tong ju mu jing hua ben	8
+二人转传统剧目拾遗	er ren zhuan chuan tong ju mu shi yi	9
+二人转传统剧目选编	er ren zhuan chuan tong ju mu xuan bian	1
+二人转传统剧目资料	er ren zhuan chuan tong ju mu zi liao	83
+二人转传统说口汇编	er ren zhuan chuan tong shuo kou hui bian	74
+二人转传统作品选	er ren zhuan chuan tong zuo pin xuan	79
+二人转创作技巧浅谈	er ren zhuan chuang zuo ji qiao qian tan	5
+二人转集	er ren zhuan ji	56
+二人转集成	er ren zhuan ji cheng	55
+二人转吉剧文集	er ren zhuan ji ju wen ji	23
+二人转曲调介绍	er ren zhuan qu diao jie shao	15
+二人转曲调选集	er ren zhuan qu diao xuan ji	17
+二人转史料	er ren zhuan shi liao	32
+二人转说口	er ren zhuan shuo kou	75
+二人转问题讨论集	er ren zhuan wen ti tao lun ji	25
+二人转现代作品选	er ren zhuan xian dai zuo pin xuan	50
+二人转现状丛刊	er ren zhuan xian zhuang cong kan	21
+二人转小丛书	er ren zhuan xiao cong shu	57
+二人转写作知识	er ren zhuan xie zuo zhi shi	26
+二人转选	er ren zhuan xuan	59
+二人转选集	er ren zhuan xuan ji	51
+二人转延长材料丛书	er ren zhuan yan chang cai liao cong shu	58
+二人转研究	er ren zhuan yan jiu	28
+二人转研究资料	er ren zhuan yan jiu zi liao	24
+二人转音乐	er ren zhuan yin yue	14
+二人转作品选	er ren zhuan zuo pin xuan	52
+冯奎卖妻	feng kui mai qi	70
+夫妻争灯	fu qi zheng deng	62
+歌唱宋恩珍	ge chang song en zhen	44
+隔门贤	ge men xian	63
+黑龙江二人转史志	hei long jiang er ren zhuan shi zhi	29
+红榜招贤	hong bang zhao xian	36
+红色战士	hong se zhan shi	41
+胡景歧二人转演出作品选	hu jing qi er ren zhuan yan chu zuo pin xuan	78
+获奖作品选	huo jiang zuo pin xuan	2
+吉林二人转选	ji lin er ren zhuan xuan	60
+吉林省二人转工作记事	ji lin sheng er ren zhuan gong zuo ji shi	31
+看春花	kan chun hua	37
+阔步向前	kuo bu xiang qian	39
+拉场戏集成	la chang xi ji cheng	54
+辽北二人转资料	liao bei er ren zhuan zi liao	20
+买嫁妆	mai jia zhuang	34
+穆桂英大破天门阵	mu gui ying da po tian men zhen	68
+评模范	ping mo fan	45
+齐天大圣	qi tian da sheng	65
+曲谱本二人转	qu pu ben er ren zhuan	49
+曲艺新作选	qu yi xin zuo xuan	7
+三张彩礼单	san zhang cai li dan	40
+书记搬家	shu ji ban jia	38
+松辽艺话	song liao yi hua	30
+王宝钏	wang bao chuan	72
+王彻曲艺选	wang che qu yi xuan	47
+王二姐思夫	wang er jie si fu	73
+武松传	wu song chuan	69
+伍子胥过江	wu zi xu guo jiang	71
+戏曲选集	xi qu xuan ji	48
+新家风	xin jia feng	35
+新说口集	xin shuo kou ji	33
+幸福花开遍地香	xing fu hua kai bian di xiang	46
+杨八姐游春	yang ba jie you chun	64
+秧歌选	yang ge xuan	84
+玉霞学艺	yu xia xue yi	42
+怎样表演二人转	zen yang biao yan er ren zhuan	27
+怎样给二人转配曲	zen yang gei er ren zhuan pei qu	16
+郑彦清曲艺选	zheng yan qing qu yi xuan	77
+郑彦清戏剧论集	zheng yan qing xi ju lun ji	4
+中国戏曲编剧理论与技巧	zhong guo xi qu bian ju li lun yu ji qiao	6

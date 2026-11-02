@@ -1,0 +1,294 @@
+# 词库名称: 知名绘画工作者
+# 词库分类: 绘画
+# 词库描述: 知名绘画工作者专精绘画的人，是专门从事绘画创作与研究的绘画艺术工作者，包括油画、中国画、水粉画、水彩画、油彩画、漆画等绘画艺术类的创作者。以国别分类，如国画家、西洋画家。 以作画材料分类，如水墨画家、油画家、素描画家。 以题材分类，如山水画家、花鸟画家、人物画家、风景画家、肖像画家。 以画家派别分类，如古典派画家、印象派画家、抽象派画家。
+# 词条样例: 毕加索、乔托、巴洛克艺术、鲁本斯、委拉斯贵兹、洛可可艺术
+# 解析词数: 287
+# 解析异常: 0
+
+阿伯斯	a bo si	162
+埃斯蒂斯	ai si di si	146
+安杰利科	an jie li ke	285
+奥古斯特马克	ao gu si te ma ke	197
+八大山人	ba da shan ren	80
+巴尔蒂斯	ba er di si	170
+巴拉	ba la	165
+巴洛克艺术	ba luo ke yi shu	273
+白雪石	bai xue shi	21
+贝尔	bei er	143
+贝克曼	bei ke man	192
+贝洛斯	bei luo si	149
+本顿	ben dun	151
+毕加索	bi jia suo	282
+毕沙罗	bi sha luo	247
+表现主义	biao xian zhu yi	201
+勃克林	bo ke lin	232
+波洛克	bo luo ke	160
+博纳尔	bo na er	225
+波提切利	bo ti qie li	283
+布丹	bu dan	248
+布拉克	bu la ke	209
+布莱克韦尔	bu lai ke wei er	142
+布雪	bu xue	267
+超现实主义	chao xian shi zhu yi	180
+陈半丁	chen ban ding	60
+陈淳	chen chun	90
+陈大羽	chen da yu	33
+陈洪绶	chen hong shou	86
+陈佩秋	chen pei qiu	7
+陈逸飞	chen yi fei	1
+程十发	cheng shi fa	8
+崔白	cui bai	116
+崔子范	cui zi fan	22
+达达主义	da da zhu yi	183
+达芬奇	da fen qi	280
+达利	da li	173
+大卫安格尔	da wei an ge er	264
+德尔沃	de er wo	176
+德加	de jia	245
+德库宁	de ku ning	163
+德朗	de lang	212
+德尼	de ni	223
+迪克斯	di ke si	171
+丁托雷托	ding tuo lei tuo	274
+董寿平	dong shou ping	45
+董源	dong yuan	132
+杜菲	du fei	211
+杜米埃	du mi ai	257
+杜桑	du sang	182
+恩斯特	en si te	181
+法兰哥那	fa lan ge na	266
+凡东根	fan dong gen	214
+梵高	fan gao	236
+范宽	fan kuan	125
+方济众	fang ji zhong	6
+丰子恺	feng zi kai	51
+佛雷内	fo lei nei	208
+傅抱石	fu bao shi	64
+弗拉芒克	fu la mang ke	215
+弗里茨	fu li ci	213
+高更	gao geng	237
+高希舜	gao xi shun	52
+格里斯	ge li si	207
+格罗兹	ge luo zi	190
+戈因斯	ge yin si	147
+顾恺之	gu kai zhi	141
+古图索	gu tu suo	189
+古元	gu yuan	10
+管道升	guan dao sheng	99
+关良	guan liang	48
+关山月	guan shan yue	31
+关仝	guan tong	133
+郭传璋	guo chuan zhang	34
+郭熙	guo xi	122
+韩干	han gan	128
+何海霞	he hai xia	40
+黑克尔	hei ke er	196
+胡洁青	hu jie qing	43
+华铎	hua duo	268
+华喦	hua yan	75
+黄宾虹	huang bin hong	71
+黄公望	huang gong wang	105
+黄君璧	huang jun bi	50
+黄苗子	huang miao zi	29
+黄荃	huang quan	130
+黄永玉	huang yong yu	4
+黄胄	huang zhou	3
+霍德勒	huo de le	230
+霍夫曼	huo fu man	164
+霍珀	huo po	152
+基里科	ji li ke	172
+基斯林	ji si lin	205
+蒋廷锡	jiang ting xi	76
+蒋兆和	jiang zhao he	44
+金农	jin nong	77
+荆浩	jing hao	134
+巨然	ju ran	131
+卡拉	ka la	166
+卡拉瓦乔	ka la wa qiao	271
+凯尔希纳	kai er xi na	194
+康定斯基	kang ding si ji	187
+康斯太勃尔	kang si tai bo er	250
+科柯施卡	ke ke shi ka	221
+克利	ke li	186
+克里姆特	ke li mu te	222
+科罗	ke luo	260
+克洛斯	ke luo si	145
+克罗斯	ke luo si	242
+科廷厄姆	ke ting e mu	144
+库尔贝	ku er bei	258
+库普卡	ku pu ka	185
+库因芝	ku yin zhi	253
+拉斐尔	la fei er	278
+赖利	lai li	159
+莱热	lai re	210
+赖少其	lai shao qi	23
+劳申贝格	lao shen bei ge	156
+劳特累克	lao te lei ke	235
+雷东	lei dong	231
+李成	li cheng	126
+李公麟	li gong lin	124
+李斛	li hu	11
+李可染	li ke ran	63
+李苦禅	li ku chan	67
+李思训	li si xun	135
+李唐	li tang	113
+黎雄才	li xiong cai	38
+梁树年	liang shu nian	35
+列维坦	lie wei tan	252
+林椿	lin chun	108
+林风眠	lin feng mian	65
+林良	lin liang	88
+刘海粟	liu hai su	69
+刘继卣	liu ji you	15
+刘奎龄	liu kui ling	57
+刘力上	liu li shang	19
+刘时旭	liu shi xu	46
+刘松年	liu song nian	112
+鲁奥	lu ao	218
+鲁本斯	lu ben si	272
+卢梭	lu suo	177
+陆探微	lu tan wei	139
+陆俨少	lu yan shao	62
+陆治	lu zhi	92
+罗伯特德洛奈	luo bo te de luo nai	206
+洛可可艺术	luo ke ke yi shu	269
+洛伊德	luo yi de	154
+罗伊利希滕施泰因	luo yi li xi teng shi tai yin	157
+吕纪	lv ji	89
+吕斯	lv si	241
+马蒂斯	ma di si	219
+马尔凯	ma er kai	216
+马格里特	ma ge li te	175
+马列维奇	ma lie wei qi	184
+马奈	ma nai	246
+马萨乔	ma sa qiao	286
+马瑟韦尔克兰	ma se wei er ke lan	161
+马松	ma song	178
+马远	ma yuan	111
+芒更	mang geng	217
+蒙德里安	meng de li an	168
+蒙克	meng ke	200
+米芾	mi fu	123
+米开朗基罗	mi kai lang ji luo	279
+米勒	mi le	259
+米罗	mi luo	179
+莫迪利亚尼	mo di li ya ni	203
+莫兰迪	mo lan di	191
+莫罗	mo luo	233
+莫柰等	mo nai deng	243
+倪瓒	ni zan	103
+诺尔德	nuo er de	195
+欧仁德拉克洛瓦	ou ren de la ke luo wa	261
+欧洲浪漫主义	ou zhou lang man zhu yi	263
+潘天寿	pan tian shou	68
+培根	pei gen	188
+佩希施泰因	pei xi shi tai yin	193
+皮尔斯坦	pi er si tan	148
+珀尔斯坦	po er si tan	153
+溥心畲	pu xin she	53
+齐白石	qi bai shi	72
+启功	qi gong	32
+钱松岩	qian song yan	49
+乔尔乔内	qiao er qiao nei	275
+乔托	qiao tuo	281
+乔托迪邦多纳	qiao tuo di bang duo na	287
+秦岭云	qin ling yun	28
+仇英	qiu ying	95
+任伯年	ren bo nian	74
+萨符拉索夫	sa fu la suo fu	255
+塞吕西耶	sai lv xi ye	227
+塞尚	sai shang	238
+沈周	shen zhou	98
+升管道	sheng guan dao	107
+石鲁	shi lu	61
+石涛	shi tao	79
+施瓦布	shi wa bu	228
+斯泰因勒	si tai yin le	229
+宋文治	song wen zhi	12
+苏葆桢	su bao zhen	20
+苏丁	su ding	204
+苏珊娜瓦拉东	su shan na wa la dong	199
+孙其峰	sun qi feng	9
+唐吉	tang ji	174
+唐寅	tang yin	96
+唐云	tang yun	37
+提香	ti xiang	276
+田世光	tian shi guang	18
+透纳	tou na	251
+瓦洛通	wa luo tong	226
+瓦萨里	wa sa li	158
+王翚	wang hui	83
+王鉴	wang jian	84
+王蒙	wang meng	104
+王时敏	wang shi min	85
+王维	wang wei	136
+王希孟	wang xi meng	119
+王雪涛	wang xue tao	47
+王渊	wang yuan	100
+王原祁	wang yuan qi	82
+委拉斯贵兹	wei la si gui zi	270
+未来主义	wei lai zhu yi	167
+威廉布格罗	wei lian bu ge luo	265
+威尼斯画派	wei ni si hua pai	277
+维亚尔	wei ya er	224
+魏紫熙	wei zi xi	24
+文同	wen tong	118
+文征明	wen zheng ming	97
+沃霍尔	wo huo er	155
+沃罗比约夫	wo luo bi yue fu	256
+吴炳	wu bing	109
+吴昌硕	wu chang shuo	73
+吴道子	wu dao zi	138
+伍德怀斯	wu de huai si	150
+吴冠中	wu guan zhong	13
+吴湖帆	wu hu fan	54
+吴历	wu li	81
+乌切洛	wu qie luo	284
+吴元瑜	wu yuan yu	117
+吴镇	wu zhen	102
+吴作人	wu zuo ren	39
+席勒	xi le	220
+席里柯	xi li ke	262
+西涅克	xi nie ke	239
+希施金	xi shi jin	254
+西斯莱	xi si lai	244
+夏凡纳	xia fan na	234
+夏圭	xia gui	110
+夏加尔	xia jia er	202
+萧谦中	xiao qian zhong	58
+谢稚柳	xie zhi liu	36
+新造型主义	xin zao xing zhu yi	169
+修拉	xiu la	240
+徐悲鸿	xu bei hong	70
+徐渭	xu wei	94
+徐熙	xu xi	129
+薛稷等	xue ji deng	127
+亚明	ya ming	5
+阎立本	yan li ben	137
+叶浅予	ye qian yu	41
+易元吉	yi yuan ji	115
+尹瘦石	yin shou shi	14
+印象主义	yin xiang zhu yi	249
+于非闇	yu fei an	56
+郁特里罗	yu te li luo	198
+于希宁	yu xi ning	30
+俞致贞	yu zhi zhen	25
+张大千	zhang da qian	66
+张仃	zhang ding	17
+张宏	zhang hong	91
+张民权	zhang min quan	27
+张僧繇	zhang seng yao	140
+张善孖	zhang shan ma	59
+张择端	zhang ze duan	120
+赵昌	zhao chang	114
+赵佶	zhao ji	121
+赵孟頫	zhao meng fu	106
+赵琗艇	zhao se ting	26
+赵望云	zhao wang yun	42
+赵雍	zhao yong	101
+郑板桥	zheng ban qiao	78
+周臣	zhou chen	87
+周之冕	zhou zhi mian	93
+朱屺瞻	zhu qi zhan	55
+朱宣咸	zhu xuan xian	2
+宗其香	zong qi xiang	16

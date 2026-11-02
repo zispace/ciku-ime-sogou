@@ -1,0 +1,157 @@
+# 词库名称: 墨明棋妙
+# 词库分类: 音乐
+# 词库描述: 墨明棋妙原创音乐团队词库
+# 词条样例: 墨明棋妙、茶姐、京华一梦、猫饭、绯村柯北、雪姐
+# 解析词数: 150
+# 解析异常: 0
+
+阿尼玛卿山的王子	a ni ma qing shan de wang zi	108
+阿奴儿	a nu er	60
+笔梦轩	bi meng xuan	52
+不动影	bu dong ying	35
+不知所云	bu zhi suo yun	65
+茶馆	cha guan	57
+茶姐	cha jie	146
+长安李白	chang an li bai	120
+长干词	chang gan ci	109
+玚圭	chang gui	43
+初识墨村	chu shi mo cun	22
+创作组	chuang zuo zu	4
+村歌	cun ge	117
+村内元老	cun nei yuan lao	8
+村委干部	cun wei gan bu	17
+村委见习	cun wei jian xi	19
+村委新人	cun wei xin ren	18
+村委主任	cun wei zhu ren	16
+村长	cun zhang	10
+村长后补人	cun zhang hou bu ren	13
+村长接班人	cun zhang jie ban ren	12
+村长助理	cun zhang zhu li	15
+村中青壮	cun zhong qing zhuang	20
+村中长老	cun zhong zhang lao	14
+刀丛里的诗	dao cong li de shi	105
+丢丢	diu diu	148
+丢子	diu zi	77
+冬瓜	dong gua	80
+朵朵	duo duo	69
+二村	er cun	138
+二十二桥枫别雨	er shi er qiao feng bie yu	92
+绯村柯北	fei cun ke bei	134
+封夜妖狼	feng ye yao lang	24
+涪芡	fu qian	33
+国色无双	guo se wu shuang	66
+皓水莫负	hao shui mo fu	113
+好玩不好玩	hao wan bu hao wan	27
+河图	he tu	131
+合作征集交流区	he zuo zheng ji jiao liu qu	48
+黑她	hei ta	124
+恨醉	hen zui	73
+后期	hou qi	49
+后期组	hou qi zu	6
+胡桃夹子	hu tao jia zi	75
+画水莲华	hua shui lian hua	39
+火夬	huo guai	72
+纪年	ji nian	95
+降三图	jiang san tu	119
+结夏	jie xia	31
+金陵秦淮夜	jin ling qin huai ye	91
+京华一梦	jing hua yi meng	141
+京游记	jing you ji	103
+囧饭	jiong fan	41
+囧馅月饼	jiong xian yue bing	78
+绝对权威	jue dui quan wei	7
+可可西里	ke ke xi li	76
+柯小北	ke xiao bei	133
+枯叶之蝶	ku ye zhi die	129
+拉萨乱雪	la sa luan xue	99
+莲子	lian zi	63
+林非	lin fei	37
+林佳树	lin jia shu	135
+林斜阳	lin xie yang	42
+路过八零	lu guo ba ling	111
+洛城赋	luo cheng fu	101
+猫饭	mao fan	136
+猛虎蔷薇	meng hu qiang wei	125
+迷迭	mi die	85
+眠歌	mian ge	104
+墨村	mo cun	115
+墨村电台	mo cun dian tai	47
+墨村活动区	mo cun huo dong qu	50
+墨村集市	mo cun ji shi	114
+墨村作品发布区	mo cun zuo pin fa bu qu	54
+墨痕	mo hen	25
+墨明棋妙	mo ming qi miao	150
+墨小邪	mo xiao xie	81
+木兰辞	mu lan ci	100
+沐雪今	mu xue jin	68
+脑残	nao can	137
+柠檬茶	ning meng cha	45
+陪人听海	pei ren ting hai	74
+漂泊的红酒	piao bo de hong jiu	36
+乞丐	qi gai	23
+千草仙	qian cao xian	87
+千堆雪	qian dui xue	90
+千夜琉璃	qian ye liu li	70
+浅意如斯	qian yi ru si	89
+且试天下	qie shi tian xia	93
+情缠	qing chan	94
+晴姐	qing jie	143
+清明上河笑	qing ming shang he xiao	116
+清弄	qing nong	44
+青芜	qing wu	64
+曲非烟	qu fei yan	58
+人淡如衣	ren dan ru yi	29
+如花	ru hua	96
+生产大队	sheng chan da dui	140
+圣涵一	sheng han yi	26
+盛世凡尘	sheng shi fan chen	123
+盛唐夜唱	sheng tang ye chang	130
+视频图片	shi pin tu pian	55
+十十化	shi shi hua	67
+实习版主	shi xi ban zhu	3
+水七公子	shui qi gong zi	86
+思茶	si cha	79
+四村	si cun	2
+桃源村春耕动员大会	tao yuan cun chun geng dong yuan da hui	107
+腾云驾雾琉璃仙	teng yun jia wu liu li xian	71
+偷闲小张狂	tou xian xiao zhang kuang	106
+图图图图图图	tu tu tu tu tu tu	59
+为了狮子头	wei le shi zi tou	32
+文宣组	wen xuan zu	5
+五村	wu cun	1
+乌冬	wu dong	40
+巫滟滟	wu yan yan	83
+夕颜	xi yan	84
+西子	xi zi	46
+下任村长	xia ren cun zhang	11
+仙剑情殇	xian jian qing shang	102
+仙界飞龙	xian jie fei long	82
+小陪姐	xiao pei jie	144
+小浅	xiao qian	122
+小狮子丢丢	xiao shi zi diu diu	149
+小铁	xiao tie	126
+卸任村长	xie ren cun zhang	9
+新入村民	xin ru cun min	21
+星海辰沙	xing hai chen sha	28
+许仙	xu xian	110
+轩辕刺	xuan yuan ci	142
+雪姐	xue jie	132
+荀夜羽	xun ye yu	38
+演唱	yan chang	56
+夜无	ye wu	30
+一村	yi cun	139
+一地爱抠	yi de ai kou	147
+一厢的红线	yi xiang de hong xian	97
+隐筱龍月	yin xiao long yue	62
+萤火虫子	ying huo chong zi	34
+英雄劫	ying xiong jie	98
+羽无公子	yu wu gong zi	61
+榆雨毓	yu yu yu	127
+源正康	yuan zheng kang	145
+乍雨初晴	zha yu chu qing	88
+站务版	zhan wu ban	51
+征唱	zheng chang	53
+自爆区	zi bao qu	128
+紫川录	zi chuan lu	118
+紫檀香	zi tan xiang	121
+最后等待	zui hou deng dai	112

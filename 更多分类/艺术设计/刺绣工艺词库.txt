@@ -1,0 +1,295 @@
+# 词库名称: 刺绣工艺词库
+# 词库分类: 刺绣织染
+# 词库描述: 刺绣工艺术语及针法
+# 词条样例: 编席绣、编针、冰纹针、补画绣、藏针绣、长短针
+# 解析词数: 288
+# 解析异常: 0
+
+八字针	ba zi zhen	285
+编席绣	bian xi xiu	284
+汴绣	bian xiu	6
+编针	bian zhen	283
+编织针	bian zhi zhen	282
+辫子股针	bian zi gu zhen	281
+缤纹针	bin wen zhen	4
+冰纹针	bing wen zhen	280
+拨针绣	bo zhen xiu	279
+补画绣	bu hua xiu	278
+彩锦绣	cai jin xiu	277
+藏针	cang zhen	276
+藏针绣	cang zhen xiu	275
+叉针	cha zhen	272
+插针	cha zhen	274
+插针绣	cha zhen xiu	273
+羼针	chan zhen	5
+掺针绣	chan zhen xiu	271
+长短针	chang duan zhen	270
+长短针绣	chang duan zhen xiu	269
+长穗子针	chang sui zi zhen	268
+长针	chang zhen	267
+车凝针绣	che ning zhen xiu	266
+成合	cheng he	265
+乘云绣	cheng yun xiu	160
+絺绣	chi xiu	197
+抽丝绣	chou si xiu	264
+出边	chu bian	263
+穿纱	chuan sha	261
+川绣	chuan xiu	262
+串针	chuan zhen	259
+穿珠	chuan zhu	260
+春秋窃曲纹绣	chun qiu qie qu wen xiu	258
+戳纱	chuo sha	257
+戳纱绣	chuo sha xiu	286
+刺绣	ci xiu	256
+刺绣操作	ci xiu cao zuo	255
+刺绣花样	ci xiu hua yang	254
+蹙金	cu jin	1
+打边针	da bian zhen	253
+打倒子	da dao zi	252
+打点绣	da dian xiu	251
+大乱针	da luan zhen	248
+打子	da zi	249
+打籽	da zi	250
+点针子	dian zhen zi	247
+迭格针	die ge zhen	246
+迭鳞针	die lin zhen	245
+迭抢针	die qiang zhen	244
+迭绣	die xiu	243
+钉小线	ding xiao xian	242
+钉针绣	ding zhen xiu	241
+缎绣	duan xiu	239
+短针	duan zhen	240
+堆绫	dui ling	238
+二连花针	er lian hua zhen	237
+二列针	er lie zhen	236
+二针半绣	er zhen ban xiu	235
+发绣	fa xiu	234
+翻底菊花针	fan di ju hua zhen	233
+反抢针	fan qiang zhen	232
+方格网针	fang ge wang zhen	231
+仿十字绣	fang shi zi xiu	230
+飞针绣	fei zhen xiu	229
+分皮	fen pi	228
+风车针	feng che zhen	227
+凤凰双栖图顾绣	feng huang shuang qi tu gu xiu	226
+复式锁边针	fu shi suo bian zhen	225
+盖针	gai zhen	224
+高绣	gao xiu	223
+格锦	ge jin	222
+钩针	gou zhen	221
+钩针绣	gou zhen xiu	220
+顾氏露香园绣	gu shi lu xiang yuan xiu	219
+顾绣	gu xiu	218
+贯针绣	guan zhen xiu	217
+广绣	guang xiu	216
+广州金银线绣	guang zhou jin yin xian xiu	215
+桂花针	gui hua zhen	213
+闺绣画	gui xiu hua	214
+滚针	gun zhen	212
+韩媛绣	han yuan xiu	211
+鹤街灵芝图顾绣	he jie ling zhi tu gu xiu	210
+横参针	heng can zhen	209
+画绣	hua xiu	207
+画样	hua yang	206
+花针	hua zhen	208
+回针	hui zhen	205
+鸡毛针	ji mao zhen	203
+集套	ji tao	201
+记线	ji xian	200
+机绣	ji xiu	204
+记针	ji zhen	199
+绩针绣	ji zhen xiu	202
+剪彩绣	jian cai xiu	198
+交叠针	jiao die zhen	196
+绞形针	jiao xing zhen	195
+接参针	jie can zhen	194
+借色绣	jie se xiu	190
+接针	jie zhen	193
+接针绣	jie zhen xiu	192
+结子针	jie zi zhen	191
+晋南民间绣	jin nan min jian xiu	185
+锦上添花针	jin shang tian hua zhen	189
+锦上织花针	jin shang zhi hua zhen	188
+锦纹绣	jin wen xiu	187
+锦绣	jin xiu	186
+精微绣	jing wei xiu	183
+京绣	jing xiu	184
+刻鳞针	ke lin zhen	182
+空心绣	kong xin xiu	181
+扣圈子	kou quan zi	180
+扣针绣	kou zhen xiu	179
+捆针	kun zhen	178
+拉毛绣	la mao xiu	177
+拉丝绣	la si xiu	176
+拉锁子针	la suo zi zhen	175
+拉尾子针	la wei zi zhen	174
+勒针	le zhen	173
+勒针绣	le zhen xiu	172
+帘绣	lian xiu	171
+龙凤虎纹绣	long feng hu wen xiu	161
+露底	lou di	169
+露香园顾绣	lu xiang yuan gu xiu	168
+露香园绣	lu xiang yuan xiu	167
+鲁绣	lu xiu	170
+乱针绣	luan zhen xiu	166
+轮廓绣	lun kuo xiu	165
+轮形针	lun xing zhen	164
+落绷	luo beng	162
+螺线结针	luo xian jie zhen	163
+落针	luo zhen	130
+马鬃绣	ma zong xiu	158
+毛巾绣	mao jin xiu	157
+毛针	mao zhen	156
+扪针	men zhen	9
+秘针子	mi zhen zi	154
+米字针	mi zi zhen	155
+纳锦	na jin	153
+纳纱	na sha	152
+纳绣	na xiu	151
+南北朝仙鹤鹦鹉绣裙	nan bei chao xian he ying wu xiu qun	150
+拈金	nian jin	149
+拗参针	niu can zhen	8
+扭针绣	niu zhen xiu	148
+女子绣工科	nv zi xiu gong ke	147
+瓯绣	ou xiu	3
+排参针	pai can zhen	146
+排绣	pai xiu	145
+盘金	pan jin	144
+鬅毛针	peng mao zhen	2
+篷眼针	peng yan zhen	143
+皮头	pi tou	141
+劈线	pi xian	142
+平金	ping jin	140
+平套	ping tao	139
+平绣	ping xiu	138
+平针	ping zhen	137
+破针	po zhen	136
+铺绒绣	pu rong xiu	135
+铺针	pu zhen	134
+起老线	qi lao xian	132
+起针	qi zhen	131
+齐针	qi zhen	133
+切针	qie zhen	129
+抋绒针	qin rong zhen	287
+全三色	quan san se	128
+犬牙绣	quan ya xiu	127
+染绣	ran xiu	126
+绕针子	rao zhen zi	125
+人字针	ren zi zhen	124
+茸线	rong xian	123
+绒线	rong xian	122
+绒线绣	rong xian xiu	121
+绒绣	rong xiu	120
+肉入针	rou ru zhen	119
+洒插针	sa cha zhen	117
+洒线绣	sa xian xiu	116
+撒针绣	sa zhen xiu	118
+三角网针	san jiao wang zhen	115
+三连花针	san lian hua zhen	114
+三列针	san lie zhen	113
+散套	san tao	112
+陕西民间刺绣	shan xi min jian ci xiu	111
+上绷	shang beng	110
+上手	shang shou	109
+神丝绣被	shen si xiu bei	107
+渗针	shen zhen	106
+施毛针	shi mao zhen	105
+实绣	shi xiu	103
+施针	shi zhen	104
+手绷	shou beng	102
+蜀绣	shu xiu	100
+舒针	shu zhen	101
+闩针绣	shuan zhen xiu	7
+双面冚针	shuang mian kan zhen	99
+双面三异绣	shuang mian san yi xiu	98
+双面绣	shuang mian xiu	97
+双面异色绣	shuang mian yi se xiu	96
+双线马针	shuang xian ma zhen	95
+水路	shui lu	94
+丝理	si li	92
+丝路	si lu	91
+丝缕	si lv	90
+撕针	si zhen	93
+宋人绣画	song ren xiu hua	86
+宋人之绣	song ren zhi xiu	85
+松索	song suo	89
+松针	song zhen	88
+松子针	song zi zhen	87
+擞和针	sou he zhen	84
+素五彩	su wu cai	82
+苏绣	su xiu	83
+锁绣	suo xiu	80
+梭针绣	suo zhen xiu	81
+填高绣	tian gao xiu	79
+填锦	tian jin	78
+跳掺针	tiao chan zhen	76
+挑花针	tiao hua zhen	77
+贴绫	tie ling	75
+同立绣校	tong li xiu xiao	74
+凸绣	tu xiu	73
+挖参针	wa can zhen	72
+网绣	wang xiu	71
+文绣	wen xiu	69
+温绣	wen xiu	70
+纹绣	wen xiu	68
+细绣	xi xiu	67
+下手	xia shou	108
+显五彩	xian wu cai	66
+湘绣	xiang xiu	65
+小乱针	xiao luan zhen	64
+斜纱绣	xie sha xiu	63
+斜行针	xie xing zhen	62
+斜一丝	xie yi si	61
+行针	xing zhen	60
+绣绷	xiu beng	59
+绣地	xiu di	58
+绣法	xiu fa	57
+绣花	xiu hua	56
+绣画	xiu hua	54
+绣花线	xiu hua xian	55
+绣料	xiu liao	53
+绣像	xiu xiang	52
+绣椅披	xiu yi pi	51
+绣针	xiu zhen	50
+续针	xu zhen	48
+虚针绣	xu zhen xiu	49
+续针绣	xu zhen xiu	47
+旋针	xuan zhen	46
+旋针绣	xuan zhen xiu	45
+压瓣	ya ban	44
+压象眼针法	ya xiang yan zhen fa	43
+咬针绣	yao zhen xiu	42
+夜光印花绣	ye guang yin hua xiu	40
+野五彩	ye wu cai	41
+一抹色	yi mo se	39
+一绒	yi rong	38
+一丝	yi si	37
+一丝串	yi si chuan	36
+一字针	yi zi zhen	35
+隐针	yin zhen	34
+游针	you zhen	33
+鸳被	yuan bei	32
+鸳衾	yuan qin	30
+鸳鸯皱	yuan yang zhou	31
+圆针	yuan zhen	29
+圆子针	yuan zi zhen	28
+粤绣	yue xiu	27
+晕针绣	yun zhen xiu	26
+扎针	zha zhen	25
+折布立体绣	zhe bu li ti xiu	24
+针法	zhen fa	23
+针脚	zhen jiao	22
+针线绣	zhen xian xiu	21
+针绣	zhen xiu	288
+正抢针	zheng qiang zhen	20
+正则绣	zheng ze xiu	19
+直参针	zhi can zhen	17
+织锦针	zhi jin zhen	18
+直针绣	zhi zhen xiu	16
+竹节针	zhu jie zhen	12
+蛛网绣	zhu wang xiu	13
+珠绣	zhu xiu	15
+茱萸纹绣	zhu yu wen xiu	159
+珠针	zhu zhen	14
+竹织针	zhu zhi zhen	11
+转针	zhuan zhen	10

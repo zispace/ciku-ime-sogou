@@ -1,0 +1,234 @@
+# 词库名称: 流星蝴蝶剑词库
+# 词库分类: 其它
+# 词库描述: 流星蝴蝶剑词库 包含人物 武器 地图 招式 轻功 常用短语等 不全之处 欢迎补充 by.『破晓阁』月影
+# 词条样例: 昱泉、昱泉杀手、精简版、流星蝴蝶剑、冷燕、子舆
+# 解析词数: 227
+# 解析异常: 0
+
+暗杀	an sha	183
+百人对战	bai ren dui zhan	158
+棒棒糖	bang bang tang	153
+帮派	bang pai	17
+帮主	bang zhu	18
+宝龙	bao long	226
+包子	bao zi	140
+匕首	bi shou	194
+匕首轻功	bi shou qing gong	60
+变态大绝	bian tai da jue	123
+变态外挂	bian tai wai gua	128
+变态武器	bian tai wu qi	124
+捕头	bu tou	114
+彩虹六号	cai hong liu hao	21
+侧面上墙	ce mian shang qiang	33
+长枪	chang qiang	192
+炽雪城	chi xue cheng	178
+出招表	chu zhao biao	107
+锤子	chui zi	190
+大刀	da dao	191
+大刀哨兵	da dao shao bing	111
+大刀侍卫	da dao shi wei	115
+大绝	da jue	73
+大木箱	da mu xiang	133
+打鸟	da niao	9
+弹墙	dan qiang	40
+低跑墙	di pao qiang	38
+地图位置坐标	di tu wei zhi zuo biao	147
+毒包	du bao	139
+毒镖	du biao	197
+毒牙阵	du ya zhen	174
+范璇	fan xuan	202
+防锤	fang chui	4
+防踢补丁	fang ti bu ding	125
+飞轮	fei lun	196
+飞轮轻功	fei lun qing gong	58
+飞鹏堡	fei peng bao	167
+飞檐	fei yan	32
+凤凤	feng feng	205
+冯浩	feng hao	215
+凤凰羽	feng huang yu	102
+烽火雷	feng huo lei	170
+伏虎山	fu hu shan	165
+高防	gao fang	155
+高攻	gao gong	156
+高寄萍	gao ji ping	201
+高老大	gao lao da	200
+高敏	gao min	154
+高跑墙	gao pao qiang	39
+官差	guan chai	112
+鬼步	gui bu	50
+鬼弹	gui dan	100
+鬼腾	gui teng	43
+寒剑孤影	han jian gu ying	16
+浩方	hao fang	22
+红锤	hong chui	5
+红枪	hong qiang	3
+红忍	hong ren	2
+红阎罗	hong yan luo	10
+护城	hu cheng	184
+虎大绝	hu da jue	70
+蝴蝶剑	hu die jian	220
+蝴蝶阵营	hu die zhen ying	150
+互动	hu dong	24
+护腕	hu wan	131
+虎王嗜血	hu wang shi xue	99
+虎小绝	hu xiao jue	67
+滑步	hua bu	44
+换墙	huan qiang	37
+皇天城	huang tian cheng	177
+火铳兵	huo chong bing	117
+火枪哨兵	huo qiang shao bing	121
+驾雾	jia wu	47
+劫镖	jie biao	185
+接墙	jie qiang	36
+金华城	jin hua cheng	169
+金枪侍卫	jin qiang shi wei	119
+禁卫士兵	jin wei shi bing	118
+禁卫侍官长	jin wei shi guan zhang	120
+精简版	jing jian ban	223
+九曲	jiu qu	46
+决死阵	jue si zhen	173
+军枪官差	jun qiang guan chai	113
+快活林	kuai huo lin	217
+冷燕	leng yan	216
+礼包	li bao	130
+礼帽	li mao	143
+练轻功	lian qing gong	63
+炼铁狱	lian tie yu	172
+练习轻功	lian xi qing gong	62
+连招表	lian zhao biao	106
+凌空	ling kong	48
+灵芝	ling zhi	141
+流星后传	liu xing hou zhuan	28
+流星蝴蝶剑	liu xing hu die jian	222
+流星剑	liu xing jian	221
+流星阵营	liu xing zhen ying	151
+洛阳城	luo yang cheng	163
+律香川	lv xiang chuan	198
+门派阶级	men pai jie ji	19
+蒙面人	meng mian ren	208
+孟星魂	meng xing hun	219
+盟主	meng zhu	186
+敏枪	min qiang	6
+名将阁	ming jiang ge	20
+蘑菇	mo gu	132
+跑墙	pao qiang	42
+跑鞋	pao xie	144
+破防	po fang	104
+破晓阁	po xiao ge	1
+气鼎	qi ding	137
+起鸟	qi niao	8
+乾坤大绝	qian kun da jue	69
+乾坤刀	qian kun dao	189
+乾坤小绝	qian kun xiao jue	66
+桥面	qiao mian	129
+秦皇陵	qin huang ling	180
+轻功	qing gong	64
+轻功技巧	qing gong ji qiao	55
+轻功教程	qing gong jiao cheng	57
+轻功教学	qing gong jiao xue	56
+轻剑	qing jian	193
+忍爆弹	ren bao dan	84
+忍暴怒环杀	ren bao nu huan sha	83
+忍大绝	ren da jue	71
+忍刀	ren dao	187
+忍刀插地	ren dao cha di	94
+忍刀后拉	ren dao hou la	93
+忍刀轻功	ren dao qing gong	59
+忍刀舞空术	ren dao wu kong shu	65
+忍刀压制	ren dao ya zhi	88
+忍挂踢	ren gua ti	97
+忍横斩	ren heng zhan	95
+忍后空移	ren hou kong yi	76
+忍后瞬移	ren hou shun yi	91
+忍环杀	ren huan sha	82
+忍空横斩	ren kong heng zhan	79
+忍空下踏	ren kong xia ta	78
+忍前空移	ren qian kong yi	77
+忍前瞬移	ren qian shun yi	92
+忍升龙	ren sheng long	80
+忍舞空	ren wu kong	53
+忍下踢	ren xia ti	96
+忍小绝	ren xiao jue	68
+忍隐身	ren yin shen	85
+忍右空移	ren you kong yi	74
+忍右瞬移	ren you shun yi	89
+忍自爆	ren zi bao	87
+忍左空移	ren zuo kong yi	75
+忍左瞬移	ren zuo shun yi	90
+杀死某个角色	sha si mou ge jue se	146
+伤血量	shang xue liang	105
+神行	shen xing	49
+神鹰版	shen ying ban	13
+圣诞夜	sheng dan ye	161
+升龙	sheng long	81
+十二飞鹏	shi er fei peng	212
+石群	shi qun	204
+嗜血	shi xue	98
+摔不死地图	shuai bu si di tu	159
+双踩	shuang cai	45
+双刺	shuang ci	195
+死斗	si dou	182
+四方阵	si fang zhen	176
+死之阵	si zhi zhen	175
+搜剑录	sou jian lu	26
+孙剑	sun jian	214
+孙玉伯	sun yu bo	199
+腾云	teng yun	52
+提纵	ti zong	30
+铁凤凰	tie feng huang	25
+铁枪哨兵	tie qiang shao bing	122
+屠城	tu cheng	203
+玩家阵营	wan jia zhen ying	152
+万鹏王	wan peng wang	108
+完整版	wan zheng ban	224
+王强	wang qiang	210
+威震八方	wei zhen ba fang	160
+卧龙窟	wo long ku	162
+舞空术	wu kong shu	54
+五雷塔	wu lei ta	166
+无名	wu ming	209
+五爪峰	wu zhao feng	171
+吸气	xi qi	103
+吸血剑	xi xue jian	101
+萧安	xiao an	213
+小何	xiao he	206
+小绝	xiao jue	72
+小孟	xiao meng	218
+小木箱	xiao mu xiang	134
+消失战	xiao shi zhan	15
+小铁箱	xiao tie xiang	135
+小心阎罗	xiao xin yan luo	11
+斜跳	xie tiao	35
+修改宝典	xiu gai bao dian	127
+选择蝴蝶	xuan ze hu die	148
+选择流星	xuan ze liu xing	149
+雪人	xue ren	142
+学习轻功	xue xi qing gong	61
+炎硫岛	yan liu dao	168
+野和尚	ye he shang	116
+叶翔	ye xiang	207
+一线天	yi xian tian	179
+隐藏指令	yin cang zhi ling	126
+隐龙轩	yin long xuan	7
+隐身	yin shen	86
+隐身衣	yin shen yi	138
+右护法	you hu fa	109
+幽魂隐龙精简版	you hun yin long jing jian ban	14
+诱惑版	you huo ban	12
+御风	yu feng	51
+昱泉	yu quan	227
+昱泉杀手	yu quan sha shou	225
+圆满楼	yuan man lou	164
+找到玩家后跟随玩家	zhao dao wan jia hou gen sui wan jia	145
+招式	zhao shi	136
+真密杀录	zhen mi sha lu	27
+正面上墙	zheng mian shang qiang	34
+指虎	zhi hu	188
+滞空	zhi kong	29
+中宽	zhong kuan	23
+钟乳洞	zhong ru dong	181
+中庸	zhong yong	157
+子舆	zi yu	211
+走壁	zou bi	31
+走墙	zou qiang	41
+左护法	zuo hu fa	110

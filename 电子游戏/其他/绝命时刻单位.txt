@@ -1,0 +1,166 @@
+# 词库名称: 绝命时刻单位
+# 词库分类: 其它
+# 词库描述: 猛禽王终结者献给绝命时刻吧吧友的礼物
+# 词条样例: 导弹兵、劫持犯、四管加农炮、冲锋车、火箭吉普车、生化导弹发射车
+# 解析词数: 159
+# 解析异常: 0
+
+阿尔法曙光轰炸机	a er fa shu guang hong zha ji	71
+爱国者导弹防御系统	ai guo zhe dao dan fang yu xi tong	106
+贝顿上校	bei dun shang xiao	62
+贝塔毒素	bei ta du su	117
+病毒炸弹	bing du zha dan	113
+兵营	bing ying	137
+补给堆	bu gei dui	66
+补给卡车	bu gei ka che	31
+补给站	bu ji zhan	138
+超级骇客	chao ji hai ke	18
+超级黑客	chao ji hei ke	19
+超级黑莲花	chao ji hei lian hua	20
+冲锋车	chong feng che	146
+穿甲弹	chuan jia dan	115
+崔克思博士	cui ke si bo shi	153
+导弹兵	dao dan bing	157
+导弹空中延迟性	dao dan kong zhong yan chi xing	10
+地道网络系统	di dao wang luo xi tong	135
+帝王坦克	di wang tan ke	34
+地狱火加农炮	di yu huo jia nong pao	33
+地狱火无人机	di yu huo wu ren ji	49
+电磁脉冲爱国者导弹系	dian ci mai chong ai guo zhe dao dan xi	104
+电磁脉冲炸弹	dian ci mai chong zha dan	4
+点杀	dian sha	51
+点杀伤	dian sha shang	52
+电子干扰坦克	dian zi gan rao tan ke	35
+毒素车	du su che	147
+毒素导弹兵	du su dao dan bing	139
+毒素地道网络系统	du su di dao wang luo xi tong	134
+毒素反抗军	du su fan kang jun	140
+反抗军	fan kang jun	158
+防御策略	fang yu ce lue	58
+飞弹防御兵	fei dan fang yu bing	64
+复仇者支援车	fu chou zhe zhi yuan che	84
+盖特机枪兵	gai te ji qiang bing	25
+盖特坦克	gai te tan ke	44
+工人	gong ren	141
+鬼魅炮艇机	gui mei pao ting ji	70
+骇客	hai ke	22
+悍马	han ma	85
+悍马车	han ma che	86
+核子反应炉	he zi fan ying lu	16
+核子加农炮	he zi jia nong pao	32
+核子米格	he zi mi ge	29
+核子炎黄	he zi yan huang	40
+核子炎黄坦克	he zi yan huang tan ke	39
+核子战神	he zi zhan shen	45
+黑客	hei ke	23
+黑莲花	hei lian hua	21
+黑市	hei shi	124
+红卫兵	hong wei bing	26
+轰炸策略	hong zha ce lue	59
+皇宫	huang gong	125
+火箭吉普车	huo jian ji pu che	145
+火力基地	huo li ji di	105
+火龙坦克	huo long tan ke	36
+机场	ji chang	100
+激光防御点	ji guang fang yu dian	87
+激光坦克	ji guang tan ke	73
+集束地雷	ji shu di lei	5
+伽码毒素	jia ma du su	116
+贾曼卡尔	jia man ka er	155
+驾驶员	jia shi yuan	91
+尖兵	jian bing	63
+将军技	jiang jun ji	121
+将军技能	jiang jun ji neng	122
+将军晋级	jiang jun jin ji	56
+劫持犯	jie chi fan	156
+紧急维修	jin ji wei xiu	68
+金牌骇客	jin pai hai ke	2
+金牌黑客	jin pai hei ke	3
+精英	jing ying	119
+救护车	jiu hu che	75
+军火商	jun huo shang	136
+卡曼契	ka man qi	96
+卡曼契直升机	ka man qi zhi sheng ji	97
+科赛德王子	ke sai de wang zi	151
+恐怖分子	kong bu fen zi	154
+空投补给平台	kong tou bu gei ping tai	103
+空投补给站	kong tou bu ji zhan	102
+空投传单	kong tou chuan dan	69
+老兵	lao bing	120
+雷达车	lei da che	126
+镭射防御塔	lei she fang yu ta	74
+冷融合反应炉	leng rong he fan ying lu	109
+离子炮	li zi pao	101
+凌将军	ling jiang jun	9
+掠夺者坦克	lue duo zhe tan ke	127
+螺旋直升机	luo xuan zhi sheng ji	28
+埋伏反抗军	mai fu fan kang jun	118
+美国	mei guo	112
+猛禽王战机	meng qin wang zhan ji	93
+猛禽战机	meng qin zhan ji	95
+米格战机	mi ge zhan ji	30
+面杀	mian sha	53
+面杀伤	mian sha shang	54
+秒杀	miao sha	50
+帕拉丁坦克	pa la ding tan ke	89
+破坏者	po huai zhe	142
+前哨监听车	qian shao jian ting che	38
+全球解放军	quan qiu jie fang jun	159
+圈套炸弹	quan tao zha dan	128
+闪光弹	shan guang dan	61
+赏金猎人	shang jin lie ren	1
+生化导弹发射车	sheng hua dao dan fa she che	144
+生化死雨风暴	sheng hua si yu feng bao	123
+升级	sheng ji	114
+圣骑士坦克	sheng qi shi tan ke	88
+视野策略	shi ye ce lue	57
+十字军坦克	shi zi jun tan ke	90
+曙光轰炸机	shu guang hong zha ji	94
+四管加农炮	si guan jia nong pao	148
+思想广播塔	si xiang guang bo ta	13
+思想强化中心	si xiang qiang hua zhong xin	14
+坦克猎手	tan ke lie shou	24
+陶将军	tao jiang jun	8
+天蝎坦克	tian xie tan ke	149
+突击螺旋直升机	tu ji luo xuan zhi sheng ji	27
+突击前哨车	tu ji qian shao che	37
+突击运兵车	tu ji yun bing che	42
+推土机	tui tu ji	72
+网络中心	wang luo zhong xin	11
+微波坦克	wei bo tan ke	77
+卫星入侵	wei xing ru qin	12
+无人哨兵机	wu ren shao bing ji	76
+无人侦察机	wu ren zhen cha ji	79
+武装暴民	wu zhuang bao min	150
+武装运输直升机	wu zhuang yun shu zhi sheng ji	80
+武装支奴干	wu zhuang zhi nu gan	81
+冼将军	xian jiang jun	7
+先进核子反应炉	xian jin he zi fan ying lu	15
+先进冷融反应炉	xian jin leng rong fan ying lu	107
+先进冷融合反应炉	xian jin leng rong he fan ying lu	108
+先进炸药陷阱	xian jin zha yao xian jing	17
+小型蜂型机	xiao xing feng xing ji	47
+炎黄坦克	yan huang tan ke	41
+隐形轰炸机	yin xing hong zha ji	98
+隐形卡曼契	yin xing ka man qi	92
+游骑兵	you qi bing	65
+云爆弹	yun bao dan	67
+运输直升机	yun shu zhi sheng ji	82
+炸弹卡车	zha dan ka che	143
+战车工厂	zhan che gong chang	111
+战斗巴士	zhan dou ba shi	130
+战斗摩托车	zhan dou mo tuo che	129
+战斧飞弹	zhan fu fei dan	78
+战俘营	zhan fu ying	99
+占领升级	zhan ling sheng ji	60
+战略中心	zhan lue zhong xin	110
+战神坦克	zhan shen tan ke	46
+侦查无人机	zhen cha wu ren ji	48
+针刺飞弹	zhen ci fei dan	132
+针刺飞弹阵地	zhen ci fei dan zhen di	133
+指挥中心	zhi hui zhong xin	131
+支奴干运输机	zhi nu gan yun shu ji	83
+装甲运兵车	zhuang jia yun bing che	43
+庄斯将军	zhuang si jiang jun	152
+资金不足	zi jin bu zu	55
+自走炮	zi zou pao	6

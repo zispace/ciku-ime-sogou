@@ -1,0 +1,47 @@
+# 词库名称: lol常用词库
+# 词库分类: 其它
+# 词库描述: 玩lol时常用短语，撸者必装。（词条可能不是很丰富，但实用的都写下去了）
+# 词条样例: 守家、大龙眼、打野、破败、一波
+# 解析词数: 40
+# 解析异常: 0
+
+大龙	da long	34
+大龙眼	da long yan	35
+大圣杯	da sheng bei	5
+打野	da ye	23
+打野刀	da ye dao	25
+打野来抓	da ye lai zhua	13
+蛋刀	dan dao	28
+灯笼	deng long	8
+堆肉	dui rou	19
+多兰	duo lan	24
+附魔	fu mo	20
+辅助	fu zhu	38
+工资装	gong zi zhuang	3
+好好打	hao hao da	17
+红叉	hong cha	27
+黄叉	huang cha	26
+开黑	kai hei	12
+开团	kai tuan	32
+帽子	mao zi	22
+冥火	ming huo	7
+炮娘	pao niang	1
+破败	po bai	29
+沙漏	sha lou	21
+上单	shang dan	40
+时光	shi guang	18
+守家	shou jia	30
+刷兵	shua bing	4
+提百万	ti bai wan	2
+偷塔	tou ta	14
+网络卡	wang luo ka	11
+无尽	wu jin	15
+吸血枪	xi xue qiang	9
+小龙	xiao long	33
+小龙眼	xiao long yan	36
+小圣杯	xiao sheng bei	6
+小书	xiao shu	10
+一波	yi bo	31
+饮血	yin xue	16
+中单	zhong dan	39
+走位	zou wei	37

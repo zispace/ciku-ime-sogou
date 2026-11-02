@@ -1,0 +1,22 @@
+# 词库名称: 网游-魔龙战记
+# 词库分类: 其它
+# 词库描述: 《魔龙战纪》是厦门御风行历时两年开发龙游天下运营的一款日式幻想风格的3DMMORPG
+# 词条样例: 水晶魔龙、战士、术士、血族、精灵、尼尔大陆
+# 解析词数: 15
+# 解析异常: 0
+
+暗精灵	an jing ling	5
+贝雷斯	bei lei si	1
+法师	fa shi	11
+精灵	jing ling	6
+尼尔大陆	ni er da lu	4
+骑士	qi shi	13
+人类	ren lei	9
+兽人	shou ren	8
+术士	shu shi	10
+水晶魔龙	shui jing mo long	15
+血族	xue zu	7
+游侠	you xia	12
+远古龙族	yuan gu long zu	2
+战士	zhan shi	14
+祖龙	zu long	3

@@ -1,0 +1,19 @@
+# 词库名称: 罪恶都市
+# 词库分类: 其它
+# 词库描述: 罪恶都市专用用语
+# 词条样例: 罪恶都市、联机、备份、游戏、任务
+# 解析词数: 12
+# 解析异常: 0
+
+备份	bei fen	3
+导入	dao ru	4
+服务器	fu wu qi	11
+服务器脚本	fu wu qi jiao ben	2
+脚本	jiao ben	6
+截图	jie tu	1
+联机	lian ji	10
+人物	ren wu	9
+任务	ren wu	8
+游戏	you xi	7
+战队	zhan dui	5
+罪恶都市	zui e du shi	12

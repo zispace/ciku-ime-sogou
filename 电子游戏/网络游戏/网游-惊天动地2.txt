@@ -1,0 +1,20 @@
+# 词库名称: 网游-惊天动地2
+# 词库分类: 其它
+# 词库描述: 《惊天动地Ⅱ》是上海摩力游历时3年，利用创新次世代3D引擎精心制作的3D科幻动作格斗网游
+# 词条样例: 沙鲁族、技能、天使武装者、洛基族、裂魔人
+# 解析词数: 13
+# 解析异常: 0
+
+地藏族	di zang zu	13
+古武者	gu wu zhe	12
+技能	ji neng	11
+迦兰土著种族	jia lan tu zhu zhong zu	1
+晶甲	jing jia	10
+裂魔人	lie mo ren	9
+龙骑士	long qi shi	8
+洛基族	luo ji zu	7
+肉身	rou shen	6
+沙鲁族	sha lu zu	5
+圣光术士	sheng guang shu shi	4
+天使武装者	tian shi wu zhuang zhe	3
+言法尊	yan fa zun	2

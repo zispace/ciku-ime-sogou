@@ -1,0 +1,297 @@
+# 词库名称: 丝之歌
+# 词库分类: 其他
+# 词库描述: 丝之歌词库
+# 词条样例: 圣堡、骸冢、髓骨洞窟、猎者小径、沙噬虫道、深渊
+# 解析词数: 290
+# 解析异常: 0
+
+阿布索伦织巢	a bu suo lun zhi chao	274
+阿特拉织巢	a te la zhi chao	276
+矮鸦虫	ai ya chong	163
+巴洛	ba luo	196
+巴纳克	ba na ke	32
+白愈厅	bai yu ting	237
+暴君讨伐	bao jun tao fa	216
+暴怒兽蝇	bao nu shou ying	177
+爆燃囊	bao ran nang	150
+爆燃燧甲	bao ran sui jia	205
+被放逐的格尔	bei fang zhu de ge er	172
+边陲守望者	bian chui shou wang zhe	92
+边陲岩洞	bian chui yan dong	38
+编织者	bian zhi zhe	189
+编织者雕像	bian zhi zhe diao xiang	63
+冰晶脉窟	bing jing mai ku	266
+裁决者幼虫	cai jue zhe you chong	100
+裁丝疯匠	cai si feng jiang	142
+残暴的兽蝇	can bao de shou ying	178
+苍白油	cang bai you	24
+苍湖	cang hu	250
+草娃娃	cao wa wa	171
+忏悔老者	chan hui lao zhe	69
+忏悔室	chan hui shi	80
+朝圣者憩所	chao sheng zhe qi suo	281
+赤红忆境	chi hong yi jing	273
+崇高圣母灵丝	chong gao sheng mu ling si	40
+纯净核心	chun jing he xin	85
+纯净花环	chun jing hua huan	33
+磁石骰	ci shi tou	98
+次席戍卫	ci xi shu wei	74
+磁悬岩	ci xuan yan	50
+翠庭	cui ting	247
+大熔釜	da rong fu	245
+大议厅	da yi ting	232
+怠惰之钥	dai duo zhi yao	66
+登极握爪	deng ji wo zhua	59
+蒂普皮尔	di pu pi er	134
+蒂普送货员	di pu song huo yuan	222
+第十二席建筑师	di shi er xi jian zhu shi	84
+地图姐	di tu jie	223
+低语书库	di yu shu ku	236
+电荷巢穴	dian he chao xue	269
+钉刺	ding ci	10
+二段跳	er duan tiao	183
+纺洛	fang luo	290
+纺洛珍馐	fang luo zhen xiu	146
+飞毛腿斯威夫特	fei mao tui si wei fu te	166
+废鸣管风琴	fei ming guan feng qin	254
+费耶山	fei ye shan	268
+飞针冲刺	fei zhen chong ci	103
+飞针索	fei zhen suo	102
+腐安乡	fu an xiang	253
+腐囊召唤令	fu nang zhao huan ling	124
+符文之怒	fu wen zhi nu	67
+腐殖渠	fu zhi qu	251
+腐汁泽	fu zhi ze	255
+钢棘	gang ji	9
+高等生灵	gao deng sheng ling	55
+高庭	gao ting	233
+高鸦虫	gao ya chong	164
+格林德尔	ge lin de er	203
+骨卷轴	gu juan zhou	167
+骸底镇	hai di zhen	287
+骸冢	hai zhong	286
+黑寡妇	hei gua fu	141
+弧爪	hu zhao	169
+花王尼莱斯	hua wang ni lai si	112
+花芯	hua xin	120
+花芯仪式	hua xin yi shi	117
+幻羽披风	huan yu pi feng	184
+荒沼翼主	huang zhao yi zhu	162
+灰根	hui gen	110
+灰蕨	hui jue	111
+灰色忆痕	hui se yi hen	91
+灰沼	hui zhao	264
+火灵竹丛	huo ling zhu cong	258
+棘刺手环	ji ci shou huan	11
+疾风步	ji feng bu	191
+吉莉	ji li	170
+寄生手术	ji sheng shou shu	152
+机枢核心	ji shu he xin	234
+机枢舞者	ji shu wu zhe	75
+机心	ji xin	73
+机心部件	ji xin bu jian	72
+畸芽	ji ya	109
+记忆晶石	ji yi jing shi	53
+纪元终章	ji yuan zhong zhang	37
+加蒙德	jia meng de	199
+甲木林	jia mu lin	260
+甲壳碎片	jia qiao sui pian	217
+监工兄弟西格尼斯格隆	jian gong xiong di xi ge ni si ge long	194
+见识雅纳碧的天才手法	jian shi ya na bi de tian cai shou fa	156
+简易钥匙	jian yi yao shi	212
+建筑师教堂	jian zhu shi jiao tang	82
+教堂侍女	jiao tang shi nv	229
+净界花环	jing jie hua huan	34
+巨扉圣门	ju fei sheng men	241
+剧台	ju tai	235
+巨型螺蝇	ju xing luo ying	104
+掘洞钻	jue dong zuan	86
+卡恩织巢	ka en zhi chao	277
+卡拉卡格胖子	ka la ka ge pang zi	87
+卡拉卡沙川	ka la ka sha chuan	271
+看守者	kan shou zhe	41
+克拉特	ke la te	160
+克鲁尔班金	ke lu er ban jin	8
+壳木林	ke mu lin	259
+壳囊	ke nang	44
+壳网卡汗	ke wang ka han	93
+壳王之心	ke wang zhi xin	1
+蕾丝	lei si	195
+炼金术师奇洛托	lian jin shu shi qi luo tuo	49
+猎人之心	lie ren zhi xin	173
+猎手披风	lie shou pi feng	185
+猎者小径	lie zhe xiao jing	279
+灵思风暴	ling si feng bao	151
+灵丝轴碎片	ling si zhou sui pian	96
+流浪者披风	liu lang zhe pi feng	186
+留声机	liu sheng ji	129
+洛迪	luo di	204
+洛姆	luo mu	83
+绿王子	lv wang zi	7
+迷瘴	mi zhang	256
+面具制作师	mian ju zhi zuo shi	54
+末代裁决者	mo dai cai jue zhe	101
+默格林织巢	mo ge lin zhi chao	252
+蘑菇先生	mo gu xian sheng	221
+苜鹿	mu lu	2
+拟态睡莲	ni tai shui lian	3
+念珠	nian zhu	218
+念珠朝圣者	nian zhu chao sheng zhe	113
+念珠串装机器	nian zhu chuan zhuang ji qi	115
+念珠窃贼	nian zhu qie zei	220
+努努	nu nu	201
+女猎手	nv lie shou	29
+女巫教堂	nv wu jiao tang	106
+帕沃	pa wo	137
+叛教之钥	pan jiao zhi yao	64
+佩珀	pei po	225
+皮尔	pi er	13
+皮尔比	pi er bi	226
+潜钟	qian zhong	188
+怯懦朝圣者	qie nuo chao sheng zhe	228
+曲镰	qu lian	168
+熔炉之女	rong lu zhi nv	197
+熔岩钟	rong yan zhong	193
+赛斯	sai si	155
+三重镖	san chong biao	161
+三叶草舞者	san ye cao wu zhe	4
+沙克拉	sha ke la	224
+沙噬虫	sha shi chong	105
+沙噬虫道	sha shi chong dao	278
+珊瑚海	shan hu hai	94
+珊瑚尖塔	shan hu jian ta	270
+深邃挽歌	shen sui wan ge	175
+深坞	shen wu	283
+深渊	shen yuan	275
+圣堡	sheng bao	289
+圣堡工厂	sheng bao gong chang	246
+圣堡温泉	sheng bao wen quan	239
+圣堡钟道	sheng bao zhong dao	238
+圣歌盟地	sheng ge meng di	242
+圣歌音筒	sheng ge yin tong	126
+圣脉枢管	sheng mai shu guan	79
+圣母卵	sheng mu luan	26
+生衍石	sheng yan shi	97
+圣咏殿	sheng yong dian	240
+圣咏音筒	sheng yong yin tong	127
+生质液茧	sheng zhi ye jian	42
+生质液瓶	sheng zhi ye ping	47
+生质液腺	sheng zhi ye xian	46
+失格大厨卢戈利	shi ge da chu lu ge li	12
+蚀阶	shi jie	272
+失落翠庭	shi luo cui ting	6
+噬丝蛆	shi si qu	148
+兽甲碎片	shou jia sui pian	43
+守望者忆痕	shou wang zhe yi hen	25
+手续费仙人	shou xu fei xian ren	114
+兽蝇	shou ying	179
+双生之心	shuang sheng zhi xin	5
+丝弹	si dan	52
+斯金克斯	si jin ke si	14
+斯卡尔歌后卡梅丽塔	si ka er ge hou ka mei li ta	176
+斯卡尔禁卫龙牙哥	si ka er jin wei long ya ge	207
+撕裂者修女	si lie zhe xiu nv	119
+私人温泉	si ren wen quan	128
+斯提金	si ti jin	19
+斯提克斯	si ti ke si	15
+丝之矛	si zhi mao	215
+丝咒	si zhou	187
+送货员	song huo yuan	139
+苏拉	su la	211
+速射索	su she suo	17
+髓骨洞窟	sui gu dong ku	284
+燧晶	sui jing	206
+碎裂者长姊	sui lie zhe zhang zi	118
+碎片包	sui pian bao	147
+燧石板	sui shi ban	57
+苔栖乡	tai qi xiang	285
+苔藓德鲁伊	tai xian de lu yi	214
+苔藓洞穴	tai xian dong xue	288
+天才手法	tian cai shou fa	157
+跳蚤节	tiao zao jie	248
+跳蚤旅团	tiao zao lv tuan	200
+跳蚤蜜酿	tiao zao mi niang	149
+投掷环战环	tou zhi huan zhan huan	18
+颓败教堂	tui bai jiao tang	107
+亡虫囊	wang chong nang	45
+伟大的格洛	wei da de ge luo	23
+维修室弗利克	wei xiu shi fu li ke	227
+沃葛	wo ge	28
+蜗牛萨满	wo niu sa man	22
+无名镇	wu ming zhen	243
+巫女	wu nv	154
+巫妪纹章	wu yu wen zhang	153
+物质库	wu zhi ku	130
+先祖技艺	xian zu ji yi	81
+小偷	xiao tou	219
+小偷商人	xiao tou shang ren	202
+谢尔玛	xie er ma	208
+辛德里尔织巢	xin de li er zhi chao	280
+蓄力斩	xu li zhan	99
+虚面救世主	xu mian jiu shi zhu	210
+雪灵山	xue ling shan	267
+雪灵之主	xue ling zhi zhu	56
+寻宝者拾荒奇	xun bao zhe shi huang qi	131
+寻虫启示	xun chong qi shi	138
+鸦虫	ya chong	165
+鸦虫湖	ya chong hu	263
+鸦虫教父	ya chong jiao fu	143
+鸦虫陪审员	ya chong pei shen yuan	144
+鸦虫审判庭	ya chong shen pan ting	145
+鸦虫召唤令	ya chong zhao huan ling	123
+鸦虫钟巢	ya chong zhong chao	122
+雅纳碧	ya na bi	159
+腌淤秽蛆	yan yu hui qu	36
+摇篮圣所	yao lan sheng suo	244
+遥视仪	yao shi yi	125
+异端之钥	yi duan zhi yao	65
+忆痕	yi hen	121
+忆境纪念盒	yi jing ji nian he	230
+忆廊	yi lang	231
+医生	yi sheng	158
+医师	yi shi	77
+易碎墙壁	yi sui qiang bi	21
+银光铃铛	yin guang ling dang	140
+隐秘猎手	yin mi lie shou	174
+硬果壳	ying guo ke	90
+英雄忆痕	ying xiong yi hen	95
+尤玛	you ma	89
+尤玛玛	you ma ma	88
+幼兽	you shou	27
+幽影	you ying	16
+渔夫里德	yu fu li de	133
+淤秽蛆	yu hui qu	35
+育母	yu mu	71
+育母幼虫	yu mu you chong	70
+育母之眼	yu mu zhi yan	62
+狱卒蝇笼子哥	yu zu ying long zi ge	68
+原初罪者	yuan chu zui zhe	61
+远野	yuan ye	282
+原罪者	yuan zui zhe	60
+再寻商贾	zai xun shang gu	31
+赞戈助手	zan ge zhu shou	48
+蚤托邦	zao tuo bang	249
+扎扎	zha zha	198
+沼蛆	zhao qu	20
+针徽	zhen hui	51
+针姬	zhen ji	180
+针匠普林尼	zhen jiang pu lin ni	135
+织光仪	zhi guang yi	58
+指挥家	zhi hui jia	76
+织姬	zhi ji	181
+织女虫	zhi nv chong	182
+制造金属	zhi zao jin shu	192
+织者雕像	zhi zhe diao xiang	108
+直针	zhi zhen	209
+钟道兽	zhong dao shou	213
+钟殿	zhong dian	190
+终界站	zhong jie zhan	39
+钟居钥匙	zhong ju yao shi	136
+中途酒馆	zhong tu jiu guan	262
+钟心镇	zhong xin zhen	261
+钟之隐者	zhong zhi yin zhe	132
+朱比拉娜	zhu bi la na	30
+蛛攀术	zhu pan shu	116
+自动机	zi dong ji	78
+罪石牢狱	zui shi lao yu	265
+罪途	zui tu	257

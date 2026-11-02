@@ -1,0 +1,114 @@
+# 词库名称: 网游-烽火大唐
+# 词库分类: 其它
+# 词库描述: 《烽火大唐》是一款以盛唐为背景的3D武侠史诗题材MMORPG
+# 词条样例: 长安传旨、长安降福瑞、长安武场、大漠龙虎斗、灯谜会、帝陵护宝
+# 解析词数: 107
+# 解析异常: 0
+
+爱拼才会赢	ai pin cai hui ying	107
+百花	bai hua	106
+帮会驻地	bang hui zhu di	105
+北山猎苑	bei shan lie yuan	104
+镖局	biao ju	1
+搏杀千古名	bo sha qian gu ming	103
+藏剑魅影	cang jian mei ying	101
+藏剑山庄	cang jian shan zhuang	102
+长安传旨	chang an chuan zhi	100
+长安降福瑞	chang an jiang fu rui	99
+长安武场	chang an wu chang	98
+除暴安良护九州	chu bao an liang hu jiu zhou	97
+闯关夺宝显身手	chuang guan duo bao xian shen shou	96
+大漠龙虎斗	da mo long hu dou	95
+荡平东突厥	dang ping dong tu jue	94
+灯谜会	deng mi hui	93
+帝陵护宝	di ling hu bao	92
+东渡之战	dong du zhi zhan	91
+东征殿后	dong zheng dian hou	90
+斗神	dou shen	89
+夺回	duo hui	88
+访贤清风观	fang xian qing feng guan	87
+飞将	fei jiang	86
+封喉谷战场	feng hou gu zhan chang	85
+风雅颂	feng ya song	84
+副本大全	fu ben da quan	82
+赴任援罗成	fu ren yuan luo cheng	83
+父子守辽东	fu zi shou liao dong	81
+护腰	hu yao	80
+幻武晶洞	huan wu jing dong	79
+活动任务	huo dong ren wu	78
+技能套装	ji neng tao zhuang	77
+肩胛	jian jia	76
+剑尊	jian zun	75
+剿灭东突厥斥	jiao mie dong tu jue chi	74
+静寂岭	jing ji ling	73
+军需任务	jun xu ren wu	72
+盔甲	kui jia	71
+琅琊封印	lang ya feng yin	70
+琅琊福地	lang ya fu di	69
+琅琊秘窟	lang ya mi ku	68
+立功见圣主	li gong jian sheng zhu	67
+力战克强敌	li zhan ke qiang di	66
+练功房	lian gong fang	65
+龙宫斗技场	long gong dou ji chang	64
+龙骸寻宝	long hai xun bao	63
+鹿皮表情义	lu pi biao qing yi	62
+乱世救遗孤	luan shi jiu yi gu	61
+邙山战场	mang shan zhan chang	3
+美人慕英雄	mei ren mu ying xiong	60
+溟海之渊	ming hai zhi yuan	2
+墨家禁地	mo jia jin di	59
+南山猎苑	nan shan lie yuan	58
+鹏程万里	peng cheng wan li	57
+平乱高句丽	ping luan gao gou li	56
+千里劫杀	qian li jie sha	55
+前哨战役	qian shao zhan yi	54
+求援赴长安	qiu yuan fu chang an	53
+群雄逐擂	qun xiong zhu lei	52
+任务套装	ren wu tao zhuang	51
+溶岩洞	rong yan dong	49
+熔岩洞	rong yan dong	50
+商队有玄虚	shang dui you xuan xu	48
+上林苑	shang lin yuan	47
+上林苑溜马	shang lin yuan liu ma	46
+神机	shen ji	45
+圣主得玉玺	sheng zhu de yu xi	44
+十八反王	shi ba fan wang	43
+十殿阎罗	shi dian yan luo	42
+世绩授妙计	shi ji shou miao ji	41
+收伏巴蜀盗	shou fu ba shu dao	40
+属性套装	shu xing tao zhuang	39
+太原戏院	tai yuan xi yuan	38
+挑战自我	tiao zhan zi wo	37
+铁牢监狱	tie lao jian yu	36
+头盔	tou kui	35
+突袭漠北	tu xi mo bei	34
+腿甲	tui jia	33
+瓦岗寨活动	wa gang zhai huo dong	32
+腕甲	wan jia	29
+万里劫杀	wan li jie sha	31
+万兽山庄	wan shou shan zhuang	30
+王陵武器库	wang ling wu qi ku	28
+喂养宠物	wei yang chong wu	27
+武器	wu qi	26
+武圣	wu sheng	25
+香君贺寿求果洒	xiang jun he shou qiu guo sa	24
+邪帝舍利	xie di she li	23
+兴唐任务	xing tang ren wu	22
+雪中送炭抗蛮夷	xue zhong song tan kang man yi	20
+靴子	xue zi	21
+巡城任务	xun cheng ren wu	19
+巡游任务	xun you ren wu	18
+巡游天下	xun you tian xia	17
+杨公宝藏	yang gong bao zang	16
+迎战西突厥	ying zhan xi tu jue	15
+游戏套装	you xi tao zhuang	14
+游戏装备	you xi zhuang bei	13
+御林苑	yu lin yuan	12
+远威	yuan wei	11
+月光宝盒	yue guang bao he	10
+丈夫行侠义	zhang fu xing xia yi	9
+志当存高远	zhi dang cun gao yuan	5
+职业技能	zhi ye ji neng	8
+职业介绍	zhi ye jie shao	7
+职业套装	zhi ye tao zhuang	6
+驻守雁门关	zhu shou yan men guan	4

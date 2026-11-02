@@ -1,0 +1,125 @@
+# 词库名称: 植物大战僵尸（大全集）
+# 词库分类: 其它
+# 词库描述: 绝对全套！
+# 词条样例: 植物、豌豆射手、向日葵、大嘴花、双发射手、阳光菇
+# 解析词数: 118
+# 解析异常: 0
+
+伴舞僵尸	ban wu jiang shi	58
+贝贝草	bei bei cao	18
+蹦极僵尸	beng ji jiang shi	47
+冰车僵尸	bing che jiang shi	55
+冰瓜	bing gua	72
+冰脑僵尸	bing nao jiang shi	7
+草耙	cao pa	35
+禅境花园	chan jing hua yuan	40
+缠绕水草	chan rao shui cao	97
+撑杆僵尸	cheng gan jiang shi	64
+池塘车	chi tang che	36
+磁力菇	ci li gu	85
+大喷菇	da pen gu	106
+大蒜	da suan	80
+大蒜天使	da suan tian shi	20
+大嘴花	da zui hua	110
+戴夫	dai fu	39
+胆小菇	dan xiao gu	103
+地刺	di ci	95
+地刺王	di ci wang	70
+读报僵尸	du bao jiang shi	62
+督战僵尸	du zhan jiang shi	5
+肥料	fei liao	24
+橄榄球僵尸	gan lan qiu jiang shi	60
+高坚果	gao jian guo	93
+格数扩充	ge shu kuo chong	37
+灌木战士	guan mu zhan shi	15
+海蘑菇	hai mo gu	92
+海豚僵尸	hai tun jiang shi	53
+寒冰菇	han bing gu	102
+寒冰射手	han bing she shou	111
+花盆	hua pen	83
+毁灭菇	hui mie gu	101
+火爆辣椒	huo bao la jiao	96
+火炬树桩	huo ju shu zhuang	94
+机枪射手	ji qiang she shou	76
+伽刚特尔	jia gang te er	44
+坚果包扎术	jian guo bao za shu	33
+坚果墙	jian guo qiang	113
+僵尸	jiang shi	117
+僵王博士	jiang wang bo shi	42
+娇阳花	jiao yang hua	16
+金盏花	jin zhan hua	78
+救生圈僵尸	jiu sheng quan jiang shi	57
+卷心菜投手	juan xin cai tou shou	84
+咖啡豆	ka fei dou	81
+恐怖僵尸	kong bu jiang shi	9
+矿工僵尸	kuang gong jiang shi	50
+兰花	lan hua	13
+雷蘑菇	lei mo gu	19
+裂荚射手	lie jia she shou	88
+留声机	liu sheng ji	30
+龙蒺藜	long ji li	23
+路灯花	lu deng hua	91
+路障僵尸	lu zhang jiang shi	65
+魅惑菇	mei huo gu	104
+模仿者	mo fang zhe	68
+蘑菇园	mo gu yuan	28
+墓碑吞噬者	mu bei tun shi zhe	105
+南瓜头	nan gua tou	86
+年度版	nian du ban	2
+黏液囊	nian ye nang	21
+普通僵尸	pu tong jiang shi	67
+气球僵尸	qi qiu jiang shi	51
+旗帜僵尸	qi zhi jiang shi	66
+潜水僵尸	qian shui jiang shi	56
+三线射手	san xian she shou	98
+三叶草	san ye cao	89
+杀虫剂	sha chong ji	31
+商店	shang dian	38
+石果子	shi guo zi	22
+双发射手	shuang fa she shou	109
+双子向日葵	shuang zi xiang ri kui	75
+水壶	shui hu	32
+睡莲	shui lian	100
+水盆	shui pen	12
+水族馆	shui zu guan	27
+藤大爷	teng da ye	14
+梯子僵尸	ti zi jiang shi	46
+跳跳僵尸	tiao tiao jiang shi	49
+铁桶僵尸	tie tong jiang shi	63
+铁栅门僵尸	tie zha men jiang shi	61
+投石车僵尸	tou shi che jiang shi	45
+土豆雷	tu dou lei	112
+图鉴	tu jian	41
+豌豆射手	wan dou she shou	116
+豌豆射手僵尸	wan dou she shou jiang shi	6
+玩偶匣僵尸	wan ou xia jiang shi	52
+网球僵尸	wang qiu jiang shi	4
+窝瓜	wo gua	99
+蜗牛	wo niu	26
+屋顶推车	wu ding tui che	34
+巫婆僵尸	wu po jiang shi	10
+舞狮僵尸队	wu shi jiang shi dui	3
+舞王僵尸	wu wang jiang shi	59
+西瓜投手	xi gua tou shou	77
+吸金磁	xi jin ci	71
+仙人掌	xian ren zhang	90
+香蒲	xiang pu	73
+向日葵	xiang ri kui	115
+小鬼僵尸	xiao gui jiang shi	43
+小喷菇	xiao pen gu	108
+雪橇僵尸小队	xue qiao jiang shi xiao dui	54
+雪人僵尸	xue ren jiang shi	48
+阳光菇	yang guang gu	107
+杨桃	yang tao	87
+叶子保护伞	ye zi bao hu san	79
+英尺	ying chi	1
+樱桃炸弹	ying tao zha dan	114
+忧郁蘑菇	you yu mo gu	74
+玉米加农炮	yu mi jia nong pao	69
+玉米投手	yu mi tou shou	82
+园艺手套	yuan yi shou tao	29
+智慧树	zhi hui shu	25
+植物	zhi wu	118
+中国竹子	zhong guo zhu zi	17
+种植僵尸	zhong zhi jiang shi	8
+纵火僵尸	zong huo jiang shi	11

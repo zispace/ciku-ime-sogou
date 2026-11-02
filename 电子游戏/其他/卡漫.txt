@@ -1,0 +1,12 @@
+# 词库名称: 卡漫
+# 词库分类: 其它
+# 词库描述: 人物
+# 词条样例: 所有动漫人物、不同的动漫人物、人物特性、人物上传、人物习性
+# 解析词数: 5
+# 解析异常: 0
+
+不同的动漫人物	bu tong de dong man ren wu	4
+人物上传	ren wu shang chuan	2
+人物特性	ren wu te xing	3
+人物习性	ren wu xi xing	1
+所有动漫人物	suo you dong man ren wu	5

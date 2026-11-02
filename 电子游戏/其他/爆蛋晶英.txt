@@ -1,0 +1,18 @@
+# 词库名称: 爆蛋晶英
+# 词库分类: 其它
+# 词库描述: 国产网络人气动漫
+# 词条样例: 泰瑞尔、大天使、无脸男、晶英、风暴英雄
+# 解析词数: 11
+# 解析异常: 0
+
+爆蛋	bao dan	9
+爆蛋晶英	bao dan jing ying	11
+爆式幽默	bao shi you mo	10
+大天使	da tian shi	1
+风暴英雄	feng bao ying xiong	7
+吉姆雷诺	ji mu lei nuo	6
+晶英	jing ying	8
+雷叔	lei shu	2
+泰瑞尔	tai rui er	5
+无脸男	wu lian nan	3
+伊利丹	yi li dan	4

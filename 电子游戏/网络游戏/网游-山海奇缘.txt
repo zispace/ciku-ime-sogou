@@ -1,0 +1,31 @@
+# 词库名称: 网游-山海奇缘
+# 词库分类: 其它
+# 词库描述: 《山海奇缘》是一款由上海禹硕游戏运营的一款2D回合MMORPG
+# 词条样例: 海底、剑灵、陵墓、平原、五行、仙宫
+# 解析词数: 24
+# 解析异常: 0
+
+城市	cheng shi	24
+村落	cun luo	23
+地穴	di xue	22
+符箓宗	fu lu zong	21
+海底	hai di	20
+幻境	huan jing	19
+火山	huo shan	18
+剑豪	jian hao	17
+剑灵	jian ling	16
+巨灵	ju ling	15
+陵墓	ling mu	14
+罗刹	luo cha	13
+密林	mi lin	12
+平原	ping yuan	11
+山地	shan di	10
+天王宗	tian wang zong	9
+五行	wu xing	8
+五行宗	wu xing zong	7
+仙宫	xian gong	6
+雪域	xue yu	5
+阴阳	yin yang	4
+幽冥	you ming	3
+御剑宗	yu jian zong	2
+真言	zhen yan	1

@@ -1,0 +1,89 @@
+# 词库名称: 武魂
+# 词库分类: 其它
+# 词库描述: 关于武魂的一些资料
+# 词条样例: 蜀山、七煞、蝶花谷、蜀山剑派、鸣沙山、拜火密室
+# 解析词数: 82
+# 解析异常: 0
+
+阿罗本教主	a luo ben jiao zhu	24
+艾丽	ai li	23
+巴国宝库	ba guo bao ku	48
+巴国迷城	ba guo mi cheng	49
+拜火密室	bai huo mi shi	66
+百晓生	bai xiao sheng	21
+白衣书生	bai yi shu sheng	22
+保剑锋	bao jian feng	19
+包如屠	bao ru tu	20
+冰火荒原	bing huo huang yuan	42
+财神	cai shen	18
+长安	chang an	60
+常富贵	chang fu gui	17
+陈巧言	chen qiao yan	15
+陈战	chen zhan	14
+成都	cheng du	51
+程风驰	cheng feng chi	12
+成佩	cheng pei	13
+达摩洞	da mo dong	37
+戴大福	dai da fu	11
+戴江	dai jiang	10
+刀锋镇	dao feng zhen	65
+点卡公证员	dian ka gong zheng yuan	9
+蝶花	die hua	81
+蝶花谷	die hua gu	75
+东海归墟	dong hai gui xu	33
+独夫心	du fu xin	25
+毒瘴林	du zhang lin	45
+高昌壁	gao chang bi	64
+古君奇	gu jun qi	8
+鬼夜哭	gui ye ku	27
+还梦谷	hai meng gu	55
+还梦深渊	hai meng shen yuan	56
+海爷	hai ye	7
+韩多贯	han duo guan	6
+寒晶池	han jing chi	38
+户部侍郎	hu bu shi lang	5
+华梅	hua mei	4
+花田村	hua tian cun	47
+黄帝陵	huang di ling	58
+讳剑山庄	hui jian shan zhuang	61
+惠寿堂	hui shou tang	3
+火焰山	huo yan shan	67
+技能是	ji neng shi	2
+蒋酬勤	jiang chou qin	1
+流沙监狱	liu sha jian yu	68
+龙纹装备	long wen zhuang bei	32
+楼兰国	lou lan guo	43
+洛洄岛	luo hui dao	35
+马崽驿	ma zai yi	57
+灭世套装	mie shi tao zhuang	29
+鸣沙山	ming sha shan	69
+南宫时间	nan gong shi jian	59
+七煞	qi sha	76
+七煞教	qi sha jiao	73
+千秋国	qian qiu guo	62
+青山城	qing shan cheng	52
+如意珠	ru yi zhu	28
+少林	shao lin	78
+少林寺	shao lin si	71
+神机雷	shen ji lei	26
+始皇陵墓	shi huang ling mu	63
+蜀南竹林	shu nan zhu lin	50
+蜀山	shu shan	77
+蜀山剑派	shu shan jian pai	70
+塔林	ta lin	36
+万象城	wan xiang cheng	46
+卧龙山庄	wo long shan zhuang	41
+武魂	wu hun	82
+无畏套装	wu wei tao zhuang	30
+玄冰	xuan bing	80
+玄冰门	xuan bing men	74
+轩辕幻境	xuan yuan huan jing	53
+轩辕冢	xuan yuan zhong	54
+血枫林	xue feng lin	34
+野象谷	ye xiang gu	44
+阴山下	yin shan xia	39
+影月	ying yue	79
+影月山庄	ying yue shan zhuang	72
+瀛洲	ying zhou	40
+战功装备	zhan gong zhuang bei	31
+长孙无忌	zhang sun wu ji	16

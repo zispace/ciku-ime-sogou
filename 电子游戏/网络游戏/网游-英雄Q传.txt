@@ -1,0 +1,26 @@
+# 词库名称: 网游-英雄Q传
+# 词库分类: 其它
+# 词库描述: 《英雄Q传》是龙图智库开发、文德互动（c7game）运营的一款2D奇幻冒险MMORPG
+# 词条样例: 赛特王国、黄龙守护、灵降寂静、血之公主、秘法解放、禅心一击
+# 解析词数: 19
+# 解析异常: 0
+
+艾斯卡瑞联合	ai si ka rui lian he	18
+禅心一击	chan xin yi ji	1
+驰风飞奔	chi feng fei ben	8
+飞刃连闪	fei ren lian shan	14
+古陵隐伏	gu ling yin fu	11
+黄龙守护	huang long shou hu	15
+决策妙算	jue ce miao suan	2
+烈性秘药	lie xing mi yao	5
+灵降寂静	ling jiang ji jing	12
+秘法解放	mi fa jie fang	7
+谋夺生魂	mou duo sheng hun	13
+萨图努帝国	sa tu nu di guo	19
+赛特王国	sai te wang guo	17
+生命复苏	sheng ming fu su	6
+圣威冲锋	sheng wei chong feng	4
+血之公主	xue zhi gong zhu	9
+要害强袭	yao hai qiang xi	3
+羽箭刃击	yu jian ren ji	10
+元素介绍	yuan su jie shao	16

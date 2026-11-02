@@ -1,0 +1,103 @@
+# 词库名称: 勇者斗恶龙
+# 词库分类: 其它
+# 词库描述: 勇者斗恶龙的名次、人物、道具、怪物等等。
+# 词条样例: 勇者斗恶龙、洛特、经验、经验值、智力、运气
+# 解析词数: 96
+# 解析异常: 0
+
+阿莉娜	a li na	32
+安莉娜	an li na	31
+被引导的人们	bei yin dao de ren men	93
+被引导者	bei yin dao zhe	34
+布莱	bu lai	28
+传说的终结	chuan shuo de zhong jie	55
+大神官哈根	da shen guan ha gen	57
+道具	dao ju	74
+调查	diao cha	76
+杜鲁尼克	du lu ni ke	26
+改队列	gai dui lie	69
+攻击力	gong ji li	66
+哈根	ha gen	56
+幻之大地	huan zhi da di	20
+假面女王与镜之塔	jia mian nv wang yu jing zhi ta	14
+金钱	jin qian	86
+经验	jing yan	88
+经验值	jing yan zhi	87
+开门	kai men	73
+克里夫多	ke li fu duo	29
+克里夫特	ke li fu te	30
+拉鲁斯	la lu si	63
+莱安	lai an	33
+力量	li liang	84
+龙王	long wang	61
+路加的冒险	lu jia de mao xian	9
+落宾汉	luo bin han	4
+罗拉	luo la	62
+罗雷西亚	luo lei xi ya	49
+罗雷西亚王子	luo lei xi ya wang zi	53
+洛特	luo te	90
+洛特的子孙	luo te de zi sun	64
+洛特三部曲	luo te san bu qu	95
+旅团之心	lv tuan zhi xin	8
+旅行艺人	lv xing yi ren	1
+玛妮娅	ma ni ya	25
+蒙芭芭拉的姊妹	meng ba ba la de zi mei	35
+米雷亚	mi lei ya	23
+米妮娅	mi ni ya	24
+敏捷度	min jie du	83
+魔法师	mo fa shi	45
+魔法战士	mo fa zhan shi	7
+魔物	mo wu	89
+穆恩布鲁克	mu en bu lu ke	50
+穆恩布鲁克公主	mu en bu lu ke gong zhu	51
+帕拉丁	pa la ding	6
+强度	qiang du	71
+撒玛托利亚	sa ma tuo li ya	48
+撒玛托利亚王子	sa ma tuo li ya wang zi	52
+僧侣	seng lv	44
+商人	shang ren	43
+升级	sheng ji	85
+圣骑士	sheng qi shi	5
+守备力	shou bei li	65
+谈话	tan hua	72
+特鲁内克	te lu nei ke	27
+体力	ti li	82
+天空碧海大地与被呪咒的公主	tian kong bi hai da di yu bei zhou zhou de gong zhu	16
+天空的新娘	tian kong de xin niang	22
+天空海洋大地与被诅咒的公主	tian kong hai yang da di yu bei zu zhou de gong zhu	15
+天空三部曲	tian kong san bu qu	94
+天空勇者	tian kong yong zhe	39
+兔女郎	tu nv lang	41
+顽皮公主的冒险	wan pi gong zhu de mao xian	37
+王宫的战士们	wang gong de zhan shi men	38
+武器商人特鲁内克	wu qi shang ren te lu nei ke	36
+武术家	wu shu jia	46
+贤者	xian zhe	40
+星空的守望者	xing kong de shou wang zhe	13
+星空下的守望者	xing kong xia de shou wang zhe	12
+幸运值	xing yun zhi	78
+伊甸的战士们	yi dian de zhan shi men	18
+移动中的咒文	yi dong zhong de zhou wen	75
+吟游诗人	yin you shi ren	2
+勇者	yong zhe	91
+勇者斗恶龙	yong zhe dou e long	96
+勇者斗恶龙二众神的恶灵	yong zhe dou e long er zhong shen de e ling	59
+勇者斗恶龙怪兽篇	yong zhe dou e long guai shou pian	10
+勇者斗恶龙六幻之大地	yong zhe dou e long liu huan zhi da di	19
+勇者斗恶龙七伊甸的战士们	yong zhe dou e long qi yi dian de zhan shi men	17
+勇者斗恶龙三传说的终结	yong zhe dou e long san chuan shuo de zhong jie	54
+勇者斗恶龙四被引导的人们	yong zhe dou e long si bei yin dao de ren men	92
+勇者斗恶龙五天空的新娘	yong zhe dou e long wu tian kong de xin niang	21
+勇者斗恶龙星空的守望者	yong zhe dou e long xing kong de shou wang zhe	11
+勇者洛特传说系列	yong zhe luo te chuan shuo xi lie	58
+游人	you ren	42
+游侠	you xia	3
+运气	yun qi	79
+战士	zhan shi	47
+智慧度	zhi hui du	81
+智力	zhi li	80
+众神的恶灵	zhong shen de e ling	60
+咒文	zhou wen	77
+装备	zhuang bei	68
+状态	zhuang tai	70
+诅咒	zu zhou	67

@@ -1,0 +1,281 @@
+# 词库名称: 妮姬Nikke
+# 词库分类: 射击游戏
+# 词库描述: 妮姬游戏词条
+# 词条样例: 妮姬、铁甲、燃烧、极乐净土、命中率
+# 解析词数: 274
+# 解析异常: 0
+
+阿尔卡娜	a er ka na	153
+阿莉亚	a li ya	174
+阿妮斯	a ni si	161
+阿妮斯闪耀夏日	a ni si shan yao xia ri	147
+爱德	ai de	152
+艾德米	ai de mi	182
+艾菲涅尔	ai fei nie er	236
+艾可希雅	ai ke xi ya	195
+爱丽丝	ai li si	179
+爱丽丝仙境兔女郎	ai li si xian jing tu nv lang	151
+艾玛	ai ma	227
+爱蜜莉雅	ai mi li ya	149
+艾瑟儿	ai se er	160
+爱因	ai yin	148
+安克	an ke	157
+安克天真的女仆	an ke tian zhen de nv pu	146
+安妮	an ni	144
+安妮奇迹仙女	an ni qi ji xian nv	178
+暗影	an ying	125
+百合	bai he	142
+白啦啦队	bai la la dui	27
+白兔	bai tu	12
+白雪公主	bai xue gong zhu	231
+白雪公主纯真年代	bai xue gong zhu chun zhen nian dai	141
+暴击率	bao ji lv	252
+暴击伤害	bao ji shang hai	251
+爆裂技能	bao lie ji neng	57
+爆裂进度补充速度	bao lie jin du bu chong su du	237
+爆炸范围	bao zha fan wei	250
+被击伤害	bei ji shang hai	240
+贝洛塔	bei luo ta	156
+贝斯蒂	bei si di	173
+贝伊	bei yi	139
+本体	ben ti	56
+饼干	bing gan	199
+冰冷	bing leng	268
+冰玫瑰	bing mei gui	99
+波莉	bo li	184
+布兰儿	bu lan er	213
+布蕾德	bu lei de	138
+布丽德	bu li de	169
+不友善的女仆	bu you shan de nv pu	83
+草莓糖	cao mei tang	61
+豺狼	chai lang	215
+产品	chan pin	154
+长发	chang fa	2
+长发公主	chang fa gong zhu	172
+长发公主纯洁恩典	chang fa gong zhu chun jie en dian	137
+超比小红帽	chao bi xiao hong mao	135
+超毗	chao pi	133
+朝圣者	chao sheng zhe	264
+初音	chu yin	1
+穿透特化	chuan tou te hua	239
+纯洁恩典	chun jie en dian	136
+纯真年代	chun zhen nian dai	140
+茨瓦伊	ci wa yi	132
+单人突击	dan ren tu ji	48
+德尔塔	de er ta	158
+德雷克	de lei ke	211
+迪赛尔	di sai er	209
+蒂亚	di ya	190
+电击	dian ji	270
+冬吉萝婷	dong ji luo ting	62
+冬梅	dong mei	59
+冬日购物狂	dong ri gou wu kuang	110
+冬日米卡	dong ri mi ka	23
+冬日女王	dong ri nv wang	22
+冬日之主	dong ri zhi zhu	111
+毒蛇	du she	208
+渡鸦	du ya	130
+独眼香	du yan xiang	37
+朵拉	duo la	203
+二期丽	er qi li	41
+二期香	er qi xiang	40
+反常	fan chang	263
+防御力	fang yu li	260
+方舟	fang zhou	52
+分摊被击伤害	fen tan bei ji shang hai	242
+风丽	feng li	38
+风香	feng xiang	39
+风压	feng ya	272
+复活	fu huo	247
+富克旺	fu ke wang	198
+芙罗拉	fu luo la	129
+高雅海洋	gao ya hai yang	106
+格拉维	ge la wei	128
+攻击力	gong ji li	261
+攻击速度	gong ji su du	255
+古铁	gu tie	46
+棺材女	guan cai nv	47
+哈兰	ha lan	187
+海蓝宝石	hai lan bao shi	126
+海伦	hai lun	225
+海伦海蓝宝石	hai lun hai lan bao shi	127
+海湾女神	hai wan nv shen	97
+寒冬杀手	han dong sha shou	119
+核心	he xin	55
+黑啦啦队	hei la la dui	26
+黑丽	hei li	36
+黑莲	hei lian	24
+黑兔	hei tu	13
+红莲	hong lian	202
+红莲暗影	hong lian an ying	210
+红毗	hong pi	134
+护盾	hu dun	244
+滑板	hua ban	64
+换弹速度	huan dan su du	256
+皇冠	huang guan	124
+恢复	hui fu	246
+灰姑娘	hui gu niang	123
+火龙	huo long	8
+羁绊锁链	ji ban suo lian	95
+吉尔提	ji er ti	194
+极乐净土	ji le jing tu	265
+基里	ji li	122
+吉洛	ji luo	121
+吉萝婷	ji luo ting	171
+吉萝婷寒冬杀手	ji luo ting han dong sha shou	120
+姬野	ji ye	164
+掘墓	jue mu	45
+坎西逃生女王	kan xi tao sheng nv wang	118
+可可	ke ke	201
+克拉乌	ke la wu	191
+克劳斯特	ke lao si te	116
+克雷伊	ke lei yi	115
+拉姆	la mu	114
+拉毗	la pi	165
+拉毗小红帽	la pi xiao hong mao	113
+拉普拉斯	la pu la si	220
+莱昂纳	lai ang na	226
+莱伊	lai yi	230
+蓝色海洋	lan se hai yang	89
+浪漫的女仆	lang man de nv pu	101
+老麦	lao mai	63
+老奶奶	lao nai nai	60
+老师	lao shi	19
+雷姆	lei mu	112
+丽塔	li ta	193
+零件	ling jian	54
+鲁德米拉	lu de mi la	216
+鲁德米拉冬日之主	lu de mi la dong ri zhi zhu	170
+露菲	lu fei	229
+露菲冬日购物狂	lu fei dong ri gou wu kuang	206
+露姬	lu ji	109
+鲁玛妮	lu ma ni	108
+罗珊娜	luo shan na	218
+罗珊娜高雅海洋	luo shan na gao ya hai yang	107
+马化腾女儿	ma hua teng nv er	11
+玛律恰那	ma lv qia na	105
+玛娜	ma na	104
+玛奇玛	ma qi ma	103
+马斯特浪漫的女仆	ma si te lang man de nv pu	102
+麦斯威尔	mai si wei er	221
+梅登	mei deng	232
+梅登冰玫瑰	mei deng bing mei gui	100
+梅里	mei li	197
+美里	mei li	98
+梅里海湾女神	mei li hai wan nv shen	204
+米尔克	mi er ke	185
+米哈拉	mi ha la	162
+米哈拉羁绊锁链	mi ha la ji ban suo lian	96
+米卡	mi ka	166
+米卡雪地伙伴	mi ka xue di huo ban	228
+米兰达	mi lan da	205
+米西利斯	mi xi li si	267
+明日香	ming ri xiang	94
+命中率	ming zhong lv	262
+莫莉	mo li	92
+模拟室	mo ni shi	51
+牡丹	mu dan	91
+娜嘉	na jia	86
+尼恩	ni en	163
+尼恩蓝色海洋	ni en lan se hai yang	90
+尼夫	ni fu	159
+妮姬	ni ji	274
+尼罗	ni luo	88
+尼希利斯塔	ni xi li si ta	87
+诺薇儿	nuo wei er	181
+诺雅	nuo ya	222
+诺亚尔	nuo ya er	186
+诺伊斯	nuo yi si	200
+女仆安克	nv pu an ke	70
+女仆初音	nv pu chu yin	25
+女仆马斯特	nv pu ma si te	69
+女仆双子	nv pu shuang zi	71
+女王	nv wang	21
+帕斯卡	pa si ka	167
+帕瓦	pa wa	168
+派遣	pai qian	49
+潘托姆	pan tuo mu	85
+佩珀	pei po	180
+普丽瓦蒂	pu li wa di	189
+普丽瓦蒂不友善的女仆	pu li wa di bu you shan de nv pu	84
+普琳玛	pu lin ma	235
+企鹅妹	qi e mei	10
+奇迹仙女	qi ji xian nv	143
+燃烧	ran shao	269
+桑迪	sang di	233
+杀手妻子	sha shou qi zi	131
+闪亮兔女郎	shan liang tu nv lang	81
+神罚	shen fa	234
+圣安	sheng an	7
+圣诞露菲	sheng dan lu fei	6
+胜利女神	sheng li nv shen	273
+圣露	sheng lu	5
+舒格	shu ge	224
+水阿	shui a	17
+水海伦	shui hai lun	18
+水坎西	shui kan xi	42
+睡莲	shui lian	3
+水罗	shui luo	30
+水梅	shui mei	16
+水樱	shui ying	33
+索达	suo da	188
+索达闪亮兔女郎	suo da shan liang tu nv lang	82
+索达兔	suo da tu	28
+索拉	suo la	80
+索林	suo lin	176
+泰特拉	tai te la	266
+太阳	tai yang	155
+桃乐丝	tao le si	223
+逃生女王	tao sheng nv wang	117
+桃子	tao zi	9
+特蕾娜	te lei na	79
+特罗尼	te luo ni	78
+体力恢复量	ti li hui fu liang	249
+天真的女仆	tian zhen de nv pu	145
+挑衅	tiao xin	248
+铁甲	tie jia	271
+铁匠	tie jiang	43
+兔爱	tu ai	29
+土木双雄	tu mu shuang xiong	58
+托比	tuo bi	183
+沃纶姆	wo lun mu	214
+无敌	wu di	243
+西格娜	xi ge na	177
+夏日梅里	xia ri mei li	15
+夏日樱花	xia ri ying hua	32
+夏日绽放	xia ri zhan fang	73
+仙境兔女郎	xian jing tu nv lang	150
+小白雪	xiao bai xue	20
+嚣嘈	xiao cao	44
+小红帽	xiao hong mao	196
+小美人鱼	xiao mei ren yu	77
+小提琴	xiao ti qin	65
+蓄力伤害	xu li shang hai	253
+蓄力速度	xu li su du	254
+雪地伙伴	xue di huo ban	93
+掩体体力恢复	yan ti ti li hui fu	245
+伊芙	yi fu	76
+伊莱格	yi lai ge	75
+一期丽	yi qi li	34
+一期香	yi qi xiang	35
+伊莎贝尔	yi sha bei er	217
+银华	yin hua	192
+樱花	ying hua	175
+樱花夏日绽放	ying hua xia ri zhan fang	74
+英雄	ying xiong	4
+勇者中二病	yong zhe zhong er bing	68
+泳装梅里	yong zhuang mei li	14
+泳装樱花	yong zhuang ying hua	31
+尤尔夏	you er xia	212
+尤莉亚	you li ya	219
+尤妮	you ni	207
+珍藏品	zhen cang pin	50
+真理	zhen li	72
+真实伤害	zhen shi shang hai	238
+中二	zhong er	67
+中二病	zhong er bing	66
+子弹补充	zi dan bu chong	241
+阻挡部位	zu dang bu wei	53
+最大弹药数	zui da dan yao shu	258
+最大体力	zui da ti li	259
+最大装弹速	zui da zhuang dan su	257

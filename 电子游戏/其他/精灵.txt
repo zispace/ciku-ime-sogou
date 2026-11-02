@@ -1,0 +1,94 @@
+# 词库名称: 精灵
+# 词库分类: 其它
+# 词库描述: 网游 精灵 词库
+# 词条样例: 武特、枪特、血弓、魔枪特、魔枪
+# 解析词数: 87
+# 解析异常: 0
+
+巴别塔	ba bie ta	29
+白卷	bai juan	58
+臂环	bi huan	39
+冰晶	bing jing	14
+冰晶石	bing jing shi	13
+超级鲁图	chao ji lu tu	19
+地狱火焰虫	di yu huo yan chong	28
+顶红	ding hong	70
+顶蓝	ding lan	68
+顶绿	ding lv	69
+法师特	fa shi te	78
+菲城	fei cheng	54
+菲尔拉	fei er la	53
+菲尔拉城	fei er la cheng	52
+风之路	feng zhi lu	51
+公会	gong hui	61
+公会卷	gong hui juan	60
+弓特	gong te	85
+鬼卷	gui juan	1
+海精	hai jing	18
+海精石	hai jing shi	17
+寒霜魔	han shuang mo	21
+虎翼	hu yi	10
+虎翼石	hu yi shi	9
+会飞	hui fei	59
+回蓝	hui lan	71
+回灵	hui ling	67
+火灵王	huo ling wang	32
+火翼	huo yi	57
+火翼射击	huo yi she ji	56
+祭司特	ji si te	79
+机特	ji te	84
+祭特	ji te	80
+尖晶石	jian jing shi	24
+胶之林	jiao zhi lin	43
+金狼	jin lang	42
+精明的扭特	jing ming de niu te	34
+凯尔维苏	kai er wei su	30
+狂暴蛛王	kuang bao zhu wang	26
+理查城	li cha cheng	46
+理查登城	li cha deng cheng	45
+里城	li cheng	47
+力枪	li qiang	72
+力武	li wu	74
+利爪神兽	li zhua shen shou	27
+龙鳞	long lin	8
+龙鳞石	long lin shi	7
+龙翼	long yi	3
+龙翼枪	long yi qiang	2
+鲁图	lu tu	20
+敏弓	min gong	77
+魔弓	mo gong	76
+魔枪	mo qiang	82
+魔枪特	mo qiang te	81
+魔战妖王	mo zhan yao wang	33
+内维	nei wei	66
+内维斯克	nei wei si ke	65
+内维斯克城	nei wei si ke cheng	64
+扭特	niu te	35
+普龙	pu long	49
+普龙的心脏	pu long de xin zang	48
+枪特	qiang te	86
+秋之谷	qiu zhi gu	50
+蛇灵	she ling	25
+神秘尖晶石	shen mi jian jing shi	23
+神之雷电	shen zhi lei dian	37
+嗜灵女妖	shi ling nv yao	22
+天仪	tian yi	16
+天仪石	tian yi shi	15
+铜狼	tong lang	40
+武特	wu te	87
+小三	xiao san	38
+玄风	xuan feng	12
+玄风石	xuan feng shi	11
+玄力	xuan li	4
+血弓	xue gong	75
+血武	xue wu	73
+银狼	yin lang	41
+影遁	ying dun	36
+英酷巴斯	ying ku ba si	31
+游特	you te	83
+斩马	zhan ma	63
+斩马刀	zhan ma dao	62
+竹之林	zhu zhi lin	44
+自然之力	zi ran zhi li	55
+钻晶	zuan jing	6
+钻晶石	zuan jing shi	5

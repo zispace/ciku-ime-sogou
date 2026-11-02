@@ -1,0 +1,12 @@
+# 词库名称: warframe个人使用J
+# 词库分类: 角色扮演
+# 词库描述: 游戏词条
+# 词条样例: 定向矩阵装置、暴戾重型炮兵、殁世地雷、虚空锐将、英择谛
+# 解析词数: 5
+# 解析异常: 0
+
+暴戾重型炮兵	bao li zhong xing pao bing	4
+定向矩阵装置	ding xiang ju zhen zhuang zhi	5
+殁世地雷	mo shi di lei	3
+虚空锐将	xu kong rui jiang	2
+英择谛	ying ze di	1

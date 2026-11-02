@@ -1,0 +1,12 @@
+# 词库名称: 逆战未来
+# 词库分类: 射击游戏
+# 词库描述: 逆战
+# 词条样例: 纯白至上、幽冥毒皇、死神猎手、死亡猎手、毒液箭头
+# 解析词数: 5
+# 解析异常: 0
+
+纯白至上	chun bai zhi shang	5
+毒液箭头	du ye jian tou	1
+死神猎手	si shen lie shou	3
+死亡猎手	si wang lie shou	2
+幽冥毒皇	you ming du huang	4

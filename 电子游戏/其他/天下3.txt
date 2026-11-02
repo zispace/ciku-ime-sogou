@@ -1,0 +1,110 @@
+# 词库名称: 天下3
+# 词库分类: 其它
+# 词库描述: 看着大家打字累 自己写一个
+# 词条样例: 云麓、西陵城、太虚观、上清峰、岐山西麓、荒火广场
+# 解析词数: 103
+# 解析异常: 0
+
+巴蜀	ba shu	14
+冰心	bing xin	99
+藏金	cang jin	78
+丹朱村	dan zhu cun	77
+蝶眼迷踪	die yan mi zong	34
+风花雪月	feng hua xue yue	51
+凤焦尾梧匣	feng jiao wei wu xia	45
+伏龙	fu long	66
+古皇陵	gu huang ling	91
+含光	han guang	50
+红石峡	hong shi xia	82
+狐狸	hu li	6
+花草系	hua cao xi	11
+荒火	huang huo	97
+荒火广场	huang huo guang chang	87
+荒火山	huang huo shan	89
+剑域	jian yu	81
+江南	jiang nan	19
+金乌啼	jin wu ti	38
+九黎	jiu li	20
+九黎城	jiu li cheng	94
+坎水	kan shui	79
+雷泽	lei ze	21
+冷山魂	leng shan hun	22
+厉鬼系	li gui xi	10
+翎羽	ling yu	103
+流光	liu guang	15
+梦弈剑	meng yi jian	80
+悯晴	min qing	64
+难离心	nan li xin	23
+念风荷	nian feng he	29
+平遥镇	ping yao zhen	86
+岐山西麓	qi shan xi lu	90
+乾光	qian guang	60
+青帘卷梦	qing lian juan meng	46
+刃舞	ren wu	58
+散化	san hua	54
+上净	shang jing	55
+上清峰	shang qing feng	92
+猞猁风	she li feng	39
+蛇喻之翼	she yu zhi yi	33
+神力	shen li	53
+蜃气	shen qi	7
+尸兵	shi bing	9
+试炼窟	shi lian ku	88
+太虚	tai xu	96
+太虚观	tai xu guan	93
+天崩	tian beng	28
+天崩地坼	tian beng di che	26
+天合关	tian he guan	85
+天机	tian ji	102
+天殇	tian shang	27
+天殇霸王斩	tian shang ba wang zhan	24
+天殇皆斩	tian shang jie zhan	25
+天逸	tian yi	48
+天逸风云扬	tian yi feng yun yang	44
+天逸江湖远	tian yi jiang hu yuan	47
+天逸云舒	tian yi yun shu	49
+天音	tian yin	32
+天音风荷动	tian yin feng he dong	30
+天音无象	tian yin wu xiang	31
+天域	tian yu	43
+天羽	tian yu	42
+天羽流芳	tian yu liu fang	41
+天羽星河落	tian yu xing he luo	40
+天诛	tian zhu	37
+天诛地灭	tian zhu di mie	36
+天诛阎罗煞	tian zhu yan luo sha	35
+忘川	wang chuan	13
+望川	wang chuan	12
+魍魉	wang liang	98
+西陵城	xi ling cheng	95
+西岐村	xi qi cun	84
+霞帔	xia pei	3
+邪降	xie jiang	4
+邪影	xie ying	72
+炫金	xuan jin	5
+玄嚣素	xuan xiao su	63
+玄嚣玄	xuan xiao xuan	62
+燕丘	yan qiu	18
+弈剑	yi jian	101
+鹰风	ying feng	65
+影舞	ying wu	59
+有熊	you xiong	8
+幽州	you zhou	17
+月下美人	yue xia mei ren	52
+云麓	yun lu	100
+云水	yun shui	57
+凿齿军寨	zao chi jun zhai	83
+震旦	zhen dan	61
+正阳摆	zheng yang bai	76
+正阳长裤	zheng yang chang ku	70
+正阳带	zheng yang dai	73
+正阳肩	zheng yang jian	68
+正阳袍	zheng yang pao	75
+正阳头	zheng yang tou	71
+正阳腕	zheng yang wan	69
+执剑	zhi jian	2
+执扇	zhi shan	1
+众妙云水	zhong miao yun shui	56
+忠心玉	zhong xin yu	67
+中原	zhong yuan	16
+颛顼冢	zhuan xu zhong	74

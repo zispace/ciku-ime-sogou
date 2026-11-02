@@ -1,0 +1,16 @@
+# 词库名称: 梦三国通用
+# 词库分类: 其它
+# 词库描述: 好用，斯达舒！！
+# 词条样例: 雷锤、炎帝、分裂、单中、御魔
+# 解析词数: 9
+# 解析异常: 0
+
+单中	dan zhong	9
+分裂	fen lie	6
+狗链	gou lian	3
+雷锤	lei chui	2
+你先手	ni xian shou	8
+烧刀	shao dao	7
+血枪	xue qiang	4
+炎帝	yan di	1
+御魔	yu mo	5

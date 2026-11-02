@@ -1,0 +1,65 @@
+# 词库名称: 激斗OL By：牙牙
+# 词库分类: 其它
+# 词库描述: O(∩_∩)O哈哈~
+# 词条样例: 聊天系统、竞技场模式、炎火八方、魔法系统、格斗家
+# 解析词数: 58
+# 解析异常: 0
+
+爆炎冲拳	bao yan chong quan	28
+炽炎流	chi yan liu	43
+刺客之心	ci ke zhi xin	16
+地裂击	di lie ji	27
+凤鸣盗贼团	feng ming dao zei tuan	3
+风手里剑	feng shou li jian	19
+风之刃	feng zhi ren	20
+风之迅捷	feng zhi xun jie	18
+格斗家	ge dou jia	56
+光愈之术	guang yu zhi shu	37
+光之盔甲	guang zhi kui jia	35
+国王的坟墓	guo wang de fen mu	10
+国王的证物	guo wang de zheng wu	2
+好友系统	hao you xi tong	48
+幻师	huan shi	57
+火龙术	huo long shu	24
+疾风步	ji feng bu	26
+鉴定系统	jian ding xi tong	47
+竞技场模式	jing ji chang mo shi	52
+精神集中	jing shen ji zhong	17
+剧情模式	ju qing mo shi	50
+绝对防御	jue dui fang yu	40
+卡片系统	ka pian xi tong	44
+雷切	lei qie	21
+雷霆召唤	lei ting zhao huan	22
+连招系统	lian zhao xi tong	46
+聊天系统	liao tian xi tong	49
+螺旋丸	luo xuan wan	23
+冒险的开始	mao xian de kai shi	15
+冒险模式	mao xian mo shi	53
+魔法系统	mo fa xi tong	45
+能名称	neng ming cheng	30
+潜能爆发	qian neng bao fa	29
+神秘森林探险	shen mi sen lin tan xian	14
+神圣治愈	shen sheng zhi yu	31
+生命燃烧	sheng ming ran shao	34
+失踪的巴尔拉克	shi zong de ba er la ke	4
+狩猎模式	shou lie mo shi	51
+水愈之术	shui yu zhi shu	41
+完美防御	wan mei fang yu	33
+箱子的秘密	xiang zi de mi mi	7
+虚弱领域	xu ruo ling yu	32
+旋风脚	xuan feng jiao	25
+旋光束	xuan guang shu	36
+寻找凤鸣盗贼团	xun zhao feng ming dao zei tuan	8
+寻找国王的证物	xun zhao guo wang de zheng wu	6
+寻找失踪的巴尔拉克	xun zhao shi zong de ba er la ke	9
+寻找朱卡伦遗迹	xun zhao zhu ka lun yi ji	13
+牙牙	ya ya	1
+炎火八方	yan huo ba fang	42
+炎武士	yan wu shi	58
+野兽之魂	ye shou zhi hun	39
+影舞者	ying wu zhe	55
+游戏模式	you xi mo shi	54
+震慑之音	zhen she zhi yin	38
+拯救夏伊娜行动	zheng jiu xia yi na xing dong	11
+朱卡伦地牢探险	zhu ka lun di lao tan xian	12
+朱卡伦遗迹	zhu ka lun yi ji	5

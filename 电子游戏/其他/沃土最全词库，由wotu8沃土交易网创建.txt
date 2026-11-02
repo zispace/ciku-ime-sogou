@@ -1,0 +1,305 @@
+# 词库名称: 沃土最全词库，由wotu8沃土交易网创建
+# 词库分类: 其它
+# 词库描述: 沃土wakfu国服词库，支持公共编辑，细化到每个装备和材料。
+# 词条样例: 要塞传送门、凤凰碑、巴格缇酒馆、制革机、蒙蒂贝罗、巴克力的森林
+# 解析词数: 298
+# 解析异常: 0
+
+阿加特石	a jia te shi	103
+阿玛克纳	a ma ke na	245
+阿斯图布	a si tu bu	249
+艾塔矿洞	ai ta kuang dong	273
+爱鱿触手	ai you chu shou	133
+暗淡羊毛	an dan yang mao	219
+暗紫染料	an zi ran liao	204
+奥铎麦门徒的营地	ao duo mai men tu de ying di	270
+巴尔斯特劳德	ba er si te lao de	264
+巴格缇酒馆	ba ge ti jiu guan	288
+巴克力的森林	ba ke li de sen lin	280
+白蜡树枝	bai la shu zhi	102
+白杨树枝	bai yang shu zhi	152
+白椰油	bai ye you	38
+蚌壳	bang ke	47
+邦塔	bang ta	297
+邦塔废墟	bang ta fei xu	292
+邦塔国	bang ta guo	290
+薄片利刃	bao pian li ren	6
+暴躁凤尾鱼	bao zao feng wei yu	94
+北地木板	bei di mu ban	66
+北方矿洞	bei fang kuang dong	262
+贝拉染料	bei la ran liao	132
+鼻孔粘液	bi kong nian ye	183
+蝙蝠皮	bian fu pi	187
+蝙蝠球翅膀	bian fu qiu chi bang	180
+变异虫脑	bian yi chong nao	138
+变异粘胶	bian yi zhan jiao	85
+冰骨	bing gu	7
+冰山岛	bing shan dao	250
+冰霜之眼	bing shuang zhi yan	195
+薄荷叶	bo he ye	188
+波特粘胶	bo te zhan jiao	24
+布丁品蓝	bu ding pin lan	229
+补丁支架	bu ding zhi jia	179
+布拉克玛	bu la ke ma	239
+不死结	bu si jie	228
+蟾涎	chan xian	104
+尘埃	chen ai	203
+虫之眼	chong zhi yan	109
+创生百合种子	chuang sheng bai he zhong zi	111
+刺鼻药膏	ci bi yao gao	28
+磁屑	ci xie	21
+刺眼染料	ci yan ran liao	96
+粗糙毛皮	cu cao mao pi	212
+粗石英矿	cu shi ying kuang	27
+大麦粒	da mai li	176
+大蓬松菇	da peng song gu	17
+帝王铁矾土	di wang tie fan tu	15
+地穴兽鬓	di xue shou bin	137
+地穴兽獠牙	di xue shou liao ya	191
+地穴兽心	di xue shou xin	163
+低语喇叭	di yu la ba	171
+低语碎心	di yu sui xin	33
+点心桥	dian xin qiao	260
+豆芙蛋	dou fu dan	37
+豆芙精华	dou fu jing hua	44
+豆芙屋	dou fu wu	279
+豆芙血	dou fu xue	93
+豆芙羽毛	dou fu yu mao	89
+豆种	dou zhong	101
+豆子	dou zi	144
+督军	du jun	291
+毒液精华	du ye jing hua	115
+炖豆芙	dun dou fu	46
+炖乌鸦	dun wu ya	107
+鳄布里奥	e bu li ao	252
+恶臭菌孢子	e chou jun bao zi	49
+发光雪绒花	fa guang xue rong hua	61
+愤怒魔粉	fen nu mo fen	221
+凤凰碑	feng huang bei	294
+锋利细针	feng li xi zhen	35
+疯人精华	feng ren jing hua	71
+疯兔岛	feng tu dao	246
+缚灵岛	fu ling dao	240
+富饶魔粉	fu rao mo fen	197
+嘎嘎岛	ga ga dao	251
+公会银行	gong hui yin hang	296
+骨粉	gu fen	40
+咕哩泥塘	gu li ni tang	261
+怪异粘液	guai yi nian ye	43
+光泽染料	guang ze ran liao	146
+鬼鱼	gui yu	185
+哈皮波特	ha pi bo te	11
+海产杂烩汤	hai chan za hui tang	145
+骸骨种子	hai gu zhong zi	222
+海星触手	hai xing chu shou	98
+海腥之息	hai xing zhi xi	25
+悍匪鞭	han fei bian	217
+黑暗树根	hei an shu gen	173
+黑麦面粉	hei mai mian fen	126
+黑碳	hei tan	211
+黑鸦骑士	hei ya qi shi	151
+红红颜料	hong hong yan liao	32
+红丝线	hong si xian	214
+花怪种子	hua guai zhong zi	169
+化石苔藓	hua shi tai xian	16
+皇家豆芙臀肉	huang jia dou fu tun rou	190
+皇家哞哞巢穴	huang jia mou mou chao xue	272
+皇家蟹钳	huang jia xie qian	149
+皇家牙齿	huang jia ya chi	153
+皇家猪皮	huang jia zhu pi	51
+黄金麦粒	huang jin mai li	141
+黄麻纤维	huang ma xian wei	194
+火山花	huo shan hua	140
+基地号飞艇	ji di hao fei ting	257
+吉老王斧	ji lao wang fu	2
+甲虫角	jia chong jiao	218
+甲虫壳	jia chong ke	158
+简易底座	jian yi di zuo	117
+简易绳结	jian yi sheng jie	186
+角木	jiao mu	147
+街角下水道	jie jiao xia shui dao	277
+金黄便便	jin huang bian bian	157
+金色虫翼	jin se chong yi	199
+精工矿洞	jing gong kuang dong	267
+精海盐	jing hai yan	225
+精煤矿	jing mei kuang	81
+精钛矿	jing tai kuang	110
+啾啾窝	jiu jiu wo	281
+啾啾羽毛	jiu jiu yu mao	80
+啾啾种子	jiu jiu zhong zi	223
+旧蝇索	jiu ying suo	220
+巨蛋	ju dan	127
+巨蛋壳	ju dan ke	42
+锯木机	ju mu ji	285
+橘子	ju zi	224
+蕨孢子	jue bao zi	50
+喀努斯犄角	ka nu si ji jiao	5
+科尔巴	ke er ba	248
+克劳特	ke lao te	253
+枯松木板	ku song mu ban	13
+辣椒种子	la jiao zhong zi	83
+兰花	lan hua	29
+兰花种子	lan hua zhong zi	36
+狼爪	lang zhua	205
+棱木	leng mu	234
+栗木	li mu	121
+栗木板	li mu ban	59
+栗子	li zi	167
+灵魂精髓	ling hun jing sui	178
+硫磺溶液	liu huang rong ye	209
+柳木板	liu mu ban	22
+龙鲤	long li	123
+龙珠巢穴	long zhu chao xue	256
+绿绿颜料	lv lv yan liao	150
+绿色苔藓	lv se tai xian	75
+马克罗比奥	ma ke luo bi ao	259
+鳗鱼片	man yu pian	88
+茂盛的角木	mao sheng de jiao mu	105
+玫瑰花瓣	mei gui hua ban	90
+魅惑树皮	mei huo shu pi	57
+美味角落	mei wei jiao luo	293
+蒙蒂贝罗	meng di bei luo	282
+锰结晶	meng jie jing	181
+蜜瓜	mi gua	184
+面麻花	mian ma hua	53
+绵球巢穴	mian qiu chao xue	275
+绵球唾液	mian qiu tuo ye	202
+喵喵牙齿	miao miao ya chi	210
+磨损羊角	mo sun yang jiao	45
+哞哞乳腺	mou mou ru xian	18
+木工作坊	mu gong zuo fang	286
+奶糖	nai tang	227
+南瓜	nan gua	226
+尼娜瑞卡	ni na rui ka	265
+泥泞靴	ni ning xue	14
+凝结的唾液	ning jie de tuo ye	58
+柠檬者喱	ning meng zhe li	60
+扭臀辣椒	niu tun la jiao	19
+女巫棱柱	nv wu leng zhu	3
+抛光月亮石	pao guang yue liang shi	170
+皮皮种子	pi pi zhong zi	114
+苹朵木	ping duo mu	79
+旗鱼尖刺	qi yu jian ci	4
+荨麻叶	qian ma ye	161
+荨麻种子	qian ma zhong zi	100
+轻手柄	qing shou bing	182
+青铜矿	qing tong kuang	189
+熔炼角落	rong lian jiao luo	289
+绒毛蕨叶	rong mao jue ye	134
+熔岩余烬	rong yan yu jin	232
+萨迪达王国	sa di da wang guo	241
+萨弗基亚	sa fu ji ya	236
+撒哈哈	sa ha ha	247
+三个枪手	san ge qiang shou	284
+僧屿	seng yu	237
+沙皇触角	sha huang chu jiao	165
+沙皇披风	sha huang pi feng	142
+沙滩鱼鳞	sha tan yu lin	76
+鲨鱼排	sha yu pai	233
+上等土匪布料	shang deng tu fei bu liao	159
+神圣白杨木	shen sheng bai yang mu	55
+生羊皮	sheng yang pi	68
+史派罗的披风	shi pai luo de pi feng	1
+食尸鬼唾液	shi shi gui tuo ye	52
+石笋布丁	shi sun bu ding	64
+石笋结晶	shi sun jie jing	86
+石心	shi xin	97
+逝者之息	shi zhe zhi xi	125
+树呱毛	shu gua mao	230
+树莓者喱	shu mei zhe li	82
+树模石之花	shu mo shi zhi hua	31
+树模石种子	shu mo shi zhong zi	131
+死帽蕈	si mao xun	72
+死亡帽孢子	si wang mao bao zi	175
+松露庄园	song lu zhuang yuan	276
+松木板	song mu ban	192
+松树枝	song shu zhi	120
+酸木丛	suan mu cong	255
+碎石粉末	sui shi fen mo	162
+碎石者的金牙	sui shi zhe de jin ya	73
+塔德波尔木	ta de bo er mu	65
+塔德波尔木板	ta de bo er mu ban	136
+塔德波尔树枝	ta de bo er shu zhi	135
+塔罗迪姆矿	ta luo di mu kuang	62
+塔罗迪皮革	ta luo di pi ge	172
+糖心矿洞	tang xin kuang dong	268
+甜瓜	tian gua	139
+天界草原	tian jie cao yuan	274
+天界啾啾领地	tian jie jiu jiu ling di	278
+田园残渣	tian yuan can zha	48
+铁匠铺	tie jiang pu	287
+土匪旗帜	tu fei qi zhi	196
+土匪小棍	tu fei xiao gun	108
+土匪之息	tu fei zhi xi	39
+腿骨	tui gu	198
+蛙舌	wa she	116
+微小死帽蕈	wei xiao si mao xun	10
+伪珠	wei zhu	112
+蚊子翅膀	wen zi chi bang	201
+沃土交易网	wo tu jiao yi wang	238
+雾铅矿	wu qian kuang	26
+乌贼岛	wu zei dao	244
+无主之地	wu zhu zhi di	243
+细丝扣	xi si kou	124
+细语俳句	xi yu pai ju	231
+先锋犄角	xian feng ji jiao	41
+小红杉木板	xiao hong shan mu ban	84
+新月碎片	xin yue sui pian	56
+幸运精华	xing yun jing hua	168
+嘘独王国	xu du wang guo	242
+旋路车站	xuan lu che zhan	263
+旋鸟翅膀	xuan niao chi bang	69
+旋鸟球	xuan niao qiu	20
+喧嚣布匹	xuan xiao bu pi	154
+鲟鱼片	xun yu pian	148
+燕麦秸	yan mai jie	12
+燕麦粒	yan mai li	119
+岩石底座	yan shi di zuo	78
+羊角	yang jiao	208
+羊肋排	yang lei pai	216
+羊毛	yang mao	200
+羊奶	yang nai	213
+腰果	yao guo	70
+要塞传送门	yao sai chuan song men	295
+椰精眼球	ye jing yan qiu	9
+野性护符	ye xing hu fu	74
+野性绒毛	ye xing rong mao	193
+野性颜料	ye xing yan liao	128
+异域蚌壳	yi yu bang ke	130
+银矿	yin kuang	177
+樱树枝	ying shu zhi	129
+咏歌岩石	yong ge yan shi	30
+尤蒂尼	you di ni	258
+鱿鱼汁	you yu zhi	118
+鱼黄素	yu huang su	23
+娱乐场入口	yu le chang ru kou	266
+鱼鳞	yu lin	155
+鱼鳍	yu qi	122
+远古树枝	yuan gu shu zhi	235
+云朵豆芙领地	yun duo dou fu ling di	269
+云朵豆芙嘴	yun duo dou fu zui	92
+云朵鸵鸟羽毛	yun duo tuo niao yu mao	166
+云朵羊毛	yun duo yang mao	87
+泽尼特山	ze ni te shan	298
+扎克的炸弹	zha ke de zha dan	99
+长老葵	zhang lao kui	106
+者哩碎片	zhe li sui pian	207
+榛木板	zhen mu ban	34
+榛子	zhen zi	160
+榛子油	zhen zi you	54
+正义骑士	zheng yi qi shi	271
+制革机	zhi ge ji	283
+致命犄角	zhi ming ji jiao	164
+蜘蛛腿	zhi zhu tui	156
+蜘蛛汁液	zhi zhu zhi ye	143
+猪鼻	zhu bi	8
+猪牙	zhu ya	174
+主宰虫腿	zhu zai chong tui	63
+装甲支架	zhuang jia zhi jia	91
+紫杉木	zi sha mu	215
+紫杉木板	zi shan mu ban	206
+滋滋触角	zi zi chu jiao	77
+滋滋宫殿	zi zi gong dian	254
+棕榈木	zong lv mu	67
+棕榈木板	zong lv mu ban	95
+棕榈之心	zong lv zhi xin	113

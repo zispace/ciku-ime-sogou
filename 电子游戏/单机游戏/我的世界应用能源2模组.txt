@@ -1,0 +1,510 @@
+# 词库名称: 我的世界应用能源2模组
+# 词库分类: 其他
+# 词库描述: 包含应用能源2模组的物品词汇
+# 词条样例: 用充能器充能石英、制作一个充能器、制作一个陨石罗盘、新一代合成技术、加速轻而易举、制作一个线缆伪装板
+# 解析词数: 503
+# 解析异常: 0
+
+按提示信息搜索	an ti shi xin xi sou suo	138
+按物品名或提示信息搜索	an wu pin ming huo ti shi xin xi sou suo	133
+按物品名搜索	an wu pin ming sou suo	134
+按住以打开指南	an zhu yi da kai zhi nan	454
+白名单匹配	bai ming dan pi pei	208
+白色	bai se	96
+报告不可交互的流体	bao gao bu ke jiao hu de liu ti	8
+报告不可交互的物品	bao gao bu ke jiao hu de wu pin	5
+保留上一次的搜索内容	bao liu shang yi ci de sou suo nei rong	56
+爆炸	bao zha	441
+被存储在一个空间存储元件中	bei cun chu zai yi ge kong jian cun chu yuan jian zhong	463
+被动耗能	bei dong hao neng	227
+被加载的区块不可见	bei jia zai de qu kuai bu ke jian	17
+被排除个	bei pai chu ge	245
+被消耗	bei xiao hao	444
+被占用个	bei zhan yong ge	246
+比箱子更好	bi xiang zi geng hao	460
+必须为一个整数	bi xu wei yi ge zheng shu	182
+便携式流体储存储罐桶等	bian xie shi liu ti chu cun chu guan tong deng	177
+便携式能量存储电池等	bian xie shi neng liang cun chu dian chi deng	178
+编写样板	bian xie yang ban	442
+便携元件	bian xie yuan jian	166
+标准发信器	biao zhun fa xin qi	200
+并行处理单元	bing xing chu li dan yuan	407
+不兼容该合成表	bu jian rong gai he cheng biao	436
+不使用对应流体	bu shi yong dui ying liu ti	51
+不足缺失	bu zu que shi	305
+残缺的合成计划材料不足	can que de he cheng ji hua cai liao bu zu	176
+操作过滤	cao zuo guo lv	55
+操作模式	cao zuo mo shi	19
+测试世界创建完成用时	ce shi shi jie chuang jian wan cheng yong shi	288
+产能	chan neng	165
+尝试使用对应流体而非物品	chang shi shi yong dui ying liu ti er fei wu pin	50
+超出无线信号范围	chao chu wu xian xin hao fan wei	299
+橙色	cheng se	179
+成型面板	cheng xing mian ban	217
+充能器	chong neng qi	416
+充能时间	chong neng shi jian	501
+充能石英火把	chong neng shi ying huo ba	362
+重试	chong shi	241
+重置视图	chong zhi shi tu	453
+处理器	chu li qi	260
+处理样板	chu li yang ban	158
+储量	chu liang	110
+创建测试世界失败	chuang jian ce shi shi jie shi bai	287
+创造能源元件	chuang zao neng yuan yuan jian	403
+此机器的升级卡容量已满	ci ji qi de sheng ji ka rong liang yi man	309
+此区域近期没有已知移位发生	ci qu yu jin qi mei you yi zhi yi wei fa sheng	304
+催生器	cui sheng qi	383
+存储	cun chu	112
+存储规模	cun chu gui mo	113
+存储漫步	cun chu man bu	474
+存储容量	cun chu rong liang	71
+存储容量太小个	cun chu rong liang tai xiao ge	243
+存储元件	cun chu yuan jian	119
+存储元件物品没有内部界面	cun chu yuan jian wu pin mei you nei bu jie mian	302
+存储总线	cun chu zong xian	121
+存入取出都启用过滤	cun ru qu chu dou qi yong guo lv	53
+存入时高优先级设备优先	cun ru shi gao you xian ji she bei you xian	159
+大胆去吧	da dan qu ba	464
+打开时清除搜索框内容	da kai shi qing chu sou suo kuang nei rong	141
+打开时自动聚焦搜索框	da kai shi zi dong ju jiao sou suo kuang	142
+打开指南	da kai zhi nan	20
+大型赛特斯石英芽	da xing sai te si shi ying ya	379
+淡灰色	dan hui se	198
+弹药耗尽	dan yao hao jin	324
+当工序完成时移至输出槽	dang gong xu wan cheng shi yi zhi shu chu cao	24
+当前频道模式	dang qian pin dao mo shi	323
+当物品合成时发出红石信号	dang wu pin he cheng shi fa chu hong shi xin hao	63
+当元件为空时移至输出槽	dang yuan jian wei kong shi yi zhi shu chu cao	26
+当元件装满时移至输出槽	dang yuan jian zhuang man shi yi zhi shu chu cao	25
+递归建网	di gui jian wang	468
+点对点建网	dian dui dian jian wang	477
+点击查看详细信息	dian ji cha kan xiang xi xin xi	320
+点击传送到该区域	dian ji chuan song dao gai qu yu	319
+调度模式	diao du mo shi	1
+雕纹赛特斯石英块	diao wen sai te si shi ying kuai	413
+雕纹赛特斯石英楼梯	diao wen sai te si shi ying lou ti	411
+雕纹赛特斯石英墙	diao wen sai te si shi ying qiang	410
+雕纹赛特斯石英台阶	diao wen sai te si shi ying tai jie	412
+端口	duan kou	380
+锻造台样板	duan zao tai yang ban	129
+发出红石信号以合成物品	fa chu hong shi xin hao yi he cheng wu pin	69
+返回	fan hui	242
+范围	fan wei	95
+放大	fang da	450
+方块成型	fang kuai cheng xing	84
+方块将被放置	fang kuai jiang bei fang zhi	82
+方块将以物品形式掉落	fang kuai jiang yi wu pin xing shi diao luo	83
+非自然	fei zi ran	487
+粉红色	fen hong se	167
+分区存储	fen qu cun chu	15
+分子装配室	fen zi zhuang pei shi	375
+封闭空间	feng bi kong jian	420
+副产物	fu chan wu	169
+副产物概率为	fu chan wu gai lv wei	180
+福鲁伊克斯块	fu lu yi ke si kuai	387
+福鲁伊克斯楼梯	fu lu yi ke si lou ti	385
+福鲁伊克斯能量连接	fu lu yi ke si neng liang lian jie	485
+福鲁伊克斯墙	fu lu yi ke si qiang	384
+福鲁伊克斯色	fu lu yi ke si se	218
+福鲁伊克斯台阶	fu lu yi ke si tai jie	386
+福鲁伊克斯研究员	fu lu yi ke si yan jiu yuan	270
+附魔会增加能耗	fu mo hui zeng jia neng hao	207
+复制模式	fu zhi mo shi	250
+该合成表没有产物	gai he cheng biao mei you chan wu	431
+该机器不支持这种升级卡	gai ji qi bu zhi chi zhe zhong sheng ji ka	284
+该物品不会消失	gai wu pin bu hui xiao shi	64
+高亮的物品可以自动制作	gao liang de wu pin ke yi zi dong zhi zuo	437
+更大的工作台	geng da de gong zuo tai	493
+更改此样板的主产物	geng gai ci yang ban de zhu chan wu	66
+关闭	guan bi	458
+光亮探测器	guang liang tan ce qi	378
+光通	guang tong	195
+规模	gui mo	292
+规模无效	gui mo wu xiao	145
+耗能	hao neng	164
+合成	he cheng	233
+合成表大于	he cheng biao da yu	426
+合成存储器	he cheng cun chu qi	419
+合成单元	he cheng dan yuan	405
+合成发信模式	he cheng fa xin mo shi	62
+合成计划	he cheng ji hua	236
+合成监控器	he cheng jian kong qi	406
+合成模式	he cheng mo shi	45
+合成数量	he cheng shu liang	104
+合成行为	he cheng xing wei	70
+合成样板	he cheng yang ban	237
+合成已解锁	he cheng yi jie suo	238
+合成艺术家	he cheng yi shu jia	476
+合成已锁定	he cheng yi suo ding	239
+合成终端	he cheng zhong duan	234
+合成状态	he cheng zhuang tai	235
+黑名单模式	hei ming dan mo shi	225
+黑色	hei se	265
+红色	hong se	151
+红石模式	hong shi mo shi	9
+忽略目标容器内的物品	hu lue mu biao rong qi nei de wu pin	22
+黄绿色	huang lv se	197
+黄色	huang se	93
+灰色	hui se	214
+计划合成	ji hua he cheng	144
+几率	ji lv	443
+机器未供能	ji qi wei gong neng	310
+基于现存物品配置分区	ji yu xian cun wu pin pei zhi fen qu	14
+记住上次进行的搜索	ji zhu shang ci jin xing de sou suo	140
+加速轻而易举	jia su qing er yi ju	491
+加载中共个区块在个维度中	jia zai zhong gong ge qu kuai zai ge wei du zhong	127
+检测类型	jian ce lei xing	39
+监控器已解锁	jian kong qi yi jie suo	281
+监控器已锁定	jian kong qi yi suo ding	282
+建网配电	jian wang pei dian	497
+键整理	jian zheng li	42
+降序	jiang xu	65
+将自动合成缺失物品	jiang zi dong he cheng que shi wu pin	421
+接口	jie kou	381
+借由他人寻找自我	jie you ta ren xun zhao zi wo	190
+仅取出	jin qu chu	11
+浸入	jin ru	423
+近在咫尺却邈以山河	jin zai zhi chi que miao yi shan he	185
+精确匹配	jing que pi pei	163
+聚能石英玻璃	ju neng shi ying bo li	354
+矩阵框架	ju zhen kuang jia	377
+开放式电脑	kai fang shi dian nao	181
+开裂的赛特斯石英母岩	kai lie de sai te si shi ying mu yan	414
+开始	kai shi	123
+靠近不同的机器	kao jin bu tong de ji qi	269
+可被附魔	ke bei fu mo	258
+可从存入	ke cong cun ru	80
+可从取出	ke cong qu chu	81
+可存储	ke cun chu	251
+可合成	ke he cheng	68
+可请求数量	ke qing qiu shu liang	2
+可替换的材料已标成绿色	ke ti huan de cai liao yi biao cheng lv se	49
+可以请求自动合成系统进行合成	ke yi qing qiu zi dong he cheng xi tong jin xing he cheng	171
+可用升级	ke yong sheng ji	253
+可用数量	ke yong shu liang	216
+空白	kong bai	264
+空间锚	kong jian mao	328
+空间塔	kong jian ta	327
+空间协调	kong jian xie tiao	465
+控制器	kong zhi qi	408
+来自	lai zi	291
+蓝色	lan se	263
+类型	lei xing	101
+离线中个	li xian zhong ge	244
+量子环	liang zi huan	369
+量子链接仓	liang zi lian jie cang	370
+量子隧穿	liang zi sui chuan	470
+流动的	liu dong de	440
+流体	liu ti	219
+流体存储总线	liu ti cun chu zong xian	120
+流体输出总线	liu ti shu chu zong xian	223
+流体输入总线	liu ti shu ru zong xian	210
+流体替换	liu ti ti huan	52
+轮换产物位置	lun huan chan wu wei zhi	67
+绿色	lv se	213
+每个物品聚合为一个物质球	mei ge wu pin ju he wei yi ge wu zhi qiu	31
+没那么神秘的方块	mei na me shen mi de fang kuai	373
+没有对应的消息	mei you dui ying de xiao xi	23
+没有红石信号时	mei you hong shi xin hao shi	32
+没有正在进行的合成任务	mei you zheng zai jin xing de he cheng ren wu	187
+模糊匹配	mo hu pi pei	215
+模组	mo zu	29
+模组名称	mo zu ming cheng	274
+木质曲柄	mu zhi qu bing	404
+内存卡已清空	nei cun ka yi qing kong	293
+能源单位	neng yuan dan wei	12
+能源发信器	neng yuan fa xin qi	226
+能源接收器	neng yuan jie shou qi	391
+能源元件	neng yuan yuan jian	390
+能源状态	neng yuan zhuang tai	271
+你必须处于封闭空间维度	ni bi xu chu yu feng bi kong jian wei du	303
+你没有足够的权限来执行该指令	ni mei you zu gou de quan xian lai zhi xing gai zhi ling	278
+培育赛特斯石英	pei yu sai te si shi ying	445
+配置	pei zhi	252
+配置文件	pei zhi wen jian	307
+配置物品栏	pei zhi wu pin lan	149
+匹配所有	pi pei suo you	61
+频道耗能	pin dao hao neng	255
+频道模式已设置为更新了格	pin dao mo shi yi she zhi wei geng xin le ge	322
+品红色	pin hong se	193
+平滑赛特斯石英块	ping hua sai te si shi ying kuai	337
+平滑赛特斯石英楼梯	ping hua sai te si shi ying lou ti	335
+平滑赛特斯石英墙	ping hua sai te si shi ying qiang	334
+平滑赛特斯石英台阶	ping hua sai te si shi ying tai jie	336
+起始坐标	qi shi zuo biao	300
+启用替换	qi yong ti huan	111
+浅蓝色	qian lan se	199
+切石机样板	qie shi ji yang ban	122
+切制赛特斯石英块	qie zhi sai te si shi ying kuai	402
+切制赛特斯石英楼梯	qie zhi sai te si shi ying lou ti	400
+切制赛特斯石英墙	qie zhi sai te si shi ying qiang	399
+切制赛特斯石英台阶	qie zhi sai te si shi ying tai jie	401
+清除	qing chu	79
+清除配置	qing chu pei zhi	78
+清空	qing kong	254
+青色	qing se	231
+请输入不大于的数字	qing shu ru bu da yu de shu zi	184
+请输入不小于的数字	qing shu ru bu xiao yu de shu zi	183
+请输入内容	qing shu ru nei rong	143
+请输入数字或形如的数学表达式	qing shu ru shu zi huo xing ru de shu xue biao da shi	204
+取出时低优先级设备优先	qu chu shi di you xian ji she bei you xian	160
+驱动器	qu dong qi	392
+区块加载显示模式	qu kuai jia zai xian shi mo shi	18
+区块日志已打开	qu kuai ri zhi yi da kai	279
+区块日志已关闭	qu kuai ri zhi yi guan bi	280
+取消	qu xiao	257
+区域	qu yu	297
+区域文件	qu yu wen jian	294
+缺少访问权限	que shao fang wen quan xian	448
+缺失的物品将被忽略	que shi de wu pin jiang bei hu lue	434
+缺失数量	que shi shu liang	191
+染色球	ran se qiu	372
+热键	re jian	285
+容量	rong liang	124
+赛特斯石英簇	sai te si shi ying cu	363
+赛特斯石英块	sai te si shi ying kuai	368
+赛特斯石英楼梯	sai te si shi ying lou ti	355
+赛特斯石英墙	sai te si shi ying qiang	353
+赛特斯石英台阶	sai te si shi ying tai jie	356
+赛特斯石英柱	sai te si shi ying zhu	360
+赛特斯石英柱楼梯	sai te si shi ying zhu lou ti	358
+赛特斯石英柱墙	sai te si shi ying zhu qiang	357
+赛特斯石英柱台阶	sai te si shi ying zhu tai jie	359
+赛特斯石英砖	sai te si shi ying zhuan	364
+赛特斯石英砖楼梯	sai te si shi ying zhuan lou ti	366
+赛特斯石英砖墙	sai te si shi ying zhuan qiang	365
+赛特斯石英砖台阶	sai te si shi ying zhuan tai jie	367
+上次移位未知	shang ci yi wei wei zhi	313
+上一页	shang yi ye	456
+设备供能不足	she bei gong neng bu zu	315
+设备未链接	she bei wei lian jie	316
+设置	she zhi	148
+设置库存量	she zhi ku cun liang	44
+神秘方块	shen mi fang kuai	374
+升级卡	sheng ji ka	147
+升级卡槽	sheng ji ka cao	97
+升序	sheng xu	87
+时间	shi jian	283
+世界交互	shi jie jiao hu	422
+实体合成	shi ti he cheng	209
+石英玻璃	shi ying bo li	361
+石英工具	shi ying gong ju	152
+石英母岩被破坏时会受损	shi ying mu yan bei po huai shi hui shou sun	447
+石英切割刀	shi ying qie ge dao	153
+石英芽生长在石英母岩上	shi ying ya sheng zhang zai shi ying mu yan shang	427
+使用	shi yong	135
+使用任一展示的物品调谐	shi yong ren yi zhan shi de wu pin tiao xie	429
+使用无线信号增幅器增加范围	shi yong wu xian xin hao zeng fu qi zeng jia fan wei	13
+使用以下任何物品调谐	shi yong yi xia ren he wu pin tiao xie	430
+时运附魔有效	shi yun fu mo you xiao	439
+鼠标	shu biao	27
+输出总线	shu chu zong xian	224
+数量	shu liang	88
+输入输出模式	shu ru shu chu mo shi	48
+输入输出总线	shu ru shu chu zong xian	212
+输入总线	shu ru zong xian	211
+双向	shuang xiang	10
+搜索	sou suo	452
+搜索框模式	sou suo kuang mo shi	58
+搜索框设置	sou suo kuang she zhi	136
+损坏的赛特斯石英母岩	sun huai de sai te si shi ying mu yan	398
+锁定合成	suo ding he cheng	37
+缩小	suo xiao	449
+所需能源	suo xu neng yuan	150
+所有者	suo you zhe	298
+特别鸣谢	te bie ming xie	290
+填充物品	tian chong wu pin	433
+调试方块生成器	tiao shi fang kuai sheng cheng qi	396
+调试区块加载器	tiao shi qu kuai jia zai qi	397
+调试物品生成器	tiao shi wu pin sheng cheng qi	395
+调试信息	tiao shi xin xi	277
+调试幽灵网络节点	tiao shi you ling wang luo jie dian	394
+调整数量	tiao zheng shu liang	28
+通道调谐	tong dao tiao xie	428
+透明伪装板	tou ming wei zhuang ban	102
+外部存储	wai bu cun chu	222
+玩家和自动化系统的请求都接受	wan jia he zi dong hua xi tong de qing qiu dou jie shou	75
+完全长成的石英芽掉落石英水晶	wan quan zhang cheng de shi ying ya diao luo shi ying shui jing	438
+网络存储	wang luo cun chu	194
+网络范围共个区块在个维度中	wang luo fan wei gong ge qu kuai zai ge wei du zhong	128
+网络工程师	wang luo gong cheng shi	479
+网络工具	wang luo gong ju	188
+网络管理者	wang luo guan li zhe	478
+网络交互错误	wang luo jiao hu cuo wu	318
+网络美学	wang luo mei xue	489
+网络统计数据	wang luo tong ji shu ju	125
+网络信息频道	wang luo xin xi pin dao	189
+网络学徒	wang luo xue tu	481
+网络诊断	wang luo zhen duan	483
+网络状态	wang luo zhuang tai	276
+未绑定	wei bang ding	100
+未格式化	wei ge shi hua	99
+未链接	wei lian jie	98
+未长成的石英芽掉落石英粉末	wei zhang cheng de shi ying ya diao luo shi ying fen mo	446
+未找到兼容的物品	wei zhao dao jian rong de wu pin	432
+未找到区域	wei zhao dao qu yu	296
+未知	wei zhi	286
+未知科技	wei zhi ke ji	472
+伪装板	wei zhuang ban	221
+伪装板合成	wei zhuang ban he cheng	220
+无法安装更多此种升级卡	wu fa an zhuang geng duo ci zhong sheng ji ka	308
+无法从网络中取出某些材料	wu fa cong wang luo zhong qu chu mou xie cai liao	247
+无法存储物品	wu fa cun chu wu pin	256
+无法识别该合成表	wu fa shi bie gai he cheng biao	435
+无法为当前位置找到对应的区域	wu fa wei dang qian wei zhi zhao dao dui ying de qu yu	295
+无法找到所链接的网络	wu fa zhao dao suo lian jie de wang luo	312
+无法执行不完整的合成计划	wu fa zhi xing bu wan zheng de he cheng ji hua	248
+无副产物	wu fu chan wu	186
+无红石信号时激活	wu hong shi xin hao shi ji huo	90
+物品	wu pin	201
+物品返回栏	wu pin fan hui lan	146
+物品名称	wu pin ming cheng	41
+物品数量	wu pin shu liang	21
+无瑕的赛特斯石英母岩	wu xia de sai te si shi ying mu yan	388
+无线访问点	wu xian fang wen dian	325
+无限潜能	wu xian qian neng	462
+无线终端	wu xian zhong duan	94
+无效奇点	wu xiao qi dian	202
+无效样板	wu xiao yang ban	203
+物质聚合器	wu zhi ju he qi	409
+物质聚合器输出	wu zhi ju he qi shu chu	77
+下一页	xia yi ye	455
+现存	xian cun	118
+现存能源	xian cun neng yuan	114
+线缆和或总线	xian lan he huo zong xian	418
+显示	xian shi	130
+显示模式	xian shi mo shi	43
+显示无法取出的流体	xian shi wu fa qu chu de liu ti	6
+显示无法取出的物品	xian shi wu fa qu chu de wu pin	3
+显示元件	xian shi yuan jian	105
+显示注释	xian shi zhu shi	451
+箱子	xiang zi	415
+箱子无法读取存储元件	xiang zi wu fa du qu cun chu yuan jian	321
+效率	xiao lv	229
+小型赛特斯石英芽	xiao xing sai te si shi ying ya	338
+谐振仓	xie zhen cang	326
+新一代合成技术	xin yi dai he cheng ji shu	495
+序号	xu hao	131
+需要使用处理样板编辑模式	xu yao shi yong chu li yang ban bian ji mo shi	425
+选区	xuan qu	317
+选择取出元件时是否清空配置格	xuan ze qu chu yuan jian shi shi fou qing kong pei zhi ge	249
+选择数量	xuan ze shu liang	132
+压力	ya li	162
+压印器	ya yin qi	382
+样板	yang ban	168
+样板编码	yang ban bian ma	172
+样板供应器	yang ban gong ying qi	371
+样板管理终端	yang ban guan li zhong duan	174
+已安装	yi an zhuang	206
+已编码	yi bian ma	228
+已存储流体	yi cun chu liu ti	116
+已存储能源	yi cun chu neng yuan	117
+已存储物品	yi cun chu wu pin	115
+已分区	yi fen qu	175
+已合成个用时	yi he cheng ge yong shi	72
+已加载区块数	yi jia zai qu kuai shu	126
+已链接	yi lian jie	196
+已连接到	yi lian jie dao	268
+以耐久为界区分物品	yi nai jiu wei jie qu fen wu pin	60
+已弃用	yi qi yong	230
+以是否有耐久损耗区分物品	yi shi fou you nai jiu sun hao qu fen wu pin	59
+隐藏注释	yin cang zhu shi	457
+应用能源	ying yong neng yuan	466
+应用能源伪装板	ying yong neng yuan wei zhuang ban	232
+永不	yong bu	36
+用充能器充能石英	yong chong neng qi chong neng shi ying	502
+用搜索框内容替换	yong sou suo kuang nei rong ti huan	139
+用于复制的空白样板不足缺失	yong yu fu zhi de kong bai yang ban bu zu que shi	306
+有红石信号时	you hong shi xin hao shi	33
+有红石信号时激活	you hong shi xin hao shi ji huo	91
+右键点击	you jian dian ji	424
+有瑕的赛特斯石英母岩	you xia de sai te si shi ying mu yan	389
+优先级	you xian ji	161
+遇红石脉冲时激活	yu hong shi mai chong shi ji huo	92
+与搜索框内容同步	yu sou suo kuang nei rong tong bu	137
+元件工作台	yuan jian gong zuo tai	417
+元件互通	yuan jian hu tong	484
+陨石	yun shi	352
+陨石储罐	yun shi chu guan	340
+陨石块	yun shi kuai	333
+陨石块楼梯	yun shi kuai lou ti	330
+陨石块墙	yun shi kuai qiang	329
+陨石块台阶	yun shi kuai tai jie	331
+陨石块箱子	yun shi kuai xiang zi	332
+陨石猎手	yun shi lie shou	499
+陨石楼梯	yun shi lou ti	341
+陨石墙	yun shi qiang	339
+陨石台阶	yun shi tai jie	346
+陨石箱子	yun shi xiang zi	347
+陨石砖	yun shi zhuan	351
+陨石砖块	yun shi zhuan kuai	345
+陨石砖块楼梯	yun shi zhuan kuai lou ti	343
+陨石砖块墙	yun shi zhuan kuai qiang	342
+陨石砖块台阶	yun shi zhuan kuai tai jie	344
+陨石砖楼梯	yun shi zhuan lou ti	349
+陨石砖墙	yun shi zhuan qiang	348
+陨石砖台阶	yun shi zhuan tai jie	350
+在此处放置一个福鲁伊克斯块	zai ci chu fang zhi yi ge fu lu yi ke si kuai	155
+在此处放置一件石英武器或工具	zai ci chu fang zhi yi jian shi ying wu qi huo gong ju	154
+在此处链接无线终端	zai ci chu lian jie wu xian zhong duan	38
+在接口上放置一个存储总线	zai jie kou shang fang zhi yi ge cun chu zong xian	467
+在每次打开时清空搜索框	zai mei ci da kai shi qing kong sou suo kuang	57
+载入了内存卡中的配置	zai ru le nei cun ka zhong de pei zhi	311
+在世界中显示被加载的区块	zai shi jie zhong xian shi bei jia zai de qu kuai	16
+在样板管理终端隐藏或显示	zai yang ban guan li zhong duan yin cang huo xian shi	173
+在一个网络里使用个频道	zai yi ge wang luo li shi yong ge pin dao	480
+找到所有压印模板	zhao dao suo you ya yin mu ban	471
+震动	zhen dong	503
+正在合成	zheng zai he cheng	240
+正在计算	zheng zai ji suan	259
+直到接收到红石脉冲	zhi dao jie shou dao hong shi mai chong	35
+直到主产物被返回	zhi dao zhu chan wu bei fan hui	34
+置顶自动合成得到的物品	zhi ding zi dong he cheng de dao de wu pin	107
+只对存入启用过滤	zhi dui cun ru qi yong guo lv	54
+只接受玩家的请求	zhi jie shou wan jia de qing qiu	73
+只接受自动化系统的请求	zhi jie shou zi dong hua xi tong de qing qiu	74
+指令仅能在创造模式下使用	zhi ling jin neng zai chuang zao mo shi xia shi yong	289
+致密能源元件	zhi mi neng yuan yuan jian	393
+只显示可以取出的流体	zhi xian shi ke yi qu chu de liu ti	7
+只显示可以取出的物品	zhi xian shi ke yi qu chu de wu pin	4
+只有空存储元件才能被拆解	zhi you kong cun chu yuan jian cai neng bei chai jie	301
+制作	zhi zuo	157
+制作福鲁伊克斯水晶	zhi zuo fu lu yi ke si shui jing	486
+制作好的物品不会被自动输出	zhi zuo hao de wu pin bu hui bei zi dong shu chu	85
+制作一个便携元件	zhi zuo yi ge bian xie yuan jian	473
+制作一个充能器	zhi zuo yi ge chong neng qi	500
+制作一个存储元件	zhi zuo yi ge cun chu yuan jian	459
+制作一个存储总线	zhi zuo yi ge cun chu zong xian	461
+制作一个合成单元	zhi zuo yi ge he cheng dan yuan	494
+制作一个合成终端	zhi zuo yi ge he cheng zhong duan	492
+制作一个晶体催生器	zhi zuo yi ge jing ti cui sheng qi	490
+制作一个控制器	zhi zuo yi ge kong zhi qi	496
+制作一个量子链接仓	zhi zuo yi ge liang zi lian jie cang	469
+制作一个网络工具	zhi zuo yi ge wang luo gong ju	482
+制作一个线缆伪装板	zhi zuo yi ge xian lan wei zhuang ban	488
+制作一个样板编码终端	zhi zuo yi ge yang ban bian ma zhong duan	475
+制作一个陨石罗盘	zhi zuo yi ge yun shi luo pan	498
+终端	zhong duan	108
+终端设置	zhong duan she zhi	106
+中键点击	zhong jian dian ji	30
+中型赛特斯石英芽	zhong xing sai te si shi ying ya	376
+主产物	zhu chan wu	170
+自带	zi dai	205
+自动分配	zi dong fen pei	266
+自动分配模式	zi dong fen pei mo shi	76
+自动合成	zi dong he cheng	267
+自动合成完毕	zi dong he cheng wan bi	103
+自动化访问模式	zi dong hua fang wen mo shi	47
+自动输出	zi dong shu chu	86
+字节已使用	zi jie yi shi yong	261
+紫色	zi se	156
+棕色	zong se	262
+总是激活	zong shi ji huo	89
+阻挡模式	zu dang mo shi	46
+组件名称	zu jian ming cheng	273
+组件提示信息	zu jian ti shi xin xi	272
+组件图标	zu jian tu biao	275
+最大能源	zui da neng yuan	192
+最多存桶	zui duo cun tong	109
+最近一次移位	zui jin yi ci yi wei	314
+左键点击	zuo jian dian ji	40

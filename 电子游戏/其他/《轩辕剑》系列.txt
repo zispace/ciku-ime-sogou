@@ -1,0 +1,89 @@
+# 词库名称: 《轩辕剑》系列
+# 词库分类: 其它
+# 词库描述: 中文角色扮演类游戏《轩辕剑》系列的词条
+# 词条样例: 云之遥、赛特、一剑凌云山海情、杨坤硕、汉之云
+# 解析词数: 82
+# 解析异常: 0
+
+阿迭多	a die duo	41
+苍之涛	cang zhi tao	78
+车芸	che yun	54
+陈靖仇	chen jing chou	61
+淳于恒	chun yu heng	10
+端蒙	duan meng	25
+多鹏	duo peng	14
+凤凌长空千载云	feng ling chang kong qian zai yun	74
+凤天凌	feng tian ling	7
+枫之舞	feng zhi wu	82
+符验	fu yan	43
+辅子彻	fu zi che	69
+骨旋	gu xuan	42
+古月圣	gu yue sheng	70
+海大胖	hai da pang	40
+韩龙	han long	12
+寒洛	han luo	46
+汉之云	han zhi yun	76
+何然	he ran	73
+黑龙舞兮云飞扬	hei long wu xi yun fei yang	79
+横艾	heng ai	33
+瑚月	hu yue	6
+桓远之	huan yuan zhi	50
+皇甫暮云	huang fu mu yun	19
+皇甫朝云	huang fu zhao yun	34
+姬良	ji liang	56
+疾鹏	ji peng	55
+姬亭	ji ting	5
+迦兰多	jia lan duo	4
+江如红	jiang ru hong	72
+久须毗呼	jiu xu pi hu	8
+久悠	jiu you	9
+卡洛洛	ka luo luo	37
+卡玛	ka ma	63
+坎瑟儿	kan se er	39
+兰茵	lan yin	18
+李靖	li jing	62
+黎仲侠	li zhong xia	66
+临月	lin yue	45
+娄桑	lou sang	13
+陆承轩	lu cheng xuan	49
+马弃	ma qi	22
+马蕴	ma yun	24
+麦星	mai xing	38
+莫耶	mo ye	47
+慕容诗	mu rong shi	51
+妮可	ni ke	64
+青冥	qing ming	21
+蓉霜	rong shuang	3
+赛特	sai te	65
+桑纹锦	sang wen jin	68
+尚章	shang zhang	31
+少微	shao wei	44
+笙儿	sheng er	32
+水镜	shui jing	57
+司徒蔷	si tu qiang	23
+孙夷娃	sun yi wa	28
+天之痕	tian zhi hen	80
+徒维	tu wei	30
+拓跋玉儿	tuo ba yu er	59
+夏柔	xia rou	48
+小巴	xiao ba	1
+小黄龙	xiao huang long	15
+徐暮云	xu mu yun	20
+焉逢	yan feng	35
+杨坤硕	yang kun shuo	71
+耶亚希	ye ya xi	29
+一剑凌云山海情	yi jian ling yun shan hai qing	77
+嬴诗	ying shi	52
+游兆	you zhao	27
+玉澧	yu li	11
+于小雪	yu xiao xue	60
+云和山的彼端	yun he shan de bi duan	81
+云狐	yun hu	53
+云之遥	yun zhi yao	75
+张诰	zhang gao	17
+张烈	zhang lie	58
+赵昂	zhao ang	26
+芝茵	zhi yin	16
+铸石子	zhu shi zi	67
+浊山铸	zhuo shan zhu	2
+子大暑	zi da shu	36

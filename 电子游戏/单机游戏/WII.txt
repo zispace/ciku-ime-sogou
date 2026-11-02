@@ -1,0 +1,57 @@
+# 词库名称: WII
+# 词库分类: 其它
+# 词库描述: 任天堂 游戏机 WII
+# 词条样例: 恐怖体感游戏、马里奥、马里奥网球、任天堂大乱斗X、硬直读、双截棍
+# 解析词数: 50
+# 解析异常: 0
+
+超级马里奥兄弟	chao ji ma li ao xiong di	19
+大金刚系列	da jin gang xi lie	20
+方向盘模型	fang xiang pan mo xing	42
+疯狂世界	feng kuang shi jie	45
+怪物猎人	guai wu lie ren	31
+黄昏公主	huang hun gong zhu	10
+鸡腿	ji tui	32
+金手指	jin shou zhi	28
+经典手柄	jing dian shou bing	22
+恐怖体感游戏	kong bu ti gan you xi	44
+口袋妖怪	kou dai yao guai	49
+联机	lian ji	21
+胧村正	long cun zheng	9
+马里奥	ma li ao	41
+马里奥赛车	ma li ao sai che	40
+马里奥网球	ma li ao wang qiu	39
+马里奥银河	ma li ao yin he	38
+马里奥足球	ma li ao zu qiu	27
+美版	mei ban	4
+欧版	ou ban	5
+平衡板	ping heng ban	29
+破坏	po huai	47
+枪托模型	qiang tuo mo xing	43
+去除升级	qu chu sheng ji	1
+任天堂	ren tian tang	12
+任天堂大乱斗	ren tian tang da luan dou	37
+日版	ri ban	7
+软直读	ruan zhi du	35
+塞尔达	sai er da	50
+商店升级	shang dian sheng ji	3
+圣恩传说	sheng en chuan shuo	17
+生化危机暗黑编年史	sheng hua wei ji an hei bian nian shi	11
+生化危机系列	sheng hua wei ji xi lie	30
+手柄	shou bing	23
+刷机	shua ji	14
+双截棍	shuang jie gun	33
+台版	tai ban	6
+体感强化	ti gan qiang hua	8
+体感游戏	ti gan you xi	26
+瓦里奥系列	wa li ao xi lie	25
+网络升级	wang luo sheng ji	2
+吸纳式光驱	xi na shi guang qu	34
+仙乐传说	xian yue chuan shuo	16
+英雄不再	ying xiong bu zai	46
+硬直读	ying zhi du	36
+运动游戏	yun dong you xi	48
+战国无双	zhan guo wu shuang	24
+斩击女武神	zhan ji nv wu shen	18
+直读芯片	zhi du xin pian	13
+主机变砖	zhu ji bian zhuan	15

@@ -1,0 +1,21 @@
+# 词库名称: 新QQ三国词库
+# 词库分类: 角色扮演
+# 词库描述: 新QQ三国词库
+# 词条样例: 蝶妖、鸦群、桃花精、小龙女、熔岩蝎、魔灵鬼眼
+# 解析词数: 14
+# 解析异常: 0
+
+蝶妖	die yao	9
+独角兽	du jiao shou	14
+河豚精	he tun jing	5
+灵鹿	ling lu	10
+猛虎	meng hu	12
+魔灵鬼眼	mo ling gui yan	2
+熔岩蝎	rong yan xie	3
+水元素	shui yuan su	4
+桃花精	tao hua jing	7
+铁甲兽	tie jia shou	11
+小龙女	xiao long nv	6
+熊猫	xiong mao	13
+玄角火龙	xuan jiao huo long	1
+鸦群	ya qun	8

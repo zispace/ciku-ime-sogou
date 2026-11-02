@@ -1,0 +1,69 @@
+# 词库名称: 《左道巫觋》专用名词
+# 词库分类: 其它
+# 词库描述: 包括人名、称号、绰号、武器名。
+# 词条样例: 宏道女巫、阿莱夫、巴沃、劳耶、赛尔特斯、奈琪
+# 解析词数: 62
+# 解析异常: 0
+
+阿莱夫	a lai fu	60
+阿莱夫河	a lai fu he	22
+巴沃	ba wo	56
+巴沃先生	ba wo xian sheng	14
+邦德	bang de	2
+布丁小姐	bu ding xiao jie	44
+重生者	chong sheng zhe	41
+楚姐	chu jie	45
+传说之玉	chuan shuo zhi yu	28
+纯粹之心	chun cui zhi xin	27
+赐予我力量	ci yu wo li liang	16
+迪方科特	di fang ke te	54
+迪斯莱斯	di si lai si	59
+格拉斯	ge la si	4
+格洛利亚	ge luo li ya	47
+构想者	gou xiang zhe	40
+宏道女巫	hong dao nv wu	61
+宏道巫觋	hong dao wu xi	23
+活水	huo shui	21
+惊灵之带	jing ling zhi dai	25
+惊灵之铃	jing ling zhi ling	26
+觉醒者	jue xing zhe	38
+凯勒普	kai le pu	3
+康西沃	kang xi wo	50
+恪楚	ke chu	58
+劳耶	lao ye	55
+雷神理想	lei shen li xiang	7
+蕾秀	lei xiu	6
+利哥	li ge	46
+奈琪	nai qi	48
+普罗菲特	pu luo fei te	51
+启巴沃	qi ba wo	20
+清净之杖	qing jing zhi zhang	31
+丘特	qiu te	52
+让我更强壮	rang wo geng qiang zhuang	15
+人灵	ren ling	1
+荣竞之杖	rong jing zhi zhang	32
+荣耀者	rong yao zhe	43
+赛尔特斯	sai er te si	49
+深邃之玉	shen sui zhi yu	29
+泰布汀	tai bu ting	53
+维科特	wei ke te	17
+无名的工匠	wu ming de gong jiang	36
+无名者	wu ming zhe	37
+邪都	xie dou	11
+协都	xie dou	9
+邪都首领	xie dou shou ling	10
+协都首领	xie dou shou ling	8
+邪力	xie li	34
+邪力利剑	xie li li jian	33
+心都	xin dou	13
+心都首领	xin dou shou ling	12
+心力慧眼	xin li hui yan	35
+雄奇之玉	xiong qi zhi yu	30
+秀逗的看守	xiu dou de kan shou	18
+翊丘特	yi qiu te	19
+伊特诺	yi te nuo	57
+诱惑者	you huo zhe	42
+窄巷再航	zhai xiang zai hang	5
+忠诚者	zhong cheng zhe	39
+左道女巫	zuo dao nv wu	24
+左道巫觋	zuo dao wu xi	62

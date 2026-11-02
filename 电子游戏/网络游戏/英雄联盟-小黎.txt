@@ -1,0 +1,17 @@
+# 词库名称: 英雄联盟-小黎
+# 词库分类: 其它
+# 词库描述: 英雄联盟---小黎
+# 词条样例: 上单、打野、团战、中推、分推、专心玩游戏
+# 解析词数: 10
+# 解析异常: 0
+
+阿卡丽	a ka li	6
+打野	da ye	7
+分推	fen tui	2
+辅助	fu zhu	8
+上单	shang dan	10
+团战	tuan zhan	4
+推塔	tui ta	5
+中单	zhong dan	9
+中推	zhong tui	3
+专心玩游戏	zhuan xin wan you xi	1

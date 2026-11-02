@@ -1,0 +1,219 @@
+# 词库名称: 修仙游戏词库
+# 词库分类: 其它
+# 词库描述: 修仙游戏词库
+# 词条样例: 三阳一煞剑、破山断岳剑、七星磐龙剑、冰魄寒光剑、指玄道藏碑、六阳神火鉴
+# 解析词数: 212
+# 解析异常: 0
+
+百宝	bai bao	7
+百宝山庄	bai bao shan zhuang	8
+百草	bai cao	9
+百草纲目	bai cao gang mu	54
+百草堂	bai cao tang	10
+白虎玉匣	bai hu yu xia	185
+白玉	bai yu	121
+斑斓虎骨	ban lan hu gu	108
+包蒙纳妇阵	bao meng na fu zhen	30
+被生剑	bei sheng jian	20
+辟谷期	bi gu qi	28
+碧血珊瑚	bi xue shan hu	106
+冰晶蚕丝	bing jing can si	109
+冰魄寒光剑	bing po han guang jian	199
+菜根谭	cai gen tan	169
+参气丹	can qi dan	85
+参悟	can wu	12
+藏宝图	cang bao tu	192
+乘马班如阵	cheng ma ban ru zhen	34
+出窍期	chu qiao qi	24
+淬炼	cui lian	63
+丹药	dan yao	99
+道藏	dao zang	13
+地直大方阵	di zhi da fang zhen	42
+定神木	ding shen mu	123
+东皇太一钟	dong huang tai yi zhong	196
+渡劫期	du jie qi	21
+发蒙正法阵	fa meng zheng fa zhen	31
+飞龙在天阵	fei long zai tian zhen	45
+分神期	fen shen qi	23
+封神演义	feng shen yan yi	173
+伏波辟水诀	fu bo pi shui jue	148
+诰命真经	gao ming zhen jing	155
+功德	gong de	57
+古纹青石剑	gu wen qing shi jian	211
+广寒丝	guang han si	74
+寒冰绝龙珠	han bing jue long zhu	71
+含章可贞阵	han zhang ke zhen zhen	41
+皓天瓷	hao tian ci	76
+皓月丹	hao yue dan	83
+何首乌根	he shou wu gen	140
+合体期	he ti qi	22
+红楼梦	hong lou meng	178
+虎跑墨	hu pao mo	66
+化丹水	hua dan shui	93
+黄精	huang jing	134
+黄精根	huang jing gen	144
+黄泉	huang quan	110
+黄泉沙	huang quan sha	115
+黄裳元吉阵	huang shang yuan ji zhen	39
+混元金砖	hun yuan jin zhuan	77
+或跃在渊阵	huo yue zai yuan zhen	48
+即鹿无虞阵	ji lu wu yu zhen	35
+见龙在田阵	jian long zai tian zhen	47
+剑心通灵	jian xin tong ling	161
+剑心通明	jian xin tong ming	162
+蛟龙须	jiao long xu	100
+金丹期	jin dan qi	26
+金风玉露	jin feng yu lu	90
+金砂	jin sha	117
+金生水	jin sheng shui	95
+金星木	jin xing mu	125
+镜花水月幡	jing hua shui yue fan	193
+镜花缘	jing hua yuan	175
+静室	jing shi	16
+警世通言	jing shi tong yan	172
+聚灵丹	ju ling dan	84
+开元阵	kai yuan zhen	59
+亢龙有悔阵	kang long you hui zhen	44
+括囊无咎阵	kuo nang wu jiu zhen	40
+垃圾剑	la ji jian	18
+了缘拂尘	le yuan fu chen	188
+雷音钟	lei yin zhong	190
+炼丹房	lian dan fang	2
+聊斋志异	liao zhai zhi yi	174
+烈火酒	lie huo jiu	92
+烈焰金光柱	lie yan jin guang zhu	72
+临江辟水诀	lin jiang pi shui jue	150
+玲珑	ling long	5
+玲珑宝阁	ling long bao ge	6
+灵芝粉	ling zhi fen	88
+灵芝根	ling zhi gen	141
+六壬神定	liu ren shen ding	157
+六阳神火鉴	liu yang shen huo jian	195
+龙虎开云符	long hu kai yun fu	65
+龙蟠虎踞	long pan hu ju	82
+龙蛇交	long she jiao	87
+龙涎水	long xian shui	111
+龙须笔	long xu bi	68
+龙须草	long xu cao	127
+龙须草液	long xu cao ye	94
+龙须草籽	long xu cao zi	137
+龙战于野阵	long zhan yu ye zhen	38
+銮元金箔	luan yuan jin bo	78
+履霜坚冰阵	lv shuang jian bing zhen	43
+苗圃	miao pu	11
+墨叶血浪剑	mo ye xue lang jian	202
+墨玉	mo yu	122
+木禾谷粒	mu he gu li	136
+南明离火剑	nan ming li huo jian	206
+凝玉膏	ning yu gao	86
+磐桓建侯阵	pan huan jian hou zhen	37
+蟠桃	pan tao	132
+蟠桃树枝	pan tao shu zhi	142
+破山断岳剑	po shan duan yue jian	207
+七彩鹿茸	qi cai lu rong	107
+气机感应	qi ji gan ying	50
+奇门遁甲	qi men dun jia	51
+七星磐龙剑	qi xing pan long jian	201
+泣血涟如阵	qi xue lian ru zhen	32
+潜龙勿用阵	qian long wu yong zhen	49
+千年何首乌	qian nian he shou wu	130
+千年灵芝	qian nian ling zhi	131
+千年人参	qian nian ren shen	135
+千年雪莲	qian nian xue lian	129
+乾元一气炉	qian yuan yi qi lu	64
+清肠稻	qing chang dao	126
+青龙伏魔剑	qing long fu mo jian	208
+青龙玉匣	qing long yu xia	186
+请神香	qing shen xiang	181
+清香白莲台	qing xiang bai lian tai	197
+青玉简页	qing yu jian ye	189
+人参根	ren shen gen	145
+三国演义	san guo yan yi	177
+三国志	san guo zhi	165
+三皇内文	san huang nei wen	154
+三昧真火	san mei zhen huo	52
+三清水	san qing shui	98
+三阳一煞剑	san yang yi sha jian	210
+三阳真水	san yang zhen shui	114
+三阴绝脉剑	san yin jue mai jian	205
+三阴玄寒液	san yin xuan han ye	89
+三阴真水	san yin zhen shui	113
+善堂	shan tang	62
+上善若水剑	shang shan ruo shui jian	203
+蛇纹木	she wen mu	124
+涉泽辟水诀	she ze pi shui jue	149
+生剑	sheng jian	19
+生死玄关	sheng si xuan guan	14
+史记	shi ji	166
+世说新语	shi shuo xin yu	163
+石英	shi ying	120
+水浒传	shui hu zhuan	179
+搜神记	sou shen ji	176
+太乙金光剑	tai yi jin guang jian	200
+探龙穴	tan long xue	60
+探龙寻脉	tan long xun mai	55
+天诚纸	tian cheng zhi	67
+天工开元	tian gong kai yuan	56
+天宫秘箓	tian gong mi lu	187
+天雷万磁剑	tian lei wan ci jian	209
+天罗地网	tian luo di wang	70
+屯膏未光阵	tun gao wei guang zhen	33
+屯如邅如阵	tun ru zhan ru zhen	36
+万法归宗	wan fa gui zong	53
+万寿龟壳	wan shou gui qiao	101
+万寿龟足	wan shou gui zu	102
+围炉夜话	wei lu ye hua	168
+无根水	wu gen shui	112
+乌光玄铁剑	wu guang xuan tie jian	204
+物理通明	wu li tong ming	147
+五岳山形图	wu yue shan xing tu	153
+五岳神形图	wu yue shen xing tu	151
+五岳真形图	wu yue zhen xing tu	152
+息壤	xi rang	118
+西游记	xi you ji	180
+仙府	xian fu	61
+仙府山门	xian fu shan men	58
+仙圃灵苑	xian pu ling yuan	1
+先天罡气	xian tian gang qi	159
+先天剑气	xian tian jian qi	160
+先天神数	xian tian shen shu	158
+先天太极图	xian tian tai ji tu	194
+小窗幽记	xiao chuang you ji	167
+心动期	xin dong qi	27
+星辰罗列	xing chen luo lie	75
+星磁元光屏	xing ci yuan guang ping	69
+醒世恒言	xing shi heng yan	171
+玄冰酒	xuan bing jiu	91
+玄关	xuan guan	15
+玄光珍珠	xuan guang zhen zhu	105
+玄武玉匣	xuan wu yu xia	183
+雪莲根	xue lian gen	139
+雪莲水	xue lian shui	96
+炎上	yan shang	3
+炎上宫	yan shang gong	4
+阳鱼目	yang yu mu	103
+夜明珠	ye ming zhu	191
+阴阳二气匣	yin yang er qi xia	73
+阴阳玉柱	yin yang yu zhu	80
+阴鱼目	yin yu mu	104
+御剑飞行	yu jian fei xing	146
+喻世明言	yu shi ming yan	170
+玉虚桃木剑	yu xu tao mu jian	212
+怨龙水	yuan long shui	97
+元婴期	yuan ying qi	25
+云母	yun mu	119
+镇府神碑	zhen fu shen bei	182
+镇元桩	zhen yuan zhuang	79
+指玄道藏碑	zhi xuan dao zang bei	198
+终日乾乾阵	zhong ri qian qian zhen	46
+朱果	zhu guo	133
+朱果树枝	zhu guo shu zhi	143
+筑基期	zhu ji qi	29
+主剑	zhu jian	17
+朱雀玉匣	zhu que yu xia	184
+朱砂	zhu sha	116
+紫微斗数	zi wei dou shu	156
+子午经络	zi wu jing luo	81
+子午桑树枝	zi wu sang shu zhi	138
+子午叶	zi wu ye	128
+资治通鉴	zi zhi tong jian	164

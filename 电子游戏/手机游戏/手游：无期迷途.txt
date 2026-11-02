@@ -1,0 +1,158 @@
+# 词库名称: 手游：无期迷途
+# 词库分类: 其他
+# 词库描述: 无期迷途常用词汇
+# 词条样例: 砂海、彼岸诊所、地下竞技场、辛迪加治安局、新城治安局、涅槃工业园
+# 解析词数: 151
+# 解析异常: 0
+
+阿黛拉	a dai la	73
+艾恩	ai en	70
+艾可	ai ke	63
+艾米潘	ai mi pan	83
+艾瑞尔	ai rui er	75
+爱缇	ai ti	106
+奥古斯特	ao gu si te	105
+奥利弗	ao li fu	67
+嗷呜	ao wu	120
+白逸	bai yi	126
+毕安卡	bi an ka	89
+彼岸诊所	bi an zhen suo	139
+采购办	cai gou ban	14
+残锋	can feng	32
+辰砂	chen sha	78
+春灯旧市	chun deng jiu shi	2
+黛伦	dai lun	119
+代码重构	dai ma chong gou	1
+德雷雅	de lei ya	124
+迪蒙	di meng	111
+狄斯	di si	151
+狄斯暗影	di si an ying	16
+狄斯城	di si cheng	23
+狄斯港	di si gang	128
+地下竞技场	di xia jing ji chang	138
+嘟嘟	du du	51
+杜若	du ruo	91
+渡鸦	du ya	117
+多芙	duo fu	36
+多莉	duo li	56
+厄兆深渊	e zhao shen yuan	4
+恩菲尔	en fei er	104
+锋纪十训	feng ji shi xun	33
+福克斯先生	fu ke si xian sheng	60
+芙洛拉	fu luo la	47
+戈蓝	ge lan	50
+管理局	guan li ju	12
+观星者	guan xing zhe	101
+广场阴霾	guang chang yin mai	5
+哈梅尔	ha mei er	122
+海拉	hai la	112
+赫卡蒂	he ka di	113
+赫罗	he luo	64
+胡椒	hu jiao	46
+混沌彼岸	hun dun bi an	15
+混沌残响	hun dun can xiang	6
+机密检索	ji mi jian suo	30
+极限挑战	ji xian tiao zhan	21
+记忆风暴	ji yi feng bao	28
+加洛法诺	jia luo fa nuo	49
+监察密令	jian cha mi ling	13
+监管事件	jian guan shi jian	9
+禁闭者	jin bi zhe	149
+九十九	jiu shi jiu	87
+局长	ju zhang	148
+卡门奈特	ka men nai te	116
+卡米利安	ka mi li an	84
+卡斯洛	ka si luo	61
+卡瓦卡瓦	ka wa ka wa	52
+卡西娅	ka xi ya	94
+开尔文	kai er wen	102
+可可莉克	ke ke li ke	121
+克里斯蒂娜	ke li si di na	39
+柯琳	ke lin	88
+科希	ke xi	77
+蔻蔻	kou kou	79
+狂厄特训	kuang e te xun	22
+奎恩大厦	kui en da sha	134
+拉弥亚	la mi ya	55
+莱塔	lai ta	48
+蓝鹫	lan jiu	95
+兰利	lan li	125
+狼獾	lang huan	59
+乐园环境	le yuan huan jing	3
+雷比尼斯	lei bi ni si	115
+雷温	lei wen	114
+丽莎	li sha	44
+黎莎洛	li sha luo	41
+里湾	li wan	141
+里湾工业区	li wan gong ye qu	131
+李维	li wei	93
+流民寨	liu min zhai	133
+露莉艾卡	lu li ai ka	53
+罗睺	luo hou	98
+玛蒂尔达	ma di er da	58
+玛奇朵	ma qi duo	86
+麦昆	mai kun	54
+曼缇斯	man ti si	82
+莓丝	mei si	66
+米拉	mi la	35
+秘盟	mi meng	8
+莫德莉	mo de li	92
+摩尔	mo er	109
+模仿大赛	mo fang da sai	145
+茉莉	mo li	72
+娜恰	na qia	110
+闹鬼剧组	nao gui ju zu	146
+内海	nei hai	24
+妮诺	ni nuo	68
+涅槃工业园	nie pan gong ye yuan	135
+诺克斯	nuo ke si	127
+帕尔马废墟	pa er ma fei xu	25
+帕加茜	pa jia qian	69
+佩姬	pei ji	45
+珀尔夫人	po er fu ren	118
+破碎防线	po sui fang xian	19
+破晓征召	po xiao zheng zhao	31
+普希拉	pu xi la	85
+切尔西伯爵	qie er xi bo jue	90
+清剿行动	qing jiao xing dong	26
+情绪检测	qing xu jian ce	34
+权能	quan neng	7
+瑞思	rui si	38
+萨妮	sa ni	40
+瑟琳	se lin	123
+砂盗聚集地	sha dao ju ji di	130
+砂海	sha hai	140
+砂海航道	sha hai hang dao	129
+数据间隙	shu ju jian xi	20
+泰特拉	tai te la	81
+瓦尼菈	wa ni la	97
+维多利亚	wei duo li ya	65
+温蒂	wen di	80
+无患子	wu huan zi	42
+无尽梦魇	wu jin meng yan	18
+污染之巢	wu ran zhi chao	27
+希格林德	xi ge lin de	103
+夏音	xia yin	71
+橡木匣	xiang mu xia	108
+肖恩	xiao en	37
+新城	xin cheng	142
+新城治安局	xin cheng zhi an ju	136
+辛迪加	xin di jia	143
+辛迪加治安局	xin di jia zhi an ju	137
+锈河	xiu he	144
+锈河异常	xiu he yi chang	147
+烟烟	yan yan	57
+夜莺	ye ying	10
+夜莺助手	ye ying zhu shou	11
+异方晶	yi fang jing	150
+伊芙	yi fu	96
+伊格尼	yi ge ni	76
+伊琳娜	yi lin na	100
+疑凶追影	yi xiong zhui ying	29
+优利卡	you li ka	62
+幽冕海拉	you mian hai la	107
+尤尼	you ni	74
+泽斐尔	ze fei er	43
+浊暗之井	zhuo an zhi jing	132
+浊暗之阱	zhuo an zhi jing	17
+卓娅	zhuo ya	99

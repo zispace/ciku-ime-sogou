@@ -1,0 +1,51 @@
+# 词库名称: 网游-新兽血沸腾
+# 词库分类: 其它
+# 词库描述: 《新兽血沸腾》以同名人气小说为背景，在经典2D网游《兽血沸腾》基础上进行全面革新升级
+# 词条样例: 中级魔法师、祭祀、人族法师、剑士、荆棘剑士
+# 解析词数: 44
+# 解析异常: 0
+
+白银剑士	bai yin jian shi	32
+法师	fa shi	40
+风暴游侠	feng bao you xia	20
+风语祭祀	feng yu ji si	11
+风语者	feng yu zhe	19
+钢铁剑士	gang tie jian shi	33
+高级魔法师	gao ji mo fa shi	26
+黑夜游侠	hei ye you xia	21
+黄金剑士	huang jin jian shi	31
+祭祀	ji si	39
+剑士	jian shi	42
+见习猎人	jian xi lie ren	5
+见习魔法师	jian xi mo fa shi	28
+见习游侠	jian xi you xia	23
+荆棘剑士	jing ji jian shi	35
+狂暴战神	kuang bao zhan shen	13
+猎人	lie ren	37
+灵魂歌者	ling hun ge zhe	10
+魔导师	mo dao shi	25
+魔法学徒	mo fa xue tu	29
+怒霆战士	nu ting zhan shi	14
+青铜剑士	qing tong jian shi	34
+权杖祭祀	quan zhang ji si	8
+人族	ren zu	44
+人族法师	ren zu fa shi	30
+人族剑士	ren zu jian shi	36
+人族游侠	ren zu you xia	24
+森林之王	sen lin zhi wang	2
+神箭哲琴	shen jian zhe qin	1
+嗜血勇士	shi xue yong shi	16
+兽族	shou zu	43
+兽族祭祀	shou zu ji si	12
+兽族猎人	shou zu lie ren	6
+兽族勇士	shou zu yong shi	17
+兽族战士	shou zu zhan shi	18
+维安萨满	wei an sa man	7
+巡林射手	xun lin she shou	4
+游侠	you xia	38
+御刃箭手	yu ren jian shou	3
+月光游侠	yue guang you xia	22
+战斗大师	zhan dou da shi	15
+战士	zhan shi	41
+战争祭祀	zhan zheng ji si	9
+中级魔法师	zhong ji mo fa shi	27

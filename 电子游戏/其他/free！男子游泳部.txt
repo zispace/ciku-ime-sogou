@@ -1,0 +1,40 @@
+# 词库名称: free！男子游泳部
+# 词库分类: 其它
+# 词库描述: 包含所有关于free的名词，cp，游泳方式，主角口癖名言等
+# 词条样例: 松冈凛、龙崎怜、叶月渚、笹部吾朗、凛遥、仰泳
+# 解析词数: 33
+# 解析异常: 0
+
+不要反抗水而是接受它	bu yao fan kang shui er shi jie shou ta	2
+大天使	da tian shi	1
+蝶泳	die yong	16
+海豚	hai tun	11
+蝴蝶	hu die	7
+虎鲸	hu jing	9
+鲛柄学园	jiao bing xue yuan	12
+橘真琴	ju zhen qin	32
+怜渚	lian zhu	20
+凛似	lin si	18
+凛遥	lin yao	21
+龙崎怜	long qi lian	30
+企鹅	qi e	8
+七濑遥	qi lai yao	33
+青花鱼	qing hua yu	4
+鲨鱼	sha yu	10
+山崎宗介	shan qi zong jie	24
+似鸟爱一郎	si niao ai yi lang	25
+松冈江	song gang jiang	28
+松冈凛	song gang lin	31
+笹部吾朗	ti bu wu lang	23
+天方美帆	tian fang mei fan	27
+蛙泳	wa yong	14
+我会让你看到你从未见过的风景	wo hui rang ni kan dao ni cong wei jian guo de feng jing	3
+我只游自由泳	wo zhi you zi you yong	5
+岩鸢高中	yan yuan gao zhong	13
+仰泳	yang yong	15
+叶月渚	ye yue zhu	29
+幼驯染	you xun ran	6
+御子柴清十郎	yu zi chai qing shi lang	26
+真凛	zhen lin	19
+真遥	zhen yao	22
+自由泳	zi you yong	17

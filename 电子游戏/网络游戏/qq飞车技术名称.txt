@@ -1,0 +1,22 @@
+# 词库名称: qq飞车技术名称
+# 词库分类: 其它
+# 词库描述: qq飞车的各种技术名称
+# 词条样例: 小喷、双喷、段位双喷、侧身、侧身漂移
+# 解析词数: 15
+# 解析异常: 0
+
+百步穿杨	bai bu chuan yang	9
+侧身	ce shen	12
+侧身漂移	ce shen piao yi	11
+段位双喷	duan wei shuang pen	13
+疯狂道具赛	feng kuang dao ju sai	6
+风之使者	feng zhi shi zhe	7
+魔法学院	mo fa xue yuan	2
+情迷法兰西	qing mi fa lan xi	5
+神枪手	shen qiang shou	10
+时之沙	shi zhi sha	3
+双喷	shuang pen	14
+西川古镇	xi chuan gu zhen	1
+小喷	xiao pen	15
+遥控炸弹	yao kong zha dan	8
+章鱼的八宝舟	zhang yu de ba bao zhou	4

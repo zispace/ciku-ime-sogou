@@ -1,0 +1,18 @@
+# 词库名称: 网游-屠魔
+# 词库分类: 其它
+# 词库描述: 《屠魔》是人人网首款真实社交网络游戏
+# 词条样例: 北邙山、百草门、炎极热之魔、清明世界、混沌之魔、力牧
+# 解析词数: 11
+# 解析异常: 0
+
+百草门	bai cao men	9
+北邙山	bei mang shan	11
+风后	feng hou	2
+混沌之魔	hun dun zhi mo	4
+力牧	li mu	1
+清明世界	qing ming shi jie	5
+三足金乌	san zu jin wu	7
+炎极热之魔	yan ji re zhi mo	6
+应龙	ying long	3
+玉虚派	yu xu pai	10
+御影堂	yu ying tang	8

@@ -1,0 +1,99 @@
+# 词库名称: 网游-传奇3
+# 词库分类: 其它
+# 词库描述: 传奇3》是韩国娱美德公司开发的一款网络游戏
+# 词条样例: 金氏、南宫小姐、金铁匠、士官、多钩猫、钉耙猫
+# 解析词数: 92
+# 解析异常: 0
+
+八荒	ba huang	50
+白虎剑	bai hu jian	55
+半兽人	ban shou ren	71
+半兽勇士	ban shou yong shi	68
+半兽战士	ban shou zhan shi	70
+半月	ban yue	14
+匕首	bi shou	65
+薄刀	bo dao	57
+裁决之杖	cai jue zhi zhang	36
+赤血宝剑	chi xue bao jian	53
+稻草人	dao cao ren	77
+道士	dao shi	90
+德秀	de xiu	87
+钉耙猫	ding pa mao	74
+毒蜘蛛	du zhi zhu	73
+短剑	duan jian	52
+多钩猫	duo gou mao	75
+法师	fa shi	91
+飞魂魔刃	fei hun mo ren	17
+封魔剑	feng mo jian	1
+风之鹤嘴锄	feng zhi he zui chu	60
+攻杀铁剑	gong sha tie jian	59
+骨玉权杖	gu yu quan zhang	20
+蛤蟆	ha ma	76
+海魂	hai hun	30
+鹤嘴锄	he zui chu	61
+黑光降魔	hei guang xiang mo	12
+红光偃月	hong guang yan yue	28
+金氏	jin shi	88
+金铁匠	jin tie jiang	83
+井中月	jing zhong yue	39
+浪雨刀	lang yu dao	56
+炼狱	lian yu	40
+凌风	ling feng	49
+龙纹剑	long wen jian	2
+名称	ming cheng	67
+命运之刃	ming yun zhi ren	41
+名字	ming zi	82
+魔杖	mo zhang	26
+木剑	mu jian	66
+南宫小姐	nan gong xiao jie	85
+凝霜	ning shuang	45
+诺玛族魔杖	nuo ma zu mo zhang	25
+诺玛族修罗	nuo ma zu xiu luo	44
+潘夜命运之刃	pan ye ming yun zhi ren	37
+潘夜魔杖	pan ye mo zhang	23
+潘夜无极棍	pan ye wu ji gun	5
+潘夜血饮	pan ye xue yin	21
+潘夜银蛇	pan ye yin she	7
+霹雷	pi lei	35
+破魂	po hun	54
+破山剑	po shan jian	34
+青铜斧	qing tong fu	51
+青铜剑	qing tong jian	64
+森林雪人	sen lin xue ren	69
+上官小姐	shang guan xiao jie	89
+士官	shi guan	81
+嗜魂法杖	shi hun fa zhang	18
+食人花	shi ren hua	72
+双刃剑	shuang ren jian	43
+天神法杖	tian shen fa zhang	16
+铁剑	tie jian	63
+铁轮	tie lun	19
+屠龙	tu long	32
+王大人	wang da ren	86
+沃玛降魔	wo ma xiang mo	11
+沃玛修罗	wo ma xiu luo	46
+沃玛偃月	wo ma yan yue	27
+无极棍	wu ji gun	4
+无名刀	wu ming dao	8
+乌木剑	wu mu jian	62
+降魔	xiang mo	13
+逍遥扇	xiao yao shan	3
+修罗	xiu luo	47
+许师傅	xu shi fu	84
+旋风流星刀	xuan feng liu xing dao	33
+血饮	xue yin	24
+焱火剑	yan huo jian	58
+偃月	yan yue	29
+银蛇	yin she	10
+勇气	yong qi	78
+勇气道士	yong qi dao shi	80
+炸铜炼狱	zha tong lian yu	42
+斩马刀	zhan ma dao	48
+战士	zhan shi	92
+正鹤道士	zheng he dao shi	79
+祖玛裁决之杖	zu ma cai jue zhi zhang	38
+祖玛骨玉权杖	zu ma gu yu quan zhang	22
+祖玛无极棍	zu ma wu ji gun	6
+诅咒半月	zu zhou ban yue	15
+诅咒海魂	zu zhou hai hun	31
+诅咒银蛇	zu zhou yin she	9

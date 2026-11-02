@@ -1,0 +1,27 @@
+# 词库名称: 网游-星战三国
+# 词库分类: 其它
+# 词库描述: 《星战三国》是轮回制星战网游
+# 词条样例: 护甲、跃迁消耗、杰姆卡乌、伦贝克、芙丽珂维、帝国荣耀号战舰
+# 解析词数: 20
+# 解析异常: 0
+
+安装空间	an zhuang kong jian	15
+巴斯洛伊尔	ba si luo yi er	2
+存储空间	cun chu kong jian	14
+帝国荣耀号战舰	di guo rong yao hao zhan jian	3
+芙丽珂维	fu li ke wei	4
+海尔维希	hai er wei xi	5
+护甲	hu jia	19
+回避修正	hui bi xiu zheng	16
+杰姆卡乌	jie mu ka wu	9
+科技需求	ke ji xu qiu	10
+林伯利安	lin bo li an	1
+伦贝克	lun bei ke	6
+命中修正	ming zhong xiu zheng	17
+帕系法尔	pa xi fa er	8
+生命值	sheng ming zhi	20
+亚斯古里	ya si gu li	7
+移动力	yi dong li	18
+跃迁时间	yue qian shi jian	13
+跃迁消耗	yue qian xiao hao	12
+制造时间	zhi zao shi jian	11

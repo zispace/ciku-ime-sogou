@@ -1,0 +1,13 @@
+# 词库名称: 憨憨驴
+# 词库分类: 其它
+# 词库描述: 憨憨驴卡通形象，其形象为一只穿着蓝色背心的，黄棕色的小毛驴。目前，憨憨驴的壁纸、四格漫画、QQ表情已推出，并在不断更新中，深受广大网友喜欢。
+# 词条样例: 憨憨驴的秋天、憨憨驴的春天、憨憨驴的执着、憨憨驴的冬天、憨憨驴的夏天
+# 解析词数: 6
+# 解析异常: 0
+
+憨憨驴的春天	han han lv de chun tian	6
+憨憨驴的冬天	han han lv de dong tian	3
+憨憨驴的精神	han han lv de jing shen	2
+憨憨驴的秋天	han han lv de qiu tian	4
+憨憨驴的夏天	han han lv de xia tian	5
+憨憨驴的执着	han han lv de zhi zhuo	1

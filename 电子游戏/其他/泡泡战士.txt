@@ -1,0 +1,91 @@
+# 词库名称: 泡泡战士
+# 词库分类: 其它
+# 词库描述: 还在为撸泡泡的时候打错词被人呵呵而烦恼？
+# 词条样例: 尼玛猥琐狙、救人、蓝棉狙、喷子、营救
+# 解析词数: 84
+# 解析异常: 0
+
+宝宝	bao bao	22
+爆裂	bao lie	51
+步枪	bu qiang	72
+穿墙	chuan qiang	1
+大神	da shen	30
+衮喷	gun pen	11
+衮散	gun san	10
+韩服	han fu	38
+黑棉	hei mian	58
+黑棉机枪	hei mian ji qiang	62
+黑棉狙	hei mian ju	70
+黑棉喷	hei mian pen	66
+黑妞	hei niu	21
+红棉	hong mian	56
+红棉机枪	hong mian ji qiang	60
+红棉狙	hong mian ju	68
+红棉喷	hong mian pen	64
+华蓝	hua lan	12
+华丽蓝蓝	hua li lan lan	13
+黄金爆裂	huang jin bao lie	39
+黄金爆裂机枪	huang jin bao lie ji qiang	42
+黄金爆裂狙	huang jin bao lie ju	48
+黄金爆裂喷	huang jin bao lie pen	45
+黄金尖峰	huang jin jian feng	41
+黄金尖峰机枪	huang jin jian feng ji qiang	44
+黄金尖峰狙	huang jin jian feng ju	50
+黄金尖峰喷	huang jin jian feng pen	47
+黄金猛兽	huang jin meng shou	40
+黄金猛兽机枪	huang jin meng shou ji qiang	43
+黄金猛兽狙	huang jin meng shou ju	49
+黄金猛兽喷	huang jin meng shou pen	46
+击爆	ji bao	83
+机枪	ji qiang	71
+尖峰	jian feng	54
+金棉	jin mian	57
+金棉机枪	jin mian ji qiang	61
+金棉狙	jin mian ju	69
+金棉喷	jin mian pen	65
+救人	jiu ren	81
+救人啊尼玛	jiu ren a ni ma	80
+狙击	ju ji	78
+狙神	ju shen	77
+坑爹战士	keng die zhan shi	2
+垃圾狗	la ji gou	28
+垃圾狗叫毛	la ji gou jiao mao	27
+蓝蓝	lan lan	15
+蓝妹妹	lan mei mei	14
+蓝棉	lan mian	55
+蓝棉机枪	lan mian ji qiang	59
+蓝棉狙	lan mian ju	67
+蓝棉喷	lan mian pen	63
+烂苹果	lan ping guo	3
+两秒四个	liang miao si ge	24
+没装备	mei zhuang bei	26
+猛兽	meng shou	53
+奶我	nai wo	79
+尼玛猥琐啊	ni ma wei suo a	35
+尼玛猥琐狙	ni ma wei suo ju	75
+啪啪战士	pa pa zhan shi	4
+胖墩	pang dun	19
+胖子	pang zi	18
+泡封	pao feng	84
+喷子	pen zi	73
+皮蛋	pi dan	20
+强制	qiang zhi	9
+强制步	qiang zhi bu	6
+强制喷	qiang zhi pen	7
+强制散	qiang zhi san	8
+禽兽	qin shou	52
+散弹	san dan	74
+桑不起	sang bu qi	29
+沙神	sha shen	25
+死胖子	si pang zi	17
+台服	tai fu	37
+玩猥琐	wan wei suo	36
+猥琐狙	wei suo ju	76
+窝家	wo jia	34
+小乖	xiao guai	23
+小强	xiao qiang	16
+新手黑	xin shou hei	31
+营救	ying jiu	82
+渣渣	zha zha	33
+渣渣叫毛	zha zha jiao mao	32
+扎针	zha zhen	5

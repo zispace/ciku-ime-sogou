@@ -1,0 +1,30 @@
+# 词库名称: 天谕
+# 词库分类: 其它
+# 词库描述: 由网易盘古工作室研发的大型3D东方玄幻MMORPG《天谕》，这款游戏采用自研引擎及云智能等多种技术制作，游戏中构建了多种族文明碰撞的玄幻大世界，拥有全新的融入动作元素的MMORPG战斗模式，给玩家带来全新的游戏体验。
+# 词条样例: 永恒、赤帝、黑帝、九尾、半兽人、仙菇
+# 解析词数: 23
+# 解析异常: 0
+
+白帝	bai di	17
+半兽人	ban shou ren	8
+北狼	bei lang	9
+赤帝	chi di	15
+黑帝	hei di	14
+鸿蒙	hong meng	23
+化蝶	hua die	12
+黄帝	huang di	18
+荒流	huang liu	20
+九尾	jiu wei	13
+傀儡	kui lei	4
+轮回	lun hui	21
+木妖	mu yao	11
+青帝	qing di	16
+嗜血魔骷	shi xue mo ku	10
+五帝	wu di	1
+汐族	xi zu	3
+仙菇	xian gu	6
+星辰	xing chen	19
+熊雳	xiong li	5
+翼族	yi zu	2
+永恒	yong heng	22
+元狸	yuan li	7

@@ -1,0 +1,20 @@
+# 词库名称: 网游-魔卡
+# 词库分类: 其它
+# 词库描述: 《魔卡》游戏为卡通的表现形式。之所以称其为塔罗牌网游
+# 词条样例: 远古传说、阿奈斯、精灵、艾尔舒伯、阿克雷因、神之武器
+# 解析词数: 13
+# 解析异常: 0
+
+阿克雷因	a ke lei yin	6
+阿奈斯	a nai si	12
+阿奈斯大陆	a nai si da lu	11
+艾尔舒伯	ai er shu bo	9
+暗黑君主陨落	an hei jun zhu yun luo	1
+古代精灵	gu dai jing ling	8
+精灵	jing ling	10
+神之武器	shen zhi wu qi	4
+兽人	shou ren	5
+曙光再现	shu guang zai xian	3
+伊彼尼达斯符文	yi bi ni da si fu wen	2
+伊拉之泉	yi la zhi quan	7
+远古传说	yuan gu chuan shuo	13

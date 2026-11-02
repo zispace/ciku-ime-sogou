@@ -1,0 +1,28 @@
+# 词库名称: QQ三国8月最新更新
+# 词库分类: 其它
+# 词库描述: QQ三国常用词
+# 词条样例: 于毒、朋蛇、吕布、程咨、云想衣、小龙女
+# 解析词数: 21
+# 解析异常: 0
+
+波才	bo cai	19
+程咨	cheng zi	7
+邓茂	deng mao	20
+高览	gao lan	14
+谷利	gu li	10
+何曼	he man	21
+华雄	hua xiong	12
+贾华	jia hua	4
+狂龙	kuang long	1
+龙子子	long zi zi	2
+吕布	lv bu	11
+朋蛇	peng she	15
+小龙女	xiao long nv	3
+颜良	yan liang	8
+于毒	yu du	18
+袁绍	yuan shao	5
+云夫人	yun fu ren	9
+云想衣	yun xiang yi	6
+张梁	zhang liang	16
+张曼城	zhang man cheng	17
+赵岑	zhao cen	13

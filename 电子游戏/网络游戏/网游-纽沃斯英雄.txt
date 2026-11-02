@@ -1,0 +1,123 @@
+# 词库名称: 网游-纽沃斯英雄
+# 词库分类: 其它
+# 词库描述: 《纽沃斯英雄》，是一款由美国S2 GAME开发的仿dota的3D类网游
+# 词条样例: 奥菲利亚、暴雨神灵、被动属性、导师指环、毒龙、钢制头盔
+# 解析词数: 116
+# 解析异常: 0
+
+矮人火枪手	ai ren huo qiang shou	116
+暗影祭祀	an ying ji si	115
+暗影萨满	an ying sa man	114
+奥菲利亚	ao fei li ya	113
+暴雨神灵	bao yu shen ling	112
+被动属性	bei dong shu xing	111
+传送石	chuan song shi	110
+传送靴	chuan song xue	109
+传送钥匙	chuan song yao shi	108
+刺蛇	ci she	107
+导师指环	dao shi zhi huan	106
+德鲁伊	de lu yi	105
+敌法师	di fa shi	104
+玷污魔女	dian wu mo nv	2
+镀金战甲	du jin zhan jia	102
+毒龙	du long	103
+法师之杖	fa shi zhi zhang	101
+飞翼靴	fei yi xue	100
+风暴之杖	feng bao zhi zhang	99
+钢质头盔	gang zhi tou kui	97
+钢制头盔	gang zhi tou kui	98
+攻击时	gong ji shi	96
+攻击速度	gong ji su du	95
+孤魂行者	gu hun xing zhe	94
+观星仪	guan xing yi	93
+光辉之石	guang hui zhi shi	92
+贵族王冠	gui zu wang guan	91
+国王之剑	guo wang zhi jian	90
+黑暗女鬼	hei an nv gui	89
+蝴蝶仙子	hu die xian zi	88
+画戟	hua ji	87
+恢复挂饰	hui fu gua shi	86
+恢复头饰	hui fu tou shi	85
+恢复项链	hui fu xiang lian	84
+回溯神石	hui su shen shi	83
+寂静头盔	ji jing tou kui	81
+饥渴之心	ji ke zhi xin	82
+剑圣	jian sheng	80
+精炼锤	jing lian chui	79
+剧毒术士	ju du shu shi	78
+剧毒蜥蜴	ju du xi yi	77
+军靴	jun xue	76
+铠甲	kai jia	1
+开膛手杰克	kai tang shou jie ke	75
+库尔德拉的图腾	ku er de la de tu teng	74
+阔剑	kuo jian	73
+蓝焰之眼	lan yan zhi yan	72
+雷语者	lei yu zhe	71
+冷冻宅男	leng dong zhai nan	70
+力量手镯	li liang shou zhuo	69
+力量之斧	li liang zhi fu	68
+炼金术师的手骨	lian jin shu shi de shou gu	67
+猎杀者	lie sha zhe	65
+烈焰魔导士	lie yan mo dao shi	66
+灵动之靴	ling dong zhi xue	64
+灵魂行者	ling hun xing zhe	63
+灵魂指环	ling hun zhi huan	62
+流浪护符	liu lang hu fu	61
+名称	ming cheng	60
+魔法恢复	mo fa hui fu	59
+魔法课本	mo fa ke ben	58
+魔法项链	mo fa xiang lian	57
+墨菲尔赫的神力	mo fei er he de shen li	54
+魔力卷轴	mo li juan zhou	56
+魔术盒	mo shu he	55
+幕府将军	mu fu jiang jun	53
+破法者	po fa zhe	52
+强化军靴	qiang hua jun xue	51
+切割	qie ge	50
+拳套	quan tao	49
+萨满巫医	sa man wu yi	48
+僧侣法杖	seng lv fa zhang	47
+赏金猎人	shang jin lie ren	46
+神秘法衣	shen mi fa yi	43
+神圣卷轴	shen sheng juan zhou	42
+神圣指环	shen sheng zhi huan	41
+神速手套	shen su shou tao	40
+深渊领主	shen yuan ling zhu	45
+深渊头骨	shen yuan tou gu	44
+生命卷轴	sheng ming juan zhou	39
+时间裂缝	shi jian lie feng	38
+时间之盾	shi jian zhi dun	37
+嗜血幽灵	shi xue you ling	36
+守护指环	shou hu zhi huan	35
+水晶雕像	shui jing diao xiang	34
+死灵法师	si ling fa shi	33
+死神之戟	si shen zhi ji	32
+死亡先知	si wang xian zhi	31
+逃脱钥匙	tao tuo yao shi	30
+巫术指环	wu shu zhi huan	29
+巫医	wu yi	28
+贤者之脑	xian zhe zhi nao	27
+小凉风	xiao liang feng	26
+小铁盾	xiao tie dun	25
+小图腾	xiao tu teng	24
+虚空鬼面	xu kong gui mian	23
+虚空假面	xu kong jia mian	22
+血魔	xue mo	20
+学徒长袍	xue tu chang pao	21
+迅捷匕首	xun jie bi shou	19
+野兽之心	ye shou zhi xin	18
+隐身	yin shen	17
+隐形刺客	yin xing ci ke	16
+影舞之刃	ying wu zhi ren	15
+育母蜘蛛	yu mu zhi zhu	14
+育母蛛后	yu mu zhu hou	13
+原创英雄	yuan chuang ying xiong	12
+援护臂章	yuan hu bi zhang	11
+月之皇后	yue zhi huang hou	10
+月之骑士	yue zhi qi shi	9
+征服之爪	zheng fu zhi zhao	6
+蒸汽靴	zheng qi xue	8
+蒸汽杖	zheng qi zhang	7
+重剑	zhong jian	5
+众神之王	zhong shen zhi wang	4
+祝福之球	zhu fu zhi qiu	3

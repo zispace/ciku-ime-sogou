@@ -1,0 +1,36 @@
+# 词库名称: 弹弹堂 - 各副本带难易度的简称
+# 词库分类: 其它
+# 词库描述: 本词库是弹弹堂中各副本带难易度的二字简称，旨在加快打字速度以提高游戏中的会话效率。
+# 词条样例: 普邪、普龙、英邪、英黑、困龙
+# 解析词数: 29
+# 解析异常: 0
+
+简啵	jian bo	24
+简鸡	jian ji	27
+简时	jian shi	8
+简蚁	jian yi	29
+简勇	jian yong	4
+困啵	kun bo	22
+困黑	kun hei	16
+困鸡	kun ji	25
+困龙	kun long	13
+困时	kun shi	6
+困邪	kun xie	19
+困勇	kun yong	2
+困运	kun yun	10
+普啵	pu bo	23
+普黑	pu hei	17
+普鸡	pu ji	26
+普龙	pu long	14
+普时	pu shi	7
+普邪	pu xie	20
+普蚁	pu yi	28
+普勇	pu yong	3
+普运	pu yun	11
+英啵	ying bo	21
+英黑	ying hei	15
+英龙	ying long	12
+英时	ying shi	5
+英邪	ying xie	18
+英勇	ying yong	1
+英运	ying yun	9

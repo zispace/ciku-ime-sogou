@@ -1,0 +1,36 @@
+# 词库名称: 英雄联盟LOL
+# 词库分类: 其它
+# 词库描述: QQ网游英雄联盟，别名LOL
+# 词条样例: 末日使者、吸血鬼、女刀锋、男枪、大龙
+# 解析词数: 29
+# 解析异常: 0
+
+不详	bu xiang	6
+插眼	cha yan	10
+大虫子	da chong zi	14
+大坑	da keng	11
+大龙	da long	22
+打野	da ye	23
+德邦	de bang	5
+德玛	de ma	4
+电耗子	dian hao zi	29
+盖伦	gai lun	3
+寡妇	gua fu	12
+光辉	guang hui	28
+好运姐	hao yun jie	21
+狐狸	hu li	20
+皇子	huang zi	2
+进草丛	jin cao cong	7
+开大	kai da	24
+老鼠	lao shu	13
+买眼	mai yan	8
+蛮子	man zi	1
+末日使者	mo ri shi zhe	15
+木木	mu mu	16
+男刀锋	nan dao feng	25
+男枪	nan qiang	27
+女刀锋	nv dao feng	26
+排眼	pai yan	9
+薇恩	wei en	18
+吸血鬼	xi xue gui	19
+小法	xiao fa	17

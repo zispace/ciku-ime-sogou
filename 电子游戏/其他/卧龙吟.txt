@@ -1,0 +1,24 @@
+# 词库名称: 卧龙吟
+# 词库分类: 其它
+# 词库描述: 网页游戏卧龙吟词库，游戏蚂蚁卧龙吟S4蓝星龙创建
+# 词条样例: 石阵之眼、断戟沉沙、弱智跃、狗尾巴花、机关巨兽王
+# 解析词数: 17
+# 解析异常: 0
+
+包子	bao zi	10
+蔡羽遥	cai yu yao	5
+断戟沉沙	duan ji chen sha	2
+狗尾巴花	gou wei ba hua	1
+机关巨兽王	ji guan ju shou wang	8
+将魂	jiang hun	12
+蓝星龙	lan xing long	6
+迷当	mi dang	16
+逆水寒	ni shui han	4
+弱智跃	ruo zhi yue	3
+石阵之眼	shi zhen zhi yan	7
+突飞武将	tu fei wu jiang	14
+卧龙吟	wo long yin	17
+武魂	wu hun	13
+雅丹	ya dan	15
+于毒	yu du	11
+张苞	zhang bao	9

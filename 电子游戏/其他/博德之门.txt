@@ -1,0 +1,17 @@
+# 词库名称: 博德之门
+# 词库分类: 其它
+# 词库描述: 博德之门乃NDN游戏之经典,但是庞大的世界和繁星般的NPC让人难以记忆,该词库就从博德之门的专有地名人名开始,便利博得玩家.
+# 词条样例: 杜拉格之塔、斗篷森林、烛堡友善之臂旅店、贝尔苟斯特、乌葛斯胡渣
+# 解析词数: 10
+# 解析异常: 0
+
+贝尔苟斯特	bei er gou si te	7
+博德之门	bo de zhi men	10
+斗篷森林	dou peng sen lin	5
+杜拉格之塔	du la ge zhi ta	2
+高篱堡	gao li bao	1
+那西凯	na xi kai	9
+锐齿森林	rui chi sen lin	6
+蜿龙桥	wan long qiao	4
+乌葛斯胡渣	wu ge si hu zha	3
+烛堡友善之臂旅店	zhu bao you shan zhi bi lv dian	8

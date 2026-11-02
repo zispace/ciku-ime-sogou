@@ -1,0 +1,22 @@
+# 词库名称: 自由足球
+# 词库分类: 其它
+# 词库描述: 游戏自由足球
+# 词条样例: 发动机、自由人、李毅大帝人物、绞肉机、罗志祥人物
+# 解析词数: 15
+# 解析异常: 0
+
+错了球居然进了	cuo le qiu ju ran jin le	9
+得分机器	de fen ji qi	13
+发动机	fa dong ji	11
+过了	guo le	7
+好球	hao qiu	10
+绞肉机	jiao rou ji	5
+禁区之狐	jin qu zhi hu	14
+空霸	kong ba	15
+李毅大帝人物	li yi da di ren wu	1
+罗志祥人物	luo zhi xiang ren wu	2
+魔术师	mo shu shi	12
+清道夫	qing dao fu	4
+守门员	shou men yuan	8
+指挥官	zhi hui guan	6
+自由人	zi you ren	3

@@ -1,0 +1,26 @@
+# 词库名称: 流放之路:降临
+# 词库分类: 角色扮演
+# 词库描述: POE2词库
+# 词条样例: 灰烬之捷、震波图腾、完美一击、共振护盾、尖刺战吼、盾墙
+# 解析词数: 19
+# 解析异常: 0
+
+炽焰战吼	chi yan zhan hou	14
+摧甲重击	cui jia zhong ji	15
+盾墙	dun qiang	3
+钢铁看守	gang tie kan shou	11
+共振护盾	gong zhen hu dun	6
+轰动猛击	hong dong meng ji	16
+灰烬之捷	hui jin zhi jie	19
+火山裂缝	huo shan lie feng	2
+尖刺战吼	jian ci zhan hou	5
+七伤破	qi shang po	18
+熔岩爆裂	rong yan bao lie	8
+完美一击	wan mei yi ji	7
+压迫气场	ya po qi chang	1
+岩浆屏障	yan jiang ping zhang	10
+跃击	yue ji	4
+震波图腾	zhen bo tu teng	12
+震地	zhen di	17
+重盾冲锋	zhong dun chong feng	13
+庄家回收	zhuang jia hui shou	9

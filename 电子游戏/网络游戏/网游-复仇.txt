@@ -1,0 +1,102 @@
+# 词库名称: 网游-复仇
+# 词库分类: 其它
+# 词库描述: 《复仇》由天趣网络技术有限公司推出，公司倾注了三年心血，精心打造了一个游戏研发团队。目前计划上市的这款大型战争MMORPG《复仇》
+# 词条样例: 暗器、初级护盾药剂、初级能量药剂、初级生命药剂、打孔石、高级采集准可证
+# 解析词数: 95
+# 解析异常: 0
+
+艾德曼黑金	ai de man hei jin	95
+暗器	an qi	94
+采集准可证	cai ji zhun ke zheng	92
+初级护盾药剂	chu ji hu dun yao ji	91
+初级精力药剂	chu ji jing li yao ji	90
+初级能量药剂	chu ji neng liang yao ji	89
+初级生命药剂	chu ji sheng ming yao ji	88
+磁能飞刃	ci neng fei ren	87
+丛林复仇者	cong lin fu chou zhe	86
+打孔石	da kong shi	85
+单手刀	dan shou dao	84
+盗宝者	dao bao zhe	83
+电击枪	dian ji qiang	82
+电锯	dian ju	81
+防具特点	fang ju te dian	80
+风眼之地	feng yan zhi di	79
+高级采集准可证	gao ji cai ji zhun ke zheng	78
+高级护盾药剂	gao ji hu dun yao ji	77
+高级精力药剂	gao ji jing li yao ji	76
+高级能量药剂	gao ji neng liang yao ji	75
+高级生命药剂	gao ji sheng ming yao ji	74
+高透晃晶	gao tou huang jing	73
+固定机枪	gu ding ji qiang	72
+黑金	hei jin	70
+极荒之岛	ji huang zhi dao	69
+近距离	jin ju li	68
+精炼强化钢	jing lian qiang hua gang	67
+精炼强化石	jing lian qiang hua shi	66
+精炼强化钻	jing lian qiang hua zuan	65
+精炼物源合剂	jing lian wu yuan he ji	64
+精密零件	jing mi ling jian	63
+力量	li liang	61
+沥血军	li xue jun	62
+零件	ling jian	59
+榴弹炮	liu dan pao	58
+猛兽骨	meng shou gu	57
+猛兽皮	meng shou pi	56
+猛兽牙	meng shou ya	55
+漠克游兵强盗	mo ke you bing qiang dao	54
+耐力	nai li	60
+能量攻击	neng liang gong ji	53
+尼雅流亡者	ni ya liu wang zhe	52
+普通晃晶	pu tong huang jing	51
+强化钢	qiang hua gang	50
+强化石	qiang hua shi	49
+强化钻	qiang hua zuan	48
+强效护盾药剂	qiang xiao hu dun yao ji	47
+强效精力药剂	qiang xiao jing li yao ji	46
+强效能量药剂	qiang xiao neng liang yao ji	45
+强效生命药剂	qiang xiao sheng ming yao ji	44
+强效药剂包	qiang xiao yao ji bao	43
+强效应急精力药水	qiang xiao ying ji jing li yao shui	42
+强效应急精神药水	qiang xiao ying ji jing shen yao shui	41
+强效应急生命药水	qiang xiao ying ji sheng ming yao shui	40
+轻甲	qing jia	39
+日暮盆地矿材样本	ri mu pen di kuang cai yang ben	38
+日暮盆地植物样本	ri mu pen di zhi wu yang ben	37
+熔融剂	rong rong ji	36
+撒农都	sa nong dou	35
+沙尘装置	sha chen zhuang zhi	71
+闪光弹	shan guang dan	34
+伤害类型	shang hai lei xing	33
+生化手臂	sheng hua shou bi	93
+适合防具	shi he fang ju	32
+兽骨	shou gu	31
+兽皮	shou pi	30
+兽牙	shou ya	29
+特殊道具	te shu dao ju	28
+突击枪	tu ji qiang	27
+物理攻击	wu li gong ji	25
+武器类型	wu qi lei xing	26
+物源合剂	wu yuan he ji	24
+物源纤维	wu yuan xian wei	23
+血池之地	xue chi zhi di	22
+应急精力药水	ying ji jing li yao shui	21
+应急精神药水	ying ji jing shen yao shui	20
+应急生命药水	ying ji sheng ming yao shui	19
+优质强化钢	you zhi qiang hua gang	18
+优质强化石	you zhi qiang hua shi	17
+优质强化钻	you zhi qiang hua zuan	16
+远距离	yuan ju li	15
+战斗距离	zhan dou ju li	14
+智慧	zhi hui	11
+智力	zhi li	12
+植物纤维	zhi wu xian wei	13
+中级护盾药剂	zhong ji hu dun yao ji	10
+中级精力药剂	zhong ji jing li yao ji	9
+中级能量药剂	zhong ji neng liang yao ji	8
+中级生命药剂	zhong ji sheng ming yao ji	7
+重甲	zhong jia	4
+中甲	zhong jia	6
+中距离	zhong ju li	5
+重型枪械	zhong xing qiang xie	3
+主要属性	zhu yao shu xing	2
+灼砂之子	zhuo sha zhi zi	1

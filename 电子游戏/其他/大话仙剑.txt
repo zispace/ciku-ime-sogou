@@ -1,0 +1,301 @@
+# 词库名称: 大话仙剑
+# 词库分类: 其它
+# 词库描述: 方便使用
+# 词条样例: 大话仙剑、上官青天、风逍遥、寒兰花仙、东伯侯、茵茵
+# 解析词数: 294
+# 解析异常: 0
+
+八卦镜	ba gua jing	230
+摆摊区	bai tan qu	162
+拜月婢女	bai yue bi nv	216
+拜月使	bai yue shi	217
+拜月台	bai yue tai	248
+白云大师	bai yun da shi	283
+蚌精	bang jing	228
+蚌珠	bang zhu	153
+爆裂珠	bao lie zhu	17
+碧空海	bi kong hai	256
+避水珠	bi shui zhu	9
+碧玉刀	bi yu dao	130
+布带	bu dai	72
+布头巾	bu tou jin	68
+彩依	cai yi	184
+曹天	cao tian	264
+草籽	cao zi	147
+缠丝腕	chan si wan	62
+超级驱魔香	chao ji qu mo xiang	25
+陈元远	chen yuan yuan	168
+赤络珠	chi luo zhu	8
+炽女	chi nv	191
+炽天道童	chi tian dao tong	173
+绸布靴	chou bu xue	76
+锄头	chu tou	133
+穿心刺	chuan xin ci	111
+穿云剑	chuan yun jian	129
+纯钢刃	chun gang ren	112
+粗棉袍	cu mian pao	102
+崔志旭	cui zhi xu	177
+大话仙剑	da hua xian jian	294
+大还丹	da huan dan	55
+大理遗址	da li yi zhi	250
+地动山摇	di dong shan yao	46
+地煞珠	di sha zhu	19
+地啸	di xiao	161
+点钢枪	dian gang qiang	117
+雕花银牌	diao hua yin pai	70
+跌打白药	die da bai yao	158
+蝶翼	die yi	141
+东伯侯	dong bo hou	280
+毒龙枪	du long qiang	113
+毒炎	du yan	34
+独眼蟾	du yan chan	200
+断续膏	duan xu gao	54
+鳄皮甲	e pi jia	99
+鳄皮裤	e pi ku	89
+鳄皮鞋	e pi xie	79
+方士裤	fang shi ku	90
+方士袍	fang shi pao	100
+飞龙探云手	fei long tan yun shou	45
+蜂巢	feng chao	137
+风魄珠	feng po zhu	16
+风逍遥	feng xiao yao	285
+凤枕琴	feng zhen qin	104
+伏魔杵	fu mo chu	47
+富人甲	fu ren jia	188
+罡神珠	gang shen zhu	4
+钢纹杵	gang wen chu	122
+高克	gao ke	180
+葛云裤	ge yun ku	91
+葛云衫	ge yun shan	101
+葛云鞋	ge yun xie	81
+孤鸿殿	gu hong dian	288
+古藤林	gu teng lin	242
+鬼道珠	gui dao zhu	13
+鬼火神盾	gui huo shen dun	27
+鬼仆	gui pu	225
+龟壳	gui qiao	136
+鬼书	gui shu	151
+鬼阴山	gui yin shan	246
+寒兰花仙	han lan hua xian	284
+韩医仙	han yi xian	181
+黑苗祭坛	hei miao ji tan	260
+黑水镇	hei shui zhen	213
+猴精	hou jing	234
+猴毛	hou mao	148
+狐缎裤	hu duan ku	84
+狐皮长靴	hu pi chang xue	74
+花布	hua bu	143
+幻蝶	huan die	232
+幻灵珠	huan ling zhu	20
+黄三	huang san	273
+会神	hui shen	38
+回天丹	hui tian dan	52
+活动大使	huo dong da shi	265
+火尖枪	huo jian qiang	115
+火麟	huo lin	206
+火雨流星	huo yu liu xing	41
+疾步	ji bu	37
+寄居蟹	ji ju xie	229
+纪雷刚	ji lei gang	176
+急速珠	ji su zhu	2
+棘妖	ji yao	195
+箭蛙	jian wa	224
+剪云扇	jian yun shan	124
+江飞捷	jiang fei jie	179
+蒋光	jiang guang	165
+将军印	jiang jun yin	207
+将军冢	jiang jun zhong	247
+接天涯	jie tian ya	254
+金疮药	jin chuang yao	171
+金刚杵	jin gang chu	119
+金刚圈	jin gang quan	60
+锦狐	jin hu	194
+金甲游神	jin jia you shen	202
+金灵露	jin ling lu	50
+金鸾	jin luan	193
+金钱蝎	jin qian xie	196
+金丝束带	jin si shu dai	66
+金丝锁甲	jin si suo jia	98
+金丝足甲	jin si zu jia	78
+景宜	jing yi	263
+九芒珠	jiu mang zhu	11
+九天玄女	jiu tian xuan nv	178
+九弦琴	jiu xian qin	103
+九幽渊	jiu you yuan	257
+抗震珠	kang zhen zhu	10
+孔雷结	kong lei jie	167
+空灵	kong ling	33
+骷髅兵	ku lou bing	208
+昆仑派	kun lun pai	293
+蓝池	lan chi	24
+兰心	lan xin	271
+雷光杵	lei guang chu	118
+雷霆珠	lei ting zhu	14
+狸盗	li dao	235
+梨花扇	li hua shan	123
+力劈华山	li pi hua shan	48
+炼狱火海	lian yu huo hai	42
+两仪剑	liang yi jian	131
+獠牙	liao ya	135
+烈火神盾	lie huo shen dun	29
+烈焰禅师	lie yan chan shi	192
+林大华	lin da hua	169
+鳞甲护腕	lin jia hu wan	61
+灵葫芦	ling hu lu	22
+灵鼠	ling shu	221
+灵鼠皮	ling shu pi	139
+凌霄兔	ling xiao tu	237
+灵叶	ling ye	140
+灵玉髓	ling yu sui	51
+柳娥	liu e	268
+刘吉	liu ji	164
+柳琴	liu qin	107
+刘铁山	liu tie shan	182
+罗衫	luo shan	97
+马面怪	ma mian guai	204
+玛瑙玉	ma nao yu	59
+媚娘	mei niang	185
+门派接引使	men pai jie yin shi	274
+迷魂魅	mi hun mei	222
+迷魂香	mi hun xiang	138
+棉裤	mian ku	92
+棉鞋	mian xie	82
+苗巫	miao wu	226
+牡丹甲	mu dan jia	93
+牡丹棉裙	mu dan mian qun	83
+牡丹靴	mu dan xue	73
+木头人	mu tou ren	233
+南田扳指	nan tian ban zhi	58
+南玉城	nan yu cheng	259
+南诏门	nan zhao men	292
+牛二	niu er	275
+牛皮腰带	niu pi yao dai	71
+牛头武士	niu tou wu shi	212
+怒焰	nu yan	43
+怒炎神影	nu yan shen ying	35
+女娲神像	nv wa shen xiang	186
+盘古洞	pan gu dong	243
+破镜片	po jing pian	144
+七魄珠	qi po zhu	6
+千灵珠	qian ling zhu	3
+青锋剑	qing feng jian	132
+青溟	qing ming	128
+清溪涧	qing xi jian	258
+驱魔香	qu mo xiang	134
+任枫	ren feng	278
+人参娃	ren shen wa	236
+人参叶	ren shen ye	156
+熔岩怪	rong yan guai	190
+三昧禁神	san mei jin shen	30
+三昧真火	san mei zhen huo	31
+闪避	shan bi	40
+山魈	shan xiao	211
+上官青天	shang guan qing tian	286
+蛇毒	she du	149
+蛇皮	she pi	154
+神木林	shen mu lin	261
+神仙姐姐	shen xian jie jie	187
+石护卫	shi hu wei	210
+试剑	shi jian	160
+石榴裙	shi liu qun	86
+树灵	shu ling	220
+树魔	shu mo	163
+蜀山剑道	shu shan jian dao	262
+蜀山逆徒	shu shan ni tu	215
+蜀山弃徒	shu shan qi tu	214
+水晶发簪	shui jing fa zan	64
+水镜天	shui jing tian	255
+水仙珠	shui xian zhu	18
+丝屐	si ji	77
+宋兵甲	song bing jia	277
+宋兵乙	song bing yi	276
+苏小小	su xiao xiao	57
+锁喉剪	suo hou jian	110
+太极冠	tai ji guan	65
+太极鞋	tai ji xie	80
+陶土片	tao tu pian	157
+陶俑武士	tao yong wu shi	223
+天罡珠	tian gang zhu	21
+天雷尊者	tian lei zun zhe	201
+天威神将	tian wei shen jiang	174
+天香谷	tian xiang gu	289
+铁木	tie mu	146
+通天门	tong tian men	253
+兔耳	tu er	155
+退魔珠	tui mo zhu	5
+蛙目	wa mu	145
+万刃山	wan ren shan	249
+王虎	wang hu	269
+文魄	wen po	205
+乌蚕丝甲	wu can si jia	95
+乌蚕丝裙	wu can si qun	85
+乌蚕靴	wu can xue	75
+无尘道人	wu chen dao ren	281
+五方珠	wu fang zhu	15
+无归途	wu gui tu	244
+雾化飘零	wu hua piao ling	26
+乌金钗	wu jin chai	63
+无情海	wu qing hai	290
+仙灵岛	xian ling dao	252
+仙灵散	xian ling san	172
+仙霞使	xian xia shi	170
+降魔杵	xiang mo chu	121
+象牙扇	xiang ya shan	125
+小草团	xiao cao tuan	239
+小还丹	xiao huan dan	56
+小僵尸	xiao jiang shi	199
+小炎龙	xiao yan long	189
+逍遥	xiao yao	287
+蟹壳	xie ke	152
+新手礼包	xin shou li bao	159
+刑天珠	xing tian zhu	1
+熊光显	xiong guang xian	166
+绣花丝裙	xiu hua si qun	87
+修罗刀	xiu luo dao	108
+虚空残像	xu kong can xiang	28
+玄龟	xuan gui	231
+玄金下铠	xuan jin xia kai	88
+血池	xue chi	142
+血葫芦	xue hu lu	23
+薛神医	xue shen yi	267
+血枭	xue xiao	203
+血牙毒蛇	xue ya du she	227
+雪妍	xue yan	266
+血烟矛	xue yan mao	114
+薛员外	xue yuan wai	282
+炎爆	yan bao	44
+岩蜂	yan feng	238
+炎血	yan xue	39
+严雨泽	yan yu ze	251
+焰障结界	yan zhang jie jie	36
+野猪怪	ye zhu guai	219
+银狐裘	yin hu qiu	94
+银琵琶	yin pi pa	106
+阴阳路	yin yang lu	150
+茵茵	yin yin	279
+影月渡	ying yue du	241
+幽冥冰狱	you ming bing yu	32
+幽冥杵法	you ming chu fa	49
+幽冥宫	you ming gong	291
+幽泽	you ze	240
+玉杵	yu chu	120
+渔盗	yu dao	198
+玉泉宝露	yu quan bao lu	53
+羽扇	yu shan	126
+元精珠	yuan jing zhu	12
+涴轻纱	yuan qing sha	96
+月刃	yue ren	109
+月阮	yue ruan	105
+月下老人	yue xia lao ren	270
+云豹	yun bao	197
+云霄珠	yun xiao zhu	7
+云游仙	yun you xian	272
+战戈	zhan ge	116
+张四哥	zhang si ge	183
+镇妖塔	zhen yao ta	245
+纸护卫	zhi hu wei	209
+蜘蛛女	zhi zhu nv	218
+竹斗笠	zhu dou li	67
+祝融	zhu rong	175
+紫青玉腰	zi qing yu yao	69
+紫檀扇	zi tan shan	127

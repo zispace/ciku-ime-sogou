@@ -1,0 +1,19 @@
+# 词库名称: 网游-玄界
+# 词库分类: 其它
+# 词库描述: 《玄界OL》由上海正游网络运营的的一款2.5D玄幻MMORPG
+# 词条样例: 弓手、弩手、玉墟、战士、琴师
+# 解析词数: 12
+# 解析异常: 0
+
+刀卫	dao wei	3
+法师	fa shi	6
+弓手	gong shou	4
+华夏	hua xia	11
+九黎	jiu li	10
+弩手	nu shou	5
+琴师	qin shi	9
+巫师	wu shi	1
+武者	wu zhe	2
+玉墟	yu xu	12
+战士	zhan shi	8
+真人	zhen ren	7

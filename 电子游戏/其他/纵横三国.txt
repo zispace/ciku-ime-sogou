@@ -1,0 +1,56 @@
+# 词库名称: 纵横三国
+# 词库分类: 其它
+# 词库描述: 纵横三国
+# 词条样例: 神木甲、祸隐神盔、轻灵鞋、玉魔盔、玉魔靴、幻灵头
+# 解析词数: 49
+# 解析异常: 0
+
+百红	bai hong	7
+百蓝	bai lan	6
+大蓝	da lan	8
+大药	da yao	9
+飞虎神甲	fei hu shen jia	43
+飞虎神盔	fei hu shen kui	42
+国战	guo zhan	16
+幻灵甲	huan ling jia	31
+幻灵头	huan ling tou	32
+幻灵靴	huan ling xue	30
+祸隐神甲	huo yin shen jia	41
+祸隐神盔	huo yin shen kui	40
+祸隐神靴	huo yin shen xue	39
+九龙神甲	jiu long shen jia	45
+九龙神盔	jiu long shen kui	46
+力保丸	li bao wan	5
+莲花	lian hua	18
+莲花宝扇	lian hua bao shan	19
+吕甲	lv jia	27
+吕袍	lv pao	24
+吕鞋	lv xie	26
+妙手衣	miao shou yi	37
+魔龙靴	mo long xue	44
+魔神丸	mo shen wan	4
+轻灵鞋	qing ling xie	36
+软弓	ruan gong	17
+三尖	san jian	13
+三尖两刃刀	san jian liang ren dao	14
+三九草	san jiu cao	1
+神木甲	shen mu jia	49
+神木头	shen mu tou	47
+神木靴	shen mu xue	48
+嗜血冠	shi xue guan	38
+铁矛	tie mao	23
+铁藤蛇矛	tie teng she mao	22
+乌钩	wu gou	20
+乌钩神刀	wu gou shen dao	21
+巫山	wu shan	15
+小神行	xiao shen xing	11
+小右	xiao you	3
+小左	xiao zuo	2
+血带	xue dai	25
+玉魔甲	yu mo jia	34
+玉魔盔	yu mo kui	35
+玉魔靴	yu mo xue	33
+月轮	yue lun	12
+中神行	zhong shen xing	10
+紫金冠	zi jin guan	29
+紫头	zi tou	28

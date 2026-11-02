@@ -1,0 +1,145 @@
+# 词库名称: 腾讯发烧友
+# 词库分类: 网游
+# 词库描述: 腾讯发烧友
+# 词条样例: 恶来、播客、饼干队长、八卦镜、包六、步枪
+# 解析词数: 138
+# 解析异常: 0
+
+爱考	ai kao	138
+爱墙	ai qiang	135
+奥摩	ao mo	136
+熬糖工人	ao tang gong ren	134
+八卦镜	ba gua jing	125
+百城联赛	bai cheng lian sai	129
+拜辞	bai ci	130
+百鬼悬铃	bai gui xuan ling	124
+败体	bai ti	117
+柏正佩	bai zheng pei	112
+半身	ban shen	118
+拌糖熟练工	ban tang shu lian gong	115
+棒棒糖将军	bang bang tang jiang jun	132
+棒棒糖游侠	bang bang tang you xia	131
+绑定手机	bang ding shou ji	128
+刨冰骑兵	bao bing qi bing	133
+爆裂符	bao lie fu	121
+包六	bao liu	122
+爆头	bao tou	116
+保卫者	bao wei zhe	114
+爆炸大鬼头	bao zha da gui tou	113
+边境战	bian jing zhan	123
+饼干队长	bing gan dui zhang	126
+冰琪淋勇者	bing qi lin yong zhe	119
+播客	bo ke	127
+步枪	bu qiang	120
+财付通	cai fu tong	106
+采购学徒	cai gou xue tu	105
+彩信	cai xin	98
+拆弹	chai tan	109
+超级旋风	chao ji xuan feng	104
+沉船	chen chuan	110
+城市达人	cheng shi da ren	101
+炽天使	chi tian shi	99
+持义	chi yi	97
+崇拜	chong bai	111
+冲锋枪	chong feng qiang	107
+充值中心	chong zhi zhong xin	95
+穿泡	chuan pao	103
+穿墙	chuan qiang	102
+穿越火线	chuan yue huo xian	96
+创世之神	chuang shi zhi shen	100
+辞典搜索	ci dian sou suo	108
+大罗金丹	da luo jin dan	87
+大天使	da tian shi	81
+刀房	dao fang	92
+刀锋战士	dao feng zhan shi	91
+导引术	dao yin shu	79
+刀子划	dao zi hua	78
+地煞符	di sha fu	83
+地下城与勇士	di xia cheng yu yong shi	80
+点券	dian quan	85
+点射鬼爪	dian she gui zhao	82
+定军山	ding jun shan	89
+丁控	ding kong	90
+丁签	ding qian	84
+东坡林	dong po lin	86
+度难	du nan	88
+遁地	dun di	93
+夺宝	duo bao	94
+恶来	e lai	137
+返魂仙丹	fan hun xian dan	67
+幡旗	fan qi	53
+飞车	fei che	76
+绯红石	fei hong shi	71
+匪基地	fei ji di	63
+匪家	fei jia	64
+飞天	fei tian	50
+飞行岛	fei xing dao	46
+风雷震巽	feng lei zhen xun	54
+风物志	feng wu zhi	48
+风云劫	feng yun jie	44
+负分清零	fu fen qing ling	72
+符鬼	fu gui	65
+高速之星	gao su zhi xing	26
+勾陈	gou chen	38
+挂树	gua shu	27
+广告服务	guang gao fu wu	29
+鬼爆符	gui bao fu	39
+鬼附	gui fu	33
+癸鱼	gui yu	24
+鬼爪震击	gui zhao zhen ji	23
+果冻骑士	guo dong qi shi	36
+国密	guo mi	28
+寒冰符	han bing fu	77
+好强大	hao qiang da	52
+好友恢复	hao you hui fu	45
+黑龙王国	hei long wang guo	57
+红蝠护佑	hong fu hu you	73
+红蝠守护	hong fu shou hu	69
+后土玉符	hou tu yu fu	49
+狐狸坡	hu li po	59
+葫芦罩	hu lu zhao	55
+化生符	hua sheng fu	51
+华夏	hua xia	47
+欢乐豆	huan le dou	61
+欢乐幸运星	huan le xing yun xing	56
+黄风洞	huang feng dong	74
+火遁	huo dun	75
+火凤投林	huo feng tou lin	68
+火猴术	huo hou shu	70
+火浣衣	huo huan yi	66
+火灵	huo ling	62
+火龙卷	huo long juan	60
+火龙术	huo long shu	58
+火鸦术	huo ya shu	43
+祭葫芦	ji hu lu	20
+寄魂符	ji hun fu	22
+机枪	ji qiang	6
+甲控	jia kong	18
+甲签	jia qian	5
+剑诀	jian jue	13
+减伤	jian shang	1
+剑锁	jian suo	2
+结婚系统	jie hun xi tong	19
+解雷	jie lei	8
+金刚	jin gang	17
+金刚加持	jin gang jia chi	16
+金刚力士	jin gang li shi	15
+金刚战吼	jin gang zhan hou	14
+金签子	jin qian zi	3
+净化符	jing hua fu	21
+警基地	jing ji di	11
+警家	jing jia	12
+九区湾	jiu qu wan	4
+狙击枪	ju ji qiang	9
+巨甲遁	ju jia dun	10
+巨灵幡	ju ling fan	7
+抗性等级	kang xing deng ji	25
+客服中心	ke fu zhong xin	30
+控魂	kong hun	35
+控魂咒	kong hun zhou	31
+控火	kong huo	34
+控火法师	kong huo fa shi	32
+酷比	ku bi	42
+酷比宝石	ku bi bao shi	41
+酷比大天使	ku bi da tian shi	40
+矿洞	kuang dong	37

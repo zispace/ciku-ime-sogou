@@ -1,0 +1,25 @@
+# 词库名称: 网游-奇迹世界2
+# 词库分类: 其它
+# 词库描述: 《奇迹世界2》继承了奇迹系列的史诗级剧情，采用全新物理碰撞引擎倾力研发，在植入《奇迹》（MU）大量经典元素的同时，还推出了诸多革新性的系统玩法、和交互方式。
+# 词条样例: 塞利安特大陆、布拉齐恩、不灭帝王、伊格妮斯、亚特兰蒂斯、蚊蝇
+# 解析词数: 18
+# 解析异常: 0
+
+布拉齐恩	bu la qi en	16
+布拉齐恩大陆	bu la qi en da lu	17
+不灭帝王	bu mie di wang	11
+翅膀	chi bang	4
+反抗军	fan kang jun	12
+飞艇	fei ting	5
+古文明遗迹	gu wen ming yi ji	13
+镜次元	jing ci yuan	9
+玛雅之翼	ma ya zhi yi	14
+塞利安特	sai li an te	6
+塞利安特大陆	sai li an te da lu	18
+施瓦茨	shi wa ci	10
+天空之城	tian kong zhi cheng	2
+蚊蝇	wen ying	1
+亚特兰蒂斯	ya te lan di si	3
+亚特兰蒂斯大陆	ya te lan di si da lu	7
+伊格妮斯	yi ge ni si	8
+伊格尼斯	yi ge ni si	15

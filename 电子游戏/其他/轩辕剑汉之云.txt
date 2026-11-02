@@ -1,0 +1,31 @@
+# 词库名称: 轩辕剑 汉之云
+# 词库分类: 其它
+# 词库描述: 轩辕剑汉之云，人物，
+# 词条样例: 焉逢、昭阳、青冥、赤衣尊者、白衣尊者、青衣尊者
+# 解析词数: 24
+# 解析异常: 0
+
+白衣尊者	bai yi zun zhe	9
+赤衣尊者	chi yi zun zhe	11
+端蒙	duan meng	19
+横艾	heng ai	24
+皇甫朝云	huang fu chao yun	3
+皇甫暮云	huang fu mu yun	2
+黄衣尊者	huang yi zun zhe	7
+疆悟	jiang wu	22
+磬儿	qing er	5
+青冥	qing ming	12
+青衣尊者	qing yi zun zhe	6
+商横	shang heng	17
+司徒蔷	si tu qiang	13
+铜雀尊者	tong que zun zhe	8
+徒维	tu wei	23
+焉逢	yan feng	21
+耶亚希	ye ya xi	14
+游兆	you zhao	20
+元仲	yuan zhong	4
+昭阳	zhao yang	18
+赵云	zhao yun	1
+诸葛亮	zhu ge liang	15
+祝犁	zhu li	16
+紫衣尊者	zi yi zun zhe	10

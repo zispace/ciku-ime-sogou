@@ -1,0 +1,33 @@
+# 词库名称: 空之 谷
+# 词库分类: 其它
+# 词库描述: 空格名称
+# 词条样例: 妙蛙草、火恐龙、水箭龟、波波、比雕、小拉达
+# 解析词数: 26
+# 解析异常: 0
+
+阿柏怪	a bai guai	4
+阿柏蛇	a bai she	5
+巴大蝴	ba da hu	16
+比比鸟	bi bi niao	11
+比雕	bi diao	10
+波波	bo bo	12
+穿山鼠	chuan shan shu	1
+大针蜂	da zhen feng	13
+大嘴雀	da zui que	6
+独角虫	du jiao chong	15
+火龟	huo gui	20
+火恐龙	huo kong long	22
+拉达	la da	8
+雷丘	lei qiu	2
+烈雀	lie que	7
+绿毛虫	lv mao chong	18
+妙蛙草	miao wa cao	25
+妙蛙花	miao wa hua	24
+妙蛙种子	miao wa zhong zi	26
+喷火龙	pen huo long	21
+皮卡丘	pi ka qiu	3
+水箭龟	shui jian gui	19
+铁甲蛹	tie jia yong	17
+铁壳昆	tie ke kun	14
+小火龙	xiao huo long	23
+小拉达	xiao la da	9

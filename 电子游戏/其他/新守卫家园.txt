@@ -1,0 +1,75 @@
+# 词库名称: 新守卫家园
+# 词库分类: 其它
+# 词库描述: 新守卫家园专有名词+论坛常用名词
+# 词条样例: 新守卫、双十、港口、逃税、晶体、圆石
+# 解析词数: 68
+# 解析异常: 0
+
+宝石	bao shi	51
+冰河	bing he	26
+不会玩	bu hui wan	19
+拆船工具	chai chuan gong ju	5
+抽税	chou shui	58
+大保	da bao	24
+电免	dian mian	35
+电塔	dian ta	42
+毒免	du mian	37
+毒塔	du ta	45
+饭后	fan hou	2
+饭后科技	fan hou ke ji	1
+风免	feng mian	36
+风塔	feng ta	43
+封印	feng yin	38
+副群	fu qun	23
+港口	gang kou	61
+港口扩建	gang kou kuo jian	62
+弓箭手召集令	gong jian shou zhao ji ling	8
+海豚	hai tun	66
+韩哥	han ge	20
+好友	hao you	15
+火免	huo mian	34
+火炮手召集令	huo pao shou zhao ji ling	6
+火塔	huo ta	44
+忌电	ji dian	29
+忌毒	ji du	30
+忌风	ji feng	31
+忌火	ji huo	32
+忌魔	ji mo	28
+家园	jia yuan	25
+箭强	jian qiang	11
+溅射	jian she	41
+箭塔	jian ta	57
+金币	jin bi	17
+进不去	jin bu qu	3
+晶体	jing ti	52
+卡关	ka guan	48
+科技	ke ji	63
+扩建	kuo jian	60
+链接	lian jie	13
+贸易	mao yi	64
+魔法师召集令	mo fa shi zhao ji ling	7
+魔法塔	mo fa ta	55
+蘑菇	mo gu	22
+魔强	mo qiang	10
+能量合剂	neng liang he ji	4
+奴隶	nu li	40
+炮灰	pao hui	39
+炮强	pao qiang	12
+炮塔	pao ta	56
+双十	shuang shi	65
+碎片	sui pian	53
+逃税	tao shui	59
+通缉令	tong ji ling	46
+兔子	tu zi	21
+物免	wu mian	33
+小艾	xiao ai	18
+新守卫	xin shou wei	68
+新守卫家园	xin shou wei jia yuan	67
+新手招募	xin shou zhao mu	47
+邀请好友	yao qing hao you	14
+银币	yin bi	16
+圆石	yuan shi	50
+元素	yuan su	54
+召集令	zhao ji ling	9
+自动合宝石	zi dong he bao shi	27
+钻石	zuan shi	49

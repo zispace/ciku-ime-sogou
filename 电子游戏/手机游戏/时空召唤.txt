@@ -1,0 +1,127 @@
+# 词库名称: 时空召唤
+# 词库分类: 其他
+# 词库描述: 《时空召唤》一款为MOBA热爱者量身打造的5V5公平竞技MOBA手游。此词库目前收录了游戏英雄的名称和定位。
+# 词条样例: 云天、鱼阳、米莎、莉娜、比卡、伊尔文
+# 解析词数: 120
+# 解析异常: 0
+
+阿尔法	a er fa	33
+艾尔	ai er	23
+爱丽丝	ai li si	3
+艾伦	ai lun	7
+艾米	ai mi	79
+巴德罗	ba de luo	111
+巴洛克	ba luo ke	10
+八神庵	ba shen an	36
+白泽	bai ze	8
+班迪	ban di	94
+坂崎百合	ban qi bai he	37
+比卡	bi ka	105
+波波	bo bo	28
+彩华	cai hua	83
+陈灵	chen ling	15
+陈珍	chen zhen	25
+刺客	ci ke	62
+戴安娜	dai an na	24
+德雷克	de lei ke	35
+迪安	di an	48
+蒂娜	di na	14
+貂蝉	diao chan	13
+恩维	en wei	60
+法师	fa shi	88
+法修	fa xiu	113
+范特西	fan te xi	102
+凤凰	feng huang	73
+扶摇	fu yao	59
+辅助	fu zhu	9
+格利德	ge li de	107
+关羽	guan yu	44
+滚石	gun shi	1
+哈迪斯	ha di si	68
+黄盖	huang gai	6
+黄月英	huang yue ying	5
+杰克	jie ke	95
+镜华	jing hua	84
+卡尔	ka er	61
+卡索克	ka suo ke	103
+凯撒	kai sa	91
+凯文	kai wen	29
+克劳德斯	ke lao de si	19
+克里斯	ke li si	41
+莱恩	lai en	18
+乐礼	le li	116
+蕾贝卡	lei bei ka	98
+雷诺	lei nuo	92
+蕾西娅	lei xi ya	96
+冷月	leng yue	69
+里昂	li ang	51
+莉莉丝	li li si	53
+莉娜	li na	109
+凛之	lin zhi	57
+凌霜	ling shuang	40
+流樱	liu ying	58
+萝拉	luo la	50
+罗伊	luo yi	22
+吕布	lv bu	43
+马超	ma chao	20
+米莎	mi sha	110
+墨白	mo bai	86
+魔古斯	mo gu si	78
+娜塔莎	na ta sha	11
+诺亚	nuo ya	65
+欧拉	ou la	34
+胖达	pang da	72
+皮皮	pi pi	64
+琪琳	qi lin	70
+茜茜	qian qian	67
+蔷薇	qiang wei	106
+乔克	qiao ke	76
+琼恩	qiong en	74
+屈原	qu yuan	75
+桑桑	sang sang	115
+沙丸	sha wan	90
+射手	she shou	118
+时空召唤	shi kong zhao huan	120
+史太莫	shi tai mo	100
+孙策	sun ce	108
+孙尚香	sun shang xiang	49
+孙悟空	sun wu kong	17
+索菲亚	suo fei ya	101
+索普	suo pu	81
+塔娜	ta na	38
+坦克	tan ke	97
+唐伯虎	tang bo hu	80
+唐影	tang ying	21
+维塔斯	wei ta si	16
+薇薇安	wei wei an	99
+魏延	wei yan	31
+沃顿	wo dun	4
+无敌	wu di	27
+无名	wu ming	47
+无念	wu nian	45
+无双	wu shuang	26
+无畏	wu wei	89
+无心	wu xin	55
+西蒙	xi meng	77
+夏侯惇	xia hou dun	52
+玄烈	xuan lie	39
+雪走	xue zou	117
+雅典娜	ya dian na	2
+亚尔特	ya er te	93
+亚烈	ya lie	30
+亚索	ya suo	66
+伊恩	yi en	32
+伊尔文	yi er wen	104
+伊丽莎白	yi li sha bai	82
+英雄名称	ying xiong ming cheng	119
+影月	ying yue	63
+尤尔	you er	12
+鱼阳	yu yang	112
+鱼阴	yu yin	56
+元霆	yuan ting	87
+云天	yun tian	114
+泽尔洛	ze er luo	71
+战士	zhan shi	46
+赵云	zhao yun	42
+甄姬	zhen ji	54
+诸葛亮	zhu ge liang	85

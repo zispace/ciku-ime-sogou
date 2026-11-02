@@ -1,0 +1,130 @@
+# 词库名称: 星之卡比v2.0
+# 词库分类: 其它
+# 词库描述: 无
+# 词条样例: 小卡比、射线、镭射、冰炸弹、火焰、烈焰
+# 解析词数: 123
+# 解析异常: 0
+
+暗夜	an ye	2
+爆炸	bao zha	78
+变色龙	bian se long	25
+冰冻	bing dong	106
+冰炸弹	bing zha dan	112
+布雷德	bu lei de	59
+苍蝇	cang ying	61
+草莓小蛋糕	cao mei xiao dan gao	29
+唱歌	chang ge	73
+超究极豪华版	chao jiu ji hao hua ban	23
+超密度	chao mi du	39
+超人	chao ren	103
+超重量	chao zhong liang	38
+车轮	che lun	75
+重返梦幻岛	chong fan meng huan dao	15
+重回梦幻岛	chong hui meng huan dao	14
+充气	chong qi	44
+初代	chu dai	20
+触摸卡比	chu mo ka bi	22
+厨师	chu shi	72
+锤子	chui zi	96
+大飞碟	da fei die	35
+大格斗狗	da ge dou gou	33
+大剑士	da jian shi	34
+大狮子	da shi zi	27
+大瓦多度	da wa duo du	36
+大吸入	da xi ru	41
+大猩猩	da xing xing	37
+大岩石	da yan shi	28
+大幽灵	da you ling	31
+戴娜布雷特	dai na bu lei te	24
+导弹	dao dan	104
+刀锋战士	dao feng zhan shi	58
+滴滴滴	di di di	49
+迪迪迪	di di di	50
+迪迪迪大王	di di di da wang	48
+点炸弹	dian zha dan	110
+多洛奇	duo luo qi	9
+多罗奇	duo luo qi	10
+多特	duo te	57
+飞碟	fei die	95
+格斗	ge dou	99
+格斗家	ge dou jia	98
+光明	guang ming	69
+滚滚卡比	gun gun ka bi	19
+滚滚象	gun gun xiang	26
+寒冰	han bing	105
+黑星	hei xing	8
+滑铲	hua chan	42
+绘画	hui hua	81
+回力标	hui li biao	118
+回力刀	hui li dao	119
+火焰	huo yan	108
+火炸弹	huo zha dan	111
+集合卡比	ji he ka bi	16
+技能卷轴	ji neng juan zhou	30
+假梅塔	jia mei ta	3
+尖刀战士	jian dao zhan shi	56
+剑光束	jian guang shu	65
+剑士	jian shi	117
+金属	jin shu	85
+金属骑士	jin shu qi shi	52
+竞技场	jing ji chang	5
+镜之大迷宫	jing zhi da mi gong	21
+巨爆	ju bao	77
+卡比	ka bi	123
+卡比弹珠台	ka bi dan zhu tai	17
+狂吸	kuang xi	40
+蓝头巾瓦多迪	lan tou jin wa duo di	1
+浪花	lang hua	88
+雷电	lei dian	93
+镭射	lei she	114
+烈焰	lie yan	107
+龙卷风	long juan feng	89
+马尔克斯	ma er ke si	7
+马格尔勒	ma ge er le	6
+麦克风	mai ke feng	76
+梅塔	mei ta	55
+梅塔奈特	mei ta nai te	54
+梅塔骑士	mei ta qi shi	53
+梦魔	meng mo	47
+梦魇	meng yan	46
+梦之泉	meng zhi quan	13
+梦之泉的物语	meng zhi quan de wu yu	12
+迷你卡比	mi ni ka bi	120
+魔法方块	mo fa fang kuai	18
+呐喊团	na han tuan	11
+喷气	pen qi	92
+烹饪	peng ren	71
+气球	qi qiu	64
+忍者	ren zhe	91
+三星法杖	san xing fa zhang	63
+射线	she xian	115
+升龙斩	sheng long zhan	67
+声音	sheng yin	74
+摔交	shuai jiao	97
+水花	shui hua	87
+睡觉	shui jiao	109
+水晶球	shui jing qiu	45
+水卡比	shui ka bi	86
+天使	tian shi	102
+投掷	tou zhi	70
+图画	tu hua	82
+涂画	tu hua	79
+涂鸦	tu ya	80
+瓦多迪	wa duo di	62
+瓦多度	wa duo du	60
+万能剑	wan neng jian	116
+万能拳	wan neng quan	100
+吸入	xi ru	43
+小卡比	xiao ka bi	121
+星之卡比	xing zhi ka bi	122
+旋风	xuan feng	90
+岩石	yan shi	94
+银河骑士	yin he qi shi	51
+幽灵	you ling	32
+悠悠	you you	84
+悠悠球	you you qiu	83
+羽毛	yu mao	101
+炸弹	zha dan	113
+照明	zhao ming	68
+真竞技场	zhen jing ji chang	4
+重斩	zhong zhan	66

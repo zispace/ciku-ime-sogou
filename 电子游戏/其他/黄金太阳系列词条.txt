@@ -1,0 +1,32 @@
+# 词库名称: 黄金太阳系列词条
+# 词库分类: 其它
+# 词库描述: 方便大家输入黄金太阳系列游戏的词条
+# 词条样例: 比利比诺镇、比利比诺西北方的洞窟、拉玛刚沙漠、锡安村、科力玛村
+# 解析词数: 25
+# 解析异常: 0
+
+阿尔塔米亚山洞	a er ta mi ya shan dong	3
+阿尔汀村	a er ting cun	10
+宝岛	bao dao	5
+比利比诺东边的关卡	bi li bi nuo dong bian de guan qia	16
+比利比诺西北方的洞窟	bi li bi nuo xi bei fang de dong ku	19
+比利比诺镇	bi li bi nuo zhen	20
+佛清寺	fo qing si	13
+高玛山脉的洞窟	gao ma shan mai de dong ku	21
+贡多瓦纳通行处	gong duo wa na tong xing chu	1
+哈依迪亚村	ha yi di ya cun	24
+卡莱依码头	ka lai yi ma tou	6
+卡莱依镇	ka lai yi zhen	7
+科力玛村	ke li ma cun	15
+科力玛森林	ke li ma sen lin	14
+库普阿普村	ku pu a pu cun	23
+拉哥尔海东南方的洞窟	la ge er hai dong nan fang de dong ku	2
+拉玛刚沙漠	la ma gang sha mo	8
+拉玛寺	la ma si	9
+伦帕镇	lun pa zhen	22
+莫高尔森林	mo gao er sen lin	12
+水星灯塔	shui xing deng ta	17
+索尔神殿	suo er shen dian	25
+特莱毕镇	te lai bi zhen	4
+锡安村	xi an cun	11
+依米尔村	yi mi er cun	18

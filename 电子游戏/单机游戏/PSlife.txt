@@ -1,0 +1,15 @@
+# 词库名称: PSlife
+# 词库分类: 网游
+# 词库描述: 个性
+# 词条样例: 霧嬈、冰火之语、登宽、猫咪、屁宝
+# 解析词数: 8
+# 解析异常: 0
+
+冰火之语	bing huo zhi yu	5
+登宽	deng kuan	2
+风随心动	feng sui xin dong	8
+猫咪	mao mi	4
+潘多拉	pan duo la	6
+屁宝	pi bao	3
+世界之樹	shi jie zhi shu	1
+霧嬈	wu rao	7

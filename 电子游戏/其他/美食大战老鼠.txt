@@ -1,0 +1,56 @@
+# 词库名称: 美食大战老鼠
+# 词库分类: 其它
+# 词库描述: 游戏
+# 词条样例: 洞君、法老、冰渣、小火炉、酒瓶炸弹、酒杯灯
+# 解析词数: 49
+# 解析异常: 0
+
+阿诺	a nuo	48
+八星	ba xing	17
+冰渣	bing zha	44
+菠萝炸弹面包	bo luo zha dan mian bao	26
+臭豆腐投手	chou dou fu tou shou	9
+大火炉	da huo lu	40
+洞君	dong jun	49
+二星	er xing	23
+法老	fa lao	47
+法老变身	fa lao bian shen	45
+法老原形	fa lao yuan xing	46
+番茄投手	fan qie tou shou	11
+瓜皮护罩	gua pi hu zhao	29
+轰隆隆	hong long long	43
+回炉	hui lu	2
+火盆	huo pen	30
+技能书	ji neng shu	6
+酒杯灯	jiu bei deng	34
+酒瓶炸弹	jiu ping zha dan	38
+九星	jiu xing	16
+咖啡杯	ka fei bei	35
+咖啡喷壶	ka fei pen hu	33
+卡片	ka pian	7
+开水壶炸弹	kai shui hu zha dan	37
+可乐炸弹	ke le zha dan	36
+六星	liu xing	19
+美食岛	mei shi dao	42
+面粉袋	mian fen dai	39
+七星	qi xing	18
+强化	qiang hua	4
+巧克力大炮	qiao ke li da pao	10
+巧克力面包	qiao ke li mian bao	27
+巧克力投手	qiao ke li tou shou	12
+热狗大炮	re gou da pao	5
+三线酒架	san xian jiu jia	31
+三星	san xing	22
+升级	sheng ji	3
+十二星	shi er xing	13
+十星	shi xing	15
+十一星	shi yi xing	14
+四星	si xing	21
+土司面包	tu si mian bao	28
+五星	wu xing	20
+小火炉	xiao huo lu	41
+旋转咖啡喷壶	xuan zhuan ka fei pen hu	32
+一星	yi xing	24
+樱桃反弹布丁	ying tao fan tan bu ding	25
+转职	zhuan zhi	1
+装备	zhuang bei	8

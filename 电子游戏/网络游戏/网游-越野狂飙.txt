@@ -1,0 +1,30 @@
+# 词库名称: 网游-越野狂飙
+# 词库分类: 其它
+# 词库描述: 《越野狂飙》是一款2011新出的休闲性质卡通风格的第五代网络赛车游戏
+# 词条样例: 头饰、太空系列、中国城、遗迹、载重量、最高速度
+# 解析词数: 23
+# 解析异常: 0
+
+都市	du shi	11
+发型	fa xing	2
+黄金海滩	huang jin hai tan	10
+加速度	jia su du	3
+控制性	kong zhi xing	6
+裤子	ku zi	20
+面饰	mian shi	17
+喷气	pen qi	4
+赛车服	sai che fu	22
+沙漠风情	sha mo feng qing	13
+手套	shou tao	21
+树屋	shu wu	14
+太空系列	tai kong xi lie	12
+套装	tao zhuang	23
+特效	te xiao	18
+头饰	tou shi	16
+鞋袜组合	xie wa zu he	19
+遗迹	yi ji	8
+雨林	yu lin	15
+载重量	zai zhong liang	7
+中国城	zhong guo cheng	9
+抓地力	zhua di li	1
+最高速度	zui gao su du	5

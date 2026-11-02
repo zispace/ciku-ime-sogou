@@ -1,0 +1,13 @@
+# 词库名称: 梦幻西游词库2025
+# 词库分类: 角色扮演
+# 词库描述: 无
+# 词条样例: 验讫、匠心蓄锐、偃旗息鼓、破釜沉舟、关照万象
+# 解析词数: 6
+# 解析异常: 0
+
+关照万象	guan zhao wan xiang	2
+匠心蓄锐	jiang xin xu rui	5
+破釜沉舟	po fu chen zhou	3
+验讫	yan qi	6
+偃旗息鼓	yan qi xi gu	4
+欲剪湘中一尺天	yu jian xiang zhong yi chi tian	1

@@ -1,0 +1,22 @@
+# 词库名称: 网游-千寻
+# 词库分类: 其它
+# 词库描述: 圣兴娱乐携手广州网游数码打造的举世瞩目的2d网游巨作《勇气OL》的全新资料大片《千寻》
+# 词条样例: 横扫千军、奇门遁甲、狂涛怒浪、南丁格尔、中医药理
+# 解析词数: 15
+# 解析异常: 0
+
+当头棒喝	dang tou bang he	1
+横扫千军	heng sao qian jun	15
+狂涛怒浪	kuang tao nu lang	2
+迷魂决	mi hun jue	6
+南丁格尔	nan ding ge er	12
+奇门遁甲	qi men dun jia	5
+千钧一击	qian jun yi ji	14
+三精一体	san jing yi ti	11
+四精	si jing	10
+五雷轰顶	wu lei hong ding	13
+小喽啰	xiao lou luo	3
+妖魔	yao mo	4
+医术	yi shu	7
+御风心法	yu feng xin fa	8
+中医药理	zhong yi yao li	9

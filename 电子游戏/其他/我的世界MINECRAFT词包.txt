@@ -1,0 +1,226 @@
+# 词库名称: 我的世界（MINECRAFT)词包
+# 词库分类: 其它
+# 词库描述: 我的世界（MINECRAFT)词包
+# 词条样例: 下界石英、钻石、恶魂之泪、煤炭、皮革
+# 解析词数: 219
+# 解析异常: 0
+
+豹猫	bao mao	49
+被动型	bei dong xing	75
+蝙蝠	bian fu	74
+玻璃瓶	bo li ping	191
+橙色染料	cheng se ran liao	141
+成书	cheng shu	119
+村民	cun min	71
+打火石	da huo shi	127
+蛋糕	dan gao	180
+淡灰色染料	dan hui se ran liao	146
+淡蓝色染料	dan lan se ran liao	137
+地图	di tu	122
+地狱疣	di yu you	200
+地狱砖	di yu zhuan	188
+凋灵	diao ling	44
+凋灵骷髅	diao ling ku lou	61
+凋灵骷髅头颅	diao ling ku lou tou lu	91
+凋灵骑士	diao ling qi shi	55
+凋灵之首	diao ling zhi shou	10
+掉落的龙蛋	diao luo de long dan	27
+掉落的沙砾	diao luo de sha li	29
+掉落的沙子	diao luo de sha zi	28
+掉落的铁砧	diao luo de tie zhen	26
+钓鱼竿	diao yu gan	128
+丢出的蛋	diu chu de dan	14
+丢出的附魔之瓶	diu chu de fu mo zhi ping	16
+丢出的末影珍珠	diu chu de mo ying zhen zhu	13
+丢出的末影之眼	diu chu de mo ying zhi yan	12
+丢出的喷溅药水	diu chu de pen jian yao shui	11
+丢出的雪球	diu chu de xue qiu	15
+动力矿车	dong li kuang che	106
+洞穴蜘蛛	dong xue zhi zhu	57
+蠹虫	du chong	63
+毒马铃薯	du ma ling shu	170
+恶魂	e hun	64
+恶魂火球	e hun huo qiu	18
+恶魂之泪	e hun zhi lei	209
+发酵蛛眼	fa jiao zhu yan	194
+发射器矿车	fa she qi kuang che	22
+粉红色染料	fen hong se ran liao	143
+附魔书	fu mo shu	97
+附魔之瓶	fu mo zhi ping	101
+腐肉	fu rou	157
+甘蔗	gan zhe	150
+告示牌	gao shi pai	94
+攻击型	gong ji xing	67
+工具	gong ju	131
+骨粉	gu fen	147
+骨头	gu tou	218
+河豚	he tun	169
+黑史蒂夫	hei shi di fu	35
+红宝石	hong bao shi	80
+红龙	hong long	31
+红苹果	hong ping guo	183
+红石比较器	hong shi bi jiao qi	96
+红石粉	hong shi fen	199
+红石中继器	hong shi zhong ji qi	95
+红砖	hong zhuan	196
+胡萝卜	hu luo bo	179
+护腿	hu tui	110
+花盆	hua pen	92
+黄绿色染料	huang lv se ran liao	139
+灰色染料	hui se ran liao	145
+火焰弹	huo yan dan	116
+火药	huo yao	205
+鸡蛋	ji dan	117
+鸡骑士	ji qi shi	52
+箭袋	jian dai	81
+剪刀	jian dao	126
+僵尸	jiang shi	53
+僵尸村民	jiang shi cun min	51
+僵尸马	jiang shi ma	40
+僵尸猪人	jiang shi zhu ren	68
+交通工具	jiao tong gong ju	25
+金锭	jin ding	207
+金粒	jin li	206
+金萝卜	jin luo bo	178
+金苹果	jin ping guo	182
+静态物体	jing tai wu ti	7
+经验球	jing yan qiu	3
+巨人	ju ren	43
+烤马铃薯	kao ma ling shu	171
+可可豆	ke ke dou	132
+可控制	ke kong zhi	77
+可驯服	ke xun fu	50
+空地图	kong di tu	121
+骷髅	ku lou	62
+骷髅马	ku lou ma	41
+矿车	kuang che	107
+盔甲	kui jia	114
+拉娜	la na	37
+链甲	lian jia	109
+炼药锅	lian yao guo	98
+烈焰棒	lie yan bang	219
+烈焰粉	lie yan fen	197
+烈焰人	lie yan ren	66
+烈焰人火球	lie yan ren huo qiu	19
+漏斗矿车	lou dou kuang che	103
+萝卜钓竿	luo bo diao gan	99
+绿宝石	lv bao shi	213
+绿色长袍村民	lv se chang pao cun min	42
+马鞍	ma an	83
+马铠	ma kai	108
+马铃薯	ma ling shu	172
+玫瑰红	mei gui hong	142
+煤炭	mei tan	216
+面包	mian bao	181
+命令方块矿车	ming ling fang kuai kuang che	104
+命名牌	ming ming pai	124
+蘑菇煲	mo gu bao	173
+墨囊	mo nang	144
+末影龙	mo ying long	45
+末影人	mo ying ren	69
+末影水晶	mo ying shui jing	6
+末影珍珠	mo ying zhen zhu	212
+末影之眼	mo ying zhi yan	195
+哞菇	mou gu	73
+木棍	mu gun	185
+木炭	mu tan	215
+南瓜派	nan gua pai	168
+南瓜种子	nan gua zhong zi	152
+粘土	nian tu	217
+粘液球	nian ye qiu	198
+酿造台	niang zao tai	100
+牛奶	niu nai	174
+牛排	niu pai	166
+女巫	nv wu	54
+爬行者	pa xing zhe	65
+抛掷物	pao zhi wu	21
+喷溅药水	pen jian yao shui	186
+皮革	pi ge	203
+皮革链甲发射器矿车	pi ge lian jia fa she qi kuang che	82
+品红色染料	pin hong se ran liao	133
+蒲公英黄	pu gong ying huang	140
+其他	qi ta	4
+青金石染料	qing jin shi ran liao	135
+青色染料	qing se ran liao	136
+曲奇	qu qi	176
+染料	ran liao	148
+人类	ren lei	38
+闪烁的西瓜	shan shuo de xi gua	190
+射出的火焰弹	she chu de huo yan dan	20
+射出的箭	she chu de jian	17
+射出的紫色箭	she chu de zi se jian	8
+生鲑鱼	sheng gui yu	159
+生鸡肉	sheng ji rou	165
+升空的烟花火箭	sheng kong de yan hua huo jian	1
+生牛肉	sheng niu rou	167
+生物	sheng wu	78
+生鱼	sheng yu	163
+生猪排	sheng zhu pai	161
+史蒂夫	shi di fu	36
+史莱姆	shi lai mu	60
+实体	shi ti	79
+实体方块	shi ti fang kuai	30
+食物	shi wu	184
+实用物品	shi yong wu pin	102
+使用中	shi yong zhong	24
+熟鲑鱼	shu gui yu	158
+熟鸡肉	shu ji rou	164
+熟鱼	shu yu	162
+书与笔	shu yu bi	120
+熟猪排	shu zhu pai	160
+刷怪箱矿车	shua guai xiang kuang che	23
+拴绳	shuan sheng	125
+拴绳绳结	shuan sheng sheng jie	5
+水桶	shui tong	130
+燧石	sui shi	210
+甜菜根	tian cai gen	88
+甜菜汤	tian cai tang	86
+甜菜种子	tian cai zhong zi	87
+铁锭	tie ding	204
+铁傀儡	tie kui lei	46
+头盔	tou kui	111
+玩家	wan jia	76
+未实现	wei shi xian	33
+未使用	wei shi yong	85
+物品	wu pin	2
+物品展示框	wu pin zhan shi kuang	90
+武器	wu qi	118
+西瓜片	xi gua pian	175
+西瓜种子	xi gua zhong zi	151
+下界石英	xia jie shi ying	202
+下界之星	xia jie zhi xing	201
+仙人掌绿	xian ren zhang lv	138
+相机	xiang ji	84
+小丑鱼	xiao chou yu	177
+小麦	xiao mai	149
+小麦种子	xiao mai zhong zi	153
+效用型	xiao yong xing	48
+胸甲	xiong jia	112
+雪傀儡	xue kui lei	47
+雪球	xue qiu	115
+靴子	xue zi	113
+烟花火箭	yan hua huo jian	193
+烟火之星	yan huo zhi xing	192
+岩浆膏	yan jiang gao	189
+岩浆怪	yan jiang guai	59
+岩浆桶	yan jiang tong	129
+药水	yao shui	187
+野兽小子	ye shou xiao zi	34
+已移除	yi yi chu	39
+音乐唱片	yin yue chang pian	89
+萤石粉	ying shi fen	208
+鱿鱼	you yu	72
+羽毛	yu mao	211
+运输矿车	yun shu kuang che	105
+指南针	zhi nan zhen	123
+植物	zhi wu	155
+蜘蛛	zhi zhu	58
+蜘蛛骑士	zhi zhu qi shi	56
+蜘蛛眼	zhi zhu yan	156
+中立型	zhong li xing	70
+种子	zhong zi	154
+猪人	zhu ren	32
+装饰	zhuang shi	93
+紫色火焰弹	zi se huo yan dan	9
+紫色染料	zi se ran liao	134
+钻石	zuan shi	214

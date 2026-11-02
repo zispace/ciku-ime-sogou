@@ -1,0 +1,14 @@
+# 词库名称: 天涯明月刀（时装）
+# 词库分类: 角色扮演
+# 词库描述: 收录了19年4月【圣绣 · 碧落】及之前所有的时装，细化到每套的每个部位（例如【碧落冠】）、每个词语（例如【聚如兰胭粉】和其中的【胭粉】）
+# 词条样例: 飞凤剑、飞景、碧隐、绛羽枪、青羊枪、裂星
+# 解析词数: 7
+# 解析异常: 0
+
+点染红烬	dian ran hong jin	6
+点染金莹	dian ran jin ying	5
+点染蓝瓷	dian ran lan ci	7
+点染玄夜	dian ran xuan ye	3
+点染雪练	dian ran xue lian	4
+点染竹青	dian ran zhu qing	2
+原内容全数迁至新词库	yuan nei rong quan shu qian zhi xin ci ku	1

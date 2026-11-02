@@ -1,0 +1,22 @@
+# 词库名称: 网游-高尔夫达人
+# 词库分类: 其它
+# 词库描述: 《高尔夫达人》是一款写实体育类高尔夫网游，由上海昊嘉技术有限公司运营
+# 词条样例: 媛甄、古森、圣女峰、比洞模式、团队模式、逐洞模式
+# 解析词数: 15
+# 解析异常: 0
+
+比洞模式	bi dong mo shi	8
+比杆模式	bi gan mo shi	9
+大会模式	da hui mo shi	7
+地面	di mian	1
+风速	feng su	4
+古森	gu sen	13
+秘密花园	mi mi hua yuan	11
+圣女峰	sheng nv feng	10
+湿度	shi du	2
+团队模式	tuan dui mo shi	6
+温度	wen du	3
+新手花园	xin shou hua yuan	12
+亚伟	ya wei	15
+媛甄	yuan zhen	14
+逐洞模式	zhu dong mo shi	5

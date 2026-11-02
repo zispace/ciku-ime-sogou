@@ -1,0 +1,23 @@
+# 词库名称: 网游-明朝演义
+# 词库分类: 其它
+# 词库描述: 《明朝演义》4399首款自研2D网游大作
+# 词条样例: 八阵图卷、幽咒天书、天师、剑侠、神机
+# 解析词数: 16
+# 解析异常: 0
+
+霸剑诀	ba jian jue	15
+八阵图卷	ba zhen tu juan	16
+本草经	ben cao jing	14
+风水天书	feng shui tian shu	13
+符箓天书	fu lu tian shu	12
+火器图卷	huo qi tu juan	11
+剑侠	jian xia	10
+灵剑诀	ling jian jue	9
+岐黄经	qi huang jing	2
+殇医经	shang yi jing	1
+神机	shen ji	8
+天工图卷	tian gong tu juan	7
+天师	tian shi	6
+药师	yao shi	5
+幽咒天书	you zhou tian shu	4
+御剑诀	yu jian jue	3

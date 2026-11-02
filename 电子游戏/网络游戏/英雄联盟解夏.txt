@@ -1,0 +1,31 @@
+# 词库名称: 英雄联盟 解夏
+# 词库分类: 其它
+# 词库描述: 补足不爱用盒子的撸友们
+# 词条样例: 打野、三狼、四鬼、石像、河道眼、小龙眼
+# 解析词数: 24
+# 解析异常: 0
+
+抱团	bao tuan	6
+兵线	bing xian	15
+补兵	bu bing	16
+插眼	cha yan	12
+大龙	da long	21
+大龙眼	da long yan	9
+打野	da ye	24
+辅助	fu zhu	23
+河道眼	he dao yan	11
+加血	jia xue	13
+控线	kong xian	14
+三狼	san lang	19
+闪速度跟上	shan su du gen shang	2
+上单	shang dan	22
+石像	shi xiang	17
+守家	shou jia	1
+四鬼	si gui	18
+推高地	tui gao di	3
+小龙	xiao long	20
+小龙眼	xiao long yan	10
+直接推	zhi jie tui	4
+抓单	zhua dan	5
+抓对面红	zhua dui mian hong	7
+抓对面蓝	zhua dui mian lan	8

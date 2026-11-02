@@ -1,0 +1,45 @@
+# 词库名称: 缺氧-复制人-压力
+# 词库分类: 策略经营
+# 词库描述: 压力名称
+# 词条样例: 双脚湿透、环境过冷、环境过热、哀悼、被嚎叫打扰、过敏反应
+# 解析词数: 38
+# 解析异常: 0
+
+哀悼	ai dao	30
+被嚎叫打扰	bei hao jiao da rao	24
+憋尿	bie niao	29
+充足士气	chong zu shi qi	20
+低士气	di shi qi	38
+额外补水	e wai bu shui	5
+分诊床休养	fen zhen chuang xiu yang	13
+高士气	gao shi qi	21
+鼓膜破裂	gu mo po lie	35
+关注的中心	guan zhu de zhong xin	7
+过敏反应	guo min fan ying	23
+环境过冷	huan jing guo leng	34
+环境过热	huan jing guo re	33
+浑身湿透	hun shen shi tou	36
+极度明亮	ji du ming liang	1
+极度疲劳	ji du pi lao	31
+极乐心境	ji le xin jing	8
+接受按摩	jie shou an mo	15
+接受诊所按摩	jie shou zhen suo an mo	14
+接受治疗	jie shou zhi liao	12
+看见朋友	kan jian peng you	17
+灵魂食物	ling hun shi wu	4
+闷闷不乐	men men bu le	27
+明亮适人	ming liang shi ren	2
+晒伤	shai shang	22
+生气勃勃	sheng qi bo bo	9
+失魂落魄	shi hun luo po	26
+失禁	shi jin	28
+受到赞赏	shou dao zan shang	16
+受污染的太空服	shou wu ran de tai kong fu	25
+双脚湿透	shuang jiao shi tou	37
+睡觉	shui jiao	19
+闻到花香	wen dao hua xiang	6
+新朋友	xin peng you	11
+新希望	xin xi wang	10
+氧气含量低	yang qi han liang di	32
+痒痒的脚趾	yang yang de jiao zhi	3
+愉快的聊天	yu kuai de liao tian	18

@@ -1,0 +1,40 @@
+# 词库名称: 网游-炼狱世界
+# 词库分类: 其它
+# 词库描述: 《炼狱世界》是由知名网游作品《炼狱》的原版人马打造的3D双视角魔幻网游
+# 词条样例: 恶魔深渊、宫廷舞蹈、国王礼仪、矿洞争夺、跑环任务、闪电天使
+# 解析词数: 33
+# 解析异常: 0
+
+冰系妖精	bing xi yao jing	33
+残阳峡谷	can yang xia gu	32
+胆小鬼	dan xiao gui	31
+恶魔深渊	e mo shen yuan	30
+复仇鬼鬼	fu chou gui gui	29
+宫廷舞蹈	gong ting wu dao	28
+鬼鬼	gui gui	27
+国王礼仪	guo wang li yi	26
+灰烬之海	hui jin zhi hai	25
+火系妖精	huo xi yao jing	24
+狂暴战士	kuang bao zhan shi	23
+矿洞争夺	kuang dong zheng duo	22
+梦魇鬼鬼	meng yan gui gui	21
+秘境论剑	mi jing lun jian	20
+妙题答答看	miao ti da da kan	19
+跑环任务	pao huan ren wu	18
+全民运镖	quan min yun biao	17
+荣誉勋章	rong yu xun zhang	16
+闪电天使	shan dian tian shi	15
+深潮废墟	shen chao fei xu	14
+神圣天使	shen sheng tian shi	13
+圣战	sheng zhan	12
+试炼窟	shi lian ku	11
+守护战士	shou hu zhan shi	10
+天使	tian shi	9
+天书任务	tian shu ren wu	8
+玄冰宫	xuan bing gong	7
+血魔囚牢	xue mo qiu lao	6
+寻宝秘境	xun bao mi jing	5
+妖精	yao jing	4
+营救试炼窟	ying jiu shi lian ku	3
+勇士祝福	yong shi zhu fu	2
+战士	zhan shi	1

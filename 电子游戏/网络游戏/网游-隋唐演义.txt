@@ -1,0 +1,52 @@
+# 词库名称: 网游-隋唐演义
+# 词库分类: 其它
+# 词库描述: 《 隋唐演义OL》是由“盛世互动”研发的全3D的变装MMORPG，400M以下客户端，号称史上最小客户端3D网游。
+# 词条样例: 野蛮冲撞、金钟罩、虎步移行、血脉贲张、排山倒海
+# 解析词数: 45
+# 解析异常: 0
+
+傲血战意	ao xue zhan yi	34
+白虎出洞	bai hu chu dong	33
+博爱之莲	bo ai zhi lian	3
+搏杀	bo sha	35
+穿云	chuan yun	26
+刺杀	ci sha	16
+摧枯拉朽	cui ku la xiu	30
+遁身诀	dun shen jue	10
+凤舞天翔	feng wu tian xiang	11
+轰天击	hong tian ji	36
+虎步移行	hu bu yi hang	28
+虎影无踪	hu ying wu zong	29
+虎爪碎甲	hu zhao sui jia	31
+会心诀	hui xin jue	15
+技能名称	ji neng ming cheng	45
+金钟罩	jin zhong zhao	42
+枯木逢春	ku mu feng chun	7
+莲花护罩	lian hua hu zhao	2
+凌云步	ling yun bu	24
+流星穿刺	liu xing chuan ci	27
+流血	liu xue	17
+龙筋术	long jin shu	19
+漫天飞雨	man tian fei yu	21
+猛击	meng ji	44
+排山倒海	pai shan dao hai	39
+破毒	po du	8
+青龙凝视	qing long ning shi	23
+青龙之瞳	qing long zhi tong	20
+燃灵一击	ran ling yi ji	22
+杀意	sha yi	13
+射杀	she sha	25
+生命泉涌	sheng ming quan yong	5
+睡眠	shui mian	1
+讨敌	tao di	41
+天罗地网	tian luo di wang	18
+挑衅	tiao xin	32
+五行毒阵	wu xing du zhen	4
+下流攻击	xia liu gong ji	9
+续命术	xu ming shu	6
+玄鳞护体	xuan lin hu ti	38
+血脉贲张	xue mai ben zhang	40
+耀目	yao mu	14
+野蛮冲撞	ye man chong zhuang	37
+战无锋	zhan wu feng	43
+朱雀火舞	zhu que huo wu	12

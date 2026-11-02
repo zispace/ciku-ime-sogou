@@ -1,0 +1,40 @@
+# 词库名称: 梦三国术语 为梦三玩家服务
+# 词库分类: 其它
+# 词库描述: 之前有人创建过梦三的词库，感觉不全面也不太准确，今天为梦三玩家建立词库，求围观。
+# 词条样例: 狗链、三尖、别送、速推、团吧、烧刀
+# 解析词数: 33
+# 解析异常: 0
+
+别送	bie song	21
+冰甲	bing jia	4
+步兵	bu bing	20
+出装	chu zhuang	10
+大后期	da hou qi	12
+单中	dan zhong	26
+反刺	fan ci	9
+狗链	gou lian	32
+官渡	guan du	15
+红甲	hong jia	23
+红杖	hong zhang	30
+后手	hou shou	11
+加血	jia xue	33
+禁魔	jin mo	28
+抗起	kang qi	1
+拉野	la ye	2
+抢矿洞	qiang kuang dong	13
+抢先手	qiang xian shou	22
+求发展	qiu fa zhan	24
+肉盾	rou dun	27
+三国	san guo	14
+三尖	san jian	31
+烧刀	shao dao	16
+噬魂	shi hun	29
+守护	shou hu	6
+守家	shou jia	3
+刷野	shua ye	25
+速推	su tui	18
+团吧	tuan ba	17
+伪后	wei hou	8
+无双	wu shuang	7
+羊刀	yang dao	19
+永生	yong sheng	5

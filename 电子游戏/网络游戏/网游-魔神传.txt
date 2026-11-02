@@ -1,0 +1,32 @@
+# 词库名称: 网游-魔神传
+# 词库分类: 其它
+# 词库描述: 《魔神传》是一款玄幻题材的2.5D战争网游
+# 词条样例: 鬼宿、青龙殿、棘州伏魔录、莲花洞、神羿
+# 解析词数: 25
+# 解析异常: 0
+
+鏖斗神武坛	ao dou shen wu tan	7
+大闹黑松山	da nao hei song shan	8
+方诸山	fang zhu shan	25
+风雪斩天魔	feng xue zhan tian mo	10
+鬼宿	gui su	24
+棘州伏魔录	ji zhou fu mo lu	9
+棘州群雄战	ji zhou qun xiong zhan	6
+据点争夺战	ju dian zheng duo zhan	5
+力士	li shi	23
+莲花洞	lian hua dong	22
+梁州群雄战	liang zhou qun xiong zhan	4
+罗刹	luo cha	21
+琵琶洞	pi pa dong	20
+麒麟洞	qi lin dong	12
+青龙殿	qing long dian	19
+三打白骨精	san da bai gu jing	11
+神羿	shen yi	18
+神勇闯地府	shen yong chuang di fu	3
+太虚境	tai xu jing	17
+天机	tian ji	16
+襄州群雄战	xiang zhou qun xiong zhan	2
+星官	xing guan	15
+玄机	xuan ji	13
+轩辕	xuan yuan	14
+夜袭大漠城	ye xi da mo cheng	1

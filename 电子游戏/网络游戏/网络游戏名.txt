@@ -1,0 +1,13 @@
+# 词库名称: 网络游戏名
+# 词库分类: 网游
+# 词库描述: 有些是QQ游戏，有些是7k7k游戏
+# 词条样例: 穿越火线、跑跑卡丁车、音速、街头霸王、乖乖猪世界
+# 解析词数: 6
+# 解析异常: 0
+
+穿越火线	chuan yue huo xian	5
+乖乖猪世界	guai guai zhu shi jie	3
+街头霸王	jie tou ba wang	2
+跑跑卡丁车	pao pao ka ding che	6
+音速	yin su	4
+游戏	you xi	1

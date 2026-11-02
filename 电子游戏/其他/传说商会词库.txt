@@ -1,0 +1,88 @@
+# 词库名称: 传说商会词库
+# 词库分类: 其它
+# 词库描述: 只限搜狗输入法
+# 词条样例: 冰虎啸天刀、暗影渊虹盾、幽冥夺魂盾、巨鳄震天杖、暗影渊虹剑
+# 解析词数: 81
+# 解析异常: 0
+
+暗影渊虹锤	an ying yuan hong chui	80
+暗影渊虹盾	an ying yuan hong dun	78
+暗影渊虹剑	an ying yuan hong jian	81
+暗影渊虹枪	an ying yuan hong qiang	79
+霸王天地锤	ba wang tian di chui	39
+霸王天地盾	ba wang tian di dun	40
+霸王天地弓	ba wang tian di gong	41
+霸王天地剑	ba wang tian di jian	70
+霸王天地裤	ba wang tian di ku	19
+霸王天地盔	ba wang tian di kui	16
+霸王天地手套	ba wang tian di shou tao	17
+霸王天地鞋	ba wang tian di xie	18
+霸王天地衣	ba wang tian di yi	20
+冰虎啸天刀	bing hu xiao tian dao	71
+冰虎啸天盾	bing hu xiao tian dun	73
+冰虎啸天裤	bing hu xiao tian ku	34
+冰虎啸天盔	bing hu xiao tian kui	31
+冰虎啸天枪	bing hu xiao tian qiang	72
+冰虎啸天手套	bing hu xiao tian shou tao	32
+冰虎啸天鞋	bing hu xiao tian xie	33
+冰虎啸天衣	bing hu xiao tian yi	35
+冰晶之羽	bing jing zhi yu	36
+冰龙寒霜刀	bing long han shuang dao	60
+冰龙寒霜盾	bing long han shuang dun	62
+冰龙寒霜斧	bing long han shuang fu	58
+冰龙寒霜弓	bing long han shuang gong	57
+冰龙寒霜裤	bing long han shuang ku	3
+冰龙寒霜手套	bing long han shuang shou tao	1
+冰龙寒霜鞋	bing long han shuang xie	2
+冰龙寒霜衣	bing long han shuang yi	4
+电龙圣耀盾	dian long sheng yao dun	53
+电龙圣耀镰	dian long sheng yao lian	54
+电龙圣耀手套	dian long sheng yao shou tao	13
+电龙圣耀鞋	dian long sheng yao xie	14
+电龙圣耀衣	dian long sheng yao yi	15
+电龙圣耀杖	dian long sheng yao zhang	55
+电龙圣耀爪	dian long sheng yao zhao	56
+独角邪灵标枪	du jiao xie ling biao qiang	45
+独角邪灵锤	du jiao xie ling chui	42
+独角邪灵刀	du jiao xie ling dao	43
+独角邪灵盾	du jiao xie ling dun	44
+独角邪灵裤	du jiao xie ling ku	8
+独角邪灵手套	du jiao xie ling shou tao	6
+独角邪灵鞋	du jiao xie ling xie	7
+独角邪灵衣	du jiao xie ling yi	5
+混沌天翔	hun dun tian xiang	37
+巨鳄震天刀	ju e zhen tian dao	67
+巨鳄震天盾	ju e zhen tian dun	69
+巨鳄震天斧	ju e zhen tian fu	66
+巨鳄震天裤	ju e zhen tian ku	24
+巨鳄震天盔	ju e zhen tian kui	21
+巨鳄震天手套	ju e zhen tian shou tao	22
+巨鳄震天鞋	ju e zhen tian xie	23
+巨鳄震天衣	ju e zhen tian yi	25
+巨鳄震天杖	ju e zhen tian zhang	68
+烈焰灭日盾	lie yan mie ri dun	49
+烈焰灭日弓	lie yan mie ri gong	50
+烈焰灭日镰	lie yan mie ri lian	51
+烈焰灭日爪	lie yan mie ri zhao	52
+鲨王怒气盾	sha wang nu qi dun	46
+鲨王怒气斧	sha wang nu qi fu	47
+鲨王怒气剑	sha wang nu qi jian	65
+鲨王怒气裤	sha wang nu qi ku	11
+鲨王怒气手套	sha wang nu qi shou tao	9
+鲨王怒气鞋	sha wang nu qi xie	10
+鲨王怒气衣	sha wang nu qi yi	12
+鲨王怒气杖	sha wang nu qi zhang	48
+圣光之翼	sheng guang zhi yi	38
+玄武神泣锤	xuan wu shen qi chui	63
+玄武神泣盾	xuan wu shen qi dun	64
+玄武神泣剑	xuan wu shen qi jian	59
+玄武神泣裤	xuan wu shen qi ku	29
+玄武神泣盔	xuan wu shen qi kui	26
+玄武神泣手套	xuan wu shen qi shou tao	27
+玄武神泣鞋	xuan wu shen qi xie	28
+玄武神泣衣	xuan wu shen qi yi	30
+玄武神泣杖	xuan wu shen qi zhang	61
+幽冥夺魂盾	you ming duo hun dun	74
+幽冥夺魂斧	you ming duo hun fu	75
+幽冥夺魂剑	you ming duo hun jian	76
+幽冥夺魂杖	you ming duo hun zhang	77

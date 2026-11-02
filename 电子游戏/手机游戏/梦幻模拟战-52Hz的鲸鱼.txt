@@ -1,0 +1,250 @@
+# 词库名称: 梦幻模拟战-52Hz的鲸鱼
+# 词库分类: 策略经营
+# 词库描述: 玩游戏的时候快速输入
+# 词条样例: 莱莎琳、辉黯逆命者、西布莉、蕾贝尔、露西、阿布沙伊特
+# 解析词数: 243
+# 解析异常: 0
+
+阿布沙伊特	a bu sha yi te	227
+阿尔法	a er fa	131
+阿尔弗雷德	a er fu lei de	76
+阿卡菲尔	a ka fei er	198
+阿卡娅	a ka ya	84
+阿雷斯	a lei si	91
+阿莉娅	a li ya	213
+阿伦	a lun	4
+阿玛迪斯	a ma di si	174
+阿瑞安赫德	a rui an he de	97
+艾尔玛	ai er ma	137
+埃尔维斯	ai er wei si	228
+艾尔文	ai er wen	34
+埃格贝尔特	ai ge bei er te	18
+爱克雪拉	ai ke xue la	175
+艾拉斯卓	ai la si zhuo	68
+艾蕾因	ai lei yin	170
+爱丽丝	ai li si	64
+艾露莎	ai lu sha	230
+艾马林克	ai ma lin ke	17
+艾梅达	ai mei da	3
+艾米莉亚	ai mi li ya	79
+艾丝蒂尔	ai si di er	55
+艾希恩	ai xi en	191
+安德里奥	an de li ao	189
+安杰丽卡	an jie li ka	63
+安洁丽娜	an jie li na	45
+安娜	an na	9
+奥利佛	ao li fo	83
+奥利维尔	ao li wei er	56
+奥托克拉托四世	ao tuo ke la tuo si shi	127
+巴恩哈特	ba en ha te	36
+巴尔加斯	ba er jia si	27
+坂田银时	ban tian yin shi	158
+贝安卡	bei an ka	237
+贝蒂	bei di	77
+比萝蒂丝	bi luo di si	86
+冰渊凌御者	bing yuan ling yu zhe	200
+波莉阿鲁	bo li a lu	166
+波赞鲁	bo zan lu	38
+布琳达	bu lin da	85
+超越之人	chao yue zhi ren	132
+蒂德莉特	di de li te	89
+迪哈尔特	di ha er te	40
+迪欧斯	di ou si	8
+蒂亚莉丝	di ya li si	41
+断翼鸟	duan yi niao	219
+恩雅	en ya	212
+法娜	fa na	28
+范恩	fan en	171
+方舟圣女	fang zhou sheng nv	139
+飞影	fei ying	74
+弗拉基亚	fu la ji ya	25
+芙蕾雅	fu lei ya	23
+弗洛朗蒂娅	fu luo lang di ya	103
+高里	gao li	184
+格伦希尔	ge lun xi er	168
+格尼尔	ge ni er	2
+古恩	gu en	195
+古巨拉	gu ju la	47
+古斯塔夫	gu si ta fu	141
+光影剑魄	guang ying jian po	162
+光佑使徒	guang you shi tu	160
+海恩	hai en	21
+海伦娜	hai lun na	101
+红月之王	hong yue zhi wang	122
+蝴姆巴巴	hu mu ba ba	235
+户愚吕兄弟	hu yu lv xiong di	72
+怀特茜茜	huai te qian qian	121
+辉黯逆命者	hui an ni ming zhe	238
+辉耀圣召使	hui yao sheng zhao shi	207
+辉夜	hui ye	149
+霍夫曼	huo fu man	192
+基斯	ji si	5
+基扎洛夫	ji zha luo fu	62
+迦游罗	jia you luo	124
+剑部武一郎	jian bu wu yi lang	114
+降生之光	jiang sheng zhi guang	111
+杰克船长	jie ke chuan zhang	187
+杰利奥鲁	jie li ao lu	43
+杰路刚帝士	jie lu gang di shi	185
+杰斯	jie si	193
+杰西卡	jie xi ka	14
+卷岛颚人	juan dao e ren	197
+卡洛莉安	ka luo li an	148
+凯尔蒂斯	kai er di si	136
+克拉蕾特	ke la lei te	67
+克丽丝	ke li si	22
+克里斯蒂安妮	ke li si di an ni	130
+科洛蒂娅	ke luo di ya	241
+科洛丝	ke luo si	53
+克洛泰尔	ke luo tai er	108
+壳中少女	ke zhong shao nv	161
+拉姆达	la mu da	58
+拉娜	la na	39
+莱恩哈特	lai en ha te	57
+莱莎琳	lai sha lin	243
+兰黛尔	lan dai er	218
+兰迪乌斯	lan di wu si	52
+兰芳特	lan fang te	50
+兰斯	lan si	16
+蕾贝尔	lei bei er	234
+蕾蒂西亚	lei di xi ya	15
+雷丁	lei ding	32
+蕾伽尔	lei jia er	51
+蕾娜塔	lei na ta	94
+蕾雅	lei ya	229
+雷因法鲁斯	lei yin fa lu si	78
+利昂	li ang	37
+里奥贝克	li ao bei ke	164
+黎恩	li en	98
+莉法妮	li fa ni	30
+黎加	li jia	240
+丽可丽丝	li ke li si	95
+莉拉	li la	242
+莉娜	li na	186
+里奇	li qi	154
+丽莎	li sha	140
+利斯塔	li si ta	12
+莉亚娜	li ya na	35
+利亚特	li ya te	11
+卢古耐尔	lu gu nai er	165
+卢克蕾蒂娅	lu ke lei di ya	126
+鲁克曼	lu ke man	226
+露娜	lu na	42
+露西	lu xi	231
+路因	lu yin	10
+洛加	luo jia	7
+罗兰	luo lan	183
+罗莎莉娅	luo sha li ya	99
+洛斯塔姆	luo si ta mu	150
+洛维奈尔大帝	luo wei nai er da di	138
+罗泽希尔	luo ze xi er	109
+玛卡艾拉	ma ka ai la	224
+马库雷	ma ku lei	155
+玛丽埃尔	ma li ai er	110
+玛丽安蒂尔	ma li an di er	133
+玛莉萝丝	ma li luo si	220
+马修	ma xiu	1
+梅露帕妮	mei lu pa ni	104
+梅雅	mei ya	90
+米歇尔	mi xie er	142
+谜之骑士	mi zhi qi shi	82
+娜姆	na mu	29
+纳兹	na zi	232
+奈米娅	nai mi ya	190
+妮丝蒂尔	ni si di er	49
+宁芙	ning fu	179
+诺埃米	nuo ai mi	100
+诺诺琳	nuo nuo lin	215
+女神化身	nv shen hua shen	80
+女天狗	nv tian gou	221
+欧米伽	ou mi ga	69
+帕恩	pa en	87
+帕特里夏	pa te li xia	196
+帕希尔	pa xi er	120
+皮耶鲁	pi ye lu	13
+漂逐斗客	piao zhu dou ke	153
+浦饭幽助	pu fan you zhu	75
+普蕾茜娅	pu lei qian ya	182
+琼康娜	qiong kang na	167
+忍部火美子	ren bu huo mei zi	116
+萨芙琳	sa fu lin	216
+萨格尼	sa ge ni	173
+塞贝莉雅	sai bei li ya	147
+塞拉菲娜	sai la fei na	205
+塞蕾娜	sai lei na	60
+赛利卡	sai li ka	204
+塞姆	sai mu	223
+桑格	sang ge	239
+桑妮雅	sang ni ya	176
+桑原和真	sang yuan he zhen	71
+沙里克	sha li ke	233
+深町晶	shen ding jing	199
+神降者	shen jiang zhe	188
+神乐	shen le	157
+神崎堇	shen qi jin	65
+树之贤者	shu zhi xian zhe	102
+斯科特	si ke te	6
+索菲亚	suo fei ya	31
+索尼娅	suo ni ya	24
+塔布莉丝	ta bu li si	202
+塔塔利亚	ta ta li ya	178
+泰兰提尔	tai lan ti er	201
+缇雅娜	ti ya na	208
+铁血总帅	tie xue zong shuai	144
+突击队长	tu ji dui chang	211
+托米尔克	tuo mi er ke	181
+托娃	tuo wa	119
+维尔纳	wei er na	134
+威拉	wei la	61
+维拉玖	wei la jiu	81
+薇莉娅	wei li ya	206
+维坦	wei tan	135
+文森特	wen sen te	117
+沃尔纳	wo er na	112
+乌尔恭	wu er gong	105
+雾风	wu feng	19
+雾香	wu xiang	177
+席昂	xi ang	209
+西布莉	xi bu li	236
+席恩	xi en	163
+希尔达	xi er da	113
+席尔娜	xi er na	222
+西格玛	xi ge ma	59
+希琳卡	xi lin ka	92
+夏提雅	xia ti ya	106
+小刀马克	xiao dao ma ke	210
+邪神库鲁加	xie shen ku lu jia	118
+醒觉者	xing jue zhe	172
+修杰特	xiu jie te	129
+雪莉	xue li	33
+雪露法妮尔	xue lu fa ni er	46
+亚德凯摩	ya de kai mo	159
+雅儿贝德	ya er bei de	107
+亚尔缇娜	ya er ti na	96
+亚莉希雅	ya li xi ya	146
+亚鲁特缪拉	ya lu te miu la	44
+亚妮艾丝	ya ni ai si	169
+亚莎梅尔	ya sha mei er	151
+亚修拉姆	ya xiu la mu	88
+炎龙破灭者	yan long po mie zhe	217
+伊莉丝	yi li si	180
+伊莉娅	yi li ya	214
+伊露希亚	yi lu xi ya	93
+伊梅尔达	yi mei er da	26
+伊普西龙	yi pu xi long	128
+伊莎拉	yi sha la	145
+伊索尔德	yi suo er de	194
+银狼	yin lang	20
+尤利娅	you li ya	70
+尤弥尔	you mi er	203
+幽瞳幻惑使	you tong huan huo shi	225
+羽柴当麻	yu chai dang ma	123
+约修亚	yue xiu ya	54
+月之执政官	yue zhi zhi zheng guan	143
+藏马	zang ma	73
+泽瑞达	ze rui da	48
+战部渡	zhan bu du	115
+真宮寺樱	zhen gong si ying	66
+真田辽	zhen tian liao	125
+志村新八	zhi cun xin ba	156
+朱利安	zhu li an	152

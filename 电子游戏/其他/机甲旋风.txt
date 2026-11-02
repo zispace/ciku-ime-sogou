@@ -1,0 +1,22 @@
+# 词库名称: 机甲旋风
+# 词库分类: 其它
+# 词库描述: QQ机甲旋风
+# 词条样例: 引擎、枪炮、闪影、转职、强袭、点睛
+# 解析词数: 15
+# 解析异常: 0
+
+点睛	dian jing	2
+机甲宠物	ji jia chong wu	14
+机甲旋风	ji jia xuan feng	15
+雷电	lei dian	7
+灵通	ling tong	1
+枪炮	qiang pao	9
+强袭	qiang xi	4
+闪光	shan guang	3
+闪影	shan ying	8
+天剑	tian jian	10
+芯片	xin pian	12
+引擎	yin qing	13
+战神	zhan shen	6
+职业	zhi ye	11
+转职	zhuan zhi	5

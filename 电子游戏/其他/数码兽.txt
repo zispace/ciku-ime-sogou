@@ -1,0 +1,59 @@
+# 词库名称: 数码兽
+# 词库分类: 其它
+# 词库描述: 很多数码兽的名字，我会有空增加的。o(∩_∩)o...
+# 词条样例: 多路龙兽、金剑兽、普尼兽、多路兽、多多兽、滚球兽
+# 解析词数: 52
+# 解析异常: 0
+
+阿尔法兽	a er fa shou	33
+巴达兽	ba da shou	18
+暴龙兽	bao long shou	49
+比滋兽	bi zi shou	32
+布加兽	bu jia shou	31
+迪哥兽	di ge shou	19
+迪路兽	di lu shou	10
+豆丁兽	dou ding shou	26
+独角兽	du jiao shou	46
+钝钝兽	dun dun shou	4
+多多兽	duo duo shou	41
+多利兽	duo li shou	40
+多路加兽	duo lu jia shou	38
+多路龙兽	duo lu long shou	37
+多路兽	duo lu shou	39
+多路战龙兽	duo lu zhan long shou	36
+飞行龙兽	fei xing long shou	23
+浮游兽	fu you shou	20
+钢铁加鲁鲁	gang tie jia lu lu	42
+哥玛兽	ge ma shou	30
+滚球兽	gun qiu shou	51
+海狮兽	hai shi shou	29
+黑煤兽	hei mei shou	52
+机械暴龙兽	ji xie bao long shou	48
+加布兽	jia bu shou	45
+加鲁鲁兽	jia lu lu shou	44
+金剑兽	jin jian shou	34
+究极天使兽	jiu ji tian shi shou	15
+龙兽	long shou	24
+麻鹰兽	ma ying shou	3
+猛禽龙兽	meng qin long shou	35
+尼菲迪兽	ni fei di shou	6
+普尼兽	pu ni shou	47
+忍者兽	ren zhe shou	1
+蛇颈龙兽	she jing long shou	27
+神龙兽	shen long shou	14
+神圣天女兽	shen sheng tian nv shou	8
+神圣天使兽	shen sheng tian shi shou	16
+圣辉龙兽	sheng hui long shou	22
+圣龙兽	sheng long shou	7
+兽人加鲁鲁兽	shou ren jia lu lu shou	43
+天马兽	tian ma shou	13
+天女兽	tian nv shou	9
+天使兽	tian shi shou	17
+铁鹰兽	tie ying shou	0
+小狗兽	xiao gou shou	11
+雪球兽	xue qiu shou	12
+亚古拉兽	ya gu la shou	2
+亚古兽	ya gu shou	50
+振振兽	zhen zhen shou	5
+仔兽	zi shou	25
+祖顿兽	zu dun shou	28

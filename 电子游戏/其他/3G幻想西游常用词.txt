@@ -1,0 +1,258 @@
+# 词库名称: 3G幻想西游常用词
+# 词库分类: 其它
+# 词库描述: 该词汇用于手机腾讯网WAP网游之3g幻想西游
+# 词条样例: 擂台、黄宝石四、黄宝四、蓝宝石六、蓝宝石七、黄水晶三
+# 解析词数: 251
+# 解析异常: 0
+
+芭蕉骨	ba jiao gu	79
+霸王举鼎	ba wang ju ding	18
+宝宝大力术	bao bao da li shu	19
+宝宝金刚术	bao bao jin gang shu	14
+宝宝武略术	bao bao wu lue shu	26
+宝宝训练	bao bao xun lian	33
+比丘	bi qiu	159
+碧玉丹	bi yu dan	91
+兵器进阶	bing qi jin jie	21
+兵器精通	bing qi jing tong	46
+兵器致命	bing qi zhi ming	45
+冰涎蛛丝	bing xian zhu si	115
+补天陨铁	bu tian yun tie	70
+彩虹楼	cai hong lou	195
+残破白骨	can po bai gu	97
+苍白内丹	cang bai nei dan	132
+阐气珠	chan qi zhu	62
+长安	chang an	158
+超保	chao bao	139
+朝会殿	chao hui dian	191
+车迟	che chi	160
+诚意米	cheng yi mi	162
+宠物精华	chong wu jing hua	74
+宠物训练	chong wu xun lian	34
+大保	da bao	140
+大宝	da bao	138
+大巨	da ju	152
+打孔器	da kong qi	118
+带价密	dai jia mi	165
+丹药术	dan yao shu	29
+东海神铁	dong hai shen tie	77
+恶魔	e mo	117
+恶魔广场	e mo guang chang	116
+法师克星	fa shi ke xing	43
+法术进阶	fa shu jin jie	9
+法术精通	fa shu jing tong	39
+法术聚焦	fa shu ju jiao	38
+法术入门	fa shu ru men	11
+方寸山	fang cun shan	155
+方寸山秘籍	fang cun shan mi ji	99
+防具珠	fang ju zhu	129
+焚天罡火	fen tian gang huo	123
+封神榜	feng shen bang	68
+凤仙	feng xian	142
+佛光普渡	fo guang pu du	110
+佛印石六	fo yin shi liu	213
+佛印石七	fo yin shi qi	215
+佛印石三	fo yin shi san	212
+佛印石四	fo yin shi si	216
+佛印石五	fo yin shi wu	214
+腐尸骨	fu shi gu	67
+高打	gao da	119
+高级凝神丹	gao ji ning shen dan	82
+攻灵	gong ling	64
+勾魂	gou hun	78
+桂花露	gui hua lu	177
+海啸山崩	hai xiao shan beng	2
+旱魃鬼面	han ba gui mian	60
+寒冰	han bing	80
+黑雾蛛丝	hei wu zhu si	86
+横扫千军	heng sao qian jun	15
+红水晶	hong shui jing	226
+红水晶六	hong shui jing liu	222
+红水晶三	hong shui jing san	225
+红水晶四	hong shui jing si	224
+红水晶五	hong shui jing wu	223
+虎头盔	hu tou kui	174
+花果山	hua guo shan	150
+幻灵术	huan ling shu	31
+黄宝石六	huang bao shi liu	239
+黄宝石三	huang bao shi san	241
+黄宝石四	huang bao shi si	243
+黄宝石五	huang bao shi wu	240
+黄宝四	huang bao si	242
+黄澄内丹	huang cheng nei dan	133
+黄水晶六	huang shui jing liu	232
+黄水晶三	huang shui jing san	235
+黄水晶四	huang shui jing si	234
+黄水晶五	huang shui jing wu	233
+击晕	ji yun	128
+击晕书	ji yun shu	16
+坚韧	jian ren	42
+将军府	jiang jun fu	157
+将军府秘籍	jiang jun fu mi ji	103
+降雷头盔	jiang lei tou kui	53
+降雷项链	jiang lei xiang lian	189
+截气珠	jie qi zhu	63
+接引殿	jie yin dian	197
+金兜洞	jin dou dong	147
+金刚石六	jin gang shi liu	218
+金刚石七	jin gang shi qi	217
+金刚石三	jin gang shi san	219
+金刚石四	jin gang shi si	221
+金刚石五	jin gang shi wu	220
+金甲战神	jin jia zhan shen	44
+锦囊	jin nang	146
+金平府	jin ping fu	22
+金色星辰	jin se xing chen	66
+金沙	jin sha	88
+金珍珠	jin zhen zhu	188
+精锡盔	jing xi kui	54
+晶战	jing zhan	175
+剧场礼品	ju chang li pin	96
+举火烧天	ju huo shao tian	25
+聚气术	ju qi shu	5
+开阳项链	kai yang xiang lian	182
+可爱链	ke ai lian	181
+可爱帽	ke ai mao	56
+狂暴	kuang bao	127
+困芭蕉来的退密	kun ba jiao lai de tui mi	106
+困金	kun jin	149
+困金来的退密	kun jin lai de tui mi	107
+困雷来的退密	kun lei lai de tui mi	105
+困炉	kun lu	249
+困狮来的退密	kun shi lai de tui mi	108
+困斩	kun zhan	148
+来的退密	lai de tui mi	163
+蓝宝六	lan bao liu	244
+蓝宝石六	lan bao shi liu	237
+蓝宝石七	lan bao shi qi	236
+蓝宝石四	lan bao shi si	246
+蓝宝石五	lan bao shi wu	238
+蓝宝四	lan bao si	247
+蓝宝五	lan bao wu	245
+蓝水晶六	lan shui jing liu	228
+蓝水晶三	lan shui jing san	229
+蓝水晶四	lan shui jing si	231
+蓝水晶五	lan shui jing wu	230
+蓝水四	lan shui si	227
+浪急风高	lang ji feng gao	17
+雷皇守护	lei huang shou hu	185
+雷皇战	lei huang zhan	47
+雷皇战盔	lei huang zhan kui	58
+雷皇战衣	lei huang zhan yi	48
+雷神	lei shen	4
+擂台	lei tai	250
+离魂砂	li hun sha	121
+离魂珠	li hun zhu	85
+亮银盔	liang yin kui	51
+烈焰火羽	lie yan huo yu	130
+陵光神君	ling guang shen jun	200
+凌霄宝殿	ling xiao bao dian	190
+琉璃	liu li	87
+龙宫	long gong	154
+龙宫秘籍	long gong mi ji	98
+洛书	luo shu	10
+卖的直砸	mai de zhi za	166
+猛兽盔	meng shou kui	57
+迷魂心法	mi hun xin fa	3
+魔攻强化	mo gong qiang hua	111
+魔攻强化玉	mo gong qiang hua yu	112
+魔灵	mo ling	65
+南灵离火	nan ling li huo	101
+南天门	nan tian men	194
+内丹	nei dan	135
+逆鳞	ni lin	81
+怒发冲冠	nu fa chong guan	35
+欧阳治子	ou yang zhi zi	199
+毗沙宫	pi sha gong	193
+拼命三郎	pin ming san lang	41
+破碎水玉	po sui shui yu	92
+普陀秘籍	pu tuo mi ji	104
+奇门八卦	qi men ba gua	40
+千年冰魄	qian nian bing po	69
+强打	qiang da	120
+清醒	qing xing	30
+全能之王	quan neng zhi wang	27
+如来神掌	ru lai shen zhang	12
+如意毫毛	ru yi hao mao	168
+三昧真火	san mei zhen huo	83
+三清观	san qing guan	141
+神力	shen li	126
+神力书	shen li shu	13
+生命强化	sheng ming qiang hua	113
+生命强化灵	sheng ming qiang hua ling	114
+生命守护	sheng ming shou hu	37
+师门	shi men	151
+十字	shi zi	251
+首饰石	shou shi shi	72
+双翅飞虎	shuang chi fei hu	202
+水晶战甲	shui jing zhan jia	176
+水玉	shui yu	75
+锁子甲	suo zi jia	170
+太阳殿	tai yang dian	196
+天玑玉珏	tian ji yu jue	145
+天晶	tian jing	102
+天师正道	tian shi zheng dao	6
+天王殿	tian wang dian	198
+天璇戒指	tian xuan jie zhi	184
+天佑	tian you	125
+退帮米	tui bang mi	61
+退组米	tui zu mi	164
+五彩靴	wu cai xue	172
+五雷咒	wu lei zhou	24
+武器石	wu qi shi	167
+武器珠	wu qi zhu	122
+武神	wu shen	7
+五行裂云兽	wu xing lie yun shou	201
+犀角	xi jiao	90
+虾兵头盔	xia bing tou kui	173
+仙魂	xian hun	248
+仙魂战甲	xian hun zhan jia	49
+仙魂战盔	xian hun zhan kui	59
+仙魂之怒	xian hun zhi nu	186
+小巨	xiao ju	153
+小幸运草	xiao xing yun cao	203
+小智慧果	xiao zhi hui guo	136
+心中有佛	xin zhong you fo	20
+刑天铁甲	xing tian tie jia	50
+玄冰头盔	xuan bing tou kui	52
+玄铁腰牌	xuan tie yao pai	93
+玄武石	xuan wu shi	210
+玄武石二	xuan wu shi er	209
+玄武石六	xuan wu shi liu	205
+玄武石三	xuan wu shi san	208
+玄武石四	xuan wu shi si	207
+玄武石五	xuan wu shi wu	206
+玄武石一	xuan wu shi yi	211
+玄阴寒玉	xuan yin han yu	84
+轩辕石	xuan yuan shi	71
+血钻石	xue zuan shi	95
+寻妖	xun yao	137
+摇光指环	yao guang zhi huan	183
+妖魔内丹	yao mo nei dan	134
+妖气石	yao qi shi	73
+妖兽爪	yao shou zhao	76
+妖瞳	yao tong	131
+音波术	yin bo shu	8
+引魄	yin po	124
+银色星辰	yin se xing chen	94
+英雄牌	ying xiong pai	89
+玉衡护符	yu heng hu fu	179
+御火术	yu huo shu	23
+御雷术	yu lei shu	1
+鱼鳞甲	yu lin jia	169
+元素精通	yuan su jing tong	28
+乐坊	yue fang	109
+月宫	yue gong	156
+月宫秘籍	yue gong mi ji	100
+战鬼发髻	zhan gui fa ji	55
+战鬼骷髅项圈	zhan gui ku lou xiang quan	178
+战鬼铁手箍	zhan gui tie shou gu	180
+战士克星	zhan shi ke xing	36
+中保	zhong bao	143
+中保命丸	zhong bao ming wan	144
+朱雀殿	zhu que dian	192
+祝融戒指	zhu rong jie zhi	187
+朱紫	zhu zi	161
+专注	zhuan zhu	32
+壮骨丹	zhuang gu dan	204
+子甲	zi jia	171

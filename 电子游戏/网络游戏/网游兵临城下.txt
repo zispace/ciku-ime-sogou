@@ -1,0 +1,276 @@
+# 词库名称: 网游兵临城下
+# 词库分类: 网游
+# 词库描述: 兵城文武官人名
+# 词条样例: 武将、分城、诸葛亮、贾诩、荀彧、张昭
+# 解析词数: 269
+# 解析异常: 0
+
+阿会喃	a hui nan	19
+步骘	bu zhi	208
+蔡和	cai he	51
+蔡瑁	cai mao	52
+蔡琰	cai yan	170
+曹纯	cao chun	39
+曹洪	cao hong	102
+曹丕	cao pi	53
+曹仁	cao ren	112
+曹休	cao xiu	46
+曹彰	cao zhang	108
+曹植	cao zhi	191
+车胄	che zhou	14
+陈登	chen deng	242
+陈宫	chen gong	237
+陈珪	chen gui	161
+陈矫	chen jiao	153
+陈琳	chen lin	218
+陈群	chen qun	194
+陈武	chen wu	29
+陈震	chen zhen	151
+程秉	cheng bing	138
+程普	cheng pu	96
+程昱	cheng yu	248
+程远志	cheng yuan zhi	20
+淳于琼	chun yu qiong	77
+崔州平	cui zhou ping	184
+打擂	da lei	262
+大乔	da qiao	227
+带来洞主	dai lai dong zhu	37
+邓艾	deng ai	247
+邓芝	deng zhi	216
+典韦	dian wei	126
+貂禅	diao chan	95
+丁奉	ding feng	100
+董袭	dong xi	32
+杜袭	du xi	18
+法正	fa zheng	234
+樊稠	fan chou	74
+范疆	fan jiang	3
+费观	fei guan	209
+费诗	fei shi	213
+费祎	fei yi	222
+分城	fen cheng	264
+逢纪	feng ji	215
+傅干	fu gan	142
+傅士仁	fu shi ren	147
+伏完	fu wan	132
+甘宁	gan ning	114
+高干	gao gan	41
+高览	gao lan	88
+高顺	gao shun	61
+高翔	gao xiang	45
+耿纪	geng ji	181
+公孙康	gong sun kang	23
+公孙渊	gong sun yuan	136
+公孙越	gong sun yue	25
+公孙瓒	gong sun zan	97
+顾雍	gu yong	210
+管亥	guan hai	87
+管辂	guan lu	231
+关平	guan ping	98
+关索	guan suo	89
+关兴	guan xing	107
+关羽	guan yu	128
+郭嘉	guo jia	258
+郭汜	guo si	196
+郭图	guo tu	220
+郭攸之	guo you zhi	63
+韩当	han dang	8
+韩遂	han sui	72
+郝昭	hao zhao	70
+侯成	hou cheng	60
+胡班	hu ban	65
+胡车儿	hu che er	67
+华陀	hua tuo	223
+华歆	hua xin	206
+华雄	hua xiong	103
+黄承彦	huang cheng yan	199
+黄盖	huang gai	101
+黄皓	huang hao	131
+黄权	huang quan	202
+黄月英	huang yue ying	239
+黄忠	huang zhong	124
+黄祖	huang zu	35
+霍峻	huo jun	50
+纪灵	ji ling	92
+贾逵	jia kui	171
+贾诩	jia xu	255
+简雍	jian yong	182
+蒋干	jiang gan	217
+蒋钦	jiang qin	144
+蒋琬	jiang wan	197
+姜维	jiang wei	253
+蒋义渠	jiang yi qu	2
+焦触	jiao chu	203
+沮授	ju shou	244
+开城	kai cheng	265
+阚泽	kan ze	204
+科技	ke ji	261
+孔融	kong rong	225
+孔秀	kong xiu	193
+蒯良	kuai liang	173
+蒯越	kuai yue	180
+乐进	le jin	94
+乐就	le jiu	48
+雷薄	lei bao	68
+雷铜	lei tong	69
+李典	li dian	91
+李恢	li hui	189
+李儒	li ru	205
+李严	li yan	30
+廖化	liao hua	75
+泠苞	ling bao	183
+凌操	ling cao	76
+凌统	ling tong	86
+刘巴	liu ba	150
+刘琮	liu cong	164
+刘封	liu feng	62
+刘宏	liu hong	172
+刘理	liu li	162
+刘辟	liu pi	137
+刘琦	liu qi	155
+刘勋	liu xun	139
+刘循	liu xun	158
+刘晔	liu ye	221
+陆绩	lu ji	178
+鲁肃	lu su	245
+陆逊	lu xun	252
+卢植	lu zhi	214
+吕布	lv bu	130
+吕旷	lv kuang	12
+吕蒙	lv meng	240
+吕翔	lv xiang	11
+马超	ma chao	125
+马岱	ma dai	71
+马良	ma liang	236
+马谡	ma su	228
+马腾	ma teng	106
+马元义	ma yuan yi	5
+满宠	man chong	185
+毛玠	mao jie	165
+孟达	meng da	21
+孟获	meng huo	42
+孟优	meng you	1
+糜芳	mi fang	4
+祢衡	mi heng	230
+糜竺	mi zhu	169
+木鹿大王	mu lu da wang	36
+牛金	niu jin	9
+潘凤	pan feng	80
+潘璋	pan zhang	83
+庞德	pang de	115
+庞统	pang tong	256
+裴元绍	pei yuan shao	43
+乔瑁	qiao mao	163
+乔玄	qiao xuan	166
+谯周	qiao zhou	167
+秦宓	qin mi	212
+任峻	ren jun	56
+沙摩柯	sha mo ke	84
+审配	shen pei	207
+声望	sheng wang	267
+石广元	shi guang yuan	187
+司马徽	si ma hui	233
+司马师	si ma shi	44
+司马炎	si ma yan	179
+司马懿	si ma yi	259
+司马昭	si ma zhao	243
+宋宪	song xian	6
+孙策	sun ce	122
+孙坚	sun jian	90
+孙亮	sun liang	146
+孙尚香	sun shang xiang	105
+太史慈	tai shi ci	121
+陶谦	tao qian	201
+田畴	tian chou	174
+田丰	tian feng	250
+田楷	tian kai	198
+王粲	wang can	157
+王甫	wang fu	176
+王楷	wang kai	152
+王匡	wang kuang	175
+王朗	wang lang	159
+王平	wang ping	16
+王双	wang shuang	66
+王允	wang yun	195
+王子服	wang zi fu	149
+威望	wei wang	266
+魏续	wei xu	59
+魏延	wei yan	111
+文丑	wen chou	109
+文官	wen guan	268
+文聘	wen pin	79
+武安国	wu an guo	17
+吴班	wu ban	22
+吴纲	wu gang	15
+武将	wu jiang	269
+吴兰	wu lan	64
+兀突骨	wu tu gu	38
+吴懿	wu yi	33
+夏侯霸	xia hou ba	31
+夏侯惇	xia hou dun	120
+夏侯渊	xia hou yuan	119
+向宠	xiang chong	47
+向朗	xiang lang	49
+小乔	xiao qiao	229
+辛毗	xin pi	211
+辛评	xin ping	200
+邢道荣	xing dao rong	58
+徐晃	xu huang	116
+许靖	xu jing	186
+徐荣	xu rong	81
+徐盛	xu sheng	82
+徐庶	xu shu	246
+许攸	xu you	226
+许褚	xu zhu	123
+荀攸	xun you	219
+荀彧	xun yu	254
+严纲	yan gang	57
+颜良	yan liang	110
+阎圃	yan pu	145
+严颜	yan yan	85
+杨柏	yang bai	156
+杨松	yang song	154
+杨修	yang xiu	238
+尹默	yin mo	188
+营寨	ying zhai	263
+虞翻	yu fan	192
+于吉	yu ji	232
+于禁	yu jin	78
+袁尚	yuan shang	24
+袁谭	yuan tan	28
+袁熙	yuan xi	26
+臧霸	zang ba	54
+笮融	ze rong	168
+张苞	zhang bao	99
+张飞	zhang fei	129
+张郃	zhang he	117
+张辽	zhang liao	118
+张邈	zhang miao	135
+张让	zhang rang	134
+张任	zhang ren	73
+张松	zhang song	224
+张翼	zhang yi	55
+张昭	zhang zhao	251
+赵范	zhao fan	7
+赵累	zhao lei	27
+赵云	zhao yun	127
+钟会	zhong hui	241
+钟繇	zhong yao	177
+周仓	zhou cang	93
+周鲂	zhou fang	141
+周泰	zhou tai	113
+周昕	zhou xin	133
+周瑜	zhou yu	257
+诸葛诞	zhu ge dan	148
+诸葛瑾	zhu ge jin	235
+诸葛恪	zhu ge ke	160
+诸葛亮	zhu ge liang	260
+诸葛瞻	zhu ge zhan	190
+朱桓	zhu huan	34
+朱灵	zhu ling	40
+朱然	zhu ran	13
+祝融	zhu rong	104
+朱治	zhu zhi	10
+邹靖	zou jing	143
+左慈	zuo ci	249
+左贤王	zuo xian wang	140

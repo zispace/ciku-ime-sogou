@@ -1,0 +1,20 @@
+# 词库名称: 网游-仙魔传奇
+# 词库分类: 其它
+# 词库描述: 《仙魔传奇》首创了大型MMORPG网游与策略网页游戏的完美结合
+# 词条样例: 丰州、复活药、石材、蝎石村、兴奋药剂
+# 解析词数: 13
+# 解析异常: 0
+
+丰州	feng zhou	6
+复活药	fu huo yao	4
+经验翻倍符	jing yan fan bei fu	3
+魔灵梦境	mo ling meng jing	13
+石材	shi cai	1
+天理教	tian li jiao	5
+通关文书	tong guan wen shu	2
+仙魔世界	xian mo shi jie	9
+蝎石村	xie shi cun	8
+兴奋药剂	xing fen yao ji	11
+修道成仙	xiu dao cheng xian	12
+中州	zhong zhou	7
+专属宝石	zhuan shu bao shi	10

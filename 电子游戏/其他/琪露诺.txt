@@ -1,0 +1,12 @@
+# 词库名称: 琪露诺
+# 词库分类: 其它
+# 词库描述: 琪露诺
+# 词条样例: 东方红魔乡、笨蛋、湖上的冰精、琪露诺、东方project
+# 解析词数: 5
+# 解析异常: 0
+
+笨蛋	ben dan	1
+东方红魔乡	dong fang hong mo xiang	3
+湖上的冰精	hu shang de bing jing	4
+空战姬	kong zhan ji	2
+琪露诺	qi lu nuo	5

@@ -1,0 +1,89 @@
+# 词库名称: 弹弹堂游戏常用词
+# 词库分类: 其它
+# 词库描述: 游戏常用词
+# 词条样例: 高抛、精准之神、重击达人、飞刀传人、级畅通利器、级牛顿水果篮
+# 解析词数: 82
+# 解析异常: 0
+
+暗夜伯爵	an ye bo jue	48
+巴罗夫的盾牌	ba luo fu de dun pai	39
+变角	bian jiao	70
+啵咕大副	bo gu da fu	31
+啵咕队长	bo gu dui zhang	40
+啵咕水手	bo gu shui shou	32
+啵咕王城	bo gu wang cheng	41
+啵咕运动会	bo gu yun dong hui	43
+残暴夫妻	can bao fu qi	25
+藏宝农场	cang bao nong chang	64
+大炮埋人	da pao mai ren	8
+蛋壳小鸡	dan ke xiao ji	36
+单人邂逅	dan ren xie hou	63
+弹王大赛	dan wang da sai	53
+定角	ding jiao	80
+度埋人	du mai ren	79
+反抛	fan pao	81
+反抛帝	fan pao di	78
+飞刀传人	fei dao chuan ren	72
+飞机隐身	fei ji yin shen	60
+高抛	gao pao	82
+高抛公式	gao pao gong shi	58
+更新	geng xin	12
+海底世界	hai di shi jie	4
+核爆超人	he bao chao ren	77
+黑暗堡垒	hei an bao lei	47
+黑哨裁判	hei shao cai pan	42
+黄灯笼	huang deng long	1
+活力值	huo li zhi	13
+级爱心便当	ji ai xin bian dang	68
+级畅通利器	ji chang tong li qi	69
+级海王叉	ji hai wang cha	56
+级雷霆	ji lei ting	18
+级牛顿水果篮	ji niu dun shui guo lan	67
+激情世界杯	ji qing shi jie bei	5
+级神风	ji shen feng	19
+级神器	ji shen qi	66
+级手术刀	ji shou shu dao	17
+级司马砸缸	ji si ma za gang	54
+街头之战	jie tou zhi zhan	6
+近身埋人	jin shen mai ren	59
+精准之神	jing zhun zhi shen	76
+龙巢之战	long chao zhi zhan	28
+绿芽	lv ya	35
+萌小喵	meng xiao miao	30
+秘境	mi jing	23
+魔法教室	mo fa jiao shi	2
+摩天轮	mo tian lun	3
+魔蚁之巢	mo yi zhi chao	44
+拍卖场	pai mai chang	21
+平抛	ping pao	71
+闪耀绿芽	shan yao lv ya	34
+上古魔蛇	shang gu mo she	29
+神鬼奇航	shen gui qi hang	7
+时空漩涡	shi kong xuan wo	45
+师徒试炼	shi tu shi lian	27
+司马砸缸	si ma za gang	61
+司马转世	si ma zhuan shi	74
+孙悟空	sun wu kong	73
+团灭	tuan mie	57
+微博礼包	wei bo li bao	52
+小啵咕	xiao bo gu	33
+小毒鸡	xiao du ji	37
+小鸡	xiao ji	38
+小鸡快跑	xiao ji kuai pao	46
+邂逅战	xie hou zhan	15
+新手武器	xin shou wu qi	10
+新手引导	xin shou yin dao	11
+幸运神	xing yun shen	55
+隐身飞机	yin shen fei ji	9
+勇士竞技场	yong shi jing ji chang	26
+游戏大厅	you xi da ting	51
+游戏风云	you xi feng yun	50
+远古巨龙	yuan gu ju long	49
+战斗力	zhan dou li	14
+真牛头怪	zhen niu tou guai	22
+真神风	zhen shen feng	20
+真神器	zhen shen qi	65
+真手术刀	zhen shou shu dao	16
+重击达人	zhong ji da ren	75
+足球队长	zu qiu dui chang	62
+最佳搭档	zui jia da dang	24

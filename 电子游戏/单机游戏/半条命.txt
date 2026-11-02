@@ -1,0 +1,32 @@
+# 词库名称: 半条命
+# 词库分类: 经济管理
+# 词库描述: 经典的半条命
+# 词条样例: 戈登弗里曼、联合军国民护卫队、巴尼、管道钳、高斯枪、反质谱仪
+# 解析词数: 25
+# 解析异常: 0
+
+巴尼	ba ni	21
+白森林	bai sen lin	16
+半条命	ban tiao ming	5
+第一人称射击游戏	di yi ren cheng she ji you xi	6
+反质谱仪	fan zhi pu yi	10
+防护服	fang hu fu	8
+高斯枪	gao si qiang	13
+戈登	ge deng	25
+戈登弗里曼	ge deng fu li man	24
+管道钳	guan dao qian	14
+国民护卫队	guo min hu wei dui	7
+号城市	hao cheng shi	19
+号公路	hao gong lu	15
+黑山	hei shan	17
+黄蜂枪	huang feng qiang	12
+胶子枪	jiao zi qiang	11
+举起撬棍	ju qi qiao gun	0
+军团要塞	jun tuan yao sai	3
+莱温霍姆	lai wen huo mu	18
+联合军国民护卫队	lian he jun guo min hu wei dui	22
+七小时战争	qi xiao shi zhan zheng	20
+撬棍	qiao gun	1
+失落的海岸线	shi luo de hai an xian	4
+针锋相对	zhen feng xiang dui	2
+重力枪	zhong li qiang	9

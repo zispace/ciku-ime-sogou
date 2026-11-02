@@ -1,0 +1,82 @@
+# 词库名称: 《开心西游》怪物
+# 词库分类: 其它
+# 词库描述: 开心西游，一款最新开发的网络游戏。
+# 词条样例: 副尉、牛精、马面、海盗、鬼卒
+# 解析词数: 75
+# 解析异常: 0
+
+白狐仙	bai hu xian	49
+白秃鹫	bai tu jiu	48
+刺客	ci ke	75
+大黑熊	da hei xiong	47
+大头怪	da tou guai	46
+独角怪	du jiao guai	45
+副尉	fu wei	74
+鬼魅	gui mei	73
+鬼卒	gui zu	72
+海盗	hai dao	71
+海贼	hai zei	70
+海贼船长	hai zei chuan zhang	6
+海贼队长	hai zei dui zhang	5
+黑寡妇	hei gua fu	44
+黑乌鸦	hei wu ya	43
+红蜘蛛	hong zhi zhu	42
+虎精	hu jing	68
+护卫	hu wei	67
+狐仙	hu xian	69
+花虎精	hua hu jing	41
+槐树仙	huai shu xian	40
+黄狮怪	huang shi guai	39
+灰熊精	hui xiong jing	38
+金毛狮	jin mao shi	37
+金鱼精	jin yu jing	36
+精英天将	jing ying tian jiang	4
+九尾狐	jiu wei hu	35
+巨蟹精	ju xie jing	34
+巨熊怪	ju xiong guai	33
+巨鹰	ju ying	66
+瞌睡鬼	ke shui gui	32
+老鹰怪	lao ying guai	31
+鲤大王	li da wang	30
+鲤鱼精	li yu jing	29
+伶俐鬼	ling li gui	28
+流氓	liu mang	65
+六尾狐	liu wei hu	27
+龙虾怪	long xia guai	26
+马面	ma mian	64
+蛮牛精	man niu jing	25
+牛精	niu jing	63
+牛头	niu tou	62
+牛头怪	niu tou guai	24
+牛头卫士	niu tou wei shi	3
+判官	pan guan	61
+螃蟹精	pang xie jing	23
+骑尉	qi wei	60
+强盗	qiang dao	59
+青狮精	qing shi jing	22
+如意大仙	ru yi da xian	2
+鳝鱼怪	shan yu guai	21
+鳝鱼精	shan yu jing	20
+神天兵	shen tian bing	19
+树仙子	shu xian zi	17
+树长老	shu zhang lao	18
+水手	shui shou	58
+桃树仙	tao shu xian	16
+天兵	tian bing	57
+天将	tian jiang	56
+土匪	tu fei	55
+土匪首领	tu fei shou ling	1
+无常	wu chang	54
+蜈蚣精	wu gong jing	14
+乌鸦精	wu ya jing	15
+虾兵	xia bing	53
+校尉	xiao wei	52
+蝎子精	xie zi jing	13
+蟹总兵	xie zong bing	12
+杏树仙	xing shu xian	11
+熊精	xiong jing	51
+熊行者	xiong xing zhe	10
+野牛精	ye niu jing	9
+执戟长	zhi ji chang	7
+蜘蛛精	zhi zhu jing	8
+中候	zhong hou	50

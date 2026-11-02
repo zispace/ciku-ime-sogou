@@ -1,0 +1,70 @@
+# 词库名称: 网游-大话战国归来
+# 词库分类: 其它
+# 词库描述: 2D/角色扮演/Q版卡通
+# 词条样例: 兵蚁、楚国精兵、稻田守卫、毒蜘蛛、恶少、骸灵
+# 解析词数: 63
+# 解析异常: 0
+
+病魔	bing mo	62
+兵蚁	bing yi	63
+豺狗武者	chai gou wu zhe	61
+楚国精兵	chu guo jing bing	60
+刺客头目	ci ke tou mu	59
+大灰熊	da hui xiong	58
+刀鬼	dao gui	57
+稻田守卫	dao tian shou wei	56
+灯魂	deng hun	55
+豆将军	dou jiang jun	54
+毒蝎子	du xie zi	53
+毒蜘蛛	du zhi zhu	52
+恶霸	e ba	51
+恶少	e shao	50
+罐中魔	guan zhong mo	49
+龟丞相	gui cheng xiang	47
+龟太辅	gui tai fu	48
+骸灵	hai ling	46
+黑熊	hei xiong	45
+甲虫大将军	jia chong da jiang jun	44
+剑鬼	jian gui	43
+僵尸王	jiang shi wang	42
+江洋大盗	jiang yang da dao	41
+禁卫军	jin wei jun	40
+精兵冤灵	jing bing yuan ling	39
+精锐石俑	jing rui shi yong	38
+骷髅侍卫	ku lou shi wei	3
+骷髅统领	ku lou tong ling	2
+昆仑	kun lun	37
+狼妖头目	lang yao tou mu	36
+马贼首领	ma zei shou ling	35
+茅山	mao shan	34
+强盗头目	qiang dao tou mu	32
+枪鬼	qiang gui	33
+秦国精卫	qin guo jing wei	31
+秦先锋步兵	qin xian feng bu bing	30
+山鸡王	shan ji wang	29
+神兵	shen bing	28
+蚀魔	shi mo	27
+守墓石虎	shou mu shi hu	26
+守墓石狮	shou mu shi shi	25
+蜀山	shu shan	24
+水贼头目	shui zei tou mu	23
+唐门	tang men	22
+桃花源	tao hua yuan	21
+天将	tian jiang	20
+土匪头目	tu fei tou mu	19
+兔子王	tu zi wang	18
+蛙妖	wa yao	17
+魍魉鬼	wang liang gui	1
+小队长	xiao dui zhang	16
+猩猩王	xing xing wang	15
+虚陵道人	xu ling dao ren	14
+玄真道人	xuan zhen dao ren	13
+燕国精卫	yan guo jing wei	12
+燕先锋步兵	yan xian feng bu bing	11
+冤鬼	yuan gui	10
+怨魂精灵	yuan hun jing ling	9
+云梦泽	yun meng ze	8
+赵国精卫	zhao guo jing wei	7
+赵先锋弓兵	zhao xian feng gong bing	6
+郑国渠监工	zheng guo qu jian gong	5
+紫云道人	zi yun dao ren	4

@@ -1,0 +1,94 @@
+# 词库名称: 网游-圣龙Q传
+# 词库分类: 其它
+# 词库描述: 亚斯兰大陆建立之初，原本一片混沌。早在这片混沌之外的AT星球，却隐秘着一群拥有至高魔法技能的高等魔法师，那些拥有高级魔法技能和至尊身份的法师们厌倦了他们生存的古老星球，厌倦了那日复一日、无尽漫长的魔法修习，乏味和孤寂让他们产生了一个奇妙的构思：重新建立一个微缩世界，由AT星的七大古老法师共同管理和维护。
+# 词条样例: 雷影残空剑、震空雪龙击、战争怒嚎、灼焰流荧斩、血龙斩
+# 解析词数: 87
+# 解析异常: 0
+
+安眠低语	an mian di yu	57
+暗影轮回	an ying lun hui	24
+暗影刃空斩	an ying ren kong zhan	39
+奥术飞弹	ao shu fei dan	63
+暴怒之魂	bao nu zhi hun	25
+藏匿	cang ni	27
+初级诅咒秘要	chu ji zu zhou mi yao	51
+地火崩岩破	di huo beng yan po	66
+地狱血焰	di yu xue yan	20
+断龙破	duan long po	87
+法力潮汐	fa li chao xi	59
+风狼葬天击	feng lang zang tian ji	37
+风灵守护	feng ling shou hu	31
+封魔灭杀破	feng mo mie sha po	32
+风牙天舞	feng ya tian wu	64
+复仇怒火	fu chou nu huo	67
+复苏之光	fu su zhi guang	21
+高级诅咒秘要	gao ji zu zhou mi yao	49
+寒冰护盾	han bing hu dun	54
+极寒零冰破	ji han ling bing po	52
+激活	ji huo	80
+技能名称	ji neng ming cheng	73
+激怒	ji nu	11
+剑刃反冲	jian ren fan chong	76
+僵毒流光箭	jiang du liu guang jian	35
+解剖	jie pou	41
+净化	jing hua	8
+精神冲击	jing shen chong ji	55
+巨盾防御	ju dun fang yu	79
+刻魔连击	ke mo lian ji	53
+狂野怒吼	kuang ye nu hou	69
+雷影残空剑	lei ying can kong jian	71
+灵魂安抚	ling hun an fu	19
+灵魂剥离	ling hun bo li	47
+灵魂缠绕	ling hun chan rao	46
+灵魂震摄	ling hun zhen she	48
+落天狂雷闪	luo tian kuang lei shan	56
+冥杀	ming sha	30
+冥想	ming xiang	60
+魔爆术	mo bao shu	61
+魔法驱散	mo fa qu san	3
+逆星碎骨击	ni xing sui gu ji	65
+破甲	po jia	86
+潜能激发	qian neng ji fa	5
+千羽风灵破	qian yu feng ling po	58
+痊愈颂歌	quan yu song ge	17
+杀戮盛宴	sha lu sheng yan	40
+杀气转换	sha qi zhuan huan	29
+神使	shen shi	6
+神裔之眼	shen yi zhi yan	34
+深渊灵舞阵	shen yuan ling wu zhen	15
+圣光庇护	sheng guang bi hu	18
+圣光箭	sheng guang jian	23
+圣光屏障	sheng guang ping zhang	10
+圣灵灌注	sheng ling guan zhu	13
+圣灵印记	sheng ling yin ji	7
+生命之护	sheng ming zhi hu	78
+生命之祈	sheng ming zhi qi	22
+噬魂逆斩	shi hun ni zhan	42
+弑神夜魔斩	shi shen ye mo zhan	28
+嗜血	shi xue	68
+思维加速	si wei jia su	45
+苏生之羽	su sheng zhi yu	16
+碎地凶斩	sui di xiong zhan	43
+碎龙连斩	sui long lian zhan	85
+天使之泪	tian shi zhi lei	9
+挑衅	tiao xin	83
+铁壁防御	tie bi fang yu	82
+邪灵冲击	xie ling chong ji	44
+邪灵盾	xie ling dun	4
+心神凝聚	xin shen ning ju	1
+星辰落牙破	xing chen luo ya po	33
+血龙斩	xue long zhan	74
+血影狙杀箭	xue ying ju sha jian	38
+妖灵附生	yao ling fu sheng	12
+幽灵步	you ling bu	26
+怨灵缠身	yuan ling chan shen	2
+陨星连舞箭	yun xing lian wu jian	36
+灾变之炎	zai bian zhi yan	62
+战意咆哮	zhan yi pao xiao	75
+战争怒嚎	zhan zheng nu hao	84
+震空血龙击	zhen kong xue long ji	72
+震空雪龙击	zhen kong xue long ji	81
+震慑咆哮	zhen she pao xiao	77
+中级诅咒秘要	zhong ji zu zhou mi yao	50
+咒灵缚	zhou ling fu	14
+灼焰流荧斩	zhuo yan liu ying zhan	70

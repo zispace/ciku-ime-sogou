@@ -1,0 +1,40 @@
+# 词库名称: 网游-VS三国
+# 词库分类: 其它
+# 词库描述: 《VS三国》由国内第一竞技游戏平台——VS竞技游戏平台自主研发
+# 词条样例: 神器掌管者、制作台、饰品商人、服装商人、掉落金钱
+# 解析词数: 33
+# 解析异常: 0
+
+宝物箱	bao wu xiang	22
+初始攻击力	chu shi gong ji li	16
+道具商人	dao ju shang ren	29
+掉落金钱	diao luo jin qian	15
+锻造师	duan zao shi	23
+服装商人	fu zhuang shang ren	24
+虎王	hu wang	14
+黄巾贼	huang jin zei	13
+黄巾贼头目	huang jin zei tou mu	12
+技能	ji neng	11
+坚韧光环	jian ren guang huan	10
+狼王	lang wang	9
+老虎	lao hu	8
+雷霆一击	lei ting yi ji	33
+命令光环	ming ling guang huan	7
+难度	nan du	6
+咆哮	pao xiao	32
+神秘商店	shen mi shang dian	26
+神器掌管者	shen qi zhang guan zhe	17
+饰品商人	shi pin shang ren	28
+土匪	tu fei	5
+土匪头领	tu fei tou ling	4
+武器架	wu qi jia	21
+武器商人	wu qi shang ren	27
+邪恶光环	xie e guang huan	31
+药品商人	yao pin shang ren	30
+野外商人	ye wai shang ren	20
+野猪	ye zhu	3
+野猪王	ye zhu wang	2
+帐篷	zhang peng	19
+致命一击	zhi ming yi ji	1
+制作台	zhi zuo tai	25
+专属商店	zhuan shu shang dian	18

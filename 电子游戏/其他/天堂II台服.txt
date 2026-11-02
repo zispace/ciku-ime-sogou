@@ -1,0 +1,14 @@
+# 词库名称: 天堂II台服
+# 词库分类: 其它
+# 词库描述: 根据天堂II台服的游戏术语编辑。
+# 词条样例: 唯因召唤士、菲欧巫师、尤尔弓手、欧瑟游侠、艾罗牧师
+# 解析词数: 7
+# 解析异常: 0
+
+艾罗牧师	ai luo mu shi	2
+菲欧巫师	fei ou wu shi	6
+欧瑟游侠	ou se you xia	3
+提尔斗士	ti er dou shi	7
+唯因召唤士	wei yin zhao huan shi	4
+伊斯法师	yi si fa shi	5
+尤尔弓手	you er gong shou	1

@@ -1,0 +1,12 @@
+# 词库名称: 手机网游
+# 词库分类: 其它
+# 词库描述: 手机网游名词
+# 词条样例: 宠物城堡、胡莱三国、二战风云、三国演义、三国来了
+# 解析词数: 5
+# 解析异常: 0
+
+宠物城堡	chong wu cheng bao	5
+二战风云	er zhan feng yun	3
+胡莱三国	hu lai san guo	4
+三国来了	san guo lai le	1
+三国演义	san guo yan yi	2

@@ -1,0 +1,232 @@
+# 词库名称: 网游-剑侠情缘3
+# 词库分类: 其它
+# 词库描述: 《剑侠情缘网络版3》是由金山开发运营的3D武侠角色扮演网游。
+# 词条样例: 暗器制作术、霸王疾风箭、霸王拳、不动明王咒、缠梦剑意、穿心刺
+# 解析词数: 225
+# 解析异常: 0
+
+暗器制作术	an qi zhi zuo shu	225
+八卦剑气	ba gua jian qi	224
+霸王疾风箭	ba wang ji feng jian	223
+霸王拳	ba wang quan	222
+霸王卸甲	ba wang xie jia	221
+百蛊心经	bai gu xin jing	220
+爆尸大法	bao shi da fa	218
+暴雨梨花针	bao yu li hua zhen	219
+北斗七星阵	bei dou qi xing zhen	217
+奔雷剑法	ben lei jian fa	216
+碧月飞星枪	bi yue fei xing qiang	215
+不动明王咒	bu dong ming wang zhou	214
+不灭心法	bu mie xin fa	213
+蠶蛊	can gu	63
+残影诀	can ying jue	212
+操尸术	cao shi shu	211
+层次	ceng ci	210
+缠梦剑意	chan meng jian yi	209
+初级技能	chu ji ji neng	208
+穿心刺	chuan xin ci	207
+淬毒秘术	cui du mi shu	205
+催尸邪气	cui shi xie qi	206
+大乘如来心法	da cheng ru lai xin fa	201
+大慈大悲咒	da ci da bei zhou	200
+打狗棍法	da gou gun fa	203
+打狗棍阵	da gou gun zhen	202
+大力金刚指	da li jin gang zhi	199
+达摩武经	da mo wu jing	204
+大须弥掌	da xu mi zhang	198
+地宁玄阴剑	di ning xuan yin jian	197
+毒刺骨	du ci gu	196
+毒蛊	du gu	195
+渡元诀	du yuan jue	194
+断水心法	duan shui xin fa	193
+夺魄幡	duo po fan	192
+峨嵋	e mei	191
+峨嵋佛家	e mei fo jia	190
+峨嵋佛意	e mei fo yi	189
+峨嵋俗家	e mei su jia	188
+焚琴煮鹤诀	fen qin zhu he jue	187
+疯蛊	feng gu	185
+封魔棍法	feng mo gun fa	186
+佛光普照	fo guang pu zhao	184
+佛光战气	fo guang zhan qi	183
+佛音战意	fo yin zhan yi	182
+伏虎气功	fu hu qi gong	181
+覆水心法	fu shui xin fa	180
+丐帮	gai bang	8
+丐帮棍法	gai bang gun fa	7
+丐帮净衣	gai bang jing yi	6
+丐帮污衣	gai bang wu yi	5
+丐帮掌法	gai bang zhang fa	4
+高级技能	gao ji ji neng	179
+勾魂阱	gou hun jing	178
+观音诀	guan yin jue	177
+含沙射影	han sha she ying	176
+幻蛊	huan gu	175
+慧眼咒	hui yan zhou	174
+混天气功	hun tian qi gong	173
+混元一气功	hun yuan yi qi gong	172
+机关破解术	ji guan po jie shu	171
+集尸邪气	ji shi xie qi	170
+袈裟伏魔神通	jia sha fu mo shen tong	1
+迦叶腿	jia ye tui	3
+解毒秘术	jie du mi shu	168
+金刚不坏	jin gang bu huai	167
+金钟罩	jin zhong zhao	166
+静夜思	jing ye si	165
+狂风爪	kuang feng zhao	164
+莲华心经	lian hua xin jing	163
+连环钻龙枪	lian huan zuan long qiang	162
+烈焰剑法	lie yan jian fa	161
+流光剑法	liu guang jian fa	160
+流光绝影箭	liu guang jue ying jian	159
+六气化玉功	liu qi hua yu gong	156
+流水诀	liu shui jue	158
+六合拳法	lu he quan fa	157
+罗汉拳	luo han quan	155
+罗汉阵	luo han zhen	154
+落霜剑意	luo shuang jian yi	153
+满天花雨	man tian hua yu	152
+迷心飘香曲	mi xin piao xiang qu	151
+妙手诀	miao shou jue	150
+名称	ming cheng	149
+泥鳅功	ni qiu gong	148
+破魔咒	po mo zhou	147
+普济众生	pu ji zhong sheng	146
+七宝神照心法	qi bao shen zhao xin fa	145
+乞天讨地	qi tian tao di	143
+七星诀	qi xing jue	144
+千斤闸	qian jin zha	142
+乾坤诀	qian kun jue	141
+清音梵唱	qing yin fan chang	140
+秋毫明查	qiu hao ming cha	139
+驱蛇棍法	qu she gun fa	137
+曲艺精通	qu yi jing tong	138
+燃木刀法	ran mu dao fa	136
+柔云剑法	rou yun jian fa	135
+如来神掌	ru lai shen zhang	134
+入门技能	ru men ji neng	133
+上清无极功	shang qing wu ji gong	132
+少林	shao lin	131
+少林禅圆功	shao lin chan yuan gong	123
+少林禅宗	shao lin chan zong	122
+少林刀法	shao lin dao fa	130
+少林棍法	shao lin gun fa	129
+少林龙爪手	shao lin long zhua shou	128
+少林罗汉功	shao lin luo han gong	127
+少林俗家	shao lin su jia	126
+少林武宗	shao lin wu zong	125
+少林修心法	shao lin xiu xin fa	124
+少阳诀	shao yang jue	121
+少阴诀	shao yin jue	120
+舍身诀	she shen jue	119
+神门十三剑	shen men shi san jian	118
+尸毒术	shi du shu	116
+尸蛊	shi gu	115
+尸裂魔功	shi lie mo gong	114
+狮子吼	shi zi hou	117
+随意曲	sui yi qu	113
+锁喉擒拿手	suo hou qin na shou	112
+锁命针	suo ming zhen	111
+太极神功	tai ji shen gong	110
+太清剑气	tai qing jian qi	109
+太乙三清剑	tai yi san qing jian	108
+太乙逍遥功	tai yi xiao yao gong	107
+唐门	tang men	106
+唐门暗器	tang men an qi	105
+唐门侠客	tang men xia ke	104
+梯云纵	ti yun zong	103
+天清纯阳剑	tian qing chun yang jian	102
+天行气功	tian xing qi gong	101
+天音镇魂曲	tian yin zhen hun qu	100
+通臂拳	tong bi quan	99
+偷龙转凤	tou long zhuan feng	98
+偷天换日	tou tian huan ri	97
+图标	tu biao	96
+万毒夺命刀	wan du duo ming dao	95
+万毒心法	wan du xin fa	94
+万蛊蚀天	wan gu shi tian	93
+万相神功	wan xiang shen gong	92
+望月心法	wang yue xin fa	91
+韦陀拳	wei tuo quan	90
+未央剑法	wei yang jian fa	89
+文殊出云腿	wen shu chu yun tui	88
+无常棍法	wu chang gun fa	86
+武当	wu dang	79
+武当笔法	wu dang bi fa	78
+武当道家	wu dang dao jia	77
+武当剑法	wu dang jian fa	76
+武当剑经	wu dang jian jing	75
+武当奇经	wu dang qi jing	74
+武当俗家	wu dang su jia	73
+五毒	wu du	72
+五毒刀法	wu du dao fa	71
+五毒蛊师	wu du gu shi	70
+五毒邪侠	wu du xie xia	69
+无上太极剑	wu shang tai ji jian	85
+无天魔功	wu tian mo gong	84
+无我心法	wu wo xin fa	83
+无相神功	wu xiang shen gong	82
+乌夜啼	wu ye ti	87
+无影脚	wu ying jiao	81
+无影魔蛊	wu ying mo gu	80
+五转指	wu zhuan zhi	68
+洗髓经	xi sui jing	66
+吸星阵	xi xing zhen	67
+下蛊秘方	xia gu mi fang	65
+香蛊	xiang gu	64
+降龙十八掌	xiang long shi ba zhang	169
+逍遥游	xiao yao you	2
+邪毒心法	xie du xin fa	62
+邪灵大法	xie ling da fa	61
+心蛊	xin gu	60
+心眼	xin yan	59
+玄武剑阵	xuan wu jian zhen	58
+血鼎功	xue ding gong	57
+血蛊	xue gu	56
+养蛊秘术	yang gu mi shu	29
+阳关三叠	yang guan san die	30
+杨家奔狼枪	yang jia ben lang qiang	55
+杨家缠云箭	yang jia chan yun jian	54
+杨家倒海枪	yang jia dao hai qiang	53
+杨家弓法总决	yang jia gong fa zong jue	52
+杨家弓心法	yang jia gong xin fa	51
+杨家幻神诀	yang jia huan shen jue	50
+杨家回龙箭	yang jia hui long jian	49
+杨家连射术	yang jia lian she shu	48
+杨家破风枪	yang jia po feng qiang	47
+杨家奇门盾	yang jia qi men dun	46
+杨家枪法总决	yang jia qiang fa zong jue	45
+杨家枪心法	yang jia qiang xin fa	44
+杨家巧战诀	yang jia qiao zhan jue	43
+杨家碎金箭	yang jia sui jin jian	42
+杨家天衡枪	yang jia tian heng qiang	41
+杨家续命诀	yang jia xu ming jue	40
+杨家英雄气	yang jia ying xiong qi	39
+杨家御马术	yang jia yu ma shu	38
+杨家驭马术	yang jia yu ma shu	37
+杨家战定诀	yang jia zhan ding jue	36
+杨家阵疗术	yang jia zhen liao shu	35
+杨家正气箭	yang jia zheng qi jian	34
+杨门	yang men	33
+杨门弓骑	yang men gong qi	32
+杨门枪骑	yang men qiang qi	31
+妖蛊	yao gu	28
+易筋经	yi jin jing	27
+引魂灯	yin hun deng	24
+因陀罗雷印破	yin tuo luo lei yin po	26
+阴邪吸魂气	yin xie xi hun qi	25
+御剑诀	yu jian jue	20
+玉女剑法	yu nv jian fa	22
+玉女心经	yu nv xin jing	21
+驭尸术	yu shi shu	19
+余音绕梁功	yu yin rao liang gong	23
+月蚀曲	yue shi qu	18
+斩魔刀法	zhan mo dao fa	17
+镇派技能	zhen pai ji neng	15
+真武七截剑	zhen wu qi jie jian	16
+正两仪剑法	zheng liang yi jian fa	14
+炙阳剑气	zhi yang jian qi	13
+中级技能	zhong ji ji neng	12
+追心箭	zhui xin jian	11
+醉蝶	zui die	10
+醉拳	zui quan	9

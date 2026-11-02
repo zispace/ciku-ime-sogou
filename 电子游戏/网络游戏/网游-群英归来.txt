@@ -1,0 +1,79 @@
+# 词库名称: 网游-群英归来
+# 词库分类: 其它
+# 词库描述: 《群英归来》是由盛大最顶尖团队传奇世界工作室打造的经典群战网游传世群英传的升级版
+# 词条样例: 半月弯刀、抱月刀、初级剑法、刺杀剑术、道心清明、斗转星移
+# 解析词数: 72
+# 解析异常: 0
+
+半月弯刀	ban yue wan dao	72
+爆裂火焰	bao lie huo yan	70
+抱月刀	bao yue dao	71
+冰箭术	bing jian shu	69
+冰龙破	bing long po	68
+冰咆哮	bing pao xiao	67
+冰旋风	bing xuan feng	66
+初级剑法	chu ji jian fa	65
+刺杀剑术	ci sha jian shu	64
+道士	dao shi	63
+道心清明	dao xin qing ming	62
+地狱火焰	di yu huo yan	61
+地狱雷光	di yu lei guang	60
+斗转星移	dou zhuan xing yi	59
+遁地	dun di	58
+法师	fa shi	57
+法之魄	fa zhi po	56
+风火轮	feng huo lun	55
+风影盾	feng ying dun	54
+赶尸术	gan shi shu	53
+护身真气	hu shen zhen qi	52
+化身蝙蝠	hua shen bian fu	51
+火墙	huo qiang	50
+火炎刀	huo yan dao	49
+疾光电影	ji guang dian ying	47
+集体隐身术	ji ti yin shen shu	48
+解毒术	jie du shu	46
+金刚护体	jin gang hu ti	45
+精神战法	jing shen zhan fa	44
+抗拒火环	kang ju huo huan	43
+骷髅召唤术	ku lou zhao huan shu	1
+狂龙紫电	kuang long zi dian	42
+困魔咒	kun mo zhou	41
+雷电术	lei dian shu	40
+雷霆剑	lei ting jian	39
+烈火剑法	lie huo jian fa	38
+灵魂道符	ling hun dao fu	37
+灵魂墙	ling hun qiang	36
+流星火雨	liu xing huo yu	35
+魔法盾	mo fa dun	34
+魔魂术	mo hun shu	33
+破盾斩	po dun zhan	32
+破击剑法	po ji jian fa	31
+强化召唤骷髅	qiang hua zhao huan ku lou	30
+擒龙手	qin long shou	29
+群体治愈术	qun ti zhi yu shu	28
+神光术	shen guang shu	27
+神圣战甲术	shen sheng zhan jia shu	26
+圣言术	sheng yan shu	25
+施毒术	shi du shu	23
+狮子吼	shi zi hou	24
+兽灵术	shou ling shu	22
+瞬间移动	shun jian yi dong	21
+替身法符	ti shen fa fu	20
+突斩	tu zhan	19
+五雷轰	wu lei hong	18
+五雷轰顶	wu lei hong ding	17
+小火球	xiao huo qiu	16
+心灵召唤	xin ling zhao huan	15
+玄冰刃	xuan bing ren	14
+野蛮冲撞	ye man chong zhuang	13
+移形换影	yi xing huan ying	12
+隐身术	yin shen shu	11
+诱惑之光	you huo zhi guang	8
+幽灵盾	you ling dun	10
+幽冥火咒	you ming huo zhou	9
+战魂真悟	zhan hun zhen wu	7
+战士	zhan shi	6
+召唤骷髅	zhao huan ku lou	4
+召唤神兽	zhao huan shen shou	5
+治疗术	zhi liao shu	3
+诅咒术	zu zhou shu	2

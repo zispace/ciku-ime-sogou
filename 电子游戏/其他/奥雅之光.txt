@@ -1,0 +1,48 @@
+# 词库名称: 奥雅之光
+# 词库分类: 其它
+# 词库描述: 无
+# 词条样例: 会长、神羽骑士、卡牌、英雄神殿、诺亚
+# 解析词数: 41
+# 解析异常: 0
+
+艾米女神	ai mi nv shen	41
+安琪拉学院	an qi la xue yuan	15
+奥雅之都	ao ya zhi du	16
+奥雅之树	ao ya zhi shu	22
+导师	dao shi	30
+帝兰	di lan	37
+朵朵西	duo duo xi	3
+朵儿	duo er	2
+光之源泉	guang zhi yuan quan	19
+会长	hui zhang	29
+卡牌	ka pai	27
+卡片作坊	ka pian zuo fang	31
+课程学习	ke cheng xue xi	17
+拉尔	la er	13
+蕾妮	lei ni	5
+烈焰	lie yan	6
+琳娜	lin na	34
+凌风	ling feng	35
+洛奇儿	luo qi er	21
+诺亚	nuo ya	28
+萨罗斯	sa luo si	10
+萨守	sa shou	9
+神殿大厅	shen dian da ting	32
+神官	shen guan	20
+神羽骑士	shen yu qi shi	26
+守护者	shou hu zhe	11
+斯塔那	si ta na	24
+苏菲亚	su fei ya	14
+图书馆	tu shu guan	4
+团长	tuan zhang	25
+威恩	wei en	38
+威兰	wei lan	36
+小哈	xiao ha	1
+血刃	xue ren	7
+雪樱	xue ying	8
+夜赫	ye he	40
+夜修罗	ye xiu luo	39
+伊修	yi xiu	23
+衣阳	yi yang	12
+英雄神殿	ying xiong shen dian	33
+职业转职	zhi ye zhuan zhi	18

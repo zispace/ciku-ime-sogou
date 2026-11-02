@@ -1,0 +1,25 @@
+# 词库名称: 梦幻西游手游1
+# 词库分类: 角色扮演
+# 词库描述: 梦幻西游手游专用词库，包涵门派经脉、器灵、坐骑、内丹及常用交易物品。
+# 词条样例: 吉里吉里、业焰焚心、彩筏鹤、风车狸、咕噜咕噜
+# 解析词数: 18
+# 解析异常: 0
+
+避锋藏锐	bi feng cang rui	11
+彩筏鹤	cai fa he	7
+苍雷幻昼	cang lei huan zhou	12
+赤翎雏	chi ling chu	5
+催心浪	cui xin lang	4
+蝶语莺	die yu ying	6
+风车狸	feng che li	10
+咕噜咕噜	gu lu gu lu	1
+光风霁月	guang feng ji yue	16
+吉里吉里	ji li ji li	2
+雷浪穿云	lei lang chuan yun	15
+厉电狰	li dian zheng	8
+敛月清辉	lian yue qing hui	14
+五雷天惩	wu lei tian cheng	13
+炎融牛	yan rong niu	9
+业焰焚心	ye yan fen xin	18
+意冲九霄	yi chong jiu xiao	17
+御初尘	yu chu chen	3

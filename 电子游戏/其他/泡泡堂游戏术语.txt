@@ -1,0 +1,45 @@
+# 词库名称: 泡泡堂游戏术语
+# 词库分类: 其它
+# 词库描述: 泡泡堂游戏常用术语
+# 词条样例: 卡屏、卡位、拉封、布局、左穿P
+# 解析词数: 38
+# 解析异常: 0
+
+半身	ban shen	20
+比赛号	bi sai hao	3
+比赛模式	bi sai mo shi	17
+布局	bu ju	24
+打电话暂停	da dian hua zan ting	13
+单挑	dan tiao	12
+点射	dian she	28
+段位	duan wei	30
+顿卡	dun ka	27
+封杀	feng sha	31
+挂房	gua fang	9
+挂尸	gua shi	10
+混模式	hun mo shi	16
+经验号	jing yan hao	5
+卡屏	ka ping	26
+卡位	ka wei	35
+喇叭	la ba	36
+喇叭号	la ba hao	4
+拉封	la feng	25
+连泡	lian pao	22
+慢显	man xian	34
+秒杀	miao sha	29
+漂移	piao yi	32
+刷分	shua fen	8
+刷经验	shua jing yan	7
+刷喇叭	shua la ba	37
+刷钱	shua qian	6
+外挂	wai gua	2
+无敌状态	wu di zhuang tai	1
+小喇叭	xiao la ba	11
+延时	yan shi	33
+意识	yi shi	38
+引泡	yin pao	23
+右半身	you ban shen	18
+站位	zhan wei	21
+撞墙	zhuang qiang	15
+撞柱子	zhuang zhu zi	14
+左半身	zuo ban shen	19

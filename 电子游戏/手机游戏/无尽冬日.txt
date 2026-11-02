@@ -1,0 +1,122 @@
+# 词库名称: 无尽冬日
+# 词库分类: 策略经营
+# 词库描述: 经典策略游戏
+# 词条样例: 火晶、无尽冬日、燃霜、打熊、熊坑
+# 解析词数: 115
+# 解析异常: 0
+
+阿隆索	a long suo	19
+艾迪斯	ai di si	27
+巴希提	ba xi ti	32
+爆兵	bao bing	15
+堡垒	bao lei	110
+兵工厂	bing gong chang	104
+兵器联赛	bing qi lian sai	96
+补兵	bu bing	74
+布拉德利	bu la de li	105
+车身	che shen	45
+车头	che tou	46
+橙色碎片	cheng se sui pian	63
+橙碎	cheng sui	62
+橙装	cheng zhuang	34
+出征	chu zheng	79
+打熊	da xiong	112
+大药	da yao	65
+单洗	dan xi	70
+单撞	dan zhuang	52
+点加速	dian jia su	73
+兑换码	dui huan ma	49
+盾穿	dun chuan	106
+盾弓	dun gong	108
+盾生	dun sheng	107
+阿赫摩斯	e he mo si	29
+副队	fu dui	37
+弗林特	fu lin te	20
+高迁	gao qian	56
+哥顿	ge dun	41
+格温	ge wen	21
+工程站	gong cheng zhan	102
+寒冬之星	han dong zhi xing	92
+亨德里克	heng de li ke	31
+红装	hong zhuang	36
+火晶	huo jing	115
+火男	huo nan	94
+火球	huo qiu	42
+集结	ji jie	72
+杰塞尔	jie sai er	9
+杰西	jie xi	84
+竞技场	jing ji chang	67
+精氪	jing ke	47
+捐箭头	juan jian tou	11
+开背包	kai bei bao	68
+开宠物	kai chong wu	5
+开罩子	kai zhao zi	98
+开自动	kai zi dong	1
+砍兵	kan bing	48
+氪佬	ke lao	4
+氪满药	ke man yao	66
+拉兵营	la bing ying	82
+拉炉子	la lu zi	81
+拉资源	la zi yuan	69
+练兵	lian bing	18
+琳恩	lin en	26
+领地迁	ling di qian	57
+零氪	ling ke	76
+玲奈	ling nai	28
+凌霜	ling shuang	16
+领主装备	ling zhu zhuang bei	99
+龙虾兵	long xia bing	86
+罗根	luo gen	22
+满编	man bian	39
+满氪	man ke	75
+矛穿	mao chuan	100
+矛生	mao sheng	101
+盟主迁	meng zhu qian	58
+秘宝钥石	mi bao yao shi	91
+米娅	mi ya	10
+募兵所	mu bing suo	88
+诺拉	nuo la	25
+帕特里克	pa te li ke	33
+铺旗子	pu qi zi	59
+乔伊	qiao yi	85
+情报	qing bao	97
+燃霜	ran shuang	113
+熔炉	rong lu	103
+芮妮	rui ni	23
+三集结	san ji jie	50
+上车	shang che	71
+书允	shu yun	83
+刷巨兽	shua ju shou	17
+双集结	shuang ji jie	51
+霜龙霸主	shuang long ba zhu	95
+水球	shui qiu	90
+水陨	shui yun	89
+随飞	sui fei	55
+太阳城	tai yang cheng	13
+掏炉子	tao lu zi	12
+统帅	tong shuai	93
+通用	tong yong	61
+挖矿兵	wa kuang bing	40
+王城	wang cheng	14
+韦恩	wei en	24
+微氪	wei ke	54
+无尽冬日	wu jin dong ri	114
+无名	wu ming	30
+峡谷	xia gu	7
+小盟	xiao meng	3
+小药	xiao yao	64
+行军	xing jun	80
+熊坑	xiong keng	111
+雪原商路	xue yuan shang lu	6
+要塞	yao sai	109
+移民券	yi min quan	87
+医生	yi sheng	44
+月卡	yue ka	77
+月亮盟	yue liang meng	2
+治疗	zhi liao	43
+周卡	zhou ka	78
+主队	zhu dui	38
+专属管家	zhuan shu guan jia	8
+撞矿	zhuang kuang	53
+紫装	zi zhuang	35
+最强王国	zui qiang wang guo	60

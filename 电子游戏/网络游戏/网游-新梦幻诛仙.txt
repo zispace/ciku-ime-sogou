@@ -1,0 +1,92 @@
+# 词库名称: 网游-新梦幻诛仙
+# 词库分类: 其它
+# 词库描述: 《新梦幻诛仙》是完美世界巨资打造的首款2D回合空战网游大作
+# 词条样例: 地皮、殿试、法宝属性、格局、管家、鬼王宗
+# 解析词数: 85
+# 解析异常: 0
+
+搬家	ban jia	85
+地板	di ban	84
+地皮	di pi	83
+殿试	dian shi	82
+钓鱼大赛	diao yu da sai	81
+法宝动态图	fa bao dong tai tu	80
+法宝功能	fa bao gong neng	79
+法宝属性	fa bao shu xing	78
+法宝系统	fa bao xi tong	77
+法善的诵经会	fa shan de song jing hui	76
+房屋	fang wu	75
+焚香谷	fen xiang gu	74
+符文之室	fu wen zhi shi	73
+高级赏金	gao ji shang jin	72
+高级镇妖	gao ji zhen yao	71
+格局	ge ju	70
+古树精魂	gu shu jing hun	69
+管家	guan jia	68
+鬼蛟密窟	gui jiao mi ku	66
+鬼王宗	gui wang zong	67
+合欢派	he huan pai	65
+河阳守卫战	he yang shou wei zhan	64
+黑龙劫	hei long jie	63
+黑龙逆袭	hei long ni xi	62
+黑龙执法	hei long zhi fa	61
+会试	hui shi	60
+混沌试练	hun dun shi lian	59
+家具	jia ju	58
+剿寇平乱	jiao kou ping luan	55
+郊区	jiao qu	56
+戒灵洞	jie ling dong	54
+戒指	jie zhi	53
+京城治安	jing cheng zhi an	52
+九洲拾遗	jiu zhou shi yi	51
+巨龙之穴	ju long zhi xue	50
+绝世天劫	jue shi tian jie	48
+决战九霄	jue zhan jiu xiao	49
+克敌制胜	ke di zhi sheng	47
+龙晶抽取	long jing chou qu	46
+龙晶合成	long jing he cheng	45
+龙晶镶嵌	long jing xiang qian	44
+龙坠谷	long zhui gu	43
+乱误春秋	luan wu chun qiu	42
+蛮人入侵	man ren ru qin	41
+门派挑战	men pai tiao zhan	40
+迷宫探险	mi gong tan xian	39
+魔镜重生	mo jing chong sheng	38
+农场	nong chang	37
+盘龙洞	pan long dong	36
+仆人	pu ren	35
+启灵必成符抽取	qi ling bi cheng fu chou qu	34
+青云门	qing yun men	33
+三清灭魔	san qing mie mo	32
+赏金猎人	shang jin lie ren	31
+圣巫教	sheng wu jiao	30
+探险猫	tan xian mao	29
+天界石	tian jie shi	28
+天下归心	tian xia gui xin	27
+天下会武	tian xia hui wu	26
+天音寺	tian yin si	25
+天音寺打工	tian yin si da gong	24
+天音治网瘾	tian yin zhi wang yin	23
+挑战巨龙	tiao zhan ju long	22
+途中遇仙	tu zhong yu xian	21
+武器	wu qi	20
+五岳镇魔	wu yue zhen mo	19
+项链	xiang lian	17
+降龙洞	xiang long dong	57
+乡试	xiang shi	18
+小区	xiao qu	16
+谐字成趣	xie zi cheng qu	15
+新家具	xin jia ju	14
+药品	yao pin	11
+妖兽突袭	yao shou tu xi	12
+腰坠	yao zhui	13
+御兽修元	yu shou xiu yuan	10
+斩妖除魔	zhan yao chu mo	9
+种植	zhong zhi	8
+抓捕飞贼	zhua bu fei zei	7
+装备	zhuang bei	6
+装备兑换	zhuang bei dui huan	5
+装备炼金	zhuang bei lian jin	4
+装备炼器	zhuang bei lian qi	3
+装备玩法	zhuang bei wan fa	2
+装备续魂	zhuang bei xu hun	1

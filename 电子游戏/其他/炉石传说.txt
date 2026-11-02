@@ -1,0 +1,49 @@
+# 词库名称: 炉石传说
+# 词库分类: 其它
+# 词库描述: 高富帅的游戏~。~
+# 词条样例: 鲁莽火箭兵、年轻的酒仙、巫医、岩浆暴怒者、工程师学徒
+# 解析词数: 42
+# 解析异常: 0
+
+阿曼尼狂战士	a man ni kuang zhan shi	6
+奥术傀儡	ao shu kui lei	4
+白银之手骑士	bai yin zhi shou qi shi	10
+暴风城骑士	bao feng cheng qi shi	18
+暴风城勇士	bao feng cheng yong shi	17
+暴怒的狼人	bao nu de lang ren	1
+持盾卫士	chi dun wei shi	9
+淡水鳄	dan shui e	38
+恶毒铁匠	e du tie jiang	15
+风怒鹰身人	feng nu ying shen ren	24
+风险投资公司雇佣兵	feng xian tou zi gong si gu yong bing	22
+工程师学徒	gong cheng shi xue tu	34
+荆棘谷猛虎	jing ji gu meng hu	19
+苦痛侍僧	ku tong shi seng	5
+狼骑兵	lang qi bing	42
+狼人渗透者	lang ren shen tou zhe	26
+雷矛特种兵	lei mao te zhong bing	16
+鲁莽火箭兵	lu mang huo jian bing	37
+绿洲钳嘴龟	lv zhou qian zui gui	35
+南海船工	nan hai chuan gong	13
+年迈的酒仙	nian mai de jiu xian	7
+年轻的酒仙	nian qing de jiu xian	28
+牛头人战士	niu tou ren zhan shi	20
+破法者	po fa zhe	14
+破碎残阳祭司	po sui can yang ji si	8
+萨尔玛先知	sa er ma xian zhi	21
+森金持盾卫士	sen jin chi dun wei shi	39
+石拳食人魔	shi quan shi ren mo	30
+石牙野猪	shi ya ye zhu	40
+剃刀猎手	ti dao lie shou	2
+团队领袖	tuan dui ling xiu	36
+巫医	wu yi	41
+小精灵	xiao jing ling	25
+血色十字军战士	xue se shi zi jun zhan shi	3
+血沼迅猛龙	xue zhao xun meng long	29
+岩浆暴怒者	yan jiang bao nu zhe	31
+夜刃刺客	ye ren ci ke	33
+银背雌猩猩	yin bei ci xing xing	11
+银月城卫兵	yin yue cheng wei bing	12
+幼龙鹰	you long ying	27
+鱼人袭击者	yu ren xi ji zhe	32
+作战傀儡	zuo zhan kui lei	23

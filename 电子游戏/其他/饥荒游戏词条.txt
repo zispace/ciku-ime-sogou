@@ -1,0 +1,300 @@
+# 词库名称: 饥荒游戏词条
+# 词库分类: 其它
+# 词库描述: 饥荒游戏词条
+# 词条样例: 蜜蜂、发条骑士、圆形影怪、巨鹿、食人草、青蛙
+# 解析词数: 293
+# 解析异常: 0
+
+阿比盖尔	a bi gai er	293
+百鸟之书	bai niao zhi shu	10
+半圆小酥饼	ban yuan xiao su bing	128
+爆米花	bao mi hua	126
+被锁的韦斯	bei suo de wei si	71
+避雷针	bi lei zhen	70
+蝙蝠	bian fu	291
+蝙蝠翅膀	bian fu chi bang	239
+蝙蝠粪便	bian fu fen bian	218
+冰魔杖	bing mo zhang	4
+捕鸟器	bu niao qi	94
+草墙	cao qiang	19
+长草丛	chang cao cong	224
+常青树树桩	chang qing shu shu zhuang	81
+超臭榴莲	chao chou liu lian	166
+沉睡的曼德拉草	chen shui de man de la cao	271
+橙宝石	cheng bao shi	7
+齿轮	chi lun	220
+齿状影怪	chi zhuang ying guai	259
+虫洞	chong dong	14
+触手怪	chu shou guai	248
+触手皮	chu shou pi	187
+触手前卫	chu shou qian wei	21
+触手之书	chu shou zhi shu	9
+传送零件底座	chuan song ling jian di zuo	27
+催眠之书	cui mian zhi shu	13
+大常青树	da chang qing shu	80
+大方尖碑	da fang jian bei	46
+打火机	da huo ji	212
+大理石	da li shi	208
+大理石树	da li shi shu	68
+大理石柱子	da li shi zhu zi	69
+大蘑菇树	da mo gu shu	52
+大强壮常青树	da qiang zhuang chang qing shu	72
+灯笼	deng long	214
+低石笋	di shi sun	30
+洞口	dong kou	88
+洞穴蜘蛛	dong xue zhi zhu	253
+噩梦燃料	e meng ran liao	206
+噩梦锁	e meng suo	130
+噩梦钥匙	e meng yao shi	115
+恶魔花	e mo hua	79
+恶魔花瓣	e mo hua ban	158
+二师兄	er shi xiong	263
+发条骑士	fa tiao qi shi	284
+发条主教	fa tiao zhu jiao	285
+粪便	fen bian	207
+蜂巢	feng chao	217
+蜂刺	feng ci	192
+蜂蜜	feng mi	143
+蜂窝	feng wo	97
+腐烂食物	fu lan shi wu	118
+刚毛	gang mao	238
+高脚鸟蛋	gao jiao niao dan	111
+高鸟	gao niao	250
+高鸟巢穴	gao niao chao xue	28
+高石笋	gao shi sun	29
+割下的芦苇	ge xia de lu wei	228
+割下了的草	ge xia le de cao	229
+狗牙陷阱	gou ya xian jing	20
+骨架	gu jia	32
+怪物千层饼	guai wu qian ceng bing	133
+怪物肉	guai wu rou	132
+光魔杖	guang mo zhang	1
+鬼魂	gui hun	277
+果酱	guo jiang	140
+海象	hai xiang	272
+海象帽	hai xiang mao	190
+海象牙齿	hai xiang ya chi	180
+海象营地	hai xiang ying di	16
+寒冬温度计	han dong wen du ji	15
+盒装传送机零件	he zhuang chuan song ji ling jian	25
+黑羽毛	hei yu mao	230
+红宝石	hong bao shi	202
+红菇头	hong gu tou	121
+红蘑菇	hong mo gu	47
+红色猎狗	hong se lie gou	279
+红色麻雀	hong se ma que	261
+红色象鼻	hong se xiang bi	191
+红色象鼻怪	hong se xiang bi guai	251
+红烧茄子	hong shao qie zi	172
+红羽毛	hong yu mao	201
+猴子	hou zi	269
+猴子和木桶	hou zi he mu tong	268
+蝴蝶	hu die	287
+蝴蝶翅膀	hu die chi bang	170
+蝴蝶黄油	hu die huang you	169
+花瓣	hua ban	129
+华夫饼	hua fu bing	108
+环状传送零件	huan zhuang chuan song ling jian	22
+黄宝石	huang bao shi	6
+灰烬	hui jin	240
+火鸡	huo ji	276
+火鸡大餐	huo ji da can	109
+火龙果	huo long guo	156
+火魔杖	huo mo zhang	3
+火药饼	huo yao bing	125
+鸡蛋火腿	ji dan huo tui	177
+鸡腿	ji tui	154
+尖嘴影怪	jian zui ying guai	247
+浆果	jiang guo	174
+浆果丛	jiang guo cong	95
+浆果灌木丛	jiang guo guan mu cong	225
+金块	jin kuai	219
+精致火龙果	jing zhi huo long guo	167
+巨鹿	ju lu	281
+蕨类植物	jue lei zhi wu	78
+坎普斯	kan pu si	273
+坎普斯背包	kan pu si bei bao	215
+烤糊的	kao hu de	107
+烤胡萝卜	kao hu luo bo	119
+烤熟象鼻	kao shu xiang bi	139
+烤种子	kao zhong zi	110
+矿石	kuang shi	91
+蓝宝石	lan bao shi	235
+蓝菇头	lan gu tou	173
+烂鸡蛋	lan ji dan	117
+蓝蘑菇	lan mo gu	49
+蓝色猎狗	lan se lie gou	288
+蓝色象鼻	lan se xiang bi	179
+蓝色象鼻怪	lan se xiang bi guai	242
+狼牙棒	lang ya bang	188
+猎狗巢	lie gou chao	75
+猎犬	lie quan	275
+猎犬尸骨	lie quan shi gu	93
+灵魂木	ling hun mu	211
+榴莲	liu lian	153
+榴莲种子	liu lian zhong zi	105
+龙馅饼	long xian bing	155
+鹿的眼球	lu de yan qiu	227
+芦苇	lu wei	36
+萝卜坑	luo bo keng	168
+萝卜种子	luo bo zhong zi	106
+绿宝石	lv bao shi	5
+绿菇头	lv gu tou	144
+绿蘑菇	lv mo gu	48
+麦克斯雕像	mai ke si diao xiang	56
+麦克斯韦宝座	mai ke si wei bao zuo	62
+麦克斯韦灯	mai ke si wei deng	58
+麦克斯韦雕像	mai ke si wei diao xiang	63
+麦克斯韦留声机	mai ke si wei liu sheng ji	57
+麦克斯韦头	mai ke si wei tou	59
+麦克斯韦牙齿陷阱	mai ke si wei ya chi xian jing	61
+麦克斯韦最后时刻	mai ke si wei zui hou shi ke	64
+曼德拉草	man de la cao	137
+曼德拉浓汤	man de la nong tang	136
+冒险模式入口	mao xian mo shi ru kou	60
+孟婆汤	meng po tang	157
+蜜蜂	mi feng	290
+蜜蜂地雷	mi feng di lei	96
+蜜汁火腿	mi zhi huo tui	142
+蜜汁金砖	mi zhi jin zhuan	141
+末日之书	mo ri zhi shu	11
+魔杖	mo zhang	226
+魔杖底座	mo zhang di zuo	86
+魔杖支架	mo zhang zhi jia	85
+木墙	mu qiang	17
+木炭	mu tan	233
+木头	mu tou	210
+奶油松饼	nai you song bing	171
+南瓜	nan gua	124
+南瓜饼	nan gua bing	123
+南瓜种子	nan gua zhong zi	102
+牛角	niu jiao	237
+牛毛	niu mao	236
+皮弗娄牛	pi fu lou niu	289
+企鹅	qi e	266
+气球	qi qiu	101
+切斯特	qie si te	286
+茄子	qie zi	152
+茄子大餐	qie zi da can	113
+茄子种子	qie zi zhong zi	104
+青年高鸟	qing nian gao niao	249
+青蛙	qing wa	278
+青蛙池塘	qing wa chi tang	40
+青蛙三明治	qing wa san ming zhi	146
+青蛙腿	qing wa tui	147
+球状传送机零件	qiu zhuang chuan song ji ling jian	23
+曲柄状传送零件	qu bing zhuang chuan song ling jian	24
+犬牙	quan ya	216
+热带草原草皮	re dai cao yuan cao pi	182
+热遂浆果	re sui jiang guo	120
+肉串	rou chuan	138
+肉汤	rou tang	134
+肉丸	rou wan	135
+森林草皮	sen lin cao pi	186
+杀人蜂	sha ren feng	274
+烧焦的常青树	shao jiao de chang qing shu	84
+射岩蜘蛛	she yan zhi zhu	252
+石榴	shi liu	127
+石榴片	shi liu pian	114
+石榴种子	shi liu zhong zi	103
+石墙	shi qiang	18
+食人草	shi ren cao	280
+食人花	shi ren hua	209
+熟怪物肉	shu guai wu rou	163
+树精	shu jing	245
+熟曼德拉草	shu man de la cao	162
+树苗	shu miao	34
+竖琴雕像	shu qin diao xiang	76
+熟青蛙腿	shu qing wa tui	164
+熟肉	shu rou	161
+熟肉快	shu rou kuai	160
+熟鱼	shu yu	165
+树枝苗	shu zhi miao	223
+水果拼盘	shui guo pin pan	145
+松果	song guo	203
+遂菜	sui cai	122
+燧石	sui shi	221
+太妃糖	tai fei tang	112
+探测聚焦	tan ce ju jiao	26
+探测魔杖	tan ce mo zhang	2
+兔人尾巴	tu ren wei ba	234
+兔子洞	tu zi dong	90
+兔子窝	tu zi wo	38
+兔子屋	tu zi wu	89
+吞噬者	tun shi zhe	258
+未激活的复活石	wei ji huo de fu huo shi	35
+蚊子池塘	wen zi chi tang	39
+蜗牛盔甲	wo niu kui jia	197
+蜗牛帽子	wo niu mao zi	198
+蜗牛粘液	wo niu nian ye	196
+无墓碑的坟墓	wu mu bei de fen mu	53
+乌鸦	wu ya	282
+吸血蚊子	xi xue wen zi	267
+香蕉	xiang jiao	176
+香蕉片	xiang jiao pian	175
+香蕉树	xiang jiao shu	100
+小常青树	xiao chang qing shu	82
+小触手	xiao chu shou	246
+小方尖碑	xiao fang jian bei	45
+小高鸟	xiao gao niao	257
+小海象	xiao hai xiang	243
+小蘑菇树	xiao mo gu shu	50
+小强壮常青树	xiao qiang zhuang chang qing shu	73
+小肉块	xiao rou kuai	131
+硝石	xiao shi	205
+小树枝	xiao shu zhi	181
+小兔子	xiao tu zi	262
+玄武岩	xuan wu yan	98
+玄武岩柱子	xuan wu yan zhu zi	99
+雪雀	xue que	241
+雪雀羽毛	xue que yu mao	178
+眼骨	yan gu	232
+岩石	yan shi	200
+岩石草皮	yan shi cao pi	183
+岩石龙虾	yan shi long xia	260
+一次性虫洞	yi ci xing chong dong	33
+荧光果	ying guang guo	213
+荧光花	ying guang hua	87
+营火	ying huo	92
+萤火虫	ying huo chong	222
+影子人	ying zi ren	244
+油煎鸟蛋	you jian niao dan	148
+有墓碑的坟墓	you mu bei de fen mu	77
+幼年皮弗娄牛	you nian pi fu lou niu	292
+雨量计	yu liang ji	37
+玉米	yu mi	159
+玉米饼炸鱼	yu mi bing zha yu	150
+鱼人	yu ren	270
+鱼人废墟	yu ren fei xu	54
+鱼人头	yu ren tou	55
+鱼肉条	yu rou tiao	151
+圆形影怪	yuan xing ying guai	283
+园艺之书	yuan yi zhi shu	12
+炸鸡腿	zha ji tui	149
+长草草皮	zhang cao cao pi	185
+帐篷	zhang peng	189
+沼泽草皮	zhao ze cao pi	184
+沼泽灌木	zhao ze guan mu	67
+沼泽树	zhao ze shu	65
+沼泽植物	zhao ze zhi wu	66
+指南针	zhi nan zhen	231
+蜘蛛	zhi zhu	256
+蜘蛛巢	zhi zhu chao	31
+蜘蛛卵	zhi zhu luan	195
+蜘蛛帽	zhi zhu mao	193
+蜘蛛女王	zhi zhu nv wang	255
+蜘蛛腺体	zhi zhu xian ti	194
+蜘蛛战士	zhi zhu zhan shi	254
+中常青树	zhong chang qing shu	83
+中蘑菇树	zhong mo gu shu	51
+中强壮常青树	zhong qiang zhuang chang qing shu	74
+种着的胡萝卜	zhong zhe de hu luo bo	41
+种子	zhong zi	116
+猪国王	zhu guo wang	264
+猪火把	zhu huo ba	42
+猪皮	zhu pi	204
+猪舍	zhu she	43
+猪守卫	zhu shou wei	265
+蛛丝	zhu si	199
+猪头	zhu tou	44
+紫宝石	zi bao shi	8

@@ -1,0 +1,130 @@
+# 词库名称: 晶铁之门 By：牙牙
+# 词库分类: 其它
+# 词库描述: = =~
+# 词条样例: 地狱兽、座狼、灵龙、树语、丛林之力、风韵旋律
+# 解析词数: 123
+# 解析异常: 0
+
+彼岸花	bi an hua	59
+冰封咒言	bing feng zhou yan	98
+嘲讽	chao feng	34
+惩罚	cheng fa	106
+惩戒之光	cheng jie zhi guang	89
+炽光弹	chi guang dan	88
+冲锋	chong feng	28
+丛林之力	cong lin zhi li	113
+催眠曲	cui mian qu	111
+错乱	cuo luan	87
+大地之祭	da di zhi ji	63
+刀意虎	dao yi hu	72
+刀意命	dao yi ming	73
+刀意玄武	dao yi xuan wu	52
+地狱兽	di yu shou	120
+毒刺	du ci	60
+断影	duan ying	45
+恶鬼破	e gui po	49
+恶魔果实	e mo guo shi	9
+法力护盾	fa li hu dun	94
+反射	fan she	93
+飞翔之翼	fei xiang zhi yi	26
+飞斩	fei zhan	24
+风速	feng su	96
+风韵旋律	feng yun xuan lv	107
+复苏	fu su	110
+光波	guang bo	100
+光明之痛	guang ming zhi tong	30
+光炎之舞	guang yan zhi wu	86
+鬼影返	gui ying fan	50
+鬼影流星断	gui ying liu xing duan	39
+鬼斩	gui zhan	44
+护系	hu xi	103
+幻石术	huan shi shu	92
+幻月连刃	huan yue lian ren	51
+基本治疗术	ji ben zhi liao shu	112
+疾风之术	ji feng zhi shu	48
+激石旋律	ji shi xuan lv	58
+加强宠物	jia qiang chong wu	7
+蛟牙刃	jiao ya ren	40
+结晶	jie jing	80
+晶爆	jing bao	79
+晶盾甲	jing dun jia	82
+晶铁	jing tie	4
+晶铁之门	jing tie zhi men	3
+晶系	jing xi	101
+晶耀	jing yao	114
+晶之眼	jing zhi yan	18
+开锋	kai feng	23
+枯竭之印	ku jie zhi yin	57
+雷切	lei qie	42
+冷静	leng jing	32
+裂晶箭	lie jing jian	81
+裂音符	lie yin fu	62
+凌风手里剑	ling feng shou li jian	75
+灵魂鞭挞	ling hun bian ta	8
+灵魂噬咬	ling hun shi yao	17
+灵魂之盟	ling hun zhi meng	15
+玲玲	ling ling	1
+灵龙	ling long	117
+流光斩	liu guang zhan	27
+乱流	luan liu	25
+落樱斩	luo ying zhan	53
+美杜莎之眼	mei du sha zhi yan	10
+冥想	ming xiang	84
+末日黄昏	mo ri huang hun	14
+魔眼激发	mo yan ji fa	16
+沐心雨	mu xin yu	65
+凝晶	ning jing	20
+宁静	ning jing	66
+凝晶之剑	ning jing zhi jian	19
+凝系	ning xi	21
+女神之泪	nv shen zhi lei	64
+劈砍	pi kan	38
+破空	po kong	33
+破椎斩	po zhui zhan	31
+闪耀之球	shan yao zhi qiu	95
+生命关怀	sheng ming guan huai	67
+时光	shi guang	55
+时空叠影	shi kong die ying	91
+树语	shu yu	116
+水泡	shui pao	99
+顺风斩	shun feng zhan	29
+天裂九光杀	tian lie jiu guang sha	47
+调整	tiao zheng	61
+铁甲	tie jia	36
+突刺	tu ci	13
+稳定射击	wen ding she ji	12
+五芒杀阵	wu mang sha zhen	41
+无上法能	wu shang fa neng	97
+吸能	xi neng	6
+霞系	xia xi	70
+消散	xiao san	108
+斜月斩	xie yue zhan	78
+星落	xing luo	83
+虚无	xu wu	56
+血色黎明	xue se li ming	122
+迅灵	xun ling	102
+迅系	xun xi	46
+迅隐之术	xun yin zhi shu	77
+牙突	ya tu	43
+牙牙	ya ya	5
+炎龙	yan long	118
+翼刃	yi ren	54
+翼系	yi xi	35
+影缚之术	ying fu zhi shu	76
+永恒	yong heng	68
+愈合	yu he	69
+御魂	yu hun	71
+陨石术	yun shi shu	90
+云行步	yun xing bu	74
+泽系	ze xi	104
+战斗技能	zhan dou ji neng	105
+战神	zhan shen	22
+斩系	zhan xi	37
+召唤之箭	zhao huan zhi jian	11
+之门	zhi men	2
+秩序圣殿	zhi xu sheng dian	121
+种族技能	zhong zu ji neng	115
+锥晶刃	zhui jing ren	85
+自然果实	zi ran guo shi	109
+自由国度	zi you guo du	123
+座狼	zuo lang	119

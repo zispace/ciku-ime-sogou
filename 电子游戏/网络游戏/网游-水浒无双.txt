@@ -1,0 +1,29 @@
+# 词库名称: 网游-水浒无双
+# 词库分类: 其它
+# 词库描述: 《水浒无双》是武神世纪自主研发的一款2.5D MMORPG。
+# 词条样例: 江西信州、龙虎山、水浒无双、天使、天罡星、武器
+# 解析词数: 22
+# 解析异常: 0
+
+蔡京	cai jing	22
+大刀	da dao	21
+地煞星	di sha xing	20
+法剑	fa jian	19
+法王	fa wang	18
+伏魔之殿	fu mo zhi dian	17
+弓箭	gong jian	16
+洪信	hong xin	15
+江西信州	jiang xi xin zhou	14
+猎人	lie ren	13
+龙虎山	long hu shan	12
+魅影	mei ying	1
+魔杖	mo zhang	11
+双刃	shuang ren	10
+水浒无双	shui hu wu shuang	9
+天罡星	tian gang xing	6
+天使	tian shi	7
+天师	tian shi	8
+童贯	tong guan	5
+武器	wu qi	4
+杨戬	yang jian	3
+战神	zhan shen	2

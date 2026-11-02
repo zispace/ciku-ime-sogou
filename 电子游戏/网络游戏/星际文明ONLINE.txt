@@ -1,0 +1,156 @@
+# 词库名称: 星际文明ONLINE
+# 词库分类: 网游
+# 词库描述: 星际文明ONLINE 欢迎补充
+# 词条样例: 罗斐拉财团、雷曼帝国、星际海盗、填装回合、矾晶矿精炼工厂、研究所产量
+# 解析词数: 149
+# 解析异常: 0
+
+艾尔联邦	ai er lian bang	147
+艾丽卡	ai li ka	45
+艾琳	ai lin	44
+艾维斯	ai wei si	29
+安娜	an na	22
+安娜塔西雅	an na ta xi ya	53
+巴克兰同盟	ba ke lan tong meng	146
+柏妮丝	bai ni si	54
+伯伦西亚	bo lun xi ya	9
+补给舰	bu ji jian	114
+布鲁斯	bu lu si	20
+储存舱	chu cun cang	72
+代达罗斯	dai da luo si	86
+弹道	dan dao	104
+迪瑞	di rui	19
+电粒子湮灭	dian li zi yan mie	98
+电子护卫舰	dian zi hu wei jian	2
+定向	ding xiang	105
+动力脉冲	dong li mai chong	76
+反爆破	fan bao po	85
+反击坠	fan ji zhui	108
+矾晶	fan jing	127
+矾晶采集工厂	fan jing cai ji gong chang	139
+矾晶矿精炼工厂	fan jing kuang jing lian gong chang	138
+范伦汀娜	fan lun ting na	30
+反射附甲	fan she fu jia	88
+反物质	fan wu zhi	74
+复仇女神	fu chou nv shen	96
+附加科技百分比	fu jia ke ji bai fen bi	130
+高级造舰厂	gao ji zao jian chang	123
+葛佳丝塔芙	ge jia si ta fu	27
+工业舰	gong ye jian	11
+海	hai	32
+海姆达尔	hai mu da er	15
+海姆格	hai mu ge	14
+海伊	hai yi	34
+核聚变	he ju bian	75
+核物质炸弹	he wu zhi zha dan	101
+后勤工厂	hou qin gong chang	121
+护盾再生	hu dun zai sheng	79
+回避修正	hui bi xiu zheng	141
+毁灭之神	hui mie zhi shen	93
+舰载	jian zai	106
+劫掠者	jie lue zhe	18
+杰森	jie sen	60
+凯莉盖	kai li gai	52
+科技产量	ke ji chan liang	132
+科技研究所	ke ji yan jiu suo	133
+空间堡垒	kong jian bao lei	1
+快速反应	kuai su fan ying	84
+雷尔夫	lei er fu	51
+雷吉诺德	lei ji nuo de	42
+雷曼帝国	lei man di guo	143
+雷神之槌	lei shen zhi chui	118
+粒子中和	li zi zhong he	81
+琳达	lin da	21
+掠影	lue ying	10
+罗斐拉财团	luo fei la cai tuan	145
+马勒第兹	ma le di zi	59
+玛雅氏族	ma ya shi zu	144
+曼	man	38
+曼蒂	man di	39
+命中修正	ming zhong xiu zheng	142
+摩帝马	mo di ma	64
+模拟生态球	mo ni sheng tai qiu	135
+末日审判	mo ri shen pan	116
+纳米储存	na mi chu cun	69
+娜提雅维达	na ti ya wei da	65
+能量护盾	neng liang hu dun	83
+能源护甲	neng yuan hu jia	87
+能源输送机甲	neng yuan shu song ji jia	4
+尼克	ni ke	58
+尼雅	ni ya	0
+诺拉	nuo la	37
+潘多拉	pan duo la	89
+潘妮	pan ni	63
+热能扩散	re neng kuo san	82
+人口	ren kou	125
+瑞琪儿	rui qi er	40
+若	ruo	35
+若伊	ruo yi	36
+散射	san she	99
+莎	sha	56
+莎芭丝提妮	sha ba si ti ni	57
+珊	shan	43
+珊朵拉	shan duo la	49
+珊维斯特	shan wei si te	48
+史丹尼	shi dan ni	62
+时空磁场	shi kong ci chang	80
+时空跃迁	shi kong yue qian	73
+丝柏	si bai	25
+丝柏凌	si bai ling	26
+苏菲亚	su fei ya	61
+速射	su she	100
+太空港	tai kong gang	122
+太空工业基地	tai kong gong ye ji di	128
+泰坦	tai tan	8
+唐娜	tang na	50
+陶德	tao de	47
+特殊舰	te shu jian	113
+提亚拉	ti ya la	12
+天狼	tian lang	13
+天使号	tian shi hao	17
+填装回合	tian zhuang hui he	140
+投放式燃烧弹	tou fang shi ran shao dan	102
+突击舰	tu ji jian	111
+瓦斯	wa si	126
+瓦斯采集工厂	wa si cai ji gong chang	137
+瓦斯精炼工厂	wa si jing lian gong chang	136
+韦恩	wei en	46
+维洛米斯	wei luo mi si	7
+维娜	wei na	66
+温妮	wen ni	33
+沃克	wo ke	55
+武器改良	wu qi gai liang	68
+相位移	xiang wei yi	78
+辛格	xin ge	23
+辛格瑞拉	xin ge rui la	24
+星辰号	xing chen hao	16
+星际海盗	xing ji hai dao	149
+星际里集团	xing ji li ji tuan	148
+星际联军总旗舰	xing ji lian jun zong qi jian	5
+星门反应舱	xing men fan ying cang	70
+行星打击	xing xing da ji	107
+行星登陆舱	xing xing deng lu cang	103
+行星防御护壁	xing xing fang yu hu bi	120
+行星防御加农炮	xing xing fang yu jia nong pao	117
+行星间通讯卫星	xing xing jian tong xun wei xing	129
+行星能量激光炮	xing xing neng liang ji guang pao	119
+行星系生态改良设施	xing xing xi sheng tai gai liang she shi	134
+巡航氢弹	xun hang qing dan	94
+巡洋舰	xun yang jian	112
+亚伦	ya lun	6
+研究所产量	yan jiu suo chan liang	131
+伊西多	yi xi duo	28
+英格丽	ying ge li	67
+游弋	you yi	90
+游弋者	you yi zhe	91
+跃迁	yue qian	110
+造舰	zao jian	109
+造舰厂	zao jian chang	124
+战列舰	zhan lie jian	115
+战略核聚变	zhan lue he ju bian	97
+战略巡洋舰	zhan lue xun yang jian	3
+战隼	zhan sun	92
+哲诺德	zhe nuo de	41
+殖民舱	zhi min cang	71
+助推式	zhu tui shi	95
+自动锁敌	zi dong suo di	77

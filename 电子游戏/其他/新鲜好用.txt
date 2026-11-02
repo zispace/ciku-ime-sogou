@@ -1,0 +1,12 @@
+# 词库名称: 新鲜好用
+# 词库分类: 其它
+# 词库描述: 大家一起来
+# 词条样例: 所有的词条都可以、想不到的不代表没有、现在可以了吧、还有什么问题吗、那个旮旯里能找到
+# 解析词数: 5
+# 解析异常: 0
+
+还有什么问题吗	hai you shen me wen ti ma	2
+那个旮旯里能找到	na ge ga la li neng zhao dao	1
+所有的词条都可以	suo you de ci tiao dou ke yi	5
+现在可以了吧	xian zai ke yi le ba	3
+想不到的不代表没有	xiang bu dao de bu dai biao mei you	4

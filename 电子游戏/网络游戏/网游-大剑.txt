@@ -1,0 +1,92 @@
+# 词库名称: 网游-大剑
+# 词库分类: 其它
+# 词库描述: 《大剑OL》（原异界OL，迅游世界）是中大娱乐开发的3D MMORPG。游戏选取了奇幻的游戏背景，特别设置浮空城市，填补天空设定空白
+# 词条样例: 暗之术、暴风雪、变形术、帝国监狱、法师、沸雷气旋
+# 解析词数: 85
+# 解析异常: 0
+
+暗力灌注	an li guan zhu	85
+暗之术	an zhi shu	84
+暴风雪	bao feng xue	83
+背后割	bei hou ge	82
+变形术	bian xing shu	81
+冰环	bing huan	80
+冲击箭	chong ji jian	79
+穿杨箭	chuan yang jian	78
+刺客	ci ke	77
+催眠	cui mian	76
+帝国监狱	di guo jian yu	75
+叠伤杀	die shang sha	74
+断筋追击	duan jin zhui ji	73
+二连射	er lian she	72
+法师	fa shi	71
+沸电斩	fei dian zhan	70
+沸雷气旋	fei lei qi xuan	69
+覆盖	fu gai	68
+复生	fu sheng	67
+光之术	guang zhi shu	66
+光之塔	guang zhi ta	65
+海妖神殿	hai yao shen dian	64
+寒冰箭	han bing jian	63
+滑光斩	hua guang zhan	62
+幻影断空斩	huan ying duan kong zhan	61
+混沌箭	hun dun jian	60
+火球术	huo qiu shu	59
+火焰冲击	huo yan chong ji	58
+激刺	ji ci	56
+击飞斩	ji fei zhan	57
+疾风	ji feng	55
+疾风训练	ji feng xun lian	54
+疾风迅影	ji feng xun ying	53
+技能名称	ji neng ming cheng	52
+坚韧之歌	jian ren zhi ge	51
+惊吓	jing xia	50
+精准射击	jing zhun she ji	49
+狙击箭	ju ji jian	48
+狂风状态	kuang feng zhuang tai	47
+狂雷卷滚	kuang lei juan gun	46
+雷暴引	lei bao yin	45
+雷流狂落斩	lei liu kuang luo zhan	44
+烈焰奔袭	lie yan ben xi	43
+流星火雨	liu xing huo yu	42
+猛掷	meng zhi	41
+秘杀	mi sha	40
+牧师	mu shi	39
+纳雅赐福	na ya ci fu	38
+凝神	ning shen	37
+破甲箭	po jia jian	36
+潜行	qian xing	35
+切入	qie ru	34
+痊愈	quan yu	33
+群愈	qun yu	32
+日光灌注	ri guang guan zhu	31
+弱点感知	ruo dian gan zhi	30
+沙虫母巢	sha chong mu chao	27
+杀意爆炸	sha yi bao zha	29
+杀意沸腾	sha yi fei teng	28
+闪动术	shan dong shu	26
+闪击	shan ji	25
+射手	she shou	24
+审判	shen pan	23
+霜铠术	shuang kai shu	22
+瞬愈	shun yu	21
+死亡之舞	si wang zhi wu	20
+宿命	su ming	19
+碎喉	sui hou	18
+挑衅	tiao xin	17
+突撞	tu zhuang	16
+我神降怒魂	wo shen jiang nu hun	15
+我神齐祷魂	wo shen qi dao hun	14
+旋踢	xuan ti	13
+炎环爆	yan huan bao	12
+湮灭法则	yan mie fa ze	1
+遗忘兽穴	yi wang shou xue	11
+英雄之墓	ying xiong zhi mu	10
+佑护	you hu	9
+战栗怒吼	zhan li nu hou	8
+战士	zhan shi	7
+战争咆哮	zhan zheng pao xiao	6
+折磨	zhe mo	5
+折翼箭	zhe yi jian	4
+骤雨状态	zhou yu zhuang tai	3
+自然之颂	zi ran zhi song	2

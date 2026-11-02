@@ -1,0 +1,108 @@
+# 词库名称: 韩服乱码词库
+# 词库分类: 网游
+# 词库描述: ac
+# 词条样例: 付过、规绢、墨府胶付、雀乔、锅俺
+# 解析词数: 101
+# 解析异常: 0
+
+啊聪俊	a cong jun	50
+绊畴胶	ban chou jiao	42
+绊福埃	ban fu ai	57
+绊飘	ban piao	55
+傍拜	bang bai	95
+傍拜籍	bang bai ji	28
+傍扁	bang bian	96
+备府备府	bei fu bei fu	3
+唱公格	chang gong ge	5
+唱具居	chang ju ju	13
+畴厚郡	chou hou jun	68
+畴阑采	chou lan cai	11
+穿福农	chuan fu nong	58
+穿浚档	chuan jun dang	61
+崔其坊	cui qi fang	39
+错教洒绢肺	cuo jiao sa juan fei	10
+扼老府	e lao fu	69
+扼捞瓶肺	e lao ping fei	52
+饭拱肺胶	fan gong fei jiao	41
+坊令	fang ling	31
+肺骇府胶	fei hai fu jiao	1
+肺后倒	fei hou dao	71
+肺后仁	fei hou ren	8
+丰泵	feng beng	21
+风风浚	feng feng jun	45
+付福胶	fu fu jiao	72
+付过	fu guo	98
+刚魂备抚	gang hun bei fu	4
+膏鸥	gao ou	48
+葛电	ge dian	100
+疙吝	ge lin	82
+根榜扼	gen bang e	59
+拱府	gong fu	86
+刮酶	gua mei	97
+惯扼墨	guan e mo	70
+规绢	gui juan	94
+规绢啦	gui juan la	92
+锅俺	guo an	87
+海掉扼	hai diao e	38
+骇腐	hai fu	65
+焊扼家府	han e jia fu	17
+焊福佩	han fu pei	54
+豪牢等八付	hao lao deng ba fu	14
+阂戈笛府	he ge di fu	19
+喉钒	hou fan	84
+喉饭捞凋	hou fan lao diao	74
+厚阂鄂	hou he e	36
+厚酒靛	hou jiu dian	9
+混府饭迟	hun fu fan chi	33
+火聪促	huo cong cu	30
+惑叼	huo diao	16
+伎饭畴	ji fan chou	66
+技饭技芳	ji fan ji fang	40
+箕农鄂	ji nong e	56
+加档	jia dang	80
+加己	jia ji	79
+矫府救	jiao fu jiu	64
+矫酒矫浚	jiao jiu jiao jun	37
+胶儒	jiao ru	85
+救矫浚	jiu jiao jun	43
+舅橇	jiu qiao	73
+局繁	ju fan	77
+倔鉴	jue jian	20
+倔澜	jue lan	89
+俊饭皋胶啊老	jun fan gao jiao a lao	12
+竣季	jun ji	76
+坷捣	ke dao	60
+夸福乔唱	kua fu qiao chang	44
+廓肺胶	kuo fei jiao	63
+捞掉	lao diao	81
+捞肯	lao ken	67
+磊康	lei kang	23
+沥飞狼	li fei lang	29
+历刚	li gang	47
+历亲	li qin	83
+粮捞	liang lao	24
+辆练唱迫	liang lian chang po	15
+令肯	ling ken	51
+瘤汲拳拳	liu ji quan quan	26
+瘤侥	liu jiao	93
+瘤驱	liu qu	99
+眉仿	mei fang	101
+玫概氢	mei gai qing	6
+没魂蜡荐	mei hun la jian	22
+眠啊	mian a	78
+漠扼坊	mo e fang	49
+墨府胶付	mo fu jiao fu	91
+墨固踞	mo gu ju	46
+墨官畴橇	mo guan chou qiao	18
+捻浚凭	nian jun ping	35
+农肺胶	nong fei jiao	75
+懦抛葛福	nuo pao ge fu	62
+呕府鄂	ou fu e	53
+颇鲍扁荤	po bao bian hun	7
+颇匡扼	po kuang e	34
+全啊具	quan a ju	25
+券康	quan kang	32
+雀乔	que qiao	90
+雀乔啦	que qiao la	88
+孺浅扁荤	ru qian bian hun	2
+塞狼	sai lang	27

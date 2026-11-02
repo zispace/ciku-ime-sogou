@@ -1,0 +1,91 @@
+# 词库名称: 网游-死神之刃
+# 词库分类: 其它
+# 词库描述: 魔幻史诗大作《死神之刃》
+# 词条样例: 冰刀螂、冰甲虎齿、冰甲虎之眼、冰甲虎爪、冰霜比尔兽、冰霜比尔兽爪
+# 解析词数: 84
+# 解析异常: 0
+
+白虎爪	bai hu zhao	84
+比尔兽头骨	bi er shou tou gu	83
+比尔兽血	bi er shou xue	82
+比尔兽硬皮	bi er shou ying pi	81
+比尔兽之心	bi er shou zhi xin	80
+比尔兽爪	bi er shou zhua	79
+冰刀螂	bing dao lang	78
+冰刀螂前肢	bing dao lang qian zhi	77
+冰刀螂之爪	bing dao lang zhi zhao	76
+冰甲虎	bing jia hu	75
+冰甲虎齿	bing jia hu chi	74
+冰甲虎爪	bing jia hu zhao	72
+冰甲虎之眼	bing jia hu zhi yan	73
+冰蛟	bing jiao	66
+冰蛟骨刺	bing jiao gu ci	65
+冰霜比尔兽	bing shuang bi er shou	71
+冰霜比尔兽爪	bing shuang bi er shou zhua	70
+冰霜甲虫	bing shuang jia chong	69
+冰霜甲虫螯	bing shuang jia chong ao	67
+冰霜甲虫刺	bing shuang jia chong ci	68
+材料名称	cai liao ming cheng	64
+苍茫冰原	cang mang bing yuan	63
+苍茫雪山	cang mang xue shan	62
+赤纹虎	chi wen hu	61
+赤纹虎骨	chi wen hu gu	60
+赤纹虎爪	chi wen hu zhao	59
+赤纹虎鬃	chi wen hu zong	58
+赤足狼蛛	chi zu lang zhu	57
+赤足狼蛛螯	chi zu lang zhu ao	52
+赤足狼蛛的心脏	chi zu lang zhu de xin zang	56
+赤足狼蛛毒囊	chi zu lang zhu du nang	55
+赤足狼蛛血	chi zu lang zhu xue	54
+赤足狼蛛爪子	chi zu lang zhu zhua zi	53
+虫毒	chong du	51
+丛林比尔兽	cong lin bi er shou	50
+怪物等级	guai wu deng ji	49
+怪物名称	guai wu ming cheng	48
+寒毒蛛	han du zhu	47
+寒毒蛛下颚	han du zhu xia e	46
+红枫谷	hong feng gu	45
+花腹狼蛛	hua fu lang zhu	44
+花腹狼蛛齿	hua fu lang zhu chi	43
+花腹狼蛛毒液	hua fu lang zhu du ye	42
+坎奇拉山脉	kan qi la shan mai	41
+灵沼魅妖	ling zhao mei yao	40
+灵沼魅妖面皮	ling zhao mei yao mian pi	39
+落珊森林	luo shan sen lin	34
+绿翼毒蛟	lv yi du jiao	38
+绿翼毒蛟翅	lv yi du jiao chi	37
+绿翼毒蛟刺	lv yi du jiao ci	36
+绿翼毒蛟血	lv yi du jiao xue	35
+蛮甲象	man jia xiang	33
+猛犸之眼	meng ma zhi yan	31
+猛纹虎	meng wen hu	32
+轻风平原	qing feng ping yuan	27
+青菱甲虫	qing ling jia chong	30
+青菱甲虫壳	qing ling jia chong ke	29
+青菱锥角	qing ling zhui jiao	28
+所在地图	suo zai di tu	26
+秃鹫	tu jiu	25
+秃鹫之血	tu jiu zhi xue	24
+亡灵勇士	wang ling yong shi	23
+亡灵勇士的手臂	wang ling yong shi de shou bi	22
+亡灵勇士头骨	wang ling yong shi tou gu	21
+雪狼蛛	xue lang zhu	20
+雪女	xue nv	19
+雪女面皮	xue nv mian pi	18
+雪女之血	xue nv zhi xue	17
+雪旋龟	xue xuan gui	16
+雪璇龟	xue xuan gui	10
+雪旋龟甲	xue xuan gui jia	15
+雪旋龟甲刺	xue xuan gui jia ci	14
+雪原素	xue yuan su	11
+雪元素面罩	xue yuan su mian zhao	13
+雪元素心火	xue yuan su xin huo	12
+云梦沼泽	yun meng zhao ze	9
+泽蝎	ze xie	8
+泽蝎魔晶	ze xie mo jing	7
+泽蝎双螯	ze xie shuang ao	6
+泽蝎尾针	ze xie wei zhen	5
+炙热比尔兽	zhi re bi er shou	4
+锥角甲虫	zhui jiao jia chong	3
+锥角甲虫背刺	zhui jiao jia chong bei ci	2
+锥角甲虫尖牙	zhui jiao jia chong jian ya	1

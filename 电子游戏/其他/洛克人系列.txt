@@ -1,0 +1,70 @@
+# 词库名称: 洛克人系列
+# 词库分类: 其它
+# 词库描述: 洛克人所有系列的词库！
+# 词条样例: 弗鲁迪、雷亚、莱特博士、洛克人危机、露明尼、罗露
+# 解析词数: 63
+# 解析异常: 0
+
+阿鲁卡地亚	a lu ka di ya	12
+艾儿	ai er	24
+艾克赛尔	ai ke sai er	46
+艾克斯	ai ke si	51
+艾丽雅	ai li ya	49
+艾修	ai xiu	23
+百度洛吧	bai du luo ba	1
+柏拉图	bo la tu	47
+布乐狗狗	bu le gou gou	2
+布鲁斯	bu lu si	53
+打不死的杂兵	da bu si de za bing	9
+电子领航员	dian zi ling hang yuan	19
+斗将	dou jiang	29
+反抗军	fan kang jun	39
+非正规机械战争	fei zheng gui ji xie zhan zheng	33
+非正规异常猎人	fei zheng gui yi chang lie ren	59
+弗鲁迪	fu lu di	54
+刚刚见过上帝	gang gang jian guo shang di	8
+格雷	ge lei	22
+光彩斗	guang cai dou	17
+光热斗	guang re dou	16
+黑暗精灵	hei an jing ling	35
+黑客型电子精灵	hei ke xing dian zi jing ling	37
+护士型电子精灵	hu shi xing dian zi jing ling	38
+杰洛	jie luo	52
+精灵战争	jing ling zhan zheng	36
+精灵之母	jing ling zhi mu	34
+卡普空	ka pu kong	13
+拉歌赫李	la ge he li	5
+莱特博士	lai te bo shi	57
+雷亚	lei ya	48
+领航员	ling hang yuan	21
+流星的洛克人	liu xing de luo ke ren	15
+露明尼	lu ming ni	45
+洛克人	luo ke ren	56
+洛克人钢铁之心	luo ke ren gang tie zhi xin	63
+洛克人危机	luo ke ren wei ji	62
+洛克人之超级饭	luo ke ren zhi chao ji fan	7
+罗露	luo lu	55
+洛雅艾	luo ya ai	6
+南极的潜水员	nan ji de qian shui yuan	10
+欧米伽	ou mi jia	42
+普雷利	pu lei li	26
+区域建设防卫军	qu yu jian she fang wei jun	25
+神之黄昏	shen zhi huang hun	32
+生命金属	sheng ming jin shu	20
+适切者	shi qie zhe	18
+四大天王	si da tian wang	31
+威尔	wei er	41
+威利博士	wei li bo shi	58
+无量控制车	wu liang kong zhi che	4
+西格玛	xi ge ma	43
+席格纳斯	xi ge na si	50
+贤将	xian jiang	30
+新聖之獵手	xin sheng zhi lie shou	3
+星河昂	xing he ang	14
+星河大吾	xing he da wu	11
+雪儿	xue er	40
+雅克布	ya ke bu	44
+妖将	yao jiang	27
+异常猎人	yi chang lie ren	60
+异常者	yi chang zhe	61
+隐将	yin jiang	28

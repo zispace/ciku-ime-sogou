@@ -1,0 +1,43 @@
+# 词库名称: 【浪漫Q唐】太上老君答题和装备词汇
+# 词库分类: 其它
+# 词库描述: 玩了2年的Q唐 最近回归了； 打算做一个词汇表 ； 想很久了 ； 要做好！！！
+# 词条样例: 英国、鲍德温四世、叶马贩、辜鸿铭、贾谊
+# 解析词数: 36
+# 解析异常: 0
+
+阿提拉	a ti la	34
+帮派管理员	bang pai guan li yuan	6
+鲍德温四世	bao de wen si shi	29
+藏宝图	cang bao tu	19
+长安	chang an	1
+地穴精灵	di xue jing ling	32
+方术士	fang shu shi	25
+飞虎堂总管	fei hu tang zong guan	5
+辜鸿铭	gu hong ming	35
+贵霜帝国	gui shuang di guo	21
+贾谊	jia yi	28
+家园	jia yuan	30
+克尔梅克人	ke er mei ke ren	13
+肯尼迪	ken ni di	14
+刘文静	liu wen jing	15
+绿皮人妖	lv pi ren yao	22
+莫斯科	mo si ke	23
+沐梓璃	mu zi li	17
+南苏丹	nan su dan	36
+青蒿	qing hao	16
+萨尔浒之战	sa er hu zhi zhan	20
+三景舰	san jing jian	18
+苏联入侵阿富汗	su lian ru qin a fu han	11
+太原	tai yuan	31
+天堂县	tian tang xian	3
+天堂县货商	tian tang xian huo shang	8
+天堂县商人	tian tang xian shang ren	7
+卧底	wo di	12
+仙石村	xian shi cun	4
+仙石村传送人	xian shi cun chuan song ren	9
+仙石商盟传送	xian shi shang meng chuan song	10
+扬州	yang zhou	2
+叶马贩	ye ma fan	33
+引神台	yin shen tai	27
+英国	ying guo	26
+醉生梦死	zui sheng meng si	24

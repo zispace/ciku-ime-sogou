@@ -1,0 +1,203 @@
+# 词库名称: 网游-神骑世界
+# 词库分类: 其它
+# 词库描述: 《神骑世界》是由天津龙游开发的一款玩法独特的Q版3D网游
+# 词条样例: 血鬃、牧师、超捕蝇草、饥饿的铁皮狼、血足魔蜂、血魔狮
+# 解析词数: 196
+# 解析异常: 0
+
+阿瑞斯魔机兵	a rui si mo ji bing	45
+暗阴邪角羊	an yin xie jiao yang	177
+奥福	ao fu	54
+白鬼	bai gui	61
+包尔	bao er	25
+暴风	bao feng	17
+爆神龙	bao shen long	98
+爆王龙	bao wang long	99
+暴燥捕火草	bao zao bu huo cao	9
+暴躁的盾神巨象	bao zao de dun shen ju xiang	18
+暴燥的黑血蜂魔	bao zao de hei xue feng mo	4
+爆鬃狮	bao zong shi	183
+爆鬃狮王	bao zong shi wang	182
+被捕捉的盾神巨象	bei bu zhuo de dun shen ju xiang	15
+被削弱的机兵	bei xue ruo de ji bing	10
+笨猫王汤姆	ben mao wang tang mu	30
+比基尼魔蛙	bi ji ni mo wa	142
+布萊克	bu lai ke	101
+残暴的比亚	can bao de bi ya	42
+残月	can yue	46
+长城巨傀儡	chang cheng ju kui lei	104
+超捕蝇草	chao bu ying cao	192
+大胆蟹	da dan xie	147
+毒烟	du yan	159
+毒药桶	du yao tong	36
+盾神巨象	dun shen ju xiang	172
+恶狼	e lang	71
+恶魔蛙	e mo wa	58
+恶魔新兵	e mo xin bing	122
+恶魔战士	e mo zhan shi	119
+粉红精灵	fen hong jing ling	59
+愤怒的猴子	fen nu de hou zi	65
+纷争者厄里斯	fen zheng zhe e li si	112
+复活的恶魔	fu huo de e mo	14
+戈虏盗圣	ge lu dao sheng	78
+戈虏盗王	ge lu dao wang	138
+戈虏化石兵	ge lu hua shi bing	139
+戈虏精锐战斗兵	ge lu jing rui zhan dou bing	6
+戈虏战斗兵	ge lu zhan dou bing	105
+戈虏战鬼	ge lu zhan gui	51
+古老的机兵	gu lao de ji bing	80
+雇佣兵	gu yong bing	195
+光种球	guang zhong qiu	194
+鬼盗巨象骑	gui dao ju xiang qi	75
+鬼盗狼骑兵	gui dao lang qi bing	154
+鬼盗狮魔骑	gui dao shi mo qi	76
+鬼盗狮王骑	gui dao shi wang qi	152
+鬼盗凶狼骑	gui dao xiong lang qi	77
+鬼盗翼龙	gui dao yi long	156
+海霸王	hai ba wang	53
+海啸金鱼	hai xiao jin yu	144
+海爪	hai zhao	149
+赫尔摩斯	he er mo si	22
+黑海带士兵	hei hai dai shi bing	124
+黑海带小偷	hei hai dai xiao tou	103
+黑海带族民	hei hai dai zu min	125
+黑海带族长	hei hai dai zu zhang	123
+黑角	hei jiao	102
+黑沙元素魔	hei sha yuan su mo	113
+黑血蜂魔	hei xue feng mo	115
+黑蜘蛛	hei zhi zhu	56
+红鬼	hong gui	62
+红水劫掠魔	hong shui jie lue mo	167
+吼诺	hou nuo	19
+猴子长老	hou zi zhang lao	63
+花光种	hua guang zhong	160
+昏倒的震蹄跳羚	hun dao de zhen ti tiao ling	21
+火山魔	huo shan mo	8
+机兵守卫者	ji bing shou wei zhe	1
+饥饿的铁皮狼	ji e de tie pi lang	186
+劫难的魔洛鸶	jie nan de mo luo si	50
+禁锢者克拉托斯	jin gu zhe ke la tuo si	116
+禁卫爆魔	jin wei bao mo	90
+禁卫炼魔	jin wei lian mo	132
+禁卫笼魔	jin wei long mo	117
+禁卫血魔	jin wei xue mo	107
+精英戈虏盗王	jing ying ge lu dao wang	137
+精英鬼盗狼骑兵	jing ying gui dao lang qi bing	153
+精英鬼盗狮王骑	jing ying gui dao shi wang qi	151
+巨捕蝇草	ju bu ying cao	169
+巨大雪球	ju da xue qiu	155
+巨蛇	ju she	150
+巨神守护者	ju shen shou hu zhe	79
+巨熊凯勒	ju xiong kai le	66
+恐障之影	kong zhang zhi ying	100
+空之王	kong zhi wang	34
+狂暴者巴萨卡	kuang bao zhe ba sa ka	88
+狂角	kuang jiao	176
+狂血巨象	kuang xue ju xiang	171
+狂血魔狮	kuang xue mo shi	73
+利齿惧鳄	li chi ju e	170
+利爪冰魔	li zhua bing mo	49
+炼金术士	lian jin shu shi	191
+猎人	lie ren	185
+龙头蜂	long tou feng	165
+龙头蜂后	long tou feng hou	164
+萝莉海带	luo li hai dai	143
+绿烟	lv yan	32
+美人海象	mei ren hai xiang	145
+猛牛	meng niu	29
+觅食中的雪绵羊	mi shi zhong de xue mian yang	39
+魔剑衍生者	mo jian yan sheng zhe	108
+魔猫夜行者	mo mao ye xing zhe	5
+魔血巨神兵	mo xue ju shen bing	109
+魔障	mo zhang	31
+母爆鬃狮	mu bao zong shi	180
+牧师	mu shi	193
+苜蓿	mu xu	24
+奶酪王杰瑞	nai lao wang jie rui	33
+浓烟	nong yan	162
+怒斑犀牛	nu ban xi niu	175
+前锋爆魔	qian feng bao mo	96
+强壮猴子	qiang zhuang hou zi	64
+刃翼龙	ren yi long	157
+杀神爆魔	sha shen bao mo	89
+杀神血魔	sha shen xue mo	106
+蛇夫	she fu	55
+摄影助手	she ying zhu shou	26
+神盾象王	shen dun xiang wang	158
+深渊守护者	shen yuan shou hu zhe	140
+神智不清的尖刺龟	shen zhi bu qing de jian ci gui	126
+生气的炼金魔	sheng qi de lian jin mo	35
+失控的机兵	shi kong de ji bing	111
+失控的巨神兵	shi kong de ju shen bing	110
+嗜血铁壳蟹	shi xue tie ke xie	11
+受伤的猴子	shou shang de hou zi	37
+兽酸魔	shou suan mo	95
+兽王异爪魔	shou wang yi zhao mo	92
+兽王之爪	shou wang zhi zhao	38
+水晶狼	shui jing lang	135
+水晶狼神	shui jing lang shen	134
+水晶怒狼	shui jing nu lang	60
+撕裂者雅丽安	si lie zhe ya li an	91
+陶拉斯	tao la si	28
+铁壳寄居蟹	tie ke ji ju xie	148
+屠杀者布拉蒂	tu sha zhe bu la di	44
+温迪	wen di	16
+贤者	xian zhe	23
+香格里拉小蜜蜂	xiang ge li la xiao mi feng	190
+小爆鬃狮	xiao bao zong shi	179
+小蜜蜂守卫	xiao mi feng shou wei	168
+邪眼蜘蛛	xie yan zhi zhu	2
+凶虫睡草	xiong chong shui cao	189
+凶虫王金盔	xiong chong wang jin kui	188
+凶狼首领	xiong lang shou ling	72
+凶狼爪牙	xiong lang zhao ya	70
+虚空异爪魔	xu kong yi zhao mo	93
+旋角龙	xuan jiao long	97
+雪地熊	xue di xiong	68
+血风炼魔	xue feng lian mo	133
+血风笼魔	xue feng long mo	118
+雪浪虫	xue lang chong	130
+雪浪虫王雪腾	xue lang chong wang xue teng	48
+血浪铁壳蟹	xue lang tie ke xie	114
+血魔	xue mo	94
+血魔狮	xue mo shi	181
+血魔小队长	xue mo xiao dui zhang	7
+雪球	xue qiu	187
+雪球王	xue qiu wang	47
+血色洪魔刻托	xue se hong mo ke tuo	166
+雪山温泉猴	xue shan wen quan hou	131
+血腥异爪魔	xue xing yi zhao mo	74
+血腥之阿瑞斯	xue xing zhi a rui si	43
+雪烟虫	xue yan chong	57
+血眼熊	xue yan xiong	67
+血月魔熊	xue yue mo xiong	127
+血月熊	xue yue xiong	128
+血鬃	xue zong	196
+血足魔蜂	xue zu mo feng	184
+寻魂者	xun hun zhe	136
+烟罗	yan luo	121
+烟罗大盗	yan luo da dao	163
+烟罗劫掠者	yan luo jie lue zhe	161
+炎王	yan wang	20
+疫变蜂魔	yi bian feng mo	12
+疫变巨象	yi bian ju xiang	13
+遗迹守卫者	yi ji shou wei zhe	52
+音速魔龟	yin su mo gui	146
+永驻者月痕	yong zhu zhe yue hen	41
+幼熊	you xiong	69
+愉悦者夯特	yu yue zhe hang te	40
+远古守护者	yuan gu shou hu zhe	141
+远古铁壳蟹	yuan gu tie ke xie	3
+远古雪浪虫	yuan gu xue lang chong	129
+云绵羊	yun mian yang	178
+长长长颈鹿	zhang chang chang jing lu	174
+瘴烟罗	zhang yan luo	120
+真兽暗魔	zhen shou an mo	85
+真兽爆魔	zhen shou bao mo	86
+真兽魔机兵	zhen shou mo ji bing	84
+真兽魔卫	zhen shou mo wei	83
+真兽噬花	zhen shou shi hua	81
+真兽血齿龙	zhen shou xue chi long	82
+真兽血魔	zhen shou xue mo	87
+震蹄跳羚	zhen ti tiao ling	173
+中毒的血魔狮	zhong du de xue mo shi	27

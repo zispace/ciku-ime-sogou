@@ -1,0 +1,78 @@
+# 词库名称: 轨迹系列
+# 词库分类: 其它
+# 词库描述: 空零碧闪
+# 词条样例: 导力器、导力革命、七耀石、游击士协会、杰尼丝王立学院、瓦雷利亚湖
+# 解析词数: 71
+# 解析异常: 0
+
+阿加特科洛斯纳	a jia te ke luo si na	40
+埃雷波尼亚帝国	ai lei bo ni ya di guo	10
+艾莉茜雅	ai li qian ya	45
+爱普斯泰恩	ai pu si tai en	4
+爱普斯泰恩博士	ai pu si tai en bo shi	67
+艾丝蒂尔布莱特	ai si di er bu lai te	44
+奥莱德自治州	ao lai de zi zhi zhou	1
+奥利维尔朗海姆	ao li wei er lang hai mu	42
+百日战役	bai ri zhan yi	46
+柏斯	bai si	48
+布卢布兰	bu lu bu lan	14
+蔡斯	cai si	50
+导力飞艇	dao li fei ting	62
+导力革命	dao li ge ming	70
+导力魔法	dao li mo fa	64
+导力器	dao li qi	71
+多伦卡普亚	duo lun ka pu ya	15
+朵洛希海娅特	duo luo xi hai ya te	34
+翡翠之塔	fei cui zhi ta	32
+盖鲁格怀斯曼	gai lu ge huai si man	22
+绀碧之塔	gan bi zhi ta	30
+格兰赛尔	ge lan sai er	51
+哈梅尔	ha mei er	24
+红莲之塔	hong lian zhi ta	29
+琥珀之塔	hu po zhi ta	31
+基尔巴特斯坦因	ji er ba te si tan yin	23
+吉尔卡普亚	ji er ka pu ya	16
+结晶回路	jie jing hui lu	69
+杰尼丝王立学院	jie ni si wang li xue yuan	55
+金瓦赛克	jin wa sai ke	37
+卡尔瓦德共和国	ka er wa de gong he guo	9
+卡西乌斯布莱特	ka xi wu si bu lai te	36
+凯文格拉汉姆	kai wen ge la han mu	26
+克鲁茨纳尔当	ke lu ci na er dang	28
+克洛斯贝尔自治州	ke luo si bei er zi zhi zhou	5
+科洛丝琳希	ke luo si lin xi	38
+肯帕雷拉	ken pa lei la	18
+空之女神	kong zhi nv shen	59
+空之女神爱德丝	kong zhi nv shen ai de si	60
+莱恩哈特	lai en ha te	25
+雷米菲利亚公国	lei mi fei li ya gong guo	7
+雷斯顿要塞	lei si dun yao sai	54
+利贝尔王国	li bei er wang guo	8
+列曼自治州	lie man zi zhi zhou	6
+卢安	lu an	52
+露茜奥拉	lu qian ao la	20
+洛连特	luo lian te	49
+穆拉范德尔	mu la fan de er	12
+奈尔班兹	nai er ban zi	35
+诺桑普利亚自治州	nuo sang pu li ya zi zhi zhou	2
+七耀教会	qi yao jiao hui	61
+七耀历	qi yao li	68
+七耀石	qi yao shi	65
+乔丝特卡普亚	qiao si te ka pu ya	17
+塞姆里亚大陆	sai mu li ya da lu	66
+塞姆里亚文明	sai mu li ya wen ming	58
+四轮之塔	si lun zhi ta	33
+提妲拉赛尔	ti da la sai er	39
+瓦雷利亚湖	wa lei li ya hu	53
+瓦鲁特	wa lu te	19
+外之理	wai zhi li	21
+雪拉扎德哈维	xue la zha de ha wei	41
+亚尔特利亚法典国	ya er te li ya fa dian guo	3
+亚兰理查德	ya lan li cha de	11
+亚妮拉丝艾尔菲德	ya ni la si ai er fei de	27
+亚宁堡	ya ning bao	47
+游击士	you ji shi	56
+游击士协会	you ji shi xie hui	57
+尤莉亚舒华兹	you li ya shu hua zi	13
+约修亚布莱特	yue xiu ya bu lai te	43
+战术导力器	zhan shu dao li qi	63

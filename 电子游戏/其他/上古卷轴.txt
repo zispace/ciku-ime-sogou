@@ -1,0 +1,144 @@
+# 词库名称: 上古卷轴
+# 词库分类: 其它
+# 词库描述: 以上古卷轴5内容为主的词库。
+# 词条样例: 龙裔、迷幻系、夺命箭、盾墙、御箭、强力盾击
+# 解析词数: 137
+# 解析异常: 0
+
+阿碧希恩长鳍鱼	a bi xi en chang qi yu	11
+阿祖拉之星	a zu la zhi xing	103
+矮人油	ai ren you	16
+奥术锻工	ao shu duan gong	110
+白浆果	bai jiang guo	100
+白帽子	bai mao zi	68
+贝瑞特的骨灰	bei rui te de gu hui	46
+奔跑防御	ben pao fang yu	121
+冰霜甘草	bing shuang gan cao	91
+冰霜怒灵的牙	bing shuang nu ling de ya	80
+草籽	cao zi	33
+查鲁斯之卵	cha lu si zhi luan	90
+长鹿角	chang lu jiao	50
+持弓	chi gong	126
+冲刺盾击	chong ci dun ji	120
+大蒜	da suan	93
+单手武器	dan shou wu qi	134
+刀猫牙	dao mao ya	52
+刀猫眼	dao mao yan	51
+迪德拉	di de la	5
+吊苔	diao tai	60
+冻土棉	dong tu mian	73
+断肢者	duan zhi zhe	109
+盾墙	dun qiang	124
+夺命箭	duo ming jian	125
+飞天菇菌	fei tian gu jun	70
+蜂巢	feng chao	26
+蜂箱外壳	feng xiang wai ke	28
+附魔	fu mo	130
+附魔师	fu mo shi	116
+骨粉	gu fen	95
+光尘	guang chen	75
+河布丁	he bu ding	12
+黑暗之星	hei an zhi xing	104
+黑荆棘	hei jing ji	7
+红蜻蜓	hong qing ting	22
+红山花	hong shan hua	41
+蝴蝶翅膀	hu die chi bang	43
+回复系	hui fu xi	128
+毁灭系	hui mie xi	131
+火虫的胸壳	huo chong de xiong ke	64
+火盐	huo yan	87
+蓟丛	ji cong	101
+加林根	jia lin gen	99
+架子湾葡萄	jia zi wan pu tao	56
+缴械盾击	jiao xie dun ji	117
+荆棘之心	jing ji zhi xin	84
+精灵耳	jing ling er	92
+巨魔脂肪	ju mo zhi fang	76
+巨人的脚趾	ju ren de jiao zhi	82
+巨型藓	ju xing xian	38
+拉斯莱	la si lai	6
+蓝蝴蝶翅膀	lan hu die chi bang	45
+蓝蜻蜓	lan qing ting	20
+蓝山花	lan shan hua	42
+鳞片菇	lin pian gu	47
+灵魂吸收	ling hun xi shou	114
+灵魂榨取	ling hun zha qu	115
+灵敏防卫	ling min fang wei	112
+灵皮	ling pi	83
+龙吼	long hou	135
+龙魂	long hun	136
+龙舌兰	long she lan	30
+龙裔	long yi	137
+麦克拉	mai ke la	106
+蔓藤丛	man teng cong	24
+猛犸牙粉	meng ma ya fen	48
+蜜蜂	mi feng	27
+迷幻系	mi huan xi	129
+魔族的心脏	mo zu de xin zang	89
+娜米拉	na mi la	3
+娜米拉的腐坏物	na mi la de fu huai wu	66
+奈恩根	nai en gen	59
+泥螃蟹壳	ni pang xie ke	54
+诺德	nuo de	102
+诺德腾壶	nuo de teng hu	35
+佩尔	pei er	107
+气泡草	qi pao cao	65
+弃誓者	qi shi zhe	2
+强力盾击	qiang li dun ji	119
+犬型根	quan xing gen	57
+人类心脏	ren lei xin zang	25
+人肉	ren rou	15
+烧焦的雪鼠皮毛	shao jiao de xue shu pi mao	61
+神臂	shen bi	127
+石栖刺莺卵	shi qi ci ying luan	36
+食人鱼鳞	shi ren yu lin	78
+食人鱼卵	shi ren yu luan	37
+树精的树液	shu jing de shu ye	58
+双手武器	shuang shou wu qi	133
+霜盐	shuang yan	86
+斯库马	si ku ma	9
+死亡丧钟	si wang sang zhong	62
+松鹅卵	song e luan	98
+碎骨	sui gu	111
+碎颅的雕像	sui lu de diao xiang	108
+天鹅豆	tian e dou	17
+铁壁	tie bi	113
+瓦尔迷纳	wa er mi na	8
+乌木锭	wu mu ding	105
+乌鸦鬼婆的羽毛	wu ya gui po de yu mao	81
+乌鸦鬼婆之爪	wu ya gui po zhi zhao	55
+乌鸦卵	wu ya luan	97
+西罗帝尔斗鱼	xi luo di er dou yu	13
+希思特鲤鱼	xi si te li yu	14
+吸血鬼的灰烬	xi xue gui de hui jin	74
+鲜血王冠	xian xue wang guan	69
+小恶魔粪	xiao e mo fen	67
+小麦	xiao mai	71
+小珍珠	xiao zhen zhu	31
+猩红奈恩根	xing hong nai en gen	23
+熊爪	xiong zhao	53
+虚无盐	xu wu yan	85
+雪精灵耳	xue jing ling er	88
+血亲	xue qin	1
+雪鼠尾巴	xue shu wei ba	79
+薰衣草	xun yi cao	72
+盐堆	yan dui	94
+夜茄	ye qie	96
+银岸鲈鱼	yin an lu yu	10
+鹰的喙	ying de hui	19
+鹰的羽毛	ying de yu mao	18
+荧光菇	ying guang gu	34
+幽魂外皮	you hun wai pi	49
+御箭	yu jian	123
+元素防护	yuan su fang hu	122
+月娥翅膀	yue e chi bang	44
+月亮糖	yue liang tang	21
+泽尼萨尔	ze ni sa er	4
+召唤系	zhao huan xi	132
+沼泽真菌荚	zhao ze zhen jun jia	39
+珍珠	zhen zhu	32
+直立根	zhi li gen	77
+致命盾击	zhi ming dun ji	118
+蜘蛛卵	zhi zhu luan	29
+茱尼珀尔果	zhu ni po er guo	63
+紫山花	zi shan hua	40

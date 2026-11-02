@@ -1,0 +1,52 @@
+# 词库名称: 功夫派词汇大全
+# 词库分类: 其它
+# 词库描述: 功夫派词汇大全！
+# 词条样例: 熊猫大竹、龙人傲天、蓝装、绿装、家族、灵兽
+# 解析词数: 45
+# 解析异常: 0
+
+百雷护腰	bai lei hu yao	9
+百雷皮靴	bai lei pi xue	10
+超灵侠士	chao ling xia shi	13
+橙装	cheng zhuang	25
+电信登录	dian xin deng lu	22
+定海神猴棍	ding hai shen hou gun	11
+飞鸽传书	fei ge chuan shu	14
+副本	fu ben	42
+服务器	fu wu qi	19
+副职	fu zhi	36
+功夫城武器店	gong fu cheng wu qi dian	15
+功夫豆	gong fu dou	28
+功夫券	gong fu quan	12
+功夫通宝	gong fu tong bao	27
+功夫药品包	gong fu yao pin bao	4
+猴子派派	hou zi pai pai	45
+家族	jia zu	35
+金龙果	jin long guo	1
+蓝色强化包	lan se qiang hua bao	5
+蓝装	lan zhuang	40
+灵兽	ling shou	34
+龙人敖天	long ren ao tian	2
+绿装	lv zhuang	38
+米币	mi bi	29
+米米号	mi mi hao	20
+牛角	niu jiao	16
+青龙果	qing long guo	3
+神器碎片	shen qi sui pian	26
+淘米网	tao mi wang	24
+通灵猫	tong ling mao	30
+兔子伊尔	tu zi yi er	44
+万博号角	wan bo hao jiao	7
+万博会	wan bo hui	8
+玩家	wan jia	23
+网通登录	wang tong deng lu	21
+武器	wu qi	33
+熊猫大竹	xiong mao da zhu	43
+熊震	xiong zhen	17
+药师	yao shi	37
+月灵兔	yue ling tu	31
+装扮	zhuang ban	41
+紫色强化包	zi se qiang hua bao	6
+紫装	zi zhuang	39
+组队	zu dui	18
+做药	zuo yao	32

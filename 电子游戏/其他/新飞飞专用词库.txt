@@ -1,0 +1,81 @@
+# 词库名称: 新飞飞专用词库
+# 词库分类: 其它
+# 词库描述: 新飞飞玩家用
+# 词条样例: 茶玲、摩托车陨石、龙珠陨石、波斯猫宠物卡、莉岚
+# 解析词数: 74
+# 解析异常: 0
+
+爱神之箭	ai shen zhi jian	33
+安康电鱼	an kang dian yu	22
+碧藤扫帚	bi teng sao zhou	39
+比翼双飞	bi yi shuang fei	7
+变异宠	bian yi chong	55
+冰霜扫帚	bing shuang sao zhou	42
+波斯猫宠物卡	bo si mao chong wu ka	66
+彩羽滑板	cai yu hua ban	10
+茶玲	cha ling	72
+超级究极版	chao ji jiu ji ban	46
+超级普及版	chao ji pu ji ban	52
+超级珍惜版	chao ji zhen xi ban	49
+翅膀陨石	chi bang yun shi	63
+赤色彗星	chi se hui xing	32
+地狱火鸟	di yu huo niao	34
+独眼蝎宠物卡	du yan xie chong wu ka	68
+飞剑陨石	fei jian yun shi	61
+飞毯陨石	fei tan yun shi	59
+粉色海兔	fen se hai tu	16
+风雷魔鬼鱼	feng lei mo gui yu	28
+枫灵扫帚	feng ling sao zhou	43
+封印红龙	feng yin hong long	1
+鬼狐狸宠物卡	gui hu li chong wu ka	71
+哈尼象宠物卡	ha ni xiang chong wu ka	69
+骸骨滑板	hai gu hua ban	9
+海神号	hai shen hao	15
+海豚蓝宝	hai tun lan bao	21
+海豚妞妞	hai tun niu niu	20
+皓宇之星	hao yu zhi xing	31
+黑妖扫帚	hei yao sao zhou	38
+滑板陨石	hua ban yun shi	60
+幻影魔鬼鱼	huan ying mo gui yu	25
+火焰鱼宠物卡	huo yan yu chong wu ka	67
+祭师魔鱼	ji shi mo yu	17
+机战滑板	ji zhan hua ban	11
+金凤艳羽	jin feng yan yu	30
+金翎彩羽	jin ling cai yu	3
+蕾丝水母	lei si shui mu	18
+莉岚	li lan	73
+龙鳞滑板	long lin hua ban	8
+龙涎扫帚	long xian sao zhou	41
+龙珠陨石	long zhu yun shi	58
+萌动闪电	meng dong shan dian	36
+梦晶滑板	meng jing hua ban	12
+梦晶涡旋	meng jing wo xuan	5
+摩托车陨石	mo tuo che yun shi	62
+奶嘴魔鬼鱼	nai zui mo gui yu	27
+浓情荆棘	nong qing jing ji	35
+皮皮蜥宠物卡	pi pi xi chong wu ka	65
+普通宠	pu tong chong	57
+普通究极版	pu tong jiu ji ban	47
+普通普及版	pu tong pu ji ban	53
+普通珍惜版	pu tong zhen xi ban	50
+巧克力魔鬼鱼	qiao ke li mo gui yu	23
+忍者龟宠物卡	ren zhe gui chong wu ka	70
+扫帚陨石	sao zhou yun shi	64
+圣光扫帚	sheng guang sao zhou	40
+藤蔓	teng wan	14
+天使之羽	tian shi zhi yu	37
+铁甲飞鱼	tie jia fei yu	19
+蛙眼魔鬼鱼	wa yan mo gui yu	29
+无极	wu ji	54
+巫鹰之骸	wu ying zhi hai	2
+夏亚之踏	xia ya zhi ta	4
+新飞飞	xin fei fei	74
+羞羞魔鬼鱼	xiu xiu mo gui yu	26
+炎链滑板	yan lian hua ban	13
+炎魔扫帚	yan mo sao zhou	44
+胭脂魔鬼鱼	yan zhi mo gui yu	24
+珍惜宠	zhen xi chong	56
+终极究极版	zhong ji jiu ji ban	45
+终极普及版	zhong ji pu ji ban	51
+终极珍惜版	zhong ji zhen xi ban	48
+灼烧炎链	zhuo shao yan lian	6

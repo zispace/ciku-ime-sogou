@@ -1,0 +1,19 @@
+# 词库名称: 洛克王国宠物
+# 词库分类: 其它
+# 词库描述: 洛克王国里面的宠物
+# 词条样例: 草衣虫、水蓝蓝、喵喵、果冻、音速犬
+# 解析词数: 12
+# 解析异常: 0
+
+扁嘴蝠	bian zui fu	7
+草衣虫	cao yi chong	3
+果冻	guo dong	2
+火花	huo hua	12
+空灵兽	kong ling shou	1
+迷你利乌	mi ni li wu	5
+喵喵	miao miao	11
+喷火鸟	pen huo niao	4
+水蓝蓝	shui lan lan	10
+水泡壳	shui pao ke	8
+音速犬	yin su quan	6
+雨蝶	yu die	9

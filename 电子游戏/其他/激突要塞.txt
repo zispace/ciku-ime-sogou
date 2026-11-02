@@ -1,0 +1,68 @@
+# 词库名称: 激突要塞
+# 词库分类: 其它
+# 词库描述: 激突要塞词条
+# 词条样例: 骨玉、采玉、忍玉、花玉、射玉、爆玉
+# 解析词数: 61
+# 解析异常: 0
+
+暗玉	an yu	32
+爆玉	bao yu	43
+壁玉	bi yu	23
+変玉	bian yu	33
+兵玉	bing yu	2
+采玉	cai yu	56
+查玉	cha yu	29
+铳玉	chong yu	53
+弹玉	dan yu	50
+导玉	dao yu	40
+的玉	de yu	20
+低级加速器	di ji jia su qi	10
+盾玉	dun yu	25
+反玉	fan yu	22
+飞玉	fei yu	34
+浮玉	fu yu	41
+高级加速器	gao ji jia su qi	9
+弓玉	gong yu	55
+骨玉	gu yu	61
+贯玉	guan yu	27
+核玉	he yu	38
+花玉	hua yu	46
+激突要塞	ji tu yao sai	1
+撃玉	ji yu	39
+机玉	ji yu	28
+剑玉	jian yu	60
+角度变换要塞壁	jiao du bian huan yao sai bi	8
+界玉	jie yu	24
+狙击壁	ju ji bi	4
+狙玉	ju yu	45
+捆玉	kun yu	26
+裂玉	lie yu	48
+魔玉	mo yu	31
+木要塞壁	mu yao sai bi	13
+弩玉	nu yu	54
+炮玉	pao yu	42
+骑玉	qi yu	57
+枪玉	qiang yu	58
+忍玉	ren yu	52
+散玉	san yu	49
+缮玉	shan yu	15
+上下移动要塞壁	shang xia yi dong yao sai bi	5
+射玉	she yu	44
+圣玉	sheng yu	18
+石要塞壁	shi yao sai bi	12
+剃玉	ti yu	59
+跳玉	tiao yu	51
+鉄要塞壁	tie yao sai bi	11
+突击壁近	tu ji bi jin	6
+突击壁远	tu ji bi yuan	7
+箱玉	xiang yu	19
+星玉	xing yu	30
+旋玉	xuan yu	37
+旋转要塞壁	xuan zhuan yao sai bi	3
+押玉	ya yu	47
+迎玉	ying yu	21
+愈玉	yu yu	16
+戦玉	zhan yu	35
+纸要塞壁	zhi yao sai bi	14
+贽玉	zhi yu	17
+坠玉	zhui yu	36

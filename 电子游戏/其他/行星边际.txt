@@ -1,0 +1,78 @@
+# 词库名称: 行星边际
+# 词库分类: 其它
+# 词库描述: 部分地图名称，常用词
+# 词条样例: 奥星、纳能、纳能废品回收站、康纳利营地、阿尔卡利船坞、阿尔卡利矿产补给站
+# 解析词数: 71
+# 解析异常: 0
+
+阿尔卡利	a er ka li	56
+阿尔卡利船坞	a er ka li chuan wu	55
+阿尔卡利矿产补给站	a er ka li kuang chan bu ji zhan	54
+阿拉图	a la tu	39
+阿拉图生物实验室	a la tu sheng wu shi yan shi	38
+埃里	ai li	10
+埃里电力中心	ai li dian li zhong xin	9
+艾美瑞仕	ai mei rui shi	69
+爱伊莎	ai yi sha	14
+爱伊莎技术工厂	ai yi sha ji shu gong chang	13
+安德瓦里	an de wa li	16
+安德瓦里生物实验室	an de wa li sheng wu shi yan shi	15
+奥星	ao xing	67
+庇护所	bi hu suo	68
+布里格斯实验室	bu li ge si shi yan shi	30
+重生控制器	chong sheng kong zhi qi	2
+达哈卡	da ha ka	63
+达哈卡泵站	da ha ka beng zhan	60
+达哈卡电力中心	da ha ka dian li zhong xin	62
+达哈卡南部哨所	da ha ka nan bu shao suo	59
+达哈卡上传基站	da ha ka shang chuan ji zhan	61
+道里奇	dao li qi	49
+道里奇技术工厂	dao li qi ji shu gong chang	48
+地球共和国	di qiu gong he guo	5
+东部谷底哨站	dong bu gu di shao zhan	28
+废弃的纳能办公楼	fei qi de na neng ban gong lou	29
+弗雷尔	fu lei er	20
+弗雷尔电力中心	fu lei er dian li zhong xin	19
+哈瓦尔	ha wa er	47
+哈瓦尔技术工厂	ha wa er ji shu gong chang	46
+海床监听站	hai chuang jian ting zhan	26
+护盾发电机	hu dun fa dian ji	3
+环行山冲击带	huan xing shan chong ji dai	35
+康纳利营地	kang na li ying di	57
+科拉医疗实验室	ke la yi liao shi yan shi	53
+拉什努	la shi nu	37
+拉什努生物实验室	la shi nu sheng wu shi yan shi	36
+玛奥	ma ao	51
+玛奥东南大门	ma ao dong nan da men	32
+玛奥技术工厂	ma ao ji shu gong chang	50
+玛奥瞭望塔	ma ao liao wang ta	33
+玛奥西南大门	ma ao xi nan da men	31
+玛尼	ma ni	18
+玛尼生物实验室	ma ni sheng wu shi yan shi	17
+纳能	na neng	66
+纳能材料存储站	na neng cai liao cun chu zhan	64
+纳能废品回收站	na neng fei pin hui shou zhan	65
+纳能冶炼厂	na neng ye lian chang	34
+诺特	nuo te	12
+诺特电力中心	nuo te dian li zhong xin	11
+佩里斯	pei li si	45
+佩里斯电力中心	pei li si dian li zhong xin	44
+萨尔瓦过载仓	sa er wa guo zai cang	22
+萨尔瓦南区城堡	sa er wa nan qu cheng bao	23
+萨尔瓦数据中心	sa er wa shu ju zhong xin	21
+萨瓦尔	sa wa er	41
+萨瓦尔生物实验室	sa wa er sheng wu shi yan shi	40
+瓦努主权国	wa nu zhu quan guo	6
+沃特森营地	wo te sen ying di	52
+新联邦	xin lian bang	4
+伊米尔	yi mi er	8
+伊米尔生物实验室	yi mi er sheng wu shi yan shi	7
+伊萨米尔	yi sa mi er	70
+因达尔	yin da er	71
+因达尔通讯天线	yin da er tong xun tian xian	25
+因达尔遗迹挖掘场	yin da er yi ji wa jue chang	24
+银河太阳能电厂	yin he tai yang neng dian chang	27
+载具终端	zai ju zhong duan	1
+撞击点	zhuang ji dian	58
+祖瓦安	zu wa an	43
+祖瓦安电力中心	zu wa an dian li zhong xin	42

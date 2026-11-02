@@ -1,0 +1,69 @@
+# 词库名称: 独孤求败
+# 词库分类: 其它
+# 词库描述: 独孤求败
+# 词条样例: 白驼、力道、体质、中级扩容行囊、中级扩容储物箱、游侠传承
+# 解析词数: 62
+# 解析异常: 0
+
+暗香阁	an xiang ge	5
+白驼	bai tuo	61
+帮会日常	bang hui ri chang	20
+闭关修炼	bi guan xiu lian	22
+苍穹宝殿	cang qiong bao dian	3
+初级扩容储物箱	chu ji kuo rong chu wu xiang	48
+初级扩容行囊	chu ji kuo rong xing nang	51
+刺杀弘义宗教头	ci sha hong yi zong jiao tou	8
+刺杀天道盟教头	ci sha tian dao meng jiao tou	7
+大浪淘沙	da lang tao sha	19
+大理	da li	60
+防守天道盟总舵	fang shou tian dao meng zong duo	12
+防守襄阳城	fang shou xiang yang cheng	15
+伏羲后人	fu xi hou ren	30
+丐帮	gai bang	62
+高级扩容储物箱	gao ji kuo rong chu wu xiang	46
+高级扩容行囊	gao ji kuo rong xing nang	49
+古墓	gu mu	59
+鬼蜮窟	gui yu ku	2
+归元丹	gui yuan dan	41
+国子监	guo zi jian	27
+弘义宗	hong yi zong	31
+皇榜任务	huang bang ren wu	11
+黄龙寨	huang long zhai	4
+慧根	hui gen	53
+回天丹	hui tian dan	44
+技能书	ji neng shu	35
+剑门山谷战场	jian men shan gu zhan chang	9
+江湖百晓生	jiang hu bai xiao sheng	28
+禁卫的试炼	jin wei de shi lian	29
+力道	li dao	56
+灵性	ling xing	52
+南蛮入侵	nan man ru qin	26
+内力	nei li	55
+气海灵壶	qi hai ling hu	34
+千年肉佛	qian nian rou fo	43
+全真	quan zhen	58
+世界首领	shi jie shou ling	23
+狮王争霸赛	shi wang zheng ba sai	16
+属性丹	shu xing dan	42
+桃花	tao hua	57
+体质	ti zhi	54
+天道盟	tian dao meng	32
+铁浮屠	tie fu tu	1
+顽童淘宝	wan tong tao bao	17
+围攻弘义宗总舵	wei gong hong yi zong zong duo	13
+武林宝藏	wu lin bao zang	24
+五龙丹	wu long dan	36
+物资争夺	wu zi zheng duo	10
+向心果	xiang xin guo	38
+新手村攻防战	xin shou cun gong fang zhan	18
+延寿丹	yan shou dan	37
+摇钱树	yao qian shu	25
+易筋丹	yi jin dan	40
+游侠传承	you xia chuan cheng	45
+元气丹	yuan qi dan	39
+运镖活动	yun biao huo dong	21
+阵营日常	zhen ying ri chang	14
+阵营运镖	zhen ying yun biao	6
+中级扩容储物箱	zhong ji kuo rong chu wu xiang	47
+中级扩容行囊	zhong ji kuo rong xing nang	50
+走火入魔	zou huo ru mo	33

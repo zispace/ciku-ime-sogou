@@ -1,0 +1,156 @@
+# 词库名称: 大话水浒
+# 词库分类: 其它
+# 词库描述: 【大话水浒】官方词库
+# 词条样例: 游戏术语、交易、师徒、加入帮派、建设任务、经营任务
+# 解析词数: 149
+# 解析异常: 0
+
+爱的种子	ai de zhong zi	76
+摆摊	bai tan	148
+摆摊查询	bai tan cha xun	145
+百万富翁	bai wan fu weng	68
+帮贡	bang gong	6
+帮派采集	bang pai cai ji	95
+帮派仓库	bang pai cang ku	133
+帮派令牌	bang pai ling pai	132
+宝宝	bao bao	1
+变身道具	bian shen dao ju	19
+材料	cai liao	32
+宠物技能	chong wu ji neng	99
+宠物升级	chong wu sheng ji	100
+宠物喂养	chong wu wei yang	98
+初心者	chu xin zhe	131
+春节活动	chun jie huo dong	58
+代言人活动	dai yan ren huo dong	69
+宕机补偿	dang ji bu chang	67
+倒计时奖励	dao ji shi jiang li	73
+点卡寄售	dian ka ji shou	36
+东郊	dong jiao	8
+都监密窟副本	dou jian mi ku fu ben	85
+端午节活动	duan wu jie huo dong	57
+儿童节活动	er tong jie huo dong	56
+发邮件	fa you jian	82
+防具	fang ju	30
+房屋购买	fang wu gou mai	115
+封印妖魔	feng yin yao mo	66
+功能家具	gong neng jia ju	113
+国庆节活动	guo qing jie huo dong	55
+贺彩	he cai	90
+黑券	hei quan	3
+红猫	hong mao	5
+皇室秘宝	huang shi mi bao	64
+回到未来	hui dao wei lai	80
+吉星	ji xing	2
+给予	ji yu	146
+加入帮派	jia ru bang pai	138
+家园采集	jia yuan cai ji	96
+家园任务	jia yuan ren wu	114
+建立帮派	jian li bang pai	139
+建设任务	jian she ren wu	137
+交易	jiao yi	147
+交子	jiao zi	14
+结伴同游	jie ban tong you	63
+结婚	jie hun	142
+经营任务	jing ying ren wu	136
+举报	ju bao	144
+蜡像瞻仰	la xiang zhan yang	116
+蓝猫	lan mao	4
+老带新	lao dai xin	91
+劳动节活动	lao dong jie huo dong	54
+绿林	lu lin	11
+每日占卜	mei ri zhan bu	78
+每周工资	mei zhou gong zi	65
+梦幻财富包	meng huan cai fu bao	74
+梦幻之旅	meng huan zhi lv	61
+密保卡	mi bao ka	35
+墨翟遗迹副本	mo di yi ji fu ben	87
+目标系统	mu biao xi tong	62
+跑商	pao shang	12
+配方学习	pei fang xue xi	134
+屏蔽加黑	ping bi jia hei	143
+七夕节活动	qi xi jie huo dong	53
+强化道具	qiang hua dao ju	26
+情人节活动	qing ren jie huo dong	52
+任务道具	ren wu dao ju	28
+入职任务	ru zhi ren wu	126
+三八节活动	san ba jie huo dong	51
+山寨攻打	shan zhai gong da	135
+圣诞节活动	sheng dan jie huo dong	50
+饰品	shi pin	29
+师徒	shi tu	141
+食物	shi wu	33
+收邮件	shou you jian	81
+水浒田径赛	shui hu tian jing sai	79
+水浒一日游	shui hu yi ri you	70
+死亡鬼穴副本	si wang gui xue fu ben	86
+太原城副本	tai yuan cheng fu ben	84
+桃园村副本	tao yuan cun fu ben	88
+特殊道具	te shu dao ju	23
+调皮的镜妖	tiao pi de jing yao	59
+纹章技能	wen zhang ji neng	16
+纹章装备	wen zhang zhuang bei	17
+物品绑定	wu pin bang ding	20
+武器	wu qi	31
+西郊	xi jiao	7
+昔日快活林的诱惑	xi ri kuai huo lin de you huo	77
+县令	xian ling	10
+镶嵌道具	xiang qian dao ju	25
+携带等级	xie dai deng ji	111
+新服冲级	xin fu chong ji	75
+星将副本	xing jiang fu ben	83
+星将豪宅	xing jiang hao zhai	117
+星将技能	xing jiang ji neng	120
+星将阶段	xing jiang jie duan	128
+星将膜拜	xing jiang mo bai	119
+星将任务	xing jiang ren wu	124
+星将挑战	xing jiang tiao zhan	118
+星将仙铺	xing jiang xian pu	60
+星石道具	xing shi dao ju	27
+寻路	xun lu	45
+押镖	ya biao	9
+岩洞密室副本	yan dong mi shi fu ben	89
+烟花盛会	yan hua sheng hui	71
+药品	yao pin	34
+药品制造	yao pin zhi zao	94
+野外采集	ye wai cai ji	97
+银两	yin liang	13
+英雄技能	ying xiong ji neng	121
+英雄阶段	ying xiong jie duan	129
+英雄挑战任务	ying xiong tiao zhan ren wu	125
+游戏术语	you xi shu yu	149
+愚人节活动	yu ren jie huo dong	49
+元宝商店	yuan bao shang dian	15
+元旦节活动	yuan dan jie huo dong	48
+元宵节活动	yuan xiao jie huo dong	47
+战斗阵形	zhan dou zhen xing	102
+召唤兽捕捉	zhao huan shou bu zhuo	109
+召唤兽合成	zhao huan shou he cheng	106
+召唤兽技能	zhao huan shou ji neng	110
+召唤兽进阶	zhao huan shou jin jie	107
+召唤兽炼化	zhao huan shou lian hua	105
+召唤兽训练	zhao huan shou xun lian	104
+召唤兽驯养	zhao huan shou xun yang	108
+召唤兽装备	zhao huan shou zhuang bei	103
+珍宝道具	zhen bao dao ju	24
+阵形技能	zhen xing ji neng	101
+职业大挑战	zhi ye da tiao zhan	72
+职业技能	zhi ye ji neng	122
+职业阶段	zhi ye jie duan	130
+制造配方	zhi zao pei fang	92
+中秋节活动	zhong qiu jie huo dong	46
+转生任务	zhuan sheng ren wu	123
+转生系统	zhuan sheng xi tong	127
+装备染色	zhuang bei ran se	18
+装备套装	zhuang bei tao zhuang	21
+装备修理	zhuang bei xiu li	22
+装备制造	zhuang bei zhi zao	93
+装饰家具	zhuang shi jia ju	112
+组队	zu dui	140
+坐骑捕捉	zuo qi bu zhuo	41
+坐骑购买	zuo qi gou mai	42
+坐骑技能	zuo qi ji neng	39
+坐骑骑术	zuo qi qi shu	43
+坐骑任务	zuo qi ren wu	40
+坐骑驯养	zuo qi xun yang	37
+坐骑种类	zuo qi zhong lei	44
+坐骑装备	zuo qi zhuang bei	38

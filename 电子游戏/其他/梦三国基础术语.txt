@@ -1,0 +1,37 @@
+# 词库名称: 梦三国基础术语
+# 词库分类: 其它
+# 词库描述: 梦三国基础术语
+# 词条样例: 开鸡、开鸟、守家、准备先手、集合中路、红杖
+# 解析词数: 30
+# 解析异常: 0
+
+倍击	bei ji	6
+打野	da ye	2
+带灯	dai deng	26
+带珠子	dai zhu zi	25
+等炎魔	deng yan mo	17
+分身	fen shen	8
+封野	feng ye	1
+红杖	hong zhang	12
+集合上路	ji he shang lu	20
+集合下路	ji he xia lu	18
+集合中路	ji he zhong lu	19
+开鸡	kai ji	30
+开鸟	kai niao	29
+控符	kong fu	16
+拉野	la ye	3
+买反隐	mai fan yin	27
+买眼	mai yan	28
+猛龙	meng long	7
+泣血	qi xue	9
+强杀	qiang sha	11
+烧刀	shao dao	5
+守家	shou jia	23
+羊刀	yang dao	14
+羊杖	yang zhang	13
+隐刀	yin dao	15
+永生	yong sheng	10
+有柱子	you zhu zi	24
+注意走位	zhu yi zou wei	21
+准备先手	zhun bei xian shou	22
+灼热	zhuo re	4

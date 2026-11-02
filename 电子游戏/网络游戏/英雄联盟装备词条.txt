@@ -1,0 +1,215 @@
+# 词库名称: 英雄联盟装备词条
+# 词库分类: 其它
+# 词库描述: 英雄联盟装备词条，包括一些平常我们称呼的词条
+# 词条样例: 扫描透镜、占卜宝珠、监视图腾、侦查守卫、大蓝、猎人的宽刃刀
+# 解析词数: 208
+# 解析异常: 0
+
+阿塔玛之戟	a ta ma zhi ji	54
+白剑	bai jian	184
+暴风之剑	bao feng zhi jian	92
+爆裂魔杖	bao lie mo zhang	147
+比尔吉沃特弯刀	bi er ji wo te wan dao	97
+冰川护甲	bing chuan hu jia	98
+冰脉护手	bing mai hu shou	13
+冰拳	bing quan	12
+冰霜女皇的旨令	bing shuang nv huang de zhi ling	79
+冰霜之锤	bing shuang zhi chui	8
+冰霜之心	bing shuang zhi xin	26
+冰霜之牙	bing shuang zhi ya	145
+布甲	bu jia	190
+布甲鞋	bu jia xie	132
+残暴	can bao	101
+残暴之力	can bao zhi li	102
+长剑	chang jian	185
+催化神石	cui hua shen shi	114
+大冰锤	da bing chui	7
+大红	da hong	186
+大剑	da jian	91
+大蓝	da lan	194
+大天使之杖	da tian shi zhi zhang	39
+打野刀	da ye dao	191
+蛋刀	dan dao	77
+灯笼	deng long	83
+电刀	dian dao	48
+洞察红宝石	dong cha hong bao shi	86
+洞察之石	dong cha zhi shi	156
+短剑	duan jian	183
+多兰之盾	duo lan zhi dun	171
+多兰之戒	duo lan zhi jie	179
+多兰之刃	duo lan zhi ren	172
+恶魔法典	e mo fa dian	149
+法穿棒	fa chuan bang	57
+法穿鞋	fa chuan xie	123
+法力药水	fa li yao shui	203
+法师之靴	fa shi zhi xue	124
+反曲之弓	fan qu zhi gong	139
+反伤甲	fan shang jia	61
+飞升护符	fei sheng hu fu	75
+锋刺	feng ci	108
+复活甲	fu huo jia	35
+负极斗篷	fu ji dou peng	162
+坩埚	gan guo	87
+干扰水晶	gan rao shui jing	70
+钢铁烈阳之匣	gang tie lie yang zhi xia	47
+高级侦察图腾	gao ji zhen cha tu teng	168
+高级真视图腾	gao ji zhen shi tu teng	170
+格斗手套	ge dou shou tao	176
+攻速鞋	gong su xie	140
+骨齿项链	gu chi xiang lian	157
+光明使者	guang ming shi zhe	63
+鬼书	gui shu	59
+鬼索的狂暴之刃	gui suo de kuang bao zhi ren	43
+海克斯科技枪刃	hai ke si ke ji qiang ren	5
+海克斯科技探测器	hai ke si ke ji tan ce qi	67
+海克斯科技左轮枪	hai ke si ke ji zuo lun qiang	119
+海克斯饮魔刀	hai ke si yin mo dao	100
+号令之旗	hao ling zhi qi	53
+和谐圣杯	he xie sheng bei	142
+黑切	hei qie	19
+黑色切割者	hei se qie ge zhe	22
+红叉	hong cha	31
+红水晶	hong shui jing	178
+红爪	hong zhao	158
+欢欣	huan xin	106
+幻影之舞	huan ying zhi wu	32
+黄叉	huang cha	120
+皇冠	huang guan	74
+黄书	huang shu	173
+回蓝牌	hui lan pai	196
+回血牌	hui xue pai	198
+火甲	huo jia	40
+基克的使徒	ji ke de shi tu	50
+疾行之靴	ji xing zhi xue	154
+加速	jia su	73
+家园卫士	jia yuan wei shi	105
+坚韧合剂	jian ren he ji	187
+监视图腾	jian shi tu teng	205
+金身	jin shen	10
+荆棘之甲	jing ji zhi jia	62
+精魄之石	jing po zhi shi	163
+净蚀	jing shi	104
+巨人腰带	ju ren yao dai	135
+巨神峰之擎	ju shen feng zhi qing	146
+军团圣盾	jun tuan sheng dun	80
+勘探者之戒	kan tan zhe zhi jie	137
+勘探者之刃	kan tan zhe zhi ren	138
+抗魔斗篷	kang mo dou peng	177
+科技枪	ke ji qiang	4
+狂怒灵药	kuang nu ling yao	166
+狂热	kuang re	121
+狂徒	kuang tu	28
+狂徒铠甲	kuang tu kai jia	29
+狂战士胫甲	kuang zhan shi jing jia	141
+兰德里的折磨	lan de li de zhe mo	25
+兰顿	lan dun	20
+兰顿之兆	lan dun zhi zhao	21
+蓝水晶	lan shui jing	175
+猎人的宽刃刀	lie ren de kuan ren dao	192
+凛冬之魄	lin dong zhi po	66
+灵风	ling feng	27
+灵巧披风	ling qiao pi feng	160
+卢安娜的飓风	lu an na de ju feng	51
+玛莫提乌斯之噬	ma mo ti wu si zhi shi	16
+麦瑞德之爪	mai rui de zhi zhao	159
+梅贾的窃魂卷	mei jia de qie hun juan	110
+米凯尔的坩埚	mi kai er de gan guo	88
+面具	mian ju	93
+灭世者的死亡之帽	mie shi zhe de si wang zhi mao	9
+冥火之拥	ming huo zhi yong	17
+明朗之靴	ming lang zhi xue	127
+魔抗鞋	mo kang xie	112
+莫雷洛秘典	mo lei luo mi dian	60
+魔宗	mo zong	65
+纳什之牙	na shi zhi ya	23
+鸟盾	niao dun	46
+女神之泪	nv shen zhi lei	164
+女妖面纱	nv yao mian sha	37
+破败王者之刃	po bai wang zhe zhi ren	14
+破碎幽灵之精魄	po sui you ling zhi jing po	68
+启示灵药	qi shi ling yao	165
+强化能量	qiang hua neng liang	126
+强化死亡	qiang hua si wang	134
+强化重力	qiang hua zhong li	136
+窃法之刃	qie fa zhi ren	181
+轻灵之靴	qing ling zhi xue	131
+轻语	qing yu	55
+燃烧宝石	ran shao bao shi	148
+忍者足具	ren zhe zu ju	133
+日炎斗篷	ri yan dou peng	41
+瑞格之灯	rui ge zhi deng	84
+瑞莱的冰晶节杖	rui lai de bing jing jie zhang	24
+三速鞋	san su xie	130
+三相之力	san xiang zhi li	2
+扫描透镜	sao miao tou jing	208
+杀人刀	sha ren dao	115
+杀人剑	sha ren jian	116
+杀人书	sha ren shu	109
+山岳之容	shan yue zhi rong	76
+上古钱币	shang gu qian bi	180
+神秘之剑	shen mi zhi jian	117
+神圣之剑	shen sheng zhi jian	64
+神谕精粹	shen yu jing cui	193
+神谕透镜	shen yu tou jing	169
+深渊权杖	shen yuan quan zhang	45
+生命药水	sheng ming yao shui	204
+圣物之盾	sheng wu zhi dun	182
+时光之仗	shi guang zhi zhang	30
+饰品	shi pin	207
+失真	shi zhen	107
+十字镐	shi zi gao	143
+守护天使	shou hu tian shi	36
+守护者的号角	shou hu zhe de hao jiao	125
+守望者铠甲	shou wang zhe kai jia	129
+双生暗影	shuang sheng an ying	69
+水晶瓶	shui jing ping	188
+水银饰带	shui yin shi dai	90
+水银弯刀	shui yin wan dao	3
+水银之靴	shui yin zhi xue	113
+斯塔缇可电刃	si ta ti ke dian ren	49
+死刑宣告	si xing xuan gao	82
+速度之靴	su du zhi xue	189
+锁子甲	suo zi jia	161
+贪婪之刃	tan lan zhi ren	150
+探索者的护臂	tan suo zhe de hu bi	122
+贪欲九头蛇	tan yu jiu tou she	6
+提亚马特	ti ya ma te	81
+统帅	tong shuai	85
+无尽之刃	wu jin zhi ren	1
+五速鞋	wu su xie	153
+巫妖之祸	wu yao zhi huo	18
+无用大棒	wu yong da bang	89
+吸血刀	xi xue dao	151
+吸血鬼节仗	xi xue gui jie zhang	152
+吸血枪	xi xue qiang	118
+蜥蜴长老之精魄	xi yi zhang lao zhi jing po	78
+仙女护符	xian nv hu fu	197
+小冰锤	xiao bing chui	103
+小兰顿	xiao lan dun	128
+小绿甲	xiao lv jia	33
+虚空之杖	xu kong zhi zhang	58
+喧哗	xuan hua	95
+雅典娜的邪恶圣杯	ya dian na de xie e sheng bei	44
+眼石	yan shi	155
+羊刀	yang dao	42
+耀光	yao guang	111
+饮魔刀	yin mo dao	99
+饮血剑	yin xue jian	15
+幽魂斗篷	you hun dou peng	96
+幽魂面具	you hun mian ju	94
+幽梦之灵	you meng zhi ling	38
+游牧民印章	you mu min yin zhang	144
+远古深渊之精魄	yuan gu shen yuan zhi jing po	72
+远古意志	yuan gu yi zhi	71
+远见宝珠	yuan jian bao zhu	167
+增幅典籍	zeng fu dian ji	174
+占卜宝珠	zhan bu bao zhu	206
+侦查守卫	zhen cha shou wei	202
+振奋铠甲	zhen fen kai jia	34
+真视守卫	zhen shi shou wei	201
+真眼	zhen yan	200
+智慧合剂	zhi hui he ji	195
+智慧末刃	zhi hui mo ren	52
+治疗宝珠	zhi liao bao zhu	199
+中娅沙漏	zhong ya sha lou	11
+最后的轻语	zui hou de qing yu	56

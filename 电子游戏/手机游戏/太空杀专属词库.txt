@@ -1,0 +1,275 @@
+# 词库名称: 太空杀专属词库
+# 词库分类: 其他
+# 词库描述: 太空杀专属词库
+# 词条样例: 嘿嘿海南、我们的派对、无限派对、巨人网络、巨人、三鬼
+# 解析词数: 268
+# 解析异常: 0
+
+白板	bai ban	172
+白票	bai piao	19
+保不保	bao bu bao	121
+保人	bao ren	120
+报团	bao tuan	186
+变鸡腿	bian ji tui	23
+变腿	bian tui	22
+不开刀	bu kai dao	210
+踩人	cai ren	154
+场外	chang wai	117
+冲票	chong piao	143
+穿身份	chuan shen fen	148
+船员	chuan yuan	79
+船员阵营	chuan yuan zhen ying	78
+带刀好人	dai dao hao ren	170
+带节奏	dai jie zou	146
+单鬼	dan gui	256
+单鬼局	dan gui ju	255
+单面	dan mian	3
+单面人	dan mian ren	2
+单走	dan zou	187
+挡刀	dang dao	53
+底牌	di pai	177
+点刀	dian dao	214
+点鬼	dian gui	217
+点魔术	dian mo shu	25
+点魔术师	dian mo shu shi	24
+点球	dian qiu	30
+叠刀	die dao	212
+对冲	dui chong	142
+对跳	dui tiao	150
+反死	fan si	12
+反弹	fan tan	13
+放逐	fang zhu	216
+分票	fen piao	133
+共边	gong bian	85
+共边发言	gong bian fa yan	128
+工程	gong cheng	67
+工程师	gong cheng shi	66
+管道	guan dao	60
+管道工	guan dao gong	59
+光巨	guang ju	31
+光之巨人	guang zhi ju ren	32
+鬼坑	gui keng	156
+归票	gui piao	145
+归票位	gui piao wei	137
+鬼在场	gui zai chang	251
+国王	guo wang	28
+悍跳	han tiao	149
+好链子	hao lian zi	162
+号票	hao piao	144
+嘿嘿	hei hei	265
+嘿嘿海南	hei hei hai nan	263
+嘿嘿太空杀	hei hei tai kong sha	264
+黑客	hei ke	56
+红名警长	hong ming jing zhang	171
+后置位	hou zhi wei	139
+互保	hu bao	122
+互踩	hu cai	153
+划水	hua shui	129
+划水发言	hua shui fa yan	130
+换鬼	huan gui	95
+换票	huan piao	11
+换票师	huan piao shi	10
+换人	huan ren	9
+回溯	hui su	15
+会议	hui yi	201
+灰原	hui yuan	38
+灰原哀	hui yuan ai	37
+混刀	hun dao	211
+鸡腿	ji tui	198
+假任务	jia ren wu	188
+监控	jian kong	204
+捡球	jian qiu	100
+江户川柯南	jiang hu chuan ke nan	49
+焦点位	jiao dian wei	134
+交秒	jiao miao	65
+紧急	jin ji	196
+紧急任务	jin ji ren wu	197
+金水	jin shui	160
+警长	jing zhang	34
+救人	jiu ren	70
+巨人	ju ren	259
+巨人网络	ju ren wang luo	260
+卡刀	ka dao	104
+卡灯	ka deng	234
+卡电	ka dian	235
+卡反应	ka fan ying	236
+卡花	ka hua	242
+卡紧急	ka jin ji	244
+卡上面	ka shang mian	240
+卡通讯	ka tong xun	233
+卡下面	ka xia mian	239
+卡氧气	ka yang qi	243
+卡右面	ka you mian	238
+卡左面	ka zuo mian	237
+开场	kai chang	116
+开刀	kai dao	209
+开灯	kai deng	190
+开灯牌	kai deng pai	189
+开会	kai hui	250
+扛出	kang chu	124
+扛赌	kang du	126
+扛票	kang piao	125
+扛推	kang tui	123
+拷人	kao ren	5
+拷问	kao wen	6
+磕了	ke le	101
+柯南	ke nan	50
+磕头	ke tou	102
+坑位	keng wei	158
+控场	kong chang	87
+控票	kong piao	86
+拉会	la hui	249
+拉铃	la ling	248
+狼互保	lang hu bao	119
+狼坑	lang keng	157
+老兵	lao bing	14
+链子	lian zi	163
+猎人	lie ren	68
+领任务	ling ren wu	166
+路线	lu xian	82
+毛利	mao li	44
+毛利兰	mao li lan	43
+没中	mei zhong	105
+面板	mian ban	202
+面吃	mian chi	207
+面刀	mian dao	208
+面吞	mian tun	206
+秒修	miao xiu	64
+魔术	mo shu	27
+魔术师	mo shu shi	26
+末置位	mo zhi wei	138
+哪吒	ne zha	21
+内置位	nei zhi wei	136
+内置位开刀	nei zhi wei kai dao	200
+拍灯	pai deng	245
+拍会	pai hui	247
+排坑	pai keng	127
+拍铃	pai ling	246
+拍身份	pai shen fen	152
+盘鸡腿	pan ji tui	181
+盘人	pan ren	185
+盘任务	pan ren wu	182
+盘身份	pan shen fen	184
+盘信息	pan xin xi	183
+碰瓷	peng ci	103
+碰我	peng wo	33
+拼刀	pin dao	92
+平票	ping piao	132
+前置位	qian zhi wei	140
+枪毙	qiang bi	4
+强排	qiang pai	81
+侵入	qin ru	55
+情报	qing bao	77
+情报员	qing bao yuan	75
+拳人	quan ren	42
+拳我	quan wo	41
+容错坑	rong cuo keng	155
+三鬼	san gui	254
+三鬼局	san gui ju	253
+三鬼在场	san gui zai chang	252
+上不上	shang bu shang	179
+上高	shang gao	178
+上高速	shang gao su	180
+上身	shang shen	94
+烧票	shao piao	20
+烧死	shao si	98
+身份作差	shen fen zuo cha	175
+身份作好	shen fen zuo hao	176
+深水	shen shui	131
+时间之主	shi jian zhi zhu	17
+时主	shi zhu	16
+守望	shou wang	62
+守望者	shou wang zhe	61
+守卫	shou wei	57
+数据库	shu ju ku	115
+双鬼	shuang gui	258
+双鬼局	shuang gui ju	257
+顺出	shun chu	141
+顺刀	shun dao	91
+他是鬼我买单	ta shi gui wo mai dan	88
+泰国傻	tai guo sha	267
+太空杀	tai kong sha	266
+太空行动	tai kong xing dong	268
+谈判	tan pan	80
+弹死	tan si	97
+探员	tan yuan	51
+天眼	tian yan	112
+跳身份	tiao shen fen	151
+铁鬼	tie gui	173
+铁好	tie hao	174
+贴脸	tie lian	118
+拖鸡腿	tuo ji tui	69
+外置位	wai zhi wei	135
+外置位开刀	wai zhi wei kai dao	199
+喂药	wei yao	36
+唯一	wei yi	164
+唯一任务	wei yi ren wu	165
+位置	wei zhi	84
+我刀的	wo dao de	218
+卧底	wo di	8
+我卡的	wo ka de	231
+我卡的灯	wo ka de deng	220
+我卡的电	wo ka de dian	221
+我卡的反应	wo ka de fan ying	222
+我卡的花	wo ka de hua	228
+我卡的紧急	wo ka de jin ji	230
+我卡的上面	wo ka de shang mian	226
+我卡的通讯	wo ka de tong xun	219
+我卡的下面	wo ka de xia mian	225
+我卡的氧气	wo ka de yang qi	229
+我卡的右面	wo ka de you mian	224
+我卡的左面	wo ka de zuo mian	223
+我们的派对	wo men de pai dui	262
+我修的上面	wo xiu de shang mian	192
+我修的下面	wo xiu de xia mian	191
+我修的右面	wo xiu de you mian	193
+我修的左面	wo xiu de zuo mian	194
+我捉的	wo zhuo de	232
+我捉的鬼	wo zhuo de gui	227
+无人机	wu ren ji	205
+武士	wu shi	54
+武术	wu shu	46
+武术家	wu shu jia	45
+无限派对	wu xian pai dui	261
+下蛋	xia dan	96
+下人	xia ren	167
+小脑	xiao nao	99
+心电	xin dian	203
+修紧急	xiu jin ji	195
+验人	yan ren	73
+药剂	yao ji	40
+药剂师	yao ji shi	39
+一次	yi ci	113
+一次性	yi ci xing	114
+一换一	yi huan yi	90
+医生	yi sheng	71
+一一	yi yi	89
+勇者	yong zhe	35
+有刀	you dao	215
+诱饵	you er	18
+预言	yu yan	74
+预言家	yu yan jia	72
+狱卒	yu zu	7
+脏链子	zang lian zi	161
+炸管道	zha guan dao	58
+招架	zhao jia	52
+找球	zhao qiu	29
+侦探	zhen tan	63
+真心换真心	zhen xin huan zhen xin	93
+指人	zhi ren	48
+中大奖	zhong da jiang	109
+中奖	zhong jiang	108
+中立以上	zhong li yi shang	169
+中立以下	zhong li yi xia	168
+中没	zhong mei	106
+中没中	zhong mei zhong	107
+主控	zhu kong	111
+主控台	zhu kong tai	110
+追踪	zhui zong	47
+捉鬼	zhuo gui	241
+自猜	zi cai	1
+自刀自爆	zi dao zi bao	213
+自证	zi zheng	159
+走位	zou wei	83
+做任务	zuo ren wu	76
+坐实	zuo shi	147

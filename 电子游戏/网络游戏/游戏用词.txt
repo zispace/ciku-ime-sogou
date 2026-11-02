@@ -1,0 +1,12 @@
+# 词库名称: 游戏用词
+# 词库分类: 自由幻想
+# 词库描述: 游戏打字快捷使用
+# 词条样例: 末曰剧场、巨人城废墟、林冫中、夜幕山庄、巨人城
+# 解析词数: 5
+# 解析异常: 0
+
+巨人城	ju ren cheng	1
+巨人城废墟	ju ren cheng fei xu	4
+林冫中	lin bing zhong	3
+末曰剧场	mo yue ju chang	5
+夜幕山庄	ye mu shan zhuang	2

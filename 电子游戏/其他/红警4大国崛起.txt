@@ -1,0 +1,13 @@
+# 词库名称: 红警4大国崛起
+# 词库分类: 网络游戏
+# 词库描述: 游戏词条
+# 词条样例: 赤红风暴、基座、行星堡垒、石像鬼、盖尔
+# 解析词数: 6
+# 解析异常: 0
+
+赤红风暴	chi hong feng bao	5
+盖尔	gai er	1
+基座	ji zuo	3
+竞技场	jing ji chang	6
+石像鬼	shi xiang gui	4
+行星堡垒	xing xing bao lei	2

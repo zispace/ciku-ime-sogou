@@ -1,0 +1,22 @@
+# 词库名称: 奥比岛
+# 词库分类: 其它
+# 词库描述: 奥比岛的朋友们来吧，不用愁没有奥比啦
+# 词条样例: 凤娃、淘宝街、绝版、叮咚小溪、潘潘
+# 解析词数: 15
+# 解析异常: 0
+
+奥币	ao bi	13
+奥比岛	ao bi dao	15
+奥比广场	ao bi guang chang	8
+白天鹅	bai tian e	3
+刺毛狮	ci mao shi	4
+叮咚小溪	ding dong xiao xi	6
+凤娃	feng wa	12
+金币	jin bi	10
+九天凤凰	jiu tian feng huang	5
+绝版	jue ban	1
+潘潘	pan pan	9
+扫帚鸡	sao zhou ji	2
+淘宝街	tao bao jie	7
+小精灵	xiao jing ling	11
+小耶	xiao ye	14

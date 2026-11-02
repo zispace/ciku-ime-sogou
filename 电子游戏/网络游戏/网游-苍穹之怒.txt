@@ -1,0 +1,21 @@
+# 词库名称: 网游-苍穹之怒
+# 词库分类: 其它
+# 词库描述: 《苍穹之怒》是金山2011年推出的全新2D西方魔幻MMORPG力作。
+# 词条样例: 碧落大陆、飞翔、战士、黄泉大陆、瞬移
+# 解析词数: 14
+# 解析异常: 0
+
+奔袭	ben xi	14
+碧落大陆	bi luo da lu	13
+苍茫大陆	cang mang da lu	12
+法师	fa shi	11
+飞翔	fei xiang	10
+黄泉大陆	huang quan da lu	9
+机甲	ji jia	8
+炼金	lian jin	7
+魔法	mo fa	6
+瞬移	shun yi	5
+巫师	wu shi	4
+巫术	wu shu	3
+隐身	yin shen	2
+战士	zhan shi	1

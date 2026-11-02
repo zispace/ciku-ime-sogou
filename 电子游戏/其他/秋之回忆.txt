@@ -1,0 +1,267 @@
+# 词库名称: 秋之回忆
+# 词库分类: 其它
+# 词库描述: 秋之回忆系列常用词语
+# 词条样例: 阿保刚、稻穗铃、雨宫耕作、绫园学院、市井清孝、秋之回忆
+# 解析词数: 260
+# 解析异常: 0
+
+阿保刚	a bao gang	257
+安本亨	an ben heng	45
+安部理一郎	an bu li yi lang	53
+岸尾大辅	an wei da fu	132
+白河静流	bai he jing liu	103
+白河萤	bai he ying	104
+百瀬环	bai lai huan	87
+白鸟由里	bai niao you li	156
+白石凉子	bai shi liang zi	143
+白玉为何伊人相问	bai yu wei he yi ren xiang wen	123
+浜咲学园	bang xiao xue yuan	244
+浜咲站	bang xiao zhan	185
+保健室	bao jian shi	203
+北原那由多	bei yuan na you duo	89
+本条理人	ben tiao li ren	250
+彼方	bi fang	15
+比婆猿人	bi po yuan ren	191
+布里丹的驴子	bu li dan de lv zi	118
+彩花	cai hua	25
+柴田太郎	chai tian tai lang	57
+朝风庄	chao feng zhuang	179
+澄空	cheng kong	20
+澄空町	cheng kong ding	176
+澄空公园	cheng kong gong yuan	189
+澄空学园	cheng kong xue yuan	106
+持田康之	chi tian kang zhi	34
+池泽春菜	chi ze chun cai	166
+川本拓	chuan ben tuo	248
+川澄绫子	chuan cheng ling zi	155
+春人	chun ren	9
+春日结乃	chun ri jie nai	62
+凑都子	cou dou zi	86
+村田治	cun tian zhi	38
+大门寺爷爷	da men si ye ye	107
+大原広行	da yuan guang xing	41
+打越	da yue	4
+打越钢太郎	da yue gang tai lang	58
+稻穗铃	dao sui ling	254
+稻穗信	dao sui xin	108
+登波离桥	deng bo li qiao	237
+登波离桥传说	deng bo li qiao chuan shuo	215
+地主神社	di zhu shen she	192
+店长	dian zhang	151
+町田中尉	ding tian zhong wei	236
+东映太秦映画村	dong ying tai qin ying hua cun	195
+儿玉响	er yu xiang	88
+飞世巴	fei shi ba	101
+飞世淳	fei shi chun	210
+飞田扉	fei tian fei	83
+福井裕佳梨	fu jing yu jia li	158
+福利社	fu li she	205
+福山润	fu shan run	159
+高瀬伸	gao lai shen	56
+高桥美佳子	gao qiao mei jia zi	154
+根本幸多	gen ben xing duo	125
+宫崎羽衣	gong qi yu yi	127
+宫田利枝	gong tian li zhi	211
+宫田幸季	gong tian xing ji	149
+鼓堂诗名	gu tang shi ming	29
+观岛香月	guan dao xiang yue	69
+馆山绿	guan shan lv	50
+桧月彩花	gui yue cai hua	114
+海胆面包	hai dan mian bao	204
+荷岛深步	he dao shen bu	91
+荷岛音绪	he dao yin xu	92
+河合春人	he he chun ren	74
+河合久美	he he jiu mei	169
+黒峰澄一	hei feng cheng yi	42
+黑须彼方	hei xu bi fang	93
+后藤邑子	hou teng yi zi	129
+后夜祭	hou ye ji	221
+花祭果凛	hua ji guo lin	78
+黄金海	huang jin hai	177
+会长	hui zhang	2
+榎本温子	jia ben wen zi	145
+加贺正午	jia he zheng wu	94
+嘉神川克罗艾	jia shen chuan ke luo ai	64
+健部伸明	jian bu shen ming	43
+间岛淳司	jian dao chun si	160
+江之电	jiang zhi dian	187
+今坂唯笑	jin ban wei xiao	113
+金阁寺	jin ge si	194
+静流	jing liu	19
+鲸晴久	jing qing jiu	40
+井上奈奈	jing shang nai nai	138
+菊池志穗	ju chi zhi sui	163
+烤章鱼丸	kao zhang yu wan	212
+瀬尾凉一	lai wei liang yi	35
+蓝之丘第二中学	lan zhi qiu di er zhong xue	247
+莉莉丝	li li si	6
+丽莎凯西福斯特	li sha kai xi fu si te	30
+利田优子	li tian you zi	170
+力丸真红郎	li wan zhen hong lang	84
+栗子精	li zi jing	201
+林直孝	lin zhi xiao	46
+林中寺女子高校	lin zhong si nv zi gao xiao	225
+铃代黎音	ling dai li yin	63
+陵祈	ling qi	82
+绫园学院	ling yuan xue yuan	242
+榴梿面包	liu lian mian bao	188
+龙恋之钟	long lian zhi zhong	184
+芦鹿岛烟火大会	lu lu dao yan huo da hui	245
+芦鹿电	lu lu dian	209
+露天风吕	lu tian feng lv	190
+鹭泽一蹴	lu ze yi cu	80
+鹭泽缘	lu ze yuan	81
+罗萨克	luo sa ke	174
+啰嗦大婶	luo suo da shen	197
+绿犬	lv quan	47
+马场卓也	ma chang zhuo ye	39
+麻寻	ma xun	8
+美奈裳	mei nai shang	22
+鸣海沙子	ming hai sha zi	90
+名家佳织	ming jia jia zhi	136
+明日香	ming ri xiang	7
+木瀬步	mu lai bu	75
+那须惠	na xu hui	172
+那由多	na you duo	11
+南里侑香	nan li you xiang	162
+南燕	nan yan	102
+南云霞	nan yun xia	27
+平安神宫	ping an shen gong	207
+平野绫	ping ye ling	130
+七件不可思议之事	qi jian bu ke si yi zhi shi	214
+浅野琉璃	qian ye liu li	168
+千叶纱子	qian ye sha zi	164
+浅野真澄	qian ye zhen cheng	153
+千羽谷	qian yu gu	232
+千羽谷大学	qian yu gu da xue	243
+千羽谷公园	qian yu gu gong yuan	216
+千羽谷真午育幼院	qian yu gu zhen wu yu you yuan	213
+秦宽博	qin kuan bo	44
+芹泽直树	qin ze zhi shu	32
+青峰大学	qing feng da xue	230
+清水爱	qing shui ai	157
+清水寺	qing shui si	196
+秋津神奈	qiu jin shen nai	61
+秋之回忆	qiu zhi hui yi	260
+群田真雪	qun tian zhen xue	36
+忍耐猫	ren nai mao	206
+日名明日香	ri ming ming ri xiang	72
+日明熊介	ri ming xiong jie	134
+日暮茶坊	ri mu cha fang	55
+日暮庄	ri mu zhuang	233
+若林健	ruo lin jian	222
+三浦洋晃	san pu yang huang	49
+三上智也	san shang zhi ye	115
+桑谷夏子	sang gu xia zi	137
+扫晴娘	sao qing niang	120
+森久保祥太郎	sen jiu bao xiang tai lang	140
+纱代玲	sha dai ling	76
+沙子	sha zi	12
+山本麻里安	shan ben ma li an	173
+少女的祈祷	shao nv de qi dao	116
+深步	shen bu	13
+市川和弘	shi chuan he hong	33
+市井清孝	shi jing qing xiao	256
+诗音	shi yin	23
+石原绘理子	shi yuan hui li zi	147
+寿寿奈鹰乃	shou shou nai ying nai	100
+双海诗音	shuang hai shi yin	111
+水上云霄飞车	shui shang yun xiao fei che	198
+水树奈奈	shui shu nai nai	167
+私立千羽谷第一高校	si li qian yu gu di yi gao xiao	234
+私立仁成高校	si li ren cheng gao xiao	235
+松来未佑	song lai wei you	161
+松尾幸弘	song wei xing hong	181
+藤川少年合唱团	teng chuan shao nian he chang tuan	241
+藤川市立护士专业学校	teng chuan shi li hu shi zhuan ye xue xiao	231
+藤原雅	teng yuan ya	79
+藤原佑规	teng yuan you gui	126
+藤泽市市民会馆	teng ze shi shi min hui guan	186
+笹成稀多郎	ti cheng xi duo lang	52
+天川千夏	tian chuan qian xia	28
+田村由加利	tian cun you jia li	171
+田中理惠	tian zhong li hui	128
+田中一太郎	tian zhong yi tai lang	85
+托托	tuo tuo	1
+苇乃义隆	wei nai yi long	37
+唯笑	wei xiao	24
+文诚堂	wen cheng tang	178
+文化祭	wen hua ji	239
+雾岛克也	wu dao ke ye	208
+雾岛淑子	wu dao shu zi	142
+雾岛小夜美	wu dao xiao ye mei	109
+舞方香菜	wu fang xiang cai	96
+西川真音	xi chuan zhen yin	48
+蟋蟀刨冰	xi shuai bao bing	238
+霞河由美	xia he you mei	146
+夏目漱石	xia mu shu shi	117
+仙堂麻寻	xian tang ma xun	73
+香蕉纳豆面包	xiang jiao na dou mian bao	240
+想君	xiang jun	224
+相摩望	xiang mo wang	98
+相摩希	xiang mo xi	99
+相摩希望	xiang mo xi wang	97
+湘南海岸公园	xiang nan hai an gong yuan	180
+箱崎智纱	xiang qi zhi sha	65
+向日葵小组的清洗	xiang ri kui xiao zu de qing xi	199
+翔太	xiang tai	17
+想演	xiang yan	217
+小津修司	xiao jin xiu si	70
+小林沙苗	xiao lin sha miao	148
+小林由美子	xiao lin you mei zi	144
+小尾元政	xiao wei yuan zheng	220
+小夜美	xiao ye mei	21
+新名彩乃	xin ming cai nai	131
+星恋之丘	xing lian zhi qiu	183
+星月织姬	xing yue zhi ji	31
+熊介	xiong jie	141
+修学旅行	xiu xue lv xing	229
+雪萤	xue ying	226
+岩田光央	yan tian guang yang	150
+野川樱	ye chuan ying	139
+野乃原叶夜	ye nai yuan ye ye	77
+伊波健	yi bo jian	105
+伊吹美奈裳	yi chui mei nai shang	110
+一蹴	yi cu	10
+伊势物语	yi shi wu yu	124
+一条秋名	yi tiao qiu ming	71
+银阁寺	yin ge si	193
+音绪	yin xu	14
+音羽香	yin yu xiang	112
+樱峰第二中学	ying feng di er zhong xue	246
+樱峰町	ying feng ding	175
+樱峰站	ying feng zhan	182
+樱井孝宏	ying jing xiao hong	133
+鹰乃	ying nai	18
+游乐中心	you le zhong xin	200
+羽根秀巳	yu gen xiu si	252
+雨宫耕作	yu gong geng zuo	255
+雨宫瑞穗	yu gong rui sui	67
+远峰莉莉丝	yuan feng li li si	66
+愿如此露与君共逝	yuan ru ci lu yu jun gong shi	122
+月冈海	yue gang hai	249
+月冈阳	yue gang yang	253
+在原业平	zai yuan ye ping	121
+早蕨美海	zao jue mei hai	68
+泽城美雪	ze cheng mei xue	152
+折鹤	zhe he	219
+真午儿童乐园	zhen wu er tong le yuan	227
+正午	zheng wu	16
+志仓千代丸	zhi cang qian dai wan	258
+智纱	zhi sha	5
+智也	zhi ye	26
+冢本志雄	zhong ben zhi xiong	60
+中断的胶片	zhong duan de jiao pian	223
+中目町	zhong mu ding	202
+中森翔太	zhong sen xiang tai	95
+仲西环	zhong xi huan	165
+中泽	zhong ze	3
+中泽工	zhong ze gong	51
+竹取物语	zhu qu wu yu	119
+奏云祭	zou yun ji	228
+卒业	zu ye	218
+佐贺亨	zuo he heng	59
+佐久间丽	zuo jiu jian li	135
+佐佐俊一	zuo zuo jun yi	251
+佐佐木睦美	zuo zuo mu mu mei	259
+佐佐木智宏	zuo zuo mu zhi hong	54

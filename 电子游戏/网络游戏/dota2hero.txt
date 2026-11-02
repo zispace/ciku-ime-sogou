@@ -1,0 +1,107 @@
+# 词库名称: dota2 hero
+# 词库分类: 其它
+# 词库描述: all hero
+# 词条样例: 矮人直升机、暗影恶魔、半人马战行者、变体精灵、敌法师、风行者
+# 解析词数: 100
+# 解析异常: 0
+
+艾欧	ai ou	99
+矮人直升机	ai ren zhi sheng ji	100
+暗夜魔王	an ye mo wang	98
+暗影恶魔	an ying e mo	97
+暗影萨满	an ying sa man	96
+半人马战行者	ban ren ma zhan xing zhe	95
+蝙蝠骑士	bian fu qi shi	93
+变体精灵	bian ti jing ling	92
+编织者	bian zhi zhe	94
+不朽尸王	bu xiu shi wang	91
+潮汐猎人	chao xi lie ren	90
+沉默术士	chen mo shu shi	89
+戴泽	dai ze	88
+德鲁伊	de lu yi	87
+敌法师	di fa shi	86
+伐木机	fa mu ji	84
+发条技师	fa tiao ji shi	85
+风暴之灵	feng bao zhi ling	83
+风行者	feng xing zhe	82
+复仇之魂	fu chou zhi hun	80
+斧王	fu wang	81
+干扰者	gan rao zhe	79
+钢背兽	gang bei shou	78
+光之守卫	guang zhi shou wei	77
+哈斯卡	ha si ka	76
+撼地者	han di zhe	75
+黑暗贤者	hei an xian zhe	74
+幻影长矛手	huan ying chang mao shou	72
+幻影刺客	huan ying ci ke	73
+混沌骑士	hun dun qi shi	71
+祸乱之源	huo luan zhi yuan	70
+极寒幽魂	ji han you hun	69
+杰奇洛	jie qi luo	68
+酒仙	jiu xian	67
+剧毒术士	ju du shu shi	63
+狙击手	ju ji shou	66
+巨魔战将	ju mo zhan jiang	65
+巨牙海民	ju ya hai min	64
+克林克兹	ke lin ke zi	62
+骷髅王	ku lou wang	61
+昆卡	kun ka	60
+拉比克	la bi ke	59
+拉席克	la xi ke	58
+莱恩	lai en	57
+狼人	lang ren	56
+莉娜	li na	54
+力丸	li wan	55
+炼金术士	lian jin shu shi	53
+裂魂人	lie hun ren	52
+龙骑士	long qi shi	51
+露娜	lu na	50
+马格纳斯	ma ge na si	49
+美杜莎	mei du sha	48
+魅惑魔女	mei huo mo nv	47
+米波	mi bo	45
+米拉娜	mi la na	44
+谜团	mi tuan	46
+冥界亚龙	ming jie ya long	43
+殁境神蚀者	mo jing shen shi zhe	41
+末日使者	mo ri shi zhe	42
+娜迦海妖	na jia hai yao	40
+帕格纳	pa ge na	39
+帕吉	pa ji	38
+帕克	pa ke	37
+祈求者	qi qiu zhe	36
+全能骑士	quan neng qi shi	35
+沙王	sha wang	34
+上古巨神	shang gu ju shen	32
+赏金猎人	shang jin lie ren	33
+圣堂刺客	sheng tang ci ke	31
+噬魂鬼	shi hun gui	29
+食人魔魔法师	shi ren mo mo fa shi	30
+兽王	shou wang	28
+树精卫士	shu jing wei shi	26
+术士	shu shi	27
+水晶室女	shui jing shi nv	25
+斯拉达	si la da	23
+斯拉克	si la ke	22
+死亡先知	si wang xian zhi	20
+斯温	si wen	21
+司夜刺客	si ye ci ke	24
+剃刀	ti dao	19
+天怒法师	tian nu fa shi	18
+痛苦女王	tong ku nv wang	17
+维萨吉	wei sa ji	16
+瘟疫法师	wen yi fa shi	15
+巫妖	wu yao	14
+巫医	wu yi	13
+先知	xian zhi	12
+小小	xiao xiao	11
+熊战士	xiong zhan shi	10
+修补匠	xiu bu jiang	9
+虚空假面	xu kong jia mian	8
+血魔	xue mo	7
+影魔	ying mo	6
+幽鬼	you gui	5
+育母蜘蛛	yu mu zhi zhu	4
+宙斯	zhou si	3
+主宰	zhu zai	2
+卓尔游侠	zhuo er you xia	1

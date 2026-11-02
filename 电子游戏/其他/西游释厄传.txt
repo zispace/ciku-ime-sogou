@@ -1,0 +1,156 @@
+# 词库名称: 西游释厄传
+# 词库分类: 其它
+# 词库描述: 西游释厄传游戏中的道具、技能等词汇
+# 词条样例: 西游释厄传、八卦石、白象王、宝珠、车迟国智渊寺、定风珠
+# 解析词数: 149
+# 解析异常: 0
+
+傲世三国	ao shi san guo	46
+八卦石	ba gua shi	145
+芭蕉洞	ba jiao dong	147
+八戒	ba jie	146
+霸王击鼎	ba wang ji ding	13
+百步穿杨	bai bu chuan yang	22
+白鹤亮翅	bai he liang chi	31
+白象王	bai xiang wang	144
+百眼魔	bai yan mo	143
+宝珠	bao zhu	142
+冰扇	bing shan	141
+补气包	bu qi bao	140
+藏伏崩原	cang fu beng yuan	24
+车迟国	che chi guo	139
+车迟国智渊寺	che chi guo zhi yuan si	138
+大鹏王	da peng wang	137
+大鹏展翅	da peng zhan chi	33
+道具选单	dao ju xuan dan	136
+倒转昆仑	dao zhuan kun lun	30
+地煞功	di sha gong	135
+定风珠	ding feng zhu	134
+独劈华山	du pi hua shan	23
+饿虎扑羊	e hu pu yang	38
+翻雷滚天	fan lei gun tian	11
+翻云崩	fan yun beng	27
+放血器	fang xie qi	133
+飞龙追日	fei long zhui ri	29
+飞燕回廊	fei yan hui lang	7
+风卷残云	feng juan can yun	10
+风云再起	feng yun zai qi	48
+符咒	fu zhou	132
+攻击	gong ji	131
+钩子	gou zi	130
+海胆王	hai dan wang	129
+寒冰掌	han bing zhang	128
+合体技	he ti ji	127
+红孩儿	hong hai er	126
+后羿射日	hou yi she ri	16
+呼风唤雨	hu feng huan yu	15
+虎力仙	hu li xian	124
+葫芦	hu lu	125
+黄石公	huang shi gong	2
+回风扫叶	hui feng sao ye	41
+回力刀	hui li dao	123
+回旋镖	hui xuan biao	121
+回旋刀	hui xuan dao	122
+火把	huo ba	120
+火龙	huo long	119
+火扇	huo shan	118
+火属性	huo shu xing	117
+火焰山	huo yan shan	116
+火焰山芭蕉洞	huo yan shan ba jiao dong	115
+火云刀	huo yun dao	114
+火云洞	huo yun dong	113
+集气	ji qi	112
+金蝉长老	jin chan zhang lao	111
+金刚咒	jin gang zhou	110
+金角王	jin jiao wang	109
+金属性	jin shu xing	108
+金鱼精	jin yu jing	107
+亢龙有悔	kang long you hui	40
+枯松涧	ku song jian	106
+枯松涧火云洞	ku song jian huo yun dong	105
+狂风式	kuang feng shi	39
+狂龙出海	kuang long chu hai	42
+雷电戟	lei dian ji	104
+雷霆万钧	lei ting wan jun	17
+李广射虎	li guang she hu	21
+莲花洞	lian hua dong	103
+龙马	long ma	102
+龙女	long nv	101
+龙珠	long zhu	100
+鹿力仙	lu li xian	99
+乱世枭雄	luan shi xiao xiong	47
+蛮牛式	man niu shi	37
+木属性	mu shu xing	98
+哪吒滚轮	ne zha gun lun	32
+牛魔王	niu mo wang	97
+牛神	niu shen	96
+盘丝洞	pan si dong	95
+盘丝岭	pan si ling	94
+盘丝岭盘丝洞	pan si ling pan si dong	93
+霹雳弹	pi li dan	92
+霹雳火	pi li huo	19
+平顶山	ping ding shan	91
+平顶山莲花洞	ping ding shan lian hua dong	90
+气功拳	qi gong quan	89
+乾坤宝剑	qian kun bao jian	88
+乾坤波动功	qian kun bo dong gong	87
+乾坤壶	qian kun hu	86
+钱鼠王	qian shu wang	85
+秦王鞭石	qin wang bian shi	12
+青狮王	qing shi wang	84
+三国战纪	san guo zhan ji	148
+三国战纪之龙藤天下	san guo zhan ji zhi long teng tian xia	44
+三藏	san zang	83
+神龙摆尾	shen long bai wei	35
+释厄剑	shi e jian	77
+时间宝物	shi jian bao wu	79
+狮驼洞	shi tuo dong	82
+狮驼岭	shi tuo ling	81
+狮驼岭狮驼洞	shi tuo ling shi tuo dong	80
+使用道具	shi yong dao ju	78
+水属性	shui shu xing	76
+水鱼之家	shui yu zhi jia	75
+瞬间无敌	shun jian wu di	74
+太清丹经	tai qing dan jing	3
+太清要术	tai qing yao shu	4
+踢云纵	ti yun zong	8
+天崩地裂	tian beng di lie	34
+天罡火	tian gang huo	73
+天女散花	tian nv san hua	9
+天舞三式	tian wu san shi	28
+跳跃	tiao yue	72
+通天河	tong tian he	71
+通天河水鱼之家	tong tian he shui yu zhi jia	70
+突木桩	tu mu zhuang	69
+土属性	tu shu xing	68
+腿踢	tui ti	67
+托塔	tuo ta	66
+万箭穿心	wan jian chuan xin	18
+危险回避技	wei xian hui bi ji	65
+无底洞	wu di dong	64
+悟净	wu jing	62
+悟空	wu kong	61
+无影刀	wu ying dao	63
+西游释厄传	xi you shi e chuan	149
+陷空山	xian kong shan	60
+陷空山无底洞	xian kong shan wu di dong	59
+仙人指路	xian ren zhi lu	25
+相同方向	xiang tong fang xiang	58
+邪凤乱舞	xie feng luan wu	43
+邪凤天炽	xie feng tian chi	45
+玄冰斧	xuan bing fu	57
+羊力仙	yang li xian	56
+夜叉探海	ye cha tan hai	36
+野火燎原	ye huo liao yuan	26
+野马分鬃	ye ma fen zong	20
+银角王	yin jiao wang	55
+隐身术	yin shen shu	54
+远距离攻击	yuan ju li gong ji	53
+张角巾	zhang jiao jin	1
+招安状	zhao an zhuang	5
+照妖镜	zhao yao jing	52
+织女穿梭	zhi nv chuan suo	6
+智渊寺	zhi yuan si	49
+蜘蛛精	zhi zhu jing	51
+蜘蛛王	zhi zhu wang	50
+追风腿	zhui feng tui	14

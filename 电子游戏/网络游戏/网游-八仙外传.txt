@@ -1,0 +1,20 @@
+# 词库名称: 网游-八仙外传
+# 词库分类: 其它
+# 词库描述: 《八仙外传》是原力互动精心打造的一款以八仙为背景的即时战斗MMORPG
+# 词条样例: 林戴逸、中古、今生、玄冥教、上古、自然
+# 解析词数: 13
+# 解析异常: 0
+
+百兽门	bai shou men	4
+白晓生	bai xiao sheng	3
+今生	jin sheng	8
+林戴逸	lin dai yi	12
+灵隐阁	ling yin ge	1
+上古	shang gu	6
+逍遥派	xiao yao pai	13
+修冥	xiu ming	5
+修心	xiu xin	11
+修隐	xiu yin	10
+玄冥教	xuan ming jiao	7
+中古	zhong gu	9
+自然	zi ran	2

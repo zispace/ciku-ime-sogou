@@ -1,0 +1,38 @@
+# 词库名称: 网游-科洛斯风云
+# 词库分类: 其它
+# 词库描述: 《科洛斯风云》是韩国Lizard公司以其经典作品“科洛斯”为基础进行的大规模改编的角色类全3D网络游戏
+# 词条样例: 贝丽卡风暴、悲风的弓、风之力、没有魔石的杖、巨人的锤
+# 解析词数: 31
+# 解析异常: 0
+
+奥菲莉娅的珍珠	ao fei li ya de zhen zhu	31
+悲风的弓	bei feng de gong	30
+贝丽卡风暴	bei li ka feng bao	28
+悲伤的箱子	bei shang de xiang zi	29
+充满魔力的杖	chong man mo li de zhang	27
+风之力	feng zhi li	26
+浮罗粉	fu luo fen	25
+格拉夫的槌	ge la fu de chui	24
+钴矿石	gu kuang shi	1
+红莲	hong lian	23
+红焰喷射	hong yan pen she	22
+火花剑	huo hua jian	21
+巨人的锤	ju ren de chui	20
+巨人的法雷	ju ren de fa lei	19
+库约斯的星粉	ku yue si de xing fen	18
+兰宝石	lan bao shi	17
+灵魂的音符	ling hun de yin fu	16
+螺旋石	luo xuan shi	15
+没有魔石的杖	mei you mo shi de zhang	14
+娜卡的绳子	na ka de sheng zi	13
+欧贝乐克矿石	ou bei le ke kuang shi	12
+千年莲花	qian nian lian hua	11
+闪电的标识	shan dian de biao zhi	10
+石锤	shi chui	9
+天空城的珠子	tian kong cheng de zhu zi	8
+无弦的弓	wu xian de gong	7
+依格罗斯的剑片	yi ge luo si de jian pian	6
+永恒的恩惠	yong heng de en hui	5
+永恒的杖	yong heng de zhang	4
+勇士坠链	yong shi zhui lian	3
+扎克艾尔	zha ke ai er	2

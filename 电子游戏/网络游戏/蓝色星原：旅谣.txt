@@ -1,0 +1,209 @@
+# 词库名称: 蓝色星原：旅谣
+# 词库分类: 角色扮演
+# 词库描述: 《蓝色星原：旅谣》，原名为《辰蓝双星：旅谣》，是上海科学技术文献出版社有限公司出版， 上海蛮啾网络科技有限公司运营的游戏作品，本词库为了方便同好交流建立
+# 词条样例: 元素均衡、治疗型奇波、均衡、突袭、驻守
+# 解析词数: 202
+# 解析异常: 0
+
+黯灵狼	an ling lang	86
+暗焰兽	an yan shou	42
+饱腹值	bao fu zhi	119
+宝蓝雏龙	bao lan chu long	37
+暴露	bao lu	157
+暴晒	bao shai	156
+被包围的宝箱	bei bao wei de bao xiang	139
+崩解	beng jie	154
+碧羽灵龙	bi yu ling long	36
+变身菜鸡	bian shen cai ji	146
+冰灵偶	bing ling ou	71
+冰灵仔	bing ling zai	72
+冰速狼	bing su lang	112
+波河狸	bo he li	24
+菜鸡	cai ji	114
+采集工具	cai ji gong ju	6
+采集物	cai ji wu	7
+采集限制	cai ji xian zhi	132
+采矿场	cai kuang chang	130
+超限体	chao xian ti	117
+超重	chao zhong	160
+沉重	chen zhong	161
+盛放	cheng fang	162
+赤晶甲	chi jing jia	59
+冲刺	chong ci	11
+穿甲蜥	chuan jia xi	89
+电灵偶	dian ling ou	46
+电音花	dian yin hua	49
+嘟噜	du lu	62
+对决手牌	dui jue shou pai	186
+多属性克制	duo shu xing ke zhi	200
+厄卒	e zu	104
+二段跳	er duan tiao	13
+伐木场	fa mu chang	129
+反制技	fan zhi ji	179
+飞行坐骑	fei xing zuo ji	151
+风剪鹰	feng jian ying	83
+风灵苞	feng ling bao	68
+风灵朵	feng ling duo	67
+风灵偶	feng ling ou	64
+风灵仔	feng ling zai	65
+风切	feng qie	164
+风涡	feng wo	163
+副本	fu ben	17
+浮蝶	fu die	92
+孵化桩	fu hua zhuang	149
+覆甲犰	fu jia qiu	79
+辅助型奇波	fu zhu xing qi bo	197
+攻击	gong ji	181
+攻坚	gong jian	194
+菇噜噜	gu lu lu	44
+广域	guang yu	189
+滚地犰	gun di qiu	80
+哈加	ha jia	69
+寒冷	han leng	167
+河狸大师	he li da shi	23
+河狸仔	he li zai	25
+红宝虫	hong bao chong	60
+幻蝶	huan die	91
+辉印祭坛	hui yin ji tan	142
+火花雀	huo hua que	54
+火烈鹰	huo lie ying	52
+火灵偶	huo ling ou	106
+火灵仔	huo ling zai	107
+祭火之坛	ji huo zhi tan	145
+寄生	ji sheng	166
+极限反击	ji xian fan ji	175
+加杜	jia du	61
+坚韧型奇波	jian ren xing qi bo	198
+巨刺凶鸟	ju ci xiong niao	39
+角斗蜥	jue dou xi	98
+均衡	jun heng	195
+可召唤区域	ke zhao huan qu yu	184
+拉加野猪	la jia ye zhu	41
+岚灵偶	lan ling ou	63
+岚音花	lan yin hua	66
+雷暴	lei bao	158
+雷冠牦	lei guan mao	81
+雷灵苞	lei ling bao	51
+雷灵朵	lei ling duo	50
+雷灵偶	lei ling ou	47
+雷灵仔	lei ling zai	48
+雷鸣	lei ming	159
+料理	liao li	19
+料理锅	liao li guo	2
+列序石柱	lie xu shi zhu	138
+烈焰	lie yan	170
+烈焰角牛	lie yan jiao niu	29
+萝冠灵狐	luo guan ling hu	26
+蔓灵偶	man ling ou	55
+蔓音花	man yin hua	101
+谜狼	mi lang	97
+迷失的息灵	mi shi de xi ling	125
+苗鸡	miao ji	115
+木灵苞	mu ling bao	103
+木灵朵	mu ling duo	102
+木灵偶	mu ling ou	56
+木灵仔	mu ling zai	57
+目绒兔	mu rong tu	77
+诺诺的猪	nuo nuo de zhu	34
+蓬尾狐	peng wei hu	27
+奇波蛋	qi bo dan	20
+奇波牵绊	qi bo qian ban	187
+奇波星结	qi bo xing jie	122
+奇波与元素	qi bo yu yuan su	121
+强击型奇波	qiang ji xing qi bo	199
+切换角色	qie huan jue se	18
+侵蚀	qin shi	155
+全域	quan yu	188
+扰动	rao dong	169
+熔岩犰	rong yan qiu	78
+柔风鹰	rou feng ying	84
+三角蜥	san jiao xi	99
+森彩灵蝶	sen cai ling die	38
+森境鹿	sen jing lu	45
+闪避	shan bi	176
+时间调整	shi jian tiao zheng	150
+失序	shi xu	174
+失序爆发	shi xu bao fa	172
+失序超限	shi xu chao xian	173
+狩猎场	shou lie chang	128
+兽皮	shou pi	152
+霜灵偶	shuang ling ou	70
+霜刃狼	shuang ren lang	111
+水灵偶	shui ling ou	109
+水灵仔	shui ling zai	110
+水岩灵	shui yan ling	74
+水岩卫	shui yan wei	73
+苏亚化菜鸡	su ya hua cai ji	22
+苏亚净化	su ya jing hua	127
+碎冰兔	sui bing tu	35
+锁定	suo ding	14
+套装	tao zhuang	4
+铁球蜥	tie qiu xi	100
+铁鬃霸主	tie zong ba zhu	40
+突袭	tu xi	193
+推进	tui jin	190
+尾火羊	wei huo yang	95
+乌咪	wu mi	118
+雾球蛙	wu qiu wa	75
+雾粘蛙	wu zhan wa	76
+息灵的游戏	xi ling de you xi	147
+汐灵偶	xi ling ou	108
+夏露露村	xia lu lu cun	123
+纤维	xian wei	131
+小浮蝶	xiao fu die	93
+小雪狼	xiao xue lang	85
+小芽狐	xiao ya hu	28
+新芽山谷	xin ya shan gu	124
+星赐	xing ci	153
+星辉矿	xing hui kuang	134
+星结卡	xing jie ka	120
+星结之印	xing jie zhi yin	183
+星决技	xing jue ji	1
+星决蓄能	xing jue xu neng	8
+星脉节点	xing mai jie dian	16
+星鸣技	xing ming ji	9
+星沙刻痕	xing sha ke hen	141
+星携点	xing xie dian	178
+星携技	xing xie ji	177
+星鳐	xing yao	33
+星愈力	xing yu li	182
+星云伊欧	xing yun yi ou	43
+修复石像	xiu fu shi xiang	136
+迅捷	xun jie	192
+迅狼	xun lang	113
+巡灵踏板	xun ling ta ban	144
+寻找乌咪	xun zhao wu mi	135
+焰火雀	yan huo que	53
+岩甲蜥	yan jia xi	90
+炎晶甲	yan jing jia	58
+焰翎龙	yan ling long	32
+焰灵偶	yan ling ou	105
+淹没	yan mo	168
+焰哞哞	yan mou mou	31
+焰牛牛	yan niu niu	30
+焰羊羊	yan yang yang	96
+炎灼角羊	yan zhuo jiao yang	94
+叶冠驼	ye guan tuo	82
+野外采集	ye wai cai ji	133
+遗碑方阵	yi bei fang zhen	143
+移动	yi dong	12
+移动与攻击	yi dong yu gong ji	10
+异色	yi se	116
+异色奇波	yi se qi bo	15
+易碎	yi sui	165
+勇气之灵	yong qi zhi ling	21
+元素祭坛	yuan su ji tan	148
+元素均衡	yuan su jun heng	202
+元素克制	yuan su ke zhi	201
+召唤奇波	zhao huan qi bo	185
+治疗型奇波	zhi liao xing qi bo	196
+指路草引路	zhi lu cao yin lu	140
+重击	zhong ji	180
+猪古力	zhu gu li	87
+驻守	zhu shou	191
+装备	zhuang bei	5
+灼烧	zhuo shao	171
+祖赞卡之梯	zu zan ka zhi ti	137
+钻山蜥	zuan shan xi	88
+坐骑	zuo qi	3
+坐骑挑战	zuo qi tiao zhan	126

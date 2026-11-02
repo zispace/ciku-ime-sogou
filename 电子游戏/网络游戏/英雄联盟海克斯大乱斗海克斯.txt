@@ -1,0 +1,170 @@
+# 词库名称: 英雄联盟海克斯大乱斗海克斯
+# 词库分类: 角色扮演
+# 词库描述: 大家一起维护更新 感谢
+# 词条样例: 炼狱导管、歌利亚巨人、战争交响乐、小丑学院、质变混沌、全凭身法
+# 解析词数: 163
+# 解析异常: 0
+
+暗影疾奔	an ying ji ben	36
+霸符兄弟	ba fu xiong di	34
+暴击律动	bao ji lv dong	101
+冰寒	bing han	41
+冰霜幽灵	bing shuang you ling	17
+玻璃大炮	bo li da pao	129
+不动如山	bu dong ru shan	74
+不祥契约	bu xiang qi yue	138
+裁决使	cai jue shi	99
+残暴之力	can bao zhi li	42
+残忍	can ren	148
+吵闹鬼	chao nao gui	6
+超强大脑	chao qiang da nao	85
+炽烈黎明	chi lie li ming	63
+穿针引线	chuan zhen yin xian	95
+大地苏醒	da di su xing	137
+大力	da li	35
+蛋白粉奶昔	dan bai fen nai xi	135
+地狱三头犬	di yu san tou quan	134
+点亮他们	dian liang ta men	33
+叠角龙	die jiao long	13
+夺金	duo jin	118
+恶趣味	e qu wei	21
+法术苏醒	fa shu su xing	120
+防护面纱	fang hu mian sha	25
+风语者的祝福	feng yu zhe de zhu fu	125
+俯冲轰炸	fu chong hong zha	20
+感受燃烧	gan shou ran shao	121
+歌利亚巨人	ge li ya ju ren	160
+更万用的瞄准镜	geng wan yong de miao zhun jing	106
+古式佳酿	gu shi jia niang	84
+关键暴击	guan jian bao ji	77
+轨道镭射	gui dao lei she	116
+海洋龙魂	hai yang long hun	31
+回归基本功	hui gui ji ben gong	127
+会心防御	hui xin fang yu	22
+会心治疗	hui xin zhi liao	73
+活力再生	huo li zai sheng	7
+火上浇油	huo shang jiao you	82
+激光治疗	ji guang zhi liao	112
+急急小子	ji ji xiao zi	65
+急救用具	ji jiu yong ju	28
+基石法师	ji shi fa shi	93
+家园卫士	jia yuan wei shi	37
+尖端发明家	jian duan fa ming jia	62
+坚韧	jian ren	92
+坚若磐石	jian ruo pan shi	27
+接二连三	jie er lian san	91
+精怪魔法	jing guai mo fa	136
+精准奇才	jing zhun qi cai	142
+巨人杀手	ju ren sha shou	163
+巨像的勇气	ju xiang de yong qi	139
+砍伤	kan shang	140
+渴血	ke xue	50
+科学狂人	ke xue kuang ren	141
+快中求稳	kuai zhong qiu wen	38
+狂徒豪气	kuang tu hao qi	70
+老练狙神	lao lian ju shen	89
+镭射眼	lei she yan	119
+黎明使者的坚决	li ming shi zhe de jian jue	66
+利刃华尔兹	li ren hua er zi	133
+连拨击锤	lian bo ji chui	145
+练腿日	lian tui ri	32
+炼狱导管	lian yu dao guan	161
+炼狱龙魂	lian yu long hun	49
+亮出你的剑	liang chu ni de jian	128
+良性循环	liang xing xun huan	3
+量子计算	liang zi ji suan	132
+灵魂虹吸	ling hun hong xi	86
+灵巧	ling qiao	51
+慢炖	man dun	149
+帽上加帽	mao shang jia mao	46
+秘术冲拳	mi shu chong quan	143
+面包和果酱	mian bao he guo jiang	79
+面包和黄油	mian bao he huang you	96
+面包和奶酪	mian bao he nai lao	90
+魔法飞弹	mo fa fei dan	105
+魔法转物理	mo fa zhuan wu li	24
+魔鬼之舞	mo gui zhi wu	69
+你摸不到	ni mo bu dao	131
+潘朵拉的盒子	pan duo la de he zi	111
+仆从大师	pu cong da shi	55
+强力护盾	qiang li hu dun	8
+侵蚀	qin shi	30
+全能龙魂	quan neng long hun	152
+全凭身法	quan ping shen fa	147
+全心为你	quan xin wei ni	58
+任务钢化你心	ren wu gang hua ni xin	76
+任务海牛阿福的勇士	ren wu hai niu a fu de yong shi	124
+任务沃格勒特的巫师帽	ren wu wo ge le te de wu shi mao	153
+刃下生风	ren xia sheng feng	9
+杀戮时间到了	sha lu shi jian dao le	102
+扇巴掌	shan ba zhang	23
+闪电打击	shan dian da ji	100
+闪光弹	shan guang dan	5
+山脉龙魂	shan mai long hun	19
+闪闪现现	shan shan xian xian	2
+闪现向前	shan xian xiang qian	56
+神射法师	shen she fa shi	88
+神圣干预	shen sheng gan yu	61
+圣火	sheng huo	60
+升级狂妄	sheng ji kuang wang	68
+升级米凯尔的祝福	sheng ji mi kai er de zhu fu	126
+升级收集者	sheng ji shou ji zhe	29
+升级无尽之刃	sheng ji wu jin zhi ren	71
+升级献祭	sheng ji xian ji	10
+升级雪球	sheng ji xue qiu	59
+升级耀光	sheng ji yao guang	53
+升级中娅	sheng ji zhong ya	26
+史上最大雪球	shi shang zui da xue qiu	117
+属性叠属性	shu xing die shu xing	54
+属性叠属性叠属性	shu xing die shu xing die shu xing	108
+双刀流	shuang dao liu	158
+死亡之环	si wang zhi huan	122
+缩小射线	suo xiao she xian	72
+台风	tai feng	43
+坦克引擎	tan ke yin qing	98
+逃跑计划	tao pao ji hua	39
+踢踏舞	ti ta wu	155
+天音爆	tian yin bao	15
+退敌力场	tui di li chang	4
+万用瞄准镜	wan yong miao zhun jing	45
+王中王靴中靴	wang zhong wang xue zhong xue	110
+唯快不破	wei kuai bu po	12
+物法皆修	wu fa jie xiu	130
+物理转魔法	wu li zhuan mo fa	40
+巫师式思考	wu shi shi si kao	52
+无休回复	wu xiu hui fu	67
+吸血习性	xi xue xi xing	103
+小丑学院	xiao chou xue yuan	151
+小猫咪找妈妈	xiao mao mi zhao ma ma	115
+心灵净化	xin ling jing hua	87
+星界躯体	xing jie qu ti	81
+虚幻武器	xu huan wu qi	64
+旋转至胜	xuan zhuan zhi sheng	11
+雪球扭蛋机	xue qiu niu dan ji	114
+血上加伤	xue shang jia shang	1
+循环往复	xun huan wang fu	104
+夜狩	ye shou	75
+一板一眼	yi ban yi yan	57
+溢流	yi liu	78
+易损	yi sun	80
+尤里卡	you li ka	162
+有始有终	you shi you zhong	97
+由心及物	you xin ji wu	44
+战争交响乐	zhan zheng jiao xiang yue	154
+折磨者	zhe mo zhe	16
+质变黄金阶	zhi bian huang jin jie	48
+质变混沌	zhi bian hun dun	150
+质变棱彩阶	zhi bian leng cai jie	107
+至高天诺言	zhi gao tian nuo yan	113
+终极不可阻挡	zhong ji bu ke zu dang	18
+终极唤醒	zhong ji huan xing	146
+终极刷新	zhong ji shua xin	144
+重量级打击手	zhong liang ji da ji shou	47
+珠光护手	zhu guang hu shou	159
+专属司机	zhuan shu si ji	109
+自我毁灭	zi wo hui mie	14
+罪恶快感	zui e kuai gan	94
+最万用的瞄准镜	zui wan yong de miao zhun jing	156
+最终形态	zui zhong xing tai	157
+尊我为王	zun wo wei wang	123
+作弊我能回城	zuo bi wo neng hui cheng	83

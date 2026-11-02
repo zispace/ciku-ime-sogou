@@ -1,0 +1,99 @@
+# 词库名称: 植物大战僵尸（较全，欢迎补充）
+# 词库分类: 其它
+# 词库描述: 植物大战僵尸
+# 词条样例: 窝瓜、向日葵、胆小菇、坚果墙、睡莲
+# 解析词数: 92
+# 解析异常: 0
+
+伴舞僵尸	ban wu jiang shi	28
+蹦极僵尸	beng ji jiang shi	18
+冰瓜	bing gua	45
+草耙	cao pa	38
+禅境花园	chan jing hua yuan	8
+缠绕海草	chan rao hai cao	72
+撑杆僵尸	cheng gan jiang shi	34
+池塘清洁车	chi tang qing jie che	39
+磁力菇	ci li gu	60
+大喷菇	da pen gu	81
+大蒜	da suan	55
+大嘴花	da zui hua	85
+胆小菇	dan xiao gu	78
+地刺	di ci	70
+地刺王	di ci wang	50
+读报僵尸	du bao jiang shi	32
+疯狂的戴夫	feng kuang de dai fu	7
+扶梯僵尸	fu ti jiang shi	17
+橄榄球僵尸	gan lan qiu jiang shi	30
+高坚果	gao jian guo	68
+海蘑菇	hai mo gu	67
+海豚骑士僵尸	hai tun qi shi jiang shi	23
+寒冰菇	han bing gu	77
+寒冰射手	han bing she shou	86
+花盆	hua pen	58
+毁灭菇	hui mie gu	76
+火爆辣椒	huo bao la jiao	71
+火炬树桩	huo ju shu zhuang	69
+机枪射手	ji qiang she shou	49
+伽刚特尔	jia gang te er	15
+坚果保龄球	jian guo bao ling qiu	3
+坚果包扎术	jian guo bao za shu	42
+坚果墙	jian guo qiang	88
+僵尸	jiang shi	37
+僵尸水族馆	jiang shi shui zu guan	2
+僵王博士	jiang wang bo shi	13
+解谜模式	jie mi mo shi	10
+金盏花	jin zhan hua	53
+卷心菜投手	juan xin cai tou shou	59
+咖啡豆	ka fei dou	56
+矿工僵尸	kuang gong jiang shi	20
+裂荚射手	lie jia she shou	63
+路灯花	lu deng hua	66
+路障僵尸	lu zhang jiang shi	35
+冒险模式	mao xian mo shi	12
+魅惑菇	mei huo gu	79
+模仿者	mo fang zhe	43
+墓碑吞噬者	mu bei tun shi zhe	80
+南瓜头	nan gua tou	61
+气球僵尸	qi qiu jiang shi	21
+潜水僵尸	qian shui jiang shi	26
+三线射手	san xian she shou	73
+三叶草	san ye cao	64
+生存模式	sheng cun mo shi	9
+双发射手	shuang fa she shou	84
+双子向日葵	shuang zi xiang ri kui	51
+睡莲	shui lian	75
+跳跳僵尸	tiao tiao jiang shi	19
+铁桶僵尸	tie tong jiang shi	33
+铁栅门僵尸	tie zha men jiang shi	31
+投石车僵尸	tou shi che jiang shi	16
+土豆雷	tu dou lei	87
+豌豆射手	wan dou she shou	91
+玩偶匣僵尸	wan ou xia jiang shi	22
+玩玩小游戏	wan wan xiao you xi	11
+窝瓜	wo gua	74
+我是僵尸	wo shi jiang shi	4
+屋顶推车	wu ding tui che	41
+舞王僵尸	wu wang jiang shi	29
+西瓜投手	xi gua tou shou	52
+吸金磁	xi jin ci	46
+仙人掌	xian ren zhang	65
+香蒲	xiang pu	47
+向日葵	xiang ri kui	90
+小鬼僵尸	xiao gui jiang shi	14
+小喷菇	xiao pen gu	83
+雪橇车僵尸	xue qiao che jiang shi	25
+雪橇僵尸小队	xue qiao jiang shi xiao dui	24
+雪橇区	xue qiao qu	1
+鸭子救生圈僵尸	ya zi jiu sheng quan jiang shi	27
+阳光菇	yang guang gu	82
+杨桃	yang tao	62
+摇旗僵尸	yao qi jiang shi	36
+叶子保护伞	ye zi bao hu san	54
+樱桃炸弹	ying tao zha dan	89
+忧郁菇	you yu gu	48
+玉米加农炮	yu mi jia nong pao	44
+玉米投手	yu mi tou shou	57
+园艺手套	yuan yi shou tao	40
+砸罐者	za guan zhe	5
+植物大战僵尸	zhi wu da zhan jiang shi	92
+植物僵尸	zhi wu jiang shi	6

@@ -1,0 +1,97 @@
+# 词库名称: 网游-战神传
+# 词库分类: 其它
+# 词库描述: 国产3D机甲网游《战神传》
+# 词条样例: 蜘蛛、赛伊利战士、赛伊利斥候、蚂蚁斗士、蚂蚁哨兵、火蚂蚁战士
+# 解析词数: 90
+# 解析异常: 0
+
+暴风魔王杰鲁嘎	bao feng mo wang jie lu ga	65
+刺角斗士	ci jiao dou shi	25
+地狱石头人	di yu shi tou ren	45
+愤怒刺角	fen nu ci jiao	21
+愤怒魔界卫士	fen nu mo jie wei shi	56
+愤怒石头人	fen nu shi tou ren	59
+腐尸将军	fu shi jiang jun	8
+腐尸士兵	fu shi shi bing	10
+钢角魔界刽子手	gang jiao mo jie gui zi shou	17
+国王蜘蛛	guo wang zhi zhu	89
+寒冰亡灵术士	han bing wang ling shu shi	6
+黑暗石头人	hei an shi tou ren	39
+黑魔石头人	hei mo shi tou ren	41
+红角魔界士兵	hong jue mo jie shi bing	38
+红血泥岩人	hong xue ni yan ren	7
+候大刀魔界矮人	hou da dao mo jie ai ren	78
+黄角魔界士兵	huang jiao mo jie shi bing	37
+火蚂蚁战士	huo ma yi zhan shi	82
+火焰亡灵术士	huo yan wang ling shu shi	14
+剧毒石头人	ju du shi tou ren	2
+剧毒蝎子	ju du xie zi	11
+巨斧魔界矮人	ju fu mo jie ai ren	77
+狂暴石头人	kuang bao shi tou ren	40
+狂暴泰洛柏	kuang bao tai luo bai	29
+蓝角魔界士兵	lan jiao mo jie shi bing	35
+镰刀斗士	lian dao dou shi	23
+镰刀监视者	lian dao jian shi zhe	18
+镰刀巡逻者	lian dao xun luo zhe	20
+绿角魔界士兵	lv jiao mo jie shi bing	36
+马鲁斯	ma lu si	62
+蚂蚁斗士	ma yi dou shi	84
+蚂蚁哨兵	ma yi shao bing	83
+魔骸蝎子	mo hai xie zi	4
+魔界矮人巫医	mo jie ai ren wu yi	76
+魔界半龙人	mo jie ban long ren	34
+魔界半龙人斗士	mo jie ban long ren dou shi	33
+魔界半龙人士兵	mo jie ban long ren shi bing	31
+魔界半龙人侍从	mo jie ban long ren shi cong	30
+魔界半龙人卫士	mo jie ban long ren wei shi	32
+魔界半人马	mo jie ban ren ma	50
+魔界半人马队长	mo jie ban ren ma dui zhang	47
+魔界半人马弓手	mo jie ban ren ma gong shou	51
+魔界大猩猩	mo jie da xing xing	16
+魔界斗士	mo jie dou shi	44
+魔界哥雷姆	mo jie ge lei mu	72
+魔界哥雷姆斧手	mo jie ge lei mu fu shou	70
+魔界哥雷姆砲手	mo jie ge lei mu pao shou	71
+魔界黑暗巫战	mo jie hei an wu zhan	52
+魔界幻影巫战	mo jie huan ying wu zhan	54
+魔界潜行者	mo jie qian xing zhe	48
+魔界士兵	mo jie shi bing	42
+魔界首领洛卡诺	mo jie shou ling luo ka nuo	15
+魔界卫士	mo jie wei shi	43
+魔界巫战士	mo jie wu zhan shi	64
+魔界吸血女巫	mo jie xi xue nv wu	1
+魔界雪人	mo jie xue ren	61
+魔界巡逻者	mo jie xun luo zhe	49
+魔界蜘蛛	mo jie zhi zhu	75
+魔界蜘蛛士兵	mo jie zhi zhu shi bing	74
+魔界蜘蛛战士	mo jie zhi zhu zhan shi	73
+魔界诅咒巫战	mo jie zu zhou wu zhan	53
+纳克拉斗士	na ke la dou shi	26
+纳克拉将军	na ke la jiang jun	28
+纳克拉士兵	na ke la shi bing	22
+泥岩人	ni yan ren	9
+泥岩人大王	ni yan ren da wang	3
+赛伊利斥候	sai yi li chi hou	85
+赛伊利哨兵	sai yi li shao bing	87
+赛伊利战士	sai yi li zhan shi	86
+三角兽人	san jiao shou ren	69
+三角兽人斥候	san jiao shou ren chi hou	67
+三角兽人斗士	san jiao shou ren dou shi	68
+三角兽人战士	san jiao shou ren zhan shi	66
+石头人	shi tou ren	63
+石头人先锋	shi tou ren xian feng	58
+石头人长老	shi tou ren zhang lao	24
+噬血魔界卫士	shi xue mo jie wei shi	57
+嗜血蝎子	shi xue xie zi	12
+嗜血蝎子纳克拉斗士	shi xue xie zi na ke la dou shi	13
+双头狼斥	shuang tou lang chi	79
+双头郎士兵	shuang tou lang shi bing	80
+双头狼勇士	shuang tou lang yong shi	81
+丝蜘蛛	si zhi zhu	88
+泰洛柏	tai luo bai	27
+桃角魔界士兵	tao jiao mo jie shi bing	46
+瘟疫刺角	wen yi ci jiao	19
+瘟疫魔界卫士	wen yi mo jie wei shi	55
+妖化毒蝎	yao hua du xie	5
+蜘蛛	zhi zhu	90
+诅咒魔界雪人	zu zhou mo jie xue ren	60

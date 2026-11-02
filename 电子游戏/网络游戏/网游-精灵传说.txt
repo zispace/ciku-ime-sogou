@@ -1,0 +1,17 @@
+# 词库名称: 网游-精灵传说
+# 词库分类: 其它
+# 词库描述: 《精灵传说》是网易新回合的开山之作。以其2.5D奇幻题材、清新欧式画风，带你穿越机械与魔法并存的奇妙世界
+# 词条样例: 三阶变身、自然使、异能者、专属技能、炼化合体、九次进化
+# 解析词数: 10
+# 解析异常: 0
+
+机械师	ji xie shi	4
+精灵	jing ling	8
+精灵传说	jing ling chuan shuo	9
+九次进化	jiu ci jin hua	1
+炼化合体	lian hua he ti	2
+魔法师	mo fa shi	10
+三阶变身	san jie bian shen	7
+异能者	yi neng zhe	5
+专属技能	zhuan shu ji neng	3
+自然使	zi ran shi	6

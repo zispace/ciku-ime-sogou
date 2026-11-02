@@ -1,0 +1,92 @@
+# 词库名称: 网游-星月传说
+# 词库分类: 其它
+# 词库描述: 《星月传说》。天航网络研发的2.5D角色扮演类网络游戏
+# 词条样例: 采花取种、场景任务、初级训练三、打造师方悦、打造师顾雄、打造铠甲
+# 解析词数: 85
+# 解析异常: 0
+
+采花取种	cai hua qu zhong	85
+场景	chang jing	84
+场景任务	chang jing ren wu	83
+城北总管	cheng bei zong guan	82
+初级考试	chu ji kao shi	81
+初级训练二	chu ji xun lian er	80
+初级训练三	chu ji xun lian san	79
+初级训练四	chu ji xun lian si	78
+初级训练五	chu ji xun lian wu	77
+初级训练一	chu ji xun lian yi	76
+刺客	ci ke	75
+大义灭亲	da yi mie qin	66
+打造护腕	da zao hu wan	74
+打造戒指	da zao jie zhi	73
+打造铠甲	da zao kai jia	67
+打造师方悦	da zao shi fang yue	72
+打造师顾雄	da zao shi gu xiong	71
+打造头盔	da zao tou kui	70
+打造项链	da zao xiang lian	69
+打造鞋子	da zao xie zi	68
+等级	deng ji	65
+分解	fen jie	64
+凤阁	feng ge	63
+公主画像	gong zhu hua xiang	62
+国家任务	guo jia ren wu	61
+国家悬赏布告	guo jia xuan shang bu gao	60
+国家悬赏任务	guo jia xuan shang ren wu	59
+国事官卫仪	guo shi guan wei yi	58
+国事官岳苏	guo shi guan yue su	57
+韩毅将军	han yi jiang jun	56
+幻化	huan hua	55
+幻化师李泰	huan hua shi li tai	54
+幻化师吴墉	huan hua shi wu yong	53
+霍良	huo liang	52
+祭司	ji si	51
+加工	jia gong	50
+教官黄革	jiao guan huang ge	49
+教官万凯	jiao guan wan kai	48
+结束	jie shu	47
+晋级	jin ji	46
+精炼	jing lian	45
+救火英雄	jiu huo ying xiong	44
+两国对立	liang guo dui li	43
+领取背包	ling qu bei bao	42
+龙楼	long lou	41
+魔宠系统	mo chong xi tong	40
+南越	nan yue	39
+起始	qi shi	38
+亲人的温暖	qin ren de wen nuan	37
+任务类型	ren wu lei xing	36
+任务名称	ren wu ming cheng	35
+守备军傻根	shou bei jun sha gen	34
+天引蔡武隆	tian yin cai wu long	33
+王二虎	wang er hu	32
+王叟	wang sou	31
+卫兵	wei bing	30
+巫师	wu shi	29
+侠客	xia ke	28
+项花	xiang hua	26
+相思之情	xiang si zhi qing	27
+新的学习	xin de xue xi	25
+新手任务	xin shou ren wu	24
+徐粥	xu zhou	23
+悬赏布告	xuan shang bu gao	22
+悬赏五癞	xuan shang wu lai	21
+学习打造	xue xi da zao	20
+学习幻化	xue xi huan hua	19
+学习精炼	xue xi jing lian	18
+训练场	xun lian chang	16
+寻找遗物	xun zhao yi wu	17
+演武场	yan wu chang	15
+演武教官万晋	yan wu jiao guan wan jin	14
+演武教官武臣	yan wu jiao guan wu chen	13
+杨叟	yang sou	12
+怡月	yi yue	1
+盈水	ying shui	10
+英雄救火	ying xiong jiu huo	11
+张魁	zhang kui	9
+职业导师	zhi ye dao shi	8
+职业任务	zhi ye ren wu	7
+职业试炼	zhi ye shi lian	6
+中级考验	zhong ji kao yan	5
+中级训练	zhong ji xun lian	4
+中级训练一	zhong ji xun lian yi	3
+装备打造	zhuang bei da zao	2

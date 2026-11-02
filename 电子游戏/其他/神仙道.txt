@@ -1,0 +1,51 @@
+# 词库名称: 神仙道
+# 词库分类: 其它
+# 词库描述: 网页游戏神仙道
+# 词条样例: 魔木鼎、大漠荒城、虚天殿、蜀山密道、魔玉、至尊鼎
+# 解析词数: 44
+# 解析异常: 0
+
+冰魄珠	bing po zhu	22
+不醉石	bu zui shi	40
+大裂谷	da lie gu	8
+大漠荒城	da mo huang cheng	32
+地府风灯	di fu feng deng	6
+地火胆	di huo dan	10
+凤凰羽	feng huang yu	35
+封神陵	feng shen ling	41
+扶桑神树	fu sang shen shu	19
+鬼树枝	gui shu zhi	2
+黑白珠	hei bai zhu	4
+蓝宝石	lan bao shi	25
+狼尾草	lang wei cao	9
+雷兽角	lei shou jiao	14
+炼妖塔	lian yao ta	23
+烈焰洞	lie yan dong	43
+灵山	ling shan	34
+露凝草	lu ning cao	17
+绿珠	lv zhu	13
+魔火邪珠	mo huo xie zhu	29
+魔木鼎	mo mu ding	33
+魔玉	mo yu	27
+念珠	nian zhu	37
+蜀山密道	shu shan mi dao	28
+水下宫殿	shui xia gong dian	3
+太阴鼎	tai yin ding	12
+天雷珠	tian lei zhu	31
+天心花	tian xin hua	7
+乌舌兰	wu she lan	18
+仙树枝	xian shu zhi	1
+象龙角	xiang long jiao	15
+虚天殿	xu tian dian	30
+须臾幻境	xu yu huan jing	39
+玄冥界	xuan ming jie	11
+玄天石	xuan tian shi	38
+玄阴石	xuan yin shi	16
+血莲花	xue lian hua	24
+炎石	yan shi	44
+幽冥地府	you ming di fu	5
+玉都峰	yu dou feng	21
+陨石	yun shi	20
+葬剑谷	zang jian gu	36
+至尊鼎	zhi zun ding	26
+紫幽羽	zi you yu	42

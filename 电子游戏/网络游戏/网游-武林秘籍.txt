@@ -1,0 +1,20 @@
+# 词库名称: 网游-武林秘籍
+# 词库分类: 其它
+# 词库描述: 《武林秘籍》是一款2D武侠题材网络游戏
+# 词条样例: 虎贲、青龙城、青龙、斩将、杂货店
+# 解析词数: 13
+# 解析异常: 0
+
+北冥神功	bei ming shen gong	1
+城门	cheng men	6
+城墙	cheng qiang	5
+道士	dao shi	7
+豪宅	hao zhai	4
+虎贲	hu ben	12
+凌空点穴术	ling kong dian xue shu	9
+青龙	qing long	11
+青龙城	qing long cheng	10
+武玄	wu xuan	13
+易筋经	yi jin jing	2
+杂货店	za huo dian	3
+斩将	zhan jiang	8

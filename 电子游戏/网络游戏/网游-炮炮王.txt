@@ -1,0 +1,20 @@
+# 词库名称: 网游-炮炮王
+# 词库分类: 其它
+# 词库描述: 《炮炮王3D》是一款Q版3D对战网游。
+# 词条样例: 等级、力量、军衔、道具加成、敏捷
+# 解析词数: 13
+# 解析异常: 0
+
+暴击加成	bao ji jia cheng	9
+道具加成	dao ju jia cheng	8
+等级	deng ji	1
+高抛加成	gao pao jia cheng	7
+近距离武器	jin ju li wu qi	11
+军衔	jun xian	2
+力量	li liang	6
+敏捷	min jie	4
+怒气加成	nu qi jia cheng	10
+抛物射击武器	pao wu she ji wu qi	13
+体质	ti zhi	5
+幸运	xing yun	3
+直线射击武器	zhi xian she ji wu qi	12

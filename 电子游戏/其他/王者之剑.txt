@@ -1,0 +1,17 @@
+# 词库名称: 王者之剑
+# 词库分类: 其它
+# 词库描述: 手游，材料、装备名称词典
+# 词条样例: 灵魂精华、能量宝石、风之精华、符文布、灵纹布
+# 解析词数: 10
+# 解析异常: 0
+
+阿瓦隆之花	a wa long zhi hua	8
+不灭晶石	bu mie jing shi	7
+纯水之球	chun shui zhi qiu	6
+风之精华	feng zhi jing hua	3
+符文布	fu wen bu	1
+灵魂精华	ling hun jing hua	2
+灵纹布	ling wen bu	5
+能量宝石	neng liang bao shi	4
+桃心木	tao xin mu	9
+星石灰烬	xing shi hui jin	10

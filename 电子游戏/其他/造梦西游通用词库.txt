@@ -1,0 +1,49 @@
+# 词库名称: 造梦西游通用词库
+# 词库分类: 其它
+# 词库描述: 通用，帮忙补全啊
+# 词条样例: 烈焰闪、斗部群星、猪八戒、白霜镜、唐僧
+# 解析词数: 42
+# 解析异常: 0
+
+八仙	ba xian	35
+白霜镜	bai shuang jing	40
+地滚球	di gun qiu	16
+地煞	di sha	39
+斗部群星	dou bu qun xing	34
+兜率宫	dou shuai gong	33
+混沌之门	hun dun zhi men	5
+混元珍珠伞	hun yuan zhen zhu san	38
+九重天	jiu chong tian	8
+九环圣经	jiu huan sheng jing	24
+昆仑山	kun lun shan	10
+昆仑玉	kun lun yu	18
+烈焰闪	lie yan shan	26
+灵界碧游宫	ling jie bi you gong	4
+猛毒素	meng du su	12
+木魔舞	mu mo wu	14
+南天门	nan tian men	7
+强化石	qiang hua shi	20
+三生之锤	san sheng zhi chui	21
+沙僧	sha seng	30
+圣域之墙	sheng yu zhi qiang	11
+嗜血	shi xue	23
+属性石	shu xing shi	19
+水精通	shui jing tong	25
+水魔爆	shui mo bao	27
+孙悟空	sun wu kong	28
+太上老君	tai shang lao jun	32
+唐僧	tang seng	29
+天煞	tian sha	41
+天王殿	tian wang dian	6
+五毒兽	wu du shou	22
+巫毒娃娃	wu du wa wa	13
+仙女	xian nv	9
+仙女石	xian nv shi	17
+旋滚球	xuan gun qiu	15
+云阳板	yun yang ban	36
+造二	zao er	3
+造梦西游	zao meng xi you	42
+造三	zao san	2
+造一	zao yi	1
+猪八戒	zhu ba jie	31
+紫金铃铛	zi jin ling dang	37

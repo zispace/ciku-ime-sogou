@@ -1,0 +1,84 @@
+# 词库名称: 勇者传
+# 词库分类: 其它
+# 词库描述: 漫画世界勇者传人物名称
+# 词条样例: 荸荠、乌鸦拾荒团、叙普三世、诚实仙女、维克
+# 解析词数: 77
+# 解析异常: 0
+
+阿丽恻	a li ce	41
+阿斯兰	a si lan	27
+爱栗卡	ai li ka	36
+爱丽丝	ai li si	24
+艾因涸	ai yin he	50
+黯照	an zhao	32
+奥斯廷	ao si ting	59
+巴格	ba ge	49
+班赛	ban sai	28
+荸荠	bi qi	64
+辩天才	bian tian cai	16
+不为众	bu wei zhong	7
+残喘勇者传	can chuan yong zhe chuan	47
+诚实仙女	cheng shi xian nv	69
+醋魔王	cu mo wang	2
+大人物	da ren wu	15
+戴蒙帝国	dai meng di guo	10
+断线勇者传	duan xian yong zhe chuan	38
+恩匹希	en pi xi	53
+放弃勇者传	fang qi yong zhe chuan	63
+格拉斯	ge la si	71
+哈朵帝国	ha duo di guo	9
+葫蒜	hu suan	66
+降级勇者传	jiang ji yong zhe chuan	68
+金手指	jin shou zhi	70
+聚华散	ju hua san	4
+锯刃	ju ren	65
+巨人花园	ju ren hua yuan	8
+卡尔菲	ka er fei	58
+卡乐否	ka le fou	1
+卡姆	ka mu	75
+科林	ke lin	29
+溃敌寇	kui di kou	22
+垃鸡	la ji	42
+莨菪	lang dang	13
+礼秋	li qiu	44
+路法西罪琼德	lu fa xi zui qiong de	30
+玛替里欧	ma ti li ou	57
+蔓茉莉	man mo li	34
+玫诗缇	mei shi ti	48
+米可	mi ke	76
+明明灭	ming ming mie	33
+莫伊斯特	mo yi si te	46
+苜宿	mu su	14
+钮特	niu te	61
+努谬	nu miu	74
+诺晨	nuo chen	11
+帕加索斯	pa jia suo si	60
+珀尔	po er	56
+赛宁	sai ning	45
+杀戮臣	sha lu chen	21
+珊芜	shan wu	31
+狮贝德帝国	shi bei de di guo	12
+始大陆	shi da lu	6
+拾荒勇者传	shi huang yong zhe chuan	54
+莳萝	shi luo	51
+司辈斯	si bei si	77
+桃乐西	tao le xi	40
+桃乐西小队	tao le xi xiao dui	39
+天罚勇者传	tian fa yong zhe chuan	43
+晚岚	wan lan	52
+维克	wei ke	67
+未设定	wei she ding	20
+无为勇者传	wu wei yong zhe chuan	37
+乌鸦拾荒团	wu ya shi huang tuan	62
+喜多憋雷	xi duo bie lei	23
+小王	xiao wang	55
+新的瑞拉	xin de rui la	3
+叙普三世	xu pu san shi	72
+亚当斯	ya dang si	35
+盐魔王	yan mo wang	73
+炎神泪	yan shen lei	5
+夜阑	ye lan	17
+易飘扬	yi piao yang	18
+应验教	ying yan jiao	26
+应验教教主	ying yan jiao jiao zhu	25
+周烈焚	zhou lie fen	19

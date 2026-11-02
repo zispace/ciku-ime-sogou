@@ -1,0 +1,147 @@
+# 词库名称: 艾尔之光港服
+# 词库分类: 其它
+# 词库描述: 艾尔之光港服常用短语
+# 词条样例: 護盾光環、鼓舞光環、中級腕力修煉、武神契約、炎之領域、火焰打擊
+# 解析词数: 140
+# 解析异常: 0
+
+艾德	ai de	19
+艾爾結晶闇	ai er jie jing an	7
+艾爾結晶地	ai er jie jing di	2
+艾爾結晶風	ai er jie jing feng	3
+艾爾結晶光	ai er jie jing guang	6
+艾爾結晶火	ai er jie jing huo	4
+艾爾結晶水	ai er jie jing shui	5
+艾尔之光	ai er zhi guang	90
+艾爾之光	ai er zhi guang	89
+艾里奥斯	ai li ao si	65
+艾里奥斯大陆	ai li ao si da lu	8
+愛莎	ai sha	85
+爱莎	ai sha	57
+艾索德	ai suo de	84
+闇黑安古勒	an hei an gu le	96
+暗黑术士	an hei shu shi	54
+暗黑術士	an hei shu shi	72
+闇之力	an zhi li	64
+白魔	bai mo	74
+班德	ban de	15
+保存装置	bao cun zhuang zhi	27
+贝斯马	bei si ma	18
+变身药水	bian shen yao shui	24
+拆解	chai jie	31
+拆解师	chai jie shi	9
+冲锋者	chong feng zhe	49
+衝鋒者	chong feng zhe	78
+初級魔法防禦修煉	chu ji mo fa fang yu xiu lian	140
+初級魔力修煉	chu ji mo li xiu lian	138
+初級腕力修煉	chu ji wan li xiu lian	137
+初級物理防禦修煉	chu ji wu li fang yu xiu lian	139
+傳送	chuan song	122
+傳送強化	chuan song jiang hua	120
+创造	chuang zao	32
+创造女王	chuang zao nv wang	10
+大剑	da jian	58
+单手剑刃	dan shou jian ren	41
+刀娜	dao na	47
+等離子	deng li zi	100
+等離子切割	deng li zi qie ge	99
+地獄降臨	di yu jiang lin	97
+地獄之石	di yu zhi shi	113
+毒霧	du wu	108
+毒云	du yun	109
+盾環	dun huan	133
+惡靈轟炸	e ling hong zha	101
+厄泰拉	e tai la	17
+法環	fa huan	135
+法力光環	fa li guang huan	136
+法师	fa shi	55
+法杖	fa zhang	56
+憤怒的小鳥	fen nu de xiao niao	95
+锋刃武者	feng ren wu zhe	39
+風行	feng xing	77
+风行者	feng xing zhe	48
+复仇	fu chou	30
+符文杀手	fu wen sha shou	59
+高阶魔导	gao jie mo dao	52
+高階魔導	gao jie mo dao	71
+弓箭手	gong jian shou	50
+鼓舞光環	gu wu guang huan	132
+哈梅尔	ha mei er	14
+黑暗契約	hei an qi yao	98
+黑暗之霧	hei an zhi wu	110
+黑橘	hei ju	88
+黑魔	hei mo	73
+護盾光環	hu dun guang huan	134
+幻影吐息	huan ying tu xi	92
+皇族纳斯德人	huang zu na si de ren	28
+火壁	huo bi	118
+火環	huo huan	105
+火焰打擊	huo yan da ji	126
+火焰之壁	huo yan zhi bi	119
+火焰之環	huo yan zhi huan	106
+火焰之柱	huo yan zhi zhu	125
+技能树	ji neng shu	67
+疾走	ji zou	102
+加速药水	jia su yao shui	22
+精靈	jing ling	81
+精灵力量	jing ling li liang	43
+狙击手	ju ji shou	45
+狙擊者	ju ji zhe	80
+巨剑士	ju jian shi	62
+巨人药水	ju ren yao shui	21
+橘子	ju zi	87
+觉醒	jue xing	70
+觉醒药	jue xing yao	23
+狂心武者	kuang xin wu zhe	38
+蕾娜	lei na	86
+雷文	lei wen	83
+連環閃電	lian huan shan dian	124
+炼金	lian jin	33
+炼金师	lian jin shi	12
+烈刃武者	lie ren wu zhe	40
+猎杀者	lie sha zhe	46
+獵殺者	lie sha zhe	76
+领主骑士	ling zhu qi shi	61
+玛莉欧	ma li ou	26
+魔法盾	mo fa dun	114
+魔法護盾	mo fa hu dun	115
+魔法骑士	mo fa qi shi	60
+魔力極限	mo li ji xian	93
+魔力契約	mo li qi yao	129
+魔力水晶	mo li shui jing	1
+魔力吸取	mo li xi qu	112
+魔奇	mo qi	20
+末日武者	mo ri wu zhe	37
+纳斯德	na si de	66
+纳斯德核心	na si de he xin	13
+纳斯德皇女	na si de huang nv	29
+纳斯德手臂	na si de shou bi	42
+纳斯德王国	na si de wang guo	35
+鳥籠	niao long	91
+沛塔	pei ta	16
+屏氣凝神	ping qi ning shen	111
+强化道具	qiang hua dao ju	68
+守護	shou hu	79
+守护者	shou hu zhe	44
+瞬移	shun yi	121
+死書	si shu	103
+死亡宣告	si wang xuan gao	104
+死亡之眼	si wang zhi yan	107
+缩小药水	suo xiao yao shui	25
+物環	wu huan	131
+武器制作	wu qi zhi zuo	69
+武神契約	wu shen qi yao	128
+先锋队长	xian feng dui chang	34
+小绵羊	xiao mian yang	11
+小鳥	xiao niao	94
+小圓	xiao yuan	75
+虚无公主	xu wu gong zhu	53
+炎之領域	yan zhi ling yu	127
+約束之環	yao shu zhi huan	123
+伊芙	yi fu	82
+元素导师	yuan su dao shi	51
+隕石	yun shi	116
+宅雷	zhai lei	36
+战士	zhan shi	63
+召喚隕石	zhao huan yun shi	117
+中級腕力修煉	zhong ji wan li xiu lian	130

@@ -1,0 +1,68 @@
+# 词库名称: 英雄联盟天赋词库
+# 词库分类: 其它
+# 词库描述: 英雄联盟的天赋所有词条
+# 词条样例: 思想之力、法术编织、狂暴、战争领主、末日浩劫
+# 解析词数: 61
+# 解析异常: 0
+
+奥术精通	ao shu jing tong	44
+奥术之刃	ao shu zhi ren	38
+避让	bi rang	19
+不屈	bu qu	36
+财富	cai fu	12
+斥候	chi hou	4
+传奇卫士	chuan qi wei shi	28
+抵抗	di kang	20
+洞悉弱点	dong xi ruo dian	56
+法术编织	fa shu bian zhi	55
+防御	fang yu	59
+飞毛腿	fei mao tui	15
+附魔防具	fu mo fang ju	26
+符能亲和	fu neng qin he	13
+福能祝福	fu neng zhu fu	23
+复苏之风	fu su zhi feng	33
+高阶法师	gao jie fa shi	43
+格挡	ge dang	37
+攻击	gong ji	60
+毁灭攻势	hui mie gong shi	48
+坚固防具	jian gu fang ju	24
+坚韧	jian ren	27
+坚硬	jian ying	25
+精神扩张	jing shen kuo zhang	6
+精神之力	jing shen zhi li	8
+觉悟	jue wu	1
+狂暴	kuang bao	53
+狂怒	kuang nu	52
+老兵伤痕	lao bing shang hen	31
+炼金精通	lian jin jing tong	3
+灵敏	ling min	29
+蛮横之力	man heng zhi li	51
+漫游	man you	10
+冥想	ming xiang	9
+末日浩劫	mo ri hao jie	47
+耐久	nai jiu	34
+烹饪大师	peng ren da shi	2
+清道夫	qing dao fu	16
+刃甲	ren jia	21
+盛宴	sheng yan	41
+双刃剑	shuang ren jian	57
+死神	si shen	40
+思想之力	si xiang zhi li	45
+贪婪	tan lan	17
+探云手	tan yun shou	11
+天赋	tian fu	61
+通用	tong yong	58
+屠夫	tu fu	42
+危险游戏	wei xian you xi	39
+巫术	wu shu	46
+武术精通	wu shu jing tong	50
+吸血习性	xi xue xi xing	7
+相位旅行	xiang wei lv xing	18
+压迫	ya po	35
+硬化皮肤	ying hua pi fu	22
+愈合	yu he	32
+战争领主	zhan zheng ling zhu	49
+召唤师的洞悉	zhao huan shi de dong xi	14
+智谋	zhi mou	5
+咒刃编织	zhou ren bian zhi	54
+主宰	zhu zai	30

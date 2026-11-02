@@ -1,0 +1,42 @@
+# 词库名称: 极品飞车9
+# 词库分类: 其它
+# 词库描述: 极品飞车9
+# 词条样例: 塔兹、韦伯斯特、绕圈淘汰赛、收费站竞速、跑道赛、里程碑赛事
+# 解析词数: 35
+# 解析异常: 0
+
+藏匿处	cang ni chu	4
+藏身处	cang shen chu	3
+测速器竞速	ce su qi jing su	22
+超级增压	chao ji zeng ya	8
+氮氧增压	dan yang zeng ya	13
+氮氧增压装置	dan yang zeng ya zhuang zhi	12
+钉刺带	ding ci dai	14
+飞速装置	fei su zhuang zhi	7
+高速机动大队	gao su ji dong da dui	5
+公牛	gong niu	25
+黑名单	hei ming dan	35
+克罗斯	ke luo si	16
+朗尼	lang ni	24
+老明	lao ming	30
+里程碑	li cheng bei	18
+里程碑赛事	li cheng bei sai shi	17
+跑道赛	pao dao sai	20
+绕圈淘汰赛	rao quan tao tai sai	23
+桑尼	sang ni	31
+生涯	sheng ya	1
+收费站竞速	shou fei zhan jing su	21
+塔兹	ta zi	33
+剃刀	ti dao	34
+挑战赛	tiao zhan sai	2
+韦伯斯特	wei bo si te	26
+维克	wei ke	29
+涡轮增压	wo lun zeng ya	9
+涡轮增压系统	wo lun zeng ya xi tong	10
+悬吊系统	xuan diao xi tong	11
+伊尔	yi er	28
+伊齐	yi qi	27
+政府秘密巡逻车	zheng fu mi mi xun luo che	15
+政府追击车辆	zheng fu zhui ji che liang	6
+直线加速赛	zhi xian jia su sai	19
+珠儿	zhu er	32

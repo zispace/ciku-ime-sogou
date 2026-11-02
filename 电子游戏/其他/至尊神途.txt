@@ -1,0 +1,12 @@
+# 词库名称: 至尊神途
+# 词库分类: 其它
+# 词库描述: 至尊神途
+# 词条样例: 至尊神途、神途、至尊神、神途至尊、自尊神途游戏
+# 解析词数: 5
+# 解析异常: 0
+
+神途	shen tu	4
+神途至尊	shen tu zhi zun	2
+至尊神	zhi zun shen	3
+至尊神途	zhi zun shen tu	5
+自尊神途游戏	zi zun shen tu you xi	1

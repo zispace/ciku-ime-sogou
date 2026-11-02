@@ -1,0 +1,108 @@
+# 词库名称: 蛋仔派对
+# 词库分类: 其他
+# 词库描述: 《蛋仔派对》游戏名词
+# 词条样例: 揪出捣蛋鬼、逃出惊魂夜、爆米花大炮、防弹衣、互换穿身份、外置位
+# 解析词数: 101
+# 解析异常: 0
+
+阿罗斯	a luo si	22
+艾比名字	ai bi ming zi	63
+艾斯灵	ai si ling	44
+奥布	ao bu	61
+爆爆狐	bao bao hu	42
+爆米花大炮	bao mi hua da pao	99
+爆柠蛙	bao ning wa	24
+冰山龟	bing shan gui	49
+冰爽浪浪滩	bing shuang lang lang tan	12
+车队	che dui	67
+打飞	da fei	84
+大喇叭	da la ba	66
+蛋搭子	dan da zi	68
+蛋贩子	dan fan zi	79
+迪蹦蹦	di beng beng	40
+地图名	di tu ming	14
+电电蛛	dian dian zhu	51
+对跳	dui tiao	80
+遁地	dun di	87
+发金水	fa jin shui	97
+反向欧皇	fan xiang ou huang	70
+防弹衣	fang dan yi	96
+废蛋	fei dan	93
+风歌荒漠	feng ge huang mo	7
+枫洛	feng luo	21
+枫洛可	feng luo ke	55
+光球鼠	guang qiu shu	20
+海兰蒂斯	hai lan di si	25
+海墟群岛	hai xu qun dao	4
+荷包蛋	he bao dan	64
+互换穿身份	hu huan chuan shen fen	94
+花果猪	hua guo zhu	50
+滑梯象	hua ti xiang	59
+火辣鸡	huo la ji	38
+火树仔	huo shu zai	26
+焦火菇	jiao huo gu	41
+蕉绿鸭	jiao lv ya	45
+揪出捣蛋鬼	jiu chu dao dan gui	101
+咖啡水母	ka fei shui mu	30
+抗推位焦点位	kang tui wei jiao dian wei	82
+空军	kong jun	71
+蓝莓蜗	lan mei wo	15
+烂蒜	lan suan	92
+老六图	lao liu tu	74
+龙泉之域	long quan zhi yu	5
+鹿啵啵	lu bo bo	58
+陆行鲨	lu xing sha	34
+乱七八糟蛋	luan qi ba zao dan	76
+绿叶蜥	lv ye xi	43
+蛮拳章鱼	man quan zhang yu	27
+美螺螈螈	mei luo yuan yuan	56
+梦幻旋转岛	meng huan xuan zhuan dao	3
+蜜罐熊峰	mi guan xiong feng	19
+迷幻蝶	mi huan die	52
+蜜流姬	mi liu ji	62
+蜜糖双流地	mi tang shuang liu di	9
+米亚	mi ya	35
+面刀	mian dao	98
+绵绵云	mian mian yun	29
+暖暖犀牛	nuan nuan xi niu	23
+其他相关	qi ta xiang guan	65
+熔心山脉	rong xin shan mai	6
+熔岩龟	rong yan gui	33
+软糖熊	ruan tang xiong	57
+身法蛋	shen fa dan	78
+盛宴大陆	sheng yan da lu	13
+石板板	shi ban ban	28
+石灵巨人	shi ling ju ren	39
+守水晶	shou shui jing	86
+霜糖蛤蜊	shuang tang ge li	60
+睡袋熊	shui dai xiong	32
+水捏捏	shui nie nie	54
+死不瞑目	si bu ming mu	89
+嗖嗖貂	sou sou diao	47
+速八	su ba	73
+速六	su liu	72
+弹簧喵	tan huang miao	46
+逃出惊魂夜	tao chu jing hun ye	100
+天树原野	tian shu yuan ye	8
+甜甜果森林	tian tian guo sen lin	11
+甜筒橙橙	tian tong cheng cheng	18
+跳身份	tiao shen fen	81
+铁蛋	tie dan	75
+土地公	tu di gong	91
+兔萝萝	tu luo luo	53
+吞吞兽	tun tun shou	17
+外置位	wai zhi wei	83
+玩家社交与团队相关	wan jia she jiao yu tuan dui xiang guan	69
+玩家行为与状态相关	wan jia xing wei yu zhuang tai xiang guan	85
+温泉蛋	wen quan dan	77
+午夜游乐场	wu ye you le chang	2
+养猪	yang zhu	90
+椰子鹈鹕	ye zi ti hu	36
+萤火蜗	ying huo wo	48
+影蛛台	ying zhu tai	16
+幽魂追踪	you hun zhui zong	88
+炸毛驼	zha mao tuo	37
+真心换真心	zhen xin huan zhen xin	95
+针叶螳螂	zhen ye tang lang	31
+炙烤肉肉山	zhi kao rou rou shan	10
+芝士峡谷	zhi shi xia gu	1

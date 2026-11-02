@@ -1,0 +1,12 @@
+# 词库名称: 竹霜
+# 词库分类: 其他
+# 词库描述: 我的世界视频原创作者，触手主播
+# 词条样例: 我的世界竹霜、神奇宝贝竹霜、竹霜岚、竹霜我的世界、竹霜
+# 解析词数: 5
+# 解析异常: 0
+
+神奇宝贝竹霜	shen qi bao bei zhu shuang	4
+我的世界竹霜	wo de shi jie zhu shuang	5
+竹霜	zhu shuang	1
+竹霜岚	zhu shuang lan	3
+竹霜我的世界	zhu shuang wo de shi jie	2

@@ -1,0 +1,14 @@
+# 词库名称: 只要你想玩的
+# 词库分类: 其它
+# 词库描述: 专为游戏打造
+# 词条样例: 奥比岛、摩尔庄园、奥拉星、洛克王国、天堂岛、时尚都市
+# 解析词数: 7
+# 解析异常: 0
+
+奥比岛	ao bi dao	6
+奥拉星	ao la xing	4
+弹弹堂	dan dan tang	7
+洛克王国	luo ke wang guo	3
+摩尔庄园	mo er zhuang yuan	5
+时尚都市	shi shang du shi	1
+天堂岛	tian tang dao	2

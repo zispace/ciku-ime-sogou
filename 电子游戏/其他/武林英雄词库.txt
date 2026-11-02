@@ -1,0 +1,256 @@
+# 词库名称: 武林英雄词库
+# 词库分类: 其它
+# 词库描述: 网页游戏武林英雄专用词库
+# 词条样例: 鸣山、每日福利、鬼隐、身法剑、防护系、姜尚
+# 解析词数: 249
+# 解析异常: 0
+
+霸气	ba qi	43
+百变	bai bian	38
+白起	bai qi	121
+爆发	bao fa	8
+包裹栏	bao guo lan	140
+臂力	bi li	26
+补遗剑法	bu yi jian fa	191
+不周山的落岩	bu zhou shan de luo yan	99
+蔡泽	cai ze	133
+残红欲尽	can hong yu jin	170
+残酷	can ku	59
+残杀战意	can sha zhan yi	221
+残影诀	can ying jue	225
+仓颉之冥思	cang jie zhi ming si	108
+昌平君	chang ping jun	120
+昌文君	chang wen jun	119
+陈塘守卫之镇压	chen tang shou wei zhi zhen ya	104
+斥魂	chi hun	219
+楚韩官道	chu han guan dao	149
+楚女善饰	chu nv shan shi	77
+穿心式	chuan xin shi	206
+穿越之纯涤纶	chuan yue zhi chun di lun	92
+穿越之灯心绒	chuan yue zhi deng xin rong	95
+穿越之的确良	chuan yue zhi di que liang	93
+穿越之卡其布	chuan yue zhi ka qi bu	91
+穿越之开司米	chuan yue zhi kai si mi	94
+穿越之小羊绒	chuan yue zhi xiao yang rong	96
+春秋之影	chun qiu zhi ying	101
+刺杀系	ci sha xi	234
+词缀	ci zhui	62
+淬毒匕首	cui du bi shou	210
+摧心式	cui xin shi	213
+定身式	ding shen shi	212
+顶天式	ding tian shi	193
+断筋式	duan jin shi	214
+断义战意	duan yi zhan yi	220
+锻造炉	duan zao lu	166
+锻造屋	duan zao wu	165
+夺仆之敌	duo pu zhi di	167
+婀娜娥皇	e nuo e huang	71
+发动几率	fa dong ji lv	230
+防护系	fang hu xi	238
+防枪	fang qiang	242
+防御力	fang yu li	53
+飞龙枪法	fei long qiang fa	174
+愤怒	fen nu	47
+冯切	feng qie	134
+风情女英	feng qing nv ying	72
+伏虎势	fu hu shi	175
+俘获	fu huo	168
+俘获奴隶	fu huo nu li	169
+甘茂	gan mao	125
+刚体	gang ti	20
+古道	gu dao	156
+关楼	guan lou	155
+管中邪	guan zhong xie	118
+鬼谷	gui gu	145
+鬼哭神嚎	gui ku shen hao	89
+鬼隐	gui yin	245
+韩风美人	han feng mei ren	75
+函谷	han gu	164
+函谷关	han gu guan	163
+函谷夹辅	han gu jia fu	158
+函关古道	han guan gu dao	157
+韩魏官道	han wei guan dao	148
+河东郡	he dong jun	153
+和氏璧	he shi bi	6
+何氏玉	he shi yu	7
+厚重	hou zhong	49
+桓奇	huan qi	116
+幻影	huan ying	37
+回马枪	hui ma qiang	179
+混沌	hun dun	58
+混元势	hun yuan shi	185
+基本匕法	ji ben bi fa	216
+基本剑法	ji ben jian fa	201
+基本枪法	ji ben qiang fa	189
+机会	ji hui	11
+技能消耗	ji neng xiao hao	229
+稷下剑法	ji xia jian fa	198
+夹辅	jia fu	248
+假父之铠	jia fu zhi kai	86
+尖刺	jian ci	34
+剑法总诀	jian fa zong jue	200
+坚固	jian gu	52
+健康	jian kang	17
+剑宗	jian zong	237
+姜尚	jiang shang	233
+绞喉式	jiao hou shi	223
+矫健	jiao jian	18
+金刚不坏	jin gang bu huai	181
+金枝玉叶	jin zhi yu ye	79
+精准	jing zhun	40
+九维	jiu wei	244
+举鼎式	ju ding shi	197
+绝情战意	jue qing zhan yi	222
+亢龙枪法	kang long qiang fa	183
+控制系	kong zhi xi	235
+狂暴	kuang bao	48
+狂风枪法	kuang feng qiang fa	173
+狂怒枪法	kuang nu qiang fa	186
+葵花	kui hua	31
+嫪毐	lao ai	117
+牢固	lao gu	50
+李信	li xin	126
+两仪	liang yi	29
+烈火	lie huo	66
+临淄	lin zi	231
+灵动	ling dong	24
+灵巧	ling qiao	21
+龙卷枪法	long juan qiang fa	180
+六合枪法	lu he qiang fa	172
+膂力	lv li	4
+马腹之裙甲	ma fu zhi qun jia	100
+茅焦	mao jiao	137
+美女图	mei nv tu	246
+每日福利	mei ri fu li	247
+魅影剑法	mei ying jian fa	190
+蒙骜	meng ao	115
+蒙恬	meng tian	114
+蒙武	meng wu	113
+蒙毅	meng yi	122
+米脂花容	mi zhi hua rong	82
+渑池	mian chi	143
+灭情战意	mie qing zhan yi	208
+敏锐	min rui	22
+冥府之守护	ming fu zhi shou hu	107
+鸣山	ming shan	249
+墨子剑法	mo zi jian fa	199
+内息	nei xi	54
+内息上限	nei xi shang xian	56
+怒蛟枪法	nu jiao qiang fa	184
+欧冶子	ou ye zi	141
+欧冶子的抹布	ou ye zi de ma bu	111
+庖丁解牛	pao ding jie niu	87
+蓬莱岛	peng lai dao	142
+否极之铁足	pi ji zhi tie zu	106
+破风枪法	po feng qiang fa	187
+破坏系	po huai xi	239
+破甲式	po jia shi	211
+破枪	po qiang	243
+破神诀	po shen jue	171
+破天式	po tian shi	192
+齐楚官道	qi chu guan dao	150
+气剑	qi jian	241
+齐女多情	qi nv duo qing	73
+气血	qi xue	57
+奇异	qi yi	41
+气宗	qi zong	236
+潜能	qian neng	10
+枪法总诀	qiang fa zong jue	178
+俏皮妹喜	qiao pi mei xi	70
+轻剑	qing jian	205
+轻灵	qing ling	23
+轻碎	qing sui	2
+秋水伊人	qiu shui yi ren	83
+软猥	ruan wei	36
+软玉温香	ruan yu wen xiang	85
+杀手夫人的香囊	sha shou fu ren de xiang nang	109
+杀手头目的挂坠	sha shou tou mu de gua zhui	110
+上党郡	shang dang jun	154
+蛇行枪法	she xing qiang fa	176
+身法刺	shen fa ci	203
+身法剑	shen fa jian	240
+神话娃娃	shen hua wa wa	65
+渑池	sheng chi	3
+噬魄	shi po	218
+嗜血	shi xue	32
+寿春	shou chun	232
+守护	shou hu	51
+司马错	si ma cuo	130
+司马靳	si ma jin	131
+搜心剑法	sou xin jian fa	194
+锁穴	suo xue	228
+泰来登云履	tai lai deng yun lv	105
+腾挪式	teng nuo shi	196
+体魄	ti po	19
+天赋	tian fu	9
+调息	tiao xi	13
+吐纳	tu na	14
+臀力	tun li	28
+屯留	tun liu	146
+腕力	wan li	25
+王贲	wang ben	123
+王翦	wang jian	112
+王朗	wang lang	128
+王陵	wang ling	135
+王者	wang zhe	44
+尉缭	wei liao	138
+魏赵官道	wei zhao guan dao	147
+温情骊姬	wen qing li ji	69
+五彩石镶边裤	wu cai shi xiang bian ku	97
+无痕式	wu hen shi	227
+物换星移	wu huan xing yi	182
+无命	wu ming	217
+无情	wu qing	42
+五神	wu shen	55
+无形	wu xing	39
+西秦武士之铠	xi qin wu shi zhi kai	90
+吸星	xi xing	30
+侠女柔情	xia nv rou qing	81
+夏启的野望	xia qi de ye wang	98
+霞之盔	xia zhi kui	103
+纤纤魏女	xian xian wei nv	78
+降龙势	xiang long shi	177
+小晏	xiao yan	63
+嚣张	xiao zhang	46
+邪恶战意	xie e zhan yi	209
+卸武式	xie wu shi	207
+幸运	xing yun	12
+凶残	xiong can	60
+秀丽褒姒	xiu li bao si	68
+休养	xiu yang	15
+徐先	xu xian	124
+血刺	xue ci	202
+燕国柔情	yan guo rou qing	74
+燕齐官道	yan qi guan dao	151
+艳治柔媚	yan zhi rou mei	80
+杨端和	yang duan he	129
+杨临风	yang lin feng	139
+腰力	yao li	27
+妖冶妲己	yao ye da ji	67
+野人十三	ye ren shi san	64
+易筋锻骨	yi jin duan gu	188
+饮马	yin ma	159
+饮马涧	yin ma jian	160
+尹喜	yin xi	136
+阴险	yin xian	33
+英布	ying bu	132
+雍容华贵	yong rong hua gui	84
+幽冥式	you ming shi	224
+愈合	yu he	16
+战国流星	zhan guo liu xing	102
+斩玄剑法	zhan xuan jian fa	195
+瞻紫楼	zhan zi lou	162
+章邯	zhang han	127
+赵女娇娆	zhao nv jiao rao	76
+赵燕官道	zhao yan guan dao	152
+致命	zhi ming	61
+重击	zhong ji	45
+重剑	zhong jian	204
+中牟	zhong mu	144
+中碎	zhong sui	1
+重碎	zhong sui	0
+追魂式	zhui hun shi	215
+追影式	zhui ying shi	226
+紫楼	zi lou	161
+紫玉	zi yu	5
+醉生梦死	zui sheng meng si	88

@@ -1,0 +1,148 @@
+# 词库名称: 网游-地下城守护者
+# 词库分类: 其它
+# 词库描述: 《地下城守护者OL》是一款以西方魔幻文化为主要背景的3D角色扮演类网络游戏
+# 词条样例: 暴躁恶魔、冰川裂谷、冰颅湾、车间、大熔炉、灯神后裔
+# 解析词数: 141
+# 解析异常: 0
+
+哀风雪谷	ai feng xue gu	141
+暗精灵射手	an jing ling she shou	140
+宝石	bao shi	139
+暴食之巢	bao shi zhi chao	138
+暴躁恶魔	bao zao e mo	137
+冰川监狱	bing chuan jian yu	136
+冰川裂谷	bing chuan lie gu	135
+冰冻机关	bing dong ji guan	134
+冰颅湾	bing lu wan	133
+材料仓库	cai liao cang ku	132
+巢穴	chao xue	131
+车间	che jian	130
+赤色沼泽	chi se zhao ze	129
+吹箭机关	chui jian ji guan	128
+大熔炉	da rong lu	127
+盗贼	dao zei	126
+灯神后裔	deng shen hou yi	125
+地精	di jing	124
+地下城资源木材	di xia cheng zi yuan mu cai	123
+巅峰龙穴	dian feng long xue	4
+赌场	du chang	120
+毒箭机关	du jian ji guan	122
+独角兽	du jiao shou	121
+堕落龙族	duo luo long zu	119
+恶鬼之城	e gui zhi cheng	118
+恶魔	e mo	117
+法师	fa shi	116
+房间与建筑	fang jian yu jian zhu	115
+翡翠魔境	fei cui mo jing	2
+工程师	gong cheng shi	114
+工匠	gong jiang	113
+光明精灵	guang ming jing ling	112
+滚石机关	gun shi ji guan	111
+海湾要塞	hai wan yao sai	110
+海象人	hai xiang ren	109
+黑暗精灵	hei an jing ling	108
+黑暗魔族	hei an mo zu	107
+黑暗女王	hei an nv wang	106
+黑暗骑士	hei an qi shi	105
+黑暗天使	hei an tian shi	104
+黑骷髅	hei ku lou	103
+红龙	hong long	102
+幻光森林	huan guang sen lin	101
+恢复领主	hui fu ling zhu	100
+毁灭领主	hui mie ling zhu	99
+火龙堡	huo long bao	98
+火炮机关	huo pao ji guan	97
+火球机关	huo qiu ji guan	96
+火蜥蜴	huo xi yi	95
+鸡舍	ji she	94
+监狱	jian yu	93
+金库	jin ku	92
+金骷髅	jin ku lou	91
+警报机关	jing bao ji guan	89
+竞技场	jing ji chang	88
+精灵射手	jing ling she shou	90
+巨盾领主	ju dun ling zhu	87
+巨剑领主	ju jian ling zhu	86
+巨龙火山	ju long huo shan	85
+巨人	ju ren	84
+可选角色	ke xuan jue se	83
+恐惧机关	kong ju ji guan	82
+雷鸣湿地	lei ming shi di	81
+类人魔	lei ren mo	80
+镰刀魔	lian dao mo	79
+炼金房	lian jin fang	78
+靓蓝矮人	liang lan ai ren	1
+猎犬	lie quan	76
+烈日荒原	lie ri huang yuan	77
+磷光矿洞	lin guang kuang dong	75
+硫磺	liu huang	74
+落枫镇	luo feng zhen	72
+萝莉	luo li	73
+门与机关	men yu ji guan	71
+咪咪	mi mi	5
+秘银	mi yin	70
+魔能巨像	mo neng ju xiang	69
+魔眼	mo yan	68
+魔族生物大全	mo zu sheng wu da quan	67
+墓地	mu di	66
+木门	mu men	65
+木桥	mu qiao	64
+怒风沙漠	nu feng sha mo	63
+怒焰堡	nu yan bao	62
+喷火机关	pen huo ji guan	61
+奇迹草原	qi ji cao yuan	60
+枪兵	qiang bing	59
+人类	ren lei	58
+人类联盟	ren lei lian meng	57
+人鱼	ren yu	56
+忍者	ren zhe	55
+日蚀神殿	ri shi shen dian	54
+三王古墓	san wang gu mu	53
+闪电机关	shan dian ji guan	52
+哨所	shao suo	51
+神殿	shen dian	50
+圣光城	sheng guang cheng	47
+圣骑士	sheng qi shi	46
+圣天使	sheng tian shi	45
+生物传送门	sheng wu chuan song men	49
+生物哨塔	sheng wu shao ta	48
+石材	shi cai	42
+世界传送门	shi jie chuan song men	39
+世界之树	shi jie zhi shu	38
+失落神殿	shi luo shen dian	44
+失落沼泽	shi luo zhao ze	43
+石桥	shi qiao	41
+石油	shi you	40
+树人	shu ren	37
+双刀领主	shuang dao ling zhu	36
+水晶	shui jing	35
+泰坦高原	tai tan gao yuan	34
+铁矿	tie kuang	33
+图书馆	tu shu guan	32
+巫师	wu shi	31
+系统种族	xi tong zhong zu	29
+吸血鬼	xi xue gui	30
+蜥蜴人	xi yi ren	3
+仙女	xian nv	28
+小恶鬼	xiao e gui	27
+小鬼	xiao gui	26
+刑训房	xing xun fang	25
+修道士	xiu dao shi	24
+血枫林	xue feng lin	23
+训练室	xun lian shi	22
+薰衣草高原	xun yi cao gao yuan	6
+亚特兰蒂斯	ya te lan di si	21
+吟游诗人	yin you shi ren	20
+永冻群岛	yong dong qun dao	19
+永笑谷	yong xiao gu	18
+幽暗通道	you an tong dao	17
+幽灵	you ling	16
+幽影丛林	you ying cong lin	15
+郁金香平原	yu jin xiang ping yuan	13
+鱼人	yu ren	14
+元素领主	yuan su ling zhu	12
+月魂谷	yue hun gu	11
+造物者遗迹	zao wu zhe yi ji	10
+闸门	zha men	9
+蒸汽坦克	zheng qi tan ke	8
+砖墙	zhuan qiang	7

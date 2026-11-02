@@ -1,0 +1,31 @@
+# 词库名称: 植物大战僵尸
+# 词库分类: 其它
+# 词库描述: 8月更新汉化版的植物大战僵尸中的各种不好打的名称
+# 词条样例: 坚果墙、土豆雷、小喷菇、阳光菇、地刺、草耙
+# 解析词数: 24
+# 解析异常: 0
+
+草耙	cao pa	7
+禅境花园	chan jing hua yuan	3
+磁力菇	ci li gu	8
+大喷菇	da pen gu	20
+大嘴花	da zui hua	22
+胆小菇	dan xiao gu	17
+地刺	di ci	14
+地刺王	di ci wang	5
+高坚果	gao jian guo	12
+海蘑菇	hai mo gu	11
+寒冰菇	han bing gu	16
+毁灭菇	hui mie gu	15
+火炬树桩	huo ju shu zhuang	13
+伽刚特尔	jia gang te er	1
+坚果墙	jian guo qiang	24
+裂荚	lie jia	9
+路灯花	lu deng hua	10
+魅惑菇	mei huo gu	18
+铁栅门僵尸	tie zha men jiang shi	2
+土豆雷	tu dou lei	23
+吸金磁菇	xi jin ci gu	4
+小喷菇	xiao pen gu	21
+阳光菇	yang guang gu	19
+忧郁菇	you yu gu	6

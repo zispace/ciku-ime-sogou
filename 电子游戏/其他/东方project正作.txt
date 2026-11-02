@@ -1,0 +1,29 @@
+# 词库名称: 东方project正作
+# 词库分类: 其它
+# 词库描述: 东方project所有正作
+# 词条样例: 东方project、东方妖妖梦、东方永夜抄、东方文花帖、东方星莲船、东方幻想乡
+# 解析词数: 22
+# 解析异常: 0
+
+东方茨歌仙	dong fang ci ge xian	1
+东方萃梦想	dong fang cui meng xiang	12
+东方地灵殿	dong fang di ling dian	16
+东方东方香霖堂	dong fang dong fang xiang lin tang	4
+东方绯想天	dong fang fei xiang tian	11
+东方非想天则	dong fang fei xiang tian ze	10
+东方封魔录	dong fang feng mo lu	8
+东方风神录	dong fang feng shen lu	17
+东方怪绮谈	dong fang guai qi tan	5
+东方红魔乡	dong fang hong mo xiang	22
+东方花映冢	dong fang hua ying zhong	19
+东方幻想乡	dong fang huan xiang xiang	6
+东方灵异传	dong fang ling yi chuan	9
+东方梦时空	dong fang meng shi kong	7
+东方儚月抄	dong fang meng yue chao	2
+东方三月精	dong fang san yue jing	13
+东方神灵庙	dong fang shen ling miao	14
+东方文花帖	dong fang wen hua tie	18
+东方星莲船	dong fang xing lian chuan	15
+东方妖妖梦	dong fang yao yao meng	21
+东方永夜抄	dong fang yong ye chao	20
+东方紫香花	dong fang zi xiang hua	3

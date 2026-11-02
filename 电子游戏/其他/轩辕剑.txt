@@ -1,0 +1,35 @@
+# 词库名称: 轩辕剑
+# 词库分类: 其它
+# 词库描述: 方方面面等添加
+# 词条样例: 焉逢、端蒙、强梧、徒维、祝犁、昭阳
+# 解析词数: 28
+# 解析异常: 0
+
+白衣	bai yi	2
+持国护天	chi guo hu tian	11
+持国无敌	chi guo wu di	7
+端蒙	duan meng	27
+多闻无双	duo wen wu shuang	6
+观星台	guan xing tai	1
+广目无边	guang mu wu bian	4
+横艾	heng ai	20
+箕谷小村	ji gu xiao cun	12
+绝命岩	jue ming yan	3
+马弃	ma qi	13
+破元仙露	po yuan xian lu	15
+强梧	qiang wu	25
+商横	shang heng	22
+尚章	shang zhang	19
+神秘果	shen mi guo	16
+收化	shou hua	18
+黍离	shu li	8
+四愁诗并序	si chou shi bing xu	9
+司徒蔷	si tu qiang	14
+土地神符	tu di shen fu	17
+徒维	tu wei	24
+焉逢	yan feng	28
+游兆	you zhao	26
+增长无量	zeng zhang wu liang	5
+张衡	zhang heng	10
+昭阳	zhao yang	21
+祝犁	zhu li	23

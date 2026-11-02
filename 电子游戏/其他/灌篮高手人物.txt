@@ -1,0 +1,69 @@
+# 词库名称: 灌篮高手人物
+# 词库分类: 其它
+# 词库描述: 灌篮高手人物名称以及球队名称
+# 词条样例: 樱木花道、三井寿、角田悟、桑田登纪、高头、牧绅一
+# 解析词数: 62
+# 解析异常: 0
+
+爱和学园	ai he xue yuan	3
+岸本实理	an ben shi li	20
+安田靖春	an tian jing chun	53
+板仓大二郎	ban cang da er lang	19
+北野	bei ye	22
+彩子	cai zi	56
+长谷川一志	chang gu chuan yi zhi	27
+潮崎哲士	chao qi zhe shi	52
+赤木刚宪	chi mu gang xian	57
+赤木晴子	chi mu qing zi	55
+池上亮二	chi shang liang er	32
+丰玉	feng yu	23
+福田吉兆	fu tian ji zhao	35
+高砂一马	gao sha yi ma	42
+高头	gao tou	46
+高野昭一	gao ye zhao yi	25
+宫城良田	gong cheng liang tian	58
+宫益义范	gong yi yi fan	40
+海南	hai nan	47
+河田美纪男	he tian mei ji nan	10
+河田雅史	he tian ya shi	13
+花形透	hua xing tou	28
+角田悟	jiao tian wu	51
+井上雄彦	jing shang xiong yan	1
+陵南	ling nan	39
+流川枫	liu chuan feng	60
+名朋工业	ming peng gong ye	5
+木暮公延	mu mu gong yan	54
+牧绅一	mu shen yi	45
+南烈	nan lie	21
+清田信长	qing tian xin chang	43
+三井寿	san jing shou	59
+桑田登纪	sang tian deng ji	48
+森重宽	sen zhong kuan	4
+山王工业	shan wang gong ye	16
+深津一成	shen jin yi cheng	14
+神宗一郎	shen zong yi lang	44
+石井健太郎	shi jing jian tai lang	50
+矢崤京平	shi xiao jing ping	18
+松本稔	song ben ren	9
+堂本	tang ben	15
+藤真健司	teng zhen jian si	29
+田冈茂一	tian gang mao yi	38
+武藤正	wu teng zheng	41
+武园	wu yuan	7
+仙道彰	xian dao zhang	36
+湘北	xiang bei	62
+相田彦一	xiang tian yan yi	31
+翔阳	xiang yang	30
+小田龙政	xiao tian long zheng	6
+岩田三秋	yan tian san qiu	17
+野边将广	ye bian jiang guang	11
+伊藤卓	yi teng zhuo	24
+一之仓聪	yi zhi cang cong	8
+樱木花道	ying mu hua dao	61
+永野满	yong ye man	26
+鱼住纯	yu zhu chun	37
+越野宏明	yue ye hong ming	34
+泽北荣治	ze bei rong zhi	12
+植草智之	zhi cao zhi zhi	33
+诸星大	zhu xing da	2
+左左冈智	zuo zuo gang zhi	49

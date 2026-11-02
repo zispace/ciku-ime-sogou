@@ -1,0 +1,19 @@
+# 词库名称: 网游-龙之梦
+# 词库分类: 其它
+# 词库描述: 《龙之梦》是暴雨娱乐自主研发的一款3D浪漫轻武侠MMORPG。
+# 词条样例: 仿真古典、武术、武侠世界、武林志士、神秘剑谱、逍遥侠
+# 解析词数: 12
+# 解析异常: 0
+
+北宋末年	bei song mo nian	8
+晨暮	chen mu	1
+仿真古典	fang zhen gu dian	12
+秘宫	mi gong	5
+明教	ming jiao	6
+神秘剑谱	shen mi jian pu	3
+武林志士	wu lin zhi shi	7
+武术	wu shu	11
+武侠世界	wu xia shi jie	9
+逍遥	xiao yao	10
+逍遥侠	xiao yao xia	2
+中原	zhong yuan	4

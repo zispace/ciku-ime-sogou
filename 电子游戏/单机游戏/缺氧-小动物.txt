@@ -1,0 +1,50 @@
+# 词库名称: 缺氧-小动物
+# 词库分类: 策略经营
+# 词库描述: 小动物名称
+# 词条样例: 皇家虫、珊瑚虫、滑鳞壁虎、喷浮飞鱼、厚壳飞鱼
+# 解析词数: 43
+# 解析异常: 0
+
+草质哈奇	cao zhi ha qi	42
+长毛浮油生物	chang mao fu you sheng wu	21
+虫果果虫	chong guo guo chong	8
+大嘴鱼	da zui yu	24
+电弧蛞蝓	dian hu kuo yu	11
+发光虫	fa guang chong	39
+辐射蜂	fu she feng	6
+辐射蜂巢	fu she feng chao	5
+浮油生物	fu you sheng wu	23
+光滑哈奇	guang hua ha qi	40
+光耀虫	guang yao chong	33
+贵族飞鱼	gui zu fei yu	27
+海绵蛞蝓	hai mian kuo yu	9
+好吃哈奇	hao chi ha qi	43
+厚壳飞鱼	hou ke fei yu	29
+狐鹿	hu lu	4
+滑鳞壁虎	hua lin bi hu	31
+皇家虫	huang jia chong	37
+皇犸兔	huang ma tu	2
+洁净飞鱼	jie jing fei yu	28
+毛鳞壁虎	mao lin bi hu	32
+毛绒树鼠	mao rong shu shu	19
+木壳蟹	mu ke xie	16
+帕库鱼	pa ku yu	26
+抛壳蟹	pao ke xie	18
+喷浮飞鱼	pen fu fei yu	30
+锹环田鼠	qiao huan tian shu	15
+热带帕库鱼	re dai pa ku yu	25
+绒犸兔	rong ma tu	3
+熔岩浮油生物	rong yan fu you sheng wu	22
+沙泥蟹	sha ni xie	17
+珊瑚虫	shan hu chong	36
+深渊虫	shen yuan chong	34
+石壳哈奇	shi ke ha qi	41
+释气海牛	shi qi hai niu	13
+树鼠	shu shu	20
+栓角海豹	shuan jiao hai bao	1
+天蓝虫	tian lan chong	35
+甜素甲虫	tian su jia chong	7
+烟雾蛞蝓	yan wu kuo yu	10
+阳光虫	yang guang chong	38
+疫病章鱼	yi bing zhang yu	12
+珍馐田鼠	zhen xiu tian shu	14

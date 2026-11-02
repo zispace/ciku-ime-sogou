@@ -1,0 +1,34 @@
+# 词库名称: 斗战神制符
+# 词库分类: 其它
+# 词库描述: 游戏内常用词条
+# 词条样例: 金刚印、狮子印、装备重铸、百褐藤、赤缨须、淡麻叶
+# 解析词数: 27
+# 解析异常: 0
+
+百褐藤	bai he teng	15
+宝藏小妖	bao zang xiao yao	17
+赤火法咒	chi huo fa zhou	22
+赤缨须	chi ying xu	14
+淡麻叶	dan ma ye	13
+风助火势	feng zhu huo shi	21
+光芒印	guang mang yin	25
+火蕊根	huo rui gen	12
+火自风出	huo zi feng chu	20
+金刚印	jin gang yin	27
+苦檀果	ku tan guo	11
+楞伽守护	leng jia shou hu	19
+灵风法盾	ling feng fa dun	18
+龙卷天罡	long juan tian gang	24
+木笔花	mu bi hua	10
+狮子印	shi zi yin	26
+素馨花	su xin hua	9
+雾葛藤	wu ge teng	8
+五行草	wu xing cao	7
+香缘参	xiang yuan can	6
+焰楠根	yan nan gen	3
+阴风噬魂	yin feng shi hun	23
+银河天桂	yin he tian gui	4
+月利叶	yue li ye	5
+芸竺参	yun zhu can	2
+装备重铸	zhuang bei chong zhu	16
+紫苓须	zi ling xu	1

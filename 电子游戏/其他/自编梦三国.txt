@@ -1,0 +1,41 @@
+# 词库名称: 自编梦三国
+# 词库分类: 其它
+# 词库描述: 老打错字
+# 词条样例: 大控、反刺、羊刀、禁锢、小倍、守家
+# 解析词数: 34
+# 解析异常: 0
+
+冰甲	bing jia	27
+拆家	chai jia	19
+出专属	chu zhuan shu	4
+出装	chu zhuang	29
+大倍	da bei	22
+大后期	da hou qi	31
+大控	da kong	32
+单上	dan shang	15
+单下	dan xia	14
+单中	dan zhong	34
+反刺	fan ci	28
+狗链	gou lian	11
+红甲	hong jia	6
+红仗	hong zhang	5
+后手	hou shou	30
+禁锢	jin gu	25
+没肉啊	mei rou a	2
+你跑啥	ni pao sha	13
+漂亮	piao liang	3
+破甲	po jia	8
+七星	qi xing	9
+泣血枪	qi xue qiang	10
+抢先手	qiang xian shou	1
+嗜魔古仗	shi mo gu zhang	24
+守高地	shou gao di	17
+守家	shou jia	18
+刷野	shua ye	16
+跳大	tiao da	12
+偷塔	tou ta	20
+推塔	tui ta	21
+无双	wu shuang	7
+先手控	xian shou kong	33
+小倍	xiao bei	23
+羊刀	yang dao	26

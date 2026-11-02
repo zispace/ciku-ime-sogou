@@ -1,0 +1,22 @@
+# 词库名称: 网游-锦衣卫
+# 词库分类: 其它
+# 词库描述: 《锦衣卫》最大的特色，不同于传统网游简单的势力关系，而是为玩家设计了错综复杂的势力之争
+# 词条样例: 神机营、官阶系统、朱雀、青龙、玄武
+# 解析词数: 15
+# 解析异常: 0
+
+白虎	bai hu	4
+官阶系统	guan jie xi tong	9
+虎卫堂	hu wei tang	15
+护膝	hu xi	5
+护腰	hu yao	7
+肩膀	jian bang	8
+锦衣神器	jin yi shen qi	13
+锦衣战甲	jin yi zhan jia	14
+青龙	qing long	1
+神机营	shen ji ying	10
+玄武	xuan wu	2
+玄心殿	xuan xin dian	12
+御剑阁	yu jian ge	11
+战靴	zhan xue	6
+朱雀	zhu que	3

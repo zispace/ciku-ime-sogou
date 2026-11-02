@@ -1,0 +1,24 @@
+# 词库名称: 网游-T game
+# 词库分类: 其它
+# 词库描述: 采用领先的虚幻3引擎。次世代的画面能给玩家更高的视觉享受。游戏人物特色突出，拥有很多独有的武器。
+# 词条样例: 团队战、爆破战、歼灭战、联盟政府、守卫者、武器库
+# 解析词数: 17
+# 解析异常: 0
+
+爆破	bao po	5
+爆破战	bao po zhan	15
+仓库	cang ku	3
+刀战	dao zhan	12
+歼灭战	jian mie zhan	13
+狙击战	ju ji zhan	14
+联盟国	lian meng guo	1
+联盟政府	lian meng zheng fu	8
+强国	qiang guo	10
+生存战	sheng cun zhan	17
+守卫者	shou wei zhe	7
+塔纳赛哈	ta na sai ha	2
+塔纳赛哈联盟国	ta na sai ha lian meng guo	11
+突击者	tu ji zhe	6
+团队战	tuan dui zhan	16
+武器库	wu qi ku	4
+资源国	zi yuan guo	9

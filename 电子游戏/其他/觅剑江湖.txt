@@ -1,0 +1,50 @@
+# 词库名称: 觅剑江湖
+# 词库分类: 其它
+# 词库描述: 答题词库
+# 词条样例: 劉禪、沈璧君、鐵萍姑、路小佳、葉元章、百損道人
+# 解析词数: 43
+# 解析异常: 0
+
+白居易	bai ju yi	17
+百損道人	bai sun dao ren	25
+扁鵲	bian que	14
+晁錯	chao cuo	4
+段正明	duan zheng ming	38
+哥舒天	ge shu tian	43
+賈誼	gu yi	3
+韓非子	han fei zi	20
+韓世忠	han shi zhong	21
+漢武帝劉徹	han wu di liu che	12
+何太沖	he tai chong	10
+華佗	hua tuo	6
+皇太極	huang tai ji	22
+江楓	jiang feng	23
+錦毛鼠	jin mao shu	13
+荊無命	jing mo ming	7
+孔子	kong zi	41
+李曼青	li man qing	33
+劉禪	liu chan	37
+路小佳	lu xiao jia	29
+歐陽修	ou yang xiu	16
+龐統	pang tong	26
+晴雯	qing wen	40
+沈璧君	shen bi jun	31
+沈德鴻	shen de hong	15
+司馬炎	si ma yan	24
+孫臏	sun bin	19
+鐵萍姑	tie ping gu	30
+鐵扇公主	tie shan gong zhu	32
+王語嫣	wang yu yan	8
+王重陽	wang zhong yang	28
+項羽	xiang yu	36
+蕭朝貴	xiao chao gui	5
+蕭遠山	xiao yuan shan	34
+小指	xiao zhi	11
+辛棄疾	xin qi ji	42
+嚴複	yan fu	9
+瑤姬	yao ji	1
+葉元章	ye yuan zhang	27
+岳飛	yue fei	18
+張翠山	zhang cui shan	35
+镇南王	zhen nan wang	39
+朱升	zhu sheng	2

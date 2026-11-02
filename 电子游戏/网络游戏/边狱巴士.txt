@@ -1,0 +1,25 @@
+# 词库名称: 边狱巴士
+# 词库分类: 回合游戏
+# 词库描述: 自己想就做
+# 词条样例: 但丁、堂吉诃德、默尔索、希斯克利夫、辛克莱、奥提斯
+# 解析词数: 18
+# 解析异常: 0
+
+阿赖耶识	a lai ye shi	4
+阿良夜	a liang ye	3
+奥提斯	ao ti si	6
+边狱巴士	bian yu ba shi	18
+但丁	dan ding	17
+浮士德	fu shi de	15
+格里高尔	ge li gao er	5
+鸿璐	hong lu	11
+里恩	li en	1
+李箱	li xiang	16
+良秀	liang xiu	13
+罗佳	luo jia	8
+默尔索	mo er suo	12
+堂吉诃德	tang ji he de	14
+希斯克利夫	xi si ke li fu	10
+辛克莱	xin ke lai	7
+盐见夜	yan jian ye	2
+以实玛利	yi shi ma li	9

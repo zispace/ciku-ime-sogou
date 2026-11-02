@@ -1,0 +1,43 @@
+# 词库名称: 谜之魔盒
+# 词库分类: 其它
+# 词库描述: 飒漫画精品人气丛书《谜之魔盒》， 刘飒主编，金鱼主笔。 安雅，霓炎，荀烨，鸦，魔王，特尔卡，伏京奈，娜塔莎，阿加莎。。。。。
+# 词条样例: 谜之魔盒、安雅、阿加莎、忆柳、大祭司、使魔
+# 解析词数: 36
+# 解析异常: 0
+
+阿加莎	a jia sha	29
+安雅	an ya	35
+贝琪	bei qi	10
+本尊	ben zun	15
+晨星塔伯	chen xing ta bo	25
+大祭司	da ji si	21
+德卡拉	de ka la	20
+封印	feng yin	13
+伏京奈	fu jing nai	31
+黑暗空间	hei an kong jian	3
+回忆之主	hui yi zhi zhu	12
+莱茵夫人	lai yin fu ren	22
+兰妮	lan ni	4
+谜之魔盒	mi zhi mo he	36
+魔化	mo hua	2
+魔王	mo wang	32
+魔王本尊	mo wang ben zun	14
+魔王之血	mo wang zhi xue	1
+娜塔莎	na ta sha	30
+纳特	na te	16
+霓炎	ni yan	34
+奇拉弥	qi la mi	23
+蔷薇花语	qiang wei hua yu	11
+使魔	shi mo	19
+试验塔	shi yan ta	8
+狩猎	shou lie	18
+特尔卡	te er ka	26
+兔兔酱	tu tu jiang	28
+希欧拉	xi ou la	17
+雪可	xue ke	27
+荀烨	xun ye	33
+忆柳	yi liu	24
+莺暖	ying nuan	7
+忧姐	you jie	6
+尤瑞克	you rui ke	5
+祖尔洛克	zu er luo ke	9

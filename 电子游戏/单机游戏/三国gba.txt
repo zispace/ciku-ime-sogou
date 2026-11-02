@@ -1,0 +1,13 @@
+# 词库名称: 三国gba
+# 词库分类: 策略经营
+# 词库描述: 三国gba相关词库
+# 词条样例: 关羽、张飞、刘备、黄忠、马超、赵云
+# 解析词数: 6
+# 解析异常: 0
+
+关羽	guan yu	6
+黄忠	huang zhong	3
+刘备	liu bei	4
+马超	ma chao	2
+张飞	zhang fei	5
+赵云	zhao yun	1

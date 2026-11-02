@@ -1,0 +1,17 @@
+# 词库名称: 新墨香词库
+# 词库分类: 角色扮演
+# 词库描述: 新墨香游戏词
+# 词条样例: 洗恶、属性、副本、摆摊、真武器
+# 解析词数: 10
+# 解析异常: 0
+
+摆摊	bai tan	1
+副本	fu ben	8
+绝招	jue zhao	4
+卡怪	ka guai	2
+开红	kai hong	7
+属性	shu xing	9
+武功	wu gong	10
+洗恶	xi e	6
+真武器	zhen wu qi	3
+装备	zhuang bei	5

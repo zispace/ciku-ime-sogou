@@ -1,0 +1,107 @@
+# 词库名称: 东方补充档1
+# 词库分类: 其他
+# 词库描述: 第一次做词库。 补充了新的东方游戏，书籍，人物，音乐，地点，和其他内容（弹幕狂们的黑市，东方兽王园，东方锦上京，东方人妖名鉴，东方智灵奇传，东方醉蝶华，东方幻存神签，宇佐见的魔法书，秘封俱乐部，东方幻想的音乐）和其他东方词库疑似缺少的部分内容 搜狗太屑了上传真难用
+# 词条样例: 弹幕狂们的黑市、锦上京、人妖名鉴、东方幻存神签、虹色的北斗七星、大地之底刚欲之海
+# 解析词数: 100
+# 解析异常: 0
+
+奥野田美宵	ao ye tian mei xiao	6
+被水淹没的沉愁地狱	bei shui yan mo de chen chou di yu	83
+毕竟不单夜晚有鬼怪	bi jing bu dan ye wan you gui guai	27
+比普朗克更短的须臾	bi pu lang ke geng duan de xu yu	38
+不变的日常	bu bian de ri chang	45
+不等式的廷克贝尔	bu deng shi de ting ke bei er	30
+不回首的黄泉路	bu hui shou de huang quan lu	64
+沉入记忆深海的少女	chen ru ji yi shen hai de shao nv	50
+尘塚姥芽	chen zhong lao ya	15
+大地之底刚欲之海	da di zhi di gang yu zhi hai	82
+弹幕狂们的黑市	dan mu kuang men de hei shi	100
+道神驯子	dao shen xun zi	13
+第一百次黑市	di yi bai ci hei shi	73
+东方幻存神签	dong fang huan cun shen qian	89
+东方锦上京	dong fang jin shang jing	97
+东方人妖名鉴	dong fang ren yao ming jian	95
+东方兽王园	dong fang shou wang yuan	99
+东方智灵奇传	dong fang zhi ling qi chuan	93
+东方醉蝶华	dong fang zui die hua	91
+渡里贝子	du li bei zi	10
+独一无二的投影	du yi wu er de tou ying	23
+独自一人的常陆行路	du zi yi ren de chang lu xing lu	28
+二人不值一提的博物志	er ren bu zhi yi ti de bo wu zhi	39
+二岩猯藏	er yan tuan cang	21
+封兽魑魅	feng shou chi mei	14
+宫出口瑞灵	gong chu kou rui ling	7
+黑市无处不在	hei shi wu chu bu zai	75
+虹色的北斗七星	hong se de bei dou qi xing	85
+幻存神签	huan cun shen qian	88
+黄昏的魔术师	huang hun de mo shu shi	40
+即便为世间所遗忘	ji bian wei shi jian suo yi wang	58
+祭司王约翰的黄金境	ji si wang yue han de huang jin jing	54
+禁忌的膜壁	jin ji de mo bi	36
+锦上京	jin shang jing	96
+锦上巫女	jin shang wu nv	60
+锦月丰姬	jin yue feng ji	9
+金字塔的神域	jin zi ta de shen yu	49
+旧世界的冒险酒馆	jiu shi jie de mao xian jiu guan	33
+旧约酒馆	jiu yue jiu guan	86
+驹草赌场	ju cao du chang	2
+老亚当酒吧	lao ya dang jiu ba	35
+猎鹿旧忆回潮	lie lu jiu yi hui chao	51
+令人心跳的司空见惯幻想乡	ling ren xin tiao de si kong jian guan huan xiang xiang	77
+迈向存在生与死的世界	mai xiang cun zai sheng yu si de shi jie	42
+迈向生死更迭的世界	mai xiang sheng si geng die de shi jie	43
+梦幻能	meng huan neng	29
+梦幻漂流	meng huan piao liu	47
+绵月的符卡	mian yue de fu ka	25
+绵月依姬	mian yue yi ji	8
+魔兽紧急升空	mo shou jin ji sheng kong	69
+拿起弹幕吧弹幕狂们	na qi dan mu ba dan mu kuang men	74
+鲵吞亭	ni tun ting	3
+磐永阿梨夜	pan yong a li ye	11
+七石之狼登天吞云	qi shi zhi lang deng tian tun yun	32
+七夕坂梦幻能	qi xi ban meng huan neng	84
+全有机体的记忆	quan you ji ti de ji yi	80
+人妖名鉴	ren yao ming jian	94
+日白残无	ri bai can wu	16
+日出七夕坂	ri chu qi xi ban	31
+日日是红日	ri ri shi hong ri	22
+三头慧之子	san tou hui zhi zi	19
+森林里面有鬼怪哦	sen lin li mian you gui guai o	55
+神秘的神社	shen mi de shen she	24
+神圣森林	shen sheng sen lin	57
+神圣之森	shen sheng zhi sen	56
+世间万物皆可爱	shi jian wan wu jie ke ai	71
+世界如此可爱	shi jie ru ci ke ai	70
+事已至此就赌上性命来猜谜吧	shi yi zhi ci jiu du shang xing ming lai cai mi ba	53
+收藏家的忧郁午后	shou cang jia de you yu wu hou	78
+兽王们的小憩	shou wang men de xiao qi	62
+兽王园	shou wang yuan	98
+兽之智慧	shou zhi zhi hui	72
+双壳贝上的幻觉	shuang ke bei shang de huan jue	46
+四色迷宫	si se mi gong	52
+孙美天	sun mei tian	20
+所爱所怜的凡尘居所	suo ai suo lian de fan chen ju suo	59
+所爱所怜的日常	suo ai suo lian de ri chang	44
+贪欲之兽的记忆	tan yu zhi shou de ji yi	81
+天火人血枪	tian huo ren xue qiang	18
+天理人欲	tian li ren yu	79
+外人鸡尾酒	wai ren ji wei jiu	34
+维缦浅间	wei man qian jian	12
+无缘塚	wu yuan zhong	5
+吸血怪兽卓柏卡布拉	xi xue guai shou zhuo bai ka bu la	65
+贤者之海	xian zhe zhi hai	4
+宵暗的魔术师	xiao an de mo shu shi	41
+小小的香格里拉	xiao xiao de xiang ge li la	67
+薛定谔的怪猫	xue ding e de guai mao	37
+妖怪上钩	yao guai shang gou	76
+妖怪宇宙旅行	yao guai yu zhou lv xing	26
+野兽有智慧吗	ye shou you zhi hui ma	61
+勇敢又慵懒的妖兽	yong gan you yong lan de yao shou	66
+悠久山上鬼	you jiu shan shang gui	68
+御阿礼之子	yu a li zhi zi	1
+豫母都日狭美	yu mu dou ri xia mei	17
+宇佐见的魔法书	yu zuo jian de mo fa shu	87
+越轨者们的无碍光	yue gui zhe men de wu ai guang	63
+早已习惯最终孑然一身	zao yi xi guan zui zhong jie ran yi shen	48
+智灵奇传	zhi ling qi chuan	92
+醉蝶华	zui die hua	90

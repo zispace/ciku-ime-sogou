@@ -1,0 +1,37 @@
+# 词库名称: 火炬之光
+# 词库分类: 其它
+# 词库描述: 火炬之光单机游戏词库
+# 词条样例: 传递伤害、盔甲、机器人零件、灰烬石之触、爆破火炮、点击手雷
+# 解析词数: 30
+# 解析异常: 0
+
+暴风爆裂	bao feng bao lie	20
+爆破火炮	bao po huo pao	16
+壁垒	bi lei	10
+超荷	chao he	6
+超能	chao neng	18
+充能领域	chong neng ling yu	2
+传递沉默	chuan di chen mo	26
+传递伤害	chuan di shang hai	30
+点击手雷	dian ji shou lei	13
+盾击	dun ji	8
+灰烬锤	hui jin chui	23
+灰烬石	hui jin shi	21
+灰烬石震	hui jin shi zhen	19
+灰烬石之触	hui jin shi zhi chu	22
+回血机器人	hui xue ji qi ren	17
+火焰猛击	huo yan meng ji	1
+机器人零件	ji qi ren ling jian	28
+巨锤机器人	ju chui ji qi ren	11
+盔甲	kui jia	29
+力场	li chang	7
+烈焰锤	lie yan chui	25
+命运庇护	ming yun bi hu	4
+能量复原	neng liang fu yuan	3
+能量支配	neng liang zhi pei	9
+齐射	qi she	12
+上毒	shang du	27
+震波	zhen bo	24
+致残屠刀	zhi can tu dao	5
+蜘蛛雷	zhi zhu lei	15
+自走火炮	zi zou huo pao	14

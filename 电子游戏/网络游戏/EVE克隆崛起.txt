@@ -1,0 +1,12 @@
+# 词库名称: EVE克隆崛起
+# 词库分类: 其他
+# 词库描述: EVE星战前夜
+# 词条样例: 星战前夜、克隆崛起、无烬星河、网易、玩家社区
+# 解析词数: 5
+# 解析异常: 0
+
+克隆崛起	ke long jue qi	4
+玩家社区	wan jia she qu	1
+网易	wang yi	2
+无烬星河	wu jin xing he	3
+星战前夜	xing zhan qian ye	5

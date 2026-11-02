@@ -1,0 +1,30 @@
+# 词库名称: 网游-汉武大帝
+# 词库分类: 其它
+# 词库描述: 《汉武大帝》是百游最新推出的MMORPG历史战争网游
+# 词条样例: 辅助、高防、高攻、弓手、灵敏、陷阱
+# 解析词数: 23
+# 解析异常: 0
+
+刺客	ci ke	23
+单体攻击	dan ti gong ji	22
+辅助	fu zhu	21
+高防	gao fang	20
+高攻	gao gong	19
+弓手	gong shou	18
+加防	jia fang	17
+加攻	jia gong	16
+近战	jin zhan	15
+灵敏	ling min	13
+魔法	mo fa	12
+能抗	neng kang	11
+天师	tian shi	10
+伪装	wei zhuang	9
+物理	wu li	7
+武士	wu shi	8
+陷阱	xian jing	6
+血厚	xue hou	5
+医师	yi shi	4
+远程	yuan cheng	3
+乐师	yue shi	14
+增效	zeng xiao	2
+治疗	zhi liao	1

@@ -1,0 +1,24 @@
+# 词库名称: 奥奇传说
+# 词库分类: 其它
+# 词库描述: 奥奇传说
+# 词条样例: 生气阎罗、奥奇传说、阿修、阿瑞、圣兽、梦之队
+# 解析词数: 17
+# 解析异常: 0
+
+阿瑞	a rui	7
+阿修	a xiu	9
+奥奇传说	ao qi chuan shuo	11
+奥义梦之队	ao yi meng zhi dui	2
+帝释天	di shi tian	5
+梦之队	meng zhi dui	3
+诺亚	nuo ya	14
+圣骑光轮	sheng qi guang lun	16
+圣骑迷踪	sheng qi mi zong	17
+圣骑天闪	sheng qi tian shan	15
+圣骑阎罗	sheng qi yan luo	1
+圣兽	sheng shou	4
+五王	wu wang	12
+小诺	xiao nuo	10
+小天	xiao tian	8
+小炎	xiao yan	6
+修尔	xiu er	13

@@ -1,0 +1,28 @@
+# 词库名称: 奥比岛新
+# 词库分类: 其它
+# 词库描述: 奥比岛
+# 词条样例: 绝版、家具、服装、交易、精品、塔罗圣殿
+# 解析词数: 21
+# 解析异常: 0
+
+奥币	ao bi	12
+奥比岛	ao bi dao	21
+充奥币	chong ao bi	8
+充红宝石	chong hong bao shi	9
+充值	chong zhi	11
+动物园	dong wu yuan	6
+服装	fu zhuang	18
+好友	hao you	1
+红宝石	hong bao shi	10
+家具	jia ju	19
+交易	jiao yi	16
+金币	jin bi	13
+精灵	jing ling	3
+精品	jing pin	15
+晶钻	jing zuan	14
+绝版	jue ban	20
+水族馆	shui zu guan	7
+塔罗圣殿	ta luo sheng dian	4
+物品栏	wu pin lan	2
+新品	xin pin	17
+植物园	zhi wu yuan	5

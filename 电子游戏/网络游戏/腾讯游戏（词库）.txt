@@ -1,0 +1,13 @@
+# 词库名称: 腾讯游戏（词库）
+# 词库分类: 其他
+# 词库描述: 本词库支持所有腾讯游戏的介入（包括：手机游戏）
+# 词条样例: 天天炫斗、天天飞车、雷霆战机、英雄联盟、穿越火线
+# 解析词数: 6
+# 解析异常: 0
+
+穿越火线	chuan yue huo xian	5
+飞车	fei che	6
+雷霆战机	lei ting zhan ji	1
+天天飞车	tian tian fei che	3
+天天炫斗	tian tian xuan dou	2
+英雄联盟	ying xiong lian meng	4

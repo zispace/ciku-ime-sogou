@@ -1,0 +1,109 @@
+# 词库名称: 天书奇谈
+# 词库分类: 其它
+# 词库描述: 天书奇谈游戏词汇
+# 词条样例: 飞花溅玉、一朝归元、千蛛万毒手、天书、暗影迷踪拳、伏魔七
+# 解析词数: 102
+# 解析异常: 0
+
+暗影迷踪	an ying mi zong	91
+暗影迷踪拳	an ying mi zong quan	92
+暗影魔咒	an ying mo zhou	71
+八荒	ba huang	82
+八荒六合	ba huang lu he	83
+八荒秘籍	ba huang mi ji	80
+被乱了	bei luan le	72
+北影月	bei ying yue	39
+闭关包	bi guan bao	44
+沉水	chen shui	69
+沉水秘籍	chen shui mi ji	67
+除暴中	chu bao zhong	41
+穿心	chuan xin	2
+慈悲咒	ci bei zhou	70
+大湖	da hu	25
+丹养	dan yang	43
+东影月	dong ying yue	38
+毒手	du shou	93
+二倍熟练	er bei shou lian	63
+飞花	fei hua	85
+飞花溅玉	fei hua jian yu	84
+飞花秘籍	fei hua mi ji	81
+腐骨	fu gu	1
+伏魔刀法	fu mo dao fa	101
+伏魔七	fu mo qi	90
+广寒仓库	guang han cang ku	13
+广寒柱子	guang han zhu zi	12
+昊天	hao tian	56
+昊天罡气	hao tian gang qi	59
+湖心	hu xin	24
+化功	hua gong	88
+唤灭	huan mie	77
+唤灭破	huan mie po	78
+皇城	huang cheng	31
+回音柱子	hui yin zhu zi	22
+技能经验	ji neng jing yan	42
+极品丹	ji pin dan	53
+极品洗髓	ji pin xi sui	46
+寄售行	ji shou xing	33
+疾影	ji ying	86
+疾影袭心	ji ying xi xin	87
+姜太后	jiang tai hou	30
+精品丹	jing pin dan	54
+精品洗髓	jing pin xi sui	47
+聚灵	ju ling	62
+君临	jun lin	98
+冷嘲	leng chao	97
+灵昌	ling chang	36
+灵昌仓库	ling chang cang ku	35
+灵昌广场	ling chang guang chang	8
+灵昌柱子	ling chang zhu zi	34
+六脉	liu mai	99
+六脉七	liu mai qi	89
+龙息乱	long xi luan	55
+龙斩	long zhan	6
+魅惑	mei huo	73
+梦魔咒	meng mo zhou	3
+迷雾	mi wu	19
+密霞	mi xia	20
+南公告	nan gong gao	26
+凝神	ning shen	4
+女娲任务	nv wa ren wu	7
+破釜	po fu	100
+千蛛	qian zhu	94
+千蛛万毒手	qian zhu wan du shou	95
+三倍熟练	san bei shou lian	64
+上品丹	shang pin dan	52
+上品洗髓	shang pin xi sui	45
+尚其	shang qi	21
+摄魂	she hun	74
+神还	shen hai	51
+神兽还童	shen shou huan tong	50
+圣灵	sheng ling	57
+圣灵附体	sheng ling fu ti	58
+时雨	shi yu	27
+刷时雨	shua shi yu	28
+刷熟练	shua shou lian	65
+刷塔	shua ta	29
+双倍怪	shuang bei guai	61
+水爆	shui bao	23
+四相	si xiang	79
+天地极乐	tian di ji le	60
+天书	tian shu	102
+天涯海角	tian ya hai jiao	18
+恸地	tong di	76
+恸地神咒	tong di shen zhou	75
+万化灵丹	wan hua ling dan	48
+万化秘露	wan hua mi lu	49
+舞修罗	wu xiu luo	32
+西影月	xi ying yue	40
+仙气	xian qi	5
+仙音	xian yin	68
+仙音秘籍	xian yin mi ji	66
+小时聚灵	xiao shi ju ling	9
+新月村	xin yue cun	37
+一朝归元	yi zhao gui yuan	96
+召凤	zhao feng	17
+追大仙	zhui da xian	11
+坠龙	zhui long	16
+坠龙仓库	zhui long cang ku	15
+坠龙柱子	zhui long zhu zi	14
+追小白	zhui xiao bai	10

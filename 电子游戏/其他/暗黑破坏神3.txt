@@ -1,0 +1,23 @@
+# 词库名称: 暗黑破坏神3
+# 词库分类: 其它
+# 词库描述: 大菠萝3
+# 词条样例: 冈姆、色欲女王、舔爷、亵渎、迪亚布罗、伊卒尔
+# 解析词数: 16
+# 解析异常: 0
+
+大菠萝	da bo luo	16
+刀爷	dao ye	9
+迪亚布罗	di ya bu luo	3
+法爷	fa ye	8
+冈姆	gang mu	13
+抗性	kang xing	11
+拉卡诺斯	la ka nuo si	1
+秘法加持	mi fa jia chi	7
+涅法雷姆	nie fa lei mu	15
+色欲女王	se yu nv wang	12
+泰瑞尔	tai rui er	14
+舔爷	tian ye	10
+投射抑制	tou she yi zhi	4
+瘟疫	wen yi	5
+亵渎	xie du	6
+伊卒尔	yi zu er	2

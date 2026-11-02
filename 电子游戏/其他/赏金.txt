@@ -1,0 +1,19 @@
+# 词库名称: 赏金
+# 词库分类: 其它
+# 词库描述: 赏金神侠
+# 词条样例: 喜乐、元天尊、玄蜂、赏金神侠、紫荆凌霄
+# 解析词数: 12
+# 解析异常: 0
+
+赤炎兽	chi yan shou	10
+蜂火	feng huo	2
+红孩儿	hong hai er	8
+红苏	hong su	1
+来生	lai sheng	4
+茉莱	mo lai	7
+赏金神侠	shang jin shen xia	12
+苏拉	su la	9
+喜乐	xi le	6
+玄蜂	xuan feng	11
+元天尊	yuan tian zun	3
+紫荆凌霄	zi jing ling xiao	5

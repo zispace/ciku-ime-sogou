@@ -1,0 +1,36 @@
+# 词库名称: 网游-武侠无双
+# 词库分类: 其它
+# 词库描述: 《武侠无双》是由重庆创游软件有限公司开发的武侠风格2D MMORPG
+# 词条样例: 外防修为、闪避、外功修为、无双、体力
+# 解析词数: 29
+# 解析异常: 0
+
+暴击	bao ji	11
+攻击速度	gong ji su du	6
+秘籍宝箱	mi ji bao xiang	2
+内防	nei fang	17
+内防修为	nei fang xiu wei	25
+内攻	nei gong	19
+内功修为	nei gong xiu wei	27
+内力	nei li	15
+内力修为	nei li xiu wei	23
+其他待定	qi ta dai ding	1
+闪避	shan bi	12
+升级经验	sheng ji jing yan	5
+生命	sheng ming	16
+生命修为	sheng ming xiu wei	24
+属性名称	shu xing ming cheng	29
+体力	ti li	14
+体力修为	ti li xiu wei	22
+外防	wai fang	18
+外防修为	wai fang xiu wei	26
+外攻	wai gong	20
+外功修为	wai gong xiu wei	28
+无双	wu shuang	13
+无双修为	wu shuang xiu wei	21
+武学经验	wu xue jing yan	4
+阳功功力	yang gong gong li	8
+移动速度	yi dong su du	7
+阴功功力	yin gong gong li	9
+元宝	yuan bao	3
+致命一击	zhi ming yi ji	10

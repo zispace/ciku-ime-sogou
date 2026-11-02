@@ -1,0 +1,14 @@
+# 词库名称: 王者荣耀名词
+# 词库分类: 角色扮演
+# 词库描述: 这里全是王者的一些常用名词
+# 词条样例: 顺风局、请求支援、快来抓人、进攻敌方水晶、集合埋伏
+# 解析词数: 7
+# 解析异常: 0
+
+集合埋伏	ji he mai fu	4
+进攻敌方水晶	jin gong di fang shui jing	6
+快回泉水	kuai hui quan shui	5
+快来抓人	kuai lai zhua ren	3
+请求支援	qing qiu zhi yuan	7
+全体撤退	quan ti che tui	2
+顺风局	shun feng ju	1

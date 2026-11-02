@@ -1,0 +1,15 @@
+# 词库名称: 韩服龙之谷
+# 词库分类: 其它
+# 词库描述: 韩服龙之谷交易所及常用对话使用
+# 词条样例: 贵妇人的戒指、秘密的铜箱子、秘银装饰品、不爆炸的火箭、龙之追随者的翡翠、磨损的齿轮
+# 解析词数: 8
+# 解析异常: 0
+
+不爆炸的火箭	bu bao zha de huo jian	4
+古代魔法师的签名	gu dai mo fa shi de qian ming	7
+贵妇人的戒指	gui fu ren de jie zhi	8
+龙之追随者的翡翠	long zhi zhui sui zhe de fei cui	3
+秘密的铜箱子	mi mi de tong xiang zi	6
+秘银装饰品	mi yin zhuang shi pin	5
+磨损的齿轮	mo sun de chi lun	2
+羽毛装饰品	yu mao zhuang shi pin	1

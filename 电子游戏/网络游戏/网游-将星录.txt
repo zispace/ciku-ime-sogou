@@ -1,0 +1,27 @@
+# 词库名称: 网游-将星录
+# 词库分类: 其它
+# 词库描述: 全新RPG网页游戏巨作《将星录》
+# 词条样例: 刺客、飞刀、蓝将、绿将、术士、刷新数量
+# 解析词数: 20
+# 解析异常: 0
+
+白将	bai jiang	20
+刺客	ci ke	19
+大乔	da qiao	18
+飞刀	fei dao	17
+光明城	guang ming cheng	16
+酒馆	jiu guan	15
+酒馆位置	jiu guan wei zhi	14
+蓝将	lan jiang	13
+绿将	lv jiang	12
+猛将	meng jiang	11
+山河城	shan he cheng	10
+善见城	shan jian cheng	9
+术士	shu shi	8
+刷新品质	shua xin pin zhi	7
+刷新时间	shua xin shi jian	6
+刷新数量	shua xin shu liang	5
+小乔	xiao qiao	4
+杨玉环	yang yu huan	3
+英雄志	ying xiong zhi	2
+赵飞燕	zhao fei yan	1

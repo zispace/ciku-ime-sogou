@@ -1,0 +1,38 @@
+# 词库名称: 洛克人X系列基本资料
+# 词库分类: 其它
+# 词库描述: 洛克人X系列基本资料，不太全，多指教
+# 词条样例: 艾克斯、异常者猎人、异常者、西格纳斯、剑圣装甲、精灵战争
+# 解析词数: 31
+# 解析异常: 0
+
+艾克赛尔	ai ke sai er	23
+艾克斯	ai ke si	29
+暗影装甲	an ying zhuang jia	17
+奥米茄	ao mi qie	3
+霸法	ba fa	6
+超级装甲	chao ji zhuang jia	19
+盖特博士	gai te bo shi	12
+盖亚装甲	gai ya zhuang jia	20
+剑圣装甲	jian sheng zhuang jia	18
+杰洛	jie luo	28
+精灵战争	jing ling zhan zheng	15
+精灵之母	jing ling zhi mu	4
+凯恩博士	kai en bo shi	5
+苦恼回路	ku nao hui lu	1
+莱特博士	lai te bo shi	22
+雷德	lei de	7
+雷普利机器人	lei pu li ji qi ren	31
+洛克人	luo ke ren	30
+生命能源	sheng ming neng yuan	10
+思考回路	si kao hui lu	2
+天星击	tian xing ji	9
+天鹰装甲	tian ying zhuang jia	21
+天照霸	tian zhao ba	8
+忘却之地	wang que zhi di	13
+威尔博士	wei er bo shi	14
+威利博士	wei li bo shi	16
+武器能源	wu qi neng yuan	11
+西格玛	xi ge ma	27
+西格纳斯	xi ge na si	24
+异常者	yi chang zhe	25
+异常者猎人	yi chang zhe lie ren	26

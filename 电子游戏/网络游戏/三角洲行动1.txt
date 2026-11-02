@@ -1,0 +1,36 @@
+# 词库名称: 三角洲行动1
+# 词库分类: 射击游戏
+# 词库描述: 三角洲行动相关词汇
+# 词条样例: 猛攻、拉闸、撤离点、蜂医、牧羊人、佐娅
+# 解析词数: 29
+# 解析异常: 0
+
+巴克什	ba ke shen	3
+长弓	chang gong	6
+长弓溪谷	chang gong xi gu	7
+潮汐监狱	chao xi jian yu	1
+撤离点	che li dian	25
+大坝	da ba	8
+盾狗	dun gou	24
+蜂医	feng yi	18
+狗牌	gou pai	21
+骇爪	hai zhao	14
+航天基地	hang tian ji di	5
+红狼	hong lang	20
+监狱	jian yu	2
+拉闸	la zha	26
+老黑	lao hei	15
+牢太	lao tai	23
+零号大坝	ling hao da ba	9
+露娜	lu na	17
+麦小鼠	mai xiao shu	13
+猛攻	meng gong	28
+免保	mian bao	27
+牧羊人	mu yang ren	16
+女医	nv yi	10
+鼠鼠	shu shu	29
+威龙	wei long	19
+乌鲁鲁	wu lu lu	12
+行天	xing tian	4
+撞车	zhuang che	22
+佐娅	zuo ya	11

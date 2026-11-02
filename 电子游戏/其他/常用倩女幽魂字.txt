@@ -1,0 +1,150 @@
+# 词库名称: 常用倩女幽魂字
+# 词库分类: 其它
+# 词库描述: 为了方便倩女幽魂玩家，玩倩女幽魂的时候，打字方便点，所以写了一点游戏常用的词，不是很全，希望大家喜欢。
+# 词条样例: 轻功、突破、鸡窝、兔子、鬼器
+# 解析词数: 143
+# 解析异常: 0
+
+阿格拉	a ge la	27
+安抚亡魂	an fu wang hun	21
+八宝洞	ba bao dong	22
+帮贡	bang gong	111
+帮会	bang hui	112
+帮会活动	bang hui huo dong	109
+帮会救急令	bang hui jiu ji ling	107
+帮会联赛	bang hui lian sai	104
+帮会任务	bang hui ren wu	3
+帮战	bang zhan	110
+包裹	bao guo	6
+镖行天下	biao xing tian xia	130
+布袋和尚	bu dai he shang	118
+捕猎	bu lie	79
+采掘	cai jue	78
+采薇	cai wei	23
+藏宝阁	cang bao ge	62
+藏宝图	cang bao tu	54
+仓库	cang ku	84
+大二	da er	122
+打孔	da kong	93
+大三	da san	123
+道具	dao ju	59
+刀客	dao ke	66
+冻三	dong san	38
+盾牌	dun pai	52
+躲避	duo bi	9
+法力	fa li	40
+伐木	fa mu	77
+法术	fa shu	11
+方士	fang shi	63
+房屋	fang wu	83
+飞行棋	fei xing qi	18
+粉紫	fen zi	138
+酆都	feng du	29
+伏魂牌	fu hun pai	96
+根骨	gen gu	14
+弓箭手	gong jian shou	69
+工艺	gong yi	74
+官府任务	guan fu ren wu	4
+关宁校场	guan ning xiao chang	102
+鬼器	gui qi	136
+杭州	hang zhou	36
+河伯	he bo	120
+黑风洞	hei feng dong	31
+横扫变异怪	heng sao bian yi guai	133
+护腕	hu wan	51
+积分	ji fen	94
+鸡窝	ji wo	140
+吉星高照	ji xing gao zhao	132
+甲士	jia shi	70
+加血	jia xue	8
+结婚	jie hun	86
+戒指	jie zhi	45
+金拔	jin ba	121
+金陵	jin ling	37
+镜花接力赛	jing hua jie li sai	108
+剧情	ju qing	128
+卷轴	juan zhou	88
+觉华岛	jue hua dao	100
+绝技	jue ji	71
+角色	jue se	60
+卡等级	ka deng ji	89
+开店	kai dian	55
+抗性	kang xing	114
+寇岛	kou dao	105
+跨服	kua fu	103
+兰若寺	lan ruo si	32
+力量	li liang	16
+炼药	lian yao	76
+灵兽	ling shou	97
+领双	ling shuang	39
+刘亦菲	liu yi fei	26
+美人目	mei ren mu	129
+魅者	mei zhe	68
+门派闯关	men pai chuang guan	24
+秘籍	mi ji	72
+敏捷	min jie	15
+木作	mu zuo	73
+逆天	ni tian	134
+宁远城	ning yuan cheng	101
+排行榜	pai hang bang	113
+跑环	pao huan	117
+跑商	pao shang	85
+烹饪	peng ren	75
+破军争夺战	po jun zheng duo zhan	19
+蒲家村	pu jia cun	34
+七绝	qi jue	135
+气血	qi xue	41
+强化装备	qiang hua zhuang bei	91
+轻功	qing gong	131
+三生石	san sheng shi	87
+商人	shang ren	1
+生活技能	sheng huo ji neng	81
+升级	sheng ji	90
+声望	sheng wang	95
+圣战令	sheng zhan ling	99
+师门任务	shi men ren wu	5
+时装	shi zhuang	7
+手套	shou tao	47
+手镯	shou zhuo	44
+书院	shu yuan	82
+刷鱼	shua yu	124
+双生国	shuang sheng guo	106
+桃花扇	tao hua shan	126
+天宫	tian gong	28
+头盔	tou kui	50
+突破	tu po	127
+兔子	tu zi	125
+忘川	wang chuan	30
+网易	wang yi	20
+物理	wu li	12
+五灵	wu ling	119
+武器	wu qi	53
+吴山石	wu shan shi	92
+洗装备	xi zhuang bei	17
+侠客	xia ke	65
+项链	xiang lian	43
+鞋子	xie zi	46
+幸运	xing yun	137
+修炼	xiu lian	115
+修为	xiu wei	116
+杨家镇	yang jia zhen	33
+腰带	yao dai	48
+药店	yao dian	2
+夜宴	ye yan	141
+衣服	yi fu	49
+异人	yi ren	67
+医生	yi sheng	64
+易市	yi shi	35
+一条龙	yi tiao long	143
+银两	yin liang	61
+银票	yin piao	57
+元宝	yuan bao	58
+照妖	zhao yao	142
+智力	zhi li	13
+致命	zhi ming	10
+种植	zhong zhi	80
+装备	zhuang bei	56
+捉鬼	zhuo gui	25
+紫装	zi zhuang	139
+坐骑	zuo qi	98
+坐骑装备	zuo qi zhuang bei	42

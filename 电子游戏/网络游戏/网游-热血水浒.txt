@@ -1,0 +1,23 @@
+# 词库名称: 网游-热血水浒
+# 词库分类: 其它
+# 词库描述: 《热血水浒》是三色岛运营的一款战争策略游戏
+# 词条样例: 战神、天师、大刀、魔杖、法剑、河北
+# 解析词数: 16
+# 解析异常: 0
+
+大刀	da dao	10
+法剑	fa jian	4
+法王	fa wang	15
+弓箭	gong jian	9
+河北	he bei	1
+河北义军	he bei yi jun	6
+淮西	huai xi	2
+淮西义军	huai xi yi jun	7
+江南	jiang nan	11
+江南义军	jiang nan yi jun	8
+猎人	lie ren	12
+魅影	mei ying	13
+魔杖	mo zhang	5
+双刃	shuang ren	3
+天师	tian shi	14
+战神	zhan shen	16

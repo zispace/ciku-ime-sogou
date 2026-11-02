@@ -1,0 +1,14 @@
+# 词库名称: 飘渺西游
+# 词库分类: 其它
+# 词库描述: 一款Q版网页游戏
+# 词条样例: 飘渺西游、西游、飘渺、网游、普陀、狐妖
+# 解析词数: 7
+# 解析异常: 0
+
+狐妖	hu yao	1
+龙宫	long gong	3
+飘渺	piao miao	5
+飘渺西游	piao miao xi you	7
+普陀	pu tuo	2
+网游	wang you	4
+西游	xi you	6

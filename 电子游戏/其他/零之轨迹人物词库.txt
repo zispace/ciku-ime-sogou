@@ -1,0 +1,46 @@
+# 词库名称: 零之轨迹人物词库
+# 词库分类: 其它
+# 词库描述: 零之轨迹不完全人物姓名词库，能想起多少是多少吧~
+# 词条样例: 瓦吉、约修亚、修莉、艾莉、伊莉娅
+# 解析词数: 39
+# 解析异常: 0
+
+阿奈斯特	a nai si te	11
+艾莉	ai li	38
+艾丝蒂尔	ai si di er	29
+蔡特	cai te	17
+曹李	cao li	18
+达德利	da de li	31
+迪塔	di ta	10
+芙兰	fu lan	32
+盖伊	gai yi	21
+格蕾丝	ge lei si	7
+哈尔特曼	ha er te man	12
+哈罗德	ha luo de	5
+亨利	heng li	14
+加尔西亚	jia er xi ya	19
+柯林	ke lin	3
+兰迪	lan di	36
+雷克特	lei ke te	1
+莉夏	li xia	25
+罗伊德	luo yi de	39
+马尔克尼	ma er ke ni	20
+玛利亚贝尔	ma li ya bei er	9
+麦克道尔	mai ke dao er	13
+米蕾优	mi lei you	15
+诺艾尔	nuo ai er	33
+琪雅	qi ya	22
+赛尔盖	sai er gai	30
+塞茜尔	sai qian er	23
+索菲亚	suo fei ya	4
+索尼娅	suo ni ya	16
+缇欧	ti ou	37
+瓦吉	wa ji	35
+瓦鲁多	wa lu duo	34
+雾香	wu xiang	2
+修莉	xiu li	24
+亚里欧斯	ya li ou si	27
+伊莉娅	yi li ya	26
+约阿希姆	yue a xi mu	8
+约拿	yue na	6
+约修亚	yue xiu ya	28

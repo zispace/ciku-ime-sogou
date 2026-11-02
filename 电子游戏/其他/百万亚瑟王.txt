@@ -1,0 +1,61 @@
+# 词库名称: 百万亚瑟王
+# 词库分类: 其它
+# 词库描述: 手游《百万亚瑟王》国服
+# 词条样例: 满破、狼娘、舔卡、屌丝卡、蛆娘、牌面
+# 解析词数: 54
+# 解析异常: 0
+
+艾妮多	ai ni duo	23
+卑弥呼	bei mi hu	25
+波比	bo bi	21
+纯白型	chun bai xing	29
+德斯迪奥	de si di ao	2
+第二型	di er xing	13
+迪拿丹	di na dan	4
+屌丝卡	diao si ka	42
+钉娘	ding niang	39
+费奥纳雷	fei ao na lei	10
+佛罗娜	fo luo na	9
+橄榄石	gan lan shi	28
+感谢型	gan xie xing	17
+高文	gao wen	7
+桂妮薇儿	gui ni wei er	5
+华恋型	hua lian xing	12
+幻兽型堕天型	huan shou xing duo tian xing	14
+辉夜	hui ye	30
+姬忧型	ji you xing	31
+加雷斯	jia lei si	26
+加西亚	jia xi ya	35
+剑瑟	jian se	44
+科罗旺	ke luo wang	3
+莱普珍	lai pu zhen	32
+兰克	lan ke	11
+兰斯洛特	lan si luo te	6
+狼娘	lang niang	49
+李尔德	li er de	43
+马蒂莎	ma di sha	22
+满破	man po	51
+满闪	man shan	52
+梅林	mei lin	19
+魔瑟	mo se	45
+奶卡	nai ka	50
+妮妙	ni miao	20
+逆行型	ni xing xing	18
+扭蛋券	niu dan quan	46
+牌面	pai mian	38
+佩蒂	pei di	36
+佩罗妮	pei luo ni	24
+琪妮安	qi ni an	54
+蛆娘	qu niang	40
+闪卡	shan ka	41
+丝宁	si ning	1
+舔卡	tian ka	48
+尾刀	wei dao	47
+希格露恩	xi ge lu en	8
+小灰人	xiao hui ren	53
+雪娜	xue na	15
+学徒型	xue tu xing	33
+异界型	yi jie xing	16
+义妹型	yi mei xing	37
+支援型	zhi yuan xing	34
+竹姬	zhu ji	27

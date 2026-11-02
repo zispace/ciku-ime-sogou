@@ -1,0 +1,26 @@
+# 词库名称: 格斗游戏
+# 词库分类: 其它
+# 词库描述: 包括最新好玩格斗游戏，以及游戏相关人物名称。
+# 词条样例: 苍翼默示录、豪血寺一族、兽化格斗、北斗之拳、真侍魂、东京番外地
+# 解析词数: 19
+# 解析异常: 0
+
+阿鲁卡纳之心	a lu ka na zhi xin	5
+霸王丸	ba wang wan	3
+北斗之拳	bei dou zhi quan	7
+苍翼默示录	cang yi mo shi lu	19
+超级街头霸王	chao ji jie tou ba wang	6
+东京番外地	dong jing fan wai di	2
+斗神传	dou shen chuan	1
+饿狼传说	e lang chuan shuo	10
+格斗之王	ge dou zhi wang	11
+豪血寺一族	hao xue si yi zu	15
+街头霸王	jie tou ba wang	17
+梅喧	mei xuan	13
+纱梦	sha meng	12
+兽化格斗	shou hua ge dou	9
+撕裂重罪	si lie zhong zui	16
+御津暗慈	yu jin an ci	14
+月姬格斗	yue ji ge dou	8
+真侍魂	zhen shi hun	4
+罪恶装备	zui e zhuang bei	18

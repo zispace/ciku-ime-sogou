@@ -1,0 +1,1338 @@
+# 词库名称: 我的世界植物魔法模组
+# 词库分类: 其他
+# 词库描述: 包含我的世界植物魔法模组的所有物品、实体
+# 词条样例: 暗藏着规则、盖亚陷阱、火花、投掷的物品、荆棘飞轮
+# 解析词数: 1331
+# 解析异常: 0
+
+阿卡纳蔷薇	a ka na qiang wei	755
+阿卡纳蔷薇盆栽	a ka na qiang wei pen zai	753
+阿兹勒赫瓷砖	a zi le he ci zhuan	1053
+艾琳的意志	ai lin de yi zhi	378
+暗藏着规则	an cang zhe gui ze	1327
+暗黑莲花	an hei lian hua	391
+奥丁之戒	ao ding zhi jie	326
+傲慢符文	ao man fu wen	508
+奥秘平台	ao mi ping tai	1140
+白雏菊	bai chu ju	775
+白雏菊盆栽	bai chu ju pen zai	773
+白色铲	bai se chan	103
+白色锄	bai se chu	135
+白色的植物魔法	bai se de zhi wu mo fa	231
+白色斧	bai se fu	151
+白色浮空花	bai se fu kong hua	1071
+白色镐	bai se gao	119
+白色高神秘花	bai se gao shen mi hua	882
+白色花瓣块	bai se hua ban kuai	933
+白色火花升级	bai se huo hua sheng ji	183
+白色剑	bai se jian	87
+白色葡萄牙楼梯	bai se pu tao ya lou ti	815
+白色葡萄牙路面	bai se pu tao ya lu mian	821
+白色葡萄牙台阶	bai se pu tao ya tai jie	809
+白色神秘花	bai se shen mi hua	1269
+白色神秘花瓣	bai se shen mi hua ban	569
+白色神秘花盆栽	bai se shen mi hua pen zai	1253
+白色树	bai se shu	215
+白色微光蘑菇	bai se wei guang mo gu	915
+白色微光蘑菇盆栽	bai se wei guang mo gu pen zai	899
+白色小土豆面具	bai se xiao tu dou mian ju	199
+白色荧光花	bai se ying guang hua	1172
+白色荧光花盆栽	bai se ying guang hua pen zai	1156
+白色鱼	bai se yu	167
+白色植物魔法辞典	bai se zhi wu mo fa ci dian	247
+斑点蝴蝶结	ban dian hu die jie	359
+斑斓花	ban lan hua	730
+斑斓花盆栽	ban lan hua pen zai	728
+斑斓装置	ban lan zhuang zhi	1275
+绊线	ban xian	525
+绑定	bang ding	43
+暴怒符文	bao nu fu wen	510
+暴食符文	bao shi fu wen	513
+爆炸	bao zha	537
+被塑形	bei su xing	8
+崩坏	beng huai	702
+崩解	beng jie	56
+彼方兰	bi fang lan	739
+彼方兰盆栽	bi fang lan pen zai	737
+变成矿石	bian cheng kuang shi	26
+变向	bian xiang	529
+变质高山石墙	bian zhi gao shan shi qiang	954
+变质高山石头	bian zhi gao shan shi tou	1034
+变质高山石头楼梯	bian zhi gao shan shi tou lou ti	1002
+变质高山石头台阶	bian zhi gao shan shi tou tai jie	978
+变质高山石砖	bian zhi gao shan shi zhuan	1018
+变质高山石砖楼梯	bian zhi gao shan shi zhuan lou ti	986
+变质高山石砖墙	bian zhi gao shan shi zhuan qiang	938
+变质高山石砖台阶	bian zhi gao shan shi zhuan tai jie	962
+变质高山圆石	bian zhi gao shan yuan shi	1026
+变质高山圆石楼梯	bian zhi gao shan yuan shi lou ti	994
+变质高山圆石墙	bian zhi gao shan yuan shi qiang	946
+变质高山圆石台阶	bian zhi gao shan yuan shi tai jie	970
+变质高原石墙	bian zhi gao yuan shi qiang	949
+变质高原石头	bian zhi gao yuan shi tou	1029
+变质高原石头楼梯	bian zhi gao yuan shi tou lou ti	997
+变质高原石头台阶	bian zhi gao yuan shi tou tai jie	973
+变质高原石砖	bian zhi gao yuan shi zhuan	1013
+变质高原石砖楼梯	bian zhi gao yuan shi zhuan lou ti	981
+变质高原石砖台阶	bian zhi gao yuan shi zhuan tai jie	957
+变质高原圆石	bian zhi gao yuan yuan shi	1021
+变质高原圆石楼梯	bian zhi gao yuan yuan shi lou ti	989
+变质高原圆石墙	bian zhi gao yuan yuan shi qiang	941
+变质高原圆石台阶	bian zhi gao yuan yuan shi tai jie	965
+变质菌丝石墙	bian zhi jun si shi qiang	953
+变质菌丝石头	bian zhi jun si shi tou	1033
+变质菌丝石头楼梯	bian zhi jun si shi tou lou ti	1001
+变质菌丝石头台阶	bian zhi jun si shi tou tai jie	977
+变质菌丝石砖	bian zhi jun si shi zhuan	1017
+变质菌丝石砖楼梯	bian zhi jun si shi zhuan lou ti	985
+变质菌丝石砖墙	bian zhi jun si shi zhuan qiang	937
+变质菌丝石砖台阶	bian zhi jun si shi zhuan tai jie	961
+变质菌丝圆石	bian zhi jun si yuan shi	1025
+变质菌丝圆石楼梯	bian zhi jun si yuan shi lou ti	993
+变质菌丝圆石墙	bian zhi jun si yuan shi qiang	945
+变质菌丝圆石台阶	bian zhi jun si yuan shi tai jie	969
+变质平原石墙	bian zhi ping yuan shi qiang	955
+变质平原石头	bian zhi ping yuan shi tou	1035
+变质平原石头楼梯	bian zhi ping yuan shi tou lou ti	1003
+变质平原石头台阶	bian zhi ping yuan shi tou tai jie	979
+变质平原石砖	bian zhi ping yuan shi zhuan	1019
+变质平原石砖楼梯	bian zhi ping yuan shi zhuan lou ti	987
+变质平原石砖墙	bian zhi ping yuan shi zhuan qiang	939
+变质平原石砖台阶	bian zhi ping yuan shi zhuan tai jie	963
+变质平原圆石	bian zhi ping yuan yuan shi	1027
+变质平原圆石楼梯	bian zhi ping yuan yuan shi lou ti	995
+变质平原圆石墙	bian zhi ping yuan yuan shi qiang	947
+变质平原圆石台阶	bian zhi ping yuan yuan shi tai jie	971
+变质森林石墙	bian zhi sen lin shi qiang	956
+变质森林石头	bian zhi sen lin shi tou	1036
+变质森林石头楼梯	bian zhi sen lin shi tou lou ti	1004
+变质森林石头台阶	bian zhi sen lin shi tou tai jie	980
+变质森林石砖	bian zhi sen lin shi zhuan	1020
+变质森林石砖楼梯	bian zhi sen lin shi zhuan lou ti	988
+变质森林石砖墙	bian zhi sen lin shi zhuan qiang	940
+变质森林石砖台阶	bian zhi sen lin shi zhuan tai jie	964
+变质森林圆石	bian zhi sen lin yuan shi	1028
+变质森林圆石楼梯	bian zhi sen lin yuan shi lou ti	996
+变质森林圆石墙	bian zhi sen lin yuan shi qiang	948
+变质森林圆石台阶	bian zhi sen lin yuan shi tai jie	972
+变质沙漠石墙	bian zhi sha mo shi qiang	951
+变质沙漠石头	bian zhi sha mo shi tou	1031
+变质沙漠石头楼梯	bian zhi sha mo shi tou lou ti	999
+变质沙漠石头台阶	bian zhi sha mo shi tou tai jie	975
+变质沙漠石砖	bian zhi sha mo shi zhuan	1015
+变质沙漠石砖楼梯	bian zhi sha mo shi zhuan lou ti	983
+变质沙漠石砖墙	bian zhi sha mo shi zhuan qiang	935
+变质沙漠石砖台阶	bian zhi sha mo shi zhuan tai jie	959
+变质沙漠圆石	bian zhi sha mo yuan shi	1023
+变质沙漠圆石楼梯	bian zhi sha mo yuan shi lou ti	991
+变质沙漠圆石墙	bian zhi sha mo yuan shi qiang	943
+变质沙漠圆石台阶	bian zhi sha mo yuan shi tai jie	967
+变质雪原石墙	bian zhi xue yuan shi qiang	950
+变质雪原石头	bian zhi xue yuan shi tou	1030
+变质雪原石头楼梯	bian zhi xue yuan shi tou lou ti	998
+变质雪原石头台阶	bian zhi xue yuan shi tou tai jie	974
+变质雪原石砖	bian zhi xue yuan shi zhuan	1014
+变质雪原石砖楼梯	bian zhi xue yuan shi zhuan lou ti	982
+变质雪原石砖墙	bian zhi xue yuan shi zhuan qiang	934
+变质雪原石砖台阶	bian zhi xue yuan shi zhuan tai jie	958
+变质雪原圆石	bian zhi xue yuan yuan shi	1022
+变质雪原圆石楼梯	bian zhi xue yuan yuan shi lou ti	990
+变质雪原圆石墙	bian zhi xue yuan yuan shi qiang	942
+变质雪原圆石台阶	bian zhi xue yuan yuan shi tai jie	966
+变质沼泽石墙	bian zhi zhao ze shi qiang	952
+变质沼泽石头	bian zhi zhao ze shi tou	1032
+变质沼泽石头楼梯	bian zhi zhao ze shi tou lou ti	1000
+变质沼泽石头台阶	bian zhi zhao ze shi tou tai jie	976
+变质沼泽石砖	bian zhi zhao ze shi zhuan	1016
+变质沼泽石砖楼梯	bian zhi zhao ze shi zhuan lou ti	984
+变质沼泽石砖墙	bian zhi zhao ze shi zhuan qiang	936
+变质沼泽石砖台阶	bian zhi zhao ze shi zhuan tai jie	960
+变质沼泽圆石	bian zhi zhao ze yuan shi	1024
+变质沼泽圆石楼梯	bian zhi zhao ze yuan shi lou ti	992
+变质沼泽圆石墙	bian zhi zhao ze yuan shi qiang	944
+变质沼泽圆石台阶	bian zhi zhao ze yuan shi tai jie	968
+病毒	bing du	2
+玻璃镐	bo li gao	413
+不包括卢比	bu bao kuo lu bi	630
+不和谐之音	bu he xie zhi yin	311
+不和谐之音方块	bu he xie zhi yin fang kuai	825
+不破平台	bu po ping tai	1138
+不适合血法	bu shi he xue fa	758
+不愉快	bu yu kuai	738
+彩虹玻璃板	cai hong bo li ban	791
+彩虹桥法杖	cai hong qiao fa zhang	426
+彩虹桥方块	cai hong qiao fang kuai	822
+采花袋	cai hua dai	333
+草地之种	cao di zhi zhong	502
+岔路微光	cha lu wei guang	854
+产能类植物	chan neng lei zhi wu	83
+唱片农场	chang pian nong chang	1288
+橙色铲	cheng se chan	104
+橙色锄	cheng se chu	136
+橙色的植物魔法	cheng se de zhi wu mo fa	232
+橙色斧	cheng se fu	152
+橙色浮空花	cheng se fu kong hua	1070
+橙色镐	cheng se gao	120
+橙色高神秘花	cheng se gao shen mi hua	881
+橙色花瓣块	cheng se hua ban kuai	932
+橙色火花升级	cheng se huo hua sheng ji	184
+橙色剑	cheng se jian	88
+橙色墨镜	cheng se mo jing	342
+橙色神秘花	cheng se shen mi hua	1268
+橙色神秘花瓣	cheng se shen mi hua ban	568
+橙色神秘花盆栽	cheng se shen mi hua pen zai	1252
+橙色树	cheng se shu	216
+橙色微光蘑菇	cheng se wei guang mo gu	914
+橙色微光蘑菇盆栽	cheng se wei guang mo gu pen zai	898
+橙色小土豆面具	cheng se xiao tu dou mian ju	200
+橙色荧光花	cheng se ying guang hua	1171
+橙色荧光花盆栽	cheng se ying guang hua pen zai	1155
+橙色鱼	cheng se yu	168
+橙色植物魔法辞典	cheng se zhi wu mo fa ci dian	248
+成型	cheng xing	57
+炽玫瑰	chi mei gui	759
+炽玫瑰盆栽	chi mei gui pen zai	757
+炽心法杖	chi xin fa zhang	386
+蟲惑的落穴	chong huo de luo xue	722
+触发	chu fa	23
+厨师的好帮手	chu shi de hao bang shou	619
+触物指环	chu wu zhi huan	456
+传送	chuan song	530
+创造多媒体火花	chuang zao duo mei ti huo hua	371
+吹响	chui xiang	38
+春之符文	chun zhi fu wen	519
+磁化	ci hua	538
+磁化指环	ci hua zhi huan	459
+从天而降	cong tian er jiang	11
+大鼻子面具	da bi zi mian ju	341
+大地	da di	9
+大地法杖	da di fa zhang	492
+大地权杖	da di quan zhang	491
+打开	da kai	35
+达洛克的意志	da luo ke de yi zhi	377
+大瓶	da ping	401
+逮虾户	dai xia hu	1294
+淡灰色铲	dan hui se chan	111
+淡灰色锄	dan hui se chu	143
+淡灰色的植物魔法	dan hui se de zhi wu mo fa	239
+淡灰色斧	dan hui se fu	159
+淡灰色浮空花	dan hui se fu kong hua	1063
+淡灰色镐	dan hui se gao	127
+淡灰色高神秘花	dan hui se gao shen mi hua	874
+淡灰色花瓣块	dan hui se hua ban kuai	925
+淡灰色火花升级	dan hui se huo hua sheng ji	191
+淡灰色剑	dan hui se jian	95
+淡灰色神秘花	dan hui se shen mi hua	1261
+淡灰色神秘花瓣	dan hui se shen mi hua ban	561
+淡灰色神秘花盆栽	dan hui se shen mi hua pen zai	1245
+淡灰色树	dan hui se shu	223
+淡灰色微光蘑菇	dan hui se wei guang mo gu	907
+淡灰色微光蘑菇盆栽	dan hui se wei guang mo gu pen zai	891
+淡灰色小土豆面具	dan hui se xiao tu dou mian ju	207
+淡灰色荧光花	dan hui se ying guang hua	1164
+淡灰色荧光花盆栽	dan hui se ying guang hua pen zai	1148
+淡灰色鱼	dan hui se yu	175
+淡灰色植物魔法辞典	dan hui se zhi wu mo fa ci dian	255
+淡蓝色铲	dan lan se chan	106
+淡蓝色锄	dan lan se chu	138
+淡蓝色的植物魔法	dan lan se de zhi wu mo fa	234
+淡蓝色斧	dan lan se fu	154
+淡蓝色浮空花	dan lan se fu kong hua	1068
+淡蓝色镐	dan lan se gao	122
+淡蓝色高神秘花	dan lan se gao shen mi hua	879
+淡蓝色花瓣块	dan lan se hua ban kuai	930
+淡蓝色火花升级	dan lan se huo hua sheng ji	186
+淡蓝色剑	dan lan se jian	90
+淡蓝色神秘花	dan lan se shen mi hua	1266
+淡蓝色神秘花瓣	dan lan se shen mi hua ban	566
+淡蓝色神秘花盆栽	dan lan se shen mi hua pen zai	1250
+淡蓝色树	dan lan se shu	218
+淡蓝色微光蘑菇	dan lan se wei guang mo gu	912
+淡蓝色微光蘑菇盆栽	dan lan se wei guang mo gu pen zai	896
+淡蓝色小土豆面具	dan lan se xiao tu dou mian ju	202
+淡蓝色荧光花	dan lan se ying guang hua	1169
+淡蓝色荧光花盆栽	dan lan se ying guang hua pen zai	1153
+淡蓝色鱼	dan lan se yu	170
+淡蓝色植物魔法辞典	dan lan se zhi wu mo fa ci dian	250
+弹幕法杖	dan mu fa zhang	398
+第二困难的工程学问题	di er kun nan de gong cheng xue wen ti	579
+地幔指环	di man zhi huan	457
+第三只眼	di san zhi yan	289
+地狱法杖	di yu fa zhang	424
+地之符文	di zhi fu wen	521
+点燃香盘	dian ran xiang pan	37
+叮当作响	ding dang zuo xiang	61
+叮咚	ding dong	67
+动物农场	dong wu nong chang	1280
+冬之符文	dong zhi fu wen	516
+毒风信	du feng xin	640
+毒风信盆栽	du feng xin pen zai	637
+独角兽之角	du jiao shou zhi jiao	350
+盾牌	dun pai	339
+多媒体固定器	duo mei ti gu ding qi	794
+多媒体火花	duo mei ti huo hua	1315
+多媒体块	duo mei ti kuai	801
+多媒体拦截器	duo mei ti lan jie qi	865
+多媒体漏斗	duo mei ti lou dou	916
+多媒体楼梯	duo mei ti lou ti	799
+多媒体水晶魔方	duo mei ti shui jing mo fang	864
+多媒体索引	duo mei ti suo yin	917
+多媒体台阶	duo mei ti tai jie	800
+多媒体砖	duo mei ti zhuan	798
+多媒体砖楼梯	duo mei ti zhuan lou ti	796
+多媒体砖墙	duo mei ti zhuan qiang	795
+多媒体砖台阶	duo mei ti zhuan tai jie	797
+恶魔尖角	e mo jian jiao	349
+恶魔南瓜头	e mo nan gua tou	858
+恶魔尾巴	e mo wei ba	355
+发射	fa she	31
+发射魔力	fa she mo li	13
+发射器旋转台	fa she qi xuan zhuan tai	1186
+反射	fan she	543
+翻页	fan ye	34
+方便上手	fang bian shang shou	646
+放課後	fang ke hou	1301
+放热反应	fang re fan ying	678
+飞出	fei chu	3
+翡翠苋	fei cui xian	695
+翡翠苋盆栽	fei cui xian pen zai	693
+绯红项链	fei hong xiang lian	415
+飞毛腿	fei mao tui	285
+粉化	fen hua	25
+粉花蕾	fen hua lei	360
+粉色铲	fen se chan	109
+粉色锄	fen se chu	141
+粉色的植物魔法	fen se de zhi wu mo fa	237
+粉色凋灵	fen se diao ling	1311
+粉色斧	fen se fu	157
+粉色浮空花	fen se fu kong hua	1065
+粉色镐	fen se gao	125
+粉色高神秘花	fen se gao shen mi hua	876
+粉色花瓣块	fen se hua ban kuai	927
+粉色火花升级	fen se huo hua sheng ji	189
+粉色剑	fen se jian	93
+粉色神秘花	fen se shen mi hua	1263
+粉色神秘花瓣	fen se shen mi hua ban	563
+粉色神秘花盆栽	fen se shen mi hua pen zai	1247
+粉色手炮	fen se shou pao	331
+粉色树	fen se shu	221
+粉色微光蘑菇	fen se wei guang mo gu	909
+粉色微光蘑菇盆栽	fen se wei guang mo gu pen zai	893
+粉色小土豆面具	fen se xiao tu dou mian ju	205
+粉色荧光花	fen se ying guang hua	1166
+粉色荧光花盆栽	fen se ying guang hua pen zai	1150
+粉色鱼	fen se yu	173
+粉色植物魔法辞典	fen se zhi wu mo fa ci dian	253
+风暴	feng bao	524
+疯狂	feng kuang	1290
+封印解除	feng yin jie chu	71
+封印之布	feng yin zhi bu	384
+风之符文	feng zhi fu wen	520
+复合透镜	fu he tou jing	505
+浮空阿卡纳蔷薇	fu kong a ka na qiang wei	752
+浮空白雏菊	fu kong bai chu ju	772
+浮空斑斓花	fu kong ban lan hua	727
+浮空彼方兰	fu kong bi fang lan	736
+浮空炽玫瑰	fu kong chi mei gui	756
+浮空毒风信	fu kong du feng xin	636
+浮空翡翠苋	fu kong fei cui xian	692
+浮空虎之眼	fu kong hu zhi yan	696
+浮空火红莲	fu kong huo hong lian	764
+浮空娇媚之刺	fu kong jiao mei zhi ci	712
+浮空聚宝花	fu kong ju bao hua	621
+浮空咀叶花	fu kong ju ye hua	748
+浮空恐惧之刺	fu kong kong ju zhi ci	705
+浮空凌空蓟	fu kong ling kong ji	609
+浮空漏斗花	fu kong lou dou hua	665
+浮空铭刻莲	fu kong ming ke lian	577
+浮空魔力星	fu kong mo li xing	768
+浮空粘球草	fu kong nian qiu cao	731
+浮空粘土花	fu kong nian tu hua	628
+浮空凝矿兰	fu kong ning kuang lan	688
+浮空平成之梦	fu kong ping cheng zhi meng	700
+浮空启命英	fu kong qi ming ying	724
+浮空气泡铃	fu kong qi pao ling	594
+浮空热爆花	fu kong re bao hua	744
+浮空弱磁兰	fu kong ruo ci lan	588
+浮空扇水仙	fu kong shan shui xian	617
+浮空噬草花	fu kong shi cao hua	720
+浮空石化草	fu kong shi hua cao	605
+浮空手掌花	fu kong shou zhang hua	644
+浮空束缚莓	fu kong shu fu mei	657
+浮空水绣球	fu kong shui xiu qiu	760
+浮空贪食花	fu kong tan shi hua	740
+浮空天降之奏	fu kong tian jiang zhi zou	680
+浮空田园康乃馨	fu kong tian yuan kang nai xin	672
+浮空勿落草	fu kong wu luo cao	716
+浮空小娇媚之刺	fu kong xiao jiao mei zhi ci	709
+浮空小漏斗花	fu kong xiao lou dou hua	662
+浮空小粘土花	fu kong xiao nian tu hua	625
+浮空小气泡铃	fu kong xiao qi pao ling	591
+浮空小弱磁兰	fu kong xiao ruo ci lan	585
+浮空小手掌花	fu kong xiao shou zhang hua	641
+浮空小束缚莓	fu kong xiao shu fu mei	655
+浮空小田园康乃馨	fu kong xiao tian yuan kang nai xin	669
+浮空小异构花	fu kong xiao yi gou hua	598
+浮空消音柑	fu kong xiao yin gan	581
+浮空小自由之翼	fu kong xiao zi you zhi yi	648
+浮空畜牧花	fu kong xu mu hua	632
+浮空炎矿兰	fu kong yan kuang lan	684
+浮空冶炼火	fu kong ye lian huo	676
+浮空异构花	fu kong yi gou hua	601
+浮空诱引莲	fu kong you yin lian	613
+浮空自由之翼	fu kong zi you zhi yi	650
+覆苔活石砖楼梯	fu tai huo shi zhuan lou ti	1077
+覆苔活石砖墙	fu tai huo shi zhuan qiang	848
+覆苔活石砖台阶	fu tai huo shi zhuan tai jie	1078
+符文合成	fu wen he cheng	1270
+符文祭坛	fu wen ji tan	1195
+概率的神圣形状	gai lv de shen sheng xing zhuang	1329
+盖世六分仪	gai shi liu fen yi	297
+盖亚魂锭	gai ya hun ding	379
+盖亚魔力发射器	gai ya mo li fa she qi	1200
+盖亚守护者	gai ya shou hu zhe	1321
+盖亚守护者的头	gai ya shou hu zhe de tou	802
+盖亚守卫者的符咒	gai ya shou wei zhe de fu zhou	40
+盖亚水晶	gai ya shui jing	1190
+盖亚陷阱	gai ya xian jing	1320
+盖亚之魂	gai ya zhi hun	461
+干草地	gan cao di	782
+干草之种	gan cao zhi zhong	499
+感染	gan ran	1
+甘蔗农场	gan zhe nong chang	1287
+刚毅	gang yi	278
+高级光环之戒	gao ji guang huan zhi jie	466
+高级魔力之戒	gao ji mo li zhi jie	467
+高山花药台	gao shan hua yao tai	1234
+高原法杖	gao yuan fa zhang	418
+高原花药台	gao yuan hua yao tai	1229
+隔绝	ge jue	408
+工厂环	gong chang huan	393
+工程师护目镜	gong cheng shi hu mu jing	364
+功能类植物	gong neng lei zhi wu	84
+骨粉农场	gu fen nong chang	1279
+鼓声隆隆	gu sheng long long	59
+古赞的意志	gu zan de yi zhi	376
+怪异面具	guai yi mian ju	345
+光环之戒	guang huan zhi jie	468
+过载	guo zai	268
+海洋法杖	hai yang fa zhang	441
+寒地之种	han di zhi zhong	501
+好好珍惜它	hao hao zhen xi ta	623
+号角	hao jiao	39
+合成环	he cheng huan	394
+合成模板	he cheng mu ban	381
+合成占位符	he cheng zhan wei fu	417
+褐色高神秘花	he se gao shen mi hua	870
+黑洞护符	hei dong hu fu	322
+黑莲花	hei lian hua	392
+黑领带	hei ling dai	367
+黑领结	hei ling jie	368
+黑色铲	hei se chan	118
+黑色锄	hei se chu	150
+黑色的植物魔法	hei se de zhi wu mo fa	246
+黑色斧	hei se fu	166
+黑色浮空花	hei se fu kong hua	1056
+黑色镐	hei se gao	134
+黑色高神秘花	hei se gao shen mi hua	867
+黑色花瓣块	hei se hua ban kuai	918
+黑色火花升级	hei se huo hua sheng ji	198
+黑色剑	hei se jian	102
+黑色葡萄牙楼梯	hei se pu tao ya lou ti	814
+黑色葡萄牙路面	hei se pu tao ya lu mian	820
+黑色葡萄牙台阶	hei se pu tao ya tai jie	808
+黑色神秘花	hei se shen mi hua	1254
+黑色神秘花瓣	hei se shen mi hua ban	554
+黑色神秘花盆栽	hei se shen mi hua pen zai	1238
+黑色树	hei se shu	230
+黑色微光蘑菇	hei se wei guang mo gu	900
+黑色微光蘑菇盆栽	hei se wei guang mo gu pen zai	884
+黑色小土豆面具	hei se xiao tu dou mian ju	214
+黑色荧光花	hei se ying guang hua	1157
+黑色荧光花盆栽	hei se ying guang hua pen zai	1141
+黑色鱼	hei se yu	182
+黑色植物魔法辞典	hei se zhi wu mo fa ci dian	262
+黑山法杖	hei shan fa zhang	406
+红蓝眼镜	hong lan yan jing	343
+红色铲	hong se chan	117
+红色锄	hong se chu	149
+红色的植物魔法	hong se de zhi wu mo fa	245
+红色斧	hong se fu	165
+红色浮空花	hong se fu kong hua	1057
+红色镐	hong se gao	133
+红色高神秘花	hong se gao shen mi hua	868
+红色花瓣块	hong se hua ban kuai	919
+红色火花升级	hong se huo hua sheng ji	197
+红色剑	hong se jian	101
+红色葡萄牙楼梯	hong se pu tao ya lou ti	812
+红色葡萄牙路面	hong se pu tao ya lu mian	818
+红色葡萄牙台阶	hong se pu tao ya tai jie	806
+红色神秘花	hong se shen mi hua	1255
+红色神秘花瓣	hong se shen mi hua ban	555
+红色神秘花盆栽	hong se shen mi hua pen zai	1239
+红色石英	hong se shi ying	447
+红色石英块	hong se shi ying kuai	1116
+红色石英楼梯	hong se shi ying lou ti	1112
+红色石英台阶	hong se shi ying tai jie	1113
+红色树	hong se shu	229
+红色微光蘑菇	hong se wei guang mo gu	901
+红色微光蘑菇盆栽	hong se wei guang mo gu pen zai	885
+红色小土豆面具	hong se xiao tu dou mian ju	213
+红色荧光花	hong se ying guang hua	1158
+红色荧光花盆栽	hong se ying guang hua pen zai	1142
+红色鱼	hong se yu	181
+红色植物魔法辞典	hong se zhi wu mo fa ci dian	261
+红石根	hong shi gen	460
+红石魔力发射器	hong shi mo li fa she qi	1202
+红丝带	hong si dai	361
+红线	hong xian	399
+红线比较器	hong xian bi jiao qi	1042
+红线发射器	hong xian fa she qi	1044
+红线继电器	hong xian ji dian qi	1041
+红线拦截器	hong xian lan jie qi	1040
+红线容器	hong xian rong qi	1045
+红线施肥器	hong xian shi fei qi	1043
+红眼镜	hong yan jing	366
+护盾	hu dun	273
+呼呼作响	hu hu zuo xiang	76
+虎之眼	hu zhi yan	699
+虎之眼盆栽	hu zhi yan pen zai	697
+花朵是个谎言	hua duo shi ge huang yan	742
+花肥	hua fei	503
+花格箱	hua ge xiang	1183
+花卉农场	hua hui nong chang	1289
+花药炼制	hua yao lian zhi	75
+花药台	hua yao tai	1237
+幻影轨道	huan ying gui dao	861
+幻影墨水	huan ying mo shui	332
+幻影平台	huan ying ping tai	1139
+环游者腰带	huan you zhe yao dai	427
+黄金草地	huang jin cao di	781
+黄金草种	huang jin cao zhong	498
+黄绿色铲	huang lv se chan	108
+黄绿色锄	huang lv se chu	140
+黄绿色的植物魔法	huang lv se de zhi wu mo fa	236
+黄绿色斧	huang lv se fu	156
+黄绿色浮空花	huang lv se fu kong hua	1066
+黄绿色镐	huang lv se gao	124
+黄绿色高神秘花	huang lv se gao shen mi hua	877
+黄绿色花瓣块	huang lv se hua ban kuai	928
+黄绿色火花升级	huang lv se huo hua sheng ji	188
+黄绿色剑	huang lv se jian	92
+黄绿色神秘花	huang lv se shen mi hua	1264
+黄绿色神秘花瓣	huang lv se shen mi hua ban	564
+黄绿色神秘花盆栽	huang lv se shen mi hua pen zai	1248
+黄绿色树	huang lv se shu	220
+黄绿色微光蘑菇	huang lv se wei guang mo gu	910
+黄绿色微光蘑菇盆栽	huang lv se wei guang mo gu pen zai	894
+黄绿色小土豆面具	huang lv se xiao tu dou mian ju	204
+黄绿色荧光花	huang lv se ying guang hua	1167
+黄绿色荧光花盆栽	huang lv se ying guang hua pen zai	1151
+黄绿色鱼	huang lv se yu	172
+黄绿色植物魔法辞典	huang lv se zhi wu mo fa ci dian	252
+黄色铲	huang se chan	107
+黄色锄	huang se chu	139
+黄色的植物魔法	huang se de zhi wu mo fa	235
+黄色斧	huang se fu	155
+黄色浮空花	huang se fu kong hua	1067
+黄色镐	huang se gao	123
+黄色高神秘花	huang se gao shen mi hua	878
+黄色花瓣块	huang se hua ban kuai	929
+黄色火花升级	huang se huo hua sheng ji	187
+黄色剑	huang se jian	91
+黄色葡萄牙楼梯	huang se pu tao ya lou ti	811
+黄色葡萄牙路面	huang se pu tao ya lu mian	817
+黄色葡萄牙台阶	huang se pu tao ya tai jie	805
+黄色神秘花	huang se shen mi hua	1265
+黄色神秘花瓣	huang se shen mi hua ban	565
+黄色神秘花盆栽	huang se shen mi hua pen zai	1249
+黄色树	huang se shu	219
+黄色微光蘑菇	huang se wei guang mo gu	911
+黄色微光蘑菇盆栽	huang se wei guang mo gu pen zai	895
+黄色小土豆面具	huang se xiao tu dou mian ju	203
+黄色荧光花	huang se ying guang hua	1168
+黄色荧光花盆栽	huang se ying guang hua pen zai	1152
+黄色鱼	huang se yu	171
+黄色植物魔法辞典	huang se zhi wu mo fa ci dian	251
+恢复	hui fu	279
+灰色铲	hui se chan	110
+灰色锄	hui se chu	142
+灰色的植物魔法	hui se de zhi wu mo fa	238
+灰色斧	hui se fu	158
+灰色浮空花	hui se fu kong hua	1064
+灰色镐	hui se gao	126
+灰色高神秘花	hui se gao shen mi hua	875
+灰色花瓣块	hui se hua ban kuai	926
+灰色火花升级	hui se huo hua sheng ji	190
+灰色剑	hui se jian	94
+灰色神秘花	hui se shen mi hua	1262
+灰色神秘花瓣	hui se shen mi hua ban	562
+灰色神秘花盆栽	hui se shen mi hua pen zai	1246
+灰色树	hui se shu	222
+灰色微光蘑菇	hui se wei guang mo gu	908
+灰色微光蘑菇盆栽	hui se wei guang mo gu pen zai	892
+灰色小土豆面具	hui se xiao tu dou mian ju	206
+灰色荧光花	hui se ying guang hua	1165
+灰色荧光花盆栽	hui se ying guang hua pen zai	1149
+灰色鱼	hui se yu	174
+灰色植物魔法辞典	hui se zhi wu mo fa ci dian	254
+回忆补时	hui yi bu shi	1295
+活根	huo gen	859
+火红莲	huo hong lian	767
+火红莲盆栽	huo hong lian pen zai	765
+火花	huo hua	1319
+火花工匠台	huo hua gong jiang tai	860
+活化红石火把	huo hua hong shi huo ba	776
+火花升级	huo hua sheng ji	412
+活力	huo li	284
+活木	huo mu	1215
+活木板	huo mu ban	1214
+活木板楼梯	huo mu ban lou ti	1087
+活木板台阶	huo mu ban tai jie	1086
+活木弹弓	huo mu dan gong	423
+活木弓	huo mu gong	370
+活木化身	huo mu hua shen	783
+活木楼梯	huo mu lou ti	1089
+活木墙	huo mu qiang	850
+活木台阶	huo mu tai jie	1088
+活木原木	huo mu yuan mu	1209
+活木栅栏	huo mu zha lan	846
+活木栅栏门	huo mu zha lan men	844
+活木枝	huo mu zhi	493
+活石	huo shi	1225
+活石板	huo shi ban	1223
+活石花药台	huo shi hua yao tai	1227
+活石楼梯	huo shi lou ti	1082
+活石墙	huo shi qiang	851
+活石台阶	huo shi tai jie	1081
+火石项链	huo shi xiang lian	462
+活石砖	huo shi zhuan	1219
+活石砖楼梯	huo shi zhuan lou ti	1080
+活石砖墙	huo shi zhuan qiang	849
+活石砖台阶	huo shi zhuan tai jie	1079
+火焰圈	huo yan quan	1323
+火之符文	huo zhi fu wen	522
+基础知识	ji chu zhi shi	86
+嫉妒符文	ji du fu wen	509
+激活	ji huo	70
+激活微光	ji huo wei guang	853
+机巧箱	ji qiao xiang	1182
+挤压	ji ya	28
+简单	jian dan	1293
+坚毅之藤	jian yi zhi teng	323
+僵尸病毒	jiang shi bing du	420
+焦草草地	jiao cao cao di	779
+交错之魂	jiao cuo zhi hun	272
+娇媚之刺	jiao mei zhi ci	715
+娇媚之刺盆栽	jiao mei zhi ci pen zai	713
+焦土草种	jiao tu cao zhong	496
+结束	jie shu	74
+节制之石	jie zhi zhi shi	320
+筋斗云护符	jin dou yun hu fu	290
+金黄石英	jin huang shi ying	445
+金黄石英块	jin huang shi ying kuai	1106
+金黄石英楼梯	jin huang shi ying lou ti	1102
+金黄石英台阶	jin huang shi ying tai jie	1103
+禁忌之果	jin ji zhi guo	330
+禁止使用平底锅	jin zhi shi yong ping di guo	659
+荆棘飞轮	jing ji fei lun	1316
+精灵玻璃	jing ling bo li	1049
+精灵玻璃板	jing ling bo li ban	792
+精灵玻璃烧瓶	jing ling bo li shao ping	404
+精灵尘	jing ling chen	443
+精灵门核心	jing ling men he xin	1137
+精灵魔力发射器	jing ling mo li fa she qi	1201
+精灵森林法杖	jing ling sen lin fa zhang	552
+精灵石英	jing ling shi ying	446
+精灵石英块	jing ling shi ying kuai	1111
+精灵石英楼梯	jing ling shi ying lou ti	1107
+精灵石英台阶	jing ling shi ying tai jie	1108
+精灵学	jing ling xue	78
+精灵指环	jing ling zhi huan	428
+精酿	jing niang	402
+就不会受伤	jiu bu hui shou shang	638
+聚宝花	ju bao hua	624
+聚宝花盆栽	ju bao hua pen zai	622
+聚集	ju ji	410
+巨型磁化环	ju xing ci hua huan	307
+咀叶花	ju ye hua	751
+咀叶花盆栽	ju ye hua pen zai	749
+卷云护符	juan yun hu fu	291
+絶境	jue jing	1302
+觉醒	jue xing	41
+菌丝孢子	jun si bao zi	500
+菌丝花药台	jun si hua yao tai	1233
+卡瑞的意志	ka rui de yi zhi	373
+开个小玩笑而已	kai ge xiao wan xiao er yi	707
+抗击腰带	kang ji yao dai	464
+可能的结果中	ke neng de jie guo zhong	1328
+铿锵	keng qiang	72
+恐吓	kong he	4
+恐惧之刺	kong ju zhi ci	708
+恐惧之刺盆栽	kong ju zhi ci pen zai	706
+空虚	kong xu	264
+骷髅病毒	ku lou bing du	419
+框边活木板	kuang bian huo mu ban	1212
+框边活石砖	kuang bian huo shi zhuan	1216
+框边梦之木板	kuang bian meng zhi mu ban	1098
+哐啷哐啷	kuang lang kuang lang	62
+框纹活木板	kuang wen huo mu ban	1211
+框纹梦之木板	kuang wen meng zhi mu ban	1097
+狂野号角	kuang ye hao jiao	479
+狂野之鼓	kuang ye zhi gu	1175
+窥魔之镜	kui mo zhi jing	389
+困难	kun nan	1291
+扩散	kuo san	409
+拉普达碎片	la pu da sui pian	421
+懒惰符文	lan duo fu wen	511
+蓝蝴蝶	lan hu die	358
+蓝色铲	lan se chan	114
+蓝色锄	lan se chu	146
+蓝色的植物魔法	lan se de zhi wu mo fa	242
+蓝色斧	lan se fu	162
+蓝色浮空花	lan se fu kong hua	1060
+蓝色镐	lan se gao	130
+蓝色高神秘花	lan se gao shen mi hua	871
+蓝色花瓣块	lan se hua ban kuai	922
+蓝色火花升级	lan se huo hua sheng ji	194
+蓝色剑	lan se jian	98
+蓝色葡萄牙楼梯	lan se pu tao ya lou ti	813
+蓝色葡萄牙路面	lan se pu tao ya lu mian	819
+蓝色葡萄牙台阶	lan se pu tao ya tai jie	807
+蓝色神秘花	lan se shen mi hua	1258
+蓝色神秘花瓣	lan se shen mi hua ban	558
+蓝色神秘花盆栽	lan se shen mi hua pen zai	1242
+蓝色树	lan se shu	226
+蓝色微光蘑菇	lan se wei guang mo gu	904
+蓝色微光蘑菇盆栽	lan se wei guang mo gu pen zai	888
+蓝色小土豆面具	lan se xiao tu dou mian ju	210
+蓝色荧光花	lan se ying guang hua	1161
+蓝色荧光花盆栽	lan se ying guang hua pen zai	1145
+蓝色鱼	lan se yu	178
+蓝色植物魔法辞典	lan se zhi wu mo fa ci dian	258
+力量	li liang	532
+力量传递器	li liang chuan di qi	1194
+炼金催化器	lian jin cui hua qi	1184
+炼造催化器	lian zao cui hua qi	1072
+裂活石砖	lie huo shi zhuan	1217
+烈焰石英	lie yan shi ying	449
+烈焰石英块	lie yan shi ying kuai	1126
+烈焰石英楼梯	lie yan shi ying lou ti	1122
+烈焰石英台阶	lie yan shi ying tai jie	1123
+烈焰网	lie yan wang	866
+林冠号角	lin guan hao jiao	478
+林冠之鼓	lin guan zhi gu	1173
+临时彩虹桥方块	lin shi cai hong qiao fang kuai	823
+灵魂匕首	ling hun bi shou	452
+凌空蓟	ling kong ji	612
+凌空蓟盆栽	ling kong ji pen zai	610
+六兆年零一夜物语	liu zhao nian ling yi ye wu yu	1296
+龙石	long shi	442
+龙石块	long shi kuai	1176
+漏斗花	lou dou hua	668
+漏斗花盆栽	lou dou hua pen zai	666
+卵石	luan shi	314
+洛基之戒	luo ji zhi jie	325
+落星	luo xing	1307
+旅居者腰带	lv ju zhe yao dai	465
+绿色铲	lv se chan	116
+绿色锄	lv se chu	148
+绿色的植物魔法	lv se de zhi wu mo fa	244
+绿色斧	lv se fu	164
+绿色浮空花	lv se fu kong hua	1058
+绿色镐	lv se gao	132
+绿色高神秘花	lv se gao shen mi hua	869
+绿色花瓣块	lv se hua ban kuai	920
+绿色火花升级	lv se huo hua sheng ji	196
+绿色剑	lv se jian	100
+绿色葡萄牙楼梯	lv se pu tao ya lou ti	810
+绿色葡萄牙路面	lv se pu tao ya lu mian	816
+绿色葡萄牙台阶	lv se pu tao ya tai jie	804
+绿色神秘花	lv se shen mi hua	1256
+绿色神秘花瓣	lv se shen mi hua ban	556
+绿色神秘花盆栽	lv se shen mi hua pen zai	1240
+绿色树	lv se shu	228
+绿色微光蘑菇	lv se wei guang mo gu	902
+绿色微光蘑菇盆栽	lv se wei guang mo gu pen zai	886
+绿色小土豆面具	lv se xiao tu dou mian ju	212
+绿色荧光花	lv se ying guang hua	1159
+绿色荧光花盆栽	lv se ying guang hua pen zai	1143
+绿色鱼	lv se yu	180
+绿色植物魔法辞典	lv se zhi wu mo fa ci dian	260
+埋藏白色花瓣	mai cang bai se hua ban	841
+埋藏橙色花瓣	mai cang cheng se hua ban	840
+埋藏淡灰色花瓣	mai cang dan hui se hua ban	833
+埋藏淡蓝色花瓣	mai cang dan lan se hua ban	838
+埋藏粉色花瓣	mai cang fen se hua ban	835
+埋藏黑色花瓣	mai cang hei se hua ban	826
+埋藏红色花瓣	mai cang hong se hua ban	827
+埋藏黄绿色花瓣	mai cang huang lv se hua ban	836
+埋藏黄色花瓣	mai cang huang se hua ban	837
+埋藏灰色花瓣	mai cang hui se hua ban	834
+埋藏蓝色花瓣	mai cang lan se hua ban	830
+埋藏绿色花瓣	mai cang lv se hua ban	828
+埋藏品红色花瓣	mai cang pin hong se hua ban	839
+埋藏青色花瓣	mai cang qing se hua ban	832
+埋藏紫色花瓣	mai cang zi se hua ban	831
+埋藏棕色花瓣	mai cang zong se hua ban	829
+猫耳	mao er	357
+玫瑰之吻	mei gui zhi wen	714
+梦之木	meng zhi mu	1101
+梦之木板	meng zhi mu ban	1100
+梦之木板楼梯	meng zhi mu ban lou ti	1074
+梦之木板台阶	meng zhi mu ban tai jie	1073
+梦之木棍	meng zhi mu gun	390
+梦之木楼梯	meng zhi mu lou ti	1076
+梦之木墙	meng zhi mu qiang	847
+梦之木台阶	meng zhi mu tai jie	1075
+梦之木原木	meng zhi mu yuan mu	1095
+梦之木栅栏	meng zhi mu zha lan	845
+梦之木栅栏门	meng zhi mu zha lan men	843
+弥散	mi san	411
+铭刻	ming ke	36
+铭刻莲	ming ke lian	580
+铭刻莲盆栽	ming ke lian pen zai	578
+命运骰子	ming yun tou zi	324
+命运之骰	ming yun zhi tou	63
+末地空气云团	mo di kong qi yun tuan	1313
+魔法玻璃小瓶	mo fa bo li xiao ping	405
+魔法飞弹	mo fa fei dan	1317
+魔法水晶	mo fa shui jing	1192
+魔钢铲	mo gang chan	484
+魔钢锄	mo gang chu	482
+魔钢斧	mo gang fu	483
+魔钢镐	mo gang gao	485
+魔钢护腿	mo gang hu tui	487
+魔钢剑	mo gang jian	481
+魔钢剪刀	mo gang jian dao	480
+魔钢盔甲	mo gang kui jia	49
+魔钢粒	mo gang li	317
+魔钢头盔	mo gang tou kui	489
+魔钢胸甲	mo gang xiong jia	488
+魔钢靴子	mo gang xue zi	486
+魔力泵	mo li beng	883
+魔力玻璃	mo li bo li	1047
+魔力玻璃板	mo li bo li ban	793
+魔力尘	mo li chen	294
+魔力池	mo li chi	1199
+魔力池矿车	mo li chi kuang che	1312
+魔力电池	mo li dian chi	1284
+魔力发射器	mo li fa she qi	1203
+魔力分配器	mo li fen pei qi	1193
+魔力风暴	mo li feng bao	842
+魔力风暴中心	mo li feng bao zhong xin	1309
+魔力附魔结束	mo li fu mo jie shu	58
+魔力附魔台	mo li fu mo tai	1187
+魔力符文	mo li fu wen	515
+魔力钢锭	mo li gang ding	551
+魔力钢块	mo li gang kuai	1180
+魔力灌注	mo li guan zhu	29
+魔力环绕器	mo li huan rao qi	1185
+魔力检测器	mo li jian ce qi	1188
+魔力棱镜	mo li leng jing	1038
+魔力脉冲	mo li mai chong	1325
+魔力脉冲枪	mo li mai chong qiang	506
+魔力曲奇	mo li qu qi	504
+魔力闪光	mo li shan guang	1039
+魔力石板	mo li shi ban	507
+魔力石英	mo li shi ying	450
+魔力石英块	mo li shi ying kuai	1131
+魔力石英楼梯	mo li shi ying lou ti	1127
+魔力石英台阶	mo li shi ying tai jie	1128
+魔力手镜	mo li shou jing	490
+魔力透镜	mo li tou jing	548
+魔力销毁器	mo li xiao hui qi	1189
+魔力星	mo li xing	771
+魔力星盆栽	mo li xing pen zai	769
+魔力珍珠	mo li zhen zhu	550
+魔力之戒	mo li zhi jie	469
+魔力转换器	mo li zhuan huan qi	1050
+魔力钻石	mo li zuan shi	549
+魔力钻石块	mo li zuan shi kuai	1177
+末影监视者	mo ying jian shi zhe	1052
+末影制品	mo ying zhi pin	79
+末影之手	mo ying zhi shou	414
+魔源布匹	mo yuan bu pi	305
+魔源长袍	mo yuan chang pao	303
+魔源长靴	mo yuan chang xue	301
+魔源风箱	mo yuan feng xiang	824
+魔源盔甲	mo yuan kui jia	48
+魔源头蓬	mo yuan tou peng	304
+磨制活石	mo zhi huo shi	1224
+磨制活石楼梯	mo zhi huo shi lou ti	1221
+磨制活石墙	mo zhi huo shi qiang	1220
+磨制活石台阶	mo zhi huo shi tai jie	1222
+你不跑的话	ni bu pao de hua	639
+你挖了什么我就种了什么	ni wa le shen me wo jiu zhong le shen me	690
+你想成为什么颜色	ni xiang cheng wei shen me yan se	774
+粘球草	nian qiu cao	735
+粘球草盆栽	nian qiu cao pen zai	732
+粘土花	nian tu hua	631
+粘土花盆栽	nian tu hua pen zai	629
+鸟与蜜蜂	niao yu mi feng	634
+凝矿兰	ning kuang lan	691
+凝矿兰盆栽	ning kuang lan pen zai	689
+浓眉毛	nong mei mao	340
+女王项链的回声	nv wang xiang lian de hui sheng	60
+女王之魅	nv wang zhi mei	454
+女巫别针	nv wu bie zhen	356
+蓬松围巾	peng song wei jin	365
+噼啪作响	pi pa zuo xiang	45
+品红色铲	pin hong se chan	105
+品红色锄	pin hong se chu	137
+品红色的植物魔法	pin hong se de zhi wu mo fa	233
+品红色斧	pin hong se fu	153
+品红色浮空花	pin hong se fu kong hua	1069
+品红色镐	pin hong se gao	121
+品红色高神秘花	pin hong se gao shen mi hua	880
+品红色花瓣块	pin hong se hua ban kuai	931
+品红色火花升级	pin hong se huo hua sheng ji	185
+品红色剑	pin hong se jian	89
+品红色神秘花	pin hong se shen mi hua	1267
+品红色神秘花瓣	pin hong se shen mi hua ban	567
+品红色神秘花盆栽	pin hong se shen mi hua pen zai	1251
+品红色树	pin hong se shu	217
+品红色微光蘑菇	pin hong se wei guang mo gu	913
+品红色微光蘑菇盆栽	pin hong se wei guang mo gu pen zai	897
+品红色小土豆面具	pin hong se xiao tu dou mian ju	201
+品红色荧光花	pin hong se ying guang hua	1170
+品红色荧光花盆栽	pin hong se ying guang hua pen zai	1154
+品红色鱼	pin hong se yu	169
+品红色植物魔法辞典	pin hong se zhi wu mo fa ci dian	249
+平成	ping cheng	703
+平成之梦	ping cheng zhi meng	704
+平成之梦盆栽	ping cheng zhi meng pen zai	701
+平衡斗篷	ping heng dou peng	395
+平原花药台	ping yuan hua yao tai	1235
+平原旅带	ping yuan lv dai	296
+瓶装末地空气	ping zhuang mo di kong qi	1314
+瓶装魔力	ping zhuang mo li	422
+破损的唱片	po sun de chang pian	321
+普通	pu tong	1292
+启动	qi dong	21
+启命英	qi ming ying	726
+启命英盆栽	qi ming ying pen zai	725
+气泡铃	qi pao ling	597
+气泡铃盆栽	qi pao ling pen zai	595
+强度	qiang du	546
+青色铲	qing se chan	112
+青色锄	qing se chu	144
+青色的植物魔法	qing se de zhi wu mo fa	240
+青色斧	qing se fu	160
+青色浮空花	qing se fu kong hua	1062
+青色镐	qing se gao	128
+青色高神秘花	qing se gao shen mi hua	873
+青色花瓣块	qing se hua ban kuai	924
+青色火花升级	qing se huo hua sheng ji	192
+青色剑	qing se jian	96
+青色神秘花	qing se shen mi hua	1260
+青色神秘花瓣	qing se shen mi hua ban	560
+青色神秘花盆栽	qing se shen mi hua pen zai	1244
+青色树	qing se shu	224
+青色微光蘑菇	qing se wei guang mo gu	906
+青色微光蘑菇盆栽	qing se wei guang mo gu pen zai	890
+青色小土豆面具	qing se xiao tu dou mian ju	208
+青色荧光花	qing se ying guang hua	1163
+青色荧光花盆栽	qing se ying guang hua pen zai	1147
+青色鱼	qing se yu	176
+青色植物魔法辞典	qing se zhi wu mo fa ci dian	256
+晴天娃娃	qing tian wa wa	790
+青蛙眼	qing wa yan	353
+秋之符文	qiu zhi fu wen	517
+去皮活木	qu pi huo mu	1205
+去皮活木原木	qu pi huo mu yuan mu	1208
+去皮梦之木	qu pi meng zhi mu	1091
+去皮梦之木楼梯	qu pi meng zhi mu lou ti	1085
+去皮梦之木墙	qu pi meng zhi mu qiang	1083
+去皮梦之木台阶	qu pi meng zhi mu tai jie	1084
+去皮梦之木原木	qu pi meng zhi mu yuan mu	1093
+去皮微光活木	qu pi wei guang huo mu	1204
+去皮微光活木原木	qu pi wei guang huo mu yuan mu	1206
+去皮微光梦之木	qu pi wei guang meng zhi mu	1090
+去皮微光梦之木原木	qu pi wei guang meng zhi mu yuan mu	1092
+取下羊毛	qu xia yang mao	16
+全都漏进去	quan dou lou jin qu	667
+圈形	quan xing	380
+全作物农场	quan zuo wu nong chang	1281
+燃烧物品	ran shao wu pin	54
+热爆花	re bao hua	747
+热爆花盆栽	re bao hua pen zai	745
+热爆装置	re bao zhuang zhi	1276
+仁慈女神的链饰	ren ci nv shen de lian shi	287
+任务人标志	ren wu ren biao zhi	337
+扔出	reng chu	55
+溶解	rong jie	66
+弱磁兰	ruo ci lan	590
+弱磁兰盆栽	ruo ci lan pen zai	589
+森林法杖	sen lin fa zhang	553
+森林花药台	sen lin hua yao tai	1236
+沙漠花药台	sha mo hua yao tai	1231
+沙沙作响	sha sha zuo xiang	47
+闪避指环	shan bi zhi huan	293
+闪光	shan guang	531
+扇水仙	shan shui xian	620
+扇水仙盆栽	shan shui xian pen zai	618
+闪耀	shan yao	527
+闪耀飞轮	shan yao fei lun	383
+伤害	shang hai	540
+上涌	shang yong	281
+烧炼	shao lian	20
+赦免	she mian	266
+深板岩花药台	shen ban yan hua yao tai	1226
+深海少女	shen hai shao nv	1298
+神话魔力池	shen hua mo li chi	1196
+神秘工具	shen mi gong ju	81
+肾上腺素	shen shang xian su	283
+神圣斗篷	shen sheng dou peng	397
+神威之眼	shen wei zhi yan	354
+深渊法杖	shen yuan fa zhang	387
+圣诞编织长袍	sheng dan bian zhi chang pao	299
+圣诞编织长靴	sheng dan bian zhi chang xue	298
+圣诞编织斗篷	sheng dan bian zhi dou peng	300
+升级	sheng ji	10
+生命灌注器	sheng ming guan zhu qi	1054
+生命聚合器	sheng ming ju he qi	429
+生气	sheng qi	53
+噬草花	shi cao hua	723
+噬草花盆栽	shi cao hua pen zai	721
+石化草	shi hua cao	608
+石化草盆栽	shi hua cao pen zai	606
+噬魂	shi hun	265
+世界塑造者之星盘	shi jie su zao zhe zhi xing pan	288
+世界征服	shi jie zheng fu	1300
+世界之种	shi jie zhi zhong	385
+史莱姆罐子	shi lai mu guan zi	310
+饰品和配件	shi pin he pei jian	80
+饰品盒子	shi pin he zi	295
+石头	shi tou	27
+嗜血	shi xue	263
+使用魔力	shi yong mo li	85
+时钟之眼	shi zhong zhi yan	351
+十字头饰	shi zi tou shi	348
+收集之鼓	shou ji zhi gu	1174
+守口如瓶	shou kou ru ping	583
+手掌花	shou zhang hua	647
+手掌花盆栽	shou zhang hua pen zai	645
+树场	shu chang	1282
+束缚莓	shu fu mei	661
+束缚莓盆栽	shu fu mei pen zai	658
+竖纹红色石英块	shu wen hong se shi ying kuai	1114
+竖纹金黄石英块	shu wen jin huang shi ying kuai	1104
+竖纹精灵石英块	shu wen jing ling shi ying kuai	1109
+竖纹烈焰石英块	shu wen lie yan shi ying kuai	1124
+竖纹魔力石英块	shu wen mo li shi ying kuai	1129
+竖纹熏香石英块	shu wen xun xiang shi ying kuai	1119
+竖纹烟熏石英块	shu wen yan xun shi ying kuai	1134
+数字将引领一切起舞	shu zi jiang yin ling yi qie qi wu	1326
+刷怪塔	shua guai ta	1277
+水晶弓	shui jing gong	369
+水绣球	shui xiu qiu	763
+水绣球盆栽	shui xiu qiu pen zai	761
+水绣球装饰	shui xiu qiu zhuang shi	572
+水绣球装饰盆栽	shui xiu qiu zhuang shi pen zai	571
+水之符文	shui zhi fu wen	523
+思考姿态	si kao zi tai	336
+嘶嘶作响	si si zuo xiang	69
+死亡	si wang	42
+四叶草	si ye cao	352
+嗖嗖声	sou sou sheng	33
+速度	su du	547
+随想之茧	sui xiang zhi jian	857
+他发牌	ta fa pai	1331
+它粘粘的	ta nian nian de	733
+苔活木板	tai huo mu ban	1213
+苔活石砖	tai huo shi zhuan	1218
+泰拉断裂者	tai la duan lie zhe	318
+泰拉粉碎者	tai la fen sui zhe	455
+泰拉钢	tai la gang	7
+泰拉钢锭	tai la gang ding	476
+泰拉钢护腿	tai la gang hu tui	473
+泰拉钢块	tai la gang kuai	1179
+泰拉钢盔甲	tai la gang kui jia	46
+泰拉钢粒	tai la gang li	316
+泰拉钢头盔	tai la gang tou kui	475
+泰拉钢胸甲	tai la gang xiong jia	474
+泰拉钢靴子	tai la gang xue zi	472
+泰拉凝聚板	tai la ning ju ban	1046
+泰拉之刃	tai la zhi ren	471
+苔梦之木板	tai meng zhi mu ban	1099
+苔石花药台	tai shi hua yao tai	1228
+太阳花装饰	tai yang hua zhuang shi	576
+太阳花装饰盆栽	tai yang hua zhuang shi pen zai	575
+探测微光	tan ce wei guang	855
+贪婪符文	tan lan fu wen	512
+贪食花	tan shi hua	743
+贪食花盆栽	tan shi hua pen zai	741
+贪食装置	tan shi zhuang zhi	1272
+套上羊毛	tao shang yang mao	17
+藤蔓球	teng wan qiu	1322
+天降之奏	tian jiang zhi zou	683
+天降之奏盆栽	tian jiang zhi zou pen zai	681
+天空法杖	tian kong fa zhang	425
+天翼族之冠	tian yi zu zhi guan	453
+天翼族之眼	tian yi zu zhi yan	328
+田园康乃馨	tian yuan kang nai xin	675
+田园康乃馨盆栽	tian yuan kang nai xin pen zai	673
+停止工作	ting zhi gong zuo	22
+透镜夹	tou jing jia	388
+投掷	tou zhi	44
+投掷的物品	tou zhi de wu pin	1318
+吐出泡泡	tu chu pao pao	596
+涂色	tu se	534
+推力	tui li	536
+退却	tui que	286
+托尔之戒	tuo er zhi jie	327
+托拉格的意志	tuo la ge de yi zhi	375
+挖掘	wa jue	541
+外道	wai dao	1304
+外星人天线	wai xing ren tian xian	344
+玩家	wan jia	65
+完全就是抄袭更多实用设备	wan quan jiu shi chao xi geng duo shi yong she bei	615
+王之宝钥	wang zhi bao yao	329
+微光	wei guang	856
+微光发射器	wei guang fa she qi	852
+微光活木	wei guang huo mu	1210
+微光活木原木	wei guang huo mu yuan mu	1207
+微光梦之木	wei guang meng zhi mu	1096
+微光梦之原木	wei guang meng zhi yuan mu	1094
+微光木板	wei guang mu ban	786
+微光木板楼梯	wei guang mu ban lou ti	784
+微光木板台阶	wei guang mu ban tai jie	785
+微光石	wei guang shi	789
+微光石楼梯	wei guang shi lou ti	787
+微光石台阶	wei guang shi tai jie	788
+微光束	wei guang shu	1310
+威拉克的意志	wei la ke de yi zhi	374
+嗡嗡作响	weng weng zuo xiang	68
+我不是天使	wo bu shi tian shi	682
+无底桶	wu di tong	430
+勿落草	wu luo cao	719
+勿落草盆栽	wu luo cao pen zai	717
+勿落草装置	wu luo cao zhuang zhi	1274
+污血吊坠	wu xue diao zhui	400
+细胞方块	xi bao fang kuai	803
+喜庆	xi qing	528
+吸热反应	xi re fan ying	766
+稀释魔力池	xi shi mo li chi	1197
+吸收	xi shou	73
+下半身	xia ban shen	302
+夏之符文	xia zhi fu wen	518
+鲜草草地	xian cao cao di	780
+鲜草之种	xian cao zhi zhong	497
+現実的論理主義者	xian shi de lun li zhu yi zhe	1305
+向流星许愿	xiang liu xing xu yuan	770
+香盘	xiang pan	863
+向前猛冲	xiang qian meng chong	64
+想像	xiang xiang	1299
+像岩石般坚硬	xiang yan shi ban jian ying	603
+消耗熔岩	xiao hao rong yan	5
+小娇媚之刺	xiao jiao mei zhi ci	711
+小娇媚之刺盆栽	xiao jiao mei zhi ci pen zai	710
+小精灵	xiao jing ling	1324
+小漏斗花	xiao lou dou hua	664
+小漏斗花盆栽	xiao lou dou hua pen zai	663
+效率	xiao lv	544
+小粘土花	xiao nian tu hua	627
+小粘土花盆栽	xiao nian tu hua pen zai	626
+小瓶	xiao ping	403
+小气泡铃	xiao qi pao ling	593
+小气泡铃盆栽	xiao qi pao ling pen zai	592
+小弱磁兰	xiao ruo ci lan	587
+小弱磁兰盆栽	xiao ruo ci lan pen zai	586
+小手掌花	xiao shou zhang hua	643
+小手掌花盆栽	xiao shou zhang hua pen zai	642
+小束缚莓	xiao shu fu mei	660
+小束缚莓盆栽	xiao shu fu mei pen zai	656
+小田园康乃馨	xiao tian yuan kang nai xin	671
+小田园康乃馨盆栽	xiao tian yuan kang nai xin pen zai	670
+小土豆	xiao tu dou	1055
+小土豆面具	xiao tu dou mian ju	338
+小心轻放	xiao xin qing fang	746
+枭眼	xiao yan	274
+小异构花	xiao yi gou hua	600
+小异构花盆栽	xiao yi gou hua pen zai	599
+消音柑	xiao yin gan	584
+消音柑盆栽	xiao yin gan pen zai	582
+小自由之翼	xiao zi you zhi yi	653
+小自由之翼盆栽	xiao zi you zhi yi pen zai	649
+卸下脚手架	xie xia jiao shou jia	14
+卸下魔力透镜	xie xia mo li tou jing	18
+信使	xin shi	526
+腥红之影	xing hong zhi ying	269
+星空制造器	xing kong zhi zao qi	1051
+星星	xing xing	12
+行星项链	xing xing xiang lian	470
+修正指环	xiu zheng zhi huan	334
+虚化	xu hua	539
+畜牧花	xu mu hua	635
+畜牧花盆栽	xu mu hua pen zai	633
+虚无空间	xu wu kong jian	270
+悬浮沙漏	xuan fu sha lou	862
+旋转	xuan zhuan	32
+雪花项链	xue hua xiang lian	463
+雪原号角	xue yuan hao jiao	477
+雪原花药台	xue yuan hua yao tai	1230
+寻物者	xun wu zhe	416
+熏香	xun xiang	319
+熏香石英	xun xiang shi ying	448
+熏香石英块	xun xiang shi ying kuai	1121
+熏香石英楼梯	xun xiang shi ying lou ti	1117
+熏香石英台阶	xun xiang shi ying tai jie	1118
+炎肤	yan fu	277
+殷红似玫瑰	yan hong si mei gui	686
+炎矿兰	yan kuang lan	687
+炎矿兰盆栽	yan kuang lan pen zai	685
+湮灭	yan mie	52
+烟熏石英	yan xun shi ying	451
+烟熏石英块	yan xun shi ying kuai	1136
+烟熏石英楼梯	yan xun shi ying lou ti	1132
+烟熏石英台阶	yan xun shi ying tai jie	1133
+眼罩	yan zhao	363
+药剂台注水器	yao ji tai zhu shui qi	1283
+夜颠茄装饰	ye dian qie zhuang shi	574
+夜颠茄装饰盆栽	ye dian qie zhuang shi pen zai	573
+冶炼火	ye lian huo	679
+冶炼火盆栽	ye lian huo pen zai	677
+异变草地	yi bian cao di	777
+异变草种	yi bian cao zhong	494
+一对情侣因此而死	yi dui qing lv yin ci er si	694
+异构花	yi gou hua	604
+异构花盆栽	yi gou hua pen zai	602
+移壳杆	yi ke gan	308
+一碗水	yi wan shui	313
+以寻找答案	yi xun zhao da an	1330
+引力	yin li	542
+引燃	yin ran	533
+隐身	yin shen	275
+隐身斗篷	yin shen dou peng	292
+永恒魔力池	yong heng mo li chi	1198
+又到了四月二十五日	you dao le si yue er shi wu ri	674
+由恨生财	you hen sheng cai	729
+诱惑	you huo	267
+右下角的那十个蓝点是什么东西	you xia jiao de na shi ge lan dian shi shen me dong xi	754
+诱引莲	you yin lian	616
+诱引莲盆栽	you yin lian pen zai	614
+鱼鳃	yu sai	276
+欲望符文	yu wang fu wen	514
+羽翼	yu yi	271
+鱼泳指环	yu yong zhi huan	458
+远古面具	yuan gu mian ju	346
+远古之眼	yuan gu zhi yan	1181
+圆石制造机	yuan shi zhi zao ji	1286
+源质钢铲	yuan zhi gang chan	435
+源质钢锄	yuan zhi gang chu	433
+源质钢锭	yuan zhi gang ding	444
+源质钢斧	yuan zhi gang fu	434
+源质钢镐	yuan zhi gang gao	436
+源质钢护腿	yuan zhi gang hu tui	438
+源质钢剑	yuan zhi gang jian	432
+源质钢剪	yuan zhi gang jian	431
+源质钢块	yuan zhi gang kuai	1178
+源质钢盔甲	yuan zhi gang kui jia	50
+源质钢粒	yuan zhi gang li	315
+源质钢头盔	yuan zhi gang tou kui	440
+源质钢胸甲	yuan zhi gang xiong jia	439
+源质钢靴子	yuan zhi gang xue zi	437
+蕴魔丝线	yun mo si xian	335
+蕴魔土	yun mo tu	1037
+杂项	za xiang	77
+再生	zai sheng	280
+錾制变质高山石砖	zan zhi bian zhi gao shan shi zhuan	1010
+錾制变质高原石砖	zan zhi bian zhi gao yuan shi zhuan	1005
+錾制变质菌丝石砖	zan zhi bian zhi jun si shi zhuan	1009
+錾制变质平原石砖	zan zhi bian zhi ping yuan shi zhuan	1011
+錾制变质森林石砖	zan zhi bian zhi sen lin shi zhuan	1012
+錾制变质沙漠石砖	zan zhi bian zhi sha mo shi zhuan	1007
+錾制变质雪原石砖	zan zhi bian zhi xue yuan shi zhuan	1006
+錾制变质沼泽石砖	zan zhi bian zhi zhao ze shi zhuan	1008
+錾制红色石英块	zan zhi hong se shi ying kuai	1115
+錾制金黄石英块	zan zhi jin huang shi ying kuai	1105
+錾制精灵石英块	zan zhi jing ling shi ying kuai	1110
+錾制烈焰石英块	zan zhi lie yan shi ying kuai	1125
+錾制魔力石英块	zan zhi mo li shi ying kuai	1130
+錾制熏香石英块	zan zhi xun xiang shi ying kuai	1120
+錾制烟熏石英块	zan zhi yan xun shi ying kuai	1135
+遭難	zao nuo	1303
+增生之种	zeng sheng zhi zhong	382
+占矿法杖	zhan kuang fa zhang	407
+掌中萌虎	zhang zhong meng hu	698
+召雷者	zhao lei zhe	306
+召星者	zhao xing zhe	309
+沼泽花药台	zhao ze hua yao tai	1232
+这感觉	zhe gan jue	718
+这是什么	zhe shi shen me	734
+这算是在吃自己吗	zhe suan shi zai chi zi ji ma	750
+治疗	zhi liao	282
+植物魔法辞典	zhi wu mo fa ci dian	570
+植物魔法挑战	zhi wu mo fa tiao zhan	1306
+植物酿造	zhi wu niang zao	24
+植物酿造台	zhi wu niang zao tai	1048
+植物学家徽章	zhi wu xue jia hui zhang	347
+植物遵从法杖	zhi wu zun cong fa zhang	312
+只有些友好的甲壳动物	zhi you xie you hao de jia qiao dong wu	762
+制作完成	zhi zuo wan cheng	6
+中二眼罩	zhong er yan zhao	362
+重力	zhong li	535
+終末	zhong mo	1297
+贮藏库武器	zhu cang ku wu qi	1308
+主媒体火花	zhu mei ti huo hua	372
+注魔草地	zhu mo cao di	778
+注魔草种	zhu mo cao zhong	495
+装备首饰	zhuang bei shou shi	51
+装弹发射	zhuang dan fa she	611
+装入魔力透镜	zhuang ru mo li tou jing	19
+装上脚手架	zhuang shang jiao shou jia	15
+自动白雏菊	zi dong bai chu ju	1285
+自动采矿	zi dong cai kuang	1271
+自动酿造	zi dong niang zao	1273
+自动凝矿	zi dong ning kuang	1278
+自然水晶	zi ran shui jing	1191
+自然装置	zi ran zhuang zhi	82
+紫色铲	zi se chan	113
+紫色锄	zi se chu	145
+紫色的植物魔法	zi se de zhi wu mo fa	241
+紫色斧	zi se fu	161
+紫色浮空花	zi se fu kong hua	1061
+紫色镐	zi se gao	129
+紫色高神秘花	zi se gao shen mi hua	872
+紫色花瓣块	zi se hua ban kuai	923
+紫色火花升级	zi se huo hua sheng ji	193
+紫色剑	zi se jian	97
+紫色神秘花	zi se shen mi hua	1259
+紫色神秘花瓣	zi se shen mi hua ban	559
+紫色神秘花盆栽	zi se shen mi hua pen zai	1243
+紫色树	zi se shu	225
+紫色微光蘑菇	zi se wei guang mo gu	905
+紫色微光蘑菇盆栽	zi se wei guang mo gu pen zai	889
+紫色小土豆面具	zi se xiao tu dou mian ju	209
+紫色荧光花	zi se ying guang hua	1162
+紫色荧光花盆栽	zi se ying guang hua pen zai	1146
+紫色鱼	zi se yu	177
+紫色植物魔法辞典	zi se zhi wu mo fa ci dian	257
+自始至终潜伏于此	zi shi zhi zhong qian fu yu ci	607
+自由	zi you	652
+自由之翼	zi you zhi yi	654
+自由之翼盆栽	zi you zhi yi pen zai	651
+棕色铲	zong se chan	115
+棕色锄	zong se chu	147
+棕色的植物魔法	zong se de zhi wu mo fa	243
+棕色斧	zong se fu	163
+棕色浮空花	zong se fu kong hua	1059
+棕色镐	zong se gao	131
+棕色花瓣块	zong se hua ban kuai	921
+棕色火花升级	zong se huo hua sheng ji	195
+棕色剑	zong se jian	99
+棕色神秘花	zong se shen mi hua	1257
+棕色神秘花瓣	zong se shen mi hua ban	557
+棕色神秘花盆栽	zong se shen mi hua pen zai	1241
+棕色树	zong se shu	227
+棕色微光蘑菇	zong se wei guang mo gu	903
+棕色微光蘑菇盆栽	zong se wei guang mo gu pen zai	887
+棕色小土豆面具	zong se xiao tu dou mian ju	211
+棕色荧光花	zong se ying guang hua	1160
+棕色荧光花盆栽	zong se ying guang hua pen zai	1144
+棕色鱼	zong se yu	179
+棕色植物魔法辞典	zong se zhi wu mo fa ci dian	259
+走火	zou huo	30
+阻力	zu li	545
+罪恶斗篷	zui e dou peng	396

@@ -1,0 +1,34 @@
+# 词库名称: 摩尔庄园常用术语
+# 词库分类: 其它
+# 词库描述: 摩尔庄园是深受全部各万族令采纳的喜爱游戏，才能得到更高的优秀水平，游戏画面中的小摩尔，还有各种画面场景和各种事情，画着大圆形的脸首，欺上可爱的红色鼻子，来里面作为摩尔庄园的标志，还有两颗黑色眼睛，牵着各种不同颜色的秘密曲线，再加上可爱的笑脸，摩尔庄园成为了游戏者。
+# 词条样例: 摩尔拉雅滑冰场、拉姆学院、粒粒小广场、淘淘乐街、展示家园、咕噜艺术街
+# 解析词数: 27
+# 解析异常: 0
+
+爱心教堂	ai xin jiao tang	20
+城堡露天花园	cheng bao lu tian hua yuan	22
+虫虫谷	chong chong gu	3
+东部游乐场	dong bu you le chang	13
+咕噜艺术街	gu lu yi shu jie	9
+黑森林	hei sen lin	21
+基地	ji di	2
+浆果丛林	jiang guo cong lin	7
+浆果密道	jiang guo mi dao	4
+交通署	jiao tong shu	5
+开心农场	kai xin nong chang	10
+拉姆学院	la mu xue yuan	24
+拉姆运动场	la mu yun dong chang	27
+粒粒小广场	li li xiao guang chang	15
+米勒大道	mi le da dao	1
+摩登码头	mo deng ma tou	17
+摩尔城堡	mo er cheng bao	25
+摩尔大学	mo er da xue	19
+摩尔拉雅滑冰场	mo er la ya hua bing chang	26
+摩尔拉雅山脚	mo er la ya shan jiao	18
+尼尔拉塔	ni er la ta	8
+前哨站	qian shao zhan	16
+神秘湖	shen mi hu	23
+淘淘乐街	tao tao le jie	12
+西部游乐场	xi bu you le chang	14
+阳光牧场	yang guang mu chang	6
+展示家园	zhan shi jia yuan	11

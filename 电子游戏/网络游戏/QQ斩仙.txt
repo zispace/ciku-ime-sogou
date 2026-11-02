@@ -1,0 +1,18 @@
+# 词库名称: QQ斩仙
+# 词库分类: 其它
+# 词库描述: 斩仙词汇。
+# 词条样例: 幽煌珠、深海之恋、诛仙阵、魔界入口、宠物岛
+# 解析词数: 11
+# 解析异常: 0
+
+宠物岛	chong wu dao	7
+焚离珠	fen li zhu	10
+幻天秘境	huan tian mi jing	5
+历练副本	li lian fu ben	9
+魔界入口	mo jie ru kou	2
+赏金副本	shang jin fu ben	6
+深海之恋	shen hai zhi lian	4
+心魔幻境	xin mo huan jing	3
+玄天封印	xuan tian feng yin	1
+幽煌珠	you huang zhu	11
+诛仙阵	zhu xian zhen	8

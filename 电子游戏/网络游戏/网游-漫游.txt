@@ -1,0 +1,290 @@
+# 词库名称: 网游-漫游
+# 词库分类: 其它
+# 词库描述: 全球首款网络互动漫画
+# 词条样例: 囧蜗牛、囧熊猫、矮人喽啰、被逼的山贼、被骗的蜜罐熊、被召唤的木桩怪
+# 解析词数: 283
+# 解析异常: 0
+
+矮人工匠	ai ren gong jiang	279
+矮人技师	ai ren ji shi	278
+矮人喽啰	ai ren lou luo	277
+八卦的猪妖	ba gua de zhu yao	275
+八里村郊	ba li cun jiao	276
+白骨精的姐姐	bai gu jing de jie jie	274
+百花娇	bai hua jiao	272
+百里坪	bai li ping	271
+白雾林	bai wu lin	273
+被逼的矮人	bei bi de ai ren	270
+被逼的强盗	bei bi de qiang dao	269
+被逼的山贼	bei bi de shan zei	268
+被骗的蜜罐熊	bei pian de mi guan xiong	267
+被召唤的花妖	bei zhao huan de hua yao	266
+被召唤的木桩怪	bei zhao huan de mu zhuang guai	265
+被召唤的螳螂怪	bei zhao huan de tang lang guai	264
+变种的猴头菇	bian zhong de hou tou gu	263
+采花大盗花满楼	cai hua da dao hua man lou	262
+仓库管理员	cang ku guan li yuan	261
+臭美的镜仙	chou mei de jing xian	260
+大黑泥巴团	da hei ni ba tuan	259
+大狐狸精	da hu li jing	257
+大葫芦怪	da hu lu guai	258
+大镜魅	da jing mei	255
+大镜仙	da jing xian	256
+大铃铛怪	da ling dang guai	254
+大木桩怪	da mu zhuang guai	253
+大玉鼠精	da yu shu jing	252
+呆呆的黑泥巴团	dai dai de hei ni ba tuan	251
+呆呆的猪头	dai dai de zhu tou	250
+胆小的猪头	dan xiao de zhu tou	249
+盗宝的玉鼠精	dao bao de yu shu jing	248
+地玄守卫	di xuan shou wei	247
+店小三	dian xiao san	246
+豆子小兵	dou zi xiao bing	245
+芳草林	fang cao lin	244
+愤怒的火孩儿	fen nu de huo hai er	243
+副本	fu ben	241
+服务生	fu wu sheng	242
+副职导师	fu zhi dao shi	240
+高材声	gao cai sheng	239
+根据玩家等级而变化	gen ju wan jia deng ji er bian hua	238
+耿婆婆	geng po po	237
+公共	gong gong	235
+工具出售	gong ju chu shou	236
+菇头猴喽啰	gu tou hou lou luo	231
+菇头猴守护者	gu tou hou shou hu zhe	234
+菇头猴头目	gu tou hou tou mu	233
+菇头猴战士	gu tou hou zhan shi	232
+观音姐姐	guan yin jie jie	230
+光光	guang guang	229
+龟甲藏书者	gui jia cang shu zhe	228
+龟甲喽啰	gui jia lou luo	224
+龟甲守护者	gui jia shou hu zhe	227
+龟甲头目	gui jia tou mu	226
+龟甲战士	gui jia zhan shi	225
+龟仙人	gui xian ren	223
+好吃的猪妖	hao chi de zhu yao	222
+河流僧	he liu seng	221
+红孩儿	hong hai er	220
+猴子大王	hou zi da wang	219
+葫芦驱使者	hu lu qu shi zhe	218
+狐媚娘	hu mei niang	217
+花蜜仙	hua mi xian	216
+黄小丫	huang xiao ya	215
+皇辕园	huang yuan yuan	214
+魂魄之陵	hun po zhi ling	213
+混世魔王	hun shi mo wang	212
+活动管家	huo dong guan jia	211
+火孩儿	huo hai er	210
+火云洞	huo yun dong	209
+火云洞大将	huo yun dong da jiang	208
+火云洞先锋	huo yun dong xian feng	207
+火云洞小妖	huo yun dong xiao yao	206
+火云洞召唤师	huo yun dong zhao huan shi	205
+火云山前坡	huo yun shan qian po	204
+火云山中坡	huo yun shan zhong po	203
+火云小头目	huo yun xiao tou mu	202
+积雷山	ji lei shan	201
+积雷山坡	ji lei shan po	200
+技能导师	ji neng dao shi	199
+将军洞大将	jiang jun dong da jiang	198
+将军洞巫师	jiang jun dong wu shi	197
+将军洞先锋	jiang jun dong xian feng	196
+将军洞小妖	jiang jun dong xiao yao	195
+将军洞勇士	jiang jun dong yong shi	194
+将军洞召唤师	jiang jun dong zhao huan shi	193
+将军墓鬼魂	jiang jun mu gui hun	192
+将军墓穴	jiang jun mu xue	191
+狡猾的狐狸精	jiao hua de hu li jing	190
+囧蜜蜂	jiong mi feng	283
+囧蜗牛	jiong wo niu	282
+囧熊猫	jiong xiong mao	281
+囧萤火虫	jiong ying huo chong	280
+九叶南麓	jiu ye nan lu	189
+巨飞蛾	ju fei e	188
+可怜的火孩儿	ke lian de huo hai er	187
+可怜的小鬼	ke lian de xiao gui	186
+可怕的长舌头	ke pa de chang she tou	185
+可怕的娃娃鬼	ke pa de wa wa gui	184
+老树爷爷	lao shu ye ye	183
+李木头	li mu tou	182
+俪祈原	li qi yuan	10
+鲤鱼精	li yu jing	181
+良木村后	liang mu cun hou	180
+良木村前	liang mu cun qian	179
+铃铛大王	ling dang da wang	178
+灵蛊道尊	ling gu dao zun	176
+灵希儿	ling xi er	175
+凌香壑	ling xiang he	177
+流沙山大将	liu sha shan da jiang	174
+流沙山顶	liu sha shan ding	173
+流沙山坡	liu sha shan po	172
+流沙山先锋	liu sha shan xian feng	171
+流沙山小妖	liu sha shan xiao yao	170
+流沙山腰	liu sha shan yao	169
+龙脊平原	long ji ping yuan	168
+龙脊山	long ji shan	167
+龙泉森林	long quan sen lin	166
+鲁莽的牛头	lu mang de niu tou	165
+马车	ma che	164
+蔓轻纱	man qing sha	163
+梅山竹海	mei shan zhu hai	162
+梦飞尘	meng fei chen	161
+梦中幻境	meng zhong huan jing	160
+蜜罐熊打手	mi guan xiong da shou	158
+蜜罐熊乖乖	mi guan xiong guai guai	157
+蜜罐熊喽啰	mi guan xiong lou luo	154
+蜜罐熊守护者	mi guan xiong shou hu zhe	156
+蜜罐熊王	mi guan xiong wang	155
+迷路的牛怪	mi lu de niu guai	159
+魔书阁	mo shu ge	153
+沐星坡	mu xing po	9
+木桩怪	mu zhuang guai	152
+鲶鱼喽啰	nian yu lou luo	1
+鲶鱼守护者	nian yu shou hu zhe	4
+鲶鱼巡逻者	nian yu xun luo zhe	3
+鲶鱼战士	nian yu zhan shi	2
+牛怪喽啰	niu guai lou luo	150
+牛怪头目	niu guai tou mu	151
+牛族小头目	niu zu xiao tou mu	149
+胖蝴蝶	pang hu die	148
+鹏疆岭	peng jiang ling	147
+漂亮的玉鼠精	piao liang de yu shu jing	146
+平乐东郊	ping le dong jiao	145
+破布人丹顿	po bu ren dan dun	144
+破骨头守卫	po gu tou shou wei	143
+破金战将	po jin zhan jiang	142
+破烂的铃铛怪	po lan de ling dang guai	141
+其他	qi ta	140
+强盗喽啰	qiang dao lou luo	137
+强盗头目	qiang dao tou mu	139
+强盗头头	qiang dao tou tou	138
+青鸾山	qing luan shan	136
+青鸾山坡	qing luan shan po	135
+拳酷酷	quan ku ku	131
+圈子管家	quan zi guan jia	134
+圈子石头商人	quan zi shi tou shang ren	133
+圈子杂货商人	quan zi za huo shang ren	132
+人族	ren zu	130
+日常任务官	ri chang ren wu guan	129
+赛嫦娥	sai chang e	128
+三界传令官	san jie chuan ling guan	127
+善存和尚	shan cun he shang	122
+山贼大王	shan zei da wang	126
+山贼喽啰	shan zei lou luo	123
+山贼头目	shan zei tou mu	125
+山贼头头	shan zei tou tou	124
+商人	shang ren	121
+社交导师	she jiao dao shi	120
+沈博文	shen bo wen	117
+神经的蜘蛛精	shen jing de zhi zhu jing	118
+伸手要	shen shou yao	119
+圣婴护法	sheng ying hu fa	116
+圣婴喽啰	sheng ying lou luo	112
+圣婴玩火者	sheng ying wan huo zhe	115
+圣婴袭击者	sheng ying xi ji zhe	114
+圣婴小头目	sheng ying xiao tou mu	113
+守护者龟甲	shou hu zhe gui jia	110
+首饰商人	shou shi shang ren	111
+鼠媚娘	shu mei niang	109
+贪吃的猴头菇	tan chi de hou tou gu	108
+螳螂大王	tang lang da wang	7
+螳螂精打手	tang lang jing da shou	6
+螳螂精喽啰	tang lang jing lou luo	5
+天火翎侠	tian huo ling xia	107
+天机老人	tian ji lao ren	106
+跳跳	tiao tiao	105
+通地河大将	tong di he da jiang	104
+通地河底	tong di he di	103
+通地河前岸	tong di he qian an	102
+通地河巫师	tong di he wu shi	101
+通地河先锋	tong di he xian feng	100
+通地河小妖	tong di he xiao yao	99
+通地河召唤师	tong di he zhao huan shi	98
+通地河中岸	tong di he zhong an	97
+通灵大王	tong ling da wang	96
+偷食的玉鼠精	tou shi de yu shu jing	95
+透水灵	tou shui ling	94
+土地老公公	tu di lao gong gong	93
+土木之境	tu mu zhi jing	92
+托塔李天王	tuo ta li tian wang	91
+婉儿	wan er	90
+万兽之谷	wan shou zhi gu	89
+王老村长	wang lao cun zhang	88
+忘铃山	wang ling shan	87
+文曲星君	wen qu xing jun	86
+无底洞二层	wu di dong er ceng	85
+无底洞一层	wu di dong yi ceng	84
+无聊的镜仙	wu liao de jing xian	83
+妩媚的长舌头	wu mei de chang she tou	8
+武器商人	wu qi shang ren	79
+雾忍刺客	wu ren ci ke	78
+无蛇沼	wu she zhao	82
+无蛇沼西	wu she zhao xi	81
+无知的妖童	wu zhi de yao tong	80
+纤金坊	xian jin fang	76
+陷空山谷	xian kong shan gu	75
+陷空山谷西	xian kong shan gu xi	74
+仙族	xian zu	77
+小呆	xiao dai	72
+小肥	xiao fei	71
+小黑泥巴团	xiao hei ni ba tuan	70
+小狐狸精	xiao hu li jing	68
+小葫芦怪	xiao hu lu guai	69
+小镜魅	xiao jing mei	66
+小镜仙	xiao jing xian	67
+小酒葫芦怪	xiao jiu hu lu guai	65
+小铃铛怪	xiao ling dang guai	64
+小木桶怪	xiao mu tong guai	63
+小木桩怪	xiao mu zhuang guai	62
+小娃娃鬼	xiao wa wa gui	61
+小妖童	xiao yao tong	60
+嚣张的蜘蛛精	xiao zhang de zhi zhu jing	73
+凶恶的长舌头	xiong e de chang she tou	59
+凶恶的娃娃鬼	xiong e de wa wa gui	58
+凶恶的蜘蛛精	xiong e de zhi zhu jing	57
+熊猫大王	xiong mao da wang	56
+熊小蜜	xiong xiao mi	55
+须弥之芥	xu mi zhi jie	54
+寻宝的牛怪	xun bao de niu guai	53
+牙牙	ya ya	52
+羊骑山	yang qi shan	51
+妖大王	yao da wang	50
+药品商人	yao pin shang ren	44
+妖童酒鬼	yao tong jiu gui	49
+妖童矿工	yao tong kuang gong	48
+妖童炼丹师	yao tong lian dan shi	47
+妖童头目	yao tong tou mu	46
+妖族	yao zu	45
+冶炼室	ye lian shi	43
+叶晓曦	ye xiao xi	42
+一叶山	yi ye shan	41
+一叶山西	yi ye shan xi	40
+勇猛的龟甲	yong meng de gui jia	39
+游荡的长舌头	you dang de chang she tou	37
+游荡的铃铛怪	you dang de ling dang guai	36
+游荡的娃娃鬼	you dang de wa wa gui	35
+游荡的蜘蛛精	you dang de zhi zhu jing	34
+忧伤的长舌头	you shang de chang she tou	38
+愚笨的猪妖	yu ben de zhu yao	33
+渔村北郊	yu cun bei jiao	32
+渔村野外	yu cun ye wai	31
+玉玲珑	yu ling long	30
+袁守诚	yuan shou cheng	29
+云霄燕	yun xiao yan	28
+云栈东坡	yun zhan dong po	27
+云栈林地	yun zhan lin di	26
+真爱旅行社	zhen ai lv xing she	24
+珍宝阁	zhen bao ge	25
+郑铁卫	zheng tie wei	23
+猪无能	zhu wu neng	22
+竹先锋	zhu xian feng	19
+竹仙联络者	zhu xian lian luo zhe	18
+竹仙战士	zhu xian zhan shi	17
+猪妖喽啰	zhu yao lou luo	20
+猪妖头目	zhu yao tou mu	21
+装备商人	zhuang bei shang ren	16
+紫鼎间	zi ding jian	15
+字精	zi jing	11
+紫雷法师	zi lei fa shi	14
+紫如意	zi ru yi	13
+紫阳真人	zi yang zhen ren	12

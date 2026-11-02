@@ -1,0 +1,19 @@
+# 词库名称: 美食大战老鼠游戏
+# 词库分类: 其它
+# 词库描述: 一款3366小游戏中的网页游戏。玩法类似植物大战僵尸。
+# 词条样例: 小笼包、酒杯灯、猫猫盒、土司面包、煮蛋器
+# 解析词数: 12
+# 解析异常: 0
+
+冰冻小笼包	bing dong xiao long bao	7
+酒杯灯	jiu bei deng	12
+咖啡喷壶	ka fei pen hu	5
+开水壶炸弹	kai shui hu zha dan	4
+可乐炸弹	ke le zha dan	3
+猫猫盒	mao mao he	8
+巧克力土司面包	qiao ke li tu si mian bao	1
+水上茶杯	shui shang cha bei	6
+土司面包	tu si mian bao	2
+小笼包	xiao long bao	11
+鱼刺	yu ci	9
+煮蛋器	zhu dan qi	10

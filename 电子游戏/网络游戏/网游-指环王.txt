@@ -1,0 +1,29 @@
+# 词库名称: 网游-指环王
+# 词库分类: 其它
+# 词库描述: 指环王OL中文官方网站指环王OL是基于托尔金同名原著的授权网络游戏
+# 词条样例: 锻造、伐木、霍比特人、精灵、木工、烹饪
+# 解析词数: 22
+# 解析异常: 0
+
+矮人	ai ren	22
+裁缝	cai feng	21
+盗贼	dao zei	20
+斗士	dou shi	19
+锻造	duan zao	18
+盾卫者	dun wei zhe	17
+伐木	fa mu	16
+符文师	fu wen shi	15
+耕种	geng zhong	14
+霍比特人	huo bi te ren	13
+精灵	jing ling	12
+勘探	kan tan	11
+猎手	lie shou	10
+木工	mu gong	9
+烹饪	peng ren	8
+旗手	qi shou	7
+人类	ren lei	6
+守望者	shou wang zhe	5
+贤者	xian zhe	4
+镶嵌	xiang qian	3
+冶炼	ye lian	2
+吟游诗人	yin you shi ren	1

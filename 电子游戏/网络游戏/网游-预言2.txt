@@ -1,0 +1,98 @@
+# 词库名称: 网游-预言2
+# 词库分类: 其它
+# 词库描述: 《预言2》中所构建的“山海世界”是一个粗旷、原始、蛮荒的上古世界
+# 词条样例: 原始狂暴、破军、冰魂、暴风咆哮、怒火冲锋
+# 解析词数: 91
+# 解析异常: 0
+
+暗影刺杀	an ying ci sha	1
+暴风咆哮	bao feng pao xiao	73
+爆燃	bao ran	46
+冰风暴	bing feng bao	31
+冰魂	bing hun	83
+冰霜刺	bing shuang ci	40
+冰霜护甲	bing shuang hu jia	38
+冰雪牢笼	bing xue lao long	35
+冰雪魔印	bing xue mo yin	33
+冰雪涌动	bing xue yong dong	30
+不熄之焰	bu xi zhi yan	49
+穿透箭	chuan tou jian	27
+淬毒术	cui du shu	10
+大自然的庇护	da zi ran de bi hu	20
+洞察之火	dong cha zhi huo	51
+噩梦	e meng	11
+飞斧断筋	fei fu duan jin	69
+复仇刺袭	fu chou ci xi	4
+刚毅不屈	gang yi bu qu	63
+捍地重拳	han di zhong quan	57
+寒霜侵袭	han shuang qin xi	39
+毁灭震击	hui mie zhen ji	55
+混沌陨石	hun dun yun shi	47
+火之纹印	huo zhi wen yin	45
+急冻之势	ji dong zhi shi	37
+技能名称	ji neng ming cheng	80
+疾速散射	ji su san she	19
+坚韧皮肤	jian ren pi fu	62
+荆棘之矢	jing ji zhi shi	26
+净心咒	jing xin zhou	5
+巨力挥舞	ju li hui wu	74
+巨人形态	ju ren xing tai	54
+巨熊钝击	ju xiong dun ji	64
+狂风净化	kuang feng jing hua	18
+狂怒力量	kuang nu li liang	68
+雷霆反击	lei ting fan ji	60
+利刃旋风	li ren xuan feng	9
+烈焰侵蚀	lie yan qin shi	52
+烈焰震爆	lie yan zhen bao	41
+灵魂炼化	ling hun lian hua	32
+灵魂折射	ling hun zhe she	58
+罗刹	luo cha	81
+猛击	meng ji	66
+猛士冲拳	meng shi chong quan	65
+宁死不屈	ning si bu qu	59
+怒火冲锋	nu huo chong feng	77
+怒焰奔腾	nu yan ben teng	43
+怒焰矛	nu yan mao	53
+疲劳侵袭	pi lao qin xi	6
+破军	po jun	86
+燃魂挥斩	ran hun hui zhan	67
+杀戮挥砍	sha lu hui kan	78
+杀戮者王座	sha lu zhe wang zuo	89
+神武	shen wu	85
+嗜血杀戮	shi xue sha lu	13
+授予力量	shou yu li liang	75
+赎魂咒	shu hun zhou	17
+霜冻之心	shuang dong zhi xin	36
+霜魂之剑	shuang hun zhi jian	28
+霜王万剑	shuang wang wan jian	29
+天火之魂	tian huo zhi hun	44
+天军波	tian jun bo	34
+天诛	tian zhu	82
+挑战怒吼	tiao zhan nu hou	61
+突袭咒	tu xi zhou	21
+万蛊蚀天	wan gu shi tian	16
+巫毒诅咒	wu du zu zhou	7
+巫姥之助	wu lao zhi zhu	15
+巫神附体	wu shen fu ti	23
+巫士奇袭	wu shi qi xi	8
+巫士瞬袭	wu shi shun xi	3
+巫氏图腾	wu shi tu teng	14
+巫族迷雾	wu zu mi wu	2
+炎闪	yan shan	50
+野兽之魂	ye shou zhi hun	12
+隐匿之巢	yin ni zhi chao	91
+英勇斩	ying yong zhan	71
+勇士怒斩	yong shi nu zhan	79
+勇士之怒	yong shi zhi nu	56
+愈合术	yu he shu	25
+远古炎魔	yuan gu yan mo	42
+原始狂暴	yuan shi kuang bao	76
+战斗技巧	zhan dou ji qiao	70
+战神祠	zhan shen ci	90
+震荡打击	zhen dang da ji	72
+炙炎	zhi yan	84
+朱雀回廊	zhu que hui lang	88
+朱雀圣殿	zhu que sheng dian	87
+锥头箭	zhui tou jian	24
+灼热之爪	zhuo re zhi zhao	48
+自然治愈	zi ran zhi yu	22

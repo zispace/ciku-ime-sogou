@@ -1,0 +1,19 @@
+# 词库名称: 网游-恶魔法则3
+# 词库分类: 其它
+# 词库描述: 《恶魔法则3》是改编自冠军同名小说的3D玄幻网游
+# 词条样例: 骑士、元素法师、冒险者、亡灵法师、光明信徒、梦境系统
+# 解析词数: 12
+# 解析异常: 0
+
+刺客	ci ke	7
+飞檐走壁	fei yan zou bi	5
+光明信徒	guang ming xin tu	8
+华丽飞行	hua li fei xing	1
+剧情电影	ju qing dian ying	4
+冒险者	mao xian zhe	10
+梦境系统	meng jing xi tong	6
+魔幻器灵	mo huan qi ling	2
+骑士	qi shi	12
+亡灵法师	wang ling fa shi	9
+勇上天梯	yong shang tian ti	3
+元素法师	yuan su fa shi	11

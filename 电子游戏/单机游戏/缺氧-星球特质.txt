@@ -1,0 +1,30 @@
+# 词库名称: 缺氧-星球特质
+# 词库分类: 策略经营
+# 词库描述: 星球特质名称
+# 词条样例: 大型石块、休眠性地质、不规则原油区、金属富足、火山活跃
+# 解析词数: 23
+# 解析异常: 0
+
+被圈闭的原油	bei quan bi de yuan you	19
+备选的打印舱位置	bei xuan de da yin cang wei zhi	9
+冰冻核心	bing dong he xin	18
+冰冻之友	bing dong zhi you	5
+不规则原油区	bu gui ze yuan you qu	13
+大型冰川	da xing bing chuan	14
+大型石块	da xing shi kuai	23
+地下海洋	di xia hai yang	7
+繁茂核心	fan mao he xin	3
+放射性地壳	fang she xing di qiao	1
+混合型石块	hun he xing shi kuai	20
+火山活跃	huo shan huo yue	6
+活跃性地质	huo yue xing di zhi	17
+金属洞穴	jin shu dong xue	2
+金属富足	jin shu fu zu	10
+金属贫瘠	jin shu pin ji	11
+晶洞	jing dong	15
+粘液菌团	nian ye jun tuan	8
+小型石块	xiao xing shi kuai	21
+休眠性地质	xiu mian xing di zhi	16
+岩浆通道	yan jiang tong dao	12
+中型石块	zhong xing shi kuai	22
+撞毁的卫星群	zhuang hui de wei xing qun	4

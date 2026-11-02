@@ -1,0 +1,72 @@
+# 词库名称: 永恒之塔2弓星
+# 词库分类: 角色扮演
+# 词库描述: 永恒之塔2弓星
+# 词条样例: 狙击、螺旋箭、疾风箭、套索箭、狂风箭、爆炸圈套
+# 解析词数: 65
+# 解析异常: 0
+
+阿尔卡那	a er ka na	48
+白傑爾權能	bai jie er quan neng	19
+白杰尔权能	bai jie er quan neng	8
+爆炸箭	bao zha jian	10
+爆炸圈套	bao zha quan tao	53
+冲击解除	chong ji jie chu	51
+衝击解除	chong ji jie chu	30
+衝擊解除	chong ji jie chu	50
+大自然吐息	da zi ran tu xi	12
+抵抗决心	di kang jue xin	35
+抵抗決心	di kang jue xin	42
+封印箭	feng yin jian	13
+風之活力	feng zhi huo li	45
+风之活力	feng zhi huo li	37
+葛利芬箭	ge li fen jian	20
+護身符	hu shen fu	1
+迴避契約	hui bi qi yao	39
+迴避契约	hui bi qi yue	32
+疾风箭	ji feng jian	62
+激战古文石	ji zhan gu wen shi	2
+集中砲火	ji zhong pao huo	46
+集中之眼	ji zhong zhi yan	44
+箭矢暴風	jian shi bao feng	11
+箭矢暴风	jian shi bao feng	4
+箭矢扫射	jian shi sao she	56
+箭矢掃射	jian shi sao she	24
+強襲強擊	jiang xi jiang ji	9
+結縛圈套	jie fu quan tao	16
+结缚圈套	jie fu quan tao	6
+近距离射击	jin ju li she ji	33
+近距離射擊	jin ju li she ji	40
+警戒之眼	jing jie zhi yan	47
+狙击	ju ji	65
+狙擊	ju ji	28
+狂風箭	kuang feng jian	23
+狂风箭	kuang feng jian	55
+利錐箭	li zhui jian	25
+利锥箭	li zhui jian	57
+连射	lian she	64
+連射	lian she	27
+猎人决心	lie ren jue xin	36
+獵人決心	lie ren jue xin	43
+猎人之魂	lie ren zhi hun	31
+獵人之魂	lie ren zhi hun	38
+螺旋箭	luo xuan jian	63
+瞄准箭	miao zhun jian	54
+瞄準箭	miao zhun jian	21
+目标箭	mu biao jian	59
+目標箭	mu biao jian	26
+破裂箭	po lie jian	58
+强袭强击	qiang xi qiang ji	3
+閃電箭	shan dian jian	49
+闪电箭	shan dian jian	29
+束縛之眼	shu fu zhi yan	41
+束缚之眼	shu fu zhi yan	34
+睡眠箭	shui mian jian	15
+速射	su she	61
+套索箭	tao suo jian	60
+突袭踢	tu xi ti	7
+突襲踢	tu xi ti	17
+压制箭	ya zhi jian	52
+壓制箭	ya zhi jian	22
+隐身	yin shen	5
+隱身	yin shen	14
+祝福之弓	zhu fu zhi gong	18

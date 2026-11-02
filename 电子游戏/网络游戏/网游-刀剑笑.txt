@@ -1,0 +1,82 @@
+# 词库名称: 网游-刀剑笑
+# 词库分类: 其它
+# 词库描述: 一款由老金山研发团队历时5年研发的全新电影武侠人气大作
+# 词条样例: 影月宫、蚀骨术、乱魂术、残影术、暗月刺、凝神射击
+# 解析词数: 75
+# 解析异常: 0
+
+暗月刺	an yue ci	58
+百花拂穴	bai hua fu xue	31
+北斗封神	bei dou feng shen	51
+冰魄结界	bing po jie jie	39
+冰霜禁制	bing shuang jin zhi	42
+不屈	bu qu	2
+残影术	can ying shu	60
+嘲讽	chao feng	15
+惩戒	cheng jie	14
+穿云射日	chuan yun she ri	52
+春风化雨	chun feng hua yu	33
+刀剑笑	dao jian xiao	75
+风雷转生	feng lei zhuan sheng	32
+风灵化盾	feng ling hua dun	37
+刚烈	gang lie	8
+谷神不死	gu shen bu si	26
+海纳百川	hai na bai chuan	28
+寒冰刺骨	han bing ci gu	29
+机关术	ji guan shu	49
+霁月光风	ji yue guang feng	35
+经脉逆转	jing mai ni zhuan	59
+据守	ju shou	18
+雷音电龙	lei yin dian long	43
+烈刃	lie ren	24
+裂天	lie tian	20
+流云乱射	liu yun luan she	54
+龙胆	long dan	9
+乱魂术	luan hun shu	62
+灭杀	mie sha	23
+明王技能	ming wang ji neng	72
+明王宗	ming wang zong	69
+冥月乱舞	ming yue luan wu	61
+凝神射击	ning shen she ji	57
+咆哮	pao xiao	19
+破釜	po fu	13
+强袭	qiang xi	1
+刃舞	ren wu	7
+三才阵	san cai zhen	66
+三花聚顶	san hua ju ding	55
+摄神击	she shen ji	53
+舍生	she sheng	6
+蚀骨术	shi gu shu	65
+噬魂射击	shi hun she ji	47
+水魂之剑	shui hun zhi jian	40
+顺劈	shun pi	11
+太乙分光剑	tai yi fen guang jian	36
+醍醐灌顶	ti hu guan ding	34
+天道无情	tian dao wu qing	25
+天罡剑气	tian gang jian qi	44
+天机连弩	tian ji lian nu	56
+天诛	tian zhu	3
+挑衅	tiao xin	17
+突袭	tu xi	5
+万壑青藤	wan he qing teng	30
+唯我独尊	wei wo du zun	48
+五气朝元	wu qi chao yuan	27
+武圣	wu sheng	10
+无双城	wu shuang cheng	70
+无双技能	wu shuang ji neng	73
+邪能	xie neng	4
+星罗冰云	xing luo bing yun	46
+修罗	xiu luo	22
+玄冰聚法	xuan bing ju fa	45
+血刃	xue ren	16
+炎龙破	yan long po	50
+移形幻影	yi xing huan ying	41
+影月宫	ying yue gong	71
+影月技能	ying yue ji neng	74
+援护	yuan hu	21
+月隐术	yue yin shu	67
+斩魂	zhan hun	12
+真武冰火	zhen wu bing huo	38
+追风术	zhui feng shu	64
+追魂刺	zhui hun ci	63
+锥心刺	zhui xin ci	68

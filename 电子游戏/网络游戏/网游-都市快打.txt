@@ -1,0 +1,42 @@
+# 词库名称: 网游-都市快打
+# 词库分类: 其它
+# 词库描述: 《都市快打》是网龙自主研发的一款2D横版过关类网络游戏
+# 词条样例: 李三腿、后前、侧踢、冲拳、空中按
+# 解析词数: 35
+# 解析异常: 0
+
+侧踢	ce ti	35
+冲拳	chong quan	34
+倒地追打	dao di zhui da	33
+倒地追加	dao di zhui jia	32
+倒跃踢	dao yue ti	31
+地震	di zhen	30
+斗家	dou jia	29
+对空攻击	dui kong gong ji	28
+飞踢	fei ti	27
+佛山无影脚	fo shan wu ying jiao	26
+攻击	gong ji	25
+后后前	hou hou qian	24
+后前	hou qian	23
+后前前	hou qian qian	22
+空中按	kong zhong an	21
+空中连踢	kong zhong lian ti	20
+李三腿	li san tui	19
+连踢	lian ti	18
+溜溜球	liu liu qiu	17
+龙虎乱舞	long hu luan wu	16
+前冲踢脚	qian chong ti jiao	15
+上勾拳	shang gou quan	14
+上上前	shang shang qian	13
+上下	shang xia	12
+踢空脚	ti kong jiao	11
+铁山靠	tie shan kao	10
+无影脚	wu ying jiao	9
+无影脚三连招	wu ying jiao san lian zhao	8
+下后下前	xia hou xia qian	7
+下前	xia qian	6
+下前下前	xia qian xia qian	5
+下上	xia shang	4
+下踢	xia ti	3
+下下	xia xia	2
+下下前	xia xia qian	1

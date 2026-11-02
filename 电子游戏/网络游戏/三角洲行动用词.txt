@@ -1,0 +1,81 @@
+# 词库名称: 三角洲行动用词
+# 词库分类: 射击游戏
+# 词库描述: 三角洲行动用词
+# 词条样例: 管道、管道外、军营、游客中心、行政楼、地下通道
+# 解析词数: 74
+# 解析异常: 0
+
+暗房	an fang	51
+坝顶	ba ding	60
+白大褂	bai da gua	27
+办公室	ban gong shi	49
+保险柜	bao xian gui	31
+厨房	chu fang	44
+大坝	da ba	61
+大电	da dian	67
+大免保	da mian bao	33
+弹药箱	dan yao xiang	30
+地下通道	di xia tong dao	62
+电箭	dian jian	12
+电脑房	dian nao fang	52
+电脑机箱	dian nao ji xiang	37
+电梯	dian ti	59
+盾构	dun gou	21
+蜂医	feng yi	15
+服务器房	fu wu qi fang	57
+工地	gong di	70
+工具盒	gong ju he	38
+管道	guan dao	73
+管道外	guan dao wai	72
+哈基蜂	ha ji feng	14
+航空箱	hang kong xiang	40
+红狼	hong lang	8
+滑索	hua suo	43
+机房	ji fang	46
+机箱	ji xiang	36
+机箱房	ji xiang fang	55
+集装箱	ji zhuang xiang	41
+监控室	jian kong shi	50
+经理室	jing li shi	53
+军营	jun ying	68
+开扫	kai sao	3
+快递箱	kuai di xiang	39
+拉闸点	la zha dian	48
+蓝袋子	lan dai zi	25
+蓝衣	lan yi	26
+老黑	lao hei	2
+楼梯	lou ti	45
+露娜	lu na	13
+麦小雯	mai xiao wen	16
+门卫	men wei	74
+鸟鲁鲁	niao lu lu	19
+鸟窝	niao wo	42
+女医	nv yi	7
+燃烧弹	ran shao dan	18
+任务	ren wu	24
+扫到了	sao dao le	4
+设备领用室	she bei ling yong shi	56
+手雷	shou lei	17
+水泥	shui ni	71
+水泥厂	shui ni chang	63
+探测	tan ce	11
+探测箭	tan ce jian	10
+腾龙	teng long	22
+威龙	wei long	9
+卫生间	wei sheng jian	47
+乌鲁鲁	wu lu lu	20
+无名	wu ming	6
+西撤	xi che	69
+小电	xiao dian	66
+小免保	xiao mian bao	32
+行李箱	xing li xiang	34
+行政楼	xing zheng lou	64
+阳台	yang tai	54
+衣服	yi fu	28
+医疗包	yi liao bao	29
+医疗堆	yi liao dui	35
+医务室	yi wu shi	58
+游客中心	you ke zhong xin	65
+幽默静步男	you mo jing bu nan	5
+张姐	zhang jie	1
+桌子上	zhuo zi shang	23

@@ -1,0 +1,69 @@
+# 词库名称: 战争前线通用语
+# 词库分类: 其它
+# 词库描述: warface
+# 词条样例: 狙击、医生不给力、保姆、步枪手、跟我走
+# 解析词数: 62
+# 解析异常: 0
+
+把他踢了	ba ta ti le	54
+爆头	bao tou	42
+补护甲	bu hu jia	21
+补给点	bu ji dian	57
+步枪	bu qiang	56
+补血	bu xue	59
+补子弹	bu zi dan	24
+冲刺鞋	chong ci xie	36
+刺刀	ci dao	46
+单喷	dan pen	49
+队伤	dui shang	6
+队友伤害	dui you shang hai	53
+盾牌	dun pai	13
+二级	er ji	29
+二级任务	er ji ren wu	28
+二楼	er lou	32
+防爆背心	fang bao bei xin	38
+防爆头	fang bao tou	40
+防狙背心	fang ju bei xin	37
+跟我走	gen wo zou	62
+工程	gong cheng	55
+管道	guan dao	31
+关队伤	guan dui shang	4
+黄瓜手套	huang gua shou tao	27
+黄瓜头	huang gua tou	26
+火箭筒	huo jian tong	10
+加护甲	jia hu jia	22
+家死	jia si	30
+加血	jia xue	23
+捡火箭	jian huo jian	9
+捡火箭筒	jian huo jian tong	8
+近战	jin zhan	44
+近战背心	jin zhan bei xin	39
+近战手	jin zhan shou	12
+救人	jiu ren	18
+狙击	ju ji	60
+狙击打火箭	ju ji da huo jian	61
+狙击打特种	ju ji da te zhong	19
+卡兵了	ka bing le	1
+卡船	ka chuan	34
+卡飞机	ka fei ji	35
+卡机器人	ka ji qi ren	58
+卡枪了	ka qiang le	3
+卡声音	ka sheng yin	2
+卡重炮	ka zhong pao	14
+开队伤	kai dui shang	5
+阔剑	kuo jian	16
+连喷	lian pen	48
+马上到补给点了	ma shang dao bu ji dian le	7
+攀爬手套	pan pa shou tao	25
+跑图	pao tu	33
+跑鞋	pao xie	47
+枪刺	qiang ci	45
+饶重炮	rao zhong pao	15
+双爆头	shuang bao tou	41
+特种	te zhong	51
+突击兵	tu ji bing	11
+五雷杀	wu lei sha	43
+先救医疗	xian jiu yi liao	17
+掩护我	yan hu wo	20
+医疗	yi liao	52
+重炮	zhong pao	50

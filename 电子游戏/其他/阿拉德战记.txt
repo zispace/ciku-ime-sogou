@@ -1,0 +1,46 @@
+# 词库名称: 阿拉德战记
+# 词库分类: 其它
+# 词库描述: 阿拉德战记以及阿拉德战记吧
+# 词条样例: 巴隆、卡鲁松、玖兰夙、豆奶、小静、泠姐
+# 解析词数: 39
+# 解析异常: 0
+
+巴隆	ba long	39
+纯爷们	chun ye men	6
+大叔	da shu	4
+顶点	ding dian	26
+豆奶	dou nai	29
+凤凰	feng huang	3
+哈尔森	ha er sen	32
+荭姐	hong jie	25
+互恒	hu heng	11
+黄书	huang shu	14
+皇叔	huang shu	13
+玖兰夙	jiu lan su	30
+卡本	ka ben	38
+卡本西斯	ka ben xi si	37
+卡鲁松	ka lu song	31
+兰毒	lan du	1
+老赵	lao zhao	17
+零件	ling jian	21
+泠剑	ling jian	20
+泠姐	ling jie	22
+纽梅	niu mei	36
+旗木	qi mu	23
+枪泣	qiang qi	8
+枪泣姐	qiang qi jie	5
+乔恩	qiao en	9
+骚扰	sao rao	10
+杉鸣	shan ming	19
+希利亚	xi li ya	33
+小静	xiao jing	27
+小捏	xiao nie	18
+潇洒	xiao sa	2
+玄德先生	xuan de xian sheng	12
+叶子	ye zi	24
+依克希尔	yi ke xi er	35
+伊鲁贝克	yi lu bei ke	34
+云殿	yun dian	28
+赵某	zhao mou	16
+赵爷爷	zhao ye ye	15
+宗酱	zong jiang	7

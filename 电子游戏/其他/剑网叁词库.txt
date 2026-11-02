@@ -1,0 +1,28 @@
+# 词库名称: 剑网叁词库
+# 词库分类: 其它
+# 词库描述: 剑网叁词库
+# 词条样例: 金山、西山居、万花谷、纯阳、七秀、三才
+# 解析词数: 21
+# 解析异常: 0
+
+纯阳	chun yang	12
+纯阳派	chun yang pai	17
+副本	fu ben	7
+剑网叁	jian wang san	21
+剑侠三	jian xia san	20
+金山	jin shan	19
+空雾	kong wu	5
+空雾峰	kong wu feng	6
+七秀	qi xiu	9
+七秀坊	qi xiu fang	14
+三才	san cai	3
+三才阵	san cai zhen	4
+少林	shao lin	11
+少林寺	shao lin si	16
+天策	tian ce	8
+天策府	tian ce fu	13
+天工	tian gong	1
+天工坊	tian gong fang	2
+万花	wan hua	10
+万花谷	wan hua gu	15
+西山居	xi shan ju	18

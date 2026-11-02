@@ -1,0 +1,28 @@
+# 词库名称: 网游-战地风云
+# 词库分类: 其它
+# 词库描述: 《战地风云OL》是搜狐畅游推出的首款FPS网络游戏
+# 词条样例: 副武器、突击步枪、刀刃、心脏起搏器、急救箱、气体发射器
+# 解析词数: 21
+# 解析异常: 0
+
+扳手	ban shou	5
+刀刃	dao ren	14
+反步兵地雷	fan bu bing di lei	1
+反坦克导弹	fan tan ke dao dan	3
+反坦克地雷	fan tan ke di lei	4
+副武器	fu wu qi	20
+急救箱	ji jiu xiang	11
+近战武器	jin zhan wu qi	19
+狙击枪	ju ji qiang	2
+榴弹发射器	liu dan fa she qi	7
+气体发射器	qi ti fa she qi	6
+散弹枪	san dan qiang	9
+闪光弹	shan guang dan	10
+手榴弹	shou liu dan	13
+手枪	shou qiang	15
+特殊武器	te shu wu qi	17
+投掷武器	tou zhi wu qi	18
+突击步枪	tu ji bu qiang	16
+心脏起搏器	xin zang qi bo qi	12
+烟雾弹	yan wu dan	8
+主武器	zhu wu qi	21

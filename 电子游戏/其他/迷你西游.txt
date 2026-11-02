@@ -1,0 +1,215 @@
+# 词库名称: 迷你西游
+# 词库分类: 其它
+# 词库描述: 网易手游-迷你西游细胞词库
+# 词条样例: 落霞陨星坠、紫金碧玺佩、兽鬼珐琅面、紫金磐龙甲、碎寂、轩辕剑
+# 解析词数: 208
+# 解析异常: 0
+
+暗夜	an ye	135
+八卦锻带	ba gua duan dai	120
+八卦坠	ba gua zhui	117
+八九玄功	ba jiu xuan gong	82
+霸王枪法	ba wang qiang fa	52
+八凶法阵	ba xiong fa zhen	61
+本草经	ben cao jing	85
+碧霞流云履	bi xia liu yun lv	193
+蝉翼金丝甲	chan yi jin si jia	152
+蝉翼鱼佩带	chan yi yu pei dai	147
+春秋笔	chun qiu bi	176
+大力重击	da li zhong ji	17
+大鹏展翅	da peng zhan chi	73
+大日如来真经	da ri ru lai zhen jing	83
+打神鞭	da shen bian	163
+荡魔七星剑	dang mo qi xing jian	159
+道德经	dao de jing	81
+地滚撞击	di gun zhuang ji	14
+地裂火	di lie huo	40
+靛沧海	dian cang hai	6
+定点突击	ding dian tu ji	8
+遁影破	dun ying po	19
+夺命三斧	duo ming san fu	31
+恶龙之齿	e long zhi chi	136
+法术奥义	fa shu ao yi	48
+法术秘要忘情天书	fa shu mi yao wang qing tian shu	25
+翡翠耀冠	fei cui yao guan	208
+飞沙走石	fei sha zou shi	53
+飞石术	fei shi shu	5
+封魔乱棍	feng mo luan gun	67
+凤舞九天	feng wu jiu tian	77
+风月宝链	feng yue bao lian	127
+浮犀	fu xi	172
+罡盾击	gang dun ji	68
+钢甲	gang jia	102
+鬼谷符术	gui gu fu shu	63
+鬼魅斩	gui mei zhan	42
+鬼王蚀日	gui wang shi ri	183
+鬼牙攫魂	gui ya jue hun	129
+浩然正气诀	hao ran zheng qi jue	70
+黑魔冠	hei mo guan	121
+红莲	hong lian	138
+红缨枪	hong ying qiang	94
+护法灭魔	hu fa mie mo	170
+呼风唤雨	hu feng huan yu	37
+幻彩玉带	huan cai yu dai	157
+黄泉之息	huang quan zhi xi	54
+浑水腿法	hun shui tui fa	4
+浑天玄火盔	hun tian xuan huo kui	207
+混元一击	hun yuan yi ji	49
+混元一气甲	hun yuan yi qi jia	203
+火爆焱	huo bao yan	60
+火墙术	huo qiang shu	20
+火球术	huo qiu shu	7
+火云术	huo yun shu	30
+金蚕披风	jin can pi feng	124
+金珰紫焰冠	jin dang zi yan guan	198
+锦斓袈裟	jin lan jia sha	199
+金龙双剪	jin long shuang jian	166
+金缕羽衣	jin lv yu yi	126
+紧身衣	jin shen yi	92
+金丝鱼鳞甲	jin si yu lin jia	148
+金丝逐日履	jin si zhu ri lv	192
+九齿钉耙	jiu chi ding pa	184
+九宫坠	jiu gong zhui	103
+九环锡杖	jiu huan xi zhang	186
+九阴勾魂	jiu yin gou hun	164
+九幽阴魂	jiu you yin hun	50
+九州履	jiu zhou lv	90
+九转元功	jiu zhuan yuan gong	59
+拘魂诀	ju hun jue	29
+巨岩破	ju yan po	34
+开山斧	kai shan fu	112
+开天斧	kai tian fu	178
+骷髅吊坠	ku lou diao zhui	105
+雷光闪	lei guang shan	39
+雷神锤	lei shen chui	137
+雷霆万钧	lei ting wan jun	44
+冷月	leng yue	132
+离钩	li gou	189
+连理双树	lian li shuang shu	133
+鳞甲	lin jia	101
+六韬	liu tao	51
+柳叶刀	liu ye dao	97
+龙骨甲	long gu jia	151
+龙泉剑	long quan jian	114
+龙腾击	long teng ji	58
+鸾羽九凤冠	luan yu jiu feng guan	204
+轮回爪	lun hui zhao	76
+论语	lun yu	84
+落霞陨星坠	luo xia yun xing zhui	205
+名称	ming cheng	87
+明王火焰咒	ming wang huo yan zhou	75
+魔童大牙	mo tong da ya	104
+魔息术	mo xi shu	9
+魔音摄魂	mo yin she hun	15
+摸鱼拳法	mo yu quan fa	3
+牛皮靴	niu pi xue	89
+磐龙凤翔带	pan long feng xiang dai	202
+辟尘分光履	pi chen fen guang lv	194
+披风刀法	pi feng dao fa	10
+皮衣	pi yi	91
+平步青云	ping bu qing yun	99
+破浪诀	po lang jue	38
+破灭斩	po mie zhan	72
+七宝天衣	qi bao tian yi	118
+七彩玲珑	qi cai ling long	145
+气吞山河天女散花	qi tun shan he tian nv san hua	45
+七星逐月靴	qi xing zhu yue xue	143
+乾坤护心甲	qian kun hu xin jia	123
+乾坤天罡履	qian kun tian gang lv	142
+乾坤元气	qian kun yuan qi	57
+乾坤紫玉带	qian kun zi yu dai	146
+乾元鸣凤冕	qian yuan ming feng mian	196
+青锋剑	qing feng jian	108
+全部法术对比汇总表	quan bu fa shu dui bi hui zong biao	88
+入梦斩	ru meng zhan	32
+如意棍法	ru yi gun fa	78
+如意金箍棒	ru yi jin gu bang	171
+三尖两刃枪	san jian liang ren qiang	181
+三味真火	san wei zhen huo	62
+杀破狼	sha po lang	35
+蛇骨鞭	she gu bian	134
+射日弓	she ri gong	188
+神火扇	shen huo shan	110
+神农尺	shen nong chi	182
+神行靴	shen xing xue	98
+神谕披风	shen yu pi feng	122
+生死搏	sheng si bo	41
+圣王坠	sheng wang zhui	153
+十步一杀	shi bu yi sha	24
+狮吼魔功	shi hou mo gong	69
+兽鬼珐琅面	shou gui fa lang mian	200
+兽王披风	shou wang pi feng	125
+兽王腰带	shou wang yao dai	155
+双魂引	shuang hun yin	150
+霜陨	shuang yun	174
+双爪击	shuang zhua ji	16
+水晶夔帽	shui jing kui mao	158
+水晶帽	shui jing mao	106
+丝萝乔木	si luo qiao mu	162
+死亡斗篷	si wang dou peng	149
+松木锤	song mu chui	95
+碎寂	sui ji	191
+孙子兵法	sun zi bing fa	55
+锁子甲	suo zi jia	107
+踏山裂脚	ta shan lie jiao	56
+踏雪无痕镔铁锤	ta xue wu hen bin tie chui	115
+太玄神功	tai xuan shen gong	65
+太乙拂尘	tai yi fu chen	180
+太乙剑诀	tai yi jian jue	64
+醍醐	ti hu	185
+天狼爪	tian lang zhua	113
+天雷斩	tian lei zhan	22
+天龙破城	tian long po cheng	165
+天女散花	tian nv san hua	12
+天神佛珠	tian shen fo zhu	187
+铁骨扇	tie gu shan	96
+万里卷云	wan li juan yun	156
+五丁开山	wu ding kai shan	131
+悟法随想	wu fa sui xiang	1
+悟法心得	wu fa xin de	13
+五钩回马枪	wu gou hui ma qiang	33
+五雷轰顶	wu lei hong ding	21
+乌龙鞭	wu long bian	109
+五禽戏	wu qin xi	66
+五色飞石	wu se fei shi	100
+五行幻相	wu xing huan xiang	43
+降魔玉杵	xiang mo yu chu	169
+晓风残月	xiao feng can yue	167
+邪雷击	xie lei ji	23
+星瀚	xing han	179
+轩辕剑	xuan yuan jian	190
+玄元劫指	xuan yuan jie zhi	74
+血海飘	xue hai piao	36
+血之刺藤	xue zhi ci teng	160
+羊角盔	yang jiao kui	93
+曜月嵌星	yao yue qian xing	144
+业火三灾	ye huo san zai	173
+夜魔披风	ye mo pi feng	128
+夜魔弯刀	ye mo wan dao	130
+易筋经	yi jin jing	47
+易经	yi jing	71
+倚天	yi tian	141
+阴风扇	yin feng shan	111
+阴符经	yin fu jing	79
+阴阳二气诀	yin yang er qi jue	86
+幽魂术	you hun shu	18
+幽冥鬼爪	you ming gui zhua	139
+鱼肠	yu chang	140
+御风诀	yu feng jue	26
+郁金流苏簪	yu jin liu su zan	206
+元神禁锢	yuan shen jin gu	168
+斩妖泣血	zhan yao qi xue	161
+斩影抓	zhan ying zhua	46
+掌心雷	zhang xin lei	11
+朝夕	zhao xi	175
+震天诀	zhen tian jue	27
+镇妖诀	zhen yao jue	28
+珠翠玉环	zhu cui yu huan	119
+诛仙剑阵	zhu xian jian zhen	80
+追云逐电	zhui yun zhu dian	116
+紫电青霜	zi dian qing shuang	177
+紫金碧玺佩	zi jin bi xi pei	201
+紫金磐龙冠	zi jin pan long guan	154
+紫金磐龙甲	zi jin pan long jia	197
+紫霄云芒带	zi xiao yun mang dai	195
+纵身扫击	zong shen sao ji	2

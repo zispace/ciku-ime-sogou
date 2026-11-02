@@ -1,0 +1,236 @@
+# 词库名称: 幻灵游侠
+# 词库分类: 网游
+# 词库描述: 幻灵游侠词库
+# 词条样例: 水城客栈、幻变天狼、坠泪岗、明月桥、齿风犬
+# 解析词数: 229
+# 解析异常: 0
+
+阿达	a da	18
+阿斗	a dou	17
+阿泰	a tai	15
+傲日犬	ao ri quan	193
+白大嘴	bai da zui	83
+白毛象	bai mao xiang	117
+白毛象木	bai mao xiang mu	66
+白衣仙子	bai yi xian zi	225
+斑鸠小舍	ban jiu xiao she	50
+暴走地狱	bao zou di yu	23
+奔雷狒	ben lei fei	201
+碧水洞窟	bi shui dong ku	106
+冰封地狱	bing feng di yu	21
+冰清桥	bing qing qiao	64
+不归海岸	bu gui hai an	42
+草莽兔	cao mang tu	35
+草蟒兔	cao mang tu	138
+长眉	chang mei	216
+齿风犬	chi feng quan	215
+虫宝宝	chong bao bao	102
+虫贝贝	chong bei bei	99
+炊烟古	chui yan gu	77
+春水桥	chun shui qiao	89
+匆匆	cong cong	177
+大刀	da dao	186
+大嘴鳄	da zui e	194
+呆刺头	dai ci tou	207
+黛刀	dai dao	203
+蛋蛋鱼	dan dan yu	185
+地牢	di lao	125
+地狱	di yu	27
+吊烤地狱	diao kao di yu	11
+钉板地狱	ding ban di yu	26
+钉床地狱	ding chuang di yu	10
+东码头	dong ma tou	199
+东岳神猿	dong yue shen yuan	94
+东洲绿郊	dong zhou lv jiao	158
+嘟嘟鸟	du du niao	200
+独孤亭	du gu ting	54
+独木原	du mu yuan	91
+独行	du xing	182
+断壁	duan bi	202
+断魂涯	duan hun ya	189
+粉衣仙子	fen yi xian zi	226
+风舞	feng wu	20
+风翼龙	feng yi long	105
+伏地龙	fu di long	211
+斧青谷	fu qing gu	68
+拂叶鸠	fu ye jiu	53
+刚雷狒	gang lei fei	156
+工兵蚁	gong bing yi	51
+古城遗址	gu cheng yi zhi	127
+古铜洞窟	gu tong dong ku	119
+观日桥	guan ri qiao	181
+观日桥头	guan ri qiao tou	178
+海边地图	hai bian di tu	60
+寒井台	han jing tai	65
+黑蹄先生	hei ti xian sheng	88
+衡天台	heng tian tai	36
+红大嘴	hong da zui	85
+红刀	hong dao	78
+红粉象	hong fen xiang	198
+红锦宝	hong jin bao	107
+洪兴兔	hong xing tu	145
+吼雷狒	hou lei fei	159
+厚皮鳄	hou pi e	143
+华山顶	hua shan ding	164
+华山脚	hua shan jiao	175
+华山瀑布	hua shan pu bu	167
+华山停	hua shan ting	173
+华山腰道	hua shan yao dao	170
+幻变天狼	huan bian tian lang	227
+欢欢熊	huan huan xiong	7
+皇城地图	huang cheng di tu	87
+黄金龙	huang jin long	210
+黄龙使	huang long shi	163
+黄泥岗	huang ni gang	84
+黄铜洞窟	huang tong dong ku	101
+凰之谷	huang zhi gu	38
+回首亭	hui shou ting	49
+火凤凰	huo feng huang	136
+戛戛	jia jia	63
+剑池古	jian chi gu	214
+降尘台	jiang chen tai	34
+将军碑古	jiang jun bei gu	176
+绞肉地狱	jiao rou di yu	19
+截拳道	jie quan dao	132
+截拳道木	jie quan dao mu	171
+金轮谷	jin lun gu	152
+金毛狮王	jin mao shi wang	43
+金钟洞窟	jin zhong dong ku	114
+净沙原	jing sha yuan	144
+镜雪原	jing xue yuan	75
+酒鬼琢	jiu gui zuo	147
+巨菇洞	ju gu dong	130
+空灵园	kong ling yuan	28
+空水道	kong shui dao	151
+口袋鸭	kou dai ya	197
+酷毙象	ku bi xiang	157
+酷刺头	ku ci tou	218
+枯井原	ku jing yuan	184
+蓝暴龙	lan bao long	209
+蓝大嘴	lan da zui	81
+懒懒象	lan lan xiang	110
+兰萌萌	lan meng meng	139
+蓝蹄先生	lan ti xian sheng	90
+蓝牙	lan ya	45
+乐乐熊	le le xiong	5
+愣头青	leng tou qing	71
+楞头青	leng tou qing	121
+犁春原	li chun yuan	86
+猎人洞窟	lie ren dong ku	192
+琳琳	lin lin	188
+灵狐	ling hu	118
+灵翼龙	ling yi long	108
+流沙原	liu sha yuan	140
+聋耳地狱	long er di yu	25
+鲁鲁	lu lu	205
+露露鸟	lu lu niao	190
+炉烧地狱	lu shao di yu	16
+落雁古	luo yan gu	150
+绿锦宝	lv jin bao	115
+绿衣仙子	lv yi xian zi	165
+绿幽洞	lv you dong	131
+绿之青州	lv zhi qing zhou	133
+蒙蒙	meng meng	123
+迷惑	mi huo	22
+迷茫	mi mang	24
+蜜蜜熊	mi mi xiong	79
+迷你象	mi ni xiang	146
+觅雾鸠	mi wu jiu	172
+明月桥	ming yue qiao	221
+磨骨地狱	mo gu di yu	9
+暮归道	mu gui dao	46
+逆之往事	ni zhi wang shi	40
+逆之心情	ni zhi xin qing	41
+逆之虚幻	ni zhi xu huan	39
+碾肢地狱	nian zhi di yu	14
+鸟鸣谷	niao ming gu	82
+努努鸟	nu nu niao	191
+欧欧	ou ou	61
+徘徊林	pai huai lin	59
+盘龙洞窟	pan long dong ku	104
+炮烙地狱	pao luo di yu	13
+奇变天郎	qi bian tian lang	95
+奇变天浪	qi bian tian lang	228
+跷跷鼠	qiao qiao shu	174
+清风原	qing feng yuan	220
+青灵洞	qing ling dong	128
+情人谷	qing ren gu	142
+青铜洞窟	qing tong dong ku	109
+轻翼龙	qing yi long	103
+球球	qiu qiu	169
+容盘谷	rong pan gu	56
+沙城地图	sha cheng di tu	162
+沙盗洞口	sha dao dong kou	137
+沙盗洞窟	sha dao dong ku	120
+赏月古	shang yue gu	141
+石壁洞口	shi bi dong kou	187
+石笋洞窟	shi sun dong ku	98
+寿眉	shou mei	55
+守望林场	shou wang lin chang	48
+漱勒川地图	shu le chuan di tu	93
+数码暴龙	shu ma bao long	166
+衰呆象	shuai dai xiang	129
+双印谷	shuang yin gu	44
+水城郊外	shui cheng jiao wai	224
+水城客栈	shui cheng ke zhan	229
+四桥原	si qiao yuan	219
+送死的老虎	song si de lao hu	223
+松雪原	song xue yuan	73
+松竹林	song zhu lin	208
+踏雪原	ta xue yuan	70
+弹簧鼠	tan huang shu	74
+淘淘	tao tao	206
+天灯地狱	tian deng di yu	4
+天空之城	tian kong zhi cheng	37
+铁甲龟	tie jia gui	179
+铜人殿	tong ren dian	135
+土匪	tu fei	204
+晚枫林	wan feng lin	52
+旺旺	wang wang	183
+纹地龙	wen di long	212
+无敌蛋	wu di dan	160
+污秽地狱	wu hui di yu	6
+乌哩头	wu li tou	31
+乌喱头	wu li tou	148
+西码头	xi ma tou	195
+西皮	xi pi	180
+西雪岭	xi xue ling	67
+吓死人洞	xia si ren dong	213
+闲情原	xian qing yuan	217
+橡皮鼠	xiang pi shu	72
+翔云幻城	xiang yun huan cheng	32
+小虫	xiao chong	96
+小丁当	xiao ding dang	33
+小丁冬	xiao ding dong	30
+小叮咚	xiao ding dong	134
+小精卫	xiao jing wei	47
+小令当	xiao ling dang	124
+小妖	xiao yao	100
+旋割地狱	xuan ge di yu	12
+悬台	xuan tai	122
+宣武门	xuan wu men	29
+雪城地图	xue cheng di tu	76
+雪凤凰	xue feng huang	69
+雪融谷	xue rong gu	80
+焰浆地狱	yan jiang di yu	2
+鼹马谷	yan ma gu	149
+羊肠道	yang chang dao	92
+摇爷	yao ye	126
+银罐古	yin guan gu	155
+硬骨鳄	ying gu e	196
+盈盈	ying ying	154
+油锅地狱	you guo di yu	1
+玉洁桥	yu jie qiao	62
+御林兔	yu lin tu	57
+浴露鸠	yu lu jiu	168
+怨灵洞口	yuan ling dong kou	161
+月狐	yue hu	113
+云狐	yun hu	111
+铡头地狱	zha tou di yu	8
+智眉	zhi mei	58
+中刀	zhong dao	112
+拽刺头	zhuai ci tou	3
+坠泪岗	zhui lei gang	222
+追影犬	zhui ying quan	153
+紫苔洞窟	zi tai dong ku	116
+紫蹄先生	zi ti xian sheng	97

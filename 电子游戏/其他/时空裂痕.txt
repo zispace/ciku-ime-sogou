@@ -1,0 +1,21 @@
+# 词库名称: 时空裂痕
+# 词库分类: 其它
+# 词库描述: 盛大时空裂痕网游
+# 词条样例: 调和陨铁锭、圣堂城、神选者、结界石、高级研磨石、铁松峰
+# 解析词数: 14
+# 解析异常: 0
+
+赤金锭	chi jin ding	4
+高级研磨石	gao ji yan mo shi	3
+结界石	jie jie shi	6
+迈修人	mai xiu ren	5
+逆天者	ni tian zhe	8
+山艾木木料	shan ai mu mu liao	14
+闪光沙漠	shan guang sha mo	7
+神选者	shen xuan zhe	9
+圣堂城	sheng tang cheng	10
+调和陨铁锭	tiao he yun tie ding	12
+铁松峰	tie song feng	1
+余烬岛	yu jin dao	11
+陨铁锭	yun tie ding	13
+止水沼泽	zhi shui zhao ze	2

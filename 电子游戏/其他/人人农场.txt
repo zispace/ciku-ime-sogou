@@ -1,0 +1,156 @@
+# 词库名称: 人人农场
+# 词库分类: 其它
+# 词库描述: 收录人人农场的一些词条。方便游戏。
+# 词条样例: 草莓、辣椒种子、小麦种子、胡萝卜、大豆种子、番茄种子
+# 解析词数: 149
+# 解析异常: 0
+
+白蛋	bai dan	18
+白鸡	bai ji	101
+白色大理石喷泉	bai se da li shi pen quan	72
+白色玫瑰花墙	bai se mei gui hua qiang	78
+白色木栅栏	bai se mu zha lan	84
+白色欧式围栏	bai se ou shi wei lan	5
+白色碎花从	bai se sui hua cong	54
+白色铁栅栏	bai se tie zha lan	82
+白兔	bai tu	99
+白兔毛	bai tu mao	16
+彩色石子路	cai se shi zi lu	69
+财神爷	cai shen ye	62
+蚕丝	can si	14
+草莓	cao mei	131
+草莓种子	cao mei zhong zi	130
+橙色鲜花围栏	cheng se xian hua wei lan	75
+橙树	cheng shu	110
+橙子	cheng zi	111
+大豆	da dou	137
+大豆种子	da dou zhong zi	136
+淡蓝色木椅	dan lan se mu yi	44
+淡蓝色小木桌	dan lan se xiao mu zhuo	43
+稻草人	dao cao ren	4
+订单木牌	ding dan mu pai	46
+多层奶油蛋糕	duo ceng nai you dan gao	61
+多人任务	duo ren ren wu	148
+鹅卵石小路	e luan shi xiao lu	67
+番茄	fan qie	145
+番茄机	fan qie ji	92
+番茄种子	fan qie zhong zi	144
+方形装饰树	fang xing zhuang shi shu	27
+粉红色鲜花围栏	fen hong se xian hua wei lan	76
+粉色灌木丛	fen se guan mu cong	80
+粉色玫瑰花墙	fen se mei gui hua qiang	77
+粉色木栅栏	fen se mu zha lan	83
+粉色树团	fen se shu tuan	31
+蜂蜜	feng mi	10
+荷花池	he hua chi	74
+黑牛	hei niu	95
+黑兔	hei tu	97
+黑兔毛	hei tu mao	13
+红蛋	hong dan	17
+红鸡	hong ji	100
+红色小蘑菇	hong se xiao mo gu	30
+红色信箱	hong se xin xiang	41
+红条太阳椅	hong tiao tai yang yi	1
+红衣乐团小猫	hong yi yue tuan xiao mao	3
+胡萝卜	hu luo bo	143
+胡萝卜种子	hu luo bo zhong zi	142
+花田小径	hua tian xiao jing	68
+环保小能手	huan bao xiao neng shou	23
+黄金鸡	huang jin ji	93
+黄色大理石喷泉	huang se da li shi pen quan	71
+黄色花丛	huang se hua cong	53
+机器木牌	ji qi mu pai	47
+酒类酿造机	jiu lei niang zao ji	6
+卷心菜	juan xin cai	125
+卷心菜种子	juan xin cai zhong zi	124
+咖啡	ka fei	116
+咖啡机	ka fei ji	91
+咖啡树	ka fei shu	115
+辣椒	la jiao	135
+辣椒种子	la jiao zhong zi	134
+蓝莓	lan mei	127
+蓝莓种子	lan mei zhong zi	126
+浪漫情人心形树	lang man qing ren xin xing shu	55
+冷饮车	leng yin che	29
+梨树	li shu	117
+荔枝	li zhi	105
+荔枝树	li zhi shu	104
+绿色树团	lv se shu tuan	40
+绿叶花盆	lv ye hua pen	50
+芒果	mang guo	109
+芒果树	mang guo shu	108
+玫瑰花	mei gui hua	141
+玫瑰花束	mei gui hua shu	58
+玫瑰花种子	mei gui hua zhong zi	140
+蜜蜂	mi feng	11
+棉花	mian hua	133
+棉花种子	mian hua zhong zi	132
+绵羊	mian yang	96
+棉衣	mian yi	7
+棉衣纺织器	mian yi fang zhi qi	89
+蘑菇风车	mo gu feng che	28
+木栅栏	mu zha lan	85
+木桌小花盆	mu zhuo xiao hua pen	56
+奶酪	nai lao	8
+奶酪机	nai lao ji	90
+奶牛	nai niu	98
+奶牛木牌	nai niu mu pai	49
+南瓜	nan gua	123
+南瓜种子	nan gua zhong zi	122
+牛奶	niu nai	15
+农场布置	nong chang bu zhi	149
+农场消息	nong chang xiao xi	37
+苹果	ping guo	121
+苹果木牌	ping guo mu pai	48
+苹果树	ping guo shu	120
+葡萄	pu tao	20
+葡萄树	pu tao shu	19
+丘比特雕塑	qiu bi te diao su	25
+趣币	qu bi	38
+桑树	sang shu	112
+桑叶	sang ye	113
+山羊	shan yang	94
+双人秋千	shuang ren qiu qian	66
+水稻	shui dao	139
+水稻种子	shui dao zhong zi	138
+桃树	tao shu	114
+甜蜜巧克力树	tian mi qiao ke li shu	60
+兔毛衣纺织器	tu mao yi fang zhi qi	88
+兔型树雕	tu xing shu diao	26
+喂大豆	wei da dou	34
+喂机器	wei ji qi	33
+喂机械	wei ji xie	32
+喂奶牛	wei nai niu	35
+喂牛	wei niu	36
+五彩布老虎	wu cai bu lao hu	65
+西瓜	xi gua	22
+西瓜种子	xi gua zhong zi	21
+香蕉	xiang jiao	107
+香蕉树	xiang jiao shu	106
+小房子信箱	xiao fang zi xin xiang	42
+小麦	xiao mai	147
+小麦种子	xiao mai zhong zi	146
+小鸟水池	xiao niao shui chi	70
+小鸟窝	xiao niao wo	57
+小天使雕塑	xiao tian shi diao su	24
+新春大鼓	xin chun da gu	64
+新春灯笼	xin chun deng long	63
+心形棒棒糖	xin xing bang bang tang	59
+羊毛	yang mao	12
+羊毛衣纺织器	yang mao yi fang zhi qi	87
+羊绒衫纺织器	yang rong shan fang zhi qi	86
+羊驼	yang tuo	9
+野餐篮	ye can lan	2
+椰子	ye zi	103
+椰子树	ye zi shu	102
+樱桃	ying tao	119
+樱桃树	ying tao shu	118
+玉米	yu mi	129
+玉米木牌	yu mi mu pai	45
+玉米种子	yu mi zhong zi	128
+圆木篱笆	yuan mu li ba	81
+植树小推车	zhi shu xiao tui che	51
+植树最光荣	zhi shu zui guang rong	52
+竹筒小水池	zhu tong xiao shui chi	73
+装车	zhuang che	39
+紫色灌木丛	zi se guan mu cong	79

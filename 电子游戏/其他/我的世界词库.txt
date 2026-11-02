@@ -1,0 +1,12 @@
+# 词库名称: 我的世界词库
+# 词库分类: 其它
+# 词库描述: 我的世界游戏词库
+# 词条样例: 我的世界攻略、我的世界奇葩事、我的世界建筑技巧、我的世界服务器、我的世界MOD
+# 解析词数: 5
+# 解析异常: 0
+
+我的世界单人游戏	wo de shi jie dan ren you xi	4
+我的世界服务器	wo de shi jie fu wu qi	5
+我的世界攻略	wo de shi jie gong lue	3
+我的世界建筑技巧	wo de shi jie jian zhu ji qiao	2
+我的世界奇葩事	wo de shi jie qi pa shi	1

@@ -1,0 +1,133 @@
+# 词库名称: 英雄联盟通用词库 BY：葬爱
+# 词库分类: 其它
+# 词库描述: 英雄联盟通用词库 制作者：丿葬丶爱丨（比尔吉沃特）
+# 词条样例: 比尔吉沃特、皮尔特沃夫、雷瑟守备、无畏先锋、暗影岛、钢铁烈阳
+# 解析词数: 126
+# 解析异常: 0
+
+艾欧尼亚	ai ou ni ya	125
+暗夜猎手	an ye lie shou	79
+暗影岛	an ying dao	112
+暗影之拳	an ying zhi quan	58
+傲之追猎者	ao zhi zhui lie zhe	106
+班德尔城	ban de er cheng	122
+爆破鬼才	bao po gui cai	95
+宝石骑士	bao shi qi shi	15
+比尔吉沃特	bi er ji wo te	126
+冰晶凤凰	bing jing feng huang	6
+不祥之刃	bu xiang zhi ren	63
+裁决之地	cai jue zhi di	114
+策士统领	ce shi tong ling	4
+插眼	cha yan	108
+潮汐海灵	chao xi hai ling	90
+惩戒之箭	cheng jie zhi jian	100
+大发明家	da fa ming jia	44
+刀锋意志	dao feng yi zhi	66
+刀锋之影	dao feng zhi ying	85
+德邦总管	de bang zong guan	17
+德玛西亚	de ma xi ya	119
+德玛西亚皇子	de ma xi ya huang zi	74
+德玛西亚之力	de ma xi ya zhi li	59
+堕落天使	duo luo tian shi	36
+恶魔小丑	e mo xiao chou	7
+发条魔灵	fa tiao mo ling	80
+法外狂徒	fa wai kuang tu	87
+放逐之刃	fang zhu zhi ren	86
+风暴之怒	feng bao zhi nu	22
+复仇焰魂	fu chou yan hun	77
+弗雷尔卓德	fu lei er zhuo de	118
+钢铁大使	gang tie da shi	48
+钢铁烈阳	gang tie lie yang	111
+寡妇制造者	gua fu zhi zao zhe	23
+光辉女郎	guang hui nv lang	55
+归术妖姬	gui shu yao ji	67
+海洋之灾	hai yang zhi zai	19
+寒冰射手	han bing she shou	39
+黑暗元首	hei an yuan shou	107
+黑暗之女	hei an zhi nv	14
+黑色玫瑰	hei se mei gui	113
+荒漠屠夫	huang mo tu fu	73
+机械公敌	ji xie gong di	78
+机械先驱	ji xie xian qu	93
+皎月女神	jiao yue nv shen	105
+金属大师	jin shu da shi	53
+荆棘之兴	jing ji zhi xing	104
+酒桶	jiu tong	47
+九尾妖狐	jiu wei yao hu	92
+巨龙	ju long	1
+巨神峰	ju shen feng	117
+掘墓者	jue mu zhe	81
+均衡教派	jun heng jiao pai	109
+卡牌大师	ka pai da shi	21
+狂暴之心	kuang bao zhi xin	61
+狂野女猎手	kuang ye nv lie shou	50
+狂战士	kuang zhan shi	40
+雷瑟守备	lei se shou bei	116
+雷霆咆哮	lei ting pao xiao	91
+炼金术士	lian jin shu shi	24
+凛冬之怒	lin dong zhi nu	94
+流浪法师	liu lang fa shi	29
+龙血武姬	long xue wu ji	89
+麦林炮手	mai lin pao shou	33
+蛮族之王	man zu zhi wang	38
+盲僧	mang seng	76
+末日使者	mo ri shi zhe	60
+魔蛇之拥	mo she zhi yong	69
+暮光之眼	mu guang zhi yan	54
+纳什男爵	na shi nan jue	3
+扭曲树精	niu qu shu jing	70
+牛头酋长	niu tou qiu zhang	32
+诺克萨斯	nuo ke sa si	123
+诺克萨斯之手	nuo ke sa si zhi shou	101
+皮城女警	pi cheng nv jing	71
+皮尔特沃夫	pi er te wo fu	121
+皮甲龙龟	pi jia long gui	5
+齐天大圣	qi tian da sheng	82
+琴瑟仙女	qin se xian nv	43
+熔岩巨兽	rong yan ju shou	62
+荣耀行刑官	rong yao xing xing guan	102
+沙漠死神	sha mo si shen	49
+赏金猎人	shang jin lie ren	42
+殇之木乃伊	shang zhi mu nai yi	8
+哨兵之殇	shao bing zhi shang	11
+深海泰坦	shen hai tai tan	96
+审判天使	shen pan tian shi	30
+深渊巨口	shen yuan ju kou	56
+时光守护者	shi guang shou hu zhe	37
+嗜血猎手	shi xue lie shou	34
+首领之傲	shou ling zhi ao	65
+曙光女神	shu guang nv shen	83
+恕瑞玛	shu rui ma	110
+水晶先锋	shui jing xian feng	84
+死亡颂唱者	si wang song chang zhe	12
+探险家	tan xian jia	52
+天启者	tian qi zhe	72
+亡灵勇士	wang ling yong shi	28
+未来守护者	wei lai shou hu zhe	103
+瘟疫之源	wen yi zhi yuan	10
+无极剑圣	wu ji jian sheng	31
+武器大师	wu qi da shi	35
+无双剑姬	wu shuang jian ji	97
+无畏先锋	wu wei xian feng	115
+仙灵女巫	xian ling nv wu	98
+小龙	xiao long	2
+邪恶小法师	xie e xiao fa shi	16
+猩红收割者	xing hong shou ge zhe	45
+虚空恐惧	xu kong kong ju	9
+虚空先知	xu kong xian zhi	57
+虚空行者	xu kong xing zhe	20
+雪人骑士	xue ren qi shi	41
+迅捷斥候	xun jie chi hou	27
+野兽之灵	ye shou zhi ling	51
+英勇投弹手	ying yong tou dan shou	18
+永恒梦魇	yong heng meng yan	75
+远古巫灵	yuan gu wu ling	88
+战争女神	zhan zheng nv shen	25
+战争学院	zhan zheng xue yuan	120
+战争之王	zhan zheng zhi wang	46
+战争之影	zhan zheng zhi ying	99
+蒸汽机器人	zheng qi ji qi ren	64
+众星之子	zhong xing zhi zi	26
+祖安	zu an	124
+祖安狂人	zu an kuang ren	13
+诅咒巨魔	zu zhou ju mo	68

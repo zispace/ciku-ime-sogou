@@ -1,0 +1,18 @@
+# 词库名称: 战争前线（PVE）
+# 词库分类: 其它
+# 词库描述: WF
+# 词条样例: 地雷埋好、步枪手、掩护、步枪不给力啊、狙击打火箭
+# 解析词数: 11
+# 解析异常: 0
+
+步枪不给力啊	bu qiang bu gei li a	3
+步枪手	bu qiang shou	11
+地雷埋好	di lei mai hao	1
+跟我走	gen wo zou	5
+工程兵	gong cheng bing	10
+救命	jiu ming	2
+狙击打火箭	ju ji da huo jian	4
+狙击手	ju ji shou	9
+奶爸	nai ba	7
+掩护	yan hu	6
+医疗兵	yi liao bing	8

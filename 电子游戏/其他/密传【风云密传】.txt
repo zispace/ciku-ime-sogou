@@ -1,0 +1,112 @@
+# 词库名称: 密传【风云密传】
+# 词库分类: 其它
+# 词库描述: 我玩密传，需要自己的词库！
+# 词条样例: 曼陀罗、瓦南达、护法、金刚、夜叉族、拳手
+# 解析词数: 105
+# 解析异常: 0
+
+阿努巴瓦神符	a nu ba wa shen fu	5
+冰风暴	bing feng bao	86
+超大型魔法药剂	chao da xing mo fa yao ji	11
+超大型治疗药水	chao da xing zhi liao yao shui	16
+嘲弄	chao nong	36
+嘲弄法阵	chao nong fa zhen	35
+炽焰法球	chi yan fa qiu	90
+冲击波	chong ji bo	57
+充能弹	chong neng dan	98
+穿刺神射	chuan ci shen she	25
+刺入	ci ru	24
+催眠术	cui mian shu	100
+催眠阵法	cui mian zhen fa	99
+大型魔法药剂	da xing mo fa yao ji	12
+大型治疗药水	da xing zhi liao yao shui	17
+导引箭	dao yin jian	54
+地狱之触	di yu zhi chu	74
+定身术	ding shen shu	48
+定神术	ding shen shu	101
+冻寒之触	dong han zhi chu	87
+毒箭术	du jian shu	55
+短剑精通	duan jian jing tong	46
+钝器精通	dun qi jing tong	61
+反向伤害	fan xiang shang hai	105
+斧类精通	fu lei jing tong	30
+复生之术	fu sheng zhi shu	78
+弓箭	gong jian	2
+弓系精通	gong xi jing tong	59
+寒冰盔甲	han bing kui jia	88
+寒冰矛	han bing mao	89
+幻影之身	huan ying zhi shen	49
+幻影之眼	huan ying zhi yan	104
+毁灭阵法	hui mie zhen fa	96
+火箭术	huo jian shu	56
+火焰风暴	huo yan feng bao	91
+火焰护盾	huo yan hu dun	93
+火焰箭	huo yan jian	92
+击退	ji tui	26
+极限移动	ji xian yi dong	77
+击晕	ji yun	63
+加力	jia li	27
+加速药剂	jia su yao ji	6
+剑气诀	jian qi jue	44
+剑系精通	jian xi jing tong	47
+金刚拳	jin gang quan	67
+紧箍咒	jin gu zhou	41
+精确打击	jing que da ji	28
+精通打击	jing tong da ji	65
+抗火药剂	kang huo yao ji	9
+空间的咒语	kong jian de zhou yu	4
+恐惧术	kong ju shu	34
+快速愈合	kuai su yu he	81
+连环攻击	lian huan gong ji	66
+连环闪电	lian huan shan dian	83
+灵气护身	ling qi hu shen	45
+流星的药剂	liu xing de yao ji	10
+密咒之盾	mi zhou zhi dun	75
+迷踪步法	mi zong bu fa	71
+魔法护盾	mo fa hu dun	51
+魔法燃烧	mo fa ran shao	60
+魔法阵	mo fa zhen	103
+能量护盾	neng liang hu dun	52
+凝神归元	ning shen gui yuan	37
+凝神诀	ning shen jue	38
+暖流	nuan liu	102
+强身术	qiang shen shu	53
+枪系精通	qiang xi jing tong	29
+群攻术	qun gong shu	21
+燃烧之术	ran shao zhi shu	94
+热血	re xue	39
+弱化阵法	ruo hua zhen fa	62
+闪电风暴	shan dian feng bao	82
+闪电攻击	shan dian gong ji	76
+珊瑚仙露	shan hu xian lu	7
+闪影术	shan ying shu	50
+圣光之助	sheng guang zhi zhu	33
+圣洁灵光	sheng jie ling guang	84
+圣灵的保护	sheng ling de bao hu	69
+生命之光	sheng ming zhi guang	80
+生命之石	sheng ming zhi shi	1
+圣印保护	sheng yin bao hu	31
+圣域之光	sheng yu zhi guang	40
+施毒术	shi du shu	43
+时空的密咒	shi kong de mi zhou	3
+撕裂	si lie	42
+死亡阵法	si wang zhen fa	97
+死云术	si yun shu	95
+天山冰露	tian shan bing lu	8
+天堂雷击	tian tang lei ji	85
+铜墙铁壁	tong qiang tie bi	70
+小型魔法药剂	xiao xing mo fa yao ji	15
+小型治疗药水	xiao xing zhi liao yao shui	20
+削弱	xue ruo	73
+削弱术	xue ruo shu	72
+一般型魔法药剂	yi ban xing mo fa yao ji	14
+一般型治疗药水	yi ban xing zhi liao yao shui	19
+战嚎	zhan hao	22
+爪类精通	zhao lei jing tong	68
+真元护体	zhen yuan hu ti	32
+致命攻击	zhi ming gong ji	64
+致命之箭	zhi ming zhi jian	58
+重击	zhong ji	23
+中型魔法药剂	zhong xing mo fa yao ji	13
+中型治疗药水	zhong xing zhi liao yao shui	18
+祝福之术	zhu fu zhi shu	79

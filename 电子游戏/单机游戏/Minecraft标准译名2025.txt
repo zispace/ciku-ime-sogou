@@ -1,0 +1,56 @@
+# 词库名称: Minecraft标准译名2025
+# 词库分类: 其他
+# 词库描述: Minecraft标准译名
+# 词条样例: 金合欢木按钮、金合欢木门、金合欢木栅栏门、金合欢原木、金合欢木压力板、金合欢木活板门
+# 解析词数: 49
+# 解析异常: 0
+
+安山岩	an shan yan	26
+安山岩楼梯	an shan yan lou ti	24
+安山岩墙	an shan yan qiang	23
+安山岩台阶	an shan yan tai jie	25
+杜鹃花丛	du juan hua cong	19
+杜鹃树叶	du juan shu ye	18
+激活铁轨	ji huo tie gui	32
+结果的南瓜茎	jie guo de nan gua jing	20
+结果的西瓜茎	jie guo de xi gua jing	21
+金合欢木	jin he huan mu	33
+金合欢木按钮	jin he huan mu an niu	49
+金合欢木板	jin he huan mu ban	42
+金合欢木告示牌	jin he huan mu gao shi pai	38
+金合欢木活板门	jin he huan mu huo ban men	35
+金合欢木楼梯	jin he huan mu lou ti	36
+金合欢木门	jin he huan mu men	48
+金合欢木台阶	jin he huan mu tai jie	37
+金合欢木压力板	jin he huan mu ya li ban	41
+金合欢木栅栏	jin he huan mu zha lan	47
+金合欢木栅栏门	jin he huan mu zha lan men	46
+金合欢木展示架	jin he huan mu zhan shi jia	39
+金合欢树苗	jin he huan shu miao	40
+金合欢树叶	jin he huan shu ye	44
+金合欢原木	jin he huan yuan mu	43
+空气	kong qi	31
+蓝花美耳草	lan hua mei er cao	17
+墙上的金合欢木告示牌	qiang shang de jin he huan mu gao shi pai	34
+绒球葱	rong qiu cong	30
+铁砧	tie zhen	22
+悬挂式金合欢木告示牌	xuan gua shi jin he huan mu gao shi pai	45
+悬挂式竹告示牌	xuan gua shi zhu gao shi pai	11
+远古残骸	yuan gu can hai	27
+竹按钮	zhu an niu	15
+竹板	zhu ban	7
+竹告示牌	zhu gao shi pai	3
+竹楼梯	zhu lou ti	1
+竹马赛克	zhu ma sai ke	10
+竹马赛克楼梯	zhu ma sai ke lou ti	8
+竹马赛克台阶	zhu ma sai ke tai jie	9
+竹门	zhu men	14
+竹笋	zhu sun	4
+竹台阶	zhu tai jie	2
+竹压力板	zhu ya li ban	6
+竹栅栏	zhu zha lan	13
+竹栅栏门	zhu zha lan men	12
+竹展示架	zhu zhan shi jia	5
+竹子	zhu zi	16
+紫晶芽	zi jing ya	29
+紫水晶簇	zi shui jing cu	28

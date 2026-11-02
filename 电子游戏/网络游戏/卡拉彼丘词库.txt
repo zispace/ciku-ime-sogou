@@ -1,0 +1,100 @@
+# 词库名称: 卡拉彼丘词库
+# 词库分类: 射击游戏
+# 词库描述: 该词库词条正在征集中，点击【编辑词条】添加或修改词条
+# 词条样例: 拉薇、加拉蒂亚、梅瑞狄斯、心夏、芙拉薇娅、白墨
+# 解析词数: 93
+# 解析异常: 0
+
+艾卡	ai ka	76
+奥黛丽	ao dai li	80
+巴布洛晶核	ba bu luo jing he	75
+白墨	bai mo	77
+北极星	bei ji xing	62
+彩绘	cai hui	64
+齿锋	chi feng	56
+大画家	da hua jia	2
+独舞	du wu	55
+盾构	dun gou	8
+法格兰丝	fa ge lan si	88
+绯鲨	fei sha	91
+焚焰者	fen yan zhe	48
+风场雷	feng chang lei	40
+封装	feng zhuang	38
+芙拉薇娅	fu la wei ya	79
+红皮	hong pi	15
+蝴蝶	hu die	16
+幻霜	huan shuang	63
+基板	ji ban	39
+奇点	ji dian	24
+基弦	ji xian	73
+极限推进	ji xian tui jin	34
+记忆序列	ji yi xu lie	23
+加拉蒂亚	jia la di ya	87
+剪刀手	jian dao shou	72
+减速雷	jian su lei	43
+禁闭夸克	jin bi kua ke	26
+金皮	jin pi	14
+警报器	jing bao qi	41
+警探	jing tan	66
+聚变质子	ju bian zhi zi	29
+决对执行	jue dui zhi xing	69
+卡拉彼丘	ka la bi qiu	93
+卡牌	ka pai	1
+卡丘世界	ka qiu shi jie	92
+空境	kong jing	61
+拉薇	la wei	90
+拦截器	lan jie qi	45
+拦截者	lan jie zhe	46
+牢明	lao ming	7
+蕾欧娜	lei ou na	11
+理想币	li xiang bi	74
+玛德雷娜	ma de lei na	85
+麻麻	ma ma	5
+猫猫	mao mao	19
+梅瑞狄斯	mei rui di si	83
+米雪儿	mi xue er	86
+鸣火	ming huo	52
+逆焰	ni yan	65
+欧泊	ou bo	71
+排位	pai wei	22
+喷火器	pen huo qi	47
+破晓	po xiao	57
+欺诈师	qi zha shi	67
+忍锋	ren feng	50
+沙猫	sha mao	6
+鲨鱼	sha yu	4
+闪光弹	shan guang dan	49
+审判官	shen pan guan	58
+升格分子	sheng ge fen zi	31
+束缚电子	shu fu dian zi	27
+私服	si fu	12
+调香师	tiao xiang shi	20
+土木姐	tu mu jie	9
+团队乱斗	tuan dui luan dou	33
+卫冕	wei mian	59
+蜗蜗	wo wo	18
+乌尔比诺	wu er bi nuo	70
+乌龟	wu gui	10
+无限超弦	wu xian chao xian	25
+无限团竞	wu xian tuan jing	36
+香奈美	xiang nai mei	78
+小画家	xiao hua jia	3
+小熊	xiao xiong	17
+谢幕曲	xie mu qu	54
+心夏	xin xia	81
+星绘	xing hui	82
+虚空原子	xu kong yuan zi	30
+雪鸮	xue xiao	44
+勋章	xun zhang	37
+烟雾弹	yan wu dan	51
+一般爆破	yi ban bao po	35
+意识重构	yi shi chong gou	21
+伊薇特	yi wei te	84
+影袭	ying xi	60
+忧雾	you wu	89
+绽放	zhan fang	68
+至纯物质	zhi chun wu zhi	32
+重焰	zhong yan	42
+紫皮	zi pi	13
+自由意志	zi you yi zhi	53
+自由中子	zi you zhong zi	28

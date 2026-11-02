@@ -1,0 +1,20 @@
+# 词库名称: 金石易服公司
+# 词库分类: 个人专用
+# 词库描述: 金石易服（北京）科技有限公司企业内部词库
+# 词条样例: 微度、金石、数据中心机房、研究院、易服
+# 解析词数: 13
+# 解析异常: 0
+
+集成	ji cheng	4
+金石	jin shi	12
+金石集团	jin shi ji tuan	13
+金石嘉诺	jin shi jia nuo	10
+金石利新国际公司	jin shi li xin guo ji gong si	6
+金石学院	jin shi xue yuan	7
+金石易服	jin shi yi fu	8
+数据中心机房	shu ju zhong xin ji fang	1
+微度	wei du	9
+研究院	yan jiu yuan	5
+易服	yi fu	11
+运维	yun wei	3
+值守	zhi shou	2

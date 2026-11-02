@@ -1,0 +1,14 @@
+# 词库名称: 掉渣天字符画
+# 词库分类: 角色扮演
+# 词库描述: 掉渣天字符画
+# 词条样例: 掉渣天字符画、加血、拍桌狂笑、一机枪、灭狗光波、呵呵
+# 解析词数: 7
+# 解析异常: 0
+
+掉渣天字符画	diao zha tian zi fu hua	7
+呵呵	he he	1
+加血	jia xue	6
+灭狗光波	mie gou guang bo	2
+拍桌狂笑	pai zhuo kuang xiao	5
+一机枪	yi ji qiang	4
+一狙击枪	yi ju ji qiang	3

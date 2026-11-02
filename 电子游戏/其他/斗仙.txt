@@ -1,0 +1,21 @@
+# 词库名称: 斗仙
+# 词库分类: 其它
+# 词库描述: 斗仙
+# 词条样例: 秘银矿、葬龙遗谷、神游九霄、九霄乱入、十绝阵、风云谷
+# 解析词数: 14
+# 解析异常: 0
+
+斑铜矿	ban tong kuang	12
+斗仙	dou xian	14
+风云谷	feng yun gu	3
+九霄乱入	jiu xiao luan ru	6
+落霞古脉	luo xia gu mai	10
+秘银矿	mi yin kuang	11
+神将	shen jiang	2
+神游九霄	shen you jiu xiao	7
+十绝阵	shi jue zhen	4
+天降异宝	tian jiang yi bao	1
+云轩城	yun xuan cheng	13
+葬龙遗谷	zang long yi gu	9
+中皇雪域	zhong huang xue yu	8
+紫云仙境	zi yun xian jing	5

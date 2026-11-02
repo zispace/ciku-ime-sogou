@@ -1,0 +1,53 @@
+# 词库名称: 头文字D
+# 词库分类: 其它
+# 词库描述: 头文字D爱好者，内含街机术语，动漫词汇。
+# 词条样例: 擦上擦、赤上、秋上、秋下、八复、土复
+# 解析词数: 46
+# 解析异常: 0
+
+八方	ba fang	34
+八复	ba fu	32
+八往	ba wang	33
+半刹	ban sha	9
+半油	ban you	8
+补油	bu you	7
+擦上擦	ca shang ca	45
+草缝	cao feng	16
+长尾	chang wei	21
+长下	chang xia	19
+车身动态	che shen dong tai	1
+赤城	chi cheng	40
+赤上	chi shang	39
+赤下	chi xia	38
+碓冰	dui bing	41
+给油点	gei you dian	11
+湖右	hu you	26
+湖左	hu zuo	27
+节奏	jie zou	3
+流畅度	liu chang du	2
+路基	lu ji	15
+路肩	lu jian	14
+妙上	miao shang	43
+妙下	miao xia	42
+妙义	miao yi	44
+漂移	piao yi	46
+秋名	qiu ming	37
+秋明湖	qiu ming hu	28
+秋上	qiu shang	36
+秋下	qiu xia	35
+入沟	ru gou	13
+刹车点	sha che dian	10
+石阶	shi jie	17
+贴线	tie xian	6
+土坂	tu ban	31
+土复	tu fu	29
+土往	tu wang	30
+弯速	wan su	4
+弯心	wan xin	12
+下沟	xia gou	18
+线位	xian wei	5
+伊吕波	yi lv bo	25
+长上	zhang shang	20
+筑波	zhu bo	24
+筑复	zhu fu	22
+筑往	zhu wang	23

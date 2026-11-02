@@ -1,0 +1,17 @@
+# 词库名称: 炫斗之王
+# 词库分类: 其它
+# 词库描述: 炫斗之王
+# 词条样例: 安德烈、炫斗、雪儿、格斗、商之溟
+# 解析词数: 10
+# 解析异常: 0
+
+安德烈	an de lie	6
+二红丸	er hong wan	1
+格斗	ge dou	9
+公子烈	gong zi lie	4
+九夜	jiu ye	7
+角色	jue se	8
+商之溟	shang zhi ming	5
+希诺	xi nuo	3
+炫斗	xuan dou	10
+雪儿	xue er	2

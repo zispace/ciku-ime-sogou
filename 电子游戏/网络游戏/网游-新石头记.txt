@@ -1,0 +1,21 @@
+# 词库名称: 网游-新石头记
+# 词库分类: 其它
+# 词库描述: 《新石头记OL》是一款仙侠类的回合制网游作品
+# 词条样例: 新红楼、红楼、青埂峰、补天顽石、俗缘、空空道人
+# 解析词数: 14
+# 解析异常: 0
+
+补天顽石	bu tian wan shi	5
+大荒山	da huang shan	9
+红尘投胎	hong chen tou tai	10
+红楼	hong lou	11
+空空道人	kong kong dao ren	3
+茫茫大士	mang mang da shi	1
+渺渺真人	miao miao zhen ren	2
+女娲	nv wa	6
+青埂峰	qing geng feng	7
+俗缘	su yuan	4
+无稽崖	wu ji ya	8
+仙侠文化	xian xia wen hua	13
+新红楼	xin hong lou	12
+逸海情天	yi hai qing tian	14

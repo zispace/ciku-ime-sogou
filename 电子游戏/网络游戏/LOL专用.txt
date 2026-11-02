@@ -1,0 +1,25 @@
+# 词库名称: LOL专用
+# 词库分类: 其它
+# 词库描述: 英雄联盟的专用词库
+# 词条样例: 狮子、盲僧、大头、中亚、大天使、飞机
+# 解析词数: 18
+# 解析异常: 0
+
+冰锤	bing chui	5
+布甲	bu jia	2
+大天使	da tian shi	4
+大头	da tou	10
+鳄鱼	e yu	7
+飞机	fei ji	1
+猴子	hou zi	11
+卡牌	ka pai	15
+龙龟	long gui	14
+盲僧	mang seng	12
+男枪	nan qiang	17
+女神之泪	nv shen zhi lei	3
+瑞雯	rui wen	8
+狮子	shi zi	16
+死歌	si ge	18
+无尽	wu jin	6
+瞎子	xia zi	13
+中亚	zhong ya	9

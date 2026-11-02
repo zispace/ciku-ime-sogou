@@ -1,0 +1,294 @@
+# 词库名称: 古剑奇谭2·永夜初晗凝碧天
+# 词库分类: 其它
+# 词库描述: 古剑奇谭2·永夜初晗凝碧天
+# 词条样例: 乐无异、闻人羽、阿阮、巫山神女、华月、紫微祭司
+# 解析词数: 287
+# 解析异常: 0
+
+阿彼鲁雅	a bi lu ya	64
+阿萌	a meng	129
+阿阮	a ruan	283
+安尼瓦尔	an ni wa er	100
+百草谷	bai cao gu	259
+白额虎	bai e hu	144
+白骨精	bai gu jing	134
+百炼	bai lian	53
+白露	bai lu	192
+豹灵	bao ling	158
+背水	bei shui	37
+必方	bi fang	160
+兵诈	bing zha	45
+博卖行	bo mai xing	236
+波奇	bo qi	152
+拨云见日	bo yun jian ri	55
+不倒翁	bu dao weng	173
+不屈	bu qu	35
+步云流风	bu yun liu feng	2
+参仙	can xian	92
+沧洱洞天	cang er dong tian	205
+苍狐	cang hu	111
+沧溟	cang ming	242
+沧溟城主	cang ming cheng zhu	241
+茶小乖	cha xiao guai	72
+蟾蜍百夫长	chan chu bai fu zhang	125
+蟾蜍刀兵	chan chu dao bing	126
+蟾蜍弩兵	chan chu nu bing	128
+蟾蜍枪兵	chan chu qiang bing	127
+馋鸡	chan ji	188
+乘黄	cheng huang	187
+程廷钧	cheng ting jun	251
+赤脚大仙	chi jiao da xian	89
+赤霞真人	chi xia zhen ren	210
+初七	chu qi	279
+穿云	chuan yun	42
+春风化雨	chun feng hua yu	9
+刺蜂	ci feng	114
+从极之渊	cong ji zhi yuan	228
+当康	dang kang	155
+登云逐月式	deng yun zhu yue shi	63
+定国公	ding guo gong	68
+嘟嘟	du du	67
+恶棍	e gun	99
+翻天印	fan tian yin	261
+飞蛇	fei she	147
+飞天	fei tian	90
+飞贼	fei zei	98
+分险	fen xian	39
+风虎云龙	feng hu yun long	56
+风生兽	feng sheng shou	115
+风琊	feng ya	268
+傅清姣	fu qing jiao	270
+伏羲结界	fu xi jie jie	240
+甘露珰	gan lu dang	190
+高阶魔化祭司	gao jie mo hua ji si	102
+冠月	guan yue	208
+广成派	guang cheng pai	195
+广成子	guang cheng zi	194
+鬼轿	gui jiao	124
+海市	hai shi	237
+晗光	han guang	214
+寒梅	han mei	85
+寒霜落	han shuang luo	19
+横公鱼	heng gong yu	191
+横扫千军	heng sao qian jun	40
+红粉飞贼	hong fen fei zei	97
+鸿瑞浴室	hong rui yu shi	70
+红珊	hong shan	73
+画魅	hua mei	137
+华月	hua yue	277
+幻法还神	huan fa hai shen	1
+幻蛊	huan gu	257
+还魂引	huan hun yin	22
+幻兽之契	huan shou zhi qi	14
+黄桷树	huang jue shu	209
+煌羽	huang yu	212
+挥金如雨	hui jin ru yu	51
+彗明	hui ming	101
+灰鼠	hui shu	148
+浑邪	hun xie	217
+浑邪王	hun xie wang	218
+浑邪之灵	hun xie zhi ling	120
+火光兽	huo guang shou	156
+活傀儡	huo kui lei	254
+火龙付英	huo long fu ying	230
+火鸦	huo ya	143
+寄居蟹	ji ju xie	110
+纪山	ji shan	235
+疾影剑光	ji ying jian guang	5
+疾战	ji zhan	41
+剑舞	jian wu	162
+江陵	jiang ling	204
+江陵古道	jiang ling gu dao	176
+僵尸美人	jiang shi mei ren	119
+鲛人	jiao ren	193
+劫波渡尽	jie bo du jin	10
+捷战	jie zhan	49
+金蝉脱壳	jin chan tuo qiao	60
+金刚力士出击	jin gang li shi chu ji	59
+金刚力士合体	jin gang li shi he ti	78
+金钱鼠	jin qian shu	113
+金童	jin tong	94
+金砖	jin zhuan	139
+静水湖	jing shui hu	234
+九尾狐	jiu wei hu	132
+九霄雷霆	jiu xiao lei ting	52
+巨门祭司	ju men ji si	219
+矩木	ju mu	226
+矩木枝	ju mu zhi	225
+巨胜奴	ju sheng nu	66
+距黍弩	ju shu nu	169
+捐毒	juan du	248
+捐毒地宫	juan du di gong	247
+捐毒国	juan du guo	233
+捐毒遗迹	juan du yi ji	246
+决微长老	jue wei zhang lao	222
+枯木逢春	ku mu feng chun	8
+鲲鹏	kun peng	189
+来而无往	lai er wu wang	61
+乐绍成	le shao cheng	271
+乐无异	le wu yi	287
+乐仙	le xian	91
+李焱	li yan	284
+砺婴	li ying	255
+离朱	li zhu	153
+两仪清心阵	liang yi qing xin zhen	29
+烈山部	lie shan bu	252
+灵虚真人	ling xu zhen ren	196
+流光斩	liu guang zhan	24
+流星	liu xing	43
+流焰飞火	liu yan fei huo	7
+流影剑	liu ying jian	54
+流月城	liu yue cheng	280
+流月城守卫首领	liu yue cheng shou wei shou ling	76
+龙兵屿	long bing yu	243
+鹿蜀	lu shu	95
+陆行龟	lu xing gui	117
+戮战	lu zhan	50
+落宝金钱	luo bao jin qian	174
+落石飞岩	luo shi fei yan	4
+马贼	ma zei	107
+曼陀罗	man tuo luo	171
+猫草	mao cao	167
+美女蛇	mei nv she	133
+魅影	mei ying	159
+莔莔	meng meng	140
+孟章天舞	meng zhang tian wu	25
+喵了个咪	miao le ge mi	249
+明川	ming chuan	221
+魔化祭司	mo hua ji si	105
+魔偶	mo ou	75
+墨者	mo zhe	207
+墨竹	mo zhu	88
+宁神静意	ning shen jing yi	11
+培达雅	pei da ya	65
+辟尘	pi chen	131
+屏翳	ping yi	213
+棋痴	qi chi	175
+七杀祭司	qi sha ji si	276
+气吞万里如虎	qi tun wan li ru hu	47
+千刃兽	qian ren shou	83
+牵线蛊	qian xian gu	245
+琴娘	qin niang	135
+秦炀	qin yang	224
+清和真人	qing he zhen ren	223
+青莲花精	qing lian hua jing	170
+青龙血	qing long xue	17
+清心净土	qing xin jing tu	12
+青啄丹羽	qing zhuo dan yu	151
+瞿如	qu ru	146
+如璎	ru ying	84
+尚付	shang fu	149
+蜃精	shen jing	185
+神女墓	shen nv mu	227
+神通鬼灵	shen tong gui ling	122
+沈曦	shen xi	274
+沈湘君	shen xiang jun	211
+沈夜	shen ye	281
+生灭厅	sheng mie ting	260
+圣元帝	sheng yuan di	203
+石花	shi hua	165
+狮王	shi wang	112
+狩猎者斥候	shou lie zhe chi hou	104
+书呆	shu dai	136
+霜菊	shuang ju	87
+水狐	shui hu	116
+水生骨	shui sheng gu	20
+烁玉流金	shuo yu liu jin	48
+四象五行诀	si xiang wu xing jue	16
+司幽	si you	263
+溯雪冰天	su xue bing tian	6
+酸与	suan yu	141
+碎玉诀	sui yu jue	18
+太华山	tai hua shan	253
+太华山秘境	tai hua shan mi jing	229
+太极固元阵	tai ji gu yuan zhen	27
+太清御云式	tai qing yu yun shi	32
+太乙神兵	tai yi shen bing	168
+太阴祭司	tai yin ji si	220
+贪狼祭司	tan lang ji si	272
+糖鼠	tang shu	163
+桃源仙居图	tao yuan xian ju tu	197
+天罡	tian gang	250
+天剑降魔	tian jian xiang mo	30
+天下第一金刚力士三号	tian xia di yi jin gang li shi san hao	179
+通天之器	tong tian zhi qi	177
+团子	tuan zi	130
+万箭	wan jian	44
+魍魉	wang liang	164
+亡灵铠甲	wang ling kai jia	121
+罔象	wang xiang	142
+温留	wen liu	186
+闻人羽	wen ren yu	286
+闻香楼	wen xiang lou	69
+兀火罗	wu huo luo	199
+无量净土	wu liang jing tu	38
+武陵源	wu ling yuan	198
+巫罗	wu luo	106
+五色石	wu se shi	239
+巫山神女	wu shan shen nv	282
+无伤	wu shang	154
+无厌伽蓝	wu yan qie lan	232
+息妙华	xi miao hua	216
+夏夷则	xia yi ze	285
+仙人球	xian ren qiu	172
+先天养命阵	xian tian yang ming zhen	28
+陷阵	xian zhen	36
+萧鸿渐	xiao hong jian	74
+小曦	xiao xi	273
+小熊	xiao xiong	118
+小野猪	xiao ye zhu	108
+谢衣	xie yi	278
+心魔	xin mo	238
+新月连环	xin yue lian huan	57
+星海部	xing hai bu	258
+星河之沙	xing he zhi sha	201
+星罗岩	xing luo yan	231
+袖里藏花	xiu li cang hua	62
+玄狐	xuan hu	145
+玄凝剑	xuan ning jian	23
+玄武护	xuan wu hu	33
+巡山狐妖	xun shan hu yao	150
+厌火	yan huo	138
+偃甲	yan jia	266
+偃甲传音鸟	yan jia chuan yin niao	178
+偃甲将军	yan jia jiang jun	77
+偃甲鸟	yan jia niao	264
+偃甲蝎	yan jia xie	265
+言灵偈	yan ling ji	262
+偃人	yan ren	182
+偃师	yan shi	181
+偃兽角力	yan shou jue li	81
+偃兽猎鹰	yan shou lie ying	82
+偃兽卫兵	yan shou wei bing	80
+偃兽犀角	yan shou xi jiao	79
+偃术	yan shu	183
+邀战	yao zhan	46
+逸尘子	yi chen zi	269
+移花接木	yi hua jie mu	13
+逸清	yi qing	267
+影煞杀手	ying sha sha shou	96
+雍和	yong he	157
+幽兰	you lan	86
+游侠幽魂	you xia you hun	123
+雩风	yu feng	256
+玉怜	yu lian	184
+玉女	yu nv	93
+玉魄	yu po	200
+禺期	yu qi	202
+御藤诀	yu teng jue	15
+羽无双	yu wu shuang	71
+浴血	yu xue	34
+御妖血契	yu yao xue qi	31
+远古石豹	yuan gu shi bao	166
+云龙击	yun long ji	26
+摘叶飞花	zhai ye fei hua	3
+斩风	zhan feng	206
+瘴云箭	zhang yun jian	58
+招财进宝号	zhao cai jin bao hao	180
+昭明	zhao ming	215
+珍兽狩猎者	zhen shou shou lie zhe	103
+珍珠蟹	zhen zhu xie	109
+咒禁封	zhou jin feng	21
+竹马	zhu ma	161
+竹笋包子号	zhu sun bao zi hao	244
+紫微祭司	zi wei ji si	275

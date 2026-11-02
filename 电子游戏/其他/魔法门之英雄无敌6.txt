@@ -1,0 +1,64 @@
+# 词库名称: 魔法门之英雄无敌6
+# 词库分类: 其它
+# 词库描述: 《魔法门之英雄无敌6》的历险故事的叙述时间先于《英雄无敌5》的情节时间达400多年，展示了一个英雄之家刺激、史诗般的故事，在那里天使们密谋重演未完成的战争。
+# 词条样例: 暴魔、巢魔、大尸巫、疯魔、腐毒拉玛苏、悍魔
+# 解析词数: 57
+# 解析异常: 0
+
+半人马	ban ren ma	57
+半人马掠夺者	ban ren ma lue duo zhe	56
+暴魔	bao mo	55
+巢魔	chao mo	54
+笞魔	chi mo	4
+炽天使	chi tian shi	53
+大尸巫	da shi wu	52
+地精	di jing	51
+地精猎手	di jing lie shou	50
+独眼巨人	du yan ju ren	49
+纺命蛛女	fang ming zhu nv	48
+疯魔	feng mo	47
+腐毒拉玛苏	fu du la ma su	46
+光灵	guang ling	45
+悍魔	han mo	44
+昊天使	hao tian shi	7
+黑豹战士	hei bao zhan shi	43
+皇家狮鹫	huang jia shi jiu	42
+捷豹战士	jie bao zhan shi	41
+禁卫	jin wei	40
+劲弩手	jing nu shou	39
+骷髅兵	ku lou bing	3
+骷髅矛手	ku lou mao shou	2
+狂魔	kuang mo	38
+拉玛苏	la ma su	37
+狼魔	lang mo	36
+烈日枪骑军	lie ri qiang qi jun	35
+烈日十字军	lie ri shi zi jun	34
+掠梦巫	lue meng wu	32
+旅梦巫	lv meng wu	33
+魅魔	mei mo	1
+怒眼独眼	nu yan du yan	31
+女祭司	nv ji si	30
+女神官	nv shen guan	29
+犬魔	quan mo	28
+哨兵	shao bing	27
+神弩手	shen nu shou	24
+深渊领主	shen yuan ling zhu	26
+深渊邪魔	shen yuan xie mo	25
+狮鹫	shi jiu	23
+食尸鬼	shi shi gui	21
+噬尸鬼	shi shi gui	20
+尸巫	shi wu	22
+碎击兵	sui ji bing	19
+吸血伯爵	xi xue bo jue	18
+吸血鬼	xi xue gui	17
+刑魔	xing mo	16
+艳魔	yan mo	14
+衍魔	yan mo	15
+耀灵	yao ling	13
+幽魂	you hun	12
+游戏截图	you xi jie tu	11
+怨魂	yuan hun	10
+鸢女	yuan nv	6
+鸢妖	yuan yao	5
+织命蛛后	zhi ming zhu hou	9
+重击兵	zhong ji bing	8

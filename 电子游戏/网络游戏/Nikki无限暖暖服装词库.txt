@@ -1,0 +1,92 @@
+# 词库名称: Nikki无限暖暖服装词库
+# 词库分类: 角色扮演
+# 词库描述: 无限暖暖 服装 专有词库（跟随游戏版本更新）
+# 词条样例: 祈愿新生、远方的遥想、缀夜希光、追梦蓄力、潮汐鲨影、爵士夜甜心
+# 解析词数: 85
+# 解析异常: 0
+
+笔尖漾奇彩	bi jian yang qi cai	28
+别离花客	bie li hua ke	46
+不可见对象	bu ke jian dui xiang	48
+璨耀夜庭	can yao ye ting	13
+长相思	chang xiang si	14
+朝岁贺禧	chao sui he xi	15
+潮汐鲨影	chao xi sha ying	71
+初恋滋味	chu lian zi wei	26
+橱中回忆	chu zhong hui yi	50
+纯净之风	chun jing zhi feng	72
+蝶屿风袭	die yu feng xi	33
+定格瞬间	ding ge shun jian	27
+冬雪梅香	dong xue mei xiang	18
+绯红绮梦	fei hong qi meng	29
+飞花的追忆	fei hua de zhui yi	35
+翡梦如诗	fei meng ru shi	8
+粉段带圆舞曲	fen duan dai yuan wu qu	57
+粉茸兔兔	fen rong tu tu	55
+古典乐章	gu dian yue zhang	3
+故乡的风	gu xiang de feng	82
+怪物少女	guai wu shao nv	59
+恒久羁绊	heng jiu ji ban	16
+湖的女儿	hu de nv er	56
+花漾梦萦	hua yang meng ying	5
+灰尘拜拜	hui chen bai bai	69
+辉月诺言	hui yue nuo yan	1
+即兴野餐	ji xing ye can	25
+嘉年华颂歌	jia nian hua song ge	30
+简练风度	jian lian feng du	49
+晶莹诗集	jing ying shi ji	6
+爵士夜甜心	jue shi ye tian xin	67
+利落仪表	li luo yi biao	51
+林间戏蝶	lin jian xi die	70
+流星绚烂时	liu xing xuan lan shi	52
+绿野轻歌	lv ye qing ge	19
+满电行动	man dian xing dong	43
+美好的一天	mei hao de yi tian	44
+梦寻星愿	meng xun xing yuan	45
+梦泽流光	meng ze liu guang	64
+迷你星芒	mi ni xing mang	76
+暖金时光	nuan jin shi guang	11
+暖绒行动	nuan rong xing dong	58
+翩翩愿飞去	pian pian yuan fei qu	75
+骑趣领航	qi qu ling hang	38
+祈愿新生	qi yuan xin sheng	83
+琴弦之诗	qin xian zhi shi	32
+晴日草绒	qing ri cao rong	54
+晴日悠行	qing ri you xing	65
+清爽茶会时	qing shuang cha hui shi	68
+轻盈泡泡	qing ying pao pao	36
+群星绽放时	qun xing zhan fang shi	34
+实验奇想	shi yan qi xiang	61
+守卫志愿	shou wei zhi yuan	42
+树荫午憩	shu yin wu qi	63
+天鹅童话	tian e tong hua	7
+甜润蜜糖	tian run mi tang	60
+蛙蛙风尚	wa wa feng shang	62
+完美主义者	wan mei zhu yi zhe	39
+围兜礼遇	wei dou li yu	66
+午后暖阳	wu hou nuan yang	73
+雾影飘零	wu ying piao ling	2
+新岁曈曈	xin sui tong tong	17
+心享芳语	xin xiang fang yu	20
+心愿金蔷薇	xin yuan jin qiang wei	85
+星夜归途	xing ye gui tu	22
+星愿璨梦	xing yuan can meng	37
+星愿之声	xing yuan zhi sheng	81
+炫粉甜心	xuan fen tian xin	10
+雪夜奇遇	xue ye qi yu	4
+焰光灼灼	yan guang zhuo zhuo	40
+宴梦奇缘	yan meng qi yuan	53
+夜宴明星	ye yan ming xing	23
+熠熠舞曲	yi yi wu qu	21
+吟谣故梦	yin yao gu meng	24
+咏叹银夜莺	yong tan yin ye ying	84
+幽鳞渡梦生	you lin du meng sheng	47
+悠然欢馨时	you ran huan xin shi	12
+悠然水畔	you ran shui pan	74
+谕浪希声	yu lang xi sheng	31
+远方的遥想	yuan fang de yao xiang	79
+绽响黎明前	zhan xiang li ming qian	80
+只影片梦	zhi ying pian meng	9
+仲夜守望	zhong ye shou wang	41
+追梦蓄力	zhui meng xu li	77
+缀夜希光	zhui ye xi guang	78

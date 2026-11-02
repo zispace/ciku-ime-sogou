@@ -1,0 +1,90 @@
+# 词库名称: 网游-封神演义前传
+# 词库分类: 其它
+# 词库描述: 《封神演义前传》（原名：灭神OL）是缔顺科技开发、青苹果运营的大型神话RPG网游
+# 词条样例: 伏虎陷阱、措手不及、死亡之刃、惊雷镇魂扫、霸王破阵曲、清心普善咒
+# 解析词数: 83
+# 解析异常: 0
+
+暗杀之术	an sha zhi shu	72
+昂扬之律	ang yang zhi lv	25
+霸王破阵曲	ba wang po zhen qu	68
+暴雨梨花	bao yu li hua	76
+豹跃	bao yue	48
+不动如山	bu dong ru shan	42
+残忍切割	can ren qie ge	83
+沉默祷言	chen mo dao yan	54
+沉睡之曲	chen shui zhi qu	27
+赤龙之怒	chi long zhi nu	55
+刺客	ci ke	4
+措手不及	cuo shou bu ji	79
+法力灼烧	fa li zhuo shao	50
+法术防护	fa shu fang hu	60
+伏虎陷阱	fu hu xian jing	82
+伏击	fu ji	47
+抚慰心灵	fu wei xin ling	30
+负月斩	fu yue zhan	10
+钢铁屏障	gang tie ping zhang	51
+蛊毒之刺	gu du zhi ci	19
+广陵止息曲	guang ling zhi xi qu	64
+寒冰咒	han bing zhou	24
+横扫八方	heng sao ba fang	37
+回魂之曲	hui hun zhi qu	31
+火焰冲击	huo yan chong ji	58
+疾风之舞	ji feng zhi wu	35
+汲取生命	ji qu sheng ming	56
+极速之刺	ji su zhi ci	77
+惊雷镇魂扫	jing lei zhen hun sao	70
+惊涛骇浪	jing tao hai lang	45
+精准之击	jing zhun zhi ji	20
+坤元厚体	kun yuan hou ti	41
+凌风击	ling feng ji	11
+灵巧之躯	ling qiao zhi qu	80
+流星之术	liu xing zhi shu	52
+落雷咒	luo lei zhou	7
+脉搏切割	mai bo qie ge	81
+梅花三弄调	mei hua san nong tiao	66
+迷幻之调	mi huan zhi tiao	17
+霓裳羽衣曲	ni chang yu yi qu	63
+凝术卸	ning shu xie	8
+气壮河山	qi zhuang he shan	43
+潜行	qian xing	5
+琴师	qin shi	2
+清心普善咒	qing xin pu shan zhou	65
+囚笼陷阱	qiu long xian jing	75
+全神贯注	quan shen guan zhu	73
+燃烧陷阱	ran shao xian jing	78
+塞上将军令	sai shang jiang jun ling	67
+闪电风暴	shan dian feng bao	23
+蚀甲穿	shi jia chuan	9
+嗜血攻击	shi xue gong ji	36
+熟练武器	shou lian wu qi	12
+术士	shu shi	1
+霜冻咒	shuang dong zhou	22
+四面楚歌	si mian chu ge	28
+死亡爆裂	si wang bao lie	46
+死亡切割	si wang qie ge	39
+死亡之刃	si wang zhi ren	74
+天下无双	tian xia wu shuang	13
+万夫莫敌	wan fu mo di	15
+伪装	wei zhuang	49
+闻音起舞	wen yin qi wu	29
+武器精通	wu qi jing tong	21
+武士	wu shi	3
+五音屏障	wu yin ping zhang	26
+潇湘水云曲	xiao xiang shui yun qu	44
+心神如一	xin shen ru yi	59
+玄冰炼甲	xuan bing lian jia	57
+血河流星破	xue he liu xing po	69
+血液升腾	xue ye sheng teng	53
+阳春白雪	yang chun bai xue	16
+一刀两断	yi dao liang duan	40
+移形换影术	yi xing huan ying shu	71
+音律共振	yin lv gong zhen	32
+音律掌握	yin lv zhang wo	33
+预言术	yu yan shu	18
+斩山断岳	zhan shan duan yue	14
+战争狂暴	zhan zheng kuang bao	34
+侦测	zhen ce	6
+智慧术	zhi hui shu	61
+致命一击	zhi ming yi ji	38
+醉渔唱晚曲	zui yu chang wan qu	62

@@ -1,0 +1,19 @@
+# 词库名称: 网游-侠客行
+# 词库分类: 其它
+# 词库描述: 上海大承网络公司开发的大型3DMMORPG武侠题材类网络游戏
+# 词条样例: 霸王、豪侠、剑客、隐者、天下之主
+# 解析词数: 12
+# 解析异常: 0
+
+霸王	ba wang	10
+兵器之王	bing qi zhi wang	1
+方士	fang shi	8
+纶巾	guan jin	3
+豪侠	hao xia	11
+剑客	jian ke	12
+天下之主	tian xia zhi zhu	2
+天义门	tian yi men	5
+邪意盟	xie yi meng	7
+血溅沙场	xue jian sha chang	6
+隐者	yin zhe	9
+羽扇	yu shan	4

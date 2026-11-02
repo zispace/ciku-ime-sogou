@@ -1,0 +1,26 @@
+# 词库名称: 街霸4
+# 词库分类: 其它
+# 词库描述: 大哥，写了半天 提交 弹出一句请选择帖子类别 就全都没啦？？？太人性化了
+# 词条样例: 刷键目押、大不利、中拳、中脚、立回、艾尔福瑞德
+# 解析词数: 19
+# 解析异常: 0
+
+艾尔福瑞德	ai er fu rui de	1
+拆投	chai tou	6
+大不利	da bu li	15
+立回	li hui	4
+梅园大悟	mei yuan da wu	2
+目押	mu ya	18
+轻脚	qing jiao	12
+轻拳	qing quan	13
+拳之书	quan zhi shu	3
+升龙	sheng long	5
+受身	shou shen	14
+刷键	shua jian	19
+刷键目押	shua jian mu ya	17
+投技	tou ji	7
+有利	you li	16
+重脚	zhong jiao	10
+中脚	zhong jiao	8
+重拳	zhong quan	11
+中拳	zhong quan	9

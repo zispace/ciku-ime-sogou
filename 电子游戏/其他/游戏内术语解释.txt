@@ -1,0 +1,19 @@
+# 词库名称: 游戏内术语解释
+# 词库分类: 其它
+# 词库描述: 游戏内术语解释
+# 词条样例: 道具、国战、副本、经验值、人妖
+# 解析词数: 12
+# 解析异常: 0
+
+宝石	bao shi	3
+打怪	da guai	10
+道具	dao ju	8
+副本	fu ben	12
+公会	gong hui	6
+国战	guo zhan	5
+红蓝	hong lan	9
+红名	hong ming	4
+会员	hui yuan	1
+经验值	jing yan zhi	11
+人妖	ren yao	7
+商店	shang dian	2

@@ -1,0 +1,40 @@
+# 词库名称: 网游-银河英雄传
+# 词库分类: 其它
+# 词库描述: 《银河英雄传》改编自著名的动画及小说，以宇宙为背景的战略题材页游作品
+# 词条样例: 长弓巡洋舰、初始行政力、功勋需求、狂风高炮舰、上将、上校
+# 解析词数: 33
+# 解析异常: 0
+
+长弓巡洋舰	chang gong xun yang jian	33
+初始	chu shi	32
+初始统帅力	chu shi tong shuai li	31
+初始行政力	chu shi xing zheng li	30
+大校	da xiao	29
+功勋需求	gong xun xu qiu	28
+护卫级	hu wei ji	27
+火神护卫舰	huo shen hu wei jian	26
+狂风高炮舰	kuang feng gao pao jian	25
+猛禽轰炸机	meng qin hong zha ji	24
+骑士战列舰	qi shi zhan lie jian	23
+上将	shang jiang	22
+上尉	shang wei	21
+上校	shang xiao	20
+少将	shao jiang	19
+少尉	shao wei	18
+少校	shao xiao	17
+神盾战列舰	shen dun zhan lie jian	16
+无畏战列舰	wu wei zhan lie jian	15
+小型舰	xiao xing jian	14
+迅风歼击机	xun feng jian ji ji	12
+巡洋级	xun yang ji	13
+勇士驱逐舰	yong shi qu zhu jian	11
+幼鹰攻击机	you ying gong ji ji	10
+战机类	zhan ji lei	9
+战列级	zhan lie ji	8
+战列巡洋舰	zhan lie xun yang jian	7
+重锤巡洋舰	zhong chui xun yang jian	2
+中将	zhong jiang	6
+中尉	zhong wei	5
+中校	zhong xiao	4
+中型舰	zhong xing jian	3
+主力舰	zhu li jian	1

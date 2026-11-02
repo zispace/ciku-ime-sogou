@@ -1,0 +1,24 @@
+# 词库名称: 豪哥的英雄联盟
+# 词库分类: 其它
+# 词库描述: 英雄联盟的各种常用词！~
+# 词条样例: 下路、上路miss、德玛、蛮子、女警、男枪
+# 解析词数: 17
+# 解析异常: 0
+
+打团	da tuan	17
+刀妹	dao mei	6
+德邦	de bang	7
+德玛	de ma	8
+火男	huo nan	1
+火女	huo nv	4
+蛮子	man zi	5
+男枪	nan qiang	2
+女警	nv jing	3
+清兵	qing bing	10
+上路	shang lu	15
+塔下补兵	ta xia bu bing	11
+团战	tuan zhan	16
+猥琐塔下	wei suo ta xia	12
+我选肉	wo xuan rou	9
+下路	xia lu	14
+中路	zhong lu	13

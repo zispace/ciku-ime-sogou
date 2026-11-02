@@ -1,0 +1,14 @@
+# 词库名称: 梦幻西游抄写
+# 词库分类: 回合游戏
+# 词库描述: 简单抄写
+# 词条样例: 天下莫大于秋毫之末而大山为小、化声之相待若其不相待、道行之而成物谓之而然、天地与我并生而万物与我为一、喜怒哀乐虑叹变热姚佚启态
+# 解析词数: 7
+# 解析异常: 0
+
+道行之而成物谓之而然	dao heng zhi er cheng wu wei zhi er ran	4
+化声之相待若其不相待	hua sheng zhi xiang dai ruo qi bu xiang dai	5
+天地与我并生而万物与我为一	tian di yu wo bing sheng er wan wu yu wo wei yi	3
+天下莫大于秋毫之末而大山为小	tian xia mo da yu qiu hao zhi mo er da shan wei xiao	6
+喜怒哀乐虑叹变热姚佚启态	xi nu ai le lv tan bian re yao yi qi tai	2
+一受其成形不忘以待尽	yi shou qi cheng xing bu wang yi dai jin	1
+自彼则不见自是则知之	zi bi ze bu jian zi shi ze zhi zhi	7

@@ -1,0 +1,28 @@
+# 词库名称: 侦探之星
+# 词库分类: 其它
+# 词库描述: 侦探之星的XE词库- -
+# 词条样例: 中森银三、永野櫍菜、小惠、真田一三、速水玲香、铃木绫子
+# 解析词数: 21
+# 解析异常: 0
+
+服部平次	fu bu ping ci	17
+宫野明美	gong ye ming mei	6
+盒子	he zi	14
+黑羽快斗	hei yu kuai dou	5
+叫兽	jiao shou	2
+警官	jing guan	19
+铃木绫子	ling mu ling zi	4
+米和子	mi he zi	15
+某某剧场	mou mou ju chang	3
+速水玲香	su shui ling xiang	7
+贴吧探险	tie ba tan xian	1
+小惠	xiao hui	9
+野菜	ye cai	12
+伊东惠	yi dong hui	11
+移动惠	yi dong hui	10
+永野櫍菜	yong ye zhi cai	13
+越水七规	yue shui qi gui	18
+侦探之星	zhen tan zhi xing	21
+真田一三	zhen tian yi san	8
+中森银三	zhong sen yin san	20
+佐藤美和子	zuo teng mei he zi	16

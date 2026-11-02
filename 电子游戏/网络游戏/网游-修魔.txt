@@ -1,0 +1,22 @@
+# 词库名称: 网游-修魔
+# 词库分类: 其它
+# 词库描述: 《修魔》是一款魔幻题材的2.5D大型角色扮演网络游戏
+# 词条样例: 龙潭遗迹、不周山通天塔、武尊、天音镇魂、天赋
+# 解析词数: 15
+# 解析异常: 0
+
+暗月遗迹	an yue yi ji	2
+不周山通天塔	bu zhou shan tong tian ta	5
+蜂巢秘境	feng chao mi jing	4
+虎啸洪荒	hu xiao hong huang	6
+剑宗	jian zong	14
+金刚	jin gang	12
+龙马秘境	long ma mi jing	3
+龙潭遗迹	long tan yi ji	1
+龙战八荒	long zhan ba huang	7
+怒气技能	nu qi ji neng	10
+琴仙	qin xian	15
+神霄雷诀	shen xiao lei jue	9
+天赋	tian fu	11
+天音镇魂	tian yin zhen hun	8
+武尊	wu zun	13

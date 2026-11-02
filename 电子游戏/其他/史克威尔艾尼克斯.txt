@@ -1,0 +1,38 @@
+# 词库名称: 史克威尔艾尼克斯
+# 词库分类: 其它
+# 词库描述: 日本的游戏软件制作开发公司兼出版社
+# 词条样例: 史克威尔艾尼克斯、最终幻想、勇者斗恶龙、美妙世界、星痕候症群、圣剑传说
+# 解析词数: 31
+# 解析异常: 0
+
+艾尼克斯	ai ni ke si	31
+艾瑞斯	ai rui si	20
+半熟英雄	ban shu ying xiong	15
+北欧女神	bei ou nv shen	8
+超时空之钥	chao shi kong zhi yao	14
+蒂法	di fa	23
+记忆之链	ji yi zhi lian	0
+降临之子	jiang lin zhi zi	25
+克劳德	ke lao de	22
+蕾娜丝	lei na si	7
+陆行鸟	lu xing niao	5
+陆行鸟与魔法绘本	lu xing niao yu mo fa hui ben	4
+马里奥篮球	ma li ao lan qiu	3
+美妙世界	mei miao shi jie	27
+魔力宝贝	mo li bao bei	12
+深遂幻想	shen sui huan xiang	13
+圣剑传说	sheng jian chuan shuo	16
+时之回声	shi zhi hui sheng	1
+水晶编年史	shui jing bian nian shi	2
+天空的新娘	tian kong de xin niang	24
+天空与海被诅咒的公主	tian kong yu hai bei zu zhou de gong zhu	9
+王国之心	wang guo zhi xin	26
+亡灵之翼	wang ling zhi yi	18
+无尽的任务	wu jin de ren wu	10
+武藏传	wu zang zhuan	11
+星痕候症群	xing hen hou zheng qun	19
+银河游侠	yin he you xia	17
+勇者斗恶龙	yong zhe dou e long	28
+扎克斯	zha ke si	21
+最终幻想	zui zhong huan xiang	29
+最终幻想纷争	zui zhong huan xiang fen zheng	6

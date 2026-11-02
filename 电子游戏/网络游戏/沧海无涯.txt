@@ -1,0 +1,21 @@
+# 词库名称: 沧海无涯
+# 词库分类: 天龙八部
+# 词库描述: 天龙八部各种副本喊话 专用名称
+# 词条样例: 新副本、破天式、放大、溪山、逍遥
+# 解析词数: 14
+# 解析异常: 0
+
+八阵图	ba zhen tu	10
+大兵	da bing	6
+大缥	da piao	2
+放大	fang da	13
+破天式	po tian shi	3
+煞星	sha xing	8
+四绝	si jue	7
+团本	tuan ben	4
+溪山	xi shan	11
+溪山行旅	xi shan xing lv	12
+小缥	xiao piao	1
+逍遥	xiao yao	14
+新副本	xin fu ben	5
+诛仙阵	zhu xian zhen	9

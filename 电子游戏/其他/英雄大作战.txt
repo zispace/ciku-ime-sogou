@@ -1,0 +1,161 @@
+# 词库名称: 英雄大作战
+# 词库分类: 其它
+# 词库描述: 内含：游戏角色、特殊角色、故事模式、士兵信息
+# 词条样例: 基本动作、按键注释、攻击键、气功波、飞车落、升龙斩
+# 解析词数: 154
+# 解析异常: 0
+
+按键注释	an jian zhu shi	149
+八神	ba shen	52
+霸王冲锋	ba wang chong feng	75
+百烈拳	bai lie quan	140
+白色极光	bai se ji guang	124
+半月冲霄	ban yue chong xiao	97
+冰封拳	bing feng quan	125
+冰森	bing sen	127
+冰之傀儡	bing zhi kui lei	22
+步兵	bu bing	37
+步兵类	bu bing lei	19
+缠身锁	chan shen suo	74
+超级龙介	chao ji long jie	50
+车轮飞奔	che lun fei ben	98
+承影	cheng ying	70
+赤木	chi mu	123
+冲锋直刺	chong feng zhi ci	78
+冲撞	chong zhuang	56
+禇英	chu ying	77
+初战	chu zhan	16
+出招表	chu zhao biao	152
+村民	cun min	40
+大轰炸	da hong zha	120
+大魔王	da mo wang	45
+盗贼	dao zei	38
+盗贼骑兵	dao zei qi bing	32
+地狱亡灵	di yu wang ling	21
+二连斩	er lian zhan	130
+翻滚	fan gun	60
+防护罩	fang hu zhao	94
+方向键	fang xiang jian	148
+防御键	fang yu jian	145
+飞车落	fei che luo	139
+飞刀	fei dao	90
+飞刀手	fei dao shou	35
+飞龙斩	fei long zhan	137
+分身	fen shen	92
+风刃	feng ren	82
+凤族	feng zu	44
+妇人	fu ren	39
+斧头兵	fu tou bing	24
+戈登	ge deng	88
+弓兵	gong bing	36
+攻击键	gong ji jian	147
+故事模式	gu shi mo shi	8
+棍兵	gun bing	25
+横扫千军	heng sao qian jun	79
+轰天拳	hong tian quan	76
+后空翻	hou kong fan	57
+回力镖	hui li biao	89
+回旋挥击	hui xuan hui ji	102
+回旋碎击拳	hui xuan sui ji quan	71
+火焰炮	huo yan pao	121
+火焰拳	huo yan quan	122
+基本动作	ji ben dong zuo	153
+剑客刃逊	jian ke ren xun	138
+剑士	jian shi	27
+角龙骑兵	jiao long qi bing	31
+结成	jie cheng	91
+解玲	jie ling	84
+杰斯	jie si	99
+金刚圈	jin gang quan	132
+空中翻滚	kong zhong fan gun	61
+溃败	kui bai	14
+莱格	lai ge	134
+狼牙棒兵	lang ya bang bing	23
+雷光炮	lei guang pao	117
+雷神之锤	lei shen zhi chui	116
+雷霆万钧	lei ting wan jun	86
+雷霆一击	lei ting yi ji	87
+雷殷	lei yin	119
+冷冻波	leng dong bo	126
+利佛魔	li fo mo	115
+璃光咒	li guang zhou	106
+力士	li shi	28
+镰刀手	lian dao shou	34
+镰刀手骑兵	lian dao shou qi bing	29
+连线游戏	lian xian you xi	151
+连珠矢	lian zhu shi	69
+烈风钻	lie feng zuan	81
+烈光炮	lie guang pao	93
+灵蛇出击	ling she chu ji	133
+龙奥	long ao	110
+龙介	long jie	80
+龙轩	long xuan	51
+龙族	long zu	42
+落雷拳	luo lei quan	118
+落龙斩	luo long zhan	108
+落叶归根	luo ye gui gen	96
+漫天箭雨	man tian jian yu	68
+芒星咒	mang xing zhou	104
+摩尔族	mo er zu	41
+摩尔族将领	mo er zu jiang ling	6
+魔光杀炮	mo guang sha pao	112
+魔剑刃逊	mo jian ren xun	1
+魔临天下	mo lin tian xia	111
+模式	mo shi	7
+魔兽骑兵	mo shou qi bing	30
+魔族	mo zu	43
+破空矢	po kong shi	67
+普通状态	pu tong zhuang tai	66
+骑兵	qi bing	33
+骑兵类	qi bing lei	18
+骑乘时	qi cheng shi	65
+气功波	qi gong bo	142
+潜入	qian ru	13
+人肉炮弹	ren rou pao dan	100
+刃逊	ren xun	143
+扔人	reng ren	62
+善男	shan nan	107
+上下挥击	shang xia hui ji	55
+舍身斩	she shen zhan	129
+圣殿三贤者	sheng dian san xian zhe	53
+升龙霸	sheng long ba	141
+升龙斩	sheng long zhan	136
+石破天惊	shi po tian jing	85
+噬血咒	shi xue zhou	105
+受身	shou shen	58
+术士	shu shi	26
+四连斩	si lian zhan	135
+死神之剑	si shen zhi jian	48
+索思	suo si	47
+泰来	tai lai	95
+滔滔	tao tao	103
+逃狱	tao yu	12
+特级帐户	te ji zhang hu	5
+跳跃键	tiao yue jian	146
+跳跃时	tiao yue shi	64
+陀螺碎击	tuo luo sui ji	101
+蜈蚣弹	wu gong dan	59
+膝顶	xi ding	63
+细荣	xi rong	4
+陷阱	xian jing	15
+翔龙斩	xiang long zhan	109
+小春	xiao chun	3
+小樱	xiao ying	131
+新手入门	xin shou ru men	154
+醒觉	xing jue	11
+旋风盾	xuan feng dun	83
+旋风横扫	xuan feng heng sao	54
+旋风腿	xuan feng tui	113
+旋风掷	xuan feng zhi	72
+英雄	ying xiong	20
+英雄大作战	ying xiong da zuo zhan	2
+英雄类	ying xiong lei	17
+英雄之剑	ying xiong zhi jian	49
+幽冥之壶	you ming zhi hu	9
+约定	yue ding	10
+战争模式	zhan zheng mo shi	150
+折腰锁	zhe yao suo	73
+治疗	zhi liao	128
+指令键	zhi ling jian	144
+追风	zhui feng	46
+追踪波	zhui zong bo	114

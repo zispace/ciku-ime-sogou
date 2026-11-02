@@ -1,0 +1,70 @@
+# 词库名称: 光环
+# 词库分类: 其它
+# 词库描述: 光环系列游戏
+# 词条样例: 架构者、星盟、圣约、尸脑虫、洪魔、兵蜂
+# 解析词数: 63
+# 解析异常: 0
+
+埃里克尼伦德	ai li ke ni lun de	28
+安魂	an hun	34
+奥星的幽灵	ao xing de you ling	24
+悲怆先知	bei chuang xian zhi	6
+兵蜂	bing feng	45
+博爱之城	bo ai zhi cheng	3
+豺狼	chai lang	5
+朝圣之旅	chao sheng zhi lv	53
+初次反击	chu ci fan ji	25
+大力神号	da li shen hao	12
+地狱伞兵	di yu san bing	59
+丰饶星战役	feng rao xing zhan yi	23
+福里登	fu li deng	18
+鬼面风火轮	gui mian feng huo lun	38
+鬼面兽	gui mian shou	46
+洪魔	hong mo	50
+护盾世界	hu dun shi jie	31
+基因强化	ji yin qiang hua	26
+架构者	jia gou zhe	60
+近地殖民地	jin di zhi min di	16
+金羊毛	jin yang mao	14
+科尔协定	ke er xie ding	22
+科尔协议	ke er xie yi	10
+科思洛维克	ke si luo wei ke	19
+科塔娜	ke ta na	62
+雷神之锤	lei shen zhi chui	33
+怜悯先知	lian min xian zhi	2
+猫釉	mao you	43
+米兰达	mi lan da	36
+民军总参谋部	min jun zong can mou bu	13
+木卫战役	mu wei zhan yi	21
+普雷斯顿科尔	pu lei si dun ke er	11
+秋风之敦号	qiu feng zhi dun hao	30
+神风烈士	shen feng lie shi	49
+圣约	sheng yue	54
+士官长	shi guan zhang	63
+尸脑虫	shi nao chong	51
+驶向黎明号	shi xiang li ming hao	57
+斯巴达	si ba da	27
+斯巴达战士	si ba da zhan shi	52
+塔塔罗斯	ta ta luo si	8
+天蝎	tian xie	41
+瓦图米	wa tu mi	44
+亡魂	wang hun	40
+无畏号	wu wei hao	4
+先驱者	xian qu zhe	1
+先行者	xian xing zhe	61
+先知	xian zhi	48
+肖恩藤川	xiao en teng chuan	17
+新蒙巴萨	xin meng ba sa	35
+星盟	xing meng	55
+雅各布凯斯	ya ge bu kai si	9
+妖姬	yao ji	37
+异教徒	yi jiao tu	47
+幽灵	you ling	39
+犹猪号	you zhu hao	42
+雨林争霸	yu lin zheng ba	20
+远地殖民地	yuan di zhi min di	15
+跃迁空间	yue qian kong jian	32
+战斗进化	zhan dou jin hua	56
+真相先知	zhen xiang xian zhi	7
+致远星	zhi yuan xing	58
+致远星的沦陷	zhi yuan xing de lun xian	29

@@ -1,0 +1,68 @@
+# 词库名称: 网游-出发
+# 词库分类: 其它
+# 词库描述: 出发ONLINE》是“云南创造”的首款网络游戏
+# 词条样例: 花灵护体、冲锋、爆击增强、草灵护体、蝶舞
+# 解析词数: 61
+# 解析异常: 0
+
+八卦盾	ba gua dun	61
+白云苍狼	bai yun cang lang	60
+爆击增强	bao ji zeng qiang	59
+冰封千里	bing feng qian li	58
+草灵护体	cao ling hu ti	57
+沉默令	chen mo ling	56
+冲锋	chong feng	55
+从容不迫	cong rong bu po	54
+大广陵散	da guang ling san	53
+蝶舞	die wu	52
+毒箭	du jian	51
+法攻增强	fa gong zeng qiang	50
+横扫千军	heng sao qian jun	49
+花灵攻击增强	hua ling gong ji zeng qiang	48
+花灵护体	hua ling hu ti	47
+花灵耐力增强	hua ling nai li zeng qiang	46
+花灵智慧增强	hua ling zhi hui zeng qiang	45
+花影迷踪	hua ying mi zong	44
+回春术	hui chun shu	43
+击鼓骂曹	ji gu ma cao	42
+技能名称	ji neng ming cheng	41
+技能图标	ji neng tu biao	40
+近攻增强	jin gong zeng qiang	39
+惊弓之鸟	jing gong zhi niao	37
+劲射	jing she	38
+狂暴	kuang bao	36
+雷咒	lei zhou	35
+力劈华山	li pi hua shan	34
+猎豹守护	lie bao shou hu	31
+烈焰焚天	lie yan fen tian	33
+烈焰阵	lie yan zhen	32
+灵敏增强	ling min zeng qiang	30
+流沙阵	liu sha zhen	29
+落花飞叶	luo hua fei ye	28
+落石阵	luo shi zhen	27
+免疫增强	mian yi zeng qiang	26
+耐力增强	nai li zeng qiang	25
+鸟语花香	niao yu hua xiang	24
+怒不可遏	nu bu ke e	23
+咆哮	pao xiao	22
+劈砍	pi kan	21
+破空箭	po kong jian	20
+普降甘霖	pu jiang gan lin	19
+强身健体	qiang shen jian ti	18
+三花聚顶	san hua ju ding	17
+三清咒	san qing zhou	16
+三味真火	san wei zhen huo	15
+杀破狼	sha po lang	14
+闪避增强	shan bi zeng qiang	13
+神出鬼没	shen chu gui mo	12
+土遁术	tu dun shu	11
+万箭齐发	wan jian qi fa	10
+万事具备	wan shi ju bei	9
+五雷轰顶	wu lei hong ding	8
+小广陵散	xiao guang ling san	7
+刑天热血	xing tian re xue	6
+血量增强	xue liang zeng qiang	5
+炎咒	yan zhou	4
+远攻增强	yuan gong zeng qiang	3
+战神甲	zhan shen jia	2
+震荡箭	zhen dang jian	1

@@ -1,0 +1,264 @@
+# 词库名称: 艾爾之光 港服
+# 词库分类: 其它
+# 词库描述: 艾爾之光 港服 常用的詞語
+# 词条样例: 艾爾之光、橘子、雷文、精靈、衝鋒者、黑魔
+# 解析词数: 257
+# 解析异常: 0
+
+艾徳	ai de	68
+艾德	ai de	177
+艾爾結晶闇	ai er jie jing an	165
+艾爾結晶地	ai er jie jing di	160
+艾爾結晶風	ai er jie jing feng	161
+艾爾結晶光	ai er jie jing guang	164
+艾爾結晶火	ai er jie jing huo	162
+艾爾結晶水	ai er jie jing shui	163
+艾尔之光	ai er zhi guang	257
+艾爾之光	ai er zhi guang	256
+艾里奥斯	ai li ao si	226
+艾里奥斯大陆	ai li ao si da lu	166
+愛莎	ai sha	252
+爱莎	ai sha	218
+艾索德	ai suo de	251
+闇黑安古勒	an hei an gu le	116
+闇黑克勞爾號	an hei ke lao er hao	44
+暗黑术士	an hei shu shi	215
+暗黑術士	an hei shu shi	239
+暗之力	an zhi li	225
+爸爸拳	ba ba quan	85
+白魔	bai mo	241
+班德	ban de	173
+保存装置	bao cun zhuang zhi	188
+貝斯馬	bei si ma	60
+贝斯马	bei si ma	176
+貝斯馬湖	bei si ma hu	58
+貝斯馬峽灣	bei si ma xia wan	57
+变身药水	bian shen yao shui	185
+冰火基佬	bing huo ji lao	39
+波王	bo wang	99
+採礦場中心	cai kuang chang zhong xin	55
+拆解	chai jie	192
+拆解师	chai jie shi	167
+沉默的瑞希安	chen mo de rui xi an	15
+冲锋者	chong feng zhe	210
+衝鋒者	chong feng zhe	245
+初級魔法防禦修煉	chu ji mo fa fang yu xiu lian	158
+初級魔力修煉	chu ji mo li xiu lian	156
+初級腕力修煉	chu ji wan li xiu lian	155
+初級物理防禦修煉	chu ji wu li fang yu xiu lian	157
+傳送	chuan song	140
+傳送強化	chuan song jiang hua	138
+创造	chuang zao	193
+创造女王	chuang zao nv wang	168
+次元斬	ci yuan zhan	89
+大表哥	da biao ge	32
+大剑	da jian	219
+单手剑刃	dan shou jian ren	202
+刀娜	dao na	208
+等離子	deng li zi	120
+等離子切割	deng li zi qie ge	119
+地炮	di pao	100
+第三居住地區	di san ju zhu di qu	33
+地下城	di xia cheng	233
+地下教堂	di xia jiao tang	50
+地下水路	di xia shui lu	65
+地下庭院	di xia ting yuan	49
+第一商業區域	di yi shang ye qu yu	23
+地獄降臨	di yu jiang lin	117
+地獄之石	di yu zhi shi	236
+電磁風暴	dian ci feng bao	106
+電磁黑洞	dian ci hei dong	102
+電磁之核	dian ci zhi he	93
+電磁之核強化	dian ci zhi he jiang hua	91
+電核	dian he	92
+電擊磁場	dian ji ci chang	83
+凍結的水之神殿	dong jie de shui zhi shen dian	6
+豆丁	dou ding	22
+毒霧	du wu	127
+毒云	du yun	128
+盾環	dun huan	151
+惡靈轟炸	e ling hong zha	121
+厄泰拉	e tai la	175
+厄泰拉島	e tai la dao	45
+厄泰拉核心	e tai la he xin	36
+厄泰拉平原	e tai la ping yuan	40
+二表哥	er biao ge	10
+法環	fa huan	153
+法力光環	fa li guang huan	154
+法师	fa shi	216
+法杖	fa zhang	217
+放火瘋子	fang huo feng zi	24
+憤怒的小鳥	fen nu de xiao niao	115
+锋刃武者	feng ren wu zhe	200
+奉獻的神殿入口	feng xian de shen dian ru kou	52
+奉獻祭壇	feng xian ji tan	47
+風行	feng xing	244
+风行者	feng xing zhe	209
+复仇	fu chou	191
+符文杀手	fu wen sha shou	220
+高阶魔导	gao jie mo dao	213
+高階魔導	gao jie mo dao	238
+歌喉命令	ge hou ming ling	97
+攻擊轉換	gong ji zhuan huan	74
+弓箭手	gong jian shou	211
+狗叔	gou shu	46
+古代水路	gu dai shui lu	11
+古代水路中心	gu dai shui lu zhong xin	9
+鼓舞光環	gu wu guang huan	150
+哈梅尔	ha mei er	172
+哈梅爾	ha mei er	17
+哈梅爾郊區	ha mei er jiao qu	18
+赫尼爾時空	he ni er shi kong	61
+核心飛舞	he xin fei wu	110
+黑暗精靈	hei an jing ling	27
+黑暗精靈之淚	hei an jing ling zhi lei	28
+黑暗契約	hei an qi yao	118
+黑暗森林	hei an sen lin	67
+黑暗之霧	hei an zhi wu	129
+黑橘	hei ju	255
+黑魔	hei mo	240
+護盾光環	hu dun guang huan	152
+護衛系統修正	hu wei xi tong xiu zheng	73
+幻影吐息	huan ying tu xi	112
+皇宮前坡	huang gong qian po	26
+皇族纳斯德人	huang zu na si de ren	189
+渾沌引擎	hun dun yin qing	75
+渾沌之門	hun dun zhi men	21
+火壁	huo bi	136
+火環	huo huan	125
+火焰打擊	huo yan da ji	144
+火焰之壁	huo yan zhi bi	137
+火焰之環	huo yan zhi huan	126
+火焰之柱	huo yan zhi zhu	143
+吉菲娜	ji fei na	30
+疾速回復	ji su hui fu	80
+疾走	ji zou	122
+假雷文	jia lei wen	37
+加速药水	jia su yao shui	183
+僵尸	jiang shi	5
+精靈	jing ling	248
+精灵力量	jing ling li liang	204
+菊花道	ju hua dao	41
+狙击手	ju ji shou	206
+狙擊者	ju ji zhe	247
+巨剑士	ju jian shi	223
+巨龍祭壇	ju long ji tan	53
+巨龍山谷	ju long shan gu	56
+巨龍之路	ju long zhi lu	59
+巨人	ju ren	235
+巨人网络	ju ren wang luo	234
+巨人药水	ju ren yao shui	182
+橘子	ju zi	254
+角色技能树育成	jue se ji neng shu yu cheng	229
+觉醒	jue xing	232
+觉醒药	jue xing yao	184
+克勞爾	ke lao er	43
+狂心武者	kuang xin wu zhe	199
+藍龍	lan long	12
+老爹拳	lao die quan	84
+雷電精通	lei dian jing tong	81
+雷击	lei ji	179
+蕾娜	lei na	253
+雷文	lei wen	250
+連環閃電	lian huan shan dian	142
+炼金	lian jin	194
+炼金师	lian jin shi	170
+連續攻擊的召喚	lian xu gong ji de zhao huan	77
+烈刃武者	lie ren wu zhe	201
+猎杀者	lie sha zhe	207
+獵殺者	lie sha zhe	243
+领主骑士	ling zhu qi shi	222
+蘿莉角	luo li jiao	2
+蘿莉控	luo li kong	3
+蘿莉佩劍	luo li pei jian	1
+落石	luo shi	180
+螺旋迴廊	luo xuan hui lang	51
+瑪丹瑪朵洞穴	ma dan ma duo dong xue	8
+玛莉欧	ma li ou	187
+夢境平原	meng jing ping yuan	42
+秘境班德	mi jing ban de	19
+魔法盾	mo fa dun	132
+魔法護盾	mo fa hu dun	133
+魔法骑士	mo fa qi shi	221
+魔法森林中央	mo fa sen lin zhong yang	70
+魔力極限	mo li ji xian	113
+魔力契約	mo li qi yao	147
+魔力水晶	mo li shui jing	159
+魔力吸取	mo li xi qu	131
+魔力轉換	mo li zhuan huan	98
+魔奇	mo qi	178
+末日武者	mo ri wu zhe	198
+娜姐	na jie	29
+纳斯德	na si de	227
+纳斯德核心	na si de he xin	171
+纳斯德皇女	na si de huang nv	190
+納斯的生產基地	na si de sheng chan ji di	38
+纳斯德手臂	na si de shou bi	203
+納斯德王的審判	na si de wang de shen pan	86
+纳斯德王国	na si de wang guo	196
+能力赋予	neng li fu yu	228
+鳥籠	niao long	111
+女帝之矛	nv di zhi mao	78
+女王的潛力	nv wang de qian li	90
+女王的權力	nv wang de quan li	95
+女王護衛	nv wang hu wei	101
+女王屏障	nv wang ping zhang	96
+女王侍者	nv wang shi zhe	108
+女王武士	nv wang wu shi	107
+沛塔	pei ta	174
+沛塔中心	pei ta zhong xin	48
+屏氣凝神	ping qi ning shen	130
+强化道具	qiang hua dao ju	230
+龜派氣功	qiu pai qi gong	82
+燃燒的希望之橋	ran shao de xi wang zhi qiao	25
+瑞希安郊區	rui xi an jiao qu	16
+森林廢墟	sen lin fei xu	69
+殺陣	sha zhen	87
+殺陣命令	sha zhen ming ling	88
+閃爍	shan shuo	109
+守護	shou hu	246
+守护者	shou hu zhe	205
+水龍	shui long	13
+水蛇	shui she	14
+水之神殿	shui zhi shen dian	4
+瞬移	shun yi	139
+死書	si shu	123
+死亡宣告	si wang xuan gao	124
+死亡之眼	si wang zhi yan	237
+缩小药水	suo xiao yao shui	186
+跳蚤步	tiao zao bu	71
+突擊命令	tu ji ming ling	94
+瓦利城堡	wa li cheng bao	63
+瓦利城堡外圍	wa li cheng bao wai wei	64
+瓦利地下研究室	wa li di xia yan jiu shi	62
+物環	wu huan	149
+武器制作	wu qi zhi zuo	231
+武神契約	wu shen qi yao	146
+希望之橋	xi wang zhi qiao	31
+先锋队长	xian feng dui chang	195
+小綠	xiao lv	34
+小绵羊	xiao mian yang	169
+小鳥	xiao niao	114
+小圓	xiao yuan	242
+虚无公主	xu wu gong zhu	214
+迅雷般的充電速度	xun lei ban de chong dian su du	76
+迅雷擊	xun lei ji	79
+炎之領域	yan zhi ling yu	145
+約束之環	yao shu zhi huan	141
+伊芙	yi fu	249
+隱身	yin shen	104
+隱身強化	yin shen jiang hua	103
+幽暗酒吧	you an jiu ba	66
+有效的訓練	you xiao de xun lian	72
+魚叉	yu cha	105
+元素导师	yuan su dao shi	212
+隕石	yun shi	134
+運輸飛行船	yun shu fei xing chuan	54
+運送隧道污染區域	yun song sui dao wu ran qu yu	35
+宅雷	zhai lei	197
+战士	zhan shi	224
+召唤石	zhao huan shi	181
+召喚隕石	zhao huan yun shi	135
+蜘蛛洞	zhi zhu dong	7
+中級腕力修煉	zhong ji wan li xiu lian	148
+紫龍	zi long	20

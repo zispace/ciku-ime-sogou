@@ -1,0 +1,12 @@
+# 词库名称: 神之浩劫
+# 词库分类: 其它
+# 词库描述: 词库系网友整理上传，欢迎大家补充
+# 词条样例: 红缨枪、混天绫、乾坤圈、奥丁、毁灭smite
+# 解析词数: 5
+# 解析异常: 0
+
+奥丁	ao ding	1
+红缨枪	hong ying qiang	2
+混天绫	hun tian ling	3
+乾坤圈	qian kun quan	4
+神之浩劫	shen zhi hao jie	5

@@ -1,0 +1,28 @@
+# 词库名称: 网游-十虎
+# 词库分类: 其它
+# 词库描述: 《十虎》是深圳泰傲互动开发的爱国武侠题材网游
+# 词条样例: 脑力、防御、辅助系、攻击类型、主要属性
+# 解析词数: 21
+# 解析异常: 0
+
+蔡李佛	cai li fo	18
+防御	fang yu	17
+辅助系	fu zhu xi	16
+攻击类型	gong ji lei xing	21
+洪拳馆	hong quan guan	15
+近战	jin zhan	14
+脑力	nao li	13
+脑力系	nao li xi	12
+气息	qi xi	11
+身法	shen fa	10
+身法系	shen fa xi	9
+生命	sheng ming	8
+双刀	shuang dao	7
+太极门	tai ji men	6
+外攻	wai gong	5
+物理系	wu li xi	4
+武器类型	wu qi lei xing	20
+幸运	xing yun	3
+咏春堂	yong chun tang	2
+远程	yuan cheng	1
+主要属性	zhu yao shu xing	19

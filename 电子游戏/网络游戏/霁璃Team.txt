@@ -1,0 +1,50 @@
+# 词库名称: 霁璃Team
+# 词库分类: 其他
+# 词库描述: 用于工作室线上交流 方便用词 是B站up主劣质航子等人联合组织的线上自媒体工作室
+# 词条样例: 牢包、航子、蝶儿、牢蝶、牢鱼、盐王帝菌
+# 解析词数: 43
+# 解析异常: 0
+
+菜鱼	cai yu	29
+出租车	chu zu che	37
+纯生存	chun sheng cun	5
+蛋仔派对	dan zai pai dui	20
+帝菌	di jun	26
+地图	di tu	3
+第五人格	di wu ren ge	22
+吊五	diao wu	21
+蝶儿	die er	34
+鹅鹅鸭	e e ya	14
+鹅鸭杀	e ya sha	15
+发视频	fa shi pin	7
+嘎蛋派对	ga dan pai dui	19
+航子	hang zi	35
+吉吉派对	ji ji pai dui	16
+霁璃	ji li	2
+鸡汤	ji tang	40
+吉星派对	ji xing pai dui	17
+就没好事	jiu mei hao shi	1
+牢包	lao bao	39
+牢帝菌	lao di jun	25
+牢蝶	lao die	33
+牢脚	lao jiao	42
+牢清	lao qing	31
+牢鱼	lao yu	28
+璃玖	li jiu	43
+璃玖没好事	li jiu mei hao shi	41
+劣质航子	lie zhi hang zi	36
+没梦想的菜鱼	mei meng xiang de cai yu	30
+模组	mo zu	4
+拍视频	pai shi pin	8
+三角洲行动	san jiao zhou xing dong	18
+神入	shen ru	11
+泰拉瑞亚	tai la rui ya	13
+唐包	tang bao	38
+唐入	tang ru	10
+甜清	tian qing	32
+完蛋玩意	wan dan wan yi	9
+我的世界	wo de shi jie	6
+我拉的世	wo la de shi	12
+盐王帝菌	yan wang di jun	27
+游戏	you xi	23
+雨辰	yu chen	24

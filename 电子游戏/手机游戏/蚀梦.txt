@@ -1,0 +1,12 @@
+# 词库名称: 蚀梦
+# 词库分类: 其他
+# 词库描述: 英雄没有闪新赛季名词
+# 词条样例: 蚀梦等级、蚀梦刻印、蚀梦暗能、蚀梦秘境、蚀梦铸造
+# 解析词数: 5
+# 解析异常: 0
+
+蚀梦暗能	shi meng an neng	3
+蚀梦等级	shi meng deng ji	5
+蚀梦刻印	shi meng ke yin	4
+蚀梦秘境	shi meng mi jing	2
+蚀梦铸造	shi meng zhu zao	1

@@ -1,0 +1,202 @@
+# 词库名称: 黑神话
+# 词库分类: 角色扮演
+# 词库描述: 黑神话NPC
+# 词条样例: 灵吉菩萨、龟将、灵狐、猪八戒、火焰山土地、皓斧力士
+# 解析词数: 195
+# 解析异常: 0
+
+百目真人	bai mu zhen ren	126
+百眼魔君	bai yan mo jun	143
+白衣秀士	bai yi xiu shi	195
+百足虫	bai zu chong	106
+璧水金睛兽	bi shui jin jing shou	141
+鳖宝	bie bao	52
+波浪浪	bo lang lang	93
+波里个波	bo li ge bo	105
+波里个浪	bo li ge lang	134
+不白	bu bai	119
+不净	bu jing	118
+不空	bu kong	116
+不能	bu neng	117
+步云鹿	bu yun lu	91
+豺天兵	chai tian bing	2
+辰龙	chen long	171
+赤发鬼	chi fa gui	46
+赤尻马猴	chi kao ma hou	114
+赤髯龙	chi ran long	160
+虫校尉	chong xiao wei	32
+虫羽士	chong yu shi	23
+虫总兵	chong zong bing	104
+穿云鬼	chuan yun gui	48
+翠笠武师	cui li wu shi	187
+大姐	da jie	113
+大圣残躯	da sheng can qu	165
+大石敢当	da shi gan dang	138
+地狼	di lang	129
+地莲精	di lian jing	50
+地罗刹	di luo cha	8
+冻饿鬼	dong e gui	47
+毒敌大王	du di da wang	145
+毒统领	du tong ling	96
+二姐	er jie	112
+二郎显圣真君	er lang xian sheng zhen jun	166
+凤翅将军	feng chi jiang jun	90
+疯虎	feng hu	128
+蝜蝂	fu ban	154
+拂尘道士	fu chen dao shi	27
+干尸	gan shi	63
+牯都督	gu du du	5
+牯护院	gu hu yuan	137
+骨嶙峋	gu lin xun	79
+骨灵精	gu ling jing	66
+骨悚然	gu song ran	65
+广谋	guang mou	135
+广智	guang zhi	136
+龟将	gui jiang	189
+海罗刹	hai luo cha	7
+海上僧	hai shang seng	115
+皓斧力士	hao fu li shi	178
+鹤仙人	he xian ren	182
+黑风大王	hei feng da wang	159
+黑风山土地	hei feng shan tu di	194
+黑手道人	hei shou dao ren	183
+黑熊精	hei xiong jing	161
+红孩儿	hong hai er	140
+红依	hong yi	181
+虎伥	hu chang	127
+虎先锋	hu xian feng	158
+黄风大圣	huang feng da sheng	153
+黄眉	huang mei	148
+黄袍员外	huang pao yuan wai	192
+晦月魔君	hui yue mo jun	144
+火烈烈	huo lie lie	12
+火灵童子	huo ling tong zi	10
+火焰山土地	huo yan shan tu di	180
+火长老	huo zhang lao	6
+疾蝠	ji fu	64
+急如风快如火	ji ru feng kuai ru huo	100
+监院僧	jian yuan seng	56
+焦面鬼王	jiao mian gui wang	41
+戒刀僧	jie dao seng	59
+金池长老	jin chi zhang lao	162
+金甲犀	jin jia xi	92
+亢金龙	kang jin long	152
+亢金星君	kang jin xing jun	151
+傀蛛士	kui zhu shi	38
+狼斥候	lang chi hou	89
+狼刺客	lang ci ke	83
+狼弓手	lang gong shou	85
+狼护法	lang hu fa	42
+狼剑客	lang jian ke	88
+浪里个波	lang li ge bo	133
+浪里个浪	lang li ge lang	121
+狼力士	lang li shi	86
+狼侍卫	lang shi wei	84
+狼校卫	lang xiao wei	87
+老猴子	lao hou zi	168
+老人参精	lao ren shen jing	120
+儡蜱士	lei pi shi	37
+雷长老	lei zhang lao	51
+狸侍长	li shi chang	61
+利爪茧	li zhua jian	21
+灵狐	ling hu	188
+灵吉菩萨	ling ji pu sa	190
+灵虚子	ling xu zi	163
+六妹	liu mei	108
+蚂蜂精	ma feng jing	33
+马天霸	ma tian ba	179
+蜢虫精	meng chong jing	35
+糜道人	mi dao ren	103
+弥勒	mi le	167
+魔将劫波	mo jiang jie bo	123
+魔将莲眼	mo jiang lian yan	125
+魔将妙音	mo jiang miao yin	150
+魔将妄相	mo jiang wang xiang	124
+泥塑金刚	ni su jin gang	40
+牛力士	niu li shi	13
+牛魔王	niu mo wang	175
+牛校卫	niu xiao wei	14
+萍萍	ping ping	177
+琴螂仙	qin lang xian	107
+琴螂幼虫	qin lang you chong	30
+青背龙	qing bei long	149
+青蝠	qing fu	54
+青冉冉	qing ran ran	22
+蜻蜓精	qing ting jing	34
+犬天兵	quan tian bing	3
+三姐	san jie	111
+沙大郎	sha da lang	131
+沙国王父子	sha guo wang fu zi	132
+山匪头子	shan fei tou zi	80
+蛇捕头	she bu tou	24
+蛇司药	she si yao	25
+蛇巡司	she xun si	78
+申猴	shen hou	170
+石苍苍	shi cang cang	69
+石父	shi fu	101
+石敢当	shi gan dang	156
+石磷磷	shi lin lin	70
+石母	shi mu	130
+石双双	shi shuang shuang	67
+石先锋	shi xian feng	157
+石中人	shi zhong ren	193
+石蛛	shi zhu	31
+石子	shi zi	97
+鼠都尉	shu du wei	72
+鼠禁卫	shu jin wei	71
+鼠弩手	shu nu shou	75
+鼠司空	shu si kong	73
+鼠校卫	shu xiao wei	74
+双刀僧	shuang dao seng	55
+水木兽	shui mu shou	95
+四姐	si jie	110
+隼居士	sun ju shi	43
+提炉僧	ti lu seng	58
+天将	tian jiang	1
+跳浪蛟	tiao lang jiao	94
+铁扇公主	tie shan gong zhu	176
+通臂猿猴	tong bi yuan hou	173
+王灵官	wang ling guan	174
+无量蝠	wu liang fu	122
+五妹	wu mei	109
+巫山小妖	wu shan xiao yao	39
+无头僧	wu tou seng	191
+五行战车	wu xing zhan che	102
+小呱呱	xiao gua gua	82
+小黄龙	xiao huang long	146
+小菌君	xiao jun jun	77
+小骊龙	xiao li long	155
+小灵芝精	xiao ling zhi jing	68
+小人参精	xiao ren shen jing	76
+小西天土地	xiao xi tian tu di	185
+小张太子	xiao zhang tai zi	186
+蝎太子	xie tai zi	29
+兴烘掀掀烘兴	xing hong xian xian hong xing	98
+行什	xing shen	9
+戌狗	xu gou	169
+雪僵尸	xue jiang shi	53
+巡山鬼	xun shan gui	49
+鸦香客	ya xiang ke	81
+焰蝠牛侍长	yan fu niu shi chang	15
+炎赫赫	yan he he	11
+夜叉奴	ye cha nu	44
+夜叉王	ye cha wang	139
+阴兵弓手	yin bing gong shou	19
+阴兵黑脸鬼	yin bing hei lian gui	16
+阴兵火牛	yin bing huo niu	18
+阴兵焦尸	yin bing jiao shi	17
+阴兵力士	yin bing li shi	20
+寅虎	yin hu	172
+阴阳鱼	yin yang yu	142
+迎客僧	ying ke seng	57
+鹰天兵	ying tian bing	4
+幽灯鬼	you deng gui	36
+鼬侍郎	you shi lang	62
+御剑道士	yu jian dao shi	28
+袁守城	yuan shou cheng	164
+云里雾雾里云	yun li wu wu li yun	99
+掌灯狱使	zhang deng yu shi	45
+支应僧	zhi ying seng	60
+执杖道士	zhi zhang dao shi	26
+猪八戒	zhu ba jie	184
+紫珠儿	zi zhu er	147

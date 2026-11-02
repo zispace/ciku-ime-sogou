@@ -1,0 +1,76 @@
+# 词库名称: 网游-西游3
+# 词库分类: 其它
+# 词库描述: 《西游3》是由广州狼旗网络公司自主研发的一款2.5D回合制网络游戏
+# 词条样例: 敖广、长安城中、程咬金、催眠咒、滴水成冰、东胜神州
+# 解析词数: 69
+# 解析异常: 0
+
+阿娜尔古丽	a na er gu li	69
+敖广	ao guang	68
+辩弄是非	bian nong shi fei	67
+沧海龙卷	cang hai long juan	66
+插翅南飞	cha chi nan fei	65
+长安城中	chang an cheng zhong	64
+潮音洞	chao yin dong	63
+程咬金	cheng yao jin	62
+催眠咒	cui mian zhou	61
+大仙殿	da xian dian	60
+地点	di dian	56
+地府	di fu	55
+滴水成冰	di shui cheng bing	59
+地藏王	di zang wang	58
+地藏王殿	di zang wang dian	57
+电闪雷鸣	dian shan lei ming	54
+东海龙宫	dong hai long gong	53
+东胜神州	dong sheng shen zhou	52
+东胜神洲	dong sheng shen zhou	51
+兜率宫	dou shuai gong	50
+毒蝎心	du xie xin	49
+法门寺	fa men si	48
+方寸山	fang cun shan	47
+方丈禅房	fang zhang chan fang	46
+风卷残云	feng juan can yun	45
+观音菩萨	guan yin pu sa	44
+护心甲	hu xin jia	43
+技能名称	ji neng ming cheng	42
+迦楼罗	jia lou luo	1
+九重天	jiu chong tian	41
+空空禅师	kong kong chan shi	40
+狂雷暴殛	kuang lei bao ji	39
+流光蝶影	liu guang die ying	38
+龙宫	long gong	37
+迷魂香	mi hun xiang	36
+魔王威力	mo wang wei li	35
+南瞻部洲	nan zhan bu zhou	34
+牛魔王	niu mo wang	33
+女儿国	nv er guo	32
+女儿国王宫	nv er guo wang gong	31
+盘丝洞	pan si dong	30
+盘丝岭	pan si ling	29
+菩提祖师	pu ti zu shi	28
+普陀山	pu tuo shan	27
+千魅妖	qian mei yao	25
+千魔谷	qian mo gu	26
+请君入瓮	qing jun ru weng	22
+青丝盾	qing si dun	24
+青丝殓香	qing si lian xiang	23
+三星洞	san xing dong	21
+师傅	shi fu	20
+狮驼洞	shi tuo dong	19
+狮驼岭	shi tuo ling	18
+狮子咆哮	shi zi pao xiao	17
+锁心咒	suo xin zhou	16
+太上老君	tai shang lao jun	15
+头昏脑胀	tou hun nao zhang	14
+无间地狱	wu jian di yu	13
+五行离火	wu xing li huo	12
+五庄观	wu zhuang guan	11
+西牛贺州	xi niu he zhou	10
+西牛贺洲	xi niu he zhou	9
+仙人灵火	xian ren ling huo	8
+阴风怒号	yin feng nu hao	7
+幽灵噬骨	you ling shi gu	6
+幽冥界	you ming jie	5
+折冲府	zhe chong fu	4
+镇元大仙	zhen yuan da xian	3
+作茧自缚	zuo jian zi fu	2

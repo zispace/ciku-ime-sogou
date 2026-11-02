@@ -1,0 +1,116 @@
+# 词库名称: 侠客行 OL
+# 词库分类: 其它
+# 词库描述: 《侠客行》是上海大承网络公司开发的大型3DMMORPG武侠题材类网络游戏。
+# 词条样例: 方士、大杀四方、六合刀、仙人指路、推刀割喉、状态攻击
+# 解析词数: 109
+# 解析异常: 0
+
+八卦刀	ba gua dao	101
+霸王	ba wang	108
+霸王别姬	ba wang bie ji	71
+百步穿杨箭	bai bu chuan yang jian	9
+白虹贯日	bai hong guan ri	59
+白云出岫	bai yun chu xiu	53
+伴读书童	ban du shu tong	21
+爆裂箭	bao lie jian	41
+背水一战	bei shui yi zhan	2
+闭关修炼	bi guan xiu lian	15
+苍松迎客	cang song ying ke	60
+成就系统	cheng jiu xi tong	13
+冲脉	chong mai	30
+穿心箭	chuan xin jian	50
+大杀四方	da sha si fang	102
+单体攻击	dan ti gong ji	94
+单提攻击	dan ti gong ji	74
+盗墓笔记	dao mu bi ji	27
+帝王诏书	di wang zhao shu	26
+毒龙钻	du long zuan	66
+督脉	du mai	31
+返老还童	fan lao huan tong	87
+方士	fang shi	105
+飞蝗石	fei huang shi	48
+分花拂柳	fen hua fu liu	99
+分叶刺眉	fen ye ci mei	70
+伏魔咒	fu mo zhou	89
+攻击形式	gong ji xing shi	61
+诡步	gui bu	37
+国庆活动	guo qing huo dong	18
+豪侠	hao xia	107
+横扫千军	heng sao qian jun	69
+画龙点睛	hua long dian jing	85
+怀中抱月	huai zhong bao yue	97
+还魂咒	huan hun zhou	79
+回复技能	hui fu ji neng	76
+回马枪	hui ma qiang	72
+惑心咒	huo xin zhou	78
+技能名称	ji neng ming cheng	73
+机缘	ji yuan	40
+剑客	jian ke	109
+坚若磐石	jian ruo pan shi	65
+箭心	jian xin	7
+箭意	jian yi	51
+经八脉	jing ba mai	16
+九天吟凤刺	jiu tian yin feng ci	63
+九转轮回	jiu zhuan lun hui	67
+枯木回春	ku mu hui chun	90
+捆龙咒	kun long zhou	86
+雷火珠	lei huo zhu	46
+力劈华山	li pi hua shan	100
+利刃无双	li ren wu shuang	88
+连珠箭	lian zhu jian	52
+六道轮回	liu dao lun hui	82
+龙象般若功	long xiang bo re gong	83
+六合刀	lu he dao	98
+每日上上签	mei ri shang shang qian	17
+每日送礼	mei ri song li	22
+门派阵法	men pai zhen fa	14
+蔑视苍生	mie shi cang sheng	68
+怒海狂澜	nu hai kuang lan	1
+七星透骨钉	qi xing tou gu ding	47
+青龙出水	qing long chu shui	58
+蜻蜓点水	qing ting dian shui	77
+群体攻击	qun ti gong ji	92
+群体体攻击	qun ti ti gong ji	75
+任脉	ren mai	36
+人心	ren xin	43
+三环套月	san huan tao yue	57
+射日箭	she ri jian	6
+神来之笔	shen lai zhi bi	80
+神农炼气鼎	shen nong lian qi ding	44
+神器毛笔	shen qi mao bi	20
+身轻如燕	shen qing ru yan	81
+时装系统	shi zhuang xi tong	12
+手少阳经	shou shao yang jing	39
+手少阴经	shou shao yin jing	32
+手太阳经	shou tai yang jing	34
+手太阴经	shou tai yin jing	35
+太虚枪	tai xu qiang	64
+天道	tian dao	42
+天天向上	tian tian xiang shang	24
+天外飞仙	tian wai fei xian	4
+天下无贼	tian xia wu zei	28
+铁蒺藜	tie ji li	49
+推刀割喉	tui dao ge hou	95
+万马奔腾	wan ma ben teng	62
+五彩云光帕	wu cai yun guang pa	45
+无限恐怖	wu xian kong bu	25
+无影箭	wu ying jian	8
+仙人指路	xian ren zhi lu	96
+笑傲江湖	xiao ao jiang hu	23
+逍遥步	xiao yao bu	29
+星阵护体	xing zhen hu ti	84
+修行	xiu xing	38
+燕子掠波	yan zi lue bo	54
+夜叉探海	ye cha tan hai	103
+一剑西来	yi jian xi lai	3
+易容系统	yi rong xi tong	11
+以柔克刚	yi rou ke gang	5
+隐者	yin zhe	106
+迎风禅尘	ying feng chan chen	56
+玉进天池	yu jin tian chi	55
+朝阳刀	zhao yang dao	104
+中秋活动	zhong qiu huo dong	19
+昼夜系统	zhou ye xi tong	10
+状态攻击	zhuang tai gong ji	91
+状态技能	zhuang tai ji neng	93
+子母箭	zi mu jian	33

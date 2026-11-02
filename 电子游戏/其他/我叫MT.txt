@@ -1,0 +1,29 @@
+# 词库名称: 我叫MT
+# 词库分类: 其它
+# 词库描述: 我叫MT
+# 词条样例: 哀木涕、美屡、小德、墓尸、三颤、四暗影
+# 解析词数: 22
+# 解析异常: 0
+
+哀木涕	ai mu ti	22
+艾泽拉斯	ai ze la si	2
+暗夜男	an ye nan	6
+大小姐	da xiao jie	13
+呆贼	dai zei	20
+盗贼姑娘	dao zei gu niang	14
+迪奥斯	di ao si	3
+法丝	fa si	16
+劣人	lie ren	19
+美屡	mei lv	15
+墓尸	mu shi	9
+木尸	mu shi	18
+木虱	mu shi	17
+女德	nv de	5
+七彩映画	qi cai ying hua	1
+强力母牛	qiang li mu niu	10
+三颤	san chan	8
+傻馒	sha man	21
+圣光棍骑士团	sheng guang gun qi shi tuan	7
+四暗影	si an ying	4
+桶牛	tong niu	11
+小德	xiao de	12

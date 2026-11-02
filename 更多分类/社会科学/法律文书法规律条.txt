@@ -1,0 +1,198 @@
+# 词库名称: 法律文书法规律条
+# 词库分类: 社科类
+# 词库描述: 搜了一下，关于法律方面的词库不多，而且词量过于单薄。自己建个，词库多用于法律文书，多有个人色彩。慢慢更新中，一些法规律条也会加入。
+# 词条样例: 原审、程序审判、认定、合同书、补充协议
+# 解析词数: 191
+# 解析异常: 0
+
+被告	bei gao	180
+本案争议	ben an zheng yi	134
+本案中的主张	ben an zhong de zhu zhang	167
+驳回	bo hui	183
+补充是事后行为	bu chong shi shi hou xing wei	145
+补充协议	bu chong xie yi	175
+不动产买卖	bu dong chan mai mai	150
+不顾证据真实性与否	bu gu zheng ju zhen shi xing yu fou	23
+不合常理	bu he chang li	161
+不同法律关系的主体	bu tong fa lv guan xi de zhu ti	101
+不相符合	bu xiang fu he	166
+不知情	bu zhi qing	49
+财产查封	cai chan cha feng	47
+裁判	cai pan	34
+查封不动产	cha feng bu dong chan	138
+查封裁定	cha feng cai ding	141
+撤销权法律关系	che xiao quan fa lv guan xi	115
+承担	cheng dan	61
+承担原投资公司的法律义务	cheng dan yuan tou zi gong si de fa lv yi wu	69
+惩罚性赔偿	cheng fa xing pei chang	21
+承接	cheng jie	81
+承接责任公司	cheng jie ze ren gong si	13
+程序审判	cheng xu shen pan	186
+出卖人	chu mai ren	17
+错误认定	cuo wu ren ding	185
+登记	deng ji	82
+第三人	di san ren	95
+独立法人资格	du li fa ren zi ge	72
+独立民事主体	du li min shi zhu ti	6
+独立诉讼	du li su song	2
+独立行使民事权利	du li xing shi min shi quan li	70
+二审	er shen	187
+二审法院	er shen fa yuan	68
+法定案例条件前提下	fa ding an li tiao jian qian ti xia	103
+法律擦边球	fa lv ca bian qiu	32
+法律关系混杂	fa lv guan xi hun za	122
+法律判决认定	fa lv pan jue ren ding	62
+法律文书的大幅论述在于此	fa lv wen shu de da fu lun shu zai yu ci	93
+法律限制和约束	fa lv xian zhi he yue shu	124
+法是规矩的象征	fa shi gui ju de xiang zheng	125
+房地产开发公司	fang di chan kai fa gong si	85
+房屋出卖人	fang wu chu mai ren	14
+房屋交割协议书	fang wu jiao ge xie yi shu	174
+分水岭	fen shui ling	131
+附随义务	fu sui yi wu	51
+改制企业承接改制前企业的债权债务	gai zhi qi ye cheng jie gai zhi qian qi ye de zhai quan zhai wu	74
+公司关联交易法律关系	gong si guan lian jiao yi fa lv guan xi	112
+共同赔偿	gong tong pei chang	60
+公正裁判	gong zheng cai pan	108
+公正审判	gong zheng shen pan	89
+股份	gu fen	11
+规避	gui bi	33
+国家法律	guo jia fa lv	10
+合并审理	he bing shen li	99
+合并审理相关案件	he bing shen li xiang guan an jian	102
+合同成立要件	he tong cheng li yao jian	155
+合同法	he tong fa	4
+合同书	he tong shu	177
+合同约定	he tong yue ding	169
+合资经营公司	he zi jing ying gong si	78
+混杂	hun za	117
+基本利益	ji ben li yi	130
+基本事实	ji ben shi shi	120
+基础书证	ji chu shu zheng	132
+集团企业改制为有限公司	ji tuan qi ye gai zhi wei you xian gong si	76
+鉴此	jian ci	65
+交付的购房款	jiao fu de gou fang kuan	168
+接续	jie xu	27
+纠纷	jiu fen	98
+具体事项	ju ti shi xiang	156
+具有法律上的利害关系的第三人	ju you fa lv shang de li hai guan xi de di san ren	63
+均查明	jun cha ming	54
+开发经营部	kai fa jing ying bu	84
+连带债务责任	lian dai zhai wu ze ren	15
+两个不同主体的脉络十分清楚	liang ge bu tong zhu ti de mai luo shi fen qing chu	73
+两级法院	liang ji fa yuan	118
+漏洞层出	lou dong ceng chu	159
+论理自相矛盾	lun li zi xiang mao dun	44
+落款	luo kuan	151
+买卖双方	mai mai shuang fang	139
+民事案件	min shi an jian	106
+民事纠纷	min shi jiu fen	5
+民事主体	min shi zhu ti	71
+判付利息损失	pan fu li xi sun shi	20
+起诉	qi su	48
+企业改制公司投资法律关系	qi ye gai zhi gong si tou zi fa lv guan xi	113
+签订日期	qian ding ri qi	162
+签字	qian zi	163
+请求	qing qiu	56
+权利义务	quan li yi wu	67
+认定	ren ding	179
+认定法律事实	ren ding fa lv shi shi	43
+认定有效	ren ding you xiao	30
+人民法院	ren min fa yuan	107
+人民法院审判案件	ren min fa yuan shen pan an jian	64
+若干问题的解释	ruo gan wen ti de jie shi	35
+商品房买卖法律关系	shang pin fang mai mai fa lv guan xi	119
+商品房协议书	shang pin fang xie yi shu	176
+尚未处查封状态	shang wei chu cha feng zhuang tai	46
+涉外商品房预售法律关系	she wai shang pin fang yu shou fa lv guan xi	114
+审查	shen cha	190
+审理	shen li	116
+审理一个法律关系	shen li yi ge fa lv guan xi	104
+审判	shen pan	111
+申请人	shen qing ren	181
+申诉状	shen su zhuang	87
+声明	sheng ming	157
+适格主体	shi ge zhu ti	191
+事实不清	shi shi bu qing	121
+实行改制	shi xing gai zhi	77
+施行后	shi xing hou	25
+适用	shi yong	37
+适用法律	shi yong fa lv	184
+适用该司法解释判决	shi yong gai si fa jie shi pan jue	22
+受益	shou yi	8
+受中华人民共和国法律保护	shou zhong hua ren min gong he guo fa lv bao hu	7
+书证	shu zheng	173
+司法解释	si fa jie shi	29
+四方的被告	si fang de bei gao	96
+送达	song da	142
+诉请	su qing	42
+诉求纠纷	su qiu jiu fen	28
+诉讼基础	su song ji chu	41
+诉讼阶段	su song jie duan	24
+诉讼请求	su song qing qiu	182
+诉讼审理	su song shen li	123
+诉讼时效	su song shi xiao	55
+诉讼主体	su song zhu ti	66
+提起诉讼	ti qi su song	57
+通知义务	tong zhi yi wu	50
+投资入股	tou zi ru gu	79
+投资政策	tou zi zheng ce	9
+土地法	tu di fa	26
+推断有理	tui duan you li	16
+推翻	tui fan	126
+退款责任	tui kuan ze ren	59
+完全偏离	wan quan pian li	92
+违法行为	wei fa xing wei	136
+唯一代表	wei yi dai biao	164
+伪造	wei zao	153
+无本之木	wu ben zhi mu	39
+无法廻避	wu fa hui bi	110
+无权协议处置	wu quan xie yi chu zhi	45
+无效协议	wu xiao xie yi	135
+无效约定	wu xiao yue ding	154
+无源之水	wu yuan zhi shui	38
+瑕疵	xia ci	172
+瑕疵证据	xia ci zheng ju	128
+协商	xie shang	165
+协议交割	xie yi jiao ge	137
+协议日期	xie yi ri qi	146
+协议抬头	xie yi tai tou	152
+行使撤销权	xing shi che xiao quan	3
+行政登记效力撤销法律关系	xing zheng deng ji xiao li che xiao fa lv guan xi	109
+虚假证据	xu jia zheng ju	127
+依法登记成立	yi fa deng ji cheng li	75
+依法审理	yi fa shen li	90
+依法条	yi fa tiao	1
+一个案件只审理一个案由	yi ge an jian zhi shen li yi ge an you	105
+一个集合体	yi ge ji he ti	100
+依可查	yi ke cha	83
+一审	yi shen	188
+义务	yi wu	80
+有无效力	you wu xiao li	147
+有限责任	you xian ze ren	58
+原告	yuan gao	178
+原审	yuan shen	189
+原租赁户	yuan zu lin hu	52
+约定	yue ding	160
+约定条款内容	yue ding tiao kuan nei rong	53
+再则	zai ze	19
+债务为由	zhai wu wei you	18
+证据被采纳	zheng ju bei cai na	170
+证据不足	zheng ju bu zu	88
+执法行为	zhi fa xing wei	140
+直接承认	zhi jie cheng ren	31
+直接关联	zhi jie guan lian	133
+执行程序	zhi xing cheng xu	94
+中级人民法院	zhong ji ren min fa yuan	143
+中外合资企业	zhong wai he zi qi ye	12
+主体	zhu ti	149
+主体不符	zhu ti bu fu	148
+主体不同	zhu ti bu tong	144
+主体请求	zhu ti qing qiu	40
+主体资格	zhu ti zi ge	86
+主要条款	zhu yao tiao kuan	158
+主张双倍索赔	zhu zhang shuang bei suo pei	129
+追加	zhui jia	97
+自立案由的中心	zi li an you de zhong xin	91
+最高人民法院	zui gao ren min fa yuan	36
+作为证据使用	zuo wei zheng ju shi yong	171

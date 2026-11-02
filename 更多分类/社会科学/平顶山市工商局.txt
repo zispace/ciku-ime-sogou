@@ -1,0 +1,181 @@
+# 词库名称: 平顶山市工商局
+# 词库分类: 社科类
+# 词库描述: 平顶山市工商局公交科
+# 词条样例: 单机、不休、倒霉、参加
+# 解析词数: 174
+# 解析异常: 0
+
+案件	an jian	86
+案值	an zhi	85
+澳洲	ao zhou	174
+办案	ban an	84
+宝丰	bao feng	82
+宝丰县工商局	bao feng xian gong shang ju	81
+备案	bei an	83
+比较大	bi jiao da	173
+比较多	bi jiao duo	172
+并有机会	bing you ji hui	171
+不出	bu chu	170
+不好说	bu hao shuo	169
+不了	bu liao	168
+不休	bu xiu	167
+参加	can jia	166
+查处商业贿赂	cha chu shang ye hui lu	80
+常绿	chang lv	165
+抽奖	chou jiang	164
+抽样检测	chou yang jian ce	79
+抽样检验	chou yang jian yan	78
+初级中学	chu ji zhong xue	77
+传一个	chuan yi ge	163
+大案要案	da an yao an	73
+打击传销	da ji chuan xiao	75
+大礼包	da li bao	162
+单机	dan ji	161
+当事人	dang shi ren	76
+党组书记局长陶洪臻	dang zu shu ji ju zhang tao hong zhen	31
+倒霉	dao mei	160
+地方保护主义	di fang bao hu zhu yi	74
+电视	dian shi	159
+钓鱼	diao yu	158
+叮当响	ding dang xiang	157
+法律法规	fa lv fa gui	72
+法律适用覆盖率	fa lv shi yong fu gai lv	70
+反不正当竞争法	fan bu zheng dang jing zheng fa	71
+凡购	fan gou	156
+房地产	fang di chan	155
+方片	fang pian	154
+房屋	fang wu	153
+副局长仝万鎏	fu ju zhang tong wan liu	30
+副局长魏亚彬	fu ju zhang wei ya bin	24
+赶快	gan kuai	152
+各县市分局	ge xian shi fen ju	67
+公平交易科	gong ping jiao yi ke	69
+工商管理	gong shang guan li	151
+工商局	gong shang ju	150
+工商行政管理	gong shang xing zheng guan li	149
+规范直销	gui fan zhi xiao	66
+国家工商局	guo jia gong shang ju	68
+好牌	hao pai	148
+好玩	hao wan	147
+华府	hua fu	146
+回馈	hui kui	145
+获得	huo de	144
+活动	huo dong	143
+纪检组长王诺玲	ji jian zu chang wang nuo ling	23
+假冒伪劣	jia mao wei lie	58
+郏县	jia xian	60
+郏县工商局	jia xian gong shang ju	59
+监督管理	jian du guan li	63
+监督检查	jian du jian cha	62
+建华	jian hua	142
+轿车	jiao che	141
+交易量	jiao yi liang	140
+结案	jie an	65
+接受商业贿赂	jie shou shang ye hui lu	36
+结束	jie shu	139
+金品质	jin pin zhi	138
+禁止传销条例	jin zhi chuan xiao tiao li	64
+经检大队	jing jian da dui	61
+经检支队	jing jian zhi dui	12
+经营	jing ying	137
+开发	kai fa	136
+开发分局	kai fa fen ju	57
+开展治理商业贿赂专项工作	kai zhan zhi li shang ye hui lu zhuan xiang gong zuo	56
+客户	ke hu	135
+可以	ke yi	134
+科长	ke zhang	133
+空调	kong tiao	132
+冷暖	leng nuan	131
+立案	li an	55
+李科长	li ke zhang	130
+刘涛	liu tao	129
+流通领域	liu tong ling yu	53
+垄断行业	long duan hang ye	54
+鲁山	lu shan	52
+鲁山县工商局	lu shan xian gong shang ju	51
+马东	ma dong	128
+马上	ma shang	127
+吗至于	ma zhi yu	126
+马梓裕	ma zi yu	125
+买入	mai ru	124
+名贵	ming gui	123
+哪有	na you	122
+内资	nei zi	49
+你看	ni kan	121
+你在家	ni zai jia	120
+年月日	nian yue ri	50
+牛市	niu shi	119
+农业	nong ye	118
+平顶山市	ping ding shan shi	117
+平顶山市工商局	ping ding shan shi gong shang ju	48
+平顶山市工商局公交科	ping ding shan shi gong shang ju gong jiao ke	47
+平顶山市工商行政管理局	ping ding shan shi gong shang xing zheng guan li ju	40
+平工商处号	ping gong shang chu hao	46
+奇才	qi cai	116
+前两天	qian liang tian	115
+穷的	qiong de	114
+汝州	ru zhou	45
+汝州市工商局	ru zhou shi gong shang ju	44
+三个月	san ge yue	113
+删除	shan chu	112
+商业贿赂	shang ye hui lu	41
+涉案金额	she an jin e	43
+奢华梦	she hua meng	111
+涉嫌接受商业贿赂	she xian jie shou shang ye hui lu	37
+涉嫌实施商业贿赂	she xian shi shi shang ye hui lu	33
+省工商局	sheng gong shang ju	39
+是不是	shi bu shi	110
+石龙分局	shi long fen ju	34
+石龙区	shi long qu	35
+食品有限公司	shi pin you xian gong si	38
+实施商业贿赂	shi shi shang ye hui lu	32
+市治理商业贿赂办公室	shi zhi li shang ye hui lu ban gong shi	42
+双丰	shuang feng	109
+桃花源	tao hua yuan	108
+体南工商所	ti nan gong shang suo	28
+天下	tian xia	107
+投诉举报	tou su ju bao	29
+外资	wai zi	27
+卫东	wei dong	106
+为什么	wei shen me	105
+问鼎	wen ding	104
+我给你	wo gei ni	103
+我看	wo kan	102
+舞钢	wu gang	26
+舞钢市工商局	wu gang shi gong shang ju	25
+无所谓	wu suo wei	101
+吴天宝	wu tian bao	100
+显示	xian shi	99
+消费者	xiao fei zhe	22
+消费者权益保护法	xiao fei zhe quan yi bao hu fa	20
+小户型	xiao hu xing	98
+小游戏	xiao you xi	97
+新华分局	xin hua fen ju	19
+虚假宣传	xu jia xuan chuan	21
+要买	yao mai	96
+液晶	ye jing	95
+叶县	ye xian	17
+叶县工商局	ye xian gong shang ju	16
+应该	ying gai	94
+游戏	you xi	93
+有限公司	you xian gong si	15
+月报表	yue bao biao	18
+湛河分局	zhan he fen ju	7
+湛河区	zhan he qu	92
+知道了	zhi dao le	91
+执法办案	zhi fa ban an	10
+执法人员	zhi fa ren yuan	9
+执法责任制	zhi fa ze ren zhi	8
+支行	zhi hang	90
+治贿办	zhi hui ban	6
+治理商业贿赂	zhi li shang ye hui lu	5
+直销管理条例	zhi xiao guan li tiao li	2
+直销企业	zhi xiao qi ye	3
+重大线索	zhong da xian suo	11
+周报表	zhou bao biao	14
+专项工作	zhuan xiang gong zuo	4
+专业分局	zhuan ye fen ju	1
+桌面	zhuo mian	89
+自查自纠	zi cha zi jiu	13
+走好	zou hao	88
+租赁	zu lin	87

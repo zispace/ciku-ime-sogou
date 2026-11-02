@@ -1,0 +1,190 @@
+# 词库名称: 外国作家名录
+# 词库分类: 社科类
+# 词库描述: 翻译过来的名字打错了也不好啊~
+# 词条样例: 福塞尔、利特、博尔赫斯、波伏娃、赤军长胜
+# 解析词数: 183
+# 解析异常: 0
+
+阿尔多诺	a er duo nuo	183
+艾特玛托夫	ai te ma tuo fu	182
+安安	an an	181
+安德鲁	an de lu	108
+安徒生	an tu sheng	180
+奥布赖恩	ao bu lai en	5
+奥斯汀	ao si ting	63
+奥威尔	ao wei er	53
+巴尔扎克	ba er zha ke	179
+保罗	bao luo	178
+本特利	ben te li	175
+彼利梅尔	bi li mei er	173
+别利亚耶夫	bie li ya ye fu	169
+博尔赫斯	bo er he si	172
+波伏娃	bo fu wa	170
+博尼什	bo ni shen	89
+波娃	bo wa	25
+布尔加科夫	bu er jia ke fu	171
+布莱希特	bu lai xi te	176
+布雷登	bu lei deng	73
+柴田炼三郎	chai tian lian san lang	168
+车尔尼雪夫斯基	che er ni xue fu si ji	167
+赤川次郎	chi chuan ci lang	166
+赤军长胜	chi jun zhang sheng	165
+川端康成	chuan duan kang cheng	164
+茨威格	ci wei ge	160
+崔西西克曼	cui xi xi ke man	163
+村上春树	cun shang chun shu	162
+村上龙	cun shang long	161
+大江健三郎	da jiang jian san lang	159
+大仲马	da zhong ma	158
+德莱塞	de lai se	157
+德里达	de li da	156
+德米勒	de mi le	67
+狄更斯	di geng si	155
+渡边淳一	du bian chun yi	154
+杜拉斯	du la si	151
+朵丽丝	duo li si	153
+法捷耶夫	fa jie ye fu	149
+凡尔纳	fan er na	2
+菲兹杰拉德	fei zi jie la de	148
+福柯	fu ke	72
+福莱特	fu lai te	107
+福塞尔	fu sai er	177
+盖瑞金德	gai rui jin de	147
+冈恩	gang en	139
+高尔基	gao er ji	146
+歌德	ge de	145
+格拉斯	ge la si	144
+格里森姆	ge li sen mu	7
+葛里耶	ge li ye	140
+谷崎润一郎	gu qi run yi lang	143
+果戈里	guo ge li	142
+果戈理	guo ge li	141
+哈代	ha dai	127
+哈里	ha li	16
+哈里斯	ha li si	28
+哈维尔	ha wei er	138
+海明威	hai ming wei	137
+赫拉	he la	135
+荷马	he ma	136
+横光利一	heng guang li yi	131
+亨利	heng li	133
+华顿	hua dun	11
+华莱士	hua lai shi	128
+霍甫曼	huo fu man	130
+霍华	huo hua	95
+霍桑	huo sang	129
+吉本芭娜娜	ji ben ba na na	126
+吉卜林	ji bo lin	119
+纪伯伦	ji bo lun	125
+纪德	ji de	124
+加德纳	jia de na	123
+加缪	jia miu	122
+嘉伍德	jia wu de	116
+芥川龙之介	jie chuan long zhi jie	121
+金河仁	jin he ren	120
+金圣钟	jin sheng zhong	118
+君特	jun te	117
+卡尔麦	ka er mai	115
+卡尔维诺	ka er wei nuo	114
+卡夫卡	ka fu ka	113
+卡特兰	ka te lan	104
+凯隆琳	kai long lin	112
+科尔顿	ke er dun	110
+科克	ke ke	92
+克莱顿	ke lai dun	76
+克里斯托弗	ke li si tuo fu	109
+孔萨利克	kong sa li ke	106
+库克	ku ke	111
+奎恩	kui en	105
+莱蒙特	lai meng te	103
+莱辛	lai xin	152
+蓝伯	lan bo	91
+兰斯洛	lan si luo	102
+劳伦斯	lao lun si	101
+勒布朗	le bu lang	86
+李靳	li jin	100
+里柯克	li ke ke	98
+李柯克	li ke ke	99
+里普利	li pu li	14
+利特	li te	174
+琳达	lin da	96
+琳德	lin de	134
+林赛	lin sai	55
+卢梭	lu suo	97
+露意丝茜	lu yi si qian	94
+略萨	lue sa	88
+罗宾	luo bin	93
+罗宾斯	luo bin si	87
+罗歇	luo xie	90
+马尔克斯	ma er ke si	85
+玛姬	ma ji	79
+马克	ma ke	84
+马里奥	ma li ao	82
+迈克尔	mai ke er	77
+麦克科密克	mai ke ke mi ke	4
+毛姆	mao mu	75
+梅里美	mei li mei	78
+米勒	mi le	132
+米切尔	mi qie er	80
+米特罗欣	mi te luo xin	70
+缪塞	miu sai	74
+莫泊桑	mo bo sang	71
+纳雷安安	na lei an an	65
+内尔森	nei er sen	68
+尼采	ni cai	66
+欧亨利	ou heng li	64
+帕乌斯托夫斯基	pa wu si tuo fu si ji	62
+普雷沃	pu lei wo	60
+普列姆昌德	pu lie mu chang de	59
+蒲宁	pu ning	61
+普希金	pu xi jin	58
+普佐	pu zuo	81
+契诃夫	qi he fu	57
+乔安娜	qiao an na	56
+乔治	qiao zhi	54
+润一郎	run yi lang	51
+萨尔瓦多	sa er wa duo	52
+萨冈	sa gang	50
+三岛由纪夫	san dao you ji fu	49
+莎士比亚	sha shi bi ya	48
+山冈庄八	shan gang zhuang ba	47
+施笃姆	shi du mu	46
+史华菊	shi hua ju	69
+施赖勃	shi lai bo	150
+史奈德	shi nai de	36
+施瓦布	shi wa bu	45
+水上勉	shui shang mian	44
+斯蒂尔	si di er	41
+斯蒂芬	si di fen	40
+斯蒂文森	si di wen sen	38
+司各特	si ge te	35
+司马辽太郎	si ma liao tai lang	43
+司汤达	si tang da	42
+斯托夫人	si tuo fu ren	37
+斯威夫特	si wei fu te	39
+泰戈尔	tai ge er	34
+田中芳树	tian zhong fang shu	33
+屠格涅夫	tu ge nie fu	32
+吐温	tu wen	83
+托尔金	tuo er jin	31
+托尔斯泰	tuo er si tai	30
+托马斯	tuo ma si	29
+陀思妥耶夫斯基	tuo si tuo ye fu si ji	27
+维多莉亚荷特	wei duo li ya he te	1
+西格尔	xi ge er	20
+西蒙	xi meng	26
+西默尔	xi mo er	24
+希区柯克	xi qu ke ke	23
+夏目漱石	xia mu shu shi	22
+显克微支	xian ke wei zhi	21
+谢尔登	xie er deng	19
+谢尔顿	xie er dun	18
+亚历克斯	ya li ke si	17
+亚历山德拉	ya li shan de la	15
+亚米契斯	ya mi qi si	13
+易卜生	yi bu sheng	9
+伊迪丝	yi di si	12
+伊夫	yi fu	10
+雨果	yu guo	8
+约瑟夫	yue se fu	6
+左拉	zuo la	3

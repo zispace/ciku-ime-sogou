@@ -1,0 +1,183 @@
+# 词库名称: 编辑工作词汇
+# 词库分类: 广告传媒
+# 词库描述: 编辑日常工作常用词汇
+# 词条样例: 稿签、审稿、校样、点校、清样、作者代理商协会
+# 解析词数: 176
+# 解析异常: 0
+
+矮脚鸡图书公司	ai jiao ji tu shu gong si	39
+版权所有不得翻印	ban quan suo you bu de fan yin	108
+版权转让	ban quan zhuan rang	61
+班坦图书公司	ban tan tu shu gong si	38
+报道报导	bao dao bao dao	145
+背景读物	bei jing du wu	48
+北京国际图书博览会	bei jing guo ji tu shu bo lan hui	27
+贝塔斯曼出版集团	bei ta si man chu ban ji tuan	25
+编年史	bian nian shi	85
+编译	bian yi	141
+伯尔尼公约	bo er ni gong yue	26
+波伦亚儿童书展	bo lun ya er tong shu zhan	5
+补充卷	bu chong juan	89
+补遗	bu yi	140
+唱校	chang xiao	168
+畅销书	chang xiao shu	24
+重版书目	chong ban shu mu	46
+出版协议	chu ban xie yi	117
+出血图	chu xie tu	10
+丛谈	cong tan	99
+大不列颠图书馆	da bu lie dian tu shu guan	15
+大众市场纸皮书版式	da zhong shi chang zhi pi shu ban shi	120
+档案	dang an	66
+档案纸	dang an zhi	67
+导游手册	dao you shou ce	43
+地方志	di fang zhi	84
+地图册	di tu ce	58
+典故	dian gu	107
+典籍	dian ji	93
+点校	dian xiao	165
+订单回复语	ding dan hui fu yu	78
+订购购书单	ding gou gou shu dan	45
+二校	er xiao	170
+分类	fen lei	60
+封底	feng di	44
+风景画集	feng jing hua ji	113
+附录	fu lu	70
+附图	fu tu	147
+改字	gai zi	103
+高等读物	gao deng du wu	131
+高级研究专著	gao ji yan jiu zhuan zhu	130
+稿签	gao qian	175
+格言	ge yan	72
+给印刷厂预付款	gei yin shua chang yu fu kuan	126
+给造纸商预付款	gei zao zhi shang yu fu kuan	127
+给作者预付款	gei zuo zhe yu fu kuan	128
+古代手稿	gu dai shou gao	91
+古代字书	gu dai zi shu	92
+古籍	gu ji	94
+古诗集	gu shi ji	90
+广告成本	guang gao cheng ben	123
+广告样本	guang gao yang ben	124
+光盘图书数据库	guang pan tu shu shu ju ku	3
+航空图	hang kong tu	121
+航行图	hang xing tu	122
+核红	he hong	164
+黑白插图	hei bai cha tu	14
+黑体	hei ti	6
+后记	hou ji	119
+画册	hua ce	114
+回忆录	hui yi lu	97
+会议论文集	hui yi lun wen ji	62
+基本版税	ji ben ban shui	31
+基本参考书	ji ben can kao shu	32
+基本色	ji ben se	33
+基础读物	ji chu du wu	34
+加色法	jia se fa	139
+简易本节本	jian yi ben jie ben	155
+校对	jiao dui	173
+校样	jiao yang	166
+胶粘装订	jiao zhan zhuang ding	138
+胶粘装订联动线	jiao zhan zhuang ding lian dong xian	137
+禁书	jin shu	40
+警句	jing ju	71
+惊险小说	jing xian xiao shuo	125
+酒精湿润	jiu jing shi run	112
+绝版	jue ban	77
+蓝白	lan bai	8
+历书	li shu	104
+廉价图书	lian jia tu shu	35
+论集	lun ji	96
+毛校	mao xiao	172
+美国出版商协会	mei guo chu ban shang xie hui	160
+美国书商协会	mei guo shu shang xie hui	159
+美国书展	mei guo shu zhan	28
+名言集	ming yan ji	98
+内容提要	nei rong ti yao	20
+年报	nian bao	80
+年鉴	nian jian	105
+拍卖	pai mai	57
+起脊	qi ji	47
+启蒙读物	qi meng du wu	157
+青少年读物	qing shao nian du wu	136
+清样	qing yang	162
+全部出版权	quan bu chu ban quan	109
+热门书	re men shu	142
+入门手册	ru men shou ce	42
+入门书	ru men shu	156
+三校	san xiao	169
+晒图纸	shai tu zhi	9
+上封面	shang feng mian	69
+审稿	shen gao	174
+视听资料	shi ting zi liao	56
+书刊印刷	shu kan yin shua	4
+私人收藏本	si ren shou cang ben	101
+缩略语词典	suo lue yu ci dian	158
+特价图书	te jia tu shu	36
+题署本	ti shu ben	51
+提要	ti yao	153
+条形码	tiao xing ma	37
+铜版纸	tong ban zhi	63
+图书工业交流会	tu shu gong ye jiao liu hui	19
+图书馆协会	tu shu guan xie hui	115
+图书简介	tu shu jian jie	7
+图书贸易培训中心	tu shu mao yi pei xun zhong xin	22
+图书征订单	tu shu zheng ding dan	116
+网纹传墨辊	wang wen chuan mo gun	86
+未出版	wei chu ban	76
+文稿代理人	wen gao dai li ren	118
+文献集	wen xian ji	65
+文选	wen xuan	95
+文选诗集	wen xuan shi ji	73
+文摘本	wen zhai ben	150
+文摘通报	wen zhai tong bao	152
+文摘杂志	wen zhai za zhi	151
+无名经典著作	wu ming jing dian zhu zuo	79
+下稿	xia gao	163
+橡皮布	xiang pi bu	12
+橡皮布滚筒	xiang pi bu gun tong	11
+新书预告	xin shu yu gao	81
+星号	xing hao	59
+选集	xuan ji	74
+学术论文	xue shu lun wen	148
+学位论文	xue wei lun wen	149
+言行录	yan xing lu	87
+样书	yang shu	132
+轶事集	yi shi ji	88
+艺术纸	yi shu zhi	64
+异文本	yi wen ben	102
+一校	yi xiao	171
+引文	yin wen	106
+英国书商协会	ying guo shu shang xie hui	49
+幼儿读物	you er du wu	30
+幼儿识字卡	you er shi zi ka	29
+预付版税	yu fu ban shui	134
+预付稿酬	yu fu gao chou	135
+预付款	yu fu kuan	129
+语录	yu lu	100
+预签合同	yu qian he tong	133
+预售样书模拟本	yu shou yang shu mo ni ben	13
+寓言	yu yan	110
+在版丛书	zai ban cong shu	143
+暂无货	zan wu huo	75
+摘要	zhai yao	154
+折页	zhe ye	146
+纸皮非小说版	zhi pi fei xiao shuo ban	23
+仲裁	zhong cai	68
+终校	zhong xiao	167
+竹简	zhu jian	41
+注解	zhu jie	82
+注释	zhu shi	83
+传记	zhuan ji	16
+装订	zhuang ding	18
+装订厂	zhuang ding chang	1
+装订工人	zhuang ding gong ren	2
+装订机械	zhuang ding ji xie	17
+字典纸	zi dian zhi	21
+自动照相排版	zi dong zhao xiang pai ban	50
+自著丛书	zi zhu cong shu	54
+自传	zi zhuan	52
+组稿	zu gao	176
+组稿编辑	zu gao bian ji	144
+作者	zuo zhe	55
+作者代理商协会	zuo zhe dai li shang xie hui	161
+作者购书权	zuo zhe gou shu quan	53
+作者授权和收款协会	zuo zhe shou quan he shou kuan xie hui	111

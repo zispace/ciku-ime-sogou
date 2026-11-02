@@ -1,0 +1,72 @@
+# 词库名称: 再生产与流通名词
+# 词库分类: 社科类
+# 词库描述: 再生产与流通名词
+# 词条样例: 交换过程、供求规律、资本循环、资本主义再生产的周期性、个别资本
+# 解析词数: 65
+# 解析异常: 0
+
+艾奇渥斯盒状图	ai qi wo si he zhuang tu	10
+产品交换	chan pin jiao huan	62
+充分就业	chong fen jiu ye	3
+纯粹流通费用	chun cui liu tong fei yong	20
+个别资本	ge bie zi ben	50
+更新改造投资	geng xin gai zao tou zi	32
+供求规律	gong qiu gui lv	61
+固定资本	gu ding zi ben	31
+固定资本更新	gu ding zi ben geng xin	33
+固定资金	gu ding zi jin	26
+国民收入的循环流转	guo min shou ru de xun huan liu zhuan	5
+横向短缺	heng xiang duan que	7
+宏观不平衡	hong guan bu ping heng	9
+货币资本	huo bi zi ben	57
+简单再生产	jian dan zai sheng chan	44
+交换	jiao huan	64
+交换过程	jiao huan guo cheng	63
+经济风险	jing ji feng xian	16
+经济起飞	jing ji qi fei	12
+经济危机	jing ji wei ji	17
+就业结构	jiu ye jie gou	4
+扩大再生产	kuo da zai sheng chan	47
+劳动力再生产	lao dong li zai sheng chan	41
+劳动期间	lao dong qi jian	19
+流动资本	liu dong zi ben	30
+流动资金	liu dong zi jin	25
+流通	liu tong	24
+流通费用	liu tong fei yong	22
+流通过程	liu tong guo cheng	60
+流通时间	liu tong shi jian	23
+流通资本	liu tong zi ben	59
+内含扩大再生产	nei han kuo da zai sheng chan	45
+膨胀缺口和紧缩缺口	peng zhang que kou he jin suo que kou	13
+契约曲线	qi yue qu xian	11
+商品输出	shang pin shu chu	15
+商品资本	shang pin zi ben	55
+社会生产两大部类	she hui sheng chan liang da bu lei	48
+社会主义待业	she hui zhu yi dai ye	1
+社会资本	she hui zi ben	49
+社会资本再生产	she hui zi ben zai sheng chan	53
+社会总产品	she hui zong chan pin	51
+社会总劳动	she hui zong lao dong	52
+生产关系再生产	sheng chan guan xi zai sheng chan	42
+生产时间	sheng chan shi jian	18
+生产性流通费用	sheng chan xing liu tong fei yong	21
+生产资本	sheng chan zi ben	56
+失业	shi ye	2
+私人资本	si ren zi ben	29
+外延扩大再生产	wai yan kuo da zai sheng chan	46
+微观不平衡	wei guan bu ping heng	8
+无形损耗	wu xing sun hao	36
+物质资料再生产	wu zhi zi liao zai sheng chan	43
+有形损耗	you xing sun hao	35
+再生产	zai sheng chan	40
+再生产与流通	zai sheng chan yu liu tong	65
+折旧	zhe jiu	34
+资本输出	zi ben shu chu	14
+资本循环	zi ben xun huan	58
+资本周转	zi ben zhou zhuan	39
+资本周转时间	zi ben zhou zhuan shi jian	37
+资本周转速度	zi ben zhou zhuan su du	38
+资本主义再生产的周期性	zi ben zhu yi zai sheng chan de zhou qi xing	54
+资金循环	zi jin xun huan	28
+资金周转	zi jin zhou zhuan	27
+纵向短缺	zong xiang duan que	6

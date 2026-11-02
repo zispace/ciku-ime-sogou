@@ -1,0 +1,97 @@
+# 词库名称: 枪械术语
+# 词库分类: 军事类
+# 词库描述: 枪械术语 、枪械零部件、枪弹三部分
+# 词条样例: 步枪、半自动步枪、短自动步枪、榴弹枪
+# 解析词数: 90
+# 解析异常: 0
+
+扳机	ban ji	47
+扳机簧	ban ji huang	26
+扳机轴	ban ji zhou	34
+半自动步枪	ban zi dong bu qiang	85
+保险机构	bao xian ji gou	22
+闭所机构	bi suo ji gou	21
+表尺	biao chi	71
+表尺座	biao chi zuo	65
+不到位保险	bu dao wei bao xian	49
+步枪	bu qiang	87
+冲锋枪	chong feng qiang	82
+传火孔	chuan huo kong	1
+单发阻铁	dan fa zu tie	52
+单发阻铁簧	dan fa zu tie huang	29
+弹壳	dan ke	5
+弹头	dan tou	6
+弹匣	dan xia	46
+弹匣扣	dan xia kou	45
+弹匣扣簧	dan xia kou huang	25
+导气箍	dao qi gu	67
+底火	di huo	4
+短自动步枪	duan zi dong bu qiang	83
+发射机构	fa she ji gou	23
+发射药	fa she yao	2
+复进簧	fu jin huang	31
+复进机构	fu jin ji gou	20
+高射机枪	gao she ji qiang	77
+高压弹	gao ya tan	10
+活塞	huo sai	63
+活塞簧	huo sai huang	27
+活塞座	huo sai zuo	64
+火药	huo yao	3
+击锤	ji chui	54
+击锤簧	ji chui huang	32
+击发机构	ji fa ji gou	24
+机框	ji kuang	56
+机枪	ji qiang	80
+机枪弹	ji qiang dan	13
+机枪曳光弹	ji qiang ye guang dan	12
+机体	ji ti	58
+机头	ji tou	59
+机匣	ji xia	68
+击针	ji zhen	38
+击针销	ji zhen xiao	37
+舰用机枪	jian yong ji qiang	76
+节套体	jie tao ti	40
+狙击步枪	ju ji bu qiang	84
+快慢机	kuai man ji	50
+拉壳钩	la ke gou	36
+拉壳钩销	la ke gou xiao	35
+连发机	lian fa ji	48
+连发阻铁	lian fa zu tie	51
+连发阻铁簧	lian fa zu tie huang	28
+榴弹枪	liu dan qiang	74
+瞄准系统	miao zhun xi tong	19
+普通弹	pu tong tan	15
+枪弹	qiang dan	17
+枪管	qiang guan	69
+枪机	qiang ji	61
+枪机框	qiang ji kuang	57
+枪榴弹	qiang liu dan	8
+枪身	qiang shen	41
+枪闩	qiang shuan	55
+枪托	qiang tuo	44
+枪械分类	qiang xie fen lei	89
+枪械零部件	qiang xie ling bu jian	73
+枪械术语	qiang xie shu yu	90
+强装药弹	qiang zhuang yao tan	11
+轻机枪	qing ji qiang	79
+上护盖	shang hu gai	43
+手枪	shou qiang	88
+手枪弹	shou qiang dan	9
+调节塞	tiao jie sai	62
+通条	tong tiao	33
+突击步枪	tu ji bu qiang	75
+微声冲锋枪	wei sheng chong feng qiang	81
+无壳弹	wu ke tan	7
+下护手	xia hu shou	42
+消焰器	xiao yan qi	39
+曳光弹	ye guang dan	14
+照门	zhao men	70
+重机枪	zhong ji qiang	78
+准星	zhun xing	72
+准星座	zhun xing zuo	66
+子弹	zi dan	16
+自动步枪	zi dong bu qiang	86
+自动方式	zi dong fang shi	18
+自动机	zi dong ji	60
+阻铁	zu tie	53
+阻铁簧	zu tie huang	30

@@ -1,0 +1,59 @@
+# 词库名称: 电力工人常用语
+# 词库分类: 军事类
+# 词库描述: 好
+# 词条样例: 电杆、变压器、条例、电力法规、包箍
+# 解析词数: 52
+# 解析异常: 0
+
+安全带	an quan dai	6
+包箍	bao gu	37
+保险丝	bao xian si	10
+变压器	bian ya qi	41
+城区	cheng qu	47
+打印机	da yin ji	42
+单联碗头	dan lian wan tou	26
+低压进线柜	di ya jin xian gui	23
+电杆	dian gan	46
+电缆头	dian lan tou	25
+电力法规	dian li fa gui	38
+电容柜	dian rong gui	21
+镀锌台架	du xin tai jia	16
+多功能电子表多功能电子表	duo gong neng dian zi biao duo gong neng dian zi biao	7
+钢并沟线夹	gang bing gou xian jia	31
+高压熔丝	gao ya rong si	24
+高压验电器	gao ya yan dian qi	2
+弓形支架	gong xing zhi jia	17
+管理制度	guan li zhi du	40
+横档	heng dang	36
+蝴蝶瓷瓶	hu die ci ping	27
+江陵电业有限公司	jiang ling dian ye you xian gong si	51
+脚扣	jiao kou	5
+接地棒接地线	jie di bang jie di xian	4
+接地扁铁	jie di bian tie	14
+荆州市	jing zhou shi	50
+绝缘靴子绝缘手套	jue yuan xue zi jue yuan shou tao	1
+绝缘罩	jue yuan zhao	11
+馈线柜	kui xian gui	22
+拉棒	la bang	19
+拉盘	la pan	20
+拉线	la xian	18
+拉线绝缘子	la xian jue yuan zi	13
+拉闸限电	la zha xian dian	3
+铝并沟线夹	lv bing gou xian jia	32
+耐张线夹	nai zhang xian jia	12
+欧阳为佳	ou yang wei jia	48
+墙档	qiang dang	15
+球头挂环	qiu tou gua huan	29
+三相三线三相三线	san xiang san xian san xiang san xian	9
+三相四线	san xiang si xian	8
+条例	tiao li	39
+铁塔	tie ta	43
+铜鼻子	tong bi zi	34
+铜铝鼻子	tong lv bi zi	33
+线路	xian lu	44
+楔形线夹	xie xing xian jia	28
+薛青松	xue qing song	52
+责任有限公司	ze ren you xian gong si	45
+针式瓷瓶	zhen shi ci ping	35
+直角挂板	zhi jiao gua ban	30
+朱虎	zhu hu	49

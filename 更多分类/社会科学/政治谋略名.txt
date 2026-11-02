@@ -1,0 +1,165 @@
+# 词库名称: 政治谋略名
+# 词库分类: 军事类
+# 词库描述: 政治谋略名词
+# 词条样例: 计保太子、计废太子、大度得心、不拒而绝
+# 解析词数: 158
+# 解析异常: 0
+
+安抚息乱	an fu xi luan	119
+扮猪吃虎	ban zhu chi hu	95
+抱尸复仇	bao shi fu chou	85
+卑词推奖	bei ci tui jiang	73
+杯酒释兵权	bei jiu shi bing quan	87
+避嫌释疑	bi xian shi yi	1
+比喻说王	bi yu shuo wang	132
+编歌感王	bian ge gan wang	15
+辨欢识假	bian huan shi jia	2
+卞庄刺虎	bian zhuang ci hu	151
+不富难以为仁	bu fu nan yi wei ren	146
+不拒而绝	bu ju er jue	145
+长袖善舞	chang xiu shan wu	143
+乘势破敌	cheng shi po di	45
+持物以正	chi wu yi zheng	52
+处变不惊	chu bian bu jing	123
+楚材晋用	chu cai jin yong	13
+垂钓得相位	chui diao de xiang wei	77
+寸步不让	cun bu bu rang	152
+打草惊蛇	da cao jing she	124
+大度得心	da du de xin	154
+大勇若怯	da yong ruo qie	153
+钓誉篡汉	diao yu cuan han	78
+二桃杀三士	er tao sha san shi	155
+房谋杜断	fang mou du duan	89
+抚结士人	fu jie shi ren	96
+割地免祸	ge di mian huo	23
+割发警军	ge fa jing jun	22
+攻心计	gong xin ji	100
+郭进用仇	guo jin yong chou	49
+护唇留齿	hu chun liu chi	98
+怀柔保边	huai rou bao bian	103
+怀柔之计	huai rou zhi ji	104
+还尸弱齐	huan shi ruo qi	99
+贿破合纵	hui po he zong	47
+计保太子	ji bao tai zi	148
+计废太子	ji fei tai zi	149
+计验他人	ji yan ta ren	147
+假痴不癫	jia chi bu dian	31
+嫁祸于人	jia huo yu ren	8
+将安则胜	jiang an ze sheng	66
+矫枉过正	jiao wang guo zheng	35
+借力护九鼎	jie li hu jiu ding	43
+借艇割禾	jie ting ge he	44
+结之以信	jie zhi yi xin	51
+居安思危	ju an si wei	71
+拒礼吃理	ju li chi li	86
+绝缨之计	jue ying zhi ji	50
+快刀斩乱麻	kuai dao zhan luan ma	102
+礼贤下士	li xian xia shi	131
+利用矛盾	li yong mao dun	92
+敛翼待时	lian yi dai shi	36
+论功行赏	lun gong xing shang	118
+落井下石	luo jing xia shi	20
+盟誓防变	meng shi fang bian	11
+明察励臣	ming cha li chen	82
+明升暗降	ming sheng an jiang	81
+明知故昧	ming zhi gu mei	80
+谋求保护	mou qiu bao hu	41
+牧童充王	mu tong chong wang	75
+迫其不已	po qi bu yi	74
+巧辩释疑	qiao bian shi yi	128
+巧策两全	qiao ce liang quan	126
+敲山震虎	qiao shan zhen hu	6
+巧语抑怒	qiao yu yi nu	129
+巧制小人	qiao zhi xiao ren	127
+亲而离之	qin er li zhi	69
+亲听考绩	qin ting kao ji	68
+擒贼擒王	qin zei qin wang	4
+轻财重籍	qing cai zhong ji	59
+曲意逢迎	qu yi feng ying	114
+群策群力	qun ce qun li	9
+杀妻求将	sha qi qiu jiang	111
+杀使招降	sha shi zhao xiang	110
+善纳谏言	shan na jian yan	25
+善用其长	shan yong qi chang	26
+赏罚不逾时	shang fa bu yu shi	19
+赏罚倒置	shang fa dao zhi	18
+伤人致谢	shang ren zhi xie	107
+舍财得士	she cai de shi	79
+审时度势	shen shi duo shi	90
+施惠篡位	shi hui cuan wei	67
+守经达权	shou jing da quan	120
+顺水推舟	shun shui tui zhou	54
+顺佯敌意	shun yang di yi	53
+思患预防	si huan yu fang	58
+死囚克敌	si qiu ke di	115
+随机应变	sui ji ying bian	30
+随俗媚神	sui su mei shen	29
+孙膑赛马	sun bin sai ma	105
+韬晦之计	tao hui zhi ji	5
+挑拨离间	tiao bo li jian	61
+听其就闲	ting qi jiu xian	94
+推恩弱藩	tui en ruo fan	38
+托神避罪	tuo shen bi zui	116
+为国惜法	wei guo xi fa	150
+未雨绸缪	wei yu chou mou	130
+卧薪尝胆	wo xin chang dan	64
+徙木为信	xi mu wei xin	34
+先发制人	xian fa zhi ren	108
+献妹篡权	xian mei cuan quan	12
+先谋后事	xian mou hou shi	109
+萧规曹随	xiao gui cao sui	40
+笑里藏刀	xiao li cang dao	46
+挟天子以令诸侯	xie tian zi yi ling zhu hou	62
+信赏必罚	xin shang bi fa	55
+兄微知著	xiong wei zhi zhu	144
+虚怀若谷	xu huai ruo gu	37
+循名责实	xun ming ze shi	16
+荀息叠蛋	xun xi die dan	65
+言近指远	yan jin zhi yuan	101
+延判息争	yan pan xi zheng	91
+养恶除恶	yang e chu e	70
+要离刺忌	yao li ci ji	63
+一测两备	yi ce liang bei	157
+以耻警耻	yi chi jing chi	139
+一石三鸟	yi dan san niao	156
+以盗治盗	yi dao zhi dao	141
+以毒攻毒	yi du gong du	140
+疑而示信	yi er shi xin	3
+移花接木	yi hua jie mu	33
+以静制动	yi jing zhi dong	137
+一举两得	yi ju liang de	158
+以弃为保	yi qi wei bao	142
+以柔克刚	yi rou ke gang	135
+以身正法	yi shen zheng fa	136
+移尸嫁祸	yi shi jia huo	32
+以威制奸	yi wei zhi jian	138
+隐蔽斗争	yin bi dou zheng	28
+因才任能	yin cai ren neng	113
+引离所靠	yin li suo kao	134
+隐伤免死	yin shang mian si	27
+引蛇出洞	yin she chu dong	133
+因势施计	yin shi shi ji	112
+用仇制敌	yong chou zhi di	121
+用人不疑	yong ren bu yi	122
+诱敌相疑	you di xiang yi	48
+由真而诳	you zhen er kuang	97
+欲贬反褒	yu bian fan bao	42
+鱼腹藏剑	yu fu cang jian	72
+迂回劝说	yu hui quan shuo	117
+砸环示强	za huan shi qiang	39
+择人任势	ze ren ren shi	84
+斩草除根	zhan cao chu gen	60
+招贤纳士	zhao xian na shi	83
+正事反做	zheng shi fan zuo	125
+蒸粟损敌	zheng su sun di	14
+知微存树	zhi wei cun shu	76
+智析议和	zhi xi yi he	17
+重地则掠	zhong di ze lue	57
+重金买马骨	zhong jin mai ma gu	56
+诛杀名人	zhu sha ming ren	88
+赚仇颂己	zhuan chou song ji	7
+装疯藏智	zhuang feng cang zhi	21
+自污免祸	zi wu mian huo	106
+罪张而诛	zui zhang er zhu	10
+尊王攘夷	zun wang rang yi	24
+坐收渔利	zuo shou yu li	93

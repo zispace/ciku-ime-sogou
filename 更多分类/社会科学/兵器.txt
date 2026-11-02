@@ -1,0 +1,80 @@
+# 词库名称: 兵器
+# 词库分类: 军事类
+# 词库描述: 包括短兵器、长兵器、软兵器、双兵器、奇门兵器、暗器等
+# 词条样例: 笔刀、长枪、古矛枪、单牙月、九环刀
+# 解析词数: 73
+# 解析异常: 0
+
+暗器	an qi	18
+板斧	ban fu	31
+笔刀	bi dao	71
+镖刀	biao dao	4
+长兵器	chang bing qi	73
+长枪	chang qiang	63
+春秋大刀	chun qiu da dao	66
+大砍刀	da kan dao	56
+达摩杖	da mo zhang	50
+单牙月	dan ya yue	60
+短兵器	duan bing qi	58
+峨嵋刺	e mei ci	23
+二节棍	er jie gun	45
+方节鞭	fang jie bian	51
+飞蝗石	fei huang shi	14
+飞铙	fei nao	7
+飞铊	fei ta	11
+凤嘴刀	feng zui dao	70
+宫天梳	gong tian shu	24
+钩镰刀	gou lian dao	65
+古矛枪	gu mao qiang	62
+花枪	hua qiang	61
+戟刀	ji dao	72
+剑鞭	jian bian	38
+金钱镖	jin qian biao	16
+九环刀	jiu huan dao	57
+九节鞭	jiu jie bian	46
+九曲戟	jiu qu ji	59
+连环刀	lian huan dao	54
+链子剑	lian zi jian	39
+流星锤	liu xing chui	37
+流星枪	liu xing qiang	42
+龙凤扇	long feng shan	19
+龙凤双剑	long feng shuang jian	33
+龙泉剑	long quan jian	52
+龙头杆棒	long tou gan bang	40
+马刀	ma dao	55
+梅花匕	mei hua bi	28
+梅花袖箭	mei hua xiu jian	6
+梅花针	mei hua zhen	15
+眉尖刀	mei jian dao	68
+判官笔	pan guan bi	25
+喷筒	pen tong	9
+奇门兵器	qi men bing qi	26
+七星剑	qi xing jian	53
+乾坤日月刀	qian kun ri yue dao	64
+乾坤日月轮刀	qian kun ri yue lun dao	34
+日月轮	ri yue lun	20
+如意珠	ru yi zhu	8
+软鞭	ruan bian	43
+软兵器	ruan bing qi	47
+三尖两刃刀	san jian liang ren dao	67
+三节棍	san jie gun	44
+少林板斧	shao lin ban fu	48
+少林双戟	shao lin shuang ji	29
+绳镖	sheng biao	41
+摔手箭	shuai shou jian	17
+双板斧	shuang ban fu	30
+双兵器	shuang bing qi	36
+双棍	shuang gun	32
+铁莲花	tie lian hua	12
+铁扇子	tie shan zi	49
+铁鸳鸯	tie yuan yang	10
+袖蛋	xiu dan	2
+袖弩	xiu nu	5
+袖圈	xiu quan	3
+血滴子	xue di zi	13
+偃月刀	yan yue dao	69
+鸳鸯刀	yuan yang dao	35
+鸳鸯钺	yuan yang yue	21
+折凳	zhe deng	1
+子母刀	zi mu dao	22
+子母鸳鸯钺	zi mu yuan yang yue	27

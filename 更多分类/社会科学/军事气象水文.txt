@@ -1,0 +1,262 @@
+# 词库名称: 军事气象水文
+# 词库分类: 军事类
+# 词库描述: 依据《中国人民解放军军语》编制。
+# 词条样例: 暴风、冰雹、测雨雷达、长浪、潮差
+# 解析词数: 255
+# 解析异常: 0
+
+半日潮	ban ri chao	255
+暴风	bao feng	254
+暴雷	bao lei	253
+本地天气预报	ben di tian qi yu bao	252
+飑线	biao xian	251
+冰雹	bing bao	250
+测风	ce feng	249
+测风雷达	ce feng lei da	248
+测雨	ce yu	247
+测雨雷达	ce yu lei da	246
+长浪	chang lang	245
+长期天气预报	chang qi tian qi yu bao	244
+潮差	chao cha	243
+潮流	chao liu	242
+潮水线	chao shui xian	241
+潮汐	chao xi	240
+潮汐表	chao xi biao	239
+赤道带	chi dao dai	238
+大潮	da chao	237
+大风	da feng	236
+大浪	da lang	235
+大气层	da qi ceng	234
+大气环流	da qi huan liu	233
+大气圈	da qi quan	232
+大气压强	da qi ya qiang	231
+地表性质	di biao xing zhi	226
+低潮	di chao	230
+地面风	di mian feng	225
+地面气象观测	di mian qi xiang guan ce	224
+地面天气图	di mian tian qi tu	223
+低气压	di qi ya	229
+低压槽	di ya cao	228
+低云	di yun	227
+电离层	dian li ceng	222
+电离程度	dian li cheng du	221
+电离状态	dian li zhuang tai	220
+定高气球	ding gao qi qiu	219
+短期天气预报	duan qi tian qi yu bao	218
+短时天气预报	duan shi tian qi yu bao	217
+对流	dui liu	216
+对流层	dui liu ceng	215
+对流层顶	dui liu ceng ding	214
+对流圈	dui liu quan	213
+恶劣能见度	e lie neng jian du	212
+非电离层	fei dian li ceng	210
+非实时气象资料	fei shi shi qi xiang zi liao	209
+飞跃层	fei yue ceng	211
+风暴潮	feng bao chao	208
+风暴海啸	feng bao hai xiao	207
+风力	feng li	206
+风力等级	feng li deng ji	205
+锋面	feng mian	203
+风沙	feng sha	204
+副极地带	fu ji di dai	201
+副热带	fu re dai	200
+拂晓	fu xiao	202
+高潮	gao chao	199
+高空风	gao kong feng	198
+高空风速	gao kong feng su	197
+高空风向	gao kong feng xiang	196
+高空急流	gao kong ji liu	195
+高空气象观测	gao kong qi xiang guan ce	194
+高空气象探测	gao kong qi xiang tan ce	193
+高空探测车	gao kong tan ce che	192
+高空天气图	gao kong tian qi tu	191
+高气压	gao qi ya	190
+高云	gao yun	189
+海冰	hai bing	188
+海况	hai kuang	187
+海浪	hai lang	186
+海流	hai liu	185
+海陆风	hai lu feng	184
+海水发光	hai shui fa guang	183
+海水密度	hai shui mi du	182
+海水透明度	hai shui tou ming du	181
+海水盐度	hai shui yan du	180
+海啸	hai xiao	179
+海洋水文	hai yang shui wen	178
+寒潮	han chao	177
+寒潮前锋	han chao qian feng	176
+寒带	han dai	175
+寒流	han liu	174
+航线天气预报	hang xian tian qi yu bao	173
+合成风	he cheng feng	172
+和风	he feng	171
+黄昏	huang hun	170
+混合潮	hun he chao	169
+极地带	ji di dai	168
+疾风	ji feng	167
+系留气球	ji liu qi qiu	28
+建筑气象分区	jian zhu qi xiang fen qu	166
+江潮	jiang chao	165
+降水	jiang shui	164
+降水过程	jiang shui guo cheng	163
+降水物	jiang shui wu	162
+金属箔条	jin shu bo tiao	161
+金属伞	jin shu san	160
+飓风	ju feng	158
+巨浪	ju lang	159
+绝对湿度	jue dui shi du	157
+军事气象	jun shi qi xiang	156
+军事气象分区	jun shi qi xiang fen qu	155
+军事气象勤务	jun shi qi xiang qin wu	154
+军事气象条件	jun shi qi xiang tiao jian	153
+军事气象学	jun shi qi xiang xue	152
+军事气象志	jun shi qi xiang zhi	151
+空中风	kong zhong feng	150
+狂风	kuang feng	149
+狂浪	kuang lang	148
+狂涛	kuang tao	147
+雷暴	lei bao	146
+冷锋	leng feng	145
+冷空气	leng kong qi	144
+烈风	lie feng	143
+凌晨	ling chen	142
+龙卷风	long juan feng	141
+陆地水文	lu di shui wen	139
+露点温度	lu dian wen du	140
+落潮	luo chao	138
+内波	nei bo	137
+能见度	neng jian du	136
+农业气象分区	nong ye qi xiang fen qu	135
+暖层	nuan ceng	134
+暖锋	nuan feng	133
+暖流	nuan liu	132
+平潮	ping chao	131
+平均降水量	ping jun jiang shui liang	130
+平均气温	ping jun qi wen	129
+平流气球	ping liu qi qiu	128
+平流圈	ping liu quan	127
+平太阳日	ping tai yang ri	126
+平太阳时	ping tai yang shi	125
+气候	qi hou	124
+气候带	qi hou dai	123
+气候分区	qi hou fen qu	122
+气候分析	qi hou fen xi	121
+气候展望	qi hou zhan wang	120
+气球	qi qiu	119
+气温	qi wen	118
+气象	qi xiang	117
+气象保障	qi xiang bao zhang	116
+气象保障计划	qi xiang bao zhang ji hua	115
+气象保障指示	qi xiang bao zhang zhi shi	114
+气象部队	qi xiang bu dui	113
+气象潮	qi xiang chao	112
+气象车	qi xiang che	111
+气象传真	qi xiang chuan zhen	110
+气象分队	qi xiang fen dui	109
+气象观测	qi xiang guan ce	108
+气象管制	qi xiang guan zhi	107
+气象火箭	qi xiang huo jian	106
+气象雷达	qi xiang lei da	105
+气象情报	qi xiang qing bao	104
+气象情报传递	qi xiang qing bao chuan di	103
+气象情报交换	qi xiang qing bao jiao huan	102
+气象情报接收	qi xiang qing bao jie shou	101
+气象情报收集	qi xiang qing bao shou ji	100
+气象情报侦收	qi xiang qing bao zhen shou	99
+气象室	qi xiang shi	98
+气象台	qi xiang tai	97
+气象探测	qi xiang tan ce	96
+气象通报	qi xiang tong bao	95
+气象通信	qi xiang tong xin	94
+气象网络	qi xiang wang luo	93
+气象武器	qi xiang wu qi	92
+气象要素	qi xiang yao su	91
+气象仪器	qi xiang yi qi	90
+气象预报车	qi xiang yu bao che	89
+气象站	qi xiang zhan	88
+气象侦察	qi xiang zhen cha	87
+气象装备器材	qi xiang zhuang bei qi cai	86
+气象资料	qi xiang zi liao	85
+气旋中心	qi xuan zhong xin	84
+气压	qi ya	83
+强风	qiang feng	82
+切变线	qie bian xian	81
+轻风	qing feng	80
+清劲风	qing jing feng	78
+轻浪	qing lang	79
+晴天	qing tian	77
+区域天气预报	qu yu tian qi yu bao	76
+全日潮	quan ri chao	75
+热成层	re cheng ceng	74
+热带	re dai	73
+热带低压	re dai di ya	72
+热带风暴	re dai feng bao	71
+人工防雹	ren gong fang bao	70
+人工降水	ren gong jiang shui	69
+人工消雾	ren gong xiao wu	68
+人工消云	ren gong xiao yun	67
+人工影响局部天气	ren gong ying xiang ju bu tian qi	66
+日出	ri chu	65
+日没	ri mei	64
+日终	ri zhong	63
+软风	ruan feng	62
+散逸层	san yi ceng	61
+沙尘暴	sha chen bao	60
+盛行风向	sheng xing feng xiang	59
+湿度	shi du	58
+实时气象资料	shi shi qi xiang zi liao	57
+示踪物	shi zong wu	56
+水文	shui wen	55
+水文地质	shui wen di zhi	54
+水文气象	shui wen qi xiang	53
+瞬时风速	shun shi feng su	52
+台风	tai feng	51
+太阳潮	tai yang chao	50
+太阳辐射	tai yang fu she	49
+太阴日	tai yin ri	48
+探空仪	tan kong yi	47
+探空仪器	tan kong yi qi	46
+天黑	tian hei	45
+天候	tian hou	44
+天亮	tian liang	43
+天气	tian qi	42
+天气实况	tian qi shi kuang	41
+天气图	tian qi tu	40
+天气系统	tian qi xi tong	39
+天气现象	tian qi xian xiang	38
+天气形势	tian qi xing shi	37
+天气预报	tian qi yu bao	36
+外大气层	wai da qi ceng	35
+微波	wei bo	33
+微风	wei feng	32
+危险天气	wei xian tian qi	34
+温带	wen dai	31
+无风	wu feng	30
+雾凇	wu song	29
+相对湿度	xiang dui shi du	27
+小波	xiao bo	26
+小潮	xiao chao	25
+雪暴	xue bao	24
+亚寒带	ya han dai	23
+亚热带	ya re dai	22
+夜间	ye jian	20
+野战气象观测车	ye zhan qi xiang guan ce che	21
+阴天	yin tian	19
+涌潮	yong chao	18
+雨凇	yu song	17
+跃层	yue ceng	16
+云高	yun gao	15
+云量	yun liang	14
+云状	yun zhuang	13
+灾害天气	zai hai tian qi	12
+灾害性天气	zai hai xing tian qi	11
+涨潮	zhang chao	10
+直展云	zhi zhan yun	9
+中间层	zhong jian ceng	8
+中浪	zhong lang	7
+中期天气预报	zhong qi tian qi yu bao	6
+中云	zhong yun	5
+准静止锋	zhun jing zhi feng	4
+综合气象条件	zong he qi xiang tiao jian	3
+最低气温	zui di qi wen	2
+最高气温	zui gao qi wen	1

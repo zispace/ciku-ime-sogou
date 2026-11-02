@@ -1,0 +1,116 @@
+# 词库名称: 动. . . . . . . . . 物
+# 词库分类: 社科类
+# 词库描述: qq 2405168
+# 词条样例: 犰狳、鳗鲡、热带鱼、松鸡、其他动物
+# 解析词数: 109
+# 解析异常: 0
+
+斑马	ban ma	108
+北极狐	bei ji hu	87
+北极熊	bei ji xiong	85
+北极燕鸥	bei ji yan ou	33
+草履虫	cao lv chong	10
+蟾蜍	chan chu	29
+长颈鹿	chang jing lu	98
+穿山甲	chuan shan jia	99
+刺猬	ci wei	88
+刺鱼目	ci yu mu	73
+翠鸟	cui niao	40
+大鲵	da ni	28
+袋鼠	dai shu	84
+淡水鱼	dan shui yu	50
+鲽形目	die xing mu	64
+杜父鱼	du fu yu	52
+鳄鱼	e yu	62
+鸸鹋	er miao	34
+鲱形目	fei xing mu	72
+蜂鸟	feng niao	38
+龟鳖	gui bie	30
+鲑鱼	gui yu	54
+海豹	hai bao	81
+海胆	hai dan	1
+海葵	hai kui	2
+海绵	hai mian	7
+海牛	hai niu	94
+海鸥	hai ou	35
+海参	hai shen	9
+海狮	hai shi	31
+海豚	hai tun	91
+海象	hai xiang	90
+海星	hai xing	4
+海蜇	hai zhe	8
+河马	he ma	82
+蝴蝶	hu die	27
+蝗虫	huang chong	13
+鲣鸟	jian niao	44
+锦鲤	jin li	69
+金枪鱼	jin qiang yu	57
+鲸鱼	jing yu	80
+考拉	kao la	102
+恐龙	kong long	11
+孔雀鱼	kong que yu	49
+鳢形目	li xing mu	51
+鲤鱼	li yu	59
+鳢鱼	li yu	58
+两栖动物	liang qi dong wu	32
+灵猫	ling mao	92
+羚羊	ling yang	104
+龙鱼	long yu	78
+鲈鱼	lu yu	61
+鳗鲡	man li	66
+鲶鱼	nian yu	76
+企鹅	qi e	48
+其他动物	qi ta dong wu	12
+蜻蜓	qing ting	26
+鳅鱼	qiu yu	71
+犰狳	qiu yu	83
+热带鱼	re dai yu	65
+肉足虫	rou zu chong	19
+鲨鱼	sha yu	75
+珊瑚	shan hu	23
+猞猁	she li	100
+麝牛	she niu	107
+深海鱼	shen hai yu	56
+神仙鱼	shen xian yu	67
+食蚁兽	shi yi shou	96
+树懒	shu lan	109
+水母	shui mu	6
+水獭	shui ta	93
+水螅	shui xi	5
+水蚤	shui zao	17
+水蛭	shui zhi	16
+松鸡	song ji	45
+塘鳢	tang li	77
+绦虫	tao chong	21
+藤壶	teng hu	18
+天鹅	tian e	39
+鲀鱼	tun yu	68
+蜈蚣	wu gong	14
+无尾熊	wu wei xiong	86
+乌贼	wu zei	3
+吸虫	xi chong	24
+犀鸟	xi niao	47
+犀牛	xi niu	101
+蟋蟀	xi shuai	15
+鰕虎鱼	xia hu yu	63
+纤毛虫	xian mao chong	22
+小熊猫	xiao xiong mao	106
+蝎子	xie zi	25
+信天翁	xin tian weng	37
+猩猩	xing xing	95
+熊猫	xiong mao	97
+驯鹿	xun lu	103
+鲟鱼	xun yu	55
+鸭嘴兽	ya zui shou	89
+鳐鱼	yao yu	60
+夜鹰	ye ying	36
+遗鸥	yi ou	46
+蚓螈	yin yuan	20
+鹦鹉	ying wu	43
+鮋鱼	you yu	53
+疣猪	you zhu	105
+鱼类	yu lei	79
+鸳鸯	yuan yang	42
+章鱼	zhang yu	74
+啄木鸟	zhuo mu niao	41
+鳟鱼	zun yu	70

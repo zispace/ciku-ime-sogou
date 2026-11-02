@@ -1,0 +1,110 @@
+# 词库名称: 2014新股股票名称
+# 词库分类: 金融保险
+# 词库描述: 2014新股股票名称 含创业板！
+# 词条样例: 东方电缆、设计股份、万盛股份、飞凯材料、节能、腾信股份
+# 解析词数: 103
+# 解析异常: 0
+
+艾比森	ai bi sen	77
+安控科技	an kong ke ji	23
+安硕信息	an shuo xin xi	41
+宝色股份	bao se gu fen	102
+北特科技	bei te ke ji	69
+博腾股份	bo teng gu fen	51
+长白山	chang bai shan	80
+重庆燃气	chong qing ran qi	92
+楚天科技	chu tian ke ji	14
+川仪股份	chuan yi gu fen	72
+创意信息	chuang yi xin xi	33
+萃华珠宝	cui hua zhu bao	7
+登云股份	deng yun gu fen	58
+地尔汉宇	di er han yu	2
+迪瑞医疗	di rui yi liao	89
+电光科技	dian guang ke ji	93
+鼎捷软件	ding jie ruan jian	40
+东方电缆	dong fang dian lan	103
+东方通	dong fang tong	49
+东方网力	dong fang wang li	52
+东易日盛	dong yi ri sheng	57
+飞凯材料	fei kai cai liao	94
+菲利华	fei li hua	84
+飞天诚信	fei tian cheng xin	62
+富邦股份	fu bang gu fen	68
+福达股份	fu da gu fen	11
+福斯特	fu si te	87
+光环新网	guang huan xin wang	54
+光洋股份	guang yang gu fen	19
+贵人鸟	gui ren niao	31
+国祯环保	guo zhen huan bao	76
+海天味业	hai tian wei ye	56
+海洋王	hai yang wang	6
+好利来	hao li lai	82
+禾丰牧业	he feng mu ye	79
+黑猫焦化	hei mao jiao hua	9
+恒华科技	heng hua ke ji	26
+华懋科技	hua mao ke ji	91
+花园生物	hua yuan sheng wu	96
+汇金股份	hui jin gu fen	27
+汇中股份	hui zhong gu fen	28
+节能	jie neng	90
+金贵银业	jin gui yin ye	38
+金莱特	jin lai te	47
+金轮股份	jin lun gu fen	46
+今世缘	jin shi yuan	67
+劲拓股份	jin tuo gu fen	101
+金一文化	jin yi wen hua	32
+晶方科技	jing fang ke ji	55
+京天利	jing tian li	95
+九强生物	jiu qiang sheng wu	3
+九洲药业	jiu zhou yao ye	100
+炬华科技	ju hua ke ji	17
+康尼机电	kang ni ji dian	73
+康跃科技	kang yue ke ji	78
+科隆精化	ke long jing hua	1
+会稽山	kuai ji shan	81
+兰石重装	lan shi chong zhuang	99
+联明股份	lian ming gu fen	63
+良信电器	liang xin dian qi	16
+岭南园林	ling nan yuan lin	59
+龙大肉食	long da rou shi	60
+绿盟科技	lv meng ke ji	53
+麦趣尔	mai qu er	45
+牧原股份	mu yuan gu fen	37
+宁波精达	ning bo jing da	10
+纽威股份	niu wei gu fen	15
+欧浦钢网	ou pu gang wang	36
+鹏翎股份	peng ling gu fen	30
+全通教育	quan tong jiao yu	22
+三联虹普	san lian hong pu	75
+莎普爱思	sha pu ai si	65
+陕西煤业	shan xi mei ye	43
+设计股份	she ji gu fen	98
+石英股份	shi ying gu fen	8
+曙光信息	shu guang xin xi	5
+斯莱克	si lai ke	50
+思美传媒	si mei chuan mei	21
+台城制药	tai cheng zhi yao	70
+腾信股份	teng xin gu fen	88
+天保重装	tian bao chong zhuang	18
+天赐材料	tian ci cai liao	20
+天和防务	tian he fang wu	85
+天华超净	tian hua chao jing	71
+万盛股份	wan sheng gu fen	97
+我武生物	wo wu sheng wu	13
+新宝股份	xin bao gu fen	12
+欣泰电气	xin tai dian qi	34
+雪浪环境	xue lang huan jing	61
+亚邦股份	ya bang gu fen	86
+扬杰科技	yang jie ke ji	29
+依顿电子	yi dun dian zi	64
+溢多利	yi duo li	42
+易事特	yi shi te	39
+一心堂	yi xin tang	66
+应流股份	ying liu gu fen	24
+赢时胜	ying shi sheng	35
+友邦吊顶	you bang diao ding	44
+跃岭股份	yue ling gu fen	48
+中材节能	zhong cai jie neng	74
+中电电机	zhong dian dian ji	4
+中来股份	zhong lai gu fen	83
+众信旅游	zhong xin lv you	25

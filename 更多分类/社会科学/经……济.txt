@@ -1,0 +1,157 @@
+# 词库名称: 经 。 。 . . . . . . . . 济
+# 词库分类: 社科类
+# 词库描述: 请每个用户 都增加新词 qq 2405168
+# 词条样例: 余点、已经给、日本经济、次级房贷问题、经济前景、令人担忧
+# 解析词数: 150
+# 解析异常: 0
+
+按揭提供商	an jie ti gong shang	118
+澳财长	ao cai zhang	33
+保持畅旺	bao chi chang wang	53
+被迫斩仓	bei po zhan cang	88
+飙升至	biao sheng zhi	133
+部分投资者	bu fen tou zi zhe	91
+不可避免	bu ke bi mian	124
+财讯	cai xun	13
+长江期货	chang jiang qi huo	9
+持续扩张	chi xu kuo zhang	47
+出售资产	chu shou zi chan	32
+处于弱势	chu yu ruo shi	63
+次级抵押贷款	ci ji di ya dai kuan	38
+次级房贷危机	ci ji fang dai wei ji	144
+次级房贷问题	ci ji fang dai wen ti	139
+从而导致	cong er dao zhi	87
+道琼斯指数	dao qiong si zhi shu	121
+的还有	de hai you	107
+的影响	de ying xiang	140
+等公司	deng gong si	102
+抵消了	di xiao le	51
+点关口	dian guan kou	113
+点整数关口	dian zheng shu guan kou	146
+调低了	diao di le	119
+跌破	die po	114
+东京股市	dong jing gu shi	93
+恶性循环	e xing xun huan	86
+房贷类产品	fang dai lei chan pin	111
+房贷问题	fang dai wen ti	99
+访港旅游业	fang gang lv you ye	48
+丰田汽车	feng tian qi che	129
+服务输出	fu wu shu chu	46
+个人消费	ge ren xiao fei	138
+关键岗位	guan jian gang wei	30
+郭国全	guo guo quan	78
+国际资本流动	guo ji zi ben liu dong	26
+国内废镍市场	guo nei fei nie shi chang	15
+国内废锌市场	guo nei fei xin shi chang	11
+还表示	hai biao shi	73
+行情趋势	hang qing qu shi	17
+和讯	he xun	20
+沪锌	hu xin	6
+华闻期货	hua wen qi huo	23
+恢复性增长	hui fu xing zeng zhang	1
+货物出口	huo wu chu kou	56
+基本面	ji ben mian	98
+急速下挫	ji su xia cuo	116
+绩效合约	ji xiao he yue	29
+加大了	jia da le	94
+加速下跌	jia su xia die	95
+家庭经济	jia ting jing ji	43
+减低价格	jian di jia ge	61
+进口价格	jin kou jia ge	37
+金融服务	jin rong fu wu	57
+金融机构	jin rong ji gou	110
+经济顾问	jing ji gu wen	79
+经济前景	jing ji qian jing	137
+经济增长	jing ji zeng zhang	39
+经济增长预测	jing ji zeng zhang yu ce	84
+救市债务	jiu shi zhai wu	31
+就业前景	jiu ye qian jing	34
+跨国公司	kua guo gong si	127
+快速上升	kuai su shang sheng	62
+蓝筹股	lan chou gu	96
+劳工收入	lao gong shou ru	35
+离岸贸易	li an mao yi	49
+良好的	liang hao de	97
+令人担忧	ling ren dan you	136
+令日元	ling ri yuan	134
+零售商	ling shou shang	104
+盲目追高	mang mu zhui gao	24
+美国市场	mei guo shi chang	50
+美国最大的	mei guo zui da de	105
+美林证券	mei lin zheng quan	120
+每日经济新闻	mei ri jing ji xin wen	27
+美元兑	mei yuan dui	132
+美元汇率	mei yuan hui lv	64
+蒙受亏损	meng shou kui sun	89
+内部经济方面	nei bu jing ji fang mian	44
+年业绩	nian ye ji	2
+纽约股市	niu yue gu shi	122
+盘中涨至	pan zhong zhang zhi	22
+抛压	pao ya	135
+期铝	qi lv	8
+强劲表现	qiang jing biao xian	36
+全年通胀预测	quan nian tong zhang yu ce	75
+全年增长预测	quan nian zeng zhang yu ce	76
+燃油价格	ran you jia ge	67
+人民币升值	ren min bi sheng zhi	65
+仍将延续	reng jiang yan xu	5
+日报价	ri bao jia	10
+日本经济	ri ben jing ji	143
+日价格	ri jia ge	14
+日经指数	ri jing zhi shu	150
+日盘中	ri pan zhong	149
+日前表示	ri qian biao shi	77
+日元附近	ri yuan fu jin	131
+三井综合商社	san jing zong he shang she	28
+商品出口	shang pin chu kou	54
+上升压力	shang sheng ya li	60
+上调至	shang tiao zhi	83
+上涨空间	shang zhang kong jian	7
+市场人士	shi chang ren shi	112
+实体经济	shi ti jing ji	106
+食物价格	shi wu jia ge	68
+实质性	shi zhi xing	141
+实质增长	shi zhi zeng zhang	55
+受到波及	shou dao bo ji	109
+受到冲击	shou dao chong ji	125
+受到影响	shou dao ying xiang	108
+四川美丰	si chuan mei feng	3
+私人消费开支	si ren xiao fei kai zhi	41
+索尼	suo ni	128
+跳水行情	tiao shui hang qing	92
+条相关	tiao xiang guan	12
+通胀前景	tong zhang qian jing	66
+投资技巧	tou zi ji qiao	18
+投资评级	tou zi ping ji	117
+外汇保证金	wai hui bao zheng jin	19
+外汇通	wai hui tong	16
+维持于	wei chi yu	74
+稳步增长	wen bu zeng zhang	70
+温和水平	wen he shui ping	59
+温和通胀	wen he tong zhang	69
+沃尔玛	wo er ma	103
+下调了	xia tiao le	101
+现阶段评论	xian jie duan ping lun	72
+显著增长	xian zhu zeng zhang	45
+香港经济	xiang gang jing ji	71
+香港全年	xiang gang quan nian	85
+香港政府	xiang gang zheng fu	80
+消费物价指数	xiao fei wu jia zhi shu	58
+信息来源	xin xi lai yuan	82
+信用交易	xin yong jiao yi	90
+宣告失守	xuan gao shi shou	145
+业绩恶化	ye ji e hua	126
+业绩预测	ye ji yu ce	100
+一度暴跌	yi du bao die	148
+英国经济学家	ying guo jing ji xue jia	40
+余点	yu dian	147
+元大关	yuan da guan	21
+造成了	zao cheng le	142
+增长势头	zeng zhang shi tou	52
+震荡态势	zhen dang tai shi	4
+中国证券报	zhong guo zheng quan bao	81
+中国资本市场	zhong guo zi ben shi chang	25
+终盘	zhong pan	115
+主要市场	zhu yao shi chang	130
+状况改善	zhuang kuang gai shan	42
+昨日的	zuo ri de	123

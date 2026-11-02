@@ -1,0 +1,68 @@
+# 词库名称: 九班同学录
+# 词库分类: 公共管理
+# 词库描述: 08届驻马店四中九班同学录
+# 词条样例: 李志远、陶雨溪、李子玮、李棽颖、曹怡宁
+# 解析词数: 61
+# 解析异常: 0
+
+安云飞	an yun fei	17
+白曌	bai zhao	47
+曹怡宁	cao yi ning	49
+陈文祥	chen wen xiang	48
+程启明	cheng qi ming	1
+丁师孟	ding shi meng	28
+高雨杉	gao yu shan	52
+耿睿哲	geng rui zhe	55
+龚徐慧	gong xu hui	14
+关山	guan shan	30
+韩钰	han yu	20
+黄沛雯	huang pei wen	7
+黄茜茜	huang qian qian	33
+蒋玉林	jiang yu lin	15
+赖艺珂	lai yi ke	42
+李丹阳	li dan yang	50
+李庆成	li qing cheng	21
+李棽颖	li shen ying	53
+李淑玉	li shu yu	39
+李玙洁	li yu jie	32
+李志远	li zhi yuan	56
+李子玮	li zi wei	54
+刘远征	liu yuan zheng	19
+刘子正	liu zi zheng	57
+卢锋瑞	lu feng rui	4
+罗永豪	luo yong hao	44
+马泽润	ma ze run	61
+苗子华	miao zi hua	40
+聂超宇	nie chao yu	10
+邱金航	qiu jin hang	43
+任宛喻	ren wan yu	23
+赛梅甲	sai mei jia	46
+邵宇航	shao yu hang	25
+石宏源	shi hong yuan	37
+史家有	shi jia you	27
+陶雨溪	tao yu xi	51
+田博	tian bo	13
+田豪	tian hao	2
+田苗苗	tian miao miao	3
+宛伊光	wan yi guang	35
+宛政宇	wan zheng yu	34
+王弘博	wang hong bo	5
+王婷婷	wang ting ting	29
+汪鑫	wang xin	31
+王震	wang zhen	8
+吴争	wu zheng	6
+谢嘉欣	xie jia xin	16
+邢艺竞	xing yi jing	60
+熊健	xiong jian	9
+许一帆	xu yi fan	12
+张博远	zhang bo yuan	45
+张翠薇	zhang cui wei	36
+张盼盼	zhang pan pan	41
+张青峰	zhang qing feng	22
+张睿	zhang rui	24
+张洋	zhang yang	11
+张艺馨	zhang yi xin	59
+赵晨旭	zhao chen xu	38
+赵田	zhao tian	18
+赵之远	zhao zhi yuan	58
+朱润泽	zhu run ze	26

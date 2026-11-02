@@ -1,0 +1,80 @@
+# 词库名称: 广联达软件词库
+# 词库分类: 社科类
+# 词库描述: 广联达软件常用词，欢迎补充
+# 词条样例: 长度、周长、清单项、定额子目、构件存档
+# 解析词数: 73
+# 解析异常: 0
+
+暗梁	an liang	71
+暗柱	an zhu	72
+八层	ba ceng	14
+板带	ban dai	35
+板洞	ban dong	10
+板下梁	ban xia liang	11
+侧壁	ce bi	2
+侧面	ce mian	9
+侧面面积	ce mian mian ji	8
+长度	chang du	66
+存档	cun dang	56
+带形窗	dai xing chuang	4
+带形洞	dai xing dong	3
+第八层	di ba ceng	13
+第二层	di er ceng	25
+地沟	di gou	1
+第六层	di liu ceng	17
+第七层	di qi ceng	15
+第三层	di san ceng	23
+第四层	di si ceng	21
+第五层	di wu ceng	19
+第一层	di yi ceng	27
+垫层	dian ceng	39
+定额子目	ding e zi mu	57
+独基	du ji	44
+独基单元	du ji dan yuan	41
+独立基础	du li ji chu	43
+独立柱	du li zhu	5
+二层	er ceng	26
+筏板基础	fa ban ji chu	47
+筏板主筋	fa ban zhu jin	36
+负筋	fu jin	37
+高度	gao du	65
+构件存档	gou jian cun dang	55
+构造柱	gou zao zhu	70
+广联达	guang lian da	73
+厚度	hou du	68
+后浇带	hou jiao dai	31
+基础层	ji chu ceng	30
+剪力墙	jian li qiang	50
+宽度	kuan du	67
+连续梁	lian xu liang	51
+梁底	liang di	7
+六层	liu ceng	18
+楼层板带	lou ceng ban dai	32
+马牙槎	ma ya cha	69
+满基	man ji	48
+满基垫层	man ji dian ceng	40
+面积	mian ji	64
+普通梁	pu tong liang	52
+七层	qi ceng	16
+墙垛	qiang duo	6
+墙上梁	qiang shang liang	12
+清单	qing dan	61
+清单计价	qing dan ji jia	62
+清单项	qing dan xiang	58
+圈梁	quan liang	49
+三层	san ceng	24
+首层	shou ceng	29
+受力筋	shou li jin	38
+四层	si ceng	22
+条基	tiao ji	46
+条基单元	tiao ji dan yuan	42
+条形基础	tiao xing ji chu	45
+五层	wu ceng	20
+一层	yi ceng	28
+预算书设置	yu suan shu she zhi	60
+周长	zhou chang	63
+柱上板带	zhu shang ban dai	33
+柱下板带	zhu xia ban dai	34
+子目	zi mu	59
+做法存档	zuo fa cun dang	54
+做法刷	zuo fa shua	53

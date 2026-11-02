@@ -1,0 +1,99 @@
+# 词库名称: 战斗名词
+# 词库分类: 军事类
+# 词库描述: 战斗名词
+# 词条样例: 战机、突围、战斗名词、强攻
+# 解析词数: 92
+# 解析异常: 0
+
+包围	bao wei	75
+城市战斗	cheng shi zhan dou	47
+冲击	chong ji	74
+冲击出发阵地	chong ji chu fa zhen di	8
+穿插	chuan cha	80
+待机地域	dai ji di yu	40
+导弹发射阵地	dao dan fa she zhen di	6
+导弹技术阵地	dao dan ji shu zhen di	7
+岛屿防御战斗	dao yu fang yu zhan dou	10
+登陆战斗	deng lu zhan dou	46
+地道战	di dao zhan	64
+点目标	dian mu biao	54
+对空防御	dui kong fang yu	45
+反包围	fan bao wei	60
+反冲击	fan chong ji	59
+反空降战斗	fan kong jiang zhan dou	17
+反潜战	fan qian zhan	57
+反坦克	fan tan ke	62
+防御火力配系	fang yu huo li pei xi	5
+封闭突破口	feng bi tu po kou	16
+伏击战斗	fu ji zhan dou	51
+高原地战斗	gao yuan di zhan dou	18
+观察所	guan cha suo	55
+海岸防御战斗	hai an fang yu zhan dou	11
+海军基地防御	hai jun ji di fang yu	4
+海军战斗保障	hai jun zhan dou bao zhang	3
+海上编队	hai shang bian dui	33
+海上封锁	hai shang feng suo	35
+海上巡逻	hai shang xun luo	32
+海战	hai zhan	70
+航空火力支援	hang kong huo li zhi yuan	1
+航空火力准备	hang kong huo li zhun bei	2
+核打击目标	he da ji mu biao	13
+核火力计划	he huo li ji hua	14
+轰炸	hong zha	68
+集结	ji jie	78
+集结地域	ji jie di yu	41
+舰艇机动	jian ting ji dong	34
+进攻出发阵地	jin gong chu fa zhen di	9
+进攻战斗	jin gong zhan dou	52
+近战	jin zhan	88
+警戒	jing jie	73
+军队换班	jun dui huan ban	36
+军队输送	jun dui shu song	37
+军事空运	jun shi kong yun	28
+开进	kai jin	77
+坑道战	keng dao zhan	63
+空降	kong jiang	66
+空战	kong zhan	69
+空中截击	kong zhong jie ji	31
+空中袭击	kong zhong xi ji	30
+空中支援	kong zhong zhi yuan	29
+扩张战果	kuo zhang zhan guo	39
+领航	ling hang	65
+面目标	mian mu biao	53
+钳制	qian zhi	82
+强攻	qiang gong	83
+强击	qiang ji	67
+沙漠地战斗	sha mo di zhan dou	19
+山林地战斗	shan lin di zhan dou	20
+渗透	shen tou	79
+水雷战	shui lei zhan	56
+宿营	su ying	71
+突破	tu po	58
+突围	tu wei	90
+退出战斗	tui chu zhan dou	48
+退却	tui que	89
+袭击	xi ji	84
+协同动作	xie tong dong zuo	42
+行军	xing jun	72
+严寒地区战斗	yan han di qu zhan dou	12
+佯动	yang dong	81
+要图注记	yao tu zhu ji	25
+夜战	ye zhan	87
+预备队	yu bei dui	61
+遭遇战斗	zao yu zhan dou	50
+战场准备	zhan chang zhun bei	21
+战斗	zhan dou	91
+战斗保障	zhan dou bao zhang	38
+战斗编成	zhan dou bian cheng	44
+战斗队形	zhan dou dui xing	43
+战斗飞行	zhan dou fei xing	27
+战斗名词	zhan dou ming ci	92
+战机	zhan ji	85
+展开	zhan kai	76
+阵地	zhen di	86
+追击战斗	zhui ji zhan dou	49
+作战分界线	zuo zhan fen jie xian	15
+作战计划	zuo zhan ji hua	24
+作战任务	zuo zhan ren wu	23
+作战文书	zuo zhan wen shu	26
+作战序列	zuo zhan xu lie	22

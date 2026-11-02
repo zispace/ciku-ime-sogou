@@ -1,0 +1,101 @@
+# 词库名称: myyi
+# 词库分类: 公共管理
+# 词库描述: 21
+# 词条样例: 边个、表姐、超级、成年、出院、淡忘
+# 解析词数: 94
+# 解析异常: 0
+
+边度	bian du	94
+边个	bian ge	93
+表哥	biao ge	92
+表姐	biao jie	91
+超级	chao ji	90
+成年	cheng nian	89
+出去	chu qu	88
+出院	chu yuan	87
+大盗	da dao	86
+淡忘	dan wang	85
+道德	dao de	84
+东莞	dong guan	83
+儿子	er zi	82
+方向	fang xiang	81
+搞错	gao cuo	80
+哥哥	ge ge	79
+工具	gong ju	78
+关联	guan lian	77
+关系	guan xi	76
+广东	guang dong	75
+还是	hai shi	74
+合适	he shi	73
+坏蛋	huai dan	72
+环游	huan you	71
+活动	huo dong	70
+几点	ji dian	69
+计划	ji hua	68
+加快	jia kuai	67
+家里	jia li	66
+交通银行	jiao tong yin hang	65
+结婚	jie hun	64
+截图	jie tu	63
+今日	jin ri	62
+今天	jin tian	61
+可能	ke neng	60
+客人	ke ren	59
+可以	ke yi	58
+宽带连接	kuan dai lian jie	57
+垃圾	la ji	56
+联系	lian xi	55
+良心	liang xin	54
+聊天	liao tian	53
+刘谦	liu qian	52
+龙五	long wu	51
+麻烦	ma fan	50
+名声	ming sheng	49
+哪里	na li	48
+那么	na me	47
+那样	na yang	46
+男友	nan you	45
+内容	nei rong	44
+年纪	nian ji	43
+批处理	pi chu li	42
+启动	qi dong	41
+其实	qi shi	40
+千千静听	qian qian jing ting	39
+亲戚	qin qi	38
+清理	qing li	37
+任务	ren wu	36
+韶关	shao guan	35
+什么	shen me	34
+时候	shi hou	33
+帅哥	shuai ge	32
+所以	suo yi	31
+堂妹	tang mei	30
+讨厌	tao yan	29
+听日	ting ri	28
+为何	wei he	27
+为什么	wei shen me	26
+威望	wei wang	25
+文件	wen jian	24
+唔洗	wu xi	22
+唔系	wu xi	23
+五一	wu yi	21
+喜欢	xi huan	20
+西区	xi qu	19
+橡皮	xiang pi	18
+相片	xiang pian	17
+香洲	xiang zhou	16
+迅雷	xun lei	15
+也许	ye xu	14
+一键	yi jian	13
+以前	yi qian	12
+意思	yi si	11
+以为	yi wei	10
+一样	yi yang	9
+医院	yi yuan	8
+游戏	you xi	7
+怎么	zen me	6
+站名	zhan ming	5
+智商	zhi shang	4
+助手	zhu shou	3
+主题集	zhu ti ji	2
+自己	zi ji	1

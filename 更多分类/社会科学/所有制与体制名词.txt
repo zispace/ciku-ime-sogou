@@ -1,0 +1,97 @@
+# 词库名称: 所有制与体制名词
+# 词库分类: 社科类
+# 词库描述: 所有制与体制名词
+# 词条样例: 社会主义所有制、生产资料私有制、社会主义初级阶段所有制结构、生产资料所有制
+# 解析词数: 90
+# 解析异常: 0
+
+承包经营责任制	cheng bao jing ying ze ren zhi	40
+短缺经济	duan que jing ji	12
+多种经济形式	duo zhong jing ji xing shi	72
+分权模式	fen quan mo shi	14
+父爱主义	fu ai zhu yi	9
+个体户	ge ti hu	68
+个体经济	ge ti jing ji	69
+固定资产有偿占用制	gu ding zi chan you chang zhan yong zhi	29
+股份制	gu fen zhi	33
+国家财产	guo jia cai chan	27
+国家参与制企业	guo jia can yu zhi qi ye	58
+国家资本主义	guo jia zi ben zhu yi	71
+国民经济体制	guo min jing ji ti zhi	53
+国有资产	guo you zi chan	26
+合作经济	he zuo jing ji	70
+互持股份	hu chi gu fen	55
+集权模式	ji quan mo shi	15
+集体所有制	ji ti suo you zhi	79
+家庭承包	jia ting cheng bao	23
+简政放权	jian zheng fang quan	47
+经济成分	jing ji cheng fen	74
+经济过热	jing ji guo re	1
+经济模式	jing ji mo shi	17
+经济体制	jing ji ti zhi	54
+经济体制改革	jing ji ti zhi gai ge	52
+经济责任制	jing ji ze ren zhi	45
+军事共产主义模式	jun shi gong chan zhu yi mo shi	16
+扩大企业自主权	kuo da qi ye zi zhu quan	43
+扩张冲动	kuo zhang chong dong	8
+联产承包	lian chan cheng bao	21
+联产计酬	lian chan ji chou	20
+联合所有制	lian he suo you zhi	75
+联合制	lian he zhi	56
+两权分离	liang quan fen li	49
+流动资金全额信贷	liu dong zi jin quan e xin dai	30
+摩擦	mo ca	2
+农业生产责任制	nong ye sheng chan ze ren zhi	24
+奴隶主所有制	nu li zhu suo you zhi	85
+企业兼并	qi ye jian bing	41
+企业利益共同体	qi ye li yi gong tong ti	57
+企业自主权	qi ye zi zhu quan	44
+全员承租制	quan yuan cheng zu zhi	39
+全员风险抵押承包制	quan yuan feng xian di ya cheng bao zhi	37
+软预算约束	ruan yu suan yue shu	4
+上交利润递增包干	shang jiao li run di zeng bao gan	19
+社会所有制	she hui suo you zhi	31
+社会主义初级阶段所有制结构	she hui zhu yi chu ji jie duan suo you zhi jie gou	76
+社会主义股份制	she hui zhu yi gu fen zhi	32
+社会主义集体所有制	she hui zhu yi ji ti suo you zhi	80
+社会主义经济模式	she hui zhu yi jing ji mo shi	18
+社会主义全民所有制	she hui zhu yi quan min suo you zhi	81
+社会主义所有制	she hui zhu yi suo you zhi	82
+生产资料公有制	sheng chan zi liao gong you zhi	86
+生产资料国有制	sheng chan zi liao guo you zhi	84
+生产资料私有制	sheng chan zi liao si you zhi	87
+生产资料所有制	sheng chan zi liao suo you zhi	88
+市场社会主义模式	shi chang she hui zhu yi mo shi	13
+数量冲动	shu liang chong dong	7
+双重经济体制	shuang chong jing ji ti zhi	50
+私人企业	si ren qi ye	64
+私营经济	si ying jing ji	65
+所有权经营权分离原则	suo you quan jing ying quan fen li yuan ze	48
+所有制	suo you zhi	89
+所有制结构	suo you zhi jie gou	77
+所有制与体制	suo you zhi yu ti zhi	90
+土地所有制	tu di suo you zhi	78
+囤积倾向	tun ji qing xiang	6
+外商独资经营	wai shang du zi jing ying	59
+五种经济成分	wu zhong jing ji cheng fen	73
+小商品生产	xiao shang pin sheng chan	66
+小生产	xiao sheng chan	67
+需求约束型经济	xu qiu yue shu xing jing ji	10
+硬预算约束	ying yu suan yue shu	3
+预算约束	yu suan yue shu	5
+政企职责分开	zheng qi zhi ze fen kai	46
+中国特色的社会主义经济体制	zhong guo te se de she hui zhu yi jing ji ti zhi	51
+中外合资经营	zhong wai he zi jing ying	61
+中外合资企业	zhong wai he zi qi ye	60
+中外合作经营	zhong wai he zuo jing ying	63
+中外合作企业	zhong wai he zuo qi ye	62
+专业承包	zhuan ye cheng bao	22
+资本主义所有制	zi ben zhu yi suo you zhi	83
+资产经营责任制	zi chan jing ying ze ren zhi	38
+自负盈亏	zi fu ying kui	42
+资金分帐制	zi jin fen zhang zhi	28
+资源约束型经济	zi yuan yue shu xing jing ji	11
+自主经营	zi zhu jing ying	25
+租赁	zu lin	36
+租赁经营	zu lin jing ying	34
+租赁制	zu lin zhi	35

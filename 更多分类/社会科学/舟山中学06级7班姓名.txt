@@ -1,0 +1,218 @@
+# 词库名称: 舟山中学06级7班姓名
+# 词库分类: 教育教学
+# 词库描述: 同学，老师的姓名
+# 词条样例: 黄劲儒、傅林筱、曲俊翰、罗振豪、王立鼎、郑皓元
+# 解析词数: 211
+# 解析异常: 0
+
+安佳璐	an jia lu	140
+包跃跃	bao yue yue	4
+毕东耀	bi dong yao	148
+曹慧	cao hui	6
+曹颖懿	cao ying yi	14
+岑敏	cen min	163
+曾恕程	ceng shu cheng	20
+长颈鹿	chang jing lu	135
+陈尔鲁	chen er lu	5
+琛哥	chen ge	132
+陈光伟	chen guang wei	1
+陈昊	chen hao	115
+陈宏成	chen hong cheng	154
+陈江斌	chen jiang bin	9
+陈静	chen jing	25
+陈俊	chen jun	157
+陈柯亦	chen ke yi	143
+陈孟建	chen meng jian	53
+陈秋萍	chen qiu ping	149
+陈思学	chen si xue	114
+陈怡超	chen yi chao	100
+陈宇	chen yu	204
+陈宇大误	chen yu da wu	133
+陈泽	chen ze	191
+陈志芬	chen zhi fen	90
+程靖	cheng jing	26
+储岑晨	chu cen chen	184
+大熊	da xiong	136
+大闸蟹	da zha xie	134
+丁成云	ding cheng yun	153
+丁家骏	ding jia jun	173
+丁建平	ding jian ping	105
+董进波	dong jin bo	107
+范明玥	fan ming yue	123
+范筱筱	fan xiao xiao	35
+方加力	fang jia li	101
+方意达	fang yi da	94
+冯佳宜	feng jia yi	96
+冯露斌	feng lu bin	8
+冯路明	feng lu ming	7
+傅佳磊	fu jia lei	203
+傅杰	fu jie	117
+傅林筱	fu lin xiao	193
+傅宁	fu ning	128
+傅琪琪	fu qi qi	33
+高广灵	gao guang ling	86
+高倩云	gao qian yun	168
+谷鸿杰	gu hong jie	10
+顾乾栋	gu qian dong	80
+韩晓璐	han xiao lu	127
+郝正非	hao zheng fei	55
+何帆	he fan	57
+贺凯	he kai	85
+贺伊玛	he yi ma	82
+洪鼎易	hong ding yi	190
+洪丽亚	hong li ya	124
+黄劲儒	huang jin ru	200
+季骏杰	ji jun jie	195
+蒋碧超	jiang bi chao	32
+蒋龙	jiang long	180
+乐科威	le ke wei	187
+励大牛	li da niu	28
+李辉	li hui	95
+李佳洁	li jia jie	92
+李剑	li jian	77
+励宁	li ning	29
+李青	li qing	65
+李玮	li wei	144
+李晓艳	li xiao yan	158
+李彦辰	li yan chen	172
+李裕恒	li yu heng	177
+李烝韬	li zheng tao	183
+梁川	liang chuan	119
+梁丰杰	liang feng jie	209
+梁希中	liang xi zhong	13
+梁宇	liang yu	24
+林佩珍	lin pei zhen	99
+刘晨迪	liu chen di	167
+刘昊鹏	liu hao peng	175
+硫化硼	liu hua peng	131
+娄关山	lou guan shan	11
+楼伉侃	lou kang kan	12
+楼秋然	lou qiu ran	70
+陆海忠	lu hai zhong	151
+卢昀	lu yun	87
+罗伊楠	luo yi nan	69
+罗振豪	luo zhen hao	201
+马骁	ma xiao	174
+毛启航	mao qi hang	34
+穆晨林	mu chen lin	208
+倪晨帆	ni chen fan	97
+倪晨元	ni chen yuan	98
+潘国锋	pan guo feng	108
+潘劼皓	pan jie hao	79
+潘瑜	pan yu	185
+潘岳良	pan yue liang	155
+彭茹佩	peng ru pei	162
+濮扬	pu yang	122
+邱斌斌	qiu bin bin	46
+曲俊翰	qu jun han	194
+任嘉	ren jia	3
+任同星	ren tong xing	118
+戎驰	rong chi	188
+芮博路	rui bo lu	61
+芮海峰	rui hai feng	62
+沈佳予	shen jia yu	141
+沈美莉	shen mei li	54
+沈天伦	shen tian lun	60
+施建明	shi jian ming	42
+施建青	shi jian qing	41
+施啸天	shi xiao tian	27
+宋新民	song xin min	48
+孙海晶	sun hai jing	166
+孙涛	sun tao	125
+琐哥	suo ge	138
+唐华	tang hua	150
+汤金鑫	tang jin xin	44
+陶春仙	tao chun xian	156
+陶武斌	tao wu bin	106
+童骥	tong ji	74
+王琛	wang chen	159
+王后雄	wang hou xiong	50
+王华丹	wang hua dan	59
+王佳颖	wang jia ying	170
+王佳元	wang jia yuan	161
+汪建军	wang jian jun	49
+汪瑾	wang jin	51
+王锦阳	wang jin yang	130
+王静珊	wang jing shan	129
+王立鼎	wang li ding	207
+王迈迈	wang mai mai	58
+王慕演	wang mu yan	43
+王培芳	wang pei fang	171
+王茜雯	wang qian wen	81
+王曈	wang tong	113
+王燕	wang yan	160
+王瑜婷	wang yu ting	164
+王哲赟	wang zhe yun	198
+王卓栋	wang zhuo dong	66
+吴方杰	wu fang jie	75
+吴昊	wu hao	116
+吴佳艳	wu jia yan	31
+吴雷	wu lei	84
+吴潜云	wu qian yun	126
+吴思聪	wu si cong	206
+吴薇	wu wei	142
+吴政阳	wu zheng yang	192
+肖莹莹	xiao ying ying	56
+谢聪聪	xie cong cong	36
+鑫哥	xin ge	45
+忻愉	xin yu	145
+忻愉老女人	xin yu lao nv ren	137
+徐骏波	xu jun bo	64
+徐曼	xu man	146
+徐珊珊	xu shan shan	112
+徐唯璐	xu wei lu	93
+鄢波	yan bo	39
+杨晨骏	yang chen jun	121
+杨书林	yang shu lin	71
+杨雄	yang xiong	15
+杨雨薇	yang yu wei	91
+姚骏	yao jun	120
+姚祺	yao qi	197
+姚沅呈	yao yuan cheng	186
+叶飞	ye fei	23
+叶俊	ye jun	16
+叶擎钰	ye qing yu	199
+尹颂	yin song	181
+应超杰	ying chao jie	182
+俞吉运	yu ji yun	21
+余嘉诚	yu jia cheng	78
+虞佳栋	yu jia dong	76
+俞骏鸣	yu jun ming	176
+于明远	yu ming yuan	38
+余小冲	yu xiao chong	19
+袁观楼	yuan guan lou	179
+袁逸凡	yuan yi fan	189
+张晨霞	zhang chen xia	169
+张恒健	zhang heng jian	205
+章欢	zhang huan	22
+张静逸	zhang jing yi	88
+张梦瑶	zhang meng yao	30
+张少一	zhang shao yi	211
+张素红	zhang su hong	37
+张学民	zhang xue min	147
+张彦	zhang yan	52
+张莹	zhang ying	73
+张瑛	zhang ying	72
+张颖昳	zhang ying yi	47
+张裕良	zhang yu liang	152
+张誉耀	zhang yu yao	178
+张园	zhang yuan	210
+赵亮	zhao liang	102
+赵凌霄	zhao ling xiao	83
+赵之骏	zhao zhi jun	18
+郑皓元	zheng hao yuan	196
+郑静娈	zheng jing luan	165
+郑舒丹	zheng shu dan	40
+郑天宇	zheng tian yu	104
+忠哥	zhong ge	139
+周迪	zhou di	89
+周海光	zhou hai guang	63
+周骅	zhou hua	17
+朱宸	zhu chen	103
+朱光耀	zhu guang yao	111
+朱俊锦	zhu jun jin	2
+朱祁钰	zhu qi yu	109
+朱祁镇	zhu qi zhen	110
+朱思远	zhu si yuan	68
+朱庄俊	zhu zhuang jun	67
+宗宇	zong yu	202

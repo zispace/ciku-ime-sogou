@@ -1,0 +1,97 @@
+# 词库名称: 二战词典
+# 词库分类: 军事类
+# 词库描述: 二战相关词汇
+# 词条样例: 第二次世界大战、伊万、东线、西线、集团军群、第装甲集团军
+# 解析词数: 90
+# 解析异常: 0
+
+阿登	a deng	26
+阿拉曼	a la man	30
+阿纳姆	a na mu	2
+奥得	ao de	1
+巴巴罗萨	ba ba luo sa	82
+巴尔干	ba er gan	46
+白色方案	bai se fang an	81
+保卢斯	bao lu si	33
+贝当	bei dang	20
+北方集团军群	bei fang ji tuan jun qun	76
+北乌克兰集团军群	bei wu ke lan ji tuan jun qun	74
+步兵师	bu bing shi	22
+不列颠	bu lie dian	47
+大德意志装甲掷弹兵师	da de yi zhi zhuang jia zhi dan bing shi	65
+大西洋壁垒	da xi yang bi lei	83
+大纵深理论	da zong shen li lun	60
+但泽	dan ze	44
+党卫军	dang wei jun	68
+党卫军第阿道夫希特勒警卫旗队装甲师	dang wei jun di a dao fu xi te le jing wei qi dui zhuang jia shi	64
+党卫军第帝国装甲师	dang wei jun di di guo zhuang jia shi	63
+党卫军第骷髅装甲师	dang wei jun di ku lou zhuang jia shi	49
+党卫军第装甲集团军	dang wei jun di zhuang jia ji tuan jun	71
+党卫军全国总指挥	dang wei jun quan guo zong zhi hui	58
+德意志第三帝国	de yi zhi di san di guo	89
+第二次世界大战	di er ci shi jie da zhan	90
+第集团军	di ji tuan jun	70
+第六集团军	di liu ji tuan jun	34
+第六装甲集团军	di liu zhuang jia ji tuan jun	27
+第装甲集群	di zhuang jia ji qun	73
+第装甲集团军	di zhuang jia ji tuan jun	72
+东方战线	dong fang zhan xian	48
+东线	dong xian	85
+顿河	dun he	6
+顿河集团军群	dun he ji tuan jun qun	75
+敦克尔克	dun ke er ke	21
+非洲军	fei zhou jun	37
+伏尔加	fu er jia	11
+高加索	gao jia suo	9
+贡比涅	gong bi nie	19
+国防军	guo fang jun	69
+哈尔科夫	ha er ke fu	13
+汉斯	han si	86
+红军	hong jun	67
+虎式	hu shi	32
+华西列夫斯基	hua xi lie fu si ji	50
+火力优先	huo li you xian	59
+集团军群	ji tuan jun qun	79
+假战争	jia zhan zheng	41
+近卫军	jin wei jun	66
+飓风	ju feng	17
+凯特尔	kai te er	43
+克莱斯特	ke lai si te	5
+克里米亚	ke li mi ya	8
+克里特	ke li te	15
+库尔斯克	ku er si ke	45
+蓝色方案	lan se fang an	80
+里海	li hai	10
+列宁格勒	lie ning ge le	42
+列宁格勒方面军	lie ning ge le fang mian jun	54
+隆美尔	long mei er	38
+罗斯托夫	luo si tuo fu	12
+马尔他	ma er ta	4
+玛丽塔	ma li ta	16
+马奇诺	ma qi nuo	39
+曼施坦因	man shi tan yin	40
+毛子	mao zi	88
+蒙哥马利	meng ge ma li	29
+摩托化师	mo tuo hua shi	23
+南方集团军群	nan fang ji tuan jun qun	77
+南方面军	nan fang mian jun	55
+诺曼底	nuo man di	28
+裴迪南	pei di nan	31
+齐格菲	qi ge fei	3
+丘吉尔	qiu ji er	18
+塞瓦斯托波尔	sai wa si tuo bo er	7
+闪击战	shan ji zhan	61
+斯大林	si da lin	36
+斯大林格勒	si da lin ge le	35
+斯大林格勒方面军	si da lin ge le fang mian jun	53
+斯图卡	si tu ka	25
+乌克兰第方面军	wu ke lan di fang mian jun	52
+西方面军	xi fang mian jun	57
+昔兰尼加	xi lan ni jia	14
+西南方面军	xi nan fang mian jun	56
+西线	xi xian	84
+伊万	yi wan	87
+中央集团军群	zhong yang ji tuan jun qun	78
+朱可夫	zhu ke fu	51
+装甲师	zhuang jia shi	24
+装甲掷弹兵	zhuang jia zhi dan bing	62

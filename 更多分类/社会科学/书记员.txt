@@ -1,0 +1,71 @@
+# 词库名称: 书记员
+# 词库分类: 军事类
+# 词库描述: 常用
+# 解析词数: 65
+# 解析异常: 0
+
+按撤诉处理	an che su chu li	11
+保管人	bao guan ren	41
+本案双方的争议点	ben an shuang fang de zheng yi dian	30
+驳回	bo hui	54
+财产保全	cai chan bao quan	45
+财产权属	cai chan quan shu	62
+查封	cha feng	40
+撤诉	che su	12
+传票传唤	chuan piao chuan huan	13
+答辩期间已过	da bian qi jian yi guo	22
+的事实依据和法律依据	de shi shi yi ju he fa lv yi ju	2
+独任审判	du ren shen pan	18
+对证据要证明的内容有异议	dui zheng ju yao zheng ming de nei rong you yi yi	50
+对证据真实性无异议	dui zheng ju zhen shi xing wu yi yi	51
+法庭辩论	fa ting bian lun	31
+根据民事诉讼法第	gen ju min shi su song fa di	26
+公开审理	gong kai shen li	48
+公示催告	gong shi cui gao	16
+共有人	gong you ren	38
+合同纠纷	he tong jiu fen	63
+合议庭	he yi ting	3
+继续履行	ji xu lv xing	29
+建设工程施工合同	jian she gong cheng shi gong he tong	6
+建设工程施工合同关系已经解除	jian she gong cheng shi gong he tong guan xi yi jing jie chu	5
+简易程序	jian yi cheng xu	21
+开庭审理	kai ting shen li	49
+扣押	kou ya	39
+劳动合同	lao dong he tong	36
+劳动纠纷	lao dong jiu fen	58
+劳动争议	lao dong zheng yi	60
+劳动争议案件	lao dong zheng yi an jian	59
+劳动争议仲裁委员会	lao dong zheng yi zhong cai wei yuan hui	7
+留置	liu zhi	34
+判处	pan chu	55
+普通程序	pu tong cheng xu	1
+期间	qi jian	24
+人民陪审员	ren min pei shen yuan	4
+人身损害赔偿	ren shen sun hai pei chang	61
+商品房买卖合同	shang pin fang mai mai he tong	8
+商品房买卖合同纠纷	shang pin fang mai mai he tong jiu fen	9
+上诉状	shang su zhuang	23
+审判监督程序	shen pan jian du cheng xu	17
+送达	song da	25
+诉讼费用	su song fei yong	43
+诉讼请求	su song qing qiu	53
+提供证据	ti gong zheng ju	52
+调解	tiao jie	15
+庭审笔录	ting shen bi lu	65
+违约金	wei yue jin	27
+温绍勋	wen shao xun	20
+无正当理由拒不到庭	wu zheng dang li you ju bu dao ting	46
+现在进行法庭调查	xian zai jin xing fa ting diao cha	32
+协议	xie yi	37
+休庭	xiu ting	33
+宣判	xuan pan	14
+延迟履行	yan chi lv xing	28
+一般人身损害赔偿	yi ban ren shen sun hai pei chang	10
+依法传唤	yi fa chuan huan	47
+赵晓清	zhao xiao qing	19
+证据保全	zheng ju bao quan	44
+执行人	zhi xing ren	42
+质押	zhi ya	35
+仲裁委	zhong cai wei	57
+仲裁委员会	zhong cai wei yuan hui	56
+中华人民共和国民事诉讼法	zhong hua ren min gong he guo min shi su song fa	64

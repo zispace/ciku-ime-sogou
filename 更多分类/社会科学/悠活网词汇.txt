@@ -1,0 +1,152 @@
+# 词库名称: 悠活网词汇
+# 词库分类: 广告传媒
+# 词库描述: 悠活网是城市消费门户，为会员提供都市消费导航与联盟商家的促销打折优惠信息，在悠活网联盟商家消费享特惠折扣得积分好礼。
+# 词条样例: 悠活卡、折扣、悠活杂志、异业联盟、悠活联盟商家、悠活族
+# 解析词数: 145
+# 解析异常: 0
+
+按摩	an mo	102
+搬家	ban jia	36
+宝宝用品	bao bao yong pin	16
+保龄球馆	bao ling qiu guan	77
+便利店	bian li dian	47
+餐饮美食	can yin mei shi	126
+茶馆	cha guan	106
+产后恢复	chan hou hui fu	12
+超市	chao shi	48
+齿科	chi ke	41
+宠物	chong wu	42
+冲印	chong yin	38
+川菜	chuan cai	123
+打印	da yin	37
+电影院	dian ying yuan	105
+东北菜	dong bei cai	120
+东南亚菜	dong nan ya cai	111
+度假村	du jia cun	64
+儿童服饰	er tong fu shi	17
+儿童摄影	er tong she ying	23
+服饰	fu shi	57
+妇幼医院	fu you yi yuan	14
+高等教育	gao deng jiao yu	3
+高尔夫场	gao er fu chang	78
+个性写真	ge xing xie zhen	87
+公务员培训	gong wu yuan pei xun	2
+公寓式酒店	gong yu shi jiu dian	67
+公园	gong yuan	19
+购物服务	gou wu fu wu	61
+馆乒乓球馆	guan ping pang qiu guan	75
+广告服务	guang gao fu wu	29
+海鲜	hai xian	124
+韩国料理	han guo liao li	112
+化妆品	hua zhuang pin	91
+会员管理	hui yuan guan li	128
+婚庆服务	hun qing fu wu	43
+火锅	huo guo	116
+积分	ji fen	136
+家教	jia jiao	10
+家居建材	jia ju jian cai	52
+家政	jia zheng	35
+健身中心	jian shen zhong xin	83
+教育培训	jiao yu pei xun	11
+景点郊游	jing dian jiao you	20
+经济型酒店	jing ji xing jiu dian	68
+精品酒店	jing pin jiu dian	66
+酒吧	jiu ba	107
+酒店旅游	jiu dian lv you	72
+咖啡厅	ka fei ting	101
+快照	kuai zhao	39
+篮球场	lan qiu chang	81
+礼品服务	li pin fu wu	30
+联盟商家	lian meng shang jia	141
+留学移民培训	liu xue yi min pei xun	1
+鲁菜	lu cai	125
+旅行社	lv xing she	63
+旅游景点	lv you jing dian	62
+美发	mei fa	93
+美甲	mei jia	89
+美容	mei rong	92
+美容健身	mei rong jian shen	94
+面包甜点	mian bao tian dian	109
+母婴亲子	mu ying qin zi	28
+票务	piao wu	33
+品牌折扣店	pin pai zhe kou dian	54
+汽车代驾	qi che dai jia	32
+亲子乐园	qin zi le yuan	22
+青年旅舍	qing nian lv she	65
+清真	qing zhen	118
+全媒体	quan mei ti	134
+日本料理	ri ben liao li	113
+三星级酒店	san xing ji jiu dian	69
+摄影	she ying	40
+生活导航	sheng huo dao hang	132
+生活服务	sheng huo fu wu	45
+室内装潢设计	shi nei zhuang huang she ji	44
+食品	shi pin	59
+手工坊	shou gong fang	95
+瘦身纤体	shou shen xian ti	90
+书店	shu dian	50
+数码家电	shu ma jia dian	53
+四星级酒店	si xing ji jiu dian	70
+素菜	su cai	117
+特惠	te hui	137
+特色集市	te se ji shi	51
+体育场馆	ti yu chang guan	73
+外语培训	wai yu pei xun	7
+玩具	wan ju	18
+网球场	wang qiu chang	80
+文化艺术	wen hua yi shu	104
+文体教育	wen ti jiao yu	6
+舞蹈	wu dao	82
+武术场馆	wu shu chang guan	74
+五星级酒店	wu xing ji jiu dian	71
+西餐	xi can	110
+洗浴	xi yu	100
+湘菜	xiang cai	121
+小吃快餐	xiao chi kuai can	114
+消费点评	xiao fei dian ping	130
+消费互动	xiao fei hu dong	129
+消费向导	xiao fei xiang dao	131
+新疆	xin jiang	119
+休闲娱乐	xiu xian yu le	108
+学历教育	xue li jiao yu	5
+眼镜店	yan jing dian	49
+烟唐酒茶	yan tang jiu cha	58
+药店	yao dian	46
+异业联盟	yi ye lian meng	135
+医院	yi yuan	34
+婴儿游泳	ying er you yong	21
+婴幼儿教育	ying you er jiao yu	9
+幼儿才艺	you er cai yi	25
+幼儿外语	you er wai yu	26
+优惠	you hui	127
+悠活会员	you huo hui yuan	140
+悠活积分	you huo ji fen	139
+悠活卡	you huo ka	144
+悠活联盟商家	you huo lian meng shang jia	142
+悠活网	you huo wang	145
+悠活杂志	you huo za zhi	133
+悠活族	you huo zu	143
+游乐	you le	99
+游艺	you yi	98
+游泳馆	you yong guan	85
+瑜伽	yu jia	88
+羽毛球馆	yu mao qiu guan	84
+粤菜	yue cai	122
+月子服务	yue zi fu wu	13
+孕产用品	yun chan yong pin	15
+运动户外	yun dong hu wai	55
+孕妇写真	yun fu xie zhen	24
+早教中心	zao jiao zhong xin	27
+折扣	zhe kou	138
+整形	zheng xing	86
+职业培训	zhi ye pei xun	4
+中介	zhong jie	31
+中小学辅导	zhong xiao xue fu dao	8
+珠宝饰品	zhu bao shi pin	56
+桌面游戏	zhuo mian you xi	96
+桌球	zhuo qiu	76
+桌球馆	zhuo qiu guan	97
+自助餐	zi zhu can	115
+综合商场	zong he shang chang	60
+足疗	zu liao	103
+足球场	zu qiu chang	79

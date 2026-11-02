@@ -1,0 +1,281 @@
+# 词库名称: 期货专业术语
+# 词库分类: 金融保险
+# 词库描述: 期货专业术语
+# 词条样例: 变盘、白糖、不早了、创低、炒单、撤固
+# 解析词数: 274
+# 解析异常: 0
+
+摆动指标	bai dong zhi biao	273
+白糖	bai tang	266
+白糖指数	bai tang zhi shu	265
+白糖主力	bai tang zhu li	31
+比率	bi lv	272
+变盘	bian pan	269
+波段	bo duan	274
+波浪	bo lang	270
+波浪理论	bo lang li lun	271
+不破	bu po	268
+不上不下	bu shang bu xia	267
+长期	chang qi	251
+长线	chang xian	249
+炒单	chao dan	260
+成交	cheng jiao	254
+成交量	cheng jiao liang	253
+持仓	chi cang	264
+持仓量	chi cang liang	263
+冲高	chong gao	258
+冲过	chong guo	259
+冲破	chong po	252
+出局	chu ju	255
+创低	chuang di	262
+创高	chuang gao	256
+次低	ci di	261
+次高	ci gao	257
+打漏	da lou	236
+单边势	dan bian shi	245
+单边市	dan bian shi	246
+当期	dang qi	233
+到期	dao qi	231
+低点	di dian	242
+吊锤儿	diao chui er	244
+吊颈	diao jing	238
+跌不动	die bu dong	248
+跌不了	die bu liao	247
+跌势	die shi	228
+跌涨跌跌	die zhang die die	224
+豆类	dou lei	235
+豆粕指数	dou po zhi shu	234
+豆粕主力	dou po zhu li	27
+豆一指数	dou yi zhi shu	225
+豆一主力	dou yi zhu li	28
+豆油指数	dou you zhi shu	226
+豆油主力	dou you zhu li	29
+短炒	duan chao	243
+短多平仓	duan duo ping cang	239
+短空平仓	duan kong ping cang	237
+短期	duan qi	230
+短缺	duan que	232
+短视	duan shi	229
+短线	duan xian	227
+多单	duo dan	241
+多单平仓	duo dan ping cang	240
+反转	fan zhuan	217
+费氏	fei shi	223
+费氏比率	fei shi bi lv	222
+费氏时间	fei shi shi jian	220
+费氏时空	fei shi shi kong	219
+费氏数	fei shi shu	221
+费氏线	fei shi xian	218
+高低点	gao di dian	3
+高点	gao dian	216
+高位	gao wei	213
+隔夜	ge ye	211
+共震	gong zhen	210
+股指期货	gu zhi qi huo	209
+灌水园	guan shui yuan	214
+观望	guan wang	212
+过滤	guo lv	215
+横盘	heng pan	199
+沪胶	hu jiao	205
+沪胶指数	hu jiao zhi shu	203
+沪胶主力	hu jiao zhu li	24
+沪金	hu jin	206
+沪金指数	hu jin zhi shu	204
+沪铝	hu lv	202
+沪铝指数	hu lv zhi shu	201
+护盘	hu pan	200
+沪铜	hu tong	197
+沪铜指数	hu tong zhi shu	196
+沪铜主力	hu tong zhu li	22
+沪锌	hu xin	195
+沪锌指数	hu xin zhi shu	194
+沪锌主力	hu xin zhu li	23
+回撤	hui che	208
+回抽	hui chou	207
+回调	hui tiao	198
+级别	ji bie	193
+机构	ji gou	192
+价量	jia liang	190
+假突破	jia tu po	181
+胶多单开仓	jiao duo dan kai cang	16
+胶多单平仓	jiao duo dan ping cang	15
+胶空单开仓	jiao kong dan kai cang	8
+胶空单平仓	jiao kong dan ping cang	7
+胶卖出止损	jiao mai chu zhi sun	189
+胶买入止损	jiao mai ru zhi sun	188
+交易	jiao yi	179
+交易人	jiao yi ren	177
+交易日	jiao yi ri	178
+交易者	jiao yi zhe	174
+结构	jie gou	191
+节气线	jie qi xian	187
+今天	jin tian	182
+金源	jin yuan	180
+金源小鱼	jin yuan xiao yu	176
+金源小鱼期货论坛	jin yuan xiao yu qi huo lun tan	175
+精通	jing tong	183
+精铜	jing tong	184
+就是	jiu shi	185
+就算	jiu suan	186
+开仓	kai cang	172
+开盘	kai pan	169
+开盘价	kai pan jia	168
+看盘	kan pan	170
+看情况	kan qing kuang	167
+空单平仓	kong dan ping cang	171
+扩仓	kuo cang	173
+连豆	lian dou	165
+两档	liang dang	4
+聊天	liao tian	155
+临界	lin jie	154
+轮动	lun dong	164
+伦敦	lun dun	163
+伦敦金	lun dun jin	162
+伦敦铝	lun dun lv	161
+伦敦镍	lun dun nie	160
+伦敦铜	lun dun tong	159
+伦敦锌	lun dun xin	158
+论坛	lun tan	157
+伦铜	lun tong	156
+买开	mai kai	152
+卖开	mai kai	151
+买平	mai ping	150
+卖平	mai ping	149
+美豆指数	mei dou zhi shu	153
+没有	mei you	146
+美元	mei yuan	147
+美元指数	mei yuan zhi shu	148
+盘感	pan gan	144
+品种	pin zhong	142
+平仓	ping cang	145
+评估	ping gu	143
+期货人	qi huo ren	139
+期货数据更新	qi huo shu ju geng xin	138
+齐涨共跌	qi zhang gong die	133
+前低	qian di	141
+前高	qian gao	140
+强麦	qiang mai	136
+强麦指数	qiang mai zhi shu	135
+情况下	qing kuang xia	137
+趋势线	qu shi xian	134
+燃油指数	ran you zhi shu	126
+燃油主力	ran you zhu li	25
+日胶指数	ri jiao zhi shu	132
+日内	ri nei	131
+日图	ri tu	128
+日线图	ri xian tu	127
+入市	ru shi	129
+弱势	ruo shi	130
+三重过滤	san chong guo lv	120
+三角形	san jiao xing	116
+扫盘	sao pan	114
+杀跌	sha die	119
+上轨	shang gui	117
+上破	shang po	112
+上探	shang tan	109
+上提	shang ti	107
+上涨	shang zhang	106
+是啊	shi a	125
+市场	shi chang	121
+是的	shi de	118
+时间周期	shi jian zhou qi	32
+势态	shi tai	108
+实战	shi zhan	105
+收储	shou chu	124
+收盘	shou pan	113
+收盘价	shou pan jia	110
+死叉	si cha	122
+似破非破	si po fei po	111
+塑料	su liao	21
+塑料多单开仓	su liao duo dan kai cang	14
+塑料多单平仓	su liao duo dan ping cang	13
+塑料空单开仓	su liao kong dan kai cang	6
+塑料空单平仓	su liao kong dan ping cang	5
+塑料指数	su liao zhi shu	115
+塑料主力	su liao zhu li	26
+锁仓	suo cang	123
+天胶	tian jiao	103
+铜多单开仓	tong duo dan kai cang	20
+铜多单平仓	tong duo dan ping cang	19
+铜空单开仓	tong kong dan kai cang	12
+铜空单平仓	tong kong dan ping cang	11
+通盘	tong pan	97
+投机	tou ji	102
+头肩底	tou jian di	100
+头肩顶	tou jian ding	101
+投资	tou zi	94
+投资人	tou zi ren	93
+投资者	tou zi zhe	92
+图片	tu pian	96
+突破	tu po	95
+吞吃	tun chi	104
+吞没	tun mo	99
+托盘	tuo pan	98
+晚上好	wan shang hao	91
+系统	xi tong	85
+下轨	xia gui	90
+下破	xia po	89
+下探	xia tan	87
+线图	xian tu	166
+箱体	xiang ti	86
+小时图	xiao shi tu	88
+小阳	xiao yang	81
+小阴	xiao yin	80
+谢谢兄弟	xie xie xiong di	82
+锌多单开仓	xin duo dan kai cang	18
+锌多单平仓	xin duo dan ping cang	17
+锌空单开仓	xin kong dan kai cang	10
+锌空单平仓	xin kong dan ping cang	9
+心态	xin tai	83
+形态	xing tai	84
+压力线	ya li xian	2
+阳阴阳阳	yang yin yang yang	74
+硬麦指数	ying mai zhi shu	78
+预测	yu ce	79
+玉米指数	yu mi zhi shu	77
+遇阻	yu zu	73
+月图	yue tu	76
+月线图	yue xian tu	75
+早上好	zao shang hao	40
+涨不动	zhang bu dong	72
+涨势	zhang shi	43
+震荡市	zhen dang shi	64
+郑棉	zheng mian	49
+郑棉指数	zheng mian zhi shu	47
+郑糖	zheng tang	39
+郑州	zheng zhou	34
+支撑	zhi cheng	71
+支撑位	zhi cheng wei	70
+支撑线	zhi cheng xian	69
+指数	zhi shu	250
+止损	zhi sun	41
+止赢	zhi ying	35
+中期	zhong qi	46
+中线	zhong xian	37
+周末看图说话	zhou mo kan tu shuo hua	48
+周期	zhou qi	45
+周图	zhou tu	38
+周线	zhou xian	1
+周线图	zhou xian tu	36
+筑底	zhu di	68
+主力	zhu li	52
+转折	zhuan zhe	33
+追多	zhui duo	67
+追空	zhui kong	54
+追势	zhui shi	44
+综合铝	zong he lv	61
+综合镍	zong he nie	60
+综合铅	zong he qian	59
+综合铜	zong he tong	58
+综合锡	zong he xi	57
+综合锌	zong he xin	56
+棕榈油	zong lv you	50
+棕榈主力	zong lv zhu li	30
+走势	zou shi	42
+阻力	zu li	53
+阻力位	zu li wei	51
+最低	zui di	66
+最低价	zui di jia	65
+最高	zui gao	63
+最高价	zui gao jia	62
+做空	zuo kong	55

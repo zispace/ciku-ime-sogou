@@ -1,0 +1,293 @@
+# 词库名称: 军事训练
+# 词库分类: 军事类
+# 词库描述: 依据《中国人民解放军军语》编制。
+# 词条样例: 战场练兵、合同战术训练、协同作战训练、军事训练
+# 解析词数: 286
+# 解析异常: 0
+
+按级任教	an ji ren jiao	176
+靶子	ba zi	51
+备课	bei ke	182
+本级战术	ben ji zhan shu	232
+本科	ben ke	207
+比武	bi wu	146
+毕业考试	bi ye kao shi	166
+编组练习	bian zu lian xi	138
+编组作业	bian zu zuo ye	137
+兵教兵	bing jiao bing	150
+兵教官	bing jiao guan	151
+兵棋作业	bing qi zuo ye	120
+兵种战术训练	bing zhong zhan shu xun lian	270
+步兵战斗教程	bu bing zhan dou jiao cheng	41
+补充情况	bu chong qing kuang	24
+补充想定	bu chong xiang ding	25
+部队训练工作条例	bu dui xun lian gong zuo tiao li	248
+参观教学	can guan jiao xue	172
+参谋六会	can mou liu hui	231
+参谋人员	can mou ren yuan	230
+长方形地靶	chang fang xing di ba	1
+刺杀基本动作	ci sha ji ben dong zuo	8
+刺杀训练	ci sha xun lian	9
+单方战术演习	dan fang zhan shu yan xi	102
+单个教练	dan ge jiao lian	139
+到课率	dao ke lv	190
+导演	dao yan	91
+导演计划	dao yan ji hua	84
+地段调理员	di duan tiao li yuan	89
+电化教学	dian hua jiao xue	171
+动作要领	dong zuo yao ling	148
+端末调理员	duan mo tiao li yuan	88
+对刺	dui ci	7
+对刺基本动作	dui ci ji ben dong zuo	6
+对抗演习	dui kang yan xi	104
+队列训练	dui lie xun lian	263
+多级演习	duo ji yan xi	103
+飞行教令	fei xing jiao ling	43
+分段演习	fen duan yan xi	95
+分段作业	fen duan zuo ye	130
+分练	fen lian	135
+分组作业	fen zu zuo ye	136
+辅导	fu dao	185
+干部训练	gan bu xun lian	255
+干部战术训练四个环节	gan bu zhan shu xun lian si ge huan jie	115
+岗位练兵	gang wei lian bing	144
+高度的纪律性	gao du de ji lv xing	283
+共同科目	gong tong ke mu	218
+官兵互教	guan bing hu jiao	153
+官教兵	guan jiao bing	152
+观摩教学	guan mo jiao xue	178
+国家考试	guo jia kao shi	167
+海军五项	hai jun wu xiang	221
+函授	han shou	118
+函授作业	han shou zuo ye	117
+合练	he lian	134
+合同训练	he tong xun lian	272
+合同战术训练	he tong zhan shu xun lian	271
+后勤学院	hou qin xue yuan	214
+会操	hui cao	145
+会传	hui chuan	226
+会读	hui du	225
+会画	hui hua	227
+会记	hui ji	224
+会算	hui suan	223
+会写	hui xie	228
+基本案	ji ben an	23
+基本想定	ji ben xiang ding	26
+基础训练	ji chu xun lian	257
+机动日	ji dong ri	235
+机枪靶	ji qiang ba	49
+技术训练	ji shu xun lian	267
+集团作业	ji tuan zuo ye	124
+集训队	ji xun dui	160
+假定作战时间	jia ding zuo zhan shi jian	82
+假想敌	jia xiang di	80
+坚定正确的政治方向	jian ding zheng que de zheng zhi fang xiang	202
+艰苦奋斗	jian ku fen dou	197
+艰苦朴素的工作作风	jian ku pu su de gong zuo zuo feng	200
+讲稿	jiang gao	33
+讲评	jiang ping	170
+讲义	jiang yi	34
+教案	jiao an	35
+教材	jiao cai	36
+教程	jiao cheng	42
+教导队	jiao dao dui	162
+教范	jiao fan	39
+教练弹	jiao lian tan	58
+教令	jiao ling	46
+教学编制	jiao xue bian zhi	19
+教学大纲	jiao xue da gang	195
+教学法集训	jiao xue fa ji xun	183
+教学计划	jiao xue ji hua	194
+教学民主	jiao xue min zhu	154
+教学勤务	jiao xue qin wu	66
+教学勤务分队	jiao xue qin wu fen dui	65
+教学日志	jiao xue ri zhi	191
+教学设施	jiao xue she shi	76
+教学实施计划	jiao xue shi shi ji hua	193
+教学提纲	jiao xue ti gang	32
+教学提示	jiao xue ti shi	31
+教学研究室	jiao xue yan jiu shi	210
+教学装备	jiao xue zhuang bei	77
+教研室	jiao yan shi	209
+进修	jin xiu	250
+警报传递演习	jing bao chuan di yan xi	106
+军队院校	jun dui yuan xiao	217
+军教片	jun jiao pian	53
+军教影片	jun jiao ying pian	54
+军人体质	jun ren ti zhi	260
+军事训练	jun shi xun lian	286
+抗大教育方针	kang da jiao yu fang zhen	203
+抗大校风	kang da xiao feng	199
+抗大校训	kang da xiao xun	198
+考核	kao he	168
+考核性演习	kao he xing yan xi	96
+考勤	kao qin	169
+课程配当	ke cheng pei dang	192
+课题	ke ti	233
+可行案	ke xing an	22
+课终测验	ke zhong ce yan	164
+科终测验	ke zhong ce yan	163
+空包弹	kong bao dan	56
+空军五项	kong jun wu xiang	220
+理论学习	li lun xue xi	114
+练兵热忱	lian bing re chen	147
+连贯作业	lian guan zuo ye	129
+联合演习	lian he yan xi	105
+练习分队	lian xi fen dui	63
+临战训练	lin zhan xun lian	279
+灵活机动的战略战术	ling huo ji dong de zhan lue zhan shu	201
+陆军五项	lu jun wu xiang	222
+轮训	lun xun	251
+轮训队	lun xun dui	161
+模拟教学	mo ni jiao xue	173
+模拟训练器材	mo ni xun lian qi cai	60
+模拟训练弹	mo ni xun lian tan	57
+培训	pei xun	252
+评教评学	ping jiao ping xue	149
+汽车维护修理教范	qi che wei hu xiu li jiao fan	37
+企图立案	qi tu li an	29
+器械体操训练	qi xie ti cao xun lian	259
+期终考试	qi zhong kao shi	165
+情况显示	qing kuang xian shi	79
+群众性练兵	qun zhong xing lian bing	155
+三手活动	san shou huo dong	141
+沙盘作业	sha pan zuo ye	119
+射击出发地线	she ji chu fa di xian	10
+射击地线	she ji di xian	11
+射击规则	she ji gui ze	14
+射击基础训练	she ji ji chu xun lian	17
+射击纪律	she ji ji lv	13
+射击技术	she ji ji shu	15
+射击教范	she ji jiao fan	38
+射击训练	she ji xun lian	18
+射击预习	she ji yu xi	16
+涉及姿势	she ji zi shi	12
+实兵演习	shi bing yan xi	99
+实兵指挥	shi bing zhi hui	112
+实弹射击教令	shi dan she ji jiao ling	45
+实弹演习	shi dan yan xi	100
+实弹战术演习	shi dan zhan shu yan xi	101
+示范动作	shi fan dong zuo	131
+示范分队	shi fan fen dui	64
+示范演习	shi fan yan xi	98
+示范作业	shi fan zuo ye	132
+试教	shi jiao	180
+示教	shi jiao	179
+室内作业	shi nei zuo ye	122
+实习	shi xi	184
+实验室	shi yan shi	75
+实验性演习	shi yan xing yan xi	97
+适应性训练	shi ying xing xun lian	278
+首长机关演习	shou zhang ji guan yan xi	108
+司令部训练	si ling bu xun lian	249
+司令部演习	si ling bu yan xi	107
+速成系	su cheng xi	204
+坦克靶	tan ke ba	48
+坦克战斗教程	tan ke zhan dou jiao cheng	40
+梯形投弹场	ti xing tou dan chang	2
+体育训练	ti yu xun lian	261
+调理员	tiao li yuan	90
+通过障碍训练	tong guo zhang ai xun lian	258
+投弹训练	tou dan xun lian	4
+投弹中心线	tou dan zhong xin xian	3
+图上作业	tu shang zuo ye	121
+推演	tui yan	83
+完成系	wan cheng xi	205
+现地备课	xian di bei ke	181
+现地作业	xian di zuo ye	123
+先训连	xian xun lian	158
+想定	xiang ding	30
+想定作业	xiang ding zuo ye	126
+协同作战训练	xie tong zuo zhan xun lian	268
+形象化教学	xing xiang hua jiao xue	174
+胸靶	xiong ba	50
+学术报告会	xue shu bao gao hui	187
+学术讲座	xue shu jiang zuo	186
+学术研究会	xue shu yan jiu hui	188
+学制	xue zhi	208
+训练保障	xun lian bao zhang	78
+训练编制	xun lian bian zhi	20
+训练标兵	xun lian biao bing	140
+训练标准	xun lian biao zhun	156
+训练场地	xun lian chang di	72
+训练大纲	xun lian da gang	244
+训练弹药	xun lian dan yao	59
+训练地图	xun lian di tu	52
+训练点	xun lian dian	69
+训练方针	xun lian fang zhen	246
+训练改革	xun lian gai ge	157
+训练规划	xun lian gui hua	243
+训练基地	xun lian ji di	68
+训练计划	xun lian ji hua	242
+训练科目	xun lian ke mu	234
+训练摩托小时	xun lian mo tuo xiao shi	55
+训练器材	xun lian qi cai	62
+训练日	xun lian ri	236
+训练试点	xun lian shi dian	159
+训练时间比例	xun lian shi jian bi li	237
+训练指标	xun lian zhi biao	238
+训练指导思想	xun lian zhi dao si xiang	247
+训练制度	xun lian zhi du	245
+训练指示	xun lian zhi shi	241
+训练准备会	xun lian zhun bei hui	189
+演习	yan xi	111
+演习场	yan xi chang	70
+演习导演部	yan xi dao yan bu	92
+演习计划	yan xi ji hua	86
+演习时间	yan xi shi jian	81
+演习实施计划	yan xi shi shi ji hua	85
+演习文书	yan xi wen shu	87
+养成教育	yang cheng jiao yu	262
+夜间训练	ye jian xun lian	264
+业务技能	ye wu ji neng	229
+野营训练	ye ying xun lian	277
+一兵多用	yi bing duo yong	143
+一专多能	yi zhuan duo neng	142
+因人施教	yin ren shi jiao	175
+英勇牺牲	ying yong xi sheng	196
+应用训练	ying yong xun lian	256
+优良的战斗作风	you liang de zhan dou zuo feng	281
+有效部位	you xiao bu wei	5
+预科	yu ke	206
+预演	yu yan	93
+院校工作条例	yuan xiao gong zuo tiao li	212
+院校教学协作中心	yuan xiao jiao xue xie zuo zhong xin	67
+院校体制	yuan xiao ti zhi	211
+院校训练	yuan xiao xun lian	253
+月表	yue biao	240
+越野训练	yue ye xun lian	219
+在职训练	zai zhi xun lian	254
+战备训练	zhan bei xun lian	280
+战场练兵	zhan chang lian bing	276
+战斗勤务训练	zhan dou qin wu xun lian	266
+战斗条令	zhan dou tiao ling	47
+战斗作风	zhan dou zuo feng	282
+战例教育	zhan li jiao yu	116
+战例研究	zhan li yan jiu	113
+战术分段训练	zhan shu fen duan xun lian	128
+战术技术水平	zhan shu ji shu shui ping	285
+战术训练	zhan shu xun lian	273
+战术演习	zhan shu yan xi	109
+战术演习教令	zhan shu yan xi jiao ling	44
+战术作业	zhan shu zuo ye	125
+战役训练	zhan yi xun lian	274
+战役演习	zhan yi yan xi	110
+阵地练兵	zhen di lian bing	275
+政治学院	zheng zhi xue yuan	215
+指挥学院	zhi hui xue yuan	216
+制式训练器材	zhi shi xun lian qi cai	61
+周表	zhou biao	239
+专长任教	zhuan chang ren jiao	177
+专修室	zhuan xiu shi	74
+专业技术教室	zhuan ye ji shu jiao shi	73
+专业想定	zhuan ye xiang ding	27
+专业训练	zhuan ye xun lian	265
+专业院校	zhuan ye yuan xiao	213
+专业战术训练	zhuan ye zhan shu xun lian	269
+综合想定	zong he xiang ding	28
+综合训练	zong he xun lian	127
+综合训练场	zong he xun lian chang	71
+综合演习	zong he yan xi	94
+组织指挥能力	zu zhi zhi hui neng li	284
+作业	zuo ye	133
+作业指导法	zuo ye zhi dao fa	21

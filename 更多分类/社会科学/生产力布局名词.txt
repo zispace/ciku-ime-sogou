@@ -1,0 +1,60 @@
+# 词库名称: 生产力布局名词
+# 词库分类: 社科类
+# 词库描述: 生产力布局名词
+# 词条样例: 生产力布局、布局效果、布局因素、地区经济专业化、中世纪城市
+# 解析词数: 53
+# 解析异常: 0
+
+布局效果	bu ju xiao guo	52
+布局因素	bu ju yin su	48
+布局指标	bu ju zhi biao	47
+布局指向	bu ju zhi xiang	46
+城市功能	cheng shi gong neng	35
+城市规模	cheng shi gui mo	34
+城市化	cheng shi hua	18
+城市经济结构	cheng shi jing ji jie gou	22
+城市经济体制改革	cheng shi jing ji ti zhi gai ge	24
+城市经济网络	cheng shi jing ji wang luo	23
+城市聚集体和城市带	cheng shi ju ji ti he cheng shi dai	17
+城市生态系统	cheng shi sheng tai xi tong	21
+城市土地使用费	cheng shi tu di shi yong fei	26
+城市土地使用权有偿转让	cheng shi tu di shi yong quan you chang zhuan rang	25
+城市外部联系	cheng shi wai bu lian xi	20
+城市性质	cheng shi xing zhi	36
+城市综合开发	cheng shi zong he kai fa	28
+大中小城市	da zhong xiao cheng shi	31
+地区经济专业化	di qu jing ji zhuan ye hua	44
+地域分工	di yu fen gong	45
+地域生产综合体	di yu sheng chan zong he ti	49
+国土规划	guo tu gui hua	7
+国土开发和整治	guo tu kai fa he zheng zhi	6
+国土资源	guo tu zi yuan	8
+近代城市	jin dai cheng shi	37
+经济技术开发区	jing ji ji shu kai fa qu	11
+经济区	jing ji qu	42
+经济协作区	jing ji xie zuo qu	40
+经济行政区	jing ji xing zheng qu	41
+经济影响地域	jing ji ying xiang di yu	43
+旧城改造	jiu cheng gai zao	27
+开发地区	kai fa di qu	12
+科技工业区	ke ji gong ye qu	10
+老少边穷地区	lao shao bian qiong di qu	14
+流域规划	liu yu gui hua	3
+区际商品率	qu ji shang pin lv	15
+区域规划	qu yu gui hua	4
+三大经济地带	san da jing ji di dai	13
+生产力布局	sheng chan li bu ju	53
+生产力布局规律	sheng chan li bu ju gui lv	50
+生产力布局原则	sheng chan li bu ju yuan ze	51
+生态规划	sheng tai gui hua	2
+梯级开发	ti ji kai fa	1
+未开发地区	wei kai fa di qu	9
+卫星城	wei xing cheng	30
+沿海开放城市	yan hai kai fang cheng shi	19
+早期城市	zao qi cheng shi	39
+中国城市发展基本方针	zhong guo cheng shi fa zhan ji ben fang zhen	16
+中世纪城市	zhong shi ji cheng shi	38
+中心城市	zhong xin cheng shi	29
+专业性城市	zhuan ye xing cheng shi	32
+综合考察	zong he kao cha	5
+综合性城市	zong he xing cheng shi	33

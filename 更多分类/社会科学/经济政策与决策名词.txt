@@ -1,0 +1,71 @@
+# 词库名称: 经济政策与决策名词
+# 词库分类: 社科类
+# 词库描述: 经济政策与决策名词
+# 词条样例: 四个现代化、农轻重为序、治理经济环境整顿经济秩序、国际经济大循环、外向型经济
+# 解析词数: 64
+# 解析异常: 0
+
+长期调节	chang qi tiao jie	16
+持久比例准则	chi jiu bi li zhun ze	15
+对内搞活经济对外开放	dui nei gao huo jing ji dui wai kai fang	52
+多级决策过程	duo ji jue ce guo cheng	24
+发展经济保障供给	fa zhan jing ji bao zhang gong ji	61
+风险决策	feng xian jue ce	28
+公共政策	gong gong zheng ce	33
+共同富裕	gong tong fu yu	39
+国际经济大循环	guo ji jing ji da xun huan	47
+国际贸易政策	guo ji mao yi zheng ce	36
+国民经济预警系统	guo min jing ji yu jing xi tong	32
+宏观分配计划	hong guan fen pei ji hua	11
+宏观经济分配计划调节	hong guan jing ji fen pei ji hua tiao jie	20
+宏观经济调节体系	hong guan jing ji tiao jie ti xi	5
+宏观经济政策	hong guan jing ji zheng ce	38
+宏观消费决策	hong guan xiao fei jue ce	26
+会计价格	hui ji jia ge	18
+计划经济与市场调节相结合	ji hua jing ji yu shi chang tiao jie xiang jie he	50
+价格稳定性陷阱	jia ge wen ding xing xian jing	6
+价格信号调节	jia ge xin hao tiao jie	8
+经济发展水平	jing ji fa zhan shui ping	40
+经济发展战略	jing ji fa zhan zhan lue	48
+经济决策	jing ji jue ce	62
+经济伦理	jing ji lun li	2
+经济特区	jing ji te qu	45
+经济政策	jing ji zheng ce	63
+经济政策与决策	jing ji zheng ce yu jue ce	64
+经济总量平衡	jing ji zong liang ping heng	12
+决策	jue ce	30
+决策模型	jue ce mo xing	21
+决策体制	jue ce ti zhi	29
+决策信息	jue ce xin xi	22
+决策支持系统	jue ce zhi chi xi tong	23
+客观均衡条件	ke guan jun heng tiao jian	10
+垄断税	long duan shui	17
+论十大关系	lun shi da guan xi	60
+目标模式	mu biao mo shi	42
+农轻重比例	nong qing zhong bi li	56
+农轻重为序	nong qing zhong wei xu	57
+人口政策	ren kou zheng ce	35
+社会经济动力结构	she hui jing ji dong li jie gou	31
+社会主义建设总路线	she hui zhu yi jian she zong lu xian	59
+蛇口模式	she kou mo shi	43
+深圳模式	shen zhen mo shi	44
+十大经济建设方针	shi da jing ji jian she fang zhen	53
+数量信号调节	shu liang xin hao tiao jie	7
+四个现代化	si ge xian dai hua	58
+调整改革整顿提高	tiao zheng gai ge zheng dun ti gao	54
+调整巩固充实提高	tiao zheng gong gu chong shi ti gao	55
+外向型经济	wai xiang xing jing ji	46
+微观经济市场调节	wei guan jing ji shi chang tiao jie	19
+微观经济政策	wei guan jing ji zheng ce	37
+微观消费决策	wei guan xiao fei jue ce	25
+文化经济	wen hua jing ji	1
+相机抉择方法	xiang ji jue ze fang fa	3
+消费决策	xiao fei jue ce	27
+小康水平	xiao kang shui ping	41
+一个中心两个基本点	yi ge zhong xin liang ge ji ben dian	51
+政策的经济评价	zheng ce de jing ji ping jia	34
+治理经济环境整顿经济秩序	zhi li jing ji huan jing zheng dun jing ji zhi xu	49
+主观均衡条件	zhu guan jun heng tiao jian	9
+自动稳定器	zi dong wen ding qi	4
+资源配置	zi yuan pei zhi	14
+资源优化配置	zi yuan you hua pei zhi	13

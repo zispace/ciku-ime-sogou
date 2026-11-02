@@ -1,0 +1,69 @@
+# 词库名称: 空降兵
+# 词库分类: 军事类
+# 词库描述: 依据《中国人民解放军军语》编制。
+# 词条样例: 边前进、边组织战斗、叠伞、被迫跳伞
+# 解析词数: 62
+# 解析异常: 0
+
+被迫跳伞	bei po tiao san	62
+边集合	bian ji he	61
+边前进	bian qian jin	60
+边组织战斗	bian zu zhi zhan dou	59
+乘载	cheng zai	58
+出发机场	chu fa ji chang	57
+待运地区	dai yun di qu	56
+地面战斗阶段	di mian zhan dou jie duan	55
+叠伞	die san	54
+多点空降	duo dian kong jiang	53
+二等	er deng	52
+分批空降	fen pi kong jiang	51
+机降	ji jiang	50
+集结地区	ji jie di qu	49
+集中空降	ji zhong kong jiang	48
+降落伞	jiang luo san	47
+解脱降落伞	jie tuo jiang luo san	46
+净空	jing kong	45
+净空条件	jing kong tiao jian	44
+空降	kong jiang	43
+空降编成	kong jiang bian cheng	42
+空降兵	kong jiang bing	41
+空降兵战斗准备等级	kong jiang bing zhan dou zhun bei deng ji	40
+空降场	kong jiang chang	39
+空降出发地区	kong jiang chu fa di qu	38
+空降单位	kong jiang dan wei	37
+空降地区	kong jiang di qu	36
+空降集合	kong jiang ji he	35
+空降集团	kong jiang ji tuan	34
+空降阶段	kong jiang jie duan	33
+空降时机	kong jiang shi ji	32
+空降时间	kong jiang shi jian	31
+空降运输协同	kong jiang yun shu xie tong	30
+空降战斗地区	kong jiang zhan dou di qu	29
+空降战斗准备阶段	kong jiang zhan dou zhun bei jie duan	28
+空降着陆	kong jiang zhuo lu	27
+空降作战	kong jiang zuo zhan	26
+陆地跳伞	lu di tiao san	25
+人用伞	ren yong san	24
+三等	san deng	23
+伞降	san jiang	22
+伞降高度	san jiang gao du	21
+伞降散步面积	san jiang san bu mian ji	20
+射伞枪开伞	she san qiang kai san	19
+绳拉开伞	sheng la kai san	18
+试验跳伞	shi yan tiao san	17
+手拉开伞	shou la kai san	16
+水上跳伞	shui shang tiao san	15
+特种空降	te zhong kong jiang	14
+跳伞	tiao san	13
+物用伞	wu yong san	12
+训练跳伞	xun lian tiao san	11
+一等	yi deng	10
+预备空降场	yu bei kong jiang chang	9
+运输空降兵	yun shu kong jiang bing	8
+战斗跳伞	zhan dou tiao san	7
+战略空降	zhan lue kong jiang	6
+战术空降	zhan shu kong jiang	5
+战役空降	zhan yi kong jiang	4
+直升机降落场	zhi sheng ji jiang luo chang	3
+专项跳伞任务	zhuan xiang tiao san ren wu	2
+专用降落伞	zhuan yong jiang luo san	1

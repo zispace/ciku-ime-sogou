@@ -1,0 +1,99 @@
+# 词库名称: 计划理论名词
+# 词库分类: 社科类
+# 词库描述: 计划理论名词
+# 词条样例: 计划法、计划权、地区综合平衡、国民经济平衡表、计划管理体制
+# 解析词数: 92
+# 解析异常: 0
+
+变通发展战略	bian tong fa zhan zhan lue	5
+部门法	bu men fa	33
+部门计划	bu men ji hua	49
+参数法	can shu fa	31
+长期计划	chang qi ji hua	56
+传统发展战略	chuan tong fa zhan zhan lue	6
+地方计划	di fang ji hua	50
+地区综合平衡	di qu zong he ping heng	81
+定额法	ding e fa	32
+短期计划	duan qi ji hua	54
+对外开放	dui wai kai fang	70
+滚动计划	gun dong ji hua	53
+国民经济和社会发展计划	guo min jing ji he she hui fa zhan ji hua	85
+国民经济计划体系	guo min jing ji ji hua ti xi	84
+国民经济平衡表	guo min jing ji ping heng biao	80
+国民经济平衡表体系	guo min jing ji ping heng biao ti xi	79
+国民经济综合平衡	guo min jing ji zong he ping heng	82
+横向联系	heng xiang lian xi	60
+宏观控制	hong guan kong zhi	65
+基层计划	ji ceng ji hua	48
+计划	ji hua	91
+计划编制程序	ji hua bian zhi cheng xu	17
+计划编制方法	ji hua bian zhi fang fa	38
+计划草案	ji hua cao an	16
+计划单列	ji hua dan lie	71
+计划法	ji hua fa	90
+计划方法	ji hua fang fa	39
+计划纲要	ji hua gang yao	15
+计划管理	ji hua guan li	77
+计划管理体制	ji hua guan li ti zhi	76
+计划管理组织系统	ji hua guan li zu zhi xi tong	73
+计划机制	ji hua ji zhi	87
+计划检查方法	ji hua jian cha fang fa	37
+计划经济	ji hua jing ji	88
+计划决策	ji hua jue ce	19
+计划理论	ji hua li lun	92
+计划利润	ji hua li run	41
+计划评审技术	ji hua ping shen ji shu	40
+计划权	ji hua quan	89
+计划体制改革	ji hua ti zhi gai ge	74
+计划体制模式	ji hua ti zhi mo shi	75
+计划调节	ji hua tiao jie	86
+计划预测	ji hua yu ce	20
+计划指标	ji hua zhi biao	47
+计划指标体系	ji hua zhi biao ti xi	46
+积极平衡消极平衡	ji ji ping heng xiao ji ping heng	78
+价值型投入产出表	jia zhi xing tou ru chan chu biao	27
+价值指标	jia zhi zhi biao	43
+间接计划	jian jie ji hua	67
+间接控制	jian jie kong zhi	66
+建议数字	jian yi shu zi	14
+经济参数	jing ji can shu	61
+经济杠杆	jing ji gang gan	62
+经济模型	jing ji mo xing	24
+经济目标	jing ji mu biao	11
+经济社会发展战略	jing ji she hui fa zhan zhan lue	12
+经济手段	jing ji shou duan	64
+经济数学模型	jing ji shu xue mo xing	25
+考核指标与核算指标	kao he zhi biao yu he suan zhi biao	42
+控制数字	kong zhi shu zi	13
+零基计划	ling ji ji hua	52
+目标规划法	mu biao gui hua fa	35
+区域发展战略	qu yu fa zhan zhan lue	3
+全国一盘棋	quan guo yi pan qi	72
+社会总供给与社会总需求平衡	she hui zong gong ji yu she hui zong xu qiu ping heng	2
+实物型投入产出表	shi wu xing tou ru chan chu biao	26
+实物指标	shi wu zhi biao	44
+数量指标与质量指标	shu liang zhi biao yu zhi liang zhi biao	45
+投入产出表	tou ru chan chu biao	28
+投入产出法	tou ru chan chu fa	29
+完全消耗系数	wan quan xiao hao xi shu	22
+完全需要系数	wan quan xu yao xi shu	21
+五年计划	wu nian ji hua	18
+行政手段	xing zheng shou duan	63
+战略步骤	zhan lue bu zhou	8
+战略措施	zhan lue cuo shi	7
+战略目标	zhan lue mu biao	10
+战略重点	zhan lue zhong dian	9
+指导性计划	zhi dao xing ji hua	57
+直接计划	zhi jie ji hua	69
+直接控制	zhi jie kong zhi	68
+直接消耗系数	zhi jie xiao hao xi shu	23
+指令性计划	zhi ling xing ji hua	58
+中期计划	zhong qi ji hua	55
+中央计划	zhong yang ji hua	51
+资本主义计划	zi ben zhu yi ji hua	1
+资源法	zi yuan fa	34
+综合发展战略	zong he fa zhan zhan lue	4
+综合平衡	zong he ping heng	83
+综合平衡法	zong he ping heng fa	36
+总盘子法	zong pan zi fa	30
+纵向联系	zong xiang lian xi	59

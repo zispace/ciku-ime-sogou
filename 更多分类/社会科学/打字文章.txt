@@ -1,0 +1,106 @@
+# 词库名称: 打字文章
+# 词库分类: 社会学
+# 词库描述: 更好的练习打字速度，提高自己的打字水平。
+# 词条样例: 重要思想为指导、全面落实党的教育方针、以理想信念教育为核心、以爱国主义教育为重点、以大学生全面发展为目标、与时俱进
+# 解析词数: 99
+# 解析异常: 0
+
+按照产业集聚	an zhao chan ye ji ju	12
+八荣八耻	ba rong ba chi	76
+包含着爱国主义	bao han zhe ai guo zhu yi	67
+大力发展信息	da li fa zhan xin xi	10
+大型石油化工	da xing shi you hua gong	20
+邓小平理论和	deng xiao ping li lun he	96
+地表地下水调配	di biao di xia shui tiao pei	35
+第一	di yi	74
+多元发展	duo yuan fa zhan	58
+感染力	gan ran li	78
+高档数控机床	gao dang shu kong ji chuang	18
+高技术产业	gao ji shu chan ye	13
+构筑稳定	gou zhu wen ding	57
+鼓励煤电联营	gu li mei dian lian ying	51
+规模发展和扩大国际合作的要求	gui mo fa zhan he kuo da guo ji he zuo de yao qiu	11
+航空航天等产业	hang kong hang tian deng chan ye	6
+核心元器件配套	he xin yuan qi jian pei tao	15
+积极发展核电	ji ji fa zhan he dian	49
+积极开展海水淡化	ji ji kai zhan hai shui dan hua	33
+集体主义	ji ti zhu yi	71
+加工制造和系统集成的整体水平	jia gong zhi zao he xi tong ji cheng de zheng ti shui ping	14
+加快发展风能	jia kuai fa zhan feng neng	41
+加快发展先进制造业	jia kuai fa zhan xian jin zhi zao ye	28
+加强电网建设	jia qiang dian wang jian she	48
+加强国内石油天然气勘探开发	jia qiang guo nei shi you tian ran qi kan tan kai fa	45
+加强基础产业基础设施建设	jia qiang ji chu chan ye ji chu she shi jian she	63
+坚持节约优先	jian chi jie yue you xian	61
+坚持以马克思列宁主义	jian chi yi ma ke si lie ning zhu yi	98
+坚持以人为本	jian chi yi ren wei ben	84
+坚持以信息化带动工业化	jian chi yi xin xi hua dai dong gong ye hua	27
+坚持自主创新与技术引进相结合	jian chi zi zhu chuang xin yu ji shu yin jin xiang jie he	24
+建设大型煤炭基地	jian she da xing mei tan ji di	54
+交通运输	jiao tong yun shu	30
+解放思想	jie fang si xiang	87
+经济	jing ji	56
+开发利用煤层气	kai fa li yong mei ceng qi	52
+控制地下水开采	kong zhi di xia shui kai cai	34
+扩大境外合作开发	kuo da jing wai he zuo kai fa	44
+扩大西电东送规模	kuo da xi dian dong song gui mo	47
+牢固树立和实践社会主义荣辱观	lao gu shu li he shi jian she hui zhu yi rong ru guan	73
+牢固树立胡锦涛总书记倡导的以	lao gu shu li hu jin tao zong shu ji chang dao de yi	77
+立足国内	li zu guo nei	60
+毛泽东思想	mao ze dong si xiang	97
+煤为基础	mei wei ji chu	59
+能源产业	neng yuan chan ye	62
+努力提高思想政治教育的针对性	nu li ti gao si xiang zheng zhi jiao yu de zhen dui xing	80
+培育更多新的增长点	pei yu geng duo xin de zeng zhang dian	5
+强化对水资源开发利用的管理	qiang hua dui shui zi yuan kai fa li yong de guan li	32
+强化政策支持	qiang hua zheng ce zhi chi	23
+清洁的能源供应体系	qing jie de neng yuan gong ying ti xi	55
+全面落实党的教育方针	quan mian luo shi dang de jiao yu fang zhen	92
+三个代表	san ge dai biao	95
+社会主义的丰富内容	she hui zhu yi de feng fu nei rong	66
+社会主义的思想要求	she hui zhu yi de si xiang yao qiu	68
+社会主义教育紧密结合起来	she hui zhu yi jiao yu jin mi jie he qi lai	70
+社会主义荣辱观反映了爱国主义	she hui zhu yi rong ru guan fan ying le ai guo zhu yi	69
+深入贯彻党的十六大精神	shen ru guan che dang de shi liu da jing shen	93
+生物	sheng wu	9
+生物质能等可再生能源	sheng wu zhi neng deng ke zai sheng neng yuan	39
+实事求是	shi shi qiu shi	86
+实效性和吸引力	shi xiao xing he xi yin li	79
+实行油气并举	shi xing you qi bing ju	46
+水利建设	shui li jian she	38
+太阳能	tai yang neng	40
+特别是在高效清洁发电和输变电	te bie shi zai gao xiao qing jie fa dian he shu bian dian	21
+提高防洪抗旱能力	ti gao fang hong kang han neng li	31
+提高研发设计	ti gao yan fa she ji	16
+提高重大技术装备国产化水平	ti gao zhong da ji shu zhuang bei guo chan hua shui ping	22
+调整改造中小煤矿	tiao zheng gai zao zhong xiao mei kuang	53
+贴近生活	tie jin sheng huo	82
+贴近实际	tie jin shi ji	83
+贴近学生	tie jin xue sheng	81
+统筹上下游	tong chou shang xia you	36
+网络化	wang luo hua	2
+稳步发展石油替代产品	wen bu fa zhan shi you ti dai chan pin	42
+先进适用运输装备	xian jin shi yong yun shu zhuang bei	19
+新材料	xin cai liao	8
+新能源	xin neng yuan	7
+信息产业	xin xi chan ye	4
+需要全党全社会共同努力	xu yao quan dang quan she hui gong tong nu li	75
+要根据数字化	yao gen ju shu zi hua	3
+要合理布局	yao he li bu ju	29
+要加强大江大河治理	yao jia qiang da jiang da he zhi li	37
+要通过教育和实践	yao tong guo jiao yu he shi jian	65
+要同开展爱国主义	yao tong kai zhan ai guo zhu yi	72
+要依托重点建设工程	yao yi tuo zhong dian jian she gong cheng	25
+以爱国主义教育为重点	yi ai guo zhu yi jiao yu wei zhong dian	90
+以大学生全面发展为目标	yi da xue sheng quan mian fa zhan wei mu biao	88
+以理想信念教育为核心	yi li xiang xin nian jiao yu wei he xin	91
+以思想道德建设为基础	yi si xiang dao de jian she wei ji chu	89
+与时俱进	yu shi ju jin	85
+在保护生态基础上有序开发水电	zai bao hu sheng tai ji chu shang you xu kai fa shui dian	50
+增强石油战略储备能力	zeng qiang shi you zhan lue chu bei neng li	43
+指导思想是	zhi dao si xiang shi	99
+智能化总体趋势	zhi neng hua zong ti qu shi	1
+重要思想为指导	zhong yao si xiang wei zhi dao	94
+装备制造业	zhuang bei zhi zao ye	26
+自动化控制	zi dong hua kong zhi	17
+自信心	zi xin xin	64

@@ -1,0 +1,231 @@
+# 词库名称: 广告行业专用词汇1000条
+# 词库分类: 广告传媒
+# 词库描述: 广告行业专用词汇1000条 例如：单词计算式、营销、促销、企业识别、展台、展示台、展台设计、广告公司、广告人、概念化、传媒、传媒学、文案……等近10000条 (更新中) ‖游魂落寞‖
+# 词条样例: 广告讯息、传播媒介、创意总监、创意过程、创意纲要、动画技法
+# 解析词数: 224
+# 解析异常: 0
+
+标题	biao ti	193
+标题句	biao ti ju	147
+表演纲要	biao yan gang yao	202
+剥版	bo ban	82
+布局图	bu ju tu	164
+不正当广告	bu zheng dang guang gao	28
+插播广告	cha bo guang gao	83
+插图画家	cha tu hua jia	190
+产品概念	chan pin gai nian	174
+倡导广告	chang dao guang gao	68
+长期宏观论	chang qi hong guan lun	43
+衬线字体	chen xian zi ti	86
+出格	chu ge	112
+出镜头	chu jing tou	157
+出片	chu pian	65511
+出血版	chu xie ban	139
+传播媒介	chuan bo mei jie	217
+传媒	chuan mei	65530
+传媒炒作	chuan mei chao zuo	47
+传媒工具	chuan mei gong ju	46
+传媒学	chuan mei xue	65529
+创意	chuang yi	184
+创意纲要	chuang yi gang yao	214
+创意过程	chuang yi guo cheng	212
+创意金字塔	chuang yi jin zi ta	185
+创意总监	chuang yi zong jian	213
+创造	chuang zao	183
+慈善行为	ci shan xing wei	49
+粗体	cu ti	204
+促销	cu xiao	2
+大创意	da chuang yi	219
+单词计算式	dan ci ji suan shi	72
+导演	dao yan	124
+底片	di pian	140
+电脑亭	dian nao ting	111
+电影摄影师	dian ying she ying shi	135
+电子制作	dian zi zhi zuo	120
+叠	die	81
+动画技法	dong hua ji fa	208
+短期操纵论	duan qi cao zong lun	34
+对白独白式正文	dui bai du bai shi zheng wen	195
+多媒体演示	duo mei ti yan shi	99
+法官	fa guan	178
+反差套印	fan cha tao yin	89
+方案人员	fang an ren yuan	215
+非产品事实	fei chan pin shi shi	39
+非公开场所	fei gong kai chang suo	93
+非文字	fei wen zi	175
+分色	fen se	132
+分页	fen ye	65516
+封面纸	feng mian zhi	128
+副标题	fu biao ti	148
+复核	fu he	65513
+伏击式营销	fu ji shi ying xiao	67
+复映复播追加酬金	fu ying fu bo zhui jia chou jin	90
+复制带	fu zhi dai	122
+概念化	gai nian hua	216
+感性诉求	gan xing su qiu	182
+个人场所	ge ren chang suo	96
+歌谣式	ge yao shi	166
+公告牌	gong gao pai	65
+公共场所	gong gong chang suo	103
+公共关系户	gong gong guan xi hu	44
+公共事务	gong gong shi wu	45
+工作样片	gong zuo yang pian	71
+故事板	gu shi ban	152
+故事板草图	gu shi ban cao tu	151
+广东	guang dong	65527
+广告	guang gao	65526
+广告布	guang gao bu	65509
+广告灯	guang gao deng	65508
+广告灯箱	guang gao deng xiang	65522
+广告公司	guang gao gong si	65533
+广告机	guang gao ji	65507
+广告礼品	guang gao li pin	65521
+广告人	guang gao ren	65532
+广告伞	guang gao san	65525
+广告衫	guang gao shan	65520
+广告设备	guang gao she bei	65519
+广告摄影	guang gao she ying	65523
+广告讯息	guang gao xun xi	224
+国家广告审查局	guo jia guang gao shen cha ju	41
+国家广告审查委员会	guo jia guang gao shen cha wei yuan hui	40
+海报	hai bao	65518
+合成样片	he cheng yang pian	101
+合套	he tao	76
+后期制作阶段	hou qi zhi zuo jie duan	94
+互动电视	hu dong dian shi	114
+机构广告	ji gou guang gao	55
+技巧	ji qiao	171
+技巧式正文	ji qiao shi zheng wen	196
+加空铅	jia kong qian	110
+荚膜	jia mo	65510
+价值型思维	jia zhi xing si wei	169
+肩题	jian ti	165
+结尾	jie wei	201
+截止期	jie zhi qi	134
+拷贝	kao bei	121
+课本	ke ben	78
+控险家	kong xian jia	181
+控制室	kong zhi shi	130
+口号	kou hao	153
+夸大	kua da	35
+蓝线	lan xian	138
+理性诉求	li xing su qiu	173
+利益式标题	li yi shi biao ti	206
+连续调	lian xu tiao	131
+美国专利与商标署	mei guo zhuan li yu shang biao shu	27
+美术总监	mei shu zong jian	220
+命令式标题	ming ling shi biao ti	200
+末稿	mo gao	199
+目标受众	mu biao shou zhong	172
+母带	mu dai	102
+目凸版	mu tu ban	116
+内部通报	nei bu tong bao	57
+排版	pai ban	65517
+排印工艺	pai yin gong yi	74
+旁白	pang bai	194
+拼版	pin ban	156
+平台使用费	ping tai shi yong fei	95
+企业广告	qi ye guang gao	63
+企业识别	qi ye shi bie	1
+企业识别广告	qi ye shi bie guang gao	62
+企业形象式正文	qi ye xing xiang shi zheng wen	189
+前期市场企业广告	qian qi shi chang qi ye guang gao	53
+潜意识广告	qian yi shi guang gao	32
+全国广告处	quan guo guang gao chu	42
+任务夹	ren wu jia	113
+色基	se ji	133
+晒版台纸	shai ban tai zhi	119
+商标	shang biao	29
+社会参与	she hui can yu	64
+社会责任	she hui ze ren	33
+设计	she ji	197
+社论式广告	she lun shi guang gao	69
+摄影师	she ying shi	155
+审核	shen he	65514
+审计	shen ji	65512
+生活方式式技法	sheng huo fang shi shi ji fa	162
+声频	sheng pin	207
+实景真人	shi jing zhen ren	107
+事实型思维	shi shi xing si wei	180
+视听	shi ting	66
+收尾	shou wei	142
+数码视频效应装置	shu ma shi pin xiao ying zhuang zhi	125
+书写纸	shu xie zhi	70
+数字校样	shu zi jiao yang	126
+数字媒介	shu zi mei jie	127
+四色印刷	si se yin shua	117
+送厂校对	song chang xiao dui	65515
+特技	te ji	84
+特排字体	te pai zi ti	123
+特写	te xie	58
+透明塑料膜	tou ming su liao mo	97
+头脑风暴法	tou nao feng bao fa	218
+图标	tu biao	191
+图片说明式正文	tu pian shuo ming shi zheng wen	154
+外景地	wai jing di	106
+网屏	wang ping	115
+网页	wang ye	73
+危机管理	wei ji guan li	61
+文案	wen an	65528
+文字的	wen zi de	168
+无衬线字体	wu chen xian zi ti	88
+吸引技巧	xi yin ji qiao	192
+线画版	xian hua ban	108
+小样	xiao yang	143
+新闻简报	xin wen jian bao	51
+新闻信息式标题	xin wen xin xi shi biao ti	158
+信息性	xin xi xing	179
+形象化	xing xiang hua	167
+叙述式正文	xu shu shi zheng wen	159
+讯息战略	xun xi zhan lue	176
+演播人员	yan bo ren yuan	80
+演示	yan shi	198
+样片	yang pian	209
+一场	yi chang	85
+以货代款	yi huo dai kuan	56
+意见抽样	yi jian chou yang	50
+艺术	yi shu	223
+艺术方向	yi shu fang xiang	222
+艺术家	yi shu jia	221
+一套铅字	yi tao qian zi	118
+音控台	yin kong tai	141
+隐私权	yin si quan	36
+音乐标志	yin yue biao zhi	160
+音乐式广告	yin yue shi guang gao	161
+营销	ying xiao	3
+营销公关	ying xiao gong guan	52
+硬性软片	ying xing ruan pian	109
+营养标识与教育法	ying yang biao zhi yu jiao yu fa	38
+游说	you shui	54
+预备段落	yu bei duan luo	163
+娱乐	yu le	60
+展品	zhan pin	59
+展示台	zhan shi tai	65535
+展台	zhan tai	0
+展台设计	zhan tai she ji	65534
+招贴	zhao tie	48
+照相排版术	zhao xiang pai ban shu	137
+照相制版	zhao xiang zhi ban	203
+整合广告	zheng he guang gao	188
+证据	zheng ju	31
+正色投影胶片	zheng se tou ying jiao pian	98
+证实	zheng shi	30
+正文	zheng wen	205
+正文字体	zheng wen zi ti	77
+证言	zheng yan	146
+指定	zhi ding	177
+直截了当式	zhi jie liao dang shi	150
+直接推销式正文	zhi jie tui xiao shi zheng wen	149
+指令	zhi ling	104
+制片场	zhi pian chang	105
+制片人	zhi pian ren	92
+制作阶段	zhi zuo jie duan	91
+助记手段	zhu ji shou duan	100
+主题句	zhu ti ju	144
+转换性	zhuan huan xing	170
+专利	zhuan li	37
+自动台词提示器	zi dong tai ci ti shi qi	79
+字计算式	zi ji suan shi	136
+字系	zi xi	75
+组排	zu pai	129
+最低合同工资	zui di he tong gong zi	87

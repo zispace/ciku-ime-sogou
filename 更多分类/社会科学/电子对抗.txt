@@ -1,0 +1,110 @@
+# 词库名称: 电子对抗
+# 词库分类: 军事类
+# 词库描述: 依据《中国人民解放军军语》编制。
+# 词条样例: 备用频率、操作反干扰、电子对抗、电子对抗模拟试验场、电子侦察
+# 解析词数: 103
+# 解析异常: 0
+
+备用频率	bei yong pin lv	103
+操作反干扰	cao zuo fan gan rao	102
+地面电子侦察站	di mian dian zi zhen cha zhan	101
+电磁辐射	dian ci fu she	100
+电磁辐射源	dian ci fu she yuan	99
+电子对抗	dian zi dui kang	98
+电子对抗保障计划	dian zi dui kang bao zhang ji hua	97
+电子对抗模拟试验场	dian zi dui kang mo ni shi yan chang	96
+电子对抗演习	dian zi dui kang yan xi	95
+电子干扰	dian zi gan rao	94
+电子干扰飞机	dian zi gan rao fei ji	93
+电子干扰设备	dian zi gan rao she bei	92
+电子干扰艇	dian zi gan rao ting	91
+电子干扰装置	dian zi gan rao zhuang zhi	90
+电子告警	dian zi gao jing	89
+电子告警设备	dian zi gao jing she bei	88
+电子诱饵	dian zi you er	87
+电子侦察	dian zi zhen cha	86
+电子侦察船	dian zi zhen cha chuan	85
+电子侦察飞机	dian zi zhen cha fei ji	84
+电子侦察卫星	dian zi zhen cha wei xing	83
+定向天线	ding xiang tian xian	82
+多路通信	duo lu tong xin	81
+发信台	fa xin tai	80
+反辐射导弹	fan fu she dao dan	79
+反干扰	fan gan rao	78
+反干扰电路	fan gan rao dian lu	77
+反干扰能力	fan gan rao neng li	76
+反雷达导弹	fan lei da dao dan	75
+复合干扰	fu he gan rao	74
+干扰目标	gan rao mu biao	73
+干扰目的	gan rao mu di	72
+干扰强度	gan rao qiang du	71
+干扰扇面	gan rao shan mian	70
+干扰设备	gan rao she bei	69
+干扰手段	gan rao shou duan	68
+干扰物	gan rao wu	67
+干扰效果	gan rao xiao guo	66
+干扰装置	gan rao zhuang zhi	65
+干扰走廊	gan rao zou lang	64
+工作频率	gong zuo pin lv	63
+光电对抗	guang dian dui kang	62
+光学干扰	guang xue gan rao	61
+光学干扰装置	guang xue gan rao zhuang zhi	60
+红外诱饵	hong wai you er	59
+后方干扰分群	hou fang gan rao fen qun	58
+回答式干扰	hui da shi gan rao	57
+己方雷达	ji fang lei da	56
+假的通信联络	jia de tong xin lian luo	55
+假电报	jia dian bao	54
+假电台	jia dian tai	53
+抗干扰	kang gan rao	52
+快速跳频	kuai su tiao pin	51
+快速通信	kuai su tong xin	50
+雷达部队对抗	lei da bu dui dui kang	49
+雷达对抗	lei da dui kang	48
+雷达反干扰	lei da fan gan rao	47
+雷达干扰	lei da gan rao	46
+雷达迷盲	lei da mi mang	45
+雷达网	lei da wang	44
+雷达诱饵	lei da you er	43
+雷达侦测	lei da zhen ce	42
+瞄准式干扰	miao zhun shi gan rao	41
+欺骗性干扰	qi pian xing gan rao	40
+前方干扰分群	qian fang gan rao fen qun	39
+人工慢速电报	ren gong man su dian bao	38
+水声对抗	shui sheng dui kang	37
+随行干扰	sui xing gan rao	36
+探测手段	tan ce shou duan	35
+天线副瓣	tian xian fu ban	34
+跳频	tiao pin	33
+通信频带	tong xin pin dai	32
+通信体制	tong xin ti zhi	31
+投掷式电子侦察器材	tou zhi shi dian zi zhen cha qi cai	30
+投掷式干扰机	tou zhi shi gan rao ji	29
+无线电测向	wu xian dian ce xiang	28
+无线电测向台	wu xian dian ce xiang tai	27
+无线电通信部队对抗	wu xian dian tong xin bu dui dui kang	26
+无线电通信对抗计划	wu xian dian tong xin dui kang ji hua	25
+无线电通信反干扰	wu xian dian tong xin fan gan rao	24
+无线电通信反侦察	wu xian dian tong xin fan zhen cha	23
+无线电通信干扰	wu xian dian tong xin gan rao	22
+无线电通信干扰群	wu xian dian tong xin gan rao qun	21
+无线电通信干扰站	wu xian dian tong xin gan rao zhan	20
+无线电通信冒充	wu xian dian tong xin mao chong	19
+无线电通信迷惑	wu xian dian tong xin mi huo	18
+无线电通信侦听引导台	wu xian dian tong xin zhen ting yin dao tai	17
+无线电通讯电子侦察	wu xian dian tong xun dian zi zhen cha	16
+无线电仰动	wu xian dian yang dong	15
+无源定位	wu yuan ding wei	14
+无源干扰	wu yuan gan rao	13
+吸收材料	xi shou cai liao	12
+消极干扰弹	xiao ji gan rao tan	11
+消极干扰投放器	xiao ji gan rao tou fang qi	10
+压制性干扰	ya zhi xing gan rao	9
+仰动	yang dong	8
+一次使用干扰机	yi ci shi yong gan rao ji	7
+有源干扰	you yuan gan rao	6
+展宽频段	zhan kuan pin duan	5
+自卫干扰	zi wei gan rao	4
+阻塞式干扰	zu se shi gan rao	3
+最大干扰距离	zui da gan rao ju li	2
+最小干扰距离	zui xiao gan rao ju li	1

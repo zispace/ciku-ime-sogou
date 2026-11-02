@@ -1,0 +1,67 @@
+# 词库名称: 中国法制频道集团有限公司
+# 词库分类: 社科类
+# 词库描述: 基于中国法制频道集团有限公司、广东华科律师事务、广州知识产权法学会的日常法律文书用语和交际用语集合而成！
+# 词条样例: 威客、律政联盟、每日案讯、立法动态、最新法规
+# 解析词数: 60
+# 解析异常: 0
+
+案件接洽	an jian jie qia	50
+案件情况说明书	an jian qing kuang shuo ming shu	16
+百科	bai ke	57
+辩护词	bian hu ci	20
+博客	bo ke	55
+代理词	dai li ci	21
+代为起诉	dai wei qi su	5
+代为签收法律文书	dai wei qian shou fa lv wen shu	4
+代为提起反诉	dai wei ti qi fan su	3
+法规查询	fa gui cha xun	44
+法律意见书	fa lv yi jian shu	19
+法制时事	fa zhi shi shi	49
+法治中国	fa zhi zhong guo	39
+反贪局	fan tan ju	25
+高级人民法院	gao ji ren min fa yuan	32
+公安分局	gong an fen ju	28
+公安局	gong an ju	29
+广东华科律师事务所	guang dong hua ke lv shi shi wu suo	1
+广州知识产权法学会	guang zhou zhi shi chan quan fa xue hui	59
+缓缴诉讼费申请书	huan jiao su song fei shen qing shu	18
+基层人民法院	ji ceng ren min fa yuan	34
+检察院	jian cha yuan	30
+焦点网谈	jiao dian wang tan	48
+介绍信	jie shao xin	14
+立法动态	li fa dong tai	46
+联盟	lian meng	54
+律师查询	lv shi cha xun	42
+律师推广	lv shi tui guang	51
+律所查询	lv suo cha xun	43
+律所推广	lv suo tui guang	52
+律政联盟	lv zheng lian meng	53
+每日案讯	mei ri an xun	47
+免缴诉讼费用申请书	mian jiao su song fei yong shen qing shu	17
+民事案件委托合同	min shi an jian wei tuo he tong	36
+派出所	pai chu suo	26
+起诉书	qi su shu	22
+起诉状	qi su zhuang	23
+区公安分局	qu gong an fen ju	27
+省纪委	sheng ji wei	24
+授权书	shou quan shu	12
+死刑	si xing	9
+所函	suo han	15
+威客	wei ke	56
+委托权限	wei tuo quan xian	6
+委托书	wei tuo shu	13
+文书定制	wen shu ding zhi	41
+无期徒刑	wu qi tu xing	10
+刑事案件委托合同	xing shi an jian wei tuo he tong	37
+行政案件委托合同	xing zheng an jian wei tuo he tong	35
+有期徒刑	you qi tu xing	11
+章程	zhang cheng	2
+至合同终止之日止	zhi he tong zhong zhi zhi ri zhi	7
+中国法制频道	zhong guo fa zhi pin dao	40
+中国法制频道构建法治中国	zhong guo fa zhi pin dao gou jian fa zhi zhong guo	38
+中国法制频道集团有限公司	zhong guo fa zhi pin dao ji tuan you xian gong si	60
+中级人民法院	zhong ji ren min fa yuan	33
+自订立合同之日起	zi ding li he tong zhi ri qi	8
+资讯	zi xun	58
+最高人民法院	zui gao ren min fa yuan	31
+最新法规	zui xin fa gui	45

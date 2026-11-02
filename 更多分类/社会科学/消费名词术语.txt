@@ -1,0 +1,66 @@
+# 词库名称: 消费名词术语
+# 词库分类: 社科类
+# 词库描述: 消费名词术语
+# 词条样例: 消费力、生活质量、发展资料、消费者、社会消费
+# 解析词数: 59
+# 解析异常: 0
+
+恩格尔定律	en ge er ding lv	3
+发展资料	fa zhan zi liao	51
+个人消费	ge ren xiao fei	40
+供给弹性	gong ji tan xing	8
+公用事业	gong yong shi ye	15
+宏观消费结构	hong guan xiao fei jie gou	24
+价格效应	jia ge xiao ying	2
+家庭消费	jia ting xiao fei	37
+劳务消费	lao wu xiao fei	38
+商品性消费	shang pin xing xiao fei	39
+社会公共消费	she hui gong gong xiao fei	41
+社会消费	she hui xiao fei	42
+生存资料	sheng cun zi liao	53
+生活费指数	sheng huo fei zhi shu	55
+生活水平	sheng huo shui ping	57
+生活质量	sheng huo zhi liang	56
+微观消费结构	wei guan xiao fei jie gou	23
+相关物品	xiang guan wu pin	1
+享受资料	xiang shou zi liao	52
+消费	xiao fei	59
+消费储蓄	xiao fei chu xu	11
+消费单位	xiao fei dan wei	46
+消费额	xiao fei e	47
+消费发展战略	xiao fei fa zhan zhan lue	43
+消费方式	xiao fei fang shi	49
+消费关系	xiao fei guan xi	50
+消费广告	xiao fei guang gao	12
+消费基金膨胀	xiao fei ji jin peng zhang	17
+消费结构	xiao fei jie gou	25
+消费力	xiao fei li	58
+消费率	xiao fei lv	26
+消费模式	xiao fei mo shi	21
+消费目标函数	xiao fei mu biao han shu	22
+消费膨胀	xiao fei peng zhang	18
+消费倾向	xiao fei qing xiang	44
+消费社会化	xiao fei she hui hua	36
+消费市场	xiao fei shi chang	16
+消费市场预测	xiao fei shi chang yu ce	14
+消费水平	xiao fei shui ping	28
+消费习惯	xiao fei xi guan	45
+消费效果	xiao fei xiao guo	29
+消费信贷	xiao fei xin dai	10
+消费心理	xiao fei xin li	31
+消费信息	xiao fei xin xi	13
+消费行为	xiao fei xing wei	30
+消费需求	xiao fei xu qiu	34
+消费需要	xiao fei xu yao	35
+消费引导	xiao fei yin dao	19
+消费早熟	xiao fei zao shu	20
+消费者	xiao fei zhe	48
+消费者利益	xiao fei zhe li yi	6
+消费者权利	xiao fei zhe quan li	9
+消费支出	xiao fei zhi chu	27
+消费资料	xiao fei zi liao	54
+需求上升规律	xu qiu shang sheng gui lv	32
+需求弹性	xu qiu tan xing	7
+有支付能力的需求	you zhi fu neng li de xu qiu	33
+总储蓄函数	zong chu xu han shu	5
+总消费函数	zong xiao fei han shu	4

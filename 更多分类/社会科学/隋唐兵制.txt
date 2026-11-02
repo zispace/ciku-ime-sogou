@@ -1,0 +1,67 @@
+# 词库名称: 隋唐兵制
+# 词库分类: 军事类
+# 词库描述: 隋唐兵制
+# 词条样例: 中府、下府、火长、上番、百骑
+# 解析词数: 60
+# 解析异常: 0
+
+百骑	bai qi	43
+北衙禁军	bei ya jin jun	6
+别将	bie jiang	48
+兵曹	bing cao	49
+长征健儿	chang zheng jian er	2
+车骑府	che qi fu	17
+车骑将军	che qi jiang jun	11
+大都督	da du du	16
+大将军	da jiang jun	19
+丁防	ding fang	24
+都督	du du	58
+队正	dui zheng	46
+防丁	fang ding	25
+防人	fang ren	26
+府兵	fu bing	56
+副率	fu lv	54
+副使	fu shi	27
+官健	guan jian	23
+火长	huo chang	45
+将军	jiang jun	57
+禁兵	jin bing	55
+旅帅	lv shuai	47
+南衙禁军	nan ya jin jun	7
+骠骑府	piao qi fu	18
+骠骑将军	piao qi jiang jun	12
+千骑	qian qi	42
+上番	shang fan	44
+上府	shang fu	53
+上戍	shang shu	33
+上镇	shang zhen	38
+守捉	shou zhuo	28
+戍副	shu fu	29
+戍主	shu zhu	30
+帅都督	shuai du du	15
+隋唐兵制	sui tang bing zhi	60
+天子禁军	tian zi jin jun	8
+土团	tu tuan	21
+土镇	tu zhen	22
+团练	tuan lian	20
+万骑	wan qi	41
+卫府	wei fu	59
+下府	xia fu	51
+下戍	xia shu	31
+下镇	xia zhen	36
+鹰扬府	ying yang fu	14
+鹰扬郎将	ying yang lang jiang	10
+右龙武军	you long wu jun	3
+右营	you ying	39
+元从禁军	yuan cong jin jun	5
+长史	zhang shi	50
+折冲都尉	zhe chong du wei	9
+折冲府	zhe chong fu	13
+镇副	zhen fu	34
+镇将	zhen jiang	35
+中府	zhong fu	52
+中戍	zhong shu	32
+中镇	zhong zhen	37
+左龙武军	zuo long wu jun	4
+左营	zuo ying	40
+左右果毅都尉	zuo you guo yi du wei	1

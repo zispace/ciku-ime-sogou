@@ -1,0 +1,75 @@
+# 词库名称: 法学词汇
+# 词库分类: 社科类
+# 词库描述: 大家一起收集法学词汇喔...
+# 词条样例: 宪法、行政法、中国法制史、国际经济法、反垄断法、合议庭
+# 解析词数: 68
+# 解析异常: 0
+
+保险法	bao xian fa	45
+比较法	bi jiao fa	27
+大陆法系	da lu fa xi	6
+抵押权	di ya quan	2
+独任制	du ren zhi	37
+法理学	fa li xue	59
+反垄断法	fan long duan fa	55
+犯罪构成	fan zui gou cheng	4
+公司法	gong si fa	50
+管辖	guan xia	22
+国际法	guo ji fa	58
+国际经济法	guo ji jing ji fa	56
+国际私法	guo ji si fa	57
+国家赔偿法	guo jia pei chang fa	42
+海商法	hai shang fa	47
+合议庭	he yi ting	52
+合议制	he yi zhi	51
+回避	hui bi	29
+检察权	jian cha quan	30
+鉴定人	jian ding ren	33
+经济法	jing ji fa	65
+劳动合同	lao dong he tong	26
+罗马法	luo ma fa	28
+民法	min fa	68
+民事诉讼法	min shi su song fa	62
+陪审团	pei shen tuan	36
+票据法	piao ju fa	48
+破产法	po chan fa	49
+人的担保	ren de dan bao	3
+商法	shang fa	54
+审判权	shen pan quan	31
+诉权	su quan	32
+诉讼	su song	40
+调解	tiao jie	38
+条例	tiao li	23
+宪法	xian fa	67
+刑法	xing fa	66
+刑事诉讼法	xing shi su song fa	61
+行政裁决	xing zheng cai jue	11
+行政处罚	xing zheng chu fa	10
+行政处罚法	xing zheng chu fa fa	41
+行政法	xing zheng fa	64
+行政法规	xing zheng fa gui	25
+行政复议法	xing zheng fu yi fa	44
+行政规章	xing zheng gui zhang	24
+行政合同	xing zheng he tong	12
+行政给付	xing zheng ji fu	9
+行政强制	xing zheng qiang zhi	21
+行政强制措施	xing zheng qiang zhi cuo shi	20
+行政强制执行	xing zheng qiang zhi zhi xing	19
+行政人	xing zheng ren	15
+行政诉讼法	xing zheng su song fa	63
+行政特许	xing zheng te xu	17
+行政相对人	xing zheng xiang dui ren	14
+行政许可	xing zheng xu ke	18
+行政许可法	xing zheng xu ke fa	43
+行政优益权	xing zheng you yi quan	16
+行政征收	xing zheng zheng shou	8
+行政征用	xing zheng zheng yong	7
+行政指导	xing zheng zhi dao	13
+英美法系	ying mei fa xi	5
+证据	zheng ju	34
+证券法	zheng quan fa	46
+证人	zheng ren	35
+知识产权法	zhi shi chan quan fa	53
+质押权	zhi ya quan	1
+仲裁	zhong cai	39
+中国法制史	zhong guo fa zhi shi	60

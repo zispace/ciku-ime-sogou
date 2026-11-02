@@ -1,0 +1,92 @@
+# 词库名称: 分配名词术语
+# 词库分类: 社科类
+# 词库描述: 分配名词术语
+# 词条样例: 国民收入生产额、国民收入使用额、劳动积累、集体积累、消费基金
+# 解析词数: 85
+# 解析异常: 0
+
+按劳分配	an lao fen pei	29
+按需分配	an xu fen pei	28
+按资分配	an zi fen pei	27
+补偿基金	bu chang ji jin	69
+产业利润	chan ye li run	46
+产业资本	chan ye zi ben	62
+超额利润	chao e li run	38
+成本价格	cheng ben jia ge	50
+地租	di zu	37
+非生产性积累	fei sheng chan xing ji lei	74
+分配	fen pei	85
+分配结构	fen pei jie gou	84
+风险收入	feng xian shou ru	20
+岗位津贴	gang wei jin tie	21
+高利贷资本	gao li dai zi ben	61
+个人利益	ge ren li yi	25
+个人收入	ge ren shou ru	26
+股份资本	gu fen zi ben	55
+国际垄断利润	guo ji long duan li run	40
+国家积累	guo jia ji lei	72
+国民收入	guo min shou ru	83
+国民收入初次分配	guo min shou ru chu ci fen pei	80
+国民收入生产额	guo min shou ru sheng chan e	82
+国民收入使用额	guo min shou ru shi yong e	81
+国民收入再分配	guo min shou ru zai fen pei	79
+级差地租	ji cha di zu	35
+机会均等	ji hui jun deng	7
+基金	ji jin	70
+积累	ji lei	78
+积累基金	ji lei ji jin	68
+积累率	ji lei lv	76
+基尼系数	ji ni xi shu	4
+集体积累	ji ti ji lei	71
+建筑地段地租	jian zhu di duan di zu	31
+奖金	jiang jin	22
+借贷资本	jie dai zi ben	58
+金融资本	jin rong zi ben	60
+经济租金	jing ji zu jin	3
+经营收入	jing ying shou ru	19
+绝对地租	jue dui di zu	34
+矿山地租	kuang shan di zu	32
+扩大再生产基金	kuo da zai sheng chan ji jin	65
+劳动积累	lao dong ji lei	73
+利润	li run	16
+利息	li xi	43
+流通基金	liu tong ji jin	66
+垄断地租	long duan di zu	33
+垄断价格	long duan jia ge	42
+垄断利润	long duan li run	41
+洛伦茨曲线	luo lun ci qu xian	5
+帕累托最优状态	pa lei tuo zui you zhuang tai	8
+平等与效率	ping deng yu xiao lv	6
+平均利润	ping jun li run	48
+平均利润率	ping jun li run lv	49
+平均主义	ping jun zhu yi	10
+企业主收入	qi ye zhu shou ru	45
+三大差别	san da cha bie	11
+商业资本	shang ye zi ben	59
+社会主义成本	she hui zhu yi cheng ben	17
+社会主义初级阶段分配方式	she hui zhu yi chu ji jie duan fen pei fang shi	24
+社会主义房租	she hui zhu yi fang zu	12
+社会主义工资	she hui zhu yi gong zi	23
+社会主义积累	she hui zhu yi ji lei	77
+社会主义利润	she hui zhu yi li run	15
+社会主义利润率	she hui zhu yi li run lv	14
+社会主义利息	she hui zhu yi li xi	13
+生产基金	sheng chan ji jin	64
+生产价格	sheng chan jia ge	47
+生产性积累	sheng chan xing ji lei	75
+生息资本	sheng xi zi ben	57
+消费基金	xiao fei ji jin	67
+虚假的社会价值	xu jia de she hui jia zhi	30
+虚拟资本	xu ni zi ben	54
+银行资本	yin hang zi ben	56
+引致需求	yin zhi xu qiu	1
+盈利	ying li	18
+正常利润	zheng chang li run	39
+职能资本	zhi neng zi ben	63
+转移支付	zhuan yi zhi fu	9
+准地租	zhun di zu	2
+资本主义地租	zi ben zhu yi di zu	36
+资本主义工资	zi ben zhu yi gong zi	53
+资本主义利润	zi ben zhu yi li run	52
+资本主义利润率	zi ben zhu yi li run lv	51
+资本主义银行利润	zi ben zhu yi yin hang li run	44

@@ -1,0 +1,99 @@
+# 词库名称: 人力资源管理词库
+# 词库分类: 社科类
+# 词库描述: 本词库为人力资源管理学界专用词库，涵盖部分企业管理、经济、财务、心理学和法律等领域的词汇。本词库仍未录完。
+# 词条样例: 国家职业资格、组织结构设计、技术路线、技术路线和方法、人力资源供给预测
+# 解析词数: 92
+# 解析异常: 0
+
+安全卫生	an quan wei sheng	4
+标准体系	biao zhun ti xi	63
+补充保险	bu chong bao xian	13
+操作流程	cao zuo liu cheng	57
+岗位分类	gang wei fen lei	21
+供给分析	gong ji fen xi	71
+供给与需求平衡	gong ji yu xu qiu ping heng	68
+供求平衡	gong qiu ping heng	72
+工资集体协商	gong zi ji ti xie shang	8
+工资制度	gong zi zhi du	20
+工资制度设计	gong zi zhi du she ji	19
+工资制度调整	gong zi zhi du tiao zheng	18
+工作岗位分类	gong zuo gang wei fen lei	22
+构建	gou jian	62
+关键绩效指标	guan jian ji xiao zhi biao	31
+管理人员	guan li ren yuan	47
+国家职业技能鉴定	guo jia zhi ye ji neng jian ding	89
+国家职业资格	guo jia zhi ye zi ge	86
+基本程序	ji ben cheng xu	81
+技术路线	ji shu lu xian	79
+技术路线和方法	ji shu lu xian he fang fa	78
+集体协商	ji ti xie shang	7
+绩效管理	ji xiao guan li	36
+绩效考评	ji xiao kao ping	35
+绩效考评标准	ji xiao kao ping biao zhun	32
+绩效考评指标	ji xiao kao ping zhi biao	34
+教学计划	jiao xue ji hua	50
+结构化面试	jie gou hua mian shi	60
+结构预测	jie gou yu ce	76
+就业培训	jiu ye pei xun	88
+就业培训技术指导中心	jiu ye pei xun ji shu zhi dao zhong xin	87
+开发	kai fa	54
+考评方法	kao ping fang fa	30
+课程设计	ke cheng she ji	51
+宽带式工资结构	kuan dai shi gong zi jie gou	17
+劳动安全卫生	lao dong an quan wei sheng	5
+劳动安全卫生管理	lao dong an quan wei sheng guan li	6
+劳动关系	lao dong guan xi	12
+劳动关系管理	lao dong guan xi guan li	11
+劳动者派遣	lao dong zhe pai qian	10
+劳动者派遣管理	lao dong zhe pai qian guan li	9
+劳动争议	lao dong zheng yi	1
+劳动争议处理	lao dong zheng yi chu li	2
+面试	mian shi	61
+培训	pei xun	55
+培训规划	pei xun gui hua	52
+培训课程	pei xun ke cheng	49
+培训评估	pei xun ping gu	42
+培训评估系统	pei xun ping gu xi tong	41
+培训设计	pei xun she ji	46
+培训效果	pei xun xiao guo	45
+培训效果评估	pei xun xiao guo ping gu	38
+培训资源	pei xun zi yuan	48
+配置	pei zhi	65
+评估	ping gu	43
+评估报告	ping gu bao gao	37
+评估标准	ping gu biao zhun	39
+评估系统	ping gu xi tong	40
+企业补充保险	qi ye bu chong bao xian	14
+企业劳动争议处理	qi ye lao dong zheng yi chu li	3
+群体决策法	qun ti jue ce fa	59
+人力资源	ren li zi yuan	92
+人力资源供给	ren li zi yuan gong ji	75
+人力资源供给分析	ren li zi yuan gong ji fen xi	70
+人力资源供给预测	ren li zi yuan gong ji yu ce	74
+人力资源供给与需求平衡	ren li zi yuan gong ji yu xu qiu ping heng	67
+人力资源供求平衡	ren li zi yuan gong qiu ping heng	73
+人力资源管理	ren li zi yuan guan li	91
+人力资源管理师	ren li zi yuan guan li shi	90
+人力资源规划	ren li zi yuan gui hua	85
+题目设计	ti mu she ji	56
+体系设计	ti xi she ji	33
+无领导小组讨论	wu ling dao xiao zu tao lun	58
+薪酬	xin chou	29
+薪酬调查	xin chou diao cha	27
+薪酬管理	xin chou guan li	28
+薪酬计划	xin chou ji hua	15
+薪酬满意度	xin chou man yi du	24
+薪酬满意度调查	xin chou man yi du diao cha	23
+薪酬市场调查	xin chou shi chang diao cha	26
+需求平衡	xu qiu ping heng	69
+需求预测	xu qiu yu ce	80
+员工培训规划	yuan gong pei xun gui hua	53
+员工培训效果	yuan gong pei xun xiao guo	44
+员工素质测评	yuan gong su zhi ce ping	64
+员工薪酬计划	yuan gong xin chou ji hua	16
+员工薪酬满意度调查	yuan gong xin chou man yi du diao cha	25
+招聘	zhao pin	66
+总量预测	zong liang yu ce	77
+组织结构	zu zhi jie gou	84
+组织结构变革	zu zhi jie gou bian ge	82
+组织结构设计	zu zhi jie gou she ji	83

@@ -1,0 +1,133 @@
+# 词库名称: 三之川广告专用词库
+# 词库分类: 社科类
+# 词库描述: 广告企业专用
+# 词条样例: 用唯美的构思、三之川广告、刘伯川、马小坏、广本花乡
+# 解析词数: 126
+# 解析异常: 0
+
+宝丽布条幅	bao li bu tiao fu	3
+北京三之川广告	bei jing san zhi chuan guang gao	121
+北京三之川广告设计	bei jing san zhi chuan guang gao she ji	64
+北京三之川广告设计制作有限责任公司	bei jing san zhi chuan guang gao she ji zhi zuo you xian ze ren gong si	122
+北京运通一汽奥迪	bei jing yun tong yi qi ao di	50
+北京运通英菲尼迪	bei jing yun tong ying fei ni di	51
+博瑞九龙金杯店	bo rui jiu long jin bei dian	33
+彩虹汽车俱乐部	cai hong qi che ju le bu	59
+曹鹏	cao peng	42
+阐述巅峰之作	chan shu dian feng zhi zuo	125
+长安福特	chang an fu te	9
+长安马自达	chang an ma zi da	14
+长安马自达三	chang an ma zi da san	13
+程队长	cheng dui zhang	71
+第八代雅阁	di ba dai ya ge	76
+东风日产	dong feng ri chan	19
+东会村	dong hui cun	16
+豆捞火锅	dou lao huo guo	72
+方庄丰田	fang zhuang feng tian	31
+方庄丰田店	fang zhuang feng tian dian	32
+方庄一汽丰田	fang zhuang yi qi feng tian	30
+福克斯两厢	fu ke si liang xiang	10
+福克斯三厢	fu ke si san xiang	11
+符翔音乐	fu xiang yin yue	81
+管庄地铁南口	guan zhuang di tie nan kou	120
+广本店	guang ben dian	44
+广本方庄	guang ben fang zhuang	100
+广本花乡	guang ben hua xiang	108
+广本嘉华	guang ben jia hua	107
+广本嘉华京顺	guang ben jia hua jing shun	104
+广本来广营	guang ben lai guang ying	106
+广本文华	guang ben wen hua	109
+广本文华汽车	guang ben wen hua qi che	61
+广本中汇通合	guang ben zhong hui tong he	103
+广汽丰田奥吉通丰瑞	guang qi feng tian ao ji tong feng rui	46
+广汽丰田奥吉通丰瑞店	guang qi feng tian ao ji tong feng rui dian	45
+广汽航天	guang qi hang tian	41
+广汽航天店	guang qi hang tian dian	40
+广州本田方庄店	guang zhou ben tian fang zhuang dian	67
+广州本田广汽航天店	guang zhou ben tian guang qi hang tian dian	39
+广州本田花乡店	guang zhou ben tian hua xiang dian	68
+广州本田嘉华京顺店	guang zhou ben tian jia hua jing shun dian	66
+广州本田来广营店	guang zhou ben tian lai guang ying dian	69
+广州本田通州本通店	guang zhou ben tian tong zhou ben tong dian	22
+广州丰田奥吉通店	guang zhou feng tian ao ji tong dian	65
+汉兰达	han lan da	37
+郝洪军	hao hong jun	43
+何晴	he qing	91
+恒生安惠大药房	heng sheng an hui da yao fang	57
+鸿翔集团	hong xiang ji tuan	15
+华璇饭庄	hua xuan fan zhuang	84
+皇冠锐志	huang guan rui zhi	23
+会村	hui cun	17
+会村出口	hui cun chu kou	18
+嘉华京顺	jia hua jing shun	101
+蒋不楞	jiang bu leng	63
+蒋子旺	jiang zi wang	78
+金杯汽修三厂店	jin bei qi xiu san chang dian	34
+凯美瑞	kai mei rui	24
+客户休闲区	ke hu xiu xian qu	58
+酷路泽	ku lu ze	38
+兰德酷路泽	lan de ku lu ze	20
+兰天	lan tian	70
+李华峰	li hua feng	89
+联拓集团	lian tuo ji tuan	97
+联拓集团长安马自达	lian tuo ji tuan chang an ma zi da	54
+联拓集团马自达	lian tuo ji tuan ma zi da	56
+联拓集团拓佳诚商贸	lian tuo ji tuan tuo jia cheng shang mao	53
+联拓集团一汽奥迪	lian tuo ji tuan yi qi ao di	52
+联拓集团一汽马自达	lian tuo ji tuan yi qi ma zi da	55
+刘伯川	liu bo chuan	117
+刘彦锋	liu yan feng	90
+龙线	long xian	1
+马二	ma er	96
+马六	ma liu	105
+马强	ma qiang	112
+马三	ma san	95
+马小坏	ma xiao huai	111
+马自达二劲翔	ma zi da er jing xiang	12
+蒙迪欧	meng di ou	8
+蒙迪欧致胜	meng di ou zhi sheng	7
+骐达	qi da	27
+汽修三厂	qi xiu san chang	99
+热转印条幅	re zhuan yin tiao fu	4
+锐志	rui zhi	35
+三之川	san zhi chuan	124
+三之川广告	san zhi chuan guang gao	123
+森翔汽车俱乐部	sen xiang qi che ju le bu	60
+上海大众京申宝	shang hai da zhong jing shen bao	48
+丝网印条幅	si wang yin tiao fu	2
+苏芳超	su fang chao	115
+苏京	su jing	87
+索纳塔	suo na ta	5
+天地恒润	tian di heng run	49
+天籁	tian lai	26
+相龙彬	xiang long bin	114
+享我所想	xiang wo suo xiang	74
+新思迪	xin si di	47
+新天籁	xin tian lai	25
+新一代飞度	xin yi dai fei du	75
+秀颜国际	xiu yan guo ji	62
+雅力士	ya li shi	36
+杨跑跑	yang pao pao	79
+杨鹏	yang peng	80
+杨彤春	yang tong chun	116
+杨闸环岛	yang zha huan dao	118
+杨闸路口西	yang zha lu kou xi	119
+颐达	yi da	28
+伊兰特悦动	yi lan te yue dong	6
+伊然美	yi ran mei	83
+迎心阁	ying xin ge	82
+迎心阁美容工作室	ying xin ge mei rong gong zuo shi	29
+用唯美的构思	yong wei mei de gou si	126
+远通桥丰田	yuan tong qiao feng tian	98
+跃级而立	yue ji er li	73
+张虎军	zhang hu jun	113
+赵亮	zhao liang	94
+赵清	zhao qing	92
+赵伟	zhao wei	110
+赵晓娇	zhao xiao jiao	77
+赵鑫	zhao xin	93
+赵洋	zhao yang	88
+中汇通合	zhong hui tong he	102
+中汽双会	zhong qi shuang hui	21
+中汽双会吉利	zhong qi shuang hui ji li	86
+紫梦新妍美容院	zi meng xin yan mei rong yuan	85

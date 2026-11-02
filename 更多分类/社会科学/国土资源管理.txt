@@ -1,0 +1,71 @@
+# 词库名称: 国土资源管理
+# 词库分类: 社科类
+# 词库描述: 国土资源管理专业用词
+# 词条样例: 国有土地有偿使用制度、非法占用土地、土地用途管制制度、林地、草地、农田水利用地
+# 解析词数: 64
+# 解析异常: 0
+
+安置补助费	an zhi bu zhu fei	15
+保护耕地	bao hu geng di	62
+草地	cao di	48
+城市基础设施用地	cheng shi ji chu she shi yong di	10
+城乡住宅和公共设施用地	cheng xiang zhu zhai he gong gong she shi yong di	45
+村民会议三分之二以上成员	cun min hui yi san fen zhi er yi shang cheng yuan	35
+地上附着物和青苗的补偿费	di shang fu zhuo wu he qing miao de bu chang fei	14
+地质勘查	di zhi kan cha	4
+非法占用土地	fei fa zhan yong tu di	57
+非法转让土地	fei fa zhuan rang tu di	61
+非农业建设	fei nong ye jian she	30
+复垦	fu ken	27
+耕地	geng di	50
+耕地保有量	geng di bao you liang	33
+耕地开发	geng di kai fa	5
+耕地总量	geng di zong liang	32
+工矿用地	gong kuang yong di	44
+公益事业用地	gong yi shi ye yong di	9
+国家机关用地	guo jia ji guan yong di	12
+国有土地有偿使用制度	guo you tu di you chang shi yong zhi du	59
+划拨国有土地使用权	hua bo guo you tu di shi yong quan	58
+基本农田	ji ben nong tian	31
+基本农田保护	ji ben nong tian bao hu	25
+基本农田保护区	ji ben nong tian bao hu qu	24
+建设项目用地	jian she xiang mu yong di	21
+建设用地	jian she yong di	52
+建设用地总量	jian she yong di zong liang	34
+交通水利设施用地	jiao tong shui li she shi yong di	43
+军事设施用地	jun shi she shi yong di	41
+军事用地	jun shi yong di	11
+可持续利用	ke chi xu li yong	28
+林地	lin di	49
+临时使用土地合同	lin shi shi yong tu di he tong	3
+旅游用地	lv you yong di	42
+能源交通水利等基础设施用地	neng yuan jiao tong shui li deng ji chu she shi yong di	8
+农田水利用地	nong tian shui li yong di	47
+农用地	nong yong di	53
+农用地转用	nong yong di zhuan yong	20
+土地变更登记	tu di bian geng deng ji	38
+土地补偿费	tu di bu chang fei	16
+土地承包经营期限	tu di cheng bao jing ying qi xian	36
+土地承包经营权	tu di cheng bao jing ying quan	37
+土地管理	tu di guan li	64
+土地管理监督检查证件	tu di guan li jian du jian cha zheng jian	1
+土地利用率	tu di li yong lv	29
+土地利用总体规划	tu di li yong zong ti gui hua	55
+土地权属	tu di quan shu	39
+土地权属证书	tu di quan shu zheng shu	19
+土地使用权	tu di shi yong quan	60
+土地使用权出让金	tu di shi yong quan chu rang jin	7
+土地使用条件	tu di shi yong tiao jian	26
+土地行政主管部门	tu di xing zheng zhu guan bu men	40
+土地用途	tu di yong tu	54
+土地用途管制制度	tu di yong tu guan zhi zhi du	56
+土地有偿使用费	tu di you chang shi yong fei	6
+土地资源	tu di zi yuan	63
+未利用地	wei li yong di	51
+闲置费	xian zhi fei	23
+闲置土地	xian zhi tu di	22
+新菜地开发建设基金	xin cai di kai fa jian she ji jin	13
+养殖水面	yang zhi shui mian	46
+宅基地	zhai ji di	2
+征地补偿登记	zheng di bu chang deng ji	18
+征收土地	zheng shou tu di	17

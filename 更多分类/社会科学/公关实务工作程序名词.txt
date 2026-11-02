@@ -1,0 +1,70 @@
+# 词库名称: 公关实务工作程序名词
+# 词库分类: 社科类
+# 词库描述: 无
+# 词条样例: 时间性、定额抽样、定量分析、定期报告、立意抽样
+# 解析词数: 63
+# 解析异常: 0
+
+半结构式访谈	ban jie gou shi fang tan	4
+变动性	bian dong xing	61
+传播信息	chuan bo xin xi	58
+定标抽样	ding biao chou yang	57
+定额抽样	ding e chou yang	56
+定量分析	ding liang fen xi	55
+定期报告	ding qi bao gao	54
+定期备忘录	ding qi bei wang lu	25
+定性分析	ding xing fen xi	53
+定选性问题	ding xuan xing wen ti	24
+对象公众	dui xiang gong zhong	52
+多项选择提问	duo xiang xuan ze ti wen	13
+方便抽样	fang bian chou yang	51
+非正式报告	fei zheng shi bao gao	23
+分层随机抽样	fen ceng sui ji chou yang	12
+分层同比抽样	fen ceng tong bi chou yang	11
+分层异比抽样	fen ceng yi bi chou yang	10
+封闭性问题	feng bi xing wen ti	22
+改变态度	gai bian tai du	50
+个人观察反馈法	ge ren guan cha fan kui fa	3
+公共关系调查研究	gong gong guan xi diao cha yan jiu	1
+公共关系计划	gong gong guan xi ji hua	9
+公共关系审查	gong gong guan xi shen cha	8
+公众调查法	gong zhong diao cha fa	21
+简单随机抽样	jian dan sui ji chou yang	7
+聚类抽样	ju lei chou yang	49
+开放性问题	kai fang xing wen ti	20
+立意抽样	li yi chou yang	48
+联络感情	lian luo gan qing	47
+两项选择提问	liang xiang xuan ze ti wen	6
+目标管理法	mu biao guan li fa	19
+内部监察法	nei bu jian cha fa	18
+偶遇抽样	ou yu chou yang	46
+判断抽样	pan duan chou yang	45
+评估报告	ping gu bao gao	44
+区域抽样	qu yu chou yang	43
+确定目标	que ding mu biao	42
+深度访问	shen du fang wen	41
+时间性	shi jian xing	60
+实施计划	shi shi ji hua	40
+四步工作法	si bu gong zuo fa	17
+随机抽样	sui ji chou yang	39
+特尔斐法	te er fei fa	38
+外部监察法	wai bu jian cha fa	16
+维量抽样	wei liang chou yang	37
+问卷访问	wen juan fang wen	36
+系统抽样	xi tong chou yang	35
+项目	xiang mu	63
+行动方案	xing dong fang an	34
+形象间隔	xing xiang jian ge	33
+选择传播渠道	xuan ze chuan bo qu dao	5
+雪球抽样	xue qiu chou yang	32
+依意抽样	yi yi chou yang	31
+引起行为	yin qi xing wei	30
+舆论调查法	yu lun diao cha fa	15
+语意差别分析法	yu yi cha bie fen xi fa	2
+正式报告	zheng shi bao gao	29
+制作信息	zhi zuo xin xi	28
+主题	zhu ti	62
+主题法	zhu ti fa	59
+专家评价	zhuan jia ping jia	27
+专家预测法	zhuan jia yu ce fa	14
+自我评价	zi wo ping jia	26

@@ -1,0 +1,66 @@
+# 词库名称: 老龄工作
+# 词库分类: 社科类
+# 词库描述: 老龄业务用语
+# 词条样例: 老龄工作规范化、老龄工作规范化建设、老龄工作委员会、老龄事务规范化管理、老龄委成员单位
+# 解析词数: 59
+# 解析异常: 0
+
+和谐老龄化	he xie lao ling hua	2
+和谐老龄化社会	he xie lao ling hua she hui	1
+老龄	lao ling	59
+老龄办	lao ling ban	52
+老龄产业	lao ling chan ye	47
+老龄工作	lao ling gong zuo	58
+老龄工作规范化	lao ling gong zuo gui fan hua	57
+老龄工作规范化建设	lao ling gong zuo gui fan hua jian she	56
+老龄工作委员会	lao ling gong zuo wei yuan hui	54
+老龄工作委员会办公室	lao ling gong zuo wei yuan hui ban gong shi	53
+老龄化	lao ling hua	50
+老龄社会	lao ling she hui	51
+老龄事务规范化管理	lao ling shi wu gui fan hua guan li	44
+老龄事业	lao ling shi ye	41
+老龄事业发展规划	lao ling shi ye fa zhan gui hua	40
+老龄委	lao ling wei	55
+老龄委成员单位	lao ling wei cheng yuan dan wei	43
+老龄委全体会议	lao ling wei quan ti hui yi	42
+老龄问题	lao ling wen ti	49
+老龄问题委员会	lao ling wen ti wei yuan hui	46
+老龄问题研究	lao ling wen ti yan jiu	48
+老龄协会	lao ling xie hui	45
+老年病	lao nian bing	15
+老年法	lao nian fa	30
+老年法律	lao nian fa lv	29
+老年服务	lao nian fu wu	20
+老年服务网络	lao nian fu wu wang luo	19
+老年服务组织	lao nian fu wu zu zhi	17
+老年活动中心	lao nian huo dong zhong xin	21
+老年群体	lao nian qun ti	34
+老年人	lao nian ren	39
+老年人的今天就是中年人的明天青年人的后天	lao nian ren de jin tian jiu shi zhong nian ren de ming tian qing nian ren de hou tian	37
+老年人协会	lao nian ren xie hui	38
+老年社会	lao nian she hui	33
+老年社会团体	lao nian she hui tuan ti	32
+老年生活	lao nian sheng huo	36
+老年网	lao nian wang	23
+老年网巴	lao nian wang ba	22
+老年心理研究	lao nian xin li yan jiu	16
+老年学	lao nian xue	25
+老年学会	lao nian xue hui	24
+老年医疗保健	lao nian yi liao bao jian	14
+老年优待	lao nian you dai	27
+老年优待证	lao nian you dai zheng	26
+老年证	lao nian zheng	28
+老年志愿者	lao nian zhi yuan zhe	31
+老年组织	lao nian zu zhi	35
+老年组织网络	lao nian zu zhi wang luo	18
+老有所教	lao you suo jiao	11
+老有所乐	lao you suo le	8
+老有所为	lao you suo wei	9
+老有所学	lao you suo xue	10
+老有所养	lao you suo yang	13
+老有所医	lao you suo yi	12
+中国老龄	zhong guo lao ling	6
+中国老龄事业发展刚要	zhong guo lao ling shi ye fa zhan gang yao	5
+中国老龄协会	zhong guo lao ling xie hui	4
+中国老年学奖	zhong guo lao nian xue jiang	3
+中华人民共和国老年人权益保障法	zhong hua ren min gong he guo lao nian ren quan yi bao zhang fa	7

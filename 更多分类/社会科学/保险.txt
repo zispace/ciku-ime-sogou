@@ -1,0 +1,78 @@
+# 词库名称: 保险
+# 词库分类: 社科类
+# 词库描述: 保险类术语
+# 词条样例: 阳光财险、大地保险、中国再保险、美亚保险、保监局
+# 解析词数: 71
+# 解析异常: 0
+
+安邦保险	an bang bao xian	49
+安联保险	an lian bao xian	59
+保监局	bao jian ju	55
+保险代理	bao xian dai li	6
+保险电话营销	bao xian dian hua ying xiao	8
+保险公估	bao xian gong gu	4
+保险公司	bao xian gong si	3
+保险经纪	bao xian jing ji	5
+保险精算	bao xian jing suan	7
+财产险	cai chan xian	31
+车险	che xian	33
+船舶保险	chuan bo bao xian	22
+大地保险	da di bao xian	63
+大型商业风险	da xing shang ye feng xian	9
+德国安联	de guo an lian	58
+都邦保险	dou bang bao xian	44
+趸缴	dun jiao	14
+泛华集团	fan hua ji tuan	47
+房贷险	fang dai xian	27
+房屋贷款保证保险	fang wu dai kuan bao zheng bao xian	28
+方中保险公估	fang zhong bao xian gong gu	1
+费率	fei lv	34
+航空航天保险	hang kong hang tian bao xian	12
+航空意外险	hang kong yi wai xian	16
+航意险	hang yi xian	15
+合众人寿	he zhong ren shou	40
+华安保险	hua an bao xian	42
+汇丰经纪	hui feng jing ji	2
+货物运输保险	huo wu yun shu bao xian	24
+货运险	huo yun xian	23
+机动车辆保险	ji dong che liang bao xian	32
+家财险	jia cai xian	29
+家庭财产保险	jia ting cai chan bao xian	30
+交通工具意外伤害保险	jiao tong gong ju yi wai shang hai bao xian	17
+旅游意外伤害保险	lv you yi wai shang hai bao xian	18
+美国国际保险集团	mei guo guo ji bao xian ji tuan	60
+美亚保险	mei ya bao xian	61
+南枫代理	nan feng dai li	48
+能源保险	neng yuan bao xian	11
+平安财险	ping an cai xian	38
+平安寿险	ping an shou xian	37
+企财险	qi cai xian	25
+期缴	qi jiao	13
+企业财产保险	qi ye cai chan bao xian	26
+人保	ren bao	69
+人保财险	ren bao cai xian	70
+人身意外伤害保险	ren shen yi wai shang hai bao xian	19
+太平洋安泰	tai ping yang an tai	39
+太平洋财险	tai ping yang cai xian	36
+太平洋寿险	tai ping yang shou xian	35
+特殊风险保险	te shu feng xian bao xian	10
+天安保险	tian an bao xian	43
+信诚人寿	xin cheng ren shou	51
+信用保险	xin yong bao xian	20
+阳光财险	yang guang cai xian	64
+永安保险	yong an bao xian	50
+友邦保险	you bang bao xian	54
+责任保险	ze ren bao xian	21
+中国保监会	zhong guo bao jian hui	65
+中国保险行业协会	zhong guo bao xian hang ye xie hui	57
+中国保险学会	zhong guo bao xian xue hui	56
+中国平安	zhong guo ping an	67
+中国人保	zhong guo ren bao	71
+中国人寿	zhong guo ren shou	68
+中国太平洋	zhong guo tai ping yang	66
+中国再保险	zhong guo zai bao xian	62
+中华联合保险	zhong hua lian he bao xian	45
+中美大都会保险	zhong mei da du hui bao xian	41
+中意保险	zhong yi bao xian	53
+中银保险	zhong yin bao xian	46
+中英保险	zhong ying bao xian	52

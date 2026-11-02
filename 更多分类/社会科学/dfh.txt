@@ -1,0 +1,86 @@
+# 词库名称: dfh
+# 词库分类: 公共管理
+# 词库描述: fdh
+# 词条样例: 曾歆媛、吴航、张杰、华洋、李虹娇
+# 解析词数: 79
+# 解析异常: 0
+
+包诗雨	bao shi yu	76
+曹知雨	cao zhi yu	7
+曾鑫艺	ceng xin yi	6
+曾歆媛	ceng xin yuan	66
+陈俊炜	chen jun wei	51
+陈思羽	chen si yu	30
+陈孝章	chen xiao zhang	16
+陈宇寰	chen yu huan	41
+邓婧	deng jing	75
+邓明春	deng ming chun	37
+董亚菲	dong ya fei	24
+范卫东	fan wei dong	26
+范韵	fan yun	25
+高艺	gao yi	56
+高艺心	gao yi xin	12
+郭懿	guo yi	34
+华洋	hua yang	73
+黄思源	huang si yuan	64
+黄闻博	huang wen bo	33
+金璐	jin lu	53
+蓝星	lan xing	61
+李果	li guo	9
+李浩然	li hao ran	55
+李虹娇	li hong jiao	74
+李佳熹	li jia xi	78
+李俊宏	li jun hong	57
+李梦娜	li meng na	48
+李曜欣	li yao xin	47
+李羽竹	li yu zhu	58
+廖雨锋	liao yu feng	67
+刘沁佳	liu qin jia	62
+刘思园	liu si yuan	13
+刘晓畅	liu xiao chang	15
+隆虎见	long hu jian	40
+罗癸洲	luo gui zhou	10
+罗奇华	luo qi hua	54
+罗欣	luo xin	46
+马筱婧	ma xiao jing	2
+牟欣	mou xin	21
+庞弋航	pang yi hang	44
+乔丹	qiao dan	27
+舒展	shu zhan	35
+说明	shuo ming	79
+唐	tang	22
+唐祝琳	tang zhu lin	23
+田熠雯	tian yi wen	11
+王涵	wang han	17
+王浩鉴	wang hao jian	3
+王塑巍	wang su wei	52
+王欣兰	wang xin lan	45
+王弈通	wang yi tong	70
+吴航	wu hang	77
+吴云山	wu yun shan	4
+许可	xu ke	14
+晏维建	yan wei jian	59
+杨思涵	yang si han	60
+姚雪淞	yao xue song	49
+姚源植	yao yuan zhi	50
+余成鑫	yu cheng xin	38
+余汶纳	yu wen na	39
+张	zhang	19
+张杰	zhang jie	63
+张鑫渝	zhang xin yu	20
+郑鸿双	zheng hong shuang	18
+钟镓骏	zhong jia jun	68
+周皓	zhou hao	71
+周隽	zhou juan	69
+周铭	zhou ming	29
+周天奇	zhou tian qi	36
+周庭宇	zhou ting yu	72
+周欣悦	zhou xin yue	5
+周杨熹	zhou yang xi	43
+周园	zhou yuan	28
+朱春桥	zhu chun qiao	42
+朱立	zhu li	1
+朱颖	zhu ying	32
+朱媛媛	zhu yuan yuan	31
+邹玥姣	zou yue jiao	65
+左袁丸	zuo yuan wan	8

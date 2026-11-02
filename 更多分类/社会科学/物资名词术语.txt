@@ -1,0 +1,65 @@
+# 词库名称: 物资名词术语
+# 词库分类: 社科类
+# 词库描述: 物资名词术语
+# 词条样例: 物资计划、国家统配物资、物资分配体制、物资分级管理原则、物资分配计划
+# 解析词数: 58
+# 解析异常: 0
+
+部门管理物资	bu men guan li wu zi	52
+长线短线物资	chang xian duan xian wu zi	36
+超储积压物资	chao chu ji ya wu zi	29
+地方分成物资	di fang fen cheng wu zi	50
+地方管理物资	di fang guan li wu zi	51
+定点供应	ding dian gong ying	23
+国家储备	guo jia chu bei	32
+国家统配物资	guo jia tong pei wu zi	53
+积极可靠留有余地的原则	ji ji ke kao liu you yu di de yuan ze	37
+利用库存	li yong ku cun	31
+流通企业储备	liu tong qi ye chu bei	33
+配套承包供应	pei tao cheng bao gong ying	24
+设备成套供应	she bei cheng tao gong ying	25
+生产资料市场	sheng chan zi liao shi chang	21
+特准储备物资	te zhun chu bei wu zi	35
+物流	wu liu	20
+物资	wu zi	58
+物资产需衔接	wu zi chan xu xian jie	44
+物资储备	wu zi chu bei	34
+物资订货	wu zi ding huo	11
+物资对流运输	wu zi dui liu yun shu	3
+物资分级管理原则	wu zi fen ji guan li yuan ze	45
+物资分配计划	wu zi fen pei ji hua	42
+物资分配体制	wu zi fen pei ti zhi	48
+物资供订货合同	wu zi gong ding huo he tong	8
+物资供订货合同完成率	wu zi gong ding huo he tong wan cheng lv	7
+物资供销计划	wu zi gong xiao ji hua	28
+物资供销体制	wu zi gong xiao ti zhi	47
+物资供需单位选配	wu zi gong xu dan wei xuan pei	9
+物资供需衔接	wu zi gong xu xian jie	12
+物资供应	wu zi gong ying	27
+物资供应方式	wu zi gong ying fang shi	26
+物资管理	wu zi guan li	56
+物资管理机构	wu zi guan li ji gou	46
+物资管理体制	wu zi guan li ti zhi	49
+物资合理流向	wu zi he li liu xiang	4
+物资横向联系	wu zi heng xiang lian xi	16
+物资计划	wu zi ji hua	55
+物资经济信息	wu zi jing ji xin xi	13
+物资经销与代销	wu zi jing xiao yu dai xiao	6
+物资流通	wu zi liu tong	19
+物资流通的经济效益	wu zi liu tong de jing ji xiao yi	2
+物资流通费用	wu zi liu tong fei yong	1
+物资流通渠道	wu zi liu tong qu dao	18
+物资流转计划	wu zi liu zhuan ji hua	54
+物资贸易中心	wu zi mao yi zhong xin	17
+物资明细平衡	wu zi ming xi ping heng	10
+物资平衡表	wu zi ping heng biao	38
+物资企业	wu zi qi ye	57
+物资申请计划	wu zi shen qing ji hua	43
+物资市场预测	wu zi shi chang yu ce	14
+物资协作	wu zi xie zuo	15
+物资需要	wu zi xu yao	40
+物资直拨	wu zi zhi bo	22
+物资资源	wu zi zi yuan	41
+物资综合平衡	wu zi zong he ping heng	39
+物资租赁	wu zi zu lin	5
+正常周转库存	zheng chang zhou zhuan ku cun	30

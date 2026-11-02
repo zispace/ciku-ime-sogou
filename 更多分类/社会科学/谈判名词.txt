@@ -1,0 +1,66 @@
+# 词库名称: 谈判名词
+# 词库分类: 社科类
+# 词库描述: 无
+# 词条样例: 斡旋、协议、虚盘、询盘、仲裁
+# 解析词数: 59
+# 解析异常: 0
+
+卑鄙型谈判对手	bei bi xing tan pan dui shou	8
+场外交易	chang wai jiao yi	40
+趁热打铁战术	chen re da tie zhan shu	19
+承诺	cheng nuo	59
+出其不意战术	chu qi bu yi zhan shu	18
+吹毛求疵战术	chui mao qiu ci zhan shu	17
+代理人	dai li ren	43
+底价	di jia	58
+短暂烟幕战术	duan zan yan mu zhan shu	16
+发盘	fa pan	57
+方法和方位性策略	fang fa he fang wei xing ce lue	4
+高尔夫球俱乐部	gao er fu qiu ju le bu	3
+合同	he tong	56
+合作型谈判对手	he zuo xing tan pan dui shou	7
+黑脸白脸战术	hei lian bai lian zhan shu	6
+横向洽谈	heng xiang qia tan	39
+还盘	huan pan	55
+接受	jie shou	54
+秘密谈判	mi mi tan pan	38
+面子补救战术	mian zi bu jiu zhan shu	15
+摸底阶段	mo di jie duan	37
+模拟谈判	mo ni tan pan	36
+默契	mo qi	53
+脑力激荡	nao li ji dang	20
+疲劳轰炸战术	pi lao hong zha zhan shu	14
+契约	qi yue	52
+人性化谈判	ren xing hua tan pan	25
+声东击西战术	sheng dong ji xi zhan shu	13
+时机性策略	shi ji xing ce lue	24
+实盘	shi pan	51
+双边谈判	shuang bian tan pan	35
+谈判	tan pan	50
+谈判程序	tan pan cheng xu	34
+谈判筹码	tan pan chou ma	33
+谈判对手的真实限度	tan pan dui shou de zhen shi xian du	2
+谈判风格	tan pan feng ge	32
+谈判技巧	tan pan ji qiao	31
+谈判气氛	tan pan qi fen	30
+谈判心理学	tan pan xin li xue	23
+谈判幽默	tan pan you mo	29
+谈判主题	tan pan zhu ti	28
+谈判作风	tan pan zuo feng	27
+妥协	tuo xie	49
+完全合作型谈判对手	wan quan he zuo xing tan pan dui shou	1
+斡旋	wo xuan	48
+先苦后甜战术	xian ku hou tian zhan shu	12
+协议	xie yi	47
+虚盘	xu pan	46
+询盘	xun pan	45
+以弱为强战术	yi ruo wei qiang zhan shu	11
+意向书	yi xiang shu	42
+意向性谈判	yi xiang xing tan pan	22
+原则谈判法	yuan ze tan pan fa	21
+仲裁	zhong cai	44
+主谈人	zhu tan ren	41
+纵向洽谈	zong xiang qia tan	26
+最后通牒战术	zui hou tong die zhan shu	10
+最佳替代方案	zui jia ti dai fang an	9
+最佳投手战术	zui jia tou shou zhan shu	5

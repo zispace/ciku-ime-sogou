@@ -1,0 +1,191 @@
+# 词库名称: 检察院常用词语
+# 词库分类: 社科类
+# 词库描述: 全国检察机关内设机构以及常用词语
+# 词条样例: 检察院、侦查监督处、技术处、反渎职侵权局
+# 解析词数: 184
+# 解析异常: 0
+
+颁布法律	ban bu fa lv	140
+办公室	ban gong shi	166
+版税	ban shui	83
+保卫部	bao wei bu	156
+被告	bei gao	29
+备忘录	bei wang lu	135
+避难权	bi nan quan	88
+秉公执法	bing gong zhi fa	34
+兵役法	bing yi fa	93
+剥夺公权	bo duo gong quan	108
+不当得利	bu dang de li	82
+财政法	cai zheng fa	97
+草案	cao an	143
+超出法律范围的	chao chu fa lv fan wei de	122
+撤消	che xiao	114
+撤消判决	che xiao pan jue	112
+陈俊平	chen jun ping	62
+诚实信用原则	cheng shi xin yong yuan ze	24
+促进社会和谐	cu jin she hui he xie	36
+第三人	di san ren	81
+渎职案	du zhi an	6
+法案	fa an	144
+法的适用	fa de shi yong	67
+法典编纂	fa dian bian zuan	66
+法定代理权	fa ding dai li quan	16
+法官	fa guan	23
+法警队	fa jing dui	157
+法令	fa ling	137
+法律	fa lv	154
+法律的实施	fa lv de shi shi	139
+法律汇编	fa lv hui bian	133
+法律监督	fa lv jian du	10
+法律监督机关	fa lv jian du ji guan	12
+法律政策研究室	fa lv zheng ce yan jiu shi	165
+法人	fa ren	17
+法学	fa xue	129
+法学家	fa xue jia	130
+法学阶梯	fa xue jie ti	65
+法院	fa yuan	153
+法制	fa zhi	127
+反渎局	fan du ju	180
+反渎职侵权局	fan du zhi qin quan ju	179
+反垄断法	fan long duan fa	76
+反贪局	fan tan ju	182
+反贪污贿赂局	fan tan wu hui lu ju	181
+废除	fei chu	118
+废止	fei zhi	120
+副检察长	fu jian cha zhang	49
+公安局	gong an ju	155
+公民	gong min	18
+公民权利的剥夺和财产的没收	gong min quan li de bo duo he cai chan de mo shou	107
+公诉	gong su	178
+公诉处	gong su chu	176
+公诉科	gong su ke	177
+关税	guan shui	86
+规制	gui zhi	77
+国际法	guo ji fa	100
+国际经济法	guo ji jing ji fa	78
+国际私法	guo ji si fa	79
+捍卫国家法律尊严	han wei guo jia fa lv zun yan	38
+合法	he fa	126
+合法的	he fa de	125
+合法化	he fa hua	128
+合同	he tong	117
+贿赂案	hui lu an	8
+豁免	huo mian	111
+豁免权	huo mian quan	110
+基层两院	ji ceng liang yuan	32
+纪检组	ji jian zu	163
+技术处	ji shu chu	167
+技术科	ji shu ke	168
+贾春旺	jia chun wang	63
+检察官	jian cha guan	44
+检察技术工作	jian cha ji shu gong zuo	55
+检察建议	jian cha jian yi	56
+检察津贴	jian cha jin tie	33
+检察权	jian cha quan	59
+检察院	jian cha yuan	184
+检察长	jian cha zhang	50
+鉴定	jian ding	53
+监护人	jian hu ren	15
+教会法	jiao hui fa	85
+举报中心	ju bao zhong xin	31
+军法	jun fa	94
+抗诉	kang su	61
+恪尽职守	ke jin zhi shou	35
+控告申述部门	kong gao shen shu bu men	160
+控申处	kong shen chu	158
+控申科	kong shen ke	159
+劳工法	lao gong fa	98
+立法	li fa	132
+立法法	li fa fa	70
+立法机构	li fa ji gou	69
+立法者	li fa zhe	131
+立检为公	li jian wei gong	42
+民法	min fa	102
+民事权利	min shi quan li	14
+民事权利公民权利	min shi quan li gong min quan li	89
+民事诉讼法	min shi su song fa	96
+民事行为	min shi xing wei	13
+民行处	min xing chu	169
+民行科	min xing ke	170
+判例汇编	pan li hui bian	134
+批捕科	pi bu ke	175
+批准逮捕	pi zhun dai bu	47
+侵犯公民民主权利	qin fan gong min min zhu quan li	7
+取消	qu xiao	119
+全国各级检察机关	quan guo ge ji jian cha ji guan	43
+全国人民代表大会常务委员	quan guo ren min dai biao da hui chang wu wei yuan	48
+人民检察院	ren min jian cha yuan	183
+人权	ren quan	87
+善意第三人	shan yi di san ren	73
+商标法	shang biao fa	75
+商法	shang fa	101
+商法典	shang fa dian	90
+审查批捕	shen cha pi bu	3
+审判员	shen pan yuan	22
+审判长	shen pan zhang	21
+省人大	sheng ren da	149
+省委	sheng wei	148
+生效	sheng xiao	138
+省政府	sheng zheng fu	147
+书记员	shu ji yuan	51
+双重征税	shuang chong zheng shui	72
+四大班子	si da ban zi	146
+司法解释	si fa jie shi	52
+司法考试	si fa kao shi	145
+诉讼标的	su song biao di	26
+诉讼标的额	su song biao di e	25
+诉讼参与人	su song can yu ren	27
+诉讼请求	su song qing qiu	19
+贪污案	tan wu an	9
+提起公诉	ti qi gong su	2
+条款	tiao kuan	136
+通过议案	tong guo yi an	141
+违法	wei fa	123
+维护社会公平正义	wei hu she hui gong ping zheng yi	37
+委托代理人	wei tuo dai li ren	28
+物证检验	wu zheng jian yan	54
+无资格	wu zi ge	109
+习惯法	xi guan fa	105
+宪法	xian fa	106
+宪法性文件	xian fa xing wen jian	71
+县人大	xian ren da	150
+县委	xian wei	151
+县政府	xian zheng fu	152
+刑法	xing fa	104
+刑法典	xing fa dian	91
+刑事犯罪	xing shi fan zui	1
+行使检察权	xing shi jian cha quan	60
+刑事诉讼法	xing shi su song fa	95
+行政法	xing zheng fa	103
+研究室	yan jiu shi	164
+遗产税	yi chan shui	84
+依法的	yi fa de	124
+依法履行	yi fa lv xing	11
+依法审查批捕	yi fa shen cha pi bu	4
+遗嘱	yi zhu	113
+预防工作	yu fang gong zuo	57
+原告	yuan gao	30
+侦查监督处	zhen cha jian du chu	172
+侦查监督科	zhen cha jian du ke	173
+侦督科	zhen du ke	174
+侦监处	zhen jian chu	171
+政府议案	zheng fu yi an	142
+政工科	zheng gong ke	162
+政治部	zheng zhi bu	161
+执法	zhi fa	68
+执法办案第一线	zhi fa ban an di yi xian	40
+执法为民	zhi fa wei min	41
+支票	zhi piao	116
+知识产权法	zhi shi chan quan fa	80
+职务犯罪	zhi wu fan zui	58
+重大刑事犯罪案件	zhong da xing shi fan zui an jian	5
+中国十大杰出检察官	zhong guo shi da jie chu jian cha guan	45
+忠实履行宪法和法律赋予的职责	zhong shi lv xing xian fa he fa lv fu yu de zhi ze	39
+助理审判员	zhu li shen pan yuan	20
+著作权法	zhu zuo quan fa	92
+专利法	zhuan li fa	74
+自然法	zi ran fa	99
+罪犯	zui fan	121
+最高检	zui gao jian	46
+最高人民检察院	zui gao ren min jian cha yuan	64
+作废	zuo fei	115

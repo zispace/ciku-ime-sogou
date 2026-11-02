@@ -1,0 +1,256 @@
+# 词库名称: 轻武器
+# 词库分类: 军事类
+# 词库描述: 依据《中国人民解放军军语》编制。
+# 词条样例: 标定射击、表尺距离、超越射、单兵火箭、单个目标
+# 解析词数: 249
+# 解析异常: 0
+
+半自动步枪	ban zi dong bu qiang	249
+表尺距离	biao chi ju li	246
+表尺危险界	biao chi wei xian jie	245
+标定射击	biao ding she ji	248
+标准射击条件	biao zhun she ji tiao jian	247
+步兵武器	bu bing wu qi	244
+步枪	bu qiang	243
+侧射	ce she	242
+常用表尺	chang yong biao chi	241
+超越射	chao yue she	240
+超越射击	chao yue she ji	239
+冲锋枪	chong feng qiang	238
+重弹	chong tan	16
+初速	chu su	237
+穿甲燃烧弹	chuan jia ran shao dan	236
+刺刀	ci dao	235
+存速	cun su	234
+待机射击	dai ji she ji	233
+单兵火箭	dan bing huo jian	232
+弹道	dan dao	228
+弹道低	dan dao di	227
+弹道高	dan dao gao	226
+弹道切线	dan dao qie xian	225
+弹道学	dan dao xue	224
+弹道要素	dan dao yao su	223
+弹道最高点	dan dao zui gao dian	222
+单个目标	dan ge mu biao	231
+单管	dan guan	230
+单箭	dan jian	229
+弹壳	dan ke	221
+弹头	dan tou	220
+弹头动能	dan tou dong neng	219
+弹头活力	dan tou huo li	218
+弹头降落量	dan tou jiang luo liang	217
+弹头终点	dan tou zhong dian	216
+弹着点	dan zhuo dian	215
+底火	di huo	212
+抵近射击	di jin she ji	211
+低空目标	di kong mu biao	214
+低伸弹道	di shen dan dao	213
+地形倾斜角	di xing qing xie jiao	210
+点射	dian she	209
+定偏	ding pian	208
+短停顿射击	duan ting dun she ji	207
+对飞机射击	dui fei ji she ji	206
+对抗射击	dui kang she ji	205
+对空射击	dui kong she ji	204
+对伞兵射击	dui san bing she ji	203
+对一点射击	dui yi dian she ji	202
+多管	duo guan	201
+发射	fa she	199
+发射差角	fa she cha jiao	198
+发射角	fa she jiao	197
+发射线	fa she xian	196
+发射药	fa she yao	195
+发弹	fa tan	200
+法线角	fa xian jiao	193
+发扬火力	fa yang huo li	194
+反坦克手榴弹	fan tan ke shou liu dan	192
+高低角	gao di jiao	191
+高低精瞄机	gao di jing miao ji	190
+高射	gao she	189
+高射火器	gao she huo qi	188
+高射机枪	gao she ji qiang	187
+公算偏差	gong suan pian cha	186
+固定目标	gu ding mu biao	185
+贯穿力	guan chuan li	184
+海上目标	hai shang mu biao	183
+和风	he feng	182
+横风	heng feng	181
+横风修正量	heng feng xiu zheng liang	180
+横宽目标	heng kuan mu biao	179
+后坐	hou zuo	178
+后坐力	hou zuo li	177
+火箭筒	huo jian tong	176
+火力	huo li	175
+火力点	huo li dian	174
+火器	huo qi	173
+火身口水平面	huo shen kou shui ping mian	172
+火身口压力	huo shen kou ya li	171
+基本射击	ji ben she ji	168
+机关枪	ji guan qiang	170
+机枪	ji qiang	169
+集束箭	ji shu jian	167
+集团目标	ji tuan mu biao	166
+间隙射	jian xi she	165
+间隙射击	jian xi she ji	164
+箭形枪弹	jian xing qiang dan	162
+检验射击	jian yan she ji	163
+降弧	jiang hu	161
+交叉射	jiao cha she	160
+脚架	jiao jia	159
+精速度射击	jing su du she ji	158
+考核射击	kao he she ji	157
+空中目标	kong zhong mu biao	156
+口径	kou jing	155
+理论射速	li lun she su	154
+连发	lian fa	153
+连发精度	lian fa jing du	152
+连发射击	lian fa she ji	151
+榴弹发射器	liu dan fa she qi	150
+落点	luo dian	149
+落角	luo jiao	148
+密位	mi wei	147
+密位公式	mi wei gong shi	146
+瞄准	miao zhun	145
+瞄准角	miao zhun jiao	144
+瞄准具	miao zhun ju	143
+瞄准线	miao zhun xian	142
+瞄准线上的弹道高	miao zhun xian shang de dan dao gao	141
+瞄准要素	miao zhun yao su	140
+命中公算	ming zhong gong suan	139
+命中角	ming zhong jiao	138
+命中目标	ming zhong mu biao	137
+末速	mo su	136
+目标	mu biao	135
+内弹道	nei dan dao	134
+内弹道学	nei dan dao xue	133
+平均弹道	ping jun dan dao	132
+平均弹着点	ping jun dan zhuo dian	131
+平射	ping she	130
+普通弹	pu tong tan	129
+起点	qi dian	128
+起动压力	qi dong ya li	127
+枪弹	qiang dan	126
+强风	qiang feng	119
+枪管堪抗力	qiang guan kan kang li	125
+枪架	qiang jia	124
+枪口	qiang kou	123
+枪口动能	qiang kou dong neng	122
+枪口活力	qiang kou huo li	121
+枪榴弹	qiang liu dan	120
+侵彻	qin che	118
+侵彻力	qin che li	117
+轻机枪	qing ji qiang	115
+轻弹	qing tan	116
+轻武器	qing wu qi	114
+轻型火炮	qing xing huo pao	113
+轻型装甲目标	qing xing zhuang jia mu biao	112
+轻重两用机枪	qing zhong liang yong ji qiang	111
+燃烧弹	ran shao dan	110
+人形系数	ren xing xi shu	109
+弱风	ruo feng	108
+散布密集界	san bu mi ji jie	107
+散布面	san bu mian	106
+散布中心	san bu zhong xin	105
+散布轴线	san bu zhou xian	104
+扫清射界	sao qing she jie	103
+杀伤力	sha shang li	102
+山地射击	shan di she ji	101
+闪光目标	shan guang mu biao	100
+射表	she biao	99
+射程	she cheng	98
+射弹	she dan	97
+射弹方向	she dan fang xiang	96
+射弹距离	she dan ju li	95
+射弹散布	she dan san bu	94
+射击	she ji	93
+射击方法	she ji fang fa	92
+射击精度	she ji jing du	91
+射击目标	she ji mu biao	90
+射击频率	she ji pin lv	89
+射击武器	she ji wu qi	88
+射击效果	she ji xiao guo	87
+射击学	she ji xue	86
+射击学理	she ji xue li	85
+射击准备	she ji zhun bei	84
+射角	she jiao	83
+射界	she jie	82
+射面	she mian	81
+射手	she shou	80
+射速	she su	79
+射线	she xian	78
+射效矫正	she xiao jiao zheng	77
+升弧	sheng hu	76
+实弹射击	shi dan she ji	75
+实地危险界	shi di wei xian jie	74
+实际射击距离	shi ji she ji ju li	73
+实际射速	shi ji she su	72
+手榴弹	shou liu dan	71
+手枪	shou qiang	70
+死角	si jiao	69
+送弹	song tan	68
+膛内弹道学	tang nei dan dao xue	67
+膛外弹道学	tang wai dan dao xue	66
+膛线	tang xian	65
+膛压	tang ya	64
+特种弹	te zhong tan	63
+提前量	ti qian liang	62
+跳眼法	tiao yan fa	61
+退壳	tui ke	60
+脱靶	tuo ba	59
+外弹道	wai dan dao	58
+外弹道学	wai dan dao xue	57
+弯曲弹道	wan qu dan dao	56
+微口径步枪	wei kou jing bu qiang	54
+微声冲锋枪	wei sheng chong feng qiang	53
+危险界	wei xian jie	55
+误差	wu cha	52
+狭窄目标	xia zhai mu biao	51
+小口径步枪	xiao kou jing bu qiang	50
+斜风	xie feng	49
+斜射	xie she	48
+信号弹	xin hao dan	47
+信号内容	xin hao nei rong	46
+信号枪	xin hao qiang	45
+行进间射击	xing jin jian she ji	44
+验枪	yan qiang	43
+曳光弹	ye guang dan	42
+夜间射击	ye jian she ji	41
+翼后射	yi hou she	40
+翼后射击	yi hou she ji	39
+隐显目标	yin xian mu biao	38
+应用射击	ying yong she ji	37
+有效射程	you xiao she cheng	36
+有效射击距离	you xiao she ji ju li	35
+预期命中点	yu qi ming zhong dian	34
+月夜射击	yue ye she ji	33
+运动目标	yun dong mu biao	32
+战斗射击	zhan dou she ji	31
+战斗射速	zhan dou she su	30
+战斗性能	zhan dou xing neng	29
+战术性能	zhan shu xing neng	28
+遮蔽角	zhe bi jiao	27
+遮蔽界	zhe bi jie	26
+遮蔽物	zhe bi wu	25
+真空中弹道	zhen kong zhong dan dao	24
+正面散布射	zheng mian san bu she	23
+正面射	zheng mian she	22
+正面纵深散布射	zheng mian zong shen san bu she	21
+指幅	zhi fu	17
+直射	zhi she	20
+直射距离	zhi she ju li	19
+直射武器	zhi she wu qi	18
+重机枪	zhong ji qiang	15
+专用枪	zhuan yong qiang	14
+装弹	zhuang dan	13
+装药	zhuang yao	12
+装药温度	zhuang yao wen du	11
+追随射击	zhui sui she ji	10
+准星测距法	zhun xing ce ju fa	9
+子弹	zi dan	8
+自动步枪	zi dong bu qiang	7
+自动武器	zi dong wu qi	6
+纵长目标	zong chang mu biao	5
+纵风	zong feng	4
+纵深散布射	zong shen san bu she	3
+最大弹道高	zui da dan dao gao	2
+最大射程角	zui da she cheng jiao	1

@@ -1,0 +1,171 @@
+# 词库名称: 广告公司专用词汇
+# 词库分类: 广告传媒
+# 词库描述: 更新词条：AE/AP、戛纳广告节、戛纳广告奖、灵狮广告奖 纽约广告奖、克里奥广告奖、莫比广告奖、艾菲广告奖、伦敦广告奖、公 益广告、人文广告、终端创意…… ‖游魂落寞‖制作 puckly010@MSN.com
+# 词条样例: 戛纳平面奖、戛纳银师奖、中国长城广告奖、广州日报杯全国报纸优秀广告奖、中国广告作品IAI年鉴奖、中国元素创意大赛奖
+# 解析词数: 164
+# 解析异常: 0
+
+阿里巴巴商务	a li ba ba shang wu	21
+阿里妈妈商务	a li ma ma shang wu	20
+艾菲广告奖	ai fei guang gao jiang	145
+案例研究	an li yan jiu	137
+奥美零空间	ao mei ling kong jian	35
+北京奥美	bei jing ao mei	78
+北京顶天广艺公司	bei jing ding tian guang yi gong si	131
+北京航美	bei jing hang mei	134
+北京雷明顿	bei jing lei ming dun	58
+北京灵狮广告	bei jing ling shi guang gao	90
+北京三星广告	bei jing san xing guang gao	75
+北京宣亚	bei jing xuan ya	72
+病毒营销	bing du ying xiao	10
+传媒	chuan mei	42
+创新渠道	chuang xin qu dao	8
+创意个案	chuang yi ge an	22
+大贺广告	da he guang gao	57
+大连圣亚	da lian sheng ya	63
+代理广告	dai li guang gao	50
+代言人	dai yan ren	12
+定位	ding wei	109
+东欧经济学媒体	dong ou jing ji xue mei ti	59
+分众传媒	fen zhong chuan mei	129
+分众媒体	fen zhong mei ti	38
+公益广告	gong yi guang gao	143
+广告	guang gao	45
+广告版	guang gao ban	29
+广告策划	guang gao ce hua	119
+广告传媒	guang gao chuan mei	19
+广告大参考	guang gao da can kao	97
+广告代理商	guang gao dai li shang	49
+广告定点	guang gao ding dian	23
+广告法规	guang gao fa gui	117
+广告观察	guang gao guan cha	112
+广告观点	guang gao guan dian	24
+广告红地带	guang gao hong di dai	93
+广告蓝地带	guang gao lan di dai	94
+广告平台	guang gao ping tai	30
+广告商	guang gao shang	107
+广告视察	guang gao shi cha	116
+广告试点	guang gao shi dian	110
+广告听证会	guang gao ting zheng hui	26
+广告投放	guang gao tou fang	3
+广告业界	guang gao ye jie	136
+广告驿道	guang gao yi dao	96
+广告印象	guang gao yin xiang	2
+广告营销	guang gao ying xiao	113
+广告制作	guang gao zhi zuo	118
+广告主	guang gao zhu	108
+广告作品批评	guang gao zuo pin pi ping	98
+广州日报杯全国报纸优秀广告奖	guang zhou ri bao bei quan guo bao zhi you xiu guang gao jiang	154
+广州思源	guang zhou si yuan	133
+广州维传凯普传播机构	guang zhou wei chuan kai pu chuan bo ji gou	83
+广州印像	guang zhou yin xiang	128
+国际传承	guo ji chuan cheng	54
+国际传媒	guo ji chuan mei	53
+国际广告理事会	guo ji guang gao li shi hui	47
+国际广告联盟	guo ji guang gao lian meng	46
+国际广告日	guo ji guang gao ri	52
+国际广告协会	guo ji guang gao xie hui	48
+黑弧奥美	hei hu ao mei	65
+恒美广告	heng mei guang gao	62
+亨氏股份	heng shi gu fen	55
+户外传媒	hu wai chuan mei	84
+户外广告展	hu wai guang gao zhan	6
+华文广告奖	hua wen guang gao jiang	152
+回馈率	hui kui lv	104
+记忆拼接	ji yi pin jie	39
+记忆指数	ji yi zhi shu	103
+戛纳电影奖	jia na dian ying jiang	157
+戛纳广告奖	jia na guang gao jiang	163
+戛纳广告节	jia na guang gao jie	164
+戛纳金狮奖	jia na jin shi jiang	161
+戛纳平面奖	jia na ping mian jiang	162
+戛纳铜狮奖	jia na tong shi jiang	159
+戛纳银师奖	jia na yin shi jiang	160
+戛纳影视奖	jia na ying shi jiang	158
+金犊奖	jin du jiang	121
+金铅笔奖	jin qian bi jiang	120
+拷问真实	kao wen zhen shi	56
+克里奥广告奖	ke li ao guang gao jiang	146
+昆明卡瓦格博	kun ming ka wa ge bo	126
+蓝色火焰	lan se huo yan	132
+李奥贝纳	li ao bei na	88
+零动态指数	ling dong tai zhi shu	25
+灵锐媒体	ling rui mei ti	91
+灵狮广告奖	ling shi guang gao jiang	148
+零销售方式	ling xiao shou fang shi	34
+零销售营销	ling xiao shou ying xiao	33
+龙玺环球华文广告奖	long xi huan qiu hua wen guang gao jiang	151
+伦敦广告奖	lun dun guang gao jiang	144
+媒介动态	mei jie dong tai	40
+莫比广告奖	mo bi guang gao jiang	156
+纽约广告奖	niu yue guang gao jiang	147
+品类三剑客	pin lei san jian ke	60
+品牌策划	pin pai ce hua	13
+品牌影响	pin pai ying xiang	14
+品牌营销	pin pai ying xiao	15
+品牌战略	pin pai zhan lue	16
+评价指数	ping jia zhi shu	102
+评析指数	ping xi zhi shu	101
+气模	qi mo	51
+青萍在现	qing ping zai xian	7
+全联福利中心	quan lian fu li zhong xin	66
+人文广告	ren wen guang gao	142
+赛百味	sai bai wei	80
+三星传承	san xing chuan cheng	73
+三星传媒	san xing chuan mei	74
+上海精信	shang hai jing xin	87
+上海天联	shang hai tian lian	70
+上海同盟	shang hai tong meng	125
+世邦广告	shi bang guang gao	124
+时报世界	shi bao shi jie	153
+市场调研	shi chang diao yan	11
+市场动态	shi chang dong tai	114
+市场分析	shi chang fen xi	115
+市场融合	shi chang rong he	95
+视觉效果	shi jue xiao guo	100
+视觉指数	shi jue zhi shu	99
+数据指数	shu ju zhi shu	32
+台湾奥美	tai wan ao mei	81
+台湾达彼思广告	tai wan da bi si guang gao	82
+台湾利华	tai wan li hua	86
+台湾联广	tai wan lian guang	76
+台湾联众	tai wan lian zhong	67
+台湾灵狮	tai wan ling shi	71
+台湾麦肯光明	tai wan mai ken guang ming	77
+台湾伟太	tai wan wei tai	68
+台湾意识形态广告公司	tai wan yi shi xing tai guang gao gong si	79
+台湾印堂	tai wan yin tang	69
+台湾智威汤逊广告公司	tai wan zhi wei tang xun guang gao gong si	89
+通广传媒	tong guang chuan mei	130
+投资者	tou zi zhe	105
+网络广告	wang luo guang gao	31
+网络营销	wang luo ying xiao	111
+违法广告	wei fa guang gao	28
+维权广告	wei quan guang gao	27
+物流	wu liu	0
+无线广告	wu xian guang gao	18
+吸引了	xi yin le	5
+夏威夷安娜斯	xia wei yi an na si	139
+香港麦肯光明	xiang gang mai ken guang ming	85
+协作直通	xie zuo zhi tong	92
+新浪广告	xin lang guang gao	61
+新锐户外	xin rui hu wai	43
+新锐媒体	xin rui mei ti	44
+新营销时代	xin ying xiao shi dai	17
+新族群	xin zu qun	9
+壹捌零中国营销机构	yi ba ling zhong guo ying xiao ji gou	64
+银都广告	yin du guang gao	123
+影响力	ying xiang li	4
+营销战略	ying xiao zhan lue	135
+永泰广告	yong tai guang gao	127
+元素中国	yuan su zhong guo	140
+赞助商	zan zhu shang	106
+招标	zhao biao	1
+智威汤逊广告奖	zhi wei tang xun guang gao jiang	149
+终端创意	zhong duan chuang yi	141
+中国长城广告奖	zhong guo chang cheng guang gao jiang	155
+中国传承	zhong guo chuan cheng	138
+中国元素创意大赛	zhong guo yuan su chuang yi da sai	122
+中国元素创意大赛奖	zhong guo yuan su chuang yi da sai jiang	150
+资深策划	zi shen ce hua	37
+资深企划	zi shen qi hua	36

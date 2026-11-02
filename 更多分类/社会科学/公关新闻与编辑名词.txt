@@ -1,0 +1,64 @@
+# 词库名称: 公关新闻与编辑名词
+# 词库分类: 社科类
+# 词库描述: 无
+# 词条样例: 采访、副刊、副题、新闻、编辑部
+# 解析词数: 57
+# 解析异常: 0
+
+版别	ban bie	57
+版面设计	ban mian she ji	30
+报头	bao tou	56
+编辑	bian ji	55
+编辑部	bian ji bu	40
+采访	cai fang	54
+采访对象	cai fang dui xiang	29
+倒金字塔	dao jin zi ta	1
+电视广播	dian shi guang bo	28
+电视剧	dian shi ju	39
+电视录像	dian shi lu xiang	27
+电视台	dian shi tai	38
+电视新闻	dian shi xin wen	26
+发稿计划	fa gao ji hua	25
+副刊	fu kan	53
+副题	fu ti	52
+改稿	gai gao	51
+公共关系报道	gong gong guan xi bao dao	2
+广播电台	guang bo dian tai	24
+广播稿	guang bo gao	37
+记者	ji zhe	50
+记者招待会	ji zhe zhao dai hui	5
+录音报道	lu yin bao dao	23
+录音剪辑	lu yin jian ji	22
+审稿	shen gao	49
+时效性	shi xiao xing	36
+述评	shu ping	48
+特写	te xie	47
+特约记者	te yue ji zhe	21
+通讯	tong xun	46
+通讯社	tong xun she	35
+通讯员	tong xun yuan	34
+无线电广播	wu xian dian guang bo	4
+消息	xiao xi	45
+新闻	xin wen	44
+新闻背景	xin wen bei jing	20
+新闻标题	xin wen biao ti	19
+新闻材料	xin wen cai liao	18
+新闻道德	xin wen dao de	16
+新闻导语	xin wen dao yu	17
+新闻活动	xin wen huo dong	15
+新闻价值	xin wen jia zhi	14
+新闻角度	xin wen jiao du	13
+新闻结构	xin wen jie gou	12
+新闻摄影	xin wen she ying	11
+新闻事实	xin wen shi shi	10
+新闻体裁	xin wen ti cai	9
+新闻五要素	xin wen wu yao su	3
+新闻写作	xin wen xie zuo	8
+新闻照片	xin wen zhao pian	7
+新闻自由	xin wen zi you	6
+选稿	xuan gao	43
+引题	yin ti	42
+真实性	zhen shi xing	33
+主标题	zhu biao ti	32
+专栏	zhuan lan	41
+总编辑	zong bian ji	31

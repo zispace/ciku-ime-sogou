@@ -1,0 +1,130 @@
+# 词库名称: 工资福利名词
+# 词库分类: 社科类
+# 词库描述: 工资福利名词
+# 词条样例: 工资福利、工资关系、工资刚性、工资改革
+# 解析词数: 123
+# 解析异常: 0
+
+八级工资制	ba ji gong zi zhi	74
+百元产值工资含量包干	bai yuan chan zhi gong zi han liang bao gan	81
+包干制	bao gan zhi	69
+包工工资	bao gong gong zi	93
+保险福利费用总额	bao xian fu li fei yong zong e	14
+贝德士计点奖励工资制	bei de shi ji dian jiang li gong zi zhi	56
+标准工资	biao zhun gong zi	65
+大锅饭	da guo fan	68
+待业救济金	dai ye jiu ji jin	10
+等级工资制	deng ji gong zi zhi	76
+定额工资	ding e gong zi	86
+定级	ding ji	108
+发明奖	fa ming jiang	19
+非十一类工资区	fei shi yi lei gong zi qu	97
+分红制	fen hong zhi	79
+浮动工资	fu dong gong zi	46
+浮动工资制	fu dong gong zi zhi	45
+浮动升级	fu dong sheng ji	71
+附加工资	fu jia gong zi	47
+辅助工资	fu zhu gong zi	63
+甘特奖励工资制	gan te jiang li gong zi zhi	55
+岗位工资	gang wei gong zi	90
+稿酬	gao chou	78
+个人纯收入	ge ren chun shou ru	37
+工龄工资	gong ling gong zi	61
+工龄津贴	gong ling jin tie	25
+供养直系亲属	gong yang zhi xi qin shu	4
+供养直系亲属抚恤金	gong yang zhi xi qin shu fu xu jin	2
+供养直系亲属救济费	gong yang zhi xi qin shu jiu ji fei	3
+供养直系亲属丧葬补助费	gong yang zhi xi qin shu sang zang bu zhu fei	1
+工资	gong zi	122
+工资标准	gong zi biao zhun	95
+工资测算	gong zi ce suan	109
+工资成本	gong zi cheng ben	110
+工资等级	gong zi deng ji	75
+工资等级制度	gong zi deng ji zhi du	119
+工资地区差别	gong zi di qu cha bie	99
+工资分	gong zi fen	101
+工资分制	gong zi fen zhi	70
+工资福利	gong zi fu li	123
+工资改革	gong zi gai ge	117
+工资杠杆	gong zi gang gan	116
+工资刚性	gong zi gang xing	115
+工资构成	gong zi gou cheng	59
+工资关系	gong zi guan xi	105
+工资级差	gong zi ji cha	96
+工资计划	gong zi ji hua	113
+工资基金	gong zi ji jin	112
+工资机制	gong zi ji zhi	114
+工资类别	gong zi lei bie	100
+工资利润率	gong zi li run lv	102
+工资生产率	gong zi sheng chan lv	103
+工资水平	gong zi shui ping	111
+工资体制改革	gong zi ti zhi gai ge	118
+工资薪金所得	gong zi xin jin suo de	38
+工资性津贴	gong zi xing jin tie	39
+工资形式	gong zi xing shi	60
+工资政策	gong zi zheng ce	121
+工资制度	gong zi zhi du	120
+工资自然增长	gong zi zi ran zeng zhang	104
+固定工资	gu ding gong zi	41
+护士工龄津贴	hu shi gong ling jin tie	12
+货币工资	huo bi gong zi	66
+货币收入	huo bi shou ru	36
+活动工资	huo dong gong zi	48
+基本工资	ji ben gong zi	64
+疾病或非因工负伤救济费	ji bing huo fei yin gong fu shang jiu ji fei	9
+计件单价	ji jian dan jia	83
+计件工资	ji jian gong zi	87
+计件奖励工资	ji jian jiang li gong zi	82
+计时工资	ji shi gong zi	89
+计时奖励工资	ji shi jiang li gong zi	88
+集体福利基金	ji ti fu li ji jin	16
+加班加点工资	jia ban jia dian gong zi	43
+奖金管理	jiang jin guan li	30
+奖金来源	jiang jin lai yuan	28
+奖金水平	jiang jin shui ping	29
+奖金形式	jiang jin xing shi	27
+奖励制度	jiang li zhi du	31
+教龄津贴	jiao ling jin tie	24
+结构工资制	jie gou gong zi zhi	58
+津贴和补贴	jin tie he bu tie	26
+可变工资	ke bian gong zi	44
+科学技术进步奖	ke xue ji shu jin bu jiang	20
+劳保福利费用	lao bao fu li fei yong	15
+劳动收入	lao dong shou ru	35
+劳务报酬	lao wu bao chou	32
+名义工资	ming yi gong zi	49
+能力工资	neng li gong zi	94
+年功序列工资制	nian gong xu lie gong zi zhi	54
+平均工资	ping jun gong zi	107
+平均工资指数	ping jun gong zi zhi shu	106
+平均实际工资	ping jun shi ji gong zi	50
+丧葬补助费	sang zang bu zhu fei	5
+丧葬费	sang zang fei	6
+上不封顶下不保底	shang bu feng ding xia bu bao di	23
+社会福利	she hui fu li	17
+升级	sheng ji	72
+实际工资	shi ji gong zi	51
+实物工资	shi wu gong zi	67
+十一类工资区	shi yi lei gong zi qu	98
+弹性工资	tan xing gong zi	91
+特殊情况下支付的工资	te shu qing kuang xia zhi fu de gong zi	42
+特种作业奖	te zhong zuo ye jiang	21
+提成工资	ti cheng gong zi	80
+调资	tiao zi	73
+停工工资	ting gong gong zi	84
+停薪留职	ting xin liu zhi	85
+退休费	tui xiu fei	77
+退休离休退职费	tui xiu li xiu tui zhi fei	13
+退职金	tui zhi jin	11
+效益工资	xiao yi gong zi	92
+一般工龄	yi ban gong ling	62
+一次性收入	yi ci xing shou ru	34
+因工残废补助费	yin gong can fei bu zhu fei	8
+因工残废抚恤费	yin gong can fei fu xu fei	7
+月工资制	yue gong zi zhi	57
+职工福利	zhi gong fu li	18
+职能工资	zhi neng gong zi	40
+职务工资	zhi wu gong zi	53
+职务工资制	zhi wu gong zi zhi	52
+转移收入	zhuan yi shou ru	33
+综合奖	zong he jiang	22

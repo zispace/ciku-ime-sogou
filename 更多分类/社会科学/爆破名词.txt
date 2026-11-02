@@ -1,0 +1,57 @@
+# 词库名称: 爆破名词
+# 词库分类: 军事类
+# 词库描述: 爆破名词
+# 词条样例: 火绳、炸药、火药道、导爆索、打火管
+# 解析词数: 50
+# 解析异常: 0
+
+安全导火索	an quan dao huo suo	13
+爆破队	bao po dui	30
+爆破罐	bao po guan	25
+爆破技术	bao po ji shu	20
+爆破名词	bao po ming ci	50
+爆破器	bao po qi	28
+爆破器材	bao po qi cai	22
+爆破筒	bao po tong	26
+爆速	bao su	45
+打火管	da huo guan	33
+导爆法传爆法	dao bao fa chuan bao fa	2
+导爆法点火法	dao bao fa dian huo fa	3
+导爆管	dao bao guan	27
+导爆索	dao bao suo	36
+导火索	dao huo suo	35
+导火索点火法	dao huo suo dian huo fa	4
+电点火法	dian dian huo fa	21
+点火棒	dian huo bang	37
+点火法	dian huo fa	42
+反坑道爆破	fan keng dao bao po	8
+攻坚爆破	gong jian bao po	24
+毫秒电雷管	hao miao dian lei guan	9
+核爆破装置	he bao po zhuang zhi	7
+黑火药	hei huo yao	40
+火柴	huo chai	47
+火箭爆破器	huo jian bao po qi	5
+火具	huo ju	43
+火绳	huo sheng	49
+火药道	huo yao dao	39
+击发笔	ji fa bi	31
+击发枪	ji fa qiang	32
+激光起爆技术	ji guang qi bao ji shu	1
+坑道爆破	keng dao bao po	23
+拉火管	la huo guan	34
+雷管	lei guan	48
+连续爆破	lian xu bao po	14
+起爆法	qi bao fa	41
+起爆时间	qi bao shi jian	19
+强击群	qiang ji qun	29
+强行爆破	qiang xing bao po	16
+瞬发电雷管	shun fa dian lei guan	12
+瞬间起爆	shun jian qi bao	18
+顺序起爆	shun xu qi bao	17
+无线起爆法	wu xian qi bao fa	11
+延期电雷管	yan qi dian lei guan	10
+药捻子	yao nian zi	38
+隐秘爆破	yin mi bao po	15
+炸坑爆破器	zha keng bao po qi	6
+炸药	zha yao	46
+装药	zhuang yao	44

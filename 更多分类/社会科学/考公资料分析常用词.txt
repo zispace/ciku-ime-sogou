@@ -1,0 +1,55 @@
+# 词库名称: 考公资料分析常用词
+# 词库分类: 其它
+# 词库描述: 资料分析常用词
+# 词条样例: 基期和差、基期变形、保持增长量、现期变形、年均增长量、增长率计算
+# 解析词数: 48
+# 解析异常: 0
+
+按公式求现期量	an gong shi qiu xian qi liang	40
+保持增长量	bao chi zeng zhang liang	42
+保持增长率	bao chi zeng zhang lv	41
+倍数	bei shu	19
+比值问题	bi zhi wen ti	15
+比重	bi zhong	30
+比重比较	bi zhong bi jiao	27
+差值增长率	cha zhi zeng zhang lv	12
+混合比重考法	hun he bi zhong kao fa	11
+混合增长率	hun he zeng zhang lv	14
+混合增长率的应用	hun he zeng zhang lv de ying yong	13
+基期	ji qi	48
+基期倍数	ji qi bei shu	16
+基期比较	ji qi bi jiao	46
+基期比重	ji qi bi zhong	28
+基期变形	ji qi bian xing	44
+基期和差	ji qi he cha	45
+基期计算	ji qi ji suan	47
+基期平均数	ji qi ping jun shu	23
+间隔倍数	jian ge bei shu	9
+间隔多年增长率	jian ge duo nian zeng zhang lv	5
+间隔混合增长率	jian ge hun he zeng zhang lv	4
+间隔基期	jian ge ji qi	8
+间隔基期比重	jian ge ji qi bi zhong	3
+间隔平均数增长率	jian ge ping jun shu zeng zhang lv	2
+间隔现期	jian ge xian qi	6
+间隔增长量	jian ge zeng zhang liang	7
+间隔增长率	jian ge zeng zhang lv	10
+间隔增长率逆向运用	jian ge zeng zhang lv ni xiang yun yong	1
+两期比重差	liang qi bi zhong cha	26
+两期平均数比较	liang qi ping jun shu bi jiao	22
+年均增长量	nian jun zeng zhang liang	34
+平均数	ping jun shu	25
+平均数增长量	ping jun shu zeng zhang liang	21
+平均数增长率	ping jun shu zeng zhang lv	20
+现期	xian qi	43
+现期倍数	xian qi bei shu	18
+现期比较	xian qi bi jiao	38
+现期比重	xian qi bi zhong	29
+现期变形	xian qi bian xing	39
+现期平均数	xian qi ping jun shu	24
+增长倍数	zeng zhang bei shu	17
+增长量	zeng zhang liang	37
+增长量比较	zeng zhang liang bi jiao	35
+增长量计算	zeng zhang liang ji suan	36
+增长率	zeng zhang lv	33
+增长率比较	zeng zhang lv bi jiao	31
+增长率计算	zeng zhang lv ji suan	32

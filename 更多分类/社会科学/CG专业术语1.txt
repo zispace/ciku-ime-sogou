@@ -1,0 +1,156 @@
+# 词库名称: CG专业术语1
+# 词库分类: 社科类
+# 词库描述: 中文最ING
+# 词条样例: 工具、摄像、钢笔、摄影
+# 解析词数: 149
+# 解析异常: 0
+
+保存	bao cun	143
+暴力	bao li	90
+爆炸	bao zha	20
+笔刷	bi shua	103
+编辑	bian ji	37
+变态	bian tai	91
+表达式	biao da shi	48
+标准	biao zhun	36
+策划	ce hua	83
+查看	cha kan	38
+长度	chang du	40
+撤销	che xiao	62
+重组	chong zu	116
+处理	chu li	10
+传输	chuan shu	7
+窗口	chuang kou	129
+磁盘	ci pan	145
+刺青	ci qing	93
+倒塌	dao ta	95
+灯光	deng guang	137
+叠加	die jia	68
+动画	dong hua	123
+对齐	dui qi	6
+多边形	duo bian xing	97
+多媒体	duo mei ti	87
+二维	er wei	135
+仿真特效	fang zhen te xiao	21
+飞舞	fei wu	18
+分镜头	fen jing tou	56
+风格	feng ge	13
+父子关系	fu zi guan xi	49
+钢笔	gang bi	148
+高斯模糊	gao si mo hu	23
+更改	geng gai	29
+工具	gong ju	147
+工作区域	gong zuo qu yu	34
+关键帧	guan jian zhen	71
+广告	guang gao	84
+诡异	gui yi	74
+过渡	guo du	70
+合成	he cheng	126
+后期	hou qi	42
+画笔	hua bi	144
+画面	hua mian	141
+环境色	huan jing se	78
+绘本	hui ben	81
+混合	hun he	32
+渐变	jian bian	69
+建立	jian li	46
+建模	jian mo	109
+降噪	jiang zao	11
+交叉	jiao cha	67
+角色动画	jiao se dong hua	55
+节点	jie dian	52
+解释	jie shi	31
+街头	jie tou	94
+镜头	jing tou	59
+镜像	jing xiang	64
+径向	jing xiang	22
+剧本	ju ben	57
+矩形	ju xing	100
+卡哇伊	ka wa yi	73
+科幻	ke huan	72
+控制	kong zhi	47
+抠像	kou xiang	119
+快捷键	kuai jie jian	3
+类型	lei xing	39
+冷色调	leng se diao	75
+历史画笔	li shi hua bi	63
+立体构成	li ti gou cheng	54
+粒子场	li zi chang	19
+路径	lu jing	102
+乱码	luan ma	128
+美化	mei hua	9
+媒体艺术设计	mei ti yi shu she ji	86
+美学	mei xue	89
+蒙版	meng ban	111
+蒙皮	meng pi	108
+描点	miao dian	51
+名称	ming cheng	41
+模糊	mo hu	24
+模拟	mo ni	26
+模式	mo shi	4
+暖色调	nuan se diao	76
+排版	pai ban	14
+品质	pin zhi	16
+平衡	ping heng	66
+泼墨	po mo	79
+嵌套	qian tao	133
+曲线	qu xian	101
+群组	qun zu	115
+锐化	rui hua	25
+三维	san wei	136
+色调	se diao	77
+上一步	shang yi bu	61
+摄像	she xiang	139
+摄像机	she xiang ji	138
+摄影	she ying	140
+设置	she zhi	30
+是啊	shi a	96
+视窗	shi chuang	130
+时间窗口	shi jian chuang kou	33
+视角	shi jiao	131
+矢量	shi liang	104
+视频	shi pin	121
+手绘	shou hui	105
+鼠标	shu biao	2
+数码	shu ma	125
+随机	sui ji	17
+特效	te xiao	120
+调节	tiao jie	50
+调色	tiao se	118
+通道	tong dao	110
+透明度	tou ming du	113
+图层	tu ceng	142
+涂鸦	tu ya	106
+椭圆	tuo yuan	99
+位移	wei yi	114
+纹身	wen shen	92
+文字	wen zi	15
+下一步	xia yi bu	60
+线段	xian duan	53
+显示器	xian shi qi	1
+橡皮擦	xiang pi ca	132
+效果	xiao guo	80
+校色	xiao se	117
+新建	xin jian	45
+信息	xin xi	5
+序列帧	xu lie zhen	149
+虚拟	xu ni	8
+渲染	xuan ran	127
+选择	xuan ze	134
+旋转	xuan zhuan	65
+艺术家	yi shu jia	107
+艺术设计	yi shu she ji	85
+音频	yin pin	122
+影音	ying yin	124
+游戏	you xi	88
+预览	yu lan	44
+预设	yu she	28
+语言	yu yan	58
+噪点	zao dian	12
+增效	zeng xiao	27
+遮罩	zhe zhao	112
+直线	zhi xian	98
+制作	zhi zuo	82
+专业	zhuan ye	43
+桌面	zhuo mian	146
+自定义	zi ding yi	35

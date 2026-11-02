@@ -1,0 +1,92 @@
+# 词库名称: 战略战术名词
+# 词库分类: 军事类
+# 词库描述: 包括战略与战术的名词
+# 词条样例: 防御、战局、军港、持久战、歼灭战
+# 解析词数: 85
+# 解析异常: 0
+
+持久战	chi jiu zhan	71
+初战	chu zhan	77
+导弹基地	dao dan ji di	35
+登陆作战	deng lu zuo zhan	31
+敌后战场	di hou zhan chang	38
+地雷战	di lei zhan	62
+电子战	dian zi zhan	56
+防空	fang kong	73
+防御	fang yu	83
+方阵	fang zhen	20
+工程兵战术	gong cheng bing zhan shu	7
+国防工业	guo fang gong ye	44
+国防现代化	guo fang xian dai hua	23
+国土防空	guo tu fang kong	28
+海军战略	hai jun zhan lue	32
+海战战术	hai zhan zhan shu	16
+合同战术	he tong zhan shu	11
+化学战	hua xue zhan	60
+环境战	huan jing zhan	58
+机动战术	ji dong zhan shu	13
+积极防御	ji ji fang yu	47
+歼灭战	jian mie zhan	68
+舰艇基地	jian ting ji di	34
+进攻	jin gong	84
+决战	jue zhan	76
+军港	jun gang	75
+军事基地	jun shi ji di	36
+军事经济	jun shi jing ji	43
+军事战略	jun shi zhan lue	52
+军用机场	jun yong ji chang	33
+空降作战	kong jiang zuo zhan	29
+空军战术	kong jun zhan shu	12
+空袭	kong xi	74
+两栖作战	liang qi zuo zhan	30
+麻雀战	ma que zhan	61
+炮兵部署	pao bing bu shu	5
+炮兵火力配系	pao bing huo li pei xi	1
+炮兵战术	pao bing zhan shu	10
+炮兵战术名词	pao bing zhan shu ming ci	6
+炮火反击	pao huo fan ji	2
+炮火支援	pao huo zhi yuan	3
+炮火准备	pao huo zhun bei	4
+破袭战	po xi zhan	63
+骑兵战术	qi bing zhan shu	18
+气象战	qi xiang zhan	57
+奇正战术	qi zheng zhan shu	19
+人民防空	ren min fang kong	25
+散兵线战术	san bing xian zhan shu	9
+闪击战	shan ji zhan	69
+生物战	sheng wu zhan	59
+水战战术	shui zhan zhan shu	17
+速决战	su jue zhan	70
+天战	tian zhan	82
+舷炮战术	xian pao zhan shu	14
+线式战术	xian shi zhan shu	15
+消耗战	xiao hao zhan	67
+消极防御	xiao ji fang yu	46
+心理战	xin li zhan	55
+要地防空	yao di fang kong	27
+野战防空	ye zhan fang kong	26
+诱敌深入	you di shen ru	45
+游击战	you ji zhan	64
+运动战	yun dong zhan	65
+战场	zhan chang	81
+战局	zhan ju	78
+战略名词	zhan lue ming ci	85
+战略突袭	zhan lue tu xi	49
+战略伪装	zhan lue wei zhuang	48
+战略学	zhan lue xue	72
+战略预备队	zhan lue yu bei dui	24
+战略转变	zhan lue zhuan bian	51
+战略资源	zhan lue zi yuan	42
+战区	zhan qu	80
+战术	zhan shu	21
+战术名词	zhan shu ming ci	22
+战线	zhan xian	79
+战争初期	zhan zheng chu qi	50
+战争潜力	zhan zheng qian li	41
+战争准备	zhan zheng zhun bei	40
+阵地战	zhen di zhan	66
+正面战场	zheng mian zhan chang	39
+制海权	zhi hai quan	54
+制空权	zhi kong quan	53
+装甲兵战术	zhuang jia bing zhan shu	8
+作战方向	zuo zhan fang xiang	37

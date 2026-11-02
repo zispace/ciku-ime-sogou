@@ -1,0 +1,162 @@
+# 词库名称: 铁道兵
+# 词库分类: 军事类
+# 词库描述: 依据《中国人民解放军军语》编制。
+# 词条样例: 厂矿企业专用线、次重型、单线铁路、到发线、防爬
+# 解析词数: 155
+# 解析异常: 0
+
+半永久修复	ban yong jiu xiu fu	155
+标准轨距	biao zhun gui ju	154
+拆装式金属结构梁	chai zhuang shi jin shu jie gou liang	153
+拆装式金属结构桥墩	chai zhuang shi jin shu jie gou qiao dun	152
+厂矿企业专用线	chang kuang qi ye zhuan yong xian	151
+车站	che zhan	150
+次重型	ci zhong xing	149
+单线铁路	dan xian tie lu	148
+道岔	dao cha	146
+道床	dao chuang	145
+道床厚度	dao chuang hou du	144
+到发线	dao fa xian	147
+电工机械	dian gong ji xie	143
+调车线	diao che xian	142
+反轰炸	fan hong zha	141
+反轰炸抢修	fan hong zha qiang xiu	140
+反遮断	fan zhe duan	139
+防爬	fang pa	138
+防爬设备	fang pa she bei	137
+浮动基础	fu dong ji chu	136
+浮渡	fu du	135
+浮桥器材	fu qiao qi cai	134
+复线铁路	fu xian tie lu	133
+干线	gan xian	132
+钢轨	gang gui	131
+钢轨重量	gang gui zhong liang	130
+钢筋机械	gang jin ji xie	129
+高路堤	gao lu di	128
+管区	guan qu	127
+轨道	gui dao	126
+轨距	gui ju	125
+轨枕	gui zhen	124
+轨枕根数	gui zhen gen shu	123
+涵洞	han dong	122
+合并运转	he bing yun zhuan	121
+横向铁路	heng xiang tie lu	120
+环形铁路线路	huan xing tie lu xian lu	119
+环形线	huan xing xian	118
+混凝土机械	hun ning tu ji xie	117
+机车	ji che	116
+简易铁路轮渡	jian yi tie lu lun du	115
+建筑器材	jian zhu qi cai	114
+军事专用线	jun shi zhuan yong xian	113
+军用梁	jun yong liang	112
+军用桥墩	jun yong qiao dun	111
+扣件	kou jian	110
+力争确保线	li zheng que bao xian	109
+路基	lu ji	108
+木工机械	mu gong ji xie	107
+木排架	mu pai jia	106
+配线	pei xian	105
+起重运输机械	qi zhong yun shu ji xie	104
+牵出线	qian chu xian	103
+前进抢修	qian jin qiang xiu	102
+抢修	qiang xiu	101
+抢修列车	qiang xiu lie che	100
+桥渡	qiao du	99
+桥梁	qiao liang	98
+桥梁器材	qiao liang qi cai	97
+桥梁水工机械	qiao liang shui gong ji xie	96
+轻微破坏	qing wei po huai	95
+轻型	qing xing	94
+全国铁路网	quan guo tie lu wang	93
+确保线	que bao xian	92
+深路堑	shen lu qian	91
+隧道	sui dao	90
+隧道石方机械	sui dao shi fang ji xie	89
+铁道兵	tie dao bing	88
+铁道兵师	tie dao bing shi	87
+铁路保障	tie lu bao zhang	86
+铁路保障地段	tie lu bao zhang di duan	85
+铁路保障计划	tie lu bao zhang ji hua	84
+铁路保障战略预备队	tie lu bao zhang zhan lue yu bei dui	83
+铁路保障重点	tie lu bao zhang zhong dian	82
+铁路便桥	tie lu bian qiao	81
+铁路便栈	tie lu bian zhan	80
+铁路地段	tie lu di duan	79
+铁路反遮断	tie lu fan zhe duan	78
+铁路浮桥	tie lu fu qiao	77
+铁路干线	tie lu gan xian	76
+铁路工程技术保障任务	tie lu gong cheng ji shu bao zhang ren wu	74
+铁路工程机械	tie lu gong cheng ji xie	75
+铁路工程器材	tie lu gong cheng qi cai	73
+铁路环形线	tie lu huan xing xian	72
+铁路技术工程保障	tie lu ji shu gong cheng bao zhang	71
+铁路建设	tie lu jian she	70
+铁路建筑物	tie lu jian zhu wu	69
+铁路轮渡	tie lu lun du	68
+铁路密度	tie lu mi du	67
+铁路抢建	tie lu qiang jian	66
+铁路抢修	tie lu qiang xiu	65
+铁路抢修方案	tie lu qiang xiu fang an	64
+铁路抢修技术标准	tie lu qiang xiu ji shu biao zhun	63
+铁路抢修能力	tie lu qiang xiu neng li	62
+铁路抢修预备队	tie lu qiang xiu yu bei dui	61
+铁路抢运	tie lu qiang yun	60
+铁路轻微破坏	tie lu qing wei po huai	59
+铁路区段	tie lu qu duan	58
+铁路区间	tie lu qu jian	57
+铁路枢纽	tie lu shu niu	56
+铁路通过能力	tie lu tong guo neng li	55
+铁路网	tie lu wang	54
+铁路网密度	tie lu wang mi du	53
+铁路维修	tie lu wei xiu	52
+铁路线保障分类	tie lu xian bao zhang fen lei	51
+铁路修复	tie lu xiu fu	50
+铁路严重破坏	tie lu yan zhong po huai	49
+铁路迂回线	tie lu yu hui xian	48
+铁路运输	tie lu yun shu	47
+铁路运输军事管理	tie lu yun shu jun shi guan li	46
+铁路遮断	tie lu zhe duan	45
+铁路侦察	tie lu zhen cha	44
+铁路支线	tie lu zhi xian	43
+铁路中等破坏	tie lu zhong deng po huai	42
+铁路重点目标	tie lu zhong dian mu biao	41
+铁路舟桥	tie lu zhou qiao	40
+铁路舟桥部队	tie lu zhou qiao bu dui	39
+铁路舟桥器材	tie lu zhou qiao qi cai	38
+铁路专用线	tie lu zhuan yong xian	37
+通车小时	tong che xiao shi	36
+通信器材	tong xin qi cai	35
+通信信号设施	tong xin xin hao she shi	34
+现场指挥所	xian chang zhi hui suo	33
+线路封锁	xian lu feng suo	32
+线路开通	xian lu kai tong	31
+线路土方机械	xian lu tu fang ji xie	30
+续行行车	xu xing xing che	29
+严重破坏	yan zhong po huai	28
+一般保障线	yi ban bao zhang xian	27
+一般重点线	yi ban zhong dian xian	26
+应急修复	ying ji xiu fu	25
+永久修复	yong jiu xiu fu	24
+迂回线	yu hui xian	23
+运输管理	yun shu guan li	22
+窄轨	zhai gui	21
+窄轨铁路	zhai gui tie lu	20
+站间	zhan jian	17
+战区铁路	zhan qu tie lu	19
+战区铁路网	zhan qu tie lu wang	18
+站线	zhan xian	16
+遮断二级准备	zhe duan er ji zhun bei	15
+遮断一级准备	zhe duan yi ji zhun bei	14
+正线	zheng xian	13
+支线	zhi xian	12
+中等破坏	zhong deng po huai	11
+重点线	zhong dian xian	9
+重型	zhong xing	8
+中型	zhong xing	10
+转线	zhuan xian	5
+转向设备	zhuan xiang she bei	4
+专用列车	zhuan yong lie che	7
+专用线	zhuan yong xian	6
+装卸线	zhuang xie xian	3
+准轨铁路	zhun gui tie lu	2
+纵向铁路	zong xiang tie lu	1

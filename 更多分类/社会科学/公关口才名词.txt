@@ -1,0 +1,90 @@
+# 词库名称: 公关口才名词
+# 词库分类: 社科类
+# 词库描述: 无
+# 词条样例: 话题、口才、礼貌、礼仪、演讲
+# 解析词数: 83
+# 解析异常: 0
+
+暗示语言	an shi yu yan	43
+避讳语	bi hui yu	59
+表情语言	biao qing yu yan	42
+并列式交谈	bing lie shi jiao tan	11
+称呼语	cheng hu yu	58
+调查式交谈	diao cha shi jiao tan	10
+吊贺演讲	diao he yan jiang	41
+对话	dui hua	83
+法庭演讲	fa ting yan jiang	40
+方言	fang yan	82
+非语	fei yu	1
+告别语	gao bie yu	57
+工作商讨	gong zuo shang tao	39
+含蓄法	han xu fa	56
+寒喧语	han xuan yu	55
+话风	hua feng	81
+话题	hua ti	80
+换心法	huan xin fa	54
+激将法	ji jiang fa	53
+交谈	jiao tan	79
+介绍语	jie shao yu	52
+课堂演讲	ke tang yan jiang	38
+口才	kou cai	78
+口头交流方式	kou tou jiao liu fang shi	3
+口语	kou yu	77
+类语言	lei yu yan	51
+礼节	li jie	76
+礼貌	li mao	75
+礼仪	li yi	74
+论辩式交谈	lun bian shi jiao tan	9
+贸易洽谈	mao yi qia tan	37
+商议式交谈	shang yi shi jiao tan	8
+生活交谈	sheng huo jiao tan	36
+视播演讲	shi bo yan jiang	34
+时境	shi jing	73
+实物语言	shi wu yu yan	35
+手势语言	shou shi yu yan	33
+说服式交谈	shuo fu shi jiao tan	7
+诉讼演讲	su song yan jiang	32
+态势语言	tai shi yu yan	31
+套话	tao hua	72
+体态语言	ti tai yu yan	30
+提问法	ti wen fa	50
+听众	ting zhong	71
+外交对话	wai jiao dui hua	29
+委婉语言	wei wan yu yan	28
+握手	wo shou	70
+闲谈式交谈	xian tan shi jiao tan	6
+学术演讲	xue shu yan jiang	26
+学术研讨	xue shu yan tao	27
+学习交流	xue xi jiao liu	25
+演讲	yan jiang	69
+演讲方式	yan jiang fang shi	24
+演讲风格	yan jiang feng ge	23
+演讲稿	yan jiang gao	49
+演讲结构	yan jiang jie gou	22
+演讲类型	yan jiang lei xing	21
+演讲评定	yan jiang ping ding	20
+演讲态势	yan jiang tai shi	19
+演讲特征	yan jiang te zheng	18
+演讲学	yan jiang xue	48
+演讲艺术	yan jiang yi shu	17
+演讲语言	yan jiang yu yan	16
+演讲者修养	yan jiang zhe xiu yang	5
+宴请	yan qing	68
+迎候语	ying hou yu	47
+应邀	ying yao	67
+拥抱	yong bao	66
+幽默语言	you mo yu yan	15
+有声语言	you sheng yu yan	14
+迂回法	yu hui fa	46
+语境	yu jing	65
+语体	yu ti	64
+语言	yu yan	63
+语言信息沟通	yu yan xin xi gou tong	2
+语域	yu yu	62
+政治演讲	zheng zhi yan jiang	13
+致歉词	zhi qian ci	45
+致谢语	zhi xie yu	44
+致意	zhi yi	61
+主辅式交谈	zhu fu shi jiao tan	4
+祝贺	zhu he	60
+主体形象	zhu ti xing xiang	12

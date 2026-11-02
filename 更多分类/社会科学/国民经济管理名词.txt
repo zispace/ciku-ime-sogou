@@ -1,0 +1,63 @@
+# 词库名称: 国民经济管理名词
+# 词库分类: 社科类
+# 词库描述: 国民经济管理名词
+# 词条样例: 劳动密集型经济、资金密集型经济、技术密集型经济、能源开发、能源区划
+# 解析词数: 56
+# 解析异常: 0
+
+不合理运输	bu he li yun shu	28
+城市公用事业计划	cheng shi gong yong shi ye ji hua	2
+出版事业计划	chu ban shi ye ji hua	6
+地区协作计划	di qu xie zuo ji hua	20
+对外贸易计划	dui wai mao yi ji hua	23
+非商品支出	fei shang pin zhi chu	24
+工业生产计划	gong ye sheng chan ji hua	47
+管道运输	guan dao yun shu	33
+广播电视事业计划	guang bo dian shi shi ye ji hua	7
+国民经济管理	guo min jing ji guan li	56
+国民经济结构	guo min jing ji jie gou	55
+国民收入计划	guo min shou ru ji hua	21
+合理运输	he li yun shu	29
+环境保护计划	huan jing bao hu ji hua	1
+火炬计划	huo ju ji hua	17
+基础研究应用研究发展研究的关系	ji chu yan jiu ying yong yan jiu fa zhan yan jiu de guan xi	14
+计划外产品	ji hua wai chan pin	44
+技术密集型经济	ji shu mi ji xing jing ji	49
+价格总水平计划	jia ge zong shui ping ji hua	22
+交通运输方式	jiao tong yun shu fang shi	36
+教育结构	jiao yu jie gou	9
+教育事业计划	jiao yu shi ye ji hua	12
+经济实力	jing ji shi li	53
+经济循环圈	jing ji xun huan quan	54
+居民货币收支平衡表	ju min huo bi shou zhi ping heng biao	25
+科学技术发展计划	ke xue ji shu fa zhan ji hua	19
+劳动密集型经济	lao dong mi ji xing jing ji	51
+联合运输	lian he yun shu	30
+两种技术进步	liang zhong ji shu jin bu	13
+能源计划	neng yuan ji hua	43
+能源节约	neng yuan jie yue	40
+能源开发	neng yuan kai fa	41
+能源区划	neng yuan qu hua	38
+能源消费弹性系数	neng yuan xiao fei tan xing xi shu	42
+能源选择	neng yuan xuan ze	39
+轻重工业比例关系	qing zhong gong ye bi li guan xi	46
+商品资源分配平衡表	shang pin zi yuan fen pei ping heng biao	26
+商业计划	shang ye ji hua	27
+体育事业计划	ti yu shi ye ji hua	3
+卫生保健事业计划	wei sheng bao jian shi ye ji hua	4
+文化事业计划	wen hua shi ye ji hua	8
+文物保护	wen wu bao hu	5
+新技术推广项目计划	xin ji shu tui guang xiang mu ji hua	15
+新技术引进计划	xin ji shu yin jin ji hua	16
+原材料工业与加工工业比例关系	yuan cai liao gong ye yu jia gong gong ye bi li guan xi	45
+运输计划	yun shu ji hua	37
+运输结构	yun shu jie gou	35
+运输能力	yun shu neng li	32
+运输质量	yun shu zhi liang	31
+智力开发	zhi li kai fa	10
+知识密集型经济	zhi shi mi ji xing jing ji	48
+重点科学技术项目计划	zhong dian ke xue ji shu xiang mu ji hua	18
+专门人才培养计划	zhuan men ren cai pei yang ji hua	11
+资金密集型经济	zi jin mi ji xing jing ji	50
+资源密集度产业分类	zi yuan mi ji du chan ye fen lei	52
+综合运输网	zong he yun shu wang	34

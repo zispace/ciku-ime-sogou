@@ -1,0 +1,61 @@
+# 词库名称: 外联人名
+# 词库分类: 公共管理
+# 词库描述: 外联人名词库
+# 词条样例: 边柞而、程实、方晔云、何琳、霍舒豪、姜逸卿
+# 解析词数: 54
+# 解析异常: 0
+
+边柞而	bian zuo er	54
+陈航	chen hang	53
+陈昊	chen hao	52
+陈梦	chen meng	51
+陈诗玥	chen shi yue	50
+程实	cheng shi	49
+崔含章	cui han zhang	48
+董丰彦	dong feng yan	47
+董一辰	dong yi chen	46
+段长锦	duan zhang jin	45
+方晔云	fang ye yun	44
+冯斯聪	feng si cong	43
+龚江涛	gong jiang tao	42
+郭立晔	guo li ye	41
+何琳	he lin	40
+霍舒豪	huo shu hao	39
+姜逸卿	jiang yi qing	38
+李惠	li hui	37
+李钰	li yu	36
+李紫东	li zi dong	35
+林欣	lin xin	34
+刘畅	liu chang	33
+刘创	liu chuang	32
+刘国伟	liu guo wei	31
+刘科	liu ke	30
+刘薇	liu wei	29
+龙飞	long fei	28
+卢嘉雯	lu jia wen	27
+吕臣	lv chen	26
+马传捷	ma chuan jie	25
+冒星阳	mao xing yang	24
+潘峰	pan feng	23
+钱天琛	qian tian chen	22
+孙健	sun jian	21
+谭健	tan jian	20
+王	wang	16
+王兵	wang bing	17
+王倩雅	wang qian ya	19
+王儒润	wang ru run	18
+肖青	xiao qing	15
+许家晨	xu jia chen	13
+许佳鹏	xu jia peng	14
+颜力	yan li	12
+杨麟	yang lin	11
+杨棋钧	yang qi jun	10
+叶鲁	ye lu	9
+尹炯宇	yin jiong yu	8
+尹星	yin xing	7
+尤琦	you qi	5
+尤琼楠	you qiong nan	6
+张雯	zhang wen	4
+赵新宇	zhao xin yu	3
+钟阳	zhong yang	2
+朱林	zhu lin	1

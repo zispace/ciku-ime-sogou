@@ -1,0 +1,175 @@
+# 词库名称: 临床心理学名词
+# 词库分类: 心理学
+# 词库描述: 临床心理学名词
+# 词条样例: 抗抑郁药、抗精神病药、精神药理学、药物和药物使用、催眠治疗、认知行为治疗
+# 解析词数: 168
+# 解析异常: 0
+
+爱童症	ai tong zheng	31
+暗示治疗	an shi zhi liao	150
+半乳糖血症	ban ru tang xue zheng	59
+苯丙酮尿症	ben bing tong niao zheng	64
+辩护训练疗法	bian hu xun lian liao fa	133
+表现性艺术	biao xian xing yi shu	98
+澄心静默	cheng xin jing mo	96
+成长咨询	cheng zhang zi xun	89
+抽搐休克疗法	chou chu xiu ke liao fa	100
+刺激控制疗法	ci ji kong zhi liao fa	104
+催眠	cui mian	158
+催眠术一种研究工具	cui mian shu yi zhong yan jiu gong ju	117
+催眠性年龄复归现象	cui mian xing nian ling fu gui xian xiang	141
+催眠治疗	cui mian zhi liao	159
+存在主义治疗	cun zai zhu yi zhi liao	97
+癫痫	dian xian	36
+短程心理治疗	duan cheng xin li zhi liao	106
+对抗性条件作用	dui kang xing tiao jian zuo yong	139
+多发性神经纤维瘤	duo fa xing shen jing xian wei liu	69
+多发性硬化	duo fa xing ying hua	61
+儿童外伤性损伤	er tong wai shang xing sun shang	68
+儿童心理治疗的评估	er tong xin li zhi liao de ping gu	113
+发作性全面遗忘	fa zuo xing quan mian yi wang	41
+反移情	fan yi qing	151
+肥胖的治疗	fei pang de zhi liao	129
+分离性神经症	fen li xing shen jing zheng	14
+分析治疗	fen xi zhi liao	125
+祓魔	fu mo	3
+格式塔疗法	ge shi ta liao fa	114
+个体心理分析治疗	ge ti xin li fen xi zhi liao	108
+亨廷顿舞蹈病	heng ting dun wu dao bing	55
+霍妮疗法	huo ni liao fa	137
+肌肉松弛法	ji rou song chi fa	110
+集体癔症	ji ti yi zheng	24
+脊柱裂	ji zhu lie	60
+家庭治疗	jia ting zhi liao	134
+健康心理学	jian kang xin li xue	79
+交流分析咨询	jiao liu fen xi zi xun	80
+焦虑性神经症	jiao lv xing shen jing zheng	34
+矫枉过正疗法	jiao wang guo zheng liao fa	102
+交友小组疗法	jiao you xiao zu liao fa	131
+精神病的神话	jing shen bing de shen hua	12
+精神病学社会网络	jing shen bing xue she hui wang luo	6
+精神分裂症	jing shen fen lie zheng	28
+精神分析的咨询理论	jing shen fen xi de zi xun li lun	91
+精神分析治疗	jing shen fen xi zhi liao	138
+精神疾病诊断与统计手册	jing shen ji bing zhen duan yu tong ji shou ce	11
+精神药理学	jing shen yao li xue	164
+酒精中毒治疗	jiu jing zhong du zhi liao	154
+咖啡因	ka fei yin	1
+康复	kang fu	77
+康复咨询	kang fu zi xun	86
+抗焦虑药	kang jiao lv yao	162
+抗精神病药	kang jing shen bing yao	166
+抗抑郁药	kang yi yu yao	167
+恐怖性神经症	kong bu xing shen jing zheng	23
+恐校症	kong xiao zheng	42
+口吃	kou chi	33
+跨文化心理失调	kua wen hua xin li shi tiao	39
+窥阴癖	kui yin pi	17
+老年病学心理学	lao nian bing xue xin li xue	7
+老年性精神病	lao nian xing jing shen bing	67
+老年医学	lao nian yi xue	4
+理性情绪疗法	li xing qing xu liao fa	99
+恋物癖	lian wu pi	16
+镰形细胞贫血症	lian xing xi bao pin xue zheng	53
+临床教学	lin chuang jiao xue	75
+领悟治疗	ling wu zhi liao	143
+裸露癖	luo lu pi	38
+马拉松疗法	ma la song liao fa	93
+囊状纤维化	nang zhuang xian wei hua	56
+脑积水	nao ji shui	52
+脑性瘫痪	nao xing tan huan	65
+内隐性条件作用	nei yin xing tiao jian zuo yong	94
+帕金森病	pa jin sen bing	58
+皮炎	pi yan	70
+偏执反应	pian zhi fan ying	47
+器质性精神病	qi zhi xing jing shen bing	63
+器质性综合征	qi zhi xing zong he zheng	72
+强化疗法	qiang hua liao fa	145
+强迫性神经症	qiang po xing shen jing zheng	18
+轻微脑功能失调的干预	qing wei nao gong neng shi tiao de gan yu	37
+轻微脑功能失调的诊断	qing wei nao gong neng shi tiao de zhen duan	27
+人类服务	ren lei fu wu	126
+认知的咨询理论	ren zhi de zi xun li lun	92
+认知行为治疗	ren zhi xing wei zhi liao	153
+认知转变疗法	ren zhi zhuan bian liao fa	95
+日间医院	ri jian yi yuan	118
+森田疗法	sen tian liao fa	127
+神经性厌食	shen jing xing yan shi	19
+神经症	shen jing zheng	21
+身体缺陷	shen ti que xian	62
+身心失调	shen xin shi tiao	10
+生物反馈	sheng wu fan kui	155
+生物能量释放治疗	sheng wu neng liang shi fang zhi liao	130
+失读症阅读困难	shi du zheng yue du kun nan	48
+示范疗法	shi fan liao fa	147
+施虐受虐狂	shi nue shou nue kuang	43
+手淫	shou yin	49
+书籍疗法	shu ji liao fa	111
+疏泄治疗	shu xie zhi liao	132
+睡眠障碍	shui mian zhang ai	44
+睡眠障碍的治疗	shui mian zhang ai de zhi liao	121
+唐氏综合征	tang shi zong he zheng	25
+同性恋	tong xing lian	45
+团体婚姻咨询	tuan ti hun yin zi xun	82
+团体心理治疗	tuan ti xin li zhi liao	101
+团体咨询	tuan ti zi xun	81
+危机干预	wei ji gan yu	76
+吸毒者的治疗	xi du zhe de zhi liao	161
+系统脱敏法	xi tong tuo min fa	149
+现实治疗	xian shi zhi liao	103
+先天性甲状腺缺陷	xian tian xing jia zhuang xian que xian	57
+先天异常	xian tian yi chang	54
+显性遗传和隐性遗传	xian xing yi chuan he yin xing yi chuan	5
+消瘦	xiao shou	74
+消退疗法	xiao tui liao fa	122
+歇斯底里	xie si di li	26
+心理健康	xin li jian kang	78
+心理剧	xin li ju	136
+心理失调	xin li shi tiao	29
+心理卫生领域里的非专业人员	xin li wei sheng ling yu li de fei zhuan ye ren yuan	107
+心理治疗	xin li zhi liao	146
+心理治疗的有效成分	xin li zhi liao de you xiao cheng fen	160
+心理治疗技术	xin li zhi liao ji shu	123
+心理咨询	xin li zi xun	84
+心理咨询策略的选择	xin li zi xun ce lue de xuan ze	87
+心理咨询的一般过程	xin li zi xun de yi ban guo cheng	90
+心理咨询的一般原则	xin li zi xun de yi ban yuan ze	85
+心理综合	xin li zong he	140
+心身失调	xin shen shi tiao	2
+性变态	xing bian tai	46
+性功能障碍	xing gong neng zhang ai	22
+行为疗法	xing wei liao fa	116
+行为契约	xing wei qi yue	128
+行为塑造疗法	xing wei su zao liao fa	120
+行为主义的咨询理论	xing wei zhu yi de zi xun li lun	83
+血友病	xue you bing	71
+亚历山大技术	ya li shan da ji shu	109
+厌恶疗法	yan wu liao fa	105
+药物成瘾	yao wu cheng yin	168
+药物和药物使用	yao wu he yao wu shi yong	163
+遗传疾病症状	yi chuan ji bing zheng zhuang	73
+遗传性疾病	yi chuan xing ji bing	51
+艺术疗法	yi shu liao fa	157
+易性癖	yi xing pi	15
+抑郁性障碍	yi yu xing zhang ai	50
+癔症性神经症	yi zheng xing shen jing zheng	32
+异装癖	yi zhuang pi	35
+音乐疗法	yin yue liao fa	152
+应激后果	ying ji hou guo	20
+游戏疗法	you xi liao fa	144
+运动疗法	yun dong liao fa	115
+折衷主义心理治疗	zhe zhong zhu yi xin li zhi liao	142
+震颤性谵妄	zhen chan xing zhan wang	13
+针刺疗法	zhen ci liao fa	124
+诊断	zhen duan	9
+致幻药	zhi huan yao	165
+直接精神分析	zhi jie jing shen fen xi	112
+肢体缺陷	zhi ti que xian	66
+中毒性精神病	zhong du xing jing shen bing	30
+种系分析	zhong xi fen xi	8
+转换性障碍	zhuan huan xing zhang ai	40
+自我发展的咨询理论	zi wo fa zhan de zi xun li lun	88
+自我发展治疗	zi wo fa zhan zhi liao	119
+自我防御治疗	zi wo fang yu zhi liao	156
+自我指导训练疗法	zi wo zhi dao xun lian liao fa	148
+自由联想治疗	zi you lian xiang zhi liao	135

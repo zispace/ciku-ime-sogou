@@ -1,0 +1,102 @@
+# 词库名称: 三国名将
+# 词库分类: 经济学
+# 词库描述: 三国众多名将
+# 词条样例: 曹操、李典、赵云、曹仁、关羽
+# 解析词数: 95
+# 解析异常: 0
+
+蔡文姬	cai wen ji	3
+曹操	cao cao	93
+曹洪	cao hong	85
+曹丕	cao pi	28
+曹仁	cao ren	86
+曹爽	cao shuang	2
+曹植	cao zhi	29
+陈宫	chen gong	13
+陈武	chen wu	62
+陈翔	chen xiang	5
+程普	cheng pu	72
+程昱	cheng yu	79
+邓艾	deng ai	17
+丁原	ding yuan	16
+董和	dong he	30
+董昭	dong zhao	59
+董卓	dong zhuo	15
+法	fa	34
+法正	fa zheng	35
+范康	fan kang	4
+费祎	fei yi	31
+甘宁	gan ning	46
+关羽	guan yu	91
+郭嘉	guo jia	80
+韩当	han dang	70
+何晏	he yan	21
+华佗	hua tuo	26
+桓范	huan fan	18
+黄盖	huang gai	71
+黄忠	huang zhong	48
+贾诩	jia xu	52
+简雍	jian yong	78
+蒋钦	jiang qin	64
+蒋琬	jiang wan	41
+姜维	jiang wei	25
+孔融	kong rong	10
+蒯良	kuai liang	6
+蒯越	kuai yue	7
+乐进	le jin	88
+李典	li dian	87
+李通	li tong	57
+廖化	liao hua	39
+刘巴	liu ba	33
+刘备	liu bei	95
+刘表	liu biao	9
+刘禅	liu chan	40
+鲁肃	lu su	56
+陆逊	lu xun	44
+吕范	lv fan	68
+吕蒙	lv meng	45
+马超	ma chao	75
+马良	ma liang	43
+马谡	ma su	42
+糜竺	mi zhu	77
+庞德	pang de	38
+庞统	pang tong	47
+司马师	si ma shi	24
+司马懿	si ma yi	51
+司马昭	si ma zhao	23
+孙策	sun ce	73
+孙皓	sun hao	20
+孙坚	sun jian	74
+孙权	sun quan	92
+太史慈	tai shi ci	65
+陶谦	tao qian	8
+王平	wang ping	32
+魏延	wei yan	50
+夏侯霸	xia hou ba	22
+夏侯惇	xia hou dun	84
+夏侯渊	xia hou yuan	83
+许褚	xu chu	61
+徐晃	xu huang	60
+徐庶	xu shu	49
+许攸	xu you	53
+荀攸	xun you	81
+荀彧	xun yu	82
+羊祜	yang hu	14
+杨修	yang xiu	36
+于禁	yu jin	76
+袁绍	yuan shao	12
+袁术	yuan shu	11
+张飞	zhang fei	90
+张郃	zhang he	54
+张辽	zhang liao	58
+张鲁	zhang lu	1
+张松	zhang song	37
+张昭	zhang zhao	66
+赵云	zhao yun	89
+钟会	zhong hui	19
+周泰	zhou tai	63
+周瑜	zhou yu	67
+诸葛瑾	zhu ge jin	55
+诸葛亮	zhu ge liang	94
+朱治	zhu zhi	69
+左慈	zuo ci	27

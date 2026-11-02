@@ -1,0 +1,58 @@
+# 词库名称: 法学2
+# 词库分类: 社科类
+# 词库描述: 搜集
+# 词条样例: 协议管辖、善意第三人、原告、监护人、审判员
+# 解析词数: 51
+# 解析异常: 0
+
+被告	bei gao	50
+撤销	che xiao	21
+诚实信用原则	cheng shi xin yong yuan ze	45
+抽象行政行为	chou xiang xing zheng xing wei	30
+担保物权	dan bao wu quan	10
+担保责任	dan bao ze ren	14
+等价有偿原则	deng jia you chang yuan ze	25
+恶意第三人	e yi di san ren	18
+恶意欺诈	e yi qi zha	4
+法定代理权	fa ding dai li quan	36
+法官	fa guan	44
+法人	fa ren	37
+公共利益原则	gong gong li yi yuan ze	26
+公民	gong min	38
+合伙	he huo	17
+合伙财产	he huo cai chan	3
+合伙协议	he huo xie yi	16
+监护人	jian hu ren	35
+具体行政行为	ju ti xing zheng xing wei	31
+连带保证	lian dai bao zheng	12
+民事权利	min shi quan li	34
+民事行为	min shi xing wei	33
+善意第三人	shan yi di san ren	19
+善意取得	shan yi qu de	20
+审判员	shen pan yuan	43
+审判长	shen pan zhang	42
+申请	shen qing	22
+书记员	shu ji yuan	40
+诉讼标的	su song biao di	47
+诉讼标的额	su song biao di e	46
+诉讼参与人	su song can yu ren	48
+诉讼请求	su song qing qiu	39
+所有权	suo you quan	8
+完全民事行为能力	wan quan min shi xing wei neng li	29
+委托代理人	wei tuo dai li ren	49
+物权	wu quan	7
+显失公平	xian shi gong ping	5
+限制民事行为能力	xian zhi min shi xing wei neng li	28
+协议管辖	xie yi guan xia	1
+行政行为	xing zheng xing wei	32
+宣告失踪	xuan gao shi zong	23
+宣告死亡	xuan gao si wang	24
+一般保证	yi ban bao zheng	13
+用益物权	yong yi wu quan	9
+原告	yuan gao	51
+约束力	yue shu li	2
+债务承担	zhai wu cheng dan	15
+债务清偿	zhai wu qing chang	11
+重大误解	zhong da wu jie	6
+助理审判员	zhu li shen pan yuan	41
+自然人	zi ran ren	27

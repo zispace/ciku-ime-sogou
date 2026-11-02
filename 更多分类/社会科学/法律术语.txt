@@ -1,0 +1,105 @@
+# 词库名称: 法律术语
+# 词库分类: 社科类
+# 词库描述: 法律术语
+# 词条样例: 法学、条款、草案、法律汇编、法案、法制
+# 解析词数: 98
+# 解析异常: 0
+
+颁布法律	ban bu fa lv	94
+版税	ban shui	33
+备忘录	bei wang lu	88
+避难权	bi nan quan	38
+辩护人	bian hu ren	12
+兵役法	bing yi fa	43
+剥夺公权	bo duo gong quan	59
+不当得利	bu dang de li	32
+不溯既往性	bu su ji wang xing	60
+财政法	cai zheng fa	47
+草案	cao an	97
+超出法律范围的	chao chu fa lv fan wei de	75
+撤消	che xiao	66
+撤消判决	che xiao pan jue	64
+当事人	dang shi ren	13
+第三人	di san ren	31
+法案	fa an	98
+法的适用	fa de shi yong	17
+法典编纂	fa dian bian zuan	16
+法令	fa ling	90
+法律	fa lv	70
+法律的实施	fa lv de shi shi	92
+法律汇编	fa lv hui bian	86
+法学	fa xue	82
+法学家	fa xue jia	83
+法学阶梯	fa xue jie ti	14
+法制	fa zhi	80
+反垄断法	fan long duan fa	26
+翻译人员	fan yi ren yuan	3
+废除	fei chu	71
+废止	fei zhi	73
+公民权利的剥夺和财产的没收	gong min quan li de bo duo he cai chan de mo shou	58
+关税	guan shui	36
+规制	gui zhi	27
+国际法	guo ji fa	50
+国际经济法	guo ji jing ji fa	28
+国际私法	guo ji si fa	29
+合法	he fa	79
+合法的	he fa de	78
+合法化	he fa hua	81
+合同	he tong	69
+豁免	huo mian	63
+豁免权	huo mian quan	62
+记录人员	ji lu ren yuan	4
+检查人员	jian cha ren yuan	8
+鉴定人员	jian ding ren yuan	5
+教会法	jiao hui fa	35
+军法	jun fa	44
+抗辩权	kang bian quan	2
+劳工法	lao gong fa	48
+立法	li fa	85
+立法法	li fa fa	20
+立法机构	li fa ji gou	19
+立法者	li fa zhe	84
+六法全书	liu fa quan shu	15
+民法	min fa	53
+民事权利公民权利	min shi quan li gong min quan li	39
+民事诉讼法	min shi su song fa	46
+判例汇编	pan li hui bian	87
+批准	pi zhun	93
+取消	qu xiao	72
+人权	ren quan	37
+善意第三人	shan yi di san ren	23
+商标法	shang biao fa	25
+商法	shang fa	52
+商法典	shang fa dian	40
+审判人员	shen pan ren yuan	7
+生效	sheng xiao	91
+双重征税	shuang chong zheng shui	22
+司法人员	si fa ren yuan	10
+诉讼代理人	su song dai li ren	11
+条款	tiao kuan	89
+通过议案	tong guo yi an	95
+万国公法	wan guo gong fa	51
+违法	wei fa	76
+无资格	wu zi ge	61
+习惯法	xi guan fa	56
+宪法	xian fa	57
+宪法性文件	xian fa xing wen jian	21
+形成权	xing cheng quan	1
+刑法	xing fa	55
+刑法典	xing fa dian	41
+刑事诉讼法	xing shi su song fa	45
+行政法	xing zheng fa	54
+遗产税	yi chan shui	34
+依法的	yi fa de	77
+遗嘱	yi zhu	65
+侦查人员	zhen cha ren yuan	9
+政府议案	zheng fu yi an	96
+证人	zheng ren	6
+执法	zhi fa	18
+支票	zhi piao	68
+知识产权法	zhi shi chan quan fa	30
+著作权法	zhu zuo quan fa	42
+专利法	zhuan li fa	24
+自然法	zi ran fa	49
+罪犯	zui fan	74
+作废	zuo fei	67

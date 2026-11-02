@@ -1,0 +1,68 @@
+# 词库名称: 军衔大全
+# 词库分类: 军事类
+# 词库描述: １９９４年５月１２日，第八届全国人大常委会第七次会议通过了关于修改《中国人民解放军军官军衔条例》的决定。修改后的军衔条例设３等１０级，将官：上将、中将、少将；校官：大校、上校、中校、少校；尉官：上尉、中尉、少尉。
+# 词条样例: 准尉、上等兵、少校、一级士官
+# 解析词数: 61
+# 解析异常: 0
+
+大尉	da wei	50
+大校	da xiao	58
+大元帅	da yuan shuai	35
+二级士官	er ji shi guan	43
+海军大校	hai jun da xiao	19
+海军上将	hai jun shang jiang	22
+海军上尉	hai jun shang wei	15
+海军上校	hai jun shang xiao	18
+海军少将	hai jun shao jiang	20
+海军少尉	hai jun shao wei	13
+海军少校	hai jun shao xiao	16
+海军学员	hai jun xue yuan	12
+海军中将	hai jun zhong jiang	21
+海军中尉	hai jun zhong wei	14
+海军中校	hai jun zhong xiao	17
+空军大校	kong jun da xiao	8
+空军上将	kong jun shang jiang	11
+空军上尉	kong jun shang wei	4
+空军上校	kong jun shang xiao	7
+空军少将	kong jun shao jiang	9
+空军少尉	kong jun shao wei	2
+空军少校	kong jun shao xiao	5
+空军学员	kong jun xue yuan	1
+空军中将	kong jun zhong jiang	10
+空军中尉	kong jun zhong wei	3
+空军中校	kong jun zhong xiao	6
+列兵	lie bing	45
+六级士官	liu ji shi guan	39
+三级士官	san ji shi guan	42
+上等兵	shang deng bing	46
+上将	shang jiang	61
+上士	shang shi	49
+上尉	shang wei	54
+上校	shang xiao	57
+少将	shao jiang	59
+少尉	shao wei	52
+少校	shao xiao	55
+四级士官	si ji shi guan	41
+五级士官	wu ji shi guan	40
+武警大校	wu jing da xiao	30
+武警上将	wu jing shang jiang	33
+武警上尉	wu jing shang wei	26
+武警上校	wu jing shang xiao	29
+武警少将	wu jing shao jiang	31
+武警少尉	wu jing shao wei	24
+武警少校	wu jing shao xiao	27
+武警学员	wu jing xue yuan	23
+武警中将	wu jing zhong jiang	32
+武警中尉	wu jing zhong wei	25
+武警中校	wu jing zhong xiao	28
+下士	xia shi	47
+学员	xue yuan	38
+一级上将	yi ji shang jiang	37
+一级士官	yi ji shi guan	44
+元帅	yuan shuai	36
+中将	zhong jiang	60
+中士	zhong shi	48
+中尉	zhong wei	53
+中校	zhong xiao	56
+准将	zhun jiang	34
+准尉	zhun wei	51

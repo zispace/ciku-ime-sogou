@@ -1,0 +1,100 @@
+# 词库名称: 生产名词术语
+# 词库分类: 社科类
+# 词库描述: 生产名词术语
+# 词条样例: 生产过程、生产专业化、生产社会化、劳动对象、物化劳动
+# 解析词数: 93
+# 解析异常: 0
+
+必要产品	bi yao chan pin	66
+必要劳动	bi yao lao dong	61
+边际收益递减规律	bian ji shou yi di jian gui lv	10
+不变资本	bu bian zi ben	57
+布局经济	bu ju jing ji	36
+产品结构	chan pin jie gou	67
+超额剩余价值	chao e sheng yu jia zhi	50
+传统产业革命	chuan tong chan ye ge ming	38
+等产量曲线	deng chan liang qu xian	8
+等成本线	deng cheng ben xian	7
+第三资源	di san zi yuan	17
+短期调节	duan qi tiao jie	2
+非生产领域	fei sheng chan ling yu	91
+工作日	gong zuo ri	53
+规模结构	gui mo jie gou	32
+规模经济	gui mo jing ji	33
+规模效益	gui mo xiao yi	31
+活劳动	huo lao dong	77
+基础结构	ji chu jie gou	30
+技术改造	ji shu gai zao	37
+技术革新和技术革命	ji shu ge xin he ji shu ge ming	40
+技术结构	ji shu jie gou	34
+价值形成过程	jia zhi xing cheng guo cheng	63
+价值增殖过程	jia zhi zeng zhi guo cheng	62
+绝对剩余价值	jue dui sheng yu jia zhi	52
+可变资本	ke bian zi ben	56
+矿产资源	kuang chan zi yuan	22
+矿产资源储量	kuang chan zi yuan chu liang	21
+矿产资源质量	kuang chan zi yuan zhi liang	20
+矿床地理条件	kuang chuang di li tiao jian	19
+劳动产品	lao dong chan pin	68
+劳动对象	lao dong dui xiang	78
+劳动过程	lao dong guo cheng	74
+劳动力	lao dong li	75
+劳动力商品	lao dong li shang pin	64
+劳动能力	lao dong neng li	73
+劳动生产率	lao dong sheng chan lv	72
+劳动者素质	lao dong zhe su zhi	71
+劳动资料	lao dong zi liao	79
+劳动资源	lao dong zi yuan	27
+内部短缺	nei bu duan que	5
+能源资源	neng yuan zi yuan	23
+强制替代	qiang zhi ti dai	4
+生产	sheng chan	93
+生产工具	sheng chan gong ju	80
+生产过程	sheng chan guo cheng	90
+生产过剩	sheng chan guo sheng	42
+生产函数	sheng chan han shu	12
+生产集约化	sheng chan ji yue hua	84
+生产集中	sheng chan ji zhong	43
+生产结构	sheng chan jie gou	35
+生产可能性曲线	sheng chan ke neng xing qu xian	15
+生产力时序	sheng chan li shi xu	41
+生产力系统	sheng chan li xi tong	69
+生产力要素	sheng chan li yao su	70
+生产领域	sheng chan ling yu	92
+生产潜力	sheng chan qian li	13
+生产社会化	sheng chan she hui hua	85
+生产消费	sheng chan xiao fei	83
+生产协作	sheng chan xie zuo	86
+生产要素	sheng chan yao su	14
+生产要素的最佳组合	sheng chan yao su de zui jia zu he	9
+生产要素合理投入区域	sheng chan yao su he li tou ru qu yu	11
+生产周期	sheng chan zhou qi	88
+生产专业化	sheng chan zhuan ye hua	87
+生产资料	sheng chan zi liao	81
+生态平衡	sheng tai ping heng	16
+剩余产品	sheng yu chan pin	65
+剩余价值	sheng yu jia zhi	59
+剩余价值规律	sheng yu jia zhi gui lv	58
+剩余价值量	sheng yu jia zhi liang	54
+剩余价值率	sheng yu jia zhi lv	55
+剩余劳动	sheng yu lao dong	60
+水资源	shui zi yuan	25
+瞬时调节	shun shi tiao jie	1
+土地资源	tu di zi yuan	24
+物化劳动	wu hua lao dong	76
+物资消耗	wu zi xiao hao	82
+相对剩余价值	xiang dui sheng yu jia zhi	51
+新技术革命	xin ji shu ge ming	39
+再生资源	zai sheng zi yuan	18
+智力投资	zhi li tou zi	29
+资本积聚	zi ben ji ju	45
+资本积累	zi ben ji lei	46
+资本技术构成	zi ben ji shu gou cheng	47
+资本集中	zi ben ji zhong	44
+资本价值构成	zi ben jia zhi gou cheng	48
+资本有机构成	zi ben you ji gou cheng	49
+自然生产过程	zi ran sheng chan guo cheng	89
+自然资源	zi ran zi yuan	26
+资源	zi yuan	28
+自愿替代	zi yuan ti dai	3
+最终产品和劳务	zui zhong chan pin he lao wu	6

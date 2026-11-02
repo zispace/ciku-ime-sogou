@@ -1,0 +1,170 @@
+# 词库名称: 2014年会计科目表
+# 词库分类: 财务会计
+# 词库描述: 里面汇聚了2014年最新的会计科目，比较齐全
+# 词条样例: 库存现金、银行存款、存放中央银行款项、交易性金融资产、买入返售金融资产、预付帐款
+# 解析词数: 163
+# 解析异常: 0
+
+保费收入	bao fei shou ru	93
+保户储金	bao hu chu jin	31
+保户红利支出	bao hu hong li zhi chu	12
+保险责任准备金	bao xian ze ren zhun bei jin	32
+包装物及低值易耗品	bao zhuang wu ji di zhi yi hao pin	128
+被套期项目	bei tao qi xiang mu	24
+本年利润	ben nian li run	23
+材料采购	cai liao cai gou	136
+材料成本差异	cai liao cheng ben cha yi	133
+财务费用	cai wu fei yong	6
+拆出资金	chai chu zi jin	156
+拆入资金	chai ru zi jin	123
+长期待摊费用	chang qi dai tan fei yong	46
+长期股权投资	chang qi gu quan tou zi	69
+长期股权投资减值准备	chang qi gu quan tou zi jian zhi zhun bei	68
+长期借款	chang qi jie kuan	35
+长期应付款	chang qi ying fu kuan	29
+长期应收款	chang qi ying shou kuan	66
+长期债券	chang qi zhai quan	34
+持有至到期投资	chi you zhi dao qi tou zi	72
+持有至到期投资减值准备	chi you zhi dao qi tou zi jian zhi zhun bei	71
+存出保证金	cun chu bao zheng jin	157
+存出资本保证金	cun chu zi ben bao zheng jin	64
+存放同业	cun fang tong ye	160
+存放中央银行款项	cun fang zhong yang yin hang kuan xiang	161
+存货跌价准备	cun huo die jia zhun bei	75
+存入保证金	cun ru bao zheng jin	124
+撮保险责任准备金	cuo bao xian ze ren zhun bei jin	14
+待处理财产损益	dai chu li cai chan sun yi	44
+贷款	dai kuan	140
+贷款损失准备	dai kuan sun shi zhun bei	139
+代理承销证券款	dai li cheng xiao zheng quan kuan	41
+代理兑付证券	dai li dui fu zheng quan	138
+代理兑付证券款	dai li dui fu zheng quan kuan	40
+代理买卖证券款	dai li mai mai zheng quan kuan	42
+代理业务负债	dai li ye wu fu zhai	39
+代理业务资产	dai li ye wu zi chan	137
+待摊费用	dai tan fei yong	74
+递延收益	di yan shou yi	36
+递延所得税负债	di yan suo de shui fu zhai	26
+递延所得资产	di yan suo de zi chan	45
+抵债资产	di zhai zi chan	77
+独立帐户负债	du li zhang hu fu zhai	30
+独立帐户资产	du li zhang hu zi chan	73
+短期借款	duan qi jie kuan	125
+发出商品	fa chu shang pin	131
+分保费收入	fen bao fei shou ru	92
+分保费用	fen bao fei yong	9
+分出保费	fen chu bao fei	10
+工程结算	gong cheng jie suan	19
+工程施工	gong cheng shi gong	20
+工程物资	gong cheng wu zi	59
+公益性生物资产	gong yi xing sheng wu zi chan	53
+公允价值变动损益	gong yun jia zhi bian dong sun yi	88
+固定资产	gu ding zi chan	63
+固定资产减值准备	gu ding zi chan jian zhi zhun bei	61
+固定资产清理	gu ding zi chan qing li	58
+管理费用	guan li fei yong	7
+贵金属	gui jin shu	78
+坏帐准备	huai zhang zhun bei	142
+汇兑损益	hui dui sun yi	89
+机械作业	ji xie zuo ye	18
+交易性金融负债	jiao yi xing jin rong fu zhai	118
+交易性金融资产	jiao yi xing jin rong zi chan	155
+结算备付金	jie suan bei fu jin	158
+勘探费用	kan tan fei yong	5
+可供出售金融资产	ke gong chu shou jin rong zi chan	70
+库存股	ku cun gu	21
+库存商品	ku cun shang pin	132
+库存现金	ku cun xian jin	163
+会计科目名称	kuai ji ke mu ming cheng	126
+劳务成本	lao wu cheng ben	98
+累计折耗	lei ji she hao	51
+累计摊销	lei ji tan xiao	49
+累计折旧	lei ji zhe jiu	62
+利润分配	li run fen pei	22
+利息收入	li xi shou ru	95
+利息支出	li xi zhi chu	17
+买入返售金融资产	mai ru fan shou jin rong zi chan	154
+赔付支出	pei fu zhi chu	13
+其它货币基金	qi ta huo bi ji jin	159
+其他业务收入	qi ta ye wu shou ru	90
+其它业务支出	qi ta ye wu zhi chu	81
+其他应付款	qi ta ying fu kuan	109
+其它应收款	qi ta ying shou kuan	143
+清算资金往来	qing suan zi jin wang lai	107
+融资租赁资产	rong zi zu lin zi chan	57
+商品进销差价	shang pin jin xiao cha jia	130
+商誉	shang yu	47
+生产成本	sheng chan cheng ben	100
+生产性生物资产	sheng chan xing sheng wu zi chan	55
+生产性生物资产累计折旧	sheng chan xing sheng wu zi chan lei ji zhe jiu	54
+实收资本	shi shou zi ben	104
+手续费收入	shou xu fei shou ru	94
+手续费支出	shou xu fei zhi chu	16
+损余物资	sun yu wu zi	76
+所得税	suo de shui	2
+摊回保险责任准备金	tan hui bao xian ze ren zhun bei jin	86
+摊回分保费用	tan hui fen bao fei yong	84
+摊回赔付支出	tan hui pei fu zhi chu	85
+套期工具	tao qi gong ju	25
+提取未到期责任准备金	ti qu wei dao qi ze ren zhun bei jin	15
+贴现负债	tie xian fu zhai	119
+贴现资产	tie xian zi chan	141
+同业存放	tong ye cun fang	121
+投资收益	tou zi shou yi	87
+投资性房地产	tou zi xing fang di chan	67
+退保金	tui bao jin	11
+外汇买卖	wai hui mai mai	106
+未担保余值	wei dan bao yu zhi	56
+未到期责任准备金	wei dao qi ze ren zhun bei jin	33
+未确认融资费用	wei que ren rong zi fei yong	28
+未实现融资收益	wei shi xian rong zi shou yi	65
+委托加工物资	wei tuo jia gong wu zi	129
+无形资产	wu xing zi chan	50
+无形资产减值准备	wu xing zi chan jian zhi zhun bei	48
+吸收存款	xi shou cun kuan	120
+向中央银行借款	xiang zhong yang yin hang jie kuan	122
+消耗性物物资产	xiao hao xing wu wu zi chan	127
+销售费用	xiao shou fei yong	8
+研发支出	yan fa zhi chu	97
+衍生工具	yan sheng gong ju	105
+一般风险准备	yi ban feng xian zhun bei	101
+以前年度损益调整	yi qian nian du sun yi tiao zheng	1
+银行存款	yin hang cun kuan	162
+应付保户红利	ying fu bao hu hong li	108
+应付分保帐款	ying fu fen bao zhang kuan	43
+应付股利	ying fu gu li	111
+应付利息	ying fu li xi	110
+应付票据	ying fu piao ju	116
+应付帐款	ying fu zhang kuan	115
+应付职工薪酬	ying fu zhi gong xin chou	113
+应交税费	ying jiao shui fei	112
+应收保护储金	ying shou bao hu chu jin	148
+应收代位追偿款	ying shou dai wei zhui chang kuan	147
+应收分保保险责任准备金	ying shou fen bao bao xian ze ren zhun bei jin	144
+应收分保未到期责任准备金	ying shou fen bao wei dao qi ze ren zhun bei jin	145
+应收分保帐款	ying shou fen bao zhang kuan	146
+应收股利	ying shou gu li	150
+应收利息	ying shou li xi	149
+应收票据	ying shou piao ju	153
+应收帐款	ying shou zhang kuan	152
+营业税金及附加	ying ye shui jin ji fu jia	80
+营业外收入	ying ye wai shou ru	83
+营业外支出	ying ye wai zhi chu	3
+盈余公积	ying yu gong ji	102
+油气资产	you qi zi chan	52
+预付帐款	yu fu zhang kuan	151
+预计负债	yu ji fu zhai	37
+预收帐款	yu shou zhang kuan	114
+预提费用	yu ti fei yong	38
+原材料	yuan cai liao	134
+在建工程	zai jian gong cheng	60
+在途物资	zai tu wu zi	135
+制造费用	zhi zao fei yong	99
+周转材料	zhou zhuan cai liao	79
+主营业务成本	zhu ying ye wu cheng ben	82
+主营业务收入	zhu ying ye wu shou ru	96
+专出回购金融资产款	zhuan chu hui gou jin rong zi chan kuan	117
+专项应付款	zhuan xiang ying fu kuan	27
+资本公积	zi ben gong ji	103
+资产减值损失	zi chan jian zhi sun shi	4
+租赁收入	zu lin shou ru	91

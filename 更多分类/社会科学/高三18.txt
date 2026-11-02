@@ -1,0 +1,70 @@
+# 词库名称: 高三（18)
+# 词库分类: 公共管理
+# 词库描述: 高中同学
+# 词条样例: 邓婉婷、邓裕斌、何明浩、侯美芬、黄宝晶、黄津达
+# 解析词数: 63
+# 解析异常: 0
+
+曾燕青	ceng yan qing	6
+陈楚倩	chen chu qian	63
+陈昊	chen hao	62
+陈颖	chen ying	61
+邓婉婷	deng wan ting	60
+邓燕君	deng yan jun	59
+邓裕斌	deng yu bin	58
+杜志君	du zhi jun	57
+冯文婉	feng wen wan	56
+龚璇	gong xuan	55
+韩溆	han xu	54
+何浩	he hao	53
+何坚	he jian	52
+何永泰	he yong tai	50
+侯美芬	hou mei fen	49
+胡清	hu qing	48
+黄宝晶	huang bao jing	47
+黄洪	huang hong	43
+黄津达	huang jin da	46
+黄俊辉	huang jun hui	45
+黄俊杰	huang jun jie	44
+李杨亦舒	li yang yi shu	42
+李珍珍	li zhen zhen	41
+梁国炜	liang guo wei	40
+梁湄	liang mei	39
+梁应权	liang ying quan	38
+林垚	lin yao	37
+刘满杭	liu man hang	36
+刘斯媚	liu si mei	35
+刘奕爽	liu yi shuang	34
+龙韵怡	long yun yi	33
+卢禹	lu yu	32
+罗汉成	luo han cheng	31
+罗伟思	luo wei si	30
+欧阳耀文	ou yang yao wen	29
+潘卫军	pan wei jun	28
+平智杰	ping zhi jie	27
+任锦华	ren jin hua	26
+邵嘉仪	shao jia yi	25
+宋灌强	song guan qiang	24
+宋仕锦	song shi jin	23
+宋文衍	song wen yan	22
+谭汉坚	tan han jian	21
+汤凤霞	tang feng xia	20
+王启荣	wang qi rong	19
+王荣浩	wang rong hao	18
+魏文茜	wei wen qian	17
+吴文霞	wu wen xia	16
+徐家浩	xu jia hao	15
+许健龙	xu jian long	13
+徐伟杰	xu wei jie	14
+许泳君	xu yong jun	12
+杨惠贞	yang hui zhen	11
+杨子彬	yang zi bin	10
+叶晓文	ye xiao wen	9
+尹浩	yin hao	8
+游志富	you zhi fu	7
+张楚婕	zhang chu jie	5
+张润人	zhang run ren	4
+张晓云	zhang xiao yun	3
+张志滨	zhang zhi bin	2
+张志辉	zhang zhi hui	1
+赵阳	zhao yang	0

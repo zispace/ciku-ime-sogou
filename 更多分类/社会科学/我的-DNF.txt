@@ -1,0 +1,775 @@
+# 词库名称: 我的-DNF
+# 词库分类: 公共管理
+# 词库描述: 最下级硬化剂 血滴石 金刚石 黑曜石 紫玛瑙 海蓝宝石 黑色小晶块 白色小晶块 红色小晶块 蓝色小晶块 无色小晶块 鬼剑士 剑魂 鬼泣 狂战士 阿修罗 魔法师 元素师 召唤师 魔道学者 战斗法师 圣职者 圣骑士 蓝拳圣使 驱魔师 复仇者 暴击技能 艾尔文防线 赫顿玛尔 西海岸 地下城与勇士 转职 神枪手 漫游 枪炮 大枪 机械 弹药 格斗家 气功 散打 街霸 柔道 白手 狂战 法师 圣职 复活币 喇叭 猫头鹰 点卷 斯顿雪域 阿法利亚营地 洛兰 洛兰深处 幽暗密林 幽暗密林深处 雷鸣废墟 猛毒雷鸣废墟 烈焰格拉卡 格拉卡 冰霜幽暗密林 暗黑雷鸣废墟 悬空城 浅海 神殿外围 树精丛林 炼狱 极昼 第一脊椎 第二脊椎 天帷禁地 冰心少年 山脊 王的遗迹 哥布林 牛头巨兽 冰霜哥布林 十夫长 猫妖 投掷十夫长 落雷凯诺 荧光猫妖 毒猫王 烈焰彼诺修 火女 火焰十夫长 白色萨满牛 哥布林突击队 牛头王萨乌塔 冰霜十夫长 冰霜克拉赫 冰女 堡垒工 风振 莎兰 赛丽亚 漫游枪手 枪炮师 机械师 弹药专家 蜥蜴 黑白 王者 战法 碎步片 炉岩碳 下级元素结晶 魔法师林恩的印章 林恩的印章 凯撒的印章 克尔顿的印章 斯卡迪的印章 勋章 不灭之王勋章 传说中的勋章 教名誉信徒勋章 卡妮娜的希望 开罐之王勋章 王之守护勋章 神圣的守护者勋章 煤尘
+# 词条样例: 金刚石、黑色小晶块、蓝色小晶块、无色小晶块、鬼泣、魔法师
+# 解析词数: 768
+# 解析异常: 0
+
+阿	a	715
+阿尔伯特	a er bo te	432
+阿深处	a shen chu	714
+阿修罗	a xiu luo	753
+阿雪域亚营地	a xue yu ya ying di	716
+暗黑城	an hei cheng	474
+暗黑城强者之礼服	an hei cheng qiang zhe zhi li fu	564
+暗黑城强者之皮甲	an hei cheng qiang zhe zhi pi jia	528
+暗黑城入口	an hei cheng ru kou	91
+暗黑雷鸣废墟	an hei lei ming fei xu	706
+暗精灵护卫	an jing ling hu wei	89
+暗精灵墓地	an jing ling mu di	103
+暗属性	an shu xing	239
+暗影石	an ying shi	477
+暗影隐藏套装	an ying yin cang tao zhuang	530
+暗咒猫妖	an zhou mao yao	76
+奥达亚	ao da ya	417
+奥尔卡	ao er ka	413
+奥西里斯	ao xi li si	111
+巴尔雷娜	ba er lei na	412
+拔枪	ba qiang	333
+百花缭乱	bai hua liao luan	2
+白色大晶体	bai se da jing ti	484
+白色萨满牛	bai se sa man niu	681
+白色小晶块	bai se xiao jing kuai	761
+白手	bai shou	725
+白装	bai zhuang	493
+板甲	ban jia	611
+爆弹	bao dan	296
+暴风眼	bao feng yan	3
+暴击防线	bao ji fang xian	741
+暴击技能	bao ji ji neng	742
+堡垒工	bao lei gong	675
+暴龙重甲套装	bao long zhong jia tao zhuang	548
+爆头	bao tou	321
+爆头一击	bao tou yi ji	322
+爆炎	bao yan	305
+爆炎炮	bao yan pao	306
+贝拉特里克斯	bei la te li ke si	65535
+悲鸣洞穴	bei ming dong xue	119
+悲鸣特科	bei ming te ke	28
+贝亚娜斗神	bei ya na dou shen	65534
+被诅咒的前齿	bei zu zhou de qian chi	634
+崩山击	beng shan ji	143
+崩山裂地斩	beng shan lie di zhan	137
+臂铠	bi kai	511
+鄙视刷屏	bi shi shua ping	525
+冰冻	bing dong	345
+冰冻弹	bing dong dan	346
+冰冻手雷	bing dong shou lei	283
+冰晶石	bing jing shi	479
+冰女	bing nv	676
+冰石	bing shi	132
+冰属性	bing shu xing	240
+冰霜哥布林	bing shuang ge bu lin	691
+冰霜克拉赫	bing shuang ke la he	677
+冰霜十夫长	bing shuang shi fu chang	678
+冰霜幽暗密林	bing shuang you an mi lin	707
+冰心	bing xin	469
+冰心少年	bing xin shao nian	696
+冰穴	bing xue	133
+波动刻印	bo dong ke yin	155
+泊尔伦套装	bo er lun tao zhuang	556
+铂金星纹套装	bo jin xing wen tao zhuang	557
+博肯	bo ken	433
+不动明王阵	bu dong ming wang zhen	149
+布尔灵	bu er ling	605
+布甲	bu jia	613
+不灭之王勋章	bu mie zhi wang xun zhang	654
+残缺的歌利亚	can que de ge li ya	88
+仓库	cang ku	228
+苍穹之主	cang qiong zhi zhu	38
+查看个人信息	cha kan ge ren xin xi	179
+长矛	chang mao	499
+沉默的亨普利	chen mo de heng pu li	87
+称号	cheng hao	52
+橙巨	cheng ju	68
+橙太	cheng tai	67
+赤哥布林	chi ge bu lin	78
+炽星魔盒	chi xing mo he	118
+虫王戮蛊	chong wang lu gu	109
+充值	chong zhi	363
+初级魔法师长袍	chu ji mo fa shi chang pao	600
+初级魔法师披肩	chu ji mo fa shi pi jian	598
+初级魔法师下装	chu ji mo fa shi xia zhuang	599
+初始化	chu shi hua	212
+初始化技能	chu shi hua ji neng	211
+触须	chu xu	397
+传承	chuan cheng	120
+传承神圣之护肩尼羊毛上衣	chuan cheng shen sheng zhi hu jian ni yang mao shang yi	585
+传承神圣之护肩尼羊毛套装	chuan cheng shen sheng zhi hu jian ni yang mao tao zhuang	586
+传承神圣之护肩尼羊毛下装	chuan cheng shen sheng zhi hu jian ni yang mao xia zhuang	584
+传承神圣之库比尔重型套装	chuan cheng shen sheng zhi ku bi er zhong xing tao zhuang	545
+传承神圣之特拉理羊毛套装	chuan cheng shen sheng zhi te la li yang mao tao zhuang	568
+传承特拉理套装	chuan cheng te la li tao zhuang	552
+传承装	chuan cheng zhuang	486
+穿甲	chuan jia	343
+穿甲弹	chuan jia dan	344
+传说中的勋章	chuan shuo zhong de xun zhang	653
+丛林树精	cong lin shu jing	48
+大暗黑天	da an hei tian	0
+大白	da bai	56
+大地烙印套装	da di lao yin tao zhuang	562
+达芙妮	da fu ni	420
+大将军	da jiang jun	1
+大枪	da qiang	733
+大叔	da shu	519
+弹夹	dan jia	325
+弹夹扩充	dan jia kuo chong	327
+胆小哥布林	dan xiao ge bu lin	77
+弹药	dan yao	731
+弹药专家	dan yao zhuan jia	668
+刀刃	dao ren	398
+第二脊椎	di er ji zhui	698
+地下城与勇士	di xia cheng yu yong shi	738
+第一脊椎	di yi ji zhui	699
+地狱	di yu	294
+地狱烈炎	di yu lie yan	295
+点卷	dian juan	718
+东方棍	dong fang gun	509
+冻结	dong jie	128
+斗志碎片	dou zhi sui pian	115
+毒猫王	du mao wang	685
+毒猫王的毒牙	du mao wang de du ya	633
+毒蛇	du she	307
+毒蛇炮	du she pao	308
+毒王	du wang	66
+短刀	duan dao	39
+短剑	duan jian	516
+队伍	dui wu	202
+队伍信息	dui wu xin xi	203
+钝器	dun qi	514
+堕落的盗贼	duo luo de dao zei	468
+二刀流	er dao liu	12
+法驱	fa qu	61
+法师	fa shi	723
+法杖	fa zhang	502
+反击	fan ji	337
+翻牌	fan pai	440
+方块	fang kuai	367
+防御	fang yu	264
+防御力	fang yu li	266
+粉巨	fen ju	70
+粉色装备	fen se zhuang bei	489
+粉太	fen tai	69
+粉装	fen zhuang	488
+风暴	feng bao	287
+风化的碎骨	feng hua de sui gu	21
+疯狂屠戮	feng kuang tu lu	9
+锋利的尖刺	feng li de jian ci	622
+风振	feng zhen	674
+复仇	fu chou	336
+复仇者	fu chou zhe	743
+复活	fu huo	369
+复活币	fu huo bi	721
+浮空	fu kong	355
+浮空弹	fu kong dan	356
+服务器喇叭	fu wu qi la ba	223
+改良	gai liang	347
+感电	gan dian	285
+感电手雷	gan dian shou lei	286
+刚直	gang zhi	340
+锆山葡萄石	gao shan pu tao shi	453
+锆石	gao shi	627
+哥布林	ge bu lin	693
+哥布林的胡须	ge bu lin de hu xu	629
+哥布林的毛皮	ge bu lin de mao pi	458
+哥布林的手骨	ge bu lin de shou gu	638
+哥布林毛皮	ge bu lin mao pi	639
+哥布林突击队	ge bu lin tu ji dui	680
+哥布林综合礼物套装	ge bu lin zong he li wu tao zhuang	540
+格挡	ge dang	357
+哥的毛皮	ge de mao pi	637
+格斗家	ge dou jia	730
+格拉恩	ge la en	606
+格拉恩布尔灵的旧夹克	ge la en bu er ling de jiu jia ke	604
+格拉卡	ge la ka	708
+歌兰蒂斯	ge lan di si	431
+格兰之森	ge lan zhi sen	51
+根茎	gen jing	402
+攻击	gong ji	245
+攻击速度	gong ji su du	244
+购买	gou mai	362
+骨粉	gu fen	461
+古老的天空套装	gu lao de tian kong tao zhuang	558
+光剑	guang jian	518
+光属性	guang shu xing	238
+鬼魂	gui hun	101
+鬼剑士	gui jian shi	757
+鬼泣	gui qi	755
+鬼印珠	gui yin zhu	153
+棍棒	gun bang	500
+果汁	guo zhi	216
+哈穆林	ha mu lin	467
+骇德	hai de	100
+海蓝宝石	hai lan bao shi	763
+寒光斩岩剑	han guang zhan yan jian	6
+好友	hao you	276
+黑	hei	437
+黑暗城入口	hei an cheng ru kou	7
+黑白	hei bai	666
+黑莲	hei lian	374
+黑玫瑰特工队	hei mei gui te gong dui	8
+黑色大晶体	hei se da jing ti	485
+黑色小晶块	hei se xiao jing kuai	762
+黑曜石	hei yao shi	765
+黑硬的物质	hei ying de wu zhi	411
+黑砖	hei zhuan	438
+黑钻	hei zuan	439
+红色大晶体	hong se da jing ti	483
+红色风暴	hong se feng bao	370
+红色小晶块	hong se xiao jing kuai	760
+红眼	hong yan	524
+护肩	hu jian	53
+虎皮套装	hu pi tao zhuang	539
+幻影剑舞	huan ying jian wu	145
+黄铜尖刺套装	huang tong jian ci tao zhuang	542
+回避率	hui bi lv	243
+恢复	hui fu	257
+彗星丝绸套装	hui xing si chou tao zhuang	560
+回旋脚	hui xuan jiao	316
+回旋踢	hui xuan ti	317
+魂晶	hun jing	446
+混乱	hun luan	125
+伙伴	huo ban	198
+获得	huo de	184
+火罐	huo guan	429
+火女	huo nv	683
+火枪	huo qiang	506
+火属性	huo shu xing	241
+火蜥蜴皮套装	huo xi yi pi tao zhuang	537
+火焰石	huo yan shi	480
+火焰十夫长	huo yan shi fu chang	682
+火焰之破魔石	huo yan zhi po mo shi	105
+火焰兹	huo yan zi	104
+饥饿僵尸	ji e jiang shi	73
+激光	ji guang	330
+激光炮	ji guang pao	331
+技能	ji neng	392
+技能栏	ji neng lan	190
+几线	ji xian	224
+机械	ji xie	732
+机械复仇	ji xie fu chou	335
+机械改良	ji xie gai liang	348
+机械牛	ji xie niu	466
+机械师	ji xie shi	669
+机械引爆	ji xie yin bao	329
+极昼	ji zhou	700
+伽毕贵族布鞋	jia bi gui zu bu xie	573
+伽毕贵族长袍	jia bi gui zu chang pao	575
+伽毕贵族披肩	jia bi gui zu pi jian	576
+伽毕贵族饰带	jia bi gui zu shi dai	572
+伽毕贵族套装	jia bi gui zu tao zhuang	577
+伽毕贵族下装	jia bi gui zu xia zhuang	574
+伽毕斯之力量布鞋	jia bi si zhi li liang bu xie	579
+伽毕斯之力量护肩	jia bi si zhi li liang hu jian	582
+伽毕斯之力量上衣	jia bi si zhi li liang shang yi	581
+伽毕斯之力量套装	jia bi si zhi li liang tao zhuang	583
+伽毕斯之力量下装	jia bi si zhi li liang xia zhuang	580
+伽毕斯之力量腰带	jia bi si zhi li liang yao dai	578
+加尔	jia er	436
+迦尼萨神	jia ni sa shen	110
+加速	jia su	126
+尖刺	jian ci	399
+剑魂	jian hun	756
+尖晶石	jian jing shi	626
+坚韧的触须	jian ren de chu xu	620
+减少	jian shao	274
+见习魔法师套装	jian xi mo fa shi tao zhuang	601
+降低	jiang di	273
+僵尸	jiang shi	50
+交叉	jiao cha	323
+交叉射击	jiao cha she ji	324
+教名誉信徒勋章	jiao ming yu xin tu xun zhang	652
+胶水	jiao shui	646
+交易	jiao yi	208
+街霸	jie ba	727
+结晶	jie jing	408
+接受	jie shou	193
+接受的任务	jie shou de ren wu	192
+金币	jin bi	205
+禁地	jin di	47
+金淀	jin dian	630
+金雕像	jin diao xiang	122
+金锭	jin ding	396
+金刚石	jin gang shi	766
+金刚石套装	jin gang shi tao zhuang	543
+金罐	jin guan	434
+金库	jin ku	229
+金身	jin shen	444
+谨慎的仃高	jin shen de ding gao	86
+金子	jin zi	204
+精灵的祝福套装	jing ling de zhu fu tao zhuang	567
+精灵王	jing ling wang	26
+精神	jing shen	259
+晶体	jing ti	366
+精通	jing tong	360
+经验	jing yan	182
+经验值	jing yan zhi	183
+聚波套装	ju bo tao zhuang	529
+巨剑	ju jian	515
+聚焦	ju jiao	313
+聚焦喷火器	ju jiao pen huo qi	310
+聚焦喷火枪	ju jiao pen huo qiang	312
+拒绝	ju jue	207
+聚冥	ju ming	164
+聚冥绑腿	ju ming bang tui	168
+聚冥护肩	ju ming hu jian	167
+聚冥皮靴	ju ming pi xue	166
+聚冥套装	ju ming tao zhuang	170
+聚冥胸甲	ju ming xiong jia	169
+聚冥腰带	ju ming yao dai	165
+巨旋风	ju xuan feng	19
+决斗	jue dou	197
+决斗场	jue dou chang	441
+决斗战绩	jue dou zhan ji	177
+角色名	jue se ming	180
+决胜点	jue sheng dian	277
+觉醒技	jue xing ji	130
+卡坤	ka kun	423
+卡昆	ka kun	424
+卡妮娜	ka ni na	428
+卡妮娜的希望	ka ni na de xi wang	651
+开罐守护勋章	kai guan shou hu xun zhang	649
+开罐之王勋章	kai guan zhi wang xun zhang	650
+凯丽	kai li	427
+凯撒的印章	kai sa de yin zhang	658
+抗性	kang xing	247
+克尔顿的印章	ke er dun de yin zhang	657
+空投支援	kong tou zhi yuan	11
+空战	kong zhan	288
+空战机械	kong zhan ji xie	289
+空中	kong zhong	353
+空中射击	kong zhong she ji	354
+快速	kuai su	334
+快速拔枪	kuai su ba qiang	332
+狂暴者	kuang bao zhe	5
+狂龙之吼	kuang long zhi hou	389
+狂战	kuang zhan	724
+狂战士	kuang zhan shi	754
+扩充	kuo chong	326
+喇叭	la ba	720
+蓝冰恶魔的邀请券	lan bing e mo de yao qing quan	83
+蓝拳	lan quan	64
+蓝拳圣使	lan quan sheng shi	745
+蓝色大晶体	lan se da jing ti	482
+蓝色圣杯	lan se sheng bei	376
+蓝色圣餐	lan se sheng can	383
+蓝色圣经	lan se sheng jing	378
+蓝色小晶块	lan se xiao jing kuai	759
+蓝色装备	lan se zhuang bei	492
+狼皮	lang pi	391
+雷厄塔斯套装	lei e ta si tao zhuang	565
+雷米	lei mi	214
+雷米的援助	lei mi de yuan zhu	215
+雷鸣废墟	lei ming fei xu	711
+雷诺	lei nuo	414
+雷斯	lei si	29
+冷却水	leng que shui	454
+力法	li fa	442
+礼服长靴	li fu chang xue	588
+礼服上衣	li fu shang yi	589
+礼服腰带	li fu yao dai	587
+力量	li liang	237
+黎明七星套装	li ming qi xing tao zhuang	544
+力驱	li qu	60
+镰刀	lian dao	494
+炼狱	lian yu	701
+量子	liang zi	297
+量子爆弹	liang zi bao dan	298
+裂波斩	lie bo zhan	154
+烈炎	lie yan	293
+烈焰彼诺修	lie yan bi nuo xiu	684
+烈焰哥布林	lie yan ge bu lin	79
+烈焰格拉卡	lie yan ge la ka	709
+烈焰骑士套装	lie yan qi shi tao zhuang	534
+烈焰战神	lie yan zhan shen	371
+林恩的印章	lin en de yin zhang	659
+灵魂回击者套装	ling hun hui ji zhe tao zhuang	566
+灵魂晶石	ling hun jing shi	447
+流星之影套装	liu xing zhi ying tao zhuang	535
+龙鸣	long ming	40
+龙人之塔	long ren zhi ta	16
+龙人之眼	long ren zhi yan	624
+龙头炮	long tou pao	400
+龙头炮的炮身	long tou pao de pao shen	619
+戮蛊	lu gu	108
+炉岩炭	lu yan tan	410
+炉岩碳	lu yan tan	662
+露易丝	lu yi si	25
+乱射	luan she	299
+落凤锤	luo feng chui	18
+罗杰	luo jie	422
+罗荆果	luo jing guo	643
+落雷十	luo lei shi	687
+罗莉安	luo li an	425
+旅行下装	lv xing xia zhuang	603
+玛利亚	ma li ya	610
+漫游	man you	735
+漫游枪手	man you qiang shou	671
+猫头鹰	mao tou ying	719
+冒险	mao xian	45
+猫妖	mao yao	689
+猫妖指甲	mao yao zhi jia	635
+煤尘	mei chen	647
+每分钟	mei fen zhong	258
+猛毒雷鸣废墟	meng du lei ming fei xu	710
+猛龙断空斩	meng long duan kong zhan	146
+棉布上衣	mian bu shang yi	609
+棉布下装	mian bu xia zhuang	608
+棉布鞋	mian bu xie	607
+敏泰	min tai	415
+冥想者之徽章套装	ming xiang zhe zhi hui zhang tao zhuang	561
+命运硬币	ming yun ying bi	384
+魔锤	mo chui	117
+魔道学者	mo dao xue zhe	749
+魔法	mo fa	262
+魔法防御	mo fa fang yu	261
+魔法防御力	mo fa fang yu li	263
+魔法伤害	mo fa shang hai	232
+魔法师	mo fa shi	752
+魔法师的血液	mo fa shi de xue ye	628
+魔法师林恩的印章	mo fa shi lin en de yin zhang	660
+魔法师琳恩的印章	mo fa shi lin en de yin zhang	465
+魔防	mo fang	252
+魔攻	mo gong	172
+魔力	mo li	217
+魔力果汁	mo li guo zhi	218
+魔女莉丝	mo nv li si	98
+魔驱	mo qu	59
+魔术师环型套装	mo shu shi huan xing tao zhuang	559
+莫西耶的镶块套装	mo xi ye de xiang kuai tao zhuang	553
+魔杖	mo zhang	501
+墨竹	mo zhu	33
+墓地骷髅	mu di ku lou	97
+木罐	mu guan	421
+尼努尔塔神	ni nu er ta shen	112
+念珠	nian zhu	497
+牛头兵	niu tou bing	80
+牛头怪	niu tou guai	460
+牛头怪的毛发	niu tou guai de mao fa	632
+牛头怪的硬角	niu tou guai de ying jiao	636
+牛头怪的硬角的	niu tou guai de ying jiao de	459
+牛头巨兽	niu tou ju shou	692
+牛头前锋	niu tou qian feng	75
+牛头王萨乌塔	niu tou wang sa wu ta	679
+怒气爆发	nu qi bao fa	141
+诺顿	nuo dun	430
+炮身	pao shen	401
+裴尔维斯套装	pei er wei si tao zhuang	541
+喷火器	pen huo qi	309
+喷火枪	pen huo qiang	311
+皮甲	pi jia	612
+频道	pin dao	225
+频道喇叭	pin dao la ba	226
+品级	pin ji	220
+品级调整箱	pin ji tiao zheng xiang	221
+破极兵刃	po ji bing ren	147
+破军升龙击	po jun sheng long ji	148
+破魔	po mo	443
+破损的刀刃	po sun de dao ren	621
+葡萄	pu tao	380
+葡萄酒	pu tao jiu	379
+七彩虹	qi cai hong	373
+七彩虹烈焰战神	qi cai hong lie yan zhan shen	372
+气功	qi gong	729
+七天	qi tian	282
+期限	qi xian	364
+前齿	qian chi	457
+浅海	qian hai	704
+千里靴	qian li xue	602
+潜能爆发	qian neng bao fa	290
+浅栖之地	qian qi zhi di	136
+枪炮	qiang pao	734
+枪炮师	qiang pao shi	670
+枪神	qiang shen	4
+轻甲	qing jia	614
+清凉的罗荆果	qing liang de luo jing guo	645
+清凉的罗荆毛皮果	qing liang de luo jing mao pi guo	456
+驱魔	qu mo	63
+驱魔师	qu mo shi	744
+拳套	quan tao	513
+燃烧恶魔的邀请券	ran shao e mo de yao qing quan	106
+人偶玄关	ren ou xuan guan	17
+任务	ren wu	194
+熔岩穴	rong yan xue	134
+柔道	rou dao	726
+锐眼药水	rui yan yao shui	386
+撒勒的印章	sa le de yin zhang	464
+赛丽亚	sai li ya	672
+散打	san da	728
+三十天	san shi tian	281
+莎兰	sha lan	673
+杀意波动	sha yi bo dong	156
+闪光兜甲套装	shan guang dou jia tao zhuang	551
+闪光石	shan guang shi	478
+山脊	shan ji	695
+山葡萄	shan pu tao	642
+商城	shang cheng	189
+伤害	shang hai	231
+上级元素结晶	shang ji yuan su jie jing	407
+上衣	shang yi	55
+射击	she ji	352
+社区	she qu	196
+设置	she zhi	185
+神的庇护	shen de bi hu	113
+神殿外围	shen dian wai wei	703
+深海	shen hai	472
+深红花饰套装	shen hong hua shi tao zhuang	547
+审判者套装	shen pan zhe tao zhuang	549
+神枪手	shen qiang shou	736
+神圣	shen sheng	382
+神圣的守护者勋章	shen sheng de shou hu zhe xun zhang	648
+神圣葡萄酒	shen sheng pu tao jiu	381
+深渊	shen yuan	107
+圣杯	sheng bei	375
+胜点	sheng dian	278
+圣痕丝绸	sheng hen si chou	623
+圣经	sheng jing	377
+胜利	sheng li	175
+生命	sheng ming	181
+生命亲和套装	sheng ming qin he tao zhuang	563
+圣骑	sheng qi	520
+圣骑士	sheng qi shi	746
+圣日雷影	sheng ri lei ying	37
+圣日斯	sheng ri si	31
+圣水	sheng shui	390
+生锈的铁片	sheng xiu de tie pian	23
+圣职	sheng zhi	722
+圣职者	sheng zhi zhe	747
+失败	shi bai	174
+施放	shi fang	255
+施放速度	shi fang su du	256
+十夫长	shi fu chang	690
+十夫长的标记	shi fu zhang de biao ji	640
+石化	shi hua	129
+嗜魂封魔斩	shi hun feng mo zhan	138
+噬魂者的火焰甲套装	shi hun zhe de huo yan jia tao zhuang	527
+嗜魂之手	shi hun zhi shou	139
+石巨人塔	shi ju ren ta	15
+噬龙	shi long	163
+噬龙护肩	shi long hu jian	160
+噬龙护腿	shi long hu tui	161
+噬龙夹克	shi long jia ke	162
+噬龙皮靴	shi long pi xue	159
+噬龙腰带	shi long yao dai	158
+失落之塔	shi luo zhi ta	36
+食人魔药剂	shi ren mo yao ji	388
+史诗	shi shi	34
+史诗装备	shi shi zhuang bei	487
+十字架	shi zi jia	498
+十字斩	shi zi zhan	144
+守护碎片	shou hu sui pian	114
+手雷	shou lei	284
+手弩	shou nu	503
+手炮	shou pao	505
+手炮精通	shou pao jing tong	350
+手套	shou tao	512
+树根	shu gen	404
+树精丛林	shu jing cong lin	702
+梳头的山葡萄	shu tou de shan pu tao	644
+熟透的山葡萄	shu tou de shan pu tao	455
+属性	shu xing	368
+属性栏	shu xing lan	191
+水罐	shui guan	418
+斯巴达斯诅咒	si ba da si zu zhou	131
+斯顿雪域	si dun xue yu	717
+斯卡迪的印章	si ka di de yin zhang	656
+斯卡迪女王的印章	si ka di nv wang de yin zhang	463
+死亡	si wang	291
+死亡左轮	si wang zuo lun	292
+斯扎克	si zha ke	96
+速度	su du	254
+碎布片	sui bu pian	22
+碎步片	sui bu pian	663
+索西雅	suo xi ya	426
+所有	suo you	249
+所有异常	suo you yi chang	251
+所有异常状态抗性	suo you yi chang zhuang tai kang xing	246
+太刀	tai dao	517
+太阳神套装	tai yang shen tao zhuang	570
+碳纤维布鞋	tan xian wei bu xie	593
+碳纤维长裤	tan xian wei chang ku	594
+碳纤维长袍	tan xian wei chang pao	595
+碳纤维护肩	tan xian wei hu jian	596
+碳纤维饰带	tan xian wei shi dai	592
+碳纤维套装	tan xian wei tao zhuang	597
+套装	tao zhuang	538
+藤蔓	teng wan	403
+藤蔓根茎	teng wan gen jing	618
+体力	ti li	236
+天空套	tian kong tao	473
+天空之海城主宫殿	tian kong zhi hai cheng zhu gong dian	13
+天空之海黑暗玄廊	tian kong zhi hai hei an xuan lang	14
+天帷禁地	tian wei jin di	697
+天帷巨兽	tian wei ju shou	471
+天帷巨兽皮套装	tian wei ju shou pi tao zhuang	531
+天帷巨兽强者之礼服下部	tian wei ju shou qiang zhe zhi li fu xia bu	569
+天帷巨兽强者之神速	tian wei ju shou qiang zhe zhi shen su	550
+天帷巨兽强者之神速皮甲	tian wei ju shou qiang zhe zhi shen su pi jia	532
+跳跃	tiao yue	234
+跳跃力	tiao yue li	235
+调整箱	tiao zheng xiang	219
+铜雕像	tong diao xiang	124
+透明	tou ming	127
+透明石	tou ming shi	476
+投掷哥布林	tou zhi ge bu lin	81
+投掷十夫长	tou zhi shi fu chang	688
+图腾	tu teng	496
+图纸	tu zhi	394
+推荐	tui jian	200
+推荐伙伴	tui jian huo ban	199
+退魔之祈愿套装	tui mo zhi qi yuan tao zhuang	554
+万年雪山	wan nian xue shan	470
+王的遗迹	wang de yi ji	694
+王者	wang zhe	665
+卫星射线	wei xing she xian	10
+伪装	wei zhuang	314
+无法	wu fa	209
+无法交易	wu fa jiao yi	210
+物防	wu fang	253
+物攻	wu gong	171
+物理	wu li	267
+物理防御	wu li fang yu	265
+物理防御力	wu li fang yu li	268
+物理伤害	wu li shang hai	233
+物品栏	wu pin lan	188
+物品调级箱	wu pin tiao ji xiang	121
+物驱	wu qu	62
+无色	wu se	58
+无色大晶体	wu se da jing ti	481
+无色小晶块	wu se xiao jing kuai	758
+武神	wu shen	65
+无双波	wu shuang bo	151
+无头盗尸者	wu tou dao shi zhe	85
+无头骷髅	wu tou ku lou	84
+无头骑士	wu tou qi shi	90
+无限期	wu xian qi	280
+无限制	wu xian zhi	279
+物质	wu zhi	405
+无重力碎片	wu zhong li sui pian	452
+西海岸	xi hai an	739
+系统	xi tong	186
+系统设置	xi tong she zhi	187
+蜥蜴	xi yi	667
+下级元素结晶	xia ji yuan su jie jing	661
+夏洛克	xia luo ke	416
+下衣	xia yi	54
+瞎子	xia zi	445
+贤明的训练服	xian ming de xun lian fu	571
+贤者	xian zhe	32
+小白	xiao bai	57
+小晶体	xiao jing ti	365
+邪恶的结晶	xie e de jie jing	616
+邪恶结晶	xie e jie jing	451
+邪光波动阵	xie guang bo dong zhen	150
+邪光斩	xie guang zhan	157
+邪晶	xie jing	450
+邪龙的牺牲者	xie long de xi sheng zhe	95
+邪龙斯皮兹头部	xie long si pi zi tou bu	102
+辛达	xin da	419
+信念碎片	xin nian sui pian	116
+信息	xin xi	201
+凶残野兽套装	xiong can ye shou tao zhuang	533
+休巴伊斯重甲套装	xiu ba yi si zhong jia tao zhuang	555
+修罗邪光斩	xiu luo xie guang zhan	152
+蓄电	xu dian	303
+蓄电激光炮	xu dian ji guang pao	304
+悬空	xuan kong	49
+悬空城	xuan kong cheng	705
+血滴石	xue di shi	767
+血气唤醒	xue qi huan xing	142
+血熔套装	xue rong tao zhuang	546
+学徒的礼服套装	xue tu de li fu tao zhuang	591
+学徒的礼物护肩	xue tu de li wu hu jian	590
+血之狂暴	xue zhi kuang bao	140
+迅速	xun su	271
+勋章	xun zhang	655
+亚得炎	ya de yan	27
+岩石骷髅	yan shi ku lou	94
+药剂	yao ji	387
+耀晶	yao jing	448
+邀请	yao qing	206
+药水	yao shui	385
+耀眼的结晶	yao yan de jie jing	617
+耀眼结晶	yao yan jie jing	449
+夜叉	ye cha	30
+野牛皮套装	ye niu pi tao zhuang	536
+异常	yi chang	250
+移动	yi dong	315
+移动回旋脚	yi dong hui xuan jiao	319
+移动回旋踢	yi dong hui xuan ti	318
+移动射击	yi dong she ji	302
+一击	yi ji	320
+引爆	yin bao	328
+银淀	yin dian	641
+银雕像	yin diao xiang	123
+银锭	yin ding	395
+银行	yin hang	227
+银刃	yin ren	43
+印章	yin zhang	393
+荧光猫的骨粉	ying guang mao de gu fen	631
+荧光猫妖	ying guang mao yao	686
+荧光猫妖的骨粉	ying guang mao yao de gu fen	462
+硬化剂	ying hua ji	406
+萤石	ying shi	625
+硬直	ying zhi	341
+硬直弹	ying zhi dan	342
+勇敢者套装	yong gan zhe tao zhuang	526
+勇士	yong shi	46
+幽暗密林	you an mi lin	713
+幽暗密林深处	you an mi lin shen chu	712
+邮件	you jian	195
+远程	yuan cheng	358
+远程格挡	yuan cheng ge dang	359
+园丁鲁尔	yuan ding lu er	74
+冤魂	yuan hun	93
+元素	yuan su	523
+元素结晶	yuan su jie jing	409
+元素师	yuan su shi	751
+援助	yuan zhu	213
+增加	zeng jia	275
+扎卡西亚	zha ka xi ya	92
+战斗	zhan dou	521
+战斗法师	zhan dou fa shi	748
+战法	zhan fa	664
+战斧	zhan fu	495
+战绩	zhan ji	176
+战印	zhan yin	42
+斩影	zhan ying	41
+召唤	zhao huan	522
+召唤师	zhao huan shi	750
+蒸汽之破魔石	zheng qi zhi po mo shi	82
+正义	zheng yi	35
+智力	zhi li	260
+指数	zhi shu	173
+职业	zhi ye	178
+蜘蛛洞穴	zhi zhu dong xue	135
+重火器	zhong huo qi	351
+重甲	zhong jia	615
+逐风	zhu feng	44
+祝福	zhu fu	272
+爪子	zhua zi	510
+转职	zhuan zhi	737
+装备品级调整箱	zhuang bei pin ji tiao zheng xiang	222
+装备设计图	zhuang bei she ji tu	475
+状态	zhuang tai	248
+追加	zhui jia	230
+自爆者	zi bao zhe	349
+自动	zi dong	338
+自动反击	zi dong fan ji	339
+自动手枪	zi dong shou qiang	504
+紫光	zi guang	20
+紫巨	zi ju	72
+紫玛瑙	zi ma nao	764
+紫色装备	zi se zhuang bei	491
+紫太	zi tai	71
+紫装	zi zhuang	490
+阻击	zu ji	300
+阻击枪	zu ji qiang	301
+最大负重	zui da fu zhong	242
+最大值	zui da zhi	270
+最下级滴石	zui xia ji di shi	24
+最下级硬化剂	zui xia ji ying hua ji	768
+最小值	zui xiao zhi	269
+左轮	zuo lun	507
+左轮精通	zuo lun jing tong	361
+左轮枪	zuo lun qiang	508

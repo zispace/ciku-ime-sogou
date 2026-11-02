@@ -1,0 +1,266 @@
+# 词库名称: 仙游词库A-通讯用语
+# 词库分类: 社科类
+# 词库描述: 为青岛的朋友创建实用的通讯词库，希望大家喜欢，我会不断的完善！
+# 词条样例: 邮编、姓名、网站、电子信箱、寻呼通知
+# 解析词数: 259
+# 解析异常: 0
+
+安全局粮食局	an quan ju liang shi ju	187
+百货商场	bai huo shang chang	125
+报关	bao guan	138
+报警电话	bao jing dian hua	229
+报社	bao she	50
+保税区	bao shui qu	137
+保险	bao xian	142
+编制	bian zhi	7
+编织	bian zhi	6
+宾馆	bin guan	111
+彩扩	cai kuo	108
+财务	cai wu	10
+财政	cai zheng	11
+财政金融	cai zheng jin rong	18
+参观	can guan	96
+餐饮娱乐房地产经营	can yin yu le fang di chan jing ying	127
+产品	chan pin	232
+产品质量	chan pin zhi liang	233
+常用电话	chang yong dian hua	226
+超市自选商店	chao shi zi xuan shang dian	120
+车辆销售	che liang xiao shou	134
+成人教育	cheng ren jiao yu	176
+宠物医院	chong wu yi yuan	34
+出版机构	chu ban ji gou	48
+出租汽车	chu zu qi che	130
+传真	chuan zhen	252
+传真信箱	chuan zhen xin xiang	245
+村民委员会	cun min wei yuan hui	69
+大厦经营管理	da sha jing ying guan li	126
+大众文化	da zhong wen hua	166
+代理服务	dai li fu wu	21
+党校	dang xiao	58
+地毯	di tan	5
+地址	di zhi	255
+电话	dian hua	259
+电话号薄	dian hua hao bao	250
+电视	dian shi	155
+电视转播台	dian shi zhuan bo tai	153
+电信局	dian xin ju	205
+电业局	dian ye ju	206
+电子货币中心	dian zi huo bi zhong xin	186
+电子信箱	dian zi xin xiang	251
+度假村	du jia cun	94
+法院	fa yuan	90
+饭店	fan dian	119
+翻译	fan yi	24
+房产局	fang chan ju	190
+房地产	fang di chan	129
+防疫站	fang yi zhan	36
+福利会	fu li hui	72
+干部培训	gan bu pei xun	59
+干休所	gan xiu suo	37
+公安局	gong an ju	201
+公共关系	gong gong guan xi	143
+公关	gong guan	144
+工会	gong hui	77
+公路	gong lu	131
+共青团	gong qing tuan	75
+工商局	gong shang ju	203
+工艺美术	gong yi mei shu	9
+公益事业	gong yi shi ye	168
+公用事业	gong yong shi ye	167
+公用事业局	gong yong shi ye ju	193
+公证处会计师	gong zheng chu kuai ji shi	161
+购物	gou wu	128
+古董	gu dong	1
+股市	gu shi	140
+广播电视	guang bo dian shi	172
+广告	guang gao	145
+规划局	gui hua ju	200
+海水	hai shui	29
+海水浴场	hai shui yu chang	149
+海外旅游	hai wai lv you	99
+盒饭	he fan	116
+互联网语音信箱	hu lian wang yu yin xin xiang	246
+画院画社	hua yuan hua she	45
+环保局	huan bao ju	197
+黄岛区政府	huang dao qu zheng fu	211
+混合信箱	hun he xin xiang	244
+火车客运问事处	huo che ke yun wen shi chu	219
+火警	huo jing	230
+基层群众自治组织	ji ceng qun zhong zi zhi zu zhi	71
+基金会	ji jin hui	73
+急救电话	ji jiu dian hua	228
+急救中心	ji jiu zhong xin	181
+计算机	ji suan ji	247
+急用常有电话	ji yong chang you dian hua	218
+记者站	ji zhe zhan	49
+驾驶员培训	jia shi yuan pei xun	174
+加油站	jia you zhan	162
+检察院	jian cha yuan	87
+监督电话	jian du dian hua	225
+胶南市	jiao nan shi	209
+交通局	jiao tong ju	195
+交通运输	jiao tong yun shu	135
+交通肇事处理电话	jiao tong zhao shi chu li dian hua	227
+教育委员会	jiao yu wei yuan hui	192
+胶州市即墨市	jiao zhou shi ji mo shi	208
+接待所	jie dai suo	101
+街道办事处	jie dao ban shi chu	84
+节能	jie neng	52
+进出口贸易	jin chu kou mao yi	139
+金融贸易	jin rong mao yi	136
+经纪	jing ji	13
+酒店	jiu dian	118
+救护鲜血站	jiu hu xian xue zhan	148
+举报电话	ju bao dian hua	183
+居民委员会	ju min wei yuan hui	70
+勘察	kan cha	53
+康复中心	kang fu zhong xin	39
+科技公司	ke ji gong si	54
+快餐	kuai can	117
+劳动局	lao dong ju	196
+崂山区政府	lao shan qu zheng fu	213
+李沧区政府	li cang qu zheng fu	215
+礼品	li pin	8
+旅行社	lv xing she	100
+旅游	lv you	110
+旅游纪念品	lv you ji nian pin	97
+旅游监督	lv you jian du	220
+旅游景点	lv you jing dian	95
+旅游品	lv you pin	98
+煤气	mei qi	28
+美容美发	mei rong mei fa	106
+门诊室	men zhen shi	38
+民政局	min zheng ju	199
+民主党派	min zhu dang pai	81
+培训中心	pei xun zhong xin	175
+平度市	ping du shi	210
+其他社会团体	qi ta she hui tuan ti	78
+其他事务所	qi ta shi wu suo	19
+青岛大学	qing dao da xue	234
+青岛信息港	qing dao xin xi gang	249
+青联	qing lian	76
+全国道路交通报警	quan guo dao lu jiao tong bao jing	179
+全球通	quan qiu tong	177
+燃料	ran liao	26
+燃气	ran qi	27
+人才交流	ren cai jiao liu	160
+人才交流合作	ren cai jiao liu he zuo	25
+人大常委会	ren da chang wei hui	92
+人工无线寻呼	ren gong wu xian xun hu	178
+人民政府	ren min zheng fu	93
+日常生活服务	ri chang sheng huo fu wu	112
+扫黄打非	sao huang da fei	184
+商店	shang dian	123
+商品价格	shang pin jia ge	223
+商厦	shang sha	124
+商业总公司	shang ye zong gong si	188
+少年宫	shao nian gong	152
+社会团体	she hui tuan ti	80
+设计院	she ji yuan	55
+社区服务	she qu fu wu	103
+社区委员会	she qu wei yuan hui	83
+摄影	she ying	109
+市北区政府	shi bei qu zheng fu	214
+市场管理	shi chang guan li	221
+市场计量	shi chang ji liang	222
+市旅游局	shi lv you ju	207
+市南区政府	shi nan qu zheng fu	216
+食品质量	shi pin zhi liang	224
+事务所	shi wu suo	158
+使用方法	shi yong fang fa	239
+市长公开电话	shi zhang gong kai dian hua	217
+市政工程局	shi zheng gong cheng ju	194
+手机	shou ji	258
+税务事务所	shui wu shi wu suo	20
+四方区政府	si fang qu zheng fu	212
+特殊学校	te shu xue xiao	61
+特种单位	te zhong dan wei	86
+体校	ti xiao	60
+体育	ti yu	170
+体育场	ti yu chang	151
+体育馆	ti yu guan	150
+体育事业	ti yu shi ye	44
+天气预报	tian qi yu bao	180
+铁路	tie lu	132
+停车场	ting che chang	31
+通讯社	tong xun she	51
+投诉专利	tou su zhuan li	22
+投资	tou zi	14
+图书馆	tu shu guan	164
+托儿所	tuo er suo	64
+网站	wang zhan	254
+网址	wang zhi	253
+卫生保健	wei sheng bao jian	32
+卫生局	wei sheng ju	198
+委员会	wei yuan hui	91
+文化馆	wen hua guan	165
+文化艺术	wen hua yi shu	171
+物价局	wu jia ju	202
+物资总公司	wu zi zong gong si	189
+洗染	xi ran	107
+西医医院	xi yi yi yuan	41
+小学	xiao xue	66
+信托	xin tuo	15
+新闻出版	xin wen chu ban	173
+信息情报	xin xi qing bao	157
+信息中心	xin xi zhong xin	156
+姓名	xing ming	256
+修理邮电	xiu li you dian	133
+绣品	xiu pin	4
+学联	xue lian	74
+寻呼通知	xun hu tong zhi	242
+演出场所	yan chu chang suo	47
+演出器材	yan chu qi cai	46
+研究院	yan jiu yuan	56
+药品销售	yao pin xiao shou	146
+业务	ye wu	240
+业务特点	ye wu te dian	238
+夜总会	ye zong hui	114
+一卡在手走遍神州	yi ka zai shou zou bian shen zhou	241
+医疗卫生	yi liao wei sheng	169
+医学化验	yi xue hua yan	35
+银行	yin hang	17
+音画	yin hua	3
+印花	yin hua	2
+用真诚为您服务	yong zhen cheng wei nin fu wu	236
+邮编	you bian	257
+幼儿园	you er yuan	63
+游乐场	you le chang	113
+有线电视	you xian dian shi	154
+邮政局	you zheng ju	204
+娱乐城	yu le cheng	115
+浴室	yu shi	105
+园林环卫局	yuan lin huan wei ju	191
+展览	zhan lan	163
+招标	zhao biao	23
+招待所	zhao dai suo	102
+证券	zheng quan	141
+证券期货	zheng quan qi huo	16
+政治学校	zheng zhi xue xiao	57
+治保会大学	zhi bao hui da xue	68
+职工医院	zhi gong yi yuan	43
+质量	zhi liang	231
+指数办公室	zhi shu ban gong shi	89
+直属机构	zhi shu ji gou	88
+制药医疗器材	zhi yao yi liao qi cai	33
+职业技术学校	zhi ye ji shu xue xiao	62
+职业介绍	zhi ye jie shao	104
+中等专业学校	zhong deng zhuan ye xue xiao	65
+重点工程指挥部	zhong dian gong cheng zhi hui bu	185
+中国电话卡	zhong guo dian hua ka	237
+中国电信	zhong guo dian xin	248
+中国共产党	zhong guo gong chan dang	82
+中国人民解放军仪仗队	zhong guo ren min jie fang jun yi zhang dui	85
+中学	zhong xue	67
+中医医院	zhong yi yi yuan	42
+主要服务项目	zhu yao fu wu xiang mu	235
+专科医院	zhuan ke yi yuan	40
+专卖店	zhuan mai dian	122
+转移功能	zhuan yi gong neng	243
+自动报时台	zi dong bao shi tai	182
+自来水	zi lai shui	30
+咨询	zi xun	159
+综合商店	zong he shang dian	121
+综合医院	zong he yi yuan	147
+宗教团体	zong jiao tuan ti	79
+租赁	zu lin	12

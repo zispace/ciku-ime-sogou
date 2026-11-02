@@ -1,0 +1,294 @@
+# 词库名称: 三防
+# 词库分类: 军事类
+# 词库描述: 依据《中国人民解放军军语》编制。
+# 词条样例: 安全剂量、安全密度、半伤害浓度、爆区、被防护
+# 解析词数: 287
+# 解析异常: 0
+
+安全剂量	an quan ji liang	287
+安全密度	an quan mi du	286
+半伤害剂量	ban shang hai ji liang	285
+半伤害浓度	ban shang hai nong du	284
+半衰弱层	ban shuai ruo ceng	283
+半致死剂量	ban zhi si ji liang	282
+半致死染毒浓度	ban zhi si ran du nong du	281
+爆高	bao gao	279
+爆后	bao hou	278
+暴露人员	bao lu ren yuan	280
+爆区	bao qu	277
+爆深	bao shen	276
+爆心	bao xin	275
+爆炸高度	bao zha gao du	274
+爆炸深度	bao zha shen du	273
+爆炸中心	bao zha zhong xin	272
+爆震波	bao zhen bo	271
+爆震风	bao zhen feng	270
+被防护	bei fang hu	269
+被防护对象	bei fang hu dui xiang	268
+苯氯乙酮	ben lv yi tong	267
+比高	bi gao	266
+比例爆高	bi li bao gao	265
+比兹	bi zi	264
+丙射线	bing she xian	263
+布氏杆菌	bu shi gan jun	262
+超压动压	chao ya dong ya	261
+持久性毒剂	chi jiu xing du ji	259
+迟滞性化学袭击	chi zhi xing hua xue xi ji	260
+冲击波	chong ji bo	258
+冲击波超压	chong ji bo chao ya	257
+冲击波动压	chong ji bo dong ya	256
+冲击伤	chong ji shang	255
+冲击压力	chong ji ya li	254
+刺激性毒剂	ci ji xing du ji	253
+催泪性毒剂	cui lei xing du ji	252
+带菌	dai jun	251
+带菌昆虫	dai jun kun chong	250
+敌辐射袭击企图	di fu she xi ji qi tu	249
+敌化学袭击	di hua xue xi ji	248
+地面染毒	di mian ran du	247
+地面照射率衰变规律	di mian zhao she lv shuai bian gui lv	246
+电磁脉冲	dian ci mai chong	245
+毒害剂量	du hai ji liang	244
+毒剂	du ji	243
+毒剂持久度	du ji chi jiu du	242
+毒剂扩散	du ji kuo san	241
+毒剂扩散界	du ji kuo san jie	240
+毒剂袭击	du ji xi ji	239
+毒剂性质	du ji xing zhi	238
+毒剂液滴持久度	du ji ye di chi jiu du	237
+毒区	du qu	236
+毒区边界	du qu bian jie	235
+毒伤	du shang	234
+毒伤急救	du shang ji jiu	233
+毒袭区	du xi qu	232
+毒烟施放器材	du yan shi fang qi cai	231
+二元化学武器	er yuan hua xue wu qi	230
+发病	fa bing	229
+防毒口罩	fang du kou zhao	228
+防毒面具	fang du mian ju	227
+防毒手套	fang du shou tao	226
+防毒通道	fang du tong dao	225
+防毒掩蔽部	fang du yan bi bu	224
+防毒衣	fang du yi	223
+防护	fang hu	222
+防护层	fang hu ceng	221
+防护措施	fang hu cuo shi	220
+防护服	fang hu fu	219
+防护工事	fang hu gong shi	218
+防护器材	fang hu qi cai	217
+防护行动	fang hu xing dong	216
+防护有效期	fang hu you xiao qi	215
+防护作用	fang hu zuo yong	214
+防化	fang hua	213
+防化器材	fang hua qi cai	212
+防化设备	fang hua she bei	211
+防化设施	fang hua she shi	210
+防化学	fang hua xue	209
+防化装备器材	fang hua zhuang bei qi cai	208
+放射病	fang she bing	205
+放射性	fang she xing	204
+放射性落下灰	fang she xing luo xia hui	203
+放射性强度	fang she xing qiang du	202
+放射性物质	fang she xing wu zhi	201
+放射性烟云	fang she xing yan yun	200
+放射性沾染	fang she xing zhan ran	199
+防细菌	fang xi jun	207
+防原子	fang yuan zi	206
+飞机布撒器	fei ji bu sa qi	198
+复合伤	fu he shang	194
+辐射级	fu she ji	197
+辐射杀伤破坏因素	fu she sha shang po huai yin su	196
+辐射侦察	fu she zhen cha	195
+感生放射性	gan sheng fang she xing	193
+感应放射性	gan ying fang she xing	192
+高速	gao su	191
+高温	gao wen	190
+高压气浪	gao ya qi lang	189
+隔绝式	ge jue shi	188
+隔绝式防护	ge jue shi fang hu	187
+个人防护	ge ren fang hu	186
+个人防护器材	ge ren fang hu qi cai	185
+工程化学障碍物	gong cheng hua xue zhang ai wu	184
+工事防化设施	gong shi fang hua she shi	183
+光冲量	guang chong liang	182
+光辐射	guang fu she	181
+光辐射烧伤	guang fu she shao shang	180
+光气	guang qi	179
+过滤式	guo lv shi	178
+过滤式防毒面具	guo lv shi fang du mian ju	177
+过滤通风装置	guo lv tong feng zhuang zhi	176
+过滤吸收器	guo lv xi shou qi	175
+氦核流	hai he liu	174
+核爆炸	he bao zha	173
+核爆炸次声波	he bao zha ci sheng bo	172
+核爆炸地震波	he bao zha di zhen bo	171
+核爆炸电磁脉冲	he bao zha dian ci mai chong	170
+核爆炸火球	he bao zha huo qiu	169
+核防护	he fang hu	168
+核裂变产物	he lie bian chan wu	167
+核武器残片	he wu qi can pian	166
+核武器杀伤破坏因素	he wu qi sha shang po huai yin su	165
+核武器剩留物	he wu qi sheng liu wu	164
+核袭击	he xi ji	163
+呼吸道防护	hu xi dao fang hu	162
+化学地雷	hua xue di lei	161
+化学反击	hua xue fan ji	160
+化学防护	hua xue fang hu	159
+化学复合伤	hua xue fu he shang	158
+化学航弹	hua xue hang tan	157
+化学火箭弹	hua xue huo jian dan	156
+化学炮弹	hua xue pao dan	155
+化学武器	hua xue wu qi	154
+化学袭击	hua xue xi ji	153
+化学战	hua xue zhan	152
+化学障碍物	hua xue zhang ai wu	151
+霍乱	huo luan	150
+霍乱弧菌	huo luan hu jun	149
+基浪	ji lang	148
+计量监督	ji liang jian du	144
+集体防护	ji ti fang hu	146
+集体防护器材	ji ti fang hu qi cai	145
+极为严重沾染区	ji wei yan zhong zhan ran qu	147
+甲射线	jia she xian	143
+间接烧伤	jian jie shao shang	142
+简易防护	jian yi fang hu	141
+简易防护器材	jian yi fang hu qi cai	140
+芥子气	jie zi qi	139
+空爆	kong bao	138
+孔口密闭设施	kong kou mi bi she shi	135
+空气染毒	kong qi ran du	137
+空中核爆炸威力	kong zhong he bao zha wei li	136
+拉德	la de	134
+立克次体	li ke ci ti	133
+路易氏气	lu yi shi qi	131
+伦琴	lun qin	129
+落矶山斑疹热立克次体	luo ji shan ban zhen re li ke ci ti	128
+滤毒罐	lv du guan	132
+氯化氢	lv hua qing	130
+媒介物	mei jie wu	127
+密闭设施	mi bi she shi	125
+密闭式	mi bi shi	124
+糜烂性毒剂	mi lan xing du ji	126
+内照射	nei zhao she	123
+喷洒	pen sa	122
+喷嚏性毒剂	pen ti xing du ji	121
+喷雾装置	pen wu zhuang zhi	120
+皮肤防护器材	pi fu fang hu qi cai	119
+皮肤渗透	pi fu shen tou	118
+破坏等级	po huai deng ji	117
+气密检查	qi mi jian cha	116
+气溶胶	qi rong jiao	115
+气溶胶发生器	qi rong jiao fa sheng qi	114
+潜伏期	qian fu qi	113
+侵入	qin ru	112
+侵入人体	qin ru ren ti	111
+氢氰酸	qing qing suan	110
+轻微沾染区	qing wei zhan ran qu	109
+球孢子菌	qiu bao zi jun	108
+躯体失能剂	qu ti shi neng ji	107
+全身皮肤防护器材	quan shen pi fu fang hu qi cai	106
+全身缺氧	quan shen que yang	105
+全身中毒性毒剂	quan shen zhong du xing du ji	104
+染毒区	ran du qu	103
+扰乱性化学袭击	rao luan xing hua xue xi ji	102
+热当量	re dang liang	101
+热立克次体	re li ke ci ti	100
+热能当量	re neng dang liang	99
+热线	re xian	98
+人员防护	ren yuan fang hu	97
+人员防护工事	ren yuan fang hu gong shi	96
+人员染毒	ren yuan ran du	95
+三防	san fang	94
+沙林	sha lin	91
+杀伤性化学袭击	sha shang xing hua xue xi ji	93
+杀伤有生力量	sha shang you sheng li liang	92
+闪光盲	shan guang mang	90
+伤害剂量	shang hai ji liang	89
+伤害浓度	shang hai nong du	88
+伤情等级	shang qing deng ji	87
+射线	she xian	86
+射线辐射	she xian fu she	85
+射线警报器	she xian jing bao qi	84
+神经麻痹	shen jing ma bi	83
+神经失能剂	shen jing shi neng ji	82
+神经性毒剂	shen jing xing du ji	81
+渗透	shen tou	80
+渗透性	shen tou xing	79
+生物防护	sheng wu fang hu	77
+生物弹	sheng wu tan	78
+生物武器	sheng wu wu qi	76
+生物战	sheng wu zhan	75
+生物战剂	sheng wu zhan ji	74
+生物战剂气溶胶	sheng wu zhan ji qi rong jiao	73
+施放工具	shi fang gong ju	68
+失能	shi neng	72
+失能性	shi neng xing	71
+失能性毒剂	shi neng xing du ji	70
+失能性战剂	shi neng xing zhan ji	69
+受染	shou ran	67
+鼠疫	shu yi	66
+鼠疫杆菌	shu yi gan jun	65
+速效性毒剂	su xiao xing du ji	64
+炭疽	tan ju	63
+炭疽杆菌	tan ju gan jun	62
+停留剂量	ting liu ji liang	61
+通过剂量	tong guo ji liang	60
+投掷	tou zhi	59
+脱叶	tuo ye	58
+脱叶致死	tuo ye zhi si	57
+外照射	wai zhao she	56
+外照射伤害	wai zhao she shang hai	55
+维埃克斯	wei ai ke si	54
+无防护	wu fang hu	52
+无防护人员	wu fang hu ren yuan	51
+污染区	wu ran qu	53
+物体染毒	wu ti ran du	50
+西阿尔	xi a er	49
+西埃斯	xi ai si	48
+细菌	xi jun	42
+细菌战	xi jun zhan	41
+吸入	xi ru	47
+吸收剂量	xi shou ji liang	46
+洗消	xi xiao	44
+洗消设备	xi xiao she bei	43
+吸阻毒剂	xi zu du ji	45
+消除核袭击后果	xiao chu he xi ji hou guo	40
+亚当氏气	ya dang shi qi	39
+严重沾染区	yan zhong zhan ran qu	38
+氧化罐	yang hua guan	37
+氧气再生装置	yang qi zai sheng zhuang zhi	36
+疫情侦察	yi qing zhen cha	30
+乙射线	yi she xian	32
+乙射线皮肤烧伤	yi she xian pi fu shao shang	31
+一氧化碳	yi yang hua tan	35
+一氧化碳浓度	yi yang hua tan nong du	34
+一氧化碳中毒	yi yang hua tan zhong du	33
+预防措施	yu fang cuo shi	29
+云迹区	yun ji qu	28
+允许浓度	yun xu nong du	27
+再生毒剂云团持久度	zai sheng du ji yun tuan chi jiu du	26
+早期核辐射	zao qi he fu she	25
+战剂	zhan ji	18
+沾染	zhan ran	24
+沾染比度	zhan ran bi du	23
+沾染程度	zhan ran cheng du	22
+沾染检查	zhan ran jian cha	21
+沾染浓度	zhan ran nong du	20
+沾染区	zhan ran qu	19
+照射剂量	zhao she ji liang	17
+照射量	zhao she liang	16
+照射率	zhao she lv	15
+真菌	zhen jun	14
+致病微生物	zhi bing wei sheng wu	11
+直接烧伤	zhi jie shao shang	13
+致死	zhi si	10
+致死剂量	zhi si ji liang	9
+致死浓度	zhi si nong du	8
+致死染毒浓度	zhi si ran du nong du	7
+致死性	zhi si xing	6
+致死性战剂	zhi si xing zhan ji	5
+植物杀伤剂	zhi wu sha shang ji	12
+窒息而死	zhi xi er si	4
+中等沾染区	zhong deng zhan ran qu	3
+中毒途径	zhong du tu jing	2
+阻碍部队行动	zu ai bu dui xing dong	1

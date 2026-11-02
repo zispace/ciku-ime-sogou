@@ -1,0 +1,63 @@
+# 词库名称: 部门职务称谓大全
+# 词库分类: 军事类
+# 词库描述: 各种称谓、职务名称、工种
+# 词条样例: 小姐、人力资源经理、企划部、质管科、供应科
+# 解析词数: 56
+# 解析异常: 0
+
+办公室	ban gong shi	17
+办公室主任	ban gong shi zhu ren	14
+部长	bu zhang	31
+财务部	cai wu bu	20
+车间主任	che jian zhu ren	16
+待传	dai chuan	1
+董事	dong shi	51
+董事局主席	dong shi ju zhu xi	49
+董事长	dong shi zhang	52
+工程师	gong cheng shi	4
+公关部	gong guan bu	13
+公关部主任	gong guan bu zhu ren	12
+供应科	gong ying ke	6
+后勤科	hou qin ke	7
+技术部	ji shu bu	26
+技术员	ji shu yuan	5
+经理	jing li	54
+客服	ke fu	39
+客服经理	ke fu jing li	36
+客服人员	ke fu ren yuan	38
+客服主管	ke fu zhu guan	37
+客服总监	ke fu zong jian	35
+科长	ke zhang	11
+企划部	qi hua bu	28
+人力资源部	ren li zi yuan bu	21
+人力资源经理	ren li zi yuan jing li	33
+人力资源主管	ren li zi yuan zhu guan	34
+人力资源总监	ren li zi yuan zong jian	32
+人事科	ren shi ke	8
+设计部	she ji bu	27
+设计院	she ji yuan	3
+设计员	she ji yuan	2
+社长	she zhang	30
+市场部	shi chang bu	24
+外贸部	wai mao bu	22
+先生	xian sheng	56
+小姐	xiao jie	55
+销售部	xiao shou bu	25
+销售代表	xiao shou dai biao	46
+销售经理	xiao shou jing li	48
+销售科	xiao shou ke	10
+销售员	xiao shou yuan	44
+销售主管	xiao shou zhu guan	47
+销售总监	xiao shou zong jian	40
+业务代表	ye wu dai biao	43
+业务顾问	ye wu gu wen	41
+营销部	ying xiao bu	23
+营销代表	ying xiao dai biao	45
+营销顾问	ying xiao gu wen	42
+质管办	zhi guan ban	18
+质管部	zhi guan bu	19
+质管科	zhi guan ke	9
+质管主任	zhi guan zhu ren	15
+总裁	zong cai	50
+总经理	zong jing li	53
+组长	zu zhang	29

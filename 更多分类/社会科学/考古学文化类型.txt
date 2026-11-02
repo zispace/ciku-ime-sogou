@@ -1,0 +1,105 @@
+# 词库名称: 考古学文化类型
+# 词库分类: 社科类
+# 词库描述: 文物考古部门用的多点，因本人才疏学浅，敬请全国同行批评完善。另外有一些叫法不尽一致，以多数为准，如卡约文化，有书做卡窑文化。
+# 词条样例: 新石器时代考古、仰韶文化、龙山文化、四坝文化、安国类型
+# 解析词数: 98
+# 解析异常: 0
+
+阿拉沟类型	a la gou lei xing	41
+安国类型	an guo lei xing	80
+半坡类型	ban po lei xing	55
+半山类型	ban shan lei xing	89
+北辛文化	bei xin wen hua	21
+北阴阳营文化	bei yin yang ying wen hua	19
+察吾呼类型	cha wu hu lei xing	50
+察吾呼文化	cha wu hu wen hua	51
+柴窝堡类型	chai wo bao lei xing	40
+大地湾文化	da di wan wen hua	92
+大司空村类型	da si kong cun lei xing	9
+大汶口文化	da wen kou wen hua	74
+大溪类型	da xi lei xing	5
+大溪文化	da xi wen hua	63
+丁村文化	ding cun wen hua	76
+东下冯类型	dong xia feng lei xing	65
+二里头类型	er li tou lei xing	66
+二里头文化	er li tou wen hua	67
+凤鼻头文化	feng bi tou wen hua	16
+富河文化	fu he wen hua	14
+广富林文化	guang fu lin wen hua	57
+哈克文化	ha ke wen hua	28
+寒气沟类型	han qi gou lei xing	45
+河姆渡文化	he mu du wen hua	73
+横栏山文化	heng lan shan wen hua	78
+红山文化	hong shan wen hua	86
+后岗二期文化	hou gang er qi wen hua	68
+后冈类型	hou gang lei xing	7
+火烧沟文化	huo shao gou wen hua	81
+金牛山文化	jin niu shan wen hua	27
+旧石器时代考古	jiu shi qi shi dai kao gu	97
+喀格恰克类型	ka ge qia ke lei xing	42
+卡拉苏克文化	ka la su ke wen hua	32
+卡约文化	ka yue wen hua	82
+客省庄二期文化	ke sheng zhuang er qi wen hua	23
+克孜尔类型	ke zi er lei xing	48
+跨湖桥文化	kua hu qiao wen hua	59
+老官台文化	lao guan tai wen hua	93
+乐浪文化	le lang wen hua	3
+李家村文化	li jia cun wen hua	91
+良渚文化	liang zhu wen hua	79
+龙山文化	long shan wen hua	90
+马厂类型	ma chang lei xing	88
+马格德林文化	ma ge de lin wen hua	70
+马家浜文化	ma jia bang wen hua	60
+马家窑类型	ma jia yao lei xing	87
+马家窑文化	ma jia yao wen hua	94
+庙底沟二期文化	miao di gou er qi wen hua	24
+庙底沟类型	miao di gou lei xing	56
+莫斯特文化	mo si te wen hua	72
+南山类型	nan shan lei xing	33
+裴李岗文化	pei li gang wen hua	58
+秦王寨类型	qin wang zhai lei xing	10
+青莲岗文化	qing lian gang wen hua	25
+青龙泉三期文化	qing long quan san qi wen hua	20
+穷科克类型	qiong ke ke lei xing	36
+屈家岭文化	qu jia ling wen hua	62
+群巴克类型	qun ba ke lei xing	49
+三道海子类型	san dao hai zi lei xing	30
+三道海子文化	san dao hai zi wen hua	31
+三元宫类型	san yuan gong lei xing	4
+山背文化	shan bei wen hua	17
+上山文化	shang shan wen hua	61
+史家类型	shi jia lei xing	8
+石岭下类型	shi ling xia lei xing	53
+史前考古	shi qian kao gu	96
+石峡文化	shi xia wen hua	12
+四坝文化	si ba wen hua	83
+四道沟上层类型	si dao gou shang ceng lei xing	39
+四道沟下层文化	si dao gou xia ceng wen hua	29
+寺洼文化	si wa wen hua	85
+崧泽文化	song ze wen hua	18
+苏贝希类型	su bei xi lei xing	38
+苏贝希文化	su bei xi wen hua	44
+索墩布拉克类型	suo dun bu la ke lei xing	35
+索墩布拉克文化	suo dun bu la ke wen hua	37
+梭鲁特文化	suo lu te wen hua	71
+昙石山文化	tan shi shan wen hua	26
+陶寺类型	tao si lei xing	11
+王湾三期文化	wang wan san qi wen hua	69
+西团山文化	xi tuan shan wen hua	2
+西王村类型	xi wang cun lei xing	54
+夏家店下层文化	xia jia dian xia ceng wen hua	52
+下王岗类型	xia wang gang lei xing	6
+先商文化	xian shang wen hua	64
+小河沿文化	xiao he yan wen hua	13
+小南海文化	xiao nan hai wen hua	75
+辛店文化	xin dian wen hua	84
+新石器时代考古	xin shi qi shi dai kao gu	98
+新乐文化	xin yue wen hua	15
+新乐一期文化	xin yue yi qi wen hua	22
+焉不拉克类型	yan bu la ke lei xing	46
+焉不拉克文化	yan bu la ke wen hua	47
+洋海类型	yang hai lei xing	43
+仰韶文化	yang shao wen hua	95
+造律台类型	zao lv tai lei xing	1
+种羊场类型	zhong yang chang lei xing	34
+周口店文化	zhou kou dian wen hua	77

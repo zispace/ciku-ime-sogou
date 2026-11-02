@@ -1,0 +1,270 @@
+# 词库名称: 手机淘宝
+# 词库分类: 手机专用
+# 词库描述: 常用的淘宝用语，专门为手机用户制作。
+# 词条样例: 会员名、进销存、交易管理、冲钻、交易状态
+# 解析词数: 263
+# 解析异常: 0
+
+阿里软件	a li ruan jian	241
+阿里助手	a li zhu shou	92
+百团大战	bai tuan da zhan	72
+办公楼租售	ban gong lou zu shou	13
+办公设备	ban gong she bei	32
+帮贡	bang gong	166
+宝贝分类	bao bei fen lei	61
+宝贝描述	bao bei miao shu	60
+保健器械	bao jian qi xie	49
+包快	bao kuai	137
+包快递	bao kuai di	64
+包平邮	bao ping you	65
+包邮	bao you	66
+避孕用品	bi yun yong pin	17
+边锋棋牌	bian feng qi pai	207
+表面一致	biao mian yi zhi	87
+布艺	bu yi	51
+仓库里的宝贝	cang ku li de bao bei	133
+长途装潢	chang tu zhuang huang	34
+超级乐者	chao ji le zhe	194
+超级玩家	chao ji wan jia	164
+超级舞者	chao ji wu zhe	195
+成人用品	cheng ren yong pin	18
+诚信通	cheng xin tong	94
+承运单号	cheng yun dan hao	69
+承运公司	cheng yun gong si	70
+重复铺货	chong fu pu huo	85
+宠物挂机	chong wu gua ji	156
+宠物礼包	chong wu li bao	160
+宠物食品	chong wu shi pin	21
+宠物套餐	chong wu tao can	158
+宠物用品	chong wu yong pin	157
+宠物元宝	chong wu yuan bao	159
+冲钻	chong zuan	254
+橱窗推荐	chu chuang tui jian	102
+厨房餐饮	chu fang can yin	54
+出售中的宝贝	chu shou zhong de bao bei	131
+传奇	chuan qi	187
+传奇世界	chuan qi shi jie	216
+床上用品	chuang shang yong pin	53
+大唐豪侠	da tang hao xia	197
+代冲	dai chong	233
+代理服务器	dai li fu wu qi	219
+蛋糕配送	dan gao pei song	40
+单据打印	dan ju da yin	245
+登录密码	deng lu mi ma	90
+店标	dian biao	59
+电话灯	dian hua deng	82
+电脑软件	dian nao ruan jian	19
+电脑硬件	dian nao ying jian	46
+店铺街	dian pu jie	7
+店铺推荐	dian pu tui jian	101
+电子元件	dian zi yuan jian	47
+吊扣	diao kou	154
+二手闲置	er shou xian zhi	114
+二心	er xin	126
+二钻	er zuan	121
+发货单号	fa huo dan hao	71
+风火天地	feng huo tian di	75
+疯狂赛车	feng kuang sai che	211
+疯狂团购	feng kuang tuan gou	73
+付费通	fu fei tong	227
+服饰配件	fu shi pei jian	28
+改价	gai jia	143
+个人空间	ge ren kong jian	236
+隔日	ge ri	141
+工程音响	gong cheng yin xiang	14
+攻略秘籍	gong lue mi ji	149
+购物优惠券	gou wu you hui quan	37
+广告商品	guang gao shang pin	83
+海盗王	hai dao wang	178
+航海世纪	hang hai shi ji	180
+行会战争	hang hui zhan zheng	225
+浩方平台	hao fang ping tai	204
+护洗袋	hu xi dai	8
+换好评	huan hao ping	84
+回拨卡	hui bo ka	229
+会员名	hui yuan ming	253
+即时到账	ji shi dao zhang	139
+激战	ji zhan	201
+家庭影院	jia ting ying yuan	15
+假一赔三	jia yi pei san	4
+家用电器	jia yong dian qi	50
+见面交易	jian mian jiao yi	56
+剑侠情缘	jian xia qing yuan	193
+交易管理	jiao yi guan li	257
+交易状态	jiao yi zhuang tai	252
+进销存	jin xiao cun	247
+金庸群侠传	jin yong qun xia zhuan	183
+竞价排名	jing jia pai ming	80
+竞拍	jing pai	128
+久游游戏劲舞团	jiu you you xi jing wu tuan	196
+居家日用	ju jia ri yong	55
+卡密	ka mi	235
+靠垫	kao dian	52
+口碑网	kou bei wang	98
+快乐西游	kuai le xi you	200
+快邮	kuai you	100
+揽活	lan huo	145
+篮球彩	lan qiu cai	93
+流行首饰	liu xing shou shi	31
+龙与地下城	long yu di xia cheng	214
+卖出交易	mai chu jiao yi	255
+买入交易	mai ru jiao yi	256
+美服	mei fu	223
+美容健身卡	mei rong jian shen ka	36
+美体	mei ti	29
+梦幻国度	meng huan guo du	215
+密宝	mi bao	155
+密传	mi zhuan	185
+免邮费	mian you fei	138
+魔豆宝宝	mo dou bao bao	136
+魔力宝贝	mo li bao bei	177
+母婴	mu ying	112
+母婴用品	mu ying yong pin	26
+内测帐号	nei ce zhang hao	168
+内衣盒	nei yi he	12
+欧服	ou fu	222
+排列三	pai lie san	109
+排列五	pai lie wu	108
+拍买	pai mai	134
+跑环	pao huan	165
+批量操作	pi liang cao zuo	246
+品牌商场	pin pai shang chang	115
+拼装	pin zhuang	152
+评价语	ping jia yu	144
+破天一剑	po tian yi jian	176
+铺货	pu huo	86
+起点中文	qi dian zhong wen	205
+奇迹世界	qi ji shi jie	199
+气泡膜	qi pao mo	62
+七天退换	qi tian tui huan	5
+七星彩	qi xing cai	107
+亲子装	qin zi zhuang	23
+情趣内衣	qing qu nei yi	16
+全球购	quan qiu gou	113
+热血传奇	re xue chuan qi	217
+热血江湖	re xue jiang hu	190
+热血英豪	re xue ying hao	210
+任选九场	ren xuan jiu chang	105
+日服	ri fu	221
+如实描述	ru shi miao shu	6
+瑞士军刀	rui shi jun dao	22
+三国豪侠传	san guo hao xia zhuan	208
+三国群英传	san guo qun ying zhuan	186
+三心	san xin	125
+三钻	san zuan	120
+杀毒卡	sha du ka	146
+晒衣篮	shai yi lan	10
+闪电发货	shan dian fa huo	3
+商盟	shang meng	240
+商品名称	shang pin ming cheng	251
+盛大点击书	sheng da dian ji shu	203
+盛大富翁	sheng da fu weng	202
+盛大游戏	sheng da you xi	218
+胜负彩	sheng fu cai	106
+实名认证	shi ming ren zheng	88
+时尚饰品	shi shang shi pin	30
+时时彩	shi shi cai	111
+时时乐	shi shi le	110
+实物卡	shi wu ka	234
+师爷府	shi ye fu	74
+数据包	shu ju bao	140
+数码配件	shu ma pei jian	48
+数字证书	shu zi zheng shu	260
+丝路传说	si lu chuan shuo	188
+四心	si xin	124
+四钻	si zuan	119
+台式整机	tai shi zheng ji	45
+搪胶公仔	tang jiao gong zai	151
+淘宝大学	tao bao da xue	243
+淘宝店小二	tao bao dian xiao er	68
+淘宝集市	tao bao ji shi	117
+淘宝商城	tao bao shang cheng	116
+淘宝商盟	tao bao shang meng	67
+淘宝旺旺	tao bao wang wang	135
+淘宝助理	tao bao zhu li	130
+淘友	tao you	103
+淘友互助吧	tao you hu zhu ba	78
+特卖汇	te mai hui	1
+天天快递	tian tian kuai di	230
+同城交易	tong cheng jiao yi	57
+图形冲印	tu xing chong yin	43
+推广位	tui guang wei	97
+推荐位	tui jian wei	238
+推荐物流	tui jian wu liu	239
+吞食天地	tun shi tian di	175
+外服游戏	wai fu you xi	226
+完美世界	wan mei shi jie	189
+网店版	wang dian ban	249
+网店服务	wang dian fu wu	33
+网络电话卡	wang luo dian hua ka	228
+网络服务	wang luo fu wu	20
+网络设备	wang luo she bei	44
+旺铺	wang pu	237
+网商	wang shang	91
+旺旺大本营	wang wang da ben ying	77
+旺旺群	wang wang qun	95
+网易游戏梦幻西游	wang yi you xi meng huan xi you	198
+我是买家	wo shi mai jia	259
+我是卖家	wo shi mai jia	258
+武林外史	wu lin wai shi	209
+五心	wu xin	123
+五钻	wu zuan	118
+洗衣袋	xi yi dai	11
+鲜花速递	xian hua su di	41
+仙境传说	xian jing chuan shuo	213
+仙侣奇缘	xian lv qi yuan	191
+先行赔付	xian xing pei fu	81
+消保	xiao bao	242
+消费者保障计划	xiao fei zhe bao zhang ji hua	250
+小时卡	xiao shi ka	172
+鞋帽	xie mao	153
+新石器时代	xin shi qi shi dai	192
+新手卡	xin shou ka	173
+新手帐号	xin shou zhang hao	167
+信用炒作	xin yong chao zuo	99
+星战前夜	xing zhan qian ye	224
+修改价格	xiu gai jia ge	261
+修改评价	xiu gai ping jia	262
+虚拟商品	xu ni shang pin	42
+铉铃	xuan ling	161
+学习卡	xue xi ka	147
+雅虎直通车	ya hu zhi tong che	248
+移动联通充值中心	yi dong lian tong chong zhi zhong xin	35
+已卖出的宝贝	yi mai chu de bao bei	132
+倚天	yi tian	179
+一通	yi tong	232
+一钻	yi zuan	122
+银锭	yin ding	169
+音像	yin xiang	150
+婴儿服	ying er fu	24
+英雄年代	ying xiong nian dai	212
+英雄王座	ying xiong wang zuo	184
+邮宝	you bao	76
+邮币	you bi	38
+游戏茶苑	you xi cha yuan	206
+游戏辅助卡	you xi fu zhu ka	170
+游戏卡	you xi ka	148
+园艺花艺	yuan yi hua yi	39
+韵达	yun da	231
+孕妇装	yun fu zhuang	25
+脏衣篮	zang yi lan	9
+增值服务	zeng zhi fu wu	162
+战国英雄	zhan guo ying xiong	174
+帐户充值	zhang hu chong zhi	244
+招财进宝	zhao cai jin bao	79
+真封神	zhen feng shen	181
+正品保障	zheng pin bao zhang	2
+支付宝卡通	zhi fu bao ka tong	129
+支付卡	zhi fu ka	96
+支付密码	zhi fu mi ma	89
+中评	zhong ping	263
+周卡	zhou ka	171
+周末疯狂购	zhou mo feng kuang gou	127
+装备道具	zhuang bei dao ju	220
+卓越之剑	zhuo yue zhi jian	182
+滋补品	zi bu pin	27
+自动发货	zi dong fa huo	142
+自封袋	zi feng dai	63
+自取	zi qu	58
+紫钻	zi zuan	163
+足彩单场	zu cai dan chang	104

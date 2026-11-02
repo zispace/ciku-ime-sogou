@@ -1,0 +1,116 @@
+# 词库名称: 光通讯
+# 词库分类: 通信与无线电
+# 词库描述: 光通讯词库
+# 词条样例: 端面、插回损、单模、多模、研磨、中心胶
+# 解析词数: 109
+# 解析异常: 0
+
+报废	bao fei	16
+剥纤	bo xian	89
+剥线	bo xian	88
+不合格	bu he ge	19
+不良品	bu liang pin	8
+擦拭棒	ca shi bang	86
+参数	can shu	21
+测试	ce shi	107
+插拔寿命	cha ba shou ming	59
+插回损	cha hui sun	106
+插入损耗	cha ru sun hao	105
+插损曲线	cha sun qu xian	29
+插芯	cha xin	92
+穿散件	chuan san jian	103
+带状	dai zhuang	38
+单模	dan mo	100
+单芯	dan xin	41
+点胶	dian jiao	93
+顶点偏移	ding dian pian yi	23
+度角	du jiao	80
+端面	duan mian	109
+端面检测仪	duan mian jian ce yi	25
+对接	dui jie	34
+多模	duo mo	99
+返工	fan gong	18
+反射	fan she	31
+返修	fan xiu	17
+防尘帽	fang chen mao	54
+芳纶	fang lun	43
+干涉	gan she	108
+干涉仪	gan she yi	26
+高低温	gao di wen	62
+工单	gong dan	5
+公头	gong tou	36
+工艺文件	gong yi wen jian	1
+固化	gu hua	94
+光功率计	guang gong lv ji	28
+光纤断裂	guang xian duan lie	79
+光纤高度	guang xian gao du	22
+光纤跳线	guang xian tiao xian	102
+光纤弯曲	guang xian wan qu	69
+光源	guang yuan	27
+规格书	gui ge shu	3
+合格判定	he ge pan ding	20
+黑点	hei dian	75
+宏弯	hong wan	67
+护套	hu tao	50
+划痕	hua hen	76
+回波损耗	hui bo sun hao	104
+回损曲线	hui sun qu xian	30
+极性	ji xing	37
+加强件	jia qiang jian	45
+检验标准	jian yan biao zhun	2
+角度	jiao du	81
+胶渍	jiao zi	72
+金属尾柄	jin shu wei bing	55
+紧套	jin tao	48
+酒精	jiu jing	85
+凯夫拉	kai fu la	44
+抗拉	kang la	66
+抗弯折	kang wan zhe	65
+拉伸测试	la shen ce shi	64
+老化	lao hua	60
+连接器	lian jie qi	58
+良率	liang lv	11
+母头	mu tou	35
+耦合	ou he	33
+批次	pi ci	7
+偏心	pian xin	82
+气泡	qi pao	73
+清洁	qing jie	87
+曲率半径	qu lv ban jing	24
+缺胶	que jiao	71
+缺陷	que xian	9
+热缩管	re suo guan	52
+散件	san jian	57
+首件	shou jian	15
+束管	shu guan	46
+束状	shu zhuang	39
+衰耗	shuai hao	32
+双芯	shuang xin	40
+水晶头	shui jing tou	42
+松套	song tao	47
+陶瓷插芯	tao ci cha xin	56
+套管	tao guan	91
+同心度	tong xin du	83
+外被	wai bei	51
+微弯	wei wan	68
+尾纤	wei xian	101
+无尘布	wu chen bu	84
+物料	wu liao	4
+线径	xian jing	49
+线卡	xian ka	53
+纤芯裸露	xian xin luo lu	78
+巡检	xun jian	14
+压痕	ya hen	77
+压接	ya jie	90
+研磨	yan mo	98
+研磨盘	yan mo pan	97
+研磨片	yan mo pian	96
+盐雾	yan wu	61
+摇摆测试	yao bai ce shi	63
+溢胶	yi jiao	70
+脏污	zang wu	74
+质检	zhi jian	12
+直通率	zhi tong lv	10
+终检	zhong jian	13
+中心胶	zhong xin jiao	95
+追溯	zhui su	6

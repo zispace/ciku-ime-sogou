@@ -1,0 +1,143 @@
+# 词库名称: linux少量术语
+# 词库分类: 软件
+# 词库描述: 由于太多英文了，而本人对linux也不是很了解，希望大家多多添加。
+# 词条样例: 帐户名称、窗口管理器、归档文件、后台进程、柱面、客户
+# 解析词数: 136
+# 解析异常: 0
+
+保护成员	bao hu cheng yuan	2
+编程	bian cheng	67
+编译	bian yi	119
+编译器	bian yi qi	117
+编译型语言	bian yi xing yu yan	118
+标记	biao ji	41
+操作员	cao zuo yuan	58
+插件	cha jian	22
+查找标示符	cha zhao biao shi fu	17
+超级用户	chao ji yong hu	47
+超文本标记语言	chao wen ben biao ji yu yan	93
+超文本传输协议	chao wen ben chuan shu xie yi	92
+重定向符号	chong ding xiang fu hao	60
+窗口	chuang kou	57
+窗口构件	chuang kou gou jian	30
+窗口管理器	chuang kou guan li qi	134
+磁带归档	ci dai gui dang	40
+磁头	ci tou	124
+大端序	da duan xu	10
+独立	du li	65
+队列	dui lie	62
+对齐	dui qi	12
+多任务	duo ren wu	97
+多线程	duo xian cheng	96
+多用途因特网邮件交换	duo yong tu yin te wang you jian jiao huan	101
+二进制文件	er jin zhi wen jian	130
+分发版	fen fa ban	112
+分区	fen qu	81
+分时	fen shi	35
+封装器	feng zhuang qi	27
+符号链接	fu hao lian jie	44
+附加符号	fu jia fu hao	133
+高质量保密程序	gao zhi liang bao mi cheng xu	75
+公共成员	gong gong cheng yuan	3
+公共网关接口	gong gong wang guan jie kou	126
+公共域	gong gong yu	80
+共享软件	gong xiang ruan jian	52
+公钥加密	gong yue jia mi	68
+工作目录	gong zuo mu lu	29
+工作区	gong zuo qu	28
+挂载	gua zai	98
+挂装	gua zhuang	99
+管道符号	guan dao fu hao	74
+管理器	guan li qi	55
+归档文件	gui dang wen jian	132
+过滤器	guo lv qi	111
+后台进程	hou tai jin cheng	131
+会话	hui hua	53
+继承	ji cheng	5
+记录日志	ji lu ri zhi	105
+机器人	ji qi ren	128
+架构	jia gou	21
+假脱机	jia tuo ji	51
+脚本	jiao ben	54
+交换	jiao huan	46
+交换空间	jiao huan kong jian	45
+结构化查询语言	jie gou hua cha xun yu yan	50
+界面	jie mian	18
+解释型语言	jie shi xing yu yan	107
+进程	jin cheng	69
+开发工具箱	kai fa gong ju xiang	91
+开放软件	kai fang ruan jian	100
+开放声音系统	kai fang sheng yin xi tong	87
+开放图形库	kai fang tu xing ku	102
+开放源码	kai fang yuan ma	88
+开放源码软件	kai fang yuan ma ruan jian	86
+可插入的认证模块	ke cha ru de ren zheng mo kuai	83
+客户	ke hu	122
+可扩展标记语言	ke kuo zhan biao ji yu yan	24
+可扩展超文本标记语言	ke kuo zhan chao wen ben biao ji yu yan	25
+可移植	ke yi zhi	72
+可移植操作系统接口	ke yi zhi cao zuo xi tong jie kou	71
+可移植文档格式	ke yi zhi wen dang ge shi	78
+控制台应用程序	kong zhi tai ying yong cheng xu	116
+类成员	lei cheng yuan	7
+类成员函数	lei cheng yuan han shu	6
+廉价磁盘	lian jia ci pan	64
+面板	mian ban	82
+面向对象	mian xiang dui xiang	89
+命令行界面	ming ling hang jie mian	120
+内核	nei he	104
+前台进程	qian tai jin cheng	109
+区域	qu yu	23
+全局正则表达式	quan ju zheng ze biao da shi	108
+权限	quan xian	76
+群集	qun ji	121
+日志记录	ri zhi ji lu	106
+日志文件系统	ri zhi wen jian xi tong	90
+软件包	ruan jian bao	56
+软件分发版	ruan jian fen fa ban	127
+扇区	shan qu	123
+设备驱动程序	she bei qu dong cheng xu	113
+设备冗余阵列	she bei rong yu zhen lie	63
+实用摘录与报告语言	shi yong zhai lu yu bao gao yu yan	77
+守护程序	shou hu cheng xu	115
+私有成员	si you cheng yuan	4
+所有者	suo you zhe	85
+同步	tong bu	43
+网络编程	wang luo bian cheng	20
+网络文件系统	wang luo wen jian xi tong	95
+伪代码	wei dai ma	84
+文本编辑器	wen ben bian ji qi	39
+文本格式化程序	wen ben ge shi hua cheng xu	38
+文件系统	wen jian xi tong	110
+系统编程	xi tong bian cheng	19
+系统日志	xi tong ri zhi	42
+线程	xian cheng	36
+显示管理器	xian shi guan li qi	26
+小端序	xiao duan xu	9
+小型文件传送协议	xiao xing wen jian chuan song xie yi	37
+新手	xin shou	94
+修订控制系统	xiu ding kong zhi xi tong	61
+虚拟机	xu ni ji	33
+虚拟内存	xu ni nei cun	32
+虚拟现实建模语言	xu ni xian shi jian mo yu yan	31
+虚拟桌面	xu ni zhuo mian	34
+移植	yi zhi	73
+引导盘	yin dao pan	129
+隐写术	yin xie shu	49
+用户界面	yong hu jie mian	135
+语法高亮	yu fa gao liang	13
+语言	yu yan	66
+远程文件共享	yuan cheng wen jian gong xiang	59
+源代码	yuan dai ma	70
+帐户名称	zhang hu ming cheng	136
+整数排序	zheng shu pai xu	1
+柱面	zhu mian	125
+注释	zhu shi	16
+主引导记录	zhu yin dao ji lu	103
+桌面	zhuo mian	114
+自动补全	zi dong bu quan	8
+自动换行	zi dong huan hang	14
+自动缩进	zi dong suo jin	15
+字符串	zi fu chuan	48
+字节序	zi jie xu	11
+字体	zi ti	79

@@ -1,0 +1,43 @@
+# 词库名称: 铆钉模具词
+# 词库分类: 机械工程
+# 词库描述: 网上用户的铆钉模具词
+# 词条样例: 钨钢套片、钨钢二冲、顶针、一冲、剪刀
+# 解析词数: 36
+# 解析异常: 0
+
+包二冲	bao er chong	22
+沉头模具	chen tou mu ju	25
+冲头	chong tou	20
+顶针	ding zhen	31
+二冲	er chong	23
+翻边模具	fan bian mu ju	2
+反口攻	fan kou gong	1
+改模	gai mo	29
+活动冲	huo dong chong	3
+夹料刀	jia liao dao	8
+剪刀	jian dao	21
+六角	liu jiao	11
+铆钉铆钉	mao ding mao ding	36
+模壳	mo ke	6
+模套	mo tao	5
+模芯	mo xin	7
+内六角	nei liu jiao	10
+平头	ping tou	13
+全钨钢上冲	quan wu gang shang chong	17
+上冲	shang chong	9
+束尾模	shu wei mo	14
+缩尾模	suo wei mo	16
+台阶模具	tai jie mu ju	26
+套片	tao pian	4
+头模	tou mo	24
+钨钢	wu gang	35
+钨钢二冲	wu gang er chong	32
+钨钢套片	wu gang tao pian	33
+钨钢针	wu gang zhen	34
+下冲挖头型	xia chong wa tou xing	15
+线模	xian mo	19
+一冲	yi chong	30
+一冲后垫	yi chong hou dian	18
+圆头	yuan tou	12
+主模	zhu mo	28
+子钉模	zi ding mo	27

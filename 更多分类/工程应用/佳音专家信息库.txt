@@ -1,0 +1,264 @@
+# 词库名称: 佳音专家信息库
+# 词库分类: 建筑
+# 词库描述: 佳音专家信息库（姓名）
+# 词条样例: 石程云、赵家平、贾永霞、那红、赵新华、陈会平
+# 解析词数: 257
+# 解析异常: 0
+
+白景兴	bai jing xing	102
+鲍德庆	bao de qing	138
+蔡立冬	cai li dong	204
+曹诗绵	cao shi mian	237
+柴爱君	chai ai jun	83
+陈改印	chen gai yin	243
+陈海燕	chen hai yan	167
+陈会平	chen hui ping	241
+陈君	chen jun	61
+陈莉	chen li	117
+陈敏	chen min	31
+陈萍	chen ping	177
+陈宇然	chen yu ran	173
+褚玉芬	chu yu fen	211
+崔利晨	cui li chen	27
+邓阜安	deng fu an	123
+邸学梅	di xue mei	37
+董伟义	dong wei yi	198
+董文玲	dong wen ling	210
+董晓华	dong xiao hua	35
+董研	dong yan	62
+董哲	dong zhe	77
+范大海	fan da hai	3
+冯东梅	feng dong mei	116
+封连	feng lian	33
+冯亚娟	feng ya juan	6
+冯玉岩	feng yu yan	216
+高爱斌	gao ai bin	178
+高宝升	gao bao sheng	143
+高爽	gao shuang	217
+高艳卉	gao yan hui	234
+葛艳清	ge yan qing	164
+耿岚	geng lan	44
+巩士久	gong shi jiu	129
+龚学勤	gong xue qin	156
+关洪学	guan hong xue	36
+关洪竺	guan hong zhu	166
+关建军	guan jian jun	194
+管尚荣	guan shang rong	150
+管新	guan xin	49
+关晏忠	guan yan zhong	180
+果辉	guo hui	110
+郭万春	guo wan chun	1
+韩文生	han wen sheng	245
+韩占武	han zhan wu	32
+贺德亮	he de liang	75
+洪岩	hong yan	252
+侯鸿达	hou hong da	112
+侯永强	hou yong qiang	11
+候振纯	hou zhen chun	159
+胡亚丁	hu ya ding	98
+霍西岭	huo xi ling	222
+贾淑华	jia shu hua	206
+贾永霞	jia yong xia	250
+姜超亚	jiang chao ya	174
+江福群	jiang fu qun	154
+姜伟	jiang wei	160
+金剑	jin jian	142
+阚宏	kan hong	133
+康威武	kang wei wu	197
+孔繁丽	kong fan li	235
+李彬	li bin	239
+李春新	li chun xin	39
+李放	li fang	93
+李福明	li fu ming	69
+李革新	li ge xin	81
+李桂英	li gui ying	191
+李宏	li hong	56
+李宏哲	li hong zhe	168
+李荠	li ji	236
+李健美	li jian mei	187
+李来军	li lai jun	223
+李利	li li	70
+李丽红	li li hong	251
+李丽军	li li jun	221
+李敏静	li min jing	190
+李明新	li ming xin	87
+李平	li ping	192
+李乾夫	li qian fu	76
+李树君	li shu jun	48
+李淑云	li shu yun	195
+李彤	li tong	73
+李秀娟	li xiu juan	113
+李义	li yi	193
+李玉梅	li yu mei	163
+李玉清	li yu qing	184
+李玉霞	li yu xia	131
+李志国	li zhi guo	136
+李治中	li zhi zhong	212
+林桂英	lin gui ying	189
+林玉春	lin yu chun	78
+刘宝军	liu bao jun	63
+刘成丹	liu cheng dan	8
+刘飞	liu fei	188
+刘国平	liu guo ping	97
+刘辉	liu hui	60
+刘曼曼	liu man man	103
+刘胜永	liu sheng yong	55
+刘书贤	liu shu xian	9
+刘晓钟	liu xiao zhong	202
+刘亚萍	liu ya ping	46
+刘延	liu yan	121
+刘勇	liu yong	247
+陆军	lu jun	74
+卢立新	lu li xin	45
+路文杰	lu wen jie	149
+马浩苒	ma hao ran	40
+马俊杰	ma jun jie	176
+马正良	ma zheng liang	200
+孟凡尊	meng fan zun	196
+孟桂兰	meng gui lan	58
+穆丽微	mu li wei	53
+那红	na hong	248
+倪宝珠	ni bao zhu	19
+倪贺明	ni he ming	124
+牛志春	niu zhi chun	181
+蒲永生	pu yong sheng	43
+齐晓芬	qi xiao fen	16
+齐玉春	qi yu chun	227
+钱伟	qian wei	41
+秦明霞	qin ming xia	34
+任素伟	ren su wei	18
+任义	ren yi	86
+荣海文	rong hai wen	114
+荣姝	rong shu	24
+山巍	shan wei	90
+石程云	shi cheng yun	257
+石宏	shi hong	228
+宋金英	song jin ying	38
+宋立君	song li jun	224
+苏东红	su dong hong	208
+苏永清	su yong qing	22
+隋涛	sui tao	29
+孙成林	sun cheng lin	20
+孙冬松	sun dong song	144
+孙丽萍	sun li ping	52
+孙学新	sun xue xin	175
+邰振河	tai zhen he	253
+谭国政	tan guo zheng	209
+唐家伟	tang jia wei	231
+汤天宝	tang tian bao	213
+唐秀坤	tang xiu kun	107
+滕险峰	teng xian feng	67
+田砚红	tian yan hong	30
+佟洁	tong jie	66
+佟琳	tong lin	185
+王安	wang an	214
+王超	wang chao	91
+王春惠	wang chun hui	85
+王冬梅	wang dong mei	111
+王凤山	wang feng shan	127
+王福庆	wang fu qing	84
+王皓	wang hao	5
+王宏旭	wang hong xu	151
+王红玉	wang hong yu	95
+王鸿治	wang hong zhi	54
+王辉	wang hui	122
+王健	wang jian	115
+王巨才	wang ju cai	68
+王明梅	wang ming mei	89
+王青山	wang qing shan	179
+王荣富	wang rong fu	119
+王书贤	wang shu xian	72
+王伟	wang wei	172
+王薇	wang wei	170
+王文烈	wang wen lie	128
+王晓峰	wang xiao feng	182
+王晓旭	wang xiao xu	141
+王学东	wang xue dong	109
+王艳	wang yan	82
+王占洪	wang zhan hong	64
+王志宏	wang zhi hong	106
+王志杰	wang zhi jie	42
+魏晶	wei jing	88
+文普兴	wen pu xing	229
+吴树金	wu shu jin	232
+吴卫东	wu wei dong	157
+吴兴文	wu xing wen	146
+夏冬	xia dong	134
+肖亘宇	xiao gen yu	219
+肖利萍	xiao li ping	10
+谢兵	xie bing	2
+邢宪忠	xing xian zhong	203
+修平	xiu ping	225
+徐静	xu jing	71
+徐景华	xu jing hua	132
+徐亚君	xu ya jun	230
+薛志忠	xue zhi zhong	139
+鄢德阜	yan de fu	148
+闫立光	yan li guang	254
+闫宁	yan ning	80
+杨柏林	yang bo lin	101
+杨成杰	yang cheng jie	59
+杨春山	yang chun shan	105
+杨红莉	yang hong li	153
+扬继春	yang ji chun	51
+杨铁鹏	yang tie peng	147
+杨伟	yang wei	13
+杨晓红	yang xiao hong	249
+杨志鸿	yang zhi hong	215
+杨茁	yang zhuo	218
+姚笛	yao di	171
+姚雅平	yao ya ping	120
+于宝昌	yu bao chang	125
+于波	yu bo	14
+尉迟光	yu chi guang	28
+于世阳	yu shi yang	207
+袁家呜	yuan jia wu	25
+翟国端	zhai guo duan	162
+战新	zhan xin	161
+张彬	zhang bin	7
+张成	zhang cheng	226
+张春华	zhang chun hua	17
+张春芝	zhang chun zhi	108
+张福聚	zhang fu ju	155
+张宏	zhang hong	238
+张辉	zhang hui	94
+张健	zhang jian	47
+张景泰	zhang jing tai	158
+张立东	zhang li dong	220
+张美光	zhang mei guang	92
+张敏	zhang min	23
+张俏梅	zhang qiao mei	240
+张瑞君	zhang rui jun	145
+张汀	zhang ting	255
+张希颖	zhang xi ying	183
+张向东	zhang xiang dong	15
+张孝伟	zhang xiao wei	165
+张旭升	zhang xu sheng	96
+张寅初	zhang yin chu	246
+张永光	zhang yong guang	137
+张禹	zhang yu	233
+张宇明	zhang yu ming	169
+张志臣	zhang zhi chen	79
+张志红	zhang zhi hong	104
+张子强	zhang zi qiang	21
+赵丹巍	zhao dan wei	201
+赵峰	zhao feng	26
+赵汉东	zhao han dong	118
+赵洪珍	zhao hong zhen	99
+赵焕江	zhao huan jiang	50
+赵家平	zhao jia ping	256
+赵建	zhao jian	242
+赵力群	zhao li qun	65
+赵秋萍	zhao qiu ping	130
+赵新华	zhao xin hua	244
+郑福文	zheng fu wen	205
+郑连宏	zheng lian hong	4
+郑晓军	zheng xiao jun	140
+郑雪梅	zheng xue mei	152
+周晓喻	zhou xiao yu	100
+周永勤	zhou yong qin	57
+周云	zhou yun	126
+朱春山	zhu chun shan	199
+朱东星	zhu dong xing	186
+朱学礼	zhu xue li	135
+朱忆鲁	zhu yi lu	12

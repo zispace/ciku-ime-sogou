@@ -1,0 +1,517 @@
+# 词库名称: Central
+# 词库分类: 交通运输物流
+# 词库描述: stow
+# 词条样例: 呼号、船籍港、排水量、型深、艏吃水、艉吃水
+# 解析词数: 510
+# 解析异常: 0
+
+阿布扎比港	a bu zha bi gang	14
+爱丁堡港	ai ding bao gang	11
+岸桥	an qiao	145
+安全管理证书	an quan guan li zheng shu	38
+安全技术说明书	an quan ji shu shuo ming shu	168
+巴生港	ba sheng gang	16
+班轮条款	ban lun tiao kuan	92
+绑扎	bang za	386
+绑扎方案	bang za fang an	374
+绑扎物	bang za wu	385
+爆舱	bao cang	405
+报关	bao guan	239
+报关费	bao guan fei	184
+报关行	bao guan hang	238
+保函	bao han	243
+报文	bao wen	387
+保温箱	bao wen xiang	359
+保险金	bao xian jin	182
+包装类别	bao zhuang lei bie	169
+贝位	bei wei	418
+贝位图	bei wei tu	413
+编号	bian hao	507
+边检	bian jian	108
+标准箱	biao zhun xiang	371
+泊位	bo wei	148
+不分货类	bu fen huo lei	89
+不记名提单	bu ji ming ti dan	263
+不清洁提单	bu qing jie ti dan	265
+舱单	cang dan	252
+舱盖	cang gai	446
+舱内负荷	cang nei fu he	380
+舱位互换	cang wei hu huan	410
+舱位买断协议	cang wei mai duan xie yi	3
+操作代理	cao zuo dai li	115
+操作费	cao zuo fei	208
+层位	ceng wei	416
+层重限制	ceng zhong xian zhi	382
+叉车	cha che	142
+拆箱	chai xiang	321
+产地证	chan di zheng	242
+产品相符证明书	chan pin xiang fu zheng ming shu	85
+场到场	chang dao chang	75
+场到门	chang dao men	73
+场到站	chang dao zhan	68
+长吨	chang dun	29
+常见英文缩写	chang jian ying wen suo xie	4
+场桥	chang qiao	144
+常数	chang shu	488
+场站收据	chang zhan shou ju	245
+超长附加费	chao chang fu jia fei	378
+超期堆存费	chao qi dui cun fei	337
+潮汐	chao xi	119
+潮汐窗口	chao xi chuang kou	118
+超重附加费	chao zhong fu jia fei	379
+衬垫	chen dian	375
+成本保险费加运费	cheng ben bao xian fei jia yun fei	99
+成本加运费	cheng ben jia yun fei	100
+承运人	cheng yun ren	55
+吃水	chi shui	495
+吃水差	chi shui cha	492
+吃水限制	chi shui xian zhi	120
+尺箱	chi xiang	370
+尺箱当量	chi xiang dang liang	33
+出口管制	chu kou guan zhi	153
+初稳性高度	chu wen xing gao du	481
+船边交货	chuan bian jiao huo	96
+船舶代理	chuan bo dai li	116
+船舶代理费	chuan bo dai li fei	197
+船舶共享协议	chuan bo gong xiang xie yi	409
+船舶进出港申报	chuan bo jin chu gang shen bao	232
+船舶留置权	chuan bo liu zhi quan	47
+船舶碰撞	chuan bo peng zhuang	53
+船舶与船舶参数	chuan bo yu chuan bo can shu	510
+船吊	chuan diao	447
+船东代理	chuan dong dai li	113
+船东互保协会	chuan dong hu bao xie hui	50
+船东提单	chuan dong ti dan	256
+船方不承担装船费	chuan fang bu cheng dan zhuang chuan fei	95
+船方不承担装卸费	chuan fang bu cheng dan zhuang xie fei	94
+船方不承担装卸及理舱费	chuan fang bu cheng dan zhuang xie ji li cang fei	93
+船公司箱	chuan gong si xiang	357
+船籍港	chuan ji gang	504
+船级社	chuan ji she	438
+船级证书	chuan ji zheng shu	437
+船宽	chuan kuan	497
+船名	chuan ming	509
+船旗	chuan qi	505
+船期表	chuan qi biao	309
+船旗国	chuan qi guo	41
+船旗国监督	chuan qi guo jian du	434
+船期延误	chuan qi yan wu	289
+船期与航线	chuan qi yu hang xian	310
+船上剩余量	chuan shang sheng yu liang	406
+船体强度	chuan ti qiang du	465
+垂线间长	chui xian jian chang	498
+垂向重心	chui xiang zhong xin	475
+大副收据	da fu shou ju	246
+大陆桥	da lu qiao	281
+代理费	dai li fei	209
+待装载余额	dai zhuang zai yu e	407
+担保书	dan bao shu	46
+单层堆叠	dan ceng dui die	324
+单独海损	dan du hai sun	191
+单位与换算	dan wei yu huan suan	34
+单证与文件	dan zheng yu wen jian	271
+到达港	dao da gang	303
+到付运费	dao fu yun fei	224
+倒签提单	dao qian ti dan	261
+倒箱	dao xiang	403
+低硫附加费	di liu fu jia fei	220
+低硫燃油	di liu ran you	450
+电放	dian fang	267
+电放费	dian fang fei	186
+电子海图显示与信息系统	dian zi hai tu xian shi yu xin xi xi tong	427
+电子货物跟踪单	dian zi huo wu gen zong dan	237
+电子数据交换	dian zi shu ju jiao huan	233
+吊上吊下	diao shang diao xia	326
+订舱	ding cang	63
+订舱代理	ding cang dai li	114
+订舱单	ding cang dan	249
+订舱号码	ding cang hao ma	62
+订舱佣金	ding cang yong jin	179
+东海岸线	dong hai an xian	6
+冬季载重线	dong ji zai zhong xian	485
+动稳性	dong wen xing	472
+短驳费	duan bo fei	189
+短吨	duan dun	28
+堆场	dui chang	129
+堆场附加费	dui chang fu jia fei	204
+堆存	dui cun	131
+堆高机	dui gao ji	141
+堆重限制	dui zhong xian zhi	383
+法律与海事	fa lv yu hai shi	57
+发票	fa piao	240
+法遵	fa zun	155
+翻舱	fan cang	402
+反贿赂	fan hui lu	152
+泛太平洋西向运费同盟	fan tai ping yang xi xiang yun fei tong meng	279
+防污染设备	fang wu ran she bei	165
+放箱	fang xiang	344
+费用与附加费	fei yong yu fu jia fei	227
+分港分区	fen gang fen qu	391
+分运单	fen yun dan	254
+丰沙尔港	feng sha er gang	13
+封条费	feng tiao fei	210
+副本提单	fu ben ti dan	259
+服务航速	fu wu hang su	458
+浮心	fu xin	478
+复原力臂	fu yuan li bi	474
+改单费	gai dan fei	185
+干舷	gan xian	483
+港口	gang kou	150
+港口代码与航线代码	gang kou dai ma yu hang xian dai ma	24
+港口国	gang kou guo	40
+港口国监督	gang kou guo jian du	435
+港口使费	gang kou shi fei	202
+港口拥挤附加费	gang kou yong ji fu jia fei	216
+港口与码头	gang kou yu ma tou	151
+高柜	gao gui	368
+隔离表	ge li biao	171
+隔票	ge piao	376
+工厂交货	gong chang jiao huo	104
+公吨	gong dun	30
+共同海损	gong tong hai sun	192
+供箱率	gong xiang lv	315
+估价和原产地联合证明书	gu jia he yuan chan di lian he zheng ming shu	86
+挂靠港	gua kao gang	307
+挂靠顺序	gua kao shun xu	306
+挂衣箱	gua yi xiang	360
+罐式箱	guan shi xiang	363
+广州南沙港	guang zhou nan sha gang	22
+广州南沙港内部代码	guang zhou nan sha gang nei bu dai ma	21
+柜损责任	gui sun ze ren	334
+滚装	gun zhuang	325
+国际安全管理规则	guo ji an quan guan li gui ze	433
+国际船舶保安证书	guo ji chuan bo bao an zheng shu	37
+国际船舶和港口设施保安规则	guo ji chuan bo he gang kou she shi bao an gui ze	432
+国际防油污证书	guo ji fang you wu zheng shu	164
+国际防止船舶造成污染公约	guo ji fang zhi chuan bo zao cheng wu ran gong yue	161
+国际海上人命安全公约	guo ji hai shang ren ming an quan gong yue	162
+国际海事组织	guo ji hai shi zu zhi	430
+国际海运危险货物规则	guo ji hai yun wei xian huo wu gui ze	175
+国际货运承揽联盟	guo ji huo yun cheng lan lian meng	276
+国际贸易术语	guo ji mao yi shu yu	105
+国际中转箱舱单	guo ji zhong zhuan xiang cang dan	228
+国内中转箱舱单	guo nei zhong zhuan xiang cang dan	229
+海关	hai guan	110
+海里	hai li	27
+海难救助	hai nan jiu zhu	52
+海上保险	hai shang bao xian	51
+海商法	hai shang fa	56
+海事局	hai shi ju	109
+海事劳工公约	hai shi lao gong gong yue	431
+海事声明	hai shi sheng ming	45
+海事诉讼	hai shi su song	43
+海事移动服务标识	hai shi yi dong fu wu biao zhi	428
+海事仲裁	hai shi zhong cai	44
+还箱	hai xiang	342
+海洋污染物	hai yang wu ran wu	166
+海运单	hai yun dan	268
+海运费	hai yun fei	226
+航程时间	hang cheng shi jian	294
+航次	hang ci	508
+航道	hang dao	122
+航线	hang xian	308
+航线代码	hang xian dai ma	272
+航线规划	hang xian gui hua	287
+航运公会	hang yun gong hui	274
+航运公会集装箱规则	hang yun gong hui ji zhuang xiang gui ze	66
+合规	he gui	156
+核实的集装箱总质量	he shi de ji zhuang xiang zong zhi liang	350
+核实的集装箱总重	he shi de ji zhuang xiang zong zhong	2
+横倾	heng qing	490
+横向重心	heng xiang zhong xin	476
+横摇周期	heng yao zhou qi	471
+后方堆场	hou fang dui chang	329
+户到港	hu dao gang	76
+呼号	hu hao	506
+互有过失碰撞条款	hu you guo shi peng zhuang tiao kuan	48
+户至户	hu zhi hu	77
+换单费	huan dan fei	187
+货币贬值附加费	huo bi bian zhi fu jia fei	219
+货舱	huo cang	445
+货代	huo dai	65
+货代签发的货物收讫证明	huo dai qian fa de huo wu shou qi zheng ming	83
+货代提单	huo dai ti dan	257
+货代佣金	huo dai yong jin	180
+货交承运人	huo jiao cheng yun ren	103
+货物签收单	huo wu qian shou dan	87
+货主自备箱	huo zhu zi bei xiang	358
+基本舱位分配	ji ben cang wei fen pei	411
+机舱	ji cang	440
+集卡	ji ka	140
+记名提单	ji ming ti dan	264
+积载类别	ji zai lei bie	170
+积载图	ji zai tu	422
+集装箱	ji zhuang xiang	372
+集装箱不平衡附加费	ji zhuang xiang bu ping heng fu jia fei	205
+集装箱船泊位	ji zhuang xiang chuan bo wei	147
+集装箱堆场	ji zhuang xiang dui chang	331
+集装箱货运站	ji zhuang xiang huo yun zhan	332
+集装箱积载图	ji zhuang xiang ji zai tu	390
+集装箱码头	ji zhuang xiang ma tou	149
+集装箱与箱务	ji zhuang xiang yu xiang wu	373
+集装箱周转率	ji zhuang xiang zhou zhuan lv	314
+甲板	jia ban	444
+甲板负荷	jia ban fu he	381
+驾驶台	jia shi tai	441
+剪力	jian li	468
+检验检疫	jian yan jian yi	107
+交货地	jiao huo di	300
+交货明细单	jiao huo ming xi dan	244
+截单	jie dan	397
+截关	jie guan	399
+截关时间	jie guan shi jian	398
+进出口载货箱后舱单	jin chu kou zai huo xiang hou cang dan	230
+紧急燃油附加费	jin ji ran you fu jia fei	221
+进口舱单	jin kou cang dan	251
+净吨	jing dun	502
+经济航速	jing ji hang su	456
+静稳性曲线	jing wen xing qu xian	473
+均一费率	jun yi fei lv	88
+开顶箱	kai ding xiang	366
+客户服务	ke hu fu wu	61
+科伦坡港	ke lun po gang	19
+空船重量	kong chuan zhong liang	489
+空箱	kong xiang	348
+空箱调拨费	kong xiang diao bo fei	311
+空箱调运	kong xiang diao yun	346
+空箱堆场	kong xiang dui chang	328
+空箱疏港	kong xiang shu gang	345
+空运单	kong yun dan	253
+空载航行	kong zai hang xing	459
+扣船	kou chuan	42
+快运单	kuai yun dan	84
+框架箱	kuang jia xiang	365
+拉斯帕马斯港	la si pa ma si gang	12
+揽货	lan huo	64
+冷藏箱	leng cang xiang	367
+冷藏箱插座	leng cang xiang cha zuo	449
+冷箱插座数量	leng xiang cha zuo shu liang	448
+立方米	li fang mi	32
+立方英尺	li fang ying chi	31
+理货	li huo	137
+理货费	li huo fei	196
+理货员	li huo yuan	136
+联检	lian jian	231
+连续概要记录	lian xu gai yao ji lu	36
+联运提单	lian yun ti dan	255
+列位	lie wei	417
+漏装	lou zhuang	401
+螺旋桨螺距	luo xuan jiang luo ju	454
+马力	ma li	25
+码头操作	ma tou cao zuo	133
+码头操作费	ma tou cao zuo fei	215
+码头船长	ma tou chuan zhang	117
+码头调度	ma tou diao du	138
+码头计划	ma tou ji hua	139
+码头使费	ma tou shi fei	132
+码头约桥	ma tou yue qiao	312
+买价	mai jia	178
+锚地	mao di	123
+贸易与商务	mao yi yu shang wu	106
+美国舱单系统	mei guo cang dan xi tong	236
+美国进口商安全申报	mei guo jin kou shang an quan shen bao	235
+美国联邦海事委员会	mei guo lian bang hai shi wei yuan hui	277
+门到场	men dao chang	72
+门到门	men dao men	78
+门到站	men dao zhan	70
+免堆期	mian dui qi	130
+目的地交货	mu di di jiao huo	97
+目的港交货费	mu di gang jiao huo fei	212
+目的港码头操作费	mu di gang ma tou cao zuo fei	214
+纳尔瓦约埃苏港	na er wa yue ai su gang	9
+那瓦舍瓦港	na wa she wa gang	18
+内陆公共运输点	nei lu gong gong yun shu dian	280
+扭矩	niu ju	466
+欧盟入境摘要申报	ou meng ru jing zhai yao shen bao	234
+派尔努港	pai er nu gang	8
+排水量	pai shui liang	500
+排箱	pai xiang	317
+赔偿责任限制	pei chang ze ren xian zhi	49
+配载	pei zai	425
+配载规划师	pei zai gui hua shi	419
+配载图	pei zai tu	424
+配载与积载	pei zai yu ji zai	426
+皮帕瓦夫港	pi pa wa fu gang	17
+拼箱货	pin xiang huo	318
+平板箱	ping ban xiang	364
+平舱	ping cang	377
+普通干货箱	pu tong gan huo xiang	369
+起运港收货费	qi yun gang shou huo fei	213
+起租	qi zu	341
+前方堆场	qian fang dui chang	330
+千瓦	qian wa	26
+清洁提单	qing jie ti dan	266
+轻油	qing you	451
+全水路	quan shui lu	283
+燃油附加费	ran you fu jia fei	223
+燃油调整附加费	ran you tiao zheng fu jia fei	222
+热带载重线	re dai zai zhong xian	484
+日油耗	ri you hao	453
+日元升值附加费	ri yuan sheng zhi fu jia fei	206
+散货箱	san huo xiang	362
+上海港附加费	shang hai gang fu jia fei	203
+商检费	shang jian fei	183
+商务	shang wu	60
+设备交接单	she bei jiao jie dan	333
+深圳蛇口港	shen zhen she kou gang	23
+生活区	sheng huo qu	439
+剩余舱位	sheng yu cang wei	408
+适航性	shi hang xing	436
+适航证书	shi hang zheng shu	39
+实际到港时间	shi ji dao gang shi jian	297
+实际离港时间	shi ji li gang shi jian	296
+实配图	shi pei tu	421
+艏吃水	shou chi shui	494
+收货地	shou huo di	301
+收货人	shou huo ren	81
+艏楼	shou lou	443
+疏港费	shu gang fei	188
+甩柜	shuai gui	404
+双层堆叠	shuang ceng dui die	323
+双层火车	shuang ceng huo che	322
+水深	shui shen	121
+速遣费	su qian fei	193
+塔林港	ta lin gang	7
+提单	ti dan	270
+提单合同法	ti dan he tong fa	54
+提货单	ti huo dan	247
+提箱	ti xiang	343
+跳港	tiao gang	291
+跳港计划	tiao gang ji hua	290
+停泊费	ting bo fei	199
+通风箱	tong feng xiang	361
+通用泊位	tong yong bo wei	146
+通知方	tong zhi fang	79
+退关	tui guan	400
+退租	tui zu	340
+拖车费	tuo che fei	190
+拖轮	tuo lun	126
+拖轮费	tuo lun fei	200
+托运单	tuo yun dan	248
+托运人	tuo yun ren	80
+外理	wai li	135
+外勤	wai qin	111
+弯矩	wan ju	467
+完税后交货	wan shui hou jiao huo	98
+旺季附加费	wang ji fu jia fei	218
+网状责任制	wang zhuang ze ren zhi	67
+艉吃水	wei chi shui	493
+艉楼	wei lou	442
+危险品	wei xian pin	176
+危险品标志	wei xian pin biao zhi	167
+危险品风险评估	wei xian pin feng xian ping gu	160
+危险品隔离	wei xian pin ge li	172
+危险品类别	wei xian pin lei bie	174
+危险品瞒报	wei xian pin man bao	158
+危险品申报单	wei xian pin shen bao dan	173
+危险品申请单审查	wei xian pin shen qing dan shen cha	159
+危险品误报	wei xian pin wu bao	157
+危险品与合规	wei xian pin yu he gui	177
+文件费	wen jian fei	211
+稳心	wen xin	480
+稳性	wen xing	482
+无船承运人	wu chuan cheng yun ren	275
+系固手册	xi gu shou ce	384
+系解缆费	xi jie lan fei	198
+下重上轻	xia chong shang qing	392
+夏季载重线	xia ji zai zhong xian	486
+先特殊后普通	xian te shu hou pu tong	393
+先远后近	xian yuan hou jin	394
+箱管报表	xiang guan bao biao	313
+箱号	xiang hao	356
+箱况	xiang kuang	335
+箱内货物净重	xiang nei huo wu jing zhong	349
+箱皮重	xiang pi zhong	352
+箱位	xiang wei	415
+箱位号	xiang wei hao	414
+箱型尺寸代码	xiang xing chi cun dai ma	354
+箱型代码	xiang xing dai ma	355
+箱主代码	xiang zhu dai ma	353
+箱总重	xiang zong zhong	351
+小陆桥	xiao lu qiao	282
+卸货港	xie huo gang	304
+卸货顺序	xie huo shun xu	395
+新加坡港	xin jia po gang	20
+信用证	xin yong zheng	241
+型深	xing shen	496
+行销	xing xiao	58
+修箱	xiu xiang	336
+雅加达港	ya jia da gang	15
+压载舱	ya zai cang	461
+压载水	ya zai shui	462
+压载水管理计划	ya zai shui guan li ji hua	460
+亚洲北美东行运费协定	ya zhou bei mei dong xing yun fei xie ding	278
+伊丘卡港	yi qiu ka gang	10
+以星太平洋集装箱航线	yi xing tai ping yang ji zhuang xiang hang xian	5
+引航费	yin hang fei	201
+引航员	yin hang yuan	125
+引航站	yin hang zhan	124
+营业	ying ye	59
+佣金	yong jin	181
+用箱预测	yong xiang yu ce	316
+由某公司转交某公司	you mou gong si zhuan jiao mou gong si	82
+预付运费	yu fu yun fei	225
+预计到港时间	yu ji dao gang shi jian	299
+预计结关时间	yu ji jie guan shi jian	295
+预计离港时间	yu ji li gang shi jian	298
+预借提单	yu jie ti dan	260
+预配图	yu pei tu	423
+运费吨	yun fei dun	91
+运价备案	yun jia bei an	273
+运力不足	yun li bu zu	284
+运力过剩	yun li guo sheng	285
+运力投放	yun li tou fang	286
+载重吨	zai zhong dun	501
+载重线	zai zhong xian	487
+载重线公约	zai zhong xian gong yue	163
+闸口	zha kou	128
+闸口操作	zha kou cao zuo	127
+站到场	zhan dao chang	69
+站到门	zhan dao men	71
+站到站	zhan dao zhan	74
+战争附加费	zhan zheng fu jia fei	207
+正本提单	zheng ben ti dan	269
+正面吊	zheng mian diao	143
+整箱货	zheng xiang huo	319
+制裁	zhi cai	154
+直航	zhi hang	292
+滞期费	zhi qi fei	194
+指示提单	zhi shi ti dan	262
+滞箱费	zhi xiang fei	338
+中垂	zhong chui	464
+中拱	zhong gong	463
+重量或体积	zhong liang huo ti ji	90
+重量或体积计费	zhong liang huo ti ji ji fei	1
+重箱	zhong xiang	347
+重心	zhong xin	479
+重油	zhong you	452
+中转	zhong zhuan	293
+中转港	zhong zhuan gang	302
+中转站	zhong zhuan zhan	327
+主机最大转速	zhu ji zui da zhuan su	455
+装船顺序	zhuang chuan shun xu	396
+装货单	zhuang huo dan	250
+装货港	zhuang huo gang	305
+装箱	zhuang xiang	320
+装箱单	zhuang xiang dan	389
+装卸费	zhuang xie fei	195
+装卸工	zhuang xie gong	134
+装运港船边交货	zhuang yun gang chuan bian jiao huo	102
+装运港船上交货	zhuang yun gang chuan shang jiao huo	101
+装载备注	zhuang zai bei zhu	388
+装载率	zhuang zai lv	412
+准班率	zhun ban lv	288
+自动识别系统	zi dong shi bie xi tong	429
+自由液面	zi you ye mian	470
+自由液面修正	zi you ye mian xiu zheng	469
+总长	zong chang	499
+总吨	zong dun	503
+综合费率上涨附加费	zong he fei lv shang zhang fu jia fei	217
+纵倾	zong qing	491
+纵向重心	zong xiang zhong xin	477
+租船提单	zu chuan ti dan	258
+租家代理	zu jia dai li	112
+租箱	zu xiang	339
+最大航速	zui da hang su	457
+最低安全配员证书	zui di an quan pei yuan zheng shu	35
+最终积载图	zui zhong ji zai tu	420

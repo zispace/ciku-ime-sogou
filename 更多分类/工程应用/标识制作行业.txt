@@ -1,0 +1,170 @@
+# 词库名称: 标识制作行业
+# 词库分类: 印刷印染
+# 词库描述: 标识制作行业常用词组
+# 词条样例: 不锈钢板烤漆丝印、亚克力切割、进口汽车烤漆、氟碳漆亚克力、镀锌板、亚克力烤漆
+# 解析词数: 163
+# 解析异常: 0
+
+安迪板	an di ban	149
+安迪板烤漆	an di ban kao qi	148
+安迪板烤漆丝印	an di ban kao qi si yin	52
+安迪板切割	an di ban qie ge	161
+安乐工业区	an le gong ye qu	27
+安装工艺	an zhuang gong yi	58
+标识牌安装	biao shi pai an zhuang	11
+标识牌翻新	biao shi pai fan xin	12
+玻璃防撞条	bo li fang zhuang tiao	105
+玻璃蒙砂	bo li meng sha	143
+玻璃喷砂	bo li pen sha	145
+不干胶	bu gan jiao	3
+不干胶标签	bu gan jiao biao qian	2
+不锈钢板腐蚀填漆	bu xiu gang ban fu shi tian qi	56
+不锈钢板烤漆丝印	bu xiu gang ban kao qi si yin	162
+不锈钢焊接	bu xiu gang han jie	34
+不锈钢拉丝	bu xiu gang la si	136
+材质选用	cai zhi xuan yong	38
+车位牌	che wei pai	112
+冲击钻	chong ji zuan	138
+出菲林	chu fei lin	144
+传统标识	chuan tong biao zhi	36
+大理石胶	da li shi jiao	90
+打水磨	da shui mo	63
+搭竹架	da zhu jia	99
+等离子切割机	deng li zi qie ge ji	139
+灯箱字	deng xiang zi	48
+底色	di se	7
+电解板	dian jie ban	154
+电脑雕刻机	dian nao diao ke ji	142
+吊挂灯箱	diao gua deng xiang	50
+定时电控箱	ding shi dian kong xiang	100
+独特的工艺	du te de gong yi	59
+镀锌板	du xin ban	151
+镀锌处理	du xin chu li	129
+二次填漆工艺	er ci tian qi gong yi	57
+二氧化碳保护焊	er yang hua tan bao hu han	140
+发电机	fa dian ji	80
+发货运	fa huo yun	21
+发快递	fa kuai di	22
+防火板	fang huo ban	69
+菲林输出机	fei lin shu chu ji	77
+风吹日晒	feng chui ri shai	30
+付款方式	fu kuan fang shi	15
+芙蓉板	fu rong ban	72
+氟碳漆	fu tan qi	156
+氟碳漆亚克力	fu tan qi ya ke li	155
+割膜喷漆	ge mo pen qi	146
+各种原因	ge zhong yuan yin	28
+工程尾款	gong cheng wei kuan	14
+沟图	gou tu	68
+固化	gu hua	93
+固化剂	gu hua ji	92
+刮腻子	gua ni zi	65
+关口二路	guan kou er lu	26
+管理处	guan li chu	103
+光源	guang yuan	42
+黑白板	hei bai ban	71
+环氧底漆	huan yang di qi	158
+回填土	hui tian tu	97
+货到付款	huo dao fu kuan	19
+激光切割	ji guang qie ge	152
+简易包装	jian yi bao zhuang	40
+交货日期	jiao huo ri qi	24
+胶水	jiao shui	1
+结构胶	jie gou jiao	89
+进口环氧底漆	jin kou huan yang di qi	95
+进口烤漆	jin kou kao qi	159
+进口汽车烤漆	jin kou qi che kao qi	157
+金卤灯	jin lu deng	101
+金属烤漆背光立体字	jin shu kao qi bei guang li ti zi	49
+金属卤素灯	jin shu lu su deng	102
+金属油墨	jin shu you mo	31
+禁止拍照	jin zhi pai zhao	107
+禁止攀爬	jin zhi pan pa	114
+禁止吸烟	jin zhi xi yan	108
+镜面不锈钢	jing mian bu xiu gang	134
+科室牌	ke shi pai	119
+快递代收款	kuai di dai shou kuan	20
+款到发货	kuan dao fa huo	18
+蓝白板	lan bai ban	70
+冷光源灯管	leng guang yuan deng guan	43
+冷轧板	leng zha ban	75
+磷化处理	lin hua chu li	131
+六联	liu lian	5
+楼层牌	lou ceng pai	122
+楼层消防疏散图	lou ceng xiao fang shu san tu	120
+楼栋牌	lou dong pai	123
+落地灯箱	luo di deng xiang	46
+铝板	lv ban	74
+铝板激光镂空	lv ban ji guang lou kong	163
+铝板拉丝	lv ban la si	135
+铝焊机	lv han ji	76
+免钉胶	mian ding jiao	88
+描图	miao tu	67
+磨刀机	mo dao ji	79
+潘通色谱	pan tong se pu	8
+抛光处理	pao guang chu li	132
+喷锌处理	pen xin chu li	130
+汽车烤漆	qi che kao qi	96
+签合同	qian he tong	17
+签协议	qian xie yi	16
+圈边字	quan bian zi	47
+全面控制	quan mian kong zhi	29
+三秒胶	san miao jiao	87
+色标	se biao	10
+色谱	se pu	9
+晒版机	shai ban ji	78
+十九栋一楼	shi jiu dong yi lou	25
+矢量文件	shi liang wen jian	66
+寿命长	shou ming chang	44
+双色板	shuang se ban	73
+双色板雕刻	shuang se ban diao ke	51
+水晶胶	shui jing jiao	91
+水深危险	shui shen wei xian	113
+私家车位	si jia che wei	110
+私家花园	si jia hua yuan	111
+塑料焊	su liao han	62
+台牌	tai pai	118
+天然石漆	tian ran shi qi	33
+天然石头漆	tian ran shi tou qi	32
+贴墙安装	tie qiang an zhuang	137
+停车场指示牌	ting che chang zhi shi pai	126
+挖地基	wa di ji	98
+万能胶	wan neng jiao	86
+维护保养	wei hu bao yang	37
+卫生间牌	wei sheng jian pai	117
+温馨提示	wen xin ti shi	124
+温馨提示牌	wen xin ti shi pai	125
+五联	wu lian	4
+五连	wu lian	6
+铣边机	xi bian ji	81
+稀释剂	xi shi ji	94
+洗手间牌	xi shou jian pai	116
+吸塑机	xi su ji	84
+现代标识	xian dai biao zhi	35
+消防疏散图	xiao fang shu san tu	121
+小区地图	xiao qu di tu	128
+小区公告栏	xiao qu gong gao lan	104
+小区平面图	xiao qu ping mian tu	127
+小心地滑	xiao xin de hua	115
+小心落水	xiao xin luo shui	109
+氩弧焊机	ya hu han ji	141
+亚克力板雕刻填漆	ya ke li ban diao ke tian qi	55
+亚克力雕刻	ya ke li diao ke	153
+亚克力反丝印	ya ke li fan si yin	54
+亚克力胶水	ya ke li jiao shui	85
+亚克力烤漆	ya ke li kao qi	150
+亚克力烤漆丝印	ya ke li kao qi si yin	53
+亚克力磨边机	ya ke li mo bian ji	82
+亚克力切割	ya ke li qie ge	160
+亚克力热弯机	ya ke li re wan ji	83
+亚克力丝印	ya ke li si yin	147
+压面不锈钢	ya mian bu xiu gang	133
+银焊	yin han	61
+硬包装	ying bao zhuang	39
+原子灰	yuan zi hui	64
+质量好	zhi liang hao	45
+制作包安装	zhi zuo bao an zhuang	41
+制作费尾款	zhi zuo fei wei kuan	13
+制作工艺	zhi zuo gong yi	60
+制作周期	zhi zuo zhou qi	23
+资料架	zi liao jia	106

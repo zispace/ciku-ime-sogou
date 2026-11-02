@@ -1,0 +1,248 @@
+# 词库名称: 阿里巴巴产品词汇－汽摩及配件
+# 词库分类: 汽车工程
+# 词库描述: 该细胞词库由广州网亿网络科技有限公司自行整理，欢迎使用。关键词用途广泛，配合专门软件，即可用于数据采集等......
+# 词条样例: 粉粒物料运输车、客车、道路清扫车、乘用车、保温车
+# 解析词数: 241
+# 解析异常: 0
+
+安全气囊	an quan qi nang	93
+安全凸面镜	an quan tu mian jing	111
+扒胎机	ba tai ji	38
+半挂牵引车	ban gua qian yin che	236
+保温车	bao wen che	227
+抱枕	bao zhen	80
+备胎罩	bei tai zhao	68
+边三轮摩托车	bian san lun mo tuo che	125
+变速器	bian su qi	183
+变速器齿轮及轴	bian su qi chi lun ji zhou	178
+玻璃防雾剂	bo li fang wu ji	20
+补胎机	bu tai ji	34
+彩贴	cai tie	66
+差速器总成	cha su qi zong cheng	179
+拆胎机	chai tai ji	35
+车灯	che deng	154
+车蜡	che la	28
+车牌架	che pai jia	132
+车身及附件	che shen ji fu jian	135
+车衣	che yi	69
+车用润滑油	che yong run hua you	25
+车用吸尘器	che yong xi chen qi	58
+车用仪表	che yong yi biao	155
+车载冰箱	che zai bing xiang	59
+车载对讲机	che zai dui jiang ji	51
+车载免提	che zai mian ti	52
+车载显示器	che zai xian shi qi	100
+车载影碟机	che zai ying die ji	104
+乘用车	cheng yong che	240
+齿圈	chi quan	196
+充气泵	chong qi beng	16
+传动系统	chuan dong xi tong	187
+传动轴	chuan dong zhou	177
+大灯	da deng	153
+打蜡机	da la ji	13
+倒车雷达	dao che lei da	88
+道路减速设备	dao lu jian su she bei	115
+道路清扫车	dao lu qing sao che	233
+点火系统	dian huo xi tong	156
+电视接收器	dian shi jie shou qi	99
+电源	dian yuan	157
+定位导航	ding wei dao hang	53
+定位仪	ding wei yi	44
+二手摩托车	er shou mo tuo che	108
+二手汽车	er shou qi che	109
+二手橡胶加工设备	er shou xiang jiao jia gong she bei	5
+发动机总成	fa dong ji zong cheng	219
+发动系统	fa dong xi tong	220
+反光材料	fan guang cai liao	120
+防盗器	fang dao qi	89
+防冻液	fang dong ye	26
+防护保养品	fang hu bao yang pin	31
+方向盘套	fang xiang pan tao	76
+防撞设施	fang zhuang she shi	113
+防撞用品	fang zhuang yong pin	92
+飞轮	fei lun	197
+分动器	fen dong qi	184
+粉粒物料运输车	fen li wu liao yun shu che	225
+分析仪	fen xi yi	42
+风扇	feng shan	203
+隔离栅	ge li shan	114
+工程机械轮胎	gong cheng ji xie lun tai	137
+功放	gong fang	102
+工具套件	gong ju tao jian	12
+工作灯	gong zuo deng	145
+光亮剂	guang liang ji	27
+焊接设备	han jie she bei	33
+后视系统	hou shi xi tong	86
+化油器	hua you qi	191
+混凝土搅拌车	hun ning tu jiao ban che	224
+货车	huo che	237
+活塞	huo sai	216
+活塞环	huo sai huan	215
+活塞销	huo sai xiao	214
+加油站设备	jia you zhan she bei	6
+检测设备	jian ce she bei	48
+检测台	jian ce tai	46
+检测仪	jian ce yi	47
+减速器总成	jian su qi zong cheng	185
+检修灯	jian xiu deng	144
+减震系统	jian zhen xi tong	158
+角灯	jiao deng	150
+脚垫	jiao dian	79
+交通安全标志	jiao tong an quan biao zhi	119
+交通安全服装	jiao tong an quan fu zhuang	117
+交通安全设备	jiao tong an quan she bei	121
+交通警示灯	jiao tong jing shi deng	118
+交通指挥设备	jiao tong zhi hui she bei	116
+解码器	jie ma qi	103
+镜类	jing lei	133
+警示牌	jing shi pai	83
+举升机	ju sheng ji	39
+均衡器	jun heng qi	101
+卡带机	ka dai ji	105
+靠垫	kao dian	81
+烤漆房	kao qi fang	37
+烤漆机	kao qi ji	36
+客车	ke che	238
+空气压缩机	kong qi ya suo ji	172
+空调配件	kong tiao pei jian	56
+库存汽摩配件	ku cun qi mo pei jian	4
+垃圾车	la ji che	232
+冷媒	leng mei	23
+冷却系统	leng que xi tong	159
+冷却液	leng que ye	21
+离合器	li he qi	186
+连杆总成	lian gan zong cheng	209
+两轮摩托车	liang lun mo tuo che	126
+路障	lu zhang	112
+轮胎	lun tai	142
+轮胎压力检测系统	lun tai ya li jian ce xi tong	91
+旅居车	lv ju che	223
+密封胶	mi feng jiao	24
+灭火装置	mie huo zhuang zhi	85
+摩托车	mo tuo che	128
+摩托车轮胎	mo tuo che lun tai	138
+摩托车配附件	mo tuo che pei fu jian	122
+农用车轮胎	nong yong che lun tai	139
+喷洒车	pen sa che	231
+皮带	pi dai	194
+品牌汽车音响	pin pai qi che yin xiang	97
+汽车	qi che	241
+汽车安全带	qi che an quan dai	84
+汽车安全用品	qi che an quan yong pin	94
+汽车玻璃	qi che bo li	134
+汽车空调	qi che kong tiao	61
+汽车喇叭	qi che la ba	98
+汽车轮胎	qi che lun tai	140
+汽车滤清器	qi che lv qing qi	218
+汽车配件	qi che pei jian	221
+汽车漆	qi che qi	29
+汽车锁	qi che suo	55
+汽车天线	qi che tian xian	64
+汽车通讯	qi che tong xun	54
+汽车香水	qi che xiang shui	75
+汽车小电器	qi che xiao dian qi	62
+汽车消声器	qi che xiao sheng qi	193
+汽车氧吧	qi che yang ba	60
+汽车影音	qi che ying yin	106
+汽车用品	qi che yong pin	107
+汽车装潢内饰用品	qi che zhuang huang nei shi yong pin	82
+汽车装潢外饰用品	qi che zhuang huang wai shi yong pin	70
+气缸及部件	qi gang ji bu jian	217
+气门及部件	qi men ji bu jian	205
+气门挺柱	qi men ting zhu	201
+汽摩产品制造设备	qi mo chan pin zhi zao she bei	8
+汽摩及配件代理	qi mo ji pei jian dai li	2
+汽摩配件加工	qi mo pei jian jia gong	3
+汽摩用清洗剂	qi mo yong qing xi ji	22
+其他车灯	qi ta che deng	143
+其他车身及附件	qi ta che shen ji fu jian	129
+其他传动系统	qi ta chuan dong xi tong	176
+其他发动系统	qi ta fa dong xi tong	188
+其他防护保养品	qi ta fang hu bao yang pin	18
+其他检测设备	qi ta jian ce she bei	41
+其他交通安全设备	qi ta jiao tong an quan she bei	110
+其他类型专用汽车	qi ta lei xing zhuan yong qi che	222
+其他轮胎	qi ta lun tai	136
+其他摩托车	qi ta mo tuo che	123
+其他汽车安全用品	qi ta qi che an quan yong pin	90
+其他汽车通讯	qi ta qi che tong xun	50
+其他汽车小电器	qi ta qi che xiao dian qi	57
+其他汽车影音	qi ta qi che ying yin	96
+其他汽车装潢内饰用品	qi ta qi che zhuang huang nei shi yong pin	71
+其他汽车装潢外饰用品	qi ta qi che zhuang huang wai shi yong pin	63
+其他商用车	qi ta shang yong che	235
+其他未分类	qi ta wei fen lei	1
+其他维护工具	qi ta wei hu gong ju	9
+其他维修设备	qi ta wei xiu she bei	32
+其他制动系统	qi ta zhi dong xi tong	169
+其他转向系统	qi ta zhuan xiang xi tong	161
+其他专用汽车	qi ta zhuan yong qi che	234
+千斤顶	qian jin ding	15
+前照灯	qian zhao deng	152
+轻便摩托车	qing bian mo tuo che	127
+晴雨挡	qing yu dang	65
+球笼万向节	qiu long wan xiang jie	182
+取力器	qu li qi	181
+曲轴	qu zhou	208
+燃油喷射装置	ran you pen she zhuang zhi	189
+燃油系统	ran you xi tong	160
+散热器	san re qi	202
+三元催化器	san yuan cui hua qi	190
+刹车灯	sha che deng	146
+刹车盘	sha che pan	173
+刹车蹄	sha che ti	174
+商用车	shang yong che	239
+试验台	shi yan tai	45
+水泵	shui beng	204
+水箱	shui xiang	210
+胎压计	tai ya ji	11
+弹簧	tan huang	199
+贴膜	tie mo	67
+停车场设备	ting che chang she bei	7
+同步器	tong bu qi	180
+凸轮轴	tu lun zhou	207
+推杆	tui gan	200
+拖车绳	tuo che sheng	10
+尾灯	wei deng	149
+维护工具	wei hu gong ju	17
+维修设备	wei xiu she bei	40
+维修与保养	wei xiu yu bao yang	49
+雾灯	wu deng	148
+洗车工具	xi che gong ju	14
+吸污车	xi wu che	228
+消防车	xiao fang che	229
+行驶记录仪	xing shi ji lu yi	87
+修补漆	xiu bu qi	30
+液罐车	ye guan che	230
+液化气运输车	ye hua qi yun shu che	226
+液压制动泵	ye ya zhi dong beng	170
+仪表灯	yi biao deng	147
+音响配件	yin xiang pei jian	95
+油泵	you beng	213
+油封	you feng	198
+油箱	you xiang	211
+油嘴	you zui	212
+雨刮器	yu gua qi	130
+杂物袋	za wu dai	72
+增压器	zeng ya qi	192
+涨紧轮	zhang jin lun	195
+遮阳用品	zhe yang yong pin	74
+诊断仪	zhen duan yi	43
+正三轮摩托车	zheng san lun mo tuo che	124
+制动器总成	zhi dong qi zong cheng	171
+制动系统	zhi dong xi tong	175
+制动液	zhi dong ye	19
+置物盒	zhi wu he	73
+轴瓦及连杆瓦	zhou wa ji lian gan wa	206
+助力泵	zhu li beng	164
+助力器	zhu li qi	165
+转向灯	zhuan xiang deng	151
+转向机总成	zhuan xiang ji zong cheng	167
+转向节	zhuan xiang jie	163
+转向拉杆	zhuan xiang la gan	162
+转向盘	zhuan xiang pan	166
+转向系统	zhuan xiang xi tong	168
+自行车轮胎	zi xing che lun tai	141
+座垫	zuo dian	78
+座套	zuo tao	77
+座椅及附件	zuo yi ji fu jian	131

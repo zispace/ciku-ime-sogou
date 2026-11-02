@@ -1,0 +1,74 @@
+# 词库名称: 冶金环保
+# 词库分类: 钢铁冶金
+# 词库描述: 增加当前冶金企业环保类词条
+# 词条样例: 干法除尘、箱体、布袋、仓泵、进料阀、转子
+# 解析词数: 67
+# 解析异常: 0
+
+爆发试验	bao fa shi yan	2
+波纹管补偿器	bo wen guan bu chang qi	23
+布袋	bu dai	63
+布帘	bu lian	10
+仓泵	cang beng	58
+差压	cha ya	62
+差压发电	cha ya fa dian	51
+除尘灰	chu chen hui	60
+出料阀	chu liao fa	56
+粗煤气	cu mei qi	22
+氮气反吹	dan qi fan chui	53
+氮气置换	dan qi zhi huan	5
+顶压	ding ya	43
+顶压调节	ding ya tiao jie	40
+动力油站	dong li you zhan	30
+动叶	dong ye	39
+防爆检测	fang bao jian ce	3
+防爆膜	fang bao mo	27
+干法除尘	gan fa chu chen	67
+高炉煤气净化	gao lu mei qi jing hua	12
+高炉煤气余热余压发电	gao lu mei qi yu re yu ya fa dian	32
+过滤风速	guo lv feng su	61
+含尘量	han chen liang	25
+糊布袋	hu bu dai	18
+缓释除盐剂	huan shi chu yan ji	36
+荒煤气	huang mei qi	20
+激光熔覆	ji guang rong fu	38
+积盐	ji yan	34
+加药装置	jia yao zhuang zhi	35
+减压阀组	jian ya fa zu	33
+进料阀	jin liao fa	57
+净煤气	jing mei qi	21
+静叶	jing ye	48
+空气置换	kong qi zhi huan	4
+快切阀	kuai qie fa	45
+龙骨	long gu	26
+露点	lu dian	19
+滤袋	lv dai	66
+脉冲阀	mai chong fa	52
+煤气热值	mei qi re zhi	1
+煤气压缩机	mei qi ya suo ji	8
+密封胶圈	mi feng jiao quan	54
+盘车电机	pan che dian ji	31
+旁通阀	pang tong fa	46
+启动阀	qi dong fa	44
+气力输灰	qi li shu hui	59
+切煤气	qie mei qi	16
+燃机	ran ji	7
+燃气蒸汽联合循环发电	ran qi zheng qi lian he xun huan fa dian	6
+润滑油站	run hua you zhan	29
+烧布袋	shao bu dai	17
+伺服控制器	si fu kong zhi qi	47
+酸性腐蚀	suan xing fu shi	24
+投顶压	tou ding ya	42
+透平机	tou ping ji	50
+投箱体	tou xiang ti	13
+退顶压	tui ding ya	41
+退箱体	tui xiang ti	14
+箱体	xiang ti	65
+眼镜阀	yan jing fa	64
+引煤气	yin mei qi	15
+钟阀	zhong fa	55
+柱塞泵	zhu sai beng	28
+转炉煤气回收	zhuan lu mei qi hui shou	9
+转炉煤气净化	zhuan lu mei qi jing hua	11
+转子	zhuan zi	49
+阻垢剂	zu gou ji	37

@@ -1,0 +1,24 @@
+# 词库名称: 电话状态
+# 词库分类: 通信与无线电
+# 词库描述: 通讯领域电话状态
+# 词条样例: 忙线、通话中、关机、空号、无声
+# 解析词数: 17
+# 解析异常: 0
+
+代接	dai jie	11
+关机	guan ji	9
+呼叫保持	hu jiao bao chi	5
+呼叫等待	hu jiao deng dai	6
+呼叫转移	hu jiao zhuan yi	7
+接挂	jie gua	4
+接通不说话	jie tong bu shuo hua	2
+拒接	ju jie	15
+空号	kong hao	8
+忙线	mang xian	14
+停机	ting ji	10
+通话中	tong hua zhong	13
+未接	wei jie	16
+无人接听	wu ren jie ting	17
+无声	wu sheng	3
+限制呼入	xian zhi hu ru	1
+语音信箱	yu yin xin xiang	12

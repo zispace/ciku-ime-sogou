@@ -1,0 +1,123 @@
+# 词库名称: 汉语编程Chinese++
+# 词库分类: 软件
+# 词库描述: github的YoloLogic/ChinesePlusPlus项目的汉语关键字，使用这个词库可以快速打出关键字
+# 词条样例: 汇编、可变、布尔、情形、捕获、重写
+# 解析词数: 116
+# 解析异常: 0
+
+包含	bao han	8
+包含下一个	bao han xia yi ge	7
+编译指示	bian yi zhi shi	5
+标识	biao zhi	11
+并非	bing fei	25
+并且	bing qie	30
+不等于	bu deng yu	24
+布尔	bu er	108
+捕获	bu huo	102
+不抛出	bu pao chu	105
+常量	chang liang	84
+常量表达式	chang liang biao da shi	78
+常量初始化	chang liang chu shi hua	76
+常量转换	chang liang zhuan huan	82
+尝试	chang shi	57
+长型	chang xing	115
+重写	chong xie	99
+错误	cuo wu	12
+大小	da xiao	79
+单精度	dan jing du	46
+导出	dao chu	54
+导入	dao ru	36
+定义	ding yi	18
+动态转换	dong tai zhuan huan	62
+短型	duan xing	83
+断言	duan yan	19
+对齐	dui qi	116
+对齐值	dui qi zhi	114
+对于	dui yu	44
+返回	fan hui	85
+否则	fou ze	60
+否则若	fou ze ruo	17
+否则若未定义	fou ze ruo wei ding yi	15
+否则若已定义	fou ze ruo yi ding yi	16
+概念	gai nian	86
+公开	gong kai	95
+共用体	gong yong ti	45
+行号	hang hao	6
+汇编	hui bian	112
+或赋值	huo fu zhi	22
+或者	huo zhe	23
+寄存器	ji cun qi	93
+假值	jia zhi	50
+结构	jie gou	71
+结束如果	jie shu ru guo	13
+警告	jing gao	2
+静态	jing tai	77
+静态断言	jing tai duan yan	75
+静态转换	jing tai zhuan huan	73
+可变	ke bian	111
+空型	kong xing	37
+空指针	kong zhi zhen	103
+宽字符	kuan zi fu	33
+类型	lei xing	94
+类型标识	lei xing biao zhi	53
+类型别名	lei xing bie ming	55
+类型名	lei xing ming	51
+立即求值	li ji qiu zhi	80
+每当	mei dang	31
+枚举	mei ju	58
+名域	ming yu	109
+模块	mo kuai	113
+默认	mo ren	70
+模板	mu ban	67
+内联	nei lian	34
+抛出	pao chu	61
+嵌入	qian ru	14
+情形	qing xing	104
+取反	qu fan	26
+取类型	qu lei xing	49
+取无修饰类型	qu wu xiu shi lei xing	47
+取消定义	qu xiao ding yi	3
+取消断言	qu xiao duan yan	4
+如果	ru guo	38
+如果未定义	ru guo wei ding yi	9
+如果已定义	ru guo yi ding yi	10
+删除	shan chu	68
+声明类型	sheng ming lei xing	72
+使用	shi yong	41
+受保护	shou bao hu	96
+受限	shou xian	87
+双精度	shuang jing du	64
+私有	si you	97
+跳出	tiao chu	106
+跳过	tiao guo	74
+跳转	tiao zhuan	40
+外部	wai bu	52
+位或	wei huo	27
+位与	wei yu	28
+无符号	wu fu hao	43
+线程局部	xian cheng ju bu	63
+显式	xian shi	56
+协程产出	xie cheng chan chu	88
+协程等待	xie cheng deng dai	92
+协程返回	xie cheng fan hui	90
+新建	xin jian	107
+虚拟	xu ni	39
+选择	xuan ze	69
+易变	yi bian	35
+异或	yi huo	21
+异或赋值	yi huo fu zhi	20
+有符号	you fu hao	81
+友元	you yuan	42
+与赋值	yu fu zhi	29
+约束	yue shu	89
+运算符	yun suan fu	101
+真值	zhen zhi	59
+整数	zheng shu	32
+执行	zhi xing	66
+重释转换	zhong shi zhuan huan	91
+主函数	zhu han shu	1
+自动	zi dong	110
+字符	zi fu	100
+字符位	zi fu wei	98
+自身	zi shen	65
+最终	zui zhong	48

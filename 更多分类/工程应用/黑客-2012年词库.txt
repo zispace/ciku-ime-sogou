@@ -1,0 +1,63 @@
+# 词库名称: 黑客-2012年词库
+# 词库分类: 互联网
+# 词库描述: 2012年黑客词汇
+# 词条样例: 监听、御剑、白帽子、中转注入、蜘蛛、暗组
+# 解析词数: 56
+# 解析异常: 0
+
+暗组	an zu	42
+白帽子	bai mao zi	52
+本地提权	ben di ti quan	24
+本地溢出	ben di yi chu	31
+冰锋刺客	bing feng ci ke	5
+冰魂	bing hun	3
+查杀	cha sha	28
+冲击波	chong ji bo	29
+臭小子	chou xiao zi	1
+穿山甲	chuan shan jia	50
+刀锋	dao feng	4
+法客	fa ke	43
+饭客	fan ke	6
+服务器	fu wu qi	33
+高配	gao pei	8
+黑客榜中榜	hei ke bang zhong bang	45
+黑雨	hei yu	2
+红客联盟	hong ke lian meng	39
+还原	huan yuan	15
+灰鸽子	hui ge zi	16
+监听	jian ting	56
+解析漏洞	jie xi lou dong	25
+九区	jiu qu	46
+可写目录	ke xie mu lu	27
+漏洞挖掘	lou dong wa jue	49
+密码泄露	mi ma xie lou	37
+免杀	mian sha	30
+明文密码	ming wen mi ma	34
+明小子	ming xiao zi	53
+内网嗅探	nei wang xiu tan	38
+爬行	pa xing	36
+签名	qian ming	21
+权限	quan xian	14
+入侵	ru qin	19
+弱口令	ruo kou ling	12
+扫描	sao miao	11
+杀软	sha ruan	44
+上传突破	shang chuan tu po	26
+上线	shang xian	10
+渗透	shen tou	20
+数据库	shu ju ku	35
+提权	ti quan	13
+乌云团队	wu yun tuan dui	40
+下线	xia xian	9
+小葵	xiao kui	7
+星外提权	xing wai ti quan	32
+御剑	yu jian	54
+远程登陆	yuan cheng deng lu	22
+远程控制	yuan cheng kong zhi	47
+远程溢出	yuan cheng yi chu	23
+远控	yuan kong	17
+云安全	yun an quan	41
+蜘蛛	zhi zhu	48
+中国菜刀	zhong guo cai dao	55
+中转注入	zhong zhuan zhu ru	51
+抓鸡	zhua ji	18

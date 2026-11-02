@@ -1,0 +1,39 @@
+# 词库名称: 铆钉
+# 词库分类: 机械工程
+# 词库描述: 网上用户的铆钉词
+# 词条样例: 铜铆钉、黄铜铆钉、紫铜铆钉、平头铆钉、子母铆钉、铝铆钉厂
+# 解析词数: 32
+# 解析异常: 0
+
+半空心铆钉	ban kong xin mao ding	22
+半空心铆钉厂	ban kong xin mao ding chang	7
+标牌铆钉	biao pai mao ding	20
+标牌铆钉厂	biao pai mao ding chang	5
+不锈钢铆钉	bu xiu gang mao ding	26
+不锈钢铆钉厂	bu xiu gang mao ding chang	11
+对敲铆钉	dui qiao mao ding	19
+对敲铆钉厂	dui qiao mao ding chang	4
+翻边铆钉	fan bian mao ding	18
+翻边铆钉厂	fan bian mao ding chang	3
+黄铜铆钉	huang tong mao ding	28
+黄铜铆钉厂	huang tong mao ding chang	13
+铝铆钉	lv mao ding	31
+铝铆钉厂	lv mao ding chang	16
+铆钉	mao ding	32
+铆钉厂	mao ding chang	17
+铆钉厂张东良	mao ding chang zhang dong liang	2
+平头铆钉	ping tou mao ding	24
+平头铆钉厂	ping tou mao ding chang	9
+实心铆钉	shi xin mao ding	23
+实心铆钉厂	shi xin mao ding chang	8
+铁铆钉	tie mao ding	30
+铁铆钉厂	tie mao ding chang	15
+铜铆钉	tong mao ding	29
+铜铆钉厂	tong mao ding chang	14
+网上用户	wang shang yong hu	1
+圆头铆钉	yuan tou mao ding	25
+圆头铆钉厂	yuan tou mao ding chang	10
+子母铆钉	zi mu mao ding	21
+子母铆钉厂	zi mu mao ding chang	6
+紫铜铆钉	zi tong mao ding	27
+紫铜铆钉厂	zi tong mao ding chang	12

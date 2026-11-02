@@ -1,0 +1,117 @@
+# 词库名称: sdjdrk
+# 词库分类: 电子工程
+# 词库描述: sdjdrk
+# 词条样例: 一体式五要素变送器、电导率、管道安装、参数配置、测试波特率、校准
+# 解析词数: 110
+# 解析异常: 0
+
+保护盖	bao hu gai	38
+保修凭证	bao xiu ping zheng	27
+保修期限	bao xiu qi xian	11
+变送器	bian song qi	36
+标定	biao ding	91
+标准缓冲溶液	biao zhun huan chong rong ye	44
+标准缓冲液	biao zhun huan chong ye	93
+标准溶液	biao zhun rong ye	99
+铂黑	bo hei	71
+铂黑镀层	bo hei du ceng	46
+玻璃泡	bo li pao	48
+玻璃球泡	bo li qiu pao	79
+波特率	bo te lv	41
+参数配置	can shu pei zhi	96
+测试波特率	ce shi bo te lv	95
+沉入式安装	chen ru shi an zhuang	102
+纯水	chun shui	68
+错误校验	cuo wu jiao yan	83
+错误校验位	cuo wu jiao yan wei	12
+蛋白质血沉淀物	dan bai zhi xue chen dian wu	2
+地址码	di zhi ma	86
+电导电极	dian dao dian ji	43
+电导率	dian dao lv	107
+电导率标准溶液	dian dao lv biao zhun rong ye	49
+电极	dian ji	29
+电极常数	dian ji chang shu	94
+电极极片	dian ji ji pian	63
+电极浸泡液	dian ji jin pao ye	69
+电极前端	dian ji qian duan	5
+电极使用周期	dian ji shi yong zhou qi	45
+电极头	dian ji tou	18
+镀层	du ceng	70
+钝化	dun hua	60
+防水等级	fang shui deng ji	103
+防水管	fang shui guan	37
+非金属电极	fei jin shu dian ji	59
+分析纯氯化钾	fen xi chun lv hua jia	67
+钙镁沉淀物	gai mei chen dian wu	64
+功能码	gong neng ma	85
+工业污水	gong ye wu shui	25
+管道安装	guan dao an zhuang	101
+过氧化氢	guo yang hua qing	65
+缓冲剂	huan chong ji	98
+缓冲液	huan chong ye	30
+恢复性能	hui fu xing neng	58
+寄存器	ji cun qi	39
+寄存器标定	ji cun qi biao ding	7
+寄存器地址	ji cun qi di zhi	90
+极柱	ji zhu	62
+校验码	jiao yan ma	87
+校准	jiao zhun	92
+校准频度	jiao zhun pin du	42
+接线说明	jie xian shuo ming	31
+浸泡溶液	jin pao rong ye	4
+镜像报文	jing xiang bao wen	82
+宽电压	kuan dian ya	33
+宽电压供电	kuan dian ya gong dian	57
+连接螺纹	lian jie luo wen	16
+两点标定	liang dian biao ding	81
+氯化钾	lv hua jia	14
+氯化钾溶液	lv hua jia rong ye	77
+敏感梯度	min gan ti du	61
+柠檬酸	ning meng suan	72
+农业水产养殖	nong ye shui chan yang zhi	15
+漂白液	piao bai ye	3
+氢氟酸	qing fu suan	73
+氢离子浓度指数	qing li zi nong du zhi shu	109
+清洗电极	qing xi dian ji	80
+去离子水	qu li zi shui	76
+弱碱性	ruo jian xing	66
+弱碱性洗涤剂	ruo jian xing xi di ji	1
+弱酸弱碱	ruo suan ruo jian	22
+生活污水	sheng huo wu shui	24
+生料带	sheng liao dai	100
+手动补偿	shou dong bu chang	51
+手动温补	shou dong wen bu	104
+数据高字节	shu ju gao zi jie	54
+数据区	shu ju qu	84
+数据帧	shu ju zhen	26
+数据帧格式	shu ju zhen ge shi	88
+数值修正	shu zhi xiu zheng	53
+水产养殖	shui chan yang zhi	23
+酸碱度	suan jian du	108
+酸性酶溶液	suan xing mei rong ye	20
+调试软件	tiao shi ruan jian	97
+通信参数	tong xin can shu	6
+通信地址	tong xin di zhi	32
+通讯地址	tong xun di zhi	40
+通讯规约	tong xun gui yue	8
+通讯接口	tong xun jie kou	55
+通讯协议	tong xun xie yi	89
+温度	wen du	35
+温度补偿	wen du bu chang	106
+温度补偿模式	wen du bu chang mo shi	52
+五要素	wu yao su	13
+稀漂白液	xi piao bai ye	19
+稀洗涤剂	xi xi di ji	21
+稀盐酸	xi yan suan	75
+盐度	yan du	34
+液接界	ye jie jie	78
+液接界污染	ye jie jie wu ran	47
+易损消耗品	yi sun xiao hao pin	10
+一体式五要素变送器	yi ti shi wu yao su bian song qi	110
+引线	yin xian	17
+云平台	yun ping tai	9
+蒸馏水	zheng liu shui	74
+质保期	zhi bao qi	28
+直流供电	zhi liu gong dian	56
+自动补偿	zi dong bu chang	50
+自动温补	zi dong wen bu	105

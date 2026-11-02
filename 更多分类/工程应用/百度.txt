@@ -1,0 +1,58 @@
+# 词库名称: 百度
+# 词库分类: 互联网
+# 词库描述: 关于百度的词库
+# 词条样例: 文库、知道、百度空间、经验、百度阅读、百度旅游
+# 解析词数: 51
+# 解析异常: 0
+
+百度	bai du	51
+百度百科	bai du bai ke	42
+百度地图	bai du di tu	13
+百度翻译	bai du fan yi	12
+百度加速乐	bai du jia su le	16
+百度经验	bai du jing yan	38
+百度开放云平台	bai du kai fang yun ping tai	22
+百度空间	bai du kong jian	46
+百度理财	bai du li cai	17
+百度浏览器	bai du liu lan qi	18
+百度旅游	bai du lv you	34
+百度魔拍	bai du mo pai	14
+百度票务	bai du piao wu	24
+百度钱包	bai du qian bao	19
+百度视频	bai du shi pin	9
+百度识图	bai du shi tu	23
+百度手机卫士	bai du shou ji wei shi	20
+百度输入法	bai du shu ru fa	3
+百度搜藏	bai du sou cang	40
+百度贴吧	bai du tie ba	44
+百度图片	bai du tu pian	8
+百度团购	bai du tuan gou	7
+百度推广	bai du tui guang	4
+百度微任务	bai du wei ren wu	15
+百度卫士	bai du wei shi	1
+百度文库	bai du wen ku	50
+百度五笔输入法	bai du wu bi shu ru fa	21
+百度无线	bai du wu xian	6
+百度相册	bai du xiang ce	32
+百度校园	bai du xiao yuan	33
+百度新闻	bai du xin wen	11
+百度音乐	bai du yin yue	10
+百度影音	bai du ying yin	5
+百度应用	bai du ying yong	27
+百度游戏	bai du you xi	28
+百度阅读	bai du yue du	36
+百度云	bai du yun	30
+百度云网盘	bai du yun wang pan	29
+百度知道	bai du zhi dao	48
+百度众测	bai du zhong ce	31
+百科	bai ke	41
+经验	jing yan	37
+空间	kong jian	45
+浏览器	liu lan qi	2
+搜藏	sou cang	39
+贴吧	tie ba	43
+涂书笔记	tu shu bi ji	25
+文库	wen ku	49
+悠扬游戏	you yang you xi	26
+阅读	yue du	35
+知道	zhi dao	47

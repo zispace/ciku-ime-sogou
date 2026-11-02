@@ -1,0 +1,198 @@
+# 词库名称: 立邦涂料
+# 词库分类: 建筑
+# 词库描述: 立邦涂料员工方便使用
+# 词条样例: 一等品、弹性面涂、防潮、廊坊立邦、醇酸、环氧
+# 解析词数: 191
+# 解析异常: 0
+
+安墙宝	an qiang bao	174
+白锈	bai xiu	129
+保光性	bao guang xing	136
+保色性	bao se xing	137
+保温抹面砂浆	bao wen mo mian sha jiang	8
+闭水试验	bi shui shi yan	25
+边角处理	bian jiao chu li	88
+表面粗糙度	biao mian cu cao du	115
+丙烯酸防水涂料	bing xi suan fang shui tu liao	35
+丙烯酸聚氨酯面漆	bing xi suan ju an zhi mian qi	161
+丙烯酸外墙涂料	bing xi suan wai qiang tu liao	65
+厂内涂装	chang nei tu zhuang	91
+超耐污	chao nai wu	184
+车间底漆	che jian di qi	158
+车间涂装	che jian tu zhuang	92
+厨卫防水	chu wei fang shui	28
+除锈等级	chu xiu deng ji	113
+纯丙外墙漆	chun bing wai qiang qi	66
+醇溶无机富锌	chun rong wu ji fu xin	168
+醇酸	chun suan	177
+瓷砖背胶	ci zhuan bei jiao	50
+瓷砖胶	ci zhuan jiao	52
+瓷砖填缝剂	ci zhuan tian feng ji	44
+粗糙度	cu cao du	114
+大理石背胶	da li shi bei jiao	46
+大气区	da qi qu	147
+单组分背胶	dan zu fen bei jiao	49
+单组分聚氨酯	dan zu fen ju an zhi	37
+地固	di gu	53
+底漆	di qi	121
+地下室防水	di xia shi fang shui	29
+断裂伸长率	duan lie shen chang lv	12
+对比率	dui bi lv	14
+泛碱	fan jian	22
+反射隔热涂料	fan she ge re tu liao	62
+返锈	fan xiu	133
+防潮	fang chao	182
+防腐层次	fang fu ceng ci	122
+防霉	fang mei	183
+仿石涂料	fang shi tu liao	68
+防水	fang shui	41
+防水卷材	fang shui juan cai	27
+防水涂料	fang shui tu liao	40
+防水涂膜	fang shui tu mo	26
+分格缝	fen ge feng	4
+粉化	fen hua	18
+封闭漆	feng bi qi	118
+腐蚀环境	fu shi huan jing	112
+氟碳面漆	fu tan mian qi	160
+附着力	fu zhuo li	100
+干膜	gan mo	126
+干膜厚度	gan mo hou du	128
+干膜厚度控制	gan mo hou du kong zhi	84
+干湿交替区	gan shi jiao ti qu	149
+钢板预制	gang ban yu zhi	106
+钢桁梁	gang heng liang	152
+钢结构桥梁	gang jie gou qiao liang	155
+钢结构桥梁防腐设计	gang jie gou qiao liang fang fu she ji	82
+钢桥	gang qiao	156
+钢箱拱	gang xiang gong	153
+钢箱梁	gang xiang liang	154
+钢箱梁内表面涂装体系	gang xiang liang nei biao mian tu zhuang ti xi	87
+刚性防水	gang xing fang shui	32
+高强螺栓摩擦面	gao qiang luo shuan mo ca mian	151
+高强螺栓摩擦面涂装	gao qiang luo shuan mo ca mian tu zhuang	86
+工地涂装	gong di tu zhuang	93
+公路钢桥涂装规范	gong lu gang qiao tu zhuang gui fan	108
+构件预处理	gou jian yu chu li	105
+光泽度	guang ze du	96
+硅丙外墙漆	gui bing wai qiang qi	67
+硅酸锌车间底漆	gui suan xin che jian di qi	157
+硅酮密封胶	gui tong mi feng jiao	2
+滚涂	gun tu	102
+焊缝打磨	han feng da mo	89
+合格品	he ge pin	189
+划格试验	hua ge shi yan	98
+环境	huan jing	111
+环氧	huan yang	176
+环氧玻璃鳞片漆	huan yang bo li lin pian qi	163
+环氧彩砂	huan yang cai sha	42
+环氧封闭漆	huan yang feng bi qi	165
+环氧富锌	huan yang fu xin	175
+环氧富锌底漆	huan yang fu xin di qi	170
+环氧厚浆漆	huan yang hou jiang qi	162
+环氧磷酸锌底漆	huan yang lin suan xin di qi	166
+环氧云铁中间漆	huan yang yun tie zhong jian qi	164
+基材	ji cai	107
+基层处理	ji ceng chu li	24
+基层含水率	ji ceng han shui lv	23
+级喷砂除锈	ji pen sha chu xiu	85
+界面剂	jie mian ji	55
+净味内墙漆	jing wei nei qiang qi	77
+聚氨酯	ju an zhi	178
+聚氨酯防水涂料	ju an zhi fang shui tu liao	38
+聚硅氧烷面漆	ju gui yang wan mian qi	159
+聚合物水泥防水涂料	ju he wu shui ni fang shui tu liao	39
+开裂	kai lie	19
+抗甲醛内墙漆	kang jia quan nei qiang qi	76
+抗菌	kang jun	181
+抗裂腻子	kang lie ni zi	57
+抗裂砂浆	kang lie sha jiang	7
+空鼓	kong gu	20
+拉开法附着力	la kai fa fu zhuo li	99
+拉毛涂料	la mao tu liao	69
+拉伸强度	la shen qiang du	11
+廊坊立邦	lang fang li bang	179
+浪溅区	lang jian qu	148
+立邦	li bang	191
+立邦工业漆	li bang gong ye qi	171
+立邦涂料	li bang tu liao	173
+立邦重防腐	li bang zhong fang fu	172
+流挂	liu gua	132
+马赛克粘贴	ma sai ke zhan tie	45
+锚栓	mao shuan	5
+美缝剂	mei feng ji	43
+密封胶	mi feng jiao	3
+迷宫效应	mi gong xiao ying	140
+面漆	mian qi	119
+耐擦洗	nai ca xi	17
+耐候密封胶	nai hou mi feng jiao	1
+耐候性	nai hou xing	138
+耐碱玻纤网格布	nai jian bo xian wang ge bu	6
+耐人工老化	nai ren gong lao hua	16
+耐污外墙漆	nai wu wai qiang qi	64
+耐沾污	nai zhan wu	15
+内墙腻子	nei qiang ni zi	60
+内墙涂料	nei qiang tu liao	81
+腻子	ni zi	61
+粘结强度	nian jie qiang du	10
+喷砂	pen sha	116
+喷涂	pen tu	103
+片状颜料	pian zhuang yan liao	141
+漆膜检测	qi mo jian ce	95
+起泡	qi pao	134
+起砂	qi sha	21
+墙地防水	qiang di fang shui	31
+墙固	qiang gu	54
+桥梁防腐	qiao liang fang fu	145
+柔性瓷砖胶	rou xing ci zhuan jiao	51
+柔性防水	rou xing fang shui	33
+柔性腻子	rou xing ni zi	58
+乳胶漆	ru jiao qi	186
+色差	se cha	97
+设计寿命	she ji shou ming	110
+湿膜	shi mo	125
+湿膜厚度	shi mo hou du	127
+刷涂	shua tu	101
+双组分背胶	shuang zu fen bei jiao	48
+双组分聚氨酯	shuang zu fen ju an zhi	36
+水包砂多彩涂料	shui bao sha duo cai tu liao	71
+水包水多彩涂料	shui bao shui duo cai tu liao	72
+水泥基渗透结晶	shui ni ji shen tou jie jing	34
+水下区	shui xia qu	146
+水性无机富锌	shui xing wu ji fu xin	167
+弹性面涂	tan xing mian tu	185
+弹性外墙涂料	tan xing wai qiang tu liao	74
+涂层配套	tu ceng pei tao	124
+涂装缺陷	tu zhuang que xian	94
+涂装施工	tu zhuang shi gong	104
+涂装体系	tu zhuang ti xi	123
+外墙腻子	wai qiang ni zi	59
+外墙涂料	wai qiang tu liao	80
+外墙外保温体系	wai qiang wai bao wen ti xi	9
+维护周期	wei hu zhou qi	109
+无机富锌底漆	wu ji fu xin di qi	169
+无机矿物涂料	wu ji kuang wu tu liao	78
+无机内墙	wu ji nei qiang	180
+无机内墙涂料	wu ji nei qiang tu liao	79
+屋面防水	wu mian fang shui	30
+牺牲阳极	xi sheng yang ji	142
+现场补涂	xian chang bu tu	90
+箱型梁内表面	xiang xing liang nei biao mian	150
+锌盐	xin yan	130
+盐雾	yan wu	139
+咬底	yao di	131
+一等品	yi deng pin	188
+宜居	yi ju	190
+阴极保护	yin ji bao hu	143
+优等品	you deng pin	187
+找平腻子	zhao ping ni zi	56
+遮盖力	zhe gai li	13
+针孔	zhen kong	135
+真石漆	zhen shi qi	73
+质感涂料	zhi gan tu liao	70
+重防腐配套体系	zhong fang fu pei tao ti xi	83
+重防腐涂装	zhong fang fu tu zhuang	144
+中间漆	zhong jian qi	120
+重砖背胶	zhong zhuan bei jiao	47
+竹炭内墙漆	zhu tan nei qiang qi	75
+自清洁外墙涂料	zi qing jie wai qiang tu liao	63
+总干膜厚	zong gan mo hou	117

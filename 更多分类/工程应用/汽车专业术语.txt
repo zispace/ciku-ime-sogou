@@ -1,0 +1,225 @@
+# 词库名称: 汽车专业术语
+# 词库分类: 汽车工程
+# 词库描述: 汽车专业术语
+# 词条样例: 图例legend、吊运装置overheadhoist、号厂房工艺布置方案图、底盘平移台chassisshuttle、保险杠bumper、三类底盘threetypechassis
+# 解析词数: 218
+# 解析异常: 0
+
+凹顶活塞	ao ding huo sai	187
+半挂车间隙半径	ban gua che jian xi ban jing	40
+半挂牵引车承受的最大静载荷	ban gua qian yin che cheng shou de zui da jing zai he	51
+半自动换档机械式变速器	ban zi dong huan dang ji xie shi bian su qi	6
+闭式曲轴箱通风装置	bi shi qu zhou xiang tong feng zhuang zhi	157
+薄臂轴瓦	bo bi zhou wa	177
+不变间隙活塞	bu bian jian xi huo sai	182
+部分负荷	bu fen fu he	206
+侧向安装燃油喷射泵	ce xiang an zhuang ran you pen she beng	137
+柴油机排烟测定仪器	chai you ji pai yan ce ding yi qi	68
+长度计算用牵引座前置距	chang du ji suan yong qian yin zuo qian zhi ju	44
+车厢内部最大尺寸	che xiang nei bu zui da chi cun	45
+充量进气	chong liang jin qi	205
+充量系数	chong liang xi shu	154
+传动系的扭转振动	chuan dong xi de niu zhuan zhen dong	18
+传动系的噪声	chuan dong xi de zao sheng	17
+单缸式燃油喷射泵	dan gang shi ran you pen she beng	134
+导流屏式气门进气	dao liu ping shi qi men jin qi	150
+导轮可反转的变矩器	dao lun ke fan zhuan de bian ju qi	2
+底部突缘安装燃油喷射泵	di bu tu yuan an zhuang ran you pen she beng	139
+点火和喷油时刻控制系统	dian huo he pen you shi ke kong zhi xi tong	86
+点火时刻控制系统	dian huo shi ke kong zhi xi tong	85
+电子控制化油器	dian zi kong zhi hua you qi	78
+电子燃油喷射系统	dian zi ran you pen she xi tong	77
+电子同步变速装置	dian zi tong bu bian su zhuang zhi	3
+动力助力换档变速器	dong li zhu li huan dang bian su qi	8
+动平衡机	dong ping heng ji	167
+端部突缘安装式燃油喷射泵	duan bu tu yuan an zhuang shi ran you pen she beng	136
+二次空气喷射减速压阀	er ci kong qi pen she jian su ya fa	91
+发动机电子集中控制系统	fa dong ji dian zi ji zhong kong zhi xi tong	76
+飞轮壳	fei lun ke	196
+飞轮蓄能传动系	fei lun xu neng chuan dong xi	19
+分层充气	fen ceng chong qi	155
+分段式多档变速器	fen duan shi duo dang bian su qi	5
+分离轴承和分离套筒总成	fen li zhou cheng he fen li tao tong zong cheng	15
+分析测定方法和仪器	fen xi ce ding fang fa he yi qi	72
+峰值喷油压力	feng zhi pen you ya li	125
+复查试验	fu cha shi yan	98
+负荷控制的推迟喷油时刻	fu he kong zhi de tui chi pen you shi ke	81
+辅助充气约束系统	fu zhu chong qi yue shu xi tong	35
+辅助约束系统	fu zhu yue shu xi tong	34
+附装燃油箱中的电动燃油泵	fu zhuang ran you xiang zhong de dian dong ran you beng	115
+高海拔补偿式化油器	gao hai ba bu chang shi hua you qi	114
+给气比	gei qi bi	156
+公路事故或故障车辆的急修车	gong lu shi gu huo gu zhang che liang de ji xiu che	56
+功率突然变化影响试验	gong lv tu ran bian hua ying xiang shi yan	211
+功效性能状况分类	gong xiao xing neng zhuang kuang fen lei	29
+工作缸活塞回位弹簧	gong zuo gang huo sai hui wei tan huang	13
+光化学活性碳氢化合物	guang hua xue huo xing tan qing hua he wu	95
+光线有效通过长度	guang xian you xiao tong guo chang du	67
+滚花修复活塞	gun hua xiu fu huo sai	191
+号厂房工艺布置方案图	hao chang fang gong yi bu zhi fang an tu	218
+和滤波通道	he lv bo tong dao	36
+恒温控制式空气滤清器	heng wen kong zhi shi kong qi lv qing qi	112
+横向电磁波模式	heng xiang dian ci bo mo shi	30
+滑差	hua cha	1
+滑车架	hua che jia	37
+换气压缩行程	huan qi ya suo xing cheng	208
+活塞	huo sai	194
+活性碳罐贮存装置	huo xing tan guan zhu cun zhuang zhi	87
+极限侧向加速度试验	ji xian ce xiang jia su du shi yan	214
+机械阻抗分析系统	ji xie zu kang fen xi xi tong	22
+加热式氢火焰离子化检测器	jia re shi qing huo yan li zi hua jian ce qi	71
+驾驶室后车架最大可用长度	jia shi shi hou che jia zui da ke yong chang du	46
+加压式冷却法	jia ya shi leng que fa	105
+加油管	jia you guan	116
+减速点火提前控制装置	jian su dian huo ti qian kong zhi zhuang zhi	84
+角度轮	jiao du lun	168
+铰接车最大设计质量	jiao jie che zui da she ji zhi liang	53
+铰接车最大允许质量	jiao jie che zui da yun xu zhi liang	52
+阶梯顶活塞	jie ti ding huo sai	186
+进气迟后角	jin qi chi hou jiao	145
+进气持续角	jin qi chi xu jiao	146
+进气提前角	jin qi ti qian jiao	147
+进气紊流	jin qi wen liu	148
+进气涡流	jin qi wo liu	152
+菌形气门	jun xing qi men	144
+抗热变形活塞	kang re bian xing huo sai	183
+空气垫约束系统	kong qi dian yue shu xi tong	33
+空气滤清器及进排气系统	kong qi lv qing qi ji jin pai qi xi tong	113
+空燃比反馈控制系统	kong ran bi fan kui kong zhi xi tong	80
+快速傅里叶变换分析仪	kuai su fu li ye bian huan fen xi yi	23
+宽频人工电源网络	kuan pin ren gong dian yuan wang luo	28
+框架安装式燃油喷射泵	kuang jia an zhuang shi ran you pen she beng	133
+累积疲劳损伤原理	lei ji pi lao sun shang yuan li	50
+离合器的微处理机控制	li he qi de wei chu li ji kong zhi	11
+离合器机械式操纵机构	li he qi ji xie shi cao zong ji gou	16
+螺纹安装燃油喷射泵	luo wen an zhuang ran you pen she beng	135
+螺旋进气道进气	luo xuan jin qi dao jin qi	151
+螺旋弹簧加载双坡口油环	luo xuan tan huang jia zai shuang po kou you huan	179
+美国烟排放物试验循环	mei guo yan pai fang wu shi yan xun huan	62
+美国重型柴油机瞬态法	mei guo zhong xing chai you ji shun tai fa	61
+钠冷却气门	na leng que qi men	143
+逆时针	ni shi zhen	202
+扭振减振器	niu zhen jian zhen qi	165
+扭振平衡器	niu zhen ping heng qi	164
+排气排放物控制系统	pai qi pai fang wu kong zhi xi tong	92
+排气歧管热量控制阀	pai qi qi guan re liang kong zhi fa	110
+抛油圈	pao you quan	169
+喷孔长径比	pen kong chang jing bi	128
+喷油泵油缸数目	pen you beng you gang shu mu	131
+喷油始点	pen you shi dian	132
+喷油总效率	pen you zong xiao lv	126
+喷嘴液动力特性	pen zui ye dong li te xing	127
+偏心轴	pian xin zhou	159
+平顶活塞	ping ding huo sai	189
+平衡重	ping heng zhong	166
+气波增压器	qi bo zeng ya qi	101
+汽车尺寸控制图	qi che chi cun kong zhi tu	49
+汽车发动机	qi che fa dong ji	210
+汽车列车最大设计质量	qi che lie che zui da she ji zhi liang	55
+汽车列车最大允许质量	qi che lie che zui da yun xu zhi liang	54
+汽车模拟碰撞滑车试验装置	qi che mo ni peng zhuang hua che shi yan zhuang zhi	39
+汽车平顺性单脉冲输入行驶试验	qi che ping shun xing dan mai chong shu ru xing shi shi yan	212
+汽车平顺性随机输入行驶试验	qi che ping shun xing sui ji shu ru xing shi shi yan	213
+汽车设计的技术经济分析	qi che she ji de ji shu jing ji fen xi	48
+汽车噪声测量方法	qi che zao sheng ce liang fang fa	24
+气缸盖罩	qi gang gai zhao	197
+气门间隙调节螺钉	qi men jian xi tiao jie luo ding	142
+气门座镶圈嵌镶式气门座圈	qi men zuo xiang quan qian xiang shi qi men zuo quan	141
+气密性	qi mi xing	65
+气卸散装电石粉车	qi xie san zhuang dian shi fen che	58
+气卸散装化学粉粒车	qi xie san zhuang hua xue fen li che	57
+气卸散装煤粉车	qi xie san zhuang mei fen che	59
+气卸散装水泥车	qi xie san zhuang shui ni che	60
+气压补偿	qi ya bu chang	79
+汽油供给管	qi you gong ji guan	117
+汽油箱	qi you xiang	118
+牵引叉销至车辆前端的距离	qian yin cha xiao zhi che liang qian duan de ju li	41
+牵引装置至车辆前端的距离	qian yin zhuang zhi zhi che liang qian duan de ju li	42
+强化试验	qiang hua shi yan	96
+强制循环式化冷系统	qiang zhi xun huan shi hua leng xi tong	103
+切向进气道进气	qie xiang jin qi dao jin qi	149
+曲柄	qu bing	175
+曲柄半径	qu bing ban jing	170
+曲柄臂	qu bing bi	174
+曲柄销	qu bing xiao	173
+曲柄转角	qu bing zhuan jiao	171
+曲轴链轮	qu zhou lian lun	161
+曲轴箱	qu zhou xiang	158
+曲轴箱排放物控制系统	qu zhou xiang pai fang wu kong zhi xi tong	90
+曲轴箱强制通风装置	qu zhou xiang qiang zhi tong feng zhuang zhi	89
+曲轴油道	qu zhou you dao	176
+曲轴止推轴承	qu zhou zhi tui zhou cheng	178
+全斜齿常啮式变速器	quan xie chi chang nie shi bian su qi	9
+全直齿常啮式变速器	quan zhi chi chang nie shi bian su qi	10
+裙部开槽活塞	qun bu kai cao huo sai	193
+燃烧室口径比	ran shao shi kou jing bi	199
+燃油喷射泵传动装置	ran you pen she beng chuan dong zhuang zhi	129
+燃油箱	ran you xiang	122
+燃油蒸气回收系统	ran you zheng qi hui shou xi tong	140
+热流循环液冷却系统	re liu xun huan ye leng que xi tong	108
+扫气储器	sao qi chu qi	195
+上部安装燃油喷射泵	shang bu an zhuang ran you pen she beng	138
+声强与声强级	sheng qiang yu sheng qiang ji	27
+声压与声压级	sheng ya yu sheng ya ji	26
+湿度较正系数	shi du jiao zheng xi shu	70
+收缩行程	shou suo xing cheng	123
+水泵循环冷却系统	shui beng xun huan leng que xi tong	104
+顺时针	shun shi zhen	203
+速度测量典型方法	su du ce liang dian xing fang fa	38
+算术平均值	suan shu ping jun zhi	73
+台架试验	tai jia shi yan	97
+调温式空气滤清器	tiao wen shi kong qi lv qing qi	75
+通道面积比	tong dao mian ji bi	198
+筒形活塞	tong xing huo sai	185
+凸顶活塞	tu ding huo sai	188
+突缘安装喷油器壳体	tu yuan an zhuang pen you qi qiao ti	130
+推迟喷油时刻控制系统	tui chi pen you shi ke kong zhi xi tong	83
+椭圆形活塞	tuo yuan xing huo sai	184
+往复式内燃机	wang fu shi nei ran ji	209
+温差循环液冷却系统	wen cha xun huan ye leng que xi tong	107
+涡流比	wo liu bi	153
+无级传动	wu ji chuan dong	21
+五氧化二碘法	wu yang hua er dian fa	69
+系列化通用化标准化	xi lie hua tong yong hua biao zhun hua	47
+稀释空气样气收集袋	xi shi kong qi yang qi shou ji dai	64
+稀释排气混合气收集袋	xi shi pai qi hun he qi shou ji dai	63
+响度级与等响曲线	xiang du ji yu deng xiang qu xian	25
+镶因瓦钢片活塞	xiang yin wa gang pian huo sai	181
+谐振平衡器	xie zhen ping heng qi	163
+形槽活塞	xing cao huo sai	192
+行星式液力变速器	xing xing shi ye li bian su qi	4
+旋转方向	xuan zhuan fang xiang	204
+压力式水冷却系统	ya li shi shui leng que xi tong	106
+烟度计物理反应时间	yan du ji wu li fan ying shi jian	66
+液压蓄能传动	ye ya xu neng chuan dong	20
+仪表参考平面	yi biao can kao ping mian	32
+一氧化碳容积百分率	yi yang hua tan rong ji bai fen lv	74
+油位表	you wei biao	120
+油箱盖	you xiang gai	121
+油浴式空气滤清器	you yu shi kong qi lv qing qi	111
+右转	you zhuan	200
+预行程	yu xing cheng	124
+圆顶活塞	yuan ding huo sai	190
+增压和扫气装置	zeng ya he sao qi zhuang zhi	102
+增压器调节容气量的旁通阀	zeng ya qi tiao jie rong qi liang de pang tong fa	100
+振动平衡器	zhen dong ping heng qi	162
+蒸发排放物控制系统	zheng fa pai fang wu kong zhi xi tong	88
+制动平均有效压力	zhi dong ping jun you xiao ya li	207
+直接冷却式活塞	zhi jie leng que shi huo sai	180
+质量分配用牵引座前置距	zhi liang fen pei yong qian yin zuo qian zhi ju	43
+轴套	zhou tao	172
+主缸活塞回位弹簧	zhu gang huo sai hui wei tan huang	12
+注油控制装置	zhu you kong zhi zhuang zhi	119
+转速控制的推迟喷油时刻	zhuan su kong zhi de tui chi pen you shi ke	82
+转向盘毂及辐条盲区	zhuan xiang pan gu ji fu tiao mang qu	31
+转向盘转角阶跃输入试验	zhuan xiang pan zhuan jiao jie yue shu ru shi yan	215
+转向盘转角脉冲试验	zhuan xiang pan zhuan jiao mai chong shi yan	216
+转子轴颈	zhuan zi zhou jing	160
+自动换档机械式变速器	zi dong huan dang ji xie shi bian su qi	7
+自动调心分离轴承	zi dong tiao xin fen li zhou cheng	14
+自动愈合的防腐材料	zi dong yu he de fang fu cai liao	217
+自然循环液冷却系统	zi ran xun huan ye leng que xi tong	109
+综合排放浓度	zong he pai fang nong du	94
+综合排放质量	zong he pai fang zhi liang	93
+最低稳定工作转速试验	zui di wen ding gong zuo zhuan su shi yan	99
+左转	zuo zhuan	201

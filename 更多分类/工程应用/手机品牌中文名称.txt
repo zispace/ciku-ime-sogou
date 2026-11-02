@@ -1,0 +1,96 @@
+# 词库名称: 手机品牌中文名称
+# 词库分类: 手机
+# 词库描述: 手机品牌中文名称，涵括了国内外的绝大多数手机品牌！
+# 词条样例: 摩托罗拉、东芝、西门子、三洋、索尼、夏普
+# 解析词数: 89
+# 解析异常: 0
+
+阿尔卡特	a er ka te	84
+埃立特	ai li te	5
+爱立信	ai li xin	83
+奥克斯	ao ke si	25
+奥盛	ao sheng	38
+奔迈	ben mai	81
+波导	bo dao	66
+步步高	bu bu gao	33
+长虹	chang hong	35
+创维	chuang wei	23
+大显	da xian	60
+德赛	de sai	8
+迪比特	di bi te	68
+东信	dong xin	59
+东芝	dong zhi	73
+多普达	duo pu da	67
+泛泰	fan tai	26
+飞利浦	fei li pu	85
+海尔	hai er	61
+海信	hai xin	64
+恒基伟业	heng ji wei ye	10
+互通	hu tong	15
+华立	hua li	18
+华硕	hua shuo	41
+华为	hua wei	36
+华禹	hua yu	4
+惠普	hui pu	27
+技嘉	ji jia	34
+佳通	jia tong	3
+杰特	jie te	46
+金立	jin li	54
+京瓷	jing ci	75
+康佳	kang jia	62
+科健	ke jian	63
+科盛通信	ke sheng tong xin	20
+酷派	ku pai	43
+浪潮	lang chao	51
+乐华	le hua	52
+联想	lian xiang	29
+凌锐	ling rui	40
+明基	ming ji	48
+明基西门子	ming ji xi men zi	32
+摩普达	mo pu da	7
+摩托罗拉	mo tuo luo la	88
+南方高科	nan fang gao ke	58
+南极星	nan ji xing	12
+纽曼	niu man	1
+诺基亚	nuo ji ya	89
+苹果	ping guo	28
+普天	pu tian	16
+侨兴	qiao xing	21
+清华紫光	qing hua zi guang	45
+日产	ri chan	78
+萨基姆	sa ji mu	82
+三菱	san ling	77
+三星	san xing	80
+三洋	san yang	74
+桑达	sang da	53
+神达	shen da	24
+盛泰	sheng tai	6
+首信	shou xin	56
+数源	shu yuan	44
+斯达康	si da kang	37
+松下	song xia	79
+索尼	suo ni	76
+索尼爱立信	suo ni ai li xin	86
+天诺思	tian nuo si	69
+天时达	tian shi da	49
+天语	tian yu	31
+托普	tuo pu	39
+万利达	wan li da	50
+唯奥	wei ao	11
+唯开	wei kai	72
+唯科	wei ke	17
+西门子	xi men zi	87
+厦华	xia hua	30
+夏普	xia pu	71
+夏新	xia xin	65
+星星	xing xing	2
+熊猫	xiong mao	55
+伊诺	yi nuo	70
+伊势亚	yi shi ya	42
+亿通	yi tong	22
+友利通	you li tong	9
+宇达电通	yu da dian tong	47
+振华欧	zhen hua ou	19
+至高	zhi gao	14
+中兴	zhong xing	57
+中讯天创	zhong xun tian chuang	13

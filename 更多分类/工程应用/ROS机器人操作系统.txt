@@ -1,0 +1,120 @@
+# 词库名称: ROS机器人操作系统
+# 词库分类: 硬件
+# 词库描述: ROS机器人操作系统
+# 词条样例: 因子图、误差状态迭代卡尔曼滤波器、迭代卡尔曼滤波、运动畸变、平面点特征、曲率计算
+# 解析词数: 113
+# 解析异常: 0
+
+八叉树地图	ba cha shu di tu	27
+闭环因子	bi huan yin zi	103
+避障	bi zhang	5
+彩色地图	cai se di tu	70
+稠密地图	chou mi di tu	73
+传感器标定	chuan gan qi biao ding	58
+代价地图	dai jia di tu	19
+地面点提取	di mian dian ti qu	94
+点面特征	dian mian te zheng	87
+点线特征	dian xian te zheng	88
+点云分割	dian yun fen ge	95
+点云聚类	dian yun ju lei	93
+点云库	dian yun ku	25
+点云配准	dian yun pei zhun	46
+点云运动畸变校正	dian yun yun dong ji bian jiao zheng	102
+迭代卡尔曼滤波	die dai ka er man lv bo	110
+迭代最近点	die dai zui jin dian	45
+定位	ding wei	3
+动作	dong zuo	21
+度量地图	du liang di tu	72
+多传感器融合	duo chuan gan qi rong he	59
+多机器人系统	duo ji qi ren xi tong	6
+非线性优化	fei xian xing you hua	32
+分布式通信	fen bu shi tong xin	9
+服务	fu wu	22
+高斯牛顿法	gao si niu dun fa	30
+功能包	gong neng bao	12
+工作空间	gong zuo kong jian	13
+固态激光雷达	gu tai ji guang lei da	54
+观测模型	guan ce mo xing	34
+关键帧	guan jian zhen	90
+惯性测量单元	guan xing ce liang dan yuan	51
+光束平差法	guang shu ping cha fa	33
+广义迭代最近点	guang yi die dai zui jin dian	44
+轨迹规划	gui ji gui hua	66
+后端优化	hou duan you hua	84
+话题	hua ti	23
+回环检测	hui huan jian ce	42
+回环检测因子	hui huan jian ce yin zi	104
+回环修正	hui huan xiu zheng	41
+激光惯性里程计	ji guang guan xing li cheng ji	78
+激光惯性视觉里程计	ji guang guan xing shi jue li cheng ji	77
+激光雷达	ji guang lei da	55
+激光雷达里程计	ji guang lei da li cheng ji	82
+激光里程计因子	ji guang li cheng ji yin zi	106
+集群	ji qun	7
+机械臂	ji xie bi	63
+建图	jian tu	2
+角点特征	jiao dian te zheng	98
+节点	jie dian	24
+紧耦合	jin ou he	109
+局部规划器	ju bu gui hua qi	17
+卡尔曼增益	ka er man zeng yi	37
+控制器	kong zhi qi	16
+列文伯格马夸尔特	lie wen bo ge ma kua er te	29
+零拷贝通信	ling kao bei tong xin	20
+路径跟踪	lu jing gen zong	4
+轮式编码器	lun shi bian ma qi	48
+轮式里程计	lun shi li cheng ji	80
+内参	nei can	56
+碰撞检测	peng zhuang jian ce	65
+匹配	pi pei	100
+平面点特征	ping mian dian te zheng	97
+启动文件	qi dong wen jian	11
+前端里程计	qian duan li cheng ji	83
+嵌入式平台	qian ru shi ping tai	14
+曲率计算	qu lv ji suan	96
+去中心化	qu zhong xin hua	8
+全局规划器	quan ju gui hua qi	18
+全局描述子	quan ju miao shu zi	89
+全局注册	quan ju zhu ce	40
+全球定位系统	quan qiu ding wei xi tong	50
+三维重建	san wei chong jian	69
+深度相机	shen du xiang ji	53
+视觉标签	shi jue biao qian	47
+视觉惯性里程计	shi jue guan xing li cheng ji	79
+视觉里程计	shi jue li cheng ji	81
+实时动态定位	shi shi dong tai ding wei	49
+数据集	shu ju ji	68
+松耦合	song ou he	108
+算法	suan fa	86
+随机采样一致性	sui ji cai yang yi zhi xing	28
+特征点法	te zheng dian fa	75
+特征提取	te zheng ti qu	99
+体素地图	ti su di tu	92
+体素下采样	ti su xia cai yang	91
+同时定位与地图构建	tong shi ding wei yu di tu gou jian	1
+拓扑地图	tuo pu di tu	71
+外参	wai can	57
+位姿	wei zi	39
+位姿图优化	wei zi tu you hua	85
+误差状态迭代卡尔曼滤波器	wu cha zhuang tai die dai ka er man lv bo qi	111
+无人机	wu ren ji	62
+稀疏地图	xi shu di tu	74
+相机	xiang ji	52
+消息类型	xiao xi lei xing	10
+协方差	xie fang cha	38
+因子	yin zi	105
+因子图	yin zi tu	112
+因子图优化	yin zi tu you hua	113
+硬件加速	ying jian jia su	15
+预积分	yu ji fen	107
+运动规划	yun dong gui hua	67
+运动畸变	yun dong ji bian	101
+运动模型	yun dong mo xing	35
+占据栅格地图	zhan ju shan ge di tu	26
+正态分布变换	zheng tai fen bu bian huan	43
+直接法	zhi jie fa	76
+抓取	zhua qu	64
+状态估计	zhuang tai gu ji	60
+状态增量	zhuang tai zeng liang	36
+自主导航	zi zhu dao hang	61
+最小二乘	zui xiao er cheng	31

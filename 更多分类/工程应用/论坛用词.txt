@@ -1,0 +1,59 @@
+# 词库名称: 论坛用词
+# 词库分类: 手机专用
+# 词库描述: 手机输入法适用
+# 词条样例: 板斧、版副、踩一脚、超版、顶楼主、饭饭
+# 解析词数: 52
+# 解析异常: 0
+
+斑斑	ban ban	52
+板斧	ban fu	50
+版副	ban fu	49
+斑猪	ban zhu	51
+爆吧	bao ba	47
+暴汗	bao han	48
+爆楼	bao lou	46
+表这样	biao zhe yang	45
+别迷恋哥	bie mi lian ge	44
+踩一脚	cai yi jiao	43
+残念	can nian	42
+超版	chao ban	41
+超级版主	chao ji ban zhu	40
+沉底	chen di	39
+沉下去	chen xia qu	38
+顶楼主	ding lou zhu	37
+发贴机	fa tie ji	36
+饭饭	fan fan	35
+粉好	fen hao	33
+粉可爱	fen ke ai	32
+分特	fen te	34
+副版主	fu ban zhu	31
+弓虽	gong sui	30
+灰机	hui ji	29
+火星帖	huo xing tie	28
+极客	ji ke	27
+几楼的	ji lou de	26
+卡擦	ka ca	25
+兰州烧饼	lan zhou shao bing	24
+雷的外焦里嫩	lei de wai jiao li nen	23
+楼下的	lou xia de	22
+木油	mu you	21
+偶稀饭	ou xi fan	19
+呕像	ou xiang	20
+怕怕呀	pa pa ya	18
+拍飞	pai fei	17
+拍砖	pai zhuan	16
+喷子	pen zi	15
+瀑布汗	pu bu han	14
+色友	se you	13
+申精	shen jing	12
+坛主	tan zhu	11
+童鞋们	tong xie men	10
+外链	wai lian	9
+我闪	wo shan	8
+五毛党	wu mao dang	7
+稀饭你	xi fan ni	6
+虾米东东	xia mi dong dong	5
+有料	you liao	4
+找抽帖	zhao chou tie	3
+走召弓虽	zou zhao gong sui	2
+做人要厚道	zuo ren yao hou dao	1

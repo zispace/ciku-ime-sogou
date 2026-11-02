@@ -1,0 +1,303 @@
+# 词库名称: 数字芯片行业词汇
+# 词库分类: 电子工程
+# 词库描述: 设计数字芯片行业的常用词汇
+# 词条样例: 后端、时序、网表、建立时间、保持时间、时序裕量
+# 解析词数: 296
+# 解析异常: 0
+
+板级验证	ban ji yan zheng	111
+版图	ban tu	225
+版图规划	ban tu gui hua	201
+版图优化	ban tu you hua	77
+版图与原理图一致性检查	ban tu yu yuan li tu yi zhi xing jian cha	226
+保持时间	bao chi shi jian	281
+保持违例	bao chi wei li	142
+保留寄存器	bao liu ji cun qi	131
+比较器	bi jiao qi	98
+边界扫描	bian jie sao miao	196
+边界条件	bian jie tiao jian	4
+编码器	bian ma qi	257
+标准单元	biao zhun dan yuan	205
+并行处理	bing xing chu li	96
+布局	bu ju	235
+布线	bu xian	234
+测试访问端口控制器	ce shi fang wen duan kou kong zhi qi	195
+测试覆盖率	ce shi fu gai lv	194
+测试模式	ce shi mo shi	115
+测试平台	ce shi ping tai	253
+测试向量	ce shi xiang liang	222
+测试用例	ce shi yong li	7
+层次化设计	ceng ci hua she ji	146
+乘法器	cheng fa qi	99
+成品测试	cheng pin ce shi	177
+触发器	chu fa qi	288
+串行处理	chuan hang chu li	95
+串行外设接口	chuan hang wai she jie kou	220
+串扰	chuan rao	210
+串扰噪声	chuan rao zao sheng	187
+存储器	cun chu qi	168
+待测设计	dai ce she ji	246
+代码覆盖率	dai ma fu gai lv	250
+带隙基准	dai xi ji zhun	188
+单元库	dan yuan ku	20
+低功耗设计	di gong hao she ji	137
+地轨	di gui	16
+地平面	di ping mian	63
+低压差线性稳压器	di ya cha xian xing wen ya qi	189
+地址译码	di zhi yi ma	36
+地址总线	di zhi zong xian	156
+电平同步	dian ping tong bu	158
+电平转换器	dian ping zhuan huan qi	133
+电气规则检查	dian qi gui ze jian cha	200
+电迁移	dian qian yi	228
+电压降	dian ya jiang	229
+电压偏差	dian ya pian cha	83
+电源	dian yuan	237
+电源关断	dian yuan guan duan	135
+电源轨	dian yuan gui	17
+电源规划	dian yuan gui hua	64
+电源完整性	dian yuan wan zheng xing	122
+电源网格	dian yuan wang ge	230
+电源噪声	dian yuan zao sheng	185
+电子设计自动化	dian zi she ji zi dong hua	245
+定向测试	ding xiang ce shi	5
+动态功耗	dong tai gong hao	62
+动态随机存储器	dong tai sui ji cun chu qi	166
+读写控制	du xie kong zhi	152
+读写时序	du xie shi xu	37
+读写指针	du xie zhi zhen	31
+断言	duan yan	248
+断言覆盖率	duan yan fu gai lv	249
+多电压域	duo dian ya yu	134
+多路选择器	duo lu xuan ze qi	259
+多项目晶圆	duo xiang mu jing yuan	184
+多周期路径	duo zhou qi lu jing	270
+二进制码	er jin zhi ma	29
+反相器	fan xiang qi	49
+方形扁平无引脚封装	fang xing bian ping wu yin jiao feng zhuang	179
+仿真	fang zhen	284
+封装	feng zhuang	208
+覆盖率	fu gai lv	252
+复位	fu wei	287
+复位同步器	fu wei tong bu qi	161
+负载电容	fu zai dian rong	141
+高速串行总线	gao su chuan xing zong xian	217
+格雷码	ge lei ma	30
+隔离单元	ge li dan yuan	132
+工程变更单	gong cheng bian geng dan	65
+工程样片	gong cheng yang pian	114
+功耗	gong hao	240
+功耗分析	gong hao fen xi	15
+功耗优化	gong hao you hua	75
+功能测试	gong neng ce shi	120
+功能断言	gong neng duan yan	70
+功能仿真	gong neng fang zhen	11
+功能覆盖率	gong neng fu gai lv	251
+功能模块	gong neng mo kuai	173
+工艺角	gong yi jiao	138
+工艺库	gong yi ku	204
+工艺偏差	gong yi pian cha	84
+故障覆盖率	gu zhang fu gai lv	116
+关键路径	guan jian lu jing	278
+过冲	guo chong	86
+核心电源	he xin dian yuan	236
+后端	hou duan	293
+互补金属氧化物半导体	hu bu jin shu yang hua wu ban dao ti	174
+互连线	hu lian xian	19
+缓冲器	huan chong qi	50
+回归测试	hui gui ce shi	66
+或非门	huo fei men	47
+或门	huo men	45
+集成电路	ji cheng dian lu	296
+集成电路总线	ji cheng dian lu zong xian	219
+寄存器	ji cun qi	289
+寄存器传输级	ji cun qi chuan shu ji	261
+极端工况	ji duan gong kuang	3
+计分板	ji fen ban	67
+奇偶校验	ji ou jiao yan	106
+寄生参数	ji sheng can shu	125
+寄生电容	ji sheng dian rong	124
+寄生电阻	ji sheng dian zu	123
+计数器	ji shu qi	256
+加法器	jia fa qi	100
+架构设计	jia gou she ji	54
+建立时间	jian li shi jian	282
+建立违例	jian li wei li	143
+监视器	jian shi qi	69
+接口定义	jie kou ding yi	51
+接口时序	jie kou shi xu	109
+金属层	jin shu ceng	127
+金属走线	jin shu zou xian	18
+进位链	jin wei lian	170
+静电放电	jing dian fang dian	206
+静电防护	jing dian fang hu	80
+静态时序分析	jing tai shi xu fen xi	283
+静态随机存储器	jing tai sui ji cun chu qi	167
+晶圆	jing yuan	209
+晶圆测试	jing yuan ce shi	178
+晶圆代工厂	jing yuan dai gong chang	183
+竞争冒险	jing zheng mao xian	149
+开关功耗	kai guan gong hao	60
+可测性设计	ke ce xing she ji	224
+空满标志	kong man biao zhi	32
+控制单元	kong zhi dan yuan	171
+控制逻辑	kong zhi luo ji	40
+控制信号	kong zhi xin hao	24
+跨时钟域	kua shi zhong yu	269
+跨域握手	kua yu wo shou	33
+老化测试	lao hua ce shi	118
+量产	liang chan	113
+良率	liang lv	207
+流片	liu pian	129
+流水线设计	liu shui xian she ji	97
+路径分析	lu jing fen xi	21
+逻辑库	luo ji ku	56
+逻辑设计	luo ji she ji	73
+逻辑综合	luo ji zong he	148
+裸片	luo pian	182
+码型转换	ma xing zhuan huan	28
+脉冲同步	mai chong tong bu	159
+毛刺	mao ci	150
+门级仿真	men ji fang zhen	9
+门级网表	men ji wang biao	147
+门控时钟	men kong shi zhong	136
+门延迟	men yan chi	276
+面积	mian ji	238
+面积优化	mian ji you hua	14
+模块划分	mo kuai hua fen	52
+模块化设计	mo kuai hua she ji	145
+模数转换器	mo shu zhuan huan qi	213
+内建自测试	nei jian zi ce shi	197
+片上系统	pian shang xi tong	243
+片选信号	pian xuan xin hao	153
+前端	qian duan	294
+球栅阵列	qiu shan zhen lie	181
+驱动能力	qu dong neng li	140
+驱动器	qu dong qi	68
+热噪声	re zao sheng	186
+扫描测试	sao miao ce shi	117
+扫描链	sao miao lian	223
+闪存	shan cun	165
+上拉电阻	shang la dian zu	89
+设计迭代	she ji die dai	12
+设计规则检查	she ji gui ze jian cha	227
+设计约束文件	she ji yue shu wen jian	203
+使能信号	shi neng xin hao	154
+失效分析	shi xiao fen xi	81
+时序	shi xu	290
+时序报告	shi xu bao gao	144
+时序仿真	shi xu fang zhen	10
+时序检查	shi xu jian cha	22
+时序库	shi xu ku	57
+时序逻辑	shi xu luo ji	92
+时序收敛	shi xu shou lian	280
+时序优化	shi xu you hua	76
+时序裕量	shi xu yu liang	279
+时序约束	shi xu yue shu	272
+时钟	shi zhong	291
+时钟倍频	shi zhong bei pin	162
+时钟抖动	shi zhong dou dong	104
+时钟分频	shi zhong fen pin	163
+时钟功耗	shi zhong gong hao	59
+时钟偏斜	shi zhong pian xie	232
+时钟漂移	shi zhong piao yi	103
+时钟使能	shi zhong shi neng	42
+时钟树综合	shi zhong shu zong he	233
+时钟延迟	shi zhong yan chi	231
+时钟域	shi zhong yu	151
+数据包	shu ju bao	107
+数据采样	shu ju cai yang	35
+数据翻转率	shu ju fan zhuan lv	58
+数据缓存	shu ju huan cun	27
+数据通路	shu ju tong lu	172
+数据通路优化	shu ju tong lu you hua	41
+数据位宽	shu ju wei kuan	157
+数据总线	shu ju zong xian	155
+数模转换器	shu mo zhuan huan qi	212
+闩锁防护	shuan suo fang hu	79
+闩锁效应	shuan suo xiao ying	176
+双倍数据率内存	shuang bei shu ju lv nei cun	216
+速度测试	su du ce shi	119
+算术逻辑单元	suan shu luo ji dan yuan	260
+随机测试	sui ji ce shi	6
+随机激励	sui ji ji li	71
+锁存器	suo cun qi	255
+锁相环	suo xiang huan	214
+天线效应	tian xian xiao ying	78
+天线效应检查	tian xian xiao ying jian cha	199
+同步	tong bu	267
+同步复位	tong bu fu wei	265
+同步信号	tong bu xin hao	38
+同或门	tong huo men	43
+通孔	tong kong	126
+通用串行总线	tong yong chuan xing zong xian	215
+通用输入输出	tong yong shu ru shu chu	254
+通用异步收发器	tong yong yi bu shou fa qi	218
+网表	wang biao	286
+微架构	wei jia gou	53
+伪路径	wei lu jing	271
+温度偏差	wen du pian cha	82
+握手信号	wo shou xin hao	160
+物理设计	wu li she ji	74
+物理验证	wu li yan zheng	130
+系统集成	xi tong ji cheng	1
+系统验证	xi tong yan zheng	110
+下冲	xia chong	85
+下拉电阻	xia la dian zu	88
+现场可编程门阵列	xian chang ke bian cheng men zhen lie	242
+线负载模型	xian fu zai mo xing	139
+线延迟	xian yan chi	275
+相位差	xiang wei cha	101
+泄漏功耗	xie lou gong hao	61
+协议解析	xie yi jie xi	108
+信号同步	xin hao tong bu	34
+信号完整性	xin hao wan zheng xing	121
+芯粒	xin li	175
+芯片	xin pian	295
+芯片集成	xin pian ji cheng	2
+芯片级封装	xin pian ji feng zhuang	180
+芯片调试	xin pian tiao shi	112
+性能	xing neng	239
+性能优化	xing neng you hua	13
+形式验证	xing shi yan zheng	247
+悬空引脚	xuan kong yin jiao	90
+循环冗余校验	xun huan rong yu jiao yan	105
+压摆率	ya bai lv	274
+亚稳态	ya wen tai	268
+延迟	yan chi	277
+延迟锁相环	yan chi suo xiang huan	190
+验证	yan zheng	292
+验证计划	yan zheng ji hua	8
+验证平台	yan zheng ping tai	72
+异步	yi bu	266
+异步复位	yi bu fu wei	264
+异步信号	yi bu xin hao	39
+移动产业处理器接口	yi dong chan ye chu li qi jie kou	191
+异或门	yi huo men	44
+译码器	yi ma qi	258
+移位寄存器	yi wei ji cun qi	169
+硬件描述语言	ying jian miao shu yu yan	262
+有限状态机	you xian zhuang tai ji	263
+与非门	yu fei men	48
+与门	yu men	46
+约束	yue shu	273
+运算单元	yun suan dan yuan	25
+噪声	zao sheng	211
+占空比	zhan kong bi	102
+制程工艺	zhi cheng gong yi	128
+指令译码	zhi ling yi ma	26
+知识产权核	zhi shi chan quan he	241
+仲裁器	zhong cai qi	164
+专用集成电路	zhuan yong ji cheng dian lu	244
+状态编码	zhuang tai bian ma	23
+状态跳转	zhuang tai tiao zhuan	94
+自动布局布线	zi dong bu ju bu xian	202
+自动测试设备	zi dong ce shi she bei	193
+自动测试向量生成	zi dong ce shi xiang liang sheng cheng	198
+综合	zong he	285
+综合脚本	zong he jiao ben	55
+总线	zong xian	221
+总线协议	zong xian xie yi	192
+组合环路	zu he huan lu	91
+组合逻辑	zu he luo ji	93
+阻抗匹配	zu kang pi pei	87

@@ -1,0 +1,424 @@
+# 词库名称: 固井工程
+# 词库分类: 矿业勘探
+# 词库描述: 固井专业词汇
+# 词条样例: 固井、居中度、摩阻、井身结构、前置液、冲洗液
+# 解析词数: 417
+# 解析异常: 0
+
+安全系数	an quan xi shu	244
+凹陷	ao xian	31
+白垩系	bai e xi	106
+白垩系下统	bai e xi xia tong	79
+白云质泥岩	bai yun zhi ni yan	75
+半大样试验	ban da yang shi yan	178
+泵冲	beng chong	152
+泵压	beng ya	382
+泵注	beng zhu	381
+壁厚	bi hou	317
+变密度	bian mi du	310
+憋堵	bie du	193
+憋高压	bie gao ya	133
+憋压候凝	bie ya hou ning	128
+采油工艺研究院	cai you gong yi yan jiu yuan	304
+测井	ce jing	364
+侧钻点	ce zuan dian	168
+层流	ceng liu	345
+沉降	chen jiang	338
+沉砂	chen sha	214
+重叠段	chong die duan	119
+冲洗效率	chong xi xiao lv	222
+冲洗液	chong xi ye	401
+稠化曲线	chou hua qu xian	182
+稠化时间	chou hua shi jian	217
+稠化实验	chou hua shi yan	224
+储层	chu ceng	111
+储层段	chu ceng duan	39
+储集岩	chu ji yan	63
+初切	chu qie	216
+出水点	chu shui dian	125
+粗砂岩	cu sha yan	49
+大钩载荷	da gou zai he	242
+大样试验	da yang shi yan	179
+当量循环密度	dang liang xun huan mi du	333
+倒划眼	dao hua yan	212
+地层孔隙压力	di ceng kong xi ya li	35
+地层流体	di ceng liu ti	269
+地层破裂压力	di ceng po lie ya li	36
+地层失稳	di ceng shi wen	3
+地层压力	di ceng ya li	336
+地层压力系数	di ceng ya li xi shu	37
+地层岩性	di ceng yan xing	110
+第二界面	di er jie mian	306
+地破试验	di po shi yan	8
+地温梯度	di wen ti du	265
+第一界面	di yi jie mian	307
+地应力	di ying li	12
+地质分层	di zhi fen ceng	109
+地质监督	di zhi jian du	259
+吊灌	diao guan	251
+顶部强度	ding bu qiang du	226
+顶替	ding ti	273
+顶替效率	ding ti xiao lv	413
+顶替液	ding ti ye	400
+顶替液用量	ding ti ye yong liang	294
+顶通	ding tong	206
+定向接头	ding xiang jie tou	157
+定向井固井	ding xiang jing gu jing	373
+动当量密度	dong dang liang mi du	252
+东疆项目经理部	dong jiang xiang mu jing li bu	138
+动切力	dong qie li	347
+动液压力	dong ye ya li	388
+断层	duan ceng	33
+断裂	duan lie	34
+断裂带	duan lie dai	32
+段容	duan rong	118
+阀门	fa men	200
+返出量	fan chu liang	249
+返高	fan gao	342
+反挤	fan ji	147
+反计量	fan ji liang	205
+返浆	fan jiang	144
+防窜	fang cuan	398
+放回水	fang hui shui	231
+防喷器	fang pen qi	211
+防喷器芯子	fang pen qi xin zi	210
+分级箍	fen ji gu	324
+分级固井	fen ji gu jing	375
+分散剂	fen san ji	355
+粉砂岩	fen sha yan	52
+风城组	feng cheng zu	98
+封固井段	feng gu jing duan	120
+浮阀	fu fa	158
+浮箍	fu gu	326
+复合套管	fu he tao guan	264
+附加量	fu jia liang	117
+附加系数	fu jia xi shu	291
+阜康断裂带	fu kang duan lie dai	136
+阜康油田	fu kang you tian	140
+浮鞋	fu xie	325
+扶正器	fu zheng qi	370
+盖层	gai ceng	62
+盖层段	gai ceng duan	38
+干混	gan hun	289
+刚度比	gang du bi	241
+钢级	gang ji	316
+刚性扶正器	gang xing fu zheng qi	369
+高压管线	gao ya guan xian	201
+膏盐层	gao yan ceng	25
+隔层	ge ceng	61
+隔离液	ge li ye	402
+狗腿度	gou tui du	363
+构造位置	gou zao wei zhi	172
+古近系	gu jin xi	105
+固井	gu jing	417
+固井方案	gu jing fang an	302
+固井附件	gu jing fu jian	145
+固井工程	gu jing gong cheng	416
+固井工程师	gu jing gong cheng shi	1
+固井监督	gu jing jian du	261
+固井设计	gu jing she ji	358
+固井施工	gu jing shi gong	301
+固井协作会	gu jing xie zuo hui	176
+固井应急预案	gu jing ying ji yu an	146
+固井质量	gu jing zhi liang	393
+古生界	gu sheng jie	102
+灌浆	guan jiang	208
+关井候凝	guan jing hou ning	190
+含砾泥岩	han li ni yan	68
+郝家沟组	hao jia gou zu	91
+候凝	hou ning	396
+候凝时间	hou ning shi jian	395
+后效	hou xiao	174
+后效持续时间	hou xiao chi xu shi jian	114
+后效显示	hou xiao xian shi	17
+互层	hu ceng	65
+环空	huan kong	392
+环空带压	huan kong dai ya	267
+环空返速	huan kong fan su	391
+环空容积	huan kong rong ji	293
+环空压力	huan kong ya li	390
+缓凝	huan ning	330
+缓凝剂	huan ning ji	354
+黄山街组	huang shan jie zu	92
+黄铁矿	huang tie kuang	23
+灰罐	hui guan	203
+灰罐车	hui guan che	186
+灰黑色碳质泥岩	hui hei se tan zhi ni yan	67
+灰质泥岩	hui zhi ni yan	44
+混浆	hun jiang	198
+激动压力	ji dong ya li	255
+吉康油田	ji kang you tian	139
+技套脚	ji tao jiao	127
+基值	ji zhi	112
+夹层	jia ceng	60
+佳木河组	jia mu he zu	97
+加重剂	jia zhong ji	350
+加重钻杆	jia zhong zuan gan	154
+减轻剂	jian qing ji	349
+将军庙组	jiang jun miao zu	100
+降失水剂	jiang shi shui ji	356
+浆体稳定性	jiang ti wen ding xing	181
+浆柱结构	jiang zhu jie gou	239
+胶结	jiao jie	308
+胶塞	jiao sai	322
+解卡	jie ka	194
+节流循环	jie liu xun huan	250
+界面	jie mian	309
+井壁	jing bi	271
+井壁稳定	jing bi wen ding	270
+静当量密度	jing dang liang mi du	253
+井底当量密度	jing di dang liang mi du	254
+井底温度	jing di wen du	166
+井底压力	jing di ya li	124
+井径	jing jing	365
+井径扩大率	jing jing kuo da lv	170
+井井子沟组	jing jing zi gou zu	99
+井控风险	jing kong feng xian	258
+井口压力	jing kou ya li	123
+井漏	jing lou	328
+静切力	jing qie li	346
+井身结构	jing shen jie gou	409
+井筒	jing tong	266
+井斜	jing xie	362
+井眼	jing yan	366
+井眼轨迹	jing yan gui ji	303
+井眼曲率	jing yan qu lv	240
+静液压力	jing ye ya li	389
+静液柱压力	jing ye zhu ya li	332
+静止温度	jing zhi wen du	164
+居中度	ju zhong du	415
+抗挤强度	kang ji qiang du	121
+抗拉强度	kang la qiang du	246
+抗内压强度	kang nei ya qiang du	245
+抗压强度	kang ya qiang du	281
+抗盐	kang yan	180
+抗盐水泥浆	kang yan shui ni jiang	234
+抗折强度	kang zhe qiang du	280
+克拉玛依组	ke la ma yi zu	90
+孔隙度	kong xi du	278
+扣型	kou xing	248
+垮塌	kua ta	213
+快速接头	kuai su jie tou	202
+立式罐	li shi guan	185
+立压	li ya	188
+砾岩	li yan	47
+邻井数据	lin jing shu ju	115
+领浆	ling jiang	238
+流变性	liu bian xing	221
+流动度	liu dong du	219
+流量计	liu liang ji	197
+隆起	long qi	29
+漏失	lou shi	329
+漏失点	lou shi dian	126
+漏速	lou su	149
+漏转溢	lou zhuan yi	4
+芦草沟组	lu cao gou zu	86
+螺杆	luo gan	159
+螺纹	luo wen	314
+裸眼	luo yan	134
+裸眼段	luo yan duan	171
+煤层	mei ceng	42
+煤岩	mei yan	72
+摩阻	mo zu	410
+目的层	mu di ceng	41
+目的层段	mu di ceng duan	40
+内径	nei jing	319
+泥饼	ni bing	272
+泥浆工程师	ni jiang gong cheng shi	2
+泥岩	ni yan	54
+泥质白云岩	ni zhi bai yun yan	73
+泥质粉砂岩	ni zhi fen sha yan	53
+黏土矿物	nian tu kuang wu	22
+凝灰岩	ning hui yan	76
+凝灰质白云岩	ning hui zhi bai yun yan	74
+凝灰质泥岩	ning hui zhi ni yan	77
+排量	pai liang	122
+配浆	pei jiang	288
+配浆水	pei jiang shui	287
+碰压	peng ya	379
+膨胀剂	peng zhang ji	351
+偏心度	pian xin du	371
+平地泉组	ping di quan zu	83
+评价井	ping jia jing	263
+破裂压力	po lie ya li	335
+破乳电压	po ru dian ya	162
+气藏	qi cang	57
+气测解释	qi ce jie shi	19
+气测录井	qi ce lu jing	20
+气窜	qi cuan	397
+七克台组	qi ke tai zu	96
+前置液	qian zhi ye	403
+前置液用量	qian zhi ye yong liang	296
+轻浆	qing jiang	207
+球扶	qiu fu	153
+取样	qu yang	285
+驱油隔离液	qu you ge li ye	233
+圈闭	quan bi	59
+全烃	quan ting	18
+全烃值	quan ting zhi	113
+圈压	quan ya	230
+泉子街组	quan zi jie zu	84
+人工计量	ren gong ji liang	130
+溶蚀孔	rong shi kong	21
+塞流	sai liu	343
+三叠系中上统	san die xi zhong shang tong	80
+三间房组	san jian fang zu	95
+三塘湖盆地	san tang hu pen di	89
+砂砾岩	sha li yan	48
+砂岩层	sha yan ceng	55
+筛布	shai bu	131
+闪凝	shan ning	331
+上水效率	shang shui xiao lv	151
+渗漏	shen lou	150
+渗透率	shen tou lv	279
+声幅测井	sheng fu ce jing	394
+升降温实验	sheng jiang wen shi yan	225
+失返	shi fan	6
+失返性漏失	shi fan xing lou shi	192
+施工参数	shi gong can shu	300
+施工排量	shi gong pai liang	298
+施工时间	shi gong shi jian	297
+施工压力	shi gong ya li	299
+失水量	shi shui liang	218
+试压	shi ya	209
+失重	shi zhong	399
+实钻数据	shi zuan shu ju	116
+双级固井	shuang ji gu jing	376
+水基泥浆	shui ji ni jiang	276
+水泥车	shui ni che	187
+水泥返高	shui ni fan gao	341
+水泥附加量	shui ni fu jia liang	290
+水泥环	shui ni huan	313
+水泥浆	shui ni jiang	406
+水泥浆报告	shui ni jiang bao gao	257
+水泥浆密度	shui ni jiang mi du	405
+水泥浆稳定性	shui ni jiang wen ding xing	337
+水泥浆用量	shui ni jiang yong liang	295
+水泥石	shui ni shi	404
+水泥石强度	shui ni shi qiang du	228
+水泥头	shui ni tou	323
+水平地应力	shui ping di ying li	11
+水平段长	shui ping duan zhang	167
+水平井	shui ping jing	262
+水平井固井	shui ping jing gu jing	374
+水西沟组	shui xi gou zu	93
+塑性粘度	su xing nian du	348
+碎屑岩	sui xie yan	27
+碳酸盐岩	tan suan yan yan	26
+弹性扶正器	tan xing fu zheng qi	368
+碳质泥岩	tan zhi ni yan	46
+套管	tao guan	412
+套管附件	tao guan fu jian	321
+套管钢级	tao guan gang ji	315
+套管居中度	tao guan ju zhong du	414
+套管内容积	tao guan nei rong ji	292
+套管偏心	tao guan pian xin	372
+套管柱	tao guan zhu	411
+套压	tao ya	189
+替浆	ti jiang	380
+替浆量	ti jiang liang	232
+添加剂	tian jia ji	357
+条湖凹陷	tiao hu ao xian	88
+条块	tiao kuai	87
+停机实验	ting ji shi yan	227
+烃源岩	ting yuan yan	64
+通径	tong jing	320
+吐哈盆地	tu ha pen di	141
+吐哈油田	tu ha you tian	305
+凸起	tu qi	28
+洼陷	wa xian	30
+外掺料	wai chan liao	129
+外径	wai jing	318
+完井	wan jing	360
+完井工程	wan jing gong cheng	359
+完钻	wan zuan	135
+尾管	wei guan	378
+尾管固井	wei guan gu jing	377
+微环隙	wei huan xi	312
+尾浆	wei jiang	236
+微裂缝	wei lie feng	311
+温度梯度	wen du ti du	165
+紊流	wen liu	344
+无磁钻铤	wu ci zuan ting	156
+梧桐沟组	wu tong gou zu	85
+细砂岩	xi sha yan	51
+西山窑组	xi shan yao zu	94
+析水	xi shui	339
+西探	xi tan	137
+下灰	xia hui	199
+下套管	xia tao guan	256
+现场配浆	xian chang pei jiang	286
+限流短节	xian liu duan jie	155
+相容性实验	xiang rong xing shi yan	223
+消泡剂	xiao pao ji	352
+小样试验	xiao yang shi yan	177
+新近系	xin jin xi	104
+新生界	xin sheng jie	101
+旋流扶正器	xuan liu fu zheng qi	367
+玄武岩	xuan wu yan	78
+循环	xun huan	408
+循环温度	xun huan wen du	163
+循环压耗	xun huan ya hao	407
+压力窗口	ya li chuang kou	334
+压力系数	ya li xi shu	108
+压稳	ya wen	387
+压稳设计	ya wen she ji	386
+岩屑	yan xie	173
+养护	yang hu	284
+养护温度	yang hu wen du	282
+养护压力	yang hu ya li	283
+液面	ye mian	5
+异常低压	yi chang di ya	13
+异常高压	yi chang gao ya	14
+溢流	yi liu	327
+荧光	ying guang	16
+硬石膏	ying shi gao	24
+油饼	you bing	132
+油藏	you cang	58
+油基泥浆	you ji ni jiang	277
+油井水泥物理性能	you jing shui ni wu li xing neng	183
+游离水	you li shui	220
+油气藏	you qi cang	56
+油气窜流	you qi cuan liu	268
+油气上窜	you qi shang cuan	15
+油气上窜速度	you qi shang cuan su du	191
+油气显示	you qi xian shi	175
+油水比	you shui bi	161
+油页岩	you ye yan	43
+遇卡	yu ka	195
+遇阻	yu zu	196
+运灰车	yun hui che	204
+云质泥岩	yun zhi ni yan	45
+杂色砂砾岩	za se sha li yan	70
+早强剂	zao qiang ji	353
+造斜点	zao xie dian	169
+造斜率	zao xie lv	361
+增韧加砂	zeng ren jia sha	235
+真空段	zhen kong duan	143
+中间浆	zhong jian jiang	237
+重浆	zhong jiang	7
+重浆帽	zhong jiang mao	148
+终切	zhong qie	215
+中砂岩	zhong sha yan	50
+中生界	zhong sheng jie	103
+中性点	zhong xing dian	243
+侏罗系	zhu luo xi	107
+侏罗系上统	zhu luo xi shang tong	82
+侏罗系中统	zhu luo xi zhong tong	81
+注水泥	zhu shui ni	385
+注替	zhu ti	384
+注替排量	zhu ti pai liang	383
+转换接头	zhuan huan jie tou	247
+转扣接头	zhuan kou jie tou	184
+准噶尔盆地	zhun ga er pen di	142
+紫红色泥岩	zi hong se ni yan	69
+紫色泥岩	zi se ni yan	66
+自由水	zi you shui	340
+棕黄色粉砂岩	zong huang se fen sha yan	71
+钻井监督	zuan jing jian du	260
+钻井液	zuan jing ye	275
+钻井液性能	zuan jing ye xing neng	274
+钻具组合	zuan ju zu he	160
+最大水平主应力	zui da shui ping zhu ying li	10
+最小水平主应力	zui xiao shui ping zhu ying li	9
+座卡	zuo ka	229

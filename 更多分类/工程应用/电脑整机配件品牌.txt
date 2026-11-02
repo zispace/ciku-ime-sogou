@@ -1,0 +1,143 @@
+# 词库名称: 电脑整机配件品牌
+# 词库分类: 手机专用
+# 词库描述: 手机输入法适用
+# 词条样例: 科脑、丽台、精威、华擎、映泰
+# 解析词数: 136
+# 解析异常: 0
+
+爱迪麦斯	ai di mai si	14
+艾尔莎	ai er sha	76
+艾泰	ai tai	15
+奥美嘉	ao mei jia	84
+宝朗	bao lang	38
+宝联	bao lian	62
+贝尔金	bei er jin	30
+飚王	biao wang	1
+标星	biao xing	93
+博达通信	bo da tong xin	13
+超胜	chao sheng	111
+超微	chao wei	126
+晨日	chen ri	28
+承启	cheng qi	75
+创见	chuang jian	110
+大水牛	da shui niu	22
+迪兰恒进	di lan heng jin	80
+貂王	diao wang	26
+顶星	ding xing	125
+恩雅	en ya	74
+饭山	fan shan	48
+方佳	fang jia	36
+飞鱼星	fei yu xing	12
+富彩	fu cai	70
+高锐	gao rui	11
+耕昇	geng sheng	67
+冠捷	guan jie	56
+冠盟	guan meng	124
+海创	hai chuang	73
+瀚视奇	han shi qi	46
+汉王	han wang	29
+黑金刚	hei jin gang	106
+宏嘉	hong jia	123
+华擎	hua qing	130
+黄金眼	huang jin yan	31
+皇牌	huang pai	40
+惠科	hui ke	51
+惠浦	hui pu	49
+慧源	hui yuan	94
+火龙王	huo long wang	63
+积嘉	ji jia	18
+记忆龙条	ji yi long tiao	90
+建碁	jian qi	122
+捷波	jie bo	132
+杰微	jie wei	121
+金邦	jin bang	113
+金长城	jin chang cheng	55
+金河田	jin he tian	20
+金浪	jin lang	10
+金胜	jin sheng	92
+金士刚	jin shi gang	105
+金士泰	jin shi tai	104
+金泰克	jin tai ke	95
+劲永	jin yong	96
+精威	jing wei	120
+晶芯	jing xin	91
+精星	jing xing	58
+旌宇	jing yu	81
+康梭	kang suo	16
+科脑	ke nao	119
+昆腾	kun teng	85
+蓝科	lan ke	17
+朗开	lang kai	23
+雷柏	lei bo	35
+磊科	lei ke	8
+雷射网讯	lei she wang xun	9
+力胜	li sheng	33
+丽台	li tai	118
+丽影	li ying	57
+迈创	mai chuang	66
+迈拓	mai tuo	88
+迈威	mai wei	97
+美格	mei ge	54
+镁光	mei guang	89
+美蛟龙	mei jiao long	71
+梅捷	mei jie	134
+铭鑫	ming xin	61
+铭瑄	ming xuan	79
+沐泽	mu ze	37
+南歌	nan ge	25
+磐英	pan ying	117
+磐正	pan zheng	133
+启亨	qi heng	78
+奇克	qi ke	21
+麒仑	qi lun	98
+奇美	qi mei	45
+祺祥	qi xiang	64
+勤茂	qin mao	109
+锐捷网络	rui jie wang luo	7
+赛普特	sai pu te	50
+三帝	san di	42
+三星金条	san xing jin tiao	99
+三星派乐士	san xing pai le shi	34
+神脑	shen nao	6
+神州数码	shen zhou shu ma	5
+胜创	sheng chuang	100
+升技	sheng ji	136
+世纪大吉	shi ji da ji	4
+世迈	shi mai	101
+双敏	shuang min	129
+硕泰克	shuo tai ke	116
+斯巴达克	si ba da ke	115
+太阳花	tai yang hua	77
+万邦龙	wan bang long	60
+网达	wang da	3
+网件	wang jian	2
+威刚	wei gang	112
+威盛	wei sheng	114
+维硕	wei shuo	65
+西部数据	xi bu shu ju	87
+翔升	xiang sheng	128
+小袋鼠	xiao dai shu	27
+小影霸	xiao ying ba	83
+新贵	xin gui	32
+新实达	xin shi da	43
+星存	xing cun	102
+讯景	xun jing	72
+忆宝	yi bao	103
+艺晶	yi jing	47
+益特施	yi te shi	53
+易拓	yi tuo	86
+影驰	ying chi	82
+英飞凌	ying fei ling	108
+英普特	ying pu te	24
+英群	ying qun	19
+映泰	ying tai	135
+盈通	ying tong	127
+映众	ying zhong	68
+宇派	yu pai	69
+宇瞻	yu zhan	107
+源兴	yuan xing	52
+粤强	yue qiang	39
+正睿	zheng rui	44
+正扬	zheng yang	59
+致铭	zhi ming	131
+中柏	zhong bai	41

@@ -1,0 +1,13 @@
+# 词库名称: SAVC-LINE12_车队管理部
+# 词库分类: 交通运输物流
+# 词库描述: 1210-1号工作日列车运行图 1210-1号节假日列车运行图 1210-1号进博会列车运行图 公安一级调用 运营计划表 运营确认表
+# 词条样例: 号工作日列车运行图、号节假日列车运行图、号进博会列车运行图、公安一级调用、运营确认表
+# 解析词数: 6
+# 解析异常: 0
+
+公安一级调用	gong an yi ji diao yong	3
+号工作日列车运行图	hao gong zuo ri lie che yun xing tu	6
+号节假日列车运行图	hao jie jia ri lie che yun xing tu	5
+号进博会列车运行图	hao jin bo hui lie che yun xing tu	4
+运营计划表	yun ying ji hua biao	2
+运营确认表	yun ying que ren biao	1

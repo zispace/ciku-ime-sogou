@@ -1,0 +1,127 @@
+# 词库名称: 通信塔行业词条
+# 词库分类: 材料科学
+# 词库描述: 通信塔行业词条
+# 词条样例: 数量、实际发货日期、车辆信息、外贸订单、中山铁塔、汕尾铁塔
+# 解析词数: 120
+# 解析异常: 0
+
+抱箍	bao gu	50
+包树皮	bao shu pi	26
+被盗	bei dao	48
+备注	bei zhu	115
+比亚迪	bi ya di	93
+标准件	biao zhun jian	46
+玻璃钢条	bo li gang tiao	6
+玻璃钢外罩	bo li gang wai zhao	1
+补件	bu jian	79
+采购外协直发	cai gou wai xie zhi fa	67
+槽钢	cao gang	8
+产品名称	chan pin ming cheng	118
+车辆信息	che liang xin xi	110
+陈子贵	chen zi gui	98
+穿心螺杆	chuan xin luo gan	2
+创新三管塔	chuang xin san guan ta	19
+错发	cuo fa	65
+单臂龙门架	dan bi long men jia	23
+单管塔	dan guan ta	61
+邓世明	deng shi ming	66
+地脚螺栓	di jiao luo shuan	74
+地脚螺栓固定板	di jiao luo shuan gu ding ban	28
+地笼	di long	76
+东莞铁塔	dong guan tie ta	108
+多发	duo fa	63
+多类型	duo lei xing	62
+二层天线	er ceng tian xian	41
+二层外罩美化杆	er ceng wai zhao mei hua gan	40
+防盗螺母	fang dao luo mu	3
+方凯	fang kai	69
+方柱型	fang zhu xing	34
+防坠落装置	fang zhui luo zhuang zhi	5
+佛山丽普盾	fo shan li pu dun	105
+福州浩创	fu zhou hao chuang	88
+钢板	gang ban	11
+钢材本色	gang cai ben shai	49
+广东陈总	guang dong chen zong	85
+广东志众	guang dong zhi zhong	106
+广告塔	guang gao ta	43
+广州京哲	guang zhou jing zhe	92
+广州讯联	guang zhou xun lian	103
+何勇	he yong	72
+何重亮	he zhong liang	71
+华工信息	hua gong xin xi	94
+黄春芳	huang chun fang	7
+集束型	ji shu xing	39
+机械安装海藻树	ji xie an zhuang hai zao shu	83
+贾永桥	jia yong qiao	52
+简易杆	jian yi gan	37
+江门铁塔	jiang men tie ta	90
+角钢	jiao gang	12
+角钢塔	jiao gang ta	75
+揭阳铁塔	jie yang tie ta	87
+军绿色	jun lv se	15
+客户单位	ke hu dan wei	116
+两面	liang mian	44
+龙门架	long men jia	24
+漏发	lou fa	64
+螺杆	luo gan	73
+螺母	luo mu	47
+马来温总	ma lai wen zong	89
+美化产品	mei hua chan pin	57
+美化灯杆景观塔	mei hua deng gan jing guan ta	82
+美化方柱	mei hua fang zhu	35
+美化杆	mei hua gan	21
+美化树	mei hua shu	45
+美化外罩	mei hua wai zhao	33
+米抱杆	mi bao gan	29
+配货	pei huo	113
+配货日期	pei huo ri qi	114
+配件其他	pei jian qi ta	55
+配重块	pei zhong kuai	54
+喷涂	pen tu	16
+喷涂军绿色	pen tu jun lv se	14
+喷涂奶白色	pen tu nai bai se	81
+全套采购	quan tao cai gou	4
+人工安装海藻树	ren gong an zhuang hai zao shu	84
+三管塔	san guan ta	80
+散件发货	san jian fa huo	42
+汕尾蔡先生	shan wei cai xian sheng	91
+汕尾铁塔	shan wei tie ta	104
+深圳洪科	shen zhen hong ke	86
+生产单号	sheng chan dan hao	119
+实际发货日期	shi ji fa huo ri qi	111
+试组装	shi zu zhuang	17
+数量	shu liang	117
+双层外罩通信杆	shuang ceng wai zhao tong xin gan	38
+双轮景观塔	shuang lun jing guan ta	32
+四管塔	si guan ta	60
+四角塔	si jiao ta	59
+塔型	ta xing	120
+谭惠兴	tan hui xing	51
+谭运发	tan yun fa	68
+天线监控杆	tian xian jian kong gan	22
+通信杆	tong xin gan	30
+外贸订单	wai mao ding dan	109
+外爬支架	wai pa zhi jia	31
+万胜五金	wan sheng wu jin	95
+桅杆	wei gan	58
+伟通	wei tong	100
+肖荣飞	xiao rong fei	70
+阳江移动	yang jiang yi dong	96
+样品	yang pin	25
+要求	yao qiu	18
+椰树叶	ye shu ye	13
+预埋件	yu mai jian	56
+圆钢	yuan gang	9
+圆管	yuan guan	10
+云南景云祥	yun nan jing yun xiang	97
+暂停发货	zan ting fa huo	101
+责任人	ze ren ren	112
+增加米抱杆	zeng jia mi bao gan	36
+栅栏型	zha lan xing	20
+湛江铁塔	zhan jiang tie ta	99
+郑明河	zheng ming he	53
+支撑杆	zhi cheng gan	77
+中山铁塔	zhong shan tie ta	107
+珠海铁塔	zhu hai tie ta	102
+棕榈树	zong lv shu	27
+走线架	zou xian jia	78

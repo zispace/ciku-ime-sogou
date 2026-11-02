@@ -1,0 +1,201 @@
+# 词库名称: 新创美佳凹印制版
+# 词库分类: 印刷印染
+# 词库描述: 凹印制版
+# 词条样例: 创美、套色、印刷、识别、专用马克
+# 解析词数: 194
+# 解析异常: 0
+
+暗调	an diao	53
+凹版	ao ban	4
+八边封	ba bian feng	151
+版长	ban chang	167
+版辊	ban gun	100
+版面	ban mian	168
+版浅	ban qian	74
+版周	ban zhou	166
+背封袋	bei feng dai	24
+背封风琴袋	bei feng feng qin dai	23
+变色	bian se	81
+表印	biao yin	93
+标准马克	biao zhun ma ke	180
+标准马克线	biao zhun ma ke xian	178
+材料	cai liao	145
+裁切	cai qie	176
+侧封风琴	ce feng feng qin	25
+侧琴	ce qin	139
+拆色	chai se	17
+昌辉	chang hui	36
+成品尺寸	cheng pin chi cun	32
+承印物	cheng yin wu	146
+出血	chu xie	148
+创美	chuang mei	193
+纯铝	chun lv	134
+袋型	dai xing	26
+单键	dan jian	76
+单片	dan pian	20
+单张	dan zhang	19
+底琴	di qin	140
+递增	di zeng	79
+电雕	dian diao	63
+电镀	dian du	162
+电眼	dian yan	174
+掉铬	diao ge	164
+雕宽	diao kuan	28
+东江	dong jiang	48
+镀铬	du ge	160
+堵孔	du kong	78
+镀铝	du lv	133
+镀铜	du tong	161
+发版	fa ban	42
+返工	fan gong	41
+分切	fen qie	170
+分切制袋	fen qie zhi dai	156
+风琴	feng qin	138
+佛山	fo shan	44
+符号	fu hao	5
+腐蚀	fu shi	165
+改版	gai ban	83
+改稿	gai gao	61
+盖膜	gai mo	10
+高光	gao guang	54
+挂网	gua wang	12
+光标	guang biao	173
+广州	guang zhou	43
+辊位	gun wei	99
+海闳	hai hong	49
+机加	ji jia	66
+加宽印刷	jia kuan yin shua	147
+加深雕	jia shen diao	73
+剪版	jian ban	68
+渐变	jian bian	6
+键槽	jian cao	77
+检测线	jian ce xian	171
+箭头	jian tou	190
+胶版	jiao ban	3
+交期	jiao qi	69
+精诚	jing cheng	52
+旧料	jiu liao	82
+距边	ju bian	157
+卷版	juan ban	67
+卷膜	juan mo	150
+卡头袋	ka tou dai	137
+开单	kai dan	40
+扩缩	kuo suo	89
+拉版	la ban	39
+拉链	la lian	21
+拉链袋	la lian dai	141
+镭射膜	lei she mo	106
+离边	li bian	158
+利宏	li hong	50
+励诺	li nuo	45
+里印	li yin	94
+亮面	liang mian	101
+漏铝	lou lv	104
+铝箔	lv bo	144
+马克	ma ke	192
+马克线	ma ke xian	191
+面板	mian ban	30
+描边	miao bian	29
+名耀	ming yao	35
+模切	mo qie	9
+模具	mu ju	8
+潘通	pan tong	110
+跑版	pao ban	86
+抛光	pao guang	62
+跑位	pao wei	87
+片基	pian ji	132
+片检	pian jian	59
+片位	pian wei	98
+拼版	pin ban	149
+企鹅袋	qi e dai	136
+浅红	qian hong	117
+浅灰	qian hui	14
+浅咖	qian ka	111
+浅蓝	qian lan	115
+浅绿	qian lv	119
+浅网	qian wang	11
+浅紫	qian zi	113
+切袋	qie dai	154
+三边封	san bian feng	153
+色标	se biao	189
+色序	se xu	175
+商标	shang biao	34
+上机	shang ji	2
+深边	shen bian	80
+深红	shen hong	118
+深咖	shen ka	112
+深蓝	shen lan	116
+深绿	shen lv	120
+深紫	shen zi	114
+识别	shi bie	182
+示意图	shi yi tu	103
+十字线	shi zi xian	172
+收缩膜	shou suo mo	143
+数码打印	shu ma da yin	95
+双键	shuang jian	75
+水纹	shui wen	13
+四边封	si bian feng	152
+撕口	si kou	22
+烫金	tang jin	105
+套版	tao ban	188
+套色	tao shai	186
+套位	tao wei	187
+套印	tao yin	92
+天兴	tian xing	51
+条码	tiao ma	72
+筒料	tong liao	18
+透明	tou ming	128
+图案尺寸	tu an chi cun	31
+退镀	tui du	163
+托白	tuo bai	129
+网成	wang cheng	57
+网点	wang dian	55
+网型	wang xing	56
+委托书	wei tuo shu	70
+下雕	xia diao	60
+线粗	xian cu	169
+祥泰	xiang tai	38
+消光膜	xiao guang mo	130
+新版	xin ban	85
+新创美佳凹印制版	xin chuang mei jia ao yin zhi ban	194
+新辉	xin hui	37
+新料	xin liao	84
+压辊	ya gun	159
+哑面	ya mian	102
+哑膜	ya mo	131
+压印	ya yin	91
+哑油	ya you	109
+研磨	yan mo	64
+依据	yi ju	181
+印面	yin mian	27
+印刷	yin shua	185
+印刷机	yin shua ji	184
+裕莱	yu lai	47
+裕正	yu zheng	46
+正片叠底	zheng pian die di	88
+制版	zhi ban	1
+纸盒	zhi he	97
+质检	zhi jian	58
+纸箱	zhi xiang	96
+直压	zhi ya	90
+珠光白	zhu guang bai	108
+珠光膜	zhu guang mo	107
+专底	zhuan di	121
+专红	zhuan hong	127
+专灰	zhuan hui	15
+专咖	zhuan ka	124
+专蓝	zhuan lan	125
+专绿	zhuan lv	126
+转曲	zhuan qu	7
+专色	zhuan se	16
+专用马克	zhuan yong ma ke	179
+专用马克线	zhuan yong ma ke xian	177
+专字	zhuan zi	123
+专紫	zhuan zi	122
+准印证	zhun yin zheng	33
+自带料	zi dai liao	71
+自动包装	zi dong bao zhuang	155
+自动跟踪	zi dong gen zong	183
+自立袋	zi li dai	142
+总检	zong jian	65
+嘴袋	zui dai	135

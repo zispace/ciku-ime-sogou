@@ -1,0 +1,238 @@
+# 词库名称: 电力线路
+# 词库分类: 电力电气
+# 词库描述: 阿拉尔
+# 词条样例: 开棉线、开加线、南营I线、南龙线、南创线
+# 解析词数: 231
+# 解析异常: 0
+
+阿产线	a chan xian	192
+阿创线	a chuang xian	200
+阿丰线	a feng xian	1
+阿华线	a hua xian	9
+阿锦线	a jin xian	10
+阿军线	a jun xian	2
+阿科线	a ke xian	214
+阿龙线	a long xian	3
+阿鲁线	a lu xian	4
+阿侨线	a qiao xian	5
+阿胜线	a sheng xian	6
+阿途线	a tu xian	11
+阿营线	a ying xian	7
+阿源线	a yuan xian	8
+安北线	an bei xian	14
+安峰线	an feng xian	15
+安花线	an hua xian	24
+安教线	an jiao xian	16
+安军线	an jun xian	17
+安科线	an ke xian	215
+安南线	an nan xian	18
+安三线	an san xian	19
+安胜线	an sheng xian	20
+安水线	an shui xian	21
+安塔线	an ta xian	22
+安学线	an xue xian	23
+北洁算力线	bei jie suan li xian	37
+备用线	bei yong xian	185
+产东线	chan dong xian	188
+产农线	chan nong xian	189
+产托线	chan tuo xian	193
+产西线	chan xi xian	190
+产营线	chan ying xian	191
+城北线	cheng bei xian	25
+城峰线	cheng feng xian	26
+城花线	cheng hua xian	38
+城嘉线	cheng jia xian	27
+城教线	cheng jiao xian	28
+城井线	cheng jing xian	29
+城九线	cheng jiu xian	30
+城军线	cheng jun xian	31
+城南线	cheng nan xian	32
+城秋线	cheng qiu xian	33
+城三线	cheng san xian	34
+城胜线	cheng sheng xian	35
+城塔线	cheng ta xian	36
+创彩二线	chuang cai er xian	45
+创彩一线	chuang cai yi xian	46
+创宸八线	chuang chen ba xian	57
+创宸二线	chuang chen er xian	58
+创宸九线	chuang chen jiu xian	59
+创宸六线	chuang chen liu xian	60
+创宸七线	chuang chen qi xian	61
+创宸三线	chuang chen san xian	62
+创宸十二线	chuang chen shi er xian	63
+创宸十线	chuang chen shi xian	64
+创宸十一线	chuang chen shi yi xian	65
+创宸四线	chuang chen si xian	66
+创宸五线	chuang chen wu xian	67
+创宸一线	chuang chen yi xian	68
+创东线	chuang dong xian	47
+创梵一线	chuang fan yi xian	69
+创格八线	chuang ge ba xian	48
+创格六线	chuang ge liu xian	49
+创格七线	chuang ge qi xian	50
+创格五线	chuang ge wu xian	51
+创海线	chuang hai xian	194
+创汇线	chuang hui xian	195
+创辉线	chuang hui xian	52
+创加线	chuang jia xian	196
+创嘉线	chuang jia xian	53
+创开线	chuang kai xian	228
+创联线	chuang lian xian	70
+创美线	chuang mei xian	197
+创西线	chuang xi xian	198
+创新线	chuang xin xian	199
+创越二线	chuang yue er xian	54
+创越一线	chuang yue yi xian	55
+创臻二线	chuang zhen er xian	40
+创臻六线	chuang zhen liu xian	56
+创臻三线	chuang zhen san xian	41
+创臻四线	chuang zhen si xian	42
+创臻五线	chuang zhen wu xian	43
+创臻一线	chuang zhen yi xian	44
+尔阿线	er a xian	12
+尔城线	er cheng xian	39
+尔华二线	er hua er xian	107
+尔华一线	er hua yi xian	108
+号主变低压侧	hao zhu bian di ya ce	231
+号主变高压侧	hao zhu bian gao ya ce	230
+号主变中压侧	hao zhu bian zhong ya ce	187
+华仓线	hua cang xian	85
+华创线	hua chuang xian	86
+华道线	hua dao xian	87
+华飞线	hua fei xian	88
+华格线	hua ge xian	89
+华锦线	hua jin xian	90
+华纳线	hua na xian	91
+华南线	hua nan xian	92
+华瑞线	hua rui xian	93
+华润线	hua run xian	94
+华森线	hua sen xian	95
+华上线	hua shang xian	96
+华铁线	hua tie xian	97
+华兴线	hua xing xian	98
+华裕线	hua yu xian	99
+华园线	hua yuan xian	171
+华运线	hua yun xian	100
+华臻线	hua zhen xian	101
+锦创线	jin chuang xian	186
+开北线	kai bei xian	223
+开加线	kai jia xian	224
+开棉线	kai mian xian	225
+开西线	kai xi xian	226
+开园线	kai yuan xian	227
+科北线	ke bei xian	207
+科东线	ke dong xian	208
+科锅线	ke guo xian	209
+科开线	ke kai xian	229
+科南线	ke nan xian	210
+科团线	ke tuan xian	211
+科西线	ke xi xian	212
+科欣线	ke xin xian	213
+垦轻纺二线	ken qing fang er xian	125
+垦轻纺一线	ken qing fang yi xian	126
+垦鑫二线	ken xin er xian	144
+垦鑫一线	ken xin yi xian	145
+兰北线	lan bei xian	71
+兰波线	lan bo xian	72
+兰和线	lan he xian	73
+兰口线	lan kou xian	222
+兰领线	lan ling xian	81
+兰南线	lan nan xian	74
+兰胜线	lan sheng xian	75
+兰水线	lan shui xian	76
+兰塑线	lan su xian	77
+兰塔线	lan ta xian	78
+兰新线	lan xin xian	79
+兰沿线	lan yan xian	135
+兰园线	lan yuan xian	80
+南创线	nan chuang xian	216
+南光园线	nan guang yuan xian	172
+南锅线	nan guo xian	217
+南龙线	nan long xian	218
+南三线	nan san xian	219
+南台线	nan tai xian	220
+南团线	nan tuan xian	221
+南兴华线	nan xing hua xian	106
+南兴兰线	nan xing lan xian	82
+轻浩线	qing hao xian	122
+轻货二线	qing huo er xian	109
+轻货一线	qing huo yi xian	110
+轻霖线	qing lin xian	123
+轻盛二线	qing sheng er xian	111
+轻盛一线	qing sheng yi xian	112
+轻丝二线	qing si er xian	113
+轻丝三线	qing si san xian	114
+轻丝四线	qing si si xian	115
+轻丝一线	qing si yi xian	116
+轻泰线	qing tai xian	124
+轻桐二线	qing tong er xian	127
+轻桐一线	qing tong yi xian	128
+轻新二线	qing xin er xian	117
+轻新一线	qing xin yi xian	118
+轻泽二线	qing ze er xian	120
+轻泽三线	qing ze san xian	119
+轻泽一线	qing ze yi xian	121
+沙开线	sha kai xian	129
+沙昆线	sha kun xian	132
+沙瑞线	sha rui xian	130
+沙沿线	sha yan xian	134
+沙亿线	sha yi xian	131
+鑫纺线	xin fang xian	141
+鑫富二线	xin fu er xian	149
+鑫富一线	xin fu yi xian	150
+鑫嘉线	xin jia xian	136
+鑫景线	xin jing xian	137
+鑫绿线	xin lv xian	151
+鑫麦线	xin mai xian	138
+鑫南二线	xin nan er xian	142
+鑫南一线	xin nan yi xian	143
+鑫启线	xin qi xian	139
+鑫盈二线	xin ying er xian	152
+鑫盈一线	xin ying yi xian	153
+鑫宇线	xin yu xian	140
+沿塔线	yan ta xian	133
+园彩线	yuan cai xian	154
+元昌线	yuan chang xian	102
+园创线	yuan chuang xian	173
+园东二线	yuan dong er xian	155
+园东一线	yuan dong yi xian	156
+元杭线	yuan hang xian	103
+园恒线	yuan heng xian	157
+园浆二线	yuan jiang er xian	158
+园科线	yuan ke xian	159
+园矿线	yuan kuang xian	160
+园昆线	yuan kun xian	161
+园兰二线	yuan lan er xian	83
+园兰一线	yuan lan yi xian	84
+园漠线	yuan mo xian	162
+园七线	yuan qi xian	163
+园水线	yuan shui xian	164
+园舜线	yuan shun xian	165
+园硕线	yuan shuo xian	166
+园铁线	yuan tie xian	167
+园纤四线	yuan xian si xian	168
+元新二线	yuan xin er xian	104
+园鑫二线	yuan xin er xian	147
+园鑫三线	yuan xin san xian	146
+园新线	yuan xin xian	169
+元新一线	yuan xin yi xian	105
+园鑫一线	yuan xin yi xian	148
+园宇线	yuan yu xian	170
+元臻线	yuan zhen xian	205
+臻创线	zhen chuang xian	206
+臻嘉线	zhen jia xian	201
+臻染线	zhen ran xian	202
+臻泰线	zhen tai xian	203
+臻织线	zhen zhi xian	204
+织薏八线	zhi yi ba xian	177
+织薏二线	zhi yi er xian	178
+织薏六线	zhi yi liu xian	179
+织薏七线	zhi yi qi xian	180
+织薏三线	zhi yi san xian	181
+织薏四线	zhi yi si xian	182
+织薏五线	zhi yi wu xian	183
+织薏一线	zhi yi yi xian	184
+织臻二线	zhi zhen er xian	174
+织臻三线	zhi zhen san xian	175
+织臻一线	zhi zhen yi xian	176
+中洁线	zhong jie xian	13

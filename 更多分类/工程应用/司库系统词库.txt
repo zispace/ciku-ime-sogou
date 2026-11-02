@@ -1,0 +1,85 @@
+# 词库名称: 司库系统词库
+# 词库分类: 软件
+# 词库描述: 司库关系系统相关词库
+# 词条样例: 合同业务处理、结息周期、付款日、实际还款、还本付息
+# 解析词数: 78
+# 解析异常: 0
+
+编报关系设置	bian bao guan xi she zhi	41
+拨款方	bo kuan fang	48
+拨款方拨款利息计提	bo kuan fang bo kuan li xi ji ti	27
+拨款方收回本金	bo kuan fang shou hui ben jin	22
+拨款方收回利息	bo kuan fang shou hui li xi	18
+拨款方统借资金分配与统一发债	bo kuan fang tong jie zi jin fen pei yu tong yi fa zhai	28
+拨款方应收本金通知	bo kuan fang ying shou ben jin tong zhi	17
+拨款方应收利息通知	bo kuan fang ying shou li xi tong zhi	26
+拨款台账查询	bo kuan tai zhang cha xun	30
+财务负责人	cai wu fu ze ren	5
+单位名称	dan wei ming cheng	77
+到款登记与信息维护	dao kuan deng ji yu xin xi wei hu	19
+法务合同	fa wu he tong	74
+放款编号	fang kuan bian hao	46
+付款日	fu kuan ri	65
+概算项目	gai suan xiang mu	8
+管理费	guan li fei	63
+合同业务处理	he tong ye wu chu li	75
+还本付息	huan ben fu xi	60
+还款计划	huan kuan ji hua	62
+积数法	ji shu fa	68
+计息法	ji xi fa	70
+计息结束日期	ji xi jie shu ri qi	44
+计息开始日期	ji xi kai shi ri qi	45
+借款合同	jie kuan he tong	76
+接收合同登记	jie shou he tong deng ji	9
+结息日	jie xi ri	66
+结息周期	jie xi zhou qi	67
+利率	li lv	52
+利率调整	li lv tiao zheng	58
+利息	li xi	51
+利息计提	li xi ji ti	59
+凭证查询	ping zheng cha xun	23
+凭证同步明细查询	ping zheng tong bu ming xi cha xun	38
+签订日期	qian ding ri qi	73
+全生命期信息	quan sheng ming qi xin xi	43
+融资成本分析查询	rong zi cheng ben fen xi cha xun	14
+融资所有单据查询	rong zi suo you dan ju cha xun	10
+融资台账查询	rong zi tai zhang cha xun	42
+融资预算	rong zi yu suan	2
+融资预算编制	rong zi yu suan bian zhi	25
+融资预算待办	rong zi yu suan dai ban	7
+融资预算调整	rong zi yu suan tiao zheng	15
+实际还款	shi ji huan kuan	61
+实际终止日期	shi ji zhong zhi ri qi	71
+受托机构	shou tuo ji gou	47
+手续费	shou xu fei	64
+所有单据查询	suo you dan ju cha xun	39
+提前还款	ti qian huan kuan	57
+统借统还	tong jie tong hai	55
+投放与融资	tou fang yu rong zi	78
+委贷	wei dai	53
+委托贷款	wei tuo dai kuan	54
+委托方	wei tuo fang	50
+委托方单边合同登记流程	wei tuo fang dan bian he tong deng ji liu cheng	12
+委托方放款信息维护	wei tuo fang fang kuan xin xi wei hu	37
+委托方合同信息变更	wei tuo fang he tong xin xi bian geng	16
+委托方收回本金	wei tuo fang shou hui ben jin	21
+委托方收回利息	wei tuo fang shou hui li xi	33
+委托方委贷放款处理	wei tuo fang wei dai fang kuan chu li	35
+委托方委贷合同接收	wei tuo fang wei dai he tong jie shou	20
+委托方委贷利息计提	wei tuo fang wei dai li xi ji ti	36
+委托方委贷展期业务处理	wei tuo fang wei dai zhan qi ye wu chu li	11
+委托方委托贷款台账查询	wei tuo fang wei tuo dai kuan tai zhang cha xun	34
+已作废单据查询	yi zuo fei dan ju cha xun	13
+已作废单据查询新	yi zuo fei dan ju cha xun xin	29
+用款方	yong kuan fang	49
+用款方接收分配信息	yong kuan fang jie shou fen pei xin xi	32
+用款方接收应收本金通知	yong kuan fang jie shou ying shou ben jin tong zhi	24
+用款方接收应收利息通知	yong kuan fang jie shou ying shou li xi tong zhi	31
+预算责任中心	yu suan ze ren zhong xin	4
+责任中心管理	ze ren zhong xin guan li	40
+展期	zhan qi	56
+终止日期	zhong zhi ri qi	72
+逐笔法	zhu bi fa	69
+资金缺口	zi jin que kou	3
+资金预算	zi jin yu suan	1
+资金预算专责	zi jin yu suan zhuan ze	6

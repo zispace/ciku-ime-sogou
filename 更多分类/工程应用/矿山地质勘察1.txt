@@ -1,0 +1,150 @@
+# 词库名称: 矿山地质勘察1
+# 词库分类: 矿业勘探
+# 词库描述: 在矿山地质勘察中用到的部分词条
+# 词条样例: 地质勘察、天井进路、采高、资源储量估算、坑探工程、探槽
+# 解析词数: 143
+# 解析异常: 0
+
+安息角	an xi jiao	46
+伴生矿	ban sheng kuang	105
+爆破设计	bao po she ji	9
+保有储量	bao you chu liang	69
+备采矿量	bei cai kuang liang	66
+标本	biao ben	81
+擦痕	ca hen	83
+采场	cai chang	135
+采幅	cai fu	134
+采高	cai gao	133
+采掘比	cai jue bi	59
+采宽	cai kuan	132
+采矿方法	cai kuang fang fa	52
+采矿回收率	cai kuang hui shou lv	70
+采矿品位	cai kuang pin wei	57
+采准矿量	cai zhun kuang liang	67
+出矿量	chu kuang liang	58
+出矿品位	chu kuang pin wei	56
+储量升级	chu liang sheng ji	65
+穿脉	chuan mai	120
+垂直纵投影图	chui zhi zong tou ying tu	6
+磁偏角校正	ci pian jiao jiao zheng	45
+地表钻	di biao zuan	37
+地形底图	di xing di tu	101
+地压	di ya	15
+地压效应	di ya xiao ying	14
+地质界线	di zhi jie xian	89
+地质勘察	di zhi kan cha	142
+地质平面图	di zhi ping mian tu	5
+地质素描	di zhi su miao	131
+地质探矿	di zhi tan kuang	141
+地质填图	di zhi tian tu	102
+地质图	di zhi tu	79
+地质图例	di zhi tu li	78
+底柱	di zhu	114
+顶柱	ding zhu	113
+硐室	dong shi	24
+断层	duan ceng	87
+断裂带	duan lie dai	82
+对角式两翼通风	dui jiao shi liang yi tong feng	7
+风带	feng dai	31
+风机	feng ji	34
+风水管	feng shui guan	30
+风筒	feng tong	32
+工程间距	gong cheng jian ju	138
+共生矿	gong sheng kuang	104
+工业品位	gong ye pin wei	17
+工作面	gong zuo mian	116
+光面爆破	guang mian bao po	10
+硅化	gui hua	95
+黄铁绢英岩化	huang tie juan ying yan hua	94
+黄铁矿化	huang tie kuang hua	97
+回采	hui cai	54
+回采边界	hui cai bian jie	25
+机械辅助通风	ji xie fu zhu tong feng	8
+假厚度	jia hou du	90
+见矿率	jian kuang lv	109
+降尘	jiang chen	27
+节理	jie li	20
+节理面	jie li mian	19
+节理组	jie li zu	18
+接图表	jie tu biao	77
+绢云母化	juan yun mu hua	96
+开拓矿量	kai tuo kuang liang	68
+勘探成本	kan tan cheng ben	108
+勘探剖面	kan tan pou mian	23
+勘探深度	kan tan shen du	110
+勘探网度	kan tan wang du	139
+勘探线	kan tan xian	111
+坑内钻	keng nei zuan	36
+坑内钻设计图	keng nei zuan she ji tu	1
+坑探工程	keng tan gong cheng	127
+矿床	kuang chuang	128
+矿床勘察类型	kuang chuang kan cha lei xing	112
+矿房	kuang fang	115
+矿化带	kuang hua dai	103
+矿块三面图	kuang kuai san mian tu	4
+矿区	kuang qu	107
+矿山	kuang shan	143
+矿山测量	kuang shan ce liang	51
+矿山规模	kuang shan gui mo	60
+矿山年产量	kuang shan nian chan liang	61
+矿山寿命	kuang shan shou ming	62
+矿山压力	kuang shan ya li	50
+矿石结块性	kuang shi jie kuai xing	55
+矿石贫化率	kuang shi pin hua lv	71
+矿石损失率	kuang shi sun shi lv	72
+矿体	kuang ti	129
+矿体产状	kuang ti chan zhuang	92
+矿体圈定	kuang ti quan ding	75
+拉底巷道	la di hang dao	117
+联络道	lian luo dao	118
+溜矿井	liu kuang jing	119
+绿泥石化	lv ni shi hua	93
+脉内	mai nei	39
+脉内天井	mai nei tian jing	41
+脉外	mai wai	38
+盲矿体	mang kuang ti	106
+冒顶	mao ding	49
+逆断层	ni duan ceng	85
+排险	pai xian	29
+喷渣	pen zha	28
+片帮	pian bang	13
+品位	pin wei	74
+平移断层	ping yi duan ceng	84
+气腿式凿岩机	qi tui shi zao yan ji	12
+上盘	shang pan	44
+生产勘探	sheng chan kan tan	73
+生产探矿	sheng chan tan kuang	140
+蚀变作用	shi bian zuo yong	98
+石门	shi men	122
+视倾角	shi qing jiao	21
+竖井	shu jing	125
+刷壁	shua bi	26
+松散系数	song san xi shu	47
+探槽	tan cao	126
+探矿比	tan kuang bi	64
+探矿川	tan kuang chuan	42
+探矿设计图	tan kuang she ji tu	2
+探矿天井	tan kuang tian jing	40
+探矿系数	tan kuang xi shu	63
+天井	tian jing	137
+天井进路	tian jing jin lu	136
+天井实测图	tian jing shi ce tu	3
+通风	tong feng	33
+围岩	wei yan	100
+围岩蚀变	wei yan shi bian	99
+下盘	xia pan	43
+斜井	xie jing	124
+沿脉	yan mai	121
+样品	yang pin	80
+原始资料	yuan shi zi liao	88
+凿岩机	zao yan ji	35
+凿岩台车	zao yan tai che	11
+找矿标志	zhao kuang biao zhi	76
+真厚度	zhen hou du	91
+真倾角	zhen qing jiao	22
+正断层	zheng duan ceng	86
+支护	zhi hu	48
+中段	zhong duan	53
+主井	zhu jing	123
+资源储量估算	zi yuan chu liang gu suan	130
+最低可采厚度	zui di ke cai hou du	16

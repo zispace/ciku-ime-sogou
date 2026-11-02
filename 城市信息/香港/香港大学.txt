@@ -1,0 +1,12 @@
+# 词库名称: 香港大学
+# 词库分类: 单位机构名
+# 词库描述: 香港大学是目前首屈一指的学府。
+# 词条样例: 香港大学、香港、大学、广东话、中国香港
+# 解析词数: 5
+# 解析异常: 0
+
+大学	da xue	3
+广东话	guang dong hua	2
+香港	xiang gang	4
+香港大学	xiang gang da xue	5
+中国香港	zhong guo xiang gang	1

@@ -1,0 +1,91 @@
+# 词库名称: 康复医学之力学基础
+# 词库分类: 农医类
+# 词库描述: 康复医学之力学基础名词
+# 词条样例: 内力、被动阻力、摩擦力、流体作用力、阻力矩
+# 解析词数: 84
+# 解析异常: 0
+
+鞍状关节	an zhuang guan jie	37
+被动阻力	bei dong zu li	80
+车轴关节	che zhou guan jie	41
+单轴关节	dan zhou guan jie	43
+灯长收缩	deng chang shou suo	17
+等张收缩	deng zhang shou suo	20
+多轴关节	duo zhou guan jie	39
+防止损伤	fang zhi sun shang	61
+非线性应力	fei xian xing ying li	9
+副动肌	fu dong ji	11
+刚度	gang du	56
+杠杆分类	gang gan fen lei	67
+杠杆效率	gang gan xiao lv	21
+骨重建	gu chong jian	50
+骨的手术处理	gu de shou shu chu li	51
+固定肌	gu ding ji	13
+骨对应力	gu dui ying li	49
+骨骼力学性能改变	gu ge li xue xing neng gai bian	55
+骨疲劳	gu pi lao	47
+骨强度	gu qiang du	57
+骨折愈合	gu zhe yu he	54
+关节的活动度	guan jie de huo dong du	32
+关节的力学特征	guan jie de li xue te zheng	45
+关节的柔韧性	guan jie de rou ren xing	30
+关节的润滑	guan jie de run hua	29
+关节的稳定性	guan jie de wen ding xing	31
+关节分型	guan jie fen xing	44
+滑车关节	hua che guan jie	42
+获得速度	huo de su du	62
+极惯性矩	ji guan xing ju	52
+肌腱的力学特征	ji jian de li xue te zheng	4
+肌肉的初长度	ji rou de chu chang du	23
+肌肉的力学特征	ji rou de li xue te zheng	26
+肌肉的募集	ji rou de mu ji	22
+肌肉的生理横断面	ji rou de sheng li heng duan mian	24
+肌肉的协同	ji rou de xie tong	16
+拮抗肌	jie kang ji	14
+界面润滑	jie mian run hua	28
+康复医学之力学基础	kang fu yi xue zhi li xue ji chu	84
+拉伸载荷	la shen zai he	3
+老年性骨退行性变	lao nian xing gu tui xing xing bian	48
+力臂	li bi	71
+力点	li dian	73
+力矩	li ju	69
+离心收缩	li xin shou suo	18
+力学特征	li xue te zheng	60
+流体作用力	liu ti zuo yong li	76
+面积惯性矩	mian ji guan xing ju	53
+摩擦力	mo ca li	77
+内力	nei li	82
+疲劳骨折	pi lao gu zhe	46
+平衡杠杆	ping heng gang gan	66
+平面关节	ping mian guan jie	34
+强度极限	qiang du ji xian	1
+球窝关节	qiu wo guan jie	35
+绕环运动	rao huan yun dong	33
+韧带的力学特征	ren dai de li xue te zheng	10
+人体杠杆	ren ti gang gan	75
+蠕变	ru bian	7
+三轴关节	san zhou guan jie	36
+省力	sheng li	63
+省力杠杆	sheng li gang gan	65
+速度杠杆	su du gang gan	64
+塑性延长	su xing yan chang	5
+椭圆关节	tuo yuan guan jie	38
+外力	wai li	81
+向心收缩	xiang xin shou suo	19
+液膜润滑	ye mo run hua	27
+医学生物力学	yi xue sheng wu li xue	83
+应变范围	ying bian fan wei	2
+应变关系	ying bian guan xi	8
+应力	ying li	59
+应力松弛	ying li song chi	6
+原动肌	yuan dong ji	15
+圆柱关节	yuan zhu guan jie	40
+运动单位	yun dong dan wei	25
+载荷速度	zai he su du	58
+支撑反作用力	zhi cheng fan zuo yong li	78
+支点	zhi dian	74
+中和肌	zhong he ji	12
+重力	zhong li	79
+阻力臂	zu li bi	70
+阻力点	zu li dian	72
+阻力矩	zu li ju	68

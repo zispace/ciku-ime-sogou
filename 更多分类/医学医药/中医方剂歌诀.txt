@@ -1,0 +1,63 @@
+# 词库名称: 中医方剂歌诀
+# 词库分类: 农医类
+# 词库描述: 中医药
+# 词条样例: 桂枝、发热、咳喘、无汗、太阳、营卫
+# 解析词数: 56
+# 解析异常: 0
+
+败毒	bai du	1
+表虚	biao xu	41
+薄荷	bo he	19
+川芎	chuan xiong	28
+恶寒	e han	51
+发表	fa biao	43
+发汗	fa han	25
+发热	fa re	52
+防风	fang feng	30
+肺热	fei re	6
+肺卫	fei wei	13
+风寒	feng han	36
+风温	feng wen	11
+服之	fu zhi	16
+甘草	gan cao	53
+干姜	gan jiang	37
+桂枝	gui zhi	55
+黄芩	huang qin	27
+姜枣	jiang zao	45
+解肌	jie ji	44
+蠲饮	juan yin	33
+堪夸	kan kua	32
+咳喘	ke chuan	49
+咳嗽	ke sou	10
+力雄	li xiong	23
+芦根	lu gen	18
+气喘	qi chuan	4
+羌活	qiang huo	31
+青龙	qing long	38
+清疏	qing shu	14
+轻宣	qing xuan	12
+祛风	qu feng	24
+散寒	san han	34
+桑菊	sang ju	15
+上焦	shang jiao	21
+芍药	shao yao	46
+生地	sheng di	26
+石膏	shi gao	9
+疏泄	shu xie	2
+太阳	tai yang	47
+停饮	ting yin	35
+头项	tou xiang	50
+无汗	wu han	48
+细辛	xi xin	29
+辛凉	xin liang	3
+杏仁	xing ren	54
+咽痛	yan tong	17
+宜用	yi yong	39
+银翘	yin qiao	22
+营卫	ying wei	42
+壅盛	yong sheng	5
+中用	zhong yong	56
+竹叶	zhu ye	20
+专长	zhuan chang	7
+自汗	zi han	40
+组合	zu he	8

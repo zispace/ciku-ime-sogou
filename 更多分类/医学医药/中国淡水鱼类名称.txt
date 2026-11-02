@@ -1,0 +1,220 @@
+# 词库名称: 中国淡水鱼类名称
+# 词库分类: 农医类
+# 词库描述: 中国淡水鱼类名称由唐人神集团文进红先生 根据《中国淡水鱼类原色图谱》编辑
+# 词条样例: 鯷科、刀鲚、大银鱼、胭脂鱼、鳅科
+# 解析词数: 213
+# 解析异常: 0
+
+暗鳜	an gui	60
+暗色东方鲀	an se dong fang tun	46
+白边鮠	bai bian wei	78
+白鳄科	bai e ke	210
+白甲鱼	bai jia yu	111
+白头鳜	bai tou gui	65
+白鲟	bai xun	209
+斑点叉尾鮰	ban dian cha wei hui	26
+斑鳜	ban gui	61
+瓣结鱼	ban jie yu	107
+棒花鱼	bang hua yu	161
+鳊鱼	bian yu	2
+彩石鲥	cai shi shi	180
+餐	can	140
+草鱼	cao yu	146
+叉尾斗鱼	cha wei dou yu	48
+岔尾黄颡鱼	cha wei huang sang yu	87
+长薄鳅	chang bao qiu	190
+长春鳊	chang chun bian	138
+长江鲟	chang jiang xun	211
+长鳍吻鮈	chang qi wen ju	163
+长蛇鮈	chang she ju	155
+长体鲂	chang ti fang	132
+长体鳜	chang ti gui	63
+长吻鮠	chang wen wei	82
+长须片唇鮈	chang xu pian chun ju	156
+成都鱲	cheng du la	32
+成都暇虎鱼	cheng du xia hu yu	52
+赤眼梭鲻	chi yan suo zi	57
+赤眼鳟	chi yan zun	142
+刺鲃	ci ba	115
+刺鳅	ci qiu	68
+刺鳅科	ci qiu ke	69
+粗唇鮠	cu chun wei	83
+大斑花鳅	da ban hua qiu	184
+大理裂腹鱼	da li lie fu yu	27
+大鳞副泥鳅	da lin fu ni qiu	183
+大鳍刺鰟鮍	da qi ci pang pi	179
+大鳍镬	da qi huo	89
+达氏鲟	da shi xun	40
+大眼鳜	da yan gui	62
+大银鱼	da yin yu	201
+带半刺厚唇鱼	dai ban ci hou chun yu	112
+刀鲚	dao ji	203
+洞庭棒花鱼	dong ting bang hua yu	158
+杜父鱼科	du fu yu ke	67
+短颌鲚	duan he ji	204
+短身间吸鳅	duan shen jian xi qiu	94
+短身鳅鮀	duan shen qiu tuo	151
+短体条鳅	duan ti tiao qiu	186
+短臀近红鮈	duan tun jin hong ju	126
+短尾鮠	duan wei wei	80
+短须颌须鮈	duan xu he xu ju	170
+钝吻棒花鱼	dun wen bang hua yu	160
+钝吻鮠	dun wen wei	84
+多鳞刺鰟鮍	duo lin ci pang pi	176
+峨嵋刺鰟鮍	e mei ci pang pi	175
+峨嵋后平鳅	e mei hou ping qiu	91
+方正银鲫	fang zheng yin ji	5
+鲱科	fei ke	208
+丰鲤	feng li	16
+芙蓉鲤	fu rong li	20
+鱤	gan	144
+高体白甲鱼	gao ti bai jia yu	29
+高体近红鮈	gao ti jin hong ju	124
+工程鲫	gong cheng ji	9
+寡鳞刺鰟鮍	gua lin ci pang pi	178
+寡鳞飘鱼	gua lin piao yu	135
+鳤	guan	143
+光唇蛇鮈	guang chun she ju	153
+光泽黄颡鱼	guang ze huang sang yu	85
+鳜	gui	64
+鳜鱼	gui yu	25
+荷沅鲤	he yuan li	18
+黑鳍鮈	hei qi ju	171
+黑尾近红鮈	hei wei jin hong ju	125
+衡阳薄鳅	heng yang bao qiu	187
+红唇薄鳅	hong chun bao qiu	188
+红鲫	hong ji	8
+红鳍鲌	hong qi ba	137
+花斑副沙鳅	hua ban fu sha qiu	193
+华鲮	hua ling	104
+花鳗鲡	hua man li	35
+黄颡鱼	huang sang yu	88
+黄鳝	huang shan	70
+黄尾鲴	huang wei gu	122
+鲫	ji	98
+鲫鱼	ji yu	11
+建德棒花鱼	jian de bang hua yu	157
+建鲤	jian li	19
+江黄颡鱼	jiang huang sang yu	86
+鳉科	jiang ke	74
+镜鲤	jing li	17
+宽鳍鲻	kuan qi zi	182
+鲤	li	99
+漓江副沙鳅	li jiang fu sha qiu	191
+犁头鳅	li tou qiu	95
+鲤鱼	li yu	21
+鲢	lian	117
+鲢鱼	lian yu	23
+林氏细鲫	lin shi xi ji	30
+鲈	lu	59
+鲈鲤	lu li	113
+裸体鳅鮀	luo ti qiu tuo	148
+麦穗鱼	mai sui yu	172
+鳗鲡	man li	198
+鳗鲡科	man li ke	199
+蒙古红鲌	meng gu hong ba	130
+墨头鱼	mo tou yu	101
+南方大口鲶	nan fang da kou nian	75
+拟尖头红鲌	ni jian tou hong ba	127
+逆鱼	ni yu	118
+鲶	nian	76
+鲶科	nian ke	77
+鲶鱼	nian yu	24
+攀鲈科	pan lu ke	50
+鰟鮍	pang pi	181
+彭泽鲫	peng ze ji	4
+平鳍鳅科	ping qi qiu ke	97
+齐口裂腹鱼	qi kou lie fu yu	106
+翘嘴红鲌	qiao zui hong ba	129
+切尾鮠	qie wei wei	79
+青鳉	qing jiang	73
+青梢红鲌	qing shao hong ba	128
+青鱼	qing yu	147
+鳅科	qiu ke	195
+泉水鱼	quan shui yu	102
+日本七鳃鳗	ri ben qi sai man	41
+三角鲂	san jiao fang	134
+散鳞镜鲤	san lin jing li	13
+三线舌鳎	san xian she ta	42
+沙鳢	sha li	55
+蛇鮈	she ju	154
+舌鳎科	she ta ke	44
+鲥	shi	207
+施氏鲟	shi shi xun	39
+鲥鱼	shi yu	38
+四川白甲鱼	si chuan bai jia yu	110
+四川半餐	si chuan ban can	123
+四川华鳊	si chuan hua bian	131
+四川华吸鳅	si chuan hua xi qiu	92
+似刺鳊鲍	si ci bian bao	173
+似鲛	si jiao	141
+似鮈	si ju	162
+松江鲈	song jiang lu	66
+塔里木裂腹鱼	ta li mu lie fu yu	28
+太湖短吻银鱼	tai hu duan wen yin yu	200
+弹涂鱼	tan tu yu	51
+塘鳢科	tang li ke	56
+唐鱼	tang yu	31
+鯷	ti	206
+鯷科	ti ke	205
+条纹东方鲀	tiao wen dong fang tun	45
+铜鱼	tong yu	167
+团头鲂	tuan tou fang	133
+鲀科	tun ke	47
+鮠科	wei ke	90
+吻鮈	wen ju	165
+武昌副沙鳅	wu chang fu sha qiu	192
+武昌鱼	wu chang yu	1
+乌鳢	wu li	72
+乌苏里白鲑	wu su li bai gui	36
+西湖颌须鮈	xi hu he xu ju	168
+细鳞斜颌鲴	xi lin xie he gu	120
+细体鮠	xi ti wei	81
+稀有白甲鱼	xi you bai jia yu	108
+暇虎鱼科	xia hu yu ke	54
+湘华鲮	xiang hua ling	103
+湘江蛇鮈	xiang jiang she ju	152
+湘江野鲤	xiang jiang ye li	12
+湘云鲫	xiang yun ji	10
+小口白甲鱼	xiao kou bai jia yu	109
+小口棒花鱼	xiao kou bang hua yu	159
+兴国红鲤	xing guo hong li	14
+兴凯刺鰟鮍	xing kai ci pang pi	174
+须鱲	xu la	34
+鲟科	xun ke	213
+岩原鲤	yan yuan li	100
+胭脂鲫	yan zhi ji	3
+胭脂鱼	yan zhi yu	196
+胭脂鱼科	yan zhi yu ke	197
+异鳔鳅鮀	yi biao qiu tuo	149
+宜昌鳅鮀	yi chang qiu tuo	150
+异鱲	yi la	33
+异育银鲫	yi yu yin ji	6
+银鲴	yin gu	121
+银鲫	yin ji	7
+银飘鱼	yin piao yu	136
+银色颌须鮈	yin se he xu ju	169
+银鱼	yin yu	202
+鳙	yong	116
+鳙鱼	yong yu	22
+油餐	you can	139
+圆口铜鱼	yuan kou tong yu	166
+圆筒吻鮈	yuan tong wen ju	164
+圆尾斗鱼	yuan wei dou yu	49
+圆吻鲴	yuan wen gu	119
+岳鲤	yue li	15
+月鳢	yue li	71
+越南刺鰟鮍	yue nan ci pang pi	177
+窄体舌鳎	zhai ti she ta	43
+浙江原缨口鳅	zhe jiang yuan ying kou qiu	96
+哲罗鱼	zhe luo yu	37
+栉暇虎鱼	zhi xia hu yu	53
+中华倒刺鲃	zhong hua dao ci ba	114
+中华花鳅	zhong hua hua qiu	185
+中华间吸鳅	zhong hua jian xi qiu	93
+中华沙鳅	zhong hua sha qiu	194
+中华鲟	zhong hua xun	212
+重口裂腹鱼	zhong kou lie fu yu	105
+紫薄鳅	zi bao qiu	189
+鲻鱼	zi yu	58
+鯮	zong	145

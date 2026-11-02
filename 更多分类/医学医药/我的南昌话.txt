@@ -1,0 +1,202 @@
+# 词库名称: 我的南昌话
+# 词库分类: 外科
+# 词库描述: 。。。。
+# 词条样例: 戳搭西、鳖腥、博脆、哒厚、壁蛇子
+# 解析词数: 195
+# 解析异常: 0
+
+阿扎	a zha	195
+扒了窝	ba le wo	194
+刨皮子	bao pi zi	84
+壁蛇子	bi she zi	193
+鳖腥	bie xing	192
+博脆	bo cui	190
+搏命	bo ming	189
+钵子	bo zi	191
+嘈哦	cao o	188
+差嗲子	cha dia zi	187
+炒角	chao jiao	186
+吃价	chi jia	185
+戳打木娘	chuo da mu niang	183
+戳搭西	chuo da xi	184
+错骂	cuo ma	181
+搓曼	cuo man	182
+搭到了头	da dao le tou	177
+打短命咯	da duan ming ge	176
+打个都包	da ge dou bao	175
+哒厚	da hou	180
+哒粘	da zhan	179
+哒壮	da zhuang	178
+得转	de zhuan	174
+哋卵	di luan	170
+哋我个卵呐	di wo ge luan na	171
+嗲子大	dia zi da	173
+跌拨了	die bo le	172
+订不了	ding bu liao	169
+町清咯	ding qing ge	50
+东软	dong ruan	168
+懂眼	dong yan	167
+斗把	dou ba	165
+兜老尿	dou lao niao	166
+肚紫	du zi	164
+短到	duan dao	163
+发毛	fa mao	162
+飞滚	fei gun	161
+风快咯	feng kuai ge	160
+佛论咯	fo lun ge	159
+佛头颠脑	fo tou dian nao	158
+嘎骨力	ga gu li	157
+噶里	ga li	151
+嘎且了佛	ga qie le fo	156
+嘎刹糕	ga sha gao	155
+嘎脱了卵	ga tuo le luan	154
+嘎脱了馊	ga tuo le sou	153
+嘎子	ga zi	152
+告化哩	gao hua li	150
+告呀子	gao ya zi	149
+个摸	ge mo	146
+刮淡	gua dan	145
+过劲	guo jin	144
+蛤蟆	ha ma	148
+蛤蟆林子	ha ma lin zi	147
+寒斤子	han jin zi	143
+好候	hao hou	142
+好哩哩个	hao li li ge	141
+好罗	hao luo	140
+好哑咯人	hao ya ge ren	139
+合丘	he qiu	138
+盒臊咯	he sao ge	137
+黑里	hei li	136
+猴子	hou zi	135
+划叉子	hua cha zi	134
+惑得汹	huo de xiong	133
+几多	ji duo	132
+嘉劳子	jia lao zi	131
+奸雀子	jian qiao zi	130
+焦干	jiao gan	129
+脚骨力清痛	jiao gu li qing tong	128
+结棍	jie gun	127
+精灵	jing ling	126
+纠鼓励搭酸	jiu gu li da suan	125
+揪韧	jiu ren	122
+纠酸	jiu suan	124
+纠圆	jiu yuan	123
+桔绿	ju lv	121
+克气	ke qi	118
+壳细个	ke xi ge	120
+壳硬	ke ying	119
+库到	ku dao	117
+捆告	kun gao	116
+腊滑咯	la hua ge	115
+腊湿	la shi	114
+琅坑	lang keng	112
+啷样	lang yang	113
+老弟	lao di	111
+老坐	lao zuo	110
+俩八老子	lia ba lao zi	109
+龙样	long yang	108
+路皮	lu pi	107
+孪到	luan dao	106
+挛死结	luan si jie	105
+裸连	luo lian	104
+摞善咯	luo shan ge	103
+唛夹哩	mai jia li	102
+毛讶子	mao ya zi	101
+冇有	mao you	100
+冇有挡	mao you dang	99
+灭顾达黑	mie gu da hei	98
+篾乌咯	mie wu ge	97
+磨老鼓子	mo lao gu zi	96
+木头	mu tou	95
+男客火哩	nan ke huo li	94
+嫩好罗	nen hao luo	93
+逆头	ni tou	92
+蹑下子	nie xia zi	91
+宁得哩	ning de li	90
+拧拧缩缩	ning ning suo suo	89
+女客火哩	nv ke huo li	88
+女崽子	nv zai zi	87
+帕雀	pa que	86
+乓松	pang song	85
+彭家桥倒了墙	peng jia qiao dao le qiang	83
+捧香咯	peng xiang ge	82
+劈死结	pi si jie	81
+劈鲜	pi xian	80
+飘轻	piao qing	79
+撇脱	pie tuo	78
+平张	ping zhang	77
+器到	qi dao	75
+戚骨	qi gu	76
+恰噶	qia ga	73
+掐了波	qia le bo	74
+恰斋	qia zhai	72
+撬牙高	qiao ya gao	71
+切归	qie gui	70
+切了货	qie le huo	69
+全箭	quan jian	68
+雀病哇哩	que bing wa li	67
+雀博	que bo	66
+三十亚晚	san shi ya wan	65
+瑟平咯	se ping ge	64
+森黄	sen huang	63
+沙开	sha kai	62
+煞辣咯	sha la ge	61
+奢薄	she bo	60
+身跟里	shen gen li	59
+哂哩	shen li	57
+神头	shen tou	58
+梭泡	suo pao	56
+谈驮	tan tuo	54
+摊西	tan xi	55
+堂哇里	tang wa li	53
+特试	te shi	52
+滕跟里	teng gen li	51
+驮了搭子	tuo le da zi	45
+脱了卵	tuo le luan	49
+脱莽	tuo mang	48
+脱太咯	tuo tai ge	47
+脱重	tuo zhong	46
+哇不彰	wa bu zhang	44
+哇洒	wa sa	43
+玩脑浆	wan nao jiang	42
+龌龊	wo chuo	41
+屋里	wu li	40
+屋子	wu zi	39
+习得	xi de	37
+犀利	xi li	38
+细伢子	xi ya zi	36
+侠皮	xia pi	35
+闲鸡	xian ji	33
+鲜甜	xian tian	34
+线细	xian xi	32
+晓得	xiao de	31
+刑劲病	xing jin bing	29
+腥水	xing shui	30
+宣红	xuan hong	28
+雪白	xue bai	25
+穴货	xue huo	27
+学堂哩	xue tang li	26
+呀里	ya li	24
+呀晚	ya wan	23
+檐老鼠子	yan lao shu zi	22
+夜晚边子	ye wan bian zi	20
+耶西挎烂	ye xi kua lan	21
+一剁	yi duo	19
+一径里走	yi jing li zou	18
+一刻隙	yi ke xi	17
+一贴	yi tie	16
+一砣	yi tuo	15
+一杂	yi za	14
+赢倒	ying dao	13
+元宝	yuan bao	12
+在块哩	zai kuai li	10
+崽俚子	zai li zi	11
+造恶	zao e	9
+造角	zao jiao	8
+扎戏	zha xi	7
+着革	zhe ge	5
+桌顾拧真	zhuo gu ning zhen	6
+走翘步街	zou qiao bu jie	4
+作习子	zuo xi zi	3
+作新作子	zuo xin zuo zi	2
+作兴	zuo xing	1

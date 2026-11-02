@@ -1,0 +1,199 @@
+# 词库名称: 武林三国(wlsg)
+# 词库分类: 外科
+# 词库描述: 网页游戏武林三国
+# 词条样例: 禁卫甲士、战鹰骑探、霹雳车、飞鸢、西凉铁骑、南蛮象
+# 解析词数: 192
+# 解析异常: 0
+
+霸王骑	ba wang qi	164
+白虎节堂	bai hu jie tang	73
+别驾	bie jia	100
+兵器司	bing qi si	66
+兵种	bing zhong	155
+秉忠将军	bing zhong jiang jun	132
+步兵营	bu bing ying	65
+步防	bu fang	153
+仓库	cang ku	75
+曹	cao	12
+曹陀	cao tuo	13
+产量加成	chan liang jia cheng	46
+陈禁	chen jin	16
+城市人口	cheng shi ren kou	44
+冲锋	chong feng	23
+冲撞车	chong zhuang che	185
+刺史	ci shi	97
+荡寇将军	dang kou jiang jun	122
+等级	deng ji	54
+地窖	di jiao	59
+谍报	die bao	26
+东观令	dong guan ling	103
+都护将军	du hu jiang jun	118
+督邮	du you	99
+对楼车	dui lou che	163
+额外奖励	e wai jiang li	112
+伐木场	fa mu chang	84
+防具司	fang ju si	67
+防御加成	fang yu jia cheng	51
+飞马	fei ma	19
+飞鸢	fei yuan	177
+奋武将军	fen wu jiang jun	117
+风水师	feng shui shi	161
+伏波将军	fu bo jiang jun	120
+附加属性	fu jia shu xing	114
+付麟	fu lin	11
+扶义将军	fu yi jiang jun	136
+刚体	gang ti	21
+功曹史	gong cao shi	104
+攻城兵器	gong cheng bing qi	63
+攻击死亡	gong ji si wang	39
+攻科技	gong ke ji	43
+关傲	guan ao	10
+官职	guan zhi	141
+光禄大夫	guang lu dai fu	88
+汉室宗亲	han shi zong qin	171
+耗粮	hao liang	150
+横江将军	heng jiang jiang jun	137
+轰天雷	hong tian lei	173
+虎豹骑	hu bao qi	186
+护军将军	hu jun jiang jun	116
+虎烈将军	hu lie jiang jun	135
+虎卫	hu wei	189
+虎威将军	hu wei jiang jun	124
+皇宫	huang gong	55
+黄门令	huang men ling	109
+机关阵	ji guan zhen	62
+集市	ji shi	71
+坚守	jian shou	18
+建造司	jian zao si	76
+建筑师	jian zhu shi	183
+将进攻	jiang jin gong	40
+将军府	jiang jun fu	60
+将统率	jiang tong shuai	41
+节度史	jie du shi	94
+进攻	jin gong	154
+禁卫甲士	jin wei jia shi	190
+九维网	jiu wei wang	2
+炬石车	ju shi che	162
+决斗	jue dou	25
+快门	kuai men	1
+蓝凤	lan feng	4
+冷箭	leng jian	20
+里长	li chang	111
+炼铁坊	lian tie fang	78
+粮仓	liang cang	74
+粮食	liang shi	145
+临冲车	lin chong che	174
+领军将军	ling jun jiang jun	115
+掠夺死亡	lue duo si wang	38
+吕明	lv ming	5
+骂阵	ma zhen	24
+每日回血	mei ri hui xue	49
+孟雄	meng xiong	8
+密探	mi tan	167
+面工坊	mian gong fang	80
+磨坊	mo fang	81
+木材	mu cai	148
+木材作坊	mu cai zuo fang	77
+木牛流马	mu niu liu ma	172
+南蛮象	nan man xiang	175
+内政厅	nei zheng ting	69
+泥土	ni tu	147
+泥土场	ni tu chang	83
+农田	nong tian	85
+裨将军	pi jiang jun	140
+霹雳车	pi li che	184
+偏将军	pian jiang jun	139
+平狄将军	ping di jiang jun	125
+破虏将军	po lu jiang jun	126
+破墙	po qiang	28
+骑兵营	qi bing ying	64
+麒麟卫	qi lin wei	179
+骑术	qi shu	29
+骑御	qi yu	152
+遣兵	qian bing	32
+蔷夫	qiang fu	108
+乔倾城	qiao qing cheng	7
+青龙军	qing long jun	178
+青州军	qing zhou jun	191
+人口	ren kou	53
+容量	rong liang	47
+散骑常侍	san qi chang shi	93
+商会	shang hui	70
+尚书	shang shu	91
+神风	shen feng	166
+生产力	sheng chan li	45
+侍御史	shi yu shi	92
+侍中	shi zhong	89
+士族	shi zu	182
+守方	shou fang	37
+蜀城墙	shu cheng qiang	34
+蜀国	shu guo	157
+蜀国城墙	shu guo cheng qiang	57
+蜀国商人	shu guo shang ren	170
+速度	su du	151
+孙霸	sun ba	3
+缩短时间	suo duan shi jian	48
+太平术士	tai ping shu shi	160
+太史令	tai shi ling	90
+太守	tai shou	98
+贪婪	tan lan	27
+贪狼营	tan lang ying	180
+讨逆将军	tao ni jiang jun	128
+铁矿	tie kuang	146
+铁矿场	tie kuang chang	82
+廷掾	ting yuan	106
+亭长	ting zhang	110
+统领	tong ling	30
+统率	tong shuai	42
+王虎	wang hu	15
+魏城墙	wei cheng qiang	35
+魏国	wei guo	158
+魏国城墙	wei guo cheng qiang	58
+魏国商人	wei guo shang ren	181
+文明度	wen ming du	52
+吴城墙	wu cheng qiang	33
+吴国	wu guo	156
+吴国城墙	wu guo cheng qiang	56
+吴国商人	wu guo shang ren	159
+武将	wu jiang	142
+武林三国	wu lin san guo	192
+武卫将军	wu wei jiang jun	121
+吴兴	wu xing	6
+西凉铁骑	xi liang tie qi	176
+县丞	xian cheng	105
+县令	xian ling	101
+县史	xian shi	107
+校场	xiao chang	61
+骁骑将军	xiao qi jiang jun	119
+骁骑营	xiao qi ying	187
+行宫	xing gong	68
+修罗	xiu luo	168
+徐骁	xu xiao	14
+需要点数	xu yao dian shu	113
+宣威将军	xuan wei jiang jun	127
+牙门将军	ya men jiang jun	138
+杨超	yang chao	9
+扬武将军	yang wu jiang jun	130
+窑坊	yao fang	79
+驿馆	yi guan	72
+隐藏资源	yin cang zi yuan	50
+隐密	yin mi	22
+影卫	ying wei	169
+御史大夫	yu shi da fu	86
+运输	yun shu	149
+造价	zao jia	144
+战鹰骑探	zhan ying qi tan	188
+张青	zhang qing	17
+昭文将军	zhao wen jiang jun	133
+折冲将军	zhe chong jiang jun	123
+侦测	zhen ce	31
+镇军将军	zhen jun jiang jun	131
+镇远将军	zhen yuan jiang jun	134
+中散大夫	zhong san da fu	95
+中书监令	zhong shu jian ling	87
+中书舍人	zhong shu she ren	102
+中卫将军	zhong wei jiang jun	129
+州牧	zhou mu	96
+朱雀骑兵	zhu que qi bing	165
+总计	zong ji	36
+总造价	zong zao jia	143

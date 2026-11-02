@@ -1,0 +1,93 @@
+# 词库名称: 农业统计名词
+# 词库分类: 农医类
+# 词库描述: 农业统计名词
+# 词条样例: 农村经济联合体、农村剩余劳动力、农村经济调查、农村户数和人口数
+# 解析词数: 86
+# 解析异常: 0
+
+本年农民新建房屋面积	ben nian nong min xin jian fang wu mian ji	67
+标准亩	biao zhun mu	60
+补植面积	bu zhi mian ji	52
+草原载畜量	cao yuan zai chu liang	43
+成本纯收益率	cheng ben chun shou yi lv	5
+畜禽头只数	chu qin tou zhi shu	46
+畜群再生产指标体系	chu qun zai sheng chan zhi biao ti xi	44
+畜群周转表	chu qun zhou zhuan biao	45
+次生林改造面积和迹地更新面积	ci sheng lin gai zao mian ji he ji di geng xin mian ji	50
+单位产品成本	dan wei chan pin cheng ben	7
+复种面积和复种指数	fu zhong mian ji he fu zhong zhi shu	70
+耕地面积变动平衡表	geng di mian ji bian dong ping heng biao	72
+国营农场职工人数	guo ying nong chang zhi gong ren shu	78
+粮食分配	liang shi fen pei	15
+林产品产量	lin chan pin chan liang	49
+林木抚育面积	lin mu fu yu mian ji	51
+每亩成本	mei mu cheng ben	8
+每亩耕地农业总产值	mei mu geng di nong ye zong chan zhi	32
+每农业劳动力农业总产值	mei nong ye lao dong li nong ye zong chan zhi	33
+每农业人口平均耕地面积	mei nong ye ren kou ping jun geng di mian ji	73
+每人平均农产品产量	mei ren ping jun nong chan pin chan liang	57
+牛奶产量和挤奶率	niu nai chan liang he ji nai lv	40
+农产品成本	nong chan pin cheng ben	10
+农产品成本指数	nong chan pin cheng ben zhi shu	4
+农产品生产成本调查	nong chan pin sheng chan cheng ben diao cha	9
+农村工业总产值	nong cun gong ye zong chan zhi	27
+农村户数和人口数	nong cun hu shu he ren kou shu	81
+农村积累与消费比例	nong cun ji lei yu xiao fei bi li	16
+农村建筑业总产值	nong cun jian zhu ye zong chan zhi	26
+农村经济抽样调查	nong cun jing ji chou yang diao cha	84
+农村经济纯收入	nong cun jing ji chun shou ru	20
+农村经济调查	nong cun jing ji diao cha	85
+农村经济联合体	nong cun jing ji lian he ti	83
+农村经济总费用	nong cun jing ji zong fei yong	19
+农村经济总收入	nong cun jing ji zong shou ru	21
+农村劳动力	nong cun lao dong li	80
+农村商业总产值	nong cun shang ye zong chan zhi	24
+农村社会总产值	nong cun she hui zong chan zhi	28
+农村剩余劳动力	nong cun sheng yu lao dong li	79
+农村饮食业总产值	nong cun yin shi ye zong chan zhi	23
+农村运输业总产值	nong cun yun shu ye zong chan zhi	25
+农村住户调查	nong cun zhu hu diao cha	14
+农户全年纯收入	nong hu quan nian chun shou ru	12
+农户全年总收入	nong hu quan nian zong shou ru	13
+农户全年总支出	nong hu quan nian zong zhi chu	11
+农民负担程度	nong min fu dan cheng du	17
+农民个人所得	nong min ge ren suo de	18
+农民家庭副业	nong min jia ting fu ye	35
+农业固定资产	nong ye gu ding zi chan	69
+农业固定资产原值和净值	nong ye gu ding zi chan yuan zhi he jing zhi	68
+农业户数和人口数	nong ye hu shu he ren kou shu	82
+农业机械化水平	nong ye ji xie hua shui ping	58
+农业机械拥有量	nong ye ji xie yong you liang	66
+农业机械总动力	nong ye ji xie zong dong li	65
+农业净产值	nong ye jing chan zhi	31
+农业经济效益	nong ye jing ji xiao yi	3
+农业劳动生产率指数	nong ye lao dong sheng chan lv zhi shu	1
+农业劳动效率	nong ye lao dong xiao lv	2
+农业商品产量	nong ye shang pin chan liang	29
+农业商品产值	nong ye shang pin chan zhi	30
+农业生产用地面积	nong ye sheng chan yong di mian ji	74
+农业统计	nong ye tong ji	86
+农业用地面积	nong ye yong di mian ji	75
+农业总产值	nong ye zong chan zhi	34
+农用拖拉机台数	nong yong tuo la ji tai shu	64
+农作物产量抽样调查	nong zuo wu chan liang chou yang diao cha	55
+农作物产量估产方法	nong zuo wu chan liang gu chan fang fa	56
+农作物产量推算方法	nong zuo wu chan liang tui suan fang fa	54
+人造林木生长量	ren zao lin mu sheng zhang liang	48
+森林火灾	sen lin huo zai	47
+生产成本率	sheng chan cheng ben lv	6
+牲畜体重产量	sheng chu ti zhong chan liang	41
+收益分配	shou yi fen pei	22
+饲料报酬	si liao bao chou	38
+饲料消耗量	si liao xiao hao liang	39
+土地垦殖率	tu di ken zhi lv	71
+土地占有和土地使用	tu di zhan you he tu di shi yong	76
+土地总面积	tu di zong mian ji	77
+拖拉机出勤率	tuo la ji chu qin lv	62
+拖拉机平均作业量	tuo la ji ping jun zuo ye liang	59
+拖拉机时间利用率	tuo la ji shi jian li yong lv	61
+拖拉机完好率	tuo la ji wan hao lv	63
+畜产品产量	xu chan pin chan liang	42
+养殖面积	yang zhi mian ji	37
+渔业产量	yu ye chan liang	36
+造林面积	zao lin mian ji	53

@@ -1,0 +1,77 @@
+# 词库名称: 练习
+# 词库分类: 农医类
+# 词库描述: 我的工作
+# 词条样例: 磅单、棉粕、三河汇福、乌兰浩特、铁西国家粮食储备库
+# 解析词数: 70
+# 解析异常: 0
+
+磅单	bang dan	70
+采购部	cai gou bu	18
+陈小林	chen xiao lin	52
+成都三旺农牧股份有限公司	cheng du san wang nong mu gu fen you xian gong si	19
+成都仕昌生物化工发展有限公司	cheng du shi chang sheng wu hua gong fa zhan you xian gong si	4
+成都市新津呈祥油脂食品厂	cheng du shi xin jin cheng xiang you zhi shi pin chang	9
+成都市新津中兴粮油有限公司	cheng du shi xin jin zhong xing liang you you xian gong si	10
+重庆新涪	chong qing xin fu	25
+川西制药	chuan xi zhi yao	49
+次粉	ci fen	42
+大豆浓缩蛋白	da dou nong suo dan bai	62
+大海粮油工业防城港有限公司	da hai liang you gong ye fang cheng gang you xian gong si	16
+豆粕	dou po	68
+都江堰市蒲阳重钙厂	du jiang yan shi pu yang zhong gai chang	2
+发票	fa piao	13
+富强	fu qiang	46
+藁城	gao cheng	45
+藁城市藁梅路军	gao cheng shi gao mei lu jun	34
+广汉市家乐粮油食品公司	guang han shi jia le liang you shi pin gong si	5
+合同号为	he tong hao wei	17
+黄燕群	huang yan qun	44
+黄玉梅	huang yu mei	30
+惠凯物流	hui kai wu liu	26
+金光食品	jin guang shi pin	36
+金光食品宁波有限公司	jin guang shi pin ning bo you xian gong si	37
+开户银行	kai hu yin hang	22
+磷酸氢钙	lin suan qing gai	31
+氯化胆碱	lv hua dan jian	64
+眉山东坡区国凤饲料厂	mei shan dong po qu guo feng si liao chang	8
+棉粕	mian po	67
+南京瑞美贸易有限公司	nan jing rui mei mao yi you xian gong si	6
+宁波北	ning bo bei	35
+农行新津县支行	nong hang xin jin xian zhi hang	21
+膨化大豆	peng hua da dou	63
+彭山锦荣实业有限公司	peng shan jin rong shi ye you xian gong si	32
+琪乐	qi le	47
+欠条	qian tiao	12
+青龙场火车站	qing long chang huo che zhan	43
+三河汇福	san he hui fu	61
+三旺农牧	san wang nong mu	65
+三业包装	san ye bao zhuang	48
+三原	san yuan	57
+上海中亿	shang hai zhong yi	39
+沈阳金豆食品	shen yang jin dou shi pin	15
+双流县奕东粮油经营部	shuang liu xian yi dong liang you jing ying bu	11
+四川金石油粕有限公司	si chuan jin shi you po you xian gong si	14
+四川省眉山市嘉泰化工有限公司	si chuan sheng mei shan shi jia tai hua gong you xian gong si	3
+天津必佳动物科技药业有限公司	tian jin bi jia dong wu ke ji yao ye you xian gong si	1
+调账	tiao zhang	69
+铁西国家粮食储备库	tie xi guo jia liang shi chu bei ku	55
+王华清	wang hua qing	50
+我公司与贵公司	wo gong si yu gui gong si	24
+乌兰浩特	wu lan hao te	56
+乌兰浩特铁西粮食购销公司	wu lan hao te tie xi liang shi gou xiao gong si	33
+西安邦淇	xi an bang qi	60
+西安邦淇科技有限公司	xi an bang qi ke ji you xian gong si	59
+西安国维淀粉有限公司	xi an guo wei dian fen you xian gong si	7
+鲜利琼	xian li qiong	58
+新丰镇	xin feng zhen	41
+鄢澄坤	yan cheng kun	51
+燕郊	yan jiao	29
+杨书良	yang shu liang	40
+怡丰行	yi feng xing	66
+银行账号	yin hang zhang hao	20
+鱼粉中亿	yu fen zhong yi	38
+预付货款	yu fu huo kuan	23
+玉米胚芽饼	yu mi pei ya bing	28
+玉米渣	yu mi zha	27
+直属库	zhi shu ku	53
+中央储备粮	zhong yang chu bei liang	54

@@ -1,0 +1,65 @@
+# 词库名称: 人体寄生虫学
+# 词库分类: 农医类
+# 词库描述: 人体寄生虫学词汇
+# 词条样例: 医学原虫、溶组织内阿米巴、孢子虫、吸虫、布氏姜片吸虫
+# 解析词数: 58
+# 解析异常: 0
+
+白蛉	bai ling	7
+孢子虫	bao zi chong	49
+鞭毛虫	bian mao chong	54
+并殖吸虫	bing zhi xi chong	38
+布氏姜片吸虫	bu shi jiang pian xi chong	40
+尘螨	chen man	1
+臭虫	chou chong	4
+杜氏利什曼原虫	du shi li shen man yuan chong	53
+毒隐翅虫	du yin chi chong	3
+多房棘球绦虫	duo fang ji qiu tao chong	24
+肺孢子虫	fei bao zi chong	45
+肥胖带绦虫	fei pang dai tao chong	29
+肺吸虫	fei xi chong	37
+粪类圆线虫	fen lei yuan xian chong	16
+肝片形吸虫	gan pian xing xi chong	39
+刚地弓形虫	gang di gong xing chong	47
+华支睾吸虫	hua zhi gao xi chong	41
+假叶目	jia ye mu	9
+结肠内阿米巴	jie chang nei a mi ba	55
+昆虫纲	kun chong gang	11
+阔节裂头绦虫	kuo jie lie tou tao chong	31
+蓝氏贾第鞭毛虫	lan shi jia di bian mao chong	51
+链状带绦虫	lian zhuang dai tao chong	30
+裂体吸虫	lie ti xi chong	35
+曼氏叠宫绦虫	man shi die gong tao chong	32
+毛首鞭形线虫	mao shou bian xing xian chong	21
+美洲板口线虫	mei zhou ban kou xian chong	18
+蛲虫	nao chong	17
+疟原虫	nue yuan chong	48
+犬复孔绦虫	quan fu kong tao chong	23
+人体寄生虫	ren ti ji sheng chong	34
+溶组织内阿米巴	rong zu zhi nei a mi ba	56
+蠕形螨	ru xing man	2
+蠕形住肠线虫	ru xing zhu chang xian chong	20
+虱	shi	5
+十二指肠钩口线虫	shi er zhi chang gou kou xian chong	19
+丝虫	si chong	14
+似蚓蛔线虫	si yin hui xian chong	22
+缩小壳膜绦虫	suo xiao ke mo tao chong	26
+绦虫	tao chong	33
+微小壳膜绦虫	wei xiao ke mo tao chong	27
+蚊	wen	8
+吸虫	xi chong	42
+细粒棘球绦虫	xi li ji qiu tao chong	25
+纤毛虫	xian mao chong	44
+旋毛形线虫	xuan mao xing xian chong	15
+血吸虫	xue xi chong	36
+亚洲牛带绦虫	ya zhou niu dai tao chong	28
+叶足虫	ye zu chong	57
+医学节肢动物	yi xue jie zhi dong wu	12
+医学蠕虫	yi xue ru chong	43
+医学原虫	yi xue yuan chong	58
+隐孢子虫	yin bao zi chong	46
+阴道毛滴虫	yin dao mao di chong	50
+蝇	ying	6
+圆叶目	yuan ye mu	10
+猪巨吻棘球虫	zhu ju wen ji qiu chong	13
+锥虫	zhui chong	52

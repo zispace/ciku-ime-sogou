@@ -1,0 +1,70 @@
+# 词库名称: 脑
+# 词库分类: 农医类
+# 词库描述: 解剖学词汇
+# 词条样例: 海马钩、中央沟、中央前回、额上沟、额下沟
+# 解析词数: 63
+# 解析异常: 0
+
+侧副沟	ce fu gou	24
+岛叶	dao ye	32
+顶内沟	ding nei gou	50
+顶上小叶	ding shang xiao ye	49
+顶下小叶	ding xia xiao ye	48
+顶叶	ding ye	37
+顶枕沟	ding zhen gou	39
+额极	e ji	16
+额上沟	e shang gou	55
+额上回	e shang hui	53
+额下沟	e xia gou	54
+额下回	e xia hui	51
+额下回后部	e xia hui hou bu	11
+额叶	e ye	38
+额中回	e zhong hui	52
+额中回后部	e zhong hui hou bu	9
+感觉中枢	gan jue zhong shu	3
+海马	hai ma	62
+海马钩	hai ma gou	61
+海马旁回	hai ma pang hui	26
+角回	jiao hui	40
+距状沟	ju zhuang gou	17
+扣带沟	kou dai gou	19
+扣带回	kou dai hui	20
+梨状叶	li zhuang ye	30
+脑岛	nao dao	31
+颞横回	nie heng hui	42
+颞极	nie ji	15
+颞上沟	nie shang gou	47
+颞上回	nie shang hui	45
+颞下沟	nie xia gou	46
+颞下回	nie xia hui	43
+颞叶	nie ye	36
+颞中回	nie zhong hui	44
+胼胝体	pian zhi ti	63
+胼胝体沟	pian zhi ti gou	18
+舌回	she hui	25
+视觉中枢	shi jue zhong shu	7
+视语言中枢	shi yu yan zhong shu	5
+书写语言中枢	shu xie yu yan zhong shu	10
+听觉中枢	ting jue zhong shu	8
+听语言中枢	ting yu yan zhong shu	6
+味觉中枢	wei jue zhong shu	1
+楔前叶	xie qian ye	34
+楔叶	xie ye	33
+嗅觉中枢	xiu jue zhong shu	2
+嗅球	xiu qiu	29
+嗅三角	xiu san jiao	27
+嗅束	xiu shu	28
+缘上回	yuan shang hui	41
+运动性语言中枢	yun dong xing yu yan zhong shu	12
+运动中枢	yun dong zhong shu	4
+枕横沟	zhen heng gou	13
+枕极	zhen ji	14
+枕颞沟	zhen nie gou	23
+枕颞内侧叶	zhen nie nei ce ye	22
+枕颞外侧叶	zhen nie wai ce ye	21
+枕叶	zhen ye	35
+中央沟	zhong yang gou	60
+中央后沟	zhong yang hou gou	58
+中央后回	zhong yang hou hui	56
+中央前沟	zhong yang qian gou	59
+中央前回	zhong yang qian hui	57

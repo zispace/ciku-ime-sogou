@@ -1,0 +1,105 @@
+# 词库名称: 畜牧兽医
+# 词库分类: 农医类
+# 词库描述: 畜牧兽医
+# 词条样例: 发酵系统、禽白血病、李峰、吴信明、徐海晓、鸡新城疫
+# 解析词数: 98
+# 解析异常: 0
+
+鼻窦	bi dou	54
+扁桃体	bian tao ti	25
+病毒生产车间	bing du sheng chan che jian	93
+病毒性关节炎	bing du xing guan jie yan	90
+采食量	cai shi liang	43
+肠系膜	chang xi mo	31
+出血斑	chu xie ban	52
+出血点	chu xue dian	32
+传染性法氏囊病	chuan ran xing fa shi nang bing	80
+大肠杆菌	da chang gan jun	75
+发病率	fa bing lv	46
+发绀	fa gan	57
+发酵系统	fa jiao xi tong	92
+法氏囊	fa shi nang	15
+防疫监督	fang yi jian du	1
+蜂胶苗	feng jiao miao	98
+腹膜炎	fu mo yan	7
+副猪嗜血杆菌	fu zhu shi xue gan jun	77
+干酪样	gan lao yang	55
+共济失调	gong ji shi tiao	11
+黑红色	hei hong se	58
+呼吸系统	hu xi xi tong	21
+滑液支原体	hua ye zhi yuan ti	65
+坏色灶	huai se zao	34
+坏死性炎症	huai si xing yan zheng	29
+活疫苗	huo yi miao	96
+鸡病毒性关节炎	ji bing du xing guan jie yan	79
+鸡传染性鼻炎	ji chuan ran xing bi yan	67
+鸡毒支原体	ji du zhi yuan ti	91
+鸡冠	ji guan	61
+鸡坏死行肠炎	ji huai si xing chang yan	68
+鸡溃疡性肠炎	ji kui yang xing chang yan	69
+肌胃	ji wei	35
+鸡新城疫	ji xin cheng yi	81
+畸形蛋	ji xing dan	8
+浆膜	jiang mo	33
+角弓反张	jiao gong fan zhang	13
+卡他性	ka ta xing	27
+口腔	kou qiang	41
+眶下窦	kuang xia dou	56
+溃疡	kui yang	38
+李峰	li feng	88
+淋巴滤泡	lin ba lv pao	14
+流行性	liu xing xing	47
+卵泡	luan pao	5
+锣音	luo yin	20
+煤焦油	mei jiao you	22
+泌尿系统	mi niao xi tong	18
+苗立中	miao li zhong	86
+灭活疫苗	mie huo yi miao	97
+粘膜	nian mo	39
+粘液	nian ye	40
+尿酸盐	niao suan yan	17
+劈叉	pi cha	12
+葡萄球菌病	pu tao qiu jun bing	70
+气囊	qi nang	19
+禽巴氏杆菌病	qin ba shi gan jun bing	74
+禽白痢	qin bai li	73
+禽白血病	qin bai xue bing	89
+禽副伤寒	qin fu shang han	71
+禽李氏杆菌病	qin li shi gan jun bing	62
+禽曲霉菌病	qin qu mei jun bing	64
+禽伤寒	qin shang han	72
+禽亚利桑那菌病	qin ya li sang na jun bing	63
+日龄	ri ling	49
+肉髯	rou ran	60
+肉芽肿	rou ya zhong	30
+软壳蛋	ruan ke dan	10
+弱毒疫苗	ruo du yi miao	95
+散发	san fa	48
+食道	shi dao	37
+十二指肠	shi er zhi chang	26
+兽用生物制品	shou yong sheng wu zhi pin	82
+输卵管	shu luan guan	6
+输尿管	shu niao guan	16
+死亡率	si wang lv	45
+嗉囊	su nang	53
+王艳	wang yan	83
+无壳蛋	wu ke dan	9
+吴信明	wu xin ming	87
+细菌生产车间	xi jun sheng chan che jian	94
+腺胃	xian wei	36
+纤维素性	xian wei su xing	28
+消化系统	xiao hua xi tong	44
+泄殖腔	xie zhi qiang	51
+心包积水	xin bao ji shui	4
+心冠状沟	xin guan zhuang gou	2
+心外膜	xin wai mo	3
+徐海晓	xu hai xiao	84
+鸭疫里默氏杆菌	ya yi li mo shi gan jun	66
+闫振玲	yan zhen ling	85
+胰脏	yi zang	23
+饮水量	yin shui liang	42
+针尖大	zhen jian da	24
+周龄	zhou ling	50
+猪传染性胸膜肺炎	zhu chuan ran xing xiong mo fei yan	76
+猪链球菌病	zhu lian qiu jun bing	78
+紫红色	zi hong se	59

@@ -1,0 +1,167 @@
+# 词库名称: 岭南花名册
+# 词库分类: 外科
+# 词库描述: 花名册一期党员名单。
+# 词条样例: 朱志坚、丁瑞明、张兴根、黄和尚、乔兴生
+# 解析词数: 160
+# 解析异常: 0
+
+蔡爱华	cai ai hua	114
+曹秀明	cao xiu ming	139
+曹忠义	cao zhong yi	144
+巢志专	chao zhi zhuan	8
+陈桂芳	chen gui fang	157
+陈家珍	chen jia zhen	160
+陈同兴	chen tong xing	108
+陈秀兰	chen xiu lan	9
+陈艺	chen yi	147
+陈永茂	chen yong mao	74
+陈忠良	chen zhong liang	37
+丁瑞明	ding rui ming	149
+丁秀权	ding xiu quan	138
+董士强	dong shi qiang	128
+冯根娣	feng gen di	91
+冯鸿根	feng hong gen	140
+封昱	feng yu	3
+顾丕煊	gu pi xuan	150
+顾祥增	gu xiang zeng	107
+顾月云	gu yue yun	16
+郭惠英	guo hui ying	102
+郭金花	guo jin hua	49
+韩国文	han guo wen	101
+韩瑾	han jin	100
+何威	he wei	137
+胡辅胜	hu fu sheng	50
+胡桂珍	hu gui zhen	40
+胡惠萍	hu hui ping	47
+胡峻	hu jun	69
+胡引娣	hu yin di	23
+华锋	hua feng	48
+黄和尚	huang he shang	158
+黄锦明	huang jin ming	112
+黄娟英	huang juan ying	15
+黄志民	huang zhi min	118
+贾兰英	jia lan ying	18
+贾伟群	jia wei qun	24
+江春仙	jiang chun xian	63
+姜俊莉	jiang jun li	1
+姜瑞珍	jiang rui zhen	27
+金顺发	jin shun fa	54
+金顺林	jin shun lin	53
+李金娣	li jin di	151
+李银山	li yin shan	92
+李赟	li yun	36
+梁惠民	liang hui min	79
+梁民	liang min	78
+刘根泉	liu gen quan	87
+刘俊珺	liu jun jun	19
+刘启峰	liu qi feng	57
+刘序祖	liu xu zu	17
+陆翠娣	lu cui di	82
+陆伟红	lu wei hong	10
+陆珍新	lu zhen xin	130
+吕孝铭	lv xiao ming	62
+马泉骅	ma quan hua	104
+毛锦章	mao jin zhang	46
+毛益军	mao yi jun	122
+闵正芳	min zheng fang	66
+倪静	ni jing	148
+倪文龙	ni wen long	71
+倪雄	ni xiong	14
+潘彬	pan bin	28
+潘卫	pan wei	29
+钱宝根	qian bao gen	38
+钱书敏	qian shu min	20
+乔富洋	qiao fu yang	32
+乔兴生	qiao xing sheng	152
+乔正余	qiao zheng yu	31
+曲守贵	qu shou gui	95
+沙浩	sha hao	106
+沈家诗	shen jia shi	52
+沈兰亭	shen lan ting	44
+沈美芳	shen mei fang	143
+宋萍	song ping	4
+宋巧云	song qiao yun	5
+孙洪喜	sun hong xi	30
+孙慧玉	sun hui yu	105
+孙林琴	sun lin qin	117
+孙玉春	sun yu chun	134
+谈凤琴	tan feng qin	125
+唐玄英	tang xuan ying	58
+田金华	tian jin hua	133
+王阿三	wang a san	127
+王宝瑞	wang bao rui	111
+王宝祥	wang bao xiang	135
+王宝兴	wang bao xing	120
+王成贵	wang cheng gui	119
+王春富	wang chun fu	85
+王福兴	wang fu xing	21
+王关根	wang guan gen	129
+王建莉	wang jian li	60
+王建荣	wang jian rong	61
+王俊君	wang jun jun	72
+王克义	wang ke yi	146
+王坤龙	wang kun long	113
+王莉莎	wang li sha	13
+王六弟	wang liu di	132
+王六柱	wang liu zhu	131
+王培玉	wang pei yu	68
+王喜	wang xi	88
+王兴达	wang xing da	83
+魏学元	wei xue yuan	59
+吴岚岚	wu lan lan	81
+吴敏慧	wu min hui	96
+吴水仙	wu shui xian	154
+吴竹枝	wu zhu zhi	109
+席时彬	xi shi bin	94
+谢树荣	xie shu rong	55
+徐丽炯	xu li jiong	141
+徐林美	xu lin mei	65
+徐亚伦	xu ya lun	77
+徐怡	xu yi	70
+颜旭阳	yan xu yang	25
+杨耀明	yang yao ming	73
+叶斌	ye bin	26
+叶如珍	ye ru zhen	11
+叶永清	ye yong qing	80
+殷明高	yin ming gao	90
+殷武	yin wu	89
+应永康	ying yong kang	159
+虞瑞康	yu rui kang	86
+俞铁英	yu tie ying	39
+袁永年	yuan yong nian	35
+岳佳黎	yue jia li	34
+张炳福	zhang bing fu	123
+张炯	zhang jiong	93
+张良	zhang liang	33
+张明良	zhang ming liang	121
+张启运	zhang qi yun	110
+张泉东	zhang quan dong	99
+张炜央	zhang wei yang	42
+张祥兴	zhang xiang xing	103
+张兴根	zhang xing gen	142
+张耀忠	zhang yao zhong	98
+张一中	zhang yi zhong	41
+张兆福	zhang zhao fu	7
+张自元	zhang zi yuan	76
+赵桂珍	zhao gui zhen	124
+赵金宝	zhao jin bao	75
+郑履春	zheng lv chun	145
+郑文彦	zheng wen yan	126
+郑文英	zheng wen ying	156
+周德川	zhou de chuan	2
+周金娣	zhou jin di	67
+周星男	zhou xing nan	12
+周引娣	zhou yin di	45
+周月娥	zhou yue e	51
+朱爱民	zhu ai min	56
+朱桂枫	zhu gui feng	22
+朱锦妹	zhu jin mei	97
+朱珺	zhu jun	6
+朱美德	zhu mei de	115
+朱瑞乐	zhu rui le	84
+朱士洁	zhu shi jie	136
+朱守荣	zhu shou rong	116
+朱嗣慧	zhu si hui	64
+朱泽民	zhu ze min	43
+朱正安	zhu zheng an	155
+朱志坚	zhu zhi jian	153

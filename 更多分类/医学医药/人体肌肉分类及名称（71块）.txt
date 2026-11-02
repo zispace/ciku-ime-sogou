@@ -1,0 +1,67 @@
+# 词库名称: 人体肌肉分类及名称（71块）
+# 词库分类: 农医类
+# 词库描述: 人体肌肉分类及名称（71块），应该算比较全的吧
+# 词条样例: 骶棘肌、斜方肌、背阔肌、轮匝肌
+# 解析词数: 60
+# 解析异常: 0
+
+背肌	bei ji	49
+背阔肌	bei kuo ji	44
+臂肌	bi ji	29
+闭孔内肌	bi kong nei ji	11
+闭孔外肌	bi kong wai ji	6
+扁阔肌	bian kuo ji	37
+表情肌	biao qing ji	51
+长肌	chang ji	60
+长棱形肌	chang leng xing ji	19
+长收肌	chang shou ji	2
+耻骨肌	chi gu ji	3
+大腿肌	da tui ji	17
+骶棘肌	di ji ji	43
+短肌	duan ji	59
+短收肌	duan shou ji	1
+缝匠肌	feng jiang ji	4
+腹横肌	fu heng ji	34
+腹肌	fu ji	46
+腹内斜肌	fu nei xie ji	35
+腹外斜肌	fu wai xie ji	36
+腹直肌	fu zhi ji	38
+膈肌	ge ji	47
+肱二头肌	gong er tou ji	24
+肱肌	gong ji	23
+肱三头肌	gong san tou ji	20
+股四头肌	gu si tou ji	5
+呼吸肌	hu xi ji	39
+喙肱肌	hui gong ji	22
+肩部肌	jian bu ji	30
+颈肌	jing ji	52
+咀嚼肌	ju jue ji	50
+髋肌	kuan ji	18
+髋内肌	kuan nei ji	14
+髋外肌	kuan wai ji	10
+阔肌	kuo ji	58
+肋间肌	lei jian ji	40
+梨状肌	li zhuang ji	12
+轮匝肌	lun za ji	57
+髂腰肌	qia yao ji	13
+前臂肌	qian bi ji	28
+躯干肌	qu gan ji	55
+屈肌	qu ji	25
+三角肌	san jiao ji	26
+上肢肌	shang zhi ji	32
+伸肌	shen ji	21
+手肌	shou ji	27
+四肢肌	si zhi ji	54
+头肌	tou ji	53
+头颈肌	tou jing ji	56
+臀大肌	tun da ji	9
+臀小肌	tun xiao ji	7
+臀中肌	tun zhong ji	8
+下肢肌	xia zhi ji	31
+小腿肌	xiao tui ji	16
+斜方肌	xie fang ji	45
+胸大肌	xiong da ji	42
+胸肌	xiong ji	48
+胸小肌	xiong xiao ji	41
+腰方肌	yao fang ji	33
+足肌	zu ji	15

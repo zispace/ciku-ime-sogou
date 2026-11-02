@@ -1,0 +1,153 @@
+# 词库名称: 许可证目录
+# 词库分类: 外科
+# 词库描述: 许可证目录
+# 词条样例: 仪征市真州镇张氏药房、仪征市新集镇益民药店、仪征市真州镇民生大药房、仪征市月塘弘泉药店、仪征市真州镇行行大药房、仪征市真州镇东方药店
+# 解析词数: 146
+# 解析异常: 0
+
+南京医药仪征有限公司	nan jing yi yao yi zheng you xian gong si	146
+扬州康德药房连锁有限公司	yang zhou kang de yao fang lian suo you xian gong si	145
+仪化生活区长江路号	yi hua sheng huo qu chang jiang lu hao	43
+仪化生活区环南路号	yi hua sheng huo qu huan nan lu hao	42
+仪征化纤生活区白沙路号	yi zheng hua xian sheng huo qu bai sha lu hao	44
+仪征化纤生活区环东路号	yi zheng hua xian sheng huo qu huan dong lu hao	20
+仪征化纤生活区浦东路号	yi zheng hua xian sheng huo qu pu dong lu hao	19
+仪征市陈集镇老百姓药店	yi zheng shi chen ji zhen lao bai xing yao dian	122
+仪征市陈集镇人民街东路号	yi zheng shi chen ji zhen ren min jie dong lu hao	27
+仪征市陈集镇人民路号	yi zheng shi chen ji zhen ren min lu hao	9
+仪征市陈集镇王氏大药房	yi zheng shi chen ji zhen wang shi da yao fang	61
+仪征市陈集镇西山北路号	yi zheng shi chen ji zhen xi shan bei lu hao	52
+仪征市陈集镇亿家康大药房	yi zheng shi chen ji zhen yi jia kang da yao fang	62
+仪征市诚德大药房	yi zheng shi cheng de da yao fang	72
+仪征市大庆北路号	yi zheng shi da qing bei lu hao	50
+仪征市大庆南路号室	yi zheng shi da qing nan lu hao shi	33
+仪征市大仪百姓缘大药房	yi zheng shi da yi bai xing yuan da yao fang	97
+仪征市大仪镇大巷街道	yi zheng shi da yi zhen da hang jie dao	25
+仪征市大仪镇大铁北路号	yi zheng shi da yi zhen da tie bei lu hao	24
+仪征市大仪镇大众药店	yi zheng shi da yi zhen da zhong yao dian	120
+仪征市大仪镇德生药店	yi zheng shi da yi zhen de sheng yao dian	82
+仪征市大仪镇红光药店	yi zheng shi da yi zhen hong guang yao dian	90
+仪征市大仪镇吕松大药房	yi zheng shi da yi zhen lv song da yao fang	95
+仪征市大仪镇仁海堂药店	yi zheng shi da yi zhen ren hai tang yao dian	119
+仪征市大仪镇圣德堂药店	yi zheng shi da yi zhen sheng de tang yao dian	110
+仪征市大仪镇天扬路号	yi zheng shi da yi zhen tian yang lu hao	14
+仪征市大仪镇扬天路新华书店旁	yi zheng shi da yi zhen yang tian lu xin hua shu dian pang	2
+仪征市大仪镇众康大药房	yi zheng shi da yi zhen zhong kang da yao fang	67
+仪征市大仪镇中心药房	yi zheng shi da yi zhen zhong xin yao fang	75
+仪征市东园北路五一村综合楼	yi zheng shi dong yuan bei lu wu yi cun zong he lou	36
+仪征市东园南路号	yi zheng shi dong yuan nan lu hao	29
+仪征市高集大唐药店	yi zheng shi gao ji da tang yao dian	96
+仪征市工农北路号幢	yi zheng shi gong nong bei lu hao zhuang	48
+仪征市鼓楼东路号	yi zheng shi gu lou dong lu hao	47
+仪征市国庆路号	yi zheng shi guo qing lu hao	59
+仪征市化纤生活区环南路号	yi zheng shi hua xian sheng huo qu huan nan lu hao	10
+仪征市解放东路号	yi zheng shi jie fang dong lu hao	49
+仪征市康复药店	yi zheng shi kang fu yao dian	132
+仪征市康济大药房	yi zheng shi kang ji da yao fang	88
+仪征市刘集镇古井东路菜场对面	yi zheng shi liu ji zhen gu jing dong lu cai chang dui mian	3
+仪征市刘集镇古井商贸小区号	yi zheng shi liu ji zhen gu jing shang mao xiao qu hao	12
+仪征市刘集镇古井双扬药店	yi zheng shi liu ji zhen gu jing shuang yang yao dian	86
+仪征市刘集镇古井药店	yi zheng shi liu ji zhen gu jing yao dian	98
+仪征市刘集镇民康药店	yi zheng shi liu ji zhen min kang yao dian	107
+仪征市刘集镇南	yi zheng shi liu ji zhen nan	21
+仪征市刘集镇盘古药店	yi zheng shi liu ji zhen pan gu yao dian	85
+仪征市刘集镇益康药店	yi zheng shi liu ji zhen yi kang yao dian	102
+仪征市刘集中草药店	yi zheng shi liu ji zhong cao yao dian	116
+仪征市马集济民药店	yi zheng shi ma ji ji min yao dian	144
+仪征市马集街道	yi zheng shi ma ji jie dao	41
+仪征市马集一笑堂大药房	yi zheng shi ma ji yi xiao tang da yao fang	80
+仪征市马集镇李氏大药房	yi zheng shi ma ji zhen li shi da yao fang	91
+仪征市马集镇普利大药房	yi zheng shi ma ji zhen pu li da yao fang	92
+仪征市马集镇铜山街道	yi zheng shi ma ji zhen tong shan jie dao	16
+仪征市普济药店	yi zheng shi pu ji yao dian	121
+仪征市前进路号	yi zheng shi qian jin lu hao	17
+仪征市青山泰安药房	yi zheng shi qing shan tai an yao fang	100
+仪征市青山镇方圆大药房	yi zheng shi qing shan zhen fang yuan da yao fang	94
+仪征市青山镇惠仁药房	yi zheng shi qing shan zhen hui ren yao fang	130
+仪征市青山镇利群药店	yi zheng shi qing shan zhen li qun yao dian	128
+仪征市青山镇青山街道青月路号	yi zheng shi qing shan zhen qing shan jie dao qing yue lu hao	5
+仪征市青山镇中街号	yi zheng shi qing shan zhen zhong jie hao	31
+仪征市青山镇紫荆药房	yi zheng shi qing shan zhen zi jing yao fang	71
+仪征市时代药品商场	yi zheng shi shi dai yao pin shang chang	111
+仪征市十二圩济民堂药店	yi zheng shi shi er xu ji min tang yao dian	60
+仪征市十二圩金行大药房	yi zheng shi shi er xu jin hang da yao fang	63
+仪征市十二圩金陵大药房	yi zheng shi shi er xu jin ling da yao fang	64
+仪征市十二圩启航大药房	yi zheng shi shi er xu qi hang da yao fang	79
+仪征市同乐堂大药房	yi zheng shi tong le tang da yao fang	69
+仪征市铜山药痁	yi zheng shi tong shan yao shan	112
+仪征市万年北路号	yi zheng shi wan nian bei lu hao	7
+仪征市谢集百姓药店	yi zheng shi xie ji bai xing yao dian	123
+仪征市谢集街道土地管理所西侧	yi zheng shi xie ji jie dao tu di guan li suo xi ce	28
+仪征市谢集利康大药房	yi zheng shi xie ji li kang da yao fang	65
+仪征市谢集周氏药店	yi zheng shi xie ji zhou shi yao dian	99
+仪征市新城镇便民药店	yi zheng shi xin cheng zhen bian min yao dian	117
+仪征市新城镇恒康药店	yi zheng shi xin cheng zhen heng kang yao dian	125
+仪征市新城镇康泰药店	yi zheng shi xin cheng zhen kang tai yao dian	139
+仪征市新城镇龙河街道老街巷号	yi zheng shi xin cheng zhen long he jie dao lao jie xiang hao	1
+仪征市新城镇三将小区号	yi zheng shi xin cheng zhen san jiang xiao qu hao	56
+仪征市新城镇十二圩通江东路	yi zheng shi xin cheng zhen shi er xu tong jiang dong lu	39
+仪征市新城镇新农西街号	yi zheng shi xin cheng zhen xin nong xi jie hao	22
+仪征市新城镇新桥街号	yi zheng shi xin cheng zhen xin qiao jie hao	26
+仪征市新城镇姚氏药房	yi zheng shi xin cheng zhen yao shi yao fang	108
+仪征市新城镇裕康药店	yi zheng shi xin cheng zhen yu kang yao dian	87
+仪征市新城镇忠诚大药房	yi zheng shi xin cheng zhen zhong cheng da yao fang	115
+仪征市新集安康药店	yi zheng shi xin ji an kang yao dian	141
+仪征市新集镇百信药店	yi zheng shi xin ji zhen bai xin yao dian	109
+仪征市新集镇潘明祥药店	yi zheng shi xin ji zhen pan ming xiang yao dian	118
+仪征市新集镇人民南路	yi zheng shi xin ji zhen ren min nan lu	23
+仪征市新集镇同笑堂药店	yi zheng shi xin ji zhen tong xiao tang yao dian	68
+仪征市新集镇益民药店	yi zheng shi xin ji zhen yi min yao dian	137
+仪征市新集镇振兴东路	yi zheng shi xin ji zhen zhen xing dong lu	37
+仪征市新集镇振兴西路	yi zheng shi xin ji zhen zhen xing xi lu	13
+仪征市胥浦开发区号	yi zheng shi xu pu kai fa qu hao	40
+仪征市扬子路号	yi zheng shi yang zi lu hao	11
+仪征市一州通大药房	yi zheng shi yi zhou tong da yao fang	74
+仪征市月塘百家惠大药房	yi zheng shi yue tang bai jia hui da yao fang	73
+仪征市月塘弘泉药店	yi zheng shi yue tang hong quan yao dian	135
+仪征市月塘乡老街道南首	yi zheng shi yue tang xiang lao jie dao nan shou	35
+仪征市月塘乡赵桥村街西组	yi zheng shi yue tang xiang zhao qiao cun jie xi zu	45
+仪征市真州东路号	yi zheng shi zhen zhou dong lu hao	6
+仪征市真州西路号	yi zheng shi zhen zhou xi lu hao	46
+仪征市真州镇百草堂大药房	yi zheng shi zhen zhou zhen bai cao tang da yao fang	81
+仪征市真州镇白鹭花园东路区	yi zheng shi zhen zhou zhen bai lu hua yuan dong lu qu	38
+仪征市真州镇百信缘大药房	yi zheng shi zhen zhou zhen bai xin yuan da yao fang	89
+仪征市真州镇宝芝林大药房	yi zheng shi zhen zhou zhen bao zhi lin da yao fang	93
+仪征市真州镇曹山路号	yi zheng shi zhen zhou zhen cao shan lu hao	4
+仪征市真州镇春天大药房	yi zheng shi zhen zhou zhen chun tian da yao fang	142
+仪征市真州镇东方药店	yi zheng shi zhen zhou zhen dong fang yao dian	131
+仪征市真州镇东园北路哨口苑	yi zheng shi zhen zhou zhen dong yuan bei lu shao kou yuan	54
+仪征市真州镇芳草堂药店	yi zheng shi zhen zhou zhen fang cao tang yao dian	143
+仪征市真州镇工农北路号	yi zheng shi zhen zhou zhen gong nong bei lu hao	30
+仪征市真州镇工农南路号	yi zheng shi zhen zhou zhen gong nong nan lu hao	15
+仪征市真州镇国庆路号	yi zheng shi zhen zhou zhen guo qing lu hao	57
+仪征市真州镇恒春药店	yi zheng shi zhen zhou zhen heng chun yao dian	127
+仪征市真州镇吉隆昌大药房	yi zheng shi zhen zhou zhen ji long chang da yao fang	77
+仪征市真州镇健康人大药房	yi zheng shi zhen zhou zhen jian kang ren da yao fang	70
+仪征市真州镇解放西路	yi zheng shi zhen zhou zhen jie fang xi lu	32
+仪征市真州镇解放西路号	yi zheng shi zhen zhou zhen jie fang xi lu hao	51
+仪征市真州镇今世康大药房	yi zheng shi zhen zhou zhen jin shi kang da yao fang	78
+仪征市真州镇久康药店	yi zheng shi zhen zhou zhen jiu kang yao dian	105
+仪征市真州镇康乐福药房	yi zheng shi zhen zhou zhen kang le fu yao fang	84
+仪征市真州镇康怡药店	yi zheng shi zhen zhou zhen kang yi yao dian	138
+仪征市真州镇康缘药店	yi zheng shi zhen zhou zhen kang yuan yao dian	114
+仪征市真州镇民生大药房	yi zheng shi zhen zhou zhen min sheng da yao fang	136
+仪征市真州镇浦西恒安药房	yi zheng shi zhen zhou zhen pu xi heng an yao fang	113
+仪征市真州镇浦西永安药房	yi zheng shi zhen zhou zhen pu xi yong an yao fang	101
+仪征市真州镇人民街号	yi zheng shi zhen zhou zhen ren min jie hao	34
+仪征市真州镇人民路号	yi zheng shi zhen zhou zhen ren min lu hao	55
+仪征市真州镇石塔大药房	yi zheng shi zhen zhou zhen shi ta da yao fang	129
+仪征市真州镇舜天大药房	yi zheng shi zhen zhou zhen shun tian da yao fang	83
+仪征市真州镇万博大药房	yi zheng shi zhen zhou zhen wan bo da yao fang	103
+仪征市真州镇行行大药房	yi zheng shi zhen zhou zhen xing xing da yao fang	133
+仪征市真州镇行行大药房石桥店	yi zheng shi zhen zhou zhen xing xing da yao fang shi qiao dian	104
+仪征市真州镇胥浦路号	yi zheng shi zhen zhou zhen xu pu lu hao	18
+仪征市真州镇胥浦永康药店	yi zheng shi zhen zhou zhen xu pu yong kang yao dian	66
+仪征市真州镇仪华药店	yi zheng shi zhen zhou zhen yi hua yao dian	134
+仪征市真州镇一致药店	yi zheng shi zhen zhou zhen yi zhi yao dian	106
+仪征市真州镇张氏药房	yi zheng shi zhen zhou zhen zhang shi yao fang	140
+仪征市真州镇真州东路号	yi zheng shi zhen zhou zhen zhen zhou dong lu hao	58
+仪征市真州镇真州东路幢	yi zheng shi zhen zhou zhen zhen zhou dong lu zhuang	8
+仪征市真州镇真州西路粮贸商厦	yi zheng shi zhen zhou zhen zhen zhou xi lu liang mao shang sha	53
+仪征市真州镇众诚大药房	yi zheng shi zhen zhou zhen zhong cheng da yao fang	76
+仪征市真州镇众生大药房	yi zheng shi zhen zhou zhen zhong sheng da yao fang	124
+仪征市种德堂药店	yi zheng shi zhong de tang yao dian	126

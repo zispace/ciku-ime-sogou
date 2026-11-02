@@ -1,0 +1,87 @@
+# 词库名称: 人体骨骼名称
+# 词库分类: 农医类
+# 词库描述: 人体骨骼名称
+# 词条样例: 额骨、颞骨、枕骨、筛骨、腭骨
+# 解析词数: 80
+# 解析异常: 0
+
+鼻骨	bi gu	69
+髌骨	bin gu	23
+耻骨	chi gu	1
+尺骨	chi gu	48
+锤骨	chui gu	63
+大多角骨	da duo jiao gu	39
+大腿骨节	da tui gu jie	24
+大转子	da zhuan zi	25
+镫骨	deng gu	61
+骶骨	di gu	30
+骶椎	di zhui	5
+蝶骨	die gu	75
+顶骨	ding gu	78
+腭骨	e gu	68
+额骨	e gu	79
+耳骨	er gu	64
+腓骨	fei gu	20
+跟骨	gen gu	18
+肱骨	gong gu	50
+肱骨骨节	gong gu gu jie	49
+钩骨	gou gu	36
+股骨	gu gu	27
+股骨头	gu gu tou	26
+骨节	gu jie	21
+喉部骨骼	hou bu gu ge	60
+踝骨	huai gu	19
+脊椎	ji zhui	54
+肩胛骨	jian jia gu	57
+近节趾骨	jin jie zhi gu	8
+近节指骨	jin jie zhi gu	34
+胫骨	jing gu	22
+颈椎	jing zhui	53
+距骨	ju gu	17
+髋骨	kuan gu	31
+肋骨	lei gu	55
+泪骨	lei gu	67
+犁骨	li gu	66
+面骨	mian gu	73
+内侧楔骨	nei ce xie gu	15
+颞骨	nie gu	77
+髂骨	qia gu	3
+颧骨	quan gu	72
+桡骨	rao gu	47
+桡骨头	rao gu tou	46
+三角骨	san jiao gu	41
+筛骨	shai gu	74
+上颌骨	shang he gu	71
+舌骨	she gu	59
+手骨	shou gu	45
+手舟骨	shou zhou gu	43
+锁骨	suo gu	58
+头盖骨	tou gai gu	80
+骰骨	tou gu	12
+头状骨	tou zhuang gu	37
+腿骨	tui gu	28
+外侧楔骨	wai ce xie gu	13
+豌豆骨	wan dou gu	40
+腕骨	wan gu	44
+尾骨	wei gu	29
+尾椎	wei zhui	4
+下鼻甲	xia bi jia	65
+下颌骨	xia he gu	70
+小多角骨	xiao duo jiao gu	38
+胸骨	xiong gu	56
+胸椎	xiong zhui	51
+腰椎	yao zhui	52
+远节趾骨	yuan jie zhi gu	6
+远节指骨	yuan jie zhi gu	32
+月骨	yue gu	42
+掌骨	zhang gu	35
+枕骨	zhen gu	76
+砧骨	zhen gu	62
+趾骨	zhi gu	9
+跖骨	zhi gu	10
+中间楔骨	zhong jian xie gu	14
+中节趾骨	zhong jie zhi gu	7
+中节指骨	zhong jie zhi gu	33
+足背骨	zu bei gu	11
+足舟骨	zu zhou gu	16
+坐骨	zuo gu	2

@@ -1,0 +1,434 @@
+# 词库名称: 医学生
+# 词库分类: 医疗
+# 词库描述: 医学生
+# 词条样例: 微终板电位、负荷对横桥的影响、载体易化扩散、型Ca通道、感受器通路
+# 解析词数: 427
+# 解析异常: 0
+
+胺碘酮	an dian tong	233
+氨基酸	an ji suan	356
+巴德吉亚利二氏综合征	ba de ji ya li er shi zong he zheng	199
+白血病骨髓移植	bai xue bing gu sui yi zhi	164
+保质期	bao zhi qi	134
+本能行为	ben neng xing wei	367
+臂丛	bi cong	33
+变性	bian xing	315
+病窦综合征	bing dou zong he zheng	243
+病毒包涵体	bing du bao han ti	313
+病理	bing li	316
+部位器官	bu wei qi guan	314
+肠梗阻	chang geng zu	73
+肠管破裂	chang guan po lie	88
+肠结核	chang jie he	205
+超滤液吸收	chao lv ye xi shou	376
+成人疝修补术	cheng ren shan xiu bu shu	92
+纯化酶抑制剂	chun hua mei yi zhi ji	351
+大白肾	da bai shen	181
+代酸	dai suan	133
+单纯扩散通透性	dan chun kuo san tong tou xing	420
+胆道感染并发症	dan dao gan ran bing fa zheng	64
+单核巨噬细胞	dan he ju shi xi bao	310
+单核细胞	dan he xi bao	401
+胆红素代谢	dan hong su dai xie	320
+胆碱酯酶复能药抗胆碱能药	dan jian zhi mei fu neng yao kang dan jian neng yao	192
+胆汁酸盐	dan zhi suan yan	321
+胆汁性肝硬化	dan zhi xing gan ying hua	203
+等渗	deng shen	129
+第二信使	di er xin shi	325
+地塞米松抑制试验	di sai mi song yi zhi shi yan	148
+动脉导管未闭	dong mai dao guan wei bi	213
+动态心电图	dong tai xin dian tu	234
+窦缓	dou huan	244
+断肢再植	duan zhi zai zhi	27
+多发性骨髓瘤	duo fa xing gu sui liu	161
+多肽氨基酸测定	duo tai an ji suan ce ding	330
+二闭病因	er bi bing yin	220
+二尖瓣脱垂	er jian ban tuo chui	216
+二狭二闭主狭主闭	er xia er bi zhu xia zhu bi	217
+放射性标记	fang she xing biao ji	342
+房速	fang su	242
+肺癌流行病学	fei ai liu xing bing xue	97
+肺癌手术禁忌	fei ai shou shu jin ji	96
+非霍奇金淋巴瘤	fei huo qi jin lin ba liu	288
+肺结核治疗	fei jie he zhi liao	265
+肺气肿	fei qi zhong	259
+肺下界肋间位置	fei xia jie lei jian wei zhi	271
+肺心病呼衰氧疗	fei xin bing hu shuai yang liao	260
+肺心病诱发心衰	fei xin bing you fa xin shuai	261
+肺炎抗生素	fei yan kang sheng su	255
+非阵发性交界性	fei zhen fa xing jiao jie xing	241
+飞总量	fei zong liang	387
+分泌蛋白进入内质网	fen mi dan bai jin ru nei zhi wang	323
+风湿性疾病	feng shi xing ji bing	137
+风心病	feng xin bing	211
+腹部损伤手术	fu bu sun shang shou shu	84
+腹部异常肿块	fu bu yi chang zhong kuai	277
+腹股沟管解剖	fu gu gou guan jie pou	91
+腹股沟疝解剖	fu gu gou shan jie pou	94
+负荷对横桥的影响	fu he dui heng qiao de ying xiang	410
+腹膜间内外位	fu mo jian nei wai wei	89
+腹腔间隔室综合征	fu qiang jian ge shi zong he zheng	276
+腹水少时	fu shui shao shi	278
+腹外疝腹部损伤急腹症	fu wai shan fu bu sun shang ji fu zheng	95
+复杂尿感	fu za niao gan	179
+腹主动脉瘤	fu zhu dong mai liu	56
+肝胆胰脾血管外科	gan dan yi pi xue guan wai ke	65
+肝动脉瘤	gan dong mai liu	55
+肝脾破裂	gan pi po lie	86
+感染性心内膜炎	gan ran xing xin nei mo yan	210
+感染性休克	gan ran xing xiu ke	123
+肝肾综合征	gan shen zong he zheng	200
+肝生化	gan sheng hua	318
+感受器视网膜	gan shou qi shi wang mo	374
+感受器通路	gan shou qi tong lu	424
+肝细胞肝癌	gan xi bao gan ai	198
+肝性脑病肝切除	gan xing nao bing gan qie chu	196
+肝星状细胞	gan xing zhuang xi bao	202
+肝炎后肝硬化	gan yan hou gan ying hua	204
+肝硬化	gan ying hua	201
+肝脏移植	gan zang yi zhi	103
+干燥综合征	gan zao zong he zheng	138
+肛门部鲜血	gang men bu xian xue	66
+高动力循环状态	gao dong li xun huan zhuang tai	250
+高血压治疗目标	gao xue ya zhi liao mu biao	228
+高血脂治疗	gao xue zhi zhi liao	227
+膈下脓肿切开引流	ge xia nong zhong qie kai yin liu	79
+膈下脓肿诊断	ge xia nong zhong zhen duan	80
+肱骨干骨折	gong gu gan gu zhe	39
+肱骨外上髁炎	gong gu wai shang ke yan	22
+钩椎关节	gou zhui guan jie	14
+股骨干骨折	gu gu gan gu zhe	36
+股骨髁上骨折	gu gu ke shang gu zhe	35
+股骨头骨软骨病	gu gu tou gu ruan gu bing	17
+股骨头坏死	gu gu tou huai si	20
+骨关节结核病灶清除术	gu guan jie jie he bing zao qing chu shu	10
+骨关节结核好发	gu guan jie jie he hao fa	11
+股管解剖	gu guan jie pou	90
+骨关节炎	gu guan jie yan	8
+孤立性房颤	gu li xing fang chan	240
+骨软骨瘤病	gu ruan gu liu bing	2
+股疝	gu shan	93
+骨髓瘤	gu sui liu	3
+骨折并发症	gu zhe bing fa zheng	47
+骨折成因	gu zhe cheng yin	51
+骨折其他部分	gu zhe qi ta bu fen	29
+骨折特有体征	gu zhe te you ti zheng	49
+骨折脱位	gu zhe tuo wei	42
+骨折愈合过程	gu zhe yu he guo cheng	46
+骨折总论	gu zhe zong lun	52
+硅肺	gui fei	293
+国际分型	guo ji fen xing	163
+含高能磷酸键	han gao neng lin suan jian	349
+核酶	he mei	339
+核酸分子杂交	he suan fen zi za jiao	332
+黑色素瘤	hei se su liu	303
+横纹肌收缩	heng wen ji shou suo	411
+红黄本	hong huang ben	427
+红细胞沉降率血沉	hong xi bao chen jiang lv xue chen	406
+红细胞渗透脆性	hong xi bao shen tou cui xing	405
+红细胞血小板寿命	hong xi bao xue xiao ban shou ming	404
+呼吸	hu xi	266
+呼吸呼吸	hu xi hu xi	390
+呼吸链	hu xi lian	346
+呼吸膜面积因素	hu xi mo mian ji yin su	385
+呼吸兴奋剂	hu xi xing fen ji	121
+呼吸影响	hu xi ying xiang	274
+踝部骨折	huai bu gu zhe	34
+坏死	huai si	311
+混合气体正常值	hun he qi ti zheng chang zhi	382
+活动性消化道出血	huo dong xing xiao hua dao chu xie	83
+急进型肾炎	ji jin xing shen yan	187
+激素半衰期	ji su ban shuai qi	159
+激素分泌部位	ji su fen mi bu wei	358
+激素水平测定	ji su shui ping ce ding	158
+计算	ji suan	289
+肌无力综合症	ji wu li zong he zheng	412
+机械通气	ji xie tong qi	118
+急性腹膜炎	ji xing fu mo yan	82
+急性腹膜炎手术指征	ji xing fu mo yan shou shu zhi zheng	81
+急性腐蚀性胃炎	ji xing fu shi xing wei yan	193
+急性梗阻性胆管炎	ji xing geng zu xing dan guan yan	63
+急性肾衰多尿期临床	ji xing shen shuai duo niao qi lin chuang	122
+急性肾衰多尿期治疗	ji xing shen shuai duo niao qi zhi liao	185
+急性肾炎	ji xing shen yan	189
+急性胃炎	ji xing wei yan	206
+挤压综合征	ji ya zong he zheng	119
+基因诊断	ji yin zhen duan	329
+基因治疗	ji yin zhi liao	328
+基因转移真核细胞转染	ji yin zhuan yi zhen he xi bao zhuan ran	333
+脊柱侧凸	ji zhu ce tu	4
+甲亢治疗停药指针	jia kang zhi liao ting yao zhi zhen	155
+甲状旁腺素	jia zhuang pang xian su	363
+甲状腺舌管囊肿	jia zhuang xian she guan nang zhong	152
+甲状腺素合成先天性甲状腺垂体	jia zhuang xian su he cheng xian tian xing jia zhuang xian chui ti	364
+肩关节脱位	jian guan jie tuo wei	31
+肩关节旋转肌袖	jian guan jie xuan zhuan ji xiu	38
+降压方案	jiang ya fang an	232
+交感缩血管纤维	jiao gan suo xue guan xian wei	392
+交界性肿瘤	jiao jie xing zhong liu	304
+阶段特异性	jie duan te yi xing	337
+结核性胸腹脑膜炎	jie he xing xiong fu nao mo yan	9
+结核性胸膜炎	jie he xing xiong mo yan	262
+结节性甲状腺肿甲状腺瘤	jie jie xing jia zhuang xian zhong jia zhuang xian liu	153
+解剖复位功能复位	jie pou fu wei gong neng fu wei	44
+金属辅助因子	jin shu fu zhu yin zi	352
+胫骨结节骨软骨病	jing gu jie jie gu ruan gu bing	18
+静脉回心血量	jing mai hui xin xue liang	393
+静息电位	jing xi dian wei	415
+九区分法	jiu qu fen fa	279
+聚合酶链反应	ju he mei lian fan ying	331
+局麻药	ju ma yao	115
+绝对不应期	jue dui bu ying qi	416
+可发生穿孔	ke fa sheng chuan kong	283
+可有乳头内陷的疾病	ke you ru tou nei xian de ji bing	101
+空腔破裂	kong qiang po lie	87
+喹巴因	kui ba yin	418
+扩散速率	kuo san su lv	384
+扩散速率肺扩散容量	kuo san su lv fei kuo san rong liang	386
+扩张型心肌病肥厚性心肌病	kuo zhang xing xin ji bing fei hou xing xin ji bing	209
+阑尾炎	lan wei yan	72
+阑尾炎麦氏切除术	lan wei yan mai shi qie chu shu	71
+阑尾周围脓肿	lan wei zhou wei nong zhong	70
+老年人高血压	lao nian ren gao xue ya	229
+类癌	lei ai	301
+利尿剂心衰	li niao ji xin shuai	245
+两眼注视前方	liang yan zhu shi qian fang	373
+淋巴瘤	lin ba liu	286
+淋巴细胞	lin ba xi bao	400
+瘤样病损	liu yang bing sun	1
+埋藏式	mai cang shi	230
+慢粒急性变	man li ji xing bian	165
+慢性骨髓炎	man xing gu sui yan	12
+慢性肉芽肿性炎	man xing rou ya zhong xing yan	306
+慢性肾盂肾炎慢性肾炎	man xing shen yu shen yan man xing shen yan	180
+酶活性增高原因	mei huo xing zeng gao yuan yin	350
+每天量数据	mei tian liang shu ju	379
+迷离瘤	mi li liu	305
+弥漫性结缔组织疾病	mi man xing jie di zu zhi ji bing	140
+泌尿系统	mi niao xi tong	190
+泌乳素瘤	mi ru su liu	146
+免疫反应变态反应	mian yi fan ying bian tai fan ying	282
+秒用力呼气量	miao yong li hu qi liang	388
+模体	mo ti	355
+内分泌风湿	nei fen mi feng shi	160
+内分泌甲状腺滤泡聚碘	nei fen mi jia zhuang xian lv pao ju dian	366
+能被苯巴比妥诱导	neng bei ben ba bi tuo you dao	319
+能量皮温	neng liang pi wen	378
+尿崩症	niao beng zheng	150
+尿感抗生素	niao gan kang sheng su	177
+尿感治疗	niao gan zhi liao	178
+凝胶电泳	ning jiao dian yong	353
+疲劳骨折	pi lao gu zhe	19
+贫血性心脏病	pin xue xing xin zang bing	169
+平均动脉压	ping jun dong mai ya	394
+葡萄糖耐量试验	pu tao tang nai liang shi yan	143
+葡萄糖体内代谢	pu tao tang ti nei dai xie	348
+气胸临床表现	qi xiong lin chuang biao xian	253
+前后负荷	qian hou fu he	409
+前后阻力	qian hou zu li	395
+前列腺增生	qian lie xian zeng sheng	174
+前庭阶鼓阶	qian ting jie gu jie	372
+氰化物中毒过度通气中度运动时	qing hua wu zhong du guo du tong qi zhong du yun dong shi	383
+趋化作用	qu hua zuo yong	302
+曲线	qu xian	397
+全麻并发症	quan ma bing fa zheng	116
+全麻分期	quan ma fen qi	117
+缺铁性贫血机制	que tie xing pin xue ji zhi	170
+桡骨下端骨折	rao gu xia duan gu zhe	37
+桡神经损伤	rao shen jing sun shang	30
+溶血卵磷脂	rong xue luan lin zhi	347
+肉瘤	rou liu	284
+肉芽组织肉芽肿急性炎症	rou ya zu zhi rou ya zhong ji xing yan zheng	312
+乳房胸外	ru fang xiong wai	102
+乳腺凝集法	ru xian ning ji fa	136
+三闭	san bi	215
+上尿路梗阻	shang niao lu geng zu	175
+烧伤病人饮食	shao shang bing ren yin shi	104
+射精	she jing	360
+肾病性水肿	shen bing xing shui zhong	183
+肾高血压动脉硬化期指标	shen gao xue ya dong mai ying hua qi zhi biao	377
+肾活检	shen huo jian	182
+肾结核	shen jie he	172
+神经根型颈椎病	shen jing gen xing jing zhui bing	13
+神经体液调节	shen jing ti ye tiao jie	423
+神经体液自身调节比较	shen jing ti ye zi shen tiao jie bi jiao	422
+神经兴奋	shen jing xing fen	368
+神经中枢	shen jing zhong shu	370
+肾区痛	shen qu tong	184
+肾衰分期	shen shuai fen qi	186
+肾糖域	shen tang yu	375
+肾周围炎	shen zhou wei yan	176
+生化	sheng hua	357
+生理	sheng li	426
+生物活性肽	sheng wu huo xing tai	322
+生殖生理允许全或无	sheng zhi sheng li yun xu quan huo wu	361
+生殖月经	sheng zhi yue jing	359
+石膏管型	shi gao guan xing	43
+食管癌放疗	shi guan ai fang liao	99
+食管癌手术	shi guan ai shou shu	100
+食管癌脱落细胞	shi guan ai tuo luo xi bao	292
+噬菌体	shi jun ti	340
+室缺	shi que	214
+嗜酸性粒细胞	shi suan xing li xi bao	403
+失血量	shi xue liang	125
+试验	shi yan	269
+适应症禁忌症	shi ying zheng jin ji zheng	208
+手法复位	shou fa fu wei	45
+手术分类	shou shu fen lei	109
+手外伤治疗	shou wai shang zhi liao	28
+输浓缩红细胞	shu nong suo hong xi bao	126
+术前抗生素	shu qian kang sheng su	110
+输血速度	shu xue su du	128
+输血注意	shu xue zhu yi	127
+舒张性心衰	shu zhang xing xin shuai	251
+双螺旋	shuang luo xuan	354
+酸碱平衡维持	suan jian ping heng wei chi	132
+锁骨中段骨折	suo gu zhong duan gu zhe	41
+弹性阻力	tan xing zu li	389
+糖尿病乳酸酸中毒	tang niao bing ru suan suan zhong du	144
+糖尿病诊断	tang niao bing zhen duan	142
+糖尿病治疗	tang niao bing zhi liao	141
+糖皮质激素错误的	tang pi zhi ji su cuo wu de	157
+体位影响	ti wei ying xiang	272
+通道阻滞剂	tong dao zu zhi ji	231
+痛风	tong feng	7
+酮替芬	tong ti fen	258
+外科引流目的	wai ke yin liu mu di	107
+外科总论	wai ke zong lun	135
+腕部骨折	wan bu gu zhe	40
+腕管综合征	wan guan zong he zheng	16
+网织红细胞	wang zhi hong xi bao	275
+胃大部切除	wei da bu qie chu	380
+胃大部切除并发症	wei da bu qie chu bing fa zheng	78
+胃溃疡手术并发症	wei kui yang shou shu bing fa zheng	74
+微小病变肾炎	wei xiao bing bian shen yan	188
+胃血管	wei xue guan	77
+微终板电位	wei zhong ban dian wei	414
+无症状	wu zheng zhuang	151
+细胞细胞膜	xi bao xi bao mo	421
+细胞信号传导通路	xi bao xin hao chuan dao tong lu	324
+细胞因子	xi bao yin zi	309
+细静脉	xi jing mai	308
+吸入性肺炎	xi ru xing fei yan	264
+下垂患肢缓解	xia chui huan zhi huan jie	54
+下颈髓	xia jing sui	32
+狭窄性腱鞘炎	xia zhai xing jian qiao yan	23
+下肢静脉瓣膜功能不全	xia zhi jing mai ban mo gong neng bu quan	53
+下肢静脉插管	xia zhi jing mai cha guan	106
+现代外科人造材料	xian dai wai ke ren zao cai liao	105
+线粒体氧化磷酸化	xian li ti yang hua lin suan hua	345
+先天性胆管扩张	xian tian xing dan guan kuo zhang	61
+先天性髋关节脱位	xian tian xing kuan guan jie tuo wei	6
+先天性马蹄内翻足	xian tian xing ma ti nei fan zu	5
+纤维支气管镜	xian wei zhi qi guan jing	267
+线胸片	xian xiong pian	268
+限制性核酸内切酶	xian zhi xing he suan nei qie mei	335
+哮喘分级	xiao chuan fen ji	257
+消化	xiao hua	207
+消化交叉循环试验	xiao hua jiao cha xun huan shi yan	381
+消化性溃疡穿孔	xiao hua xing kui yang chuan kong	76
+心电图肋间位置	xin dian tu lei jian wei zhi	273
+心梗图形演变	xin geng tu xing yan bian	224
+心梗诱因	xin geng you yin	225
+心梗预后	xin geng yu hou	221
+心功能步行试验	xin gong neng bu xing shi yan	246
+心肌重塑	xin ji chong su	249
+心绞痛病理	xin jiao tong bing li	226
+心脑肺复苏后处理	xin nao fei fu su hou chu li	111
+心内	xin nei	252
+心血管肺动脉压左右心室	xin xue guan fei dong mai ya zuo you xin shi	398
+心血管溶栓	xin xue guan rong shuan	222
+型超敏反应	xing chao min fan ying	285
+型呼衰氧疗	xing hu shuai yang liao	254
+性激素	xing ji su	317
+型糖尿病	xing tang niao bing	145
+胸腔闭式引流	xiong qiang bi shi yin liu	98
+胸水腹水渗出液漏出液良性恶性	xiong shui fu shui shen chu ye lou chu ye liang xing e xing	256
+嗅诊	xiu zhen	270
+绪论外环境	xu lun wai huan jing	425
+选择性血管造影	xuan ze xing xue guan zao ying	85
+血常规异常值	xue chang gui yi chang zhi	300
+血管壁	xue guan bi	296
+血浆与组织液血清原尿	xue jiang yu zu zhi ye xue qing yuan niao	407
+血涂片	xue tu pian	166
+血小板止血	xue xiao ban zhi xue	399
+血压计算	xue ya ji suan	124
+血液	xue ye	171
+血液保存	xue ye bao cun	130
+血液血细胞比容	xue ye xue xi bao bi rong	408
+蕈样霉菌病	xun yang mei jun bing	287
+压力感受性反射	ya li gan shou xing fan she	391
+延搁	yan ge	369
+延期手术	yan qi shou shu	108
+眼征分期	yan zheng fen qi	156
+眼征治疗	yan zheng zhi liao	154
+腰肌劳损	yao ji lao sun	24
+腰麻并发症	yao ma bing fa zheng	113
+腰麻禁忌症	yao ma jin ji zheng	114
+腰腿痛压痛点	yao tui tong ya tong dian	15
+腰椎管狭窄	yao zhui guan xia zhai	48
+抑癌基因	yi ai ji yin	297
+遗传密码	yi chuan mi ma	338
+胰岛素作用机制	yi dao su zuo yong ji zhi	365
+胰头癌	yi tou ai	57
+移位因素	yi wei yin su	50
+胰腺辅助检查	yi xian fu zhu jian cha	58
+胰腺假性囊肿	yi xian jia xing nang zhong	59
+胰腺外分泌功能	yi xian wai fen mi gong neng	195
+隐睾治疗	yin gao zhi liao	173
+饮酒后胰腺炎	yin jiu hou yi xian yan	60
+引起肥胖疾病	yin qi fei pang ji bing	149
+应激性溃疡	ying ji xing kui yang	120
+应急应激	ying ji ying ji	362
+硬膜外并发症	ying mo wai bing fa zheng	112
+硬皮病	ying pi bing	139
+影响自律性的因素	ying xiang zi lv xing de yin su	396
+右后支阻滞	you hou zhi zu zhi	236
+有机磷中毒	you ji lin zhong du	191
+幽门梗阻	you men geng zu	75
+右束支传导阻滞	you shu zhi chuan dao zu zhi	238
+原发性肝癌	yuan fa xing gan ai	197
+原发性主动转运	yuan fa xing zhu dong zhuan yun	417
+原核生物复制特点	yuan he sheng wu fu zhi te dian	341
+晕船反应	yun chuan fan ying	371
+运动系统慢性损伤	yun dong xi tong man xing sun shang	25
+晕厥	yun jue	280
+再发心梗	zai fa xin geng	223
+载体易化扩散	zai ti yi hua kuo san	419
+再障穿刺诊断	zai zhang chuan ci zhen duan	168
+再障贫血恢复	zai zhang pin xue hui fu	167
+增强子	zeng qiang zi	336
+粘连性肠梗阻	zhan lian xing chang geng zu	69
+粘连性肩关节炎	zhan lian xing jian guan jie yan	21
+诊断	zhen duan	281
+真菌感染	zhen jun gan ran	263
+正常补液	zheng chang bu ye	131
+正常心脏病	zheng chang xin zang bing	235
+直肠癌	zhi chang ai	68
+直肠指检	zhi chang zhi jian	67
+脂肪降解	zhi fang jiang jie	343
+质粒转入受体菌	zhi li zhuan ru shou ti jun	334
+治疗	zhi liao	162
+支气管扩张	zhi qi guan kuo zhang	294
+致痛物质	zhi tong wu zhi	307
+中毒	zhong du	194
+肿瘤生物治疗	zhong liu sheng wu zhi liao	327
+肿瘤未见	zhong liu wei jian	298
+肿瘤转移	zhong liu zhuan yi	299
+中心粒细胞	zhong xin li xi bao	402
+重症肌无力	zhong zheng ji wu li	413
+周围神经炎	zhou wei shen jing yan	26
+主动脉夹层	zhu dong mai jia ceng	212
+主狭病因	zhu xia bing yin	219
+主狭收缩期	zhu xia shou suo qi	218
+转氨酶	zhuan an mei	344
+子宫颈癌子宫内膜癌分期	zi gong jing ai zi gong nei mo ai fen qi	291
+子宫颈上皮内瘤变	zi gong jing shang pi nei liu bian	290
+自杀基因	zi sha ji yin	326
+综合征	zong he zheng	147
+阻塞性黄疸	zu se xing huang dan	62
+左前支阻滞	zuo qian zhi zu zhi	237
+左室广泛坏死	zuo shi guang fan huai si	295
+左束支传导阻滞	zuo shu zhi chuan dao zu zhi	239
+左心衰夜间阵发性呼吸困难机制	zuo xin shuai ye jian zhen fa xing hu xi kun nan ji zhi	248
+左右心衰	zuo you xin shuai	247

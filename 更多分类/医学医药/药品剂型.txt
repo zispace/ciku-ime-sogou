@@ -1,0 +1,91 @@
+# 词库名称: 药品剂型
+# 词库分类: 农医类
+# 词库描述: 药品剂型
+# 词条样例: 软膏剂、颗粒剂、滴鼻剂、针剂、酊剂
+# 解析词数: 84
+# 解析异常: 0
+
+薄膜衣片	bao mo yi pian	35
+擦剂	ca ji	69
+材料	cai liao	1
+搽剂	cha ji	32
+肠溶胶囊	chang rong jiao nang	16
+肠溶胶囊剂	chang rong jiao nang ji	39
+肠溶片	chang rong pian	44
+冲剂	chong ji	31
+滴鼻剂	di bi ji	76
+滴耳剂	di er ji	77
+滴丸	di wan	12
+滴眼剂	di yan ji	79
+滴眼液	di yan ye	15
+酊剂	ding ji	71
+冻干粉	dong gan fen	36
+冻干粉针剂	dong gan fen zhen ji	26
+多层片	duo ceng pian	28
+粉剂	fen ji	3
+分散片	fen san pian	50
+粉针剂	fen zhen ji	27
+膏药剂	gao yao ji	18
+含片	han pian	54
+合剂含口服液	he ji han kou fu ye	7
+缓释胶囊	huan shi jiao nang	42
+缓释片	huan shi pian	46
+混悬剂	hun xuan ji	61
+混悬液	hun xuan ye	13
+煎膏剂	jian gao ji	33
+胶浆剂	jiao jiang ji	58
+胶囊剂	jiao nang ji	66
+胶丸剂	jiao wan ji	40
+酒剂	jiu ji	30
+咀嚼片	ju jue pian	51
+颗粒剂	ke li ji	78
+控释胶囊剂	kong shi jiao nang ji	41
+控释片	kong shi pian	45
+口服常释剂型	kou fu chang shi ji xing	5
+口服溶液剂	kou fu rong ye ji	83
+口服液	kou fu ye	11
+口服液体剂	kou fu ye ti ji	38
+口腔贴片	kou qiang tie pian	52
+蜜丸	mi wan	23
+膜剂	mo ji	74
+凝胶剂	ning jiao ji	72
+浓缩丸	nong suo wan	37
+泡腾颗粒剂	pao teng ke li ji	25
+泡腾片	pao teng pian	49
+喷雾剂	pen wu ji	64
+片剂	pian ji	84
+其它	qi ta	55
+气雾剂	qi wu ji	70
+溶媒结晶粉针剂	rong mei jie jing fen zhen ji	34
+溶液剂	rong ye ji	59
+乳膏剂	ru gao ji	68
+软膏剂	ruan gao ji	81
+软胶囊剂胶丸	ruan jiao nang ji jiao wan	22
+散剂	san ji	65
+舌下片	she xia pian	53
+栓剂	shuan ji	82
+水剂	shui ji	4
+水蜜丸	shui mi wan	20
+水丸	shui wan	14
+素片	su pian	19
+速释胶囊剂	su shi jiao nang ji	43
+速释片	su shi pian	47
+糖浆剂	tang jiang ji	75
+糖衣片	tang yi pian	6
+贴剂	tie ji	62
+外用散剂	wai yong san ji	21
+外用液体剂	wai yong ye ti ji	8
+丸剂	wan ji	63
+五官科外用	wu guan ke wai yong	2
+洗剂	xi ji	67
+橡胶膏剂	xiang jiao gao ji	10
+消毒液	xiao du ye	57
+眼膏剂	yan gao ji	80
+眼科外用	yan ke wai yong	17
+阴道泡腾片	yin dao pao teng pian	24
+阴道片	yin dao pian	48
+营养液	ying yang ye	56
+针剂	zhen ji	73
+中草药	zhong cao yao	60
+注射剂	zhu she ji	29
+注射液	zhu she ye	9

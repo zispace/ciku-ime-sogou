@@ -1,0 +1,57 @@
+# 词库名称: 植物紫草科的属（全）
+# 词库分类: 农医类
+# 词库描述: 植物紫草科的属（全）
+# 词条样例: 钝背草属、牛舌草属、滇紫草属、垫紫草属、颅果草属
+# 解析词数: 50
+# 解析异常: 0
+
+斑种草属	ban zhong cao shu	44
+滨紫草属	bin zi cao shu	20
+玻璃苣属	bo li ju shu	45
+糙草属	cao cao shu	46
+长蕊琉璃草属	chang rui liu li cao shu	6
+长柱琉璃草属	chang zhu liu li cao shu	24
+车前紫草属	che qian zi cao shu	7
+翅鹤虱属	chi he shi shu	25
+刺锚草属	ci mao cao shu	38
+倒提壶属	dao ti hu shu	35
+垫紫草属	dian zi cao shu	39
+滇紫草属	dian zi cao shu	48
+短序花属	duan xu hua shu	43
+钝背草属	dun bei cao shu	50
+盾果草属	dun guo cao shu	4
+肺草属	fei cao shu	10
+附地菜属	fu di cai shu	1
+腹脐草属	fu qi cao shu	31
+鹤虱属	he shi shu	27
+厚壳树属	hou ke shu shu	33
+基及树属	ji ji shu shu	41
+假鹤虱属	jia he shi shu	30
+假狼紫草属	jia lang zi cao shu	14
+假紫草属	jia zi cao shu	47
+颈果草属	jing guo cao shu	18
+篮蓟属	lan ji shu	34
+狼紫草属	lang zi cao shu	22
+琉璃草属	liu li cao shu	13
+颅果草属	lu guo cao shu	36
+轮冠木属	lun guan mu shu	8
+驴臭草属	lv chou cao shu	11
+毛果草属	mao guo cao shu	26
+毛束草属	mao shu cao shu	2
+皿果草属	min guo cao shu	12
+拟紫草属	ni zi cao shu	42
+牛舌草属	niu she cao shu	49
+盘果草属	pan guo cao shu	21
+破布木属	po bu mu shu	37
+砂引草属	sha yin cao shu	19
+山琉璃草属	shan liu li cao shu	32
+天芥菜属	tian jie cai shu	29
+弯果鹤虱属	wan guo he shi shu	9
+微核草属	wei he cao shu	17
+微紫草属	wei zi cao shu	16
+勿忘草属	wu wang cao shu	15
+狭管紫草属	xia guan zi cao shu	5
+星果紫草属	xing guo zi cao shu	40
+异果刺草属	yi guo ci cao shu	28
+紫草属	zi cao shu	23
+紫丹属	zi dan shu	3

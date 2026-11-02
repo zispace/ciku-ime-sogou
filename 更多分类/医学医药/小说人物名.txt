@@ -1,0 +1,72 @@
+# 词库名称: 小说人物名
+# 词库分类: 外科
+# 词库描述: 小说人物名
+# 词条样例: 宿晚雪、阎法嫊嫣、呼延舞斓、呼延舞珞、姬凌墨、郁皖絪
+# 解析词数: 65
+# 解析异常: 0
+
+碧晴	bi qing	1
+程怜紫	cheng lian zi	20
+池怜暮	chi lian mu	58
+池怜萱	chi lian xuan	57
+楚璇雨	chu xuan yu	16
+崔璃	cui li	19
+崔维宇	cui wei yu	33
+风汐瞳	feng xi tong	30
+呼延舞斓	hu yan wu lan	60
+呼延舞珞	hu yan wu luo	59
+姬凌墨	ji ling mo	53
+姬诺芸	ji nuo yun	52
+寂若然	ji ruo ran	13
+寂小语	ji xiao yu	14
+金柏铭晨	jin bai ming chen	34
+晋陨	jin yun	4
+景珞	jing luo	28
+璟律	jing lv	12
+景铭	jing ming	27
+璟祈	jing qi	10
+林妆玥	lin zhuang yue	25
+凌珞飞	ling luo fei	43
+凌栩矜	ling xu jin	42
+凌渲荷	ling xuan he	44
+龙熙铭	long xi ming	35
+鸾昭	luan zhao	46
+骆薇菱	luo wei ling	45
+慕言	mu yan	3
+南宫若瑾	nan gong ruo jin	32
+欧阳剑影	ou yang jian ying	18
+欧阳玉弦	ou yang yu xian	26
+曲诗淇	qu shi qi	23
+曲素吟	qu su yin	24
+上官绪	shang guan xu	21
+商映娆	shang ying rao	54
+沈熙	shen xi	17
+苏奈	su nai	29
+宿晚雪	su wan xue	65
+宿晚鸢	su wan yuan	64
+晚翎	wan ling	8
+晚鸢	wan yuan	11
+晚韵	wan yun	2
+舞斓	wu lan	7
+舞珞	wu luo	6
+胥姬纭	xu ji yun	39
+胥姝纭	xu shu yun	38
+阎法沐璃	yan fa mu li	61
+阎法嫊嫣	yan fa su yan	62
+阎法吟初	yan fa yin chu	63
+妖沭涟	yao shu lian	55
+妖颜宛	yao yan wan	56
+伊茜雨	yi qian yu	15
+尹琉颜	yin liu yan	37
+尹其韵	yin qi yun	31
+尹洢	yin yi	36
+虞瑾萱	yu jin xuan	41
+虞瑾芫璃	yu jin yuan li	40
+羽离	yu li	5
+郁皖淇	yu wan qi	47
+郁皖絪	yu wan yin	48
+赵靖	zhao jing	22
+昭寝	zhao qin	9
+钟离莞堇	zhong li guan jin	51
+钟离莞昙	zhong li guan tan	50
+钟离莞樱	zhong li guan ying	49

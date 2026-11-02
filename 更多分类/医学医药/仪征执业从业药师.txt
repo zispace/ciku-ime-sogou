@@ -1,0 +1,103 @@
+# 词库名称: 仪征执业从业药师
+# 词库分类: 外科
+# 词库描述: 仪征执业从业药师
+# 词条样例: 王惠玲、刘爱梅、阚德龙、任晓龙、雎成武、厉庭斌
+# 解析词数: 96
+# 解析异常: 0
+
+曹广琴	cao guang qin	77
+陈春梅	chen chun mei	12
+陈翠红	chen cui hong	92
+陈蓉	chen rong	76
+陈小军	chen xiao jun	74
+单秋	dan qiu	44
+丁永兰	ding yong lan	1
+冯昊	feng hao	71
+高福安	gao fu an	6
+高松茂	gao song mao	27
+高忠荣	gao zhong rong	14
+顾中源	gu zhong yuan	49
+洪剑平	hong jian ping	62
+侯爱国	hou ai guo	41
+黄国平	huang guo ping	26
+蒋维	jiang wei	75
+焦以成	jiao yi cheng	16
+金荣	jin rong	30
+景以宣	jing yi xuan	8
+雎成武	ju cheng wu	85
+阚冰	kan bing	89
+李华	li hua	87
+李莉	li li	39
+李名军	li ming jun	66
+厉庭斌	li ting bin	78
+李中和	li zhong he	20
+李祖文	li zu wen	23
+梁永新	liang yong xin	21
+林昌	lin chang	69
+刘爱梅	liu ai mei	93
+刘国强	liu guo qiang	56
+卢翠红	lu cui hong	45
+陆海宁	lu hai ning	35
+陆瑞宝	lu rui bao	58
+吕应刚	lv ying gang	48
+毛志飞	mao zhi fei	4
+倪丽	ni li	32
+倪少云	ni shao yun	67
+欧阳光跃	ou yang guang yue	15
+潘肖义	pan xiao yi	88
+钱二楠	qian er nan	61
+全宁	quan ning	50
+任健儒	ren jian ru	18
+任晓龙	ren xiao long	86
+邵在宏	shao zai hong	40
+石娟	shi juan	54
+孙继平	sun ji ping	95
+孙巧英	sun qiao ying	55
+孙庆华	sun qing hua	7
+孙璇	sun xuan	84
+谈永良	tan yong liang	22
+汤恩琴	tang en qin	64
+陶金凤	tao jin feng	28
+王晨光	wang chen guang	52
+王德勇	wang de yong	79
+王福明	wang fu ming	72
+王宏良	wang hong liang	59
+王惠玲	wang hui ling	94
+王庆喜	wang qing xi	82
+王霞	wang xia	38
+王新华	wang xin hua	73
+王秀彬	wang xiu bin	47
+王永勤	wang yong qin	11
+王兆云	wang zhao yun	5
+王志坚	wang zhi jian	10
+魏海燕	wei hai yan	60
+吴爱碧	wu ai bi	24
+夏荣	xia rong	46
+熊国平	xiong guo ping	29
+熊元玲	xiong yuan ling	13
+徐宝国	xu bao guo	70
+徐德洲	xu de zhou	83
+徐丽	xu li	96
+徐正华	xu zheng hua	37
+杨加胜	yang jia sheng	34
+杨梅	yang mei	91
+杨明华	yang ming hua	80
+叶国富	ye guo fu	68
+易仁平	yi ren ping	36
+余安永	yu an yong	3
+于洪珍	yu hong zhen	25
+于开兵	yu kai bing	53
+张宝林	zhang bao lin	9
+张厚平	zhang hou ping	19
+张云凤	zhang yun feng	81
+赵冰	zhao bing	90
+赵进	zhao jin	57
+赵正	zhao zheng	43
+郑红	zheng hong	65
+周福兵	zhou fu bing	51
+周万红	zhou wan hong	31
+朱恩林	zhu en lin	33
+朱俊峰	zhu jun feng	63
+朱培	zhu pei	2
+朱霞玲	zhu xia ling	17
+左进	zuo jin	42

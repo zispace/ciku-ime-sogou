@@ -1,0 +1,204 @@
+# 词库名称: 结构词语
+# 词库分类: 外科
+# 词库描述: 个人专用
+# 词条样例: 基础梁、散水、东东、划得、隔墙、预埋管
+# 解析词数: 197
+# 解析异常: 0
+
+板顶	ban ding	17
+板顶标高	ban ding biao gao	81
+板厚	ban hou	82
+包络图	bao luo tu	110
+保温层	bao wen ceng	54
+北立面图	bei li mian tu	60
+本层	ben ceng	88
+本工程	ben gong cheng	91
+本图	ben tu	89
+变形缝	bian xing feng	39
+标准值	biao zhun zhi	14
+层高	ceng gao	120
+长细比	chang xi bi	8
+超筋	chao jin	29
+沉管灌注桩	chen guan guan zhu zhuang	139
+承台	cheng tai	187
+持力层	chi li ceng	103
+冲切	chong qie	63
+窗护栏	chuang hu lan	118
+窗台板	chuang tai ban	119
+次梁	ci liang	61
+导算	dao suan	121
+底坑	di keng	36
+地梁	di liang	165
+垫层	dian ceng	97
+电梯井	dian ti jing	138
+吊顶	diao ding	134
+吊筋	diao jin	133
+顶层	ding ceng	90
+东海沧浪客	dong hai cang lang ke	193
+东立面图	dong li mian tu	189
+短肢剪力墙	duan zhi jian li qiang	12
+多孔砖	duo kong zhuan	116
+二层	er ceng	162
+防滑条	fang hua tiao	185
+放射筋	fang she jin	35
+分仓缝	fen cang feng	51
+分户墙	fen hu qiang	49
+复合箍	fu he gu	10
+附加箍筋	fu jia gu jin	32
+覆土	fu tu	79
+刚度	gang du	122
+钢筋混凝土	gang jin hun ning tu	111
+钢爬梯	gang pa ti	112
+高差	gao cha	38
+高宽比	gao kuan bi	3
+各层	ge ceng	72
+隔墙	ge qiang	186
+工民建	gong min jian	190
+构造柱	gou zao zhu	78
+箍筋	gu jin	71
+管道井	guan dao jing	69
+盥洗池	guan xi chi	114
+荷载	he zai	188
+后浇带	hou jiao dai	106
+后张法	hou zhang fa	19
+黄海高程	huang hai gao cheng	191
+活载	huo zai	140
+基础梁	ji chu liang	197
+机房层	ji fang ceng	13
+集水沟	ji shui gou	55
+架空层	jia kong ceng	126
+架立筋	jia li jin	24
+剪跨比	jian kua bi	6
+剪力	jian li	65
+剪力墙	jian li qiang	62
+建施	jian shi	58
+简图	jian tu	68
+剪压比	jian ya bi	7
+搅拌桩	jiao ban zhuang	101
+浇注	jiao zhu	146
+节点详图	jie dian xiang tu	194
+结构标高	jie gou biao gao	45
+结构平面图	jie gou ping mian tu	46
+结构设计	jie gou she ji	44
+结施	jie shi	48
+九层	jiu ceng	56
+抗浮	kang fu	94
+抗剪	kang jian	18
+抗扭	kang niu	92
+空调板	kong tiao ban	117
+跨中	kua zhong	137
+框架柱	kuang jia zhu	85
+扩初	kuo chu	93
+垃圾死全家	la ji si quan jia	163
+拉结筋	la jie jin	95
+拉筋	la jin	98
+老虎窗	lao hu chuang	160
+肋梁	lei liang	172
+立面图	li mian tu	66
+连梁	lian liang	127
+联系梁	lian xi liang	184
+裂缝宽度	lie feng kuan du	149
+临战封堵	lin zhan feng du	28
+另详	ling xiang	135
+六层	liu ceng	59
+楼面	lou mian	84
+楼梯间	lou ti jian	80
+露台	lu tai	156
+落水管	luo shui guan	192
+螺旋箍	luo xuan gu	27
+埋深	mai shen	157
+锚固长度	mao gu chang du	21
+面层	mian ceng	176
+南立面图	nan li mian tu	155
+女儿墙	nv er qiang	57
+排风竖井	pai feng shu jing	20
+排气道	pai qi dao	100
+排屋	pai wu	107
+配箍	pei gu	86
+配箍率	pei gu lv	15
+配筋	pei jin	87
+配筋率	pei jin lv	16
+膨胀剂	peng zhang ji	174
+坡道	po dao	159
+剖面图	pou mian tu	67
+七层	qi ceng	195
+砌体	qi ti	181
+墙厚	qiang hou	1
+墙肢	qiang zhi	30
+轻钢	qing gang	132
+圈梁	quan liang	123
+人孔	ren kong	52
+三层	san ceng	177
+散水	san shui	196
+上人孔	shang ren kong	147
+设防烈度	she fang lie du	5
+设计值	she ji zhi	2
+伸缩缝	shen suo feng	50
+试打	shi da	41
+施工图	shi gong tu	42
+饰面	shi mian	113
+受力	shou li	170
+手算	shou suan	99
+双层双向	shuang ceng shuang xiang	182
+双肢箍	shuang zhi gu	31
+水泥搅拌桩	shui ni jiao ban zhuang	143
+水泥砂浆	shui ni sha jiang	145
+四层	si ceng	129
+四肢箍	si zhi gu	25
+填充墙	tian chong qiang	154
+挑板	tiao ban	104
+条基	tiao ji	70
+挑梁	tiao liang	105
+砼墙	tong qiang	175
+图集	tu ji	124
+图框	tu kuang	125
+推拉	tui la	96
+推拉窗	tui la chuang	102
+弯矩	wan ju	37
+王海斌	wang hai bin	150
+围护	wei hu	130
+温岭市	wen ling shi	141
+温岭市建筑设计研究院	wen ling shi jian zhu she ji yan jiu yuan	142
+五层	wu ceng	152
+无障碍	wu zhang ai	166
+西立面图	xi li mian tu	77
+线道	xian dao	47
+现浇板	xian jiao ban	151
+先张法	xian zhang fa	9
+详图	xiang tu	34
+详图基础梁	xiang tu ji chu liang	33
+悬臂梁	xuan bi liang	171
+悬挑	xuan tiao	173
+悬挑板	xuan tiao ban	169
+压顶	ya ding	178
+檐沟	yan gou	83
+腰筋	yao jin	168
+一层	yi ceng	153
+衣帽间	yi mao jian	4
+异形柱	yi xing zhu	23
+翼缘	yi yuan	22
+预埋管	yu mai guan	183
+雨篷	yu peng	161
+雨水管	yu shui guan	158
+余同	yu tong	53
+跃层	yue ceng	136
+载荷	zai he	167
+找平	zhao ping	108
+找坡	zhao po	109
+浙江省温岭市建筑设计研究院	zhe jiang sheng wen ling shi jian zhu she ji yan jiu yuan	144
+止水带	zhi shui dai	148
+支座	zhi zuo	164
+中空玻璃	zhong kong bo li	26
+种植屋面	zhong zhi wu mian	11
+轴力	zhou li	128
+轴压比	zhou ya bi	131
+主梁	zhu liang	40
+柱网	zhu wang	74
+砖混	zhuan hun	179
+砖墙	zhuan qiang	180
+桩基	zhuang ji	75
+桩位	zhuang wei	73
+桩位平面布置图	zhuang wei ping mian bu zhi tu	76
+纵梁	zong liang	43
+总平面图	zong ping mian tu	64
+钻孔桩	zuan kong zhuang	115

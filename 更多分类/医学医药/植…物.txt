@@ -1,0 +1,263 @@
+# 词库名称: 植 。 。 。 物
+# 词库分类: 农医类
+# 词库描述: qq 2405168
+# 词条样例: 水龙骨目、木兰科、蜡梅科、藜科、粟米草科
+# 解析词数: 256
+# 解析异常: 0
+
+安石榴科	an shi liu ke	114
+按系统	an xi tong	255
+安息香科	an xi xiang ke	139
+菝葜科	ba qia ke	4
+百部科	bai bu ke	5
+百合纲	bai he gang	43
+百合科	bai he ke	9
+百合目	bai he mu	11
+百合亚纲	bai he ya gang	12
+白花菜科	bai hua cai ke	145
+白花菜目	bai hua cai mu	146
+败酱科	bai jiang ke	47
+柏科	bai ke	224
+报春花科	bao chun hua ke	135
+报春花目	bao chun hua mu	137
+被子植物门	bei zi zhi wu men	223
+槟榔目	bing lang mu	34
+槟榔亚纲	bing lang ya gang	35
+茶藨子科	cha biao zi ke	130
+车前科	che qian ke	61
+车前目	che qian mu	62
+柽柳科	cheng liu ke	151
+川蔓藻科	chuan man zao ke	36
+川续断科	chuan xu duan ke	46
+川续断目	chuan xu duan mu	49
+唇形科	chun xing ke	64
+唇形目	chun xing mu	67
+茨藻目	ci zao mu	37
+大风子科	da feng zi ke	153
+大戟科	da ji ke	103
+大戟目	da ji mu	105
+大麻科	da ma ke	191
+灯芯草科	deng xin cao ke	25
+灯芯草目	deng xin cao mu	26
+蝶形花科	die xing hua ke	123
+冬青科	dong qing ke	106
+豆目	dou mu	126
+杜鹃花科	du juan hua ke	142
+杜鹃花目	du juan hua mu	143
+杜仲科	du zhong ke	194
+杜仲目	du zhong mu	195
+椴树科	duan shu ke	159
+番杏科	fan xing ke	179
+防己科	fang ji ke	203
+凤梨科	feng li ke	17
+凤梨目	feng li mu	18
+凤仙花科	feng xian hua ke	82
+浮萍科	fu ping ke	30
+海桐花科	hai tong hua ke	132
+旱金莲科	han jin lian ke	83
+含羞草科	han xiu cao ke	125
+禾本科	he ben ke	22
+虎耳草科	hu er cao ke	128
+胡椒科	hu jiao ke	212
+胡椒目	hu jiao mu	215
+葫芦科	hu lu ke	150
+胡麻科	hu ma ke	55
+胡桃科	hu tao ke	187
+胡桃目	hu tao mu	188
+胡颓子科	hu tui zi ke	121
+桦木科	hua mu ke	184
+花荵科	hua ren ke	68
+槐叶苹科	huai ye ping ke	235
+槐叶苹目	huai ye ping mu	236
+黄杨科	huang yang ke	104
+蒺藜科	ji li ke	87
+茄科	jia ke	72
+茄目	jia mu	73
+夹竹桃科	jia zhu tao ke	75
+姜科	jiang ke	14
+姜目	jiang mu	16
+姜亚纲	jiang ya gang	19
+桔梗科	jie geng ke	52
+桔梗目	jie geng mu	53
+堇菜科	jin cai ke	152
+堇菜目	jin cai mu	154
+锦葵科	jin kui ke	157
+锦葵目	jin kui mu	160
+金缕梅科	jin lv mei ke	196
+金缕梅目	jin lv mei mu	198
+金缕梅亚纲	jin lv mei ya gang	199
+金粟兰科	jin su lan ke	214
+景天科	jing tian ke	129
+菊科	ju ke	44
+菊目	ju mu	45
+菊亚纲	ju ya gang	78
+卷柏科	juan bai ke	250
+卷柏目	juan bai mu	251
+爵床科	jue chuang ke	56
+蕨科	jue ke	244
+蕨类植物门	jue lei zhi wu men	253
+苦苣苔科	ku ju tai ke	57
+苦木科	ku mu ke	90
+蜡梅科	la mei ke	216
+兰科	lan ke	1
+兰目	lan mu	2
+蓝雪科	lan xue ke	168
+蓝雪目	lan xue mu	169
+藜科	li ke	177
+楝科	lian ke	89
+蓼科	liao ke	170
+蓼目	liao mu	171
+柳叶菜科	liu ye cai ke	113
+龙胆科	long dan ke	76
+龙胆目	long dan mu	77
+龙舌兰科	long she lan ke	6
+落葵科	luo kui ke	174
+萝藦科	luo mo ke	74
+裸子植物门	luo zi zhi wu men	233
+旅人蕉科	lv ren jiao ke	15
+马鞭草科	ma bian cao ke	65
+马齿苋科	ma chi xian ke	175
+马兜铃科	ma dou ling ke	210
+马兜铃目	ma dou ling mu	211
+满江红科	man jiang hong ke	234
+牻牛儿苗科	mang niu er miao ke	84
+牻牛儿苗目	mang niu er miao mu	86
+毛茛科	mao gen ke	206
+毛茛目	mao gen mu	207
+美人蕉科	mei ren jiao ke	13
+猕猴桃科	mi hou tao ke	162
+木兰纲	mu lan gang	222
+木兰科	mu lan ke	219
+木兰目	mu lan mu	220
+木兰亚纲	mu lan ya gang	221
+木通科	mu tong ke	204
+木犀科	mu xi ke	59
+木贼科	mu zei ke	247
+木贼目	mu zei mu	248
+南洋杉科	nan yang sha ke	227
+排列各科	pai lie ge ke	254
+苹科	ping ke	237
+苹目	ping mu	238
+葡萄科	pu tao ke	100
+槭树科	qi shu ke	92
+漆树科	qi shu ke	91
+七叶树科	qi ye shu ke	93
+茜草科	qian cao ke	50
+茜草目	qian cao mu	51
+荨麻科	qian ma ke	189
+荨麻目	qian ma mu	193
+千屈菜科	qian qu cai ke	117
+蔷薇科	qiang wei ke	127
+蔷薇目	qiang wei mu	133
+蔷薇亚纲	qiang wei ya gang	134
+壳斗科	qiao dou ke	185
+壳斗目	qiao dou mu	186
+秋海棠科	qiu hai tang ke	149
+忍冬科	ren dong ke	48
+瑞香科	rui xiang ke	116
+三白草科	san bai cao ke	213
+伞形科	san xing ke	79
+伞形目	san xing mu	81
+桑科	sang ke	190
+莎草科	sha cao ke	23
+山茶科	shan cha ke	163
+山茶目	shan cha mu	164
+山矾科	shan fan ke	138
+杉科	shan ke	225
+山龙眼目	shan long yan mu	122
+山茱萸科	shan zhu yu ke	111
+山茱萸目	shan zhu yu mu	112
+商陆科	shang lu ke	181
+芍药科	shao yao ke	165
+肾蕨科	shen jue ke	239
+柿树科	shi shu ke	140
+柿树目	shi shu mu	141
+石松亚门	shi song ya men	252
+石蒜科	shi suan ke	8
+石竹科	shi zhu ke	172
+石竹目	shi zhu mu	182
+石竹亚纲	shi zhu ya gang	183
+十字花科	shi zi hua ke	144
+鼠李科	shu li ke	101
+鼠李目	shu li mu	102
+薯蓣科	shu yu ke	3
+水鳖科	shui bie ke	38
+水鳖目	shui bie mu	39
+睡莲科	shui lian ke	208
+睡莲目	shui lian mu	209
+水龙骨目	shui long gu mu	245
+松柏纲	song bai gang	229
+松柏目	song bai mu	228
+松科	song ke	226
+粟米草科	su mi cao ke	173
+莎草目	suo cao mu	24
+檀香科	tan xiang ke	109
+檀香目	tan xiang mu	110
+桃金娘科	tao jin niang ke	115
+桃金娘目	tao jin niang mu	118
+藤黄科	teng huang ke	161
+天南星科	tian nan xing ke	31
+天南星目	tian nan xing mu	32
+铁角蕨科	tie jiao jue ke	240
+铁线蕨科	tie xian jue ke	242
+透骨草科	tou gu cao ke	63
+菟丝子科	tu si zi ke	70
+卫矛科	wei mao ke	107
+卫矛目	wei mao mu	108
+无患子科	wu huan zi ke	94
+无患子目	wu huan zi mu	95
+五加科	wu jia ke	80
+梧桐科	wu tong ke	158
+五桠果目	wu ya guo mu	166
+五桠果亚纲	wu ya guo ya gang	167
+苋科	xian ke	176
+仙人掌科	xian ren zhang ke	178
+香蒲科	xiang pu ke	20
+香蒲目	xiang pu mu	21
+小檗科	xiao bo ke	205
+小二仙草科	xiao er xian cao ke	119
+小二仙草目	xiao er xian cao mu	120
+楔叶亚门	xie ye ya men	249
+莕菜科	xing cai ke	69
+绣球科	xiu qiu ke	131
+旋花科	xuan hua ke	71
+悬铃木科	xuan ling mu ke	197
+玄参科	xuan shen ke	58
+玄参目	xuan shen mu	60
+亚麻科	ya ma ke	98
+亚麻目	ya ma mu	99
+鸭跖草科	ya zhi cao ke	27
+鸭跖草目	ya zhi cao mu	28
+鸭跖草亚纲	ya zhi cao ya gang	29
+杨柳科	yang liu ke	147
+杨柳目	yang liu mu	148
+银杏纲	yin xing gang	232
+银杏科	yin xing ke	230
+银杏目	yin xing mu	231
+罂粟科	ying su ke	201
+罂粟目	ying su mu	202
+雨久花科	yu jiu hua ke	10
+榆科	yu ke	192
+鸢尾科	yuan wei ke	7
+远志科	yuan zhi ke	96
+远志目	yuan zhi mu	97
+云实科	yun shi ke	124
+芸香科	yun xiang ke	88
+泽泻科	ze xie ke	40
+泽泻目	ze xie mu	41
+泽泻亚纲	ze xie ya gang	42
+樟科	zhang ke	217
+樟目	zhang mu	218
+真蕨亚门	zhen jue ya men	246
+植物分类图谱	zhi wu fen lei tu pu	256
+中国蕨科	zhong guo jue ke	243
+肿足蕨科	zhong zu jue ke	241
+猪笼草科	zhu long cao ke	155
+猪笼草目	zhu long cao mu	156
+紫草科	zi cao ke	66
+紫堇科	zi jin ke	200
+紫金牛科	zi jin niu ke	136
+紫茉莉科	zi mo li ke	180
+紫葳科	zi wei ke	54
+棕榈科	zong lv ke	33
+酢浆草科	zuo jiang cao ke	85

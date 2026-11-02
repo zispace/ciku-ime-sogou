@@ -1,0 +1,280 @@
+# 词库名称: 洞庭五笔词库(6)
+# 词库分类: 外科
+# 词库描述: 洞庭五笔词库(6)
+# 词条样例: 阿拉伯联合酋长国、上海古籍出版社、新疆维吾尔族自治区、广西壮族自治区、国际货币基金组织、此地无银三百两
+# 解析词数: 273
+# 解析异常: 0
+
+阿尔巴尼亚	a er ba ni ya	188
+阿尔卑斯山脉	a er bei si shan mai	250
+阿尔及利亚	a er ji li ya	187
+阿芬那留斯	a fen na liu si	186
+阿拉伯半岛	a la bo ban dao	185
+阿拉伯联合酋长国	a la bo lian he qiu zhang guo	272
+阿拉伯数字	a la bo shu zi	184
+阿姆斯特丹	a mu si te dan	183
+阿那克萨哥拉	a na ke sa ge la	249
+阿那克西曼德	a na ke xi man de	248
+埃菲尔铁塔	ai fei er tie ta	182
+埃塞俄比亚	ai sai e bi ya	181
+巴布亚新几内亚	ba bu ya xin ji nei ya	268
+巴尔干半岛	ba er gan ban dao	179
+巴拿马运河	ba na ma yun he	178
+八一建军节	ba yi jian jun jie	180
+百思不得其解	bai si bu de qi jie	247
+悲剧的诞生	bei ju de dan sheng	177
+毕达哥拉斯	bi da ge la si	176
+毕诺夫	bi nuo fu	175
+辩证唯物主义	bian zheng wei wu zhu yi	246
+宾夕法尼亚州	bin xi fa ni ya zhou	245
+波利	bo li	167
+波利尼西亚	bo li ni xi ya	174
+伯罗奔尼撒	bo luo ben ni sa	173
+布尔什维克	bu er shi wei ke	169
+不及物动词	bu ji wu dong ci	172
+不结盟运动	bu jie meng yun dong	171
+不可数名词	bu ke shu ming ci	170
+查拉斯图拉	cha la si tu la	168
+长江三角洲	chang jiang san jiao zhou	166
+常任理事国	chang ren li shi guo	165
+超现实主义	chao xian shi zhu yi	164
+出口转内销	chu kou zhuan nei xiao	163
+纯粹理性批判	chun cui li xing pi pan	244
+此地无银三百两	ci di wu yin san bai liang	267
+大学出版社	da xue chu ban she	162
+代理服务器	dai li fu wu qi	161
+党支部书记	dang zhi bu shu ji	159
+德谟克里特	de mo ke li te	158
+狄俄尼索斯	di e ni suo si	157
+电子计算机	dian zi ji suan ji	156
+东北师范大学	dong bei shi fan da xue	243
+多米诺骨牌	duo mi nuo gu pai	154
+恩培多克勒	en pei duo ke le	153
+二十一世纪	er shi yi shi ji	152
+法属圭亚那	fa shu gui ya na	149
+法西斯主义	fa xi si zhu yi	150
+发展中国家	fa zhan zhong guo jia	151
+反其道而行之	fan qi dao er xing zhi	242
+反政府武装	fan zheng fu wu zhuang	148
+防患于未然	fang huan yu wei ran	147
+非典型	fei dian xing	145
+非典型肺炎	fei dian xing fei yan	146
+风马牛不相及	feng ma niu bu xiang ji	241
+钢筋混凝土	gang jin hun ning tu	144
+高处不胜寒	gao chu bu sheng han	143
+高等教育出版社	gao deng jiao yu chu ban she	266
+高级工程师	gao ji gong cheng shi	142
+高级人民法院	gao ji ren min fa yuan	240
+戈尔巴乔夫	ge er ba qiao fu	141
+个人所得税	ge ren suo de shui	139
+哥斯达黎加	ge si da li jia	140
+共产主义社会	gong chan zhu yi she hui	238
+工商行政管理	gong shang xing zheng guan li	239
+股份有限公司	gu fen you xian gong si	237
+故宫博物院	gu gong bo wu yuan	137
+古籍出版社	gu ji chu ban she	138
+顾左右而言它	gu zuo you er yan ta	0
+关贸总协定	guan mao zong xie ding	136
+广西壮族自治区	guang xi zhuang zu zi zhi qu	265
+国防科工委	guo fang ke gong wei	135
+国际奥委会	guo ji ao wei hui	134
+国际博览会	guo ji bo lan hui	133
+国际儿童节	guo ji er tong jie	132
+国际互联网	guo ji hu lian wang	131
+国际货币基金组织	guo ji huo bi ji jin zu zhi	271
+国家安全部	guo jia an quan bu	130
+国家安全委员会	guo jia an quan wei yuan hui	264
+过去完成时	guo qu wan cheng shi	129
+国务院副总理	guo wu yuan fu zong li	236
+哈萨克斯坦	ha sa ke si tan	128
+海军陆战队	hai jun lu zhan dui	127
+何乐而不为	he le er bu wei	126
+后现代主义	hou xian dai zhu yi	125
+呼伦贝尔盟	hu lun bei er meng	124
+呼伦贝尔市	hu lun bei er shi	123
+惶惶不可终日	huang huang bu ke zhong ri	235
+火力发电厂	huo li fa dian chang	122
+鸡蛋里挑骨头	ji dan li tiao gu tou	234
+吉尔吉斯斯坦	ji er ji si si tan	233
+几内亚比绍	ji nei ya bi shao	121
+记者招待会	ji zhe zhao dai hui	120
+加利福尼亚	jia li fu ni ya	119
+教育出版社	jiao yu chu ban she	118
+捷克斯洛伐克	jie ke si luo fa ke	232
+进出口公司	jin chu kou gong si	117
+经济体制改革	jing ji ti zhi gai ge	231
+经济一体化	jing ji yi ti hua	116
+精神病患者	jing shen bing huan zhe	115
+精神分裂症	jing shen fen lie zheng	114
+精神文明建设	jing shen wen ming jian she	230
+精神现象学	jing shen xian xiang xue	113
+九牛二虎之力	jiu niu er hu zhi li	229
+军事委员会	jun shi wei yuan hui	112
+卡萨布兰卡	ka sa bu lan ka	111
+可持续发展	ke chi xu fa zhan	110
+克里姆林宫	ke li mu lin gong	109
+可望而不可即	ke wang er bu ke ji	228
+拉斯维加斯	la si wei jia si	108
+劳动密集型	lao dong mi ji xing	107
+历史唯物主义	li shi wei wu zhu yi	227
+里约热内卢	li yue re nei lu	106
+联邦调查局	lian bang diao cha ju	105
+联产承包责任制	lian chan cheng bao ze ren zhi	263
+联合国大会	lian he guo da hui	104
+列支敦士登	lie zhi dun shi deng	103
+临时抱佛脚	lin shi bao fo jiao	102
+律师事务所	lv shi shi wu suo	101
+马达加斯加	ma da jia si jia	100
+马克思恩格斯	ma ke si en ge si	225
+马克思列宁主义	ma ke si lie ning zhu yi	262
+马克思主义	ma ke si zhu yi	99
+马拉松比赛	ma la song bi sai	98
+马勒伯朗士	ma le bo lang shi	97
+马六甲海峡	ma liu jia hai xia	96
+马绍尔群岛	ma shao er qun dao	95
+麻省理工学院	ma sheng li gong xue yuan	226
+毛里塔尼亚	mao li ta ni ya	94
+毛泽东思想	mao ze dong si xiang	93
+美利坚合众国	mei li jian he zhong guo	224
+美术出版社	mei shu chu ban she	92
+密克罗尼西亚	mi ke luo ni xi ya	223
+民以食为天	min yi shi wei tian	91
+民主集中制	min zhu ji zhong zhi	90
+名不见经传	ming bu jian jing zhuan	89
+南京师范大学	nan jing shi fan da xue	221
+内蒙古自治区	nei meng gu zi zhi qu	222
+宁夏回族自治区	ning xia hui zu zi zhi qu	261
+农林牧副渔	nong lin mu fu yu	88
+判断力批判	pan duan li pi pan	87
+贫贱不能移	pin jian bu neng yi	86
+齐齐哈尔市	qi qi ha er shi	85
+全国代表大会	quan guo dai biao da hui	220
+全国人大代表	quan guo ren da dai biao	219
+全国人民代表大会	quan guo ren min dai biao da hui	270
+全国委员会	quan guo wei yuan hui	84
+全国总工会	quan guo zong gong hui	83
+全民所有制	quan min suo you zhi	82
+全体工作人员	quan ti gong zuo ren yuan	218
+人大常委会	ren da chang wei hui	81
+人民出版社	ren min chu ban she	80
+人民大会堂	ren min da hui tang	79
+人民代表大会	ren min dai biao da hui	217
+撒哈拉沙漠	sa ha la sha mo	78
+三八妇女节	san ba fu nv jie	77
+三思而后行	san si er hou xing	76
+沙特阿拉伯	sha te a la bo	75
+商务印书馆	shang wu yin shu guan	74
+社会科学院	she hui ke xue yuan	73
+社会主义国家	she hui zhu yi guo jia	216
+社会主义制度	she hui zhu yi zhi du	215
+神不知鬼不觉	shen bu zhi gui bu jue	214
+世界锦标赛	shi jie jin biao sai	72
+世界贸易中心	shi jie mao yi zhong xin	212
+世界贸易组织	shi jie mao yi zu zhi	211
+世界卫生组织	shi jie wei sheng zu zhi	210
+什克洛夫斯基	shi ke luo fu si ji	213
+十一届三中全会	shi yi jie san zhong quan hui	260
+首席执行官	shou xi zhi xing guan	71
+斯大林格勒	si da lin ge le	70
+斯德哥尔摩	si de ge er mo	69
+四个现代化	si ge xian dai hua	66
+四两拨千斤	si liang bo qian jin	65
+斯洛文尼亚	si luo wen ni ya	68
+斯皮尔伯格	si pi er bo ge	67
+四项基本原则	si xiang ji ben yuan ze	209
+塔吉克号	ta ji ke hao	63
+塔吉克斯坦	ta ji ke si tan	64
+弹指一挥间	tan zhi yi hui jian	160
+特洛伊木马	te luo yi mu ma	62
+天安门广场	tian an men guang chang	61
+调制解调器	tiao zhi jie tiao qi	155
+土库曼斯坦	tu ku man si tan	60
+为人民服务	wei ren min fu wu	59
+唯物辩证法	wei wu bian zheng fa	58
+文化大革命	wen hua da ge ming	57
+文艺出版社	wen yi chu ban she	56
+无记名投票	wu ji ming tou piao	54
+无巧不成书	wu qiao bu cheng shu	53
+乌兹别克斯坦	wu zi bie ke si tan	208
+乌孜别克族	wu zi bie ke zu	55
+喜马拉雅山	xi ma la ya shan	50
+西印度群岛	xi yin du qun dao	51
+西藏自治区	xi zang zi zhi qu	52
+现代化建设	xian dai hua jian she	49
+现代科学技术	xian dai ke xue ji shu	207
+现在完成时	xian zai wan cheng shi	48
+消费者	xiao fei zhe	46
+消费者协会	xiao fei zhe xie hui	47
+小巫见大巫	xiao wu jian da wu	45
+小资产阶级	xiao zi chan jie ji	44
+新华社记者	xin hua she ji zhe	43
+新华通讯社	xin hua tong xun she	42
+新疆维吾尔族自治区	xin jiang wei wu er zu zi zhi qu	273
+新历史主义	xin li shi zhu yi	41
+新墨西哥州	xin mo xi ge zhou	40
+新闻出版署	xin wen chu ban shu	39
+新闻发布会	xin wen fa bu hui	38
+新闻发言人	xin wen fa yan ren	37
+新闻工作者	xin wen gong zuo zhe	36
+信息高速公路	xin xi gao su gong lu	206
+心有灵犀一点通	xin you ling xi yi dian tong	259
+学术研讨会	xue shu yan tao hui	35
+迅雷不及掩耳	xun lei bu ji yan er	205
+雅尔塔	ya er ta	33
+雅尔塔会议	ya er ta hui yi	34
+亚利桑那州	ya li sang na zhou	31
+一般过去时	yi ban guo qu shi	30
+一般现在时	yi ban xian zai shi	29
+以不变应万变	yi bu bian ying wan bian	203
+一发不可收拾	yi fa bu ke shou shi	204
+一石激起千层浪	yi shi ji qi qian ceng lang	258
+一问三不知	yi wen san bu zhi	28
+印度尼西亚	yin du ni xi ya	26
+阴极射线管	yin ji she xian guan	27
+英国广播公司	ying guo guang bo gong si	202
+英美新批评	ying mei xin pi ping	25
+有情人终成眷属	you qing ren zhong cheng juan shu	257
+有限责任公司	you xian ze ren gong si	201
+有缘千里来相会	you yuan qian li lai xiang hui	256
+约翰内斯堡	yue han nei si bao	24
+证券交易所	zheng quan jiao yi suo	23
+政治局委员	zheng zhi ju wei yuan	22
+政治协商会议	zheng zhi xie shang hui yi	200
+执行委员会	zhi xing wei yuan hui	21
+中共中央总书记	zhong gong zhong yang zong shu ji	255
+中国共产党	zhong guo gong chan dang	19
+中国工程院	zhong guo gong cheng yuan	20
+中国工商银行	zhong guo gong shang yin hang	199
+中国建设银行	zhong guo jian she yin hang	198
+中国科学院	zhong guo ke xue yuan	18
+中国农业银行	zhong guo nong ye yin hang	197
+中国人民解放军	zhong guo ren min jie fang jun	254
+中国人民银行	zhong guo ren min yin hang	196
+中国社会科学	zhong guo she hui ke xue	195
+中国社会科学院	zhong guo she hui ke xue yuan	253
+中华人民共和国	zhong hua ren min gong he guo	252
+中级人民法院	zhong ji ren min fa yuan	194
+中央办公厅	zhong yang ban gong ting	17
+中央电视台	zhong yang dian shi tai	16
+中央各部委	zhong yang ge bu wei	15
+中央领导同志	zhong yang ling dao tong zhi	193
+中央情报局	zhong yang qing bao ju	14
+中央人民广播电台	zhong yang ren min guang bo dian tai	269
+中央人民政府	zhong yang ren min zheng fu	192
+中央书记处	zhong yang shu ji chu	13
+中央委员会	zhong yang wei yuan hui	12
+中央政治局	zhong yang zheng zhi ju	11
+注册会计师	zhu ce kuai ji shi	7
+主观能动性	zhu guan neng dong xing	8
+珠江三角洲	zhu jiang san jiao zhou	10
+珠穆朗玛峰	zhu mu lang ma feng	9
+资本主义国家	zi ben zhu yi guo jia	191
+资本主义社会	zi ben zhu yi she hui	190
+自然保护区	zi ran bao hu qu	5
+自由贸易区	zi you mao yi qu	4
+资源管理器	zi yuan guan li qi	6
+最高领导人	zui gao ling dao ren	3
+最高人民法院	zui gao ren min fa yuan	189
+最高人民检察院	zui gao ren min jian cha yuan	251
+最惠国待遇	zui hui guo dai yu	2
+作家出版社	zuo jia chu ban she	1

@@ -1,0 +1,62 @@
+# 词库名称: 张卫专用
+# 词库分类: 外科
+# 词库描述: 爱爱爱
+# 词条样例: 自定义短语的格式如下、多行的格式、时间函数功能具体定义格式如下、年位、日此函数在输入法版之后含有效、星期
+# 解析词数: 55
+# 解析异常: 0
+
+百度套装男	bai du tao zhuang nan	29
+百度套装女	bai du tao zhuang nv	28
+百度新技能礼包	bai du xin ji neng li bao	13
+单行的格式	dan xing de ge shi	53
+多行的格式	duo hang de ge shi	52
+多行短语	duo hang duan yu	51
+防麻痹头盔	fang ma bi tou kui	19
+分中文零二零八十五二十八	fen zhong wen ling er ling ba shi wu er shi ba	31
+复活戒指	fu huo jie zhi	3
+函数表如下	han shu biao ru xia	47
+函数含义举例	han shu han yi ju li	46
+护身戒指	hu shen jie zhi	2
+激情百度记忆链	ji qing bai du ji yi lian	14
+激情飞云男	ji qing fei yun nan	25
+激情飞云女	ji qing fei yun nv	5
+激情逆天男	ji qing ni tian nan	24
+激情逆天女	ji qing ni tian nv	23
+激情苹果幸运链	ji qing ping guo xing yun lian	22
+激情天命男	ji qing tian ming nan	27
+激情天命女	ji qing tian ming nv	26
+激情幸运链	ji qing xing yun lian	21
+具体格式可以参考下面的实例	ju ti ge shi ke yi can kao xia mian de shi li	50
+麻痹戒指	ma bi jie zhi	4
+秒中文零二零八十五二十八	miao zhong wen ling er ling ba shi wu er shi ba	30
+年位	nian wei	45
+年中文位二六	nian zhong wen wei er liu	39
+年中文位六	nian zhong wen wei liu	38
+苹果防麻痹头盔	ping guo fang ma bi tou kui	20
+苹果破复活腰带	ping guo po fu huo yao dai	18
+苹果破护身靴子	ping guo po hu shen xue zi	16
+苹果新技能礼包	ping guo xin ji neng li bao	12
+破复活腰带	po fu huo yao dai	17
+破护身靴子	po hu shen xue zi	15
+人物级卷	ren wu ji juan	11
+日此函数在输入法版之后含有效	ri ci han shu zai shu ru fa ban zhi hou han you xiao	43
+日中文三十三二十二	ri zhong wen san shi san er shi er	36
+三破大礼包	san po da li bao	7
+上午下午中文上午下午	shang wu xia wu zhong wen shang wu xia wu	32
+时间函数功能具体定义格式如下	shi jian han shu gong neng ju ti ding yi ge shi ru xia	48
+时小时制	shi xiao shi zhi	41
+时中文时制二八十三二十三	shi zhong wen shi zhi er ba shi san er shi san	34
+时中文时制二八一十一	shi zhong wen shi zhi er ba yi shi yi	33
+万元宝	wan yuan bao	9
+消费积分	xiao fei ji fen	6
+星期	xing qi	42
+星期中文日一二五六	xing qi zhong wen ri yi er wu liu	35
+英小时大写	ying xiao shi da xie	40
+英雄级卷	ying xiong ji juan	10
+元宝	yuan bao	8
+月此函数在输入法版之后含有效	yue ci han shu zai shu ru fa ban zhi hou han you xiao	44
+月中文十二八三	yue zhong wen shi er ba san	37
+真爱勋章	zhen ai xun zhang	1
+自定义短语的格式如下	zi ding yi duan yu de ge shi ru xia	54
+自定义短语说明	zi ding yi duan yu shuo ming	55
+最多支持行自定义短语	zui duo zhi chi xing zi ding yi duan yu	49

@@ -1,0 +1,67 @@
+# 词库名称: 植物爵床科的属（全）
+# 词库分类: 农医类
+# 词库描述: 植物的爵床科的属
+# 词条样例: 板蓝属、假杜鹃属、叉序草属、色萼花属、十字爵床属
+# 解析词数: 60
+# 解析异常: 0
+
+安龙花属	an long hua shu	39
+白鹤灵芝属	bai he ling zhi shu	13
+白接骨属	bai jie gu shu	58
+板蓝属	ban lan shu	57
+半柱花属	ban zhu hua shu	31
+鳔冠花属	biao guan hua shu	43
+驳骨草属	bo gu cao shu	37
+叉序草属	cha xu cao shu	49
+叉柱花属	cha zhu hua shu	5
+长穗马蓝属	chang sui ma lan shu	8
+穿心莲属	chuan xin lian shu	60
+杜根藤属	du gen teng shu	54
+鳄咀花属	e ju hua shu	47
+耳叶爵床属	er ye jue chuang shu	20
+钩粉草属	gou fen cao shu	16
+孩儿草属	hai er cao shu	10
+黄脉爵床属	huang mai jue chuang shu	9
+黄球花属	huang qiu hua shu	7
+火焰花属	huo yan hua shu	17
+假杜鹃属	jia du juan shu	56
+假蓝属	jia lan shu	15
+尖蕊花属	jian rui hua shu	51
+九头狮子草属	jiu tou shi zi cao shu	19
+爵床属	jue chuang shu	12
+可爱花属	ke ai hua shu	38
+棵柱花属	ke zhu hua shu	33
+兰嵌马蓝属	lan qian ma lan shu	22
+老鼠簕属	lao shu le shu	53
+老鸦咀属	lao ya ju shu	1
+莲楠草属	lian nan cao shu	21
+鳞花草属	lin hua cao shu	27
+瘤子草属	liu zi cao shu	24
+芦莉草属	lu li cao shu	11
+马蓝属	ma lan shu	4
+拟地皮消属	ni di pi xiao shu	26
+枪刀药属	qiang dao yao shu	29
+曲蕊马蓝属	qu rui ma lan shu	36
+赛山蓝属	sai shan lan shu	55
+色萼花属	se e hua shu	48
+珊瑚花属	shan hu hua shu	44
+山一笼鸡属	shan yi long ji shu	34
+蛇根叶属	she gen ye shu	23
+肾苞草属	shen bao cao shu	18
+十万错属	shi wan cuo shu	59
+十字爵床属	shi zi jue chuang shu	45
+疏花马蓝属	shu hua ma lan shu	42
+双翅爵床属	shuang chi jue chuang shu	41
+水蓑衣属	shui suo yi shu	30
+四苞蓝属	si bao lan shu	2
+梭果爵床属	suo guo jue chuang shu	50
+虾衣花属	xia yi hua shu	40
+小苞爵床属	xiao bao jue chuang shu	6
+肖笼鸡属	xiao long ji shu	3
+小狮子草属	xiao shi zi cao shu	32
+鸭咀花属	ya ju hua shu	52
+野靛棵属	ye dian ke shu	25
+银脉爵床属	yin mai jue chuang shu	28
+针子草属	zhen zi cao shu	14
+钟花草属	zhong hua cao shu	46
+紫叶属	zi ye shu	35

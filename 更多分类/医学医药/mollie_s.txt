@@ -1,0 +1,140 @@
+# 词库名称: mollie\'s
+# 词库分类: 外科
+# 词库描述: 周围的人 地方
+# 词条样例: 詹丹、王喜洁、罗顺平、何文强、韦家巷、张运祺
+# 解析词数: 133
+# 解析异常: 0
+
+蔡美云	cai mei yun	12
+蔡小丹	cai xiao dan	39
+曹佳	cao jia	47
+曹瑾	cao jin	46
+陈蕙祎	chen hui yi	104
+陈曼馨	chen man xin	106
+陈敏	chen min	9
+陈琦	chen qi	107
+陈启天	chen qi tian	113
+陈小玲	chen xiao ling	14
+陈雪茹	chen xue ru	105
+陈亚玲	chen ya ling	133
+陈煜泉	chen yu quan	82
+程雨婷	cheng yu ting	95
+大巷子	da hang zi	119
+大转盘	da zhuan pan	117
+戴曼迪	dai man di	58
+丁涛	ding tao	20
+董晶瑶	dong jing yao	38
+范源	fan yuan	25
+冯程程	feng cheng cheng	65
+富顺	fu shun	121
+高敏	gao min	91
+戈宇	ge yu	86
+耿庆源	geng qing yuan	57
+古娃儿	gu wa er	126
+顾岩	gu yan	10
+古韵霞	gu yun xia	125
+郭涤	guo di	22
+郭富民	guo fu min	21
+郭曲	guo qu	37
+韩璐	han lu	129
+韩雨樵	han yu qiao	56
+贺倩	he qian	40
+何文强	he wen qiang	124
+胡薇	hu wei	6
+胡越	hu yue	49
+黄莉	huang li	128
+黄恬逸	huang tian yi	122
+黄维若	huang wei ruo	26
+黄雯文	huang wen wen	97
+姜林杉	jiang lin shan	71
+鞠晓白	ju xiao bai	54
+雷	lei	110
+雷世红	lei shi hong	111
+雷世莉	lei shi li	130
+雷世萍	lei shi ping	109
+雷世全	lei shi quan	98
+李可	li ke	114
+李莉	li li	43
+李里	li li	50
+李莎莎	li sha sha	70
+李维宇	li wei yu	81
+李骁	li xiao	66
+廉冰心	lian bing xin	84
+廖凯	liao kai	123
+廖可兑	liao ke dui	34
+林江月	lin jiang yue	75
+林磊	lin lei	68
+刘梦怡	liu meng yi	94
+刘凊雨	liu qing yu	83
+柳若昕	liu ruo xin	80
+刘帅	liu shuai	69
+卢华苓	lu hua ling	100
+卢敏	lu min	17
+卢暖	lu nuan	85
+陆星儿	lu xing er	29
+罗仁泽	luo ren ze	53
+罗顺平	luo shun ping	127
+罗圆超	luo yuan chao	103
+麻文琦	ma wen qi	16
+毛小岑	mao xiao cen	92
+慕远	mu yuan	64
+倪晓雯	ni xiao wen	72
+潘世静	pan shi jing	41
+彭涛	peng tao	11
+曲士飞	qu shi fei	5
+冉然	ran ran	76
+沈诗奴	shen shi nu	89
+盛蕾	sheng lei	59
+史航等	shi hang deng	24
+石琳琳	shi lin lin	63
+宋雨潼	song yu tong	52
+孙洪昊天	sun hong hao tian	60
+孙家琇	sun jia xiu	35
+孙玉华	sun yu hua	18
+谭霈生	tan pei sheng	32
+谈晓	tan xiao	4
+唐霏雪	tang fei xue	74
+唐辽	tang liao	77
+唐煜	tang yu	96
+唐岳	tang yue	73
+陶慧玲	tao hui ling	62
+王鸿宇	wang hong yu	90
+王溯	wang su	51
+王宛平	wang wan ping	15
+王喜洁	wang xi jie	131
+王哲	wang zhe	42
+韦家巷	wei jia xiang	120
+吴竑	wu hong	13
+席鸽	xi ge	2
+夏光复	xia guang fu	101
+夏蕾	xia lei	102
+肖复兴	xiao fu xing	30
+熊英	xiong ying	99
+徐菁潞	xu jing lu	88
+徐翔	xu xiang	112
+盐井街	yan jing jie	118
+晏学	yan xue	31
+杨健	yang jian	19
+杨静观	yang jing guan	45
+杨雨轩	yang yu xuan	78
+余桐	yu tong	48
+袁野	yuan ye	61
+詹丹	zhan dan	132
+张	zhang	115
+张端	zhang duan	3
+张浩若	zhang hao ruo	87
+张君怡	zhang jun yi	93
+张晴滟	zhang qing yan	1
+张先	zhang xian	23
+张运祺	zhang yun qi	116
+赵翌含	zhao yi han	55
+赵志勇	zhao zhi yong	7
+周静	zhou jing	67
+周泉	zhou quan	8
+周贻白	zhou yi bai	36
+朱从蓉	zhu cong rong	108
+朱虹	zhu hong	27
+朱琳	zhu lin	79
+朱小平	zhu xiao ping	28
+祝肇年	zhu zhao nian	33
+邹卓凡	zou zhuo fan	44

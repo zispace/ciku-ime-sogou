@@ -1,0 +1,57 @@
+# 词库名称: 农业、包装名词
+# 词库分类: 农医类
+# 词库描述: 农业、包装名词
+# 词条样例: 农业、生板栗、生开心果、生瓜子、灌木
+# 解析词数: 50
+# 解析异常: 0
+
+包装	bao zhuang	28
+包装胶带	bao zhuang jiao dai	26
+标签	biao qian	20
+玻璃杯	bo li bei	16
+玻璃罐	bo li guan	14
+玻璃瓶	bo li ping	15
+菜籽	cai zi	46
+氮肥	dan fei	31
+电工胶带	dian gong jiao dai	24
+工业胶带	gong ye jiao dai	25
+灌木	guan mu	35
+花生	hua sheng	49
+钾肥	jia fei	29
+剪花架	jian hua jia	32
+金属盖	jin shu gai	10
+金属罐	jin shu guan	13
+金属盒	jin shu he	11
+金属桶	jin shu tong	12
+金属托盘	jin shu tuo pan	17
+警示胶带	jing shi jiao dai	27
+磷肥	lin fei	30
+马	ma	37
+木盒	mu he	9
+木塞	mu sai	6
+木桶	mu tong	7
+木托盘	mu tuo pan	19
+木箱	mu xiang	8
+牛羊	niu yang	38
+农业	nong ye	50
+乔木	qiao mu	36
+生白果	sheng bai guo	43
+生板栗	sheng ban li	42
+生瓜子	sheng gua zi	40
+生核桃	sheng he tao	44
+生开心果	sheng kai xin guo	41
+双面胶带	shuang mian jiao dai	23
+松子油	song zi you	47
+塑料塑胶	su liao su jiao	21
+文具胶带	wen ju jiao dai	22
+鲜花	xian hua	34
+杏仁	xing ren	45
+园艺	yuan yi	33
+纸杯	zhi bei	5
+纸袋	zhi dai	4
+纸盒	zhi he	3
+芝麻	zhi ma	48
+纸桶	zhi tong	1
+纸托盘塑料托盘	zhi tuo pan su liao tuo pan	18
+纸箱	zhi xiang	2
+猪	zhu	39

@@ -1,0 +1,89 @@
+# 词库名称: 神经外科病历书写
+# 词库分类: 基础医学
+# 词库描述: 用于神经外科病历书写的高频通用词库，涵盖主诉、现病史、查体、病程、手术记录常用规范表述，支持快速插入，提升病历书写效率与规范性。
+# 词条样例: 意识障碍、嗜睡状态、昏睡状态、浅昏迷状态、右侧肢体无力、肢体麻木
+# 解析词数: 82
+# 解析异常: 0
+
+巴氏征阴性	ba shi zheng yin xing	53
+鼻唇沟变浅	bi chun gou bian qian	58
+补液支持治疗	bu ye zhi chi zhi liao	6
+垂体瘤	chui ti liu	29
+定向障碍	ding xiang zhang ai	70
+对光反射迟钝	dui guang fan she chi dun	61
+对光反射灵敏	dui guang fan she ling min	62
+烦躁不安	fan zao bu an	71
+敷料干燥清洁	fu liao gan zao qing jie	13
+感觉过敏	gan jue guo min	43
+感觉减退	gan jue jian tui	44
+梗阻性脑积水	geng zu xing nao ji shui	25
+共济失调	gong ji shi tiao	64
+构音不清	gou yin bu qing	56
+昏睡状态	hun shui zhuang tai	75
+基底节脑出血	ji di jie nao chu xue	36
+肌力二级	ji li er ji	48
+肌力较前恢复	ji li jiao qian hui fu	3
+肌力零级	ji li ling ji	46
+肌力三级	ji li san ji	49
+肌力四级	ji li si ji	50
+肌力五级	ji li wu ji	51
+肌力一级	ji li yi ji	47
+急性起病	ji xing qi bing	82
+肌张力正常	ji zhang li zheng chang	52
+渐进性加重	jian jin xing jia zhong	79
+交通性脑积水	jiao tong xing nao ji shui	24
+胶质瘤	jiao zhi liu	30
+经鼻蝶入路	jing bi die ru lu	17
+颈抵抗阴性	jing di kang yin xing	55
+精神萎靡	jing shen wei mi	72
+开颅血肿清除	kai lu xue zhong qing chu	21
+克氏征阴性	ke shi zheng yin xing	54
+口角歪斜	kou jue wai xie	59
+瘤周水肿	liu zhou shui zhong	27
+颅骨修补术	lu gu xiu bu shu	18
+颅内压增高	lu nei ya zeng gao	42
+慢性起病	man xing qi bing	81
+脑挫裂伤	nao cuo lie shang	38
+脑干出血	nao gan chu xie	34
+脑梗死	nao geng si	33
+脑膜瘤	nao mo liu	31
+脑疝形成	nao shan xing cheng	41
+脑室腹腔分流	nao shi fu qiang fen liu	19
+脑肿瘤	nao zhong liu	32
+内镜下手术	nei jing xia shou shu	16
+浅昏迷状态	qian hun mi zhuang tai	74
+深浅感觉对称	shen qian gan jue dui chen	45
+伸舌居中	shen she ju zhong	60
+神志清楚	shen zhi qing chu	73
+生命体征平稳	sheng ming ti zheng ping wen	14
+嗜睡状态	shi shui zhuang tai	76
+手术指征明确	shou shu zhi zheng ming que	23
+术后安返病房	shu hou an fan bing fang	15
+听神经瘤	ting shen jing liu	28
+瞳孔等大等圆	tong kong deng da deng yuan	63
+头痛伴呕吐	tou tong ban ou tu	78
+突发头痛	tu fa tou tong	80
+吞咽困难	tun yan kun nan	57
+脱水降颅压	tuo shui jiang lu ya	11
+无发热抽搐	wu fa re chou chu	2
+无明显并发症	wu ming xian bing fa zheng	1
+无手术禁忌	wu shou shu jin ji	22
+小脑半球出血	xiao nao ban qiu chu xie	35
+行走不稳	xing zou bu wen	65
+血肿清除满意	xue zhong qing chu man yi	5
+言语不清	yan yu bu qing	69
+意识较前好转	yi shi jiao qian hao zhuan	4
+意识障碍	yi shi zhang ai	77
+抑酸护胃	yi suan hu wei	7
+引流管通畅	yin liu guan tong chang	12
+硬膜外血肿	ying mo wai xue zhong	40
+硬膜下血肿	ying mo xia xue zhong	39
+营养神经	ying yang shen jing	9
+右侧肢体无力	you ce zhi ti wu li	68
+预防感染	yu fang gan ran	8
+肢体麻木	zhi ti ma mu	66
+止血治疗	zhi xue zhi liao	10
+肿瘤切除术	zhong liu qie chu shu	20
+中线移位	zhong xian yi wei	26
+蛛网膜下腔出血	zhu wang mo xia qiang chu xie	37
+左侧肢体偏瘫	zuo ce zhi ti pian tan	67

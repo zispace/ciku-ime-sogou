@@ -1,0 +1,26 @@
+# 词库名称: 疼痛学
+# 词库分类: 外科
+# 词库描述: 医学疼痛学
+# 词条样例: 额神经、上颌神经、耳颞神经、颏神经、耳大神经、颈椎旁
+# 解析词数: 19
+# 解析异常: 0
+
+半月神经节	ban yue shen jing jie	11
+蝶颚神经节	die e shen jing jie	4
+额神经	e shen jing	19
+耳大神经	er da shen jing	6
+耳颞神经	er nie shen jing	13
+副神经	fu shen jing	9
+膈神经	ge shen jing	3
+喉上神经	hou shang shen jing	8
+滑车上神经	hua che shang shen jing	17
+颈椎间孔	jing zhui jian kong	2
+颈椎旁	jing zhui pang	1
+颏神经	ke shen jing	12
+眶上神经	kuang shang shen jing	18
+眶下神经	kuang xia shen jing	16
+面神经	mian shen jing	10
+上颌神经	shang he shen jing	15
+舌咽神经	she yan shen jing	5
+下颌神经	xia he shen jing	14
+枕大神经	zhen da shen jing	7

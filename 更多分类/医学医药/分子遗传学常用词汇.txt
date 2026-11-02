@@ -1,0 +1,107 @@
+# 词库名称: 分子遗传学常用词汇
+# 词库分类: 农医类
+# 词库描述: 分子遗传学常用词汇
+# 词条样例: 结构域、基因治疗、连锁关系、酶切位点、翻译
+# 解析词数: 100
+# 解析异常: 0
+
+癌基因	ai ji yin	31
+氨基酸	an ji suan	98
+胞嘧啶	bao mi ding	77
+保守序列	bao shou xu lie	81
+病毒	bing du	0
+常染色体	chang ran se ti	94
+重组克隆	chong zu ke long	17
+串联重复序列	chuan lian chong fu xu lie	5
+大肠杆菌	da chang gan jun	72
+蛋白质	dan bai zhi	20
+单倍体	dan bei ti	52
+单基因病	dan ji yin bing	7
+等位基因	deng wei ji yin	99
+电泳技术	dian yong ji shu	71
+端粒	duan li	4
+多基因病	duo ji yin bing	28
+多聚酶	duo ju mei	26
+多聚酶链式反应	duo ju mei lian shi fan ying	27
+多态性	duo tai xing	25
+翻译	fan yi	1
+分裂间期	fen lie jian qi	44
+核苷酸	he gan suan	33
+核糖核酸	he tang he suan	12
+核糖体	he tang ti	11
+互补序列	hu bu xu lie	82
+基因	ji yin	63
+基因表达	ji yin biao da	62
+基因产物	ji yin chan wu	59
+基因家族	ji yin jia zu	61
+基因图谱	ji yin tu pu	60
+基因治疗	ji yin zhi liao	48
+基因组	ji yin zu	56
+基因组计划	ji yin zu ji hua	55
+基因组文库	ji yin zu wen ku	54
+碱基对	jian ji dui	92
+碱基序列	jian ji xu lie	91
+碱基序列分析	jian ji xu lie fen xi	90
+减数分裂	jian shu fen lie	37
+结构域	jie gou yu	74
+克隆	ke long	85
+克隆矩阵	ke long ju zhen	96
+克隆库	ke long ku	86
+克隆载体	ke long zai ti	83
+扩增	kuo zeng	97
+厘摩	li mo	89
+连锁关系	lian suo guan xi	40
+连锁图谱	lian suo tu pu	39
+邻接片段	lin jie pian duan	79
+邻接图谱	lin jie tu pu	80
+流式细胞术	liu shi xi bao shu	65
+酶切图谱	mei qie tu pu	38
+酶切位点	mei qie wei dian	14
+嘧啶	mi ding	18
+内含子	nei han zi	43
+内切核酸酶	nei qie he suan mei	70
+鸟嘌呤	niao piao ling	53
+鸟枪法	niao qiang fa	8
+配子	pei zi	64
+嘌呤	piao ling	19
+启动子	qi dong zi	21
+染色体	ran se ti	87
+染色体组型	ran se ti zu xing	42
+人类基因组行动计划	ren lei ji yin zu xing dong ji hua	47
+生物信息学	sheng wu xin xi xue	46
+噬菌粒	shi jun li	78
+噬菌体	shi jun ti	93
+双倍体	shuang bei ti	76
+双螺旋	shuang luo xuan	73
+四分体时期	si fen ti shi qi	36
+探针	tan zhen	22
+体细胞	ti xi bao	6
+调控序列	tiao kong xu lie	16
+同源染色体	tong yuan ran se ti	49
+同源性	tong yuan xing	50
+突变	tu bian	34
+脱氧核糖核酸	tuo yang he tang he suan	75
+外切酶	wai qie mei	67
+外显子	wai xian zi	68
+文库	wen ku	41
+物理图谱	wu li tu pu	30
+细胞核	xi bao he	32
+腺嘌呤	xian piao ling	100
+限制性长度多态性	xian zhi xing chang du duo tai xing	13
+限制性内切酶	xian zhi xing nei qie mei	15
+性染色体	xing ran se ti	9
+序列位置标签	xu lie wei zhi biao qian	10
+遗传密码	yi chuan mi ma	58
+遗传学	yi chuan xue	57
+引物	yin wu	24
+荧光原位杂交	ying guang yuan wei za jiao	66
+有丝分	you si fen	35
+原核生物	yuan he sheng wu	23
+原位杂交	yuan wei za jiao	45
+杂和体	za he ti	51
+真核生物	zhen he sheng wu	69
+质粒	zhi li	29
+转化	zhuan hua	2
+转录	zhuan lu	3
+着丝点	zhuo si dian	88
+自显影技术	zi xian ying ji shu	95

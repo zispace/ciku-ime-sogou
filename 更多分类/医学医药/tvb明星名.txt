@@ -1,0 +1,120 @@
+# 词库名称: tvb明星名
+# 词库分类: 外科
+# 词库描述: 香港tvb常见明星名！！
+# 词条样例: 陈豪、秦沛、王喜、陈键锋、陈浩民、马德钟
+# 解析词数: 113
+# 解析异常: 0
+
+敖嘉年	ao jia nian	25
+蔡淇俊	cai qi jun	24
+蔡少芬	cai shao fen	49
+蔡子健	cai zi jian	23
+曹敏莉	cao min li	18
+曹永廉	cao yong lian	102
+陈法拉	chen fa la	58
+陈豪	chen hao	112
+陈浩民	chen hao min	103
+陈慧珊	chen hui shan	56
+陈键锋	chen jian feng	104
+陈锦鸿	chen jin hong	93
+陈美诗	chen mei shi	19
+陈敏之	chen min zhi	57
+陈山聪	chen shan cong	79
+陈芷菁	chen zhi jing	28
+邓萃雯	deng cui wen	31
+邓健泓	deng jian hong	92
+方中信	fang zhong xin	87
+高钧贤	gao jun xian	91
+古天乐	gu tian le	71
+官恩娜	guan en na	13
+关菊英	guan ju ying	32
+关咏荷	guan yong he	52
+郭晋安	guo jin an	76
+郭可盈	guo ke ying	50
+郭羡妮	guo xian ni	55
+胡定欣	hu ding xin	47
+胡杏儿	hu xing er	59
+黄长兴	huang chang xing	26
+黄德斌	huang de bin	27
+黄浩然	huang hao ran	80
+黄鸿	huang hong	94
+黄嘉乐	huang jia le	101
+黄宗泽	huang zong ze	98
+江华	jiang hua	107
+黎诺懿	li nuo yi	99
+李诗韵	li shi yun	37
+李思捷	li si jie	78
+李司棋	li si qi	30
+李香琴	li xiang qin	33
+李亚男	li ya nan	10
+黎耀祥	li yao xiang	85
+黎姿	li zi	63
+梁朝伟	liang chao wei	82
+梁靖琪	liang jing qi	53
+廖碧儿	liao bi er	46
+林保怡	lin bao yi	20
+林峯	lin feng	113
+林韦辰	lin wei chen	75
+林文龙	lin wen long	90
+刘丹	liu dan	109
+刘德华	liu de hua	83
+刘江	liu jiang	108
+刘松仁	liu song ren	84
+陆诗韵	lu shi yun	6
+罗嘉良	luo jia liang	69
+罗敏庄	luo min zhuang	40
+吕慧仪	lv hui yi	9
+马德钟	ma de zhong	96
+马国明	ma guo ming	97
+马浚伟	ma jun wei	95
+麦长青	mai chang qing	22
+蒙嘉慧	meng jia hui	43
+米雪	mi xue	61
+苗侨伟	miao qiao wei	88
+欧阳振华	ou yang zhen hua	89
+秦沛	qin pei	110
+丘凯敏	qiu kai min	3
+邵美琪	shao mei qi	51
+佘诗曼	she shi man	38
+宋熙年	song xi nian	7
+宋芝龄	song zhi ling	8
+唐宁	tang ning	67
+唐寧	tang ning	66
+唐诗咏	tang shi yong	15
+汤盈盈	tang ying ying	45
+滕丽名	teng li ming	44
+王喜	wang xi	106
+王祖蓝	wang zu lan	21
+文颂娴	wen song xian	48
+温兆伦	wen zhao lun	70
+五虎将	wu hu jiang	81
+吴美衍	wu mei yan	35
+吴启华	wu qi hua	77
+伍咏薇	wu yong wei	29
+吴卓羲	wu zhuo xi	105
+夏雨	xia yu	111
+向海岚	xiang hai lan	17
+谢天华	xie tian hua	86
+徐淑敏	xu shu min	1
+徐子珊	xu zi shan	54
+宣萱	xuan xuan	62
+杨思琦	yang si qi	41
+杨婉仪	yang wan yi	12
+杨秀惠	yang xiu hui	11
+杨怡	yang yi	64
+姚子玲	yao zi ling	14
+叶翠翠	ye cui cui	2
+叶璇	ye xuan	65
+袁咏仪	yuan yong yi	36
+张家辉	zhang jia hui	68
+赵雅芝	zhao ya zhi	60
+郑嘉颖	zheng jia ying	100
+郑伊健	zheng yi jian	72
+钟嘉欣	zhong jia xin	42
+周家婷	zhou jia ting	4
+周家蔚	zhou jia wei	5
+周丽淇	zhou li qi	39
+周润发	zhou run fa	74
+周星驰	zhou xing chi	73
+朱慧敏	zhu hui min	16
+朱咪咪	zhu mi mi	34

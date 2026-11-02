@@ -1,0 +1,89 @@
+# 词库名称: 易经周易
+# 词库分类: 外科
+# 词库描述: 周易的东西
+# 词条样例: 彖曰、云行雨施、六位时成、各正性命、利贞、阳在下也
+# 解析词数: 82
+# 解析异常: 0
+
+安贞吉	an zhen ji	47
+保合大和	bao he da he	72
+不习无不利	bu xi wu bu li	21
+大人造也	da ren zao ye	57
+大哉乾元	da zai qian yuan	81
+德合无疆	de he wu jiang	42
+德施普也	de shi pu ye	63
+地道光也	di dao guang ye	18
+地势坤君子以厚德载物	di shi kun jun zi yi hou de zai wu	29
+东北丧朋	dong bei sang peng	48
+反复道也	fan fu dao ye	61
+飞龙在天	fei long zai tian	58
+各正性命	ge zheng xing ming	73
+含弘光大	han hong guang da	41
+含章可贞	han zhang ke zhen	17
+后顺得常	hou shun de chang	34
+黄裳	huang shang	9
+或从王事	huo cong wang shi	16
+或跃在渊	huo yue zai yuan	60
+坚冰至	jian bing zhi	27
+见龙再田	jian long zai tian	64
+君子以自强不息	jun zi yi zi qiang bu xi	67
+君子攸行	jun zi you xing	36
+君子有攸往	jun zi you you wang	51
+亢龙有悔	kang long you hui	56
+坤厚载物	kun hou zai wu	43
+括囊无咎	kuo nang wu jiu	11
+利牝马之贞	li pin ma zhi zhen	52
+利西南得朋	li xi nan de peng	49
+利永贞	li yong zhen	3
+利贞	li zhen	71
+六二之动	liu er zhi dong	20
+六位时成	liu wei shi cheng	76
+履霜	lv shuang	28
+履霜坚冰	lv shuang jian bing	25
+乃统天	nai tong tian	79
+乃与类行	nai yu lei xing	32
+乃终有庆	nai zhong you qing	31
+牝马地类	pin ma di lei	39
+品物流形	pin wu liu xing	77
+品物咸亨	pin wu xian heng	40
+其道穷也	qi dao qiong ye	4
+其血玄黄	qi xue xuan huang	5
+乾道变化	qian dao bian hua	74
+潜龙勿用	qian long wu yong	66
+柔顺利贞	rou shun li zhen	37
+慎不害也	shen bu hai ye	10
+时乘六龙以御天	shi cheng liu long yi yu tian	75
+首出庶物	shou chu shu wu	70
+顺承天	shun cheng tian	44
+天德不可为首	tian de bu ke wei shou	53
+天行健	tian xing jian	68
+彖曰	tuan yue	82
+万国咸宁	wan guo xian ning	69
+万物资生	wan wu zi sheng	45
+万物资始	wan wu zi shi	80
+文在中也	wen zai zhong ye	7
+无成有终	wu cheng you zhong	15
+无咎	wu jiu	59
+无誉	wu yu	12
+西南得朋	xi nan de peng	33
+先迷后得主	xian mi hou de zhu	50
+先迷失道	xian mi shi dao	35
+象曰	xiang yue	26
+行地无疆	xing di wu jiang	38
+驯致其道	xun zhi qi dao	23
+阳在下也	yang zai xia ye	65
+以大终也	yi da zhong ye	1
+以时发也	yi shi fa ye	14
+阴始凝也	yin shi ning ye	24
+盈不可久	ying bu ke jiu	55
+应地无疆	ying di wu jiang	30
+用九	yong jiu	54
+用六永贞	yong liu yong zhen	2
+元吉	yuan ji	8
+云行雨施	yun xing yu shi	78
+战龙於野	zhan long yu ye	6
+直方大	zhi fang da	22
+知光大也	zhi guang da ye	13
+直以方也	zhi yi fang ye	19
+至哉坤元	zhi zai kun yuan	46
+终日乾乾	zhong ri qian qian	62

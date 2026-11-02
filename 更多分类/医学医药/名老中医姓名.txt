@@ -1,0 +1,141 @@
+# 词库名称: 名老中医姓名
+# 词库分类: 中医
+# 词库描述: 提供著名的名老中医的姓名
+# 词条样例: 查玉明、晁恩祥、陈可冀、陈瑞春、谌宁生、段富津
+# 解析词数: 134
+# 解析异常: 0
+
+本草备要	ben cao bei yao	52
+本草从新	ben cao cong xin	51
+蔡小荪	cai xiao sun	134
+查玉明	cha yu ming	133
+晁恩祥	chao en xiang	132
+巢元方	chao yuan fang	50
+陈潮祖	chen chao zu	113
+陈可冀	chen ke ji	131
+陈崑山	chen kun shan	130
+陈瑞春	chen rui chun	129
+陈修园	chen xiu yuan	112
+陈益昀	chen yi yun	128
+成无己	cheng wu ji	49
+程莘农	cheng xin nong	126
+淳于意	chun yu yi	48
+戴裕光	dai yu guang	111
+邓铁涛	deng tie tao	125
+邓亚平	deng ya ping	124
+邓中甲	deng zhong jia	110
+丁锷	ding e	123
+丁甘仁	ding gan ren	109
+丁启后	ding qi hou	122
+丁泽民	ding ze min	121
+段富津	duan fu jin	120
+樊粤光	fan yue guang	47
+方和谦	fang he qian	119
+方先之	fang xian zhi	46
+傅青主	fu qing zhu	45
+干祖望	gan zu wang	118
+高桂林	gao gui lin	108
+葛洪	ge hong	44
+葛琳仪	ge lin yi	117
+龚庆宣	gong qing xuan	43
+郭士魁	guo shi kui	107
+郭维淮	guo wei huai	116
+郭子光	guo zi guang	115
+韩祗和	han zhi he	106
+何任	he ren	114
+胡廷光	hu ting guang	42
+黄煌	huang huang	105
+黄元御	huang yuan yu	104
+济生方	ji sheng fang	41
+焦树德	jiao shu de	103
+金疮秘传禁方	jin chuang mi chuan jin fang	40
+靳瑞	jin rui	102
+靳三针	jin san zhen	101
+孔伯华	kong bo hua	100
+雷少逸	lei shao yi	99
+李东垣	li dong yuan	98
+李发枝	li fa zhi	97
+李杲	li gao	96
+李介鸣	li jie ming	95
+李可	li ke	94
+理瀹骈文	li yue pian wen	93
+李仲南	li zhong nan	39
+梁勇才	liang yong cai	92
+蔺道人	lin dao ren	38
+林锦涛	lin jin tao	91
+临证	lin zheng	90
+临证指南医案	lin zheng zhi nan yi an	89
+刘娟子鬼遗留方	liu juan zi gui yi liu fang	37
+刘亚娴	liu ya xian	88
+卢崇汉	lu chong han	87
+陆九芝	lu jiu zhi	86
+吕英	lv ying	85
+麻瑞亭	ma rui ting	36
+孟景春	meng jing chun	84
+名医别录	ming yi bie lu	35
+庞安时	pang an shi	83
+蒲辅周	pu fu zhou	82
+普济方	pu ji fang	34
+钱秀昌	qian xiu chang	33
+钱乙	qian yi	81
+任继学	ren ji xue	32
+伤科补要	shang ke bu yao	31
+伤科汇纂	shang ke hui zuan	30
+尚天裕	shang tian yu	29
+谌宁生	shen ning sheng	127
+圣济总录	sheng ji zong lu	28
+施今墨	shi jin mo	80
+世医得效方	shi yi de xiao fang	27
+是斋百一选方	shi zhai bai yi xuan fang	26
+孙思邈	sun si miao	25
+唐容川	tang rong chuan	24
+唐宗海	tang zong hai	79
+陶弘景	tao hong jing	23
+外台秘要	wai tai mi yao	22
+王付	wang fu	78
+王肯堂	wang ken tang	21
+王孟英	wang meng ying	77
+王冕之	wang mian zhi	76
+王清任	wang qing ren	20
+王士雄	wang shi xiong	19
+王焘	wang tao	18
+危亦林	wei yi lin	17
+吴鞠通	wu ju tong	75
+吴佩衡	wu pei heng	74
+吴塘	wu tang	16
+吴又可	wu you ke	73
+吴有性	wu you xing	15
+洗冤集录	xi yuan ji lu	14
+仙授理伤续断秘方	xian shou li shang xu duan mi fang	13
+徐大椿	xu da chun	71
+徐灵胎	xu ling tai	72
+续名医类案	xu ming yi lei an	70
+薛己	xue ji	12
+薛生白	xue sheng bai	69
+薛雪	xue xue	68
+血证论	xue zheng lun	11
+疡科心得集	yang ke xin de ji	10
+叶桂	ye gui	67
+叶天士	ye tian shi	66
+医案	yi an	65
+医话	yi hua	64
+医林改错	yi lin gai cuo	9
+医说	yi shuo	8
+医学启源	yi xue qi yuan	7
+岳美中	yue mei zhong	63
+恽树珏	yun shu jue	6
+恽铁樵	yun tie qiao	62
+张景岳	zhang jing yue	61
+张寿甫	zhang shou fu	5
+张锡纯	zhang xi chun	60
+张赞臣	zhang zan chen	58
+赵开美	zhao kai mei	4
+赵绍琴	zhao shao qin	57
+郑钦安	zheng qin an	59
+郑寿全	zheng shou quan	3
+朱丹溪	zhu dan xi	2
+朱沛文	zhu pei wen	56
+朱少廉	zhu shao lian	1
+祝谌予	zhu shen yu	54
+祝味菊	zhu wei ju	53
+朱小南	zhu xiao nan	55

@@ -1,0 +1,209 @@
+# 词库名称: 报案
+# 词库分类: 外科
+# 词库描述: 报案工具
+# 词条样例: 本车有损停放期间被划、本车有损停放期间不明原因受损、本车有损三者京有损交强是、已告知与医疗核损中心联系、后杠、前后部
+# 解析词数: 202
+# 解析异常: 0
+
+爱义行花乡	ai yi hang hua xiang	43
+安源	an yuan	25
+百得利	bai de li	100
+百得利之达	bai de li zhi da	52
+保利星徽	bao li xing hui	53
+北奔厂	bei ben chang	14
+北方长福	bei fang chang fu	78
+北方华驿	bei fang hua yi	154
+北方瑞通	bei fang rui tong	66
+北极寺	bei ji si	130
+北龙上海大众	bei long shang hai da zhong	136
+北汽贸	bei qi mao	146
+北苑丰田	bei yuan feng tian	119
+本车能正常行驶报案时不在现场	ben che neng zheng chang xing shi bao an shi bu zai xian chang	197
+本车前风挡玻璃有损行驶被石击	ben che qian feng dang bo li you sun xing shi bei shi ji	201
+本车无车损险	ben che wu che sun xian	6
+本车要求在当地回京定损修车	ben che yao qiu zai dang di hui jing ding sun xiu che	192
+本车有损剐	ben che you sun gua	202
+本车有损三者京有损交强是	ben che you sun san zhe jing you sun jiao qiang shi	196
+本车有损停放期间被划	ben che you sun ting fang qi jian bei hua	199
+本车有损停放期间不明原因受损	ben che you sun ting fang qi jian bu ming yuan yin shou sun	198
+本车有损行驶被石击	ben che you sun xing shi bei shi ji	200
+本车只保交强险	ben che zhi bao jiao qiang xian	5
+兵工伟业	bing gong wei ye	29
+博瑞东贸	bo rui dong mao	110
+博瑞九龙	bo rui jiu long	68
+博瑞凌志雷克萨斯	bo rui ling zhi lei ke sa si	61
+博瑞祥达汽修八厂	bo rui xiang da qi xiu ba chang	57
+博瑞裕丰	bo rui yu feng	41
+博世汽修	bo shi qi xiu	11
+博伟恒业	bo wei heng ye	75
+长福新港	chang fu xin gang	77
+车谷大众	che gu da zhong	129
+车身多处	che shen duo chu	159
+传是汽修传世百旺	chuan shi qi xiu chuan shi bai wang	22
+大昌联丰	da chang lian feng	109
+倒车雷达	dao che lei da	160
+底部	di bu	170
+典盛	dian sheng	18
+东仁隆达	dong ren long da	23
+泛旅东本	fan lv dong ben	101
+港龙基业	gang long ji ye	45
+高超	gao chao	72
+广本日银	guang ben ri yin	108
+广本文华	guang ben wen hua	106
+广大行	guang da xing	32
+广恒信	guang heng xin	138
+广通丰田雷克萨斯	guang tong feng tian lei ke sa si	118
+国机隆盛	guo ji long sheng	102
+海联力通	hai lian li tong	150
+海派奥特	hai pai ao te	69
+合力华通	he li hua tong	7
+和裕丰田	he yu feng tian	112
+鸿都	hong dou	70
+宏伟恒源	hong wei heng yuan	67
+宏伟文辉	hong wei wen hui	13
+后部	hou bu	188
+后风挡玻璃	hou feng dang bo li	168
+后杠	hou gang	186
+华日菱	hua ri ling	128
+华盛福源	hua sheng fu yuan	86
+华泰昌	hua tai chang	87
+华通丰田	hua tong feng tian	123
+花乡桥丰田	hua xiang qiao feng tian	117
+花园桥丰田	hua yuan qiao feng tian	120
+寰宇恒通	huan yu heng tong	96
+环宇腾飞	huan yu teng fei	47
+汇京鸿运	hui jing hong yun	92
+汇京世纪	hui jing shi ji	91
+冀财奥	ji cai ao	71
+冀东通	ji dong tong	26
+冀贵	ji gui	131
+加达	jia da	80
+佳利成	jia li cheng	36
+嘉瑞雅	jia rui ya	84
+捷亚泰东	jie ya tai dong	153
+捷亚泰南	jie ya tai nan	151
+捷亚泰西	jie ya tai xi	152
+津丰华北	jin feng hua bei	27
+金港燕宝	jin gang yan bao	19
+金冠	jin guan	115
+金泰开元	jin tai kai yuan	31
+京港燕宝	jing gang yan bao	17
+京汉新港	jing han xin gang	76
+京铁华伟	jing tie hua wei	33
+酒仙桥爱义行	jiu xian qiao ai yi hang	8
+骏马腾飞	jun ma teng fei	49
+凯百隆丰田	kai bai long feng tian	114
+利豪广厦	li hao guang sha	62
+立水桥广本	li shui qiao guang ben	103
+利通达	li tong da	44
+联拓奥通	lian tuo ao tong	94
+联拓诚信	lian tuo cheng xin	58
+联拓机电	lian tuo ji dian	139
+两车能正常行驶无人伤	liang che neng zheng chang xing shi wu ren shang	194
+龙运	long yun	82
+路宝	lu bao	65
+美通新港	mei tong xin gang	79
+密云大众	mi yun da zhong	135
+闵庄京宝行	min zhuang jing bao xing	15
+鹏翰	peng han	83
+苹果园丰田	ping guo yuan feng tian	111
+普昊	pu hao	34
+汽服	qi fu	144
+汽修六厂	qi xiu liu chang	142
+汽修三厂	qi xiu san chang	126
+汽修一厂	qi xiu yi chang	158
+乾博	qian bo	89
+前部	qian bu	189
+前风挡玻璃	qian feng dang bo li	169
+前杠	qian gang	187
+前后部	qian hou bu	185
+前后侧	qian hou ce	177
+前后杠	qian hou gang	184
+勤华瑞达	qin hua rui da	28
+庆洋	qing yang	157
+人民日报社	ren min ri bao she	143
+三合日产	san he ri chan	88
+三江慧达	san jiang hui da	51
+三菱汽修	san ling qi xiu	46
+三元桥丰田汽修五厂	san yuan qiao feng tian qi xiu wu chang	125
+森华丰田	sen hua feng tian	121
+森华佳运	sen hua jia yun	10
+上地四方	shang di si fang	20
+上汽安吉	shang qi an ji	81
+上汽丰华	shang qi feng hua	134
+上汽首创	shang qi shou chuang	132
+首汽风神	shou qi feng shen	90
+首汽丰田	shou qi feng tian	116
+首汽腾达	shou qi teng da	59
+首汽腾迪	shou qi teng di	98
+双方由向行驶时追尾	shuang fang you xiang xing shi shi zhui wei	195
+双龙精致	shuang long jing zhi	85
+四惠丰田	si hui feng tian	113
+泰赫雅特	tai he ya te	93
+腾达庆红	teng da qing hong	35
+天达	tian da	147
+天润奥迪	tian run ao di	95
+天竺之星	tian zhu zhi xing	54
+拓佳诚	tuo jia cheng	48
+万福骏达	wan fu jun da	105
+万吉祥	wan ji xiang	24
+万兴盛恒	wan xing sheng heng	149
+雾灯	wu deng	161
+无主叫	wu zhu jiao	190
+西南汽修	xi nan qi xiu	40
+系统故障无来电	xi tong gu zhang wu lai dian	4
+现代瑞通	xian dai rui tong	73
+祥曦	xiang xi	38
+鑫飞达汽修	xin fei da qi xiu	9
+星之杰凯美瑞	xing zhi jie kai mei rui	37
+亚奥之星	ya ao zhi xing	55
+亚辰伟业	ya chen wei ye	140
+亚腾	ya teng	42
+亚之杰	ya zhi jie	156
+燕盛隆	yan sheng long	74
+页川	ye chuan	141
+页川斯达	ye chuan si da	148
+已告知经交警或派出所开证明	yi gao zhi jing jiao jing huo pai chu suo kai zheng ming	191
+已告知与医疗核损中心联系	yi gao zhi yu yi liao he sun zhong xin lian xi	193
+已联系乾博外勘	yi lian xi qian bo wai kan	3
+已联系万兴盛恒外勘	yi lian xi wan xing sheng heng wai kan	2
+已联系王立国外勘定损	yi lian xi wang li guo wai kan ding sun	1
+亦庄燕宝	yi zhuang yan bao	16
+英华五方雷克萨斯	ying hua wu fang lei ke sa si	60
+右侧	you ce	182
+右侧底边	you ce di bian	172
+右后侧	you hou ce	178
+右后门	you hou men	166
+右后叶子板	you hou ye zi ban	173
+友联威科	you lian wei ke	145
+右前侧	you qian ce	179
+右前后门	you qian hou men	162
+右前门	you qian men	167
+右前叶子板	you qian ye zi ban	174
+元丰正通	yuan feng zheng tong	30
+源流	yuan liu	64
+圆明园	yuan ming yuan	63
+远通桥丰田	yuan tong qiao feng tian	122
+运通博奥	yun tong bo ao	99
+运通博泰	yun tong bo tai	56
+真浩泰	zhen hao tai	21
+中海	zhong hai	39
+中海明枫	zhong hai ming feng	104
+中汇通合	zhong hui tong he	107
+中进众旺	zhong jin zhong wang	127
+中汽力发	zhong qi li fa	155
+中汽南方	zhong qi nan fang	12
+中青旅	zhong qing lv	133
+中润发	zhong run fa	97
+中润发迪奥	zhong run fa di ao	50
+中新兴达	zhong xin xing da	124
+众义达	zhong yi da	137
+左侧	zuo ce	183
+左侧底边	zuo ce di bian	171
+左后侧	zuo hou ce	180
+左后门	zuo hou men	164
+左后叶子板	zuo hou ye zi ban	175
+左前侧	zuo qian ce	181
+左前后门	zuo qian hou men	163
+左前门	zuo qian men	165
+左前叶子板	zuo qian ye zi ban	176

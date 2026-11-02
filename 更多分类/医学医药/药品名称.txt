@@ -1,0 +1,91 @@
+# 词库名称: 药品名称
+# 词库分类: 农医类
+# 词库描述: 医药
+# 词条样例: 同仁乌鸡白凤丸、利福平滴眼液、复方甘草口服溶液、维C银翘片、桂花露牌祛臭液II号蓝、阿奇霉素干混悬剂
+# 解析词数: 84
+# 解析异常: 0
+
+阿莫西林胶囊	a mo xi lin jiao nang	82
+阿莫西林颗粒	a mo xi lin ke li	17
+阿奇霉素干混悬剂	a qi mei su gan hun xuan ji	69
+阿奇霉素颗粒	a qi mei su ke li	13
+氨酚氯雷伪麻缓释片亚邦力特	an fen lv lei wei ma huan shi pian ya bang li te	32
+氨咖黄敏胶囊	an ka huang min jiao nang	16
+氨咖黄敏胶囊速效伤风胶囊	an ka huang min jiao nang su xiao shang feng jiao nang	47
+鼻炎灵片	bi yan ling pian	63
+薄荷喉片	bo he hou pian	9
+布洛芬片	bu luo fen pian	50
+地塞米松磷酸钠注射液	di sai mi song lin suan na zhu she ye	4
+滴眼用利福平	di yan yong li fu ping	1
+阿胶	e jiao	43
+莪术油注射液	e zhu you zhu she ye	39
+复方氨酚烷胺胶囊	fu fang an fen wan an jiao nang	25
+复方氨酚烷胺胶囊一立克	fu fang an fen wan an jiao nang yi li ke	7
+复方氨林巴比妥注射液安痛定针氨比针	fu fang an lin ba bi tuo zhu she ye an tong ding zhen an bi zhen	59
+复方板蓝根颗粒	fu fang ban lan gen ke li	76
+复方醋酸地塞米松乳膏皮炎平	fu fang cu suan di sai mi song ru gao pi yan ping	23
+复方丹参片	fu fang dan shen pian	77
+复方阿胶浆	fu fang e jiao jiang	22
+复方甘草口服溶液	fu fang gan cao kou fu rong ye	78
+复方桔梗止咳片	fu fang jie geng zhi ke pian	62
+复方鱼腥草糖浆	fu fang yu xing cao tang jiang	36
+氟康唑片	fu kang zuo pian	12
+氟罗沙星葡萄糖注射液	fu luo sha xing pu tao tang zhu she ye	51
+呋喃西林贴消炎止血创可贴	fu nan xi lin tie xiao yan zhi xue chuang ke tie	70
+感冒止咳糖浆益尔感可	gan mao zhi ke tang jiang yi er gan ke	80
+红花注射液	hong hua zhu she ye	18
+磺胺嘧啶混悬液大力克	huang an mi ding hun xuan ye da li ke	30
+吉他霉素片	ji ta mei su pian	60
+甲硝唑片	jia xiao zuo pian	55
+甲正王除臭剂	jia zheng wang chu chou ji	28
+金桂花露祛臭液红	jin gui hua lu qu chou ye hong	73
+卡托普利片	ka tuo pu li pian	48
+克林霉素磷酸酯注射液	ke lin mei su lin suan zhi zhu she ye	52
+咳特灵胶囊	ke te ling jiao nang	74
+利巴韦林含片	li ba wei lin han pian	24
+利巴韦林颗粒	li ba wei lin ke li	19
+利巴韦林注射液病毒唑注射液	li ba wei lin zhu she ye bing du zuo zhu she ye	58
+利福平滴眼液	li fu ping di yan ye	83
+硫普罗宁肠溶片凯西莱	liu pu luo ning chang rong pian kai xi lai	42
+硫酸阿米卡星注射液	liu suan a mi ka xing zhu she ye	66
+硫酸庆大霉素注射液	liu suan qing da mei su zhu she ye	67
+罗红霉素分散片	luo hong mei su fen san pian	14
+氯芬黄敏片感冒通片	lv fen huang min pian gan mao tong pian	49
+氯雷他定片天图	lv lei ta ding pian tian tu	53
+尼美舒利颗粒	ni mei shu li ke li	40
+诺氟沙星胶囊	nuo fu sha xing jiao nang	46
+葡萄糖酸钙口服溶液	pu tao tang suan gai kou fu rong ye	15
+人工牛黄甲硝唑胶囊牙痛安	ren gong niu huang jia xiao zuo jiao nang ya tong an	10
+乳安片	ru an pian	3
+伤湿止痛膏	shang shi zhi tong gao	71
+双黄连口服液	shuang huang lian kou fu ye	41
+双黄连注射液	shuang huang lian zhu she ye	68
+双氯芬酸钠肠溶片瑞贝林	shuang lv fen suan na chang rong pian rui bei lin	8
+双氯芬酸钠肠溶片瑞培林	shuang lv fen suan na chang rong pian rui pei lin	6
+双唑泰阴道泡腾片	shuang zuo tai yin dao pao teng pian	21
+酸枣仁软胶囊	suan zao ren ruan jiao nang	2
+缩宫素注射液	suo gong su zhu she ye	65
+同仁乌鸡白凤丸	tong ren wu ji bai feng wan	84
+头孢氨苄胶囊	tou bao an bian jiao nang	31
+土霉素片	tu mei su pian	45
+胃膜素胶囊	wei mo su jiao nang	81
+西瓜霜润喉片	xi gua shuang run hou pian	72
+小儿氨酚烷胺颗粒好兵兵	xiao er an fen wan an ke li hao bing bing	29
+小儿咽扁颗粒	xiao er yan bian ke li	5
+盐酸氨溴索口服溶液	yan suan an xiu suo kou fu rong ye	38
+盐酸氨溴索片润津	yan suan an xiu suo pian run jin	20
+盐酸氨溴索葡萄糖注射液	yan suan an xiu suo pu tao tang zhu she ye	37
+盐酸倍他司汀口服液	yan suan bei ta si ting kou fu ye	35
+盐酸倍他司汀氯化钠注射液	yan suan bei ta si ting lv hua na zhu she ye	33
+盐酸环丙沙星片	yan suan huan bing sha xing pian	57
+盐酸克林霉素胶囊	yan suan ke lin mei su jiao nang	54
+盐酸林可霉素注射液	yan suan lin ke mei su zhu she ye	44
+盐酸洛美沙星葡萄糖注射液	yan suan luo mei sha xing pu tao tang zhu she ye	34
+盐酸曲普利啶胶囊	yan suan qu pu li ding jiao nang	11
+盐酸左氧氟沙星胶囊	yan suan zuo yang fu sha xing jiao nang	26
+氧氟沙星片	yang fu sha xing pian	56
+益气维血颗粒	yi qi wei xue ke li	79
+乙酰螺旋霉素片	yi xian luo xuan mei su pian	61
+元胡止痛片	yuan hu zhi tong pian	75
+晕痛定胶囊	yun tong ding jiao nang	64
+注射用炎琥宁	zhu she yong yan hu ning	27

@@ -1,0 +1,84 @@
+# 词库名称: 职业危害因素
+# 词库分类: 基础医学
+# 词库描述: 职业健康监护技术规范GBZ 188-2014
+# 词条样例: 磷化氢、砷化氢砷化三氢、苯接触工业甲苯二甲苯参照执行、四乙基铅、铅及其无机化合物
+# 解析词数: 77
+# 解析异常: 0
+
+氨基甲酸酯类杀虫剂	an ji jia suan zhi lei sha chong ji	27
+钡化合物氯化钡硝酸钡醋酸钡	bei hua he wu lv hua bei xiao suan bei cu suan bei	66
+苯的氨基与硝基化合物	ben de an ji yu xiao ji hua he wu	52
+苯接触工业甲苯二甲苯参照执行	ben jie chu gong ye jia ben er jia ben can zhao zhi xing	60
+丙烯酰胺	bing xi xian an	31
+布鲁菌属	bu lu jun shu	11
+氮氧化物	dan yang hua wu	47
+电工作业	dian gong zuo ye	9
+二甲基甲酰胺	er jia ji jia xian an	35
+二硫化碳	er liu hua tan	59
+二氧化硫	er yang hua liu	48
+二异氰酸甲苯酯	er yi qing suan jia ben zhi	36
+钒及其无机化合物	fan ji qi wu ji hua he wu	65
+氟及其无机化合物	fu ji qi wu ji hua he wu	61
+肝炎病防治工作	gan yan bing fang zhi gong zuo	5
+高处作业	gao chu zuo ye	8
+高气压	gao qi ya	14
+高温	gao wen	15
+高原作业	gao yuan zuo ye	2
+铬及其无机化合物	ge ji qi wu ji hua he wu	71
+镉及其无机化合物	ge ji qi wu ji hua he wu	72
+汞及其无机化合物	gong ji qi wu ji hua he wu	75
+光气	guang qi	46
+航空作业	hang kong zuo ye	1
+甲醇	jia chun	57
+甲醛	jia quan	45
+焦炉逸散物	jiao lu yi san wu	23
+结核病防治工作	jie he bing fang zhi gong zuo	6
+联苯胺	lian ben an	50
+磷化氢	lin hua qing	67
+磷及其无机化合物	lin ji qi wu ji hua he wu	68
+硫化氢	liu hua qing	42
+硫酸二甲酯	liu suan er jia zhi	29
+氯丙烯	lv bing xi	39
+氯丁二烯	lv ding er xi	38
+氯甲醚双氯甲基醚参照执行	lv jia mi shuang lv jia ji mi can zhao zhi xing	32
+氯气	lv qi	49
+氯乙烷	lv yi wan	54
+氯乙烯	lv yi xi	41
+煤尘	mei chen	22
+锰及其无机化合物	meng ji qi wu ji hua he wu	74
+棉尘包括亚麻软大麻黄麻粉尘	mian chen bao kuo ya ma ruan da ma huang ma fen chen	19
+拟除虫菊酯类	ni chu chong ju zhi lei	26
+铍及其无机化合物	pi ji qi wu ji hua he wu	73
+偏二甲基肼	pian er jia ji jing	30
+其他致尘肺病的无机粉尘	qi ta zhi chen fei bing de wu ji fen chen	20
+汽油	qi you	56
+铅及其无机化合物	qian ji qi wu ji hua he wu	77
+氰及腈类化合物	qing ji jing lei hua he wu	34
+三氯乙烯	san lv yi xi	40
+三烷基锡	san wan ji xi	64
+三硝基甲苯	san xiao ji jia ben	51
+砷化氢砷化三氢	shen hua qing shen hua san qing	69
+石棉粉尘	shi mian fen chen	21
+视屏作业	shi ping zuo ye	3
+手传振动	shou chuan zhen dong	16
+四氯化碳	si lv hua tan	58
+四乙基铅	si yi ji qian	76
+酸雾或酸酐	suan wu huo suan gan	25
+铊及其无机化合物	ta ji qi wu ji hua he wu	63
+炭疽芽孢杆菌简称炭疽杆菌	tan ju ya bao gan jun jian cheng tan ju gan jun	10
+羰基镍	tang ji nie	62
+微波	wei bo	12
+五氯酚	wu lv fen	33
+溴甲烷	xiu jia wan	55
+压力容器作业	ya li rong qi zuo ye	7
+氧化锌	yang hua xin	70
+一甲胺	yi jia an	44
+一氧化碳	yi yang hua tan	43
+有机粉尘	you ji fen chen	18
+有机氟	you ji fu	37
+有机磷杀虫剂	you ji lin sha chong ji	28
+噪声	zao sheng	17
+正己烷	zheng ji wan	53
+致喘物	zhi chuan wu	24
+职业机动车驾驶作业	zhi ye ji dong che jia shi zuo ye	4
+紫外辐射紫外线	zi wai fu she zi wai xian	13

@@ -1,0 +1,67 @@
+# 词库名称: 济南期望
+# 词库分类: 外科
+# 词库描述: 医生
+# 词条样例: 张建基、戴铁城、郭敏慧、高绍萍、李有顺、刘雪梅
+# 解析词数: 60
+# 解析异常: 0
+
+曾冬生	ceng dong sheng	31
+陈光荣	chen guang rong	10
+陈红	chen hong	51
+陈建华	chen jian hua	9
+戴铁城	dai tie cheng	57
+丁明杰	ding ming jie	50
+杜海星	du hai xing	5
+杜嗣廉	du si lian	22
+冯立林	feng li lin	20
+高俊英	gao jun ying	13
+高绍萍	gao shao ping	49
+顾俊贤	gu jun xian	8
+郭敏慧	guo min hui	56
+胡聪	hu cong	15
+胡伟明	hu wei ming	6
+李军	li jun	48
+李有顺	li you shun	47
+梁向荣	liang xiang rong	52
+林爱伟	lin ai wei	46
+刘雪梅	liu xue mei	45
+刘远昌	liu yuan chang	44
+马堃	ma kun	43
+马霞	ma xia	42
+倪彩云	ni cai yun	41
+彭振居	peng zhen ju	40
+齐琪	qi qi	39
+沈柏均	shen bai jun	2
+石晓枝	shi xiao zhi	38
+宋风玲	song feng ling	12
+苏丽生	su li sheng	7
+孙立泉	sun li quan	19
+孙萍	sun ping	25
+孙茜	sun qian	37
+孙若鹏	sun ruo peng	4
+孙晓梅	sun xiao mei	55
+田广燕	tian guang yan	36
+王翠琳	wang cui lin	35
+王辉	wang hui	17
+王玲	wang ling	24
+王淑英	wang shu ying	54
+王小军	wang xiao jun	14
+薛爱芝	xue ai zhi	34
+杨文华	yang wen hua	53
+杨亚丽	yang ya li	21
+于逢源	yu feng yuan	33
+于华凤	yu hua feng	32
+张红	zhang hong	16
+张建基	zhang jian ji	59
+张乐玲	zhang le ling	60
+张林英	zhang lin ying	30
+张淑英	zhang shu ying	58
+张晓	zhang xiao	1
+张宗瑞	zhang zong rui	18
+赵冬梅	zhao dong mei	11
+赵敏	zhao min	3
+周海鹰	zhou hai ying	29
+周晓文	zhou xiao wen	28
+朱婴	zhu ying	27
+朱玉敏	zhu yu min	23
+庄新华	zhuang xin hua	26

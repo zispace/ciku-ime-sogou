@@ -1,0 +1,72 @@
+# 词库名称: 10级4班学生姓名
+# 词库分类: 外科
+# 词库描述: 江津区永兴中学
+# 词条样例: 黎白鹭、刁雄、王和凤、陈晓敏、周兵
+# 解析词数: 65
+# 解析异常: 0
+
+陈凤	chen feng	47
+陈亮	chen liang	28
+陈露	chen lu	2
+陈晓敏	chen xiao min	52
+陈园园	chen yuan yuan	41
+代扬	dai yang	56
+邓杰	deng jie	39
+刁凤	diao feng	37
+刁露	diao lu	13
+刁诗袁	diao shi yuan	38
+刁雄	diao xiong	61
+丁浩	ding hao	46
+古成	gu cheng	42
+古成露	gu cheng lu	43
+何光梅	he guang mei	29
+柯晓莉	ke xiao li	53
+黎白鹭	li bai lu	65
+李贵勇	li gui yong	32
+李科	li ke	16
+李林	li lin	26
+梁小霞	liang xiao xia	30
+凌亮	ling liang	15
+刘巧莹	liu qiao ying	25
+刘小倩	liu xiao qian	34
+刘心林	liu xin lin	11
+刘中平	liu zhong ping	18
+罗丹	luo dan	63
+罗韩	luo han	12
+罗明兴	luo ming xing	48
+马家俊	ma jia jun	27
+饶娟	rao juan	49
+谭勇	tan yong	33
+汤春焰	tang chun yan	57
+王和凤	wang he feng	58
+王贞丽	wang zhen li	21
+文雄	wen xiong	64
+伍华梅	wu hua mei	35
+吴晓岚	wu xiao lan	3
+肖会元	xiao hui yuan	17
+肖军	xiao jun	31
+谢德波	xie de bo	50
+杨欢	yang huan	62
+杨茂源	yang mao yuan	36
+杨森	yang sen	45
+杨豫川	yang yu chuan	23
+姚澄	yao cheng	20
+姚举	yao ju	55
+张春露	zhang chun lu	14
+张鹏	zhang peng	51
+张兴远	zhang xing yuan	10
+赵启林	zhao qi lin	5
+周兵	zhou bing	59
+周灿	zhou can	40
+周川	zhou chuan	8
+周靖童	zhou jing tong	19
+周露群	zhou lu qun	1
+周清照	zhou qing zhao	54
+周学	zhou xue	9
+周杨	zhou yang	22
+朱开放	zhu kai fang	6
+朱镇	zhu zhen	4
+邹井泉	zou jing quan	7
+邹胜果	zou sheng guo	60
+邹文平	zou wen ping	24
+邹文武	zou wen wu	44

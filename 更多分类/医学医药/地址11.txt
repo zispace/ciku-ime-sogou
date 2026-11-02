@@ -1,0 +1,58 @@
+# 词库名称: 地址11
+# 词库分类: 外科
+# 词库描述: 地址大全
+# 词条样例: 北京海淀区三里河路号、苏州市吴中区横泾工业园、武汉市武昌区丁字桥号、沈阳市和平区三好街号、三角村、青岛市
+# 解析词数: 51
+# 解析异常: 0
+
+宝安宝田大厦	bao an bao tian da sha	14
+北京海淀区大钟寺号	bei jing hai dian qu da zhong si hao	46
+北京海淀区三里河路号	bei jing hai dian qu san li he lu hao	51
+北京市东城区鼓楼外大街号	bei jing shi dong cheng qu gu lou wai da jie hao	42
+彩田北路	cai tian bei lu	11
+苍松大厦	cang song da sha	7
+长春市	chang chun shi	29
+长春市长江路	chang chun shi chang jiang lu	1
+长春市辽阳街号	chang chun shi liao yang jie hao	2
+车公庙泰然六路	che gong miao tai ran liu lu	8
+重庆市长寿区重庆长寿化工园区	chong qing shi chang shou qu chong qing chang shou hua gong yuan qu	39
+大连市沙河口区科技广场号	da lian shi sha he kou qu ke ji guang chang hao	21
+东北大学	dong bei da xue	27
+东海西路号	dong hai xi lu hao	44
+东荷泽三路号	dong he ze san lu hao	34
+东环国际广场	dong huan guo ji guang chang	3
+东山区太和岗号	dong shan qu tai he gang hao	17
+凤凰岭	feng huang ling	31
+福大科学楼	fu da ke xue lou	20
+富力御龙庭	fu li yu long ting	16
+福田	fu tian	25
+高科园	gao ke yuan	32
+广州东山区达道路号	guang zhou dong shan qu da dao lu hao	18
+海信大厦层室	hai xin da sha ceng shi	43
+杭州市北大桥月亮路号	hang zhou shi bei da qiao yue liang lu hao	13
+和平区十三纬路	he ping qu shi san wei lu	40
+华威大厦	hua wei da sha	22
+济南市二环东路号	ji nan shi er huan dong lu hao	4
+交城县	jiao cheng xian	36
+南京市	nan jing shi	24
+青岛市	qing dao shi	33
+三角村	san jiao cun	35
+沙坪坝	sha ping ba	6
+上庄路	shang zhuang lu	48
+沈阳市和平号	shen yang shi he ping hao	37
+沈阳市和平区三好街号	shen yang shi he ping qu san hao jie hao	38
+深圳福田区	shen zhen fu tian qu	12
+深圳市	shen zhen shi	26
+深圳市福田区	shen zhen shi fu tian qu	9
+石鼓路号	shi gu lu hao	23
+苏州市吴中区横泾工业园	su zhou shi wu zhong qu heng jing gong ye yuan	49
+天马路	tian ma lu	5
+万网大厦层长江南路号	wan wang da sha ceng zhang jiang nan lu hao	41
+武汉市武昌区丁字桥号	wu han shi wu chang qu ding zi qiao hao	47
+肖萧绍路号	xiao xiao shao lu hao	19
+阳区人民大街号	yang qu ren min da jie hao	28
+影儿大楼	ying er da lou	10
+院号楼华杰大厦	yuan hao lou hua jie da sha	45
+远洋鸿池院内	yuan yang hong chi yuan nei	30
+郑州市沙口路号	zheng zhou shi sha kou lu hao	50
+幢房	zhuang fang	15

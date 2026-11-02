@@ -1,0 +1,79 @@
+# 词库名称: 蔬菜
+# 词库分类: 农医类
+# 词库描述: 蔬菜类词库陆续添加
+# 词条样例: 洋芋、豌豆尖、鱼腥草、茄子、苦瓜
+# 解析词数: 72
+# 解析异常: 0
+
+白菜	bai cai	5
+菠菜	bo cai	37
+菜心	cai xin	49
+大白菜	da bai cai	47
+大葱	da cong	35
+大蒜	da suan	62
+冬瓜	dong gua	70
+豆角	dou jiao	20
+豆类荷兰豆	dou lei he lan dou	65533
+豆苗	dou miao	4
+番茄	fan qie	53
+芥蓝	gai lan	45
+甘蓝	gan lan	43
+瓜果类番茄	gua guo lei fan qie	65529
+荷兰豆	he lan dou	18
+胡萝卜	hu luo bo	38
+花菜西兰花	hua cai xi lan hua	65534
+花椰菜	hua ye cai	42
+黄瓜	huang gua	72
+黄秋葵	huang qiu kui	8
+芥菜	jie cai	44
+节瓜	jie gua	24
+芥兰	jie lan	3
+韭菜	jiu cai	32
+空心菜	kong xin cai	12
+苦瓜	ku gua	55
+辣椒	la jiao	29
+芦笋	lu sun	11
+萝卜	luo bo	50
+毛豆	mao dou	19
+木耳菜	mu er cai	61
+木瓜	mu gua	10
+南瓜	nan gua	23
+牛蒡	niu bang	9
+皮牙子	pi ya zi	63
+飘白	piao bai	71
+苹果	ping guo	65527
+茄子	qie zi	56
+青梗菜	qing geng cai	48
+生菜	sheng cai	36
+蔬菜品种	shu cai pin zhong	51
+水果桔	shui guo ju	65528
+丝瓜	si gua	25
+藤菜	teng cai	52
+甜菜	tian cai	6
+甜豆	tian dou	65531
+甜豌豆	tian wan dou	17
+甜玉米	tian yu mi	7
+茼蒿	tong hao	14
+土豆	tu dou	68
+豌豆	wan dou	59
+豌豆尖	wan dou jian	60
+豌豆片	wan dou pian	58
+莴笋	wo sun	69
+芜青	wu qing	39
+西瓜	xi gua	22
+西红柿	xi hong shi	54
+西兰花	xi lan hua	41
+西芹	xi qin	15
+西洋菜	xi yang cai	2
+小白菜	xiao bai cai	46
+小葱	xiao cong	34
+小松菜	xiao song cai	40
+芫荽	yan sui	13
+洋葱	yang cong	64
+洋香瓜	yang xiang gua	21
+洋芋	yang yu	67
+油麦菜	you mai cai	65535
+玉豆	yu dou	16
+芋儿	yu er	66
+芋母	yu mu	65
+鱼腥草	yu xing cao	57

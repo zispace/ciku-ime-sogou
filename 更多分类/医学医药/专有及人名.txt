@@ -1,0 +1,226 @@
+# 词库名称: 专有及人名
+# 词库分类: 外科
+# 词库描述: 自用
+# 词条样例: 财务费用、非工业主要能源消费、财务状况、房屋建筑完成情况、二级建造师证、二级建造师
+# 解析词数: 219
+# 解析异常: 0
+
+阿訇	a hong	211
+按公司分工	an gong si fen gong	210
+安全防火责任书	an quan fang huo ze ren shu	209
+安全管理	an quan guan li	208
+安全认证	an quan ren zheng	207
+安全生产考核合格证书	an quan sheng chan kao he he ge zheng shu	206
+安全生产许可证	an quan sheng chan xu ke zheng	205
+按时间	an shi jian	204
+百脑汇	bai nao hui	203
+办的	ban de	202
+办公东区	ban gong dong qu	201
+办公西区	ban gong xi qu	200
+办提取卡	ban ti qu ka	199
+办有	ban you	198
+报出单位	bao chu dan wei	197
+报送	bao song	196
+报送到位	bao song dao wei	195
+北京地区建设单位情况一览表	bei jing di qu jian she dan wei qing kuang yi lan biao	194
+北京教育考试院	bei jing jiao yu kao shi yuan	193
+北京教育学院	bei jing jiao yu xue yuan	192
+北京金华舫装饰工程有限公司	bei jing jin hua fang zhuang shi gong cheng you xian gong si	191
+北京市安全生产监督管理局	bei jing shi an quan sheng chan jian du guan li ju	190
+北京市工程建设	bei jing shi gong cheng jian she	189
+北京市建设委员会	bei jing shi jian she wei yuan hui	188
+北京统计数据集中采集平台	bei jing tong ji shu ju ji zhong cai ji ping tai	187
+北京中博建筑工程公司	bei jing zhong bo jian zhu gong cheng gong si	186
+本表	ben biao	185
+本单位	ben dan wei	184
+本公司	ben gong si	183
+本年三季度	ben nian san ji du	182
+本期	ben qi	181
+本身	ben shen	180
+本指标数据	ben zhi biao shu ju	179
+标致	biao zhi	178
+财务费用	cai wu fei yong	219
+财务状况	cai wu zhuang kuang	218
+陈天忠	chen tian zhong	177
+陈晓明	chen xiao ming	176
+陈雪然	chen xue ran	175
+程新	cheng xin	174
+城镇单位劳动情况	cheng zhen dan wei lao dong qing kuang	217
+承租方	cheng zu fang	173
+承租人	cheng zu ren	172
+持证上岗	chi zheng shang gang	171
+仇高暘	chou gao yang	75
+从业人员	cong ye ren yuan	170
+从业人员劳动报酬	cong ye ren yuan lao dong bao chou	169
+代码证	dai ma zheng	168
+稻河湾	dao he wan	167
+邓席友	deng xi you	166
+定报统计	ding bao tong ji	165
+丁威	ding wei	164
+东城区	dong cheng qu	163
+东城区正义路	dong cheng qu zheng yi lu	162
+东区	dong qu	161
+二层	er ceng	160
+二级建造师	er ji jian zao shi	216
+二级建造师证	er ji jian zao shi zheng	215
+法定代表人	fa ding dai biao ren	159
+法定假日	fa ding jia ri	158
+法人单位基本情况	fa ren dan wei ji ben qing kuang	157
+法人单位劳动情况	fa ren dan wei lao dong qing kuang	156
+法人地位基本情况	fa ren di wei ji ben qing kuang	155
+发生额及余额表	fa sheng e ji yu e biao	154
+发生余额及余额表	fa sheng yu e ji yu e biao	153
+房地产开发	fang di chan kai fa	152
+房屋建筑完成情况	fang wu jian zhu wan cheng qing kuang	214
+纺织部	fang zhi bu	151
+纺织机关	fang zhi ji guan	150
+纺织机关大院	fang zhi ji guan da yuan	149
+纺织机关服务中心	fang zhi ji guan fu wu zhong xin	148
+纺织中心	fang zhi zhong xin	147
+纺织总会	fang zhi zong hui	146
+非工业水消费	fei gong ye shui xiao fei	145
+非工业主要能源和水消费	fei gong ye zhu yao neng yuan he shui xiao fei	213
+非工业主要能源消费	fei gong ye zhu yao neng yuan xiao fei	212
+冯琰	feng yan	144
+副经理	fu jing li	143
+高级工程师	gao ji gong cheng shi	142
+高妹英	gao mei ying	141
+各两份	ge liang fen	140
+谷景虎	gu jing hu	139
+谷总	gu zong	138
+挂靠	gua kao	137
+国管局考核委员会	guo guan ju kao he wei yuan hui	136
+国资委	guo zi wei	135
+韩蝴蝶	han hu die	134
+合同额	he tong e	133
+合同签订	he tong qian ding	132
+合同终止	he tong zhong zhi	131
+侯浩华	hou hao hua	130
+华纺易城	hua fang yi cheng	129
+花家地	hua jia di	128
+花家地南里	hua jia di nan li	127
+花家地西里	hua jia di xi li	126
+黄江涛	huang jiang tao	125
+黄晋华	huang jin hua	124
+技术负责人	ji shu fu ze ren	123
+基数核定清册	ji shu he ding qing ce	122
+技术室	ji shu shi	121
+技术资料管理证	ji shu zi liao guan li zheng	120
+佳能	jia neng	119
+建委	jian wei	118
+建筑工程公司	jian zhu gong cheng gong si	117
+建筑行业	jian zhu hang ye	116
+建筑施工企业	jian zhu shi gong qi ye	115
+建筑业	jian zhu ye	114
+建筑业企业	jian zhu ye qi ye	113
+建筑业企业财务状况	jian zhu ye qi ye cai wu zhuang kuang	112
+建筑业企业房屋建筑完成情况	jian zhu ye qi ye fang wu jian zhu wan cheng qing kuang	111
+建筑业企业生产情况	jian zhu ye qi ye sheng chan qing kuang	110
+建筑业生产情况	jian zhu ye sheng chan qing kuang	109
+建筑业统计报表制度	jian zhu ye tong ji bao biao zhi du	108
+建筑业总产值在外省完成情况	jian zhu ye zong chan zhi zai wai sheng wan cheng qing kuang	107
+建筑装饰公司	jian zhu zhuang shi gong si	106
+节假日	jie jia ri	105
+金华舫	jin hua fang	104
+金华舫装饰工程有限公司	jin hua fang zhuang shi gong cheng you xian gong si	103
+经济师	jing ji shi	102
+京建安	jing jian an	101
+开发经营部	kai fa jing ying bu	100
+劳动情况表	lao dong qing kuang biao	99
+劳动情况季报表	lao dong qing kuang ji bao biao	98
+劳动人事管理	lao dong ren shi guan li	97
+劳动统计报表制度	lao dong tong ji bao biao zhi du	96
+李福栓	li fu shuan	95
+李妺妍	li mo yan	94
+李生	li sheng	92
+李士花	li shi hua	93
+刘光华	liu guang hua	91
+刘新民	liu xin min	90
+吕燕	lv yan	89
+南小楼	nan xiao lou	88
+期末其他从业人员	qi mo qi ta cong ye ren yuan	87
+其他从业人员平均人数	qi ta cong ye ren yuan ping jun ren shu	86
+其他从业人员期末人数	qi ta cong ye ren yuan qi mo ren shu	85
+企业负责人	qi ye fu ze ren	84
+企业国有	qi ye guo you	83
+企业净利润	qi ye jing li run	82
+企业平均工资	qi ye ping jun gong zi	81
+企业身份识别卡	qi ye shen fen shi bie ka	80
+企业用户操作手册	qi ye yong hu cao zuo shou ce	79
+企业资质	qi ye zi zhi	78
+签字人	qian zi ren	77
+签字日期	qian zi ri qi	76
+三乐	san le	74
+三乐物业	san le wu ye	73
+上年年报	shang nian nian bao	72
+社保	she bao	71
+社保登记证	she bao deng ji zheng	70
+社保缴费	she bao jiao fei	69
+社会保险	she hui bao xian	68
+社会保险登记证	she hui bao xian deng ji zheng	67
+社会保险资料	she hui bao xian zi liao	66
+身份证	shen fen zheng	65
+市场经营部	shi chang jing ying bu	64
+市场拓展部	shi chang tuo zhan bu	63
+施工管理部	shi gong guan li bu	62
+施工合同	shi gong he tong	61
+施工合同动态管理办法	shi gong he tong dong tai guan li ban fa	60
+施工合同管理办法	shi gong he tong guan li ban fa	59
+施工人员表	shi gong ren yuan biao	58
+市建委	shi jian wei	57
+水消费	shui xiao fei	56
+宋健立	song jian li	55
+损益表	sun yi biao	54
+泰州稻河弯幼儿园	tai zhou dao he wan you er yuan	53
+万元	wan yuan	52
+王春宗	wang chun zong	51
+魏京安	wei jing an	50
+维修部	wei xiu bu	49
+维修部门	wei xiu bu men	48
+维修公司	wei xiu gong si	47
+物业公司	wu ye gong si	46
+项目负责人	xiang mu fu ze ren	45
+项目经理	xiang mu jing li	44
+项目经理资质	xiang mu jing li zi zhi	43
+邢健	xing jian	42
+徐冰	xu bing	41
+徐继富	xu ji fu	40
+许可	xu ke	39
+许可证	xu ke zheng	38
+杨尊军	yang zun jun	37
+易城	yi cheng	36
+易城三期	yi cheng san qi	35
+营业费用	ying ye fei yong	34
+营业费用科目	ying ye fei yong ke mu	33
+於翔	yu xiang	32
+张福荣	zhang fu rong	31
+张福荣同志	zhang fu rong tong zhi	30
+张希林	zhang xi lin	29
+张玉芬	zhang yu fen	28
+赵凤鲜	zhao feng xian	27
+制表人	zhi biao ren	26
+制表日期	zhi biao ri qi	25
+中标通知书	zhong biao tong zhi shu	24
+中博	zhong bo	23
+中博建	zhong bo jian	22
+中博建筑	zhong bo jian zhu	21
+中博建筑工程	zhong bo jian zhu gong cheng	20
+中博建筑工程公司	zhong bo jian zhu gong cheng gong si	19
+中博建筑公司	zhong bo jian zhu gong si	18
+中纺里	zhong fang li	17
+住房	zhu fang	15
+住房公积金	zhu fang gong ji jin	16
+朱玉宝	zhu yu bao	14
+专职安全员	zhuan zhi an quan yuan	13
+装饰部	zhuang shi bu	12
+装饰工程有限公司	zhuang shi gong cheng you xian gong si	11
+装饰装修	zhuang shi zhuang xiu	10
+装饰装修部	zhuang shi zhuang xiu bu	9
+资产负债表	zi chan fu zhai biao	8
+资料员证	zi liao yuan zheng	7
+资质	zi zhi	6
+资质变更页	zi zhi bian geng ye	5
+资质申请表	zi zhi shen qing biao	4
+总承包	zong cheng bao	3
+祖保立	zu bao li	2
+组织机构代码证	zu zhi ji gou dai ma zheng	1

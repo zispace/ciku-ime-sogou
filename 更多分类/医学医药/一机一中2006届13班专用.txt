@@ -1,0 +1,77 @@
+# 词库名称: 一机一中2006届13班专用
+# 词库分类: 外科
+# 词库描述: 包含全班人名,根据内蒙古高考信息网上的名单制作,尤其适用于本班群聊,如有遗漏欢迎补充
+# 词条样例: 曹国亮、崔鹏、樊静超、范文嘉、高传宏、孔祥宇
+# 解析词数: 70
+# 解析异常: 0
+
+曹	cao	69
+曹国亮	cao guo liang	70
+钞永强	chao yong qiang	68
+陈丝雨	chen si yu	67
+崔荔	cui li	66
+崔鹏	cui peng	65
+狄宇天	di yu tian	64
+董瑞	dong rui	63
+樊静超	fan jing chao	62
+范文嘉	fan wen jia	61
+范文利	fan wen li	60
+付德明	fu de ming	6
+高传宏	gao chuan hong	59
+高海军	gao hai jun	58
+苟宇	gou yu	57
+古冬青	gu dong qing	56
+郝书航	hao shu hang	55
+金泽蒙	jin ze meng	7
+康柳阳	kang liu yang	54
+孔祥宇	kong xiang yu	53
+李博程	li bo cheng	52
+李梦卉	li meng hui	51
+李晓宇	li xiao yu	4
+李峙屹	li zhi yi	50
+梁	liang	48
+梁立	liang li	49
+刘昊炜	liu hao wei	45
+刘玉炯	liu yu jiong	47
+刘志强	liu zhi qiang	46
+卢敏学	lu min xue	44
+娜仁托娅	na ren tuo ya	43
+潘轲	pan ke	42
+钱骁	qian xiao	41
+乔晓燕	qiao xiao yan	40
+任肖蓓	ren xiao bei	3
+石剑	shi jian	37
+史琦	shi qi	36
+石屹	shi yi	39
+石岳	shi yue	38
+宋凯洋	song kai yang	35
+苏丹	su dan	34
+陶佳睿	tao jia rui	33
+田琳	tian lin	32
+王贝	wang bei	2
+王瀚涛	wang han tao	27
+王念琪	wang nian qi	31
+王鹏	wang peng	30
+王绍瑜	wang shao yu	29
+王伟超	wang wei chao	28
+王啸峰	wang xiao feng	1
+王昱	wang yu	26
+魏照益	wei zhao yi	25
+武靖	wu jing	23
+武鑫	wu xin	22
+吴雄	wu xiong	24
+许舒敏	xu shu min	21
+杨飞	yang fei	20
+杨泽	yang ze	19
+张晨华	zhang chen hua	18
+张迪	zhang di	17
+张二明	zhang er ming	5
+张凯雯	zhang kai wen	16
+张立宏	zhang li hong	15
+张鹏	zhang peng	12
+张文超	zhang wen chao	14
+张兴发	zhang xing fa	13
+张媛	zhang yuan	10
+张郑国	zhang zheng guo	11
+赵思宇	zhao si yu	9
+朱峰	zhu feng	8

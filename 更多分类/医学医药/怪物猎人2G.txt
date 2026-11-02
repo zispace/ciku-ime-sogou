@@ -1,0 +1,252 @@
+# 词库名称: 怪物猎人2G
+# 词库分类: 外科
+# 词库描述: 包含2G中的武器，防具，任务，素材，物品，以及怪物名称的词库
+# 词条样例: 红跳王、臭屁猴、双刀、大剑、铳枪、狩猎笛
+# 解析词数: 245
+# 解析异常: 0
+
+阿尔豔	a er yan	84
+暗夜剑宵暗	an ye jian xiao an	24
+暗之黑龙剑暗	an zhi hei long jian an	31
+暗之翼爪刀	an zhi yi zhao dao	126
+拔刀角王	ba dao jiao wang	237
+拔刀术	ba dao shu	189
+霸剑	ba jian	4
+霸王剑黑帝裂棘	ba wang jian hei di lie ji	3
+白跳王	bai tiao wang	243
+搬运达人	ban yun da ren	165
+爆裂刀	bao lie dao	128
+爆裂刀改	bao lie dao gai	127
+崩剑天怒冰川	beng jian tian nu bing chuan	2
+冰洁弹	bing jie dan	218
+剥取名人	bo qu ming ren	207
+剥取铁人	bo qu tie ren	206
+捕获达人	bu huo da ren	157
+捕获名人	bu huo ming ren	159
+捕获上手	bu huo shang shou	158
+捕获用麻醉弹	bu huo yong ma zui dan	212
+布伦剑	bu lun jian	82
+布伦希尔德	bu lun xi er de	83
+苍剪刀	cang jian dao	38
+苍剑水龙	cang jian shui long	62
+苍珑之煌	cang long zhi huang	79
+苍刃剑水龙	cang ren jian shui long	61
+徹甲榴弾	che jia liu dan	224
+吃饱	chi bao	146
+赤纹刀	chi wen dao	43
+铳炮	chong pao	231
+铳枪	chong qiang	232
+臭屁猴	chou pi hou	239
+吹笛名人	chui di ming ren	139
+大锤	da chui	230
+大骨剑	da gu jian	91
+大鬼金棒	da gui jin bang	72
+大鬼金棒温罗	da gui jin bang wen luo	71
+大剑	da jian	233
+达人大剑	da ren da jian	22
+道具使用强化	dao ju shi yong qiang hua	154
+道具使用弱化	dao ju shi yong ruo hua	153
+砥石使用高速化	di shi shi yong gao su hua	191
+地图常备	di tu chang bei	169
+地图无效	di tu wu xiao	168
+地形伤害无效	di xing shang hai wu xiao	163
+电击弹	dian ji dan	219
+电龙电锯	dian long dian ju	112
+电龙电锯改	dian long dian ju gai	111
+钓鱼名人	diao yu ming ren	164
+胴系统倍加	dong xi tong bei jia	132
+毒弹	du dan	213
+毒王	du wang	51
+钝刀	dun dao	192
+钝足	dun zu	161
+恶灵的反复无常	e ling de fan fu wu chang	201
+恶魔的反复无常	e mo de fan fu wu chang	200
+反动	fan dong	208
+防御性能	fang yu xing neng	190
+防御者	fang yu zhe	105
+飞人	fei ren	162
+锋利度等级	feng li du deng ji	195
+封龙剑超灭一门	feng long jian chao mie yi men	35
+封龙剑灭一门	feng long jian mie yi men	36
+封龙剑真灭一门	feng long jian zhen mie yi men	34
+风蚀大剑	feng shi da jian	10
+腐大剑	fu da jian	18
+钢冰大剑	gang bing da jian	15
+钢冰大剑改	gang bing da jian gai	14
+钢壳守护	gang ke shou hu	197
+钢龙寒剑	gang long han jian	12
+钢龙之王气	gang long zhi wang qi	13
+钢铁之鄂	gang tie zhi e	28
+高级盗	gao ji dao	120
+根性	gen xing	171
+贯通弹	guan tong dan	225
+贯通矢	guan tong shi	186
+广域	guang yu	151
+广域化	guang yu hua	152
+鬼金棒	gui jin bang	73
+鬼人弹	gui ren dan	210
+国王炎王剑	guo wang yan wang jian	6
+合金死亡剃刀	he jin si wang ti dao	123
+合金剃刀	he jin ti dao	124
+黑带大剑	hei dai da jian	23
+黑剑	hei jian	33
+黑龙剑暗	hei long jian an	32
+轰大剑大王虎	hong da jian da wang hu	26
+轰大剑王虎	hong da jian wang hu	27
+轰断剑	hong duan jian	1
+红剪	hong jian	42
+红莲大剑	hong lian da jian	5
+红莲炎魄剑	hong lian yan po jian	25
+红跳王	hong tiao wang	242
+红豔女爵	hong yan nv jue	85
+红翼	hong yi	47
+煌剑雄火龙	huang jian xiong huo long	44
+黄金猫	huang jin mao	106
+回避性能	hui bi xing neng	181
+回复弹	hui fu dan	216
+火势场力	huo shi chang li	180
+火碎断	huo sui duan	116
+火碎斩	huo sui zhan	117
+火炎弹	huo yan dan	221
+吉克琳达	ji ke lin da	87
+集中	ji zhong	173
+捡起来吃	jian qi lai chi	147
+角龙剑混沌	jiao long jian hun dun	66
+角王剑	jiao wang jian	65
+精灵的反复无常	jing ling de fan fu wu chang	203
+精灵之气息	jing ling zhi qi xi	204
+巨骨刀	ju gu dao	93
+巨骨刀改	ju gu dao gai	92
+巨剑	ju jian	131
+巨剪	ju jian	41
+巨剑改	ju jian gai	130
+巨剑进	ju jian jin	129
+巨神之碑文	ju shen zhi bei wen	8
+巨象	ju xiang	90
+巨象改	ju xiang gai	89
+烤肉名人	kao rou ming ren	141
+烤鱼装	kao yu zhuang	238
+快食者	kuai shi zhe	145
+狂暴大剑	kuang bao da jian	103
+扩散弹	kuo san dan	222
+扩散矢	kuo san shi	185
+蓝色钳刃	lan se qian ren	39
+蓝色之刃	lan se zhi ren	45
+狼刀鸟	lang dao niao	50
+狼刀凶	lang dao xiong	48
+冷冻金枪鱼	leng dong jin qiang yu	20
+冷冻金枪鱼改	leng dong jin qiang yu gai	19
+利刃	li ren	193
+炼金术	lian jin shu	136
+连射矢	lian she shi	187
+镰蟹大剑	lian xie da jian	40
+灵鹤大剑	ling he da jian	122
+灵鹤大剑改	ling he da jian gai	121
+流剑水龙	liu jian shui long	60
+流刃剑水龙	liu ren jian shui long	59
+龙之鄂	long zhi e	75
+麻痹弹	ma bi dan	214
+慢食者	man shi zhe	144
+猫厨	mao chu	178
+猫的爱神	mao de ai shen	107
+猫火	mao huo	179
+猫之魂	mao zhi hun	110
+猫之足	mao zhi zu	108
+眠坚赞托马	mian jian zan tuo ma	54
+灭龙弹	mie long dan	217
+墓志铭	mu zhi ming	9
+逆鳞	ni lin	170
+炮术师	pao shu shi	175
+炮术王	pao shu wang	176
+片手	pian shou	236
+齐格蒙大剑	qi ge meng da jian	81
+强者大剑	qiang zhe da jian	21
+青龙刀狼	qing long dao lang	49
+轻弩	qing nu	228
+染色弹	ran se dan	211
+散弾	san dan	223
+哨兵	shao bing	104
+蛇剑白蛇	she jian bai she	99
+蛇剑大蛇	she jian da she	96
+蛇剑毒蛾	she jian du e	95
+蛇剑毒蛇	she jian du she	94
+蛇剑黄金牙	she jian huang jin ya	97
+蛇剑银牙	she jian yin ya	98
+神的反复无常	shen de fan fu wu chang	202
+审判之斧	shen pan zhi fu	100
+神之气息	shen zhi qi xi	205
+狩猎笛	shou lie di	229
+属性攻击强化	shu xing gong ji qiang hua	182
+双刀	shuang dao	235
+双角豪剑	shuang jiao hao jian	67
+双雄钩爪刀	shuang xiong gou zhao dao	125
+水冷弹	shui leng dan	220
+睡眠弹	shui mian dan	215
+死灵	si ling	53
+死灵改	si ling gai	52
+死刑之斧	si xing zhi fu	78
+死刑之斧改	si xing zhi fu gai	77
+速食	su shi	143
+随从猫	sui cong mao	133
+太刀	tai dao	234
+探知	tan zhi	166
+体力恢复道具强化	ti li hui fu dao ju qiang hua	156
+体力恢复道具弱化	ti li hui fu dao ju ruo hua	155
+体术	ti shu	199
+天罚	tian fa	118
+调和成功率	tiao he cheng gong lv	138
+跳跳	tiao tiao	240
+跳跳王	tiao tiao wang	241
+通常弹	tong chang dan	226
+投掷技术	tou zhi ji shu	150
+屠龙刀	tu long dao	37
+托托斯水之刃	tuo tuo si shui zhi ren	63
+瓦尔象之刃	wa er xiang zhi ren	88
+霞皮守护	xia pi shou hu	198
+仙后巨剑	xian hou ju jian	86
+陷阱大师	xian jing da shi	160
+仙王巨剑	xian wang ju jian	80
+小轰	xiao hong	244
+小轰爬爬	xiao hong pa pa	245
+心配性	xin pei xing	177
+猩红大剑	xing hong da jian	102
+雄火龙炎剑	xiong huo long yan jian	46
+锈大剑	xiu da jian	17
+炎鳞守护	yan lin shou hu	196
+炎王剑	yan wang jian	7
+严重风化的大剑	yan zhong feng hua de da jian	11
+业物	ye wu	194
+硬化弹	ying hua dan	209
+英雄欢息	ying xiong huan xi	119
+优雅者	you ya zhe	142
+鱼鳍剑	yu qi jian	64
+远古之刃	yuan gu zhi ren	16
+杂念	za nian	172
+炸弹	zha dan	149
+炸弹人	zha dan ren	148
+砦蟹大剑	zhai xie da jian	115
+砦蟹巨剑	zhai xie ju jian	114
+砦蟹之鼇	zhai xie zhi ao	113
+战斗猫知道	zhan dou mao zhi dao	134
+战斗猫指导与交流	zhan dou mao zhi dao yu jiao liu	135
+战戟	zhan ji	101
+斩首刀雏	zhan shou dao chu	58
+斩首刀大军鸡	zhan shou dao da jun ji	56
+斩首刀鸡	zhan shou dao ji	57
+爪剑	zhao jian	55
+召雷剑麒麟	zhao lei jian qi lin	70
+召雷剑麒麟帝	zhao lei jian qi lin di	68
+召雷剑麒麟王	zhao lei jian qi lin wang	69
+真打	zhen da	188
+真龙之鄂	zhen long zhi e	74
+执行人大斧	zhi xing ren da fu	76
+重弩	zhong nu	227
+状态异常攻击强化	zhuang tai yi chang gong ji qiang hua	183
+装填数	zhuang tian shu	174
+准星漂移	zhun xing piao yi	184
+自称烤肉名人	zi cheng kao rou ming ren	140
+自动标示	zi dong biao shi	167
+祖龙剑光	zu long jian guang	30
+祖龙圣剑	zu long sheng jian	29
+诅咒	zu zhou	109
+最大弹数生产	zui da dan shu sheng chan	137

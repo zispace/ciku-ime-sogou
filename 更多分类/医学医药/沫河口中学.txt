@@ -1,0 +1,60 @@
+# 词库名称: 沫河口中学
+# 词库分类: 外科
+# 词库描述: 教师、学生名单
+# 词条样例: 沈永成、欧家孟、孙家双、杨兵、窦小三
+# 解析词数: 53
+# 解析异常: 0
+
+曹道义	cao dao yi	43
+陈德红	chen de hong	14
+陈兰玲	chen lan ling	39
+陈林华	chen lin hua	21
+陈明明	chen ming ming	38
+单善	dan shan	3
+窦小三	dou xiao san	45
+范红玲	fan hong ling	19
+高翠荣	gao cui rong	30
+高联	gao lian	28
+高士路	gao shi lu	49
+顾宗根	gu zong gen	22
+韩增举	han zeng ju	16
+洪李丽	hong li li	7
+黄国锋	huang guo feng	11
+郏振楠	jia zhen nan	20
+蒋永	jiang yong	23
+李红	li hong	2
+林成君	lin cheng jun	31
+陆开国	lu kai guo	27
+吕庆凤	lv qing feng	24
+欧斗	ou dou	51
+欧家孟	ou jia meng	52
+欧琳	ou lin	15
+奇才	qi cai	29
+钱磊	qian lei	5
+乔华梅	qiao hua mei	13
+乔文赵	qiao wen zhao	25
+沈美娴	shen mei xian	18
+沈少礼	shen shao li	17
+沈文良	shen wen liang	32
+沈永成	shen yong cheng	37
+沈振兴	shen zhen xing	42
+宋国问	song guo wen	34
+宋祖仕	song zu shi	6
+孙家双	sun jia shuang	48
+万国银	wan guo yin	8
+万满意	wan man yi	12
+王德进	wang de jin	50
+王亚球	wang ya qiu	44
+杨兵	yang bing	35
+杨敬叶	yang jing ye	36
+杨琳	yang lin	9
+杨现刚	yang xian gang	47
+杨绪翠	yang xu cui	40
+张安邦	zhang an bang	41
+张方贵	zhang fang gui	1
+张扬	zhang yang	4
+赵延宝	zhao yan bao	10
+郑从祥	zheng cong xiang	33
+郑运利	zheng yun li	46
+周广彩	zhou guang cai	53
+周广站	zhou guang zhan	26

@@ -1,0 +1,90 @@
+# 词库名称: 药品用法
+# 词库分类: 农医类
+# 词库描述: 药品的基本用法
+# 词条样例: 口服、肌内注射、皮下注射、动脉注射、痛点注射
+# 解析词数: 83
+# 解析异常: 0
+
+半球后注射	ban qiu hou zhu she	12
+鼻腔冲洗	bi qiang chong xi	45
+表面麻醉	biao mian ma zui	57
+玻璃体注射	bo li ti zhu she	70
+掺洒疮面	chan sa chuang mian	39
+冲服	chong fu	64
+冲管用	chong guan yong	0
+吹喉	chui hou	34
+滴鼻	di bi	48
+滴耳	di er	46
+滴双眼	di shuang yan	32
+滴眼	di yan	4
+滴右眼	di you yan	49
+滴左眼	di zuo yan	35
+动脉注射	dong mai zhu she	75
+肺段灌洗	fei duan guan xi	7
+呋喃西林细眼	fu nan xi lin xi yan	17
+腹腔灌注	fu qiang guan zhu	26
+肛注	gang zhu	65535
+宫颈注射	gong jing zhu she	21
+灌肠	guan chang	50
+含化	han hua	61
+后房注射	hou fang zhu she	71
+后服	hou fu	37
+肌内注射	ji nei zhu she	82
+煎服	jian fu	42
+结膜下注射	jie mo xia zhu she	73
+浸润注射	jin run zhu she	65
+静脉滴注	jing mai di zhu	81
+静脉输液泵	jing mai shu ye beng	11
+静脉注射	jing mai zhu she	80
+局部麻醉	ju bu ma zui	31
+局部喷雾	ju bu pen wu	54
+局部湿敷	ju bu shi fu	22
+局部注射	ju bu zhu she	67
+咀嚼服	ju jue fu	63
+口服	kou fu	83
+泪道冲洗	lei dao chong xi	18
+另包	ling bao	36
+留置针封管	liu zhi zhen feng guan	9
+粘膜下注射	nian mo xia zhu she	74
+膀胱冲洗	pang guang chong xi	15
+膀胱灌注	pang guang guan zhu	13
+喷鼻	pen bi	3
+皮肤划痕	pi fu hua hen	78
+皮内注射	pi nei zhu she	77
+皮试	pi shi	79
+皮下包埋	pi xia bao mai	52
+皮下注射	pi xia zhu she	76
+气道灌注	qi dao guan zhu	16
+其他	qi ta	5
+前房注射	qian fang zhu she	72
+球后注射	qiu hou zhu she	69
+球周注射	qiu zhou zhu she	68
+少量频饮	shao liang pin yin	41
+湿敷	shi fu	56
+漱口	shu kou	60
+输卵管通水	shu luan guan tong shui	28
+输卵管造影	shu luan guan zao ying	27
+术中用	shu zhong yong	6
+水煎服	shui jian fu	1
+水外用	shui wai yong	25
+痛点注射	tong dian zhu she	66
+涂患眼	tu huan yan	2
+脱敏注射	tuo min zhu she	33
+外擦患处	wai ca huan chu	24
+外耳道冲洗	wai er dao chong xi	47
+外敷	wai fu	40
+外洗患处	wai xi huan chu	23
+外用给药	wai yong gei yao	53
+胃管注入	wei guan zhu ru	10
+雾化吸入	wu hua xi ru	58
+洗耳	xi er	29
+吸入	xi ru	59
+洗胃	xi wei	51
+先煎	xian jian	38
+咽喉部冲洗	yan hou bu chong xi	8
+羊膜腔内注射	yang mo qiang nei zhu she	14
+阴道擦洗	yin dao ca xi	30
+阴道冲洗	yin dao chong xi	43
+阴道给药	yin dao gei yao	44
+粘贴	zhan tie	55
+直肠给药	zhi chang gei yao	62

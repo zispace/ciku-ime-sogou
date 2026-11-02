@@ -1,0 +1,62 @@
+# 词库名称: 人体肌肉名称
+# 词库分类: 基础医学
+# 词库描述: 常见肌肉名称
+# 词条样例: 菱形肌、腹直肌、盆底肌、冈上肌、大圆肌、肩胛下肌
+# 解析词数: 55
+# 解析异常: 0
+
+半腱肌	ban jian ji	16
+半膜肌	ban mo ji	15
+背阔肌	bei kuo ji	55
+比目鱼肌	bi mu yu ji	4
+长收肌	chang shou ji	13
+耻骨肌	chi gu ji	14
+大收肌	da shou ji	11
+大圆肌	da yuan ji	39
+短收肌	duan shou ji	12
+腓肠肌	fei chang ji	5
+腓骨长肌	fei gu chang ji	2
+腓骨短肌	fei gu duan ji	1
+缝匠肌	feng jiang ji	18
+腹横肌	fu heng ji	46
+腹内斜肌	fu nei xie ji	47
+腹外斜肌	fu wai xie ji	48
+腹直肌	fu zhi ji	45
+冈上肌	gang shang ji	42
+冈下肌	gang xia ji	41
+肱二头肌	gong er tou ji	37
+肱肌	gong ji	36
+肱三头肌	gong san tou ji	34
+股薄肌	gu bo ji	10
+股二头肌	gu er tou ji	17
+骨间肌	gu jian ji	28
+股内侧肌	gu nei ce ji	19
+股四头肌	gu si tou ji	21
+股直肌	gu zhi ji	20
+喙肱肌	hui gong ji	35
+肩胛提肌	jian jia ti ji	54
+肩胛下肌	jian jia xia ji	38
+胫骨前肌	jing gu qian ji	9
+阔筋膜张肌	kuo jin mo zhang ji	26
+肋间内肌	lei jian nei ji	50
+肋间外肌	lei jian wai ji	49
+梨状肌	li zhuang ji	22
+菱形肌	ling xing ji	53
+踇长伸肌	mu chang shen ji	8
+盆底肌	pen di ji	44
+髂腰肌	qia yao ji	27
+桡侧腕长伸肌	rao ce wan chang shen ji	31
+桡侧腕屈肌	rao ce wan qu ji	33
+三角肌	san jiao ji	43
+竖脊肌	shu ji ji	52
+臀大肌	tun da ji	25
+臀小肌	tun xiao ji	23
+臀中肌	tun zhong ji	24
+小腿三头肌	xiao tui san tou ji	6
+小圆肌	xiao yuan ji	40
+胸大肌	xiong da ji	51
+蚓状肌	yin zhuang ji	29
+趾长屈肌	zhi chang qu ji	3
+趾长伸肌	zhi chang shen ji	7
+指浅屈肌	zhi qian qu ji	32
+指伸肌	zhi shen ji	30

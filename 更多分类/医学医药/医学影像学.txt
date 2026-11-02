@@ -1,0 +1,100 @@
+# 词库名称: 医学影像学
+# 词库分类: 农医类
+# 词库描述: 医学影像学细胞词库
+# 词条样例: 造影剂、影像、影像学、超声、核素
+# 解析词数: 93
+# 解析异常: 0
+
+表面遮盖显示	biao mian zhe gai xian shi	19
+波谱	bo pu	40
+彩色多普勒	cai se duo pu le	68
+彩色多普勒能量图	cai se duo pu le neng liang tu	7
+彩色多普勒血流显像	cai se duo pu le xue liu xian xiang	10
+层面	ceng mian	60
+超声	chao sheng	82
+超声成像	chao sheng cheng xiang	24
+超声内镜	chao sheng nei jing	5
+超声心动图	chao sheng xin dong tu	1
+超声诊断学	chao sheng zhen duan xue	35
+成像	cheng xiang	92
+弛豫	chi yu	51
+重建	chong jian	64
+窗宽	chuang kuan	75
+窗位	chuang wei	74
+磁共振	ci gong zhen	93
+磁共振成像	ci gong zhen cheng xiang	25
+磁源成像	ci yuan cheng xiang	30
+单光子发射体层显像	dan guang zi fa she ti ceng xian xiang	21
+等信号	deng xin hao	47
+低回声	di hui sheng	37
+低信号	di xin hao	48
+电影显示	dian ying xian shi	59
+断层	duan ceng	91
+对比剂	dui bi ji	87
+多平面重建	duo ping mian chong jian	58
+多普勒	duo pu le	69
+多普勒频移效应	duo pu le pin yi xiao ying	11
+发射体层显像	fa she ti ceng xian xiang	22
+反转恢复	fan zhuan hui fu	45
+放射诊断学	fang she zhen duan xue	78
+仿真内镜	fang zhen nei jing	56
+肺结节分析技术	fei jie jie fen xi ji shu	18
+分辨力	fen bian li	62
+分子影像学	fen zi ying xiang xue	31
+高回声	gao hui sheng	38
+高信号	gao xin hao	49
+骨密度分析技术	gu mi du fen xi ji shu	17
+灌注加权成像	guan zhu jia quan cheng xiang	42
+核素	he su	81
+核素显像	he su xian xiang	23
+核医学	he yi xue	32
+黑化度	hei hua du	73
+灰度	hui du	77
+灰阶	hui jie	76
+混杂信号	hun za xin hao	14
+计算机体层成像	ji suan ji ti ceng cheng xiang	26
+加权	jia quan	50
+介入	jie ru	34
+介入医学	jie ru yi xue	33
+扩散加权成像	kuo san jia quan cheng xiang	41
+连续波多普勒	lian xu bo duo pu le	9
+伦琴	lun qin	27
+脉冲式多普勒	mai chong shi duo pu le	66
+频谱多普勒	pin pu duo pu le	67
+平面回波	ping mian hui bo	44
+平扫	ping sao	90
+腔内超声	qiang nei chao sheng	6
+球管	qiu guan	71
+曲面重建	qu mian chong jian	57
+容积再现技术	rong ji zai xian ji shu	53
+三维超声成像	san wei chao sheng cheng xiang	3
+三维容积显示技术	san wei rong ji xian shi ji shu	15
+声学造影	sheng xue zao ying	4
+实时成像	shi shi cheng xiang	70
+实时灰阶二维超声断面图	shi shi hui jie er wei chao sheng duan mian tu	2
+数字化	shu zi hua	63
+顺磁性	shun ci xing	86
+体层	ti ceng	80
+图像存档与传输系统	tu xiang cun dang yu chuan shu xi tong	29
+无回声	wu hui sheng	12
+显像	xian xiang	79
+心脏分析技术	xin zang fen xi ji shu	16
+血管造影	xue guan zao ying	43
+血流显像	xue liu xian xiang	65
+阳极效应	yang ji xiao ying	72
+医学影像学	yi xue ying xiang xue	84
+抑脂	yi zhi	13
+影像	ying xiang	85
+影像学	ying xiang xue	83
+影像诊断学	ying xiang zhen duan xue	36
+远程放射学	yuan cheng fang she xue	28
+造影剂	zao ying ji	88
+增强	zeng qiang	89
+正电子发射体层显像	zheng dian zi fa she ti ceng xian xiang	20
+脂肪抑制	zhi fang yi zhi	39
+轴位	zhou wei	61
+自旋回波	zi xuan hui bo	46
+组织多普勒成像	zu zhi duo pu le cheng xiang	8
+组织透明投影	zu zhi tou ming tou ying	52
+最大强度投影	zui da qiang du tou ying	54
+最小强度投影	zui xiao qiang du tou ying	55

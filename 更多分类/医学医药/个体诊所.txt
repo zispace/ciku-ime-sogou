@@ -1,0 +1,94 @@
+# 词库名称: 个体诊所
+# 词库分类: 外科
+# 词库描述: 个体诊所
+# 词条样例: 戴相彧口腔诊所、建屏妇科诊所、仪征博爱门诊部、芝芳内科诊所、春华皮肤科诊所、佩琳内儿科诊所
+# 解析词数: 87
+# 解析异常: 0
+
+包生朝	bao sheng chao	30
+包生朝利民内科诊所	bao sheng chao li min nei ke zhen suo	87
+卞永浩	bian yong hao	15
+曹志荣	cao zhi rong	29
+曹志荣口腔诊所	cao zhi rong kou qiang zhen suo	86
+长江路号	chang jiang lu hao	54
+陈集丁桥村大桥组号	chen ji ding qiao cun da qiao zu hao	33
+陈集街道	chen ji jie dao	53
+春华皮肤科诊所	chun hua pi fu ke zhen suo	70
+戴相彧	dai xiang yu	27
+戴相彧口腔诊所	dai xiang yu kou qiang zhen suo	84
+德玉内科诊所	de yu nei ke zhen suo	60
+董长庚	dong chang geng	28
+董长庚鼓楼皮肤科诊所	dong chang geng gu lou pi fu ke zhen suo	85
+渡江路号	du jiang lu hao	56
+工农北路号	gong nong bei lu hao	48
+鼓楼西路号	gu lou xi lu hao	55
+顾振刚	gu zhen gang	11
+胡江英	hu jiang ying	23
+胡江英鼓楼口腔诊所	hu jiang ying gu lou kou qiang zhen suo	80
+焕之口腔诊所	huan zhi kou qiang zhen suo	82
+黄国喜	huang guo xi	17
+建屏妇科诊所	jian ping fu ke zhen suo	77
+蒋玉成	jiang yu cheng	21
+解放东路号组团村区室	jie fang dong lu hao zu tuan cun qu shi	39
+雎良峰	ju liang feng	18
+李传胜	li chuan sheng	24
+李传胜康复口腔诊所	li chuan sheng kang fu kou qiang zhen suo	81
+李春华	li chun hua	13
+李名奎明葵外科诊所	li ming kui ming kui wai ke zhen suo	57
+良峰中医诊所	liang feng zhong yi zhen suo	75
+凌焕之	ling huan zhi	25
+刘集镇古井街道西首	liu ji zhen gu jing jie dao xi shou	49
+孟小进	meng xiao jin	10
+孟小进恒嘉口腔诊所	meng xiao jin heng jia kou qiang zhen suo	67
+潘桂英	pan gui ying	5
+潘桂英便民内科诊所	pan gui ying bian min nei ke zhen suo	62
+佩琳内儿科诊所	pei lin nei er ke zhen suo	69
+朴席街道	pu xi jie dao	51
+人民街号明	ren min jie hao ming	52
+任明伦	ren ming lun	2
+任明伦福康外科诊所	ren ming lun fu kang wai ke zhen suo	59
+哨口巷号	shao kou xiang hao	45
+田建屏	tian jian ping	20
+田文	tian wen	22
+田文口腔诊所	tian wen kou qiang zhen suo	79
+佟佩琳	tong pei lin	12
+万年集贸市场内街道	wan nian ji mao shi chang nei jie dao	44
+王根琪	wang gen qi	4
+王根琪诚信内科诊所	wang gen qi cheng xin nei ke zhen suo	61
+王金偏	wang jin pian	7
+魏声伦	wei sheng lun	14
+魏声伦内科诊所	wei sheng lun nei ke zhen suo	71
+吴序源	wu xu yuan	8
+吴序源仁济内科诊所	wu xu yuan ren ji nei ke zhen suo	65
+伍寅	wu yin	19
+伍寅牙科诊所	wu yin ya ke zhen suo	76
+谢芝芳	xie zhi fang	16
+新城建邺小区	xin cheng jian ye xiao qu	31
+新城镇三将村石桥组号	xin cheng zhen san jiang cun shi qiao zu hao	40
+新集镇环东路号	xin ji zhen huan dong lu hao	34
+新集镇张集街道	xin ji zhen zhang ji jie dao	47
+徐锦胜	xu jin sheng	9
+徐锦胜弘桥内科诊所	xu jin sheng hong qiao nei ke zhen suo	66
+沿山河东路	yan shan he dong lu	37
+杨桂兰	yang gui lan	1
+杨桂兰建邺内科门诊	yang gui lan jian ye nei ke men zhen	58
+扬子西路号	yang zi xi lu hao	35
+叶加琴	ye jia qin	26
+叶加琴健美口腔诊所	ye jia qin jian mei kou qiang zhen suo	83
+仪征博爱门诊部	yi zheng bo ai men zhen bu	74
+仪征中山门诊部	yi zheng zhong shan men zhen bu	64
+永浩外科诊所	yong hao wai ke zhen suo	72
+玉成外科诊所	yu cheng wai ke zhen suo	78
+余学文	yu xue wen	6
+余学文仁爱内科诊所	yu xue wen ren ai nei ke zhen suo	63
+张德玉	zhang de yu	3
+振刚内科诊所	zhen gang nei ke zhen suo	68
+真州东路	zhen zhou dong lu	36
+真州东路号楼	zhen zhou dong lu hao lou	46
+真州万年菜场西侧	zhen zhou wan nian cai chang xi ce	32
+真州镇弘桥路	zhen zhou zhen hong qiao lu	38
+真州镇浦西路号	zhen zhou zhen pu xi lu hao	50
+真州镇前进路号	zhen zhou zhen qian jin lu hao	41
+真州镇胥浦沿河二村	zhen zhou zhen xu pu yan he er cun	42
+真州镇佐安村十西组	zhen zhou zhen zuo an cun shi xi zu	43
+芝芳内科诊所	zhi fang nei ke zhen suo	73

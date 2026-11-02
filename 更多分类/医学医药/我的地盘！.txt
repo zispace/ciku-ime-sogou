@@ -1,0 +1,354 @@
+# 词库名称: 我的地盘！
+# 词库分类: 农医类
+# 词库描述: 我的工作积累！
+# 词条样例: 安徽粮食批发交易市场、昌吉州粮油公司、车皮号、陈小林、成都惠凯物流公司
+# 解析词数: 347
+# 解析异常: 0
+
+安徽粮食批发交易市场	an hui liang shi pi fa jiao yi shi chang	346
+巴彦淖尔众储公司	ba yan nao er zhong chu gong si	347
+白内膜加厚	bai nei mo jia hou	345
+磅单	bang dan	344
+磅单号	bang dan hao	343
+编织袋	bian zhi dai	342
+补磅差	bu bang cha	341
+采购部	cai gou bu	340
+菜粕两佰型	cai po liang bai xing	339
+昌吉州粮油公司	chang ji zhou liang you gong si	338
+车皮号	che pi hao	337
+陈小林	chen xiao lin	336
+陈晓玲	chen xiao ling	335
+成都阜康贸易有限公司	cheng du fu kang mao yi you xian gong si	334
+成都阜康饲料经营部	cheng du fu kang si liao jing ying bu	333
+成都华高药业有限公司	cheng du hua gao yao ye you xian gong si	332
+成都惠凯物流公司	cheng du hui kai wu liu gong si	331
+成都金意饲料油脂有限公司	cheng du jin yi si liao you zhi you xian gong si	330
+成都巨鹏商贸有限责任公司	cheng du ju peng shang mao you xian ze ren gong si	329
+成都聚源粮油	cheng du ju yuan liang you	328
+成都聚源粮油有限公司	cheng du ju yuan liang you you xian gong si	327
+成都康贝尔饲料有限公司	cheng du kang bei er si liao you xian gong si	326
+成都沐华科技	cheng du mu hua ke ji	325
+成都农心饲料有限公司	cheng du nong xin si liao you xian gong si	324
+成都三旺农牧股份有限公司	cheng du san wang nong mu gu fen you xian gong si	323
+成都仕昌	cheng du shi chang	322
+成都仕昌生物化工发展有限公司	cheng du shi chang sheng wu hua gong fa zhan you xian gong si	321
+成都市粮油储备有限责任公司	cheng du shi liang you chu bei you xian ze ren gong si	320
+成都市温江区鸡鸣骨粉厂	cheng du shi wen jiang qu ji ming gu fen chang	319
+成都市新津呈祥油脂食品厂	cheng du shi xin jin cheng xiang you zhi shi pin chang	318
+成都市新津三业塑料彩印包装厂	cheng du shi xin jin san ye su liao cai yin bao zhuang chang	317
+成都市新津中兴粮油有限公司	cheng du shi xin jin zhong xing liang you you xian gong si	316
+成都腾达世纪贸易有限公司	cheng du teng da shi ji mao yi you xian gong si	315
+成都新康良贸易有限责任公司	cheng du xin kang liang mao yi you xian ze ren gong si	314
+成都怡丰行饲料有限公司	cheng du yi feng xing si liao you xian gong si	313
+成都振西饲料厂	cheng du zhen xi si liao chang	312
+呈祥油脂	cheng xiang you zhi	311
+承运车号	cheng yun che hao	310
+重庆三旺	chong qing san wang	3
+重庆新涪	chong qing xin fu	2
+冲预付	chong yu fu	309
+畜科饲料	chu ke si liao	37
+川恒化工	chuan heng hua gong	308
+川西制药	chuan xi zhi yao	307
+川西制药股份有限公司彭山水泥包装厂	chuan xi zhi yao gu fen you xian gong si peng shan shui ni bao zhuang chang	306
+川浙合作工业园区管理委员会	chuan zhe he zuo gong ye yuan qu guan li wei yuan hui	305
+次粉	ci fen	304
+粗蛋白	cu dan bai	303
+大安市润达粮油经贸有限公司	da an shi run da liang you jing mao you xian gong si	302
+大豆浓缩蛋白	da dou nong suo dan bai	301
+大海粮油	da hai liang you	300
+大海粮油工业防城港有限公司	da hai liang you gong ye fang cheng gang you xian gong si	299
+大宗原料	da zong yuan liao	298
+蛋氨酸	dan an suan	297
+蛋白含量	dan bai han liang	296
+到厂价	dao chang jia	295
+到站价	dao zhan jia	294
+德固赛	de gu sai	293
+德固赛中国投资有限公司	de gu sai zhong guo tou zi you xian gong si	292
+订单号	ding dan hao	290
+动物科技学院	dong wu ke ji xue yuan	289
+动物遗传	dong wu yi chuan	288
+豆粕	dou po	286
+都江堰市蒲阳重钙厂	du jiang yan shi pu yang zhong gai chang	287
+杜丽敏	du li min	285
+杜良红	du liang hong	284
+对方出库数量	dui fang chu ku shu liang	283
+发票	fa piao	282
+分批结算	fen pi jie suan	281
+付款后下欠	fu kuan hou xia qian	280
+付鹏飞	fu peng fei	279
+富强	fu qiang	278
+甘肃白银三旺	gan su bai yin san wang	277
+甘肃天水圆明翔商贸有限责任公司	gan su tian shui yuan ming xiang shang mao you xian ze ren gong si	276
+港口价	gang kou jia	275
+藁城	gao cheng	274
+藁城农副产品经营部	gao cheng nong fu chan pin jing ying bu	273
+藁城市藁梅路军	gao cheng shi gao mei lu jun	272
+藁城市藁梅路军平麸皮厂	gao cheng shi gao mei lu jun ping fu pi chang	271
+葛根庙站	ge gen miao zhan	270
+根据合同规定	gen ju he tong gui ding	269
+根据合同要求千分之三以内损耗由我方承担	gen ju he tong yao qiu qian fen zhi san yi nei sun hao you wo fang cheng dan	268
+股份有限公司	gu fen you xian gong si	267
+关联订单	guan lian ding dan	266
+广汉家乐	guang han jia le	265
+广汉市洪都实业有限公司	guang han shi hong du shi ye you xian gong si	264
+广汉市家乐粮油食品公司	guang han shi jia le liang you shi pin gong si	263
+广汉市家乐粮油食品有限公司	guang han shi jia le liang you shi pin you xian gong si	262
+桂德新	gui de xin	260
+贵公司应退余款	gui gong si ying tui yu kuan	261
+含粉率	han fen lv	259
+杭州杭亿贸易	hang zhou hang yi mao yi	258
+杭州杭亿贸易有限公司	hang zhou hang yi mao yi you xian gong si	257
+鹤壁市立	he bi shi li	247
+鹤壁市立世蛋白质饲料有限公司	he bi shi li shi dan bai zhi si liao you xian gong si	246
+禾丰粮油	he feng liang you	256
+合计调账金额	he ji tiao zhang jin e	255
+合同补充协议	he tong bu chong xie yi	254
+合同单价	he tong dan jia	253
+合同号为	he tong hao wei	252
+合同金额	he tong jin e	251
+合同签订时间	he tong qian ding shi jian	250
+合同要求按对方出库数量结算	he tong yao qiu an dui fang chu ku shu liang jie suan	248
+合同执行情况	he tong zhi xing qing kuang	249
+恒泰	heng tai	245
+胡昌明	hu chang ming	244
+胡志云	hu zhi yun	243
+黄曲霉素	huang qu mei su	242
+黄松弟	huang song di	241
+黄燕群	huang yan qun	240
+黄玉梅	huang yu mei	239
+惠凯物流	hui kai wu liu	238
+吉林金来米业	ji lin jin lai mi ye	237
+吉林省金来米业有限公司	ji lin sheng jin lai mi ye you xian gong si	236
+嘉木斯	jia mu si	235
+简阳市星火彩印厂	jian yang shi xing huo cai yin chang	234
+江志明	jiang zhi ming	233
+结算单号码	jie suan dan hao ma	232
+结算单价	jie suan dan jia	231
+结算单与发票关联	jie suan dan yu fa piao guan lian	230
+结算吨位	jie suan dun wei	229
+结算金额	jie suan jin e	228
+金稻粮食购销有限责任公司彭山青龙分公司	jin dao liang shi gou xiao you xian ze ren gong si peng shan qing long fen gong si	227
+金光食品	jin guang shi pin	226
+金光食品宁波有限公司	jin guang shi pin ning bo you xian gong si	225
+金来米业	jin lai mi ye	224
+金意饲料油脂	jin yi si liao you zhi	223
+金鹰实业	jin ying shi ye	222
+金鹰实业有限公司	jin ying shi ye you xian gong si	221
+泾阳县粮油议购议销商行	jing yang xian liang you yi gou yi xiao shang hang	220
+巨鹏商贸	ju peng shang mao	219
+巨鹏商贸有限责任公司	ju peng shang mao you xian ze ren gong si	218
+君平团结白泥厂	jun ping tuan jie bai ni chang	217
+开户银行	kai hu yin hang	216
+扣磅差	kou bang cha	215
+扣价处理	kou jia chu li	214
+扣水	kou shui	213
+李顺斌	li shun bin	212
+梁建明	liang jian ming	211
+粮食储备库	liang shi chu bei ku	210
+料精骨粒	liao jing gu li	208
+廖志刚	liao zhi gang	209
+临河乐丰	lin he le feng	207
+磷酸二氢钙	lin suan er qing gai	206
+磷酸氢钙	lin suan qing gai	205
+刘福康	liu fu kang	204
+柳河县柳俐粮油有限公司	liu he xian liu li liang you you xian gong si	201
+刘曙光	liu shu guang	203
+刘武高	liu wu gao	202
+龙蟒集团	long mang ji tuan	200
+陆文全	lu wen quan	199
+罗奕东	luo yi dong	195
+绿岛油脂	lv dao you zhi	198
+氯化胆碱	lv hua dan jian	196
+绿清香	lv qing xiang	197
+麦麸	mai fu	194
+梅河口市阜康酒精有限责任公司饲料分公司	mei he kou shi fu kang jiu jing you xian ze ren gong si si liao fen gong si	189
+眉山东坡区国凤饲料厂	mei shan dong po qu guo feng si liao chang	193
+眉山国凤	mei shan guo feng	192
+眉山嘉泰	mei shan jia tai	191
+眉山枘鑫	mei shan rui xin	190
+棉粕	mian po	187
+绵阳市绿清香植物油脂有限责任公司	mian yang shi lv qing xiang zhi wu you zhi you xian ze ren gong si	188
+木薯糟	mu shu zao	186
+南京瑞美	nan jing rui mei	182
+南京瑞美贸易有限公司	nan jing rui mei mao yi you xian gong si	181
+南浦站	nan pu zhan	180
+内蒙古良储粮油购销有限责任公司	nei meng gu liang chu liang you gou xiao you xian ze ren gong si	185
+内蒙古自治区	nei meng gu zi zhi qu	184
+内膜袋	nei mo dai	183
+宁波北	ning bo bei	179
+柠檬黄	ning meng huang	178
+农行新津县支行	nong hang xin jin xian zhi hang	177
+呕吐霉素	ou tu mei su	176
+派车单	pai che dan	175
+膨化大豆	peng hua da dou	170
+彭山川龙	peng shan chuan long	174
+彭山锦荣	peng shan jin rong	173
+彭山锦荣实业有限公司	peng shan jin rong shi ye you xian gong si	172
+彭山县川龙粮油销售部	peng shan xian chuan long liang you xiao shou bu	171
+啤酒糟	pi jiu zao	169
+蒲阳重钙	pu yang zhong gai	168
+七环饲料商贸部	qi huan si liao shang mao bu	167
+琪乐	qi le	165
+淇县站	qi xian zhan	166
+千方之三以外由供方承担	qian fang zhi san yi wai you gong fang cheng dan	164
+欠条	qian tiao	163
+禽用骨粒	qin yong gu li	162
+清凉社区	qing liang she qu	160
+青龙场火车站	qing long chang huo che zhan	161
+请予以接洽为谢	qing yu yi jie qia wei xie	159
+取车费及运费	qu che fei ji yun fei	158
+阙艺民	que yi min	157
+仁寿仁吉	ren shou ren ji	156
+仁寿仁吉制粉	ren shou ren ji zhi fen	155
+仁寿县九朋饲料经营部	ren shou xian jiu peng si liao jing ying bu	154
+入库单号	ru ku dan hao	153
+入库吨位	ru ku dun wei	152
+瑞鑫粮贸	rui xin liang mao	151
+三河汇福	san he hui fu	150
+三河汇福粮油集团饲料蛋白有限公司	san he hui fu liang you ji tuan si liao dan bai you xian gong si	149
+三旺农牧	san wang nong mu	148
+三业包装	san ye bao zhuang	147
+三原	san yuan	146
+三原县翔龙粮油经营部	san yuan xian xiang long liang you jing ying bu	145
+山东恩贝	shan dong en bei	144
+山东恩贝科技有限公司	shan dong en bei ke ji you xian gong si	143
+山东寿光巨能金玉米开发有限公司	shan dong shou guang ju neng jin yu mi kai fa you xian gong si	142
+上海驰源船务公司	shang hai chi yuan chuan wu gong si	140
+上海中亿	shang hai zhong yi	139
+上海中亿工贸有限公司	shang hai zhong yi gong mao you xian gong si	138
+商函	shang han	141
+沈阳金豆食品	shen yang jin dou shi pin	137
+圣玉赖氨酸高赖	sheng yu lai an suan gao lai	136
+仕昌生物发展有限公司	shi chang sheng wu fa zhan you xian gong si	135
+寿阳	shou yang	134
+双方未达成处理协议	shuang fang wei da cheng chu li xie yi	133
+双方协商	shuang fang xie shang	132
+双流县籍田面粉工厂	shuang liu xian ji tian mian fen gong chang	131
+双流县奕东粮油经营部	shuang liu xian yi dong liang you jing ying bu	130
+税务登记证	shui wu deng ji zheng	129
+四川川西制药股份有限公司彭山包装袋厂	si chuan chuan xi zhi yao gu fen you xian gong si peng shan bao zhuang dai chang	128
+四川丰源	si chuan feng yuan	127
+四川丰源食品有限公司	si chuan feng yuan shi pin you xian gong si	126
+四川禾丰	si chuan he feng	125
+四川禾丰粮油贸易有限公司	si chuan he feng liang you mao yi you xian gong si	124
+四川恒泰食品添加济	si chuan heng tai shi pin tian jia ji	123
+四川宏大股份有限公司	si chuan hong da gu fen you xian gong si	122
+四川华都包装有限公司	si chuan hua du bao zhuang you xian gong si	121
+四川金石	si chuan jin shi	120
+四川金石油粕有限公司	si chuan jin shi you po you xian gong si	119
+四川良友	si chuan liang you	118
+四川良友贸易有限公司	si chuan liang you mao yi you xian gong si	117
+四川绿岛油脂有限公司	si chuan lv dao you zhi you xian gong si	116
+四川农业大学	si chuan nong ye da xue	115
+四川琪乐塑业集团有限公司	si chuan qi le su ye ji tuan you xian gong si	114
+四川琪乐塑业有限公司	si chuan qi le su ye you xian gong si	113
+四川省畜科饲料有限公司	si chuan sheng chu ke si liao you xian gong si	104
+四川省禾丰粮油贸易有限公司	si chuan sheng he feng liang you mao yi you xian gong si	112
+四川省眉山枘鑫饲料有限公司	si chuan sheng mei shan rui xin si liao you xian gong si	111
+四川省眉山市嘉泰化工有限公司	si chuan sheng mei shan shi jia tai hua gong you xian gong si	110
+四川省彭山锦荣实业有限公司	si chuan sheng peng shan jin rong shi ye you xian gong si	109
+四川省邛崃市君平团结白泥厂	si chuan sheng qiong lai shi jun ping tuan jie bai ni chang	108
+四川省仁寿仁吉制粉有限公司	si chuan sheng ren shou ren ji zhi fen you xian gong si	107
+四川省文君米业有限公司	si chuan sheng wen jun mi ye you xian gong si	106
+四川省文君米业有限责任公司	si chuan sheng wen jun mi ye you xian ze ren gong si	105
+四川省盐业总公司新津支公司	si chuan sheng yan ye zong gong si xin jin zhi gong si	103
+速来电来函	su lai dian lai han	102
+遂宁市仁吉制粉有限公司	sui ning shi ren ji zhi fen you xian gong si	101
+唐礼科	tang li ke	100
+甜菜碱	tian cai jian	94
+天富兽药经营部	tian fu shou yao jing ying bu	99
+天津必佳	tian jin bi jia	98
+天津必佳动物科技药业	tian jin bi jia dong wu ke ji yao ye	97
+天津必佳动物科技药业有限公司	tian jin bi jia dong wu ke ji yao ye you xian gong si	96
+天津市必佳动物科技药业有限公司	tian jin shi bi jia dong wu ke ji yao ye you xian gong si	95
+调账说明	tiao zhang shuo ming	291
+铁西	tie xi	93
+铁西国家粮食储备库	tie xi guo jia liang shi chu bei ku	92
+桶仓	tong cang	91
+王华清	wang hua qing	90
+威远县荣智林饲料原料有限责任公司	wei yuan xian rong zhi lin si liao yuan liao you xian ze ren gong si	89
+温江鸡鸣	wen jiang ji ming	88
+温江区鸡鸣骨粉厂	wen jiang qu ji ming gu fen chang	87
+文君米业	wen jun mi ye	86
+我公司共计收货	wo gong si gong ji shou huo	85
+我公司实际过磅数量为	wo gong si shi ji guo bang shu liang wei	84
+我公司应补超出千分之三吨位	wo gong si ying bu chao chu qian fen zhi san dun wei	83
+我公司与贵公司	wo gong si yu gui gong si	82
+吴景林	wu jing lin	76
+乌兰浩特	wu lan hao te	81
+乌兰浩特塞北粮油工业有限公司	wu lan hao te sai bei liang you gong ye you xian gong si	80
+乌兰浩特铁西国家粮食储备库	wu lan hao te tie xi guo jia liang shi chu bei ku	79
+乌兰浩特铁西粮食购销公司	wu lan hao te tie xi liang shi gou xiao gong si	78
+乌鲁木齐	wu lu mu qi	77
+武威	wu wei	75
+西安邦淇	xi an bang qi	74
+西安邦淇科技有限公司	xi an bang qi ke ji you xian gong si	73
+西安邦淇制油科技有限公司	xi an bang qi zhi you ke ji you xian gong si	72
+西安国维	xi an guo wei	71
+西安国维淀粉有限公司	xi an guo wei dian fen you xian gong si	70
+西安国维淀粉有限责任公司	xi an guo wei dian fen you xian ze ren gong si	69
+西安西	xi an xi	68
+洗米糠	xi mi kang	66
+西南电子衡器工业有限公司	xi nan dian zi heng qi gong ye you xian gong si	67
+现扣价差	xian kou jia cha	64
+鲜利琼	xian li qiong	65
+现请贵公司将剩余货款	xian qing gui gong si jiang sheng yu huo kuan	63
+现双方协商不作扣价	xian shuang fang xie shang bu zuo kou jia	62
+襄阳	xiang yang	61
+向仲俊	xiang zhong jun	60
+协商不扣重	xie shang bu kou zhong	59
+新都家顺	xin du jia shun	58
+新都南牧	xin du nan mu	57
+新都区石板滩镇家顺粮油经营部	xin du qu shi ban tan zhen jia shun liang you jing ying bu	56
+新都区新都镇南牧饲料经营部	xin du qu xin du zhen nan mu si liao jing ying bu	55
+新丰镇	xin feng zhen	54
+新疆大禾贸易	xin jiang da he mao yi	53
+新疆大和贸易有限公司	xin jiang da he mao yi you xian gong si	50
+新疆大禾油脂	xin jiang da he you zhi	52
+新疆大禾油脂有限公司	xin jiang da he you zhi you xian gong si	51
+新疆乌苏国家粮食储备库	xin jiang wu su guo jia liang shi chu bei ku	49
+新疆亚欧大陆桥	xin jiang ya ou da lu qiao	48
+新疆亚欧大陆桥农产品运销库尔勒分公司	xin jiang ya ou da lu qiao nong chan pin yun xiao ku er le fen gong si	47
+新津	xin jin	46
+新津呈祥油脂食品厂	xin jin cheng xiang you zhi shi pin chang	45
+新津国有资产经营公司	xin jin guo you zi chan jing ying gong si	44
+新津县鑫汇饲料原料经营部	xin jin xian xin hui si liao yuan liao jing ying bu	43
+新津鑫汇	xin jin xin hui	42
+新津盐业	xin jin yan ye	41
+新津盐业总公司	xin jin yan ye zong gong si	40
+新津中兴粮油有限公司	xin jin zhong xing liang you you xian gong si	39
+新康良贸易	xin kang liang mao yi	38
+鄢澄坤	yan cheng kun	36
+燕郊	yan jiao	35
+杨书良	yang shu liang	34
+姚勇	yao yong	33
+怡丰行	yi feng xing	31
+益海广汉粮油工业有限公司	yi hai guang han liang you gong ye you xian gong si	30
+益海广汉粮油饲料有限公司	yi hai guang han liang you si liao you xian gong si	29
+益海四川粮油工业有限公司	yi hai si chuan liang you gong ye you xian gong si	28
+宜兴市天石饲料有限公司	yi xing shi tian shi si liao you xian gong si	32
+因粗蛋白不能够达到合同要求	yin cu dan bai bu neng gou da dao he tong yao qiu	27
+因当时与怡丰行分担	yin dang shi yu yi feng xing fen dan	26
+银行账号	yin hang zhang hao	25
+有限公司	you xian gong si	24
+鱼粉中亿	yu fen zhong yi	23
+预付货款	yu fu huo kuan	17
+玉米蛋白粉	yu mi dan bai fen	21
+玉米酒精糟	yu mi jiu jing zao	20
+玉米胚芽饼	yu mi pei ya bing	19
+玉米渣	yu mi zha	18
+与怡丰行签订合同	yu yi feng xing qian ding he tong	22
+袁仕贤	yuan shi xian	16
+云南三旺	yun nan san wang	15
+暂定单价	zan ding dan jia	14
+张平	zhang ping	13
+赵立新	zhao li xin	12
+正一鱼粉厂	zheng yi yu fen chang	11
+郑友良	zheng you liang	10
+直属库	zhi shu ku	9
+中保公司	zhong bao gong si	8
+中兴粮油	zhong xing liang you	7
+中央储备粮	zhong yang chu bei liang	6
+中央储备粮成都直属库	zhong yang chu bei liang cheng du zhi shu ku	5
+中央储备粮金堂直属库	zhong yang chu bei liang jin tang zhi shu ku	4
+邹绍华	zou shao hua	1

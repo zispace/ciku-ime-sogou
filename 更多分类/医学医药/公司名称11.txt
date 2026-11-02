@@ -1,0 +1,131 @@
+# 词库名称: 公司名称11
+# 词库分类: 外科
+# 词库描述: 全国的公司名称
+# 词条样例: 灵克科技广州有限公司、百川建材商行、上海市普陀区双双百货店、中闻华新北京文化传播有限公司、大庆市保利德机械制造有限公司
+# 解析词数: 124
+# 解析异常: 0
+
+百川建材商行	bai chuan jian cai shang hang	124
+百联电子商务有限公司	bai lian dian zi shang wu you xian gong si	56
+北京国广高科广电科技有限公司	bei jing guo guang gao ke guang dian ke ji you xian gong si	59
+北京建新施安科贸有限公司	bei jing jian xin shi an ke mao you xian gong si	14
+北京金墨文化有限公司	bei jing jin mo wen hua you xian gong si	52
+北京金正通门窗厂	bei jing jin zheng tong men chuang chang	42
+北京美美国际广告有限责任公司	bei jing mei mei guo ji guang gao you xian ze ren gong si	33
+北京尚鸿建筑装饰有限公司	bei jing shang hong jian zhu zhuang shi you xian gong si	75
+北京易天宇信息技术研究院	bei jing yi tian yu xin xi ji shu yan jiu yuan	44
+长春隆欣粮油经销有限公司	chang chun long xin liang you jing xiao you xian gong si	58
+成都优客汽车美容快修有限公司	cheng du you ke qi che mei rong kuai xiu you xian gong si	40
+重庆恩美信息技术有限公司	chong qing en mei xin xi ji shu you xian gong si	94
+重庆恒滨建设集团有限公司	chong qing heng bin jian she ji tuan you xian gong si	105
+重庆聚恒办公设备有限公司	chong qing ju heng ban gong she bei you xian gong si	23
+重庆丽彩士电子销售中心	chong qing li cai shi dian zi xiao shou zhong xin	49
+重庆隆胜房地产经纪有限公司	chong qing long sheng fang di chan jing ji you xian gong si	60
+大连鼎新置业有限公司	da lian ding xin zhi ye you xian gong si	86
+大连广顺投资咨询中心	da lian guang shun tou zi zi xun zhong xin	73
+大连鑫华盛钢铁贸易有限公司	da lian xin hua sheng gang tie mao yi you xian gong si	111
+大庆市保利德机械制造有限公司	da qing shi bao li de ji xie zhi zao you xian gong si	121
+大庆市和久原科技有限公司	da qing shi he jiu yuan ke ji you xian gong si	120
+丹东宏润运输有限公司	dan dong hong run yun shu you xian gong si	100
+丹东市新大路咨询策划有限公司	dan dong shi xin da lu zi xun ce hua you xian gong si	26
+佛山市远东钢铁贸易有限公司	fo shan shi yuan dong gang tie mao yi you xian gong si	25
+福州鼎嘉验货有限公司	fu zhou ding jia yan huo you xian gong si	1
+福州融金旺建材有限公司	fu zhou rong jin wang jian cai you xian gong si	63
+福州市台江区艺尚五金交电商店	fu zhou shi tai jiang qu yi shang wu jin jiao dian shang dian	6
+广西华通贸易有限公司	guang xi hua tong mao yi you xian gong si	21
+广西天鸿鑫锰业科技有限公司	guang xi tian hong xin meng ye ke ji you xian gong si	29
+广西新科建置业有限公司	guang xi xin ke jian zhi ye you xian gong si	18
+广州绩高节能科技有限公司	guang zhou ji gao jie neng ke ji you xian gong si	122
+广州杰行客信息科技有限公司	guang zhou jie xing ke xin xi ke ji you xian gong si	114
+广州利彼时信息科技有限公司	guang zhou li bi shi xin xi ke ji you xian gong si	46
+广州赛味餐饮管理有限公司	guang zhou sai wei can yin guan li you xian gong si	79
+广州市德如时装有限公司	guang zhou shi de ru shi zhuang you xian gong si	88
+广州市嘉鑫物业管理有限公司	guang zhou shi jia xin wu ye guan li you xian gong si	41
+广州中稷星光贸易有限公司	guang zhou zhong ji xing guang mao yi you xian gong si	104
+哈尔滨企新经贸有限责任公司	ha er bin qi xin jing mao you xian ze ren gong si	74
+哈尔滨市鑫佳联电子经销部	ha er bin shi xin jia lian dian zi jing xiao bu	27
+哈尔滨小松土石方工程有限公司	ha er bin xiao song tu shi fang gong cheng you xian gong si	96
+海南富艺进出口有限公司	hai nan fu yi jin chu kou you xian gong si	83
+海南中航建筑工程有限公司	hai nan zhong hang jian zhu gong cheng you xian gong si	67
+杭州冠信担保有限公司	hang zhou guan xin dan bao you xian gong si	31
+杭州陆羽山庄有限公司	hang zhou lu yu shan zhuang you xian gong si	9
+杭州天诚税务师事务所有限公司	hang zhou tian cheng shui wu shi shi wu suo you xian gong si	81
+杭州伟达汽车销售服务有限公司	hang zhou wei da qi che xiao shou fu wu you xian gong si	70
+合肥广大项目投资有限公司	he fei guang da xiang mu tou zi you xian gong si	62
+合肥清能贸易有限公司	he fei qing neng mao yi you xian gong si	71
+黑龙江省博润经贸有限公司	hei long jiang sheng bo run jing mao you xian gong si	22
+黑龙江省心理咨询师协会	hei long jiang sheng xin li zi xun shi xie hui	109
+衡阳市顺成汽车贸易有限公司	heng yang shi shun cheng qi che mao yi you xian gong si	103
+湖北汇东置业有限责任公司	hu bei hui dong zhi ye you xian ze ren gong si	38
+湖南伟兴汽车贸易有限公司	hu nan wei xing qi che mao yi you xian gong si	10
+吉林省宏大房地产开发有限公司	ji lin sheng hong da fang di chan kai fa you xian gong si	34
+济南冠甫工程机械有限公司	ji nan guan fu gong cheng ji xie you xian gong si	13
+济南杰邦数码科技有限公司	ji nan jie bang shu ma ke ji you xian gong si	17
+济南市中德朋阿胶经营部	ji nan shi zhong de peng e jiao jing ying bu	15
+济南雄丰科技有限公司	ji nan xiong feng ke ji you xian gong si	5
+金华市金东区王彦工艺品厂	jin hua shi jin dong qu wang yan gong yi pin chang	118
+昆明喆凯工程技术有限公司	kun ming zhe kai gong cheng ji shu you xian gong si	85
+昆山市静明眼镜有限责任公司	kun shan shi jing ming yan jing you xian ze ren gong si	76
+灵克科技广州有限公司	ling ke ke ji guang zhou you xian gong si	106
+鹿鸣苑小区业主委员会	lu ming yuan xiao qu ye zhu wei yuan hui	4
+南京金焰锶业有限公司	nan jing jin yan si ye you xian gong si	47
+宁波市江东雅黛美容店	ning bo shi jiang dong ya dai mei rong dian	112
+破产管理人	po chan guan li ren	35
+青岛嘉艺景观工程有限公司	qing dao jia yi jing guan gong cheng you xian gong si	2
+青岛阳光锦源工贸有限公司	qing dao yang guang jin yuan gong mao you xian gong si	51
+三明福维纺织有限公司	san ming fu wei fang zhi you xian gong si	57
+三亚百嘉置业咨询有限公司	san ya bai jia zhi ye zi xun you xian gong si	80
+山西金岩和嘉能源有限公司	shan xi jin yan he jia neng yuan you xian gong si	28
+陕西隆舟科技有限公司	shan xi long zhou ke ji you xian gong si	61
+山西新宝狮汽车贸易有限公司	shan xi xin bao shi qi che mao yi you xian gong si	78
+山西远为房地产开发有限公司	shan xi yuan wei fang di chan kai fa you xian gong si	43
+上海超源科技有限公司	shang hai chao yuan ke ji you xian gong si	65
+上海达寅绿化工程有限公司	shang hai da yin lv hua gong cheng you xian gong si	64
+上海分公司	shang hai fen gong si	66
+上海富地阀门有限公司	shang hai fu di fa men you xian gong si	102
+上海金象铝业有限公司	shang hai jin xiang lv ye you xian gong si	91
+上海民叶城镇建设有限公司	shang hai min ye cheng zhen jian she you xian gong si	87
+上海欧雅装饰材料有限公司	shang hai ou ya zhuang shi cai liao you xian gong si	53
+上海市普陀区双双百货店	shang hai shi pu tuo qu shuang shuang bai huo dian	117
+上海穗冠五金模具厂	shang hai sui guan wu jin mu ju chang	30
+上海伟舒建筑装饰工程有限公司	shang hai wei shu jian zhu zhuang shi gong cheng you xian gong si	32
+上海维冶经贸有限公司	shang hai wei ye jing mao you xian gong si	113
+上海信胜室内装饰设计有限公司	shang hai xin sheng shi nei zhuang shi she ji you xian gong si	110
+上海银颐飞建筑工程有限公司	shang hai yin yi fei jian zhu gong cheng you xian gong si	84
+上海永升物业管理有限公司	shang hai yong sheng wu ye guan li you xian gong si	8
+上海众贺建筑咨询有限公司	shang hai zhong he jian zhu zi xun you xian gong si	123
+沈阳市和平区炜杰兴复印社	shen yang shi he ping qu wei jie xing fu yin she	45
+沈阳市美颜美程化妆品店	shen yang shi mei yan mei cheng hua zhuang pin dian	119
+沈阳五源绿业农业有限公司	shen yang wu yuan lv ye nong ye you xian gong si	68
+深圳宏博通通讯科技有限公司	shen zhen hong bo tong tong xun ke ji you xian gong si	69
+深圳市蓓艾科技有限公司	shen zhen shi bei ai ke ji you xian gong si	48
+深圳市冠瑞兴经贸有限公司	shen zhen shi guan rui xing jing mao you xian gong si	12
+深圳市华年风科技有限公司	shen zhen shi hua nian feng ke ji you xian gong si	3
+深圳市蓝仙餐饮有限公司	shen zhen shi lan xian can yin you xian gong si	20
+深圳市乐巢酒吧有限公司	shen zhen shi le chao jiu ba you xian gong si	97
+深圳市融基伟业控股有限公司	shen zhen shi rong ji wei ye kong gu you xian gong si	89
+深圳市英杰仕管理咨询有限公司	shen zhen shi ying jie shi guan li zi xun you xian gong si	50
+石家庄宏佳文化传播有限公司	shi jia zhuang hong jia wen hua chuan bo you xian gong si	82
+首钢高级技工学校	shou gang gao ji ji gong xue xiao	72
+四川世纪诚信建设工程有限公司	si chuan shi ji cheng xin jian she gong cheng you xian gong si	24
+苏州分公司	su zhou fen gong si	7
+太原市标创建筑工程有限公司	tai yuan shi biao chuang jian zhu gong cheng you xian gong si	116
+太原市合众祥物业有限公司	tai yuan shi he zhong xiang wu ye you xian gong si	19
+太原市惠民农副产品有限公司	tai yuan shi hui min nong fu chan pin you xian gong si	11
+天津大岛餐饮有限公司	tian jin da dao can yin you xian gong si	39
+天津机电设备招标局	tian jin ji dian she bei zhao biao ju	77
+武汉诚俊房地产信息有限公司	wu han cheng jun fang di chan xin xi you xian gong si	90
+武汉东方洁丽酒店用品有限公司	wu han dong fang jie li jiu dian yong pin you xian gong si	98
+武汉市硚口区晶枫装饰材料商行	wu han shi qiao kou qu jing feng zhuang shi cai liao shang hang	92
+武汉鑫瑞通物业服务有限公司	wu han xin rui tong wu ye fu wu you xian gong si	16
+武汉正丰物流有限公司	wu han zheng feng wu liu you xian gong si	55
+西安美沣迪建筑工程有限公司	xi an mei feng di jian zhu gong cheng you xian gong si	95
+厦门海投贸易有限公司	xia men hai tou mao yi you xian gong si	37
+香坊分公司天津市第二帆布厂	xiang fang fen gong si tian jin shi di er fan bu chang	36
+永康市宁兴房地产开发有限公司	yong kang shi ning xing fang di chan kai fa you xian gong si	101
+浙江博元建设股份有限公司	zhe jiang bo yuan jian she gu fen you xian gong si	107
+郑州天港商贸有限公司	zheng zhou tian gang shang mao you xian gong si	54
+中国铜业有限公司	zhong guo tong ye you xian gong si	93
+中闻华新北京文化传播有限公司	zhong wen hua xin bei jing wen hua chuan bo you xian gong si	108
+珠海康桥投资咨询有限公司	zhu hai kang qiao tou zi zi xun you xian gong si	115
+颛泓上海测试技术服务有限公司	zhuan hong shang hai ce shi ji shu fu wu you xian gong si	99

@@ -1,0 +1,244 @@
+# 词库名称: 兽医消毒学
+# 词库分类: 畜牧业
+# 词库描述: 兽医消毒学
+# 词条样例: 兽医消毒学、消毒、病毒、放线菌、支原体、衣原体
+# 解析词数: 237
+# 解析异常: 0
+
+百分比浓度消毒液配制	bai fen bi nong du xiao du ye pei zhi	125
+标准漂白粉消毒液	biao zhun piao bai fen xiao du ye	124
+标准溶液配制与标定	biao zhun rong ye pei zhi yu biao ding	100
+病毒	bing du	225
+病毒变异	bing du bian yi	209
+病毒分类	bing du fen lei	210
+病毒复制	bing du fu zhi	211
+病毒干扰现象	bing du gan rao xian xiang	208
+病毒结构	bing du jie gou	212
+病毒形态	bing du xing tai	213
+病死动物尸体	bing si dong wu shi ti	75
+场地与圈舍消毒	chang di yu juan she xiao du	81
+厂区布局	chang qu bu ju	31
+常用化学消毒剂	chang yong hua xue xiao du ji	140
+常用化学消毒液	chang yong hua xue xiao du ye	126
+常用数理统计方法	chang yong shu li tong ji fang fa	84
+常用数理统计名词含义	chang yong shu li tong ji ming ci han yi	85
+超声波发生装置	chao sheng bo fa sheng zhuang zhi	154
+超声波消毒技术与设备	chao sheng bo xiao du ji shu yu she bei	155
+超声波消毒特点及应用	chao sheng bo xiao du te dian ji ying yong	153
+超声波消毒注意事项	chao sheng bo xiao du zhu yi shi xiang	152
+车辆消毒	che liang xiao du	41
+池塘清整消毒	chi tang qing zheng xiao du	67
+池塘消毒	chi tang xiao du	68
+臭氧发生器	chou yang fa sheng qi	127
+臭氧浓度测定	chou yang nong du ce ding	104
+出入人员消毒	chu ru ren yuan xiao du	40
+传染病实验室消毒	chuan ran bing shi yan shi xiao du	15
+传染病疫源地消毒技术	chuan ran bing yi yuan di xiao du ji shu	62
+醇类消毒剂	chun lei xiao du ji	135
+醋酸洗必泰含量测定	cu suan xi bi tai han liang ce ding	102
+道路与运输工具消毒	dao lu yu yun shu gong ju xiao du	57
+等离子体发生装置	deng li zi ti fa sheng zhuang zhi	163
+等离子体消毒灭菌设备	deng li zi ti xiao du mie jun she bei	164
+等离子体消毒灭菌应用	deng li zi ti xiao du mie jun ying yong	162
+等离子体消毒注意事项	deng li zi ti xiao du zhu yi shi xiang	161
+碘标准溶液	dian biao zhun rong ye	98
+电离辐射防护措施	dian li fu she fang hu cuo shi	169
+电离辐射损伤	dian li fu she sun shang	170
+电离辐射消毒机理	dian li fu she xiao du ji li	189
+电离辐射消毒灭菌	dian li fu she xiao du mie jun	171
+电离辐射消毒灭菌技术	dian li fu she xiao du mie jun ji shu	173
+电离辐射装置	dian li fu she zhuang zhi	172
+碘消毒液配制与应用	dian xiao du ye pei zhi yu ying yong	118
+动物交易场所消毒技术	dong wu jiao yi chang suo xiao du ji shu	43
+动物笼舍消毒	dong wu long she xiao du	10
+动物实验房消毒方案	dong wu shi yan fang xiao du fang an	4
+动物体表消毒	dong wu ti biao xiao du	78
+动物体微生物分布	dong wu ti wei sheng wu fen bu	199
+动物屠宰与加工场所	dong wu tu zai yu jia gong chang suo	52
+动物养殖场消毒方案	dong wu yang zhi chang xiao du fang an	26
+动物养殖场消毒技术	dong wu yang zhi chang xiao du ji shu	82
+动物医院消毒方案	dong wu yi yuan xiao du fang an	17
+动物医院消毒技术	dong wu yi yuan xiao du ji shu	38
+动物园消毒方案	dong wu yuan xiao du fang an	14
+动物园消毒技术	dong wu yuan xiao du ji shu	55
+饵料消毒	er liao xiao du	71
+二氧化氯发生装置	er yang hua lv fa sheng zhuang zhi	128
+二氧化氯浓度测定	er yang hua lv nong du ce ding	105
+发病动物产品消毒处理	fa bing dong wu chan pin xiao du chu li	76
+防腐	fang fu	234
+放线菌	fang xian jun	223
+非生产区消毒	fei sheng chan qu xiao du	28
+非细胞型微生物	fei xi bao xing wei sheng wu	227
+粪便消毒	fen bian xiao du	46
+酚类消毒剂	fen lei xiao du ji	134
+粪尿废弃物无害化处理	fen niao fei qi wu wu hai hua chu li	77
+复方化学消毒剂	fu fang hua xue xiao du ji	131
+干热消毒灭菌	gan re xiao du mie jun	180
+高氯酸标准溶液	gao lv suan biao zhun rong ye	95
+高锰酸钾标准溶液	gao meng suan jia biao zhun rong ye	97
+高锰酸钾消毒液	gao meng suan jia xiao du ye	117
+工具消毒	gong ju xiao du	69
+工具用具消毒	gong ju yong ju xiao du	7
+工作人员防护消毒	gong zuo ren yuan fang hu xiao du	56
+规模化猪场消毒方案	gui mo hua zhu chang xiao du fang an	25
+过滤除菌技术与设备	guo lv chu jun ji shu yu she bei	160
+过滤除菌滤器	guo lv chu jun lv qi	159
+过滤除菌应用	guo lv chu jun ying yong	158
+过滤除菌优缺点	guo lv chu jun you que dian	157
+过滤除菌注意事项	guo lv chu jun zhu yi shi xiang	156
+过氧化氢浓度测定	guo yang hua qing nong du ce ding	109
+过氧化物类消毒剂	guo yang hua wu lei xiao du ji	138
+过氧乙酸浓度测定	guo yang yi suan nong du ce ding	110
+过氧乙酸消毒液	guo yang yi suan xiao du ye	123
+含氯消毒剂	han lv xiao du ji	139
+化学消毒	hua xue xiao du	195
+化学消毒剂	hua xue xiao du ji	63
+化学消毒机理	hua xue xiao du ji li	188
+化学消毒剂有效成分	hua xue xiao du ji you xiao cheng fen	113
+化学消毒灭菌技术	hua xue xiao du mie jun ji shu	141
+化学消毒灭菌设备	hua xue xiao du mie jun she bei	1
+化学消毒用设备	hua xue xiao du yong she bei	130
+环境消毒	huan jing xiao du	13
+环境因素	huan jing yin su	186
+环氧乙烷	huan yang yi wan	136
+环氧乙烷含量测定	huan yang yi wan han liang ce ding	103
+季铵盐类消毒剂	ji an yan lei xiao du ji	133
+鸡场消毒方案	ji chang xiao du fang an	23
+机械清除消毒	ji xie qing chu xiao du	54
+机械性清除	ji xie xing qing chu	182
+家禽孵化室与种蛋消毒	jia qin fu hua shi yu zhong dan xiao du	74
+甲醛含量测定	jia quan han liang ce ding	108
+甲醛消毒液配制与应用	jia quan xiao du ye pei zhi yu ying yong	115
+交易场所消毒	jiao yi chang suo xiao du	39
+具有消毒功能生物种类	ju you xiao du gong neng sheng wu zhong lei	150
+抗菌生物	kang jun sheng wu	149
+空气消毒	kong qi xiao du	80
+空气消毒效果评价	kong qi xiao du xiao guo ping jia	89
+冷库消毒	leng ku xiao du	48
+立克次体	li ke ci ti	221
+临时性消毒	lin shi xing xiao du	232
+硫代硫酸钠标准溶液	liu dai liu suan na biao zhun rong ye	99
+硫酸标准溶液	liu suan biao zhun rong ye	92
+螺旋体	luo xuan ti	222
+毛皮兽场消毒方案	mao pi shou chang xiao du fang an	22
+煤酚皂消毒液	mei fen zao xiao du ye	121
+灭菌	mie jun	235
+奶牛场消毒方案	nai niu chang xiao du fang an	24
+配制标准溶液注意事项	pei zhi biao zhun rong ye zhu yi shi xiang	91
+喷雾器	pen wu qi	129
+皮肤黏膜和手消毒	pi fu nian mo he shou xiao du	86
+其他消毒剂	qi ta xiao du ji	132
+氢氧化钠标准溶液	qing yang hua na biao zhun rong ye	96
+醛类消毒剂	quan lei xiao du ji	137
+热力消毒灭菌	re li xiao du mie jun	181
+热力消毒灭菌机理	re li xiao du mie jun ji li	191
+热力消毒效果评价	re li xiao du xiao guo ping jia	178
+入园动物消毒	ru yuan dong wu xiao du	12
+入园人员车辆消毒	ru yuan ren yuan che liang xiao du	11
+杀灭微生物机制	sha mie wei sheng wu ji zhi	192
+生产厂区消毒与灭菌	sheng chan chang qu xiao du yu mie jun	30
+生产区消毒方案	sheng chan qu xiao du fang an	5
+生物安全三级实验室	sheng wu an quan san ji shi yan shi	33
+生物发酵消毒	sheng wu fa jiao xiao du	53
+生物酶	sheng wu mei	145
+生物热发酵堆肥	sheng wu re fa jiao dui fei	143
+生物消毒	sheng wu xiao du	194
+生物消毒灭菌技术设备	sheng wu xiao du mie jun ji shu she bei	151
+生物消毒应用	sheng wu xiao du ying yong	144
+食场消毒	shi chang xiao du	70
+噬菌体	shi jun ti	148
+湿热消毒灭菌	shi re xiao du mie jun	179
+实验室应用材料	shi yan shi ying yong cai liao	34
+受威胁区消毒	shou wei xie qu xiao du	58
+兽医生物药厂消毒技术	shou yi sheng wu yao chang xiao du ji shu	32
+兽医微生物实验室	shou yi wei sheng wu shi yan shi	35
+兽医消毒方案	shou yi xiao du fang an	27
+兽医消毒技术	shou yi xiao du ji shu	83
+兽医消毒学	shou yi xiao du xue	237
+兽医院内外环境消毒	shou yi yuan nei wai huan jing xiao du	16
+水产养殖场消毒方案	shui chan yang zhi chang xiao du fang an	21
+水产养殖场消毒技术	shui chan yang zhi chang xiao du ji shu	73
+水池消毒	shui chi xiao du	9
+水体消毒	shui ti xiao du	66
+水体消毒效果检测	shui ti xiao du xiao guo jian ce	64
+水消毒	shui xiao du	79
+四苯硼钠标准溶液	si ben peng na biao zhun rong ye	94
+饲料室及饲料消毒	si liao shi ji si liao xiao du	8
+饲养场地和圈舍消毒	si yang chang di he juan she xiao du	51
+饲养管理人员消毒	si yang guan li ren yuan xiao du	45
+烃铵盐标准溶液	ting an yan biao zhun rong ye	93
+屠宰加工车间消毒	tu zai jia gong che jian xiao du	50
+屠宰污水处理	tu zai wu shui chu li	49
+外环境微生物分布	wai huan jing wei sheng wu fen bu	200
+微波消毒灭菌技术设备	wei bo xiao du mie jun ji shu she bei	168
+微波消毒灭菌应用	wei bo xiao du mie jun ying yong	167
+微波消毒优缺点	wei bo xiao du you que dian	166
+微波消毒注意事项	wei bo xiao du zhu yi shi xiang	165
+微生物代谢产物	wei sheng wu dai xie chan wu	146
+微生物分布	wei sheng wu fen bu	201
+微生物分类	wei sheng wu fen lei	230
+微生物因素	wei sheng wu yin su	185
+戊二醛含量测定	wu er quan han liang ce ding	107
+戊二醛消毒液	wu er quan xiao du ye	116
+物件消毒	wu jian xiao du	19
+物理消毒	wu li xiao du	196
+物理消毒灭菌	wu li xiao du mie jun	183
+污水污物尸体	wu shui wu wu shi ti	3
+物体表面消毒效果评价	wu ti biao mian xiao du xiao guo ping jia	87
+污物垃圾	wu wu la ji	6
+污物尸体与病变组织	wu wu shi ti yu bing bian zu zhi	29
+洗必泰消毒液	xi bi tai xiao du ye	119
+细菌	xi jun	226
+细菌鉴定	xi jun jian ding	214
+细菌结构	xi jun jie gou	216
+细菌培养	xi jun pei yang	215
+细菌染色	xi jun ran se	217
+细菌形态	xi jun xing tai	218
+消毒	xiao du	236
+消毒方法选择	xiao du fang fa xuan ze	18
+消毒剂有效成分测定	xiao du ji you xiao cheng fen ce ding	114
+消毒灭菌方法选择原则	xiao du mie jun fang fa xuan ze yuan ze	184
+消毒灭菌分类	xiao du mie jun fen lei	197
+消毒灭菌概论	xiao du mie jun gai lun	198
+消毒灭菌基本原理	xiao du mie jun ji ben yuan li	193
+消毒设施	xiao du she shi	42
+消毒效果检查	xiao du xiao guo jian cha	44
+消毒效果评价	xiao du xiao guo ping jia	90
+消毒液配制与应用	xiao du ye pei zhi yu ying yong	2
+消毒因子因素	xiao du yin zi yin su	187
+新洁尔灭含量测定	xin jie er mie han liang ce ding	101
+新洁尔灭消毒液	xin jie er mie xiao du ye	120
+乙醇浓度测定	yi chun nong du ce ding	106
+乙醇消毒液	yi chun xiao du ye	122
+疫点消毒	yi dian xiao du	60
+医疗器械消毒灭菌	yi liao qi xie xiao du mie jun	37
+疫区消毒	yi qu xiao du	59
+疫源地概念与区域划分	yi yuan di gai nian yu qu yu hua fen	61
+衣原体	yi yuan ti	219
+饮用水消毒效果评价	yin yong shui xiao du xiao guo ping jia	88
+有效碘含量测定	you xiao dian han liang ce ding	111
+有效氯含量测定	you xiao lv han liang ce ding	112
+预防性消毒	yu fang xing xiao du	233
+原核细胞型微生物	yuan he xi bao xing wei sheng wu	229
+运输工具消毒	yun shu gong ju xiao du	47
+沼气发酵	zhao qi fa jiao	142
+真核细胞型微生物	zhen he xi bao xing wei sheng wu	228
+真菌	zhen jun	224
+真菌繁殖	zhen jun fan zhi	205
+真菌分类	zhen jun fen lei	204
+真菌检查	zhen jun jian cha	202
+真菌结构	zhen jun jie gou	206
+真菌培养	zhen jun pei yang	203
+真菌形态	zhen jun xing tai	207
+诊疗对象及工作人员	zhen liao dui xiang ji gong zuo ren yuan	36
+制定合理消毒程序	zhi ding he li xiao du cheng xu	20
+质粒	zhi li	147
+支原体	zhi yuan ti	220
+种苗鱼体消毒	zhong miao yu ti xiao du	72
+终末性消毒	zhong mo xing xiao du	231
+周围环境消毒	zhou wei huan jing xiao du	65
+紫外线辐射消毒灭菌	zi wai xian fu she xiao du mie jun	177
+紫外线杀菌灯	zi wai xian sha jun deng	176
+紫外线消毒灭菌机理	zi wai xian xiao du mie jun ji li	190
+紫外线消毒灭菌应用	zi wai xian xiao du mie jun ying yong	175
+紫外线照射消毒灭菌	zi wai xian zhao she xiao du mie jun	174

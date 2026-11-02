@@ -1,0 +1,63 @@
+# 词库名称: 三角梅品种
+# 词库分类: 林业
+# 词库描述: 三角梅品种词汇
+# 词条样例: 绿叶红花、双层花三角梅、重瓣三角梅、樱花三角梅、红樱三角梅、红紫双色三角梅
+# 解析词数: 56
+# 解析异常: 0
+
+艾娃夫人	ai wa fu ren	15
+暗斑五宝	an ban wu bao	30
+暗斑叶中国丽人	an ban ye zhong guo li ren	35
+安格斯	an ge si	10
+白色三角梅	bai se san jiao mei	52
+白樱花	bai ying hua	17
+彩叶三角梅	cai ye san jiao mei	46
+橙红三角梅	cheng hong san jiao mei	42
+橙色三角梅	cheng se san jiao mei	53
+重庆丽人	chong qing li ren	33
+大宫粉	da gong fen	19
+粉色三角梅	fen se san jiao mei	44
+粉粧三角梅	fen zhuang san jiao mei	12
+红樱三角梅	hong ying san jiao mei	47
+红紫双色三角梅	hong zi shuang se san jiao mei	43
+画报	hua bao	1
+黄花三角梅	huang hua san jiao mei	45
+黄金叶三角梅	huang jin ye san jiao mei	24
+黄绿三角梅	huang lv san jiao mei	41
+加州黄金	jia zhou huang jin	13
+金斑大红	jin ban da hong	14
+金边白花三角梅	jin bian bai hua san jiao mei	25
+金边大红三角梅	jin bian da hong san jiao mei	23
+金边五宝	jin bian wu bao	28
+金心三角梅	jin xin san jiao mei	55
+金心双色	jin xin shuang se	7
+金叶	jin ye	16
+口红	kou hong	9
+绿叶橙	lv ye cheng	21
+绿叶红花	lv ye hong hua	56
+绿叶五宝	lv ye wu bao	29
+绿叶银沙丽人	lv ye yin sha li ren	31
+绿樱	lv ying	2
+七彩三角梅	qi cai san jiao mei	37
+浅茄紫	qian qie zi	20
+曙光三角梅	shu guang san jiao mei	38
+双层花三角梅	shuang ceng hua san jiao mei	51
+塔黄	ta huang	8
+铁杆三角梅	tie gan san jiao mei	48
+同安红	tong an hong	11
+香港丽人	xiang gang li ren	34
+小叶紫三角梅	xiao ye zi san jiao mei	22
+嫣红三角梅	yan hong san jiao mei	39
+印度丽人	yin du li ren	26
+银沙丽人	yin sha li ren	32
+银叶白	yin ye bai	18
+樱花三角梅	ying hua san jiao mei	49
+鸳鸯双色三角梅	yuan yang shuang se san jiao mei	40
+杂纹斑五宝	za wen ban wu bao	27
+漳红樱	zhang hong ying	3
+重瓣三角梅	zhong ban san jiao mei	50
+重橙	zhong cheng	5
+重粉	zhong fen	4
+中国丽人	zhong guo li ren	36
+重红	zhong hong	6
+紫色三角梅	zi se san jiao mei	54

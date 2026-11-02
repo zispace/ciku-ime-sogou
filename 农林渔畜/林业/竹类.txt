@@ -1,0 +1,13 @@
+# 词库名称: 竹类
+# 词库分类: 林业
+# 词库描述: 竹类
+# 词条样例: 毛竹、楠竹、花秆毛竹、龟甲竹、圣音竹
+# 解析词数: 6
+# 解析异常: 0
+
+龟甲竹	gui jia zhu	3
+花秆毛竹	hua gan mao zhu	4
+毛竹	mao zhu	6
+楠竹	nan zhu	5
+圣音竹	sheng yin zhu	2
+元宝竹	yuan bao zhu	1

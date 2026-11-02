@@ -1,0 +1,13 @@
+# 词库名称: 光学检测词汇
+# 词库分类: 光学
+# 词库描述: 光学元件、光学仪器、相关光电企业等
+# 词条样例: 可见光、光纤光谱仪、透射率、近红外光谱仪、反射率
+# 解析词数: 6
+# 解析异常: 0
+
+反射率	fan she lv	6
+光纤光谱仪	guang xian guang pu yi	3
+近红外光谱仪	jin hong wai guang pu yi	2
+可见光	ke jian guang	1
+透射率	tou she lv	5
+吸光度	xi guang du	4

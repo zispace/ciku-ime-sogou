@@ -1,0 +1,107 @@
+# 词库名称: 运动训练学
+# 词库分类: 其它
+# 词库描述: 运动训练学专业词库
+# 词条样例: 负荷强度、稳定性力量、竞技能力、力量耐力、相对力量、训练阶段划分
+# 解析词数: 100
+# 解析异常: 0
+
+爆发力	bao fa li	15
+爆发力指数	bao fa li zhi shu	14
+爆发性力量	bao fa xing li liang	93
+比赛结果	bi sai jie guo	79
+动力曲线描记图	dong li qu xian miao ji tu	17
+发育潜力	fa yu qian li	60
+负荷方案	fu he fang an	68
+负荷内容	fu he nei rong	53
+负荷强度	fu he qiang du	95
+负荷数量	fu he shu liang	9
+技能	ji neng	74
+肌肉参与工作	ji rou can yu gong zuo	1
+肌肉收缩	ji rou shou suo	12
+肌肉体积	ji rou ti ji	7
+即时状态	ji shi zhuang tai	39
+教练员	jiao lian yuan	41
+节奏安排	jie zou an pai	78
+竞技能力	jing ji neng li	92
+竞技能力构成	jing ji neng li gou cheng	52
+竞技能力结构	jing ji neng li jie gou	70
+竞技能力结构特点	jing ji neng li jie gou te dian	57
+竞技需要原则	jing ji xu yao yuan ze	89
+局部肌肉	ju bu ji rou	2
+举重运动员	ju zhong yun dong yuan	54
+绝对力量	jue dui li liang	96
+科学基础	ke xue ji chu	43
+科学诊断	ke xue zhen duan	62
+控制信息	kong zhi xin xi	33
+快速力量	kuai su li liang	91
+快速力量指数	kuai su li liang zhi shu	16
+力量耐力	li liang nai li	90
+力量耐力指数	li liang nai li zhi shu	13
+力量素质	li liang su zhi	100
+力量训练	li liang xun lian	4
+理论设计	li lun she ji	19
+练习重复次数	lian xi chong fu ci shu	3
+内协调能力	nei xie tiao neng li	11
+年龄因素	nian ling yin su	51
+少儿训练	shao er xun lian	5
+社会交往	she hui jiao wang	37
+神经肌肉系统	shen jing ji rou xi tong	99
+神经系统	shen jing xi tong	10
+水平因素	shui ping yin su	50
+特异性	te yi xing	76
+体能	ti neng	75
+稳定性力量	wen ding xing li liang	94
+系统调节	xi tong tiao jie	35
+现代控制论	xian dai kong zhi lun	36
+现代训练	xian dai xun lian	67
+现实状态	xian shi zhuang tai	63
+相对力量	xiang dui li liang	88
+心理能力	xin li neng li	72
+心理训练	xin li xun lian	48
+信息反馈	xin xi fan kui	32
+修正指令	xiu zheng zhi ling	22
+选材对象	xuan cai dui xiang	27
+训练比赛	xun lian bi sai	65
+训练方法	xun lian fang fa	84
+训练负荷	xun lian fu he	82
+训练负荷内容	xun lian fu he nei rong	55
+训练计划	xun lian ji hua	85
+训练监测	xun lian jian ce	31
+训练阶段	xun lian jie duan	49
+训练阶段划分	xun lian jie duan hua fen	86
+训练决策	xun lian jue ce	23
+训练量度	xun lian liang du	44
+训练目标	xun lian mu biao	83
+训练内容	xun lian nei rong	80
+训练潜力	xun lian qian li	59
+训练实践	xun lian shi jian	20
+训练手段	xun lian shou duan	64
+训练水平	xun lian shui ping	28
+训练条件	xun lian tiao jian	61
+训练调控	xun lian tiao kong	30
+训练调整	xun lian tiao zheng	18
+训练效果	xun lian xiao guo	21
+训练信息	xun lian xin xi	34
+训练信息采集	xun lian xin xi cai ji	24
+训练学要点	xun lian xue yao dian	25
+训练因素	xun lian yin su	38
+训练原则	xun lian yuan ze	81
+训练诊断	xun lian zhen duan	29
+一般力量	yi ban li liang	98
+有效控制原则	you xiao kong zhi yuan ze	47
+运动成绩	yun dong cheng ji	87
+运动项目	yun dong xiang mu	69
+运动训练过程	yun dong xun lian guo cheng	45
+运动训练活动	yun dong xun lian huo dong	46
+运动训练主体	yun dong xun lian zhu ti	42
+运动员	yun dong yuan	40
+运动智能	yun dong zhi neng	71
+战术能力	zhan shu neng li	73
+专项化	zhuan xiang hua	66
+专项竞技	zhuan xiang jing ji	77
+专项力量	zhuan xiang li liang	97
+专项特异性	zhuan xiang te yi xing	56
+状态信息	zhuang tai xin xi	26
+准备性渐进过程	zhun bei xing jian jin guo cheng	6
+组间间歇时间	zu jian jian xie shi jian	8
+最大力量	zui da li liang	58

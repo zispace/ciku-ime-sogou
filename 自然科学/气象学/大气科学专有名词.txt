@@ -1,0 +1,141 @@
+# 词库名称: 大气科学专有名词
+# 词库分类: 气象学
+# 词库描述: 大气科学常用专有名词
+# 词条样例: 低云、陆气耦合、控制变量、时间步长、位势高度
+# 解析词数: 134
+# 解析异常: 0
+
+埃克曼	ai ke man	4
+埃克曼抽吸	ai ke man chou xi	5
+北抬	bei tai	109
+北移	bei yi	110
+北支	bei zhi	53
+北支急流	bei zhi ji liu	52
+层结	ceng jie	98
+层状云	ceng zhuang yun	58
+常值通量层	chang zhi tong liang ceng	23
+垂直切变	chui zhi qie bian	49
+次网格	ci wang ge	125
+大气河	da qi he	66
+大气可降水量	da qi ke jiang shui liang	41
+大涡模式	da wo mo shi	91
+单柱	dan zhu	76
+单柱模式	dan zhu mo shi	77
+地表通量	di biao tong liang	13
+低空急流	di kong ji liu	36
+地形重力波拖曳	di xing zhong li bo tuo ye	90
+低压	di ya	65
+低云	di yun	134
+低云量	di yun liang	133
+电离层	dian li ceng	26
+东撤	dong che	111
+对流层	dui liu ceng	30
+对流系统	dui liu xi tong	33
+对流有效位能	dui liu you xiao wei neng	96
+对流云	dui liu yun	34
+厄尔尼诺	e er ni nuo	75
+反气旋式	fan qi xuan shi	84
+反气旋式环流	fan qi xuan shi huan liu	85
+反气旋性	fan qi xuan xing	78
+反气旋性环流	fan qi xuan xing huan liu	79
+非静力	fei jing li	83
+非绝热	fei jue re	38
+非绝热加热	fei jue re jia re	39
+锋面	feng mian	32
+锋面系统	feng mian xi tong	31
+风切变	feng qie bian	46
+风温湿压	feng wen shi ya	44
+浮力	fu li	67
+干净力能	gan jing li neng	61
+高空急流	gao kong ji liu	35
+高压	gao ya	64
+格点尺度	ge dian chi du	128
+格距	ge ju	45
+海平面气压	hai ping mian qi ya	63
+海气	hai qi	14
+海气耦合	hai qi ou he	95
+海气相互作用	hai qi xiang hu zuo yong	15
+核时	he shi	43
+核小时	he xiao shi	42
+后报	hou bao	11
+后报实验	hou bao shi yan	12
+季风槽	ji feng cao	10
+季节内振荡	ji jie nei zhen dang	92
+季节锁相	ji jie suo xiang	73
+脊线	ji xian	106
+降水率	jiang shui lv	118
+降水日循环	jiang shui ri xun huan	94
+校正	jiao zheng	17
+近地面层	jin di mian ceng	25
+净浮力	jing fu li	68
+静力	jing li	82
+静力能	jing li neng	59
+经向模	jing xiang mo	8
+可降水量	ke jiang shui liang	40
+控制变量	kong zhi bian liang	122
+拉尼娜	la ni na	74
+陆表非均匀性	lu biao fei jun yun xing	129
+陆气	lu qi	132
+陆气耦合	lu qi ou he	131
+陆气相互作用	lu qi xiang hu zuo yong	130
+南撤	nan che	108
+南落	nan luo	107
+南支	nan zhi	51
+南支急流	nan zhi ji liu	50
+能量守恒	neng liang shou heng	126
+逆梯度	ni ti du	62
+年际	nian ji	55
+年际变化	nian ji bian hua	57
+年际变率	nian ji bian lv	56
+偏差校正	pian cha jiao zheng	18
+频散	pin san	103
+频散关系	pin san guan xi	104
+平流层	ping liu ceng	29
+气候态	qi hou tai	119
+气块	qi kuai	69
+气旋式	qi xuan shi	86
+气旋式环流	qi xuan shi huan liu	87
+气旋性	qi xuan xing	80
+气旋性环流	qi xuan xing huan liu	81
+切变	qie bian	48
+切变线	qie bian xian	47
+缺测值	que ce zhi	117
+热层	re ceng	27
+热带波动	re dai bo dong	105
+热带季节内振荡	re dai ji jie nei zhen dang	93
+热泡	re pao	70
+时间步长	shi jian bu chang	120
+湿静力能	shi jing li neng	60
+水凝物	shui ning wu	37
+锁相	suo xiang	72
+太平洋经向模	tai ping yang jing xiang mo	9
+贴地层	tie di ceng	24
+通量校正	tong liang jiao zheng	19
+网格间距	wang ge jian ju	124
+位能	wei neng	97
+位势	wei shi	115
+位势高度	wei shi gao du	116
+位温	wei wen	114
+西风急流	xi feng ji liu	54
+西伸	xi shen	112
+西太副高	xi tai fu gao	113
+相空间	xiang kong jian	16
+斜压	xie ya	2
+行星尺度	xing xing chi du	3
+延伸期	yan shen qi	6
+延伸期降水预报	yan shen qi jiang shui yu bao	7
+遥相关	yao xiang guan	21
+遥相关型	yao xiang guan xing	20
+有限差分	you xian cha fen	121
+羽流	yu liu	71
+云底	yun di	102
+云底高度	yun di gao du	101
+云滴数浓度	yun di shu nong du	88
+云顶	yun ding	100
+云顶高度	yun ding gao du	99
+正压	zheng ya	1
+滞弹性	zhi tan xing	123
+中间层	zhong jian ceng	28
+重力波拖曳	zhong li bo tuo ye	89
+周期边界条件	zhou qi bian jie tiao jian	127
+自由大气	zi you da qi	22

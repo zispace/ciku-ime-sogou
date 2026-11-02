@@ -1,0 +1,14 @@
+# 词库名称: 高分子化学
+# 词库分类: 化学
+# 词库描述: 用于词库
+# 词条样例: 硫化条件、真鲷、橡胶混炼、矶钓、海钓
+# 解析词数: 7
+# 解析异常: 0
+
+船钓	chuan diao	2
+海钓	hai diao	1
+矶钓	ji diao	5
+硫化条件	liu hua tiao jian	6
+橡胶混炼	xiang jiao hun lian	7
+渔具	yu ju	3
+真鲷	zhen diao	4

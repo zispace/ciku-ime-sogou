@@ -1,0 +1,13 @@
+# 词库名称: 耕云种月
+# 词库分类: 天文学
+# 词库描述: 耕耘白云，云开处，一轮明月透出云翳，宛如在云间种下一枚明月。
+# 词条样例: 耕云种月、云田种月、云间种月、种月耕云、月种云耕
+# 解析词数: 6
+# 解析异常: 0
+
+耕云种月	geng yun zhong yue	6
+月种云耕	yue zhong yun geng	3
+云耕月种	yun geng yue zhong	4
+云间种月	yun jian zhong yue	2
+云田种月	yun tian zhong yue	1
+种月耕云	zhong yue geng yun	5

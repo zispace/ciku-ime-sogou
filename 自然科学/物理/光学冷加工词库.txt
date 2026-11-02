@@ -1,0 +1,65 @@
+# 词库名称: 光学冷加工词库
+# 词库分类: 光学
+# 词库描述: 方便输入识别
+# 词条样例: 溢胶残胶、磨砂面不良、侧面不良、漏膜、总高
+# 解析词数: 58
+# 解析异常: 0
+
+崩裂	beng lie	30
+标记	biao ji	23
+材料	cai liao	26
+侧崩	ce beng	29
+侧垂	ce chui	10
+侧面不良	ce mian bu liang	50
+尺寸	chi cun	47
+垂直度	chui zhi du	9
+粗糙度	cu cao du	17
+挡边	dang bian	41
+倒角	dao jiao	27
+顶高	ding gao	46
+定向角度	ding xiang jiao du	11
+反射波前	fan she bo qian	19
+反射光束偏离角	fan she guang shu pian li jiao	18
+厚度	hou du	48
+花斑	hua ban	35
+胶层不良	jiao ceng bu liang	53
+角度	jiao du	8
+焦距	jiao ju	16
+开胶	kai jiao	55
+可靠性测试	ke kao xing ce shi	1
+漏膜	lou mo	49
+棉花丝印	mian hua si yin	36
+面蒙	mian meng	31
+面形	mian xing	22
+膜裂	mo lie	57
+膜色不均	mo se bu jun	56
+磨砂面不良	mo sha mian bu liang	51
+膜指标	mo zhi biao	5
+抛光纹路	pao guang wen lu	52
+平面度	ping mian du	24
+平行度	ping xing du	25
+气泡	qi pao	38
+轻微蒙印	qing wei meng yin	34
+曲率半径	qu lv ban jing	15
+矢高	shi gao	44
+损伤	sun shang	4
+塔差	ta cha	7
+通光孔径	tong guang kong jing	28
+同轴度	tong zhou du	13
+透射波前	tou she bo qian	21
+透射光束偏离角	tou she guang shu pian li jiao	20
+涂漆不良	tu qi bu liang	42
+脱膜	tuo mo	40
+脱膜点	tuo mo dian	58
+椭圆度	tuo yuan du	39
+外径	wai jing	45
+位置度	wei zhi du	6
+吸收	xi shou	3
+相位延迟	xiang wei yan chi	12
+消光比	xiao guang bi	2
+严重蒙印	yan zhong meng yin	32
+溢胶残胶	yi jiao can jiao	54
+印子	yin zi	37
+中度蒙印	zhong du meng yin	33
+中心偏	zhong xin pian	14
+总高	zong gao	43

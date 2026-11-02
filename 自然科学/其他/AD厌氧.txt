@@ -1,0 +1,93 @@
+# 词库名称: AD厌氧
+# 词库分类: 生物
+# 词库描述: 厌氧AD
+# 词条样例: 生物质、化学需氧量、碳氮比、中温厌氧消化、低温厌氧消化、联合厌氧消化
+# 解析词数: 86
+# 解析异常: 0
+
+氨氮抑制	an dan yi zhi	25
+丙酸	bing suan	57
+餐厨垃圾	can chu la ji	42
+餐饮垃圾	can yin la ji	41
+产甲烷	chan jia wan	61
+产甲烷菌	chan jia wan jun	50
+产酸菌	chan suan jun	52
+产物与利用	chan wu yu li yong	11
+产乙酸	chan yi suan	62
+产乙酸菌	chan yi suan jun	51
+单相厌氧消化	dan xiang yan yang xiao hua	72
+低位热值	di wei re zhi	1
+低温厌氧消化	di wen yan yang xiao hua	73
+丁酸	ding suan	56
+二氧化碳脱除	er yang hua tan tuo chu	6
+反应阶段	fan ying jie duan	65
+干式厌氧消化	gan shi yan yang xiao hua	68
+高浓度有机废水	gao nong du you ji fei shui	36
+高位热值	gao wei re zhi	2
+高温厌氧消化	gao wen yan yang xiao hua	75
+工艺参数	gong yi can shu	32
+工艺类型	gong yi lei xing	76
+古菌	gu jun	47
+固体停留时间	gu ti ting liu shi jian	29
+化学需氧量	hua xue xu yang liang	79
+挥发性固体	hui fa xing gu ti	81
+挥发性脂肪酸	hui fa xing zhi fang suan	59
+甲烷含量	jia wan han liang	7
+碱度	jian du	28
+兼性厌氧菌	jian xing yan yang jun	46
+联合厌氧消化	lian he yan yang xiao hua	70
+连续搅拌反应器	lian xu jiao ban fan ying qi	67
+两相厌氧消化	liang xiang yan yang xiao hua	71
+硫化氢脱除	liu hua qing tuo chu	5
+硫化物抑制	liu hua wu yi zhi	24
+硫酸盐还原菌	liu suan yan huan yuan jun	44
+木质纤维素	mu zhi xian wei su	35
+钠离子抑制	na li zi yi zhi	23
+农作物秸秆	nong zuo wu jie gan	38
+膨胀颗粒污泥床	peng zhang ke li wu ni chuang	12
+气液分离器	qi ye fen li qi	16
+氢营养型产甲烷菌	qing ying yang xing chan jia wan jun	48
+热交换器	re jiao huan qi	15
+热值	re zhi	3
+乳酸	ru suan	55
+三相分离器	san xiang fen li qi	20
+上流式厌氧污泥床	shang liu shi yan yang wu ni chuang	66
+设备与装置	she bei yu zhuang zhi	22
+生化需氧量	sheng hua xu yang liang	78
+生物天然气	sheng wu tian ran qi	82
+生物质	sheng wu zhi	85
+生物质能	sheng wu zhi neng	84
+湿式厌氧消化	shi shi yan yang xiao hua	69
+市政粪便	shi zheng fen bian	33
+市政污泥	shi zheng wu ni	40
+双膜沼气柜	shuang mo zhao qi gui	19
+水解	shui jie	64
+水解菌	shui jie jun	53
+水力停留时间	shui li ting liu shi jian	30
+酸化	suan hua	63
+碳氮比	tan dan bi	77
+脱硫塔	tuo liu ta	17
+微生物类群	wei sheng wu lei qun	54
+温度梯度	wen du ti du	26
+限速步骤	xian su bu zhou	60
+消化液	xiao hua ye	10
+畜禽粪便	xu qin fen bian	39
+严格厌氧菌	yan ge yan yang jun	45
+厌氧滤池	yan yang lv chi	14
+厌氧消化	yan yang xiao hua	86
+厌氧消化罐	yan yang xiao hua guan	21
+厌氧折流板反应器	yan yang zhe liu ban fan ying qi	13
+氧化还原电位	yang hua huan yuan dian wei	27
+乙酸	yi suan	58
+乙酸营养型产甲烷菌	yi suan ying yang xing chan jia wan jun	49
+有机负荷率	you ji fu he lv	31
+油脂	you zhi	34
+原料与底物	yuan liao yu di wu	43
+园林垃圾	yuan lin la ji	37
+沼气	zhao qi	83
+沼气发电	zhao qi fa dian	4
+沼气净化系统	zhao qi jing hua xi tong	18
+沼液	zhao ye	8
+沼渣	zhao zha	9
+中温厌氧消化	zhong wen yan yang xiao hua	74
+总固体	zong gu ti	80

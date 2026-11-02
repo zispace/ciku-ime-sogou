@@ -1,0 +1,13 @@
+# 词库名称: 江苏警官学院院督
+# 词库分类: 其他
+# 词库描述: 院督细则
+# 词条样例: 治安系一大队、侦查系一大队、管理系二大队、管理系一大队、侦查系二大队
+# 解析词数: 6
+# 解析异常: 0
+
+管理系二大队	guan li xi er da dui	5
+管理系一大队	guan li xi yi da dui	6
+侦查系二大队	zhen cha xi er da dui	1
+侦查系一大队	zhen cha xi yi da dui	2
+治安系二大队	zhi an xi er da dui	3
+治安系一大队	zhi an xi yi da dui	4

@@ -1,0 +1,18 @@
+# 词库名称: 井控
+# 词库分类: 其它
+# 词库描述: 石油工程、机械、井控
+# 词条样例: 井控中心、节流管汇、压井管汇、内防喷工具、控制系统、采油树
+# 解析词数: 11
+# 解析异常: 0
+
+采油树	cai you shu	1
+法兰	fa lan	6
+防喷器	fang pen qi	10
+节流管汇	jie liu guan hui	9
+井控中心	jing kong zhong xin	11
+控制系统	kong zhi xi tong	3
+内防喷工具	nei fang pen gong ju	7
+套管头	tao guan tou	2
+压井管汇	ya jing guan hui	8
+远控台	yuan kong tai	4
+栽丝法兰	zai si fa lan	5

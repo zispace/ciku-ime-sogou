@@ -1,0 +1,22 @@
+# 词库名称: 全等三角和平面几何
+# 词库分类: 数学
+# 词库描述: 词库里的这一群词汇目前只有全等的，此后还可能有别的词，比如平行四边形的
+# 词条样例: 全等、全等三角形、斜边直角边定理、边边边定理、边角边定理、角边角定理
+# 解析词数: 15
+# 解析异常: 0
+
+边边边	bian bian bian	7
+边角边	bian jiao bian	6
+垂直平分线	chui zhi ping fen xian	3
+对应边	dui ying bian	13
+对应顶点	dui ying ding dian	10
+对应角	dui ying jiao	12
+角边角	jiao bian jiao	5
+角角边	jiao jiao bian	9
+角平分线	jiao ping fen xian	4
+解三角形	jie san jiao xing	1
+全等	quan deng	15
+全等三角形	quan deng san jiao xing	14
+全等形	quan deng xing	11
+三线合一	san xian he yi	2
+斜边直角边	xie bian zhi jiao bian	8

@@ -1,0 +1,12 @@
+# 词库名称: 噬菌体
+# 词库分类: 微生物
+# 词库描述: 一种吃微生物并分解的细菌。
+# 词条样例: 疯狂的细菌、细菌魔鬼、病毒克星、让人疯狂、已无敌
+# 解析词数: 5
+# 解析异常: 0
+
+病毒克星	bing du ke xing	3
+疯狂的细菌	feng kuang de xi jun	5
+让人疯狂	rang ren feng kuang	2
+细菌魔鬼	xi jun mo gui	4
+已无敌	yi wu di	1

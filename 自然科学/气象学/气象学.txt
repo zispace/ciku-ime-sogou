@@ -1,0 +1,12 @@
+# 词库名称: 气象学
+# 词库分类: 气象学
+# 词库描述: 好好学气象 天天好预报
+# 词条样例: 大气探测、大气物理、气溶胶、天气学原理、动力气象学
+# 解析词数: 5
+# 解析异常: 0
+
+大气探测	da qi tan ce	5
+大气物理	da qi wu li	4
+动力气象学	dong li qi xiang xue	1
+气溶胶	qi rong jiao	3
+天气学原理	tian qi xue yuan li	2

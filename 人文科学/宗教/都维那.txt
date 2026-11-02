@@ -1,0 +1,13 @@
+# 词库名称: 都维那
+# 词库分类: 佛教
+# 词库描述: 寺院三纲名称
+# 词条样例: 寺主僧、都维那、善护、志操、惠玚
+# 解析词数: 6
+# 解析异常: 0
+
+都维那	dou wei na	6
+惠玚	hui chang	1
+善护	shan hu	5
+上座僧	shang zuo seng	4
+寺主僧	si zhu seng	3
+志操	zhi cao	2

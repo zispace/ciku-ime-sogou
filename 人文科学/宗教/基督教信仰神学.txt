@@ -1,0 +1,16 @@
+# 词库名称: 基督教信仰神学
+# 词库分类: 基督教
+# 词库描述: 基督徒交流、互动及神学研究所常使用的词汇，包括中文及英文。
+# 词条样例: 基督耶稣、拯救、赎罪祭、和合本、研读本、研修本
+# 解析词数: 9
+# 解析异常: 0
+
+和合本	he he ben	4
+基督耶稣	ji du ye su	8
+救赎主	jiu shu zhu	7
+赎罪祭	shu zui ji	5
+新译本	xin yi ben	3
+研读本	yan du ben	2
+研修本	yan xiu ben	1
+耶稣基督	ye su ji du	9
+拯救	zheng jiu	6

@@ -1,0 +1,75 @@
+# 词库名称: 成都市大邑县乡镇，学校，小区地名
+# 词库分类: 其他
+# 词库描述: 大邑县乡镇，学校，小区地名
+# 词条样例: 沙渠街道、悦来镇、安仁镇、江镇、韩场镇、凤凰村
+# 解析词数: 68
+# 解析异常: 0
+
+安仁和院小区	an ren he yuan xiao qu	4
+安仁镇	an ren zhen	62
+安仁镇公立卫生院	an ren zhen gong li wei sheng yuan	33
+大邑县人民医院	da yi xian ren min yi yuan	36
+大邑县中医医院	da yi xian zhong yi yi yuan	35
+董场金桂苑小区	dong chang jin gui yuan xiao qu	2
+董场镇	dong chang zhen	57
+董场镇卫生院	dong chang zhen wei sheng yuan	27
+分水社区	fen shui she qu	51
+凤凰村	feng huang cun	50
+韩场稻香居小区	han chang dao xiang ju xiao qu	1
+韩场镇	han chang zhen	56
+韩场镇卫生院	han chang zhen wei sheng yuan	24
+翰城国际广场	han cheng guo ji guang chang	11
+鹤鸣镇	he ming zhen	54
+花水湾温泉小镇	hua shui wan wen quan xiao zhen	7
+花水湾镇	hua shui wan zhen	60
+花水湾镇卫生院	hua shui wan zhen wei sheng yuan	29
+黄土村社区	huang tu cun she qu	39
+江镇	jiang zhen	61
+江镇卫生院	jiang zhen wei sheng yuan	23
+金龙村	jin long cun	47
+金星乡	jin xing xiang	52
+金星乡卫生院	jin xing xiang wei sheng yuan	21
+锦绣一方小区	jin xiu yi fang xiao qu	14
+金域华庭小区	jin yu hua ting xiao qu	19
+晋原街道	jin yuan jie dao	68
+晋原街道社区卫生服务中心	jin yuan jie dao she qu wei sheng fu wu zhong xin	34
+凯旋城小区	kai xuan cheng xiao qu	15
+梁坪村	liang ping cun	46
+凉水井村	liang shui jing cun	42
+坪域村委会	ping yu cun wei hui	40
+七沟村	qi gou cun	43
+清江村	qing jiang cun	45
+青霞街道	qing xia jie dao	67
+青霞街道社区卫生服务中心	qing xia jie dao she qu wei sheng fu wu zhong xin	26
+青霞幸福里小区	qing xia xing fu li xiao qu	6
+润州国际华府	run zhou guo ji hua fu	18
+三岔镇	san cha zhen	55
+三岔镇卫生院	san cha zhen wei sheng yuan	25
+沙渠翰林院小区	sha qu han lin yuan xiao qu	5
+沙渠街道	sha qu jie dao	66
+沙渠街道社区卫生服务中心	sha qu jie dao she qu wei sheng fu wu zhong xin	31
+圣桦城华府	sheng hua cheng hua fu	20
+舒家沟社区	shu jia gou she qu	41
+桃源新城小区	tao yuan xin cheng xiao qu	12
+王泗滨河苑小区	wang si bin he yuan xiao qu	3
+王泗镇	wang si zhen	65
+王泗镇中心卫生院	wang si zhen zhong xin wei sheng yuan	32
+雾山乡	wu shan xiang	53
+雾山乡卫生院	wu shan xiang wei sheng yuan	22
+五童村	wu tong cun	48
+西岭名居小区	xi ling ming ju xiao qu	8
+西岭镇	xi ling zhen	59
+西岭镇卫生院	xi ling zhen wei sheng yuan	28
+香槟国际花园	xiang bin guo ji hua yuan	13
+斜源镇	xie yuan zhen	58
+新场镇	xin chang zhen	64
+杨沟村	yang gou cun	44
+邑城大院小区	yi cheng da yuan xiao qu	10
+邑品天成小区	yi pin tian cheng xiao qu	9
+义兴村委会	yi xing cun wei hui	38
+优山樾园小区	you shan yue yuan xiao qu	16
+友谊村	you yi cun	49
+鱼泉村委会	yu quan cun wei hui	37
+悦来镇	yue lai zhen	63
+悦来镇公立卫生院	yue lai zhen gong li wei sheng yuan	30
+中铁云上小区	zhong tie yun shang xiao qu	17

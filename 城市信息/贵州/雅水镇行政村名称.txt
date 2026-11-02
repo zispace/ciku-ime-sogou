@@ -1,0 +1,16 @@
+# 词库名称: 雅水镇行政村名称
+# 词库分类: 行政区划地名
+# 词库描述: 雅水镇行政村名称
+# 词条样例: 雅水村、大龙村、下兴村、道力村、摆炉村
+# 解析词数: 9
+# 解析异常: 0
+
+摆炉村	bai lu cun	5
+播潭村	bo tan cun	2
+大龙村	da long cun	8
+道力村	dao li cun	6
+街上村	jie shang cun	1
+葡林村	pu lin cun	3
+下兴村	xia xing cun	7
+新民村	xin min cun	4
+雅水村	ya shui cun	9

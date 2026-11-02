@@ -1,0 +1,12 @@
+# 词库名称: 云南弘绑融资担保有限公司
+# 词库分类: 单位机构名
+# 词库描述: 云南弘绑融资担保有限公司
+# 词条样例: 弘绑融资担保有限公司、云南弘绑融资担保、弘绑融资担保、云南弘绑、弘绑融资
+# 解析词数: 5
+# 解析异常: 0
+
+弘绑融资	hong bang rong zi	1
+弘绑融资担保	hong bang rong zi dan bao	3
+弘绑融资担保有限公司	hong bang rong zi dan bao you xian gong si	5
+云南弘绑	yun nan hong bang	2
+云南弘绑融资担保	yun nan hong bang rong zi dan bao	4

@@ -1,0 +1,15 @@
+# 词库名称: 重庆扬啟企业营销策划有限公司
+# 词库分类: 其他
+# 词库描述: 因我们的工作性质，日常有非常多的陌生用户会涉及到输入我们名字的情况。该但名字“扬啟”的啟字，在很多场景里面输入拼音后会匹配成扬启（包括现在的百度百科里面都是），造成了我们在工作中非常多的困难和麻烦。恳请搜狗输入官方团队将此词及相关的信息予以添加，便于以后在输入的场景中，输入“yangqi”，就能有“扬啟”的选项，我们不求排名，排最后都行，只要能有。感谢感谢，辛苦辛苦
+# 词条样例: 重庆扬啟企业营销策划有限公司、扬啟策划、扬啟推广、扬啟团队、重庆扬啟策划、重庆扬啟推广
+# 解析词数: 8
+# 解析异常: 0
+
+重庆扬啟策划	chong qing yang qi ce hua	3
+重庆扬啟企业营销策划有限公司	chong qing yang qi qi ye ying xiao ce hua you xian gong si	8
+重庆扬啟推广	chong qing yang qi tui guang	1
+扬啟	yang qi	2
+扬啟策划	yang qi ce hua	7
+扬啟策划推广	yang qi ce hua tui guang	5
+扬啟团队	yang qi tuan dui	4
+扬啟推广	yang qi tui guang	6

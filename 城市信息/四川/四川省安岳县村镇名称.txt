@@ -1,0 +1,15 @@
+# 词库名称: 四川省安岳县村镇名称
+# 词库分类: 行政区划地名
+# 词库描述: 包括安岳县所有镇、乡、村名称。如岳阳镇、龙台镇、天马乡、九龙乡、文田村、码头村等等。
+# 词条样例: 岳阳镇、八庙乡、龙台镇、文田村、码头村
+# 解析词数: 8
+# 解析异常: 0
+
+八庙乡	ba miao xiang	3
+九龙乡	jiu long xiang	4
+龙台镇	long tai zhen	7
+码头村	ma tou cun	1
+石羊镇	shi yang zhen	6
+通贤镇	tong xian zhen	5
+文田村	wen tian cun	2
+岳阳镇	yue yang zhen	8

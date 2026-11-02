@@ -1,0 +1,65 @@
+# 词库名称: 基本建设预算名词
+# 词库分类: 理工类
+# 词库描述: 基本建设预算名词
+# 词条样例: 单位工程、基本建设预算文件、基本建设单项工程综合概预算书、建筑安装工程概算定额、建筑安装工人平均工资等级
+# 解析词数: 58
+# 解析异常: 0
+
+单位工程	dan wei gong cheng	50
+单位工程计划利润	dan wei gong cheng ji hua li run	5
+单位工程间接费	dan wei gong cheng jian jie fei	9
+单位工程其他直接费	dan wei gong cheng qi ta zhi jie fei	13
+单位工程直接费	dan wei gong cheng zhi jie fei	14
+单项工程	dan xiang gong cheng	51
+冬雨季施工增加费	dong yu ji shi gong zeng jia fei	11
+分部工程	fen bu gong cheng	49
+分项工程	fen xiang gong cheng	48
+基本建设单位工程概预算书	ji ben jian she dan wei gong cheng gai yu suan shu	46
+基本建设单项工程综合概预算书	ji ben jian she dan xiang gong cheng zong he gai yu suan shu	45
+基本建设工程建设费用	ji ben jian she gong cheng jian she fei yong	16
+基本建设工程竣工决算	ji ben jian she gong cheng jun gong jue suan	53
+基本建设工程项目其他费用概算书	ji ben jian she gong cheng xiang mu qi ta fei yong gai suan shu	44
+基本建设回收金额	ji ben jian she hui shou jin e	3
+基本建设三算	ji ben jian she san suan	56
+基本建设设计概算	ji ben jian she she ji gai suan	55
+基本建设设计预算	ji ben jian she she ji yu suan	54
+基本建设施工预算	ji ben jian she shi gong yu suan	52
+基本建设项目其他费用	ji ben jian she xiang mu qi ta fei yong	7
+基本建设项目总概预算书	ji ben jian she xiang mu zong gai yu suan shu	43
+基本建设预备费	ji ben jian she yu bei fei	4
+基本建设预算	ji ben jian she yu suan	58
+基本建设预算文件	ji ben jian she yu suan wen jian	47
+基本建设预算制度	ji ben jian she yu suan zhi du	57
+建筑安装工程材料预算价格	jian zhu an zhuang gong cheng cai liao yu suan jia ge	37
+建筑安装工程单位估价表	jian zhu an zhuang gong cheng dan wei gu jia biao	35
+建筑安装工程费用	jian zhu an zhuang gong cheng fei yong	15
+建筑安装工程概算定额	jian zhu an zhuang gong cheng gai suan ding e	41
+建筑安装工程概算指标	jian zhu an zhuang gong cheng gai suan zhi biao	34
+建筑安装工程预算包干	jian zhu an zhuang gong cheng yu suan bao gan	1
+建筑安装工程预算定额	jian zhu an zhuang gong cheng yu suan ding e	42
+建筑安装工人级差级的日工资标准	jian zhu an zhuang gong ren ji cha ji de ri gong zi biao zhun	38
+建筑安装工人平均工资等级	jian zhu an zhuang gong ren ping jun gong zi deng ji	40
+建筑工程大型土石方工程量	jian zhu gong cheng da xing tu shi fang gong cheng liang	28
+建筑工程打桩工程量	jian zhu gong cheng da zhuang gong cheng liang	26
+建筑工程构筑物工程量	jian zhu gong cheng gou zhu wu gong cheng liang	18
+建筑工程混凝土及钢筋混凝土工程量	jian zhu gong cheng hun ning tu ji gang jin hun ning tu gong cheng liang	23
+建筑工程技术经济指标	jian zhu gong cheng ji shu jing ji zhi biao	2
+建筑工程脚手架工程量	jian zhu gong cheng jiao shou jia gong cheng liang	24
+建筑工程金属结构工程量	jian zhu gong cheng jin shu jie gou gong cheng liang	17
+建筑工程量	jian zhu gong cheng liang	29
+建筑工程楼地面工程量	jian zhu gong cheng lou di mian gong cheng liang	21
+建筑工程木结构工程量	jian zhu gong cheng mu jie gou gong cheng liang	22
+建筑工程土石方工程量	jian zhu gong cheng tu shi fang gong cheng liang	27
+建筑工程屋面工程量	jian zhu gong cheng wu mian gong cheng liang	20
+建筑工程砖石工程量	jian zhu gong cheng zhuan shi gong cheng liang	25
+建筑工程装饰工程量	jian zhu gong cheng zhuang shi gong cheng liang	19
+建筑面积	jian zhu mian ji	33
+建筑使用面积	jian zhu shi yong mian ji	32
+建筑体积	jian zhu ti ji	30
+建筑占地面积	jian zhu zhan di mian ji	31
+临时设施包干费	lin shi she shi bao gan fei	6
+设备工器具购置费	she bei gong qi ju gou zhi fei	8
+施工机械台班	shi gong ji xie tai ban	39
+施工机械台班单价	shi gong ji xie tai ban dan jia	36
+夜间施工增加费	ye jian shi gong zeng jia fei	12
+远征工程增加费	yuan zheng gong cheng zeng jia fei	10

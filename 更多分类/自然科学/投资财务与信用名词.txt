@@ -1,0 +1,103 @@
+# 词库名称: 投资财务与信用名词
+# 词库分类: 理工类
+# 词库描述: 投资财务与信用名词
+# 词条样例: 投资财务与信用、基本建设财务管理体制、建筑企业流动资金构成、建筑安装工程投资、追加投资
+# 解析词数: 96
+# 解析异常: 0
+
+财政投资率	cai zheng tou zi lv	2
+长期资金市场	chang qi zi jin shi chang	20
+出口工业品生产专项贷款	chu kou gong ye pin sheng chan zhuan xiang dai kuan	26
+大流动资金制度	da liu dong zi jin zhi du	87
+大型临时设施费	da xing lin shi she shi fei	9
+地方级拨款限额	di fang ji bo kuan xian e	59
+地方建筑材料生产专项贷款	di fang jian zhu cai liao sheng chan zhuan xiang dai kuan	24
+地方自筹基本建设资金	di fang zi chou ji ben jian she zi jin	17
+地质勘探拨款	di zhi kan tan bo kuan	62
+地质勘探单位存款	di zhi kan tan dan wei cun kuan	47
+更新改造措施贷款	geng xin gai zao cuo shi dai kuan	30
+更新改造临时周转贷款	geng xin gai zao lin shi zhou zhuan dai kuan	40
+工业交通企业挖革改贷款	gong ye jiao tong qi ye wa ge gai dai kuan	27
+固定资产贷款期限	gu ding zi chan dai kuan qi xian	33
+固定资产投资贷款的经济效益	gu ding zi chan tou zi dai kuan de jing ji xiao yi	32
+固定资产投资贷款合同	gu ding zi chan tou zi dai kuan he tong	34
+固定资产投资额	gu ding zi chan tou zi e	84
+固定资产投资计划	gu ding zi chan tou zi ji hua	85
+固定资产投资积累率	gu ding zi chan tou zi ji lei lv	3
+国家建设债券	guo jia jian she zhai quan	19
+国家专业投资公司	guo jia zhuan ye tou zi gong si	93
+缓建单位生产自立贷款	huan jian dan wei sheng chan zi li dai kuan	39
+基本建设拨款	ji ben jian she bo kuan	74
+基本建设拨款的四按原则	ji ben jian she bo kuan de si an yuan ze	72
+基本建设拨款额	ji ben jian she bo kuan e	66
+基本建设拨款改贷款	ji ben jian she bo kuan gai dai kuan	36
+基本建设拨款限额	ji ben jian she bo kuan xian e	61
+基本建设拨款依据	ji ben jian she bo kuan yi ju	71
+基本建设财务	ji ben jian she cai wu	91
+基本建设财务管理体制	ji ben jian she cai wu guan li ti zhi	94
+基本建设财务信用学	ji ben jian she cai wu xin yong xue	95
+基本建设存款	ji ben jian she cun kuan	52
+基本建设贷款年度还款计划	ji ben jian she dai kuan nian du huan kuan ji hua	53
+基本建设贷款年度用款计划	ji ben jian she dai kuan nian du yong kuan ji hua	54
+基本建设贷款协议书	ji ben jian she dai kuan xie yi shu	44
+基本建设贷款原则	ji ben jian she dai kuan yuan ze	35
+基本建设的财政性存款	ji ben jian she de cai zheng xing cun kuan	51
+基本建设的企业性存款	ji ben jian she de qi ye xing cun kuan	50
+基本建设基金制	ji ben jian she ji jin zhi	73
+基本建设结算	ji ben jian she jie suan	15
+基本建设结转投资	ji ben jian she jie zhuan tou zi	80
+基本建设其他支出核销率	ji ben jian she qi ta zhi chu he xiao lv	4
+基本建设设备拨款	ji ben jian she she bei bo kuan	64
+基本建设设备投资	ji ben jian she she bei tou zi	82
+基本建设收入	ji ben jian she shou ru	12
+基本建设投资贷款	ji ben jian she tou zi dai kuan	46
+基本建设委托贷款	ji ben jian she wei tuo dai kuan	42
+基本建设信托贷款	ji ben jian she xin tuo dai kuan	41
+基本建设信用	ji ben jian she xin yong	57
+基本建设逾期贷款率	ji ben jian she yu qi dai kuan lv	31
+基本建设支出预算	ji ben jian she zhi chu yu suan	75
+建设成本	jian she cheng ben	11
+建设单位财务计划	jian she dan wei cai wu ji hua	70
+建设单位存款	jian she dan wei cun kuan	49
+建设单位动员内部资源	jian she dan wei dong yuan nei bu zi yuan	68
+建设单位上年结余资金	jian she dan wei shang nian jie yu zi jin	69
+建设银行信贷计划	jian she yin hang xin dai ji hua	55
+建筑安装工程拨款	jian zhu an zhuang gong cheng bo kuan	65
+建筑安装工程价款结算	jian zhu an zhuang gong cheng jia kuan jie suan	14
+建筑安装工程投资	jian zhu an zhuang gong cheng tou zi	83
+建筑安装工程预付备料款制度	jian zhu an zhuang gong cheng yu fu bei liao kuan zhi du	89
+建筑安装企业存款	jian zhu an zhuang qi ye cun kuan	48
+建筑企业流动资金构成	jian zhu qi ye liu dong zi jin gou cheng	90
+联合试车费	lian he shi che fei	10
+煤炭挖革改贷款	mei tan wa ge gai dai kuan	37
+年度基本建设财务决算	nian du ji ben jian she cai wu jue suan	13
+其他基本建设拨款	qi ta ji ben jian she bo kuan	63
+其他基本建设投资	qi ta ji ben jian she tou zi	81
+企业投资率	qi ye tou zi lv	1
+企业自筹基本建设资金	qi ye zi chou ji ben jian she zi jin	16
+生产职工培训费	sheng chan zhi gong pei xun fei	6
+施工企业超定额储备材料贷款	shi gong qi ye chao ding e chu bei cai liao dai kuan	21
+施工企业流动资金全额信贷制度	shi gong qi ye liu dong zi jin quan e xin dai zhi du	86
+施工企业统一流动资金制度	shi gong qi ye tong yi liu dong zi jin zhi du	88
+投资包干	tou zi bao gan	58
+投资财务与信用	tou zi cai wu yu xin yong	96
+投资筹集	tou zi chou ji	76
+投资风险	tou zi feng xian	78
+投资核销率	tou zi he xiao lv	7
+投资项目的贷款审查	tou zi xiang mu de dai kuan shen cha	43
+投资信托公司	tou zi xin tuo gong si	92
+投资信用	tou zi xin yong	56
+投资性贷款	tou zi xing dai kuan	45
+投资咨询	tou zi zi xun	77
+土地开发和商品房贷款	tu di kai fa he shang pin fang dai kuan	22
+小型基本建设贷款	xiao xing ji ben jian she dai kuan	29
+小型技术措施贷款	xiao xing ji shu cuo shi dai kuan	28
+新增为以后年度储备	xin zeng wei yi hou nian du chu bei	67
+引进技术设备国内配套贷款	yin jin ji shu she bei guo nei pei tao dai kuan	25
+应核销基本建设其他支出	ying he xiao ji ben jian she qi ta zhi chu	5
+应核销投资支出	ying he xiao tou zi zhi chu	8
+中短期设备贷款	zhong duan qi she bei dai kuan	23
+中央级拨款限额	zhong yang ji bo kuan xian e	60
+周转储备性贷款	zhou zhuan chu bei xing dai kuan	38
+追加投资	zhui jia tou zi	79
+自筹基本建设资金	zi chou ji ben jian she zi jin	18

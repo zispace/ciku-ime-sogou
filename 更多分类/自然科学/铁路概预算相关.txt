@@ -1,0 +1,76 @@
+# 词库名称: 铁路概预算相关
+# 词库分类: 理工类
+# 词库描述: 用于铁路概预算的词库
+# 词条样例: 预算、总概算、道碴、道砟、定额库
+# 解析词数: 69
+# 解析异常: 0
+
+比较方案	bi jiao fang an	11
+部控	bu kong	46
+材料厂	cai liao chang	18
+材料供应计划	cai liao gong ying ji hua	40
+厂发料	chang fa liao	19
+长轨条焊接	chang gui tiao han jie	16
+长链	chang lian	42
+车站表	che zhan biao	14
+初测	chu ce	45
+初设	chu she	55
+存梁场	cun liang chang	25
+大临	da lin	32
+当地料	dang di liao	39
+道碴	dao cha	60
+道砟	dao zha	59
+定测	ding ce	44
+定额库	ding e ku	58
+断链	duan lian	43
+短链	duan lian	41
+分劈	fen pi	4
+盖板箱涵	gai ban xiang han	37
+改建	gai jian	8
+概算	gai suan	68
+概算分劈	gai suan fen pi	3
+高速公司	gao su gong si	50
+轨排场	gui pai chang	22
+核备	he bei	2
+核备概算	he bei gai suan	1
+汇总总概算	hui zong zong gai suan	62
+汇总综合概算	hui zong zong he gai suan	63
+既有线	ji you xian	9
+甲供料	jia gong liao	48
+甲控	jia kong	47
+鉴定中心	jian ding zhong xin	51
+建管	jian guan	49
+鉴修	jian xiu	54
+矩形涵	ju xing han	36
+可研	ke yan	57
+框构	kuang gou	34
+框构桥	kuang gou qiao	33
+框架涵	kuang jia han	35
+梁场	liang chang	26
+临时辅助企业	lin shi fu zhu qi ye	27
+铺轨基地	pu gui ji di	17
+桥涵表	qiao han biao	15
+施工过渡	shi gong guo du	6
+施工配合费	shi gong pei he fei	30
+施组	shi zu	69
+土源点	tu yuan dian	13
+推荐方案	tui jian fang an	12
+小临	xiao lin	31
+新建	xin jian	7
+新线	xin xian	10
+验收	yan shou	28
+预备费	yu bei fei	5
+预估算	yu gu suan	66
+预可研	yu ke yan	56
+预审	yu shen	53
+预审会	yu shen hui	52
+预算	yu suan	67
+直拨料	zhi bo liao	21
+制存梁场	zhi cun liang chang	23
+直发料	zhi fa liao	20
+制梁场	zhi liang chang	24
+中粗砂	zhong cu sha	38
+中检	zhong jian	29
+总概算	zong gai suan	64
+总概算汇总	zong gai suan hui zong	61
+综合概算	zong he gai suan	65

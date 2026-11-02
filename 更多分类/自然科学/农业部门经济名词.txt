@@ -1,0 +1,97 @@
+# 词库名称: 农业部门经济名词
+# 词库分类: 理工类
+# 词库描述: 农业部门经济名词
+# 词条样例: 作物、粮食作物、油料作物、农作制度、复种指数
+# 解析词数: 90
+# 解析异常: 0
+
+捕捞强度	bu lao qiang du	5
+菜篮子工程	cai lan zi gong cheng	35
+草场	cao chang	18
+草原	cao yuan	19
+草原建设	cao yuan jian she	17
+草原生产能力	cao yuan sheng chan neng li	16
+畜禽生产周期	chu qin sheng chan zhou qi	23
+畜禽再生产	chu qin zai sheng chan	24
+畜群结构	chu qun jie gou	31
+畜群周转计划	chu qun zhou zhuan ji hua	25
+淡水养殖	dan shui yang zhi	11
+单位面积饲草产量	dan wei mian ji si cao chan liang	15
+单位面积畜产品产量	dan wei mian ji xu chan pin chan liang	14
+动物饲养业	dong wu si yang ye	36
+多熟制	duo shu zhi	77
+饵料系数	er liao xi shu	7
+防护林	fang hu lin	47
+肥料	fei liao	65
+肥料利用率	fei liao li yong lv	64
+副业	fu ye	1
+复种	fu zhong	75
+复种指数	fu zhong zhi shu	74
+耕作制度	geng zuo zhi du	79
+谷类作物	gu lei zuo wu	86
+国营牧场	guo ying mu chang	33
+海水养殖	hai shui yang zhi	10
+海洋渔业	hai yang yu ye	3
+换茬	huan cha	67
+家畜利用年限	jia chu li yong nian xian	20
+家畜品种区域规划	jia chu pin zhong qu yu gui hua	21
+家畜饲料	jia chu si liao	28
+经济林	jing ji lin	48
+经济杂交	jing ji za jiao	27
+经济作物	jing ji zuo wu	85
+粮食作物	liang shi zuo wu	87
+林木生长量	lin mu sheng zhang liang	54
+林权	lin quan	43
+林业	lin ye	59
+林业基金	lin ye ji jin	44
+轮作	lun zuo	68
+绿肥	lv fei	60
+绿肥作物	lv fei zuo wu	81
+母畜生产周期	mu chu sheng chan zhou qi	22
+牧区	mu qu	41
+农业部门经济	nong ye bu men jing ji	90
+农作制度	nong zuo zhi du	76
+森林保护条例	sen lin bao hu tiao li	57
+森林覆盖率	sen lin fu gai lv	50
+森林经营	sen lin jing ying	56
+森林蓄积量	sen lin xu ji liang	46
+森林永续利用	sen lin yong xu li yong	45
+森林资源	sen lin zi yuan	55
+牲畜出栏率	sheng chu chu lan lv	26
+生态林业	sheng tai lin ye	58
+生态畜牧业	sheng tai xu mu ye	37
+食物	shi wu	72
+收获率	shou huo lv	73
+水产品	shui chan pin	9
+水产业	shui chan ye	12
+水产资源	shui chan zi yuan	4
+饲料作物	si liao zuo wu	82
+糖料作物	tang liao zuo wu	83
+土壤耕作制	tu rang geng zuo zhi	80
+无机肥料	wu ji fei liao	62
+无霜期	wu shuang qi	63
+薪炭林	xin tan lin	49
+畜产品商品率	xu chan pin shang pin lv	30
+畜牧业	xu mu ye	40
+畜牧业分区	xu mu ye fen qu	38
+畜牧业类型	xu mu ye lei xing	39
+养禽业	yang qin ye	34
+用材林	yong cai lin	51
+有机肥料	you ji fei liao	61
+油料作物	you liao zuo wu	84
+游牧	you mu	32
+渔税	yu shui	8
+渔业	yu ye	13
+渔业贷款	yu ye dai kuan	6
+远洋渔业	yuan yang yu ye	2
+杂粮	za liang	70
+植树节	zhi shu jie	52
+中华人民共和国森林法	zhong hua ren min gong he guo sen lin fa	42
+种植业	zhong zhi ye	89
+种植制度	zhong zhi zhi du	78
+主粮	zhu liang	71
+自留畜	zi liu chu	29
+自留山	zi liu shan	53
+总收获量	zong shou huo liang	66
+作物	zuo wu	88
+作物布局	zuo wu bu ju	69

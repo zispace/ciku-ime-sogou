@@ -1,0 +1,93 @@
+# 词库名称: 植物名称
+# 词库分类: 理工类
+# 词库描述: 植物名称
+# 词条样例: 树蕨、银边翠、兰壶花、五色水仙、洋荷花
+# 解析词数: 86
+# 解析异常: 0
+
+矮丛紫衫	ai cong zi shan	8
+矮紫衫	ai zi shan	9
+八月炸	ba yue zha	52
+白蔹	bai lian	4
+百香果	bai xiang guo	59
+北京山梅花	bei jing shan mei hua	1
+薄叶向日葵	bo ye xiang ri kui	17
+草夹竹桃	cao jia zhu tao	21
+叉子圆柏	cha zi yuan bai	11
+柴荆芥	chai jing jie	44
+车轮菊	che lun ju	83
+臭橘子	chou ju zi	23
+臭梧桐	chou wu tong	27
+翠柏	cui bai	13
+翠蓝柏	cui lan bai	15
+大花金鸡菊	da hua jin ji ju	19
+大花凌霄	da hua ling xiao	37
+大紫背浮萍	da zi bei fu ping	68
+粉柏	fen bai	14
+福禄考	fu lu kao	22
+梗草	geng cao	36
+枸橘	gou ju	24
+古代稀	gu dai xi	64
+海州常山	hai zhou chang shan	28
+荷包花	he bao hua	31
+荷包牡丹	he bao mu dan	32
+黑柠条	hei ning tiao	49
+红升麻	hong sheng ma	41
+猴獠刺	hou liao ci	48
+虎麻	hu ma	40
+花半边莲	hua ban bian lian	71
+假龙头	jia long tou	72
+枷罗木	jia luo mu	7
+剑叶波斯菊	jian ye bo si ju	18
+锦熟黄杨	jin shu huang yang	34
+兰壶花	lan hu hua	76
+蓝瓶花	lan ping hua	78
+蓝亚麻	lan ya ma	57
+铃铛花	ling dang hua	35
+凌时化	ling shi hua	38
+落新妇	luo xin fu	42
+美洲凌霄花	mei zhou ling xiao hua	47
+南非半边莲	nan fei ban bian lian	70
+欧洲荚蒾	ou zhou jia mi	6
+欧洲琼花	ou zhou qiong hua	5
+泡大桐	pao da tong	26
+蒲包花	pu bao hua	30
+葡萄百合	pu tao bai he	81
+葡萄风信子	pu tao feng xin zi	85
+葡萄麝香兰	pu tao she xiang lan	79
+葡萄水仙	pu tao shui xian	77
+扦扦活	qian qian huo	33
+千叶葵	qian ye kui	16
+三叶木通	san ye mu tong	53
+砂地柏	sha di bai	10
+山柏树	shan bai shu	12
+山梗菜	shan geng cai	73
+山枸杞	shan gou qi	46
+树蕨	shu jue	86
+水荷叶	shui he ye	69
+水镜草	shui jing cao	67
+水葵	shui kui	66
+送别花	song bie hua	63
+送春花	song chun hua	65
+太平花	tai ping hua	2
+庭芥	ting jie	54
+兔儿牡丹	tu er mu dan	29
+晚春锦	wan chun jin	62
+五色水仙	wu se shui xian	75
+武葳花	wu wei hua	39
+五爪藤	wu zhao teng	3
+细叶沿阶草	xi ye yan jie cao	84
+象白牙	xiang bai ya	58
+香雪球	xiang xue qiu	55
+小叶锦鸡儿	xiao ye jin ji er	51
+小叶金雀花	xiao ye jin que hua	50
+亚麻花	ya ma hua	56
+洋荷花	yang he hua	74
+洋梅花	yang mei hua	20
+样石榴	yang shi liu	61
+野荆芥	ye jing jie	43
+银边翠	yin bian cui	80
+玉蝉花	yu chan hua	82
+追骨风	zhui gu feng	25
+紫果西番莲	zi guo xi fan lian	60
+紫荆芥	zi jing jie	45

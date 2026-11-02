@@ -1,0 +1,193 @@
+# 词库名称: .NET 术语
+# 词库分类: 理工类
+# 词库描述: Microsoft .NET技术重的术语。 ——Powered by Anders Liu
+# 词条样例: 锚定、移动控件、程序集、程序集缓存、属性
+# 解析词数: 186
+# 解析异常: 0
+
+安全标识符	an quan biao zhi fu	37
+安全说明符	an quan shuo ming fu	38
+版本策略	ban ben ce lue	3
+本机代码	ben ji dai ma	63
+边界	bian jie	164
+表布局	biao bu ju	22
+标志符号	biao zhi fu hao	87
+并行执行	bing xing zhi xing	32
+部件控件	bu jian kong jian	55
+部署清单	bu shu qing dan	129
+参数化类型	can shu hua lei xing	57
+参数约束	can shu yue shu	59
+程序集	cheng xu ji	175
+程序集缓存	cheng xu ji huan cun	174
+程序集清单	cheng xu ji qing dan	173
+程序集元数据	cheng xu ji yuan shu ju	172
+成员资格	cheng yuan zi ge	68
+处理程序	chu li cheng xu	86
+代码访问安全性	dai ma fang wen an quan xing	157
+代码隐藏类	dai ma yin cang lei	156
+代码隐藏文件	dai ma yin cang wen jian	155
+代码隐藏页	dai ma yin cang ye	154
+动态控件	dong tai kong jian	119
+断言	duan yan	171
+对齐线	dui qi xian	27
+对象管理器	dui xiang guan li qi	161
+堆栈布局	dui zhan bu ju	25
+泛型	fan xing	95
+泛型方法	fan xing fang fa	96
+泛型接口	fan xing jie kou	97
+泛型类	fan xing lei	98
+泛型类型	fan xing lei xing	94
+泛型类型变量	fan xing lei xing bian liang	93
+泛型类型参数	fan xing lei xing can shu	91
+泛型类型参数列表	fan xing lei xing can shu lie biao	89
+泛型类型参数约束	fan xing lei xing can shu yue shu	90
+泛型类型定义	fan xing lei xing ding yi	92
+访问控制列表	fang wen kong zhi lie biao	186
+非托管代码	fei tuo guan dai ma	8
+分离的提供程序	fen li de ti gong cheng xu	130
+分离式堆栈布局	fen li shi dui zhan bu ju	26
+分页	fen ye	58
+封闭式泛型类型	feng bi shi fan xing lei xing	158
+封装	feng zhuang	117
+复合控件	fu he kong jian	145
+附属程序集	fu shu cheng xu ji	39
+服务器控件	fu wu qi kong jian	177
+个性化设置	ge xing hua she zhi	52
+公共信息模型	gong gong xin xi mo xing	151
+公共语言规范	gong gong yu yan gui fan	148
+公共语言运行库	gong gong yu yan yun xing ku	150
+公共语言运行库宿主	gong gong yu yan yun xing ku su zhu	149
+共享程序集	gong xiang cheng xu ji	34
+共享控件	gong xiang kong jian	33
+工作区	gong zuo qu	159
+构造的泛型类型	gou zao de fan xing lei xing	143
+构造类型	gou zao lei xing	142
+管理应用程序	guan li ying yong cheng xu	72
+关联类	guan lian lei	170
+互操作	hu cao zuo	152
+互操作程序集	hu cao zuo cheng xu ji	79
+灰度校正	hui du jiao zheng	100
+回发	hui fa	50
+会话状态	hui hua zhuang tai	35
+即时编译器	ji shi bian yi qi	77
+基于角色的授权	ji yu jiao se de shou quan	42
+基于事件的异步模式	ji yu shi jian de yi bu mo shi	114
+架构	jia gou	160
+静态控件	jing tai kong jian	24
+聚合事件	ju he shi jian	185
+可调用的包装	ke diao yong de bao zhuang	153
+可扩展标记语言	ke kuo zhan biao ji yu yan	106
+可执行文件	ke zhi xing wen jian	108
+控件状态	kong jian zhuang tai	137
+跨页发送	kua ye fa song	136
+垃圾回收	la ji hui shou	99
+类库	lei ku	61
+类型安全	lei xing an quan	12
+类型变量	lei xing bian liang	15
+类型参数	lei xing can shu	14
+类型参数列表	lei xing can shu lie biao	13
+类型系统	lei xing xi tong	11
+流布局	liu bu ju	102
+锚定	mao ding	184
+枚举	mei ju	116
+命名空间	ming ming kong jian	65
+命名容器	ming ming rong qi	64
+模板化控件	mo ban hua kong jian	21
+模板集	mo ban ji	19
+模板节点	mo ban jie dian	20
+母版页	mu ban ye	69
+内部样式	nei bu yang shi	81
+内部样式表	nei bu yang shi biao	80
+内容页	nei rong ye	140
+内在事件	nei zai shi jian	78
+配置文件	pei zhi wen jian	144
+平台调用	ping tai diao yong	51
+嵌入资源	qian ru zi yuan	118
+嵌套类型	qian tao lei xing	62
+强名称	qiang ming cheng	23
+强制性安全检查	qiang zhi xing an quan jian cha	84
+取消装箱	qu xiao zhuang xiang	10
+全局程序集缓存	quan ju cheng xu ji huan cun	88
+权限对象	quan xian dui xiang	53
+容器控件	rong qi kong jian	141
+上下文	shang xia wen	139
+设备定义	she bei ding yi	125
+设备功能	she bei gong neng	127
+设备筛选器	she bei shai xuan qi	124
+设备适配器	she bei shi pei qi	128
+设备坐标系	she bei zuo biao xi	126
+身份验证	shen fen yan zheng	167
+生存期	sheng cun qi	76
+声明性安全检查	sheng ming xing an quan jian cha	131
+事件	shi jian	115
+事件查询	shi jian cha xun	109
+事件筛选器	shi jian shai xuan qi	111
+事件使用者	shi jian shi yong zhe	113
+事件使用者提供程序	shi jian shi yong zhe ti gong cheng xu	112
+事件提供程序	shi jian ti gong cheng xu	110
+视图状态	shi tu zhuang tai	1
+授权	shou quan	166
+数据绑定	shu ju bang ding	134
+数据提供程序	shu ju ti gong cheng xu	60
+数据源控件	shu ju yuan kong jian	133
+属性	shu xing	168
+死锁	si suo	132
+私有视图状态	si you shi tu zhuang tai	46
+缩略图	suo lue tu	17
+索引器	suo yin qi	83
+停靠	ting kao	121
+统一资源标识符	tong yi zi yuan biao zhi fu	9
+通用对象文件格式	tong yong dui xiang wen jian ge shi	147
+通用类型系统	tong yong lei xing xi tong	146
+图像代码	tu xiang dai ma	85
+托管代码	tuo guan dai ma	75
+托管对象格式	tuo guan dui xiang ge shi	73
+托管数据	tuo guan shu ju	74
+外部样式	wai bu yang shi	105
+外部样式表	wai bu yang shi biao	104
+外观文件	wai guan wen jian	29
+外键	wai jian	101
+文本编写器	wen ben bian xie qi	18
+无参数构造函数约束	wu can shu gou zao han shu yue shu	56
+显式接口实现	xian shi jie kou shi xian	107
+显示模式	xian shi mo shi	122
+镶边	xiang bian	162
+消除锯齿	xiao chu ju chi	183
+协定	xie ding	138
+信任许可证	xin ren xu ke zheng	16
+性能计数器	xing neng ji shu qi	54
+序列化	xu lie hua	36
+虚拟模式数据绑定	xu ni mo shi shu ju bang ding	2
+掩码	yan ma	71
+掩码占位符	yan ma zhan wei fu	70
+验证程序	yan zheng cheng xu	5
+验证服务器控件	yan zheng fu wu qi kong jian	6
+异步方法	yi bu fang fa	169
+移动控件	yi dong kong jian	178
+移动用户控件	yi dong yong hu kong jian	66
+引用类型	yin yong lei xing	44
+应用程序	ying yong cheng xu	176
+应用程序基	ying yong cheng xu ji	182
+应用程序清单	ying yong cheng xu qing dan	180
+应用程序域	ying yong cheng xu yu	181
+应用程序状态	ying yong cheng xu zhuang tai	179
+用户控件	yong hu kong jian	7
+预编译	yu bian yi	49
+元数据	yuan shu ju	67
+运行库	yun xing ku	41
+运行库可调用的包装	yun xing ku ke diao yong de bao zhuang	40
+站点导航	zhan dian dao hang	30
+站点地图	zhan dian di tu	31
+争用条件	zheng yong tiao jian	45
+正则表达式	zheng ze biao da shi	43
+直接访问	zhi jie fang wen	123
+值类型	zhi lei xing	4
+智能标记	zhi neng biao ji	28
+中间语言	zhong jian yu yan	82
+主互操作程序集	zhu hu cao zuo cheng xu ji	48
+专用程序集	zhuan yong cheng xu ji	47
+装箱	zhuang xiang	163
+自定义控件	zi ding yi kong jian	120
+自定义属性	zi ding yi shu xing	135
+自动回发	zi dong hui fa	165
+字段	zi duan	103

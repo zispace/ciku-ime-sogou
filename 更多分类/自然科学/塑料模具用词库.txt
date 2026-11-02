@@ -1,0 +1,62 @@
+# 词库名称: 塑料模具用词库
+# 词库分类: 理工类
+# 词库描述: 模具词汇
+# 词条样例: 模座、下模板、铲鸡、安全条、推板固定板
+# 解析词数: 55
+# 解析异常: 0
+
+安全条	an quan tiao	38
+拔模角	ba mo jiao	16
+避空位	bi kong wei	17
+不饱模	bu bao mo	11
+擦破	ca po	19
+铲鸡	chan ji	41
+撑鸡	cheng ji	21
+撑头	cheng tou	20
+尺寸超差	chi cun chao cha	9
+吹塑模具	chui su mu ju	5
+顶白	ding bai	13
+顶出行程	ding chu xing cheng	2
+定模板	ding mu ban	44
+定位环	ding wei huan	32
+顶针	ding zhen	36
+动模板	dong mu ban	45
+方脚	fang jiao	42
+公差	gong cha	8
+公模板	gong mo ban	50
+公模滑块	gong mo hua kuai	24
+灌嘴	guan zui	33
+滑块	hua kuai	40
+回针	hui zhen	4
+靠破	kao po	18
+垃圾钉	la ji ding	31
+流痕	liu hen	12
+模架	mo jia	54
+模脚	mo jiao	43
+模座	mo zuo	53
+母模板	mu mo ban	51
+母模滑块	mu mo hua kuai	23
+模胚	mu pei	55
+排气孔	pai qi kong	28
+气针	qi zhen	27
+日期章	ri qi zhang	26
+上模板	shang mu ban	52
+烧焦	shao jiao	14
+水道	shui dao	29
+司筒	si tong	35
+司筒针	si tong zhen	34
+锁模块	suo mo kuai	37
+缩水	suo shui	15
+弹簧	tan huang	3
+推板	tui ban	49
+推板固定板	tui ban gu ding ban	48
+吸塑模具	xi su mu ju	6
+下模板	xia mu ban	46
+限位柱	xian wei zhu	25
+斜滑块	xie hua kuai	22
+银丝	yin si	10
+运水	yun shui	30
+支撑块	zhi cheng kuai	47
+支撑柱	zhi cheng zhu	39
+注塑机	zhu su ji	1
+注塑模具	zhu su mu ju	7

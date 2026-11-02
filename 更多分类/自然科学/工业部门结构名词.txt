@@ -1,0 +1,104 @@
+# 词库名称: 工业部门结构名词
+# 词库分类: 理工类
+# 词库描述: 工业部门结构名词
+# 词条样例: 重工业、工业部门结构、高技术工业、工业企业规模结构
+# 解析词数: 97
+# 解析异常: 0
+
+标准产业分类法	biao zhun chan ye fen lei fa	16
+采掘工业	cai jue gong ye	54
+产业结构高度化	chan ye jie gou gao du hua	24
+产业结构转换能力	chan ye jie gou zhuan huan neng li	22
+产业影响力和产业感应度	chan ye ying xiang li he chan ye gan ying du	21
+产业政策	chan ye zheng ce	25
+长线产品	chang xian chan pin	6
+初级产品	chu ji chan pin	9
+船舶工业	chuan bo gong ye	46
+传统工业	chuan tong gong ye	73
+粗加工产品深加工产品	cu jia gong chan pin shen jia gong chan pin	3
+大集体工业	da ji ti gong ye	63
+大运输量工业	da yun shu liang gong ye	27
+第二部类工业	di er bu lei gong ye	81
+地方工业	di fang gong ye	70
+低耗能工业	di hao neng gong ye	88
+第一部类工业	di yi bu lei gong ye	82
+电力工业	dian li gong ye	48
+电子工业	dian zi gong ye	42
+短线产品	duan xian chan pin	5
+二次产品	er ci chan pin	1
+二轻工业	er qing gong ye	69
+纺织工业	fang zhi gong ye	40
+分水岭工业	fen shui ling gong ye	26
+高技术工业	gao ji shu gong ye	90
+工业部门	gong ye bu men	96
+工业部门结构	gong ye bu men jie gou	97
+工业产品结构	gong ye chan pin jie gou	94
+工业产品序列	gong ye chan pin xu lie	11
+工业产品序列结构	gong ye chan pin xu lie jie gou	10
+工业结构高加工度化	gong ye jie gou gao jia gong du hua	23
+工业劳动力结构	gong ye lao dong li jie gou	95
+工业企业规模结构	gong ye qi ye gui mo jie gou	93
+国防工业	guo fang gong ye	62
+国际标准产业分类法	guo ji biao zhun chan ye fen lei fa	15
+国营工业	guo ying gong ye	67
+航空工业	hang kong gong ye	32
+航天工业	hang tian gong ye	31
+耗能型工业	hao neng xing gong ye	89
+核工业	he gong ye	44
+化肥工业	hua fei gong ye	28
+化学工业	hua xue gong ye	45
+霍夫曼定理	huo fu man ding li	13
+霍夫曼工业产业分类法	huo fu man gong ye chan ye fen lei fa	12
+基础工业	ji chu gong ye	92
+集体所有制工业	ji ti suo you zhi gong ye	66
+机械工业	ji xie gong ye	43
+加工工业	jia gong gong ye	55
+甲类工业	jia lei gong ye	84
+建筑材料工业	jian zhu cai liao gong ye	41
+街道工业	jie dao gong ye	64
+军事工业	jun shi gong ye	61
+联产品	lian chan pin	4
+粮油工业	liang you gong ye	38
+煤炭工业	mei tan gong ye	49
+民用工业	min yong gong ye	60
+耐用品非耐用品	nai yong pin fei nai yong pin	2
+能源工业	neng yuan gong ye	52
+配第克拉克定理	pei di ke la ke ding li	14
+轻工业	qing gong ye	79
+轻型结构	qing xing jie gou	77
+全民所有制工业	quan min suo you zhi gong ye	68
+拳头工业	quan tou gong ye	75
+燃料工业	ran liao gong ye	51
+软产业	ruan chan ye	85
+森林工业	sen lin gong ye	37
+生产诱发额	sheng chan you fa e	17
+生产诱发系数及生产最终依赖度	sheng chan you fa xi shu ji sheng chan zui zhong yi lai du	20
+食品工业	shi pin gong ye	39
+石油工业	shi you gong ye	50
+手工业	shou gong ye	58
+私人工业	si ren gong ye	57
+夕阳工业	xi yang gong ye	86
+乡镇工业	xiang zhen gong ye	59
+小集体工业	xiao ji ti gong ye	65
+信息工业	xin xi gong ye	33
+新兴工业	xin xing gong ye	72
+冶金工业	ye jin gong ye	47
+乙类工业	yi lei gong ye	83
+邮电业	you dian ye	29
+娱乐工业	yu le gong ye	35
+宇宙工业	yu zhou gong ye	34
+原料工业	yuan liao gong ye	53
+运输业	yun shu ye	30
+造纸工业	zao zhi gong ye	36
+战略工业	zhan lue gong ye	91
+朝阳工业	zhao yang gong ye	87
+制造业	zhi zao ye	56
+支柱工业	zhi zhu gong ye	74
+重工业	zhong gong ye	80
+中间产品	zhong jian chan pin	8
+重型结构	zhong xing jie gou	78
+中央工业	zhong yang gong ye	71
+主导工业	zhu dao gong ye	76
+综合就业系数	zong he jiu ye xi shu	19
+综合资本系数	zong he zi ben xi shu	18
+最终产品	zui zhong chan pin	7

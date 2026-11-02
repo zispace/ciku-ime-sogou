@@ -1,0 +1,97 @@
+# 词库名称: 农业经济理论名词
+# 词库分类: 理工类
+# 词库描述: 农业经济理论名词
+# 词条样例: 农业经济理论、农业、农业部落、农业经济、十字型大农业
+# 解析词数: 90
+# 解析异常: 0
+
+采集经济	cai ji jing ji	87
+城郊经济	cheng jiao jing ji	77
+城乡一体化	cheng xiang yi ti hua	23
+传统农业	chuan tong nong ye	83
+创汇农业	chuang hui nong ye	63
+垂直一体化	chui zhi yi ti hua	7
+低层次平面垦殖	di ceng ci ping mian ken zhi	31
+飞鸟型农业	fei niao xing nong ye	73
+非农产业	fei nong chan ye	10
+丰收计划	feng shou ji hua	56
+干旱农业	gan han nong ye	62
+工农联盟	gong nong lian meng	11
+古代农业	gu dai nong ye	84
+家庭经济	jia ting jing ji	49
+近代农业	jin dai nong ye	82
+精久农业	jing jiu nong ye	64
+开发性农业	kai fa xing nong ye	66
+科技兴农	ke ji xing nong	58
+立体农业	li ti nong ye	74
+绿三角农业	lv san jiao nong ye	72
+旅游农业	lv you nong ye	59
+绿洲农业	lv zhou nong ye	60
+能量多耗型农业	neng liang duo hao xing nong ye	65
+农村	nong cun	89
+农村产业结构	nong cun chan ye jie gou	46
+农村工业化	nong cun gong ye hua	25
+农村雇工经营	nong cun gu gong jing ying	28
+农村经济	nong cun jing ji	80
+农村消费	nong cun xiao fei	2
+农工商综合经营	nong gong shang zong he jing ying	9
+农工一体化	nong gong yi ti hua	12
+农贸市场	nong mao shi chang	1
+农民	nong min	26
+农区	nong qu	27
+农业	nong ye	88
+农业布局	nong ye bu ju	43
+农业部落	nong ye bu luo	86
+农业粗放经营	nong ye cu fang jing ying	36
+农业单一经营	nong ye dan yi jing ying	37
+农业电气化	nong ye dian qi hua	13
+农业多种经营	nong ye duo zhong jing ying	38
+农业发展模式	nong ye fa zhan mo shi	52
+农业发展战略	nong ye fa zhan zhan lue	54
+农业关联产业	nong ye guan lian chan ye	8
+农业规划	nong ye gui hua	44
+农业化学化	nong ye hua xue hua	14
+农业机械化	nong ye ji xie hua	21
+农业机械装备程度	nong ye ji xie zhuang bei cheng du	20
+农业集约经营	nong ye ji yue jing ying	35
+农业经济	nong ye jing ji	79
+农业经济理论	nong ye jing ji li lun	90
+农业经济学	nong ye jing ji xue	5
+农业经济周期	nong ye jing ji zhou qi	39
+农业经营规模	nong ye jing ying gui mo	30
+农业劳动力	nong ye lao dong li	33
+农业劳动生产率	nong ye lao dong sheng chan lv	32
+农业区划	nong ye qu hua	45
+农业生产布局	nong ye sheng chan bu ju	42
+农业生产服务体系	nong ye sheng chan fu wu ti xi	3
+农业生产工厂化	nong ye sheng chan gong chang hua	18
+农业生产结构	nong ye sheng chan jie gou	41
+农业生产区域化	nong ye sheng chan qu yu hua	16
+农业生产社会化	nong ye sheng chan she hui hua	19
+农业生产周期	nong ye sheng chan zhou qi	40
+农业生产专业化	nong ye sheng chan zhuan ye hua	17
+农业适度规模	nong ye shi du gui mo	29
+农业水利化	nong ye shui li hua	15
+农业现代化	nong ye xian dai hua	22
+农业再生产	nong ye zai sheng chan	34
+农业政策	nong ye zheng ce	50
+农业综合开发	nong ye zong he kai fa	53
+全国农业发展纲要	quan guo nong ye fa zhan gang yao	51
+三维农业	san wei nong ye	71
+生态农业	sheng tai nong ye	61
+石油农业	shi you nong ye	67
+十字型大农业	shi zi xing da nong ye	75
+水平一体化	shui ping yi ti hua	6
+水域农业	shui yu nong ye	70
+庭院经济	ting yuan jing ji	55
+五保户	wu bao hu	47
+无机农业	wu ji nong ye	68
+现代农业	xian dai nong ye	81
+乡村城市化	xiang cun cheng shi hua	24
+乡镇经济	xiang zhen jing ji	78
+小农经济	xiao nong jing ji	48
+星火计划	xing huo ji hua	57
+一字型农业	yi zi xing nong ye	76
+有机农业	you ji nong ye	69
+原始农业	yuan shi nong ye	85
+中国农业经济学会	zhong guo nong ye jing ji xue hui	4

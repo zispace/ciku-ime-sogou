@@ -1,0 +1,100 @@
+# 词库名称: 路面机械
+# 词库分类: 理工类
+# 词库描述: 路面机械用 包括 平地机 装载机 摊铺机 铣刨机 推土机 压路机
+# 词条样例: 滚盘、齿圈、平地机、喉箍
+# 解析词数: 93
+# 解析异常: 0
+
+半法兰	ban fa lan	12
+半月板	ban yue ban	36
+宝马展	bao ma zhan	56
+北京展	bei jing zhan	55
+变矩器	bian ju qi	27
+变速箱	bian su xiang	28
+差速器	cha su qi	59
+差速器总成	cha su qi zong cheng	57
+铲刀	chan dao	88
+铲刀倾斜油缸	chan dao qing xie you gang	65
+铲刀提升油缸	chan dao ti sheng you gang	64
+成工	cheng gong	21
+齿圈	chi quan	92
+伺服阻尼	ci fu zu ni	50
+大梁	da liang	89
+挡泥板	dang ni ban	31
+德氏封	de shi feng	14
+低压报警开关组件	di ya bao jing kai guan zu jian	49
+阀体	fa ti	83
+防翻架	fang fan jia	24
+防落物司机室	fang luo wu si ji shi	25
+防倾翻司机室	fang qing fan si ji shi	26
+扶手	fu shou	29
+复位弹簧	fu wei tan huang	51
+工作装置	gong zuo zhuang zhi	45
+滚盘	gun pan	91
+过渡件	guo du jian	79
+喉箍	hou gu	78
+后刮水器线束	hou gua shui qi xian shu	71
+后连轮轴	hou lian lun zhou	76
+后松	hou song	34
+护套	hu tao	81
+回转装置	hui zhuan zhuang zhi	87
+混凝土拖泵	hun ning tu tuo beng	15
+机架	ji jia	90
+机械拼装式熨平板	ji xie pin zhuang shi yun ping ban	16
+机械式	ji xie shi	42
+机械式拔销	ji xie shi ba xiao	68
+机械式振动单钢轮压路机	ji xie shi zhen dong dan gang lun ya lu ji	44
+减速机	jian su ji	58
+节流片	jie liu pian	9
+接头体	jie tou ti	53
+静碾压路机	jing nian ya lu ji	38
+静液压	jing ye ya	37
+控制阀芯	kong zhi fa xin	47
+拉斯维加斯展	la si wei jia si zhan	54
+连接盘	lian jie pan	80
+平地机	ping di ji	93
+平键	ping jian	75
+前链轮轴	qian lian lun zhou	77
+前轮轮毂	qian lun lun gu	60
+前推	qian tui	33
+球座	qiu zuo	82
+全液压振动单钢轮压路机	quan ye ya zhen dong dan gang lun ya lu ji	43
+燃油滤油器	ran you lv you qi	6
+双钢轮	shuang gang lun	40
+双钢轮压路机	shuang gang lun ya lu ji	39
+双联泵	shuang lian beng	10
+双排链轮	shuang pai lian lun	63
+双向液压锁	shuang xiang ye ya suo	52
+水箱放水旋塞	shui xiang fang shui xuan sai	7
+松土耙	song tu ba	32
+弹簧销	tan huang xiao	70
+天工	tian gong	19
+调整垫	tiao zheng dian	62
+微测压接头	wei ce ya jie tou	13
+维特根	wei te gen	23
+无套圈滚子轴承	wu tao quan gun zi zhou cheng	4
+吸油钢管	xi you gang guan	11
+先导操纵阀	xian dao cao zong fa	18
+橡胶软梯	xiang jiao ruan ti	30
+行星轮架	xing xing lun jia	5
+徐工	xu gong	20
+羊脚碾	yang jiao nian	46
+液压拔销	ye ya ba xiao	69
+液压解决方案	ye ya jie jue fang an	8
+液压伸缩熨平板	ye ya shen suo yun ping ban	17
+液压式	ye ya shi	41
+右车轮倾角关节	you che lun qing jiao guan jie	3
+油缸	you gang	86
+右平衡箱体	you ping heng xiang ti	73
+詹阳挖掘机	zhan yang wa jue ji	22
+振动马达	zhen dong ma da	66
+振动轴承	zhen dong zhou cheng	67
+蒸发箱支架	zheng fa xiang zhi jia	72
+质保期	zhi bao qi	84
+支架	zhi jia	85
+直倾铲	zhi qing chan	35
+止退垫	zhi tui dian	1
+轴套	zhou tao	61
+主控弹簧	zhu kong tan huang	48
+转向拉杆	zhuan xiang la gan	2
+左平衡箱体	zuo ping heng xiang ti	74

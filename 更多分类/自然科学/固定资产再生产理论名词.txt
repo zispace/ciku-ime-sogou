@@ -1,0 +1,57 @@
+# 词库名称: 固定资产再生产理论名词
+# 词库分类: 理工类
+# 词库描述: 固定资产再生产理论名词
+# 词条样例: 基本建设、基本建设经济规律体系、基本建设程序规律、基本建设投资管理体制改革、经济服务期
+# 解析词数: 50
+# 解析异常: 0
+
+城市公用设施建设	cheng shi gong yong she shi jian she	9
+城市基础设施建设	cheng shi ji chu she shi jian she	10
+城市建设	cheng shi jian she	11
+城市市政工程建设	cheng shi shi zheng gong cheng jian she	8
+非生产性固定资产	fei sheng chan xing gu ding zi chan	34
+非生产性建设	fei sheng chan xing jian she	14
+更新改造措施	geng xin gai zao cuo shi	24
+固定资产	gu ding zi chan	37
+固定资产大修理	gu ding zi chan da xiu li	17
+固定资产改建	gu ding zi chan gai jian	19
+固定资产更新	gu ding zi chan geng xin	26
+固定资产恢复	gu ding zi chan hui fu	21
+固定资产简单再生产	gu ding zi chan jian dan zai sheng chan	30
+固定资产结构	gu ding zi chan jie gou	36
+固定资产扩大再生产	gu ding zi chan kuo da zai sheng chan	29
+固定资产扩建	gu ding zi chan kuo jian	18
+固定资产内涵扩大再生产	gu ding zi chan nei han kuo da zai sheng chan	27
+固定资产外延扩大再生产	gu ding zi chan wai yan kuo da zai sheng chan	28
+固定资产新建	gu ding zi chan xin jian	20
+固定资产再生产	gu ding zi chan zai sheng chan	31
+固定资产再生产理论	gu ding zi chan zai sheng chan li lun	50
+固定资产中小修理	gu ding zi chan zhong xiao xiu li	16
+国力制约规律	guo li zhi yue gui lv	47
+基本建设	ji ben jian she	49
+基本建设产品	ji ben jian she chan pin	4
+基本建设产品成本	ji ben jian she chan pin cheng ben	2
+基本建设产品价格	ji ben jian she chan pin jia ge	3
+基本建设产品利润	ji ben jian she chan pin li run	1
+基本建设程序	ji ben jian she cheng xu	43
+基本建设程序规律	ji ben jian she cheng xu gui lv	45
+基本建设经济规律体系	ji ben jian she jing ji gui lv ti xi	48
+基本建设统一计划分级管理	ji ben jian she tong yi ji hua fen ji guan li	42
+基本建设投资管理体制改革	ji ben jian she tou zi guan li ti zhi gai ge	41
+技术更新	ji shu geng xin	23
+建设单位	jian she dan wei	40
+建筑施工企业	jian zhu shi gong qi ye	39
+经济服务期	jing ji fu wu qi	38
+绝对效益第一规律	jue dui xiao yi di yi gui lv	46
+流通性建设	liu tong xing jian she	13
+楼堂馆所建设	lou tang guan suo jian she	7
+配套建设规律	pei tao jian she gui lv	44
+企业技术改造	qi ye ji shu gai zao	25
+生产性固定资产	sheng chan xing gu ding zi chan	35
+生产性建设	sheng chan xing jian she	15
+挖革改	wa ge gai	22
+无形固定资产	wu xing gu ding zi chan	32
+消费性建设	xiao fei xing jian she	12
+有形固定资产	you xing gu ding zi chan	33
+住宅建设	zhu zhai jian she	6
+住宅商品化	zhu zhai shang pin hua	5

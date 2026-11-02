@@ -1,0 +1,91 @@
+# 词库名称: 环境科学专业专用
+# 词库分类: 天文学
+# 词库描述: 制作这个词库是为了方便我相伴了四年的朋友
+# 词条样例: 朱建忠、章胜田、吴涛、王金波、王明波、高凯
+# 解析词数: 84
+# 解析异常: 0
+
+蔡伟伟	cai wei wei	31
+曹春波	cao chun bo	35
+曹磊	cao lei	8
+常国璋	chang guo zhang	75
+陈震	chen zhen	57
+成海亮	cheng hai liang	34
+崔建超	cui jian chao	52
+单时	dan shi	46
+董强	dong qiang	74
+董欣	dong xin	70
+段振浩	duan zhen hao	15
+封金立	feng jin li	67
+高	gao	77
+高凯	gao kai	78
+高鹏	gao peng	58
+葛云云	ge yun yun	24
+狗熊	gou xiong	66
+谷明	gu ming	42
+郭川	guo chuan	16
+韩京增	han jing zeng	33
+韩云婷	han yun ting	72
+郝晓明	hao xiao ming	7
+胡红艳	hu hong yan	53
+胡晓亮	hu xiao liang	64
+环境工程	huan jing gong cheng	2
+环境科学	huan jing ke xue	84
+金圣爱	jin sheng ai	6
+莱农	lai nong	4
+老狐狸	lao hu li	76
+李宝笃	li bao du	5
+李翠	li cui	55
+李水清	li shui qing	73
+刘芬	liu fen	71
+刘凤至	liu feng zhi	20
+刘海棚	liu hai peng	37
+刘强	liu qiang	63
+刘伟	liu wei	19
+刘治菊	liu zhi ju	36
+栾玉晶	luan yu jing	50
+马东	ma dong	10
+门海宁	men hai ning	27
+孟繁春	meng fan chun	45
+孟凡平	meng fan ping	44
+齐艳丽	qi yan li	51
+启子	qi zi	59
+青农	qing nong	3
+沈鹏	shen peng	56
+石海兰	shi hai lan	54
+宋贝贝	song bei bei	30
+田侠	tian xia	14
+王凤启	wang feng qi	61
+王蛤蟆	wang ha ma	60
+王金波	wang jin bo	80
+王凯容	wang kai rong	9
+王丽媛	wang li yuan	25
+王明波	wang ming bo	79
+王劭然	wang shao ran	43
+王习品	wang xi pin	62
+王晓青	wang xiao qing	26
+王云霞	wang yun xia	23
+隗银萍	wei yin ping	38
+吴娟	wu juan	11
+污水处理厂	wu shui chu li chang	1
+吴涛	wu tao	81
+辛言君	xin yan jun	69
+熊哥	xiong ge	65
+尹逊兰	yin xun lan	41
+翟文娟	zhai wen juan	40
+张磊	zhang lei	12
+张丽伟	zhang li wei	17
+张零零	zhang ling ling	18
+张鲁芳	zhang lu fang	49
+章胜田	zhang sheng tian	82
+赵金斌	zhao jin bin	68
+赵俏俏	zhao qiao qiao	32
+赵庆辉	zhao qing hui	39
+赵业莲	zhao ye lian	21
+赵迎迎	zhao ying ying	28
+赵玉宝	zhao yu bao	29
+郑庆柱	zheng qing zhu	13
+周晓霞	zhou xiao xia	48
+朱建忠	zhu jian zhong	83
+祝涛	zhu tao	47
+朱文杰	zhu wen jie	22

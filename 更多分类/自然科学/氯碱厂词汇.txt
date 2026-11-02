@@ -1,0 +1,61 @@
+# 词库名称: 氯碱厂词汇
+# 词库分类: 理工类
+# 词库描述: 氯碱厂特有词汇
+# 词条样例: 旁路阀、点泵、氢压机、约克机、油压机
+# 解析词数: 54
+# 解析异常: 0
+
+北方三泰	bei fang san tai	18
+北化机	bei hua ji	27
+槽电压	cao dian ya	10
+充液	chong ye	38
+串级	chuan ji	32
+澄清桶	deng qing tong	22
+点泵	dian beng	47
+电解槽	dian jie cao	26
+段家滩	duan jia tan	54
+返迁移	fan qian yi	4
+放净槽	fang jing cao	40
+复级	fu ji	30
+尕马子	ga ma zi	52
+钙镁含量	gai mei han liang	5
+高位槽	gao wei cao	50
+鼓泡	gu pao	11
+化盐池	hua yan chi	21
+机封	ji feng	25
+极化电流	ji hua dian liu	31
+聚银公司	ju yin gong si	16
+利维公司	li wei gong si	14
+氯气总管	lv qi zong guan	34
+氯氢处理	lv qing chu li	24
+氯压机	lv ya ji	46
+氯中含氢	lv zhong han qing	9
+氯中含氧	lv zhong han yang	8
+摸吧	mo ba	53
+膜试漏	mo shi lou	28
+排液	pai ye	37
+旁路阀	pang lu fa	48
+泡罩塔	pao zhao ta	7
+氢气总管	qing qi zong guan	33
+氢压机	qing ya ji	45
+氢氧根离子	qing yang gen li zi	3
+三氯化氮	san lv hua dan	20
+树脂塔	shu zhi ta	42
+酸雾捕集器	suan wu bu ji qi	6
+虽人	sui ren	51
+锁定螺母	suo ding luo mu	29
+天原化工	tian yuan hua gong	2
+透平机	tou ping ji	17
+脱氯塔	tuo lv ta	43
+位号	wei hao	1
+旭化成	xu hua cheng	12
+循环槽	xun huan cao	41
+阳极室	yang ji shi	35
+一盐	yi yan	23
+银达	yin da	15
+阴极室	yin ji shi	36
+有效氯	you xiao lv	39
+油压机	you ya ji	13
+约克机	yue ke ji	44
+制碱	zhi jian	49
+周三祖	zhou san zu	19

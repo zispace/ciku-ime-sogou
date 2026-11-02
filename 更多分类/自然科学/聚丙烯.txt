@@ -1,0 +1,65 @@
+# 词库名称: 聚丙烯
+# 词库分类: 理工类
+# 词库描述: 聚丙烯生产专业词汇
+# 词条样例: 丙烯和三剂、小闪蒸线、堵塞、聚合工段
+# 解析词数: 58
+# 解析异常: 0
+
+冰机	bing ji	45
+丙烯和三剂	bing xi he san ji	49
+丙烯循环压缩机	bing xi xun huan ya suo ji	14
+大环管	da huan guan	51
+大闪蒸线	da shan zheng xian	43
+等规度	deng gui du	12
+低压脱气	di ya tuo qi	40
+电解槽	dian jie cao	20
+堵塞	du se	44
+反应终止剂	fan ying zhong zhi ji	2
+废油处理	fei you chu li	13
+粉料灰分	fen liao hui fen	10
+粉料输送	fen liao shu song	37
+分子筛塔	fen zi shai ta	26
+风送系统	feng song xi tong	36
+氟利昂	fu li ang	46
+高速离心泵	gao su li xin beng	3
+高压闪蒸	gao ya shan zheng	41
+给电子体	gei dian zi ti	29
+过滤器	guo lv qi	1
+挤压造粒	ji ya zao li	54
+碱液浓度	jian ye nong du	19
+碱液循环泵	jian ye xun huan beng	18
+降解剂	jiang jie ji	33
+聚丙烯	ju bing xi	58
+聚丙烯车间	ju bing xi che jian	57
+聚合反应器	ju he fan ying qi	53
+聚合工段	ju he gong duan	56
+均化料仓	jun hua liao cang	35
+冷冻机组	leng dong ji zu	47
+粒料灰分	li liao hui fen	9
+流量	liu liang	17
+罗茨风机	luo ci feng ji	5
+洛氏硬度	luo shi ying du	6
+配剂班	pei ji ban	23
+屏蔽泵	ping bi beng	4
+汽蒸失活	qi zheng shi huo	39
+屈服强度	qu fu qiang du	8
+热变形温度	re bian xing wen du	7
+热氮干燥	re dan gan zao	38
+熔融指数	rong rong zhi shu	11
+三乙基铝	san yi ji lv	30
+水解剂	shui jie ji	24
+脱硫剂	tuo liu ji	25
+脱砷剂	tuo shen ji	28
+脱砷塔	tuo shen ta	27
+脱氧剂	tuo yang ji	22
+温度	wen du	15
+小环管	xiao huan guan	52
+小闪蒸线	xiao shan zheng xian	42
+压力	ya li	16
+预聚合	yu ju he	50
+在线混合器	zai xian hun he qi	48
+造粒工段	zao li gong duan	55
+制氢站	zhi qing zhan	21
+中间料仓	zhong jian liao cang	34
+主催化剂	zhu cui hua ji	32
+助催化剂	zhu cui hua ji	31

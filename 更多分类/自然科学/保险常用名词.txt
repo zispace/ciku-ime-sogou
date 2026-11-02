@@ -1,0 +1,83 @@
+# 词库名称: 保险常用名词
+# 词库分类: 理工类
+# 词库描述: 保险常用名词
+# 词条样例: 投保人、保险费、保险费率、保险标的、保险价值
+# 解析词数: 76
+# 解析异常: 0
+
+安装工程保险	an zhuang gong cheng bao xian	51
+安装工程一切险	an zhuang gong cheng yi qie xian	52
+保险	bao xian	76
+保险标的	bao xian biao di	65
+保险单	bao xian dan	61
+保险费	bao xian fei	70
+保险费率	bao xian fei lv	69
+保险基金	bao xian ji jin	71
+保险价值	bao xian jia zhi	64
+保险金额	bao xian jin e	63
+保险金额损失率	bao xian jin e sun shi lv	54
+保险理赔	bao xian li pei	44
+保险利益	bao xian li yi	62
+保险赔偿	bao xian pei chang	20
+保险赔付率	bao xian pei fu lv	57
+保险人	bao xian ren	75
+保险受益人	bao xian shou yi ren	29
+保险危险	bao xian wei xian	56
+保险准备金	bao xian zhun bei jin	68
+保证保险	bao zheng bao xian	24
+被保险人	bei bao xian ren	72
+比例赔偿方式	bi li pei chang fang shi	18
+补偿贸易险	bu chang mao yi xian	2
+不定值保险	bu ding zhi bao xian	59
+财产保险	cai chan bao xian	53
+产品责任保险	chan pin ze ren bao xian	8
+超额赔付率再保险	chao e pei fu lv zai bao xian	10
+超额赔款再保险	chao e pei kuan zai bao xian	11
+重复保险	chong fu bao xian	5
+待业保险基金补贴支出	dai ye bao xian ji jin bu tie zhi chu	30
+单保险	dan bao xian	4
+第三者责任保险	di san zhe ze ren bao xian	27
+第一损失赔偿方式	di yi sun shi pei chang fang shi	19
+定值保险	ding zhi bao xian	60
+对外贸易保险	dui wai mao yi bao xian	40
+附加险	fu jia xian	46
+共同保险	gong tong bao xian	58
+共同海损	gong tong hai sun	48
+雇主责任保险	gu zhu ze ren bao xian	9
+国营企业职工待业保险	guo ying qi ye zhi gong dai ye bao xian	31
+海上保险	hai shang bao xian	47
+海洋货物运输保险	hai yang huo wu yun shu bao xian	42
+合作保险	he zuo bao xian	3
+货物运输保险	huo wu yun shu bao xian	43
+火灾保险	huo zai bao xian	36
+基本建设保险	ji ben jian she bao xian	38
+家庭财产保险	jia ting cai chan bao xian	37
+健康保险	jian kang bao xian	21
+减数再保险	jian shu zai bao xian	12
+简易人身保险	jian yi ren shen bao xian	7
+建筑工程保险	jian zhu gong cheng bao xian	50
+建筑工程一切险	jian zhu gong cheng yi qie xian	6
+来料加工险	lai liao jia gong xian	1
+劳合社	lao he she	45
+免赔限度	mian pei xian du	55
+年金保险	nian jin bao xian	49
+农业保险	nong ye bao xian	35
+企业财产保险	qi ye cai chan bao xian	39
+强制保险	qiang zhi bao xian	67
+人身保险	ren shen bao xian	34
+人寿保险	ren shou bao xian	23
+实际全损	shi ji quan sun	41
+投保程序	tou bao cheng xu	73
+投保人	tou bao ren	74
+团体人身保险	tuan ti ren shen bao xian	33
+团体人身意外伤害保险	tuan ti ren shen yi wai shang hai bao xian	22
+限额赔偿方式	xian e pei chang fang shi	17
+信用保险	xin yong bao xian	14
+养老金保险	yang lao jin bao xian	32
+溢额再保险	yi e zai bao xian	13
+再保险	zai bao xian	26
+再保险集团	zai bao xian ji tuan	25
+责任保险	ze ren bao xian	28
+政治风险保险	zheng zhi feng xian bao xian	15
+忠诚保证保险	zhong cheng bao zheng bao xian	16
+自愿保险	zi yuan bao xian	66

@@ -1,0 +1,87 @@
+# 词库名称: 胶印机词库
+# 词库分类: 理工类
+# 词库描述: 胶印机词库
+# 词条样例: 橡皮布、涤纶版、网点、大块实地、威海机器
+# 解析词数: 80
+# 解析异常: 0
+
+版面	ban mian	18
+曝光	bao guang	27
+曝光量	bao guang liang	5
+侧规压板	ce gui ya ban	56
+层次丰富	ceng ci feng fu	6
+蹭脏	ceng zang	63
+成品尺寸	cheng pin chi cun	12
+抽真空	chou zhen kong	21
+大块实地	da kuai shi di	72
+德国机器	de guo ji qi	67
+涤纶版	di lun ban	74
+递纸牙	di zhi ya	51
+叼力	diao li	44
+多色套晒	duo se tao shai	13
+防蹭脏布	fang ceng zang bu	43
+感光层	gan guang ceng	28
+感光胶膜	gan guang jiao mo	14
+规矩线	gui ju xian	17
+后传纸滚筒	hou zhuan zhi gun tong	49
+计数器	ji shu qi	1
+胶片	jiao pian	26
+角线	jiao xian	16
+阶调层次	jie tiao ceng ci	10
+接纸辊	jie zhi gun	61
+进纸凸轮	jin zhi tu lun	66
+烤版	kao ban	4
+拉纸时间	la zhi shi jian	37
+毛刷	mao shua	35
+摩擦	mo ca	48
+耐印率	nai yin lv	9
+前规	qian gui	55
+前规回程	qian gui hui cheng	54
+前规帽	qian gui mao	46
+前规时序	qian gui shi xu	47
+前传纸滚筒	qian zhuan zhi gun tong	50
+墙板	qiang ban	31
+清洗剂	qing xi ji	78
+润版液	run ban ye	33
+晒版	shai ban	25
+晒版机	shai ban ji	22
+收纸牙排	shou zhi ya pai	45
+输纸板	shu zhi ban	59
+输纸布带	shu zhi bu dai	58
+水性版	shui xing ban	75
+四色胶印	si se jiao yin	70
+套色	tao se	71
+涂布	tu bu	20
+拖梢线	tuo shao xian	15
+托纸板	tuo zhi ban	38
+托纸机构	tuo zhi ji gou	39
+网点	wang dian	73
+网纹线	wang wen xian	36
+潍坊机器	wei fang ji qi	69
+威海机器	wei hai ji qi	68
+洗车水	xi che shui	79
+洗墨器	xi mo qi	30
+显影性能	xian ying xing neng	23
+显影液	xian ying ye	8
+相对滑动	xiang dui hua dong	40
+相对滑移	xiang dui hua yi	41
+相对平衡	xiang dui ping heng	2
+相对稳定	xiang dui wen ding	3
+橡皮布	xiang pi bu	80
+修版膏	xiu ban gao	7
+压力	ya li	57
+压纸轮	ya zhi lun	60
+氧化锌版	yang hua xin ban	76
+印版	yin ban	11
+印品	yin pin	42
+印刷故障	yin shua gu zhang	62
+印刷压力	yin shua ya li	64
+油泵	you beng	32
+油墨	you mo	77
+油墨黏度	you mo nian du	34
+真空	zhen kong	24
+质量问题	zhi liang wen ti	19
+纸毛	zhi mao	29
+纸张	zhi zhang	53
+纸张表面	zhi zhang biao mian	52
+走纸凸轮	zou zhi tu lun	65

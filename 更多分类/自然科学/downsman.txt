@@ -1,0 +1,263 @@
+# 词库名称: downsman
+# 词库分类: 理工类
+# 词库描述: 建筑工程
+# 词条样例: 线载、裙楼、受力、受压、剪力
+# 解析词数: 256
+# 解析异常: 0
+
+暗梁	an liang	226
+按下式	an xia shi	57
+板底	ban di	152
+板厚	ban hou	255
+板件	ban jian	209
+板配筋	ban pei jin	34
+板上铁	ban shang tie	48
+绑筋	bang jin	129
+刨平	bao ping	148
+刨平顶紧	bao ping ding jin	13
+变形集中	bian xing ji zhong	18
+标准值	biao zhun zhi	94
+博客	bo ke	121
+玻璃幕	bo li mu	81
+补强	bu qiang	221
+不知	bu zhi	173
+布置图	bu zhi tu	49
+藏獒	cang ao	101
+槽底	cao di	158
+侧力	ce li	193
+侧向	ce xiang	189
+侧向刚度	ce xiang gang du	17
+侧向刚度比	ce xiang gang du bi	5
+侧向位移	ce xiang wei yi	15
+侧移	ce yi	184
+层顶	ceng ding	102
+层间	ceng jian	191
+层间位移	ceng jian wei yi	19
+超筋	chao jin	112
+超配筋	chao pei jin	36
+超配筋信息	chao pei jin xin xi	4
+沉降量	chen jiang liang	50
+乘以	cheng yi	187
+持力	chi li	231
+持力层	chi li ceng	85
+冲切	chong qie	113
+穿梁	chuan liang	141
+窗井	chuang jing	100
+次梁	ci liang	238
+大震	da zhen	195
+代入	dai ru	177
+单向板	dan xiang ban	91
+单桩	dan zhuang	104
+挡土墙	dang tu qiang	43
+低矮墙	di ai qiang	58
+地梁	di liang	130
+吊筋	diao jin	239
+顶紧	ding jin	147
+洞边	dong bian	217
+洞边加筋	dong bian jia jin	20
+独立柱基	du li zhu ji	1
+端部	duan bu	108
+对齐	dui qi	138
+筏板	fa ban	155
+筏基	fa ji	164
+反力	fan li	227
+反应谱	fan ying pu	89
+肥槽	fei cao	156
+粉砂	fen sha	105
+粉土	fen tu	162
+粉质	fen zhi	163
+封堵	feng du	125
+风荷载	feng he zai	69
+风载	feng zai	135
+风载体型	feng zai ti xing	8
+风载体型系数	feng zai ti xing xi shu	2
+风振	feng zhen	136
+风振系数	feng zhen xi shu	9
+腹板	fu ban	218
+杆端	gan duan	110
+杆端弯矩	gan duan wan ju	6
+刚度比	gang du bi	60
+刚性杆	gang xing gan	59
+高强螺栓	gao qiang luo shuan	22
+工字钢	gong zi gang	96
+构造柱	gou zao zhu	33
+箍筋	gu jin	237
+过梁	guo liang	134
+杭锦后旗	hang jin hou qi	12
+喝水	he shui	243
+恒载	heng zai	225
+后浇	hou jiao	205
+后浇带	hou jiao dai	73
+回弹	hui tan	117
+回填土	hui tian tu	75
+活载	huo zai	224
+基槽	ji cao	159
+集料	ji liao	99
+级配砂石	ji pei sha shi	23
+集水	ji shui	206
+集水坑	ji shui keng	74
+计算书	ji suan shu	28
+集中荷载	ji zhong he zai	10
+集中力	ji zhong li	87
+基准期	ji zhun qi	55
+加筋	jia jin	216
+加劲板	jia jin ban	72
+加劲肋	jia jin lei	47
+剪跨比	jian kua bi	54
+剪力	jian li	242
+剪力墙	jian li qiang	65
+简支	jian zhi	254
+简支梁	jian zhi liang	92
+降板	jiang ban	119
+搅拌法	jiao ban fa	51
+结施	jie shi	220
+净反力	jing fan li	84
+净截面	jing jie mian	80
+静力	jing li	123
+井字	jing zi	137
+聚苯板	ju ben ban	79
+均为	jun wei	120
+抗侧力	kang ce li	62
+抗浮	kang fu	240
+抗规	kang gui	196
+抗剪	kang jian	166
+抗水板	kang shui ban	86
+抗震墙	kang zhen qiang	68
+框架柱	kuang jia zhu	31
+力法	li fa	186
+礼士	li shi	251
+礼士路	li shi lu	90
+理正	li zheng	208
+联立	lian li	181
+连梁	lian liang	146
+梁板	liang ban	145
+梁板柱	liang ban zhu	76
+梁底	liang di	151
+梁顶	liang ding	234
+梁高	liang gao	212
+梁宽	liang kuan	210
+梁配筋	liang pei jin	35
+另详	ling xiang	202
+埋件	mai jian	236
+埋深	mai shen	230
+满堂板	man tang ban	53
+锚筋	mao jin	168
+锚入	mao ru	127
+锚栓	mao shuan	124
+门框墙	men kuang qiang	67
+面荷载	mian he zai	88
+模板	mo ban	214
+模板图	mo ban tu	78
+南礼士路	nan li shi lu	25
+配箍	pei gu	200
+配箍率	pei gu lv	70
+配筋	pei jin	253
+配筋率	pei jin lv	64
+偏压	pian ya	246
+坡屋顶	po wu ding	38
+普通砖	pu tong zhuan	37
+砌体	qi ti	211
+墙厚	qiang hou	118
+强剪	qiang jian	116
+墙筋	qiang jin	223
+轻钢	qing gang	109
+轻钢石膏板	qing gang shi gao ban	3
+求出	qiu chu	176
+取值	qu zhi	174
+圈梁	quan liang	140
+裙房	qun fang	199
+裙楼	qun lou	252
+熔透	rong tou	142
+熔透焊	rong tou han	40
+柔度	rou du	179
+柔度系数	rou du xi shu	14
+褥垫层	ru dian ceng	29
+如图	ru tu	132
+弱弯	ruo wan	115
+上式	shang shi	175
+上铁	shang tie	244
+设计值	she ji zhi	95
+时程	shi cheng	198
+十渡	shi du	235
+石膏板	shi gao ban	30
+施工图	shi gong tu	83
+式中	shi zhong	180
+首层	shou ceng	185
+首层顶	shou ceng ding	27
+受拉	shou la	197
+受拉区	shou la qu	66
+受力	shou li	249
+受力类型	shou li lei xing	24
+手算	shou suan	114
+受弯	shou wan	245
+受压	shou ya	248
+首邑	shou yi	154
+竖向	shu xiang	171
+栓焊	shuan han	219
+双排	shuang pai	207
+双排双向	shuang pai shuang xiang	21
+双向板	shuang xiang ban	93
+水泥土	shui ni tu	52
+塑性铰	su xing jiao	32
+所示	suo shi	182
+踏步板	ta bu ban	71
+弹塑	tan su	190
+梯段	ti duan	143
+梯段板	ti duan ban	41
+梯梁	ti liang	204
+梯柱	ti zhu	203
+填土	tian tu	107
+砼板	tong ban	139
+通长	tong chang	150
+通廊	tong lang	233
+图乘法	tu cheng fa	56
+图集	tu ji	222
+土压力	tu ya li	44
+挖槽	wa cao	157
+位移反应	wei yi fan ying	16
+未注明	wei zhu ming	77
+系杆	xi gan	183
+下皮	xia pi	133
+下式	xia shi	178
+下弯	xia wan	215
+下载	xia zai	250
+线荷载	xian he zai	39
+线载	xian zai	256
+详见	xiang jian	97
+斜撑	xie cheng	172
+型式	xing shi	165
+悬挑	xuan tiao	201
+压实	ya shi	144
+压实系数	ya shi xi shu	11
+腰筋	yao jin	98
+异型柱	yi xing zhu	45
+翼缘	yi yuan	232
+张悬	zhang xuan	122
+找平层	zhao ping ceng	82
+折倒	zhe dao	213
+折减	zhe jian	169
+震害	zhen hai	188
+振型	zhen xing	194
+正负零	zheng fu ling	42
+植筋	zhi jin	131
+支模	zhi mo	128
+中密	zhong mi	106
+轴力	zhou li	170
+轴网	zhou wang	228
+轴线中	zhou xian zhong	26
+轴压	zhou ya	247
+轴压比	zhou ya bi	63
+柱底	zhu di	111
+柱底弯矩	zhu di wan ju	7
+柱基	zhu ji	241
+柱脚	zhu jiao	153
+柱外皮	zhu wai pi	46
+柱网	zhu wang	229
+砖房	zhuan fang	192
+砖砌体	zhuan qi ti	61
+桩长	zhuang chang	161
+桩端	zhuang duan	160
+桩基	zhuang ji	167
+纵筋	zong jin	149
+走夯	zou hang	103
+座浆	zuo jiang	126

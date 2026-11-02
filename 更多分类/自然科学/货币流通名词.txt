@@ -1,0 +1,63 @@
+# 词库名称: 货币流通名词
+# 词库分类: 理工类
+# 词库描述: 货币流通名词
+# 词条样例: 货币供应量、现金归行速度法、经济发行、货币净投放、货币净回笼
+# 解析词数: 56
+# 解析异常: 0
+
+财政发行	cai zheng fa xing	42
+持币量	chi bi liang	33
+存款准备金	cun kuan zhun bei jin	3
+法定存款准备金制度	fa ding cun kuan zhun bei jin zhi du	2
+法定准备率	fa ding zhun bei lv	7
+非现金流通	fei xian jin liu tong	54
+高能货币	gao neng huo bi	26
+格雷欣法则	ge lei xin fa ze	30
+公开市场业务	gong kai shi chang ye wu	5
+工资基金监督	gong zi ji jin jian du	36
+货币必要量	huo bi bi yao liang	50
+货币乘数	huo bi cheng shu	25
+货币发行	huo bi fa xing	44
+货币供应量	huo bi gong ying liang	49
+货币购买力	huo bi gou mai li	34
+货币幻觉	huo bi huan jue	21
+货币基数	huo bi ji shu	28
+货币金属论	huo bi jin shu lun	19
+货币净回笼	huo bi jing hui long	38
+货币净投放	huo bi jing tou fang	39
+货币量的层次划分	huo bi liang de ceng ci hua fen	9
+货币流通	huo bi liu tong	56
+货币流通范围	huo bi liu tong fan wei	10
+货币流通规律	huo bi liu tong gui lv	53
+货币流通量	huo bi liu tong liang	51
+货币流通渠道	huo bi liu tong qu dao	45
+货币流通速度	huo bi liu tong su du	48
+货币名目论	huo bi ming mu lun	18
+货币容纳量弹性	huo bi rong na liang tan xing	8
+货币数量论	huo bi shu liang lun	15
+货币政策	huo bi zheng ce	4
+货币主义	huo bi zhu yi	11
+基础货币	ji chu huo bi	29
+剑桥方程式	jian qiao fang cheng shi	13
+交易方程式	jiao yi fang cheng shi	14
+经济发行	jing ji fa xing	43
+经验数据法	jing yan shu ju fa	47
+居民货币支出	ju min huo bi zhi chu	32
+劣币驱逐良币规律	lie bi qu zhu liang bi gui lv	31
+流动偏好论	liu dong pian hao lun	12
+强力货币	qiang li huo bi	27
+社会购买力	she hui gou mai li	23
+贴现政策	tie xian zheng ce	6
+通货紧缩	tong huo jin suo	20
+通货派	tong huo pai	17
+通货膨胀	tong huo peng zhang	22
+现金管理	xian jin guan li	37
+现金归行速度法	xian jin gui xing su du fa	46
+现金流通	xian jin liu tong	55
+现金漏出率	xian jin lou chu lv	1
+现金收支计划	xian jin shou zhi ji hua	40
+信用发行	xin yong fa xing	41
+银行派	yin hang pai	16
+纸币流通规律	zhi bi liu tong gui lv	52
+资金流量分析	zi jin liu liang fen xi	24
+坐支	zuo zhi	35

@@ -1,0 +1,71 @@
+# 词库名称: 纺织服装面料
+# 词库分类: 理工类
+# 词库描述: 纺织服装面料名词
+# 词条样例: 立绒、倒毛、立绒呢、塔斯隆、提花
+# 解析词数: 64
+# 解析异常: 0
+
+巴厘纱	ba li sha	6
+不倒绒	bu dao rong	50
+彩条汗布	cai tiao han bu	25
+春亚纺	chun ya fang	29
+粗花呢	cu hua ni	33
+粗平布	cu ping bu	15
+倒毛	dao mao	42
+涤塔夫	di ta fu	39
+靛蓝青年布	dian lan qing nian bu	47
+府绸	fu chou	12
+富纤平布	fu xian ping bu	13
+高密府绸	gao mi fu chou	11
+格子布	ge zi bu	23
+汗布	han bu	58
+华达呢	hua da ni	4
+哗叽	hua ji	5
+华星呢	hua xing ne	54
+麂皮绒	ji pi rong	57
+金光绒	jin guang rong	48
+卡其	ka qi	3
+立绒	li rong	51
+立绒呢	li rong ne	35
+罗马呢	luo ma ne	53
+罗纹布	luo wen bu	7
+蚂蚁布	ma yi bu	27
+尼丝纺	ni si fang	40
+牛津布	niu jin bu	17
+牛仔布	niu zai bu	16
+泡泡纱	pao pao sha	38
+平布	ping bu	59
+平绒	ping rong	41
+圈绒	quan rong	52
+人棉	ren mian	46
+绒布	rong bu	2
+色织布	se zhi bu	24
+纱府绸	sha fu chou	10
+纱绢	sha juan	60
+纱卡	sha ka	62
+珊瑚绒	shan hu rong	56
+双面呢	shuang mian ne	36
+顺毛呢	shun mao ni	34
+丝光绒	si guang rong	49
+塔斯隆	ta si long	18
+塔丝绒	ta si rong	30
+弹力呢	tan li ni	32
+桃皮绒	tao pi rong	31
+提花	ti hua	9
+天鹅绒	tian e rong	28
+兔羊绒	tu yang rong	37
+拖把绒	tuo ba rong	55
+卫衣布	wei yi bu	22
+细平布	xi ping bu	14
+线绢	xian juan	61
+线卡	xian ka	63
+消光	xiao guang	21
+斜纹	xie wen	64
+绣花	xiu hua	8
+轧光	ya guang	19
+亚光	ya guang	20
+渔网布	yu wang bu	26
+针织布	zhen zhi bu	44
+植绒	zhi rong	45
+皱布	zhou bu	1
+珠粒绒	zhu li rong	43

@@ -1,0 +1,106 @@
+# 词库名称: 印染词汇
+# 词库分类: 理工类
+# 词库描述: 首次学习制作词库，如有不妥，请批评指正，感谢。 利用网络资源将有关印染的词汇予以收集，希望对您有所帮助。
+# 词条样例: 尼丝纺、双面呢羊毛、雕印植绒、植绒、针织布植绒
+# 解析词数: 99
+# 解析异常: 0
+
+半消光尼丝纺	ban xiao guang ni si fang	47
+彩条汗布	cai tiao han bu	56
+常温溢流染色机	chang wen yi liu ran se ji	4
+常温振荡试样机	chang wen zhen dang shi yang ji	8
+超细麦克布	chao xi mai ke bu	72
+抽条磨毛天鹅绒	chou tiao mo mao tian e rong	66
+春亚纺	chun ya fang	73
+春亚纺格子	chun ya fang ge zi	39
+粗花呢	cu hua ni	79
+倒毛	dao mao	94
+涤锦复合桃皮绒	di jin fu he tao pi rong	36
+涤锦交织桃皮绒	di jin jiao zhi tao pi rong	32
+涤纶蜂巢塔丝隆	di lun feng chao ta si long	34
+涤纶格子	di lun ge zi	35
+涤丝绒	di si rong	74
+靛蓝青年布	dian lan qing nian bu	99
+雕印植绒	diao yin zhi rong	86
+防虫剂	fang chong ji	22
+仿麂皮	fang ji pi	92
+仿麂皮羊羔绒复合布	fang ji pi yang gao rong fu he bu	50
+仿麂皮瑶粒绒复合布	fang ji pi yao li rong fu he bu	52
+仿麂皮针织布复合	fang ji pi zhen zhi bu fu he	51
+防水防油整理剂	fang shui fang you zheng li ji	23
+分散染料	fen san ran liao	16
+复合	fu he	29
+高温高压染纱机	gao wen gao ya ran sha ji	5
+高温溢流染色机	gao wen yi liu ran se ji	6
+活性染料	huo xing ran liao	17
+交联剂	jiao lian ji	20
+绞纱烘燥机	jiao sha hong zao ji	10
+锦棉稠平纹	jin mian chou ping wen	71
+快速洗水缩水试验机	kuai su xi shui suo shui shi yan ji	15
+宽斜纹桃皮绒	kuan xie wen tao pi rong	37
+蜡光缎	la guang duan	49
+粒粒绒布	li li rong bu	63
+立绒呢	li rong ne	81
+亮光尼龙	liang guang ni long	46
+麻棉混纺布	ma mian hun fang bu	62
+麻棉交织布	ma mian jiao zhi bu	61
+蚂蚁布	ma yi bu	59
+磨毛	mo mao	26
+耐磨损测试机	nai mo sun ce shi ji	13
+尼龙格	ni long ge	43
+尼龙丝纺泡泡纱	ni long si fang pao pao sha	89
+尼丝纺	ni si fang	90
+牛仔皮植绒	niu zai pi zhi rong	91
+牛仔植绒雕印	niu zai zhi rong diao yin	84
+喷射式染色机	pen she shi ran se ji	7
+皮革沟底植绒	pi ge gou di zhi rong	85
+平绒	ping rong	93
+全消光春亚纺	quan xiao guang chun ya fang	40
+全消光涤纶低弹牛津布	quan xiao guang di lun di dan niu jin bu	33
+全消光涤纶桃皮绒	quan xiao guang di lun tao pi rong	38
+全消光尼丝纺	quan xiao guang ni si fang	48
+全消光牛津布	quan xiao guang niu jin bu	44
+全消光塔丝隆	quan xiao guang ta si long	45
+染色	ran se	31
+人棉布植绒	ren mian bu zhi rong	98
+人字锦棉纺	ren zi jin mian fang	69
+日晒牢度仪	ri shai lao du yi	11
+柔软及抗静电剂	rou ruan ji kang jing dian ji	24
+乳化剂	ru hua ji	19
+色织格子布	se zhi ge zi bu	54
+上浆	shang jiang	1
+绳状浸染机	sheng zhuang jin ran ji	3
+树脂整理	shu zhi zheng li	2
+双面呢羊毛	shuang mian ne yang mao	82
+水洗牢度机	shui xi lao du ji	14
+顺毛呢	shun mao ni	80
+素面植绒	su mian zhi rong	88
+素色毛巾布	su se mao jin bu	60
+素色天鹅绒	su se tian e rong	67
+素色卫衣布	su se wei yi bu	58
+塔丝隆格	ta si long ge	42
+塔丝绒	ta si rong	77
+塔丝绒格子	ta si rong ge zi	76
+弹力布	tan li bu	55
+弹力仿麂皮	tan li fang ji pi	53
+弹力呢	tan li ni	78
+桃皮绒	tao pi rong	75
+贴合	tie he	27
+涂层	tu ceng	30
+兔羊绒大衣呢	tu yang rong da yi ne	83
+万能强力测试机	wan neng qiang li ce shi ji	12
+斜纹锦棉纺	xie wen jin mian fang	68
+雪花天鹅绒	xue hua tian e rong	65
+哑富迪	ya fu di	41
+压光	ya guang	25
+轧花天鹅绒	ya hua tian e rong	64
+液流式绞纱染色机	ye liu shi jiao sha ran se ji	9
+印花	yin hua	28
+印花植绒	yin hua zhi rong	87
+鱼网布	yu wang bu	57
+增稠剂	zeng chou ji	21
+针织布植绒	zhen zhi bu zhi rong	96
+直接染料	zhi jie ran liao	18
+植绒	zhi rong	97
+重平锦棉稠	zhong ping jin mian chou	70
+珠粒绒	zhu li rong	95

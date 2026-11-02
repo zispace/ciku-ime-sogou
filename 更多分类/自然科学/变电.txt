@@ -1,0 +1,77 @@
+# 词库名称: 变电
+# 词库分类: 理工类
+# 词库描述: 适用于葫芦岛变电工区
+# 词条样例: 主任、李贵斌、工会主席、安全员、县调、王福存
+# 解析词数: 70
+# 解析异常: 0
+
+安全员	an quan yuan	61
+办公室	ban gong shi	42
+变检二班	bian jian er ban	6
+变检三班	bian jian san ban	4
+变检四班	bian jian si ban	2
+变检一班	bian jian yi ban	8
+操作二队	cao zuo er dui	16
+操作三队	cao zuo san dui	12
+操作一队	cao zuo yi dui	21
+常军	chang jun	43
+车队队长	che dui dui zhang	40
+出纳	chu na	46
+二次检专工	er ci jian zhuan gong	55
+二次运专工	er ci yun zhuan gong	52
+副主任	fu zhu ren	66
+高峰	gao feng	54
+高桥变	gao qiao bian	17
+工会主席	gong hui zhu xi	63
+谷丽君	gu li jun	47
+谷玉柱	gu yu zhu	58
+河西变	he xi bian	9
+葫一变	hu yi bian	28
+华一变	hua yi bian	23
+会计	kuai ji	48
+李长奎	li chang kui	67
+李贵斌	li gui bin	64
+李静锋所长	li jing feng suo chang	22
+李丽	li li	41
+栗颂东	li song dong	62
+栗颂东所长	li song dong suo chang	30
+李学文	li xue wen	53
+连山变	lian shan bian	18
+刘孟海队长	liu meng hai dui zhang	20
+刘映辉	liu ying hui	60
+马国华班长	ma guo hua ban zhang	1
+门卫	men wei	38
+穆玉林专工	mu yu lin zhuan gong	24
+牛铁华	niu tie hua	45
+邱胜军所长	qiu sheng jun suo chang	35
+任志刚	ren zhi gang	49
+生产调度	sheng chan diao du	44
+石国峰	shi guo feng	39
+书记	shu ji	68
+苏文涛	su wen tao	29
+孙胜彦	sun sheng yan	69
+佟秀伟	tong xiu wei	65
+团一变	tuan yi bian	31
+王福存	wang fu cun	56
+望海变	wang hai bian	13
+王箫吟所长	wang xiao yin suo chang	27
+王秀文班长	wang xiu wen ban zhang	7
+温泉变	wen quan bian	10
+西二变	xi er bian	19
+西一变	xi yi bian	36
+西一变收发	xi yi bian shou fa	32
+县调	xian tiao	59
+新区变	xin qu bian	14
+兴一变	xing yi bian	26
+徐胜班长	xu sheng ban zhang	3
+一次检专工	yi ci jian zhuan gong	57
+张凤彬班长	zhang feng bin ban zhang	5
+张国强专工	zhang guo qiang zhuan gong	34
+张宏义队长	zhang hong yi dui zhang	11
+张师傅	zhang shi fu	37
+张武汉所长	zhang wu han suo chang	25
+赵宝国	zhao bao guo	51
+赵世明队长	zhao shi ming dui zhang	15
+主控室	zhu kong shi	33
+主任	zhu ren	70
+总务	zong wu	50

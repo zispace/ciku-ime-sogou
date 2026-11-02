@@ -1,0 +1,92 @@
+# 词库名称: 建筑专用词库
+# 词库分类: 理工类
+# 词库描述: 包括建筑方面的专用词语
+# 词条样例: 混凝土、力学、预算、决算、女儿墙、混凝土公司
+# 解析词数: 85
+# 解析异常: 0
+
+标高	biao gao	72
+材料力学	cai liao li xue	60
+餐厅	can ting	7
+厨房	chu fang	3
+地产	di chan	45
+地基	di ji	71
+地面	di mian	29
+地下水	di xia shui	15
+地质	di zhi	14
+地质构造	di zhi gou zao	13
+房产	fang chan	44
+房地产	fang di chan	43
+废水	fei shui	31
+废水管	fei shui guan	30
+钢结构	gang jie gou	52
+钢筋混凝土	gang jin hun ning tu	63
+工程公司	gong cheng gong si	75
+工业与民用建筑	gong ye yu min yong jian zhu	38
+构筑	gou zhu	26
+管线	guan xian	17
+黄砂	huang sha	55
+混凝土	hun ning tu	85
+混凝土公司	hun ning tu gong si	76
+基础	ji chu	70
+给排水	ji pai shui	36
+监理	jian li	25
+监理方	jian li fang	24
+监理公司	jian li gong si	23
+建筑方	jian zhu fang	21
+建筑工程	jian zhu gong cheng	73
+建筑工程公司	jian zhu gong cheng gong si	74
+建筑施工	jian zhu shi gong	58
+建筑施工管理	jian zhu shi gong guan li	40
+建筑预算	jian zhu yu suan	57
+交房	jiao fang	28
+浇筑	jiao zhu	27
+结构力学	jie gou li xue	59
+决算	jue suan	79
+客厅	ke ting	11
+框架	kuang jia	65
+框架结构	kuang jia jie gou	64
+力学	li xue	81
+民用建筑	min yong jian zhu	37
+木雕	mu diao	1
+女儿墙	nv er qiang	77
+排水	pai shui	35
+排水系统	pai shui xi tong	34
+弱电	ruo dian	19
+砂浆	sha jiang	53
+商品混凝土	shang pin hun ning tu	84
+设计方	she ji fang	22
+石雕	shi diao	2
+施工方	shi gong fang	20
+施工管理	shi gong guan li	41
+书房	shu fang	8
+水电	shui dian	18
+水泥	shui ni	54
+土方	tu fang	47
+土木	tu mu	62
+土木结构	tu mu jie gou	61
+土木系	tu mu xi	39
+土石方	tu shi fang	46
+卫生间	wei sheng jian	6
+卧室	wo shi	10
+屋顶	wu ding	51
+污水	wu shui	33
+污水管	wu shui guan	32
+物业	wu ye	42
+细砂	xi sha	56
+洗手间	xi shou jian	5
+阳台	yang tai	12
+预决算	yu jue suan	78
+雨水管	yu shui guan	16
+预算	yu suan	80
+中间结构验收	zhong jian jie gou yan shou	83
+中验	zhong yan	82
+主卧室	zhu wo shi	9
+砖混	zhuan hun	68
+砖混结构	zhuan hun jie gou	69
+砖木	zhuan mu	67
+砖木结构	zhuan mu jie gou	66
+装璜	zhuang huang	50
+装饰	zhuang shi	49
+装修	zhuang xiu	48
+走廊	zou lang	4

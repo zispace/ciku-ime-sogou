@@ -1,0 +1,32 @@
+# 词库名称: 科普文
+# 词库分类: 化学
+# 词库描述: 泳镜科普
+# 词条样例: 泳镜起雾核心是温差、一为什么会起雾、温差冷凝、泳池水存在温度差、雾珠
+# 解析词数: 25
+# 解析异常: 0
+
+防雾层磨损失效	fang wu ceng mo sun shi xiao	9
+防雾层失效	fang wu ceng shi xiao	23
+核对下泳镜鼻桥和泳镜框架	he dui xia yong jing bi qiao he yong jing kuang jia	3
+及时冲净晾干	ji shi chong jing liang gan	19
+镜框漏风	jing kuang lou feng	4
+镜片内侧暖湿	jing pian nei ce nuan shi	13
+就能大幅减少起雾	jiu neng da fu jian shao qi wu	18
+空间小湿气大	kong jian xiao shi qi da	2
+氯水会加速脱落	lv shui hui jia su tuo luo	6
+密封清洁差	mi feng qing jie cha	5
+日常别擦内侧	ri chang bie ca nei ce	20
+手摸干擦暴晒	shou mo gan ca bao shai	7
+水汽	shui qi	24
+水汽遇冷成	shui qi yu leng cheng	11
+外侧冷	wai ce leng	12
+温差冷凝	wen cha leng ning	16
+雾珠	wu zhu	10
+新镜有亲水防雾膜	xin jing you qin shui fang wu mo	8
+一为什么会起雾	yi wei shen me hui qi wu	17
+婴儿洗发水处理比较稳妥	ying er xi fa shui chu li bi jiao wen tuo	21
+泳池水存在温度差	yong chi shui cun zai wen du cha	14
+用防雾剂牙膏	yong fang wu ji ya gao	22
+泳镜内空气少呼吸排汗快速积湿	yong jing nei kong qi shao hu xi pai han kuai su ji shi	1
+泳镜起雾核心是温差	yong jing qi wu he xin shi wen cha	25
+主因体温和	zhu yin ti wen he	15

@@ -1,0 +1,100 @@
+# 词库名称: 货币与货币制度
+# 词库分类: 理工类
+# 词库描述: 货币与货币制度名词
+# 词条样例: 扩大价值形式、货币形式、金融、一般价值形式
+# 解析词数: 93
+# 解析异常: 0
+
+本位货币	ben wei huo bi	61
+币材	bi cai	69
+币值	bi zhi	10
+变相货币	bian xiang huo bi	29
+跛行本位制	bo xing ben wei zhi	51
+钞票	chao piao	45
+秤量货币	cheng liang huo bi	40
+存款货币	cun kuan huo bi	23
+单本位制	dan ben wei zhi	54
+法币	fa bi	34
+法定货币	fa ding huo bi	33
+法国法郎	fa guo fa lang	16
+发行准备金	fa xing zhun bei jin	71
+仿物货币	fang wu huo bi	41
+复本位制	fu ben wei zhi	53
+辅币	fu bi	60
+购买手段	gou mai shou duan	78
+观念货币	guan nian huo bi	37
+黄金储备制度	huang jin chu bei zhi du	73
+货币拜物教	huo bi bai wu jiao	6
+货币本位	huo bi ben wei	55
+货币贬值	huo bi bian zhi	8
+货币改革	huo bi gai ge	4
+货币含金量	huo bi han jin liang	68
+货币化	huo bi hua	2
+货币价值形式	huo bi jia zhi xing shi	84
+货币经济	huo bi jing ji	3
+货币经营业	huo bi jing ying ye	7
+货币名称	huo bi ming cheng	70
+货币升值	huo bi sheng zhi	9
+货币危机	huo bi wei ji	5
+货币形式	huo bi xing shi	85
+货币与货币制度	huo bi yu huo bi zhi du	93
+货币战	huo bi zhan	1
+货币制度	huo bi zhi du	56
+货币职能	huo bi zhi neng	82
+纪念币	ji nian bi	30
+计算货币	ji suan huo bi	36
+价格标准	jia ge biao zhun	80
+价值尺度	jia zhi chi du	81
+价值符号	jia zhi fu hao	27
+简单价值形式	jian dan jia zhi xing shi	88
+窖藏	jiao cang	76
+金本位制	jin ben wei zhi	50
+金汇兑本位制	jin hui dui ben wei zhi	48
+金块本位制	jin kuai ben wei zhi	49
+金融	jin rong	92
+金融体制	jin rong ti zhi	90
+金融体制改革	jin rong ti zhi gai ge	89
+金融学	jin rong xue	91
+扩大价值形式	kuo da jia zhi xing shi	87
+劳动货币	lao dong huo bi	14
+劳动券	lao dong quan	13
+联邦储备券	lian bang chu bei quan	12
+联邦德国马克	lian bang de guo ma ke	17
+流通券	liu tong quan	31
+流通手段	liu tong shou duan	79
+卢布	lu bu	21
+绿背纸币运动	lv bei zhi bi yun dong	11
+美元	mei yuan	20
+名目货币	ming mu huo bi	38
+契约货币	qi yue huo bi	35
+人民币	ren min bi	22
+日元	ri yuan	18
+瑞士法郎	rui shi fa lang	15
+世界货币	shi jie huo bi	74
+弹性货币	tan xing huo bi	32
+通货	tong huo	44
+无限法偿	wu xian fa chang	58
+现金	xian jin	28
+现金准备制度	xian jin zhun bei zhi du	72
+限制铸造	xian zhi zhu zao	66
+信用货币	xin yong huo bi	26
+信用货币制度	xin yong huo bi zhi du	47
+一般等价物	yi ban deng jia wu	83
+一般价值形式	yi ban jia zhi xing shi	86
+银本位制	yin ben wei zhi	52
+银行券	yin hang quan	25
+英镑	ying bang	19
+有限法偿	you xian fa chang	59
+纸币	zhi bi	24
+纸币制度	zhi bi zhi du	46
+支付手段	zhi fu shou duan	75
+铸币	zhu bi	65
+主币	zhu bi	62
+铸币变质	zhu bi bian zhi	63
+铸币公差	zhu bi gong cha	64
+贮藏手段	zhu cang shou duan	77
+准通货	zhun tong huo	43
+自然货币	zi ran huo bi	42
+自由兑换	zi you dui huan	57
+自由铸造	zi you zhu zao	67
+足值货币	zu zhi huo bi	39

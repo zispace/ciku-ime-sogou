@@ -1,0 +1,94 @@
+# 词库名称: 基本建设计划名词
+# 词库分类: 理工类
+# 词库描述: 基本建设计划名词
+# 词条样例: 基本建设长期计划、国家基本建设计划、地方基本建设计划、建设单位基本建设计划、基本建设指导性计划
+# 解析词数: 87
+# 解析异常: 0
+
+部门基本建设计划	bu men ji ben jian she ji hua	76
+城市住宅建设计划	cheng shi zhu zhai jian she ji hua	66
+成套项目	cheng tao xiang mu	38
+大三线	da san xian	18
+大型设备预安排	da xing she bei yu an pai	34
+地方基本建设计划	di fang ji ben jian she ji hua	77
+分级成套	fen ji cheng tao	36
+更新改造投资规模	geng xin gai zao tou zi gui mo	49
+工程性选厂	gong cheng xing xuan chang	13
+固定资产投资部门结构	gu ding zi chan tou zi bu men jie gou	11
+固定资产投资规模	gu ding zi chan tou zi gui mo	51
+固定资产投资区域结构	gu ding zi chan tou zi qu yu jie gou	10
+固定资产投资时期结构	gu ding zi chan tou zi shi qi jie gou	6
+固定资产投资所有制结构	gu ding zi chan tou zi suo you zhi jie gou	7
+固定资产投资主体结构	gu ding zi chan tou zi zhu ti jie gou	1
+固定资产再生产结构	gu ding zi chan zai sheng chan jie gou	9
+硅谷建设方式	gui gu jian she fang shi	20
+规划性选厂	gui hua xing xuan chang	14
+国家基本建设计划	guo jia ji ben jian she ji hua	78
+行业投资规划	hang ye tou zi gui hua	75
+基本建设布局	ji ben jian she bu ju	24
+基本建设财力	ji ben jian she cai li	43
+基本建设长期计划	ji ben jian she chang qi ji hua	81
+基本建设长线平衡	ji ben jian she chang xian ping heng	61
+基本建设厂址选择	ji ben jian she chang zhi xuan ze	15
+基本建设地点布局	ji ben jian she di dian bu ju	22
+基本建设地区布局	ji ben jian she di qu bu ju	23
+基本建设短线平衡	ji ben jian she duan xian ping heng	60
+基本建设基地规划	ji ben jian she ji di gui hua	21
+基本建设计划	ji ben jian she ji hua	87
+基本建设计划编制程序	ji ben jian she ji hua bian zhi cheng xu	64
+基本建设计划编制的双轨制	ji ben jian she ji hua bian zhi de shuang gui zhi	63
+基本建设计划体系	ji ben jian she ji hua ti xi	86
+基本建设技术结构	ji ben jian she ji shu jie gou	2
+基本建设劳动定员	ji ben jian she lao dong ding yuan	27
+基本建设劳动力	ji ben jian she lao dong li	33
+基本建设劳动力计划	ji ben jian she lao dong li ji hua	32
+基本建设劳动力结构	ji ben jian she lao dong li jie gou	31
+基本建设劳动生产率	ji ben jian she lao dong sheng chan lv	28
+基本建设劳务出口	ji ben jian she lao wu chu kou	29
+基本建设劳务市场	ji ben jian she lao wu shi chang	30
+基本建设年度计划	ji ben jian she nian du ji hua	79
+基本建设前期工作	ji ben jian she qian qi gong zuo	83
+基本建设投资规模	ji ben jian she tou zi gui mo	50
+基本建设投资计划	ji ben jian she tou zi ji hua	70
+基本建设投资切块	ji ben jian she tou zi qie kuai	59
+基本建设五定	ji ben jian she wu ding	58
+基本建设物资	ji ben jian she wu zi	42
+基本建设物资储备	ji ben jian she wu zi chu bei	41
+基本建设物资流通	ji ben jian she wu zi liu tong	40
+基本建设项目计划	ji ben jian she xiang mu ji hua	69
+基本建设新增固定资产计划	ji ben jian she xin zeng gu ding zi chan ji hua	67
+基本建设新增生产能力效益计划	ji ben jian she xin zeng sheng chan neng li xiao yi ji hua	68
+基本建设形式结构	ji ben jian she xing shi jie gou	8
+基本建设用工制度	ji ben jian she yong gong zhi du	26
+基本建设指导性计划	ji ben jian she zhi dao xing ji hua	71
+基本建设指令性计划	ji ben jian she zhi ling xing ji hua	72
+基本建设中期计划	ji ben jian she zhong qi ji hua	80
+基本建设综合平衡	ji ben jian she zong he ping heng	62
+计划内基本建设	ji hua nei ji ben jian she	57
+计划期投资总规模	ji hua qi tou zi zong gui mo	44
+计划任务书	ji hua ren wu shu	85
+计划外基本建设	ji hua wai ji ben jian she	56
+技术改造规模	ji shu gai zao gui mo	48
+技术改造计划	ji shu gai zao ji hua	82
+建设单位基本建设计划	jian she dan wei ji ben jian she ji hua	74
+建设规模	jian she gui mo	52
+建设项目工期结构	jian she xiang mu gong qi jie gou	5
+建设项目规模结构	jian she xiang mu gui mo jie gou	4
+联合选厂	lian he xuan chang	12
+零星基本建设	ling xing ji ben jian she	55
+南水北调工程	nan shui bei diao gong cheng	19
+年度投资规模	nian du tou zi gui mo	46
+农建队	nong jian dui	25
+三接近布局原则	san jie jin bu ju yuan ze	16
+设备成套	she bei cheng tao	37
+设备成套工作	she bei cheng tao gong zuo	39
+设备分交	she bei fen jiao	35
+设计任务书	she ji ren wu shu	84
+十不纳入	shi bu na ru	54
+施工规模	shi gong gui mo	47
+施工计划	shi gong ji hua	65
+五不纳入	wu bu na ru	53
+项目规模小型化	xiang mu gui mo xiao xing hua	3
+项目建设计划	xiang mu jian she ji hua	73
+小三线	xiao san xian	17
+在建总规模	zai jian zong gui mo	45

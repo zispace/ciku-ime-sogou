@@ -1,0 +1,71 @@
+# 词库名称: 中国铁路名词
+# 词库分类: 理工类
+# 词库描述: 铁路局站段站名线路名铁路术语
+# 词条样例: 铁道部、太原铁路局、济南铁路局、沈阳铁路局、中铁三局
+# 解析词数: 64
+# 解析异常: 0
+
+北京铁路局	bei jing tie lu ju	62
+车务段	che wu duan	54
+大莱龙铁路	da lai long tie lu	16
+高密火车站	gao mi huo che zhan	32
+高密南站	gao mi nan zhan	15
+工程处	gong cheng chu	51
+工程局	gong cheng ju	50
+工务段	gong wu duan	53
+广深铁路	guang shen tie lu	2
+哈尔滨铁路局	ha er bin tie lu ju	57
+呼和浩特铁路局	hu he hao te tie lu ju	60
+沪昆铁路	hu kun tie lu	4
+济南东站	ji nan dong zhan	26
+济南铁路局	ji nan tie lu ju	59
+济南站	ji nan zhan	27
+胶济客专	jiao ji ke zhuan	33
+胶济铁路	jiao ji tie lu	34
+胶新铁路	jiao xin tie lu	18
+胶州北站	jiao zhou bei zhan	30
+胶州火车站	jiao zhou huo che zhan	31
+京广铁路	jing guang tie lu	19
+京沪高速铁路	jing hu gao su tie lu	6
+京沪铁路	jing hu tie lu	21
+京九铁路	jing jiu tie lu	20
+莒县站	ju xian zhan	12
+客运段	ke yun duan	52
+蓝烟铁路	lan yan tie lu	17
+临沂北站	lin yi bei zhan	10
+陇海铁路	long hai tie lu	7
+南昌铁路局	nan chang tie lu ju	56
+宁西铁路	ning xi tie lu	5
+秦沈客运专线	qin shen ke yun zhuan xian	3
+青州北站	qing zhou bei zhan	29
+青州市站	qing zhou shi zhan	28
+沈阳铁路局	shen yang tie lu ju	58
+泰山站	tai shan zhan	22
+太原铁路局	tai yuan tie lu ju	61
+郯城站	tan cheng zhan	9
+铁道部	tie dao bu	64
+铁路局	tie lu ju	63
+潍坊站	wei fang zhan	24
+五莲站	wu lian zhan	13
+新沂站	xin yi zhan	8
+徐州站	xu zhou zhan	23
+沿江铁路	yan jiang tie lu	1
+沂水站	yi shui zhan	11
+郑州铁路局	zheng zhou tie lu ju	55
+中铁八局	zhong tie ba ju	42
+中铁二局	zhong tie er ju	48
+中铁九局	zhong tie jiu ju	41
+中铁六局	zhong tie liu ju	44
+中铁七局	zhong tie qi ju	43
+中铁三局	zhong tie san ju	47
+中铁十二局	zhong tie shi er ju	38
+中铁十局	zhong tie shi ju	40
+中铁十三局	zhong tie shi san ju	37
+中铁十四局	zhong tie shi si ju	36
+中铁十五局	zhong tie shi wu ju	35
+中铁十一局	zhong tie shi yi ju	39
+中铁四局	zhong tie si ju	46
+中铁五局	zhong tie wu ju	45
+中铁一局	zhong tie yi ju	49
+诸城站	zhu cheng zhan	14
+淄博站	zi bo zhan	25

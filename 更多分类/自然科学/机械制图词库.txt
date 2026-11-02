@@ -1,0 +1,216 @@
+# 词库名称: 机械制图词库
+# 词库分类: 理工类
+# 词库描述: 这是关于机械制图里的词库(QQ号：545706347) 以后我还会编写它更高的版本，还有别的词库！！！
+# 词条样例: 机械、正投影法、斜二轴测图、轴测投影、剖视图
+# 解析词数: 209
+# 解析异常: 0
+
+凹坑	ao keng	62
+凹面符号	ao mian fu hao	83
+半剖视图	ban pou shi tu	93
+比例	bi li	168
+表面粗糙度	biao mian cu cao du	52
+标题栏	biao ti lan	172
+标注	biao zhu	57
+标准公差	biao zhun gong cha	40
+标准型弹簧垫圈	biao zhun xing tan huang dian juan	1
+波浪线	bo lang xian	159
+不可见棱边线	bu ke jian leng bian xian	150
+不可见轮廓线	bu ke jian lun kuo xian	151
+擦图片	ca tu pian	188
+槽焊缝	cao han feng	88
+侧垂面	ce chui mian	104
+恻垂线	ce chui xian	116
+侧立投影面	ce li tou ying mian	121
+侧平面	ce ping mian	107
+侧平线	ce ping xian	113
+长仿宋体	chang fang song ti	165
+沉孔	chen kong	55
+尺寸公差	chi cun gong cha	50
+尺寸基准	chi cun ji zhun	60
+尺寸界线	chi cun jie xian	148
+尺寸线	chi cun xian	149
+齿顶圆线	chi ding yuan xian	152
+齿根线	chi gen xian	141
+重合断面的轮廓线	chong he duan mian de lun kuo xian	146
+垂直度	chui zhi du	27
+粗点画线	cu dian hua xian	157
+粗实线	cu shi xian	164
+粗虚线	cu xu xian	156
+大径	da jing	14
+导程	dao cheng	10
+倒角	dao jiao	134
+等份圆周	deng fen yuan zhou	132
+点焊缝	dian han feng	87
+定位尺寸	ding wei chi cun	128
+定位位置公差	ding wei wei zhi gong cha	25
+定向位置公差	ding xiang wei zhi gong cha	29
+定形尺寸	ding xing chi cun	129
+丁字尺	ding zi chi	182
+断面图	duan mian tu	192
+短中心线	duan zhong xin xian	140
+对称度	dui chen du	23
+对称结构	dui chen jie gou	53
+对称中心线	dui chen zhong xin xian	138
+对中符号	dui zhong fu hao	170
+钝边	dun bian	79
+二号图纸	er hao tu zhi	178
+放大比例	fang da bi li	167
+方箱法	fang xiang fa	101
+方向符号	fang xiang fu hao	169
+非主要尺寸	fei zhu yao chi cun	58
+分度圆线	fen du yuan xian	137
+分规	fen gui	190
+封底焊缝	feng di han feng	91
+缝焊缝	feng han feng	86
+幅面尺寸	fu mian chi cun	174
+幅面代号	fu mian dai hao	175
+辅助线	fu zhu xian	144
+根部半径	gen bu ban jing	77
+根部间隙	gen bu jian xi	80
+公差	gong cha	191
+公差带	gong cha dai	44
+工件厚度	gong jian hou du	82
+过渡配合	guo du pei he	42
+过渡线	guo du xian	145
+过盈配合	guo ying pei he	41
+焊缝长度	han feng chang du	70
+焊缝段数	han feng duan shu	69
+焊缝间距	han feng jian ju	76
+焊缝宽度	han feng kuan du	78
+焊缝有效厚度	han feng you xiao hou du	73
+焊角尺寸	han jiao chi cun	75
+焊接图	han jie tu	197
+横剖面	heng pou mian	95
+换面法	huan mian fa	195
+绘图纸	hui tu zhi	186
+基本尺寸	ji ben chi cun	48
+基本偏差	ji ben pian cha	39
+极限	ji xian	51
+极限尺寸	ji xian chi cun	46
+极限偏差	ji xian pian cha	49
+机械	ji xie	209
+间隙配合	jian xi pei he	43
+角焊缝	jiao han feng	90
+截交线	jie jiao xian	199
+局部剖视图	ju bu pou shi tu	92
+局部视图	ju bu shi tu	97
+开槽沉头螺钉	kai cao chen tou luo ding	4
+开槽圆柱头螺钉	kai cao yuan zhu tou luo ding	5
+开槽锥端紧定螺钉	kai cao zhui duan jin ding luo ding	2
+可见棱边线	ke jian leng bian xian	154
+可见轮廓线	ke jian lun kuo xian	155
+孔系分布中心线	kong xi fen bu zhong xin xian	136
+连接线段	lian jie xian duan	125
+零号图纸	ling hao tu zhi	180
+零件图	ling jian tu	207
+零线	ling xian	45
+六角头螺栓	liu jiao tou luo shuan	7
+螺距	luo ju	9
+螺孔	luo kong	56
+螺纹牙底线	luo wen ya di xian	142
+螺纹牙顶线	luo wen ya ding xian	153
+面轮廓度	mian lun kuo du	30
+明细栏	ming xi lan	171
+内螺纹	nei luo wen	16
+偏差	pian cha	47
+平面	ping mian	85
+平面度	ping mian du	34
+平行度	ping xing du	28
+平行两直线	ping xing liang zhi xian	112
+平行投影法	ping xing tou ying fa	123
+坡口角度	po kou jiao du	81
+坡口面角度	po kou mian jiao du	67
+坡口深度	po kou shen du	71
+剖面线	pou mian xian	147
+剖切线	pou qie xian	135
+剖视图	pou shi tu	193
+起模斜度	qi mo xie du	66
+铅笔	qian bi	189
+铅垂面	qian chui mian	105
+铅垂线	qian chui xian	117
+倾斜度	qing xie du	26
+曲线板	qu xian ban	187
+全剖视图	quan pou shi tu	94
+全跳动	quan tiao dong	19
+熔核直径	rong he zhi jing	74
+塞焊缝	sai han feng	89
+三号图纸	san hao tu zhi	177
+三角板	san jiao ban	184
+三视图	san shi tu	200
+试图	shi tu	194
+十字槽沉头螺钉	shi zi cao chen tou luo ding	3
+双头螺栓	shuang tou luo shuan	6
+双折线	shuang zhe xian	158
+水平面	shui ping mian	108
+水平投影面	shui ping tou ying mian	120
+水平线	shui ping xian	114
+四号图纸	si hao tu zhi	176
+缩小比例	suo xiao bi li	166
+跳动位置公差	tiao dong wei zhi gong cha	21
+同轴度	tong zhou du	24
+投影轴	tou ying zhou	119
+图板	tu ban	185
+凸面符号	tu mian fu hao	84
+凸台	tu tai	63
+图样	tu yang	181
+退刀槽	tui dao cao	54
+外螺纹	wai luo wen	17
+位置度	wei zhi du	22
+位置公差	wei zhi gong cha	36
+细点画线	xi dian hua xian	161
+细实线	xi shi xian	162
+细双点画线	xi shuang dian hua xian	160
+细虚线	xi xu xian	163
+线轮廓度	xian lun kuo du	31
+线数	xian shu	11
+相贯线	xiang guan xian	204
+相交两直线	xiang jiao liang zhi xian	111
+向视图	xiang shi tu	99
+相同焊缝数量符号	xiang tong han feng shu liang fu hao	72
+小径	xiao jing	12
+斜度	xie du	131
+斜二轴测图	xie er zhou ce tu	201
+斜视图	xie shi tu	98
+形位公差	xing wei gong cha	38
+形状公差	xing zhuang gong cha	37
+旋向	xuan xiang	8
+牙型	ya xing	18
+一号图纸	yi hao tu zhi	179
+异面两直线	yi mian liang zhi xian	110
+已知线段	yi zhi xian duan	127
+引出线	yin chu xian	143
+余高	yu gao	68
+圆度	yuan du	33
+圆规	yuan gui	183
+圆角	yuan jiao	133
+圆跳动	yuan tiao dong	20
+圆柱度	yuan zhu du	32
+展开图	zhan kai tu	196
+正垂面	zheng chui mian	106
+正垂线	zheng chui xian	118
+正等轴测图	zheng deng zhou ce tu	202
+正立投影面	zheng li tou ying mian	122
+正平面	zheng ping mian	109
+正平线	zheng ping xian	115
+正投影法	zheng tou ying fa	208
+直径	zhi jing	15
+直线度	zhi xian du	35
+中间线段	zhong jian xian duan	126
+中径	zhong jing	13
+中心投影法	zhong xin tou ying fa	124
+周边尺寸	zhou bian chi cun	173
+轴测投影	zhou ce tou ying	198
+轴测图	zhou ce tu	203
+轴间角	zhou jian jiao	103
+轴线	zhou xian	139
+轴向伸缩系数	zhou xiang shen suo xi shu	102
+铸件壁厚	zhu jian bi hou	64
+主视图	zhu shi tu	61
+主要尺寸	zhu yao chi cun	59
+铸造圆角	zhu zao yuan jiao	65
+装配图	zhuang pei tu	206
+锥度	zhui du	130
+纵剖面	zong pou mian	96
+组合体	zu he ti	205
+坐标法	zuo biao fa	100

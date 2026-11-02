@@ -1,0 +1,117 @@
+# 词库名称: MATLAB
+# 词库分类: 理工类
+# 词库描述: MATLAB是矩阵实验室（Matrix Laboratory）之意，为美国MathWorks开发的数学工具软件。除具备卓越的数值计算能力外，它还提供了专业水平的符号计算，文字处理，可视化建模仿真和实时控制等功能。
+# 词条样例: 命令窗口、工具箱、矩阵实验室、文字处理、工作平台
+# 解析词数: 110
+# 解析异常: 0
+
+帮助浏览器	bang zhu liu lan qi	90
+帮助系统	bang zhu xi tong	84
+编程环境	bian cheng huan jing	98
+编辑器	bian ji qi	93
+编译器	bian yi qi	15
+表达式	biao da shi	52
+财政金融工具箱	cai zheng jin rong gong ju xiang	37
+程序接口	cheng xu jie kou	17
+程序扩展	cheng xu kuo zhan	10
+当前路径	dang qian lu jing	87
+地图工具	di tu gong ju	22
+电力系统仿真	dian li xi tong fang zhen	18
+定点仿真	ding dian fang zhen	28
+动态仿真工具箱	dong tai fang zhen gong ju xiang	32
+独立可执行程序	du li ke zhi xing cheng xu	12
+二维	er wei	57
+发布平台	fa bu ping tai	16
+非线性控制设计	fei xian xing kong zhi she ji	21
+符号计算	fu hao ji suan	104
+符号数学工具箱	fu hao shu xue gong ju xiang	33
+傅里叶变换	fu li ye bian huan	64
+复数运算	fu shu yun suan	60
+概率统计	gai lv tong ji	49
+高阶谱工具箱	gao jie pu gong ju xiang	35
+根轨迹	gen gui ji	2
+工程计算	gong cheng ji suan	73
+工程优化	gong cheng you hua	62
+工具箱	gong ju xiang	107
+工作空间	gong zuo kong jian	89
+工作平台	gong zuo ping tai	99
+函数	han shu	80
+极点配置	ji dian pei zhi	1
+建模仿真	jian mo fang zhen	101
+阶跃响应	jie yue xiang ying	5
+金融分析	jin rong fen xi	23
+矩阵	ju zhen	83
+矩阵计算	ju zhen ji suan	109
+矩阵实验室	ju zhen shi yan shi	110
+开源代码	kai yuan dai ma	70
+科技人员	ke ji ren yuan	69
+可视化	ke shi hua	102
+可拓展性	ke tuo zhan xing	71
+科学研究	ke xue yan jiu	74
+可移植性	ke yi zhi xing	72
+控制	kong zhi	39
+控制系统	kong zhi xi tong	40
+控制语句	kong zhi yu ju	78
+快速傅里叶变换	kuai su fu li ye bian huan	65
+离散系统设计	li san xi tong she ji	8
+历史命令窗口	li shi ming ling chuang kou	95
+联机查询	lian ji cha xun	85
+连续系统设计	lian xu xi tong she ji	9
+鲁棒控制	lu bang kong zhi	30
+路径搜索	lu jing sou suo	91
+脉冲响应	mai chong xiang ying	6
+面向对象编程	mian xiang dui xiang bian cheng	75
+命令窗口	ming ling chuang kou	94
+模糊逻辑	mo hu luo ji	24
+模型预测	mo xing yu ce	25
+模型预测控制工具箱	mo xing yu ce kong zhi gong ju xiang	31
+内部函数	nei bu han shu	106
+偏微分方程	pian wei fen fang cheng	46
+频域响应	pin yu xiang ying	3
+嵌入式系统开发开发	qian ru shi xi tong kai fa kai fa	19
+曲面	qu mian	55
+曲线	qu xian	54
+人机交互	ren ji jiao hu	86
+三角函数	san jiao han shu	59
+三维	san wei	56
+神经网络	shen jing wang luo	45
+实时控制	shi shi kong zhi	100
+实时快速原型及半物理仿真	shi shi kuai su yuan xing ji ban wu li fang zhen	20
+时域响应	shi yu xiang ying	7
+输出	shu chu	76
+数据采集	shu ju cai ji	51
+数据结构	shu ju jie gou	79
+数据库接口	shu ju ku jie kou	50
+输入	shu ru	77
+数学库	shu xue ku	14
+数学运算函数	shu xue yun suan han shu	67
+数值计算	shu zhi ji suan	105
+数字图像	shu zi tu xiang	26
+数字信号	shu zi xin hao	27
+数组	shu zu	81
+算法	suan fa	68
+特征向量	te zheng xiang liang	66
+调试器	tiao shi qi	92
+统计分析	tong ji fen xi	63
+通信系统	tong xin xi tong	29
+图像处理	tu xiang chu li	42
+图形处理	tu xing chu li	58
+图形处理动画	tu xing chu li dong hua	53
+图形库	tu xing ku	13
+图形用户界面	tu xing yong hu jie mian	97
+文件浏览器	wen jian liu lan qi	88
+文字处理	wen zi chu li	103
+细胞元组	xi bao yuan zu	108
+系数矩阵	xi shu ju zhen	61
+系统识别	xi tong shi bie	41
+系统识别工具箱	xi tong shi bie gong ju xiang	36
+线性矩阵不等式工具箱	xian xing ju zhen bu deng shi gong ju xiang	38
+小波分析	xiao bo fen xi	44
+斜坡响应	xie po xiang ying	4
+信号处理	xin hao chu li	43
+样条工具箱	yang tiao gong ju xiang	34
+样条拟合	yang tiao ni he	48
+优化算法	you hua suan fa	47
+阵列	zhen lie	82
+桌面	zhuo mian	96
+子程序	zi cheng xu	11

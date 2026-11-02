@@ -1,0 +1,131 @@
+# 词库名称: 天文仪器
+# 词库分类: 天文学
+# 词库描述: 有关于天文仪器类
+# 词条样例: 氨钟、镜室、铷钟、等高仪、定日镜、定天镜
+# 解析词数: 124
+# 解析异常: 0
+
+阿尔比长仪	a er bi chang yi	65
+爱因斯坦天文台	ai yin si tan tian wen tai	11
+氨钟	an zhong	124
+叉式装置	cha shi zhuang zhi	86
+赤道仪	chi dao yi	112
+赤道装置	chi dao zhuang zhi	85
+磁象仪	ci xiang yi	111
+导星镜	dao xing jing	110
+导星装置	dao xing zhuang zhi	84
+德国式装置	de guo shi zhuang zhi	64
+等高仪	deng gao yi	109
+等值焦距	deng zhi jiao ju	83
+底片雾	di pian wu	108
+地平装置	di ping zhuang zhi	82
+电荷藕合器件	dian he ou he qi jian	23
+电子照相机	dian zi zhao xiang ji	63
+定日镜	ding ri jing	107
+定天镜	ding tian jing	106
+定向光栅	ding xiang guang shan	81
+定星镜	ding xing jing	105
+多镜面望远镜	duo jing mian wang yuan jing	22
+多目标摄谱仪	duo mu biao she pu yi	21
+多目标望远镜	duo mu biao wang yuan jing	20
+轭式装置	e shi zhuang zhi	66
+反射镜	fan she jing	104
+分流直象管	fen liu zhi xiang guan	62
+分子钟	fen zi zhong	103
+浮动天顶仪	fu dong tian ding yi	61
+副镜	fu jing	123
+改进英国式装置	gai jin ying guo shi zhuang zhi	10
+改正镜	gai zheng jing	102
+干涉偏振滤光器	gan she pian zhen lv guang qi	9
+哥伯尼卫星	ge bo ni wei xing	60
+光电等高仪	guang dian deng gao yi	59
+光阑光径	guang lan guang jing	80
+光申中星仪	guang shen zhong xing yi	58
+光瞳光度计	guang tong guang du ji	57
+光学望远镜	guang xue wang yuan jing	56
+光子计数	guang zi ji shu	79
+轨道森十字	gui dao sen shi zi	7
+轨道太阳观测台	gui dao tai yang guan ce tai	8
+轨道天文台	gui dao tian wen tai	55
+鬼象	gui xiang	122
+哈特曼检验	ha te man jian yan	54
+海尔望远镜	hai er wang yuan jing	53
+恒星钟	heng xing zhong	101
+红外滤光器	hong wai lv guang qi	51
+红外望远镜	hong wai wang yuan jing	52
+记时仪	ji shi yi	100
+伽利略望远镜	jia li lue wang yuan jing	12
+较差弯沉	jiao cha wan chen	78
+镜室	jing shi	121
+绝钟	jue zhong	120
+卡氏焦点	ka shi jiao dian	77
+开普勒望远镜	kai pu le wang yuan jing	19
+连续孔径	lian xu kong jing	76
+露罩	lu zhao	119
+掠射望远镜	lue she wang yuan jing	50
+米尔斯十字	mi er si shi zi	49
+敏化	min hua	118
+牛顿焦点	niu dun jiao dian	75
+牛顿望远镜	niu dun wang yuan jing	48
+抛物面镜	pao wu mian jing	74
+抛物面天线	pao wu mian tian xian	47
+拼合镜面望远镜	pin he jing mian wang yuan jing	6
+平衡重	ping heng zhong	99
+齐明系统	qi ming xi tong	73
+气钟	qi zhong	117
+日冕仪	ri mian yi	98
+铷钟	ru zhong	113
+色球望远镜	se qiu wang yuan jing	46
+栅棱	shan leng	115
+闪视比较仪	shan shi bi jiao yi	45
+甚长基线干涉仪	shen chang ji xian gan she yi	5
+甚大阵	shen da zhen	97
+施密特改正镜	shi mi te gai zheng jing	18
+施密特望远镜	shi mi te wang yuan jing	17
+施密特照相机	shi mi te zhao xiang ji	16
+视向速度仪	shi xiang su du yi	44
+双筒天体照相仪	shuang tong tian ti zhao xiang yi	4
+水平子午环	shui ping zi wu huan	43
+缩焦器	suo jiao qi	96
+塔式望远镜	ta shi wang yuan jing	42
+太阳单色光照相	tai yang dan se guang zhao xiang	3
+太阳塔	tai yang ta	95
+太阳望远镜	tai yang wang yuan jing	41
+天顶仪	tian ding yi	94
+天空实验室	tian kong shi yan shi	40
+天体摄谱仪	tian ti she pu yi	39
+天体照相仪	tian ti zhao xiang yi	38
+天文底片	tian wen di pian	72
+天文望远镜	tian wen wang yuan jing	37
+天象仪	tian xiang yi	93
+图象数字仪	tu xiang shu zi yi	36
+弯月形透镜	wan yue xing tou jing	35
+微晶玻璃	wei jing bo li	71
+物端棱镜	wu duan leng jing	70
+无缝摄影仪	wu feng she ying yi	34
+象变器	xiang bian qi	92
+象营	xiang ying	116
+星象切分器	xing xiang qie fen qi	33
+巡天照相机	xun tian zhao xiang ji	32
+依巴谷卫星	yi ba gu wei xing	31
+银嵌镜面望远镜	yin qian jing mian wang yuan jing	2
+英国式装置	ying guo shi zhuang zhi	30
+有效孔径	you xiao kong jing	69
+圆顶室	yuan ding shi	90
+原子钟	yuan zi zhong	91
+照相垂直环	zhao xiang chui zhi huan	29
+照相天顶筒	zhao xiang tian ding tong	28
+照准标	zhao zhun biao	89
+折反射望远镜	zhe fan she wang yuan jing	15
+折射望远镜	zhe she wang yuan jing	27
+折轴交点	zhe zhou jiao dian	68
+中星仪	zhong xing yi	88
+主焦点	zhu jiao dian	87
+主镜	zhu jing	114
+自动导星装置	zi dong dao xing zhuang zhi	14
+紫外望远镜	zi wai wang yuan jing	26
+自由号卫星	zi you hao wei xing	25
+自转综合孔径	zi zhuan zong he kong jing	13
+综合孔径	zong he kong jing	67
+组合太阳望远镜	zu he tai yang wang yuan jing	1
+坐标量度仪	zuo biao liang du yi	24

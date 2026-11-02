@@ -1,0 +1,81 @@
+# 词库名称: China Overseas
+# 词库分类: 理工类
+# 词库描述: 中海地产项目常用词汇
+# 词条样例: 花城湾、规划总平面图、万锦豪园、经济技术指标表、楼型分布图
+# 解析词数: 74
+# 解析异常: 0
+
+标准层门窗面积	biao zhun ceng men chuang mian ji	32
+产品策划创意稿审批表	chan pin ce hua chuang yi gao shen pi biao	19
+产品策划方案稿审批表	chan pin ce hua fang an gao shen pi biao	18
+产品策划实施稿审批表	chan pin ce hua shi shi gao shen pi biao	17
+窗积比	chuang ji bi	31
+地库轮廓	di ku lun kuo	61
+典型单体材料样版照片	dian xing dan ti cai liao yang ban zhao pian	47
+典型单体建成现场照片	dian xing dan ti jian cheng xian chang zhao pian	46
+典型单体立面定稿效果图	dian xing dan ti li mian ding gao xiao guo tu	49
+典型单体立面分色图	dian xing dan ti li mian fen se tu	48
+典型户型标准层平面	dian xing hu xing biao zhun ceng ping mian	53
+典型户型首层平面	dian xing hu xing shou ceng ping mian	51
+顶层平面	ding ceng ping mian	50
+定稿方案经济指标	ding gao fang an jing ji zhi biao	37
+分户面积指标表	fen hu mian ji zhi biao biao	52
+各材料面积估算表	ge cai liao mian ji gu suan biao	25
+规划定稿评审	gui hua ding gao ping shen	41
+规划定稿评审表	gui hua ding gao ping shen biao	65
+规划设计定稿方案审批表	gui hua she ji ding gao fang an shen pi biao	13
+规划设计方案招标任务书及投标设计单位考察报告审批表	gui hua she ji fang an zhao biao ren wu shu ji tou biao she ji dan wei kao cha bao gao shen pi biao	15
+规划设计任务书	gui hua she ji ren wu shu	64
+规划设计投标方案审批表	gui hua she ji tou biao fang an shen pi biao	14
+规划设计要点指标	gui hua she ji yao dian zhi biao	38
+规划总平面图	gui hua zong ping mian tu	63
+户型定稿评审	hu xing ding gao ping shen	34
+户型分布图	hu xing fen bu tu	60
+户型配比表	hu xing pei bi biao	59
+户型平面设计定稿方案审批表	hu xing ping mian she ji ding gao fang an shen pi biao	12
+花城湾	hua cheng wan	68
+建安成本限额控制表	jian an cheng ben xian e kong zhi biao	27
+交通分析图	jiao tong fen xi tu	56
+金沙湾	jin sha wan	70
+金沙熙岸	jin sha xi an	71
+金沙馨园	jin sha xin yuan	69
+景观定稿评审	jing guan ding gao ping shen	21
+景观定稿文本	jing guan ding gao wen ben	44
+景观分析图	jing guan fen xi tu	54
+景观设计定稿方案审批表	jing guan she ji ding gao fang an shen pi biao	8
+景观设计方案招标任务书及投标设计单位考察报告审批表	jing guan she ji fang an zhao biao ren wu shu ji tou biao she ji dan wei kao cha bao gao shen pi biao	9
+景观设计任务书	jing guan she ji ren wu shu	45
+璟晖华庭	jing hui hua ting	67
+经济技术指标表	jing ji ji shu zhi biao biao	62
+立面定稿评审	li mian ding gao ping shen	28
+立面设计定稿方案审批表	li mian she ji ding gao fang an shen pi biao	10
+立面设计方案招标任务书及投标设计单位考察报告审批表	li mian she ji fang an zhao biao ren wu shu ji tou biao she ji dan wei kao cha bao gao shen pi biao	11
+楼型分布图	lou xing fen bu tu	58
+门窗拟用材料表	men chuang ni yong cai liao biao	33
+拟用材料表	ni yong cai liao biao	26
+墙积比	qiang ji bi	30
+日照计算图	ri zhao ji suan tu	57
+软装	ruan zhuang	22
+试板层	shi ban ceng	1
+试板房	shi ban fang	2
+室内定稿评审	shi nei ding gao ping shen	24
+室内装修项目审批表	shi nei zhuang xiu xiang mu shen pi biao	7
+体型系数	ti xing xi shu	29
+土地出让合同	tu di chu rang he tong	40
+万锦东苑	wan jin dong yuan	73
+万锦豪园	wan jin hao yuan	74
+文华熙岸	wen hua xi an	72
+项目设计合同费用支付审批表	xiang mu she ji he tong fei yong zhi fu shen pi biao	4
+项目设计合同审批表	xiang mu she ji he tong shen pi biao	3
+项目盈利预测表	xiang mu ying li yu ce biao	36
+项目整体设计进度计划审批表	xiang mu zheng ti she ji jin du ji hua shen pi biao	20
+项目总体设计费用审批表	xiang mu zong ti she ji fei yong shen pi biao	16
+消防分析图	xiao fang fen xi tu	55
+营销定位	ying xiao ding wei	35
+硬装	ying zhuang	23
+政府规划设计要点	zheng fu gui hua she ji yao dian	39
+中海康城	zhong hai kang cheng	66
+装修定稿文本	zhuang xiu ding gao wen ben	42
+装修设计定稿方案审批表	zhuang xiu she ji ding gao fang an shen pi biao	5
+装修设计方案招标任务书及投标设计单位考察报告审批表	zhuang xiu she ji fang an zhao biao ren wu shu ji tou biao she ji dan wei kao cha bao gao shen pi biao	6
+装修设计任务书	zhuang xiu she ji ren wu shu	43

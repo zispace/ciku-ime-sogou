@@ -1,0 +1,85 @@
+# 词库名称: 建筑声学
+# 词库分类: 理工类
+# 词库描述: 建筑声学
+# 词条样例: 声压级、哈斯效应、混响时间、驻波、穿孔吸声板
+# 解析词数: 78
+# 解析异常: 0
+
+背景噪声	bei jing zao sheng	49
+侧向反射声	ce xiang fan she sheng	24
+侧向能量因子	ce xiang neng liang yin zi	25
+超细玻璃棉	chao xi bo li mian	19
+穿孔率	chuan kong lv	38
+穿孔吸声板	chuan kong xi sheng ban	60
+低频	di pin	33
+多重回声	duo chong hui sheng	13
+多功能厅	duo gong neng ting	47
+二次剩余序列	er ci sheng yu xu lie	4
+反射板	fan she ban	44
+分贝	fen bei	8
+粉红噪声	fen hong zao sheng	9
+丰满度	feng man du	28
+浮云式	fu yun shi	45
+浮筑结构	fu zhu jie gou	6
+高频	gao pin	31
+隔声材料	ge sheng cai liao	76
+隔声量	ge sheng liang	54
+隔声屏障	ge sheng ping zhang	53
+隔声罩	ge sheng zhao	52
+共振频率	gong zhen pin lv	61
+固体传声	gu ti chuan sheng	41
+观演建筑	guan yan jian zhu	11
+哈斯效应	ha si xiao ying	71
+亥姆霍兹共振器	hai mu huo zi gong zhen qi	5
+混响室	hun xiang shi	21
+混响时间	hun xiang shi jian	65
+计权声级	ji quan sheng ji	55
+建筑声学	jian zhu sheng xue	78
+可调吸声结构	ke tiao xi sheng jie gou	57
+空场	kong chang	1
+空间感	kong jian gan	26
+空间吸声体	kong jian xi sheng ti	58
+扩散体	kuo san ti	34
+满场	man chang	2
+频率特性	pin lv te xing	43
+频谱	pin pu	7
+平衡感	ping heng gan	27
+强吸声	qiang xi sheng	12
+清晰度	qing xi du	29
+赛宾公式	sai bin gong shi	64
+声场	sheng chang	68
+声功率级	sheng gong lv ji	74
+声聚焦	sheng ju jiao	15
+声强级	sheng qiang ji	73
+声压级	sheng ya ji	72
+声影	sheng ying	14
+声源	sheng yuan	75
+室内声场	shi nei sheng chang	40
+数论扩散板	shu lun kuo san ban	3
+弹性吸声板	tan xing xi sheng ban	39
+听音室	ting yin shi	36
+围护结构	wei hu jie gou	17
+吻合效应	wen he xiao ying	69
+无规入射	wu gui ru she	22
+吸声板	xi sheng ban	35
+吸声材料	xi sheng cai liao	77
+吸声尖劈	xi sheng jian pi	18
+吸声降噪	xi sheng jiang zao	51
+吸声结构	xi sheng jie gou	59
+吸声系数	xi sheng xi shu	30
+消声量	xiao sheng liang	37
+消声器	xiao sheng qi	50
+消声室	xiao sheng shi	20
+掩蔽效应	yan bi xiao ying	70
+演艺建筑	yan yi jian zhu	10
+伊林公式	yi lin gong shi	63
+音乐厅	yin yue ting	48
+音乐罩	yin yue zhao	46
+音质缺陷	yin zhi que xian	16
+早期反射声	zao qi fan she sheng	67
+噪声控制	zao sheng kong zhi	56
+直达声	zhi da sheng	66
+中频	zhong pin	32
+驻波	zhu bo	62
+驻波管法	zhu bo guan fa	23
+自然声	zi ran sheng	42

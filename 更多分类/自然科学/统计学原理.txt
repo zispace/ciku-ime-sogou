@@ -1,0 +1,103 @@
+# 词库名称: 统计学原理
+# 词库分类: 理工类
+# 词库描述: 统计学原理
+# 词条样例: 统计、标志、统计指标、统计调查方案、统计报表制度
+# 解析词数: 96
+# 解析异常: 0
+
+变量数列	bian liang shu lie	62
+标志	biao zhi	90
+标志变异度	biao zhi bian yi du	45
+参数估计	can shu gu ji	14
+长期趋势	chang qi qu shi	36
+抽样调查	chou yang diao cha	76
+抽样误差	chou yang wu cha	73
+抽样总体与全及总体	chou yang zong ti yu quan ji zong ti	75
+纯随机抽样	chun sui ji chou yang	72
+大量观察法	da liang guan cha fa	83
+大数定律	da shu ding lv	84
+点估计和区间估计	dian gu ji he qu jian gu ji	67
+典型调查	dian xing diao cha	77
+定基指数和环比指数	ding ji zhi shu he huan bi zhi shu	28
+动态数列	dong tai shu lie	61
+多元线性回归	duo yuan xian xing hui gui	19
+发展速度	fa zhan su du	39
+方差分析	fang cha fen xi	23
+非参数方法	fei can shu fang fa	13
+非线性回归	fei xian xing hui gui	21
+分配数列	fen pei shu lie	63
+概率	gai lv	86
+国际统计学会	guo ji tong ji xue hui	1
+国民经济核算体系	guo min jing ji he suan ti xi	4
+国民经济指标体系	guo min jing ji zhi biao ti xi	55
+国势统计学派	guo shi tong ji xue pai	7
+回归分析	hui gui fen xi	25
+回归预测	hui gui yu ce	18
+几何平均数	ji he ping jun shu	50
+季节变动	ji jie bian dong	35
+机械抽样	ji xie chou yang	71
+经济预测	jing ji yu ce	16
+经济指标	jing ji zhi biao	56
+均方差	jun fang cha	42
+类型抽样	lei xing chou yang	70
+离散系数	li san xi shu	41
+理想指数公式	li xiang zhi shu gong shi	29
+联合国统计机构	lian he guo tong ji ji gou	3
+平均差	ping jun cha	43
+平均发展速度	ping jun fa zhan su du	37
+平均数指数	ping jun shu zhi shu	30
+平均增长速度	ping jun zeng zhang su du	38
+平均指标	ping jun zhi biao	57
+普查	pu cha	79
+期望值	qi wang zhi	53
+全距	quan ju	44
+人均收入指数	ren jun shou ru zhi shu	26
+社会经济统计	she hui jing ji tong ji	94
+社会统计学派	she hui tong ji xue pai	8
+生产指数	sheng chan zhi shu	27
+数理统计	shu li tong ji	93
+数理统计学派	shu li tong ji xue pai	5
+数量指标	shu liang zhi biao	59
+四舍六入	si she liu ru	10
+算术平均数	suan shu ping jun shu	52
+随机过程	sui ji guo cheng	87
+调和平均数	tiao he ping jun shu	51
+同度量因素	tong du liang yin su	33
+统计	tong ji	95
+统计报表制度	tong ji bao biao zhi du	80
+统计表	tong ji biao	66
+统计调查	tong ji diao cha	82
+统计调查方案	tong ji diao cha fang an	81
+统计分组法	tong ji fen zu fa	64
+统计假设检验	tong ji jia she jian yan	12
+统计监督	tong ji jian du	92
+统计量	tong ji liang	74
+统计图	tong ji tu	65
+统计学原理	tong ji xue yuan li	96
+统计预测	tong ji yu ce	17
+统计指标	tong ji zhi biao	89
+统计指数	tong ji zhi shu	34
+统计总体	tong ji zong ti	91
+相对指标	xiang dui zhi biao	58
+相关分析	xiang guan fen xi	24
+相关系数	xiang guan xi shu	22
+序时平均数	xu shi ping jun shu	47
+样本容量	yang ben rong liang	68
+移动平均数法	yi dong ping jun shu fa	46
+一元线性回归	yi yuan xian xing hui gui	20
+有意义数值计数法	you yi yi shu zhi ji shu fa	9
+原假设与备择假设	yuan jia she yu bei ze jia she	11
+增长速度	zeng zhang su du	40
+整群抽样	zheng qun chou yang	69
+正态分布	zheng tai fen bu	85
+政治算术学派	zheng zhi suan shu xue pai	6
+指标	zhi biao	54
+指标体系	zhi biao ti xi	88
+重点调查	zhong dian diao cha	78
+中国统计学会	zhong guo tong ji xue hui	2
+众数	zhong shu	49
+中位数	zhong wei shu	48
+综合指数	zong he zhi shu	31
+总量指标	zong liang zhi biao	60
+总指数和个体指数	zong zhi shu he ge ti zhi shu	32
+最小二乘法	zui xiao er cheng fa	15

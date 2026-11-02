@@ -1,0 +1,59 @@
+# 词库名称: 建筑#场地
+# 词库分类: 理工类
+# 词库描述: 建筑#场地
+# 词条样例: 管道、检修井、人行天桥、树池、停车场
+# 解析词数: 52
+# 解析异常: 0
+
+办公建筑	ban gong jian zhu	29
+保龄球	bao ling qiu	16
+北配楼	bei pei lou	7
+壁球室	bi qiu shi	12
+操场	cao chang	23
+场地	chang di	52
+常绿树	chang lv shu	51
+雕塑	diao su	47
+改建	gai jian	2
+公建	gong jian	28
+管道	guan dao	50
+管沟	guan gou	49
+广场	guang chang	48
+化粪池	hua fen chi	46
+化油池	hua you chi	45
+检查井	jian cha jing	44
+检修井	jian xiu jing	43
+近期保留	jin qi bao liu	5
+扩建	kuo jian	3
+篮球场	lan qiu chang	19
+立交	li jiao	42
+立交桥	li jiao qiao	41
+立体交叉	li ti jiao cha	40
+临建	lin jian	1
+绿地	lv di	27
+绿化	lv hua	38
+门球场	men qiu chang	14
+南配楼	nan pei lou	8
+排球场	pai qiu chang	17
+跑道	pao dao	21
+配楼	pei lou	10
+乒乓球	ping pang qiu	13
+平台	ping tai	37
+坡道	po dao	26
+坡地	po di	25
+球场	qiu chang	24
+裙房	qun fang	6
+人行天桥	ren hang tian qiao	39
+沙狐球	sha hu qiu	15
+商业建筑	shang ye jian zhu	30
+深水井	shen shui jing	36
+树池	shu chi	35
+停车场	ting che chang	34
+西配楼	xi pei lou	9
+消防梯	xiao fang ti	33
+消火栓	xiao huo shuan	32
+新建	xin jian	4
+羽毛球场	yu mao qiu chang	18
+运动场	yun dong chang	22
+站台住宅	zhan tai zhu zhai	31
+主楼东	zhu lou dong	11
+足球场	zu qiu chang	20

@@ -1,0 +1,98 @@
+# 词库名称: 建筑结构词库
+# 词库分类: 理工类
+# 词库描述: 做建筑结构设计的人常用的词 土木专业可参考
+# 词条样例: 本层信息、超筋梁、纯剪、打印及转换、单向板
+# 解析词数: 91
+# 解析异常: 0
+
+本层信息	ben ceng xin xi	91
+边支座	bian zhi zuo	90
+布层间梁	bu ceng jian liang	89
+超筋梁	chao jin liang	88
+纯剪	chun jian	86
+纯扭	chun niu	87
+搭接	da jie	85
+大偏心受压	da pian xin shou ya	83
+大偏压	da pian ya	82
+打印及转换	da yin ji zhuan huan	84
+单向板	dan xiang ban	81
+动力时程	dong li shi cheng	7
+端柱	duan zhu	12
+干缩	gan suo	80
+钢骨钢筋	gang gu gang jin	79
+钢筋混凝土	gang jin hun ning tu	78
+刚重比	gang zhong bi	14
+核芯	he xin	77
+核芯筒	he xin tong	76
+荷载输入	he zai shu ru	75
+横筋	heng jin	74
+横向钢筋	heng xiang gang jin	73
+后张法	hou zhang fa	72
+混凝土	hun ning tu	71
+剪力	jian li	70
+剪力墙	jian li qiang	69
+剪扭	jian niu	68
+建施	jian shi	17
+建施图	jian shi tu	16
+简支	jian zhi	67
+剪重比	jian zhong bi	15
+铰接	jiao jie	66
+节点	jie dian	65
+截面显示	jie mian xian shi	64
+结施图	jie shi tu	13
+框架	kuang jia	63
+框架梁	kuang jia liang	62
+框架柱	kuang jia zhu	61
+框支剪力墙	kuang zhi jian li qiang	6
+肋梁楼盖	lei liang lou gai	60
+连梁	lian liang	59
+两点直线	liang dian zhi xian	56
+梁内箍筋	liang nei gu jin	58
+梁内纵筋	liang nei zong jin	57
+梁平法	liang ping fa	18
+楼层定义	lou ceng ding yi	55
+楼层组装	lou ceng zu zhuang	54
+门窗洞口	men chuang dong kou	53
+泌水	mi shui	52
+配箍率	pei gu lv	51
+偏心对齐	pian xin dui qi	50
+平行直线	ping xing zhi xian	49
+浅仓	qian cang	48
+圈梁	quan liang	47
+人防荷载	ren fang he zai	1
+少筋梁	shao jin liang	46
+竖向荷载	shu xiang he zai	2
+双向板	shuang xiang ban	45
+弹塑性	tan su xing	5
+弯矩	wan ju	44
+弯扭	wan niu	43
+弯起	wan qi	42
+弯起钢筋	wan qi gang jin	41
+网格生成	wang ge sheng cheng	40
+无腹筋	wu fu jin	38
+无负筋	wu fu jin	39
+线膨胀系数	xian peng zhang xi shu	36
+先张法	xian zhang fa	37
+小偏心受压	xiao pian xin shou ya	35
+小偏压	xiao pian ya	34
+斜截面	xie jie mian	33
+斜拉	xie la	32
+斜压	xie ya	31
+徐变	xu bian	30
+悬挑板	xuan tiao ban	3
+翼墙	yi qiang	11
+翼缘	yi yuan	29
+有腹筋	you fu jin	27
+有负筋	you fu jin	28
+有限元	you xian yuan	26
+预制板	yu zhi ban	4
+整楼模型	zheng lou mo xing	25
+支承长度	zhi cheng chang du	24
+轴线输入	zhou xian shu ru	23
+轴压比	zhou ya bi	22
+柱平法	zhu ping fa	19
+转角窗	zhuan jiao chuang	9
+转角墙	zhuan jiao qiang	10
+转角柱	zhuan jiao zhu	8
+纵筋	zong jin	21
+纵向钢筋	zong xiang gang jin	20

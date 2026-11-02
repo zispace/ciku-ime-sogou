@@ -1,0 +1,61 @@
+# 词库名称: 基建统计名词
+# 词库分类: 理工类
+# 词库描述: 基建统计名词
+# 词条样例: 固定资产投资完成额、固定资产投资率、折旧补偿率、折旧积累率、基本建设项目按隶属关系分组
+# 解析词数: 54
+# 解析异常: 0
+
+达到设计能力年限	da dao she ji neng li nian xian	22
+单位工程优良品率	dan wei gong cheng you liang pin lv	12
+单位生产能力投资	dan wei sheng chan neng li tou zi	23
+定率折旧法	ding lv zhe jiu fa	47
+返工损失金额和返工损失率	fan gong sun shi jin e he fan gong sun shi lv	10
+房屋竣工面积	fang wu jun gong mian ji	26
+房屋施工面积	fang wu shi gong mian ji	27
+更新改造投资完成额	geng xin gai zao tou zi wan cheng e	50
+工程形象进度	gong cheng xing xiang jin du	18
+工程质量事故次数	gong cheng zhi liang shi gu ci shu	11
+固定资产投资率	gu ding zi chan tou zi lv	49
+固定资产投资完成额	gu ding zi chan tou zi wan cheng e	52
+基本建设规模平衡表	ji ben jian she gui mo ping heng biao	34
+基本建设投资价格指数	ji ben jian she tou zi jia ge zhi shu	29
+基本建设投资完成额	ji ben jian she tou zi wan cheng e	51
+基本建设投资物量指数	ji ben jian she tou zi wu liang zhi shu	28
+基本建设项目按管理系统分组	ji ben jian she xiang mu an guan li xi tong fen zu	37
+基本建设项目按国民经济行业分组	ji ben jian she xiang mu an guo min jing ji hang ye fen zu	35
+基本建设项目按建设规模分组	ji ben jian she xiang mu an jian she gui mo fen zu	36
+基本建设项目按建设性质分组	ji ben jian she xiang mu an jian she xing zhi fen zu	39
+基本建设项目按隶属关系分组	ji ben jian she xiang mu an li shu guan xi fen zu	38
+基建统计	ji jian tong ji	54
+建成投产或交付使用单项工程	jian cheng tou chan huo jiao fu shi yong dan xiang gong cheng	30
+建筑安装工程价格指数	jian zhu an zhuang gong cheng jia ge zhi shu	13
+建筑机械利用率	jian zhu ji xie li yong lv	5
+建筑机械设备实有能力	jian zhu ji xie she bei shi you neng li	7
+建筑机械设备实有台数	jian zhu ji xie she bei shi you tai shu	8
+建筑机械完好率	jian zhu ji xie wan hao lv	4
+建筑机械装备程度	jian zhu ji xie zhuang bei cheng du	6
+建筑业净产值	jian zhu ye jing chan zhi	15
+建筑业统计	jian zhu ye tong ji	40
+建筑业总产值	jian zhu ye zong chan zhi	16
+竣工房屋单位造价	jun gong fang wu dan wei zao jia	24
+竣工房屋价值	jun gong fang wu jia zhi	25
+竣工工程产值	jun gong gong cheng chan zhi	14
+竣工项目	jun gong xiang mu	31
+年收入率	nian shou ru lv	41
+年限总和折旧法	nian xian zong he zhe jiu fa	48
+平均单位综合生产能力投资	ping jun dan wei zong he sheng chan neng li tou zi	20
+全社会固定资产投资	quan she hui gu ding zi chan tou zi	53
+全优工程率	quan you gong cheng lv	9
+施工产值	shi gong chan zhi	17
+施工机械化程度	shi gong ji xie hua cheng du	2
+施工机械设备效率	shi gong ji xie she bei xiao lv	3
+施工项目	shi gong xiang mu	33
+施工装配化程度	shi gong zhuang pei hua cheng du	1
+实物工程量	shi wu gong cheng liang	19
+收尾项目	shou wei xiang mu	32
+未完工程占用率	wei wan gong cheng zhan yong lv	21
+折旧补偿率	zhe jiu bu chang lv	46
+折旧积累额	zhe jiu ji lei e	45
+折旧积累率	zhe jiu ji lei lv	44
+折旧投资比重	zhe jiu tou zi bi zhong	42
+折旧投资率	zhe jiu tou zi lv	43

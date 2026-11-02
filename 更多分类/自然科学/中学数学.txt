@@ -1,0 +1,1665 @@
+# 词库名称: 中学数学
+# 词库分类: 数学
+# 词库描述: 小巧的中学数学词库，正在完善中……
+# 词条样例: 阿贝尔、阿基米德、八进记数法、八面体、百分比、半圆周
+# 解析词数: 1658
+# 解析异常: 0
+
+阿贝尔	a bei er	1658
+阿基米德	a ji mi de	1657
+爱因斯坦	ai yin si tan	1656
+巴比伦	ba bi lun	1652
+八边形	ba bian xing	1655
+八进记数法	ba jin ji shu fa	1654
+八面体	ba mian ti	1653
+百分比	bai fen bi	1650
+百分号	bai fen hao	191
+百分数	bai fen shu	1651
+摆线	bai xian	1649
+半闭	ban bi	189
+半闭区间	ban bi qu jian	1648
+半角公式	ban jiao gong shi	1647
+半径	ban jing	1646
+半开	ban kai	188
+半开半闭区间	ban kai ban bi qu jian	187
+半球面	ban qiu mian	1645
+板书设计	ban shu she ji	190
+半圆	ban yuan	1644
+半圆周	ban yuan zhou	1643
+半轴	ban zhou	1641
+半轴长	ban zhou chang	186
+半周期	ban zhou qi	1642
+蚌线	bang xian	1640
+包含	bao han	1639
+包含关系	bao han guan xi	1638
+被除数	bei chu shu	1631
+被积函数	bei ji han shu	1630
+被减数	bei jian shu	1629
+倍角公式	bei jiao gong shi	1636
+被开方数	bei kai fang shu	1628
+倍立方	bei li fang	1635
+悖论	bei lun	1633
+倍数	bei shu	1634
+备择假设	bei ze jia she	1637
+毕达哥拉斯	bi da ge la si	184
+毕达哥拉斯定理	bi da ge la si ding li	1608
+比较	bi jiao	1626
+比较法	bi jiao fa	1625
+逼近	bi jin	1627
+逼近函数	bi jin han shu	1632
+比例	bi li	1624
+比例尺	bi li chi	1623
+比例抽样	bi li chou yang	1622
+比例第三项	bi li di san xiang	1621
+比例分量	bi li fen liang	1620
+比例内项	bi li nei xiang	1619
+比例外项	bi li wai xiang	1618
+比例系数	bi li xi shu	1617
+比例线段	bi li xian duan	1616
+比例中项	bi li zhong xiang	1615
+闭区间	bi qu jian	1607
+必然事件	bi ran shi jian	1614
+必然性	bi ran xing	1613
+必修	bi xiu	185
+必要	bi yao	1612
+必要不充分条件	bi yao bu chong fen tiao jian	1611
+必要充分统计量	bi yao chong fen tong ji liang	1610
+必要条件	bi yao tiao jian	1609
+边边边	bian bian bian	183
+变分法	bian fen fa	1603
+边角边	bian jiao bian	182
+边界	bian jie	1606
+边界点	bian jie dian	1605
+边界值	bian jie zhi	1604
+变量	bian liang	1602
+变数	bian shu	1601
+变形	bian xing	1600
+标准差	biao zhun cha	1599
+标准方程	biao zhun fang cheng	1598
+标准化	biao zhun hua	1597
+标准正态分布	biao zhun zheng tai fen bu	1596
+并号	bing hao	1594
+并集	bing ji	1593
+饼图	bing tu	1595
+并运算	bing yun suan	1592
+伯努利分布	bo nu li fen bu	1591
+泊松	bo song	1590
+博奕论	bo yi lun	1589
+步长	bu chang	1569
+不等边三角形	bu deng bian san jiao xing	1586
+不等号	bu deng hao	1585
+不等式	bu deng shi	1584
+不定	bu ding	1583
+不定方程	bu ding fang cheng	1582
+不定积分	bu ding ji fen	1581
+不动点	bu dong dian	1580
+不动点定理	bu dong dian ding li	1579
+不动点问题	bu dong dian wen ti	1578
+布尔代数	bu er dai shu	1571
+不放回	bu fang hui	181
+不规则三角形	bu gui ze san jiao xing	1577
+不规则四边形	bu gui ze si bian xing	1576
+补集	bu ji	1588
+补角	bu jiao	1587
+布朗运动	bu lang yun dong	1570
+不能除尽	bu neng chu jin	1575
+不能通约	bu neng tong yue	1574
+不属于	bu shu yu	180
+不完全归纳法	bu wan quan gui na fa	1573
+不相交	bu xiang jiao	1572
+猜想	cai xiang	1568
+残差	can cha	1563
+残差和	can cha he	1562
+残差平方和	can cha ping fang he	1561
+残差图	can cha tu	1560
+参数	can shu	1567
+参数表示	can shu biao shi	1566
+参数方程	can shu fang cheng	1565
+参数检验	can shu jian yan	1564
+草图	cao tu	179
+测度	ce du	1556
+侧面	ce mian	1559
+侧面积	ce mian ji	1558
+侧视图	ce shi tu	1557
+差分	cha fen	1553
+差集	cha ji	1552
+插空法	cha kong fa	1555
+差运算	cha yun suan	1551
+插值	cha zhi	1554
+长半轴	chang ban zhou	1545
+长度	chang du	1550
+长度单位	chang du dan wei	1549
+长方体	chang fang ti	1548
+长方形	chang fang xing	1547
+常量	chang liang	1544
+常数	chang shu	1543
+常数项	chang shu xiang	1542
+常系数	chang xi shu	1541
+常项	chang xiang	1540
+常用对数	chang yong dui shu	1539
+常用对数的底	chang yong dui shu de di	176
+长轴	chang zhou	1546
+超代数	chao dai shu	1538
+超几何分布	chao ji he fen bu	1537
+超越数	chao yue shu	1536
+陈省身	chen xing shen	1535
+乘法	cheng fa	1534
+乘法交换律	cheng fa jiao huan lv	1533
+乘法结合律	cheng fa jie he lv	1532
+乘法原理	cheng fa yuan li	1531
+乘方	cheng fang	1530
+乘号	cheng hao	1529
+乘积	cheng ji	1528
+乘数	cheng shu	1527
+赤道半径	chi dao ban jing	1525
+尺规作图	chi gui zuo tu	1526
+充分不必要条件	chong fen bu bi yao tiao jian	1524
+充分条件	chong fen tiao jian	1523
+充分性	chong fen xing	1522
+重复	chong fu	264
+重复排列	chong fu pai lie	263
+重合	chong he	9
+重排	chong pai	262
+充要条件	chong yao tiao jian	1521
+抽奖	chou jiang	1520
+抽象	chou xiang	1519
+抽象代数	chou xiang dai shu	1518
+抽象函数	chou xiang han shu	175
+抽样	chou yang	1517
+抽样调查	chou yang diao cha	1516
+抽样法	chou yang fa	1515
+初步	chu bu	174
+初等变换	chu deng bian huan	1513
+初等函数	chu deng han shu	1512
+初等几何	chu deng ji he	1511
+除法	chu fa	1505
+出生率	chu sheng lv	1514
+初始化	chu shi hua	1509
+初始解	chu shi jie	1510
+初始位置	chu shi wei zhi	1508
+除数	chu shu	1504
+初速度	chu su du	1507
+初相	chu xiang	1506
+传递性	chuan di xing	173
+垂面	chui mian	1499
+垂线	chui xian	1503
+垂线段	chui xian duan	1497
+垂心	chui xin	1502
+垂直	chui zhi	1501
+垂直平分线	chui zhi ping fen xian	1500
+垂足	chui zu	1498
+纯虚数	chun xu shu	1496
+纯循环小数	chun xun huan xiao shu	1495
+次数	ci shu	1494
+存在	cun zai	1493
+存在定理	cun zai ding li	1492
+存在量词	cun zai liang ci	1491
+存在证明	cun zai zheng ming	1490
+错位相减求和法	cuo wei xiang jian qiu he fa	172
+达布	da bu	1489
+大括号	da kuo hao	1487
+达朗贝尔	da lang bei er	1488
+大数定律	da shu ding lv	1486
+大于	da yu	1485
+大于等于	da yu deng yu	1484
+大于或等于	da yu huo deng yu	1483
+大圆	da yuan	1482
+戴德金	dai de jin	1473
+待定系数法	dai ding xi shu fa	1474
+带分数	dai fen shu	1475
+代码	dai ma	1481
+代入	dai ru	1480
+代数	dai shu	1479
+代数数	dai shu shu	1477
+代数与几何	dai shu yu ji he	1478
+代数运算	dai shu yun suan	1476
+单摆	dan bai	1472
+单调递减	dan diao di jian	1471
+单调递减函数	dan diao di jian han shu	1466
+单调递减区间	dan diao di jian qu jian	1464
+单调递增	dan diao di zeng	1468
+单调递增函数	dan diao di zeng han shu	1467
+单调递增区间	dan diao di zeng qu jian	1465
+单调函数	dan diao han shu	1470
+单调性	dan diao xing	1469
+单位	dan wei	1463
+单位表示	dan wei biao shi	1462
+单位长度	dan wei chang du	171
+单位矩阵	dan wei ju zhen	1461
+单位向量	dan wei xiang liang	1459
+单位圆	dan wei yuan	1460
+单项式	dan xiang shi	1458
+当且仅当	dang qie jin dang	1457
+导出	dao chu	1456
+导函数	dao han shu	1455
+倒数	dao shu	1453
+导数	dao shu	1454
+倒序相加求和法	dao xu xiang jia qiu he fa	170
+等比数列	deng bi shu lie	1452
+等比数列的公比	deng bi shu lie de gong bi	1451
+等边三角形	deng bian san jiao xing	1450
+等差数列	deng cha shu lie	1449
+等差数列的公差	deng cha shu lie de gong cha	1448
+等高条形图	deng gao tiao xing tu	169
+等高线	deng gao xian	1447
+等号	deng hao	1446
+等价	deng jia	1445
+等价关系	deng jia guan xi	1444
+等价于	deng jia yu	168
+等距	deng ju	1443
+等距抽样	deng ju chou yang	167
+等式	deng shi	1442
+等温线	deng wen xian	1441
+等腰三角形	deng yao san jiao xing	1440
+等腰梯形	deng yao ti xing	1439
+等腰直角三角形	deng yao zhi jiao san jiao xing	1438
+等于	deng yu	1437
+等轴双曲线	deng zhou shuang qu xian	1435
+等周问题	deng zhou wen ti	1436
+第二分量	di er fen liang	1418
+第二象限	di er xiang xian	1417
+第二象限角	di er xiang xian jiao	1416
+递归	di gui	1422
+递归关系	di gui guan xi	1421
+递减	di jian	1428
+递减函数	di jian han shu	1426
+递减区间	di jian qu jian	1424
+底角	di jiao	1431
+笛卡尔	di ka er	1433
+笛卡尔坐标系	di ka er zuo biao xi	1432
+狄利克雷	di li ke lei	1434
+底面	di mian	1430
+棣莫弗公式	di mo fu gong shi	1407
+第三象限	di san xiang xian	1415
+第三象限角	di san xiang xian jiao	1414
+底数	di shu	1429
+第四比例项	di si bi li xiang	1413
+第四象限	di si xiang xian	1412
+第四象限角	di si xiang xian jiao	1411
+递推公式	di tui gong shi	1420
+递推关系	di tui guan xi	1419
+第五公设	di wu gong she	1410
+第一象限	di yi xiang xian	1409
+第一象限角	di yi xiang xian jiao	1408
+递增	di zeng	1427
+递增函数	di zeng han shu	1425
+递增区间	di zeng qu jian	1423
+点集	dian ji	1406
+迭代	die dai	1405
+定比分点	ding bi fen dian	1402
+顶点	ding dian	1404
+定点	ding dian	1401
+定积分	ding ji fen	1400
+顶角	ding jiao	1403
+定理	ding li	1399
+定量	ding liang	1398
+定量分析	ding liang fen xi	1397
+定位问题	ding wei wen ti	1396
+定向	ding xiang	1395
+定性分析	ding xing fen xi	1394
+定义	ding yi	1393
+定义域	ding yi yu	1392
+定值	ding zhi	1391
+动态角	dong tai jiao	166
+独立	du li	1390
+独立重复试验	du li chong fu shi yan	1386
+独立检验	du li jian yan	1389
+独立事件	du li shi jian	1388
+独立试验	du li shi yan	1387
+独立性	du li xing	1385
+独立性检验	du li xing jian yan	1384
+度量	du liang	1383
+短除法	duan chu fa	1381
+断点	duan dian	1379
+端点	duan dian	1382
+短轴	duan zhou	1380
+对边	dui bian	1378
+对称	dui chen	1377
+对称变换	dui chen bian huan	1376
+对称点	dui chen dian	1375
+对称关系	dui chen guan xi	1374
+对称性	dui chen xing	1373
+对称中心	dui chen zhong xin	1372
+对称轴	dui chen zhou	1371
+对顶角	dui ding jiao	1370
+对换	dui huan	1369
+对角	dui jiao	1368
+对角化	dui jiao hua	1367
+对角矩阵	dui jiao ju zhen	1366
+对角线	dui jiao xian	1365
+对立事件	dui li shi jian	1364
+对数	dui shu	1363
+对数表	dui shu biao	1362
+对数导数	dui shu dao shu	1361
+对数方程	dui shu fang cheng	1360
+对数函数	dui shu han shu	1359
+对应点	dui ying dian	1358
+对应法则	dui ying fa ze	1357
+对应关系	dui ying guan xi	1356
+钝角	dun jiao	1355
+钝角三角形	dun jiao san jiao xing	1354
+多边形	duo bian xing	1353
+多面体	duo mian ti	1352
+多维空间	duo wei kong jian	1351
+多项式	duo xiang shi	1350
+多项式系数	duo xiang shi xi shu	1349
+多元函数	duo yuan han shu	1348
+多值性	duo zhi xing	1347
+二倍角公式	er bei jiao gong shi	1346
+二次方程	er ci fang cheng	1345
+二次方根	er ci fang gen	1344
+二次根式	er ci gen shi	1343
+二次函数	er ci han shu	1342
+二次曲线	er ci qu xian	1341
+二次三项式	er ci san xiang shi	1340
+二次项	er ci xiang	1339
+二次项系数	er ci xiang xi shu	1338
+二分法	er fen fa	1337
+二进制	er jin zhi	1336
+二面角	er mian jiao	1335
+二面角的平面角	er mian jiao de ping mian jiao	165
+二十面体	er shi mian ti	1334
+二项分布	er xiang fen bu	1333
+二项式	er xiang shi	1332
+二项式定理	er xiang shi ding li	1331
+二项式系数	er xiang shi xi shu	1330
+二项展开式	er xiang zhan kai shi	1329
+二元二次方程组	er yuan er ci fang cheng zu	1328
+二元一次不等式	er yuan yi ci bu deng shi	1327
+二元一次方程	er yuan yi ci fang cheng	1326
+二元一次方程组	er yuan yi ci fang cheng zu	1325
+法平面	fa ping mian	1324
+法向量	fa xiang liang	1323
+法则	fa ze	1322
+反比	fan bi	1320
+反比例函数	fan bi li han shu	1319
+繁分数	fan fen shu	1321
+反函数	fan han shu	1318
+反三角函数	fan san jiao han shu	1317
+反向	fan xiang	1316
+反向延长	fan xiang yan chang	1315
+反向延长线	fan xiang yan chang xian	1314
+反演	fan yan	1313
+反余切函数	fan yu qie han shu	1312
+反余弦函数	fan yu xian han shu	1311
+反证法	fan zheng fa	1307
+反正切	fan zheng qie	1310
+反正切函数	fan zheng qie han shu	1309
+反正弦	fan zheng xian	1308
+方差	fang cha	1306
+方差分析	fang cha fen xi	1305
+方程	fang cheng	1304
+方程的曲线	fang cheng de qu xian	164
+方程组	fang cheng zu	1303
+方法数	fang fa shu	1302
+放回	fang hui	163
+方位角	fang wei jiao	1301
+方向向量	fang xiang xiang liang	1300
+斐波那契	fei bo na qi	1294
+斐波那契数列	fei bo na qi shu lie	1293
+非负数	fei fu shu	1299
+非负整数	fei fu zheng shu	1298
+非空集	fei kong ji	1297
+非零向量	fei ling xiang liang	1296
+费马	fei ma	1292
+费马大定理	fei ma da ding li	1291
+非欧几何	fei ou ji he	1295
+非奇非偶	fei qi fei ou	162
+非奇非偶函数	fei qi fei ou han shu	161
+分布	fen bu	1290
+分步乘法计数原理	fen bu cheng fa ji shu yuan li	160
+分布密度曲线	fen bu mi du qu xian	1289
+分层抽样	fen ceng chou yang	1288
+分段函数	fen duan han shu	1287
+分割	fen ge	1286
+分解	fen jie	1285
+分解因式	fen jie yin shi	1284
+分类	fen lei	1283
+分类加法计数原理	fen lei jia fa ji shu yuan li	159
+分类统计	fen lei tong ji	1282
+分离	fen li	158
+分量	fen liang	1281
+分母	fen mu	1280
+分母有理化	fen mu you li hua	157
+分配	fen pei	1279
+分配律	fen pei lv	1278
+分式	fen shi	1277
+分数	fen shu	1276
+分数部分	fen shu bu fen	1275
+分数指数	fen shu zhi shu	1274
+分析	fen xi	1273
+分形	fen xing	1272
+分支	fen zhi	1271
+分子	fen zi	1270
+分子有理化	fen zi you li hua	156
+分组抽样	fen zu chou yang	1269
+风险决策	feng xian jue ce	1268
+否定	fou ding	1267
+否定命题	fou ding ming ti	1266
+否命题	fou ming ti	1265
+负倒数	fu dao shu	154
+浮点	fu dian	1264
+负方向	fu fang xiang	1254
+负分数	fu fen shu	1253
+复根	fu gen	1244
+负号	fu hao	1252
+符号	fu hao	1263
+符号化	fu hao hua	1262
+符号语言	fu hao yu yan	155
+复合函数	fu he han shu	1243
+附加条件	fu jia tiao jian	1245
+负角	fu jiao	1251
+辐角	fu jiao	1261
+俯角	fu jiao	1260
+傅立叶	fu li ye	1241
+复平面	fu ping mian	153
+俯视图	fu shi tu	1259
+负数	fu shu	1250
+复数的代数形式	fu shu de dai shu xing shi	152
+复数域	fu shu yu	1242
+负无穷大	fu wu qiong da	1249
+负相关	fu xiang guan	1248
+负因数	fu yin shu	1247
+负整数	fu zheng shu	1246
+赋值	fu zhi	1240
+辅助变量	fu zhu bian liang	1258
+辅助函数	fu zhu han shu	1257
+辅助线	fu zhu xian	1256
+辅助圆	fu zhu yuan	1255
+伽罗瓦	ga luo wa	1239
+概率	gai lv	1238
+概率论	gai lv lun	1237
+概率密度函数	gai lv mi du han shu	1236
+概率曲线	gai lv qu xian	1235
+概念	gai nian	1234
+高次项	gao ci xiang	1233
+高等代数	gao deng dai shu	1232
+高等数学	gao deng shu xue	1231
+高斯	gao si	1230
+高斯消元法	gao si xiao yuan fa	1229
+隔板法	ge ban fa	151
+割补术	ge bu shu	1226
+哥德巴赫猜想	ge de ba he cai xiang	1228
+哥德尔	ge de er	1227
+割线	ge xian	1225
+根号	gen hao	1224
+根式	gen shi	1223
+根指数	gen zhi shu	1222
+公倍数	gong bei shu	1220
+公比	gong bi	1219
+公差	gong cha	1218
+公垂线	gong chui xian	150
+公垂线段	gong chui xian duan	149
+共点	gong dian	1198
+共轭	gong e	1197
+共轭复数	gong e fu shu	1196
+共轭根	gong e gen	1195
+公分母	gong fen mu	1217
+公共点	gong gong dian	1216
+公共因子	gong gong yin zi	1215
+公斤	gong jin	1214
+公开密钥	gong kai mi yue	1213
+公理	gong li	1212
+公理法	gong li fa	1211
+公理方法	gong li fang fa	1210
+公理化	gong li hua	1209
+公理化集合论	gong li hua ji he lun	1208
+公理化理论	gong li hua li lun	1207
+公理集合论	gong li ji he lun	1206
+公理系统	gong li xi tong	1205
+共面	gong mian	1194
+共面向量	gong mian xiang liang	1193
+共面直线	gong mian zhi xian	147
+公设	gong she	1204
+公式	gong shi	1203
+公式化	gong shi hua	1202
+共线	gong xian	1192
+共线向量	gong xian xiang liang	1191
+弓形	gong xing	1221
+公因式	gong yin shi	1201
+公因数	gong yin shu	1200
+公约数	gong yue shu	1199
+勾股定理	gou gu ding li	1190
+古典概率	gu dian gai lv	1187
+古典概率模型	gu dian gai lv mo xing	1186
+估计量	gu ji liang	1189
+估计值	gu ji zhi	1188
+卦限	gua xian	1185
+拐点	guai dian	1184
+观测误差	guan ce wu cha	1182
+关系	guan xi	1183
+关于原点对称	guan yu yuan dian dui chen	146
+光滑曲线	guang hua qu xian	1181
+规范正交基	gui fan zheng jiao ji	1177
+轨迹	gui ji	1176
+轨迹方程	gui ji fang cheng	143
+归纳	gui na	1180
+归纳法	gui na fa	1179
+归纳假设	gui na jia she	1178
+归纳推理	gui na tui li	145
+过程与方法	guo cheng yu fang fa	142
+过剩近似值	guo sheng jin si zhi	1175
+哈代	ha dai	1174
+哈密顿	ha mi dun	1173
+海伦公式	hai lun gong shi	1172
+函数	han shu	1171
+函数逼近论	han shu bi jin lun	1170
+函数表示	han shu biao shi	1169
+函数的单调性	han shu de dan diao xing	140
+函数的奇偶性	han shu de ji ou xing	139
+函数符号	han shu fu hao	1168
+函数关系	han shu guan xi	1167
+函数模型	han shu mo xing	138
+函数值	han shu zhi	1166
+含于	han yu	141
+行列式	hang lie shi	522
+毫米	hao mi	1165
+合比	he bi	1164
+合情推理	he qing tui li	137
+合数	he shu	1163
+和向量	he xiang liang	1162
+恒成立	heng cheng li	136
+恒成立问题	heng cheng li wen ti	135
+恒等变换	heng deng bian huan	1161
+恒等式	heng deng shi	1160
+横截面	heng jie mian	1159
+横轴	heng zhou	1157
+横坐标	heng zuo biao	1158
+后项	hou xiang	1156
+互补	hu bu	1153
+弧长	hu chang	1155
+弧长公式	hu chang gong shi	134
+互斥事件	hu chi shi jian	1152
+弧度	hu du	1154
+弧度角	hu du jiao	133
+互否命题	hu fou ming ti	1151
+互逆命题	hu ni ming ti	1150
+互素	hu su	1149
+互为补角	hu wei bu jiao	1148
+互为邻补角	hu wei lin bu jiao	1147
+互为逆否命题	hu wei ni fou ming ti	132
+互为余角	hu wei yu jiao	1146
+互异性	hu yi xing	131
+画法几何	hua fa ji he	1144
+化圆为方	hua yuan wei fang	1145
+换元法	huan yuan fa	1143
+黄金分割	huang jin fen ge	1142
+回归	hui gui	1141
+回归方程	hui gui fang cheng	1140
+回归分析	hui gui fen xi	1139
+回归系数	hui gui xi shu	1138
+基本不变式	ji ben bu bian shi	1128
+基本初等函数	ji ben chu deng han shu	1127
+基本思想	ji ben si xiang	130
+既不充分也不必要	ji bu chong fen ye bu bi yao	1083
+极差	ji cha	1121
+极大似然估计	ji da si ran gu ji	1120
+极大值	ji da zhi	1118
+极大值点	ji da zhi dian	1117
+极大值问题	ji da zhi wen ti	1116
+积分	ji fen	1135
+积分变量	ji fen bian liang	1134
+积分符号	ji fen fu hao	1133
+积分上限	ji fen shang xian	1131
+积分下限	ji fen xia xian	1130
+积分学	ji fen xue	1132
+奇函数	ji han shu	827
+集合	ji he	1101
+几何	ji he	1099
+几何表示	ji he biao shi	1098
+几何画板	ji he hua ban	128
+几何基础	ji he ji chu	1097
+几何级数	ji he ji shu	1096
+集合论	ji he lun	1100
+几何平均数	ji he ping jun shu	1095
+几何特征	ji he te zheng	129
+几何意义	ji he yi yi	1094
+几何原本	ji he yuan ben	127
+几何证明	ji he zheng ming	126
+积化和差	ji hua he cha	1129
+机会均等	ji hui jun deng	1137
+极角	ji jiao	1113
+极径	ji jing	1114
+奇偶性	ji ou xing	826
+箕舌线	ji she xian	1123
+计数	ji shu	1092
+基数	ji shu	1126
+奇数	ji shu	825
+级数	ji shu	1122
+记数法	ji shu fa	1084
+计数问题	ji shu wen ti	1090
+计数原理	ji shu yuan li	1091
+计算	ji suan	1089
+计算方法	ji suan fang fa	1088
+计算公式	ji suan gong shi	1087
+计算机	ji suan ji	1086
+计算器	ji suan qi	1085
+极限	ji xian	1112
+极限位置	ji xian wei zhi	1111
+极限值	ji xian zhi	1110
+基向量	ji xiang liang	1125
+极小	ji xiao	1109
+极小化	ji xiao hua	1108
+极小值	ji xiao zhi	1107
+极小值点	ji xiao zhi dian	1106
+机械抽样	ji xie chou yang	1136
+基圆	ji yuan	1124
+既约分数	ji yue fen shu	1082
+己知	ji zhi	1093
+极值	ji zhi	1119
+极值点	ji zhi dian	1115
+极值问题	ji zhi wen ti	1105
+极轴	ji zhou	1104
+极坐标	ji zuo biao	1103
+极坐标系	ji zuo biao xi	1102
+加法	jia fa	1081
+加法交换律	jia fa jiao huan lv	1080
+加法结合律	jia fa jie he lv	1079
+加法原理	jia fa yuan li	1078
+假分数	jia fen shu	1070
+加号	jia hao	1077
+夹角	jia jiao	1071
+加权	jia quan	1076
+加权平均	jia quan ping jun	1075
+加权平均值	jia quan ping jun zhi	1074
+假设	jia she	1069
+假设检验	jia she jian yan	1068
+加数	jia shu	1073
+加速度	jia su du	1072
+假值	jia zhi	1067
+简单抽样	jian dan chou yang	1060
+简单随机样本	jian dan sui ji yang ben	1059
+间断点	jian duan dian	1066
+减法	jian fa	1064
+简分数	jian fen shu	1058
+减函数	jian han shu	1063
+减号	jian hao	1062
+简化	jian hua	1057
+简化方程	jian hua fang cheng	1056
+间接证明	jian jie zheng ming	1065
+渐近线	jian jin xian	1053
+渐开线	jian kai xian	1052
+减数	jian shu	1061
+简图	jian tu	1055
+简谐运动	jian xie yun dong	1054
+降幂公式	jiang mi gong shi	125
+降幂排列	jiang mi pai lie	1051
+焦半径	jiao ban jing	1048
+交比	jiao bi	1050
+角边角	jiao bian jiao	123
+焦点	jiao dian	1047
+焦点坐标	jiao dian zuo biao	124
+角度制	jiao du zhi	122
+交规法	jiao gui fa	144
+焦距	jiao ju	1046
+角平分线	jiao ping fen xian	1045
+角速度	jiao su du	1044
+教学流程	jiao xue liu cheng	121
+教学难点	jiao xue nan dian	120
+教学重点	jiao xue zhong dian	119
+交运算	jiao yun suan	1049
+阶乘	jie cheng	1043
+解法	jie fa	117
+结构特征	jie gou te zheng	118
+结合律	jie he lv	1042
+解集	jie ji	1037
+截距	jie ju	1040
+截距式	jie ju shi	1039
+结论	jie lun	1041
+截面	jie mian	1038
+解析法	jie xi fa	1036
+解析性	jie xi xing	1035
+近世代数	jin shi dai shu	1034
+近似表示	jin si biao shi	1033
+近似等于	jin si deng yu	1032
+近似解	jin si jie	1031
+近似值	jin si zhi	1030
+进位	jin wei	1029
+精度	jing du	1027
+经度	jing du	1028
+精确度	jing que du	1026
+精确解	jing que jie	1025
+精确值	jing que zhi	1024
+静态角	jing tai jiao	116
+九点圆	jiu dian yuan	1023
+九九表	jiu jiu biao	1022
+局部性质	ju bu xing zhi	1021
+距离	ju li	1018
+距离公式	ju li gong shi	1017
+矩形	ju xing	1020
+矩阵	ju zhen	1019
+决策论	jue ce lun	1016
+绝对误差	jue dui wu cha	1015
+绝对值	jue dui zhi	1014
+绝对值不等式	jue dui zhi bu deng shi	1013
+均值	jun zhi	1012
+均值公式	jun zhi gong shi	1011
+卡方分布	ka fang fen bu	1010
+开方	kai fang	1009
+开口方向	kai kou fang xiang	115
+开口向上	kai kou xiang shang	114
+开口向下	kai kou xiang xia	113
+开立方	kai li fang	1008
+开平方	kai ping fang	1007
+开区间	kai qu jian	1006
+康托尔	kang tuo er	1005
+可靠性	ke kao xing	1002
+可能性	ke neng xing	1001
+可逆	ke ni	1000
+可数集	ke shu ji	999
+柯西	ke xi	1004
+柯西不等式	ke xi bu deng shi	1003
+可行解	ke xing jie	998
+可行域	ke xing yu	997
+空集	kong ji	996
+空间	kong jian	995
+空间点	kong jian dian	994
+空间几何体	kong jian ji he ti	112
+空间向量	kong jian xiang liang	111
+空间坐标	kong jian zuo biao	993
+框图	kuang tu	992
+捆绑法	kun bang fa	110
+括号	kuo hao	991
+拉东变换	la dong bian huan	990
+拉格朗日	la ge lang ri	989
+类比	lei bi	109
+类比推理	lei bi tui li	108
+理发师悖论	li fa shi bei lun	982
+立方	li fang	980
+立方差	li fang cha	979
+立方差公式	li fang cha gong shi	978
+立方根	li fang gen	977
+立方和	li fang he	976
+立方和公式	li fang he gong shi	975
+立方体	li fang ti	974
+理论	li lun	981
+利率	li lv	971
+厘米	li mi	988
+离散	li san	987
+离散变量	li san bian liang	986
+离散数学	li san shu xue	984
+离散型随机变量	li san xing sui ji bian liang	985
+立体	li ti	973
+立体几何	li ti ji he	972
+离心率	li xin lv	983
+连乘积	lian cheng ji	970
+连分数	lian fen shu	969
+连结	lian jie	968
+联立不等式	lian li bu deng shi	964
+联立方程	lian li fang cheng	963
+连通	lian tong	967
+连续	lian xu	966
+连续型随机变量	lian xu xing sui ji bian liang	965
+两点分布	liang dian fen bu	962
+两点间距	liang dian jian ju	961
+两点间距离	liang dian jian ju li	960
+两点距离公式	liang dian ju li gong shi	959
+两点式	liang dian shi	958
+两角差公式	liang jiao cha gong shi	957
+两角和公式	liang jiao he gong shi	956
+量角器	liang jiao qi	954
+两两垂直	liang liang chui zhi	107
+两两独立	liang liang du li	955
+两两相交	liang liang xiang jiao	106
+列表法	lie biao fa	105
+劣弧	lie hu	951
+列举法	lie ju fa	104
+列式	lie shi	953
+列向量	lie xiang liang	952
+邻边	lin bian	950
+临界	lin jie	948
+临界条件	lin jie tiao jian	947
+临界值	lin jie zhi	946
+临界值表	lin jie zhi biao	945
+邻域	lin yu	949
+零点	ling dian	943
+零向量	ling xiang liang	942
+菱形	ling xing	944
+六边形	liu bian xing	939
+流程图	liu cheng tu	941
+六十进制	liu shi jin zhi	938
+流形	liu xing	940
+孪生素数	luan sheng su shu	937
+卵形线	luan xing xian	936
+论证	lun zheng	935
+逻辑符号	luo ji fu hao	934
+逻辑联结词	luo ji lian jie ci	103
+逻辑推理	luo ji tui li	933
+逻辑学	luo ji xue	932
+螺线	luo xian	931
+满射	man she	930
+蔓叶线	man ye xian	929
+矛盾	mao dun	928
+枚举法	mei ju fa	927
+梅森数	mei sen shu	926
+蒙日几何	meng ri ji he	925
+密度函数	mi du han shu	924
+幂函数	mi han shu	922
+密码学	mi ma xue	923
+幂指数	mi zhi shu	921
+面积	mian ji	920
+面积单位	mian ji dan wei	919
+面面垂直	mian mian chui zhi	102
+面面平行	mian mian ping xing	101
+描述法	miao shu fa	100
+命题	ming ti	918
+命题成立	ming ti cheng li	98
+命题的否定	ming ti de fou ding	99
+命题推演	ming ti tui yan	917
+命题演算	ming ti yan suan	916
+默比乌斯带	mo bi wu si dai	915
+目标函数	mu biao han shu	911
+母函数	mu han shu	914
+母线	mu xian	913
+母圆	mu yuan	912
+内摆线	nei bai xian	910
+内部	nei bu	909
+内含	nei han	96
+内积	nei ji	908
+内角平分线	nei jiao ping fen xian	97
+内接	nei jie	907
+内接多边形	nei jie duo bian xing	906
+内接三角形	nei jie san jiao xing	905
+内接四边形	nei jie si bian xing	904
+内接五边形	nei jie wu bian xing	903
+内切	nei qie	902
+内切圆	nei qie yuan	901
+内心	nei xin	900
+逆定理	ni ding li	898
+逆否命题	ni fou ming ti	897
+拟合	ni he	899
+逆时针	ni shi zhen	95
+逆时针旋转	ni shi zhen xuan zhuan	896
+逆元	ni yuan	895
+逆运算	ni yun suan	894
+牛顿	niu dun	893
+牛顿莱布尼茨公式	niu dun lai bu ni ci gong shi	892
+女生问题	nv sheng wen ti	891
+偶函数	ou han shu	880
+欧几里得	ou ji li de	94
+欧几里得几何	ou ji li de ji he	890
+欧几里得空间	ou ji li de kong jian	889
+欧几里得平面	ou ji li de ping mian	888
+欧几里得平行公设	ou ji li de ping xing gong she	887
+欧几里得算法	ou ji li de suan fa	886
+欧拉常数	ou la chang shu	885
+欧拉定理	ou la ding li	884
+欧拉多面体定理	ou la duo mian ti ding li	883
+偶然性	ou ran xing	879
+欧氏几何	ou shi ji he	882
+欧氏空间	ou shi kong jian	881
+偶数	ou shu	878
+帕斯卡三角形	pa si ka san jiao xing	877
+排队问题	pai dui wen ti	876
+排列	pai lie	875
+排中律	pai zhong lv	874
+判别式	pan bie shi	873
+判定	pan ding	872
+判定定理	pan ding ding li	871
+判断	pan duan	870
+庞加莱	pang jia lai	869
+旁切	pang qie	868
+旁切圆	pang qie yuan	867
+旁心	pang xin	866
+抛物线	pao wu xian	865
+配方	pei fang	864
+配方法	pei fang fa	863
+频率	pin lv	862
+频率分布	pin lv fen bu	861
+频率分布表	pin lv fen bu biao	860
+频率分布直方图	pin lv fen bu zhi fang tu	859
+频数	pin shuo	858
+平凡	ping fan	857
+平凡解	ping fan jie	856
+平方	ping fang	855
+平方根	ping fang gen	854
+平方和	ping fang he	853
+平分	ping fen	852
+平分线	ping fen xian	851
+平角	ping jiao	850
+平均	ping jun	849
+平均时间	ping jun shi jian	848
+平均寿命	ping jun shou ming	847
+平均数	ping jun shu	846
+平均速度	ping jun su du	845
+平均误差	ping jun wu cha	844
+平均值	ping jun zhi	843
+平面	ping mian	842
+平面角	ping mian jiao	841
+平面区域	ping mian qu yu	93
+平面设计	ping mian she ji	840
+平面直角坐标系	ping mian zhi jiao zuo biao xi	92
+平行	ping xing	839
+平行公理	ping xing gong li	838
+平行六面体	ping xing liu mian ti	837
+平行四边形	ping xing si bian xing	836
+平行四边形的判定	ping xing si bian xing de pan ding	835
+平行四边形法则	ping xing si bian xing fa ze	834
+平行线	ping xing xian	833
+平行移动	ping xing yi dong	832
+平移	ping yi	831
+七边形	qi bian xing	830
+齐次方程	qi ci fang cheng	828
+期望	qi wang	829
+切点	qie dian	824
+切面	qie mian	823
+切线	qie xian	822
+切线法	qie xian fa	821
+切线方程	qie xian fang cheng	820
+切线角	qie xian jiao	819
+亲和数	qin he shu	818
+倾斜角	qing xie jiao	817
+穷竭法	qiong jie fa	816
+求导法则	qiu dao fa ze	815
+求导公式	qiu dao gong shi	814
+求根公式	qiu gen gong shi	813
+球冠	qiu guan	812
+球面	qiu mian	811
+球体	qiu ti	810
+求作	qiu zuo	91
+曲边梯形	qu bian ti xing	90
+曲边梯形的面积	qu bian ti xing de mian ji	89
+区间	qu jian	809
+曲线	qu xian	807
+曲线的方程	qu xian de fang cheng	88
+曲线与方程	qu xian yu fang cheng	87
+取样	qu yang	806
+区域	qu yu	808
+取值范围	qu zhi fan wei	86
+全称量词	quan cheng liang ci	805
+全等三角形	quan deng san jiao xing	804
+全集	quan ji	803
+全排列	quan pai lie	802
+权数	quan shu	85
+确定性	que ding xing	801
+群论	qun lun	800
+人教版	ren jiao ban	84
+任意参数	ren yi can shu	799
+任意常数	ren yi chang shu	798
+任意角	ren yi jiao	83
+任意小	ren yi xiao	797
+容斥原理	rong chi yuan li	796
+容量	rong liang	795
+入射角	ru she jiao	794
+锐角	rui jiao	793
+锐角三角形	rui jiao san jiao xing	792
+三垂线定理	san chui xian ding li	791
+三次方程	san ci fang cheng	790
+三次曲线	san ci qu xian	789
+三等分	san deng fen	788
+三等分角	san deng fen jiao	787
+三点共面	san dian gong mian	82
+三点共线	san dian gong xian	81
+散点图	san dian tu	774
+三段论	san duan lun	786
+三角	san jiao	785
+三角函数	san jiao han shu	784
+三角函数线	san jiao han shu xian	80
+三角形	san jiao xing	783
+三角形法则	san jiao xing fa ze	79
+三角学	san jiao xue	782
+三棱柱	san leng zhu	781
+三体问题	san ti wen ti	780
+三维空间	san wei kong jian	779
+三维目标	san wei mu biao	78
+三线共点	san xian gong dian	77
+三叶形	san ye xing	778
+三元一次不定方程	san yuan yi ci bu ding fang cheng	777
+三元一次方程	san yuan yi ci fang cheng	776
+三元一次方程组	san yuan yi ci fang cheng zu	775
+扇形	shan xing	773
+上半平面	shang ban ping mian	772
+上底	shang di	76
+上底面	shang di mian	75
+上下伸缩	shang xia shen suo	74
+舍入误差	she ru wu cha	771
+射线	she xian	770
+射影	she ying	769
+射影定理	she ying ding li	768
+射影几何	she ying ji he	767
+射影几何学	she ying ji he xue	766
+射影中心	she ying zhong xin	765
+伸缩	shen suo	73
+伸缩变换	shen suo bian huan	764
+升幂	sheng mi	763
+升幂公式	sheng mi gong shi	72
+升幂排序	sheng mi pai xu	762
+剩余	sheng yu	761
+始边	shi bian	741
+实部	shi bu	752
+始点	shi dian	742
+十二边形	shi er bian xing	760
+十二进制	shi er jin zhi	759
+十二面体	shi er mian ti	758
+十分位	shi fen wei	757
+十个	shi ge	756
+实根	shi gen	751
+事件	shi jian	740
+事件概率	shi jian gai lv	739
+十进制	shi jin zhi	755
+十进制小数	shi jin zhi xiao shu	71
+矢量	shi liang	743
+十六进制	shi liu jin zhi	754
+十米	shi mi	753
+实数	shi shu	750
+实数根	shi shu gen	749
+实数集	shi shu ji	70
+实数系	shi shu xi	748
+实数域	shi shu yu	747
+视图	shi tu	738
+实线	shi xian	746
+试验	shi yan	737
+实验	shi yan	745
+实轴	shi zhou	744
+首项	shou xiang	736
+首项系数	shou xiang xi shu	735
+数集	shu ji	732
+数据	shu ju	731
+数据处理	shu ju chu li	730
+数据结构	shu ju jie gou	729
+数理逻辑	shu li luo ji	728
+数理统计	shu li tong ji	727
+数量关系	shu liang guan xi	726
+数列	shu lie	725
+数论	shu lun	724
+数系	shu xi	723
+树形图	shu xing tu	734
+数学	shu xue	722
+数学分析	shu xue fen xi	721
+数学公式	shu xue gong shi	720
+数学归纳法	shu xue gui na fa	719
+数学基础	shu xue ji chu	718
+数学家	shu xue jia	717
+属于	shu yu	7
+数域	shu yu	716
+数值	shu zhi	715
+数轴	shu zhou	714
+树状图	shu zhuang tu	733
+数字	shu zi	713
+双曲线	shuang qu xian	712
+双曲线的标准方程	shuang qu xian de biao zhun fang cheng	69
+双曲线的中心	shuang qu xian de zhong xin	68
+水平	shui ping	711
+水平分量	shui ping fen liang	710
+瞬时变化率	shun shi bian hua lv	706
+瞬时速度	shun shi su du	707
+顺时针	shun shi zhen	67
+顺时针方向	shun shi zhen fang xiang	709
+顺时针旋转	shun shi zhen xuan zhuan	708
+四边形	si bian xing	705
+四次方	si ci fang	704
+四次方程	si ci fang cheng	703
+四次方根	si ci fang gen	702
+四次曲线	si ci qu xian	701
+四点共圆	si dian gong yuan	66
+四分之一	si fen zhi yi	700
+四棱柱	si leng zhu	699
+四面体	si mian ti	698
+四舍五人	si she wu ren	697
+四维时空	si wei shi kong	696
+四元数	si yuan shu	695
+四则运算	si ze yun suan	694
+苏教版	su jiao ban	65
+素数	su shu	693
+算法	suan fa	692
+算法语言	suan fa yu yan	691
+算盘	suan pan	690
+算术根	suan shu gen	689
+算术平方根	suan shu ping fang gen	64
+算术平均	suan shu ping jun	688
+算子	suan zi	687
+随机	sui ji	686
+随机变量	sui ji bian liang	685
+随机事件	sui ji shi jian	684
+随机试验	sui ji shi yan	683
+随机误差	sui ji wu cha	682
+随机现象	sui ji xian xiang	681
+随机性	sui ji xing	680
+随机样本	sui ji yang ben	679
+孙子剩余定理	sun zi sheng yu ding li	678
+台体	tai ti	63
+特称命题	te cheng ming ti	677
+特解	te jie	676
+特征	te zheng	675
+特征方程	te zheng fang cheng	62
+体积	ti ji	673
+体积单位	ti ji dan wei	672
+体积公式	ti ji gong shi	671
+梯形	ti xing	674
+条件	tiao jian	670
+条件概率	tiao jian gai lv	669
+条形统计图	tiao xing tong ji tu	668
+条形图	tiao xing tu	667
+统筹法	tong chou fa	660
+通分	tong fen	148
+统计	tong ji	659
+统计表	tong ji biao	658
+统计调查	tong ji diao cha	657
+统计假设	tong ji jia she	656
+统计误差	tong ji wu cha	655
+统计学	tong ji xue	654
+同角三角函数	tong jiao san jiao han shu	61
+通径	tong jing	666
+同名三角函数	tong ming san jiao han shu	60
+通项	tong xiang	665
+通项公式	tong xiang gong shi	664
+同心圆	tong xin yuan	663
+同余法	tong yu fa	662
+同余方程	tong yu fang cheng	661
+透视	tou shi	652
+透视法	tou shi fa	651
+投影	tou ying	653
+投影中心	tou ying zhong xin	59
+图论	tu lun	650
+图象法	tu xiang fa	58
+图象平移	tu xiang ping yi	57
+图形	tu xing	649
+图形面积	tu xing mian ji	648
+推出	tui chu	647
+推导	tui dao	56
+推广	tui guang	646
+推论	tui lun	645
+拓扑	tuo pu	643
+椭圆	tuo yuan	644
+椭圆的标准方程	tuo yuan de biao zhun fang cheng	55
+椭圆的中心	tuo yuan de zhong xin	54
+外摆线	wai bai xian	642
+外部	wai bu	641
+外角	wai jiao	640
+外角平分线	wai jiao ping fen xian	639
+外接	wai jie	638
+外接球	wai jie qiu	637
+外接圆	wai jie yuan	636
+外接圆半径	wai jie yuan ban jing	635
+外离	wai li	53
+外面	wai mian	634
+外心	wai xin	633
+万能公式	wan neng gong shi	628
+完全	wan quan	632
+完全平方	wan quan ping fang	631
+完全平方公式	wan quan ping fang gong shi	630
+完全平方数	wan quan ping fang shu	629
+微分	wei fen	627
+微积分	wei ji fen	626
+微积分基本定理	wei ji fen ji ben ding li	625
+位数	wei shu	618
+位移	wei yi	617
+唯一	wei yi	624
+唯一解	wei yi jie	623
+唯一性	wei yi xing	622
+位置	wei zhi	52
+未知参数	wei zhi can shu	620
+未知量	wei zhi liang	619
+未知数	wei zhi shu	621
+温度	wen du	616
+五边形	wu bian xing	602
+误差	wu cha	599
+误差分析	wu cha fen xi	598
+五角星	wu jiao xing	601
+五棱柱	wu leng zhu	50
+无理方程	wu li fang cheng	615
+无理根	wu li gen	614
+无理数	wu li shu	613
+无理数指数幂	wu li shu zhi shu mi	51
+无偏估计	wu pian gu ji	612
+无穷	wu qiong	611
+无穷大	wu qiong da	610
+无穷小	wu qiong xiao	609
+无穷远	wu qiong yuan	608
+无穷远点	wu qiong yuan dian	607
+无穷远线	wu qiong yuan xian	606
+无穷远直线	wu qiong yuan zhi xian	605
+五位数	wu wei shu	600
+无限集	wu xian ji	604
+无序	wu xu	603
+希尔伯特	xi er bo te	597
+希腊数字	xi la shu zi	596
+系数	xi shu	595
+系统	xi tong	594
+系统抽样	xi tong chou yang	593
+下底	xia di	49
+下底面	xia di mian	48
+现代数学	xian dai shu xue	590
+线段	xian duan	588
+线面垂直	xian mian chui zhi	47
+线面平行	xian mian ping xing	46
+线速度	xian su du	587
+线线垂直	xian xian chui zhi	45
+线线平行	xian xian ping xing	44
+现象	xian xiang	589
+线性	xian xing	586
+线性表示	xian xing biao shi	585
+线性代数	xian xing dai shu	584
+线性递归关系	xian xing di gui guan xi	583
+线性方程	xian xing fang cheng	582
+线性关系	xian xing guan xi	581
+线性规划	xian xing gui hua	580
+线性回归	xian xing hui gui	579
+线性回归方程	xian xing hui gui fang cheng	578
+线性回归模型	xian xing hui gui mo xing	43
+线性空间	xian xing kong jian	577
+线性无关	xian xing wu guan	576
+线性相关	xian xing xiang guan	575
+线性组合	xian xing zu he	42
+显著性	xian zhu xing	592
+显著性检验	xian zhu xing jian yan	591
+相等	xiang deng	574
+相等公里	xiang deng gong li	573
+相对误差	xiang dui wu cha	572
+相对性	xiang dui xing	571
+相反向量	xiang fan xiang liang	41
+相关	xiang guan	570
+相关概念	xiang guan gai nian	567
+相关系数	xiang guan xi shu	569
+相关性	xiang guan xing	566
+相关指数	xiang guan zhi shu	568
+相互独立事件	xiang hu du li shi jian	565
+相加	xiang jia	40
+相减	xiang jian	39
+相交	xiang jiao	564
+湘教版	xiang jiao ban	37
+相交定理	xiang jiao ding li	563
+相交弦定理	xiang jiao xian ding li	562
+相交于	xiang jiao yu	38
+向量	xiang liang	553
+向量表示	xiang liang biao shi	552
+向量代数	xiang liang dai shu	551
+向量的数乘	xiang liang de shu cheng	36
+向量和	xiang liang he	550
+向量基	xiang liang ji	549
+向量加法	xiang liang jia fa	548
+向量减法	xiang liang jian fa	547
+向量模	xiang liang mo	546
+相容性	xiang rong xing	561
+相似	xiang si	560
+相似比	xiang si bi	559
+相似变换	xiang si bian huan	558
+相似多边形	xiang si duo bian xing	557
+相似三角形	xiang si san jiao xing	556
+相似形	xiang si xing	555
+相位	xiang wei	554
+象限	xiang xian	545
+象形图	xiang xing tu	544
+小结	xiao jie	35
+小前提	xiao qian ti	542
+小数部分	xiao shu bu fen	541
+小数点	xiao shu dian	540
+小数位	xiao shu wei	539
+小于	xiao yu	538
+小于等于	xiao yu deng yu	537
+小于或等于	xiao yu huo deng yu	536
+消元法	xiao yuan fa	543
+斜边	xie bian	535
+斜二测画法	xie er ce hua fa	534
+斜截式	xie jie shi	533
+斜棱柱	xie leng zhu	532
+斜棱锥	xie leng zhui	531
+斜率	xie lv	530
+斜面	xie mian	529
+斜三角形	xie san jiao xing	528
+斜轴	xie zhou	527
+心算	xin suan	526
+信息论	xin xi lun	524
+心脏线	xin zang xian	525
+形式逻辑	xing shi luo ji	521
+形式语言	xing shi yu yan	520
+形式主义	xing shi zhu yi	519
+星形	xing xing	523
+性质	xing zhi	34
+性质定理	xing zhi ding li	33
+虚部	xu bu	518
+序对	xu dui	513
+虚根	xu gen	517
+序列	xu lie	512
+虚数	xu shu	516
+序数	xu shu	511
+虚数单位	xu shu dan wei	515
+虚轴	xu zhou	514
+悬链线	xuan lian xian	510
+选修	xuan xiu	32
+选择公理	xuan ze gong li	506
+选择关系	xuan ze guan xi	505
+旋转	xuan zhuan	509
+旋转角	xuan zhuan jiao	508
+旋转中心	xuan zhuan zhong xin	507
+循环	xun huan	504
+循环变换	xun huan bian huan	503
+循环表示	xun huan biao shi	502
+循环部分	xun huan bu fen	501
+循环小数	xun huan xiao shu	500
+循环证明	xun huan zheng ming	499
+严格递减	yan ge di jian	497
+严格递增	yan ge di zeng	496
+验算	yan suan	491
+演算	yan suan	495
+延拓	yan tuo	498
+演绎	yan yi	494
+演绎法	yan yi fa	493
+演绎推理	yan yi tui li	31
+演绎证明	yan yi zheng ming	492
+验证	yan zheng	490
+样本	yang ben	487
+样本标准差	yang ben biao zhun cha	486
+样本大小	yang ben da xiao	485
+样本点	yang ben dian	484
+样本点的中心	yang ben dian de zhong xin	30
+样本方差	yang ben fang cha	483
+样本个数	yang ben ge shu	482
+样本均值	yang ben jun zhi	481
+样本空间	yang ben kong jian	480
+样本平均数	yang ben ping jun shu	479
+样本容量	yang ben rong liang	478
+样本相关系数	yang ben xiang guan xi shu	477
+样本协方差	yang ben xie fang cha	476
+样本值	yang ben zhi	475
+样本中心矩	yang ben zhong xin ju	474
+杨辉三角形	yang hui san jiao xing	489
+仰角	yang jiao	488
+曳物线	ye wu xian	473
+一般化	yi ban hua	472
+一般式	yi ban shi	29
+溢出	yi chu	454
+一次函数	yi ci han shu	471
+一次同余方程	yi ci tong yu fang cheng	470
+一打	yi da	469
+移动	yi dong	459
+一角一函数	yi jiao yi han shu	28
+一阶导数	yi jie dao shu	468
+异面直线	yi mian zhi xian	455
+一维空间	yi wei kong jian	467
+一线段	yi xian duan	27
+移项	yi xiang	458
+一一对应	yi yi dui ying	466
+一一映射	yi yi ying she	465
+一圆	yi yuan	26
+一元二次不等式	yi yuan er ci bu deng shi	464
+一元二次方程	yi yuan er ci fang cheng	463
+一元一次不等式	yi yuan yi ci bu deng shi	462
+一元一次不等式组	yi yuan yi ci bu deng shi zu	461
+一元一次方程	yi yuan yi ci fang cheng	460
+已知	yi zhi	457
+已知数	yi zhi shu	456
+因变量	yin bian liang	453
+因果关系	yin guo guan xi	452
+隐函数	yin han shu	442
+引理	yin li	443
+因式	yin shi	451
+因式分解	yin shi fen jie	450
+因式分解定理	yin shi fen jie ding li	449
+因数	yin shu	448
+因数分解	yin shu fen jie	447
+因素	yin su	446
+因素因子	yin su yin zi	445
+因子	yin zi	444
+映射	ying she	439
+应用	ying yong	441
+应用数学	ying yong shu xue	440
+右闭区间	you bi qu jian	418
+右边	you bian	417
+游标	you biao	434
+右乘法	you cheng fa	416
+诱导	you dao	415
+诱导公式	you dao gong shi	414
+优弧	you hu	438
+优化	you hua	437
+右焦点	you jiao dian	24
+有界性	you jie xing	433
+有理分式	you li fen shi	432
+有理分式展开	you li fen shi zhan kai	431
+有理根	you li gen	430
+有理函数	you li han shu	429
+有理化	you li hua	428
+有理化分母	you li hua fen mu	427
+有理化因子	you li hua yin zi	426
+有理数	you li shu	425
+有限	you xian	424
+有限部分	you xian bu fen	423
+有限集	you xian ji	422
+优先权	you xian quan	436
+有向线段	you xiang xian duan	25
+有效	you xiao	421
+有效数字	you xiao shu zi	420
+有效性	you xiao xing	419
+优选法	you xuan fa	435
+余割	yu ge	413
+余割曲线	yu ge qu xian	412
+余角	yu jiao	411
+语句	yu ju	406
+余数	yu shu	410
+余数定理	yu shu ding li	409
+余弦定理	yu xian ding li	408
+余弦曲线	yu xian qu xian	407
+余弦线	yu xian xian	23
+语义	yu yi	405
+圆的标准方程	yuan de biao zhun fang cheng	394
+原点	yuan dian	403
+原函数	yuan han shu	402
+圆弧	yuan hu	393
+原假设	yuan jia she	401
+原来变量	yuan lai bian liang	400
+原理	yuan li	399
+圆面积	yuan mian ji	392
+原命题	yuan ming ti	22
+圆盘	yuan pan	391
+原始数据	yuan shi shu ju	398
+原始问题	yuan shi wen ti	397
+元素	yuan su	404
+原象	yuan xiang	396
+圆心	yuan xin	390
+圆心轨迹	yuan xin gui ji	389
+圆心角	yuan xin jiao	388
+圆周	yuan zhou	387
+圆周角	yuan zhou jiao	386
+圆周率	yuan zhou lv	385
+圆柱	yuan zhu	384
+圆锥	yuan zhui	383
+圆锥曲线	yuan zhui qu xian	382
+原子	yuan zi	395
+约定	yue ding	381
+约分	yue fen	380
+约数	yue shu	377
+约束	yue shu	379
+约束变量	yue shu bian liang	21
+约束条件	yue shu tiao jian	378
+运筹学	yun chou xue	376
+运算	yun suan	375
+运算法则	yun suan fa ze	374
+增函数	zeng han shu	372
+增加	zeng jia	371
+增量	zeng liang	370
+增长率	zeng zhang lv	373
+侧棱	zhai leng	178
+侧棱长	zhai leng chang	177
+展开	zhan kai	369
+展开式	zhan kai shi	368
+辗转相除法	zhan zhuan xiang chu fa	367
+折线统计图	zhe xian tong ji tu	366
+真包含	zhen bao han	19
+真包含于	zhen bao han yu	20
+真分数	zhen fen shu	365
+振幅	zhen fu	358
+真假值	zhen jia zhi	364
+真假值表	zhen jia zhi biao	363
+真命题	zhen ming ti	362
+真值	zhen zhi	361
+真值表	zhen zhi biao	360
+真子集	zhen zi ji	359
+正八面体	zheng ba mian ti	346
+正比	zheng bi	345
+正比例	zheng bi li	344
+正比例函数	zheng bi li han shu	343
+正常数	zheng chang shu	342
+整除	zheng chu	357
+整除部分	zheng chu bu fen	356
+整除性	zheng chu xing	355
+正多边形	zheng duo bian xing	341
+正多面体	zheng duo mian ti	340
+正二十面体	zheng er shi mian ti	339
+正方形	zheng fang xing	338
+正割	zheng ge	337
+正割曲线	zheng ge qu xian	336
+正根	zheng gen	335
+整函数	zheng han shu	354
+正号	zheng hao	334
+正角	zheng jiao	326
+正交	zheng jiao	333
+正交分解	zheng jiao fen jie	332
+正交化	zheng jiao hua	331
+正交化过程	zheng jiao hua guo cheng	330
+正交基	zheng jiao ji	329
+正交投影	zheng jiao tou ying	328
+正交性	zheng jiao xing	327
+正棱锥	zheng leng zhui	325
+证明	zheng ming	309
+证明论证	zheng ming lun zheng	308
+正切	zheng qie	324
+正切曲线	zheng qie qu xian	323
+正切线	zheng qie xian	17
+证实	zheng shi	307
+整式	zheng shi	353
+正十二面体	zheng shi er mian ti	322
+正实数	zheng shi shu	321
+正视图	zheng shi tu	320
+整数	zheng shu	352
+正数	zheng shu	319
+整数表示	zheng shu biao shi	351
+整数部分	zheng shu bu fen	350
+整数解	zheng shu jie	349
+整数线性规划	zheng shu xian xing gui hua	348
+整数线性最优化	zheng shu xian xing zui you hua	347
+正四面体	zheng si mian ti	318
+正态分布	zheng tai fen bu	317
+正态分布函数	zheng tai fen bu han shu	316
+整体性质	zheng ti xing zhi	18
+正无穷大	zheng wu qiong da	315
+正弦	zheng xian	314
+正弦定理	zheng xian ding li	313
+正弦函数	zheng xian han shu	312
+正弦线	zheng xian xian	16
+正相关	zheng xiang guan	311
+正余弦定理	zheng yu xian ding li	15
+正整数	zheng zheng shu	310
+直尺	zhi chi	306
+直方图	zhi fang tu	305
+直观	zhi guan	304
+直观图	zhi guan tu	13
+置换	zhi huan	283
+直角	zhi jiao	303
+直角边	zhi jiao bian	302
+直角三角形	zhi jiao san jiao xing	301
+直角坐标	zhi jiao zuo biao	300
+直角坐标系	zhi jiao zuo biao xi	299
+直接法	zhi jie fa	298
+直接推理	zhi jie tui li	297
+直接证明	zhi jie zheng ming	12
+直径	zhi jing	296
+直棱柱	zhi leng zhu	294
+直棱锥	zhi leng zhui	295
+知识与技能	zhi shi yu ji neng	14
+质数	zhi shu	284
+指数	zhi shu	290
+指数方程	zhi shu fang cheng	289
+指数函数	zhi shu han shu	288
+指数曲线	zhi shu qu xian	287
+指数型	zhi shu xing	286
+指数型曲线	zhi shu xing qu xian	285
+直线	zhi xian	292
+直线斜率	zhi xian xie lv	291
+直圆锥	zhi yuan zhui	293
+终边	zhong bian	266
+中垂线	zhong chui xian	282
+中点	zhong dian	281
+终点	zhong dian	268
+终端	zhong duan	267
+中国剩余定理	zhong guo sheng yu ding li	280
+中间变量	zhong jian bian liang	279
+中间结果	zhong jian jie guo	278
+中间数	zhong jian shu	277
+众数	zhong shu	265
+中位数	zhong wei shu	276
+中位线	zhong wei xian	11
+中线	zhong xian	275
+中项	zhong xiang	274
+重心	zhong xin	261
+中心	zhong xin	273
+中心点	zhong xin dian	272
+重心定理	zhong xin ding li	260
+中心对称	zhong xin dui chen	271
+中心对称图形	zhong xin dui chen tu xing	270
+中心投影	zhong xin tou ying	10
+重心坐标	zhong xin zuo biao	259
+中值定理	zhong zhi ding li	269
+周长	zhou chang	258
+轴对称	zhou dui chen	253
+轴对称图形	zhou dui chen tu xing	252
+周角	zhou jiao	257
+周期	zhou qi	256
+周期函数	zhou qi han shu	255
+周期性	zhou qi xing	254
+柱极坐标	zhu ji zuo biao	251
+主视图	zhu shi tu	8
+转置	zhuan zhi	250
+锥面	zhui mian	248
+追踪曲线	zhui zong qu xian	249
+准确度	zhun que du	247
+准确性	zhun que xing	246
+准线	zhun xian	245
+准线方程	zhun xian fang cheng	6
+自变量	zi bian liang	243
+子集	zi ji	244
+自然对数	zi ran dui shu	242
+自然对数的底	zi ran dui shu de di	5
+自然数	zi ran shu	241
+自然语言	zi ran yu yan	240
+综合法	zong he fa	239
+总计	zong ji	238
+总利润	zong li run	237
+总平方和	zong ping fang he	236
+总体	zong ti	235
+总体分布	zong ti fen bu	234
+纵轴	zong zhou	233
+纵坐标	zong zuo biao	232
+纵坐标轴	zong zuo biao zhou	231
+组合	zu he	229
+组合多面体	zu he duo mian ti	228
+组合方法	zu he fang fa	227
+组合数	zu he shu	226
+组合数学	zu he shu xue	225
+阻尼	zu ni	230
+最大	zui da	224
+最大公因数	zui da gong yin shu	223
+最大项	zui da xiang	222
+最大值	zui da zhi	221
+最短距离	zui duan ju li	220
+最短路问题	zui duan lu wen ti	219
+最佳	zui jia	218
+最佳逼近	zui jia bi jin	217
+最简分数	zui jian fen shu	216
+最简根式	zui jian gen shi	215
+最速降线	zui su jiang xian	214
+最小	zui xiao	213
+最小二乘法	zui xiao er cheng fa	212
+最小二乘估计	zui xiao er cheng gu ji	211
+最小公倍数	zui xiao gong bei shu	210
+最小解	zui xiao jie	209
+最小正周期	zui xiao zheng zhou qi	208
+最小值	zui xiao zhi	207
+最优化	zui you hua	206
+最优设计	zui you she ji	205
+最优条件	zui you tiao jian	204
+最优位置	zui you wei zhi	203
+最值	zui zhi	202
+左半开区间	zuo ban kai qu jian	201
+坐标	zuo biao	197
+坐标变换	zuo biao bian huan	196
+坐标法	zuo biao fa	2
+坐标几何学	zuo biao ji he xue	195
+坐标平面	zuo biao ping mian	194
+坐标系	zuo biao xi	193
+坐标线	zuo biao xian	1
+坐标轴	zuo biao zhou	192
+左端点	zuo duan dian	200
+左焦点	zuo jiao dian	4
+左视图	zuo shi tu	199
+作图题	zuo tu ti	198
+左右平移	zuo you ping yi	3

@@ -1,0 +1,64 @@
+# 词库名称: wangdi198547
+# 词库分类: 理工类
+# 词库描述: 市政工程专用
+# 词条样例: 混凝土浇筑、竖井、竖井提升土方、钢筋加工、钢模板
+# 解析词数: 57
+# 解析异常: 0
+
+超前小导管	chao qian xiao dao guan	6
+初衬	chu chen	32
+初级支护	chu ji zhi hu	30
+电力隧道	dian li sui dao	25
+二衬	er chen	31
+防水剂	fang shui ji	17
+防水卷材	fang shui juan cai	29
+改性沥青	gai xing li qing	4
+改性沥青砼	gai xing li qing tong	2
+改型水玻璃	gai xing shui bo li	5
+钢格栅	gang ge shan	46
+钢筋绑扎	gang jin bang za	56
+钢筋加工	gang jin jia gong	44
+钢模板	gang mu ban	42
+钢平台	gang ping tai	28
+钢网片	gang wang pian	45
+工程量	gong cheng liang	35
+工作面	gong zuo mian	23
+核心土	he xin tu	22
+混凝土浇筑	hun ning tu jiao zhu	55
+集水坑	ji shui keng	50
+见证记录	jian zheng ji lu	48
+井室	jing shi	26
+经纬仪	jing wei yi	39
+绝对标高	jue dui biao gao	14
+绝对高程	jue dui gao cheng	12
+沥青砼	li qing tong	3
+龙门架	long men jia	43
+马头门	ma tou men	47
+锚杆	mao gan	16
+锚喷	mao pen	20
+锚喷机	mao pen ji	19
+喷射混凝土	pen she hun ning tu	21
+平衡土方	ping heng tu fang	33
+洽商	qia shang	8
+洽商记录	qia shang ji lu	7
+球墨铸铁管	qiu mo zhu tie guan	41
+全站式经纬仪	quan zhan shi jing wei yi	37
+全站仪	quan zhan yi	40
+热力隧道	re li sui dao	24
+人孔	ren kong	27
+商品砼	shang pin tong	1
+伸缩缝	shen suo feng	15
+施工方案	shi gong fang an	9
+施工组织设计	shi gong zu zhi she ji	10
+竖井	shu jing	54
+竖井提升土方	shu jing ti sheng tu fang	53
+水准仪	shui zhun yi	38
+速凝剂	su ning ji	18
+土方	tu fang	34
+土方开挖	tu fang kai wa	57
+相对标高	xiang dui biao gao	13
+相对高程	xiang dui gao cheng	11
+小室	xiao shi	51
+隐蔽工程检查记录	yin bi gong cheng jian cha ji lu	52
+允许偏差	yun xu pian cha	36
+质量评定标准	zhi liang ping ding biao zhun	49

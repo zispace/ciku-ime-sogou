@@ -1,0 +1,86 @@
+# 词库名称: 化学工程与工艺名词
+# 词库分类: 理工类
+# 词库描述: 欢迎补充
+# 词条样例: 流体、反应釜、反应历程、旋转轴、旋转体
+# 解析词数: 79
+# 解析异常: 0
+
+操作	cao zuo	22
+柴油	chai you	11
+掺和	chan huo	54
+沉淀物	chen dian wu	75
+程序	cheng xu	37
+瓷器	ci qi	5
+滴定	di ding	40
+电路	dian lu	9
+动能	dong neng	44
+反应	fan ying	74
+反应动力学	fan ying dong li xue	73
+反应釜	fan ying fu	71
+反应历程	fan ying li cheng	66
+反应炉	fan ying lu	72
+反应器	fan ying qi	70
+反应热	fan ying re	69
+反应时间	fan ying shi jian	68
+反应塔	fan ying ta	67
+费用	fei yong	53
+分子	fen zi	47
+干燥	gan zao	14
+固体	gu ti	58
+光电	guang dian	39
+过程模拟	guo cheng mo ni	42
+过滤	guo lv	19
+过滤装置	guo lv zhuang zhi	18
+焓	han	45
+函数	han shu	60
+函数方程	han shu fang cheng	59
+化肥	hua fei	2
+化合物	hua he wu	41
+化纤	hua xian	1
+混合	hun he	55
+混合物	hun he wu	48
+机床	ji chuang	61
+搅拌	jiao ban	56
+结晶	jie jing	16
+晶体	jing ti	15
+炼油厂	lian you chang	3
+流量	liu liang	33
+流体	liu ti	77
+煤油	mei you	10
+模拟	mo ni	36
+能量衡算	neng liang heng suan	6
+浓度	nong du	34
+配方	pei fang	57
+汽油	qi you	12
+炔环烷烃	que huan wan ting	23
+弱酸	ruo suan	46
+生成物	sheng cheng wu	50
+势能	shi neng	43
+实验室	shi yan shi	32
+输送装置	shu song zhuang zhi	21
+水蒸气	shui zheng qi	29
+塑料	su liao	0
+烷	wan	28
+烷基	wan ji	27
+烷烃	wan ting	26
+稳定	wen ding	52
+无机化学	wu ji hua xue	63
+物料	wu liao	8
+物料衡算	wu liao heng suan	7
+烯键	xi jian	24
+吸收塔	xi shou ta	13
+烯烃	xi ting	25
+形成物	xing cheng wu	51
+旋转体	xuan zhuan ti	64
+旋转轴	xuan zhuan zhou	65
+压强	ya qiang	35
+药品	yao pin	30
+药物	yao wu	31
+液态	ye tai	79
+液体	ye ti	78
+液相	ye xiang	76
+仪器	yi qi	38
+乙烯	yi xi	4
+有机化学	you ji hua xue	62
+蒸发	zheng fa	17
+重力	zhong li	49

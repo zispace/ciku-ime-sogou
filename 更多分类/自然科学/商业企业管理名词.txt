@@ -1,0 +1,83 @@
+# 词库名称: 商业企业管理名词
+# 词库分类: 理工类
+# 词库描述: 商业企业管理名词
+# 词条样例: 商业企业管理过程、商业企业素质、商品目录、商品经营结构、商品采购方式
+# 解析词数: 76
+# 解析异常: 0
+
+储存保销	chu cun bao xiao	50
+定员定编	ding yuan ding bian	5
+分区产销平衡合理运输	fen qu chan xiao ping heng he li yun shu	41
+服务质量规范	fu wu zhi liang gui fan	47
+供应会议	gong ying hui yi	60
+柜组核算	gui zu he suan	15
+简易核算	jian yi he suan	14
+经营管理素质	jing ying guan li su zhi	69
+联购分销	lian gou fen xiao	56
+联营联销	lian ying lian xiao	57
+零售企业进货业务管理	ling shou qi ye jin huo ye wu guan li	54
+门市批发	men shi pi fa	58
+农副产品采购业务管理	nong fu chan pin cai gou ye wu guan li	55
+前店后厂	qian dian hou chang	49
+勤进快销	qin jin kuai xiao	51
+人员素质	ren yuan su zhi	71
+入库验收制	ru ku yan shou zhi	25
+上班形式	shang ban xing shi	4
+商品不合理运输	shang pin bu he li yun shu	42
+商品采购方式	shang pin cai gou fang shi	63
+商品采购渠道	shang pin cai gou qu dao	62
+商品采购业务管理	shang pin cai gou ye wu guan li	64
+商品出库	shang pin chu ku	22
+商品发货	shang pin fa huo	21
+商品发运	shang pin fa yun	34
+商品合理运输	shang pin he li yun shu	43
+商品货源渠道	shang pin huo yuan qu dao	61
+商品检验证书	shang pin jian yan zheng shu	29
+商品经营结构	shang pin jing ying jie gou	66
+商品经营设备	shang pin jing ying she bei	65
+商品库存控制	shang pin ku cun kong zhi	23
+商品目录	shang pin mu lu	67
+商品入库	shang pin ru ku	27
+商品验收	shang pin yan shou	26
+商品运输方式	shang pin yun shu fang shi	44
+商品运输管理	shang pin yun shu guan li	45
+商品运输事故	shang pin yun shu shi gu	32
+商品在库保管	shang pin zai ku bao guan	24
+商品中转	shang pin zhong zhuan	33
+商业仓库	shang ye cang ku	28
+商业库存业务管理	shang ye ku cun ye wu guan li	30
+商业劳动保护	shang ye lao dong bao hu	6
+商业劳动定额	shang ye lao dong ding e	10
+商业劳动纪律	shang ye lao dong ji lv	7
+商业劳动竞赛	shang ye lao dong jing sai	8
+商业劳动效率	shang ye lao dong xiao lv	9
+商业劳动组织	shang ye lao dong zu zhi	11
+商业企业财务分析	shang ye qi ye cai wu fen xi	13
+商业企业费用管理	shang ye qi ye fei yong guan li	17
+商业企业管理	shang ye qi ye guan li	76
+商业企业管理过程	shang ye qi ye guan li guo cheng	75
+商业企业管理客体	shang ye qi ye guan li ke ti	74
+商业企业管理主体	shang ye qi ye guan li zhu ti	73
+商业企业活力	shang ye qi ye huo li	68
+商业企业劳动管理	shang ye qi ye lao dong guan li	12
+商业企业利润管理	shang ye qi ye li run guan li	16
+商业企业全面质量管理	shang ye qi ye quan mian zhi liang guan li	46
+商业企业人事管理	shang ye qi ye ren shi guan li	3
+商业企业素质	shang ye qi ye su zhi	72
+商业企业资金管理	shang ye qi ye zi jin guan li	18
+商业企业自有运输工具	shang ye qi ye zi you yun shu gong ju	31
+商业职工	shang ye zhi gong	2
+售货规程	shou huo gui cheng	48
+四就直拨运输	si jiu zhi bo yun shu	38
+送货制	song huo zhi	20
+提货制	ti huo zhi	19
+图上作业法	tu shang zuo ye fa	35
+物质技术设备素质	wu zhi ji shu she bei su zhi	70
+物资交流会	wu zi jiao liu hui	59
+一条龙运输	yi tiao long yun shu	36
+以销定进	yi xiao ding jin	53
+以需定购	yi xu ding gou	52
+直达运输	zhi da yun shu	40
+职工培训	zhi gong pei xun	1
+直线运输	zhi xian yun shu	39
+中转运输	zhong zhuan yun shu	37

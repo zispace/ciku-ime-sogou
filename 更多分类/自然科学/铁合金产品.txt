@@ -1,0 +1,79 @@
+# 词库名称: 铁合金产品
+# 词库分类: 理工类
+# 词库描述: 铁合金产品目录
+# 词条样例: 铝铁、锰铝铁、包芯线、硅锰、金属锰、锰化工
+# 解析词数: 72
+# 解析异常: 0
+
+包芯线	bao xin xian	64
+氮化铬铁	dan hua ge tie	52
+多元	duo yuan	22
+钒铁	fan tie	47
+钒原料	fan yuan liao	44
+废钛料	fei tai liao	25
+富锰渣	fu meng zha	56
+钢芯铝	gang xin lv	65
+铬矿	ge kuang	50
+铬铁	ge tie	53
+铬盐	ge yan	48
+硅钡	gui bei	66
+硅钡钙	gui bei gai	70
+硅钙	gui gai	21
+硅铬	gui ge	49
+硅铝钡	gui lv bei	72
+硅铝钡钙	gui lv bei gai	69
+硅铝钡钙锶锰	gui lv bei gai si meng	60
+硅铝铁	gui lv tie	71
+硅锰	gui meng	63
+硅铁	gui tie	62
+海绵钛	hai mian tai	27
+金红石	jin hong shi	29
+金属铬	jin shu ge	51
+金属硅	jin shu gui	54
+金属镁	jin shu mei	14
+金属锰	jin shu meng	58
+磷矿	lin kuang	7
+磷铁	lin tie	8
+铝铁	lv tie	68
+锰化工	meng hua gong	55
+锰矿	meng kuang	57
+锰铝铁	meng lv tie	67
+锰铁	meng tie	59
+钼化工	mu hua gong	40
+钼精矿	mu jing kuang	41
+钼深加工	mu shen jia gong	39
+钼铁	mu tie	43
+铌矿	ni kuang	9
+铌铁	ni tie	11
+镍矿	nie kuang	37
+镍铁	nie tie	38
+偏钒酸铵	pian fan suan an	45
+铅精矿	qian jing kuang	5
+铅锌	qian xin	6
+四氯化钛	si lv hua tai	24
+钛白粉	tai bai fen	23
+钛材	tai cai	26
+钛矿	tai kuang	30
+钛铁	tai tie	31
+钛渣	tai zha	28
+碳化硅	tan hua gui	61
+钽铌	tan ni	12
+铁精粉	tie jing fen	2
+铁矿	tie kuang	3
+铁矿石	tie kuang shi	1
+钨化工	wu hua gong	34
+钨金	wu jin	32
+钨精矿	wu jing kuang	35
+钨深加工	wu shen jia gong	33
+钨铁	wu tie	36
+五氧化二钒	wu yang hua er fan	46
+稀土	xi tu	20
+稀土硅	xi tu gui	18
+稀土化合物	xi tu hua he wu	16
+稀土金属	xi tu jin shu	15
+稀土矿	xi tu kuang	17
+稀土镁硅	xi tu mei gui	19
+锌精矿	xin jing kuang	4
+氧化钼	yang hua mu	42
+氧化铌	yang hua ni	10
+有色金属	you se jin shu	13

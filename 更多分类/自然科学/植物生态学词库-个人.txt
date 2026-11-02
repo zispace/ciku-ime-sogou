@@ -1,0 +1,6242 @@
+# 词库名称: 植物生态学词库-个人
+# 词库分类: 理工类
+# 词库描述: 个人在caf期间的一些记录
+# 词条样例: 阿姨、安定、安居、安全卫士、按顺序
+# 解析词数: 6235
+# 解析异常: 0
+
+阿姨	a yi	6235
+爱的	ai de	6234
+哀牢山	ai lao shan	6233
+矮林	ai lin	6232
+爱因斯坦	ai yin si tan	6231
+安定	an ding	6230
+俺家	an jia	6229
+安居	an ju	6228
+暗绿色	an lv se	6227
+安娜	an na	6226
+安排	an pai	6225
+安全	an quan	6224
+安全模式	an quan mo shi	6223
+安全卫士	an quan wei shi	6222
+暗示	an shi	6221
+安树青	an shu qing	6220
+按顺序	an shun xu	6219
+按说	an shuo	6218
+安慰	an wei	6217
+安稳	an wen	6216
+按照	an zhao	6215
+安装	an zhuang	6214
+安装盘	an zhuang pan	6213
+熬不过	ao bu guo	6212
+熬夜	ao ye	6211
+奥运	ao yun	6210
+巴布亚	ba bu ya	6209
+把持不住	ba chi bu zhu	6208
+八大处	ba da chu	6207
+把家还	ba jia hai	6206
+罢了	ba le	6205
+巴盟	ba meng	6204
+巴拿马	ba na ma	6203
+拔契	ba qi	6202
+巴森扎布	ba sen zha bu	6201
+霸王	ba wang	6200
+霸王岭	ba wang ling	6199
+巴西	ba xi	6198
+白搭	bai da	6197
+白点兰	bai dian lan	6196
+百度	bai du	6195
+拜读一下	bai du yi xia	6194
+百分比	bai fen bi	6193
+百分率	bai fen lv	6192
+百合莲子粥	bai he lian zi zhou	6191
+白花含笑	bai hua han xiao	6190
+柏金	bai jin	6189
+百科	bai ke	6188
+百科全书	bai ke quan shu	6187
+百年好合	bai nian hao he	6186
+白秋	bai qiu	6185
+百人计划	bai ren ji hua	6184
+白天	bai tian	6183
+百望山	bai wang shan	6182
+白云	bai yun	6181
+白纸	bai zhi	6180
+白椎	bai zhui	6179
+版本	ban ben	6178
+颁布	ban bu	6177
+板凳	ban deng	6176
+办法	ban fa	6175
+办法借	ban fa jie	6174
+拌饭	ban fan	6173
+半附生植物	ban fu sheng zhi wu	6172
+班干部	ban gan bu	6171
+半个卡	ban ge ka	6170
+板根	ban gen	6169
+办公	ban gong	6168
+办公室	ban gong shi	6167
+办公室吧	ban gong shi ba	6166
+办公桌	ban gong zhuo	6165
+办好了没有	ban hao le mei you	6164
+班级	ban ji	6163
+半寄生植物	ban ji sheng zhi wu	6162
+半径	ban jing	6161
+办理	ban li	6160
+班里	ban li	6159
+半落叶	ban luo ye	6158
+版纳	ban na	6157
+半那所	ban na suo	6156
+半年	ban nian	6155
+半年吧	ban nian ba	6154
+半年了	ban nian le	6153
+半球	ban qiu	6152
+半球形	ban qiu xing	6151
+半山腰	ban shan yao	6150
+办事	ban shi	6149
+搬宿舍	ban su she	6148
+班长	ban zhang	6147
+帮帮我了	bang bang wo le	6146
+帮帮小妹我	bang bang xiao mei wo	6145
+帮别人	bang bie ren	6144
+帮过	bang guo	6143
+帮忙	bang mang	6142
+帮你	bang ni	6141
+帮我	bang wo	6140
+帮助	bang zhu	6139
+包包	bao bao	6138
+宝宝	bao bao	6137
+报春	bao chun	6136
+保存	bao cun	6135
+暴风	bao feng	6134
+报告	bao gao	6133
+保管	bao guan	6132
+包含在	bao han zai	6131
+饱和	bao he	6130
+保护	bao hu	6129
+保护区	bao hu qu	6128
+保护身体	bao hu shen ti	6127
+保护生物学	bao hu sheng wu xue	6126
+保护研究	bao hu yan jiu	6125
+报价	bao jia	6124
+报价网	bao jia wang	6123
+包括	bao kuo	6122
+报了	bao le	6121
+暴露	bao lu	6120
+报名	bao ming	6119
+饱食终日	bao shi zhong ri	6117
+保守	bao shou	6116
+保亭榕	bao ting rong	6115
+包头	bao tou	6114
+保险	bao xian	6113
+报销	bao xiao	6112
+保修	bao xiu	6111
+保修卡	bao xiu ka	6110
+保障	bao zhang	6109
+报账	bao zhang	6108
+保重	bao zhong	6107
+孢子	bao zi	6106
+北大	bei da	6105
+北段	bei duan	6104
+被发现	bei fa xian	6103
+备份	bei fen	6102
+北宫门	bei gong men	6101
+被记录	bei ji lu	6100
+背景	bei jing	6098
+北京	bei jing	6099
+北京北京	bei jing bei jing	6097
+北京了没有	bei jing le mei you	6096
+北京人	bei jing ren	6095
+北京市	bei jing shi	6094
+北京四	bei jing si	6093
+北京住	bei jing zhu	6092
+被骗	bei pian	6091
+被讨论	bei tao lun	6090
+北纬	bei wei	6089
+备选取	bei xuan qu	6088
+被选择	bei xuan ze	6087
+北一	bei yi	6086
+备用	bei yong	6085
+北缘	bei yuan	6084
+备注	bei zhu	6083
+备注名	bei zhu ming	6082
+被子植物	bei zi zhi wu	6081
+本本	ben ben	6080
+本不	ben bu	6079
+本地	ben di	6078
+本方法	ben fang fa	6077
+本科	ben ke	6076
+本来	ben lai	6075
+本人	ben ren	6074
+本省	ben sheng	6073
+本文	ben wen	6072
+本县	ben xian	6071
+本月	ben yue	6070
+本周六周日	ben zhou liu zhou ri	6069
+比啊	bi a	6068
+笔记本	bi ji ben	6067
+比较	bi jiao	6066
+比骄傲	bi jiao ao	6065
+比较多	bi jiao duo	6064
+比较而言	bi jiao er yan	6063
+比较哈	bi jiao ha	6062
+比较好	bi jiao hao	6061
+比较能	bi jiao neng	6060
+比较普遍	bi jiao pu bian	6059
+逼近高校	bi jin gao xiao	6058
+毕竟	bi jing	6057
+比例	bi li	6056
+比率	bi lv	6055
+避免	bi mian	6054
+笔名	bi ming	6053
+逼你	bi ni	6051
+比你	bi ni	6052
+比起	bi qi	6050
+比起这个来	bi qi zhe ge lai	6049
+比钱	bi qian	6048
+比如	bi ru	6047
+比我	bi wo	6046
+比我们	bi wo men	6045
+必须	bi xu	6044
+必要	bi yao	6043
+必要性	bi yao xing	6042
+毕业	bi ye	6041
+毕业的	bi ye de	6040
+毕业的时候	bi ye de shi hou	6039
+毕业了	bi ye le	6038
+毕业论文	bi ye lun wen	6037
+毕业生	bi ye sheng	6036
+毕业证	bi ye zheng	6035
+逼着	bi zhe	6034
+变成	bian cheng	6033
+变成了	bian cheng le	6032
+变得	bian de	6031
+变更	bian geng	6030
+编号	bian hao	6029
+变好一点了	bian hao yi dian le	6028
+变化	bian hua	6027
+变化来	bian hua lai	6026
+编辑	bian ji	6025
+编辑部	bian ji bu	6024
+变冷了	bian leng liao	6023
+辨认	bian ren	6022
+编委	bian wei	6021
+编写	bian xie	6020
+编写的	bian xie de	6019
+变型	bian xing	6018
+编译	bian yi	6017
+边缘	bian yuan	6016
+标本	biao ben	6015
+表表心意	biao biao xin yi	6014
+表达	biao da	6013
+表面	biao mian	6012
+表面积	biao mian ji	6011
+表皮	biao pi	6010
+表示	biao shi	6009
+表现	biao xian	6008
+标志	biao zhi	6007
+标注一下	biao zhu yi xia	6006
+标准版	biao zhun ban	6005
+标准的	biao zhun de	6004
+别的	bie de	6003
+别的方法	bie de fang fa	6002
+别的图书馆	bie de tu shu guan	6001
+别发了	bie fa le	6000
+别见外	bie jian wai	5999
+憋了	bie le	5998
+别名	bie ming	5997
+别人	bie ren	5996
+别省着	bie sheng zhe	5995
+别忘了	bie wang le	5994
+别泄气	bie xie qi	5993
+别有用心	bie you yong xin	5992
+别着急	bie zhao ji	5991
+别找了	bie zhao le	5990
+别传了	bie zhuan le	5989
+宾馆	bin guan	5988
+冰纯	bing chun	5987
+并获	bing huo	5986
+并结合	bing jie he	5985
+并且	bing qie	5984
+波波	bo bo	5983
+博尔	bo er	5982
+波尔	bo er	5981
+薄荷茶	bo he cha	5980
+博客	bo ke	5979
+玻璃	bo li	5978
+剥皮	bo pi	6118
+剥去	bo qu	5977
+波生	bo sheng	5976
+博士	bo shi	5975
+博士生	bo shi sheng	5974
+播种啊	bo zhong a	5973
+不安于	bu an yu	5972
+不变	bu bian	5971
+不成功	bu cheng gong	5970
+补充	bu chong	5969
+补充哦	bu chong o	5968
+不愁嫁	bu chou jia	5967
+不出国	bu chu guo	5966
+不出来	bu chu lai	5965
+不从	bu cong	5964
+不粗	bu cu	5963
+不错	bu cuo	5962
+不错啊	bu cuo a	5961
+不错吧	bu cuo ba	5960
+不错了	bu cuo le	5959
+不大	bu da	5958
+不大不小	bu da bu xiao	5957
+不大可能	bu da ke neng	5956
+不耽误	bu dan wu	5955
+不到啊	bu dao a	5954
+不到饶你了	bu dao rao ni le	5953
+不得人心	bu de ren xin	5952
+不懂	bu dong	5951
+不懂得	bu dong de	5950
+不多	bu duo	5949
+不发	bu fa	5948
+不方便	bu fang bian	5947
+部分	bu fen	5946
+不分了	bu fen le	5945
+不符合	bu fu he	5944
+不干活	bu gan huo	5943
+不敢去	bu gan qu	5942
+不搞	bu gao	5941
+不够	bu gou	5940
+不顾	bu gu	5939
+不管	bu guan	5938
+不关心	bu guan xin	5937
+不贵	bu gui	5936
+不过	bu guo	5935
+不过很久不来了	bu guo hen jiu bu lai le	5934
+不过就	bu guo jiu	5933
+不过快	bu guo kuai	5932
+不过偶	bu guo ou	5931
+不好	bu hao	5930
+不好啊	bu hao a	5929
+不好好哦啊	bu hao hao o a	5928
+不好讲	bu hao jiang	5927
+不好讲话	bu hao jiang hua	5926
+不好进	bu hao jin	5925
+不好哦	bu hao o	5924
+不好说	bu hao shuo	5923
+不好意思	bu hao yi si	5922
+不好找	bu hao zhao	5921
+不和	bu he	5920
+不和你聊天	bu he ni liao tian	5919
+不合适	bu he shi	5918
+不很	bu hen	5917
+不很辛苦	bu hen xin ku	5916
+不花	bu hua	5915
+不会	bu hui	5914
+不会吧	bu hui ba	5913
+不会加	bu hui jia	5912
+不会有问题	bu hui you wen ti	5911
+不会这么快	bu hui zhe me kuai	5910
+不积极不	bu ji ji bu	5909
+不见	bu jian	5908
+不见了	bu jian le	5907
+不接受	bu jie shou	5906
+不借助	bu jie zhu	5905
+不仅	bu jin	5904
+不经常	bu jing chang	5903
+不考虑	bu kao lv	5902
+不可	bu ke	5901
+不可能	bu ke neng	5900
+不客气	bu ke qi	5899
+不来	bu lai	5898
+不老	bu lao	5897
+不理	bu li	5895
+不理不睬	bu li bu cai	5894
+不理你了	bu li ni le	5893
+不了	bu liao	5896
+不了解	bu liao jie	5892
+不论	bu lun	5891
+不满	bu man	5890
+不忙的	bu mang de	5889
+不忙着结婚	bu mang zhe jie hun	5888
+部门	bu men	5887
+不能	bu neng	5886
+不能下载	bu neng xia zai	5885
+不怕	bu pa	5884
+不切实际	bu qie shi ji	5883
+不清楚	bu qing chu	5882
+不去	bu qu	5881
+不确定	bu que ding	5880
+不然	bu ran	5879
+不让	bu rang	5878
+不让去	bu rang qu	5877
+不热	bu re	5876
+不认识	bu ren shi	5875
+不如	bu ru	5874
+不上	bu shang	5873
+不上课	bu shang ke	5872
+不上了	bu shang le	5871
+不上树	bu shang shu	5870
+不少	bu shao	5869
+不少的人	bu shao de ren	5868
+不生病	bu sheng bing	5867
+不是	bu shi	5866
+不受限制	bu shou xian zhi	5865
+不睡	bu shui	5864
+不说	bu shuo	5863
+不送	bu song	5862
+不随着	bu sui zhe	5861
+不太	bu tai	5860
+不太常用	bu tai chang yong	5859
+不太懂	bu tai dong	5858
+不太懂这个	bu tai dong zhe ge	5857
+不太方便	bu tai fang bian	5856
+不太好	bu tai hao	5855
+不太困	bu tai kun	5854
+不太了解	bu tai liao jie	5853
+不太忙	bu tai mang	5852
+不太清楚	bu tai qing chu	5851
+不太习惯	bu tai xi guan	5850
+不太像	bu tai xiang	5849
+不太远	bu tai yuan	5848
+不太准确	bu tai zhun que	5847
+不通	bu tong	5845
+不同	bu tong	5846
+不同的	bu tong de	5844
+不同的学习	bu tong de xue xi	5843
+不同样地	bu tong yang de	5842
+部位	bu wei	5841
+不为	bu wei	5840
+不像	bu xiang	5839
+不想	bu xiang	5838
+不想开通了	bu xiang kai tong le	5837
+不像我	bu xiang wo	5836
+不小	bu xiao	5835
+不行	bu xing	5834
+不行了	bu xing le	5833
+不需要	bu xu yao	5832
+不雅	bu ya	5831
+不严重	bu yan zhong	5830
+不要	bu yao	5829
+不要紧	bu yao jin	5828
+不要客气	bu yao ke qi	5827
+不要老想	bu yao lao xiang	5826
+不易	bu yi	5825
+不一定	bu yi ding	5824
+不移去	bu yi qu	5823
+不一样	bu yi yang	5822
+不用	bu yong	5821
+不用退	bu yong tui	5820
+不予考虑	bu yu kao lv	5819
+不预约	bu yu yue	5818
+不远	bu yuan	5817
+不再	bu zai	5816
+不在的话	bu zai de hua	5815
+不在家	bu zai jia	5814
+不在一起	bu zai yi qi	5813
+不着急	bu zhao ji	5812
+不着急了	bu zhao ji le	5811
+不知	bu zhi	5810
+不知熬	bu zhi ao	5809
+不知道	bu zhi dao	5808
+不知道时候	bu zhi dao shi hou	5807
+不知你的芳名	bu zhi ni de fang ming	5806
+步骤	bu zhou	5805
+不准确	bu zhun que	5804
+不足	bu zu	5803
+不做	bu zuo	5802
+才不至于	cai bu zhi yu	5801
+菜单	cai dan	5799
+采点	cai dian	5798
+才好	cai hao	5797
+彩虹	cai hong	5796
+才会	cai hui	5795
+才可以	cai ke yi	5794
+踩了	cai le	5793
+采了点	cai le dian	5792
+材料	cai liao	5791
+才能	cai neng	5790
+才能出来	cai neng chu lai	5789
+才你哦个	cai ni o ge	5788
+才气	cai qi	5787
+材性	cai xing	5786
+采样	cai yang	5785
+采一点	cai yi dian	5800
+采一些	cai yi xie	5784
+采用	cai yong	5783
+参见	can jian	5782
+参考	can kao	5781
+参谋	can mou	5780
+参数及	can shu ji	5779
+草本	cao ben	5778
+草本层	cao ben ceng	5777
+草本植物	cao ben zhi wu	5776
+曹操	cao cao	5775
+草果	cao guo	5774
+曹洪	cao hong	5773
+曹同	cao tong	5772
+曹县	cao xian	5771
+曹艳丽	cao yan li	5770
+操作	cao zuo	5769
+测度方法	ce du fang fa	5768
+测量	ce liang	5767
+测量树木	ce liang shu mu	5766
+侧枝	ce zhi	5765
+层次	ceng ci	5764
+层面	ceng mian	5763
+查案	cha an	5762
+差别	cha bie	5761
+差不多	cha bu duo	5760
+叉处	cha chu	5759
+查到	cha dao	5758
+查点资料	cha dian zi liao	5757
+差额	cha e	5756
+差个	cha ge	5755
+查个东西	cha ge dong xi	5754
+查个文献	cha ge wen xian	5753
+差距	cha ju	5752
+查看	cha kan	5751
+查看了一下	cha kan le yi xia	5750
+查收	cha shou	5749
+查询	cha xun	5748
+差异	cha yi	5747
+查一下	cha yi xia	5746
+查阅	cha yue	5745
+查找	cha zhao	5744
+查找一些	cha zhao yi xie	5743
+查资料	cha zi liao	5742
+缠满	chan man	5741
+产品	chan pin	5740
+产权	chan quan	5739
+产生	chan sheng	5738
+长包	chang bao	5737
+长苞毛兰	chang bao mao lan	5736
+长臂猿	chang bi yuan	5735
+长边	chang bian	5734
+长的	chang de	548
+长度	chang du	5732
+长方形	chang fang xing	5731
+长方形的	chang fang xing de	5730
+常和老婆	chang he lao po	5729
+长厚条蕨	chang hou tiao jue	5728
+长花	chang hua	5727
+常见	chang jian	5726
+常见种	chang jian zhong	5725
+长江	chang jiang	5723
+昌江	chang jiang	5724
+昌江县	chang jiang xian	5722
+长茎	chang jing	5721
+长茎卷	chang jing juan	5720
+长茎卷瓣兰	chang jing juan ban lan	5719
+常联系	chang lian xi	5718
+常绿	chang lv	5717
+常绿林	chang lv lin	5716
+长期	chang qi	5715
+常去看看	chang qu kan kan	5714
+长沙	chang sha	5733
+尝试	chang shi	5713
+常识	chang shi	5712
+长提案不能	chang ti an bu neng	5711
+长条蕨	chang tiao jue	5710
+长些	chang xie	5709
+长一段一点	chang yi duan yi dian	535
+常用	chang yong	5707
+常用的	chang yong de	5706
+长圆形	chang yuan xing	534
+炒菜	chao cai	5705
+超过	chao guo	5704
+朝核	chao he	5703
+超级	chao ji	5702
+超级玛丽	chao ji ma li	5701
+超级小	chao ji xiao	5700
+吵架	chao jia	5699
+超前	chao qian	5698
+潮湿	chao shi	5697
+朝鲜	chao xian	5696
+朝向	chao xiang	5695
+超星	chao xing	5694
+朝阳	chao yang	5693
+朝阳医院	chao yang yi yuan	5692
+车轮	che lun	5691
+陈高	chen gao	5690
+陈高了	chen gao le	5689
+陈红	chen hong	5688
+陈强	chen qiang	5687
+陈庆	chen qing	5686
+成丛	cheng cong	5685
+成都	cheng du	5684
+程度	cheng du	5683
+成功	cheng gong	5682
+成功的	cheng gong de	5681
+称号	cheng hao	5680
+称呼	cheng hu	5679
+橙花	cheng hua	5678
+橙花球兰	cheng hua qiu lan	5677
+乘积	cheng ji	5676
+成绩	cheng ji	5675
+成绩单	cheng ji dan	5674
+称其	cheng qi	5673
+成人之美	cheng ren zhi mei	5672
+橙色八月	cheng se ba yue	5671
+城市	cheng shi	5670
+城市的话	cheng shi de hua	5669
+称湿重	cheng shi zhong	5668
+成熟	cheng shu	5667
+成团	cheng tuan	5666
+成为	cheng wei	5665
+称为	cheng wei	5664
+呈现	cheng xian	5663
+程序	cheng xu	5662
+成员	cheng yuan	5661
+成员之间	cheng yuan zhi jian	5660
+成长叶	cheng zhang ye	5659
+称之为	cheng zhi wei	5658
+称重	cheng zhong	5657
+吃饱了	chi bao le	5656
+迟迟	chi chi	5655
+尺寸	chi cun	5653
+吃的	chi de	5652
+吃顿饭	chi dun fan	5651
+吃法	chi fa	5650
+吃饭	chi fan	5649
+吃饭的	chi fan de	5648
+吃饭了	chi fan le	5647
+吃饭去吧	chi fan qu ba	5646
+吃个饭	chi ge fan	5645
+吃过饭	chi guo fan	5644
+吃过饭了	chi guo fan le	5643
+吃亏	chi kui	5642
+吃冷饭	chi leng fan	5641
+吃你们一顿	chi ni men yi dun	5640
+吃去吧	chi qu ba	5639
+吃人	chi ren	5638
+持水量	chi shui liang	5637
+持续	chi xu	5636
+吃粽子	chi zong zi	5635
+吃粽子没有	chi zong zi mei you	5634
+冲动	chong dong	5633
+充分	chong fen	5632
+重逢	chong feng	5631
+重复	chong fu	5630
+冲过	chong guo	5629
+冲过没哟	chong guo mei yo	5628
+冲过没有	chong guo mei you	5627
+充话费	chong hua fei	5626
+重命名	chong ming ming	5625
+重启	chong qi	5624
+冲突	chong tu	5623
+重新	chong xin	5622
+充值	chong zhi	5621
+重装	chong zhuang	5620
+瞅瞅	chou chou	5619
+臭美	chou mei	5618
+出版	chu ban	5617
+出版了	chu ban le	5616
+出版社	chu ban she	5615
+初步研究	chu bu yan jiu	5614
+出差	chu chai	5613
+出差的话	chu chai de hua	5612
+出的什么题目	chu de shen me ti mu	5611
+除非	chu fei	5610
+出个	chu ge	5609
+出国	chu guo	5608
+出国了	chu guo le	5607
+初级	chu ji	5606
+出口	chu kou	5605
+出啦	chu la	5604
+出来	chu lai	5603
+除了	chu le	5601
+处了	chu le	5602
+处理	chu li	5600
+初恋	chu lian	5599
+出钱	chu qian	5598
+出去	chu qu	5597
+出去闯	chu qu chuang	5596
+出去了	chu qu le	5595
+出去一次	chu qu yi ci	5594
+出席	chu xi	5593
+初夏	chu xia	5592
+出现	chu xian	5591
+出现的	chu xian de	5590
+出野外	chu ye wai	5589
+串案	chuan an	5588
+穿不过去	chuan bu guo qu	5587
+川大	chuan da	5586
+传粉	chuan fen	5585
+传给	chuan gei	5584
+传给你	chuan gei ni	5583
+传给我	chuan gei wo	5582
+传过来	chuan guo lai	5581
+传过来吧	chuan guo lai ba	5580
+传来	chuan lai	5579
+川妹子	chuan mei zi	5578
+穿暖了	chuan nuan le	5577
+传奇	chuan qi	5576
+传输	chuan shu	5575
+传统	chuan tong	5574
+传统强项	chuan tong qiang xiang	5573
+穿透性	chuan tou xing	5572
+传完	chuan wan	5571
+传完以后	chuan wan yi hou	5570
+穿衣	chuan yi	5569
+传照片给你	chuan zhao pian gei ni	5568
+闯劲	chuang jin	5567
+创刊	chuang kan	5566
+窗外事	chuang wai shi	5565
+创新	chuang xin	5564
+创意	chuang yi	5563
+吹风机	chui feng ji	5562
+吹牛	chui niu	5561
+垂直	chui zhi	5560
+唇膏	chun gao	5559
+春节	chun jie	5558
+纯净水	chun jing shui	5557
+春天	chun tian	5556
+茨坝	ci ba	5555
+词霸	ci ba	5554
+此方法	ci fang fa	5553
+次级	ci ji	5552
+词句	ci ju	5551
+词库	ci ku	5550
+次数	ci shu	5549
+词条	ci tiao	5548
+此外	ci wai	5547
+次优势种	ci you shi zhong	5546
+词语	ci yu	5545
+从而	cong er	5543
+丛花	cong hua	5542
+丛花禾	cong hua he	5541
+丛花卉	cong hua hui	5544
+丛花灰木	cong hua hui mu	5540
+丛花山矾	cong hua shan fan	5539
+从来	cong lai	5538
+从来没有	cong lai mei you	5537
+聪明	cong ming	5536
+从哪儿	cong na er	5535
+从事	cong shi	5534
+粗糙	cu cao	5533
+促进	cu jin	5532
+粗脉	cu mai	5531
+粗脉桂	cu mai gui	5530
+粗脉樟	cu mai zhang	5529
+催的	cui de	5528
+催得紧	cui de jin	5527
+催了一下	cui le yi xia	5526
+催着	cui zhe	5525
+存留	cun liu	5524
+存疑	cun yi	5523
+存一下	cun yi xia	5522
+存在	cun zai	5521
+错过	cuo guo	5520
+搓脸	cuo lian	5519
+错误	cuo wu	5518
+答案	da an	5517
+大宝	da bao	5516
+答辩	da bian	5515
+大辩论	da bian lun	5514
+打波波	da bo bo	5513
+达不到	da bu dao	5512
+大部分	da bu fen	5511
+打不开	da bu kai	5510
+打不开了	da bu kai le	5509
+达到了	da dao le	5508
+大得很	da de hen	5507
+大的学校	da de xue xiao	5506
+大地	da di	5505
+打电话	da dian hua	5504
+打电话给你	da dian hua gei ni	5503
+大多不管用	da duo bu guan yong	5502
+打多了	da duo le	5501
+大多数	da duo shu	5500
+大二寸	da er cun	5499
+大法	da fa	5498
+打发一下	da fa yi xia	5497
+打分	da fen	5496
+打个电话	da ge dian hua	5495
+打个骚扰	da ge sao rao	5494
+打给你	da gei ni	5493
+大管家	da guan jia	5492
+大广场	da guang chang	5491
+大果	da guo	5490
+打过来	da guo lai	5489
+大海	da hai	5488
+大灰狼	da hui lang	5487
+大戟科	da ji ke	5486
+大家	da jia	5485
+大家好	da jia hao	5484
+大家好哦	da jia hao o	5483
+大劫案	da jie an	5482
+大姐叫	da jie jiao	5481
+打开	da kai	5480
+打开就关闭	da kai jiu guan bi	5479
+大款	da kuan	5478
+达赖喇嘛	da lai la ma	5477
+打篮球的	da lan qiu de	5476
+打了	da le	5475
+打了好一会	da le hao yi hui	5474
+打了一下	da le yi xia	5473
+打理	da li	5472
+大理学院	da li xue yuan	5471
+大力支持	da li zhi chi	5470
+大量	da liang	5469
+大美女	da mei nv	5468
+大米饭	da mi fan	5467
+大面积	da mian ji	5466
+大明宫	da ming gong	5465
+大气	da qi	5464
+大企业	da qi ye	5463
+大缺憾	da que han	5462
+打扰	da rao	5461
+大厦	da sha	5460
+搭讪	da shan	5459
+大叔	da shu	5458
+打算	da suan	5457
+大体相同	da ti xiang tong	5456
+打听	da ting	5455
+打听了	da ting le	5454
+大同	da tong	5453
+大团	da tuan	5452
+大小	da xiao	5451
+打消	da xiao	5450
+大型	da xing	5449
+大学	da xue	5448
+大学毕业	da xue bi ye	5447
+大学里	da xue li	5446
+大洋洲	da yang zhou	5445
+大叶	da ye	5444
+打一下	da yi xia	5443
+打印	da yin	5442
+打印出来	da yin chu lai	5441
+打印此文件	da yin ci wen jian	5440
+打印后	da yin hou	5439
+打印机	da yin ji	5438
+打印一份吧	da yin yi fen ba	5437
+打游戏	da you xi	5436
+大于	da yu	5435
+大约	da yue	5434
+大炸弹	da zha dan	5433
+打招呼	da zhao hu	5432
+打着字	da zhe zi	5431
+大致	da zhi	5430
+大众	da zhong	5429
+打字	da zi	5428
+代表	dai biao	5427
+代表了	dai biao le	5426
+代表团	dai biao tuan	5425
+代表性	dai biao xing	5424
+代表性的	dai biao xing de	5423
+待过	dai guo	5422
+带过来吧	dai guo lai ba	5421
+带过去吧	dai guo qu ba	5420
+待会	dai hui	5419
+代理	dai li	5418
+代理上网	dai li shang wang	5417
+带票	dai piao	5416
+代谢	dai xie	5415
+呆一会	dai yi hui	5414
+待遇	dai yu	5413
+带着	dai zhe	5412
+带着笔记本	dai zhe bi ji ben	5411
+带状瓶儿小草	dai zhuang ping er xiao cao	5410
+袋子	dai zi	5409
+蛋白质	dan bai zhi	5408
+单机版	dan ji ban	5407
+但见	dan jian	5406
+单间	dan jian	5405
+单棵树	dan ke shu	5404
+单木	dan mu	5403
+但如果哦	dan ru guo o	5402
+单绳攀爬	dan sheng pan pa	5401
+但是	dan shi	5400
+但它是有女朋友的	dan ta shi you nv peng you de	5399
+单位	dan wei	5398
+单位的	dan wei de	5397
+但威尔	dan wei er	5396
+单位面积	dan wei mian ji	5395
+单位是	dan wei shi	5394
+耽误	dan wu	5393
+单行本	dan xing ben	5392
+单因素	dan yin su	5391
+单元	dan yuan	5390
+单元格	dan yuan ge	5389
+单种	dan zhong	5388
+单子叶	dan zi ye	5387
+档案	dang an	5386
+档次	dang ci	5385
+当当	dang dang	5384
+当当网	dang dang wang	5383
+当地	dang di	5382
+当地补充	dang di bu chong	5381
+当地人	dang di ren	5380
+当官	dang guan	5379
+当然	dang ran	5378
+当时	dang shi	5377
+当学生呢	dang xue sheng ne	5376
+党员	dang yuan	5375
+到不到	dao bu dao	5374
+到处	dao chu	5373
+到底	dao di	5372
+到家	dao jia	5371
+到了再说	dao le zai shuo	5370
+道理	dao li	5369
+倒木	dao mu	5368
+导入	dao ru	5367
+倒是	dao shi	5366
+导师	dao shi	5365
+到时候	dao shi hou	5364
+到时候再说	dao shi hou zai shuo	5363
+到手	dao shou	5362
+到一块	dao yi kuai	5361
+岛屿	dao yu	5360
+到账	dao zhang	5359
+的吧	de ba	5358
+的不能	de bu neng	5357
+得出	de chu	5356
+的房间阿拉丁方点击放大缴费额如日俄方的房间日日看老师	de fang jian a la ding fang dian ji fang da jiao fei e ru ri e fang de fang jian ri ri kan lao shi	5355
+得分一个	de fen yi ge	5354
+的高度	de gao du	5353
+的股份	de gu fen	5352
+德国	de guo	5351
+的过程	de guo cheng	5350
+得好	de hao	5349
+得好好	de hao hao	5348
+的话	de hua	5347
+的机会	de ji hui	5346
+的考公务员	de kao gong wu yuan	5344
+的科学	de ke xue	5343
+得了	de liao	5342
+得了当然好	de liao dang ran hao	5341
+的那个	de na ge	5340
+的那片	de na pian	5339
+的哦	de o	5338
+的什么	de shen me	5336
+的是	de shi	5335
+的时候	de shi hou	5334
+的缩写	de suo xie	5333
+得天独厚	de tian du hou	5332
+的写出来	de xie chu lai	5331
+的学生	de xue sheng	5330
+得以确认	de yi que ren	5329
+的邮件	de you jian	5328
+得找个	de zhao ge	5327
+得看看	dei kan kan	5345
+等到	deng dao	5326
+等等	deng deng	5325
+等会	deng hui	5324
+等会再和	deng hui zai he	5323
+登记	deng ji	5322
+等级	deng ji	5321
+登记照	deng ji zhao	5320
+登陆	deng lu	5319
+登陆不上了	deng lu bu shang le	5318
+登录器	deng lu qi	5317
+等一下	deng yi xia	5316
+等着	deng zhe	5315
+地表	di biao	5314
+低的	di de	5313
+低等植物	di deng zhi wu	5312
+低地	di di	5311
+弟弟	di di	5310
+低地雨林	di di yu lin	5309
+第二	di er	5308
+第二版	di er ban	5307
+第二笔	di er bi	5306
+第二册	di er ce	5305
+第二个	di er ge	5304
+第二故乡	di er gu xiang	5303
+第二届	di er jie	5302
+第二页	di er ye	5301
+第二种	di er zhong	5300
+地方	di fang	5299
+地方时	di fang shi	5298
+低干区	di gan qu	5297
+递减	di jian	5296
+第九季	di jiu ji	5295
+地理	di li	5294
+地理学	di li xue	5293
+低密度种	di mi du zhong	5292
+地面	di mian	5291
+地面接近	di mian jie jin	5290
+地区	di qu	5289
+地区研究的	di qu yan jiu de	5288
+的确	di que	5337
+第三	di san	5287
+第三掉线	di san diao xian	5286
+第三个	di san ge	5285
+第三书	di san shu	5284
+地上	di shang	5283
+地势	di shi	5282
+敌视	di shi	5281
+第四期	di si qi	5280
+地毯	di tan	5279
+地图	di tu	5278
+地下	di xia	5277
+地形	di xing	5276
+地衣	di yi	5275
+第一	di yi	5274
+第一版本	di yi ban ben	5273
+第一第二	di yi di er	5272
+第一第二卷	di yi di er juan	5271
+第一个	di yi ge	5270
+第一关	di yi guan	5269
+第一节	di yi jie	5268
+第一款	di yi kuan	5267
+第一页	di yi ye	5266
+第一张看了	di yi zhang kan le	5265
+第一枝	di yi zhi	5264
+地址	di zhi	5263
+地主	di zhu	5262
+点奥	dian ao	5261
+垫层	dian ceng	5260
+电灯光	dian deng guang	5259
+点东西	dian dong xi	5258
+电工	dian gong	5257
+点好	dian hao	5256
+电话	dian hua	5255
+点击	dian ji	5254
+电镜	dian jing	5253
+滇南	dian nan	5252
+电脑	dian nao	5251
+店铺	dian pu	5250
+点头之交	dian tou zhi jiao	5249
+电线杆	dian xian gan	5248
+电信	dian xin	5247
+典型	dian xing	5246
+典型的	dian xing de	5245
+电影	dian ying	5244
+电影格式	dian ying ge shi	5243
+店主	dian zhu	5242
+电子	dian zi	5241
+电子版	dian zi ban	5240
+电子版本的	dian zi ban ben de	5239
+电子书	dian zi shu	5238
+调查	diao cha	5237
+调查了	diao cha le	5236
+调动	diao dong	5235
+吊兰苦梓	diao lan ku zi	5234
+凋落	diao luo	5233
+吊罗山	diao luo shan	5232
+吊塔	diao ta	5231
+掉线	diao xian	5230
+钓鱼台	diao yu tai	5229
+刁钻	diao zuan	5228
+碟斗	die dou	5227
+碟斗椆	die dou chou	5226
+蝶斗青冈	die dou qing gang	5224
+碟斗青冈	die dou qing gang	5225
+顶岑	ding cen	5223
+顶层	ding ceng	5222
+订单	ding dan	5221
+顶点	ding dian	5220
+丁丁	ding ding	5219
+定好	ding hao	5218
+定价	ding jia	5217
+定居	ding ju	5216
+定了	ding le	5215
+丁师兄	ding shi xiong	5214
+定位	ding wei	5213
+定位在	ding wei zai	5212
+定下来	ding xia lai	5211
+钉鞋	ding xie	5210
+定义	ding yi	5209
+订阅	ding yue	5208
+订阅的	ding yue de	5207
+丢了	diu le	5206
+丢失	diu shi	5205
+东北	dong bei	5204
+懂点	dong dian	5203
+东东	dong dong	5202
+东二	dong er	5201
+东风	dong feng	5200
+东凤兰	dong feng lan	5199
+冬凤兰	dong feng lan	5198
+东华大学	dong hua da xue	5197
+东经	dong jing	5196
+冻了心	dong le xin	5195
+动力	dong li	5194
+东六	dong liu	5193
+东南	dong nan	5192
+懂事	dong shi	5191
+动手	dong shou	5190
+动态	dong tai	5189
+动态口令卡	dong tai kou ling ka	5188
+冬天	dong tian	5187
+冬天了	dong tian le	5186
+动物	dong wu	5185
+东西	dong xi	5184
+东站	dong zhan	5183
+动植物	dong zhi wu	5182
+动作	dong zuo	5181
+都不错	dou bu cuo	5180
+都不敢	dou bu gan	5179
+都不能	dou bu neng	5178
+都不一定	dou bu yi ding	5177
+都出来	dou chu lai	5176
+陡度	dou du	5175
+都给一个人	dou gei yi ge ren	5174
+都还没有定呢	dou hai mei you ding ne	5173
+都很	dou hen	5172
+都很难找	dou hen nan zhao	5171
+都户吵架	dou hu chao jia	5170
+都会过去的	dou hui guo qu de	5167
+都会有	dou hui you	5166
+豆科	dou ke	5165
+都可以	dou ke yi	5164
+都来	dou lai	5163
+都满了	dou man le	5162
+都没哟	dou mei yo	5161
+都没有	dou mei you	5160
+都能	dou neng	5159
+都能聊	dou neng liao	5158
+都去	dou qu	5157
+都是	dou shi	5156
+都是些	dou shi xie	5155
+都死	dou si	5154
+都挺忙	dou ting mang	5153
+都兴	dou xing	5152
+都行啊	dou xing a	5151
+都行那个	dou xing na ge	5150
+都要考试	dou yao kao shi	5149
+都已经	dou yi jing	5148
+都一样	dou yi yang	5147
+都用	dou yong	5146
+都有	dou you	5145
+都有点	dou you dian	5144
+都有好人	dou you hao ren	5143
+都有名	dou you ming	5142
+都有人	dou you ren	5141
+都在	dou zai	5140
+都在学习	dou zai xue xi	5139
+都知道	dou zhi dao	5138
+斗转星移	dou zhuan xing yi	5137
+读博士	du bo shi	5136
+都会	du hui	5169
+都会被	du hui bei	5168
+杜鹃	du juan	5135
+杜鹃花科	du juan hua ke	5134
+杜克大学	du ke da xue	5133
+独立显存	du li xian cun	5132
+杜宁	du ning	5131
+赌气	du qi	5130
+读书	du shu	5129
+独特	du te	5128
+杜英	du ying	5127
+短穗石松	duan sui shi song	5126
+端午	duan wu	5125
+短信	duan xin	5124
+对比	dui bi	5123
+对称性	dui chen xing	5122
+对等	dui deng	5121
+对口	dui kou	5120
+对老婆	dui lao po	5119
+对你	dui ni	5118
+对偶式	dui ou shi	5117
+对其	dui qi	5116
+对人	dui ren	5115
+对头	dui tou	5114
+兑现	dui xian	5113
+对象	dui xiang	5112
+对象啊	dui xiang a	5111
+对象了	dui xiang le	5110
+对于	dui yu	5109
+对照	dui zhao	5108
+对照试验	dui zhao shi yan	5107
+对作业	dui zuo ye	5106
+盾形	dun xing	5105
+多吧	duo ba	5104
+多吃饭	duo chi fan	5103
+多出来	duo chu lai	5102
+多带点银子	duo dai dian yin zi	5101
+多的	duo de	5100
+多的好	duo de hao	5099
+多度	duo du	5098
+多度上	duo du shang	5097
+多付	duo fu	5096
+多个	duo ge	5095
+多好	duo hao	5094
+多好啊	duo hao a	5093
+多和大家	duo he da jia	5092
+多花兰	duo hua lan	5091
+多交流	duo jiao liu	5090
+多看	duo kan	5089
+多了	duo le	5088
+多了一条路	duo le yi tiao lu	5087
+多联系	duo lian xi	5086
+多留言	duo liu yan	5085
+多年生	duo nian sheng	5084
+多少	duo shao	5083
+多少分	duo shao fen	5082
+多少钱	duo shao qian	5081
+多少人	duo shao ren	5080
+多少套	duo shao tao	5079
+多少银子	duo shao yin zi	5078
+多少银子吗	duo shao yin zi ma	5077
+多是	duo shi	5076
+多为醋	duo wei cu	5075
+多为钱	duo wei qian	5074
+多谢	duo xie	5073
+多谢了	duo xie le	5072
+多样	duo yang	5071
+多样性	duo yang xing	5070
+多页	duo ye	5069
+躲在	duo zai	5068
+多在网上	duo zai wang shang	5067
+多种	duo zhong	5066
+额外	e wai	5065
+鹅掌材	e zhang cai	5064
+恩爱	en ai	5063
+恩恩爱爱	en en ai ai	5062
+二八	er ba	5061
+二次抽样	er ci chou yang	5060
+二次取样	er ci qu yang	5059
+而非	er fei	5058
+二分法	er fen fa	5057
+而合乎	er he hu	5056
+耳机	er ji	5055
+二姐叫	er jie jiao	5054
+而来	er lai	5053
+二楼	er lou	5052
+而且	er qie	5051
+儿山	er shan	5050
+而是	er shi	5049
+而言	er yan	5048
+而已	er yi	5047
+儿子	er zi	5046
+发表	fa biao	5045
+发布	fa bu	5044
+发财	fa cai	5043
+发车	fa che	5042
+发愁	fa chou	5041
+发出来	fa chu lai	5040
+发错	fa cuo	5039
+发错了	fa cuo le	5038
+发达	fa da	5037
+发大水	fa da shui	5036
+伐倒	fa dao	5034
+发到	fa dao	5035
+发到邮箱	fa dao you xiang	5033
+发的	fa de	5032
+发的钱	fa de qian	5031
+发电	fa dian	5030
+发短信	fa duan xin	5029
+法多	fa duo	5028
+发多少	fa duo shao	5027
+发多少银	fa duo shao yin	5026
+发放	fa fang	5025
+发给	fa gei	5024
+发给你	fa gei ni	5023
+发给我	fa gei wo	5022
+发给我吧	fa gei wo ba	5021
+发过	fa guo	5020
+法国	fa guo	5019
+发过来	fa guo lai	5018
+发过来吧	fa guo lai ba	5017
+发过去的文件	fa guo qu de wen jian	5016
+法国人	fa guo ren	5015
+伐后	fa hou	5014
+伐后林	fa hou lin	5013
+发货	fa huo	5012
+发来	fa lai	5011
+发来的	fa lai de	5010
+发来的文件	fa lai de wen jian	5009
+发了	fa le	5008
+发了一张	fa le yi zhang	5007
+法律	fa lv	5006
+伐木	fa mu	5005
+发票	fa piao	5004
+发射	fa she	5003
+发声	fa sheng	5001
+发生	fa sheng	5002
+发送	fa song	5000
+发送不成功	fa song bu cheng gong	4999
+发送了	fa song le	4998
+发现	fa xian	4997
+发信息	fa xin xi	4996
+发言人	fa yan ren	4995
+发一次	fa yi ci	4994
+发一点	fa yi dian	4993
+发一份	fa yi fen	4992
+发一篇	fa yi pian	4991
+发一下	fa yi xia	4990
+发邮件	fa you jian	4989
+发邮件了	fa you jian le	4988
+发育	fa yu	4987
+发展	fa zhan	4986
+发展趋势	fa zhan qu shi	4985
+发张	fa zhang	4984
+翻白叶	fan bai ye	4983
+番茄酱	fan qie jiang	4982
+凡人	fan ren	4981
+烦人	fan ren	4980
+凡是	fan shi	4979
+反偷拍	fan tou pai	4978
+范围	fan wei	4977
+范围内	fan wei nei	4976
+反应	fan ying	4975
+反正	fan zheng	4974
+反正好好	fan zheng hao hao	4973
+妨碍	fang ai	4972
+方便	fang bian	4971
+方便很多	fang bian hen duo	4970
+方差分析	fang cha fen xi	4969
+放大	fang da	4968
+放到	fang dao	4967
+放点水区	fang dian shui qu	4966
+方法	fang fa	4965
+放放水	fang fang shui	4964
+放个假	fang ge jia	4963
+防火墙	fang huo qiang	4962
+房间	fang jian	4961
+访军	fang jun	4960
+房客	fang ke	4959
+芳龄	fang ling	4958
+方面	fang mian	4957
+方面的	fang mian de	4956
+放你那儿	fang ni na er	4955
+方式	fang shi	4954
+放肆	fang si	4953
+放松	fang song	4952
+方伟	fang wei	4951
+方位	fang wei	4950
+访问	fang wen	4949
+放系	fang xi	4948
+方显	fang xian	4947
+芳香	fang xiang	4945
+方向	fang xiang	4946
+芳香石豆兰	fang xiang shi dou lan	4944
+放心	fang xin	4943
+放在	fang zai	4942
+放在野外	fang zai ye wai	4941
+方正	fang zheng	4940
+防止	fang zhi	4939
+房子	fang zi	4938
+非常	fei chang	4937
+非常想念	fei chang xiang nian	4936
+非常有限	fei chang you xian	4935
+费城	fei cheng	4934
+飞船	fei chuan	4933
+非得	fei dei	4932
+飞过去	fei guo qu	4931
+飞机	fei ji	4930
+飞机票	fei ji piao	4929
+费劲	fei jin	4928
+费口舌	fei kou she	4927
+飞艇	fei ting	4926
+费用	fei yong	4925
+非政府组织	fei zheng fu zu zhi	4924
+分吧	fen ba	4923
+分别	fen bie	4922
+分布	fen bu	4921
+分布格局	fen bu ge ju	4920
+分不清楚	fen bu qing chu	4919
+分布有	fen bu you	4918
+分成	fen cheng	4917
+分到	fen dao	4916
+奋斗	fen dou	4915
+分号	fen hao	4913
+分化	fen hua	4912
+分几种	fen ji zhong	4911
+分解	fen jie	4910
+分阶段	fen jie duan	4909
+分科	fen ke	4908
+分类	fen lei	4906
+分了	fen liao	4907
+分期付款	fen qi fu kuan	4905
+分区	fen qu	4904
+分手	fen shou	4903
+分数	fen shu	4902
+分属于	fen shu yu	4901
+分水岭	fen shui ling	4900
+分为	fen wei	4899
+分为二	fen wei er	4898
+分析	fen xi	4914
+粉也可以	fen ye ke yi	4897
+纷争	fen zheng	4896
+分钟	fen zhong	4895
+分子	fen zi	4894
+份作业	fen zuo ye	4893
+封底	feng di	4892
+丰富	feng fu	4891
+丰富的	feng fu de	4890
+丰富度	feng fu du	4889
+风干的	feng gan de	4888
+丰户营	feng hu ying	4887
+凤凰网	feng huang wang	4886
+疯了	feng le	4885
+凤梨科	feng li ke	4884
+封楼	feng lou	4883
+风水	feng shui	4882
+丰台西	feng tai xi	4881
+风油精	feng you jing	4880
+丰腴	feng yu	4879
+附带	fu dai	4878
+付的款	fu de kuan	4877
+覆盖面积	fu gai mian ji	4876
+付给你	fu gei ni	4875
+符合	fu he	4874
+附件	fu jian	4873
+附件中	fu jian zhong	4872
+富姐	fu jie	4871
+附近	fu jin	4870
+茀蕨	fu jue	4869
+父母	fu mu	4868
+富人	fu ren	4867
+福山	fu shan	4866
+附上	fu shang	4865
+俯身	fu shen	4864
+附生	fu sheng	4862
+伏生	fu sheng	4863
+复生的	fu sheng de	4861
+附生兰	fu sheng lan	4860
+伏生石豆兰	fu sheng shi dou lan	4859
+匐生石豆兰	fu sheng shi dou lan	4858
+附生苔藓	fu sheng tai xian	4857
+附生维管	fu sheng wei guan	4856
+附生维管植物	fu sheng wei guan zhi wu	4855
+副生在	fu sheng zai	4854
+附生植物	fu sheng zhi wu	4853
+附生子午	fu sheng zi wu	4852
+斧头	fu tou	4851
+服务	fu wu	4850
+服务器	fu wu qi	4849
+复习	fu xi	4848
+负心	fu xin	4847
+辅业	fu ye	4845
+副业	fu ye	4846
+辅以	fu yi	4844
+复印	fu yin	4843
+复印封皮	fu yin feng pi	4842
+复印件	fu yin jian	4841
+付银子	fu yin zi	4840
+复杂	fu za	4839
+负责	fu ze	4838
+复制	fu zhi	4836
+复制下来	fu zhi xia lai	4835
+复制这个文件夹	fu zhi zhe ge wen jian jia	4834
+腐殖质	fu zhi zhi	4833
+辅助	fu zhu	4832
+附主	fu zhu	4831
+附着	fu zhuo	4837
+副总统	fu zong tong	4830
+轧空	ga kong	4829
+改变主意	gai bian zhu yi	4828
+改不了	gai bu liao	4827
+该吃	gai chi	4826
+该吃法	gai chi fa	4825
+该吃饭了	gai chi fan le	4824
+该吃就吃	gai chi jiu chi	4823
+盖得章	gai de zhang	4822
+该地	gai di	4821
+该地区	gai di qu	4820
+盖度	gai du	4819
+改行	gai hang	4818
+该喝	gai he	4817
+该花就会	gai hua jiu hui	4816
+该棵树	gai ke shu	4815
+概况	gai kuang	4814
+改了以后	gai le yi hou	4813
+盖了以后	gai le yi hou	4812
+概念	gai nian	4811
+改善	gai shan	4810
+盖上私人专用章	gai shang si ren zhuan yong zhang	4809
+该树	gai shu	4808
+概述	gai shu	4807
+该弹出来的	gai tan chu lai de	4806
+改天	gai tian	4805
+改天再聊	gai tian zai liao	4803
+改天再料	gai tian zai liao	4804
+该消息	gai xiao xi	4802
+改一下	gai yi xia	4801
+改造	gai zao	4800
+干部	gan bu	4799
+感到	gan dao	4798
+甘夫人	gan fu ren	4797
+感哈	gan ha	4795
+干旱	gan han	4794
+干好自己的	gan hao zi ji de	4793
+敢恨敢爱	gan hen gan ai	4796
+赶集	gan ji	4791
+干季	gan ji	4792
+干季和湿季	gan ji he shi ji	4790
+感觉	gan jue	4789
+感觉不对头	gan jue bu dui tou	4788
+感觉还不错	gan jue hai bu cuo	4787
+感觉怎么样	gan jue zen me yang	4786
+赶快	gan kuai	4785
+干流	gan liu	4784
+干扰	gan rao	4783
+干啥	gan sha	4782
+干啥呢	gan sha ne	4781
+干什么	gan shen me	4780
+干什么去	gan shen me qu	4779
+干什么去了	gan shen me qu le	4778
+干湿重	gan shi zhong	4777
+感谢	gan xie	4776
+甘兴	gan xing	4775
+干重	gan zhong	4774
+杆子	gan zi	4773
+刚才	gang cai	4772
+刚刚	gang gang	4771
+钢管	gang guan	4770
+高材生	gao cai sheng	4769
+高达	gao da	4768
+高档	gao dang	4767
+高的吧	gao de ba	4766
+搞得不错了	gao de bu cuo le	4765
+搞得很好	gao de hen hao	4764
+高等	gao deng	4763
+高等植物	gao deng zhi wu	4762
+高点	gao dian	4760
+搞点	gao dian	4761
+搞点东西	gao dian dong xi	4759
+高度	gao du	4758
+高多了	gao duo le	4757
+高多少银子	gao duo shao yin zi	4756
+高高	gao gao	4755
+搞个	gao ge	4754
+搞个东西	gao ge dong xi	4753
+搞过的人	gao guo de ren	4752
+搞好关系	gao hao guan xi	4751
+搞好规划的	gao hao gui hua de	4750
+高级	gao ji	4749
+高级森林	gao ji sen lin	4748
+高级搜索	gao ji sou suo	4747
+高价格	gao jia ge	4746
+高就	gao jiu	4745
+搞了块地	gao le kuai di	4744
+高山	gao shan	4743
+高升	gao sheng	4742
+告诉	gao su	4741
+告诉你	gao su ni	4740
+告诉我	gao su wo	4739
+告诉我一下	gao su wo yi xia	4738
+镐头	gao tou	4737
+高效	gao xiao	4736
+高校	gao xiao	4735
+高血压	gao xue ya	4734
+搞一个吧	gao yi ge ba	4733
+高一级	gao yi ji	4732
+搞医学	gao yi xue	4731
+搞这个	gao zhe ge	4730
+高枝剪	gao zhi jian	4729
+高中	gao zhong	4728
+高中吗	gao zhong ma	4727
+高中也普遍	gao zhong ye pu bian	4726
+告状	gao zhuang	4725
+隔壁	ge bi	4724
+个博士	ge bo shi	4723
+个电话	ge dian hua	4722
+哥哥	ge ge	4721
+各个人	ge ge ren	4720
+格局	ge ju	4719
+隔开	ge kai	4718
+隔离	ge li	4717
+个连接	ge lian jie	4716
+个两	ge liang	4715
+哥们	ge men	4714
+革命	ge ming	4713
+个人	ge ren	4712
+个人的	ge ren de	4711
+个人资料里面	ge ren zi liao li mian	4710
+格式	ge shi	4709
+个体	ge ti	4708
+个体数	ge ti shu	4707
+各种	ge zhong	4706
+给别人	gei bie ren	4705
+给出	gei chu	4704
+给的	gei de	4703
+给个	gei ge	4702
+给家	gei jia	4701
+给你	gei ni	4700
+给她	gei ta	4699
+给他噶	gei ta ga	4698
+给我	gei wo	4697
+给邮寄	gei you ji	4696
+根被	gen bei	4695
+根茎	gen jing	4694
+根据	gen ju	4693
+根系	gen xi	4692
+跟着	gen zhe	4691
+根状茎	gen zhuang jing	4690
+更不会	geng bu hui	4689
+更不想	geng bu xiang	4688
+更好地	geng hao de	4687
+更为重要	geng wei zhong yao	4686
+更新	geng xin	4685
+更新关了	geng xin guan le	4684
+工厂	gong chang	4683
+工程	gong cheng	4682
+公费	gong fei	4681
+公分	gong fen	4680
+功夫小子	gong fu xiao zi	4679
+供货商	gong huo shang	4678
+公交	gong jiao	4677
+工具	gong ju	4676
+功能	gong neng	4675
+功能群	gong neng qun	4674
+工人	gong ren	4673
+公式	gong shi	4672
+公司	gong si	4671
+共同	gong tong	4670
+共同发生的	gong tong fa sheng de	4669
+共享	gong xiang	4668
+共享一下	gong xiang yi xia	4667
+龚询	gong xun	4666
+工业的	gong ye de	4665
+公益	gong yi	4664
+供应	gong ying	4663
+公章	gong zhang	4662
+公主	gong zhu	4661
+工资	gong zi	4660
+工作	gong zuo	4659
+工作餐	gong zuo can	4658
+工作出色	gong zuo chu se	4657
+工作的消息	gong zuo de xiao xi	4656
+工作了	gong zuo le	4655
+狗不要了	gou bu yao le	4654
+够吃饭	gou chi fan	4653
+够改不了吃屎	gou gai bu liao chi shi	4652
+沟谷	gou gu	4651
+构建	gou jian	4650
+购买	gou mai	4649
+购买方法	gou mai fang fa	4648
+购买来	gou mai lai	4647
+钩石斛	gou shi hu	4645
+沟石斛	gou shi hu	4646
+够她	gou ta	4644
+沟通	gou tong	4643
+沟通协议啊	gou tong xie yi a	4642
+沟通一下	gou tong yi xia	4641
+购物	gou wu	4640
+购物车	gou wu che	4639
+狗芽	gou ya	4638
+狗牙花	gou ya hua	4637
+构造	gou zao	4636
+够自己	gou zi ji	4635
+顾得上	gu de shang	4634
+古董	gu dong	4633
+古怪	gu guai	4632
+估计	gu ji	4631
+估计是	gu ji shi	4630
+估计也	gu ji ye	4629
+估计也唬不住人了	gu ji ye hu bu zhu ren le	4628
+故男孤女	gu nan gu nv	4627
+故弄玄虚	gu nong xuan xu	4626
+骨牌	gu pai	4625
+骨牌蕨	gu pai jue	4624
+古热带	gu re dai	4623
+雇人	gu ren	4622
+孤身	gu shen	4621
+骨碎补	gu sui bu	4620
+骨碎补科	gu sui bu ke	4619
+雇佣了	gu yong le	4618
+故障	gu zhang	4617
+挂钩	gua gou	4616
+挂牌	gua pai	4615
+刮下的苔藓	gua xia de tai xian	4614
+怪不得	guai bu de	4613
+怪了	guai le	4612
+关闭	guan bi	4611
+冠层	guan ceng	4610
+观察	guan cha	4609
+观点	guan dian	4608
+关键	guan jian	4607
+关键是	guan jian shi	4606
+管理	guan li	4605
+管理员	guan li yuan	4604
+关门	guan men	4603
+灌水	guan shui	4602
+关系	guan xi	4601
+关心	guan xin	4600
+关心你	guan xin ni	4599
+关于	guan yu	4598
+关羽	guan yu	4597
+关于环境	guan yu huan jing	4596
+贯众	guan zhong	4595
+管住不管吃	guan zhu bu guan chi	4594
+广东	guang dong	4593
+广东植物志	guang dong zhi wu zhi	4592
+广福	guang fu	4591
+广告	guang gao	4590
+逛逛	guang guang	4589
+逛街	guang jie	4588
+广路	guang lu	4587
+光盘	guang pan	4586
+光线	guang xian	4585
+光叶灰	guang ye hui	4584
+光叶灰木	guang ye hui mu	4583
+光叶山矾	guang ye shan fan	4582
+光照	guang zhao	4581
+光照好	guang zhao hao	4580
+广州	guang zhou	4579
+规定	gui ding	4578
+规划	gui hua	4577
+归结为	gui jie wei	4576
+鬼金额	gui jin e	4575
+规律	gui lv	4574
+归属地	gui shu de	4573
+贵在中庸	gui zai zhong yong	4572
+规则	gui ze	4571
+贵族	gui zu	4570
+国宾馆	guo bin guan	4569
+过不了	guo bu liao	4568
+过程	guo cheng	4567
+过的	guo de	4566
+过得不错	guo de bu cuo	4565
+过冬	guo dong	4564
+过好哦	guo hao o	4562
+过后	guo hou	4561
+过后再	guo hou zai	4560
+国际	guo ji	4559
+过几年	guo ji nian	4558
+国家	guo jia	4557
+过节	guo jie	4556
+过节好	guo jie hao	4555
+过节好啊	guo jie hao a	4554
+过节了	guo jie le	4553
+过刊	guo kan	4552
+国科	guo ke	4551
+过来	guo lai	4550
+过来说	guo lai shuo	4549
+过来玩	guo lai wan	4548
+过了	guo le	4547
+过了今天	guo le jin tian	4545
+国立	guo li	4544
+过了关就行	guo liao guan jiu xing	4546
+国内	guo nei	4543
+过期	guo qi	4542
+过去	guo qu	4541
+果然	guo ran	4540
+果实	guo shi	4539
+过疏	guo shu	4538
+国外	guo wai	4537
+郭伟	guo wei	4536
+过一点时间	guo yi dian shi jian	4535
+过一段时间	guo yi duan shi jian	4534
+过中秋节	guo zhong qiu jie	4563
+过周末	guo zhou mo	4533
+国柱	guo zhu	4532
+哈佛	ha fo	4531
+哈哈	ha ha	4530
+哈好	ha hao	4529
+哈市	ha shi	4528
+海岸	hai an	4527
+海拔	hai ba	4526
+还比较好	hai bi jiao hao	4525
+海波	hai bo	4524
+还不	hai bu	4523
+还不粗	hai bu cu	4522
+还不错	hai bu cuo	4521
+还不错啊	hai bu cuo a	4520
+还不结婚	hai bu jie hun	4519
+还不清楚	hai bu qing chu	4518
+还不太了解	hai bu tai liao jie	4517
+还不太习惯	hai bu tai xi guan	4516
+还不午休去	hai bu wu xiu qu	4515
+还不知道	hai bu zhi dao	4514
+还出差	hai chu chai	4513
+还得	hai dei	4512
+还得两年	hai dei liang nian	4511
+海淀	hai dian	4510
+海淀区	hai dian qu	4509
+还读硕士	hai du shuo shi	4508
+海归	hai gui	4506
+还好	hai hao	4505
+还好吧	hai hao ba	4504
+还好吗	hai hao ma	4503
+还很多	hai hen duo	4502
+还很热	hai hen re	4501
+还会	hai hui	4500
+还会有	hai hui you	4499
+还记得	hai ji de	4498
+还几率	hai ji lv	4497
+海角	hai jiao	4496
+海角七号	hai jiao qi hao	4495
+还考博	hai kao bo	4494
+还可以	hai ke yi	4493
+海口	hai kou	4492
+还联系	hai lian xi	4491
+海龙	hai long	4490
+还没有	hai mei you	4489
+还没有到哪一步	hai mei you dao na yi bu	4488
+还没有定下来	hai mei you ding xia lai	4487
+还没有开	hai mei you kai	4486
+还没有开通	hai mei you kai tong	4485
+还没有签协议	hai mei you qian xie yi	4484
+还没有签约	hai mei you qian yue	4483
+还没有去过呢	hai mei you qu guo ne	4482
+还没有下班	hai mei you xia ban	4481
+还没有找呢	hai mei you zhao ne	4480
+还拿	hai na	4479
+海南	hai nan	4478
+海南霸王岭	hai nan ba wang ling	4477
+海南白椎	hai nan bai zhui	4476
+海南出差	hai nan chu chai	4475
+海南岛	hai nan dao	4474
+海南匙唇兰	hai nan shi chun lan	4473
+海南杨桐	hai nan yang tong	4472
+海南樟	hai nan zhang	4471
+海南这边	hai nan zhe bian	4470
+海南植物志	hai nan zhi wu zhi	4469
+还能	hai neng	4468
+还能不能	hai neng bu neng	4467
+还亲	hai qin	4466
+还是	hai shi	4465
+还是比较	hai shi bi jiao	4464
+还是不行	hai shi bu xing	4463
+还是出去	hai shi chu qu	4462
+还是很不错哦	hai shi hen bu cuo o	4461
+还是很快的	hai shi hen kuai de	4460
+还是没有	hai shi mei you	4459
+害死	hai si	4458
+还挺快	hai ting kuai	4457
+还想	hai xiang	4456
+还小	hai xiao	4455
+还行	hai xing	4454
+还需要	hai xu yao	4453
+还要	hai yao	4452
+还要出海	hai yao chu hai	4451
+还要拍	hai yao pai	4450
+还以为	hai yi wei	4449
+嗨哟	hai yo	4448
+还用	hai yong	4447
+还用客套	hai yong ke tao	4446
+还有	hai you	4445
+还有点用	hai you dian yong	4444
+还有个	hai you ge	4443
+还有了房子	hai you le fang zi	4442
+还有吗	hai you ma	4441
+还有没有	hai you mei you	4440
+还有没有其他	hai you mei you qi ta	4439
+还有没有说其他	hai you mei you shuo qi ta	4438
+还有哦	hai you o	4437
+还有人	hai you ren	4436
+还有三年	hai you san nian	4435
+还有一个	hai you yi ge	4434
+还有一小会	hai you yi xiao hui	4433
+还在	hai zai	4432
+还在海南	hai zai hai nan	4431
+还在和别人聊天	hai zai he bie ren liao tian	4430
+还在吗	hai zai ma	4429
+还在上学	hai zai shang xue	4428
+还在线	hai zai xian	4427
+还真的有希望	hai zhen de you xi wang	4426
+还真能下载	hai zhen neng xia zai	4425
+还整天	hai zheng tian	4424
+还重要	hai zhong yao	4423
+还准备考博	hai zhun bei kao bo	4422
+孩子	hai zi	4421
+还做点	hai zuo dian	4420
+韩国	han guo	4419
+含量	han liang	4418
+函评	han ping	4417
+含水量	han shui liang	4416
+汉献帝	han xian di	4415
+韩星国	han xing guo	4414
+韩雪	han xue	4413
+含有	han you	4412
+航空	hang kong	4411
+行业	hang ye	4410
+好啊	hao a	4409
+好吧	hao ba	4408
+好不少	hao bu shao	4407
+好长	hao chang	4406
+好吃	hao chi	4405
+好处	hao chu	4404
+好的	hao de	4403
+好得多	hao de duo	4402
+好的话	hao de hua	4401
+好的噢	hao de o	4400
+好东西	hao dong xi	4399
+好东西的	hao dong xi de	4398
+好多	hao duo	4397
+好多人	hao duo ren	4396
+好多问题	hao duo wen ti	4395
+好饿	hao e	4394
+好福气	hao fu qi	4393
+好管理	hao guan li	4392
+好过多了	hao guo duo le	4391
+好哈	hao ha	4390
+好孩子	hao hai zi	4389
+好好	hao hao	4388
+好好哦啊	hao hao o a	4387
+好好休息	hao hao xiu xi	4386
+好好整	hao hao zheng	4385
+好记	hao ji	4384
+好几个	hao ji ge	4383
+好几个人呢	hao ji ge ren ne	4382
+好几级	hao ji ji	4381
+好几年	hao ji nian	4380
+好几篇	hao ji pian	4379
+好几天	hao ji tian	4378
+好几天饿	hao ji tian e	4377
+好几种	hao ji zhong	4376
+好久	hao jiu	4375
+好久不见	hao jiu bu jian	4374
+好了	hao le	4373
+号码	hao ma	4372
+好吗	hao ma	4371
+好慢	hao man	4370
+好人	hao ren	4369
+毫升	hao sheng	4368
+好事	hao shi	4367
+好说	hao shuo	4366
+好玩	hao wan	4365
+好像	hao xiang	4364
+好笑	hao xiao	4363
+郝小将	hao xiao jiang	4362
+好些	hao xie	4361
+好学	hao xue	4360
+好一点	hao yi dian	4359
+好用	hao yong	4358
+好友	hao you	4357
+好晕	hao yun	4356
+号召	hao zhao	4355
+好找	hao zhao	4354
+耗着	hao zhe	4353
+河北	he bei	4352
+河北人	he bei ren	4351
+河边	he bian	4350
+合并	he bing	4349
+合成	he cheng	4348
+何处	he chu	4347
+喝点	he dian	4346
+和好	he hao	4345
+呵呵	he he	4344
+合计	he ji	4343
+合集	he ji	4342
+河流	he liu	4341
+荷木	he mu	4340
+和你	he ni	4339
+和你们	he ni men	4338
+和商丘	he shang qiu	4337
+喝生水	he sheng shui	4336
+合适	he shi	4335
+核实	he shi	4334
+和谁	he shui	4333
+喝水	he shui	4332
+核桃苗	he tao miao	4331
+合同	he tong	4330
+和谐	he xie	4329
+核心	he xin	4328
+核心区	he xin qu	4327
+核型	he xing	4326
+禾叶兰	he ye lan	4325
+何音	he yin	4324
+合影	he ying	4323
+合影了	he ying le	4322
+菏泽	he ze	4321
+合作	he zuo	4320
+黑岭	hei ling	4319
+黑毛	hei mao	4318
+黑毛石斛	hei mao shi hu	4317
+黑屏	hei ping	4316
+很不错	hen bu cuo	4315
+很不错吧	hen bu cuo ba	4314
+很不错哦	hen bu cuo o	4313
+很不方便	hen bu fang bian	4312
+很不好受啊	hen bu hao shou a	4311
+很差	hen cha	4310
+很长	hen chang	4309
+很大	hen da	4308
+很大啊	hen da a	4307
+很地道	hen di dao	4306
+很多	hen duo	4305
+很多啊	hen duo a	4304
+很多笔记	hen duo bi ji	4303
+很烦人	hen fan ren	4302
+很方便	hen fang bian	4301
+很复杂	hen fu za	4300
+很高	hen gao	4299
+很高的	hen gao de	4298
+很哈	hen ha	4297
+很好	hen hao	4296
+很好啊	hen hao a	4295
+很好看	hen hao kan	4294
+很好哦	hen hao o	4293
+很好写	hen hao xie	4292
+很好找	hen hao zhao	4291
+很会	hen hui	4290
+很积极	hen ji ji	4289
+很机灵	hen ji ling	4288
+很近	hen jin	4287
+很近不见	hen jin bu jian	4286
+很久	hen jiu	4285
+很久不	hen jiu bu	4284
+很久不见	hen jiu bu jian	4283
+很久不见了	hen jiu bu jian le	4282
+很久不见面	hen jiu bu jian mian	4281
+很久不来	hen jiu bu lai	4280
+很开	hen kai	4279
+很可能	hen ke neng	4278
+很快	hen kuai	4277
+很累	hen lei	4276
+很慢	hen man	4275
+很忙	hen mang	4274
+很美	hen mei	4273
+很难	hen nan	4272
+很牛皮	hen niu pi	4271
+很气人	hen qi ren	4270
+很强	hen qiang	4269
+很清楚	hen qing chu	4268
+很热	hen re	4267
+很适合	hen shi he	4266
+很实在	hen shi zai	4265
+很帅	hen shuai	4264
+很爽	hen shuang	4263
+很现实	hen xian shi	4262
+很小	hen xiao	4261
+很辛苦	hen xin ku	4260
+很迅速	hen xun su	4259
+很有	hen you	4258
+很优厚必要	hen you hou bi yao	4257
+很优秀	hen you xiu	4256
+很有用	hen you yong	4255
+很郁闷	hen yu men	4254
+很重要	hen zhong yao	4253
+恒定	heng ding	4252
+衡量	heng liang	4251
+恒重	heng zhong	4250
+红包	hong bao	4249
+红豆	hong dou	4248
+洪国	hong guo	4247
+红河州	hong he zhou	4246
+洪家	hong jia	4245
+红鳞蒲桃	hong lin pu tao	4244
+红楼梦	hong lou meng	4243
+红脉	hong mai	4242
+红毛	hong mao	4241
+红绳	hong sheng	4240
+红头	hong tou	4239
+烘箱	hong xiang	4238
+厚边木犀	hou bian mu xi	4237
+厚边樨	hou bian xi	4236
+厚唇	hou chun	4235
+厚唇兰	hou chun lan	4234
+厚度	hou du	4233
+猴儿	hou er	4232
+后悔	hou hui	4231
+厚壳桂	hou ke gui	4230
+后来	hou lai	4229
+后面	hou mian	4228
+后年	hou nian	4227
+厚皮	hou pi	4226
+厚皮香	hou pi xiang	4225
+后皮箱八角	hou pi xiang ba jiao	4224
+后山	hou shan	4223
+侯氏	hou shi	4222
+侯氏新木姜	hou shi xin mu jiang	4221
+侯勇	hou yong	4220
+侯振宏	hou zhen hong	4219
+湖北	hu bei	4218
+蝴蝶兰	hu die lan	4217
+虎耳草	hu er cao	4216
+护肤品	hu fu pin	4215
+胡刚	hu gang	4214
+胡红	hu hong	4213
+胡椒科	hu jiao ke	4212
+槲蕨	hu jue	4211
+槲蕨科	hu jue ke	4210
+胡军	hu jun	4209
+户口	hu kou	4208
+户口扩	hu kou kuo	4207
+互联网	hu lian wang	4206
+湖南	hu nan	4205
+护士	hu shi	4204
+护手的	hu shou de	4203
+护手霜	hu shou shuang	4202
+胡思乱想	hu si luan xiang	4201
+呼吸	hu xi	4200
+互相	hu xiang	4199
+忽悠	hu you	4198
+户主	hu zhu	4197
+花车	hua che	4196
+划船	hua chuan	4195
+画得差不多了	hua de cha bu duo le	4194
+花多少银子	hua duo shao yin zi	4193
+话费	hua fei	4192
+划分	hua fen	4191
+华峰	hua feng	4190
+花岗岩	hua gang yan	4189
+花冠	hua guan	4188
+花光了	hua guang le	4187
+花花绿绿	hua hua lv lv	4186
+花卉	hua hui	4185
+花梨	hua li	4184
+华南	hua nan	4183
+华南省藤	hua nan sheng teng	4182
+华南植物园	hua nan zhi wu yuan	4181
+花盘	hua pan	4180
+画皮	hua pi	4179
+花钱	hua qian	4178
+花哨	hua shao	4177
+华石	hua shi	4176
+华石斛	hua shi hu	4175
+话说	hua shuo	4173
+华硕	hua shuo	4174
+划算	hua suan	4172
+划算了	hua suan le	4171
+话筒	hua tong	4170
+华佗	hua tuo	4169
+化学	hua xue	4168
+化学的	hua xue de	4167
+化学分析	hua xue fen xi	4166
+花芽	hua ya	4165
+花一样	hua yi yang	4164
+划账过去	hua zhang guo qu	4163
+化妆	hua zhuang	4162
+化妆品	hua zhuang pin	4161
+坏人	huai ren	4160
+环保局	huan bao ju	4159
+换成	huan cheng	4158
+缓冲区	huan chong qu	4157
+幻灯片	huan deng pian	4156
+换个地方	huan ge di fang	4155
+还给其他	huan gei qi ta	4507
+换工作	huan gong zuo	4154
+换号码	huan hao ma	4153
+环境	huan jing	4152
+环境那个	huan jing na ge	4151
+环境学院	huan jing xue yuan	4150
+换了	huan le	4149
+换了没有	huan le mei you	4148
+换牛奶木	huan niu nai mu	4147
+环绕	huan rao	4146
+欢迎	huan ying	4145
+环游世界	huan you shi jie	4144
+黄盖	huang gai	4143
+黄花	huang hua	4142
+黄己	huang ji	4141
+黄金	huang jin	4140
+黄牛奶	huang niu nai	4139
+黄桤	huang qi	4138
+黄色	huang se	4137
+黄网	huang wang	4136
+回报	hui bao	4135
+汇报	hui bao	4134
+会不会	hui bu hui	4133
+回到	hui dao	4132
+会放到	hui fang dao	4131
+恢复	hui fu	4130
+回归	hui gui	4129
+回过家	hui guo jia	4128
+会好一点	hui hao yi dian	4127
+回家	hui jia	4126
+回家啊	hui jia a	4125
+汇款	hui kuan	4124
+回昆明	hui kun ming	4123
+回来	hui lai	4122
+回来的	hui lai de	4121
+灰木	hui mu	4120
+汇钱	hui qian	4119
+回去	hui qu	4118
+回去了	hui qu le	4117
+回事	hui shi	4116
+回头	hui tou	4115
+回头再看	hui tou zai kan	4114
+回头再俩	hui tou zai liang	4113
+回头再聊	hui tou zai liao	4111
+回头再料	hui tou zai liao	4112
+回头再聊吧	hui tou zai liao ba	4110
+绘图	hui tu	4109
+会写	hui xie	4108
+会养	hui yang	4107
+会议	hui yi	4106
+会有	hui you	4105
+会有什么	hui you shen me	4104
+会员	hui yuan	4103
+绘制	hui zhi	4102
+汇总	hui zong	4101
+回走	hui zou	4100
+混得不错	hun de bu cuo	4099
+混合	hun he	4098
+婚纱	hun sha	4097
+婚纱照	hun sha zhao	4096
+婚姻	hun yin	4095
+火车票的	huo che piao de	4094
+火车站	huo che zhan	4093
+活的	huo de	4092
+活动吗	huo dong ma	4091
+或多或少	huo duo huo shao	4090
+火锅	huo guo	4089
+火灰木	huo hui mu	4088
+火炬树	huo ju shu	4087
+获取	huo qu	4086
+火烧	huo shao	4085
+货物	huo wu	4084
+火焰兰	huo yan lan	4083
+或者	huo zhe	4082
+或者当时	huo zhe dang shi	4081
+几百元	ji bai yuan	4080
+基本	ji ben	4079
+基本不可能	ji ben bu ke neng	4078
+基本的	ji ben de	4077
+基本就	ji ben jiu	4076
+基本上	ji ben shang	4075
+级别	ji bie	4074
+基部	ji bu	4073
+基础	ji chu	4072
+记错	ji cuo	4071
+鸡蛋	ji dan	4070
+记得	ji de	4069
+记得吃	ji de chi	4068
+基地	ji di	4067
+几房间	ji fang jian	4066
+几个	ji ge	4065
+几个班	ji ge ban	4064
+鸡冠	ji guan	4063
+鸡冠花	ji guan hua	4062
+寄过来	ji guo lai	4061
+几号答辩	ji hao da bian	4060
+集合	ji he	4059
+几乎	ji hu	4058
+计划	ji hua	4057
+机会	ji hui	4056
+机会多	ji hui duo	4055
+机会好友	ji hui hao you	4054
+积极	ji ji	4053
+计较的	ji jiao de	4052
+几句	ji ju	4051
+急了也没有用	ji le ye mei you yong	4050
+计量	ji liang	4049
+吉林	ji lin	4048
+记录	ji lu	4047
+几路	ji lu	4046
+记录仪	ji lu yi	4045
+几率	ji lv	4044
+寂寞	ji mo	4043
+济南	ji nan	4042
+几年	ji nian	4041
+几年级	ji nian ji	4040
+济宁	ji ning	4039
+济宁市	ji ning shi	4038
+几篇	ji pian	4037
+机票	ji piao	4036
+及其	ji qi	4035
+极其	ji qi	4034
+技巧	ji qiao	4033
+激情	ji qing	4032
+激情有的时候	ji qing you de shi hou	4031
+既然	ji ran	4030
+集生	ji sheng	4028
+寄生	ji sheng	4029
+寄生藤	ji sheng teng	4027
+及时	ji shi	4026
+几十年	ji shi nian	4025
+计数	ji shu	4023
+技术	ji shu	4024
+集束牛角兰	ji shu niu jiao lan	4022
+技术员	ji shu yuan	4021
+集水	ji shui	4020
+计算	ji suan	4019
+计算机	ji suan ji	4018
+集体	ji ti	4017
+几天	ji tian	4016
+即为	ji wei	4015
+记下了	ji xia le	4014
+迹象	ji xiang	4013
+机型	ji xing	4012
+畸形	ji xing	4011
+继续	ji xu	4010
+记一下	ji yi xia	4009
+基因	ji yin	4008
+季雨林	ji yu lin	4007
+鸡占	ji zhan	4006
+几张	ji zhang	4005
+鸡掌蕨	ji zhang jue	4004
+基质	ji zhi	4003
+机制	ji zhi	4002
+寄主	ji zhu	4001
+记住了	ji zhu le	4000
+记作一个	ji zuo yi ge	3999
+嘉赐	jia ci	3998
+嘉道理	jia dao li	3997
+假的	jia de	3996
+加的	jia de	3995
+假茀蕨	jia fu jue	3994
+加盖	jia gai	3993
+价格	jia ge	3992
+夹攻	jia gong	3990
+加过	jia guo	3989
+假果实	jia guo shi	3988
+嫁汉嫁汉	jia han jia han	3987
+贾宏伟	jia hong wei	3986
+嘉惠	jia hui	3985
+家伙	jia huo	3984
+嫁给	jia ji	3991
+嘉君	jia jun	3983
+家里	jia li	3982
+家里都是	jia li dou shi	3981
+家里还有	jia li hai you	3980
+家里吗	jia li ma	3979
+家里热吗	jia li re ma	3978
+家里人	jia li ren	3977
+假鳞茎	jia lin jing	3976
+加内特	jia nei te	3975
+加你	jia ni	3974
+假期	jia qi	3973
+夹钳	jia qian	3972
+加强	jia qiang	3971
+加强一下	jia qiang yi xia	3970
+嫁人	jia ren	3969
+家人	jia ren	3968
+加入	jia ru	3967
+加入吧	jia ru ba	3966
+加上	jia shang	3965
+加上了	jia shang le	3964
+加上呢	jia shang ne	3963
+价位	jia wei	3962
+加为	jia wei	3961
+假卫矛	jia wei mao	3960
+家有钱	jia you qian	3959
+价值	jia zhi	3958
+简便方法	jian bian fang fa	3957
+鉴别	jian bie	3956
+检查	jian cha	3955
+简称	jian cheng	3954
+坚持不泄	jian chi bu xie	3953
+简单	jian dan	3952
+剑蝶	jian die	3951
+鉴定	jian ding	3950
+监督	jian du	3949
+见多了	jian duo le	3948
+尖峰岭	jian feng ling	3947
+间隔	jian ge	3946
+兼顾	jian gu	3945
+见过	jian guo	3944
+见过一次	jian guo yi ci	3943
+建行	jian hang	3942
+渐渐暗	jian jian an	3941
+见见面	jian jian mian	3940
+简介	jian jie	3939
+建军	jian jun	3938
+健康	jian kang	3937
+健康度	jian kang du	3936
+见了	jian le	3935
+建立	jian li	3934
+见面	jian mian	3933
+见面的	jian mian de	3932
+尖囔兰	jian nang lan	3931
+捡鸟蛋	jian niao dan	3930
+减少	jian shao	3929
+建设	jian she	3928
+建设的很漂亮	jian she de hen piao liang	3927
+检索	jian suo	3926
+检索表	jian suo biao	3925
+建涛	jian tao	3924
+兼性	jian xing	3923
+检验	jian yan	3922
+检验一下	jian yan yi xia	3921
+建议	jian yi	3920
+见着你们	jian zhao ni men	3919
+讲的	jiang de	3918
+降低	jiang di	3917
+蒋干	jiang gan	3916
+姜汉桥	jiang han qiao	3915
+讲话	jiang hua	3913
+姜花	jiang hua	3914
+将抗	jiang kang	3912
+江山易改	jiang shan yi gai	3911
+降水	jiang shui	3910
+降水量	jiang shui liang	3909
+奖学金	jiang xue jin	3908
+讲义	jiang yi	3907
+蒋有绪	jiang you xu	3906
+降雨	jiang yu	3905
+降雨量	jiang yu liang	3904
+降真香	jiang zhen xiang	3903
+讲座	jiang zuo	3902
+叫不上的	jiao bu shang de	3901
+教程	jiao cheng	3900
+较大	jiao da	3899
+交到	jiao dao	3898
+较低	jiao di	3897
+较高	jiao gao	3896
+教高中	jiao gao zhong	3895
+交个	jiao ge	3894
+交个朋友	jiao ge peng you	3893
+交给	jiao gei	3892
+交给我	jiao gei wo	3891
+叫过来	jiao guo lai	3890
+交过一次	jiao guo yi ci	3889
+较好	jiao hao	3888
+交界处	jiao jie chu	3887
+较近	jiao jin	3886
+交了没哟	jiao le mei yo	3885
+较李东旭	jiao li dong xu	3884
+交流	jiao liu	3883
+交吗	jiao ma	3882
+交起朋友来	jiao qi peng you lai	3881
+绞杀植物	jiao sha zhi wu	3880
+脚上	jiao shang	3878
+交上	jiao shang	3879
+叫上吧	jiao shang ba	3877
+交上了	jiao shang le	3876
+叫什么	jiao shen me	3875
+教师	jiao shi	3874
+教师资格证了	jiao shi zi ge zheng le	3873
+脚手架	jiao shou jia	3872
+交通	jiao tong	3871
+交往	jiao wang	3870
+较为	jiao wei	3869
+较为详细	jiao wei xiang xi	3868
+脚下	jiao xia	3867
+交易	jiao yi	3866
+交易所	jiao yi suo	3865
+教育	jiao yu	3864
+教育部	jiao yu bu	3863
+较远	jiao yuan	3862
+校正	jiao zheng	3861
+接触	jie chu	3860
+借出来	jie chu lai	3859
+解出来杂志	jie chu lai za zhi	3858
+接触一下	jie chu yi xia	3857
+解带脱衣裳	jie dai tuo yi shang	3856
+接到	jie dao	3855
+接地	jie di	3854
+界定	jie ding	3853
+阶段	jie duan	3852
+结队	jie dui	3850
+结对	jie dui	3851
+结构	jie gou	3849
+解雇	jie gu	3848
+结果	jie guo	3847
+结合	jie he	3846
+接回	jie hui	3845
+结婚	jie hun	3844
+结婚了	jie hun le	3843
+结婚了吗	jie hun le ma	3842
+结婚了没有	jie hun le mei you	3841
+结婚呢	jie hun ne	3840
+阶级	jie ji	3839
+姐姐	jie jie	3838
+姐结婚	jie jie hun	3837
+接近	jie jin	3836
+解救	jie jiu	3835
+解酒十五法	jie jiu shi wu fa	3834
+解决	jie jue	3833
+接了一下	jie liao yi xia	3832
+截留	jie liu	3831
+结论	jie lun	3830
+节日	jie ri	3829
+介绍	jie shao	3828
+节省	jie sheng	3827
+接受	jie shou	3826
+接受的快	jie shou de kuai	3825
+接收了	jie shou le	3824
+接受没有问题	jie shou mei you wen ti	3823
+接受哦	jie shou o	3822
+结束	jie shu	3821
+接下来	jie xia lai	3820
+界限	jie xian	3819
+接一句	jie yi ju	3818
+阶元	jie yuan	3817
+结早了也不好	jie zao le ye bu hao	3816
+借助	jie zhu	3815
+紧挨着	jin ai zhe	3814
+今本上	jin ben shang	3813
+金币	jin bi	3812
+进不去	jin bu qu	3811
+金城武	jin cheng wu	3810
+进度	jin du	3809
+进度如何	jin du ru he	3808
+金额	jin e	3807
+金瓜子	jin gua zi	3806
+金浩	jin hao	3805
+近火	jin huo	3804
+仅仅	jin jin	3803
+进口	jin kou	3802
+尽快	jin kuai	3801
+进来	jin lai	3800
+进了研究员	jin le yan jiu yuan	3799
+进民办	jin min ban	3798
+晋南	jin nan	3797
+今年	jin nian	3796
+进去	jin qu	3795
+金融	jin rong	3794
+进入	jin ru	3792
+浸入	jin ru	3793
+进入不了	jin ru bu liao	3791
+进入电话	jin ru dian hua	3790
+金山	jin shan	3789
+金山词霸	jin shan ci ba	3788
+近树	jin shu	3787
+今天	jin tian	3786
+尽头	jin tou	3785
+今晚	jin wan	3784
+进行	jin xing	3783
+紧要任务	jin yao ren wu	3782
+进一步	jin yi bu	3781
+进一步研究	jin yi bu yan jiu	3780
+紧一下	jin yi xia	3779
+仅有	jin you	3778
+近缘种	jin yuan zhong	3777
+仅在	jin zai	3776
+进展	jin zhan	3775
+紧张	jin zhang	3774
+茎部	jing bu	3773
+经常	jing chang	3772
+经常见面	jing chang jian mian	3771
+经常下雨	jing chang xia yu	3770
+经典	jing dian	3769
+精度上	jing du shang	3768
+茎根	jing gen	3767
+景观	jing guan	3766
+经过	jing guo	3765
+净空法师飞机快圣诞节的萨克分角色读酷睿二哦福建看看是否感哈嘎斯	jing kong fa shi fei ji kuai sheng dan jie de sa ke fen jiao se du ku rui er o fu jian kan kan shi fou gan ha ga si	3764
+经历	jing li	3763
+景列	jing lie	3762
+景列樟	jing lie zhang	3761
+精明	jing ming	3760
+竟然	jing ran	3759
+精神	jing shen	3758
+井师姐	jing shi jie	3757
+静态	jing tai	3756
+京西	jing xi	3755
+惊喜	jing xi	3754
+经验	jing yan	3753
+经营	jing ying	3752
+竞争	jing zheng	3751
+竞争性的	jing zheng xing de	3750
+就被	jiu bei	3749
+就比	jiu bi	3748
+就不	jiu bu	3747
+就不错	jiu bu cuo	3746
+就不和	jiu bu he	3745
+就不和你聊天	jiu bu he ni liao tian	3744
+就不会	jiu bu hui	3743
+就不是	jiu bu shi	3742
+就不像	jiu bu xiang	3741
+纠缠	jiu chan	3740
+就吃	jiu chi	3739
+旧的不去	jiu de bu qu	3738
+就得回家	jiu dei hui jia	3737
+就发给你	jiu fa gei ni	3736
+就赶人	jiu gan ren	3735
+就给	jiu gei	3734
+就哈	jiu ha	3733
+就好	jiu hao	3732
+就好了	jiu hao le	3731
+就会	jiu hui	3730
+九节	jiu jie	3729
+就可以	jiu ke yi	3728
+就可以发过来	jiu ke yi fa guo lai	3727
+就亏了	jiu kui le	3726
+九龙	jiu long	3725
+旧貌换新颜	jiu mao huan xin yan	3724
+就没有	jiu mei you	3723
+就能	jiu neng	3722
+就去	jiu qu	3721
+就去买	jiu qu mai	3720
+旧热带	jiu re dai	3719
+就少	jiu shao	3718
+就是	jiu shi	3717
+就是不是	jiu shi bu shi	3716
+就是偶	jiu shi ou	3715
+就是有一点	jiu shi you yi dian	3714
+就舒服	jiu shu fu	3713
+就说	jiu shuo	3712
+就死	jiu si	3711
+就算了吧	jiu suan le ba	3710
+酒席	jiu xi	3709
+就像	jiu xiang	3708
+就行	jiu xing	3707
+就行了	jiu xing le	3706
+就业	jiu ye	3705
+就业网	jiu ye wang	3704
+就有	jiu you	3703
+就这么	jiu zhe me	3702
+举办	ju ban	3701
+句号	ju hao	3700
+菊花	ju hua	3699
+菊花茶	ju hua cha	3698
+聚会	ju hui	3697
+聚聚	ju ju	3696
+距离	ju li	3695
+剧情	ju qing	3694
+巨人	ju ren	3693
+据说	ju shuo	3692
+具体	ju ti	3691
+具体不是很清楚	ju ti bu shi hen qing chu	3690
+具体的	ju ti de	3689
+据我说知	ju wo shuo zhi	3688
+聚乙烯	ju yi xi	3687
+具有	ju you	3686
+具有大型	ju you da xing	3685
+矩阵	ju zhen	3684
+卷瓣兰	juan ban lan	3683
+卷册	juan ce	3682
+卷曾	juan ceng	3681
+卷尺	juan chi	3680
+绝不	jue bu	3679
+觉得	jue de	3678
+觉得好玩	jue de hao wan	3677
+决定	jue ding	3676
+绝对	jue dui	3675
+蕨类	jue lei	3674
+蕨类的	jue lei de	3673
+蕨类植物	jue lei zhi wu	3672
+绝望	jue wang	3671
+菌根	jun gen	3670
+军官	jun guan	3669
+军科院	jun ke yuan	3668
+菌类	jun lei	3667
+军事	jun shi	3666
+军事科学院	jun shi ke xue yuan	3665
+均温	jun wen	3664
+君子	jun zi	3663
+卡巴斯基	ka ba si ji	3662
+卡丁车	ka ding che	3661
+卡看	ka kan	3660
+卡特	ka te	3659
+开奥运	kai ao yun	3658
+开场白	kai chang bai	3657
+开店	kai dian	3656
+开幕式	kai mu shi	3655
+开起来还行	kai qi lai hai xing	3654
+开始	kai shi	3653
+开始做试验了	kai shi zuo shi yan le	3652
+开水炉	kai shui lu	3651
+开题	kai ti	3650
+开通	kai tong	3649
+开头	kai tou	3648
+开玩笑	kai wan xiao	3647
+开心	kai xin	3646
+开学了	kai xue le	3645
+开展	kai zhan	3644
+开展研究的	kai zhan yan jiu de	3643
+看吧	kan ba	3642
+看别人	kan bie ren	3641
+看不到	kan bu dao	3640
+看不懂	kan bu dong	3639
+看不清楚	kan bu qing chu	3638
+看到	kan dao	3637
+看到了	kan dao le	3636
+看的	kan de	3635
+看低	kan di	3634
+看电视	kan dian shi	3633
+看个	kan ge	3632
+看过	kan guo	3631
+看好了	kan hao le	3630
+看卡	kan ka	3629
+看看	kan kan	3628
+看看吧	kan kan ba	3627
+看看了	kan kan le	3626
+看看是	kan kan shi	3625
+看看再输	kan kan zai shu	3624
+看啦	kan la	3623
+看来	kan lai	3622
+看老地方	kan lao di fang	3621
+看了	kan le	3620
+看了再说	kan le zai shuo	3619
+看男	kan nan	3618
+看你	kan ni	3617
+看上去	kan shang qu	3616
+看书	kan shu	3615
+看书吧	kan shu ba	3614
+看文章	kan wen zhang	3613
+刊物	kan wu	3612
+看样子	kan yang zi	3611
+看一下	kan yi xia	3610
+看着	kan zhe	3609
+考博	kao bo	3608
+考察	kao cha	3607
+考得吧	kao de ba	3606
+考过了	kao guo le	3605
+靠近	kao jin	3604
+考了你就后悔了	kao le ni jiu hou hui le	3603
+考虑	kao lv	3602
+考虑一下	kao lv yi xia	3601
+靠山	kao shan	3600
+考试	kao shi	3599
+考证一下	kao zheng yi xia	3598
+可爱	ke ai	3597
+可辨别的	ke bian bie de	3596
+课程	ke cheng	3594
+可称	ke cheng	3595
+课代表	ke dai biao	3593
+可到	ke dao	3592
+可儿	ke er	3590
+可否	ke fou	3589
+可复杂	ke fu za	3588
+可观的	ke guan de	3587
+客观的	ke guan de	3586
+客户	ke hu	3585
+科技	ke ji	3584
+课件	ke jian	3583
+可简单	ke jian dan	3582
+刻录	ke lu	3581
+科名称	ke ming cheng	3580
+可能	ke neng	3579
+可能是	ke neng shi	3578
+科普	ke pu	3577
+客气	ke qi	3576
+客气啥	ke qi sha	3575
+可人	ke ren	3574
+科士威	ke shi wei	3573
+棵树	ke shu	3572
+科属种	ke shu zhong	3571
+科属种名称	ke shu zhong ming cheng	3570
+课题组	ke ti zu	3569
+可谓	ke wei	3568
+科学	ke xue	3567
+科学性	ke xue xing	3566
+科学院	ke xue yuan	3565
+科研	ke yan	3564
+科研网	ke yan wang	3563
+可以	ke yi	3562
+可以不可以	ke yi bu ke yi	3561
+可以了	ke yi le	3560
+可以先	ke yi xian	3559
+刻章	ke zhang	3557
+科长	ke zhang	3558
+肯定	ken ding	3556
+空白	kong bai	3555
+恐怖	kong bu	3554
+空格	kong ge	3553
+空行	kong hang	3552
+空间	kong jian	3551
+空间分布格局	kong jian fen bu ge ju	3550
+空气	kong qi	3549
+空气湿度	kong qi shi du	3548
+空气中	kong qi zhong	3547
+空闲	kong xian	3546
+空想	kong xiang	3545
+控制	kong zhi	3544
+控制组	kong zhi zu	3543
+空中	kong zhong	3542
+口令	kou ling	3541
+口令卡	kou ling ka	3540
+口音	kou yin	3539
+苦苣苔	ku ju tai	3538
+枯树前斗万木春	ku shu qian dou wan mu chun	3537
+快车	kuai che	3536
+快吃饭	kuai chi fan	3535
+快充	kuai chong	3534
+快答辩	kuai da bian	3533
+快递	kuai di	3532
+快点	kuai dian	3531
+快结婚	kuai jie hun	3530
+块茎	kuai jing	3529
+快乐	kuai le	3528
+快生	kuai sheng	3527
+快速	kuai su	3526
+快一点	kuai yi dian	3525
+宽泛	kuan fan	3524
+款姐	kuan jie	3523
+宽叶书带蕨	kuan ye shu dai jue	3522
+况且他也不一定会对我有感觉	kuang qie ta ye bu yi ding hui dui wo you gan jue	3521
+矿泉水	kuang quan shui	3520
+昆虫	kun chong	3519
+困惑	kun huo	3518
+昆明	kun ming	3517
+昆明吧	kun ming ba	3516
+昆明植物所	kun ming zhi wu suo	3515
+困难	kun nan	3514
+阔叶林	kuo ye lin	3513
+拉错	la cuo	3512
+拉丁	la ding	3511
+拉丁名	la ding ming	3510
+拉个	la ge	3509
+拉客	la ke	3508
+拉乱了	la luan le	3507
+腊月	la yue	3506
+来吧	lai ba	3505
+来北京	lai bei jing	3504
+来的	lai de	3503
+来调查	lai diao cha	3502
+来分析	lai fen xi	3501
+来估计	lai gu ji	3500
+来过	lai guo	3499
+来回	lai hui	3498
+来了	lai le	3497
+来年节	lai nian jie	3496
+来数	lai shu	3495
+来说	lai shuo	3494
+来玩	lai wan	3493
+来找我	lai zhao wo	3492
+来自	lai zi	3491
+蓝本	lan ben	3490
+蓝光	lan guang	3489
+兰花	lan hua	3488
+兰花图鉴	lan hua tu jian	3487
+兰科	lan ke	3486
+蓝品	lan pin	3485
+蓝屏	lan ping	3484
+蓝牙	lan ya	3483
+老百姓	lao bai xing	3482
+老板	lao ban	3481
+老长时间	lao chang shi jian	3480
+老出	lao chu	3479
+老当	lao dang	3478
+老弟	lao di	3477
+老地方	lao di fang	3476
+老点	lao dian	3475
+老丁	lao ding	3474
+老歌	lao ge	3473
+老公	lao gong	3472
+老伙计	lao huo ji	3471
+老茎生花	lao jing sheng hua	3470
+老旧不联系	lao jiu bu lian xi	3469
+老老实实	lao lao shi shi	3468
+老了	lao le	3467
+老李	lao li	3466
+老欧赔	lao ou pei	3465
+老婆	lao po	3464
+老婆到	lao po dao	3463
+老区	lao qu	3462
+老人	lao ren	3461
+牢骚	lao sao	3460
+老实	lao shi	3459
+老师	lao shi	3458
+老师吧	lao shi ba	3457
+老实话	lao shi hua	3456
+老师说了	lao shi shuo le	3455
+老说	lao shuo	3454
+老外	lao wai	3453
+老下雨	lao xia yu	3452
+老乡	lao xiang	3451
+老兄	lao xiong	3450
+老杨	lao yang	3449
+老叶	lao ye	3448
+老有事	lao you shi	3447
+老周	lao zhou	3446
+老周哦	lao zhou o	3445
+了吧	le ba	3444
+了半年	le ban nian	3443
+乐东	le dong	3442
+乐东石	le dong shi	3441
+乐东石豆兰	le dong shi dou lan	3439
+乐东石兰豆	le dong shi lan dou	3440
+了过后	le guo hou	3438
+了吗	le ma	3437
+了没	le mei	3436
+了没哟	le mei yo	3435
+了没有	le mei you	3434
+了撒	le sa	3433
+了一次	le yi ci	3432
+了再说	le zai shuo	3431
+累不累	lei bu lei	3430
+累了	lei le	3429
+类群	lei qun	3428
+类似	lei si	3427
+类型	lei xing	3426
+冷得很	leng de hen	3425
+冷静	leng jing	3424
+愣了	leng le	3423
+冷了没有	leng le mei you	3422
+冷落了	leng luo le	3421
+离差	li cha	3420
+立春	li chun	3419
+离得	li de	3418
+离的近	li de jin	3417
+离的太远	li de tai yuan	3416
+离得远	li de yuan	3415
+李德铢	li de zhu	3414
+立等	li deng	3413
+离地	li di	3412
+离地面	li di mian	3411
+立冬	li dong	3410
+李东旭	li dong xu	3409
+厉害	li hai	3408
+李鸿	li hong	3407
+丽花	li hua	3406
+理化	li hua	3405
+离家	li jia	3404
+立脚点	li jiao dian	3403
+理解	li jie	3402
+例句	li ju	3401
+理科	li ke	3400
+李老师	li lao shi	3399
+李莲芳	li lian fang	3398
+理论	li lun	3397
+李茂林	li mao lin	3396
+厘米	li mi	3395
+里面	li mian	3394
+里面吧	li mian ba	3393
+里面藏	li mian cang	3392
+立木	li mu	3391
+离你们	li ni men	3390
+礼品	li pin	3389
+丽萍	li ping	3388
+例如	li ru	3387
+李胜	li sheng	3386
+历史	li shi	3385
+黎叔	li shu	3384
+李四	li si	3383
+理她	li ta	3382
+李五	li wu	3381
+礼物	li wu	3380
+理想	li xiang	3379
+离校	li xiao	3378
+李小龙	li xiao long	3377
+利用	li yong	3376
+利于	li yu	3375
+励志奖学金	li zhi jiang xue jin	3374
+例子	li zi	3373
+黎族	li zu	3372
+联邦	lian bang	3371
+镰翅羊儿	lian chi yang er	3370
+镰翅羊耳蒜	lian chi yang er suan	3368
+镰翅羊儿蒜	lian chi yang er suan	3369
+连读	lian du	3367
+连接	lian jie	3366
+链接	lian jie	3365
+连接着	lian jie zhe	3364
+练练	lian lian	3363
+脸皮	lian pi	3362
+联通	lian tong	3361
+联通的	lian tong de	3360
+联系	lian xi	3358
+练习	lian xi	3359
+联系国	lian xi guo	3357
+连续	lian xu	3356
+连羊	lian yang	3355
+连用	lian yong	3354
+两本	liang ben	3353
+两笔	liang bi	3352
+梁朝伟	liang chao wei	3351
+两次	liang ci	3350
+两个	liang ge	3349
+两个人	liang ge ren	3348
+两家	liang jia	3347
+两口	liang kou	3346
+两块	liang kuai	3345
+凉快	liang kuai	3344
+两两	liang liang	3343
+两列	liang lie	3342
+两篇	liang pian	3341
+两人	liang ren	3340
+两头蛇	liang tou she	3339
+两者	liang zhe	3338
+两种	liang zhong	3337
+量子论	liang zi lun	3336
+两组	liang zu	3335
+聊过	liao guo	3334
+了解	liao jie	3333
+聊了这么	liao le zhe me	3332
+聊聊	liao liao	3331
+缭绕	liao rao	3330
+聊天	liao tian	3329
+列出	lie chu	3328
+劣等	lie deng	3327
+裂斗	lie dou	3326
+列举	lie ju	3325
+拎包	lin bao	3300
+林窗	lin chuang	3324
+林地	lin di	3323
+林冠	lin guan	3322
+林冠层	lin guan ceng	3321
+林冠根	lin guan gen	3320
+邻近	lin jin	3318
+临近	lin jin	3319
+林科院	lin ke yuan	3317
+林科院呢	lin ke yuan ne	3316
+林肯	lin ken	3315
+林木	lin mu	3314
+林区	lin qu	3313
+淋溶	lin rong	3312
+临时	lin shi	3311
+林下	lin xia	3310
+林下层	lin xia ceng	3309
+林学院	lin xue yuan	3308
+林业	lin ye	3307
+林业大学	lin ye da xue	3306
+林业局	lin ye ju	3305
+林业科技	lin ye ke ji	3304
+林业科学	lin ye ke xue	3303
+林业研究所	lin ye yan jiu suo	3302
+林志玲	lin zhi ling	3301
+领导人	ling dao ren	3299
+领的	ling de	3297
+灵的	ling de	3298
+领的证	ling de zheng	3296
+领过了	ling guo le	3295
+灵魂	ling hun	3294
+领了没有	ling le mei you	3293
+岭南青冈	ling nan qing gang	3292
+令人	ling ren	3291
+令人吃惊的是	ling ren chi jing de shi	3290
+领土	ling tu	3289
+另哇	ling wa	3288
+另外	ling wai	3287
+另外一个	ling wai yi ge	3286
+菱形	ling xing	3285
+另一方	ling yi fang	3284
+领一下	ling yi xia	3283
+另一支	ling yi zhi	3282
+另一组	ling yi zu	3281
+领域	ling yu	3280
+领证	ling zheng	3279
+刘备	liu bei	3278
+流贝	liu bei	3277
+留贝	liu bei	3276
+流鼻涕	liu bi ti	3275
+六点	liu dian	3274
+刘广福	liu guang fu	3273
+浏览器	liu lan qi	3272
+溜溜	liu liu	3271
+流氓	liu mang	3270
+流逝	liu shi	3269
+流苏	liu su	3268
+流苏贝母	liu su bei mu	3267
+流速贝母	liu su bei mu	3266
+流苏贝母兰	liu su bei mu lan	3265
+流图书馆	liu tu shu guan	3264
+刘文耀	liu wen yao	3263
+留下	liu xia	3262
+留学	liu xue	3261
+留言	liu yan	3260
+留言给我	liu yan gei wo	3259
+柳叶	liu ye	3258
+留意	liu yi	3257
+留用	liu yong	3256
+留在	liu zai	3255
+六子蕨	liu zi jue	3254
+龙卡	long ka	3253
+漏斗	lou dou	3252
+楼你	lou ni	3251
+陆均松	lu jun song	3250
+录取	lu qu	3249
+路上	lu shang	3248
+鲁肃	lu su	3247
+乱干	luan gan	3246
+乱搞	luan gao	3245
+乱砍	luan kan	3244
+卵形	luan xing	3243
+卵叶	luan ye	3242
+卵叶樟	luan ye zhang	3241
+论述	lun shu	3240
+论坛	lun tan	3239
+论文	lun wen	3238
+论战	lun zhan	3237
+萝卜	luo bo	3236
+罗格	luo ge	3235
+逻辑	luo ji	3234
+萝摩科	luo mo ke	3233
+落实	luo shi	3232
+螺旋形	luo xuan xing	3231
+落叶	luo ye	3230
+氯仿	lv fang	3229
+铝盒	lv he	3228
+绿萝	lv luo	3227
+绿色	lv se	3226
+绿色部分	lv se bu fen	3225
+旅游	lv you	3224
+麻烦	ma fan	3223
+马克平	ma ke ping	3222
+玛丽	ma li	3221
+马上	ma shang	3220
+马上发	ma shang fa	3219
+吗师兄	ma shi xiong	3218
+马文章	ma wen zhang	3217
+马先蒿	ma xian hao	3216
+蚂蚁	ma yi	3215
+麻醉剂	ma zui ji	3214
+卖不卖	mai bu mai	3213
+买菜	mai cai	3212
+买的	mai de	3211
+买点	mai dian	3210
+卖点	mai dian	3209
+买东西	mai dong xi	3208
+买贩子	mai fan zi	3207
+买房子	mai fang zi	3206
+买个	mai ge	3205
+买过	mai guo	3204
+买了	mai le	3203
+买卖	mai mai	3202
+买票	mai piao	3201
+买时候	mai shi hou	3200
+买书	mai shu	3199
+买下来	mai xia lai	3198
+买衣服	mai yi fu	3197
+卖一个	mai yi ge	3196
+买这个	mai zhe ge	3195
+满了	man le	3194
+慢慢	man man	3193
+慢慢改	man man gai	3192
+慢慢来	man man lai	3191
+蔓延	man yan	3190
+忙吧	mang ba	3189
+忙不忙	mang bu mang	3188
+忙的	mang de	3187
+忙论文	mang lun wen	3186
+忙去吧	mang qu ba	3185
+忙什么	mang shen me	3184
+毛丹	mao dan	3183
+毛丹公	mao dan gong	3182
+矛盾	mao dun	3181
+猫和老鼠	mao he lao shu	3180
+毛蕨	mao jue	3179
+茂林	mao lin	3178
+毛棉杜鹃	mao mian du juan	3177
+毛稔	mao ren	3176
+茂盛	mao sheng	3175
+毛叶	mao ye	3174
+没办法	mei ban fa	3173
+没打意思	mei da yi si	3172
+每当我听你弹乱你女朋友是那	mei dang wo ting ni tan luan ni nv peng you shi na	3171
+美德	mei de	3170
+没告诉	mei gao su	3169
+每个	mei ge	3168
+每个月	mei ge yue	3167
+每个种	mei ge zhong	3166
+玫瑰	mei gui	3165
+玫瑰油	mei gui you	3164
+美国	mei guo	3163
+美化个	mei hua ge	3162
+美花隔距兰	mei hua ge ju lan	3161
+酶活性	mei huo xing	3160
+梅姐	mei jie	3159
+美就是	mei jiu shi	3158
+没看	mei kan	3157
+每颗树	mei ke shu	3155
+每棵树	mei ke shu	3156
+美满	mei man	3154
+没忙	mei mang	3153
+妹妹	mei mei	3152
+每亩	mei mu	3151
+每木调查	mei mu diao cha	3150
+美女	mei nv	3149
+美欧	mei ou	3148
+没事	mei shi	3147
+每树分成	mei shu fen cheng	3146
+煤炭	mei tan	3145
+每天	mei tian	3144
+每条	mei tiao	3143
+每条线	mei tiao xian	3142
+没问题	mei wen ti	3141
+每页	mei ye	3140
+每一	mei yi	3139
+每一个	mei yi ge	3138
+每一径级	mei yi jing ji	3137
+每一区段	mei yi qu duan	3136
+没意思	mei yi si	3135
+没哟	mei yo	3134
+没有	mei you	3133
+没有出去	mei you chu qu	3132
+没有出去玩	mei you chu qu wan	3131
+没有多少	mei you duo shao	3130
+没有看到你的留言	mei you kan dao ni de liu yan	3129
+没有哦	mei you o	3128
+没有人	mei you ren	3127
+没有上班	mei you shang ban	3126
+没有什么	mei you shen me	3125
+没有问题	mei you wen ti	3124
+没有选	mei you xuan	3123
+没有注意	mei you zhu yi	3122
+没有最好	mei you zui hao	3121
+每月	mei yue	3120
+美洲	mei zhou	3119
+每组	mei zu	3118
+门口	men kou	3117
+门面	men mian	3116
+梦幻西游	meng huan xi you	3115
+蒙自	meng zi	3114
+密度	mi du	3113
+糜夫人	mi fu ren	3112
+迷锅	mi guo	3111
+猕猴岭	mi hou ling	3110
+密花石	mi hua shi	3108
+密花石斛	mi hua shi hu	3107
+密花树	mi hua shu	3109
+密码	mi ma	3106
+密网蕨	mi wang jue	3105
+密西	mi xi	3104
+米以下	mi yi xia	3103
+棉袄	mian ao	3102
+免得	mian de	3101
+免费	mian fei	3100
+面积	mian ji	3099
+面上	mian shang	3098
+面试	mian shi	3097
+棉线	mian xian	3096
+绵阳	mian yang	3095
+面阴囊	mian yin nang	3094
+面值	mian zhi	3093
+面子	mian zi	3092
+苗圃	miao pu	3091
+描述	miao shu	3090
+民办	min ban	3089
+闽粤	min yue	3088
+民政	min zheng	3087
+民政局	min zheng ju	3086
+民族	min zu	3085
+明白	ming bai	3084
+名不虚传	ming bu xu chuan	3083
+名称	ming cheng	3082
+名单	ming dan	3081
+名额	ming e	3080
+名花有主	ming hua you zhu	3079
+名利	ming li	3078
+命令	ming ling	3077
+明年	ming nian	3076
+名牌	ming pai	3075
+名片	ming pian	3074
+明天	ming tian	3073
+明天上班	ming tian shang ban	3072
+明天再联系	ming tian zai lian xi	3071
+明显	ming xian	3070
+明显的	ming xian de	3069
+明显多	ming xian duo	3068
+名义	ming yi	3067
+名字	ming zi	3066
+模板	mo ban	3056
+蘑菇	mo gu	3065
+磨合	mo he	3064
+默认	mo ren	3063
+陌生	mo sheng	3062
+陌生人	mo sheng ren	3061
+模式	mo shi	3060
+摸索	mo suo	3059
+魔芋	mo yu	3058
+某些科	mou xie ke	3057
+目标	mu biao	3055
+牡丹	mu dan	3054
+目的	mu di	3053
+木工喽	mu gong lou	3052
+木姜	mu jiang	3051
+木兰	mu lan	3050
+目录	mu lu	3049
+木讷	mu ne	3048
+目前	mu qian	3047
+木犀科	mu xi ke	3046
+木质	mu zhi	3045
+木子	mu zi	3044
+那本	na ben	3043
+那边	na bian	3042
+那边的	na bian de	3041
+那边工作	na bian gong zuo	3040
+那边是不是	na bian shi bu shi	3039
+那斌	na bin	3038
+拿不出来	na bu chu lai	3037
+那部分	na bu fen	3036
+拿成绩单	na cheng ji dan	3035
+拿出来	na chu lai	3034
+那次	na ci	3033
+拿到	na dao	3032
+那得	na dei	3031
+拿东西	na dong xi	3030
+那儿	na er	3028
+哪儿	na er	3029
+哪儿啊	na er a	3027
+那儿呆着	na er dai zhe	3026
+那儿的	na er de	3025
+哪方面	na fang mian	3024
+那个	na ge	3022
+哪个	na ge	3023
+那个还不行	na ge hai bu xing	3021
+那个人	na ge ren	3020
+那个师妹	na ge shi mei	3019
+那估计	na gu ji	3018
+拿过	na guo	3017
+拿过来	na guo lai	3016
+那好	na hao	3015
+那好啊	na hao a	3014
+那很好	na hen hao	3013
+拿回来	na hui lai	3012
+那几棵大树	na ji ke da shu	3011
+那家	na jia	3010
+那家伙	na jia huo	3009
+那家伙还在不在	na jia huo hai zai bu zai	3008
+那届	na jie	3007
+那就	na jiu	3006
+那就哈	na jiu ha	3005
+那就还有机会啊	na jiu hai you ji hui a	3004
+那就好	na jiu hao	3003
+那就好多了	na jiu hao duo le	3002
+那就是	na jiu shi	3001
+那口子	na kou zi	3000
+那款	na kuan	2999
+拿来了	na lai le	2998
+那栏	na lan	2997
+那劳什子	na lao shi zi	2996
+那里	na li	2994
+哪里	na li	2995
+那里也没有	na li ye mei you	2993
+哪里有什么	na li you shen me	2992
+那两本书	na liang ben shu	2991
+那么	na me	2989
+哪么	na me	2990
+那门	na men	2988
+哪能	na neng	2987
+那你	na ni	2986
+那年	na nian	2985
+那篇	na pian	2984
+那上班	na shang ban	2983
+那是	na shi	2982
+那时候	na shi hou	2981
+那时候出差	na shi hou chu chai	2980
+那天	na tian	2979
+哪天给你	na tian gei ni	2978
+哪位	na wei	2977
+哪位好心的大街	na wei hao xin de da jie	2976
+那我就过去	na wo jiu guo qu	2975
+拿下	na xia	2974
+那小伙子	na xiao huo zi	2973
+那小子	na xiao zi	2972
+那些	na xie	2971
+哪些地方	na xie di fang	2970
+那些人不宜喝菊花茶	na xie ren bu yi he ju hua cha	2969
+那样	na yang	2968
+那样的话	na yang de hua	2967
+那也和	na ye he	2966
+那也没有	na ye mei you	2965
+哪一行业	na yi hang ye	2964
+哪一类	na yi lei	2963
+哪有那么多银子	na you na me duo yin zi	2962
+哪站	na zhan	2961
+拿着	na zhe	2960
+那种	na zhong	2959
+拿主意	na zhu yi	2958
+南北	nan bei	2957
+男的	nan de	2956
+南丁格尔	nan ding ge er	2955
+南方人	nan fang ren	2954
+难了	nan le	2953
+男女	nan nv	2952
+男朋友	nan peng you	2951
+南坡	nan po	2950
+男人	nan ren	2949
+男生	nan sheng	2948
+男士	nan shi	2947
+男性	nan xing	2946
+南亚	nan ya	2945
+南烛	nan zhu	2944
+男子	nan zi	2943
+闹了	nao le	2942
+内部	nei bu	2941
+内层	nei ceng	2940
+内存	nei cun	2939
+内的	nei de	2938
+内涵	nei han	2937
+内蒙古	nei meng gu	2936
+内容	nei rong	2935
+内网	nei wang	2934
+内向	nei xiang	2933
+能不能	neng bu neng	2932
+能定	neng ding	2931
+能否	neng fou	2930
+能否收到书	neng fou shou dao shu	2929
+能搞到	neng gao dao	2928
+能够	neng gou	2926
+能够看到	neng gou kan dao	2925
+能给	neng ji	2927
+能进	neng jin	2924
+能进大学	neng jin da xue	2923
+能力	neng li	2922
+能下在吗	neng xia zai ma	2921
+能有	neng you	2920
+能在	neng zai	2919
+你啊	ni a	2918
+你吧	ni ba	2917
+你不是	ni bu shi	2916
+你不做试验了	ni bu zuo shi yan le	2915
+昵称	ni cheng	2914
+你吃饭	ni chi fan	2913
+拟赤杨	ni chi yang	2912
+你的	ni de	2911
+你都是	ni dou shi	2910
+你对我有噶按角马	ni dui wo you ga an jiao ma	2909
+你还记得	ni hai ji de	2908
+你还是	ni hai shi	2907
+你好	ni hao	2906
+你好牛	ni hao niu	2905
+你好哦啊	ni hao o a	2904
+你和	ni he	2903
+你家	ni jia	2902
+你姐姐	ni jie jie	2901
+你就是大款	ni jiu shi da kuan	2900
+你老婆	ni lao po	2899
+你了	ni le	2898
+你聊	ni liao	2897
+你忙吧	ni mang ba	2896
+你们	ni men	2895
+你们好	ni men hao	2894
+你那儿	ni na er	2893
+你那儿有没有	ni na er you mei you	2892
+你呢	ni ni	2891
+你什么时候	ni shen me shi hou	2890
+你是	ni shi	2889
+你是不是	ni shi bu shi	2888
+你说一个人会不会同时喜欢俩个人	ni shuo yi ge ren hui bu hui tong shi xi huan liang ge ren	2887
+你先	ni xian	2886
+你先到	ni xian dao	2885
+你先看	ni xian kan	2884
+你先忙	ni xian mang	2883
+你也要	ni ye yao	2882
+你一个人	ni yi ge ren	2881
+你在	ni zai	2880
+你这家伙	ni zhe jia huo	2879
+你知道	ni zhi dao	2878
+你做	ni zuo	2877
+年不	nian bu	2876
+年的	nian de	2875
+年何在	nian he zai	2874
+年降雨量	nian jiang yu liang	2872
+年龄	nian ling	2871
+年前	nian qian	2869
+年轻	nian qing	2868
+年轻人	nian qing ren	2867
+鸟草绝	niao cao jue	2865
+鸟嘈蕨	niao cao jue	2866
+鸟巢	niao chao	2864
+鸟超出	niao chao chu	2863
+鸟巢蕨	niao chao jue	2862
+鸟人	niao ren	2861
+您好	nin hao	2860
+牛啊	niu a	2859
+牛的	niu de	2858
+浓茶	nong cha	2857
+农村	nong cun	2856
+农大	nong da	2855
+弄得	nong de	2854
+弄个	nong ge	2853
+弄喊	nong han	2852
+农行	nong hang	2851
+弄好也	nong hao ye	2850
+农科院	nong ke yuan	2849
+农民	nong min	2848
+浓缩的多是精品	nong suo de duo shi jing pin	2847
+农业	nong ye	2846
+农业大学了	nong ye da xue le	2845
+努力	nu li	2844
+暖和	nuan huo	2843
+女的	nv de	2842
+女孩子	nv hai zi	2841
+女排	nv pai	2840
+女朋友	nv peng you	2839
+女人	nv ren	2838
+女人不闲	nv ren bu xian	2837
+女生	nv sheng	2836
+女娃娃	nv wa wa	2835
+女性	nv xing	2834
+女友	nv you	2833
+哦啊	o a	2832
+噢噢	o o	2831
+讴歌	ou ge	2830
+偶看	ou kan	2829
+欧莱雅	ou lai ya	2828
+欧盟	ou meng	2827
+欧文	ou wen	2826
+偶在	ou zai	2825
+怕不怕	pa bu pa	2824
+爬到	pa dao	2823
+爬树	pa shu	2822
+爬树的	pa shu de	2821
+派对	pai dui	2820
+排列	pai lie	2819
+排名	pai ming	2818
+排序	pai xu	2817
+拍学	pai xue	2816
+牌子	pai zi	2815
+判断	pan duan	2814
+潘家园	pan jia yuan	2813
+盘壳栎	pan ke li	2812
+攀爬	pan pa	2811
+潘潘	pan pan	2810
+盼盼	pan pan	2809
+盘数	pan shu	2808
+叛逃	pan tao	2807
+旁边	pang bian	2806
+旁边的	pang bian de	2805
+跑两圈	pao liang quan	2804
+跑哪儿去了	pao na er qu le	2803
+泡泡	pao pao	2802
+泡泡堂	pao pao tang	2801
+佩服	pei fu	2800
+培训	pei xun	2799
+培养	pei yang	2798
+培育	pei yu	2797
+配乐	pei yue	2796
+配置	pei zhi	2795
+盆距兰	pen ju lan	2794
+喷水池	pen shui chi	2793
+碰到	peng dao	2792
+彭涛	peng tao	2791
+碰头	peng tou	2790
+朋友	peng you	2789
+朋友的	peng you de	2788
+皮薄	pi bao	2787
+批量	pi liang	2786
+毗邻	pi lin	2785
+批评	pi ping	2784
+脾气	pi qi	2783
+偏害共生	pian hai gong sheng	2782
+偏好	pian hao	2781
+偏利共生	pian li gong sheng	2780
+骗人	pian ren	2779
+骗人的	pian ren de	2778
+篇文章	pian wen zhang	2777
+偏斜	pian xie	2776
+便宜	pian yi	2775
+便宜不	pian yi bu	2774
+偏移量	pian yi liang	2773
+漂亮	piao liang	2772
+频度	pin du	2771
+贫困	pin kun	2770
+频率	pin lv	2769
+拼命	pin ming	2768
+拼音	pin yin	2767
+平方的	ping fang de	2766
+平方米	ping fang mi	2765
+评个	ping ge	2764
+苹果	ping guo	2763
+平衡	ping heng	2762
+评价	ping jia	2761
+评价啊	ping jia a	2760
+平均	ping jun	2759
+平均温度	ping jun wen du	2758
+评论	ping lun	2757
+屏幕	ping mu	2756
+评判	ping pan	2755
+坪坡	ping po	2754
+平时	ping shi	2753
+平时我们	ping shi wo men	2752
+平四	ping si	2751
+平坦	ping tan	2750
+评委	ping wei	2749
+评委的	ping wei de	2748
+平卧	ping wo	2747
+平卧阴石蕨	ping wo yin shi jue	2746
+评阅	ping yue	2745
+评职称	ping zhi cheng	2744
+坡度	po du	2743
+坡向	po xiang	2742
+普遍	pu bian	2741
+普查	pu cha	2740
+匍匐	pu fu	2739
+铺面	pu mian	2738
+匍生	pu sheng	2737
+匍生石豆兰	pu sheng shi dou lan	2736
+葡桃	pu tao	2735
+起床	qi chuang	2734
+启动	qi dong	2733
+启动一下	qi dong yi xia	2732
+气阀	qi fa	2731
+气概	qi gai	2730
+七号	qi hao	2729
+其后	qi hou	2728
+气候	qi hou	2727
+期间	qi jian	2726
+期刊	qi kan	2725
+起来	qi lai	2724
+齐鲁大地	qi lu da di	2723
+其内	qi nei	2722
+气派	qi pai	2721
+气人啊	qi ren a	2720
+其实	qi shi	2719
+其他	qi ta	2718
+气息	qi xi	2717
+气象学	qi xiang xue	2716
+企业	qi ye	2715
+启用	qi yong	2714
+汽油	qi you	2713
+其余	qi yu	2712
+气质	qi zhi	2711
+其中	qi zhong	2710
+起重机	qi zhong ji	2709
+其中一个	qi zhong yi ge	2708
+恰当	qia dang	2707
+钱不够了	qian bu gou le	2706
+茜草科	qian cao ke	2705
+前几天	qian ji tian	2704
+前几天给我打电话	qian ji tian gei wo da dian hua	2703
+前进	qian jin	2702
+签了合同	qian le he tong	2701
+前两天	qian liang tian	2700
+荨麻科	qian ma ke	2699
+前面	qian mian	2698
+钱呢	qian ne	2697
+钱少	qian shao	2696
+前途	qian tu	2695
+千万	qian wan	2694
+千万别退	qian wan bie tui	2693
+谦虚	qian xu	2692
+前一段时间	qian yi duan shi jian	2691
+前一段时间按	qian yi duan shi jian an	2690
+签约	qian yue	2689
+签约了	qian yue le	2688
+潜在	qian zai	2687
+前站	qian zhan	2686
+强多了	qiang duo le	2685
+强烈的	qiang lie de	2684
+强忍都不怕	qiang ren dou bu pa	2683
+强势一点	qiang shi yi dian	2682
+强行	qiang xing	2681
+壳斗科	qiao dou ke	3591
+乔灌木	qiao guan mu	2680
+乔木	qiao mu	2679
+俏皮话	qiao pi hua	2678
+切合	qie he	2677
+秦姐	qin jie	2676
+亲近	qin jin	2675
+亲密	qin mi	2674
+亲人	qin ren	2673
+亲缘种	qin yuan zhong	2672
+清楚	qing chu	2671
+清单	qing dan	2670
+青岛	qing dao	2669
+请的保姆	qing de bao mu	2668
+青冈	qing gang	2667
+清高	qing gao	2666
+清国	qing guo	2665
+清河	qing he	2664
+请教	qing jiao	2663
+请教一下	qing jiao yi xia	2662
+情况	qing kuang	2661
+情况下	qing kuang xia	2660
+庆鲁	qing lu	2659
+请你	qing ni	2658
+请你吃饭	qing ni chi fan	2657
+轻松	qing song	2656
+请问	qing wen	2655
+倾斜	qing xie	2654
+倾斜度	qing xie du	2653
+情谊	qing yi	2652
+穷得很	qiong dei hen	2651
+穷人	qiong ren	2650
+穷学生	qiong xue sheng	2649
+琼崖	qiong ya	2648
+琼崖舌蕨	qiong ya she jue	2647
+琼崖是	qiong ya shi	2646
+琼崖石	qiong ya shi	2645
+琼崖石韦	qiong ya shi wei	2644
+秋华	qiu hua	2643
+球兰	qiu lan	2642
+求实	qiu shi	2641
+求证	qiu zheng	2640
+求助	qiu zhu	2639
+去吧	qu ba	2638
+去不去	qu bu qu	2637
+取出来	qu chu lai	2636
+取词	qu ci	2635
+渠道	qu dao	2634
+去的	qu de	2632
+取得	qu de	2633
+去的话	qu de hua	2631
+去掉	qu diao	2630
+驱动	qu dong	2629
+区段	qu duan	2628
+区分	qu fen	2627
+去给你	qu gei ni	2626
+去过	qu guo	2625
+去过的	qu guo de	2624
+去过哦	qu guo o	2623
+去过一次	qu guo yi ci	2622
+去过一个	qu guo yi ge	2621
+区号	qu hao	2620
+去看看	qu kan kan	2619
+去了	qu le	2618
+去了北京	qu le bei jing	2617
+去了吗	qu le ma	2616
+去了哪	qu le na	2615
+去了哪儿	qu le na er	2614
+去了一次	qu le yi ci	2613
+去哪儿	qu na er	2612
+去年	qu nian	2611
+去年不再	qu nian bu zai	2610
+去年的	qu nian de	2609
+去取	qu qu	2608
+去上网	qu shang wang	2607
+趋势	qu shi	2606
+取土	qu tu	2605
+区外	qu wai	2604
+去外国	qu wai guo	2603
+区系	qu xi	2602
+去下	qu xia	2601
+趋向	qu xiang	2600
+取样	qu yang	2599
+取样杆	qu yang gan	2598
+去野外	qu ye wai	2597
+去一次	qu yi ci	2596
+去一下	qu yi xia	2595
+区域	qu yu	2594
+全部	quan bu	2593
+全部取样	quan bu qu yang	2592
+全称	quan cheng	2591
+全程共	quan cheng gong	2590
+全方位	quan fang wei	2589
+全高	quan gao	2588
+全国	quan guo	2587
+全化	quan hua	2586
+劝你	quan ni	2585
+全世界	quan shi jie	2584
+泉水	quan shui	2583
+全文	quan wen	2582
+权限	quan xian	2581
+全新	quan xin	2580
+全选	quan xuan	2579
+确保	que bao	2578
+缺乏	que fa	2577
+雀眉	que mei	2576
+却是	que shi	2575
+确实	que shi	2574
+缺失	que shi	2573
+确实有误差	que shi you wu cha	2572
+缺水	que shui	2571
+缺陷	que xian	2570
+群公告	qun gong gao	2569
+群号	qun hao	2568
+群集	qun ji	2567
+群里	qun li	2566
+群落	qun luo	2565
+群体	qun ti	2564
+然而	ran er	2563
+然后	ran hou	2562
+让我	rang wo	2561
+热带	re dai	2560
+热带林	re dai lin	2559
+热带雨林	re dai yu lin	2558
+热点	re dian	2557
+热河	re he	2556
+热辣果敢	re la guo gan	2555
+热闹	re nao	2554
+热气球	re qi qiu	2553
+热情	re qing	2552
+热线	re xian	2551
+热心	re xin	2550
+认错	ren cuo	2549
+人的	ren de	2548
+人多	ren duo	2547
+任何	ren he	2546
+人家	ren jia	2545
+人家给	ren jia gei	2544
+人间爱	ren jian ai	2543
+人就	ren jiu	2542
+人口	ren kou	2541
+人口多了	ren kou duo le	2540
+人民	ren min	2539
+人肉	ren rou	2538
+人生	ren sheng	2537
+认识	ren shi	2535
+人士	ren shi	2536
+认同	ren tong	2534
+认为	ren wei	2533
+人为干扰	ren wei gan rao	2532
+人文	ren wen	2531
+人物	ren wu	2530
+任务	ren wu	2529
+人像	ren xiang	2528
+人选	ren xuan	2527
+任意	ren yi	2526
+人员	ren yuan	2525
+人在	ren zai	2524
+人在潘家园	ren zai pan jia yuan	2523
+认账	ren zhang	2522
+认真	ren zhen	2521
+认证	ren zheng	2520
+仍然	reng ran	2519
+日本	ri ben	2518
+日期	ri qi	2517
+日语	ri yu	2516
+日子	ri zi	2515
+绒毛	rong mao	2514
+绒毛润楠	rong mao run nan	2513
+容器	rong qi	2512
+榕属	rong shu	2511
+榕树	rong shu	2510
+容易	rong yi	2509
+荣誉	rong yu	2508
+如果	ru guo	2507
+如果不是	ru guo bu shi	2506
+如果那时候	ru guo na shi hou	2505
+如果哦	ru guo o	2504
+如果有	ru guo you	2503
+入口	ru kou	2502
+入侵	ru qin	2501
+入侵植物	ru qin zhi wu	2500
+如有可能	ru you ke neng	2499
+软件	ruan jian	2498
+软件包	ruan jian bao	2497
+瑞士	rui shi	2496
+润国	run guo	2495
+润楠	run nan	2494
+润色	run se	2493
+散步	san bu	2492
+三叉苦	san cha ku	2491
+三个	san ge	2490
+三级搜	san ji sou	2489
+三角	san jiao	2488
+三角形	san jiao xing	2487
+三聚氰胺	san ju qing an	2486
+散热孔	san re kong	2485
+散热性能	san re xing neng	2484
+三台	san tai	2483
+三亚	san ya	2482
+三种	san zhong	2481
+三种附生	san zhong fu sheng	2480
+桑科	sang ke	2479
+扫描	sao miao	2478
+骚扰	sao rao	2477
+嫂子	sao zi	2476
+色狼不厌啊	se lang bu yan a	2475
+森环保所	sen huan bao suo	2474
+森环森保所	sen huan sen bao suo	2473
+森林	sen lin	2472
+森林生态	sen lin sheng tai	2471
+森林细根	sen lin xi gen	2470
+啥都没有	sha dou mei you	2469
+傻鸟	sha niao	2468
+啥事	sha shi	2467
+杀手	sha shou	2466
+啥意思	sha yi si	2465
+筛选	shai xuan	2464
+筛子	shai zi	2463
+删除	shan chu	2462
+删除此文件	shan chu ci wen jian	2461
+山地	shan di	2460
+山地常绿	shan di chang lv	2459
+山地常绿林	shan di chang lv lin	2458
+山地雨林	shan di yu lin	2457
+删掉	shan diao	2456
+山顶	shan ding	2455
+山东	shan dong	2454
+山东高校	shan dong gao xiao	2453
+山矾	shan fan	2452
+善黄皮	shan huang pi	2451
+山脊	shan ji	2450
+山姜	shan jiang	2449
+山龙眼	shan long yan	2448
+山脉	shan mai	2447
+山泉水	shan quan shui	2446
+山上	shan shang	2445
+山师	shan shi	2444
+山下	shan xia	2443
+山子	shan zi	2442
+上班	shang ban	2441
+上班了	shang ban le	2440
+上边	shang bian	2439
+上不了	shang bu liao	2438
+上层	shang ceng	2437
+上车	shang che	2436
+商城	shang cheng	2435
+上次	shang ci	2434
+上的	shang de	2433
+上过	shang guo	2432
+上海	shang hai	2431
+上海去了	shang hai qu le	2430
+商户	shang hu	2429
+商家	shang jia	2428
+上街吃粽子没有	shang jie chi zong zi mei you	2427
+上进	shang jin	2426
+上九	shang jiu	2425
+上课	shang ke	2424
+上课的	shang ke de	2423
+上了	shang le	2422
+商量	shang liang	2421
+商量一下	shang liang yi xia	2420
+上锣鼓	shang luo gu	2419
+上门	shang men	2418
+上面	shang mian	2417
+商品	shang pin	2416
+商铺	shang pu	2415
+商丘	shang qiu	2414
+上去	shang qu	2413
+上山	shang shan	2412
+上述	shang shu	2411
+上属于	shang shu yu	2410
+上网	shang wang	2409
+上网不受限制	shang wang bu shou xian zhi	2408
+上学	shang xue	2407
+上一代人的	shang yi dai ren de	2406
+尚有	shang you	2405
+上周	shang zhou	2404
+少部分	shao bu fen	2403
+少不入川	shao bu ru chuan	2402
+少的	shao de	2401
+稍等	shao deng	2400
+稍等啊	shao deng a	2399
+芍兰	shao lan	2398
+少了	shao le	2397
+少了一件	shao le yi jian	2396
+少林	shao lin	2395
+稍稍	shao shao	2394
+少数	shao shu	2393
+少数民族	shao shu min zu	2392
+烧水喝	shao shui he	2391
+少伟	shao wei	2390
+稍微	shao wei	2389
+稍微修改	shao wei xiu gai	2388
+少一个	shao yi ge	2387
+社会	she hui	2386
+设计	she ji	2385
+舌蕨	she jue	2384
+设立	she li	2383
+设么好	she me hao	2382
+摄氏度	she shi du	2381
+舌头	she tou	2380
+设为	she wei	2379
+摄影	she ying	2378
+设置	she zhi	2377
+伸出	shen chu	2376
+伸到	shen dao	2375
+身份证	shen fen zheng	2374
+审稿人	shen gao ren	2373
+什么	shen me	2372
+什么的	shen me de	2371
+什么好东东	shen me hao dong dong	2370
+什么嫩	shen me nen	2368
+什么呢	shen me ni	2369
+什么时候	shen me shi hou	2367
+什么时候答辩	shen me shi hou da bian	2366
+什么问题	shen me wen ti	2365
+什么影响	shen me ying xiang	2364
+什么原因	shen me yuan yin	2363
+神庙	shen miao	2362
+甚念	shen nian	2361
+申请	shen qing	2360
+身上	shen shang	2359
+身体	shen ti	2358
+沈阳	shen yang	2357
+甚至	shen zhi	2356
+省的	sheng de	2355
+省得你	sheng de ni	2354
+省份	sheng fen	2353
+省会	sheng hui	2352
+生活	sheng huo	2351
+生活不错	sheng huo bu cuo	2350
+生活待遇	sheng huo dai yu	2349
+生活得	sheng huo dei	2348
+生活得不粗	sheng huo dei bu cu	2347
+生活方便	sheng huo fang bian	2346
+生活型	sheng huo xing	2345
+升级	sheng ji	2344
+生境	sheng jing	2343
+生理	sheng li	2342
+生米	sheng mi	2341
+生命	sheng ming	2340
+生气	sheng qi	2339
+生日	sheng ri	2338
+省事	sheng shi	2337
+生水	sheng shui	2336
+生态	sheng tai	2335
+生态旅游	sheng tai lv you	2334
+生态体积	sheng tai ti ji	2333
+生态系统	sheng tai xi tong	2332
+生态习性	sheng tai xi xing	2331
+生态学	sheng tai xue	2330
+生态学报	sheng tai xue bao	2329
+生态学会	sheng tai xue hui	2328
+省藤	sheng teng	2327
+生物	sheng wu	2326
+生物多样性	sheng wu duo yang xing	2325
+生物多样性的	sheng wu duo yang xing de	2324
+生物多要哪个行	sheng wu duo yao na ge xing	2323
+生物量	sheng wu liang	2322
+生物系	sheng wu xi	2321
+生物学	sheng wu xue	2320
+生意	sheng yi	2319
+生意圈	sheng yi quan	2318
+剩余	sheng yu	2317
+声誉	sheng yu	2316
+生长	sheng zhang	2315
+生长型	sheng zhang xing	2314
+生长在	sheng zhang zai	2313
+生殖健康	sheng zhi jian kang	2312
+绳子	sheng zi	2311
+是啊	shi a	2310
+石壁	shi bi	2309
+是必备的	shi bi bei de	2308
+识别	shi bie	2307
+是不是	shi bu shi	2306
+是不是都	shi bu shi dou	2305
+是不是要	shi bu shi yao	2304
+时不要	shi bu yao	2303
+匙唇兰	shi chun lan	5654
+师大	shi da	2302
+是代码了	shi dai ma le	2301
+使得	shi de	2300
+实地	shi di	2299
+师弟	shi di	2298
+是地主	shi di zhu	2297
+石吊龃苔	shi diao ju tai	2296
+石豆	shi dou	2295
+石豆兰	shi dou lan	2294
+石豆毛兰	shi dou mao lan	2293
+湿度	shi du	2292
+是多少	shi duo shao	2291
+释放	shi fang	2290
+石峰	shi feng	2289
+石峰顶	shi feng ding	2288
+是否	shi fou	2287
+是个	shi ge	2286
+适合	shi he	2285
+是很	shi hen	2284
+时候	shi hou	2283
+时候来	shi hou lai	2282
+石斛	shi hu	2281
+实际	shi ji	2280
+湿季	shi ji	2279
+实践	shi jian	2278
+时间	shi jian	2277
+时间爱你	shi jian ai ni	2276
+时间段	shi jian duan	2275
+时间少	shi jian shao	2274
+世界	shi jie	2273
+师姐	shi jie	2272
+世界兰花	shi jie lan hua	2271
+市静安	shi jing an	2270
+石景山	shi jing shan	2269
+试卷	shi juan	2268
+视觉	shi jue	2267
+时空	shi kong	2266
+试了一试	shi le yi shi	2265
+实力	shi li	2264
+石榴树	shi liu shu	2263
+师妹	shi mei	2262
+师母	shi mu	2261
+视频	shi pin	2260
+时期	shi qi	2259
+事情	shi qing	2258
+十全九美	shi quan jiu mei	2257
+十全十美	shi quan shi mei	2256
+湿润	shi run	2255
+实生苗	shi sheng miao	2254
+试试	shi shi	2251
+实施	shi shi	2253
+实时	shi shi	2252
+试试看	shi shi kan	2250
+是台座	shi tai zuo	2249
+食堂	shi tang	2248
+食堂不大	shi tang bu da	2247
+食堂吃饭	shi tang chi fan	2246
+石头面	shi tou mian	2245
+仕途	shi tu	2244
+失望了	shi wang le	2243
+石韦	shi wei	2242
+是我	shi wo	2241
+失误	shi wu	2240
+是无恶	shi wu e	2239
+事先	shi xian	2238
+实现	shi xian	2237
+石仙	shi xian	2236
+实现偶那个	shi xian ou na ge	2235
+石仙桃	shi xian tao	2234
+师小红	shi xiao hong	2233
+湿行常绿	shi xing chang lv	2232
+湿性常绿阔叶林	shi xing chang lv kuo ye lin	2231
+师兄	shi xiong	2230
+师兄们	shi xiong men	2229
+试验	shi yan	2227
+实验	shi yan	2228
+实验员	shi yan yuan	2226
+是要好好学习	shi yao hao hao xue xi	2225
+事业	shi ye	2224
+事业大内	shi ye da nei	2223
+十一	shi yi	2222
+试一试	shi yi shi	2221
+示意图	shi yi tu	2220
+十一月份	shi yi yue fen	2219
+适应	shi ying	2218
+适应方法	shi ying fang fa	2217
+适应社会	shi ying she hui	2216
+使用	shi yong	2215
+实用	shi yong	2214
+使用方法	shi yong fang fa	2213
+使用权	shi yong quan	2212
+使用人	shi yong ren	2211
+实用性	shi yong xing	2210
+石油	shi you	2209
+是指	shi zhi	2208
+湿重	shi zhong	2207
+狮子王	shi zi wang	2206
+受不了	shou bu liao	2205
+收藏	shou cang	2204
+首次	shou ci	2203
+收到	shou dao	2202
+受到了	shou dao le	2201
+收到了吧	shou dao le ba	2200
+手电	shou dian	2199
+首都师大	shou du shi da	2198
+手段	shou duan	2197
+收费	shou fei	2196
+手机	shou ji	2195
+收集	shou ji	2194
+手机号	shou ji hao	2193
+首家	shou jia	2192
+收款人	shou kuan ren	2191
+收录	shou lu	2190
+寿命	shou ming	2189
+收钱	shou qian	2188
+收入	shou ru	2187
+受伤	shou shang	2186
+收拾一下	shou shi yi xia	2185
+手头	shou tou	2184
+首选	shou xuan	2183
+首页	shou ye	2182
+手中	shou zhong	2181
+树顶	shu ding	2180
+熟饭	shu fan	2179
+舒服	shu fu	2177
+束缚	shu fu	2178
+树干	shu gan	2176
+树干上	shu gan shang	2175
+树高	shu gao	2174
+树冠	shu guan	2173
+书籍	shu ji	2172
+数据	shu ju	2171
+数据比较	shu ju bi jiao	2170
+数据集	shu ju ji	2169
+数据库	shu ju ku	2168
+树立	shu li	2167
+梳理	shu li	2166
+数量	shu liang	2165
+树苗	shu miao	2164
+书名	shu ming	2163
+数目	shu mu	2161
+树木	shu mu	2162
+树木上	shu mu shang	2160
+树皮	shu pi	2159
+熟人	shu ren	2158
+输入	shu ru	2157
+蜀山	shu shan	2156
+树上	shu shang	2155
+树身	shu shen	2153
+树神	shu shen	2154
+熟识	shu shi	2152
+熟悉	shu xi	2151
+属下	shu xia	2150
+树下	shu xia	2149
+属于	shu yu	2148
+术语	shu yu	2147
+数着	shu zhe	2146
+树种	shu zhong	2145
+数字	shu zi	2144
+刷牙	shua ya	2143
+帅哥	shuai ge	2142
+帅气	shuai qi	2141
+帅小伙	shuai xiao huo	2140
+爽吧	shuang ba	2139
+双胞胎	shuang bao tai	2138
+双击	shuang ji	2137
+双绳法	shuang sheng fa	2136
+双收的	shuang shou de	2135
+双双	shuang shuang	2134
+双筒	shuang tong	2133
+双子叶	shuang zi ye	2132
+睡不着	shui bu zhao	2131
+睡大觉	shui da jiao	2130
+睡大觉放寒假爱上的人吹灭大惊失色开发及附件多	shui da jiao fang han jia ai shang de ren chui mie da jing shi se kai fa ji fu jian duo	2129
+谁的	shui de	2128
+水分	shui fen	2127
+谁敢	shui gan	2126
+水沟边	shui gou bian	2125
+睡觉	shui jiao	2124
+水晶鞋	shui jing xie	2123
+睡了	shui le	2122
+睡了个方块	shui le ge fang kuai	2121
+睡了一觉	shui le yi jiao	2120
+水量	shui liang	2119
+水龙骨科	shui long gu ke	2118
+谁能	shui neng	2117
+水平	shui ping	2116
+水生	shui sheng	2115
+水生木子	shui sheng mu zi	2114
+谁说	shui shuo	2113
+谁也少	shui ye shao	2112
+睡一会	shui yi hui	2111
+谁有	shui you	2110
+谁有吗	shui you ma	2109
+税玉民	shui yu min	2108
+税玉民内的	shui yu min nei de	2107
+水中	shui zhong	2106
+顺风	shun feng	2104
+顺丰	shun feng	2105
+顺路了	shun lu le	2103
+说吧	shuo ba	2102
+硕博	shuo bo	2101
+说不好	shuo bu hao	2100
+说不了	shuo bu liao	2099
+说的	shuo de	2098
+说的不一样	shuo de bu yi yang	2097
+说服力	shuo fu li	2096
+说跟我	shuo gen wo	2095
+说话	shuo hua	2094
+说了	shuo le	2093
+说明	shuo ming	2092
+硕士	shuo shi	2091
+说说	shuo shuo	2090
+说要	shuo yao	2089
+说一下	shuo yi xia	2088
+四川	si chuan	2087
+四大	si da	2086
+死的	si de	2085
+死的有机质	si de you ji zhi	2084
+私服开始打发	si fu kai shi da fa	2083
+四结交亲眼荣	si jie jiao qin yan rong	2082
+思考	si kao	2081
+四楞	si leng	2080
+思路	si lu	2079
+司马	si ma	2078
+司马南	si ma nan	2077
+死木	si mu	2076
+私人	si ren	2075
+四舍五入	si she wu ru	2074
+死树	si shu	2073
+斯塔夫	si ta fu	2072
+四条	si tiao	2071
+死亡	si wang	2070
+思想	si xiang	2069
+死心眼	si xin yan	2068
+四张	si zhang	2067
+送不送	song bu song	2066
+送到	song dao	2065
+送的花	song de hua	2064
+送过去	song guo qu	2063
+送货	song huo	2062
+送货上门	song huo shang men	2061
+松了	song le	2060
+松林	song lin	2059
+宋永昌	song yong chang	2058
+搜狗	sou gou	2057
+搜狗五笔	sou gou wu bi	2056
+搜狐	sou hu	2055
+搜集	sou ji	2054
+搜索	sou suo	2053
+速度	su du	2052
+塑料	su liao	2051
+塑料袋	su liao dai	2050
+塑料套	su liao tao	2049
+诉求	su qiu	2048
+宿舍	su she	2047
+素质	su zhi	2046
+宿主	su zhu	2045
+算了	suan le	2044
+算了吧	suan le ba	2043
+酸奶了	suan nai le	2042
+算起来	suan qi lai	2041
+算是	suan shi	2040
+随便	sui bian	2039
+虽然	sui ran	2038
+碎桃	sui tao	2037
+碎叶蒲桃	sui ye pu tao	2036
+随意	sui yi	2035
+随意的	sui yi de	2034
+岁月	sui yue	2033
+随着	sui zhe	2032
+孙老师	sun lao shi	2031
+孙尚香	sun shang xiang	2030
+孙叔才	sun shu cai	2029
+所长	suo chang	2013
+所长去了	suo chang qu le	2012
+所处	suo chu	2028
+所带	suo dai	2027
+索道	suo dao	2026
+所得分机会	suo de fen ji hui	2025
+所里	suo li	2024
+所里吃	suo li chi	2023
+所里的情况	suo li de qing kuang	2022
+所属	suo shu	2021
+所研究	suo yan jiu	2020
+所以	suo yi	2019
+所有	suo you	2018
+所有的	suo you de	2017
+所在	suo zai	2016
+所在国	suo zai guo	2015
+所占	suo zhan	2014
+他们	ta men	2011
+她们	ta men	2010
+它们	ta men	2009
+踏实	ta shi	2008
+他说	ta shuo	2007
+踏雪	ta xue	2006
+太不讲道理	tai bu jiang dao li	2005
+太长	tai chang	2004
+太粗	tai cu	2003
+态度	tai du	2002
+太多	tai duo	2001
+太多的	tai duo de	2000
+太多了	tai duo le	1999
+太费时间	tai fei shi jian	1998
+太高	tai gao	1997
+太久了	tai jiu le	1996
+太酷	tai ku	1995
+苔类	tai lei	1994
+太平公主	tai ping gong zhu	1993
+泰山医学院	tai shan yi xue yuan	1992
+台湾	tai wan	1991
+苔藓	tai xian	1990
+苔藓备注	tai xian bei zhu	1989
+太小	tai xiao	1988
+太远了	tai yuan le	1987
+弹不出	tan bu chu	1986
+弹不出来	tan bu chu lai	1985
+弹出	tan chu	1984
+谈得来	tan de lai	1983
+谈对象	tan dui xiang	1982
+探戈	tan ge	1981
+碳固定	tan gu ding	1980
+谈过	tan guo	1979
+谈过分手的	tan guo fen shou de	1978
+叹了	tan le	1977
+谈判	tan pan	1976
+谈谈	tan tan	1975
+探讨	tan tao	1974
+弹跳	tan tiao	1973
+探险	tan xian	1972
+唐庄	tang zhuang	1971
+淘宝	tao bao	1970
+淘宝网	tao bao wang	1969
+桃花运	tao hua yun	1968
+讨论	tao lun	1967
+讨人喜欢	tao ren xi huan	1966
+涛涛	tao tao	1965
+特别	te bie	1964
+特别的	te bie de	1963
+特别是	te bie shi	1962
+特称为	te cheng wei	1961
+特点	te dian	1960
+特殊	te shu	1959
+特殊符号	te shu fu hao	1958
+特性	te xing	1957
+特有	te you	1956
+特征	te zheng	1955
+藤本	teng ben	1954
+藤黄科	teng huang ke	1953
+疼你	teng ni	1952
+提不出来	ti bu chu lai	1951
+剔除	ti chu	1950
+提出	ti chu	1949
+提出过	ti chu guo	1948
+提到	ti dao	1947
+提高	ti gao	1946
+提供	ti gong	1945
+体积	ti ji	1944
+提交	ti jiao	1943
+提了一台	ti le yi tai	1942
+题录	ti lu	1941
+题目	ti mu	1940
+提前	ti qian	1939
+提前去	ti qian qu	1938
+提取	ti qu	1937
+提示	ti shi	1936
+体现的	ti xian de	1935
+提些建议	ti xie jian yi	1934
+题意	ti yi	1933
+提议	ti yi	1932
+体育	ti yu	1931
+梯子	ti zi	1930
+天班	tian ban	1929
+天不早了	tian bu zao le	1928
+填充	tian chong	1927
+天地	tian di	1926
+天地存我心	tian di cun wo xin	1925
+天地村我心	tian di cun wo xin	1924
+天地间	tian di jian	1923
+天府之国	tian fu zhi guo	1922
+天高云淡	tian gao yun dan	1921
+添加	tian jia	1920
+天津	tian jin	1919
+天冷了	tian leng le	1918
+天料木	tian liao mu	1917
+添麻烦	tian ma fan	1916
+天南星	tian nan xing	1915
+天南星科	tian nan xing ke	1914
+天平	tian ping	1913
+天气	tian qi	1912
+天气不好	tian qi bu hao	1911
+天然林	tian ran lin	1910
+天然气	tian ran qi	1909
+天数	tian shu	1908
+天天	tian tian	1907
+天晚	tian wan	1906
+天下	tian xia	1905
+填写	tian xie	1904
+跳到	tiao dao	1903
+条件	tiao jian	1902
+条件啊	tiao jian a	1901
+条舌兰	tiao she lan	1900
+调试	tiao shi	1899
+条文	tiao wen	1898
+条线	tiao xian	1897
+挑选	tiao xuan	1896
+铁角蕨	tie jiao jue	1895
+铁路	tie lu	1894
+铁路局	tie lu ju	1893
+贴膜	tie mo	1892
+帖子	tie zi	1891
+挺不错	ting bu cuo	1890
+听过	ting guo	1889
+挺好	ting hao	1888
+挺好吧	ting hao ba	1887
+挺好的	ting hao de	1886
+听了	ting le	1885
+听说	ting shuo	1884
+听说过	ting shuo guo	1883
+听说了	ting shuo le	1882
+听说她对他女朋友非常好	ting shuo ta dui ta nv peng you fei chang hao	1881
+听听	ting ting	1880
+同胞	tong bao	1879
+同步	tong bu	1878
+同城	tong cheng	1877
+佟大为	tong da wei	1876
+通风	tong feng	1875
+通过	tong guo	1874
+通过比较	tong guo bi jiao	1873
+统计	tong ji	1872
+痛快	tong kuai	1871
+同情	tong qing	1870
+同纬度	tong wei du	1869
+同学	tong xue	1868
+同学没有	tong xue mei you	1867
+通讯录	tong xun lu	1866
+同意	tong yi	1865
+统一	tong yi	1864
+同义词	tong yi ci	1863
+统一的题目	tong yi de ti mu	1862
+同一个种	tong yi ge zhong	1861
+通知	tong zhi	1859
+同志	tong zhi	1860
+通知我	tong zhi wo	1858
+通知一下	tong zhi yi xia	1857
+童子	tong zi	1856
+投出去	tou chu qu	1855
+投出去以后	tou chu qu yi hou	1854
+头都大了	tou dou da le	1853
+投稿	tou gao	1852
+投入	tou ru	1851
+投诉	tou su	1850
+透透气	tou tou qi	1849
+头之前	tou zhi qian	1848
+投资	tou zi	1847
+土地	tu di	1846
+土垫层	tu dian ceng	1845
+图鉴	tu jian	1844
+途径	tu jing	1843
+图片	tu pian	1842
+图谱	tu pu	1841
+土壤	tu rang	1840
+图书	tu shu	1839
+图书馆	tu shu guan	1838
+土体	tu ti	1837
+图像	tu xiang	1836
+土样	tu yang	1835
+团员	tuan yuan	1834
+团圆	tuan yuan	1833
+推迟	tui chi	1832
+推荐	tui jian	1831
+推荐一下	tui jian yi xia	1830
+退款	tui kuan	1829
+推销	tui xiao	1828
+推销一下	tui xiao yi xia	1827
+退休金	tui xiu jin	1826
+拓宽	tuo kuan	1825
+拖拉机	tuo la ji	1824
+拖泥带水	tuo ni dai shui	1823
+托配啤酒	tuo pei pi jiu	1822
+拖着	tuo zhe	1821
+挖出来	wa chu lai	1820
+哇凉	wa liang	1819
+瓦你们	wa ni men	1818
+挖墙脚	wa qiang jiao	1817
+娃娃	wa wa	1816
+外边	wai bian	1815
+外边住	wai bian zhu	1814
+外层	wai ceng	1813
+外人不得	wai ren bu de	1812
+外省	wai sheng	1811
+外围	wai wei	1810
+外文	wai wen	1809
+完毕	wan bi	1808
+万沉不了	wan chen bu liao	1807
+完成	wan cheng	1806
+完成不了	wan cheng bu liao	1805
+万德	wan de	1804
+玩法	wan fa	1803
+万方	wan fang	1802
+完好	wan hao	1801
+完好无损	wan hao wu sun	1800
+玩会吧	wan hui ba	1799
+完了就没有了	wan liao jiu mei you le	1798
+完美	wan mei	1797
+完美版本	wan mei ban ben	1796
+万难	wan nan	1795
+皖南	wan nan	1794
+万能	wan neng	1793
+玩去	wan qu	1792
+万人敌	wan ren di	1791
+晚上	wan shang	1790
+万寿山	wan shou shan	1789
+玩玩	wan wan	1788
+完整	wan zheng	1787
+往北	wang bei	1786
+王兵	wang bing	1785
+望夫成龙	wang fu cheng long	1784
+网格	wang ge	1783
+网关	wang guan	1782
+王辉	wang hui	1781
+忘记	wang ji	1780
+王慷林	wang kang lin	1779
+网孔	wang kong	1778
+王老师	wang lao shi	1777
+网老四	wang lao si	1776
+忘了	wang le	1775
+网路	wang lu	1774
+网络	wang luo	1773
+王宁	wang ning	1772
+望去	wang qu	1771
+枉然	wang ran	1770
+网傻瓜	wang sha gua	1769
+网上	wang shang	1768
+网上银行	wang shang yin hang	1767
+网速	wang su	1766
+网通	wang tong	1765
+往往	wang wang	1764
+王五	wang wu	1763
+王熙凤	wang xi feng	1762
+网页	wang ye	1761
+网页都打不开	wang ye dou da bu kai	1760
+网页上	wang ye shang	1759
+网易	wang yi	1758
+网银	wang yin	1757
+望远镜	wang yuan jing	1756
+王云和	wang yun he	1755
+网站	wang zhan	1754
+网站上	wang zhan shang	1753
+王者	wang zhe	1752
+网址	wang zhi	1751
+围城	wei cheng	1750
+围成	wei cheng	1749
+违法	wei fa	1748
+为工作	wei gong zuo	1747
+微观	wei guan	1746
+维管	wei guan	1745
+维管束	wei guan shu	1744
+维管植物	wei guan zhi wu	1743
+维护	wei hu	1742
+微环境	wei huan jing	1741
+未婚	wei hun	1740
+微机	wei ji	1739
+维基百科	wei ji bai ke	1738
+未来	wei lai	1737
+为了	wei le	1736
+微粒	wei li	1735
+为嘛	wei ma	1734
+卫矛	wei mao	1733
+为你	wei ni	1732
+围墙	wei qiang	1731
+委屈	wei qu	1730
+为人不识	wei ren bu shi	1729
+为什么	wei shen me	1728
+微生物	wei sheng wu	1727
+微生物的	wei sheng wu de	1726
+未说	wei shuo	1725
+委婉	wei wan	1724
+微小	wei xiao	1723
+位于	wei yu	1722
+为止	wei zhi	1721
+位置	wei zhi	1720
+未知	wei zhi	1719
+为主	wei zhu	1718
+温带	wen dai	1717
+温带林	wen dai lin	1716
+文档	wen dang	1715
+稳定	wen ding	1714
+稳定了	wen ding le	1713
+稳定性	wen ding xing	1712
+温度	wen du	1711
+温度湿度	wen du shi du	1710
+温度与	wen du yu	1709
+文国	wen guo	1708
+文件	wen jian	1707
+文件夹	wen jian jia	1706
+文具店	wen ju dian	1705
+问卷调查	wen juan diao cha	1704
+文科	wen ke	1703
+蚊母树	wen mu shu	1702
+文凭	wen ping	1701
+温湿度	wen shi du	1700
+温湿度计	wen shi du ji	1699
+温湿记	wen shi ji	1698
+问她	wen ta	1697
+问题	wen ti	1696
+问问	wen wen	1695
+问问一下	wen wen yi xia	1694
+问我呢	wen wo ne	1693
+文献	wen xian	1692
+问斩	wen zhan	1691
+文章	wen zhang	1690
+文章了	wen zhang le	1689
+文章目录	wen zhang mu lu	1688
+文章有用	wen zhang you yong	1687
+我啊	wo a	1686
+我啊很羡慕他女朋友	wo a hen xian mu ta nv peng you	1685
+我爱你	wo ai ni	1684
+我办公五十三人	wo ban gong wu shi san ren	1683
+我办理	wo ban li	1682
+我不太清楚	wo bu tai qing chu	1681
+我不太想搬家	wo bu tai xiang ban jia	1680
+我的	wo de	1679
+我的改了	wo de gai le	1678
+我的手机	wo de shou ji	1677
+我的邮箱	wo de you xiang	1676
+我而今	wo er jin	1675
+我发短信给你	wo fa duan xin gei ni	1674
+我非常稀罕他	wo fei chang xi han ta	1673
+我非常喜欢你了	wo fei chang xi huan ni le	1672
+我过去了	wo guo qu le	1671
+我还	wo hai	1670
+我记得	wo ji de	1669
+我家共九口人	wo jia gong jiu kou ren	1668
+我家禽笑着	wo jia qin xiao zhe	1667
+我家是个人口大家	wo jia shi ge ren kou da jia	1666
+我叫秦这	wo jiao qin zhe	1665
+我就	wo jiu	1664
+我看见他	wo kan jian ta	1663
+我看看	wo kan kan	1662
+我买了以后	wo mai le yi hou	1661
+我们	wo men	1660
+我去	wo qu	1659
+我去拿	wo qu na	1658
+我是	wo shi	1657
+我是秦小	wo shi qin xiao	1656
+我是网络技术版的	wo shi wang luo ji shu ban de	1655
+我是想	wo shi xiang	1654
+我试一试	wo shi yi shi	1653
+我说	wo shuo	1652
+我司	wo si	1651
+我下载	wo xia zai	1650
+我下载一篇文献	wo xia zai yi pian wen xian	1649
+我想	wo xiang	1648
+我也	wo ye	1647
+我也要	wo ye yao	1646
+我也要走了	wo ye yao zou le	1645
+我遇上一代人	wo yu shang yi dai ren	1644
+我再	wo zai	1643
+我怎么同时喜欢俩隔热恩	wo zen me tong shi xi huan liang ge re en	1642
+我找到	wo zhao dao	1641
+我真的好想大致快点	wo zhen de hao xiang da zhi kuai dian	1640
+我仔细	wo zi xi	1639
+五笔	wu bi	1638
+误差	wu cha	1637
+无产阶级	wu chan jie ji	1636
+武当山	wu dang shan	1635
+吴丁	wu ding	1634
+无法	wu fa	1633
+无费用	wu fei yong	1632
+无辅助	wu fu zhu	1631
+乌龟	wu gui	1630
+无痕	wu hen	1629
+五湖四海	wu hu si hai	1628
+五环路	wu huan lu	1627
+五脊毛兰	wu ji mao lan	1626
+误解较擒下	wu jie jiao qin xia	1625
+物理	wu li	1624
+物理学	wu li xue	1623
+五列木	wu lie mu	1622
+无列木	wu lie mu	1621
+无权	wu quan	1620
+无全文	wu quan wen	1619
+无色	wu se	1618
+物色	wu se	1617
+无所谓	wu suo wei	1616
+无所用心	wu suo yong xin	1615
+梧桐科	wu tong ke	1614
+无线	wu xian	1613
+无线电	wu xian dian	1612
+无限制	wu xian zhi	1611
+乌心樟	wu xin zhang	1610
+午休	wu xiu	1609
+午休一会	wu xiu yi hui	1608
+五一	wu yi	1607
+吴毅	wu yi	1606
+吴毅伟	wu yi wei	1605
+物质	wu zhi	1604
+物质哦那个	wu zhi o na ge	1603
+物种	wu zhong	1602
+物种丰富度	wu zhong feng fu du	1601
+物种数	wu zhong shu	1600
+喜爱	xi ai	1599
+细胞	xi bao	1598
+西北	xi bei	1597
+西城区	xi cheng qu	1596
+细齿柃	xi chi ling	1595
+西单	xi dan	1594
+系诶邪恶	xi ei xie e	1593
+洗发液	xi fa ye	1592
+细分为	xi fen wei	1591
+细跟	xi gen	1589
+细根	xi gen	1590
+习惯	xi guan	1588
+西红柿	xi hong shi	1587
+喜欢	xi huan	1586
+喜欢吃	xi huan chi	1585
+喜欢兰花	xi huan lan hua	1584
+喜欢美女	xi huan mei nv	1583
+系列	xi lie	1582
+西南	xi nan	1581
+悉尼	xi ni	1580
+犀牛鸟	xi niu niao	1579
+吸取	xi qu	1578
+西山	xi shan	1577
+稀少树种	xi shao shu zhong	1576
+吸收	xi shou	1575
+洗手间	xi shou jian	1574
+系数	xi shu	1573
+西双版纳	xi shuang ban na	1572
+系统	xi tong	1571
+系统的	xi tong de	1570
+系统盘	xi tong pan	1569
+希望	xi wang	1568
+希望大	xi wang da	1567
+希望能够	xi wang neng gou	1566
+西站	xi zhan	1565
+下班	xia ban	1564
+下班后	xia ban hou	1563
+下班了	xia ban le	1562
+下部	xia bu	1561
+下不了	xia bu liao	1560
+下垂	xia chui	1559
+下次	xia ci	1558
+下大雨	xia da yu	1557
+下单	xia dan	1556
+下到	xia dao	1555
+下格	xia ge	1554
+下个月	xia ge yue	1553
+吓唬	xia hu	1552
+下级	xia ji	1551
+下来	xia lai	1550
+下了	xia le	1549
+瞎忙	xia mang	1548
+下面	xia mian	1547
+下面就	xia mian jiu	1546
+下去	xia qu	1545
+下山	xia shan	1544
+下午	xia wu	1543
+下午到的	xia wu dao de	1542
+下午再说	xia wu zai shuo	1541
+下辖	xia xia	1540
+下线	xia xian	1539
+下乡	xia xiang	1538
+狭叶	xia ye	1537
+狭叶金石斛	xia ye jin shi hu	1536
+狭叶书带蕨	xia ye shu dai jue	1535
+下一步	xia yi bu	1534
+下一代	xia yi dai	1533
+下一个	xia yi ge	1532
+下一下	xia yi xia	1531
+下雨	xia yu	1530
+下载	xia zai	1529
+下载不	xia zai bu	1528
+下载不到	xia zai bu dao	1527
+下载不了	xia zai bu le	1526
+下载地址	xia zai di zhi	1525
+下载了	xia zai le	1524
+下载文献	xia zai wen xian	1523
+下载下来	xia zai xia lai	1522
+下周	xia zhou	1521
+下周二	xia zhou er	1520
+先不要	xian bu yao	1519
+县城	xian cheng	1518
+先吃饭	xian chi fan	1517
+先吃饭吧	xian chi fan ba	1516
+先吃饭去	xian chi fan qu	1515
+先吃饭去吧	xian chi fan qu ba	1514
+现对而言	xian dui er yan	1513
+先看	xian kan	1512
+先看看	xian kan kan	1511
+先来	xian lai	1510
+先忙吧	xian mang ba	1509
+羡慕	xian mu	1508
+先去	xian qu	1507
+仙人掌	xian ren zhang	1506
+仙人掌科	xian ren zhang ke	1505
+先生	xian sheng	1504
+鲜生卷	xian sheng juan	1503
+藓生卷瓣兰	xian sheng juan ban lan	1502
+显示	xian shi	1501
+现实	xian shi	1500
+显示不出来	xian shi bu chu lai	1499
+显示不了	xian shi bu liao	1498
+显示值	xian shi zhi	1497
+线桃	xian tao	1496
+线条图	xian tiao tu	1495
+纤维	xian wei	1494
+闲杂	xian za	1493
+现在	xian zai	1492
+限制	xian zhi	1491
+线枝蒲桃	xian zhi pu tao	1490
+限制在	xian zhi zai	1489
+鲜重	xian zhong	1488
+现状	xian zhuang	1487
+香八角	xiang ba jiao	1485
+向八角	xiang ba jiao	1486
+想办法	xiang ban fa	1484
+相比	xiang bi	1483
+想不起来	xiang bu qi lai	1482
+相处之道	xiang chu zhi dao	1481
+相当多	xiang dang duo	1480
+向导	xiang dao	1479
+相对	xiang dui	1478
+相对较少	xiang dui jiao shao	1477
+相对于	xiang dui yu	1476
+相对照	xiang dui zhao	1475
+想法	xiang fa	1474
+相反	xiang fan	1473
+香港	xiang gang	1472
+相隔	xiang ge	1471
+香格里拉	xiang ge li la	1470
+相关	xiang guan	1469
+相关性	xiang guan xing	1468
+想过去	xiang guo qu	1467
+想好	xiang hao	1466
+厢红旗	xiang hong qi	1465
+相互比较的	xiang hu bi jiao de	1464
+相互作用	xiang hu zuo yong	1463
+香花蒲桃	xiang hua pu tao	1462
+相机	xiang ji	1461
+想看	xiang kan	1460
+向来	xiang lai	1459
+想买	xiang mai	1458
+项目	xiang mu	1457
+向你	xiang ni	1456
+想念	xiang nian	1455
+相配合	xiang pei he	1454
+想起	xiang qi	1453
+想去	xiang qu	1452
+想去看看	xiang qu kan kan	1451
+香山	xiang shan	1450
+向上	xiang shang	1449
+相似	xiang si	1448
+相似性	xiang si xing	1447
+香桃	xiang tao	1446
+相同	xiang tong	1445
+详细	xiang xi	1444
+乡下	xiang xia	1443
+向下	xiang xia	1442
+想想	xiang xiang	1441
+相信	xiang xin	1440
+象牙塔	xiang ya ta	1439
+像样	xiang yang	1438
+相应的	xiang ying de	1437
+想着	xiang zhe	1436
+小白	xiao bai	1435
+晓不得	xiao bu de	1434
+小菜园	xiao cai yuan	1433
+消沉	xiao chen	1432
+小弟叫亲中标	xiao di jiao qin zhong biao	1431
+小电影	xiao dian ying	1430
+小方框	xiao fang kuang	1429
+小付	xiao fu	1428
+小公主	xiao gong zhu	1427
+小姑娘	xiao gu niang	1426
+小姑娘吧	xiao gu niang ba	1425
+小郭	xiao guo	1423
+小果	xiao guo	1424
+小孩	xiao hai	1422
+小孩子	xiao hai zi	1421
+笑话	xiao hua	1420
+小花羊耳蒜	xiao hua yang er suan	1419
+小环境	xiao huan jing	1418
+小皇帝	xiao huang di	1417
+小伙子	xiao huo zi	1416
+小伙子不错啊	xiao huo zi bu cuo a	1415
+小两口	xiao liang kou	1414
+小苗	xiao miao	1413
+小脑袋	xiao nao dai	1412
+校内网	xiao nei wang	1411
+校内网了	xiao nei wang le	1410
+校内网上	xiao nei wang shang	1409
+小朋友	xiao peng you	1408
+小桥	xiao qiao	1407
+小三	xiao san	1406
+小时	xiao shi	1405
+小时候	xiao shi hou	1404
+销售	xiao shou	1403
+小树	xiao shu	1402
+小数点	xiao shu dian	1401
+小说	xiao shuo	1400
+消息	xiao xi	1399
+小霞	xiao xia	1398
+小小	xiao xiao	1397
+小心	xiao xin	1396
+小星	xiao xing	1395
+小学	xiao xue	1394
+小丫头	xiao ya tou	1393
+小羊耳蒜	xiao yang er suan	1392
+小样方	xiao yang fang	1391
+小叶	xiao ye	1390
+小叶球兰	xiao ye qiu lan	1389
+小游戏	xiao you xi	1388
+小于	xiao yu	1387
+校长	xiao zhang	1386
+写的	xie de	1385
+写点东西	xie dian dong xi	1384
+谢钢	xie gang	1383
+邪教	xie jiao	1382
+写了	xie le	1381
+斜罗	xie luo	1380
+写那些方面	xie na xie fang mian	1379
+泄气	xie qi	1378
+协调	xie tiao	1377
+写文章	xie wen zhang	1376
+谢谢	xie xie	1373
+写写	xie xie	1375
+歇歇	xie xie	1374
+谢谢分享	xie xie fen xiang	1372
+新的	xin de	1371
+新房子	xin fang zi	1370
+信封	xin feng	1369
+信服	xin fu	1368
+新观点	xin guan dian	1367
+信号	xin hao	1366
+新华社	xin hua she	1365
+新几内亚	xin ji nei ya	1364
+新建	xin jian	1363
+心境	xin jing	1362
+辛苦	xin ku	1361
+新浪	xin lang	1360
+心里	xin li	1359
+心里也明白	xin li ye ming bai	1358
+新木姜	xin mu jiang	1357
+新热带	xin re dai	1356
+心事	xin shi	1355
+新手	xin shou	1354
+新手机号码	xin shou ji hao ma	1353
+心态	xin tai	1352
+新闻	xin wen	1351
+信息	xin xi	1350
+信息就	xin xi jiu	1349
+新西兰	xin xi lan	1348
+信心	xin xin	1347
+辛辛苦苦	xin xin ku ku	1346
+心也老了	xin ye lao le	1345
+新页面	xin ye mian	1344
+信用卡	xin yong ka	1343
+新知识	xin zhi shi	1342
+形成	xing cheng	1341
+形成了	xing cheng le	1340
+幸福	xing fu	1339
+性格	xing ge	1338
+型号	xing hao	1337
+型号的	xing hao de	1336
+刑老师	xing lao shi	1335
+行了	xing le	1334
+姓名	xing ming	1333
+性能	xing neng	1332
+性能不错	xing neng bu cuo	1331
+星期天	xing qi tian	1330
+兴趣	xing qu	1329
+形式	xing shi	1328
+形态	xing tai	1327
+形态适应	xing tai shi ying	1326
+形态种	xing tai zhong	1325
+形象	xing xiang	1324
+性欲	xing yu	1323
+行者无疆	xing zhe wu jiang	1322
+性质	xing zhi	1321
+形状	xing zhuang	1320
+行走	xing zou	1319
+兄弟	xiong di	1318
+兄弟们	xiong di men	1317
+雄鸡木	xiong ji mu	1316
+胸径	xiong jing	1315
+胸径尺	xiong jing chi	1314
+胸径范围	xiong jing fan wei	1313
+雄心	xiong xin	1312
+修复	xiu fu	1311
+修改	xiu gai	1310
+修改一下	xiu gai yi xia	1309
+绣毛	xiu mao	1308
+绣毛杜英	xiu mao du ying	1307
+绣毛新木姜	xiu mao xin mu jiang	1306
+休息	xiu xi	1305
+需奥	xu ao	1304
+许多	xu duo	1303
+许飞	xu fei	1302
+徐海清	xu hai qing	1301
+许涵	xu han	1300
+序号	xu hao	1299
+徐嘉惠	xu jia hui	1298
+徐嘉君	xu jia jun	1297
+徐军	xu jun	1296
+序列	xu lie	1295
+需求	xu qiu	1294
+需要	xu yao	1293
+需要的	xu yao de	1292
+需要钱	xu yao qian	1291
+需要驱动	xu yao qu dong	1290
+需要在	xu yao zai	1289
+选好一起发给你	xuan hao yi qi fa gei ni	1288
+选了	xuan le	1287
+选取	xuan qu	1286
+选上	xuan shang	1284
+悬赏	xuan shang	1285
+选项	xuan xiang	1283
+选择	xuan ze	1282
+选择一下	xuan ze yi xia	1281
+选中	xuan zhong	1280
+学报	xue bao	1279
+学次	xue ci	1278
+学到	xue dao	1277
+学的	xue de	1276
+学的那些	xue de na xie	1275
+学点东西	xue dian dong xi	1274
+学会	xue hui	1273
+学菊花	xue ju hua	1272
+学了	xue le	1271
+学了不少的	xue le bu shao de	1270
+学历	xue li	1269
+雪莲	xue lian	1268
+学期	xue qi	1267
+雪山	xue shan	1266
+雪山飞狐	xue shan fei hu	1265
+学生	xue sheng	1264
+学生证	xue sheng zheng	1263
+学术	xue shu	1262
+学位	xue wei	1261
+学位证	xue wei zheng	1260
+学习	xue xi	1259
+学校	xue xiao	1258
+学学	xue xue	1257
+血压	xue ya	1256
+学园	xue yuan	1255
+学者	xue zhe	1254
+循环	xun huan	1253
+迅雷	xun lei	1252
+训练	xun lian	1251
+荀攸	xun you	1250
+压标本	ya biao ben	1249
+压断	ya duan	1248
+雅加松	ya jia song	1246
+牙家松	ya jia song	1247
+崖姜蕨	ya jiang jue	1245
+鸭脚木	ya jiao mu	1244
+压力	ya li	1243
+压力小	ya li xiao	1242
+亚林所	ya lin suo	1241
+亚马逊	ya ma xun	1240
+亚热带	ya re dai	1239
+演变	yan bian	1238
+烟草	yan cao	1237
+延长	yan chang	1236
+演唱会	yan chang hui	1235
+沿海	yan hai	1234
+演化	yan hua	1233
+验机软件	yan ji ruan jian	1232
+演讲	yan jiang	1231
+眼界	yan jie	1230
+眼睛	yan jing	1229
+眼睛豆	yan jing dou	1228
+研究	yan jiu	1227
+研究进展	yan jiu jin zhan	1226
+研究区	yan jiu qu	1225
+研究区域	yan jiu qu yu	1224
+研究生	yan jiu sheng	1223
+研究生院	yan jiu sheng yuan	1222
+研究者	yan jiu zhe	1221
+眼眶	yan kuang	1220
+艳丽	yan li	1219
+眼乱	yan luan	1218
+延期	yan qi	1217
+颜色	yan se	1216
+颜色比	yan se bi	1215
+演员	yan yuan	1214
+验证	yan zheng	1213
+艳子	yan zi	1212
+样本	yang ben	1211
+样带	yang dai	1210
+样地	yang di	1209
+羊耳	yang er	1208
+样方	yang fang	1207
+养分	yang fen	1206
+杨工	yang gong	1205
+阳光	yang guang	1204
+杨国平	yang guo ping	1203
+样洪国	yang hong guo	1202
+杨洁	yang jie	1201
+洋兰	yang lan	1200
+杨老师	yang lao shi	1199
+杨丽萍	yang li ping	1198
+阳面	yang mian	1197
+样木	yang mu	1196
+样品	yang pin	1195
+样线	yang xian	1194
+样也快	yang ye kuai	1193
+要比	yao bi	1192
+要不	yao bu	1191
+要不你先	yao bu ni xian	1190
+要不然	yao bu ran	1189
+要不要	yao bu yao	1188
+要查找的	yao cha zhao de	1187
+要吃	yao chi	1186
+要到	yao dao	1185
+要登录	yao deng lu	1184
+要点	yao dian	1183
+要分	yao fen	1182
+遥感	yao gan	1181
+要高	yao gao	1180
+要给	yao gei	1179
+要回去	yao hui qu	1178
+耀军	yao jun	1177
+要了	yao liao	1176
+要买	yao mai	1175
+药品	yao pin	1174
+要钱	yao qian	1173
+邀请	yao qing	1172
+要求	yao qiu	1171
+要去	yao qu	1170
+要去了	yao qu le	1169
+要去美国	yao qu mei guo	1168
+要去哪儿	yao qu na er	1167
+要是	yao shi	1166
+要是没有	yao shi mei you	1165
+要睡觉	yao shui jiao	1164
+要说	yao shuo	1163
+要学	yao xue	1162
+要有	yao you	1161
+要在	yao zai	1160
+也包括	ye bao kuo	1159
+也比较多	ye bi jiao duo	1158
+也毕业吧	ye bi ye ba	1157
+也别告诉	ye bie gao su	1156
+叶柄	ye bing	1155
+也不	ye bu	1154
+也不安全	ye bu an quan	1153
+也不错	ye bu cuo	1152
+也不多	ye bu duo	1151
+也不敢	ye bu gan	1150
+也不坏	ye bu huai	1149
+也不近	ye bu jin	1148
+也不仅仅	ye bu jin jin	1147
+也不利	ye bu li	1146
+也不例外	ye bu li wai	1145
+也不能	ye bu neng	1144
+也不怕你	ye bu pa ni	1143
+也不让	ye bu rang	1142
+也不上网了	ye bu shang wang le	1141
+也不少	ye bu shao	1140
+也不是	ye bu shi	1139
+也不熟悉	ye bu shu xi	1138
+也不算	ye bu suan	1137
+也不太好些	ye bu tai hao xie	1136
+也不行	ye bu xing	1135
+也不休息	ye bu xiu xi	1134
+也不一定	ye bu yi ding	1133
+也不用	ye bu yong	1132
+也差不多了	ye cha bu duo le	1131
+也差不多了吧	ye cha bu duo le ba	1130
+也得	ye de	1129
+也的给个面子	ye de gei ge mian zi	1128
+也对头	ye dui tou	1127
+也发来吧	ye fa lai ba	1126
+也方便	ye fang bian	1125
+叶附生	ye fu sheng	1124
+叶附生植物	ye fu sheng zhi wu	1123
+也该吃饭	ye gai chi fan	1122
+也该吃饭去了	ye gai chi fan qu le	1121
+也该轻松	ye gai qing song	1120
+也给	ye gei	1119
+也给你	ye gei ni	1118
+也给我说了	ye gei wo shuo le	1117
+也够	ye gou	1116
+也哈	ye ha	1115
+也好	ye hao	1114
+也好联系	ye hao lian xi	1113
+也和北京	ye he bei jing	1112
+也很近	ye hen jin	1111
+也很快	ye hen kuai	1110
+也很慢	ye hen man	1109
+也很舒服	ye hen shu fu	1108
+也很有个性	ye hen you ge xing	1107
+也很愿意	ye hen yuan yi	1106
+也厚	ye hou	1105
+也欢迎	ye huan ying	1104
+也会	ye hui	1103
+也加盟	ye jia meng	1102
+也就	ye jiu	1101
+也就是	ye jiu shi	1100
+也就是说	ye jiu shi shuo	1099
+也尅	ye ke	1096
+也可能	ye ke neng	1098
+也可以	ye ke yi	1097
+也快	ye kuai	1095
+野蛮人	ye man ren	1094
+也美国	ye mei guo	1093
+也没事	ye mei shi	1092
+也没有	ye mei you	1091
+也没有见过	ye mei you jian guo	1090
+也没有说	ye mei you shuo	1089
+页面	ye mian	1088
+页面了	ye mian le	1087
+野牡丹	ye mu dan	1086
+野牡丹科	ye mu dan ke	1085
+也拿出来了	ye na chu lai le	1084
+也能	ye neng	1083
+也能不能	ye neng bu neng	1082
+也请教	ye qing jiao	1081
+也去	ye qu	1080
+也去吧	ye qu ba	1079
+也去了	ye qu le	1078
+也让	ye rang	1077
+也容易	ye rong yi	1076
+夜深	ye shen	1075
+野生	ye sheng	1074
+野生兰花	ye sheng lan hua	1073
+野生兰花图鉴	ye sheng lan hua tu jian	1072
+也省事	ye sheng shi	1071
+也是	ye shi	1070
+也是不很好分的	ye shi bu hen hao fen de	1069
+页数	ye shu	1068
+也说不准	ye shuo bu zhun	1067
+也算是	ye suan shi	1066
+也弹出来	ye tan chu lai	1065
+也提过意见	ye ti guo yi jian	1064
+野桐	ye tong	1063
+也投入	ye tou ru	1062
+野外	ye wai	1061
+野外出差	ye wai chu chai	1060
+野外数据	ye wai shu ju	1059
+业务	ye wu	1058
+也下载了一些	ye xia zai le yi xie	1057
+也想	ye xiang	1056
+也行	ye xing	1055
+也许	ye xu	1054
+也需要	ye xu yao	1053
+也许这就是我们平常说的有感觉吧	ye xu zhe jiu shi wo men ping chang shuo de you gan jue ba	1052
+也学	ye xue	1051
+也学园	ye xue yuan	1050
+也要	ye yao	1049
+也哟	ye yo	1048
+也有	ye you	1047
+也有认识的	ye you ren shi de	1046
+也在	ye zai	1045
+也早回来	ye zao hui lai	1044
+也主要	ye zhu yao	1043
+叶子	ye zi	1042
+叶子上	ye zi shang	1041
+也做	ye zuo	1040
+一般	yi ban	1038
+一半	yi ban	1039
+一般式	yi ban shi	1037
+一边	yi bian	1036
+一部分	yi bu fen	1035
+异常	yi chang	1034
+已成熟	yi cheng shu	1033
+乙醇	yi chun	1032
+一次	yi ci	1031
+以此方法	yi ci fang fa	1030
+一旦发生	yi dan fa sheng	1029
+一等	yi deng	1028
+一地震	yi di zhen	1027
+一点	yi dian	1026
+以电子邮件的形式发送此文件	yi dian zi you jian de xing shi fa song ci wen jian	1025
+一定	yi ding	1024
+移动这个文件夹	yi dong zhe ge wen jian jia	1023
+一段	yi duan	1022
+一段时间	yi duan shi jian	1021
+一对	yi dui	1020
+艺多不压身	yi duo bu ya shen	1019
+一二	yi er	1018
+已发送	yi fa song	1017
+一方	yi fang	1016
+一份	yi fen	1015
+一概	yi gai	1014
+乙肝	yi gan	1013
+一个	yi ge	1012
+一个电话	yi ge dian hua	1011
+一个老师	yi ge lao shi	1010
+一个人	yi ge ren	1009
+一个人呢	yi ge ren ne	1008
+一个人在办公室	yi ge ren zai ban gong shi	1007
+一共	yi gong	1006
+颐和园	yi he yuan	1005
+以后	yi hou	1004
+以后哦	yi hou o	1003
+以后去林大	yi hou qu lin da	1002
+以后什么待遇	yi hou shen me dai yu	1001
+一会	yi hui	1000
+一回事	yi hui shi	999
+已婚	yi hun	998
+疑惑	yi huo	997
+以霍桑	yi huo sang	996
+一级	yi ji	995
+以及	yi ji	994
+一级核心	yi ji he xin	993
+一家	yi jia	992
+一家人	yi jia ren	991
+意见	yi jian	990
+已经	yi jing	989
+已经和	yi jing he	988
+已经是	yi jing shi	987
+一句	yi ju	986
+一开始	yi kai shi	985
+一块	yi kuai	984
+一款	yi kuan	983
+易拉肚子	yi la du zi	982
+依赖	yi lai	981
+一类	yi lei	980
+医疗	yi liao	979
+一流	yi liu	978
+一路顺风	yi lu shun feng	977
+伊盟	yi meng	976
+异名	yi ming	975
+一年	yi nian	974
+一年生	yi nian sheng	973
+一批	yi pi	972
+一片	yi pian	971
+一篇	yi pian	970
+一起	yi qi	969
+仪器	yi qi	968
+一起吃饭	yi qi chi fan	967
+一起闯	yi qi chuang	966
+以前	yi qian	965
+以前的	yi qian de	964
+以前工作的	yi qian gong zuo de	963
+一切	yi qie	962
+易趣网	yi qu wang	961
+以上	yi shang	960
+以上的	yi shang de	959
+医生	yi sheng	958
+一生气	yi sheng qi	957
+一瞬间	yi shun jian	956
+意思	yi si	955
+一台	yi tai	954
+一趟	yi tang	953
+一套	yi tao	952
+一提	yi ti	951
+一提啊	yi ti a	950
+一条	yi tiao	949
+一条回复	yi tiao hui fu	948
+一同	yi tong	947
+已通过	yi tong guo	946
+以外	yi wai	945
+一位	yi wei	944
+以为	yi wei	943
+一窝	yi wo	942
+一下	yi xia	941
+以下	yi xia	940
+一下子	yi xia zi	939
+以显示值	yi xian shi zhi	938
+意向	yi xiang	937
+意想不到	yi xiang bu dao	936
+一些	yi xie	935
+疑心	yi xin	934
+异型木	yi xing mu	933
+异形木	yi xing mu	932
+医学院	yi xue yuan	931
+一样	yi yang	930
+一一	yi yi	928
+意义	yi yi	929
+一元	yi yuan	927
+医院	yi yuan	926
+一月	yi yue	925
+一张	yi zhang	924
+一整天	yi zheng tian	923
+一直	yi zhi	922
+一周	yi zhou	921
+一株	yi zhu	920
+易准	yi zhun	919
+一子	yi zi	918
+一组	yi zu	917
+因此	yin ci	916
+印度	yin du	915
+印度尼西亚	yin du ni xi ya	914
+银行	yin hang	913
+阴面	yin mian	912
+因人而异	yin ren er yi	911
+隐身	yin shen	910
+饮食	yin shi	909
+阴石蕨	yin shi jue	908
+饮水机	yin shui ji	907
+因素	yin su	906
+阴天	yin tian	905
+因为	yin wei	904
+引文	yin wen	903
+印象	yin xiang	902
+银杏	yin xing	901
+银叶樟	yin ye zhang	900
+引用	yin yong	899
+音乐	yin yue	898
+引种	yin zhong	897
+银子	yin zi	895
+因子	yin zi	896
+英爱	ying ai	894
+英才网	ying cai wang	893
+硬茬	ying cha	892
+英尺	ying chi	891
+英寸	ying cun	890
+应噶	ying ga	889
+应该	ying gai	888
+应该不会	ying gai bu hui	887
+应该不要求把	ying gai bu yao qiu ba	886
+应该不止一款	ying gai bu zhi yi kuan	885
+应该购买	ying gai gou mai	884
+应该是	ying gai shi	883
+应该收到书	ying gai shou dao shu	882
+应该说	ying gai shuo	881
+应该有	ying gai you	880
+应还好点了吗	ying huan hao dian le ma	879
+盈利	ying li	878
+硬盘	ying pan	877
+应聘	ying pin	876
+影视	ying shi	875
+樱桃	ying tao	874
+英文	ying wen	873
+影响	ying xiang	872
+硬性	ying xing	871
+英雄	ying xiong	870
+营养	ying yang	869
+影音	ying yin	868
+应用	ying yong	867
+英语	ying yu	866
+硬座	ying zuo	865
+永不分离	yong bu fen li	863
+用不惯	yong bu guan	862
+用处	yong chu	861
+用的	yong de	860
+用的话	yong de hua	859
+用的了	yong de le	858
+用法	yong fa	857
+用否	yong fou	856
+用过	yong guo	855
+用过没有	yong guo mei you	854
+用户名	yong hu ming	853
+永华	yong hua	852
+用来	yong lai	851
+用了	yong le	850
+用双筒	yong shuang tong	849
+庸医	yong yi	848
+用着	yong zhe	847
+邮编	you bian	846
+又不见了	you bu jian le	845
+又不一样了	you bu yi yang le	844
+由此可见	you ci ke jian	843
+有大起游戏	you da qi you xi	842
+又打游戏	you da you xi	841
+油丹	you dan	840
+有的	you de	839
+有的不能	you de bu neng	838
+有的话	you de hua	837
+有得换	you de huan	836
+有的买	you de mai	835
+有的时候	you de shi hou	834
+有的时候也是必要的	you de shi hou ye shi bi yao de	833
+有地	you di	832
+优点	you dian	831
+有点	you dian	830
+有点忙	you dian mang	829
+有点权力	you dian quan li	828
+有点事情	you dian shi qing	827
+有个	you ge	826
+有关	you guan	825
+有观光	you guan guang	864
+有好多东西	you hao duo dong xi	824
+有花	you hua	823
+优惠	you hui	822
+优惠价	you hui jia	821
+邮寄	you ji	820
+邮寄到北京	you ji dao bei jing	819
+邮寄过来	you ji guo lai	818
+有机会	you ji hui	817
+有机会再聚聚	you ji hui zai ju ju	816
+有机体	you ji ti	815
+有机质	you ji zhi	814
+邮件	you jian	812
+右键	you jian	813
+邮局	you ju	811
+有可能	you ke neng	810
+又可以	you ke yi	809
+有空	you kong	808
+有空常联系	you kong chang lian xi	807
+有空的时候	you kong de shi hou	806
+有空多联系	you kong duo lian xi	805
+有空就	you kong jiu	804
+有空来	you kong lai	803
+有空来北京	you kong lai bei jing	802
+有空吗	you kong ma	801
+有空再聊	you kong zai liao	800
+有空再说	you kong zai shuo	799
+又快出差	you kuai chu cha	798
+有联系	you lian xi	797
+又没有	you mei you	796
+有没有	you mei you	795
+有没有想过	you mei you xiang guo	794
+有密码	you mi ma	793
+幼苗	you miao	792
+幼苗和	you miao he	791
+又名	you ming	790
+有名气	you ming qi	789
+又陌生	you mo sheng	788
+有钱	you qian	787
+有钱人	you qian ren	786
+又去	you qu	785
+又去了一次	you qu le yi ci	784
+有人	you ren	783
+友人照	you ren zhao	782
+忧伤	you shang	781
+有什么	you shen me	780
+有什么嘛	you shen me ma	779
+优势	you shi	778
+有事	you shi	777
+又是多联系	you shi duo lian xi	776
+有时候	you shi hou	775
+有时间	you shi jian	774
+有时间按	you shi jian an	773
+有视频	you shi pin	772
+有事亲	you shi qin	771
+有事情	you shi qing	770
+有时在练习	you shi zai lian xi	769
+有事找我	you shi zhao wo	768
+优势种	you shi zhong	767
+有条件	you tiao jian	766
+有无	you wu	765
+有无发票	you wu fa piao	764
+游戏	you xi	763
+游戏吧	you xi ba	762
+有限	you xian	761
+优先权	you xian quan	760
+邮箱	you xiang	759
+有效期	you xiao qi	758
+有消息	you xiao xi	757
+有效性	you xiao xing	756
+有些	you xie	755
+有些人	you xie ren	754
+有兴趣	you xing qu	753
+优秀	you xiu	752
+优秀毕业生	you xiu bi ye sheng	751
+有绪	you xu	750
+又要出去一次	you yao chu qu yi ci	749
+幼叶	you ye	748
+友谊	you yi	747
+有一搭没一搭	you yi da mei yi da	746
+有一个又高又帅的	you yi ge you gao you shuai de	745
+有一门	you yi men	744
+有一席	you yi xi	743
+有银子	you yin zi	742
+尤勇	you yong	741
+有用	you yong	740
+由于	you yu	739
+又找了个没有	you zhao le ge mei you	738
+邮政	you zheng	737
+幼稚	you zhi	736
+有种	you zhong	735
+预报	yu bao	734
+郁闭度	yu bi du	733
+与否	yu fou	732
+雨季	yu ji	731
+娱乐	yu le	730
+雨林	yu lin	729
+雨淋	yu lin	728
+预留	yu liu	727
+羽毛球	yu mao qiu	726
+郁闷	yu men	725
+与其	yu qi	724
+玉泉路	yu quan lu	723
+玉泉山	yu quan shan	722
+雨水	yu shui	721
+雨天	yu tian	720
+语文	yu wen	719
+余下	yu xia	718
+预先	yu xian	717
+语义	yu yi	716
+与以往	yu yi wang	715
+与愚蠢	yu yu chun	714
+愚愚学园	yu yu xue yuan	713
+预约	yu yue	712
+育种	yu zhong	711
+雨中的	yu zhong de	710
+元吧	yuan ba	709
+圆顶	yuan ding	708
+圆顶假茀蕨	yuan ding jia fu jue	707
+远方	yuan fang	705
+圆房	yuan fang	706
+缘分	yuan fen	704
+元分析	yuan fen xi	703
+员工	yuan gong	702
+缘故	yuan gu	701
+原件	yuan jian	700
+原来	yuan lai	699
+原来那个	yuan lai na ge	698
+原来是	yuan lai shi	697
+远了	yuan le	696
+院里	yuan li	695
+院内	yuan nei	694
+院庆	yuan qing	693
+院区	yuan qu	692
+原始	yuan shi	691
+原始林	yuan shi lin	690
+远水不能	yuan shui bu neng	689
+院系	yuan xi	688
+院系统	yuan xi tong	687
+原先	yuan xian	686
+圆形	yuan xing	685
+愿意	yuan yi	684
+原因	yuan yin	683
+圆圆	yuan yuan	682
+院长	yuan zhang	681
+原装	yuan zhuang	679
+原状	yuan zhuang	680
+原装机	yuan zhuang ji	678
+圆锥	yuan zhui	677
+月底	yue di	676
+越冬	yue dong	675
+月份	yue fen	674
+月份回去	yue fen hui qu	673
+越好	yue hao	672
+阅览	yue lan	671
+越南	yue nan	670
+约为	yue wei	669
+运费	yun fei	668
+云南	yun nan	667
+云南石仙	yun nan shi xian	666
+云南石仙桃	yun nan shi xian tao	665
+芸香科	yun xiang ke	664
+运行	yun xing	663
+允许	yun xu	662
+云叶	yun ye	661
+云叶兰	yun ye lan	660
+杂志	za zhi	659
+在版纳	zai ban na	658
+在北京	zai bei jing	657
+在变化	zai bian hua	656
+再不回来	zai bu hui lai	655
+在不在	zai bu zai	654
+再查	zai cha	653
+再出去	zai chu qu	652
+再出去一次	zai chu qu yi ci	651
+再点	zai dian	650
+再定	zai ding	649
+在否	zai fou	648
+在附件	zai fu jian	647
+再告诉	zai gao su	646
+再给你	zai gei ni	645
+在海淀	zai hai dian	644
+灾后	zai hou	643
+再回来	zai hui lai	642
+再回头找我	zai hui tou zhao wo	641
+在家	zai jia	640
+在家玩	zai jia wan	639
+再进	zai jin	638
+再看看	zai kan kan	637
+再来北京	zai lai bei jing	636
+在练习	zai lian xi	635
+再聊	zai liao	634
+在聊	zai liao	633
+在聊吧	zai liao ba	632
+再买	zai mai	631
+在忙	zai mang	630
+在没有	zai mei you	629
+在那	zai na	628
+在哪	zai na	627
+在那边	zai na bian	626
+在那儿	zai na er	625
+在哪儿	zai na er	624
+在哪儿上网	zai na er shang wang	623
+在内	zai nei	622
+在你的	zai ni de	621
+在拍	zai pai	620
+再便宜	zai pian yi	619
+再起	zai qi	618
+在其	zai qi	617
+在其工作	zai qi gong zuo	616
+再去	zai qu	615
+在上高中吗	zai shang gao zhong ma	614
+在世界	zai shi jie	613
+再试一试	zai shi yi shi	612
+再收	zai shou	611
+再收回去	zai shou hui qu	610
+再输	zai shu	609
+在输入	zai shu ru	608
+在双子叶	zai shuang zi ye	607
+再说	zai shuo	606
+再说吧	zai shuo ba	605
+再说也行	zai shuo ye xing	604
+在宿舍	zai su she	603
+在所	zai suo	602
+载体	zai ti	601
+在通知	zai tong zhi	600
+在外	zai wai	599
+在我们	zai wo men	598
+在下雨	zai xia yu	597
+在线	zai xian	596
+在写	zai xie	595
+在一棵树上	zai yi ke shu shang	594
+在一起	zai yi qi	593
+再有	zai you	592
+在于	zai yu	591
+再找你	zai zhao ni	590
+在这边	zai zhe bian	589
+在这儿	zai zhe er	588
+在职	zai zhi	587
+在职的	zai zhi de	586
+在淄博	zai zi bo	585
+赞歌两	zan ge liang	584
+咱俩是好朋友了	zan lia shi hao peng you le	583
+咱们	zan men	582
+咱们那边	zan men na bian	581
+咱们一起	zan men yi qi	580
+暂时	zan shi	579
+臧金生	zang jin sheng	578
+臧润国	zang run guo	577
+早就	zao jiu	576
+藻类	zao lei	575
+早去	zao qu	574
+造人	zao ren	573
+早生贵子	zao sheng gui zi	572
+早熟	zao shu	571
+造型	zao xing	570
+早休息	zao xiu xi	569
+则会	ze hui	568
+怎么	zen me	567
+怎么办理	zen me ban li	566
+怎么打	zen me da	565
+怎么说	zen me shuo	564
+怎么样	zen me yang	563
+怎么用	zen me yong	562
+怎样	zen yang	561
+增加	zeng jia	560
+增值比率	zeng zhi bi lv	559
+宅急送	zhai ji song	558
+摘要	zhai yao	557
+站出来	zhan chu lai	556
+栈道	zhan dao	555
+战斗	zhan dou	554
+粘合在	zhan he zai	2873
+占了	zhan le	553
+站立	zhan li	552
+粘木	zhan mu	2870
+沾染	zhan ran	551
+崭新	zhan xin	550
+长大	zhang da	549
+张飞	zhang fei	547
+账号	zhang hao	546
+账户	zhang hu	545
+章节	zhang jie	544
+樟科	zhang ke	543
+张老师	zhang lao shi	542
+张娜拉	zhang na la	541
+帐篷	zhang peng	540
+张三	zhang san	539
+张山	zhang shan	538
+掌上	zhang shang	537
+张氏	zhang shi	536
+长叶	zhang ye	5708
+掌状	zhang zhuang	533
+找啊了	zhao a le	532
+找不到	zhao bu dao	531
+找不到了	zhao bu dao le	530
+找不着	zhao bu zhao	529
+招待所	zhao dai suo	528
+找到	zhao dao	527
+找到否	zhao dao fou	526
+找到后	zhao dao hou	525
+找到了	zhao dao le	524
+着的	zhao de	523
+找得到你	zhao de dao ni	522
+找的和你的	zhao de he ni de	521
+找的很不错	zhao de hen bu cuo	520
+照度仪	zhao du yi	519
+找对象	zhao dui xiang	518
+找个	zhao ge	517
+找个吧	zhao ge ba	516
+找个北京	zhao ge bei jing	515
+找个好人家	zhao ge hao ren jia	514
+招工组	zhao gong zu	513
+找工作	zhao gong zuo	512
+照顾	zhao gu	511
+照过	zhao guo	510
+找过那么	zhao guo na me	509
+着急	zhao ji	508
+找几篇	zhao ji pian	507
+找了	zhao le	506
+找了几个	zhao le ji ge	505
+找六	zhao liu	504
+找你	zhao ni	503
+找你的	zhao ni de	502
+找你们	zhao ni men	501
+找你去	zhao ni qu	500
+找你玩	zhao ni wan	499
+照片	zhao pian	498
+照片了	zhao pian le	497
+招聘	zhao pin	496
+招聘的	zhao pin de	495
+招聘会	zhao pin hui	494
+招商	zhao shang	493
+找事	zhao shi	491
+招收	zhao shou	490
+赵薇	zhao wei	489
+找我	zhao wo	488
+照下来	zhao xia lai	487
+照相馆	zhao xiang guan	486
+照相也可以	zhao xiang ye ke yi	485
+找一下	zhao yi xia	484
+赵云	zhao yun	483
+照中	zhao zhong	482
+遮蔽	zhe bi	481
+这边	zhe bian	480
+这边不方便	zhe bian bu fang bian	479
+这边出差	zhe bian chu chai	478
+这边的	zhe bian de	477
+这边有的	zhe bian you de	476
+这边坐	zhe bian zuo	475
+折尺	zhe chi	474
+这次	zhe ci	473
+这词儿	zhe ci er	472
+这儿	zhe er	471
+这儿不好拿	zhe er bu hao na	470
+这儿上山	zhe er shang shan	469
+这儿是	zhe er shi	468
+这儿一台计算机	zhe er yi tai ji suan ji	467
+这方便	zhe fang bian	466
+这个	zhe ge	465
+这个不是事业单位	zhe ge bu shi shi ye dan wei	464
+这个电脑	zhe ge dian nao	463
+这个方便	zhe ge fang bian	462
+这个人家	zhe ge ren jia	461
+这个所	zhe ge suo	460
+这个网页	zhe ge wang ye	459
+鹧鸪	zhe gu	458
+这就	zhe jiu	457
+这款	zhe kuan	456
+这狂	zhe kuang	455
+浙昆	zhe kun	454
+这类	zhe lei	453
+这类型	zhe lei xing	452
+哲理	zhe li	451
+这两本	zhe liang ben	450
+这两天	zhe liang tian	449
+这么	zhe me	448
+这么不友好	zhe me bu you hao	447
+这么查询	zhe me cha xun	446
+这么大	zhe me da	445
+这么多	zhe me duo	444
+这么贵	zhe me gui	443
+这么快	zhe me kuai	442
+这么厉害	zhe me li hai	441
+这么牛	zhe me niu	440
+这么早	zhe me zao	439
+这门	zhe men	438
+这牌	zhe pai	437
+这批书	zhe pi shu	436
+这篇	zhe pian	435
+这人	zhe ren	434
+着生	zhe sheng	492
+这是	zhe shi	433
+这下	zhe xia	432
+这小子	zhe xiao zi	431
+这些	zhe xie	430
+哲学	zhe xue	429
+这样	zhe yang	428
+这样吧	zhe yang ba	427
+遮阳板	zhe yang ban	426
+这样就	zhe yang jiu	425
+这样了	zhe yang le	424
+这样子	zhe yang zi	423
+这也是	zhe ye shi	422
+这一会	zhe yi hui	421
+这一级	zhe yi ji	420
+这一届	zhe yi jie	419
+这一款	zhe yi kuan	418
+这一款了	zhe yi kuan le	417
+这张	zhe zhang	416
+这种	zhe zhong	415
+这种兰花	zhe zhong lan hua	414
+这种情抗	zhe zhong qing kang	413
+这种取样方法	zhe zhong qu yang fang fa	412
+真不大	zhen bu da	411
+真差	zhen cha	410
+真的	zhen de	409
+真的好相机栓剂	zhen de hao xiang ji shuan ji	408
+真的要拉黑	zhen de yao la hei	407
+真的有这种感觉	zhen de you zhe zhong gan jue	406
+真好	zhen hao	405
+真快	zhen kuai	404
+真慢	zhen man	403
+真是	zhen shi	402
+真要	zhen yao	401
+真有好	zhen you hao	400
+真正	zhen zheng	399
+珍珠	zhen zhu	398
+真猪肉	zhen zhu rou	397
+整吧	zheng ba	396
+正版	zheng ban	395
+挣不了钱	zheng bu liao qian	394
+政策	zheng ce	393
+正常	zheng chang	392
+郑朝阳	zheng chao yang	354
+正当超	zheng dang chao	391
+整丢了来就	zheng diu le lai jiu	390
+争端	zheng duan	389
+政府	zheng fu	388
+整个	zheng ge	387
+整个文件	zheng ge wen jian	386
+正规	zheng gui	385
+整好	zheng hao	383
+正好	zheng hao	384
+整好了	zheng hao le	382
+正好以后	zheng hao yi hou	381
+证件	zheng jian	380
+挣了不少银子了吧	zheng le bu shao yin zi le ba	379
+挣了钱	zheng le qian	378
+整理	zheng li	377
+整理一下	zheng li yi xia	376
+证明	zheng ming	375
+正派	zheng pai	374
+整齐	zheng qi	373
+挣钱	zheng qian	372
+争取	zheng qu	371
+政区	zheng qu	370
+争取争取	zheng qu zheng qu	369
+正式	zheng shi	368
+证书	zheng shu	367
+整体	zheng ti	366
+正题啊	zheng ti a	365
+整天	zheng tian	364
+整天不学习	zheng tian bu xue xi	363
+整天上山	zheng tian shang shan	362
+征文	zheng wen	361
+整下	zheng xia	360
+正想	zheng xiang	359
+正相关	zheng xiang guan	358
+整一点	zheng yi dian	357
+正在	zheng zai	356
+正在看	zheng zai kan	355
+正真	zheng zhen	353
+整整	zheng zheng	352
+政治	zheng zhi	351
+值班	zhi ban	350
+植被	zhi bei	349
+指标	zhi biao	348
+职称	zhi cheng	347
+支持	zhi chi	346
+支持啊	zhi chi a	345
+知春里	zhi chun li	344
+纸袋	zhi dai	343
+知道	zhi dao	342
+知道吧	zhi dao ba	341
+知道了	zhi dao le	340
+知道一点	zhi dao yi dian	339
+制度	zhi du	338
+只发	zhi fa	337
+支付	zhi fu	336
+支付宝	zhi fu bao	335
+支付不了	zhi fu bu liao	334
+知根知底	zhi gen zhi di	333
+职工	zhi gong	332
+直观	zhi guan	331
+之和	zhi he	330
+之后	zhi hou	329
+枝花李榄	zhi hua li lan	328
+之间	zhi jian	327
+直接	zhi jie	326
+直接打出来就好	zhi jie da chu lai jiu hao	325
+直径	zhi jing	324
+直径卷	zhi jing juan	323
+之劳	zhi lao	322
+智联	zhi lian	321
+质量	zhi liang	320
+只能	zhi neng	319
+只能是	zhi neng shi	318
+之哦那个	zhi o na ge	317
+之前	zhi qian	316
+知青	zhi qing	315
+直升机	zhi sheng ji	314
+只生长在	zhi sheng zhang zai	313
+只是	zhi shi	312
+知识	zhi shi	311
+指示值	zhi shi zhi	310
+指示值分析	zhi shi zhi fen xi	309
+只收录	zhi shou lu	308
+指数	zhi shu	307
+枝条	zhi tiao	306
+之外	zhi wai	305
+植物	zhi wu	304
+植物的	zhi wu de	303
+植物分类	zhi wu fen lei	302
+植物化学	zhi wu hua xue	301
+植物所	zhi wu suo	300
+植物所的	zhi wu suo de	299
+植物学	zhi wu xue	298
+植物学报	zhi wu xue bao	297
+植物研究	zhi wu yan jiu	296
+植物园	zhi wu yuan	295
+植物园还没有去过	zhi wu yuan hai mei you qu guo	294
+植物志	zhi wu zhi	293
+枝下高	zhi xia gao	292
+直辖市	zhi xia shi	291
+只想	zhi xiang	290
+执行	zhi xing	289
+只需要	zhi xu yao	288
+只要	zhi yao	287
+职业	zhi ye	285
+指叶	zhi ye	286
+指叶毛兰	zhi ye mao lan	284
+职业者	zhi ye zhe	283
+只有	zhi you	282
+至于	zhi yu	281
+只在	zhi zai	280
+只在网上	zhi zai wang shang	279
+只招	zhi zhao	278
+纸质	zhi zhi	277
+知足	zhi zu	276
+制作	zhi zuo	275
+中层	zhong ceng	274
+中村	zhong cun	273
+中大	zhong da	272
+种地	zhong di	271
+中都有	zhong dou you	270
+中毒了	zhong du le	269
+众多的	zhong duo de	268
+中关村	zhong guan cun	267
+中桂	zhong gui	266
+中国	zhong guo	265
+中国科学	zhong guo ke xue	264
+中国科学院	zhong guo ke xue yuan	263
+中国林科院	zhong guo lin ke yuan	262
+中华	zhong hua	261
+中间	zhong jian	260
+种间	zhong jian	259
+中可预案	zhong ke yu an	258
+中科院	zhong ke yuan	257
+中科院系统	zhong ke yuan xi tong	256
+种类	zhong lei	255
+重量	zhong liang	254
+种内	zhong nei	253
+终年	zhong nian	252
+种群	zhong qun	251
+种群大小	zhong qun da xiao	250
+中山	zhong shan	249
+种数	zhong shu	248
+中天	zhong tian	247
+中文	zhong wen	246
+中文的	zhong wen de	245
+中午	zhong wu	244
+中心	zhong xin	243
+中心区	zhong xin qu	242
+中性	zhong xing	241
+中旬	zhong xun	240
+中央的	zhong yang de	239
+中央电视台	zhong yang dian shi tai	238
+中央机关	zhong yang ji guan	237
+重要的	zhong yao de	236
+重要点	zhong yao dian	235
+重要性	zhong yao xing	234
+重要一点	zhong yao yi dian	233
+重要值	zhong yao zhi	231
+中药志	zhong yao zhi	232
+中印	zhong yin	230
+终于	zhong yu	229
+中值	zhong zhi	228
+种质	zhong zhi	226
+种植	zhong zhi	227
+种子	zhong zi	225
+种子植物	zhong zi zhi wu	224
+周斌	zhou bin	223
+周长	zhou chang	222
+周恩来	zhou en lai	221
+州府	zhou fu	220
+周老师	zhou lao shi	219
+周六	zhou liu	218
+周六周日	zhou liu zhou ri	217
+周末	zhou mo	216
+周期	zhou qi	215
+周日	zhou ri	214
+周围	zhou wei	213
+周一	zhou yi	212
+周瑜	zhou yu	211
+驻澳	zhu ao	210
+主办	zhu ban	209
+逐步	zhu bu	208
+注册	zhu ce	207
+主的	zhu de	206
+住的地方	zhu de di fang	205
+祝福	zhu fu	204
+主干	zhu gan	203
+诸葛亮	zhu ge liang	202
+主观	zhu guan	201
+祝贺	zhu he	200
+朱鹮	zhu huan	199
+竹节	zhu jie	198
+竹节木	zhu jie mu	197
+猪笼草	zhu long cao	196
+住满	zhu man	195
+住哪儿	zhu na er	194
+住呢	zhu ne	193
+株数	zhu shu	192
+住宿	zhu su	191
+主题	zhu ti	190
+猪头	zhu tou	189
+主席	zhu xi	188
+蛀牙	zhu ya	187
+主要	zhu yao	186
+朱耀军	zhu yao jun	185
+主要是	zhu yao shi	184
+主页	zhu ye	183
+主页上	zhu ye shang	182
+竹叶松	zhu ye song	181
+注意	zhu yi	180
+住一起	zhu yi qi	179
+住一起吗	zhu yi qi ma	178
+注意注意	zhu yi zhu yi	177
+住址	zhu zhi	176
+注重	zhu zhong	175
+柱状图	zhu zhuang tu	174
+抓紧	zhua jin	173
+转博	zhuan bo	172
+转博了吗	zhuan bo le ma	171
+转告	zhuan gao	170
+砖红壤	zhuan hong rang	169
+转化	zhuan hua	168
+专家	zhuan jia	167
+转交	zhuan jiao	166
+专刊	zhuan kan	165
+转来转去的	zhuan lai zhuan qu de	164
+专门	zhuan men	163
+专门研究	zhuan men yan jiu	162
+赚钱	zhuan qian	161
+专题	zhuan ti	160
+专题课	zhuan ti ke	159
+撰写	zhuan xie	158
+专业	zhuan ye	157
+专业对口	zhuan ye dui kou	156
+专业课	zhuan ye ke	155
+专一	zhuan yi	154
+转账	zhuan zhang	153
+庄稼	zhuang jia	152
+状况	zhuang kuang	151
+装上后	zhuang shang hou	150
+状态	zhuang tai	149
+追求者	zhui qiu zhe	148
+追上来	zhui shang lai	147
+追我	zhui wo	146
+追踪	zhui zong	145
+准备	zhun bei	144
+准备的很充分	zhun bei de hen chong fen	143
+准备什么时候	zhun bei shen me shi hou	142
+准确	zhun que	141
+着力	zhuo li	140
+桌面	zhuo mian	139
+桌面上	zhuo mian shang	138
+资本	zi ben	137
+资本的	zi ben de	136
+淄博	zi bo	135
+资产	zi chan	134
+资产姐姐	zi chan jie jie	133
+子弹	zi dan	132
+自动	zi dong	131
+自封袋	zi feng dai	130
+子宫	zi gong	129
+自豪	zi hao	128
+自己	zi ji	127
+资昆所	zi kun suo	126
+自来水	zi lai shui	125
+资料	zi liao	124
+自律	zi lv	123
+籽苗	zi miao	122
+自谦	zi qian	121
+自然	zi ran	120
+自然保护区	zi ran bao hu qu	119
+紫藤	zi teng	118
+字体	zi ti	117
+子网	zi wang	116
+紫纹卷	zi wen juan	115
+紫纹卷瓣兰	zi wen juan ban lan	114
+自习	zi xi	112
+仔细	zi xi	113
+咨询	zi xun	111
+自由	zi you	110
+资源	zi yuan	109
+总的	zong de	108
+总得有	zong dei you	107
+总店	zong dian	106
+总复习	zong fu xi	105
+综合	zong he	104
+总会有的	zong hui you de	103
+总结	zong jie	102
+总量	zong liang	101
+棕榈	zong lv	100
+总面积	zong mian ji	99
+总数	zong shu	98
+综述	zong shu	97
+总素	zong su	96
+总体	zong ti	95
+棕叶芦	zong ye lu	94
+总站	zong zhan	93
+纵坐标	zong zuo biao	92
+走的	zou de	91
+走动	zou dong	90
+走廊	zou lang	89
+走了	zou le	88
+走在外边	zou zai wai bian	87
+组陈	zu chen	86
+组成	zu cheng	85
+租的房子	zu de fang zi	84
+租房	zu fang	83
+组上	zu shang	82
+阻止	zu zhi	80
+组织	zu zhi	81
+最初	zui chu	79
+最大	zui da	78
+最大量	zui da liang	77
+最低温	zui di wen	76
+最多	zui duo	75
+最富	zui fu	74
+最高	zui gao	73
+最高的	zui gao de	72
+最高峰	zui gao feng	71
+最高温	zui gao wen	70
+最好	zui hao	69
+最好把	zui hao ba	68
+最好不要紧	zui hao bu yao jin	67
+最好了	zui hao le	66
+最好能	zui hao neng	65
+最好以后	zui hao yi hou	64
+最合适	zui he shi	63
+最后	zui hou	62
+最集中	zui ji zhong	61
+最艰难	zui jian nan	60
+最近	zui jin	59
+最近可好	zui jin ke hao	58
+最近怎么样	zui jin zen me yang	57
+最少	zui shao	56
+最少还的一片	zui shao hai de yi pian	55
+最下	zui xia	54
+最小	zui xiao	53
+最新	zui xin	52
+最一些	zui yi xie	51
+最终	zui zhong	50
+作报告	zuo bao gao	49
+左边	zuo bian	48
+坐标	zuo biao	47
+做不到	zuo bu dao	46
+做不了工作	zuo bu liao gong zuo	45
+坐不了主	zuo bu liao zhu	44
+坐车	zuo che	43
+坐车到香山	zuo che dao xiang shan	42
+做出	zuo chu	41
+作刀	zuo dao	40
+做的	zuo de	39
+做的就比较少	zuo de jiu bi jiao shao	38
+做法	zuo fa	37
+做饭	zuo fan	36
+坐飞机	zuo fei ji	35
+做分子生物学	zuo fen zi sheng wu xue	34
+做工	zuo gong	33
+作过	zuo guo	31
+做过	zuo guo	32
+做好	zuo hao	30
+坐火车	zuo huo che	29
+座机	zuo ji	28
+作家	zuo jia	27
+做了	zuo le	26
+做了领导	zuo le ling dao	25
+做了一次回报	zuo le yi ci hui bao	24
+做社会公益	zuo she hui gong yi	23
+做什么	zuo shen me	22
+做生意	zuo sheng yi	21
+做事	zuo shi	20
+做实验	zuo shi yan	19
+昨天	zuo tian	18
+作图	zuo tu	17
+作为	zuo wei	16
+作业	zuo ye	15
+作业了	zuo ye le	14
+作业收到	zuo ye shou dao	13
+做一点	zuo yi dian	12
+作用	zuo yong	11
+左右	zuo you	10
+左右吧	zuo you ba	9
+左右的	zuo you de	8
+作者	zuo zhe	7
+做着	zuo zhe	6
+坐着吧	zuo zhe ba	5
+做这个	zuo zhe ge	4
+做这个的	zuo zhe ge de	3
+做助手	zuo zhu shou	2
+做做	zuo zuo	1

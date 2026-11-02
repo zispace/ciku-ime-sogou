@@ -1,0 +1,87 @@
+# 词库名称: 橡胶轮胎
+# 词库分类: 理工类
+# 词库描述: 橡胶轮胎行业词汇，由MESNAC-IEI-Jeffery提供
+# 词条样例: 质检、炭黑、上辅机、配套胎
+# 解析词数: 80
+# 解析异常: 0
+
+白炭黑	bai tan hei	65
+半钢胎	ban gang tai	76
+帮车	bang che	28
+病疵	bing ci	14
+病相	bing xiang	13
+不圆度	bu yuan du	59
+层级	ceng ji	51
+成型	cheng xing	63
+成型机	cheng xing ji	31
+乘用胎	cheng yong tai	79
+带束层	dai shu ceng	54
+垫带	dian dai	36
+锭子房	ding zi fang	71
+动平衡	dong ping heng	61
+多刀纵裁	duo dao zong cai	35
+反包臂	fan bao bi	10
+反包胶囊	fan bao jiao nang	11
+芳烃油	fang ting you	15
+分选秤	fen xuan cheng	18
+辅鼓	fu gu	29
+复合挤出	fu he ji chu	56
+钢丝帘布	gang si lian bu	47
+钢丝帘线	gang si lian xian	46
+钢丝压延	gang si ya yan	55
+工程胎	gong cheng tai	74
+工装	gong zhuang	22
+工字轮	gong zi lun	9
+光图片	guang tu pian	23
+过硫	guo liu	2
+活络模	huo luo mo	1
+焦烧	jiao shao	3
+接片	jie pian	4
+均匀性	jun yun xing	60
+开炼机	kai lian ji	70
+口型板	kou xing ban	21
+联动线	lian dong xian	19
+连续秤	lian xu cheng	17
+两鼓成型机	liang gu cheng xing ji	6
+硫化	liu hua	64
+硫化罐	liu hua guan	72
+轮辋	lun wang	50
+密炼机	mi lian ji	69
+母炼胶	mu lian jiao	25
+耐久试验机	nai jiu shi yan ji	57
+内衬层	nei chen ceng	42
+内胎	nei tai	37
+配套胎	pei tao tai	78
+气力输送	qi li shu song	16
+气密性	qi mi xing	41
+气泡检测	qi pao jian ce	58
+欠硫	qian liu	49
+全钢胎	quan gang tai	75
+全钢子午线轮胎	quan gang zi wu xian lun tai	80
+三包胎	san bao tai	77
+三复合	san fu he	33
+三鼓成型机	san gu cheng xing ji	7
+上辅机	shang fu ji	68
+施工表	shi gong biao	8
+双复合	shuang fu he	34
+四复合	si fu he	32
+四鼓成型机	si gu cheng xing ji	5
+塑料垫布	su liao dian bu	45
+胎侧	tai ce	53
+胎面	tai mian	52
+胎圈	tai quan	44
+炭黑	tan hei	66
+特胎	te tai	73
+填充胶	tian chong jiao	43
+外观质检	wai guan zhi jian	27
+下辅机	xia fu ji	67
+小角度裁断	xiao jiao du cai duan	40
+斜裁	xie cai	38
+余花深	yu hua shen	12
+预口型	yu kou xing	20
+直裁	zhi cai	39
+质检	zhi jian	62
+终炼胶	zhong lian jiao	26
+主鼓	zhu gu	30
+自动称量	zi dong cheng liang	24
+子口包布	zi kou bao bu	48

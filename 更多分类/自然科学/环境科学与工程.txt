@@ -1,0 +1,102 @@
+# 词库名称: 环境科学与工程
+# 词库分类: 理工类
+# 词库描述: 本人在使用搜狗五笔时发现环境工程的专业词汇不是很充足，由于本人从事环境方面的工作，对环境工程和环境科学相关的词汇有一定的认识和专业积累，故建立此词库，一为自己使用方便，二愿为从事相关专业的同仁提供力所能及的方便。
+# 词条样例: 安全阀、五日生化需氧量、总氮、安全闸、社会区域
+# 解析词数: 95
+# 解析异常: 0
+
+安全阀	an quan fa	80
+安全浮箱	an quan fu xiang	79
+安全闸	an quan zha	78
+半反应	ban fan ying	76
+半封闭水体	ban feng bi shui ti	75
+半水化物	ban shui hua wu	74
+板条式输送机	ban tiao shi shu song ji	77
+半污水生物	ban wu shui sheng wu	73
+保存性污染物	bao cun xing wu ran wu	70
+饱和浓度	bao he nong du	72
+饱和溶解氧	bao he rong jie yang	71
+保护格栅	bao hu ge shan	69
+曝气池	bao qi chi	67
+曝气滴滤池	bao qi di lv chi	66
+曝气器	bao qi qi	68
+本底噪声	ben di zao sheng	65
+泵式挖泥机	beng shi wa ni ji	64
+泵送量	beng song liang	63
+比容积	bi rong ji	61
+比色测氧仪	bi se ce yang yi	60
+比声计	bi sheng ji	59
+滗水器	bi shui qi	62
+表面曝气机	biao mian bao qi ji	57
+表面活性剂	biao mian huo xing ji	56
+表面加速曝气	biao mian jia su bao qi	58
+不降解	bu jiang jie	55
+不溶解物	bu rong jie wu	54
+采滤器	cai lv qi	53
+残渣量	can zha liang	52
+槽桨式搅拌器	cao jiang shi jiao ban qi	51
+超声波流量计	chao sheng bo liu liang ji	49
+超声波液位计	chao sheng bo ye wei ji	50
+超声波液位开关	chao sheng bo ye wei kai guan	48
+沉淀池	chen dian chi	47
+沉淀滴定法	chen dian di ding fa	46
+沉淀物	chen dian wu	44
+沉降物	chen jiang wu	45
+沉泥池	chen ni chi	43
+沉砂池	chen sha chi	42
+沉砂池搅拌器	chen sha chi jiao ban qi	39
+沉砂箱	chen sha xiang	41
+沉污池	chen wu chi	40
+沉箱	chen xiang	38
+澄清池	cheng qing chi	33
+澄清过滤	cheng qing guo lv	32
+澄清器	cheng qing qi	31
+持水当量	chi shui dang liang	30
+冲砂闸	chong sha zha	28
+冲砂闸门	chong sha zha men	27
+充水堰	chong shui yan	29
+冲洗池	chong xi chi	26
+抽水池	chou shui chi	25
+初沉池	chu chen chi	22
+初澄池	chu cheng chi	21
+初滤池	chu lv chi	20
+除气器	chu qi qi	17
+除砂设备	chu sha she bei	19
+出水阀	chu shui fa	24
+除污机	chu wu ji	15
+除氧器	chu yang qi	16
+除油池	chu you chi	18
+出渣槽	chu zha cao	23
+串联泵	chuan lian beng	14
+串联质谱仪	chuan lian zhi pu yi	13
+吹泄阀	chui xie fa	12
+吹泄箱	chui xie xiang	11
+垂直闸门堰	chui zhi zha men yan	10
+纯氧曝气法	chun yang bao qi fa	9
+次漂浮生物	ci piao fu sheng wu	8
+次生环境	ci sheng huan jing	7
+粗格栅	cu ge shan	6
+粗格栅井	cu ge shan jing	5
+粗滤池	cu lv chi	4
+催化剂	cui hua ji	3
+萃取溶剂	cui qu rong ji	2
+存水池	cun shui chi	1
+废物处理	fei wu chu li	37
+公众参与	gong zhong can yu	81
+海岸工程	hai an gong cheng	84
+海洋工程	hai yang gong cheng	85
+化学需氧量	hua xue xu yang liang	90
+交通运输	jiao tong yun shu	83
+垃圾焚化装置	la ji fen hua zhuang zhi	36
+垃圾收集	la ji shou ji	35
+热岛效应	re dao xiao ying	34
+溶解氧	rong jie yang	91
+社会区域	she hui qu yu	82
+生化需氧量	sheng hua xu yang liang	93
+施工期	shi gong qi	86
+石油类	shi you lei	89
+五日生化需氧量	wu ri sheng hua xu yang liang	92
+营运期	ying yun qi	87
+重金属	zhong jin shu	88
+总氮	zong dan	95
+总磷	zong lin	94

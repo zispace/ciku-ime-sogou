@@ -1,0 +1,100 @@
+# 词库名称: 04031402X
+# 词库分类: 理工类
+# 词库描述: 山西省中北大学04031402X班人名
+# 词条样例: 中华人民共和国、山西省、中北大学、杨小强、郝东旭
+# 解析词数: 93
+# 解析异常: 0
+
+阿刚	a gang	19
+白峰	bai feng	42
+白晋东	bai jin dong	63
+卞小燕	bian xiao yan	79
+波波	bo bo	22
+常利刚	chang li gang	48
+程晓伟	cheng xiao wei	62
+程总	cheng zong	29
+大个	da ge	30
+大姐	da jie	11
+大雄	da xiong	17
+代轩宇	dai xuan yu	60
+党宇	dang yu	16
+党宇佳	dang yu jia	70
+董焰	dong yan	81
+段二勇	duan er yong	67
+二地	er di	35
+二哥	er ge	15
+高乐	gao le	66
+葛亮	ge liang	76
+郭凌玲	guo ling ling	85
+韩旻	han min	73
+郝东旭	hao dong xu	75
+豪哥	hao ge	34
+和尚	he shang	6
+猴老板	hou lao ban	37
+猴总	hou zong	38
+胡宁波	hu ning bo	50
+昏哥	hun ge	32
+贾恺	jia kai	69
+焦耀兵	jiao yao bing	41
+侃哥	kan ge	1
+侃姐	kan jie	2
+孔凡丛	kong fan cong	47
+孔明	kong ming	49
+老大	lao da	18
+老孔	lao kong	21
+老舍长	lao she chang	26
+老妖	lao yao	7
+李杰	li jie	45
+李林旺	li lin wang	55
+李晓琴	li xiao qin	83
+李志宏	li zhi hong	46
+梁超	liang chao	78
+梁豪豪	liang hao hao	44
+凌凌	ling ling	3
+刘天罡	liu tian gang	52
+吕军	lv jun	58
+吕振	lv zhen	43
+吕总	lv zong	23
+马晓娜	ma xiao na	82
+脑瘫	nao tan	8
+牛头人	niu tou ren	20
+胖子	pang zi	31
+乔琳	qiao lin	39
+山西省	shan xi sheng	92
+石慧	shi hui	80
+师兄	shi xiong	4
+孙泽华	sun ze hua	54
+旺财	wang cai	25
+王鼎	wang ding	72
+王晶	wang jing	65
+王精兵	wang jing bing	57
+旺旺	wang wang	24
+王小明	wang xiao ming	51
+小白	xiao bai	14
+小卞	xiao bian	12
+小二	xiao er	28
+小猴	xiao hou	36
+小焦	xiao jiao	33
+小明	xiao ming	5
+小娜	xiao na	10
+小英雄	xiao ying xiong	9
+信息商务学院	xin xi shang wu xue yuan	90
+邢超	xing chao	64
+邢鑫	xing xin	53
+徐昕	xu xin	40
+杨宾	yang bin	61
+杨婷婷	yang ting ting	87
+杨小强	yang xiao qiang	77
+杨阳	yang yang	71
+原舍长	yuan she chang	13
+原云	yuan yun	68
+张丽霞	zhang li xia	84
+张伟	zhang wei	74
+张晓娟	zhang xiao juan	86
+张韵琴	zhang yun qin	88
+赵伟杰	zhao wei jie	56
+中北大学	zhong bei da xue	91
+中华人民共和国	zhong hua ren min gong he guo	93
+周涛	zhou tao	59
+周周	zhou zhou	27
+自动化	zi dong hua	89

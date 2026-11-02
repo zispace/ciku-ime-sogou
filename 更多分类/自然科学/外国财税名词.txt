@@ -1,0 +1,95 @@
+# 词库名称: 外国财税名词
+# 词库分类: 理工类
+# 词库描述: 外国财税名词
+# 词条样例: 外国财政、外溢因素、公共商品、资本主义国家预算、资本主义国家公债
+# 解析词数: 88
+# 解析异常: 0
+
+保险预防	bao xian yu fang	15
+补偿税	bu chang shui	4
+不动产税	bu dong chan shui	51
+部门财务自理	bu men cai wu zi li	3
+财产税	cai chan shui	54
+财政拖累	cai zheng tuo lei	85
+超额利润税	chao e li run shui	59
+成本效益分析	cheng ben xiao yi fen xi	71
+地价税	di jia shui	49
+法国财政体系	fa guo cai zheng ti xi	21
+发展财政学	fa zhan cai zheng xue	26
+发展中国家财政	fa zhan zhong guo jia cai zheng	25
+房屋税	fang wu shui	50
+分类所得税	fen lei suo de shui	56
+福利准则	fu li zhun ze	82
+负所得税	fu suo de shui	67
+公共商品	gong gong shang pin	78
+公共选择论	gong gong xuan ze lun	83
+公共支出	gong gong zhi chu	32
+公共支出不断上升规律	gong gong zhi chu bu duan shang sheng gui lv	30
+公共支出效应	gong gong zhi chu xiao ying	31
+公司所得税	gong si suo de shui	58
+购买支出	gou mai zhi chu	75
+固定地租缴款	gu ding di zu jiao kuan	12
+国际财政关系	guo ji cai zheng guan xi	27
+国际财政学	guo ji cai zheng xue	28
+国际组织的财务收支	guo ji zu zhi de cai wu shou zhi	1
+国内产品税	guo nei chan pin shui	48
+基金付费	ji jin fu fei	14
+交付税制度	jiao fu shui zhi du	47
+经济刺激基金	jing ji ci ji ji jin	11
+净值税	jing zhi shui	62
+拉弗曲线	la fu qu xian	84
+联邦德国财政体系	lian bang de guo cai zheng ti xi	22
+零基预算	ling ji yu suan	33
+卢布监督	lu bu jian du	2
+美国财政体系	mei guo cai zheng ti xi	23
+内在稳定器	nei zai wen ding qi	81
+企业收入调节制度	qi ye shou ru tiao jie zhi du	9
+日本国财政体系	ri ben guo cai zheng ti xi	20
+商品课税转嫁通则	shang pin ke shui zhuan jia tong ze	68
+社会保险税	she hui bao xian shui	55
+社会保证制度	she hui bao zheng zhi du	72
+社会簿记局	she hui bu ji ju	10
+社会财政体系	she hui cai zheng ti xi	17
+伸缩租税	shen suo zu shui	70
+生产者价差流通税	sheng chan zhe jia cha liu tong shui	5
+市场缺陷	shi chang que xian	80
+受益能力原则	shou yi neng li yuan ze	29
+受益原则	shou yi yuan ze	34
+税收弹性	shui shou tan xing	41
+税收优惠	shui shou you hui	42
+税收资本化	shui shou zi ben hua	69
+苏联国家财政体制	su lian guo jia cai zheng ti zhi	19
+苏联居民所得税	su lian ju min suo de shui	7
+所得单一税制	suo de dan yi shui zhi	44
+土地单一税制	tu di dan yi shui zhi	46
+瓦格纳的税收原则	wa ge na de shui shou yuan ze	36
+外国财税	wai guo cai shui	88
+外国财政	wai guo cai zheng	87
+外溢因素	wai yi yin su	79
+未分配利润税	wei fen pei li run shui	66
+未婚独身及少子女公民税	wei hun du shen ji shao zi nv gong min shui	6
+味利的税收原则	wei li de shui shou yuan ze	39
+西斯蒙第的税收原则	xi si meng di de shui shou yuan ze	38
+闲置利润余额上缴	xian zhi li run yu e shang jiao	13
+消费单一税制	xiao fei dan yi shui zhi	45
+消费税	xiao fei shui	65
+销售税	xiao shou shui	60
+亚当斯密的税收原则	ya dang si mi de shui shou yuan ze	37
+遗产税	yi chan shui	52
+英国财政体系	ying guo cai zheng ti xi	24
+尤斯蒂的税收原则	you si di de shui shou yuan ze	40
+预算权	yu suan quan	16
+预算周期	yu suan zhou qi	73
+赠与税	zeng yu shui	53
+支出税	zhi chu shui	64
+支付能力原则	zhi fu neng li yuan ze	35
+周转税	zhou zhuan shui	8
+转移支出	zhuan yi zhi chu	74
+资本单一税制	zi ben dan yi shui zhi	43
+资本利得税	zi ben li de shui	61
+资本主义国家公债	zi ben zhu yi guo jia gong zhai	76
+资本主义国家预算	zi ben zhu yi guo jia yu suan	77
+资产阶级财政学说	zi chan jie ji cai zheng xue shuo	86
+综合财政平衡表	zong he cai zheng ping heng biao	18
+综合所得税	zong he suo de shui	57
+综合消费税	zong he xiao fei shui	63

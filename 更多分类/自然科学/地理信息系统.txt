@@ -1,0 +1,92 @@
+# 词库名称: 地理信息系统
+# 词库分类: 理工类
+# 词库描述: 收集了部分地理信息系统专业的名词
+# 词条样例: 地理信息流、信息系统、四叉树数据结构、矢量数据结构、边界代数算法
+# 解析词数: 85
+# 解析异常: 0
+
+边界代数算法	bian jie dai shu suan fa	68
+变量聚类分析	bian liang ju lei fen xi	50
+变量筛选分析	bian liang shai xuan fen xi	51
+不规则三角网	bu gui ze san jiao wang	80
+层次分析法	ceng ci fen xi fa	20
+查询	cha xun	8
+等值线	deng zhi xian	21
+地籍	di ji	18
+地理数据可视化	di li shu ju ke shi hua	14
+地理位置	di li wei zhi	6
+地理信息	di li xin xi	85
+地理信息科学	di li xin xi ke xue	84
+地理信息流	di li xin xi liu	83
+狄罗尼三角网	di luo ni san jiao wang	71
+地图符号	di tu fu hao	19
+地图投影	di tu tou ying	45
+点密度法	dian mi du fa	12
+电子地图	dian zi di tu	40
+叠合分析	die he fen xi	55
+顶点	ding dian	1
+多媒体技术	duo mei ti ji shu	17
+仿射变换	fang she bian huan	63
+分布式数据库	fen bu shi shu ju ku	57
+分类码	fen lei ma	4
+分配结构模型	fen pei jie gou mo xing	5
+高斯克吕格投影	gao si ke lv ge tou ying	42
+关系数据库	guan xi shu ju ku	16
+互操作	hu cao zuo	32
+弧段	hu duan	7
+缓冲区分析	huan chong qu fen xi	56
+技术	ji shu	30
+计算机辅助涉及	ji suan ji fu zhu she ji	36
+节点	jie dian	2
+开放式地理信息系统	kai fang shi di li xin xi xi tong	33
+可视性分析	ke shi xing fen xi	9
+空间分析	kong jian fen xi	54
+空间分析函数	kong jian fen xi han shu	10
+空间实体	kong jian shi ti	11
+空间数据编码	kong jian shu ju bian ma	72
+空间数据仓库	kong jian shu ju cang ku	26
+空间数据结构	kong jian shu ju jie gou	76
+空间数据库	kong jian shu ju ku	59
+空间数据模型	kong jian shu ju mo xing	58
+空间数据内插	kong jian shu ju nei cha	66
+空间数据融合	kong jian shu ju rong he	24
+空间数据压缩	kong jian shu ju ya suo	65
+空间数据引擎	kong jian shu ju yin qing	61
+空间索引	kong jian suo yin	73
+空间信息格网	kong jian xin xi ge wang	28
+屏幕跟踪矢量化	ping mu gen zong shi liang hua	23
+嵌入式地理信息系统	qian ru shi di li xin xi xi tong	27
+栅格数据结构	shan ge shu ju jie gou	74
+栅格数据压缩编码	shan ge shu ju ya suo bian ma	69
+识别码	shi bie ma	3
+时空数据库	shi kong shu ju ku	13
+矢量数据结构	shi liang shu ju jie gou	75
+数据采集	shu ju cai ji	15
+数据精度	shu ju jing du	62
+数据库管理系统	shu ju ku guan li xi tong	60
+数据模型	shu ju mo xing	37
+数据挖掘	shu ju wa jue	25
+数字地面模型	shu zi de mian mo xing	49
+数字地球	shu zi di qiu	47
+数字高程模型	shu zi gao cheng mo xing	48
+数字化	shu zi hua	39
+四叉树数据结构	si cha shu shu ju jie gou	81
+泰森多边形	tai sen duo bian xing	70
+透视图	tou shi tu	52
+投影	tou ying	41
+投影转换	tou ying zhuan huan	44
+拓扑关系	tuo pu guan xi	79
+拓扑结构	tuo pu jie gou	78
+拓扑属性	tuo pu shu xing	38
+网格地理信息系统	wang ge di li xin xi xi tong	29
+网络地理信息系统	wang luo di li xin xi xi tong	34
+网络分析	wang luo fen xi	53
+文件	wen jian	67
+信息系统	xin xi xi tong	82
+虚拟地理环境	xu ni di li huan jing	43
+虚拟现实	xu ni xian shi	46
+游程编码	you cheng bian ma	77
+元胞自动机	yuan bao zi dong ji	22
+元数据	yuan shu ju	35
+组件式地理信息系统	zu jian shi di li xin xi xi tong	31
+坐标变换	zuo biao bian huan	64

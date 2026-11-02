@@ -1,0 +1,71 @@
+# 词库名称: 超弦
+# 词库分类: 理工类
+# 词库描述: 超弦理论是当今理论物理学企图统一所有四种相互作用的一种理论尝试。特别的，超弦理论提供了一种量子引力理论的可能方案。
+# 词条样例: 波色弦、量子引力、狄膜、德西特、反德西特
+# 解析词数: 64
+# 解析异常: 0
+
+贝肯斯坦霍金	bei ken si tan huo jin	13
+闭弦	bi xian	60
+闭弦态	bi xian tai	8
+玻尔钦斯基	bo er qin si ji	45
+玻利雅科夫	bo li ya ke fu	31
+波色弦	bo se xian	63
+超对称	chao dui chen	57
+超对称破缺	chao dui chen po que	21
+超弦	chao xian	64
+超引力	chao yin li	56
+陈西蒙斯	chen xi meng si	10
+德西特	de xi te	54
+狄膜	di mo	55
+顶点算符	ding dian suan fu	32
+顶点算子	ding dian suan zi	33
+顶角算符	ding jiao suan fu	34
+顶角算子	ding jiao suan zi	35
+反德西特	fan de xi te	53
+反引力	fan yin li	20
+仿射	fang she	2
+仿射代数	fang she dai shu	1
+非紧致	fei jin zhi	15
+费米弦	fei mi xian	62
+格罗斯	ge luo si	28
+共形	gong xing	52
+共形不变	gong xing bu bian	51
+共形场论	gong xing chang lun	50
+黑洞熵	hei dong shang	49
+黑洞信息问题	hei dong xin xi wen ti	14
+紧致化	jin zhi hua	17
+紧致流形	jin zhi liu xing	16
+镜像对称	jing xiang dui chen	24
+镜像对称性	jing xiang dui chen xing	25
+矩阵理论	ju zhen li lun	47
+卡拉比丘	ka la bi qiu	18
+卡鲁查克莱因	ka lu cha ke lai yin	19
+开弦	kai xian	61
+开弦态	kai xian tai	9
+克莱巴诺夫	ke lai ba nuo fu	4
+雷芒	lei mang	26
+黎曼	li man	37
+黎曼面	li man mian	38
+里奇斜率	li qi xie lv	22
+量子引力	liang zi yin li	58
+流形	liu xing	39
+马尔达塞纳	ma er da sai na	44
+模空间	mo kong jian	3
+南部阳一郎	nan bu yang yi lang	36
+全息原理	quan xi yuan li	40
+萨斯坎德	sa si kan de	46
+伸缩子	shen suo zi	23
+世界面	shi jie mian	42
+世界线	shi jie xian	43
+世界叶	shi jie ye	41
+施瓦兹	shi wa zi	27
+瓦尔德公式	wa er de gong shi	12
+瓦尔德熵	wa er de shang	11
+威顿	wei dun	5
+维尔切克	wei er qie ke	6
+维拉索罗	wei la suo luo	30
+微扰弦论	wei rao xian lun	29
+弦景观	xian jing guan	59
+弦论	xian lun	48
+杂化弦	za hua xian	7

@@ -1,0 +1,81 @@
+# 词库名称: 冶金矿产词库
+# 词库分类: 理工类
+# 词库描述: 冶金矿产词库
+# 词条样例: 镁锭、锌锭、铜锭、镍锭钴、镍合金
+# 解析词数: 74
+# 解析异常: 0
+
+扁钢	bian gang	16
+冰洲石	bing zhou shi	47
+彩涂板	cai tu ban	21
+槽钢	cao gang	22
+电气石	dian qi shi	48
+方钢	fang gang	19
+方解石	fang jie shi	49
+废钢	fei gang	8
+废铝	fei lv	6
+废镁	fei mei	2
+废镍	fei nie	5
+沸石	fei shi	37
+废铁	fei tie	9
+废铜	fei tong	7
+废锡	fei xi	4
+废锌	fei xin	3
+钢带	gang dai	24
+钢卷材	gang juan cai	23
+钢坯	gang pi	15
+钢丝网	gang si wang	12
+高岭土	gao ling tu	42
+铬矿	ge kuang	26
+工字钢	gong zi gang	18
+钴锭	gu ding	60
+硅灰石	gui hui shi	35
+硅藻土	gui zao tu	50
+红柱石	hong zhu shi	45
+滑石	hua shi	34
+角钢	jiao gang	17
+金属硅	jin shu gui	59
+蓝晶石	lan jing shi	46
+锂辉石	li hui shi	52
+硫矿	liu kuang	32
+铝	lv	74
+铝锭	lv ding	73
+铝合金	lv he jin	58
+铝丝网	lv si wang	10
+麦饭石	mai fan shi	40
+镁	mei	72
+镁锭	mei ding	71
+镁合金	mei he jin	55
+锰矿	meng kuang	25
+镍	nie	62
+镍锭钴	nie ding gu	61
+镍合金	nie he jin	56
+膨润土	peng run tu	36
+铅	qian	64
+铅锭	qian ding	63
+生铁	sheng tie	14
+石膏矿	shi gao kuang	28
+石灰石	shi hui shi	29
+石棉	shi mian	31
+石墨	shi mo	33
+石英萤石	shi ying ying shi	38
+水镁石	shui mei shi	44
+钛合金	tai he jin	54
+铁粉	tie fen	1
+铁矿	tie kuang	27
+铁丝网	tie si wang	13
+铜	tong	68
+铜锭	tong ding	67
+铜合金	tong he jin	57
+铜丝网	tong si wang	11
+透闪石	tou shan shi	43
+锡	xi	66
+锡锭	xi ding	65
+锌	xin	70
+锌锭	xin ding	69
+锌合金	xin he jin	53
+圆钢	yuan gang	20
+云母长石	yun mu chang shi	41
+珍珠岩	zhen zhu yan	51
+蛭石	zhi shi	30
+重晶石	zhong jing shi	39

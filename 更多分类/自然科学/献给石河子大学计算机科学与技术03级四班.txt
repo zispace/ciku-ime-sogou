@@ -1,0 +1,74 @@
+# 词库名称: 献给石河子大学计算机科学与技术03级四班
+# 词库分类: 理工类
+# 词库描述: 献给石河子大学计算机科学与技术03级四班的所有人员，内含所有人员名单以及我们常用的专业术语，常用地名，常用生活名词以及部分老师名单等。
+# 词条样例: 张鑫、王瑞东、科技学院、肖江、南区
+# 解析词数: 67
+# 解析异常: 0
+
+北区	bei qu	51
+毕业设计	bi ye she ji	29
+补考	bu kao	38
+陈洪友	chen hong you	54
+打币	da bi	14
+打传奇	da chuan qi	46
+大清考	da qing kao	37
+大象	da xiang	16
+大学体育	da xue ti yu	18
+带宽	dai kuan	31
+电路原理	dian lu yuan li	21
+电驴	dian lv	5
+多媒体技术	duo mei ti ji shu	24
+二手自行车	er shou zi xing che	7
+肥牛	fei niu	1
+高数	gao shu	12
+挂科	gua ke	39
+广场	guang chang	9
+郭菲菲	guo fei fei	62
+郭盼	guo pan	56
+洪友	hong you	15
+计算机图形学	ji suan ji tu xing xue	25
+计算机网络	ji suan ji wang luo	19
+金马	jin ma	3
+课程设计	ke cheng she ji	28
+科技学院	ke ji xue yuan	53
+刻录机	ke lu ji	6
+李蓓	li bei	64
+李恒伟	li heng wei	66
+马黎晖	ma li hui	63
+马强	ma qiang	61
+毛概	mao gai	17
+冒险岛	mao xian dao	44
+模拟电路	mo ni dian lu	22
+南区	nan qu	49
+内存	nei cun	4
+翘课	qiao ke	36
+乔学珍	qiao xue zhen	65
+情人坡	qing ren po	10
+邱传亮	qiu chuan liang	57
+裘租旗	qiu zu qi	26
+热血传奇	re xue chuan qi	47
+烧烤	shao kao	8
+数字电路	shu zi dian lu	20
+台球	tai qiu	2
+台式机	tai shi ji	40
+体育补考	ti yu bu kao	48
+天宇网吧	tian yu wang ba	33
+停电	ting dian	30
+玩私服	wan si fu	45
+王欢	wang huan	60
+王瑞东	wang rui dong	55
+王义新	wang yi xin	27
+线性代数	xian xing dai shu	13
+肖江	xiao jiang	52
+小市场	xiao shi chang	34
+校园宽带	xiao yuan kuan dai	32
+杨令华	yang ling hua	67
+夜不归宿	ye bu gui su	35
+英雄无敌	ying xiong wu di	42
+语言	yu yan	23
+战锤	zhan chui	41
+张鑫	zhang xin	59
+张亚敏	zhang ya min	11
+中区	zhong qu	50
+朱枫	zhu feng	58
+最高指挥官	zui gao zhi hui guan	43

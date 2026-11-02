@@ -1,0 +1,66 @@
+# 词库名称: 化工原料
+# 词库分类: 理工类
+# 词库描述: 涉及到化工行业的一些专有名词，希望对化工行业的朋友有所帮助！
+# 词条样例: 硫化黑、保险粉、元明粉、渗透剂、制胶类
+# 解析词数: 59
+# 解析异常: 0
+
+氨水	an shui	34
+白碳黑	bai tan hei	3
+保险粉	bao xian fen	54
+苯酚	ben fen	42
+冰醋酸	bing cu suan	50
+草酸	cao suan	52
+大苏打	da su da	46
+二乙二醇	er yi er chun	35
+防老剂	fang lao ji	4
+分散剂	fen san ji	24
+工业纯碱	gong ye chun jian	57
+固色剂	gu se ji	47
+硅油	gui you	39
+环氧大豆油	huan yang da dou you	41
+磺酸	huang suan	14
+甲醛	jia quan	33
+甲酸	jia suan	43
+碱性嫩黄	jian xing nen huang	22
+聚丙烯酰胺	ju bing xi xian an	23
+聚合氯化铝	ju he lv hua lv	29
+聚乙烯醇	ju yi xi chun	37
+矿物油	kuang wu you	36
+立德粉	li de fen	6
+立索尔大红	li suo er da hong	1
+硫化黑	liu hua hei	56
+硫化碱	liu hua jian	55
+硫磺粉	liu huang fen	10
+六偏磷酸钠	liu pian lin suan na	19
+硫酸铝	liu suan lv	30
+硫酸亚铁	liu suan ya tie	17
+母粉	mu fen	28
+片碱	pian jian	58
+漂染类	piao ran lei	59
+乳化剂	ru hua ji	21
+三聚磷酸钠	san ju lin suan na	20
+三聚氰胺	san ju qing an	44
+渗透剂	shen tou ji	49
+石蜡	shi la	8
+双氧水	shuang yang shui	25
+松香胶	song xiang jiao	26
+羧甲基纤维素	suo jia ji xian wei su	13
+钛白粉	tai bai fen	7
+脱墨剂	tuo mo ji	27
+脱模剂	tuo mo ji	40
+乌洛托品	wu luo tuo pin	38
+五水偏硅酸钠	wu shui pian gui suan na	18
+无水亚硫酸钠	wu shui ya liu suan na	51
+橡胶促进剂	xiang jiao cu jin ji	5
+橡胶大红	xiang jiao da hong	2
+橡胶类	xiang jiao lei	12
+氧化锌	yang hua xin	11
+硬脂酸	ying zhi suan	9
+元明粉	yuan ming fen	53
+匀染剂	yun ran ji	48
+造纸类	zao zhi lei	32
+增白剂	zeng bai ji	31
+制胶类	zhi jiao lei	45
+直接冻黄	zhi jie dong huang	15
+直接耐晒黑	zhi jie nai shai hei	16

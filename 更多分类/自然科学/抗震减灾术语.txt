@@ -1,0 +1,90 @@
+# 词库名称: 抗震减灾术语
+# 词库分类: 理工类
+# 词库描述: 抗震减灾术语
+# 词条样例: 震中距、极微震、微震、小地震、特大地震
+# 解析词数: 83
+# 解析异常: 0
+
+大地震	da di zhen	66
+地方震	di fang zhen	60
+地震	di zhen	83
+地震安全性评价	di zhen an quan xing ping jia	21
+地震保险	di zhen bao xian	1
+地震避难场所	di zhen bi nan chang suo	12
+地震波	di zhen bo	79
+地震长期预报	di zhen chang qi yu bao	47
+地震次生灾害	di zhen ci sheng zai hai	30
+地震次生灾害源	di zhen ci sheng zai hai yuan	29
+地震短期预报	di zhen duan qi yu bao	45
+地震对策	di zhen dui ce	28
+地震观测	di zhen guan ce	56
+地震观测环境	di zhen guan ce huan jing	37
+地震活动性	di zhen huo dong xing	59
+地震基本烈度复核	di zhen ji ben lie du fu he	24
+地震监测	di zhen jian ce	55
+地震监测设施	di zhen jian ce she shi	38
+地震监测台网	di zhen jian ce tai wang	39
+地震监测预报	di zhen jian ce yu bao	58
+地震紧急应急措施	di zhen jin ji ying ji cuo shi	13
+地震救助技术	di zhen jiu zhu ji shu	6
+地震烈度	di zhen lie du	80
+地震烈度评定	di zhen lie du ping ding	8
+地震前兆	di zhen qian zhao	57
+地震区划	di zhen qu hua	23
+地震速报	di zhen su bao	42
+地震台站	di zhen tai zhan	41
+地震危险性分析	di zhen wei xian xing fen xi	22
+地震遥测台网	di zhen yao ce tai wang	40
+地震谣言	di zhen yao yan	34
+地震遗迹	di zhen yi ji	3
+地震遗址	di zhen yi zhi	2
+地震应急	di zhen ying ji	16
+地震应急预案	di zhen ying ji yu an	15
+地震应急指挥机构	di zhen ying ji zhi hui ji gou	14
+地震预报	di zhen yu bao	48
+地震预测	di zhen yu ce	54
+地震原生灾害	di zhen yuan sheng zai hai	31
+地震灾害	di zhen zai hai	32
+地震灾害评估	di zhen zai hai ping gu	7
+地震灾害预测	di zhen zai hai yu ce	27
+地震灾害预防	di zhen zai hai yu fang	33
+地震灾情	di zhen zai qing	10
+地震灾区	di zhen zai qu	9
+地震重点监视防御区	di zhen zhong dian jian shi fang yu qu	52
+地震重点危险区	di zhen zhong dian wei xian qu	51
+地震中期预报	di zhen zhong qi yu bao	46
+防震减灾	fang zhen jian zai	26
+宏观震中	hong guan zhen zhong	76
+宏观震中烈度	hong guan zhen zhong lie du	73
+极微震	ji wei zhen	70
+极震区	ji zhen qu	77
+近震	jin zhen	62
+抗震加固措施	kang zhen jia gu cuo shi	19
+抗震设计	kang zhen she ji	18
+抗震设计规范	kang zhen she ji gui fan	17
+抗震性能鉴定	kang zhen xing neng jian ding	20
+临震预报	lin zhen yu bao	44
+临震预测	lin zhen yu ce	53
+流动观测	liu dong guan ce	36
+破坏性地震	po huai xing di zhen	64
+强震观测	qiang zhen guan ce	35
+特大地震	te da di zhen	65
+微震	wei zhen	69
+无感地震	wu gan de zhen	72
+小地震	xiao di zhen	68
+严重破坏性地震	yan zhong po huai xing di zhen	63
+有感地震	you gan di zhen	71
+远震	yuan zhen	61
+震后地震趋势判定	zhen hou di zhen qu shi pan ding	43
+震后恢复与重建	zhen hou hui fu yu chong jian	4
+震后救援	zhen hou jiu yuan	5
+震后救灾与重建	zhen hou jiu zai yu chong jian	11
+震级	zhen ji	81
+震情	zhen qing	50
+震情会商	zhen qing hui shang	49
+震源	zhen yuan	82
+震源距	zhen yuan ju	75
+震中	zhen zhong	78
+震中距	zhen zhong ju	74
+重大建设工程	zhong da jian she gong cheng	25
+中等地震	zhong deng di zhen	67

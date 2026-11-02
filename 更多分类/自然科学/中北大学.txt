@@ -1,0 +1,113 @@
+# 词库名称: 中北大学
+# 词库分类: 理工类
+# 词库描述: 包涵中北大学现有院系与专业
+# 词条样例: 材料科学与工程学院、电子与计算机科学技术学院、尖草坪区、中国
+# 解析词数: 106
+# 解析异常: 0
+
+安全工程	an quan gong cheng	36
+安全工程系	an quan gong cheng xi	72
+包装工程	bao zhuang gong cheng	42
+材料成型及控制工程	cai liao cheng xing ji kong zhi gong cheng	37
+材料加工工程系	cai liao jia gong gong cheng xi	76
+材料科学系	cai liao ke xue xi	75
+材料科学与工程学院	cai liao ke xue yu gong cheng xue yuan	96
+测控技术与仪器	ce kong ji shu yu yi qi	30
+车辆与动力工程系	che liang yu dong li gong cheng xi	81
+成教学院	cheng jiao xue yuan	85
+弹药工程与爆炸技术	dan yao gong cheng yu bao zha ji shu	46
+地面武器机动工程	di mian wu qi ji dong gong cheng	47
+电气工程及其自动化	dian qi gong cheng ji qi zi dong hua	29
+电气工程系	dian qi gong cheng xi	68
+电子工程系	dian zi gong cheng xi	71
+电子科学与技术	dian zi ke xue yu ji shu	18
+电子科学与技术系	dian zi ke xue yu ji shu xi	66
+电子信息工程	dian zi xin xi gong cheng	28
+电子信息科学与技术	dian zi xin xi ke xue yu ji shu	27
+电子与计算机科学技术学院	dian zi yu ji suan ji ke xue ji shu xue yuan	93
+动力机械系	dong li ji xie xi	82
+法学	fa xue	9
+法学系	fa xue xi	57
+飞行器制造工程	fei xing qi zhi zao gong cheng	49
+高分子材料与工程	gao fen zi cai liao yu gong cheng	40
+工程力学	gong cheng li xue	15
+工商管理	gong shang guan li	6
+工业工程	gong ye gong cheng	43
+工业工程系	gong ye gong cheng xi	79
+工业设计	gong ye she ji	2
+管理学系	guan li xue xi	55
+广播电视新闻学	guang bo dian shi xin wen xue	7
+光信息科学与技术	guang xin xi ke xue yu ji shu	26
+过程控制系	guo cheng kong zhi xi	78
+过程装备与控制工程	guo cheng zhuang bei yu kong zhi gong cheng	41
+国际经济与贸易	guo ji jing ji yu mao yi	3
+后备军官教育学院	hou bei jun guan jiao yu xue yuan	86
+化工与环境学院	hua gong yu huan jing xue yuan	95
+化学工程系	hua xue gong cheng xi	74
+化学工程与工艺	hua xue gong cheng yu gong yi	35
+化学系	hua xue xi	62
+环境工程	huan jing gong cheng	34
+环境工程系	huan jing gong cheng xi	73
+机电工程学院	ji dian gong cheng xue yuan	98
+机电控制工程系	ji dian kong zhi gong cheng xi	83
+计算机科学与技术	ji suan ji ke xue yu ji shu	21
+计算机科学与技术系	ji suan ji ke xue yu ji shu xi	67
+机械工程及自动化学院	ji xie gong cheng ji zi dong hua xue yuan	97
+机械工程系	ji xie gong cheng xi	80
+机械设计制造及其自动化	ji xie she ji zhi zao ji qi zi dong hua	44
+机械自动化系	ji xie zi dong hua xi	77
+尖草坪区	jian cao ping qu	102
+教育技术学	jiao yu ji shu xue	16
+金属材料工程	jin shu cai liao gong cheng	38
+经济学	jing ji xue	4
+经济学系	jing ji xue xi	56
+经济与管理学院	jing ji yu guan li xue yuan	90
+力学系	li xue xi	61
+理学院	li xue yuan	92
+热能与动力工程	re neng yu dong li gong cheng	50
+人文社会科学学院	ren wen she hui ke xue xue yuan	91
+软件工程	ruan jian gong cheng	19
+软件职业技术学院	ruan jian zhi ye ji shu xue yuan	87
+山西省	shan xi sheng	105
+上兰村	shang lan cun	101
+社会体育	she hui ti yu	1
+生物工程	sheng wu gong cheng	33
+生物医学工程	sheng wu yi xue gong cheng	25
+数学系	shu xue xi	64
+数学与应用数学	shu xue yu ying yong shu xue	11
+太原市	tai yuan shi	104
+探测制导与控制技术	tan ce zhi dao yu kong zhi ji shu	45
+特种能源工程与烟火技术	te zhong neng yuan gong cheng yu yan huo ji shu	32
+体育系	ti yu xi	54
+体育与艺术学院	ti yu yu yi shu xue yuan	89
+通信工程	tong xin gong cheng	24
+通信工程系	tong xin gong cheng xi	69
+外语系	wai yu xi	59
+网络工程	wang luo gong cheng	20
+网络工程系	wang luo gong cheng xi	65
+微电子学	wei dian zi xue	17
+无机非金属材料工程	wu ji fei jin shu cai liao gong cheng	39
+物理系	wu li xi	63
+物理学	wu li xue	13
+武器系统与发射工程	wu qi xi tong yu fa she gong cheng	48
+系	xi	84
+新闻传播系	xin wen chuan bo xi	60
+信息对抗技术	xin xi dui kang ji shu	23
+信息工程系	xin xi gong cheng xi	70
+信息管理与信息系统	xin xi guan li yu xin xi xi tong	5
+信息商务学院	xin xi shang wu xue yuan	99
+信息与计算科学	xin xi yu ji suan ke xue	12
+信息与通信工程学院	xin xi yu tong xin gong cheng xue yuan	94
+研究生院	yan jiu sheng yuan	88
+艺术系	yi shu xi	52
+音乐系	yin yue xi	53
+应用化学	ying yong hua xue	14
+英语	ying yu	10
+院	yuan	100
+政治学与行政学	zheng zhi xue yu xing zheng xue	8
+政治与行政管理系	zheng zhi yu xing zheng guan li xi	58
+制药工程	zhi yao gong cheng	31
+中北大学	zhong bei da xue	103
+中国	zhong guo	106
+专业	zhuan ye	51
+自动化	zi dong hua	22

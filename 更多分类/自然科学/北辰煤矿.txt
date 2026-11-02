@@ -1,0 +1,90 @@
+# 词库名称: 北辰煤矿
+# 词库分类: 理工类
+# 词库描述: 煤矿部分专业术语
+# 词条样例: 截止、月底、作业计划、掘一、转载机
+# 解析词数: 83
+# 解析异常: 0
+
+八煤	ba mei	38
+八石门	ba shi men	50
+爆破材料库	bao po cai liao ku	60
+北辰煤矿	bei chen mei kuang	30
+补充机	bu chong ji	43
+采掘	cai jue	29
+材料	cai liao	16
+采煤队	cai mei dui	74
+采区	cai qu	12
+扯皮	che pi	13
+抽放	chou fang	24
+带班	dai ban	8
+地质构造	di zhi gou zao	3
+地质钻孔	di zhi zuan kong	4
+供应	gong ying	15
+工作面	gong zuo mian	33
+工作总结	gong zuo zong jie	82
+夯实	hang shi	27
+合格	he ge	34
+狠抓	hen zhua	32
+回风道	hui feng dao	61
+机电科	ji dian ke	20
+集皮	ji pi	7
+集皮转载	ji pi zhuan zai	39
+机巷	ji xiang	46
+集中皮带机道	ji zhong pi dai ji dao	63
+揭煤	jie mei	2
+截止	jie zhi	77
+进尺	jin chi	70
+井底车场	jing di che chang	59
+井下	jing xia	37
+掘二	jue er	64
+掘进	jue jin	41
+掘进进尺	jue jin jin chi	71
+掘三	jue san	55
+掘一	jue yi	69
+矿井	kuang jing	28
+煤仓	mei cang	10
+煤人行绕道	mei ren hang rao dao	18
+南回风道	nan hui feng dao	57
+南翼	nan yi	62
+喷浆	pen jiang	51
+切眼	qie yan	45
+情况	qing kuang	79
+全矿	quan kuang	76
+人行	ren hang	11
+人行绕道	ren hang rao dao	54
+人行上山	ren hang shang shan	5
+上风巷	shang feng xiang	65
+生产部	sheng chan bu	22
+施工地点	shi gong di dian	40
+刷帮	shua bang	58
+四位一体	si wei yi ti	1
+探煤巷	tan mei xiang	47
+通防科	tong fang ke	21
+通风	tong feng	25
+透窝	tou wo	9
+推诿	tui wei	14
+完成	wan cheng	80
+完善	wan shan	53
+卧底钉道	wo di ding dao	56
+卧底整道	wo di zheng dao	49
+现场管理	xian chang guan li	31
+巷里段	xiang li duan	67
+巷修	xiang xiu	48
+验收	yan shou	35
+药房	yao fang	36
+药房硐室	yao fang dong shi	52
+迎头	ying tou	23
+预计到	yu ji dao	73
+原煤	yuan mei	26
+原煤产量	yuan mei chan liang	78
+月底	yue di	75
+月份	yue fen	83
+整修	zheng xiu	44
+指标	zhi biao	81
+支护	zhi hu	17
+转载机	zhuan zai ji	68
+转载机道	zhuan zai ji dao	6
+转栽机道	zhuan zai ji dao	19
+转载机巷外段	zhuan zai ji xiang wai duan	66
+总体部署	zong ti bu shu	42
+作业计划	zuo ye ji hua	72

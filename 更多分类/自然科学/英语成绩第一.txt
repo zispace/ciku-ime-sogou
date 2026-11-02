@@ -1,0 +1,31 @@
+# 词库名称: 英语成绩第一
+# 词库分类: 其它
+# 词库描述: 英语
+# 词条样例: 英语不管啥分段都给我站好了、今天全都给你抖搂出来、周一晚上、周三晚上、考试反反复复就考这些、周四晚上
+# 解析词数: 24
+# 解析异常: 0
+
+背好八大时态标志词	bei hao ba da shi tai biao zhi ci	5
+背语法口诀	bei yu fa kou jue	8
+别背整本就背高频词	bie bei zheng ben jiu bei gao pin ci	11
+的秘诀抓晚上	de mi jue zhua wan shang	23
+今天全都给你抖搂出来	jin tian quan dou gei ni dou lou chu lai	17
+考试常见就这些	kao shi chang jian jiu zhe xie	10
+考试反反复复就考这些	kao shi fan fan fu fu jiu kao zhe xie	7
+考试就像开卷考	kao shi jiu xiang kai juan kao	3
+老子三句话让你暴涨分	lao zi san ju hua rang ni bao zhang fen	20
+没有计划的直接抄	mei you ji hua de zhi jie chao	22
+秒内不往下看的直接滚蛋	miao nei bu wang xia kan de zhi jie gun dan	19
+取件码	qu jian ma	1
+熟记完形填空法则	shu ji wan xing tian kong fa ze	14
+学会你就是最强黑马	xue hui ni jiu shi zui qiang hei ma	16
+压箱底的邪修秘籍	ya xiang di de xie xiu mi ji	18
+一定要背	yi ding yao bei	4
+以上全部内容电子版	yi shang quan bu nei rong dian zi ban	2
+英语不管啥分段都给我站好了	ying yu bu guan sha fen duan dou gei wo zhan hao le	21
+英语成绩第一	ying yu cheng ji di yi	24
+英语基础快速打牢	ying yu ji chu kuai su da lao	13
+周二晚上	zhou er wan shang	12
+周三晚上	zhou san wan shang	9
+周四晚上	zhou si wan shang	6
+周一晚上	zhou yi wan shang	15

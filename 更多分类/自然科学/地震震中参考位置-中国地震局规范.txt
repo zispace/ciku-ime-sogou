@@ -1,0 +1,281 @@
+# 词库名称: 地震震中参考位置-中国地震局规范
+# 词库分类: 地理地质
+# 词库描述: 地震震中参考位置-中国地震局规范
+# 词条样例: 阿富汗、阿根廷、爱得华王子群岛地区、安达曼群岛、安达曼群岛地区、安德烈亚诺夫群岛
+# 解析词数: 274
+# 解析异常: 0
+
+阿德默勒尔蒂群岛	a de mo le er di qun dao	274
+阿富汗	a fu han	273
+阿富汗东南部	a fu han dong nan bu	71
+阿富汗塔吉克斯坦边境地区	a fu han ta ji ke si tan bian jing di qu	70
+阿富汗兴都库什地区	a fu han xing dou ku shen di qu	272
+阿根廷	a gen ting	271
+阿根廷圣胡安省	a gen ting sheng hu an sheng	69
+阿森松岛以北	a sen song dao yi bei	270
+阿森松岛以北地区	a sen song dao yi bei di qu	269
+爱得华王子群岛地区	ai de hua wang zi qun dao di qu	268
+爱琴海	ai qin hai	267
+安达曼群岛	an da man qun dao	266
+安达曼群岛地区	an da man qun dao di qu	265
+安德烈亚诺夫群岛	an de lie ya nuo fu qun dao	264
+澳大利亚西北	ao da li ya xi bei	68
+奥克兰群岛地区	ao ke lan qun dao di qu	263
+巴布亚新几内亚	ba bu ya xin ji nei ya	262
+巴芬湾	ba fen wan	261
+巴基斯坦	ba ji si tan	260
+巴拿马哥斯达黎加边境地区	ba na ma ge si da li jia bian jing di qu	259
+巴拿马以南	ba na ma yi nan	258
+巴拿马以南地区	ba na ma yi nan di qu	257
+巴士海峡	ba shi hai xia	256
+巴西西部	ba xi xi bu	67
+班达海	ban da hai	255
+北苏门答腊西海岸远海	bei su men da la xi hai an yuan hai	254
+秘鲁北部	bi lu bei bu	47
+秘鲁北部沿岸近海	bi lu bei bu yan an jin hai	200
+秘鲁北部沿岸远海	bi lu bei bu yan an yuan hai	199
+秘鲁厄瓜多尔边境地区	bi lu e gua duo er bian jing di qu	46
+秘鲁沿岸近海	bi lu yan an jin hai	198
+俾斯麦海	bi si mai hai	253
+玻利维亚	bo li wei ya	252
+当特尔卡斯托群岛地区	dang te er ka si tuo qun dao di qu	66
+帝汶岛地区	di wen dao di qu	65
+东俄罗斯东海岸近海	dong e luo si dong hai an jin hai	251
+东南印度洋海岭	dong nan yin du yang hai ling	250
+东太平洋海岭南部	dong tai ping yang hai ling nan bu	249
+东太平洋海岭中部	dong tai ping yang hai ling zhong bu	248
+多米尼加共和国地区	duo mi ni jia gong he guo di qu	64
+厄瓜多尔	e gua duo er	61
+厄瓜多尔沿岸远海	e gua duo er yan an yuan hai	242
+鄂霍次克海	e huo ci ke hai	241
+俄罗斯	e luo si	247
+俄罗斯贝加尔湖地区	e luo si bei jia er hu di qu	246
+俄罗斯东部中国东北边境地区	e luo si dong bu zhong guo dong bei bian jing di qu	63
+俄罗斯萨哈林岛	e luo si sa ha lin dao	245
+俄罗斯西伯利亚东部	e luo si xi bo li ya dong bu	244
+俄罗斯西伯利亚东南部	e luo si xi bo li ya dong nan bu	243
+俄罗斯西伯利亚西南部	e luo si xi bo li ya xi nan bu	62
+斐济	fei ji	237
+斐济群岛	fei ji qun dao	236
+斐济群岛地区	fei ji qun dao di qu	235
+斐济群岛以南	fei ji qun dao yi nan	234
+斐济以南地区	fei ji yi nan di qu	233
+菲律宾吕宋岛	fei lv bin lv song dao	60
+菲律宾棉兰老岛	fei lv bin mian lan lao dao	240
+菲律宾民都洛岛	fei lv bin min dou luo dao	239
+菲律宾内格罗斯岛	fei lv bin nei ge luo si dao	59
+菲律宾群岛地区	fei lv bin qun dao di qu	238
+福克斯群岛	fu ke si qun dao	232
+哥伦比亚西岸近海	ge lun bi ya xi an jin hai	231
+古巴地区	gu ba di qu	230
+韩国	han guo	229
+吉尔吉斯斯坦	ji er ji si si tan	58
+吉尔吉斯斯坦伊塞克湖地区	ji er ji si si tan yi sai ke hu di qu	228
+加勒比海	jia le bi hai	227
+加利福尼亚湾	jia li fu ni ya wan	226
+加罗林群岛西部	jia luo lin qun dao xi bu	57
+加罗林群岛以东	jia luo lin qun dao yi dong	225
+加拿大温哥华岛地区	jia na da wen ge hua dao di qu	56
+加拿大夏洛特皇后群岛地区	jia na da xia luo te huang hou qun dao di qu	55
+加拿大伊丽莎白女王群岛	jia na da yi li sha bai nv wang qun dao	54
+卡尔斯伯格海岭	ka er si bo ge hai ling	224
+堪察加东岸近海	kan cha jia dong an jin hai	223
+堪察加东岸远海	kan cha jia dong an yuan hai	53
+克马德克群岛	ke ma de ke qun dao	221
+克马德克群岛地区	ke ma de ke qun dao di qu	220
+科曼多尔群岛地区	ke man duo er qun dao di qu	222
+克什米尔西北部	ke shi mi er xi bei bu	52
+拉特群岛	la te qun dao	219
+老挝	lao wo	218
+琉球群岛西南部	liu qiu qun dao xi nan bu	217
+洛亚蒂群岛	luo ya di qun dao	216
+洛亚蒂群岛东南	luo ya di qun dao dong nan	215
+洛亚尔提群岛	luo ya er ti qun dao	214
+洛亚尔提群岛地区	luo ya er ti qun dao di qu	213
+马里亚纳群岛	ma li ya na qun dao	51
+马里亚纳群岛地区	ma li ya na qun dao di qu	212
+马里亚纳群岛以南	ma li ya na qun dao yi nan	211
+马里亚纳群岛以南地区	ma li ya na qun dao yi nan di qu	210
+马鲁古海峡	ma lu gu hai xia	209
+麦夸里岛地区	mai kua li dao di qu	208
+麦夸里岛以北	mai kua li dao yi bei	207
+麦夸里岛以西	mai kua li dao yi xi	206
+美国阿拉斯加半岛	mei guo a la si jia ban dao	205
+美国阿拉斯加州东南部	mei guo a la si jia zhou dong nan bu	50
+美国阿拉斯加州乌尼马克岛地区	mei guo a la si jia zhou wu ni ma ke dao di qu	204
+美国阿拉斯加州以南	mei guo a la si jia zhou yi nan	203
+美国加利福尼亚州北部沿岸远海	mei guo jia li fu ni ya zhou bei bu yan an yuan hai	49
+美国加利福尼亚州南部	mei guo jia li fu ni ya zhou nan bu	48
+美国夏威夷群岛	mei guo xia wei yi qun dao	202
+蒙古	meng gu	201
+缅甸	mian dian	196
+缅甸印度边境地区	mian dian yin du bian jing di qu	45
+缅甸中国边境地区	mian dian zhong guo bian jing di qu	195
+棉兰老岛	mian lan lao dao	197
+莫桑比克	mo sang bi ke	194
+墨西哥	mo xi ge	193
+墨西哥格雷罗州	mo xi ge ge lei luo zhou	192
+墨西哥哈利斯科州沿岸远海	mo xi ge ha li si ke zhou yan an yuan hai	191
+墨西哥恰帕斯州沿岸近海	mo xi ge qia pa si zhou yan an jin hai	190
+墨西哥恰帕斯州沿岸远海	mo xi ge qia pa si zhou yan an yuan hai	44
+墨西哥瓦哈卡州沿岸近海	mo xi ge wa ha ka zhou yan an jin hai	43
+墨西哥湾	mo xi ge wan	189
+南极洲斯科舍海	nan ji zhou si ke she hai	188
+南桑德韦奇群岛地区	nan sang de wei qi qun dao di qu	187
+南桑德为奇群岛地区	nan sang de wei qi qun dao di qu	186
+南桑威奇群岛地区	nan sang wei qi qun dao di qu	185
+南桑威奇群岛以东	nan sang wei qi qun dao yi dong	184
+南设得兰群岛	nan she de lan qun dao	42
+南印度洋	nan yin du yang	41
+尼泊尔	ni bo er	40
+尼泊尔印度边境地区	ni bo er yin du bian jing di qu	39
+尼尔群岛	ni er qun dao	38
+尼加拉瓜	ni jia la gua	183
+尼加拉瓜沿岸近海	ni jia la gua yan an jin hai	182
+挪威海	nuo wei hai	37
+挪威斯瓦尔巴群岛以北	nuo wei si wa er ba qun dao yi bei	36
+挪威扬马延岛地区	nuo wei yang ma yan dao di qu	35
+诺亚尔提群岛	nuo ya er ti qun dao	181
+欧文断裂带地区	ou wen duan lie dai di qu	34
+葡萄牙亚速尔群岛	pu tao ya ya su er qun dao	180
+葡萄牙亚速尔群岛地区	pu tao ya ya su er qun dao di qu	179
+千岛群岛	qian dao qun dao	178
+千岛群岛地区	qian dao qun dao di qu	177
+千岛群岛西北	qian dao qun dao xi bei	33
+千岛群岛以东	qian dao qun dao yi dong	32
+日本北海道地区	ri ben bei hai dao di qu	176
+日本本州东岸近海	ri ben ben zhou dong an jin hai	175
+日本本州东岸远海	ri ben ben zhou dong an yuan hai	174
+日本本州东部	ri ben ben zhou dong bu	173
+日本本州东海岸海域	ri ben ben zhou dong hai an hai yu	172
+日本本州东海岸近海	ri ben ben zhou dong hai an jin hai	171
+日本本州东海岸远海	ri ben ben zhou dong hai an yuan hai	170
+日本本州东南	ri ben ben zhou dong nan	169
+日本本州南岸近海	ri ben ben zhou nan an jin hai	31
+日本本州西岸近海	ri ben ben zhou xi an jin hai	168
+日本本州西部南岸近海	ri ben ben zhou xi bu nan an jin hai	30
+日本本州以南地区	ri ben ben zhou yi nan di qu	167
+日本本州以南海域	ri ben ben zhou yi nan hai yu	166
+日本海	ri ben hai	29
+日本海东部	ri ben hai dong bu	28
+日本九州岛	ri ben jiu zhou dao	27
+日本琉球群岛	ri ben liu qiu qun dao	165
+日本琉球群岛东南	ri ben liu qiu qun dao dong nan	164
+日本琉球群岛西南部	ri ben liu qiu qun dao xi nan bu	163
+日本四国东南	ri ben si guo dong nan	26
+日本小笠原群岛地区	ri ben xiao li yuan qun dao di qu	25
+萨摩亚群岛	sa mo ya qun dao	162
+萨摩亚群岛地区	sa mo ya qun dao di qu	161
+圣克鲁斯群岛	sheng ke lu si qun dao	160
+斯瓦巴德以北地区	si wa ba de yi bei di qu	159
+苏拉威西海	su la wei xi hai	24
+苏门答腊西南以远地区	su men da la xi nan yi yuan di qu	158
+所罗门群岛	suo luo men qun dao	157
+塔吉克斯坦	ta ji ke si tan	156
+塔劳群岛	ta lao qun dao	155
+太平洋南部	tai ping yang nan bu	23
+太平洋南极洲海岭	tai ping yang nan ji zhou hai ling	151
+台湾东部海中	tai wan dong bu hai zhong	154
+台湾恒春海域	tai wan heng chun hai yu	153
+台湾花莲海域	tai wan hua lian hai yu	152
+坦噶尼喀湖地区	tan ga ni ka hu di qu	150
+汤加	tang jia	149
+汤加地区	tang jia di qu	148
+汤加群岛	tang jia qun dao	147
+土耳其	tu er qi	22
+瓦努阿图	wa nu a tu	146
+瓦努阿图群岛	wa nu a tu qun dao	145
+瓦努阿图群岛地区	wa nu a tu qun dao di qu	144
+危地马拉	wei di ma la	21
+危地马拉沿岸	wei di ma la yan an	143
+危地马拉沿岸近海	wei di ma la yan an jin hai	142
+维尔京群岛	wei er jing qun dao	141
+希腊	xi la	139
+希腊克里特岛	xi la ke li te dao	138
+希腊南部	xi la nan bu	137
+西智利海岭	xi zhi li hai ling	140
+新爱尔兰地区	xin ai er lan di qu	136
+新不列颠岛地区	xin bu lie dian dao di qu	135
+新几内亚	xin ji nei ya	20
+新几内亚北岸近海	xin ji nei ya bei an jin hai	19
+新几内亚北海岸近海	xin ji nei ya bei hai an jin hai	134
+新几内亚东部地区	xin ji nei ya dong bu di qu	133
+新西兰奥克兰群岛地区	xin xi lan ao ke lan qun dao di qu	132
+新西兰克马德克群岛	xin xi lan ke ma de ke qun dao	131
+新西兰克马德克群岛地区	xin xi lan ke ma de ke qun dao di qu	130
+新西兰克马德克群岛以南	xin xi lan ke ma de ke qun dao yi nan	129
+新西兰南岛	xin xi lan nan dao	128
+新西兰南岛西海岸远海	xin xi lan nan dao xi hai an yuan hai	127
+兴都库什地区	xing dou ku shen di qu	18
+亚丁湾东部	ya ding wan dong bu	126
+亚速尔圣文森特角海岭	ya su er sheng wen sen te jiao hai ling	125
+意大利中部地区	yi da li zhong bu di qu	122
+伊朗南部	yi lang nan bu	124
+伊朗西部	yi lang xi bu	123
+伊朗中北部	yi lang zhong bei bu	17
+印度安达曼群岛地区	yin du an da man qun dao di qu	121
+印度东北部	yin du dong bei bu	16
+印度尼科巴群岛地区	yin du ni ke ba qun dao di qu	120
+印度尼西亚巴布亚群岛北部	yin du ni xi ya ba bu ya qun dao bei bu	119
+印度尼西亚米纳哈萨半岛	yin du ni xi ya mi na ha sa ban dao	118
+印度尼西亚苏门答腊南部	yin du ni xi ya su men da la nan bu	117
+印尼班达海	yin ni ban da hai	116
+印尼弗洛勒斯海	yin ni fu luo le si hai	15
+印尼哈马黑拉岛	yin ni ha ma hei la dao	115
+印尼哈马黑拉岛以北	yin ni ha ma hei la dao yi bei	14
+印尼马鲁古海北部	yin ni ma lu gu hai bei bu	114
+印尼马鲁古海南部	yin ni ma lu gu hai nan bu	113
+印尼米纳哈沙半岛	yin ni mi na ha sha ban dao	112
+印尼萨武海	yin ni sa wu hai	13
+印尼塞兰岛	yin ni sai lan dao	111
+印尼松巴岛地区	yin ni song ba dao di qu	12
+印尼松巴哇岛地区	yin ni song ba wa dao di qu	110
+印尼苏拉威西岛	yin ni su la wei xi dao	11
+印尼苏门答腊	yin ni su men da la	109
+印尼苏门答腊岛北部	yin ni su men da la dao bei bu	108
+印尼苏门答腊岛北部西岸远海	yin ni su men da la dao bei bu xi an yuan hai	107
+印尼苏门答腊岛南部	yin ni su men da la dao nan bu	106
+印尼苏门答腊岛西南	yin ni su men da la dao xi nan	105
+印尼苏门答腊南部	yin ni su men da la nan bu	104
+印尼苏门答腊南部地区	yin ni su men da la nan bu di qu	103
+印尼塔劳群岛	yin ni ta lao qun dao	102
+印尼塔宁巴尔群岛地区	yin ni ta ning ba er qun dao di qu	10
+印尼巽他海峡	yin ni xun ta hai xia	101
+印尼伊里安查亚省	yin ni yi li an cha ya sheng	9
+印尼伊里安查亚省北岸近海	yin ni yi li an cha ya sheng bei an jin hai	8
+印尼伊里安查亚省地区	yin ni yi li an cha ya sheng di qu	7
+印尼爪哇岛	yin ni zhao wa dao	100
+印尼爪哇岛以南	yin ni zhao wa dao yi nan	99
+智利阿根廷边境地区	zhi li a gen ting bian jing di qu	6
+智利北部	zhi li bei bu	5
+智利北部海岸近海	zhi li bei bu hai an jin hai	98
+智利北部沿岸近海	zhi li bei bu yan an jin hai	97
+智利北部沿岸远海	zhi li bei bu yan an yuan hai	96
+智利南部	zhi li nan bu	95
+智利南部阿根廷边境地区	zhi li nan bu a gen ting bian jing di qu	4
+智利南部沿岸远海	zhi li nan bu yan an yuan hai	94
+智利中部沿岸近海	zhi li zhong bu yan an jin hai	3
+智利中部沿岸远海	zhi li zhong bu yan an yuan hai	93
+中大西洋海岭	zhong da xi yang hai ling	92
+中大西洋海岭北部	zhong da xi yang hai ling bei bu	91
+中大西洋海岭南部	zhong da xi yang hai ling nan bu	90
+中大西洋海岭中部	zhong da xi yang hai ling zhong bu	89
+中大西洋中部海岭	zhong da xi yang zhong bu hai ling	88
+中国东北部	zhong guo dong bei bu	87
+中国东海	zhong guo dong hai	86
+中国东南部	zhong guo dong nan bu	85
+中国东南沿海	zhong guo dong nan yan hai	84
+中国甘肃省	zhong guo gan su sheng	83
+中国黄海	zhong guo huang hai	82
+中国内蒙古自治区西部	zhong guo nei meng gu zi zhi qu xi bu	81
+中国青海省	zhong guo qing hai sheng	80
+中国四川省	zhong guo si chuan sheng	79
+中国台湾	zhong guo tai wan	78
+中国台湾地区	zhong guo tai wan di qu	77
+中国台湾东北	zhong guo tai wan dong bei	76
+中国西藏自治区	zhong guo xi zang zi zhi qu	75
+中国西藏自治区印度边境地区	zhong guo xi zang zi zhi qu yin du bian jing di qu	74
+中国新疆维吾尔自治区北部	zhong guo xin jiang wei wu er zi zhi qu bei bu	2
+中国新疆维吾尔自治区南部	zhong guo xin jiang wei wu er zi zhi qu nan bu	1
+中国云南省	zhong guo yun nan sheng	73
+中印度洋海岭	zhong yin du yang hai ling	72

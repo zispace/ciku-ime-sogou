@@ -1,0 +1,75 @@
+# 词库名称: season出品
+# 词库分类: 理工类
+# 词库描述: 磁性材料
+# 词条样例: 畴壁、磁体、纳米双相、磁能积、铸锭
+# 解析词数: 68
+# 解析异常: 0
+
+薄带	bao dai	12
+玻尔兹曼	bo er zi man	21
+超晶格	chao jing ge	9
+超顺磁	chao shun ci	44
+衬底	chen di	8
+畴壁	chou bi	65
+磁畴	ci chou	64
+磁化	ci hua	47
+磁化过程	ci hua guo cheng	46
+磁矩	ci ju	60
+磁能积	ci neng ji	53
+磁体	ci ti	63
+磁性能	ci xing neng	32
+单畴	dan chou	24
+单轴	dan zhou	23
+定向凝固	ding xiang ning gu	38
+钉扎	ding zha	42
+多畴	duo chou	4
+反磁化	fan ci hua	49
+反磁化过程	fan ci hua guo cheng	48
+富稀土	fu xi tu	30
+各向同性	ge xiang tong xing	34
+各向异性	ge xiang yi xing	35
+缓层	huan ceng	14
+混合磁体	hun he ci ti	56
+基底	ji di	1
+溅射	jian she	7
+交换耦合	jiao huan ou he	22
+矫顽力	jiao wan li	59
+晶格	jing ge	16
+晶格失配	jing ge shi pei	15
+晶化	jing hua	37
+晶界	jing jie	31
+晶粒	jing li	41
+晶体	jing ti	68
+空位	kong wei	39
+空隙	kong xi	3
+快淬薄带	kuai cui bao dai	13
+块体	kuai ti	33
+迷宫状	mi gong zhuang	6
+纳米复合	na mi fu he	58
+纳米复合磁体	na mi fu he ci ti	57
+纳米双相	na mi shuang xiang	55
+纳米双相磁体	na mi shuang xiang ci ti	54
+内禀	nei bing	2
+凝聚	ning ju	5
+钕铁硼	nv tie peng	62
+贫稀土	pin xi tu	29
+起磁曲线	qi ci qu xian	51
+起磁线	qi ci xian	50
+取向	qu xiang	28
+取向一致	qu xiang yi zhi	27
+热变形	re bian xing	10
+热压	re ya	11
+钐钴	shan gu	45
+烧结	shao jie	36
+四方	si fang	17
+四方形	si fang xing	18
+铁铂	tie bo	61
+位错	wei cuo	40
+析出	xi chu	19
+稀土	xi tu	43
+形核	xing he	20
+易磁化	yi ci hua	67
+易磁化轴	yi ci hua zhou	66
+一致取向	yi zhi qu xiang	26
+织构	zhi gou	25
+铸锭	zhu ding	52

@@ -1,0 +1,66 @@
+# 词库名称: 编程术语
+# 词库分类: 理工类
+# 词库描述: 计算机编程术语。
+# 词条样例: 位操作、传值参数、栈区、无参构造函数、函数
+# 解析词数: 59
+# 解析异常: 0
+
+变量	bian liang	42
+表达式	biao da shi	20
+标识符	biao zhi fu	43
+菜单	cai dan	2
+参数	can shu	11
+操作符	cao zuo fu	36
+程序集	cheng xu ji	40
+重载	chong zai	4
+抽象类	chou xiang lei	9
+传值参数	chuan zhi can shu	57
+窗体	chuang ti	5
+错误	cuo wu	17
+动多态	dong duo tai	48
+动静多态	dong jing duo tai	46
+对话框	dui hua kuang	3
+对象	dui xiang	14
+泛型	fan xing	28
+方法	fang fa	19
+仿函数	fang han shu	45
+赋值	fu zhi	16
+构造函数	gou zao han shu	29
+函数	han shu	44
+继承	ji cheng	27
+继承父类成员	ji cheng fu lei cheng yuan	50
+计算机名	ji suan ji ming	34
+校验	jiao yan	1
+接口	jie kou	24
+静多态	jing duo tai	47
+决策语句	jue ce yu ju	21
+类型域	lei xing yu	49
+逻辑运算符	luo ji yun suan fu	23
+枚举	mei ju	12
+密封类	mi feng lei	8
+命名空间	ming ming kong jian	41
+嵌套	qian tao	30
+筛法	shai fa	52
+剩余串排列	sheng yu chuan pai lie	53
+事件	shi jian	6
+输出	shu chu	31
+输入	shu ru	32
+数组	shu zu	10
+算术操作符	suan shu cao zuo fu	37
+条件运算符	tiao jian yun suan fu	22
+位操作	wei cao zuo	58
+委派	wei pai	7
+委派回调	wei pai hui diao	25
+微软	wei ruan	39
+无参构造函数	wu can gou zao han shu	51
+显式转换	xian shi zhuan huan	59
+项目	xiang mu	35
+辛普生法	xin pu sheng fa	54
+循环类	xun huan lei	15
+异常	yi chang	33
+引用	yin yong	13
+优先级	you xian ji	38
+语句	yu ju	26
+栈法	zhan fa	55
+栈区	zhan qu	56
+作用域	zuo yong yu	18

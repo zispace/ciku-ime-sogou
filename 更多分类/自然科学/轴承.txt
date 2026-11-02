@@ -1,0 +1,65 @@
+# 词库名称: 轴承
+# 词库分类: 理工类
+# 词库描述: 毕业论文相关
+# 词条样例: 动压气体轴承、气体轴承、主动磁轴承、磁轴承、误差补偿
+# 解析词数: 58
+# 解析异常: 0
+
+不平衡质量	bu ping heng zhi liang	12
+超精密	chao jing mi	29
+超精密磨床	chao jing mi mo chuang	37
+超精密磨削	chao jing mi mo xue	38
+超精密气磁轴承	chao jing mi qi ci zhou cheng	56
+承载力	cheng zai li	23
+承载能力	cheng zai neng li	9
+磁轴承	ci zhou cheng	51
+单位阶跃响应	dan wei jie yue xiang ying	3
+动力学建模	dong li xue jian mo	4
+动态特性	dong tai te xing	20
+动态性能	dong tai xing neng	19
+动压气体轴承	dong ya qi ti zhou cheng	54
+刚度	gang du	24
+滚动轴承	gun dong zhou cheng	11
+滑动轴承	hua dong zhou cheng	10
+回转精度	hui zhuan jing du	39
+回转误差	hui zhuan wu cha	40
+精密气磁轴承	jing mi qi ci zhou cheng	57
+静态特性	jing tai te xing	22
+静态性能	jing tai xing neng	21
+径向	jing xiang	17
+径向轴承	jing xiang zhou cheng	16
+静压气体润滑	jing ya qi ti run hua	26
+静压气体轴承	jing ya qi ti zhou cheng	55
+控制器	kong zhi qi	45
+控制系统	kong zhi xi tong	47
+雷诺方程	lei nuo fang cheng	13
+雷诺方程式	lei nuo fang cheng shi	6
+磨削速度	mo xue su du	36
+磨削效率	mo xue xiao lv	35
+偏微分方程	pian wei fen fang cheng	2
+偏微分方程式	pian wei fen fang cheng shi	1
+偏心率	pian xin lv	7
+气磁轴承	qi ci zhou cheng	58
+气膜厚度	qi mo hou du	8
+气体润滑	qi ti run hua	28
+气体润滑理论	qi ti run hua li lun	27
+气体轴承	qi ti zhou cheng	53
+数值仿真	shu zhi fang zhen	41
+数值计算	shu zhi ji suan	43
+数字控制	shu zi kong zhi	46
+数字控制器	shu zi kong zhi qi	44
+误差补偿	wu cha bu chang	50
+误差分离	wu cha fen li	30
+误差分析	wu cha fen xi	49
+误差信号	wu cha xin hao	33
+系统仿真	xi tong fang zhen	42
+形位误差	xing wei wu cha	31
+形状位置误差	xing zhuang wei zhi wu cha	32
+运动轨迹	yun dong gui ji	18
+载荷	zai he	25
+在线检测	zai xian jian ce	34
+止推	zhi tui	15
+止推轴承	zhi tui zhou cheng	14
+主动磁轴承	zhu dong ci zhou cheng	52
+转子动力学	zhuan zi dong li xue	48
+状态方程	zhuang tai fang cheng	5

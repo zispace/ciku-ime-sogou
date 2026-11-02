@@ -1,0 +1,66 @@
+# 词库名称: 航天术语+星载GPS
+# 词库分类: 理工类
+# 词库描述: 用于GPS定轨特别是星载GPS，包含一部分航天专有名词（希望大家补充），能直接打出来的就不加入了。
+# 词条样例: 动力学法、消电离层组合、星历、历元
+# 解析词数: 59
+# 解析异常: 0
+
+半长轴	ban chang zhou	39
+侧滑角	ce hua jiao	12
+粗差	cu cha	57
+单差	dan cha	31
+单点定位	dan dian ding wei	41
+单频	dan pin	30
+低轨卫星	di gui wei xing	40
+电离层延迟	dian li ceng yan chi	22
+东北天坐标系	dong bei tian zuo biao xi	29
+动力学法	dong li xue fa	50
+非差	fei cha	32
+轨道六根数	gui dao liu gen shu	27
+轨道六要素	gui dao liu yao su	26
+轨道倾角	gui dao qing jiao	37
+横滚角	heng gun jiao	14
+霍曼过渡	huo man guo du	3
+几何动力学法	ji he dong li xue fa	48
+几何法	ji he fa	51
+几何精度因子	ji he jing du yin zi	23
+加速度计	jia su du ji	8
+简化动力学法	jian hua dong li xue fa	49
+近地点角距	jin di dian jiao ju	36
+绝对定位	jue dui ding wei	25
+扩展卡尔曼滤波	kuo zhan ka er man lv bo	28
+历元	li yuan	44
+码观测值	ma guan ce zhi	42
+欧拉角	ou la jiao	17
+偏航角	pian hang jiao	13
+偏心率	pian xin lv	38
+平近点角	ping jin dian jiao	33
+平台	ping tai	7
+三轴稳定	san zhou wen ding	6
+升焦点赤经	sheng jiao dian chi jing	35
+双自旋	shuang zi xuan	4
+四元数	si yuan shu	18
+伪距	wei ju	58
+伪码	wei ma	55
+希尔方程	xi er fang cheng	19
+相对定位	xiang dui ding wei	24
+消电离层组合	xiao dian li ceng zu he	52
+星历	xing li	45
+星敏感器	xing min gan qi	9
+星载	xing zai	47
+选星	xuan xing	43
+鸭式	ya shi	10
+仰角	yang jiao	15
+野值	ye zhi	56
+迎角	ying jiao	11
+载波相位	zai bo xiang wei	54
+章动	zhang dong	1
+真近点角	zhen jin dian jiao	34
+整周模糊度	zheng zhou mo hu du	53
+制导	zhi dao	20
+钟差	zhong cha	46
+重力梯度	zhong li ti du	2
+周跳	zhou tiao	59
+姿态角	zi tai jiao	16
+自旋稳定	zi xuan wen ding	5
+组合导航	zu he dao hang	21

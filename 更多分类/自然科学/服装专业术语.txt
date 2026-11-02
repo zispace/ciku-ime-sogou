@@ -1,0 +1,162 @@
+# 词库名称: 服装专业术语
+# 词库分类: 理工类
+# 词库描述: 服装专业最常用的 一些词语 搜狗里很多都没有 ，希望服装专业的朋友能够喜欢。o(∩_∩)o...
+# 词条样例: 棉布服装、裘革服装、尖领、荷叶边领、两用领
+# 解析词数: 155
+# 解析异常: 0
+
+暗裥袋	an jian dai	85
+摆衩	bai cha	28
+摆缝	bai feng	55
+背衩	bei cha	31
+背缝	bei feng	32
+背开衩	bei kai cha	29
+背中缝	bei zhong feng	30
+蝙蝠袖	bian fu xiu	112
+驳口	bo kou	51
+驳头川	bo tou chuan	60
+侧摆衩	ce bai cha	27
+侧缝	ce feng	16
+插袋	cha dai	97
+衬衫领	chen shan ling	144
+衬衫袖	chen shan xiu	117
+衬衫袖口	chen shan xiu kou	109
+串口	chuan kou	52
+搭门	da men	64
+大袖	da xiu	102
+袋盖	dai gai	70
+袋爿袋	dai pan dai	90
+单排扣	dan pai kou	49
+单嵌线袋	dan qian xian dai	93
+刀背缝	dao bei feng	35
+倒挂领	dao gua ling	147
+灯笼袖	deng long xiu	113
+底边	di bian	54
+底领	di ling	128
+吊袋	diao dai	87
+吊袢	diao pan	81
+肚省	du sheng	38
+耳朵皮	er duo pi	74
+翻脚口	fan jiao kou	19
+翻领	fan ling	127
+翻门襟	fan men jin	43
+方领	fang ling	138
+方领口	fang ling kou	132
+风琴袋	feng qin dai	86
+挂面	gua mian	75
+滚条	gun tiao	73
+滚眼	gun yan	45
+海军领	hai jun ling	135
+荷叶边领	he ye bian ling	141
+横裆	heng dang	17
+后搭门	hou da men	26
+后裆缝	hou dang feng	4
+后肩省	hou jian sheng	23
+后领省	hou ling sheng	24
+后袖缝	hou xiu feng	98
+后腰省	hou yao sheng	22
+后育克	hou yu ke	2
+花瓣袖	hua ban xiu	111
+化纤服装	hua xian fu zhuang	152
+鸡心领口	ji xin ling kou	129
+茄克	jia ke	148
+肩缝	jian feng	69
+肩宽	jian kuan	33
+尖领	jian ling	145
+肩袢	jian pan	80
+脚口折边	jiao kou zhe bian	14
+锯齿形里袋	ju chi xing li dai	88
+卡袋	ka dai	92
+开袋	kai dai	95
+扣位	kou wei	46
+扣眼	kou yan	63
+裤裥	ku jian	6
+裤脚口	ku jiao kou	18
+裤腰省	ku yao sheng	8
+喇叭袖	la ba xiu	115
+里袋	li dai	83
+里襟	li jin	66
+立领	li ling	136
+连肩袖	lian jian xiu	116
+连袖	lian xiu	121
+两用领	liang yong ling	139
+领豁口	ling huo kou	123
+领里口	ling li kou	124
+领袢	ling pan	82
+领上口	ling shang kou	126
+领省	ling sheng	42
+领外口	ling wai kou	122
+领窝	ling wo	25
+领下口	ling xia kou	125
+领嘴	ling zui	68
+罗纹袖口	luo wen xiu kou	107
+毛呢服装	mao ni fu zhuang	155
+门襟	men jin	67
+棉布服装	mian bu fu zhuang	154
+明裥袋	ming jian dai	84
+泡泡袖	pao pao xiu	114
+平驳头	ping bo tou	59
+前过肩	qian guo jian	44
+前肩省	qian jian sheng	39
+前袖缝	qian xiu feng	99
+前腰省	qian yao sheng	41
+前圆后连袖	qian yuan hou lian xiu	119
+戗驳头	qiang bo tou	58
+青果领	qing guo ling	142
+裘革服装	qiu ge fu zhuang	151
+裙裥	qun jian	5
+裙腰省	qun yao sheng	7
+人造毛皮服装	ren zao mao pi fu zhuang	149
+上裆	shang dang	21
+手巾袋	shou jin dai	91
+双排扣	shuang pai kou	48
+双嵌线袋	shuang qian xian dai	94
+双袖头	shuang xiu tou	105
+丝绸服装	si chou fu zhuang	153
+塔克	ta ke	71
+烫迹线	tang ji xian	20
+贴袋	tie dai	96
+通省	tong sheng	37
+通天落地省	tong tian luo di sheng	36
+下摆	xia bai	53
+下裆缝	xia dang feng	13
+下翻折点	xia fan zhe dian	50
+线袢	xian pan	76
+橡皮筋袖口	xiang pi jin xiu kou	108
+小裆缝	xiao dang feng	3
+小袖	xiao xiu	101
+胸部	xiong bu	57
+袖衩条	xiu cha tiao	103
+袖开衩	xiu kai cha	104
+袖口	xiu kou	110
+袖窿	xiu long	61
+袖袢	xiu pan	79
+袖头	xiu tou	106
+袖中缝	xiu zhong feng	100
+压条	ya tiao	72
+眼镜袋	yan jing dai	89
+眼距	yan ju	62
+燕子领	yan zi ling	140
+腰带	yao dai	77
+腰缝	yao feng	10
+腰节	yao jie	56
+腰里	yao li	9
+腰袢	yao pan	78
+腰上口	yao shang kou	11
+腰头	yao tou	12
+腋下省	ye xia sheng	40
+一字领口	yi zi ling kou	130
+育克	yu ke	1
+羽绒服装	yu rong fu zhuang	150
+圆领	yuan ling	143
+圆领口	yuan ling kou	133
+圆袖	yuan xiu	120
+扎结领	zha jie ling	134
+止口	zhi kou	65
+止口圆角	zhi kou yuan jiao	47
+中裆	zhong dang	15
+中缝连袖	zhong feng lian xiu	118
+中山服领	zhong shan fu ling	146
+中式领	zhong shi ling	137
+字领口	zi ling kou	131
+总后过肩	zong hou guo jian	34

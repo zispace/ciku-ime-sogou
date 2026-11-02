@@ -1,0 +1,68 @@
+# 词库名称: 投币机及配件
+# 词库分类: 理工类
+# 词库描述: 纯属个人专用，工作需要...
+# 词条样例: 箱门钥匙、电源线、机械内胆、加长内胆、承重
+# 解析词数: 61
+# 解析异常: 0
+
+不锈钢防伪	bu xiu gang fang wei	57
+插板	cha ban	44
+车载机	che zai ji	26
+承重	cheng zhong	48
+传感器线	chuan gan qi xian	5
+大屏	da ping	21
+单路监视器	dan lu jian shi qi	14
+单行调度屏	dan xing diao du ping	23
+电磁铁	dian ci tie	41
+电源线	dian yuan xian	53
+电子内胆	dian zi nei dan	50
+电子锁	dian zi suo	42
+调度机	diao du ji	25
+翻板盒	fan ban he	40
+帆布袋	fan bu dai	43
+挂钩	gua gou	29
+红方片	hong fang pian	37
+黄锁圈	huang suo quan	36
+机械内胆	ji xie nei dan	51
+机制螺丝	ji zhi luo si	17
+加长内胆	jia chang nei dan	49
+加高投币机	jia gao tou bi ji	60
+检测板	jian ce ban	39
+降低投币机	jiang di tou bi ji	59
+开口销	kai kou xiao	34
+空气开关	kong qi kai guan	18
+拉铆钉	la mao ding	8
+两孔插头	liang kong cha tou	2
+路牌数据线	lu pai shu ju xian	27
+螺母	luo mu	32
+内胆电源	nei dan dian yuan	47
+内胆钥匙	nei dan yao shi	45
+内置式报站器	nei zhi shi bao zhan qi	31
+膨胀丝	peng zhang si	15
+票夹	piao jia	56
+屏电源线	ping dian yuan xian	19
+屏数据线	ping shu ju xian	20
+普通型报站器	pu tong xing bao zhan qi	28
+前后数据线	qian hou shu ju xian	9
+三孔插头	san kong cha tou	3
+三路监视器	san lu jian shi qi	12
+三字电子路牌	san zi dian zi lu pai	10
+手柄	shou bing	46
+刷卡机支架	shua ka ji zhi jia	55
+双行调度屏	shuang hang diao du ping	22
+双路监视器	shuang lu jian shi qi	13
+四孔插头	si kong cha tou	4
+四字电子路牌	si zi dian zi lu pai	11
+弹垫	tan dian	7
+铁铆钉	tie mao ding	35
+铜插片	tong cha pian	1
+通话机	tong hua ji	24
+投币机	tou bi ji	61
+外置式报站器	wai zhi shi bao zhan qi	30
+线保险	xian bao xian	52
+箱门钥匙	xiang men yao shi	54
+销子	xiao zi	33
+硬币防伪投币机	ying bi fang wei tou bi ji	58
+扎带	zha dai	6
+专用大螺丝	zhuan yong da luo si	38
+自功丝	zi gong si	16

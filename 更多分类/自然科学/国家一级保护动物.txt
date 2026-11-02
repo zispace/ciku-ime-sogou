@@ -1,0 +1,113 @@
+# 词库名称: 国家一级保护动物
+# 词库分类: 动物
+# 词库描述: 贴上一级保护动物的目的是大家增强保护动物的意识
+# 词条样例: 川金丝猴、白掌长臂猿、白臀叶猴、白眉长臂猿、台湾猴
+# 解析词数: 106
+# 解析异常: 0
+
+阿萨姆猴	a sa mu hou	104
+白唇鹿	bai chun lu	72
+白腹军舰鸟	bai fu jun jian niao	55
+白鹳	bai guan	54
+白鹤	bai he	21
+白鱀豚	bai ji tun	81
+白颊长臂猿	bai jia chang bi yuan	89
+白肩雕	bai jian diao	49
+白颈长尾雉	bai jing chang wei zhi	28
+白眉长臂猿	bai mei chang bi yuan	90
+白头鹤	bai tou he	23
+白头叶猴	bai tou ye hou	100
+白臀叶猴	bai tun ye hou	96
+白尾海雕	bai wei hai diao	47
+白尾梢虹雉	bai wei shao hong zhi	33
+白鲟	bai xun	8
+白掌长臂猿	bai zhang chang bi yuan	91
+斑尾榛鸡	ban wei zhen ji	42
+北山羊	bei shan yang	58
+波斑鸨	bo ban bao	17
+藏羚	cang ling	64
+长尾叶猴	chang wei ye hou	98
+赤斑羚	chi ban ling	60
+赤颈鹤	chi jing he	20
+川金丝猴	chuan jin si hou	95
+大鸨	da bao	19
+达氏鲟	da shi xun	9
+大熊猫紫貂	da xiong mao zi diao	87
+戴帽叶猴	dai mao ye hou	97
+丹顶鹤	dan ding he	22
+滇金丝猴	dian jin si hou	94
+貂熊	diao xiong	86
+短尾信天翁	duan wei xin tian weng	56
+多鳃孔舌形虫	duo sai kong she xing chong	2
+鳄蜥	e xi	14
+菲氏叶猴	fei shi ye hou	99
+蜂猴	feng hou	106
+高鼻羚羊	gao bi ling yang	63
+海南山鹧鸪	hai nan shan zhe gu	39
+河狸	he li	57
+褐马鸡	he ma ji	31
+黑长尾雉	hei chang wei zhi	27
+黑鹳	hei guan	53
+黑冠长臂猿	hei guan chang bi yuan	92
+黑麂	hei ji	73
+黑颈长尾雉	hei jing chang wei zhi	29
+黑颈鹤	hei jing he	24
+黑头角雉	hei tou jiao zhi	38
+黑叶猴	hei ye hou	101
+红珊瑚	hong shan hu	7
+红胸角雉	hong xiong jiao zhi	37
+虎头海雕	hu tou hai diao	46
+胡兀鹫	hu wu jiu	44
+黄岛长吻虫	huang dao chang wen chong	1
+黄腹角雉	huang fu jiao zhi	35
+灰腹角雉	hui fu jiao zhi	36
+金斑喙凤蝶	jin ban hui feng die	3
+金雕	jin diao	50
+巨蜥	ju xi	13
+孔雀雉	kong que zhi	26
+库氏砗磲	ku shi che qu	6
+蓝鹇	lan xian	30
+绿孔雀	lv kong que	25
+绿尾虹雉	lv wei hong zhi	34
+马来熊	ma lai xiong	88
+梅花鹿	mei hua lu	70
+蒙古野驴	meng gu ye lv	78
+麋鹿	mi lu	68
+拟兀鹫	ni wu jiu	45
+扭角羚	niu jiao ling	62
+坡鹿	po lu	71
+普氏原羚	pu shi yuan ling	65
+黔金丝猴	qian jin si hou	93
+儒艮	ru gen	82
+四川山鹧鸪	si chuan shan zhe gu	40
+四爪陆龟	si zhao lu gui	15
+塔尔羊	ta er yang	59
+台湾猴	tai wan hou	103
+台湾鬣羚	tai wan lie ling	61
+豚鹿	tun lu	69
+豚尾猴	tun wei hou	102
+鼷鹿	xi lu	74
+西藏野驴	xi zang ye lv	77
+细嘴松鸡	xi zui song ji	43
+小鸨	xiao bao	18
+新疆大头鱼	xin jiang da tou yu	11
+熊狸	xiong li	85
+雪豹	xue bao	83
+亚洲象	ya zhou xiang	79
+扬子鳄	yang zi e	12
+野骆驼	ye luo tuo	75
+野马	ye ma	76
+野牦牛	ye mao niu	66
+野牛	ye niu	67
+遗鸥	yi ou	16
+鹦鹉螺	ying wu luo	5
+玉带海雕	yu dai hai diao	48
+云豹	yun bao	84
+雉鹑	zhi chun	41
+中华白海豚	zhong hua bai hai tun	80
+中华蛩蠊	zhong hua qiong lian	4
+中华秋沙鸭	zhong hua qiu sha ya	51
+中华鲟	zhong hua xun	10
+侏蜂猴	zhu feng hou	105
+朱鹮	zhu huan	52
+棕尾虹雉	zong wei hong zhi	32

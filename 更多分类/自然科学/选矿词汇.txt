@@ -1,0 +1,95 @@
+# 词库名称: 选矿词汇
+# 词库分类: 理工类
+# 词库描述: 选矿专业词汇
+# 词条样例: 重选、磁电选矿、磁选机、碎矿、碎矿与磨矿
+# 解析词数: 88
+# 解析异常: 0
+
+半自磨	ban zi mo	61
+苯甲羟肟酸	ben jia qiang wo suan	48
+比磁化系数	bi ci hua xi shu	7
+苄基砷酸	bian ji shen suan	46
+表面磁化	biao mian ci hua	41
+产率	chan lv	65
+超导磁选机	chao dao ci xuan ji	78
+沉降	chen jiang	25
+重选	chong xuan	84
+床条	chuang tiao	44
+磁电选矿	ci dian xuan kuang	82
+磁感应强度	ci gan ying qiang du	42
+磁化	ci hua	39
+磁化焙烧	ci hua bei shao	37
+磁化系数	ci hua xi shu	8
+磁选	ci xuan	86
+磁选机	ci xuan ji	80
+磁种	ci zhong	40
+粗选	cu xuan	73
+等降比	deng jiang bi	22
+电位调控浮选	dian wei tiao kong fu xuan	52
+电选	dian xuan	83
+电选机	dian xuan ji	81
+返砂	fan sha	21
+富集比	fu ji bi	70
+浮选	fu xuan	85
+浮选工艺	fu xuan gong yi	56
+浮选流程	fu xuan liu cheng	6
+干涉沉降	gan she chen jiang	23
+高梯度磁选机	gao ti du ci xuan ji	79
+给矿	gei kuang	30
+给矿浓度	gei kuang nong du	29
+过粉碎	guo fen sui	3
+黑药	hei yao	18
+化学选矿	hua xue xuan kuang	51
+黄药	huang yao	19
+黄原酸	huang yuan suan	12
+回收率	hui shou lv	64
+混合浮选	hun he fu xuan	2
+活化剂	huo hua ji	20
+金属量	jin shu liang	35
+镜铁矿	jing tie kuang	9
+精选	jing xuan	72
+聚丙烯酰胺	ju bing xi xian an	15
+矿化	kuang hua	34
+矿物加工工程	kuang wu jia gong gong cheng	88
+粒度	li du	66
+粒级	li ji	67
+菱铁矿	ling tie kuang	10
+溜槽	liu cao	31
+硫化矿	liu hua kuang	54
+硫化矿浮选	liu hua kuang fu xuan	53
+螺旋分级机	luo xuan fen ji ji	32
+磨浮车间	mo fu che jian	1
+磨矿	mo kuang	77
+泥化	ni hua	26
+品位	pin wei	63
+破碎比	po sui bi	59
+破碎机	po sui ji	74
+七九羟肟酸	qi jiu qiang wo suan	47
+羟肟酸	qiang wo suan	49
+球磨机	qiu mo ji	33
+润湿角	run shi jiao	43
+扫选	sao xuan	71
+砂矿	sha kuang	27
+筛分	shai fen	68
+十二胺	shi er an	14
+疏水化	shu shui hua	13
+双电层	shuang dian ceng	11
+水力旋流器	shui li xuan liu qi	28
+碎矿	sui kuang	76
+碎矿与磨矿	sui kuang yu mo kuang	75
+烃基二硫代碳酸盐	ting ji er liu dai tan suan yan	50
+团矿	tuan kuang	36
+脱泥	tuo ni	38
+网目	wang mu	57
+洗矿	xi kuang	60
+选矿	xuan kuang	87
+选矿比	xuan kuang bi	69
+摇床	yao chuang	45
+乙硫氮	yi liu dan	17
+油酸纳	you suan na	16
+优先浮选	you xian fu xuan	55
+再磨	zai mo	4
+中矿	zhong kuang	5
+自定中心振动筛	zi ding zhong xin zhen dong shai	58
+自磨	zi mo	62
+自由沉降	zi you chen jiang	24

@@ -1,0 +1,143 @@
+# 词库名称: 蒙城话
+# 词库分类: 地理地质
+# 词库描述: 地方话 蒙城人自己的土话 蒙城社区 www.mc118.cn 更多蒙城话等你去写！
+# 词条样例: 腻歪、搅毛手、左着、粘牙腔、牛B哄哄、不得劲
+# 解析词数: 136
+# 解析异常: 0
+
+哎哟俺娘来	ai yo an niang lai	54
+俺兄弟	an xiong di	46
+扒豁子	ba huo zi	122
+白庇歪了	bai bi wai le	27
+办事	ban shi	34
+庇歪	bi wai	26
+不得劲	bu de jin	120
+不管	bu guan	101
+不管谈	bu guan tan	31
+不买糊	bu mai hu	39
+不买糊你	bu mai hu ni	40
+不照气	bu zhao qi	119
+惩脸	cheng lian	41
+臭瘪子	chou bie zi	1
+攒条	cuan tiao	18
+打岔	da cha	124
+哒得熊	da de xiong	74
+打马虎眼	da ma hu yan	111
+大妹子	da mei zi	47
+到地点了	dao di dian le	59
+刀秋	dao qiu	16
+得劲	de jin	33
+得劲的很	de jin de hen	32
+嗲啦	dia la	110
+额喽头子	e lou tou zi	91
+放屁虫	fang pi chong	9
+嘎古	ga gu	68
+甘饭	gan fan	57
+蛤蜊歪子	ge li wai zi	43
+阁搂掰子	ge lou bai zi	99
+革楼绷子	ge lou beng zi	87
+搁哪来	ge na lai	23
+咯哑	ge ya	5
+怪得来	guai de lai	77
+怪俊来	guai jun lai	55
+管谈	guan tan	106
+憨的很	han de hen	53
+黑鱼	hei yu	17
+胡屌扯	hu diao che	73
+黄串	huang chuan	14
+毁腿	hui tui	94
+混子	hun zi	20
+火头	huo tou	6
+唧唧水	ji ji shui	2
+唧喂	ji wei	112
+鸡爪子疯	ji zhua zi feng	115
+搅毛手	jiao mao shou	131
+节了狗子	jie le gou zi	11
+接下巴子	jie xia ba zi	135
+妗子	jin zi	45
+尻包	kao bao	95
+可垃	ke la	89
+可垃头子	ke la tou zi	88
+坷腾	ke teng	90
+可照气	ke zhao qi	82
+口得很	kou de hen	56
+抠子手	kou zi shou	123
+裤腿橛子	ku tui jue zi	92
+拉寡	la gua	48
+赖濑瘊子	lai lai hou zi	10
+朗娘	lang niang	61
+老人精	lao ren jing	113
+姥爷	lao ye	60
+鲢子	lian zi	19
+撩贱	liao jian	108
+落生	luo sheng	22
+麻秋	ma qiu	3
+麻秋子	ma qiu zi	4
+麦草堆	mai cao dui	84
+麦草垛	mai cao duo	85
+麦张朵	mai zhang duo	86
+猫逼	mao bi	93
+毛拉拉	mao la la	8
+毛拉子	mao la zi	7
+迷瞪	mi deng	116
+磨牙	mo ya	109
+难唨	nan zu	64
+能屌台	neng diao tai	98
+能抹着	neng mo zhe	62
+能以	neng yi	79
+你搁哪个来	ni ge na ge lai	24
+泥鸡狗	ni ji gou	21
+腻歪	ni wai	132
+你真嘎古	ni zhen ga gu	69
+妮子	ni zi	35
+念你呦	nian ni you	96
+牛豁子哄哄	niu huo zi hong hong	121
+弄啥	nong sha	51
+弄啥得	nong sha de	12
+弄啥家使	nong sha jia shi	97
+弄啥子	nong sha zi	50
+排场	pai chang	37
+偏心眼子	pian xin yan zi	44
+婆妹子	po mei zi	58
+仆种	pu zhong	134
+气歪子	qi wai zi	15
+七叶子	qi ye zi	80
+切个	qie ge	28
+亲娘来	qin niang lai	72
+渠串	qu chuan	13
+肉头	rou tou	105
+傻屌	sha diao	75
+啥晚	sha wan	30
+啥子	sha zi	52
+烧包	shao bao	114
+舍皮赖脸	she pi lai lian	133
+慎人的慌	shen ren de huang	71
+手幅子	shou fu zi	78
+手及盖子	shou ji gai zi	25
+手捏子	shou nie zi	103
+涮溜	shuan liu	117
+水腚窜子	shui ding cuan zi	126
+遢邋酥	ta la su	118
+抬杠	tai gang	125
+为啥	wei sha	102
+我的乖乖	wo de guai guai	83
+我的孩来	wo de hai lai	63
+屋夹后	wu jia hou	66
+闲嗑牙	xian ke ya	130
+像俺心来	xiang an xin lai	49
+小妮子	xiao ni zi	36
+熊样	xiong yang	70
+血乎拉几	xue hu la ji	104
+羊熊样	yang xiong yang	76
+掖个雄	ye ge xiong	100
+硬眼子	ying yan zi	128
+有身子	you shen zi	136
+造葵	zao kui	65
+粘牙腔	zhan ya qiang	127
+照气	zhao qi	107
+照歪	zhao wai	29
+这人烧的很	zhe ren shao de hen	42
+真嘎古	zhen ga gu	67
+真排场	zhen pai chang	38
+真野	zhen ye	81
+左着	zuo zhe	129

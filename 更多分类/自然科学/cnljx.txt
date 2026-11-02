@@ -1,0 +1,120 @@
+# 词库名称: cnljx
+# 词库分类: 理工类
+# 词库描述: 软件开发_物流专有词库
+# 词条样例: 保费、收货人电话、收货人手机、联系人、货运单号
+# 解析词数: 113
+# 解析异常: 0
+
+保额	bao e	109
+保费	bao fei	110
+备注	bei zhu	86
+财务记录	cai wu ji lu	37
+财务统计	cai wu tong ji	19
+操作员	cao zuo yuan	75
+炒货	chao huo	88
+炒货公司	chao huo gong si	87
+炒货公司结算记录	chao huo gong si jie suan ji lu	24
+炒货记录	chao huo ji lu	83
+车辆调度	che liang diao du	44
+承运费	cheng yun fei	82
+代付货业务	dai fu huo ye wu	68
+代收货款	dai shou huo kuan	113
+代收货款发放记录	dai shou huo kuan fa fang ji lu	30
+代收货款结算	dai shou huo kuan jie suan	53
+代收货款率	dai shou huo kuan lv	51
+到付	dao fu	80
+到货业务结算	dao huo ye wu jie suan	41
+第三方物流	di san fang wu liu	64
+对账单	dui zhang dan	36
+多条货物	duo tiao huo wu	1
+二级网点	er ji wang dian	14
+发车日期	fa che ri qi	46
+发货	fa huo	69
+发货记录	fa huo ji lu	85
+发货人	fa huo ren	108
+发货人地址	fa huo ren di zhi	105
+发货人电话	fa huo ren dian hua	107
+发货人结算记录	fa huo ren jie suan ji lu	28
+发货人手机	fa huo ren shou ji	106
+发货人运费结算	fa huo ren yun fei jie suan	54
+发货业务结算	fa huo ye wu jie suan	42
+发货站点	fa huo zhan dian	33
+返款	fan kuan	76
+放款	fang kuan	52
+放款金额	fang kuan jin e	49
+费用类型	fei yong lei xing	38
+分装	fen zhuang	71
+付款方式	fu kuan fang shi	92
+合作网点	he zuo wang dian	12
+合作站点	he zuo zhan dian	11
+回单	hui dan	74
+回单记录	hui dan ji lu	6
+回付	hui fu	78
+货物包装	huo wu bao zhuang	93
+货物分装	huo wu fen zhuang	70
+货物名称	huo wu ming cheng	97
+货物数量	huo wu shu liang	94
+货物体积	huo wu ti ji	95
+货物重量	huo wu zhong liang	96
+货物中转	huo wu zhong zhuan	72
+货物状况查询	huo wu zhuang kuang cha xun	5
+货运单号	huo yun dan hao	99
+结算日志	jie suan ri zhi	21
+经手人	jing shou ren	39
+开单日期	kai dan ri qi	58
+开户银行	kai hu yin hang	90
+客户运费结算	ke hu yun fei jie suan	55
+客户运费结算记录	ke hu yun fei jie suan ji lu	29
+库存记录	ku cun ji lu	10
+联系人	lian xi ren	100
+落地费	luo di fei	66
+目的仓	mu di cang	2
+目的地	mu di di	65
+目的站点	mu di zhan dian	32
+起始地	qi shi di	35
+全程跟踪查询	quan cheng gen zong cha xun	4
+日常收支记录	ri chang shou zhi ji lu	22
+日记账	ri ji zhang	20
+三级网点	san ji wang dian	13
+始发仓	shi fa cang	3
+始发地	shi fa di	34
+实付承运费	shi fu cheng yun fei	81
+实收	shi shou	57
+收货记录	shou huo ji lu	84
+收货人	shou huo ren	104
+收货人地址	shou huo ren di zhi	101
+收货人电话	shou huo ren dian hua	103
+收货人手机	shou huo ren shou ji	102
+收货日期	shou huo ri qi	59
+收款人	shou kuan ren	89
+司机结算记录	si ji jie suan ji lu	25
+送货费	song huo fei	111
+随车清单号	sui che qing dan hao	98
+提付运费	ti fu yun fei	112
+提货方式	ti huo fang shi	60
+提货付货记录	ti huo fu huo ji lu	7
+提货送货记录	ti huo song huo ji lu	8
+外包费用	wai bao fei yong	61
+外包公司结算记录	wai bao gong si jie suan ji lu	23
+外包记录	wai bao ji lu	9
+网点结算记录	wang dian jie suan ji lu	26
+网点信息	wang dian xin xi	16
+未结金额	wei jie jin e	47
+物流外包	wu liu wai bao	62
+物流园	wu liu yuan	63
+线路	xian lu	31
+信息费	xin xi fei	77
+业务类型	ye wu lei xing	43
+已付	yi fu	79
+一级网点	yi ji wang dian	15
+已结金额	yi jie jin e	48
+银行帐号	yin hang zhang hao	91
+应收	ying shou	56
+佣金率	yong jin lv	50
+运力分析	yun li fen xi	45
+运力信息	yun li xin xi	18
+站点操作费	zhan dian cao zuo fei	67
+站点结算记录	zhan dian jie suan ji lu	27
+站点信息	zhan dian xin xi	17
+整车利润分析	zheng che li run fen xi	40
+中转	zhong zhuan	73

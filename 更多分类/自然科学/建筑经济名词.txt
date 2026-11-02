@@ -1,0 +1,82 @@
+# 词库名称: 建筑经济名词
+# 词库分类: 理工类
+# 词库描述: 建筑经济名词
+# 词条样例: 建筑企业经济责任制、统建方式、指挥部方式、共建方式、总包工程
+# 解析词数: 75
+# 解析异常: 0
+
+承发包方式	cheng fa bao fang shi	64
+单项工程验收	dan xiang gong cheng yan shou	10
+栋号包干	dong hao bao gan	56
+对外工程承包	dui wai gong cheng cheng bao	44
+分包工程	fen bao gong cheng	58
+负荷联动试车	fu he lian dong shi che	7
+工程质量	gong cheng zhi liang	5
+工程质量事故	gong cheng zhi liang shi gu	4
+共建方式	gong jian fang shi	60
+构配件预制工厂化	gou pei jian yu zhi gong chang hua	50
+国际工程承包	guo ji gong cheng cheng bao	45
+国际建筑市场	guo ji jian zhu shi chang	46
+海外工程承包	hai wai gong cheng cheng bao	43
+基本建设经营方式	ji ben jian she jing ying fang shi	65
+基本建设竣工图	ji ben jian she jun gong tu	8
+基本建设竣工验收	ji ben jian she jun gong yan shou	12
+基本建设竣工验收标准	ji ben jian she jun gong yan shou biao zhun	11
+基本建设项目生产准备	ji ben jian she xiang mu sheng chan zhun bei	1
+建设项目全部验收	jian she xiang mu quan bu yan shou	9
+建筑标准设计	jian zhu biao zhun she ji	48
+建筑产品	jian zhu chan pin	42
+建筑产品价格	jian zhu chan pin jia ge	41
+建筑产品商品化	jian zhu chan pin shang pin hua	40
+建筑工程保修	jian zhu gong cheng bao xiu	2
+建筑工业化	jian zhu gong ye hua	51
+建筑技术经济学	jian zhu ji shu jing ji xue	72
+建筑技术情报管理	jian zhu ji shu qing bao guan li	14
+建筑经济	jian zhu jing ji	75
+建筑经济学	jian zhu jing ji xue	74
+建筑企业	jian zhu qi ye	71
+建筑企业百元产值工资含量包干	jian zhu qi ye bai yuan chan zhi gong zi han liang bao gan	29
+建筑企业法定利润	jian zhu qi ye fa ding li run	24
+建筑企业管理	jian zhu qi ye guan li	38
+建筑企业管理学	jian zhu qi ye guan li xue	73
+建筑企业计划利润	jian zhu qi ye ji hua li run	23
+建筑企业技术管理	jian zhu qi ye ji shu guan li	18
+建筑企业经济责任制	jian zhu qi ye jing ji ze ren zhi	68
+建筑企业流动资金	jian zhu qi ye liu dong zi jin	27
+建筑企业全面管理	jian zhu qi ye quan mian guan li	36
+建筑企业全面计划管理	jian zhu qi ye quan mian ji hua guan li	35
+建筑企业全面经济核算	jian zhu qi ye quan mian jing ji he suan	30
+建筑企业全面人事劳动管理	jian zhu qi ye quan mian ren shi lao dong guan li	31
+建筑企业全面质量管理	jian zhu qi ye quan mian zhi liang guan li	32
+建筑企业设备管理	jian zhu qi ye she bei guan li	16
+建筑企业施工管理	jian zhu qi ye shi gong guan li	22
+建筑企业税金	jian zhu qi ye shui jin	25
+建筑企业物资管理	jian zhu qi ye wu zi guan li	15
+建筑企业资金管理	jian zhu qi ye zi jin guan li	28
+建筑企业组织结构	jian zhu qi ye zu zhi jie gou	69
+建筑市场	jian zhu shi chang	47
+建筑市场管理	jian zhu shi chang guan li	37
+建筑信息管理	jian zhu xin xi guan li	13
+全优工程	quan you gong cheng	3
+施工成本管理	shi gong cheng ben guan li	26
+施工单位全面负责制	shi gong dan wei quan mian fu ze zhi	39
+施工方式	shi gong fang shi	66
+施工技术责任制	shi gong ji shu ze ren zhi	17
+施工机械化	shi gong ji xie hua	49
+施工经济责任制	shi gong jing ji ze ren zhi	67
+施工企业	shi gong qi ye	70
+施工生产技术财务计划	shi gong sheng chan ji shu cai wu ji hua	34
+施工生产联合化	shi gong sheng chan lian he hua	53
+施工生产区域化	shi gong sheng chan qu yu hua	52
+施工生产协作	shi gong sheng chan xie zuo	54
+施工生产专业化	shi gong sheng chan zhuan ye hua	55
+施工网络计划	shi gong wang luo ji hua	19
+施工准备	shi gong zhun bei	21
+施工组织设计	shi gong zu zhi she ji	20
+施工作业计划	shi gong zuo ye ji hua	33
+统建方式	tong jian fang shi	62
+隐蔽工程验收	yin bi gong cheng yan shou	6
+指挥部方式	zhi hui bu fang shi	61
+转包工程	zhuan bao gong cheng	57
+自营方式	zi ying fang shi	63
+总包工程	zong bao gong cheng	59

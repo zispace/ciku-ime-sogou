@@ -1,0 +1,96 @@
+# 词库名称: 新乡赵固二矿
+# 词库分类: 理工类
+# 词库描述: 煤矿专业个人用
+# 词条样例: 副井、宏程、赵固一矿、综合办公室
+# 解析词数: 89
+# 解析异常: 0
+
+安全专篇	an quan zhuan pian	17
+采掘作业	cai jue zuo ye	21
+常处	chang chu	3
+常建新	chang jian xin	12
+陈处	chen chu	4
+陈新明	chen xin ming	13
+筹备处	chou bei chu	81
+初步设计	chu bu she ji	18
+大地压	da di ya	40
+大断面硐室	da duan mian dong shi	43
+单体液压支柱	dan ti ye ya zhi zhu	25
+党委常委刘守良	dang wei chang wei liu shou liang	65
+党委副书记谢金朝	dang wei fu shu ji xie jin chao	66
+地应力大	di ying li da	56
+顶板破碎	ding ban po sui	46
+冻结段外层井壁掘砌施工	dong jie duan wai ceng jing bi jue qi shi gong	33
+硐室	dong shi	38
+杜工会	du gong hui	15
+杜总	du zong	8
+放炮员	fang pao yuan	82
+防治水工作	fang zhi shui gong zuo	26
+分合管理	fen he guan li	75
+风井矿工	feng jing kuang gong	83
+副井	fu jing	84
+矸石	gan shi	20
+高压双门硐防水闸门硐室	gao ya shuang men dong fang shui zha men dong shi	34
+工程部	gong cheng bu	74
+古汉山矿井	gu han shan kuang jing	57
+国家大型矿井建设项目技术管理工作	guo jia da xing kuang jing jian she xiang mu ji shu guan li gong zuo	59
+河南省煤校采矿专业	he nan sheng mei xiao cai kuang zhuan ye	61
+宏程	hong cheng	79
+宏岳	hong yue	78
+黄球	huang qiu	6
+回采工艺管理	hui cai gong yi guan li	24
+集团公司东二楼会议室	ji tuan gong si dong er lou hui yi shi	67
+贾学勤	jia xue qin	7
+监理	jian li	77
+焦煤办字	jiao mei ban zi	72
+焦煤地字焦煤工字	jiao mei di zi jiao mei gong zi	73
+焦煤集团赵固煤矿项目建设指挥部	jiao mei ji tuan zhao gu mei kuang xiang mu jian she zhi hui bu	60
+焦煤技字	jiao mei ji zi	71
+焦煤人字	jiao mei ren zi	70
+焦作矿区	jiao zuo kuang qu	50
+焦作矿院	jiao zuo kuang yuan	62
+焦作煤业集团	jiao zuo mei ye ji tuan	89
+井壁	jing bi	31
+井筒	jing tong	29
+井筒冻结	jing tong dong jie	49
+掘砌速度	jue qi su du	30
+矿井建设	kuang jing jian she	37
+李长军	li chang jun	10
+刘处	liu chu	2
+刘海庆	liu hai qing	9
+锚杆	mao gan	36
+煤层	mei ceng	35
+煤矿机电装备	mei kuang ji dian zhuang bei	22
+煤炭生产	mei tan sheng chan	44
+煤与瓦斯突出	mei yu wa si tu chu	58
+慕处	mu chu	1
+慕松利	mu song li	11
+软岩巷道	ruan yan hang dao	39
+软岩巷道支护理论研究及其工程应用	ruan yan hang dao zhi hu li lun yan jiu ji qi gong cheng ying yong	51
+三新大讨论整改提高阶段通报会	san xin da tao lun zheng gai ti gao jie duan tong bao hui	68
+深井	shen jing	41
+石门短导硐揭煤新工艺	shi men duan dao dong jie mei xin gong yi	52
+水大	shui da	48
+孙春晓	sun chun xiao	64
+特别能战斗	te bie neng zhan dou	76
+瓦斯	wa si	54
+瓦斯大	wa si da	47
+魏处	wei chu	5
+魏世义	wei shi yi	14
+五优矿井	wu you kuang jing	28
+谢延信	xie yan xin	27
+新乡能源有限公司	xin xiang neng yuan you xian gong si	88
+岩性软	yan xing ruan	55
+严重煤与瓦斯突出煤层石门快速揭煤技术	yan zhong mei yu wa si tu chu mei ceng shi men kuai su jie mei ji shu	53
+杨贵勇	yang gui yong	63
+袁庄	yuan zhuang	69
+张屯煤矿	zhang tun mei kuang	16
+赵固二矿	zhao gu er kuang	87
+赵固一矿	zhao gu yi kuang	86
+支护	zhi hu	42
+支护难	zhi hu nan	45
+质量标准化达标检查总结	zhi liang biao zhun hua da biao jian cha zong jie	23
+主副风井筒	zhu fu feng jing tong	32
+注浆	zhu jiang	19
+主井	zhu jing	85
+综合办公室	zong he ban gong shi	80

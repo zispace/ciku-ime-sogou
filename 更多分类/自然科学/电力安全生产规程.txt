@@ -1,0 +1,154 @@
+# 词库名称: 电力安全生产规程
+# 词库分类: 电学
+# 词库描述: 安全
+# 词条样例: 铺设牢固、消过毒、足够的亮度、机器转动、铁皮、塑料
+# 解析词数: 147
+# 解析异常: 0
+
+安全措施	an quan cuo shi	109
+安全地	an quan de	13
+安全防护	an quan fang hu	124
+安全帽	an quan mao	146
+安全设施	an quan she shi	47
+安全使用	an quan shi yong	76
+安全用具	an quan yong ju	46
+绊跌	ban die	86
+保温	bao wen	41
+保温层	bao wen ceng	40
+备有带盖	bei you dai gai	80
+避免靠近	bi mian kao jin	37
+必要	bi yao	21
+表扬和奖励	biao yang he jiang li	101
+补充条文和实施细则	bu chong tiao wen he shi shi xi ze	142
+不准触碰	bu zhun chu peng	1
+擦拭材料	ca shi cai liao	79
+擦拭和润滑	ca shi he run hua	114
+缠在手上	chan zai shou shang	113
+触电	chu dian	74
+导线	dao xian	29
+地面齐平	di mian qi ping	92
+电缆	dian lan	127
+电缆及管道	dian lan ji guan dao	87
+动火作业	dong huo zuo ye	17
+独立	du li	144
+二氧化碳	er yang hua tan	59
+防护设备	fang hu she bei	66
+防护罩	fang hu zhao	67
+防火材料	fang huo cai liao	126
+放在湿地上	fang zai shi di shang	24
+放置杂物	fang zhi za wu	88
+分别情况	fen bie qing kuang	99
+风化	feng hua	120
+感电坠落	gan dian zhui luo	27
+干砂	gan sha	58
+高空坠落	gao kong zhui luo	60
+高温表面	gao wen biao mian	133
+各级领导人员	ge ji ling dao ren yuan	23
+更换	geng huan	130
+工作服	gong zuo fu	71
+工作负责人	gong zuo fu ze ren	10
+工作人员	gong zuo ren yuan	12
+工作许可人	gong zuo xu ke ren	11
+合格证	he ge zheng	77
+护盖	hu gai	65
+恢复原状	hui fu yuan zhuang	90
+机器转动	ji qi zhuan dong	134
+继热	ji re	15
+及时清除	ji shi qing chu	125
+技术部门	ji shu bu men	96
+加强教育	jia qiang jiao yu	100
+检查	jian cha	31
+检查和试验	jian cha he shi yan	42
+检查和维护	jian cha he wei hu	106
+检修情况	jian xiu qing kuang	4
+胶皮	jiao pi	128
+校正	jiao zheng	38
+接触	jie chu	33
+接触热体	jie chu re ti	25
+接地线	jie di xian	52
+接地装置	jie di zhuang zhi	104
+进行考试	jin xing kao shi	145
+禁止	jin zhi	70
+警告标志	jing gao biao zhi	85
+酒精	jiu jing	82
+靠近	kao jin	34
+可能	ke neng	20
+牢固可靠	lao gu ke kao	108
+立即制止	li ji zhi zhi	22
+凉鞋	liang xie	68
+裂纹	lie wen	121
+临时围栏和警示标示	lin shi wei lan he jing shi biao shi	91
+临时遮栏	lin shi zhe lan	89
+六个月	liu ge yue	55
+漏电	lou dian	53
+煤粉系统	mei fen xi tong	35
+煤油	mei you	83
+灭火器	mie huo qi	43
+明显的标记	ming xian de biao ji	95
+批准	pi zhun	141
+铺设牢固	pu she lao gu	139
+汽油	qi you	84
+起重滑车	qi zhong hua che	93
+切断	qie duan	62
+切断电源	qie duan dian yuan	26
+清洁	qing jie	57
+清洁完整	qing jie wan zheng	97
+清扫	qing sao	115
+倾斜	qing xie	122
+任何工作	ren he gong zuo	103
+任意涂改	ren yi tu gai	7
+容器外面	rong qi wai mian	50
+擅自使用	shan zi shi yong	51
+设备异动情况	she bei yi dong qing kuang	3
+审核签字	shen he qian zi	8
+生产现场	sheng chan xian chang	147
+事故照明	shi gu zhao ming	132
+湿手	shi shou	32
+使用	shi yong	30
+使用前	shi yong qian	78
+水龙带	shui long dai	44
+塑料	su liao	129
+特殊作业	te shu zuo ye	16
+体格检查	ti ge jian cha	118
+铁皮	tie pi	131
+停电联系单	ting dian lian xi dan	2
+停留	ting liu	36
+停止使用	ting zhi shi yong	75
+脱离	tuo li	61
+拖鞋	tuo xie	69
+完好	wan hao	54
+完善	wan shan	18
+完整	wan zheng	140
+无效	wu xiao	6
+下塌	xia ta	119
+消防栓	xiao fang shuan	45
+消过毒	xiao guo du	137
+心肺复苏	xin fei fu su	72
+行走	xing zou	111
+休息的平台	xiu xi de ping tai	107
+许可人	xu ke ren	5
+悬吊重物	xuan diao zhong wu	94
+学习规程	xue xi gui cheng	143
+压垮房顶	ya kua fang ding	123
+严肃处理	yan su chu li	98
+药品	yao pin	136
+易燃物品	yi ran wu pin	56
+医生鉴定	yi sheng jian ding	117
+一式两份	yi shi liang fen	9
+有关部门	you guan bu men	116
+有纹路	you wen lu	138
+原来放置	yuan lai fang zhi	64
+长嘴油壶	zhang zui you hu	112
+正确	zheng que	19
+正确地	zheng que di	14
+值班人员	zhi ban ren yuan	63
+指定地点	zhi ding di dian	81
+窒息	zhi xi	73
+逐档检查	zhu dang jian cha	105
+转动	zhuan dong	28
+装卸	zhuang xie	39
+总工程师	zong gong cheng shi	102
+足够的亮度	zu gou de liang du	135
+组织	zu zhi	49
+遵守	zun shou	48
+坐立	zuo li	110

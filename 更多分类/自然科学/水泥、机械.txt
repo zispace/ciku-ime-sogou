@@ -1,0 +1,82 @@
+# 词库名称: 水泥、机械
+# 词库分类: 理工类
+# 词库描述: 水泥生产
+# 词条样例: 生料、熟料、斗式提升机、磨辊、可逆皮带、砂岩皮带
+# 解析词数: 75
+# 解析异常: 0
+
+八嘴分配器	ba zui fen pei qi	38
+比表面积	bi biao mian ji	6
+篦冷机	bi leng ji	25
+出厂水泥	chu chang shui ni	3
+电动机	dian dong ji	40
+电收尘	dian shou chen	70
+电收尘阴极振打	dian shou chen yin ji zhen da	69
+斗式提升机	dou shi ti sheng ji	67
+饭堂	fan tang	2
+粉尘	fen chen	22
+分格轮	fen ge lun	45
+风机	feng ji	23
+辅材取料机	fu cai qu liao ji	51
+钢球	gang qiu	8
+钢球级配	gang qiu ji pei	10
+隔仓板	ge cang ban	9
+刮板	gua ban	43
+挂板	gua ban	20
+刮板链条	gua ban lian tiao	42
+刮料板	gua liao ban	21
+辊筒	gun tong	64
+华润集团	hua run ji tuan	33
+极板极丝	ji ban ji si	46
+减速机	jian su ji	39
+绞刀	jiao dao	44
+进厂原材料	jin chang yuan cai liao	4
+考勤	kao qin	53
+可逆皮带	ke ni pi dai	60
+空气斜槽	kong qi xie cao	48
+立磨	li mo	74
+料粑	liao ba	41
+料斗	liao dou	47
+磨辊	mo gun	65
+磨盘	mo pan	66
+粘土	nian tu	55
+粘土破碎机	nian tu po sui ji	49
+皮带	pi dai	62
+日考日清	ri kao ri qing	54
+入库	ru ku	61
+入磨	ru mo	14
+入磨原材料颗粒	ru mo yuan cai liao ke li	11
+入磨原料	ru mo yuan liao	13
+入磨原料水分	ru mo yuan liao shui fen	12
+润滑油	run hua you	34
+三氧化硫	san yang hua liu	7
+砂岩	sha yan	57
+砂岩皮带	sha yan pi dai	58
+砂岩破碎机	sha yan po sui ji	50
+烧成工段	shao cheng gong duan	30
+生料	sheng liao	73
+生料磨	sheng liao mo	27
+生料水分	sheng liao shui fen	15
+生料细度	sheng liao xi du	16
+石灰石	shi hui shi	56
+石灰石皮带秤	shi hui shi pi dai cheng	59
+石灰石取料机	shi hui shi qu liao ji	52
+熟料	shu liao	72
+水泥	shui ni	71
+水泥工段	shui ni gong duan	29
+水泥磨	shui ni mo	28
+宿舍	su she	1
+托辊	tuo gun	63
+吸水量	xi shui liang	5
+斜槽风机	xie cao feng ji	37
+旋风筒	xuan feng tong	24
+旋窑	xuan yao	26
+阳极振打	yang ji zhen da	68
+液压系统	ye ya xi tong	18
+液压站	ye ya zhan	17
+原料工段	yuan liao gong duan	75
+制造部	zhi zao bu	32
+制作部原料工段	zhi zuo bu yuan liao gong duan	31
+轴承	zhou cheng	35
+转笼	zhuan long	19
+转子	zhuan zi	36

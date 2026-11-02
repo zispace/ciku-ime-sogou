@@ -1,0 +1,80 @@
+# 词库名称: 基本建设及工程设计名词
+# 词库分类: 理工类
+# 词库描述: 基本建设及工程设计名词
+# 词条样例: 基本建设勘察、基本建设设计、工程总体设计、建筑定型设计、建筑设计总包
+# 解析词数: 73
+# 解析异常: 0
+
+城市总体规划设计	cheng shi zong ti gui hua she ji	44
+道路面积系数	dao lu mian ji xi shu	5
+辅助面积系数	fu zhu mian ji xi shu	16
+工厂总平面设计	gong chang zong ping mian she ji	33
+工程总体设计	gong cheng zong ti she ji	63
+工业化建筑体系	gong ye hua jian zhu ti xi	42
+工艺成本	gong yi cheng ben	47
+工艺流程	gong yi liu cheng	46
+工艺流程选择	gong yi liu cheng xuan ze	45
+工艺设计	gong yi she ji	48
+工作面积	gong zuo mian ji	18
+工作面积系数	gong zuo mian ji xi shu	17
+基本建设及工程设计	ji ben jian she ji gong cheng she ji	73
+基本建设勘察	ji ben jian she kan cha	72
+基本建设勘察程序	ji ben jian she kan cha cheng xu	71
+基本建设设计	ji ben jian she she ji	69
+基本建设设计产品	ji ben jian she she ji chan pin	52
+基本建设设计方针	ji ben jian she she ji fang zhen	67
+基本建设设计技术咨询	ji ben jian she she ji ji shu zi xun	53
+基本建设设计经济	ji ben jian she she ji jing ji	68
+技术经济分析	ji shu jing ji fen xi	51
+技术许可证	ji shu xu ke zheng	65
+技术选择	ji shu xuan ze	66
+建筑初步设计	jian zhu chu bu she ji	30
+建筑定型设计	jian zhu ding xing she ji	56
+建筑辅助面积	jian zhu fu zhu mian ji	20
+建筑技术设计	jian zhu ji shu she ji	29
+建筑交通面积	jian zhu jiao tong mian ji	19
+建筑结构面积	jian zhu jie gou mian ji	21
+建筑结构设计	jian zhu jie gou she ji	60
+建筑节能经济	jian zhu jie neng jing ji	26
+建筑空间环境的构造设计	jian zhu kong jian huan jing de gou zao she ji	35
+建筑空间环境的组合设计	jian zhu kong jian huan jing de zu he she ji	36
+建筑扩大初步设计	jian zhu kuo da chu bu she ji	28
+建筑立面设计	jian zhu li mian she ji	62
+建筑密度	jian zhu mi du	7
+建筑面积密度	jian zhu mian ji mi du	6
+建筑面积系数	jian zhu mian ji xi shu	25
+建筑模数	jian zhu mo shu	1
+建筑平面设计	jian zhu ping mian she ji	31
+建筑剖面设计	jian zhu pou mian she ji	61
+建筑设计	jian zhu she ji	41
+建筑设计变更	jian zhu she ji bian geng	57
+建筑设计标准化	jian zhu she ji biao zhun hua	39
+建筑设计的三化	jian zhu she ji de san hua	40
+建筑设计分包	jian zhu she ji fen bao	54
+建筑设计工作计划	jian zhu she ji gong zuo ji hua	64
+建筑设计规范	jian zhu she ji gui fan	59
+建筑设计技术经济指标	jian zhu she ji ji shu jing ji zhi biao	49
+建筑设计通用化	jian zhu she ji tong yong hua	37
+建筑设计系列化	jian zhu she ji xi lie hua	38
+建筑设计总包	jian zhu she ji zong bao	55
+建筑施工图设计	jian zhu shi gong tu she ji	27
+建筑体积系数	jian zhu ti ji xi shu	14
+建筑通用设计	jian zhu tong yong she ji	58
+建筑用地面积	jian zhu yong di mian ji	9
+建筑用地指标	jian zhu yong di zhi biao	8
+建筑总平面设计	jian zhu zong ping mian she ji	34
+交通面积系数	jiao tong mian ji xi shu	22
+结构面积系数	jie gou mian ji xi shu	24
+居住建筑密度	ju zhu jian zhu mi du	3
+居住面积	ju zhu mian ji	12
+居住面积的体积系数	ju zhu mian ji de ti ji xi shu	13
+居住面积密度	ju zhu mian ji mi du	2
+居住面积系数	ju zhu mian ji xi shu	11
+绿化面积系数	lv hua mian ji xi shu	4
+设计方案的技术经济分析	she ji fang an de ji shu jing ji fen xi	50
+生活福利区设计	sheng huo fu li qu she ji	32
+使用面积系数	shi yong mian ji xi shu	23
+水文地质勘察	shui wen di zhi kan cha	70
+详细规划设计	xiang xi gui hua she ji	43
+有效面积居住系数	you xiao mian ji ju zhu xi shu	10
+有效面积系数	you xiao mian ji xi shu	15

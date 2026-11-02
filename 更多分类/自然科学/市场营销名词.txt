@@ -1,0 +1,99 @@
+# 词库名称: 市场营销名词
+# 词库分类: 理工类
+# 词库描述: 市场营销名词
+# 词条样例: 推销导向、市场营销导向、生态营销观念、社会营销观念、购买习惯
+# 解析词数: 92
+# 解析异常: 0
+
+便利品	bian li pin	52
+差别定价策略	cha bie ding jia ce lue	33
+差别性市场策略	cha bie xing shi chang ce lue	58
+差异定价策略	cha yi ding jia ce lue	32
+差异性市场策略	cha yi xing shi chang ce lue	59
+产品成熟期	chan pin cheng shu qi	42
+产品成长期	chan pin cheng zhang qi	43
+产品导入期	chan pin dao ru qi	44
+产品定位	chan pin ding wei	49
+产品牌子	chan pin pai zi	48
+产品生命周期	chan pin sheng ming zhou qi	45
+产品衰退期	chan pin shuai tui qi	41
+成本加成定价策略	cheng ben jia cheng ding jia ce lue	38
+促销	cu xiao	20
+大市场营销	da shi chang ying xiao	91
+倒推定价策略	dao tui ding jia ce lue	37
+反向定价策略	fan xiang ding jia ce lue	36
+非人员推销	fei ren yuan tui xiao	17
+分档定价策略	fen dang ding jia ce lue	28
+分级定价策略	fen ji ding jia ce lue	29
+分销渠道	fen xiao qu dao	23
+分销渠道策略	fen xiao qu dao ce lue	21
+购买动机	gou mai dong ji	78
+购买习惯	gou mai xi guan	76
+购买心理	gou mai xin li	79
+购买行为	gou mai xing wei	77
+广告	guang gao	12
+广告媒介	guang gao mei jie	9
+广告媒体	guang gao mei ti	10
+广告效果	guang gao xiao guo	8
+行情定价策略	hang qing ding jia ce lue	35
+集中性市场策略	ji zhong xing shi chang ce lue	56
+理解价值定价策略	li jie jia zhi ding jia ce lue	30
+密封递价策略	mi feng di jia ce lue	31
+密集性市场策略	mi ji xing shi chang ce lue	57
+目标市场	mu biao shi chang	63
+目标市场策略	mu biao shi chang ce lue	62
+品牌策略	pin pai ce lue	47
+企业定价策略	qi ye ding jia ce lue	39
+企业定价目标	qi ye ding jia mu biao	40
+企业公共关系	qi ye gong gong guan xi	7
+企业机会	qi ye ji hui	69
+取脂定价策略	qu zhi ding jia ce lue	27
+人员推销	ren yuan tui xiao	18
+商业广告	shang ye guang gao	11
+商业谈判	shang ye tan pan	5
+社会公众	she hui gong zhong	6
+社会营销导向	she hui ying xiao dao xiang	81
+社会营销观念	she hui ying xiao guan nian	82
+渗透定价策略	shen tou ding jia ce lue	26
+生产导向	sheng chan dao xiang	89
+生产观念	sheng chan guan nian	90
+生产者市场	sheng chan zhe shi chang	74
+生态营销导向	sheng tai ying xiao dao xiang	83
+生态营销观念	sheng tai ying xiao guan nian	84
+市场产品	shi chang chan pin	53
+市场定位	shi chang ding wei	55
+市场风险	shi chang feng xian	68
+市场机会	shi chang ji hui	70
+市场竞争策略	shi chang jing zheng ce lue	4
+市场开发策略	shi chang kai fa ce lue	65
+市场潜量	shi chang qian liang	67
+市场细分	shi chang xi fen	64
+市场新产品	shi chang xin chan pin	46
+市场需求	shi chang xu qiu	73
+市场营销	shi chang ying xiao	92
+市场营销导向	shi chang ying xiao dao xiang	85
+市场营销观念	shi chang ying xiao guan nian	86
+市场营销计划	shi chang ying xiao ji hua	2
+市场营销控制	shi chang ying xiao kong zhi	1
+市场营销战略	shi chang ying xiao zhan lue	3
+市场营销组合	shi chang ying xiao zu he	54
+市场占有率	shi chang zhan you lv	66
+随行就市价格策略	sui hang jiu shi jia ge ce lue	34
+特殊品	te shu pin	50
+特殊推销	te shu tui xiao	15
+推销导向	tui xiao dao xiang	87
+推销观念	tui xiao guan nian	88
+无差别性市场策略	wu cha bie xing shi chang ce lue	60
+无差异性市场策略	wu cha yi xing shi chang ce lue	61
+消费者市场	xiao fei zhe shi chang	75
+消费者心理	xiao fei zhe xin li	80
+销售方法	xiao shou fang fa	14
+销售服务	xiao shou fu wu	13
+销售渠道	xiao shou qu dao	22
+销售推广	xiao shou tui guang	19
+心理定价策略	xin li ding jia ce lue	24
+需求层次论	xu qiu ceng ci lun	71
+需求收入弹性	xu qiu shou ru tan xing	72
+选购品	xuan gou pin	51
+营业推广	ying ye tui guang	16
+折扣让价策略	zhe kou rang jia ce lue	25

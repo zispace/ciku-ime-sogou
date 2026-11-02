@@ -1,0 +1,112 @@
+# 词库名称: 电厂化学
+# 词库分类: 理工类
+# 词库描述: 电厂化学专用词库，希望电厂化学的朋友完善她哦！！谢谢！
+# 词条样例: 除盐水箱、混床、聚合铝、絮凝剂、预处理
+# 解析词数: 105
+# 解析异常: 0
+
+饱和蒸汽	bao he zheng qi	40
+超滤	chao lv	90
+超滤提升泵	chao lv ti sheng beng	82
+冲灰水	chong hui shui	18
+储气罐	chu qi guan	73
+出水混浊	chu shui hun zhuo	62
+出水清澈	chu shui qing che	63
+除碳器	chu tan qi	79
+除盐水	chu yan shui	105
+除盐水泵	chu yan shui beng	104
+除盐水箱	chu yan shui xiang	103
+除氧器出口	chu yang qi chu kou	44
+除氧器入口	chu yang qi ru kou	43
+次氯酸钠	ci lv suan na	91
+底阀	di fa	9
+底排	di pai	10
+电除盐	dian chu yan	102
+二次门	er ci men	21
+翻板液位计	fan ban ye wei ji	7
+反渗透	fan shen tou	88
+飞灰	fei hui	35
+飞灰可燃物	fei hui ke ran wu	34
+浮子流量计	fu zi liu liang ji	3
+干燥装置	gan zao zhuang zhi	70
+高温架	gao wen jia	24
+工业水	gong ye shui	19
+工业水泵	gong ye shui beng	67
+工业水箱	gong ye shui xiang	68
+锅炉	guo lu	37
+过滤提升泵	guo lv ti sheng beng	83
+过热蒸汽	guo re zheng qi	39
+含硫量	han liu liang	30
+化学耗氧量	hua xue hao yang liang	57
+缓冲罐	huan chong guan	72
+挥发份	hui fa fen	32
+灰分	hui fen	31
+混床	hun chuang	101
+活性硅	huo xing gui	54
+计量箱	ji liang xiang	48
+给水	ji shui	45
+机械过滤器	ji xie guo lv qi	85
+碱度	jian du	51
+碱罐	jian guan	75
+碱式氯化铝	jian shi lv hua lv	96
+减温减压阀	jian wen jian ya fa	20
+江水	jiang shui	17
+胶体硅	jiao ti gui	55
+聚合铝	ju he lv	95
+聚乙烯丙胺	ju yi xi bing an	93
+可测量硅	ke ce liang gui	53
+空压机	kong ya ji	71
+雷达液位计	lei da ye wei ji	6
+冷却水	leng que shui	23
+冷却塔	leng que ta	16
+联胺	lian an	47
+联胺泵	lian an beng	46
+磷酸盐	lin suan yan	50
+流量计	liu liang ji	5
+露点	lu dian	27
+炉水	lu shui	42
+氯根	lv gen	60
+氯离子	lv li zi	59
+煤粉细度	mei fen xi du	33
+凝点	ning dian	28
+凝结水	ning jie shui	41
+汽轮机油	qi lun ji you	25
+清水泵	qing shui beng	81
+燃点	ran dian	26
+溶液箱	rong ye xiang	49
+入炉煤	ru lu mei	36
+生活水泵	sheng huo shui beng	66
+生活水补水门	sheng huo shui bu shui men	11
+生活水箱	sheng huo shui xiang	69
+水分	shui fen	29
+水质稳定剂	shui zhi wen ding ji	14
+酸罐	suan guan	74
+文丘里流量计	wen qiu li liu liang ji	4
+卧式砂滤器	wo shi sha lv qi	84
+消防水泵	xiao fang shui beng	65
+消防水箱	xiao fang shui xiang	64
+斜管沉淀池	xie guan chen dian chi	87
+絮凝沉淀池	xu ning chen dian chi	86
+絮凝剂	xu ning ji	94
+循环水	xun huan shui	13
+循环水值班员	xun huan shui zhi ban yuan	12
+阳床	yang chuang	99
+阳树脂	yang shu zhi	97
+液位计	ye wei ji	8
+一次门	yi ci men	22
+阴床	yin chuang	100
+阴树脂	yin shu zhi	98
+硬度	ying du	52
+有机物	you ji wu	56
+预处理	yu chu li	89
+余氯	yu lv	58
+再热蒸汽	zai re zheng qi	38
+在线仪表	zai xian yi biao	1
+中和水泵	zhong he shui beng	76
+中和水池	zhong he shui chi	77
+中间水泵	zhong jian shui beng	80
+中间水箱	zhong jian shui xiang	78
+助凝剂	zhu ning ji	92
+转子流量计	zhuan zi liu liang ji	2
+浊度	zhuo du	61
+阻垢剂	zu gou ji	15

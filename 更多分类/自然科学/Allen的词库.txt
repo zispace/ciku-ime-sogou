@@ -1,0 +1,72 @@
+# 词库名称: Allen的词库
+# 词库分类: 理工类
+# 词库描述: 木工机械/玻璃机械专业用于
+# 词条样例: 梳齿榫对接机、脚动、卧式带锯机、带锯机、精密裁板机
+# 解析词数: 65
+# 解析异常: 0
+
+玻璃内外圆磨边机	bo li nei wai yuan mo bian ji	10
+玻璃清洗机	bo li qing xi ji	16
+玻璃异形磨边机	bo li yi xing mo bian ji	11
+玻璃直线磨边机	bo li zhi xian mo bian ji	13
+玻璃直线双边磨边机	bo li zhi xian shuang bian mo bian ji	14
+玻璃直线斜边机	bo li zhi xian xie bian ji	12
+玻璃钻孔机	bo li zuan kong ji	15
+布袋吸尘机	bu dai xi chen ji	19
+布袋吸尘器	bu dai xi chen qi	18
+裁板锯	cai ban ju	54
+大城花园	da cheng hua yuan	3
+带锯机	dai ju ji	57
+单板纵向拼接机	dan ban zong xiang pin jie ji	20
+单面涂胶机	dan mian tu jiao ji	21
+单面压刨	dan mian ya bao	43
+单片	dan pian	46
+单片纵锯机	dan pian zong ju ji	44
+单砂架宽带砂光机	dan sha jia kuan dai sha guang ji	38
+电脑数控	dian nao shu kong	53
+佛山市顺德区伦教	fo shan shi shun de qu lun jiao	7
+高频	gao pin	52
+高速橫截锯机	gao su heng jie ju ji	45
+嘉琦豪庭	jia qi hao ting	4
+脚动	jiao dong	62
+精密	jing mi	56
+精密裁板机	jing mi cai ban ji	55
+宽带砂光机	kuan dai sha guang ji	37
+框架组合机	kuang jia zu he ji	33
+框锯机	kuang ju ji	32
+冷压机	leng ya ji	25
+立式	li shi	36
+立式单轴木工镂铣机	li shi dan zhou mu gong lou xi ji	28
+立式双轴木工镂铣机	li shi shuang zhou mu gong lou xi ji	27
+立式振荡砂光机	li shi zhen dang sha guang ji	35
+廖超强	liao chao qiang	8
+镂铣机	lou xi ji	29
+伦教集约工业区	lun jiao ji yue gong ye qu	2
+磨头	mo tou	9
+木工平刨	mu gong ping bao	42
+木工三排钻	mu gong san pai zuan	31
+拼板机	pin ban ji	51
+气动	qi dong	61
+热压机	re ya ji	26
+梳齿接木机	shu chi jie mu ji	63
+梳齿榫对接机	shu chi sun dui jie ji	65
+梳齿榫开榫机	shu chi sun kai sun ji	64
+双面刨	shuang mian bao	40
+双面涂胶机	shuang mian tu jiao ji	22
+水洗喷漆台	shui xi pen qi tai	23
+四面刨	si mian bao	41
+万能磨刀机	wan neng mo dao ji	24
+万能木工圆锯机	wan neng mu gong yuan ju ji	49
+卧帯式砂布床	wo dai shi sha bu chuang	39
+卧式带锯机	wo shi dai ju ji	58
+线锯机	xian ju ji	48
+新城路	xin cheng lu	6
+摇臂式	yao bi shi	50
+液压	ye ya	60
+液压单板剪切机	ye ya dan ban jian qie ji	30
+液压拼板机	ye ya pin ban ji	34
+液压升降平台	ye ya sheng jiang ping tai	17
+油压	you ya	59
+御景坊	yu jing fang	5
+志洋机械制造有限公司	zhi yang ji xie zhi zao you xian gong si	1
+自动多片纵锯机	zi dong duo pian zong ju ji	47

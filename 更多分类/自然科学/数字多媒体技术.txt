@@ -1,0 +1,63 @@
+# 词库名称: 数字多媒体技术
+# 词库分类: 理工类
+# 词库描述: 音视频压缩编码技术，计算理论 论文ing，视网络状况随时更新，欢迎补充指正
+# 词条样例: 二维离散傅立叶变换、帧内预测、帧间预测、运动补偿、运动估值
+# 解析词数: 56
+# 解析异常: 0
+
+边界探测器	bian jie tan ce qi	23
+残差编码	can cha bian ma	15
+参考帧	can kao zhen	28
+重构帧	chong gou zhen	24
+当前帧	dang qian zhen	48
+对数搜索	dui shu sou suo	37
+二维离散傅立叶变换	er wei li san fu li ye bian huan	55
+二维小波	er wei xiao bo	45
+分线性滤波器	fen xian xing lv bo qi	22
+关键点滤波	guan jian dian lv bo	43
+关键帧	guan jian zhen	29
+继承四边形	ji cheng si bian xing	33
+基于块	ji yu kuai	2
+基于网格	ji yu wang ge	46
+可变长编码	ke bian chang bian ma	47
+空间域	kong jian yu	13
+空域	kong yu	12
+快速整数提升小波变换	kuai su zheng shu ti sheng xiao bo bian huan	32
+块效应	kuai xiao ying	8
+块运动	kuai yun dong	6
+量化步长	liang hua bu chang	30
+菱形算法	ling xing suan fa	38
+鲁棒	lu bang	56
+码率控制	ma lv kong zhi	35
+内积	nei ji	9
+匹配能量	pi pei neng liang	26
+前向预测	qian xiang yu ce	16
+取反	qu fan	27
+去块滤波	qu kuai lv bo	42
+三角网格	san jiao wang ge	7
+熵编码	shang bian ma	44
+时空域	shi kong yu	10
+矢量叉乘	shi liang cha cheng	18
+矢量叉积	shi liang cha ji	17
+时域	shi yu	11
+双射	shuang she	21
+双射性	shuang she xing	20
+外积	wai ji	4
+网格基	wang ge ji	34
+无帧	wu zhen	3
+像素块	xiang su kuai	54
+小波域	xiao bo yu	5
+小数像素	xiao shu xiang su	41
+信息熵冗余	xin xi shang rong yu	49
+星形算法	xing xing suan fa	39
+延拓	yan tuo	31
+阈值	yu zhi	25
+运动补偿	yun dong bu chang	51
+运动估值	yun dong gu zhi	50
+帧间预测	zhen jian yu ce	52
+帧内预测	zhen nei yu ce	53
+整数幂	zheng shu mi	14
+整数小波	zheng shu xiao bo	40
+逐点逐层	zhu dian zhu ceng	19
+子带编码	zi dai bian ma	1
+钻石搜索	zuan shi sou suo	36

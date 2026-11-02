@@ -1,0 +1,80 @@
+# 词库名称: 信息安全类
+# 词库分类: 理工类
+# 词库描述: 信息安全类
+# 词条样例: 安全、黑客、远程溢出、暴露、弱点
+# 解析词数: 73
+# 解析异常: 0
+
+安全	an quan	72
+安全标号	an quan biao hao	15
+安全操作系统	an quan cao zuo xi tong	14
+安全策略	an quan ce lue	13
+安全措施	an quan cuo shi	12
+安全等级	an quan deng ji	11
+安全电子交易	an quan dian zi jiao yi	10
+安全功能评估	an quan gong neng ping gu	9
+安全过滤器	an quan guo lv qi	8
+安全检查	an quan jian cha	7
+安全控制	an quan kong zhi	6
+安全类	an quan lei	5
+安全路由器	an quan lu you qi	4
+安全模型	an quan mo xing	3
+安全内核	an quan nei he	2
+暴露	bao lu	64
+被黑	bei hei	51
+遍历	bian li	43
+测试	ce shi	22
+等级划分	deng ji hua fen	59
+登录	deng lu	32
+方法	fang fa	17
+访谈	fang tan	58
+访问	fang wen	27
+防御	fang yu	54
+风险	feng xian	65
+风险评估	feng xian ping gu	61
+攻击	gong ji	18
+挂马	gua ma	24
+管理	guan li	42
+鬼页	gui ye	69
+函数	han shu	49
+黑客	hei ke	71
+黑页	hei ye	52
+加固	jia gu	26
+监控	jian kong	30
+脚本	jiao ben	48
+解释器	jie shi qi	34
+解析	jie xi	36
+禁用	jin yong	16
+控制	kong zhi	31
+跨站	kua zhan	55
+类型	lei xing	20
+漏洞	lou dong	67
+漏洞信息库	lou dong xin xi ku	1
+密码	mi ma	33
+命令	ming ling	45
+内存地址	nei cun di zhi	35
+培训	pei xun	25
+匹配字段	pi pei zi duan	19
+破解	po jie	53
+权限	quan xian	41
+入侵	ru qin	57
+弱点	ruo dian	63
+沙盒状态	sha he zhuang tai	50
+身份识别	shen fen shi bie	37
+渗透	shen tou	23
+数据	shu ju	21
+网络	wang luo	73
+网站	wang zhan	70
+威胁	wei xie	66
+文件	wen jian	28
+系统	xi tong	39
+线程	xian cheng	44
+限制	xian zhi	29
+修补	xiu bu	62
+虚拟主机	xu ni zhu ji	40
+隐性成本	yin xing cheng ben	38
+远程	yuan cheng	46
+远程溢出	yuan cheng yi chu	68
+执行	zhi xing	47
+注入	zhu ru	56
+资产	zi chan	60

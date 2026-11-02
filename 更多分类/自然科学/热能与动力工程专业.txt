@@ -1,0 +1,68 @@
+# 词库名称: 热能与动力工程专业
+# 词库分类: 理工类
+# 词库描述: 热能与动力工程专业的词汇！
+# 词条样例: 锅筒、动力工程、炉膛、火力发电厂
+# 解析词数: 61
+# 解析异常: 0
+
+饱和蒸汽	bao he zheng qi	24
+背压式	bei ya shi	26
+茶浴锅炉	cha yu guo lu	34
+冲动式	chong dong shi	4
+抽汽式	chou qi shi	25
+传热学	chuan re xue	21
+船用锅炉	chuan yong guo lu	48
+电热锅炉	dian re guo lu	31
+电站锅炉	dian zhan guo lu	49
+动力工程	dong li gong cheng	60
+动力机械	dong li ji xie	19
+二手锅炉	er shou guo lu	33
+发电机	fa dian ji	56
+反动式	fan dong shi	3
+给煤机	gei mei ji	6
+供热式	gong re shi	27
+工业锅炉	gong ye guo lu	50
+锅炉	guo lu	58
+锅炉本体	guo lu ben ti	40
+锅炉给水	guo lu ji shui	18
+过热器	guo re qi	52
+锅筒	guo tong	46
+回热循环	hui re xun huan	30
+火管	huo guan	53
+火力发电厂	huo li fa dian chang	59
+空气预热器	kong qi yu re qi	42
+流体力学	liu ti li xue	20
+炉墙	lu qiang	41
+炉膛	lu tang	47
+煤仓	mei cang	7
+煤场	mei chang	9
+磨煤机	mo mei ji	5
+凝汽式	ning qi shi	28
+汽包	qi bao	55
+汽轮机	qi lun ji	57
+强制循环锅炉	qiang zhi xun huan guo lu	14
+燃煤锅炉	ran mei guo lu	36
+燃气锅炉	ran qi guo lu	32
+燃烧器	ran shao qi	45
+燃油锅炉	ran you guo lu	38
+热电厂	re dian chang	11
+热能	re neng	61
+热能工程	re neng gong cheng	22
+热平衡	re ping heng	12
+热水锅炉	re shui guo lu	54
+上煤设施	shang mei she shi	8
+省煤器	sheng mei qi	43
+双燃料锅炉	shuang ran liao guo lu	37
+水冷壁	shui leng bi	44
+调速保安系统	tiao su bao an xi tong	1
+推力轴承	tui li zhou cheng	2
+卸煤设施	xie mei she shi	10
+旋风分离器	xuan feng fen li qi	23
+再热器	zai re qi	51
+再热循环	zai re xun huan	29
+蒸汽参数	zheng qi can shu	13
+直流锅炉	zhi liu guo lu	15
+专用锅炉	zhuan yong guo lu	39
+转子轴向推力	zhuan zi zhou xiang tui li	0
+自动调节系统	zi dong tiao jie xi tong	17
+自然循环锅炉	zi ran xun huan guo lu	16

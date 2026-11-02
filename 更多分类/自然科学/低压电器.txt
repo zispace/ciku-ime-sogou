@@ -1,0 +1,76 @@
+# 词库名称: 低压电器
+# 词库分类: 理工类
+# 词库描述: 低压电器常用术语
+# 词条样例: 配电电器、定时限、万能式断路器、塑料外壳式断路器、断路器
+# 解析词数: 69
+# 解析异常: 0
+
+操作机构	cao zuo ji gou	26
+长延时保护	chang yan shi bao hu	48
+超程	chao cheng	23
+冲击耐压	chong ji nai ya	16
+抽屉式断路器	chou ti shi duan lu qi	4
+储能	chu neng	1
+触头系统	chu tou xi tong	27
+低压电器	di ya dian qi	69
+电磁铁	dian ci tie	30
+电磁系统	dian ci xi tong	29
+电气间隙	dian qi jian xi	25
+电寿命	dian shou ming	6
+定时限	ding shi xian	64
+短路电流	duan lu dian liu	19
+断路器	duan lu qi	51
+断相	duan xiang	34
+短延时保护	duan yan shi bao hu	47
+额定电流	e ding dian liu	20
+反时限	fan shi xian	63
+分断能力	fen duan neng li	45
+分断时间	fen duan shi jian	15
+分励脱扣器	fen li tuo kou qi	38
+复位	fu wei	61
+辅助电源	fu zhu dian yuan	10
+隔离开关	ge li kai guan	55
+工频耐压	gong pin nai ya	17
+过载电流	guo zai dian liu	18
+继电器	ji dian qi	50
+机械寿命	ji xie shou ming	7
+接触器	jie chu qi	54
+接地保护	jie di bao hu	44
+接近开关	jie jin kai guan	32
+接通能力	jie tong neng li	9
+开关设备	kai guan she bei	66
+空心互感器	kong xin hu gan qi	40
+控制电器	kong zhi dian qi	67
+控制器	kong zhi qi	36
+控制设备	kong zhi she bei	65
+冷态	leng tai	12
+漏电保护	lou dian bao hu	42
+灭弧室	mie hu shi	5
+灭弧系统	mie hu xi tong	28
+爬电距离	pa dian ju li	24
+配电电器	pei dian dian qi	68
+欠压脱扣器	qian ya tuo kou qi	39
+燃弧时间	ran hu shi jian	14
+热继电器	re ji dian qi	33
+热态	re tai	11
+熔断器	rong duan qi	56
+剩余电流	sheng yu dian liu	53
+双电源	shuang dian yuan	37
+瞬时保护	shun shi bao hu	46
+速饱和互感器	su bao he hu gan qi	41
+塑料外壳式断路器	su liao wai ke shi duan lu qi	59
+通断能力	tong duan neng li	8
+脱扣机构	tuo kou ji gou	2
+万能式断路器	wan neng shi duan lu qi	60
+微动开关	wei dong kai guan	31
+温升	wen sheng	13
+选择性保护	xuan ze xing bao hu	3
+预期峰值电流	yu qi feng zhi dian liu	21
+预期接通电流	yu qi jie tong dian liu	22
+真空断路器	zhen kong duan lu qi	57
+智能控制器	zhi neng kong zhi qi	35
+智能脱扣器	zhi neng tuo kou qi	49
+终端电器	zhong duan dian qi	58
+中性线保护	zhong xing xian bao hu	43
+转换开关	zhuan huan kai guan	52
+自由脱扣	zi you tuo kou	62

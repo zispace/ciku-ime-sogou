@@ -1,0 +1,93 @@
+# 词库名称: 水利工程常用词
+# 词库分类: 理工类
+# 词库描述: 水利工程中的常用词
+# 词条样例: 闸室、消力池、泵站、引水洞
+# 解析词数: 86
+# 解析异常: 0
+
+坝顶高程	ba ding gao cheng	46
+坝顶路面	ba ding lu mian	1
+坝坡	ba po	51
+坝轴线	ba zhou xian	52
+泵站	beng zhan	73
+厂房	chang fang	72
+城市防洪工程	cheng shi fang hong gong cheng	59
+出渣	chu zha	15
+大坝	da ba	61
+底流消能	di liu xiao neng	77
+蝶阀	die fa	27
+斗渠	dou qu	65
+盾构	dun gou	3
+防洪墙	fang hong qiang	60
+防洪效益	fang hong xiao yi	39
+放浪墙	fang lang qiang	2
+扶臂式挡土墙	fu bi shi dang tu qiang	56
+副厂房	fu chang fang	9
+干砌石	gan qi shi	75
+干渠	gan qu	67
+干线	gan xian	63
+工作闸门	gong zuo zha men	18
+固结灌浆	gu jie guan jiang	37
+衡重式挡土墙	heng zhong shi dang tu qiang	55
+后址	hou zhi	53
+换路间	huan lu jian	8
+回填灌浆	hui tian guan jiang	36
+检查井	jian cha jing	29
+检修阀井	jian xiu fa jing	28
+检修闸门	jian xiu zha men	17
+浆砌石	jiang qi shi	76
+校核洪水位	jiao he hong shui wei	41
+校核水位高程	jiao he shui wei gao cheng	44
+交通桥	jiao tong qiao	82
+进尺	jin chi	22
+进人孔	jin ren kong	26
+进水池	jin shui chi	80
+掘进机	jue jin ji	16
+开挖线	kai wa xian	49
+空气阀	kong qi fa	34
+空气阀井	kong qi fa jing	33
+拦污栅	lan wu shan	13
+流量计	liu liang ji	7
+流量计井	liu liang ji jing	6
+马道	ma dao	50
+面板堆石坝	mian ban dui shi ba	85
+牛腿	niu tui	83
+农渠	nong qu	64
+排水阀	pai shui fa	32
+排水阀井	pai shui fa jing	31
+启闭机	qi bi ji	69
+前址	qian zhi	54
+设计洪水位	she ji hong shui wei	42
+设计水位高程	she ji shui wei gao cheng	45
+石方开挖	shi fang kai wa	47
+施工支洞	shi gong zhi dong	25
+湿井	shi jing	30
+输水洞	shu shui dong	71
+输水管线	shu shui guan xian	68
+碎石垫层	sui shi dian ceng	35
+调流解压阀	tiao liu jie ya fa	5
+挑流消能	tiao liu xiao neng	78
+通风竖井	tong feng shu jing	12
+土坝	tu ba	84
+土方开挖	tu fang kai wa	48
+帷幕灌浆	wei mu guan jiang	38
+消力池	xiao li chi	79
+泄槽	xie cao	81
+悬臂式挡土墙	xuan bi shi dang tu qiang	57
+溢洪道	yi hong dao	86
+溢流坝	yi liu ba	40
+引水洞	yin shui dong	70
+硬岩掘进机	ying yan jue jin ji	4
+闸门井	zha men jing	14
+闸室	zha shi	74
+镇墩	zhen dun	19
+正常高水位	zheng chang gao shui wei	43
+支墩	zhi dun	20
+支渠	zhi qu	66
+支线	zhi xian	62
+重力式挡土墙	zhong li shi dang tu qiang	58
+主厂房	zhu chang fang	10
+转向弯头	zhuan xiang wan tou	21
+钻爆	zuan bao	23
+钻爆法施工	zuan bao fa shi gong	24
+作业面	zuo ye mian	11

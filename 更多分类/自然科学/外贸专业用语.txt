@@ -1,0 +1,123 @@
+# 词库名称: 外贸专业用语
+# 词库分类: 理工类
+# 词库描述: 外贸出口专业用语
+# 词条样例: 转下、先付款后交单、载重吨、联合运输单据、船边交货价
+# 解析词数: 116
+# 解析异常: 0
+
+按习惯速度装卸	an xi guan su du zhuang xie	55
+板条箱	ban tiao xiang	54
+包括理舱费在内的船上交货价	bao kuo li cang fei zai nei de chuan shang jiao huo jia	24
+保税货物	bao shui huo wu	100
+保险费加运费价格	bao xian fei jia yun fei jia ge	83
+保险凭证	bao xian ping zheng	86
+不计免赔率	bu ji mian pei lv	14
+差额	cha e	115
+差异	cha yi	64
+产地证明书	chan di zheng ming shu	63
+成本加保费	cheng ben jia bao fei	108
+成本加运费价格	cheng ben jia yun fei jia ge	92
+承兑后若干天	cheng dui hou ruo gan tian	78
+承兑交单	cheng dui jiao dan	80
+承运人不负担装入货车费	cheng yun ren bu fu dan zhuang ru huo che fei	28
+出口申报单	chu kou shen bao dan	48
+船边交货价	chuan bian jiao huo jia	40
+船舶互撞条款	chuan bo hu zhuang tiao kuan	113
+船方不负担装船费	chuan fang bu fu dan zhuang chuan fei	30
+船方不负担装卸费及理舱费	chuan fang bu fu dan zhuang xie fei ji li cang fei	29
+船公司	chuan gong si	116
+错漏当查	cuo lou dang cha	43
+错漏当改	cuo lou dang gai	42
+错误当查	cuo wu dang cha	47
+错误当改	cuo wu dang gai	46
+单独海损	dan du hai sun	8
+淡水损失	dan shui sun shi	17
+订货时付款	ding huo shi fu kuan	77
+恶劣气候损坏	e lie qi hou sun huai	18
+非整装箱货	fei zheng zhuang xiang huo	65524
+分损不赔	fen sun bu pei	41
+附单据	fu dan ju	61
+付款交单	fu kuan jiao dan	112
+附证件	fu zheng jian	60
+跟单汇单	gen dan hui dan	75
+共同海损	gong tong hai sun	27
+共同海损不赔	gong tong hai sun bu pei	31
+共同海损分摊额	gong tong hai sun fen tan e	88
+公元前	gong yuan qian	110
+钩损	gou sun	22
+光票	guang piao	103
+国际公路货物运输条约	guo ji gong lu huo wu yun shu tiao yue	71
+国际海事委员会	guo ji hai shi wei yuan hui	69
+海区扩展条款	hai qu kuo zhan tiao kuan	12
+海上运输货物保险条款	hai shang yun shu huo wu bao xian tiao kuan	11
+海水损失	hai shui sun shi	65529
+海洋运输货物条款	hai yang yun shu huo wu tiao kuan	7
+海运运输提单	hai yun yun shu ti dan	9
+汇票	hui piao	102
+火车上交货价	huo che shang jiao huo jia	25
+货运站	huo yun zhan	90
+火灾保险单	huo zai bao xian dan	23
+集装箱编号场	ji zhuang xiang bian hao chang	10
+集装箱堆场	ji zhuang xiang dui chang	44
+集装箱中转站	ji zhuang xiang zhong zhuan zhan	91
+集装箱装箱单	ji zhuang xiang zhuang xiang dan	74
+见票后若干天付款	jian piao hou ruo gan tian fu kuan	56
+仅保战争险	jin bao zhan zheng xian	2
+金衡盎司	jin heng ang si	6
+空舱费	kong cang fei	70
+立方英尺	li fang ying chi	94
+联合运输单据	lian he yun shu dan ju	51
+联合运输经营人	lian he yun shu jing ying ren	49
+联合运输提单	lian he yun shu ti dan	50
+领事发票	ling shi fa piao	85
+领事签证	ling shi qian zheng	84
+领事签证发票	ling shi qian zheng fa piao	62
+伦敦协会保险条款	lun dun xie hui bao xian tiao kuan	15
+码头交货	ma tou jiao huo	76
+码头内运输车	ma tou nei yun shu che	13
+免赔率	mian pei lv	36
+目的地	mu di di	72
+目的港	mu di gang	73
+欧洲共同体	ou zhou gong tong ti	45
+抛弃或落水损失	pao qi huo luo shui sun shi	16
+碰撞条款	peng zhuang tiao kuan	5
+琵琶桶	pi pa tong	114
+平安险	ping an xian	19
+平板车装运集装箱	ping ban che zhuang yun ji zhuang xiang	65533
+蒲式耳	pu shi er	87
+上好可销品质	shang hao ke xiao pin zhi	26
+商会	shang hui	99
+商品目录	shang pin mu lu	104
+渗漏及破碎	shen lou ji po sui	65523
+誊本	teng ben	53
+提单	ti dan	96
+贴现票据	tie xian piao ju	105
+托收单据	tuo shou dan ju	111
+无限制性的转船	wu xian zhi xing de zhuan chuan	1
+先付款后交单	xian fu kuan hou jiao dan	101
+新集装箱运输	xin ji zhuang xiang yun shu	66
+信托收据	xin tuo shou ju	4
+银行汇票	yin hang hui piao	106
+银行业务	yin hang ye wu	98
+佣金价格	yong jin jia ge	82
+油损	you sun	21
+预保单	yu bao dan	67
+预计交货时间	yu ji jiao huo shi jian	37
+预计开装时间	yu ji kai zhuang shi jian	39
+预计离港时间	yu ji li gang shi jian	38
+预计卸完时间	yu ji xie wan shi jian	35
+预计装完时间	yu ji zhuang wan shi jian	34
+约克安特卫普规则	yue ke an te wei pu gui ze	0
+运费价	yun fei jia	107
+运费加汇费的价格	yun fei jia hui fei de jia ge	81
+运费加利息的价格	yun fei jia li xi de jia ge	79
+载重吨	zai zhong dun	52
+暂保单	zan bao dan	68
+战争险	zhan zheng xian	3
+战争险不保条款	zhan zheng xian bu bao tiao kuan	33
+证明书	zheng ming shu	95
+直达港口	zhi da gang kou	58
+中国商品检验局	zhong guo shang pin jian yan ju	97
+转下	zhuan xia	109
+总括保险单	zong kuo bao xian dan	20
+租船契约	zu chuan qi yue	57

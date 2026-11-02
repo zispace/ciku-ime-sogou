@@ -1,0 +1,109 @@
+# 词库名称: 船 。 . . . . . . . .独木舟 航母
+# 词库分类: 理工类
+# 词库描述: 有空加个新词 大大哥 qq 2405168
+# 词条样例: 独木舟和、重要的一步、依据一定的、处于领先地位、现代化发展
+# 解析词数: 102
+# 解析异常: 0
+
+把原木凿空	ba yuan mu zao kong	75
+比筏	bi fa	57
+避免触礁	bi mian chu jiao	30
+并利用	bing li yong	79
+并有了	bing you le	31
+沉没的	chen mo de	29
+除桨外	chu jiang wai	41
+出现了	chu xian le	8
+处于领先地位	chu yu ling xian di wei	13
+船的	chuan de	99
+船的雏形	chuan de chu xing	50
+船开始向	chuan kai shi xiang	5
+船普遍使用	chuan pu bian shi yong	33
+船上	chuan shang	42
+船是	chuan shi	102
+从而想到了	cong er xiang dao le	85
+大型船舶	da xing chuan bo	25
+大型化	da xing hua	4
+代替橹	dai ti lu	36
+但在船舶	dan zai chuan bo	67
+的车船	de che chuan	34
+的船舶	de chuan bo	18
+的国家之一	de guo jia zhi yi	80
+独木舟	du mu zhou	81
+独木舟和	du mu zhou he	78
+独木舟就是	du mu zhou jiu shi	76
+独木舟需要	du mu zhou xu yao	63
+发明了	fa ming le	38
+帆的	fan de	26
+隔水舱	ge shui cang	28
+更为进步	geng wei jin bu	43
+工艺过程	gong yi guo cheng	60
+还出现了	hai chu xian le	27
+还有锚	hai you mao	40
+汉代的	han dai de	45
+航海造船	hang hai zao chuan	16
+极其缓慢	ji qi huan man	68
+技术的进步	ji shu de jin bu	15
+技术发展史	ji shu fa zhan shi	66
+桨渡海	jiang du hai	77
+桨划行	jiang hua xing	35
+较大的	jiao da de	87
+较先进的生产工具	jiao xian jin de sheng chan gong ju	62
+进化过程	jin hua guo cheng	69
+具备了	ju bei le	51
+可能就是	ke neng jiu shi	92
+来制造	lai zhi zao	59
+李皋	li gao	39
+利用车轮	li yong che lun	37
+罗盘针	luo pan zhen	32
+名船	ming chuan	2
+木板船	mu ban chuan	46
+木头上	mu tou shang	86
+欧洲出现了	ou zhou chu xian le	12
+欧洲又	ou zhou you	9
+漂浮的	piao fu de	88
+其本身的技术	qi ben shen de ji shu	55
+骑到水中	qi dao shui zhong	89
+起源国	qi yuan guo	98
+却迈出了	que mai chu le	65
+人类已在	ren lei yi zai	95
+人们试着	ren men shi zhe	90
+人坐在上面的	ren zuo zai shang mian de	74
+商代已造出	shang dai yi zao chu	48
+尚无定论	shang wu ding lun	97
+适航性	shi hang xing	20
+世纪初	shi ji chu	10
+世纪中叶	shi ji zhong ye	6
+世界上最大	shi jie shang zui da	22
+世界上最早	shi jie shang zui zao	83
+世界上最早的船	shi jie shang zui zao de chuan	93
+是由筏	shi you fa	72
+水路主要	shui lu zhu yao	101
+水上活动	shui shang huo dong	94
+虽然这种	sui ran zhe zhong	70
+它已经	ta yi jing	52
+泰坦尼克号	tai tan ni ke hao	1
+铁船	tie chuan	7
+现代化发展	xian dai hua fa zhan	3
+先进得多	xian jin de duo	53
+演变而来的	yan bian er lai de	71
+要难的多	yao nan de duo	56
+也比筏	ye bi fa	54
+已成为	yi cheng wei	23
+一根木头	yi gen mu tou	91
+依据一定的	yi ju yi ding de	61
+有舱的	you cang de	47
+运输工具	yun shu gong ju	100
+在国际上	zai guo ji shang	14
+在中国	zai zhong guo	49
+造船技术	zao chuan ji shu	44
+早在公元前	zao zai gong yuan qian	96
+蒸汽船	zheng qi chuan	11
+制造出	zhi zao chu	82
+制造技术	zhi zao ji shu	58
+中国的帆船	zhong guo de fan chuan	24
+中国古代	zhong guo gu dai	17
+中国是	zhong guo shi	84
+重要的一步	zhong yao de yi bu	64
+最简单的船	zui jian dan de chuan	73
+最牢固	zui lao gu	21
+最优越	zui you yue	19

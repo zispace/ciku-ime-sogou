@@ -1,0 +1,79 @@
+# 词库名称: 经济科学体系与方法
+# 词库分类: 理工类
+# 词库描述: 经济科学体系与方法
+# 词条样例: 国土经济学、生态经济学、海洋经济学、产业经济学、非平衡系统经济学
+# 解析词数: 72
+# 解析异常: 0
+
+比较方法	bi jiao fang fa	5
+比较经济学	bi jiao jing ji xue	41
+比较静态分析	bi jiao jing tai fen xi	20
+辩证分析法	bian zheng fen xi fa	30
+产业经济学	chan ye jing ji xue	55
+城市经济学	cheng shi jing ji xue	65
+抽象法	chou xiang fa	29
+存量分析	cun liang fen xi	16
+动态分析	dong tai fen xi	19
+动态经济学	dong tai jing ji xue	31
+短缺经济学	duan que jing ji xue	42
+发展经济学	fa zhan jing ji xue	45
+非均衡分析	fei jun heng fen xi	13
+非平衡系统经济学	fei ping heng xi tong jing ji xue	54
+非确定性方法	fei que ding xing fang fa	8
+非生产领域经济学	fei sheng chan ling yu jing ji xue	53
+非线性方法	fei xian xing fang fa	9
+分析法	fen xi fa	27
+福利经济学	fu li jing ji xue	44
+服务经济学	fu wu jing ji xue	49
+个量分析	ge liang fen xi	12
+管理经济学	guan li jing ji xue	60
+规范分析	gui fan fen xi	23
+规范经济学	gui fan jing ji xue	34
+归纳法	gui na fa	25
+国际经济学	guo ji jing ji xue	67
+国土经济学	guo tu jing ji xue	66
+海洋经济学	hai yang jing ji xue	61
+黑箱方法	hei xiang fang fa	6
+宏观经济学	hong guan jing ji xue	36
+环境经济学	huan jing jing ji xue	63
+计划经济学	ji hua jing ji xue	69
+技术经济学	ji shu jing ji xue	56
+假说演绎方法	jia shuo yan yi fang fa	3
+家庭经济学	jia ting jing ji xue	39
+教育经济学	jiao yu jing ji xue	48
+经济计量学	jing ji ji liang xue	59
+经济控制论	jing ji kong zhi lun	57
+经济学	jing ji xue	72
+静态分析	jing tai fen xi	21
+静态经济学	jing tai jing ji xue	32
+均衡分析	jun heng fen xi	14
+跨学科方法	kua xue ke fang fa	1
+劳动经济学	lao dong jing ji xue	52
+理论经济学	li lun jing ji xue	38
+历史逻辑的方法	li shi luo ji de fang fa	26
+理想化方法	li xiang hua fang fa	4
+流量分析	liu liang fen xi	15
+旅游经济学	lv you jing ji xue	47
+人口经济学	ren kou jing ji xue	64
+生产力经济学	sheng chan li jing ji xue	70
+生态经济学	sheng tai jing ji xue	62
+市场学	shi chang xue	50
+世界经济学	shi jie jing ji xue	68
+实证分析	shi zheng fen xi	22
+实证经济学	shi zheng jing ji xue	33
+数理经济学	shu li jing ji xue	58
+数量分析法	shu liang fen xi fa	17
+微观经济学	wei guan jing ji xue	35
+系统论方法	xi tong lun fang fa	7
+线性方法	xian xing fang fa	10
+消费经济学	xiao fei jing ji xue	51
+信息经济学	xin xi jing ji xue	40
+形式化方法	xing shi hua fang fa	2
+演绎法	yan yi fa	24
+应用经济学	ying yong jing ji xue	37
+增长经济学	zeng zhang jing ji xue	46
+政治经济学	zheng zhi jing ji xue	71
+制度经济学	zhi du jing ji xue	43
+综合法	zong he fa	28
+总量分析	zong liang fen xi	11
+最优分析	zui you fen xi	18

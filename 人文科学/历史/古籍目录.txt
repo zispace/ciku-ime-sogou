@@ -1,0 +1,13 @@
+# 词库名称: 古籍目录
+# 词库分类: 历史名人
+# 词库描述: 古代典籍名称
+# 词条样例: 春秋左传正义、礼记正义、毛诗正义、四库全书总目、尚书正义
+# 解析词数: 6
+# 解析异常: 0
+
+春秋左传正义	chun qiu zuo zhuan zheng yi	1
+礼记正义	li ji zheng yi	3
+毛诗正义	mao shi zheng yi	4
+尚书正义	shang shu zheng yi	2
+四库全书总目	si ku quan shu zong mu	6
+周易正义	zhou yi zheng yi	5

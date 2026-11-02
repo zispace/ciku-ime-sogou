@@ -1,0 +1,12 @@
+# 词库名称: 易学术数
+# 词库分类: 中国古代史
+# 词库描述: 太乙,六壬,奇门,四柱,八字
+# 词条样例: 河图洛书、奇门遁甲、十二神将、五行生克、旺相休囚死
+# 解析词数: 5
+# 解析异常: 0
+
+河图洛书	he tu luo shu	5
+奇门遁甲	qi men dun jia	4
+十二神将	shi er shen jiang	3
+旺相休囚死	wang xiang xiu qiu si	1
+五行生克	wu xing sheng ke	2

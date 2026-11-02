@@ -1,0 +1,39 @@
+# 词库名称: 三国词条
+# 词库分类: 中国古代史
+# 词库描述: 三国时期人名、地名、事件名
+# 词条样例: 杨大眼、吴起、李斯、高长恭兰陵王、蒙恬
+# 解析词数: 32
+# 解析异常: 0
+
+白起	bai qi	2
+鲍叔牙	bao shu ya	28
+陈庆之	chen qing zhi	7
+范增	fan zeng	26
+高长恭兰陵王	gao chang gong lan ling wang	16
+管夷吾管仲	guan yi wu guan zhong	6
+韩信	han xin	3
+霍去病	huo qu bing	30
+孔丘孔子	kong qiu kong zi	32
+李勣徐茂公	li ji xu mao gong	27
+李斯	li si	21
+蔺相如	lin xiang ru	13
+刘邦	liu bang	11
+吕尚姜子牙	lv shang jiang zi ya	12
+蒙恬	meng tian	14
+彭越	peng yue	25
+秦良玉	qin liang yu	20
+秦琼	qin qiong	17
+孙膑	sun bin	18
+王翦	wang jian	29
+吴起	wu qi	22
+项籍项羽	xiang ji xiang yu	10
+萧何	xiao he	15
+杨大眼	yang da yan	24
+英布	ying bu	19
+嬴政秦始皇	ying zheng qin shi huang	4
+尉迟恭	yu chi gong	9
+岳飞	yue fei	31
+乐毅	yue yi	5
+张良	zhang liang	8
+张仪	zhang yi	23
+郑成功	zheng cheng gong	1

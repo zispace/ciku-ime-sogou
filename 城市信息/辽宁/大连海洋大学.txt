@@ -1,0 +1,12 @@
+# 词库名称: 大连海洋大学
+# 词库分类: 单位机构名
+# 词库描述: 亲爱的海大学子，让我们一起创建属于海大的专有词库吧~~~
+# 词条样例: 獐子岛教学楼、西尖山、文夫图书馆、实验楼、外国语学院
+# 解析词数: 5
+# 解析异常: 0
+
+实验楼	shi yan lou	2
+外国语学院	wai guo yu xue yuan	1
+文夫图书馆	wen fu tu shu guan	3
+西尖山	xi jian shan	4
+獐子岛教学楼	zhang zi dao jiao xue lou	5

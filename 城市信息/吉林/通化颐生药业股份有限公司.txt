@@ -1,0 +1,12 @@
+# 词库名称: 通化颐生药业股份有限公司
+# 词库分类: 单位机构名
+# 词库描述: 因为我司，颐生俩个字很多客户说在拼音找的费劲不太好找需要建立词组
+# 词条样例: 通化颐生、通化颐生药业股份有限公司、通化颐生药业、颐生、颐生药业
+# 解析词数: 5
+# 解析异常: 0
+
+通化颐生	tong hua yi sheng	5
+通化颐生药业	tong hua yi sheng yao ye	3
+通化颐生药业股份有限公司	tong hua yi sheng yao ye gu fen you xian gong si	4
+颐生	yi sheng	2
+颐生药业	yi sheng yao ye	1

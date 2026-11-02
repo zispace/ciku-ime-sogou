@@ -1,0 +1,14 @@
+# 词库名称: 大连工业大学
+# 词库分类: 单位机构名
+# 词库描述: 大连工业大学
+# 词条样例: 西门、新兴食堂、玉山、综合楼、新型
+# 解析词数: 7
+# 解析异常: 0
+
+东山食堂	dong shan shi tang	1
+图书馆	tu shu guan	5
+西门	xi men	7
+新型	xin xing	3
+新兴食堂	xin xing shi tang	2
+玉山	yu shan	4
+综合楼	zong he lou	6

@@ -1,0 +1,13 @@
+# 词库名称: 合众荣生
+# 词库分类: 饮食
+# 词库描述: 合众荣生，国内最具潜力的婴幼儿营养品品牌。
+# 词条样例: 合众荣生品牌、合众荣生、合众荣生乳钙、合众荣生鳕鱼肝油、合众荣生营养品
+# 解析词数: 6
+# 解析异常: 0
+
+合众荣生	he zhong rong sheng	6
+合众荣生地产	he zhong rong sheng di chan	3
+合众荣生品牌	he zhong rong sheng pin pai	2
+合众荣生乳钙	he zhong rong sheng ru gai	5
+合众荣生鳕鱼肝油	he zhong rong sheng xue yu gan you	4
+合众荣生营养品	he zhong rong sheng ying yang pin	1

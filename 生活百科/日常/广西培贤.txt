@@ -1,0 +1,13 @@
+# 词库名称: 广西培贤
+# 词库分类: 日常
+# 词库描述: 平时打字太麻烦了，创建个词库方便点
+# 词条样例: 广西培贤国际职业学院、培贤学院、国际、学院、培贤
+# 解析词数: 6
+# 解析异常: 0
+
+广西培贤	guang xi pei xian	1
+广西培贤国际职业学院	guang xi pei xian guo ji zhi ye xue yuan	3
+国际	guo ji	5
+培贤	pei xian	6
+培贤学院	pei xian xue yuan	2
+学院	xue yuan	4

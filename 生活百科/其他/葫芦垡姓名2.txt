@@ -1,0 +1,61 @@
+# 词库名称: 葫芦垡姓名2
+# 词库分类: 其他
+# 词库描述: 葫芦垡
+# 词条样例: 段思彤、谭雅文、徐章豪、龚梓鲁、安梓瑄
+# 解析词数: 54
+# 解析异常: 0
+
+安梓瑄	an zi xuan	37
+代昕宇	dai xin yu	54
+段嘉琳	duan jia lin	36
+段棋硕	duan qi shuo	35
+段思彤	duan si tong	53
+段艺瑶	duan yi yao	52
+范梓辰	fan zi chen	51
+方觊瑄	fang ji xuan	50
+高玮泽	gao wei ze	34
+龚梓鲁	gong zi lu	38
+贾静怡	jia jing yi	49
+李敬涵	li jing han	48
+李明宇	li ming yu	33
+李睿汐	li rui xi	8
+李睿哲	li rui zhe	40
+李思远	li si yuan	32
+李宥彤	li you tong	31
+李正昊	li zheng hao	30
+李智博	li zhi bo	47
+梁家辉	liang jia hui	29
+刘佳明	liu jia ming	28
+刘锦曦	liu jin xi	27
+刘思彤	liu si tong	26
+刘婉秋	liu wan qiu	7
+刘忻妍	liu xin yan	25
+刘欣宇	liu xin yu	24
+刘修丞	liu xiu cheng	23
+刘梓珺	liu zi jun	6
+刘梓萱	liu zi xuan	5
+祁莫琳	qi mo lin	22
+孙涵硕	sun han shuo	4
+孙祎辰	sun yi chen	3
+孙梓鑫	sun zi xin	21
+台梓彤	tai zi tong	20
+谭雅文	tan ya wen	46
+唐馨语	tang xin yu	45
+王安聆	wang an ling	19
+王安晟	wang an sheng	18
+王启源	wang qi yuan	17
+王守望	wang shou wang	2
+王小北	wang xiao bei	16
+王馨玲	wang xin ling	39
+王新雨	wang xin yu	44
+王懿轩	wang yi xuan	43
+王云	wang yun	15
+魏一航	wei yi hang	14
+谢颂秉辰	xie song bing chen	13
+辛宇航	xin yu hang	12
+熊芯悦	xiong xin yue	11
+徐章豪	xu zhang hao	42
+于梓杭	yu zi hang	10
+袁思琪	yuan si qi	9
+张嘉桐	zhang jia tong	41
+张酉东	zhang you dong	1

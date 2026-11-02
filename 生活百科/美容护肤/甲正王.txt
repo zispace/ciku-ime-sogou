@@ -1,0 +1,13 @@
+# 词库名称: 甲正王
+# 词库分类: 美容护肤
+# 词库描述: 该“甲正王”是止汗露
+# 词条样例: 甲正王清足液、甲正王厂家店、甲正王、甲正王除臭液、甲正王厂家
+# 解析词数: 6
+# 解析异常: 0
+
+甲正王	jia zheng wang	6
+甲正王厂家	jia zheng wang chang jia	3
+甲正王厂家店	jia zheng wang chang jia dian	2
+甲正王除臭液	jia zheng wang chu chou ye	5
+甲正王官网	jia zheng wang guan wang	4
+甲正王清足液	jia zheng wang qing zu ye	1

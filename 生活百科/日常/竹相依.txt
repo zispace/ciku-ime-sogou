@@ -1,0 +1,12 @@
+# 词库名称: 竹相依
+# 词库分类: 日常
+# 词库描述: 竹纤维原浆纸巾
+# 词条样例: 竹纤维、原色纸巾、原浆纸巾、竹纤维纸巾、竹相依
+# 解析词数: 5
+# 解析异常: 0
+
+原浆纸巾	yuan jiang zhi jin	3
+原色纸巾	yuan se zhi jin	4
+竹纤维	zhu xian wei	5
+竹纤维纸巾	zhu xian wei zhi jin	2
+竹相依	zhu xiang yi	1

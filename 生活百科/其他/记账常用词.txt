@@ -1,0 +1,15 @@
+# 词库名称: 记账常用词
+# 词库分类: 其他
+# 词库描述: 记账常用词
+# 词条样例: 支出、收入、借款、应付、应收
+# 解析词数: 8
+# 解析异常: 0
+
+报销	bao xiao	5
+还款	huan kuan	4
+借款	jie kuan	3
+收入	shou ru	7
+应付	ying fu	2
+应收	ying shou	1
+支出	zhi chu	8
+转账	zhuan zhang	6

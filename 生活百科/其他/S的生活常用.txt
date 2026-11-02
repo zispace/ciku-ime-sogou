@@ -1,0 +1,44 @@
+# 词库名称: S的生活常用
+# 词库分类: 其他
+# 词库描述: S的生活常用
+# 词条样例: 还没去用、去用、花了多少、宣传册、失能
+# 解析词数: 37
+# 解析异常: 0
+
+补下	bu xia	4
+踩水	cai shui	26
+长护险	chang hu xian	31
+代办人	dai ban ren	1
+发我	fa wo	3
+非常开心	fei chang kai xin	22
+搞快点	gao kuai dian	34
+搞什么呢	gao shen me ne	33
+锅锅	guo guo	19
+还没去用	hai mei qu yong	30
+好爱	hao ai	13
+护理员证	hu li yuan zheng	20
+花了多少	hua le duo shao	25
+几对几	ji dui ji	9
+减脂	jian zhi	27
+看下泳池	kan xia yong chi	7
+可以吗	ke yi ma	6
+练死	lian si	16
+没忍住	mei ren zhu	14
+去用	qu yong	29
+失能	shi neng	23
+是在看	shi zai kan	28
+手签	shou qian	2
+太累	tai lei	17
+太累啦	tai lei la	18
+碳水	tan shui	12
+晚上来	wan shang lai	8
+我好想你	wo hao xiang ni	35
+我考虑考虑	wo kao lv kao lv	32
+我了	wo le	15
+我喜欢你	wo xi huan ni	36
+宣传册	xuan chuan ce	24
+有几项	you ji xiang	5
+游泳课	you yong ke	10
+在干嘛	zai gan ma	37
+住房	zhu fang	21
+自评表	zi ping biao	11

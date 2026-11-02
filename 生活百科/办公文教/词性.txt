@@ -1,0 +1,41 @@
+# 词库名称: 词性
+# 词库分类: 办公文教
+# 词库描述: 报名
+# 词条样例: 郭恩明、韩一苒、刘峻孜、刘明阳、娄婧艺、宋雨轩
+# 解析词数: 34
+# 解析异常: 0
+
+杜厚德	du hou de	34
+高千贺	gao qian he	33
+高琬懿	gao wan yi	32
+高源	gao yuan	31
+郭恩明	guo en ming	30
+韩一苒	han yi ran	29
+何锦鹏	he jin peng	28
+李怡嘉	li yi jia	27
+刘家豪	liu jia hao	26
+刘峻孜	liu jun zi	25
+刘明阳	liu ming yang	24
+刘钰涵	liu yu han	23
+娄婧艺	lou jing yi	22
+马平川	ma ping chuan	21
+马梓硕	ma zi shuo	20
+秦紫涵	qin zi han	19
+宋奕凝	song yi ning	18
+宋雨轩	song yu xuan	17
+王蕾	wang lei	16
+王一铭	wang yi ming	15
+王毓泽	wang yu ze	14
+文雯	wen wen	13
+武聪严	wu cong yan	11
+吴珍娇	wu zhen jiao	12
+于仕豪	yu shi hao	10
+张瀚文	zhang han wen	9
+张昊宇	zhang hao yu	8
+张怀晟	zhang huai sheng	7
+张佳俊	zhang jia jun	6
+张雯迪	zhang wen di	5
+张潇文	zhang xiao wen	4
+张玉昊	zhang yu hao	3
+张悦然	zhang yue ran	2
+赵紫辰	zhao zi chen	1

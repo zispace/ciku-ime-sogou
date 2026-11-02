@@ -1,0 +1,15 @@
+# 词库名称: 地藏心
+# 词库分类: 礼品
+# 词库描述: 地藏心雪兰方系列
+# 词条样例: 雪兰精、雪兰方号、靧面丸、雪兰清、黑龙王、黑寡夫
+# 解析词数: 8
+# 解析异常: 0
+
+黑寡夫	hei gua fu	1
+黑龙王	hei long wang	2
+靧面丸	hui mian wan	5
+雪兰方号	xue lan fang hao	6
+雪兰精	xue lan jing	8
+雪兰清	xue lan qing	4
+雪兰醉	xue lan zui	7
+植物阿胶	zhi wu e jiao	3

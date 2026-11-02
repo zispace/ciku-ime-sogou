@@ -1,0 +1,12 @@
+# 词库名称: 栢易
+# 词库分类: 其他
+# 词库描述: 栢易网店交易平台
+# 词条样例: 栢易、栢易网、栢易网店、栢易网店交易平台、栢易交易平台
+# 解析词数: 5
+# 解析异常: 0
+
+栢易	bai yi	5
+栢易交易平台	bai yi jiao yi ping tai	1
+栢易网	bai yi wang	4
+栢易网店	bai yi wang dian	3
+栢易网店交易平台	bai yi wang dian jiao yi ping tai	2

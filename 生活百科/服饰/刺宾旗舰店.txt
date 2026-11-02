@@ -1,0 +1,14 @@
+# 词库名称: 刺宾旗舰店
+# 词库分类: 服饰
+# 词库描述: 天猫官方的鞋垫网店名字，有日常鞋垫 运动鞋垫，休闲鞋垫，功能鞋垫
+# 词条样例: 刺宾吸汗鞋垫、刺宾气垫鞋垫、刺宾运动鞋垫、刺宾气垫、刺宾鞋垫
+# 解析词数: 7
+# 解析异常: 0
+
+刺宾气垫	ci bin qi dian	3
+刺宾气垫鞋垫	ci bin qi dian xie dian	2
+刺宾旗舰店	ci bin qi jian dian	7
+刺宾前掌	ci bin qian zhang	4
+刺宾吸汗鞋垫	ci bin xi han xie dian	1
+刺宾鞋垫	ci bin xie dian	5
+刺宾运动鞋垫	ci bin yun dong xie dian	6

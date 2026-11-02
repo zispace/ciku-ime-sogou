@@ -1,0 +1,13 @@
+# 词库名称: 皇妃
+# 词库分类: 美容护肤
+# 词库描述: 皇妃化妆品的对应词条
+# 词条样例: 皇妃药妆、皇妃美妆、皇妃美妆有限公司、皇妃、皇妃美妆国际集团有限公司
+# 解析词数: 6
+# 解析异常: 0
+
+皇妃	huang fei	6
+皇妃美妆	huang fei mei zhuang	5
+皇妃美妆国际集团	huang fei mei zhuang guo ji ji tuan	2
+皇妃美妆国际集团有限公司	huang fei mei zhuang guo ji ji tuan you xian gong si	1
+皇妃美妆有限公司	huang fei mei zhuang you xian gong si	3
+皇妃药妆	huang fei yao zhuang	4

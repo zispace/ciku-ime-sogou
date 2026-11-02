@@ -1,0 +1,12 @@
+# 词库名称: 蚁途
+# 词库分类: 家居装饰
+# 词库描述: 装饰工程有限公司
+# 词条样例: 蚁途施工队、蚁途装饰工程有限公司、哈尔滨蚁途装饰、哈尔滨蚁途装饰工程有限公司、蚁途装饰
+# 解析词数: 5
+# 解析异常: 0
+
+哈尔滨蚁途装饰	ha er bin yi tu zhuang shi	3
+哈尔滨蚁途装饰工程有限公司	ha er bin yi tu zhuang shi gong cheng you xian gong si	2
+蚁途施工队	yi tu shi gong dui	5
+蚁途装饰	yi tu zhuang shi	1
+蚁途装饰工程有限公司	yi tu zhuang shi gong cheng you xian gong si	4

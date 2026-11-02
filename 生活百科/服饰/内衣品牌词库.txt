@@ -1,0 +1,13 @@
+# 词库名称: 内衣品牌词库
+# 词库分类: 服饰
+# 词库描述: 内衣品牌推荐-持续更新
+# 词条样例: 蒛一无钢圈文胸、蒛一内裤、蒛一无钢圈内衣、蒛一文胸、蒛一内衣
+# 解析词数: 6
+# 解析异常: 0
+
+蒛一	que yi	6
+蒛一内裤	que yi nei ku	3
+蒛一内衣	que yi nei yi	4
+蒛一文胸	que yi wen xiong	5
+蒛一无钢圈内衣	que yi wu gang quan nei yi	1
+蒛一无钢圈文胸	que yi wu gang quan wen xiong	2

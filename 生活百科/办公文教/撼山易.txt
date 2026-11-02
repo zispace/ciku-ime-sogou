@@ -1,0 +1,12 @@
+# 词库名称: 撼山易
+# 词库分类: 办公文教
+# 词库描述: 撼山易网-【天猫转让|淘宝网店买卖】出售|购买天猫商城-网店过户|出售平台
+# 词条样例: 撼山易、撼山易网、撼山易网店转让、撼山易天猫、撼山易平台
+# 解析词数: 5
+# 解析异常: 0
+
+撼山易	han shan yi	5
+撼山易平台	han shan yi ping tai	1
+撼山易天猫	han shan yi tian mao	2
+撼山易网	han shan yi wang	4
+撼山易网店转让	han shan yi wang dian zhuan rang	3

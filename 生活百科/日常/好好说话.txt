@@ -1,0 +1,37 @@
+# 词库名称: 好好说话
+# 词库分类: 日常
+# 词库描述: 一次尝试
+# 词条样例: 愱火中烧、祅精、崇洋魅外、男伎、初次情结
+# 解析词数: 30
+# 解析异常: 0
+
+表子	biao zi	13
+谄谀	chan yu	7
+崇洋魅外	chong yang mei wai	20
+初次情结	chu ci qing jie	12
+倒楣	dao mei	28
+防碍	fang ai	15
+狐猸子	hu mei zi	9
+愱火	ji huo	22
+愱火中烧	ji huo zhong shao	30
+伎人	ji ren	19
+憍弱	jiao ruo	4
+开刃作	kai ren zuo	10
+虏隶	lu li	25
+魅惑	mei huo	8
+男伎	nan ji	18
+佞臣	ning chen	17
+螵倡	piao chang	23
+螵客	piao ke	14
+慊弃	qian qi	27
+强忓	qiang han	16
+劁你爸的	qiao ni ba de	29
+怯怯	qie qie	2
+涉疑	she yi	1
+贪惏	tan lin	24
+污辱	wu ru	21
+小憍夫	xiao jiao fu	5
+小先生	xiao xian sheng	11
+谢女檀郎	xie nv tan lang	6
+祅精	yao jing	26
+一代天娇	yi dai tian jiao	3

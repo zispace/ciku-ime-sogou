@@ -1,0 +1,14 @@
+# 词库名称: 北京万达凯商贸有限公司
+# 词库分类: 服饰
+# 词库描述: 北京万达凯商贸有限公司简称万达凯商贸，旗下品牌有柏俏、纳美源等
+# 词条样例: 万达凯、北京万达凯商贸、北京万达凯商贸有限公司、万达凯商贸、北京万达凯
+# 解析词数: 7
+# 解析异常: 0
+
+柏俏	bai qiao	7
+北京万达凯	bei jing wan da kai	5
+北京万达凯商贸	bei jing wan da kai shang mao	3
+北京万达凯商贸有限公司	bei jing wan da kai shang mao you xian gong si	2
+纳美源	na mei yuan	1
+万达凯	wan da kai	6
+万达凯商贸	wan da kai shang mao	4

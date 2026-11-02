@@ -1,0 +1,12 @@
+# 词库名称: 椒知己
+# 词库分类: 饮食
+# 词库描述: 一个很好吃的麻辣烫品牌。
+# 词条样例: 椒知己、椒知己麻辣烫、秦皇岛椒知己、泛亚餐饮椒知己、椒知己椒知己
+# 解析词数: 5
+# 解析异常: 0
+
+泛亚餐饮椒知己	fan ya can yin jiao zhi ji	2
+椒知己	jiao zhi ji	5
+椒知己椒知己	jiao zhi ji jiao zhi ji	1
+椒知己麻辣烫	jiao zhi ji ma la tang	4
+秦皇岛椒知己	qin huang dao jiao zhi ji	3

@@ -1,0 +1,12 @@
+# 词库名称: 简写
+# 词库分类: 日常
+# 词库描述: 地址
+# 词条样例: 上海大渡河路弄号楼室、上海粤秀路号号楼南座、上海海宁路弄号、江苏昆山花桥、上海华公馆
+# 解析词数: 5
+# 解析异常: 0
+
+江苏昆山花桥	jiang su kun shan hua qiao	2
+上海大渡河路弄号楼室	shang hai da du he lu nong hao lou shi	5
+上海海宁路弄号	shang hai hai ning lu nong hao	3
+上海华公馆	shang hai hua gong guan	1
+上海粤秀路号号楼南座	shang hai yue xiu lu hao hao lou nan zuo	4

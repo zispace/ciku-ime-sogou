@@ -1,0 +1,289 @@
+# 词库名称: 迷住
+# 词库分类: 家居装饰
+# 词库描述: 迷住家电家具家装
+# 词条样例: 西门子、雷鸟、索尼、追觅、华凌、美菱
+# 解析词数: 282
+# 解析异常: 0
+
+安吉尔	an ji er	259
+奥普	ao pu	199
+白富镁	bai fu mei	70
+白骑士	bai qi shi	241
+白松露	bai song lu	115
+白月光	bai yue guang	81
+白珍珠	bai zhen zhu	137
+半日闲	ban ri xian	232
+半森	ban sen	169
+邦先生	bang xian sheng	189
+保友	bao you	217
+北弧	bei hu	210
+北极星	bei ji xing	133
+标准版	biao zhun ban	150
+滨特尔	bin te er	251
+冰魔方	bing mo fang	161
+菠萝斑马	bo luo ban ma	230
+博世	bo shi	265
+补单	bu dan	13
+查单	cha dan	18
+超级抗光版	chao ji kang guang ban	102
+超级桶	chao ji tong	96
+超省电	chao sheng dian	136
+超微净泡	chao wei jing pao	146
+巢物	chao wu	229
+超旋风	chao xuan feng	95
+城市爱情	cheng shi ai qing	242
+出乎	chu hu	244
+厨下净水器	chu xia jing shui qi	46
+床垫天梯图	chuang dian tian ti tu	27
+床垫透气性天梯图	chuang dian tou qi xing tian ti tu	28
+创维	chuang wei	257
+璀璨	cui can	106
+大白茶	da bai cha	139
+大白鲸	da bai jing	84
+大白瓶	da bai ping	40
+大白桃	da bai tao	140
+大薄荷	da bo he	111
+大海豹	da hai bao	79
+大蓝瓶	da lan ping	41
+大魔王	da mo wang	72
+大无界	da wu jie	97
+大眼萌	da yan meng	98
+大宇	da yu	65
+大自然	da zi ran	226
+德力西	de li xi	182
+德施曼	de shi man	192
+德意	de yi	252
+电饭煲	dian fan bao	51
+东菱	dong ling	58
+冻鲜生	dong xian sheng	75
+东芝	dong zhi	275
+返现登记	fan xian deng ji	12
+方太	fang tai	279
+方糖	fang tang	104
+飞利浦	fei li pu	61
+沸石	fei shi	86
+高奢版	gao she ban	147
+格力	ge li	254
+顾家	gu jia	238
+古洛尼	gu luo ni	67
+果然白	guo ran bai	83
+海尔	hai er	281
+海尔灯具	hai er deng ju	177
+海尔全屋定制	hai er quan wu ding zhi	187
+海信	hai xin	280
+汉斯格雅	han si ge ya	168
+好莱客	hao lai ke	179
+好太太	hao tai tai	193
+核对下单金额	he dui xia dan jin e	25
+黑白调	hei bai tiao	215
+黑珍珠	hei zhen zhu	134
+恒洁	heng jie	201
+恒星	heng xing	122
+护童	hu tong	211
+华帝	hua di	253
+华凌	hua ling	268
+惠达	hui da	198
+极净魔盒	ji jing mo he	93
+极米	ji mi	54
+家电品牌	jia dian pin pai	167
+家电术语	jia dian shu yu	52
+家具品牌	jia ju pin pai	39
+家具术语	jia ju shu yu	38
+佳丽斯	jia li si	208
+佳尼特	jia ni te	68
+加湿器	jia shi qi	48
+家装	jia zhuang	37
+家装券	jia zhuang quan	34
+家装术语	jia zhuang shu yu	36
+坚果	jian guo	53
+舰长福利	jian zhang fu li	10
+舰长权益	jian zhang quan yi	9
+金蝉	jin chan	221
+金牌	jin pai	183
+京东一键价保	jing dong yi jian jia bao	29
+京东以旧换新	jing dong yi jiu huan xin	31
+精华洗	jing hua xi	118
+净矿	jing kuang	154
+晶蕾	jing lei	87
+净眠	jing mian	240
+净省电	jing sheng dian	129
+净水器	jing shui qi	47
+晶焰	jing yan	157
+净烟机	jing yan ji	77
+九牧	jiu mu	203
+九阳	jiu yang	57
+觉飞	jue fei	63
+咖博士	ka bo shi	59
+卡萨帝	ka sa di	276
+凯迪仕	kai di shi	190
+可爱多	ke ai duo	163
+科创者	ke chuang zhe	178
+科勒	ke le	196
+科龙	ke long	103
+科沃斯	ke wo si	249
+空净	kong jing	49
+空气净化器	kong qi jing hua qi	50
+空气洗	kong qi xi	119
+酷省电	ku sheng dian	159
+昆仑	kun lun	71
+蓝宝	lan bao	64
+蓝宝石	lan bao shi	89
+揽光	lan guang	123
+蓝盒子	lan he zi	234
+蓝氧	lan yang	143
+浪鲸	lang jing	176
+老板	lao ban	272
+乐程式	le cheng shi	55
+乐至宝	le zhi bao	236
+雷鸟	lei niao	277
+雷士	lei shi	200
+冷布丁	leng bu ding	100
+冷水洗	leng shui xi	144
+立邦	li bang	186
+林梵家品	lin fan jia pin	227
+林内	lin nei	263
+龙虎榜	long hu bang	16
+鹿客	lu ke	191
+罗莱	luo lai	220
+罗马假日	luo ma jia ri	105
+绿米	lv mi	174
+麦浪	mai lang	125
+蔓越莓	man yue mei	78
+美的	mei di	282
+美菱	mei ling	266
+美心	mei xin	180
+梦天木作	meng tian mu zuo	184
+迷你小乌梅	mi ni xiao wu mei	152
+迷住	mi zhu	35
+迷住保价	mi zhu bao jia	26
+迷住简介	mi zhu jian jie	21
+迷住优势	mi zhu you shi	8
+棉花糖	mian hua tang	109
+莫兰迪	mo lan di	218
+暖藻	nuan zao	206
+欧帝乐	ou di le	173
+欧琳	ou lin	197
+欧普	ou pu	188
+帕沙曼	pa sha man	224
+麒麟	qi lin	94
+栖作	qi zuo	233
+潜水艇	qian shui ting	175
+仟象映画	qian xiang ying hua	207
+前置过滤器	qian zhi guo lv qi	42
+清单	qing dan	14
+清风明月	qing feng ming yue	166
+清闲	qing xian	205
+全能舱	quan neng cang	91
+全友	quan you	239
+群内补单流程	qun nei bu dan liu cheng	24
+群内下单	qun nei xia dan	5
+人工查单	ren gong cha dan	19
+日立	ri li	73
+容声	rong sheng	256
+如何查找商品	ru he cha zhao shang pin	7
+如何下单有效	ru he xia dan you xiao	3
+如何自助下单	ru he zi zhu xia dan	4
+软水机	ruan shui ji	43
+瑞尔特	rui er te	194
+赛波斯	sai bo si	209
+三棵树	san ke shu	185
+三小姐的店	san xiao jie de dian	204
+三星	san xing	274
+森友汇	sen you hui	66
+山茶花	shan cha hua	132
+尚拉维	shang la wei	219
+深睡宝	shen shui bao	108
+史密斯	shi mi si	262
+石头	shi tou	264
+售后服务	shou hou fu wu	11
+收纳师	shou na shi	74
+舒达	shu da	228
+树新风	shu xin feng	260
+水波炉	shui bo lu	138
+水精灵	shui jing ling	131
+水魔方	shui mo fang	145
+松下	song xia	255
+松下卫浴	song xia wei yu	195
+苏谷	su gu	235
+索尼	suo ni	271
+套购规则	tao gou gui ze	2
+添可	tian ke	250
+天猫一键价保	tian mao yi jian jia bao	30
+天猫以旧换新	tian mao yi jiu huan xin	32
+甜美	tian mei	126
+统帅	tong shuai	112
+万向	wan xiang	156
+网易严选	wang yi yan xuan	222
+威克士	wei ke shi	171
+维莎	wei sha	245
+无界	wu jie	88
+无冷感	wu leng gan	160
+喜临门	xi lin men	243
+西门子	xi men zi	278
+西屋	xi wu	60
+下单谨记	xia dan jin ji	22
+鲜活水	xian huo shui	130
+鲜矿水	xian kuang shui	128
+线下店预约	xian xia dian yu yue	15
+小白鲸	xiao bai jing	85
+小薄荷	xiao bo he	80
+小海绵	xiao hai mian	151
+小红花	xiao hong hua	127
+小黄人	xiao huang ren	99
+小京龙	xiao jing long	69
+小蓝鲸	xiao lan jing	148
+小榴莲	xiao liu lian	110
+小米	xiao mi	270
+小牧	xiao mu	170
+小奶椰	xiao nai ye	142
+小泡芙	xiao pao fu	135
+小平安	xiao ping an	82
+小确杏	xiao que xing	76
+小天鹅	xiao tian e	273
+小乌梅	xiao wu mei	153
+小西梅	xiao xi mei	164
+小幸熨	xiao xing yun	90
+小炫风	xiao xuan feng	116
+小滋味	xiao zi wei	162
+新人攻略	xin ren gong lue	1
+星河	xing he	155
+星悦	xing yue	114
+星云	xing yun	121
+熊墩墩	xiong dun dun	165
+寻味	xun wei	158
+雅兰	ya lan	237
+雅士高	ya shi gao	258
+宜盾普	yi dun pu	56
+以旧换新	yi jiu huan xin	33
+易省电	yi sheng dian	107
+一拾一	yi shi yi	213
+饮水机	yin shui ji	45
+永艺	yong yi	223
+友邦	you bang	172
+有岛	you dao	181
+有谱	you pu	216
+驭风版	yu feng ban	149
+玉兔	yu tu	141
+源氏木语	yuan shi mu yu	248
+原始元素	yuan shi yuan su	247
+源也	yuan ye	246
+乐歌	yue ge	214
+悦己懒人	yue ji lan ren	120
+云鲸	yun jing	261
+云米	yun mi	267
+云溪	yun xi	124
+真省电	zhen sheng dian	101
+正典系统窗	zheng dian xi tong chuang	202
+正反转	zheng fan zhuan	117
+直播间下单	zhi bo jian xia dan	6
+芝华仕	zhi hua shi	231
+致境	zhi jing	113
+智净魔方	zhi jing mo fang	92
+知麻	zhi ma	62
+支吾	zhi wu	225
+中央净水器	zhong yang jing shui qi	44
+装修备货表	zhuang xiu bei huo biao	20
+追觅	zhui mi	269
+自助登记	zi zhu deng ji	17
+自助下单	zi zhu xia dan	23
+座易	zuo yi	212

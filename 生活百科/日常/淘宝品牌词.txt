@@ -1,0 +1,14 @@
+# 词库名称: 淘宝品牌词
+# 词库分类: 日常
+# 词库描述: 淘品牌词库
+# 词条样例: 韩都衣舍、秋水伊人、七格格、蝶恋、浪莎
+# 解析词数: 7
+# 解析异常: 0
+
+蝶恋	die lian	4
+菲莱斯	fei lai si	2
+韩都衣舍	han du yi she	7
+浪莎	lang sha	3
+七格格	qi ge ge	5
+秋水伊人	qiu shui yi ren	6
+斯格顿	si ge dun	1

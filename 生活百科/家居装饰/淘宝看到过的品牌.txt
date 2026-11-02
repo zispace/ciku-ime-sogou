@@ -1,0 +1,97 @@
+# 词库名称: 淘宝看到过的品牌
+# 词库分类: 家居装饰
+# 词库描述: 淘宝见过的品牌
+# 词条样例: 华巍、玉羌、玉龙、御车坊、特斯林
+# 解析词数: 90
+# 解析异常: 0
+
+爱茉莉	ai mo li	11
+安尚秀	an shang xiu	13
+芭比布朗	ba bi bu lang	39
+佰草集	bai cao ji	34
+百分百	bai fen bai	50
+邦的	bang de	74
+宝璐丝	bao lu si	31
+贝黎诗	bei li shi	9
+碧斯	bi si	53
+采诗	cai shi	22
+长生鸟	chang sheng niao	60
+宠爱之名	chong ai zhi ming	62
+迪奥	di ao	73
+蝶翠诗	die cui shi	42
+蝶妆	die zhuang	61
+丁家宜	ding jia yi	71
+法国皙泉	fa guo xi quan	51
+高夫	gao fu	10
+高丽安	gao li an	21
+高丝	gao si	40
+高姿	gao zi	14
+孩儿面	hai er mian	5
+海蓝之谜	hai lan zhi mi	54
+韩国所望	han guo suo wang	55
+韩国新生活	han guo xin sheng huo	70
+黑爵	hei jue	77
+华巍	hua wei	90
+嘉娜宝	jia na bao	68
+娇兰	jiao lan	67
+可采	ke cai	23
+兰蔻	lan kou	47
+兰皙欧	lan xi ou	3
+兰芝	lan zhi	44
+雷柏	lei bo	84
+雷蛇	lei she	81
+理肤泉	li fu quan	69
+联想	lian xiang	78
+靓妃	liang fei	15
+六神	liu shen	2
+露得清	lu de qing	52
+露华浓	lu hua nong	43
+罗技	luo ji	83
+美宝莲	mei bao lian	46
+美加净	mei jia jing	25
+魅可	mei ke	33
+玫琳凯	mei lin kai	28
+美体考究	mei ti kao jiu	36
+美体小铺	mei ti xiao pu	18
+梦妆	meng zhuang	8
+蜜傲肌	mi ao ji	7
+谜尚	mi shang	27
+蜜丝佛陀	mi si fo tuo	37
+欧蕙	ou hui	32
+欧莱雅	ou lai ya	48
+欧珀莱	ou po lai	35
+欧诗漫	ou shi man	57
+品牌	pin pai	85
+苹果	ping guo	75
+倩碧	qian bi	41
+屈臣氏	qu chen shi	64
+色彩地带	se cai di dai	19
+森松尼	sen song ni	82
+诗恩碧	shi en bi	16
+双飞燕	shuang fei yan	79
+特斯林	te si lin	86
+丸美	wan mei	59
+微软	wei ruan	76
+微绅	wei shen	80
+薇姿	wei zi	58
+希思黎	xi si li	26
+雪花秀	xue hua xiu	63
+雅顿	ya dun	30
+雅芳	ya fang	29
+雅倩	ya qian	4
+雅诗兰黛	ya shi lan dai	49
+依爱	yi ai	1
+伊奈美	yi nai mei	17
+伊诺姿	yi nuo zi	12
+茵芙纱	yin fu sha	24
+樱奈儿	ying nai er	20
+御车坊	yu che fang	87
+玉龙	yu long	88
+玉羌	yu qiang	89
+昭贵	zhao gui	56
+珍尔姿	zhen er zi	6
+郑明明	zheng ming ming	66
+植村秀	zhi cun xiu	65
+茱莉蔻	zhu li kou	72
+自然堂	zi ran tang	38
+资生堂	zi sheng tang	45

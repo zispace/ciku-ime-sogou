@@ -1,0 +1,12 @@
+# 词库名称: 丼彩
+# 词库分类: 服饰
+# 词库描述: 读音：dan一声，cai三声。为一自主品牌名。
+# 词条样例: 丼彩女鞋、麦丼彩的高跟鞋、丼彩女装、丼彩男鞋、丼彩男装
+# 解析词数: 5
+# 解析异常: 0
+
+丼彩男鞋	jing cai nan xie	2
+丼彩男装	jing cai nan zhuang	1
+丼彩女鞋	jing cai nv xie	5
+丼彩女装	jing cai nv zhuang	3
+麦丼彩的高跟鞋	mai jing cai de gao gen xie	4

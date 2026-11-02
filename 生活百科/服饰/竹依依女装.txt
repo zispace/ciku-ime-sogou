@@ -1,0 +1,12 @@
+# 词库名称: 竹依依女装
+# 词库分类: 服饰
+# 词库描述: 竹依依是东田服饰的原创设计师女装品牌
+# 词条样例: 竹依依、竹依依官方旗舰店、竹依依女装、竹依依原创女装、竹依依淘宝店
+# 解析词数: 5
+# 解析异常: 0
+
+竹依依	zhu yi yi	5
+竹依依官方旗舰店	zhu yi yi guan fang qi jian dian	4
+竹依依女装	zhu yi yi nv zhuang	3
+竹依依淘宝店	zhu yi yi tao bao dian	1
+竹依依原创女装	zhu yi yi yuan chuang nv zhuang	2

@@ -1,0 +1,12 @@
+# 词库名称: 惜沫
+# 词库分类: 日常
+# 词库描述: 词库
+# 词条样例: 日常生活的语言、文明交流的方式、人类沟通的交流、社会的文明、礼仪的使者
+# 解析词数: 5
+# 解析异常: 0
+
+礼仪的使者	li yi de shi zhe	1
+人类沟通的交流	ren lei gou tong de jiao liu	3
+日常生活的语言	ri chang sheng huo de yu yan	5
+社会的文明	she hui de wen ming	2
+文明交流的方式	wen ming jiao liu de fang shi	4

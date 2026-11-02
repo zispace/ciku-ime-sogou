@@ -1,0 +1,18 @@
+# 词库名称: 凌之轩的词库
+# 词库分类: 日常
+# 词库描述: 自己用的
+# 词条样例: 覃香兰、陈轩凌、彤怡欣、韦菁、秦雪碧
+# 解析词数: 11
+# 解析异常: 0
+
+陈轩凌	chen xuan ling	10
+陈轩辕	chen xuan yuan	5
+陈轩志	chen xuan zhi	4
+罗江华	luo jiang hua	3
+罗依依	luo yi yi	2
+覃香兰	qin xiang lan	11
+秦雪碧	qin xue bi	7
+彤怡欣	tong yi xin	9
+韦菁	wei jing	8
+欣月	xin yue	6
+星曦	xing xi	1

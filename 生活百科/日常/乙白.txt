@@ -1,0 +1,13 @@
+# 词库名称: 乙白
+# 词库分类: 日常
+# 词库描述: 乙白山东生物科技
+# 词条样例: 乙白洗碗机专用洗碗粉、乙白软水盐、乙白洗涤剂、乙白洗碗块、乙白洗碗粉
+# 解析词数: 6
+# 解析异常: 0
+
+乙白漂洗剂	yi bai piao xi ji	1
+乙白软水盐	yi bai ruan shui yan	2
+乙白洗涤剂	yi bai xi di ji	4
+乙白洗碗粉	yi bai xi wan fen	6
+乙白洗碗机专用洗碗粉	yi bai xi wan ji zhuan yong xi wan fen	3
+乙白洗碗块	yi bai xi wan kuai	5

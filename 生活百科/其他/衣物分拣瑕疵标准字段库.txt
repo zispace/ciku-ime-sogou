@@ -1,0 +1,209 @@
+# 词库名称: 衣物分拣瑕疵标准字段库
+# 词库分类: 其他
+# 词库描述: 衣物瑕疵标准字段
+# 词条样例: 折痕、印花开裂、泥渍、笔渍、墨渍、酒渍
+# 解析词数: 202
+# 解析异常: 0
+
+拔丝	ba si	84
+白渍	bai zi	187
+白渍尽去	bai zi jin qu	171
+爆线	bao xian	112
+笔油不掉	bi you bu diao	96
+笔渍	bi zi	189
+变色	bian se	4
+变形	bian xing	195
+茶渍	cha zi	188
+衬长	chen chang	47
+衬破	chen po	101
+衬洗后不净	chen xi hou bu jing	92
+成团	cheng tuan	105
+虫蛀	chong zhu	79
+串色	chuan se	167
+搭色	da se	168
+带扣掉	dai kou diao	45
+裆破	dang po	122
+倒绒	dao rong	78
+垫肩变形	dian jian bian xing	69
+掉扣子	diao kou zi	200
+掉毛	diao mao	58
+掉皮	diao pi	62
+掉绒	diao rong	135
+掉色	diao shai	41
+多处搭色	duo chu da se	163
+多处勾线	duo chu gou xian	11
+多处划痕	duo chu hua hen	10
+多处开胶	duo chu kai jiao	13
+多处烂	duo chu lan	14
+多处破	duo chu po	126
+多处色斑	duo chu se ban	162
+发白	fa bai	72
+发黑	fa hei	70
+发黄	fa huang	194
+发霉	fa mei	153
+发霉渍不掉	fa mei zi bu diao	95
+发硬	fa ying	71
+反光	fan guang	138
+干裂	gan lie	60
+革变裂	ge bian lie	59
+勾丝	gou si	119
+勾线	gou xian	139
+刮伤	gua shang	80
+刮丝	gua si	102
+光泽差	guang ze cha	145
+果渍	guo zi	185
+黑渍	hei zi	190
+红蜡烛渍	hong la zhu zi	177
+红渍	hong zi	180
+划痕	hua hen	104
+划花	hua hua	114
+黄渍	huang zi	183
+黄渍有印	huang zi you yin	170
+机油渍	ji you zi	175
+焦痕	jiao hen	120
+焦烂	jiao lan	106
+胶水	jiao shui	100
+尽烫	jin tang	85
+酒渍	jiu zi	184
+龟裂	jun lie	124
+咖啡渍	ka fei zi	176
+开胶	kai jiao	99
+开裂掉皮	kai lie diao pi	9
+开线	kai xian	117
+扣不一	kou bu yi	157
+扣掉漆	kou diao qi	199
+口红不掉	kou hong bu diao	93
+扣老化	kou lao hua	19
+扣破	kou po	155
+扣氧化	kou yang hua	158
+裤脚烂	ku jiao lan	108
+拉链坏	la lian huai	151
+拉链皮坏	la lian pi huai	7
+拉链头掉色	la lian tou diao shai	149
+拉链头磨损	la lian tou mo sun	150
+拉锁头掉	la suo tou diao	152
+里破	li po	121
+亮片掉	liang pian diao	40
+领磨	ling mo	74
+露底	lou di	73
+乱毛	luan mao	67
+绿渍	lv zi	179
+毛不卷	mao bu juan	23
+毛不顺	mao bu shun	68
+毛领发绿色差	mao ling fa lv se cha	21
+霉斑	mei ban	161
+面料老化	mian liao lao hua	24
+磨白	mo bai	109
+磨花	mo hua	140
+磨烂	mo lan	137
+磨亮	mo liang	75
+磨毛	mo mao	16
+磨破	mo po	196
+磨损	mo sun	201
+磨烊	mo yang	110
+墨渍	mo zi	186
+奶渍	nai zi	181
+泥渍	ni zi	191
+纽扣掉色	niu kou diao shai	159
+呕吐物	ou tu wu	32
+排丝	pai si	131
+皮板发硬	pi ban fa ying	22
+皮草	pi cao	20
+皮面老化	pi mian lao hua	25
+皮伤	pi shang	57
+皮有差别	pi you cha bie	61
+破损	po sun	123
+气垫坏损	qi dian huai sun	27
+起镜	qi jing	103
+起亮	qi liang	76
+起毛	qi mao	77
+起泡	qi pao	130
+起球	qi qiu	128
+起团	qi tuan	107
+起皱	qi zhou	129
+缺扣	que kou	53
+缺拉链头	que la lian tou	56
+缺帽	que mao	52
+缺毛领	que mao ling	55
+缺袖带	que xiu dai	54
+缺腰带	que yao dai	51
+染色	ran se	165
+色差	se cha	154
+色花	se hua	164
+少扣	shao kou	156
+少配饰	shao pei shi	3
+少色	shao se	148
+烧伤	shao shang	82
+少商标	shao shang biao	133
+甩毛	shuai mao	116
+甩钮	shuai niu	111
+甩色	shuai se	169
+甩丝	shuai si	141
+水印	shui yin	98
+水油印不掉	shui you yin bu diao	97
+松紧老化	song jin lao hua	28
+缩水	suo shui	125
+烫洞	tang dong	30
+烫伤	tang shang	81
+特脏	te zang	31
+填充物不匀	tian chong wu bu yun	2
+贴毛	tie mao	63
+涂层坏	tu ceng huai	132
+涂层脱落	tu ceng tuo luo	15
+退色	tui shai	147
+脱胶	tuo jiao	113
+脱毛	tuo mao	65
+脱线	tuo xian	118
+无衬	wu chen	50
+乌鸡渍	wu ji zi	174
+无链	wu lian	49
+无领	wu ling	48
+无毛	wu mao	64
+无鞋带	wu xie dai	17
+无鞋垫	wu xie dian	18
+污渍	wu zi	202
+污渍尽量洗	wu zi jin liang xi	33
+洗后变形	xi hou bian xing	39
+洗后掉绒	xi hou diao rong	37
+洗后发白	xi hou fa bai	36
+洗后发硬	xi hou fa ying	35
+洗后缩水	xi hou suo shui	38
+洗后易串色	xi hou yi chuan se	34
+鞋带破损	xie dai po sun	26
+卸弹	xie dan	1
+鞋底开裂老化	xie di kai lie lao hua	29
+修补过	xiu bu guo	136
+锈迹	xiu ji	160
+袖磨	xiu mo	83
+炫彩掉色	xuan cai diao shai	6
+血渍	xue zi	182
+血渍不易掉	xue zi bu yi diao	94
+压胶开	ya jiao kai	12
+烟洞	yan dong	115
+咬色	yao se	144
+已旧易破	yi jiu yi po	91
+易退色	yi tui shai	146
+已织补	yi zhi bu	88
+印花开裂	yin hua kai lie	197
+印花脱落	yin hua tuo luo	8
+阴阳色	yin yang se	166
+硬化	ying hua	66
+有孔	you kong	143
+有烂	you lan	142
+油漆渍	you qi zi	173
+有渍	you zi	178
+油渍	you zi	192
+原粘补	yuan zhan bu	89
+脏尽洗	zang jin xi	172
+褶不平	zhe bu ping	87
+折痕	zhe hen	198
+褶痕	zhe hen	86
+织后有印	zhi hou you yin	90
+蛀洞	zhu dong	134
+装饰物破损	zhuang shi wu po sun	43
+装饰物脱线	zhuang shi wu tuo xian	44
+装饰物已掉	zhuang shi wu yi diao	46
+装饰物易掉	zhuang shi wu yi diao	42
+自补	zi bu	5
+渍尽洗	zi jin xi	193
+自然破	zi ran po	127

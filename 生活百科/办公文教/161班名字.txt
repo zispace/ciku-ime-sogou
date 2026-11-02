@@ -1,0 +1,61 @@
+# 词库名称: 161班名字
+# 词库分类: 办公文教
+# 词库描述: 161班的名字
+# 词条样例: 蔡佳桐、曹静宇、陈辅骏、邓可帅、郭柏佑、贺维
+# 解析词数: 54
+# 解析异常: 0
+
+敖芯怡	ao xin yi	54
+蔡辰逸	cai chen yi	53
+蔡佳桐	cai jia tong	52
+曹静宇	cao jing yu	51
+曾宇航	ceng yu hang	50
+曾语嫣	ceng yu yan	49
+陈博轩	chen bo xuan	48
+陈辅骏	chen fu jun	47
+陈宏基	chen hong ji	46
+陈子顺	chen zi shun	45
+邓淳兮	deng chun xi	44
+邓可帅	deng ke shuai	43
+杜汐薇	du xi wei	42
+郭柏佑	guo bai you	41
+韩昊宸	han hao chen	40
+贺维	he wei	39
+胡迈澜	hu mai lan	38
+胡紫琪	hu zi qi	36
+胡子轩	hu zi xuan	37
+黄宸禹	huang chen yu	35
+江瑞芬	jiang rui fen	34
+金泽佑	jin ze you	18
+雷钦雯	lei qin wen	33
+李晨宇	li chen yu	32
+李姝霖	li shu lin	31
+李语彤	li yu tong	30
+刘辰浩	liu chen hao	29
+刘槿瑶	liu jin yao	28
+刘腾聪	liu teng cong	27
+刘智宸	liu zhi chen	26
+罗皓轩	luo hao xuan	25
+罗艺涵	luo yi han	24
+毛思媛	mao si yuan	23
+牛悦月	niu yue yue	22
+沈华蓝	shen hua lan	21
+舒静雅	shu jing ya	20
+孙夕颜	sun xi yan	19
+田梦茜	tian meng qian	17
+田宇	tian yu	1
+王心怡	wang xin yi	16
+王宇轩	wang yu xuan	15
+王梓懿	wang zi yi	14
+吴沐禹	wu mu yu	13
+夏崇智	xia chong zhi	12
+杨浩宇	yang hao yu	11
+杨颜溪	yang yan xi	10
+姚思帆	yao si fan	9
+张宝乐	zhang bao le	8
+张淞珺	zhang song jun	7
+张文硕	zhang wen shuo	6
+张栩源	zhang xu yuan	5
+钟佳兴	zhong jia xing	4
+周芷伊	zhou zhi yi	3
+朱心妍	zhu xin yan	2

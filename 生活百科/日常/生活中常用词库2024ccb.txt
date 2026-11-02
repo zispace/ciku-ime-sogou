@@ -1,0 +1,78 @@
+# 词库名称: 生活中常用词库2024ccb
+# 词库分类: 日常
+# 词库描述: 日常生活中出现的词语，建立词库积累下来，日积月累就会方便工作生活和学习！
+# 词条样例: 湖南省、广东省、淮阳区、中南财经政法大学、武汉、对外传播中心
+# 解析词数: 71
+# 解析异常: 0
+
+半无产阶级	ban wu chan jie ji	47
+半殖民地	ban zhi min di	46
+布达拉宫	bu da la gong	6
+布达拉宫广场	bu da la gong guang chang	5
+沧海桑田	cang hai sang tian	44
+仓库	cang ku	45
+倡导全球南方团结合作	chang dao quan qiu nan fang tuan jie he zuo	43
+重装合成旅	chong zhuang he cheng lv	1
+导入文件	dao ru wen jian	48
+帝国主义	di guo zhu yi	41
+第三方插件	di san fang cha jian	53
+地主阶级	di zhu jie ji	42
+对外传播中心	dui wai chuan bo zhong xin	57
+革命形势	ge ming xing shi	40
+官网	guan wang	55
+广东广播电视台	guang dong guang bo dian shi tai	71
+广东省	guang dong sheng	68
+广东体育	guang dong ti yu	50
+广东网络广播电视台	guang dong wang luo guang bo dian shi tai	67
+广东卫视	guang dong wei shi	51
+广东珠江	guang dong zhu jiang	49
+何橞瑢	he hui rong	2
+河南省	he nan sheng	66
+核心插件	he xin cha jian	54
+湖南省	hu nan sheng	69
+湖南师范大学	hu nan shi fan da xue	60
+淮阳区	huai yang qu	64
+黄埔区	huang pu qu	63
+技委办	ji wei ban	39
+坚强领导	jian qiang ling dao	38
+金碧世纪花园	jin bi shi ji hua yuan	61
+两税制	liang shui zhi	37
+买办阶级	mai ban jie ji	36
+民族区域自治制度	min zu qu yu zi zhi zhi du	3
+凝心铸魂	ning xin zhu hun	9
+配置信息	pei zhi xin xi	35
+祁东县	qi dong xian	70
+全面建成小康社会	quan mian jian cheng xiao kang she hui	34
+全面建设社会主义现代化国家	quan mian jian she she hui zhu yi xian dai hua guo jia	33
+日喀则	ri ka ze	7
+社会主义现代化新西藏	she hui zhu yi xian dai hua xin xi zang	14
+世界屋脊	shi jie wu ji	10
+网络台	wang luo tai	32
+无产阶级	wu chan jie ji	30
+武汉	wu han	58
+武契奇	wu qi qi	56
+乌兹别克斯坦	wu zi bie ke si tan	31
+西南边陲	xi nan bian chui	29
+西藏自治区成立周年庆祝大会	xi zang zi zhi qu cheng li zhou nian qing zhu da hui	16
+小资产阶级	xiao zi chan jie ji	28
+新时代党的治藏方略	xin shi dai dang de zhi cang fang lue	15
+新时代中国特色社会主义思想	xin shi dai zhong guo te se she hui zhu yi si xiang	8
+兴边富民	xing bian fu min	27
+雪域儿女	xue yu er nv	26
+雅下水电工程	ya xia shui dian gong cheng	11
+以发展促进人权	yi fa zhan cu jin ren quan	24
+一条鞭法	yi tiao bian fa	25
+应用宝	ying yong bao	23
+源文件	yuan wen jian	52
+藏传佛教	zang chuan fo jiao	12
+增进人民福祉	zeng jin ren min fu zhi	22
+正则表达式	zheng ze biao da shi	21
+治藏方略	zhi cang fang lue	20
+栉风沐雨	zhi feng mu yu	19
+中产阶级	zhong chan jie ji	18
+中华民族共同体	zhong hua min zu gong tong ti	4
+中华民族共同体意识	zhong hua min zu gong tong ti yi shi	13
+中南财经政法大学	zhong nan cai jing zheng fa da xue	59
+中山大道	zhong shan da dao	62
+周口市	zhou kou shi	65
+字符区间	zi fu qu jian	17

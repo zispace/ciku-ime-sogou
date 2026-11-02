@@ -1,0 +1,12 @@
+# 词库名称: 瑞创云客
+# 词库分类: 其他
+# 词库描述: 快捷回复
+# 词条样例: 您好、欢迎光临、有什么可以帮到您、感谢您的光临、再见
+# 解析词数: 5
+# 解析异常: 0
+
+感谢您的光临	gan xie nin de guang lin	2
+欢迎光临	huan ying guang lin	4
+您好	nin hao	5
+有什么可以帮到您	you shen me ke yi bang dao nin	3
+再见	zai jian	1

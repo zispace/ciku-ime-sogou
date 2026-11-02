@@ -1,0 +1,14 @@
+# 词库名称: 欣飞
+# 词库分类: 饮食
+# 词库描述: 在这里能让你看遍各地的美食。
+# 词条样例: 英国美食、美国美食、西方美食、阿根廷美食、中国美食
+# 解析词数: 7
+# 解析异常: 0
+
+阿根廷美食	a gen ting mei shi	2
+澳大利亚美食	ao da li ya mei shi	3
+美国美食	mei guo mei shi	6
+南非美食	nan fei mei shi	1
+西方美食	xi fang mei shi	4
+英国美食	ying guo mei shi	5
+中国美食	zhong guo mei shi	7

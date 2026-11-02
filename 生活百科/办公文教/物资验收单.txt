@@ -1,0 +1,36 @@
+# 词库名称: 物资验收单
+# 词库分类: 办公文教
+# 词库描述: 物资验收单详情
+# 词条样例: 板歪、点胶不良、严重破皮、漏锡位、脚上有胶、焊锡不良
+# 解析词数: 29
+# 解析异常: 0
+
+板歪	ban wai	27
+报废	bao fei	24
+补胶	bu jiao	3
+补漆已返修好	bu qi yi fan xiu hao	13
+磁芯烂	ci xin lan	1
+磁芯裂	ci xin lie	21
+挡板烂	dang ban lan	22
+底板变形	di ban bian xing	26
+底板烂	di ban lan	25
+点胶不良	dian jiao bu liang	19
+挂线高	gua xian gao	5
+过码不良	guo ma bu liang	29
+焊锡不良	han xi bu liang	12
+脚变形	jiao bian xing	16
+脚短	jiao duan	7
+脚漏铜	jiao lou tong	23
+脚上有胶	jiao shang you jiao	14
+漏铜	lou tong	28
+漏锡位	lou xi wei	17
+没隔板	mei ge ban	6
+碰二级管	peng er ji guan	2
+破皮	po pi	8
+锡渣渣	xi zha zha	10
+线包松	xian bao song	11
+线包有异物	xian bao you yi wu	15
+线包脏	xian bao zang	20
+线间距大	xian jian ju da	9
+严重破皮	yan zhong po pi	18
+重焊	zhong han	4

@@ -1,0 +1,12 @@
+# 词库名称: 醉肠
+# 词库分类: 饮食
+# 词库描述: 用酒浸泡过的肉肠，风味独特。
+# 词条样例: 醉肠、醉肉肠、醉香肠、酒泡的肉肠、酒泡的香肠
+# 解析词数: 5
+# 解析异常: 0
+
+酒泡的肉肠	jiu pao de rou chang	2
+酒泡的香肠	jiu pao de xiang chang	1
+醉肠	zui chang	5
+醉肉肠	zui rou chang	4
+醉香肠	zui xiang chang	3

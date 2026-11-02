@@ -1,0 +1,12 @@
+# 词库名称: 苗坊堂
+# 词库分类: 美容护肤
+# 词库描述: 祛痘化妆品
+# 词条样例: 苗坊堂、化妆品、护肤、祛痘、药妆化妆品
+# 解析词数: 5
+# 解析异常: 0
+
+护肤	hu fu	3
+化妆品	hua zhuang pin	4
+苗坊堂	miao fang tang	5
+祛痘	qu dou	2
+药妆化妆品	yao zhuang hua zhuang pin	1

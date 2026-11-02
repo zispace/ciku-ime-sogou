@@ -1,0 +1,121 @@
+# 词库名称: 玉龙创建培训机构词库
+# 词库分类: 日常
+# 词库描述: 培训机构
+# 词条样例: 梅州市、博砚艺术培训有限公司、河东镇东辉艺术培训有限公司、妙艺艺术培训有限公司、臻善艺术培训有限公司、花之蕾艺术培训有限公司
+# 解析词数: 114
+# 解析异常: 0
+
+笔生花艺术培训有限公司	bi sheng hua yi shu pei xun you xian gong si	75
+博砚艺术培训有限公司	bo yan yi shu pei xun you xian gong si	111
+布鲁文化艺术有限公司	bu lu wen hua yi shu you xian gong si	23
+长乐青少年体育俱乐部	chang le qing shao nian ti yu ju le bu	76
+长曦艺苑文化艺术传媒有限公司	chang xi yi yuan wen hua yi shu chuan mei you xian gong si	107
+超冠体育培训有限公司	chao guan ti yu pei xun you xian gong si	19
+朝辉艺术培训有限公司	chao hui yi shu pei xun you xian gong si	44
+创客工场科技有限公司	chuang ke gong chang ke ji you xian gong si	84
+创优艺术培训有限公司	chuang you yi shu pei xun you xian gong si	104
+春韵文化艺术培训有限公司	chun yun wen hua yi shu pei xun you xian gong si	95
+大胆点美术创作有限公司	da dan dian mei shu chuang zuo you xian gong si	4
+丹青艺术培训有限公司	dan qing yi shu pei xun you xian gong si	77
+蒂舞教育咨询有限公司	di wu jiao yu zi xun you xian gong si	59
+典雅文化艺术培训有限公司	dian ya wen hua yi shu pei xun you xian gong si	100
+东芳艺术有限公司	dong fang yi shu you xian gong si	9
+冬瓜体育服务有限公司	dong gua ti yu fu wu you xian gong si	53
+东莞市声帆体育管理有限公司	dong guan shi sheng fan ti yu guan li you xian gong si	42
+哆咪体育培训有限公司	duo mi ti yu pei xun you xian gong si	67
+恩珂艺术培训有限公司	en ke yi shu pei xun you xian gong si	10
+枫言叶语文化创意有限公司	feng yan ye yu wen hua chuang yi you xian gong si	16
+格雅艺术培训有限公司	ge ya yi shu pei xun you xian gong si	99
+广东旭安实业有限公司	guang dong xu an shi ye you xian gong si	26
+广州联圣教育科技有限公司	guang zhou lian sheng jiao yu ke ji you xian gong si	5
+河东镇东辉艺术培训有限公司	he dong zhen dong hui yi shu pei xun you xian gong si	110
+鸿邦教育科技有限公司	hong bang jiao yu ke ji you xian gong si	60
+华绘艺术培训有限公司	hua hui yi shu pei xun you xian gong si	22
+华技教育投资有限公司	hua ji jiao yu tou zi you xian gong si	79
+华林武术俱乐部	hua lin wu shu ju le bu	61
+华晟艺术培训有限公司	hua sheng yi shu pei xun you xian gong si	92
+华体文化体育有限公司	hua ti wen hua ti yu you xian gong si	87
+华文艺术培训有限公司	hua wen yi shu pei xun you xian gong si	69
+画兴艺术培训有限公司	hua xing yi shu pei xun you xian gong si	55
+华学艺术培训有限公司	hua xue yi shu pei xun you xian gong si	24
+华音艺术培训有限公司	hua yin yi shu pei xun you xian gong si	64
+华优艺术培训有限公司	hua you yi shu pei xun you xian gong si	48
+华韵美培训有限公司	hua yun mei pei xun you xian gong si	94
+花之蕾艺术培训有限公司	hua zhi lei yi shu pei xun you xian gong si	97
+简博艺术培训有限公司	jian bo yi shu pei xun you xian gong si	43
+匠心艺术培训有限公司	jiang xin yi shu pei xun you xian gong si	51
+骄阳艺术有限公司	jiao yang yi shu you xian gong si	105
+金敏达艺术培训有限公司	jin min da yi shu pei xun you xian gong si	58
+晋堂艺术培训有限公司	jin tang yi shu pei xun you xian gong si	45
+精鹰体育培训有限公司	jing ying ti yu pei xun you xian gong si	40
+珂恩文化艺术培训有限公司	ke en wen hua yi shu pei xun you xian gong si	82
+柯星文化艺术传播有限公司	ke xing wen hua yi shu chuan bo you xian gong si	62
+兰亭艺术培训有限公司	lan ting yi shu pei xun you xian gong si	11
+乐琴艺术培训有限公司	le qin yi shu pei xun you xian gong si	25
+丽音艺术培训有限公司	li yin yi shu pei xun you xian gong si	6
+龙润艺术培训有限公司	long run yi shu pei xun you xian gong si	73
+龙馨艺术培训有限公司	long xin yi shu pei xun you xian gong si	66
+梅州市	mei zhou shi	114
+米尔顿文化艺术培训有限公司	mi er dun wen hua yi shu pei xun you xian gong si	112
+蜜蜂体育培训有限公司	mi feng ti yu pei xun you xian gong si	103
+棉洋镇明德艺术培训有限公司	mian yang zhen ming de yi shu pei xun you xian gong si	113
+妙艺艺术培训有限公司	miao yi yi shu pei xun you xian gong si	102
+铭心艺术培训有限公司	ming xin yi shu pei xun you xian gong si	81
+茉莉艺术培训有限公司	mo li yi shu pei xun you xian gong si	20
+墨缘艺术培训有限责任公司	mo yuan yi shu pei xun you xian ze ren gong si	46
+沐风文化艺术传媒有限公司	mu feng wen hua yi shu chuan mei you xian gong si	56
+沐琴艺术培训有限公司	mu qin yi shu pei xun you xian gong si	41
+木子瀚文化艺术培训有限公司	mu zi han wen hua yi shu pei xun you xian gong si	78
+启点艺术培训有限公司	qi dian yi shu pei xun you xian gong si	27
+奇象果艺术培训有限公司	qi xiang guo yi shu pei xun you xian gong si	88
+启智文化艺术培训有限公司	qi zhi wen hua yi shu pei xun you xian gong si	80
+乾德艺术培训有限公司	qian de yi shu pei xun you xian gong si	72
+俏丽艺术培训有限公司	qiao li yi shu pei xun you xian gong si	17
+琴江文化传媒有限公司	qin jiang wen hua chuan mei you xian gong si	86
+全优佳艺术培训有限公司	quan you jia yi shu pei xun you xian gong si	96
+如月之音艺术培训有限公司	ru yue zhi yin yi shu pei xun you xian gong si	91
+尚舒艺术培训有限公司	shang shu yi shu pei xun you xian gong si	57
+尚武体育有限公司	shang wu ti yu you xian gong si	39
+神墨托管服务有限公司	shen mo tuo guan fu wu you xian gong si	63
+思成科学实验培训有限公司	si cheng ke xue shi yan pei xun you xian gong si	34
+思成素质培训有限公司	si cheng su zhi pei xun you xian gong si	109
+思巧乐艺术培训有限公司	si qiao le yi shu pei xun you xian gong si	65
+宋焕南书法艺术有限公司	song huan nan shu fa yi shu you xian gong si	52
+素春艺术培训有限公司	su chun yi shu pei xun you xian gong si	14
+糖堂艺术培训有限公司	tang tang yi shu pei xun you xian gong si	7
+文行体育培训有限公司	wen xing ti yu pei xun you xian gong si	31
+五华安然艺术培训有限公司	wu hua an ran yi shu pei xun you xian gong si	38
+五华畅享艺术培训有限公司	wu hua chang xiang yi shu pei xun you xian gong si	83
+五华点星河艺术培训有限公司	wu hua dian xing he yi shu pei xun you xian gong si	30
+五华国璞艺体艺术培训有限公司	wu hua guo pu yi ti yi shu pei xun you xian gong si	33
+五华秋娟艺术培训有限公司	wu hua qiu juan yi shu pei xun you xian gong si	49
+五华如玉文化艺术有限公司	wu hua ru yu wen hua yi shu you xian gong si	74
+五华桐学艺术培训有限公司	wu hua tong xue yi shu pei xun you xian gong si	54
+五华文宝斋艺术培训有限公司	wu hua wen bao zhai yi shu pei xun you xian gong si	47
+五艺文化艺术培训有限公司	wu yi wen hua yi shu pei xun you xian gong si	85
+小天才文化传播有限公司	xiao tian cai wen hua chuan bo you xian gong si	28
+新蓓蕾艺术有限公司	xin bei lei yi shu you xian gong si	8
+薪墨艺术培训有限公司	xin mo yi shu pei xun you xian gong si	71
+新南传信息技术有限公司	xin nan chuan xin xi ji shu you xian gong si	2
+心舞艺境艺术培训有限公司	xin wu yi jing yi shu pei xun you xian gong si	3
+遥遥领先文化传媒有限公司	yao yao ling xian wen hua chuan mei you xian gong si	32
+艺禾伴湾艺术培训有限公司	yi he ban wan yi shu pei xun you xian gong si	36
+艺嘉实业有限公司	yi jia shi ye you xian gong si	108
+艺启星艺术培训有限公司	yi qi xing yi shu pei xun you xian gong si	90
+壹星文化艺术有限公司	yi xing wen hua yi shu you xian gong si	29
+伊伊培训有限公司	yi yi pei xun you xian gong si	93
+益智艺术培训有限公司	yi zhi yi shu pei xun you xian gong si	89
+英龙体育文化有限公司	ying long ti yu wen hua you xian gong si	21
+映月艺术培训有限公司	ying yue yi shu pei xun you xian gong si	18
+友爱文化艺术传媒有限公司	you ai wen hua yi shu chuan mei you xian gong si	13
+有所成教育科技有限公司	you suo cheng jiao yu ke ji you xian gong si	35
+育彬教育装备有限公司	yu bin jiao yu zhuang bei you xian gong si	1
+展良艺术培训有限公司	zhan liang yi shu pei xun you xian gong si	106
+臻善艺术培训有限公司	zhen shan yi shu pei xun you xian gong si	101
+正德体育培训有限公司	zheng de ti yu pei xun you xian gong si	50
+正上艺术培训有限公司	zheng shang yi shu pei xun you xian gong si	15
+志戈明道文化传播有限公司	zhi ge ming dao wen hua chuan bo you xian gong si	70
+智尚艺术培训有限公司	zhi shang yi shu pei xun you xian gong si	37
+知源文化艺术培训有限责任公司	zhi yuan wen hua yi shu pei xun you xian ze ren gong si	12
+卓睿绘画培训有限公司	zhuo rui hui hua pei xun you xian gong si	98
+卓雅少年艺术培训有限公司	zhuo ya shao nian yi shu pei xun you xian gong si	68

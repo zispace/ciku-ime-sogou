@@ -1,0 +1,15 @@
+# 词库名称: CarolNice
+# 词库分类: 礼品
+# 词库描述: CarolNice法国卡罗奈斯酒庄，位于法国南部NICE(尼斯市)，仅次于法国巴黎的第二大旅游城市
+# 词条样例: 洋酒、伏特加、葡萄酒、酒庄、白兰地
+# 解析词数: 8
+# 解析异常: 0
+
+白兰地	bai lan di	1
+伏特加	fu te jia	3
+鸡尾酒	ji wei jiu	4
+进口红酒	jin kou hong jiu	8
+酒庄	jiu zhuang	5
+葡萄酒	pu tao jiu	6
+威士忌	wei shi ji	2
+洋酒	yang jiu	7

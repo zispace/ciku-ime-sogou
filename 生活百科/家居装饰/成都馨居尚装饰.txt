@@ -1,0 +1,16 @@
+# 词库名称: 成都馨居尚装饰
+# 词库分类: 家居装饰
+# 词库描述: 成都馨居尚装饰是集家居装修办公空间、公共空间、软装设计与施工的大型集团公司集团，拥有一万平米的大型家装整装展馆，八百多职工、三百名自有工队，同时拥有国内一流的设计团队和遍布全国的供应链合作伙伴。 公司以&quot;健康整装&quot;为核心价值，独创的儿童环境健康空间定制，以设计、材料、家具为核心的标准化健康整体家装一体化平台，为消费者提供健康环保、舒适温馨的一体化整体装修服务。
+# 词条样例: 馨居尚家装、成都馨居尚整装公司、成都馨居尚家装公司、成都馨居尚、馨居尚装饰
+# 解析词数: 9
+# 解析异常: 0
+
+成都馨居尚	cheng du xin ju shang	5
+成都馨居尚家装公司	cheng du xin ju shang jia zhuang gong si	7
+成都馨居尚整装公司	cheng du xin ju shang zheng zhuang gong si	8
+成都馨居尚装饰公司	cheng du xin ju shang zhuang shi gong si	9
+成都馨居尚装修公司	cheng du xin ju shang zhuang xiu gong si	6
+馨居尚家装	xin ju shang jia zhuang	2
+馨居尚整装	xin ju shang zheng zhuang	1
+馨居尚装饰	xin ju shang zhuang shi	4
+馨居尚装修	xin ju shang zhuang xiu	3

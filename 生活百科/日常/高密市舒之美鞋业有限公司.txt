@@ -1,0 +1,13 @@
+# 词库名称: 高密市舒之美鞋业有限公司
+# 词库分类: 日常
+# 词库描述: 生产劳保鞋、安全鞋、行政鞋、防砸防穿刺鞋、耐酸碱鞋、防静电鞋、生活鞋等产品的专业生产厂家
+# 词条样例: 舒之美、舒之美劳保鞋、高密市舒之美鞋业、高密市舒之美鞋业有限公司、高密市舒之美
+# 解析词数: 6
+# 解析异常: 0
+
+高密市舒之美	gao mi shi shu zhi mei	5
+高密市舒之美鞋业	gao mi shi shu zhi mei xie ye	3
+高密市舒之美鞋业有限公司	gao mi shi shu zhi mei xie ye you xian gong si	2
+舒之美	shu zhi mei	6
+舒之美劳保鞋	shu zhi mei lao bao xie	1
+舒之美鞋业	shu zhi mei xie ye	4

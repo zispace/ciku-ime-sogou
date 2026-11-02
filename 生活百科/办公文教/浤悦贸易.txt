@@ -1,0 +1,12 @@
+# 词库名称: 浤悦贸易
+# 词库分类: 办公文教
+# 词库描述: 公司用
+# 词条样例: 浤悦、炜华、欧文斯、富乐斯、佛山市浤悦贸易有限公司
+# 解析词数: 5
+# 解析异常: 0
+
+佛山市浤悦贸易有限公司	fo shan shi hong yue mao yi you xian gong si	1
+富乐斯	fu le si	2
+浤悦	hong yue	5
+欧文斯	ou wen si	3
+炜华	wei hua	4

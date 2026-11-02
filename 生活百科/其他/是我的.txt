@@ -1,0 +1,10 @@
+# 词库名称: 是我的
+# 词库分类: 其他
+# 词库描述: 我
+# 词条样例: 测试机型号系统、红米note安卓、荣耀xi安卓、谷歌pixel安卓、小MiPad安卓、红米Turbo安卓
+# 解析词数: 3
+# 解析异常: 0
+
+安卓	an zhuo	2
+测试机型号系统	ce shi ji xing hao xi tong	3
+一加安卓	yi jia an zhuo	1

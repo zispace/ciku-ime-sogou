@@ -1,0 +1,12 @@
+# 词库名称: 史帝夫
+# 词库分类: 家用电器
+# 词库描述: 史帝夫、史帝夫净水器、史帝夫空气净化器、史帝夫设备、史帝夫产品
+# 词条样例: 史帝夫史帝夫、史帝夫净水器、史帝夫空气净化器、史帝夫设备、史帝夫产品
+# 解析词数: 5
+# 解析异常: 0
+
+史帝夫产品	shi di fu chan pin	1
+史帝夫净水器	shi di fu jing shui qi	4
+史帝夫空气净化器	shi di fu kong qi jing hua qi	3
+史帝夫设备	shi di fu she bei	2
+史帝夫史帝夫	shi di fu shi di fu	5

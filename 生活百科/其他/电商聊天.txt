@@ -1,0 +1,12 @@
+# 词库名称: 电商聊天
+# 词库分类: 其他
+# 词库描述: 淘宝京东聊天使用
+# 词条样例: 电商词库、旺旺聊天、京东聊天、日常问题、售后问题
+# 解析词数: 5
+# 解析异常: 0
+
+电商词库	dian shang ci ku	5
+京东聊天	jing dong liao tian	3
+日常问题	ri chang wen ti	2
+售后问题	shou hou wen ti	1
+旺旺聊天	wang wang liao tian	4

@@ -1,0 +1,18 @@
+# 词库名称: 116宋辉
+# 词库分类: 其他
+# 词库描述: 辉的语言
+# 词条样例: 刚果人、闲出屁来了、高跟鞋、滋个大牙、捶捶背、捏捏腿
+# 解析词数: 11
+# 解析异常: 0
+
+八字格	ba zi ge	9
+捶捶背	chui chui bei	4
+刚果人	gang guo ren	11
+高跟鞋	gao gen xie	8
+捏捏腿	nie nie tui	3
+赛脸	sai lian	1
+嬉皮笑脸	xi pi xiao lian	6
+闲出屁来了	xian chu pi lai le	10
+一杵子	yi chu zi	2
+张柏松	zhang bai song	7
+滋个大牙	zi ge da ya	5

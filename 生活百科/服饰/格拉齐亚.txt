@@ -1,0 +1,12 @@
+# 词库名称: 格拉齐亚
+# 词库分类: 服饰
+# 词库描述: 源自意大利的童装品牌
+# 词条样例: 童装旗舰店、童装、格拉齐亚童装、格拉齐亚、格拉齐亚童装旗舰店
+# 解析词数: 5
+# 解析异常: 0
+
+格拉齐亚	ge la qi ya	2
+格拉齐亚童装	ge la qi ya tong zhuang	3
+格拉齐亚童装旗舰店	ge la qi ya tong zhuang qi jian dian	1
+童装	tong zhuang	4
+童装旗舰店	tong zhuang qi jian dian	5

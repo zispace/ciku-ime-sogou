@@ -1,0 +1,12 @@
+# 词库名称: 茶浪嘿
+# 词库分类: 饮食
+# 词库描述: 古法奶茶品牌名称，北派餐饮之大成，复合式茶饮创意连锁品牌
+# 词条样例: 茶浪嘿茶饮、茶浪嘿古法奶茶、茶浪嘿奶盖茶、茶浪嘿古法咸味奶茶、茶浪嘿鲜果茶
+# 解析词数: 5
+# 解析异常: 0
+
+茶浪嘿茶饮	cha lang hei cha yin	5
+茶浪嘿古法奶茶	cha lang hei gu fa nai cha	4
+茶浪嘿古法咸味奶茶	cha lang hei gu fa xian wei nai cha	2
+茶浪嘿奶盖茶	cha lang hei nai gai cha	3
+茶浪嘿鲜果茶	cha lang hei xian guo cha	1

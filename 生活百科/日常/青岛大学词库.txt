@@ -1,0 +1,13 @@
+# 词库名称: 青岛大学词库
+# 词库分类: 日常
+# 词库描述: 青岛大学
+# 词条样例: 午山国际美食城、水上餐厅、滢园、泓园、汇园、浩园
+# 解析词数: 6
+# 解析异常: 0
+
+浩园	hao yuan	1
+泓园	hong yuan	3
+汇园	hui yuan	2
+水上餐厅	shui shang can ting	5
+午山国际美食城	wu shan guo ji mei shi cheng	6
+滢园	ying yuan	4

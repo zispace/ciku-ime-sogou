@@ -1,0 +1,12 @@
+# 词库名称: 金硕教育
+# 词库分类: 办公文教
+# 词库描述: 济南金硕教育
+# 词条样例: 金硕教育、金硕、济南金硕、济南金硕教育、金硕教育一对一
+# 解析词数: 5
+# 解析异常: 0
+
+济南金硕	ji nan jin shuo	3
+济南金硕教育	ji nan jin shuo jiao yu	2
+金硕	jin shuo	4
+金硕教育	jin shuo jiao yu	5
+金硕教育一对一	jin shuo jiao yu yi dui yi	1

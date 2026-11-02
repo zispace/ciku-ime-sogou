@@ -1,0 +1,28 @@
+# 词库名称: 极地途霸商城
+# 词库分类: 旅游
+# 词库描述: 极地途霸释义：“极地”意为理想中所追求的方向，户外旅行、探险者向往的目标；“途霸”意为经历了艰辛过程而成功的人士，户外探险、旅行途中的胜利者、强者。“极地途霸”寓意：为了心中的理想不断积极进取、勇于挑战、奋发图强、不畏艰险、勇争第一的思想。这也预示着我们以80后年轻人组成的团队万众一心、精诚合作，在踏上电子商务世界浪潮的征途中排除万难、勇争第一的精神。
+# 词条样例: 户外探险、徒步、远行、驴友、极地、途霸
+# 解析词数: 21
+# 解析异常: 0
+
+背包客	bei bao ke	11
+登山	deng shan	9
+户外旅行	hu wai lv xing	15
+户外探险	hu wai tan xian	14
+极地	ji di	5
+极地途霸	ji di tu ba	3
+极地途霸公司	ji di tu ba gong si	2
+极地途霸官网	ji di tu ba guan wang	16
+极地途霸户外用品商城	ji di tu ba hu wai yong pin shang cheng	18
+极地途霸户外用品网站	ji di tu ba hu wai yong pin wang zhan	17
+极地途霸商城	ji di tu ba shang cheng	21
+极地途霸网	ji di tu ba wang	19
+极地途霸网站	ji di tu ba wang zhan	20
+极地途霸有限公司	ji di tu ba you xian gong si	1
+旅行	lv xing	8
+旅游	lv you	7
+驴友	lv you	6
+途霸	tu ba	4
+徒步	tu bu	12
+远行	yuan xing	10
+自驾游	zi jia you	13

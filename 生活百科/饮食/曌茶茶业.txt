@@ -1,0 +1,13 @@
+# 词库名称: 曌茶茶业
+# 词库分类: 饮食
+# 词库描述: 河南曌茶茶业有限公司，鼎曌，瞾氏花匠，是品牌
+# 词条样例: 曌茶茶业、鼎曌茶、瞾氏花匠、瞾氏花匠花茶、鼎曌
+# 解析词数: 6
+# 解析异常: 0
+
+鼎曌	ding zhao	4
+鼎曌茶	ding zhao cha	2
+曌茶	zhao cha	6
+曌茶茶业	zhao cha cha ye	5
+瞾氏花匠	zhao shi hua jiang	3
+瞾氏花匠花茶	zhao shi hua jiang hua cha	1

@@ -1,0 +1,12 @@
+# 词库名称: 友锅卤虾
+# 词库分类: 饮食
+# 词库描述: 友锅卤虾
+# 词条样例: 友锅卤虾、油焖大虾、蒜蓉大虾、潜江龙虾、尚妈虾球
+# 解析词数: 5
+# 解析异常: 0
+
+潜江龙虾	qian jiang long xia	2
+尚妈虾球	shang ma xia qiu	1
+蒜蓉大虾	suan rong da xia	3
+友锅卤虾	you guo lu xia	5
+油焖大虾	you men da xia	4

@@ -1,0 +1,13 @@
+# 词库名称: 崔玉波的词库
+# 词库分类: 饮食
+# 词库描述: 方便输入
+# 词条样例: 杨乃君、乃君、乃君家、乃君家蜂场、大荒沟、大兴川
+# 解析词数: 6
+# 解析异常: 0
+
+大荒沟	da huang gou	2
+大兴川	da xing chuan	1
+乃君	nai jun	5
+乃君家	nai jun jia	4
+乃君家蜂场	nai jun jia feng chang	3
+杨乃君	yang nai jun	6

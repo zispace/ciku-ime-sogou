@@ -1,0 +1,11 @@
+# 词库名称: 清大软舰
+# 词库分类: 办公文教
+# 词库描述: 每次输入这个词组的时候，特别是最后一个字，很难打出来。所以特地提交此词组，希望能对用户有所帮助，谢谢！
+# 词条样例: 清大软舰、清大软舰教育、清大软舰IT教育、南充清大软舰、南充清大软舰教育
+# 解析词数: 4
+# 解析异常: 0
+
+南充清大软舰	nan chong qing da ruan jian	2
+南充清大软舰教育	nan chong qing da ruan jian jiao yu	1
+清大软舰	qing da ruan jian	4
+清大软舰教育	qing da ruan jian jiao yu	3

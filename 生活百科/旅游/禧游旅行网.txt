@@ -1,0 +1,12 @@
+# 词库名称: 禧游旅行网
+# 词库分类: 旅游
+# 词库描述: 海南休闲度假，海南旅游三亚旅游
+# 词条样例: 禧游电子商务、禧游旅行网、海南禧游、禧游旅游、三亚禧游
+# 解析词数: 5
+# 解析异常: 0
+
+海南禧游	hai nan xi you	3
+三亚禧游	san ya xi you	1
+禧游电子商务	xi you dian zi shang wu	5
+禧游旅行网	xi you lv xing wang	4
+禧游旅游	xi you lv you	2

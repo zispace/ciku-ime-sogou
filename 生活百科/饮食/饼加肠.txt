@@ -1,0 +1,12 @@
+# 词库名称: 饼加肠
+# 词库分类: 饮食
+# 词库描述: 聊城大学特色名吃，早餐必备
+# 词条样例: 饼加肠、肠夹饼、聊大饼加肠、聊大肠夹饼、聊城大学饼加肠
+# 解析词数: 5
+# 解析异常: 0
+
+饼加肠	bing jia chang	5
+肠夹饼	chang jia bing	4
+聊城大学饼加肠	liao cheng da xue bing jia chang	1
+聊大饼加肠	liao da bing jia chang	3
+聊大肠夹饼	liao da chang jia bing	2

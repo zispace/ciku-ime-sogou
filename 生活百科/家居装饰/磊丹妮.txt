@@ -1,0 +1,12 @@
+# 词库名称: 磊丹妮
+# 词库分类: 家居装饰
+# 词库描述: 全网优惠劵分享平台
+# 词条样例: 磊丹妮、全网优惠劵分享平台、优惠券、分享、平台
+# 解析词数: 5
+# 解析异常: 0
+
+分享	fen xiang	2
+磊丹妮	lei dan ni	5
+平台	ping tai	1
+全网优惠劵分享平台	quan wang you hui juan fen xiang ping tai	4
+优惠券	you hui quan	3

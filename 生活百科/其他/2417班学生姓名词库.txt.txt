@@ -1,0 +1,62 @@
+# 词库名称: 2417班学生姓名词库.txt
+# 词库分类: 其他
+# 词库描述: 2417班学生姓名词库.txt
+# 词条样例: 李昭洋、江玮瑞、周雨菡、文志诚、吴远航、杨涛
+# 解析词数: 55
+# 解析异常: 0
+
+陈伟	chen wei	42
+陈昕妍	chen xin yan	9
+陈怡灵	chen yi ling	32
+陈一鸣	chen yi ming	47
+陈韵涵	chen yun han	21
+傅梓君	fu zi jun	52
+高晓辉	gao xiao hui	16
+郭星宇	guo xing yu	46
+何威成	he wei cheng	1
+胡程	hu cheng	17
+胡慧强	hu hui qiang	39
+胡志鹏	hu zhi peng	28
+黄桢烨	huang zhen ye	5
+江玮瑞	jiang wei rui	49
+金煜函	jin yu han	20
+雷茗乔	lei ming qiao	26
+李丹阳	li dan yang	37
+黎锦森	li jin sen	30
+李昭洋	li zhao yang	50
+林贞珍	lin zhen zhen	19
+林梓萱	lin zi xuan	4
+刘广林	liu guang lin	31
+庞雅元	pang ya yuan	25
+裴峻熙	pei jun xi	53
+覃川临	qin chuan lin	14
+邱文彬	qiu wen bin	6
+邵振宇	shao zhen yu	24
+宋梓棋	song zi qi	7
+苏欣儒	su xin ru	18
+谭婧	tan jing	54
+陶梓齐	tao zi qi	34
+汪家鸿	wang jia hong	3
+王牧	wang mu	10
+王茜茜	wang qian qian	13
+文志诚	wen zhi cheng	44
+吴湘媛	wu xiang yuan	55
+吴远航	wu yuan hang	41
+邢瑞林	xing rui lin	27
+徐皎容	xu jiao rong	12
+徐思扬	xu si yang	48
+杨涛	yang tao	38
+杨逸轩	yang yi xuan	36
+叶凯	ye kai	33
+游婕雅	you jie ya	15
+于玲权	yu ling quan	2
+袁子涵	yuan zi han	11
+翟纤睿	zhai xian rui	29
+张骏森	zhang jun sen	8
+张可源	zhang ke yuan	43
+张李幸	zhang li xing	51
+张婷婷	zhang ting ting	40
+张童	zhang tong	23
+张志	zhang zhi	35
+张子聪	zhang zi cong	22
+周雨菡	zhou yu han	45

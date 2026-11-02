@@ -1,0 +1,12 @@
+# 词库名称: 永记广味鹅煲
+# 词库分类: 饮食
+# 词库描述: 永记广味鹅煲店菜谱名词词条相关。鹅肉香醇而酱汁浓厚甜美。
+# 词条样例: 永记广味鹅煲、农家鹅汤、生鱼片汤、农家土鹅煲、琼海鹅煲
+# 解析词数: 5
+# 解析异常: 0
+
+农家鹅汤	nong jia e tang	4
+农家土鹅煲	nong jia tu e bao	2
+琼海鹅煲	qiong hai e bao	1
+生鱼片汤	sheng yu pian tang	3
+永记广味鹅煲	yong ji guang wei e bao	5

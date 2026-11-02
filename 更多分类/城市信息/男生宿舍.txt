@@ -1,0 +1,117 @@
+# 词库名称: 男生宿舍
+# 词库分类: 天津
+# 词库描述: 天津耀华中学 男生宿舍 V1.0测试版
+# 词条样例: 王秉仁、冯一丁、李文兴、王卓群、小龟
+# 解析词数: 110
+# 解析异常: 0
+
+安沐阳	an mu yang	27
+白斌	bai bin	62
+被男	bei nan	63
+斌哥	bin ge	60
+曹怀卿	cao huai qing	39
+陈瑞涛	chen rui tao	37
+程远	cheng yuan	2
+大佛	da fo	17
+大琐	da suo	97
+大壮	da zhuang	45
+大卓哥	da zhuo ge	22
+邓怂	deng song	30
+邓天星	deng tian xing	31
+冯一丁	feng yi ding	107
+冯一钩	feng yi gou	82
+盖哥	gai ge	12
+高凯	gao kai	38
+关立珉	guan li min	23
+胡京雨	hu jing yu	3
+胡晓森	hu xiao sen	14
+胡永平	hu yong ping	4
+霍天二	huo tian er	67
+霍天一	huo tian yi	68
+金思远	jin si yuan	104
+康义昭	kang yi zhao	100
+垃圾棍	la ji gun	64
+老二	lao er	93
+老拐	lao guai	84
+老吉	lao ji	6
+老嫖	lao piao	49
+雷天行	lei tian hang	50
+李晨	li chen	95
+李靖	li jing	83
+李蒙	li meng	81
+李文兴	li wen xing	105
+刘伯川	liu bo chuan	106
+刘博宇	liu bo yu	98
+刘辰	liu chen	55
+刘晨曦	liu chen xi	73
+刘晨昕	liu chen xin	72
+刘浩宇	liu hao yu	25
+刘一哲	liu yi zhe	44
+刘元涣	liu yuan huan	87
+刘云逸	liu yun yi	88
+刘曾志	liu zeng zhi	16
+搂哥	lou ge	57
+鲁荻杨	lu di yang	13
+马稳	ma wen	36
+蒙哥	meng ge	80
+蒙孙子	meng sun zi	29
+庞博	pang bo	11
+秦永吉	qin yong ji	7
+邱子晨	qiu zi chen	33
+任冰鉴	ren bing jian	77
+仁哥	ren ge	109
+睿睿	rui rui	103
+三立	san li	28
+骚鹏	sao peng	41
+森哥	sen ge	59
+傻牛	sha niu	78
+傻群	sha qun	101
+傻卓	sha zhuo	20
+商汝楠	shang ru nan	46
+石暐	shi wei	76
+石潇	shi xiao	69
+苏抑扬	su yi yang	51
+田学力	tian xue li	90
+佟庚	tong geng	66
+仝笑天	tong xiao tian	74
+王秉仁	wang bing ren	110
+王聪	wang cong	92
+王家骏	wang jia jun	108
+王佳平	wang jia ping	5
+王立崑	wang li kun	8
+王乾	wang qian	56
+王腾	wang teng	65
+王宇轩	wang yu xuan	58
+王卓	wang zhuo	21
+王卓群	wang zhuo qun	102
+味哥	wei ge	70
+猥琐哥	wei suo ge	96
+吴穹	wu qiong	26
+吴晓	wu xiao	9
+小佛	xiao fo	18
+效哥	xiao ge	91
+小关	xiao guan	24
+小龟	xiao gui	94
+小力	xiao li	89
+小三	xiao san	15
+小仝	xiao tong	75
+小鞋子	xiao xie zi	53
+许少鹏	xu shao peng	40
+徐谐雨	xu xie yu	54
+徐泽祥	xu ze xiang	86
+薛安琪	xue an qi	85
+杨森	yang sen	61
+姚纪政	yao ji zheng	32
+于昌浩	yu chang hao	48
+袁博	yuan bo	10
+张国强	zhang guo qiang	35
+张烁	zhang shuo	99
+张屹	zhang yi	52
+张一帆	zhang yi fan	79
+张亦然	zhang yi ran	71
+赵老头	zhao lao tou	34
+赵睿	zhao rui	43
+甄鹏	zhen peng	42
+朱培元	zhu pei yuan	1
+卓哥	zhuo ge	19
+淄博五虎	zi bo wu hu	47

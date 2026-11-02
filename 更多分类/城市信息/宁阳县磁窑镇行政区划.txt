@@ -1,0 +1,101 @@
+# 词库名称: 宁阳县磁窑镇行政区划
+# 词库分类: 山东
+# 词库描述: 磁窑镇所有乡村
+# 词条样例: 李家花观、齐家庄、前海子、齐家岭
+# 解析词数: 94
+# 解析异常: 0
+
+安子沟	an zi gou	16
+堡头	bao tou	83
+彩山庄	cai shan zhuang	57
+茶棚	cha peng	82
+陈家庄	chen jia zhuang	21
+程家花观	cheng jia hua guan	78
+程家庄	cheng jia zhuang	75
+磁窑北村	ci yao bei cun	91
+磁窑东村	ci yao dong cun	94
+磁窑南村	ci yao nan cun	92
+磁窑西村	ci yao xi cun	93
+大磨庄	da mo zhuang	43
+大旺	da wang	54
+大周村	da zhou cun	74
+东关山口	dong guan shan kou	2
+东磨庄	dong mo zhuang	40
+东磨庄新村	dong mo zhuang xin cun	39
+东泗望	dong si wang	5
+东栈	dong zhan	81
+范家园	fan jia yuan	10
+凤凰庄	feng huang zhuang	41
+高家村	gao jia cun	11
+高家店	gao jia dian	35
+官家庄	guan jia zhuang	72
+韩家庄	han jia zhuang	60
+贺家庄	he jia zhuang	25
+河洼	he wa	26
+红水湾	hong shui wan	12
+后丁家庙	hou ding jia miao	89
+后海子	hou hai zi	84
+后李家村	hou li jia cun	47
+后石桥	hou shi qiao	27
+后石屋	hou shi wu	32
+胡家崖	hu jia ya	4
+黄家庄	huang jia zhuang	29
+姬家庄	ji jia zhuang	45
+近河庄	jin he zhuang	8
+金磨庄	jin mo zhuang	42
+孔家村	kong jia cun	52
+涝坡	lao po	46
+老王庄	lao wang zhuang	61
+李村庄	li cun zhuang	63
+李家花观	li jia hua guan	76
+李家院	li jia yuan	51
+李家庄	li jia zhuang	67
+刘家洼	liu jia wa	62
+路家花观	lu jia hua guan	77
+逯家楼	lu jia lou	64
+卢家寨	lu jia zhai	66
+茂义庄	mao yi zhuang	17
+庙西	miao xi	71
+南王家庄	nan wang jia zhuang	13
+南贤村	nan xian cun	7
+南驿	nan yi	53
+朴家宅	pu jia zhai	55
+齐家岭	qi jia ling	79
+齐家庄	qi jia zhuang	87
+齐家庄新村	qi jia zhuang xin cun	86
+前丁家庙	qian ding jia miao	90
+前海子	qian hai zi	85
+前李家村	qian li jia cun	49
+前石桥	qian shi qiao	28
+前石屋	qian shi wu	33
+前泗望	qian si wang	6
+清河峪	qing he yu	23
+青后庄	qing hou zhuang	36
+石鼓庄	shi gu zhuang	30
+石屋	shi wu	34
+水泉庄	shui quan zhuang	37
+泗望集	si wang ji	3
+宿家庄	su jia zhuang	14
+王府	wang fu	19
+王家庄	wang jia zhuang	68
+魏家庄	wei jia zhuang	59
+西关山口	xi guan shan kou	1
+西太平	xi tai ping	88
+西魏家庄	xi wei jia zhuang	58
+小王府	xiao wang fu	18
+小武家庄	xiao wu jia zhuang	65
+谢家庄	xie jia zhuang	44
+兴隆庄	xing long zhuang	38
+颜家庄	yan jia zhuang	56
+杨家庄	yang jia zhuang	20
+尹家洼	yin jia wa	15
+尹家寨	yin jia zhai	73
+岳家庄	yue jia zhuang	9
+臧家庄	zang jia zhuang	69
+枣庄	zao zhuang	31
+赵家坝	zhao jia ba	22
+赵家村	zhao jia cun	24
+镇武庙	zhen wu miao	50
+郑家庄	zheng jia zhuang	80
+中李家村	zhong li jia cun	48
+周家庄	zhou jia zhuang	70

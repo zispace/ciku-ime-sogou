@@ -1,0 +1,296 @@
+# 词库名称: 加运美专用词库
+# 词库分类: 广东
+# 词库描述: 为提高大家的打字速度 阿信创建了这个加运美的词库
+# 词条样例: 站名、香港、站西、太和、人和
+# 解析词数: 289
+# 解析异常: 0
+
+阿明	a ming	105
+阿信	a xin	106
+阿信爱娜娜	a xin ai na na	22
+爱很简单	ai hen jian dan	24
+巴枪	ba qiang	83
+巴枪数据	ba qiang shu ju	82
+白班	bai ban	13
+白云	bai yun	265
+班次	ban ci	26
+板芙	ban fu	206
+板田	ban tian	237
+彪记	biao ji	28
+博罗	bo luo	161
+博美	bo mei	219
+布吉	bu ji	250
+不用客气	bu yong ke qi	6
+财务管理	cai wu guan li	38
+财务室	cai wu shi	93
+仓库	cang ku	96
+操作部图片	cao zuo bu tu pian	97
+操作监控	cao zuo jian kong	50
+操作日期	cao zuo ri qi	46
+查看公告	cha kan gong gao	21
+茶山	cha shan	209
+查询部	cha xun bu	89
+长安	chang an	218
+常平	chang ping	211
+潮安	chao an	120
+潮阳	chao yang	121
+潮州	chao zhou	118
+陈村	chen cun	180
+陈江	chen jiang	160
+陈敏	chen min	78
+城北	cheng bei	143
+澄海	cheng hai	115
+赤坭	chi ni	276
+重新连接服务器	chong xin lian jie fu wu qi	20
+处罚公告	chu fa gong gao	18
+从化	cong hua	266
+达濠	da hao	122
+大朗	da lang	225
+大沥	da li	190
+大岭山	da ling shan	231
+大沙	da sha	260
+打印机	da yin ji	11
+大字写错	da zi xie cuo	71
+代码	dai ma	289
+代收货款	dai shou huo kuan	36
+代收款管理	dai shou kuan guan li	37
+淡水	dan shui	158
+导出	dao chu	44
+到件	dao jian	103
+到件确认	dao jian que ren	100
+道滘	dao jiao	216
+邓经理	deng jing li	85
+邓韵娜	deng yun na	108
+电白	dian bai	139
+东城	dong cheng	213
+东莞	dong guan	66
+东莞虎门	dong guan hu men	65
+东莞虎门北栅	dong guan hu men bei shan	64
+东莞虎门陈村工业区	dong guan hu men chen cun gong ye qu	63
+东坑	dong keng	207
+东圃	dong pu	284
+东山	dong shan	283
+东升	dong sheng	198
+东涌	dong yong	272
+斗门	dou men	170
+对账部	dui zhang bu	88
+恩平	en ping	175
+二沙岛	er sha dao	279
+发表公告	fa biao gong gao	81
+发件	fa jian	104
+发件确认	fa jian que ren	101
+芳村	fang cun	285
+凤岗	feng gang	227
+佛岗	fo gang	149
+佛山	fo shan	191
+福永	fu yong	247
+干线车	gan xian che	56
+港口	gang kou	204
+高步	gao bu	224
+高明	gao ming	185
+高要	gao yao	146
+高州	gao zhou	138
+更楼	geng lou	184
+公告	gong gao	94
+公明	gong ming	249
+古镇	gu zhen	203
+莞城	guan cheng	232
+官渡	guan du	129
+观兰	guan lan	246
+广园	guang yuan	264
+海大	hai da	130
+海丰	hai feng	112
+海珠	hai zhu	259
+鹤山	he shan	177
+荷塘	he tang	178
+河源	he yuan	128
+恒福	heng fu	278
+横岗	heng gang	234
+横沥	heng li	226
+厚街	hou jie	221
+虎门	hu men	220
+花都	hua du	277
+华南城	hua nan cheng	238
+华强	hua qiang	254
+化州	hua zhou	140
+黄埠	huang bu	156
+黄江	huang jiang	230
+黄圃	huang pu	196
+回单部	hui dan bu	91
+惠东	hui dong	157
+惠来县	hui lai xian	114
+惠州	hui zhou	166
+货仓	huo cang	95
+货单查询	huo dan cha xun	19
+货单返回管理	huo dan fan hui guan li	35
+货款部	huo kuan bu	92
+基本资料	ji ben zi liao	41
+吉大	ji da	168
+寄件	ji jian	54
+嘉禾	jia he	263
+加一点诚信	jia yi dian cheng xin	3
+加运美	jia yun mei	102
+加运美速递厂	jia yun mei su di chang	76
+加运美速递服务有限公司	jia yun mei su di fu wu you xian gong si	17
+加运美速递公司	jia yun mei su di gong si	67
+加运美中心	jia yun mei zhong xin	70
+江北	jiang bei	164
+江高	jiang gao	275
+江门	jiang men	179
+江西	jiang xi	61
+江西赣州	jiang xi gan zhou	60
+江西赣州南康	jiang xi gan zhou nan kang	59
+江西赣州南康隆木	jiang xi gan zhou nan kang long mu	58
+江西赣州宁都	jiang xi gan zhou ning du	57
+揭西县	jie xi xian	113
+揭阳	jie yang	117
+景田	jing tian	252
+九佛	jiu fo	280
+均安	jun an	197
+开平	kai ping	173
+客服部	ke fu bu	90
+客服服务	ke fu fu wu	32
+坑梓	keng zi	240
+葵涌	kui yong	251
+乐从	le cong	187
+勒流	le liu	183
+雷州	lei zhou	133
+沥林	li lin	153
+荔湾	li wan	286
+联昊通	lian hao tong	110
+廉江	lian jiang	134
+留仓	liu cang	98
+留仓件	liu cang jian	99
+龙华	long hua	236
+龙江	long jiang	188
+陆丰	lu feng	111
+伦教	lun jiao	181
+罗村	luo cun	189
+罗湖	luo hu	239
+茂名	mao ming	142
+美一片天空	mei yi pian tian kong	1
+梅州	mei zhou	125
+民众	min zhong	195
+明良信	ming liang xin	109
+南岗	nan gang	267
+南屏	nan ping	167
+南沙	nan sha	271
+派件	pai jian	53
+番禺	pan yu	273
+平湖	ping hu	242
+坪山	ping shan	241
+坡头	po tou	131
+普宁	pu ning	116
+企石	qi shi	214
+前山	qian shan	172
+签收不规范	qian shou bu gui fan	16
+签收单	qian shou dan	47
+签收单管理	qian shou dan guan li	39
+桥头	qiao tou	210
+清城	qing cheng	150
+清溪	qing xi	217
+清远	qing yuan	151
+饶平	rao ping	119
+人和	ren he	274
+容桂	rong gui	182
+三水	san shui	192
+三乡	san xiang	202
+扫描	sao miao	49
+扫描操作	sao miao cao zuo	40
+扫描与录单	sao miao yu lu dan	48
+沙头角	sha tou jiao	248
+沙溪	sha xi	193
+汕头	shan tou	124
+韶关	shao guan	152
+蛇口	she kou	243
+神湾	shen wan	201
+是否回单	shi fou hui dan	45
+石井	shi jing	262
+石龙	shi long	222
+石排	shi pai	229
+石歧	shi qi	205
+食堂	shi tang	87
+石湾	shi wan	162
+石岩	shi yan	245
+舒军	shu jun	62
+睡觉去了	shui jiao qu le	15
+水口	shui kou	165
+四会	si hui	145
+松岗	song gang	233
+搜狗输入法真好用	sou gou shu ru fa zhen hao yong	5
+遂溪	sui xi	135
+太和	tai he	281
+泰美	tai mei	126
+台山	tai shan	174
+谭礼斌	tan li bin	77
+坦洲	tan zhou	200
+唐家湾	tang jia wan	169
+塘夏	tang xia	212
+天河	tian he	257
+天平架	tian ping jia	255
+同和	tong he	261
+统计报表	tong ji bao biao	33
+外砂	wai sha	123
+晚安	wan an	72
+晚班	wan ban	14
+万江	wan jiang	215
+晚上好	wan shang hao	73
+网管部	wang guan bu	86
+王经理	wang jing li	84
+网络故障	wang luo gu zhang	9
+未按时录签收	wei an shi lu qian shou	52
+未按时签收	wei an shi qian shou	51
+我爱你	wo ai ni	23
+我现在打字速度快多了	wo xian zai da zi su du kuai duo le	4
+吴川	wu chuan	136
+物流	wu liu	74
+梧桐山	wu tong shan	253
+西丽	xi li	244
+西樵	xi qiao	186
+系统故障	xi tong gu zhang	10
+系统管理	xi tong guan li	31
+香港	xiang gang	287
+香港件	xiang gang jian	69
+香港件清单	xiang gang jian qing dan	68
+香洲	xiang zhou	171
+小金口	xiao jin kou	154
+小榄	xiao lan	199
+小明	xiao ming	107
+肖燕青	xiao yan qing	80
+谢岗	xie gang	208
+新城	xin cheng	256
+新港	xin gang	258
+新会	xin hui	176
+新塘	xin tang	270
+新圩	xin xu	159
+信宜	xin yi	141
+修改	xiu gai	8
+徐闻	xu wen	132
+杨村	yang cun	127
+阳江	yang jiang	144
+杨全斌	yang quan bin	79
+业务员	ye wu yuan	25
+英德	ying de	148
+永湖	yong hu	155
+油松	you song	235
+远程控制	yuan cheng kong zhi	30
+园洲	yuan zhou	163
+韵达	yun da	29
+运单编号	yun dan bian hao	27
+运单发放	yun dan fa fang	34
+运单管理	yun dan guan li	42
+运一份平安	yun yi fen ping an	2
+增城	zeng cheng	268
+湛江	zhan jiang	137
+站名	zhan ming	288
+站西	zhan xi	282
+樟木头	zhang mu tou	228
+招聘	zhao pin	75
+肇庆	zhao qing	147
+这是我的工作	zhe shi wo de gong zuo	7
+中班	zhong ban	12
+中山港	zhong shan gang	194
+中堂	zhong tang	223
+中心	zhong xin	55
+中新	zhong xin	269
+中心运单	zhong xin yun dan	43

@@ -1,0 +1,96 @@
+# 词库名称: 抚顺行政区划（1）
+# 词库分类: 辽宁
+# 词库描述: 辽宁省抚顺市的行政区划
+# 词条样例: 新抚区、抚顺县、河东街道、前甸镇、河北乡、站前街道
+# 解析词数: 89
+# 解析异常: 0
+
+敖家堡乡	ao jia bao xiang	3
+北三家乡	bei san jia xiang	4
+北四平乡	bei si ping xiang	17
+草市镇	cao shi zhen	12
+长春街道	chang chun jie dao	80
+大孤家镇	da gu jia zhen	7
+搭连街道	da lian jie dao	64
+大四平镇	da si ping zhen	25
+大苏河乡	da su he xiang	2
+东公园街道	dong gong yuan jie dao	71
+东洲街道	dong zhou jie dao	66
+东洲区	dong zhou qu	86
+福民街道	fu min jie dao	70
+抚顺城街道	fu shun cheng jie dao	76
+抚顺市	fu shun shi	89
+抚顺县	fu shun xian	84
+葛布街道	ge bu jie dao	79
+工农街道	gong nong jie dao	52
+枸乃甸乡	gou nai dian xiang	1
+古城子街道	gu cheng zi jie dao	45
+光明街道	guang ming jie dao	49
+哈达镇	ha da zhen	38
+海浪乡	hai lang xiang	33
+河北乡	he bei xiang	74
+河东街道	he dong jie dao	81
+和平街道	he ping jie dao	50
+红庙子乡	hong miao zi xiang	18
+红升乡	hong sheng xiang	20
+红透山镇	hong tou shan zhen	13
+后安镇	hou an zhen	40
+会元乡	hui yuan xiang	73
+建设街道	jian she jie dao	51
+将军堡街道	jiang jun bao jie dao	78
+救兵乡	jiu bing xiang	35
+拉古满族乡	la gu man zu xiang	32
+兰山乡	lan shan xiang	31
+老虎台街道	lao hu tai jie dao	60
+李石街道	li shi jie dao	43
+刘山街道	liu shan jie dao	57
+龙凤街道	long feng jie dao	63
+马圈子乡	ma quan zi xiang	37
+木奇镇	mu qi zhen	23
+南花园街道	nan hua yuan jie dao	58
+南口前镇	nan kou qian zhen	10
+南山城镇	nan shan cheng zhen	9
+南杂木镇	nan za mu zhen	21
+碾盘乡	nian pan xiang	54
+平顶山镇	ping ding shan zhen	26
+平山街道	ping shan jie dao	59
+朴屯街道	pu tun jie dao	48
+前甸镇	qian dian zhen	75
+千金乡	qian jin xiang	55
+清原满族自治县	qing yuan man zu zi zhi xian	82
+清原镇	qing yuan zhen	14
+上夹河镇	shang jia he zhen	22
+上马乡	shang ma xiang	36
+石文镇	shi wen zhen	41
+顺城区	shun cheng qu	88
+塔峪镇	ta yu zhen	42
+汤图满族乡	tang tu man zu xiang	30
+田屯街道	tian tun jie dao	53
+土口子乡	tu kou zi xiang	5
+湾甸子镇	wan dian zi zhen	8
+万新街道	wan xin jie dao	61
+望花区	wang hua qu	85
+旺清门镇	wang qing men zhen	28
+苇子峪镇	wei zi yu zhen	24
+五老屯街道	wu lao tun jie dao	46
+峡河乡	xia he xiang	34
+夏家堡镇	xia jia bao zhen	6
+下夹河乡	xia jia he xiang	15
+响水河子乡	xiang shui he zi xiang	19
+新宾满族自治县	xin bin man zu zi zhi xian	83
+新宾镇	xin bin zhen	29
+新抚街道	xin fu jie dao	69
+新抚区	xin fu qu	87
+新华街道	xin hua jie dao	77
+新民街道	xin min jie dao	44
+新屯街道	xin tun jie dao	62
+演武街道	yan wu jie dao	47
+英额门镇	ying e men zhen	11
+永安台街道	yong an tai jie dao	67
+永陵镇	yong ling zhen	27
+榆林街道	yu lin jie dao	68
+榆树乡	yu shu xiang	16
+站前街道	zhan qian jie dao	72
+章党街道	zhang dang jie dao	56
+章党镇	zhang dang zhen	39
+张甸街道	zhang dian jie dao	65

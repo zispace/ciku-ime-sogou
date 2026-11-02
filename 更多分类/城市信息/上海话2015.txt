@@ -1,0 +1,242 @@
+# 词库名称: 上海话2015
+# 词库分类: 方言
+# 词库描述: 上海话
+# 词条样例: 阿拉、阿无卵、艾的、摆标劲、别筋、蹩脚货
+# 解析词数: 235
+# 解析异常: 0
+
+阿拉	a la	235
+阿无卵	a wu luan	234
+阿无卵冒充金刚钻	a wu luan mao chong jin gang zuan	233
+啊扎里	a zha li	232
+艾的	ai de	231
+奥斯两八开	ao si liang ba kai	230
+扒分	ba fen	228
+巴子	ba zi	229
+摆标劲	bai biao jin	226
+白相	bai xiang	227
+半吊子	ban diao zi	225
+绑到册老了	bang dao ce lao le	224
+宝大祥	bao da xiang	223
+憋当	bie dang	222
+蹩脚货	bie jiao huo	218
+别筋	bie jin	221
+别苗头	bie miao tou	220
+瘪三	bie san	217
+别头	bie tou	219
+猜东猜	cai dong cai	216
+猜东里猜	cai dong li cai	215
+册刮拉新	ce gua la xin	214
+册烂无	ce lan wu	213
+册那	ce na	212
+册泡丝	ce pao si	211
+册丝	ce si	210
+册无	ce wu	209
+馋佬胚	chan lao pei	208
+吃伐	chi fa	207
+吃伐消	chi fa xiao	206
+赤佬	chi lao	204
+吃生活	chi sheng huo	205
+愁头	chou tou	203
+臭要西	chou yao xi	202
+触揢	chu ke	200
+出趟	chu tang	201
+戳壁脚	chuo bi jiao	199
+呲头怪脑	ci tou guai nao	198
+促狭	cu xia	197
+挫刻	cuo ke	196
+错眉头	cuo mei tou	194
+挫气	cuo qi	195
+错气	cuo qi	193
+嗒嗒滴	da da di	192
+打劫	da jie	191
+打头	da tou	190
+当相当	dang xiang dang	189
+捣糨糊	dao jiang hu	188
+的挖	de wa	187
+嗲伐色	dia fa se	186
+抖豁	dou huo	185
+笃定	du ding	184
+发飚	fa biao	183
+伐得噶	fa de ga	182
+伐好	fa hao	181
+伐来塞	fa lai sai	180
+伐灵	fa ling	179
+伐泥伐塞	fa ni fa sai	178
+伐要	fa yao	177
+翻毛腔	fan mao qiang	176
+饭泡粥	fan pao zhou	175
+嘎梁	ga liang	174
+嘎山湖	ga shan hu	173
+港督	gang du	171
+戆了要死	gang le yao si	172
+搞七捏三	gao qi nie san	170
+搿搭	ge da	166
+硌得	ge de	165
+隔闹忙	ge nao mang	169
+隔拼头	ge pin tou	168
+隔手	ge shou	167
+给吃药	gei chi yao	164
+狗鄙道糟	gou bi dao zao	163
+咕古	gu gu	162
+刮讪	gua shan	161
+拐倒	guai dao	160
+掴牢	guai lao	159
+过则	guo ze	158
+哈搓搓	ha cuo cuo	157
+哈刚八刚	ha gang ba gang	156
+哈好白相	ha hao bai xiang	155
+哈宁倒怪	ha ning dao guai	154
+哈切搭巴	ha qie da ba	153
+哈塞无丝	ha sai wu si	152
+哈有劲	ha you jin	151
+憨大	han da	150
+汗嗒嗒滴	han da da di	148
+憨厚厚	han hou hou	149
+夯拨郎当	hang bo lang dang	147
+好伐	hao fa	145
+好好叫	hao hao jiao	144
+好叫	hao jiao	143
+横竖横	heng shu heng	142
+户册册	hu ce ce	141
+花册册	hua ce ce	140
+混腔势	hun qiang shi	138
+混腔丝	hun qiang si	137
+昏特了	hun te le	139
+获乐蜜	huo le mi	136
+急出乌拉	ji chu wu la	135
+价加	jia jia	134
+叫关	jiao guan	132
+绞路子	jiao lu zi	133
+结棍	jie gun	131
+今朝	jin zhao	130
+绝倒	jue dao	129
+看伐	kan fa	128
+看野眼	kan ye yan	127
+空麻袋背米	kong ma dai bei mi	126
+哭出无啦	ku chu wu la	125
+拉差头	la cha tou	124
+辣手	la shou	123
+来塞	lai sai	122
+赖三	lai san	119
+来三伐	lai san fa	121
+莱无三西汤	lai wu san xi tang	120
+老绑瓜	lao bang gua	118
+老菜皮	lao cai pi	117
+老噶	lao ga	116
+老巨	lao ju	115
+老灵额	lao ling e	114
+老卵	lao luan	113
+老塞依额	lao sai yi e	112
+老三老四	lao san lao si	111
+连当目子	lian dang mu zi	110
+拎的清	lin de qing	109
+拎伐清	lin fa qing	108
+灵额	ling e	107
+灵伐	ling fa	106
+噜苏	lu su	105
+落场势	luo chang shi	104
+埋叫	mai jiao	103
+卖相	mai xiang	101
+卖相好	mai xiang hao	100
+买帐	mai zhang	102
+毛估估	mao gu gu	99
+毛毛雨	mao mao yu	98
+么额	me e	97
+么么黑	me me hei	96
+么轻头	me qing tou	95
+么撒	me sa	94
+么事	me shi	93
+么呀	me ya	92
+门槛精	men kan jing	91
+米空	mi kong	89
+迷毛	mi mao	90
+米米小一多多	mi mi xiao yi duo duo	88
+面孔	mian kong	87
+莫子莫国	mo zi mo guo	86
+乃么	nai me	85
+难班	nan ban	84
+腻腥	ni xing	82
+逆子疙瘩	ni zi ge da	83
+拧嘎	ning ga	81
+拗分	niu fen	80
+拗造型	niu zao xing	79
+侬好	nong hao	78
+弄松	nong song	76
+侬想起啊里的白相	nong xiang qi a li de bai xiang	77
+起西	qi xi	75
+牵丝扳藤	qian si ban teng	74
+腔调	qiang diao	73
+去伐	qu fa	72
+缺西	que xi	71
+撒度	sa du	70
+撒么事	sa me shi	69
+撒事体	sa shi ti	68
+撒替	sa ti	67
+塞依	sai yi	66
+扫翻	sao fan	65
+色跟	se gen	64
+色色伯伯	se se bo bo	63
+色仪	se yi	62
+勺勺翻翻	shao shao fan fan	61
+神子悟子	shen zi wu zi	60
+十骨头	shi gu tou	59
+十国斗	shi guo dou	58
+事体	shi ti	57
+刷一顿	shua yi dun	56
+死蟹一只	si xie yi zhi	55
+汰浴	tai yu	54
+泰遭思	tai zao si	53
+谈山海经	tan shan hai jing	50
+摊台	tan tai	52
+摊遭水	tan zao shui	51
+倘伐牢	tang fa lao	49
+淘浆糊	tao jiang hu	48
+特头落胚	te tou luo pei	47
+头皮翘	tou pi qiao	46
+投五投六	tou wu tou liu	45
+脱头落襻	tuo tou luo pan	44
+哇啦哇啦	wa la wa la	43
+妄呆	wang dai	42
+殟塞	wen sai	41
+五海六肿	wu hai liu zhong	38
+勿见	wu jian	37
+呜里嘛里	wu li ma li	39
+焐心	wu xin	36
+污糟糟	wu zao zao	40
+稀葛葛	xi ge ge	33
+西格格	xi ge ge	35
+西里无度	xi li wu du	34
+洗洋刮起	xi yang gua qi	32
+狭气	xia qi	29
+侠气泥心	xia qi ni xin	30
+吓人捣怪	xia ren dao guai	27
+瞎三话四	xia san hua si	31
+霞霞那一噶门	xia xia na yi ga men	28
+闲话	xian hua	26
+乡屋拧	xiang wu ning	25
+小瘪三	xiao bie san	24
+小吊马子	xiao diao ma zi	23
+小噶巴气	xiao ga ba qi	22
+小据头	xiao ju tou	21
+行林行市	xing lin hang shi	146
+呀索	ya suo	20
+眼扑落拓	yan pu luo tuo	19
+要伐	yao fa	18
+野豁豁	ye huo huo	17
+野路子	ye lu zi	16
+移避	yi bi	8
+一脚去	yi jiao qu	15
+伊拉	yi la	10
+咿啦	yi la	9
+乙丝包	yi si bao	7
+一塌刮子	yi ta gua zi	14
+一天世界	yi tian shi jie	13
+一眼眼	yi yan yan	12
+一只鼎	yi zhi ding	11
+有伐	you fa	6
+有数	you shu	5
+月色	yue se	4
+扎台型	zha tai xing	2
+组撒	zu sa	1
+揝劲	zuan jin	3

@@ -1,0 +1,70 @@
+# 词库名称: 新罗区地名
+# 词库分类: 福建
+# 词库描述: 新罗区部分地名
+# 词条样例: 中城街道办事处、东城、南城街道办事处、铁山镇、雁石
+# 解析词数: 63
+# 解析异常: 0
+
+白沙	bai sha	44
+白沙镇	bai sha zhen	45
+宝泰	bao tai	9
+曹溪	cao xi	11
+曹溪镇	cao xi zhen	12
+大池	da chi	28
+大池镇	da chi zhen	29
+登高	deng gao	23
+东城	dong cheng	58
+东城街道办事处	dong cheng jie dao ban shi chu	59
+东宫下	dong gong xia	6
+东肖	dong xiao	32
+东肖镇	dong xiao zhen	33
+东兴	dong xing	7
+红坊	hong fang	34
+红坊镇	hong fang zhen	35
+黉门前	hong men qian	3
+虎岭	hu ling	16
+佳宝	jia bao	14
+见龙桥	jian long qiao	5
+江山	jiang shan	40
+江山乡	jiang shan xiang	41
+韭菜园	jiu cai yuan	17
+九一北路	jiu yi bei lu	20
+九一路	jiu yi lu	18
+九一南路	jiu yi nan lu	19
+莲山寺	lian shan si	4
+龙川	long chuan	21
+龙津河	long jin he	22
+龙门	long men	24
+龙门镇	long men zhen	25
+龙腾路	long teng lu	10
+美山	mei shan	46
+美山村	mei shan cun	47
+南城	nan cheng	56
+南城街道办事处	nan cheng jie dao ban shi chu	57
+瑞德	rui de	1
+社兴	she xing	8
+适中	shi zhong	26
+适中镇	shi zhong zhen	27
+苏坂	su ban	48
+苏坂乡	su ban xiang	49
+天马山	tian ma shan	13
+铁山	tie shan	52
+铁山镇	tie shan zhen	53
+万安	wan an	42
+万安镇	wan an zhen	43
+西陂	xi bei	36
+西陂镇	xi bei zhen	37
+西城	xi cheng	54
+西城街道办事处	xi cheng jie dao ban shi chu	55
+西兴桥	xi xing qiao	15
+小池	xiao chi	30
+小池镇	xiao chi zhen	31
+小溪桥	xiao xi qiao	2
+新罗	xin luo	62
+新罗区	xin luo qu	63
+岩山	yan shan	38
+岩山乡	yan shan xiang	39
+雁石	yan shi	50
+雁石镇	yan shi zhen	51
+中城	zhong cheng	60
+中城街道办事处	zhong cheng jie dao ban shi chu	61

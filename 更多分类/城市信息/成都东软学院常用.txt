@@ -1,0 +1,303 @@
+# 词库名称: 成都东软学院常用
+# 词库分类: 四川
+# 词库描述: 成都东软信息学院常用的词。包括团队名称，老师姓名，组织名称，专业名，以及地点名
+# 词条样例: 东软、大学生创业中心、数字化中心、院团委学生、信息技术与商务管理系、英语强化
+# 解析词数: 296
+# 解析异常: 0
+
+安蕊	an rui	93
+百度贴吧东软吧	bai du tie ba dong ruan ba	7
+财务信息管理	cai wu xin xi guan li	267
+曹毅	cao yi	150
+曾丽	ceng li	85
+柴英明	chai ying ming	29
+产品造型设计	chan pin zao xing she ji	272
+陈建	chen jian	110
+陈鸥	chen ou	35
+晨望	chen wang	16
+晨望电脑	chen wang dian nao	15
+陈文飞	chen wen fei	108
+陈文卓	chen wen zhuo	109
+陈晓兰	chen xiao lan	36
+成都东软	cheng du dong ruan	295
+成都东软信息学院	cheng du dong ruan xin xi xue yuan	293
+成都东软学院	cheng du dong ruan xue yuan	294
+创想	chuang xiang	213
+崔柳	cui liu	58
+大观	da guan	251
+大连东软	da lian dong ruan	245
+大学生传媒中心	da xue sheng chuan mei zhong xin	196
+大学生创业中心	da xue sheng chuang ye zhong xin	292
+大学生实践促进协会	da xue sheng shi jian cu jin xie hui	242
+大学生艺术团	da xue sheng yi shu tuan	194
+大艺团	da yi tuan	195
+代霞	dai xia	181
+邓敏	deng min	112
+电商协会	dian shang xie hui	235
+电子商务教研室	dian zi shang wu jiao yan shi	186
+电子商务协会	dian zi shang wu xie hui	236
+定制班	ding zhi ban	283
+东北大学	dong bei da xue	256
+动漫社	dong man she	225
+动漫设计与制作	dong man she ji yu zhi zuo	275
+东软	dong ruan	296
+东软大道	dong ruan da dao	255
+东软大道号	dong ruan da dao hao	254
+东软励志学子奖学金	dong ruan li zhi xue zi jiang xue jin	204
+东软软件园	dong ruan ruan jian yuan	265
+东软贴吧	dong ruan tie ba	6
+董祥千	dong xiang qian	119
+段恩泽讲义	duan en ze jiang yi	139
+段永佳	duan yong jia	46
+方伟	fang wei	53
+付一君	fu yi jun	182
+傅征宇	fu zheng yu	176
+高尔夫球场	gao er fu qiu chang	249
+高雅	gao ya	105
+龚传星	gong chuan xing	28
+公益服务社	gong yi fu wu she	228
+沟通与演讲	gou tong yu yan jiang	203
+国家励志奖学金	guo jia li zhi jiang xue jin	205
+韩洋	han yang	34
+豪生大酒店	hao sheng da jiu dian	248
+贺敏	he min	116
+何雄	he xiong	27
+侯宗浩	hou zong hao	177
+胡琴	hu qin	42
+胡秋菊	hu qiu ju	74
+胡松	hu song	25
+户外运动社团	hu wai yun dong she tuan	224
+胡晓飞	hu xiao fei	75
+华天奖学金	hua tian jiang xue jin	266
+环保协会	huan bao xie hui	227
+黄波	huang bo	101
+黄成	huang cheng	102
+黄平	huang ping	103
+黄婷	huang ting	30
+黄文富	huang wen fu	70
+黄铉	huang xuan	100
+黄仲宇	huang zhong yu	31
+惠普金牌服务	hui pu jin pai fu wu	0
+活动中心	huo dong zhong xin	188
+伙管会	huo guan hui	192
+基础教学部	ji chu jiao xue bu	287
+季建华	ji jian hua	164
+计科系分团委学生会	ji ke xi fen tuan wei xue sheng hui	260
+计算机多媒体技术	ji suan ji duo mei ti ji shu	273
+计算机网络技术	ji suan ji wang luo ji shu	281
+计算机网络协会	ji suan ji wang luo xie hui	239
+计算机信息管理	ji suan ji xin xi guan li	271
+计算机应用技术	ji suan ji ying yong ji shu	280
+佳惠超市	jia hui chao shi	17
+简单务实美	jian dan wu shi mei	206
+菅永超	jian yong chao	120
+蒋利明	jiang li ming	8
+教育创造学生价值	jiao yu chuang zao xue sheng jia zhi	207
+街舞社	jie wu she	223
+金洋	jin yang	37
+精品课程	jing pin ke cheng	124
+敬晓龙	jing xiao long	26
+鞠	ju	106
+鞠磊	ju lei	107
+聚齐	ju qi	217
+军屯锅盔	jun tun guo kui	9
+客户关系管理	ke hu guan xi guan li	270
+酷纹	ku wen	212
+会计协会	kuai ji xie hui	237
+兰州拉面	lan zhou la mian	10
+李	li	144
+李北希	li bei xi	185
+李丹	li dan	149
+李光俊	li guang jun	148
+李华天	li hua tian	208
+李敏	li min	24
+李为毅	li wei yi	84
+李勇	li yong	147
+李咏霞	li yong xia	51
+李宇飞	li yu fei	50
+李玥	li yue	146
+李跃璧	li yue bi	49
+李蕴	li yun	83
+李祝生	li zhu sheng	145
+梁鸡肉	liang ji rou	246
+廖长吟	liao chang yin	57
+林琳	lin lin	140
+刘福刚	liu fu gang	95
+刘积仁	liu ji ren	209
+刘凌晨	liu ling chen	23
+刘梅	liu mei	174
+刘弄	liu nong	65
+刘世平	liu shi ping	97
+刘娅川	liu ya chuan	96
+刘移民	liu yi min	173
+刘兆宏	liu zhao hong	175
+鲁英	lu ying	33
+罗鸡肉	luo ji rou	247
+罗频捷	luo pin jie	122
+罗庆媛	luo qing yuan	43
+罗艳	luo yan	123
+吕光宏	lv guang hong	3
+马克思主义中国化	ma ke si zhu yi zhong guo hua	201
+麻亚东	ma ya dong	32
+毛邓三	mao deng san	202
+毛丽娟	mao li juan	138
+南海东软	nan hai dong ruan	244
+宁多彪	ning duo biao	163
+欧阳志文	ou yang zhi wen	18
+评估	ping gu	73
+乒乓球社	ping pang qiu she	222
+乔付军	qiao fu jun	183
+勤工助学中心	qin gong zhu xue zhong xin	241
+秦海玉	qin hai yu	125
+青城后山	qing cheng hou shan	1
+青城山软件	qing cheng shan ruan jian	262
+青城山软件产业基地	qing cheng shan ruan jian chan ye ji di	263
+青年志愿者协会	qing nian zhi yuan zhe xie hui	199
+情人路	qing ren lu	12
+青软	qing ruan	216
+青协	qing xie	198
+青幽街	qing you jie	253
+屈强	qu qiang	60
+任松玲	ren song ling	66
+日语强化	ri yu qiang hua	279
+软件技术	ruan jian ji shu	282
+软件园	ruan jian yuan	264
+山田贤治	shan tian xian zhi	59
+商务中心	shang wu zhong xin	14
+社联	she lian	197
+社团联合会	she tuan lian he hui	261
+沈阳东软	shen yang dong ruan	243
+食府	shi fu	11
+施刚	shi gang	151
+世佳	shi jia	215
+施杨	shi yang	52
+数字化教学中心	shu zi hua jiao xue zhong xin	290
+数字化中心	shu zi hua zhong xin	291
+双节棍社	shuang jie gun she	220
+双星超市	shuang xing chao shi	5
+四叶草	si ye cao	219
+宋庆荣	song qing rong	22
+随古音乐社	sui gu yin le she	226
+孙放	sun fang	61
+孙茜	sun qian	94
+太平镇	tai ping zhen	252
+跆拳道社	tai quan dao she	221
+谭力	tan li	2
+谭满益	tan man yi	72
+谭赞	tan zan	41
+唐柯	tang ke	167
+唐凌琳	tang ling lin	63
+唐远涛	tang yuan tao	166
+天鹅源	tian e yuan	13
+天弈	tian yi	218
+团课	tuan ke	193
+外联部	wai lian bu	191
+外语教学部	wai yu jiao xue bu	286
+王彩	wang cai	130
+王常远	wang chang yuan	131
+汪琛	wang chen	200
+王春秀	wang chun xiu	129
+王海金	wang hai jin	128
+王宏	wang hong	132
+王会	wang hui	134
+王吉星	wang ji xing	133
+王晶	wang jing	78
+王俊	wang jun	44
+王磊	wang lei	76
+王礼堂	wang li tang	127
+网络教研室	wang luo jiao yan shi	187
+网络协会	wang luo xie hui	238
+网络信息部	wang luo xin xi bu	190
+王世斌	wang shi bin	136
+汪学彬	wang xue bin	81
+王亚南	wang ya nan	135
+王颖	wang ying	126
+王枝华	wang zhi hua	77
+王志伟	wang zhi wei	79
+微创	wei chuang	211
+微软创新协会	wei ruan chuang xin xie hui	232
+文贝贝	wen bei bei	87
+温荷	wen he	137
+温茜	wen qian	45
+文武	wen wu	152
+文学社	wen xue she	234
+文艺部	wen yi bu	189
+吴林桧	wu lin gui	64
+物流管理	wu liu guan li	269
+物流协会	wu liu xie hui	233
+吴旭	wu xu	170
+夏磊	xia lei	165
+夏黎	xia li	62
+向润	xiang run	171
+肖辉成	xiao hui cheng	21
+肖铮	xiao zheng	121
+谢多强	xie duo qiang	117
+谢小凤	xie xiao feng	20
+信安	xin an	276
+信管系	xin guan xi	284
+信管系分团委学生会	xin guan xi fen tuan wei xue sheng hui	259
+心理健康协会	xin li jian kang xie hui	230
+信息安全技术	xin xi an quan ji shu	277
+信息技术应用研究中心	xin xi ji shu ying yong yan jiu zhong xin	4
+信息技术与商务管理系	xin xi ji shu yu shang wu guan li xi	285
+心协	xin xie	229
+新雨	xin yu	214
+熊永福	xiong yong fu	80
+徐佳	xu jia	54
+徐建华	xu jian hua	88
+许雪峰	xu xue feng	118
+学工部	xue gong bu	258
+学生会	xue sheng hui	289
+学生实践促进协会	xue sheng shi jian cu jin xie hui	231
+晏军	yan jun	86
+严晓璧	yan xiao bi	69
+严英	yan ying	184
+杨浩磊	yang hao lei	82
+杨世瀚	yang shi han	143
+杨云超	yang yun chao	142
+杨云庆	yang yun qing	48
+杨志武	yang zhi wu	141
+杨梓英	yang zi ying	47
+尹木	yin mu	162
+影视动画	ying shi dong hua	274
+营销与策划	ying xiao yu ce hua	268
+英语强化	ying yu qiang hua	278
+英语协会	ying yu xie hui	240
+余航	yu hang	178
+于洁	yu jie	68
+于苗	yu miao	67
+余新桥	yu xin qiao	179
+余阳	yu yang	98
+余真翰	yu zhen han	99
+院团委学生	yuan tuan wei xue sheng	288
+张兵讲义	zhang bing jiang yi	159
+张池	zhang chi	92
+张红	zhang hong	91
+张洁	zhang jie	155
+张蕾	zhang lei	89
+张俪馨	zhang li xin	56
+张小华	zhang xiao hua	158
+张晓鹏	zhang xiao peng	55
+张艳玲	zhang yan ling	90
+张扬	zhang yang	154
+张扬楼材	zhang yang lou cai	156
+张轶	zhang yi	153
+张应辉	zhang ying hui	257
+张志军	zhang zhi jun	157
+赵璧	zhao bi	40
+赵海燕	zhao hai yan	114
+赵荷	zhao he	113
+赵文革	zhao wen ge	115
+赵媛媛	zhao yuan yuan	71
+郑佳	zheng jia	39
+郑文婵	zheng wen chan	38
+郑志静	zheng zhi jing	19
+仲宝才	zhong bao cai	180
+钟世全	zhong shi quan	111
+中兴镇	zhong xing zhen	250
+周峰	zhou feng	169
+周鹏	zhou peng	168
+助理团队	zhu li tuan dui	210
+庄建	zhuang jian	161
+庄重	zhuang zhong	160
+卓能文	zhuo neng wen	172

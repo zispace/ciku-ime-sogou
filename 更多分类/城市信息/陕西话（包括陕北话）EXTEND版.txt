@@ -1,0 +1,248 @@
+# 词库名称: 陕西话（包括陕北话）EXTEND版
+# 词库分类: 陕西
+# 词库描述: 谨献给挚爱的小珏珏（大连外国语学院） 词汇贡献者：西安邮电学院数理系信息与计算科学0702班princegyw
+# 词条样例: 木犊娃、木犊、球蹲脸、塞黑拐、显花
+# 解析词数: 241
+# 解析异常: 0
+
+挨挫	ai cuo	208
+安居	an ju	78
+百米大道	bai mi da dao	79
+半拉子	ban la zi	212
+板子	ban zi	90
+包逗	bao dou	138
+保急	bao ji	139
+宝塔山	bao ta shan	102
+毕咧	bi lie	220
+鼻塌憨水	bi ta han shui	8
+冰溜子	bing liu zi	165
+不灵醒	bu ling xing	187
+擦们	ca men	43
+茬戏	cha xi	18
+成松蓝	cheng song lan	67
+吃蓝么	chi lan me	103
+吃了么	chi liao me	4
+串可蓝	chuan ke lan	9
+纯粹	chun cui	70
+瓷锤子	ci chui zi	170
+瓷马二愣	ci ma er leng	135
+瓷嘛二楞	ci ma er leng	140
+瓷实	ci shi	217
+瓷怂	ci song	169
+打发娃	da fa wa	209
+单蹦人	dan beng ren	144
+道擦	dao ca	38
+道仓	dao cang	2
+倒势	dao shi	30
+电壶	dian hu	155
+奠酒	dian jiu	162
+丢吨	diu dun	225
+丢盹	diu dun	142
+都成松蓝	dou cheng song lan	66
+兜兜	dou dou	152
+逗火	dou huo	231
+毒子	du zi	46
+多或	duo huo	39
+恶水	e shui	160
+二道该	er dao gai	98
+二杆子	er gan zi	236
+二糊糊	er hu hu	204
+二马路	er ma lu	101
+二球	er qiu	235
+二庄科	er zhuang ke	71
+浮起	fu qi	112
+嘎达马西	ga da ma xi	198
+旮旯	ga la	222
+擀面皮	gan mian pi	124
+高四五	gao si wu	83
+搞笑	gao xiao	23
+咯戳	ge chuo	44
+圪蹴	ge cu	241
+圪蹴哈	ge cu ha	45
+圪圪拧拧	ge ge ning ning	205
+革旧哈	ge jiu ha	128
+各囊	ge nang	28
+格西打晃	ge xi da huang	107
+瓜瓜	gua gua	202
+刮迷失念	gua mi shi nian	136
+刮批	gua pi	127
+瓜熊瓷锤	gua xiong ci chui	171
+哈七搅	ha qi jiao	110
+哈事	ha shi	175
+哈水	ha shui	153
+哈说	ha shuo	69
+哈松	ha song	131
+害哈勒	hai ha le	99
+憨儿	han er	32
+憨流少势	han liu shao shi	50
+航标	hang biao	24
+好蓝	hao lan	97
+好蓝么	hao lan me	126
+好利来	hao li lai	86
+好事情	hao shi qing	73
+黑天打洞	hei tian da dong	6
+哄人	hong ren	137
+红树林	hong shu lin	25
+红堂瓜水	hong tang gua shui	197
+后生	hou sheng	94
+胡吹冒撂	hu chui mao liao	143
+胡凑	hu cou	176
+唿噜	hu lu	114
+胡谝	hu pian	141
+胡砌	hu qi	173
+挥笔	hui bi	89
+灰怂	hui song	21
+夹夹	jia jia	147
+煎饼	jian bing	122
+贱货	jian huo	27
+煎水	jian shui	154
+叫驴	jiao lv	168
+就那么个	jiu na me ge	55
+局劲	ju jing	40
+尻门子	kao men zi	156
+尻子	kao zi	184
+可儿了	ke er le	57
+刻立马嚓	ke li ma cha	191
+啦当	la dang	10
+拉话	la hua	60
+拉里了	la li le	64
+烂货	lan huo	26
+拦羊	lan yang	11
+涝池	lao chi	149
+牢饭	lao fan	72
+老家亲	lao jia qin	111
+老蛙	lao wa	167
+老碗	lao wan	164
+嘹咋咧	liao za lie	130
+撩咂咧	liao za lie	196
+灵醒	ling xing	188
+驴哈的	lv ha de	36
+麻达	ma da	195
+马家湾	ma jia wan	81
+麻利拾翻	ma li shi fan	109
+麻眼事	ma yan shi	232
+蛮势	man shi	214
+茅房	mao fang	166
+毛鬼神	mao gui shen	12
+么蓝	me lan	117
+么麻达	me ma da	194
+么门	me men	15
+么念塞	me nian sai	183
+么求意思	me qiu yi si	92
+么怂相	me song xiang	189
+没求意思	mei qiu yi si	3
+闷松	men song	134
+猛好蓝	meng hao lan	53
+梦胡	meng hu	113
+米汤	mi tang	49
+莫麻达	mo ma da	146
+莫相	mo xiang	199
+莫熊相	mo xiong xiang	219
+木犊	mu du	237
+木犊娃	mu du wa	238
+木囊	mu nang	54
+哪可也	na ke ye	104
+难场	nan chang	206
+难畅	nan chang	192
+难活	nan huo	61
+闹一瓶	nao yi ping	82
+能行	neng xing	125
+你甘没事么	ni gan mei shi me	33
+你说什嘛	ni shuo shen ma	35
+腻子	ni zi	157
+捻不处处	nian bu chu chu	132
+蔫人	nian ren	174
+年似	nian si	63
+爬远远	pa yuan yuan	68
+匹比害菜	pi bi hai cai	108
+皮实	pi shi	193
+谝闲传	pian xian chuan	239
+品麻	pin ma	180
+泼烦	po fan	215
+婆姨	po yi	17
+悄班子些	qiao ban zi xie	5
+悄悄的	qiao qiao de	75
+怯火	qie huo	213
+挈子	qie zi	161
+清凉山	qing liang shan	85
+球不顶	qiu bu ding	223
+球蹲脸	qiu dun lian	234
+求眉鼠眼	qiu mei shu yan	13
+求脑蛋子	qiu nao dan zi	88
+球势架子	qiu shi jia zi	203
+求势蓝	qiu shi lan	65
+求势子	qiu shi zi	59
+球炸二五	qiu zha er wu	7
+然杆子	ran gan zi	133
+瓤人	rang ren	211
+人风理至	ren feng li zhi	105
+日把川	ri ba chuan	29
+日毛个喘	ri mao ge chuan	19
+日塌	ri ta	224
+日眼	ri yan	51
+塞黑拐	sai hei guai	233
+搡眼	sang yan	221
+骚亲	sao qin	56
+骚情	sao qing	210
+涩皮	se pi	41
+森人	sen ren	177
+杀革	sha ge	115
+上杆子	shang gan zi	200
+拾掇	shi duo	16
+失笑	shi xiao	93
+拴整	shuan zheng	22
+栓整	shuan zheng	116
+似达	si da	62
+怂人	song ren	1
+怂相	song xiang	190
+酸眉流眼	suan mei liu yan	58
+碎猴	sui hou	230
+碎怂	sui song	186
+碎娃	sui wa	229
+碎子	sui zi	31
+碎揍儿	sui zou er	228
+孙子差	sun zi cha	91
+太熬蓝	tai ao lan	95
+太猛蓝	tai meng lan	96
+秃舌蛋流	tu she dan liu	106
+歪人	wai ren	181
+腕托	wan tuo	121
+窝窝	wo wo	148
+细发	xi fa	218
+惜惶	xi huang	216
+瞎了	xia le	201
+瞎熊	xia xiong	172
+闲传	xian chuan	145
+显花	xian hua	227
+献餮	xian tie	163
+学谎	xue huang	20
+亚来黑老	ya lai hei lao	47
+亚圣	ya sheng	100
+佯打各思	yang da ge si	87
+洋火	yang huo	150
+洋碱	yang jian	158
+洋柿子	yang shi zi	151
+洋洋务务	yang yang wu wu	52
+洋芋擦擦	yang yu ca ca	123
+洋芋叉叉	yang yu cha cha	84
+夜天	ye tian	48
+油馍馍	you mo mo	77
+油旋	you xuan	119
+咋个相	za ge xiang	207
+杂了	za le	74
+咂咧	za lie	240
+贼怂	zei song	185
+贼娃子	zei wa zi	182
+沾布	zhan bu	159
+展趟	zhan tang	42
+招识	zhao shi	179
+折夺	zhe duo	14
+挣人	zheng ren	226
+肿货	zhong huo	37
+中心街	zhong xin jie	80
+猪唠唠	zhu lao lao	178
+子长煎饼	zi chang jian bing	76
+奏是	zou shi	120
+奏四	zou si	129
+做甚了	zuo shen le	34
+做甚者了	zuo shen zhe le	118

@@ -1,0 +1,63 @@
+# 词库名称: 临沂话
+# 词库分类: 山东
+# 词库描述: 欢迎添加词条
+# 词条样例: 喔了盖、踢溜滑、咕雍、焉幽、啦呱
+# 解析词数: 56
+# 解析异常: 0
+
+俺木有	an mu you	52
+巴棍子	ba gun zi	3
+把瞎	ba xia	2
+白这样	bai zhe yang	53
+板正的	ban zheng de	26
+北直	bei zhi	28
+不得闲	bu de xian	29
+材坏	cai huai	41
+才将忙	cai jiang mang	31
+大凝	da ning	32
+当央	dang yang	27
+嘚为的	de wei de	47
+腚门子	ding men zi	8
+恶了藏	e le cang	14
+恶样人	e yang ren	50
+二杵	er chu	1
+耳刀	er dao	10
+嘎伙	ga huo	20
+干熊的	gan xiong de	13
+隔了拜子	ge le bai zi	55
+咕雍	gu yong	43
+怪能来	guai neng lai	46
+齁咸	hou xian	6
+煎柠	jian ning	51
+接留猴子	jie liu hou zi	17
+厥丫子	jue ya zi	7
+啦呱	la gua	40
+溜溜钻	liu liu zuan	49
+麻朗的	ma lang de	44
+猫猴子	mao hou zi	19
+迷勒狗子	mi le gou zi	21
+曲黑	qu hei	15
+沙白	sha bai	16
+剔亮	ti liang	34
+踢溜滑	ti liu hua	48
+头副	tou fu	11
+喔了盖	wo le gai	54
+我一脚派死你	wo yi jiao pai si ni	12
+乌喽牛子	wu lou niu zi	39
+西甜	xi tian	5
+下巴壳子	xia ba ke zi	9
+闲唬	xian hu	35
+信划	xin hua	25
+焉幽	yan you	42
+洋车子	yang che zi	33
+洋茄子气球	yang qie zi qi qiu	4
+洋柿子	yang shi zi	30
+臧文	zang wen	18
+扎古	zha gu	38
+这护的	zhe hu de	24
+这黄子	zhe huang zi	23
+真恣	zhen zi	45
+转嗝喽	zhuan ge lou	56
+奏绳么的	zou sheng me de	37
+作死	zuo si	36
+作业	zuo ye	22

@@ -1,0 +1,80 @@
+# 词库名称: 安康所有公交站点
+# 词库分类: 陕西
+# 词库描述: 安康所有公交站点 2008.7.20
+# 词条样例: 马坎、建民镇、火车站、巴山绢纺厂
+# 解析词数: 73
+# 解析异常: 0
+
+安师一安大	an shi yi an da	12
+安铁石化	an tie shi hua	73
+安旬路口	an xun lu kou	72
+安运司	an yun si	71
+巴山绢纺厂	ba shan juan fang chang	70
+北医大	bei yi da	11
+滨江大道	bin jiang da dao	69
+长兴小区	chang xing xiao qu	30
+朝阳小区	chao yang xiao qu	10
+电信小区	dian xin xiao qu	29
+二师范	er shi fan	52
+付家河	fu jia he	28
+府苑小区	fu yuan xiao qu	51
+供电局	gong dian ju	9
+工业园	gong ye yuan	68
+鼓楼街	gu lou jie	67
+果园小区	guo yuan xiao qu	50
+红卫桥	hong wei qiao	27
+后张岭	hou zhang ling	66
+化工厂一兴华小区	hua gong chang yi xing hua xiao qu	48
+花园沟	hua yuan gou	49
+黄沟村	huang gou cun	26
+回收公司	hui shou gong si	25
+火车站	huo che zhan	65
+建民镇	jian min zhen	64
+健平水泥厂	jian ping shui ni chang	63
+江北饭店	jiang bei fan dian	62
+解放路口	jie fang lu kou	47
+金川门	jin chuan men	46
+金堂寺	jin tang si	24
+金州康城	jin zhou kang cheng	45
+雷神殿	lei shen dian	23
+马坎	ma kan	61
+培新街口	pei xin jie kou	44
+区招待所	qu zhao dai suo	43
+人民商场	ren min shang chang	22
+三局公园	san ju gong yuan	21
+三局机关	san ju ji guan	42
+三局技校	san ju ji xiao	60
+三局医院	san ju yi yuan	20
+缫丝厂	sao si chang	41
+市防疫站	shi fang yi zhan	8
+市公交总公司	shi gong jiao zong gong si	40
+世纪新村	shi ji xin cun	19
+市政府	shi zheng fu	39
+市中医院	shi zhong yi yuan	18
+水电总厂	shui dian zong chang	59
+天龙宾馆	tian long bin guan	58
+通用机械厂	tong yong ji xie chang	17
+通用机械厂新址	tong yong ji xie chang xin zhi	38
+王家窑	wang jia yao	57
+卫校	wei xiao	16
+污水处理厂	wu shui chu li chang	7
+五星街口	wu xing jie kou	6
+西渡口	xi du kou	56
+香溪路口	xiang xi lu kou	5
+消防支队	xiao fang zhi dui	4
+鞋厂	xie chang	15
+信合广场	xin he guang chang	3
+新华书店	xin hua shu dian	37
+兴安广场	xing an guang chang	14
+兴安门	xing an men	55
+兴华市场	xing hua shi chang	54
+烟草公司	yan cao gong si	2
+晏台市场	yan tai shi chang	36
+瀛湖路口	ying hu lu kou	35
+影剧院	ying ju yuan	34
+邮电广场	you dian guang chang	53
+油房街	you fang jie	33
+育才路东口	yu cai lu dong kou	13
+枣园	zao yuan	32
+张沟桥头	zhang gou qiao tou	1
+张家坎	zhang jia kan	31

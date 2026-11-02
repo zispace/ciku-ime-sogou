@@ -1,0 +1,96 @@
+# 词库名称: 黔东南方言普遍版
+# 词库分类: 贵州
+# 词库描述: 这些都是属于黔东南`特有的方言词库`喜欢的黔东南人顶我一个喔!(*^__^*) 嘻嘻……
+# 词条样例: 万博、品客、蓝爵、酸汤鱼、你真叻憨、恶霸
+# 解析词数: 89
+# 解析异常: 0
+
+爱讲没讲	ai jiang mei jiang	41
+哎哟嚜	ai yo me	27
+包里包气的	bao li bao qi de	46
+包气	bao qi	78
+草狗	cao gou	63
+草寇	cao kou	64
+吃庖汤	chi pao tang	13
+臭豆腐	chou dou fu	81
+捶胸口克	chui xiong kou ke	7
+大十字	da shi zi	89
+倒憨不痴的	dao han bu chi de	47
+得吃没	dei chi mei	20
+恶霸	e ba	73
+搞掰	gao bai	71
+搞饭啊	gao fan a	12
+搞快点	gao kuai dian	11
+狗杂种	gou za zhong	2
+哈到路没	ha dao lu mei	36
+哈鸡巴	ha ji ba	70
+哈没到路	ha mei dao lu	37
+继续装哈	ji xu zhuang ha	31
+贱批	jian pi	55
+讲卵	jiang luan	51
+讲你妹	jiang ni mei	75
+金泉湖	jin quan hu	68
+伉伐	kang fa	23
+可可以	ke ke yi	29
+克哪点嘛	ke na dian ma	40
+克哪点耍	ke na dian shua	6
+蓝爵	lan jue	83
+妈了个巴子的	ma le ge ba zi de	3
+毛娃娃	mao wa wa	57
+霉逼	mei bi	43
+霉得很啊	mei de hen a	44
+莫惹我	mo re wo	9
+你古到整嘛	ni gu dao zheng ma	21
+你哈没哈嘛	ni ha mei ha ma	77
+你讲甚子掰喔	ni jiang shen zi bai wo	61
+你克那点	ni ke na dian	79
+你没是一般的哈	ni mei shi yi ban de ha	16
+你脑壳有包	ni nao ke you bao	49
+你脑壳着门夹啦	ni nao ke zhe men jia la	48
+你少哈点	ni shao ha dian	65
+你听我给你摆	ni ting wo gei ni bai	72
+你想笼我	ni xiang long wo	62
+你像你妈卵样	ni xiang ni ma luan yang	17
+你在哪个卡卡上	ni zai na ge ka ka shang	53
+你找捶	ni zhao chui	8
+你真叻憨	ni zhen le han	76
+你真勒啰嗦	ni zhen le luo suo	10
+你装包嘛	ni zhuang bao ma	58
+弄嘎	nong ga	59
+泡椒牛肉粉	pao jiao niu rou fen	80
+批话多	pi hua duo	50
+品客	pin ke	84
+奇饭	qi fan	60
+穷得要死啊	qiong de yao si a	5
+穷得一逼	qiong de yi bi	34
+日农	ri nong	54
+算卵啊	suan luan a	42
+酸汤鱼	suan tang yu	82
+随伯伯我	sui bo bo wo	18
+土牛	tu niu	38
+万博	wan bo	86
+玩那样须花	wan na yang xu hua	35
+为哪样	wei na yang	19
+我爱我家老婆王妮	wo ai wo jia lao po wang ni	1
+我没爱讲啊	wo mei ai jiang a	67
+我日你妹	wo ri ni mei	30
+我杀你叻	wo sha ni le	74
+我杂个闯到你这种人喔	wo za ge chuang dao ni zhe zhong ren wo	45
+乡古	xiang gu	39
+香香盐巴	xiang xiang yan ba	14
+小麻逼	xiao ma bi	56
+小十字	xiao shi zi	88
+行行	xing xing	28
+休丢你阿妈	xiu diu ni a ma	24
+休伐	xiu fa	25
+休鸡米	xiu ji mi	26
+要得嘛	yao de ma	4
+夜色	ye se	85
+遇得到喔	yu de dao wo	52
+着药没	zhe yao mei	22
+真叻是个草包	zhen le shi ge cao bao	15
+中博	zhong bo	87
+拽个鸡巴	zhuai ge ji ba	33
+拽个卵	zhuai ge luan	32
+装死嘛	zhuang si ma	66
+走没走	zou mei zou	69

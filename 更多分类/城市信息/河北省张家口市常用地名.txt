@@ -1,0 +1,197 @@
+# 词库名称: 河北省张家口市常用地名
+# 词库分类: 行政区划地名
+# 词库描述: 张家口常用地名，收录县名和常用街道名。 有个别不太常用或不太肯定的地名没有收录，希望留言补充。
+# 词条样例: 西城、南壕堑、怀安、赤城、崇礼、尚义
+# 解析词数: 190
+# 解析异常: 0
+
+安家沟	an jia gou	86
+八角台	ba jiao tai	65
+白家沟	bai jia gou	44
+宝善街	bao shan jie	145
+北菜园	bei cai yuan	155
+北环	bei huan	55
+北教场坡	bei jiao chang po	96
+北市场	bei shi chang	37
+北新村	bei xin cun	92
+北站	bei zhan	16
+泊晶翰	bo jing han	12
+堡子里	bu zi li	99
+草厂巷	cao chang xiang	104
+茶坊	cha fang	128
+柴沟堡	chai gou bu	171
+长青路	chang qing lu	110
+赤城	chi cheng	176
+崇礼	chong li	175
+串窑街	chuan yao jie	93
+赐儿山	ci er shan	123
+大巷子	da hang zi	103
+大好河山	da hao he shan	82
+大境门	da jing men	83
+大清河	da qing he	3
+丹拉高速	dan la gao su	75
+德胜街	de sheng jie	141
+帝达	di da	15
+帝广	di guang	14
+东安	dong an	151
+东安大街	dong an da jie	150
+东河沿	dong he yan	167
+东环	dong huan	58
+东建街	dong jian jie	165
+东建南街	dong jian nan jie	164
+东山坡	dong shan po	46
+东升	dong sheng	24
+东市场	dong shi chang	38
+东兴路	dong xing lu	40
+东窑子	dong yao zi	84
+二道坝	er dao ba	62
+冯窑厂	feng yao chang	113
+福安街	fu an jie	42
+高家屯	gao jia tun	90
+高庙	gao miao	134
+工人村	gong ren cun	127
+工人新村	gong ren xin cun	91
+工业横街	gong ye heng jie	136
+工业街	gong ye jie	139
+公园路	gong yuan lu	109
+古宏庙街	gu hong miao jie	119
+鼓楼西街	gu lou xi jie	98
+沽源	gu yuan	184
+观音堂	guan yin tang	31
+光明街	guang ming jie	68
+光中路	guang zhong lu	94
+汉桥街	han qiao jie	144
+黑石坝	hei shi ba	159
+恒通	heng tong	23
+红旗楼	hong qi lou	126
+怀安	huai an	180
+怀来	huai lai	178
+惠民里	hui min li	43
+祭风台	ji feng tai	50
+吉家坊	ji jia fang	85
+建国路	jian guo lu	166
+建设西街	jian she xi jie	67
+胶泥湾	jiao ni wan	27
+解放大街	jie fang da jie	147
+解放桥	jie fang qiao	6
+金鼎	jin ding	19
+金凤	jin feng	21
+金街	jin jie	152
+京化高速	jing hua gao su	53
+京新高速	jing xin gao su	52
+京张高速	jing zhang gao su	76
+康保	kang bao	185
+孔家庄	kong jia zhuang	170
+蓝鲸	lan jing	22
+老鸦庄	lao ya zhuang	130
+林园路	lin yuan lu	47
+陵园路	ling yuan lu	162
+柳树屯	liu shu tun	135
+龙泉广场	long quan guang chang	29
+马道底	ma dao di	102
+马路东	ma lu dong	39
+马路街	ma lu jie	153
+馒头山	man tou shan	124
+煤机	mei ji	60
+美人沟	mei ren gou	111
+蒙古营	meng gu ying	116
+明德北	ming de bei	122
+明德南	ming de nan	121
+南菜园	nan cai yuan	154
+南壕堑	nan hao qian	173
+南环	nan huan	56
+南口	nan kou	142
+南市场	nan shi chang	36
+南营坊	nan ying fang	45
+南站	nan zhan	17
+泥河湾	ni he wan	26
+宁远	ning yuan	88
+宁远堡	ning yuan bao	71
+平定堡	ping ding bao	174
+平门	ping men	63
+前屯	qian tun	77
+桥东	qiao dong	190
+桥西	qiao xi	189
+清河桥	qing he qiao	4
+清水河	qing shui he	80
+清水桥	qing shui qiao	5
+人头山	ren tou shan	30
+容辰	rong chen	9
+桑干河	sang gan he	1
+沙城	sha cheng	169
+上东营	shang dong ying	34
+上蒙古营	shang meng gu ying	33
+商务街	shang wu jie	137
+商务桥	shang wu qiao	7
+尚义	shang yi	183
+沈家屯	shen jia tun	70
+神农大酒店	shen nong da jiu dian	18
+胜利北路	sheng li bei lu	158
+胜利公园	sheng li gong yuan	28
+胜利南路	sheng li nan lu	157
+市府大街	shi fu da jie	49
+十三里	shi san li	143
+水晶宫	shui jing gong	13
+水母宫	shui mu gong	81
+四方台	si fang tai	66
+四杰屯	si jie tun	69
+泰龙	tai long	11
+太平桥	tai ping qiao	156
+探机	tan ji	59
+铁路斜街	tie lu xie jie	149
+通顺街	tong shun jie	101
+通泰	tong tai	25
+通泰桥	tong tai qiao	8
+头道兴隆巷	tou dao xing long xiang	108
+土尔沟	tu er gou	140
+瓦盆窑	wa pen yao	95
+万全	wan quan	179
+王家寨	wang jia zhai	79
+纬二路	wei er lu	132
+纬三路	wei san lu	131
+纬四路	wei si lu	48
+纬一路	wei yi lu	133
+武城街	wu cheng jie	105
+五一路	wu yi lu	161
+五一路后街	wu yi lu hou jie	35
+五一路前街	wu yi lu qian jie	160
+西坝岗	xi ba gang	118
+西城	xi cheng	172
+西关街	xi guan jie	97
+西河沿	xi he yan	125
+西环	xi huan	57
+西豁子	xi huo zi	100
+西沙河	xi sha he	115
+西湾子	xi wan zi	168
+西泽园	xi ze yuan	64
+下东营	xia dong ying	114
+下花园	xia hua yuan	187
+下蒙古营	xia meng gu ying	32
+新华大厦	xin hua da sha	20
+新华街	xin hua jie	106
+新华楼	xin hua lou	10
+宣大高速	xuan da gao su	74
+宣化	xuan hua	188
+宣化大道	xuan hua da dao	146
+阎家屯	yan jia tun	89
+洋河	yang he	2
+阳原	yang yuan	181
+姚家坊	yao jia fang	72
+怡安街	yi an jie	148
+永丰堡	yong feng bao	87
+玉带桥	yu dai qiao	120
+鱼儿山	yu er shan	163
+玉皇阁	yu huang ge	41
+榆林	yu lin	78
+蔚县	yu xian	182
+元台子	yuan tai zi	112
+云泉寺	yun quan si	61
+张北	zhang bei	186
+张承高速	zhang cheng gao su	54
+张石高速	zhang shi gao su	73
+张宣公路	zhang xuan gong lu	129
+至善街	zhi shan jie	107
+中学街	zhong xue jie	117
+涿鹿	zhuo lu	177
+钻石街	zuan shi jie	138
+钻石路	zuan shi lu	51

@@ -1,0 +1,87 @@
+# 词库名称: 新疆且末词库
+# 词库分类: 新疆
+# 词库描述: 地名、路名
+# 词条样例: 且末镇、却格里美亚居委会、科台曼居委会、墩买里村、阔什艾日克村
+# 解析词数: 80
+# 解析异常: 0
+
+阿不德热斯曼村	a bu de re si man cun	30
+阿克提坎墩村	a ke ti kan dun cun	38
+阿克提坎墩乡	a ke ti kan dun xiang	42
+阿克亚村	a ke ya cun	19
+阿勒玛铁日木村	a le ma tie ri mu cun	35
+阿帕村	a pa cun	12
+阿其玛艾日克村	a qi ma ai ri ke cun	49
+阿羌村	a qiang cun	25
+阿羌乡	a qiang xiang	26
+阿热勒村	a re le cun	45
+阿热勒乡	a re le xiang	46
+阿日西村	a ri xi cun	66
+阿瓦提村	a wa ti cun	56
+阿亚克塔提让村	a ya ke ta ti rang cun	31
+艾盖西铁日木村	ai gai xi tie ri mu cun	53
+埃塔路	ai ta lu	4
+奥依亚依拉克村	ao yi ya yi la ke cun	15
+奥依亚依拉克乡	ao yi ya yi la ke xiang	16
+巴格艾日克村	ba ge ai ri ke cun	51
+巴格艾日克乡	ba ge ai ri ke xiang	52
+巴什克其克村	ba shen ke qi ke cun	17
+巴什塔提让村	ba shen ta ti rang cun	27
+布谷那村	bu gu na cun	14
+菜队	cai dui	73
+电视新村居委会	dian shi xin cun ju wei hui	74
+墩买里村	dun mai li cun	68
+古路卡吾入克居委会	gu lu qia wu ru ke ju wei hui	77
+古再勒村	gu zai le cun	43
+加哈巴格居委会	jia ha ba ge ju wei hui	76
+加瓦艾日克村	jia wa ai ri ke cun	65
+江打铁日木村	jiang da tie ri mu cun	50
+江格萨依村	jiang ge sa yi cun	8
+金山玉雕厂	jin shan yu diao chang	5
+且末镇	ju mo zhen	79
+卡特里西村	ka te li xi cun	24
+克仁艾日克村	ke ren ai ri ke cun	48
+科台曼艾日克村	ke tai man ai ri ke cun	59
+科台曼居委会	ke tai man ju wei hui	75
+库拉木拉克村	ku la mu la ke cun	20
+库拉木拉克乡	ku la mu la ke xiang	21
+昆其布拉克牧场	kun qi bu la ke mu chang	9
+昆玉步行街	kun yu bu xing jie	1
+阔什艾日克村	kuo shen ai ri ke cun	64
+阔什萨特玛村	kuo shen sa te ma cun	36
+阔什萨特玛乡	kuo shen sa te ma xiang	37
+兰干村	lan gan cun	61
+良种场	liang zhong chang	11
+欧吐拉艾日克村	ou tu la ai ri ke cun	71
+其格卡西村	qi ge ka xi cun	47
+恰瓦勒墩农业综合开发区	qia wa le dun nong ye zong he kai fa qu	7
+前进路	qian jin lu	3
+且末县	qie mo xian	80
+秦木布拉克村	qin mu bu la ke cun	18
+琼库勒村	qiong ku le cun	69
+琼库勒乡	qiong ku le xiang	72
+却格里美亚居委会	que ge li mei ya ju wei hui	78
+萨里肯其村	sa li ken qi cun	23
+色格孜勒克希庞村	se ge zi le ke xi pang cun	39
+色日库勒村	se ri ku le cun	13
+苏尕克布拉克村	su ga ke bu la ke cun	34
+塔格艾日克村	ta ge ai ri ke cun	55
+塔玛克艾日克村	ta ma ke ai ri ke cun	28
+塔提让乡	ta ti rang xiang	32
+台提库勒村	tai ti ku le cun	29
+铁日克勒克库勒村	tie ri ke le ke ku le cun	54
+吐拉牧场	tu la mu chang	10
+吐排吾斯塘村	tu pai wu si tang cun	57
+托盖苏拉克村	tuo gai su la ke cun	33
+托格拉克勒克村	tuo ge la ke le ke cun	63
+托格拉克勒克乡	tuo ge la ke le ke xiang	67
+托乎拉克艾格勒村	tuo hu la ke ai ge le cun	40
+亚克吾斯塘村	ya ke wu si tang cun	44
+亚克亚勒克村	ya ke ya le ke cun	70
+依山干村	yi shan gan cun	22
+伊斯克吾塔格村	yi si ke wu ta ge cun	41
+英吾斯塘村	ying wu si tang cun	58
+英吾斯塘乡	ying wu si tang xiang	60
+尤干墩农业综合开发区	you gan dun nong ye zong he kai fa qu	6
+玉石商贸城	yu shi shang mao cheng	2
+扎滚鲁克村	zha gun lu ke cun	62

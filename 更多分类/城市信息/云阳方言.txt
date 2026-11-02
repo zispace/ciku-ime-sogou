@@ -1,0 +1,59 @@
+# 词库名称: 云阳方言
+# 词库分类: 重庆
+# 词库描述: 云阳的方言
+# 词条样例: 宵夜没得、劳为答、姥姥、猫杀、熟筋
+# 解析词数: 52
+# 解析异常: 0
+
+把连	ba lian	23
+擦胶	ca jiao	36
+扯把子	che ba zi	24
+出签儿	chu qian er	18
+打侗侗	da dong dong	46
+打粪雀	da fen que	27
+打拐吉儿	da guai ji er	40
+到拐子	dao guai zi	12
+得紧板力	de jin ban li	44
+读担儿	du dan er	20
+二红	er hong	7
+寒门儿	han men er	34
+和儿米米	he er mi mi	19
+猴机搞刨	hou ji gao bao	2
+灰赖	hui lai	43
+机拉子	ji la zi	28
+嫁机儿	jia ji er	39
+甲甲	jia jia	33
+嫁莫不	jia mo bu	25
+脚塔	jiao ta	6
+菊壳儿	ju ke er	16
+磕得平	ke de ping	29
+壳儿钱	ke er qian	52
+克骂	ke ma	8
+客西半儿	ke xi ban er	10
+姥姥	lao lao	48
+劳为答	lao wei da	49
+连二杆	lian er gan	42
+猫杀	mao sha	45
+么子	me zi	51
+灭灭	mie mie	14
+抛皮	pao pi	3
+日白	ri bai	9
+杀个烂讨孩儿	sha ge lan tao hai er	38
+烧机	shao ji	13
+熟筋	shu jin	37
+死龙垮裤	si long kua ku	1
+梭梭板	suo suo ban	32
+条个儿	tiao ge er	15
+挑挑儿	tiao tiao er	41
+希花儿	xi hua er	4
+瞎甲窝	xia jia wo	11
+宵夜没得	xiao ye mei de	50
+洋顶垫儿	yang ding dian er	17
+洋马儿	yang ma er	31
+要本儿	yao ben er	22
+以林	yi lin	5
+云神儿	yun shen er	26
+遭孽	zao nie	47
+中中儿	zhong zhong er	21
+帚怕	zhou pa	35
+昨数	zuo shu	30

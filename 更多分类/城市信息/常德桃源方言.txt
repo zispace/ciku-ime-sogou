@@ -1,0 +1,217 @@
+# 词库名称: 常德桃源方言
+# 词库分类: 方言
+# 词库描述: 我们一起来完善常德桃源方言吧！！
+# 词条样例: 到那里踢踢、挑儿、饭瓢儿、猫儿、伢儿、幺幺
+# 解析词数: 210
+# 解析异常: 0
+
+癌土	ai tu	138
+八块	ba kuai	57
+板斗哒	ban dou da	152
+背时	bei shi	84
+钵波儿	bo bo er	79
+不张算打	bu zhang suan da	13
+草狗的	cao gou de	70
+操人	cao ren	1
+厕手	ce shou	163
+差火	cha huo	168
+叉闪	cha shan	123
+扯懒谈	che lan tan	173
+出录丑	chu lu chou	22
+锄头	chu tou	124
+刺猪的	ci zhu de	69
+打赤包	da chi bao	93
+当当儿小衣	dang dang er xiao yi	71
+倒拐的	dao guai de	73
+到那里踢踢	dao na li ti ti	207
+得或	de huo	112
+等哈哈儿	deng ha ha er	160
+滴滴八八	di di ba ba	89
+滴滴儿	di di er	155
+颠子	dian zi	172
+叼的	diao de	43
+雕样子	diao yang zi	4
+独古儿	du gu er	200
+炖钵波儿	dun bo bo er	80
+躲掐么	duo qia me	3
+鹅浪古	e lang gu	72
+恩朝	en chao	121
+恩朝落雨昧得事	en chao luo yu mei de shi	41
+而哈长得务们七机八黑撒	er ha zhang de wu men qi ji ba hei sa	48
+二头	er tou	189
+饭瓢儿	fan piao er	204
+饭票儿	fan piao er	203
+缝缝儿里	feng feng er li	128
+浮得	fu de	164
+噶斗	ga dou	100
+噶斗务里	ga dou wu li	99
+嘎嘎匠	ga ga jiang	59
+嘎公	ga gong	181
+嘎卵哒	ga luan da	176
+嘎屁哒	ga pi da	91
+嘎屁打	ga pi da	77
+嘎试	ga shi	119
+嘎死你	ga si ni	7
+改放	gai fang	190
+港白话	gang bai hua	145
+港得进古哒	gang de jin gu da	17
+港鬼话	gang gui hua	166
+港话	gang hua	192
+港么子撒	gang me zi sa	146
+搞错哒	gao cuo da	154
+告花子	gao hua zi	157
+搞么的	gao me de	209
+高头	gao tou	76
+各个里	ge ge li	210
+各人	ge ren	171
+跟头	gen tou	153
+姑儿嘎	gu er ga	196
+姑娘	gu niang	186
+拐哒	guai da	98
+拐大	guai da	182
+拐哒希烂哒	guai da xi lan da	97
+关你懒机八事啊	guan ni lan ji ba shi a	46
+哈搞么的	ha gao me de	208
+哈七饭	ha qi fan	126
+哈是的	ha shi de	174
+好七佬	hao qi lao	78
+好厌台	hao yan tai	115
+黑死八个人	hei si ba ge ren	96
+狠不得	hen bu de	53
+花脚乌龟	hua jiao wu gui	109
+会得死	hui de si	102
+灰滚滴	hui gun di	86
+或机八懒型哦	huo ji ba lan xing o	51
+或懒行	huo lan xing	50
+鸡巴	ji ba	11
+机八黑撒	ji ba hei sa	47
+几得狠	ji de hen	129
+假格马嘎	jia ge ma ga	116
+夹生	jia sheng	111
+将个儿	jiang ge er	117
+浆个卵鬼	jiang ge luan gui	44
+娇娇	jiao jiao	195
+脚里	jiao li	75
+脚鱼	jiao yu	68
+浸人	jin ren	101
+撅人滴	jue ren di	29
+咔斗	ka dou	130
+看斗别个	kan dou bie ge	19
+砍老阔嘀	kan lao kuo di	10
+抗斗	kang dou	136
+困斗起	kun dou qi	142
+邋遢	la ta	151
+懒啊死踢	lan a si ti	149
+老不死的	lao bu si de	169
+老倌的	lao guan de	185
+老妈得	lao ma de	183
+老头子	lao tou zi	184
+劳外哒	lao wai da	88
+劳资一鹅卵古拽死你	lao zi yi e luan gu zhuai si ni	27
+里头	li tou	21
+俩蛮	lia man	162
+令嘎的	ling ga de	63
+灵醒	ling xing	83
+卵包	luan bao	12
+麻发儿	ma fa er	198
+蛮斗滴	man dou di	34
+蛮桥的	man qiao de	103
+猫儿	mao er	202
+么抱斗	me bao dou	95
+么得	me de	147
+没的味	mei de wei	9
+没李儿	mei li er	65
+没瘾哒	mei yin da	25
+门朝	men chao	120
+门儿	men er	60
+墨斗你就几得狠	mo dou ni jiu ji de hen	45
+摸见怪	mo jian guai	5
+莫卧斗哒	mo wo dou da	85
+哪门儿的	na men er de	191
+那硬是	na ying shi	175
+恼火	nao huo	161
+脑壳	nao ke	134
+尼尔好	ni er hao	113
+您俺	nin an	140
+爬爬儿	pa pa er	201
+螃嘎	pang ga	64
+泡儿	pao er	199
+泡儿糖	pao er tang	66
+撇赖死哒	pie lai si da	150
+七多哒	qi duo da	158
+七饭哒	qi fan da	144
+期翰	qi han	52
+七黑的	qi hei de	107
+起哄哄儿	qi hong hong er	132
+七亏	qi kui	141
+七芒芒	qi mang mang	90
+奇米	qi mi	67
+起先	qi xian	55
+七烟	qi yan	106
+恰啊死踢	qia a si ti	26
+且儿	qie er	61
+勤缝缝儿	qin feng feng er	127
+勤将的	qin jiang de	104
+日干	ri gan	179
+日干多	ri gan duo	14
+日里日天	ri li ri tian	148
+日七的揪	ri qi de jiu	36
+日清里港	ri qing li gang	18
+日他的怪哒滴	ri ta de guai da di	24
+瑟嘎	se ga	131
+杀密公	sha mi gong	92
+山暴暴上	shan bao bao shang	37
+是不是颠打	shi bu shi dian da	30
+水老馆	shui lao guan	105
+他俺	ta an	139
+堂客	tang ke	187
+绹斗	tao dou	143
+讨马匹卵闲	tao ma pi luan xian	87
+天麻麻亮	tian ma ma liang	108
+挑儿	tiao er	205
+帖斗	tie dou	135
+拓尼搞一盘	tuo ni gao yi pan	39
+坨坨儿	tuo tuo er	156
+歪跑滴	wai pao di	81
+歪七滴	wai qi di	94
+外头	wai tou	20
+歪笑滴	wai xiao di	82
+玩安	wan an	206
+完哈打踢	wan ha da ti	35
+完娇娇	wan jiao jiao	38
+玩屋里	wan wu li	188
+完屋里港滴	wan wu li gang di	31
+无懒事	wu lan shi	54
+屋里人	wu li ren	170
+喜得	xi de	58
+膝特尔	xi te er	177
+闲脸	xian lian	167
+邪嚼	xie jiao	110
+心里漆人	xin li qi ren	178
+伢儿	ya er	197
+丫哈哒再来	ya ha da zai lai	42
+牙牙	ya ya	193
+盐包斗儿	yan bao dou er	74
+扬锹	yang qiao	125
+要死哒	yao si da	28
+幺幺	yao yao	194
+一不一合	yi bu yi he	180
+以陡扎实得很	yi dou zha shi de hen	15
+一耳吧	yi er ba	23
+一过过地	yi guo guo di	16
+一哈哈	yi ha ha	159
+一或些	yi huo xie	114
+一群懒	yi qun lan	32
+一同懒	yi tong lan	118
+硬是蠢得夹卵哒	ying shi chun de jia luan da	49
+硬是蠢得窝牛屎	ying shi chun de wo niu shi	2
+硬是没得马匹事搞得	ying shi mei de ma pi shi gao de	40
+晕死替	yun si ti	8
+真朝	zhen chao	122
+真滴是	zhen di shi	33
+正二八经地	zheng er ba jing di	165
+指麽儿	zhi mo er	133
+只莫笑死人打	zhi mo xiao si ren da	6
+猪百百	zhu bai bai	56
+跩斗	zhuai dou	137
+昨儿	zuo er	62

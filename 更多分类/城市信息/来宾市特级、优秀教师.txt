@@ -1,0 +1,90 @@
+# 词库名称: 来宾市特级、优秀教师
+# 词库分类: 广西
+# 词库描述: 来宾市特级、优秀教师
+# 词条样例: 刁其龙、叶文艺、韦守强、韦宝光
+# 解析词数: 83
+# 解析异常: 0
+
+陈耿	chen geng	50
+戴尚绵	dai shang mian	1
+邓胜利	deng sheng li	81
+刁其龙	diao qi long	83
+都源忠	dou yuan zhong	36
+冯振梅	feng zhen mei	72
+何必雅	he bi ya	64
+何赛梅	he sai mei	63
+侯代忠	hou dai zhong	44
+黄爱文	huang ai wen	26
+黄国宝	huang guo bao	31
+黄健明	huang jian ming	28
+黄荣福	huang rong fu	29
+黄汝迪	huang ru di	33
+黄迅辉	huang xun hui	32
+黄一耕	huang yi geng	34
+黄振辉	huang zhen hui	27
+黄祖应	huang zu ying	30
+蒋济雄	jiang ji xiong	24
+蒋世学	jiang shi xue	25
+蓝焕锋	lan huan feng	10
+兰明标	lan ming biao	73
+李春兰	li chun lan	55
+李欢	li huan	56
+黎来福	li lai fu	2
+廖柳玲	liao liu ling	9
+林艳秋	lin yan qiu	49
+刘榴	liu liu	67
+陆万春	liu wan chun	52
+刘泽芳	liu ze fang	68
+陆邦还	lu bang hai	51
+卢连英	lu lian ying	71
+罗少生	luo shao sheng	48
+罗文权	luo wen quan	47
+罗延茂	luo yan mao	46
+骆永新	luo yong xin	42
+吕惠钦	lv hui qin	66
+马星丽	ma xing li	82
+蒙美秋	meng mei qiu	11
+蒙少松	meng shao song	12
+莫大荣	mo da rong	39
+莫世静	mo shi jing	38
+莫忠部	mo zhong bu	37
+潘启优	pan qi you	4
+潘学忠	pan xue zhong	3
+石少荣	shi shao rong	69
+孙军	sun jun	65
+覃恒洋	tan heng yang	16
+谭怀荣	tan huai rong	6
+覃杰	tan jie	17
+覃克哲	tan ke zhe	20
+覃立登	tan li deng	22
+覃柳青	tan liu qing	15
+覃庆贤	tan qing xian	21
+覃仁义	tan ren yi	23
+谭绍芬	tan shao fen	5
+谭希维	tan xi wei	8
+覃志	tan zhi	19
+覃志荣	tan zhi rong	18
+谭志先	tan zhi xian	7
+唐天早	tang tian zao	41
+陶玉兰	tao yu lan	35
+韦宝光	wei bao guang	78
+韦斌	wei bin	74
+韦建中	wei jian zhong	77
+韦莲姣	wei lian jiao	75
+韦茂山	wei mao shan	76
+韦启平	wei qi ping	79
+韦守强	wei shou qiang	80
+翁桂芬	weng gui fen	40
+吴炳南	wu bing nan	60
+吴佳德	wu jia de	62
+吴建华	wu jian hua	61
+肖雪华	xiao xue hua	53
+谢桂强	xie gui qiang	13
+谢庭柳	xie ting liu	14
+杨荣新	yang rong xin	54
+叶文艺	ye wen yi	70
+张解球	zhang jie qiu	57
+张庆兴	zhang qing xing	59
+张有光	zhang you guang	58
+郑有年	zheng you nian	45
+钟乃询	zhong nai xun	43

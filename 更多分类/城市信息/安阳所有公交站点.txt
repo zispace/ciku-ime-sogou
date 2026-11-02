@@ -1,0 +1,295 @@
+# 词库名称: 安阳所有公交站点
+# 词库分类: 河南
+# 词库描述: 安阳所有公交站点 2008.7.20
+# 词条样例: 安惠苑、柏庄、北士旺、北漳涧、便民中心
+# 解析词数: 288
+# 解析异常: 0
+
+安玻	an bo	72
+安钢	an gang	148
+安钢六区	an gang liu qu	288
+安钢四区	an gang si qu	147
+安钢五区	an gang wu qu	71
+安工家属院	an gong jia shu yuan	287
+安惠苑	an hui yuan	286
+安惠苑南门	an hui yuan nan men	285
+安居园	an ju yuan	284
+安泰苑	an tai yuan	70
+安烟	an yan	146
+安阳电大	an yang dian da	145
+安阳工学院	an yang gong xue yuan	144
+安阳桥	an yang qiao	217
+安漳路口	an zhang lu kou	69
+白壁	bai bi	216
+白壁西站	bai bi xi zhan	215
+白龙庙	bai long miao	143
+白墙庄	bai qiang zhuang	142
+柏庄	bai zhuang	283
+柏庄新市场	bai zhuang xin shi chang	214
+宝莲寺	bao lian si	141
+宝莲寺镇政府	bao lian si zhen zheng fu	282
+北兵营	bei bing ying	140
+北段村	bei duan cun	68
+北关广场	bei guan guang chang	281
+北流寺	bei liu si	280
+北士旺	bei shi wang	279
+北务	bei wu	139
+北漳涧	bei zhang jian	278
+便民中心	bian min zhong xin	277
+殡仪服务站	bin yi fu wu zhan	213
+财会学校	cai kuai xue xiao	212
+柴库	chai ku	138
+长途车站	chang tu che zhan	276
+车管所	che guan suo	137
+陈家井	chen jia jing	136
+晨曦小区	chen xi xiao qu	67
+程寸营	cheng cun ying	275
+崇义	chong yi	66
+大东门	da dong men	211
+大碾屯	da nian tun	65
+大市庄	da shi zhuang	64
+大司空	da si kong	63
+大王村	da wang cun	210
+大西门	da xi men	62
+德隆公司	de long gong si	135
+德隆街口	de long jie kou	274
+灯塔路口	deng ta lu kou	209
+地区医院	di qu yi yuan	273
+第五医院	di wu yi yuan	60
+地质队	di zhi dui	61
+电厂	dian chang	272
+电厂路口	dian chang lu kou	208
+电机厂	dian ji chang	207
+靛市村	dian shi cun	206
+电业新村	dian ye xin cun	271
+东八里庄	dong ba li zhuang	205
+东杜固	dong du gu	134
+东风路口	dong feng lu kou	270
+东风乡政府	dong feng xiang zheng fu	59
+东工路口	dong gong lu kou	58
+东关街口	dong guan jie kou	269
+东区公园	dong qu gong yuan	57
+东上庄	dong shang zhuang	56
+东小寒	dong xiao han	268
+豆腐营	dou fu ying	204
+杜固	du gu	267
+二机床	er ji chuang	203
+二师范	er shi fan	133
+二十里铺	er shi li pu	132
+法医门诊	fa yi men zhen	266
+丰安	feng an	265
+干休所	gan xiu suo	202
+高北河	gao bei he	264
+高楼庄	gao lou zhuang	201
+高庄东站	gao zhuang dong zhan	200
+高庄西站	gao zhuang xi zhan	131
+公交车站	gong jiao che zhan	262
+公交东站	gong jiao dong zhan	130
+公交西车场	gong jiao xi che chang	129
+公交西站	gong jiao xi zhan	128
+工贸中心	gong mao zhong xin	199
+工人新村	gong ren xin cun	263
+固现	gu xian	198
+古庄	gu zhuang	127
+广电大厦	guang dian da sha	261
+光华小区	guang hua xiao qu	197
+郭家	guo jia	196
+郭王度	guo wang du	126
+郭吴村	guo wu cun	195
+果园新村	guo yuan xin cun	194
+果园新村南门	guo yuan xin cun nan men	55
+韩河固	han he gu	260
+韩陵驾校	han ling jia xiao	259
+韩庄	han zhuang	258
+何大岷	he da min	193
+红旗村	hong qi cun	125
+红旗渠广场	hong qi qu guang chang	54
+红星路口	hong xing lu kou	53
+候家庄	hou jia zhuang	52
+化肥厂	hua fei chang	192
+滑校	hua xiao	51
+洹北小区	huan bei xiao qu	191
+洹水公园	huan shui gong yuan	50
+皇甫屯	huang fu tun	124
+黄家营	huang jia ying	190
+黄张村	huang zhang cun	49
+火车站	huo che zhan	47
+霍家村	huo jia cun	123
+活水	huo shui	48
+建行	jian hang	122
+健康路口	jian kang lu kou	121
+将台	jiang tai	257
+校场路口	jiao chang lu kou	83
+交电大世界	jiao dian da shi jie	46
+焦邵村	jiao shao cun	256
+焦邵村南	jiao shao cun nan	44
+教师小区	jiao shi xiao qu	120
+交通局	jiao tong ju	45
+金谷花园	jin gu hua yuan	255
+井岗大街	jing gang da jie	43
+九龙山	jiu long shan	189
+拘留所	ju liu suo	119
+军农场	jun nong chang	42
+开发区公安分局	kai fa qu gong an fen ju	41
+科技大楼	ke ji da lou	40
+枯河	ku he	254
+劳动保障中心	lao dong bao zhang zhong xin	188
+李潘流	li pan liu	118
+梁固	liang gu	39
+梁邵村	liang shao cun	117
+梁邵村南	liang shao cun nan	116
+流寺	liu si	253
+六医院	liu yi yuan	38
+龙泉	long quan	115
+楼庄	lou zhuang	252
+绿野电脑学校	lv ye dian nao xue xiao	114
+马投涧乡政府	ma tou jian xiang zheng fu	36
+麻鞋店	ma xie dian	37
+脉管炎医院	mai guan yan yi yuan	113
+毛家庄	mao jia zhuang	112
+毛仪涧	mao yi jian	251
+梅东路口	mei dong lu kou	111
+梅元庄	mei yuan zhuang	187
+梅园庄	mei yuan zhuang	185
+梅元庄东	mei yuan zhuang dong	186
+梅园庄东	mei yuan zhuang dong	35
+民主路口	min zhu lu kou	250
+南崔庄	nan cui zhuang	249
+南大岷	nan da min	248
+南湖新村	nan hu xin cun	184
+南门	nan men	34
+南坡	nan po	110
+南下关	nan xia guan	247
+能源路	neng yuan lu	109
+酿造厂	niang zao chang	183
+聂村	nie cun	108
+牛房	niu fang	33
+平原桥	ping yuan qiao	246
+齐村	qi cun	106
+七里店	qi li dian	107
+气象局	qi xiang ju	182
+前皇甫	qian huang fu	32
+轻纺城	qing fang cheng	245
+秋口	qiu kou	31
+曲沟	qu gou	244
+人民公园	ren min gong yuan	243
+三道街	san dao jie	242
+三分庄	san fen zhuang	105
+三官庙	san guan miao	241
+三家庄	san jia zhuang	181
+三角湖	san jiao hu	180
+三里屯	san li tun	179
+三台街	san tai jie	104
+纱厂	sha chang	240
+纱厂路口	sha chang lu kou	103
+上柏树	shang bai shu	29
+商都路	shang du lu	30
+商都路口	shang du lu kou	178
+商贸城	shang mao cheng	102
+烧盆窑	shao pen yao	101
+申家岗	shen jia gang	28
+胜利路东	sheng li lu dong	100
+史车村	shi che cun	239
+市二中	shi er zhong	27
+市公路段	shi gong lu duan	176
+石家沟	shi jia gou	98
+市建行	shi jian hang	96
+市建四公司	shi jian si gong si	238
+师潘流	shi pan liu	99
+实验中学	shi yan zhong xue	97
+市一中	shi yi zhong	95
+石油公司	shi you gong si	177
+市政府	shi zheng fu	175
+市政府北门	shi zheng fu bei men	94
+市政府南门	shi zheng fu nan men	174
+市中医院北院	shi zhong yi yuan bei yuan	173
+曙光东区	shu guang dong qu	172
+曙光小区	shu guang xiao qu	26
+曙光小区南门	shu guang xiao qu nan men	25
+水冶	shui ye	171
+太行宾馆	tai hang bin guan	93
+太行小区	tai hang xiao qu	170
+铁佛寺新村	tie fo si xin cun	92
+铁三路口	tie san lu kou	24
+铁三路中段	tie san lu zhong duan	91
+铁西路口	tie xi lu kou	23
+铁西路南	tie xi lu nan	90
+统建楼	tong jian lou	237
+同乐花园	tong le hua yuan	22
+头道街	tou dao jie	21
+汪家店	wang jia dian	169
+王潘流	wang pan liu	168
+王裕口	wang yu kou	236
+未家营	wei jia ying	89
+文峰塔	wen feng ta	235
+文峰小区	wen feng xiao qu	166
+文化宫	wen hua gong	20
+文化路口	wen hua lu kou	165
+文兰市庄	wen lan shi zhuang	164
+文明小区	wen ming xiao qu	234
+温泉馆	wen quan guan	167
+文源街口	wen yuan jie kou	19
+武官村	wu guan cun	87
+五金交电大世界	wu jin jiao dian da shi jie	88
+五里槐	wu li huai	163
+五医院	wu yi yuan	162
+西八里庄	xi ba li zhuang	233
+西崇固	xi chong gu	232
+西高平	xi gao ping	86
+西梁村	xi liang cun	18
+西梁固	xi liang gu	85
+西上庄	xi shang zhuang	17
+西站	xi zhan	16
+县电厂	xian dian chang	231
+县纺织厂	xian fang zhi chang	15
+县联社	xian lian she	161
+向阳路口	xiang yang lu kou	230
+祥云路口	xiang yun lu kou	84
+小东门	xiao dong men	14
+小坡	xiao po	13
+小司空	xiao si kong	160
+小吴村	xiao wu cun	12
+小营	xiao ying	229
+辛安	xin an	82
+新桥	xin qiao	81
+新市场	xin shi chang	159
+新师院	xin shi yuan	228
+幸福村	xing fu cun	158
+徐家桥	xu jia qiao	11
+许吴村	xu wu cun	10
+眼科医院	yan ke yi yuan	157
+羊毛屯	yang mao tun	156
+殷都桥	yin dou qiao	227
+殷墟博物苑	yin xu bo wu yuan	80
+迎春西街	ying chun xi jie	79
+永安街口	yong an jie kou	226
+永安街路口	yong an jie lu kou	155
+永安街三巷	yong an jie san xiang	225
+永安小区	yong an xiao qu	154
+油厂	you chang	78
+油库	you ku	153
+幼师	you shi	9
+豫北饭店	yu bei fan dian	8
+豫北内衣城	yu bei nei yi cheng	77
+豫北汽车市场	yu bei qi che shi chang	223
+育才路口	yu cai lu kou	224
+袁林	yuan lin	222
+张北河	zhang bei he	7
+张河固	zhang he gu	152
+张家村	zhang jia cun	6
+张家岗	zhang jia gang	151
+张家庄	zhang jia zhuang	5
+漳涧	zhang jian	75
+彰武	zhang wu	76
+赵张村	zhao zhang cun	221
+中华路口	zhong hua lu kou	4
+肿瘤医院	zhong liu yi yuan	150
+钟楼巷	zhong lou xiang	219
+中门岗	zhong men gang	3
+中山街	zhong shan jie	74
+中心血站	zhong xin xue zhan	220
+中州路口	zhong zhou lu kou	2
+朱家营	zhu jia ying	73
+自行车一厂	zi xing che yi chang	149
+宗村	zong cun	218
+遵贵屯	zun gui tun	1

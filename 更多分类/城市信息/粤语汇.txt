@@ -1,0 +1,76 @@
+# 词库名称: 粤语汇
+# 词库分类: 广东
+# 词库描述: 粤语 是中国最好听的语言
+# 词条样例: 咩哩价、感都得、知啦、妈咪、某咩啊
+# 解析词数: 69
+# 解析异常: 0
+
+爆屎	bao shi	22
+边有姐	bian you jie	60
+打波	da bo	34
+大姑妈	da gu ma	13
+大价	da jia	20
+打理你啊	da li ni a	2
+打你啊啦	da ni a la	29
+得啦	de la	30
+点啊	dian a	40
+爹地	die di	1
+嗯嗯嗯	en en en	63
+费鬼事理你啊	fei gui shi li ni a	3
+感都得	gan dou dei	65
+搞掂	gao dian	19
+沟据	gou ju	18
+沟女	gou nv	17
+狗仔	gou zai	32
+沟仔	gou zi	16
+好多度	hao duo du	39
+好鬼痛	hao gui tong	8
+好啦	hao la	64
+好衰价	hao shuai jia	67
+好犀利啊	hao xi li a	68
+好野	hao ye	69
+开饭啦	kai fan la	27
+拉姨	la yi	12
+老豆	lao dou	6
+老母	lao mu	7
+靓爹	liang die	5
+靓妈	liang ma	4
+靓女	liang nv	14
+靓仔	liang zai	15
+马骝	ma liu	33
+妈咪	ma mi	58
+猫猫	mao mao	31
+咩哩价	mie li jia	66
+某怪你	mou guai ni	53
+某咩啊	mou mie a	56
+某野价	mou ye jia	54
+你都系姐	ni du xi jie	57
+你感屎价	ni gan shi jia	48
+你感衰价	ni gan shuai jia	61
+你好好人啊	ni hao hao ren a	44
+你好叻咩	ni hao le mie	47
+你唔好感啦	ni wu hao gan la	52
+铺头	pu tou	11
+人哋	ren di	10
+傻啦	sha la	55
+傻猪哩价	sha zhu li jia	51
+食饭啦	shi fan la	28
+衰人	shuai ren	37
+体下点先	ti xia dian xian	46
+条利	tiao li	9
+唔好意思啊	wu hao yi si a	41
+唔系啊	wu xi a	42
+系啊嘛	xi a ma	59
+系感价啦	xi gan jia la	50
+细价	xi jia	21
+系啦	xi la	43
+洗面	xi mian	24
+洗身	xi shen	25
+洗屎忽	xi shi hu	23
+洗手	xi shou	26
+先至系	xian zhi xi	45
+行芈一边啊	xing mi yi bian a	36
+一日都系感	yi ri du xi gan	49
+游水	you shui	35
+知啦	zhi la	62
+中意你	zhong yi ni	38

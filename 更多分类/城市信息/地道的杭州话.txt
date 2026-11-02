@@ -1,0 +1,85 @@
+# 词库名称: 地道的杭州话
+# 词库分类: 浙江
+# 词库描述: 这里是我搜集的杭州话 希望杭州的能及时进行补充哦
+# 词条样例: 晏歇会、吃隔夜螺蛳、天井、弄堂、曲蟮
+# 解析词数: 78
+# 解析异常: 0
+
+傍大款	bang da kuan	38
+傍大佬	bang da lao	39
+棒儿糖	bang er tang	47
+刨黄瓜儿	bao huang gua er	55
+标奥	biao ao	17
+冰冰溲	bing bing sou	74
+冰搜搜	bing sou sou	73
+不要易	bu yao yi	16
+拆空	chai kong	24
+辰光	chen guang	57
+吃隔夜螺蛳	chi ge ye luo si	68
+吃消闲果儿	chi xiao xian guo er	34
+戳别脚	chuo bie jiao	1
+刺血儿	ci xue er	26
+大脚膀	da jiao bang	62
+到门	dao men	4
+滴卤儿	di lu er	2
+垫灯泡	dian deng pao	7
+垫枪	dian qiang	8
+盾白儿	dun bai er	20
+多头寸	duo tou cun	14
+发魇	fa yan	70
+搞不灵清	gao bu ling qing	41
+搞搞儿	gao gao er	29
+搞七捻三	gao qi nian san	51
+格场事体	ge chang shi ti	43
+孩儿巷	hai er xiang	44
+荷花糕儿	he hua gao er	30
+回肠豆腐干	hui chang dou fu gan	69
+货色	huo se	5
+豁闪	huo shan	59
+介个	jie ge	25
+靠位儿	kao wei er	31
+克及	ke ji	18
+空捞捞	kong lao lao	22
+拉拉湿	la la shi	72
+老倌	lao guan	60
+弄堂	long tang	65
+麻巧儿	ma qiao er	71
+蚂蚁扛鲞头	ma yi kang xiang tou	67
+蛮急棍	man ji gun	6
+门份账	men fen zhang	15
+闹架儿	nao jia er	28
+片儿川	pian er chuan	49
+瓢儿菜	piao er cai	45
+瓢羹儿	piao geng er	35
+芡儿粉	qian er fen	46
+敲瓦片儿	qiao wa pian er	52
+穷开心	qiong kai xin	21
+曲蟮	qu shan	64
+缺头寸	que tou cun	13
+撒子儿	sa zi er	54
+三脚猫	san jiao mao	3
+煞风景	sha feng jing	23
+沙核桃儿	sha he tao er	27
+什个套	shen ge tao	42
+什光	shen guang	58
+手膀	shou bang	61
+索儿	suo er	36
+踏儿哥	ta er ge	53
+天井	tian jing	66
+调头寸	tiao tou cun	11
+筒儿面	tong er mian	50
+头寸	tou cun	9
+头寸松	tou cun song	10
+頭毛子	tou mao zi	56
+挖脚底板	wa jiao di ban	40
+温吞水	wen tun shui	63
+乌老哇儿	wu lao wa er	32
+消闲果儿	xiao xian guo er	33
+寻事儿	xun shi er	37
+轧头寸	ya tou cun	12
+晏歇会	yan xie hui	75
+一息息儿	yi xi xi er	78
+一歇歇	yi xie xie	77
+一歇歇儿	yi xie xie er	76
+枣儿糕	zao er gao	48
+真当是	zhen dang shi	19

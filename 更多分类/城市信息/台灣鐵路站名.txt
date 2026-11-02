@@ -1,0 +1,245 @@
+# 词库名称: 台灣鐵路站名
+# 词库分类: 道路交通地名
+# 词库描述: 台灣鐵路站名
+# 词条样例: 西部幹線、南迴線、平溪線、成追線、沙崙線、汐止
+# 解析词数: 238
+# 解析异常: 0
+
+八斗子	ba dou zi	1
+八堵	ba du	224
+拔林	ba lin	154
+百福	bai fu	222
+白沙屯	bai sha tun	127
+板橋	ban qiao	214
+保安	bao an	147
+北埔	bei bu	78
+北湖	bei hu	201
+北新竹	bei xin zhu	23
+長榮大學	chang rong da xue	5
+潮州	chao zhou	47
+成功	cheng gong	176
+成追線	cheng zhui xian	230
+池上	chi shang	59
+崇德	chong de	81
+大村	da cun	173
+大肚	da du	117
+大富	da fu	67
+大湖	da hu	144
+大華	da hua	29
+大甲	da jia	122
+大里	da li	105
+大林	da lin	165
+大橋	da qiao	149
+大慶	da qing	179
+大山	da shan	130
+大武	da wu	35
+大溪	da xi	104
+頂埔	ding pu	100
+東澳	dong ao	87
+東部幹線	dong bu gan xian	236
+東海	dong hai	41
+東里	dong li	62
+冬山	dong shan	91
+東竹	dong zhu	61
+斗六	dou liu	168
+斗南	dou nan	167
+二結	er jie	96
+二水	er shui	171
+枋寮	fang liao	40
+枋山	fang shan	37
+豐富	feng fu	190
+鳳林	feng lin	70
+鳳山	feng shan	136
+豐田	feng tian	72
+豐原	feng yuan	183
+富岡	fu gang	203
+富貴	fu gui	13
+富里	fu li	60
+福隆	fu long	107
+富源	fu yuan	66
+浮洲	fu zhou	213
+岡山	gang shan	142
+高雄	gao xiong	137
+貢寮	gong liao	108
+古莊	gu zhuang	36
+關山	guan shan	57
+光復	guang fu	68
+歸來	gui lai	51
+海端	hai duan	58
+海科館	hai ke guan	2
+海線	hai xian	237
+漢本	han ben	84
+和平	he ping	83
+和仁	he ren	82
+合興	he xing	14
+橫山	heng shan	16
+後壁	hou bi	159
+猴硐	hou dong	112
+后里	hou li	184
+後龍	hou long	129
+後庄	hou zhuang	135
+湖口	hu kou	200
+花蓮	hua lian	77
+花壇	hua tan	174
+吉安	ji an	76
+集集	ji ji	8
+集集線	ji ji xian	231
+基隆	ji long	226
+嘉北	jia bei	163
+佳冬	jia dong	42
+加祿	jia lu	39
+嘉義	jia yi	162
+礁溪	jiao xi	99
+金崙	jin lun	33
+景美	jing mei	79
+菁桐	jing tong	24
+九曲堂	jiu qu tang	134
+九讚頭	jiu zan tou	15
+車埕	ju cheng	6
+崁頂	kan ding	46
+康樂	kang yue	30
+林邊	lin bian	43
+林鳳營	lin feng ying	156
+麟洛	lin luo	50
+林內	lin nei	170
+嶺腳	ling jue	26
+六家	liu jia	3
+六家線	liu jia xian	228
+六塊厝	liu kuai cuo	133
+柳營	liu ying	157
+龍港	long gang	128
+龍井	long jing	118
+龍泉	long quan	9
+隆田	long tian	155
+鹿野	lu ye	54
+路竹	lu zhu	143
+羅東	luo dong	92
+苗栗	miao li	189
+民雄	min xiong	164
+牡丹	mu dan	110
+南澳	nan ao	86
+南港	nan gang	218
+南迴線	nan hui xian	234
+南靖	nan jing	160
+南科	nan ke	152
+南平	nan ping	71
+南勢	nan shi	188
+南樹林	nan shu lin	211
+南州	nan zhou	45
+楠梓	nan zi	140
+內壢	nei li	207
+內獅	nei shi	38
+內灣	nei wan	12
+內灣線	nei wan xian	232
+暖暖	nuan nuan	115
+屏東	ping dong	132
+屏東縣	ping dong xuan	235
+平和	ping he	74
+平溪	ping xi	25
+平溪線	ping xi xian	233
+埔心	pu xin	205
+崎頂	qi ding	193
+七堵	qi du	223
+千甲	qian jia	22
+橋頭	qiao tou	141
+清水	qing shui	120
+龜山	qiu shan	103
+仁德	ren de	146
+日南	ri nan	123
+榮華	rong hua	18
+瑞芳	rui fang	113
+瑞和	rui he	56
+瑞穗	rui sui	65
+瑞源	rui yuan	55
+三貂嶺	san diao ling	111
+三坑	san keng	225
+三民	san min	64
+三姓橋	san xing qiao	195
+三義	san yi	186
+沙鹿	sha lu	119
+沙崙	sha lun	4
+沙崙線	sha lun xian	229
+善化	shan hua	153
+山佳	shan jia	210
+山里	shan li	53
+上員	shang yun	19
+社頭	she tou	197
+深澳線	shen ao xian	227
+石城	shi cheng	106
+十分	shi fen	28
+石榴	shi liu	169
+石龜	shi qiu	166
+壽豐	shou feng	73
+樹林	shu lin	212
+瀧溪	shuang xi	34
+雙溪	shuang xi	109
+水里	shui li	7
+水上	shui shang	161
+四城	si cheng	98
+四腳亭	si jue ting	114
+松山	song shan	217
+蘇澳	su ao	93
+蘇澳新	su ao xin	94
+蘇澳新站	su ao xin zhan	89
+泰安	tai an	185
+臺北	tai bei	216
+臺東	tai dong	52
+太麻里	tai ma li	32
+臺南	tai nan	148
+太原	tai yuan	181
+臺中	tai zhong	180
+臺中港	tai zhong gang	121
+談文	tan wen	131
+潭子	tan zi	182
+桃園	tao yuan	208
+田中	tian zhong	172
+銅鑼	tong luo	187
+通霄	tong xiao	125
+頭城	tou cheng	101
+外澳	wai ao	102
+萬華	wan hua	215
+萬榮	wan rong	69
+望古	wang gu	27
+五堵	wu du	221
+烏日	wu ri	178
+武塔	wu ta	85
+西部幹線	xi bu gan xian	238
+汐科	xi ke	219
+西勢	xi shi	49
+汐止	xi zhi	220
+香山	xiang shan	194
+新城	xin cheng	80
+新富	xin fu	202
+新馬	xin ma	90
+新埔	xin pu	126
+新市	xin shi	151
+新烏日	xin wu ri	177
+新營	xin ying	158
+新竹	xin zhu	196
+新莊	xin zhuang	21
+新左營	xin zuo ying	139
+楊梅	yang mei	204
+宜蘭	yi lan	97
+鶯歌	ying ge	209
+永靖	yong jing	198
+永康	yong kang	150
+永樂	yong yue	88
+玉里	yu li	63
+苑裡	yuan li	124
+源泉	yuan quan	11
+員林	yun lin	199
+造橋	zao qiao	191
+彰化	zhang hua	175
+鎮安	zhen an	44
+知本	zhi ben	31
+志學	zhi xue	75
+中壢	zhong li	206
+中里	zhong li	95
+中洲	zhong zhou	145
+竹東	zhu dong	17
+竹南	zhu nan	192
+竹田	zhu tian	48
+竹中	zhu zhong	20
+追分	zhui fen	116
+濁水	zhuo shui	10
+左營	zuo ying	138

@@ -1,0 +1,57 @@
+# 词库名称: 呼和浩特方言
+# 词库分类: 内蒙古
+# 词库描述: 呼和浩特方言
+# 词条样例: 抬死你、咋来来、烈着了、坷梁、妨祖
+# 解析词数: 50
+# 解析异常: 0
+
+啊费	a fei	46
+奔儿喽	ben er lou	45
+比兜游子	bi dou you zi	27
+憋缺	bie que	18
+不待要	bu dai yao	34
+不浪	bu lang	35
+不尿	bu niao	48
+础	chu	9
+搓火	cuo huo	30
+但求是	dan qiu shi	29
+滴溜	di liu	8
+妨祖	fang zu	32
+各产	ge chan	1
+各出	ge chu	25
+各蛋	ge dan	22
+疙蛋	ge dan	36
+各搅	ge jiao	21
+个就	ge jiu	50
+各料	ge liao	26
+各留	ge liu	24
+各跑	ge pao	23
+个踏	ge ta	14
+个膝盖	ge xi gai	44
+各影	ge ying	20
+各滋	ge zi	2
+欢欢儿的	huan huan er de	33
+接察	jie cha	5
+坷梁	ke liang	37
+老板子	lao ban zi	49
+烈着了	lie zhe le	38
+麻球烦	ma qiu fan	19
+冒	mao	10
+猫两眼	mao liang yan	28
+难活	nan huo	31
+闹不机密	nao bu ji mi	13
+能带	neng dai	47
+撇了	pie le	43
+悄悄哇	qiao qiao wa	39
+如发	ru fa	4
+剩	sheng	41
+受应	shou ying	3
+抬死你	tai si ni	42
+喜人	xi ren	17
+醒的	xing de	15
+邀	yao	12
+胰子	yi zi	11
+咋接来	za jie lai	6
+咋来来	za lai lai	40
+咋也	za ye	16
+做害	zuo hai	7

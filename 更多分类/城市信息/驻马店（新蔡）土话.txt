@@ -1,0 +1,185 @@
+# 词库名称: 驻马店（新蔡）土话
+# 词库分类: 方言
+# 词库描述: 豆是土 我会一噶一噶更新里
+# 词条样例: 装赖孬是不、一耳巴子呼死你、打烧饼、窗户林子、熊砍
+# 解析词数: 178
+# 解析异常: 0
+
+白叼年	bai diao nian	152
+白叼年来	bai diao nian lai	151
+绊倒	ban dao	29
+北关	bei guan	134
+北关医院	bei guan yi yuan	133
+泌阳	bi yang	111
+扁嘴子	bian zui zi	88
+憋孙	bie sun	33
+鳖孙	bie sun	21
+不粘闲	bu zhan xian	10
+猜所	cai suo	102
+才贴	cai tie	7
+蔡州商场	cai zhou shang chang	125
+蔡州商城	cai zhou shang cheng	126
+草混子	cao hun zi	47
+草园	cao yuan	83
+长通	chang tong	84
+陈店	chen dian	59
+瞅瞅	chou chou	103
+窗户林子	chuang hu lin zi	169
+春雷	chun lei	98
+窜条	cuan tiao	46
+打板	da ban	41
+打烧饼	da shao bing	176
+大十字街	da shi zi jie	139
+耽误事	dan wu shi	53
+等住	deng zhu	42
+掂刀砍屁	dian dao kan pi	159
+电影院	dian ying yuan	14
+叼年	diao nian	155
+丁湾	ding wan	70
+东方明珠	dong fang ming zhu	129
+东湖	dong hu	74
+顿岗	dun gang	153
+屙屎	e shi	101
+恩盒	en he	96
+恩乃	en nai	94
+二高	er gao	148
+发时达	fa shi da	99
+佛阁寺	fo ge si	154
+妇联会	fu lian hui	27
+干啥	gan sha	43
+干啥子	gan sha zi	44
+个那	ge na	37
+狗屎虫	gou shi chong	39
+狗一巴草	gou yi ba cao	52
+狗一巴话	gou yi ba hua	51
+谷底	gu di	157
+谷底呢	gu di ne	158
+古吕	gu lv	122
+古吕镇	gu lv zhen	121
+乖乖	guai guai	49
+关津	guan jin	104
+嗨啦	hai la	24
+嗨啦里	hai la li	23
+韩集	han ji	68
+和平街	he ping jie	177
+河坞	he wu	58
+呼死你	hu si ni	165
+花街	hua jie	15
+滑丝	hua si	31
+化庄	hua zhuang	63
+黄楼	huang lou	61
+回民街	hui min jie	26
+毁你	hui ni	4
+几拉子	ji la zi	86
+机械厂	ji xie chang	146
+夹道	jia dao	25
+涧头	jian tou	66
+蛟停湖	jiao ting hu	56
+解手	jie shou	150
+今是	jin shi	124
+今是中学	jin shi zhong xue	123
+竟搁囊砍坛子	jing ge nang kan tan zi	156
+绝人	jue ren	3
+砍坛子	kan tan zi	1
+靠死	kao si	167
+扣持	kou chi	93
+拉稀	la xi	92
+拉稀屎	la xi shi	91
+癞还包子	lai hai bao zi	89
+老憋	lao bie	105
+老憋一	lao bie yi	178
+老车站	lao che zhan	132
+栎城	li cheng	62
+李桥	li qiao	75
+练村	lian cun	54
+粮食	liang shi	107
+粮食局	liang shi ju	108
+撩拌了	liao ban le	168
+撂倒	liao dao	11
+龙口	long kou	67
+络连	luo lian	100
+马鸡了子	ma ji le zi	85
+弥陀寺	mi tuo si	76
+庙会	miao hui	71
+那才贴	na cai tie	8
+那小妮	na xiao ni	120
+南产寺	nan chan si	16
+南禅寺	nan chan si	17
+南关	nan guan	137
+南关里	nan guan li	136
+南关医院	nan guan yi yuan	135
+孬孙	nao sun	109
+恁啥子	nen sha zi	163
+恁熊	nen xiong	172
+恁熊里	nen xiong li	173
+泥巴狗子	ni ba gou zi	48
+你个憋孙	ni ge bie sun	34
+你个鳖孙娃子	ni ge bie sun wa zi	22
+你个兔孙	ni ge tu sun	35
+你个兔孙娃子	ni ge tu sun wa zi	20
+你真贴	ni zhen tie	9
+平舆	ping yu	113
+汽拆	qi chai	95
+日的嘚	ri de de	5
+日他嘚	ri ta de	6
+汝南	ru nan	114
+软盒	ruan he	97
+三里桥	san li qiao	145
+三人井	san ren jing	141
+三眼井	san yan jing	140
+啥事	sha shi	40
+啥子	sha zi	50
+上蔡	shang cai	110
+上的	shang de	106
+烧饼	shao bing	12
+十里铺	shi li pu	80
+实小	shi xiao	143
+实验小学	shi yan xiao xue	142
+手爪子	shou zhua zi	170
+四里阁	si li ge	81
+宋岗	song gang	55
+遂平	sui ping	115
+孙召	sun zhao	78
+嗦叨瓢	suo dao piao	175
+嗦叨瓢卖油条	suo dao piao mai you tiao	174
+棠村	tang cun	77
+糖鸡屎	tang ji shi	30
+体校	ti xiao	144
+贴是你	tie shi ni	164
+兔孙	tu sun	36
+文庙	wen miao	57
+我恼了	wo nao le	18
+西关	xi guan	128
+西关下头	xi guan xia tou	127
+西郊	xi jiao	82
+戏院	xi yuan	28
+小扁嘴	xiao bian zui	87
+小妮	xiao ni	119
+小十字街	xiao shi zi jie	138
+小树林	xiao shu lin	73
+新蔡	xin cai	116
+新车站	xin che zhan	131
+心连心	xin lian xin	147
+熊几	xiong ji	38
+熊砍	xiong kan	161
+燕灭虎子	yan mie hu zi	90
+羊羔子	yang gao zi	45
+杨庄	yang zhuang	65
+杨庄户	yang zhuang hu	64
+一耳巴子呼死你	yi er ba zi hu si ni	166
+一噶	yi ga	13
+一高	yi gao	149
+一旅社	yi lv she	130
+余店	yu dian	60
+扎猛子	zha meng zi	32
+张庙	zhang miao	72
+正阳	zheng yang	112
+猪娃子	zhu wa zi	2
+砖店	zhuan dian	79
+转种	zhuan zhong	69
+装精	zhuang jing	118
+装精八到	zhuang jing ba dao	117
+装赖	zhuang lai	160
+装赖孬	zhuang lai nao	171
+装赖孬是不	zhuang lai nao shi bu	162
+走住瞧	zou zhu qiao	19

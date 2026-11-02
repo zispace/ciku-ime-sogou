@@ -1,0 +1,86 @@
+# 词库名称: 大邑方言
+# 词库分类: 四川
+# 词库描述: 大邑方言
+# 词条样例: 人些、蚂厮咕噜、自家个儿、娘个儿、木有
+# 解析词数: 79
+# 解析异常: 0
+
+啊呦喂	a you wei	67
+标得	biao de	78
+标得儿	biao de er	76
+不认黄	bu ren huang	13
+操得转	cao de zhuan	19
+诧生	cha sheng	2
+床门先	chuang men xian	33
+得儿	de er	77
+儿合儿	er he er	44
+敷利	fu li	16
+更渐	geng jian	63
+钩儿	gou er	27
+怪头怪脑	guai tou guai nao	8
+哈头哈脑	ha tou ha nao	11
+汗塔子	han ta zi	31
+憨兮兮	han xi xi	12
+黑不拢耸	hei bu long song	5
+黑驱吗沙	hei qu ma sha	6
+夹生	jia sheng	1
+今个儿	jin ge er	48
+今钩儿	jin gou er	25
+坎肩子	kan jian zi	30
+浪块几	lang kuai ji	56
+浪块几嘞	lang kuai ji lei	54
+浪目	lang mu	50
+两三发式	liang san fa shi	17
+龙门子	long men zi	32
+蚂厮咕噜	ma si gu lu	79
+毛司	mao si	35
+毛司头	mao si tou	34
+门天	men tian	45
+瞄到	miao dao	14
+明钩儿	ming gou er	24
+木得	mu de	74
+木有	mu you	75
+娘个儿	niang ge er	66
+嬢西钩儿	niang xi gou er	21
+娘些个儿	niang xie ge er	65
+弄块几	nong kuai ji	57
+弄块几嘞	nong kuai ji lei	55
+弄目	nong mu	51
+弄目子	nong mu zi	49
+前个儿	qian ge er	46
+将将个儿	qiang qiang ge er	62
+驱吗达黑	qu ma da hei	3
+人能干	ren neng gan	18
+人些	ren xie	61
+日怪	ri guai	73
+上相	shang xiang	40
+睃到	suo dao	15
+陶屋头	tao wu tou	38
+土气俗气	tu qi su qi	7
+窝头	wo tou	39
+先先饭	xian xian fan	20
+新郎倌儿	xin lang guan er	28
+新迎子	xin ying zi	29
+呀个儿	ya ge er	47
+艳天	yan tian	22
+摇头晃脑	yao tou huang nao	10
+叶天	ye tian	23
+一个们	yi ge men	69
+一满	yi man	41
+呦喂	you wei	68
+咋个儿	za ge er	72
+灶门先	zao men xian	36
+灶屋头	zao wu tou	37
+掌脑壳	zhang nao ke	9
+这儿赶	zhe er gan	42
+这儿合儿	zhe er he er	43
+抓子	zhua zi	64
+自己个儿	zi ji ge er	70
+自家个儿	zi jia ge er	71
+纵块几	zong kuai ji	60
+纵块几嘞	zong kuai ji lei	59
+纵块几嘞嗦	zong kuai ji lei suo	58
+纵目	zong mu	53
+纵目子	zong mu zi	52
+族鸡黑	zu ji hei	4
+昨钩儿	zuo gou er	26

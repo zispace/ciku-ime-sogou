@@ -1,0 +1,64 @@
+# 词库名称: 聊城城区道路交通名称
+# 词库分类: 道路交通地名
+# 词库描述: 仅限于聊城城区（不包括经济开发区和高新技术开发区）
+# 词条样例: 东昌路、光岳路、昌润路、站前街、双力路、聚源巷
+# 解析词数: 57
+# 解析异常: 0
+
+板桥路	ban qiao lu	54
+北关街	bei guan jie	19
+北外环	bei wai huan	31
+滨河大道	bin he da dao	8
+财干路	cai gan lu	25
+昌润路	chang run lu	45
+昌盛路	chang sheng lu	5
+陈口路	chen kou lu	50
+东昌路	dong chang lu	57
+东关街	dong guan jie	22
+东外环	dong wai huan	36
+二干路	er gan lu	27
+繁森路	fan sen lu	47
+风貌街	feng mao jie	2
+皋东路	gao dong lu	10
+光明路	guang ming lu	7
+光岳路	guang yue lu	56
+恒昌商业街	heng chang shang ye jie	23
+红星路	hong xing lu	18
+湖滨路	hu bin lu	46
+湖南路	hu nan lu	34
+花园路	hua yuan lu	49
+嘉明路	jia ming lu	6
+健康路	jian kang lu	37
+建设路	jian she lu	44
+金融巷	jin rong xiang	41
+镜明路	jing ming lu	12
+聚源巷	ju yuan xiang	40
+利民路	li min lu	51
+聊冠路	liao guan lu	14
+聊牛路	liao niu lu	16
+聊堂路	liao tang lu	15
+聊位路	liao wei lu	9
+聊阳路	liao yang lu	17
+柳园路	liu yuan lu	48
+鲁化路	lu hua lu	55
+南关街	nan guan jie	20
+南外环	nan wai huan	32
+女人街	nv ren jie	29
+前许街	qian xu jie	1
+青年林路	qing nian lin lu	11
+人民广场胡同	ren min guang chang hu tong	39
+三中北巷	san zhong bei xiang	3
+双力路	shuang li lu	42
+水城中街	shui cheng zhong jie	4
+卫育路	wei yu lu	28
+文化路	wen hua lu	33
+西关街	xi guan jie	21
+西外环	xi wai huan	35
+向阳路	xiang yang lu	24
+新纺街	xin fang jie	13
+兴华路	xing hua lu	53
+益民胡同	yi min hu tong	38
+育生街	yu sheng jie	26
+育新街	yu xin jie	30
+站前街	zhan qian jie	43
+振兴路	zhen xing lu	52

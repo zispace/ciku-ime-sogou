@@ -1,0 +1,57 @@
+# 词库名称: 纯纯东北话
+# 词库分类: 黑龙江
+# 词库描述: 本人能想到的都写上了 以后不断更新中.........
+# 词条样例: 下扇儿、嘛答、稀罕、尿性
+# 解析词数: 50
+# 解析异常: 0
+
+俺的娘啊	an de niang a	2
+巴瞎	ba xia	14
+掰扯	bai che	18
+白扯了	bai che le	17
+白乎	bai hu	33
+变卦	bian gua	13
+不见起	bu jian qi	11
+不许护	bu xu hu	10
+不着调	bu zhao diao	6
+杵胡子了	chu hu zi le	44
+凑合	cou he	38
+大咧咧	da lie lie	37
+打蔫	da nian	39
+航大呼吃	hang da hu chi	36
+横踢马槽	heng ti ma cao	23
+滑的溜的	hua de liu de	1
+坏菜了	huai cai le	40
+激激歪歪	ji ji wai wai	25
+激头白脸	ji tou bai lian	28
+激头酸白脸	ji tou suan bai lian	27
+激歪	ji wai	26
+犟眼子	jiang yan zi	15
+犟种	jiang zhong	5
+老鼻子了	lao bi zi le	24
+冷丁	leng ding	9
+鲁蛮瞎臭	lu man xia chou	4
+嘛答	ma da	45
+妈了巴子	ma le ba zi	32
+卖呆儿	mai dai er	8
+哪噶嗒	na ga da	30
+挠岗子了	nao gang zi le	43
+尿性	niao xing	35
+扭头别棒	niu tou bie bang	29
+牛子	niu zi	31
+球啦光叽	qiu la guang ji	20
+撒欢	sa huan	41
+撒鸭子	sa ya zi	42
+赛脸	sai lian	21
+山炮	shan pao	3
+上扇儿	shang shan er	47
+生性	sheng xing	19
+耍狗驼子	shua gou tuo zi	22
+稀罕	xi han	48
+下扇儿	xia shan er	46
+瞎整	xia zheng	49
+压茬儿	ya cha er	12
+有尿	you niao	34
+咋整的	za zheng de	50
+栽愣的	zai leng de	7
+糟尽了	zao jin le	16

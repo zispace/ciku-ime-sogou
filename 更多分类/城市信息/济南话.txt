@@ -1,0 +1,98 @@
+# 词库名称: 济南话
+# 词库分类: 山东
+# 词库描述: 济南方言 会时常更新增添
+# 词条样例: 毛哥、么叨、拉呱、啰啰
+# 解析词数: 91
+# 解析异常: 0
+
+拔腚	ba ding	81
+白活	bai huo	4
+半吊	ban diao	8
+崩木根儿	beng mu gen er	52
+材坏	cai huai	9
+操拢	cao long	22
+潮巴	chao ba	11
+出条	chu tiao	32
+次搭	ci da	20
+刺挠	ci nao	57
+打搐搐	da chu chu	65
+捣鼓	dao gu	12
+道划儿人	dao hua er ren	50
+得为	de wei	89
+颠罕儿	dian han er	5
+锭眼	ding yan	82
+腚眼孩子	ding yan hai zi	43
+而利	er li	28
+二皮脸	er pi lian	44
+嘎拉油子	ga la you zi	17
+搞油	gao you	38
+胳拉半儿	ge la ban er	19
+硌磨	ge mo	46
+狗乱	gou luan	24
+顾拥	gu yong	30
+拐固	guai gu	33
+行行子	hang hang zi	41
+猴毛哆嗦孙儿	hou mao duo suo sun er	6
+胡而马约	hu er ma yue	48
+挤落	ji luo	14
+圾游	ji you	10
+截就	jie jiu	54
+街痞孩子	jie pi hai zi	42
+紧自	jin zi	49
+卡拉	ka la	35
+眍	kou	31
+狂炎	kuang yan	21
+拉呱	la gua	77
+捞么	lao me	68
+老时节	lao shi jie	23
+力巴	li ba	29
+立愣	li leng	27
+龙弯	long wan	60
+啰啰	luo luo	90
+买儿卖儿	mai er mai er	15
+毛哥	mao ge	80
+么	me	91
+么叨	me dao	86
+么个	me ge	87
+么子	me zi	79
+没滋拉味	mei zi la wei	37
+拇量	mu liang	70
+木乱	mu luan	71
+木木哒哒	mu mu da da	72
+能噻	neng sai	85
+妮儿	ni er	78
+泥浓铺嚓	ni nong pu cha	55
+腻歪	ni wai	73
+皮艮	pi gen	59
+瓢扁	piao bian	61
+将将	qiang qiang	51
+糗了	qiu le	34
+曲溜拐弯	qu liu guai wan	47
+噻	sai	88
+烧包	shao bao	39
+拾漏冒儿	shi lou mao er	74
+秫米	shu mi	69
+私孩子	si hai zi	45
+死眉塌哈眼	si mei ta ha yan	75
+丝孬	si nao	76
+死孙	si sun	58
+涕溜圆	ti liu yuan	62
+甜么索的	tian me suo de	64
+崴泥	wai ni	7
+亡命	wang ming	84
+窝门儿	wo men er	83
+稀松	xi song	3
+瞎包	xia bao	63
+小儿	xiao er	1
+懈儿咣当	xie er guang dang	56
+蝎虎帘子	xie hu lian zi	18
+秀米	xiu mi	26
+续壶	xu hu	67
+痒痒挠	yang yang nao	13
+咬憋嘴	yao bie zui	53
+一闷儿	yi men er	2
+一霎	yi sha	16
+迂磨	yu mo	66
+涨包	zhang bao	40
+纸胳呗儿	zhi ge bai er	36
+揍实	zou shi	25

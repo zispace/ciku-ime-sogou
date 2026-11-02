@@ -1,0 +1,95 @@
+# 词库名称: 新疆县市区名
+# 词库分类: 新疆
+# 词库描述: 新疆
+# 词条样例: 哈密市、克拉玛依市、民丰县、新和县、焉耆县
+# 解析词数: 88
+# 解析异常: 0
+
+阿合奇县	a he qi xian	31
+阿克苏市	a ke su shi	39
+阿克陶县	a ke tao xian	72
+阿勒泰市	a le tai shi	21
+阿图什市	a tu shi shi	33
+阿瓦提县	a wa ti xian	78
+巴楚县	ba chu xian	24
+巴里坤县	ba li kun xian	80
+巴音布鲁克自治州	ba yin bu lu ke zi zhi zhou	5
+拜城县	bai cheng xian	30
+博湖县	bo hu xian	17
+博乐市	bo le shi	14
+策勒县	ce le xian	81
+察布查尔县	cha bu cha er xian	64
+昌吉市	chang ji shi	16
+东山区	dong shan qu	46
+独山子区	du shan zi qu	43
+额敏县	e min xian	51
+福海县	fu hai xian	7
+阜康市	fu kang shi	15
+富蕴县	fu yun xian	49
+伽师县	ga shi xian	28
+哈巴河县	ha ba he xian	19
+哈尔巴克	ha er ba ke	2
+哈尔巴克乡	ha er ba ke xiang	1
+哈密市	ha mi shi	85
+和布克赛尔县	he bu ke sai er xian	60
+和静县	he jing xian	20
+和硕县	he shuo xian	18
+和田市	he tian shi	83
+呼图壁县	hu tu bi xian	27
+吉木乃县	ji mu nai xian	48
+吉木萨尔县	ji mu sa er xian	25
+精河县	jing he xian	54
+喀什市	ka shi shi	69
+克拉玛依市	ke la ma yi shi	84
+柯坪县	ke ping xian	34
+库车县	ku che xian	32
+库尔勒市	ku er le shi	29
+轮台县	lun tai xian	57
+洛浦县	luo pu xian	40
+玛纳斯县	ma na si xian	66
+麦盖提县	mai gai ti xian	35
+米泉市	mi quan shi	55
+民丰县	min feng xian	77
+墨玉县	mo yu xian	38
+木垒县	mu lei xian	68
+南山矿区	nan shan kuang qu	47
+尼勒克县	ni le ke xian	62
+皮山县	pi shan xian	79
+奇台县	qi tai xian	56
+且末县	qie mo xian	58
+青河县	qing he xian	8
+群巴克	qun ba ke	4
+群巴克镇	qun ba ke zhen	3
+莎车县	sha che xian	67
+沙湾县	sha wan xian	10
+沙雅县	sha ya xian	75
+鄯善县	shan shan xian	86
+石河子市	shi he zi shi	45
+疏附县	shu fu xian	22
+疏勒县	shu le xian	26
+塔城市	ta cheng shi	52
+塔什库尔干县	ta shi ku er gan xian	74
+特克斯县	te ke si xian	23
+头屯河区	tou tun he qu	87
+吐鲁番市	tu lu fan shi	82
+托克逊县	tuo ke xun xian	41
+托里县	tuo li xian	11
+温泉县	wen quan xian	13
+温宿县	wen su xian	71
+乌鲁木齐市	wu lu mu qi shi	88
+乌恰县	wu qia xian	61
+乌什县	wu shi xian	36
+乌苏市	wu su shi	50
+新和县	xin he xian	73
+新源县	xin yuan xian	12
+焉耆县	yan qi xian	70
+叶城县	ye cheng xian	65
+伊宁县	yi ning xian	53
+伊吾县	yi wu xian	44
+英吉沙县	ying ji sha xian	76
+英库勒镇	ying ku le zhen	6
+尉犁县	yu li xian	59
+裕民县	yu min xian	9
+于田县	yu tian xian	42
+岳普湖县	yue pu hu xian	37
+泽普县	ze pu xian	63

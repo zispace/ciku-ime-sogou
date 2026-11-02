@@ -1,0 +1,83 @@
+# 词库名称: 内蒙古市县级地名简称/俗称词库
+# 词库分类: 行政区划地名
+# 词库描述: 内蒙古地名广泛存在着简称（如各种XX前旗在本地人交谈时都只称“前旗”）和俗称（如用旗驻地所在镇名代替旗名），本词库尽可能收录常见的市县两级地名的简称和俗称，按先通用式，再地级，最后县级的顺序排列。同级地名尽可能按由西向东的地理位置排列。下载此词库，配合系统自带的地名全称词库可以方便在地方论坛交流或地方政府工作。
+# 词条样例: 巴盟、海区qu、后旗、陕坝、锡盟
+# 解析词数: 76
+# 解析异常: 0
+
+阿盟	a meng	71
+阿旗	a qi	28
+阿右旗	a you qi	62
+阿左旗	a zuo qi	61
+巴盟	ba meng	70
+白旗	bai qi	32
+白音察干	bai yin cha gan	35
+宝昌	bao chang	29
+察素齐	cha su qi	45
+大板	da ban	15
+达茂	da mao	48
+达茂旗	da mao qi	47
+达旗	da qi	54
+东旗	dong qi	6
+东苏旗	dong su qi	27
+东乌旗	dong wu qi	25
+鄂旗	e qi	51
+额旗	e qi	63
+鄂前旗	e qian qi	50
+鄂市	e shi	68
+额市	e shi	3
+海区	hai qu	60
+杭后	hang hou	59
+和林	he lin	42
+和林县	he lin xian	41
+后旗	hou qi	74
+呼盟	hu meng	64
+呼市	hu shi	67
+黄旗	huang qi	33
+霍林河	huo lin he	13
+霍市	huo shi	12
+锦山	jin shan	17
+经棚	jing peng	19
+喀旗	ka qi	21
+科布尔	ke bu er	36
+克旗	ke qi	22
+科区	ke qu	14
+昆区	kun qu	49
+拉布大林	la bu da lin	2
+蓝旗	lan qi	31
+林东	lin dong	16
+莫旗	mo qi	4
+前旗	qian qi	76
+清河	qing he	40
+萨拉齐	sa la qi	46
+萨县	sa xian	44
+赛汉	sai han	23
+陕坝	shan ba	58
+太旗	tai qi	30
+土贵乌拉	tu gui wu la	38
+土镇	tu zhen	37
+托县	tuo xian	43
+翁旗	weng qi	20
+乌丹	wu dan	18
+乌后旗	wu hou qi	55
+乌盟	wu meng	66
+乌前旗	wu qian qi	57
+乌市	wu shi	9
+乌中旗	wu zhong qi	56
+锡盟	xi meng	65
+西旗	xi qi	5
+锡市	xi shi	34
+西苏旗	xi su qi	26
+西乌旗	xi wu qi	24
+新右旗	xin you qi	7
+新左旗	xin zuo qi	8
+伊盟	yi meng	69
+伊旗	yi qi	52
+右旗	you qi	72
+扎旗	zha qi	10
+扎区	zha qu	1
+中旗	zhong qi	75
+准旗	zhun qi	53
+卓资山	zhuo zi shan	39
+左旗	zuo qi	73
+左中	zuo zhong	11

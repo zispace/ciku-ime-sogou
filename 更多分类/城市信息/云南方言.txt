@@ -1,0 +1,95 @@
+# 词库名称: 云南方言
+# 词库分类: 云南
+# 词库描述: 云南方言大全
+# 词条样例: 表耳、两耳屎、两剁脚、背时、洞门
+# 解析词数: 88
+# 解析异常: 0
+
+阿火暂	a huo zan	17
+安逸	an yi	53
+拜祭	bai ji	51
+摆谱	bai pu	81
+板扎	ban zha	78
+背时	bei shi	74
+表耳	biao er	87
+查衣货	cha yi huo	46
+搀尖	chan jian	14
+吃九大碗	chi jiu da wan	9
+冲客	chong ke	11
+冲括子	chong kuo zi	6
+冲皮砣	chong pi tuo	60
+大报应	da bao ying	48
+打逛子	da guang zi	79
+得意勒	de yi le	25
+点锄	dian chu	10
+洞洞钱	dong dong qian	42
+东姑娘	dong gu niang	18
+洞门	dong men	72
+豆食粑	dou shi ba	52
+服累	fu lei	21
+改放孩	gai fang hai	62
+咯咯	ge ge	38
+拐棍	guai gun	2
+拐了	guai le	88
+惯食	guan shi	49
+光胩叮当	guang ka ding dang	16
+鬼登高	gui deng gao	84
+鬼人	gui ren	41
+国得住	guo de zhu	80
+憨不鲁处	han bu lu chu	37
+花包谷	hua bao gu	69
+花眯料嘴	hua mi liao zui	44
+浑嘴狗	hun zui gou	82
+火锅板	huo guo ban	33
+甲壳	jia qiao	61
+家私	jia si	35
+脚肚皮	jiao du pi	7
+绝儿	jue er	57
+开黄枪	kai huang qiang	59
+胯垢	kua gou	54
+烂屎	lan shi	65
+劳布	lao bu	45
+两白刀脚杆跟你片断	liang bai dao jiao gan gen ni pian duan	73
+两剁脚	liang duo jiao	76
+两耳屎	liang er shi	77
+聋汤灌水	long tang guan shui	34
+落教	luo jiao	24
+茅斯	mao si	1
+猫已	mao yi	39
+眯有	mi you	86
+木偷	mu tou	8
+哪底	na di	55
+耐烦	nai fan	58
+你怕会打拳	ni pa hui da quan	85
+你怕要日天	ni pa yao ri tian	75
+你洗脸咪咬	ni xi lian mi yao	12
+哦包	o bao	68
+炮踹妇	pao chuai fu	40
+抛儿	pao er	28
+抛蜜肿眼	pao mi zhong yan	15
+瓢儿	piao er	32
+婆烦	po fan	67
+将将	qiang qiang	56
+日白匠	ri bai jiang	29
+日不笼耸	ri bu long song	36
+日高撩白	ri gao liao bai	83
+日龙包	ri long bao	66
+拖衣漏食	tuo yi lou shi	5
+无优弯优	wu you wan you	26
+洗脸帕	xi lian pa	31
+下细	xia xi	71
+相应	xiang ying	43
+小包车	xiao bao che	4
+小家扮食	xiao jia ban shi	27
+丫玉	ya yu	64
+眼兜	yan dou	20
+盐对	yan dui	22
+幺爹	yao die	30
+幺哥	yao ge	50
+窑裤儿	yao ku er	63
+增阔米	zeng kuo mi	13
+知暂	zhi zan	23
+周圆	zhou yuan	19
+猪儿巴	zhu er ba	3
+朱老大	zhu lao da	70
+锥子	zhui zi	47

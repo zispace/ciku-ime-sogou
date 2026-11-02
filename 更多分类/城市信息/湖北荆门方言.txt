@@ -1,0 +1,73 @@
+# 词库名称: 湖北荆门方言
+# 词库分类: 方言
+# 词库描述: 荆门话博大精深 值得我们共同学习
+# 词条样例: 眼珠俺清子子、耳朵耳洞、拳头沱子、土块土拉法子、笨蛋莫器勺货、小偷强头
+# 解析词数: 66
+# 解析异常: 0
+
+把某人或者物体按住逞都	ba mou ren huo zhe wu ti an zhu cheng dou	12
+巴掌打死你一嘴巴呼死你	ba zhang da si ni yi zui ba hu si ni	1
+半裸打赤刨	ban luo da chi bao	15
+被人批评挨嚷	bei ren pi ping ai rang	11
+笨蛋莫器勺货	ben dan mo qi shao huo	52
+鼻子皮孔	bi zi pi kong	61
+脖子九况	bo zi jiu kuang	58
+不知道算了找不到斗克求	bu zhi dao suan le zhao bu dao dou ke qiu	2
+檫鼻涕开鼻天	cha bi ti kai bi tian	25
+吃菜哈菜	chi cai ha cai	33
+吃饭喝酒七饭或酒	chi fan he jiu qi fan huo jiu	32
+吃很多东西苕吃哈胀	chi hen duo dong xi shao chi ha zhang	30
+吃肉七嘎嘎	chi rou qi ga ga	31
+代词	dai ci	43
+都全部哈如哈跑答	dou quan bu ha ru ha pao da	22
+耳朵耳洞	er duo er dong	60
+放嘎	fang ga	37
+干什么搞么四	gan shen me gao me si	6
+钢笔电笔	gang bi dian bi	48
+钢笔墨水电水	gang bi mo shui dian shui	49
+锅里剩饭盛起来把饭瓦出来	guo li sheng fan cheng qi lai ba fan wa chu lai	23
+角落国老	jiao luo guo lao	54
+今天机耳	jin tian ji er	45
+开始嘎是	kai shi ga shi	9
+开水很烫糊人	kai shui hen tang hu ren	17
+客厅堂屋	ke ting tang wu	53
+哭汪	ku wang	38
+萝卜顿排骨萝卜轰排骨	luo bo dun pai gu luo bo hong pai gu	29
+毛巾抹布等浮子	mao jin ma bu deng fu zi	47
+那个诺过	na ge nuo guo	41
+脑袋脑阔	nao dai nao kuo	66
+你俩嘎	ni lia ga	42
+偶尔三不之一	ou er san bu zhi yi	5
+骗人日伯白	pian ren ri bo bai	26
+其他	qi ta	39
+青蛙克马子	qing wa ke ma zi	50
+去可二连读你可二死科	qu ke er lian du ni ke er si ke	19
+拳头沱子	quan tou tuo zi	57
+人长得黑何区区地	ren zhang de hei he qu qu di	10
+散装白酒咚咚子酒	san zhuang bai jiu dong dong zi jiu	46
+什么么四	shen me me si	7
+使劲喔死喔读声	shi jin wo si wo du sheng	20
+树枝树垮子	shu zhi shu kua zi	55
+摔了蛟达都大	shuai le jiao da dou da	14
+摔了一跤达哒一牯牛	shuai le yi jiao da da yi gu niu	13
+睡不着睡不绰	shui bu zhao shui bu chuo	28
+水很冷割人	shui hen leng ge ren	16
+踢抓二声	ti zhua er sheng	36
+调皮叼器	tiao pi diao qi	21
+土块土拉法子	tu kuai tu la fa zi	56
+顽皮猴脸	wan pi hou lian	27
+温度很低冷冷亲	wen du hen di leng leng qin	18
+膝盖可鸡包子弹舌头	xi gai ke ji bao zi dan she tou	59
+下巴下巴谷子	xia ba xia ba gu zi	63
+小偷强头	xiao tou qiang tou	51
+眼珠俺清子子	yan zhu an qing zi zi	62
+一点点一滴噶噶	yi dian dian yi di ga ga	4
+硬嗯	ying en	8
+在水里走浩水	zai shui li zou hao shui	35
+这时候仄时刻	zhe shi hou ze shi ke	40
+知道吗找得都波	zhi dao ma zhao de dou bo	3
+指甲指嘎阔子	zhi jia zhi ga kuo zi	65
+嘴巴嘴阔	zui ba zui kuo	64
+昨天戳耳	zuo tian chuo er	44
+作业做完了作业奏完达	zuo ye zuo wan le zuo ye zou wan da	24
+坐一下错哈啦	zuo yi xia cuo ha la	34

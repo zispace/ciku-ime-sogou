@@ -1,0 +1,79 @@
+# 词库名称: 宜昌市的医院-蔡京晶制作
+# 词库分类: 湖北
+# 词库描述: 宜昌市的医院-蔡京晶制作 QQ:580648 TEL:13886676112 Email:admin@520012.cn http://www.520012.cn
+# 词条样例: 三峡大学葛洲坝中心医院、兴山县妇幼保健院、宜昌长航医院、宜昌东方女子医院、宜昌建国医院
+# 解析词数: 72
+# 解析异常: 0
+
+安远航天医院	an yuan hang tian yi yuan	72
+长阳县人民医院	chang yang xian ren min yi yuan	71
+长阳县中医院	chang yang xian zhong yi yuan	70
+国营厂职工医院	guo ying chang zhi gong yi yuan	69
+国营四四职工医院	guo ying o si zhi gong yi yuan	68
+湖北省国营草埠湖农场职工医院	hu bei sheng guo ying cao bu hu nong chang zhi gong yi yuan	67
+华中精密仪器厂职工医院	hua zhong jing mi yi qi chang zhi gong yi yuan	66
+三峡大学葛洲坝中心医院	san xia da xue ge zhou ba zhong xin yi yuan	65
+三峡大学仁和医院	san xia da xue ren he yi yuan	64
+五峰县妇幼保健院	wu feng xian fu you bao jian yuan	63
+五峰县人民医院	wu feng xian ren min yi yuan	62
+五峰县中医院	wu feng xian zhong yi yuan	61
+襄樊铁路分局紫荆岭职工医院	xiang fan tie lu fen ju zi jing ling zhi gong yi yuan	60
+兴山县妇幼保健院	xing shan xian fu you bao jian yuan	59
+兴山县医疗中心	xing shan xian yi liao zhong xin	58
+兴山县中医院	xing shan xian zhong yi yuan	57
+宜昌长航医院	yi chang chang hang yi yuan	56
+宜昌东方女子医院	yi chang dong fang nv zi yi yuan	55
+宜昌建国医院	yi chang jian guo yi yuan	54
+宜昌三峡棉纺织有限责任公司职工医院	yi chang san xia mian fang zhi you xian ze ren gong si zhi gong yi yuan	53
+宜昌市博爱医院	yi chang shi bo ai yi yuan	51
+宜昌市长江医院	yi chang shi chang jiang yi yuan	50
+宜昌市第二人民医院	yi chang shi di er ren min yi yuan	49
+宜昌市第三人民医院	yi chang shi di san ren min yi yuan	48
+宜昌市第五人民医院	yi chang shi di wu ren min yi yuan	47
+宜昌市第一人民医院	yi chang shi di yi ren min yi yuan	46
+宜昌市点军区人民医院	yi chang shi dian jun qu ren min yi yuan	45
+宜昌市东山医院	yi chang shi dong shan yi yuan	44
+宜昌市妇幼保健院	yi chang shi fu you bao jian yuan	43
+宜昌市虎亭开发区医院	yi chang shi hu ting kai fa qu yi yuan	42
+宜昌市建筑工程公司职工医院	yi chang shi jian zhu gong cheng gong si zhi gong yi yuan	41
+宜昌市精神病医院	yi chang shi jing shen bing yi yuan	40
+宜昌市所职工医院	yi chang shi suo zhi gong yi yuan	52
+宜昌市桃花岭医院	yi chang shi tao hua ling yi yuan	39
+宜昌市万寿医院	yi chang shi wan shou yi yuan	38
+宜昌市武陵医院	yi chang shi wu ling yi yuan	37
+宜昌市武陵中医院	yi chang shi wu ling zhong yi yuan	36
+宜昌市西陵口腔医院	yi chang shi xi ling kou qiang yi yuan	35
+宜昌市血防医院	yi chang shi xue fang yi yuan	34
+宜昌市怡康医院	yi chang shi yi kang yi yuan	29
+宜昌市夷陵区妇幼保健院	yi chang shi yi ling qu fu you bao jian yuan	33
+宜昌市夷陵区人民医院	yi chang shi yi ling qu ren min yi yuan	32
+宜昌市夷陵区三峡卷烟厂职工医院	yi chang shi yi ling qu san xia juan yan chang zhi gong yi yuan	31
+宜昌市夷陵区中医院	yi chang shi yi ling qu zhong yi yuan	30
+宜昌市优抚医院	yi chang shi you fu yi yuan	28
+宜昌市中心医院	yi chang shi zhong xin yi yuan	27
+宜昌市中医	yi chang shi zhong yi	26
+宜昌卫生学校附属医院	yi chang wei sheng xue xiao fu shu yi yuan	25
+宜昌正健医院	yi chang zheng jian yi yuan	24
+宜都市二医院	yi du shi er yi yuan	23
+宜都市妇幼保健院	yi du shi fu you bao jian yuan	22
+宜都市港口医院	yi du shi gang kou yi yuan	21
+宜都市红十字医院	yi du shi hong shi zi yi yuan	20
+宜都市一医院	yi du shi yi yi yuan	19
+宜都市中医院	yi du shi zhong yi yuan	18
+远安县妇幼保健院	yuan an xian fu you bao jian yuan	17
+远安县人民医院	yuan an xian ren min yi yuan	16
+远安县中医院	yuan an xian zhong yi yuan	15
+枝江市第二人民医院	zhi jiang shi di er ren min yi yuan	14
+枝江市妇幼保健院	zhi jiang shi fu you bao jian yuan	13
+枝江市口腔医院	zhi jiang shi kou qiang yi yuan	12
+枝江市人民医院	zhi jiang shi ren min yi yuan	11
+枝江市中医院	zhi jiang shi zhong yi yuan	10
+中国葛洲坝集团三峡医院	zhong guo ge zhou ba ji tuan san xia yi yuan	9
+中国人民解放军第部队医院	zhong guo ren min jie fang jun di bu dui yi yuan	8
+中国人民解放军第五七一职工医院	zhong guo ren min jie fang jun di wu qi o zhi gong yi yuan	7
+中国石油化工总公司湖北化肥厂职工医院	zhong guo shi you hua gong zong gong si hu bei hua fei chang zhi gong yi yuan	6
+中南光学仪器厂职工医院	zhong nan guang xue yi qi chang zhi gong yi yuan	5
+秭归县第二人民医院	zi gui xian di er ren min yi yuan	4
+秭归县人民医院	zi gui xian ren min yi yuan	3
+秭归县医疗中心	zi gui xian yi liao zhong xin	2
+秭归县中医院	zi gui xian zhong yi yuan	1

@@ -1,0 +1,84 @@
+# 词库名称: 浙江杭州特产.小吃.名菜
+# 词库分类: 浙江
+# 词库描述: 杭州特产.小吃 欢迎大家更新~
+# 词条样例: 西湖藕粉、西湖绸伞、西泠印泥、富阳纸、西湖天竺筷
+# 解析词数: 77
+# 解析异常: 0
+
+白果	bai guo	56
+彩虹水晶球	cai hong shui jing qiu	24
+餐包	can bao	17
+昌化鸡血石	chang hua ji xue shi	42
+昌化山核桃	chang hua shan he tao	49
+超山梅子	chao shan mei zi	59
+陈生记过桥米线	chen sheng ji guo qiao mi xian	26
+淳安猕猴桃	chun an mi hou tao	50
+葱包桧	cong bao gui	18
+脆皮马蹄糕	cui pi ma ti gao	13
+大华酥饼	da hua su bing	5
+东山坞豆腐皮	dong shan wu dou fu pi	60
+豆沙包	dou sha bao	34
+豆香麻糍	dou xiang ma ci	12
+富春江鲥鱼	fu chun jiang shi yu	63
+富阳板粟	fu yang ban su	62
+富阳纸	fu yang zhi	69
+港汇笋尖虾皇饺	gang hui sun jian xia huang jiao	36
+贵妃松花饼	gui fei song hua bing	3
+杭式榴莲酥	hang shi liu lian su	14
+杭州刺绣	hang zhou ci xiu	43
+核桃冻	he tao dong	19
+红烧牛肉面	hong shao niu rou mian	1
+黄花菜	huang hua cai	51
+慧娟火腿笋干老鸭面	hui juan huo tui sun gan lao ya mian	31
+建德烧饼	jian de shao bing	44
+金牌胡萝卜	jin pai hu luo bo	21
+金鱼	jin yu	41
+九姓团圆	jiu xing tuan yuan	9
+空心南瓜饼	kong xin nan gua bing	11
+腊味煲仔饭	la wei bao zai fan	25
+里叶白莲	li ye bai lian	55
+临安山核桃	lin an shan he tao	74
+临平柑蔗	lin ping gan zhe	64
+刘家玉米香油茶	liu jia yu mi xiang you cha	10
+榴莲酥	liu lian su	39
+麻球王	ma qiu wang	37
+明良生煎包	ming liang sheng jian bao	6
+木瓜酥	mu gua su	32
+奶黄雪梨果	nai huang xue li guo	22
+南宋定胜糕	nan song ding sheng gao	35
+泥蒜炒年糕	ni suan chao nian gao	27
+片儿川面	pian er chuan mian	29
+雀巢鸟窝	que chao niao wo	38
+三丝面疙瘩	san si mian ge da	16
+水晶翡翠饺	shui jing fei cui jiao	15
+丝绸	si chou	75
+酥皮芋蓉盅	su pi yu rong zhong	28
+太子麦蕉	tai zi mai jiao	4
+糖桂花	tang gui hua	65
+天目烘青豆	tian mu hong qing dou	53
+天目笋干	tian mu sun gan	48
+天下第一包	tian xia di yi bao	33
+桐庐白梨	tong lu bai li	57
+王星记扇子	wang xing ji shan zi	68
+五加皮酒	wu jia pi jiu	45
+西湖绸伞	xi hu chou san	72
+西湖莼菜	xi hu chun cai	54
+西湖龙井	xi hu long jing	77
+西湖蜜皇彩花	xi hu mi huang cai hua	23
+西湖藕粉	xi hu ou fen	76
+西湖天竺筷	xi hu tian zhu kuai	67
+西泠印泥	xi ling yin ni	71
+香菠血糯饭	xiang bo xue nuo fan	7
+香炸雪梨	xiang zha xue li	30
+小鸡酥	xiao ji su	40
+小林黄姜	xiao lin huang jiang	58
+萧山花边	xiao shan hua bian	70
+萧山萝卜干	xiao shan luo bo gan	52
+萧山杨梅	xiao shan yang mei	47
+蟹黄小汤包	xie huang xiao tang bao	20
+新丰小吃	xin feng xiao chi	2
+杏仁薄脆	xing ren bao cui	8
+严州干菜鸭	yan zhou gan cai ya	61
+严州雪梨	yan zhou xue li	46
+余杭丝棉	yu hang si mian	66
+张小泉剪刀	zhang xiao quan jian dao	73

@@ -1,0 +1,89 @@
+# 词库名称: 井陉矿区五级地区（街道办事处；行政村）名称
+# 词库分类: 河北
+# 词库描述: 石家庄市井陉矿区所辖街道办事处及社区居委会；各乡镇行政村名称
+# 词条样例: 井陉三矿第九居委会、井陉矿第四居委会、井陉矿第六居委会、井陉三矿居委会
+# 解析词数: 82
+# 解析异常: 0
+
+白彪	bai biao	16
+北凤山	bei feng shan	24
+北纬路居委会	bei wei lu ju wei hui	41
+北西	bei xi	9
+北宅	bei zhai	34
+大峪	da yu	11
+东岗头	dong gang tou	8
+东王舍	dong wang she	32
+丰产村居委会	feng chan cun ju wei hui	53
+丰产楼居委会	feng chan lou ju wei hui	42
+冯家沟	feng jia gou	7
+凤山镇	feng shan zhen	25
+岗头路居委会	gang tou lu ju wei hui	45
+国储一五零处	guo chu yi wu ling chu	1
+横北	heng bei	13
+横涧乡	heng jian xiang	15
+横南	heng nan	14
+横西	heng xi	12
+红房街居委会	hong fang jie ju wei hui	46
+红纬小区	hong wei xiao qu	62
+化工化纤	hua gong hua xian	38
+贾庄	jia zhuang	35
+贾庄镇	jia zhuang zhen	36
+涧底	jian di	28
+建桥小区	jian qiao xiao qu	61
+荆蒲兰	jing pu lan	21
+井陉矿第二居委会	jing xing kuang di er ju wei hui	71
+井陉矿第六居委会	jing xing kuang di liu ju wei hui	67
+井陉矿第三居委会	jing xing kuang di san ju wei hui	70
+井陉矿第四居委会	jing xing kuang di si ju wei hui	69
+井陉矿第五居委会	jing xing kuang di wu ju wei hui	68
+井陉矿第一居委会	jing xing kuang di yi ju wei hui	72
+井陉三矿第八居委会	jing xing san kuang di ba ju wei hui	74
+井陉三矿第二居委会	jing xing san kuang di er ju wei hui	80
+井陉三矿第九居委会	jing xing san kuang di jiu ju wei hui	73
+井陉三矿第六居委会	jing xing san kuang di liu ju wei hui	76
+井陉三矿第七居委会	jing xing san kuang di qi ju wei hui	75
+井陉三矿第三居委会	jing xing san kuang di san ju wei hui	79
+井陉三矿第四居委会	jing xing san kuang di si ju wei hui	78
+井陉三矿第五居委会	jing xing san kuang di wu ju wei hui	77
+井陉三矿第一居委会	jing xing san kuang di yi ju wei hui	81
+井陉三矿居委会	jing xing san kuang ju wei hui	65
+井陉一矿居委会	jing xing yi kuang ju wei hui	66
+局内	ju nei	40
+康盛家园	kang sheng jia yuan	60
+康盛街居委会	kang sheng jie ju wei hui	57
+矿市街道	kuang shi jie dao	82
+矿市街居委会	kuang shi jie ju wei hui	54
+矿务局	kuang wu ju	59
+铝厂	lv chang	37
+马路东居委会	ma lu dong ju wei hui	50
+马路西居委会	ma lu xi ju wei hui	49
+南凤山	nan feng shan	23
+南井沟	nan jing gou	20
+南纬路居委会	nan wei lu ju wei hui	55
+南园路东居委会	nan yuan lu dong ju wei hui	64
+南园路西居委会	nan yuan lu xi ju wei hui	63
+南寨	nan zhai	26
+苹果园居委会	ping guo yuan ju wei hui	44
+青泉	qing quan	4
+四微街道办事处	si wei jie dao ban shi chu	39
+台阳	tai yang	27
+天户	tian hu	5
+天户峪	tian hu yu	30
+五六号居委会	wu liu hao ju wei hui	43
+西岗头	xi gang tou	29
+西沟	xi gou	17
+西门外居委会	xi men wai ju wei hui	47
+西王舍	xi wang she	33
+小南街居委会	xiao nan jie ju wei hui	51
+新东街居委会	xin dong jie ju wei hui	48
+新西	xin xi	10
+学堂街居委会	xue tang jie ju wei hui	52
+杨家沟	yang jia gou	19
+英华街居委会	ying hua jie ju wei hui	58
+张家井	zhang jia jing	18
+赵村店	zhao cun dian	6
+中凤山	zhong feng shan	22
+中国人们解放军第六四一零兵工厂	zhong guo ren men jie fang jun di liu si yi ling bing gong chang	2
+中国人民解放军第三五零二兵工厂	zhong guo ren min jie fang jun di san wu ling er bing gong chang	3
+中王舍	zhong wang she	31
+中纬路居委会	zhong wei lu ju wei hui	56

@@ -1,0 +1,65 @@
+# 词库名称: 慈利话
+# 词库分类: 湖南
+# 词库描述: 慈利方言。。。
+# 词条样例: 怪懒哒、喜得、完俺、宝石、嘿宝
+# 解析词数: 58
+# 解析异常: 0
+
+粑粑	ba ba	13
+罢罢	ba ba	12
+宝石	bao shi	49
+波尔	bo er	3
+长活	chang huo	44
+抽抽儿	chou chou er	40
+蠢宝	chun bao	4
+攒劲搞	cuan jing gao	10
+逮饭	dai fan	9
+逮架	dai jia	8
+倒拐子	dao guai zi	35
+弟波尔	di bo er	14
+嗲嗲	dia dia	17
+毒老阔	du lao kuo	47
+嘎嘎	ga ga	15
+嘎公	ga gong	16
+嘎黑死	ga hei si	5
+嘎懒哒	ga lan da	45
+嘎吱窝	ga zhi wo	37
+港的痴	gang de chi	29
+港哈	gang ha	24
+港话	gang hua	30
+告车儿	gao che er	38
+搞拐哒	gao guai da	32
+跟猪一样的	gen zhu yi yang de	6
+怪哒	guai da	54
+怪懒哒	guai lan da	53
+嘿宝	hei bao	48
+黑哒	hei da	27
+今朝	jin zhao	52
+客心了	ke xin le	36
+懒食皇	lan shi huang	23
+老妈子	lao ma zi	22
+麻皮	ma pi	26
+毛湿	mao shi	2
+么的事	me de shi	25
+哪里滴	na li di	19
+那闷的	na men de	57
+那闷搞的	na men gao de	55
+你到搞么得	ni dao gao me de	58
+娘卖麻皮滴	niang mai ma pi di	28
+旁嘎	pang ga	43
+婆婆	po po	18
+七饭	qi fan	56
+七火	qi huo	11
+赏禄	shang lu	39
+上踢	shang ti	41
+神子衣	shen zi yi	31
+睡阔睡	shui kuo shui	7
+死滴	si di	33
+坛鱼	tan yu	42
+堂客	tang ke	20
+完俺	wan an	50
+无就	wu jiu	46
+喜得	xi de	51
+媳活儿	xi huo er	21
+哲诸	zhe zhu	1
+支格儿	zhi ge er	34

@@ -1,0 +1,61 @@
+# 词库名称: 沈阳地区街路
+# 词库分类: 辽宁
+# 词库描述: 沈阳地区街路
+# 词条样例: 兴华北街、西顺城街、北一东路、昆山西路、金山路
+# 解析词数: 54
+# 解析异常: 0
+
+安达路	an da lu	2
+巴兰河街	ba lan he jie	7
+白山路	bai shan lu	36
+半屏山路	ban ping shan lu	13
+北海街	bei hai jie	29
+北京街	bei jing jie	47
+北一东路	bei yi dong lu	44
+北站路	bei zhan lu	17
+草仓路	cao cang lu	24
+长青街	chang qing jie	48
+崇山东路	chong shan dong lu	39
+大安路	da an lu	4
+大南街	da nan jie	49
+大庆路	da qing lu	3
+东望街	dong wang jie	34
+甘泉路	gan quan lu	23
+黑龙江街	hei long jiang jie	42
+淮河街	huai he jie	25
+黄河北大街	huang he bei da jie	35
+黄寺路	huang si lu	10
+惠工街	hui gong jie	18
+建设东路	jian she dong lu	33
+金山路	jin shan lu	37
+敬宾街	jing bin jie	15
+昆山东路	kun shan dong lu	40
+昆山路	kun shan lu	54
+昆山西路	kun shan xi lu	41
+昆山中路	kun shan zhong lu	9
+陵北街	ling bei jie	28
+庐山路	lu shan lu	6
+闽江街	min jiang jie	8
+南京南街	nan jing nan jie	1
+南五马路	nan wu ma lu	27
+南一马路	nan yi ma lu	26
+嫩江街	nen jiang jie	14
+滂江街	pang jiang jie	30
+清真路	qing zhen lu	20
+砂山街	sha shan jie	12
+沈水东路	shen shui dong lu	31
+塔湾街	ta wan jie	52
+天后宫街	tian hou gong jie	43
+团结路	tuan jie lu	21
+万寿寺街	wan shou si jie	19
+文化路	wen hua lu	32
+五爱街	wu ai jie	50
+西顺城街	xi shun cheng jie	46
+向工街	xiang gong jie	53
+湘江街	xiang jiang jie	5
+小北街	xiao bei jie	22
+兴华北街	xing hua bei jie	51
+鸭绿江北街	ya lu jiang bei jie	38
+玉屏路	yu ping lu	11
+珠林路	zhu lin lu	45
+总站路	zong zhan lu	16

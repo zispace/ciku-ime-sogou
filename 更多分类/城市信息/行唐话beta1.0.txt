@@ -1,0 +1,147 @@
+# 词库名称: 行唐话 beta1.0
+# 词库分类: 方言
+# 词库描述: 本县方言语法朴实,简练,句中省略,代替很多,例如:用哩字代替助词的地得。 在行唐话中，韵母不单独成一个音节，需配以声母，普通话中的 a an e 等可以单独成字，但在行唐话中，需与η拼在一起。 举例：俺们 鹅 希望行唐人继续发扬，以后会出beta2.0 3.0 4.0 .......加油
+# 词条样例: 后儿个、前日个儿、年剩、上头、下头地呀、里头
+# 解析词数: 140
+# 解析异常: 0
+
+按板	an ban	39
+粑粑	ba ba	94
+巴巴跌子	ba ba die zi	31
+把浇	ba jiao	66
+百不咋儿	bai bu za er	81
+棒棒	bang bang	19
+报烂	bao lan	28
+背兴	bei xing	111
+奔茶木	ben cha mu	53
+别幅	bie fu	51
+剥气虫	bo qi chong	57
+不但啊	bu dan a	7
+不咋	bu za	76
+长虫	chang chong	62
+迟骂糊	chi ma hu	92
+闯国	chuang guo	32
+戳苯	chuo ben	63
+撺忙	cuan mang	78
+大东沿子	da dong yan zi	123
+大闺妮	da gui ni	119
+耷拉	da la	72
+当价	dang jia	125
+敌包	di bao	99
+点子	dian zi	37
+东沿子	dong yan zi	124
+对合	dui he	12
+对晓	dui xiao	101
+耳碎	er sui	91
+粪筐	fen kuang	42
+噶古	ga gu	87
+干件	gan jian	8
+干哕	gan yue	16
+胳夹	ge jia	68
+隔业	ge ye	30
+胳肘窝	ge zhou wo	89
+古对	gu dui	69
+刮刮有	gua gua you	54
+瓜子	gua zi	45
+怪好	guai hao	100
+过年	guo nian	133
+哈门	ha men	117
+海拉巴儿	hai la ba er	58
+海碗	hai wan	48
+汉门	han men	121
+喝拉	he la	93
+黑呀	hei ya	134
+哄不准	hong bu zhun	83
+哄里	hong li	84
+后儿个	hou er ge	138
+后年	hou nian	132
+胡龙	hu long	114
+胡沁	hu qin	110
+黄鼬	huang you	22
+唧唧尿	ji ji niao	56
+尖赌	jian du	102
+降巴	jiang ba	115
+姜巴	jiang ba	9
+疥和马	jie he ma	60
+结记	jie ji	80
+今儿个	jin er ge	140
+砍亏	kan kui	109
+可腿盖	ke tui gai	10
+裤除	ku chu	74
+筐筐	kuang kuang	33
+蓝板	lan ban	40
+烂套子	lan tao zi	46
+浪叫	lang jiao	106
+里头	li tou	127
+凉么找	liang me zhao	107
+拢子	long zi	1
+滤须	lv xu	79
+蚂蚱	ma zha	21
+茅道眼	mao dao yan	13
+煤火镩	mei huo cuan	25
+闷潜	men qian	29
+明儿个	ming er ge	139
+木家	mu jia	108
+木闹儿	mu nao er	64
+奶贺	nai he	103
+能带	neng dai	95
+腻外	ni wai	67
+蔫读	nian du	71
+年剩	nian sheng	131
+娘白脚子	niang bai jiao zi	18
+娘门儿	niang men er	118
+鸟泡	niao pao	24
+排排	pai pai	34
+耪掘	pang jue	41
+屁户蛋儿	pi hu dan er	90
+皮脸	pi lian	116
+篇脸	pian lian	104
+破蒲翅	po pu chi	47
+前年	qian nian	130
+前日个儿	qian ri ge er	137
+蛐蛐扇	qu qu shan	55
+让子	rang zi	44
+上头	shang tou	129
+勺子	shao zi	26
+使废	shi fei	105
+使里慌	shi li huang	6
+耍个来急子	shua ge lai ji zi	97
+谁要来	shui yao lai	35
+苏珠儿	su zhu er	59
+涕户	ti hu	77
+添屁户	tian pi hu	98
+条著	tiao zhu	3
+吐鲁找	tu lu zhao	65
+秃添友子	tu tian you zi	96
+外头	wai tou	126
+忘混	wang hun	11
+翁鞋	weng xie	36
+无字	wu zi	50
+细粉	xi fen	4
+吸溜	xi liu	75
+瞎蓝	xia lan	73
+下头地呀	xia tou di ya	128
+闲垫	xian dian	27
+小妮儿	xiao ni er	120
+小小儿	xiao xiao er	122
+蝎虎儿	xie hu er	61
+淹板	yan ban	38
+言对儿	yan dui er	86
+眼器	yan qi	113
+言是	yan shi	85
+窑洞	yao dong	49
+夜个儿	ye ge er	136
+夜里黑呀	ye li hei ya	135
+一出子	yi chu zi	23
+胰子	yi zi	43
+月别幅	yue bie fu	52
+咋儿蓝	za er lan	82
+铡刀	zha dao	20
+窄不楞子	zhai bu leng zi	17
+粘鲜	zhan xian	15
+真几吧草蛋	zhen ji ba cao dan	14
+蒸饼	zheng bing	5
+支冷	zhi leng	70
+箸儿	zhu er	2
+捉虎	zhuo hu	112
+嘴嘴	zui zui	88

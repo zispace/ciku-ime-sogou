@@ -1,0 +1,140 @@
+# 词库名称: 青海方言
+# 词库分类: 方言
+# 词库描述: 部分常用的青海词汇，由于发音问题，部分词汇可能没有实字与其对应，请见谅。
+# 词条样例: 大什字、西门口、剧撒俩、黑饭、面片
+# 解析词数: 133
+# 解析异常: 0
+
+阿大	a da	67
+阿喽	a lou	132
+阿西亚	a xi ya	96
+啊哟	a yo	113
+奥呦	ao you	87
+白条	bai tiao	117
+办事处	ban shi chu	105
+包谷	bao gu	73
+北禅寺	bei chan si	40
+北斗公街	bei dou gong jie	116
+北山索道	bei shan suo dao	48
+滨河路	bin he lu	39
+布朗尼亚	bu lang ni ya	92
+曹家寨	cao jia zhai	41
+城东三元五金加工厂	cheng dong san yuan wu jin jia gong chang	29
+城隍庙蛋糕	cheng huang miao dan gao	90
+城南新区	cheng nan xin qu	76
+重庆大旭运输公司	chong qing da xu yun shu gong si	28
+歘把头	chua ba tou	13
+大大大	da da da	68
+大教场	da jiao chang	38
+打浇洗	da jiao xi	70
+大什字	da shen zi	130
+大掌弯村	da zhang wan cun	55
+蛋蛋儿	dan dan er	15
+德令哈路	de ling ha lu	114
+东川	dong chuan	126
+东关	dong guan	99
+东稍门	dong shao men	101
+墩给了	dun gei le	18
+鳄仁谷山庄	e ren gu shan zhuang	21
+发开心	fa kai xin	6
+发走	fa zou	7
+尕娃	ga wa	120
+尕庄	ga zhuang	123
+干拌面	gan ban mian	98
+古城台	gu cheng tai	83
+果洛路	guo luo lu	43
+海湖路	hai hu lu	52
+憨顿顿儿	han dun dun er	4
+憨头儿	han tou er	5
+号蛋蛋儿	hao dan dan er	69
+红太阳书社	hong tai yang shu she	82
+虎台	hu tai	128
+花烦	hua fan	19
+欢蛋	huan dan	14
+湟川中学	huang chuan zhong xue	121
+黄河路	huang he lu	46
+黄金机械设备厂	huang jin ji xie she bei chang	37
+惠客家	hui ke jia	88
+家里子	jia li zi	62
+贾生昕	jia sheng xin	20
+建设公园	jian she gong yuan	49
+教席	jiao xi	56
+九眼泉	jiu yan quan	22
+具撒着俩	ju sa zhe lia	12
+哭皮胎	ku pi tai	60
+款揽揽子	kuan lan lan zi	10
+懒弹丸	lan dan wan	64
+兰花网吧	lan hua wang ba	75
+浪荡	lang dang	61
+浪走	lang zou	8
+乐都	le du	115
+礼让街	li rang jie	131
+冽巴洼哩	lie ba wa li	66
+烈士陵园	lie shi ling yuan	77
+六一桥	liu yi qiao	94
+马趴	ma pa	17
+麻扫	ma sao	63
+毛吧	mao ba	111
+猫姑神	mao gu shen	71
+毛鸡湾	mao ji wan	54
+美匝了	mei za le	1
+密头	mi tou	3
+面片	mian pian	133
+庙后山	miao hou shan	50
+莫家街	mo jia jie	74
+南川	nan chuan	127
+南绕城路	nan rao cheng lu	45
+南山寺	nan shan si	78
+南滩古城	nan tan gu cheng	42
+难心	nan xin	9
+囊头	nang tou	2
+孽障	nie zhang	11
+捏张	nie zhang	119
+炮仗	pao zhang	97
+彭家寨	peng jia zhai	53
+皮僵	pi jiang	72
+祁连路	qi lian lu	44
+青海尽力攻城器械公司	qing hai jin li gong cheng qi xie gong si	23
+青海马克和林业公司	qing hai ma ke he lin ye gong si	36
+青海民族学院	qing hai min zu xue yuan	33
+青海盛绒羊毛公司	qing hai sheng rong yang mao gong si	27
+青海天瑞贸易公司	qing hai tian rui mao yi gong si	31
+青藏铁路公司物资采购供应站	qing zang tie lu gong si wu zi cai gou gong ying zhan	30
+清真大寺	qing zhen da si	102
+求多着	qiu duo zhe	85
+区委办	qu wei ban	104
+散匠	san jiang	58
+少来	shao lai	109
+圣地亚阁	sheng di ya ge	91
+手抓	shou zhua	118
+苏家河湾	su jia he wan	125
+贴瞎饼	tie xia bing	57
+网络旗舰	wang luo qi jian	84
+西关街小学	xi guan jie xiao xue	95
+西门口	xi men kou	129
+西宁博升防水建材厂	xi ning bo sheng fang shui jian cai chang	24
+西宁东川钢窗场	xi ning dong chuan gang chuang chang	26
+西宁酱菜厂	xi ning jiang cai chang	34
+西宁气体公司	xi ning qi ti gong si	35
+西宁书城	xi ning shu cheng	81
+西宁振通公司	xi ning zhen tong gong si	25
+西山玫瑰园	xi shan mei gui yuan	51
+夏利	xia li	79
+小桥	xiao qiao	89
+协警员	xie jing yuan	80
+心口儿	xin kou er	65
+新宁广场	xin ning guang chang	107
+心疼着	xin teng zhe	86
+新天地	xin tian di	93
+兴海路	xing hai lu	47
+杨家寨	yang jia zhai	124
+再别	zai bie	110
+载萨	zai sa	112
+贼骨肚	zei gu du	16
+张氏集团	zhang shi ji tuan	32
+纸坊街	zhi fang jie	100
+中心广场	zhong xin guang chang	106
+壮指头	zhuang zhi tou	108
+总寨	zong zhai	122
+缵匠	zuan jiang	59
+做礼拜	zuo li bai	103

@@ -1,0 +1,115 @@
+# 词库名称: 211院校名单
+# 词库分类: 单位机构名
+# 词库描述: 211院校名单
+# 词条样例: 北京理工大学、北京科技大学、中国传媒大学、对外经济贸易大学、北京中医药大学、北京外国语大学
+# 解析词数: 108
+# 解析异常: 0
+
+安徽大学	an hui da xue	43
+北京大学	bei jing da xue	107
+北京工业大学	bei jing gong ye da xue	104
+北京航空航天大学	bei jing hang kong hang tian da xue	103
+北京化工大学	bei jing hua gong da xue	100
+北京交通大学	bei jing jiao tong da xue	105
+北京科技大学	bei jing ke ji da xue	101
+北京理工大学	bei jing li gong da xue	102
+北京林业大学	bei jing lin ye da xue	97
+北京师范大学	bei jing shi fan da xue	94
+北京外国语大学	bei jing wai guo yu da xue	90
+北京邮电大学	bei jing you dian da xue	99
+北京中医药大学	bei jing zhong yi yao da xue	91
+长安大学	chang an da xue	8
+重庆大学	chong qing da xue	72
+大连海事大学	da lian hai shi da xue	64
+大连理工大学	da lian li gong da xue	67
+第二军医大学	di er jun yi da xue	3
+第四军医大学	di si jun yi da xue	2
+电子科技大学	dian zi ke ji da xue	16
+东北大学	dong bei da xue	66
+东北林业大学	dong bei lin ye da xue	57
+东北农业大学	dong bei nong ye da xue	58
+东北师范大学	dong bei shi fan da xue	62
+东华大学	dong hua da xue	81
+东南大学	dong nan da xue	55
+对外经济贸易大学	dui wai jing ji mao yi da xue	92
+复旦大学	fu dan da xue	84
+福州大学	fu zhou da xue	40
+广西大学	guang xi da xue	19
+广州中医药大学	guang zhou zhong yi yao da xue	20
+贵州大学	gui zhou da xue	12
+国防科技大学	guo fang ke ji da xue	1
+哈尔滨工程大学	ha er bin gong cheng da xue	59
+哈尔滨工业大学	ha er bin gong ye da xue	60
+河北工业大学	he bei gong ye da xue	70
+合肥工业大学	he fei gong ye da xue	42
+河海大学	he hai da xue	50
+湖南大学	hu nan da xue	27
+湖南师范大学	hu nan shi fan da xue	25
+华北电力大学	hua bei dian li da xue	86
+华东理工大学	hua dong li gong da xue	79
+华东师范大学	hua dong shi fan da xue	83
+华南理工大学	hua nan li gong da xue	22
+华南师范大学	hua nan shi fan da xue	21
+华中科技大学	hua zhong ke ji da xue	33
+华中农业大学	hua zhong nong ye da xue	29
+华中师范大学	hua zhong shi fan da xue	30
+吉林大学	ji lin da xue	63
+暨南大学	ji nan da xue	23
+江南大学	jiang nan da xue	48
+兰州大学	lan zhou da xue	5
+辽宁大学	liao ning da xue	65
+南昌大学	nan chang da xue	39
+南京大学	nan jing da xue	56
+南京航空航天大学	nan jing hang kong hang tian da xue	46
+南京理工大学	nan jing li gong da xue	49
+南京农业大学	nan jing nong ye da xue	47
+南京师范大学	nan jing shi fan da xue	53
+南开大学	nan kai da xue	75
+内蒙古大学	nei meng gu da xue	68
+清华大学	qing hua da xue	108
+山东大学	shan dong da xue	38
+上海财经大学	shang hai cai jing da xue	80
+上海大学	shang hai da xue	82
+上海第二医科大学合并	shang hai di er yi ke da xue he bing	76
+上海交通大学	shang hai jiao tong da xue	77
+上海外国语大学	shang hai wai guo yu da xue	85
+四川大学	si chuan da xue	18
+四川农业大学	si chuan nong ye da xue	15
+苏州大学	su zhou da xue	54
+太原理工大学	tai yuan li gong da xue	69
+天津大学	tian jin da xue	74
+天津医科大学	tian jin yi ke da xue	73
+同济大学	tong ji da xue	78
+武汉大学	wu han da xue	34
+武汉理工大学	wu han li gong da xue	31
+西安电子科技大学	xi an dian zi ke ji da xue	6
+西安交通大学	xi an jiao tong da xue	10
+西北大学	xi bei da xue	11
+西北工业大学	xi bei gong ye da xue	9
+西北农林科技大学	xi bei nong lin ke ji da xue	7
+西南财经大学	xi nan cai jing da xue	14
+西南大学	xi nan da xue	71
+西南交通大学	xi nan jiao tong da xue	17
+厦门大学	xia men da xue	41
+新疆大学	xin jiang da xue	4
+延边大学	yan bian da xue	61
+云南大学	yun nan da xue	13
+浙江大学	zhe jiang da xue	45
+郑州大学	zheng zhou da xue	35
+中国传媒大学	zhong guo chuan mei da xue	96
+中国地质大学	zhong guo di zhi da xue	32
+中国海洋大学	zhong guo hai yang da xue	37
+中国科学技术大学	zhong guo ke xue ji shu da xue	44
+中国矿业大学	zhong guo kuang ye da xue	52
+中国农业大学	zhong guo nong ye da xue	98
+中国人民大学	zhong guo ren min da xue	106
+中国石油大学	zhong guo shi you da xue	36
+中国协和医科大学	zhong guo xie he yi ke da xue	89
+中国药科大学	zhong guo yao ke da xue	51
+中国政法大学	zhong guo zheng fa da xue	88
+中南财经政法大学	zhong nan cai jing zheng fa da xue	28
+中南大学	zhong nan da xue	26
+中山大学	zhong shan da xue	24
+中央财经大学	zhong yang cai jing da xue	87
+中央民族大学	zhong yang min zu da xue	95
+中央音乐学院	zhong yang yin yue xue yuan	93

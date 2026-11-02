@@ -1,0 +1,162 @@
+# 词库名称: 榆林公交站名
+# 词库分类: 道路交通地名
+# 词库描述: 榆林公交站名，可能不全，以后再添加！本词库有清涧县李延亮制作，联系QQ：370286038，邮箱：liyanliang_419@sina.com
+# 词条样例: 新建北路、三岔湾、钟楼巷、长途汽车北站、市一中
+# 解析词数: 155
+# 解析异常: 0
+
+保宁路	bao ning lu	102
+保宁西路	bao ning xi lu	21
+保险公司	bao xian gong si	138
+北岳庙村	bei yue miao cun	91
+财政局	cai zheng ju	144
+草海则新区	cao hai ze xin qu	9
+长乐路	chang le lu	47
+长庆采气二厂	chang qing cai qi er chang	60
+长途汽车北站	chang tu qi che bei zhan	151
+长途汽车站	chang tu qi che zhan	137
+氮肥厂	dan fei chang	122
+第二幼儿园	di er you er yuan	95
+电管局	dian guan ju	133
+电力工委	dian li gong wei	72
+东沙医院	dong sha yi yuan	74
+东岳路	dong yue lu	77
+二毛纺厂	er mao fang chang	106
+二毛纺厂西门	er mao fang chang xi men	7
+福利院	fu li yuan	45
+公交公司	gong jiao gong si	146
+工商银行	gong shang yin hang	145
+古城中路	gu cheng zhong lu	148
+谷地峁村	gu di mao cun	39
+广济大厦	guang ji da sha	98
+广榆巷	guang yu xiang	96
+国道	guo dao	41
+郭家伙场	guo jia huo chang	86
+国税局加气站	guo shui ju jia qi zhan	94
+好日子购物广场	hao ri zi gou wu guang chang	114
+华栋中学	hua dong zhong xue	3
+环保局	huan bao ju	57
+惠丰小区	hui feng xiao qu	81
+荟景家园	hui jing jia yuan	62
+火车站	huo che zhan	51
+贾家河村	jia jia he cun	37
+加气站	jia qi zhan	31
+建安路	jian an lu	113
+建榆路	jian yu lu	50
+交警二大队	jiao jing er da dui	108
+交通工程公司	jiao tong gong cheng gong si	124
+金花购物广场	jin hua gou wu guang chang	110
+军分区	jun fen qu	142
+开发区电厂	kai fa qu dian chang	10
+开发区管委会	kai fa qu guan wei hui	56
+开光路	kai guang lu	129
+凯信大厦	kai xin da sha	69
+康复医院	kang fu yi yuan	44
+科技示范园	ke ji shi fan yuan	59
+凌霄广场	ling xiao guang chang	136
+柳营路	liu ying lu	104
+麻地湾	ma di wan	154
+麻地湾驾校	ma di wan jia xiao	152
+马家圪堵	ma jia ge du	97
+马家圪堵乡	ma jia ge du xiang	85
+马家峁乡	ma jia mao xiang	33
+民生建司	min sheng jian si	80
+明珠大道	ming zhu da dao	53
+牛家梁乡	niu jia liang xiang	87
+农场	nong chang	58
+农科所	nong ke suo	126
+农垦砖厂	nong ken zhuan chang	119
+芹河乡政府	qin he xiang zheng fu	34
+芹建路	qin jian lu	25
+芹涧路	qin jian lu	112
+芹涧路口	qin jian lu kou	43
+青山路	qing shan lu	103
+青山西路	qing shan xi lu	20
+青云乡政府	qing yun xiang zheng fu	29
+区党校	qu dang xiao	79
+区法院	qu fa yuan	64
+区检查院	qu jian cha yuan	55
+区运管所	qu yun guan suo	109
+人民路	ren min lu	101
+三岔湾	san cha wan	155
+三岔湾村	san cha wan cun	120
+沙河加气站	sha he jia qi zhan	18
+沙河路口	sha he lu kou	19
+神煤炭公司	shen mei tan gong si	2
+圣邦工贸	sheng bang gong mao	12
+市财政局	shi cai zheng ju	17
+市发改	shi fa gai	32
+市发改委	shi fa gai wei	135
+市公安局	shi gong an ju	65
+世纪广场	shi ji guang chang	141
+市交通局	shi jiao tong ju	4
+食品厂家属院	shi pin chang jia shu yuan	92
+食品公司家属院	shi pin gong si jia shu yuan	8
+市人大	shi ren da	46
+市人大保宁路	shi ren da bao ning lu	23
+市委家属院	shi wei jia shu yuan	66
+市一中	shi yi zhong	150
+市运管处	shi yun guan chu	75
+水利商场	shui li shang chang	143
+水泥制管厂	shui ni zhi guan chang	121
+水掌村	shui zhang cun	35
+四小操场	si xiao cao chang	76
+苏州中学	su zhou zhong xue	115
+苏庄则路口	su zhuang ze lu kou	15
+苏庄则新区	su zhuang ze xin qu	14
+天然气化工厂	tian ran qi hua gong chang	123
+天然气化工厂家属院	tian ran qi hua gong chang jia shu yuan	125
+跳沟村	tiao gou cun	30
+头道河则	tou dao he ze	89
+望湖东路	wang hu dong lu	82
+王家楼	wang jia lou	26
+王家楼村	wang jia lou cun	153
+文化路	wen hua lu	48
+文化路小学	wen hua lu xiao xue	22
+五金厂	wu jin chang	83
+无量殿	wu liang dian	84
+西部三辰建材市场	xi bu san chen jian cai shi chang	52
+校场路	xiao chang lu	67
+新建北路	xin jian bei lu	149
+新楼下巷	xin lou xia xiang	24
+新楼巷	xin lou xiang	139
+新榆林中学	xin yu lin zhong xue	54
+幸福家园	xing fu jia yuan	42
+幸福路	xing fu lu	6
+兴中路	xing zhong lu	73
+宣沟	xuan gou	27
+烟草公司	yan cao gong si	117
+阳光广场	yang guang guang chang	1
+阳光汽贸	yang guang qi mao	71
+羊毛衫厂	yang mao shan chang	127
+医科所	yi ke suo	68
+艺术团	yi shu tuan	105
+永济桥	yong ji qiao	63
+邮电大楼	you dian da lou	61
+友谊北路	you yi bei lu	13
+友谊南路	you yi nan lu	11
+榆卜界	yu bu jie	88
+榆佳路	yu jia lu	130
+榆靖高速收费站	yu jing gao su shou fei zhan	40
+榆林二中	yu lin er zhong	131
+榆林建设局	yu lin jian she ju	5
+榆林林校	yu lin lin xiao	16
+榆林六小	yu lin liu xiao	132
+榆林七中	yu lin qi zhong	49
+榆林小吃街	yu lin xiao chi jie	93
+榆林学院	yu lin xue yuan	100
+榆林学院附中	yu lin xue yuan fu zhong	118
+榆林学院小区	yu lin xue yuan xiao qu	99
+榆兴桥	yu xing qiao	107
+榆阳区党校	yu yang qu dang xiao	78
+榆阳区电视台	yu yang qu dian shi tai	38
+榆阳区委	yu yang qu wei	134
+鸳鸯湖公园	yuan yang hu gong yuan	147
+张家湾村	zhang jia wan cun	36
+镇北台	zhen bei tai	90
+郑家川	zheng jia chuan	28
+治沙所	zhi sha suo	116
+中行	zhong hang	111
+钟楼下巷	zhong lou xia xiang	70
+钟楼巷	zhong lou xiang	140
+中医院	zhong yi yuan	128

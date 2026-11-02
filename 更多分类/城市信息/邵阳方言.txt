@@ -1,0 +1,121 @@
+# 词库名称: 邵阳方言
+# 词库分类: 湖南
+# 词库描述: 每个地区都有每个地区的文化，每个地方都有属于自己的方言，希望能给家乡人民打字带来点便利，丰富中华民族的文化！
+# 词条样例: 你果扎哈醒婆、冒嗲味、塞到毛冒、你果杂哈醒、你恩得了了
+# 解析词数: 114
+# 解析异常: 0
+
+阿腮	a sai	94
+挨嬲捐	ai niao juan	54
+俺骨	an gu	72
+俺睛请浆巴起	an jing qing jiang ba qi	21
+拔挥老子	ba hui lao zi	12
+拌倒河里刎死里	ban dao he li wen si li	29
+绊斤	ban jin	53
+爆谷里	bao gu li	86
+爆三爷	bao san ye	63
+背款款时	bei kuan kuan shi	60
+冰欠	bing qian	51
+才盖	cai gai	42
+踩死你	cai si ni	78
+策策	ce ce	13
+长驼驼	chang tuo tuo	16
+宠出克	chong chu ke	41
+冲翠	chong cui	52
+丑起巴缟件	chou qi ba gao jian	46
+打刨拳	da bao quan	58
+打掐脚	da qia jiao	80
+代丝	dai si	11
+到那里切海	dao na li qie hai	107
+滴滴者	di di zhe	4
+钿栋婆	dian dong po	37
+掂噶	dian ga	55
+肚子了起	du zi le qi	34
+剁脑壳	duo nao ke	25
+恩的肯	en de ken	71
+恩切	en qie	17
+非冻冻红	fei dong dong hong	92
+非红	fei hong	91
+改手	gai shou	76
+搞起莫名堂	gao qi mo ming tang	2
+滚赖	gun lai	38
+果果人	guo guo ren	8
+果人	guo ren	7
+哈宝崽	ha bao zai	24
+哈哈呆呆	ha ha dai dai	62
+哈起象杂猪	ha qi xiang za zhu	110
+哈是滴古古人和噶	ha shi di gu gu ren he ga	9
+好噶麻误	hao ga ma wu	20
+好久冒客那喳当哩	hao jiu mao ke na zha dang li	103
+何得了	he de liao	98
+和噶	he ga	96
+和搞	he gao	26
+红死你里	hong si ni li	48
+怀怀呆呆	huai huai dai dai	61
+祸落豆腐	huo luo dou fu	19
+井倒色得	jing dao se de	85
+臼开	jiu kai	31
+克耍克	ke shua ke	113
+狂粪的	kuang fen de	84
+困告	kun gao	65
+赖皮麻怪	lai pi ma guai	15
+烂才哩	lan cai li	83
+烂人	lan ren	43
+劳恩抻头	lao en chen tou	36
+脸巴子	lian ba zi	88
+乱奋	luan fen	27
+乱弹琴	luan tan qin	95
+麻怪	ma guai	99
+马尿子	ma niao zi	35
+麻屁	ma pi	1
+蛮带厌	man dai yan	67
+冒嗲味	mao dia wei	108
+毛四	mao si	87
+妹啧	mei ze	74
+蔑黑	mie hei	6
+蔑区区黑	mie qu qu hei	5
+莫造	mo zao	70
+脑扩进水了	nao kuo jin shui le	49
+脑扩请电打了	nao kuo qing dian da le	50
+你恩得了了	ni en de liao le	97
+你果杂哈醒	ni guo za ha xing	101
+你果扎哈醒婆	ni guo zha ha xing po	111
+你那噶	ni na ga	114
+你娘巴伢	ni niang ba ya	57
+你怕是杂嬲哈醒啊	ni pa shi za niao ha xing a	100
+泥起杂味	ni qi za wei	3
+你像杂鬼	ni xiang za gui	112
+念波落经	nian bo luo jing	66
+嬲哈性	niao ha xing	64
+嬲捐	niao juan	105
+嬲卵弹	niao luan tan	47
+嬲卵堂	niao luan tang	59
+嬲驮	niao tuo	14
+炮块钱	pao kuai qian	102
+泡子打果	pao zi da guo	56
+呸巧你	pei qiao ni	79
+恰曼曼	qia man man	39
+切压马路克	qie ya ma lu ke	106
+擒到	qin dao	73
+亲嗲嗲苦	qin dia dia ku	90
+亲苦	qin ku	89
+亲眯眯甜	qin mi mi tian	68
+亲甜	qin tian	69
+三部牛粪高	san bu niu fen gao	18
+散滴钱者	san di qian zhe	33
+散告发子	san gao fa zi	32
+塞到毛冒	se dao mao mao	104
+筛毛	shai mao	93
+使冲	shi chong	22
+死阵	si zhen	81
+提光你杂兜兜	ti guang ni za dou dou	82
+我嬲得	wo niao de	77
+膝菠罗	xi bo luo	10
+乡里哈哈	xiang li ha ha	30
+兴别个横死	xing bie ge heng si	23
+伢啧	ya ze	75
+要啡里	yao fei li	40
+一阔湖	yi kuo hu	109
+一筒粪钱起	yi tong fen qian qi	28
+只噶抽	zhi ga chou	45
+只噶荡	zhi ga dang	44

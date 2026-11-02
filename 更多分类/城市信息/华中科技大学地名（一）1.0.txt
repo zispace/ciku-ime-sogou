@@ -1,0 +1,81 @@
+# 词库名称: 华中科技大学地名（一）1.0
+# 词库分类: 湖北
+# 词库描述: 华中科技大学内部通用名称
+# 词条样例: 城建学院、东湖高新、东八楼、百盛园、南一路
+# 解析词数: 74
+# 解析异常: 0
+
+百惠园	bai hui yuan	8
+百景园	bai jing yuan	9
+百盛园	bai sheng yuan	7
+北区	bei qu	48
+北一路	bei yi lu	1
+城建学院	cheng jian xue yuan	38
+东八楼	dong ba lou	15
+东边体育馆	dong bian ti yu guan	46
+东大门	dong da men	63
+东二楼	dong er lou	21
+东湖高新	dong hu gao xin	37
+东九	dong jiu	34
+东九教学楼	dong jiu jiao xue lou	32
+东九楼	dong jiu lou	33
+东六楼	dong liu lou	17
+东七楼	dong qi lou	16
+东区	dong qu	51
+东三楼	dong san lou	20
+东十二	dong shi er	31
+东十二教学楼	dong shi er jiao xue lou	29
+东十二楼	dong shi er lou	30
+东十楼	dong shi lou	14
+东十一楼	dong shi yi lou	13
+东四楼	dong si lou	19
+东五楼	dong wu lou	18
+东小门	dong xiao men	62
+东校区	dong xiao qu	60
+东校区体育馆	dong xiao qu ti yu guan	44
+东一楼	dong yi lou	22
+华工	hua gong	67
+华科	hua ke	70
+华科大	hua ke da	71
+华中大	hua zhong da	72
+华中工学院	hua zhong gong xue yuan	68
+华中科大	hua zhong ke da	73
+华中科技大学	hua zhong ke ji da xue	74
+华中理工大学	hua zhong li gong da xue	69
+计算机房	ji suan ji fang	28
+教工	jiao gong	6
+教工食堂	jiao gong shi tang	5
+珞瑜路	luo yu lu	40
+珞瑜路号	luo yu lu hao	39
+南大门	nan da men	66
+南二楼	nan er lou	25
+南二路	nan er lu	3
+南二门	nan er men	65
+南六楼	nan liu lou	23
+南区	nan qu	49
+南三楼	nan san lou	24
+南三路	nan san lu	2
+南三门	nan san men	64
+南一楼	nan yi lou	26
+南一路	nan yi lu	4
+沁苑	qin yuan	55
+沁苑研究生公寓	qin yuan yan jiu sheng gong yu	54
+软件学院	ruan jian xue yuan	12
+森林公园	sen lin gong yuan	35
+网络中心	wang luo zhong xin	27
+西边体育馆	xi bian ti yu guan	45
+西区	xi qu	50
+新屋熊	xin wu xiong	36
+学二食堂	xue er shi tang	10
+学一食堂	xue yi shi tang	11
+愈家湖	yu jia hu	41
+俞家山	yu jia shan	42
+喻园	yu yuan	53
+喻园小区	yu yuan xiao qu	52
+韵苑	yun yuan	59
+韵苑学生公寓	yun yuan xue sheng gong yu	58
+中心体育馆	zhong xin ti yu guan	43
+主校区	zhu xiao qu	61
+主校区体育馆	zhu xiao qu ti yu guan	47
+紫松	zi song	57
+紫松学生公寓	zi song xue sheng gong yu	56

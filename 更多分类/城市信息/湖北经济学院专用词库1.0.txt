@@ -1,0 +1,92 @@
+# 词库名称: 湖北经济学院专用词库1.0
+# 词库分类: 湖北
+# 词库描述: 湖北经济学院内部专用地名 教一 教二 教三 教四 图书馆 竹一 竹二 竹三 竹四 竹五 竹六 梅一 梅二 梅三 梅四 梅五 梅六 桂一 桂二 桂三 桂四 桂五 桂六 桔一 桔二 桔三 桔四 桔五 桔六 栎一 栎二 栎三 栎四 栎五 栎六 取款机 圈存机 北门 北二门 北大门 法商学院 管理技术学院 群贤楼 知行楼 实验楼一 实验楼二 法商大楼 校医院 卡务中心 网络中心
+# 词条样例: 教二、竹一、竹二、梅二、梅四
+# 解析词数: 85
+# 解析异常: 0
+
+北大门	bei da men	46
+北二门	bei er men	47
+北门	bei men	48
+财政与公共管理学院	cai zheng yu gong gong guan li xue yuan	5
+大学生活动中心	da xue sheng huo dong zhong xin	33
+东区	dong qu	15
+法商大楼	fa shang da lou	39
+法商学院	fa shang xue yuan	45
+法学系	fa xue xi	7
+管理技术学院	guan li ji shu xue yuan	44
+桂二	gui er	67
+桂六	gui liu	63
+桂三	gui san	66
+桂四	gui si	65
+桂五	gui wu	64
+桂一	gui yi	68
+国贸系	guo mao xi	31
+后勤集团	hou qin ji tuan	4
+湖北经济学院	hu bei jing ji xue yuan	2
+黄庆	huang qing	12
+计算机服务中心	ji suan ji fu wu zhong xin	28
+计算机协会	ji suan ji xie hui	29
+计信系	ji xin xi	32
+教二	jiao er	84
+教三	jiao san	83
+教四	jiao si	82
+教一	jiao yi	85
+教育技术部	jiao yu ji shu bu	35
+经贸学院	jing mao xue yuan	10
+九华厅	jiu hua ting	18
+桔二	ju er	61
+桔六	ju liu	57
+桔三	ju san	60
+桔四	ju si	59
+桔五	ju wu	58
+桔一	ju yi	62
+卡务中心	ka wu zhong xin	37
+会计系	kuai ji xi	30
+栎二	li er	55
+栎六	li liu	51
+栎三	li san	54
+栎四	li si	53
+栎五	li wu	52
+栎一	li yi	56
+梁园会所	liang yuan hui suo	23
+梅二	mei er	73
+梅六	mei liu	69
+梅三	mei san	72
+梅四	mei si	71
+梅五	mei wu	70
+梅一	mei yi	74
+七品居	qi pin ju	19
+取款机	qu kuan ji	50
+圈存机	quan cun ji	49
+群贤楼	qun xian lou	43
+三清园	san qing yuan	21
+商业街	shang ye jie	25
+商业网点	shang ye wang dian	26
+社会科学系	she hui ke xue xi	6
+实验楼二	shi yan lou er	40
+实验楼一	shi yan lou yi	41
+腾龙大道	teng long da dao	27
+体育教学部	ti yu jiao xue bu	11
+汀兰苑	ting lan yuan	17
+图书馆	tu shu guan	81
+外语系	wai yu xi	8
+网络中心	wang luo zhong xin	36
+五味斋	wu wei zhai	20
+西区	xi qu	14
+校医院	xiao yi yuan	38
+行政楼	xing zheng lou	24
+许建国	xu jian guo	13
+洋湖大道	yang hu da dao	16
+艺术与传播学院	yi shu yu chuan bo xue yuan	9
+一粟堂	yi su tang	22
+亿优物业	yi you wu ye	3
+知行楼	zhi xing lou	42
+中兴广场	zhong xing guang chang	34
+周元武	zhou yuan wu	1
+竹二	zhu er	79
+竹六	zhu liu	75
+竹三	zhu san	78
+竹四	zhu si	77
+竹五	zhu wu	76
+竹一	zhu yi	80

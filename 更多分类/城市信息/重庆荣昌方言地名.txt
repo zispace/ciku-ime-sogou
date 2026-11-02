@@ -1,0 +1,101 @@
+# 词库名称: 重庆荣昌方言地名
+# 词库分类: 重庆
+# 词库描述: 就是荣昌话
+# 词条样例: 昌元镇、川剧团、东门转盘、莲花广场、空调大王
+# 解析词数: 94
+# 解析异常: 0
+
+矮桥子	ai qiao zi	27
+安富	an fu	84
+坝坝舞	ba ba wu	45
+白象街	bai xiang jie	43
+板桥工业区	ban qiao gong ye qu	78
+宝城路	bao cheng lu	20
+包黑子	bao hei zi	48
+菜籽发发飞飞房	cai zi fa fa fei fei fang	75
+曾家山	ceng jia shan	63
+昌元镇	chang yuan zhen	94
+昌州大道	chang zhou da dao	23
+川剧团	chuan ju tuan	91
+邓二娃酒水	deng er wa jiu shui	13
+电厂	dian chang	65
+碉堡山	diao bao shan	57
+东门转盘	dong men zhuan pan	83
+二井	er jing	61
+范二娃	fan er wa	46
+峰高	feng gao	16
+告花子	gao hua zi	88
+工农村	gong nong cun	10
+工农水库	gong nong shui ku	11
+工人村	gong ren cun	9
+供应处	gong ying chu	53
+广顺	guang shun	85
+哈锤子	ha chui zi	87
+海棠大道	hai tang da dao	38
+海棠公园	hai tang gong yuan	31
+薅秧棍儿	hao yang gun er	89
+河包	he bao	66
+红辣椒	hong la jiao	49
+红旗桥	hong qi qiao	39
+红太阳吕顺彪	hong tai yang lv shun biao	2
+华江	hua jiang	60
+花园街	hua yuan jie	24
+黄家大冲	huang jia da chong	5
+豁飘	huo piao	26
+机修厂	ji xiu chang	55
+佳达	jia da	77
+金昌	jin chang	34
+局机关	ju ji guan	54
+空调大王	kong tiao da wang	76
+矿务局	kuang wu ju	58
+矿业公司	kuang ye gong si	7
+老粮站	lao liang zhan	50
+老婆娘	lao po niang	44
+联华	lian hua	33
+莲花广场	lian hua guang chang	82
+莲花桥	lian hua qiao	19
+临江	lin jiang	70
+龙集	long ji	18
+龙兴寺	long xing si	56
+螺冠山	luo guan shan	40
+毛玻璃胡希华	mao bo li hu xi hua	3
+南门桥	nan men qiao	92
+南桥大楼	nan qiao da lou	21
+盘龙	pan long	68
+屁儿虫	pi er chong	80
+清江	qing jiang	73
+清升	qing sheng	74
+仁义	ren yi	17
+荣隆	rong long	72
+荣中校	rong zhong xiao	37
+三和	san he	35
+三级站	san ji zhan	28
+社区	she qu	51
+神头儿	shen tou er	86
+时珍阁李高峰	shi zhen ge li gao feng	4
+狮子桥	shi zi qiao	79
+双河	shuang he	71
+水口寺	shui kou si	93
+唐胖子	tang pang zi	41
+唐森林	tang sen lin	47
+铜鼓	tong gu	69
+王家友	wang jia you	90
+五福街	wu fu jie	36
+吴家	wu jia	67
+吴令昌电器维修	wu ling chang dian qi wei xiu	1
+洗选厂	xi xuan chang	64
+县电厂	xian dian chang	14
+新电厂渝荣	xin dian chang yu rong	15
+许家沟	xu jia gou	6
+畜牧校	xu mu xiao	29
+药鬼	yao gui	22
+一井	yi jing	62
+益民	yi min	59
+永荣公园	yong rong gong yuan	30
+永荣广场	yong rong guang chang	81
+玉屏小学	yu ping xiao xue	25
+渝西	yu xi	32
+圆圆儿	yuan yuan er	42
+月亮湾	yue liang wan	12
+运销处	yun xiao chu	52
+运销公司	yun xiao gong si	8

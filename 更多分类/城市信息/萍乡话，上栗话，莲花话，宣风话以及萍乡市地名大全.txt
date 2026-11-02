@@ -1,0 +1,89 @@
+# 词库名称: 萍乡话，上栗话，莲花话，宣风话以及萍乡市地名大全
+# 词库分类: 方言
+# 词库描述: 萍乡人感萍乡家乡话。本词库包含萍乡，上栗，莲花，宣风话以及萍乡地名的大部分词条。本词库专为萍乡人服务，并照顾将成为萍乡媳妇、女婿并想学萍乡话的朋友；） 作者本人萍乡话是一辣溜。上栗，莲花，宣风沟系话听得懂，晓得感滴几。 请上栗，莲花，宣风的朋友有更多的词组发邮件给我（ozone9351@163.com）。我会及时更新本词库。
+# 词条样例: 西乐、家不搞杂里切里、不得清、打电脑、打游戏、安源
+# 解析词数: 82
+# 解析异常: 0
+
+安源	an yuan	64
+安源矿	an yuan kuang	47
+白源	bai yuan	63
+白源矿	bai yuan kuang	48
+标乃	biao nai	25
+不得和里	bu de he li	31
+不得清	bu de qing	70
+铲脑	chan nao	24
+错憋	cuo bie	60
+错恨	cuo hen	58
+打电脑	da dian nao	69
+打魔兽	da mo shou	21
+打星际	da xing ji	20
+打哑哇	da ya wa	5
+打游戏	da you xi	68
+等几	deng ji	12
+斗牛	dou niu	34
+二五八将	er wu ba jiang	77
+嘎丘不得料	ga qiu bu de liao	4
+搞鬼屎	gao gui shi	3
+高坑	gao keng	44
+高坑矿	gao keng kuang	43
+高坑洗煤厂	gao keng xi mei chang	42
+搞毛	gao mao	59
+个里	ge li	82
+挂地	gua di	9
+黄牙白	huang ya bai	67
+几扎把子	ji zha ba zi	10
+家不搞杂里切里	jia bu gao za li qie li	73
+将将胡	jiang jiang hu	75
+巨源	ju yuan	62
+巨源矿	ju yuan kuang	45
+老公子	lao gong zi	27
+肋瓜	lei gua	66
+六六一厂	liu liu yi chang	41
+柳源	liu yuan	40
+芦溪	lu xi	50
+马错憋	ma cuo bie	35
+马错西	ma cuo xi	61
+麻山	ma shan	37
+马屎旱	ma shi han	65
+买马	mai ma	33
+埋人	mai ren	79
+埋人酒	mai ren jiu	78
+冇的搞	mao de gao	57
+冒得搞式	mao de gao shi	13
+冒的钱	mao de qian	22
+妹几	mei ji	55
+闷古	men gu	72
+魔器	mo qi	71
+乃古	nai gu	56
+乃古几	nai gu ji	29
+娘子遮屎气	niang zi zhe shi qi	2
+牛角坪	niu jiao ping	14
+碰碰胡	peng peng hu	74
+萍柳	ping liu	23
+萍乡煤矿	ping xiang mei kuang	46
+婆老	po lao	26
+婆老几	po lao ji	28
+青山矿	qing shan kuang	49
+秋收起义	qiu shou qi yi	38
+上埠	shang bu	54
+商城	shang cheng	15
+石坂	shi ban	51
+十三烂	shi san lan	76
+炭古佬	tan gu lao	19
+特码	te ma	32
+通沟	tong gou	7
+汪公潭	wang gong tan	39
+武功山	wu gong shan	36
+五坯下	wu pi xia	52
+洗冷水澡	xi leng shui zao	18
+西乐	xi yue	80
+下埠	xia bu	53
+写礼	xie li	81
+鸭吧等几	ya ba deng ji	8
+亚不几	ya bu ji	1
+丫妹几	ya mei ji	30
+雅天	ya tian	16
+杨胡子米面	yang hu zi mi mian	17
+有命恰妞冒命恰竹	you ming qia niu mao ming qia zhu	11
+捉蒙蒙口几	zhuo meng meng kou ji	6

@@ -1,0 +1,69 @@
+# 词库名称: 歙县
+# 词库分类: 安徽
+# 词库描述: 歙县地名，歙县旅游，风景
+# 词条样例: 歙县中学、潭渡中学、花山谜窟、岩寺、王村镇
+# 解析词数: 62
+# 解析异常: 0
+
+鲍家花园	bao jia hua yuan	54
+北岸镇	bei an zhen	21
+步行街	bu xing jie	61
+岔口镇	cha kou zhen	10
+长陔乡	chang gai xiang	3
+昌溪乡	chang xi xiang	12
+东南邹鲁	dong nan zou lu	37
+斗山街	dou shan jie	51
+富堨镇	fu ai zhen	19
+桂林镇	gui lin zhen	22
+花山谜窟	hua shan mi ku	55
+璜田乡	huang tian xiang	4
+徽城镇	hui cheng zhen	62
+徽派建筑博物馆	hui pai jian zhu bo wu guan	31
+徽派盆景	hui pai pen jing	32
+徽商	hui shang	35
+徽商大会	hui shang da hui	34
+徽文化	hui wen hua	36
+徽州府	hui zhou fu	33
+徽州区	hui zhou qu	56
+街口	jie kou	43
+街口镇	jie kou zhen	6
+金川乡	jin chuan xiang	7
+坑口乡	keng kou xiang	16
+牌坊群	pai fang qun	53
+杞梓里镇	qi zi li zhen	20
+三潭枇杷	san tan pi pa	29
+三阳乡	san yang xiang	8
+森村	sen cun	26
+森村乡	sen cun xiang	46
+上丰乡	shang feng xiang	14
+绍濂	shao lian	25
+绍濂乡	shao lian xiang	45
+歙县	she xian	40
+歙县二中	she xian er zhong	58
+歙县经济开发区	she xian jing ji kai fa qu	60
+歙县中学	she xian zhong xue	59
+深渡	shen du	42
+深渡镇	shen du zhen	23
+石门乡	shi men xiang	2
+狮石乡	shi shi xiang	1
+潭渡中学	tan du zhong xue	57
+王村	wang cun	27
+王村镇	wang cun zhen	47
+文化之邦	wen hua zhi bang	38
+文物之海	wen wu zhi hai	39
+无徽不成镇	wu hui bu cheng zhen	30
+武阳乡	wu yang xiang	11
+溪头镇	xi tou zhen	13
+霞坑镇	xia keng zhen	9
+小川	xiao chuan	24
+小川乡	xiao chuan xiang	44
+新安江	xin an jiang	41
+新安学派	xin an xue pai	50
+新安医学	xin an yi xue	49
+新溪口乡	xin xi kou xiang	5
+雄村乡	xiong cun xiang	17
+许村镇	xu cun zhen	15
+许国石坊	xu guo shi fang	52
+岩寺	yan si	48
+宰相故里	zai xiang gu li	28
+郑村镇	zheng cun zhen	18

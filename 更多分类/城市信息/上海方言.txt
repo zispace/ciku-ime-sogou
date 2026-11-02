@@ -1,0 +1,130 @@
+# 词库名称: 上海方言
+# 词库分类: 北京
+# 词库描述: 上海话125个上海方言常用词语
+# 词条样例: 闲话、扒分、搞七捏三、行林行市、腻腥
+# 解析词数: 123
+# 解析异常: 0
+
+阿啦	a la	119
+啊扎里	a zha li	14
+艾的	ai de	101
+奥斯两八开	ao si liang ba kai	97
+扒分	ba fen	120
+白相	bai xiang	100
+绑到册老了	bang dao ce lao le	74
+蹩脚货	bie jiao huo	28
+菜东里菜	cai dong li cai	13
+册刮拉新	ce gua la xin	49
+册烂雾	ce lan wu	117
+馋佬胚	chan lao pei	79
+吃生活	chi sheng huo	25
+愁头	chou tou	73
+疵头怪脑	ci tou guai nao	7
+错刻	cuo ke	106
+错眉头	cuo mei tou	33
+错气	cuo qi	38
+打劫	da jie	86
+打头	da tou	87
+打月	da yue	88
+的挖	de wa	37
+嗲伐色	dia fa se	65
+多定	duo ding	62
+发嗲撒娇	fa dia sa jiao	66
+伐来塞	fa lai sai	55
+伐泥伐塞	fa ni fa sai	68
+饭泡粥	fan pao zhou	5
+嘎梁	ga liang	18
+嘎山湖	ga shan hu	12
+搞七捏三	gao qi nie san	113
+各的	ge de	102
+搁苗头	ge miao tou	59
+隔闹忙	ge nao mang	16
+隔拼头	ge pin tou	30
+隔手	ge shou	122
+给吃药	gei chi yao	19
+狗鄙道糟	gou bi dao zao	41
+咕古	gu gu	23
+掴牢	guai lao	61
+哈钢巴钢	ha gang ba gang	8
+哈切搭巴	ha qie da ba	10
+哈塞无丝	ha sai wu si	9
+夯拨郎当	hang bo lang dang	91
+好叫	hao jiao	108
+横竖横	heng shu heng	93
+花册册	hua ce ce	76
+混腔丝	hun qiang si	104
+获乐蜜	huo le mi	75
+急出乌拉	ji chu wu la	3
+价加	jia jia	22
+绞路子	jiao lu zi	70
+看洋眼	kan yang yan	57
+空麻袋背米	kong ma dai bei mi	6
+哭出无啦	ku chu wu la	2
+拉差头	la cha tou	83
+辣手	la shou	29
+老绑瓜	lao bang gua	84
+老菜皮	lao cai pi	85
+老三老四	lao san lao si	90
+连当目子	lian dang mu zi	1
+拎的清	lin de qing	31
+拎伐清	lin fa qing	32
+噜苏	lu su	4
+埋叫	mai jiao	94
+卖相	mai xiang	96
+卖相好	mai xiang hao	95
+买帐	mai zhang	58
+毛估估	mao gu gu	81
+毛毛雨	mao mao yu	48
+么轻头	me qing tou	115
+门槛精	men kan jing	56
+米空	mi kong	54
+米米小一多多	mi mi xiao yi duo duo	20
+莫子莫国	mo zi mo guo	46
+乃么	nai me	121
+难班	nan ban	17
+腻腥	ni xing	110
+逆子疙瘩	ni zi ge da	98
+侬想起啊里的白相	nong xiang qi a li de bai xiang	99
+撒度	sa du	50
+撒么事	sa me shi	116
+撒替	sa ti	107
+色跟	se gen	52
+色色伯伯	se se bo bo	53
+色仪	se yi	51
+勺勺翻翻	shao shao fan fan	111
+十国斗	shi guo dou	15
+刷一顿	shua yi dun	82
+死蟹一只	si xie yi zhi	78
+泰遭思	tai zao si	105
+谈山海经	tan shan hai jing	11
+倘伐牢	tang fa lao	80
+掏糨糊	tao jiang hu	103
+特头落胚	te tou luo pei	45
+投五投六	tou wu tou liu	69
+哇啦哇啦	wa la wa la	34
+五海六肿	wu hai liu zhong	27
+呜里嘛里	wu li ma li	60
+污糟糟	wu zao zao	44
+稀葛葛	xi ge ge	24
+洗洋刮起	xi yang gua qi	67
+侠气泥心	xia qi ni xin	109
+闲话	xian hua	123
+小噶巴气	xiao ga ba qi	40
+小据头	xiao ju tou	35
+行林行市	xing lin hang shi	112
+呀索	ya suo	36
+眼扑落拓	yan pu luo tuo	64
+野豁豁	ye huo huo	21
+移避	yi bi	39
+一脚去	yi jiao qu	77
+咿啦	yi la	118
+乙丝包	yi si bao	114
+一塌刮子	yi ta gua zi	92
+一天世界	yi tian shi jie	26
+一只鼎	yi zhi ding	47
+有数	you shu	43
+月色	yue se	89
+杂劲	za jing	72
+则劲	ze jing	71
+则台赢	ze tai ying	63
+组撒	zu sa	42

@@ -1,0 +1,138 @@
+# 词库名称: 河池市特级、优秀教师
+# 词库分类: 广西
+# 词库描述: 河池市特级、优秀教师
+# 词条样例: 韦宪廷、方淑华、韦明瑞、邓慧贞
+# 解析词数: 131
+# 解析异常: 0
+
+班华相	ban hua xiang	50
+邓慧贞	deng hui zhen	128
+邓世瑛	deng shi ying	129
+杜璇	du xuan	71
+方淑华	fang shu hua	131
+何东丰	he dong feng	87
+何旭仪	he xu yi	86
+侯淑源	hou shu yuan	57
+胡仁梅	hu ren mei	54
+黄福远	huang fu yuan	25
+黄海英	huang hai ying	27
+黄健	huang jian	28
+黄绍轩	huang shao xuan	30
+黄文山	huang wen shan	34
+黄学兴	huang xue xing	31
+黄艳珠	huang yan zhu	26
+黄英烈	huang ying lie	29
+黄友平	huang you ping	35
+黄玉璧	huang yu bi	32
+黄玉金	huang yu jin	33
+黄肇勤	huang zhao qin	24
+蓝芳	lan fang	12
+蓝宏芳	lan hong fang	13
+兰敬忠	lan jing zhong	102
+兰美莲	lan mei lian	104
+蓝仕球	lan shi qiu	14
+蓝素莲	lan su lian	11
+兰素益	lan su yi	103
+兰向日	lan xiang ri	105
+蓝异	lan yi	15
+雷佩珍	lei pei zhen	10
+李笃东	li du dong	73
+黎启宗	li qi zong	1
+李山高	li shan gao	78
+李文波	li wen bo	77
+李献平	li xian ping	72
+李扬超	li yang chao	75
+李昭如	li zhao ru	74
+李正坤	li zheng kun	76
+梁翠基	liang cui ji	38
+梁贵群	liang gui qun	39
+梁丽清	liang li qing	41
+梁仁国	liang ren guo	42
+梁万鹏	liang wan peng	43
+梁秀华	liang xiu hua	40
+林琚	lin ju	62
+刘怀襄	liu huai xiang	93
+刘清新	liu qing xin	90
+刘绍南	liu shao nan	92
+刘胜祥	liu sheng xiang	91
+刘义冕	liu yi mian	95
+刘玉梅	liu yu mei	94
+陆海宁	lu hai ning	67
+卢祥汉	lu xiang han	100
+罗伏龙	luo fu long	60
+罗教	luo jiao	59
+罗善怀	luo shan huai	58
+罗永保	luo yong bao	61
+吕志林	lv zhi lin	89
+梅玲	mei ling	37
+孟繁侠	meng fan xia	63
+莫长志	mo chang zhi	49
+莫柳焕	mo liu huan	47
+莫善泉	mo shan quan	45
+莫绍勇	mo shao yong	48
+莫振高	mo zhen gao	46
+牟甲鶠	mou jia yan	88
+潘桂飞	pan gui fei	3
+潘怀德	pan huai de	5
+潘培之	pan pei zhi	2
+潘映雪	pan ying xue	4
+裴厚业	pei hou ye	9
+冉孟华	ran meng hua	101
+容国明	rong guo ming	51
+施丽士	shi li shi	55
+石秋香	shi qiu xiang	97
+石秋燕	shi qiu yan	96
+苏明星	su ming xing	69
+覃芳权	tan fang quan	20
+覃贵华	tan gui hua	19
+谭海文	tan hai wen	6
+覃景利	tan jing li	18
+覃伟权	tan wei quan	21
+谭许万	tan xu wan	7
+覃义雄	tan yi xiong	22
+谭自乐	tan zi le	8
+唐帆	tang fan	53
+唐孟	tang meng	52
+陶登周	tao deng zhou	44
+田景章	tian jing zhang	98
+田应阳	tian ying yang	99
+韦福权	wei fu quan	107
+韦官	wei guan	121
+韦桂鸾	wei gui luan	110
+韦和群	wei he qun	122
+韦建伟	wei jian wei	120
+韦景林	wei jing lin	109
+韦俊坤	wei jun kun	117
+韦柳萍	wei liu ping	115
+韦美玉	wei mei yu	113
+韦明吉	wei ming ji	119
+韦明瑞	wei ming rui	118
+韦谦之	wei qian zhi	108
+韦秋萍	wei qiu ping	114
+韦宪廷	wei xian ting	116
+韦校俊	wei xiao jun	111
+韦晓其	wei xiao qi	112
+韦秀丽	wei xiu li	123
+韦秀文	wei xiu wen	124
+韦扬	wei yang	127
+韦耀武	wei yao wu	106
+韦志规	wei zhi gui	125
+韦志忠	wei zhi zhong	126
+吴迪	wu di	85
+吴慧美	wu hui mei	81
+吴盛灵	wu sheng ling	82
+吴婉玉	wu wan yu	83
+吴祯良	wu zhen liang	84
+谢吉辉	xie ji hui	17
+谢雪梅	xie xue mei	16
+牙丽英	ya li ying	130
+杨正光	yang zheng guang	70
+姚荣生	yao rong sheng	56
+曾文礼	zeng wen li	23
+张芬秀	zhang fen xiu	80
+章琳	zhang lin	36
+张增华	zhang zeng hua	79
+周凤珠	zhou feng zhu	66
+周汉良	zhou han liang	65
+周隆先	zhou long xian	64
+邹治敏	zou zhi min	68

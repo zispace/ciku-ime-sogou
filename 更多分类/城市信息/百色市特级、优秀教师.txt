@@ -1,0 +1,106 @@
+# 词库名称: 百色市特级、优秀教师
+# 词库分类: 广西
+# 词库描述: 百色市特级、优秀教师
+# 词条样例: 幺连忠、王志业、叶添善、农玉梅、何永红
+# 解析词数: 99
+# 解析异常: 0
+
+岑家付	cen jia fu	77
+岑巨昌	cen ju chang	78
+常源香	chang yuan xiang	38
+陈彩玲	chen cai ling	50
+陈汉垣	chen han yuan	52
+陈苏梅	chen su mei	51
+甘明高	gan ming gao	87
+何国麟	he guo lin	80
+何永红	he yong hong	81
+黄宝升	huang bao sheng	16
+黄必功	huang bi gong	27
+黄成福	huang cheng fu	20
+黄芳红	huang fang hong	17
+黄红	huang hong	19
+黄华安	huang hua an	23
+黄华语	huang hua yu	22
+黄立中	huang li zhong	25
+黄庆义	huang qing yi	21
+黄善词	huang shan ci	14
+黄仕辉	huang shi hui	28
+黄小玲	huang xiao ling	31
+黄馨君	huang xin jun	13
+黄懿琴	huang yi qin	12
+黄云葳	huang yun wei	29
+黄兆武	huang zhao wu	24
+黄正光	huang zheng guang	26
+黄志平	huang zhi ping	18
+黄中良	huang zhong liang	30
+黄忠田	huang zhong tian	15
+吉秋凤	ji qiu feng	83
+江明芝	jiang ming zhi	82
+蒋世标	jiang shi biao	11
+金百群	jin bai qun	42
+赖国仁	lai guo ren	7
+兰素珠	lan su zhu	89
+蓝星	lan xing	8
+李白浪	li bai lang	72
+李海峰	li hai feng	67
+黎剑锋	li jian feng	2
+李荣权	li rong quan	68
+李帏英	li wei ying	71
+黎耀纲	li yao gang	1
+李依娟	li yi juan	70
+李一文	li yi wen	73
+李英霞	li ying xia	69
+梁建初	liang jian chu	35
+梁丽珍	liang li zhen	36
+梁宁妮	liang ning ni	37
+梁森	liang sen	34
+刘莲花	liu lian hua	84
+隆武山	long wu shan	33
+陆必光	lu bi guang	58
+陆道堂	lu dao tang	54
+陆德金	lu de jin	53
+陆凤美	lu feng mei	60
+陆世文	lu shi wen	59
+陆泰先	lu tai xian	55
+陆卫国	lu wei guo	61
+陆英麟	lu ying lin	56
+陆玉团	lu yu tuan	57
+罗宝珠	luo bao zhu	47
+罗健君	luo jian jun	45
+罗建南	luo jian nan	46
+罗瑞琪	luo rui qi	44
+马春香	ma chun xiang	98
+麻祖恒	ma zu heng	32
+农劲夫	nong jin fu	85
+农玉梅	nong yu mei	86
+潘澜	pan lan	3
+潘祖文	pan zu wen	4
+秦玉龙	qin yu long	39
+苏玲	su ling	63
+苏雪美	su xue mei	62
+覃大桐	tan da tong	10
+谭福龙	tan fu long	5
+覃建军	tan jian jun	9
+谭延安	tan yan an	6
+唐光伟	tang guang wei	40
+王绯玲	wang fei ling	94
+王瑛	wang ying	93
+王育青	wang yu qing	95
+王贞惠	wang zhen hui	97
+王志业	wang zhi ye	96
+韦贵方	wei gui fang	90
+韦韧	wei ren	91
+韦日飞	wei ri fei	92
+吴永和	wu yong he	79
+杨方华	yang fang hua	66
+杨明红	yang ming hong	64
+杨秀槐	yang xiu huai	65
+幺连忠	yao lian zhong	99
+叶添善	ye tian shan	88
+张本焕	zhang ben huan	76
+张绍勋	zhang shao xun	75
+张翔	zhang xiang	74
+郑展勋	zheng zhan xun	43
+钟喜琼	zhong xi qiong	41
+周桂红	zhou gui hong	48
+周英明	zhou ying ming	49

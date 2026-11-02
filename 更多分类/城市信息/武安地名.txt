@@ -1,0 +1,74 @@
+# 词库名称: 武安地名
+# 词库分类: 河北
+# 词库描述: 给武安打字员们
+# 词条样例: 河北省邯郸市武安市安二庄、河北省邯郸市武安市车辋口、河北省邯郸市武安市磁山镇、河北省邯郸市武安市大沟梯、河北省邯郸市武安市东打车
+# 解析词数: 67
+# 解析异常: 0
+
+河北省邯郸市武安市安二庄	he bei sheng han dan shi wu an shi an er zhuang	67
+河北省邯郸市武安市百官	he bei sheng han dan shi wu an shi bai guan	66
+河北省邯郸市武安市北冯昌	he bei sheng han dan shi wu an shi bei feng chang	65
+河北省邯郸市武安市北苇泉	he bei sheng han dan shi wu an shi bei wei quan	64
+河北省邯郸市武安市伯延镇	he bei sheng han dan shi wu an shi bo yan zhen	63
+河北省邯郸市武安市曹子港	he bei sheng han dan shi wu an shi cao zi gang	62
+河北省邯郸市武安市车辋口	he bei sheng han dan shi wu an shi che wang kou	60
+河北省邯郸市武安市崇义村	he bei sheng han dan shi wu an shi chong yi cun	59
+河北省邯郸市武安市磁山镇	he bei sheng han dan shi wu an shi ci shan zhen	58
+河北省邯郸市武安市崔炉	he bei sheng han dan shi wu an shi cui lu	57
+河北省邯郸市武安市大沟梯	he bei sheng han dan shi wu an shi da gou ti	56
+河北省邯郸市武安市东长远	he bei sheng han dan shi wu an shi dong chang yuan	55
+河北省邯郸市武安市东打车	he bei sheng han dan shi wu an shi dong da che	54
+河北省邯郸市武安市东高壁	he bei sheng han dan shi wu an shi dong gao bi	53
+河北省邯郸市武安市东马项	he bei sheng han dan shi wu an shi dong ma xiang	52
+河北省邯郸市武安市东牛心山	he bei sheng han dan shi wu an shi dong niu xin shan	51
+河北省邯郸市武安市东寨坡	he bei sheng han dan shi wu an shi dong zhai po	50
+河北省邯郸市武安市管陶	he bei sheng han dan shi wu an shi guan tao	49
+河北省邯郸市武安市郭二庄	he bei sheng han dan shi wu an shi guo er zhuang	48
+河北省邯郸市武安市好汉地	he bei sheng han dan shi wu an shi hao han di	47
+河北省邯郸市武安市贺进镇	he bei sheng han dan shi wu an shi he jin zhen	46
+河北省邯郸市武安市贺赵	he bei sheng han dan shi wu an shi he zhao	45
+河北省邯郸市武安市黑岩凹	he bei sheng han dan shi wu an shi hei yan ao	44
+河北省邯郸市武安市后李甲	he bei sheng han dan shi wu an shi hou li jia	43
+河北省邯郸市武安市花富村	he bei sheng han dan shi wu an shi hua fu cun	42
+河北省邯郸市武安市黄粟山	he bei sheng han dan shi wu an shi huang su shan	41
+河北省邯郸市武安市近古	he bei sheng han dan shi wu an shi jin gu	40
+河北省邯郸市武安市井平凸	he bei sheng han dan shi wu an shi jing ping tu	39
+河北省邯郸市武安市康二城镇	he bei sheng han dan shi wu an shi kang er cheng zhen	38
+河北省邯郸市武安市康宿	he bei sheng han dan shi wu an shi kang su	37
+河北省邯郸市武安市李石门	he bei sheng han dan shi wu an shi li shi men	36
+河北省邯郸市武安市梁沟门	he bei sheng han dan shi wu an shi liang gou men	35
+河北省邯郸市武安市梁市	he bei sheng han dan shi wu an shi liang shi	34
+河北省邯郸市武安市列江	he bei sheng han dan shi wu an shi lie jiang	33
+河北省邯郸市武安市龙务	he bei sheng han dan shi wu an shi long wu	32
+河北省邯郸市武安市吕天井	he bei sheng han dan shi wu an shi lv tian jing	31
+河北省邯郸市武安市南丛井	he bei sheng han dan shi wu an shi nan cong jing	30
+河北省邯郸市武安市南盆水	he bei sheng han dan shi wu an shi nan pen shui	29
+河北省邯郸市武安市南峭河	he bei sheng han dan shi wu an shi nan qiao he	28
+河北省邯郸市武安市南西井	he bei sheng han dan shi wu an shi nan xi jing	27
+河北省邯郸市武安市南正峪	he bei sheng han dan shi wu an shi nan zheng yu	26
+河北省邯郸市武安市徘徊镇	he bei sheng han dan shi wu an shi pai huai zhen	25
+河北省邯郸市武安市骈山	he bei sheng han dan shi wu an shi pian shan	24
+河北省邯郸市武安市前临河	he bei sheng han dan shi wu an shi qian lin he	23
+河北省邯郸市武安市清化	he bei sheng han dan shi wu an shi qing hua	22
+河北省邯郸市武安市上焦寺	he bei sheng han dan shi wu an shi shang jiao si	21
+河北省邯郸市武安市上团城	he bei sheng han dan shi wu an shi shang tuan cheng	20
+河北省邯郸市武安市石里店	he bei sheng han dan shi wu an shi shi li dian	19
+河北省邯郸市武安市淑村镇	he bei sheng han dan shi wu an shi shu cun zhen	18
+河北省邯郸市武安市坦岭	he bei sheng han dan shi wu an shi tan ling	17
+河北省邯郸市武安市万谷城	he bei sheng han dan shi wu an shi wan gu cheng	16
+河北省邯郸市武安市午汲镇	he bei sheng han dan shi wu an shi wu ji zhen	15
+河北省邯郸市武安市西通乐	he bei sheng han dan shi wu an shi xi tong le	14
+河北省邯郸市武安市西土山	he bei sheng han dan shi wu an shi xi tu shan	13
+河北省邯郸市武安市西万安	he bei sheng han dan shi wu an shi xi wan an	12
+河北省邯郸市武安市西营井	he bei sheng han dan shi wu an shi xi ying jing	11
+河北省邯郸市武安市下白石	he bei sheng han dan shi wu an shi xia bai shi	10
+河北省邯郸市武安市下焦寺	he bei sheng han dan shi wu an shi xia jiao si	9
+河北省邯郸市武安市小汶岭	he bei sheng han dan shi wu an shi xiao wen ling	8
+河北省邯郸市武安市阳邑镇	he bei sheng han dan shi wu an shi yang yi zhen	7
+河北省邯郸市武安市野河	he bei sheng han dan shi wu an shi ye he	5
+河北省邯郸市武安市冶陶镇	he bei sheng han dan shi wu an shi ye tao zhen	6
+河北省邯郸市武安市邑城镇	he bei sheng han dan shi wu an shi yi cheng zhen	4
+河北省邯郸市武安市玉泉岭	he bei sheng han dan shi wu an shi yu quan ling	3
+河北省邯郸市武安市云驾岭	he bei sheng han dan shi wu an shi yun jia ling	2
+河北省邯郸市武安市长满沟	he bei sheng han dan shi wu an shi zhang man gou	61
+河北省邯郸市武安市庄晏	he bei sheng han dan shi wu an shi zhuang yan	1

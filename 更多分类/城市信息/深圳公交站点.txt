@@ -1,0 +1,80 @@
+# 词库名称: 深圳公交站点
+# 词库分类: 广东
+# 词库描述: 深圳公交站台名称（完善中）
+# 词条样例: 百仕达花园站、翠北小学站、田贝四路站、广信酒店、火车站总站
+# 解析词数: 73
+# 解析异常: 0
+
+百仕达花园站	bai shi da hua yuan zhan	70
+布心花园站	bu xin hua yuan zhan	55
+布心总站	bu xin zong zhan	56
+彩福大厦站	cai fu da xia zhan	10
+穿孔桥站	chuan kong qiao zhan	42
+翠北小学站	cui bei xiao xue zhan	68
+翠竹大厦站	cui zhu da sha zhan	51
+翠竹万佳站	cui zhu wan jia zhan	49
+翠竹苑站	cui zhu yuan zhan	48
+地王大厦站	di wang da sha zhan	28
+东湖客运站总站	dong hu ke yun zhan zong zhan	73
+东湖医院站	dong hu yi yuan zhan	54
+东乐花园站	dong le hua yuan zhan	72
+东门站	dong men zhan	62
+东门中站	dong men zhong zhan	25
+福华新村站	fu hua xin cun zhan	34
+福民新村站	fu min xin cun zhan	13
+福田中学站	fu tian zhong xue zhan	33
+妇幼保健院站	fu you bao jian yuan zhan	18
+岗厦村站	gang xia cun zhan	11
+岗厦地铁站	gang xia di tie zhan	35
+岗厦站	gang xia zhan	9
+高级技校站	gao ji ji xiao zhan	12
+购物公园地铁站	gou wu gong yuan di tie zhan	38
+广深宾馆站	guang shen bin guan zhan	43
+广信酒店	guang xin jiu dian	58
+洪湖沃尔玛站	hong hu wo er ma zhan	65
+会展中心地铁站	hui zhan zhong xin di tie zhan	36
+火车站西广场总站	huo che zhan xi guang chang zong zhan	40
+火车站总站	huo che zhan zong zhan	57
+计生中心站	ji sheng zhong xin zhan	4
+金城大厦站	jin cheng da sha zhan	61
+金光华广场站	jin guang hua guang chang zhan	60
+京鹏大厦站	jing peng da xia zhan	44
+卷烟厂站	juan yan chang zhan	69
+君逸华府站	jun yi hua fu zhan	53
+康宁医院站	kang ning yi yuan zhan	50
+口岸大队站	kou an da dui zhan	14
+荔园小学站	li yuan xiao xue zhan	5
+留医部站	liu yi bu zhan	47
+罗湖区委站	luo hu qu wei zhan	45
+罗湖小学	luo hu xiao xue	59
+螺岭站	luo ling zhan	46
+门诊部站	men zhen bu zhan	26
+民田路总站购物公园	min tian lu zong zhan gou wu gong yuan	39
+人民桥站	ren min qiao zhan	27
+晒布路站	shai bu lu zhan	63
+上海宾馆东站	shang hai bin guan dong zhan	8
+上海宾馆站	shang hai bin guan zhan	31
+深圳中学站	shen zhen zhong xue zhan	64
+石厦南站	shi xia nan zhan	20
+石厦南总站	shi xia nan zong zhan	21
+石厦站	shi xia zhan	19
+市总工会站	shi zong gong hui zhan	6
+水库新村站	shui ku xin cun zhan	23
+水库总站	shui ku zong zhan	22
+水围村站	shui wei cun zhan	15
+松泉公寓站	song quan gong yu zhan	52
+太安路口站	tai an lu kou zhan	71
+体育馆东站福田	ti yu guan dong zhan fu tian	3
+田贝四路站	tian bei si lu zhan	67
+田贝新村站	tian bei xin cun zhan	66
+田面站	tian mian zhan	32
+新闻大厦站	xin wen da sha zhan	29
+兴华宾馆东站	xing hua bin guan dong zhan	30
+兴华宾馆西站	xing hua bin guan xi zhan	7
+益田村站	yi tian cun zhan	17
+益田花园站	yi tian hua yuan zhan	16
+银湖汽车站	yin hu qi che zhan	2
+银湖汽车站总站	yin hu qi che zhan zong zhan	1
+渔民村站	yu min cun zhan	41
+竹园宾馆站	zhu yuan bin guan zhan	24
+卓越大厦站	zhuo yue da sha zhan	37

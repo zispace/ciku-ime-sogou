@@ -1,0 +1,208 @@
+# 词库名称: 河南辉县方言
+# 词库分类: 河南
+# 词库描述: 河南辉县位于河南西北部隶属于新乡，该细胞词库中涉及自然、时间、方位、农事、器具、房屋、服饰、婚、丧、疾病、动物、人物、人品、动作、形容、指代十六个方面。 该细胞词库由辉县网(http://www.huixian.net)制作并更新，部分内容取自《辉县市志》。 内容反馈及词库添加：http://bbs.huixian.net/thread-36881-1-1.html 辉县方言及其普通话对照：http://www.huixian.net/category-170.html
+# 词条样例: 漫烟地、月奶奶、冬凌、白淌雨
+# 解析词数: 201
+# 解析异常: 0
+
+哀仗	ai zhang	81
+俺都	an dou	4
+白脖	bai bo	44
+白淌雨	bai tang yu	197
+扳跌	ban die	37
+半片	ban pian	52
+板闼	ban ta	120
+北瓜	bei gua	99
+背亏	bei kui	11
+扁食	bian shi	108
+不缠	bu chan	130
+不践	bu jian	35
+不郎	bu lang	36
+擦黑儿	ca hei er	177
+材坏	cai huai	19
+才一个儿	cai yi ge er	171
+长虫	chang chong	67
+扯活	che huo	27
+吃闹	chi nao	6
+出菜	chu cai	155
+炊炊	chui chui	124
+捶棚	chui peng	122
+戳盲	chuo mang	14
+粗展	cu zhan	25
+搭老晌	da lao shang	178
+大喷儿	da pen er	45
+大样	da yang	24
+戴见	dai jian	40
+单门儿	dan men er	15
+当意儿	dang yi er	16
+叨树梆梆	dao shu bang bang	75
+刀头	dao tou	96
+的帘	de lian	117
+灯卦椅	deng gua yi	133
+地动	di dong	189
+地张儿	di zhang er	166
+东傍个	dong bang ge	163
+冬凌	dong ling	192
+东幎儿	dong mi er	161
+锻磨	duan mo	150
+恶水	e shui	111
+耳安儿	er an er	92
+二百五	er bai wu	53
+风门	feng men	118
+盖地	gai di	85
+赶菜	gan cai	153
+圪巴皮	ge ba pi	62
+疙瘩汤	ge da tang	110
+圪档	ge dang	149
+圪兜儿	ge dou er	87
+圪牢儿	ge lao er	165
+圪里缝线儿	ge li feng xian er	164
+圪伶	ge ling	26
+圪闹	ge nao	7
+割煞	ge sha	33
+圪星	ge xing	199
+胳直	ge zhi	38
+供享	gong xiang	95
+钩担	gou dan	143
+骨蹙	gu cu	30
+骨堆	gu dui	185
+咕咕喵	gu gu miao	78
+骨敛	gu lian	29
+骨略	gu lue	31
+骨女	gu nv	54
+古气	gu qi	23
+骨踊	gu yong	32
+滚水	gun shui	113
+锅盔	guo kui	102
+聒噪	guo zao	42
+海菜	hai cai	97
+汉们	han men	56
+薅稻	hao dao	154
+好面	hao mian	107
+黑家白儿	hei jia bai er	170
+后儿个	hou er ge	173
+护脖	hu bo	138
+忽雷	hu lei	195
+忽闪	hu shan	194
+黄黄儿	huang huang er	176
+黄芽	huang ya	98
+伙计	huo ji	48
+即个	ji ge	175
+急骨	ji gu	13
+鲫火	ji huo	73
+即甲草儿	ji jia cao er	64
+积默	ji mo	28
+夹板儿	jia ban er	137
+夹底	jia di	126
+家伙	jia huo	125
+江江籽	jiang jiang zi	60
+叫叫	jiao jiao	65
+叫叫蚰	jiao jiao you	70
+筋杈	jin cha	146
+金鱼	jin yu	74
+酒素	jiu su	131
+撅独棉袄	jue du mian ao	89
+砍刀	kan dao	68
+克烦	ke fan	41
+颗利	ke li	18
+坷娄碗	ke lou wan	132
+腊礓	la jiang	186
+拦粪	lan fen	136
+拦头	lan tou	135
+捞饭	lao fan	109
+老爷儿	lao ye er	201
+老冤	lao yuan	46
+冷蛋儿	leng dan er	193
+胧明	long ming	184
+搂地	lou di	152
+罗面雨	luo mian yu	198
+箩头	luo tou	144
+麻唧了	ma ji le	69
+麻糖	ma tang	100
+马虾	ma xia	72
+马野鹊	ma ye que	77
+漫烟地	man yan di	187
+牤牛	mang niu	79
+牤牛杈	mang niu cha	147
+帽盔儿	mao kui er	93
+门鼻儿	men bi er	115
+门插儿	men cha er	116
+门搭儿	men da er	114
+米羹	mi geng	104
+明个	ming ge	174
+粘滞	nian zhi	5
+娘儿们	niang er men	59
+捏格	nie ge	43
+您都	nin dou	3
+牛抽	niu chou	140
+牛格	niu ge	139
+牛屁虱	niu pi shi	50
+拍麦	pai mai	158
+皮脸	pi lian	21
+平车儿	ping che er	142
+泼爽	po shuang	10
+铺地	pu di	86
+前麻儿	qian ma er	181
+将将儿	qiang qiang er	169
+清起	qing qi	182
+取灯	qu deng	127
+泉眼	quan yan	188
+桡盆	rao pen	82
+扔了	reng le	84
+扫谷	sao gu	157
+煞旱地	sha han di	134
+煞绳	sha sheng	145
+杀玉蜀黍	sha yu shu shu	156
+烧霞	shao xia	190
+涉意	she yi	34
+生红砖	sheng hong zhuan	51
+胜腥油	sheng xing you	94
+失明	shi ming	183
+厮跟	si gen	39
+他都	ta dou	2
+堂屋	tang wu	123
+甜饭	tian fan	105
+甜圪档	tian ge dang	148
+填憨	tian han	8
+条干	tiao gan	12
+头复	tou fu	80
+透转	tou zhuan	22
+屯向媳妇儿	tun xiang xi fu er	49
+娃娃儿云	wa wa er yun	191
+围脖儿	wei bo er	91
+围跟帕	wei gen pa	90
+屋笃水	wu du shui	112
+五月单五儿	wu yue dan wu er	167
+西傍个	xi bang ge	162
+西幎儿	xi mi er	160
+先儿	xian er	47
+响午	xiang wu	180
+响午错	xiang wu cuo	179
+小车儿	xiao che er	141
+小虫	xiao chong	76
+小小儿	xiao xiao er	55
+血巴	xue ba	20
+檐鳖虎	yan bie hu	71
+羊肚手中	yang du shou zhong	129
+杨骨须	yang gu xu	61
+阳麻儿	yang ma er	168
+爷儿	ye er	57
+夜儿个	ye er ge	172
+爷儿们	ye er men	58
+噎面	ye mian	106
+一划正北	yi hua zheng bei	159
+呓怔	yi zheng	9
+胰子	yi zi	128
+油馍	you mo	101
+雨磨	yu mo	196
+玉蜀黍	yu shu shu	66
+月奶奶	yue nai nai	200
+咱都	zan dou	1
+灶火	zao huo	121
+渣头	zha tou	103
+战带	zhan dai	88
+栈门	zhan men	119
+照子葵	zhao zi kui	63
+正正儿	zheng zheng er	17
+纸扎	zhi zha	83
+筑地	zhu di	151

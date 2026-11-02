@@ -1,0 +1,105 @@
+# 词库名称: 宝应方言
+# 词库分类: 江苏
+# 词库描述: 宝应方言 博大精深
+# 词条样例: 瞎打瞎宰、洋大二真、西大罗缸、跟年仔、自甘翘脆
+# 解析词数: 98
+# 解析异常: 0
+
+板正	ban zheng	30
+膀己弯在	bang ji wan zai	23
+不颠不实	bu dian bu shi	13
+差窍	cha qiao	55
+充军	chong jun	88
+冲冷	chong leng	58
+抽千	chou qian	56
+触骨牢	chu gu lao	42
+搭浆	da jiang	50
+大甩子	da shuai zi	39
+大仔鹅子	da zi e zi	35
+捣嗓子	dao sang zi	65
+得心得意	de xin de yi	76
+电棒	dian bang	6
+刁巴	diao ba	98
+多晚子了	duo wan zi le	37
+恶声来怪	e sheng lai guai	82
+二五郎鸡的	er wu lang ji de	4
+犯嫌	fan xian	49
+该因	gai yin	57
+刚刚锅在	gang gang guo zai	18
+缸丧吵死	gang sang chao si	36
+胳的头子	ge de tou zi	22
+格己头在	ge ji tou zai	21
+跟年仔	gen nian zi	86
+古里怪文	gu li guai wen	73
+乖呱教养的	guai gua jiao yang de	14
+哈巴股在	ha ba gu zai	20
+好佬	hao lao	52
+黑漆吗乌	hei qi ma wu	27
+胡大咧嚼	hu da lie jiao	96
+胡里麻滋	hu li ma zi	69
+糊恰恰	hu qia qia	45
+滑几咯哒	hua ji ge da	11
+滑老二的	hua lao er de	5
+攉逼大显	huo bi da xian	67
+活德	huo de	61
+夹己窝	jia ji wo	19
+驾事	jia shi	47
+假恣	jia zi	53
+介好呢	jie hao ne	43
+紧甘	jin gan	64
+颈康脖在	jing kang bo zai	16
+精屁股大郎当	jing pi gu da lang dang	29
+坎壳在	kan ke zai	17
+坑里洼塘	keng li wa tang	10
+来哦	lai o	62
+烂鸡呱瘩	lan ji gua da	24
+老卵	lao luan	51
+老七空秋	lao qi kong qiu	68
+老实尴难	lao shi gan nan	74
+了戏	le xi	60
+棱个	leng ge	7
+楞耸	leng song	54
+六角真真	liu jiao zhen zhen	90
+六塌油	liu ta you	41
+乱漆画红	luan qi hua hong	89
+麻里木凿	ma li mu zao	66
+呕抠	ou kou	8
+沤里不抠	ou li bu kou	75
+皮脸	pi lian	63
+涩巴子	se ba zi	40
+傻里骨咚叽	sha li gu dong ji	95
+神气六谷	shen qi liu gu	83
+生自生爱	sheng zi sheng ai	78
+刷刮	shua gua	1
+甩的	shuai de	9
+死形	si xing	59
+抬脸得胜	tai lian de sheng	97
+挺尸	ting shi	3
+挖五答机	wa wu da ji	25
+歪把斜溜	wai ba xie liu	77
+歪歪	wai wai	87
+痿死了	wei si le	44
+西大陆油	xi da lu you	28
+西大罗缸	xi da luo gang	91
+稀大罗缸	xi da luo gang	32
+西嘎嘎	xi ga ga	2
+稀稀攘攘	xi xi rang rang	72
+瞎打瞎宰	xia da xia zai	93
+瞎糗	xia qiu	48
+现是宝	xian shi bao	79
+小爬爬	xiao pa pa	38
+肖嘴薄唇	xiao zui bo chun	70
+雅面滴个	ya mian di ge	34
+盐潮卤辣	yan chao lu la	94
+眼望视呆	yan wang shi dai	84
+洋大二真	yang da er zhen	92
+一股邋遢	yi gu la ta	31
+油嘴打花	you zui da hua	33
+圆几骨隆	yuan ji gu long	12
+招个	zhao ge	85
+指母盖在	zhi mu gai zai	15
+周吴郑王	zhou wu zheng wang	81
+拙头拙脑	zhuo tou zhuo nao	71
+自甘翘脆	zi gan qiao cui	80
+走头落犟	zou tou luo jiang	26
+做拦令	zuo lan ling	46

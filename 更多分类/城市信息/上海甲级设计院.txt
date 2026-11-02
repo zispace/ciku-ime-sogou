@@ -1,0 +1,67 @@
+# 词库名称: 上海甲级设计院
+# 词库分类: 上海
+# 词库描述: 上海地区 甲级 设计院
+# 词条样例: 华东建筑设计研究院、上海岩土工程勘察设计研究院、上海爱建建筑设计院、上海市市政工程研究院勘察设计院、上海申元岩土工程有限公司
+# 解析词数: 60
+# 解析异常: 0
+
+宝钢集团公司设计研究院	bao gang ji tuan gong si she ji yan jiu yuan	1
+国家医药管理局上海医药设计院	guo jia yi yao guan li ju shang hai yi yao she ji yuan	37
+海军东海工程设计院	hai jun dong hai gong cheng she ji yuan	21
+华东电力设计院	hua dong dian li she ji yuan	30
+华东建筑设计研究院	hua dong jian zhu she ji yan jiu yuan	60
+机械部上海电缆研究所工程设计研究处	ji xie bu shang hai dian lan yan jiu suo gong cheng she ji yan jiu chu	15
+嘉定建筑设计院	jia ding jian zhu she ji yuan	2
+交通部第三航务工程勘察设计院	jiao tong bu di san hang wu gong cheng kan cha she ji yuan	40
+交通部上海交通设计所	jiao tong bu shang hai jiao tong she ji suo	13
+林同炎李国豪土建工程咨询有限公司	lin tong yan li guo hao tu jian gong cheng zi xun you xian gong si	19
+上海爱建建筑设计院	shang hai ai jian jian zhu she ji yuan	49
+上海地矿工程勘察院	shang hai di kuang gong cheng kan cha yuan	7
+上海电子工程设计研究院	shang hai dian zi gong cheng she ji yan jiu yuan	12
+上海二轻建筑设计研究院	shang hai er qing jian zhu she ji yan jiu yuan	59
+上海纺织建筑设计研究院	shang hai fang zhi jian zhu she ji yan jiu yuan	32
+上海高桥石油化工设计院	shang hai gao qiao shi you hua gong she ji yuan	3
+上海工程化学设计院	shang hai gong cheng hua xue she ji yuan	10
+上海工程勘察设计有限公司	shang hai gong cheng kan cha she ji you xian gong si	36
+上海海上安全监督局海测大队	shang hai hai shang an quan jian du ju hai ce da dui	20
+上海航道勘察设计研究院	shang hai hang dao kan cha she ji yan jiu yuan	14
+上海航天建筑设计院	shang hai hang tian jian zhu she ji yuan	22
+上海核工程研究设计院	shang hai he gong cheng yan jiu she ji yuan	9
+上海化工设计院	shang hai hua gong she ji yuan	39
+上海建筑设计研究院	shang hai jian zhu she ji yan jiu yuan	53
+上海金山石油化工设计院	shang hai jin shan shi you hua gong she ji yuan	5
+上海克里斯多工程有限公司	shang hai ke li si duo gong cheng you xian gong si	4
+上海民港国际建筑设计有限公司	shang hai min gang guo ji jian zhu she ji you xian gong si	46
+上海申标建筑设计研究院	shang hai shen biao jian zhu she ji yan jiu yuan	6
+上海申元岩土工程有限公司	shang hai shen yuan yan tu gong cheng you xian gong si	45
+上海市城市建设设计研究院	shang hai shi cheng shi jian she she ji yan jiu yuan	52
+上海市城乡建筑设计院	shang hai shi cheng xiang jian zhu she ji yuan	31
+上海市地下建筑设计院	shang hai shi di xia jian zhu she ji yuan	51
+上海市房屋建筑设计院	shang hai shi fang wu jian zhu she ji yuan	33
+上海市高等教育建筑设计院	shang hai shi gao deng jiao yu jian zhu she ji yuan	44
+上海市机电设计研究院	shang hai shi ji dian she ji yan jiu yuan	58
+上海市建工设计研究院	shang hai shi jian gong she ji yan jiu yuan	35
+上海市建筑材料工业设计研究院	shang hai shi jian zhu cai liao gong ye she ji yan jiu yuan	38
+上海市民防地基勘察院	shang hai shi min fang di ji kan cha yuan	11
+上海市轻工业工程设计院	shang hai shi qing gong ye gong cheng she ji yuan	50
+上海市商业设计研究院	shang hai shi shang ye she ji yan jiu yuan	57
+上海市市政工程研究院勘察设计院	shang hai shi shi zheng gong cheng yan jiu yuan kan cha she ji yuan	43
+上海市水利工程设计研究院	shang hai shi shui li gong cheng she ji yan jiu yuan	34
+上海市隧道工程轨道交通设计研	shang hai shi sui dao gong cheng gui dao jiao tong she ji yan	27
+上海市园林设计院	shang hai shi yuan lin she ji yuan	42
+上海世圳岩土工程有限公司	shang hai shi zhen yan tu gong cheng you xian gong si	18
+上海市政工程设计研究院	shang hai shi zheng gong cheng she ji yan jiu yuan	56
+上海铁路局上海勘测设计院	shang hai tie lu ju shang hai kan ce she ji yuan	26
+上海同济规划建筑设计研究总院	shang hai tong ji gui hua jian zhu she ji yan jiu zong yuan	17
+上海新丽装饰工程有限公司	shang hai xin li zhuang shi gong cheng you xian gong si	48
+上海亚新工程顾问有限公司	shang hai ya xin gong cheng gu wen you xian gong si	47
+上海岩土工程勘察设计研究院	shang hai yan tu gong cheng kan cha she ji yan jiu yuan	55
+上海冶金设计研究院	shang hai ye jin she ji yan jiu yuan	25
+上海邮电设计院	shang hai you dian she ji yuan	24
+上海中房建筑设计院	shang hai zhong fang jian zhu she ji yuan	54
+上海中建建筑设计院	shang hai zhong jian jian zhu she ji yuan	23
+水利部电力部上海勘测设计研究院	shui li bu dian li bu shang hai kan ce she ji yan jiu yuan	8
+同济大学建筑设计研究院	tong ji da xue jian zhu she ji yan jiu yuan	16
+中船第九设计研究院	zhong chuan di jiu she ji yan jiu yuan	29
+中船勘察研究院	zhong chuan kan cha yan jiu yuan	28
+中国轻工业上海设计院	zhong guo qing gong ye shang hai she ji yuan	41

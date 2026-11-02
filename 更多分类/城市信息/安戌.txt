@@ -1,0 +1,102 @@
+# 词库名称: 安戌
+# 词库分类: 云南
+# 词库描述: 地方村名
+# 词条样例: 安乐敬老院、安乐烟叶站、移动公司、新田水阱、林管所
+# 解析词数: 95
+# 解析异常: 0
+
+阿朵卡	a duo ka	65
+阿迤哨	a yi shao	46
+安乐村	an le cun	23
+安乐敬老院	an le jing lao yuan	94
+安乐粮所	an le liang suo	93
+安乐卫生院	an le wei sheng yuan	92
+安乐烟叶站	an le yan ye zhan	90
+安乐中学	an le zhong xue	95
+安益村	an yi cun	70
+凹西河	ao xi he	7
+坝上村	ba shang cun	4
+板桥李家	ban qiao li jia	60
+板桥周家	ban qiao zhou jia	61
+必冼么	bi xian me	66
+长箐	chang jing	58
+长箐养护段	chang jing yang hu duan	41
+长石板	chang shi ban	16
+陈家	chen jia	13
+大冲	da chong	3
+大河	da he	54
+大力石	da li shi	80
+大麦冲	da mai chong	34
+大平地	da ping di	72
+大石板	da shi ban	8
+大香树	da xiang shu	67
+独房子	du fang zi	56
+二台坡	er tai po	71
+观音塘	guan yin tang	53
+果兴佐	guo xing zuo	44
+海子冲	hai zi chong	33
+海资村	hai zi cun	39
+何家	he jia	14
+河心	he xin	17
+化石村	hua shi cun	73
+旧村	jiu cun	42
+冷水塘	leng shui tang	82
+力古董	li gu dong	21
+李家村	li jia cun	48
+力木冲	li mu chong	76
+李云波	li yun bo	86
+联通公司	lian tong gong si	88
+林管所	lin guan suo	78
+刘家坝	liu jia ba	29
+陆家凹	lu jia ao	57
+罗武村	luo wu cun	11
+猫街村	mao jie cun	22
+猫街公用	mao jie gong yong	91
+蒙思	meng si	36
+蒙思哨	meng si shao	37
+迷尔苜	mi er mu	59
+纳吉	na ji	19
+潘家	pan jia	31
+起家	qi jia	12
+起家小村	qi jia xiao cun	63
+三家村	san jia cun	81
+上新田	shang xin tian	85
+舍人村	she ren cun	24
+沈家	shen jia	10
+石板冲	shi ban chong	9
+松树林	song shu lin	74
+孙王	sun wang	32
+它不的	ta bu de	68
+太吉	tai ji	18
+汤从泽	tang cong ze	52
+堂门前	tang men qian	55
+腾家村	teng jia cun	43
+田坝心	tian ba xin	1
+铁厂	tie chang	2
+铁矿	tie kuang	40
+团山	tuan shan	35
+王家村	wang jia cun	49
+温家	wen jia	30
+小力石	xiao li shi	83
+小石板	xiao shi ban	5
+小树利	xiao shu li	69
+小屯	xiao tun	38
+小屯烟点	xiao tun yan dian	62
+新房子	xin fang zi	15
+新田水阱	xin tian shui jing	87
+阳和村	yang he cun	20
+羊撒里	yang sa li	64
+姚家海	yao jia hai	45
+移动公司	yi dong gong si	89
+移动机站	yi dong ji zhan	79
+迤桃园	yi tao yuan	27
+永昌公司	yong chang gong si	84
+余家村	yu jia cun	47
+张家凹	zhang jia ao	6
+张家村	zhang jia cun	75
+张文贵	zhang wen gui	51
+赵家	zhao jia	26
+者四冲	zhe si chong	25
+直苜	zhi mu	77
+中桃园	zhong tao yuan	28
+左家村	zuo jia cun	50

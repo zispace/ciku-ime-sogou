@@ -1,0 +1,195 @@
+# 词库名称: 固原市行政区划
+# 词库分类: 行政区划地名
+# 词库描述: 固原市行政区划、固原市地名，欢迎下载使用，如果您发现有未收录的词条，请联系QQ-389070819
+# 词条样例: 城阳乡、吊岭山、交岔乡、古城镇、白阳镇
+# 解析词数: 188
+# 解析异常: 0
+
+八里村	ba li cun	136
+白马庙	bai ma miao	170
+白崖乡	bai ya xiang	147
+白阳镇	bai yang zhen	185
+北山村	bei shan cun	20
+边庄村	bian zhuang cun	37
+卜岔村	bu cha cun	49
+菜子川村	cai zi chuan cun	36
+草庙乡	cao miao xiang	175
+草滩村	cao tan cun	178
+陈靳村	chen jin cun	102
+陈靳乡	chen jin xiang	105
+城关镇	cheng guan zhen	143
+城阳乡	cheng yang xiang	180
+崇安村	chong an cun	33
+串河村	chuan he cun	73
+崔家湾村	cui jia wan cun	57
+大麦沟村	da mai gou cun	19
+大墁坡村	da man po cun	32
+大庄村	da zhuang cun	78
+邓山村	deng shan cun	133
+地湾村	di wan cun	31
+奠安乡	dian an xiang	14
+吊岭山	diao ling shan	176
+东关社区	dong guan she qu	140
+东光村	dong guang cun	109
+杜堡村	du bao cun	27
+杜川村	du chuan cun	22
+二滩村	er tan cun	35
+冯碑村	feng bei cun	47
+凤岭乡	feng ling xiang	52
+冯庄乡	feng zhuang xiang	174
+高阳村	gao yang cun	101
+古城镇	gu cheng zhen	184
+固原市	gu yuan shi	188
+观堡村	guan bao cun	87
+观音村	guan yin cun	63
+观庄乡	guan zhuang xiang	88
+光联村	guang lian cun	115
+海子村	hai zi cun	2
+好水乡	hao shui xiang	97
+何槐村	he huai cun	99
+和平村	he ping cun	116
+恒光村	heng guang cun	111
+红堡村	hong bao cun	77
+红河乡	hong he xiang	181
+红旗村	hong qi cun	71
+红星村	hong xing cun	93
+红崖村	hong ya cun	138
+红耀乡	hong yao xiang	160
+后海村	hou hai cun	95
+后庄村	hou zhuang cun	81
+火石寨乡	huo shi zhai xiang	146
+吉强镇	ji qiang zhen	164
+将台乡	jiang tai xiang	151
+交岔乡	jiao cha xiang	171
+街道村	jie dao cun	117
+锦华村	jin hua cun	125
+锦屏村	jin ping cun	124
+金台村	jin tai cun	106
+景林村	jing lin cun	10
+旧街村	jiu jie cun	13
+老庄村	lao zhuang cun	23
+雷王村	lei wang cun	6
+李哈拉村	li ha la cun	58
+李士村	li shi cun	45
+联财村	lian cai cun	113
+联财镇	lian cai zhen	114
+联合村	lian he cun	112
+梁堡村	liang bao cun	9
+林沟村	lin gou cun	80
+隆德县	long de xian	144
+隆观社区	long guan she qu	141
+隆泉村	long quan cun	139
+罗洼乡	luo wa xiang	172
+吕梁村	lv liang cun	15
+马儿岔村	ma er cha cun	54
+马河村	ma he cun	123
+马建乡	ma jian xiang	158
+马莲乡	ma lian xiang	152
+马坪村	ma ping cun	11
+马湾村	ma wan cun	7
+马崾岘	ma yao xian	177
+孟塬乡	meng yuan xiang	179
+庙湾村	miao wan cun	89
+民联村	min lian cun	100
+穆沟村	mu gou cun	70
+南河村	nan he cun	135
+倪套村	ni tao cun	85
+宁夏隆德县	ning xia long de xian	145
+宁夏彭阳县	ning xia peng yang xian	187
+宁夏西吉县	ning xia xi ji xian	165
+庞庄村	pang zhuang cun	67
+彭阳县	peng yang xian	186
+偏城乡	pian cheng xiang	149
+平峰镇	ping feng zhen	162
+齐岔村	qi cha cun	44
+七里村	qi li cun	129
+齐兴村	qi xing cun	46
+前进村	qian jin cun	16
+前庄村	qian zhuang cun	82
+清凉村	qing liang cun	104
+清泉村	qing quan cun	118
+茹河瀑布	ru he pu bu	167
+茹河生态园	ru he sheng tai yuan	166
+三合村	san he cun	134
+三星村	san xing cun	92
+沙沟乡	sha gou xiang	148
+沙塘镇	sha tang zhen	126
+山河村	shan he cun	38
+山河乡	shan he xiang	40
+上梁村	shang liang cun	41
+神林村	shen lin cun	68
+神林乡	shen lin xiang	69
+什字乡	shen zi xiang	153
+十八里村	shi ba li cun	122
+石碑村	shi bei cun	34
+十里村	shi li cun	130
+石庙村	shi miao cun	79
+双村	shuang cun	65
+水磨村	shui mo cun	96
+孙湾村	sun wan cun	51
+太联村	tai lian cun	110
+桃园村	tao yuan cun	55
+田柳沙村	tian liu sha cun	28
+田坪乡	tian ping xiang	159
+田滩村	tian tan cun	76
+王民乡	wang min xiang	154
+王洼镇	wang wa zhen	183
+王庄村	wang zhuang cun	39
+魏沟村	wei gou cun	43
+温堡村	wen bao cun	26
+温堡乡	wen bao xiang	30
+五峰胜景	wu feng sheng jing	168
+吴沟村	wu gou cun	29
+五龙村	wu long cun	53
+吴山村	wu shan cun	127
+西滩乡	xi tan xiang	155
+西苑社区	xi yuan she qu	142
+夏坡村	xia po cun	17
+小岔乡	xiao cha xiang	173
+硝河乡	xiao he xiang	150
+新和村	xin he cun	98
+新化村	xin hua cun	42
+新集乡	xin ji xiang	182
+新街村	xin jie cun	12
+新民村	xin min cun	120
+辛平村	xin ping cun	66
+新兴村	xin xing cun	103
+新营乡	xin ying xiang	161
+新庄村	xin zhuang cun	18
+星火村	xing huo cun	132
+兴隆镇	xing long zhen	163
+兴平乡	xing ping xiang	156
+许沟村	xu gou cun	121
+薛岔村	xue cha cun	50
+闫庙村	yan miao cun	3
+杨堡村	yang bao cun	24
+杨店村	yang dian cun	131
+杨沟村	yang gou cun	1
+杨河村	yang he cun	72
+杨河乡	yang he xiang	75
+杨坡村	yang po cun	21
+阳洼村	yang wa cun	83
+杨野河村	yang ye he cun	64
+杨袁村	yang yuan cun	60
+姚套村	yao tao cun	86
+璎珞宝塔	ying luo bao ta	169
+永丰村	yong feng cun	91
+于河村	yu he cun	48
+玉皇岔村	yu huang cha cun	74
+岳村村	yue cun cun	62
+张程村	zhang cheng cun	56
+张程乡	zhang cheng xiang	61
+张杜沟村	zhang du gou cun	25
+张楼村	zhang lou cun	108
+张树村	zhang shu cun	119
+张田村	zhang tian cun	8
+张银村	zhang yin cun	94
+赵北孝村	zhao bei xiao cun	59
+赵楼村	zhao lou cun	107
+震湖乡	zhen hu xiang	157
+中梁村	zhong liang cun	84
+中台村	zhong tai cun	90
+周王村	zhou wang cun	4
+竹林村	zhu lin cun	137
+朱塬村	zhu yuan cun	5
+嘴头村	zui tou cun	128

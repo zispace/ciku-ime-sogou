@@ -1,0 +1,278 @@
+# 词库名称: 莱芜方言2
+# 词库分类: 方言
+# 词库描述: 莱芜标准方言
+# 词条样例: 能么、搁少、基门、豁上、眼眨毛、褂叉子
+# 解析词数: 271
+# 解析异常: 0
+
+啊吆佛	a yao fo	245
+唉吆佛	ai yao fo	246
+垵果子	an guo zi	53
+粑粑	ba ba	141
+吧咕的	ba gu de	89
+拔轱辘	ba gu lu	69
+拔骨碌	ba gu lu	70
+拔咕噜	ba gu lu	71
+把棍子	ba gun zi	17
+八架子	ba jia zi	24
+疤瘌	ba la	104
+巴子	ba zi	64
+拔子	ba zi	63
+灞子	ba zi	65
+半路滴	ban lu di	250
+棒槌子	bang chui zi	244
+爆仗	bao zhang	76
+饽饽	bo bo	102
+鹁鸽	bo ge	26
+不迭当	bu die dang	242
+不惇得	bu dun de	221
+不济	bu ji	239
+不就不离	bu jiu bu li	241
+抪拉	bu la	240
+不牢稳	bu lao wen	249
+不忳得	bu tun de	222
+材坏	cai huai	225
+草机	cao ji	235
+操几	cao ji	233
+操技	cao ji	234
+草几毛子	cao ji mao zi	230
+草机毛子	cao ji mao zi	232
+操几毛子	cao ji mao zi	231
+草驴	cao lv	46
+长虫	chang chong	226
+长尾巴郎	chang wei ba lang	84
+嘲儿吧唧	chao er ba ji	1
+炒瓢	chao piao	25
+臭大姐	chou da jie	18
+出出	chu chu	228
+出溜	chu liu	238
+出骐	chu qi	268
+出蹊	chu xi	269
+刺囊	ci nang	237
+刺挠	ci nao	236
+粗拉	cu la	229
+大约么	da yue me	215
+呆儿呱唧	dai er gua ji	2
+担仗	dan zhang	96
+当门	dang men	98
+荡悠	dang you	214
+捣鼓	dao gu	20
+得劲	de jin	212
+得为地	de wei di	213
+等煞	deng sha	252
+屌呃屌滴	diao e diao di	216
+迭不当	die bu dang	211
+腚锤子	ding chui zi	57
+豆枕	dou zhen	97
+惇得	dun de	224
+多吱	duo zhi	219
+二杆子	er gan zi	5
+耳屋子	er wu zi	39
+风葫芦	feng hu lu	209
+风掀	feng xian	210
+呒点料	fu dian liao	58
+呒听见	fu ting jian	220
+嘎啦蚴子	ga la you zi	78
+胳肢窝	ga zhi wo	200
+嘎吱窝	ga zhi wo	199
+干渴	gan ke	207
+圪垴	ge nao	203
+搁少	ge shao	265
+搁稍	ge shao	266
+虼蚤	ge zao	201
+勾勾	gou gou	14
+狗喳喳	gou zha zha	114
+臌得	gu de	206
+鹘得	gu de	205
+傦得	gu de	204
+鼓抖	gu dou	171
+咕嘟	gu du	170
+谷渣	gu zha	195
+谷渣汤	gu zha tang	194
+褂叉子	gua cha zi	253
+挂面	gua mian	36
+乖子	guai zi	202
+光伐	guang fa	198
+光发	guang fa	197
+过晌午	guo shang wu	90
+锅少	guo shao	264
+果子	guo zi	227
+果子仁	guo zi ren	52
+哈喇幽	ha la you	72
+哈喇子	ha la zi	187
+蛤蟆骨朵子	ha ma gu duo zi	42
+蛤蟆锅底子	ha ma guo di zi	41
+蛤蟆颗胎子	ha ma ke tai zi	40
+哈蟆苦态儿	ha ma ku tai er	43
+汗溜子	han liu zi	263
+喝上	he shang	258
+齁得慌	hou de huang	190
+齁滴慌	hou di huang	191
+候尅	hou kei	192
+后晌	hou shang	93
+齁咸	hou xian	193
+糊餖	hu dou	185
+胡拉	hu la	183
+胡罗罗	hu luo luo	186
+胡朴隆	hu pu long	11
+呼哨子	hu shao zi	29
+花子	hua zi	81
+欢气	huan qi	184
+活得了	huo de le	188
+豁上	huo shang	259
+豁子	huo zi	189
+笈到吃	ji dao chi	260
+饥困	ji kun	181
+几门	ji men	261
+基门	ji men	262
+挤油	ji you	182
+家户道子	jia hu dao zi	125
+家雀子	jia qiao zi	175
+疥蛤蟆	jie ha ma	85
+节就	jie jiu	177
+接就	jie jiu	178
+接救	jie jiu	179
+褯子	jie zi	176
+坓地	jing di	180
+窠坛子	ke tan zi	174
+吭哧	keng chi	172
+空快	kong kuai	173
+困觉	kun jiao	75
+拉合	la he	38
+拉舌头	la she tou	162
+牢靠	lao kao	247
+粩粩	lao lao	21
+唠末	lao mo	166
+牢稳	lao wen	248
+里格楞	li ge leng	165
+敛获	lian huo	169
+连利	lian li	161
+瞭瞭	liao liao	61
+咧咧	lie lie	22
+邻识家	lin shi jia	168
+邻识街	lin shi jie	167
+馏馏	liu liu	109
+熘熘	liu liu	108
+聋汉	long han	163
+垆子壶	lu zi hu	101
+炉子壶	lu zi hu	100
+罗锅	luo guo	196
+马批	ma pi	44
+埋汰	mai tai	142
+么么	me me	112
+没许过	mei xu guo	67
+门堑子	men qian zi	157
+棉条虎子	mian tiao hu zi	82
+馍馍	mo mo	110
+麽麽	mo mo	111
+仫点料	mu dian liao	59
+仫结	mu jie	270
+仫结有	mu jie you	60
+木乱	mu luan	159
+炑乱	mu luan	160
+目乱	mu luan	158
+仫听见	mu ting jian	217
+能么	neng me	267
+你嘲啊	ni chao a	7
+伲狗子	ni gou zi	4
+尿罐子	niao guan zi	28
+皮老肩	pi lao jian	27
+皮毛茬青	pi mao cha qing	3
+婆婆丁	po po ding	51
+扑拉	pu la	10
+汔凉	qi liang	107
+汔凉汔凉	qi liang qi liang	106
+骑轻骑	qi qing qi	251
+跷蹊	qiao qi	30
+勤利	qin li	154
+亲亲	qin qin	105
+曲蝉	qu chan	156
+瘸吧	que ba	155
+撒么	sa me	153
+臊虎	sao hu	45
+山石油	shan shi you	80
+上栏	shang lan	152
+晌午	shang wu	91
+生鏣	sheng shu	74
+生戍	sheng shu	73
+手灯	shou deng	37
+秫秸	shu jie	151
+漱啦	shu la	150
+漱啦漱啦	shu la shu la	149
+熥子	teng zi	56
+踢乱扑隆	ti luan pu long	0
+天星子	tian xing zi	49
+调羹	tiao geng	13
+挺托	ting tuo	147
+筒锅	tong guo	164
+赨壳郎	tong ke lang	148
+头晌午	tou shang wu	92
+忳得	tun de	223
+尾拉	wei la	31
+痿拉	wei la	32
+温锅	wen guo	23
+杌撑子	wu cheng zi	143
+屋当门	wu dang men	99
+舞弄	wu nong	144
+唔哝	wu nong	146
+武弄	wu nong	145
+杌子	wu zi	243
+喜人	xi ren	255
+瞎包	xia bao	136
+瞎闯子	xia chuang zi	19
+瞎话溜门	xia hua liu men	138
+瞎斯	xia si	139
+像模大样	xiang mo da yang	8
+小死	xiao si	132
+蝎虎子	xie hu zi	137
+心思心思	xin si xin si	34
+行了啵	xing le bo	218
+星石榴	xing shi liu	50
+秀媚	xiu mei	134
+秀密	xiu mi	135
+瞲么	xu me	140
+暄活	xuan huo	133
+牙狗	ya gou	47
+鸦片户子	ya pian hu zi	83
+檐蝙虎子	yan bian hu zi	48
+眼蛋子	yan dan zi	35
+眼眨毛	yan zha mao	257
+秧地瓜	yang di gua	55
+仰个牙	yang ge ya	131
+仰个子牙	yang ge zi ya	130
+洋柿子	yang shi zi	254
+秧芋头	yang yu tou	54
+咬怪	yao guai	15
+夜来后晌	ye lai hou shang	126
+营生	ying sheng	123
+油蚂蚱	you ma zha	6
+油炸果子	you zha guo zi	33
+蚴子	you zi	77
+郁么	yu me	124
+圆溜	yuan liu	127
+圆囿	yuan you	128
+圆油	yuan you	129
+熨发	yun fa	16
+咋招	za zhao	256
+早寝起来	zao qin qi lai	94
+澡洗	zao xi	103
+扎裹	zha guo	208
+咋呼	zha hu	118
+喳呼	zha hu	115
+怍么怍么	zha me zha me	120
+涨包	zhang bao	122
+张德波	zhang de bo	9
+笊篱	zhao li	12
+这户滴	zhe hu di	68
+这么等	zhe me deng	86
+这一么子	zhe yi me zi	95
+真格的	zhen ge de	87
+正格的	zheng ge de	88
+吱歪	zhi wai	116
+吱呦	zhi you	121
+吱吱歪歪	zhi zhi wai wai	117
+缀鞋	zhui xie	66
+走跶走跶	zou da zou da	271
+揍饭	zou fan	62
+钻游	zuan you	113
+怍么	zuo me	119

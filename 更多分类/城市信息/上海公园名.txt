@@ -1,0 +1,113 @@
+# 词库名称: 上海公园名
+# 词库分类: 风景名胜
+# 词库描述: 还有没有呢？上海人来补充一下。
+# 词条样例: 红园、古藤园、秋霞圃、曲水园、滨江大道、复兴公园
+# 解析词数: 106
+# 解析异常: 0
+
+安亭公园	an ting gong yuan	98
+宝山临江公园	bao shan lin jiang gong yuan	19
+宝山区烈士陵园	bao shan qu lie shi ling yuan	9
+滨海公园	bin hai gong yuan	27
+滨海森林公园	bin hai sen lin gong yuan	18
+滨江大道	bin jiang da dao	97
+波阳公园	bo yang gong yuan	96
+漕河泾开发区公园	cao he jing kai fa qu gong yuan	5
+漕溪公园	cao xi gong yuan	94
+曹杨公园	cao yang gong yuan	95
+长风公园	chang feng gong yuan	93
+川沙公园	chuan sha gong yuan	92
+大华行知公园	da hua xing zhi gong yuan	17
+大宁灵石公园	da ning ling shi gong yuan	16
+东安公园	dong an gong yuan	91
+东平国家森林公园	dong ping guo jia sen lin gong yuan	4
+方塔公园	fang ta gong yuan	90
+复兴岛公园	fu xing dao gong yuan	25
+复兴公园	fu xing gong yuan	89
+甘泉公园	gan quan gong yuan	88
+高桥公园	gao qiao gong yuan	87
+工农公园	gong nong gong yuan	86
+共青森林公园	gong qing sen lin gong yuan	15
+古城公园	gu cheng gong yuan	85
+古华公园	gu hua gong yuan	84
+古藤园	gu teng yuan	104
+管弄公园	guan nong gong yuan	83
+光启公园	guang qi gong yuan	82
+广中公园	guang zhong gong yuan	81
+桂林公园	gui lin gong yuan	80
+海棠公园	hai tang gong yuan	79
+海湾世纪林公园	hai wan shi ji lin gong yuan	8
+航华公园	hang hua gong yuan	78
+衡山公园	heng shan gong yuan	77
+红园	hong yuan	106
+沪太公园	hu tai gong yuan	76
+华漕公园	hua cao gong yuan	75
+华山儿童公园	hua shan er tong gong yuan	14
+淮海公园	huai hai gong yuan	74
+黄浦公园	huang pu gong yuan	73
+黄兴公园	huang xing gong yuan	72
+汇龙潭公园	hui long tan gong yuan	24
+惠民公园	hui min gong yuan	71
+济阳公园	ji yang gong yuan	70
+嘉定儿童公园	jia ding er tong gong yuan	13
+交通公园	jiao tong gong yuan	69
+金桥公园	jin qiao gong yuan	68
+静安公园	jing an gong yuan	66
+泾东公园	jing dong gong yuan	67
+康健园	kang jian yuan	103
+兰溪青年公园	lan xi qing nian gong yuan	12
+临沂公园	lin yi gong yuan	65
+岭南公园	ling nan gong yuan	64
+龙华烈士陵园	long hua lie shi ling yuan	11
+陆家嘴中心绿地	lu jia zui zhong xin lv di	7
+鲁迅公园	lu xun gong yuan	26
+蔓趣公园	man qu gong yuan	63
+梅川公园	mei chuan gong yuan	62
+闵行公园	min hang gong yuan	60
+闵行体育公园	min hang ti yu gong yuan	1
+民星公园	min xing gong yuan	61
+名人苑	ming ren yuan	102
+南浦广场公园	nan pu guang chang gong yuan	10
+南园公园	nan yuan gong yuan	58
+内江公园	nei jiang gong yuan	59
+蓬莱公园	peng lai gong yuan	57
+平凉公园	ping liang gong yuan	56
+普陀公园	pu tuo gong yuan	55
+秋霞圃	qiu xia pu	101
+曲水园	qu shui yuan	100
+曲阳公园	qu yang gong yuan	54
+人民公园	ren min gong yuan	53
+三泉公园	san quan gong yuan	52
+上海大观园	shang hai da guan yuan	21
+上海动物园	shang hai dong wu yuan	23
+上海野生动物园	shang hai ye sheng dong wu yuan	6
+上南公园	shang nan gong yuan	51
+绍兴公园	shao xing gong yuan	50
+世纪公园	shi ji gong yuan	49
+世外桃园	shi wai tao yuan	48
+水霞公园	shui xia gong yuan	47
+泗泾公园	si jing gong yuan	2
+泗塘公园	si tang gong yuan	46
+松鹤公园	song he gong yuan	45
+淞南公园	song nan gong yuan	44
+天山公园	tian shan gong yuan	43
+天原公园	tian yuan gong yuan	42
+未来岛公园	wei lai dao gong yuan	22
+吴泾公园	wu jing gong yuan	41
+西康公园	xi kang gong yuan	40
+襄阳公园	xiang yang gong yuan	39
+莘庄公园	xin zhuang gong yuan	38
+延安中路大型公共绿地	yan an zhong lu da xing gong gong lv di	3
+延春公园	yan chun gong yuan	37
+延中绿地	yan zhong lv di	36
+杨浦公园	yang pu gong yuan	35
+宜川公园	yi chuan gong yuan	34
+永清苑	yong qing yuan	99
+友谊公园	you yi gong yuan	33
+豫园	yu yuan	105
+月浦公园	yue pu gong yuan	32
+闸北公园	zha bei gong yuan	31
+真光公园	zhen guang gong yuan	30
+中山公园	zhong shan gong yuan	29
+周浦公园	zhou pu gong yuan	28
+醉白池公园	zui bai chi gong yuan	20

@@ -1,0 +1,136 @@
+# 词库名称: 淮安方言
+# 词库分类: 江苏
+# 词库描述: 偶们可爱的周总理的故乡！这些词汇大多是从以前那个“六级词汇”里面编辑来的，大家有新的还可以加哦
+# 词条样例: 胶干的、清冷的、酷含的、甜不掉掉的、年机郭大的
+# 解析词数: 129
+# 解析异常: 0
+
+把拔屎	ba ba shi	39
+把子刷锅用的	ba zi shua guo yong de	61
+摆摆放在水里涮	bai bai fang zai shui li shuan	79
+茶吊子	cha diao zi	62
+次刚人	ci gang ren	81
+次所	ci suo	31
+次子白痴	ci zi bai chi	52
+大夹豁韭菜盒子	da jia huo jiu cai he zi	23
+大汪	da wang	35
+到多胖哦	dao duo pang o	2
+得森	de sen	98
+第二声打的意思	di er sheng da de yi si	77
+恩桂桂恩乖乖这倒用东西还就来丝呢啊	en gui gui en guai guai zhe dao yong dong xi hai jiu lai si ne a	17
+摁增硬	en zeng ying	103
+二衣子变态	er yi zi bian tai	53
+刚狼锅	gang lang guo	59
+搞搞搅拌	gao gao jiao ban	76
+革贱人子的	ge jian ren zi de	95
+给个今天	gei ge jin tian	29
+惯摔	guan shuai	86
+鬼大流吹的	gui da liu chui de	42
+国堵堵来气	guo du du lai qi	30
+国用动单	guo yong dong dan	70
+孩子鞋子	hai zi xie zi	54
+汗踏子	han ta zi	38
+含沾沾的	han zhan zhan de	114
+黑七妈乌的	hei qi ma wu de	97
+滑肉全是肉	hua rou quan shi rou	18
+浑荡混沌	hun dang hun dun	21
+活坑人	huo keng ren	67
+活渗	huo shen	105
+活套调皮活泼	huo tao tiao pi huo po	65
+火兴奋	huo xing fen	82
+获用巴掌打	huo yong ba zhang da	72
+吉杠	ji gang	92
+即个弯弯顺是滑肉包的	ji ge wan wan shun shi hua rou bao de	4
+唧咕唧咕的	ji gu ji gu de	89
+胶干的	jiao gan de	129
+胶酸的	jiao suan de	123
+接达欺	jie da qi	57
+金屁琅琅的	jin pi lang lang de	100
+紧西的	jin xi de	128
+筋拽拽的	jin zhuai zhuai de	116
+卷死你哦	juan si ni o	8
+倦踢	juan ti	85
+绝对	jue dui	26
+看二层子	kan er ceng zi	36
+看格子硬币	kan ge zi ying bi	40
+磕堂	ke tang	32
+坑的了	keng de le	69
+酷含的	ku han de	124
+辣抽抽的	la chou chou de	113
+利亮	li liang	96
+料扔掉	liao reng diao	87
+溜列子	liu lie zi	60
+冒嘎住登健康路	mao ga zhu deng jian kang lu	13
+眉次目瞪	mei ci mu deng	43
+没多大丁嘎子	mei duo da ding ga zi	91
+煤个明天	mei ge ming tian	28
+难第四声按住	nan di si sheng an zhu	74
+年机郭大的	nian ji guo da de	112
+迫用脚踢	pai yong jiao ti	88
+聘香的	pin xiang de	119
+漆吃	qi chi	78
+骑个前天	qi ge qian tian	27
+骑皮郭掉的	qi pi guo diao de	49
+腔腌小菜	qiang yan xiao cai	75
+清冷的	qing leng de	127
+沙业山药	sha ye shan yao	24
+上该上街	shang gai shang jie	37
+渗不拉机的	shen bu la ji de	45
+神气六国的	shen qi liu guo de	48
+渗人	shen ren	106
+拾当	shi dang	73
+刷刮	shua gua	108
+水汲汲的	shui ji ji de	117
+死不烂俺的	si bu lan an de	47
+死头眯眼的	si tou mi yan de	44
+死小就	si xiao jiu	68
+琐嘴	suo zui	99
+涛用拳头捣	tao yong quan tou dao	84
+提早猪爪子	ti zao zhu zhao zi	20
+甜不掉掉的	tian bu diao diao de	115
+条素	tiao su	56
+帖测子铁锹	tie ce zi tie qiao	64
+秃国用用的	tu guo yong yong de	111
+突人	tu ren	109
+妥尸睡觉	tuo shi shui jiao	71
+坨子肉圆	tuo zi rou yuan	22
+挖头日脑的	wa tou ri nao de	51
+哇呜国机的	wa wu guo ji de	46
+袜子	wa zi	55
+温臭的	wen chou de	118
+我就搞登哪摊看见过你的呢	wo jiu gao deng na tan kan jian guo ni de ne	5
+沃苦的	wo ku de	121
+我能跟你迫八国去	wo neng gen ni po ba guo qu	9
+我能一巴掌把你个死小究获死的了	wo neng yi ba zhang ba ni ge si xiao jiu huo si de le	14
+我甩起来能给你一个沃老	wo shuai qi lai neng ji ni yi ge wo lao	15
+我怎甘你的啊	wo zen gan ni de a	6
+西辣的	xi la de	120
+西业的	xi ye de	125
+侠子	xia zi	66
+峡子	xia zi	33
+小究	xiao jiu	34
+小揪脸长的唧咕唧咕的	xiao jiu lian chang de ji gu ji gu de	3
+小批椅子	xiao pi yi zi	58
+斜丑	xie chou	104
+谢拉拉的血淋淋	xie la la de xie lin lin	102
+雪甜的	xue tian de	122
+学细的	xue xi de	110
+颜闹闹的	yan nao nao de	93
+扬沙玉马铃薯	yang sha yu ma ling shu	25
+业燥燥的	ye zao zao de	126
+一当	yi dang	107
+椅风做骑	yi feng zuo qi	50
+意歪	yi wai	94
+一沃老	yi wo lao	41
+优甩动	you shuai dong	83
+责次一直走	ze ci yi zhi zou	80
+泽里的啊	ze li de a	10
+则母的啊	ze mu de a	11
+怎甘啊	zen gan a	7
+怎弄	zen nong	1
+咋呼咋呼的	zha hu zha hu de	90
+这老头身体多吉杠啊	zhe lao tou shen ti duo ji gang a	16
+正而八机的	zheng er ba ji de	101
+蒸芹菜黄花菜	zheng qin cai huang hua cai	19
+走承德路责次就到了	zou cheng de lu ze ci jiu dao le	12
+足沟	zu gou	63

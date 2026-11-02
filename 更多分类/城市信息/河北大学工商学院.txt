@@ -1,0 +1,116 @@
+# 词库名称: 河北大学工商学院
+# 词库分类: 单位机构名
+# 词库描述: 为方便河北大学工商学院的广大师生，希望老师同学们多多加油让我们的学校越办越好！！！
+# 词条样例: 景观大道、武协、致仁楼、致义南、致义北、女生部
+# 解析词数: 109
+# 解析异常: 0
+
+奥运百天	ao yun bai tian	45
+奥运对外宣传	ao yun dui wai xuan chuan	48
+白楼	bai lou	95
+北街	bei jie	91
+重修	chong xiu	51
+创美	chuang mei	77
+单宇	dan yu	16
+导员	dao yuan	49
+电气	dian qi	27
+电气信息	dian qi xin xi	54
+电子设计大赛	dian zi she ji da sai	42
+电子信息科学类	dian zi xin xi ke xue lei	55
+东冉哥	dong ran ge	41
+动员大会	dong yuan da hui	43
+豆花	dou hua	36
+都小事	dou xiao shi	15
+飞宇	fei yu	59
+工商学院	gong shang xue yuan	17
+菇男瓜女	gu nan gua nv	12
+挂科	gua ke	88
+国交学部	guo jiao xue bu	80
+海报设计大赛	hai bao she ji da sai	44
+河北大学工商学院	he bei da xue gong shang xue yuan	18
+河北大学工商学院论坛	he bei da xue gong shang xue yuan lun tan	38
+河北大学工商学院学生论坛	he bei da xue gong shang xue yuan xue sheng lun tan	37
+厚朴	hou pu	71
+厚朴南口宿舍一号铺	hou pu nan kou su she yi hao pu	6
+厚望	hou wang	70
+煌煌北国望学府巍巍工商独称尊	huang huang bei guo wang xue fu wei wei gong shang du cheng zun	87
+黄原	huang yuan	58
+几何及工程绘图	ji he ji gong cheng hui tu	90
+教学区	jiao xue qu	109
+街头魔术	jie tou mo shu	105
+景观大道	jing guan da dao	107
+敬儒姐	jing ru jie	39
+竞秀公园	jing xiu gong yuan	22
+坤舆	kun yu	21
+坤舆餐饮	kun yu can yin	66
+坤舆湖	kun yu hu	92
+坤舆全图	kun yu quan tu	67
+坤舆园	kun yu yuan	93
+李会清	li hui qing	5
+猎人战队	lie ren zhan dui	75
+刘红娜	liu hong na	3
+陆东冉	lu dong ran	65
+马原	ma yuan	28
+魔协	mo xie	25
+南鲜花	nan xian hua	33
+女生部	nv sheng bu	96
+女生风采大赛	nv sheng feng cai da sai	46
+破牌	po pai	74
+人文学部	ren wen xue bu	81
+日子剧团	ri zi ju tuan	26
+软创	ruan chuang	99
+尚超	shang chao	32
+生活区	sheng huo qu	108
+视觉创意大赛	shi jue chuang yi da sai	11
+实事求是笃学诚行	shi shi qiu shi du xue cheng xing	86
+试翼报社	shi yi bao she	76
+数电模电	shu dian mo dian	14
+双选会	shuang xuan hui	56
+思修	si xiu	85
+孙邯	sun han	1
+孙敬儒	sun jing ru	40
+田家炳艺术学院	tian jia bing yi shu xue yuan	78
+跳蚤市场	tiao zao shi chang	29
+土立方	tu li fang	34
+外联部	wai lian bu	98
+吴明霞	wu ming xia	4
+武协	wu xie	106
+西华厅	xi hua ting	57
+新大地	xin da di	35
+信计	xin ji	53
+馨宁	xin ning	68
+馨清	xin qing	8
+心晴	xin qing	31
+馨清楼	xin qing lou	10
+信然楼	xin ran lou	9
+信士	xin shi	73
+信息技术与计算科学	xin xi ji shu yu ji suan ke xue	52
+信息科学与工程学部	xin xi ke xue yu gong cheng xue bu	83
+信息学部	xin xi xue bu	82
+信香	xin xiang	72
+馨雅	xin ya	69
+新雅	xin ya	89
+星期舞	xing qi wu	20
+宣传部	xuan chuan bu	97
+选课	xuan ke	50
+学工部	xue gong bu	84
+学生会篮球赛	xue sheng hui lan qiu sai	47
+叶小倩	ye xiao qian	61
+易百超市	yi bai chao shi	94
+艺设	yi she	19
+艺社	yi she	79
+印象校园	yin xiang xiao yuan	13
+尉迟琳嘉	yu chi lin jia	30
+宇轩	yu xuan	24
+炸猫	zha mao	2
+张凯靓	zhang kai liang	63
+张磊	zhang lei	62
+张夕	zhang xi	64
+张宇轩	zhang yu xuan	23
+智都	zhi dou	60
+致仁楼	zhi ren lou	103
+致信楼	zhi xin lou	102
+致义北	zhi yi bei	100
+致义楼	zhi yi lou	104
+致义南	zhi yi nan	101
+朱宇	zhu yu	7

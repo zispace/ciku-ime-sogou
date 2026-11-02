@@ -1,0 +1,78 @@
+# 词库名称: 吉林市生活特色词库
+# 词库分类: 吉林
+# 词库描述: 仅限吉林省吉林市本地人人和熟悉，喜欢吉林市的人使用。 包括吉林市的各个地名，街道名，市场，商业区，店铺，网吧，娱乐场所的名称。基本可以涵盖吉林市生活的方方面面。欢迎同人进来补充。 其中路名省略很多，因为输入法可以直接生成。
+# 词条样例: 河南街、大东门、二厅、江南大桥、环江路
+# 解析词数: 71
+# 解析异常: 0
+
+爱德网城	ai de wang cheng	11
+巴虎屯	ba hu tun	28
+巴蜀农人	ba shu nong ren	2
+八一	ba yi	47
+百信	bai xin	24
+北华大学	bei hua da xue	46
+贝宁里	bei ning li	65
+北山	bei shan	31
+彩虹桥	cai hong qiao	16
+岔路乡	cha lu xiang	62
+昌邑区	chang yi qu	36
+炒面	chao mian	42
+川王府	chuan wang fu	40
+川王福	chuan wang fu	39
+船营区	chuan ying qu	35
+大东门	da dong men	67
+大富豪	da fu hao	25
+大福源	da fu yuan	38
+德胜门	de sheng men	63
+东北电力学院	dong bei dian li xue yuan	45
+东局子	dong ju zi	27
+东市	dong shi	69
+东市场	dong shi chang	70
+杜家哥俩	du jia ge lia	41
+二道江	er dao jiang	18
+二厅	er ting	57
+冯家屯	feng jia tun	61
+丰满大坝	feng man da ba	37
+丰满区	feng man qu	34
+福源馆	fu yuan guan	22
+河南街	he nan jie	71
+虎牛沟	hu niu gou	6
+环江东路	huan jiang dong lu	52
+环江路	huan jiang lu	53
+吉化	ji hua	59
+极速网吧	ji su wang ba	13
+煎粉	jian fen	43
+江南大桥	jiang nan da qiao	54
+江湾大桥	jiang wan da qiao	15
+锦东花园	jin dong hua yuan	20
+科技馆	ke ji guan	48
+临江门	lin jiang men	56
+临江门大桥	lin jiang men da qiao	55
+龙潭桥	long tan qiao	17
+龙潭区	long tan qu	33
+龙潭山	long tan shan	32
+麻辣烫	ma la tang	1
+男孩女孩网吧	nan hai nv hai wang ba	12
+牛马行	niu ma hang	64
+清水绿带	qing shui lv dai	51
+沙河子	sha he zi	7
+省机	sheng ji	29
+水工	shui gong	60
+水门洞	shui men dong	66
+松花江中学	song hua jiang zhong xue	49
+松江	song jiang	58
+天乙网吧	tian yi wang ba	10
+望云山	wang yun shan	30
+五星国际名家	wu xing guo ji ming jia	50
+西春发	xi chun fa	26
+新昌	xin chang	19
+新东	xin dong	68
+义和谦	yi he qian	23
+毓文	yu wen	5
+毓文东校	yu wen dong xiao	3
+毓文中学	yu wen zhong xue	4
+毓秀音响	yu xiu yin xiang	21
+园艺路	yuan yi lu	8
+越山路	yue shan lu	44
+知心朋友网吧	zhi xin peng you wang ba	9
+朱雀山	zhu que shan	14

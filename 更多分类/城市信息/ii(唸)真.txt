@@ -1,0 +1,137 @@
+# 词库名称: ⅱ (唸) 真
+# 词库分类: 河南
+# 词库描述: 河南地名
+# 词条样例: 长葛市、登封市、项城市、郾城县、新乡县
+# 解析词数: 130
+# 解析异常: 0
+
+安阳县	an yang xian	99
+宝丰县	bao feng xian	94
+泌阳县	bi yang xian	54
+博爱县	bo ai xian	111
+长葛市	chang ge shi	124
+长垣县	chang yuan xian	87
+沈丘县	chen qiu xian	55
+磁钟	ci zhong	7
+大安头	da an tou	4
+大营	da ying	13
+郸城县	dan cheng xian	48
+登封市	deng feng shi	120
+邓州市	deng zhou shi	113
+店子	dian zi	6
+东沟	dong gou	17
+范县	fan xian	33
+方城县	fang cheng xian	70
+封丘县	feng qiu xian	35
+扶沟县	fu gou xian	61
+巩义市	gong yi shi	130
+固始县	gu shi xian	80
+观音堂	guan yin tang	12
+光山县	guang shan xian	32
+湖滨区	hu bin qu	8
+滑县	hua xian	68
+淮滨县	huai bin xian	21
+淮阳县	huai yang xian	59
+潢川县	huang chuan xian	63
+辉县市	hui xian shi	109
+获嘉县	huo jia xian	82
+济源市	ji yuan shi	125
+郏县	jia xian	50
+浚县	jun xian	65
+开封县	kai feng xian	85
+兰考县	lan kao xian	73
+临颍县	lin ying xian	108
+林州市	lin zhou shi	119
+灵宝市	ling bao shi	123
+鲁山县	lu shan xian	28
+卢氏县	lu shi xian	22
+鹿邑县	lu yi xian	86
+栾川县	luan chuan xian	40
+洛宁县	luo ning xian	26
+罗山县	luo shan xian	38
+孟津县	meng jin xian	66
+孟州市	meng zhou shi	105
+渑池县	mian chi xian	112
+民权县	min quan xian	41
+南沟	nan gou	15
+南乐县	nan le xian	43
+南召县	nan zhao xian	75
+内黄县	nei huang xian	57
+内乡县	nei xiang xian	89
+宁陵县	ning ling xian	37
+平舆县	ping yu xian	42
+濮阳县	pu yang xian	81
+杞县	qi xian	91
+淇县	qi xian	103
+沁阳市	qin yang shi	121
+清丰县	qing feng xian	64
+确山县	que shan xian	58
+汝南县	ru nan xian	60
+汝阳县	ru yang xian	25
+汝州市	ru zhou shi	114
+三门峡市	san men xia shi	9
+陕县	shan xian	95
+上蔡县	shang cai xian	67
+商城县	shang cheng xian	36
+商水县	shang shui xian	34
+社旗县	she qi xian	31
+嵩县	song xian	23
+遂平县	sui ping xian	78
+睢县	sui xian	51
+太康县	tai kang xian	74
+台前县	tai qian xian	29
+太阳	tai yang	18
+唐河县	tang he xian	98
+汤阴县	tang yin xian	72
+桐柏县	tong bai xian	53
+通许县	tong xu xian	77
+王家后	wang jia hou	10
+卫辉市	wei hui shi	71
+尉氏县	wei shi xian	93
+位庄乡	wei zhuang xiang	1
+温县	wen xian	101
+舞钢市	wu gang shi	79
+五花岭	wu hua ling	14
+舞阳县	wu yang xian	49
+武陟县	wu zhi xian	92
+淅川县	xi chuan xian	69
+西沟	xi gou	16
+西华县	xi hua xian	90
+西平县	xi ping xian	97
+西峡县	xi xia xian	88
+息县	xi xian	24
+西站	xi zhan	11
+夏邑县	xia yi xian	62
+项城市	xiang cheng shi	118
+襄城县	xiang cheng xian	76
+小安头	xiao an tou	3
+新安县	xin an xian	110
+新蔡县	xin cai xian	44
+新密市	xin mi shi	128
+新县	xin xian	45
+新乡县	xin xiang xian	115
+新野县	xin ye xian	104
+新郑市	xin zheng shi	129
+荥阳市	xing yang shi	126
+修武县	xiu wu xian	83
+许昌县	xu chang xian	107
+郾城县	yan cheng xian	116
+延津县	yan jin xian	39
+鄢陵县	yan ling xian	96
+偃师市	yan shi shi	127
+叶县	ye xian	56
+伊川县	yi chuan xian	84
+宜村	yi cun	20
+义马市	yi ma shi	102
+宜阳县	yi yang xian	27
+永城市	yong cheng shi	100
+虞城县	yu cheng xian	52
+禹州市	yu zhou shi	122
+原阳县	yuan yang xian	47
+张村	zhang cun	19
+张湾	zhang wan	5
+照镜镇	zhao jing zhen	2
+柘城县	zhe cheng xian	46
+镇平县	zhen ping xian	117
+正阳县	zheng yang xian	30
+中牟县	zhong mu xian	106

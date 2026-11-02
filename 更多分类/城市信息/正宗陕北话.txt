@@ -1,0 +1,115 @@
+# 词库名称: 正宗陕北话
+# 词库分类: 陕西
+# 词库描述: 方便大家使用
+# 词条样例: 擀面皮、二马路、后生、失笑、挥笔
+# 解析词数: 108
+# 解析异常: 0
+
+安居	an ju	81
+百米大道	bai mi da dao	82
+板子	ban zi	93
+宝塔山	bao ta shan	105
+鼻塌憨水	bi ta han shui	4
+擦们	ca men	46
+茬戏	cha xi	15
+成松蓝	cheng song lan	70
+吃蓝么	chi lan me	107
+串可蓝	chuan ke lan	5
+纯粹	chun cui	73
+道擦	dao ca	41
+倒势	dao shi	33
+都成松蓝	dou cheng song lan	69
+毒子	du zi	49
+多或	duo huo	42
+二道该	er dao gai	101
+二马路	er ma lu	104
+二庄科	er zhuang ke	74
+浮起	fu qi	20
+擀面皮	gan mian pi	106
+高四五	gao si wu	86
+搞笑	gao xiao	26
+咯戳	ge chuo	47
+圪蹴哈	ge cu ha	48
+各囊	ge nang	31
+哈七搅	ha qi jiao	18
+哈说	ha shuo	72
+害哈勒	hai ha le	102
+憨儿	han er	35
+憨流少势	han liu shao shi	53
+航标	hang biao	27
+好蓝	hao lan	100
+好利来	hao li lai	89
+好事情	hao shi qing	76
+黑天打洞	hei tian da dong	2
+红树林	hong shu lin	28
+后生	hou sheng	97
+唿噜	hu lu	22
+挥笔	hui bi	92
+灰怂	hui song	24
+贱货	jian huo	30
+就那么个	jiu na me ge	58
+局劲	ju jing	43
+可儿了	ke er le	60
+啦当	la dang	6
+拉话	la hua	63
+拉里了	la li le	67
+烂货	lan huo	29
+拦羊	lan yang	7
+牢饭	lao fan	75
+老家亲	lao jia qin	19
+驴哈的	lv ha de	39
+马家湾	ma jia wan	84
+毛鬼神	mao gui shen	8
+么门	me men	12
+么求意思	me qiu yi si	95
+猛好蓝	meng hao lan	56
+梦胡	meng hu	21
+米汤	mi tang	52
+木囊	mu nang	57
+哪可也	na ke ye	108
+难活	nan huo	64
+闹一瓶	nao yi ping	85
+你甘没事么	ni gan mei shi me	36
+你说什嘛	ni shuo shen ma	38
+年似	nian si	66
+爬远远	pa yuan yuan	71
+匹比害菜	pi bi hai cai	9
+婆姨	po yi	14
+悄班子些	qiao ban zi xie	1
+悄悄的	qiao qiao de	78
+清凉山	qing liang shan	88
+求眉鼠眼	qiu mei shu yan	10
+求脑蛋子	qiu nao dan zi	91
+求势蓝	qiu shi lan	68
+求势子	qiu shi zi	62
+球炸二五	qiu zha er wu	3
+日把川	ri ba chuan	32
+日毛个喘	ri mao ge chuan	16
+日眼	ri yan	54
+骚亲	sao qin	59
+涩皮	se pi	44
+杀革	sha ge	23
+拾掇	shi duo	13
+失笑	shi xiao	96
+拴整	shuan zheng	25
+似达	si da	65
+酸眉流眼	suan mei liu yan	61
+碎子	sui zi	34
+孙子差	sun zi cha	94
+太熬蓝	tai ao lan	98
+太猛蓝	tai meng lan	99
+学谎	xue huang	17
+亚来黑老	ya lai hei lao	50
+亚圣	ya sheng	103
+佯打各思	yang da ge si	90
+洋洋务务	yang yang wu wu	55
+洋芋叉叉	yang yu cha cha	87
+夜天	ye tian	51
+油馍馍	you mo mo	80
+杂了	za le	77
+展趟	zhan tang	45
+折夺	zhe duo	11
+肿货	zhong huo	40
+中心街	zhong xin jie	83
+子长煎饼	zi chang jian bing	79
+做甚了	zuo shen le	37

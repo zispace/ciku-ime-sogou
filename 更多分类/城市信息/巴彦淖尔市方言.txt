@@ -1,0 +1,66 @@
+# 词库名称: 巴彦淖尔市 方言
+# 词库分类: 内蒙古
+# 词库描述: 巴彦淖尔市(临河) 方言 收录近100条常用词组
+# 词条样例: 圪蹴、嚓丫圪针、糖货、糖米姓野、瓷瘤子、谁节
+# 解析词数: 59
+# 解析异常: 0
+
+半前上	ban qian shang	56
+奔儿喽	ben er lou	35
+逼兜	bi dou	16
+逼兜游子	bi dou you zi	17
+脖经	bo jing	55
+不待要	bu dai yao	23
+不进眼	bu jin yan	43
+嚓丫圪针	cha ya ge zhen	53
+瓷怪子	ci guai zi	49
+瓷瘤子	ci liu zi	48
+瓷万万	ci wan wan	47
+瓷眼龙王	ci yan long wang	46
+搓火	cuo huo	20
+但求四	dan qiu si	19
+滴溜	di liu	7
+二半砍球	er ban kan qiu	54
+二老板	er lao ban	38
+妨祖	fang zu	22
+各产	ge chan	2
+各出打蛋	ge chu da dan	32
+各次	ge ci	3
+圪蹴	ge cu	59
+各蛋	ge dan	28
+各丁六蛋	ge ding liu dan	31
+各老	ge lao	27
+各料	ge liao	33
+各留	ge liu	30
+各膝盖	ge xi gai	34
+各影	ge ying	26
+滚球开哇	gun qiu kai wa	40
+灰各跑	hui ge pao	29
+节的	jie de	45
+结克子	jie ke zi	12
+砍货	kan huo	50
+坷梁	ke liang	24
+亮红晌喔	liang hong shang wo	57
+麻球烦	ma qiu fan	15
+冒了哇	mao le wa	8
+髦一髦	mao yi mao	18
+难活	nan huo	21
+闹不机密	nao bu ji mi	11
+尿戏	niao xi	39
+悄悄介哇	qiao qiao jie wa	25
+晌喔	shang wo	58
+谁节	shui jie	42
+四眼麻林	si yan ma lin	44
+糖货	tang huo	52
+糖米姓野	tang mi xing ye	51
+我结	wo jie	41
+袭人	xi ren	14
+一各蛋	yi ge dan	36
+胰合	yi he	9
+一货	yi huo	37
+胰子	yi zi	10
+咋接来了	za jie lai le	4
+咋也四	za ye si	13
+涨吧	zhang ba	1
+做害	zuo hai	6
+做害了	zuo hai le	5

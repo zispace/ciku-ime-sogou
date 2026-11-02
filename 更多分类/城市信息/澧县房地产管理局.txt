@@ -1,0 +1,61 @@
+# 词库名称: 澧县房地产管理局
+# 词库分类: 湖南
+# 词库描述: 澧县房管局常用地址和人名
+# 词条样例: 垱市所、甘溪所、乔家河所、郑承伦、胡圣海、周泽艳
+# 解析词数: 54
+# 解析异常: 0
+
+财富广场	cai fu guang chang	30
+垱市所	dang shi suo	53
+甘溪所	gan xi suo	51
+龚德太	gong de tai	8
+国际现代城	guo ji xian dai cheng	7
+胡圣海	hu sheng hai	45
+胡圣喜	hu sheng xi	18
+华夏名都	hua xia ming du	1
+金都华府	jin du hua fu	29
+锦华苑	jin hua yuan	33
+锦林苑	jin lin yuan	34
+锦绣玫瑰园	jin xiu mei gui yuan	32
+景阳嘉园	jing yang jia yuan	27
+李平生	li ping sheng	23
+澧县房地产管理局	li xian fang di chan guan li ju	54
+梁捷	liang jie	20
+刘连斌	liu lian bin	39
+刘少平	liu shao ping	37
+刘勇	liu yong	44
+罗德勤	luo de qin	11
+罗德政	luo de zheng	10
+码头铺所	ma tou pu suo	50
+梦溪所	meng xi suo	47
+农业大市场	nong ye da shi chang	35
+农资大市场	nong zi da shi chang	5
+农资商城	nong zi shang cheng	4
+乔家河所	qiao jia he suo	48
+荣海清	rong hai qing	22
+商贸大市场	shang mao da shi chang	28
+盛世新天地	sheng shi xin tian di	31
+孙昌梅	sun chang mei	41
+陶志华	tao zhi hua	40
+天源美景	tian yuan mei jing	36
+王长庆	wang chang qing	17
+王家厂所	wang jia chang suo	52
+王兰	wang lan	38
+王绍先	wang shao xian	43
+汪洋	wang yang	14
+吴湘芝	wu xiang zhi	9
+肖邦然	xiao bang ran	12
+小渡口所	xiao du kou suo	49
+新华大厦	xin hua da sha	2
+熊云清	xiong yun qing	15
+徐宗生	xu zong sheng	24
+学府华庭	xue fu hua ting	26
+薛小红	xue xiao hong	19
+阳光明居	yang guang ming ju	3
+姚明铎	yao ming duo	25
+银谷国际	yin gu guo ji	6
+张宪银	zhang xian yin	21
+张业祥	zhang ye xiang	16
+郑承伦	zheng cheng lun	46
+周用情	zhou yong qing	13
+周泽艳	zhou ze yan	42

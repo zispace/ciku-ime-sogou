@@ -1,0 +1,74 @@
+# 词库名称: 淮北方言
+# 词库分类: 安徽
+# 词库描述: 淮北濉溪的方言
+# 词条样例: 破小子、硬眼子头、拧劲头、晚黑来、月黑头
+# 解析词数: 67
+# 解析异常: 0
+
+摆使	bai shi	25
+扳掉	ban diao	15
+半拉橛子	ban la jue zi	59
+板正	ban zheng	13
+傍晌午	bang shang wu	48
+扁嘴	bian zui	32
+鳖虎子	bie hu zi	37
+不失闲儿	bu shi xian er	9
+草鸡	cao ji	31
+刺挠	ci nao	17
+大伯哥	da bo ge	62
+第天	di tian	43
+嗲拉	dia la	24
+蝶拉子	die la zi	35
+伏郎	fu lang	34
+搁把得	ge ba de	2
+搁哪喝的	ge na he de	67
+胳拭	ge shi	21
+寡汉条	gua han tiao	61
+观观蜓	guan guan ting	38
+后儿个	hou er ge	44
+火不燎辣	huo bu liao la	5
+今儿个	jin er ge	46
+撅拱	jue gong	8
+橛人	jue ren	16
+砍头螂	kan tou lang	36
+壳篓	ke lou	30
+坷腾八洼	ke teng ba wa	1
+吭哧赖歪	keng chi lai wai	3
+老末把	lao mo ba	26
+冷子	leng zi	40
+利朗	li lang	12
+迷娄	mi lou	18
+明儿个	ming er ge	45
+磨牙	mo ya	20
+年时	nian shi	42
+拧劲头	ning jin tou	56
+破小子	po xiao zi	60
+前几个	qian ji ge	49
+清起来	qing qi lai	50
+晌午顶	shang wu ding	51
+生坯子	sheng pi zi	55
+甜不索的	tian bu suo de	6
+突突叫	tu tu jiao	14
+外姥娘	wai lao niang	63
+外老爷	wai lao ye	64
+晚达	wan da	66
+晚黑来	wan hei lai	53
+晚娘	wan niang	65
+往天	wang tian	28
+屋老牛	wu lao niu	33
+吸娄呼哧	xi lou hu chi	4
+鲜灵	xian ling	11
+小妮子	xiao ni zi	58
+蝎虎子	xie hu zi	39
+牙狗	ya gou	29
+洋乎	yang hu	10
+样样	yang yang	19
+腋里巴脏	ye li ba zang	7
+硬眼子头	ying yan zi tou	57
+月黑头	yue hei tou	52
+月姥娘	yue lao niang	54
+贼星	zei xing	41
+咋呼	zha hu	23
+这来	zhei lai	27
+昨儿个	zuo er ge	47
+作祟	zuo sui	22

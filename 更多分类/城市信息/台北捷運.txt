@@ -1,0 +1,228 @@
+# 词库名称: 台北捷運\
+# 词库分类: 道路交通地名
+# 词库描述: 台北捷運\站名
+# 词条样例: 台灣桃園國際機場捷運、台北捷運、台灣高速鐵路、橘線、小碧潭支線、新北投支線
+# 解析词数: 221
+# 解析异常: 0
+
+板南線	ban nan xian	77
+板橋	ban qiao	61
+板橋線	ban qiao xian	75
+板新	ban xin	15
+寶斗厝	bao dou cuo	9
+褒子寮	bao zi liao	20
+北環段	bei huan duan	50
+北門	bei men	91
+北投	bei tou	157
+北投空中纜車	bei tou kong zhong lan ju	209
+碧湖公園	bi hu gong yuan	187
+濱江國中	bin jiang guo zhong	31
+菜寮	cai liao	113
+大安	da an	175
+大安森林公園	da an sen lin gong yuan	140
+大湖公園	da hu gong yuan	190
+大坪林	da ping lin	83
+大橋國小	da qiao guo xiao	109
+大橋頭	da qiao tou	110
+大直	da zhi	181
+丹鳳	dan feng	121
+淡水	dan shui	163
+淡水線	dan shui xian	166
+德明科大	de ming ke da	184
+得和	dei he	46
+頂東勢	ding dong shi	41
+頂埔	ding pu	54
+頂溪	ding xi	101
+東湖	dong hu	192
+東環段	dong huan duan	51
+東門	dong men	141
+動物園	dong wu yuan	167
+分子尾	fen zi wei	22
+輔大	fu da	120
+福德洋	fu de yang	27
+福和	fu he	45
+復興崗	fu xing gang	158
+府中	fu zhong	60
+港墘	gang qian	186
+公館	gong guan	87
+工商展覽中心	gong shang zhan lan zhong xin	19
+紅樹林	gong shu lin	162
+紅線	gong xian	214
+溝子口	gou zi kou	7
+故宮	gu gong	30
+古亭	gu ting	102
+關渡	guan du	160
+國父紀念館	guo fu ji nian guan	67
+海山	hai shan	57
+河濱高中	he bin gao zhong	37
+後山埤	hou shan pi	71
+葫洲	hu zhou	191
+華中橋	hua zhong qiao	12
+環狀線	huan zhuang xian	53
+黃線	huang xian	216
+迴龍	hui long	123
+監理處	jian li chu	40
+劍南路	jian nan lu	183
+劍潭	jian tan	149
+江子翠	jiang zi cui	63
+景安	jing an	99
+景美	jing mei	84
+景平	jing ping	11
+舊里族	jiu li zu	38
+橘線	ju xian	213
+考試院	kao shi yuan	6
+科技大樓	ke ji da lou	174
+空中大學	kong zhong da xue	127
+昆陽	kun yang	72
+藍海線	lan hai xian	208
+藍線	lan xian	217
+麟光	lin guang	172
+林家花園	lin jia hua yuan	59
+林子口	lin zi kou	29
+六張犁	liu zhang li	173
+龍安陂	long an bei	44
+龍山寺	long shan si	64
+蘆洲	lu zhou	130
+蘆洲李宅	lu zhou li zhai	129
+蘆洲線	lu zhou xian	133
+綠山線	lv shan xian	207
+綠線	lv xian	215
+馬明潭	ma ming tan	5
+貓空纜車	mao kong lan ju	210
+美麗華	mei li hua	182
+民權西路	min quan xi lu	147
+民生汐止線	min sheng xi zhi xian	202
+明德	ming de	152
+木南公園	mu nan gong yuan	3
+木柵	mu zha	168
+木柵國小	mu zha guo xiao	2
+木柵新站	mu zha xin zhan	4
+南北線	nan bei xian	52
+南港	nan gang	73
+南港軟體園區	nan gang ruan ti yuan qu	193
+南港線	nan gang xian	76
+南港展覽館	nan gang zhan lan guan	194
+南環段	nan huan duan	48
+南京復興	nan jing fu xing	177
+南京三民	nan jing san min	93
+南勢角	nan shi jiao	98
+內湖	nei hu	189
+內湖線	nei hu xian	196
+唭哩岸	qi li an	155
+奇岩	qi yan	156
+七張	qi zhang	82
+橋和	qiao he	13
+晴光商圈	qing guang shang quan	107
+榮總	rong zong	153
+瑞光	rui guang	34
+三重	san chong	114
+三重國小	san chong guo xiao	124
+三和國中	san he guo zhong	125
+三民高中	san min gao zhong	128
+三民國中	san min guo zhong	35
+三鶯線	san ying xian	206
+三張犁	san zhang li	42
+善導寺	shan dao si	65
+社子	she zi	25
+社子東西線	she zi dong xi xian	203
+深坑線	shen keng xian	211
+實踐大學	shi jian da xue	180
+士林	shi lin	150
+士林區公所	shi lin qu gong suo	26
+石牌	shi pai	154
+十四張	shi si zhang	10
+市政府	shi zheng fu	68
+雙連	shuang lian	146
+雙溪公園	shuang xi gong yuan	28
+松江南京	song jiang nan jing	105
+松山	song shan	94
+松山機場	song shan ji chang	179
+松山線	song shan xian	95
+台北捷運	tai bei jie yun	220
+台北車站	tai bei ju zhan	144
+台北科大	tai bei ke da	103
+台北橋	tai bei qiao	111
+台北世貿	tai bei shi mao	138
+臺北小巨蛋	tai bei xiao ju dan	92
+臺北醫院	tai bei yi yuan	116
+台大醫院	tai da yi yuan	143
+台電大樓	tai dian da lou	88
+台灣大學	tai wan da xue	86
+台灣高速鐵路	tai wan gao su tie lu	218
+台灣桃園國際機場捷運	tai wan tao yuan guo ji ji chang jie yun	221
+台灣鐵路管理局縱貫線	tai wan tie lu guan li ju zong guan xian	219
+桃園捷運機場線	tao yuan jie yun ji chang xian	198
+桃園捷運棕線	tao yuan jie yun zong xian	199
+頭前庄	tou qian zhuang	117
+土城	tu cheng	56
+土城線	tu cheng xian	74
+萬大樹林線	wan da shu lin xian	201
+萬芳社區	wan fang she qu	169
+萬芳醫院	wan fang yi yuan	170
+萬隆	wan long	85
+文德	wen de	188
+文湖線	wen hu xian	197
+文山線	wen shan xian	195
+五分埔商圈	wu fen pu shang quan	70
+五股泰山線	wu gu tai shan xian	200
+五華國小	wu hua guo xiao	23
+西湖	xi hu	185
+西環段	xi huan duan	49
+西門	xi men	90
+西松	xi song	39
+下塔悠	xia ta you	32
+下灣子	xia wan zi	36
+先嗇宮	xian se gong	115
+象山	xiang shan	137
+小碧潭	xiao bi tan	79
+小碧潭支線	xiao bi tan zhi xian	205
+小南門	xiao nan men	89
+小南門線	xiao nan men xian	96
+新北產業園區	xin bei chan ye yuan qu	18
+新北巿立醫院	xin bei fu li yi yuan	112
+新北投	xin bei tou	164
+新北投支線	xin bei tou zhi xian	204
+新店	xin dian	80
+新店高中	xin dian gao zhong	78
+新店區公所	xin dian qu gong suo	81
+新店線	xin dian xian	97
+辛亥	xin hai	171
+新埔	xin pu	62
+新埔民生	xin pu min sheng	16
+信義安和	xin yi an he	139
+信義松德	xin yi song de	136
+信義線	xin yi xian	165
+新莊	xin zhuang	119
+新莊廟街	xin zhuang miao jie	118
+新莊線	xin zhuang xian	132
+幸福	xing fu	17
+行天宮	xing tian gong	106
+秀朗橋	xiu lang qiao	47
+徐匯中學	xu hui zhong xue	126
+亞東醫院	ya dong yi yuan	58
+永安市場	yong an shi chang	100
+永春	yong chun	69
+永寧	yong ning	55
+遠東工業區	yuan dong gong ye qu	8
+圓山	yuan shan	148
+樂生	yue sheng	122
+政大	zheng da	1
+智慧財產局	zhi hui cai chan ju	43
+芝山	zhi shan	151
+中和線	zhong he xian	131
+中和新蘆線	zhong he xin lu xian	134
+中路	zhong lu	21
+中坡	zhong po	135
+中山	zhong shan	145
+中山國小	zhong shan guo xiao	108
+中山國中	zhong shan guo zhong	178
+忠孝敦化	zhong xiao dun hua	66
+忠孝復興	zhong xiao fu xing	176
+忠孝新生	zhong xiao xin sheng	104
+重陽橋	zhong yang qiao	24
+忠義	zhong yi	159
+中原	zhong yuan	14
+中正紀念堂	zhong zheng ji nian tang	142
+洲子	zhou zi	33
+竹圍	zhu wei	161
+棕線	zong xian	212

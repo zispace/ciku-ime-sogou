@@ -1,0 +1,98 @@
+# 词库名称: 湛江话词典
+# 词库分类: 广东
+# 词库描述: 湛江白话词典，个人记录常用词
+# 词条样例: 综合市场、造船厂、猪头庵、癫癫憨憨、海湾大桥、无系啪
+# 解析词数: 91
+# 解析异常: 0
+
+艾怡荔枝黎	ai yi li zhi li	14
+白鼻仔	bai bi zi	38
+白萝波罗蜜黎	bai luo bo luo mi li	11
+白捻佬	bai nian lao	39
+背脊	bei ji	47
+鼻哥窿	bi ge long	52
+膊头	bo tou	50
+菜头哺萝卜干黎	cai tou bu luo bo gan li	9
+参糖芒果黎	can tang mang guo li	13
+餐纸	can zhi	57
+嘈哄哄	cao hong hong	72
+尺强壮黎	chi qiang zhuang li	18
+痴头檬	chi tou meng	30
+臭辣辣臭烘烘黎	chou la la chou hong hong li	6
+大肶	da pi	45
+弟头	di tou	25
+癫癫憨憨	dian dian han han	82
+笃背脊	du bei ji	46
+墩墩迟钝黎	dun dun chi dun li	17
+翻来嗲	fan lai dia	90
+番薯头	fan shu tou	40
+飞鼠	fei shu	32
+粪机	fen ji	60
+狗须猴子黎	gou xu hou zi li	3
+怪穷黎	guai qiong li	19
+鬼打	gui da	69
+海湾大桥	hai wan da qiao	77
+憨鸠	han jiu	83
+假到死	jia dao si	78
+脚踭	jiao zheng	43
+妗母	jin mu	27
+嗑唛街	ke ma jie	75
+口抹抹	kou mo mo	51
+了子菠萝黎	le zi bo luo li	10
+雷公狗	lei gong gou	35
+哩啰猫蝉黎	li luo mao chan li	1
+瞭讨厌黎	liao tao yan li	21
+獠牙蜘蛛黎	liao ya zhi zhu li	4
+龙艾龙眼黎	long ai long yan li	12
+麻登仔	ma deng zi	76
+蚂螂狂	ma lang kuang	37
+卯丑黎	mao chou li	20
+妹屎	mei shi	26
+闹人	nao ren	64
+啪腕蜻蜓黎	pa wan qing ting li	2
+戚鬼宾	qi gui bin	70
+擒罗	qin luo	33
+青盲瞎黎	qing mang xia li	8
+散纸	san zhi	67
+傻嗲咩	sha dia mie	41
+晒气	shai qi	65
+上高	shang gao	24
+生狗针	sheng gou zhen	59
+匙羹	shi geng	58
+虱乸	shi na	31
+手踭	shou zheng	49
+死食	si shi	61
+死野	si ye	79
+蒜狗	suan gou	22
+特登	te deng	63
+头毛	tou mao	56
+托手踭	tuo shou zheng	48
+外父老	wai fu lao	29
+外母乸	wai mu na	28
+猥琐佬	wei suo lao	81
+无捞你撩	wu lao ni liao	71
+无使	wu shi	86
+无系	wu xi	91
+无系啪	wu xi pa	87
+无要	wu yao	84
+无有	wu you	85
+系嘛	xi ma	89
+细肶	xi pi	44
+噏西游	xi xi you	68
+下低	xia di	23
+香殿殿香喷喷黎	xiang dian dian xiang pen pen li	7
+相争吵架黎	xiang zheng chao jia li	15
+眼眉毛	yan mei mao	55
+眼擎擎	yan qing qing	53
+盐蛇	yan she	34
+眼眨眨	yan zha zha	54
+有病系嘛	you bing xi ma	42
+雨神苍蝇黎	yu shen cang ying li	5
+怨气生气黎	yuan qi sheng qi li	16
+造船厂	zao chuan chang	73
+桢谢	zhen xie	36
+争交	zheng jiao	66
+知道嗲	zhi dao dia	88
+猪头庵	zhu tou an	80
+专登	zhuan deng	62
+综合市场	zong he shi chang	74

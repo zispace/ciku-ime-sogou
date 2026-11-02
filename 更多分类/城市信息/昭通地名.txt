@@ -1,0 +1,99 @@
+# 词库名称: 昭通地名
+# 词库分类: 云南
+# 词库描述: 云南昭通的地名，包含大部分街道名称
+# 词条样例: 崇义街、文渊街、通江路、东升街、旧圃镇
+# 解析词数: 92
+# 解析异常: 0
+
+爱民路	ai min lu	83
+北菜园	bei cai yuan	59
+北顺城	bei shun cheng	41
+北闸镇	bei zha zhen	21
+北正街	bei zheng jie	55
+笔山办事处	bi shan ban shi chu	15
+蚕豆街	can dou jie	70
+长青路	chang qing lu	17
+晨曦路	chen xi lu	13
+崇义街	chong yi jie	89
+茨院乡	ci yuan xiang	49
+翠屏巷	cui ping xiang	9
+大关县	da guan xian	48
+大龙洞	da long dong	2
+东后街	dong hou jie	24
+东后新村	dong hou xin cun	25
+东升街	dong sheng jie	76
+东正街	dong zheng jie	23
+陡街	dou jie	90
+凤凰街道办事处	feng huang jie dao ban shi chu	36
+凤霞路	feng xia lu	20
+枫园巷	feng yuan xiang	81
+巩固街	gong gu jie	82
+公园里	gong yuan li	43
+海楼路	hai lou lu	68
+和兴街	he xing jie	18
+恒邦	heng bang	80
+宏发小区	hong fa xiao qu	62
+怀远街	huai yuan jie	92
+环城北路	huan cheng bei lu	50
+环城东路	huan cheng dong lu	53
+环城南路	huan cheng nan lu	52
+环城西路	huan cheng xi lu	51
+黄莲河	huang lian he	1
+佳园小区	jia yuan xiao qu	63
+建国街	jian guo jie	26
+建设北街	jian she bei jie	87
+建设南路	jian she nan lu	84
+教师小区	jiao shi xiao qu	64
+景风水库	jing feng shui ku	3
+景新镇	jing xin zhen	8
+旧圃镇	jiu pu zhen	75
+康庄上居	kang zhuang shang ju	61
+龙泉街道办事处	long quan jie dao ban shi chu	35
+龙泉路	long quan lu	28
+洛泽河	luo ze he	10
+南菜园	nan cai yuan	58
+南大街	nan da jie	40
+南顺城	nan shun cheng	42
+牛角湾	niu jiao wan	44
+农机公司	nong ji gong si	72
+启文街	qi wen jie	86
+侨通小区	qiao tong xiao qu	6
+青年路	qing nian lu	79
+人民西路	ren min xi lu	46
+三角地	san jiao di	5
+市委北院	shi wei bei yuan	69
+守望乡	shou wang xiang	57
+水井湾	shui jing wan	56
+苏家院乡	su jia yuan xiang	30
+通江路	tong jiang lu	78
+土城乡	tu cheng xiang	19
+团结路	tuan jie lu	66
+碗厂乡	wan chang xiang	11
+碗西路	wan xi lu	12
+文昌街	wen chang jie	54
+文化街	wen hua jie	29
+文屏镇	wen ping zhen	22
+文渊街	wen yuan jie	85
+乌峰镇	wu feng zhen	60
+西街	xi jie	91
+溪洛渡	xi luo du	38
+向家坝	xiang jia ba	39
+新华镇	xin hua zhen	88
+学庄路	xue zhuang lu	74
+烟厂家属北区	yan chang jia shu bei qu	32
+烟厂家属南区	yan chang jia shu nan qu	33
+医卫路	yi wei lu	27
+永安街	yong an jie	34
+永清街	yong qing jie	7
+渔洞水库	yu dong shui ku	4
+玉泉路	yu quan lu	45
+元宝路	yuan bao lu	16
+园丁小区	yuan ding xiao qu	65
+园门街	yuan men jie	14
+悦乐镇	yue le zhen	47
+云兴街	yun xing jie	71
+昭电环北二小区	zhao dian huan bei er xiao qu	31
+昭阳大道	zhao yang da dao	37
+昭阳路	zhao yang lu	77
+昭苑小区	zhao yuan xiao qu	67
+政府大院	zheng fu da yuan	73

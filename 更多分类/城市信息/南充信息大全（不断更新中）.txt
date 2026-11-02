@@ -1,0 +1,183 @@
+# 词库名称: 南充信息大全（不断更新中）
+# 词库分类: 行政区划地名
+# 词库描述: 本人是地道的南充人，希望在输入和南充相关的信息是比较顺手，可是看了一下搜狗的词库，条目太少了，不够用。所以我决定自己来建个词库，希望对南充人以及其他需要输入南充相关信息的人有一些帮助。当然，我的工作刚刚起步，而南充的相关信息又比较多，所以更新时间就会时长时短，还请各位谅解。
+# 词条样例: 东南街道、和平路街道、北城街道、仪陇县、嘉陵区、芦溪镇
+# 解析词数: 176
+# 解析异常: 0
+
+安福镇	an fu zhen	127
+安平镇	an ping zhen	132
+白家乡	bai jia xiang	111
+白塔街道	bai ta jie dao	91
+白塔中学	bai ta zhong xue	23
+白土坝路	bai tu ba lu	49
+搬罾镇	ban zeng zhen	157
+斑竹乡	ban zhu xiang	67
+北城街道	bei cheng jie dao	167
+北湖	bei hu	58
+北湖路	bei hu lu	51
+步云路	bu yun lu	2
+搽耳镇	cha er zhen	81
+长乐镇	chang le zhen	88
+大北街	da bei jie	43
+大都会	da du hui	30
+大观乡	da guan xiang	109
+大林乡	da lin xiang	140
+大树乡	da shu xiang	98
+大同乡	da tong xiang	103
+大通镇	da tong zhen	133
+大兴街	da xing jie	7
+大兴乡	da xing xiang	116
+灯台乡	deng tai xiang	148
+东观镇	dong guan zhen	87
+东南街道	dong nan jie dao	164
+都京镇	dou jing zhen	74
+梵殿乡	fan dian xiang	147
+飞虹桥	fei hong qiao	1
+凤凰乡	feng huang xiang	61
+凤山乡	feng shan xiang	149
+涪江路	fu jiang lu	29
+高坪区	gao ping qu	174
+共兴镇	gong xing zhen	153
+鼓楼山	gu lou shan	3
+桂花乡	gui hua xiang	146
+果山公园	guo shan gong yuan	55
+好又多	hao you duo	32
+和平路街道	he ping lu jie dao	163
+和平乡	he ping xiang	93
+河西乡	he xi xiang	97
+红卫兵花园	hong wei bing hua yuan	53
+华凤初级中学	hua feng chu ji zhong xue	24
+华凤一小	hua feng yi xiao	25
+华凤镇	hua feng zhen	160
+滑滩河	hua tan he	18
+华兴乡	hua xing xiang	104
+花园乡	hua yuan xiang	100
+黄溪乡	huang xi xiang	72
+惠丰超市	hui feng chao shi	21
+辉景乡	hui jing xiang	141
+会龙镇	hui long zhen	75
+火花镇	huo hua zhen	139
+吉安镇	ji an zhen	128
+集凤镇	ji feng zhen	126
+积善乡	ji shan xiang	105
+嘉陵江大桥	jia ling jiang da qiao	28
+嘉陵南高	jia ling nan gao	22
+嘉陵区	jia ling qu	175
+江陵镇	jiang ling zhen	84
+金宝镇	jin bao zhen	138
+金凤镇	jin feng zhen	131
+浸水乡	jin shui xiang	71
+金台镇	jin tai zhen	154
+金鱼岭街道	jin yu ling jie dao	39
+敬老院	jing lao yuan	8
+荆溪镇	jing xi zhen	152
+巨石乡	ju shi xiang	92
+阆中市	lang zhong shi	173
+老君镇	lao jun zhen	80
+里坝镇	li ba zhen	137
+李渡镇	li du zhen	129
+李家镇	li jia zhen	159
+礼乐乡	li yue xiang	117
+莲池路	lian chi lu	45
+临江乡	lin jiang xiang	94
+龙池乡	long chi xiang	101
+龙桂乡	long gui xiang	142
+龙岭镇	long ling zhen	124
+龙门镇	long men zhen	89
+龙蟠镇	long pan zhen	136
+龙泉镇	long quan zhen	119
+隆兴乡	long xing xiang	69
+芦溪镇	lu xi zhen	158
+螺溪镇	luo xi zhen	76
+马家乡	ma jia xiang	65
+模范街	mo fan jie	42
+木老	mu lao	17
+木老乡	mu lao xiang	115
+南部县	nan bu xian	172
+南充一中	nan chong yi zhong	27
+南高	nan gao	26
+南江乡	nan jiang xiang	60
+内小北街	nei xiao bei jie	40
+念慈庵	nian ci an	10
+诺玛特	nuo ma te	33
+蓬安县	peng an xian	169
+桥龙乡	qiao long xiang	102
+青居镇	qing ju zhen	86
+青莲镇	qing lian zhen	77
+青龙山	qing long shan	9
+青松乡	qing song xiang	62
+清溪街道	qing xi jie dao	90
+曲水镇	qu shui zhen	130
+阙家镇	que jia zhen	79
+人民花园	ren min hua yuan	54
+人民南路	ren min nan lu	47
+人民中路	ren min zhong lu	50
+赛丽斯	sai li si	36
+三会镇	san hui zhen	125
+胜观镇	sheng guan zhen	83
+师大路	shi da lu	37
+石圭镇	shi gui zhen	82
+石楼乡	shi lou xiang	99
+世阳镇	shi yang zhen	122
+师院老区	shi yuan lao qu	12
+师院新区	shi yuan xin qu	15
+双店乡	shuang dian xiang	106
+双桂镇	shuang gui zhen	135
+双桥镇	shuang qiao zhen	155
+顺河乡	shun he xiang	150
+顺庆区	shun qing qu	176
+丝厂	si chang	11
+太和乡	tai he xiang	118
+桃园乡	tao yuan xiang	107
+天天乐超市	tian tian le chao shi	20
+天星乡	tian xing xiang	110
+天一花园	tian yi hua yuan	13
+铁兴路	tie xing lu	38
+同仁乡	tong ren xiang	144
+土门乡	tu men xiang	112
+万博	wan bo	34
+万家乡	wan jia xiang	64
+文村街	wen cun jie	5
+文峰镇	wen feng zhen	120
+文化路	wen hua lu	46
+文轩书城	wen xuan shu cheng	52
+舞凤镇	wu feng zhen	161
+五金库	wu jin ku	35
+五星大厦	wu xing da sha	31
+五星花园	wu xing hua yuan	57
+西城街道	xi cheng jie dao	165
+西充县	xi chong xian	168
+西华师范大学	xi hua shi fan da xue	19
+西江河桥	xi jiang he qiao	16
+西山	xi shan	59
+溪头乡	xi tou xiang	63
+西兴镇	xi xing zhen	134
+祥华二区	xiang hua er qu	4
+小龙镇	xiao long zhen	85
+新场乡	xin chang xiang	95
+新复乡	xin fu xiang	145
+新建镇	xin jian zhen	162
+新庙乡	xin miao xiang	108
+鄢家乡	yan jia xiang	68
+晏家镇	yan jia zhen	121
+盐溪乡	yan xi xiang	114
+羊口乡	yang kou xiang	96
+仪凤街	yi feng jie	41
+一立镇	yi li zhen	123
+仪陇县	yi long xian	170
+移山乡	yi shan xiang	113
+义通街	yi tong jie	6
+一中新区	yi zhong xin qu	14
+营山县	ying shan xian	171
+潆溪镇	ying xi zhen	156
+永安镇	yong an zhen	78
+永丰乡	yong feng xiang	143
+喻家乡	yu jia xiang	66
+玉屏公园	yu ping gong yuan	56
+御史乡	yu shi xiang	70
+渔溪乡	yu xi xiang	151
+育英路	yu ying lu	44
+智达路	zhi da lu	48
+中城街道	zhong cheng jie dao	166
+走马乡	zou ma xiang	73

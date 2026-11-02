@@ -1,0 +1,71 @@
+# 词库名称: 陕西宝鸡主要企事业单位
+# 词库分类: 陕西
+# 词库描述: 宝鸡市区和县区的地名。。
+# 词条样例: 宝鸡卷烟厂、宝鸡市商业银行、宝鸡中学、宝鸡石油中学、宝鸡职业技术学院
+# 解析词数: 64
+# 解析异常: 0
+
+白云宾馆	bai yun bin guan	36
+宝成仪表厂	bao cheng yi biao chang	54
+宝福路	bao fu lu	4
+宝鸡叉车厂	bao ji cha che chang	58
+宝鸡大酒店	bao ji da jiu dian	38
+宝鸡东岭集团	bao ji dong ling ji tuan	61
+宝鸡卷烟厂	bao ji juan yan chang	64
+宝鸡凌云机械厂	bao ji ling yun ji xie chang	3
+宝鸡桥梁厂	bao ji qiao liang chang	57
+宝鸡商场	bao ji shang chang	41
+宝鸡市工业学校	bao ji shi gong ye xue xiao	46
+宝鸡市商贸学校	bao ji shi shang mao xue xiao	45
+宝鸡市商业银行	bao ji shi shang ye yin hang	59
+宝鸡市卫生学校	bao ji shi wei sheng xue xiao	47
+宝鸡石油钢管厂	bao ji shi you gang guan chang	60
+宝鸡石油机械厂	bao ji shi you ji xie chang	62
+宝鸡石油机械有限公司	bao ji shi you ji xie you xian gong si	63
+宝鸡石油中学	bao ji shi you zhong xue	50
+宝鸡铁二中	bao ji tie er zhong	32
+宝鸡铁一中	bao ji tie yi zhong	33
+宝鸡文理学院	bao ji wen li xue yuan	52
+宝鸡职业技术学院	bao ji zhi ye ji shu xue yuan	49
+宝鸡中学	bao ji zhong xue	51
+宝平路	bao ping lu	10
+宝商集团	bao shang ji tuan	42
+宝钛集团	bao tai ji tuan	53
+宝中路	bao zhong lu	9
+蔡家坡	cai jia po	1
+长岭集团	chang ling ji tuan	55
+常青路	chang qing lu	6
+陈仓区	chen cang qu	23
+大庆路	da qing lu	8
+东风路	dong feng lu	17
+烽火股份有限公司	feng huo gu fen you xian gong si	56
+凤县	feng xian	27
+凤翔	feng xiang	28
+扶风	fu feng	29
+虢镇	guo zhen	22
+红旗路	hong qi lu	11
+华通商厦	hua tong shang sha	40
+建国路	jian guo lu	13
+金台	jin tai	25
+经二路	jing er lu	18
+经一路	jing yi lu	19
+均利广场	jun li guang chang	39
+麟游	lin you	26
+岐山	qi shan	30
+千阳	qian yang	20
+人民医院	ren min yi yuan	34
+三和学院	san he xue yuan	43
+陕西省电子工业学校	shan xi sheng dian zi gong ye xue xiao	48
+曙光路	shu guang lu	5
+太白	tai bai	2
+太白路	tai bai lu	7
+渭滨	wei bin	24
+渭工路	wei gong lu	14
+西关医院	xi guan yi yuan	35
+西街小学	xi jie xiao xue	31
+县功	xian gong	21
+新建路	xin jian lu	12
+颐和宾馆	yi he bin guan	37
+中北学院	zhong bei xue yuan	44
+中山东路	zhong shan dong lu	16
+中山西路	zhong shan xi lu	15

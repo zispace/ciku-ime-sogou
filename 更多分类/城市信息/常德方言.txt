@@ -1,0 +1,59 @@
+# 词库名称: 常德方言
+# 词库分类: 湖南
+# 词库描述: 常德方言，发扬德语啊
+# 词条样例: 喽喽匠、雕样子、勺儿、曲黑噠、港白話
+# 解析词数: 52
+# 解析异常: 0
+
+不晓得	bu xiao de	23
+不张你哒	bu zhang ni da	28
+邓几吧高	deng ji ba gao	48
+滴滴大大	di di da da	26
+雕样子	diao yang zi	43
+豆里	dou li	4
+躲掐么	duo qia me	42
+噶卵哒	ga luan da	52
+港白話	gang bai hua	38
+搞麽的克	gao mo de ke	30
+高头	gao tou	3
+葛葛	ge ge	2
+跟你港撒	gen ni gang sa	27
+拐打	guai da	24
+拐稀爛哒	guai xi lan da	47
+核宝	he bao	10
+灰滚的	hui gun de	22
+灰滚滴莫卧斗哒	hui gun di mo wo dou da	32
+假格马嘎	jia ge ma ga	46
+检世你捞松滴哪门滴不爽色	jian shi ni lao song di na men di bu shuang se	50
+喀斗	ka dou	11
+康鸡的	kang ji de	14
+癞克马	lai ke ma	20
+懒得拖死蛇七	lan de tuo si she qi	18
+老倌子	lao guan zi	37
+老解	lao jie	7
+老媽子	lao ma zi	36
+领各	ling ge	1
+喽喽匠	lou lou jiang	44
+么抱斗歪七你会豪死克啊	me bao dou wai qi ni hui hao si ke a	45
+那吧唧	na ba ji	49
+哪门的	na men de	25
+脑壳	nao ke	5
+你硬是蠢得窝牛屎	ni ying shi chun de wo niu shi	33
+旁噶	pang ga	19
+批耐	pi nai	51
+瞥来死哒看的我想做佤勒	pie lai si da kan de wo xiang zuo wa le	35
+七饭	qi fan	17
+七芒芒	qi mang mang	41
+曲黑噠	qu hei da	39
+上该	shang gai	16
+勺儿	shao er	40
+水老倌	shui lao guan	15
+掏老倌	tao lao guan	13
+讨痲匹懶闲	tao ma pi lan xian	34
+完俺	wan an	29
+喜核打	xi he da	9
+小衣	xiao yi	21
+叶叶神	ye ye shen	12
+一哈哈	yi ha ha	31
+真朝	zhen chao	8
+撞棒	zhuang bang	6

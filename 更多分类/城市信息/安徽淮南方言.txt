@@ -1,0 +1,81 @@
+# 词库名称: 安徽淮南方言
+# 词库分类: 安徽
+# 词库描述: 最常见的一些方言
+# 词条样例: 杠家、麻灿、可照、恶咽人
+# 解析词数: 74
+# 解析异常: 0
+
+白扳	bai ban	37
+半吊子	ban diao zi	32
+扳钱	ban qian	38
+不管经	bu guan jing	21
+不管台	bu guan tai	57
+不照器	bu zhao qi	58
+逞脸	cheng lian	36
+哧花了吧	chi hua le ba	66
+打吊腰	da diao yao	63
+到尽	dao jin	12
+吊烟	diao yan	64
+恶咽人	e yan ren	56
+耳把子	er ba zi	35
+杠家	gang jia	61
+杠路	gang lu	62
+杠腿	gang tui	60
+个饭	ge fan	20
+搁哪拐子	ge na guai zi	10
+搁咽人	ge yan ren	55
+狗比羊眼	gou bi yang yan	49
+拐的	guai de	3
+管经	guan jing	25
+光不叽凉	guang bu ji liang	4
+过劲	guo jin	52
+好的羊熊样	hao de yang xiong yang	72
+好盏子	hao zhan zi	11
+呵大蛋	he da dan	47
+黑扯	hei che	41
+糇咸	hou xian	31
+胡吊搞	hu diao gao	67
+呼你	hu ni	14
+活毁	huo hui	33
+活靠	huo kao	18
+叽歪	ji wai	42
+叫机	jiao ji	2
+脚趾盖	jiao zhi gai	5
+精头屁	jing tou pi	48
+就地	jiu di	27
+就和	jiu he	13
+掘人	jue ren	45
+看把你倨地	kan ba ni ju di	24
+靠了	kao le	26
+可是的该	ke shi de gai	69
+可照	ke zhao	73
+拉倒吧	la dao ba	19
+拉拉呱	la la gua	7
+老新	lao xin	6
+脸给你恣烂	lian gei ni zi lan	34
+驴熊	lv xiong	22
+麻比	ma bi	46
+嘛比的好	ma bi de hao	71
+麻灿	ma can	68
+马虎熊	ma hu xiong	74
+猫逼吧	mao bi ba	29
+猫吊喽	mao diao lou	53
+你搁哪喝地该	ni ge na he di gai	51
+念你	nian ni	39
+劈脸	pi lian	15
+七叶子	qi ye zi	59
+秋巴	qiu ba	44
+秋鸡	qiu ji	43
+瘸气	que qi	30
+日夜人	ri ye ren	1
+苕道苕道	shao dao shao dao	8
+我的孩来	wo de hai lai	9
+我地孩来	wo di hai lai	16
+细比扣	xi bi kou	50
+腌喳人	yan zha ren	65
+洋唬什么	yang hu shen me	23
+羊熊	yang xiong	28
+耶熊吧	ye xiong ba	17
+一嘴	yi zui	70
+怎么不照地该	zen me bu zhao di gai	40
+遮鼓劲	zhe gu jin	54

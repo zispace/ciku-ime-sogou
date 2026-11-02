@@ -1,0 +1,170 @@
+# 词库名称: 蓝圃学校26班
+# 词库分类: 湖南
+# 词库描述: 嘿嘿……我们的地盘
+# 词条样例: 侄子、李鹏云、吴学、长老、黄四娘、朱平
+# 解析词数: 163
+# 解析异常: 0
+
+阿暴	a bao	102
+阿驴	a lv	47
+阿南	a nan	95
+阿佩	a pei	81
+阿猪	a zhu	149
+阿猪姐姐	a zhu jie jie	148
+班长	ban zhang	104
+暴脑壳	bao nao ke	101
+暴脑阔	bao nao kuo	100
+曾令宇	ceng ling yu	38
+曾雪峰	ceng xue feng	116
+曾耀辉	ceng yao hui	131
+长鸡鸡	chang ji ji	114
+陈长红	chen chang hong	115
+晨晨	chen chen	94
+陈媚	chen mei	80
+陈清清	chen qing qing	34
+陈伟	chen wei	141
+陈胭琪	chen yan qi	105
+成海华	cheng hai hua	75
+成老师	cheng lao shi	74
+宠物	chong wu	117
+春娘	chun niang	85
+翠花	cui hua	152
+大红花	da hong hua	127
+大红姜	da hong jiang	128
+大婶	da shen	151
+戴洪江	dai hong jiang	129
+邓靓	deng liang	39
+东明夫斯基	dong ming fu si ji	60
+恩恩	en en	45
+非洲野猩猩	fei zhou ye xing xing	153
+歌神	ge shen	111
+耗子	hao zi	49
+贺昪	he bian	125
+贺丽群	he li qun	30
+贺升	he sheng	126
+湖哥	hu ge	121
+湖哥哥	hu ge ge	122
+花痴	hua chi	40
+花花	hua hua	146
+黄大仙	huang da xian	119
+黄四娘	huang si niang	156
+黄勇	huang yong	120
+纪律委员	ji lv wei yuan	138
+姐姐	jie jie	139
+驹暴二人组	ju bao er ren zu	99
+娟娟	juan juan	26
+匡可	kuang ke	18
+拉面公主	la mian gong zhu	6
+拉面骑士	la mian qi shi	4
+拉面王子	la mian wang zi	5
+老刘	lao liu	58
+老梦	lao meng	77
+老聂	lao nie	62
+老牛	lao niu	57
+老向	lao xiang	13
+老谢	lao xie	65
+老奕	lao yi	42
+李大头	li da tou	154
+李琳	li lin	41
+李鹏云	li peng yun	157
+梁思彤	liang si tong	8
+廖学士	liao xue shi	28
+刘东明	liu dong ming	61
+刘辉勇	liu hui yong	118
+刘珏艳	liu jue yan	31
+刘老师	liu lao shi	72
+刘梦云	liu meng yun	78
+陆万能	liu wan neng	11
+刘勇	liu yong	59
+刘朝阳	liu zhao yang	73
+卢恩浩	lu en hao	50
+驴头	lv tou	46
+驴子	lv zi	48
+梦梦	meng meng	76
+聂老师	nie lao shi	63
+聂维芳	nie wei fang	37
+聂勇	nie yong	64
+宁老师	ning lao shi	68
+宁孟和	ning meng he	69
+胖子	pang zi	158
+佩佩	pei pei	83
+彭春平	peng chun ping	87
+彭景文	peng jing wen	20
+彭秋皮	peng qiu pi	86
+彭莎	peng sha	15
+彭扬	peng yang	159
+枪可	qiang ke	17
+枪口	qiang kou	16
+清清	qing qing	33
+青蛙	qing wa	109
+群群	qun qun	29
+睿哥	rui ge	136
+死猫	si mao	92
+四娘哥哥	si niang ge ge	155
+田鸡	tian ji	108
+彤彤	tong tong	7
+王八	wang ba	43
+王保长	wang bao zhang	133
+王婧	wang jing	1
+王亮	wang liang	44
+王太保	wang tai bao	132
+王志彪	wang zhi biao	135
+王子	wang zi	107
+伟娘	wei niang	140
+维他命	wei ta ming	36
+维维	wei wei	35
+吴娜	wu na	103
+吴鹏	wu peng	113
+吴学	wu xue	145
+吴永超	wu yong chao	112
+吴志梅	wu zhi mei	22
+香草	xiang cao	90
+向辉华	xiang hui hua	14
+向姐姐	xiang jie jie	12
+小晨	xiao chen	93
+肖洪湖	xiao hong hu	123
+小驹	xiao ju	96
+肖坤南	xiao kun nan	98
+小困难	xiao kun nan	97
+小美	xiao mei	24
+小妹妹	xiao mei mei	79
+小莫	xiao mo	21
+小佩	xiao pei	82
+肖文娟	xiao wen juan	27
+肖霞	xiao xia	110
+潇潇	xiao xiao	143
+潇潇暮雨子规啼	xiao xiao mu yu zi gui ti	142
+肖雄	xiao xiong	32
+肖振兴	xiao zhen xing	144
+谢丹宁	xie dan ning	106
+谢巨凡	xie ju fan	67
+谢老师	xie lao shi	66
+严建初	yan jian chu	163
+阳	yang	88
+杨	yang	23
+杨美	yang mei	25
+羊咩咩	yang mie mie	71
+阳婷	yang ting	91
+阳亚秋	yang ya qiu	89
+杨勇	yang yong	124
+阳原	yang yuan	10
+一把火	yi ba huo	134
+一米一	yi mi yi	3
+依依	yi yi	2
+禹琴	yu qin	56
+原子	yuan zi	9
+张剑波	zhang jian bo	52
+张贱人	zhang jian ren	51
+长老	zhang lao	162
+张睿	zhang rui	137
+朝阳咩咩	zhao yang mie mie	70
+知鸟哥哥	zhi niao ge ge	130
+侄女	zhi nv	19
+侄子	zhi zi	160
+周峰	zhou feng	161
+周建良	zhou jian liang	55
+周佩婷	zhou pei ting	84
+周鹏华	zhou peng hua	147
+朱老师	zhu lao shi	53
+朱平	zhu ping	150
+朱玉琼	zhu yu qiong	54

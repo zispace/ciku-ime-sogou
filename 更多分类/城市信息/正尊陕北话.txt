@@ -1,0 +1,90 @@
+# 词库名称: 正尊陕北话
+# 词库分类: 陕西
+# 词库描述: 陕北话
+# 词条样例: 求脑蛋子、太猛蓝、挥笔、哪可也
+# 解析词数: 83
+# 解析异常: 0
+
+安居	an ju	56
+百米大道	bai mi da dao	57
+板子	ban zi	68
+宝塔山	bao ta shan	80
+擦们	ca men	21
+成松蓝	cheng song lan	45
+吃了么	chi liao me	82
+纯粹	chun cui	48
+道仓	dao cang	16
+倒势	dao shi	8
+都成松蓝	dou cheng song lan	44
+毒子	du zi	24
+多或	duo huo	17
+二道该	er dao gai	76
+二马路	er ma lu	79
+二庄科	er zhuang ke	49
+擀面皮	gan mian pi	81
+高四五	gao si wu	61
+搞笑	gao xiao	1
+咯戳	ge chuo	22
+圪蹴哈	ge cu ha	23
+各囊	ge nang	6
+哈说	ha shuo	47
+害哈勒	hai ha le	77
+憨儿	han er	10
+憨流少势	han liu shao shi	28
+航标	hang biao	2
+好蓝	hao lan	75
+好利来	hao li lai	64
+好事情	hao shi qing	51
+红树林	hong shu lin	3
+后生	hou sheng	72
+挥笔	hui bi	67
+贱货	jian huo	5
+就那么个	jiu na me ge	33
+局劲	ju jing	18
+可儿了	ke er le	35
+拉话	la hua	38
+拉里了	la li le	42
+烂货	lan huo	4
+牢饭	lao fan	50
+驴哈的	lv ha de	14
+马家湾	ma jia wan	59
+没求意思	mei qiu yi si	70
+猛好蓝	meng hao lan	31
+米汤	mi tang	27
+木囊	mu nang	32
+哪可也	na ke ye	83
+难活	nan huo	39
+闹一瓶	nao yi ping	60
+你甘没事么	ni gan mei shi me	11
+你说什嘛	ni shuo shen ma	13
+年似	nian si	41
+爬远远	pa yuan yuan	46
+悄悄的	qiao qiao de	53
+清凉山	qing liang shan	63
+求脑蛋子	qiu nao dan zi	66
+求势蓝	qiu shi lan	43
+求势子	qiu shi zi	37
+日把川	ri ba chuan	7
+日眼	ri yan	29
+骚亲	sao qin	34
+涩皮	se pi	19
+失笑	shi xiao	71
+似达	si da	40
+酸眉流眼	suan mei liu yan	36
+碎子	sui zi	9
+孙子差	sun zi cha	69
+太熬蓝	tai ao lan	73
+太猛蓝	tai meng lan	74
+亚来黑老	ya lai hei lao	25
+亚圣	ya sheng	78
+佯打各思	yang da ge si	65
+洋洋务务	yang yang wu wu	30
+洋芋叉叉	yang yu cha cha	62
+夜天	ye tian	26
+油馍馍	you mo mo	55
+杂了	za le	52
+展趟	zhan tang	20
+肿货	zhong huo	15
+中心街	zhong xin jie	58
+子长煎饼	zi chang jian bing	54
+做甚了	zuo shen le	12

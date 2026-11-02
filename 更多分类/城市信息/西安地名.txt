@@ -1,0 +1,105 @@
+# 词库名称: 西安地名
+# 词库分类: 陕西
+# 词库描述: 西安市地名
+# 词条样例: 西安市、胡家庙、小寨、钟楼、互助路、北稍门
+# 解析词数: 98
+# 解析异常: 0
+
+白庙村	bai miao cun	47
+柏树林	bai shu lin	74
+北关	bei guan	81
+北广济街	bei guang ji jie	28
+碑林博物馆	bei lin bo wu guan	16
+北门	bei men	87
+北稍门	bei shao men	82
+北院门	bei yuan men	6
+长乐路	chang le lu	65
+长缨路	chang ying lu	64
+翠华路	cui hua lu	53
+大差市	da cha shi	75
+大慈恩寺	da ci en si	19
+大皮院	da pi yuan	36
+大雁塔	da yan ta	95
+大雁塔北广场	da yan ta bei guang chang	76
+东高新	dong gao xin	79
+东关	dong guan	38
+东门	dong men	89
+东木头市	dong mu tou shi	71
+东羊市	dong yang shi	73
+端履门	duan lv men	14
+沣镐东路	feng gao dong lu	43
+高新村	gao xin cun	40
+高新路	gao xin lu	48
+高新四路	gao xin si lu	41
+公园北路	gong yuan bei lu	1
+公园南路	gong yuan nan lu	2
+鼓楼	gu lou	92
+广济街	guang ji jie	27
+广仁寺	guang ren si	18
+含光门	han guang men	22
+红缨路	hong ying lu	4
+胡家庙	hu jia miao	97
+互助路	hu zhu lu	85
+回民街	hui min jie	37
+火车站	huo che zhan	62
+鸡市拐	ji shi guai	84
+祭台村	ji tai cun	15
+解放路	jie fang lu	61
+金花路	jin hua lu	67
+经开区	jing kai qu	77
+康复路	kang fu lu	68
+科技二路	ke ji er lu	49
+科技路	ke ji lu	33
+科技一路	ke ji yi lu	50
+龙首村	long shou cun	39
+麻家十字	ma jia shi zi	31
+玫瑰大楼	mei gui da lou	8
+庙后街	miao hou jie	34
+南广济街	nan guang ji jie	29
+南门	nan men	90
+南稍门	nan shao men	86
+南院门	nan yuan men	5
+桥梓口	qiao zi kou	32
+轻工	qing gong	69
+曲江	qu jiang	80
+三府湾	san fu wan	63
+沙井村	sha jing cun	7
+尚爱路	shang ai lu	58
+尚德路	shang de lu	55
+尚俭路	shang jian lu	56
+尚勤路	shang qin lu	57
+省历史博物馆	sheng li shi bo wu guan	17
+太白南路	tai bai nan lu	52
+太乙路	tai yi lu	9
+唐延路	tang yan lu	26
+桃园南路	tao yuan nan lu	42
+甜水井	tian shui jing	3
+团结东路	tuan jie dong lu	44
+团结南路	tuan jie nan lu	13
+伍味十字	wu wei shi zi	30
+五星街	wu xing jie	25
+西安市	xi an shi	98
+西高新	xi gao xin	78
+西工大软件园	xi gong da ruan jian yuan	12
+西门	xi men	88
+西木头市	xi mu tou shi	70
+西稍门	xi shao men	83
+西斜七路	xi xie qi lu	51
+西羊市	xi yang shi	72
+咸宁路	xian ning lu	66
+小北门	xiao bei men	11
+小东门	xiao dong men	10
+小南门	xiao nan men	23
+小皮院	xiao pi yuan	35
+小雁塔	xiao yan ta	94
+小寨	xiao zhai	96
+兴善寺东街	xing shan si dong jie	59
+兴善寺西街	xing shan si xi jie	60
+药王洞	yao wang dong	54
+友谊路	you yi lu	46
+玉祥门	yu xiang men	20
+钟楼	zhong lou	93
+中山门	zhong shan men	24
+竹笆市	zhu ba shi	91
+朱雀大街	zhu que da jie	45
+朱雀门	zhu que men	21

@@ -1,0 +1,78 @@
+# 词库名称: 盐城方言全集
+# 词库分类: 江苏
+# 词库描述: 盐城现在是江苏面积最大的一个地级市,人口居全省第二.整个盐城的地图,外形很象一个瓢,所以,有时人们又把盐城称为瓢城.因为地势狭长,从最北端到最南端,有近二百公里,所以,各市县方言相差极大,以后大家听说同是盐城人,但讲话却听不懂,大家也不要感到奇怪. 总体来说,盐城方言属于江淮次方言
+# 词条样例: 恩们、亲妈妈、刻地头、雪滑、嚼蛆、毛池缸
+# 解析词数: 71
+# 解析异常: 0
+
+凹膀劲	ao bang jin	14
+迟个	chi ge	24
+充军	chong jun	64
+聪等	cong deng	65
+等哈子	deng ha zi	28
+叼巴	diao ba	19
+恩们	en men	69
+嗯哪	en na	35
+翻嫌	fan xian	62
+嘎来	ga lai	30
+旮里	ga li	33
+嘎去	ga qu	31
+该个	gai ge	27
+乖乖龙地洞	guai guai long di dong	68
+闺娘	gui niang	21
+锅屋	guo wu	34
+厚墩墩	hou dun dun	50
+候饭	hou fan	51
+后个	hou ge	25
+后座子	hou zuo zi	52
+忽里忽杜	hu li hu du	49
+煳烧饼	hu shao bing	48
+花擦擦	hua ca ca	47
+滑滴滴	hua di di	45
+滑头子	hua tou zi	44
+滑子	hua zi	46
+欢喜	huan xi	43
+会东	hui dong	42
+活鬼	huo gui	2
+活嚼大头蛆	huo jiao da tou qu	40
+活嚼蛆	huo jiao qu	41
+活作揖	huo zuo yi	39
+假摸辣鬼	jia mo la gui	63
+嫁钱	jia qian	29
+降么降	jiang me jiang	6
+嚼蛆	jiao qu	56
+颈杠	jing gang	8
+绝色	jue se	12
+刻地头	ke di tou	60
+苦咸	ku xian	9
+拦为拦为	lan wei lan wei	16
+老卵	lao luan	22
+妈比的	ma bi de	1
+毛池缸	mao chi gang	54
+么事	me shi	4
+霉个	mei ge	26
+哪外	na wai	18
+螃海	pang hai	15
+婆娘	po niang	7
+恰觉	qia jue	58
+亲妈妈	qin ma ma	66
+傻里郭鸡	sha li guo ji	20
+伤良心	shang liang xin	17
+什呢哟	shen ne yo	32
+死色道	si se dao	13
+死色样子	si se yang zi	3
+忑场子	te chang zi	38
+团子	tuan zi	37
+拖罗	tuo luo	67
+窝屎	wo shi	53
+侠子	xia zi	70
+闲三拐四	xian san guai si	11
+小耸	xiao song	23
+小伢子	xiao ya zi	71
+雪滑	xue hua	57
+雪甜	xue tian	10
+呀须	ya xu	55
+盐碎	yan sui	59
+羊蜡子	yang la zi	61
+咋个	za ge	5
+做呢	zuo ne	36

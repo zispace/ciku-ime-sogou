@@ -1,0 +1,108 @@
+# 词库名称: 呼和浩特方言常用词汇
+# 词库分类: 方言
+# 词库描述: 呼和浩特,坐落于祖国北疆。拥有悠久的历史文化底蕴和秀美的自然景观,不失塞上明珠的美名。作为内蒙古自治区的首府驻地,人民日常生活交流以使用普通话为主,但不时掺杂一些地方词汇与口音。这使得呼市人民之间交流沟通,变得更加亲切,情感传达更为准确。本词库,特整理了呼市人民日常生活中常用的方言词汇,方便各位呼和浩特的朋友进行更加顺畅与愉快的沟通。如有何意见,建议或补充,欢迎E-mail与我联系,以进行补充或修改。
+# 词条样例: 不待要、作甚、圪铲、圪捣、圪料、圪嗒
+# 解析词数: 101
+# 解析异常: 0
+
+奔儿喽	ben er lou	33
+屄兜油子	bi dou you zi	15
+憋屈	bie qu	76
+不待要	bu dai yao	101
+不净眼	bu jing yan	21
+卜榔	bu lang	57
+不鸟	bu niao	51
+藏老煤	cang lao mei	22
+瞅摸	chou mo	58
+杵倒	chu dao	72
+杵溜	chu liu	77
+搓火	cuo huo	54
+淡求似	dan qiu si	30
+叨喇	dao la	53
+二个蛋	er ge dan	39
+二寡	er gua	61
+二老板	er lao ban	34
+妨祖	fang zu	56
+妨祖疙蛋	fang zu ge dan	40
+割草	ge cao	79
+各蹭	ge ceng	66
+圪铲	ge chan	97
+各抽吧蛋	ge chou ba dan	18
+圪杵	ge chu	89
+圪呲	ge ci	98
+圪嗒	ge da	85
+疙瘩	ge da	82
+圪蛋	ge dan	92
+疙蛋	ge dan	83
+圪捣	ge dao	96
+圪搅	ge jiao	87
+圪纠	ge jiu	84
+圪唠唠	ge lao lao	37
+圪撂	ge liao	91
+圪料	ge liao	90
+圪溜	ge liu	88
+疙泡	ge pao	94
+圪膝盖	ge xi gai	32
+圪影	ge ying	86
+膈应	ge ying	93
+寡屄	gua bi	60
+寡撇	gua pie	62
+寡臊	gua sao	63
+鬼出溜皮	gui chu liu pi	3
+鬼嚼	gui jiao	52
+鬼迷溜眼	gui mi liu yan	4
+和拉拉	he la la	38
+黑老哇	hei lao wa	24
+红麻不溜	hong ma bu liu	8
+后生	hou sheng	81
+胡麻擦	hu ma ca	2
+欢欢儿的	huan huan er de	19
+灰迷处眼	hui mi chu yan	10
+家巴子	jia ba zi	36
+蹶板子	jue ban zi	42
+砍货	kan huo	46
+抗硬	kang ying	48
+坷梁	ke liang	95
+瞌睡马趴	ke shui ma pa	11
+拉干	la gan	69
+烈着了	lie zhe le	31
+挛不成	luan bu cheng	43
+挛成	luan cheng	44
+挛甚	luan shen	99
+麻烦	ma fan	28
+猫两眼	mao liang yan	29
+猫瞭	mao liao	78
+迷杏眼	mi xing yan	1
+乃比个菜	nai bi ge cai	13
+难活	nan huo	55
+闹不机密	nao bu ji mi	16
+呢还是	ne hai shi	23
+能带	neng dai	49
+能带呼处	neng dai hu chu	14
+撇了	pie le	71
+撇面	pie mian	64
+撇灭	pie mie	65
+日哄	ri hong	67
+如何把戏	ru he ba xi	17
+软机个能	ruan ji ge neng	12
+闪深踏浅	shan shen ta qian	5
+省得	sheng de	70
+怂货	song huo	47
+遢儿咪	ta er mi	26
+停停儿的	ting ting er de	20
+头苦	tou ku	45
+偷巧悄	tou qiao qiao	27
+歪三扎楞	wai san zha leng	7
+袭人	xi ren	75
+稀松忑拉	xi song te la	6
+呀呀	ya ya	80
+夜儿个	ye er ge	41
+耶耶	ye ye	68
+一个堵	yi ge du	35
+一嚄	yi huo	50
+胰子	yi zi	73
+咋呀哇	za ya wa	25
+咋也	za ye	74
+栽迷溜眼	zai mi liu yan	9
+整搓	zheng cuo	59
+作甚	zuo shen	100

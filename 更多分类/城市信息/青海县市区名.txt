@@ -1,0 +1,62 @@
+# 词库名称: 青海县市区名
+# 词库分类: 青海
+# 词库描述: 青海的 呵呵
+# 词条样例: 城西区、互助土族自治县、玉树藏族自治州、共和县、杂多县
+# 解析词数: 55
+# 解析异常: 0
+
+班玛县	ban ma xian	8
+城北区	cheng bei qu	19
+城东区	cheng dong qu	51
+称多县	cheng duo xian	7
+城西区	cheng xi qu	50
+城中区	cheng zhong qu	20
+大柴旦	da chai dan	1
+达日县	da ri xian	33
+大通回族土族自治县	da tong hui zu tu zu zi zhi xian	49
+德令哈市	de ling ha shi	26
+都兰县	du lan xian	4
+甘德县	gan de xian	9
+刚察县	gang cha xian	21
+格尔木市	ge er mu shi	27
+共和县	gong he xian	12
+贵德县	gui de xian	39
+贵南县	gui nan xian	38
+果洛藏族自治州	guo luo zang zu zi zhi zhou	36
+海北藏族自治州	hai bei zang zu zi zhi zhou	55
+海东地区	hai dong di qu	48
+海南藏族自治州	hai nan zang zu zi zhi zhou	40
+海西蒙古族藏族自治州	hai xi meng gu zu zang zu zi zhi zhou	28
+海晏县	hai yan xian	53
+河南蒙古族自治县	he nan meng gu zu zi zhi xian	13
+互助土族自治县	hu zhu tu zu zi zhi xian	47
+化隆回族自治县	hua long hui zu zi zhi xian	45
+黄南藏族自治州	huang nan zang zu zi zhi zhou	43
+湟源县	huang yuan xian	18
+湟中县	huang zhong xian	44
+尖扎县	jian zha xian	42
+久治县	jiu zhi xian	35
+乐都县	le du xian	46
+冷湖	leng hu	23
+龙羊峡	long yang xia	2
+玛多县	ma duo xian	10
+玛沁县	ma qin xian	34
+茫崖	mang ya	24
+门源回族自治县	men yuan hui zu zi zhi xian	54
+民和回族土族自治县	min he hui zu tu zu zi zhi xian	16
+囊谦县	nang qian xian	30
+平安县	ping an xian	17
+祁连县	qi lian xian	22
+曲麻莱县	qu ma lai xian	5
+天峻县	tian jun xian	25
+同德县	tong de xian	11
+同仁县	tong ren xian	14
+乌兰县	wu lan xian	3
+西宁	xi ning	52
+兴海县	xing hai xian	37
+循化撒拉族自治县	xun hua sa la zu zi zhi xian	15
+玉树县	yu shu xian	31
+玉树藏族自治州	yu shu zang zu zi zhi zhou	32
+杂多县	za duo xian	6
+泽库县	ze ku xian	41
+治多县	zhi duo xian	29

@@ -1,0 +1,148 @@
+# 词库名称: 福州地名大全
+# 词库分类: 福建
+# 词库描述: 福州的朋友一起来补全o(∩_∩)o... 1.0版包括全部公交站点，微量道路、小区和公司名等地名
+# 词条样例: 安平弄、保福、八方大厦、城门、程埔头、茶亭
+# 解析词数: 141
+# 解析异常: 0
+
+安民巷	an min xiang	83
+安泰黄金广场	an tai huang jin guang chang	95
+安泰楼	an tai lou	96
+鳌峰	ao feng	10
+澳门路	ao men lu	91
+八一七北路	ba yi qi bei lu	89
+白云洞	bai yun dong	6
+北大路	bei da lu	1
+茶亭	cha ting	88
+茶亭公园	cha ting gong yuan	87
+长乐营前	chang le ying qian	11
+程厝边	cheng cuo bian	27
+城头镇	cheng tou zhen	114
+大凤山	da feng shan	53
+大凤山新村即凤凰北新村	da feng shan xin cun ji feng huang bei xin cun	52
+大化山风景区	da hua shan feng jing qu	139
+大利嘉	da li jia	86
+大练岛	da lian dao	109
+大帽山	da mao shan	132
+大庙	da miao	40
+大庙山	da miao shan	39
+大坵	da qiu	100
+大王里	da wang li	54
+道山路口	dao shan lu kou	85
+东壁岛	dong bi dao	108
+东翰镇	dong han zhen	101
+东街	dong jie	63
+东街口	dong jie kou	64
+东水路	dong shui lu	65
+东张水库	dong zhang shui ku	141
+东张镇	dong zhang zhen	135
+福建交通职业技术学院	fu jian jiao tong zhi ye ji shu xue yuan	75
+福清市	fu qing shi	121
+福州大学	fu zhou da xue	74
+港头镇	gang tou zhen	105
+高山镇	gao shan zhen	103
+格致中学	ge zhi zhong xue	76
+宫巷	gong xiang	93
+鼓东路	gu dong lu	69
+鼓屏路	gu ping lu	84
+鼓西路	gu xi lu	70
+古崖山尾	gu ya shan wei	140
+观凤亭	guan feng ting	57
+琯尾街	guan wei jie	24
+光禄坊	guang lu fang	92
+海口镇	hai kou zhen	116
+宏路镇	hong lu zhen	126
+洪山桥	hong shan qiao	7
+后洲	hou zhou	43
+后洲街道	hou zhou jie dao	42
+华大	hua da	2
+华林寺	hua lin si	33
+华林御景	hua lin yu jing	32
+华威饭店	hua wei fan dian	30
+黄巷	huang xiang	81
+吉庇路	ji bi lu	94
+建新水库	jian xin shui ku	129
+江镜镇	jiang jing zhen	118
+江阴半岛	jiang yin ban dao	122
+江阴镇	jiang yin zhen	123
+津泰路	jin tai lu	68
+镜洋镇	jing yang zhen	136
+旧米仓新村在鼓西路	jiu mi cang xin cun zai gu xi lu	51
+君竹环岛	jun zhu huan dao	3
+快按	kuai an	4
+琅岐	lang qi	19
+琅岐岛	lang qi dao	18
+连江琯头	lian jiang guan tou	12
+灵响	ling xiang	35
+灵响市场	ling xiang shi chang	34
+龙田镇	long tian zhen	106
+马尾	ma wei	5
+马尾琅岐镇	ma wei lang qi zhen	17
+马尾亭江镇	ma wei ting jiang zhen	20
+闽侯大湖	min hou da hu	14
+闽侯鸿尾	min hou hong wei	13
+闽侯荆溪	min hou jing xi	15
+闽侯竹岐	min hou zhu qi	16
+目屿岛	mu yu dao	99
+南后街	nan hou jie	82
+南街	nan jie	90
+南岭镇	nan ling zhen	115
+南门兜	nan men dou	9
+南营	nan ying	36
+埔垱村在新店镇	pu dang cun zai xin dian zhen	55
+埔垱在新店镇	pu dang zai xin dian zhen	56
+浦尾	pu wei	28
+埔尾仓山福峡路附近	pu wei cang shan fu xia lu fu jin	25
+旗讯口	qi xun kou	8
+齐云山	qi yun shan	137
+瑞云塔	rui yun ta	119
+三坊七巷	san fang qi xiang	97
+三山镇	san shan zhen	104
+森林公园	sen lin gong yuan	59
+沙埔镇	sha pu zhen	102
+上杭路	shang hang lu	45
+上迳镇	shang jing zhen	125
+社会主义学院	she hui zhu yi xue yuan	62
+圣庙路	sheng miao lu	29
+市东阁华侨农场	shi dong ge hua qiao nong chang	107
+市海口农场	shi hai kou nong chang	113
+市江镜华侨农场	shi jiang jing hua qiao nong chang	117
+市灵石林场	shi ling shi lin chang	131
+石牌洋	shi pai yang	98
+石竹山	shi zhu shan	133
+石竹寺	shi zhu si	134
+首山路	shou shan lu	73
+双杭	shuang hang	47
+双杭街道	shuang hang jie dao	46
+台江步行街	tai jiang bu xing jie	71
+台江农贸	tai jiang nong mao	72
+唐城大厦	tang cheng da sha	23
+亭江	ting jiang	21
+湾边	wan bian	26
+万福寺	wan fu si	130
+文儒坊	wen ru fang	80
+五四路	wu si lu	66
+五一路	wu yi lu	67
+西湖	xi hu	61
+下杭路	xia hang lu	44
+象山隧道	xiang shan sui dao	37
+小练岛	xiao lian dao	110
+新庉镇	xin dun zhen	128
+新港	xin gang	22
+兴园	xing yuan	38
+延平路	yan ping lu	48
+杨桥路	yang qiao lu	78
+杨桥中学	yang qiao zhong xue	77
+阳下镇	yang xia zhen	120
+洋中路	yang zhong lu	49
+冶山路	ye shan lu	58
+一都镇	yi dou zhen	138
+衣锦坊	yi jin fang	79
+音西镇	yin xi zhen	127
+营迹	ying ji	31
+屿头	yu tou	112
+屿头岛	yu tou dao	111
+鱼溪镇	yu xi zhen	124
+中洲岛	zhong zhou dao	41
+竹林境新村在东泰路	zhu lin jing xin cun zai dong tai lu	50
+左海	zuo hai	60

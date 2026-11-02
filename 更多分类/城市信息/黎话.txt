@@ -1,0 +1,97 @@
+# 词库名称: 黎话
+# 词库分类: 广东
+# 词库描述: 黎话属于闽南语的一个分支，主要使用地区为茂名市的电白县以及湛江吴川.阳江等地区。黎话跟湛江本地话、海南话很相近。希望讲黎话的都来添加完善
+# 词条样例: 鲁好、想娘、讨娘、行街、硬颜
+# 解析词数: 90
+# 解析异常: 0
+
+暗谋天	an mou tian	58
+钯班	ba ban	36
+搬钱	ban qian	45
+包萝	bao luo	14
+北代	bei dai	39
+才调	cai diao	46
+菜头	cai tou	8
+差暗	cha an	57
+柴冬瓜	chai dong gua	13
+成怪	cheng guai	66
+成力	cheng li	80
+吃们	chi men	89
+从怪	cong guai	65
+到胆	dao dan	44
+蒂土机	di tu ji	23
+读朱	du zhu	86
+鹅子菜	e zi cai	12
+风豆	feng dou	21
+风胎	feng tai	73
+甘爆	gan bao	11
+狗酸	gou suan	5
+哈棚人	ha peng ren	60
+后日	hou ri	54
+会做	hui zuo	30
+货缕羞	huo lv xiu	69
+鸡条	ji tiao	34
+鸡头	ji tou	2
+鸡阉	ji yan	1
+胶轮机	jiao lun ji	22
+金瓜	jin gua	10
+今辉	jin hui	56
+卡精	ka jing	70
+看受	kan shou	68
+裤归	ku gui	26
+腊称	la cheng	61
+劳挨	lao ai	16
+粮糕客	liang gao ke	43
+楼官	lou guan	37
+鲁好	lu hao	90
+麻姐	ma jie	17
+毛苏	mao su	27
+没北	mei bei	63
+没识	mei shi	62
+捻捻	nian nian	51
+娘管	niang guan	35
+婆果	po guo	18
+去地爹	qu di die	88
+日逗	ri dou	53
+日涛姐	ri tao jie	15
+三护	san hu	40
+衫吊	shan diao	24
+衫裤	shan ku	25
+是本	shi ben	49
+屎缸	shi gang	29
+石姐	shi jie	19
+石糯	shi nuo	6
+睡倒苍	shui dao cang	32
+饲前	si qian	28
+汤烘	tang hong	52
+讨娘	tao niang	81
+天归啦	tian gui la	59
+条宽	tiao kuan	84
+同年	tong nian	83
+头蒂	tou di	72
+投行	tou hang	42
+头螺	tou luo	71
+投扭	tou niu	9
+头前子	tou qian zi	50
+土公	tu gong	41
+吐血吃	tu xie chi	85
+想娘	xiang niang	82
+相图	xiang tu	67
+想着帅	xiang zhe shuai	31
+写朱	xie zhu	87
+新桃	xin tao	20
+行街	xing jie	78
+星闷	xing men	74
+兴早	xing zao	55
+巡田	xun tian	79
+眼涩	yan se	64
+严水	yan shui	38
+硬颜	ying yan	75
+郁弯	yu wan	33
+至步	zhi bu	47
+猪杆	zhu gan	4
+猪鼓	zhu gu	3
+猪妖	zhu yao	7
+走公产	zou gong chan	77
+做钱	zuo qian	48
+做同志	zuo tong zhi	76

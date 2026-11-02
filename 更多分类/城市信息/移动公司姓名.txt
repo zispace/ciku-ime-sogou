@@ -1,0 +1,75 @@
+# 词库名称: 移动公司姓名
+# 词库分类: 单位机构名
+# 词库描述: 公司姓名
+# 词条样例: 陈静、解月梅、钱力、葛华、陈浩
+# 解析词数: 68
+# 解析异常: 0
+
+保加荣	bao jia rong	19
+曹丽	cao li	29
+陈浩	chen hao	64
+陈宏敏	chen hong min	31
+陈静	chen jing	55
+陈星叶	chen xing ye	23
+崔龙芳	cui long fang	27
+代荣金	dai rong jin	9
+代艺	dai yi	7
+董衡玥	dong heng yue	47
+董雪梅	dong xue mei	4
+董学云	dong xue yun	25
+杜鹃	du juan	40
+段芬	duan fen	50
+丰婧媛	feng jing yuan	2
+伏凤	fu feng	14
+高钦筵	gao qin yan	59
+高旭	gao xu	44
+葛华	ge hua	58
+耿昆	geng kun	67
+耿亚峰	geng ya feng	36
+龚艳恒	gong yan heng	65
+郭荣莉	guo rong li	34
+何丽婷	he li ting	13
+何群	he qun	52
+胡俊	hu jun	1
+黄云	huang yun	57
+黄振红	huang zhen hong	30
+蒋富华	jiang fu hua	54
+蒋永超	jiang yong chao	18
+姜泽芳	jiang ze fang	46
+解月梅	jie yue mei	51
+李娜	li na	12
+李思琦	li si qi	6
+李玮	li wei	21
+刘利	liu li	63
+刘敏	liu min	11
+马水芬	ma shui fen	22
+卯彬彬	mao bin bin	38
+聂梦梅	nie meng mei	8
+彭云虹	peng yun hong	20
+钱力	qian li	68
+钱丽琼	qian li qiong	42
+秦桥东	qin qiao dong	49
+邱光能	qiu guang neng	5
+邱梅仙	qiu mei xian	41
+瞿莉晶	qu li jing	16
+任学飞	ren xue fei	61
+仕诗帆	shi shi fan	45
+谭俊波	tan jun bo	28
+唐美焕	tang mei huan	56
+王宏强	wang hong qiang	26
+王昱	wang yu	37
+夏青青	xia qing qing	32
+徐汉南	xu han nan	39
+徐鸿梅	xu hong mei	66
+杨海燕	yang hai yan	43
+张蔼玲	zhang ai ling	24
+张才金	zhang cai jin	53
+张翠萍	zhang cui ping	60
+张红春	zhang hong chun	10
+张路粉	zhang lu fen	33
+张仁勇	zhang ren yong	3
+张小萍	zhang xiao ping	62
+张跃仙	zhang yue xian	15
+赵会琼	zhao hui qiong	48
+赵秋丽	zhao qiu li	17
+朱文慧	zhu wen hui	35

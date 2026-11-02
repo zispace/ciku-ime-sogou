@@ -1,0 +1,62 @@
+# 词库名称: 四川荥经方言词库
+# 词库分类: 四川
+# 词库描述: 荥经方言博大精深
+# 词条样例: 硬是、宅边、飞辣、焦湿、沟子
+# 解析词数: 55
+# 解析异常: 0
+
+奥勒几耍	ao le ji shua	27
+帮重	bang zhong	40
+嗔	chen	24
+打定子	da ding zi	29
+丁丁猫	ding ding mao	46
+二麻二麻	er ma er ma	10
+贰柒拾	er qi shi	31
+二天个	er tian ge	35
+放爬子	fang pa zi	25
+飞辣	fei la	41
+疯勒哦	feng le o	2
+搞不赢	gao bu ying	26
+搞纽儿	gao niu er	5
+沟子	gou zi	37
+喊几	han ji	3
+黑黢马孔	hei qu ma kong	15
+恍兮惚兮	huang xi hu xi	14
+活腻了	huo ni liao	6
+假巴意思	jia ba yi si	8
+夹子孔	jia zi kong	33
+焦湿	jiao shi	38
+紧倒	jin dao	18
+绝青	jue qing	49
+克膝包儿	ke xi bao er	32
+癞虼宝	lai ge bao	44
+理抹	li mo	23
+两法式	liang fa shi	4
+料家家	liao jia jia	28
+料石子	liao shi zi	16
+闷求得很	men qiu de hen	53
+抿添	min tian	39
+木得	mu de	1
+批酸壳掉	pi suan ke diao	7
+瓢戈儿	piao ge er	30
+清晨八早	qing chen ba zao	9
+清风雅静	qing feng ya jing	13
+求事	qiu shi	43
+秋蚊子	qiu wen zi	21
+曲善子	qu shan zi	45
+日白	ri bai	51
+日白匠	ri bai jiang	50
+哨皮	shao pi	17
+耍涨啦	shua zhang la	22
+梭梭板	suo suo ban	55
+讨口子	tao kou zi	52
+投耸	tou song	42
+夜个	ye ge	36
+一哈儿	yi ha er	34
+一节路	yi jie lu	20
+硬是	ying shi	54
+宅边	zhai bian	47
+昼时	zhou shi	19
+装疯迷呛	zhuang feng mi qiang	12
+奏奏	zou zou	48
+作古正经	zuo gu zheng jing	11

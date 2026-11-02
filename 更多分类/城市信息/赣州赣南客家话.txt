@@ -1,0 +1,221 @@
+# 词库名称: 赣州赣南客家话
+# 词库分类: 方言
+# 词库描述: 赣州赣南话，客语客家话
+# 词条样例: 今晡日ngit、前年、老鸦、昨con日、亻崖ngai係客家人ngin
+# 解析词数: 214
+# 解析异常: 0
+
+阿哥手拿牛萦一交萝	a ge shou na niu ying yi jiao luo	160
+阿妹	a mei	164
+捱到半夜来又通霄	ai dao ban ye lai you tong xiao	178
+捱冷饿世界来毋好捞	ai leng e shi jie lai wu hao lao	177
+半班	ban ban	86
+北望中洲	bei wang zhong zhou	91
+采茶戏	cai cha xi	87
+肠断正知目汁流	chang duan zheng zhi mu zhi liu	127
+车溪乡	che xi xiang	2
+陈田村	chen tian cun	27
+澄江村	cheng jiang cun	26
+承南启北	cheng nan qi bei	94
+成日都系唱山歌	cheng ri dou xi chang shan ge	161
+吃苦亻厓对佢笑	chi ku dan ya dui qu xiao	175
+大村坊	da cun fang	114
+大前日	da qian ri	208
+大树蔸下风过流	da shu dou xia feng guo liu	129
+大田村	da tian cun	28
+亻厓讲就算亻厓么个都冇	dan ya jiang jiu suan dan ya me ge dou mao	181
+亻厓系爱大声笑	dan ya xi ai da sheng xiao	185
+道情	dao qing	84
+跌倒亻厓当磨练	die dao dan ya dang mo lian	176
+定要请到先生来医	ding yao qing dao xian sheng lai yi	135
+东村	dong cun	30
+东生围	dong sheng wei	106
+段屋乡	duan wu xiang	1
+扼赣闽粤湘之要冲	e gan min yue xiang zhi yao chong	89
+汾坑村	fen keng cun	68
+风流日子系我过呀	feng liu ri zi xi wo guo ya	162
+讣告	fu gao	188
+富竹村	fu zhu cun	69
+赣巨人	gan ju ren	95
+赣南	gan nan	98
+赣南围屋	gan nan wei wu	103
+赣州	gan zhou	96
+高坝村	gao ba cun	24
+高明先生都打了脉	gao ming xian sheng dou da le mai	138
+葛坳村	ge ao cun	25
+葛坳乡	ge ao xiang	31
+哥哥冇钱问妹拿	ge ge mao qian wen mei na	142
+贡江镇	gong jiang zhen	76
+巩前村	gong qian cun	70
+古文	gu wen	85
+关西围屋	guan xi wei wu	104
+汉田村	han tian cun	67
+河背村	he bei cun	66
+禾丰镇	he feng zhen	77
+后年	hou nian	211
+呼东应西	hu dong ying xi	93
+黄麟乡	huang lin xiang	34
+黄毛鸡	huang mao ji	197
+江西南康民歌	jiang xi nan kang min ge	117
+叫凄凄	jiao qi qi	204
+叫我情歌病倒哩	jiao wo qing ge bing dao li	151
+叫涯情哥病倒哩	jiao ya qing ge bing dao li	154
+今晡	jin bu	210
+靖石乡	jing shi xiang	35
+井洲村	jing zhou cun	65
+据五岭之要会	ju wu ling zhi yao hui	90
+客家村	ke jia cun	80
+客家村镇	ke jia cun zhen	81
+客家人系有料	ke jia ren xi you liao	186
+肯做又勤劳学祖先	ken zuo you qin lao xue zu xian	180
+宽田乡	kuan tian xiang	32
+老妹话事会好笑	lao mei hua shi hui hao xiao	122
+老妹十分功夫多	lao mei shi fen gong fu duo	170
+老屋村	lao wu cun	22
+老鸦	lao ya	206
+擂茶	lei cha	88
+冷水村	leng shui cun	63
+利村乡	li cun xiang	37
+里汾村	li fen cun	64
+立功耀祠堂来毋骄傲	li gong yao ci tang lai wu jiao ao	172
+两转	liang zhuan	199
+邻舍	lin she	189
+岭背镇	ling bei zhen	41
+六神昏花无人知	liu shen hun hua wu ren zhi	145
+龙光围	long guang wei	101
+龙井村	long jing cun	21
+龙头村	long tou cun	23
+楼上无米毛人煮	lou shang wu mi mao ren zhu	146
+罗坳镇	luo ao zhen	40
+罗江乡	luo jiang xiang	39
+落山	luo shan	202
+马安乡	ma an xiang	4
+梅屋村	mei wu cun	62
+妹子冇钱当衫衣	mei zi mao qian dang shan yi	141
+萌番薯	meng fan shu	192
+明年	ming nian	212
+南安	nan an	97
+南抚百越	nan fu bai yue	92
+年丰村	nian feng cun	60
+牛颈村	niu jing cun	20
+傩舞	nuo wu	82
+傩戏	nuo xi	83
+盘古山镇	pan gu shan zhen	74
+琵琶村	pi pa cun	58
+漂江大水样得过	piao jiang da shui yang de guo	125
+平安村	ping an cun	59
+坪脑村	ping nao cun	61
+祁禄山镇	qi lu shan zhen	73
+凄凄	qi qi	205
+前年	qian nian	214
+前日	qian ri	209
+桥头乡	qiao tou xiang	5
+曲洋村	qu yang cun	15
+劝你就要多请介医师来医	quan ni jiu yao duo qing jie yi shi lai yi	143
+人老跌苦也清爽	ren lao die ku ye qing shuang	111
+日头	ri tou	203
+日头倒岭暗摸摸	ri tou dao ling an mo mo	169
+日头落山寄到哩	ri tou luo shan ji dao li	152
+三溪村	san xi cun	14
+三转	san zhuan	198
+沙心乡	sha xin xiang	33
+上宝土围	shang bao tu wei	109
+上脑村	shang nao cun	19
+上排村	shang pai cun	54
+上下谢	shang xia xie	55
+上下谢土围	shang xia xie tu wei	107
+上谢村	shang xie cun	56
+上谢土围	shang xie tu wei	108
+蛇颈村	she jing cun	17
+神仙下凡呀实难医	shen xian xia fan ya shi nan yi	137
+深圳石岩山歌	shen zhen shi yan shan ge	132
+十八阿娇没牛掌	shi ba a jiao mei niu zhang	128
+石古来变金条	shi gu lai bian jin tiao	183
+世界齐去创造	shi jie qi qu chuang zao	173
+世上介医师请遍哩	shi shang jie yi shi qing bian li	139
+石灶村	shi zao cun	16
+手帕摊桥涯郎过	shou pa tan qiao ya lang guo	123
+手帕探桥又会漂	shou pa tan qiao you hui piao	119
+手帕样般摊得桥	shou pa yang ban tan de qiao	121
+手上捉只黄毛鸡	shou shang zhuo zhi huang mao ji	150
+手指拗下去打桥墩	shou zhi niu xia qu da qiao dun	124
+手指样得去打桥墩	shou zhi yang de qu da qiao dun	120
+熟砖做屋到栋	shu zhuan zuo wu dao dong	113
+谁知食粥傍芋荷	shui zhi shi zhou bang yu he	158
+松山村	song shan cun	57
+锁门搭户	suo men da hu	194
+锁门搭户就来哩	suo men da hu jiu lai li	149
+塘泥村	tang ni cun	18
+田心围	tian xin wei	100
+铁山垅镇	tie shan long zhen	75
+桐溪村	tong xi cun	13
+土围	tu wei	110
+团结去做来力也到	tuan jie qu zuo lai li ye dao	174
+我十笼九箱呀毋要其	wo shi long jiu xiang ya wu yao qi	133
+屋背	wu bei	207
+屋背介老鸦叫凄凄	wu bei jie lao ya jiao qi qi	155
+屋背老鸦叫凄凄	wu bei lao ya jiao qi qi	157
+毋怕会分人笑	wu pa hui fen ren xiao	182
+乌石围	wu shi wei	99
+屋檐滴水起牌坊	wu yan di shui qi pai fang	112
+毋要	wu yao	187
+系好开心值得自豪	xi hao kai xin zhi de zi hao	184
+细细和你掌过牛	xi xi he ni zhang guo niu	131
+细细捞汝掌过牛	xi xi lao ru zhang guo niu	130
+下罗村	xia luo cun	12
+仙下乡	xian xia xiang	3
+想出头去创造	xiang chu tou qu chuang zao	179
+向前年	xiang qian nian	213
+香塘村	xiang tang cun	52
+小迳村	xiao jing cun	8
+小溪乡	xiao xi xiang	38
+小源村	xiao yuan cun	9
+小洲村	xiao zhou cun	10
+小庄村	xiao zhuang cun	11
+谢坑村	xie keng cun	53
+新陂乡	xin bei xiang	36
+心肝哥	xin gan ge	195
+心肝哥就滴滴亲	xin gan ge jiu di di qin	144
+心肝哥妹劝你	xin gan ge mei quan ni	136
+心肝介哥哥病毋出	xin gan jie ge ge bing wu chu	134
+心肝妹	xin gan mei	196
+心肝妹你来哩	xin gan mei ni lai li	148
+心肝妹我话你	xin gan mei wo hua ni	140
+新围	xin wei	105
+岩前村	yan qian cun	42
+燕翼围	yan yi wei	102
+洋河村	yang he cun	44
+洋迳村	yang jing cun	43
+杨梅头村	yang mei tou cun	7
+窑背村	yao bei cun	6
+窑前村	yao qian cun	46
+一工	yi gong	201
+一工寄了三转信	yi gong ji le san zhuan xin	153
+一条手巾三十六根纱	yi tiao shou jin san shi liu gen sha	116
+一心同人赚饭食	yi xin tong ren zhuan fan shi	159
+一转	yi zhuan	200
+银坑村	yin keng cun	47
+银坑镇	yin keng zhen	71
+萦绳	ying sheng	193
+营下村	ying xia cun	45
+有女莫嫁打铁佬	you nv mo jia da tie lao	118
+又要提篮去摘菜	you yao ti lan qu zhai cai	168
+又要挑水烧夜火	you yao tiao shui shao ye huo	167
+雩都	yu dou	79
+于都	yu du	78
+于都梓山	yu du zi shan	156
+雨子落下河	yu zi luo xia he	126
+曾子村	zeng zi cun	29
+绽芽	zhan ya	191
+嶂脑村	zhang nao cun	49
+掌牛歌	zhang niu ge	166
+掌牛好	zhang niu hao	165
+掌牛之阿哥岭顶坐	zhang niu zhi a ge ling ding zuo	163
+樟树村	zhang shu cun	48
+整屋	zheng wu	190
+织起麒麟狮子牡丹花	zhi qi qi lin shi zi mu dan hua	115
+只只人心一条	zhi zhi ren xin yi tiao	171
+周庆村	zhou qing cun	51
+周新村	zhou xin cun	50
+梓山镇	zi shan zhen	72
+坐到床前告返你	zuo dao chuang qian gao fan ni	147

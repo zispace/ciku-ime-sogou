@@ -1,0 +1,87 @@
+# 词库名称: 合肥路名
+# 词库分类: 安徽
+# 词库描述: 合肥的路名，随便弄得
+# 词条样例: 合裕路、和平路、南陵路、铜陵路、宁国路
+# 解析词数: 80
+# 解析异常: 0
+
+安庆路	an qing lu	47
+包河大道	bao he da dao	9
+汴河路	bian he lu	76
+采石路	cai shi lu	74
+长丰路	chang feng lu	43
+长江东路	chang jiang dong lu	77
+长江西路	chang jiang xi lu	50
+长江中路	chang jiang zhong lu	78
+巢湖路	chao hu lu	68
+大通路	da tong lu	70
+砀山路	dang shan lu	33
+当涂路	dang tu lu	32
+东流路	dong liu lu	31
+繁华大道	fan hua da dao	28
+樊洼路	fan wa lu	49
+肥西路	fei xi lu	59
+凤阳路	feng yang lu	37
+佛索路	fo suo lu	1
+阜南路	fu nan lu	23
+芙蓉路	fu rong lu	2
+阜阳路	fu yang lu	62
+龚湾路	gong wan lu	21
+官亭路	guan ting lu	57
+广德路	guang de lu	73
+贵池路	gui chi lu	51
+涡阳路	guo yang lu	11
+海关大道	hai guan da dao	3
+含山路	han shan lu	18
+和平路	he ping lu	79
+合裕路	he yu lu	80
+合作化路	he zuo hua lu	58
+红星路	hong xing lu	29
+淮河路	huai he lu	46
+环城路	huan cheng lu	53
+黄山路	huang shan lu	60
+徽州大道	hui zhou da dao	63
+霍邱路	huo qiu lu	39
+霍山路	huo shan lu	42
+绩溪路	ji xi lu	61
+锦绣大道	jin xiu da dao	27
+金寨路	jin zhai lu	30
+九华山路	jiu hua shan lu	66
+科学大道	ke xue da dao	4
+临泉路	lin quan lu	44
+灵璧路	ling bi lu	13
+龙河路	long he lu	34
+六安路	lu an lu	48
+庐江路	lu jiang lu	22
+马鞍山路	ma an shan lu	69
+美菱大道	mei ling da dao	10
+梅山路	mei shan lu	20
+蒙城路	meng cheng lu	35
+明光路	ming guang lu	19
+南淝河路	nan fei he lu	64
+南陵路	nan ling lu	72
+宁国路	ning guo lu	65
+潜山路	qian shan lu	36
+青阳路	qing yang lu	41
+全椒路	quan jiao lu	56
+史河路	shi he lu	52
+石门路	shi men lu	8
+寿春路	shou chun lu	24
+曙光路	shu guang lu	16
+宿松路	su song lu	26
+太和路	tai he lu	12
+太湖路	tai hu lu	40
+体育路	ti yu lu	17
+桐城路	tong cheng lu	15
+铜陵路	tong ling lu	71
+屯溪路	tun xi lu	38
+望江东路	wang jiang dong lu	6
+望江路	wang jiang lu	25
+望江西路	wang jiang xi lu	5
+五河路	wu he lu	55
+芜湖路	wu hu lu	67
+习友路	xi you lu	7
+宣城路	xuan cheng lu	45
+沿河路	yan he lu	54
+站前路	zhan qian lu	75
+张洼路	zhang wa lu	14

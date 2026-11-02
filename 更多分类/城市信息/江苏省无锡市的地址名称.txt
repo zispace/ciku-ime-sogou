@@ -1,0 +1,232 @@
+# 词库名称: 江苏省无锡市的地址名称
+# 词库分类: 江苏
+# 词库描述: 本字库提供给本市的窗口部门（如供电、供水、煤气等）输入地址方便 包括各新村和路名，欢迎同行补充。
+# 词条样例: 人民东路、学前街、锡惠里、江海新村、叙康里
+# 解析词数: 225
+# 解析异常: 0
+
+奥林花园	ao lin hua yuan	146
+百合花园	bai he hua yuan	99
+宝诚花园	bao cheng hua yuan	151
+宝锡大厦	bao xi da sha	52
+标准花园	biao zhun hua yuan	144
+财富广场	cai fu guang chang	157
+曹张新村	cao zhang xin cun	154
+长江国际花园	chang jiang guo ji hua yuan	17
+长江金岸	chang jiang jin an	7
+长江绿岛	chang jiang lv dao	153
+长江绿岛三期	chang jiang lv dao san qi	10
+畅瞬园	chang shun yuan	121
+长欣公寓	chang xin gong yu	8
+船厂里	chuan chang li	64
+春潮花园	chun chao hua yuan	116
+春合苑	chun he yuan	110
+春江花园	chun jiang hua yuan	117
+稻香新村	dao xiang xin cun	207
+第一国际	di yi guo ji	120
+东方时代广场	dong fang shi dai guang chang	45
+东方银座	dong fang yin zuo	12
+东河花园	dong he hua yuan	142
+东蠡湖人家	dong li hu ren jia	81
+多友大厦	duo you da sha	16
+二泉花园	er quan hua yuan	150
+二泉紫园	er quan zi yuan	30
+凤宾家园	feng bin jia yuan	59
+凤宾苑	feng bin yuan	112
+风光里	feng guang li	136
+风顺里	feng shun li	137
+凤翔苑	feng xiang yuan	113
+高浪小区	gao lang xiao qu	5
+格林春天野花园	ge lin chun tian ye hua yuan	44
+广瑞花园	guang rui hua yuan	26
+广石路经济适用房	guang shi lu jing ji shi yong fang	37
+荷花里	he hua li	50
+荷花里二期	he hua li er qi	46
+荷花里小区	he hua li xiao qu	29
+河埒村	he lie cun	210
+河埒新村	he lie xin cun	209
+河埒张巷	he lie zhang xiang	62
+红山半岛	hong shan ban dao	139
+红星路	hong xing lu	181
+湖滨路	hu bin lu	179
+湖滨一号	hu bin yi hao	124
+湖滨苑	hu bin yuan	77
+华府庄园	hua fu zhuang yuan	105
+华侨城	hua qiao cheng	140
+槐古二村	huai gu er cun	174
+槐古豪庭	huai gu hao ting	172
+槐古新村	huai gu xin cun	173
+槐古一村	huai gu yi cun	175
+惠峰新村	hui feng xin cun	129
+汇金广场	hui jin guang chang	91
+惠龙新村	hui long xin cun	130
+惠泉花园	hui quan hua yuan	149
+惠泉家园	hui quan jia yuan	31
+惠巷	hui xiang	114
+吉庆苑	ji qing yuan	60
+嘉德时代广场	jia de shi dai guang chang	164
+嘉德中央公园	jia de zhong yang gong yuan	86
+嘉禾现代城	jia he xian dai cheng	87
+嘉泰公寓	jia tai gong yu	97
+嘉锡大厦	jia xi da sha	39
+加州洋房	jia zhou yang fang	101
+建设村	jian she cun	133
+建筑路	jian zhu lu	180
+江海新村	jiang hai xin cun	134
+蒋尤氏浜	jiang you shi bang	65
+解放北路	jie fang bei lu	190
+解放东路	jie fang dong lu	191
+解放南路	jie fang nan lu	188
+解放西路	jie fang xi lu	189
+解放新村	jie fang xin cun	208
+锦江苑	jin jiang yuan	118
+金匮苑	jin kui yuan	107
+金马国际	jin ma guo ji	148
+金色江南	jin se jiang nan	187
+金色维也纳	jin se wei ye na	41
+金星村	jin xing cun	169
+金宇置业	jin yu zhi ye	85
+景华苑	jing hua yuan	89
+景丽东苑	jing li dong yuan	93
+凯宾斯基	kai bin si ji	125
+康桥丽景	kang qiao li jing	106
+康馨苑	kang xin yuan	163
+癞团渚	lai tuan zhu	63
+乐多花园	le duo hua yuan	49
+乐泉花园	le quan hua yuan	35
+蠡湖人家	li hu ren jia	82
+蠡湖一号	li hu yi hao	185
+莲蓉苑	lian rong yuan	53
+梁溪苑	liang xi yuan	143
+梁园小区	liang yuan xiao qu	90
+芦庄二区	lu zhuang er qu	219
+芦庄六区	lu zhuang liu qu	215
+芦庄三区	lu zhuang san qu	218
+芦庄四区	lu zhuang si qu	217
+芦庄五区	lu zhuang wu qu	216
+芦庄小区	lu zhuang xiao qu	221
+芦庄一区	lu zhuang yi qu	220
+落霞小区	luo xia xiao qu	73
+落霞苑	luo xia yuan	74
+绿洲花园	lv zhou hua yuan	51
+梅园许巷	mei yuan xu xiang	61
+棉花巷	mian hua xiang	166
+妙光苑	miao guang yuan	152
+民丰东苑	min feng dong yuan	43
+民丰二区	min feng er qu	57
+民丰里	min feng li	135
+民丰一区	min feng yi qu	58
+木樨苑	mu xi yuan	126
+南长街	nan chang jie	204
+南扬新村	nan yang xin cun	108
+欧典花园	ou dian hua yuan	9
+欧典家园	ou dian jia yuan	15
+鹏城大厦	peng cheng da sha	79
+勤学路	qin xue lu	184
+沁园新村	qin yuan xin cun	225
+晴山蓝城	qing shan lan cheng	27
+清扬路	qing yang lu	202
+清扬新村	qing yang xin cun	224
+人民东路	ren min dong lu	192
+人民路	ren min lu	194
+人民西路	ren min xi lu	193
+山水湖滨	shan shui hu bin	123
+尚城	shang cheng	21
+上蒋巷	shang jiang xiang	66
+邵巷	shao xiang	72
+盛岸花园	sheng an hua yuan	42
+圣芭芭拉	sheng ba ba la	104
+盛星苑	sheng xing yuan	160
+双河苑	shuang he yuan	25
+水厂路	shui chang lu	198
+水清木华	shui qing mu hua	83
+水秀新村	shui xiu xin cun	141
+顺驰天鹅湖	shun chi tian e hu	156
+塔影新村	ta ying xin cun	138
+塔影苑	ta ying yuan	56
+太湖花园	tai hu hua yuan	119
+太湖花园二期	tai hu hua yuan er qi	18
+太湖花园三期	tai hu hua yuan san qi	20
+太湖花园一区	tai hu hua yuan yi qu	19
+唐周巷二期	tang zhou xiang er qi	38
+桃源居	tao yuan ju	95
+天河小区	tian he xiao qu	32
+天一城	tian yi cheng	102
+天一城一期	tian yi cheng yi qi	36
+万科东郡	wan ke dong jun	103
+万科花园	wan ke hua yuan	76
+万科魅力城	wan ke mei li cheng	88
+威尼斯花园	wei ni si hua yuan	122
+五爱家园	wu ai jia yuan	165
+五星家园	wu xing jia yuan	109
+锡北新村	xi bei xin cun	168
+溪北新村	xi bei xin cun	205
+熙春苑	xi chun yuan	22
+锡惠里	xi hui li	167
+溪南新村	xi nan xin cun	206
+锡山新村	xi shan xin cun	98
+锡星苑	xi xing yuan	170
+西园里	xi yuan li	111
+香梅假日花园	xiang mei jia ri hua yuan	4
+小木桥	xiao mu qiao	100
+新安小区	xin an xiao qu	78
+新都会花园	xin du hui hua yuan	6
+新港公寓	xin gang gong yu	2
+新惠家园	xin hui jia yuan	24
+新江南花园	xin jiang nan hua yuan	127
+新开河	xin kai he	178
+新联家园	xin lian jia yuan	75
+新联苑	xin lian yuan	94
+新梁溪人家	xin liang xi ren jia	145
+鑫茂苑	xin mao yuan	54
+新民路	xin min lu	200
+新桥花园二期	xin qiao hua yuan er qi	40
+新桥花园三期	xin qiao hua yuan san qi	33
+新桥花园一期	xin qiao hua yuan yi qi	34
+新桥花园一期改造	xin qiao hua yuan yi qi gai zao	28
+新生路	xin sheng lu	177
+新世纪公寓	xin shi ji gong yu	84
+新世纪花园	xin shi ji hua yuan	128
+新苏新村	xin su xin cun	158
+新洲花园二区	xin zhou hua yuan er qu	13
+新洲花园一区	xin zhou hua yuan yi qu	14
+兴盛大厦	xing sheng da sha	55
+星洲映象	xing zhou ying xiang	3
+叙丰里	xu feng li	131
+叙康里	xu kang li	132
+许巷	xu xiang	96
+学前东路	xue qian dong lu	182
+学前街	xue qian jie	183
+阳光城市花园	yang guang cheng shi hua yuan	222
+阳光嘉园	yang guang jia yuan	186
+扬名村	yang ming cun	211
+扬名花园	yang ming hua yuan	223
+扬名新村	yang ming xin cun	212
+奕淳公寓一期	yi chun gong yu yi qi	11
+逸景苑	yi jing yuan	92
+银杏苑	yin xing yuan	155
+隐秀苑	yin xiu yuan	147
+永丰路	yong feng lu	203
+永乐路	yong le lu	201
+尤渡苑	you du yuan	1
+尤巷	you xiang	115
+月溪苑	yue xi yuan	80
+招商城	zhao shang cheng	48
+震泽二村	zhen ze er cun	69
+震泽三村	zhen ze san cun	68
+震泽四村	zhen ze si cun	67
+震泽新村	zhen ze xin cun	71
+震泽一村	zhen ze yi cun	70
+置煤浜	zhi mei bang	176
+中北新村	zhong bei xin cun	161
+中大颐和湾	zhong da yi he wan	47
+中联新村	zhong lian xin cun	171
+中桥二村	zhong qiao er cun	213
+中桥葛巷	zhong qiao ge xiang	199
+中桥一村	zhong qiao yi cun	214
+中山北路	zhong shan bei lu	195
+中山路	zhong shan lu	197
+中山南路	zhong shan nan lu	196
+中星苑	zhong xing yuan	162
+住友家园	zhu you jia yuan	159
+紫金门花园	zi jin men hua yuan	23

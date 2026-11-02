@@ -1,0 +1,153 @@
+# 词库名称: 南昌话词库
+# 词库分类: 江西
+# 词库描述: 南昌方言词库，本人正宗的南昌人，网名：罗汉。msn:xuan.luo@msn.com; qq:67846890,6314361 web:www.nanchangning.com 希望南昌人都喜欢。
+# 词条样例: 猴子、作兴、活命活得精裤头子改背心、玩脑浆、耶些、细伢子
+# 解析词数: 146
+# 解析异常: 0
+
+阿扎	a zha	61
+扒了窝	ba le wo	60
+壁蛇子	bi she zi	59
+鳖腥	bie xing	58
+憋仔子	bie zi zi	126
+博脆	bo cui	56
+搏命	bo ming	55
+钵子	bo zi	57
+嘈哦	cao o	54
+差嗲子	cha dia zi	53
+炒角	chao jiao	52
+吃价	chi jia	51
+戳打木娘	chuo da mu niang	49
+戳搭西	chuo da xi	50
+撮及	cuo ji	78
+错骂	cuo ma	47
+搓曼	cuo man	48
+搭到了头	da dao le tou	142
+打短命咯	da duan ming ge	44
+打个都包	da ge dou bao	43
+哒厚	da hou	69
+哒粘	da zhan	46
+哒壮	da zhuang	45
+得得	de de	122
+得转	de zhuan	42
+哋卵	di luan	38
+哋我个卵呐	di wo ge luan na	39
+嗲子大	dia zi da	41
+跌拨了	die bo le	40
+订不了	ding bu liao	37
+董婆粒	dong po li	121
+东软	dong ruan	65
+懂眼	dong yan	36
+斗把	dou ba	134
+兜老尿	dou lao niao	135
+肚紫	du zi	35
+短到	duan dao	34
+对忑	dui te	102
+发火	fa huo	95
+发毛	fa mao	96
+飞滚	fei gun	33
+风快咯	feng kuai ge	32
+佛论咯	fo lun ge	31
+佛头颠脑	fo tou dian nao	30
+嘎骨力	ga gu li	29
+噶里	ga li	23
+嘎且了佛	ga qie le fo	28
+嘎刹糕	ga sha gao	27
+噶舌膏	ga she gao	63
+嘎脱了卵	ga tuo le luan	26
+嘎脱了馊	ga tuo le sou	25
+嘎子	ga zi	24
+告发哩	gao fa li	129
+告化哩	gao hua li	22
+告呀子	gao ya zi	21
+个摸	ge mo	18
+咯样	ge yang	114
+刮淡	gua dan	17
+过劲	guo jin	16
+蛤蟆	ha ma	20
+蛤蟆林子	ha ma lin zi	19
+寒斤子	han jin zi	15
+好候	hao hou	14
+好哩哩	hao li li	89
+好哩哩个	hao li li ge	13
+好罗	hao luo	12
+好哑咯人	hao ya ge ren	11
+河佬露皮	he lao lu pi	72
+合丘	he qiu	10
+盒臊咯	he sao ge	9
+黑里	hei li	8
+猴子	hou zi	145
+划叉子	hua cha zi	7
+坏酒药子	huai jiu yao zi	79
+惑得汹	huo de xiong	6
+活命活得精裤头子改背心	huo ming huo de jing ku tou zi gai bei xin	139
+几多	ji duo	5
+嘉劳子	jia lao zi	4
+夹沙糕	jia sha gao	144
+奸雀子	jian qiao zi	3
+焦干	jiao gan	2
+脚骨力清痛	jiao gu li qing tong	1
+接棍	jie gun	131
+结棍	jie gun	85
+接老子	jie lao zi	77
+金金虫	jin jin chong	75
+精灵	jing ling	101
+克气	ke qi	117
+快活的达	kuai huo de da	113
+辣湿	la shi	64
+来势	lai shi	123
+啷样	lang yang	112
+老短	lao duan	125
+老坐	lao zuo	136
+刘里刘起	liu li liu qi	91
+罗汉	luo han	62
+罗里罗起	luo li luo qi	92
+猫伢子	mao ya zi	127
+冒有	mao you	115
+灭顾达黑	mie gu da hei	93
+摸芽	mo ya	73
+逆头	ni tou	105
+捏脑浆	nie nao jiang	146
+蹑下子	nie xia zi	97
+帕雀	pa que	90
+彭家桥倒了墙	peng jia qiao dao le qiang	143
+飘轻	piao qing	67
+平整	ping zheng	98
+恰饭	qia fan	83
+恰噶	qia ga	124
+切了货	qie le huo	120
+轻夕蛮早	qing xi man zao	74
+裘庞了痘	qiu pang le dou	81
+全箭	quan jian	99
+雀拨	que bo	133
+却杀	que sha	100
+塞角	sai jiao	108
+三十呀里	san shi ya li	88
+奢薄	she bao	68
+梭泡	suo pao	109
+谈驮	tan tuo	84
+特试	te shi	116
+头子	tou zi	103
+团头	tuan tou	70
+驮了搭子	tuo le da zi	141
+驮卵	tuo luan	119
+脱重	tuo zhong	66
+玩脑浆	wan nao jiang	137
+顽皮兜子	wan pi dou zi	80
+屋里	wu li	104
+西哩	xi li	118
+细伢子	xi ya zi	128
+嫌戏	xian xi	106
+乡下猴子	xiang xia hou zi	71
+腥水	xing shui	110
+穴货	xue huo	87
+腌臜	yan za	130
+夜里	ye li	107
+耶些	ye xie	132
+咋戏	za xi	111
+扎马公子	zha ma gong zi	76
+扎隙	zha xi	138
+真恰噶	zhen qia ga	82
+做顾拧真	zuo gu ning zhen	94
+作习子	zuo xi zi	86
+作兴	zuo xing	140

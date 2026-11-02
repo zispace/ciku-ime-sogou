@@ -1,0 +1,191 @@
+# 词库名称: 东北话
+# 词库分类: 吉林
+# 词库描述: 我能够搜集到的各种东北话词语，有一些无法确定用字是否准确，很多情况下只能“音译”，如果有什么建议疑问欢迎一起讨论。
+# 词条样例: 干仗、二倚子、曲么菜、涸旯、得瑟
+# 解析词数: 184
+# 解析异常: 0
+
+哀咕	ai gu	81
+挨剋	ai ke	102
+挨梃	ai ting	82
+爱小儿	ai xiao er	80
+爱咋咋地	ai za za di	176
+嗷嗷	ao ao	45
+叭叭的	ba ba de	78
+八杆子拨拉不着	ba gan zi bo la bu zhao	98
+把家虎儿	ba jia hu er	74
+拔尖儿	ba jian er	96
+拔犟眼子	ba jiang yan zi	75
+巴锔子	ba ju zi	97
+扒拉	ba la	148
+笆篱子	ba li zi	77
+扒瞎	ba xia	76
+八字没一撇	ba zi mei yi pie	79
+掰扯	bai che	164
+摆儿摆儿的	bai er bai er de	72
+白话	bai hua	171
+败家	bai jia	71
+败家子儿	bai jia zi er	70
+白肉血肠	bai rou xue chang	121
+白眼狼儿	bai yan lang er	73
+板板正正	ban ban zheng zheng	68
+班儿对班儿	ban er dui ban er	69
+半拉咔叽	ban la ka ji	163
+半拉克叽	ban la ke ji	86
+棒槌	bang chui	67
+包公断后	bao gong duan hou	8
+苞米茬子	bao mi cha zi	130
+包屈	bao qu	66
+报山名	bao shan ming	30
+备不住	bei bu zhu	65
+笨笨咔咔	ben ben ka ka	64
+彪乎乎	biao hu hu	63
+摽劲儿	biao jin er	62
+瘪茄子	bie qie zi	60
+憋屈	bie qu	61
+饽饽	bo bo	59
+卜楞	bo leng	38
+不打锛儿	bu da ben er	101
+不缕会儿	bu lv hui er	100
+不是物	bu shi wu	58
+不玩儿活儿	bu wan er huo er	99
+不着调	bu zhao diao	57
+岔纰	cha pi	49
+馇条	cha tiao	133
+吵儿巴火	chao er ba huo	162
+扯犊子	che du zi	137
+臭得瑟	chou de se	104
+刺挠	ci nao	95
+大观灯	da guan deng	24
+大块雪糕	da kuai xue gao	132
+倒骑驴	dao qi lv	113
+倒腾	dao teng	34
+得瑟	de se	168
+犊子	du zi	108
+嗯呐	en na	94
+嗯哪	en na	178
+二倚子	er yi zi	180
+反正对花	fan zheng dui hua	19
+放风筝	fang feng zheng	11
+富贵九子图	fu gui jiu zi tu	4
+夫妻串门	fu qi chuan men	6
+噶哈	ga ha	93
+噶哈嗫	ga ha nie	91
+噶哈玩意儿	ga ha wan yi er	92
+嘎拉哈	ga la ha	169
+胳肢窝	ga zhi wo	161
+干哈	gan ha	174
+干哈玩意	gan ha wan yi	173
+赶趟	gan tang	51
+干仗	gan zhang	183
+高老庄	gao lao zhuang	12
+隔路	ge lu	56
+咯能	ge neng	138
+硌应	ge ying	182
+沟满壕平	gou man hao ping	32
+逛新城	guang xin cheng	9
+滚犊子	gun du zi	136
+锅包肉	guo bao rou	128
+海了	hai le	160
+海了去了	hai le qu le	159
+饸饹条	he ge tiao	107
+涸旯	he la	170
+黑瞎子	hei xia zi	114
+红焖肉	hong men rou	127
+红月娥做梦	hong yue e zuo meng	26
+护犊子	hu du zi	158
+忽悠	hu you	43
+回杯记	hui bei ji	14
+祸祸	huo huo	156
+汲菜粉	ji cai fen	118
+喞个啷	ji ge lang	41
+鲫瓜子	ji gua zi	143
+急歪	ji wai	144
+鲫鱼瓜子	ji yu gua zi	88
+煎粉	jian fen	131
+尖椒干豆腐	jian jiao gan dou fu	126
+卡吧裆	ka ba dang	135
+卡倒	ka dao	106
+看秧歌	kan yang ge	22
+烤冷面	kao leng mian	103
+棵碜	ke chen	184
+拉场戏	la chang xi	25
+拉倒	la dao	52
+老鼻子了	lao bi zi le	167
+唠嗑	lao ke	83
+老么卡刺眼	lao me ka ci yan	35
+冷不丁	leng bu ding	42
+李连贵	li lian gui	123
+李连贵熏肉大饼	li lian gui xun rou da bing	124
+撩扯	liao che	84
+撩闲	liao xian	85
+列巴	lie ba	141
+刘姥姥还乡	liu lao lao huan xiang	28
+熘肉段	liu rou duan	129
+马寡妇开店	ma gua fu kai dian	3
+麻将豆腐	ma jiang dou fu	21
+蚂蛉	ma ling	111
+麻溜	ma liu	166
+马前泼水	ma qian po shui	16
+蚂蚱子	ma zha zi	112
+埋汰	mai tai	181
+毛楞	mao leng	54
+嚰叽	me ji	165
+墨迹	mo ji	105
+那可不	na ke bu	147
+挠岗	nao gang	40
+脑瓜子	nao gua zi	37
+闹挺	nao ting	46
+脑袖子	nao xiu zi	36
+能歪	neng wai	179
+尿性	niao xing	31
+攀亲家	pan qing jia	18
+破闷儿	po men er	116
+婆婆丁	po po ding	175
+欠不登	qian bu deng	152
+欠儿不登	qian er bu deng	90
+欠儿欠儿的	qian er qian er de	153
+墙里墙外	qiang li qiang wai	27
+情蘖	qing nie	13
+曲么菜	qu me cai	172
+傻柱子求爱记	sha zhu zi qiu ai ji	15
+上赶子	shang gan zi	89
+上杆子	shang gan zi	145
+神调	shen tiao	20
+十八里相送	shi ba li xiang song	10
+石锅拌饭	shi guo ban fan	122
+手闷子	shou men zi	146
+摔三弦	shuai san xian	29
+水梢	shui shao	39
+死乞白列	si qi bai lie	48
+送情郎	song qing lang	2
+酸菜汆白肉	suan cai cuan bai rou	120
+体腾	ti teng	50
+土瘪	tu bie	47
+土拉机	tu la ji	140
+妥了	tuo le	44
+围脖	wei bo	151
+为得罗	wei de luo	139
+无极六受	wu ji liu shou	149
+乌拉草	wu la cao	134
+乌了巴涂	wu le ba tu	53
+惜命	xi ming	157
+显摆	xian bai	150
+小拜年	xiao bai nian	5
+小鸡炖蘑菇	xiao ji dun mo gu	117
+小看牌	xiao kan pai	7
+小看戏	xiao kan xi	17
+小抠儿	xiao kou er	55
+小帽	xiao mao	23
+邪乎	xie hu	33
+熊瞎子	xiong xia zi	115
+血了糊连	xue le hu lian	110
+眼力见	yan li jian	142
+眼力见儿	yan li jian er	87
+扬得二正	yang de er zheng	109
+油茶面	you cha mian	125
+月牙五更	yue ya wu geng	1
+咋地	za di	177
+咋整	za zheng	155
+沾包	zhan bao	154
+猪肉炖粉条	zhu rou dun fen tiao	119

@@ -1,0 +1,147 @@
+# 词库名称: 靖安话
+# 词库分类: 方言
+# 词库描述: 能用就用，不能用额也没有办法。
+# 词条样例: 秀人、困告、麻花、事情严重、所古、乐瓜里
+# 解析词数: 140
+# 解析异常: 0
+
+阿纲	a gang	9
+阿满网吧	a man wang ba	11
+阿婆潭	a po tan	28
+巴了锅	ba le guo	50
+宝峰	bao feng	33
+宝峰寺	bao feng si	32
+包秀	bao xiu	121
+北门胡家	bei men hu jia	17
+被子	bei zi	101
+笨人	ben ren	60
+博士	bo shi	94
+操场	cao chang	55
+差不行	cha bu xing	105
+铲刀	chan dao	77
+吵架	chao jia	53
+吹牛	chui niu	89
+蠢古	chun gu	138
+打洞	da dong	75
+大河	da he	71
+大屁股	da pi gu	7
+搭头	da tou	137
+打眼	da yan	76
+蹬地	deng di	96
+丢人	diu ren	97
+东方街	dong fang jie	25
+东门坡	dong men po	20
+发溜	fa liu	86
+发那	fa na	88
+仿古街	fang gu jie	24
+干洲	gan zhou	40
+高湖	gao hu	38
+高尖	gao jian	80
+搞子里	gao zi li	133
+给脚早里	gei jiao zao li	117
+蛤蟆	ha ma	118
+寒噶	han ga	54
+寒进里	han jin li	84
+河渡里	he du li	72
+和尚	he shang	112
+和尚崽子	he shang zai zi	4
+红薯	hong shu	126
+黄瓜	huang gua	122
+辉哥	hui ge	6
+活命活的精	huo ming huo de jing	43
+鸡爪	ji zhua	116
+剪刀	jian dao	79
+江西省靖安县双溪镇	jiang xi sheng jing an xian shuang xi zhen	41
+靖安二中	jing an er zhong	15
+靖安三中	jing an san zhong	14
+靖安一中	jing an yi zhong	16
+看别人在吃想别人给他吃	kan bie ren zai chi xiang bie ren gei ta chi	47
+看别人在玩想别人给他玩	kan bie ren zai wan xiang bie ren gei ta wan	45
+克毛	ke mao	119
+裤头子改背心	ku tou zi gai bei xin	42
+困告	kun gao	136
+困晒个	kun shai ge	70
+赖死	lai si	74
+乐瓜里	le gua li	123
+了色	le se	3
+雷公尖	lei gong jian	35
+类洗	lei xi	92
+厉害	li hai	67
+良骨力	liang gu li	8
+乱说话	luan shuo hua	87
+麻花	ma hua	132
+马家洲	ma jia zhou	29
+米包的	mi bao de	115
+木匠	mu jiang	93
+南门口	nan men kou	19
+泥啊里	ni a li	135
+泥水匠	ni shui jiang	91
+尼头	ni tou	82
+农机厂	nong ji chang	21
+批婆	pi po	102
+骗人	pian ren	61
+恰噶	qia ga	68
+恰靠	qia kao	66
+切的佛	qie de fo	108
+切灭	qie mie	52
+情况不妙	qing kuang bu miao	62
+情况很糟糕	qing kuang hen zao gao	51
+蚯蚓	qiu yin	83
+去玩	qu wan	65
+人力三轮车	ren li san lun che	95
+仁首	ren shou	34
+仁首大桥	ren shou da qiao	2
+仁首中学	ren shou zhong xue	1
+三爪仑	san zhao lun	31
+森林公园	sen lin gong yuan	30
+石井	shi jing	26
+石马	shi ma	27
+石马中路	shi ma zhong lu	22
+事情严重	shi qing yan zhong	128
+失误	shi wu	130
+受吃	shou chi	48
+受到靠	shou dao kao	46
+受死	shou si	44
+薯梗	shu geng	124
+耍赖	shua lai	73
+睡觉	shui jiao	58
+水口	shui kou	36
+说废话	shuo fei hua	85
+说话	shuo hua	63
+硕拉稀	shuo la xi	106
+说抛	shuo pao	90
+所古	suo gu	127
+所广里	suo guang li	125
+踏八	ta ba	131
+太阳	tai yang	81
+滩尸	tan shi	57
+桃源	tao yuan	37
+特古老	te gu lao	109
+脱的卵	tuo de luan	129
+驼里	tuo li	78
+哇事	wa shi	64
+完蛋了	wan dan le	107
+网城网吧	wang cheng wang ba	13
+尾巴	wei ba	114
+威风	wei feng	99
+窝尚	wo shang	113
+窝唐里	wo tang li	56
+五丰网吧	wu feng wang ba	12
+无各虫里	wu ge chong li	104
+蜈蚣	wu gong	103
+西门舒家	xi men shu jia	18
+习气	xi qi	100
+线粉	xian fen	10
+献世	xian shi	98
+香田	xiang tian	39
+秀人	xiu ren	139
+沿河路	yan he lu	23
+淹死的	yan si de	69
+一包药	yi bao yao	140
+勇哥	yong ge	5
+玉米	yu mi	120
+载喔	zai wo	111
+这人有点废	zhe ren you dian fei	59
+知了	zhi liao	134
+种田	zhong tian	110
+状况不乐观	zhuang kuang bu le guan	49

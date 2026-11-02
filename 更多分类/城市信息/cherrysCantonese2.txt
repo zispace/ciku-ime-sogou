@@ -1,0 +1,61 @@
+# 词库名称: cherry‘sCantonese2
+# 词库分类: 广东
+# 词库描述: 咯咯咯
+# 词条样例: 嘎喇、等陣、睇下、果啲
+# 解析词数: 54
+# 解析异常: 0
+
+俾你	bi ni	27
+卟匿匿	bu ni ni	25
+嘚喇	de la	32
+等陣	deng zhen	37
+睇下	di xia	49
+點啊	dian a	2
+點解	dian jie	39
+點算	dian suan	1
+嗯嗯	en en	10
+而家	er jia	38
+嘎喇	ga la	51
+噶喇	ga la	52
+咁啊	gan a	17
+咁啱嘅	gan yan ge	16
+搞掂	gao dian	40
+嘅咩	ge mie	54
+果啲	guo di	48
+果嗰	guo ge	53
+好嘢	hao ye	26
+家陣	jia zhen	36
+咖喇	ka la	50
+哩度	li du	24
+嚟喇	li la	22
+囄喇	li la	23
+嚟咗	li zuo	21
+埋嚟	mai li	20
+埋囄	mai li	19
+冇有	mao you	29
+咪喺咯	mi xi ge	8
+咪住	mi zhu	9
+乜事	mie shi	41
+咩事	mie shi	42
+咩樹	mie shu	14
+乜水	mie shui	43
+咩嘢	mie ye	44
+撇人	pie ren	12
+搵笨	wen ben	45
+揾嘢	wen ye	46
+唔喺	wu xi	30
+喺啊	xi a	47
+喺啵	xi bo	3
+喺咁	xi gan	4
+喺咩	xi mie	33
+啱啱	yan yan	31
+一陣間	yi zhen jian	15
+有冇	you mao	28
+折埋	zhe mai	18
+仲喺	zhong xi	5
+仲要	zhong yao	6
+仲有	zhong you	7
+著草	zhu cao	11
+走佬	zou lao	13
+做乜	zuo mie	34
+做咩	zuo mie	35

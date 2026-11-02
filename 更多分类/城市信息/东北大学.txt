@@ -1,0 +1,138 @@
+# 词库名称: 东北大学
+# 词库分类: 单位机构名
+# 词库描述: 东北大学
+# 词条样例: 科学馆、刘长春体育馆、主楼、一舍西、六舍、建筑馆
+# 解析词数: 131
+# 解析异常: 0
+
+八舍	ba she	115
+百脑汇	bai nao hui	39
+北京街	bei jing jie	12
+北门	bei men	53
+采矿馆	cai kuang guan	131
+材料与冶金学院	cai liao yu ye jin xue yuan	85
+材冶	cai ye	84
+出国	chu guo	5
+大活	da huo	106
+大西门	da xi men	55
+顶好快餐	ding hao kuai can	45
+动车组	dong che zu	11
+东大医院	dong da yi yuan	7
+东门	dong men	57
+东荣宾馆	dong rong bin guan	58
+东软	dong ruan	41
+东软电脑城	dong ruan dian nao cheng	40
+东软集团	dong ruan ji tuan	38
+东软实习	dong ruan shi xi	36
+东软医疗	dong ruan yi liao	37
+二舍东	er she dong	124
+二舍篮球场	er she lan qiu chang	98
+二舍食堂	er she shi tang	28
+二舍西	er she xi	123
+风味餐厅	feng wei can ting	25
+工管	gong guan	80
+工商管理学院	gong shang guan li xue yuan	81
+管理馆	guan li guan	109
+国际合作与交流处	guo ji he zuo yu jiao liu chu	60
+汉卿会堂	han qing hui tang	110
+好口味	hao kou wei	16
+何世礼教学馆	he shi li jiao xue guan	111
+化学馆	hua xue guan	108
+黄金学院	huang jin xue yuan	22
+回民餐厅	hui min can ting	24
+基础学院	ji chu xue yuan	23
+机电馆	ji dian guan	105
+计算机等级考试	ji suan ji deng ji kao shi	1
+计算中心	ji suan zhong xin	0
+机械	ji xie	73
+机械工程及其自动化学院	ji xie gong cheng ji qi zi dong hua xue yuan	75
+机械学院	ji xie xue yuan	74
+继续教育学院	ji xu jiao yu xue yuan	86
+家乐福	jia le fu	14
+家属区	jia shu qu	8
+建筑馆	jian zhu guan	113
+教务处	jiao wu chu	63
+九舍	jiu she	114
+九舍食堂	jiu she shi tang	20
+考研	kao yan	6
+科学馆	ke xue guan	129
+理学院	li xue yuan	89
+理院	li yuan	78
+刘长春体育馆	liu chang chun ti yu guan	128
+六舍	liu she	117
+留学生公寓	liu xue sheng gong yu	59
+南门	nan men	54
+南门出版社书店	nan men chu ban she shu dian	31
+南站	nan zhan	33
+培训餐厅	pei xun can ting	26
+品味快餐	pin wei kuai can	46
+七舍	qi she	116
+软件	ruan jian	76
+软件学院	ruan jian xue yuan	87
+赛千味	sai qian wei	44
+赛千味永和豆浆	sai qian wei yong he dou jiang	42
+三好街	san hao jie	52
+三人行书店	san ren xing shu dian	32
+三舍西区	san she xi qu	122
+邵逸夫教学馆	shao yi fu jiao xue guan	107
+社体	she ti	82
+社团联合会	she tuan lian he hui	66
+沈阳北站	shen yang bei zhan	34
+沈阳站	shen yang zhan	35
+生物医学工程	sheng wu yi xue gong cheng	47
+四舍	si she	119
+桃仙机场	tao xian ji chang	10
+体育部	ti yu bu	83
+体育场	ti yu chang	100
+体育馆	ti yu guan	101
+图书馆	tu shu guan	112
+托福	tuo fu	3
+托业	tuo ye	2
+外国语学院	wai guo yu xue yuan	70
+外事处	wai shi chu	61
+外语	wai yu	69
+外语学院	wai yu xue yuan	68
+文法	wen fa	79
+文法学院	wen fa xue yuan	88
+文化路	wen hua lu	50
+文化路立交桥	wen hua lu li jiao qiao	13
+文体西路	wen ti xi lu	51
+五舍	wu she	118
+五五体育场	wu wu ti yu chang	103
+校部	xiao bu	65535
+小西门	xiao xi men	56
+信息	xin xi	77
+信息科学与工程学院	xin xi ke xue yu gong cheng xue yuan	94
+信息学馆	xin xi xue guan	102
+信息学院	xin xi xue yuan	93
+学生城食堂	xue sheng cheng shi tang	21
+学生处	xue sheng chu	62
+学生会	xue sheng hui	67
+学生浴池	xue sheng yu chi	30
+雅思	ya si	4
+研究生会	yan jiu sheng hui	64
+研究生院	yan jiu sheng yuan	65
+冶金馆	ye jin guan	130
+易购	yi gou	49
+一舍东	yi she dong	126
+一舍篮球场	yi she lan qiu chang	99
+一舍食堂	yi she shi tang	29
+一舍西	yi she xi	125
+艺术	yi shu	71
+艺术学院	yi shu xue yuan	72
+音乐学院	yin yue xue yuan	15
+永和豆浆	yong he dou jiang	43
+张学良	zhang xue liang	9
+中国工商银行	zhong guo gong shang yin hang	18
+中国建设银行	zhong guo jian she yin hang	19
+中荷	zhong he	95
+中荷生物医学与信息工程学院	zhong he sheng wu yi xue yu xin xi gong cheng xue yuan	97
+中荷生医	zhong he sheng yi	96
+中心花园	zhong xin hua yuan	104
+中心食堂	zhong xin shi tang	27
+主楼	zhu lou	127
+主楼广场	zhu lou guang chang	48
+自动化	zi dong hua	17
+资土	zi tu	91
+资土学院	zi tu xue yuan	92
+资源与土木工程学院	zi yuan yu tu mu gong cheng xue yuan	90

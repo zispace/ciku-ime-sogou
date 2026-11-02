@@ -1,0 +1,58 @@
+# 词库名称: 云南旅游
+# 词库分类: 云南
+# 词库描述: 云南旅游景点及地区
+# 词条样例: 中甸、丽江、贰万、大理古城、虎跳峡
+# 解析词数: 51
+# 解析异常: 0
+
+捌佰	ba bai	11
+捌仟	ba qian	20
+捌拾	ba shi	2
+捌万	ba wan	30
+大理	da li	48
+大理古城	da li gu cheng	39
+德钦	de qin	44
+贰佰	er bai	17
+贰仟	er qian	26
+贰拾	er shi	8
+贰万	er wan	36
+虎跳峡	hu tiao xia	51
+玖佰	jiu bai	10
+玖仟	jiu qian	19
+玖拾	jiu shi	1
+玖万	jiu wan	29
+昆明	kun ming	47
+丽江	li jiang	49
+丽江古城	li jiang gu cheng	40
+陆佰	liu bai	13
+陆仟	liu qian	22
+陆拾	liu shi	4
+陆万	liu wan	32
+品质团	pin zhi tuan	41
+柒佰	qi bai	12
+柒仟	qi qian	21
+柒拾	qi shi	3
+柒万	qi wan	31
+瑞丽	rui li	42
+叁佰	san bai	16
+叁仟	san qian	25
+叁拾	san shi	7
+叁万	san wan	35
+拾万	shi wan	28
+肆佰	si bai	15
+四方街	si fang jie	38
+肆仟	si qian	24
+肆拾	si shi	6
+肆万	si wan	34
+腾冲	teng chong	43
+伍佰	wu bai	14
+伍仟	wu qian	23
+伍拾	wu shi	5
+伍万	wu wan	33
+香格里拉	xiang ge li la	46
+壹佰	yi bai	18
+壹仟	yi qian	27
+壹拾	yi shi	9
+壹万	yi wan	37
+云南省国际旅行社	yun nan sheng guo ji lv xing she	50
+中甸	zhong dian	45

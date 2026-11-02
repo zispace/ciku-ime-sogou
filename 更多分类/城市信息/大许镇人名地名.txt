@@ -1,0 +1,271 @@
+# 词库名称: 大许镇人名地名
+# 词库分类: 江苏
+# 词库描述: 适用江苏铜山大许
+# 词条样例: 苏文、狄传福、李广夫、王以旺、刘振明
+# 解析词数: 264
+# 解析异常: 0
+
+安丘市	an qiu shi	82
+宝应县	bao ying xian	130
+滨州地区	bin zhou di qu	14
+滨州市	bin zhou shi	13
+博兴县	bo xing xian	9
+财政所长	cai zheng suo chang	191
+苍山县	cang shan xian	28
+曹庆峰	cao qing feng	247
+曹县	cao xian	2
+长岛县	chang dao xian	69
+昌乐县	chang le xian	79
+长清县	chang qing xian	101
+常熟市	chang shu shi	108
+昌邑市	chang yi shi	80
+茌平县	chi ping xian	18
+大吴村	da wu cun	221
+单集镇	dan ji zhen	161
+丹徒县	dan tu xian	116
+丹阳市	dan yang shi	117
+党委副书记	dang wei fu shu ji	210
+德州市	de zhou shi	43
+狄传福	di chuan fu	262
+丁步金	ding bu jin	169
+丁磊	ding lei	165
+定陶县	ding tao xian	1
+东阿县	dong a xian	16
+东海县	dong hai xian	148
+东佳纺织	dong jia fang zhi	217
+东平县	dong ping xian	51
+东平镇	dong ping zhen	50
+房亭村	fang ting cun	220
+肥城县	fei cheng xian	49
+费县	fei xian	27
+丰县	feng xian	150
+妇联主席	fu lian zhu xi	181
+副主任	fu zhu ren	200
+副组长	fu zu zhang	208
+赣榆县	gan yu xian	146
+高淳县	gao chun xian	156
+高密市	gao mi shi	81
+高青县	gao qing xian	91
+高唐县	gao tang xian	20
+高邮市	gao you shi	133
+耿美侠	geng mei xia	199
+龚平	gong ping	224
+工作人员	gong zuo ren yuan	193
+灌南县	guan nan xian	145
+冠县	guan xian	15
+灌云县	guan yun xian	147
+广达木业	guang da mu ye	219
+广饶县	guang rao xian	87
+规划办	gui hua ban	187
+海安县	hai an xian	121
+海门市	hai men shi	123
+海阳市	hai yang shi	70
+海英	hai ying	263
+海镇长	hai zhen zhang	167
+邗江县	han jiang xian	131
+韩向坤	han xiang kun	172
+荷泽市	he ze shi	6
+洪泽县	hong ze xian	140
+后王村	hou wang cun	163
+胡长平	hu chang ping	231
+淮安市	huai an shi	143
+淮阴市	huai yin shi	144
+淮阴县	huai yin xian	142
+桓台县	huan tai xian	92
+惠民	hui min	10
+季龙	ji long	194
+即墨市	ji mo shi	93
+济宁市	ji ning shi	65
+纪委副书记	ji wei fu shu ji	202
+纪委书记	ji wei shu ji	206
+济阳县	ji yang xian	99
+贾祥建	jia xiang jian	186
+嘉祥县	jia xiang xian	59
+江都市	jiang du shi	132
+江宁县	jiang ning xian	160
+江浦县	jiang pu xian	159
+姜堰市	jiang yan shi	128
+江阴市	jiang yin shi	112
+胶南市	jiao nan shi	97
+胶州市	jiao zhou shi	96
+靳春玲	jin chun ling	236
+金刚	jin gang	170
+金湖县	jin hu xian	138
+金坛市	jin tan shi	114
+金乡县	jin xiang xian	60
+靖江市	jing jiang shi	126
+莒南县	ju nan xian	25
+句容市	ju rong shi	118
+莒县	ju xian	45
+巨野县	ju ye xian	0
+鄄城县	juan cheng xian	5
+垦利县	ken li xian	88
+孔伟	kong wei	260
+昆山市	kun shan shi	105
+莱芜市	lai wu shi	44
+莱西市	lai xi shi	94
+莱阳市	lai yang shi	75
+莱州市	lai zhou shi	74
+乐陵市	le ling shi	42
+李飞	li fei	197
+李广夫	li guang fu	259
+李广侠	li guang xia	192
+利津县	li jin xian	86
+李俊	li jun	238
+李克安	li ke an	250
+李克仿	li ke fang	240
+李克华	li ke hua	246
+李克宽	li ke kuan	249
+李克文	li ke wen	241
+李雷	li lei	173
+李敏	li min	180
+李培玉	li pei yu	252
+李全春	li quan chun	223
+李瑞金	li rui jin	243
+溧水县	li shui xian	157
+李伟	li wei	176
+李为禄	li wei lu	248
+李孝洪	li xiao hong	256
+溧阳市	li yang shi	113
+梨园村	li yuan cun	214
+涟水县	lian shui xian	141
+连云港市	lian yun gang shi	149
+梁山县	liang shan xian	55
+聊城市	liao cheng shi	22
+临清市	lin qing shi	21
+临朐县	lin qu xian	78
+临沭县	lin shu xian	23
+临沂市	lin yi shi	32
+临邑县	lin yi xian	33
+陵县	ling xian	40
+刘广雷	liu guang lei	211
+刘汉丰	liu han feng	230
+六合县	liu he xian	158
+刘健	liu jian	174
+刘景玲	liu jing ling	226
+刘景旺	liu jing wang	190
+刘振明	liu zhen ming	255
+龙口市	long kou shi	76
+蒙阴县	meng yin xian	24
+宁津县	ning jin xian	39
+宁阳县	ning yang xian	53
+宁阳镇	ning yang zhen	52
+农技中心	nong ji zhong xin	183
+农经中心	nong jing zhong xin	189
+沛县	pei xian	151
+蓬莱市	peng lai shi	72
+邳州市	pi zhou shi	155
+平度市	ping du shi	95
+平邑县	ping yi xian	26
+平阴县	ping yin xian	100
+平原县	ping yuan xian	35
+启东市	qi dong shi	122
+齐河县	qi he xian	38
+戚建民	qi jian min	244
+栖霞市	qi xia shi	71
+庆云县	qing yun xian	36
+青州市	qing zhou shi	85
+曲阜市	qu fu shi	64
+日照市	ri zhao shi	47
+荣成市	rong cheng shi	66
+如东县	ru dong xian	120
+如皋市	ru gao shi	125
+乳山市	ru shan shi	68
+沙庄村	sha zhuang cun	215
+单县	shan xian	4
+商河县	shang he xian	98
+邵明伟	shao ming wei	164
+莘县	shen xian	17
+盛传芹	sheng chuan qin	212
+寿光市	shou guang shi	83
+沭阳县	shu yang xian	135
+司法所长	si fa suo chang	198
+泗水县	si shui xian	56
+泗阳县	si yang xian	134
+宿迁市	su qian shi	137
+苏书记	su shu ji	168
+苏文	su wen	264
+宿豫县	su yu xian	136
+苏州市	su zhou shi	109
+睢宁县	sui ning xian	152
+孙继武	sun ji wu	213
+孙晋成	sun jin cheng	251
+泰安市	tai an shi	54
+太仓市	tai cang shi	106
+太山村	tai shan cun	222
+泰兴市	tai xing shi	127
+郯城县	tan cheng xian	30
+藤州市	teng zhou shi	89
+天杰酒业	tian jie jiu ye	218
+调解员	tiao jie yuan	195
+佟飞	tong fei	166
+铜山县	tong shan xian	153
+通州市	tong zhou shi	124
+土地所	tu di suo	185
+团委书记	tuan wei shu ji	179
+王成	wang cheng	205
+王传萍	wang chuan ping	203
+王立超	wang li chao	188
+王文峰	wang wen feng	254
+王以旺	wang yi wang	258
+微山县	wei shan xian	58
+文登市	wen deng shi	67
+汶上县	wen shang xian	57
+武城县	wu cheng xian	37
+无棣县	wu di xian	7
+吴计树	wu ji shu	233
+吴江市	wu jiang shi	103
+武进市	wu jin shi	115
+五莲县	wu lian xian	46
+吴县市	wu xian shi	104
+吴永	wu yong	234
+锡山市	xi shan shi	111
+夏津县	xia jin xian	34
+夏淑玲	xia shu ling	242
+小墩村	xiao dun cun	162
+谢庆智	xie qing zhi	184
+新城镇	xin cheng zhen	48
+信访办	xin fang ban	201
+新沂市	xin yi shi	154
+兴化市	xing hua shi	129
+徐敏	xu min	171
+许冉	xu ran	178
+徐善华	xu shan hua	175
+盱眙县	xu yi xian	139
+烟台市	yan tai shi	77
+兖州市	yan zhou shi	63
+阳谷县	yang gu xian	19
+阳信县	yang xin xian	8
+扬中市	yang zhong shi	119
+沂南县	yi nan xian	31
+沂水县	yi shui xian	29
+宜兴市	yi xing shi	110
+沂源县	yi yuan xian	90
+禹城市	yu cheng shi	41
+鱼台县	yu tai xian	61
+郓城县	yun cheng xian	3
+沾化县	zhan hua xian	11
+张夫光	zhang fu guang	245
+张夫亚	zhang fu ya	232
+张夫玉	zhang fu yu	235
+张家港市	zhang jia gang shi	107
+章丘市	zhang qiu shi	102
+张维超	zhang wei chao	253
+赵昌富	zhao chang fu	229
+赵广	zhao guang	228
+赵鹏	zhao peng	227
+赵庆安	zhao qing an	225
+赵庆祝	zhao qing zhu	261
+招远市	zhao yuan shi	73
+政法委书记	zheng fa wei shu ji	209
+郑庙村	zheng miao cun	216
+周红艳	zhou hong yan	182
+周兴成	zhou xing cheng	207
+诸城市	zhu cheng shi	84
+朱春春	zhu chun chun	257
+朱祥开	zhu xiang kai	239
+朱祥心	zhu xiang xin	237
+综治办	zong zhi ban	196
+邹城市	zou cheng shi	62
+邹平县	zou ping xian	12
+组织委员	zu zhi wei yuan	204

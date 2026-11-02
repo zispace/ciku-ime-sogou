@@ -1,0 +1,86 @@
+# 词库名称: 湘潭方言
+# 词库分类: 方言
+# 词库描述: 方便主席家乡人们
+# 词条样例: 乓肿滴、溜尖滴、笔斥滴、愣软滴、刮瘦滴、嗝粗滴
+# 解析词数: 79
+# 解析异常: 0
+
+艾沙巴赢	ai sha ba ying	28
+傲腿	ao tui	34
+坝缸子	ba gang zi	8
+绊颈	ban jing	33
+绷硬滴	beng ying di	70
+笔斥滴	bi chi di	71
+布鸽子	bu ge zi	44
+财闷子	cai men zi	41
+侧厄困	ce e kun	13
+搭白	da bai	25
+打港	da gang	22
+带笼子	dai long zi	27
+蛋个个	dan ge ge	55
+凳都	deng dou	30
+屌记根	diao ji gen	1
+陡然间	dou ran jian	14
+放亮滴	fang liang di	78
+飞婆子	fei po zi	39
+嗝粗滴	ge cu di	63
+狗崽记	gou zai ji	52
+刮瘦滴	gua shou di	68
+鬼芹滴	gui qin di	11
+哈弓子	ha gong zi	42
+哼哼	heng heng	37
+后一子	hou yi zi	2
+鸡咯咯	ji ge ge	56
+叫干滴	jiao gan di	61
+介湿滴	jie shi di	62
+接砣	jie tuo	24
+接一子	jie yi zi	4
+晋咸滴	jin xian di	59
+灸麻滴	jiu ma di	35
+灸脑壳	jiu nao ke	36
+匡瓢	kuang piao	26
+烂式跨样	lan shi kua yang	18
+螂称滴	lang cheng di	65
+涝空滴	lao kong di	67
+勒活滴	le huo di	75
+勒胖滴	le pang di	74
+愣软滴	leng ruan di	69
+令光滴	ling guang di	79
+溜尖滴	liu jian di	72
+溜峦滴	liu luan di	73
+溜袜滴	liu wa di	64
+聋破滴	long po di	76
+麻拐露	ma guai lu	45
+麻雀子	ma que zi	43
+猫记	mao ji	51
+妹砣	mei tuo	5
+咩咩些些	mie mie xie xie	31
+灭一子	mie yi zi	3
+木蒂砣	mu di tuo	6
+嬲塞	niao sai	29
+孽像滴	nie xiang di	15
+趴蜜子	pa mi zi	10
+趴实滴	pa shi di	66
+旁海	pang hai	40
+乓肿滴	pang zhong di	77
+喷臭滴	pen chou di	58
+碰香滴	peng xiang di	57
+气躁	qi zao	32
+曲念子	qu nian zi	47
+肉罢罢	rou ba ba	53
+神粒神经	shen li shen jing	21
+探麦	tan mai	23
+桶麻滴	tong ma di	16
+团愣子	tuan leng zi	48
+稀烂滴	xi lan di	20
+西式跨烂	xi shi kua lan	17
+稀下滴	xi xia di	19
+夏利砣	xia li tuo	7
+鸭婆子	ya po zi	46
+盐咬蛋	yan yao dan	12
+羊漾眯	yang yang mi	38
+鱼罢罢	yu ba ba	54
+鱼嫩子	yu nen zi	49
+造孽巴沙	zao nie ba sha	9
+乍齐滴	zha qi di	60
+猪落落	zhu luo luo	50

@@ -1,0 +1,253 @@
+# 词库名称: 徐州移动自办营业厅
+# 词库分类: 江苏
+# 词库描述: 中国移动江苏公司徐州分公司全部自办营业厅名称
+# 词条样例: 祥和小区自办营业厅、马场湖营业厅、新大黄山自办营业厅、生物工程学院营业厅、铜电家园自办营业厅
+# 解析词数: 246
+# 解析异常: 0
+
+阿湖黑埠自办营业厅	a hu hei bu zi ban ying ye ting	3
+安国自办营业厅	an guo zi ban ying ye ting	102
+八里营业厅	ba li ying ye ting	64
+八路自办营业厅	ba lu zi ban ying ye ting	74
+八义集自办营业厅	ba yi ji zi ban ying ye ting	81
+白埠自办营业厅	bai bu zi ban ying ye ting	92
+北沟自办营业厅	bei gou zi ban ying ye ting	10
+奔腾大道营业厅	ben teng da dao ying ye ting	241
+汴塘自办营业厅	bian tang zi ban ying ye ting	169
+草桥自办营业厅	cao qiao zi ban ying ye ting	2
+岔河自办营业厅	cha he zi ban ying ye ting	66
+车夫山自办营业厅	che fu shan zi ban ying ye ting	67
+陈楼自办营业厅	chen lou zi ban ying ye ting	95
+崔寨自办营业厅	cui zhai zi ban ying ye ting	112
+大彭自办营业厅	da peng zi ban ying ye ting	198
+大屯自办营业厅	da tun zi ban ying ye ting	106
+大吴自办营业厅	da wu zi ban ying ye ting	171
+大许自办营业厅	da xu zi ban ying ye ting	168
+大自然营业厅	da zi ran ying ye ting	60
+岱山自办营业厅	dai shan zi ban ying ye ting	78
+戴圩自办营业厅	dai wei zi ban ying ye ting	65
+戴庄自办营业厅	dai zhuang zi ban ying ye ting	76
+单集自办营业厅	dan ji zi ban ying ye ting	193
+刁店自办营业厅	diao dian zi ban ying ye ting	201
+二手机自办营业厅	er shou ji zi ban ying ye ting	97
+房村自办营业厅	fang cun zi ban ying ye ting	186
+凤鸣广场营业厅	feng ming guang chang ying ye ting	155
+丰县常店自办营业厅	feng xian chang dian zi ban ying ye ting	137
+丰县大沙河自办营业厅	feng xian da sha he zi ban ying ye ting	136
+丰县单楼自办营业厅	feng xian dan lou zi ban ying ye ting	140
+丰县范楼自办营业厅	feng xian fan lou zi ban ying ye ting	148
+丰县和集自办营业厅	feng xian he ji zi ban ying ye ting	149
+丰县华山自办营业厅	feng xian hua shan zi ban ying ye ting	138
+丰县欢口自办营业厅	feng xian huan kou zi ban ying ye ting	150
+丰县黄楼自办营业厅	feng xian huang lou zi ban ying ye ting	133
+丰县金陵自办营业厅	feng xian jin ling zi ban ying ye ting	135
+丰县李寨自办营业厅	feng xian li zhai zi ban ying ye ting	142
+丰县梁寨自办营业厅	feng xian liang zhai zi ban ying ye ting	152
+丰县刘王楼自办营业厅	feng xian liu wang lou zi ban ying ye ting	139
+丰县马楼自办营业厅	feng xian ma lou zi ban ying ye ting	145
+丰县沙庄自办营业厅	feng xian sha zhuang zi ban ying ye ting	134
+丰县史小桥自办营业厅	feng xian shi xiao qiao zi ban ying ye ting	144
+丰县师寨自办营业厅	feng xian shi zhai zi ban ying ye ting	151
+丰县首羡自办营业厅	feng xian shou xian zi ban ying ye ting	147
+丰县顺河自办营业厅	feng xian shun he zi ban ying ye ting	143
+丰县宋楼自办营业厅	feng xian song lou zi ban ying ye ting	154
+丰县套楼自办营业厅	feng xian tao lou zi ban ying ye ting	131
+丰县张五楼自办营业厅	feng xian zhang wu lou zi ban ying ye ting	141
+丰县赵庄自办营业厅	feng xian zhao zhuang zi ban ying ye ting	146
+复兴北路营业厅	fu xing bei lu ying ye ting	245
+复兴南路营业厅	fu xing nan lu ying ye ting	213
+港上自办营业厅	gang shang zi ban ying ye ting	96
+港头自办营业厅	gang tou zi ban ying ye ting	20
+高集自办营业厅	gao ji zi ban ying ye ting	52
+高流营业厅	gao liu ying ye ting	6
+高庄自办营业厅	gao zhuang zi ban ying ye ting	178
+高作镇自办营业厅	gao zuo zhen zi ban ying ye ting	37
+耿集自办营业厅	geng ji zi ban ying ye ting	167
+工程学院动感地带营业厅	gong cheng xue yuan dong gan di dai ying ye ting	220
+公园路营业厅	gong yuan lu ying ye ting	31
+古邳镇自办营业厅	gu pi zhen zi ban ying ye ting	55
+官湖自办营业厅	guan hu zi ban ying ye ting	79
+官山镇自办营业厅	guan shan zhen zi ban ying ye ting	40
+郭集自办营业厅	guo ji zi ban ying ye ting	189
+韩山自办营业厅	han shan zi ban ying ye ting	226
+汉王自办营业厅	han wang zi ban ying ye ting	191
+合沟自办营业厅	he gou zi ban ying ye ting	5
+河口自办营业厅	he kou zi ban ying ye ting	108
+何桥自办营业厅	he qiao zi ban ying ye ting	195
+红叶路自办营业厅	hong ye lu zi ban ying ye ting	63
+湖西农场自办营业厅	hu xi nong chang zi ban ying ye ting	110
+胡寨自办营业厅	hu zhai zi ban ying ye ting	116
+淮海食品城自建营业厅	huai hai shi pin cheng zi jian ying ye ting	219
+环城路自办营业厅	huan cheng lu zi ban ying ye ting	240
+黄河新村自办营业厅	huang he xin cun zi ban ying ye ting	224
+黄集自办营业厅	huang ji zi ban ying ye ting	185
+黄山自建营业厅	huang shan zi jian ying ye ting	218
+黄圩自办营业厅	huang wei zi ban ying ye ting	32
+火车站俱乐部营业厅	huo che zhan ju le bu ying ye ting	212
+泇口自办营业厅	jia kou zi ban ying ye ting	85
+贾汪百大超市营业厅	jia wang bai da chao shi ying ye ting	182
+贾汪手机卖场营业厅	jia wang shou ji mai chang ying ye ting	180
+贾汪团结路营业厅	jia wang tuan jie lu ying ye ting	181
+贾汪外呼营业厅	jia wang wai hu ying ye ting	179
+贾汪新工区营业厅	jia wang xin gong qu ying ye ting	166
+建国东路营业厅	jian guo dong lu ying ye ting	217
+江南苑营业厅	jiang nan yuan ying ye ting	99
+江庄自办营业厅	jiang zhuang zi ban ying ye ting	177
+解放路营业厅	jie fang lu ying ye ting	158
+解放南路营业厅	jie fang nan lu ying ye ting	210
+解放西路营业厅	jie fang xi lu ying ye ting	159
+解放中路营业厅	jie fang zhong lu ying ye ting	157
+金山桥营业厅	jin shan qiao ying ye ting	246
+敬安自办营业厅	jing an zi ban ying ye ting	115
+康乐园自办厅	kang le yuan zi ban ting	207
+矿山路营业厅	kuang shan lu ying ye ting	227
+岚山镇自办营业厅	lan shan zhen zi ban ying ye ting	56
+利国镇营业厅	li guo zhen ying ye ting	162
+李集镇自办营业厅	li ji zhen zi ban ying ye ting	35
+连防自办营业厅	lian fang zi ban ying ye ting	82
+梁集镇自办营业厅	liang ji zhen zi ban ying ye ting	36
+凌城镇自办营业厅	ling cheng zhen zi ban ying ye ting	45
+刘集自办营业厅	liu ji zi ban ying ye ting	194
+柳泉自办营业厅	liu quan zi ban ying ye ting	163
+刘圩自办营业厅	liu wei zi ban ying ye ting	34
+柳新自办营业厅	liu xin zi ban ying ye ting	187
+龙固自办营业厅	long gu zi ban ying ye ting	122
+龙集自办营业厅	long ji zi ban ying ye ting	50
+鹿楼自办营业厅	lu lou zi ban ying ye ting	118
+鹿湾自办营业厅	lu wan zi ban ying ye ting	109
+鹿庄自办营业厅	lu zhuang zi ban ying ye ting	174
+绿地小区营业厅	lv di xiao qu ying ye ting	214
+吕梁自办营业厅	lv liang zi ban ying ye ting	197
+马场湖营业厅	ma chang hu ying ye ting	236
+马坡自办营业厅	ma po zi ban ying ye ting	200
+茅村自办营业厅	mao cun zi ban ying ye ting	165
+毛庄自办营业厅	mao zhuang zi ban ying ye ting	161
+煤港路自办营业厅	mei gang lu zi ban ying ye ting	238
+煤建路自办营业厅	mei jian lu zi ban ying ye ting	230
+孟庄自办营业厅	meng zhuang zi ban ying ye ting	111
+民富园自办营业厅	min fu yuan zi ban ying ye ting	211
+碾庄自办营业厅	nian zhuang zi ban ying ye ting	83
+炮车自办营业厅	pao che zi ban ying ye ting	73
+沛县第三营业厅	pei xian di san ying ye ting	127
+沛县东风东路二手机卖场	pei xian dong feng dong lu er shou ji mai chang	130
+沛县歌风路自办营业厅	pei xian ge feng lu zi ban ying ye ting	125
+沛县煤电公司南京路自办营业厅	pei xian mei dian gong si nan jing lu zi ban ying ye ting	126
+沛县燕山营业厅	pei xian yan shan ying ye ting	128
+邳城自办营业厅	pi cheng zi ban ying ye ting	70
+邳州第三营业厅	pi zhou di san ying ye ting	101
+平楼自办营业厅	ping lou zi ban ying ye ting	48
+浦棠自办营业厅	pu tang zi ban ying ye ting	33
+汽车总站自建营业厅	qi che zong zhan zi jian ying ye ting	216
+棋盘自办营业厅	qi pan zi ban ying ye ting	21
+栖山自办营业厅	qi shan zi ban ying ye ting	103
+庆安镇自办营业厅	qing an zhen zi ban ying ye ting	54
+青年路自办营业厅	qing nian lu zi ban ying ye ting	100
+青山泉第二营业厅	qing shan quan di er ying ye ting	176
+邱集镇自办营业厅	qiu ji zhen zi ban ying ye ting	46
+权台自办营业厅	quan tai zi ban ying ye ting	164
+人民东路营业厅	ren min dong lu ying ye ting	160
+三堡自办营业厅	san bao zi ban ying ye ting	199
+沙集镇自办营业厅	sha ji zhen zi ban ying ye ting	53
+邵店自办营业厅	shao dian zi ban ying ye ting	22
+生物工程学院营业厅	sheng wu gong cheng xue yuan ying ye ting	232
+时集自办营业厅	shi ji zi ban ying ye ting	14
+手机城邳州营业厅	shou ji cheng pi zhou ying ye ting	98
+手机城营业厅	shou ji cheng ying ye ting	28
+双沟镇自办营业厅	shuang gou zhen zi ban ying ye ting	38
+双塘自办营业厅	shuang tang zi ban ying ye ting	9
+四户自办营业厅	si hu zi ban ying ye ting	75
+苏北营业厅	su bei ying ye ting	25
+苏山自办营业厅	su shan zi ban ying ye ting	233
+宿羊山自办营业厅	su yang shan zi ban ying ye ting	68
+睢宁威尼斯商城营业厅	sui ning wei ni si shang cheng ying ye ting	62
+孙楼营业厅	sun lou ying ye ting	132
+塔山自办营业厅	ta shan zi ban ying ye ting	170
+太山自办营业厅	tai shan zi ban ying ye ting	175
+滩上自办营业厅	tan shang zi ban ying ye ting	93
+唐店自办营业厅	tang dian zi ban ying ye ting	23
+唐楼自办营业厅	tang lou zi ban ying ye ting	114
+汤木路营业厅	tang mu lu ying ye ting	129
+棠张自办营业厅	tang zhang zi ban ying ye ting	192
+桃园镇自办营业厅	tao yuan zhen zi ban ying ye ting	47
+铁富自办营业厅	tie fu zi ban ying ye ting	77
+铁路营业厅	tie lu ying ye ting	30
+同昌街营业厅	tong chang jie ying ye ting	205
+铜电家园营业厅	tong dian jia yuan ying ye ting	228
+铜电家园自办营业厅	tong dian jia yuan zi ban ying ye ting	229
+铜山路自办营业厅	tong shan lu zi ban ying ye ting	215
+铜山外呼营业厅	tong shan wai hu ying ye ting	206
+土山自办营业厅	tu shan zi ban ying ye ting	90
+瓦窑自办营业厅	wa yao zi ban ying ye ting	8
+王店自办营业厅	wang dian zi ban ying ye ting	119
+王沟营业厅	wang gou ying ye ting	153
+王集镇自办营业厅	wang ji zhen zi ban ying ye ting	49
+王林自办营业厅	wang lin zi ban ying ye ting	43
+王庄自办营业厅	wang zhuang zi ban ying ye ting	17
+魏集镇自办营业厅	wei ji zhen zi ban ying ye ting	44
+魏集自办营业厅	wei ji zi ban ying ye ting	196
+魏庙自办营业厅	wei miao zi ban ying ye ting	124
+五段自办营业厅	wu duan zi ban ying ye ting	121
+吴桥自办营业厅	wu qiao zi ban ying ye ting	190
+西阁街自办营业厅	xi ge jie zi ban ying ye ting	239
+西苑南村自办营业厅	xi yuan nan cun zi ban ying ye ting	223
+西苑营业厅	xi yuan ying ye ting	221
+下淀路营业厅	xia dian lu ying ye ting	243
+祥和小区自办营业厅	xiang he xiao qu zi ban ying ye ting	242
+新大黄山自办营业厅	xin da huang shan zi ban ying ye ting	235
+新大庙自办营业厅	xin da miao zi ban ying ye ting	234
+新店小湖自办营业厅	xin dian xiao hu zi ban ying ye ting	1
+新河自办营业厅	xin he zi ban ying ye ting	71
+新集自办营业厅	xin ji zi ban ying ye ting	88
+新潘塘自办营业厅	xin pan tang zi ban ying ye ting	208
+新庞庄自办营业厅	xin pang zhuang zi ban ying ye ting	231
+新桥石桥自办营业厅	xin qiao shi qiao zi ban ying ye ting	86
+鑫泰花园营业厅	xin tai hua yuan ying ye ting	225
+新沂城岗自办营业厅	xin yi cheng gang zi ban ying ye ting	4
+新沂市阿湖自办营业厅	xin yi shi a hu zi ban ying ye ting	12
+新沂市墨河自办营业厅	xin yi shi mo he zi ban ying ye ting	11
+新沂市南京路手机城卖场营业厅	xin yi shi nan jing lu shou ji cheng mai chang ying ye ting	29
+新沂市埝头自办营业厅	xin yi shi nian tou zi ban ying ye ting	18
+新沂市踢球自办营业厅	xin yi shi ti qiu zi ban ying ye ting	15
+新沂市王楼自办营业厅	xin yi shi wang lou zi ban ying ye ting	16
+新沂市新安自办营业厅	xin yi shi xin an zi ban ying ye ting	13
+新沂市新店自办营业厅	xin yi shi xin dian zi ban ying ye ting	19
+新沂市徐塘自办营业厅	xin yi shi xu tang zi ban ying ye ting	7
+新沂钟吾路卖场营业厅	xin yi zhong wu lu mai chang ying ye ting	27
+邢楼自办营业厅	xing lou zi ban ying ye ting	94
+徐楼自办营业厅	xu lou zi ban ying ye ting	87
+徐州外呼营业厅	xu zhou wai hu ying ye ting	222
+徐州移动手机城营业厅	xu zhou yi dong shou ji cheng ying ye ting	237
+徐庄自办营业厅	xu zhuang zi ban ying ye ting	172
+薛集自办营业厅	xue ji zi ban ying ye ting	89
+沿湖自办厅	yan hu zi ban ting	204
+闫集自办营业厅	yan ji zi ban ying ye ting	107
+燕子埠自办营业厅	yan zi bu zi ban ying ye ting	91
+杨屯自办营业厅	yang tun zi ban ying ye ting	104
+杨庄自办营业厅	yang zhuang zi ban ying ye ting	244
+姚集镇自办营业厅	yao ji zhen zi ban ying ye ting	39
+窑湾自办营业厅	yao wan zi ban ying ye ting	24
+义安矿自办厅	yi an kuang zi ban ting	202
+议堂自办营业厅	yi tang zi ban ying ye ting	72
+伊庄自办营业厅	yi zhuang zi ban ying ye ting	188
+元府东路营业厅	yuan fu dong lu ying ye ting	59
+元府西路营业厅	yuan fu xi lu ying ye ting	57
+鸳楼自办营业厅	yuan lou zi ban ying ye ting	120
+圆梦花园营业厅	yuan meng hua yuan ying ye ting	209
+占城自办营业厅	zhan cheng zi ban ying ye ting	84
+张集矿自办营业厅	zhang ji kuang zi ban ying ye ting	203
+张集自办营业厅	zhang ji zi ban ying ye ting	184
+张圩自办营业厅	zhang wei zi ban ying ye ting	51
+张寨自办营业厅	zhang zhai zi ban ying ye ting	117
+张庄自办营业厅	zhang zhuang zi ban ying ye ting	123
+赵墩自办营业厅	zhao dun zi ban ying ye ting	80
+郑集自办营业厅	zheng ji zi ban ying ye ting	183
+中山路手机商城营业厅	zhong shan lu shou ji shang cheng ying ye ting	58
+中山路营业厅	zhong shan lu ying ye ting	61
+钟吾路营业厅	zhong wu lu ying ye ting	26
+中阳大道手机城	zhong yang da dao shou ji cheng	156
+朱集自办营业厅	zhu ji zi ban ying ye ting	41
+朱楼自办营业厅	zhu lou zi ban ying ye ting	42
+朱王庄自办营业厅	zhu wang zhuang zi ban ying ye ting	105
+朱寨自办营业厅	zhu zhai zi ban ying ye ting	113
+紫庄自办营业厅	zi zhuang zi ban ying ye ting	173
+邹庄自办营业厅	zou zhuang zi ban ying ye ting	69

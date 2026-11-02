@@ -1,0 +1,57 @@
+# 词库名称: 河北省遵化市地域名称
+# 词库分类: 河北
+# 词库描述: 遵化市的地域名称词库
+# 词条样例: 遵化镇、小厂乡、苏家洼、崔家庄、铁厂镇
+# 解析词数: 50
+# 解析异常: 0
+
+堡子店	bu zi dian	20
+堡子店镇	bu zi dian zhen	19
+崔家庄	cui jia zhuang	40
+崔家庄乡	cui jia zhuang xiang	39
+党峪	dang yu	7
+党峪镇	dang yu zhen	8
+地北头	di bei tou	32
+地北头镇	di bei tou zhen	31
+东旧寨	dong jiu zhai	38
+东旧寨镇	dong jiu zhai zhen	37
+东陵	dong ling	12
+东陵满族乡	dong ling man zu xiang	11
+东新庄	dong xin zhuang	28
+东新庄镇	dong xin zhuang zhen	27
+侯家寨	hou jia zhai	48
+侯家寨乡	hou jia zhai xiang	47
+建明	jian ming	42
+建明镇	jian ming zhen	41
+刘备寨	liu bei zhai	30
+刘备寨乡	liu bei zhai xiang	29
+马兰峪	ma lan yu	14
+马兰峪镇	ma lan yu zhen	13
+娘娘庄	niang niang zhuang	34
+娘娘庄乡	niang niang zhuang xiang	33
+平安城	ping an cheng	26
+平安城镇	ping an cheng zhen	25
+石门	shi men	10
+石门镇	shi men zhen	9
+苏家洼	su jia wa	44
+苏家洼镇	su jia wa zhen	43
+汤泉	tang quan	16
+汤泉满族乡	tang quan man zu xiang	15
+铁厂	tie chang	36
+铁厂镇	tie chang zhen	35
+团瓢庄	tuan piao zhuang	3
+团瓢庄乡	tuan piao zhuang xiang	1
+西留村	xi liu cun	4
+西留村乡	xi liu cun xiang	2
+西三里	xi san li	22
+西三里乡	xi san li xiang	21
+西下营	xi xia ying	18
+西下营满族乡	xi xia ying man zu xiang	17
+小厂	xiao chang	46
+小厂乡	xiao chang xiang	45
+新店子	xin dian zi	24
+新店子镇	xin dian zi zhen	23
+兴旺寨	xing wang zhai	6
+兴旺寨乡	xing wang zhai xiang	5
+遵化	zun hua	50
+遵化镇	zun hua zhen	49

@@ -1,0 +1,85 @@
+# 词库名称: 西藏
+# 词库分类: 西藏
+# 词库描述: 我心中的冰雪圣洁
+# 词条样例: 察雅县、妥坝县、泽当、乃东县、朗县
+# 解析词数: 78
+# 解析异常: 0
+
+安多县	an duo xian	57
+昂仁县	ang ren xian	20
+巴青县	ba qing xian	65
+八宿县	ba xiu xian	49
+白朗县	bai lang xian	30
+班戈县	ban ge xian	61
+比如县	bi ru xian	63
+边坝县	bian ba xian	45
+波密县	bo mi xian	5
+察雅县	cha ya xian	52
+察隅县	cha yu xian	2
+昌都县	chang du xian	55
+措美县	cuo mei xian	34
+错那县	cuo na xian	36
+措勤县	cuo qin xian	12
+达孜县	da zi xian	77
+当雄县	dang xiong xian	68
+定结县	ding jie xian	24
+丁青县	ding qing xian	43
+定日县	ding ri xian	22
+堆龙德庆县	dui long de qing xian	69
+噶尔县	ga er xian	11
+改则县	gai ze xian	13
+岗巴县	gang ba xian	26
+革吉县	ge ji xian	14
+工布江达县	gong bu jiang da xian	6
+贡嘎县	gong ga xian	74
+贡觉县	gong jue xian	53
+吉隆县	ji long xian	18
+加查县	jia cha xian	38
+嘉黎县	jia li xian	62
+江达县	jiang da xian	54
+江孜县	jiang zi xian	29
+康马县	kang ma xian	28
+拉萨市	la sa shi	78
+拉孜县	la zi xian	23
+浪卡子县	lang ka zi xian	72
+朗县	lang xian	4
+类乌齐县	lei wu qi xian	44
+林芝	lin zhi	7
+林周县	lin zhou xian	67
+隆子县	long zi xian	37
+洛隆县	luo long xian	46
+洛扎县	luo zha xian	71
+芒康县	mang kang xian	50
+米林县	mi lin xian	3
+墨脱县	mo tuo xian	1
+墨竹工卡县	mo zhu gong ka xian	76
+那曲县	na qu xian	66
+乃东县	nai dong xian	41
+南木林县	nan mu lin xian	32
+尼玛县	ni ma xian	59
+尼木县	ni mu xian	70
+聂拉木县	nie la mu xian	21
+聂荣县	nie rong xian	56
+普兰县	pu lan xian	10
+琼结县	qiong jie xian	35
+曲水县	qu shui xian	75
+曲松县	qu song xian	39
+仁布县	ren bu xian	31
+日喀则地区	ri ka ze di qu	33
+日土县	ri tu xian	8
+萨嘎县	sa ga xian	19
+萨迦县	sa jia xian	25
+桑日县	sang ri xian	40
+申扎县	shen zha xian	60
+狮泉河	shi quan he	15
+双湖	shuang hu	58
+索县	suo xian	64
+妥坝县	tuo ba xian	47
+谢通门县	xie tong men xian	16
+亚东县	ya dong xian	27
+盐井县	yan jing xian	48
+泽当	ze dang	42
+札达县	zha da xian	9
+扎囊县	zha nang xian	73
+仲巴县	zhong ba xian	17
+左贡县	zuo gong xian	51

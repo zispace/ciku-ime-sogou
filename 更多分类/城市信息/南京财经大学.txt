@@ -1,0 +1,64 @@
+# 词库名称: 南京财经大学
+# 词库分类: 江苏
+# 词库描述: 南京财经大学相关词汇
+# 词条样例: 大成、仙林校区、游子轩、国贸院、会院
+# 解析词数: 57
+# 解析异常: 0
+
+教	a	28
+北苑	bei yuan	43
+北苑食堂	bei yuan shi tang	40
+财管	cai guan	1
+财税学院	cai shui xue yuan	18
+财税院	cai shui yuan	17
+大成	da cheng	48
+大活	da huo	27
+董新华	dong xin hua	25
+法学院	fa xue yuan	11
+福建路校区	fu jian lu xiao qu	39
+公共管理系	gong gong guan li xi	12
+公共教学楼	gong gong jiao xue lou	33
+工管学院	gong guan xue yuan	14
+国贸学院	guo mao xue yuan	22
+国贸院	guo mao yuan	21
+红山学院	hong shan xue yuan	3
+会院	hui yuan	15
+教育超市	jiao yu chao shi	35
+金融学院	jin rong xue yuan	20
+金融院	jin rong yuan	19
+经济学院	jing ji xue yuan	24
+经济院	jing ji yuan	23
+坑	keng	49
+会计学院	kuai ji xue yuan	16
+马克思主义学院	ma ke si zhu yi xue yuan	2
+南财	nan cai	56
+南财大	nan cai da	55
+南财水仙	nan cai shui xian	47
+南京财经大学	nan jing cai jing da xue	57
+桥头校区	qiao tou xiao qu	37
+食工学院	shi gong xue yuan	8
+外语系	wai yu xi	10
+文苑路	wen yuan lu	54
+文苑路三号	wen yuan lu san hao	51
+西苑	xi yuan	44
+西苑食堂	xi yuan shi tang	41
+仙林	xian lin	53
+仙林大市场	xian lin da shi chang	50
+仙林大学城	xian lin da xue cheng	52
+仙林校区	xian lin xiao qu	38
+信工院	xin gong yuan	6
+新闻学系	xin wen xue xi	5
+信息工程学院	xin xi gong cheng xue yuan	7
+行政楼	xing zheng lou	46
+徐从才	xu cong cai	26
+艺术设计系	yi shu she ji xi	9
+营销与物流	ying xiao yu wu liu	13
+应用数学系	ying yong shu xue xi	4
+游子轩	you zi xuan	36
+中苑	zhong yuan	45
+中苑食堂	zhong yuan shi tang	42
+专二	zhuan er	31
+专三	zhuan san	30
+专四	zhuan si	29
+专业楼	zhuan ye lou	34
+专一	zhuan yi	32

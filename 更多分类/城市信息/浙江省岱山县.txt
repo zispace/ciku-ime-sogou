@@ -1,0 +1,64 @@
+# 词库名称: 浙江省岱山县
+# 词库分类: 浙江
+# 词库描述: 都是和岱山县有关的一些词汇
+# 词条样例: 高亭军粮供应所、育才新村、岱东船厂、浪激咀
+# 解析词数: 57
+# 解析异常: 0
+
+安澜路	an lan lu	42
+碧水豪园	bi shui hao yuan	10
+城市阳光	cheng shi yang guang	9
+岱东船厂	dai dong chuan chang	48
+岱东镇	dai dong zhen	7
+岱山初级中学	dai shan chu ji zhong xue	22
+岱山船厂	dai shan chuan chang	3
+岱山电信局	dai shan dian xin ju	35
+岱山技校	dai shan ji xiao	20
+岱山粮食局	dai shan liang shi ju	17
+岱山县	dai shan xian	57
+岱山县政府	dai shan xian zheng fu	15
+岱山一万二发电厂	dai shan yi wan er fa dian chang	1
+岱山邮政局	dai shan you zheng ju	34
+岱山职业技校	dai shan zhi ye ji xiao	21
+岱山中学	dai shan zhong xue	23
+岱西镇	dai xi zhen	6
+对港山	dui gang shan	28
+高亭船厂	gao ting chuan chang	2
+高亭二村	gao ting er cun	54
+高亭供粮所	gao ting gong liang suo	18
+高亭军供所	gao ting jun gong suo	13
+高亭军粮供应所	gao ting jun liang gong ying suo	12
+高亭老年俱乐部	gao ting lao nian ju le bu	16
+高亭小学	gao ting xiao xue	25
+高亭一村	gao ting yi cun	55
+高亭镇	gao ting zhen	56
+高亭镇政府	gao ting zhen zheng fu	14
+高亭中学	gao ting zhong xue	24
+高显庙	gao xian miao	30
+海鲜夜排档	hai xian ye pai dang	26
+华之友超市	hua zhi you chao shi	40
+环城路	huan cheng lu	38
+黄家弄	huang jia nong	43
+康园新村	kang yuan xin cun	11
+浪激咀	lang ji ju	51
+磨心山	mo xin shan	19
+农业村	nong ye cun	52
+蓬莱公园	peng lai gong yuan	31
+蓬莱新村	peng lai xin cun	33
+清泰路	qing tai lu	45
+三江购物城	san jiang gou wu cheng	39
+沙洋镇	sha yang zhen	5
+山外路	shan wai lu	37
+水兵码头	shui bing ma tou	46
+台客隆超市	tai ke long chao shi	41
+仙洲桥	xian zhou qiao	27
+叶家弄	ye jia nong	44
+义火寺	yi huo si	29
+邮电路	you dian lu	36
+育才新村	yu cai xin cun	32
+渔业村	yu ye cun	53
+渔业基地	yu ye ji di	47
+闸口二村	zha kou er cun	49
+闸口一村	zha kou yi cun	50
+朱家尖	zhu jia jian	4
+竹屿新区	zhu yu xin qu	8

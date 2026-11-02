@@ -1,0 +1,263 @@
+# 词库名称: 贵阳方言大集合
+# 词库分类: 贵州
+# 词库描述: 贵阳方言集合在一起，和自己的朋友网上聊天、发表评论时非常有用。很多忘记了传统贵阳话的人，都可以用它来找回最纯正的贵阳话。值得一试。
+# 词条样例: 咋个、拉们、虚火、拿客、闹得很
+# 解析词数: 256
+# 解析异常: 0
+
+阿儿	a er	127
+阿个	a ge	253
+阿么	a me	116
+半截	ban jie	230
+刨烦	bao fan	29
+包谷	bao gu	140
+宝脚	bao jiao	210
+背篼	bei dou	229
+崩皮皮	beng pi pi	86
+不得	bu de	197
+不克	bu ke	47
+财得很	cai de hen	148
+茶叶货	cha ye huo	224
+吃不得	chi bu de	217
+吃喝皮	chi he pi	20
+吃豁屁	chi huo pi	119
+出杠头	chu gang tou	55
+锄头把	chu tou ba	70
+川麻	chuan ma	26
+戳笨	chuo ben	115
+戳怪噜	chuo guai lu	73
+撮笨	cuo ben	223
+搓麻将	cuo ma jiang	174
+单挑	dan tiao	97
+当包当事	dang bao dang shi	43
+当包当肆	dang bao dang si	221
+档货	dang huo	110
+倒二	dao er	113
+倒嚼	dao jiao	112
+倒坎	dao kan	114
+刀头	dao tou	192
+得吃噢	de chi o	219
+得闲	de xian	215
+低低个	di di ge	234
+滴滴个	di di ge	25
+递点子	di dian zi	83
+点点个	dian dian ge	177
+颠对	dian dui	152
+掂兑	dian dui	28
+颠二壳三	dian er ke san	49
+屌得很	diao de hen	246
+吊歪	diao wai	159
+掉歪	diao wai	138
+盯得很	ding de hen	150
+丢嘴	diu zui	95
+东儿	dong er	111
+二回	er hui	98
+二角鸡	er jiao ji	74
+二块巴	er kuai ba	87
+烦得很	fan de hen	240
+疯勒	feng le	50
+嘎嘎	ga ga	163
+旮旮角角	ga ga jiao jiao	157
+搞到茫事	gao dao mang shi	6
+搞倒事	gao dao shi	220
+皋捞捞	gao lao lao	158
+搞落噢	gao luo o	145
+搞哪样	gao na yang	254
+搞死	gao si	188
+哥皮	ge pi	109
+勾兑	gou dui	189
+古吃	gu chi	23
+鼓到	gu dao	173
+古倒	gu dao	137
+姑倒	gu dao	135
+鼓到起	gu dao qi	172
+古倒起	gu dao qi	136
+姑起	gu qi	134
+怪噜	guai lu	191
+拐哦	guai o	133
+鬼糊糊	gui hu hu	36
+鬼火戳	gui huo chuo	156
+鬼火撮	gui huo cuo	207
+鬼头刀把	gui tou dao ba	193
+鬼完家勒	gui wan jia le	58
+归一	gui yi	235
+哈包	ha bao	255
+哈宝	ha bao	169
+哈包哈事	ha bao ha shi	176
+哈迷哈眼	ha mi ha yan	237
+哈拙拙勒	ha zhuo zhuo le	33
+憨包	han bao	170
+憨不憨痴不痴	han bu han chi bu chi	11
+憨得很	han de hen	243
+黑脚杆	hei jiao gan	89
+黑奇	hei qi	129
+黑漆妈漆勒	hei qi ma qi le	32
+黑实	hei shi	130
+嘿实	hei shi	185
+黑我	hei wo	42
+红翻翻	hong fan fan	79
+花迷撩眼	hua mi liao yan	183
+火箭筒	huo jian tong	69
+豁屁	huo pi	120
+鸡把腿	ji ba tui	82
+鸡公车	ji gong che	81
+几姨妈	ji yi ma	59
+鸡爪疯	ji zhao feng	80
+奸得很	jian de hen	171
+拣趴活	jian pa huo	160
+脚杆	jiao gan	22
+脚子	jiao zi	121
+紧倒	jin dao	107
+金武馆	jin wu guan	90
+咔咔角角	ka ka jiao jiao	208
+靠不住	kao bu zhu	75
+客不得	ke bu de	218
+克不克	ke bu ke	48
+克哪点	ke na dian	175
+克死	ke si	41
+磕膝头	ke xi tou	164
+抠得很	kou de hen	147
+窟子	ku zi	125
+款得很	kuan de hen	245
+款天磕地	kuan tian ke di	8
+诳啷诳	kuang lang kuang	9
+拉风	la feng	104
+拉家	la jia	251
+拉勒	la le	46
+拉们	la men	250
+拉们勒	la men le	44
+老背背	lao bei bei	153
+劳其	lao qi	155
+劳齐混杂	lao qi hun za	184
+劳其混杂	lao qi hun za	154
+喽嘛	lou ma	248
+噜子	lu zi	211
+啰哩八嗦	luo li ba suo	10
+绿映映	lv ying ying	78
+妈勒个	ma le ge	102
+妈哟	ma yo	103
+猫鞭	mao bian	108
+冒公鸡	mao gong ji	61
+毛辣角	mao la jiao	168
+冒皮皮	mao pi pi	35
+媒倒	mei dao	182
+媒倒起	mei dao qi	181
+没得	mei de	198
+霉石烂坎	mei shi lan kan	196
+霉拙拙	mei zhuo zhuo	27
+闷骚	men sao	19
+棉毛裤	mian mao ku	72
+母豆	mu dou	118
+拿翻	na fan	190
+拿客	na ke	247
+拿抓	na zhua	232
+闹得很	nao de hen	242
+恼火	nao huo	16
+脑壳	nao ke	256
+脑壳脸包	nao ke lian bao	165
+哦豁	o huo	178
+哦勒	o le	238
+皮蛋	pi dan	123
+皮皮翻翻	pi pi fan fan	203
+屁眼疯	pi yan feng	84
+瞥托	pie tuo	128
+婆娘	po niang	142
+铺金花	pu jin hua	71
+气锤	qi chui	101
+七欺七	qi qi qi	57
+千翻	qian fan	204
+悄悄眯眯	qiao qiao mi mi	209
+清一色	qing yi se	52
+雀起	que qi	126
+群挖	qun wa	96
+日鼓鼓	ri gu gu	85
+日眯掏眼	ri mi tao yan	5
+肉嘎嘎	rou ga ga	162
+肉济济	rou ji ji	77
+三字部	san zi bu	94
+骚得很	sao de hen	241
+杀角	sha jiao	179
+刹一脚	sha yi jiao	51
+上电视	shang dian shi	18
+上该	shang gai	132
+屎涨	shi zhang	14
+手杆	shou gan	21
+数数	shu shu	206
+厮儿	si er	17
+死胀	si zhang	99
+索索	suo suo	167
+太憨噢	tai han o	45
+弹起	tan qi	201
+淌猫尿	tang mao niao	91
+兔得很	tu de hen	149
+拖孩	tuo hai	144
+坨坨	tuo tuo	166
+蛙王	wa wang	124
+蛙抓	wa zhua	100
+娃子	wa zi	139
+歪又	wai you	117
+万恶	wan e	106
+亡命	wang ming	105
+为哟	wei yo	15
+窝粑粑	wo ba ba	53
+喔呵	wo he	228
+挝一脚	wo yi jiao	146
+嘻尔不耻	xi er bu chi	195
+瞎眯科拖	xia mi ke tuo	1
+闲脸	xian lian	31
+香因	xiang yin	161
+相因	xiang yin	180
+晓球得	xiao qiu de	39
+小厮儿	xiao si er	231
+小崽	xiao zai	236
+新疆人	xin jiang ren	13
+凶得很	xiong de hen	244
+雄起	xiong qi	200
+虚火	xu huo	249
+牙巴丝丝个	ya ba si si ge	233
+鸦雀	ya que	131
+严须	yan xu	143
+洋芋	yang yu	141
+要不得	yao bu de	216
+妖登	yao deng	213
+幺二和三	yao er he san	30
+摇裤	yao ku	214
+妖闪	yao shan	212
+一踹脚	yi chuai jiao	68
+一耳屎	yi er shi	76
+一发四	yi fa si	24
+一飞蹬	yi fei deng	2
+一港港	yi gang gang	225
+一拐子	yi guai zi	66
+一哈哈	yi ha ha	226
+依教	yi jiao	122
+一奈波	yi nai bo	63
+一哦咯	yi o ge	62
+一皮驼	yi pi tuo	67
+一平射	yi ping she	64
+一扑爬	yi pu pa	60
+一窝脚	yi wo jiao	65
+阴包谷	yin bao gu	92
+喑倒	yin dao	202
+阴到点	yin dao dian	54
+阴倒起	yin dao qi	151
+咋搞嘞	za gao lei	34
+咋个	za ge	252
+遭起	zao qi	4
+喳翻翻	zha fan fan	205
+扎媒子	zha mei zi	186
+扎煤子	zha mei zi	88
+渣渣坡	zha zha po	239
+张倒	zhang dao	222
+张求你	zhang qiu ni	3
+爪脚爪手	zhao jiao zhao shou	12
+招凶	zhao xiong	199
+折耳根	zhe er gen	93
+正二八斤	zheng er ba jin	37
+正一着二	zheng yi zhao er	38
+周正	zhou zheng	194
+装憨	zhuang han	7
+赘豁豁	zhui huo huo	56
+资个	zi ge	40
+作怪	zuo guai	227
+做货	zuo huo	187

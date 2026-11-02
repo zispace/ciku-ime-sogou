@@ -1,0 +1,276 @@
+# 词库名称: 河南潢川县方言汇总
+# 词库分类: 方言
+# 词库描述: 有点已经失传，有点现金已经不用了，请潢川人顶起
+# 词条样例: 多咱儿、劲窝、十不初一、五黄六月、月婆婆
+# 解析词数: 269
+# 解析异常: 0
+
+巴巴	ba ba	104
+八里八	ba li ba	54
+摆秋	bai qiu	127
+摆治	bai zhi	83
+半拉	ban la	46
+扳了	ban le	6
+搬托	ban tuo	87
+半语子	ban yu zi	116
+扳直弯	ban zhi wan	92
+背锅子	bei guo zi	0
+扁嘴子	bian zui zi	229
+不得劲	bu de jin	150
+不照气	bu zhao qi	59
+不照条	bu zhao tiao	58
+采精	cai jing	28
+草驴	cao lv	237
+草鱼	cao yu	226
+岔保	cha bao	64
+挿来	cha lai	20
+场	chang	137
+成天	cheng tian	266
+吃虎子	chi hu zi	222
+吃烟	chi yan	132
+臭胰子	chou yi zi	191
+出水花	chu shui hua	143
+粗坦	cu tan	17
+大	da	184
+大伯子	da bai zi	174
+打岔	da cha	129
+打打气儿	da da qi er	25
+打尖	da jian	138
+打脾寒	da pi han	145
+大谱的	da pu de	73
+打圆壶	da yuan hu	88
+大蒸馍	da zheng mo	3
+呆	dai	79
+淡	dan	60
+当家的	dang jia de	176
+挡呛	dang qiang	72
+地梨子	di li zi	210
+点把	dian ba	44
+电棒	dian bang	194
+点尕	dian ga	12
+吊二郎当	diao er lang dang	33
+刁来	diao lai	21
+刁晓	diao xiao	110
+丁丁	ding ding	214
+丁尕尕	ding ga ga	39
+斗	dou	9
+多咱儿	duo zan er	265
+恩	en	30
+二巴杆子	er ba gan zi	99
+二半调子	er ban diao zi	100
+二薄豆	er bo dou	98
+二不斗	er bu dou	35
+二面二	er mian er	247
+二细	er xi	105
+二性求	er xing qiu	101
+发嫁	fa jia	159
+发雾	fa wu	93
+发呓症	fa yi zheng	147
+翻	fan	149
+翻花	fan hua	95
+房屋	fang wu	196
+粪箢子	fen yuan zi	203
+嘎吧呐儿	ga ba na er	241
+盖物	gai wu	195
+干巴吊颈	gan ba diao jing	154
+干饭	gan fan	2
+赶门儿	gan men er	249
+高面	gao mian	248
+胳膊弯子	ge bo wan zi	153
+个去白来	ge qu bai lai	31
+寡夫条子	gua fu tiao zi	170
+拐	guai	70
+拐的慌	guai de huang	56
+怪好	guai hao	10
+管精	guan jing	71
+鬼采精	gui cai jing	27
+鬼灰	gui hui	63
+过辈	guo bei	158
+过房	guo fang	168
+锅上	guo shang	199
+嗨饭	hai fan	131
+夯	hang	94
+合是鬼采精	he shi gui cai jing	26
+黑咧	hei lie	263
+红芋	hong yu	211
+后屋里	hou wu li	178
+齁心	hou xin	74
+胡搓	hu cuo	102
+黄鳝	huang shan	228
+晃子	huang zi	135
+几斗处处	ji dou chu chu	204
+脊翎子	ji ling zi	213
+鸡着包	ji zhe bao	32
+羁作包	ji zuo bao	89
+夹道	jia dao	188
+尖绝	jian jue	81
+见天	jian tian	253
+将将儿	jiang jiang er	264
+叫唤	jiao huan	96
+叫驴	jiao lv	235
+脚丫巴子	jiao ya ba zi	151
+角鯣	jiao yi	223
+解手	jie shou	130
+接下壳子	jie xia ke zi	5
+劲窝	jin wo	260
+妗子	jin zi	181
+精猫	jing mao	121
+酒浮糟	jiu fu zao	139
+绝户头	jue hu tou	167
+嚼血沫子	jue xue mo zi	52
+开水瓶	kai shui ping	190
+开悟	kai wu	78
+看好	kan hao	66
+扛二蛋	kang er dan	112
+克包	ke bao	187
+客烦	ke fan	84
+蝌蟆孤子	ke ma gu zi	220
+口	kou	113
+瘌头巴子	la tou ba zi	221
+狼巴子	lang ba zi	224
+郎猫	lang mao	230
+浪瓢	lang piao	119
+老的	lao de	57
+老房子	lao fang zi	183
+老改敲	lao gai qiao	231
+老干娘	lao gan niang	179
+老干爷	lao gan ye	180
+老鸹	lao gua	215
+老嗨	lao hai	165
+老犍	lao jian	238
+老嫲	lao ma	177
+老太	lao tai	185
+老头子	lao tou zi	175
+利朗	li lang	16
+俩口	lia kou	166
+连襟	lian jin	1
+两半各	liang ban ge	45
+凉来	liang lai	144
+料田坡	liao tian po	245
+螺蛳牞子	luo si jiu zi	218
+落月	luo yue	161
+马鳖	ma bie	219
+麻份子	ma fen zi	255
+马会儿	ma hui er	268
+妈头子	ma tou zi	65535
+麦罢草了	mai ba cao le	206
+茅厕	mao ce	198
+猫猴子	mao hou zi	4
+猫叽	mao ji	8
+美死	mei si	75
+咪猫	mi mao	225
+命冰	ming bing	250
+命淋	ming lin	251
+末疙瘩	mo ge da	171
+那	na	47
+那本儿	na ben er	246
+那不哋儿	na bu di er	244
+南无天北无地	na mo tian bei wu di	49
+那子	na zi	37
+脑麻勺子	nao ma shao zi	155
+娘儿化的	niang er hua de	163
+尿窑罐	niao yao guan	189
+牛血	niu xue	115
+欧血	ou xie	23
+扒灰头	pa hui tou	36
+排道儿	pai dao er	242
+盘	pan	91
+跑肚	pao du	148
+跑了	pao le	157
+喷大蛋	pen da dan	114
+谝	pian	85
+片子	pian zi	192
+撇呱	pie gua	107
+破上	po shang	82
+俏巴	qiao ba	18
+曲蟮	qu shan	217
+缺夏	que xia	146
+热火燎灶	re huo liao zao	53
+惹万儿	re wan er	267
+人家	ren jia	48
+日它对儿	ri ta dui er	24
+日头	ri tou	269
+入作	ru zuo	80
+骚胡	sao hu	232
+扫帚星	sao zhou xing	258
+傻半吊子	sha ban diao zi	34
+刹货	sha huo	62
+上冻	shang dong	259
+烧包	shao bao	111
+潲水	shao shui	133
+设非	she fei	55
+十不初一	shi bu chu yi	257
+手电	shou dian	197
+手绢	shou juan	200
+手摇子	shou yao zi	205
+叔老	shu lao	182
+刷呱	shua gua	124
+耍欧血	shua ou xue	22
+水牯子	shui gu zi	240
+水沙	shui sha	239
+水羊	shui yang	227
+说古迹	shuo gu ji	128
+笋鸡	sun ji	234
+胎	tai	77
+太巴	tai ba	186
+汤巴子	tang ba zi	141
+搪孬	tang nao	120
+堂屋	tang wu	202
+甜干子	tian gan zi	209
+帖	tie	68
+贴微儿	tie wei er	103
+土狗子	tu gou zi	212
+腿盖包	tui gai bao	152
+豚子	tun zi	233
+歪鬼	wai gui	118
+崴门子	wai men zi	109
+完亲	wan qin	160
+往过儿	wang guo er	256
+窝脓	wo nong	76
+五黄六月	wu huang liu yue	254
+物先	wu xian	193
+喜俏	xi qiao	122
+细作	xi zuo	123
+挦	xian	90
+香胰子	xiang yi zi	201
+小妮子	xiao ni zi	169
+小日麦的	xiao ri mai de	126
+小叔子	xiao shu zi	173
+歇发	xie fa	97
+歇一绊	xie yi ban	207
+悬乎	xuan hu	67
+雪	xue	29
+熏	xun	61
+牙棱	ya leng	156
+牙猪	ya zhu	236
+燕憋虎子	yan bie hu zi	216
+眼惜	yan xi	108
+盐子子	yan zi zi	262
+秧板	yang ban	208
+洋道	yang dao	117
+样定罗弄	yang ding luo nong	86
+爷儿化	ye er hua	164
+一丁点儿	yi ding dian er	40
+一火口	yi huo kou	43
+一口	yi kou	42
+一牌	yi pai	41
+一杂子	yi za zi	38
+油果子	you guo zi	140
+有抹	you mo	142
+有喜	you xi	162
+月白	yue bai	65
+月婆婆	yue po po	261
+杂毛	za mao	15
+咋味儿来	za wei er lai	19
+杂下水	za xia shui	136
+崽头	zai tou	172
+早曦	zao xi	252
+这一磨儿	zhe yi mo er	243
+正二八经	zheng er ba jing	51
+正儿八经	zheng er ba jing	14
+主贵珍贵	zhu gui zhen gui	13
+主户	zhu hu	125
+赚头	zhuan tou	134
+擢	zhuo	69
+钻窟隆打洞	zuan ku long da dong	50
+作假	zuo jia	106

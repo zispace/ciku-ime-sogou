@@ -1,0 +1,86 @@
+# 词库名称: 温州词库
+# 词库分类: 浙江
+# 词库描述: 温州话大家一起添加，要正规哦！
+# 词条样例: 百晓、长人馄饨、棺材好、难看兮
+# 解析词数: 79
+# 解析异常: 0
+
+阿外楼	a wai lou	52
+白露屿	bai lu yu	35
+白乱念	bai luan nian	25
+白塔巷	bai ta xiang	19
+百晓	bai xiao	79
+百晓讲新闻	bai xiao jiang xin wen	78
+北雁	bei yan	33
+蝉街	chan jie	67
+长人馄饨	chang ren hun tun	71
+吃黄昏	chi huang hun	23
+吃天光	chi tian guang	24
+癫人	dian ren	26
+东门	dong men	30
+东小区	dong xiao qu	57
+飞霞北路	fei xia bei lu	44
+飞霞南路	fei xia nan lu	43
+府前街	fu qian jie	66
+该天天光	gai tian tian guang	21
+棺材好	guan cai hao	61
+好吃兮	hao chi xi	76
+好看兮	hao kan xi	77
+好兮好	hao xi hao	74
+和事佬	he shi lao	49
+洪殿	hong dian	59
+环城东路	huan cheng dong lu	42
+教场头	jiao chang tou	17
+教场新路	jiao chang xin lu	18
+金聚德	jin ju de	12
+金田一村	jin tian yi cun	53
+九山河	jiu shan he	68
+九山湖	jiu shan hu	2
+开太商场	kai tai shang chang	13
+空讲	kong jiang	28
+鹿城路	lu cheng lu	11
+马鞍池	ma an chi	56
+美曦大厦	mei xi da sha	6
+懵讲	meng jiang	27
+南白象	nan bai xiang	36
+难看兮	nan kan xi	75
+南浦	nan pu	64
+南雁	nan yan	32
+闹名堂	nao ming tang	3
+闹意思	nao yi si	4
+蒲鞋市	pu xie shi	45
+起来	qi lai	5
+千晓	qian xiao	48
+桥头	qiao tou	60
+敲鱼	qiao yu	72
+人民路	ren min lu	7
+散讲	san jiang	22
+山姆士大世界	shan mu shi da shi jie	15
+上塘	shang tang	40
+时代广场	shi dai guang chang	14
+死人好	si ren hao	63
+松台山	song tai shan	1
+塘下	tang xia	41
+王朝大酒店	wang chao da jiu dian	51
+温金大道	wen jin da dao	10
+温州东	wen zhou dong	38
+温州南	wen zhou nan	37
+温州西	wen zhou xi	39
+五马街	wu ma jie	69
+五马街锅贴	wu ma jie guo tie	70
+西城路	xi cheng lu	16
+西角	xi jiao	29
+西雁	xi yan	31
+下岭	xia ling	8
+下吕浦	xia lv pu	65
+瞎子好	xia zi hao	62
+闲事婆	xian shi po	50
+新城	xin cheng	20
+新桥头	xin qiao tou	58
+杏花路	xing hua lu	54
+学院路	xue yuan lu	46
+雁荡山	yan dang shan	34
+仰义	yang yi	9
+樱花路	ying hua lu	55
+鱼圆	yu yuan	73
+猪脏粉	zhu zang fen	47

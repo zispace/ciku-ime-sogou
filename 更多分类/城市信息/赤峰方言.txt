@@ -1,0 +1,62 @@
+# 词库名称: 赤峰方言
+# 词库分类: 内蒙古
+# 词库描述: 赤峰方言
+# 词条样例: 扎固扎固、划拉、棒子面、欠儿登、做窝
+# 解析词数: 55
+# 解析异常: 0
+
+白忽	bai hu	26
+半吊子	ban diao zi	11
+棒子面	bang zi mian	46
+瘪独子	bie du zi	30
+拨了盖	bo le gai	8
+勃楞盖	bo leng gai	54
+长虫	chang chong	3
+朝种	chao zhong	40
+车车	che che	25
+嘎达白	ga da bai	2
+嘎东	ga dong	36
+噶哈	ga ha	27
+旮旯岔	ga la cha	7
+旮旯哈	ga la ha	6
+干儿手	gan er shou	28
+赶趟	gan tang	51
+隔色	ge se	10
+各应人	ge ying ren	42
+划拉	hua la	47
+家巧儿	jia qiao er	5
+开瓢	kai piao	34
+棵碜	ke chen	29
+吭吃瘪肚	keng chi bie du	17
+辣菜嘎达	la cai ga da	1
+拉哄	la hong	45
+来逮	lai dai	13
+浪张	lang zhang	19
+老家子	lao jia zi	4
+冒了	mao le	22
+没成想	mei cheng xiang	44
+呐咂	na za	31
+尿叽	niao ji	21
+屁屎狼烟	pi shi lang yan	12
+欠儿登	qian er deng	43
+敲黑	qiao hei	37
+悄尿儿的	qiao niao er de	20
+晌火头子	shang huo tou zi	50
+哨人	shao ren	35
+顺捎	shun shao	48
+无极六兽	wu ji liu shou	14
+乌了巴突	wu le ba tu	38
+五迷三道	wu mi san dao	24
+瞎噜噜	xia lu lu	41
+小掂儿	xiao dian er	32
+寻思	xun si	49
+妖道把势	yao dao ba shi	18
+夜来个	ye lai ge	55
+爷了盖	ye le gai	9
+一快	yi kuai	53
+咋地	za di	23
+扎固扎固	zha gu zha gu	52
+粘歪	zhan wai	33
+涨包	zhang bao	15
+涨冒	zhang mao	16
+做窝	zuo wo	39

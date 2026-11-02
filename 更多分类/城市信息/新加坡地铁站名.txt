@@ -1,0 +1,98 @@
+# 词库名称: 新加坡地铁站名
+# 词库分类: 国外地名
+# 词库描述: 2010年最新线路
+# 词条样例: 淡滨尼、四美、加冷、劳明达、欧南园、红山
+# 解析词数: 91
+# 解析异常: 0
+
+阿裕尼	a yu ni	83
+巴特礼	ba te li	16
+巴西班让	ba xi ban rang	7
+巴西立	ba xi li	91
+巴耶利峇	ba ye li ba	84
+百胜	bai sheng	25
+榜鹅	bang e	28
+宝门廊	bao men lang	23
+碧山	bi shan	49
+滨海湾	bin hai wan	41
+滨海中心	bin hai zhong xin	24
+波东巴西	bo dong ba xi	34
+博览	bo lan	27
+波那维斯达	bo na wei si da	71
+布莱德	bu lai de	48
+蔡厝港	cai cuo gang	60
+大巴窑	da ba yao	47
+大成	da cheng	17
+达科达	da ke da	19
+淡滨尼	dan bin ni	90
+丹那美拉	dan na mei la	88
+丹戎巴葛	dan rong ba ge	77
+杜弗	du fu	70
+多美歌	duo mei ge	42
+甘榜峇鲁	gan bang ba lu	3
+港湾	gang wan	40
+高文	gao wen	32
+海军部	hai jun bu	55
+荷兰村	he lan cun	9
+宏茂桥	hong mao qiao	50
+红山	hong shan	74
+后港	hou gang	31
+湖畔	hu pan	66
+花拉公园	hua la gong yuan	36
+花拉路	hua la lu	10
+加冷	jia leng	82
+金文泰	jin wen tai	69
+景万岸	jing wan an	86
+卡迪	ka di	52
+克拉码头	ke la ma tou	38
+克兰芝	ke lan zhi	58
+拉柏多公园	la bai duo gong yuan	6
+莱佛士坊	lai fo shi fang	78
+劳明达	lao ming da	81
+联邦	lian bang	72
+罗弄泉	luo nong quan	15
+玛丽蒙	ma li meng	14
+马西岭	ma xi ling	57
+麦波申	mai bo shen	18
+蒙巴登	meng ba deng	20
+尼浩大道	ni hao da dao	22
+牛车水	niu che shui	39
+纽顿	niu dun	45
+诺维娜	nuo wei na	46
+女皇镇	nv huang zhen	73
+欧南园	ou nan yuan	76
+三巴旺	san ba wang	54
+盛港	sheng gang	29
+实龙岗	shi long gang	33
+双溪加株	shuang xi jia zhu	2
+四美	si mei	89
+索美塞	suo mei sai	43
+汤申	tang shen	13
+体育场	ti yu chang	21
+万国	wan guo	30
+纬壹	wei yi	8
+文礼	wen li	65
+文庆	wen qing	35
+武吉巴督	wu ji ba du	62
+武吉布朗	wu ji bu lang	12
+武吉甘柏	wu ji gan bai	61
+武吉士	wu ji shi	80
+乌节	wu jie	44
+兀兰	wu lan	56
+兀里	wu li	4
+勿洛	wu luo	87
+西海岸	xi hai an	1
+先驱	xian qu	64
+小印度	xiao yin du	37
+杨厝港	yang cuo gang	51
+义顺	yi shun	53
+油池	you chi	59
+友诺士	you nuo shi	85
+裕华园	yu hua yuan	67
+裕廊东	yu lang dong	68
+裕群	yu qun	63
+樟宜机场	zhang yi ji chang	26
+政府大厦	zheng fu da sha	79
+直落布兰雅	zhi luo bu lan ya	5
+植物园	zhi wu yuan	11
+中峇鲁	zhong ba lu	75

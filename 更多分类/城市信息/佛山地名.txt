@@ -1,0 +1,95 @@
+# 词库名称: 佛山地名
+# 词库分类: 广东
+# 词库描述: 佛山本地的地名，不断完善中
+# 词条样例: 同济路、季华路、祖庙、高明、垂虹路
+# 解析词数: 88
+# 解析异常: 0
+
+百花广场	bai hua guang chang	81
+北约	bei yue	6
+长虹路	chang hong lu	51
+垂虹公园	chui hong gong yuan	73
+垂虹路	chui hong lu	74
+村尾	cun wei	68
+大富	da fu	67
+大江	da jiang	66
+大沥	da li	12
+大良	da liang	87
+大沙管理区	da sha guan li qu	44
+德华路	de hua lu	59
+叠北	die bei	47
+叠南	die nan	48
+东便村	dong bian cun	56
+东二	dong er	7
+东方广场	dong fang guang chang	80
+东建世纪广场	dong jian shi ji guang chang	39
+东西村	dong xi cun	45
+汾江路	fen jiang lu	69
+佛平路	fo ping lu	60
+佛山奥园	fo shan ao yuan	32
+佛山火车站	fo shan huo che zhan	35
+佛山乐园	fo shan le yuan	72
+钢铁市场	gang tie shi chang	27
+高明	gao ming	75
+公交总公司	gong jiao zong gong si	40
+古新路	gu xin lu	65
+古灶	gu zao	64
+桂城	gui cheng	16
+桂城中学	gui cheng zhong xue	4
+桂华中学	gui hua zhong xue	5
+荷村牌坊	he cun pai fang	30
+鸿运汽车站	hong yun qi che zhan	37
+华宝路	hua bao lu	52
+华远东路	hua yuan dong lu	18
+黄岐	huang qi	11
+惠景城	hui jing cheng	42
+季华路	ji hua lu	84
+简村	jian cun	78
+建新路	jian xin lu	34
+筷子路	kuai zi lu	79
+澜石大桥	lan shi da qiao	25
+澜石二路	lan shi er lu	24
+澜石公园	lan shi gong yuan	21
+乐从	le cong	58
+丽日华庭	li ri hua ting	49
+罗埠村	luo bu cun	54
+南海	nan hai	57
+南海一中	nan hai yi zhong	3
+南海中学	nan hai zhong xue	2
+南浦村	nan pu cun	17
+南浦公园	nan pu gong yuan	71
+平洲	ping zhou	8
+三乐路	san le lu	61
+三乐路口	san le lu kou	28
+三水	san shui	76
+上朗	shang lang	50
+深村	shen cun	62
+生村	sheng cun	53
+升平路	sheng ping lu	83
+石梁	shi liang	19
+石门中学	shi men zhong xue	1
+狮山	shi shan	14
+石头	shi tou	20
+市政协	shi zheng xie	43
+松岗	song gang	10
+唐园	tang yuan	63
+腾冲牌坊	teng chong pai fang	29
+同华路	tong hua lu	70
+同济路	tong ji lu	85
+通济桥	tong ji qiao	86
+卫宁路	wei ning lu	41
+文昌路	wen chang lu	38
+西樵	xi qiao	9
+西樵山	xi qiao shan	77
+巷口村	xiang kou cun	55
+小布	xiao bu	26
+小塘	xiao tang	13
+新桂路	xin gui lu	31
+旋宫酒店	xuan gong jiu dian	33
+盐步	yan bu	15
+银苑市场	yin yuan shi chang	23
+银苑新村	yin yuan xin cun	22
+玉带路	yu dai lu	46
+张槎	zhang cha	88
+祖庙	zu miao	82
+祖庙汽车站	zu miao qi che zhan	36

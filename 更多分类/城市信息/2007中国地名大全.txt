@@ -1,0 +1,2529 @@
+# 词库名称: 2007中国地名大全
+# 词库分类: 行政区划地名
+# 词库描述: 中国地名大全 词库中地名均为网上收集可能会有部分遗漏和错误请大家给与帮助。 QQ:6506060
+# 词条样例: 钓鱼岛、南沙群岛、南威岛、南子岛、染青沙洲、无乜礁
+# 解析词数: 2522
+# 解析异常: 0
+
+阿巴嘎旗	a ba ga qi	1916
+阿坝县	a ba xian	707
+阿坝藏族羌族自治州	a ba zang zu qiang zu zi zhi zhou	1453
+阿城市	a cheng shi	2211
+阿尔山市	a er shan shi	1090
+阿合奇县	a he qi xian	875
+阿克塞哈萨克族自治县	a ke sai ha sa ke zu zi zhi xian	1131
+阿克苏市	a ke su shi	645
+阿克陶县	a ke tao xian	644
+阿拉尔市	a la er shi	1657
+阿拉善盟	a la shan meng	618
+阿拉善右旗	a la shan you qi	2233
+阿拉善左旗	a la shan zuo qi	845
+阿勒泰市	a le tai shi	1948
+阿鲁科尔沁旗	a lu ke er qin qi	2232
+阿荣旗	a rong qi	622
+阿图什市	a tu shi shi	1116
+阿瓦提县	a wa ti xian	424
+安波沙洲	an bo sha zhou	2513
+安达市	an da shi	1321
+安多县	an duo xian	460
+安福县	an fu xian	138
+安国市	an guo shi	2346
+安化县	an hua xian	1795
+安徽	an hui	2462
+安徽省	an hui sheng	2180
+安吉县	an ji xian	1306
+安康市	an kang shi	1141
+安龙县	an long xian	1448
+安陆市	an lu shi	1806
+安宁市	an ning shi	1723
+安平县	an ping xian	2274
+安庆市	an qing shi	2177
+安丘市	an qiu shi	555
+安仁县	an ren xian	519
+安塞县	an sai xian	903
+鞍山市	an shan shi	190
+安顺市	an shun shi	2034
+安图县	an tu xian	608
+安西县	an xi xian	440
+安溪县	an xi xian	1566
+安县	an xian	948
+安乡县	an xiang xian	1510
+安新县	an xin xian	2296
+安阳市	an yang shi	1536
+安阳县	an yang xian	1004
+安义县	an yi xian	1029
+安远县	an yuan xian	1026
+安岳县	an yue xian	1744
+安泽县	an ze xian	1925
+昂仁县	ang ren xian	1997
+敖汉旗	ao han qi	403
+澳门	ao men	2459
+澳门特别行政区	ao men te bie xing zheng qu	1941
+巴楚县	ba chu xian	1662
+巴东县	ba dong xian	986
+巴里坤哈萨克自治县	ba li kun ha sa ke zi zhi xian	1947
+巴林右旗	ba lin you qi	851
+巴林左旗	ba lin zuo qi	1351
+巴马瑶族自治县	ba ma yao zu zi zhi xian	1483
+巴南区	ba nan qu	281
+巴青县	ba qing xian	2001
+八宿县	ba su xian	1701
+巴塘县	ba tang xian	1741
+巴彦淖尔市	ba yan nao er shi	2235
+巴彦县	ba yan xian	390
+巴中市	ba zhong shi	941
+霸州市	ba zhou shi	2357
+白城市	bai cheng shi	1075
+拜城县	bai cheng xian	881
+白河县	bai he xian	1405
+柏礁	bai jiao	2509
+白朗县	bai lang xian	678
+拜泉县	bai quan xian	1071
+百色市	bai se shi	727
+白沙黎族自治县	bai sha li zu zi zhi xian	2068
+白山市	bai shan shi	1076
+白水县	bai shui xian	450
+柏乡县	bai xiang xian	2331
+白银市	bai yin shi	443
+白玉县	bai yu xian	1187
+班戈县	ban ge xian	682
+班玛县	ban ma xian	14
+板桥市	ban qiao shi	4
+保德县	bao de xian	1636
+宝坻区	bao di qu	2410
+保定市	bao ding shi	2398
+宝丰县	bao feng xian	328
+宝鸡市	bao ji shi	238
+保靖县	bao jing xian	1505
+保康县	bao kang xian	1521
+宝清县	bao qing xian	605
+宝山区	bao shan qu	2199
+保山市	bao shan shi	924
+保亭黎族苗族自治县	bao ting li zu miao zu zi zhi xian	2067
+包头市	bao tou shi	1922
+宝兴县	bao xing xian	1461
+宝应县	bao ying xian	1056
+北安市	bei an shi	385
+北碚区	bei bei qu	1204
+北辰区	bei chen qu	2413
+北川羌族自治县	bei chuan qiang zu zi zhi xian	2039
+北海市	bei hai shi	288
+北京	bei jing	2476
+北康暗沙	bei kang an sha	2479
+北流市	bei liu shi	2079
+北宁市	bei ning shi	1905
+北票市	bei piao shi	1337
+北区	bei qu	210
+北子岛	bei zi dao	2489
+本溪满族自治县	ben xi man zu zi zhi xian	1611
+本溪市	ben xi shi	1083
+蚌埠市	beng bu shi	158
+毕节市	bi jie shi	476
+比如县	bi ru xian	1156
+璧山县	bi shan xian	280
+毕生礁	bi sheng jiao	2510
+泌阳县	bi yang xian	2122
+边坝县	bian ba xian	1155
+宾川县	bin chuan xian	1431
+滨海县	bin hai xian	168
+宾县	bin xian	834
+彬县	bin xian	905
+宾阳县	bin yang xian	731
+滨州市	bin zhou shi	1827
+博爱县	bo ai xian	118
+博白县	bo bai xian	1213
+博湖县	bo hu xian	879
+簸箕礁	bo ji jiao	2480
+舶兰礁	bo lan jiao	2501
+博乐市	bo le shi	1382
+勃利县	bo li xian	829
+博罗县	bo luo xian	969
+波密县	bo mi xian	1995
+泊头市	bo tou shi	2293
+博兴县	bo xing xian	775
+博野县	bo ye xian	2361
+亳州市	bo zhou shi	361
+布尔津县	bu er jin xian	643
+布拖县	bu tuo xian	2042
+苍南县	cang nan xian	2186
+苍山县	cang shan xian	1267
+苍梧县	cang wu xian	962
+苍溪县	cang xi xian	1751
+沧县	cang xian	2375
+沧源佤族自治县	cang yuan wa zu zi zhi xian	1708
+沧州市	cang zhou shi	2309
+曹县	cao xian	1263
+册亨县	ce heng xian	54
+策勒县	ce le xian	11
+岑巩县	cen gong xian	52
+岑溪市	cen xi shi	1215
+察布查尔锡伯自治县	cha bu cha er xi bo zi zhi xian	1946
+察哈尔右翼后旗	cha ha er you yi hou qi	1620
+察哈尔右翼前旗	cha ha er you yi qian qi	2230
+察哈尔右翼中旗	cha ha er you yi zhong qi	1909
+茶陵县	cha ling xian	2108
+察雅县	cha ya xian	243
+察隅县	cha yu xian	34
+长白朝鲜族自治县	chang bai chao xian zu zi zhi xian	1328
+长春市	chang chun shi	2219
+长岛县	chang dao xian	1834
+常德市	chang de shi	747
+昌都县	chang du xian	244
+长丰县	chang feng xian	1865
+长葛市	chang ge shi	117
+长海县	chang hai xian	400
+昌吉市	chang ji shi	213
+昌江黎族自治县	chang jiang li zu zi zhi xian	1763
+长乐市	chang le shi	1569
+昌乐县	chang le xian	2144
+昌黎县	chang li xian	2271
+长岭县	chang ling xian	1607
+长宁区	chang ning qu	1318
+常宁市	chang ning shi	102
+长宁县	chang ning xian	487
+昌宁县	chang ning xian	469
+昌平区	chang ping qu	2433
+长沙市	chang sha shi	2109
+长沙县	chang sha xian	1515
+常山县	chang shan xian	1304
+长寿区	chang shou qu	1476
+常熟市	chang shu shi	171
+长顺县	chang shun xian	1728
+长泰县	chang tai xian	1033
+长汀县	chang ting xian	145
+昌图县	chang tu xian	187
+长武县	chang wu xian	451
+长兴县	chang xing xian	1870
+长阳土家族自治县	chang yang tu jia zu zi zhi xian	985
+昌邑市	chang yi shi	131
+长垣县	chang yuan xian	119
+长治市	chang zhi shi	414
+长治县	chang zhi xian	2255
+常州市	chang zhou shi	1060
+潮安县	chao an xian	1780
+巢湖市	chao hu shi	805
+朝阳区	chao yang qu	2439
+朝阳市	chao yang shi	1903
+朝阳县	chao yang xian	1080
+潮州市	chao zhou shi	2087
+陈巴尔虎旗	chen ba er hu qi	847
+辰溪县	chen xi xian	301
+郴州市	chen zhou shi	1509
+成安县	cheng an xian	2401
+城步苗族自治县	cheng bu miao zu zi zhi xian	748
+澄城县	cheng cheng xian	235
+承德市	cheng de shi	2263
+承德县	cheng de xian	2394
+成都市	cheng du shi	2057
+称多县	cheng duo xian	433
+呈贡县	cheng gong xian	926
+城固县	cheng gu xian	1688
+澄江县	cheng jiang xian	2020
+城口县	cheng kou xian	1474
+澄迈县	cheng mai xian	498
+成武县	cheng wu xian	331
+成县	cheng xian	438
+赤壁市	chi bi shi	105
+赤城县	chi cheng xian	2264
+赤峰市	chi feng shi	1095
+茌平县	chi ping xian	549
+赤水市	chi shui shi	57
+池州市	chi zhou shi	1571
+崇礼县	chong li xian	2343
+崇明县浦东新区	chong ming xian pu dong xin qu	173
+重庆	chong qing	2473
+重庆市	chong qing shi	2066
+崇仁县	chong ren xian	1021
+崇文区	chong wen qu	2441
+崇信县	chong xin xian	21
+崇阳县	chong yang xian	1518
+崇义县	chong yi xian	1025
+崇州市	chong zhou shi	1200
+崇左市	chong zuo shi	1210
+楚雄市	chu xiong shi	1166
+滁州市	chu zhou shi	807
+淳安县	chun an xian	817
+淳化县	chun hua xian	1989
+慈利县	ci li xian	979
+慈溪市	ci xi shi	165
+磁县	ci xian	2269
+从化市	cong hua shi	1788
+从江县	cong jiang xian	697
+措美县	cuo mei xian	1700
+错那县	cuo na xian	37
+措勤县	cuo qin xian	240
+大安市	da an shi	836
+大埔区	da bu qu	1372
+大埔县	da bu xian	1783
+大厂回族自治县	da chang hui zu zi zhi xian	2289
+大城县	da cheng xian	2275
+大渡口区	da du kou qu	954
+达尔罕茂明安联合旗	da er han mao ming an lian he qi	1908
+大方县	da fang xian	55
+大丰市	da feng shi	1312
+大港区	da gang qu	2416
+大关县	da guan xian	923
+大化瑶族自治县	da hua yao zu zi zhi xian	1768
+达拉特旗	da la te qi	1628
+大理市	da li shi	918
+大荔县	da li xian	1410
+大连市	da lian shi	844
+大名县	da ming xian	2383
+大宁县	da ning xian	1635
+大庆市	da qing shi	1069
+达日县	da ri xian	1671
+大石桥市	da shi qiao shi	2223
+大田县	da tian xian	358
+大通回族土族自治县	da tong hui zu tu zu zi zhi xian	1669
+大同市	da tong shi	866
+大同县	da tong xian	635
+大洼县	da wa xian	1081
+大悟县	da wu xian	989
+达县	da xian	2048
+大现礁	da xian jiao	2505
+大新县	da xin xian	78
+大兴区	da xing qu	2432
+大姚县	da yao xian	43
+大冶市	da ye shi	1524
+大邑县	da yi xian	2056
+大英县	da ying xian	714
+大余县	da yu xian	348
+达州市	da zhou shi	270
+大竹县	da zhu xian	942
+达孜县	da zi xian	1423
+大足县	da zu xian	75
+岱山县	dai shan xian	585
+代县	dai xian	1637
+丹巴县	dan ba xian	706
+郸城县	dan cheng xian	995
+丹东市	dan dong shi	843
+丹凤县	dan feng xian	1982
+丹江口市	dan jiang kou shi	2111
+丹棱县	dan ling xian	67
+弹丸礁	dan wan jiao	2486
+丹阳市	dan yang shi	592
+丹寨县	dan zhai xian	2030
+儋州市	dan zhou shi	1480
+砀山县	dang shan xian	1296
+当涂县	dang tu xian	809
+当雄县	dang xiong xian	915
+当阳市	dang yang shi	1808
+稻城县	dao cheng xian	60
+道孚县	dao fu xian	1458
+道县	dao xian	1793
+道真仡佬族苗族自治县	dao zhen ge lao zu miao zu zi zhi xian	2027
+德安县	de an xian	1559
+德保县	de bao xian	1772
+德昌县	de chang xian	2041
+德格县	de ge xian	705
+德化县	de hua xian	1289
+德惠市	de hui shi	1333
+德江县	de jiang xian	1450
+德令哈市	de ling ha shi	885
+德钦县	de qin xian	1430
+德庆县	de qing xian	91
+德清县	de qing xian	1583
+得荣县	de rong xian	1186
+德兴市	de xing shi	560
+德阳市	de yang shi	1469
+德州市	de zhou shi	2140
+登封市	deng feng shi	1007
+磴口县	deng kou xian	192
+灯塔市	deng ta shi	2225
+邓州市	deng zhou shi	1254
+电白县	dian bai xian	1224
+垫江县	dian jiang xian	1201
+调兵山市	diao bing shan shi	1336
+钓鱼岛	diao yu dao	2521
+迭部县	die bu xian	436
+定安县	ding an xian	282
+定边县	ding bian xian	1406
+定结县	ding jie xian	1699
+定南县	ding nan xian	2156
+丁青县	ding qing xian	459
+定日县	ding ri xian	679
+定陶县	ding tao xian	1008
+定西市	ding xi shi	224
+定襄县	ding xiang xian	1358
+定兴县	ding xing xian	2397
+定远县	ding yuan xian	1861
+定州市	ding zhou shi	2363
+东安县	dong an xian	97
+东城区	dong cheng qu	2443
+东阿县	dong e xian	125
+东方市	dong fang shi	723
+东丰县	dong feng xian	394
+东港市	dong gang shi	616
+东莞市	dong guan shi	292
+东光县	dong guang xian	2324
+东海县	dong hai xian	1878
+东礁	dong jiao	2504
+洞口县	dong kou xian	101
+东兰县	dong lan xian	500
+东丽区	dong li qu	2415
+东辽县	dong liao xian	611
+东明县	dong ming xian	547
+东宁县	dong ning xian	386
+东平县	dong ping xian	129
+东区	dong qu	1651
+东山县	dong shan xian	1288
+东台市	dong tai shi	1589
+洞头县	dong tou xian	373
+东乌珠穆沁旗	dong wu zhu mu qin qi	2231
+东乡县	dong xiang xian	136
+东乡族自治县	dong xiang zu zi zhi xian	1396
+东兴市	dong xing shi	2080
+东阳市	dong yang shi	1050
+东源县	dong yuan xian	734
+东至县	dong zhi xian	1294
+都安瑶族自治县	dou an yao zu zi zhi xian	2072
+斗六市	dou liu shi	2
+都昌县	du chang xian	1282
+杜尔伯特蒙古族自治县	du er bo te meng gu zu zi zhi xian	1884
+都江堰市	du jiang yan shi	1184
+都兰县	du lan xian	1391
+独山县	du shan xian	1445
+都匀市	du yun shi	1729
+堆龙德庆县	dui long de qing xian	1415
+敦化市	dun hua shi	1606
+敦煌市	dun huang shi	662
+敦谦沙洲	dun qian sha zhou	2514
+多伦县	duo lun xian	621
+峨边彝族自治县	e bian yi zu zi zhi xian	1183
+鄂尔多斯市	e er duo si shi	2236
+额尔古纳市	e er gu na shi	1088
+额济纳旗	e ji na qi	2238
+鄂伦春自治旗	e lun chun zi zhi qi	1344
+峨眉山市	e mei shan shi	1455
+额敏县	e min xian	646
+峨山彝族自治县	e shan yi zu zi zhi xian	2009
+鄂托克旗	e tuo ke qi	1917
+鄂托克前旗	e tuo ke qian qi	1625
+鄂温克族自治旗	e wen ke zu zi zhi qi	1343
+鄂州市	e zhou shi	1245
+恩平市	en ping shi	1786
+恩施市	en shi shi	2112
+二连浩特市	er lian hao te shi	2234
+洱源县	er yuan xian	42
+法库县	fa ku xian	1618
+繁昌县	fan chang xian	367
+繁峙县	fan shi xian	2249
+范县	fan xian	767
+防城港市	fang cheng gang shi	1769
+方城县	fang cheng xian	765
+房山区	fang shan qu	2436
+方山县	fang shan xian	1633
+房县	fang xian	317
+方正县	fang zheng xian	1072
+肥城市	fei cheng shi	553
+肥东县	fei dong xian	1578
+肥西县	fei xi xian	1301
+费县	fei xian	1012
+肥乡县	fei xiang xian	2300
+费信岛	fei xin dao	2491
+汾西县	fen xi xian	196
+汾阳市	fen yang shi	625
+分宜县	fen yi xian	793
+丰城市	feng cheng shi	1278
+凤城市	feng cheng shi	399
+丰都县	feng du xian	719
+凤冈县	feng gang xian	700
+奉化市	feng hua shi	2187
+凤凰县	feng huang xian	2099
+奉节县	feng jie xian	495
+封开县	feng kai xian	2091
+丰宁满族自治县	feng ning man zu zi zhi xian	2371
+凤庆县	feng qing xian	46
+封丘县	feng qiu xian	2130
+凤山市	feng shan shi	1108
+凤山县	feng shan xian	958
+丰顺县	feng shun xian	1497
+丰台区	feng tai qu	2437
+凤台县	feng tai xian	1045
+丰县	feng xian	1315
+凤县	feng xian	237
+奉贤区	feng xian qu	382
+凤翔县	feng xiang xian	1991
+奉新县	feng xin xian	2153
+凤阳县	feng yang xian	1574
+丰原市	feng yuan shi	1937
+丰镇市	feng zhen shi	2243
+佛冈县	fo gang xian	966
+佛坪县	fo ping xian	669
+佛山市	fo shan shi	739
+福安市	fu an shi	796
+阜城县	fu cheng xian	2290
+富川瑶族自治县	fu chuan yao zu zi zhi xian	1766
+福鼎市	fu ding shi	569
+扶风县	fu feng xian	906
+福贡县	fu gong xian	1713
+扶沟县	fu gou xian	1527
+府谷县	fu gu xian	668
+福海县	fu hai xian	1380
+福建	fu jian	2460
+福建省	fu jian sheng	2170
+富锦市	fu jin shi	2206
+阜康市	fu kang shi	8
+浮梁县	fu liang xian	568
+涪陵区	fu ling qu	2064
+富民县	fu min xian	1440
+阜南县	fu nan xian	363
+阜宁县	fu ning xian	593
+富宁县	fu ning xian	466
+抚宁县	fu ning xian	2384
+阜平县	fu ping xian	2281
+富平县	fu ping xian	1690
+福清市	fu qing shi	1856
+福泉市	fu quan shi	1446
+浮山县	fu shan xian	1357
+抚顺市	fu shun shi	1617
+富顺县	fu shun xian	1199
+抚顺县	fu shun xian	1340
+抚松县	fu song xian	393
+扶绥县	fu sui xian	499
+富县	fu xian	1987
+阜新蒙古族自治县	fu xin meng gu zu zi zhi xian	1335
+阜新市	fu xin shi	615
+阜阳市	fu yang shi	1297
+富阳市	fu yang shi	1586
+富裕县	fu yu xian	1326
+扶余县	fu yu xian	1330
+富源县	fu yuan xian	1439
+抚远县	fu yuan xian	1599
+富蕴县	fu yun xian	1658
+抚州市	fu zhou shi	1277
+福州市	fu zhou shi	2169
+噶尔县	ga er xian	456
+改则县	gai ze xian	1151
+盖州市	gai zhou shi	842
+甘德县	gan de xian	1967
+甘谷县	gan gu xian	1138
+甘洛县	gan luo xian	59
+甘南县	gan nan xian	833
+甘泉县	gan quan xian	1409
+甘肃	gan su	2447
+甘肃省	gan su sheng	1981
+赣县	gan xian	792
+赣榆县	gan yu xian	1313
+赣州市	gan zhou shi	2157
+甘孜县	gan zi xian	61
+甘孜藏族自治州	gan zi zang zu zi zhi zhou	2038
+岗巴县	gang ba xian	1698
+刚察县	gang cha xian	220
+高安市	gao an shi	789
+高碑店市	gao bei dian shi	2321
+藁城市	gao cheng shi	2387
+高淳县	gao chun xian	1593
+皋兰县	gao lan xian	1139
+高陵县	gao ling xian	1694
+高密市	gao mi shi	339
+高平市	gao ping shi	1641
+高青县	gao qing xian	1018
+高台县	gao tai xian	895
+高唐县	gao tang xian	1010
+高县	gao xian	271
+高雄市	gao xiong shi	1649
+高雄县	gao xiong xian	1368
+高阳县	gao yang xian	2362
+高要市	gao yao shi	737
+高邑县	gao yi xian	2369
+高邮市	gao you shi	1876
+高州市	gao zhou shi	2092
+格尔木市	ge er mu shi	654
+革吉县	ge ji xian	1996
+个旧市	ge jiu shi	1717
+根河市	gen he shi	853
+耿马傣族佤族自治县	geng ma dai zu wa zu zi zhi xian	1704
+公安县	gong an xian	532
+工布江达县	gong bu jiang da xian	1994
+恭城瑶族自治县	gong cheng yao zu zi zhi xian	1208
+贡嘎县	gong ga xian	1154
+共和县	gong he xian	1393
+贡觉县	gong jue xian	2000
+巩留县	gong liu xian	1381
+贡山独龙族怒族自治县	gong shan du long zu nu zu zi zhi xian	1159
+珙县	gong xian	711
+巩义市	gong yi shi	1825
+公主岭市	gong zhu ling shi	2214
+固安县	gu an xian	2323
+谷城县	gu cheng xian	1807
+故城县	gu cheng xian	2306
+古交市	gu jiao shi	1934
+古浪县	gu lang xian	22
+古蔺县	gu lin xian	1753
+固始县	gu shi xian	1814
+古田县	gu tian xian	1562
+古县	gu xian	1098
+固阳县	gu yang xian	1632
+固原市	gu yuan shi	12
+沽源县	gu yuan xian	2395
+古丈县	gu zhang xian	516
+固镇县	gu zhen xian	1864
+关岭布依族苗族自治县铜仁市	guan ling bu yi zu miao zu zi zhi xian tong ren shi	1725
+灌南县	guan nan xian	1058
+观塘区	guan tang qu	1373
+馆陶县	guan tao xian	2285
+冠县	guan xian	2138
+灌阳县	guan yang xian	289
+灌云县	guan yun xian	1590
+广安市	guang an shi	1463
+广昌县	guang chang xian	1553
+广德县	guang de xian	151
+广东	guang dong	2456
+广东省	guang dong sheng	2096
+广丰县	guang feng xian	135
+广汉市	guang han shi	1198
+广河县	guang he xian	1973
+广灵县	guang ling xian	1643
+广南县	guang nan xian	921
+广宁县	guang ning xian	296
+广平县	guang ping xian	2316
+广饶县	guang rao xian	2146
+光山县	guang shan xian	1251
+广水市	guang shui shi	753
+广西	guang xi	2455
+广西壮族自治区	guang xi zhuang zu zi zhi qu	2084
+光星礁	guang xing jiao	2485
+光星仔礁	guang xing zai jiao	2484
+广雅滩	guang ya tan	2497
+广元市	guang yuan shi	491
+光泽县	guang ze xian	1564
+广州市	guang zhou shi	2095
+广宗县	guang zong xian	2364
+贵德县	gui de xian	887
+贵定县	gui ding xian	1176
+桂东县	gui dong xian	2102
+贵港市	gui gang shi	728
+鬼喊礁	gui han jiao	2499
+桂林市	gui lin shi	2082
+贵南县	gui nan xian	434
+桂平市	gui ping shi	503
+贵溪市	gui xi shi	350
+贵阳市	gui yang shi	2036
+桂阳县	gui yang xian	1508
+贵州	gui zhou	2451
+贵州省	gui zhou sheng	2037
+涡阳县	guo yang xian	2172
+哈巴河县	ha ba he xian	422
+哈尔滨市	ha er bin shi	827
+哈密市	ha mi shi	1664
+海安县	hai an xian	170
+海城市	hai cheng shi	2227
+海淀区	hai dian qu	2438
+海丰县	hai feng xian	294
+海口市	hai kou shi	2070
+海林市	hai lin shi	1068
+海伦市	hai lun shi	828
+海门市	hai men shi	595
+海南	hai nan	2452
+海南省	hai nan sheng	2071
+海宁市	hai ning shi	1052
+海兴县	hai xing xian	2308
+海晏县	hai yan xian	657
+海盐县	hai yan xian	163
+海阳市	hai yang shi	2145
+海原县	hai yuan xian	431
+韩城市	han cheng shi	1411
+汉川市	han chuan shi	1520
+邯郸市	han dan shi	2367
+邯郸县	han dan xian	2333
+汉沽区	han gu qu	2417
+含山县	han shan xian	578
+汉寿县	han shou xian	1796
+汉阴县	han yin xian	1140
+汉源县	han yuan xian	1190
+汉中市	han zhong shi	233
+杭锦后旗	hang jin hou qi	619
+杭锦旗	hang jin qi	1094
+杭州市	hang zhou shi	2188
+河北	he bei	2472
+河北区	he bei qu	2420
+河北省	he bei sheng	2406
+鹤壁市	he bi shi	120
+和布克赛尔蒙古自治县	he bu ke sai er meng gu zi zhi xian	1374
+河池市	he chi shi	1771
+合川市	he chuan shi	1759
+河东区	he dong qu	2423
+合肥市	he fei shi	2179
+鹤峰县	he feng xian	752
+鹤岗市	he gang shi	1602
+河间市	he jian shi	2393
+合江县	he jiang xian	72
+河津市	he jin shi	630
+和静县	he jing xian	1955
+河口瑶族自治县	he kou yao zu zi zhi xian	1712
+贺兰县	he lan xian	1125
+和林格尔县	he lin ge er xian	1915
+和龙市	he long shi	835
+河南	he nan	2470
+河南蒙古族自治县	he nan meng gu zu zi zhi xian	1390
+河南省	he nan sheng	2136
+和平区	he ping qu	2424
+和平县	he ping xian	1782
+合浦县	he pu xian	83
+鹤庆县	he qing xian	2013
+河曲县	he qu xian	1926
+鹤山市	he shan shi	2093
+合山市	he shan shi	79
+合水县	he shui xian	1400
+和顺县	he shun xian	1639
+和硕县	he shuo xian	1383
+和田市	he tian shi	1123
+和田县	he tian xian	882
+河西区	he xi qu	2422
+和县	he xian	2173
+合阳县	he yang xian	1988
+河源市	he yuan shi	2089
+菏泽市	he ze shi	124
+赫章县	he zhang xian	1449
+和政县	he zheng xian	1676
+贺州市	he zhou shi	285
+合作市	he zuo shi	1397
+黑河市	hei he shi	602
+黑龙江	hei long jiang	2466
+黑龙江省	hei long jiang sheng	2212
+黑山县	hei shan xian	1616
+黑水县	hei shui xian	62
+黑瞎子岛	hei xia zi dao	2520
+衡东县	heng dong xian	1799
+横峰县	heng feng xian	1020
+衡南县	heng nan xian	1237
+衡山县	heng shan xian	1513
+横山县	heng shan xian	26
+衡水市	heng shui shi	2391
+横县	heng xian	506
+衡阳市	heng yang shi	524
+衡阳县	heng yang xian	2107
+红安县	hong an xian	2114
+红河县	hong he xian	920
+洪湖市	hong hu shi	1523
+洪江市	hong jiang shi	976
+虹口区	hong kou qu	383
+红桥区	hong qiao qu	2419
+洪洞县	hong tong xian	1634
+鸿庥岛	hong xiu dao	2518
+洪雅县	hong ya xian	272
+红原县	hong yuan xian	1189
+洪泽县	hong ze xian	378
+侯马市	hou ma shi	627
+湖北	hu bei	2458
+湖北省	hu bei sheng	2120
+壶关县	hu guan xian	2254
+呼和浩特市	hu he hao te shi	2237
+湖口县	hu kou xian	1846
+虎林市	hu lin shi	1601
+葫芦岛市	hu lu dao shi	1079
+呼伦贝尔市	hu lun bei er shi	1347
+呼玛县	hu ma xian	1320
+湖南	hu nan	2457
+湖南省	hu nan sheng	2110
+呼图壁县	hu tu bi xian	1655
+户县	hu xian	1149
+湖州市	hu zhou shi	2185
+互助土族自治县	hu zhu tu zu zi zhi xian	1964
+华安县	hua an xian	1565
+华池县	hua chi xian	1135
+桦川县	hua chuan xian	1888
+化德县	hua de xian	852
+桦甸市	hua dian shi	395
+花莲市	hua lian shi	1935
+花莲县	hua lian xian	1
+化隆回族自治县	hua long hui zu zi zhi xian	1126
+桦南县	hua nan xian	1322
+华宁县	hua ning xian	49
+华坪县	hua ping xian	1169
+华容县	hua rong xian	980
+华亭县	hua ting xian	1977
+华县	hua xian	30
+滑县	hua xian	770
+华阴市	hua yin shi	1146
+华蓥市	hua ying shi	1192
+花垣县	hua yuan xian	1229
+化州市	hua zhou shi	1785
+淮安市	huai an shi	821
+怀安县	huai an xian	2377
+淮北市	huai bei shi	582
+淮滨县	huai bin xian	536
+怀化市	huai hua shi	1231
+怀集县	huai ji xian	1784
+怀来县	huai lai xian	2360
+淮南市	huai nan shi	1300
+怀宁县	huai ning xian	808
+怀仁县	huai ren xian	1640
+怀柔区	huai rou qu	2431
+淮阳县	huai yang xian	319
+怀远县	huai yuan xian	2178
+环江毛南族自治县	huan jiang mao nan zu zi zhi xian	1481
+桓仁满族自治县	huan ren man zu zi zhi xian	1900
+桓台县	huan tai xian	1273
+环县	huan xian	893
+潢川县	huang chuan xian	763
+黄大仙区	huang da xian qu	1942
+黄冈市	huang gang shi	529
+黄骅市	huang hua shi	2262
+黄陵县	huang ling xian	234
+黄龙县	huang long xian	670
+黄梅县	huang mei xian	988
+黄平县	huang ping xian	1447
+黄浦区	huang pu qu	2200
+黄山市	huang shan shi	2176
+黄石市	huang shi shi	1810
+湟源县	huang yuan xian	1673
+湟中县	huang zhong xian	1394
+惠安县	hui an xian	2166
+会昌县	hui chang xian	139
+会东县	hui dong xian	703
+惠东县	hui dong xian	1223
+惠来县	hui lai xian	291
+会理县	hui li xian	263
+惠民县	hui min xian	1009
+辉南县	hui nan xian	1608
+会宁县	hui ning xian	1979
+惠水县	hui shui xian	928
+会同县	hui tong xian	743
+徽县	hui xian	1398
+辉县市	hui xian shi	1003
+会泽县	hui ze xian	1722
+惠州市	hui zhou shi	1498
+珲春市	hun chun shi	1074
+浑源县	hun yuan xian	1365
+霍城县	huo cheng xian	1659
+获嘉县	huo jia xian	542
+霍林郭勒市	huo lin guo le shi	848
+霍邱县	huo qiu xian	1040
+霍山县	huo shan xian	1295
+霍州市	huo zhou shi	407
+集安市	ji an shi	2217
+吉安市	ji an shi	2155
+吉安县	ji an xian	1843
+鸡东县	ji dong xian	1324
+吉林	ji lin	2467
+吉林省	ji lin sheng	2220
+吉林市	ji lin shi	839
+基隆市	ji long shi	1371
+吉隆县	ji long xian	241
+即墨市	ji mo shi	1836
+吉木乃县	ji mu nai xian	874
+吉木萨尔县	ji mu sa er xian	642
+济南市	ji nan shi	2148
+济宁市	ji ning shi	1547
+稷山县	ji shan xian	1101
+吉首市	ji shou shi	742
+吉水县	ji shui xian	2154
+鸡西市	ji xi shi	2208
+绩溪县	ji xi xian	1293
+蓟县	ji xian	2407
+吉县	ji xian	2248
+集贤县	ji xian xian	832
+济阳县	ji yang xian	1274
+济源市	ji yuan shi	760
+鸡泽县	ji ze xian	2349
+冀州市	ji zhou shi	2373
+加查县	jia cha xian	1420
+嘉定区	jia ding qu	1594
+嘉禾县	jia he xian	303
+夹江县	jia jiang xian	1466
+嘉黎县	jia li xian	245
+佳木斯市	jia mu si shi	1319
+嘉善县	jia shan xian	372
+伽师县	jia shi xian	1121
+郏县	jia xian	2132
+佳县	jia xian	900
+嘉祥县	jia xiang xian	130
+嘉兴市	jia xing shi	1307
+嘉义市	jia yi shi	419
+嘉义县	jia yi xian	637
+嘉荫县	jia yin xian	1600
+嘉峪关市	jia yu guan shi	1675
+嘉鱼县	jia yu xian	2113
+建昌县	jian chang xian	186
+剑川县	jian chuan xian	685
+建德市	jian de shi	1873
+剑阁县	jian ge xian	2053
+剑河县	jian he xian	929
+建湖县	jian hu xian	1057
+监利县	jian li xian	758
+建宁县	jian ning xian	2167
+建瓯市	jian ou shi	355
+建平县	jian ping xian	840
+建始县	jian shi xian	1517
+建水县	jian shui xian	249
+建阳市	jian yang shi	2164
+简阳市	jian yang shi	2046
+尖扎县	jian zha xian	1672
+江安县	jiang an xian	66
+江北区	jiang bei qu	1761
+江城哈尼族彝族自治县	jiang cheng ha ni zu yi zu zi zhi xian	1161
+江川县	jiang chuan xian	1171
+江达县	jiang da xian	681
+江都市	jiang du shi	1588
+江华瑶族自治县	jiang hua yao zu zi zhi xian	2098
+江津市	jiang jin shi	1475
+江口县	jiang kou xian	1180
+将乐县	jiang le xian	574
+江陵县	jiang ling xian	316
+江门市	jiang men shi	514
+江山市	jiang shan shi	1868
+江苏	jiang su	2464
+江苏省	jiang su sheng	2198
+江西	jiang xi	2454
+江西省	jiang xi sheng	2161
+绛县	jiang xian	1360
+姜堰市	jiang yan shi	1587
+江阴市	jiang yin shi	1061
+江永县	jiang yong xian	2101
+江油市	jiang you shi	2054
+江源县	jiang yuan xian	183
+江孜县	jiang zi xian	1153
+交城县	jiao cheng xian	624
+蛟河市	jiao he shi	185
+交口县	jiao kou xian	855
+蕉岭县	jiao ling xian	2090
+胶南市	jiao nan shi	558
+胶州市	jiao zhou shi	342
+焦作市	jiao zuo shi	1534
+揭东县	jie dong xian	732
+界首市	jie shou shi	1042
+揭西县	jie xi xian	507
+介休市	jie xiu shi	1103
+揭阳市	jie yang shi	1219
+金昌市	jin chang shi	897
+晋城市	jin cheng shi	1931
+金川县	jin chuan xian	2045
+金湖县	jin hu xian	169
+金华市	jin hua shi	1869
+晋江市	jin jiang shi	357
+金门县	jin men xian	1034
+津南区	jin nan qu	2412
+晋宁县	jin ning xian	693
+金平苗族瑶族傣族自治县	jin ping miao zu yao zu dai zu zi zhi xian	1706
+锦屏县	jin ping xian	474
+金沙县	jin sha xian	1732
+金山区	jin shan qu	1062
+津市市	jin shi shi	521
+金塔县	jin ta xian	225
+金坛市	jin tan shi	823
+金堂县	jin tang xian	951
+金溪县	jin xi xian	561
+进贤县	jin xian xian	1284
+金乡县	jin xiang xian	338
+金秀瑶族自治县	jin xiu yao zu zi zhi xian	2073
+金阳县	jin yang xian	264
+缙云县	jin yun xian	368
+金寨县	jin zhai xian	577
+晋中市	jin zhong shi	1362
+锦州市	jin zhou shi	189
+晋州市	jin zhou shi	2370
+静安区	jing an qu	1063
+靖安县	jing an xian	346
+靖边县	jing bian xian	231
+泾川县	jing chuan xian	1680
+旌德县	jing de xian	1570
+景德镇市	jing de zhen shi	1838
+景东彝族自治县	jing dong yi zu zi zhi xian	2007
+井冈山市	jing gang shan shi	2150
+景谷彝族傣族自治县	jing gu yi zu dai zu zi zhi xian	1158
+静海县	jing hai xian	2409
+精河县	jing he xian	1119
+景宏岛	jing hong dao	2516
+景洪市	jing hong shi	1716
+靖江市	jing jiang shi	1310
+静乐县	jing le xian	197
+荆门市	jing men shi	990
+景宁畲族自治县	jing ning she zu zi zhi xian	1047
+静宁县	jing ning xian	226
+京山县	jing shan xian	530
+景泰县	jing tai xian	23
+靖西县	jing xi xian	959
+景县	jing xian	2390
+泾县	jing xian	1857
+井陉县	jing xing xian	2304
+井研县	jing yan xian	1195
+泾阳县	jing yang xian	1692
+靖宇县	jing yu xian	610
+靖远县	jing yuan xian	228
+泾源县	jing yuan xian	1387
+靖州苗族侗族自治县	jing zhou miao zu dong zu zi zhi xian	2097
+荆州市	jing zhou shi	1809
+九江市	jiu jiang shi	1560
+九江县	jiu jiang xian	1028
+九龙城区	jiu long cheng qu	640
+九龙坡区	jiu long po qu	1203
+九龙县	jiu long xian	266
+酒泉市	jiu quan shi	1136
+九台市	jiu tai shi	1899
+九寨沟县	jiu zhai gou xian	1738
+久治县	jiu zhi xian	1392
+巨鹿县	ju lu xian	2298
+莒南县	ju nan xian	551
+句容市	ju rong shi	167
+莒县	ju xian	552
+巨野县	ju ye xian	774
+鄄城县	juan cheng xian	2137
+筠连县	jun lian xian	2049
+喀喇沁旗	ka la qin qi	1629
+喀喇沁左翼蒙古族自治县	ka la qin zuo yi meng gu zu zi zhi xian	1334
+喀什市	ka shi shi	1956
+开封市	kai feng shi	330
+开封县	kai feng xian	123
+开化县	kai hua xian	1049
+开江县	kai jiang xian	1191
+凯里市	kai li shi	1178
+开鲁县	kai lu xian	193
+开平市	kai ping shi	93
+开县	kai xian	279
+开阳县	kai yang xian	1452
+开远市	kai yuan shi	1434
+开原市	kai yuan shi	614
+康保县	kang bao xian	2311
+康定县	kang ding xian	939
+康乐县	kang le xian	222
+康马县	kang ma xian	457
+康平县	kang ping xian	1084
+康县	kang xian	18
+克东县	ke dong xian	2209
+科尔沁右翼前旗	ke er qin you yi qian qi	1342
+科尔沁右翼中旗	ke er qin you yi zhong qi	2229
+科尔沁左翼后旗	ke er qin zuo yi hou qi	1621
+科尔沁左翼中旗	ke er qin zuo yi zhong qi	1910
+克拉玛依市	ke la ma yi shi	1114
+岢岚县	ke lan xian	1099
+柯坪县	ke ping xian	429
+克山县	ke shan xian	389
+克什克腾旗	ke shi ke teng qi	1089
+垦利县	ken li xian	133
+库车县	ku che xian	650
+库尔勒市	ku er le shi	423
+库伦旗	ku lun qi	1921
+宽城满族自治县	kuan cheng man zu zi zhi xian	2354
+宽甸满族自治县	kuan dian man zu zi zhi xian	2221
+葵青区	kui qing qu	421
+奎屯市	kui tun shi	426
+昆明市	kun ming shi	2022
+昆山市	kun shan shi	1879
+拉萨市	la sa shi	2002
+拉孜县	la zi xian	911
+来安县	lai an xian	2175
+来宾市	lai bin shi	284
+来凤县	lai feng xian	1241
+涞水县	lai shui xian	2297
+莱芜市	lai wu shi	336
+莱西市	lai xi shi	2147
+莱阳市	lai yang shi	1017
+涞源县	lai yuan xian	2328
+莱州市	lai zhou shi	783
+澜沧拉祜族自治县	lan cang la hu zu zi zhi xian	1427
+岚皋县	lan gao xian	667
+兰考县	lan kao xian	1824
+兰坪白族普米族自治县	lan ping bai zu pu mi zu zi zhi xian	1160
+蓝山县	lan shan xian	744
+蓝田县	lan tian xian	1414
+兰溪市	lan xi shi	1582
+兰西县	lan xi xian	384
+岚县	lan xian	1096
+兰州市	lan zhou shi	1980
+廊坊市	lang fang shi	2374
+浪卡子县	lang ka zi xian	1150
+郎溪县	lang xi xian	2171
+朗县	lang xian	455
+阆中市	lang zhong shi	273
+老河口市	lao he kou shi	1802
+乐亭县	lao ting xian	2302
+乐安县	le an xian	788
+乐昌市	le chang shi	94
+乐东黎族自治县	le dong li zu zi zhi xian	1478
+乐都县	le du xian	888
+乐陵市	le ling shi	1829
+乐平市	le ping shi	795
+乐山市	le shan shi	1750
+乐业县	le ye xian	2078
+乐至县	le zhi xian	1460
+雷波县	lei bo xian	1740
+雷山县	lei shan xian	473
+类乌齐县	lei wu qi xian	1416
+耒阳市	lei yang shi	308
+雷州市	lei zhou shi	971
+冷水江市	leng shui jiang shi	974
+荔波县	li bo xian	256
+黎城县	li cheng xian	633
+利川市	li chuan shi	1803
+黎川县	li chuan xian	1276
+离岛区	li dao qu	641
+丽江市	li jiang shi	1436
+利津县	li jin xian	1835
+醴陵市	li ling shi	525
+黎平县	li ping xian	257
+荔浦县	li pu xian	84
+礼泉县	li quan xian	1990
+梨树县	li shu xian	1077
+丽水市	li shui shi	811
+溧水县	li shui xian	1881
+理塘县	li tang xian	938
+蠡县	li xian	2396
+澧县	li xian	305
+理县	li xian	483
+礼县	li xian	223
+利辛县	li xin xian	152
+溧阳市	li yang shi	596
+连城县	lian cheng xian	1286
+莲花县	lian hua xian	143
+廉江市	lian jiang shi	1225
+连江县	lian jiang xian	575
+连南瑶族自治县	lian nan yao zu zi zhi xian	1492
+连平县	lian ping xian	967
+连山壮族瑶族自治县	lian shan zhuang zu yao zu zi zhi xian	1778
+涟水县	lian shui xian	594
+涟源市	lian yuan shi	1506
+连云港市	lian yun gang shi	2190
+连州市	lian zhou shi	1220
+凉城县	liang cheng xian	1093
+两当县	liang dang xian	1677
+梁河县	liang he xian	246
+梁平县	liang ping xian	1758
+梁山县	liang shan xian	1269
+凉山彝族自治州	liang shan yi zu zi zhi zhou	1736
+聊城市	liao cheng shi	1542
+辽宁	liao ning	2469
+辽阳市	liao yang shi	188
+辽阳县	liao yang xian	1904
+辽源市	liao yuan shi	838
+辽中县	liao zhong xian	1341
+临安市	lin an shi	1309
+临沧市	lin cang shi	467
+临城县	lin cheng xian	2381
+林甸县	lin dian xian	831
+临汾市	lin fen shi	858
+临高县	lin gao xian	2069
+临桂县	lin gui xian	1490
+临海市	lin hai shi	2182
+临江市	lin jiang shi	837
+林口县	lin kou xian	603
+临澧县	lin li xian	100
+临清市	lin qing shi	1265
+临朐县	lin qu xian	1833
+临泉县	lin quan xian	806
+临沭县	lin shu xian	127
+邻水县	lin shui xian	710
+临潭县	lin tan xian	1132
+临洮县	lin tao xian	892
+临武县	lin wu xian	98
+临西县	lin xi xian	2347
+林西县	lin xi xian	623
+临夏市	lin xia shi	659
+临夏县	lin xia xian	437
+临县	lin xian	1923
+临湘市	lin xiang shi	306
+临沂市	lin yi shi	128
+临邑县	lin yi xian	1828
+临猗县	lin yi xian	198
+临颍县	lin ying xian	1000
+麟游县	lin you xian	1148
+临泽县	lin ze xian	1137
+临漳县	lin zhang xian	2284
+林芝县	lin zhi xian	909
+林州市	lin zhou shi	1259
+林周县	lin zhou xian	1703
+灵宝市	ling bao shi	323
+灵璧县	ling bi xian	1041
+陵川县	ling chuan xian	1104
+灵川县	ling chuan xian	1216
+凌海市	ling hai shi	2226
+灵丘县	ling qiu xian	204
+灵山县	ling shan xian	1214
+灵石县	ling shi xian	631
+灵寿县	ling shou xian	2386
+陵水黎族自治县	ling shui li zu zi zhi xian	1205
+灵台县	ling tai xian	441
+灵武市	ling wu shi	1667
+陵县	ling xian	1266
+凌源市	ling yuan shi	1614
+凌云县	ling yun xian	502
+六安市	liu an shi	1859
+留坝县	liu ba xian	28
+柳河县	liu he xian	1331
+柳江县	liu jiang xian	85
+柳林县	liu lin xian	1355
+六门礁	liu men jiao	2503
+六盘水市	liu pan shui shi	1175
+浏阳市	liu yang shi	1801
+六枝特区	liu zhi te qu	927
+柳州市	liu zhou shi	290
+隆安县	long an xian	1491
+隆昌县	long chang xian	69
+陇川县	long chuan xian	41
+龙川县	long chuan xian	1496
+隆德县	long de xian	1666
+龙海市	long hai shi	572
+隆化县	long hua xian	2359
+隆回县	long hui xian	981
+龙江县	long jiang xian	1891
+龙井市	long jing shi	1329
+龙口市	long kou shi	1272
+龙里县	long li xian	51
+隆林各族自治县	long lin ge zu zi zhi xian	1482
+龙陵县	long ling xian	253
+龙门县	long men xian	736
+陇南市	long nan shi	660
+龙南县	long nan xian	1280
+龙泉市	long quan shi	584
+龙山县	long shan xian	300
+龙胜各族自治县	long sheng ge zu zi zhi xian	1209
+陇西县	long xi xian	1678
+陇县	long xian	1693
+龙岩市	long yan shi	570
+隆尧县	long yao xian	2399
+龙游县	long you xian	1581
+龙州县	long zhou xian	283
+隆子县	long zi xian	1998
+娄底市	lou di shi	1792
+娄烦县	lou fan xian	1107
+潞城市	lu cheng shi	203
+陆川县	lu chuan xian	1487
+鲁甸县	lu dian xian	1719
+泸定县	lu ding xian	1457
+陆丰市	lu feng shi	510
+禄丰县	lu feng xian	1715
+陆河县	lu he xian	89
+炉霍县	lu huo xian	482
+庐江县	lu jiang xian	153
+陆良县	lu liang xian	2021
+卢龙县	lu long xian	2402
+碌曲县	lu qu xian	16
+鹿泉市	lu quan shi	2336
+禄劝彝族苗族自治县	lu quan yi zu miao zu zi zhi xian	1424
+芦山县	lu shan xian	485
+鲁山县	lu shan xian	1822
+卢氏县	lu shi xian	2127
+泸水县	lu shui xian	2012
+卢湾区	lu wan qu	1883
+潞西市	lu xi shi	917
+芦溪县	lu xi xian	1847
+泸西县	lu xi xian	465
+泸溪县	lu xi xian	1791
+泸县	lu xian	277
+鹿邑县	lu yi xian	2123
+泸州市	lu zhou shi	493
+栾城县	luan cheng xian	2288
+栾川县	luan chuan xian	1005
+滦南县	luan nan xian	2351
+滦平县	luan ping xian	2325
+滦县	luan xian	2286
+略阳县	lue yang xian	27
+轮台县	lun tai xian	648
+萝北县	luo bei xian	1325
+罗城仫佬族自治县	luo cheng mu lao zu zi zhi xian	1207
+洛川县	luo chuan xian	671
+罗甸县	luo dian xian	695
+罗定市	luo ding shi	2086
+漯河市	luo he shi	1255
+罗江县	luo jiang xian	492
+洛隆县	luo long xian	913
+洛南县	luo nan xian	229
+洛宁县	luo ning xian	2133
+罗平县	luo ping xian	1172
+洛浦县	luo pu xian	651
+罗山县	luo shan xian	1528
+罗田县	luo tian xian	1805
+洛阳市	luo yang shi	1006
+罗源县	luo yuan xian	359
+洛扎县	luo zha xian	912
+绿春县	lv chun xian	687
+吕梁市	lv liang shi	1097
+马鞍山市	ma an shan shi	1038
+马边彝族自治县	ma bian yi zu zi zhi xian	1454
+麻城市	ma cheng shi	313
+玛多县	ma duo xian	1128
+马尔康县	ma er kang xian	2040
+马公市	ma gong shi	1367
+马关县	ma guan xian	688
+马欢岛	ma huan dao	2492
+麻江县	ma jiang xian	53
+麻栗坡县	ma li po xian	1163
+马龙县	ma long xian	925
+玛纳斯县	ma na si xian	1949
+玛沁县	ma qin xian	219
+玛曲县	ma qu xian	221
+马山县	ma shan xian	1217
+麻阳苗族自治县	ma yang miao zu zi zhi xian	1789
+麦盖提县	mai gai ti xian	1656
+满城县	man cheng xian	2329
+满洲里市	man zhou li shi	1350
+芒康县	mang kang xian	39
+茂名市	mao ming shi	92
+茂县	mao xian	1188
+美姑县	mei gu xian	704
+梅河口市	mei he kou shi	1894
+眉山市	mei shan shi	945
+湄潭县	mei tan xian	56
+梅县	mei xian	90
+眉县	mei xian	452
+梅州市	mei zhou shi	511
+门头沟区	men tou gou qu	2427
+门源回族自治县	men yuan hui zu zi zhi xian	1965
+蒙城县	meng cheng xian	1858
+孟村回族自治县	meng cun hui zu zi zhi xian	2337
+勐海县	meng hai xian	1433
+孟津县	meng jin xian	545
+孟连傣族拉祜族佤族自治县	meng lian dai zu la hu zu wa zu zi zhi xian	2005
+蒙山县	meng shan xian	504
+蒙阴县	meng yin xian	335
+孟州市	meng zhou shi	1002
+蒙自县	meng zi xian	2016
+弥渡县	mi du xian	463
+弥勒县	mi le xian	1167
+米林县	mi lin xian	239
+汨罗市	mi luo shi	2105
+米泉市	mi quan shi	1954
+密山市	mi shan shi	1890
+米易县	mi yi xian	950
+密云县	mi yun xian	2429
+米脂县	mi zhi xian	1984
+渑池县	mian chi xian	116
+冕宁县	mian ning xian	1739
+勉县	mian xian	447
+绵阳市	mian yang shi	71
+绵竹市	mian zhu shi	716
+苗栗市	miao li shi	207
+苗栗县	miao li xian	418
+民丰县	min feng xian	430
+闵行区	min hang qu	1882
+民和回族土族自治县	min he hui zu tu zu zi zhi xian	1668
+闽侯县	min hou xian	1292
+民乐县	min le xian	1681
+民勤县	min qin xian	227
+闽清县	min qing xian	1037
+民权县	min quan xian	2125
+岷县	min xian	19
+明光市	ming guang shi	364
+名山县	ming shan xian	64
+明水县	ming shui xian	175
+明溪县	ming xi xian	801
+漠河县	mo he xian	178
+墨江哈尼族自治县	mo jiang ha ni zu zi zhi xian	1428
+莫力达瓦达斡尔族自治旗	mo li da wa da wo er zu zi zhi qi	1619
+墨脱县	mo tuo xian	677
+墨玉县	mo yu xian	1663
+墨竹工卡县	mo zhu gong ka xian	1695
+牟定县	mou ding xian	464
+沐川县	mu chuan xian	713
+牡丹江市	mu dan jiang shi	1596
+木兰县	mu lan xian	2210
+木垒哈萨克自治县	mu lei ha sa ke zi zhi xian	1652
+木里藏族自治县	mu li zang zu zi zhi xian	1737
+穆棱市	mu ling shi	830
+那坡县	na po xian	501
+那曲县	na qu xian	461
+纳雍县	na yong xian	1179
+乃东县	nai dong xian	38
+奈罗礁	nai luo jiao	2500
+奈曼旗	nai man qi	1631
+南岸区	nan an qu	1477
+南安市	nan an shi	148
+南澳县	nan ao xian	515
+南部县	nan bu xian	1465
+南昌市	nan chang shi	2160
+南昌县	nan chang xian	1561
+南城县	nan cheng xian	345
+南充市	nan chong shi	489
+南川市	nan chuan shi	1202
+南丹县	nan dan xian	725
+南丰县	nan feng xian	1022
+南宫市	nan gong shi	2382
+南海礁	nan hai jiao	2483
+南和县	nan he xian	2267
+南华礁	nan hua jiao	2502
+南华县	nan hua xian	686
+南汇区	nan hui qu	598
+南涧彝族自治县	nan jian yi zu zi zhi xian	2006
+南江县	nan jiang xian	708
+南京市	nan jing shi	2197
+南靖县	nan jing xian	147
+南开区	nan kai qu	2421
+南康暗沙	nan kang an sha	2478
+南康市	nan kang shi	1558
+南乐县	nan le xian	1533
+南陵县	nan ling xian	583
+南木林县	nan mu lin xian	454
+南宁市	nan ning shi	2083
+南皮县	nan pi xian	2261
+南平市	nan ping shi	571
+南区	nan qu	1113
+南沙群岛	nan sha qun dao	2519
+南通礁	nan tong jiao	2482
+南通市	nan tong shi	1314
+南投市	nan tou shi	868
+南投县	nan tou xian	1109
+南威岛	nan wei dao	2517
+南溪县	nan xi xian	944
+南县	nan xian	2103
+南雄市	nan xiong shi	2094
+南阳市	nan yang shi	1531
+南钥岛	nan yao dao	2490
+南漳县	nan zhang xian	2116
+南召县	nan zhao xian	2126
+南郑县	nan zheng xian	1408
+南子岛	nan zi dao	2515
+囊谦县	nang qian xian	13
+讷河市	ne he shi	1603
+内黄县	nei huang xian	543
+内江市	nei jiang shi	490
+内蒙古	nei meng gu	2465
+内丘县	nei qiu xian	2330
+内乡县	nei xiang xian	1816
+嫩江县	nen jiang xian	2205
+尼勒克县	ni le ke xian	1115
+尼玛县	ni ma xian	1422
+尼木县	ni mu xian	1157
+聂拉木县	nie la mu xian	908
+聂荣县	nie rong xian	1702
+宁安市	ning an shi	1323
+宁波市	ning bo shi	590
+宁城县	ning cheng xian	854
+宁德市	ning de shi	1031
+宁都县	ning du xian	565
+宁国市	ning guo shi	360
+宁海县	ning hai xian	1872
+宁河县	ning he xian	2408
+宁化县	ning hua xian	149
+宁晋县	ning jin xian	2283
+宁津县	ning jin xian	1011
+宁蒗彝族自治县	ning lang yi zu zi zhi xian	2011
+宁陵县	ning ling xian	321
+宁明县	ning ming xian	724
+宁南县	ning nan xian	1185
+宁强县	ning qiang xian	901
+宁陕县	ning shan xian	1685
+宁武县	ning wu xian	408
+宁夏	ning xia	2445
+宁夏回族自治区	ning xia hui zu zi zhi qu	1963
+宁县	ning xian	661
+宁乡县	ning xiang xian	984
+宁阳县	ning yang xian	337
+宁远县	ning yuan xian	518
+农安县	nong an xian	1078
+磐安县	pan an xian	161
+盘锦市	pan jin shi	1615
+盘山县	pan shan xian	1338
+磐石市	pan shi shi	2218
+盘县	pan xian	478
+攀枝花市	pan zhi hua shi	935
+沛县	pei xian	1592
+蓬安县	peng an xian	2051
+蓬勃堡	peng bo bao	2496
+澎湖县	peng hu xian	1645
+蓬莱市	peng lai shi	340
+彭山县	peng shan xian	488
+彭水苗族土家族自治县	peng shui miao zu tu jia zu zi zhi xian	2059
+蓬溪县	peng xi xian	947
+彭阳县	peng yang xian	1124
+彭泽县	peng ze xian	351
+彭州市	peng zhou shi	1755
+皮山县	pi shan xian	216
+郫县	pi xian	718
+邳州市	pi zhou shi	381
+偏关县	pian guan xian	628
+平安县	ping an xian	1130
+屏边苗族自治县	ping bian miao zu zi zhi xian	1710
+平昌县	ping chang xian	484
+平顶山市	ping ding shan shi	1811
+平定县	ping ding xian	865
+屏东市	ping dong shi	636
+屏东县	ping dong xian	867
+平度市	ping du shi	134
+平谷区	ping gu qu	2430
+平果县	ping guo xian	286
+平和县	ping he xian	356
+平湖市	ping hu shi	815
+平江县	ping jiang xian	1235
+平乐县	ping le xian	730
+平利县	ping li xian	25
+平凉市	ping liang shi	663
+平陆县	ping lu xian	1928
+平罗县	ping luo xian	884
+屏南县	ping nan xian	1849
+平南县	ping nan xian	287
+平泉县	ping quan xian	2342
+屏山县	ping shan xian	1747
+平山县	ping shan xian	2320
+平顺县	ping shun xian	1642
+平潭县	ping tan xian	150
+平塘县	ping tang xian	2029
+平武县	ping wu xian	1197
+萍乡市	ping xiang shi	352
+凭祥市	ping xiang shi	957
+平乡县	ping xiang xian	2314
+平阳县	ping yang xian	164
+平遥县	ping yao xian	1361
+平邑县	ping yi xian	778
+平阴县	ping yin xian	1551
+平舆县	ping yu xian	1812
+平远县	ping yuan xian	968
+平原县	ping yuan xian	126
+鄱阳县	po yang xian	2151
+普安县	pu an xian	259
+浦北县	pu bei xian	961
+蒲城县	pu cheng xian	904
+浦城县	pu cheng xian	1032
+普定县	pu ding xian	1733
+普洱哈尼族彝族自治县	pu er ha ni zu yi zu zi zhi xian	1162
+普格县	pu ge xian	1456
+蒲江县	pu jiang xian	73
+浦江县	pu jiang xian	370
+普兰店市	pu lan dian shi	1613
+普兰县	pu lan xian	35
+普宁市	pu ning shi	965
+莆田市	pu tian shi	1855
+普陀区	pu tuo qu	826
+蒲县	pu xian	1356
+濮阳市	pu yang shi	2129
+濮阳县	pu yang xian	1819
+蕲春县	qi chun xian	1243
+启东市	qi dong shi	379
+祁东县	qi dong xian	982
+齐河县	qi he xian	777
+綦江县	qi jiang xian	953
+祁连县	qi lian xian	435
+祁门县	qi men xian	1298
+齐齐哈尔市	qi qi ha er shi	600
+岐山县	qi shan xian	33
+七台河市	qi tai he shi	2203
+奇台县	qi tai xian	1660
+栖霞市	qi xia shi	132
+杞县	qi xian	1538
+淇县	qi xian	1821
+祁县	qi xian	411
+祁阳县	qi yang xian	977
+迁安市	qian an shi	2385
+乾安县	qian an xian	1896
+黔东南苗族侗族自治州	qian dong nan miao zu dong zu zi zhi zhou	2025
+前郭尔罗斯蒙古族自治县	qian guo er luo si meng gu zu zi zhi xian	2213
+黔江区	qian jiang qu	1760
+潜江市	qian jiang shi	104
+黔南布依族苗族自治州	qian nan bu yi zu miao zu zi zhi zhou	2024
+铅山县	qian shan xian	1552
+潜山县	qian shan xian	156
+犍为县	qian wei xian	946
+黔西南布依族苗族自治州	qian xi nan bu yi zu miao zu zi zhi zhou	1724
+迁西县	qian xi xian	2368
+黔西县	qian xi xian	260
+乾县	qian xian	236
+千阳县	qian yang xian	674
+巧家县	qiao jia xian	468
+且末县	qie mo xian	1120
+秦安县	qin an xian	664
+秦皇岛市	qin huang dao shi	2305
+沁水县	qin shui xian	632
+沁县	qin xian	202
+沁阳市	qin yang shi	1257
+沁源县	qin yuan xian	1105
+钦州市	qin zhou shi	1488
+庆安县	qing an xian	1886
+庆城县	qing cheng xian	1976
+青川县	qing chuan xian	275
+青岛市	qing dao shi	785
+清丰县	qing feng xian	1001
+青冈县	qing gang xian	2204
+青海	qing hai	2446
+青海省	qing hai sheng	1970
+青河县	qing he xian	1952
+清河县	qing he xian	2299
+清涧县	qing jian xian	1687
+清流县	qing liu xian	1290
+青龙满族自治县	qing long man zu zi zhi xian	2389
+晴隆县	qing long xian	2032
+青浦区	qing pu qu	825
+青神县	qing shen xian	2050
+清水河县	qing shui he xian	1918
+清水县	qing shui xian	896
+青田县	qing tian xian	159
+青铜峡市	qing tong xia shi	1665
+青县	qing xian	2358
+清新县	qing xin xian	508
+清徐县	qing xu xian	1366
+庆阳市	qing yang shi	20
+青阳县	qing yang xian	803
+清原满族自治县	qing yuan man zu zi zhi xian	1901
+清远市	qing yuan shi	1781
+庆元县	qing yuan xian	1302
+清苑县	qing yuan xian	2313
+庆云县	qing yun xian	334
+清镇市	qing zhen shi	1735
+青州市	qing zhou shi	1271
+琼海市	qiong hai shi	1765
+琼礁	qiong jiao	2498
+琼结县	qiong jie xian	1999
+邛崃市	qiong lai shi	1471
+琼中黎族苗族自治县	qiong zhong li zu miao zu zi zhi xian	1762
+丘北县	qiu bei xian	45
+邱县	qiu xian	2332
+曲阜市	qu fu shi	1270
+曲靖市	qu jing shi	255
+曲麻莱县	qu ma lai xian	1127
+曲水县	qu shui xian	683
+曲松县	qu song xian	680
+曲沃县	qu wo xian	1924
+渠县	qu xian	1746
+曲阳县	qu yang xian	2265
+衢州市	qu zhou shi	2183
+曲周县	qu zhou xian	2301
+全椒县	quan jiao xian	155
+全南县	quan nan xian	564
+荃湾区	quan wan qu	1112
+泉州市	quan zhou shi	800
+全州县	quan zhou xian	963
+确山县	que shan xian	761
+染青沙洲	ran qing sha zhou	2512
+壤塘县	rang tang xian	1459
+饶河县	rao he xian	179
+饶平县	rao ping xian	1494
+饶阳县	rao yang xian	2339
+仁布县	ren bu xian	910
+仁化县	ren hua xian	1787
+仁怀市	ren huai shi	2035
+任丘市	ren qiu shi	2277
+仁寿县	ren shou xian	712
+任县	ren xian	2315
+日积礁	ri ji jiao	2506
+日喀则市	ri ka ze shi	1696
+日土县	ri tu xian	1697
+日照市	ri zhao shi	1013
+荣昌县	rong chang xian	496
+荣成市	rong cheng shi	1268
+容城县	rong cheng xian	2345
+榕江县	rong jiang xian	1177
+融水苗族自治县	rong shui miao zu zi zhi xian	1767
+荣县	rong xian	1470
+容县	rong xian	1773
+汝城县	ru cheng xian	745
+如东县	ru dong xian	2194
+如皋市	ru gao shi	1059
+汝南县	ru nan xian	1526
+乳山市	ru shan shi	1831
+汝阳县	ru yang xian	329
+乳源瑶族自治县	ru yuan yao zu zi zhi xian	2085
+汝州市	ru zhou shi	771
+瑞安市	rui an shi	1053
+瑞昌市	rui chang shi	1283
+芮城县	rui cheng xian	860
+瑞金市	rui jin shi	1845
+瑞丽市	rui li shi	684
+若尔盖县	ruo er gai xian	702
+若羌县	ruo qiang xian	427
+萨嘎县	sa ga xian	1152
+萨迦县	sa jia xian	1419
+三都水族自治县	san du shui zu zi zhi xian	2028
+三河市	san he shi	2340
+三江侗族自治县	san jiang dong zu zi zhi xian	2074
+三门峡市	san men xia shi	2121
+三门县	san men xian	1048
+三明市	san ming shi	1291
+三穗县	san sui xian	696
+三台县	san tai xian	1468
+三亚市	san ya shi	1764
+三原县	san yuan xian	1147
+桑日县	sang ri xian	458
+桑植县	sang zhi xian	746
+色达县	se da xian	2043
+莎车县	sha che xian	428
+沙河市	sha he shi	2365
+沙坪坝区	sha ping ba qu	721
+沙田区	sha tian qu	1943
+沙湾县	sha wan xian	211
+沙县	sha xian	1854
+沙雅县	sha ya xian	1122
+沙洋县	sha yang xian	314
+山丹县	shan dan xian	1402
+山东	shan dong	2463
+山东省	shan dong sheng	2149
+鄯善县	shan shan xian	1958
+汕头市	shan tou shi	740
+汕尾市	shan wei shi	735
+陕西	shan xi	2448
+山西	shan xi	2471
+陕西省	shan xi sheng	1993
+山西省	shan xi sheng	2258
+陕县	shan xian	1817
+单县	shan xian	1826
+山阳县	shan yang xian	444
+山阴县	shan yin xian	201
+上蔡县	shang cai xian	318
+商城县	shang cheng xian	2124
+商都县	shang du xian	1352
+上高县	shang gao xian	1554
+上海	shang hai	2475
+上海市	shang hai shi	2201
+上杭县	shang hang xian	1850
+商河县	shang he xian	1019
+上栗县	shang li xian	2159
+上林县	shang lin xian	964
+商洛市	shang luo shi	898
+商南县	shang nan xian	24
+商丘市	shang qiu shi	764
+上饶市	shang rao shi	787
+上饶县	shang rao xian	344
+商水县	shang shui xian	535
+上思县	shang si xian	1774
+尚义县	shang yi xian	2326
+上犹县	shang you xian	1844
+上虞市	shang yu shi	587
+尚志市	shang zhi shi	1893
+邵东县	shao dong xian	307
+韶关市	shao guan shi	299
+韶山市	shao shan shi	983
+邵武市	shao wu shi	146
+绍兴市	shao xing shi	1051
+绍兴县	shao xing xian	162
+邵阳市	shao yang shi	749
+邵阳县	shao yang xian	1236
+射洪县	she hong xian	1196
+社旗县	she qi xian	1253
+歙县	she xian	1575
+涉县	she xian	2366
+射阳县	she yang xian	377
+神池县	shen chi xian	1359
+神木县	shen mu xian	1142
+神农架林区	shen nong jia lin qu	1516
+沈丘县	shen qiu xian	1250
+深水埗区	shen shui bu qu	209
+莘县	shen xian	333
+沈阳市	shen yang shi	2228
+深泽县	shen ze xian	2319
+申扎县	shen zha xian	40
+深圳市	shen zhen shi	1227
+深州市	shen zhou shi	2356
+嵊泗县	sheng si xian	369
+嵊州市	sheng zhou shi	371
+施秉县	shi bing xian	930
+石城县	shi cheng xian	1281
+施甸县	shi dian xian	691
+什邡市	shi fang shi	949
+石河子市	shi he zi shi	1951
+石家庄市	shi jia zhuang shi	2355
+石景山区	shi jing shan qu	2426
+石林彝族自治县	shi lin yi zu zi zhi xian	2008
+石楼县	shi lou xian	404
+石门县	shi men xian	1234
+石棉县	shi mian xian	269
+石屏县	shi ping xian	2015
+石阡县	shi qian xian	699
+石渠县	shi qu xian	265
+石泉县	shi quan xian	1983
+石狮市	shi shi shi	573
+石首市	shi shou shi	1247
+石台县	shi tai xian	1039
+始兴县	shi xing xian	1501
+十堰市	shi yan shi	993
+石柱土家族自治县	shi zhu tu jia zu zi zhi xian	2060
+师宗县	shi zong xian	692
+石嘴山市	shi zui shan shi	1960
+寿光市	shou guang shi	782
+寿宁县	shou ning xian	353
+寿县	shou xian	1572
+寿阳县	shou yang xian	2252
+舒城县	shu cheng xian	804
+疏附县	shu fu xian	214
+舒兰市	shu lan shi	612
+疏勒县	shu le xian	649
+沭阳县	shu yang xian	591
+双柏县	shuang bai xian	2014
+双城市	shuang cheng shi	1604
+双峰县	shuang feng xian	975
+双黄沙洲	shuang huang sha zhou	2488
+双辽市	shuang liao shi	1332
+双流县	shuang liu xian	278
+双牌县	shuang pai xian	1507
+双桥区	shuang qiao qu	722
+双鸭山市	shuang ya shan shi	1885
+水城县	shui cheng xian	701
+水富县	shui fu xian	2018
+顺昌县	shun chang xian	1287
+顺平县	shun ping xian	2378
+顺义区	shun yi qu	2434
+朔州市	shuo zhou shi	412
+四川	si chuan	2453
+四川省	si chuan sheng	2058
+泗洪县	si hong xian	166
+四会市	si hui shi	512
+司令礁	si ling jiao	2487
+思茅市	si mao shi	689
+思南县	si nan xian	932
+四平市	si ping shi	1609
+泗水县	si shui xian	1546
+泗县	si xian	1573
+泗阳县	si yang xian	375
+四子王旗	si zi wang qi	2239
+松江区	song jiang qu	1317
+嵩明县	song ming xian	1173
+松潘县	song pan xian	1743
+松桃苗族自治县	song tao miao zu zi zhi xian	1727
+松溪县	song xi xian	1851
+嵩县	song xian	1823
+松阳县	song yang xian	1579
+松原市	song yuan shi	2216
+松滋市	song zi shi	992
+肃北蒙古族自治县	su bei meng gu zu zi zhi xian	889
+肃南裕固族自治县	su nan yu gu zu zi zhi xian	1395
+苏尼特右旗	su ni te you qi	1623
+苏尼特左旗	su ni te zuo qi	1912
+肃宁县	su ning xian	2276
+宿迁市	su qian shi	818
+宿松县	su song xian	1576
+苏州市	su zhou shi	380
+宿州市	su zhou shi	2174
+绥滨县	sui bin xian	1070
+遂昌县	sui chang xian	1866
+遂川县	sui chuan xian	347
+绥德县	sui de xian	1407
+绥芬河市	sui fen he shi	1064
+绥化市	sui hua shi	1598
+绥江县	sui jiang xian	1437
+绥棱县	sui ling xian	601
+遂宁市	sui ning shi	1467
+睢宁县	sui ning xian	1880
+绥宁县	sui ning xian	1798
+遂平县	sui ping xian	1249
+遂溪县	sui xi xian	513
+濉溪县	sui xi xian	366
+睢县	sui xian	1252
+绥阳县	sui yang xian	1451
+绥中县	sui zhong xian	396
+随州市	sui zhou shi	987
+孙吴县	sun wu xian	1887
+索县	suo xian	914
+塔城市	ta cheng shi	1118
+塔河县	ta he xian	1065
+塔什库尔干塔吉克自治县	ta shen ku er gan ta ji ke zi zhi xian	1653
+泰安市	tai an shi	1014
+台安县	tai an xian	1906
+太白县	tai bai xian	1413
+太保市	tai bao shi	417
+台北市	tai bei shi	1939
+台北县	tai bei xian	208
+太仓市	tai cang shi	2195
+台东市	tai dong shi	205
+台东县	tai dong xian	416
+太谷县	tai gu xian	1929
+太和县	tai he xian	154
+泰和县	tai he xian	790
+太湖县	tai hu xian	1044
+台江县	tai jiang xian	2031
+太康县	tai kang xian	112
+泰来县	tai lai xian	180
+台南市	tai nan shi	870
+台南县	tai nan xian	1936
+泰宁县	tai ning xian	1035
+太仆寺旗	tai pu si qi	1627
+台前县	tai qian xian	1256
+台山市	tai shan shi	298
+泰顺县	tai shun xian	1584
+台湾	tai wan	2522
+台湾省	tai wan sheng	1940
+泰兴市	tai xing shi	1875
+太原市	tai yuan shi	2257
+台中市	tai zhong shi	1111
+台中县	tai zhong xian	3
+台州市	tai zhou shi	160
+泰州市	tai zhou shi	2191
+宕昌县	tan chang xian	1133
+郯城县	tan cheng xian	1830
+塘沽区	tang gu qu	2418
+唐海县	tang hai xian	2318
+唐河县	tang he xian	115
+唐山市	tang shan shi	2272
+唐县	tang xian	2379
+汤阴县	tang yin xian	327
+汤原县	tang yuan xian	1067
+桃江县	tao jiang xian	99
+洮南市	tao nan shi	609
+桃园市	tao yuan shi	638
+桃园县	tao yuan xian	869
+桃源县	tao yuan xian	2104
+特克斯县	te ke si xian	1377
+腾冲县	teng chong xian	48
+藤县	teng xian	729
+滕州市	teng zhou shi	341
+天长市	tian chang shi	580
+天等县	tian deng xian	2075
+田东县	tian dong xian	726
+天峨县	tian e xian	1211
+天津	tian jin	2474
+天津市	tian jin shi	2425
+天峻县	tian jun xian	1670
+田林县	tian lin xian	1486
+天门市	tian men shi	311
+天全县	tian quan xian	2047
+天水市	tian shui shi	1682
+天台县	tian tai xian	1580
+田阳县	tian yang xian	1212
+天镇县	tian zhen xian	415
+天柱县	tian zhu xian	1730
+天祝藏族自治县	tian zhu zang zu zi zhi xian	1674
+铁力市	tie li shi	1889
+铁岭市	tie ling shi	841
+铁岭县	tie ling xian	397
+桐柏县	tong bai xian	999
+桐城市	tong cheng shi	1863
+通城县	tong cheng xian	1242
+铜川市	tong chuan shi	675
+通道侗族自治县	tong dao dong zu zi zhi xian	1228
+同德县	tong de xian	1129
+铜鼓县	tong gu xian	562
+潼关县	tong guan xian	672
+通海县	tong hai xian	1438
+通河县	tong he xian	181
+通化市	tong hua shi	184
+通化县	tong hua xian	1897
+同江市	tong jiang shi	177
+通江县	tong jiang xian	268
+铜梁县	tong liang xian	2062
+通辽市	tong liao shi	2244
+铜陵市	tong ling shi	157
+桐庐县	tong lu xian	1054
+潼南县	tong nan xian	720
+同仁县	tong ren xian	15
+通山县	tong shan xian	1804
+铜山县	tong shan xian	2196
+通渭县	tong wei xian	1399
+桐乡市	tong xiang shi	588
+同心县	tong xin xian	432
+通许县	tong xu xian	1261
+通榆县	tong yu xian	182
+通州区	tong zhou qu	2435
+通州市	tong zhou shi	822
+桐梓县	tong zi xian	1181
+吐鲁番市	tu lu fan shi	1117
+图们市	tu men shi	1895
+土默特右旗	tu mo te you qi	1348
+土默特左旗	tu mo te zuo qi	1626
+图木舒克市	tu mu shu ke shi	873
+突泉县	tu quan xian	1919
+团风县	tuan feng xian	528
+屯昌县	tun chang xian	77
+屯留县	tun liu xian	864
+屯门区	tun men qu	1650
+托克托县	tuo ke tuo xian	2241
+托克逊县	tuo ke xun xian	876
+托里县	tuo li xian	6
+瓦房店市	wa fang dian shi	1902
+万安滩	wan an tan	2495
+万安县	wan an xian	1842
+万年县	wan nian xian	343
+万宁市	wan ning shi	956
+万全县	wan quan xian	2278
+万荣县	wan rong xian	409
+万山特区	wan shan te qu	694
+万盛区	wan sheng qu	955
+万源市	wan yuan shi	65
+湾仔区	wan zai qu	872
+万载县	wan zai xian	1841
+万州区	wan zhou qu	76
+旺苍县	wang cang xian	70
+望城县	wang cheng xian	1239
+望都县	wang du xian	2312
+望江县	wang jiang xian	365
+望奎县	wang kui xian	1597
+望谟县	wang mo xian	698
+汪清县	wang qing xian	391
+围场满族蒙古族自治县	wei chang man zu meng gu zu zi zhi xian	2388
+潍坊市	wei fang shi	1548
+威海市	wei hai shi	2142
+卫辉市	wei hui shi	1258
+渭南市	wei nan shi	1691
+威宁彝族回族苗族自治县	wei ning yi zu hui zu miao zu zi zhi xian	1441
+微山县	wei shan xian	2143
+巍山彝族回族自治县	wei shan yi zu hui zu zi zhi xian	1425
+尉氏县	wei shi xian	2134
+维西傈僳族自治县	wei xi li su zu zi zhi xian	1426
+魏县	wei xian	2270
+威县	wei xian	2268
+威信县	wei xin xian	47
+威远县	wei yuan xian	2052
+渭源县	wei yuan xian	1975
+文安县	wen an xian	2260
+文昌市	wen chang shi	1206
+文成县	wen cheng xian	1871
+汶川县	wen chuan xian	940
+文登市	wen deng shi	1545
+温泉县	wen quan xian	878
+文山县	wen shan xian	1435
+汶上县	wen shang xian	1832
+文水县	wen shui xian	405
+温宿县	wen su xian	1385
+闻喜县	wen xi xian	199
+文县	wen xian	1974
+温县	wen xian	541
+温州市	wen zhou shi	1308
+瓮安县	weng an xian	472
+翁牛特旗	weng niu te qi	1092
+翁源县	weng yuan xian	1226
+武安市	wu an shi	2350
+吴堡县	wu bao xian	1686
+五常市	wu chang shi	1327
+武城县	wu cheng xian	550
+务川仡佬族苗族自治县平坝县	wu chuan ge lao zu miao zu zi zhi xian ping ba xian	1726
+吴川市	wu chuan shi	738
+武川县	wu chuan xian	2245
+五大连池市	wu da lian chi shi	2202
+无棣县	wu di xian	332
+武定县	wu ding xian	248
+五峰土家族自治县	wu feng tu jia zu zi zhi xian	1240
+舞钢市	wu gang shi	544
+武冈市	wu gang shi	523
+武功县	wu gong xian	31
+乌海市	wu hai shi	1354
+武汉市	wu han shi	2119
+五河县	wu he xian	1577
+芜湖市	wu hu shi	1046
+芜湖县	wu hu xian	810
+五华县	wu hua xian	1222
+无极县	wu ji xian	2303
+五家渠市	wu jia qu shi	1379
+吴江市	wu jiang shi	1591
+乌拉特后旗	wu la te hou qi	1346
+乌拉特前旗	wu la te qian qi	1624
+乌拉特中旗	wu la te zhong qi	1913
+乌兰察布市	wu lan cha bu shi	1087
+乌兰浩特市	wu lan hao te shi	1086
+乌兰县	wu lan xian	1966
+五莲县	wu lian xian	779
+武隆县	wu long xian	952
+乌鲁木齐市	wu lu mu qi shi	1654
+乌鲁木齐县	wu lu mu qi xian	1376
+无乜礁	wu mie jiao	2507
+武鸣县	wu ming xian	1777
+武宁县	wu ning xian	567
+武平县	wu ping xian	2163
+吴旗县	wu qi xian	448
+乌恰县	wu qia xian	9
+武强县	wu qiang xian	2372
+吴桥县	wu qiao xian	2392
+武清区	wu qing qu	2411
+巫山县	wu shan xian	1473
+武山县	wu shan xian	1403
+乌审旗	wu shen qi	1353
+武胜县	wu sheng xian	486
+乌什县	wu shi xian	10
+乌苏市	wu su shi	877
+五台县	wu tai xian	859
+武威市	wu wei shi	442
+无为县	wu wei xian	362
+无锡市	wu xi shi	1316
+巫溪县	wu xi xian	1757
+武乡县	wu xiang xian	413
+武宣县	wu xuan xian	1770
+武穴市	wu xue shi	106
+舞阳县	wu yang xian	766
+武夷山市	wu yi shan shi	1030
+武邑县	wu yi xian	2259
+武义县	wu yi xian	586
+五原县	wu yuan xian	402
+婺源县	wu yuan xian	1839
+五寨县	wu zhai xian	1100
+五指山市	wu zhi shan shi	1479
+武陟县	wu zhi xian	325
+吴忠市	wu zhong shi	653
+梧州市	wu zhou shi	1489
+西安市	xi an shi	1992
+西昌市	xi chang shi	937
+西城区	xi cheng qu	2442
+西充县	xi chong xian	1194
+西畴县	xi chou xian	250
+淅川县	xi chuan xian	538
+喜德县	xi de xian	936
+西丰县	xi feng xian	2224
+息烽县	xi feng xian	934
+西贡区	xi gong qu	5
+西和县	xi he xian	891
+西华县	xi hua xian	1813
+西吉县	xi ji xian	1961
+西礁	xi jiao	2508
+锡林郭勒盟	xi lin guo le meng	1345
+锡林浩特市	xi lin hao te shi	846
+西林县	xi lin xian	81
+西盟佤族自治县	xi meng wa zu zi zhi xian	1709
+西宁市	xi ning shi	1969
+西平县	xi ping xian	111
+西青区	xi qing qu	2414
+习水县	xi shui xian	933
+浠水县	xi shui xian	1519
+西卫滩	xi wei tan	2494
+西乌珠穆沁旗	xi wu zhu mu qin qi	1085
+西峡县	xi xia xian	998
+隰县	xi xian	857
+息县	xi xian	320
+西乡县	xi xiang xian	232
+昔阳县	xi yang xian	862
+西藏	xi zang	2449
+西藏自治区	xi zang zi zhi qu	2003
+夏河县	xia he xian	1972
+峡江县	xia jiang xian	563
+夏津县	xia jin xian	2139
+厦门市	xia men shi	2168
+霞浦县	xia pu xian	144
+夏县	xia xian	629
+夏邑县	xia yi xian	1815
+咸丰县	xian feng xian	310
+仙居县	xian ju xian	1303
+咸宁市	xian ning shi	312
+仙桃市	xian tao shi	527
+献县	xian xian	2341
+咸阳市	xian yang shi	32
+仙游县	xian you xian	1568
+项城市	xiang cheng shi	762
+襄城县	xiang cheng xian	1532
+乡城县	xiang cheng xian	481
+襄樊市	xiang fan shi	531
+襄汾县	xiang fen xian	626
+香港	xiang gang	2468
+香港特别行政区	xiang gang te bie xing zheng qu	1945
+香格里拉县	xiang ge li la xian	916
+香河县	xiang he xian	2291
+镶黄旗	xiang huang qi	191
+乡宁县	xiang ning xian	2247
+象山县	xiang shan xian	1585
+响水县	xiang shui xian	820
+湘潭市	xiang tan shi	1514
+湘潭县	xiang tan xian	750
+湘西土家族苗族自治州	xiang xi tu jia zu miao zu zi zhi zhou	1503
+湘乡市	xiang xiang shi	1238
+湘阴县	xiang yin xian	1511
+襄垣县	xiang yuan xian	1364
+祥云县	xiang yun xian	1714
+象州县	xiang zhou xian	2076
+孝昌县	xiao chang xian	755
+孝感市	xiao gan shi	107
+小金县	xiao jin xian	267
+萧县	xiao xian	1860
+孝义市	xiao yi shi	856
+谢通门县	xie tong men xian	676
+新安县	xin an xian	1260
+新巴尔虎右旗	xin ba er hu you qi	1622
+新巴尔虎左旗	xin ba er hu zuo qi	1911
+新宾满族自治县	xin bin man zu zi zhi xian	1612
+新蔡县	xin cai xian	534
+新昌县	xin chang xian	2184
+忻城县	xin cheng xian	1484
+信丰县	xin feng xian	791
+新丰县	xin feng xian	972
+新干县	xin gan xian	1024
+新和县	xin he xian	215
+新河县	xin he xian	2282
+新化县	xin hua xian	1230
+新晃侗族自治县	xin huang dong zu zi zhi xian	1504
+辛集市	xin ji shi	2405
+新建县	xin jian xian	1848
+新疆	xin jiang	2444
+新疆维吾尔自治区	xin jiang wei wu er zi zhi qu	1959
+新绛县	xin jiang xian	2251
+新津县	xin jin xian	494
+新乐市	xin le shi	2353
+新龙县	xin long xian	1742
+新密市	xin mi shi	1262
+新民市	xin min shi	1907
+新宁县	xin ning xian	1512
+新平彝族傣族自治县	xin ping yi zu dai zu zi zhi xian	1707
+新邵县	xin shao xian	2106
+新泰市	xin tai shi	780
+新田县	xin tian xian	302
+新县	xin xian	113
+新乡市	xin xiang shi	1535
+新乡县	xin xiang xian	769
+新兴县	xin xing xian	1493
+信阳市	xin yang shi	997
+新野县	xin ye xian	1530
+信宜市	xin yi shi	1499
+新沂市	xin yi shi	172
+新营市	xin ying shi	1646
+新余市	xin yu shi	1027
+新源县	xin yuan xian	1953
+新郑市	xin zheng shi	1539
+忻州市	xin zhou shi	2250
+新竹市	xin zhu shi	639
+新竹县	xin zhu xian	1370
+兴安盟	xing an meng	2242
+兴安县	xing an xian	505
+兴城市	xing cheng shi	613
+兴国县	xing guo xian	140
+兴海县	xing hai xian	656
+兴和县	xing he xian	1920
+兴化市	xing hua shi	1055
+兴隆县	xing long xian	2376
+兴宁市	xing ning shi	295
+兴仁县	xing ren xian	475
+兴山县	xing shan xian	757
+邢台市	xing tai shi	2400
+邢台县	xing tai xian	2348
+行唐县	xing tang xian	2404
+兴文县	xing wen xian	1193
+兴县	xing xian	2246
+荥阳市	xing yang shi	773
+兴业县	xing ye xian	960
+兴义市	xing yi shi	931
+星子县	xing zi xian	794
+雄县	xiong xian	2344
+休宁县	xiu ning xian	1862
+秀山土家族苗族自治县	xiu shan tu jia zu miao zu zi zhi xian	1756
+修水县	xiu shui xian	2158
+修文县	xiu wen xian	1182
+修武县	xiu wu xian	768
+岫岩满族自治县	xiu yan man zu zi zhi xian	2222
+许昌市	xu chang shi	540
+许昌县	xu chang xian	2128
+徐汇区	xu hui qu	1595
+溆浦县	xu pu xian	96
+徐水县	xu shui xian	2266
+徐闻县	xu wen xian	297
+盱眙县	xu yi xian	2193
+叙永县	xu yong xian	2055
+徐州市	xu zhou shi	597
+宣城市	xuan cheng shi	576
+宣恩县	xuan en xian	526
+宣汉县	xuan han xian	1462
+宣化县	xuan hua xian	2327
+宣威市	xuan wei shi	50
+宣武区	xuan wu qu	2440
+寻甸回族自治县	xun dian hui zu zi zhi xian	1711
+循化撒拉族自治县	xun hua sa la zu zi zhi xian	1389
+逊克县	xun ke xian	176
+寻乌县	xun wu xian	349
+浚县	xun xian	2131
+旬阳县	xun yang xian	445
+旬邑县	xun yi xian	673
+雅安市	ya an shi	709
+亚东县	ya dong xian	36
+雅江县	ya jiang xian	2044
+牙克石市	ya ke shi shi	1091
+延安市	yan an shi	1145
+延边朝鲜族自治州	yan bian chao xian zu zi zhi zhou	1073
+盐边县	yan bian xian	717
+延长县	yan chang xian	1689
+盐城市	yan cheng shi	1877
+盐池县	yan chi xian	217
+延川县	yan chuan xian	29
+沿河土家族自治县	yan he tu jia zu zi zhi xian	1174
+延吉市	yan ji shi	2215
+延津县	yan jin xian	1820
+盐津县	yan jin xian	690
+鄢陵县	yan ling xian	1818
+炎陵县	yan ling xian	103
+焉耆回族自治县	yan qi hui zu zi zhi xian	1375
+延庆县	yan qing xian	2428
+盐山县	yan shan xian	2292
+砚山县	yan shan xian	1168
+偃师市	yan shi shi	772
+延寿县	yan shou xian	1892
+烟台市	yan tai shi	1549
+盐亭县	yan ting xian	1752
+盐源县	yan yuan xian	58
+兖州市	yan zhou shi	1015
+漾濞彝族自治县	yang bi yi zu zi zhi xian	2010
+阳城县	yang cheng xian	863
+阳春市	yang chun shi	293
+阳东县	yang dong xian	2088
+阳高县	yang gao xian	2256
+阳谷县	yang gu xian	776
+阳江市	yang jiang shi	509
+杨浦区	yang pu qu	174
+阳曲县	yang qu xian	1644
+阳泉市	yang quan shi	1106
+阳山县	yang shan xian	733
+阳朔县	yang shuo xian	1776
+阳西县	yang xi xian	88
+洋县	yang xian	1143
+阳信县	yang xin xian	548
+阳新县	yang xin xian	1248
+阳原县	yang yuan xian	2279
+扬中市	yang zhong shi	376
+扬州市	yang zhou shi	2192
+姚安县	yao an xian	1165
+叶城县	ye cheng xian	880
+叶县	ye xian	121
+依安县	yi an xian	606
+宜宾市	yi bin shi	1748
+宜宾县	yi bin xian	1464
+宜昌市	yi chang shi	109
+宜城市	yi cheng shi	108
+翼城县	yi cheng xian	406
+伊川县	yi chuan xian	122
+宜川县	yi chuan xian	1144
+伊春市	yi chun shi	2207
+宜春市	yi chun shi	1555
+宜都市	yi du shi	2117
+宜丰县	yi feng xian	137
+宜黄县	yi huang xian	1840
+伊金霍洛旗	yi jin huo luo qi	1914
+宜君县	yi jun xian	453
+宜兰市	yi lan shi	1648
+依兰县	yi lan xian	607
+宜兰县	yi lan xian	1938
+宜良县	yi liang xian	471
+彝良县	yi liang xian	252
+仪陇县	yi long xian	1749
+义马市	yi ma shi	539
+易门县	yi men xian	1721
+沂南县	yi nan xian	2141
+伊宁市	yi ning shi	647
+伊宁县	yi ning xian	212
+沂水县	yi shui xian	1544
+伊通满族自治县	yi tong man zu zi zhi xian	1605
+义乌市	yi wu shi	1305
+伊吾县	yi wu xian	1386
+黟县	yi xian	1043
+义县	yi xian	1339
+易县	yi xian	2280
+宜兴市	yi xing shi	824
+益阳市	yi yang shi	520
+宜阳县	yi yang xian	1537
+弋阳县	yi yang xian	786
+沂源县	yi yuan xian	784
+宜章县	yi zhang xian	978
+仪征市	yi zheng shi	1311
+宜州市	yi zhou shi	1485
+银川市	yin chuan shi	1962
+印江土家族苗族自治县	yin jiang tu jia zu miao zu zi zhi xian	1442
+应城市	ying cheng shi	2115
+英德市	ying de shi	1495
+英吉沙县	ying ji sha xian	1378
+盈江县	ying jiang xian	462
+荥经县	ying jing xian	1745
+营口市	ying kou shi	1082
+英山县	ying shan xian	754
+营山县	ying shan xian	68
+颍上县	ying shang xian	579
+鹰潭市	ying tan shi	566
+应县	ying xian	1930
+永安市	yong an shi	1036
+永昌县	yong chang xian	665
+永城市	yong cheng shi	537
+永川市	yong chuan shi	2063
+永春县	yong chun xian	1853
+永德县	yong de xian	1718
+永登县	yong deng xian	1683
+永定县	yong ding xian	1563
+永丰县	yong feng xian	1556
+永福县	yong fu xian	1775
+永和县	yong he xian	195
+永济市	yong ji shi	410
+永吉县	yong ji xian	1898
+永嘉县	yong jia xian	589
+永靖县	yong jing xian	17
+永康市	yong kang shi	813
+永年县	yong nian xian	2317
+永宁县	yong ning xian	1388
+永平县	yong ping xian	1164
+永清县	yong qing xian	2307
+永仁县	yong ren xian	1432
+永善县	yong shan xian	1720
+永胜县	yong sheng xian	922
+永寿县	yong shou xian	1412
+永顺县	yong shun xian	95
+永泰县	yong tai xian	802
+永新县	yong xin xian	1279
+永兴县	yong xing xian	1794
+永修县	yong xiu xian	142
+永州市	yong zhou shi	1232
+油尖旺区	you jian wang qu	420
+尤溪县	you xi xian	1567
+攸县	you xian	1800
+酉阳土家族苗族自治县	you yang tu jia zu miao zu zi zhi xian	1472
+友谊县	you yi xian	388
+右玉县	you yu xian	2253
+渝北区	yu bei qu	497
+禹城市	yu cheng shi	1543
+虞城县	yu cheng xian	114
+于都县	yu du xian	1557
+余干县	yu gan xian	1275
+玉环县	yu huan xian	1867
+余江县	yu jiang xian	141
+尉犁县	yu li xian	1661
+榆林市	yu lin shi	1985
+玉林市	yu lin shi	82
+玉龙纳西族自治县	yu long na xi zu zi zhi xian	1429
+玉门市	yu men shi	894
+裕民县	yu min xian	425
+郁南县	yu nan xian	1218
+玉屏侗族自治县	yu ping dong zu zi zhi xian	1444
+余庆县	yu qing xian	261
+玉山县	yu shan xian	559
+榆社县	yu she xian	1102
+榆树市	yu shu shi	1610
+玉树县	yu shu xian	886
+鱼台县	yu tai xian	554
+于田县	yu tian xian	1957
+玉田县	yu tian xian	2334
+玉溪市	yu xi shi	254
+蔚县	yu xian	2310
+盂县	yu xian	634
+榆亚暗沙	yu ya an sha	2481
+余姚市	yu yao shi	374
+渝中区	yu zhong qu	2065
+榆中县	yu zhong xian	1404
+禹州市	yu zhou shi	324
+远安县	yuan an xian	991
+元江哈尼族彝族傣族自治县	yuan jiang ha ni zu yi zu dai zu zi zhi xian	2004
+沅江市	yuan jiang shi	304
+元朗区	yuan lang qu	871
+沅陵县	yuan ling xian	517
+元谋县	yuan mou xian	919
+原平市	yuan ping shi	1927
+垣曲县	yuan qu xian	1638
+元氏县	yuan shi xian	2287
+元阳县	yuan yang xian	44
+原阳县	yuan yang xian	326
+岳池县	yue chi xian	943
+岳普湖县	yue pu hu xian	1950
+乐清市	yue qing shi	816
+越西县	yue xi xian	479
+岳西县	yue xi xian	581
+岳阳市	yue yang shi	522
+岳阳县	yue yang xian	1797
+云安县	yun an xian	1779
+运城市	yun cheng shi	861
+郓城县	yun cheng xian	1540
+云浮市	yun fu shi	86
+云和县	yun he xian	2181
+云林县	yun lin xian	206
+云龙县	yun long xian	247
+云梦县	yun meng xian	1244
+云南	yun nan	2450
+云南省	yun nan sheng	2023
+郧西县	yun xi xian	110
+郧县	yun xian	759
+云县	yun xian	2017
+云霄县	yun xiao xian	798
+云阳县	yun yang xian	74
+杂多县	za duo xian	655
+赞皇县	zan huang xian	2335
+枣强县	zao qiang xian	2322
+枣阳市	zao yang shi	315
+枣庄市	zao zhuang shi	557
+泽库县	ze ku xian	1968
+泽普县	ze pu xian	1384
+泽州县	ze zhou xian	1363
+增城市	zeng cheng shi	1502
+闸北区	zha bei qu	599
+札达县	zha da xian	1417
+扎赉特旗	zha lai te qi	849
+扎兰屯市	zha lan tun shi	850
+扎鲁特旗	zha lu te qi	620
+扎囊县	zha nang xian	242
+柞水县	zha shui xian	1684
+沾化县	zhan hua xian	1264
+湛江市	zhan jiang shi	1500
+沾益县	zhan yi xian	470
+张北县	zhang bei xian	2295
+彰化市	zhang hua shi	1369
+彰化县	zhang hua xian	1647
+张家川回族自治县	zhang jia chuan hui zu zi zhi xian	1971
+张家港市	zhang jia gang shi	1874
+张家界市	zhang jia jie shi	741
+张家口市	zhang jia kou shi	2338
+漳平市	zhang ping shi	354
+漳浦县	zhang pu xian	1852
+章丘市	zhang qiu shi	1837
+樟树市	zhang shu shi	1023
+彰武县	zhang wu xian	398
+漳县	zhang xian	1134
+张掖市	zhang ye shi	1978
+漳州市	zhang zhou shi	799
+长子县	zhang zi xian	1932
+诏安县	zhao an xian	2165
+肇东市	zhao dong shi	1066
+昭觉县	zhao jue xian	480
+昭平县	zhao ping xian	2077
+肇庆市	zhao qing shi	970
+昭苏县	zhao su xian	7
+昭通市	zhao tong shi	2019
+赵县	zhao xian	2352
+招远市	zhao yuan shi	556
+肇源县	zhao yuan xian	387
+肇州县	zhao zhou xian	604
+柘城县	zhe cheng xian	1529
+浙江	zhe jiang	2461
+浙江省	zhe jiang sheng	2189
+柘荣县	zhe rong xian	2162
+镇安县	zhen an xian	666
+镇巴县	zhen ba xian	1986
+贞丰县	zhen feng xian	1731
+镇江市	zhen jiang shi	819
+镇康县	zhen kang xian	251
+镇赉县	zhen lai xian	392
+镇宁布依族苗族自治县	zhen ning bu yi zu miao zu zi zhi xian	1443
+镇坪县	zhen ping xian	230
+镇平县	zhen ping xian	322
+镇雄县	zhen xiong xian	1170
+镇远县	zhen yuan xian	258
+镇原县	zhen yuan xian	1679
+镇沅彝族哈尼族拉祜族自治县	zhen yuan yi zu ha ni zu la hu zu zi zhi xian	1705
+正安县	zheng an xian	477
+正定县	zheng ding xian	2273
+政和县	zheng he xian	797
+正蓝旗	zheng lan qi	401
+正宁县	zheng ning xian	439
+正镶白旗	zheng xiang bai qi	1349
+正阳县	zheng yang xian	994
+郑州市	zheng zhou shi	2135
+志丹县	zhi dan xian	902
+治多县	zhi duo xian	218
+芷江侗族自治县	zhi jiang dong zu zi zhi xian	1790
+枝江市	zhi jiang shi	1522
+织金县	zhi jin xian	2033
+仲巴县	zhong ba xian	1418
+中方县	zhong fang xian	2100
+中江县	zhong jiang xian	276
+中礁	zhong jiao	2511
+中康暗沙	zhong kang an sha	2477
+中牟县	zhong mu xian	546
+中宁县	zhong ning xian	652
+中山市	zhong shan shi	87
+钟山县	zhong shan xian	80
+中卫市	zhong wei shi	883
+中西区	zhong xi qu	1944
+忠县	zhong xian	2061
+钟祥市	zhong xiang shi	756
+中阳县	zhong yang xian	194
+中业岛	zhong ye dao	2493
+周口市	zhou kou shi	996
+周宁县	zhou ning xian	1285
+舟曲县	zhou qu xian	658
+舟山市	zhou shan shi	812
+周至县	zhou zhi xian	907
+竹北市	zhu bei shi	1110
+诸城市	zhu cheng shi	1016
+珠海市	zhu hai shi	973
+诸暨市	zhu ji shi	814
+驻马店市	zhu ma dian shi	1525
+竹山县	zhu shan xian	533
+竹溪县	zhu xi xian	2118
+株洲市	zhu zhou shi	751
+株洲县	zhu zhou xian	309
+庄河市	zhuang he shi	617
+庄浪县	zhuang lang xian	1401
+准格尔旗	zhun ge er qi	2240
+涿鹿县	zhuo lu xian	2294
+卓尼县	zhuo ni xian	890
+涿州市	zhuo zhou shi	2380
+卓资县	zhuo zi xian	1630
+淄博市	zi bo shi	1550
+子长县	zi chang xian	449
+自贡市	zi gong shi	1754
+秭归县	zi gui xian	1246
+紫金县	zi jin xian	1221
+梓潼县	zi tong xian	715
+资溪县	zi xi xian	2152
+资兴市	zi xing shi	1233
+资阳市	zi yang shi	63
+紫阳县	zi yang xian	899
+资源县	zi yuan xian	2081
+紫云苗族布依族自治县	zi yun miao zu bu yi zu zi zhi xian	2026
+资中县	zi zhong xian	274
+子洲县	zi zhou xian	446
+枞阳县	zong yang xian	1299
+邹城市	zou cheng shi	781
+邹平县	zou ping xian	1541
+遵化市	zun hua shi	2403
+遵义市	zun yi shi	262
+遵义县	zun yi xian	1734
+左贡县	zuo gong xian	1421
+左权县	zuo quan xian	200
+左云县	zuo yun xian	1933

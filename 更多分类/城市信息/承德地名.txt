@@ -1,0 +1,78 @@
+# 词库名称: 承德地名
+# 词库分类: 河北
+# 词库描述: 大家一起来~~
+# 词条样例: 武烈河、桃李街、新华路、南园、彩虹桥
+# 解析词数: 71
+# 解析异常: 0
+
+半壁山	ban bi shan	52
+北方医院	bei fang yi yuan	56
+避暑山庄	bi shu shan zhuang	33
+彩虹桥	cai hong qiao	53
+沧浪屿	cang lang yu	1
+承德大桥	cheng de da qiao	20
+承德医学院附属医院	cheng de yi xue yuan fu shu yi yuan	57
+承钢	cheng gang	37
+大榛子沟	da zhen zi gou	66
+德汇门	de hui men	24
+东大街	dong da jie	69
+丰宁县	feng ning xian	45
+广仁岭	guang ren ling	35
+鸡冠山	ji guan shan	16
+宽城县	kuan cheng xian	43
+魁星楼	kui xing lou	34
+冷香亭	leng xiang ting	4
+丽正门	li zheng men	25
+隆化县	long hua xian	44
+滦河	luan he	51
+滦河电厂	luan he dian chang	36
+滦河镇	luan he zhen	39
+滦平县	luan ping xian	41
+马市街	ma shi jie	63
+南山积雪	nan shan ji xue	27
+南营子大街	nan ying zi da jie	55
+南园	nan yuan	54
+牛圈沟	niu juan gou	61
+平泉县	ping quan xian	42
+普乐寺	pu le si	30
+普宁寺	pu ning si	31
+千尺雪	qian chi xue	2
+磬锤峰	qing chui feng	18
+热河大厦	re he da sha	68
+如意湖	ru yi hu	5
+僧帽山	seng mao shan	15
+山庄路	shan zhuang lu	59
+石洞沟	shi dong gou	60
+狮子沟	shi zi gou	67
+殊像寺	shu xiang si	29
+双湖夹镜	shuang hu jia jing	7
+双滦区	shuang luan qu	49
+双桥区	shuang qiao qu	50
+双塔山	shuang ta shan	17
+双塔山镇	shuang ta shan zhen	40
+水芳岩秀	shui fang yan xiu	9
+水心榭	shui xin xie	23
+四面云山	si mian yun shan	28
+桃李街	tao li jie	64
+团瓢村	tuan piao cun	38
+外八庙	wai ba miao	32
+万壑松风	wan he song feng	8
+万树园	wan shu yuan	3
+围场县	wei chang xian	46
+武烈河	wu lie he	71
+无暑清凉	wu shu qing liang	11
+西大街	xi da jie	70
+下营房	xia ying fang	21
+橡胶坝	xiang jiao ba	19
+小榛子沟	xiao zhen zi gou	65
+新华路	xin hua lu	62
+新居宅	xin ju zhai	22
+兴隆县	xing long xian	47
+烟波至爽	yan bo zhi shuang	13
+烟波致爽殿	yan bo zhi shuang dian	6
+延熏山馆	yan xun shan guan	10
+烟雨楼	yan yu lou	26
+鹰手营子	ying shou ying zi	48
+裕华路	yu hua lu	58
+月色江声	yue se jiang sheng	14
+芝径云堤	zhi jing yun di	12

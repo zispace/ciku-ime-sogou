@@ -1,0 +1,123 @@
+# 词库名称: 新疆地名1
+# 词库分类: 新疆
+# 词库描述: 县市地名
+# 词条样例: 头屯河区、新市区、天山区、鄯善县、沙依巴克区
+# 解析词数: 116
+# 解析异常: 0
+
+阿合奇县	a he qi xian	57
+阿克苏地区	a ke su di qu	71
+阿克苏市	a ke su shi	70
+阿克陶县	a ke tao xian	58
+阿拉尔市	a la er shi	3
+阿勒泰地区	a le tai di qu	31
+阿勒泰市	a le tai shi	13
+阿图什市	a tu shi shi	59
+阿瓦提县	a wa ti xian	63
+巴楚县	ba chu xian	44
+巴里坤哈萨克自治县	ba li kun ha sa ke zi zhi xian	97
+巴音郭楞	ba yin guo leng	81
+拜城县	bai cheng xian	68
+白碱滩区	bai jian tan qu	105
+博尔塔拉	bo er ta la	86
+博湖县	bo hu xian	72
+博乐市	bo le shi	84
+布尔津县	bu er jin xian	12
+策勒县	ce le xian	36
+察布查尔锡伯自治县	cha bu cha er xi bo zi zhi xian	27
+昌吉回族自治州	chang ji hui zu zi zhi zhou	95
+昌吉市	chang ji shi	94
+达坂城区	da ban cheng qu	110
+东山区	dong shan qu	109
+独山子区	du shan zi qu	107
+额敏县	e min xian	18
+福海县	fu hai xian	10
+阜康市	fu kang shi	93
+富蕴县	fu yun xian	11
+伽师县	ga shi xian	45
+巩留县	gong liu xian	25
+哈巴河县	ha ba he xian	9
+哈密地区	ha mi di qu	99
+哈密市	ha mi shi	98
+和布克赛尔蒙古自治县	he bu ke sai er meng gu zi zhi xian	14
+和静县	he jing xian	74
+和硕县	he shuo xian	73
+和田地区	he tian di qu	42
+和田市	he tian shi	41
+和田县	he tian xian	40
+呼图壁县	hu tu bi xian	91
+霍城县	huo cheng xian	26
+吉木乃县	ji mu nai xian	7
+吉木萨尔县	ji mu sa er xian	88
+精河县	jing he xian	83
+喀什地区	ka shi di qu	55
+喀什市	ka shi shi	54
+柯尔克孜自治州	ke er ke zi zi zhi zhou	60
+克拉玛依区	ke la ma yi qu	106
+克拉玛依市	ke la ma yi shi	116
+柯坪县	ke ping xian	62
+克孜勒苏	ke zi le su	61
+库车县	ku che xian	67
+库尔勒市	ku er le shi	80
+奎屯市	kui tun shi	30
+轮台县	lun tai xian	79
+洛浦县	luo pu xian	37
+玛纳斯县	ma na si xian	90
+麦盖提县	mai gai ti xian	47
+蒙古自治州	meng gu zi zhi zhou	85
+米泉市	mi quan shi	92
+民丰县	min feng xian	34
+墨玉县	mo yu xian	39
+木垒哈萨克自治县	mu lei ha sa ke zi zhi xian	87
+尼勒克县	ni le ke xian	21
+皮山县	pi shan xian	38
+奇台县	qi tai xian	89
+且末县	qie mo xian	76
+青河县	qing he xian	8
+若羌县	ruo qiang xian	77
+莎车县	sha che xian	49
+沙湾县	sha wan xian	17
+沙雅县	sha ya xian	66
+沙依巴克区	sha yi ba ke qu	114
+鄯善县	shan shan xian	101
+石河子市	shi he zi shi	4
+疏附县	shu fu xian	53
+疏勒县	shu le xian	52
+水磨沟区	shui mo gou qu	112
+塔城地区	ta cheng di qu	32
+塔城市	ta cheng shi	20
+塔什库尔干塔吉克自治县	ta shi ku er gan ta ji ke zi zhi xian	43
+特克斯县	te ke si xian	22
+天山区	tian shan qu	115
+头屯河区	tou tun he qu	111
+吐鲁番地区	tu lu fan di qu	103
+吐鲁番市	tu lu fan shi	102
+图木舒克市	tu mu shu ke shi	2
+托克逊县	tuo ke xun xian	100
+托里县	tuo li xian	16
+温泉县	wen quan xian	82
+温宿县	wen su xian	69
+乌尔禾区	wu er he qu	104
+五家渠市	wu jia qu shi	1
+乌鲁木齐县	wu lu mu qi xian	108
+乌恰县	wu qia xian	56
+乌什县	wu shi xian	64
+乌苏市	wu su shi	19
+县级市	xian ji shi	5
+新和县	xin he xian	65
+新市区	xin shi qu	113
+新源县	xin yuan xian	24
+焉耆回族自治县	yan qi hui zu zi zhi xian	75
+叶城县	ye cheng xian	48
+伊犁哈萨克自治州	yi li ha sa ke zi zhi zhou	33
+伊宁市	yi ning shi	29
+伊宁县	yi ning xian	28
+伊吾县	yi wu xian	96
+英吉沙县	ying ji sha xian	51
+尉犁县	yu li xian	78
+裕民县	yu min xian	15
+于田县	yu tian xian	35
+岳普湖县	yue pu hu xian	46
+泽普县	ze pu xian	50
+昭苏县	zhao su xian	23
+自治区直辖	zi zhi qu zhi xia	6

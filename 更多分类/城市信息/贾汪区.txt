@@ -1,0 +1,198 @@
+# 词库名称: 贾汪区
+# 词库分类: 江苏
+# 词库描述: 囊括江苏省徐州市贾汪区的全部乡镇及村庄。 百度搜索：徐善东腾讯，就可以看到我。 http://q416977988.qzone.qq.com/ QQ416977988 邮箱xusodom@qq.com 有意见请联系本人，谢谢~~~
+# 词条样例: 泉西、龙门、柴窝、泉东、青山泉
+# 解析词数: 191
+# 解析异常: 0
+
+百度徐善东	bai du xu shan dong	1
+白集	bai ji	164
+北街	bei jie	51
+北吕	bei lv	94
+北元	bei yuan	95
+汴东	bian dong	98
+汴塘镇	bian tang zhen	102
+汴西	bian xi	97
+汴西村	bian xi cun	101
+蔡庄	cai zhuang	126
+曹庄	cao zhuang	136
+柴窝	chai wo	188
+常庄	chang zhuang	60
+陈山	chen shan	159
+程楼	cheng lou	112
+大李庄	da li zhuang	184
+大路	da lu	77
+大南庄	da nan zhuang	71
+大吴镇	da wu zhen	129
+东段庄	dong duan zhuang	104
+东下庄	dong xia zhuang	151
+董庄	dong zhuang	50
+豆宅	dou zhai	132
+杜楼	du lou	64
+独山	du shan	73
+房上	fang shang	165
+凤楼	feng lou	99
+丰县	feng xian	16
+岗子	gang zi	177
+高村	gao cun	75
+高庄	gao zhuang	85
+葛湖	ge hu	142
+耿集	geng ji	131
+工商东	gong shang dong	39
+工商西	gong shang xi	38
+沟上	gou shang	143
+鼓楼	gu lou	25
+鼓楼区	gu lou qu	26
+崮岘	gu xian	186
+官口	guan kou	79
+广场	guang chang	45
+光明	guang ming	44
+光明居	guang ming ju	48
+韩场	han chang	35
+韩桥	han qiao	27
+韩园	han yuan	107
+河泉	he quan	93
+后柿庄	hou shi zhuang	160
+湖里	hu li	111
+虎山	hu shan	119
+华联	hua lian	31
+花庄	hua zhuang	168
+荒里	huang li	123
+贾汪	jia wang	19
+贾汪区	jia wang qu	20
+贾汪镇	jia wang zhen	191
+建平	jian ping	118
+建平村	jian ping cun	128
+江庄	jiang zhuang	78
+江庄村	jiang zhuang cun	81
+江庄镇	jiang zhuang zhen	82
+解台	jie tai	121
+荆台	jing tai	161
+九里	jiu li	21
+九里区	jiu li qu	22
+阚口	kan kou	147
+阚山	kan shan	84
+老矿办事处	lao kuang ban shi chu	49
+两妥	liang tuo	106
+临运	lin yun	66
+柳元	liu yuan	134
+榴园	liu yuan	83
+龙门	long men	189
+鹿楼	lu lou	181
+芦山	lu shan	86
+鹿庄	lu zhuang	105
+马安	ma an	76
+马山	ma shan	65
+马头	ma tou	90
+马庄	ma zhuang	163
+孟省	meng sheng	89
+民乐苑	min yue yuan	42
+民主苑	min zhu yuan	103
+南街	nan jie	158
+南庄	nan zhuang	179
+铙钹	nao bo	74
+聂庄	nie zhuang	149
+潘安	pan an	125
+庞夏洼	pang xia wa	162
+沛县	pei xian	15
+彭楼	peng lou	144
+彭庄	peng zhuang	61
+邳县	pi xian	7
+邳州	pi zhou	6
+邳州市	pi zhou shi	8
+岐山	qi shan	67
+旗山	qi shan	116
+前八丁	qian ba ding	171
+前委	qian wei	43
+青山泉	qing shan quan	173
+青山泉村	qing shan quan cun	172
+青山泉街	qing shan quan jie	156
+泉东	quan dong	183
+泉河	quan he	178
+泉山	quan shan	17
+泉山区	quan shan qu	18
+权台	quan tai	124
+权台西村	quan tai xi cun	108
+泉旺头	quan wang tou	46
+泉西	quan xi	182
+群力	qun li	41
+茸山	rong shan	100
+阮庄	ruan zhuang	59
+桑元	sang yuan	130
+石头阵	shi tou zhen	34
+石庄	shi zhuang	55
+蔬菜	shu cai	154
+四清	si qing	157
+睢宁	sui ning	11
+睢宁县	sui ning xian	12
+塔山	ta shan	150
+塔山镇	ta shan zhen	153
+唐庄	tang zhuang	166
+腾讯徐善东	teng xun xu shan dong	5
+铜山	tong shan	13
+铜山县	tong shan xian	14
+瓦店	wa dian	109
+瓦房	wa fang	138
+瓦庄	wa zhuang	117
+王集	wang ji	140
+王圩	wang xu	56
+王庄	wang zhuang	135
+卫东	wei dong	155
+五号井	wu hao jing	30
+吴台	wu tai	57
+吴窑	wu yao	53
+西大吴	xi da wu	127
+西段庄	xi duan zhuang	110
+夏桥	xia qiao	33
+夏桥办事处	xia qiao ban shi chu	37
+夏桥居	xia qiao ju	36
+夏溯	xia su	170
+夏庄	xia zhuang	120
+夏庄村	xia zhuang cun	152
+校东	xiao dong	32
+小黄山	xiao huang shan	113
+小山子	xiao shan zi	180
+小吴	xiao wu	122
+新集	xin ji	87
+新立	xin li	28
+新旗	xin qi	115
+新泉	xin quan	175
+新夏	xin xia	174
+新夏居	xin xia ju	190
+新沂	xin yi	9
+新沂市	xin yi shi	10
+新庄	xin zhuang	114
+杏沃	xing wo	80
+徐善东	xu shan dong	3
+徐善东百度	xu shan dong bai du	2
+徐善东腾讯	xu shan dong teng xun	4
+徐台	xu tai	62
+许阳	xu yang	88
+徐庄	xu zhuang	141
+闫村	yan cun	187
+沿河	yan he	92
+姚庄	yao zhuang	167
+殷庄	yin zhuang	145
+影山	ying shan	96
+永兴	yong xing	40
+永庄	yong zhuang	139
+油坊	you fang	63
+园东	yuan dong	29
+援工	yuan gong	47
+云龙	yun long	23
+云龙区	yun long qu	24
+张场	zhang chang	148
+张楼	zhang lou	54
+张埝	zhang nian	137
+张庄	zhang zhuang	169
+赵庄	zhao zhuang	52
+郑庄	zheng zhuang	133
+周埠	zhou bu	72
+朱古	zhu gu	91
+朱湾	zhu wan	146
+竹圆	zhu yuan	70
+庄庄	zhuang zhuang	176
+紫庄	zi zhuang	58
+紫庄村	zi zhuang cun	68
+紫庄镇	zi zhuang zhen	69
+宗庄	zong zhuang	185

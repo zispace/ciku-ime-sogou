@@ -1,0 +1,75 @@
+# 词库名称: 最准确地道的无为话词库
+# 词库分类: 安徽
+# 词库描述: 最准确地道的无为话词库
+# 词条样例: 个去、地慢、汤毛子的、高个、高上午
+# 解析词数: 68
+# 解析异常: 0
+
+拜西	bai xi	37
+不丁龙	bu ding long	25
+不晓得	bu xiao de	38
+草个	cao ge	59
+大号个	da hao ge	48
+大后年	da hou nian	44
+地慢	di man	64
+对慢	dui man	4
+份基	fen ji	17
+噶里人	ga li ren	32
+盖浪	gai lang	41
+该上	gai shang	40
+干酒	gan jiu	14
+干烟	gan yan	13
+港话	gang hua	60
+港密加伙昂	gang mi jia huo ang	28
+高个	gao ge	57
+搞密加伙昂	gao mi jia huo ang	29
+高上午	gao shang wu	56
+高晚上	gao wan shang	54
+高下午	gao xia wu	55
+个的让	ge de rang	68
+各个样子	ge ge yang zi	22
+个切来	ge qie lai	65
+个去	ge qu	67
+个思	ge si	31
+个四滴	ge si di	27
+个晓得	ge xiao de	66
+各照	ge zhao	20
+各中	ge zhong	19
+跟年	gen nian	47
+鬼西	gui xi	10
+国留子	guo liu zi	42
+哈返子	ha fan zi	36
+号个	hao ge	49
+后年	hou nian	45
+茄个	jia ge	58
+劳力们	lao li men	33
+老年纪人	lao nian ji ren	6
+乐国子	le guo zi	1
+六国子	liu guo zi	43
+毛个	mao ge	53
+毛上午	mao shang wu	52
+毛晚上	mao wan shang	50
+毛下午	mao xia wu	51
+门了	men le	3
+门年	men nian	46
+奶力们	nai li men	34
+乃思	nai si	30
+切饭	qie fan	24
+散扯	san che	9
+上返子	shang fan zi	2
+上盖剋	shang gai ke	62
+烧锅的	shao guo de	63
+睡告	shui gao	23
+死里样魂地	si li yang hun di	21
+汤毛子的	tang mao zi de	61
+汤毛子子	tang mao zi zi	26
+挑把	tiao ba	16
+巷廊子	xiang lang zi	18
+晓得	xiao de	39
+小珏珏我真的喜欢你	xiao jue jue wo zhen de xi huan ni	5
+小四	xiao si	8
+丫头	ya tou	7
+养痴得志	yang chi de zhi	35
+有一毫毫	you yi hao hao	15
+遭扯	zao che	11
+遭好	zao hao	12

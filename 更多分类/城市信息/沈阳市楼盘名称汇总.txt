@@ -1,0 +1,264 @@
+# 词库名称: 沈阳市楼盘名称汇总
+# 词库分类: 单位机构名
+# 词库描述: 业主论坛排名前100名
+# 词条样例: 海逸诗阁、富海云天、富丽阳光、鑫丰又一城、阳光尚城、世代龙城
+# 解析词数: 257
+# 解析异常: 0
+
+爱国家园	ai guo jia yuan	36
+爱俪家园	ai li jia yuan	62
+昂斯门	ang si men	127
+巴塞罗那	ba sai luo na	192
+佰世雅阁	bai shi ya ge	143
+保利百合花园	bao li bai he hua yuan	202
+保利花园第五季	bao li hua yuan di wu ji	30
+保利上林湾	bao li shang lin wan	178
+北美家园	bei mei jia yuan	193
+泊岸华庭	bo an hua ting	76
+博客地带	bo ke di dai	226
+博隆金水湾家园	bo long jin shui wan jia yuan	114
+伯伦时代之尚	bo lun shi dai zhi shang	129
+步阳江南甲第	bu yang jiang nan jia di	179
+长安十号	chang an shi hao	197
+长白岛水木康桥	chang bai dao shui mu kang qiao	160
+城中艺景	cheng zhong yi jing	187
+大华水岸福邸	da hua shui an fu di	233
+大商新公馆	da shang xin gong guan	4
+大溪地	da xi di	166
+迪拜巴比伦	di bai ba bi lun	162
+地利苑	di li yuan	65
+第五大道花园	di wu da dao hua yuan	198
+第一城	di yi cheng	253
+第一商城	di yi shang cheng	100
+钓鱼台七号	diao yu tai qi hao	134
+东大国际中心	dong da guo ji zhong xin	138
+东方欧博城	dong fang ou bo cheng	231
+东方御景	dong fang yu jing	42
+东湖秀景	dong hu xiu jing	140
+东远国际花园	dong yuan guo ji hua yuan	50
+泛美广场	fan mei guang chang	149
+泛美华庭	fan mei hua ting	116
+芳菲苑	fang fei yuan	213
+枫丹白露	feng dan bai lu	185
+风度柏林	feng du bo lin	44
+丰瑞威士顿广场	feng rui wei shi dun guang chang	150
+枫香庭	feng xiang ting	12
+富海云天	fu hai yun tian	247
+富丽阳光	fu li yang guang	252
+府兴雅园华美达酒店	fu xing ya yuan hua mei da jiu dian	14
+富雅豪临	fu ya hao lin	217
+府梓里居	fu zi li ju	39
+港基双水岸	gang ji shuang shui an	131
+格林生活坊	ge lin sheng huo fang	249
+观泉苑	guan quan yuan	82
+官台鑫苑	guan tai xin yuan	17
+国际新城	guo ji xin cheng	255
+果舍添香	guo she tian xiang	101
+海德公园	hai de gong yuan	203
+海丽德国际商厦	hai li de guo ji shang sha	94
+海逸诗阁	hai yi shi ge	239
+涵泰快捷酒店外滩号	han tai kuai jie jiu dian wai tan hao	49
+翰文外滩	han wen wai tan	130
+翰逸华园	han yi hua yuan	156
+航萃园二期	hang cui yuan er qi	103
+昊景家园	hao jing jia yuan	102
+河畔新城	he pan xin cheng	222
+和泰馨城	he tai xin cheng	236
+宏伟金都	hong wei jin du	189
+宏颐泷园大发广场	hong yi long yuan da fa guang chang	29
+湖景豪庭	hu jing hao ting	60
+花草园艺	hua cao yuan yi	209
+华城世界	hua cheng shi jie	244
+华鹏银调尚层	hua peng yin tiao shang ceng	110
+华锐桃源欣城	hua rui tao yuan xin cheng	208
+华润置地凯旋门沈阳华强广场	hua run zhi di kai xuan men shen yang hua qiang guang chang	3
+怀远门公馆	huai yuan men gong guan	59
+环宇绿洲	huan yu lv zhou	43
+皇家御院	huang jia yu yuan	93
+惠盛苑	hui sheng yuan	119
+蕙庭花园	hui ting hua yuan	190
+慧缘馨村	hui yuan xin cun	33
+吉利街	ji li jie	121
+佳和新城	jia he xin cheng	230
+假日国际	jia ri guo ji	61
+假日普罗旺斯	jia ri pu luo wang si	128
+嘉榆新城	jia yu xin cheng	92
+金地国际花园	jin di guo ji hua yuan	204
+金汇雅居	jin hui ya ju	63
+金沙怡香园	jin sha yi xiang yuan	66
+金水花城	jin shui hua cheng	219
+金钻铭邸	jin zuan ming di	51
+精密仪器工业园	jing mi yi qi gong ye yuan	22
+璟悦香湾	jing yue xiang wan	188
+九如溪谷	jiu ru xi gu	180
+巨宝名城	ju bao ming cheng	52
+聚贤雅居	ju xian ya ju	84
+居易香奈俪舍	ju yi xiang nai li she	98
+爵仕观邸	jue shi guan di	126
+君临天下	jun lin tian xia	200
+凯荣国际花园	kai rong guo ji hua yuan	142
+凯怡阳光	kai yi yang guang	1
+坤博园	kun bo yuan	89
+坤泰新界	kun tai xin jie	148
+浪漫满屋	lang man man wu	64
+雷凯尼绅	lei kai ni shen	9
+雷明雅阁	lei ming ya ge	159
+俪锦城	li jin cheng	73
+黎明东馨园	li ming dong xin yuan	18
+黎明国际广场	li ming guo ji guang chang	47
+黎明昆山苑	li ming kun shan yuan	91
+理想新城	li xiang xin cheng	257
+联邦大厦	lian bang da sha	154
+良城美景	liang cheng mei jing	124
+灵异空间	ling yi kong jian	227
+龙城公馆	long cheng gong guan	79
+龙净都市阳光	long jing du shi yang guang	135
+龙腾金荷苑	long teng jin he yuan	218
+龙逸馨都	long yi xin dou	144
+龙之梦亚太中心	long zhi meng ya tai zhong xin	69
+绿茵湖畔	lv yin hu pan	175
+茂业新天地	mao ye xin tian di	55
+玫瑰琬	mei gui wan	20
+米拉晶典	mi la jing dian	223
+明城国际	ming cheng guo ji	90
+明城盛都	ming cheng sheng dou	181
+纳帕阳光	na pa yang guang	107
+挪威森林	nuo wei sen lin	157
+欧尚一品	ou shang yi pin	201
+蒲河湾绿茵庄园	pu he wan lv yin zhuang yuan	81
+七里香堤	qi li xiang di	234
+浅草绿阁	qian cao lv ge	186
+浅草绿阁六期枫丹白露	qian cao lv ge liu qi feng dan bai lu	123
+千缘爱都国际	qian yuan ai du guo ji	243
+千缘爱在城	qian yuan ai zai cheng	27
+强晟家园	qiang sheng jia yuan	8
+巧克力城	qiao ke li cheng	241
+清韵百园	qing yun bai yuan	125
+泉涌山河里	quan yong shan he li	161
+荣和尊邸	rong he zun di	132
+荣信财富广场	rong xin cai fu guang chang	136
+如意城	ru yi cheng	35
+瑞宝国际花苑	rui bao guo ji hua yuan	6
+瑞成万方园	rui cheng wan fang yuan	118
+瑞盛佳园	rui sheng jia yuan	15
+三江紫香园	san jiang zi xiang yuan	86
+三隆春天花园	san long chun tian hua yuan	13
+尚福华苑	shang fu hua yuan	19
+上河城	shang he cheng	238
+尚林尊品	shang lin zun pin	113
+商务总部大厦	shang wu zong bu da sha	155
+深航翡翠城	shen hang fei cui cheng	120
+沈铁胜利家园	shen tie sheng li jia yuan	38
+沈阳国际纺织服装城	shen yang guo ji fang zhi fu zhuang cheng	170
+沈阳恒大绿洲	shen yang heng da lv zhou	191
+沈阳嘉里中心	shen yang jia li zhong xin	68
+沈阳万象城	shen yang wan xiang cheng	96
+沈阳新娘	shen yang xin niang	183
+沈阳新天地	shen yang xin tian di	32
+沈阳中体奥林匹克花园福城	shen yang zhong ti ao lin pi ke hua yuan fu cheng	54
+沈阳中体奥林匹克花园花园新城	shen yang zhong ti ao lin pi ke hua yuan hua yuan xin cheng	147
+圣罗伦斯	sheng luo lun si	177
+圣新园	sheng xin yuan	83
+世博吾派	shi bo wu pai	141
+世代龙城	shi dai long cheng	256
+世代书香	shi dai shu xiang	99
+世纪华丰文化广场	shi ji hua feng wen hua guang chang	40
+首创银河湾	shou chuang yin he wan	53
+曙光大厦	shu guang da sha	25
+双鑫友好家园	shuang xin you hao jia yuan	41
+水晶城	shui jing cheng	246
+水木清华	shui mu qing hua	251
+思和苑	si he yuan	21
+四季嘉园	si ji jia yuan	250
+泰华林庄园弘泽锦城	tai hua lin zhuang yuan hong ze jin cheng	24
+太原佳园	tai yuan jia yuan	31
+天和人家	tian he ren jia	146
+天缘雅苑	tian yuan ya yuan	97
+铁西工人新村	tie xi gong ren xin cun	167
+听雨观澜	ting yu guan lan	133
+同方例外	tong fang li wai	7
+彤利紫竹茗郡	tong li zi zhu ming jun	196
+万达新天地	wan da xin tian di	117
+万和大厦	wan he da sha	70
+万恒东方俪城	wan heng dong fang li cheng	163
+万恒领恒	wan heng ling heng	104
+万恒愿景	wan heng yuan jing	74
+万家茗苑	wan jia ming yuan	85
+万科魅力之城	wan ke mei li zhi cheng	151
+万泉枫景	wan quan feng jing	173
+万熹绿景	wan xi lv jing	237
+万鑫国际	wan xin guo ji	45
+威克港湾	wei ke gang wan	108
+唯美尚品	wei mei shang pin	28
+文竹家园	wen zhu jia yuan	11
+五爱国际美博交易中心	wu ai guo ji mei bo jiao yi zhong xin	5
+梧桐镇	wu tong zhen	115
+溪畔人家	xi pan ren jia	37
+香槟蓝湾	xiang bin lan wan	214
+翔凤华园	xiang feng hua yuan	215
+香蓝蒲河	xiang lan pu he	95
+祥龙国际大厦	xiang long guo ji da sha	112
+香树湾	xiang shu wan	168
+香檀一九一七	xiang tan yi jiu yi qi	228
+香域蓝山	xiang yu lan shan	206
+协和广场	xie he guang chang	137
+鑫丰国际	xin feng guo ji	164
+鑫丰又一城	xin feng you yi cheng	240
+新汉城	xin han cheng	111
+新湖北国之春	xin hu bei guo zhi chun	242
+新湖明珠城	xin hu ming zhu cheng	109
+新加坡城	xin jia po cheng	245
+新世界花园	xin shi jie hua yuan	182
+新世界花园二期	xin shi jie hua yuan er qi	72
+新水湾河畔花园	xin shui wan he pan hua yuan	16
+星城国际	xing cheng guo ji	122
+幸福岛	xing fu dao	210
+秀水花城	xiu shui hua cheng	34
+雪松新城	xue song xin cheng	80
+雅宾利	ya bin li	88
+雅居乐	ya ju le	67
+亚美利加	ya mei li jia	199
+雅仕书苑	ya shi shu yuan	77
+雅馨苑	ya xin yuan	184
+亚洲时尚中心	ya zhou shi shang zhong xin	105
+艳粉新城	yan fen xin cheng	212
+沿海国际中心	yan hai guo ji zhong xin	195
+沿海集团苏家屯项目	yan hai ji tuan su jia tun xiang mu	87
+阳光碧水园	yang guang bi shui yuan	152
+阳光嘉园	yang guang jia yuan	221
+阳光洛可可	yang guang luo ke ke	225
+阳光帕提欧	yang guang pa ti ou	58
+阳光尚城	yang guang shang cheng	254
+阳光梧桐园	yang guang wu tong yuan	165
+阳光新生活广场	yang guang xin sheng huo guang chang	48
+阳光一百国际新城	yang guang yi bai guo ji xin cheng	174
+漾日华庭	yang ri hua ting	145
+移动馨城	yi dong xin cheng	153
+怡林名门	yi lin ming men	46
+依云北郡	yi yun bei jun	205
+永盛水调歌城	yong sheng shui diao ge cheng	224
+永兴雅居	yong xing ya ju	56
+优诗美地	you shi mei di	216
+优特区	you te qu	139
+羽丰大厦	yu feng da sha	78
+娱乐笑吧	yu le xiao ba	235
+玉麟花园	yu lin hua yuan	176
+御泷家园	yu long jia yuan	26
+御龙逸城	yu long yi cheng	232
+御泉华庭	yu quan hua ting	220
+原香墅	yuan xiang shu	57
+远洋天地	yuan yang tian di	194
+月光橙	yue guang cheng	211
+正大江南水乡	zheng da jiang nan shui xiang	2
+众邦生活家	zhong bang sheng huo jia	75
+中驰国际	zhong chi guo ji	23
+中德节能示范园金鸟家园	zhong de jie neng shi fan yuan jin niao jia yuan	10
+中房上东花墅	zhong fang shang dong hua shu	207
+中海国际公寓	zhong hai guo ji gong yu	169
+中央大学城	zhong yang da xue cheng	172
+筑景新光	zhu jing xin guang	171
+状园	zhuang yuan	158
+紫郡城	zi jun cheng	229
+紫庭园	zi ting yuan	71
+钻石星座	zuan shi xing zuo	248
+左岸	zuo an	106

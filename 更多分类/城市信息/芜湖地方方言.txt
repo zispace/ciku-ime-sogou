@@ -1,0 +1,84 @@
+# 词库名称: 芜湖地方方言
+# 词库分类: 安徽
+# 词库描述: 心爱地小珏珏（大连外国语PLMM）是芜湖人，这个词库是专门为她而制作的。祝她天天快乐！ 词汇贡献者：西安邮电学院数理系信息与计算科学0702班princegyw
+# 词条样例: 猫软滴、来丝、靠把、激索的
+# 解析词数: 77
+# 解析异常: 0
+
+逼砸	bi za	41
+拨弄子	bo nong zi	27
+不盯龙	bu ding long	50
+不清头	bu qing tou	40
+锤子	chui zi	71
+大大	da da	53
+倒瓤子	dao rang zi	42
+得货	de huo	26
+得坡子	de po zi	6
+的坡子	de po zi	29
+等哈子	deng ha zi	64
+底格个	di ge ge	23
+丁啷则	ding lang ze	74
+恩劲	en jing	17
+恩吗	en ma	9
+恩皮凑脸的	en pi cou lian de	22
+二垂	er chui	13
+二吊蛋	er diao dan	49
+二极管坏了	er ji guan huai le	43
+嘎婆奶奶	ga po nai nai	21
+该个	gai ge	5
+干么四哦	gan me si o	60
+高头	gao tou	34
+咯啦	ge la	24
+格热哄	ge re hong	28
+各择么头子	ge ze me tou zi	52
+呱呱	gu gu	37
+关饷	guan xiang	51
+锅锅	guo guo	68
+锅通的则	guo tong de ze	76
+哈坎坡	ha kan po	36
+还子	hai zi	18
+后个	hou ge	3
+侯韩地	hou han di	73
+猴上去	hou shang qu	45
+混子	hun zi	33
+激索的	ji suo de	61
+结实货	jie shi huo	47
+咖气	ka qi	10
+靠把	kao ba	72
+困告	kun gao	11
+来丝	lai si	59
+勒骨子	le gu zi	25
+勒色	le se	67
+龙鼻子	long bi zi	56
+龙县	long xian	46
+埋个	mai ge	4
+冒板	mao ban	65
+毛栗子	mao li zi	19
+猫软滴	mao ruan di	62
+毛丝	mao si	44
+么的搞头	me de gao tou	35
+哪怪	na guai	66
+奶奶姑子	nai nai gu zi	16
+奶奶猴子	nai nai hou zi	15
+能豆子	neng dou zi	31
+你在砸	ni zai za	2
+敲捞子	qiao lao zi	54
+勤希鬼叫	qin xi gui jiao	7
+清丝	qing si	58
+雀核麻乌滴	que he ma wu di	8
+上该	shang gai	77
+神滋无滋	shen zi wu zi	20
+堂见	tang jian	70
+往前呲地个	wang qian ci di ge	55
+温苦地	wen ku de	75
+翁菜	weng cai	69
+五马洋西	wu ma yang xi	48
+西西	xi xi	57
+小沫浪子	xiao mo lang zi	38
+小汤包籽则	xiao tang bao zi ze	63
+心疼巴拉滴	xin teng ba la di	1
+一吊	yi diao	12
+赢个紫子	ying ge zi zi	30
+责厌	ze yan	39
+炸弹	zha dan	14
+炸到哈尔滨去了	zha dao ha er bin qu le	32

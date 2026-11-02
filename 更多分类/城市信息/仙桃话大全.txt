@@ -1,0 +1,157 @@
+# 词库名称: 仙桃话大全
+# 词库分类: 方言
+# 词库描述: 正中仙桃话大全,好香冒得么位子地比列个全鸟吧?
+# 词条样例: 耍进、出打拐、呵倒、活共之有、辽撇滴卡、挨霉
+# 解析词数: 150
+# 解析异常: 0
+
+啊吧	a ba	36
+挨霉	ai mei	132
+癌霉	ai mei	14
+凹揍死打	ao zou si da	102
+凹做	ao zuo	68
+凹作死打	ao zuo si da	26
+粑粑	ba ba	16
+半转	ban zhuan	100
+刨皮	bao pi	53
+边斗	bian dou	71
+边哈	bian ha	21
+才门	cai men	112
+才一门	cai yi men	113
+参阔水	can kuo shui	37
+岔地	cha di	65
+扯之呼	che zhi hu	13
+抽烂精的	chou lan jing de	69
+出打拐	chu da guai	146
+错了拐	cuo le guai	63
+打赤报	da chi bao	83
+打赤报挑挂	da chi bao tiao gua	57
+打古球	da gu qiu	117
+打挑挂	da tiao gua	58
+胆羊艘	dan yang sou	40
+倒地锅地发一哈	dao di guo di fa yi ha	7
+德的很	de de hen	88
+德的狠	de de hen	108
+等他	deng ta	137
+等一哈哈	deng yi ha ha	29
+电水	dian shui	59
+掉都不掉你	diao dou bu diao ni	64
+丁丁	ding ding	8
+兜地	dou di	121
+豆逛字	dou guang zi	77
+兜哈	dou ha	43
+斗活子	dou huo zi	105
+斗活字	dou huo zi	5
+斗散黄	dou san huang	33
+饭门字	fan men zi	84
+疯痞	feng pi	41
+嘎嘎婆婆	ga ga po po	23
+嘎哪嘛	ga na ma	129
+嘎生	ga sheng	89
+高吧	gao ba	75
+搞抹家	gao mo jia	109
+拐打	guai da	147
+拐家伙	guai jia huo	115
+拐子	guai zi	116
+拐字	guai zi	6
+锅锅	guo guo	124
+哈嘛	ha ma	1
+哈是	ha shi	42
+哈是地	ha shi di	142
+憨吧	han ba	30
+好朝	hao chao	138
+呵倒	he dao	141
+糊心蛮子	hu xin man zi	90
+环境不好	huan jing bu hao	55
+黄昏	huang hun	38
+活共之有	huo gong zhi you	134
+机倒	ji dao	19
+夹生	jia sheng	49
+见盼	jian pan	51
+较口较贼	jiao kou jiao zei	86
+结吧字	jie ba zi	2
+桔梗	jie geng	34
+紧管之	jin guan zhi	17
+紧管只	jin guan zhi	135
+九开	jiu kai	107
+可的	ke de	123
+克豁	ke huo	44
+克毛死的克	ke mao si de ke	24
+枯死他	ku si ta	94
+垮草	kua cao	143
+挎死他	kua si ta	95
+侉子	kua zi	78
+冷那	leng na	131
+撩江	liao jiang	149
+辽撇滴卡	liao pie di ka	133
+灵醒	ling xing	140
+流打鬼	liu da gui	62
+罗补	luo bu	76
+蛮栽	man zai	56
+冒名堂	mao ming tang	96
+茅市	mao shi	79
+门字	men zi	85
+磨日	mo ri	120
+哪嘛	na ma	130
+你带地	ni dai di	45
+你逮地	ni dai di	110
+你算个掉	ni suan ge diao	99
+你雪墨家啊	ni xue mo jia a	61
+挪些	nuo xie	111
+挪耶	nuo ye	4
+抛皮鬼	pao pi gui	126
+皮脸	pi lian	74
+瓢根	piao gen	118
+枪小神子	qiang xiao shen zi	87
+乔狗	qiao gou	73
+敲死	qiao si	72
+轻地轻神	qing di qing shen	91
+青地青圣	qing di qing sheng	10
+轻神骨头	qing shen gu tou	92
+青圣骨头	qing sheng gu tou	11
+雀字	que zi	9
+日本弹琴	ri ben tan qin	25
+肉奶	rou nai	66
+三马	san ma	80
+闪放了	shan fang le	67
+苕气	shao qi	39
+苕苕气	shao shao qi	101
+生啊子	sheng a zi	28
+耍进	shua jin	148
+顺风	shun feng	81
+坛子	tan zi	128
+唐火病	tang huo bing	31
+堂火病	tang huo bing	50
+讨死人闲	tao si ren xian	97
+同国之	tong guo zhi	18
+同国只	tong guo zhi	136
+通六	tong liu	122
+通陆	tong lu	60
+洗打睡	xi da shui	145
+喜咩打	xi mie da	144
+喜咩鸟	xi mie niao	54
+瞎阔	xia kuo	52
+瞎阔子	xia kuo zi	127
+闲木	xian mu	22
+想灯	xiang deng	46
+想灯咧	xiang deng lie	114
+香应	xiang ying	139
+小滴卡	xiao di ka	47
+小滴卡吖	xiao di ka a	125
+新姑娘	xin gu niang	27
+厌气	yan qi	98
+样声揍	yang sheng zou	106
+一滴卡	yi di ka	32
+一屁死哈	yi pi si ha	15
+阴之摸之	yin zhi mo zhi	103
+应字莫字	ying zi mo zi	3
+冤地一边打居克	yuan di yi bian da ju ke	70
+贼吧	zei ba	35
+招头	zhao tou	104
+照叶	zhao ye	150
+折猪	zhe zhu	12
+汁巴	zhi ba	119
+指嘎	zhi ga	82
+直机倒	zhi ji dao	20
+抓死他	zhua si ta	93
+赚头	zhuan tou	48

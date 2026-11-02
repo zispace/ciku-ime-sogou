@@ -1,0 +1,203 @@
+# 词库名称: 凤台部分方言
+# 词库分类: 方言
+# 词库描述: 收集了一些凤台方言，请大家鉴赏并继续补充~
+# 词条样例: 羊丈、羊熊、可照、就地、老达
+# 解析词数: 196
+# 解析异常: 0
+
+腌臜人	a za ren	163
+啊喳人	a zha ren	164
+昂壳子	ang ke zi	32
+白扳	bai ban	93
+拜慌	bai huang	192
+拜慌走	bai huang zou	193
+半吊子	ban diao zi	89
+半拉橛子	ban la jue zi	27
+扳钱	ban qian	94
+背麻袋	bei ma dai	84
+鼻屎	bi shi	114
+弊厌人	bi yan ren	13
+脖拉颈	bo la jing	37
+不管筋	bu guan jin	144
+不照器	bu zhao qi	148
+茶吹子	cha chui zi	60
+茶瓶	cha ping	10
+长虫	chang chong	4
+扯老婆舌头	che lao po she tou	96
+屮土	che tu	9
+逞脸	cheng lian	119
+吃花了吧	chi hua le ba	165
+迟鱼	chi yu	124
+吃越	chi yue	62
+冲会	chong hui	122
+臭鳖子	chou bie zi	67
+打琅	da lang	188
+大孃	da niang	14
+带劲	dai jin	33
+到尽	dao jin	173
+导巧	dao qiao	18
+地走	de zou	53
+登登叫地	deng deng jiao di	57
+滴答	di da	111
+滴滴答答	di di da da	110
+地拐子	di guai zi	5
+吊烟	diao yan	162
+肚吗脐	du ma qi	38
+肚目脐子	du mu qi zi	26
+对搭	dui da	98
+恶咽人	e yan ren	143
+耳把子	er ba zi	92
+二青头	er qing tou	149
+二信头	er xin tou	151
+二叶子	er ye zi	104
+二姨子	er yi zi	103
+二衣子	er yi zi	105
+嘎舍	ga she	76
+干哈	gan ha	58
+赶会	gan hui	123
+杠家	gang jia	153
+杠路	gang lu	154
+杠腿	gang tui	152
+搞哄黄子该	gao hong huang zi gai	166
+各饭	ge fan	135
+胳拉子	ge la zi	39
+搁哪拐子	ge na guai zi	19
+搁哪来	ge na lai	51
+咯厌人	ge yan ren	74
+搁咽人	ge yan ren	142
+哽声	geng sheng	22
+狗比羊眼	gou bi yang yan	132
+怪好地	guai hao di	82
+鬼子六	gui zi liu	131
+过劲	guo jin	137
+好攒子	hao cuan zi	177
+好喽吧	hao lou ba	168
+呵大蛋	he da dan	128
+赫呼	he hu	42
+喝朗朗地	he lang lang de	134
+黑扯	hei che	106
+狠劲	hen jin	30
+胡吊撤	hu diao che	161
+胡吊搞	hu diao gao	167
+忽忽叫地	hu hu jiao di	56
+胡几吧吊扯	hu ji ba diao che	176
+胡几吧掉搞	hu ji ba diao gao	160
+胡里逃通	hu li tao tong	8
+活毁	huo hui	107
+吉娃喊叫	ji wa han jiao	7
+叽歪	ji wai	115
+脚拉车	jiao la che	100
+脚踏车	jiao ta che	101
+妗子	jin zi	16
+精豆屁	jing dou pi	130
+就地	jiu di	186
+就嘴	jiu zui	83
+噘人	jue ren	125
+掘事	jue shi	127
+靠带	kao dai	191
+靠了	kao le	174
+坷蹬	ke deng	73
+可地	ke di	175
+恪烦人	ke fan ren	11
+坷拉头子	ke la tou zi	72
+科里头	ke li tou	36
+可是的该	ke shi de gai	171
+可照	ke zhao	178
+吭声	keng sheng	21
+拉沟	la gou	79
+癞猴子	lai hou zi	1
+赖赖猴	lai lai hou	71
+老达	lao da	195
+老闺女	lao gui nv	145
+老几	lao ji	190
+老居	lao ju	88
+老妈	lao ma	194
+老孃	lao niang	15
+老侬	lao nong	146
+老奴	lao nu	147
+老婆喋舌	lao po die she	31
+老婆三调	lao po san tiao	102
+了头子	le tou zi	185
+肋把	lei ba	34
+脸给你恣烂	lian gei ni zi lan	91
+撂扳	liao ban	6
+卢豆汤	lu dou tang	189
+驴熊	lv xiong	155
+麻逼	ma bi	184
+嘛比的好	ma bi de hao	25
+麻灿	ma can	169
+马虎熊	ma hu xiong	179
+麻鸠	ma jiu	3
+麻善	ma shan	54
+麻虾	ma xia	2
+嘛熊	ma xiong	126
+麻熊	ma xiong	170
+马子	ma zi	121
+麦秸莛子	mai jie ting zi	23
+猫逼	mao bi	183
+猫逼吧你	mao bi ba ni	138
+毛次	mao ci	48
+猫吊喽	mao diao lou	139
+哪拐子	na guai zi	47
+那你光讲来	na ni guang jiang lai	41
+你搁哪豁酒	ni ge na huo jiu	136
+你就和就和	ni jiu he jiu he	97
+你洋唬什么	ni yang hu shen me	157
+你这人怎么糇巴咸地该	ni zhe ren zen me hou ba xian di gai	87
+你这人真到尽	ni zhe ren zhen dao jin	90
+你这人真叽一裤	ni zhe ren zhen ji yi ku	156
+念你	nian ni	95
+尿尿拉拉地	niao niao la la di	112
+弄么直	nong me zhi	50
+排场	pai chang	187
+皮料带子	pi liao dai zi	64
+谝脸	pian lian	120
+秋巴	qiu ba	117
+秋鸡	qiu ji	116
+渠散	qu san	70
+蛐蟮	qu shan	68
+瘸怪	que guai	86
+瘸摸	que mo	85
+热头	re tou	49
+日摆来日摆去	ri bai lai ri bai qu	46
+骚不俗	sao bu su	43
+骚猪	sao zhu	78
+谁个	shei ge	20
+什么黄子	shen me huang zi	44
+谁扯谁狗日的	shui che shui gou ri de	141
+塑料袋子	su liao dai zi	63
+锁材	suo cai	65
+锁爪子	suo zhua zi	66
+糖鸡烘	tang ji hong	17
+头毛脚丫吧	tou mao jiao ya ba	35
+土坷拉	tu ke la	28
+我的猴来呦	wo de hou lai you	75
+我地孩来	wo di hai lai	55
+我居你	wo ju ni	159
+我劈脸呼你	wo pi lian hu ni	99
+物掉了	wu diao le	81
+乌录头子	wu lu tou zi	61
+物照	wu zhao	40
+细比扣	xi bi kou	133
+香胰子	xiang yi zi	69
+寻恶章	xun e zhang	150
+洋唬	yang hu	158
+洋柿子	yang shi zi	29
+羊熊	yang xiong	181
+羊丈	yang zhang	180
+耶沟	ye gou	80
+噎熊	ye xiong	182
+一嘟拉	yi du la	52
+一嘎嘎	yi ga ga	45
+胰子	yi zi	59
+一嘴	yi zui	172
+砸巴头子	za ba tou zi	129
+咋胡毛叫	za hu mao jiao	12
+怎么搞的该	zen me gao de gai	109
+遮顾	zhe gu	140
+真有拔捂	zhen you ba wu	113
+只嘛紧	zhi ma jin	77
+猪尿脬	zhu sui pao	24
+滋啦啦地	zi la la di	118
+走家	zou jia	108
+走头日脸	zou tou ri lian	196

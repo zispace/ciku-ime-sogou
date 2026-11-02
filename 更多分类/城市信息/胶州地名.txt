@@ -1,0 +1,89 @@
+# 词库名称: 胶州地名
+# 词库分类: 山东
+# 词库描述: 胶州市的地名，方便使用。
+# 词条样例: 北关、中云办事处、胶北镇、麻湾、胶东
+# 解析词数: 82
+# 解析异常: 0
+
+北关	bei guan	79
+北关办事处	bei guan ban shi chu	75
+北关工业园	bei guan gong ye yuan	64
+北关街道办事处	bei guan jie dao ban shi chu	4
+北王珠	bei wang zhu	33
+北辛置	bei xin zhi	53
+北庸村	bei yong cun	48
+常州路	chang zhou lu	8
+东辛置	dong xin zhi	56
+东庸村	dong yong cun	51
+杜村	du cun	39
+二里河	er li he	40
+方井街	fang jing jie	32
+阜安	fu an	81
+阜安办事处	fu an ban shi chu	77
+阜安街道办事处	fu an jie dao ban shi chu	6
+广州北路	guang zhou bei lu	21
+广州路	guang zhou lu	23
+广州南路	guang zhou nan lu	22
+杭州路	hang zhou lu	9
+河头源	he tou yuan	44
+后屯	hou tun	70
+后屯乡	hou tun xiang	2
+湖州路	hu zhou lu	13
+惠州路	hui zhou lu	28
+胶北	jiao bei	74
+胶北镇	jiao bei zhen	73
+胶东	jiao dong	67
+胶东镇	jiao dong zhen	66
+胶州东路	jiao zhou dong lu	19
+胶州路	jiao zhou lu	20
+胶州西路	jiao zhou xi lu	18
+兰州东路	lan zhou dong lu	15
+兰州路	lan zhou lu	17
+兰州西路	lan zhou xi lu	16
+里岔	li cha	38
+李哥庄	li ge zhuang	72
+李哥庄镇	li ge zhuang zhen	71
+李家河	li jia he	46
+泸州路	lu zhou lu	14
+马店	ma dian	34
+麻湾	ma wan	68
+南关	nan guan	80
+南关办事处	nan guan ban shi chu	76
+南关工业园	nan guan gong ye yuan	65
+南关街道办事处	nan guan jie dao ban shi chu	5
+南辛置	nan xin zhi	55
+南庸村	nan yong cun	49
+铺集	pu ji	37
+前店口	qian dian kou	69
+三里河	san li he	41
+顺德花园	shun de hua yuan	31
+宋戈庄	song ge zhuang	58
+苏州路	su zhou lu	29
+听溪园	ting xi yuan	60
+听溪园小区	ting xi yuan xiao qu	59
+外环路	wai huan lu	27
+蜈蚣街	wu gong jie	30
+西辛置	xi xin zhi	54
+西庸村	xi yong cun	50
+小麻湾	xiao ma wan	1
+辛置	xin zhi	57
+扬州东路	yang zhou dong lu	11
+扬州路	yang zhou lu	12
+扬州西路	yang zhou xi lu	10
+营海	ying hai	43
+营海镇	ying hai zhen	42
+庸村	yong cun	52
+油坊台子	you fang tai zi	45
+云溪	yun xi	63
+云溪办事处	yun xi ban shi chu	62
+云溪工业园	yun xi gong ye yuan	61
+云溪街道办事处	yun xi jie dao ban shi chu	3
+张家屯	zhang jia tun	36
+郑州东路	zheng zhou dong lu	24
+郑州路	zheng zhou lu	26
+郑州西路	zheng zhou xi lu	25
+中庸村	zhong yong cun	47
+中云	zhong yun	82
+中云办事处	zhong yun ban shi chu	78
+中云街道办事处	zhong yun jie dao ban shi chu	7
+朱戈	zhu ge	35

@@ -1,0 +1,193 @@
+# 词库名称: 桂林话
+# 词库分类: 方言
+# 词库描述: 桂林山水甲天下，不要随便讲痞发
+# 词条样例: 女把爷、痞发、胖盖、我拐、走野、锅烧
+# 解析词数: 186
+# 解析异常: 0
+
+啊扎	a zha	83
+挨嗲了	ai dia le	141
+矮罗落	ai luo luo	81
+矮山堂	ai shan tang	80
+挨兆	ai zhao	82
+巴麻油	ba ma you	120
+霸腿	ba tui	79
+把爷	ba ye	164
+扮古古靓	ban gu gu liang	143
+板火	ban huo	121
+板路	ban lu	163
+雹雹车	bao bao che	78
+爆秧	bao yang	131
+保爷	bao ye	148
+背食	bei shi	112
+绷绷	beng beng	77
+彪油	biao you	123
+剥落货	bo luo huo	75
+波丝	bo si	76
+财马五	cai ma wu	74
+产马	chan ma	116
+扯板路	che ban lu	1
+扯大炮	che da pao	73
+吃芒芒	chi mang mang	72
+穿条子	chuan tiao zi	71
+搓起	cuo qi	70
+打标枪	da biao qiang	69
+打赖死	da lai si	68
+打狼当	da lang dang	98
+打迷子	da mi zi	67
+歹马老板	dai ma lao ban	152
+代销店	dai xiao dian	119
+当队长	dang dui zhang	93
+屌杠	diao gang	162
+丁丁	ding ding	149
+顶顶广	ding ding guang	140
+豆子鬼	dou zi gui	2
+逗子鬼	dou zi gui	66
+飞铜	fei tong	102
+坟直	fen zhi	86
+嘎嘎	ga ga	151
+嘎子窝	ga zi wo	115
+改佬	gai lao	65
+赶单	gan dan	124
+干马辣	gan ma la	153
+干死马	gan si ma	156
+搞屎棍	gao shi gun	105
+搞幽	gao you	3
+给你一骨雷	gei ni yi gu lei	64
+狗屌	gou diao	176
+狗卵屎	gou luan shi	91
+狗如	gou ru	63
+刮出来	gua chu lai	95
+寡水	gua shui	87
+拐子	guai zi	117
+锅烧	guo shao	169
+哈里哈捣	ha li ha dao	62
+哈里哈气	ha li ha qi	61
+哈卵	ha luan	160
+好歹	hao dai	60
+好捞	hao lao	59
+好卵	hao luan	185
+好卵蠢	hao luan chun	168
+好卵烦	hao luan fan	183
+好卵好	hao luan hao	184
+红河	hong he	85
+侯背	hou bei	58
+级管	ji guan	96
+挤老米	ji lao mi	57
+讲点别的	jiang dian bie de	56
+嚼牙巴	jiao ya ba	137
+脚鱼	jiao yu	55
+解古	jie gu	54
+精杂	jing za	113
+倔妈鬼叫	jue ma gui jiao	8
+军干	jun gan	134
+开边	kai bian	133
+克料子	ke liao zi	150
+克死麻	ke si ma	167
+空档	kong dang	114
+扣拜	kou bai	94
+扩索	kuo suo	5
+阔以	kuo yi	4
+赖豪	lai hao	118
+来一斗	lai yi dou	53
+烂麻包	lan ma bao	108
+廊子	lang zi	158
+廊子辣	lang zi la	166
+老发	lao fa	106
+老盖	lao gai	52
+老杆子	lao gan zi	51
+老考米	lao kao mi	50
+老派	lao pai	127
+老屁眼	lao pi yan	49
+老油条	lao you tiao	48
+勒杯	le bei	145
+雷嘚	lei de	6
+累堆	lei dui	47
+燎菜	liao cai	135
+撩拐	liao guai	46
+料了克	liao le ke	130
+料你一顿	liao ni yi dun	45
+伶精	ling jing	44
+拢边	long bian	132
+龙奶	long nai	43
+拢无	long wu	42
+卤粉	lu fen	170
+炉子	lu zi	104
+卵吊	luan diao	41
+卵崽	luan zai	173
+裸水	luo shui	99
+麻包	ma bao	40
+蚂拐	ma guai	39
+蚂拐跳塘	ma guai tiao tang	38
+麻直	ma zhi	147
+冒单	mao dan	34
+卯钓	mao diao	35
+猫冬瓜	mao dong gua	37
+毛乃及	mao nai ji	36
+毛秀才	mao xiu cai	90
+么一下	me yi xia	33
+妹得	mei de	161
+没晓得	mei xiao de	154
+妹崽	mei zai	32
+蒙蒙凉枪	meng meng liang qiang	31
+米赖	mi lai	101
+密密	mi mi	146
+咪咪摸摸	mi mi mo mo	89
+灭食	mie shi	107
+莫过	mo guo	159
+莫克	mo ke	186
+木倒	mu dao	142
+母改	mu gai	174
+哪凯	na kai	165
+男把爷	nan ba ye	182
+内码	nei ma	129
+鸟崽	niao zai	30
+女把爷	nv ba ye	181
+胖盖	pang gai	179
+咆吁	pao xu	29
+炮子扩	pao zi kuo	103
+痞发	pi fa	180
+枪银	qiang yin	128
+翘辫子	qiao bian zi	92
+切粉	qie fen	171
+鳅鱼下面	qiu yu xia mian	28
+日头	ri tou	27
+勺得	shao de	25
+烧甲子	shao jia zi	26
+熟手熟脚	shu shou shu jiao	88
+甩古	shuai gu	24
+甩脱	shuai tuo	97
+谁龙蹦	shui long beng	23
+水人	shui ren	22
+岁告	sui gao	109
+谈板路	tan ban lu	21
+糖包鸡屎	tang bao ji shi	20
+桃舅娘	tao jiu niang	139
+铜匠	tong jiang	19
+窝芭芭	wo ba ba	18
+我拐	wo guai	177
+我后	wo hou	16
+我晓得	wo xiao de	155
+窝夜屎	wo ye shi	17
+我崽	wo zai	178
+雾树	wu shu	125
+席豁	xi huo	84
+下米	xia mi	15
+闲事狗	xian shi gou	14
+小橄榄	xiao gan lan	13
+歇凉	xie liang	144
+醒昂醒昂	xing ang xing ang	138
+醒得好	xing de hao	157
+醒橄榄	xing gan lan	100
+醒龙	xing long	122
+嘘拐	xu guai	12
+血狗	xue gou	110
+压马路	ya ma lu	111
+秧子	yang zi	136
+药费	yao fei	126
+也嘿	ye hei	7
+野崽	ye zai	172
+依妖	yi yao	11
+瘾饱饱	yin bao bao	10
+有搞	you gao	9
+走野	zou ye	175

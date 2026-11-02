@@ -1,0 +1,66 @@
+# 词库名称: 徐州方言
+# 词库分类: 江苏
+# 词库描述: 徐善东（xusodom）编辑适合徐州方言！！！ 本人系男同胞！！！ QQ416977988 邮箱xusodom@qq.com 欢迎徐州的妖业蛋们使用！！！
+# 词条样例: 胡吊扯、拉呱、熬菜、夜摸黑、胳了拜子、什么黄子
+# 解析词数: 59
+# 解析异常: 0
+
+熬菜	ao cai	49
+不肉	bu rou	36
+不揉	bu rou	40
+不揉你	bu rou ni	39
+补土杠烟	bu tu gang yan	13
+不吱拉生	bu zhi la sheng	17
+车骨碌	che gu lu	35
+刺毛	ci mao	31
+次木虎	ci mu hu	6
+当央	dang yang	41
+刀菜	dao cai	12
+叨菜	dao cai	50
+胳了拜子	ge le bai zi	45
+格紫	ge zi	9
+管乎	guan hu	5
+光腚	guang ding	48
+光光蜓	guang guang ting	55
+喊丫块	han ya kuai	19
+黑不楞通	hei bu leng tong	27
+黑雀子	hei qiao zi	11
+胡吊扯	hu diao che	54
+黄子	huang zi	42
+将就将就	jiang jiu jiang jiu	37
+筋骨	jin gu	2
+觉丫把子	jue ya ba zi	20
+侉子	kua zi	59
+拉呱	la gua	51
+老灭	lao mie	16
+老油子	lao you zi	57
+列列	lie lie	26
+马展	ma zhan	32
+毛格	mao ge	33
+弄啥	nong sha	53
+气椰子	qi ye zi	21
+雀子	qiao zi	10
+热古毒的	re gu du de	29
+洒白	sa bai	7
+撒么撒么	sa me sa me	47
+腮帮子	sai bang zi	52
+啥黄子	sha huang zi	58
+舍种	she zhong	4
+什么黄子	shen me huang zi	43
+圣人蛋	sheng ren dan	8
+艘比扣子	sou bi kou zi	23
+剔溜圆	ti liu yuan	30
+土录地	tu lu di	22
+我不揉你	wo bu rou ni	38
+屋当门	wu dang men	44
+西里斜歪	xi li xie wai	24
+稀里斜歪	xi li xie wai	15
+下才烂	xia cai lan	14
+瞎迷娄	xia mi lou	25
+鞋踏子	xie ta zi	56
+许清	xu qing	18
+夜摸黑	ye mo hei	46
+也嚷	ye rang	28
+一呼噜群	yi hu lu qun	1
+咂唬	za hu	3
+脏温	zang wen	34

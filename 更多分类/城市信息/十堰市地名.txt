@@ -1,0 +1,236 @@
+# 词库名称: 十堰市地名
+# 词库分类: 其他
+# 词库描述: 十堰市地名
+# 词条样例: 茅箭区、丹江口市、郧西县、竹溪县、六堰、花果
+# 解析词数: 229
+# 解析异常: 0
+
+安家	an jia	166
+安阳	an yang	209
+白鹤	bai he	145
+白浪	bai lang	216
+白马山	bai ma shan	126
+宝丰	bao feng	159
+鲍峡	bao xia	204
+北京中路	bei jing zhong lu	114
+北坪	bei ping	43
+兵营	bing ying	191
+柏林	bo lin	213
+沧浪	cang lang	61
+沧浪海	cang lang hai	135
+茶店	cha dian	211
+长坪	chang ping	49
+朝阳路	chao yang lu	103
+陈家山	chen jia shan	78
+陈罗	chen luo	93
+城关	cheng guan	179
+重庆路	chong qing lu	112
+大川	da chuan	89
+大沟	da gou	86
+大柳	da liu	201
+大庙	da miao	54
+大坪	da ping	38
+大坪村	da ping cun	98
+丹江口市	dan jiang kou shi	225
+丹江口水库	dan jiang kou shui ku	137
+丹江口站	dan jiang kou zhan	118
+得胜	de sheng	163
+店子	dian zi	177
+东风大道	dong feng da dao	108
+东沟	dong gou	91
+东坪	dong ping	45
+堵河	du he	71
+段家沟	duan jia gou	74
+鄂坪	e ping	186
+发展大道	fa zhan da dao	107
+房县	fang xian	221
+丰溪	feng xi	189
+高坪	gao ping	39
+共和	gong he	30
+官渡	guan du	149
+关防	guan fang	176
+官山河	guan shan he	68
+观音	guan yin	165
+蒿坪	hao ping	56
+河夹	he jia	168
+何家沟	he jia gou	75
+河坪	he ping	40
+红塔	hong ta	146
+红卫	hong wei	215
+湖北口	hu bei kou	175
+胡家营	hu jia ying	203
+花果	hua guo	214
+化龙	hua long	64
+化龙堰	hua long yan	195
+黄龙	huang long	212
+回龙乡	hui long xiang	141
+汇湾	hui wan	185
+夹河	jia he	173
+枧槽	jian cao	92
+涧池	jian chi	171
+蒋家堰	jiang jia yan	183
+江苏路	jiang su lu	110
+金塘	jin tang	58
+景阳	jing yang	174
+军店	jun dian	196
+军店街	jun dian jie	65
+凯旋大道	kai xuan da dao	106
+浪河	lang he	69
+榔口乡	lang kou xiang	140
+浪溪	lang xi	88
+擂鼓	lei gu	158
+李家院	li jia yuan	83
+两河口	liang he kou	51
+柳陂	liu bei	210
+刘家沟	liu jia gou	80
+六郎	liu lang	172
+柳林	liu lin	148
+柳林路	liu lin lu	104
+六堰	liu yan	217
+龙坝	long ba	180
+龙潭河	long tan he	132
+楼台	lou tai	154
+马安	ma an	169
+马鞍	ma an	164
+麻家渡	ma jia du	160
+马家河	ma jia he	73
+马栏	ma lan	66
+茅箭区	mao jian qu	228
+茅坪	mao ping	59
+茅塔河	mao ta he	87
+茅塔乡	mao ta xiang	99
+门古寺	men gu si	197
+南坪	nan ping	42
+碾盘	nian pan	57
+牛头山	niu tou shan	127
+女娲山	nv wa shan	130
+潘口	pan kou	162
+彭家沟	peng jia gou	82
+平梁	ping liang	55
+秦古	qin gu	157
+青峰	qing feng	198
+青曲	qing qu	207
+青山	qing shan	205
+泉溪	quan xi	184
+人民公园	ren min gong yuan	123
+人民路	ren min lu	102
+人民中路	ren min zhong lu	115
+赛武当	sai wu dang	125
+三关	san guan	52
+沙河乡	sha he xiang	143
+沙坪	sha ping	41
+上海路	shang hai lu	113
+上津	shang jin	178
+上津古城	shang jin gu cheng	131
+上坪	shang ping	47
+上庸	shang yong	150
+神定河	shen ding he	72
+深河	shen he	152
+石塔	shi ta	50
+十堰东站	shi yan dong zhan	121
+十堰经济技术开发区	shi yan jing ji ji shu kai fa qu	219
+十堰客运南站	shi yan ke yun nan zhan	116
+十堰市	shi yan shi	229
+十堰站	shi yan zhan	122
+十堰中心客运站	shi yan zhong xin ke yun zhan	117
+双柏	shuang bai	62
+双台	shuang tai	155
+水坪	shui ping	182
+四方山	si fang shan	124
+泗河	si he	70
+太极湖	tai ji hu	136
+太平	tai ping	36
+谭家湾	tan jia wan	206
+滔河	tao he	67
+桃花源	tao hua yuan	128
+桃源	tao yuan	188
+天宝	tian bao	190
+天河	tian he	133
+天津路	tian jin lu	109
+同德	tong de	28
+同富	tong fu	26
+同乐	tong le	25
+同庆	tong qing	27
+同心	tong xin	29
+土城	tu cheng	199
+土门	tu men	200
+万峪河乡	wan yu he xiang	144
+王家沟	wang jia gou	79
+王家坪	wang jia ping	96
+文峰	wen feng	153
+武当山	wu dang shan	138
+武当山旅游经济特区	wu dang shan lv you jing ji te qu	220
+武当山西站	wu dang shan xi zhan	119
+武当山站	wu dang shan zhan	120
+五峰	wu feng	202
+武陵峡	wu ling xia	129
+五龙河	wu long he	134
+五台乡	wu tai xiang	142
+五堰	wu yan	218
+西沟	xi gou	90
+西坪	xi ping	44
+下坪	xia ping	46
+县河	xian he	181
+向坝	xiang ba	187
+香口	xiang kou	170
+小川	xiao chuan	97
+小沟	xiao gou	85
+小庙	xiao miao	53
+小坪	xiao ping	37
+新场	xin chang	1
+新村	xin cun	15
+新店	xin dian	3
+新港	xin gang	17
+新沟	xin gou	11
+新合	xin he	21
+新河	xin he	7
+新华	xin hua	23
+新集	xin ji	2
+新建	xin jian	24
+新岭	xin ling	9
+新庙	xin miao	13
+新民	xin min	22
+新坡	xin po	10
+新桥	xin qiao	14
+新山	xin shan	8
+新胜	xin sheng	20
+新田	xin tian	5
+新湾	xin wan	12
+新屋	xin wu	4
+新溪	xin xi	6
+新星	xin xing	19
+新洲	xin zhou	18
+新庄	xin zhuang	16
+徐家沟	xu jia gou	81
+许家棚	xu jia peng	95
+杨家湾	yang jia wan	76
+羊尾	yang wei	167
+杨溪铺	yang xi pu	208
+羊峪	yang yu	60
+窑淮	yao huai	194
+姚坪	yao ping	193
+野人谷	ye ren gu	147
+溢水	yi shui	161
+忆乡坪	yi xiang ping	101
+忆乡坪生态园	yi xiang ping sheng tai yuan	100
+尹吉甫镇	yin ji fu zhen	139
+永安	yong an	34
+永丰	yong feng	32
+永久	yong jiu	31
+永乐	yong le	35
+永兴	yong xing	33
+鸳鸯乡	yuan yang xiang	94
+郧西县	yun xi xian	224
+郧阳路	yun yang lu	105
+郧阳区	yun yang qu	226
+张家湾	zhang jia wan	77
+张湾区	zhang wan qu	227
+浙江路	zhe jiang lu	111
+中坝	zhong ba	192
+中坝店	zhong ba dian	63
+中峰	zhong feng	151
+中坪	zhong ping	48
+周家沟	zhou jia gou	84
+竹坪	zhu ping	156
+竹山县	zhu shan xian	223
+竹溪县	zhu xi xian	222

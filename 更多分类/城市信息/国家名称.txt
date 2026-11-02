@@ -1,0 +1,198 @@
+# 词库名称: 国家名称
+# 词库分类: 国外地名
+# 词库描述: 这是各个国家的名称词库
+# 词条样例: 亚美尼亚、阿a森松、奥地di利、巴哈马、孟加拉国、巴巴多斯
+# 解析词数: 191
+# 解析异常: 0
+
+阿尔巴尼亚	a er ba ni ya	189
+阿尔及利亚	a er ji li ya	188
+阿富汗	a fu han	190
+阿根廷	a gen ting	184
+阿拉伯联合酋长国	a la bo lian he qiu chang guo	12
+阿曼	a man	64
+阿塞拜疆	a sai bai jiang	179
+阿森松	a sen song	182
+爱尔兰	ai er lan	114
+埃及	ai ji	143
+埃塞俄比亚	ai sai e bi ya	140
+爱沙尼亚	ai sha ni ya	141
+安道尔共和国	an dao er gong he guo	187
+安哥拉	an ge la	191
+安圭拉岛	an gui la dao	186
+安提瓜和巴布达	an ti gua he ba bu da	185
+澳大利亚	ao da li ya	181
+奥地利	ao di li	180
+澳门	ao men	92
+巴巴多斯	ba ba duo si	175
+巴布亚新几内亚	ba bu ya xin ji nei ya	61
+巴哈马	ba ha ma	178
+巴基斯坦	ba ji si tan	63
+巴拉圭	ba la gui	60
+巴林	ba lin	177
+巴拿马	ba na ma	62
+巴西	ba xi	167
+白俄罗斯	bai e luo si	174
+百慕大群岛	bai mu da qun dao	170
+保加利亚	bao jia li ya	165
+贝宁	bei ning	171
+比利时	bi li shi	173
+秘鲁	bi lu	59
+冰岛	bing dao	119
+博茨瓦纳	bo ci wa na	168
+波多黎各	bo duo li ge	54
+波兰	bo lan	57
+伯利兹	bo li ci	172
+玻利维亚	bo li wei ya	169
+布基纳法索	bu ji na fa suo	164
+布隆迪	bu long di	162
+朝鲜	chao xian	66
+丹麦	dan mai	147
+德国	de guo	132
+东萨摩亚美	dong sa mo ya mei	48
+多哥	duo ge	20
+多米尼加共和国	duo mi ni jia gong he guo	145
+厄瓜多尔	e gua duo er	144
+俄罗斯	e luo si	50
+法国	fa guo	137
+法属玻利尼西亚	fa shu bo li ni xi ya	56
+法属圭亚那	fa shu gui ya na	136
+斐济	fei ji	139
+菲律宾	fei lv bin	58
+芬兰	fen lan	138
+冈比亚	gang bi ya	134
+刚果	gang guo	153
+格林纳达	ge lin na da	128
+格鲁吉亚	ge lu ji ya	133
+哥伦比亚	ge lun bi ya	154
+哥斯达黎加	ge si da li jia	151
+古巴	gu ba	150
+关岛	guan dao	127
+圭亚那	gui ya na	124
+哈萨克斯坦	ha sa ke si tan	106
+海地	hai di	123
+韩国	han guo	104
+荷兰	he lan	71
+荷属安的列斯	he shu an de lie si	72
+洪都拉斯	hong dou la si	122
+吉布提	ji bu ti	146
+吉尔吉斯坦	ji er ji si tan	102
+几内亚	ji nei ya	125
+加纳	jia na	131
+加拿大	jia na da	160
+加蓬	jia peng	135
+柬埔寨	jian pu zhai	107
+捷克	jie ke	148
+津巴布韦	jin ba bu wei	3
+喀麦隆	ka mai long	161
+卡塔尔	ka ta er	53
+开曼群岛	kai man qun dao	159
+科特迪瓦	ke te di wa	111
+科威特	ke wei te	103
+肯尼亚	ken ni ya	105
+库克群岛	ku ke qun dao	152
+拉脱维亚	la tuo wei ya	100
+莱索托	lai suo tuo	98
+老挝	lao wo	101
+黎巴嫩	li ba nen	99
+利比里亚	li bi li ya	97
+利比亚	li bi ya	96
+立陶宛	li tao wan	94
+列支敦士登	lie zhi dun shi deng	95
+留尼旺	liu ni wang	52
+卢森堡	lu sen bao	93
+罗马尼亚	luo ma ni ya	51
+马达加斯加	ma da jia si jia	91
+马尔代夫	ma er dai fu	88
+马耳他	ma er ta	86
+马拉维	ma la wei	90
+马来西亚	ma lai xi ya	89
+马里	ma li	87
+马里亚那群岛	ma li ya na qun dao	85
+马提尼克	ma ti ni ke	84
+毛里求斯	mao li qiu si	83
+美国	mei guo	10
+蒙古	meng gu	79
+孟加拉国	meng jia la guo	176
+蒙特塞拉特岛	meng te sai la te dao	78
+缅甸	mian dian	163
+摩尔多瓦	mo er duo wa	81
+摩洛哥	mo luo ge	77
+摩纳哥	mo na ge	80
+莫桑比克	mo sang bi ke	76
+墨西哥	mo xi ge	82
+纳米比亚	na mi bi ya	75
+南非	nan fei	35
+南斯拉夫	nan si la fu	4
+瑙鲁	nao lu	74
+尼泊尔	ni bo er	73
+尼加拉瓜	ni jia la gua	69
+尼日尔	ni ri er	68
+尼日利亚	ni ri li ya	67
+挪威	nuo wei	65
+葡萄牙	pu tao ya	55
+日本	ri ben	109
+瑞典	rui dian	27
+瑞士	rui shi	26
+萨尔瓦多	sa er wa duo	142
+塞拉利昂	sai la li ang	41
+塞内加尔	sai nei jia er	43
+塞浦路斯	sai pu lu si	149
+塞舌尔	sai she er	42
+沙特阿拉伯	sha te a la bo	44
+圣多美和普林西比	sheng duo mei he pu lin xi bi	45
+圣卢西亚	sheng lu xi ya	32
+圣马力诺	sheng ma li nuo	46
+圣文森特	sheng wen sen te	31
+圣文森特岛	sheng wen sen te dao	49
+斯里兰卡	si li lan ka	33
+斯洛伐克	si luo fa ke	39
+斯洛文尼亚	si luo wen ni ya	38
+斯威士兰	si wei shi lan	28
+苏丹	su dan	30
+苏里南	su li nan	29
+所罗门群岛	suo luo men qun dao	37
+索马里	suo ma li	36
+塔吉克斯坦	ta ji ke si tan	23
+泰国	tai guo	21
+台湾省	tai wan sheng	24
+坦桑尼亚	tan sang ni ya	22
+汤加	tang jia	19
+特立尼达和多巴哥	te li ni da he duo ba ge	18
+土耳其	tu er qi	16
+土库曼斯坦	tu ku man si tan	15
+突尼斯	tu ni si	17
+危地马拉	wei di ma la	126
+委内瑞拉	wei nei rui la	7
+文莱	wen lai	166
+乌兹别克斯坦	wu ci bie ke si tan	8
+乌干达	wu gan da	14
+乌克兰	wu ke lan	13
+乌拉圭	wu la gui	9
+西班牙	xi ban ya	34
+希腊	xi la	129
+西萨摩亚	xi sa mo ya	47
+香港	xiang gang	121
+新加坡	xin jia po	40
+新西兰	xin xi lan	70
+匈牙利	xiong ya li	120
+叙利亚	xu li ya	25
+牙买加	ya mai jia	110
+亚美尼亚	ya mei ni ya	183
+也门	ye men	5
+意大利	yi da li	112
+伊拉克	yi la ke	115
+伊朗	yi lang	116
+以色列	yi se lie	113
+印度	yin du	118
+印度尼西亚	yin du ni xi ya	117
+英国	ying guo	11
+约旦	yue dan	108
+越南	yue nan	6
+赞比亚	zan bi ya	1
+乍得	zha de	157
+扎伊尔	zha yi er	2
+直布罗陀	zhi bu luo tuo	130
+智利	zhi li	156
+中非共和国	zhong fei gong he guo	158
+中国	zhong guo	155

@@ -1,0 +1,235 @@
+# 词库名称: 武汉大学
+# 词库分类: 湖北
+# 词库描述: 武汉大学城市设计学院学生整理出的有关武汉大学词汇，尽量全面，疏漏之处敬请谅解。QQ：342473886
+# 词条样例: 新闻与传播学院、经济与管理学院、法学院、生命科学学院、电气工程学院
+# 解析词数: 228
+# 解析异常: 0
+
+奥场	ao chang	70
+八教	ba jiao	34
+病毒学国家重点实验室	bing du xue guo jia zhong dian shi yan shi	111
+薄熙来	bo xi lai	78
+测绘学院	ce hui xue yuan	203
+测绘遥感信息工程国家重点实验室	ce hui yao gan xin xi gong cheng guo jia zhong dian shi yan shi	115
+查全性	cha quan xing	188
+陈昭方	chen zhao fang	126
+陈政	chen zheng	161
+成才在珞珈	cheng cai zai luo jia	8
+城市设计学院	cheng shi she ji xue yuan	209
+程晓轩	cheng xiao xuan	82
+池莉	chi li	83
+大学生活动中心	da xue sheng huo dong zhong xin	29
+戴德铮	dai de zheng	89
+邓晓华	deng xiao hua	168
+邓晓芒	deng xiao mang	90
+第一临床医学院	di yi lin chuang yi xue yuan	197
+电气工程学院	dian qi gong cheng xue yuan	211
+电子信息学院	dian zi xin xi xue yuan	205
+动力与机械学院	dong li yu ji xie xue yuan	210
+窦文涛	dou wen tao	87
+多功能报告厅	duo gong neng bao gao ting	58
+二教	er jiao	40
+法学院	fa xue yuan	221
+范爱华	fan ai hua	159
+方言学堂	fang yan xue tang	148
+冯天瑜	feng tian yu	171
+枫园	feng yuan	73
+风云学子	feng yun xue zi	3
+付文亮	fu wen liang	150
+工程	gong cheng	192
+公共卫生学院	gong gong wei sheng xue yuan	198
+龚健雅	gong jian ya	164
+工学部	gong xue bu	132
+顾海良	gu hai liang	141
+桂园	gui yuan	76
+桂园食堂	gui yuan shi tang	45
+郭德银	guo de yin	155
+国际软件学院	guo ji ruan jian xue yuan	204
+国家多媒体软件工程技术研究中心	guo jia duo mei ti ruan jian gong cheng ji shu yan jiu zhong xin	113
+国家卫星定位系统工程技术研究中心	guo jia wei xing ding wei xi tong gong cheng ji shu yan jiu zhong xin	112
+国家重点实验室	guo jia zhong dian shi yan shi	117
+国立武昌大学	guo li wu chang da xue	145
+国立武昌高等师范学校	guo li wu chang gao deng shi fan xue xiao	147
+国立武昌师范大学	guo li wu chang shi fan da xue	146
+国立武昌中山大学	guo li wu chang zhong shan da xue	144
+国立武汉大学	guo li wu han da xue	143
+郭齐勇	guo qi yong	93
+韩德培	han de pei	177
+弘毅	hong yi	139
+弘毅大酒店	hong yi da jiu dian	7
+侯杰昌	hou jie chang	152
+湖北医科大学	hu bei yi ke da xue	134
+湖滨	hu bin	44
+湖滨食堂	hu bin shi tang	43
+湖医	hu yi	17
+化学与分子科学学院	hua xue yu fen zi ke xue xue yuan	215
+黄从新	huang cong xin	122
+皇皇武大	huang huang wu da	98
+黄进	huang jin	121
+基础医学院	ji chu yi xue yuan	199
+计算机学院	ji suan ji xue yuan	207
+继续教育学院	ji xu jiao yu xue yuan	196
+记者团	ji zhe tuan	80
+贾小华	jia xiao hua	163
+教二	jiao er	55
+教六	jiao liu	52
+教七	jiao qi	51
+教三	jiao san	54
+教四	jiao si	53
+教五	jiao wu	57
+教五多功能报告厅	jiao wu duo gong neng bao gao ting	59
+教一	jiao yi	56
+教育科学学院	jiao yu ke xue xue yuan	219
+经管院	jing guan yuan	12
+经济与管理学院	jing ji yu guan li xue yuan	222
+九教	jiu jiao	33
+口腔医学院	kou qiang yi xue yuan	200
+鲲鹏广场	kun peng guang chang	66
+兰世立	lan shi li	85
+老图书馆	lao tu shu guan	60
+老斋舍	lao zhai she	68
+李德仁	li de ren	185
+李工真	li gong zhen	91
+李敬一	li jing yi	16
+李龙	li long	172
+李清泉	li qing quan	123
+历史学院哲学学院	li shi xue yuan zhe xue xue yuan	227
+李文鑫	li wen xin	124
+两院院士	liang yuan yuan shi	77
+凌波门	ling bo men	30
+刘道玉	liu dao yu	151
+刘纲纪	liu gang ji	170
+六教	liu jiao	36
+刘经南	liu jing nan	181
+留学生教育学院	liu xue sheng jiao yu xue yuan	193
+六一惨案	liu yi can an	63
+六一纪念亭	liu yi ji nian ting	64
+刘正猷	liu zheng you	157
+龙小乐	long xiao le	129
+珞珈	luo jia	103
+珞珈青年报	luo jia qing nian bao	0
+珞珈山	luo jia shan	102
+珞珈山水	luo jia shan shui	5
+珞珈山庄	luo jia shan zhuang	62
+珞珈文化广场	luo jia wen hua guang chang	71
+珞珈新闻网	luo jia xin wen wang	22
+珞青	luo qing	101
+罗以澄	luo yi cheng	96
+骆郁廷	luo yu ting	127
+吕应堂	lv ying tang	167
+马克昌	ma ke chang	175
+茆智	mao zhi	179
+梅操	mei cao	23
+梅园	mei yuan	74
+宁津生	ning jin sheng	182
+彭斐章	peng fei zhang	174
+彭玲	peng ling	166
+七教	qi jiao	35
+青年传媒	qing nian chuan mei	1
+情人坡	qing ren po	15
+求是	qiu shi	138
+求知在武大	qiu zhi zai wu da	9
+人文馆	ren wen guan	26
+人文馆主厅	ren wen guan zhu ting	25
+软件工程国家重点实验室	ruan jian gong cheng guo jia zhong dian shi yan shi	116
+三环学生公寓	san huan xue sheng gong yu	21
+三教	san jiao	39
+山水	shan shui	100
+尚重生	shang chong sheng	88
+社会学系	she hui xue xi	218
+生命科学学院	sheng ming ke xue xue yuan	214
+十八栋	shi ba dong	99
+十大风云学子	shi da feng yun xue zi	79
+十教	shi jiao	32
+世界上最美丽的大学	shi jie shang zui mei li de da xue	189
+十一教	shi yi jiao	31
+狮子山	shi zi shan	42
+舒红兵	shu hong bing	95
+数学与统计学院	shu xue yu tong ji xue yuan	217
+水利水电学院	shui li shui dian xue yuan	212
+水资源与水电工程科学国家重点实验室	shui zi yuan yu shui dian gong cheng ke xue guo jia zhong dian shi yan shi	114
+四大名嘴	si da ming zui	4
+四教	si jiao	38
+宋卿体育馆	song qing ti yu guan	65
+孙蒙祥	sun meng xiang	154
+谭崇台	tan chong tai	176
+谭铮	tan zheng	162
+陶德麟	tao de lin	173
+桃园	tao yuan	72
+体育部	ti yu bu	194
+天地玄黄	tian di xuan huang	14
+田园小观园	tian yuan xiao guan yuan	28
+土木建筑工程学院	tu mu jian zhu gong cheng xue yuan	208
+团委	tuan wei	107
+拓新	tuo xin	137
+外国语言文学学院	wai guo yu yan wen xue xue yuan	226
+外联部	wai lian bu	24
+王传中	wang chuan zhong	128
+王为忠	wang wei zhong	153
+未来网	wei lai wang	104
+未名湖	wei ming hu	50
+文理学部	wen li xue bu	133
+文学院	wen xue yuan	228
+武测	wu ce	18
+武大	wu da	97
+武大附小	wu da fu xiao	10
+武大附中	wu da fu zhong	11
+武汉测绘科技大学	wu han ce hui ke ji da xue	135
+武汉大学	wu han da xue	142
+武汉大学东湖分校	wu han da xue dong hu fen xiao	110
+武汉大学青年传媒	wu han da xue qing nian chuan mei	2
+武汉大学人民医院	wu han da xue ren min yi yuan	6
+武汉大学三环学生公寓	wu han da xue san huan xue sheng gong yu	20
+武汉大学中南医院	wu han da xue zhong nan yi yuan	195
+武汉水利电力大学	wu han shui li dian li da xue	136
+吴建国	wu jian guo	165
+五教	wu jiao	37
+吴俊培	wu jun pei	125
+物理科学与技术学院	wu li ke xue yu ji shu xue yuan	216
+吴黎明	wu li ming	158
+武水	wu shui	19
+小观园	xiao guan yuan	27
+谢红星	xie hong xing	119
+谢鉴衡	xie jian heng	184
+新闻与传播学院	xin wen yu chuan bo xue yuan	225
+信息管理学院	xin xi guan li xue yuan	223
+信息学部	xin xi xue bu	131
+行政楼	xing zheng lou	69
+学工部	xue gong bu	109
+研工部	yan gong bu	108
+研究生会	yan jiu sheng hui	106
+杨弘远	yang hong yuan	187
+遥感信息工程学院	yao gan xin xi gong cheng xue yuan	206
+药学院	yao xue yuan	201
+易帆	yi fan	169
+艺术系	yi shu xi	224
+医学部	yi xue bu	130
+易中天	yi zhong tian	84
+印刷与包装系	yin shua yu bao zhuang xi	202
+樱顶	ying ding	61
+樱二	ying er	48
+樱花大道	ying hua da dao	67
+樱三	ying san	47
+樱四	ying si	46
+樱一	ying yi	49
+樱园	ying yuan	75
+尤传明	you chuan ming	81
+俞湛明	yu zhan ming	118
+张培刚	zhang pei gang	86
+张仁铎	zhang ren duo	160
+张蔚榛	zhang wei zhen	183
+张在元	zhang zai yuan	94
+张祖勋	zhang zu xun	180
+赵林	zhao lin	92
+赵兴中	zhao xing zhong	156
+政管院	zheng guan yuan	13
+政治与公共管理学院	zheng zhi yu gong gong guan li xue yuan	220
+中国最杰出的大学	zhong guo zui jie chu de da xue	190
+周创兵	zhou chuang bing	120
+主教	zhu jiao	41
+朱英国	zhu ying guo	178
+卓仁禧	zhuo ren xi	186
+自强	zi qiang	140
+自强网	zi qiang wang	105
+自强学堂	zi qiang xue tang	149
+资源与环境科学学院	zi yuan yu huan jing ke xue xue yuan	213

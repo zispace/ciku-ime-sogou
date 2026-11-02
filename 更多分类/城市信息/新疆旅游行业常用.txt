@@ -1,0 +1,92 @@
+# 词库名称: 新疆旅游行业常用
+# 词库分类: 新疆
+# 词库描述: 新疆旅游行业人士常用词
+# 词条样例: 天山天池、西山观松、龙潭碧月、阿斯塔纳古墓群、沙漠植物园
+# 解析词数: 85
+# 解析异常: 0
+
+阿斯塔纳古墓群	a si ta na gu mu qun	75
+艾提尕尔清真寺	ai ti ga er qing zhen si	47
+奥依塔克森林公园	ao yi ta ke sen lin gong yuan	42
+巴音布鲁克	ba yin bu lu ke	14
+白哈巴	bai ha ba	25
+白哈巴哨所	bai ha ba shao suo	30
+白石头景区	bai shi tou jing qu	2
+柏孜克里克千佛洞	bai zi ke li ke qian fo dong	63
+博湖金沙滩	bo hu jin sha tan	57
+博乐	bo le	6
+察布查尔县	cha bu cha er xian	10
+定海神针	ding hai shen zhen	83
+顶天三石	ding tian san shi	78
+高昌古城	gao chang gu cheng	73
+高昌驴的	gao chang lv de	72
+高台民居	gao tai min ju	46
+怪石峪	guai shi yu	5
+观鱼亭区间车	guan yu ting qu jian che	33
+哈密回王陵	ha mi hui wang ling	1
+哈萨克家访	ha sa ke jia fang	36
+海峰晨曦	hai feng chen xi	77
+禾木	he mu	26
+核桃王	he tao wang	39
+和田文物馆	he tian wen wu guan	41
+胡杨林公园	hu yang lin gong yuan	56
+霍尔果斯国门	huo er guo si guo men	11
+火焰山	huo yan shan	74
+吉木乃口岸	ji mu nai kou an	24
+交河古城	jiao he gu cheng	65
+靖远寺	jing yuan si	12
+九曲十八弯	jiu qu shi ba wan	15
+郡王府	jun wang fu	62
+卡拉库勒湖	ka la ku le hu	45
+喀那斯	ka na si	35
+喀那斯篝火晚会	ka na si gou huo wan hui	31
+喀那斯漂流	ka na si piao liu	28
+喀纳斯区间车	ka na si qu jian che	34
+喀那斯游船	ka na si you chuan	32
+喀什噶尔民俗馆	ka shi ga er min su guan	44
+坎尔井	kan er jing	70
+克孜尔石窟	ke zi er shi ku	54
+库车博物馆	ku che bo wu guan	49
+库车大寺	ku che da si	52
+库木塔格沙漠公园	ku mu ta ge sha mo gong yuan	3
+林则徐纪念馆	lin ze xu ji nian guan	13
+龙潭碧月	long tan bi yue	79
+罗布人村寨	luo bu ren cun zhai	59
+民族风情园	min zu feng qing yuan	9
+那拉提草原	na la ti cao yuan	19
+那拉提篝火晚会	na la ti gou huo wan hui	18
+南山牧场	nan shan mu chang	38
+南山骑马	nan shan qi ma	37
+南山望雪	nan shan wang xue	82
+葡萄沟	pu tao gou	71
+葡萄民俗园	pu tao min su yuan	68
+龟兹古城	qiu ci gu cheng	51
+赛里木湖	sai li mu hu	20
+沙漠植物园	sha mo zhi wu yuan	69
+鄯善沙山公园	shan shan sha shan gong yuan	60
+神秘大峡谷	shen mi da xia gu	53
+神木园	shen mu yuan	55
+石门一线	shi men yi xian	84
+苏巴什古城	su ba shen gu cheng	50
+苏公塔	su gong ta	66
+天鹅湖	tian e hu	16
+天山天池	tian shan tian chi	85
+铁门关	tie men guan	58
+吐鲁番博物馆	tu lu fan bo wu guan	64
+图瓦人家访	tu wa ren jia fang	29
+吐峪沟麻扎村	tu yu gou ma zha cun	61
+吐峪沟千佛洞	tu yu gou qian fo dong	4
+万佛宫	wan fo gong	67
+维吾尔古村	wei wu er gu cun	76
+五彩滩	wu cai tan	27
+乌尔禾魔鬼城	wu er he mo gui cheng	23
+无花果王	wu hua guo wang	40
+西山观松	xi shan guan song	81
+西域博物馆	xi yu bo wu guan	43
+香妃墓	xiang fei mu	48
+悬泉飞瀑	xuan quan fei pu	80
+伊犁河大桥	yi li he da qiao	21
+伊犁惠远古城	yi li hui yuan gu cheng	22
+伊犁将军府	yi li jiang jun fu	17
+伊犁州博物馆	yi li zhou bo wu guan	7
+昭苏草原	zhao su cao yuan	8

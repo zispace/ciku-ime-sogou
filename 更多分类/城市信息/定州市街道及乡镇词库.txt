@@ -1,0 +1,57 @@
+# 词库名称: 定州市街道及乡镇词库
+# 词库分类: 河北
+# 词库描述: 定州市辖3个街道、13个镇、8个乡、1个民族乡的名称。
+# 词条样例: 息冢乡、高蓬、邢邑、开元、息冢
+# 解析词数: 50
+# 解析异常: 0
+
+北城区	bei cheng qu	24
+北城区街道	bei cheng qu jie dao	49
+大鹿庄	da lu zhuang	3
+大鹿庄乡	da lu zhuang xiang	28
+大辛庄	da xin zhuang	15
+大辛庄镇	da xin zhuang zhen	40
+叮咛店	ding ning dian	17
+叮咛店镇	ding ning dian zhen	42
+东留春	dong liu chun	6
+东留春乡	dong liu chun xiang	31
+东亭	dong ting	16
+东亭镇	dong ting zhen	41
+东旺	dong wang	14
+东旺镇	dong wang zhen	39
+高蓬	gao peng	13
+高蓬镇	gao peng zhen	38
+号头庄	hao tou zhuang	5
+号头庄回族乡	hao tou zhuang hui zu xiang	30
+开元	kai yuan	9
+开元镇	kai yuan zhen	34
+李亲顾	li qin gu	11
+李亲顾镇	li qin gu zhen	36
+留早	liu zao	22
+留早镇	liu zao zhen	47
+明月店	ming yue dian	18
+明月店镇	ming yue dian zhen	43
+南城区	nan cheng qu	25
+南城区街道	nan cheng qu jie dao	50
+庞村	pang cun	20
+庞村镇	pang cun zhen	45
+清风店	qing feng dian	21
+清风店镇	qing feng dian zhen	46
+西城	xi cheng	1
+西城区	xi cheng qu	23
+西城区街道	xi cheng qu jie dao	48
+西城乡	xi cheng xiang	26
+息冢	xi zhong	2
+息冢乡	xi zhong xiang	27
+邢邑	xing yi	12
+邢邑镇	xing yi zhen	37
+杨家庄	yang jia zhuang	4
+杨家庄乡	yang jia zhuang xiang	29
+赵村	zhao cun	8
+赵村乡	zhao cun xiang	33
+周村	zhou cun	7
+周村乡	zhou cun xiang	32
+砖路	zhuan lu	19
+砖路镇	zhuan lu zhen	44
+子位	zi wei	10
+子位镇	zi wei zhen	35

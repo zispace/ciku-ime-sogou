@@ -1,0 +1,60 @@
+# 词库名称: 伊春九中
+# 词库分类: 黑龙江
+# 词库描述: 伊春九中词库
+# 词条样例: 魏权通、陈晓辉、伊春市伊春区第九中学、杨晓娟、田卫华
+# 解析词数: 53
+# 解析异常: 0
+
+安宝云	an bao yun	36
+白春玉	bai chun yu	47
+陈晓辉	chen xiao hui	46
+程剑飞	cheng jian fei	27
+崔秀梅	cui xiu mei	8
+崔玉梅	cui yu mei	7
+董晓娟	dong xiao juan	21
+高岚	gao lan	30
+兰凤华	lan feng hua	19
+李秀丽	li xiu li	22
+李云霞	li yun xia	5
+刘波	liu bo	15
+刘冬梅	liu dong mei	16
+刘兰杰	liu lan jie	18
+刘淑珍	liu shu zhen	17
+刘松岩	liu song yan	4
+罗立平	luo li ping	45
+吕炳云	lv bing yun	3
+马淑杰	ma shu jie	14
+马彦	ma yan	48
+马永香	ma yong xiang	49
+那洪洲	na hong zhou	9
+宋春丽	song chun li	40
+宋彦桥	song yan qiao	39
+唐晓春	tang xiao chun	29
+田卫华	tian wei hua	37
+王建兴	wang jian xing	2
+魏国玲	wei guo ling	51
+魏权通	wei quan tong	52
+武修权	wu xiu quan	20
+吴育民	wu yu min	23
+闫庆利	yan qing li	10
+杨晓娟	yang xiao juan	38
+姚桂芹	yao gui qin	24
+姚丽萍	yao li ping	25
+叶晓慧	ye xiao hui	6
+伊春九中	yi chun jiu zhong	1
+伊春区第九中学	yi chun qu di jiu zhong xue	41
+伊春区九中	yi chun qu jiu zhong	44
+伊春市伊春区第九中学	yi chun shi yi chun qu di jiu zhong xue	42
+伊春市伊春区九中	yi chun shi yi chun qu jiu zhong	43
+于亚芹	yu ya qin	26
+张丽君	zhang li jun	31
+张穗莲	zhang sui lian	33
+张陶然	zhang tao ran	50
+张维华	zhang wei hua	35
+张文阁	zhang wen ge	34
+张希智	zhang xi zhi	28
+张志萍	zhang zhi ping	32
+赵森	zhao sen	11
+赵宇红	zhao yu hong	12
+赵云华	zhao yun hua	13
+郑孟春	zheng meng chun	53

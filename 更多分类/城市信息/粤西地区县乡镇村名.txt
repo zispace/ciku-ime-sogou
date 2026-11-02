@@ -1,0 +1,258 @@
+# 词库名称: 粤西地区县乡镇村名
+# 词库分类: 行政区划地名
+# 词库描述: 计划涵盖江门、阳江、茂名、湛江等地的各级地名，地名来源中国行政区划网以及平常收集的地名。
+# 词条样例: 广州市、荔湾区、海珠区、天河区、番禺区、宝安区
+# 解析词数: 251
+# 解析异常: 0
+
+安莪	an e	39
+鳌头	ao tou	4
+白石	bai shi	48
+白云区	bai yun qu	246
+宝安区	bao an qu	234
+宝光	bao guang	87
+宝圩	bao xu	106
+北界	bei jie	40
+博贺	bo he	29
+博罗县	bo luo xian	165
+播扬	bo yang	91
+曹江	cao jiang	80
+茶山	cha shan	53
+禅城区	chan cheng qu	207
+长坡	chang po	79
+长岐	chang qi	104
+潮安县	chao an xian	127
+潮南区	chao nan qu	222
+潮阳区	chao yang qu	223
+潮州市	chao zhou shi	129
+澄海区	cheng hai qu	221
+池洞	chi dong	60
+赤坎区	chi kan qu	193
+从化市	cong hua shi	239
+大埔县	da bu xian	158
+大成	da cheng	41
+大井	da jing	83
+大坡	da po	75
+笪桥	da qiao	101
+大衙	da ya	19
+旦场	dan chang	27
+德庆县	de qing xian	169
+电白县	dian bai xian	178
+电城	dian cheng	32
+丁堡	ding bao	47
+鼎湖区	ding hu qu	175
+东岸	dong an	82
+东山	dong shan	112
+东源县	dong yuan xian	143
+东镇	dong zhen	61
+斗门区	dou men qu	229
+端州区	duan zhou qu	176
+恩平市	en ping shi	195
+分界	fen jie	68
+封开县	feng kai xian	170
+丰顺县	feng shun xian	157
+佛冈县	fo gang xian	133
+佛山市	fo shan shi	208
+福田区	fu tian qu	237
+高明区	gao ming qu	203
+高坡	gao po	44
+高山	gao shan	2
+高要市	gao yao shi	174
+高州	gao zhou	90
+高州市	gao zhou shi	181
+根子	gen zi	70
+公馆	gong guan	7
+古丁	gu ding	77
+官渡	guan du	10
+官桥	guan qiao	99
+观珠	guan zhu	17
+广宁县	guang ning xian	172
+广州市	guang zhou shi	251
+贵子	gui zi	54
+海丰县	hai feng xian	151
+海珠区	hai zhu qu	248
+濠江区	hao jiang qu	224
+荷花	he hua	63
+合江	he jiang	94
+和平县	he ping xian	144
+鹤山市	he shan shi	196
+合水	he shui	42
+荷塘	he tang	69
+河西	he xi	111
+河源市	he yuan shi	149
+洪冠	hong guan	50
+花都区	hua du qu	243
+化州	hua zhou	113
+化州市	hua zhou shi	180
+怀集县	huai ji xian	171
+怀乡	huai xiang	58
+黄岭	huang ling	15
+黄埔区	huang pu qu	245
+惠城区	hui cheng qu	167
+惠东县	hui dong xian	164
+惠来县	hui lai xian	120
+惠阳区	hui yang qu	166
+惠州市	hui zhou shi	168
+江城区	jiang cheng qu	141
+江海区	jiang hai qu	201
+江湖	jiang hu	93
+江门市	jiang men shi	202
+蕉岭县	jiao ling xian	154
+揭东县	jie dong xian	122
+揭西县	jie xi xian	121
+揭阳市	jie yang shi	125
+金垌	jin dong	46
+金平区	jin ping qu	226
+金山	jin shan	86
+金塘	jin tang	8
+金湾区	jin wan qu	228
+径口	jing kou	56
+爵山	jue shan	33
+开平市	kai ping shi	197
+兰山	lan shan	37
+乐昌市	le chang shi	215
+雷州市	lei zhou shi	188
+丽岗	li gang	107
+荔湾区	li wan qu	249
+廉江市	lian jiang shi	189
+连平县	lian ping xian	145
+连山	lian shan	130
+连州市	lian zhou shi	134
+良光	liang guang	102
+林尘	lin chen	95
+林头	lin tou	20
+岭门	ling men	34
+龙川县	long chuan xian	146
+龙岗区	long gang qu	233
+龙湖区	long hu qu	225
+龙门县	long men xian	163
+龙山	long shan	28
+陆丰市	lu feng shi	152
+陆河县	lu he xian	150
+罗定市	luo ding shi	117
+萝岗区	luo gang qu	241
+罗湖区	luo hu qu	236
+罗坑	luo keng	13
+麻岗	ma gang	30
+马贵	ma gui	76
+马踏	ma ta	35
+麻章区	ma zhang qu	190
+茂港区	mao gang qu	182
+茂名市	mao ming shi	184
+茂南区	mao nan qu	183
+袂花	mei hua	3
+梅江区	mei jiang qu	161
+梅县	mei xian	159
+梅州市	mei zhou shi	162
+那霍	na huo	12
+那务	na wu	92
+南澳县	nan ao xian	220
+南海	nan hai	26
+南海区	nan hai qu	206
+南沙区	nan sha qu	242
+南山区	nan shan qu	235
+南盛	nan sheng	108
+南塘	nan tang	62
+南雄市	nan xiong shi	214
+番禺区	pan yu qu	244
+潘州	pan zhou	89
+蓬江区	peng jiang qu	200
+平定	ping ding	97
+平山	ping shan	78
+平塘	ping tang	51
+平远县	ping yuan xian	155
+坡头区	po tou qu	191
+坡心	po xin	22
+普宁市	pu ning shi	123
+七迳	qi jing	23
+七径	qi jing	11
+钱排	qian pai	49
+清城区	qing cheng qu	136
+清新县	qing xin xian	131
+清远市	qing yuan shi	137
+曲江区	qu jiang qu	216
+饶平县	rao ping xian	126
+仁化县	ren hua xian	212
+榕城区	rong cheng qu	124
+乳源	ru yuan	209
+三水区	san shui qu	204
+沙琅	sha lang	16
+沙田	sha tian	65
+沙院	sha yuan	25
+山阁	shan ge	1
+山美	shan mei	88
+汕头市	shan tou shi	227
+汕尾市	shan wei shi	153
+韶关市	shao guan shi	219
+深镇	shen zhen	81
+深圳市	shen zhen shi	238
+石板	shi ban	64
+石鼓	shi gu	67
+石湾	shi wan	109
+始兴县	shi xing xian	213
+石仔岭	shi zai ling	85
+树仔	shu zai	31
+水东	shui dong	36
+水口	shui kou	45
+顺德区	shun de qu	205
+思贺	si he	43
+四会市	si hui shi	173
+泗水	si shui	71
+遂溪县	sui xi xian	186
+台山市	tai shan shi	198
+潭头	tan tou	84
+天河区	tian he qu	247
+同庆	tong qing	105
+望夫	wang fu	14
+旺沙	wang sha	57
+文楼	wen lou	96
+翁源县	weng yuan xian	211
+吴川市	wu chuan shi	187
+五华县	wu hua xian	156
+武江区	wu jiang qu	217
+霞洞	xia dong	18
+下郭	xia guo	110
+霞山区	xia shan qu	192
+湘桥区	xiang qiao qu	128
+香洲区	xiang zhou qu	230
+小良	xiao liang	24
+谢鸡	xie ji	74
+新安	xin an	100
+新宝	xin bao	52
+新垌	xin dong	73
+新丰县	xin feng xian	210
+新会区	xin hui qu	199
+新坡	xin po	6
+新兴县	xin xing xian	116
+信宜市	xin yi shi	179
+兴宁市	xing ning shi	160
+徐闻县	xu wen xian	185
+盐田区	yan tian qu	232
+阳春市	yang chun shi	140
+阳东县	yang dong xian	138
+阳江市	yang jiang shi	142
+羊角	yang jiao	21
+杨梅	yang mei	103
+阳山县	yang shan xian	132
+阳西县	yang xi xian	139
+英德市	ying de shi	135
+郁南县	yu nan xian	115
+源城区	yuan cheng qu	148
+越秀区	yue xiu qu	250
+云安县	yun an xian	114
+云城区	yun cheng qu	118
+云浮市	yun fu shi	119
+云潭	yun tan	72
+增城市	zeng cheng shi	240
+湛江市	zhan jiang shi	194
+站前	zhan qian	9
+肇庆市	zhao qing shi	177
+镇江	zhen jiang	66
+浈江区	zhen jiang qu	218
+镇隆	zhen long	55
+镇盛	zhen sheng	5
+中垌	zhong dong	98
+珠海市	zhu hai shi	231
+朱砂	zhu sha	38
+硃砂	zhu sha	59
+紫金县	zi jin xian	147

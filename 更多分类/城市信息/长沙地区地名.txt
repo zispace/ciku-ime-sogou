@@ -1,0 +1,291 @@
+# 词库名称: 长沙地区地名
+# 词库分类: 湖南
+# 词库描述: 请各位长沙（长、望、浏、宁）的朋友们多多支持啊！！！
+# 词条样例: 芙蓉区、五一大道、宁乡县、望城县
+# 解析词数: 284
+# 解析异常: 0
+
+安沙	an sha	55
+安沙镇	an sha zhen	54
+八一路	ba yi lu	3
+柏加	bai jia	215
+白沙	bai sha	104
+白沙乡	bai sha xiang	103
+板仓	ban cang	245
+北山	bei shan	122
+北山镇	bei shan zhen	123
+北盛	bei sheng	112
+北盛镇	bei sheng zhen	111
+贝塘	bei tang	70
+蔡锷北路	cai e bei lu	21
+蔡锷路	cai e lu	23
+蔡锷南路	cai e nan lu	22
+茶亭	cha ting	97
+茶亭镇	cha ting zhen	98
+长沙	chang sha	279
+长沙大道	chang sha da dao	8
+长沙大学	chang sha da xue	88
+长沙国家生物产业基地	chang sha guo jia sheng wu chan ye ji di	187
+长沙海底世界	chang sha hai di shi jie	256
+长沙火车站	chang sha huo che zhan	267
+长沙经济技术开发区	chang sha jing ji ji shu kai fa qu	186
+长沙市	chang sha shi	284
+长沙世界之窗	chang sha shi jie zhi chuang	258
+长沙县	chang sha xian	282
+枨冲	cheng chong	113
+枨冲镇	cheng chong zhen	114
+澄潭江	cheng tan jiang	190
+澄潭江镇	cheng tan jiang zhen	189
+赤马	chi ma	120
+船仓	chuan cang	16
+船仓村	chuan cang cun	15
+春华	chun hua	59
+春华镇	chun hua zhen	58
+淳口	chun kou	119
+淳口镇	chun kou zhen	118
+大成桥	da cheng qiao	69
+达浒	da hu	134
+达浒镇	da hu zhen	133
+大屯营	da tun ying	76
+大围山	da wei shan	223
+大围山国家森林公园	da wei shan guo jia sen lin gong yuan	221
+大围山镇	da wei shan zhen	222
+大溪河	da xi he	35
+大瑶	da yao	214
+大瑶镇	da yao zhen	213
+道林	dao lin	145
+道林镇	dao lin zhen	144
+道吾	dao wu	65
+道吾山	dao wu shan	66
+东岸	dong an	152
+东沌渡	dong dun du	249
+东方红	dong fang hong	142
+东方红广场	dong fang hong guang chang	141
+东方红镇	dong fang hong zhen	143
+东湖塘	dong hu tang	79
+东湖塘镇	dong hu tang zhen	78
+洞井	dong jing	155
+洞井镇	dong jing zhen	154
+东门	dong men	220
+东塘	dong tang	261
+洞阳	dong yang	121
+杜甫江阁	du fu jiang ge	259
+枫木桥	feng mu qiao	73
+福临	fu lin	102
+福临镇	fu lin zhen	101
+芙蓉	fu rong	4
+芙蓉路	fu rong lu	5
+芙蓉区	fu rong qu	274
+高坪	gao ping	225
+高坪社区	gao ping she qu	32
+高坪镇	gao ping zhen	224
+高桥	gao qiao	108
+高桥大市场	gao qiao da shi chang	106
+高桥镇	gao qiao zhen	107
+高塘岭	gao tang ling	168
+高塘岭镇	gao tang ling zhen	167
+葛家	ge jia	125
+葛家乡	ge jia xiang	124
+古风洞	gu feng dong	68
+古港	gu gang	227
+古港镇	gu gang zhen	226
+官渡	guan du	204
+官渡镇	guan du zhen	203
+关口	guan kou	235
+关口街道办事处	guan kou jie dao ban shi chu	234
+官桥	guan qiao	67
+果园	guo yuan	62
+果园镇	guo yuan zhen	61
+海底世界	hai di shi jie	255
+荷花	he hua	233
+荷花街道办事处	he hua jie dao ban shi chu	232
+贺龙体育馆	he long ti yu guan	44
+河西	he xi	30
+河西村	he xi cun	29
+黑石铺大桥	hei shi pu da qiao	50
+红星大市场	hong xing da shi chang	105
+猴子石大桥	hou zi shi da qiao	51
+湖南大学	hu nan da xue	90
+湖南大学北校区	hu nan da xue bei xiao qu	84
+湖南第一师范	hu nan di yi shi fan	86
+湖南烈士公园	hu nan lie shi gong yuan	38
+湖南涉外经济学院	hu nan she wai jing ji xue yuan	83
+湖南师范大学	hu nan shi fan da xue	87
+花明楼	hua ming lou	238
+花明楼镇	hua ming lou zhen	80
+花炮观礼台	hua pao guan li tai	40
+花炮广场	hua pao guang chang	39
+淮川	huai chuan	237
+淮川街道办事处	huai chuan jie dao ban shi chu	236
+黄材	huang cai	180
+黄材水库	huang cai shui ku	165
+黄材镇	huang cai zhen	181
+黄花	huang hua	244
+黄花机场	huang hua ji chang	242
+黄花镇	huang hua zhen	60
+黄兴	huang xing	172
+黄兴路	huang xing lu	171
+黄兴路步行街	huang xing lu bu xing jie	170
+黄兴镇	huang xing zhen	173
+灰汤	hui tang	182
+灰汤温泉	hui tang wen quan	176
+灰汤镇	hui tang zhen	183
+集里	ji li	231
+集里街道办事处	ji li jie dao ban shi chu	230
+江背	jiang bei	163
+江背镇	jiang bei zhen	162
+蕉溪	jiao xi	130
+蕉溪岭	jiao xi ling	128
+蕉溪岭遂道	jiao xi ling sui dao	127
+蕉溪乡	jiao xi xiang	129
+金刚	jin gang	140
+金刚镇	jin gang zhen	139
+金井	jin jing	110
+金井镇	jin jing zhen	109
+金州	jin zhou	11
+金州大道	jin zhou da dao	10
+靖港	jing gang	94
+靖港镇	jing gang zhen	93
+韭菜园	jiu cai yuan	26
+橘子洲	ju zi zhou	269
+橘子洲大桥	ju zi zhou da qiao	265
+橘子洲头	ju zi zhou tou	264
+橘子洲尾	ju zi zhou wei	263
+开福区	kai fu qu	270
+开福寺	kai fu si	47
+开慧	kai hui	243
+开慧乡	kai hui xiang	1
+捞刀河	lao dao he	250
+捞刀河镇	lao dao he zhen	161
+劳动广场	lao dong guang chang	248
+雷峰	lei feng	164
+雷锋大道	lei feng da dao	6
+雷峰镇	lei feng zhen	166
+梨托	li tuo	153
+莲花	lian hua	157
+莲花镇	lian hua zhen	156
+烈士公园	lie shi gong yuan	254
+流沙河	liu sha he	177
+流沙河镇	liu sha he zhen	178
+浏阳	liu yang	278
+浏阳大道	liu yang da dao	9
+浏阳河	liu yang he	251
+浏阳河广场	liu yang he guang chang	33
+浏阳生物医药园	liu yang sheng wu yi yao yuan	188
+浏阳市	liu yang shi	283
+龙伏	long fu	199
+龙伏镇	long fu zhen	198
+隆平高科	long ping gao ke	185
+龙田	long tian	72
+麓谷	lu gu	184
+路口	lu kou	56
+路口镇	lu kou zhen	57
+马王堆	ma wang dui	239
+妙高峰	miao gao feng	262
+暮云	mu yun	158
+暮云镇	mu yun zhen	159
+南门口	nan men kou	169
+南效公园	nan xiao gong yuan	253
+宁乡	ning xiang	276
+宁乡县	ning xiang xian	280
+坪塘	ping tang	150
+坪塘镇	ping tang zhen	151
+坡子街	po zi jie	48
+普迹	pu ji	116
+普迹镇	pu ji zhen	115
+七宝山	qi bao shan	201
+七宝山乡	qi bao shan xiang	200
+桥树桥水电站	qiao shu qiao shui dian zhan	218
+桥驿	qiao yi	63
+青山铺	qing shan pu	53
+青山铺镇	qing shan pu zhen	52
+人民路	ren min lu	20
+人民路立交桥	ren min lu li jiao qiao	246
+三汊矶大桥	san cha ji da qiao	46
+三口	san kou	229
+三口乡	san kou xiang	228
+沙市	sha shi	195
+沙市镇	sha shi zhen	194
+山田	shan tian	117
+社港	she gang	197
+社港镇	she gang zhen	196
+世界之窗	shi jie zhi chuang	257
+石湾	shi wan	14
+石湾村	shi wan cun	13
+识字岭	shi zi ling	43
+双江	shuang jiang	100
+双江口	shuang jiang kou	146
+双江口镇	shuang jiang kou zhen	147
+双江乡	shuang jiang xiang	99
+四方坪	si fang ping	45
+司门口	si men kou	2
+太平桥	tai ping qiao	191
+天马大桥	tian ma da qiao	41
+天心阁	tian xin ge	260
+天心区	tian xin qu	272
+跳马	tiao ma	160
+铜管	tong guan	148
+铜管镇	tong guan zhen	149
+万家丽	wan jia li	240
+望城	wang cheng	277
+望城县	wang cheng xian	281
+望岳	wang yue	92
+望岳湖	wang yue hu	91
+沩山	wei shan	179
+文家市	wen jia shi	208
+文家市镇	wen jia shi zhen	207
+五一大道	wu yi da dao	266
+五一广场	wu yi guang chang	241
+溪江	xi jiang	132
+溪江乡	xi jiang xiang	131
+霞凝新港	xia ning xin gang	64
+湘江	xiang jiang	37
+小河	xiao he	138
+小河乡	xiao he xiang	137
+小溪河	xiao xi he	36
+晓园公园	xiao yuan gong yuan	252
+偕乐桥	xie le qiao	74
+新港	xin gang	82
+新港镇	xin gang zhen	81
+新文路步行街	xin wen lu bu xing jie	34
+星城	xing cheng	95
+星城镇	xing cheng zhen	96
+星沙	xing sha	275
+星沙大道	xing sha da dao	7
+沿溪	yan xi	202
+杨花	yang hua	212
+杨花乡	yang hua xiang	211
+杨家山	yang jia shan	247
+杨潭	yang tan	18
+杨潭村	yang tan cun	17
+银盘路	yin pan lu	24
+永安	yong an	217
+永安镇	yong an zhen	216
+永和	yong he	206
+永和镇	yong he zhen	205
+雨敞坪	yu chang ping	75
+雨花区	yu hua qu	273
+雨花亭	yu hua ting	49
+玉潭	yu tan	175
+玉潭镇	yu tan zhen	174
+岳麓大道	yue lu da dao	19
+岳麓区	yue lu qu	271
+岳麓山	yue lu shan	268
+岳麓书院	yue lu shu yuan	126
+张坊	zhang fang	136
+张坊镇	zhang fang zhen	135
+樟树园	zhang shu yuan	25
+镇头	zhen tou	193
+镇头镇	zhen tou zhen	192
+志民	zhi min	28
+志民村	zhi min cun	27
+中和	zhong he	210
+中和乡	zhong he xiang	209
+中南大学	zhong nan da xue	89
+中南大学铁道学院	zhong nan da xue tie dao xue yuan	85
+株树桥	zhu shu qiao	219
+株树桥村	zhu shu qiao cun	12
+株树桥水库	zhu shu qiao shui ku	31
+资福	zi fu	77
+祖塔	zu ta	71
+左家塘	zuo jia tang	42

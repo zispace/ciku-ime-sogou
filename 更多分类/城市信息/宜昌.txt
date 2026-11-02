@@ -1,0 +1,68 @@
+# 词库名称: 宜昌
+# 词库分类: 湖北
+# 词库描述: 宜昌
+# 词条样例: 夷陵中学、葛州坝旅游学、湖北三峡职业技术学院、宜昌市博智文化学校
+# 解析词数: 61
+# 解析异常: 0
+
+葛州坝旅游学	ge zhou ba lv you xue	61
+湖北航天工业学校	hu bei hang tian gong ye xue xiao	60
+湖北三峡科技学校	hu bei san xia ke ji xue xiao	59
+湖北三峡职业技术学院	hu bei san xia zhi ye ji shu xue yuan	58
+湖北省宜昌市葛洲坝旅游学校	hu bei sheng yi chang shi ge zhou ba lv you xue xiao	57
+湖北省宜昌市交通学校	hu bei sheng yi chang shi jiao tong xue xiao	56
+三峡大学	san xia da xue	55
+三峡电力职业学院	san xia dian li zhi ye xue yuan	54
+宜昌城建学校	yi chang cheng jian xue xiao	51
+宜昌城市职业学院	yi chang cheng shi zhi ye xue yuan	50
+宜昌旅游学校	yi chang lv you xue xiao	49
+宜昌青苹果艺术学校	yi chang qing ping guo yi shu xue xiao	48
+宜昌市八中	yi chang shi ba zhong	47
+宜昌市博文国际学校	yi chang shi bo wen guo ji xue xiao	46
+宜昌市博智文化学校	yi chang shi bo zhi wen hua xue xiao	45
+宜昌市财贸学校	yi chang shi cai mao xue xiao	44
+宜昌市第一技工学校	yi chang shi di yi ji gong xue xiao	43
+宜昌市点军英杰外国语学校	yi chang shi dian jun ying jie wai guo yu xue xiao	42
+宜昌市电子信息技术学校	yi chang shi dian zi xin xi ji shu xue xiao	41
+宜昌市二十二中	yi chang shi er shi er zhong	40
+宜昌市二十三中	yi chang shi er shi san zhong	39
+宜昌市二十四中	yi chang shi er shi si zhong	38
+宜昌市二十五中	yi chang shi er shi wu zhong	37
+宜昌市二十一中	yi chang shi er shi yi zhong	36
+宜昌市二十中	yi chang shi er shi zhong	35
+宜昌市二中	yi chang shi er zhong	34
+宜昌市高级技工学校	yi chang shi gao ji ji gong xue xiao	33
+宜昌市高苑学校	yi chang shi gao yuan xue xiao	32
+宜昌市工业技校	yi chang shi gong ye ji xiao	31
+宜昌市工业学校	yi chang shi gong ye xue xiao	30
+宜昌市广播电视大学	yi chang shi guang bo dian shi da xue	29
+宜昌市机电工程学校	yi chang shi ji dian gong cheng xue xiao	28
+宜昌市机电技工学校	yi chang shi ji dian ji gong xue xiao	27
+宜昌市金东方学校	yi chang shi jin dong fang xue xiao	26
+宜昌市九中	yi chang shi jiu zhong	25
+宜昌市林业学校	yi chang shi lin ye xue xiao	24
+宜昌市六中	yi chang shi liu zhong	23
+宜昌市农业学校	yi chang shi nong ye xue xiao	22
+宜昌市七中	yi chang shi qi zhong	21
+宜昌市潜能拓展学校	yi chang shi qian neng tuo zhan xue xiao	20
+宜昌市青华中等职业技术学校	yi chang shi qing hua zhong deng zhi ye ji shu xue xiao	19
+宜昌市三峡高级技工学校	yi chang shi san xia gao ji ji gong xue xiao	18
+宜昌市三峡体育舞蹈学校	yi chang shi san xia ti yu wu dao xue xiao	17
+宜昌市三中	yi chang shi san zhong	16
+宜昌市商业学校	yi chang shi shang ye xue xiao	15
+宜昌市十六中	yi chang shi shi liu zhong	14
+宜昌市十三中	yi chang shi shi san zhong	13
+宜昌市十四中	yi chang shi shi si zhong	12
+宜昌市十五中	yi chang shi shi wu zhong	11
+宜昌市十一中	yi chang shi shi yi zhong	10
+宜昌市十中	yi chang shi shi zhong	9
+宜昌市水电学校	yi chang shi shui dian xue xiao	8
+宜昌市水利电力学校	yi chang shi shui li dian li xue xiao	7
+宜昌市四中	yi chang shi si zhong	6
+宜昌市特殊教育学校	yi chang shi te shu jiao yu xue xiao	5
+宜昌市体育运动学校	yi chang shi ti yu yun dong xue xiao	4
+宜昌市卫生学校	yi chang shi wei sheng xue xiao	3
+宜昌市五中	yi chang shi wu zhong	2
+宜昌市一中	yi chang shi yi zhong	1
+夷陵区职教中心	yi ling qu zhi jiao zhong xin	53
+夷陵中学	yi ling zhong xue	52

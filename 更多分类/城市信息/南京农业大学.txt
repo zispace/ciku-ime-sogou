@@ -1,0 +1,162 @@
+# 词库名称: 南京农业大学
+# 词库分类: 江苏
+# 词库描述: 南京农业大学相关词汇，希望大家用的时候方便开心，有补充词汇的请告诉我，电子邮件：wugang0677@163.com，qq:20308272,谢谢！
+# 词条样例: 钟山花园城、牌坊、食品楼、生态学、园林
+# 解析词数: 155
+# 解析异常: 0
+
+巴蜀酒家	ba shu jiu jia	5
+北大门	bei da men	127
+北苑	bei yuan	123
+北苑路	bei yuan lu	89
+北苑食堂	bei yuan shi tang	108
+材料成形及控制工程	cai liao cheng xing ji kong zhi gong cheng	30
+草业科学	cao ye ke xue	68
+长发拖鞋	chang fa tuo xie	19
+成教院	cheng jiao yuan	136
+大活	da huo	86
+电子商务	dian zi shang wu	56
+电子信息科学与技术	dian zi xin xi ke xue yu ji shu	35
+动科院	dong ke yuan	147
+动物科学	dong wu ke xue	69
+动物药学	dong wu yao xue	65
+动物医学	dong wu yi xue	66
+动医院	dong yi yuan	146
+二号门	er hao men	124
+二食堂	er shi tang	110
+法学	fa xue	46
+刚哥	gang ge	23
+工程管理	gong cheng guan li	29
+公共事业管理	gong gong shi ye guan li	44
+公管院	gong guan yuan	144
+工商管理	gong shang guan li	55
+工学院	gong xue yuan	140
+工业工程	gong ye gong cheng	34
+工业设计交通运输	gong ye she ji jiao tong yun shu	36
+管恒禄	guan heng lu	24
+国际经济与贸易	guo ji jing ji yu mao yi	61
+后勤集团	hou qin ji tuan	21
+胡记	hu ji	10
+环境工程	huan jing gong cheng	75
+环境科学	huan jing ke xue	74
+计算机科学与技术	ji suan ji ke xue yu ji shu	40
+机械设计制造及其自动化	ji xie she ji zhi zao ji qi zi dong hua	38
+兼友	jian you	7
+教四楼	jiao si lou	114
+教学楼	jiao xue lou	106
+金陵路	jin ling lu	91
+金陵研究院	jin ling yan jiu yuan	100
+金融学	jin rong xue	60
+经管院	jing guan yuan	145
+科技楼	ke ji lou	102
+会计学	kuai ji xue	58
+劳动与社会保障	lao dong yu she hui bao zhang	51
+老伙	lao huo	85
+老团委	lao tuan wei	112
+理工大	li gong da	1
+理学院	li xue yuan	143
+楼管	lou guan	20
+路边摊	lu bian tan	82
+旅游管理	lv you guan li	45
+美创源	mei chuang yuan	8
+南大门	nan da men	126
+南京理工大学	nan jing li gong da xue	3
+南京农业大学	nan jing nong ye da xue	155
+南理工	nan li gong	2
+南农	nan nong	153
+南农大	nan nong da	154
+南农烧鸡	nan nong shao ji	12
+南农试验田	nan nong shi yan tian	152
+南苑	nan yuan	122
+南苑路	nan yuan lu	92
+农博馆	nong bo guan	104
+农村区域发展	nong cun qu yu fa zhan	80
+农林经济管理	nong lin jing ji guan li	59
+农学	nong xue	81
+农学院	nong xue yuan	151
+农业电气化与自动化	nong ye dian qi hua yu zi dong hua	32
+农业机械化及自动化	nong ye ji xie hua ji zi dong hua	37
+农业资源与环境	nong ye zi yuan yu huan jing	76
+牌坊	pai fang	105
+浦口校区	pu kou xiao qu	134
+情人坡	qing ren po	84
+人力资源管理	ren li zi yuan guan li	50
+人文院	ren wen yuan	142
+日语	ri yu	42
+三号门	san hao men	125
+三食堂	san shi tang	109
+社会学	she hui xue	47
+设施农业与科学	she shi nong ye yu ke xue	70
+生科楼	sheng ke lou	116
+生科院	sheng ke yuan	139
+生态学	sheng tai xue	77
+生物工程	sheng wu gong cheng	63
+生物技术	sheng wu ji shu	26
+生物科学	sheng wu ke xue	27
+生物学基地班	sheng wu xue ji di ban	28
+圣雅地戈	sheng ya di ge	6
+市场营销	shi chang ying xiao	57
+十二舍广场	shi er she guang chang	87
+十佳歌手	shi jia ge shou	13
+食品科学与工程	shi pin ke xue yu gong cheng	64
+食品楼	shi pin lou	103
+食品院	shi pin yuan	141
+食品质量与安全	shi pin zhi liang yu an quan	62
+实验楼	shi yan lou	118
+蜀香	shu xiang	4
+水产养殖学	shui chan yang zhi xue	67
+水榭	shui xie	97
+苏果	su guo	128
+桃李廊	tao li lang	107
+提增	ti zeng	14
+童卫路	tong wei lu	130
+土地资源管理	tu di zi yuan guan li	54
+图书馆	tu shu guan	120
+团委绿岛	tuan wei lv dao	15
+外语院	wai yu yuan	137
+网络工程	wang luo gong cheng	39
+卫岗	wei gang	133
+文化广场	wen hua guang chang	83
+文化艺术节	wen hua yi shu jie	17
+武林	wu lin	98
+物流工程专业	wu liu gong cheng zhuan ye	33
+西部面馆	xi bu mian guan	9
+孝陵卫	xiao ling wei	131
+小树林	xiao shu lin	95
+小卫街	xiao wei jie	132
+校医院	xiao yi yuan	113
+校友山	xiao you shan	96
+信息管理与信息系统	xin xi guan li yu xin xi xi tong	41
+信息与计算科学	xin xi yu ji suan ke xue	49
+信息院	xin xi yuan	138
+行政管理	xing zheng guan li	52
+行政楼	xing zheng lou	115
+学生之家	xue sheng zhi jia	16
+研究生院	yan jiu sheng yuan	135
+逸夫楼	yi fu lou	117
+一食堂	yi shi tang	111
+应用化学	ying yong hua xue	48
+英语	ying yu	43
+裕光楼	yu guang lou	99
+玉兰路	yu lan lu	93
+园林	yuan lin	72
+院系杯	yuan xi bei	18
+园艺	yuan yi	73
+园艺院	yuan yi yuan	148
+源源水饺	yuan yuan shui jiao	11
+赵哥	zhao ge	22
+郑小波	zheng xiao bo	25
+植保楼	zhi bao lou	101
+植保院	zhi bao yuan	150
+植物保护	zhi wu bao hu	78
+钟山花园城	zhong shan hua yuan cheng	129
+钟山路	zhong shan lu	88
+中央路	zhong yang lu	90
+中药学	zhong yao xue	71
+种子科学与工程	zhong zi ke xue yu gong cheng	79
+主楼	zhu lou	121
+自动化	zi dong hua	31
+资环院	zi huan yuan	149
+资源环境与城乡规划	zi yuan huan jing yu cheng xiang gui hua	53
+紫竹路	zi zhu lu	94
+综合楼	zong he lou	119

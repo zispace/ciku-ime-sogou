@@ -1,0 +1,250 @@
+# 词库名称: 南京炮兵学院（南炮）词库
+# 词库分类: 江苏
+# 词库描述: 南炮人名，地名及其它常用词
+# 词条样例: 鱼府、南大门、炮场、吴翔、千禧鹤
+# 解析词数: 243
+# 解析异常: 0
+
+北操场	bei cao chang	191
+北大门	bei da men	237
+彩蝶轩	cai die xuan	195
+曾韬	ceng tao	124
+陈亮	chen liang	92
+陈旺	chen wang	146
+陈昕亮	chen xin liang	98
+陈旭	chen xu	53
+陈兆阳	chen zhao yang	165
+陈峥	chen zheng	154
+储文杰	chu wen jie	66
+崔翔	cui xiang	175
+大礼堂	da li tang	231
+党超	dang chao	134
+邓俊杰	deng jun jie	54
+邓睿	deng rui	50
+邓怡丰	deng yi feng	152
+邓振东	deng zhen dong	122
+地方生	di fang sheng	241
+丁峰	ding feng	4
+董霖	dong lin	95
+杜淼	du miao	45
+范栋	fan dong	88
+范玉森	fan yu sen	111
+冯福	feng fu	187
+冯强	feng qiang	63
+高鑫凯	gao xin kai	37
+工程示范场	gong cheng shi fan chang	234
+宫殿为	gong dian wei	67
+顾冰	gu bing	80
+顾唐俊	gu tang jun	153
+顾晓杰	gu xiao jie	78
+国防生	guo fang sheng	196
+郭峰	guo feng	141
+郭江勇	guo jiang yong	43
+韩颖荇	han ying xing	112
+号楼	hao lou	228
+郝亚雄	hao ya xiong	14
+何杰	he jie	178
+红肩章	hong jian zhang	199
+侯超	hou chao	48
+侯翼寅	hou yi yin	100
+胡赞浩	hu zan hao	127
+胡志平	hu zhi ping	31
+华翔龙	hua xiang long	129
+华章	hua zhang	226
+黄超	huang chao	93
+基础部	ji chu bu	223
+贾笠	jia li	174
+蒋斌	jiang bin	62
+蒋建平	jiang jian ping	21
+姜庆磊	jiang qing lei	18
+蒋洋	jiang yang	27
+蒋永岗	jiang yong gang	106
+焦冠华	jiao guan hua	44
+金鑫	jin xin	160
+句容	ju rong	205
+赖夏欢	lai xia huan	157
+李冲	li chong	113
+李聪	li cong	17
+李恩泽	li en ze	156
+李海贵	li hai gui	75
+李杰	li jie	71
+李锴	li kai	22
+李科	li ke	60
+李龙	li long	84
+李鹏	li peng	177
+李权毅	li quan yi	58
+李伟	li wei	3
+李文龙	li wen long	151
+李延锟	li yan kun	87
+李哲	li zhe	39
+李宙洋	li zhou yang	40
+李子天	li zi tian	176
+连心桥	lian xin qiao	232
+梁金朝	liang jin chao	46
+梁津铖	liang jin cheng	137
+梁烨珑	liang ye long	125
+林峰	lin feng	182
+林强	lin qiang	8
+林巧凯	lin qiao kai	164
+刘承	liu cheng	166
+刘继耀	liu ji yao	35
+刘建麟	liu jian lin	11
+刘帅	liu shuai	79
+刘通	liu tong	171
+刘文斌	liu wen bin	19
+刘夏明	liu xia ming	12
+刘英华	liu ying hua	25
+龙须沟	long xu gou	189
+路慧峰	lu hui feng	123
+吕佳瞳	lv jia tong	117
+马杰	ma jie	41
+马军	ma jun	20
+麦克斯	mai ke si	194
+孟繁浩	meng fan hao	155
+孟盟	meng meng	135
+孟夏	meng xia	161
+孟宪伟	meng xian wei	2
+苗端阳	miao duan yang	138
+母云龙	mu yun long	108
+南操场	nan cao chang	192
+南大门	nan da men	238
+南炮	nan pao	243
+内训生	nei xun sheng	197
+倪剑彪	ni jian biao	168
+宁阳	ning yang	26
+炮场	pao chang	235
+炮营	pao ying	233
+炮院	pao yuan	242
+炮缘	pao yuan	200
+炮指系	pao zhi xi	222
+亓鹏飞	qi peng fei	28
+千禧鹤	qian xi he	225
+乔健	qiao jian	82
+全正	quan zheng	51
+任鹏	ren peng	64
+三十队	san shi dui	210
+商磊	shang lei	57
+申坚定	shen jian ding	149
+沈杰	shen jie	5
+沈玉聪	shen yu cong	184
+施博然	shi bo ran	13
+十二系	shi er xi	220
+石鹏	shi peng	68
+施颂超	shi song chao	119
+十一系	shi yi xi	221
+四十八队	si shi ba dui	211
+四十队	si shi dui	219
+四十二队	si shi er dui	215
+四十九队	si shi jiu dui	209
+四十六队	si shi liu dui	218
+四十七队	si shi qi dui	212
+四十三队	si shi san dui	214
+四十四队	si shi si dui	213
+四十五队	si shi wu dui	217
+四十一队	si shi yi dui	216
+宋斌	song bin	15
+宋文行	song wen hang	9
+隋荣海	sui rong hai	150
+孙光远	sun guang yuan	10
+孙久杰	sun jiu jie	76
+孙恺	sun kai	55
+孙立	sun li	42
+孙正阳	sun zheng yang	36
+汤山	tang shan	208
+唐维	tang wei	109
+陶化元	tao hua yuan	139
+外婆烧	wai po shao	239
+王成财	wang cheng cai	89
+王帝	wang di	172
+王海龙	wang hai long	38
+王浩亮	wang hao liang	144
+王华龙	wang hua long	73
+王季鹏	wang ji peng	34
+王金龙	wang jin long	90
+王骏	wang jun	1
+王凯	wang kai	181
+王利欣	wang li xin	16
+王伟	wang wei	32
+王文理	wang wen li	86
+王小波	wang xiao bo	72
+王兴鹏	wang xing peng	103
+王暄	wang xuan	23
+韦昌昇	wei chang sheng	163
+魏鲁	wei lu	136
+卫生队	wei sheng dui	227
+魏勇闯	wei yong chuang	61
+文服	wen fu	190
+文化服务中心	wen hua fu wu zhong xin	193
+吴鉴	wu jian	131
+吴健	wu jian	96
+吴翔	wu xiang	229
+吴鑫诚	wu xin cheng	130
+五一二	wu yi er	188
+西马路	xi ma lu	202
+席沛钊	xi pei zhao	30
+小礼堂	xiao li tang	230
+小西门	xiao xi men	236
+谢尚友	xie shang you	91
+辛坤	xin kun	74
+新天园	xin tian yuan	224
+徐奥	xu ao	52
+薛峰	xue feng	167
+严明志	yan ming zhi	120
+闫庆天	yan qing tian	114
+颜忻烨	yan xin ye	24
+颜扬滨	yan yang bin	173
+杨聪	yang cong	180
+杨飞	yang fei	56
+杨康	yang kang	94
+杨梦思	yang meng si	83
+杨士波	yang shi bo	77
+杨洋	yang yang	65
+杨勇	yang yong	49
+阳峥	yang zheng	70
+姚仁文	yao ren wen	186
+姚玩明	yao wan ming	33
+映霞湖	ying xia hu	201
+英语角	ying yu jiao	198
+于晨	yu chen	133
+于春明	yu chun ming	143
+鱼府	yu fu	240
+宇蛟	yu jiao	206
+宇蛟网吧	yu jiao wang ba	207
+于文昌	yu wen chang	101
+于占杰	yu zhan jie	140
+袁德伟	yuan de wei	128
+翟乃一	zhai nai yi	170
+湛朝韬	zhan chao tao	162
+章骜	zhang ao	158
+张宝华	zhang bao hua	169
+张超	zhang chao	99
+张朝阳	zhang chao yang	179
+张辉	zhang hui	59
+张吉庆	zhang ji qing	159
+张杰	zhang jie	142
+张井加	zhang jing jia	102
+张俊生	zhang jun sheng	110
+张岚弈	zhang lan yi	185
+张磊	zhang lei	107
+张龙年	zhang long nian	105
+张明哲	zhang ming zhe	118
+张朋	zhang peng	47
+张腾	zhang teng	7
+张泽	zhang ze	132
+赵敏强	zhao min qiang	97
+赵石磊	zhao shi lei	145
+赵王强	zhao wang qiang	85
+赵萧航	zhao xiao hang	116
+赵震	zhao zhen	69
+中北	zhong bei	204
+中北学院	zhong bei xue yuan	203
+周成东	zhou cheng dong	6
+周冲	zhou chong	81
+周珏翔	zhou jue xiang	29
+周前程	zhou qian cheng	121
+周术	zhou shu	148
+周泽宇	zhou ze yu	183
+朱明海	zhu ming hai	104
+祝其科	zhu qi ke	126
+朱伟	zhu wei	115
+左六强	zuo liu qiang	147

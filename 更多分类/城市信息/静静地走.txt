@@ -1,0 +1,153 @@
+# 词库名称: 静静地走
+# 词库分类: 单位机构名
+# 词库描述: 公司人名
+# 词条样例: 马晓姗、梁宁、任芬、薛晓阳、洪璐、刘丹
+# 解析词数: 146
+# 解析异常: 0
+
+白义峰	bai yi feng	2
+包凤	bao feng	12
+蔡庄强	cai zhuang qiang	5
+曹华	cao hua	61
+曹开明	cao kai ming	110
+柴莉	chai li	92
+陈春瑾	chen chun jin	97
+陈非	chen fei	105
+陈凤娥	chen feng e	72
+陈洁	chen jie	128
+陈文静	chen wen jing	127
+答波	da bo	51
+邓争辉	deng zheng hui	33
+符强	fu qiang	42
+符兴平	fu xing ping	111
+付彦清	fu yan qing	60
+高岚	gao lan	132
+高亮	gao liang	75
+高荣贵	gao rong gui	59
+高雨卓	gao yu zhuo	124
+葛汉武	ge han wu	36
+顾立华	gu li hua	30
+韩聪莉	han cong li	86
+韩雪飞	han xue fei	113
+韩阳	han yang	114
+和莉莉	he li li	98
+何裕汉	he yu han	144
+洪璐	hong lu	134
+侯军忠	hou jun zhong	52
+黄川	huang chuan	25
+黄小彦	huang xiao yan	108
+惠蕾	hui lei	64
+贾立功	jia li gong	46
+姜欢庆	jiang huan qing	66
+晋晓芳	jin xiao fang	29
+金振国	jin zhen guo	71
+雷晶	lei jing	83
+李丹华	li dan hua	54
+李浩	li hao	65
+李宏江	li hong jiang	38
+李洁	li jie	96
+李娟娟	li juan juan	21
+李君	li jun	82
+李敏	li min	87
+李楠	li nan	11
+李佩	li pei	139
+李清	li qing	16
+李全明	li quan ming	112
+李帅	li shuai	6
+李卫强	li wei qiang	39
+李焱晨	li yan chen	26
+梁宁	liang ning	141
+林萌	lin meng	10
+刘波	liu bo	93
+刘丹	liu dan	131
+刘国庆	liu guo qing	50
+刘锦	liu jin	35
+刘诗璞	liu shi pu	78
+刘向磊	liu xiang lei	32
+刘晓东	liu xiao dong	4
+刘云	liu yun	130
+刘卓	liu zhuo	123
+罗锋	luo feng	47
+吕巍	lv wei	142
+马钧	ma jun	104
+马晓姗	ma xiao shan	145
+马雪艳	ma xue yan	133
+毛三龙	mao san long	8
+么訾剑	me zi jian	80
+潘毓	pan yu	137
+庞逸凡	pang yi fan	129
+綦琳	qi lin	126
+乔磊	qiao lei	44
+樵媛莉	qiao yuan li	40
+邱红	qiu hong	118
+任芬	ren fen	138
+沙固兴	sha gu xing	106
+石蕊蕊	shi rui rui	102
+宋增	song zeng	57
+苏红	su hong	18
+孙丽丽	sun li li	100
+孙铭杲	sun ming gao	1
+孙淑媛	sun shu yuan	122
+孙婷婷	sun ting ting	121
+汤东亮	tang dong liang	56
+汤冬梅	tang dong mei	15
+汤颢	tang hao	107
+王丹	wang dan	85
+王建平	wang jian ping	23
+王江维	wang jiang wei	24
+王京叶	wang jing ye	34
+王凯	wang kai	68
+王茜	wang qian	84
+王青青	wang qing qing	81
+王琼	wang qiong	45
+王小妮	wang xiao ni	13
+王永辉	wang yong hui	41
+王争峰	wang zheng feng	67
+汶文林	wen wen lin	115
+吴法	wu fa	31
+吴更戌	wu geng xu	79
+吴显岳	wu xian yue	146
+邢慧庚	xing hui geng	9
+熊石青	xiong shi qing	48
+徐芳哲	xu fang zhe	73
+徐金辉	xu jin hui	143
+薛景峰	xue jing feng	119
+薛晓阳	xue xiao yang	136
+严娅	yan ya	116
+杨波	yang bo	20
+杨程锁	yang cheng suo	49
+杨改香	yang gai xiang	95
+杨华	yang hua	140
+杨岚	yang lan	14
+杨新武	yang xin wu	37
+喻伟	yu wei	76
+元党龙	yuan dang long	19
+詹若雯	zhan ruo wen	99
+张宝杰	zhang bao jie	27
+张礴	zhang bo	55
+张陈晨	zhang chen chen	120
+张驰	zhang chi	17
+张东年	zhang dong nian	63
+张红良	zhang hong liang	103
+张娟玲	zhang juan ling	101
+张庆波	zhang qing bo	90
+张守新	zhang shou xin	135
+张术	zhang shu	62
+张文雄	zhang wen xiong	125
+张西周	zhang xi zhou	7
+张晓然	zhang xiao ran	58
+张旸	zhang yang	91
+张玉红	zhang yu hong	94
+赵怀定	zhao huai ding	88
+赵健	zhao jian	74
+赵鑫	zhao xin	69
+赵艳青	zhao yan qing	117
+折峰	zhe feng	3
+甄媛媛	zhen yuan yuan	28
+周发满	zhou fa man	22
+周海峰	zhou hai feng	53
+周继文	zhou ji wen	70
+周婕	zhou jie	89
+周凯	zhou kai	109
+周涉县	zhou she xian	77
+朱鹏飞	zhu peng fei	43

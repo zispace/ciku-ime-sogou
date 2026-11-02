@@ -1,0 +1,85 @@
+# 词库名称: 香港电影公司
+# 词库分类: 香港
+# 词库描述: 无
+# 词条样例: 志联、得利影视、电影工作室、一中电影公司、天一影片公司
+# 解析词数: 78
+# 解析异常: 0
+
+安乐影片有限公司	an le ying pian you xian gong si	26
+百分百电影制作及发行有限公司	bai fen bai dian ying zhi zuo ji fa xing you xian gong si	1
+百鸣影业有限公司	bai ming ying ye you xian gong si	30
+长城电影制片有限公司	chang cheng dian ying zhi pian you xian gong si	11
+春光映画	chun guang ying hua	70
+大成影片公司	da cheng ying pian gong si	62
+大汉影片公司	da han ying pian gong si	61
+大英外洋画片公司	da ying wai yang hua pian gong si	39
+大中华电影企业有限公司	da zhong hua dian ying qi ye you xian gong si	10
+德宝电影公司	de bao dian ying gong si	55
+得利影视	de li ying shi	72
+电影工作室	dian ying gong zuo shi	66
+东方电影	dong fang dian ying	69
+东方天地网	dong fang tian di wang	67
+东方娱乐控股有限公司	dong fang yu le kong gu you xian gong si	15
+东亚画片公司	dong ya hua pian gong si	49
+峨嵋影片公司	e mei ying pian gong si	58
+二友	er you	78
+凤凰影业公司	feng huang ying ye gong si	51
+港龙电影有限公司	gang long dian ying you xian gong si	32
+光艺制片公司	guang yi zhi pian gong si	63
+国际电影懋业有限公司	guo ji dian ying mao ye you xian gong si	19
+国泰电影制片有限公司	guo tai dian ying zhi pian you xian gong si	20
+国泰机构香港有限公司	guo tai ji gou xiang gang you xian gong si	8
+国泰机构有限公司	guo tai ji gou you xian gong si	40
+好好电影公司	hao hao dian ying gong si	59
+华联	hua lian	74
+寰亚电影有限公司	huan ya dian ying you xian gong si	37
+寰亚综艺娱乐集团有限公司	huan ya zong yi yu le ji tuan you xian gong si	6
+寰宇影片发行有限公司	huan yu ying pian fa xing you xian gong si	16
+嘉禾娱乐事业有限公司	jia he yu le shi ye you xian gong si	21
+骄阳电影有限公司	jiao yang dian ying you xian gong si	28
+金川映画股份有限公司	jin chuan ying hua gu fen you xian gong si	12
+金都影业公司	jin du ying ye gong si	52
+金公主娱乐事业有限公司	jin gong zhu yu le shi ye you xian gong si	9
+丽儿影片公司	li er ying pian gong si	48
+联华影业公司	lian hua ying ye gong si	53
+岭光影业公司	ling guang ying ye gong si	57
+龙马影业公司	long ma ying ye gong si	44
+满天红映画公司	man tian hong ying hua gong si	42
+美亚电影制作有限公司	mei ya dian ying zhi zuo you xian gong si	13
+梦成电影娱乐海外有限公司	meng cheng dian ying yu le hai wai you xian gong si	7
+民新影片公司	min xin ying pian gong si	50
+名威影业	ming wei ying ye	71
+南雁	nan yan	77
+南洋影片公司	nan yang ying pian gong si	47
+年代有限公司	nian dai you xian gong si	56
+山联	shan lian	75
+邵氏父子有限公司	shao shi fu zi you xian gong si	29
+邵氏兄弟香港有限公司	shao shi xiong di xiang gang you xian gong si	4
+思远影业有限公司	si yuan ying ye you xian gong si	36
+天幕电影制作有限公司	tian mu dian ying zhi zuo you xian gong si	17
+天下电影制作有限公司	tian xia dian ying zhi zuo you xian gong si	18
+天一影片公司	tian yi ying pian gong si	60
+天映娱乐有限公司	tian ying yu le you xian gong si	38
+香港富艺电影制片有限公司	xiang gang fu yi dian ying zhi pian you xian gong si	2
+新华影业公司	xin hua ying ye gong si	54
+新联	xin lian	73
+新新影片公司	xin xin ying pian gong si	46
+新艺城影业有限公司	xin yi cheng ying ye you xian gong si	23
+星皓娱乐有限公司	xing hao yu le you xian gong si	35
+亚洲影业公司	ya zhou ying ye gong si	45
+一百年电影有限公司	yi bai nian dian ying you xian gong si	25
+一中电影公司	yi zhong dian ying gong si	65
+银都机构	yin du ji gou	68
+银河映像香港有限公司	yin he ying xiang xiang gang you xian gong si	3
+英皇电影香港有限公司	ying huang dian ying xiang gang you xian gong si	5
+映艺娱乐有限公司	ying yi yu le you xian gong si	34
+永华仙鹤港联公司	yong hua xian he gang lian gong si	33
+永盛娱乐制作有限公司	yong sheng yu le zhi zuo you xian gong si	14
+泽东制作有限公司	ze dong zhi zuo you xian gong si	31
+志联	zhi lian	76
+中大电影创作室	zhong da dian ying chuang zuo shi	43
+中国星集团有限公司	zhong guo xing ji tuan you xian gong si	24
+中华声默影片公司	zhong hua sheng mo ying pian gong si	41
+中华影戏公司	zhong hua ying xi gong si	64
+中联电影企业有限公司	zhong lian dian ying qi ye you xian gong si	22
+最佳拍挡有限公司	zui jia pai dang you xian gong si	27

@@ -1,0 +1,63 @@
+# 词库名称: 长阳的地名
+# 词库分类: 湖北
+# 词库描述: 长阳的地名
+# 词条样例: 招来河、当阳、枝江、秭归、远安
+# 解析词数: 56
+# 解析异常: 0
+
+碑坳	bei ao	30
+长阳土家族自治县	chang yang tu jia zu zi zhi xian	43
+大块田	da kuai tian	5
+当阳	dang yang	49
+段家屋场	duan jia wu chang	42
+干柴岭	gan chai ling	17
+各井	ge jing	10
+郭家坳	guo jia ao	39
+河湾	he wan	25
+回龙坳	hui long ao	34
+九猪坳	jiu zhu ao	6
+李家坪	li jia ping	2
+连宗	lian zong	9
+马吉坡	ma ji po	18
+茅坪	mao ping	4
+磨子庄	mo zi zhuang	3
+上王家坪	shang wang jia ping	11
+石板溪	shi ban xi	52
+双古墓	shuang gu mu	12
+锁凤湾	suo feng wan	1
+太平街	tai ping jie	15
+桃源湾	tao yuan wan	29
+涂家岭	tu jia ling	13
+瓦屋场	wa wu chang	36
+王府山	wang fu shan	41
+王家坝	wang jia ba	37
+桅杆坪	wei gan ping	31
+文家湾	wen jia wan	20
+温泉山庄	wen quan shan zhuang	27
+五峰土家族自治县	wu feng tu jia zu zi zhi xian	44
+伍号	wu hao	40
+下火石趟	xia huo shi tang	14
+下马池	xia ma chi	22
+硝洞坡	xiao dong po	38
+小龙坪	xiao long ping	35
+兴山	xing shan	45
+盐池	yan chi	28
+岩松坪	yan song ping	54
+岩湾	yan wan	33
+岩下湾	yan xia wan	21
+杨桥	yang qiao	19
+宜昌	yi chang	51
+宜都	yi dou	50
+渔坪	yu ping	24
+渔峡口	yu xia kou	56
+远安	yuan an	46
+张家坳	zhang jia ao	23
+赵家湾	zhao jia wan	32
+招来河	zhao lai he	53
+纸坊头	zhi fang tou	8
+枝江	zhi jiang	48
+枝柘坪	zhi zhe ping	55
+中坪	zhong ping	7
+竹园荒	zhu yuan huang	16
+转马池	zhuan ma chi	26
+秭归	zi gui	47

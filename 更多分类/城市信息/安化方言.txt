@@ -1,0 +1,77 @@
+# 词库名称: 安化方言
+# 词库分类: 湖南
+# 词库描述: 安化话，不是安化的估计是看不懂的。
+# 词条样例: 砹坨、打跑脚、嚜黑、漆婆子
+# 解析词数: 70
+# 解析异常: 0
+
+啊嚯声	a huo sheng	51
+砹辽古	ai liao gu	65
+砹坨	ai tuo	66
+耙淡	ba dan	15
+坝缸	ba gang	8
+搬翘	ban qiao	1
+半夜西	ban ye xi	44
+不聊撇	bu liao pie	41
+踩一脚	cai yi jiao	11
+逞眼闭	cheng yan bi	52
+出室	chu shi	21
+打发塞	da fa sai	50
+打混球	da hun qiu	64
+打跑脚	da pao jiao	61
+打泡裘	da pao qiu	9
+带厌	dai yan	5
+滴把滴	di ba di	20
+对啵接吻	dui bo jie wen	38
+恩妈	en ma	48
+恩妈子	en ma zi	47
+肺红	fei hong	35
+肥溜更	fei liu geng	59
+噶屎噶尿	ga shi ga niao	27
+苷子埂	gan zi geng	7
+古滴	gu di	10
+挂山	gua shan	12
+滚哦	gun o	2
+何里	he li	30
+浃湿	jia shi	3
+僵得疼	jiang de teng	63
+桨桂	jiang gui	33
+交干	jiao gan	4
+解手	jie shou	22
+净黄	jing huang	36
+困出克	kun chu ke	49
+困告	kun gao	53
+来刹哒	lai sha da	62
+朗稀	lang xi	19
+魉把戏	liang ba xi	45
+茅寺	mao si	26
+嚜黑	me hei	70
+嚜神	me shen	69
+妹几	mei ji	32
+闷子	men zi	57
+猛含	meng han	14
+哪系系	na xi xi	31
+嬲卵谈	niao luan tan	54
+嬲呸	niao pei	23
+嬲噻	niao sai	43
+盘噶子	pan ga zi	55
+乓丑	pang chou	34
+漆婆子	qi po zi	60
+恰亏	qia kui	24
+沁甜	qin tian	17
+裘裤	qiu ku	25
+耍把子	shua ba zi	56
+硕地	shuo di	42
+堂客们	tang ke men	46
+土丝根	tu si gen	58
+陀吧子味	tuo ba zi wei	6
+哇苦	wa ku	16
+下旮腋窝	xia ga ye wo	37
+鲜含	xian han	13
+一崩了潜	yi beng le qian	39
+移噶滴	yi ga di	40
+移搞	yi gao	18
+一化	yi hua	29
+意篓	yi lou	28
+银毫子	yin hao zi	67
+银阔子	yin kuo zi	68

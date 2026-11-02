@@ -1,0 +1,102 @@
+# 词库名称: 泗县土话
+# 词库分类: 安徽
+# 词库描述: 补充中不完全，有新的请发到至liangxin7557@gmail.com
+# 词条样例: 犯嫌、捣肚子、肘开、俺都庆让你纂、馊眍
+# 解析词数: 95
+# 解析异常: 0
+
+俺都庆让你纂	an dou qing rang ni zuan	82
+半截老勒	ban jie lao le	70
+不出奇	bu chu qi	25
+不上道	bu shang dao	20
+藏蒙蒙	cang meng meng	61
+碜牙	chen ya	9
+床饭	chuang fan	89
+戳笑话	chuo xiao hua	64
+辞鱼	ci yu	1
+打邓	da deng	73
+打平伙	da ping huo	78
+大秫秫	da shu shu	44
+当央子	dang yang zi	91
+捣肚子	dao du zi	88
+到多	dao duo	75
+滴点	di dian	7
+叮车	ding che	92
+多耗一点	duo hao yi dian	53
+多晚子	duo wan zi	95
+二百五	er bai wu	21
+犯嫌	fan xian	90
+该的	gai de	93
+胳膊柱子	ge bo zhu zi	32
+胳腿拜	ge tui bai	33
+咕咕出出	gu gu chu chu	63
+褂头子	gua tou zi	37
+褂子	gua zi	38
+关星星	guan xing xing	40
+锅屋	guo wu	50
+黑唬	hei hu	62
+侯动	hou dong	74
+胡了半嚓	hu le ban cha	6
+犟劲头	jiang jin tou	19
+将强	jiang qiang	58
+犟嘴	jiang zui	59
+焦壳	jiao ke	81
+解了	jie le	47
+解了猴	jie le hou	46
+觉扎车	jue zha che	29
+咖跌倒	ka die dao	54
+砍空	kan kong	55
+坷廊	ke lang	30
+颗头着	ke tou zhe	77
+坑死	keng si	4
+快点个	kuai dian ge	94
+癞鼓子	lai gu zi	42
+癞猴子	lai hou zi	41
+捞不倒	lao bu dao	71
+涝害	lao hai	87
+老马嘛	lao ma ma	14
+老头子	lao tou zi	15
+两根巾	liang gen jin	36
+留细	liu xi	84
+六叶子	liu ye zi	12
+马赞	ma zan	57
+麻咱子	ma zan zi	76
+末末了	mo mo liao	72
+拿急	na ji	56
+宁嘎嘎	ning ga ga	79
+弄虎了	nong hu le	86
+炮冲的	pao chong de	5
+潎清	pi qing	2
+日烟样	ri yan yang	11
+上反子	shang fan zi	31
+烧包	shao bao	27
+烧包鬼	shao bao gui	26
+糁人	shen ren	3
+生葫头	sheng hu tou	28
+手幅子	shou fu zi	35
+手捏子	shou nie zi	34
+受罪料	shou zui liao	23
+死眼头	si yan tou	22
+馊眍	sou kou	80
+搜抠	sou kou	24
+太影	tai ying	48
+堂屋	tang wu	51
+晚黑	wan hei	67
+下湖	xia hu	66
+现世	xian shi	52
+小大哥	xiao da ge	17
+小大姐	xiao da jie	16
+小年幼	xiao nian you	18
+小秫秫	xiao shu shu	43
+牙碜	ya chen	8
+央人	yang ren	83
+洋柿子	yang shi zi	45
+意耐人	yi nai ren	10
+有年人	you nian ren	13
+月囊囊	yue nang nang	49
+造坏	zao huai	60
+早星	zao xing	68
+这弯子	zhe wan zi	69
+真三样	zhen san yang	65
+肘开	zhou kai	85
+转莲	zhuan lian	39

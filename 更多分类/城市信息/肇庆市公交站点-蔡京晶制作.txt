@@ -1,0 +1,227 @@
+# 词库名称: 肇庆市公交站点-蔡京晶制作
+# 词库分类: 广东
+# 词库描述: 肇庆市公交站点-蔡京晶制作 QQ:580648 TEL:15816814268 http://www.51-happy.cn Email:admin@520012.cn
+# 词条样例: 百花园、宝月公园、宝月公园牌坊、城东二区、城东一区
+# 解析词数: 220
+# 解析异常: 0
+
+八中	ba zhong	220
+百花园	bai hua yuan	218
+百花园小学	bai hua yuan xiao xue	217
+白沙公园	bai sha gong yuan	219
+包公祠	bao gong ci	216
+宝月公园	bao yue gong yuan	215
+宝月公园牌坊	bao yue gong yuan pai fang	214
+蓓蕾路	bei lei lu	212
+北门	bei men	213
+宾日	bin ri	211
+波海楼	bo hai lou	210
+财校	cai xiao	209
+厂排	chang pai	207
+长途车站	chang tu che zhan	208
+城东车场	cheng dong che chang	206
+城东二区	cheng dong er qu	205
+城东公园北门	cheng dong gong yuan bei men	204
+城东公园西门	cheng dong gong yuan xi men	203
+城东一区	cheng dong yi qu	202
+城建公司	cheng jian gong si	201
+崇禧塔	chong xi ta	200
+出米洞	chu mi dong	199
+出头	chu tou	198
+出头小学	chu tou xiao xue	197
+翠星路	cui xing lu	196
+大冲	da chong	195
+大柑园	da gan yuan	194
+大花坛	da hua tan	193
+大龙	da long	192
+大坪路口	da ping lu kou	191
+大田村	da tian cun	190
+大湾路口	da wan lu kou	189
+大洲	da zhou	188
+党校	dang xiao	187
+鼎湖广场	ding hu guang chang	186
+鼎湖居	ding hu ju	185
+鼎湖坑口	ding hu keng kou	184
+鼎湖区府	ding hu qu fu	183
+定江村	ding jiang cun	182
+东岗	dong gang	181
+东湖居	dong hu ju	180
+渡口码头	du kou ma tou	178
+独石	du shi	179
+端城大酒店	duan cheng da jiu dian	177
+端城工业村	duan cheng gong ye cun	176
+端州七路	duan zhou qi lu	175
+端州三路	duan zhou san lu	174
+端州中学	duan zhou zhong xue	173
+鹅仓	e cang	172
+二桂路	er gui lu	171
+二塔	er ta	170
+二塔路	er ta lu	169
+凤岗	feng gang	166
+风华公司	feng hua gong si	168
+风华路	feng hua lu	167
+凤凰镇	feng huang zhen	165
+凤凰镇路口	feng huang zhen lu kou	164
+芙蓉路	fu rong lu	163
+柑园市场	gan yuan shi chang	162
+岗边	gang bian	161
+港口	gang kou	159
+钢铁厂	gang tie chang	160
+高要口岸	gao yao kou an	158
+高要丽晶酒店	gao yao li jing jiu dian	157
+工农北路	gong nong bei lu	156
+工农南路	gong nong nan lu	155
+古塔北路	gu ta bei lu	154
+古塔中路	gu ta zhong lu	153
+龟顶山	gui ding shan	152
+桂香园	gui xiang yuan	151
+国税局	guo shui ju	150
+豪居路	hao ju lu	149
+和平东路	he ping dong lu	148
+和平西路	he ping xi lu	147
+划船学校	hua chuan xue xiao	143
+化工厂	hua gong chang	145
+华佗医院	hua tuo yi yuan	146
+化纤厂	hua xian chang	144
+黄岗	huang gang	142
+黄岗工业城	huang gang gong ye cheng	141
+黄岗市场	huang gang shi chang	140
+黄禁	huang jin	139
+黄塘花园	huang tang hua yuan	138
+火车站	huo che zhan	137
+玑东路	ji dong lu	136
+嘉田公司	jia tian gong si	135
+建设三路	jian she san lu	134
+交警鼎湖中队	jiao jing ding hu zhong dui	133
+交警星湖中队	jiao jing xing hu zhong dui	132
+交警支队	jiao jing zhi dui	131
+蕉园	jiao yuan	130
+蕉园岗	jiao yuan gang	129
+锦纶厂	jin lun chang	127
+金马陶瓷厂	jin ma tao ci chang	128
+景山岗	jing shan gang	126
+旧村	jiu cun	125
+康乐北路	kang le bei lu	124
+康乐路	kang le lu	123
+康乐市场	kang le shi chang	122
+康宁路	kang ning lu	121
+科德村	ke de cun	120
+科技学校新校区	ke ji xue xiao xin xiao qu	119
+口岸码头	kou an ma tou	118
+兰龙至岭塘村	lan long zhi ling tang cun	117
+蓝塘	lan tang	116
+蓝塘桥	lan tang qiao	115
+羚山	ling shan	114
+羚山鸡场	ling shan ji chang	113
+罗隐路口	luo yin lu kou	112
+马安镇	ma an zhen	111
+马头岗	ma tou gang	110
+梅庵路	mei an lu	109
+梅亭	mei ting	108
+民乐桥	min yue qiao	107
+明珠广场	ming zhu guang chang	106
+明珠花苑	ming zhu hua yuan	105
+明珠路	ming zhu lu	104
+睦岗	mu gang	103
+睦岗市场	mu gang shi chang	102
+睦民路	mu min lu	101
+南大街	nan da jie	100
+南兴一路	nan xing yi lu	99
+农科所	nong ke suo	98
+牌坊	pai fang	97
+啤酒厂	pi jiu chang	96
+七星花园	qi xing hua yuan	95
+七星岩北门	qi xing yan bei men	94
+七星岩西门	qi xing yan xi men	93
+前进北路	qian jin bei lu	92
+前进南路	qian jin nan lu	91
+前进中路	qian jin zhong lu	90
+桥西车场	qiao xi che chang	89
+芹田二路	qin tian er lu	88
+芹田路	qin tian lu	87
+芹田一路	qin tian yi lu	86
+青湾基	qing wan ji	85
+人民南路	ren min nan lu	84
+人民中市场	ren min zhong shi chang	83
+人民中天桥	ren min zhong tian qiao	82
+三榕水厂	san rong shui chang	81
+三圣宫	san sheng gong	80
+沙湖	sha hu	79
+沙街市场	sha jie shi chang	78
+商业大厦	shang ye da sha	77
+上游街	shang you jie	76
+上元路口	shang yuan lu kou	75
+少年宫	shao nian gong	74
+市车站	shi che zhan	67
+市电大	shi dian da	66
+市二医院	shi er yi yuan	65
+市公安局	shi gong an ju	64
+市技校	shi ji xiao	63
+石咀街	shi ju jie	72
+石牌	shi pai	71
+市皮肤病医院	shi pi fu bing yi yuan	62
+食品厂	shi pin chang	68
+石桥头	shi qiao tou	70
+市三医院	shi san yi yuan	61
+石头桥	shi tou qiao	69
+市药厂	shi yao chang	60
+市一小	shi yi xiao	59
+市医院	shi yi yuan	58
+十字路	shi zi lu	73
+水坑	shui keng	57
+水坑二	shui keng er	56
+水坑一	shui keng yi	55
+苏村	su cun	54
+泰寿人寿	tai shou ren shou	53
+塘尾	tang wei	51
+棠下	tang xia	52
+体育路	ti yu lu	50
+体育中心	ti yu zhong xin	49
+体育中心东门	ti yu zhong xin dong men	48
+体育中心南门	ti yu zhong xin nan men	47
+天宁北路	tian ning bei lu	46
+天宁南路	tian ning nan lu	45
+天宁中路	tian ning zhong lu	44
+铁路桥	tie lu qiao	43
+铁路桥下	tie lu qiao xia	42
+外坑	wai keng	41
+文峰路	wen feng lu	40
+文庙	wen miao	39
+文明路	wen ming lu	38
+文明南路	wen ming nan lu	37
+五经理	wu jing li	36
+西江船厂	xi jiang chuan chang	35
+西江二桥	xi jiang er qiao	34
+西江南路	xi jiang nan lu	33
+西江药厂	xi jiang yao chang	32
+西门	xi men	31
+下三村	xia san cun	30
+仙女湖	xian nv hu	29
+仙掌岩	xian zhang yan	28
+小湘	xiao xiang	27
+小湘水泥厂	xiao xiang shui ni chang	26
+新仓	xin cang	25
+新江一村	xin jiang yi cun	24
+新街码头	xin jie ma tou	23
+新园路	xin yuan lu	22
+星荷北	xing he bei	18
+星河北	xing he bei	21
+星荷二区	xing he er qu	17
+星河二区	xing he er qu	20
+星荷三区	xing he san qu	16
+星河三区	xing he san qu	19
+岩前	yan qian	15
+艺术馆	yi shu guan	14
+银校	yin xiao	13
+油柑顶	you gan ding	12
+友谊路	you yi lu	11
+阅江楼	yue jiang lou	10
+跃龙路	yue long lu	9
+跃龙南路	yue long nan lu	8
+跃龙桥	yue long qiao	7
+跃龙中路	yue long zhong lu	6
+肇杰鞋厂	zhao jie xie chang	5
+肇庆学院	zhao qing xue yuan	4
+肇中新校	zhao zhong xin xiao	3
+真空泵厂	zhen kong beng chang	2
+中心市场	zhong xin shi chang	1

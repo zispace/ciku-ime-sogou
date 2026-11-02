@@ -1,0 +1,86 @@
+# 词库名称: 武汉市的酒店-蔡京晶制作
+# 词库分类: 湖北
+# 词库描述: 武汉市的酒店-蔡京晶制作 QQ:580648 TEL:13886676112 Email:admin@520012.cn http://www.520012.cn
+# 词条样例: 武汉江城明珠豪生大酒店、武汉光明万丽酒店、武汉帅府车友饭店、武汉香格里拉大饭店
+# 解析词数: 79
+# 解析异常: 0
+
+滨湖大厦	bin hu da sha	27
+桂苑宾馆	gui yuan bin guan	3
+海怡锦江大酒店	hai yi jin jiang da jiu dian	35
+汉庭连锁酒店	han ting lian suo jiu dian	48
+好梦得商务酒店	hao meng de shang wu jiu dian	22
+湖北财苑大厦	hu bei cai yuan da sha	17
+湖北东湖大厦	hu bei dong hu da sha	34
+湖北就业大厦	hu bei jiu ye da sha	19
+湖北丽江饭店	hu bei li jiang fan dian	65
+湖北民航金海大酒店	hu bei min hang jin hai da jiu dian	57
+华电金融培训中心	hua dian jin rong pei xun zhong xin	54
+莫泰连锁旅店	mo tai lian suo lv dian	38
+七斗星商旅酒店	qi dou xing shang lv jiu dian	45
+如家快捷酒店	ru jia kuai jie jiu dian	50
+圣宝龙大酒店	sheng bao long da jiu dian	31
+武汉安华酒店	wu han an hua jiu dian	18
+武汉百家旅馆	wu han bai jia lv guan	13
+武汉白玫瑰大酒店	wu han bai mei gui da jiu dian	60
+武汉宝丰宾馆	wu han bao feng bin guan	39
+武汉长海大酒店	wu han chang hai da jiu dian	10
+武汉德加艺尚酒店	wu han de jia yi shang jiu dian	15
+武汉东方大酒店	wu han dong fang da jiu dian	21
+武汉东湖宾馆	wu han dong hu bin guan	14
+武汉东鑫大酒店	wu han dong xin da jiu dian	29
+武汉鄂钢大酒店	wu han e gang da jiu dian	23
+武汉高雄大酒店	wu han gao xiong da jiu dian	66
+武汉葛洲坝大酒店	wu han ge zhou ba da jiu dian	55
+武汉光明万丽酒店	wu han guang ming wan li jiu dian	62
+武汉国宾大酒店	wu han guo bin da jiu dian	58
+武汉好苑新海天大酒店	wu han hao yuan xin hai tian da jiu dian	30
+武汉洪广大酒店	wu han hong guang da jiu dian	51
+武汉弘毅大酒店	wu han hong yi da jiu dian	56
+武汉湖滨花园酒店	wu han hu bin hua yuan jiu dian	42
+武汉华美达光谷大酒店	wu han hua mei da guang gu da jiu dian	75
+武汉华美达天禄酒店	wu han hua mei da tian lu jiu dian	73
+武汉汇申大酒店	wu han hui shen da jiu dian	53
+武汉机场宾馆	wu han ji chang bin guan	11
+武汉江城明珠豪生大酒店	wu han jiang cheng ming zhu hao sheng da jiu dian	74
+武汉江汉饭店	wu han jiang han fan dian	44
+武汉金盾大酒店	wu han jin dun da jiu dian	72
+武汉锦江国际大酒店	wu han jin jiang guo ji da jiu dian	64
+武汉金三九酒店	wu han jin san jiu jiu dian	4
+武汉凯旋门华天大酒店	wu han kai xuan men hua tian da jiu dian	32
+武汉亮晶晶宾馆	wu han liang jing jing bin guan	20
+武汉珞珈山国际酒店	wu han luo jia shan guo ji jiu dian	37
+武汉纽宾凯国际酒店	wu han niu bin kai guo ji jiu dian	69
+武汉纽宾凯新航酒店	wu han niu bin kai xin hang jiu dian	41
+武汉纽宾凯新宜酒店	wu han niu bin kai xin yi jiu dian	5
+武汉欧美经典商务宾馆	wu han ou mei jing dian shang wu bin guan	43
+武汉晴川假日酒店	wu han qing chuan jia ri jiu dian	63
+武汉清江饭店	wu han qing jiang fan dian	16
+武汉瑞安城市酒店	wu han rui an cheng shi jiu dian	46
+武汉瑞安大酒店	wu han rui an da jiu dian	49
+武汉瑞雅国际酒店	wu han rui ya guo ji jiu dian	76
+武汉市东湖湖滨客舍	wu han shi dong hu hu bin ke she	1
+武汉帅府车友饭店	wu han shuai fu che you fan dian	68
+武汉帅府饭店	wu han shuai fu fan dian	61
+武汉泰华大厦	wu han tai hua da sha	59
+武汉天安假日酒店	wu han tian an jia ri jiu dian	47
+武汉天黎阳光大酒店	wu han tian li yang guang da jiu dian	12
+武汉田园商务酒店	wu han tian yuan shang wu jiu dian	52
+武汉五环宾馆	wu han wu huan bin guan	36
+武汉香格里拉大饭店	wu han xiang ge li la da fan dian	77
+武汉新华诺富特大饭店	wu han xin hua nuo fu te da fan dian	70
+武汉新龙商务酒店	wu han xin long shang wu jiu dian	28
+武汉新瑞商务酒店	wu han xin rui shang wu jiu dian	26
+武汉璇宫饭店	wu han xuan gong fan dian	79
+武汉亚洲大酒店	wu han ya zhou da jiu dian	78
+武汉扬子江饭店	wu han yang zi jiang fan dian	40
+武汉扬子江速酒店	wu han yang zi jiang su jiu dian	24
+武汉扬子江天美乐饭店	wu han yang zi jiang tian mei le fan dian	67
+武汉银丰宾馆	wu han yin feng bin guan	9
+武汉振华大厦	wu han zhen hua da sha	33
+武汉中原国际大酒店	wu han zhong yuan guo ji da jiu dian	8
+武汉中原银海大酒店	wu han zhong yuan yin hai da jiu dian	7
+武汉最佳西方禧邦可大酒店	wu han zui jia xi fang xi bang ke da jiu dian	71
+雪莲宾馆	xue lian bin guan	25
+艳阳天旅店	yan yang tian lv dian	6
+银湖宾馆	yin hu bin guan	2

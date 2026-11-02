@@ -1,0 +1,251 @@
+# 词库名称: 绍兴地名词库2
+# 词库分类: 浙江
+# 词库描述: 内容包括： 1、绍兴市区、县城（柯桥）、袍江及滨海等地的主要道路名称及街路名称； 2、上述地区的主要桥名、河名及名胜古迹名称； 3、上述地区的主要行政村名称。
+# 词条样例: 启圣路、三江路、临海路、绍三线、启圣
+# 解析词数: 244
+# 解析异常: 0
+
+安滨	an bin	90
+安滨路	an bin lu	89
+百舸	bai ge	53
+百舸路	bai ge lu	52
+百盛	bai sheng	200
+百盛街	bai sheng jie	199
+北复线	bei fu xian	130
+北街	bei jie	115
+北四	bei si	61
+北四路	bei si lu	60
+滨海	bin hai	96
+滨海大道	bin hai da dao	95
+滨中	bin zhong	71
+滨中路	bin zhong lu	70
+步行街	bu xing jie	31
+曹娥	cao e	225
+曹娥江	cao e jiang	224
+车站路	che zhan lu	23
+春华	chun hua	98
+春华路	chun hua lu	97
+笛扬	di yang	30
+笛扬路	di yang lu	29
+东复线	dong fu xian	133
+东街	dong jie	117
+二环	er huan	129
+二环北路	er huan bei lu	125
+二环东路	er huan dong lu	128
+二环南路	er huan nan lu	127
+二环西路	er huan xi lu	126
+凤林	feng lin	191
+凤林路	feng lin lu	190
+府山	fu shan	112
+府山西路	fu shan xi lu	111
+港越	gang yue	47
+港越路	gang yue lu	46
+官湖沿	guan hu yan	4
+官湖沿路	guan hu yan lu	3
+光明路	guang ming lu	124
+海南路	hai nan lu	216
+杭甬	hang yong	232
+杭甬高速	hang yong gao su	233
+和畅堂	he chang tang	144
+荷湖	he hu	234
+荷湖路	he hu lu	235
+湖东	hu dong	49
+湖东路	hu dong lu	48
+湖西	hu xi	37
+湖西路	hu xi lu	36
+湖中	hu zhong	35
+湖中路	hu zhong lu	34
+华齐	hua qi	8
+华齐路	hua qi lu	7
+华宇	hua yu	12
+华宇路	hua yu lu	11
+环城北路	huan cheng bei lu	170
+环城东路	huan cheng dong lu	173
+环城南路	huan cheng nan lu	172
+环城西路	huan cheng xi lu	171
+环山	huan shan	110
+环山路	huan shan lu	109
+汇商	hui shang	92
+汇商路	hui shang lu	91
+稽山	ji shan	149
+稽山路	ji shan lu	148
+鉴湖	jian hu	41
+鉴湖路	jian hu lu	40
+江滨	jiang bin	102
+江滨路	jiang bin lu	101
+江东	jiang dong	198
+江东路	jiang dong lu	197
+江中	jiang zhong	231
+江中路	jiang zhong lu	230
+金柯桥	jin ke qiao	39
+金柯桥大道	jin ke qiao da dao	38
+镜海	jing hai	86
+镜海大道	jing hai da dao	85
+镜湖	jing hu	108
+镜湖路	jing hu lu	107
+镜水	jing shui	57
+镜水路	jing shui lu	56
+康宁	kang ning	202
+康宁路	kang ning lu	201
+柯东	ke dong	27
+柯东路	ke dong lu	26
+柯华	ke hua	22
+柯华路	ke hua lu	21
+柯岩	ke yan	59
+柯岩大道	ke yan da dao	58
+快阁	kuai ge	175
+快阁路	kuai ge lu	174
+劳动路	lao dong lu	123
+老益	lao yi	82
+老益线	lao yi xian	81
+临海	lin hai	229
+临海路	lin hai lu	228
+鲁迅东路	lu xun dong lu	158
+鲁迅路	lu xun lu	159
+鲁迅西路	lu xun xi lu	156
+鲁迅中路	lu xun zhong lu	157
+马山路	ma shan lu	196
+明珠	ming zhu	33
+明珠路	ming zhu lu	32
+南复线	nan fu xian	132
+南街	nan jie	116
+袍渎	pao du	205
+袍渎路	pao du lu	204
+袍中	pao zhong	223
+袍中路	pao zhong lu	222
+平江	ping jiang	153
+平江路	ping jiang lu	152
+启滨	qi bin	67
+启滨路	qi bin lu	66
+启圣	qi sheng	227
+启圣路	qi sheng lu	226
+钱陶	qian tao	238
+钱陶公路	qian tao gong lu	237
+秋实	qiu shi	94
+秋实路	qiu shi lu	93
+群贤	qun xian	211
+群贤路	qun xian lu	210
+人民东路	ren min dong lu	181
+人民路	ren min lu	182
+人民西路	ren min xi lu	178
+人民中路	ren min zhong lu	180
+三江	san jiang	242
+三江路	san jiang lu	241
+三益	san yi	84
+三益线	san yi xian	83
+剡溪	shan xi	154
+剡溪路	shan xi lu	155
+山阴	shan yin	187
+山阴路	shan yin lu	186
+上大	shang da	122
+上大路	shang da lu	121
+绍三	shao san	244
+绍三公路	shao san gong lu	236
+绍三线	shao san xian	243
+胜利东路	sheng li dong lu	183
+胜利路	sheng li lu	185
+胜利西路	sheng li xi lu	184
+世纪街	shi ji jie	219
+曙光	shu guang	6
+曙光路	shu guang lu	5
+双渎	shuang du	14
+双渎路	shuang du lu	13
+双闸	shuang zha	100
+双闸路	shuang zha lu	99
+舜江	shun jiang	138
+舜江路	shun jiang lu	136
+四明	si ming	135
+四明路	si ming lu	134
+思源	si yuan	73
+思源路	si yuan lu	72
+汤公	tang gong	240
+汤公路	tang gong lu	239
+亭东	ting dong	18
+亭东路	ting dong lu	17
+投醪河	tou lao he	147
+涂山	tu shan	143
+涂山东路	tu shan dong lu	141
+涂山路	tu shan lu	142
+万商	wan shang	43
+万商路	wan shang lu	42
+旺角	wang jiao	78
+文明	wen ming	55
+文明路	wen ming lu	54
+五泄	wu xie	140
+五泄路	wu xie lu	139
+西复线	xi fu xian	131
+下大	xia da	120
+下大路	xia da lu	119
+霞西	xia xi	177
+霞西路	xia xi lu	176
+小马路	xiao ma lu	28
+萧山街	xiao shan jie	118
+小舜江	xiao shun jiang	137
+新二	xin er	65
+新二路	xin er lu	64
+新河	xin he	114
+新河弄	xin he nong	113
+新机	xin ji	75
+新机路	xin ji lu	74
+新建	xin jian	106
+新建北路	xin jian bei lu	104
+新建路	xin jian lu	105
+新建南路	xin jian nan lu	103
+兴滨	xing bin	207
+兴滨路	xing bin lu	206
+兴华	xing hua	2
+兴华路	xing hua lu	1
+兴越	xing yue	10
+兴越路	xing yue lu	9
+延安	yan an	163
+延安东路	yan an dong lu	162
+延安路	yan an lu	164
+延安西路	yan an xi lu	160
+延安中路	yan an zhong lu	161
+洋江	yang jiang	193
+洋江路	yang jiang lu	192
+耶溪	ye xi	51
+耶溪路	ye xi lu	50
+迎宾	ying bin	88
+迎宾路	ying bin lu	87
+育才	yu cai	25
+育才路	yu cai lu	24
+裕民	yu min	16
+裕民路	yu min lu	15
+育贤	yu xian	215
+育贤路	yu xian lu	214
+辕门	yuan men	146
+辕门桥	yuan men qiao	145
+越北	yue bei	77
+越北路	yue bei lu	76
+越东	yue dong	209
+越东路	yue dong lu	208
+越黄	yue huang	213
+越黄路	yue huang lu	212
+越王	yue wang	221
+越王路	yue wang lu	220
+越兴	yue xing	189
+越兴路	yue xing lu	188
+越秀	yue xiu	218
+越秀路	yue xiu lu	217
+越英	yue ying	195
+越英路	yue ying lu	194
+云东	yun dong	150
+云东路	yun dong lu	151
+云集	yun ji	45
+云集路	yun ji lu	44
+泽国	ze guo	20
+泽国路	ze guo lu	19
+征海	zheng hai	63
+征海路	zheng hai lu	62
+致远	zhi yuan	80
+致远大道	zhi yuan da dao	79
+众华	zhong hua	69
+众华路	zhong hua lu	68
+中路	zhong lu	179
+中心大道	zhong xin da dao	203
+中兴	zhong xing	169
+中兴北路	zhong xing bei lu	165
+中兴路	zhong xing lu	168
+中兴南路	zhong xing nan lu	167
+中兴中路	zhong xing zhong lu	166

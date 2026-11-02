@@ -1,0 +1,275 @@
+# 词库名称: 铁岭高中人名热词
+# 词库分类: 辽宁
+# 词库描述: 这里都是铁岭高中的同学哦，方便大家。也希望大家都来补全
+# 词条样例: 杨欢、乔奇光、毕云伟、卜大为、蔡婷
+# 解析词数: 268
+# 解析异常: 0
+
+安全卫士	an quan wei shi	263
+八中	ba zhong	261
+白扯	bai che	260
+白昊天	bai hao tian	258
+白天宇	bai tian yu	259
+半身位	ban shen wei	257
+暴风影音	bao feng ying yin	9
+鲍天一	bao tian yi	256
+毕云伟	bi yun wei	255
+卜大为	bo da wei	253
+彩虹岛	cai hong dao	250
+蔡婷	cai ting	252
+蔡薇	cai wei	251
+藏宝海湾	cang bao hai wan	249
+曹云山	cao yun shan	247
+曹允韬	cao yun tao	246
+叉叉波	cha cha bo	245
+柴河	chai he	243
+超级跑跑	chao ji pao pao	241
+超级旋风	chao ji xuan feng	242
+扯蛋	che dan	240
+车天	che tian	239
+陈海天	chen hai tian	236
+陈易飞	chen yi fei	237
+辰亦儒	chen yi ru	238
+陈竺	chen zhu	235
+迟慧	chi hui	232
+串串烧	chuan chuan shao	227
+传世	chuan shi	60
+丛放	cong fang	224
+丛淼	cong miao	223
+崔佳维	cui jia wei	218
+崔尚琳	cui shang lin	221
+崔婉	cui wan	220
+崔小婉	cui xiao wan	219
+搭理	da li	212
+大世界	da shi jie	211
+党厦	dang xia	209
+道具赛	dao ju sai	208
+邓楚凝	deng chu ning	200
+邓庆舜	deng qing shun	201
+点漂	dian piao	197
+电信线	dian xin xian	198
+丁亮	ding liang	195
+董赫文	dong he wen	194
+窦雪	dou xue	192
+段文浩	duan wen hao	189
+二高	er gao	187
+二中	er zhong	186
+范凡	fan fan	185
+凡河	fan he	184
+凡河区	fan he qu	183
+飞猪	fei zhu	156
+风车农场	feng che nong chang	151
+风刃	feng ren	152
+枫叶半岛	feng ye ban dao	150
+枫叶北	feng ye bei	149
+枫叶南	feng ye nan	148
+付湛淋	fu zhan lin	141
+高令军	gao ling jun	131
+高雅楠	gao ya nan	132
+共和国之辉	gong he guo zhi hui	127
+谷歌拼音	gu ge pin yin	123
+古云鹏	gu yun peng	122
+关隘通	guan ai tong	115
+郭超	guo chao	108
+郭春林	guo chun lin	107
+郭婧	guo jing	106
+海鸣威	hai ming wei	104
+韩紫荆	han zi jing	103
+郝曦煜	hao xi yu	98
+何昌照	he chang zhao	96
+何松	he song	95
+红色警戒	hong se jing jie	93
+洪小松	hong xiao song	92
+胡宇航	hu yu hang	91
+化身蝙蝠	hua shen bian fu	90
+幻灵师	huan ling shi	89
+黄博铮	huang bo zheng	88
+黄瀚滔	huang han tao	87
+纪星星	ji xing xing	86
+姜东朗	jiang dong lang	73
+姜浩天	jiang hao tian	72
+姜楠	jiang nan	71
+焦亚男	jiao ya nan	70
+靳先龙	jin xian long	68
+金杨	jin yang	67
+竞速赛	jing su sai	65
+酷狗	ku gou	55
+酷我	ku wo	56
+快乐农场	kuai le nong chang	53
+快乐行	kuai le xing	54
+李冠睿	li guan rui	48
+李佳丹	li jia dan	45
+李舒阳	li shu yang	52
+李铁强	li tie qiang	51
+李文静	li wen jing	50
+李小江	li xiao jiang	49
+李雪驰	li xue chi	5
+李影	li ying	47
+李择施	li ze shi	46
+梁东旭	liang dong xu	44
+猎奇士	lie qi shi	43
+林楠	lin nan	41
+林松楠	lin song nan	42
+灵格斯	ling ge si	40
+刘芳宇	liu fang yu	2
+刘方圆	liu fang yuan	3
+刘泓杨	liu hong yang	33
+刘化楠	liu hua nan	32
+刘嘉慧	liu jia hui	31
+刘明辉	liu ming hui	29
+刘娜	liu na	28
+刘淑先	liu shu xian	38
+刘天驰	liu tian chi	37
+刘望舒	liu wang shu	36
+刘笑媚	liu xiao mei	35
+刘玉晶	liu yu jing	34
+刘泽秋	liu ze qiu	39
+六中	liu zhong	30
+龙隐村	long yin cun	27
+栾俐影	luan li ying	26
+落落岛	luo luo dao	24
+罗兴开	luo xing kai	25
+吕昌昊	lv chang hao	23
+马骁	ma xiao	22
+冒险岛	mao xian dao	16
+孟方圆	meng fang yuan	21
+梦幻国度	meng huan guo du	17
+梦幻小秘	meng huan xiao mi	18
+孟宪实	meng xian shi	20
+孟寻	meng xun	265
+梦寻	meng xun	19
+魔力伞	mo li san	14
+魔邮	mo you	15
+穆伟健	mu wei jian	13
+南迪	nan di	12
+鸟笼山剿匪记	niao long shan jiao fei ji	196
+泡泡岛	pao pao dao	11
+霹雳丸	pi li wan	10
+齐潇潇	qi xiao xiao	8
+齐月	qi yue	7
+七中	qi zhong	6
+乔奇光	qiao qi guang	262
+任务管理器	ren wu guan li qi	254
+瑞星卡卡	rui xing ka ka	248
+三中	san zhong	244
+沙琪玛	sha qi ma	234
+尚网	shang wang	231
+邵竞萱	shao jing xuan	229
+邵双	shao shuang	230
+沈山杉	shen shan shan	228
+盛大富翁	sheng da fu weng	233
+石明然	shi ming ran	225
+时旭东	shi xu dong	226
+水兔	shui tu	222
+四高	si gao	217
+四中	si zhong	216
+宋佳时	song jia shi	213
+宋杨	song yang	215
+宋玉红	song yu hong	214
+苏林林	su lin lin	210
+孙傲雪	sun ao xue	207
+孙浩	sun hao	125
+孙魁凯	sun kui kai	204
+孙明哲	sun ming zhe	203
+孙楠	sun nan	124
+孙文文	sun wen wen	206
+孙晓彤	sun xiao tong	205
+太极平原	tai ji ping yuan	202
+谭森	tan sen	199
+跳跳堂	tiao tiao tang	193
+铁岭高中吧	tie ling gao zhong ba	190
+铁岭市高级中学	tie ling shi gao ji zhong xue	191
+推推侠	tui tui xia	188
+王北岳	wang bei yue	182
+网巢	wang chao	180
+汪东城	wang dong cheng	177
+王冬陆	wang dong lu	176
+王恩伯	wang en bo	174
+网际快车	wang ji kuai che	168
+王健飞	wang jian fei	167
+王健骁	wang jian xiao	166
+王坤宇	wang kun yu	162
+王阔	wang kuo	161
+王立朔	wang li shuo	160
+王瑞	wang rui	181
+王天娇	wang tian jiao	178
+网通线	wang tong xian	175
+王宇航	wang yu hang	172
+王宇楠	wang yu nan	170
+王宇霆	wang yu ting	173
+王禹滋	wang yu zi	171
+王远飞	wang yuan fei	169
+王泽宇	wang ze yu	179
+王者亮	wang zhe liang	164
+王哲正	wang zhe zheng	165
+王志爻	wang zhi yao	163
+王智勇	wang zhi yong	268
+魏平	wei ping	157
+微软拼音	wei ruan pin yin	159
+魏士峻	wei shi jun	158
+闻俊波	wen jun bo	154
+闻老师	wen lao shi	153
+闻雪	wen xue	155
+吴广哲	wu guang zhe	147
+吴畏	wu wei	146
+无忧登录	wu you deng lu	145
+五中	wu zhong	144
+吴尊	wu zun	143
+西丰	xi feng	142
+县高	xian gao	140
+闲友	xian you	139
+肖琳	xiao lin	137
+肖齐达	xiao qi da	136
+小赛车场	xiao sai che chang	138
+谢金池	xie jin chi	134
+谢挺	xie ting	135
+心随网动	xin sui wang dong	133
+兴辰	xing chen	130
+熊汝霖	xiong ru lin	129
+徐苏岑	xu su cen	128
+薛弘	xue hong	126
+炎亚伦	yan ya lun	121
+杨博文	yang bo wen	120
+杨欢	yang huan	267
+杨凯中	yang kai zhong	117
+杨阔	yang kuo	116
+杨沔锡	yang mian xi	264
+杨欣怡	yang xin yi	119
+杨悦	yang yue	118
+一高	yi gao	114
+易歌词	yi ge ci	1
+移形换影	yi xing huan ying	113
+一中	yi zhong	112
+银冈	yin gang	111
+尹晓晶	yin xiao jing	266
+银州	yin zhou	110
+银州区	yin zhou qu	109
+影斩	ying zhan	105
+优化大师	you hua da shi	102
+于省	yu sheng	101
+于滢	yu ying	100
+宇宙大帝	yu zhou da di	99
+袁鑫子	yuan xin zi	97
+岳星驰	yue xing chi	94
+张春季	zhang chun ji	85
+张春美	zhang chun mei	84
+张德玉	zhang de yu	83
+张嘉策	zhang jia ce	78
+张精	zhang jing	77
+张天一	zhang tian yi	82
+张夏为	zhang xia wei	4
+张啸	zhang xiao	81
+张雪	zhang xue	80
+张艺萌	zhang yi meng	79
+张子杨	zhang zi yang	76
+赵航	zhao hang	75
+赵昱辉	zhao yu hui	74
+郑天宇	zheng tian yu	69
+周佳荷	zhou jia he	63
+周圆	zhou yuan	64
+周正阳	zhou zheng yang	62
+祝鹤林	zhu he lin	61
+紫电狂龙	zi dian kuang long	59
+紫光拼音	zi guang pin yin	58
+吱声	zi sheng	66
+组队赛	zu dui sai	57

@@ -1,0 +1,278 @@
+# 词库名称: 中国机场名录2013
+# 词库分类: 道路交通地名
+# 词库描述: 中国机场名录2013包含270余个机场，制作仓促可能有纰漏或错误，欢迎补充指正！
+# 词条样例: 长沙黄花机场、成都双流机场、重庆江北机场、深圳宝安国际机场、西安咸阳机场
+# 解析词数: 271
+# 解析异常: 0
+
+阿克苏机场	a ke su ji chang	161
+阿勒泰机场	a le tai ji chang	138
+安吉直升机场	an ji zhi sheng ji chang	59
+安康机场	an kang ji chang	157
+安庆机场	an qing ji chang	86
+安庆天柱山机场	an qing tian zhu shan ji chang	196
+鞍山机场	an shan ji chang	117
+安顺黄果树机场	an shun huang guo shu ji chang	209
+安阳北郊机场	an yang bei jiao ji chang	51
+安阳机场	an yang ji chang	160
+澳门国际机场	ao men guo ji ji chang	189
+八五六农航站机场	ba wu liu nong hang zhan ji chang	68
+白城机场	bai cheng ji chang	66
+百色机场	bai se ji chang	122
+保山机场	bao shan ji chang	4
+保山云瑞机场	bao shan yun rui ji chang	195
+包头二里半机场	bao tou er li ban ji chang	216
+北海福城机场	bei hai fu cheng ji chang	215
+北海福成机场	bei hai fu cheng ji chang	98
+北京大溶洞机场	bei jing da rong dong ji chang	84
+北京定陵机场	bei jing ding ling ji chang	85
+北京南苑机场	bei jing nan yuan ji chang	127
+北京首都国际机场	bei jing shou du guo ji ji chang	271
+滨海东方通用直升机场	bin hai dong fang tong yong zhi sheng ji chang	81
+长春大房身机场	chang chun da fang shen ji chang	14
+长春二道河子机场	chang chun er dao he zi ji chang	75
+长春龙嘉机场	chang chun long jia ji chang	240
+常德桃花源机场	chang de tao hua yuan ji chang	210
+昌都邦达机场	chang du bang da ji chang	118
+长海大长山岛机场	chang hai da chang shan dao ji chang	77
+昌黎黄金海崖机场	chang li huang jin hai ya ji chang	79
+长沙黄花机场	chang sha huang hua ji chang	261
+长治机场	chang zhi ji chang	147
+长治王村机场	chang zhi wang cun ji chang	18
+常州奔牛机场	chang zhou ben niu ji chang	222
+成都双流国际机场	cheng du shuang liu guo ji ji chang	108
+成都双流机场	cheng du shuang liu ji chang	266
+成都温江机场	cheng du wen jiang ji chang	36
+赤峰机场	chi feng ji chang	26
+赤峰土城子机场	chi feng tu cheng zi ji chang	190
+重庆江北国际机场	chong qing jiang bei guo ji ji chang	104
+重庆江北机场	chong qing jiang bei ji chang	263
+春兰直升机场	chun lan zhi sheng ji chang	52
+大理机场	da li ji chang	128
+大连周水子国际机场	da lian zhou shui zi guo ji ji chang	103
+大连周水子机场	da lian zhou shui zi ji chang	255
+大同东王庄机场	da tong dong wang zhuang ji chang	80
+大同机场	da tong ji chang	156
+达县机场	da xian ji chang	178
+丹东浪头机场	dan dong lang tou ji chang	199
+德宏芒机场	de hong mang ji chang	5
+迪庆机场	di qing ji chang	125
+迪庆香格里拉机场	di qing xiang ge li la ji chang	97
+东营机场	dong ying ji chang	91
+东营胜利机场	dong ying sheng li ji chang	143
+敦化机场	dun hua ji chang	74
+敦煌机场	dun huang ji chang	204
+鄂尔多斯机场	e er duo si ji chang	123
+鄂尔多斯伊金霍洛机场	e er duo si yi jin huo luo ji chang	113
+恩施机场	en shi ji chang	203
+恩施许家坪机场	en shi xu jia ping ji chang	7
+阜阳机场	fu yang ji chang	183
+福州长乐机场	fu zhou chang le ji chang	244
+赣州黄金机场	gan zhou huang jin ji chang	88
+高东海上救助机场	gao dong hai shang jiu zhu ji chang	54
+高雄国际机场	gao xiong guo ji ji chang	111
+格尔木机场	ge er mu ji chang	164
+广汉机场	guang han ji chang	39
+广元盘龙机场	guang yuan pan long ji chang	6
+广州白云国际机场	guang zhou bai yun guo ji ji chang	109
+广州白云机场	guang zhou bai yun ji chang	268
+桂林两江机场	gui lin liang jiang ji chang	246
+贵阳龙洞堡机场	gui yang long dong bao ji chang	247
+哈尔滨平房机场	ha er bin ping fang ji chang	72
+哈尔滨太平国际机场	ha er bin tai ping guo ji ji chang	99
+哈尔滨太平机场	ha er bin tai ping ji chang	259
+哈密机场	ha mi ji chang	148
+海口美兰机场	hai kou mei lan ji chang	265
+海拉尔东山机场	hai la er dong shan ji chang	27
+海南东方机场	hai nan dong fang ji chang	41
+海南亚太机场	hai nan ya tai ji chang	40
+邯郸机场	han dan ji chang	78
+汉中机场	han zhong ji chang	2
+汉中西关机场	han zhong xi guan ji chang	167
+杭州萧山国际机场	hang zhou xiao shan guo ji ji chang	105
+杭州萧山机场	hang zhou xiao shan ji chang	260
+河北邯郸机场	he bei han dan ji chang	124
+合肥骆岗机场	he fei luo gang ji chang	237
+和田机场	he tian ji chang	150
+黑河机场	hei he ji chang	151
+横店体育机场	heng dian ti yu ji chang	58
+衡阳机场	heng yang ji chang	169
+呼和浩特白塔机场	hu he hao te bai ta ji chang	230
+呼伦贝尔满洲里西郊机场	hu lun bei er man zhou li xi jiao ji chang	129
+怀化芷江机场	huai hua zhi jiang ji chang	134
+黄山屯溪机场	huang shan tun xi ji chang	219
+黄岩路桥机场	huang yan lu qiao ji chang	89
+吉安井冈山机场	ji an jing gang shan ji chang	142
+吉达机场	ji da ji chang	132
+吉林二台子机场	ji lin er tai zi ji chang	173
+济南遥墙机场	ji nan yao qiang ji chang	251
+济宁机场	ji ning ji chang	120
+加格达奇机场	jia ge da qi ji chang	70
+佳木斯东郊机场	jia mu si dong jiao ji chang	8
+佳木斯机场	jia mu si ji chang	218
+佳西机场	jia xi ji chang	69
+嘉峪关机场	jia yu guan ji chang	171
+江苏盐城南洋机场	jiang su yan cheng nan yang ji chang	205
+锦州小岭子机场	jin zhou xiao ling zi ji chang	217
+锦州小领子机场	jin zhou xiao ling zi ji chang	16
+景德镇机场	jing de zhen ji chang	90
+景德镇罗家机场	jing de zhen luo jia ji chang	170
+景洪西双版纳机场	jing hong xi shuang ban na ji chang	180
+荆门漳河机场	jing men zhang he ji chang	49
+九江庐山机场	jiu jiang lu shan ji chang	163
+九寨沟黄龙九黄机场	jiu zhai gou huang long jiu huang ji chang	179
+九寨沟直升机场	jiu zhai gou zhi sheng ji chang	35
+九寨黄龙机场	jiu zhai huang long ji chang	13
+喀纳斯直升机场	ka na si zhi sheng ji chang	30
+喀什机场	ka shi ji chang	159
+康定机场	kang ding ji chang	115
+克拉玛依克拉玛依	ke la ma yi ke la ma yi	162
+库车机场	ku che ji chang	172
+库尔勒机场	ku er le ji chang	192
+昆明巫家坝国际机场	kun ming wu jia ba guo ji ji chang	107
+昆明巫家坝机场	kun ming wu jia ba ji chang	257
+拉萨贡嘎机场	la sa gong ga ji chang	229
+兰州中川机场	lan zhou zhong chuan ji chang	238
+丽江三义机场	li jiang san yi ji chang	226
+黎平机场	li ping ji chang	114
+连城机场	lian cheng ji chang	119
+连云港白塔埠机场	lian yun gang bai ta bu ji chang	207
+辽中机场	liao zhong ji chang	64
+临沧机场	lin cang ji chang	130
+临沂机场	lin yi ji chang	92
+临沂沐埠岭机场	lin yi mu bu ling ji chang	188
+林芝机场	lin zhi ji chang	145
+柳州白莲机场	liu zhou bai lian ji chang	191
+龙华机场	long hua ji chang	62
+泸州机场	lu zhou ji chang	193
+泸州蓝田机场	lu zhou lan tian ji chang	22
+罗定机场	luo ding ji chang	44
+洛阳北郊机场	luo yang bei jiao ji chang	11
+洛阳机场	luo yang ji chang	194
+芒市机场	mang shi ji chang	149
+梅县机场	mei xian ji chang	17
+绵阳莱坝机场	mian yang lai ba ji chang	225
+绵阳南郊机场	mian yang nan jiao ji chang	21
+牡丹江海浪机场	mu dan jiang hai lang ji chang	206
+那拉提	na la ti	136
+南昌昌北机场	nan chang chang bei ji chang	241
+南昌青云谱机场	nan chang qing yun pu ji chang	55
+南充高坪机场	nan chong gao ping ji chang	211
+南航三亚珠海直升机起降场	nan hang san ya zhu hai zhi sheng ji qi jiang chang	48
+南京禄口机场	nan jing lu kou ji chang	264
+南宁吴圩机场	nan ning wu xu ji chang	250
+南通兴东机场	nan tong xing dong ji chang	214
+南阳姜营机场	nan yang jiang ying ji chang	141
+内蒙古海拉尔东山机场	nei meng gu hai la er dong shan ji chang	186
+嫩江机场	nen jiang ji chang	73
+宁波栎社机场	ning bo li she ji chang	242
+宁夏中卫香山机场	ning xia zhong wei xiang shan ji chang	110
+攀枝花保安营机场	pan zhi hua bao an ying ji chang	12
+蓬莱沙河口机场	peng lai sha he kou ji chang	53
+平朔安太堡机场	ping shuo an tai bao ji chang	82
+蒲城机场	pu cheng ji chang	33
+启东直升机场	qi dong zhi sheng ji chang	61
+齐齐哈尔三家子机场	qi qi ha er san jia zi ji chang	197
+且末机场	qie mo ji chang	95
+秦皇岛机场	qin huang dao ji chang	181
+秦皇岛山海关机场	qin huang dao shan hai guan ji chang	19
+青岛流亭机场	qing dao liu ting ji chang	253
+庆阳机场	qing yang ji chang	187
+衢州机场	qu zhou ji chang	174
+泉州晋江机场	quan zhou jin jiang ji chang	198
+三亚凤凰机场	san ya feng huang ji chang	258
+沙市机场	sha shi ji chang	10
+汕头外砂机场	shan tou wai sha ji chang	231
+上海虹桥机场	shang hai hong qiao ji chang	270
+上海浦东机场	shang hai pu dong ji chang	269
+沈阳苏家屯红宝山机场	shen yang su jia tun hong bao shan ji chang	65
+沈阳桃仙国际机场	shen yang tao xian guo ji ji chang	102
+沈阳桃仙机场	shen yang tao xian ji chang	248
+沈阳于洪全胜机场	shen yang yu hong quan sheng ji chang	76
+深圳宝安国际机场	shen zhen bao an guo ji ji chang	267
+深圳南头直升机场	shen zhen nan tou zhi sheng ji chang	47
+石河子通用航机场	shi he zi tong yong hang ji chang	32
+石家庄正定机场	shi jia zhuang zheng ding ji chang	233
+石老人直升机场	shi lao ren zhi sheng ji chang	57
+思茅机场	si mao ji chang	153
+苏州光福机场	su zhou guang fu ji chang	175
+绥芬河直升机货运机场	sui fen he zhi sheng ji huo yun ji chang	63
+遂宁机场	sui ning ji chang	37
+塔城机场	ta cheng ji chang	126
+塔河机场	ta he ji chang	71
+泰安直升机场	tai an zhi sheng ji chang	56
+台北松山机场	tai bei song shan ji chang	182
+太原武宿机场	tai yuan wu su ji chang	243
+台州黄岩路桥机场	tai zhou huang yan lu qiao ji chang	185
+桃园国际机场	tao yuan guo ji ji chang	131
+天津滨海国际机场	tian jin bin hai guo ji ji chang	20
+天津滨海机场	tian jin bin hai ji chang	249
+天津塘沽机场	tian jin tang gu ji chang	83
+通化机场	tong hua ji chang	116
+通辽机场	tong liao ji chang	166
+桐庐直升机场	tong lu zhi sheng ji chang	60
+铜仁大兴机场	tong ren da xing ji chang	9
+铜仁机场	tong ren ji chang	168
+万州五桥机场	wan zhou wu qiao ji chang	137
+潍坊机场	wei fang ji chang	93
+潍坊南苑机场	wei fang nan yuan ji chang	140
+威海机场	wei hai ji chang	94
+威海文登大水泊机场	wei hai wen deng da shui po ji chang	212
+温州永强机场	wen zhou yong qiang ji chang	245
+乌海机场	wu hai ji chang	133
+武汉天河机场	wu han tian he ji chang	254
+乌兰浩特机场	wu lan hao te ji chang	23
+乌鲁木齐地窝堡国际机场	wu lu mu qi di wo bao guo ji ji chang	101
+乌鲁木齐地窝铺机场	wu lu mu qi di wo pu ji chang	252
+乌鲁木齐东山通用航空机场	wu lu mu qi dong shan tong yong hang kong ji chang	31
+五台山机场	wu tai shan ji chang	154
+无锡硕放机场	wu xi shuo fang ji chang	139
+武夷山机场	wu yi shan ji chang	223
+梧州长洲岛机场	wu zhou chang zhou dao ji chang	165
+西安咸阳国际机场	xi an xian yang guo ji ji chang	106
+西安咸阳机场	xi an xian yang ji chang	262
+西安阎良机场	xi an yan liang ji chang	34
+西昌青山机场	xi chang qing shan ji chang	146
+锡林浩特机场	xi lin hao te ji chang	25
+西宁曹家堡机场	xi ning cao jia bao ji chang	224
+西双版纳嘎洒机场	xi shuang ban na ga sa ji chang	96
+厦门高崎机场	xia men gao qi ji chang	256
+襄樊刘集机场	xiang fan liu ji ji chang	202
+香港赤鱲角国际机场	xiang gang chi la jiao guo ji ji chang	236
+新津机场	xin jin ji chang	38
+新民农用机场	xin min nong yong ji chang	67
+徐州观音机场	xu zhou guan yin ji chang	208
+延安二十里堡机场	yan an er shi li pu ji chang	3
+延安二十里铺机场	yan an er shi li pu ji chang	155
+盐城机场	yan cheng ji chang	1
+延吉朝阳川机场	yan ji zhao yang chuan ji chang	228
+烟台莱山机场	yan tai lai shan ji chang	234
+阳江合山机场	yang jiang he shan ji chang	43
+扬州泰州机场	yang zhou tai zhou ji chang	176
+宜宾菜坝机场	yi bin cai ba ji chang	24
+宜宾莱坝机场	yi bin lai ba ji chang	28
+宜宾宜宾高坪机场	yi bin yi bin gao ping ji chang	200
+宜昌三峡机场	yi chang san xia ji chang	227
+伊宁机场	yi ning ji chang	144
+义乌机场	yi wu ji chang	213
+银川河东机场	yin chuan he dong ji chang	232
+永州零陵机场	yong zhou ling ling ji chang	29
+榆林西沙机场	yu lin xi sha ji chang	184
+元谋机场	yuan mou ji chang	121
+运城关公机场	yun cheng guan gong ji chang	135
+云南腾冲驼峰机场	yun nan teng chong tuo feng ji chang	112
+湛江机场	zhan jiang ji chang	221
+湛江坡头直升机场	zhan jiang po tou zhi sheng ji chang	46
+湛江新塘机场	zhan jiang xin tang ji chang	42
+张家界大庸荷花机场	zhang jia jie da yong he hua ji chang	220
+张家界荷花机场	zhang jia jie he hua ji chang	100
+樟宜机场	zhang yi ji chang	201
+昭通机场	zhao tong ji chang	152
+朝阳机场	zhao yang ji chang	15
+郑州上街机场	zheng zhou shang jie ji chang	50
+郑州新郑机场	zheng zhou xin zheng ji chang	239
+舟山机场	zhou shan ji chang	87
+舟山普陀山朱家尖机场	zhou shan pu tuo shan zhu jia jian ji chang	177
+珠海九州直升机场	zhu hai jiu zhou zhi sheng ji chang	45
+珠海三灶机场	zhu hai san zao ji chang	235
+遵义机场	zun yi ji chang	158

@@ -1,0 +1,165 @@
+# 词库名称: 中国人民大学校内
+# 词库分类: 北京
+# 词库描述: 包含大部分人大内部建筑设施名称、学院全称和简称和人大的党群组织和行政单位名称。不甚完美，如有纰漏，还望指正。
+# 词条样例: 教三、求是楼、留食、东区、集天
+# 解析词数: 158
+# 解析异常: 0
+
+八百碗	ba bai wan	8
+百家园	bai jia yuan	58
+保卫部	bao wei bu	20
+保卫处	bao wei chu	37
+北区	bei qu	130
+北区食堂	bei qu shi tang	131
+泊星地	bo xing di	132
+财金	cai jin	77
+财金学院	cai jin xue yuan	99
+财务处	cai wu chu	43
+产业管理处	chan ye guan li chu	33
+程天全	cheng tian quan	12
+大快乐	da kuai le	112
+党委办公室	dang wei ban gong shi	27
+东风二	dong feng er	118
+东风六	dong feng liu	123
+东风七	dong feng qi	122
+东风三	dong feng san	120
+东风四	dong feng si	121
+东风五	dong feng wu	119
+东区	dong qu	149
+东区食堂	dong qu shi tang	147
+东区浴室	dong qu yu shi	61
+法学院	fa xue yuan	93
+发展规划处	fa zhan gui hua chu	45
+公共管理学院	gong gong guan li xue yuan	83
+公共教学楼	gong gong jiao xue lou	157
+公管	gong guan	152
+公一	gong yi	158
+国关	guo guan	69
+国际关系学院	guo ji guan xi xue yuan	86
+国际交流处	guo ji jiao liu chu	40
+国学院	guo xue yuan	88
+合利屋	he li wu	9
+红二	hong er	116
+红三	hong san	115
+宏途	hong tu	141
+宏途书店	hong tu shu dian	142
+红一	hong yi	117
+后勤集团	hou qin ji tuan	49
+环境	huan jing	78
+环境学院	huan jing xue yuan	100
+黄达	huang da	10
+汇贤	hui xian	66
+汇贤居	hui xian ju	67
+纪宝成	ji bao cheng	13
+机关党委	ji guan dang wei	19
+集天	ji tian	146
+集天小吃	ji tian xiao chi	145
+纪委办公室	ji wei ban gong shi	23
+迦南美地	jia nan mei de	2
+监察处	jian cha chu	34
+教二	jiao er	156
+教三	jiao san	155
+教务处	jiao wu chu	47
+经济学院	jing ji xue yuan	101
+静园	jing yuan	59
+经院	jing yuan	79
+旧体	jiu ti	15
+旧图	jiu tu	114
+卡蒂乐	ka di le	14
+科研处	ke yan chu	41
+科研楼	ke yan lou	50
+劳动人事学院	lao dong ren shi xue yuan	92
+劳人	lao ren	72
+历史	li shi	76
+历史学院	li shi xue yuan	97
+离退休工作处	li tui xiu gong zuo chu	31
+理学院	li xue yuan	87
+留食	liu shi	151
+留学生餐厅	liu xue sheng can ting	150
+留学生楼	liu xue sheng lou	16
+马克思主义学院	ma ke si zhu yi xue yuan	91
+明德	ming de	140
+明德法学楼	ming de fa xue lou	136
+明德国际楼	ming de guo ji lou	137
+明德楼	ming de lou	139
+明德商学楼	ming de shang xue lou	138
+明德堂	ming de tang	134
+明德新闻楼	ming de xin wen lou	135
+明法	ming fa	4
+明国	ming guo	7
+明商	ming shang	3
+明新	ming xin	6
+明主	ming zhu	5
+农发	nong fa	70
+农业与农村发展学院	nong ye yu nong cun fa zhan xue yuan	89
+培训学院	pei xun xue yuan	63
+品二	pin er	108
+品三	pin san	107
+品四	pin si	106
+品一	pin yi	109
+品园	pin yuan	110
+求是	qiu shi	154
+求是楼	qiu shi lou	153
+全日	quan ri	148
+人事处	ren shi chu	32
+人文	ren wen	75
+人文学院	ren wen xue yuan	96
+如论讲堂	ru lun jiang tang	133
+商学院	shang xue yuan	90
+商院	shang yuan	71
+社会人口学院	she hui ren kou xue yuan	82
+社人	she ren	68
+审计处	shen ji chu	30
+深圳研究院	shen zhen yan jiu yuan	29
+世纪馆	shi ji guan	57
+实验楼	shi yan lou	111
+实验室建设与设备管理处	shi yan shi jian she yu she bei guan li chu	36
+水穿石	shui chuan shi	56
+统计学院	tong ji xue yuan	81
+统战部	tong zhan bu	24
+外国语学院	wai guo yu xue yuan	98
+外院	wai yuan	104
+文学院	wen xue yuan	85
+吴玉章	wu yu zhang	11
+武装部	wu zhuang bu	21
+西区浴室	xi qu yu shi	1
+贤进	xian jin	64
+贤进楼	xian jin lou	65
+校工会	xiao gong hui	18
+小南门	xiao nan men	62
+校团委	xiao tuan wei	17
+校医院	xiao yi yuan	28
+校友工作办公室	xiao you gong zuo ban gong shi	42
+校园建设管理处	xiao yuan jian she guan li chu	38
+信管	xin guan	80
+新图	xin tu	113
+新闻	xin wen	73
+新闻学院	xin wen xue yuan	94
+信息	xin xi	74
+信息楼	xin xi lou	54
+信息学院	xin xi xue yuan	95
+信息资源管理学院	xin xi zi yuan guan li xue yuan	103
+徐悲鸿艺术学院	xu bei hong yi shu xue yuan	102
+徐艺	xu yi	105
+宣传部	xuan chuan bu	25
+学工部	xue gong bu	22
+学活	xue huo	55
+学生处	xue sheng chu	39
+学校办公室	xue xiao ban gong shi	48
+研究生院	yan jiu sheng yuan	46
+逸夫二百	yi fu er bai	51
+逸夫会议中心	yi fu hui yi zhong xin	52
+逸夫四百	yi fu si bai	53
+宜园	yi yuan	60
+招生就业处	zhao sheng jiu ye chu	44
+哲学院	zhe xue yuan	84
+知二	zhi er	127
+知三	zhi san	126
+知四	zhi si	125
+知味苑	zhi wei yuan	144
+知五	zhi wu	124
+知行	zhi xing	129
+知一	zhi yi	128
+中区食堂	zhong qu shi tang	143
+资产与后勤管理处	zi chan yu hou qin guan li chu	35
+组织部	zu zhi bu	26

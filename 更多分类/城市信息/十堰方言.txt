@@ -1,0 +1,186 @@
+# 词库名称: 十堰方言
+# 词库分类: 湖北
+# 词库描述: 一些话为十堰本地得话 ，加了注释。没有加入 一些粗话骂人的话，如又错误，请联系我。3308435@qq.com
+# 词条样例: 克哪、毛斯、犯恶心、恶俗、倒贴皮
+# 解析词数: 179
+# 解析异常: 0
+
+掰刺人	bai ci ren	57
+板儿啊谦虚不会的不可能的	ban er a qian xu bu hui de bu ke neng de	18
+板跤	ban jiao	122
+板精了	ban jing le	117
+包谷碜子	bao gu chen zi	114
+壁吖上帖上	bi a shang tie shang	50
+边齐边沿	bian qi bian yan	35
+标人	biao ren	176
+彪人的	biao ren de	113
+鳖死瓦无的奇形怪状的	bie si wa wu de qi xing guai zhuang de	22
+别仔儿	bie zi er	153
+不搞	bu gao	68
+不喏你	bu nuo ni	86
+参瞌睡	can ke shui	136
+参哪儿克啦	can na er ke la	128
+长虫	chang chong	103
+扯闪打雷	che shan da lei	13
+冲石头	chong shi tou	170
+杵阿湿了淋湿了	chu a shi le lin shi le	11
+大大姑姑	da da gu gu	111
+蛋屁	dan pi	90
+倒贴皮	dao tie pi	83
+电壶	dian hu	21
+讹人	e ren	71
+恶骚	e sao	157
+恶俗	e su	91
+儿标	er biao	15
+二闷	er men	139
+儿骗	er pian	16
+二球	er qiu	140
+耳托耳朵	er tuo er duo	40
+儿娃子	er wa zi	169
+犯恶心	fan e xin	92
+贩鸡蛋	fan ji dan	94
+饭蚊子	fan wen zi	101
+浮头上面	fu tou shang mian	29
+胳肢窝腋窝	ga zhi wo ye wo	44
+高头	gao tou	156
+搁不倬	ge bu zhuo	178
+胳跑胳膊	ge pao ge bo	42
+戈页吵架打架或冲突	ge ye chao jia da jia huo chong tu	121
+疙蚤	ge zao	100
+个炸窝腋窝	ge zha wo ye wo	48
+个子	ge zi	67
+跟齐	gen qi	89
+狗甲污垢	gou jia wu gou	2
+怪搞	guai gao	6
+怪协伙	guai xie huo	166
+怪奏作	guai zou zuo	84
+惯使	guan shi	64
+光鼻子滑眼眉清目秀贬义	guang bi zi hua yan mei qing mu xiu bian yi	39
+光溜	guang liu	106
+鬼打架	gui da jia	4
+鬼娃子调皮鬼	gui wa zi tiao pi gui	27
+滚球克	gun qiu ke	138
+哈了	ha le	152
+哈了搞坏了	ha le gao huai le	19
+海有呆	hai you dai	73
+胲子鞋	hai zi xie	168
+好哈去球	hao ha qu qiu	167
+好些	hao xie	72
+合了黑了	he le hei le	146
+河蚂	he ma	98
+河蚂咕蚪	he ma gu dou	97
+河趴	he pa	105
+核谁呀	he shui ya	112
+喝约	he yue	141
+后半儿	hou ban er	147
+后儿地	hou er di	162
+后头	hou tou	154
+胡球说	hu qiu shuo	87
+慌地	huang di	143
+加板狠	jia ban hen	36
+驾式	jia shi	171
+将才	jiang cai	129
+今儿地	jin er di	164
+精赤膊子光膀子	jing chi bo zi guang bang zi	38
+精肉瘦肉	jing rou shou rou	17
+就弯	jiu wan	160
+诀人	jue ren	177
+觉歪了脚扭了	jue wai le jiao niu le	45
+考达人	kao da ren	56
+尻达人	kao da ren	54
+克哪	ke na	175
+辣子	la zi	70
+癞蚪	lai dou	96
+烂蹿儿	lan cuan er	127
+狼巴子	lang ba zi	99
+浪哪儿克啦	lang na er ke la	81
+了扔了	le reng le	51
+亮闷儿	liang men er	172
+粮门儿	liang men er	53
+嘹亮	liao liang	123
+料下放下	liao xia fang xia	47
+麻虾	ma xia	95
+嘛游不要	ma you bu yao	76
+埋汰	mai tai	37
+冒碰	mao peng	65
+茅司	mao si	104
+毛斯	mao si	151
+没呆	mei dai	165
+美地	mei de	144
+闷儿	men er	69
+门儿地	men er di	163
+米汤	mi tang	119
+面叶儿	mian ye er	120
+摸滴很	mo di hen	137
+木门儿	mu men er	142
+木实木头	mu shi mu tou	24
+那个子	na ge zi	61
+呐晃子	na huang zi	150
+囊不	nang bu	159
+泥壁阿泥巴	ni bi a ni ba	10
+腻的慌	ni de huang	74
+撵	nian	145
+牛呼呼	niu hu hu	75
+排场气派	pai chang qi pai	30
+拍拍	pai pai	131
+拍闲话	pai xian hua	130
+乓喝拉子气	pang he la zi qi	110
+乓乓臭	pang pang chou	109
+疲塌	pi ta	118
+洽里跨下	qia li kua xia	43
+前半儿	qian ban er	149
+前头	qian tou	155
+饶眼刺眼	rao yan ci yan	14
+日哄人	ri hong ren	59
+日决人	ri jue ren	55
+日弄人	ri nong ren	60
+肉尖	rou jian	125
+如哎了扔掉	ru ai le reng diao	12
+如啦	ru la	66
+润味	run wei	85
+撒急	sa ji	8
+散球了	san qiu le	78
+傻门儿	sha men er	52
+舍本	she ben	82
+谁个儿	shui ge er	62
+睡磕睡	shui ke shui	135
+忒腿	te tui	41
+天王爷老天爷	tian wang ye lao tian ye	31
+条树扫把	tiao shu sao ba	3
+脱笋脱臼	tuo sun tuo jiu	46
+忘气	wang qi	5
+旺旺地	wang wang di	93
+胃夯的慌	wei hang de huang	161
+捂柴伙	wu chai huo	126
+细发	xi fa	124
+稀乎儿	xi hu er	107
+现饭剩饭	xian fan sheng fan	28
+咸人	xian ren	9
+响午	xiang wu	148
+歇个歇	xie ge xie	179
+熊人训人	xiong ren xun ren	115
+沿圈周围	yan quan zhou wei	23
+洋钉	yang ding	20
+摇婆子	yao po zi	80
+业臭孽畜	ye chou nie chu	25
+夜蚊子	ye wen zi	102
+一出溜	yi chu liu	132
+一大轱对一大堆	yi da gu dui yi da dui	33
+晕地很迷糊的很	yun di hen mi hu de hen	1
+咋地	za di	158
+咋搞	za gao	134
+咋屋地	za wu di	173
+灶户	zao hu	7
+糟嫉人	zao ji ren	58
+早齐早晨	zao qi zao chen	34
+造业造孽	zao ye zao nie	26
+贼娃子	zei wa zi	116
+占赢占便宜	zhan ying zhan pian yi	32
+找不到	zhao bu dao	63
+这奔儿	zhe ben er	133
+正会儿	zheng hui er	108
+拽那儿	zhuai na er	88
+拽下	zhuai xia	49
+奏啥	zou sha	174
+揍啥子啊	zou sha zi a	79
+嘴长	zui chang	77

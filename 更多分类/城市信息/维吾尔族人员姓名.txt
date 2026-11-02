@@ -1,0 +1,649 @@
+# 词库名称: 维吾尔族人员姓名
+# 词库分类: 单位机构名
+# 词库描述: 人员姓名词库
+# 词条样例: 李文辉、李云霞、李隆飞、阿依先木牙生、李海龙、王新龙
+# 解析词数: 642
+# 解析异常: 0
+
+阿布都拉阿力木	a bu dou la a li mu	286
+阿布都热合曼赞依东	a bu dou re he man zan yi dong	123
+阿不都热西提热西丁	a bu dou re xi ti re xi ding	579
+阿布都萨拉木阿不都热西提	a bu dou sa la mu a bu dou re xi ti	578
+阿布都沙拉木柯尤木	a bu dou sha la mu ke you mu	281
+阿不都音阿不都	a bu dou yin a bu dou	422
+阿卜杜艾则孜买买提	a bu du ai ze zi mai mai ti	354
+阿卜杜拉艾合麦提	a bu du la ai he mai ti	119
+阿卜杜拉毛衣东	a bu du la mao yi dong	541
+阿卜杜拉亚僧	a bu du la ya seng	609
+阿布杜力艾则孜阿力木	a bu du li ai ze zi a li mu	285
+阿卜杜赛米热合曼	a bu du sai mi re he man	581
+阿卜杜赛米赛麦提	a bu du sai mi sai mai ti	569
+阿卜杜外力依明	a bu du wai li yi ming	534
+阿卜杜外力依山	a bu du wai li yi shan	137
+阿不拉艾合麦提	a bu la ai he mai ti	554
+阿不拉江吐尔逊	a bu la jiang tu er xun	292
+阿卜莱提毛力图尔迪	a bu lai ti mao li tu er di	377
+阿迪莱阿卜杜热西提	a di lai a bu du re xi ti	577
+阿迪莱阿卜来提	a di lai a bu lai ti	384
+阿迪力江买买提	a di li jiang mai mai ti	621
+阿迪力伊斯马伊力	a di li yi si ma yi li	555
+阿拉古力吾斯曼	a la gu li wu si man	335
+阿力木白和力	a li mu bai he li	288
+阿力亚艾木杜	a li ya ai mu du	342
+阿米纳吐尼亚孜	a mi na tu ni ya zi	416
+阿米南木先木西尔	a mi nan mu xian mu xi er	364
+阿米妮古丽阿卜力克木	a mi ni gu li a bu li ke mu	603
+阿纳汗麦麦提	a na han mai mai ti	446
+阿山嘎依提	a shan ga yi ti	144
+阿提坎姆热西丁	a ti kan mu re xi ding	469
+阿瓦古丽吾甫尔	a wa gu li wu fu er	305
+阿瓦汗吾斯曼	a wa han wu si man	296
+阿依古力买买提	a yi gu li mai mai ti	421
+阿依古力热依木	a yi gu li re yi mu	383
+阿依普尼吉吾拉	a yi pu ni ji wu la	557
+阿依赛姆艾代克	a yi sai mu ai dai ke	444
+阿依吐拉毛依东	a yi tu la mao yi dong	631
+阿依先艾科木	a yi xian ai ke mu	360
+阿依先木牙生	a yi xian mu ya sheng	639
+阿依谢姆如则	a yi xie mu ru ze	499
+阿孜古力吐于洪	a zi gu li tu yu hong	380
+艾比布拉巴吾东	ai bi bu la ba wu dong	347
+艾尔肯阿不里米提	ai er ken a bu li mi ti	491
+艾尔肯艾散	ai er ken ai san	138
+艾亥买提卡德尔	ai hai mai ti ka de er	411
+艾亥曼提吾甫尔	ai hai man ti wu fu er	604
+艾海提安合麦提	ai hai ti an he mai ti	248
+艾海提吐于洪	ai hai ti tu yu hong	381
+艾合麦提热合曼	ai he mai ti re he man	122
+艾合麦提玉素甫	ai he mai ti yu su fu	365
+艾合散艾力	ai he san ai li	353
+艾克班吾斯曼	ai ke ban wu si man	598
+艾力苏来曼	ai li su lai man	330
+艾力吐尔逊	ai li tu er xun	301
+艾力伊斯马伊力	ai li yi si ma yi li	357
+艾麦提托乎提	ai mai ti tuo hu ti	390
+艾木杜巴吾敦	ai mu du ba wu dun	348
+艾木拉古丽肉孜	ai mu la gu li rou zi	134
+艾姆拉罕吾甫尔	ai mu la han wu fu er	619
+艾妮萨罕安合麦提	ai ni sa han an he mai ti	520
+艾妮赛罕孜牙吾东	ai ni sai han zi ya wu dong	495
+艾散江安外尔	ai san jiang an wai er	494
+艾山江艾亥买提	ai shan jiang ai hai mai ti	409
+艾先木古力艾和买提	ai xian mu gu li ai he mai ti	391
+艾孜麦提尼吉吾拉	ai zi mai ti ni ji wu la	556
+安外尔阿不里米提	an wai er a bu li mi ti	496
+奥吾力汗安麦提	ao wu li han an mai ti	349
+巴哈古丽艾麦提	ba ha gu li ai mai ti	387
+巴哈古丽巴拉提	ba ha gu li ba la ti	590
+拜合提古丽艾海提	bai he ti gu li ai hai ti	346
+白红卫	bai hong wei	90
+白菊萍	bai ju ping	510
+拜科日阿卜杜力	bai ke ri a bu du li	504
+班日旦木艾尔肯	ban ri dan mu ai er ken	488
+比拉木沙	bi la mu sha	415
+布阿衣仙阿吾提	bu a yi xian a wu ti	562
+蔡福瑞	cai fu rui	461
+蔡国华	cai guo hua	458
+蔡家华	cai jia hua	457
+蔡明善	cai ming shan	460
+蔡云香	cai yun xiang	115
+曹海建	cao hai jian	83
+曹士顺	cao shi shun	116
+曾璇珍	ceng xuan zhen	208
+陈斌	chen bin	13
+陈冲	chen chong	275
+陈冬华	chen dong hua	36
+陈凤珠	chen feng zhu	31
+陈凯	chen kai	277
+陈盛	chen sheng	276
+陈相禄	chen xiang lu	216
+程培风	cheng pei feng	439
+丛桂英	cong gui ying	162
+戴安娜	dai an na	219
+代朝惠	dai chao hui	167
+代朵	dai duo	117
+戴继忠	dai ji zhong	168
+戴疆花	dai jiang hua	156
+戴江玲	dai jiang ling	166
+戴新龙	dai xin long	222
+戴鈺豪	dai yu hao	221
+戴鈺杰	dai yu jie	220
+地里夏提阿不都音	di li xia ti a bu dou yin	420
+丁德奎	ding de kui	153
+丁良喜	ding liang xi	26
+丁淑芳	ding shu fang	433
+丁先超	ding xian chao	244
+丁梓熙	ding zi xi	242
+杜丽萍	du li ping	17
+杜庆梅	du qing mei	629
+法夏罕麦麦提	fa xia han mai mai ti	299
+樊庆亮	fan qing liang	195
+樊祥玲	fan xiang ling	234
+樊祥英	fan xiang ying	193
+房秀娥	fang xiu e	127
+冯创业	feng chuang ye	110
+冯建国	feng jian guo	111
+冯孟洁	feng meng jie	463
+冯孟芯	feng meng xin	464
+高海梅	gao hai mei	636
+古丽米热艾尔肯	gu li mi re ai er ken	406
+古丽赛乃姆艾萨	gu li sai nai mu ai sa	136
+古再努尔热合曼	gu zai nu er re he man	638
+郭凤英	guo feng ying	262
+郭金莲	guo jin lian	471
+哈斯耶提汗图尼亚孜	ha si ye ti han tu ni ya zi	470
+亥乃木汗阿不都力	hai nai mu han a bu dou li	423
+海日罕再依敦	hai ri han zai yi dun	486
+海日妮萨热合曼	hai ri ni sa re he man	120
+海太姆图尼亚孜	hai tai mu tu ni ya zi	362
+韩洪泽	han hong ze	39
+韩路遥	han lu yao	25
+汗尼萨古力艾克木	han ni sa gu li ai ke mu	284
+韩媛媛	han yuan yuan	12
+何彩霞	he cai xia	567
+何成翠	he cheng cui	624
+何广阔	he guang kuo	507
+何国庆	he guo qing	594
+何俊英	he jun ying	426
+何美静	he mei jing	564
+何美雯	he mei wen	565
+何梦琪	he meng qi	326
+合妮古丽艾沙	he ni gu li ai sha	490
+何强勇	he qiang yong	505
+何润娜	he run na	591
+何润贤	he run xian	592
+何伟凡	he wei fan	325
+何忠诚	he zhong cheng	566
+何忠良	he zhong liang	506
+何忠新	he zhong xin	328
+候田田	hou tian tian	125
+候宪征	hou xian zheng	126
+候秀川	hou xiu chuan	476
+候秀莲	hou xiu lian	194
+候仰玉	hou yang yu	128
+侯玉梅	hou yu mei	124
+黄景环	huang jing huan	151
+黄永素	huang yong su	367
+贾玲玲	jia ling ling	241
+姜春乐	jiang chun le	64
+姜春亮	jiang chun liang	223
+姜海萍	jiang hai ping	104
+姜亮辉	jiang liang hui	65
+姜淑芳	jiang shu fang	192
+姜小平	jiang xiao ping	47
+姜秀梅	jiang xiu mei	29
+金燕	jin yan	129
+居马古丽阿布都音	ju ma gu li a bu dou yin	549
+居买汗巴吾东	ju mai han ba wu dong	410
+居买汗开然木	ju mai han kai ran mu	451
+居曼汗司马义	ju man han si ma yi	355
+喀德尔吐尔迪	ka de er tu er di	370
+卡力比努尔买买提	ka li bi nu er mai mai ti	572
+凯塞尔江柯尤木	kai sai er jiang ke you mu	282
+康善梅	kang shan mei	258
+克然木热合曼	ke ran mu re he man	88
+克然木提依甫	ke ran mu ti yi fu	453
+克热木艾肯木	ke re mu ai ken mu	500
+克依木喀司木	ke yi mu ka si mu	519
+柯尤木阿卜杜力	ke you mu a bu du li	283
+孔德滢	kong de ying	273
+孔静雅	kong jing ya	270
+孔玉彬	kong yu bin	271
+库尔班司德克	ku er ban si de ke	521
+库热西托胡提	ku re xi tuo hu ti	482
+库瓦汗热依木	ku wa han re yi mu	386
+库宛妮萨罕多来提	ku wan ni sa han duo lai ti	139
+来力汗阿卜莱提	lai li han a bu lai ti	375
+李爱华	li ai hua	462
+李爱荣	li ai rong	165
+李保良	li bao liang	157
+李贝	li bei	432
+李冰	li bing	154
+李冰洁	li bing jie	308
+李成康	li cheng kang	257
+李崇山	li chong shan	30
+李冬林	li dong lin	371
+李东升	li dong sheng	27
+李刚	li gang	617
+李革	li ge	212
+李根成	li gen cheng	539
+李海龙	li hai long	635
+李海伟	li hai wei	546
+李海勇	li hai yong	400
+李昊霖	li hao lin	616
+李辉	li hui	600
+李慧萍	li hui ping	473
+李江波	li jiang bo	436
+李姣	li jiao	280
+李洁	li jie	233
+李金剑	li jin jian	155
+李军	li jun	373
+李开基	li kai ji	395
+李乐德	li le de	218
+李隆飞	li long fei	640
+李萌	li meng	309
+李仁芳	li ren fang	509
+李瑞成	li rui cheng	637
+李世让	li shi rang	431
+李世同	li shi tong	259
+李松霖	li song lin	615
+李天乐	li tian le	454
+李天旭	li tian xu	14
+李天宇	li tian yu	19
+李文春	li wen chun	477
+李文辉	li wen hui	642
+李文生	li wen sheng	434
+李喜文	li xi wen	37
+李小丹	li xiao dan	523
+李修臣	li xiu chen	132
+李旭岚	li xu lan	130
+李旭阳	li xu yang	131
+李玉洁	li yu jie	537
+李玉婷	li yu ting	634
+李宇轩	li yu xuan	372
+李运习	li yun xi	606
+李云霞	li yun xia	641
+李志诚	li zhi cheng	21
+李志毅	li zhi yi	7
+李忠芬	li zhong fen	148
+梁斌	liang bin	263
+梁存波	liang cun bo	260
+梁存川	liang cun chuan	261
+梁在秀	liang zai xiu	418
+林孟卿	lin meng qing	198
+刘慧茹	liu hui ru	197
+刘建峰	liu jian feng	196
+刘杰	liu jie	232
+刘金贵	liu jin gui	32
+刘金鹏	liu jin peng	188
+刘金霞	liu jin xia	73
+刘美华	liu mei hua	176
+刘屈明	liu qu ming	190
+刘思宇	liu si yu	306
+刘素梅	liu su mei	169
+刘显	liu xian	249
+刘兴华	liu xing hua	199
+刘永奇	liu yong qi	307
+刘梓宸	liu zi chen	231
+陆绪兰	lu xu lan	41
+陆绪元	lu xu yuan	6
+陆尹烽	lu yin feng	200
+陆尹雪	lu yin xue	20
+陆英	lu ying	401
+陆云	lu yun	5
+罗红英	luo hong ying	442
+罗婷婷	luo ting ting	250
+罗湘林	luo xiang lin	207
+吕桂兰	lv gui lan	605
+马光良	ma guang liang	274
+马建学	ma jian xue	428
+马利荣	ma li rong	455
+马玲	ma ling	427
+马明珍	ma ming zhen	435
+马兄花	ma xiong hua	181
+马玉英	ma yu ying	429
+马正江	ma zheng jiang	456
+麦尔旦买合木提	mai er dan mai he mu ti	575
+麦合丽娅曼合木提	mai he li ya man he mu ti	297
+麦合木提牙森	mai he mu ti ya sen	445
+买买提艾力	mai mai ti ai li	329
+买买提买合木提	mai mai ti mai he mu ti	618
+买买提司马义	mai mai ti si ma yi	356
+买买提吐尔逊	mai mai ti tu er xun	574
+买买提吐于洪	mai mai ti tu yu hong	622
+麦日艳姆热合曼	mai ri yan mu re he man	452
+麦吾兰江亚生	mai wu lan jiang ya sheng	255
+曼合木提库尔班	man he mu ti ku er ban	298
+曼合吐木汗吐尔迪	man he tu mu han tu er di	503
+曼孜木汗阿尔祖	man zi mu han a er zu	513
+曼孜热玉素甫江	man zi re yu su fu jiang	514
+毛衣东牙生	mao yi dong ya sheng	405
+美合日阿依木沙	mei he ri a yi mu sha	412
+美日班买买提	mei ri ban mai mai ti	620
+孟显州	meng xian zhou	93
+米尔扎提江艾亥曼提	mi er zha ti jiang ai hai man ti	602
+米尔扎提买买提	mi er zha ti mai mai ti	573
+米克拉依亚僧	mi ke la yi ya seng	607
+米拉迪力艾亥曼提	mi la di li ai hai man ti	601
+莫合太日姆买买提	mo he tai ri mu mai mai ti	407
+穆合丽沙赛买提	mu he li sha sai mai ti	251
+穆妮热艾克热木	mu ni re ai ke re mu	501
+木努热艾海提	mu nu re ai hai ti	246
+木沙卡德尔	mu sha ka de er	417
+穆斯丽麦帕尔亥提	mu si li mai pa er hai ti	613
+穆斯丽曼麦尔旦	mu si li man mai er dan	589
+穆斯塔帕艾海提	mu si ta pa ai hai ti	378
+穆图拉亚森	mu tu la ya sen	485
+娜菲沙赛买提	na fei sha sai mai ti	252
+乃比优拉艾海提	nai bi you la ai hai ti	379
+乃皮赛买买提	nai pi sai mai mai ti	352
+乃斯拜买买提	nai si bai mai mai ti	350
+乃斯如拉赛买提	nai si ru la sai mai ti	559
+尼吉吾拉巴吾东	ni ji wu la ba wu dong	361
+努尔布彦克兰木	nu er bu yan ke lan mu	497
+努尔古丽克依木	nu er gu li ke yi mu	570
+努尔古丽穆提拉	nu er gu li mu ti la	484
+努尔买买提艾木杜	nu er mai mai ti ai mu du	344
+努尔斯拉木艾比布拉	nu er si la mu ai bi bu la	343
+努尔斯拉木艾麦提	nu er si la mu ai mai ti	388
+努热古丽阿卜莱提	nu re gu li a bu lai ti	374
+努斯拉提汗巴克	nu si la ti han ba ke	363
+帕尔哈提尔肯	pa er ha ti er ken	551
+帕尔亥提艾亥买提	pa er hai ti ai hai mai ti	614
+帕合尔丁热合木提	pa he er ding re he mu ti	332
+帕合尔尼沙热合木提	pa he er ni sha re he mu ti	331
+帕合提牙艾和买提	pa he ti ya ai he mai ti	392
+怕提古丽艾克木	pa ti gu li ai ke mu	610
+帕提古力库尔班	pa ti gu li ku er ban	404
+帕提古力热合木都拉	pa ti gu li re he mu dou la	256
+帕提古力热西丁	pa ti gu li re xi ding	543
+帕夏古力热西丁	pa xia gu li re xi ding	540
+帕夏汗阿皮孜	pa xia han a pi zi	437
+排祖拉艾尔肯	pai zu la ai er ken	489
+濮国锋	pu guo feng	304
+濮国婧	pu guo jing	314
+濮国亮	pu guo liang	303
+濮国燕	pu guo yan	315
+濮新和	pu xin he	553
+濮新平	pu xin ping	317
+齐曼古丽阿不都音	qi man gu li a bu dou yin	419
+曲国京	qu guo jing	48
+曲玲珑	qu ling long	245
+热比古丽热合曼	re bi gu li re he man	529
+热汗古丽木吐拉	re han gu li mu tu la	535
+热合曼阿司木	re he man a si mu	533
+热合曼克兰木	re he man ke lan mu	295
+热合曼库热西	re he man ku re xi	583
+热合曼苏来曼	re he man su lai man	369
+热合曼提依甫	re he man ti yi fu	396
+热合曼牙生	re he man ya sheng	385
+热娜古丽艾散	re na gu li ai san	141
+热娜古丽卡斯木	re na gu li ka si mu	289
+热娜古丽克热木	re na gu li ke re mu	498
+热西旦木艾亥提	re xi dan mu ai hai ti	287
+热艳古丽库热西	re yan gu li ku re xi	480
+热依汉古丽艾维力	re yi han gu li ai wei li	345
+热依汉古丽伊卜拉音	re yi han gu li yi bu la yin	376
+热依萨热合曼	re yi sa re he man	293
+热孜完古丽艾比布拉	re zi wan gu li ai bi bu la	341
+热孜娅阿不拉	re zi ya a bu la	582
+热孜亚阿山	re zi ya a shan	142
+热孜亚艾木杜	re zi ya ai mu du	340
+热孜也艾尔肯	re zi ye ai er ken	487
+任春丽	ren chun li	59
+任金发	ren jin fa	185
+任立成	ren li cheng	61
+日萨莱提热合曼	ri sa lai ti re he man	530
+柔鲜吐尔迪	rou xian tu er di	518
+茹菲娜艾克班	ru fei na ai ke ban	597
+茹麦赛热合曼	ru mai sai re he man	294
+如子完毛拉克	ru zi wan mao la ke	502
+萨艾提汗艾散	sa ai ti han ai san	143
+萨旦提罕安班尔	sa dan ti han an ban er	532
+萨丽海伊力哈木	sa li hai yi li ha mu	630
+赛菲耶赛麦提	sai fei ye sai mai ti	515
+赛丽麦帕尔亥提	sai li mai pa er hai ti	612
+赛丽麦热合曼	sai li mai re he man	580
+赛买提艾海提	sai mai ti ai hai ti	253
+赛麦提拜科日	sai mai ti bai ke ri	571
+赛麦提克依木	sai mai ti ke yi mu	517
+赛买提毛拉克	sai mai ti mao la ke	633
+赛买提穆图拉	sai mai ti mu tu la	563
+桑翠兰	sang cui lan	483
+沙依杜拉塞麦提	sha yi du la sai mai ti	561
+邵安乐	shao an le	63
+邵银海	shao yin hai	180
+邵云清	shao yun qing	179
+沈殿雄	shen dian xiong	227
+沈刚	shen gang	146
+沈俊杰	shen jun jie	522
+沈小福	shen xiao fu	596
+沈昕睿	shen xin rui	225
+沈秀英	shen xiu ying	178
+沈雅琪	shen ya qi	323
+沈玉芹	shen yu qin	54
+沈玉全	shen yu quan	524
+史发福	shi fa fu	97
+石伟	shi wei	544
+史晓丽	shi xiao li	95
+石柱	shi zhu	339
+斯拉木江热合曼	si la mu jiang re he man	531
+司马义艾麦提	si ma yi ai mai ti	389
+司马义甫依东	si ma yi fu yi dong	359
+宋翠风	song cui feng	399
+宋协风	song xie feng	424
+苏比伊努尔赛麦提	su bi yi nu er sai mai ti	568
+苏麦娅依山	su mai ya yi shan	135
+苏买叶毛衣东	su mai ye mao yi dong	403
+苏启雪	su qi xue	191
+谭冲	tan chong	3
+谭建斌	tan jian bin	18
+谭晶	tan jing	1
+谭康明	tan kang ming	4
+谭小纯	tan xiao chun	15
+谭振林	tan zhen lin	16
+谭政	tan zheng	2
+提依甫热木提	ti yi fu re mu ti	398
+田风云	tian feng yun	217
+图尔妮萨古丽热合曼	tu er ni sa gu li re he man	121
+吐尔孙纳依木沙	tu er sun na yi mu sha	414
+吐尔逊玉素甫	tu er xun yu su fu	302
+吐汗买买提	tu han mai mai ti	448
+吐拉古力吐尔地	tu la gu li tu er di	87
+吐拉汗巴吾东	tu la han ba wu dong	358
+吐尼沙古丽吐尔逊	tu ni sha gu li tu er xun	300
+吐尼沙汗木沙	tu ni sha han mu sha	397
+吐尼沙汗吐尔地	tu ni sha han tu er di	382
+托乎提汗阿不都热依木	tuo hu ti han a bu dou re yi mu	393
+托乎提汗主努	tuo hu ti han zhu nu	402
+王斌	wang bin	627
+王婵	wang chan	74
+王诚	wang cheng	105
+王大能	wang da neng	170
+王根牛	wang gen niu	468
+王国俊	wang guo jun	183
+王花秀	wang hua xiu	324
+王会平	wang hui ping	327
+王会英	wang hui ying	394
+王江	wang jiang	92
+王江兰	wang jiang lan	552
+王杰	wang jie	205
+王丽	wang li	84
+王立立	wang li li	547
+王启兵	wang qi bing	52
+王倩瑶	wang qian yao	147
+王青云	wang qing yun	175
+王世萍	wang shi ping	430
+王诗琦	wang shi qi	586
+王诗怡	wang shi yi	587
+王守芳	wang shou fang	10
+王树兰	wang shu lan	215
+王书林	wang shu lin	72
+王水年	wang shui nian	182
+王伟	wang wei	623
+王贤雅	wang xian ya	91
+王晓霞	wang xiao xia	145
+王新福	wang xin fu	625
+王新国	wang xin guo	443
+王新虎	wang xin hu	536
+王新华	wang xin hua	186
+王新龙	wang xin long	628
+王秀玲	wang xiu ling	44
+王旭升	wang xu sheng	103
+王旭鑫	wang xu xin	102
+王雪花	wang xue hua	465
+王雪勇	wang xue yong	466
+王尧	wang yao	441
+王玉海	wang yu hai	58
+王玉兰	wang yu lan	508
+王展	wang zhan	229
+王哲	wang zhe	70
+王志权	wang zhi quan	71
+王子赫	wang zi he	626
+王梓旭	wang zi xu	50
+王紫萱	wang zi xuan	49
+魏浩岩	wei hao yan	57
+魏宏兵	wei hong bing	69
+魏军军	wei jun jun	67
+魏丽	wei li	235
+魏莉	wei li	66
+魏仁州	wei ren zhou	24
+魏艳红	wei yan hong	226
+吾甫尔喀司木	wu fu er ka si mu	447
+吾卖尔木明	wu mai er mu ming	585
+吴美荣	wu mei rong	152
+吾热汗摸沙	wu re han mo sha	481
+吴容	wu rong	310
+吴若涵	wu ruo han	311
+吾司曼依德力司	wu si man yi de li si	337
+吴佑彬	wu you bin	313
+西日娜依木沙	xi ri na yi mu sha	413
+夏威	xia wei	22
+夏先芝	xia xian zhi	46
+向禹晨	xiang yu chen	55
+谢成云	xie cheng yun	478
+谢仁阿依亚森	xie ren a yi ya sen	608
+谢日排帕尔哈提	xie ri pai pa er ha ti	550
+邢瑞海	xing rui hai	264
+邢瑞龙	xing rui long	265
+邢瑞云	xing rui yun	28
+邢天赐	xing tian ci	53
+徐大书	xu da shu	321
+许万兰	xu wan lan	595
+薛江红	xue jiang hong	230
+薛燕	xue yan	338
+亚僧吾肖尔	ya seng wu xiao er	611
+严群花	yan qun hua	133
+杨崇	yang chong	174
+杨春芳	yang chun fang	34
+杨大庆	yang da qing	599
+杨登雨	yang deng yu	210
+杨多成	yang duo cheng	11
+杨飞博	yang fei bo	113
+杨飞勇	yang fei yong	112
+杨富志	yang fu zhi	9
+杨国桢	yang guo zhen	106
+杨辉	yang hui	164
+杨佳馨	yang jia xin	8
+杨敬伟	yang jing wei	237
+杨凯	yang kai	320
+杨侃	yang kan	107
+杨启航	yang qi hang	236
+杨启荣	yang qi rong	425
+杨四海	yang si hai	109
+杨廷举	yang ting ju	322
+杨廷淑	yang ting shu	312
+杨晓	yang xiao	108
+杨新星	yang xin xing	114
+杨秀芳	yang xiu fang	593
+杨徐	yang xu	319
+杨亚淑	yang ya shu	224
+杨永洁	yang yong jie	172
+杨永强	yang yong qiang	173
+杨珍珍	yang zhen zhen	101
+姚春玲	yao chun ling	82
+姚瑞芹	yao rui qin	96
+姚素珠	yao su zhu	56
+依巴代提麦麦提	yi ba dai ti mai mai ti	527
+伊力哈木尼吉吾拉	yi li ha mu ni ji wu la	632
+伊丽姆努尔阿不都热西提	yi li mu nu er a bu dou re xi ti	576
+伊丽姆努尔斯拉木江	yi li mu nu er si la mu jiang	525
+依山嘎依提	yi shan ga yi ti	140
+伊斯坎代尔艾海提	yi si kan dai er ai hai ti	247
+伊斯坎代尔克然木	yi si kan dai er ke ran mu	86
+伊斯砍代尔斯拉木	yi si kan dai er si la mu	526
+伊斯拉伊力克然木	yi si la yi li ke ran mu	85
+尹成水	yin cheng shui	158
+尹春莲	yin chun lian	201
+尹丽娜	yin li na	62
+尹黎伟	yin li wei	89
+玉买尔吾斯曼	yu mai er wu si man	336
+玉曼尔苏来曼	yu man er su lai man	438
+余群碧	yu qun bi	60
+玉散江安外尔	yu san jiang an wai er	493
+玉素甫江克依木	yu su fu jiang ke yi mu	516
+玉苏普江艾合麦提	yu su pu jiang ai he mai ti	118
+袁成	yuan cheng	268
+袁克昌	yuan ke chang	79
+袁鹏飞	yuan peng fei	78
+袁平	yuan ping	228
+袁姗姗	yuan shan shan	267
+袁溪遥	yuan xi yao	266
+袁学建	yuan xue jian	171
+袁学林	yuan xue lin	238
+袁学梅	yuan xue mei	177
+袁学志	yuan xue zhi	187
+袁永灵	yuan yong ling	272
+再菲如拉玉麦尔	zai fei ru la yu mai er	333
+再合拉艾力	zai he la ai li	351
+再日乃塞麦提	zai ri nai sai mai ti	548
+再依努尔安外尔	zai yi nu er an wai er	492
+则拉丽阿不拉江	ze la li a bu la jiang	290
+张彩兰	zhang cai lan	474
+张宸尔	zhang chen er	98
+张宸玮	zhang chen wei	99
+张道新	zhang dao xin	45
+张德兴	zhang de xing	213
+张桂英	zhang gui ying	440
+张国华	zhang guo hua	160
+张国礼	zhang guo li	475
+张国学	zhang guo xue	479
+张国义	zhang guo yi	472
+张慧	zhang hui	545
+张建军	zhang jian jun	35
+张金花	zhang jin hua	459
+张静宣	zhang jing xuan	243
+张峻硕	zhang jun shuo	239
+张丽英	zhang li ying	538
+张玲	zhang ling	318
+张龙真	zhang long zhen	43
+张梦蝶	zhang meng die	80
+张明芬	zhang ming fen	51
+张明兰	zhang ming lan	23
+张明珍	zhang ming zhen	214
+张鹏辉	zhang peng hui	366
+张书奇	zhang shu qi	33
+张书琴	zhang shu qin	278
+张涛	zhang tao	542
+张晓磊	zhang xiao lei	240
+张新生	zhang xin sheng	368
+张兴云	zhang xing yun	38
+张轩铭	zhang xuan ming	100
+张雅静	zhang ya jing	159
+张永华	zhang yong hua	588
+张永铭	zhang yong ming	512
+张哲	zhang zhe	558
+张舟	zhang zhou	511
+张转弟	zhang zhuan di	68
+赵传强	zhao chuan qiang	163
+赵传清	zhao chuan qing	42
+赵春梅	zhao chun mei	77
+赵峰	zhao feng	161
+赵宏霞	zhao hong xia	211
+赵巨华	zhao ju hua	94
+赵汝琼	zhao ru qiong	467
+赵锐	zhao rui	269
+赵五洲	zhao wu zhou	150
+赵新红	zhao xin hong	316
+赵燕	zhao yan	40
+赵宇升	zhao yu sheng	149
+赵元辉	zhao yuan hui	81
+郑茗轩	zheng ming xuan	279
+周培俊	zhou pei jun	76
+周中月	zhou zhong yue	75
+朱春艳	zhu chun yan	203
+朱敦隆	zhu dun long	204
+朱桂珍	zhu gui zhen	184
+朱建华	zhu jian hua	189
+朱念岭	zhu nian ling	209
+朱念喜	zhu nian xi	206
+朱叶	zhu ye	202
+孜克肉拉玉买尔	zi ke rou la yu mai er	334
+孜克茹五拉赛买提	zi ke ru wu la sai mai ti	560
+孜木然提开然木	zi mu ran ti kai ran mu	450
+祖拜丹阿布拉江	zu bai dan a bu la jiang	291
+祖力比亚牙生	zu li bi ya ya sheng	254
+祖丽皮耶克热木	zu li pi ye ke re mu	449
+佐合热古丽热合曼	zuo he re gu li re he man	528
+佐热古丽吾卖尔	zuo re gu li wu mai er	584
+左扎古丽艾亥买提	zuo zha gu li ai hai mai ti	408

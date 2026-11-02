@@ -1,0 +1,70 @@
+# 词库名称: 新乐方言
+# 词库分类: 方言
+# 词库描述: 为了方便家里亲戚老人们打字，制作了此方言词库。
+# 词条样例: 几个儿、晌乎、黑家、哄哩、谝示、透兰
+# 解析词数: 63
+# 解析异常: 0
+
+棒棒	bang bang	25
+别孵	bie fu	23
+不晓哩	bu xiao li	7
+不粘	bu zhan	52
+不占气	bu zhan qi	6
+草鸡	cao ji	40
+柴胡	chai hu	17
+昌果	chang guo	18
+吵包子	chao bao zi	13
+吃嘛糊	chi ma hu	38
+闯虫	chuang chong	16
+大佰	da bai	9
+大大	da da	10
+当家里	dang jia li	15
+得劲儿	de jin er	29
+肚鼻脐	du bi qi	37
+发废	fa fei	14
+嘎咕	ga gu	43
+噶古	ga gu	4
+干月	gan yue	30
+咯唠	ge lao	46
+各腻	ge ni	32
+胳肘窝	ge zhou wo	35
+股得下	gu dei xia	48
+黑家	hei jia	55
+黑介	hei jie	56
+哄哩	hong li	51
+后昂	hou ang	57
+几个儿	ji ge er	63
+几年	ji nian	54
+结记	jie ji	42
+妗子	jin zi	8
+磕忒盖尔	ke tei gai er	34
+口不里	kou bu li	49
+老鸹	lao gua	24
+茅子	mao zi	19
+明个儿	ming ge er	61
+脑袋瓜顶儿	nao dai gua ding er	33
+能带	neng dai	39
+腻歪	ni wai	31
+年生个儿	nian sheng ge er	53
+谝示	pian shi	50
+前晌	qian shang	59
+晌乎	shang hu	58
+婶儿	shen er	11
+使蹿了	shi cuan le	2
+使里慌	shi li huang	3
+数划	shu hua	45
+速珠儿	su zhu er	26
+挑蛋	tiao dan	44
+透兰	tou lan	47
+偎蹭	wei ceng	41
+吸溜	xi liu	5
+蝎虎路子	xie hu lu zi	22
+夜个儿	ye ge er	62
+也拉盖尔	ye la gai er	36
+油龙	you long	27
+早身起来	zao shen qi lai	60
+自挠	zi nao	28
+子一鸟	zi yi niao	21
+子一鸟牛	zi yi niao niu	20
+揍饭	zou fan	12
+揍嘛起兰	zou ma qi lan	1

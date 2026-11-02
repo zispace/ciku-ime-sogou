@@ -1,0 +1,96 @@
+# 词库名称: 台湾历史组织机构
+# 词库分类: 台湾
+# 词库描述: 台湾历史组织机构，有些本该加“”的，因为输入法不允许，所以没有加，请大家使用时注意。
+# 词条样例: 中央大陆工作指导小组、中央图书馆、中华文化复兴运动推行委员会、中华体育研究院、中华战略学会
+# 解析词数: 89
+# 解析异常: 0
+
+大陆工作会报	da lu gong zuo hui bao	86
+地方法院	di fang fa yuan	41
+二二八事件处理委员会	er er ba shi jian chu li wei yuan hui	89
+妇女研究室	fu nv yan jiu shi	35
+高等法院	gao deng fa yuan	7
+高雄市政府	gao xiong shi zheng fu	8
+革命实践研究院	ge ming shi jian yan jiu yuan	19
+公务员惩戒委员会	gong wu yuan cheng jie wei yuan hui	64
+光复大陆设计研究委员会	guang fu da lu she ji yan jiu wei yuan hui	40
+国策顾问委员会	guo ce gu wen wei yuan hui	21
+国家安全会议	guo jia an quan hui yi	25
+国家安全局	guo jia an quan ju	24
+国家长期发展科学委员会	guo jia chang qi fa zhan ke xue wei yuan hui	26
+国家建设研究会	guo jia jian she yan jiu hui	23
+国家科学委员会	guo jia ke xue wei yuan hui	22
+国军退除役官兵就业辅导委员会	guo jun tui chu yi guan bing jiu ye fu dao wei yuan hui	27
+国立故宫博物馆	guo li gu gong bo wu guan	31
+国立历史博物馆	guo li li shi bo wu guan	30
+国民大会	guo min da hui	29
+国民党台湾党部	guo min dang tai wan dang bu	28
+国史馆	guo shi guan	32
+皇民奉公会	huang min feng gong hui	13
+家庭协谈中心	jia ting xie tan zhong xin	6
+监察院	jian cha yuan	9
+经济建设委员会	jing ji jian she wei yuan hui	20
+警政署	jing zheng shu	1
+警政组织	jing zheng zu zhi	2
+军事新闻通讯社	jun shi xin wen tong xun she	37
+考试院	kao shi yuan	42
+科学发展指导委员会	ke xue fa zhan zhi dao wei yuan hui	15
+科学教育委员会	ke xue jiao yu wei yuan hui	14
+立法院	li fa yuan	61
+力行小组	li xing xiao zu	88
+临时土地调查局	lin shi tu di diao cha ju	16
+农复会	nong fu hui	36
+澎湖巡检司	peng hu xun jian si	3
+青年辅导委员会	qing nian fu dao wei yuan hui	33
+青少年辅导中心	qing shao nian fu dao zhong xin	34
+日本台湾总督府	ri ben tai wan zong du fu	65
+三大报业集团	san da bao ye ji tuan	87
+生管会	sheng guan hui	62
+生命线	sheng ming xian	63
+世界书局股份有限公司	shi jie shu ju gu fen you xian gong si	59
+司法院	si fa yuan	45
+司法院大法官会议	si fa yuan da fa guan hui yi	44
+台北市生命线协会	tai bei shi sheng ming xian xie hui	58
+台北市政府	tai bei shi zheng fu	57
+台湾电视台	tai wan dian shi tai	54
+台湾省国民就业辅导中心	tai wan sheng guo min jiu ye fu dao zhong xin	50
+台湾省立博物馆	tai wan sheng li bo wu guan	52
+台湾省临时省议会	tai wan sheng lin shi sheng yi hui	48
+台湾省议会	tai wan sheng yi hui	51
+台湾省政府	tai wan sheng zheng fu	49
+台湾事务局	tai wan shi wu ju	53
+台湾通讯社	tai wan tong xun she	47
+台湾中华书局股份有限公司	tai wan zhong hua shu ju gu fen you xian gong si	55
+台湾专卖局	tai wan zhuan mai ju	56
+台湾总督府评议会	tai wan zong du fu ping yi hui	46
+五五政策研究会	wu wu zheng ce yan jiu hui	85
+厦门大学台湾研究所	xia men da xue tai wan yan jiu suo	5
+宪政研讨委员会	xian zheng yan tao wei yuan hui	11
+行政法院	xing zheng fa yuan	39
+行政院	xing zheng yuan	38
+研究发展考核委员会	yan jiu fa zhan kao he wei yuan hui	18
+幼狮通讯社	you shi tong xun she	43
+原子能委员会	yuan zi neng wei yuan hui	10
+战略顾问委员会	zhan lue gu wen wei yuan hui	17
+正中书局股份有限公司	zheng zhong shu ju gu fen you xian gong si	60
+中国电视公司	zhong guo dian shi gong si	69
+中国广播公司	zhong guo guang bo gong si	70
+中国国民党中央改造委员会	zhong guo guo min dang zhong yang gai zao wei yuan hui	66
+中国国民党中央委员会	zhong guo guo min dang zhong yang wei yuan hui	67
+中国社会科学院台湾研究所	zhong guo she hui ke xue yuan tai wan yan jiu suo	68
+中华电视台	zhong hua dian shi tai	75
+中华民国政府	zhong hua min guo zheng fu	74
+中华体育研究院	zhong hua ti yu yan jiu yuan	73
+中华文化复兴运动推行委员会	zhong hua wen hua fu xing yun dong tui xing wei yuan hui	76
+中华战略学会	zhong hua zhan lue xue hui	72
+中欧贸易促进会	zhong ou mao yi cu jin hui	71
+中山科学研究院	zhong shan ke xue yan jiu yuan	84
+中央大陆工作指导小组	zhong yang da lu gong zuo zhi dao xiao zu	83
+中央广播电台	zhong yang guang bo dian tai	82
+中央通讯社	zhong yang tong xun she	77
+中央图书馆	zhong yang tu shu guan	81
+中央图书馆台湾分馆	zhong yang tu shu guan tai wan fen guan	80
+中央选举委员会	zhong yang xuan ju wei yuan hui	78
+中央研究院	zhong yang yan jiu yuan	79
+总统府	zong tong fu	12
+最高法院	zui gao fa yuan	4

@@ -1,0 +1,248 @@
+# 词库名称: 朔县话
+# 词库分类: 方言
+# 词库描述: 不断编辑中,请大家直接在评论中指正
+# 词条样例: 啦lan、鸬lou、色sa、叔sou、铁qia
+# 解析词数: 241
+# 解析异常: 0
+
+艹决	ao jue	43
+白花	bai hua	215
+白日	bai ri	201
+半后晌	ban hou shang	194
+半前晌	ban qian shang	195
+背锅	bei guo	171
+崩颅	beng lu	179
+冰凌	bing ling	128
+剥掐	bo qia	62
+不好过	bu hao guo	100
+不净眼	bu jing yan	7
+不听说	bu ting shuo	72
+不正色	bu zheng se	24
+草鸡	cao ji	161
+草驴	cao lv	163
+馋色	chan se	168
+朝理	chao li	61
+撑扭	cheng niu	54
+抽架	chou jia	55
+瞅欠	chou qian	42
+出溜	chu liu	79
+打帮	da bang	91
+大大	da da	240
+大豆	da dou	121
+大兄嫂	da xiong sao	224
+大爷	da ye	235
+打早	da zao	196
+呆猛	dai meng	106
+担心	dan xin	40
+当家哩	dang jia li	232
+当家人	dang jia ren	239
+倒插	dao cha	118
+捣古记	dao gu ji	85
+倒嚼	dao jiao	149
+丢盹	diu dun	47
+丢炭	diu tan	123
+动气	dong qi	4
+督及	du ji	81
+督楦	du xuan	90
+断	duan	87
+蹲底	dun di	102
+儿狗	er gou	167
+耳心	er xin	173
+发引	fa yin	95
+放绛	fang jiang	130
+妨主	fang zhu	10
+粉面	fen mian	120
+风门	feng men	189
+盖物	gai wu	117
+圪八	ge ba	124
+圪背	ge bei	67
+圪谄	ge chan	68
+圪出	ge chu	59
+圪出八蛋	ge chu ba dan	35
+圪出溜皮	ge chu liu pi	34
+圪捣	ge dao	69
+圪低打隐	ge di da yin	3
+圪顶	ge ding	160
+圪蚪	ge dou	139
+圪赌	ge du	172
+圪儿	ge er	41
+各共	ge gong	2
+疙鬼	ge gui	12
+搁记	ge ji	83
+圪搅	ge jiao	64
+圪蹴	ge jiu	93
+圪敛	ge lian	63
+圪蛉	ge ling	145
+圪森	ge sen	48
+圪台	ge tai	187
+圪头儿	ge tou er	65
+圪膝	ge xi	175
+圪阴	ge yin	27
+圪隐	ge yin	49
+圪乍	ge zha	58
+疙渣	ge zha	119
+圪吱	ge zhi	66
+胳肘窝	ge zhou wo	176
+骨碌	gu lu	94
+姑爷	gu ye	219
+锅头	guo tou	184
+号春	hao chun	155
+嚎哨	hao shao	44
+后巴巴	hou ba ba	178
+后儿	hou er	204
+后晌	hou shang	199
+后生	hou sheng	223
+后燕儿窝	hou yan er wo	177
+乎揽风	hu lan feng	127
+花大精	hua da jing	136
+滑耍	hua shua	5
+黄糕	huang gao	114
+慌慌儿哩	huang huang er li	60
+灰茬	hui cha	214
+灰鬼	hui gui	212
+灰货	hui huo	213
+机明	ji ming	22
+家巴雀儿	jia ba que er	142
+嚼剁	jiao duo	104
+叫驴	jiao lv	164
+疥蛤蟆	jie ha ma	140
+结颏	jie ke	216
+今儿	jin er	209
+精巴	jing ba	23
+克撩	ke liao	80
+可喜	ke xi	30
+拉圪旦	la ge dan	56
+拉蛄	la gu	138
+拉乎	la hu	21
+来不来	lai bu lai	29
+赖皮	lai pi	17
+烂腌菜	lan yan cai	109
+郎猫儿	lang mao er	166
+老伴	lao ban	228
+老汉	lao han	231
+姥姥	lao lao	236
+姥乜	lao mie	237
+老娘娘	lao niang niang	227
+老婆	lao po	229
+老人	lao ren	226
+老色	lao se	82
+老头儿	lao tou er	230
+老外后儿	lao wai hou er	202
+老鸦	lao ya	144
+姥爷	lao ye	238
+冷蛋	leng dan	129
+凉	liang	16
+凉壶	liang hu	15
+凉哨	liang shao	125
+撩逗	liao dou	53
+溜舔	liu tian	6
+笼床	long chuang	115
+龙马蛛蛛	long ma zhu zhu	137
+鸬鸬	lu lu	162
+漫群	man qun	154
+猫腻	mao ni	108
+门限	men xian	188
+朦盹	meng dun	46
+迷盹	mi dun	45
+咪猫儿	mi mao er	165
+明儿	ming er	205
+拿糕	na gao	113
+耐	nai	74
+男人	nan ren	233
+年省	nian sheng	210
+尿尿	niao niao	37
+您	nin	222
+扭扭	niu niu	170
+牛牛儿	niu niu er	135
+女人	nv ren	225
+爬长	pa chang	25
+膀	pang	96
+抛躁	pao zao	103
+疲善	pi shan	13
+皮条儿	pi tiao er	148
+平不溜丢	ping bu liu diu	32
+破五	po wu	191
+扑坎	pu kan	50
+起晌	qi shang	193
+前日	qian ri	207
+前晌	qian shang	200
+抢会儿	qiang hui er	1
+呛噗	qiang pu	52
+青疥	qing jie	141
+球胡麻茬	qiu hu ma cha	33
+取灯	qu deng	122
+圈驴	quan lv	153
+然对	ran dui	105
+日粗	ri cu	11
+日能	ri neng	36
+日头	ri tou	133
+骚胡	sao hu	159
+刹车	sha che	92
+晌午	shang wu	198
+失措	shi cuo	38
+拾缀	shi zhui	71
+拴整	shuan zheng	31
+顺眼	shun yan	76
+死筋顽肉	si jin wan rou	18
+酸饭	suan fan	110
+损阴葬德	sun yin zang de	9
+堂前	tang qian	190
+讨吃	tao chi	217
+铜锤	tong chui	98
+铜圪蛋	tong ge dan	97
+头前	tou qian	192
+突死叫	tu si jiao	146
+外父	wai fu	221
+外后儿	wai hou er	203
+外母娘	wai mu niang	220
+玩艺儿	wan yi er	86
+窝叽圪囊	wo ji ge nang	19
+雾八气	wu ba qi	20
+袭人	xi ren	75
+瞎打冒撞	xia da mao zhuang	99
+瞎蜢	xia meng	134
+仙家	xian jia	211
+闲拉搭	xian la da	84
+鲜恰恰	xian qia qia	143
+先前日	xian qian ri	206
+歇心	xie xin	77
+寻	xin	241
+寻驹	xin ju	158
+寻食	xin shi	156
+兴红	xing hong	57
+星宿	xing xiu	132
+旋儿	xuan er	88
+牙叉骨	ya cha gu	169
+牙碜	ya chen	101
+伢猪	ya zhu	152
+眼滋	yan zi	174
+仰尘	yang chen	186
+阳魄	yang po	131
+窑笃	yao du	185
+约摸	yao mo	39
+咬喃	yao nan	26
+夜蝙蝠儿	ye bian fu er	147
+夜来	ye lai	208
+姨	yi	234
+意不过	yi bu guo	107
+一搭搭儿	yi da da er	182
+一搭哩	yi da li	181
+一乎揽	yi hu lan	180
+阴雾	yin wu	28
+莜面窝窝	you mian wo wo	111
+砸蛋	za dan	151
+咋楞	za leng	51
+咋睖	za leng	78
+灶火	zao huo	183
+早清	zao qing	197
+贼星	zei xing	126
+扎眼	zha yan	8
+沾布	zhan bu	116
+站栏柜哩	zhan lan gui li	89
+整戳	zheng chuo	70
+粥	zhou	112
+壮	zhuang	73
+庄户	zhuang hu	218
+仔细	zi xi	14
+走羔	zou gao	150
+走敲	zou qiao	157

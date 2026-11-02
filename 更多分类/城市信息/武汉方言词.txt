@@ -1,0 +1,284 @@
+# 词库名称: 武汉方言词
+# 词库分类: 湖北
+# 词库描述: 由于武汉方言中很多字我也不清楚写法,请大家多多指教. 我的qq号\\邮箱为407350251@qq.com 不要灌水.骂人 谢谢 注:此词库不收骂人的话,适当收录俚语
+# 词条样例: 外外、麻木、打挑瓜、是说唦、豆里
+# 解析词数: 277
+# 解析异常: 0
+
+八婆	ba po	158
+摆平	bai ping	67
+办酒酒	ban jiu jiu	74
+板马日的	ban ma ri de	239
+扳沙	ban sha	232
+板眼	ban yan	168
+抱的儿子不心疼	bao de er zi bu xin teng	16
+蹦蹦	beng beng	184
+扁担	bian dan	266
+瘪脑壳	bie nao ke	183
+不接条	bu jie tiao	65533
+不清白	bu qing bai	130
+不识黑	bu shi hei	95
+不是那个事	bu shi na ge shi	245
+不屑谈得	bu xie tan de	47
+不在点	bu zai dian	124
+不贼	bu zei	133
+不中神	bu zhong shen	229
+槽子来了	cao zi lai le	58
+岔巴子	cha ba zi	218
+长胯子	chang kua zi	180
+潮水平	chao shui ping	152
+扯皮拉筋	che pi la jin	31
+扯耶子	che ye zi	81
+称透	cheng tou	258
+吃弹子	chi dan zi	89
+吃干饭的	chi gan fan de	107
+吃花生米	chi hua sheng mi	24
+吃软饭的	chi ruan fan de	106
+抽条	chou tiao	65519
+凑角	cou jiao	62
+撮反水	cuo fan shui	48
+撮虾子	cuo xia zi	275
+答白算数	da bai suan shu	79
+打赤巴	da chi ba	257
+打撮牌	da cuo pai	86
+搭倒	da dao	39
+打嗝	da ge	82
+打晃晃	da huang huang	216
+打平和	da ping he	127
+大水冲了龙王庙	da shui chong le long wang miao	108
+打挑瓜	da tiao gua	256
+搭头	da tou	198
+带彩	dai cai	0
+带一脚	dai yi jiao	64
+单挑	dan tiao	51
+胆子粗	dan zi cu	131
+凼子	dang zi	104
+德罗	de luo	225
+嘀嘀嗒	di di da	157
+嘀哆	di duo	220
+地脑壳	di nao ke	195
+电麻木	dian ma mu	196
+点子话	dian zi hua	191
+掉得大	diao de da	224
+掉底子	diao di zi	223
+谍务	die wu	238
+斗地主	dou di zhu	61
+抖狠	dou hen	45
+豆里	dou li	243
+斗里	dou li	172
+赌狠	du hen	44
+对挖	dui wa	60
+屙粑粑	e ba ba	41
+屙尿	e niao	40
+烦搭倒了	fan da dao le	38
+翻呛	fan qiang	5
+翻翘	fan qiao	226
+翻洋	fan yang	6
+放棉条点	fang mian tiao dian	117
+服水	fu shui	65528
+浮子	fu zi	254
+嘎巴子	ga ba zi	160
+搞不清白	gao bu qing bai	234
+搞定	gao ding	66
+搞么事	gao me shi	146
+搞么斯唦	gao me si sha	235
+狗肉上不了正席	gou rou shang bu liao zheng xi	109
+刮气	gua qi	156
+挂眼科	gua yan ke	71
+拐子	guai zi	272
+馆子	guan zi	179
+鬼款	gui kuan	228
+过家家	guo jia jia	75
+裹筋	guo jin	233
+过早	guo zao	28
+哈数	ha shu	170
+好吃街	hao chi jie	176
+耗油	hao you	132
+荷包暖和	he bao nuan huo	214
+喝点水	he dian shui	143
+乎人	hu ren	14
+糊汤米酒	hu tang mi jiu	167
+花浪子	hua lang zi	164
+坏货	huai huo	186
+晃晃	huang huang	217
+混倒过	hun dao guo	13
+几大个方子	ji da ge fang zi	141
+几大个意思	ji da ge yi si	142
+家家	jia jia	265
+捡倒	jian dao	32
+拣的当买的	jian de dang mai de	25
+贱三爷	jian san ye	215
+尖子	jian zi	182
+讲胃口	jiang wei kou	98
+嚼叽	jiao ji	222
+嚼腮	jiao sai	221
+接条	jie tiao	65534
+紧媚紧媚	jin mei jin mei	65529
+惊昂鬼叫	jing ang gui jiao	65524
+掬倒	ju dao	37
+佧把长	ka ba chang	116
+开弹子房	kai dan zi fang	84
+开方子	kai fang zi	144
+开了和	kai le he	55
+口条	kou tiao	185
+胯子	kua zi	260
+来菜	lai cai	91
+癞子	lai zi	199
+老菜苔	lao cai tai	174
+老几	lao ji	268
+老姆妈	lao mu ma	103
+老娘	lao niang	273
+老亲娘	lao qin niang	269
+老亲爷	lao qin ye	270
+老油条	lao you tiao	202
+擂倒	lei dao	33
+擂肥	lei fei	274
+利唰	li shua	136
+里头	li tou	171
+撩撇	liao pie	135
+灵醒	ling xing	259
+流猫尿	liu mao niao	42
+麻木	ma mu	267
+麻脑壳	ma nao ke	213
+码卡子	ma qia zi	52
+麻子	ma zi	181
+瞒倒	man dao	34
+蛮向阳	man xiang yang	114
+蛮扎得	man zha de	219
+蛮扎实	man zha shi	263
+铆倒	mao dao	247
+茅赖	mao lai	80
+铆起	mao qi	248
+冇学熟	mao xue shu	150
+么事	me shi	145
+么斯	me si	252
+么样	me yang	244
+没得	mei de	251
+没得么捞么	mei de me lao me	10
+媒地媒气地	mei di mei qi de	65530
+闷倒怀里	men dao huai li	123
+闷罐子	men guan zi	210
+闷鸡子啄白米	men ji zi zhuo bai mi	65523
+棉条	mian tiao	118
+面窝	mian wo	105
+那谈鬼	na tan gui	11
+拿我们当点混	na wo men dang dian hun	4
+闹醒幌	nao xing huang	88
+闹眼子	nao yan zi	83
+闹药	nao yao	166
+闹窑	nao yao	87
+你黑我	ni hei wo	277
+你莫跟老子翻	ni mo gen lao zi fan	242
+你吓我	ni xia wo	148
+你要么样	ni yao me yang	241
+念条	nian tiao	77
+娘娘	niang niang	264
+呕气	ou qi	9
+跑得快	pao de kuai	57
+跑梭	pao suo	59
+屁耙了地	pi ba le di	140
+屁的屁气	pi de pi qi	65531
+屁得有瘾	pi dei you yin	122
+屁机	pi ji	155
+屁机油	pi ji you	206
+皮袢	pi pan	65518
+坯子坏了	pi zi huai le	26
+骗你是地上爬的	pian ni shi di shang pa de	20
+撇脚	pie jiao	187
+撇胯子	pie kua zi	188
+撇撇	pie pie	204
+起了篓子	qi le lou zi	93
+起篓子	qi lou zi	94
+翘胯子	qiao kua zi	230
+敲死	qiao si	231
+日哄	ri hong	85
+肉闷到饭里头吃	rou men dao fan li tou chi	65522
+散了黄	san le huang	1
+傻鸟	sha niao	163
+上馆子	shang guan zi	177
+苕吃哈胀	shao chi ha zhang	262
+苕货	shao huo	162
+苕头耨脑	shao tou nou nao	121
+苕头日脑	shao tou ri nao	240
+是那个调调	shi na ge diao diao	151
+是那个事	shi na ge shi	246
+是说唦	shi shuo sha	250
+耍拉	shua la	249
+刷喇	shua la	137
+水货	shui huo	190
+送到六角亭去	song dao liu jiao ting qu	19
+算得了个么事	suan de liao ge me shi	129
+算了	suan le	30
+算了沙	suan le sha	29
+抬石头	tai shi tou	128
+谈鬼	tan gui	12
+谈朋友	tan peng you	72
+讨人嫌	tao ren xian	119
+条举	tiao ju	255
+挑土	tiao tu	276
+条子	tiao zi	261
+听了头	ting le tou	138
+头都是疼的	tou dou shi teng de	2
+图撩撇	tu liao pie	134
+挖倒	wa dao	35
+挖倒脑壳	wa dao nao ke	192
+挖倒头	wa dao tou	193
+挖地脑壳	wa di nao ke	194
+挖过来	wa guo lai	36
+外头玩的	wai tou wan de	201
+外外	wai wai	271
+弯管子	wan guan zi	236
+玩条	wan tiao	54
+玩头	wan tou	159
+湾子	wan zi	173
+望倒	wang dao	18
+望倒搞	wang dao gao	17
+我的老姆妈	wo de lao mu ma	102
+我服你的嘬	wo fu ni de zuo	65527
+挝塞地	wo sai di	126
+我识你的黑	wo shi ni de hei	65526
+我信你的邪	wo xin ni de xie	65525
+乌拉希	wu la xi	100
+洗了睡	xi le shui	69
+稀皮流水	xi pi liu shui	43
+瞎款	xia kuan	227
+吓老子一跳	xia lao zi yi tiao	147
+下桥	xia qiao	165
+向阳	xiang yang	115
+晓得	xiao de	63
+小罗子	xiao luo zi	211
+小屁嫩子	xiao pi nen zi	212
+消夜	xiao ye	27
+斜货	xie huo	189
+信得足	xin de zu	120
+心里没得数	xin li mei de shu	237
+信邪	xin xie	73
+醒倒媚	xing dao mei	65532
+行吟阁	xing yin ge	178
+蓄条子	xu tiao zi	208
+絮子罗唆	xu zi luo suo	78
+学得熟	xue de shu	149
+眼水	yan shui	161
+养血	yang xue	15
+要不得	yao bu de	46
+要哭不得嘴瘪	yao ku bu de zui bie	21
+有板眼	you ban yan	23
+有一谈	you yi tan	113
+有一腿	you yi tui	65520
+在点	zai dian	125
+在外头晃	zai wai tou huang	68
+灶妈子	zao ma zi	253
+造孽	zao nie	139
+诈倒搞	zha dao gao	8
+诈倒裹	zha dao guo	7
+扎心	zha xin	154
+占香因	zhan xiang yin	65
+照板	zhao ban	65535
+照直说	zhao zhi shuo	22
+撞猴子	zhuang hou zi	49
+桩子稳	zhuang zi wen	112
+足死人	zu si ren	96
+嘴劲	zui jing	153
+最屁	zui pi	110
+坐了的士	zuo le di shi	56
+做笼子	zuo long zi	53

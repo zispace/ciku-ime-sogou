@@ -1,0 +1,57 @@
+# 词库名称: 保定流利词库
+# 词库分类: 河北
+# 词库描述: 保定流利词库使有关保定的输入更加流利！
+# 词条样例: 金专、五四东路、保定公交、驴肉火烧、保定人才网
+# 解析词数: 50
+# 解析异常: 0
+
+白洋淀	bai yang dian	1
+保百	bao bai	29
+保定地图	bao ding di tu	10
+保定电视台	bao ding dian shi tai	22
+保定方言	bao ding fang yan	16
+保定公交	bao ding gong jiao	32
+保定话	bao ding hua	15
+保定火车站	bao ding huo che zhan	33
+保定金专	bao ding jin zhuan	43
+保定流利词库	bao ding liu li ci ku	50
+保定频道	bao ding pin dao	18
+保定汽车站	bao ding qi che zhan	34
+保定热线	bao ding re xian	24
+保定人	bao ding ren	5
+保定人才网	bao ding ren cai wang	11
+保定市人才市场	bao ding shi ren cai shi chang	19
+保定市委党校	bao ding shi wei dang xiao	45
+保定市政府	bao ding shi zheng fu	21
+保定师专	bao ding shi zhuan	41
+保定在线	bao ding zai xian	23
+保定政府信息网	bao ding zheng fu xin xi wang	20
+北国	bei guo	27
+北国商城	bei guo shang cheng	28
+长城南大街	chang cheng nan da jie	36
+大福源	da fu yuan	30
+定州焖子	ding zhou men zi	13
+东风公园	dong feng gong yuan	25
+古莲池	gu lian chi	2
+古莲花池	gu lian hua chi	3
+河北大学	he bei da xue	49
+河北农大	he bei nong da	47
+河北农业大学	he bei nong ye da xue	48
+河大	he da	46
+河间驴肉	he jian lv rou	12
+合作路	he zuo lu	35
+金专	jin zhuan	42
+军校广场	jun xiao guang chang	31
+莲花池	lian hua chi	4
+驴肉火烧	lv rou huo shao	14
+三利	san li	7
+三利集团	san li ji tuan	8
+三利毛线	san li mao xian	9
+三十八军	san shi ba jun	26
+市委党校	shi wei dang xiao	44
+天威	tian wei	6
+五四东路	wu si dong lu	40
+五四路地道桥	wu si lu di dao qiao	37
+五四西路	wu si xi lu	38
+五四中路	wu si zhong lu	39
+心急吃不了热豆腐	xin ji chi bu liao re dou fu	17

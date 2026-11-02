@@ -1,0 +1,105 @@
+# 词库名称: 潮汕方言
+# 词库分类: 广东
+# 词库描述: 潮汕方言
+# 词条样例: 勿节死人、滴汤、够硬、亿房、头王王、唔晓
+# 解析词数: 98
+# 解析异常: 0
+
+白仁	bai ren	59
+败象	bai xiang	22
+半路债	ban lu zhai	41
+半桶屎	ban tong shi	42
+痴膏	chi gao	60
+池个	chi ge	91
+豉油	chi you	17
+臭相	chou xiang	80
+搭埠	da bu	12
+大力死	da li si	47
+大人弯奴囝直	da ren wan nu jian zhi	36
+大细胆	da xi dan	43
+大细目	da xi mu	44
+刀截蕹菜	dao jie weng cai	30
+地个	di ge	77
+滴汤	di tang	89
+帝政仔	di zheng zi	74
+东施头	dong shi tou	84
+东司头老石部	dong si tou lao shi bu	25
+肚困	du kun	51
+飞龙	fei long	61
+缶开嘴大富贵	fou kai zui da fu gui	90
+浮景	fu jing	48
+父母斗咬奴囝相捞	fu mu dou yao nu jian xiang lao	33
+咯抽	ge chou	87
+宫蕉	gong jiao	10
+够市	gou shi	88
+够硬	gou ying	86
+好然	hao ran	8
+喉搭	hou da	64
+假力洗茶渣	jia li xi cha zha	40
+剪螺	jian luo	14
+脚仓绑蛤丩	jiao cang bang ha jiu	28
+脚车	jiao che	50
+脚皮欠路债	jiao pi qian lu zhai	38
+胶已	jiao yi	79
+静过夜	jing guo ye	3
+浪险	lang xian	73
+老妈宫粽球	lao ma gong zong qiu	26
+老实终龟在	lao shi zhong gui zai	5
+老爷保贺	lao ye bao he	24
+六月大菜	liu yue da cai	31
+楼顶	lou ding	71
+罗哩	luo li	54
+卖想	mai xiang	85
+眠床	mian chuang	75
+面皮厚过党丝墙	mian pi hou guo dang si qiang	2
+目涩	mu se	52
+奶帕	nai pa	13
+奴仔	nu zi	1
+平安当大赚	ping an dang da zhuan	37
+青夜学手电	qing ye xue shou dian	32
+肉矮	rou ai	67
+三斗油麻倒无粒落耳	san dou you ma dao wu li luo er	34
+散哭父	san ku fu	66
+涩脾	se pi	11
+煞仔	sha zi	58
+生莫死	sheng mo si	68
+食茶	shi cha	4
+手扶	shou fu	56
+叔恶死	shu e si	95
+衰人	shuai ren	70
+四散担	si san dan	93
+讨债仔	tao zhai zi	72
+通街市猎无	tong jie shi lie wu	19
+头王王	tou wang wang	82
+未学行先学飞	wei xue xing xian xue fei	35
+无变	wu bian	53
+无父仔	wu fu zi	49
+无脚蟹	wu jiao xie	46
+勿节死人	wu jie si ren	98
+勿拉做是	wu la zuo shi	20
+勿哩	wu li	15
+唔晓	wu xiao	81
+乌燕配青脚	wu yan pei qing jiao	39
+无影无迹	wu ying wu ji	94
+唔珍对	wu zhen dui	65
+唔知	wu zhi	9
+洗亿	xi yi	57
+下是做泥	xia shi zuo ni	96
+相护	xiang hu	21
+相骂	xiang ma	16
+小到堆	xiao dao dui	69
+小理死	xiao li si	23
+腥汤	xing tang	18
+秀才读弦诗	xiu cai du xian shi	29
+牙工	ya gong	76
+鸭仔跳东施	ya zai tiao dong shi	7
+一肚火	yi du huo	45
+亿房	yi fang	83
+赢老爷	ying lao ye	55
+早死仔	zao si zi	6
+煮食	zhu shi	78
+竹叶包沙母	zhu ye bao sha mu	27
+专爱	zhuan ai	92
+姿娘	zi niang	63
+走仔	zou zi	62
+做泥	zuo ni	97

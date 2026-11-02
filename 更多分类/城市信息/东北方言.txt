@@ -1,0 +1,117 @@
+# 词库名称: 东北方言
+# 词库分类: 吉林
+# 词库描述: 别人也有，但有错误。
+# 词条样例: 墨迹、半拉克叽、笨笨咔咔、摽劲儿、拉倒
+# 解析词数: 110
+# 解析异常: 0
+
+哀咕	ai gu	64
+挨剋	ai ke	66
+挨梃	ai ting	65
+爱小儿	ai xiao er	63
+爱咋咋地	ai za za di	99
+嗷嗷	ao ao	23
+叭叭的	ba ba de	60
+八杆子拨拉不着	ba gan zi bo la bu zhao	62
+把家虎儿	ba jia hu er	54
+拔尖儿	ba jian er	56
+拔犟眼子	ba jiang yan zi	55
+巴锔子	ba ju zi	59
+扒拉	ba la	86
+笆篱子	ba li zi	58
+扒瞎	ba xia	57
+八字没一撇	ba zi mei yi pie	61
+掰扯	bai che	93
+摆儿摆儿的	bai er bai er de	52
+败家	bai jia	51
+败家子儿	bai jia zi er	50
+白眼狼儿	bai yan lang er	53
+板板正正	ban ban zheng zheng	48
+班儿对班儿	ban er dui ban er	49
+半拉克叽	ban la ke ji	70
+棒槌	bang chui	47
+苞米茬子	bao mi cha zi	80
+包屈	bao qu	46
+备不住	bei bu zhu	45
+笨笨咔咔	ben ben ka ka	44
+彪乎乎	biao hu hu	43
+摽劲儿	biao jin er	42
+瘪茄子	bie qie zi	40
+憋屈	bie qu	41
+饽饽	bo bo	39
+卜楞	bo leng	16
+不打锛儿	bu da ben er	36
+不是物	bu shi wu	38
+不玩儿活儿	bu wan er huo er	35
+不着调	bu zhao diao	37
+岔纰	cha pi	27
+吵儿巴火	chao er ba huo	92
+扯犊子	che du zi	109
+臭得瑟	chou de se	105
+倒骑驴	dao qi lv	2
+倒腾	dao teng	12
+得瑟	de se	106
+犊子	du zi	110
+嗯呐	en na	101
+二百五	er bai wu	1
+二倚子	er yi zi	104
+噶哈	ga ha	98
+噶哈嗫	ga ha nie	96
+噶哈玩意儿	ga ha wan yi er	97
+赶趟	gan tang	29
+隔路	ge lu	34
+滚犊子	gun du zi	108
+好使	hao shi	3
+黑瞎子	hei xia zi	75
+忽悠	hu you	21
+祸祸	huo huo	91
+喞个啷	ji ge lang	19
+急歪	ji wai	84
+鲫鱼瓜子	ji yu gua zi	83
+卡吧裆	ka ba dang	81
+拉倒	la dao	30
+老鼻子了	lao bi zi le	95
+唠嗑	lao ke	67
+老么卡刺眼	lao me ka ci yan	13
+冷不丁	leng bu ding	20
+撩扯	liao che	68
+撩闲	liao xian	69
+蚂蛉	ma ling	73
+麻溜	ma liu	94
+蚂蚱子	ma zha zi	74
+埋汰	mai tai	102
+毛楞	mao leng	32
+墨迹	mo ji	107
+挠岗	nao gang	18
+脑瓜子	nao gua zi	15
+闹挺	nao ting	24
+脑袖子	nao xiu zi	14
+破闷儿	po men er	77
+欠儿不登	qian er bu deng	87
+欠儿欠儿的	qian er qian er de	88
+缺八辈德	que ba bei de	5
+上赶子	shang gan zi	85
+神神叨叨	shen shen dao dao	7
+水梢	shui shao	17
+水趟尿裤	shui tang niao ku	8
+死乞白列	si qi bai lie	26
+体腾	ti teng	28
+土瘪	tu bie	25
+突掳	tu lu	9
+妥了	tuo le	22
+乌了巴涂	wu le ba tu	31
+舞舞圈圈	wu wu quan quan	4
+显摆	xian bai	103
+小鸡炖蘑菇	xiao ji dun mo gu	78
+小抠儿	xiao kou er	33
+邪乎	xie hu	11
+熊瞎子	xiong xia zi	76
+虚头巴脑	xu tou ba nao	6
+血了糊连	xue le hu lian	72
+寻思	xun si	10
+眼力见儿	yan li jian er	82
+扬得二正	yang de er zheng	71
+咋地	za di	100
+咋整	za zheng	90
+沾包	zhan bao	89
+猪肉炖粉条	zhu rou dun fen tiao	79

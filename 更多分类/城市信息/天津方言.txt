@@ -1,0 +1,117 @@
+# 词库名称: 天津方言
+# 词库分类: 天津
+# 词库描述: 大家一起添加咱们天津的方言，健康点的，因为有规定么，任何人在该栏目上传的作品不得违反中华人民共和国法律法规，不得有反动、色情、暴力、迷信、侮辱、诽谤及宣扬种族歧视、破坏民族团结的内容。
+# 词条样例: 挣崴、踢蹬罐儿、轻钱儿惹重钱儿、抬槓、逗闷子、嗔着
+# 解析词数: 110
+# 解析异常: 0
+
+熬鳔	ao biao	70
+拔闯	ba chuang	75
+吧唧	ba ji	48
+拔裂儿	ba lie er	47
+八万和小白脸儿	ba wan he xiao bai lian er	81
+白吃饱儿	bai chi bao er	46
+白话	bai hua	45
+摆谱儿	bai pu er	43
+白眼儿	bai yan er	44
+半参子	ban can zi	42
+拌蒜了	ban suan le	41
+膀大力的	bang da li de	40
+棒硬	bang ying	39
+报儿	bao er	37
+包涵	bao han	50
+爆皮	bao pi	36
+抱热火罐儿	bao re huo guan er	35
+包圆儿	bao yuan er	38
+备不住	bei bu zhu	33
+倍儿	bei er	31
+贝儿贝儿	bei er bei er	32
+背黑锅	bei hei guo	34
+呗尊	bei zun	53
+比划	bi hua	30
+不分流儿	bu fen liu er	29
+不够揍儿	bu gou zou er	28
+不介	bu jie	1
+不觉闷	bu jue men	102
+不识逗	bu shi dou	27
+不拾闲儿	bu shi xian er	26
+不着调	bu zhuo diao	25
+藏蒙个儿	cang meng ge er	18
+差道儿	cha dao er	23
+岔读	cha du	21
+岔头儿	cha tou er	20
+差样儿的	cha yang er de	22
+扯子	che zi	16
+沉会儿	chen hui er	15
+嗔着	chen zhe	94
+斥打	chi da	5
+吃挂落儿	chi gua luo er	78
+吃炝药	chi qiang yao	13
+吃味儿	chi wei er	14
+虫子	chong zi	2
+抽抽	chou chou	12
+臭街了	chou jie le	11
+臭嘴	chou zui	10
+出出	chu chu	9
+出溜	chu liu	8
+出幺蛾子	chu yao e zi	7
+穿小鞋儿	chuan xiao xie er	6
+戳腿	chuo tui	79
+刺挠	ci nao	4
+瓷实	ci shi	3
+打镲	da cha	80
+打点	da dian	88
+大头	da tou	49
+大尾巴鹰	da wei ba ying	74
+单儿	dan er	109
+得了吧	de le ba	56
+得楞	de leng	73
+叠了	die le	106
+逗闷子	dou men zi	96
+二五眼	er wu yan	76
+过节儿	guo jie er	24
+海了去了	hai le qu le	71
+糊弄局	hu nong ju	69
+话沽	hua gu	77
+霍霍	huo huo	54
+挤斗	ji dou	19
+介玩意儿	jie wan yi er	63
+老鼻子	lao bi zi	72
+冷年糕	leng nian gao	90
+楞子	leng zi	61
+瞜兮	lou xi	110
+嘛事儿	ma shi er	52
+嘛玩	ma wan	57
+猫腻	mao ni	68
+内嘛	nei ma	64
+你了可够哏儿的	ni le ke gou gen er de	60
+你说嘛儿	ni shuo ma er	51
+念山音	nian shan yin	83
+蔫损	nian sun	59
+起腻	qi ni	62
+轻钱儿惹重钱儿	qing qian er re zhong qian er	103
+绕麻儿	rao ma er	86
+惹惹	re re	55
+食火	shi huo	98
+实轴饽饽	shi zhou bo bo	87
+手潮	shou chao	17
+撕把	si ba	65
+肆横	si heng	101
+祟乎	sui hu	89
+塌秧	ta yang	105
+抬槓	tai gang	97
+踢蹬罐儿	ti deng guan er	104
+歪脖蜡	wai bo la	93
+崴泥	wai ni	99
+玩意儿	wan yi er	100
+窝脖儿	wo bo er	108
+瞎八	xia ba	58
+惺惺	xing xing	67
+窑性	yao xing	91
+业障	ye zhang	85
+一担一挑	yi dan yi tiao	92
+招应	zhao ying	66
+折饼儿	zhe bing er	95
+挣崴	zheng wai	107
+皱巴	zhou ba	82
+坐地炮	zuo di pao	84

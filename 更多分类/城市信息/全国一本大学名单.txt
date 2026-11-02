@@ -1,0 +1,181 @@
+# 词库名称: 全国一本大学名单
+# 词库分类: 单位机构名
+# 词库描述: 全国大学的名单，可能不全，希望朋友们增加。
+# 词条样例: 武汉大学、西安交通大学、厦门大学、中南大学、山东大学、西北大学
+# 解析词数: 174
+# 解析异常: 0
+
+安徽大学	an hui da xue	145
+安徽新华学院	an hui xin hua xue yuan	30
+北华大学	bei hua da xue	101
+北京城市学院	bei jing cheng shi xue yuan	5
+北京大学	bei jing da xue	173
+北京工商大学	bei jing gong shang da xue	127
+北京联合大学	bei jing lian he da xue	100
+毕节学院	bi jie xue yuan	25
+滨州学院	bin zhou xue yuan	45
+渤海大学	bo hai da xue	117
+长春大学	chang chun da xue	71
+昌吉学院	chang ji xue yuan	58
+长江大学	chang jiang da xue	111
+长沙学院	chang sha xue yuan	20
+长治学院	chang zhi xue yuan	43
+巢湖学院	chao hu xue yuan	38
+成都学院	cheng du xue yuan	35
+赤峰学院	chi feng xue yuan	16
+重庆大学	chong qing da xue	152
+重庆三峡学院	chong qing san xia xue yuan	79
+重庆文理学院	chong qing wen li xue yuan	74
+滁州学院	chu zhou xue yuan	23
+大理学院	da li xue yuan	64
+大连大学	da lian da xue	121
+德州学院	de zhou xue yuan	90
+东南大学	dong nan da xue	160
+复旦大学	fu dan da xue	171
+广东白云学院	guang dong bai yun xue yuan	3
+广东培正学院	guang dong pei zheng xue yuan	11
+广西大学	guang xi da xue	135
+广州大学	guang zhou da xue	114
+贵阳学院	gui yang xue yuan	21
+贵州大学	gui zhou da xue	125
+哈尔滨学院	ha er bin xue yuan	107
+海南大学	hai nan da xue	104
+邯郸学院	han dan xue yuan	14
+河北北方学院	he bei bei fang xue yuan	82
+河北大学	he bei da xue	131
+河池学院	he chi xue yuan	4
+合肥学院	he fei xue yuan	68
+河南大学	he nan da xue	140
+河西学院	he xi xue yuan	61
+菏泽学院	he ze xue yuan	44
+黑龙江大学	hei long jiang da xue	128
+黑龙江东方学院	hei long jiang dong fang xue yuan	56
+衡水学院	heng shui xue yuan	17
+红河学院	hong he xue yuan	42
+湖北大学	hu bei da xue	132
+湖南城市学院	hu nan cheng shi xue yuan	39
+湖南大学	hu nan da xue	155
+湖南人文科技学院	hu nan ren wen ke ji xue yuan	54
+湖南文理学院	hu nan wen li xue yuan	86
+华侨大学	hua qiao da xue	130
+华中科技大学	hua zhong ke ji da xue	163
+怀化学院	huai hua xue yuan	52
+黄河科技学院	huang he ke ji xue yuan	88
+黄淮学院	huang huai xue yuan	10
+黄山学院	huang shan xue yuan	46
+惠州学院	hui zhou xue yuan	65
+吉林大学	ji lin da xue	159
+集美大学	ji mei da xue	110
+暨南大学	ji nan da xue	153
+济南大学	ji nan da xue	109
+吉首大学	ji shou da xue	99
+佳木斯大学	jia mu si da xue	97
+嘉兴学院	jia xing xue yuan	77
+嘉应学院	jia ying xue yuan	69
+江汉大学	jiang han da xue	118
+江南大学	jiang nan da xue	139
+江苏大学	jiang su da xue	138
+江西蓝天学院	jiang xi lan tian xue yuan	15
+晋中学院	jin zhong xue yuan	2
+井冈山学院	jing gang shan xue yuan	66
+九江学院	jiu jiang xue yuan	28
+兰州大学	lan zhou da xue	154
+丽水学院	li shui xue yuan	62
+聊城大学	liao cheng da xue	119
+辽东学院	liao dong xue yuan	50
+辽宁大学	liao ning da xue	148
+陇东学院	long dong xue yuan	8
+龙岩学院	long yan xue yuan	24
+茂名学院	mao ming xue yuan	67
+闽江学院	min jiang xue yuan	31
+南昌大学	nan chang da xue	141
+南华大学	nan hua da xue	116
+南京大学	nan jing da xue	172
+南京晓庄学院	nan jing xiao zhuang xue yuan	89
+南开大学	nan kai da xue	168
+南通大学	nan tong da xue	105
+内蒙古大学	nei meng gu da xue	142
+内蒙古民族大学	nei meng gu min zu da xue	94
+宁波大学	ning bo da xue	124
+宁夏大学	ning xia da xue	108
+攀枝花学院	pan zhi hua xue yuan	83
+平顶山学院	ping ding shan xue yuan	48
+莆田学院	pu tian xue yuan	41
+齐齐哈尔大学	qi qi ha er da xue	102
+青岛滨海学院	qing dao bin hai xue yuan	27
+青岛大学	qing dao da xue	133
+青海大学	qing hai da xue	84
+清华大学	qing hua da xue	174
+三江学院	san jiang xue yuan	63
+三明学院	san ming xue yuan	47
+三峡大学	san xia da xue	112
+山东大学	shan dong da xue	157
+汕头大学	shan tou da xue	143
+山西大学	shan xi da xue	147
+上海大学	shang hai da xue	149
+上海交通大学	shang hai jiao tong da xue	169
+上海杉达学院	shang hai shan da xue yuan	59
+韶关学院	shao guan xue yuan	73
+邵阳学院	shao yang xue yuan	55
+沈阳大学	shen yang da xue	122
+深圳大学	shen zhen da xue	129
+石河子大学	shi he zi da xue	115
+石家庄学院	shi jia zhuang xue yuan	13
+四川大学	si chuan da xue	161
+苏州大学	su zhou da xue	151
+苏州科技学院	su zhou ke ji xue yuan	96
+宿州学院	su zhou xue yuan	12
+绥化学院	sui hua xue yuan	57
+塔里木大学	ta li mu da xue	60
+泰山学院	tai shan xue yuan	32
+台州学院	tai zhou xue yuan	40
+唐山学院	tang shan xue yuan	22
+铜陵学院	tong ling xue yuan	26
+皖西学院	wan xi xue yuan	78
+潍坊学院	wei fang xue yuan	92
+温州大学	wen zhou da xue	95
+武汉大学	wu han da xue	165
+五邑大学	wu yi da xue	113
+西安交通大学	xi an jiao tong da xue	164
+西安欧亚学院	xi an ou ya xue yuan	6
+西安培华学院	xi an pei hua xue yuan	37
+西安外事学院	xi an wai shi xue yuan	1
+西安文理学院	xi an wen li xue yuan	75
+西北大学	xi bei da xue	156
+西昌学院	xi chang xue yuan	33
+西华大学	xi hua da xue	93
+西京学院	xi jing xue yuan	9
+西藏大学	xi zang da xue	98
+厦门大学	xia men da xue	162
+咸宁学院	xian ning xue yuan	103
+襄樊学院	xiang fan xue yuan	91
+湘南学院	xiang nan xue yuan	34
+湘潭大学	xiang tan da xue	137
+孝感学院	xiao gan xue yuan	72
+新疆大学	xin jiang da xue	126
+邢台学院	xing tai xue yuan	53
+许昌学院	xu chang xue yuan	51
+延安大学	yan an da xue	85
+延边大学	yan bian da xue	134
+烟台大学	yan tai da xue	120
+烟台南山学院	yan tai nan shan xue yuan	29
+仰恩大学	yang en da xue	87
+扬州大学	yang zhou da xue	136
+宜宾学院	yi bin xue yuan	80
+宜春学院	yi chun xue yuan	70
+榆林学院	yu lin xue yuan	18
+运城学院	yun cheng xue yuan	19
+云南大学	yun nan da xue	150
+枣庄学院	zao zhuang xue yuan	36
+肇庆学院	zhao qing xue yuan	81
+浙江大学	zhe jiang da xue	170
+浙江工商大学	zhe jiang gong shang da xue	123
+浙江树人学院	zhe jiang shu ren xue yuan	7
+浙江万里学院	zhe jiang wan li xue yuan	76
+郑州大学	zheng zhou da xue	144
+中北大学	zhong bei da xue	106
+中国人民大学	zhong guo ren min da xue	167
+中华女子学院	zhong hua nv zi xue yuan	49
+中南财经政法大学	zhong nan cai jing zheng fa da xue	146
+中南大学	zhong nan da xue	158
+中山大学	zhong shan da xue	166

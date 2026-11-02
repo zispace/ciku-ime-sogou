@@ -1,0 +1,67 @@
+# 词库名称: 四川眉山仁寿县行政区
+# 词库分类: 四川
+# 词库描述: 四川眉山仁寿县行政区 如：文林镇、富加镇、汪洋镇、龙正镇、钟祥镇…… ‖游魂落寞‖制作
+# 词条样例: 宝马乡、禾加镇、视高镇、文林镇
+# 解析词数: 60
+# 解析异常: 0
+
+鳌陵乡	ao ling xiang	13
+板桥乡	ban qiao xiang	21
+板燕乡	ban yan xiang	15
+宝飞乡	bao fei xiang	4
+宝马乡	bao ma xiang	42
+北斗镇	bei dou zhen	51
+曹家乡	cao jia xiang	12
+城堰乡	cheng yan xiang	25
+慈航乡	ci hang xiang	3
+促进乡	cu jin xiang	26
+大化镇	da hua zhen	43
+方加镇	fang jia zhen	5
+凤陵乡	feng ling xiang	28
+富加镇	fu jia zhen	59
+高家镇	gao jia zhen	49
+古佛乡	gu fo xiang	16
+观寺乡	guan si xiang	14
+禾加镇	he jia zhen	54
+河口乡	he kou xiang	22
+合兴乡	he xing xiang	11
+黑龙滩	hei long tan	1
+洪峰乡	hong feng xiang	19
+景贤乡	jing xian xiang	32
+里仁乡	li ren xiang	37
+龙马镇	long ma zhen	52
+龙桥乡	long qiao xiang	34
+龙旺乡	long wang xiang	2
+龙正镇	long zheng zhen	57
+禄加镇	lu jia zhen	47
+满井镇	man jing zhen	48
+藕塘乡	ou tang xiang	9
+青岗乡	qing gang xiang	7
+清水镇	qing shui zhen	46
+曲江乡	qu jiang xiang	39
+视高镇	shi gao zhen	55
+始建镇	shi jian zhen	45
+识经乡	shi jing xiang	27
+石嘴乡	shi zui xiang	10
+双堡乡	shuang bao xiang	30
+四公乡	si gong xiang	18
+松峰乡	song feng xiang	17
+天峨乡	tian e xiang	41
+涂家乡	tu jia xiang	20
+汪洋镇	wang yang zhen	58
+文宫镇	wen gong zhen	53
+文林镇	wen lin zhen	60
+向家乡	xiang jia xiang	35
+谢安乡	xie an xiang	23
+新店乡	xin dian xiang	29
+兴盛乡	xing sheng xiang	38
+鸭池乡	ya chi xiang	24
+虞丞乡	yu cheng xiang	31
+玉龙乡	yu long xiang	8
+元通乡	yuan tong xiang	40
+彰加镇	zhang jia zhen	50
+兆嘉乡	zhao jia xiang	33
+中岗乡	zhong gang xiang	36
+中农镇	zhong nong zhen	44
+钟祥镇	zhong xiang zhen	56
+珠加乡	zhu jia xiang	6

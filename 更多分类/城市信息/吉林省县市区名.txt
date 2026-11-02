@@ -1,0 +1,77 @@
+# 词库名称: 吉林省县市区名
+# 词库分类: 吉林
+# 词库描述: 吉林
+# 词条样例: 磐石市、铁西区、辽源市、永吉县、昌邑区
+# 解析词数: 70
+# 解析异常: 0
+
+安图县	an tu xian	2
+八道江区	ba dao jiang qu	45
+白城市	bai cheng shi	38
+白山市	bai shan shi	46
+长白朝鲜族自治县	chang bai chao xian zu zi zhi xian	43
+长春市	chang chun shi	70
+长岭县	chang ling xian	40
+昌邑区	chang yi qu	63
+朝阳区	chao yang qu	68
+船营区	chuan ying qu	62
+大安市	da an shi	35
+德惠市	de hui shi	25
+东昌区	dong chang qu	50
+东丰县	dong feng xian	52
+东辽县	dong liao xian	16
+敦化市	dun hua shi	32
+二道江区	er dao jiang qu	15
+二道区	er dao qu	28
+丰满区	feng man qu	23
+抚松县	fu song xian	44
+扶余县	fu yu xian	39
+公主岭市	gong zhu ling shi	55
+海坨乡团结村王家围子屯	hai tuo xiang tuan jie cun wang jia wei zi tun	1
+和龙市	he long shi	3
+桦甸市	hua dian shi	60
+辉南县	hui nan xian	14
+珲春市	hun chun shi	4
+集安市	ji an shi	47
+吉林市	ji lin shi	64
+江源区	jiang yuan qu	12
+蛟河市	jiao he shi	22
+靖宇县	jing yu xian	11
+九台市	jiu tai shi	26
+宽城区	kuan cheng qu	29
+梨树县	li shu xian	56
+辽源市	liao yuan shi	54
+临江市	lin jiang shi	10
+柳河县	liu he xian	48
+龙井市	long jing shi	31
+龙山区	long shan qu	53
+龙潭区	long tan qu	24
+绿园区	lv yuan qu	67
+梅河口市	mei he kou shi	13
+南关区	nan guan qu	69
+宁江区	ning jiang qu	41
+农安县	nong an xian	66
+磐石市	pan shi shi	59
+乾安县	qian an xian	8
+前郭尔罗斯蒙古族自治县	qian guo er luo si meng gu zu zi zhi xian	9
+舒兰市	shu lan shi	21
+双辽市	shuang liao shi	18
+双阳区	shuang yang qu	27
+四平市	si ping shi	58
+松原市	song yuan shi	42
+洮北区	tao bei qu	37
+洮南市	tao nan shi	6
+铁东区	tie dong qu	20
+铁西区	tie xi qu	57
+通化市	tong hua shi	51
+通化县	tong hua xian	49
+通榆县	tong yu xian	36
+图们市	tu men shi	5
+汪清县	wang qing xian	30
+西安区	xi an qu	17
+延边朝鲜族自治州	yan bian chao xian zu zi zhi zhou	34
+延吉市	yan ji shi	33
+伊通满族自治县	yi tong man zu zi zhi xian	19
+永吉县	yong ji xian	61
+榆树市	yu shu shi	65
+镇赉县	zhen lai xian	7

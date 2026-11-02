@@ -1,0 +1,239 @@
+# 词库名称: 昔阳方言
+# 词库分类: 方言
+# 词库描述: 昔阳方言
+# 词条样例: 爱弄不弄、俺孩、俺家来、俺家修哇、俺姐姐、俺姐姐说来
+# 解析词数: 232
+# 解析异常: 0
+
+啊呀	a ya	232
+挨刀鬼	ai dao gui	120
+挨点	ai dian	231
+挨骂	ai ma	230
+俺都快	an dou kuai	229
+俺孩	an hai	228
+俺家	an jia	227
+俺家来	an jia lai	226
+俺家有	an jia you	225
+俺姐姐	an jie jie	224
+俺老娘	an lao niang	223
+俺妈	an ma	222
+俺奈	an nai	221
+安排安排	an pai an pai	220
+俺去	an qu	219
+俺有	an you	218
+俺这	an zhe	217
+熬点	ao dian	216
+熬点绿豆	ao dian lv dou	215
+凹函数	ao han shu	214
+熬几锅	ao ji guo	213
+熬姜汤	ao jiang tang	212
+熬拉	ao la	211
+熬里	ao li	210
+熬上	ao shang	209
+熬夜	ao ye	208
+熬夜啊	ao ye a	207
+八格牙路	ba ge ya lu	206
+白皮铁脸	bai pi tie lian	108
+扳啦	ban la	63
+崩娄	beng lou	179
+崩楼	beng lou	159
+扁食	bian shi	193
+脖项骨	bo xiang gu	178
+不该照	bu gai zhao	171
+不机米	bu ji mi	124
+不劳儿	bu lao er	115
+不占	bu zhan	153
+菜里	cai li	83
+草鸡	cao ji	187
+草鸡烦	cao ji fan	160
+草鸡里不行	cao ji li bu xing	17
+草鸡麻爬	cao ji ma pa	186
+潮落远远里	chao luo yuan yuan li	2
+吃盘	chi pan	106
+吃甚来	chi shen lai	165
+倒灶	dao zao	176
+倒灶鬼	dao zao gui	125
+敌囊	di nang	12
+敌上	di shang	112
+滴手	di shou	167
+跌接	die jie	75
+跌老一厥	die lao yi jue	174
+跌里瓦	die li wa	76
+跌六上	die liu shang	113
+豆不	dou bu	103
+豆是囊	dou shi nang	8
+恶硬	e ying	56
+恶硬里	e ying li	55
+二不愣	er bu leng	197
+二不楞	er bu leng	129
+放毒里	fang du li	205
+戈登	ge deng	25
+圪顶盖	ge ding gai	180
+咯挤马眼	ge ji ma yan	190
+胳接上	ge jie shang	118
+各揪	ge jiu	169
+各揪下	ge jiu xia	146
+格溢	ge yi	157
+咯吱窝	ge zhi wo	143
+鼓堆儿瓦沿	gu dui er wa yan	128
+光头	guang tou	24
+光志亮	guang zhi liang	23
+鬼头喝马	gui tou he ma	14
+果搓	guo cuo	196
+果搓嘛趴	guo cuo ma pa	195
+国搓麻眼	guo cuo ma yan	84
+埚洞	guo dong	132
+国抡钻	guo lun zuan	6
+果洛	guo luo	147
+国牛	guo niu	11
+国牛里	guo niu li	10
+国圈马趴	guo quan ma pa	131
+憨水	han shui	144
+河捞	he lao	150
+河捞床	he lao chuang	151
+黑灯瞎火	hei deng xia huo	61
+黑地半夜	hei di ban ye	62
+宏鸿	hong hong	45
+宏亮	hong liang	34
+胡采	hu cai	135
+忽略郎当	hu lue lang dang	15
+胡撇	hu pie	175
+黄上	huang shang	70
+活略老腾	huo lue lao teng	166
+铰节节	jiao jie jie	203
+浇臊面	jiao sao mian	139
+接二片三	jie er pian san	181
+接三片二	jie san pian er	13
+解在点	jie zai dian	177
+蹶蹬	jue deng	164
+客流	ke liu	117
+克是也	ke shi ye	86
+克是也囊	ke shi ye nang	87
+磕头捣蒜	ke tou dao suan	182
+克咋	ke za	88
+口泼	kou po	121
+浪甚了	lang shen le	109
+老恶硬	lao e ying	54
+老门不尿你	lao men bu niao ni	142
+唠窝草鸡	lao wo cao ji	200
+唠窝的草鸡	lao wo de cao ji	201
+楞森	leng sen	3
+李华	li hua	50
+李静	li jing	46
+里瓦	li wa	77
+李雅琴	li ya qin	31
+李云岗	li yun gang	52
+李占江	li zhan jiang	29
+凌旭红	ling xu hong	38
+路宏鸿	lu hong hong	49
+路西	lu xi	48
+路西把式	lu xi ba shi	47
+麻爬	ma pa	185
+么粘蛙	me zhan wa	136
+迷瞪	mi deng	116
+闽咯逗	min ge dou	204
+民民锅	min min guo	199
+闽呿	min qu	22
+明里	ming li	71
+奈也	nai ye	64
+囊个	nang ge	173
+囊人	nang ren	148
+囊趟	nang tang	66
+囊也	nang ye	67
+闹老	nao lao	21
+闹哇	nao wa	80
+你豆	ni dou	101
+你豆菜里	ni dou cai li	98
+你豆是也	ni dou shi ye	100
+你豆是也囊	ni dou shi ye nang	99
+你个锤锤	ni ge chui chui	110
+你克咋	ni ke za	97
+你奈	ni nai	93
+你囊	ni nang	96
+牛里	niu li	82
+牛里瓦	niu li wa	81
+弄瓦	nong wa	79
+撇比吗怕	pie bi ma pa	9
+颇离形	po li xing	133
+气门心	qi men xin	126
+气色你	qi se ni	102
+前日	qian ri	72
+前上	qian shang	154
+球湖吗擦	qiu hu ma ca	105
+求迷性眼	qiu mi xing yan	194
+球势	qiu shi	7
+缺灯	que deng	192
+日蹦塄坎	ri beng leng kan	170
+日干	ri gan	127
+日怪	ri guai	156
+日怪了才	ri guai le cai	202
+日日日	ri ri ri	58
+日他妈	ri ta ma	57
+撒嘎	sa ga	111
+三药丝丝	san yao si si	152
+搔罐	sao guan	149
+傻不几几	sha bu ji ji	184
+杀割	sha ge	114
+上各台	shang ge tai	119
+勺勺	shao shao	163
+什么臊	shen me sao	138
+受瘾	shou yin	161
+谁奈	shui nai	89
+宋志敏	song zhi min	40
+他们奈	ta men nai	90
+他奈	ta nai	92
+他囊	ta nang	95
+特拉板儿	te la ban er	198
+田小萍	tian xiao ping	27
+铁匙	tie chi	162
+铁钳	tie qian	104
+挖挖则背	wa wa ze bei	122
+歪棱则砍	wai leng ze kan	19
+歪扭且挂	wai niu qie gua	18
+歪则棱砍	wai ze leng kan	188
+万儿八千	wan er ba qian	183
+王芳	wang fang	43
+王敏	wang min	36
+王琪	wang qi	44
+王雪鹏	wang xue peng	42
+微也	wei ye	65
+我不勺你	wo bu shao ni	141
+我奈	wo nai	91
+我囊	wo nang	94
+西把式	xi ba shi	53
+瞎乱	xia luan	59
+瞎撇	xia pie	158
+瞎说八道	xia shuo ba dao	60
+校房	xiao fang	4
+小萍	xiao ping	26
+歇跟	xie gen	140
+歇扑棱砍	xie pu leng kan	130
+兴色你	xing se ni	5
+旭红	xu hong	37
+雪鹏	xue peng	41
+雅琴	ya qin	30
+摇头	yao tou	33
+叶来	ye lai	73
+叶类	ye lei	74
+意马咯增	yi ma ge zeng	191
+意马咯增里可咋呀	yi ma ge zeng li ke za ya	20
+意马冷增	yi ma leng zeng	85
+油果	you guo	123
+游万	you wan	155
+云岗	yun gang	51
+贼趟	zei tang	68
+贼也	zei ye	69
+增姑	zeng gu	137
+窄框	zhai kuang	168
+占江	zhan jiang	28
+占里瓦	zhan li wa	78
+展展挂挂	zhan zhan gua gua	189
+赵宏亮	zhao hong liang	35
+赵摇头	zhao yao tou	32
+真草鸡	zhen cao ji	16
+真经	zhen jing	107
+志敏	zhi min	39
+拽蛋	zhuai dan	1
+兹胡	zi hu	134
+姿节	zi jie	145
+钻游	zuan you	172

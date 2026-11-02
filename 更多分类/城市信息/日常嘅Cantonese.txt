@@ -1,0 +1,78 @@
+# 词库名称: 日常嘅Cantonese
+# 词库分类: 广东
+# 词库描述: Cantonese...
+# 词条样例: 果嗰、睇下、揾嘢、乜水、咩事
+# 解析词数: 71
+# 解析异常: 0
+
+八卦	ba gua	4
+俾你	bi ni	41
+卟匿匿	bu ni ni	38
+彈開	dan kai	5
+蛋散	dan san	9
+嘚喇	de la	49
+等陣	deng zhen	54
+睇下	di xia	66
+點啊	dian a	15
+點解	dian jie	56
+點算	dian suan	14
+叼你老母	diao ni lao mu	6
+嗯嗯	en en	23
+而家	er jia	55
+嘎喇	ga la	68
+噶喇	ga la	69
+咁啊	gan a	30
+咁啱嘅	gan yan ge	29
+搞掂	gao dian	57
+嘅咩	ge mie	71
+果啲	guo di	65
+果嗰	guo ge	70
+好嘢	hao ye	40
+核突	he tu	2
+家陣	jia zhen	53
+咖喇	ka la	67
+喇埋就	la mai jiu	1
+哩度	li du	37
+嚟喇	li la	35
+囄喇	li la	36
+嚟咗	li zuo	34
+埋嚟	mai li	33
+埋囄	mai li	32
+冇啊	mao a	44
+冇有	mao you	43
+咪喺咯	mi xi ge	21
+咪住	mi zhu	22
+乜啊	mie a	12
+咩啊	mie a	13
+乜事	mie shi	58
+咩事	mie shi	59
+咩樹	mie shu	27
+乜水	mie shui	60
+咩嘢	mie ye	61
+趴街	pa jie	8
+撇人	pie ren	25
+撲街	pu jie	7
+散水	san shui	11
+筍嘢	sun ye	39
+搵笨	wen ben	62
+揾嘢	wen ye	63
+唔會	wu hui	45
+唔喺	wu xi	47
+唔知	wu zhi	46
+喺啊	xi a	64
+喺啵	xi bo	16
+喺咁	xi gan	17
+喺咩	xi mie	50
+行人	xing ren	10
+啱啱	yan yan	48
+樣衰	yang shuai	3
+一陣間	yi zhen jian	28
+有冇	you mao	42
+折埋	zhe mai	31
+仲喺	zhong xi	18
+仲要	zhong yao	19
+仲有	zhong you	20
+著草	zhu cao	24
+走佬	zou lao	26
+做乜	zuo mie	51
+做咩	zuo mie	52

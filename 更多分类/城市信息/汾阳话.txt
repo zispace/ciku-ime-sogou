@@ -1,0 +1,182 @@
+# 词库名称: 汾阳话
+# 词库分类: 山西
+# 词库描述: 汾阳人都来做！
+# 词条样例: 侯厮儿、去何得儿咧、失不策、圪柳
+# 解析词数: 175
+# 解析异常: 0
+
+把捉	ba zhuo	155
+摆筛	bai shai	17
+拜匣	bai xia	95
+伴伴	ban ban	87
+搬吃	ban chi	52
+背兴	bei xing	27
+卜急	bo ji	33
+搏疾	bo ji	173
+卜涕	bo ti	85
+裁地	cai di	72
+残沙	can sha	83
+插插	cha cha	76
+唱快	chang kuai	38
+吃动喽慢些	chi dong lou man xie	135
+吃喽饭啦	chi lou fan la	132
+臭拍	chou pai	36
+床床	chuang chuang	151
+瓷猴儿	ci hou er	150
+醋柳儿	cu liu er	107
+打摆则	da bai ze	79
+打帮	da bang	47
+倒过	dao guo	4
+稻秫	dao shu	113
+捣谐	dao xie	40
+倒运	dao yun	28
+得儿	de er	159
+丢顶	diu ding	51
+冬凌	dong ling	127
+动喽	dong lou	136
+斗朴	dou pu	19
+肚卜脐	du bo qi	82
+恶们	e men	11
+恶水	e shui	152
+恩虑	en lv	32
+儿啦	er la	13
+儿拉们	er la men	10
+尔那	er na	158
+翻水	fan shui	30
+概待	gai dai	5
+干饼儿	gan bing er	65
+圪嚓	ge cha	140
+圪瘩	ge da	1
+圪低	ge di	144
+圪糊	ge hu	54
+圪糊的	ge hu de	61
+圪节	ge jie	141
+各亮	ge liang	149
+圪柳	ge liu	157
+圪拢	ge long	156
+圪芦儿	ge lu er	110
+圪囊	ge nang	143
+圪煞	ge sha	46
+圪丝儿	ge si er	2
+圪桃	ge tao	145
+圪支圪旯	ge zhi ge la	139
+姑儿	gu er	101
+古示	gu shi	68
+鬼精精	gui jing jing	89
+过过种	guo guo zhong	104
+过噜年	guo lu nian	119
+过噜年儿	guo lu nian er	120
+过那厢	guo na xiang	174
+孩儿赖赖字	hai er lai lai zi	138
+海说六道	hai shuo liu dao	166
+好面	hao mian	67
+何一儿	he yi er	116
+红圪	hong ge	142
+吼雷	hou lei	130
+后生	hou sheng	90
+侯厮儿	hou si er	170
+忽霎	hu sha	9
+忽闪	hu shan	128
+狐则	hu ze	102
+黄儿	huang er	59
+活势	huo shi	18
+夹咧	jia lie	14
+简爷	jian ye	160
+饺儿	jiao er	66
+角角	jiao jiao	112
+结骨	jie gu	25
+捷果	jie guo	168
+羯羊儿	jie yang er	106
+居舍	ju she	99
+辣角角	la jiao jiao	109
+篮篮	lan lan	115
+蓝炭	lan tan	124
+佬佬	lao lao	161
+醪糟儿	lao zao er	58
+冷则	leng ze	126
+凉版	liang ban	71
+凉板儿	liang ban er	147
+凉搔	liang sao	154
+凉武	liang wu	15
+燎窝	liao wo	96
+劣戾	lie li	16
+卤壶儿	lu hu er	93
+炉食	lu shi	60
+麦蜉儿	mai fu er	103
+脉臊	mai sao	80
+卖张口儿	mai zhang kou er	50
+没执世	mei zhi shi	165
+梦梦	meng meng	53
+迷魂	mi hun	55
+模孩儿	mo hai er	171
+那家	na jia	12
+乃谁	nai shui	131
+难到	nan dao	23
+泥胡胡	ni hu hu	122
+年斯	nian si	121
+娘娘	niang niang	88
+暖鞋	nuan xie	73
+女人赖赖字	nv ren lai lai zi	137
+藕根	ou gen	111
+牌牌	pai pai	75
+炮仗	pao zhang	41
+拼上	pin shang	7
+七塔	qi ta	24
+切踏	qie ta	169
+青菜	qing cai	108
+秋流虫儿	qiu liu chong er	105
+去何得儿咧	qu he de er lie	175
+缺眼	que yan	42
+染染	ran ran	81
+日鬼	ri gui	31
+日哄	ri hong	39
+日绝	ri jue	35
+嗓燥	sang zao	22
+砂鏊	sha ao	92
+膳锅	shan guo	94
+伤打	shang da	153
+上房动喽扎上梯子	shang fang dong lou zha shang ti zi	133
+烧饼儿	shao bing er	62
+失不策	shi bu ce	167
+失忽	shi hu	8
+拾计	shi ji	34
+湿脊背	shi ji bei	146
+湿撇脚儿	shi pie jiao er	148
+师婆儿	shi po er	56
+使上	shi shang	3
+时新	shi xin	69
+石页儿	shi ye er	91
+受砍	shou kan	37
+涮刮	shuan gua	57
+睡觉动动喽盖上被子	shui jiao dong dong lou gai shang bei zi	134
+水师婆	shui shi po	100
+厮儿	si er	86
+抬火	tai huo	48
+炭仓儿	tan cang er	97
+捅箍儿	tong gu er	74
+挖药	wa yao	78
+碗秃儿	wan tu er	63
+未勤	wei qin	6
+龌龊	wo chuo	26
+窝牛儿	wo niu er	98
+牺惶	xi huang	21
+希秀	xi xiu	172
+稀粥	xi zhou	64
+线篮儿	xian lan er	49
+现前年	xian qian nian	118
+响忽雷	xiang hu lei	129
+巷巷	xiang xiang	123
+香荫	xiang yin	45
+笑靥	xiao ye	84
+邪耽	xie dan	29
+斜胡	xie hu	125
+絮袄	xu ao	77
+一儿一儿	yi er yi er	117
+一各丝儿	yi ge si er	162
+一坷儿	yi ke er	163
+依窝	yi wo	20
+音水	yin shui	43
+营干	ying gan	44
+营生厚成	ying sheng hou cheng	70
+玉陶秫	yu tao shu	114
+扎眼	zha yan	164

@@ -1,0 +1,92 @@
+# 词库名称: 自贡方言
+# 词库分类: 四川
+# 词库描述: 四川自贡方言 ， 搞笑 ， 网络必备 聊天必备！
+# 词条样例: 卡找腰、老猫儿、萨过、抻抖、趱
+# 解析词数: 85
+# 解析异常: 0
+
+安壕儿	an hao er	1
+熬斗	ao dou	32
+巴不得	ba bu de	69
+巴士	ba shi	4
+背时	bei shi	30
+绷起	beng qi	49
+不存在	bu cun zai	42
+操	cao	76
+扯把子	che ba zi	47
+扯拐	che guai	9
+抻抖	chen dou	74
+吃混堂锅盔	chi hun tang guo kui	20
+吃麻	chi ma	45
+闯鬼啦	chuang gui la	12
+打摞边鼓	da luo bian gu	80
+打麻轧符儿	da ma zha fu er	15
+打水漂漂	da shui piao piao	6
+繁	fan	33
+搞刨昏了	gao bao hun le	48
+鼓斗	gu dou	75
+瓜兮兮	gua xi xi	50
+关火	guan huo	16
+过孽	guo nie	35
+哈数	ha shu	17
+害怕会	hai pa hui	23
+很讽	hen feng	29
+火撒撒	huo sa sa	83
+几哈	ji ha	70
+几哈点	ji ha dian	54
+假巴意思	jia ba yi si	26
+夹夹客	jia jia ke	64
+捡耙鸡儿	jian ba ji er	22
+捡相因	jian xiang yin	11
+卡找腰	ka zhao yao	84
+凯爽	kai shuang	82
+靠实打垮挎儿	kao shi da kua kua er	61
+磕坠儿	ke zhui er	66
+拦中霸腰	lan zhong ba yao	43
+老巴子	lao ba zi	51
+老猫儿	lao mao er	81
+落教	luo jiao	38
+绿光光	lv guang guang	41
+毛椒火辣	mao jiao huo la	40
+茂起	mao qi	59
+绵扎	mian zha	52
+默斗	mo dou	10
+抹合	mo he	65
+磨皮擦痒	mo pi ca yang	34
+哪干前	na gan qian	13
+扭掐	niu qia	55
+撇脱	pie tuo	36
+七翘八拱	qi qiao ba gong	7
+萨过	sa guo	78
+生意烫	sheng yi tang	2
+涮的刮繁	shuan de gua fan	37
+松活	song huo	19
+梭斗	suo dou	46
+塌	ta	60
+挞儿	ta er	63
+歪	wai	62
+弯酸	wan suan	85
+涡哦	wo o	58
+乌而麻杂	wu er ma za	77
+乌二麻杂	wu er ma za	8
+下河底下	xia he di xia	39
+下课	xia ke	27
+醒豁醒撒	xing huo xing sa	67
+行实	xing shi	5
+凶巴巴	xiong ba ba	71
+眼睛下乡	yan jing xia xiang	24
+妖艳儿活闪	yao yan er huo shan	21
+阴斗	yin dou	14
+匀尽	yun jin	28
+晕晕不懂	yun yun bu dong	18
+咋哪	za na	56
+扎起	za qi	79
+趱	zan	68
+脏班子	zang ban zi	31
+渣草	zha cao	72
+斩扎	zhan zha	73
+直杠杠	zhi gang gang	57
+装憨带宝	zhuang han dai bao	44
+浊浊得很	zhuo zhuo de hen	53
+走人户	zou ren hu	3
+做尖做似	zuo jian zuo si	25

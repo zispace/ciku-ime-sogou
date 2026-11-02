@@ -1,0 +1,65 @@
+# 词库名称: 兖州的地名
+# 词库分类: 山东
+# 词库描述: 这是兖州市的地名
+# 词条样例: 龙桥街道、新驿镇、兴隆庄镇、王因镇、小孟镇、山拖
+# 解析词数: 58
+# 解析异常: 0
+
+白衣堂	bai yi tang	4
+百子堂	bai zi tang	3
+漕河镇	cao he zhen	48
+大安镇	da an zhen	54
+大马青	da ma qing	6
+大雨住	da yu zhu	5
+豆腐店	dou fu dian	10
+端信	duan xin	27
+飞龙桥	fei long qiao	33
+富都宾馆	fu dou bin guan	14
+富平大酒店	fu ping da jiu dian	16
+古城煤矿	gu cheng mei kuang	9
+谷村镇	gu cun zhen	44
+鼓楼街道	gu lou jie dao	58
+黄屯镇	huang tun zhen	49
+贾凫西墓	jia fu xi mu	32
+金口坝	jin kou ba	41
+酒仙桥街道	jiu xian qiao jie dao	56
+琉璃厂	liu li chang	1
+龙桥街道	long qiao jie dao	57
+南大桥	nan da qiao	35
+南顺城	nan shun cheng	2
+牛家楼	niu jia lou	8
+齐鲁特钢有限公司	qi lu te gang you xian gong si	18
+青莲阁	qing lian ge	37
+三河村	san he cun	12
+沙河村	sha he cun	11
+山东白象食品有限公司	shan dong bai xiang shi pin you xian gong si	19
+山东大丰机械有限公司	shan dong da feng ji xie you xian gong si	26
+山东太阳纸业股份有限公司	shan dong tai yang zhi ye gu fen you xian gong si	25
+山拖	shan tuo	46
+山拖农机装备有限公司	shan tuo nong ji zhuang bei you xian gong si	24
+少陵公园	shao ling gong yuan	38
+少陵台	shao ling tai	39
+双合聚	shuang he ju	13
+双曜相聚	shuang yao xiang ju	28
+泗河大桥	si he da qiao	36
+太阳纸业	tai yang zhi ye	23
+天仙庙	tian xian miao	43
+天主教堂	tian zhu jiao tang	30
+王因镇	wang yin zhen	50
+小马青	xiao ma qing	7
+小孟镇	xiao meng zhen	47
+辛北庄	xin bei zhuang	45
+新兖镇	xin yan zhen	55
+新驿镇	xin yi zhen	53
+兴隆塔	xing long ta	40
+兴隆庄镇	xing long zhuang zhen	51
+徐公砚	xu gong yan	15
+颜店镇	yan dian zhen	52
+兖矿集团大陆机械有限公司	yan kuang ji tuan da lu ji xie you xian gong si	20
+兖州博物馆	yan zhou bo wu guan	29
+兖州富平装饰有限公司	yan zhou fu ping zhuang shi you xian gong si	17
+银河德普胶带有限公司	yin he de pu jiao dai you xian gong si	22
+银河胶带	yin he jiao dai	21
+郑氏庄园	zheng shi zhuang yuan	31
+中御桥	zhong yu qiao	34
+诸天寺	zhu tian si	42

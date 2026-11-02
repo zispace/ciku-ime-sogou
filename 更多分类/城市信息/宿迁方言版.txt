@@ -1,0 +1,90 @@
+# 词库名称: 宿迁方言版
+# 词库分类: 方言
+# 词库描述: 宿迁地区的方言大全,本方言最初由宿迁人---小帅整理收集，QQ83533565 希望大家多多编辑！
+# 词条样例: 海了、海孙、叨蔡、工么的汗、少火、找克kei的
+# 解析词数: 83
+# 解析异常: 0
+
+俺大	an da	83
+俺姥	an lao	31
+俺囊	an nang	32
+板了	ban le	58
+北开	bei kai	53
+表孙	biao sun	59
+别咕动	bie gu dong	29
+别纂了	bie zuan le	33
+冰咋凉	bing za liang	56
+曹鱼板子	cao yu ban zi	15
+差妈夫	cha ma fu	30
+朝怀饼	chao huai bing	41
+呲水枪	ci shui qiang	27
+大熟熟	da shu shu	21
+大约母	da yue mu	55
+叨菜	dao cai	26
+地蛋	di dan	37
+电棒	dian bang	76
+豆芽粉丝	dou ya fen si	24
+耳巴子	er ba zi	39
+二大	er da	82
+方瓜	fang gua	36
+奋子	fen zi	18
+擀面皮	gan mian pi	23
+刚饭	gang fan	45
+刚饭格子	gang fan ge zi	10
+割爱	ge ai	16
+膈拜子	ge bai zi	70
+格机子	ge ji zi	17
+跟么的汗	gen me de han	74
+工么的汗	gong me de han	75
+呱呱辣椒	gua gua la jiao	63
+管斤	guan jin	49
+锅胚子	guo pei zi	71
+海了	hai le	79
+海孙	hai sun	78
+憨不朝吃的	han bu chao chi de	44
+憨不愣怔的	han bu leng zheng de	43
+黑个	hei ge	66
+湖里边了	hu li bian le	46
+乎你	hu ni	40
+花喜	hua xi	2
+黄菜	huang cai	19
+黄鳝	huang shan	14
+鸡鸡棍	ji ji gun	6
+鸡屎皮子	ji shi pi zi	11
+假日马	jia ri ma	54
+撅闸车	jue zha che	51
+撅趾头	jue zhi tou	65
+可管	ke guan	50
+坷啷	ke lang	62
+坷头蛋子	ke tou dan zi	61
+坷头溜子	ke tou liu zi	60
+裤腿撅子	ku tui jue zi	25
+块包	kuai bao	28
+拉各丝	la ge si	35
+撂手	liao shou	77
+六叶子	liu ye zi	67
+芦喳子	lu zha zi	5
+麻叽子	ma ji zi	3
+面餐子	mian can zi	12
+哌死你	pai si ni	9
+炮冲的	pao chong de	38
+皮脸	pi lian	48
+匹你	pi ni	8
+蒲鸽子	pu ge zi	4
+蒲种	pu zhong	64
+掐子	qia zi	1
+噻海了	sai hai le	69
+三大	san da	81
+少蛋弦子	shao dan xian zi	7
+少火	shao huo	72
+少脑子	shao nao zi	73
+手夫子	shou fu zi	80
+手捏子	shou nie zi	57
+太噻了	tai sai le	68
+娃娃鱼	wa wa yu	22
+下湖去了	xia hu qu le	47
+小鲈棍	xiao lu gun	13
+小苺	xiao mei	52
+小熟熟	xiao shu shu	20
+熊囊东西	xiong nang dong xi	42
+纂人	zuan ren	34

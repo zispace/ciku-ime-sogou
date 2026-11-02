@@ -1,0 +1,59 @@
+# 词库名称: 鄂州的地名[方便聊天]
+# 词库分类: 湖北
+# 词库描述: 总是跟别个说哪里见面``地名不好打```收录!~
+# 词条样例: 西山、七里界、泽林、文化宫
+# 解析词数: 52
+# 解析异常: 0
+
+八卦石	ba gua shi	49
+百子畈	bai zi fan	18
+滨湖桥	bin hu qiao	23
+菜园头	cai yuan tou	17
+长江天下	chang jiang tian xia	34
+程朝	cheng chao	38
+大畈上	da fan shang	6
+凡口	fan kou	13
+飞鹅宾馆	fei e bin guan	27
+凤凰广场	feng huang guang chang	41
+凤凰山庄	feng huang shan zhuang	10
+凤凰台	feng huang tai	19
+葛店	ge dian	31
+葛山	ge shan	14
+古楼	gu lou	43
+观音阁	guan yin ge	20
+海兰云天	hai lan yun tian	42
+濠塘	hao tang	1
+花街	hua jie	22
+皇佳	huang jia	35
+佳佳鸡	jia jia ji	37
+镜园	jing yuan	7
+九曲桥	jiu qu qiao	48
+澜湖中学	lan hu zhong xue	32
+李太婆	li tai po	11
+莲花山	lian hua shan	44
+梦天湖	meng tian hu	2
+庙鹅领	miao e ling	28
+庙领	miao ling	29
+明堂	ming tang	25
+南门塔	nan men ta	21
+南浦路	nan pu lu	26
+蒲团	pu tuan	30
+七里界	qi li jie	50
+丘家咀	qiu jia ju	9
+肉联	rou lian	12
+三面像	san mian xiang	24
+沙窝	sha wo	15
+市一中	shi yi zhong	33
+十字街	shi zi jie	47
+四眼井	si yan jing	52
+万联	wan lian	8
+文化宫	wen hua gong	46
+吴都古肆	wu dou gu si	4
+五里礅	wu li dun	51
+西山	xi shan	45
+新魔龙	xin mo long	40
+雅惠	ya hui	36
+燕叽	yan ji	16
+银泰百货	yin tai bai huo	5
+雨台山	yu tai shan	3
+泽林	ze lin	39

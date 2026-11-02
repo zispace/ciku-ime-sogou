@@ -1,0 +1,60 @@
+# 词库名称: 辽宁建平县地名
+# 词库分类: 辽宁
+# 词库描述: 朝阳市建平县乡镇名称
+# 词条样例: 叶镇、叶柏寿镇、朱碌科镇、深井
+# 解析词数: 53
+# 解析异常: 0
+
+八家	ba jia	16
+八家乡	ba jia xiang	15
+白山	bai shan	26
+白山乡	bai shan xiang	25
+昌隆永	chang long yong	18
+昌隆永镇	chang long yong zhen	17
+二十家子	er shi jia zi	10
+二十家子镇	er shi jia zi zhen	9
+富山	fu shan	51
+富山办事处	fu shan ban shi chu	49
+富山乡	fu shan xiang	50
+哈拉道口	ha la dao kou	8
+哈拉道口镇	ha la dao kou zhen	7
+黑水	hei shui	14
+黑水镇	hei shui zhen	13
+惠州	hui zhou	20
+惠州乡	hui zhou xiang	19
+建平	jian ping	34
+建平镇	jian ping zhen	33
+喀喇沁	ka la qin	36
+喀喇沁镇	ka la qin zhen	35
+奎德素	kui de su	28
+奎德素镇	kui de su zhen	27
+老官地	lao guan di	6
+老官地镇	lao guan di zhen	5
+青峰山	qing feng shan	53
+青峰山乡	qing feng shan xiang	52
+青松岭	qing song ling	2
+青松岭镇	qing song ling zhen	1
+三家	san jia	22
+三家乡	san jia xiang	21
+烧锅营子	shao guo ying zi	12
+烧锅营子乡	shao guo ying zi xiang	11
+深井	shen jing	42
+深井镇	shen jing zhen	41
+太平庄	tai ping zhuang	24
+太平庄乡	tai ping zhuang xiang	23
+万寿	wan shou	48
+万寿办事处	wan shou ban shi chu	46
+万寿镇	wan shou zhen	47
+小塘	xiao tang	30
+小塘镇	xiao tang zhen	29
+杨树岭	yang shu ling	4
+杨树岭乡	yang shu ling xiang	3
+叶柏寿	ye bai shou	44
+叶柏寿镇	ye bai shou zhen	43
+叶镇	ye zhen	45
+榆树林子	yu shu lin zi	40
+榆树林子镇	yu shu lin zi zhen	39
+张家营子	zhang jia ying zi	32
+张家营子镇	zhang jia ying zi zhen	31
+朱碌科	zhu lu ke	38
+朱碌科镇	zhu lu ke zhen	37

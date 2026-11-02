@@ -1,0 +1,121 @@
+# 词库名称: 全州方言
+# 词库分类: 方言
+# 词库描述: 喜欢说全州话的小朋友注意了，全州方言hign到爆！
+# 词条样例: 俺我我们、侬你你们、扯卵谈乱讲话、死过了累死了、你甩过没有你吃了饭没有、画乌龟tia潲水打烂缸五怪老水歌谣
+# 解析词数: 114
+# 解析异常: 0
+
+阿夺那里	a duo na li	83
+阿个四那个	a ge si na ge	12
+阿台生世那一辈子	a tai sheng shi na yi bei zi	39
+阿嗡阿嗡埋怨话多	a weng a weng man yuan hua duo	58
+俺我我们	an wo wo men	114
+嗷霸崽老虎	ao ba zai lao hu	72
+霸杯口盅	ba bei kou zhong	99
+霸高子跌交	ba gao zi die jiao	89
+霸腿大腿	ba tui da tui	68
+摆狗狗茶小孩游戏	bai gou gou cha xiao hai you xi	53
+百户村人打的老磨婆大家动手	bai hu cun ren da de lao mo po da jia dong shou	25
+冰侵很冷	bing qin hen leng	2
+才紧踩到	cai jin cai dao	84
+差点火侯全难是的全部是的	cha dian huo hou quan nan shi de quan bu shi de	45
+差点火侯无代不行	cha dian huo hou wu dai bu xing	46
+扯倒假装	che dao jia zhuang	3
+扯根菜波菜	che gen cai bo cai	30
+扯卵谈乱讲话	che luan tan luan jiang hua	111
+吃豆腐丧葬酒	chi dou fu sang zang jiu	40
+吃烂肉婚宴酒	chi lan rou hun yan jiu	41
+大马强盗	da ma qiang dao	71
+打午侬们两个挑	da wu nong men liang ge tiao	102
+当之水瓢	dang zhi shui piao	98
+凳古点快点	deng gu dian kuai dian	91
+动雷打雷	dong lei da lei	78
+斗四聚餐比试手艺	dou si ju can bi shi shou yi	76
+肚才知识	du cai zhi shi	27
+赶闹之赶圩	gan nao zhi gan xu	34
+搞脸呀来比试一下	gao lian ya lai bi shi yi xia	57
+搞冤之搞鬼	gao yuan zhi gao gui	4
+勾卵好特别好	gou luan hao te bie hao	11
+挂山扫墓	gua shan sao mu	35
+管我卵事不关我的事	guan wo luan shi bu guan wo de shi	106
+锅落门锅灰	guo luo men guo hui	29
+哈气登堂了特别傻了	ha qi deng tang le te bie sha le	65
+哈头骨傻子	ha tou gu sha zi	93
+海椒辣椒	hai jiao la jiao	81
+还拖鞋	hai tuo xie	86
+喝油茶闹洞房	he you cha nao dong fang	42
+哄马什么	hong ma shen me	82
+鸡采点心	ji cai dian xin	48
+假现在	jia xian zai	88
+讲二节话讲取消别人的话	jiang er jie hua jiang qu xiao bie ren de hua	63
+讲憨话取笑他人	jiang han hua qu xiao ta ren	62
+卡那裤裆	ka na ku dang	67
+砍点菜买点猪肉	kan dian cai mai dian zhu rou	32
+裤档以头摸卵十拿九稳	ku dang yi tou mo luan shi na jiu wen	6
+懒利干吗	lan li gan ma	55
+老人噶蛮干强老人家蛮健康	lao ren ga man gan qiang lao ren jia man jian kang	51
+老水老鼠	lao shui lao shu	36
+雷壮肥胖	lei zhuang fei pang	95
+搂水不干净	lou shui bu gan jing	87
+峦到你做马骗到你干吗呢	luan dao ni zuo ma pian dao ni gan ma ne	54
+乱搞三千乱做事	luan gao san qian luan zuo shi	24
+峦茄之无受幼盐不可教也	luan qie zhi wu shou you yan bu ke jiao ye	13
+麻大好不怎么行	ma da hao bu zen me xing	79
+麻堆没有	ma dui mei you	8
+麻克不去	ma ke bu qu	9
+嘛刷麻利	ma shua ma li	80
+毛毛弟弟	mao mao di di	37
+茅撕厕所	mao si ce suo	52
+莫按来讲别那么讲嘛	mo an lai jiang bie na me jiang ma	21
+奶崽噶小伙子	nai zai ga xiao huo zi	38
+恼度了生气了	nao du le sheng qi le	26
+你郎按阿个你怎么那么那个啊	ni lang an a ge ni zen me na me na ge a	22
+你脑壳当当煞笔白痴	ni nao ke dang dang sha bi bai chi	109
+你甩过没有你吃了饭没有	ni shuai guo mei you ni chi le fan mei you	104
+侬老七卖白的你个脑残啊	nong lao qi mai bai de ni ge nao can a	103
+侬你你们	nong ni ni men	113
+欧子杯子	ou zi bei zi	23
+捧卵泡拍马屁	peng luan pao pai ma pi	10
+瞟之眼睛有点斜	piao zhi yan jing you dian xie	19
+且哈啊装摸作样	qie ha a zhuang mo zuo yang	96
+弱台不行	ruo tai bu xing	47
+上下板上下午	shang xia ban shang xia wu	75
+烧专草火拔面前自私自利喊	shao zhuan cao huo ba mian qian zi si zi li han	17
+十呱呱乱讲话聊天	shi gua gua luan jiang hua liao tian	61
+十句木棒棒特别笨	shi ju mu bang bang te bie ben	14
+耍克了玩去了	shua ke le wan qu le	105
+死过了累死了	si guo le lei si le	110
+碎米嘴自言自语	sui mi zui zi yan zi yu	59
+汤他他们	tang ta ta men	112
+天指天发誓	tian zhi tian fa shi	16
+偷下左等下	tou xia zuo deng xia	85
+袜之道草孩穿袜子又穿草鞋	wa zhi dao cao hai chuan wa zi you chuan cao xie	1
+我零口桌钉死你克打你	wo ling kou zhuo ding si ni ke da ni	108
+我没聊你我没惹你	wo mei liao ni wo mei re ni	101
+我泽你的火啊我怕你啊	wo ze ni de huo a wo pa ni a	56
+乌田女婿崽大不同	wu tian nv xu zai da bu tong	18
+喜欢拜欢八月十五打炮长歌谣	xi huan bai huan ba yue shi wu da pao chang ge yao	100
+细钱小心地花钱	xi qian xiao xin de hua qian	5
+虾噶婆掖部	xia ga po ye bu	64
+小菜青菜	xiao cai qing cai	31
+晓得信知道错了不	xiao de xin zhi dao cuo le bu	107
+斜果了丢失了	xie guo le diu shi le	70
+歇腰餐中途补充食物	xie yao can zhong tu bu chong shi wu	33
+眼古洞	yan gu dong	20
+摇摇车三轮车	yao yao che san lun che	43
+掖白吃饭	ye bai chi fan	50
+夜边西崽天黑前	ye bian xi zai tian hei qian	74
+夜万小气	ye wan xiao qi	60
+夜写夜晚	ye xie ye wan	73
+夷头火太阳	yi tou huo tai yang	7
+有缸哈气特别傻气	you gang ha qi te bie sha qi	15
+鱼顶鱼篓	yu ding yu lou	28
+园宝肚子小腿	yuan bao du zi xiao tui	69
+凿象太过分	zao xiang tai guo fen	92
+早醒早上	zao xing zao shang	77
+站赶橱柜	zhan gan chu gui	66
+正影点认真	zheng ying dian ren zhen	90
+注袋饱放进口袋	zhu dai bao fang jin kou dai	94
+准果了可以了	zhun guo le ke yi le	44
+走担作客	zou dan zuo ke	49
+邹倒蹲下	zou dao dun xia	97

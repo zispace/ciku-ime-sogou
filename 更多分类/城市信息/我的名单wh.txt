@@ -1,0 +1,92 @@
+# 词库名称: 我的名单wh
+# 词库分类: 方言
+# 词库描述: 我的名单
+# 词条样例: 潘淑艳、柴丽莉、王雪松、张爱文、单淑慧
+# 解析词数: 85
+# 解析异常: 0
+
+敖蕴华	ao yun hua	40
+柴丽莉	chai li li	69
+陈长勇	chen chang yong	52
+陈凤珍	chen feng zhen	3
+陈宏	chen hong	78
+陈丽茹	chen li ru	5
+陈淑荣	chen shu rong	61
+陈淑珍	chen shu zhen	22
+陈树子	chen shu zi	41
+丛巍	cong wei	50
+崔颖	cui ying	59
+代金芳	dai jin fang	64
+代维	dai wei	27
+单淑慧	dan shu hui	82
+斗亚君	dou ya jun	31
+冯莹	feng ying	48
+耿桂兰	geng gui lan	1
+关秀纯	guan xiu chun	13
+关永俊	guan yong jun	43
+郭景华	guo jing hua	71
+果玉文	guo yu wen	20
+胡吉焕	hu ji huan	34
+胡杰	hu jie	51
+胡景兰	hu jing lan	33
+黄程	huang cheng	80
+黄友山	huang you shan	37
+贾永臣	jia yong chen	24
+康占华	kang zhan hua	2
+孔香云	kong xiang yun	12
+李翠荣	li cui rong	28
+李华艳	li hua yan	9
+李静堂	li jing tang	30
+李秀斌	li xiu bin	57
+李艳梅	li yan mei	75
+连成贵	lian cheng gui	36
+连雪梅	lian xue mei	79
+梁敏	liang min	32
+梁淑华	liang shu hua	16
+刘传臣	liu chuan chen	65
+刘玉敏	liu yu min	54
+柳忠国	liu zhong guo	45
+刘忠良	liu zhong liang	21
+刘忠平	liu zhong ping	42
+卢淑芬	lu shu fen	85
+马凤华	ma feng hua	66
+马丽英	ma li ying	73
+慕桂芬	mu gui fen	15
+潘淑艳	pan shu yan	77
+祁翠兰	qi cui lan	38
+任长河	ren chang he	10
+沈艳荣	shen yan rong	6
+宋连凤	song lian feng	67
+苏向奎	su xiang kui	11
+王凤俊	wang feng jun	14
+王海	wang hai	81
+王辉	wang hui	74
+王敏超	wang min chao	58
+王微	wang wei	56
+王伟霞	wang wei xia	47
+王雪松	wang xue song	84
+韦香梅	wei xiang mei	44
+吴树弟	wu shu di	29
+夏维太	xia wei tai	70
+许钦党	xu qin dang	83
+徐岩	xu yan	46
+许志华	xu zhi hua	62
+杨树林	yang shu lin	23
+杨志远	yang zhi yuan	7
+岳丽	yue li	68
+翟丽华	zhai li hua	25
+张爱文	zhang ai wen	76
+张凤云	zhang feng yun	19
+张国斌	zhang guo bin	72
+张国军	zhang guo jun	53
+张国义	zhang guo yi	8
+张巧玲	zhang qiao ling	63
+张淑芬	zhang shu fen	60
+张淑芝	zhang shu zhi	4
+张文安	zhang wen an	18
+张永芝	zhang yong zhi	39
+张忠萍	zhang zhong ping	49
+赵丽	zhao li	17
+赵清英	zhao qing ying	55
+赵淑英	zhao shu ying	35
+邹士学	zou shi xue	26

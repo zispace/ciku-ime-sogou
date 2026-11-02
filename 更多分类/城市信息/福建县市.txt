@@ -1,0 +1,100 @@
+# 词库名称: 福建县市
+# 词库分类: 福建
+# 词库描述: 福建省县市名录
+# 词条样例: 闽侯县、丰泽区、洛江区、华安县、尤溪县
+# 解析词数: 93
+# 解析异常: 0
+
+安溪县	an xi xian	35
+仓山区	cang shan qu	90
+长乐市	chang le shi	86
+长泰县	chang tai xian	19
+长汀县	chang ting xian	1
+城厢区	cheng xiang qu	79
+大田县	da tian xian	3
+德化县	de hua xian	34
+东山县	dong shan xian	24
+丰泽区	feng ze qu	40
+福安市	fu an shi	55
+福鼎市	fu ding shi	53
+福清市	fu qing shi	85
+福州市	fu zhou shi	93
+鼓楼区	gu lou qu	92
+古田县	gu tian xian	71
+光泽县	guang ze xian	60
+海沧区	hai cang qu	45
+涵江区	han jiang qu	76
+湖里区	hu li qu	47
+华安县	hua an xian	20
+惠安县	hui an xian	38
+集美区	ji mei qu	46
+建宁县	jian ning xian	56
+建瓯市	jian ou shi	67
+建阳市	jian yang shi	59
+将乐县	jiang le xian	65
+蕉城区	jiao cheng qu	72
+晋安区	jin an qu	89
+晋江市	jin jiang shi	37
+荔城区	li cheng qu	78
+鲤城区	li cheng qu	42
+连城县	lian cheng xian	2
+连江县	lian jiang xian	83
+龙海市	long hai shi	27
+龙文区	long wen qu	28
+龙岩市	long yan shi	17
+洛江区	luo jiang qu	39
+罗源县	luo yuan xian	82
+马尾区	ma wei qu	88
+梅列区	mei lie qu	12
+闽侯县	min hou xian	87
+闽清县	min qing xian	80
+明溪县	ming xi xian	8
+南安市	nan an shi	36
+南靖县	nan jing xian	22
+南平市	nan ping shi	69
+宁德市	ning de shi	73
+宁化县	ning hua xian	6
+平和县	ping he xian	21
+屏南县	ping nan xian	70
+平潭县	ping tan xian	84
+浦城县	pu cheng xian	64
+莆田市	pu tian shi	77
+清流县	qing liu xian	7
+泉港区	quan gang qu	31
+泉州市	quan zhou shi	41
+三明市	san ming shi	11
+三元区	san yuan qu	10
+沙县	sha xian	5
+上杭县	shang hang xian	15
+邵武市	shao wu shi	61
+石狮市	shi shi shi	32
+寿宁县	shou ning xian	50
+顺昌县	shun chang xian	66
+思明区	si ming qu	48
+松溪县	song xi xian	63
+台江区	tai jiang qu	91
+泰宁县	tai ning xian	57
+同安区	tong an qu	44
+武平县	wu ping xian	14
+武夷山市	wu yi shan shi	58
+厦门市	xia men shi	49
+霞浦县	xia pu xian	54
+仙游县	xian you xian	74
+翔安区	xiang an qu	43
+芗城区	xiang cheng qu	30
+新罗区	xin luo qu	18
+秀屿区	xiu yu qu	75
+延平区	yan ping qu	68
+永安市	yong an shi	4
+永春县	yong chun xian	33
+永定县	yong ding xian	16
+永泰县	yong tai xian	81
+尤溪县	you xi xian	9
+云霄县	yun xiao xian	25
+漳平市	zhang ping shi	13
+漳浦县	zhang pu xian	26
+漳州市	zhang zhou shi	29
+诏安县	zhao an xian	23
+柘荣县	zhe rong xian	52
+政和县	zheng he xian	62
+周宁县	zhou ning xian	51

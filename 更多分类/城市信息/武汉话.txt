@@ -1,0 +1,71 @@
+# 词库名称: 武汉话···
+# 词库分类: 湖北
+# 词库描述: 比较全的武汉话····各位也可以更新哈啊
+# 词条样例: 你么不克死啊、冒得么司、苕吃哈胀、胯子、几暂
+# 解析词数: 64
+# 解析异常: 0
+
+扳沙	ban sha	23
+班子	ban zi	53
+不中神	bu zhong shen	21
+岔巴子	cha ba zi	14
+称透	cheng tou	46
+打赤巴	da chi ba	45
+打挑胯	da tiao kua	44
+嘀哆	di duo	16
+掉得大	diao de da	19
+掉底子	diao di zi	18
+叠务	die wu	29
+豆里	dou li	36
+翻翘	fan qiao	20
+服子	fu zi	42
+搞不清白	gao bu qing bai	25
+搞么斯	gao me si	26
+个板马	ge ban ma	30
+拐子	guai zi	3
+裹筋	guo jin	24
+黑老	hei lao	8
+几怀额	ji huai e	13
+几暂	ji zan	48
+胯子	kua zi	50
+老菜薹	lao cai tai	5
+老子额	lao zi e	61
+老子呼你两哈滴	lao zi hu ni liang ha di	34
+擂肥	lei fei	7
+灵醒	ling xing	47
+裸脸	luo lian	17
+麻木	ma mu	2
+蛮岔得	man cha de	15
+蛮好	man hao	59
+蛮衫列	man shan lie	58
+蛮扎实	man zha shi	1
+铆倒	mao dao	37
+冒得么司	mao de me si	56
+铆起	mao qi	38
+么撒	me sa	64
+么斯	me si	40
+闹眼子	nao yan zi	12
+你不识黑是吧	ni bu shi hei shi ba	33
+你黑我	ni hei wo	9
+你么不克死啊	ni me bu ke si a	60
+你莫跟老子翻	ni mo gen lao zi fan	35
+你呛个勺样地	ni qiang ge shao yang di	55
+你要么样左	ni yao me yang zuo	32
+敲死	qiao si	22
+肉圆子	rou yuan zi	4
+苕吃哈胀	shao chi ha zhang	52
+勺死地	shao si di	57
+苕头日脑	shao tou ri nao	31
+耍拉	shua la	39
+条举	tiao ju	43
+条子	tiao zi	51
+弯管子	wan guan zi	27
+为么司	wei me si	54
+洗鸟睡	xi niao shui	6
+瞎款滥款	xia kuan lan kuan	11
+信了你的邪	xin le ni de xie	62
+心里冒得数吧	xin li mao de shu ba	28
+信邪	xin xie	63
+灶妈子	zao ma zi	41
+正满	zheng man	49
+装精	zhuang jing	10

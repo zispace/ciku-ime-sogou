@@ -1,0 +1,59 @@
+# 词库名称: 贵阳市道路\\建筑名称
+# 词库分类: 贵州
+# 词库描述: 贵阳市道路\\建筑名称 希望大家一起来做```
+# 词条样例: 魏婧婷、省图、贵阳市十九中、名航宿舍
+# 解析词数: 52
+# 解析异常: 0
+
+安云路	an yun lu	39
+背篼小新	bei dou xiao xin	11
+北京路派出所	bei jing lu pai chu suo	21
+草莓公坊	cao mei gong fang	43
+大昌隆	da chang long	31
+大家乐超市	da jia le chao shi	16
+飞机坝	fei ji ba	24
+飞山街	fei shan jie	28
+蛊惑仔	gu huo zi	4
+贵阳市白云区	gui yang shi bai yun qu	1
+贵阳市河滨公园	gui yang shi he bin gong yuan	37
+贵阳市环西小学	gui yang shi huan xi xiao xue	30
+贵阳市黔灵公园	gui yang shi qian ling gong yuan	36
+贵阳市十八中	gui yang shi shi ba zhong	47
+贵阳市十九中	gui yang shi shi jiu zhong	46
+贵阳市十七中	gui yang shi shi qi zhong	48
+贵阳市实验二中	gui yang shi shi yan er zhong	50
+贵阳市万东桥	gui yang shi wan dong qiao	29
+贵阳市致和中学	gui yang shi zhi he zhong xue	49
+贵州铝厂	gui zhou lv chang	2
+红华超市	hong hua chao shi	15
+皇家饼屋	huang jia bing wu	45
+街客	jie ke	18
+街客奶茶	jie ke nai cha	17
+龙洞堡机场	long dong bao ji chang	25
+乱世帮	luan shi bang	3
+绿叶网吧	lv ye wang ba	20
+蚂蚁哥哥	ma yi ge ge	5
+名航宿舍	ming hang su she	44
+胖大姐烤鸡	pang da jie kao ji	14
+乾通汽车	qian tong qi che	6
+冉坤	ran kun	35
+瑞金北路	rui jin bei lu	52
+瑞金医院	rui jin yi yuan	19
+瑞金中路	rui jin zhong lu	51
+省图	sheng tu	38
+素粉	su fen	12
+坦克屋	tan ke wu	8
+铁五局	tie wu ju	26
+铁五局幼儿园	tie wu ju you er yuan	27
+外坝	wai ba	22
+魏婧婷	wei jing ting	34
+下岗嫂素粉	xia gang sao su fen	13
+小贝壳网吧	xiao bei ke wang ba	40
+小关	xiao guan	23
+小海螺网吧	xiao hai luo wang ba	41
+小青蛙酒吧	xiao qing wa jiu ba	42
+延安商店	yan an shang dian	32
+衣拉客	yi la ke	7
+渣渣坡	zha zha po	10
+指南针文具店	zhi nan zhen wen ju dian	9
+紫林庵	zi lin an	33

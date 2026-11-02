@@ -1,0 +1,79 @@
+# 词库名称: 常州方言
+# 词库分类: 江苏
+# 词库描述: 常州方言
+# 词条样例: 波不动列、有空来波波、来不及逃、佬、介佬
+# 解析词数: 72
+# 解析异常: 0
+
+阿狗阿猫	a gou a mao	24
+巴	ba	52
+巴巴结结	ba ba jie jie	47
+巴不得	ba bu de	49
+巴结	ba jie	50
+巴细	ba xi	48
+巴心高	ba xin gao	51
+摆嗨	bai hai	22
+白脚花狸猫	bai jiao hua li mao	25
+波	bo	72
+波白相	bo bai xiang	66
+波不动列	bo bu dong lie	67
+波过来	bo guo lai	71
+波过去	bo guo qu	70
+波来波去	bo lai bo qu	69
+搭错	da cuo	9
+搭搭	da da	12
+搭得够	da de gou	7
+搭架子	da jia zi	8
+搭浆	da jiang	5
+搭界	da jie	4
+搭进去	da jin qu	15
+搭扣	da kou	14
+搭牢	da lao	13
+搭桥	da qiao	19
+搭上	da shang	17
+搭手脚	da shou jiao	2
+搭台子	da tai zi	18
+搭勿够	da wu gou	6
+搭下去	da xia qu	10
+搭一脚	da yi jiao	3
+搭子	da zi	1
+嗲佬	dia lao	60
+个佬	ge lao	58
+个钟佬	ge zhong lao	56
+嗨佬	hai lao	20
+嗨威	hai wei	21
+介佬	jie lao	59
+介种佬	jie zhong lao	57
+快点波	kuai dian bo	68
+来不及逃	lai bu ji tao	62
+浪种佬	lang zhong lao	54
+佬	lao	61
+两爿	liang pan	42
+猫盖屎	mao gai shi	23
+磨爿	mo pan	41
+囊格佬	nang ge lao	53
+爿	pan	46
+屁股爿	pi gu pan	43
+前言不搭后语	qian yan bu da hou yu	16
+三脚猫	san jiao mao	26
+汏	tai	40
+汏头	tai tou	37
+汏衣裳	tai yi shang	38
+汏浴	tai yu	39
+逃	tao	64
+逃来逃去	tao lai tao qu	63
+瓦爿	wa pan	45
+偎灶猫	wei zao mao	27
+蟹大	xie da	31
+蟹里蟹气	xie li xie qi	30
+蟹透佬	xie tou lao	29
+蟹血血	xie xue xue	28
+一搭	yi da	11
+有空来波波	you kong lai bo bo	65
+斩菜	zhan cai	32
+斩冲头	zhan chong tou	34
+斩肉	zhan rou	36
+斩肉佬	zhan rou lao	35
+斩洋葱头	zhan yang cong tou	33
+砖头瓦爿	zhuan tou wa pan	44
+做嗲佬	zuo dia lao	55

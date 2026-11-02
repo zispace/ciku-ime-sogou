@@ -1,0 +1,93 @@
+# 词库名称: 临沧市170方言
+# 词库分类: 云南
+# 词库描述: 临沧话
+# 词条样例: 啊搞送、你啊克那跌、折夺、大神几吧屎、把姿
+# 解析词数: 86
+# 解析异常: 0
+
+啊搞送	a gao song	86
+啊啦喂	a la wei	29
+啊嘛呀	a ma ya	30
+挨刀呢	ai dao ne	70
+癌姿	ai zi	10
+凹糟	ao zao	57
+把姿	ba zi	69
+博偷	bo tou	73
+厕耐	ce nai	50
+大神几吧屎	da shen ji ba shi	75
+等哈	deng ha	81
+定话	ding hua	38
+改手	gai shou	67
+甘代	gan dai	19
+干饭	gan fan	45
+赶该	gan gai	20
+搞么该	gao me gai	84
+搞送	gao song	85
+格早	ge zao	58
+故四	gu si	43
+鬼火卢	gui huo lu	44
+鬼米日眼	gui mi ri yan	1
+锅锅	guo guo	54
+还带	hai dai	17
+还姿	hai zi	18
+盒人	he ren	53
+哄人	hong ren	48
+活消	huo xiao	13
+架啊	jia a	22
+假比	jia bi	28
+夹马	jia ma	47
+看瞧	kan qiao	79
+克哪叠	ke na die	63
+咳西头	ke xi tou	66
+款白	kuan bai	32
+拉扎	la zha	56
+老抱手	lao bao shou	11
+老楚	lao chu	40
+老疯人	lao feng ren	65
+老抚	lao fu	39
+两过人	liang guo ren	41
+卢色	lu se	52
+马挂	ma gua	7
+麻渣	ma zha	62
+帽大时	mao da shi	76
+猫咧	mao lie	46
+帽铁	mao tie	16
+瞄瞧	miao qiao	31
+命包	ming bao	36
+命听	ming ting	37
+耐不住	nai bu zhu	3
+恼伤	nao shang	27
+你啊克那跌	ni a ke na die	83
+脓拔翘	nong ba qiao	55
+哦或	o huo	23
+渠蛆	qu qu	61
+渠善	qu shan	60
+撒虽	sa sui	33
+色姿	se zi	6
+是捞	shi lao	82
+使气	shi qi	35
+死眯羊眼	si mi yang yan	72
+随随	sui sui	64
+条根	tiao gen	42
+头型	tou xing	9
+娃心	wa xin	5
+旺姿	wang zi	74
+窝屎	wo shi	34
+物俗	wu su	49
+向太阳	xiang tai yang	15
+小死丫子	xiao si ya zi	71
+小蛙	xiao wa	21
+心昌好	xin chang hao	26
+烟孤巴	yan gu ba	24
+一哈	yi ha	80
+杂奶	za nai	8
+咋些	za xie	68
+砸烟	za yan	25
+赞车	zan che	12
+贼米日眼	zei mi ri yan	2
+扎不住	zha bu zhu	4
+渣妈虫	zha ma chong	59
+渣诗	zha shi	51
+招呼	zhao hu	14
+折夺	zhe duo	77
+主穷	zhu qiong	78

@@ -1,0 +1,194 @@
+# 词库名称: 珠海话
+# 词库分类: 方言
+# 词库描述: 珠海方言，包括粤语、客家话、还有地方性的语言
+# 词条样例: 昂囊、搞家、耳背、恶教、痕胸部、返管
+# 解析词数: 187
+# 解析异常: 0
+
+肮囊	ang nang	12
+昂囊	ang nang	179
+八卦	ba gua	146
+拜眼粪	bai yan fen	132
+煲盖锅盖	bao gai guo gai	19
+壁虎	bi hu	144
+俾你玩到我沊沊转	bi ni wan dao wo dan dan zhuan	24
+俾你舞到车车	bi ni wu dao che che	147
+博刀三	bo dao san	139
+菜板	cai ban	142
+菜刀	cai dao	140
+缠着某人	chan zhe mou ren	138
+陈死你	chen si ni	183
+程度高的	cheng du gao de	136
+撑盖锅盖	cheng gai guo gai	18
+出鸭	chu ya	185
+大话	da hua	178
+打瞌睡	da ke shui	133
+大六竹	da liu zhu	65
+打死你	da si ni	134
+大小赤坎一带	da xiao chi kan yi dai	131
+带水上话的味道	dai shui shang hua de wei dao	130
+捣蛋	dao dan	129
+的的扎	de de zha	177
+得人惊	de ren jing	111
+得吃	dei chi	109
+动物类	dong wu lei	128
+斗门村	dou men cun	127
+逗人	dou ren	126
+墩厚	dun hou	141
+莪啲偝包	e di bei bao	23
+恶教	e jiao	176
+耳背	er bei	175
+耳痒	er yang	181
+发鸡盲	fa ji mang	101
+法师	fa shi	124
+发羊吊	fa yang diao	174
+返管	fan guan	171
+翻馆	fan guan	172
+饭焦	fan jiao	118
+饭浓	fan nong	170
+番稔	fan ren	173
+番石榴	fan shi liu	121
+番薯	fan shu	120
+翻学	fan xue	119
+粪池	fen chi	117
+粉丝	fen si	187
+搞搞震	gao gao zhen	137
+搞家	gao jia	169
+高兴	gao xing	103
+公狗	gong gou	115
+狗古	gou gu	114
+挂三扎	gua san zha	10
+果老趁	guo lao chen	60
+果棕糍	guo zong ci	27
+害怕	hai pa	112
+好掂	hao dian	110
+好烦你	hao fan ni	168
+好叻	hao le	107
+好讨厌你	hao tao yan ni	108
+和牵	he qian	167
+和显	he xian	16
+很靓	hen liang	106
+痕胸部	hen xiong bu	180
+后面	hou mian	105
+级级仔	ji ji zai	67
+甲解	jia jie	85
+紧狗	jin gou	3
+紧尿	jin niao	4
+紧屁	jin pi	5
+紧屎	jin shi	6
+金养	jin yang	1
+拒史	ju shi	166
+开心	kai xin	104
+看不见	kan bu jian	102
+蝌蚪	ke dou	13
+骷髅	ku lou	9
+拉屎	la shi	100
+拉稀	la xi	98
+赖蛤蟆	lai ha ma	96
+捞皮三	lao pi san	69
+荔枝	li zhi	94
+莲溪一带	lian xi yi dai	93
+罗离痕	luo li hen	25
+落水	luo shui	165
+落水微麻	luo shui wei ma	164
+买菜	mai cai	92
+买诵	mai song	163
+猫容婆	mao rong po	113
+那时	na shi	91
+南门	nan men	90
+南磨佬急忙	nan mo lao ji mang	123
+囊你二	nang ni er	14
+泥狗钻	ni gou zuan	88
+泥鳅	ni qiu	89
+泥死你	ni si ni	184
+拧史	ning shi	162
+牛跟仔	niu gen zai	161
+牛其	niu qi	63
+牛奇	niu qi	160
+乞米佬	qi mi lao	50
+乾务	qian wu	87
+禽劳	qin lao	30
+禽禽青	qin qin qing	122
+禽时	qin shi	95
+蜻蜓	qing ting	15
+青蛙	qing wa	86
+求其	qiu qi	58
+蚯蚓	qiu yin	17
+全部	quan bu	84
+人字拖	ren zi tuo	82
+扔石头	reng shi tou	81
+三如	san ru	135
+扫把	sao ba	80
+骚狗	sao gou	2
+扫管	sao guan	79
+上横	shang heng	78
+上锁	shang suo	77
+谂果	shen guo	38
+神经	shen jing	76
+神经病	shen jing bing	75
+谂谂果	shen shen guo	125
+柿嘟	shi du	155
+是非	shi fei	145
+时跟先啦	shi gen xian la	159
+石灰池	shi hui chi	74
+时紧	shi jin	158
+屎井	shi jing	116
+史摸	shi mo	157
+屎摸仔	shi mo zai	156
+时文	shi wen	7
+事物	shi wu	71
+柿子	shi zi	72
+手抄网	shou chao wang	70
+手扶机	shou fu ji	68
+水烟袋	shui yan dai	66
+水蛭	shui zhi	64
+说谎	shuo huang	62
+死佬确	si lao que	8
+四碌	si lu	20
+撕一张纸	si yi zhang zhi	61
+随便	sui bian	59
+特色	te se	57
+梯子	ti zi	56
+贴纸	tie zhi	55
+头发	tou fa	53
+头毛	tou mao	154
+偷鲇蛇	tou nian she	143
+投球	tou qiu	54
+臀部	tun bu	52
+尾石古	wei shi gu	153
+窝屎	wo shi	99
+窝锁链	wo suo lian	97
+无阿吃过乞丐	wu a chi guo qi gai	51
+吾听话	wu ting hua	49
+唔知道	wu zhi dao	22
+下雨	xia yu	48
+陷崩冷	xian beng leng	83
+闲野	xian ye	152
+现在	xian zai	47
+橡皮带	xiang pi dai	46
+心戏	xin xi	151
+行拐	xing guai	150
+行街	xing jie	43
+形容好激动甘系度沃	xing rong hao ji dong gan xi du wo	45
+形容液体凝固	xing rong ye ti ning gu	44
+学灰氹	xue hui dang	73
+阳光	yang guang	42
+一张纸	yi zhang zhi	182
+一阵间	yi zhen jian	41
+一阵间先啦	yi zhen jian xian la	40
+一种鱼像胡子鲇	yi zhong yu xiang hu zi nian	39
+有病	you bing	37
+柚子	you zi	21
+月厚	yue hou	149
+月厚电灯很亮的	yue hou dian deng hen liang de	148
+在这	zai zhe	36
+怎样	zen yang	35
+蟑螂	zhang lang	11
+这么厉害啊	zhe me li hai a	34
+这样	zhe yang	33
+正宗斗门话	zheng zong dou men hua	32
+植物类	zhi wu lei	29
+蜘蛛	zhi zhu	31
+粥煮得唔够稀	zhou zhu de wu gou xi	186
+棕子	zong zi	28
+走来走去	zou lai zou qu	26

@@ -1,0 +1,151 @@
+# 词库名称: 安陆方言
+# 词库分类: 湖北
+# 词库描述: 都是安陆本地的方言，有什么错的或要补充的发邮件到cxfan87@126.com
+# 词条样例: 告屋、长得刮气、墙头、井古子、陶屋
+# 解析词数: 144
+# 解析异常: 0
+
+艾后儿	ai hou er	92
+粑	ba	27
+把罐	ba guan	40
+罢晚	ba wan	136
+摆尾	bai wei	83
+背朗骨	bei lang gu	52
+鼻拱	bi gong	58
+别个	bie ge	16
+博士	bo shi	119
+财喜	cai xi	78
+豺狗	chai gou	76
+车谎达白	che huang da bai	141
+掣霍	che huo	102
+触蟮	chu shan	71
+喘皮	chuan pi	4
+刺鼠子	ci shu zi	70
+打阔树	da kuo shu	135
+打雷	da lei	103
+大首	da shou	88
+倒拐包	dao guai bao	55
+倒厅	dao ting	46
+坻	di	33
+靛笔	dian bi	38
+丁丁	ding ding	12
+钉耙	ding pa	36
+豆折	dou zhe	23
+炖钵	dun bo	41
+轭头	e tou	35
+恩	en	18
+恩罗	en luo	17
+粉明	fen ming	98
+干枯凌	gan ku ling	101
+高头	gao tou	86
+告屋	gao wu	137
+牯子	gu zi	80
+寡汉条	gua han tiao	121
+刮气	gua qi	10
+过早	guo zao	131
+哈巴	ha ba	116
+哈把	ha ba	126
+哈昼	ha zhou	95
+黑耳朵	hei er duo	113
+后艾	hou ai	91
+虺虺	hui hui	61
+火烙	huo lao	39
+几咱	ji zan	13
+犍娃	jian wa	81
+脚蔸	jiao dou	51
+嚼经	jiao jing	8
+今着	jin zhe	89
+井古子	jing gu zi	128
+颈窝	jing wo	56
+克马	ke ma	139
+髁膝包	ke xi bao	54
+口哈	kou ha	93
+扣襻	kou pan	29
+哭倒	ku dao	138
+垮子	kua zi	129
+拉瓜	la gua	2
+癞肚宝	lai du bao	66
+榔耙	lang ba	37
+郎猪	lang zhu	75
+里拱子	li gong zi	19
+亮花虫	liang hua chong	69
+料条子	liao tiao zi	117
+烈跳	lie tiao	5
+凌冰	ling bing	104
+领褂	ling gua	44
+灵净	ling jing	11
+落把	luo ba	84
+罗连	luo lian	9
+猡猡	luo luo	59
+螺蛳壳	luo si ke	53
+唛	ma	14
+麻麻擦	ma ma ca	99
+麻麻喷	ma ma pen	107
+毛狗	mao gou	77
+茅司	mao si	45
+米子	mi zi	22
+绵合	mian he	7
+明着	ming zhe	90
+抹汗	mo han	125
+木脑壳	mu nao ke	114
+那哈	na ha	15
+男将	nan jiang	123
+牛嘎子	niu ga zi	72
+女将	nv jiang	122
+片子	pian zi	42
+七饭	qi fan	144
+欠衿	qian jin	28
+墙头	qiang tou	132
+秋蛉	qiu ling	74
+日里	ri li	96
+日求	ri qiu	1
+日头	ri tou	110
+软饼	ruan bing	24
+馓鸡公	san ji gong	63
+刹黑	sha hei	94
+莎子	sha zi	79
+苕	shao	115
+烧火	shao huo	143
+屎逛鳊	shi guang bian	67
+水酒	shui jiu	25
+棠梨花	tang li hua	48
+陶屋	tao wu	127
+桃屋	tao wu	47
+踢架	ti jia	30
+田板	tian ban	31
+天大黑	tian da hei	118
+甜根	tian gen	21
+天涩	tian se	106
+调杆	tiao gan	130
+跳钻	tiao zuan	6
+土狗	tu gou	65
+土龙子	tu long zi	60
+托耙	tuo ba	34
+外头人	wai tou ren	124
+卧单	wo dan	43
+握灶	wo zao	140
+锡耳朵	xi er duo	112
+洗口	xi kou	134
+喜头	xi tou	68
+下凌	xia ling	105
+下头	xia tou	85
+下罩子	xia zhao zi	100
+小首	xiao shou	87
+胁暗窝	xie an wo	49
+星斗	xing dou	109
+鸦鹊	ya que	62
+燕菜	yan cai	142
+檐老鼠	yan lao shu	73
+眼子	yan zi	111
+颖子	ying zi	32
+油炸马蜡	you zha ma la	3
+云头	yun tou	108
+錾磨佬	zan mo lao	120
+灶马子	zao ma zi	64
+长得刮气	zhang de gua qi	133
+蒸馍馍馍	zheng mo mo mo	26
+指嘎草	zhi ga cao	20
+指嘎棚	zhi ga peng	50
+中干	zhong gan	82
+中时	zhong shi	97
+赚头	zhuan tou	57

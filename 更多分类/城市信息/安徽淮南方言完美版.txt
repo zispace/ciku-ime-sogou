@@ -1,0 +1,143 @@
+# 词库名称: 安徽淮南方言完美版
+# 词库分类: 方言
+# 词库描述: 淮南话与普通话的区别不是很大，但往往让人丈二的和尚摸不到头，不知道是什么意思，然而它是一种文化、一门艺术，我们应该加以保护并发扬光大^_^
+# 词条样例: 马虎熊、嘛比、我地孩来、洋熊、胡吊搞
+# 解析词数: 136
+# 解析异常: 0
+
+阿爸	a ba	35
+阿妈	a ma	34
+阿们	a men	37
+腌喳	a zha	109
+白扳	bai ban	67
+半吊子	ban diao zi	33
+扳钱	ban qian	68
+薄气	bo qi	38
+不吊照	bu diao zhao	94
+不管经	bu guan jing	32
+不管台	bu guan tai	31
+不照	bu zhao	126
+不照器	bu zhao qi	95
+操事	cao shi	77
+逞吊脸	cheng diao lian	65
+逞脸	cheng lian	66
+哧花	chi hua	110
+迟鱼	chi yu	76
+臭逼	chou bi	39
+打吊腰	da diao yao	106
+到尽	dao jin	64
+地走	de zou	101
+滴滴答答	di di da da	71
+吊能抬	diao neng tai	92
+吊烟	diao yan	107
+肚妈脐	du ma qi	45
+恶厌	e yan	108
+二倚子	er yi zi	96
+杠家	gang jia	99
+杠路	gang lu	100
+杠腿	gang tui	98
+搞么	gao me	48
+咯饭	ge fan	87
+胳拉子	ge la zi	46
+割啷啷地	ge lang lang di	86
+搁哪	ge na	88
+搁哪拐子	ge na guai zi	30
+隔厌	ge yan	29
+狗比日眼	gou bi ri yan	82
+狗比羊眼	gou bi yang yan	83
+拐的	guai de	28
+管经	guan jing	91
+管抬	guan tai	93
+光不叽凉	guang bu ji liang	27
+鬼子六	gui zi liu	81
+过劲	guo jin	89
+好的羊熊样	hao de yang xiong yang	26
+好盏子	hao zhan zi	25
+呵大蛋	he da dan	24
+喝唬	he hu	52
+黑扯	hei che	23
+糇巴咸	hou ba xian	63
+胡吊扯	hu diao che	125
+胡吊搞	hu diao gao	124
+胡几吧吊扯	hu ji ba diao che	123
+胡几吧吊搞	hu ji ba diao gao	122
+呼你	hu ni	22
+活毁	huo hui	118
+活考	huo kao	119
+活萝卜	huo luo bo	117
+几吧捏两耳朵	ji ba nie liang er duo	21
+叽歪	ji wai	72
+叽一裤	ji yi ku	102
+精巴屁股	jing ba pi gu	43
+精头屁	jing tou pi	80
+就地	jiu di	121
+就和	jiu he	19
+就嘴	jiu zui	116
+决人	jue ren	78
+决誓	jue shi	79
+脚趾盖	jue zhi gai	20
+看把你倨地	kan ba ni ju di	18
+考逮	kao dai	56
+考了	kao le	120
+可是地该	ke shi di gai	113
+可照	ke zhao	127
+扣逼手	kou bi shou	17
+拉呱	la gua	16
+老据	lao ju	105
+老婆三调	lao po san tiao	70
+老细	lao xi	15
+肋把骨	lei ba gu	44
+脸给你恣烂	lian gei ni zi lan	14
+驴熊	lv xiong	131
+嘛比	ma bi	135
+嘛比的好	ma bi de hao	13
+麻灿	ma can	111
+马虎熊	ma hu xiong	128
+麻熊	ma xiong	134
+马子	ma zi	75
+猫比	mao bi	133
+猫比吧	mao bi ba	12
+茅次	mao ci	42
+猫吊喽	mao diao lou	11
+没吊事	mei diao shi	36
+磨叽	mo ji	10
+哪拐子	na guai zi	53
+你搁哪喝地该	ni ge na he di gai	9
+念你	nian ni	8
+弄么	nong me	47
+弄雄	nong xiong	51
+劈脸	pi lian	7
+劈脸呼	pi lian hu	69
+七叶子	qi ye zi	97
+秋巴	qiu ba	74
+秋鸡	qiu ji	73
+瘸卜	que bu	61
+瘸怪	que guai	62
+瘸么	que me	60
+瘸气	que qi	6
+日摆	ri bai	57
+骚逼	sao bi	40
+骚不俗	sao bu su	50
+骚猪	sao zhu	41
+苕道	shao dao	5
+谁个	shei ge	55
+什么黄子该	shen me huang zi gai	4
+我地孩来	wo di hai lai	136
+雾掉了	wu diao le	59
+细比扣	xi bi kou	84
+洋唬	yang hu	104
+洋唬什么	yang hu shen me	3
+洋熊	yang xiong	130
+洋熊样	yang xiong yang	129
+揶沟	ye gou	58
+耶熊	ye xiong	132
+耶熊吧	ye xiong ba	2
+一嘎嘎	yi ga ga	54
+一嘴	yi zui	115
+一嘴猴	yi zui hou	114
+怎么不照地该	zen me bu zhao di gai	1
+怎么搞地该	zen me gao di gai	112
+咋唬	zha hu	103
+招不住	zhao bu zhu	49
+遮咕劲	zhe gu jin	90
+嗞拉拉地	zi la la di	85

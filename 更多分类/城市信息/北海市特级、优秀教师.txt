@@ -1,0 +1,81 @@
+# 词库名称: 北海市特级、优秀教师
+# 词库分类: 广西
+# 词库描述: 北海市特级、优秀教师
+# 词条样例: 王启儒、包建明、许大全、韦红佩
+# 解析词数: 74
+# 解析异常: 0
+
+包建明	bao jian ming	68
+陈创业	chen chuang ye	40
+陈冠行	chen guan xing	36
+陈辉	chen hui	32
+陈家珍	chen jia zhen	35
+陈利芳	chen li fang	39
+陈其志	chen qi zhi	38
+陈武石	chen wu shi	37
+陈祥理	chen xiang li	33
+陈振柱	chen zhen zhu	34
+范均	fan jun	23
+冯祖毅	feng zu yi	69
+何成昌	he cheng chang	55
+何显健	he xian jian	54
+黄朝胜	huang chao sheng	12
+黄达夫	huang da fu	14
+黄家英	huang jia ying	13
+黄小英	huang xiao ying	15
+金绮玲	jin qi ling	20
+蓝焕恒	lan huan heng	11
+劳洁玲	lao jie ling	53
+劳素红	lao su hong	52
+黎陈贵	li chen gui	2
+李道建	li dao jian	46
+李辉谟	li hui mo	47
+李家礼	li jia li	48
+李耀成	li yao cheng	45
+梁海英	liang hai ying	16
+梁思伦	liang si lun	17
+廖道文	liao dao wen	9
+廖焱	liao yan	10
+林国栋	lin guo dong	29
+林清	lin qing	28
+林肇岐	lin zhao qi	27
+刘桂远	liu gui yuan	62
+刘靖棉	liu jing mian	61
+龙光建	long guang jian	64
+龙光先	long guang xian	65
+罗国源	luo guo yuan	24
+罗丽柽	luo li cheng	25
+罗庆烈	luo qing lie	26
+欧阳芳	ou yang fang	1
+潘荫福	pan yin fu	4
+庞家玉	pang jia yu	30
+庞文	pang wen	31
+裴世坚	pei shi jian	6
+全梅山	quan mei shan	63
+阮文忠	ruan wen zhong	56
+孙传云	sun chuan yun	60
+孙益辉	sun yi hui	59
+谭云	tan yun	5
+王炳珍	wang bing zhen	71
+王昌雄	wang chang xiong	72
+王大萱	wang da xuan	74
+王启儒	wang qi ru	73
+韦红佩	wei hong pei	70
+吴绍淞	wu shao song	50
+吴志松	wu zhi song	51
+熊经斌	xiong jing bin	8
+许大全	xu da quan	57
+颜继伟	yan ji wei	3
+杨家达	yang jia da	43
+杨善娟	yang shan juan	42
+杨肇华	yang zhao hua	41
+叶丽莲	ye li lian	67
+叶卓豪	ye zhuo hao	66
+翟莲	zhai lian	7
+张汝澂	zhang ru cheng	49
+赵功成	zhao gong cheng	19
+郑少英	zheng shao ying	22
+郑月英	zheng yue ying	21
+钟文豪	zhong wen hao	18
+朱传荣	zhu chuan rong	58
+邹海萍	zou hai ping	44

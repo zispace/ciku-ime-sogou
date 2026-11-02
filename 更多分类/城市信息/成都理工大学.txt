@@ -1,0 +1,63 @@
+# 词库名称: 成都理工大学
+# 词库分类: 四川
+# 词库描述: 成都理工大学相关词汇
+# 词条样例: 穷究于理、银杏园、芙蓉园、榕树园、材化院
+# 解析词数: 56
+# 解析异常: 0
+
+北翼楼	bei yi lou	14
+北苑	bei yuan	3
+材化院	cai hua yuan	40
+材料与化学化工学院	cai liao yu hua xue hua gong xue yuan	23
+沉积地质研究院	chen ji di zhi yan jiu yuan	31
+成都地质学院	cheng du di zhi xue yuan	46
+成就于工	cheng jiu yu gong	55
+传艺院	chuan yi yuan	41
+档案馆	dang an guan	13
+地科院	di ke yuan	42
+地球科学学院	di qiu ke xue xue yuan	25
+东风渠	dong feng qu	7
+二仙桥	er xian qiao	20
+芙蓉园	fu rong yuan	49
+工程技术学院	gong cheng ji shu xue yuan	21
+核技术与自动化工程学院	he ji shu yu zi dong hua gong cheng xue yuan	26
+核自院	he zi yuan	34
+红房子	hong fang zi	9
+后校门	hou xiao men	5
+环工院	huan gong yuan	37
+环境与土木工程学院	huan jing yu tu mu gong cheng xue yuan	22
+慧园	hui yuan	53
+继续教育学院	ji xu jiao yu xue yuan	30
+恐龙博物馆	kong long bo wu guan	47
+理工附小	li gong fu xiao	16
+理工龙腾服务集团	li gong long teng fu wu ji tuan	11
+龙腾	long teng	17
+南校区	nan xiao qu	44
+南翼楼	nan yi lou	15
+南苑	nan yuan	4
+能源学院	neng yuan xue yuan	35
+前校门	qian xiao men	6
+穷究于理	qiong jiu yu li	56
+邛竹园	qiong zhu yuan	50
+榕树园	rong shu yuan	48
+三角草坪	san jiao cao ping	2
+三旺	san wang	10
+商学院	shang xue yuan	28
+十里彩云间	shi li cai yun jian	18
+十里翠苑	shi li cui yuan	19
+十里店	shi li dian	1
+体育教学部	ti yu jiao xue bu	45
+外国语学院	wai guo yu xue yuan	32
+网络教育学院	wang luo jiao yu xue yuan	29
+文法学院	wen fa xue yuan	33
+信工院	xin gong yuan	39
+信管院	xin guan yuan	38
+信息工程学院	xin xi gong cheng xue yuan	24
+行政楼	xing zheng lou	52
+砚湖	yan hu	54
+研究生部	yan jiu sheng bu	36
+阳光地带	yang guang di dai	8
+银杏园	yin xing yuan	51
+影视学院	ying shi xue yuan	43
+油气藏地质及开发工程国家重点实验室	you qi cang di zhi ji kai fa gong cheng guo jia zhong dian shi yan shi	12
+中澳旅游与酒店管理学院	zhong ao lv you yu jiu dian guan li xue yuan	27

@@ -1,0 +1,34 @@
+# 词库名称: 甘孜州白玉县地名
+# 词库分类: 行政区划地名
+# 词库描述: 乡镇和村级名称
+# 词条样例: 建设镇、金沙乡、绒盖乡、灯龙乡、喀耶村、沙丁村
+# 解析词数: 27
+# 解析异常: 0
+
+阿察镇	a cha zhen	20
+阿作村	a zuo cun	3
+安孜乡	an zi xiang	19
+播欧村	bo ou cun	5
+灯龙乡	deng long xiang	12
+多来村	duo lai cun	8
+盖玉镇	gai yu zhen	22
+哈巴村	ha ba cun	7
+河坡镇	he po zhen	15
+吉松村	ji song cun	4
+建设镇	jian she zhen	27
+金沙乡	jin sha xiang	26
+喀耶村	ka ye cun	11
+辽西乡	liao xi xiang	16
+麻邛乡	ma qiong xiang	18
+麻绒乡	ma rong xiang	24
+纳塔乡	na ta xiang	17
+热加乡	re jia xiang	14
+仁宗村	ren zong cun	2
+绒盖乡	rong gai xiang	25
+沙丁村	sha ding cun	9
+沙马乡	sha ma xiang	21
+伍仲村	wu zhong cun	10
+亚历西村	ya li xi cun	1
+赠科乡	zeng ke xiang	13
+章都乡	zhang dou xiang	23
+作英村	zuo ying cun	6

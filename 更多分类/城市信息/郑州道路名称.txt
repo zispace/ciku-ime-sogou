@@ -1,0 +1,66 @@
+# 词库名称: 郑州道路名称
+# 词库分类: 河南
+# 词库描述: 郑州的道路名称，欢迎补充~~~
+# 词条样例: 经一路、经七路、纬二路、红旗路、黄河路
+# 解析词数: 59
+# 解析异常: 0
+
+大同路	da tong lu	25
+东风路	dong feng lu	39
+杜岭街	du ling jie	31
+敦睦路	dun mu lu	24
+丰产路	feng chan lu	41
+航海东路	hang hai dong lu	19
+航海路	hang hai lu	20
+航海西路	hang hai xi lu	18
+红旗路	hong qi lu	44
+红专路	hong zhuan lu	42
+花园路	hua yuan lu	38
+黄河路	huang he lu	43
+健康路	jian kang lu	35
+建设东路	jian she dong lu	12
+建设路	jian she lu	13
+建设西路	jian she xi lu	11
+金水路	jin shui lu	59
+经八路	jing ba lu	50
+经二路	jing er lu	56
+经六路	jing liu lu	52
+经七路	jing qi lu	51
+经三路	jing san lu	54
+经四路	jing si lu	55
+经五路	jing wu lu	53
+经一路	jing yi lu	57
+陇海东路	long hai dong lu	22
+陇海路	long hai lu	23
+陇海西路	long hai xi lu	21
+棉纺东路	mian fang dong lu	9
+棉纺路	mian fang lu	10
+棉纺西路	mian fang xi lu	8
+铭功路	ming gong lu	26
+南阳路	nan yang lu	36
+农业路	nong ye lu	40
+商城路	shang cheng lu	30
+嵩山路	song shan lu	14
+太康东路	tai kang dong lu	28
+太康路	tai kang lu	29
+太康西路	tai kang xi lu	27
+纬二路	wei er lu	48
+未来路	wei lai lu	58
+纬三路	wei san lu	47
+卫生路	wei sheng lu	34
+纬四路	wei si lu	46
+纬五路	wei wu lu	45
+纬一路	wei yi lu	49
+文化路	wen hua lu	37
+优胜北路	you sheng bei lu	33
+优胜南路	you sheng nan lu	32
+政二街	zheng er jie	6
+政六街	zheng liu jie	2
+政七街	zheng qi jie	1
+政三街	zheng san jie	5
+政四街	zheng si jie	4
+政五街	zheng wu jie	3
+政一街	zheng yi jie	7
+中原东路	zhong yuan dong lu	16
+中原路	zhong yuan lu	17
+中原西路	zhong yuan xi lu	15

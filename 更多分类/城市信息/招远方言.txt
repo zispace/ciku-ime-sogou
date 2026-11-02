@@ -1,0 +1,104 @@
+# 词库名称: 招远方言
+# 词库分类: 山东
+# 词库描述: 招远方言
+# 词条样例: 欠菜、多贝、老鼻儿、典死、虚或、卡跤
+# 解析词数: 97
+# 解析异常: 0
+
+安阳来	an yang lai	69
+磅子	bang zi	96
+贝工	bei gong	40
+比昂玩意儿	bi ang wan yi er	10
+饼面子	bing mian zi	18
+饽饽	bo bo	71
+出芽	chu ya	58
+粗藏	cu cang	50
+粗灯	cu deng	54
+逮饭	dai fan	97
+蛋练	dan lian	66
+当午	dang wu	33
+得楼碗	de lou wan	19
+的馊	de sou	15
+抵留	di liu	31
+典死	dian si	87
+迭设	die she	24
+肚吃眼子	du chi yan zi	63
+多贝	duo bei	90
+耳斗	er dou	77
+福的楼	fu de lou	45
+噶大伙	ga da huo	6
+甘蓝	gan lan	46
+葛廊	ge lang	37
+格则	ge ze	56
+股扽	gu den	27
+姑宁儿	gu ning er	73
+股涌	gu yong	20
+谷则	gu ze	72
+过当	guo dang	35
+哈酒	ha jiu	95
+哈帕	ha pa	29
+哈帕子	ha pa zi	28
+横利	heng li	26
+胡庶	hu shu	17
+鉴究	jian jiu	49
+叫困	jiao kun	85
+戒疤子	jie ba zi	39
+戒吃吧子	jie chi ba zi	38
+戒留	jie liu	61
+戒留鬼儿	jie liu gui er	60
+金门儿	jin men er	43
+金着	jin zhe	76
+厥勾	jue gou	30
+觉木丫子	jue mu ya zi	91
+卡跤	ka jiao	79
+克廊	ke lang	36
+快不西吧	kuai bu xi ba	3
+亏儿	kui er	94
+括贝儿	kuo bei er	53
+老鼻儿	lao bi er	88
+联达	lian da	47
+连贫话	lian pin hua	8
+临西界	lin xi jie	13
+妈妹囊	ma mei nang	74
+妈妹呀	ma mei ya	75
+马散	ma san	52
+马蛇子	ma she zi	55
+毛窝	mao wo	44
+米快	mi kuai	22
+拿挂	na gua	7
+那木的	na mu de	64
+那木的了	na mu de le	65
+囊囊	nang nang	89
+恼活	nao huo	84
+聂果儿	nie guo er	48
+爬擦	pa ca	4
+仆参子	pu shen zi	21
+起火	qi huo	42
+欠菜	qian cai	93
+散尽	san jin	68
+少嗣	shao si	92
+设死	she si	67
+神思	shen si	5
+瓦擦	wa ca	23
+哇油兰	wa you lan	41
+窝月	wo yue	32
+鞋可镂	xie ke lou	25
+心思	xin si	1
+熊支样儿	xiong zhi yang er	11
+虚或	xu huo	86
+牙膀子	ya bang zi	81
+牙花子	ya hua zi	80
+眼勾	yan gou	51
+彦湿	yan shi	57
+洋柿子	yang shi zi	70
+样四	yang si	2
+又带	you dai	14
+皂隶	zao li	59
+支贝儿	zhi bei er	78
+支沟	zhi gou	9
+质架儿	zhi jia er	12
+吱识	zhi shi	16
+直直	zhi zhi	62
+周嘎	zhou ga	34
+揍菜	zou cai	82
+揍饭	zou fan	83

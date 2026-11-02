@@ -1,0 +1,153 @@
+# 词库名称: 南部县
+# 词库分类: 行政区划地名
+# 词库描述: 这是南部县的哟
+# 词条样例: 石河场、度门镇、山湾堰塘、李金鹏、锅盔、我的天啊
+# 解析词数: 146
+# 解析异常: 0
+
+安踏	an ta	18
+巴塘	ba tang	113
+暴风影音	bao feng ying yin	21
+北门	bei men	26
+北山超市	bei shan chao shi	63
+滨江大道	bin jiang da dao	60
+不是人	bu shi ren	91
+陈功	chen gong	56
+陈奎	chen kui	22
+穿越火线	chuan yue huo xian	20
+大河	da he	117
+大河镇	da he zhen	116
+大南街	da nan jie	47
+德惠	de hui	65
+德惠超市	de hui chao shi	64
+德仁	de ren	66
+东坝	dong ba	76
+东坝场	dong ba chang	75
+董家沟	dong jia gou	73
+杜建飞	du jian fei	105
+度门小学	du men xiao xue	94
+度门镇	du men zhen	144
+对火	dui huo	58
+队长	dui zhang	15
+二小	er xiao	35
+赶场	gan chang	81
+高石坎	gao shi kan	71
+桂花	gui hua	5
+锅盔	guo kui	131
+锅盔凉粉	guo kui liang fen	92
+郭世柱	guo shi zhu	127
+何东	he dong	126
+何飞	he fei	12
+荷花池	he hua chi	30
+何家垭口	he jia ya kou	17
+何思弦	he si xian	102
+何为	he wei	13
+何伟	he wei	14
+何学海	he xue hai	101
+红岩子电站	hong yan zi dian zhan	29
+红岩子广场	hong yan zi guang chang	28
+胡明珍	hu ming zhen	137
+黄金网吧	huang jin wang ba	43
+火峰山	huo feng shan	7
+嘉陵江	jia ling jiang	59
+京都	jing du	52
+京都大酒店	jing du da jiu dian	51
+柯燕兰	ke yan lan	140
+老杜	lao du	106
+老杂毛	lao za mao	107
+雷小江	lei xiao jiang	125
+李柏林	li bai lin	141
+李保林	li bao lin	134
+李达	li da	55
+李慧娟	li hui juan	11
+李家沟	li jia gou	143
+李金鹏	li jin peng	138
+李兰萍	li lan ping	133
+李良	li liang	130
+李梅菊	li mei ju	135
+李明	li ming	54
+李松林	li song lin	139
+李旭凌	li xu ling	57
+李直波	li zhi bo	136
+李直刚	li zhi gang	53
+镰刀	lian dao	110
+凉粉	liang fen	132
+凌云山	ling yun shan	6
+刘涛	liu tao	124
+龙门阵	long men zhen	2
+龙泉	long quan	50
+龙泉驿	long quan yi	49
+罗群路	luo qun lu	62
+毛概	mao gai	88
+茅坑	mao keng	112
+南部二中	nan bu er zhong	70
+南部三中	nan bu san zhong	69
+南部四中	nan bu si zhong	68
+南部五中	nan bu wu zhong	67
+南部中学	nan bu zhong xue	97
+你妈的	ni ma de	122
+你奶奶的	ni nai nai de	109
+你是我的哟	ni shi wo de yo	129
+牛仔裤	niu zai ku	8
+盘龙	pan long	87
+盘龙场	pan long chang	82
+盘龙镇中	pan long zhen zhong	85
+盘龙中学	pan long zhong xue	86
+漂洋过海	piao yang guo hai	98
+群龙	qun long	79
+群龙场	qun long chang	77
+群龙乡	qun long xiang	78
+人情事故	ren qing shi gu	9
+瑞安路	rui an lu	25
+三小	san xiao	37
+山湾堰塘	shan wan yan tang	142
+沈肥肠	shen fei chang	45
+沈万三	shen wan san	44
+升钟水库	sheng zhong shui ku	118
+石河场	shi he chang	145
+石河小学	shi he xiao xue	95
+石河镇	shi he zhen	146
+石河中学	shi he zhong xue	96
+狮子岭	shi zi ling	4
+蜀北大道	shu bei da dao	40
+双飞	shuang fei	19
+水壶	shui hu	114
+说书	shuo shu	32
+四不像	si bu xiang	33
+思维家	si wei jia	41
+四小	si xiao	34
+思修	si xiu	89
+他妈的	ta ma de	121
+涛声依旧	tao sheng yi jiu	90
+体育路	ti yu lu	24
+听书	ting shu	31
+弯刀	wan dao	111
+王家	wang jia	84
+王家场	wang jia chang	83
+王莉	wang li	1
+汪姗姗	wang shan shan	10
+我操	wo cao	120
+我的天啊	wo de tian a	128
+我日	wo ri	119
+西街	xi jie	27
+西南大学	xi nan da xue	80
+小南街	xiao nan jie	46
+小杂毛	xiao za mao	108
+新华路	xin hua lu	61
+徐泽明	xu ze ming	23
+学海	xue hai	100
+学海无涯	xue hai wu ya	99
+杨柏林	yang bo lin	16
+杨家弯	yang jia wan	72
+杨魄	yang po	115
+仪陇	yi long	93
+一小	yi xiao	36
+袁静	yuan jing	103
+张家弯	zhang jia wan	74
+赵海洋	zhao hai yang	104
+振兴路	zhen xing lu	38
+振兴南街	zhen xing nan jie	39
+祝福东	zhu fu dong	123
+转盘山	zhuan pan shan	3
+状元桥	zhuang yuan qiao	48
+自由人	zi you ren	42

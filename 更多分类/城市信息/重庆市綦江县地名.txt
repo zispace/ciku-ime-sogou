@@ -1,0 +1,59 @@
+# 词库名称: 重庆市綦江县地名
+# 词库分类: 重庆
+# 词库描述: 綦江县三个街道、17个镇名以及其他常用名
+# 词条样例: 赶水镇、县府办、隆盛镇、县委办
+# 解析词数: 52
+# 解析异常: 0
+
+安稳镇	an wen zhen	33
+白岩	bai yan	12
+打通镇	da tong zhen	41
+大鱼沱	da yu tuo	22
+电石厂	dian shi chang	7
+丁山	ding shan	11
+丁山镇	ding shan zhen	34
+东溪镇	dong xi zhen	43
+二河沟	er he gou	20
+扶欢镇	fu huan zhen	32
+赶水镇	gan shui zhen	42
+古南	gu nan	47
+郭扶镇	guo fu zhen	36
+横山镇	heng shan zhen	28
+猴子沟	hou zi gou	5
+金鸡岩	jin ji yan	13
+烂堡坎	lan bao kan	8
+梨树湾	li shu wan	3
+隆盛镇	long sheng zhen	37
+麻沟坝	ma gou ba	14
+平硐	ping dong	18
+綦江县	qi jiang xian	52
+綦江县人民政府	qi jiang xian ren min zheng fu	50
+三江	san jiang	45
+三角镇	san jiao zhen	38
+十八墩	shi ba dun	2
+石壕镇	shi hao zhen	40
+石灰窑	shi hui yao	9
+石角镇	shi jiao zhen	44
+双溪	shuang xi	16
+水选湾湾	shui xuan wan wan	6
+土匪洞	tu fei dong	1
+土台	tu tai	19
+王越	wang yue	27
+文龙	wen long	46
+县府办	xian fu ban	48
+县委办	xian wei ban	49
+小鱼沱	xiao yu tuo	23
+新龙庄	xin long zhuang	10
+新盛镇	xin sheng zhen	30
+徐世国	xu shi guo	25
+杨地湾	yang di wan	15
+洋渡	yang du	4
+一河沟	yi he gou	21
+易良武	yi liang wu	26
+永城镇	yong cheng zhen	31
+永新镇	yong xin zhen	39
+张家坝	zhang jia ba	17
+张健	zhang jian	24
+中峰镇	zhong feng zhen	29
+中共綦江县委	zhong gong qi jiang xian wei	51
+篆塘镇	zhuan tang zhen	35

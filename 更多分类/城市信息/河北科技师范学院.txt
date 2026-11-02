@@ -1,0 +1,81 @@
+# 词库名称: 河北科技师范学院
+# 词库分类: 河北
+# 词库描述: 在风景宜人的著名旅游城市秦皇岛，河北科技师范学院像一颗璀璨的明珠镶嵌在渤海湾。学院位于幽雅恬静的高校园区，北依绵延的燕山山脉，南临渤海，东眺山海关，西望北戴河，可观海听涛，自然与人文环境俱佳。
+# 词条样例: 欧美学院、博园、博园公寓、曙光公寓、翰科公寓
+# 解析词数: 74
+# 解析异常: 0
+
+北戴河集发观光园	bei dai he ji fa guan guang yuan	34
+博园	bo yuan	66
+博园公寓	bo yuan gong yu	65
+昌黎校区	chang li xiao qu	72
+陈继生	chen ji sheng	49
+创新	chuang xin	12
+东风小学	dong feng xiao xue	7
+多媒体零六	duo mei ti ling liu	67
+房海	fang hai	44
+方圆	fang yuan	56
+方圆公寓	fang yuan gong yu	55
+扶贫攻坚工作先进单位	fu pin gong jian gong zuo xian jin dan wei	20
+高等职业技术师范院校隐性课程建设的理论与实践	gao deng zhi ye ji shu shi fan yuan xiao yin xing ke cheng jian she de li lun yu shi jian	25
+广顺	guang shun	54
+广顺公寓	guang shun gong yu	53
+国家职业技能鉴定所	guo jia zhi ye ji neng jian ding suo	29
+果树学	guo shu xue	41
+翰科	han ke	58
+翰科公寓	han ke gong yu	57
+河北科技师范学院	he bei ke ji shi fan xue yuan	74
+华夏葡萄酿酒有限公司	hua xia pu tao niang jiu you xian gong si	35
+化学实验教学中心	hua xue shi yan jiao xue zhong xin	28
+火星摇滚小子	huo xing yao gun xiao zi	4
+计算机多媒体	ji suan ji duo mei ti	69
+计算机多媒体专业	ji suan ji duo mei ti zhuan ye	68
+加拿大麦荻森海特学院	jia na da mai di sen hai te xue yuan	17
+嘉太	jia tai	64
+嘉太公寓	jia tai gong yu	63
+开发区校区	kai fa qu xiao qu	70
+乐业	le ye	13
+刘泽义	liu ze yi	43
+马可波罗计划	ma ke bo luo ji hua	16
+麦荻森海特学院	mai di sen hai te xue yuan	18
+孟令臣	meng ling chen	45
+敏学	min xue	15
+酿酒工程	niang jiu gong cheng	36
+农村职业教育培训中心	nong cun zhi ye jiao yu pei xun zhong xin	30
+农业综合试验示范区	nong ye zong he shi yan shi fan qu	23
+欧美学院	ou mei xue yuan	71
+潘洪江	pan hong jiang	48
+裴志刚	pei zhi gang	2
+起点	qi dian	1
+秦皇岛校区	qin huang dao xiao qu	73
+琴麻岛	qin ma dao	6
+琴麻岛乐队	qin ma dao yue dui	5
+三大索引	san da suo yin	24
+三三三人才工程	san san san ren cai gong cheng	27
+山区开发先进集体	shan qu kai fa xian jin ji ti	21
+十百千人才工程	shi bai qian ren cai gong cheng	26
+石千峰	shi qian feng	52
+史云来	shi yun lai	10
+曙光	shu guang	60
+曙光公寓	shu guang gong yu	59
+宋绍富	song shao fu	46
+汤生玲	tang sheng ling	51
+陶海滨	tao hai bin	11
+王东坡	wang dong po	3
+王十三	wang shi san	8
+王同坤	wang tong kun	47
+王啸坤	wang xiao kun	9
+修身	xiu shen	14
+燕山农林优势特色产业开发关键技术研究与示范技术	yan shan nong lin you shi te se chan ye kai fa guan jian ji shu yan jiu yu shi fan ji shu	22
+杨洪青	yang hong qing	42
+应用化学	ying yong hua xue	39
+预防动物医学	yu fang dong wu yi xue	32
+预防兽医学	yu fang shou yi xue	37
+越千年	yue qian nian	62
+越千年公寓	yue qian nian gong yu	61
+张永利	zhang yong li	50
+振华科技扶贫基金奖	zhen hua ke ji fu pin ji jin jiang	19
+植物细胞工程	zhi wu xi bao gong cheng	33
+职业技术教育学	zhi ye ji shu jiao yu xue	38
+职业教育	zhi ye jiao yu	31
+作物遗传育种学	zuo wu yi chuan yu zhong xue	40

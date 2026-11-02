@@ -1,0 +1,74 @@
+# 词库名称: 芜湖方言词库
+# 词库分类: 安徽
+# 词库描述: 安徽省芜湖经典方言词库 ========================================================= 天文地理+动物植物+衣食住行+爱恨情仇+喜怒哀乐+生老病死=芜湖方言 ========================================================= 安徽省芜湖经典方言词库
+# 词条样例: 小汤包籽则、猫软滴、哪怪、激索的
+# 解析词数: 67
+# 解析异常: 0
+
+逼砸	bi za	30
+拨弄子	bo nong zi	16
+不盯龙	bu ding long	39
+不清头	bu qing tou	29
+锤子	chui zi	60
+大大	da da	42
+倒瓤子	dao rang zi	31
+得货	de huo	15
+的坡子	de po zi	18
+等哈子	deng ha zi	53
+底格个	di ge ge	12
+丁啷则	ding lang ze	63
+恩劲	en jing	6
+恩皮凑脸的	en pi cou lian de	11
+二垂	er chui	2
+二吊蛋	er diao dan	38
+二极管坏了	er ji guan huai le	32
+嘎婆奶奶	ga po nai nai	10
+干么四哦	gan me si o	49
+高头	gao tou	23
+咯啦	ge la	13
+格热哄	ge re hong	17
+各择么头子	ge ze me tou zi	41
+呱呱	gu gu	26
+关饷	guan xiang	40
+锅锅	guo guo	57
+锅通的则	guo tong de ze	65
+哈坎坡	ha kan po	25
+还子	hai zi	7
+侯韩地	hou han di	62
+猴上去	hou shang qu	34
+混子	hun zi	22
+激索的	ji suo de	50
+结实货	jie shi huo	36
+靠把	kao ba	61
+来丝	lai si	48
+勒骨子	le gu zi	14
+勒色	le se	56
+龙鼻子	long bi zi	45
+龙县	long xian	35
+冒板	mao ban	54
+毛栗子	mao li zi	8
+猫软滴	mao ruan di	51
+毛丝	mao si	33
+么的搞头	me de gao tou	24
+哪怪	na guai	55
+奶奶姑子	nai nai gu zi	5
+奶奶猴子	nai nai hou zi	4
+能豆子	neng dou zi	20
+你在砸	ni zai za	1
+敲捞子	qiao lao zi	43
+清丝	qing si	47
+上该	shang gai	66
+神滋无滋	shen zi wu zi	9
+堂见	tang jian	59
+往前呲地个	wang qian ci di ge	44
+温苦地	wen ku de	64
+翁菜	weng cai	58
+五马洋西	wu ma yang xi	37
+西西	xi xi	46
+小沫浪子	xiao mo lang zi	27
+小汤包籽则	xiao tang bao zi ze	52
+心疼不拉滴	xin teng bu la di	67
+赢个紫子	ying ge zi zi	19
+责厌	ze yan	28
+炸弹	zha dan	3
+炸到哈尔兵去了	zha dao ha er bing qu le	21

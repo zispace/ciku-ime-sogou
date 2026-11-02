@@ -1,0 +1,60 @@
+# 词库名称: 泰安地区名
+# 词库分类: 山东
+# 词库描述: 我是在宾馆上班的,时常用到的地名
+# 词条样例: 范镇、徐家楼、御碑楼、新汶、泰前
+# 解析词数: 53
+# 解析异常: 0
+
+北极坡	bei ji po	29
+财源	cai yuan	43
+瓷窑	ci yao	52
+徂徕	cu lai	17
+大津口	da jin kou	24
+大汶口	da wen kou	30
+岱庙	dai miao	42
+岱岳	dai yue	40
+东关	dong guan	22
+东平	dong ping	39
+范镇	fan zhen	50
+肥城	fei cheng	37
+凤台	feng tai	19
+洪沟	hong gou	49
+化马湾	hua ma wan	51
+花园	hua yuan	13
+黄前	huang qian	3
+角峪镇	jiao yu zhen	2
+金山	jin shan	14
+旧县	jiu xian	34
+旧镇	jiu zhen	35
+老王府	lao wang fu	6
+灵山庄	ling shan zhuang	25
+刘家庄	liu jia zhuang	4
+六郎坟	liu lang fen	20
+南关	nan guan	23
+宁阳	ning yang	36
+七里埠	qi li bu	28
+青山	qing shan	15
+邱家店	qiu jia dian	31
+三合	san he	21
+三里庄	san li zhuang	32
+山口	shan kou	9
+上高	shang gao	48
+上旺	shang wang	11
+泰前	tai qian	41
+泰山区	tai shan qu	33
+望岳	wang yue	53
+王庄	wang zhuang	7
+五八八	wu ba ba	5
+下港	xia gang	8
+下旺	xia wang	10
+向阳	xiang yang	16
+小井	xiao jing	18
+新泰	xin tai	38
+新汶	xin wen	45
+徐家楼	xu jia lou	47
+迎春	ying chun	26
+迎胜	ying sheng	27
+御碑楼	yu bei lou	46
+宅子	zhai zi	12
+纸房镇	zhi fang zhen	1
+粥店	zhou dian	44

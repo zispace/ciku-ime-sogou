@@ -1,0 +1,73 @@
+# 词库名称: 天津的区划名称
+# 词库分类: 天津
+# 词库描述: 天津的地名汇集
+# 词条样例: 河西区、塘沽区、红桥区、汉沽区、东丽区
+# 解析词数: 66
+# 解析异常: 0
+
+鞍山道	an shan dao	47
+鞍山西道	an shan xi dao	46
+八里台	ba li tai	32
+白庙	bai miao	11
+宝坻区	bao di qu	59
+北辰区	bei chen qu	60
+北站	bei zhan	7
+滨海新区	bin hai xin qu	48
+滨江道	bin jiang dao	44
+陈塘庄	chen tang zhuang	13
+大港区	da gang qu	62
+大胡同	da hu tong	3
+大寺	da si	4
+大直沽	da zhi gu	12
+电报大楼	dian bao da lou	23
+东北角	dong bei jiao	34
+东丽区	dong li qu	53
+东站	dong zhan	9
+葛沽	ge gu	20
+鼓楼	gu lou	25
+古文化街	gu wen hua jie	35
+郭黄庄	guo huang zhuang	15
+汉沽区	han gu qu	54
+河北路	he bei lu	40
+河北区	he bei qu	64
+河东区	he dong qu	57
+和平路	he ping lu	43
+和平区	he ping qu	66
+河西区	he xi qu	65
+红旗路	hong qi lu	41
+红桥区	hong qiao qu	55
+汇名园	hui ming yuan	36
+蓟县	ji xian	49
+尖山	jian shan	17
+津南区	jin nan qu	52
+静海县	jing hai xian	58
+景湖里	jing hu li	37
+六里台	liu li tai	31
+罗马花园	luo ma hua yuan	1
+南京路	nan jing lu	30
+南开大学	nan kai da xue	28
+南开区	nan kai qu	56
+宁河县	ning he xian	50
+轻轨	qing gui	6
+水上公园	shui shang gong yuan	22
+塘沽区	tang gu qu	63
+体院北	ti yuan bei	29
+天津大学	tian jin da xue	27
+天塔	tian ta	26
+土城	tu cheng	14
+万新村	wan xin cun	24
+卫津路	wei jin lu	42
+卫津南路	wei jin nan lu	38
+五大道	wu da dao	33
+武清区	wu qing qu	51
+西青区	xi qing qu	61
+西站	xi zhan	10
+霞光道	xia guang dao	39
+咸水沽	xian shui gu	19
+小白楼	xiao bai lou	18
+小海地	xiao hai di	16
+杨柳青	yang liu qing	5
+银河广场	yin he guang chang	2
+玉泉路	yu quan lu	45
+月牙河	yue ya he	8
+中山门	zhong shan men	21

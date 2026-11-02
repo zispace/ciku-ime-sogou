@@ -1,0 +1,57 @@
+# 词库名称: 南通话
+# 词库分类: 江苏
+# 词库描述: 南通话
+# 词条样例: 垒丝、雾输、无立、盘淡话、看冷铺
+# 解析词数: 50
+# 解析异常: 0
+
+标标	biao biao	2
+不台海	bu tai hai	33
+刺吧拉哈	ci ba la ha	15
+刺乎嗦得	ci hu suo de	13
+跌挂子	die gua zi	28
+堆咳	dui ke	19
+咯好	ge hao	8
+咯行	ge xing	7
+咯有	ge you	9
+沟滩里	gou tan li	3
+化生	hua sheng	34
+假马日鬼	jia ma ri gui	29
+嚼蛐子	jiao qu zi	21
+脚子	jiao zi	32
+节棍	jie gun	22
+看冷铺	kan leng pu	35
+苦四	ku si	49
+拉吧熟翘	la ba shu qiao	14
+来头丑	lai tou chou	17
+了子	le zi	30
+垒垒	lei lei	48
+垒丝	lei si	47
+立等火发	li deng huo fa	50
+灵泛	ling fan	38
+猫儿龙	mao er long	43
+猫儿屎	mao er shi	42
+猫儿虚	mao er xu	41
+猫虚	mao xu	6
+么根	me gen	10
+么混	me hun	11
+纳坎子	na kan zi	26
+盘淡话	pan dan hua	37
+掐虚	qia xu	1
+人儿灯	ren er deng	23
+神吧嗦翘	shen ba suo qiao	12
+实骨子	shi gu zi	31
+为奇	wei qi	36
+窝险	wo xian	40
+无立	wu li	44
+雾输	wu shu	46
+细背锹	xi bei qiao	27
+细怂	xi song	24
+虾儿头	xia er tou	20
+呀呀乌	ya ya wu	45
+洋箱子	yang xiang zi	25
+硬吧了翘	ying ba le qiao	16
+怎啊喇嚯	zen a la huo	4
+怎啊弄向	zen a nong xiang	5
+扎登	zha deng	18
+中生	zhong sheng	39

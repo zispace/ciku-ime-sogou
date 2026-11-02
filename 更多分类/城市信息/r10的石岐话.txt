@@ -1,0 +1,79 @@
+# 词库名称: r10的石岐话
+# 词库分类: 广东
+# 词库描述: 石岐人都系敢话
+# 词条样例: 下间、粪机惨、咋咋临、脚司头、朝荤、剥策嘞
+# 解析词数: 72
+# 解析异常: 0
+
+嗷乌	ao wu	48
+饼翻	bing fan	51
+剥策嘞	bo ce lei	54
+睬你有味	cai ni you wei	2
+朝荤	chao hun	55
+臭吭吭	chou keng keng	56
+穿窿	chuan long	11
+床下底	chuang xia di	4
+春根	chun gen	53
+挡家门	dang jia men	59
+得人惊	de ren jing	6
+得闲得济	de xian de ji	10
+跌嘀倒	die di dao	63
+发烂咋	fa lan za	50
+发咪梦	fa mi meng	68
+发啼腾	fa ti teng	1
+饭壳	fan ke	35
+飞发	fei fa	44
+肥腾腾	fei teng teng	60
+粪机惨	fen ji can	71
+嘎啦底	ga la di	3
+梗是啦	geng shi la	27
+贡上贡落	gong shang gong luo	46
+好赖	hao lai	19
+好切	hao qie	24
+好耍	hao shua	31
+混巡	hun xun	64
+剂烂	ji lan	42
+祭运	ji yun	38
+剪毛	jian mao	43
+脚司头	jiao si tou	62
+姣腾腾	jiao teng teng	61
+喇唉	la ai	34
+冷吱吱	leng zhi zhi	13
+林林声	lin lin sheng	58
+淋吱吱	lin zhi zhi	41
+落去耍	luo qu shua	29
+埋堆	mai dui	52
+咪觉	mi jue	69
+咪埋	mi mai	7
+咪埋眼	mi mai yan	36
+咪醒觉	mi xing jue	39
+那那林	na na lin	9
+切噻你	qie sai ni	23
+切下先	qie xia xian	22
+琴琴青	qin qin qing	47
+去街耍	qu jie shua	30
+蠕蠕贡	ru ru gong	45
+软奈奈	ruan nai nai	40
+收眠	shou mian	5
+耍咩啊	shua mie a	26
+算爆	suan bao	20
+算算爆	suan suan bao	21
+特登	te deng	33
+腾腾震	teng teng zhen	12
+头皮	tou pi	37
+头先	tou xian	16
+下间	xia jian	72
+歇赖	xie lai	18
+歇阵先	xie zhen xian	17
+腥嗡嗡	xing weng weng	57
+训翻觉爽个	xun fan jue shuang ge	49
+训转	xun zhuan	70
+牙冤	ya yuan	67
+一阵间	yi zhen jian	15
+有野玩	you ye wan	25
+冤崩烂臭	yuan beng lan chou	14
+咋咋弟	za za di	65
+咋咋临	za za lin	66
+真好耍	zhen hao shua	28
+忠眼训	zhong yan xun	8
+专登	zhuan deng	32

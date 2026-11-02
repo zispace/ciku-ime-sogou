@@ -1,0 +1,283 @@
+# 词库名称: 企业标准经营范围
+# 词库分类: 甘肃
+# 词库描述: 企业标准经营范围
+# 词条样例: 电子产品、电子元器件、通讯器材、照相器材、音响设备、汽摩配件
+# 解析词数: 276
+# 解析异常: 0
+
+办公家具	ban gong jia ju	232
+办公设备	ban gong she bei	231
+保健食品	bao jian shi pin	55
+包装材料	bao zhuang cai liao	227
+包装食品	bao zhuang shi pin	40
+备注上述经营范围涉及行政许可的凭许可证经营	bei zhu shang shu jing ying fan wei she ji xing zheng xu ke de ping xu ke zheng jing ying	26
+备注以上为部分经营项目的参考具体经营范围根据要求而定但必须规范	bei zhu yi shang wei bu fen jing ying xiang mu de can kao ju ti jing ying fan wei gen ju yao qiu er ding dan bi xu gui fan	25
+布艺	bu yi	192
+采矿业	cai kuang ye	20
+财务咨询	cai wu zi xun	149
+餐饮管理	can yin guan li	83
+茶叶	cha ye	41
+炒货	chao huo	32
+冲压加工	chong ya jia gong	171
+冲印服务	chong yin fu wu	120
+船舶配件及材料	chuan bo pei jian ji cai liao	197
+传统产业中的高科技运用	chuan tong chan ye zhong de gao ke ji yun yong	58
+床上用品	chuang shang yong pin	208
+床上用品生产加工	chuang shang yong pin sheng chan jia gong	178
+从事货物及技术的进出口业务国家明令禁止及特种许可的除外	cong shi huo wu ji ji shu de jin chu kou ye wu guo jia ming ling jin zhi ji te zhong xu ke de chu wai	56
+打印设备	da yin she bei	240
+灯具	deng ju	193
+电动工具	dian dong gong ju	271
+电力燃气及水的生产和供应业	dian li ran qi ji shui de sheng chan he gong ying ye	18
+电脑安装维修	dian nao an zhuang wei xiu	162
+电脑耗材	dian nao hao cai	239
+电脑及配件电脑周边设备	dian nao ji pei jian dian nao zhou bian she bei	241
+电脑图文设计制作	dian nao tu wen she ji zhi zuo	164
+电器安装	dian qi an zhuang	90
+电器的安装维修服务	dian qi de an zhuang wei xiu fu wu	126
+电线电缆	dian xian dian lan	272
+电讯器材	dian xun qi cai	273
+电子产品	dian zi chan pin	275
+电子计算机与电子技术信息	dian zi ji suan ji yu dian zi ji shu xin xi	65
+电子科技领域内技术开发	dian zi ke ji ling yu nei ji shu kai fa	70
+电子元器件	dian zi yuan qi jian	274
+电子元器件生产加工	dian zi yuan qi jian sheng chan jia gong	175
+法律信息咨询	fa lv xin xi zi xun	77
+阀门	fa men	221
+房地产经纪许可证经营	fang di chan jing ji xu ke zheng jing ying	101
+房地产开发带资质	fang di chan kai fa dai zi zhi	102
+房地产开发许可证经营	fang di chan kai fa xu ke zheng jing ying	129
+房地产信息咨询除房地产中介	fang di chan xin xi zi xun chu fang di chan zhong jie	78
+房地产业	fang di chan ye	11
+纺机配件	fang ji pei jian	211
+纺织原料除棉花	fang zhi yuan liao chu mian hua	210
+服装服饰	fu zhuang fu shi	214
+服装服饰加工	fu zhuang fu shi jia gong	187
+服装干洗	fu zhuang gan xi	106
+服装设计	fu zhuang she ji	116
+服装鞋帽	fu zhuang xie mao	215
+钢材	gang cai	252
+钢结构制作安装及销售	gang jie gou zhi zuo an zhuang ji xiao shou	80
+钢丝绳	gang si sheng	222
+糕点	gao dian	36
+公共管理和社会组织	gong gong guan li he she hui zu zhi	3
+公关活动策划	gong guan huo dong ce hua	157
+工具刀具	gong ju dao ju	270
+工量刃具	gong liang ren ju	269
+工艺礼品除金银	gong yi li pin chu jin yin	226
+工艺礼品设计	gong yi li pin she ji	117
+工艺品生产加工	gong yi pin sheng chan jia gong	167
+管道安装	guan dao an zhuang	92
+管道配件	guan dao pei jian	220
+罐头食品	guan tou shi pin	45
+广告设计制作发布代理	guang gao she ji zhi zuo fa bu dai li	110
+光机电一体化	guang ji dian yi ti hua	62
+国际组织	guo ji zu zhi	2
+过滤器材	guo lv qi cai	194
+航天海洋与现代运输装备	hang tian hai yang yu xian dai yun shu zhuang bei	61
+行业项目行业名参考	hang ye xiang mu hang ye ming can kao	23
+护肤用品	hu fu yong pin	205
+化工新材料	hua gong xin cai liao	63
+化工原料及产品除危险品	hua gong yuan liao ji chan pin chu wei xian pin	242
+化妆品	hua zhuang pin	206
+环保工程	huan bao gong cheng	131
+黄沙	huang sha	250
+会务服务	hui wu fu wu	136
+混凝土加工	hun ning tu jia gong	170
+婚庆服务婚庆礼仪服务	hun qing fu wu hun qing li yi fu wu	122
+货运代理	huo yun dai li	86
+货运代理货运代理服务物流仓储	huo yun dai li huo yun dai li fu wu wu liu cang chu	124
+机电设备	ji dian she bei	267
+机电设备安装	ji dian she bei an zhuang	87
+技术服务	ji shu fu wu	71
+技术开发	ji shu kai fa	74
+技术转让	ji shu zhuan rang	73
+技术咨询	ji shu zi xun	72
+计算机软硬件	ji suan ji ruan ying jian	69
+机械设备及配件	ji xie she bei ji pei jian	266
+机械设备及配件生产加工	ji xie she bei ji pei jian sheng chan jia gong	189
+家具	jia ju	201
+家具生产加工	jia ju sheng chan jia gong	169
+家具用品	jia ju yong pin	200
+家庭装璜	jia ting zhuang huang	100
+家用电器	jia yong dian qi	268
+家用电器生产加工	jia yong dian qi sheng chan jia gong	181
+健康保健咨询	jian kang bao jian zi xun	134
+健身器材	jian shen qi cai	260
+健身器械	jian shen qi xie	198
+建筑材料	jian zhu cai liao	254
+建筑工程	jian zhu gong cheng	99
+建筑设计	jian zhu she ji	94
+建筑业	jian zhu ye	17
+建筑装饰工程	jian zhu zhuang shi gong cheng	132
+交通运输仓储和邮政业	jiao tong yun shu cang chu he you zheng ye	16
+教育	jiao yu	6
+紧固件	jin gu jian	218
+金融业	jin rong ye	12
+金属材料	jin shu cai liao	224
+金属门窗加工	jin shu men chuang jia gong	174
+金属制品	jin shu zhi pin	223
+景观设计	jing guan she ji	93
+经济信息咨询	jing ji xin xi zi xun	75
+酒店用品酒店设备	jiu dian yong pin jiu dian she bei	203
+酒类许可证经营	jiu lei xu ke zheng jing ying	27
+居民服务和其他服务业	ju min fu wu he qi ta fu wu ye	7
+科学研究技术服务和地质勘查业	ke xue yan jiu ji shu fu wu he di zhi kan cha ye	9
+快递服务	kuai di fu wu	115
+劳防用品除专控	lao fang yong pin chu zhuan kong	204
+劳务服务	lao wu fu wu	137
+劳务咨询	lao wu zi xun	147
+理财咨询	li cai zi xun	148
+礼仪服务	li yi fu wu	108
+粮油制品	liang you zhi pin	42
+绿化服务	lv hua fu wu	104
+绿化工程	lv hua gong cheng	97
+绿化养护	lv hua yang hu	112
+旅游咨询	lv you zi xun	150
+盲人按摩	mang ren an mo	119
+美术设计	mei shu she ji	121
+美术设计制作	mei shu she ji zhi zuo	155
+米面制品	mi mian zhi pin	46
+民用核能技术	min yong he neng ji shu	59
+木材	mu cai	249
+木制品	mu zhi pin	248
+木制品加工	mu zhi pin jia gong	176
+奶制品	nai zhi pin	43
+南北干货	nan bei gan huo	33
+南北货	nan bei huo	53
+能源与环保	neng yuan yu huan bao	60
+农林牧渔业	nong lin mu yu ye	21
+膨化食品	peng hua shi pin	47
+批发和零售业	pi fa he ling shou ye	14
+皮件制品	pi jian zhi pin	213
+皮塑皮革制品	pi su pi ge zhi pin	212
+瓶装饮料	ping zhuang yin liao	51
+汽车装潢	qi che zhuang huang	111
+汽车装璜	qi che zhuang huang	103
+汽摩配件	qi mo pei jian	258
+汽摩配件生产加工	qi mo pei jian sheng chan jia gong	182
+其他居民服务	qi ta ju min fu wu	82
+企业登记代理	qi ye deng ji dai li	79
+企业管理咨询	qi ye guan li zi xun	146
+企业投资咨询	qi ye tou zi zi xun	154
+企业形象策划	qi ye xing xiang ce hua	160
+企业营销策划	qi ye ying xiao ce hua	161
+企业营销咨询	qi ye ying xiao zi xun	144
+清洁服务	qing jie fu wu	107
+清洁服务室内保洁服务保洁服务清洁干洗	qing jie fu wu shi nei bao jie fu wu bao jie fu wu qing jie gan xi	114
+清洗机生产加工	qing xi ji sheng chan jia gong	184
+人才信息咨询服务	ren cai xin xi zi xun fu wu	141
+人才中介许可证经营	ren cai zhong jie xu ke zheng jing ying	139
+人力资源管理服务	ren li zi yuan guan li fu wu	142
+人力资源信息咨询	ren li zi yuan xin xi zi xun	143
+日用百货	ri yong bai huo	191
+日用香料	ri yong xiang liao	49
+肉制品	rou zhi pin	30
+赛事活动策划	sai shi huo dong ce hua	158
+商品混凝土	shang pin hun ning tu	202
+商务信息咨询	shang wu xin xi zi xun	153
+商务咨询	shang wu zi xun	152
+设备租赁	she bei zu lin	125
+摄影服务	she ying fu wu	105
+摄影服务彩扩	she ying fu wu cai kuo	113
+摄影器材	she ying qi cai	237
+生物与医药	sheng wu yu yi yao	64
+生物制品	sheng wu zhi pin	57
+生物制品生产加工	sheng wu zhi pin sheng chan jia gong	165
+石材	shi cai	251
+市场调研	shi chang diao yan	138
+室内设计	shi nei she ji	91
+室内装潢设计水电安装	shi nei zhuang huang she ji shui dian an zhuang	128
+食品添加剂	shi pin tian jia ji	28
+实验室设备	shi yan shi she bei	196
+食用香料	shi yong xiang liao	29
+市政工程	shi zheng gong cheng	98
+市政工程配套服务	shi zheng gong cheng pei tao fu wu	81
+水泵生产加工	shui beng sheng chan jia gong	185
+水产	shui chan	34
+水电安装	shui dian an zhuang	88
+水果	shui guo	35
+水利环境和公共设施管理业	shui li huan jing he gong gong she shi guan li ye	8
+速冻食品	su dong shi pin	39
+速冻小包装食品	su dong xiao bao zhuang shi pin	54
+塑料制品	su liao zhi pin	243
+塑料制品切割	su liao zhi pin qie ge	172
+糖果	tang guo	38
+糖果糕点	tang guo gao dian	50
+陶瓷制品	tao ci zhi pin	247
+体育用品	ti yu yong pin	199
+调味剂	tiao wei ji	48
+调味品	tiao wei pin	31
+通信器材	tong xin qi cai	262
+通信设备	tong xin she bei	261
+通讯工程	tong xun gong cheng	130
+通讯器材	tong xun qi cai	265
+通讯设备	tong xun she bei	264
+投资管理咨询	tou zi guan li zi xun	145
+土特产	tu te chan	52
+玩具	wan ju	225
+玩具生产加工	wan ju sheng chan jia gong	168
+网络布线	wang luo bu xian	163
+网络工程	wang luo gong cheng	66
+网络技术	wang luo ji shu	67
+网络科技	wang luo ke ji	68
+卫生洁具	wei sheng jie ju	246
+卫生社会保障和社会福利业	wei sheng she hui bao zhang he she hui fu li ye	5
+文化办公用品	wen hua ban gong yong pin	229
+文化教育信息咨询	wen hua jiao yu xin xi zi xun	135
+文化体育和娱乐业	wen hua ti yu he yu le ye	4
+文化艺术策划	wen hua yi shu ce hua	159
+文体用品	wen ti yong pin	230
+无尘室设备	wu chen shi she bei	195
+无行业代码	wu hang ye dai ma	1
+五金加工	wu jin jia gong	173
+五金交电	wu jin jiao dian	276
+舞台艺术造型策划	wu tai yi shu zao xing ce hua	156
+物业管理服务	wu ye guan li fu wu	85
+洗涤用品	xi di yong pin	207
+鲜花服务礼仪服务	xian hua fu wu li yi fu wu	123
+橡胶制品	xiang jiao zhi pin	244
+橡塑制品	xiang su zhi pin	245
+橡塑制品生产加工	xiang su zhi pin sheng chan jia gong	188
+鞋帽生产加工	xie mao sheng chan jia gong	179
+鞋业生产加工	xie ye sheng chan jia gong	190
+信息传输计算机服务和软件业	xin xi chuan shu ji suan ji fu wu he ruan jian ye	15
+信息咨询	xin xi zi xun	151
+信息咨询商务咨询会展咨询市场调研	xin xi zi xun shang wu zi xun hui zhan zi xun shi chang diao yan	109
+休育用品生产加工	xiu yu yong pin sheng chan jia gong	186
+压缩机及配件	ya suo ji ji pei jian	216
+医疗器械	yi liao qi xie	255
+仪器仪表	yi qi yi biao	256
+医药信息咨询	yi yao xin xi zi xun	76
+饮料	yin liao	37
+印刷机械	yin shua ji xie	236
+印刷器械	yin shua qi xie	235
+印务科技	yin wu ke ji	234
+印务器材	yin wu qi cai	233
+音响设备	yin xiang she bei	259
+音响设备及器材	yin xiang she bei ji qi cai	238
+园林工程	yuan lin gong cheng	96
+展览展示服务	zhan lan zhan shi fu wu	133
+招商报备注经营行业项目未列入的客户只需描述清楚经营项目由工商部门规范即可	zhao shang bao bei zhu jing ying hang ye xiang mu wei lie ru de ke hu zhi xu miao shu qing chu jing ying xiang mu you gong shang bu men gui fan ji ke	22
+招商报备注经营项目未列入的客户只需描述清楚经营项目由工商部门规范即可	zhao shang bao bei zhu jing ying xiang mu wei lie ru de ke hu zhi xu miao shu qing chu jing ying xiang mu you gong shang bu men gui fan ji ke	24
+照相器材	zhao xiang qi cai	263
+针纺织品	zhen fang zhi pin	209
+针纺织品生产加工	zhen fang zhi pin sheng chan jia gong	183
+制冷设备	zhi leng she bei	217
+制冷设备安装	zhi leng she bei an zhuang	89
+制冷设备及水暖器材安装	zhi leng she bei ji shui nuan qi cai an zhuang	127
+植物油	zhi wu you	44
+职业发展咨询	zhi ye fa zhan zi xun	140
+制造业	zhi zao ye	19
+纸制品	zhi zhi pin	228
+纸制品加工	zhi zhi pin jia gong	177
+轴承	zhou cheng	219
+竹木制品生产加工	zhu mu zhi pin sheng chan jia gong	166
+住宿和餐饮业	zhu su he can yin ye	13
+装璜材料	zhuang huang cai liao	253
+装潢设计工程	zhuang huang she ji gong cheng	95
+资料翻译	zi liao fan yi	118
+资料翻译服务	zi liao fan yi fu wu	84
+自行车	zi xing che	257
+自行车生产加工	zi xing che sheng chan jia gong	180
+租赁和商务服务业	zu lin he shang wu fu wu ye	10

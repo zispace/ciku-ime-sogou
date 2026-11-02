@@ -1,0 +1,102 @@
+# 词库名称: 高碑店
+# 词库分类: 河北
+# 词库描述: 展现高碑店自己的特色，弘扬高碑店的文化。包含了高碑店的地名和特色。
+# 词条样例: 加录、张八屯、泗庄镇、幸福营、车屯
+# 解析词数: 95
+# 解析异常: 0
+
+白沟	bai gou	75
+保定营	bao ding ying	28
+北平景	bei ping jing	66
+北赵庄	bei zhao zhuang	54
+车屯	che tun	79
+大高科庄	da gao ke zhuang	36
+大青家	da qing jia	42
+大商家营	da shang jia ying	47
+大屯	da tun	44
+邓庄	deng zhuang	38
+东芦僧	dong lu seng	25
+东马营	dong ma ying	78
+东盛办事处	dong sheng ban shi chu	23
+豆腐丝	dou fu si	95
+杜村	du cun	52
+二中	er zhong	6
+樊於	fan yu	18
+范庄子	fan zhuang zi	45
+方官镇	fang guan zhen	65
+方家务	fang jia wu	70
+方中	fang zhong	72
+冯家营	feng jia ying	39
+丰盛庄	feng sheng zhuang	29
+驸马庄	fu ma zhuang	46
+高碑店市	gao bei dian shi	3
+高桥村	gao qiao cun	30
+高张村	gao zhang cun	24
+宫井营	gong jing ying	35
+好来吃	hao lai chi	10
+和平办事处	he ping ban shi chu	21
+何其营	he qi ying	48
+横上	heng shang	41
+侯辛庄	hou xin zhuang	68
+华普	hua pu	14
+黄辛庄	huang xin zhuang	58
+黄鱼池	huang yu chi	64
+加录	jia lu	92
+家兴	jia xing	13
+家沿村	jia yan cun	53
+金隆	jin long	11
+久久	jiu jiu	12
+菊花台	ju hua tai	40
+军城办事处	jun cheng ban shi chu	22
+骏马河	jun ma he	1
+军庄	jun zhuang	56
+开善寺	kai shan si	19
+栗各庄	li ge zhuang	74
+李庄北	li zhuang bei	33
+梁家营	liang jia ying	83
+刘各庄	liu ge zhuang	61
+麦力发	mai li fa	9
+鸣鸡	ming ji	57
+南宫井	nan gong jing	86
+南横沟	nan heng gou	62
+南平景	nan ping jing	93
+平安店	ping an dian	69
+齐王务	qi wang wu	49
+乔刘樊	qiao liu fan	73
+三丈	san zhang	71
+色南	se nan	31
+尚垈	shang dai	60
+狮后街	shi hou jie	59
+史家镇	shi jia zhen	51
+十里铺	shi li pu	88
+泗水营	si shui ying	43
+泗庄镇	si zhuang zhen	87
+松辛庄	song xin zhuang	34
+陶家营	tao jia ying	37
+陶庐文集	tao lu wen ji	15
+田宜屯	tian yi tun	32
+王树楠	wang shu nan	16
+王振钢	wang zhen gang	17
+温家佐	wen jia zuo	67
+西务	xi wu	55
+肖官营	xiao guan ying	91
+新城	xin cheng	77
+辛立庄	xin li zhuang	81
+辛立庄镇	xin li zhuang zhen	82
+辛桥	xin qiao	80
+新兴市场	xin xing shi chang	20
+幸福路小学	xing fu lu xiao xue	4
+幸福营	xing fu ying	84
+许庄	xu zhuang	27
+彦士垈	yan shi dai	63
+杨漫撒	yang man sa	94
+义何庄	yi he zhuang	76
+义合庄	yi he zhuang	26
+衣锦店	yi jin dian	90
+一小	yi xiao	5
+一中	yi zhong	7
+湛杨庄	zhan yang zhuang	50
+张八屯	zhang ba tun	89
+张六庄	zhang liu zhuang	85
+紫泉	zi quan	2
+佐藤樱花	zuo teng ying hua	8

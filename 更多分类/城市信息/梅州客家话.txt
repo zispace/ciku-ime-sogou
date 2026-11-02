@@ -1,0 +1,76 @@
+# 词库名称: 梅州客家话
+# 词库分类: 广东
+# 词库描述: 呵呵，一些能想到的词句，放上来分享下。希望能给大家带来方便...
+# 词条样例: 涯样知、唔系、毛老毛大、煞波
+# 解析词数: 69
+# 解析异常: 0
+
+爱得唔	ai de wu	45
+昂古	ang gu	40
+饼饼调	bing bing tiao	5
+叉大炮	cha da pao	3
+朝神头	chao shen tou	9
+抽不日	chou bu ri	19
+春春车车	chun chun che che	31
+打靶鬼	da ba gui	10
+大番薯	da fan shu	43
+呆泥	dai ni	39
+得人闹	de ren nao	27
+得人畏	de ren wei	26
+顶唔顺	ding wu shun	48
+屙痢肚	e li du	35
+狗屎拨	gou shi bo	25
+孤寒鬼	gu han gui	22
+鬼神鬼像	gui shen gui xiang	37
+鬼神样像	gui shen yang xiang	38
+锅毛绝代	guo mao jue dai	23
+好得唔	hao de wu	13
+话唔莫俺样喔	hua wu mo an yang wo	61
+今暗部	jin an bu	18
+净降丫凌屎焊	jing jiang ya ling shi han	30
+老凌屎	lao ling shi	57
+碌碌滚	lu lu gun	6
+碌碌惊	lu lu jing	7
+脉该吖	mai gai a	69
+毛答湿	mao da shi	47
+毛老毛大	mao lao mao da	56
+毛时闲	mao shi xian	28
+冇太过	mao tai guo	32
+耐有俺便宜个事关照涯	nai you an pian yi ge shi guan zhao ya	60
+惹唔得	re wu de	49
+煞波	sha bo	64
+沙离廖煞	sha li liao sha	24
+神鬼出没	shen gui chu mo	36
+生镥咯喔哦	sheng lu ge wo o	14
+屎打斗不唔赊	shi da dou bu wu she	52
+十分得人锡	shi fen de ren xi	16
+十分屎	shi fen shi	2
+十分移虚	shi fen yi xu	66
+睡目哦	shui mu o	41
+四六货	si liu huo	4
+田唇头	tian chun tou	8
+天光日	tian guang ri	20
+添望	tian wang	11
+脱头鬼	tuo tou gui	17
+喔叼	wo diao	63
+唔搭宜	wu da yi	44
+唔得闲	wu de xian	34
+唔记得	wu ji de	12
+唔今下学耐儿	wu jin xia xue nai er	46
+唔莫俺昂好磨	wu mo an ang hao mo	67
+屋企	wu qi	55
+唔去死	wu qu si	53
+唔使叼基	wu shi diao ji	42
+唔系	wu xi	62
+唔知	wu zhi	33
+唔自噶俺差	wu zi ga an cha	51
+唔做脉该	wu zuo mai gai	68
+细阿哥	xi a ge	58
+细妹	xi mei	59
+想样儿	xiang yang er	50
+丫骨头脉渣	ya gu tou mai zha	54
+涯就唔信	ya jiu wu xin	1
+牙飒飒	ya sa sa	21
+牙牙擦擦	ya ya ca ca	29
+涯样知	ya yang zhi	65
+移移虚虚	yi yi xu xu	15

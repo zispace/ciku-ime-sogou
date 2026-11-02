@@ -1,0 +1,217 @@
+# 词库名称: 长治专用标准方言第一版
+# 词库分类: 方言
+# 词库描述: 为了便利上党人民和长治父老的正常规范使用方言，特经过查阅相关方言词典，设立此词库。
+# 词条样例: 年时、过年、半夜、白日、老艳、前日个
+# 解析词数: 210
+# 解析异常: 0
+
+白日	bai ri	198
+败兴	bai xing	117
+败兴嘞	bai xing le	116
+板椽的	ban chuan de	55
+半夜	ban ye	200
+板唣	ban zao	78
+扁食	bian shi	182
+嫑等个做	biao deng ge zuo	91
+嫑想	biao xiang	90
+冰凌	bing ling	208
+冰人嘞	bing ren le	110
+拨刀面	bo dao mian	6
+簸箕	bo ji	53
+拨浪汤	bo lang tang	8
+拨撩	bo liao	93
+拨娑	bo suo	47
+菜饭	cai fan	166
+才将	cai jiang	184
+茶面	cha mian	4
+扯面	che mian	152
+撑人	cheng ren	105
+撑人嘞	cheng ren le	104
+稠饭	chou fan	183
+臭煤	chou mei	30
+椽的	chuan de	59
+龊类	chuo lei	135
+大爸	da ba	141
+大大	da da	146
+大爹	da die	137
+打伙做	da huo zuo	89
+待见	dai jian	72
+当家类	dang jia lei	142
+凳的	deng de	58
+地瓜蛋	di gua dan	171
+典礼	dian li	123
+掉唻	diao lai	79
+东屋	dong wu	68
+肚饥	du ji	109
+多会	duo hui	189
+二爸	er ba	140
+二股筋	er gu jin	13
+二门	er men	62
+访古	fang gu	114
+擀面	gan mian	158
+干甚类	gan shen lei	120
+刚刚	gang gang	186
+胳膊	ge bo	24
+圪扯	ge che	179
+疙瘩汤	ge da tang	7
+圪嘟	ge du	19
+圪挤	ge ji	124
+圪激	ge ji	17
+圪挤住眼	ge ji zhu yan	81
+圪嚼	ge jiao	106
+圪蹴	ge jiu	125
+圪榄	ge lan	16
+圪榄的	ge lan de	15
+圪廊	ge lang	44
+圪廊的	ge lang de	46
+圪撩	ge liao	92
+圪溜	ge liu	108
+圪溜嘞	ge liu le	107
+圪脑	ge nao	25
+胳膝盖	ge xi gai	20
+圪星	ge xing	206
+圪星类	ge xing lei	205
+圪渣	ge zha	14
+圪绉	ge zhou	74
+圪绉精	ge zhou jing	73
+圪厜	ge zui	126
+闺妮	gui ni	127
+果的	guo de	173
+过年	guo nian	202
+汉们	han men	132
+寒糁	han shen	41
+寒心	han xin	115
+黑唻	hei lai	199
+黑唻饭	hei lai fan	164
+黑老哇	hei lao wa	23
+红火	hong huo	35
+红上午	hong shang wu	188
+红晌午	hong shang wu	194
+后屉	hou ti	49
+囫囵煮	hu lun zhu	3
+饺的	jiao de	181
+角圪廊	jiao ge lang	45
+角圪落	jiao ge luo	43
+叫唤	jiao huan	100
+街地	jie di	60
+街门	jie men	63
+街门圪道	jie men ge dao	61
+妗的	jin de	143
+精巴	jing ba	42
+橘的	ju de	10
+砍吊	kan diao	37
+砍吊人	kan diao ren	36
+砍尔	kan er	38
+裤带面	ku dai mian	153
+喟对	kui dui	103
+喟对喟对	kui dui kui dui	101
+喟对嘞	kui dui le	102
+老艳	lao yan	195
+累死人啦	lei si ren la	94
+冷蛋	leng dan	187
+连襟	lian jin	131
+凉粉	liang fen	159
+凉皮	liang pi	160
+炉大米	lu da mi	5
+炉面	lu mian	150
+麦的	mai de	180
+蔓菁	man jing	172
+茅街	mao jie	64
+冒油	mao you	77
+么方	me fang	119
+么方哎	me fang ai	118
+么嗱	me na	113
+么呢	me ne	112
+迷瞪	mi deng	122
+明个	ming ge	191
+馍馍	mo mo	161
+男猫	nan mao	26
+南屋	nan wu	65
+呢都	ne dou	147
+年成	nian cheng	28
+年时	nian shi	203
+念书	nian shu	21
+捻转的	nian zhuan de	51
+捏扁食	nie bian shi	156
+嗫都	nie dou	148
+嗫孩的	nie hai de	145
+捏饺的	nie jiao de	155
+喏都	nuo dou	149
+喏孩的	nuo hai de	144
+女猫	nv mao	27
+婆婆嘴	po po zui	39
+起来	qi lai	121
+起面	qi mian	157
+前日个	qian ri ge	192
+前头	qian tou	50
+惬闺妮	qie gui ni	128
+惬特	qie te	75
+清早饭	qing zao fan	165
+润玉茭	run yu jiao	169
+闰月	run yue	201
+三爸	san ba	138
+三样面	san yang mian	1
+臊的	sao de	168
+晌午	shang wu	196
+晌午饭	shang wu fan	163
+烧人嘞	shao ren le	111
+甚时会	shen shi hui	190
+拾跟	shi gen	85
+使人	shi ren	96
+使人类	shi ren lei	95
+手圪嘟	shou ge du	18
+书房	shu fang	22
+双生的	shuang sheng de	136
+価不価	si bu si	34
+酥肉汤	su rou tang	2
+蒜苔	suan tai	170
+抬圪脑	tai ge nao	82
+糖三角	tang san jiao	154
+堂屋	tang wu	69
+讨吃类	tao chi lei	133
+笤帚	tiao zhou	52
+头将	tou jiang	185
+团的	tuan de	167
+歪嘞	wai le	86
+晚夕	wan xi	197
+晚夕饭	wan xi fan	162
+杌的	wu de	56
+西屋	xi wu	67
+下霜类	xia shuang lei	207
+香煤	xiang mei	29
+小爸	xiao ba	139
+小龊类	xiao chuo lei	134
+小米饭	xiao mi fan	9
+歇机货	xie ji huo	129
+心烦	xin fan	99
+心烦嘞	xin fan le	98
+心歪嘞	xin wai le	97
+絮絮嘴	xu xu zui	40
+雪消啦	xue xiao la	209
+摇圪脑	yao ge nao	83
+夜唻个	ye lai ge	193
+椅的	yi de	57
+胰的	yi de	48
+游门的	you men de	84
+雨圪洼	yu ge wa	204
+雨激啦	yu ji la	210
+玉茭	yu jiao	177
+玉茭圪榄	yu jiao ge lan	174
+玉茭子	yu jiao zi	176
+玉茭子的	yu jiao zi de	175
+熨帖	yu tie	87
+约么	yue me	80
+约摸	yue mo	12
+赞地	zan di	70
+早起饭	zao qi fan	11
+贼汉	zei han	130
+橧盎	zeng ang	33
+照壁	zhao bi	66
+笊篱	zhao li	54
+真话	zhen hua	32
+蒸圪瘩	zheng ge da	151
+直不吁吁	zhi bu xu xu	71
+中话	zhong hua	31
+猪肉臊子大圪扯	zhu rou sao zi da ge che	178
+捉唬	zhuo hu	76
+做生活	zuo sheng huo	88

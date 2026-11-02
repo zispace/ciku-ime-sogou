@@ -1,0 +1,222 @@
+# 词库名称: 台湾香港常用繁体字
+# 词库分类: 方言
+# 词库描述: 微軟拼音也會搞錯的 後來 裡面 這裡 方便麵 穀物 採集 註冊 \'diao\'sang 弔喪 窗明几淨 \'su\'xing 甦醒 酒罈 有線 世界盃 \'ren\'shen 人蔘 \'yan\'zhi 醃製
+# 词条样例: 那裡、靠後、麵食、龍須麵、連年有餘、最後
+# 解析词数: 215
+# 解析异常: 0
+
+背後	bei hou	208
+北迴歸線	bei hui gui xian	112
+筆畫	bi hua	142
+彆扭	bie niu	77
+併肩	bing jian	152
+綵筆生花	cai bi sheng hua	183
+採集	cai ji	188
+採納	cai na	187
+參差	cen cha	87
+吃麵	chi mian	198
+衝啊	chong a	189
+衝動	chong dong	191
+衝鋒	chong feng	190
+沖壓	chong ya	24
+窗明几淨	chuang ming ji jing	131
+詞彙	ci hui	147
+存摺	cun zhe	108
+岱嶽	dai yue	103
+弔喪	diao sang	132
+弔唁	diao yan	133
+鼕鼕	dong dong	75
+鬥爭	dou zheng	178
+髮帶	fa dai	179
+髮絲	fa si	180
+繁複	fan fu	163
+泛濫	fan lan	4
+範圍	fan wei	71
+方便麵	fang bian mian	201
+防範	fang fan	70
+復甦	fu su	122
+複習	fu xi	161
+複印	fu yin	162
+複雜	fu za	165
+幹部	gan bu	170
+幹掉	gan diao	167
+干戈	gan ge	173
+幹了事	gan liao shi	12
+幹了一壇法	gan liao yi tan fa	13
+干涉	gan she	174
+幹事	gan shi	166
+歌舞昇平	ge wu sheng ping	101
+骨幹	gu gan	168
+穀物	gu wu	195
+穀子	gu zi	194
+颳風	gua feng	134
+規範	gui fan	72
+合併	he bing	153
+河嶽	he yue	105
+洪昇	hong sheng	100
+後背	hou bei	209
+後宮	hou gong	211
+後來	hou lai	215
+划船	hua chuan	135
+划得來	hua de lai	136
+劃分	hua fen	140
+畫畫	hua hua	144
+劃火柴	hua huo chai	137
+劃傷	hua shang	138
+畫押	hua ya	143
+滙豐銀行	hui feng yin xing	145
+夥伴	huo ban	74
+藉故	ji gu	93
+計劃	ji hua	139
+兼併	jian bing	154
+姦淫	jian yin	126
+獎盃	jiang bei	85
+強姦	jiang jian	124
+金盃	jin bei	84
+酒罈	jiu tan	119
+開採	kai cai	186
+開天闢地	kai tian bi di	89
+靠後	kao hou	210
+纍臣	lei chen	128
+纍紲	lei xie	129
+裡面	li mian	206
+連年有餘	lian nian you yu	197
+兩罈	liang tan	117
+另闢蹊徑	ling bi xi jing	88
+龍須麵	long xu mian	199
+嚕囌	lu su	121
+毛髮	mao fa	181
+麵粉	mian fen	2
+麵食	mian shi	202
+麵條	mian tiao	200
+名勝古蹟	ming sheng gu ji	90
+模範	mo fan	73
+哪裡	na li	203
+那裡	na li	204
+泡麵	pao mian	1
+披紅挂綵	pi gong gua cai	184
+憑藉	ping ji	95
+其後	qi hou	213
+祇是	qi shi	149
+七星壇	qi xing tan	120
+乾了一杯	qian le yi bei	18
+乾了一瓶	qian le yi ping	17
+乾了一碗	qian le yi wan	15
+乾了一壺	qian liao yi hu	16
+乾了一罈	qian liao yi tan	14
+乾乾巴巴	qian qian ba ba	11
+乾乾脆脆	qian qian cui cui	9
+乾乾的嚥	qian qian de yan	10
+乾乾淨淨	qian qian jing jing	8
+乾乾瘦瘦	qian qian shou shou	6
+乾乾爽爽	qian qian shuang shuang	7
+前線	qian xian	116
+簽寫	qian xie	99
+簽字	qian zi	97
+囚繫	qiu xi	130
+熱線	re xian	114
+人蔘	ren shen	86
+若干	ruo gan	172
+山嶽	shan yue	106
+傷痕纍纍	shang hen lei lei	127
+身後	shen hou	207
+什麼	shen mo	69
+神祇	shen qi	150
+甚於	shen yu	158
+勝於	sheng yu	160
+生於	sheng yu	159
+事蹟	shi ji	92
+世界盃	shi jie bei	81
+樹幹	shu gan	169
+書籤	shu qian	98
+甦醒	su xing	123
+台泥	tai ni	3
+台灣	tai wan	5
+特徵	te zheng	176
+天干	tian gan	171
+銅盃	tong bei	82
+通姦	tong jian	125
+頭髮	tou fa	182
+遺蹟	wei ji	91
+慰藉	wei jie	94
+為什麼	wei shen mo	68
+五穀	wu gu	193
+五穀雜糧	wu gu za liang	192
+五嶽	wu yue	104
+醃菜	yan cai	78
+醃肉	yan rou	79
+醃製	yan zhi	80
+一併	yi bing	23
+一沖淡	yi chong dan	30
+一沖激	yi chong ji	27
+一沖積	yi chong ji	26
+一沖涼	yi chong liang	31
+一沖氣	yi chong qi	32
+一沖蝕	yi chong shi	28
+一沖刷	yi chong shua	34
+一沖水	yi chong shui	35
+一沖喜	yi chong xi	29
+一沖洗	yi chong xi	33
+一沖壓	yi chong ya	25
+一齣電影	yi chu dian ying	43
+一齣好戲	yi chu hao hu	46
+一齣戲	yi chu hu	40
+一出戲院	yi chu hu yuan	39
+一齣話劇	yi chu hua ju	44
+一齣京劇	yi chu jing ju	45
+一齣劇	yi chu ju	42
+一出劇院	yi chu ju yuan	41
+一鬥不	yi dou bu	51
+一鬥到	yi dou dao	48
+一斗斗	yi dou dou	50
+一鬥上	yi dou shang	52
+一鬥再鬥	yi dou zai dou	49
+一髮千鈞	yi fa qian jun	22
+一髮之差	yi fa zhi cha	21
+一髮之間	yi fa zhi jian	20
+一幹便	yi gan bian	58
+一干部下	yi gan bu xia	57
+一干弟兄	yi gan di xiong	61
+一干弟子	yi gan di zi	62
+一干兒郎	yi gan er lang	59
+一干兒女	yi gan er nv	60
+一幹就	yi gan jiu	56
+一干土匪	yi gan tu fei	64
+一箭雙鵰	yi jian shuang diao	19
+一目瞭然	yi mu liao ran	36
+一乾而盡	yi qian er jin	63
+一乾二淨	yi qian er jing	65
+一日鐘	yi ri zhong	47
+一手幹	yi shou gan	55
+一手乾脆	yi shou qian cui	54
+一手乾淨	yi shou qian jing	53
+一罈	yi tan	118
+一隻	yi zhi	148
+一隻只夠	yi zhi zhi gou	37
+一隻只有	yi zhi zhi you	38
+銀盃	yin bei	83
+有線電視	you xian dian shi	113
+有餘	you yu	196
+語彙	yu hui	146
+淵渟嶽峙	yuan ting yue zhi	102
+在線	zai xian	115
+怎麼	zen mo	66
+怎麼樣	zen mo yang	67
+張燈結綵	zhang deng jie cai	185
+摺尺	zhe chi	111
+這裡	zhe li	205
+摺扇	zhe shan	107
+褶皺	zhe zhou	110
+爭鬥	zheng dou	177
+整齊畫一	zheng qi hua yi	141
+徵象	zheng xiang	175
+祗奉	zhi feng	151
+之後	zhi hou	212
+至於	zhi yu	157
+重複	zhong fu	164
+皺彆	zhou bie	76
+註冊	zhu ce	156
+竹籤	zhu qian	96
+註釋	zhu shi	155
+奏摺	zou zhe	109
+最後	zui hou	214

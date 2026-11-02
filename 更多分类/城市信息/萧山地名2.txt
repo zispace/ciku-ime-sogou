@@ -1,0 +1,142 @@
+# 词库名称: 萧山地名2
+# 词库分类: 浙江
+# 词库描述: 本词库主要包括： 1、杭州萧山区主要道路名称； 2、杭州滨江区主要道路名称。
+# 词条样例: 滨安路、南环、闻涛、闻涛路、六和路、创业路
+# 解析词数: 135
+# 解析异常: 0
+
+奥迪	ao di	57
+百尺楼路	bai chi lou lu	7
+百心楼	bai xin lou	6
+北干	bei gan	24
+北干山	bei gan shan	23
+北干山南路	bei gan shan nan lu	22
+北塘	bei tang	73
+北塘路	bei tang lu	72
+滨安	bin an	133
+滨安路	bin an lu	132
+滨和	bin he	111
+滨和路	bin he lu	110
+滨康	bin kang	135
+滨康路	bin kang lu	134
+滨盛	bin sheng	126
+滨盛路	bin sheng lu	125
+滨文	bin wen	129
+滨文路	bin wen lu	128
+曾家桥	ceng jia qiao	12
+长河	chang he	115
+长河路	chang he lu	114
+崇明	chong ming	8
+崇明路	chong ming lu	9
+创业路	chuang ye lu	118
+春波	chun bo	117
+春波路	chun bo lu	116
+春晓	chun xiao	105
+春晓路	chun xiao lu	104
+大南	da nan	15
+大南线	da nan xian	14
+道源	dao yuan	2
+道源路	dao yuan lu	1
+东信	dong xin	122
+东信大道	dong xin da dao	121
+风情大道	feng qing da dao	97
+高桥	gao qiao	47
+高桥路	gao qiao lu	46
+工人路	gong ren lu	3
+拱秀	gong xiu	5
+拱秀路	gong xiu lu	4
+国际机场	guo ji ji chang	52
+虎山	hu shan	36
+虎山路	hu shan lu	35
+回澜	hui lan	40
+回澜北苑	hui lan bei yuan	37
+回澜路	hui lan lu	39
+回澜南苑	hui lan nan yuan	38
+机场高速	ji chang gao su	51
+家俬城	jia si cheng	27
+建材城	jian cai cheng	28
+江汉	jiang han	107
+江汉路	jiang han lu	106
+江虹	jiang hong	113
+江虹路	jiang hong lu	112
+江晖	jiang hui	109
+江晖路	jiang hui lu	108
+江陵	jiang ling	103
+江陵路	jiang ling lu	102
+江南大道	jiang nan da dao	127
+金城	jin cheng	90
+金城路	jin cheng lu	89
+金二	jin er	79
+金二路	jin er lu	78
+金惠	jin hui	75
+金惠路	jin hui lu	74
+金鸡	jin ji	88
+金鸡路	jin ji lu	87
+金一	jin yi	81
+金一路	jin yi lu	80
+经三	jing san	77
+经三路	jing san lu	76
+聚工	ju gong	101
+聚工路	ju gong lu	100
+聚业	ju ye	99
+聚业路	ju ye lu	98
+利华	li hua	58
+利华奥迪	li hua ao di	56
+利华奥迪路	li hua ao di lu	55
+六和	liu he	120
+六和路	liu he lu	119
+南环	nan huan	131
+南环路	nan huan lu	130
+宁东	ning dong	71
+宁东路	ning dong lu	70
+宁税	ning shui	69
+宁税路	ning shui lu	68
+潘水	pan shui	17
+潘水路	pan shui lu	16
+琴山下	qin shan xia	13
+轻纺城	qing fang cheng	31
+人民路	ren min lu	11
+商城	shang cheng	34
+商城北路	shang cheng bei lu	32
+商城南路	shang cheng nan lu	33
+商业城	shang ye cheng	29
+市心	shi xin	86
+市心北路	shi xin bei lu	84
+市心路	shi xin lu	85
+市心南路	shi xin nan lu	82
+市心中路	shi xin zhong lu	83
+体育路	ti yu lu	10
+通惠	tong hui	65
+通惠北路	tong hui bei lu	63
+通惠路	tong hui lu	61
+通惠南路	tong hui nan lu	64
+通惠中路	tong hui zhong lu	62
+通货	tong huo	26
+通货路	tong huo lu	25
+万向	wan xiang	67
+万向路	wan xiang lu	66
+文化路	wen hua lu	50
+文明	wen ming	60
+文明路	wen ming lu	59
+闻涛	wen tao	124
+闻涛路	wen tao lu	123
+西河	xi he	49
+西河路	xi he lu	48
+湘湖	xiang hu	19
+湘湖路	xiang hu lu	18
+萧杭	xiao hang	96
+萧杭路	xiao hang lu	95
+萧金	xiao jin	92
+萧金路	xiao jin lu	91
+萧然	xiao ran	45
+萧然东路	xiao ran dong lu	43
+萧然西路	xiao ran xi lu	44
+萧绍	xiao shao	94
+萧绍路	xiao shao lu	93
+新城	xin cheng	21
+新城路	xin cheng lu	20
+育才	yu cai	42
+育才路	yu cai lu	41
+振宁	zhen ning	54
+振宁路	zhen ning lu	53
+中纺城	zhong fang cheng	30

@@ -1,0 +1,142 @@
+# 词库名称: 杭州路名街名
+# 词库分类: 道路交通地名
+# 词库描述: 杭州路名 希望在杭州的人 可以继续添加
+# 词条样例: 凤起路、文二路、文一路、文一西路、文二西路、文三西路
+# 解析词数: 135
+# 解析异常: 0
+
+安吉路	an ji lu	70
+百井坊巷	bai jing fang xiang	71
+白沙路	bai sha lu	66
+北山路	bei shan lu	79
+采荷路	cai he lu	12
+采荷之路	cai he zhi lu	11
+长明寺巷	chang ming si xiang	52
+长生路	chang sheng lu	65
+潮王路	chao wang lu	110
+大关路	da guan lu	33
+德胜路	de sheng lu	81
+登云路	deng yun lu	114
+定安路	ding an lu	25
+东宝路	dong bao lu	23
+东坡路	dong po lu	94
+东新路	dong xin lu	75
+东园街	dong yuan jie	127
+凤起路	feng qi lu	134
+丰潭路	feng tan lu	3
+富春路	fu chun lu	128
+复兴大道	fu xing da dao	16
+甘王路	gan wang lu	47
+艮山东路	gen shan dong lu	27
+艮山西路	gen shan xi lu	26
+古翠路	gu cui lu	113
+古墩路	gu dun lu	4
+郭东圆路	guo dong yuan lu	49
+海潮路	hai chao lu	24
+杭大路	hang da lu	14
+杭海路	hang hai lu	88
+杭州绕城公路	hang zhou rao cheng gong lu	86
+河东路	he dong lu	42
+河坊街	he fang jie	76
+和睦路	he mu lu	38
+湖滨路	hu bin lu	7
+虎跑路	hu pao lu	87
+湖墅南路	hu shu nan lu	115
+环城北路	huan cheng bei lu	17
+环城东路	huan cheng dong lu	106
+环城西路	huan cheng xi lu	107
+浣纱路	huan sha lu	28
+黄龙路	huang long lu	15
+惠民路	hui min lu	103
+机场路	ji chang lu	89
+笕丁路	jian ding lu	96
+建国北路	jian guo bei lu	129
+建国南路	jian guo nan lu	54
+建国中路	jian guo zhong lu	97
+江城路	jiang cheng lu	50
+将军路	jiang jun lu	1
+教工路	jiao gong lu	118
+解放路	jie fang lu	100
+近江路	jin jiang lu	45
+九环路	jiu huan lu	10
+九久盛路	jiu jiu sheng lu	9
+凯旋路	kai xuan lu	39
+开元路	kai yuan lu	2
+劳动路	lao dong lu	99
+临丁路	lin ding lu	126
+灵隐路	ling yin lu	51
+留和路	liu he lu	29
+龙井路	long jing lu	68
+龙游路	long you lu	67
+马市街	ma shi jie	101
+马腾路	ma teng lu	74
+满觉陇路	man jue long lu	32
+密度桥路	mi du qiao lu	72
+莫干山路	mo gan shan lu	116
+南山路	nan shan lu	98
+瓯江路	ou jiang lu	43
+皮市巷	pi shi xiang	57
+平海路	ping hai lu	63
+钱塘江路	qian tang jiang lu	44
+庆春路	qing chun lu	133
+清江路	qing jiang lu	46
+青年路	qing nian lu	59
+清泰街	qing tai jie	53
+秋涛北路	qiu tao bei lu	80
+秋涛路	qiu tao lu	91
+仁和路	ren he lu	62
+人民路	ren min lu	60
+上塘路	shang tang lu	109
+绍兴路	shao xing lu	21
+沈半路	shen ban lu	83
+石桥路	shi qiao lu	90
+石祥路	shi xiang lu	82
+曙光路	shu guang lu	93
+双菱路	shuang ling lu	13
+四宜路	si yi lu	40
+体育场路	ti yu chang lu	108
+天目山路	tian mu shan lu	111
+天竺路	tian zhu lu	31
+万塘路	wan tang lu	95
+望江路	wang jiang lu	8
+文二路	wen er lu	124
+文二西路	wen er xi lu	120
+文晖路	wen hui lu	130
+文三路	wen san lu	122
+文三西路	wen san xi lu	119
+问涛路	wen tao lu	78
+文新路	wen xin lu	35
+文一路	wen yi lu	123
+文一西路	wen yi xi lu	121
+文苑路	wen yuan lu	37
+武林路	wu lin lu	132
+武林巷	wu lin xiang	73
+西湖大道	xi hu da dao	105
+西溪路	xi xi lu	125
+香积寺路	xiang ji si lu	6
+孝丰路	xiao feng lu	69
+新华路	xin hua lu	102
+新塘路	xin tang lu	22
+兴隆路	xing long lu	48
+学士路	xue shi lu	64
+学院路	xue yuan lu	117
+亚洲路	ya zhou lu	36
+延安路	yan an lu	135
+延安南路	yan an nan lu	104
+迎宾路	ying bin lu	85
+迎客路	ying ke lu	84
+邮电路	you dian lu	61
+佑圣观路	you sheng guan lu	56
+玉古路	yu gu lu	112
+余杭塘路	yu hang tang lu	5
+玉皇山路	yu huang shan lu	34
+云溪路	yun xi lu	30
+朝晖路	zhao hui lu	41
+浙大路	zhe da lu	92
+直大方伯	zhi da fang bo	55
+之江路	zhi jiang lu	77
+中河北路	zhong he bei lu	18
+中河南路	zhong he nan lu	19
+中河中路	zhong he zhong lu	20
+中山北路	zhong shan bei lu	131
+中山中路	zhong shan zhong lu	58

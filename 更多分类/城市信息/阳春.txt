@@ -1,0 +1,176 @@
+# 词库名称: 阳春
+# 词库分类: 广东
+# 词库描述: 阳春白话 仅借此抛砖引玉，阳春人都来下载、交流、修改啦 (∩人∩)
+# 词条样例: 捏地、得褒、拱噶、能唔、去耍
+# 解析词数: 169
+# 解析异常: 0
+
+爱呣	ai mou	27
+岸架	an jia	14
+庵街	an jie	129
+巴闭	ba bi	140
+白腊	bai la	13
+百厌	bai yan	106
+包粟	bao su	64
+弊褒	bi bao	85
+钵仔妈	bo zi ma	133
+采边	cai bian	154
+趁地淋	chen di lin	11
+痴实	chi shi	60
+冲叻	chong le	103
+抽机	chou ji	59
+臭嗖	chou sou	142
+臭隨	chou sui	93
+大把	da ba	68
+大粒	da li	69
+大米	da mi	123
+打仲面	da zhong mian	16
+氹人	dang ren	141
+得褒	de bao	166
+得煲	de bao	165
+得呣	de mou	26
+邓家老	deng jia lao	104
+等虚	deng xu	131
+地豆	di dou	148
+抵力	di li	135
+掂紫	dian zi	42
+顶死颈	ding si jing	137
+抖在	dou zai	127
+对抽	dui chou	58
+鄂地	e di	169
+恶哚咯	e duo ge	34
+屙竹刻	e zhu ke	91
+儿虚	er xu	61
+发猛挣	fa meng zheng	115
+发肉能	fa rou neng	46
+啡人帮	fei ren bang	1
+夫娘	fu niang	147
+噶那	ga na	33
+改阵	gai zhen	155
+巩都得	gong dou dei	139
+拱都得	gong dou dei	138
+巩噶	gong ga	164
+拱噶	gong ga	163
+巩紧要	gong jin yao	144
+巩子	gong zi	44
+拱紫	gong zi	45
+滚水	gun shui	132
+果掉时	guo diao shi	17
+过瘾	guo yin	149
+果阵	guo zhen	156
+憨出屎	han chu shi	15
+好抵力啊	hao di li a	38
+好耐	hao nai	92
+好衰	hao shuai	6
+河皮	he pi	130
+黑饭未	hei fan wei	47
+黑火	hei huo	150
+红企	hong qi	86
+话你都无膝个	hua ni dou wu xi ge	100
+汇低	hui di	110
+回刻	hui ke	67
+回屋	hui wu	24
+回屋邓仔	hui wu deng zi	136
+火车爆胎	huo che bao tai	54
+火秧种	huo yang zhong	5
+鸡春	ji chun	78
+计实	ji shi	82
+架勢	jia shi	83
+讲改呢野死啊	jiang gai ne ye si a	57
+讲果手也	jiang guo shou ye	56
+交撈	jiao lao	94
+介得死屎	jie de si shi	102
+借日	jie ri	9
+尽在	jin zai	81
+坎档	kan dang	120
+拷來拷去	kao lai kao qu	72
+扣颈	kou jing	125
+浪衫	lang shan	107
+捞厌咗啊	lao yan zuo a	37
+撩你	liao ni	36
+流脚	liu jiao	31
+碌地	lu di	98
+碌地沙	lu di sha	97
+乱过篮沙	luan guo lan sha	52
+落水	luo shui	10
+妈印拱似	ma yin gong si	101
+妈仔	ma zi	134
+慢摸	man mo	66
+呣识	mou shi	22
+那掉时	na diao shi	18
+能即点	neng ji dian	161
+能喈点	neng jie dian	162
+能唔	neng wu	160
+能紫	neng zi	43
+你都未见过大蛇屙屎	ni du wei jian guo da she e shi	55
+你憨架	ni han jia	50
+你戆都哗未好	ni zhuang dou hua wei hao	99
+尿涨	niao zhang	112
+捏地	nie di	168
+拗屎	niu shi	90
+呸切叻	pei qie le	63
+乞煲咯	qi bao ge	20
+钳鬼	qian gui	32
+且羊钓	qie yang diao	8
+情寻汇	qing xun hui	117
+去煲一崖	qu bao yi ya	3
+去边还有	qu bian hai you	126
+去耍	qu shua	151
+却地	que di	167
+人郁	ren yu	157
+入笠	ru li	23
+沙尘	sha chen	143
+山柴	shan chai	35
+上高	shang gao	108
+上下	shang xia	74
+蚀底	shi di	84
+屎紧	shi jin	113
+失忍	shi ren	158
+收实	shou shi	75
+书根	shu gen	73
+死仔拮	si zi jie	77
+死仔桔	si zi ju	25
+特登	te deng	88
+添饭	tian fan	62
+天收	tian shou	12
+跳皮	tiao pi	79
+透在	tou zai	128
+未交捞	wei jiao lao	95
+未时香	wei shi xiang	96
+揾水	wen shui	19
+我谢会嬲你个吧	wo xie hui niao ni ge ba	53
+无吃都饱褒	wu chi dou bao bao	2
+无巩喈	wu gong jie	28
+无供遮	wu gong zhe	29
+吾怪支得	wu guai zhi de	70
+无了谱	wu le pu	71
+无使问阿贵	wu shi wen a gui	51
+唔听讲	wu ting jiang	21
+无知得	wu zhi de	4
+系巩个	xi gong ge	40
+系拱个	xi gong ge	41
+系哗	xi hua	159
+系么啰	xi me luo	39
+洗身	xi shen	114
+下低	xia di	109
+下地	xia di	119
+鸭蛮	ya man	146
+阉尖	yan jian	116
+一初	yi chu	89
+一盯确	yi ding que	121
+一光人	yi guang ren	76
+依蛮	yi man	111
+阴湿	yin shi	7
+阴质	yin zhi	87
+哟汇	yo hui	118
+有队	you dui	30
+有米	you mi	122
+杂呷	za ga	124
+灶前	zao qian	80
+珍珠粟	zhen zhu su	65
+争交	zheng jiao	153
+执笠	zhi li	152
+戆戆地个	zhuang zhuang di ge	145
+嘴翘鼻崛	zui qiao bi jue	105
+做褒	zuo bao	48
+做煲咯	zuo bao ge	49

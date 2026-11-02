@@ -1,0 +1,73 @@
+# 词库名称: 杭州西湖十景
+# 词库分类: 浙江
+# 词库描述: 西湖十景形成于南宋时期，基本围绕西湖分布，有的就位于湖上。苏堤春晓、曲苑风荷、平湖秋月、断桥残雪、柳浪闻莺、花港观鱼、雷峰夕照、双峰插云、南屏晚钟、三潭印月。西湖十景各擅其胜，组合在一起又能代表古代西湖胜景精华，所以无论杭州本地人还是外地山水客都津津乐道，先游为快。 在南宋之后，又分别有元代钱塘十景，清代西湖十八景，清乾隆杭州二十四景，1985新西湖十景，2007第九届中国杭州西湖博览会西湖十景。
+# 词条样例: 苏堤春晓、曲苑风荷、断桥残雪、雷峰夕照、玉皇飞云、龙井问茶
+# 解析词数: 66
+# 解析异常: 0
+
+宝石凤亭	bao shi feng ting	19
+宝石流霞	bao shi liu xia	55
+北关夜市	bei guan ye shi	30
+北街梦寻	bei jie meng xun	37
+澄观台	cheng guan tai	2
+断桥残雪	duan qiao can xue	63
+凤岭松涛	feng ling song tao	15
+葛岭朝暾	ge ling chao tun	32
+功德崇坊	gong de chong fang	25
+孤山霁雪	gu shan ji xue	31
+海霞西爽	hai xia xi shuang	23
+湖滨晴雨	hu bin qing yu	43
+虎跑梦泉	hu pao meng quan	51
+湖山春社	hu shan chun she	26
+湖心平眺	hu xin ping tiao	14
+花港观鱼	hua gang guan yu	61
+篁岭卷阿	huang ling juan a	6
+黄龙吐翠	huang long tu cui	54
+蕉石鸣琴	jiao shi ming qin	17
+九里云松	jiu li yun song	35
+九溪烟树	jiu xi yan shu	50
+雷峰夕照	lei feng xi zhao	60
+冷泉猿啸	leng quan yuan xiao	33
+莲池松舍	lian chi song she	20
+两峰白云	liang feng bai yun	28
+灵石樵歌	ling shi qiao ge	34
+灵隐禅踪	ling yin chan zong	46
+六和听涛	liu he ting tao	45
+柳浪闻莺	liu lang wen ying	62
+六桥烟柳	liu qiao yan liu	36
+留余山居	liu yu shan ju	7
+龙井问茶	long jing wen cha	49
+满陇桂雨	man long gui yu	52
+梅林归鹤	mei lin gui he	22
+梅坞春早	mei wu chun zao	38
+南屏晚钟	nan ping wan zhong	58
+平湖秋月	ping hu qiu yue	64
+钱祠表忠	qian ci biao zhong	42
+曲苑风荷	qu yuan feng he	65
+阮墩环碧	ruan dun huan bi	56
+瑞石古洞	rui shi gu dong	4
+三台云水	san tai yun shui	39
+三潭印月	san tan yin yue	57
+述古堂	shu gu tang	1
+双峰插云	shuang feng cha yun	59
+苏堤春晓	su di chun xiao	66
+韬光观海	tao guang guan hai	10
+天竺香市	tian zhu xiang shi	12
+亭湾骑射	ting wan qi she	18
+万松书缘	wan song shu yuan	41
+吴山大观	wu shan da guan	13
+吴山天风	wu shan tian feng	47
+西湖夜月	xi hu ye yue	27
+西溪探梅	xi xi tan mei	9
+香台普观	xiang tai pu guan	3
+小有天园	xiao you tian yuan	8
+杨堤景行	yang di jing xing	40
+吟香别业	yin xiang bie ye	5
+玉带晴虹	yu dai qing hong	24
+玉皇飞云	yu huang fei yun	53
+玉泉鱼跃	yu quan yu yue	16
+鱼沼秋蓉	yu zhao qiu rong	21
+岳墓栖霞	yue mu qi xia	44
+云栖梵径	yun qi fan jing	11
+云栖竹径	yun qi zhu jing	48
+浙江秋涛	zhe jiang qiu tao	29

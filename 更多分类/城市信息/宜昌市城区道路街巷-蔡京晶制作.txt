@@ -1,0 +1,222 @@
+# 词库名称: 宜昌市城区道路街巷 - 蔡京晶制作
+# 词库分类: 湖北
+# 词库描述: 宜昌市城区道路街巷一览表 - 蔡京晶制作 QQ:580648 TEL:13886676112 Email:admin@520012.cn http://www.520012.cn
+# 词条样例: 东山大道、鹌鹑包路、夹湾路、列电路、云林路
+# 解析词数: 215
+# 解析异常: 0
+
+鹌鹑包路	an chun bao lu	205
+八一路	ba yi lu	43
+白家冲路	bai jia chong lu	42
+白龙井路	bai long jing lu	87
+白沙路	bai sha lu	34
+白洋二路	bai yang er lu	44
+白洋路	bai yang lu	45
+北门外正街	bei men wai zheng jie	144
+北苑路	bei yuan lu	24
+北正街	bei zheng jie	134
+滨湖路	bin hu lu	77
+长虹路	chang hong lu	191
+长江路	chang jiang lu	21
+长康路	chang kang lu	58
+常刘路	chang liu lu	196
+长寿路	chang shou lu	10
+朝阳路	chao yang lu	91
+城东大道	cheng dong da dao	211
+翠福山路	cui fu shan lu	178
+大成路	da cheng lu	151
+大公桥街	da gong qiao jie	52
+大连路	da lian lu	30
+大学路	da xue lu	152
+得胜街	de sheng jie	141
+东湖二路	dong hu er lu	188
+东湖一路	dong hu yi lu	189
+东门外正街	dong men wai zheng jie	142
+东山大道	dong shan da dao	214
+二马路	er ma lu	71
+发展大道	fa zhan da dao	215
+方堰路	fang yan lu	137
+逢桥路	feng qiao lu	9
+福绥横路	fu sui heng lu	69
+福绥路	fu sui lu	70
+富裕后街	fu yu hou jie	109
+富裕街	fu yu jie	110
+富裕巷	fu yu xiang	108
+港窑路	gang yao lu	92
+古渡路	gu du lu	176
+观音街	guan yin jie	173
+广场路	guang chang lu	86
+光明路	guang ming lu	161
+果园二路	guo yuan er lu	83
+果园三路	guo yuan san lu	82
+果园一路	guo yuan yi lu	84
+汉宜巷	han yi xiang	51
+和光里	he guang li	62
+和平路	he ping lu	164
+河水巷	he shui xiang	117
+合益路	he yi lu	47
+红星路	hong xing lu	68
+红星巷	hong xing xiang	67
+湖堤街	hu di jie	78
+华阳路	hua yang lu	180
+环城北路	huan cheng bei lu	136
+环城东路	huan cheng dong lu	135
+环城南路	huan cheng nan lu	96
+黄河路	huang he lu	150
+机场路	ji chang lu	11
+甲街	jia jie	155
+夹湾路	jia wan lu	204
+建设路	jian she lu	165
+江海路	jiang hai lu	40
+江南路	jiang nan lu	183
+解放路	jie fang lu	94
+金家台路	jin jia tai lu	88
+金岭路	jin ling lu	22
+金岭一街	jin ling yi jie	2
+金龙路	jin long lu	48
+金猇路	jin xiao lu	23
+金猇一巷	jin xiao yi xiang	3
+九拐巷	jiu guai xiang	126
+桔城路	ju cheng lu	39
+康家巷	kang jia xiang	154
+李家河路	li jia he lu	177
+李家湖路	li jia hu lu	36
+燎原巷	liao yuan xiang	72
+列电路	lie dian lu	199
+柳树河巷	liu shu he xiang	13
+隆康路	long kang lu	81
+龙盘路	long pan lu	33
+绿萝路	lv luo lu	146
+履元里	lv yuan li	63
+马兰路	ma lan lu	206
+绵羊山路	mian yang shan lu	203
+民主路	min zhu lu	116
+墨池巷	mo chi xiang	130
+木桥街	mu qiao jie	114
+南正上街	nan zheng shang jie	127
+南正下街	nan zheng xia jie	97
+内口河路	nei kou he lu	167
+牛扎坪路	niu zha ping lu	179
+培元后路	pei yuan hou lu	79
+培元路	pei yuan lu	80
+平和里	ping he li	76
+平湖路	ping hu lu	208
+平苗路	ping miao lu	207
+璞宝街	pu bao jie	98
+前坪街	qian ping jie	32
+强华里	qiang hua li	60
+樵湖二路	qiao hu er lu	186
+樵湖一路	qiao hu yi lu	187
+桥头路	qiao tou lu	159
+青岛路	qing dao lu	31
+清静路	qing jing lu	168
+清坡路	qing po lu	190
+人民路	ren min lu	129
+仁寿路	ren shou lu	66
+日新里	ri xin li	57
+沙河路	sha he lu	184
+汕头路	shan tou lu	27
+山庄路	shan zhuang lu	89
+上导堤路	shang dao di lu	193
+上岗路	shang gang lu	194
+尚书巷	shang shu xiang	138
+商业二街	shang ye er jie	7
+商业二巷	shang ye er xiang	4
+商业三街	shang ye san jie	6
+商业一街	shang ye yi jie	8
+商业一巷	shang ye yi xiang	5
+沈家店路	shen jia dian lu	35
+深圳横路	shen zhen heng lu	25
+深圳路	shen zhen lu	26
+胜利二路	sheng li er lu	55
+胜利三路	sheng li san lu	54
+胜利四路	sheng li si lu	53
+胜利一路	sheng li yi lu	56
+石子岭路	shi zi ling lu	192
+双十路	shuang shi lu	169
+四新横路	si xin heng lu	112
+四新路	si xin lu	113
+谭家河路	tan jia he lu	174
+陶珠路	tao zhu lu	95
+体育场路	ti yu chang lu	90
+同春里	tong chun li	64
+童家巷	tong jia xiang	122
+桐岭路	tong ling lu	19
+土城路	tu cheng lu	147
+团结路	tuan jie lu	185
+万寿路	wan shou lu	46
+汪家二巷	wang jia er xiang	118
+汪家巷	wang jia xiang	120
+汪家一巷	wang jia yi xiang	119
+望洲岗路	wang zhou gang lu	202
+伍葫路	wu hu lu	37
+五联路	wu lian lu	171
+伍临路	wu lin lu	38
+五潭路	wu tan lu	175
+西坝二路	xi ba er lu	160
+西坝路	xi ba lu	166
+西坝三路	xi ba san lu	158
+西坝四路	xi ba si lu	157
+西坝一路	xi ba yi lu	162
+西陵二路	xi ling er lu	148
+西陵后路	xi ling hou lu	145
+西陵一路	xi ling yi lu	149
+西平巷	xi ping xiang	102
+厦门路	xia men lu	28
+献菜场	xian cai chang	125
+先锋路	xian feng lu	20
+献福路	xian fu lu	124
+向家咀路	xiang jia ju lu	182
+小北门正街	xiao bei men zheng jie	133
+肖家岗路	xiao jia gang lu	195
+肖家巷	xiao jia xiang	115
+小箭道	xiao jian dao	103
+猇亭大道	xiao ting da dao	1
+新街	xin jie	131
+新民街	xin min jie	128
+新桥巷	xin qiao xiang	111
+新兴街	xin xing jie	156
+新正街	xin zheng jie	14
+幸福路	xing fu lu	163
+兴善寺巷	xing shan si xiang	15
+学院街	xue yuan jie	104
+亚栈路	ya zhan lu	41
+鄢家巷	yan jia xiang	139
+沿江大道	yan jiang da dao	212
+堰塘巷	yan tang xiang	132
+杨岔路	yang cha lu	50
+杨柳二巷	yang liu er xiang	100
+杨柳三巷	yang liu san xiang	99
+杨柳一巷	yang liu yi xiang	101
+夜明珠路	ye ming zhu lu	210
+夷陵大道	yi ling da dao	213
+一马路	yi ma lu	59
+营盘岗路	ying pan gang lu	209
+樱桃园路	ying tao yuan lu	170
+游泳池巷	you yong chi xiang	85
+邮政巷	you zheng xiang	61
+育才路	yu cai lu	140
+元亨街	yuan heng jie	123
+云港路	yun gang lu	18
+云集路	yun ji lu	93
+云林路	yun lin lu	197
+云盘路	yun pan lu	198
+皂角树巷	zao jiao shu xiang	153
+赵家街	zhao jia jie	172
+镇境山路	zhen jing shan lu	201
+镇平路	zhen ping lu	200
+镇中巷	zhen zhong xiang	12
+珍珠路	zhen zhu lu	143
+正大路	zheng da lu	17
+织布街	zhi bu jie	16
+致德里	zhi de li	105
+致祥路	zhi xiang lu	106
+中南路	zhong nan lu	49
+中山路	zhong shan lu	107
+中书街	zhong shu jie	121
+中现里	zhong xian li	65
+珠海路	zhu hai lu	29
+朱家二巷	zhu jia er xiang	73
+朱家一巷	zhu jia yi xiang	74
+自立路	zi li lu	75
+紫阳路	zi yang lu	181

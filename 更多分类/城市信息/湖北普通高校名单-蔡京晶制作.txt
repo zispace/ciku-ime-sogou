@@ -1,0 +1,93 @@
+# 词库名称: 湖北普通高校名单-蔡京晶制作
+# 词库分类: 湖北
+# 词库描述: 湖北普通高校名单-蔡京晶制作 QQ:580648 TEL:13886676112 Email:admin@520012.cn http://www.520012.cn
+# 词条样例: 中南财经政法大学、长江大学、湖北工业大学、武汉科技学院、湖北中医学院
+# 解析词数: 86
+# 解析异常: 0
+
+长江大学	chang jiang da xue	77
+长江工程职业技术学院	chang jiang gong cheng zhi ye ji shu xue yuan	9
+长江职业学院	chang jiang zhi ye xue yuan	43
+鄂东职业技术学院	e dong zhi ye ji shu xue yuan	31
+鄂州职业大学	e zhou zhi ye da xue	39
+恩施职业技术学院	en shi zhi ye ji shu xue yuan	40
+湖北财经高等专科学校	hu bei cai jing gao deng zhuan ke xue xiao	49
+湖北财税职业学院	hu bei cai shui zhi ye xue yuan	32
+湖北城市建设职业技术学院	hu bei cheng shi jian she zhi ye ji shu xue yuan	26
+湖北大学	hu bei da xue	78
+湖北第二师范学院	hu bei di er shi fan xue yuan	53
+湖北工业大学	hu bei gong ye da xue	73
+湖北国土资源职业学院	hu bei guo tu zi yuan zhi ye xue yuan	11
+湖北交通职业技术学院	hu bei jiao tong zhi ye ji shu xue yuan	2
+湖北警官学院	hu bei jing guan xue yuan	62
+湖北经济学院	hu bei jing ji xue yuan	63
+湖北开放职业学院	hu bei kai fang zhi ye xue yuan	7
+湖北科技职业学院	hu bei ke ji zhi ye xue yuan	17
+湖北美术学院	hu bei mei shu xue yuan	60
+湖北民族学院	hu bei min zu xue yuan	58
+湖北汽车工业学院	hu bei qi che gong ye xue yuan	70
+湖北轻工职业技术学院	hu bei qing gong zhi ye ji shu xue yuan	3
+湖北青年职业学院	hu bei qing nian zhi ye xue yuan	27
+湖北三峡职业技术学院	hu bei san xia zhi ye ji shu xue yuan	20
+湖北生态工程职业技术学院	hu bei sheng tai gong cheng zhi ye ji shu xue yuan	34
+湖北生物科技职业学院	hu bei sheng wu ke ji zhi ye xue yuan	33
+湖北师范学院	hu bei shi fan xue yuan	64
+湖北水利水电职业技术学院	hu bei shui li shui dian zhi ye ji shu xue yuan	16
+湖北艺术职业学院	hu bei yi shu zhi ye xue yuan	21
+湖北职业技术学院	hu bei zhi ye ji shu xue yuan	42
+湖北中医学院	hu bei zhong yi xue yuan	68
+湖北中医药高等专科学校	hu bei zhong yi yao gao deng zhuan ke xue xiao	51
+华中科技大学	hua zhong ke ji da xue	84
+华中农业大学	hua zhong nong ye da xue	81
+华中师范大学	hua zhong shi fan da xue	80
+黄冈科技职业学院	huang gang ke ji zhi ye xue yuan	35
+黄冈师范学院	huang gang shi fan xue yuan	65
+黄冈职业技术学院	huang gang zhi ye ji shu xue yuan	46
+黄石理工学院	huang shi li gong xue yuan	56
+江汉大学	jiang han da xue	75
+江汉艺术职业学院	jiang han yi shu zhi ye xue yuan	28
+荆楚理工学院	jing chu li gong xue yuan	54
+荆州职业技术学院	jing zhou zhi ye ji shu xue yuan	4
+三峡大学	san xia da xue	76
+三峡电力职业学院	san xia dian li zhi ye xue yuan	29
+沙市职业大学	sha shi zhi ye da xue	37
+十堰职业技术学院	shi yan zhi ye ji shu xue yuan	38
+随洲职业技术学院	sui zhou zhi ye ji shu xue yuan	30
+武汉船舶职业技术学院	wu han chuan bo zhi ye ji shu xue yuan	48
+武汉大学	wu han da xue	86
+武汉电力职业技术学院	wu han dian li zhi ye ji shu xue yuan	18
+武汉工程大学	wu han gong cheng da xue	72
+武汉工程职业技术学院	wu han gong cheng zhi ye ji shu xue yuan	5
+武汉工贸职业学院	wu han gong mao zhi ye xue yuan	44
+武汉工业学院	wu han gong ye xue yuan	71
+武汉工业职业技术学院	wu han gong ye zhi ye ji shu xue yuan	36
+武汉航海职业技术学院	wu han hang hai zhi ye ji shu xue yuan	22
+武汉交通职业学院	wu han jiao tong zhi ye xue yuan	13
+武汉警官职业学院	wu han jing guan zhi ye xue yuan	19
+武汉科技大学	wu han ke ji da xue	74
+武汉科技学院	wu han ke ji xue yuan	69
+武汉科技职业学院	wu han ke ji zhi ye xue yuan	24
+武汉理工大学	wu han li gong da xue	83
+武汉民政职业学院	wu han min zheng zhi ye xue yuan	25
+武汉软件工程职业学院	wu han ruan jian gong cheng zhi ye xue yuan	12
+武汉商贸职业学院	wu han shang mao zhi ye xue yuan	14
+武汉商业服务学院	wu han shang ye fu wu xue yuan	47
+武汉生物工程学院	wu han sheng wu gong cheng xue yuan	52
+武汉体育学院	wu han ti yu xue yuan	61
+武汉铁路职业技术学院	wu han tie lu zhi ye ji shu xue yuan	23
+武汉外语外事职业学院	wu han wai yu wai shi zhi ye xue yuan	15
+武汉信息传播职业技术学院	wu han xin xi chuan bo zhi ye ji shu xue yuan	10
+武汉音乐学院	wu han yin yue xue yuan	59
+武汉语言文化职业学院	wu han yu yan wen hua zhi ye xue yuan	8
+武汉职业技术学院	wu han zhi ye ji shu xue yuan	45
+咸宁学院	xian ning xue yuan	55
+咸宁职业技术学院	xian ning zhi ye ji shu xue yuan	1
+仙桃职业学院	xian tao zhi ye xue yuan	6
+襄樊学院	xiang fan xue yuan	57
+襄樊职业技术学院	xiang fan zhi ye ji shu xue yuan	41
+孝感学院	xiao gan xue yuan	66
+郧阳师范高等专科学校	yun yang shi fan gao deng zhuan ke xue xiao	50
+郧阳医学院	yun yang yi xue yuan	67
+中国地质大学	zhong guo di zhi da xue	82
+中南财经政法大学	zhong nan cai jing zheng fa da xue	85
+中南民族大学	zhong nan min zu da xue	79

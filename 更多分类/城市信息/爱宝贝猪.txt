@@ -1,0 +1,72 @@
+# 词库名称: 爱宝贝猪
+# 词库分类: 山东
+# 词库描述: 济南市街道名称
+# 词条样例: 经十路、济洛路、二环东路、千佛山路、泺源大街、经十一路
+# 解析词数: 65
+# 解析异常: 0
+
+趵突泉北路	bao tu quan bei lu	12
+北小辛庄西街	bei xiao xin zhuang xi jie	18
+北园大街	bei yuan da jie	62
+车站北街	che zhan bei jie	11
+德兴街	de xing jie	24
+堤口路	di kou lu	38
+东工商河路	dong gong shang he lu	37
+东关大街	dong guan da jie	29
+东洛河路	dong luo he lu	13
+二环北路	er huan bei lu	21
+二环东路	er huan dong lu	57
+二环南路	er huan nan lu	22
+二环西路	er huan xi lu	23
+和平路	he ping lu	60
+花园路	hua yuan lu	64
+花园庄东路	hua yuan zhuang dong lu	31
+槐村街	huai cun jie	19
+环山路	huan shan lu	9
+黄台南路	huang tai nan lu	47
+济洛路	ji luo lu	59
+解放路	jie fang lu	55
+经二路	jing er lu	7
+经六路	jing liu lu	3
+经六路延长线	jing liu lu yan chang xian	2
+经七路	jing qi lu	53
+经三路	jing san lu	6
+经十东路	jing shi dong lu	33
+经十路	jing shi lu	65
+经十西路	jing shi xi lu	32
+经十一路	jing shi yi lu	50
+经四路	jing si lu	5
+经五路	jing wu lu	4
+经一路	jing yi lu	8
+科院路	ke yuan lu	25
+利农庄路	li nong zhuang lu	30
+历山东路	li shan dong lu	41
+历山路	li shan lu	63
+历阳大街	li yang da jie	15
+六里山南路	liu li shan nan lu	14
+泺源大街	luo yuan da jie	51
+南全福大街	nan quan fu da jie	10
+南辛庄街	nan xin zhuang jie	17
+南辛庄西路	nan xin zhuang xi lu	16
+七里河路	qi li he lu	49
+千佛山路	qian fo shan lu	52
+泉城路	quan cheng lu	54
+桑园路	sang yuan lu	56
+山大北路	shan da bei lu	43
+山大路	shan da lu	45
+山大南路	shan da nan lu	44
+山师东路	shan shi dong lu	42
+水屯路	shui tun lu	35
+舜耕路	shun geng lu	1
+土屋路	tu wu lu	27
+纬二路	wei er lu	58
+纬三路	wei san lu	26
+文化东路	wen hua dong lu	61
+无影山东路	wu ying shan dong lu	39
+无影山中路	wu ying shan zhong lu	40
+西工商河路	xi gong shang he lu	36
+小清河北路	xiao qing he bei lu	46
+辛祝路	xin zhu lu	48
+燕子山路	yan zi shan lu	34
+营市街	ying shi jie	20
+英雄山路	ying xiong shan lu	28

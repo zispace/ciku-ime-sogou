@@ -1,0 +1,99 @@
+# 词库名称: 黔东南
+# 词库分类: 贵州
+# 词库描述: 黔东南州地名和土话名人等
+# 词条样例: 剑河、台江、锦屏、麻江、三穗
+# 解析词数: 92
+# 解析异常: 0
+
+阿幼朵	a you duo	77
+巴拉河	ba la he	16
+百节之乡	bai jie zhi xiang	1
+岑巩	cen gong	90
+岑巩县	cen gong xian	62
+城西街道	cheng xi jie dao	23
+吃新节	chi xin jie	7
+吹芦笙	chui lu sheng	4
+大风洞	da feng dong	24
+大风洞乡	da feng dong xiang	25
+大十字街道	da shi zi jie dao	22
+丹寨	dan zhai	80
+丹寨县	dan zhai xian	52
+都柳江	dou liu jiang	9
+佛顶山	fo ding shan	11
+哈子	ha zi	68
+黄平	huang ping	83
+黄平县	huang ping xian	55
+剑河	jian he	91
+剑河县	jian he xian	63
+锦屏	jin ping	86
+锦屏县	jin ping xian	58
+金泉湖	jin quan hu	14
+凯里	kai li	92
+凯里三中	kai li san zhong	42
+凯里市	kai li shi	64
+凯里四中	kai li si zhong	41
+凯里酸汤鱼	kai li suan tang yu	13
+凯里学院	kai li xue yuan	40
+凯里一中	kai li yi zhong	45
+凯棠	kai tang	26
+凯棠乡	kai tang xiang	27
+客哪勒	ke na le	70
+雷公山	lei gong shan	76
+雷山	lei shan	84
+雷山县	lei shan xian	56
+黎平	li ping	79
+黎平县	li ping xian	51
+龙螯河	long ao he	72
+龙场	long chang	28
+龙场镇	long chang zhen	29
+龙头河	long tou he	47
+炉山	lu shan	32
+炉山镇	lu shan zhen	33
+芦笙	lu sheng	3
+芦笙节	lu sheng jie	2
+麻江	ma jiang	85
+麻江县	ma jiang xian	57
+苗年	miao nian	6
+弄相山	nong xiang shan	10
+旁海	pang hai	38
+旁海镇	pang hai zhen	39
+奇饭	qi fan	71
+黔东南苗族侗族自治州	qian dong nan miao zu dong zu zi zhi zhou	65
+黔东南州	qian dong nan zhou	66
+清水江	qing shui jiang	18
+榕江	rong jiang	82
+榕江县	rong jiang xian	54
+三棵树	san ke shu	73
+三棵树镇	san ke shu zhen	48
+三穗	san sui	78
+三穗县	san sui xian	50
+三月三	san yue san	5
+杉木河	shan mu he	75
+施秉	shi bing	89
+施秉县	shi bing xian	61
+台江	tai jiang	87
+台江县	tai jiang xian	59
+天柱	tian zhu	81
+天柱县	tian zhu xian	53
+万潮	wan chao	30
+万潮镇	wan chao zhen	31
+湾水	wan shui	34
+湾水镇	wan shui zhen	35
+湾溪街道	wan xi jie dao	19
+洗马河	xi ma he	46
+洗马河街道	xi ma he jie dao	20
+西门街道	xi men jie dao	21
+香炉山	xiang lu shan	15
+鸭塘	ya tang	74
+鸭塘镇	ya tang zhen	49
+一哈	yi ha	67
+云台山	yun tai shan	12
+振华二中	zhen hua er zhong	44
+镇远	zhen yuan	88
+镇远县	zhen yuan xian	60
+重安江	zhong an jiang	17
+舟溪	zhou xi	36
+舟溪镇	zhou xi zhen	37
+州振华民族中学	zhou zhen hua min zu zhong xue	43
+猪脑壳	zhu nao ke	69
+姊妹节	zi mei jie	8

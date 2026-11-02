@@ -1,0 +1,118 @@
+# 词库名称: 陕西方言
+# 词库分类: 陕西
+# 词库描述: 陕西方言，大家添加 jys_8@sina.com
+# 词条样例: 惜惶、上杆子、刻立马嚓、歪人、腻子
+# 解析词数: 111
+# 解析异常: 0
+
+挨挫	ai cuo	72
+半拉子	ban la zi	76
+保急	bao ji	2
+毕咧	bi lie	84
+冰溜子	bing liu zi	28
+不灵醒	bu ling xing	50
+瓷锤子	ci chui zi	33
+瓷嘛二楞	ci ma er leng	3
+瓷实	ci shi	81
+瓷怂	ci song	32
+打发娃	da fa wa	73
+单蹦人	dan beng ren	7
+电壶	dian hu	18
+奠酒	dian jiu	25
+咥	die	109
+喋	die	106
+丢吨	diu dun	89
+丢盹	diu dun	5
+兜兜	dou dou	15
+逗火	dou huo	95
+饿	e	111
+恶水	e shui	23
+二杆子	er gan zi	100
+二糊糊	er hu hu	68
+二球	er qiu	99
+嘎达马西	ga da ma xi	62
+旮旯	ga la	86
+圪蹴	ge cu	107
+圪圪拧拧	ge ge ning ning	69
+瓜瓜	gua gua	66
+瓜熊瓷锤	gua xiong ci chui	34
+哈事	ha shi	38
+哈水	ha shui	16
+红堂瓜水	hong tang gua shui	61
+胡吹冒撂	hu chui mao liao	6
+胡凑	hu cou	39
+胡谝	hu pian	4
+胡砌	hu qi	36
+夹夹	jia jia	10
+煎水	jian shui	17
+叫驴	jiao lv	31
+尻门子	kao men zi	19
+尻子	kao zi	47
+刻立马嚓	ke li ma cha	54
+浪	lang	110
+涝池	lao chi	12
+老蛙	lao wa	30
+老碗	lao wan	27
+撩咂咧	liao za lie	60
+灵醒	ling xing	51
+麻达	ma da	58
+麻眼事	ma yan shi	96
+蛮势	man shi	78
+茅房	mao fang	29
+么麻达	me ma da	57
+么念塞	me nian sai	46
+么怂相	me song xiang	52
+莫麻达	mo ma da	9
+莫相	mo xiang	63
+莫熊相	mo xiong xiang	83
+木犊	mu du	101
+木犊娃	mu du wa	102
+难场	nan chang	70
+难畅	nan chang	55
+腻子	ni zi	20
+蔫人	nian ren	37
+皮实	pi shi	56
+谝	pian	104
+谝闲传	pian xian chuan	103
+品麻	pin ma	43
+泼烦	po fan	79
+怯火	qie huo	77
+挈子	qie zi	24
+球不顶	qiu bu ding	87
+球蹲脸	qiu dun lian	98
+球势架子	qiu shi jia zi	67
+瓤	rang	59
+瓤人	rang ren	75
+日塌	ri ta	88
+撒	sa	108
+塞黑拐	sai hei guai	97
+搡眼	sang yan	85
+骚情	sao qing	74
+森人	sen ren	40
+上杆子	shang gan zi	64
+怂人	song ren	1
+怂相	song xiang	53
+碎猴	sui hou	94
+碎怂	sui song	49
+碎娃	sui wa	93
+碎揍儿	sui zou er	92
+歪人	wai ren	44
+窝窝	wo wo	11
+细发	xi fa	82
+惜惶	xi huang	80
+瞎了	xia le	65
+瞎熊	xia xiong	35
+闲传	xian chuan	8
+显花	xian hua	91
+献餮	xian tie	26
+洋火	yang huo	13
+洋碱	yang jian	21
+洋柿子	yang shi zi	14
+咋个相	za ge xiang	71
+咂咧	za lie	105
+贼怂	zei song	48
+贼娃子	zei wa zi	45
+沾布	zhan bu	22
+招识	zhao shi	42
+挣人	zheng ren	90
+猪唠唠	zhu lao lao	41

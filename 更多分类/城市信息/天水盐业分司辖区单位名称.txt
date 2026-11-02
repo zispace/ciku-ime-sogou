@@ -1,0 +1,61 @@
+# 词库名称: 天水盐业分司辖区单位名称
+# 词库分类: 甘肃
+# 词库描述: 例如：中盐甘肃省盐业（集团）股份有限公司天水盐业分司 中盐甘肃省盐业集团秦安县盐业有限责任公司 中盐甘肃省盐业集团秦州区盐业有限责任公司 中盐甘肃省盐业集团清水县盐业有限责任公司 中盐甘肃省盐业集团张家川回族自治县盐业有限责任公司 中盐甘肃省盐业集团庄浪县盐业有限责任公司 中盐甘肃省盐业集团甘谷县盐业有限责任公司
+# 词条样例: 中盐甘肃省盐业集团秦安县盐业有限责任公司、中盐甘肃省盐业集团张家川回族自治县盐业有限责任公司、中盐甘肃省盐业集团礼县盐业有限责任公司、中盐甘肃省盐业集团西和县盐业有限责任公司、中盐甘肃省盐业集团迭部县盐业有限责任公司
+# 解析词数: 54
+# 解析异常: 0
+
+甘肃省迭部县盐务管理局	gan su sheng die bu xian yan wu guan li ju	3
+甘肃省甘谷县盐务管理局	gan su sheng gan gu xian yan wu guan li ju	14
+甘肃省礼县县盐务管理局	gan su sheng li xian xian yan wu guan li ju	9
+甘肃省临潭县盐务管理局	gan su sheng lin tan xian yan wu guan li ju	2
+甘肃省陇西县盐务管理局	gan su sheng long xi xian yan wu guan li ju	7
+甘肃省麦积区盐务管理局	gan su sheng mai ji qu yan wu guan li ju	4
+甘肃省岷县盐务管理局	gan su sheng min xian yan wu guan li ju	11
+甘肃省秦安县盐务管理局	gan su sheng qin an xian yan wu guan li ju	18
+甘肃省秦州区盐务管理局	gan su sheng qin zhou qu yan wu guan li ju	17
+甘肃省清水县盐务管理局	gan su sheng qing shui xian yan wu guan li ju	15
+甘肃省通渭县盐务管理局	gan su sheng tong wei xian yan wu guan li ju	5
+甘肃省渭源县盐务管理局	gan su sheng wei yuan xian yan wu guan li ju	1
+甘肃省武山县盐务管理局	gan su sheng wu shan xian yan wu guan li ju	13
+甘肃省西和县盐务管理局	gan su sheng xi he xian yan wu guan li ju	10
+甘肃省盐务管理局天水分局	gan su sheng yan wu guan li ju tian shui fen ju	19
+甘肃省张家川回族自治县盐务管理局	gan su sheng zhang jia chuan hui zu zi zhi xian yan wu guan li ju	16
+甘肃省漳县盐务管理局	gan su sheng zhang xian yan wu guan li ju	6
+甘肃省舟曲县盐务管理局	gan su sheng zhou qu xian yan wu guan li ju	8
+甘肃省庄浪县盐务管理局	gan su sheng zhuang lang xian yan wu guan li ju	12
+中盐甘肃省盐业集团迭部县盐业有限责任公司	zhong yan gan su sheng yan ye ji tuan die bu xian yan ye you xian ze ren gong si	37
+中盐甘肃省盐业集团甘谷县盐业有限责任公司	zhong yan gan su sheng yan ye ji tuan gan gu xian yan ye you xian ze ren gong si	48
+中盐甘肃省盐业集团股份有限公司甘谷县批发部	zhong yan gan su sheng yan ye ji tuan gu fen you xian gong si gan gu xian pi fa bu	30
+中盐甘肃省盐业集团股份有限公司礼县批发部	zhong yan gan su sheng yan ye ji tuan gu fen you xian gong si li xian pi fa bu	25
+中盐甘肃省盐业集团股份有限公司陇西县批发部	zhong yan gan su sheng yan ye ji tuan gu fen you xian gong si long xi xian pi fa bu	22
+中盐甘肃省盐业集团股份有限公司麦积区批发部	zhong yan gan su sheng yan ye ji tuan gu fen you xian gong si mai ji qu pi fa bu	21
+中盐甘肃省盐业集团股份有限公司岷县批发部	zhong yan gan su sheng yan ye ji tuan gu fen you xian gong si min xian pi fa bu	28
+中盐甘肃省盐业集团股份有限公司秦安县批发部	zhong yan gan su sheng yan ye ji tuan gu fen you xian gong si qin an xian pi fa bu	35
+中盐甘肃省盐业集团股份有限公司秦州区批发部	zhong yan gan su sheng yan ye ji tuan gu fen you xian gong si qin zhou qu pi fa bu	34
+中盐甘肃省盐业集团股份有限公司清水县批发部	zhong yan gan su sheng yan ye ji tuan gu fen you xian gong si qing shui xian pi fa bu	33
+中盐甘肃省盐业集团股份有限公司天水盐业分司	zhong yan gan su sheng yan ye ji tuan gu fen you xian gong si tian shui yan ye fen si	54
+中盐甘肃省盐业集团股份有限公司通渭县批发部	zhong yan gan su sheng yan ye ji tuan gu fen you xian gong si tong wei xian pi fa bu	20
+中盐甘肃省盐业集团股份有限公司渭源县批发部	zhong yan gan su sheng yan ye ji tuan gu fen you xian gong si wei yuan xian pi fa bu	27
+中盐甘肃省盐业集团股份有限公司武山县批发部	zhong yan gan su sheng yan ye ji tuan gu fen you xian gong si wu shan xian pi fa bu	29
+中盐甘肃省盐业集团股份有限公司西和县批发部	zhong yan gan su sheng yan ye ji tuan gu fen you xian gong si xi he xian pi fa bu	24
+中盐甘肃省盐业集团股份有限公司张家川回族自治县批发部	zhong yan gan su sheng yan ye ji tuan gu fen you xian gong si zhang jia chuan hui zu zi zhi xian pi fa bu	32
+中盐甘肃省盐业集团股份有限公司漳县批发部	zhong yan gan su sheng yan ye ji tuan gu fen you xian gong si zhang xian pi fa bu	23
+中盐甘肃省盐业集团股份有限公司舟曲县批发部	zhong yan gan su sheng yan ye ji tuan gu fen you xian gong si zhou qu xian pi fa bu	26
+中盐甘肃省盐业集团股份有限公司庄浪县批发部	zhong yan gan su sheng yan ye ji tuan gu fen you xian gong si zhuang lang xian pi fa bu	31
+中盐甘肃省盐业集团礼县盐业有限责任公司	zhong yan gan su sheng yan ye ji tuan li xian yan ye you xian ze ren gong si	43
+中盐甘肃省盐业集团临潭县盐业有限责任公司	zhong yan gan su sheng yan ye ji tuan lin tan xian yan ye you xian ze ren gong si	36
+中盐甘肃省盐业集团陇西县盐业有限责任公司	zhong yan gan su sheng yan ye ji tuan long xi xian yan ye you xian ze ren gong si	40
+中盐甘肃省盐业集团麦积区盐业有限责任公司	zhong yan gan su sheng yan ye ji tuan mai ji qu yan ye you xian ze ren gong si	39
+中盐甘肃省盐业集团岷县县盐业有限责任公司	zhong yan gan su sheng yan ye ji tuan min xian xian yan ye you xian ze ren gong si	46
+中盐甘肃省盐业集团秦安县盐业有限责任公司	zhong yan gan su sheng yan ye ji tuan qin an xian yan ye you xian ze ren gong si	53
+中盐甘肃省盐业集团秦州区盐业有限责任公司	zhong yan gan su sheng yan ye ji tuan qin zhou qu yan ye you xian ze ren gong si	52
+中盐甘肃省盐业集团清水县盐业有限责任公司	zhong yan gan su sheng yan ye ji tuan qing shui xian yan ye you xian ze ren gong si	51
+中盐甘肃省盐业集团通渭县盐业有限责任公司	zhong yan gan su sheng yan ye ji tuan tong wei xian yan ye you xian ze ren gong si	38
+中盐甘肃省盐业集团渭源县盐业有限责任公司	zhong yan gan su sheng yan ye ji tuan wei yuan xian yan ye you xian ze ren gong si	45
+中盐甘肃省盐业集团武山县盐业有限责任公司	zhong yan gan su sheng yan ye ji tuan wu shan xian yan ye you xian ze ren gong si	47
+中盐甘肃省盐业集团西和县盐业有限责任公司	zhong yan gan su sheng yan ye ji tuan xi he xian yan ye you xian ze ren gong si	42
+中盐甘肃省盐业集团张家川回族自治县盐业有限责任公司	zhong yan gan su sheng yan ye ji tuan zhang jia chuan hui zu zi zhi xian yan ye you xian ze ren gong si	50
+中盐甘肃省盐业集团漳县盐业有限责任公司	zhong yan gan su sheng yan ye ji tuan zhang xian yan ye you xian ze ren gong si	41
+中盐甘肃省盐业集团舟曲县盐业有限责任公司	zhong yan gan su sheng yan ye ji tuan zhou qu xian yan ye you xian ze ren gong si	44
+中盐甘肃省盐业集团庄浪县盐业有限责任公司	zhong yan gan su sheng yan ye ji tuan zhuang lang xian yan ye you xian ze ren gong si	49

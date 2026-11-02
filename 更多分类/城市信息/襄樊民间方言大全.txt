@@ -1,0 +1,258 @@
+# 词库名称: 襄樊民间方言大全
+# 词库分类: 方言
+# 词库描述: 襄樊民间方言大全
+# 词条样例: 荫凉坡儿、旋磨风、飘泼桶倒、下罩子、撂天地儿、这儿嗨儿
+# 解析词数: 251
+# 解析异常: 0
+
+挨根儿	ai gen er	240
+挨斤帮谱	ai jin bang pu	107
+把姑娘	ba gu niang	84
+罢脚子	ba jiao zi	47
+白脖子	bai bo zi	184
+白水饭	bai shui fan	61
+半不拉子	ban bu la zi	113
+绊脚索	ban jiao suo	110
+半子	ban zi	114
+包弹	bao dan	119
+包谷糁儿	bao gu shen er	63
+包园儿	bao yuan er	103
+保佐	bao zuo	128
+背生子儿	bei sheng zi er	72
+贬忌	bian ji	116
+不爱见	bu ai jian	121
+布袋	bu dai	212
+不惯相	bu guan xiang	90
+步老盖儿	bu lao gai er	16
+菜脚子	cai jiao zi	50
+菜气	cai qi	49
+踩水	cai shui	197
+草猪	cao zhu	200
+抄手儿	chao shou er	51
+炒现饭	chao xian fan	56
+扯谎白	che huang bai	182
+扯鸡吧蛋	che ji ba dan	14
+扯皮拉筋	che pi la jin	183
+承头儿	cheng tou er	129
+吃场子	chi chang zi	67
+吃接茶	chi jie cha	65
+吃体已儿	chi ti yi er	57
+吃燥	chi zao	152
+床头起	chuang tou qi	236
+磁实	ci shi	154
+攒体己	cuan ti ji	138
+打测	da ce	92
+打得罗儿	da de luo er	23
+打儿呵呵	da er he he	30
+打发	da fa	29
+打男	da nan	198
+大事	da shi	88
+刀菜	dao cai	8
+登科儿	deng ke er	81
+颠兑	dian dui	164
+电麻木	dian ma mu	24
+吊儿胯	diao er kua	98
+丢亥时	diu hai shi	141
+肚带绳	du dai sheng	210
+笃底儿	du di er	232
+饿羊	e yang	175
+儿娲子	er wa zi	190
+犯恶素	fan e su	143
+反敲	fan qiao	169
+翻烧	fan shao	102
+放黑快	fang hei kuai	142
+富态	fu tai	157
+浮头	fu tou	233
+感受	gan shou	150
+干哕	gan yue	120
+疙瘩	ge da	52
+胳夹窝	ge jia wo	20
+跟圈	gen quan	196
+轱辘磙儿	gu lu gun er	211
+乖超啊	guai chao a	10
+惯事	guan shi	171
+过嫁妆	guo jia zhuang	79
+锅盔	guo kui	43
+过期	guo qi	86
+憨水	han shui	4
+红白	hong bai	89
+后儿的	hou er de	218
+猴羊	hou yang	174
+后座儿	hou zuo er	18
+糊饽	hu bo	54
+糊辣汤	hu la tang	60
+花哨	hua shao	148
+欢窜	huan cuan	140
+欢喜团儿	huan xi tuan er	39
+黄花苗	huang hua miao	205
+会儿的	hui er de	99
+毁老	hui lao	25
+活儿	huo er	209
+活疾作儿	huo ji zuo er	187
+活水园子	huo shui yuan zi	32
+鸡蒙眼	ji meng yan	109
+鸡杂儿	ji za er	35
+犍子	jian zi	204
+犟筋	jiang jin	186
+犟作物儿	jiang zuo wu er	155
+叫春	jiao chun	193
+绞毫	jiao hao	111
+嚼舌	jiao she	6
+酵子	jiao zi	28
+节儿	jie er	122
+节令	jie ling	230
+接媳妇	jie xi fu	83
+今儿的	jin er de	221
+紧高头	jin gao tou	242
+紧里头	jin li tou	241
+今年个儿	jin nian ge er	229
+静办	jing ban	125
+敬老爷	jing lao ye	77
+旧年个儿	jiu nian ge er	227
+烤红火	kao hong huo	85
+靠靠唧唧	kao kao ji ji	2
+克不克	ke bu ke	13
+扣碗子	kou wan zi	38
+胯子	kua zi	19
+快麻点儿	kuai ma dian er	139
+辣坏味	la huai wei	100
+郎色	lang se	158
+捞欠	lao qian	176
+劳慰	lao wei	130
+冷不疼儿	leng bu teng er	7
+冷不疼儿的	leng bu teng er de	12
+冷不吞儿	leng bu tun er	134
+楞儿	leng er	223
+俩娃儿	lia wa er	26
+连不连	lian bu lian	137
+撂天地儿	liao tian di er	243
+流里蛋	liu li dan	181
+溜漫沿	liu man yan	96
+笼哄	long hong	94
+摞重叠	luo chong die	101
+麻风雨	ma feng yu	248
+妈妈儿	ma ma er	71
+麻麻亮儿	ma ma liang er	216
+麦仁糊子	mai ren hu zi	64
+卖野眼儿	mai ye yan er	126
+漫群	man qun	199
+冒打张儿	mao da zhang er	144
+冒估堆儿	mao gu dui er	145
+没哒	mei da	162
+迷信	mi xin	87
+明儿的	ming er de	220
+明年个儿	ming nian ge er	228
+末脑笃儿	mo nao du er	234
+磨子	mo zi	108
+那儿嗨儿	na er hai er	238
+哪儿嗨儿	na er hai er	237
+那音儿	na yin er	225
+能不忒儿	neng bu tei er	22
+农事	nong shi	214
+暖郎酒	nuan lang jiu	76
+挪窝儿	nuo wo er	70
+扒手	pa shou	179
+泡茶	pao cha	48
+跑羔	pao gao	194
+泡和	pao he	153
+痞脸	pi lian	135
+飘泼桶倒	piao po tong dao	247
+叵实	po shi	68
+泼实	po shi	170
+破五	po wu	222
+铺塌稞儿	pu ta ke er	207
+起课	qi ke	195
+前儿的	qian er de	219
+牵亲奶奶儿	qian qin nai nai er	75
+悭头儿	qian tou er	189
+潜养	qian yang	172
+抢犯	qiang fan	165
+墙根	qiang gen	235
+轻神包	qing shen bao	178
+清汤	qing tang	53
+黢溜摸黑儿	qu liu mo hei er	215
+人品	ren pin	192
+认生	ren sheng	69
+撒欢子	sa huan zi	93
+三不支儿	san bu zhi er	127
+臊胡	sao hu	203
+色气	se qi	123
+晒老爷儿	shai lao ye er	251
+闪竿子	shan gan zi	3
+潲水脏水	shao shui zang shui	31
+时间	shi jian	231
+守不恭	shou bu gong	163
+瘦筋拉枯	shou jin la ku	161
+刷挂	shua gua	156
+水煎包子	shui jian bao zi	46
+水羊	shui yang	202
+撕翻	si fan	115
+死纥	si he	208
+酸浆面	suan jiang mian	59
+摊煎饼	tan jian bing	41
+烫饭	tang fan	62
+糖炸馍鸡头包	tang zha mo ji tou bao	40
+踢拉板儿	ti la ban er	21
+天道	tian dao	245
+填还人	tian hai ren	133
+添箱	tian xiang	78
+头起	tou qi	5
+土克拉	tu ke la	17
+臀肩肉	tun jian rou	37
+外后儿的	wai hou er de	217
+玩艺儿	wan yi er	27
+往音儿	wang yin er	226
+卫护	wei hu	166
+窝子面	wo zi mian	55
+五月鲜儿	wu yue xian er	206
+无足	wu zu	131
+稀巴烂贱	xi ba lan jian	146
+稀溜会儿	xi liu hui er	136
+洗三	xi san	74
+瞎巴子扯	xia ba zi che	97
+下罩子	xia zhao zi	246
+鲜凡	xian fan	159
+鲜净	xian jing	160
+相赢	xiang ying	104
+小鸡鸪儿	xiao ji gu er	188
+消夜	xiao ye	58
+蝎呼	xie hu	132
+新姑娘儿	xin gu niang er	82
+新郎官儿	xin lang guan er	80
+心理	xin li	151
+行为	xing wei	191
+叙团	xu tuan	91
+旋磨风	xuan mo feng	249
+血乎里拉	xue hu li la	147
+血幌	xue huang	34
+寻短见	xun duan jian	167
+丫不清儿	ya bu qing er	185
+牙猪	ya zhu	201
+眼气不忿儿	yan qi bu fen er	112
+野唬	ye hu	177
+一顺色儿	yi shun se er	117
+一所	yi suo	118
+一弯就弯	yi wan jiu wan	9
+臆症	yi zheng	15
+呓怔	yi zheng	149
+荫凉坡儿	yin liang po er	250
+有筋色	you jin se	106
+由意儿	you yi er	173
+有依实	you yi shi	105
+油子	you zi	44
+月黑头	yue hei tou	244
+咋法儿	za fa er	95
+咋番儿	za fan er	11
+遭孽	zao nie	124
+糟肉	zao rou	33
+遭爷	zao ye	1
+炸馍	zha mo	45
+渣子	zha zi	180
+这儿嗨儿	zhe er hai er	239
+摺油馍	zhe you mo	42
+正儿	zheng er	224
+种植	zhong zhi	213
+猪下水	zhu xia shui	36
+抓周儿	zhua zhou er	73
+装歪	zhuang wai	168
+坐席	zuo xi	66

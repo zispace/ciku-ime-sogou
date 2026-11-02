@@ -1,0 +1,301 @@
+# 词库名称: 福清市房地产8
+# 词库分类: 其他
+# 词库描述: 房地产全福清市123
+# 词条样例: 玫瑰园、成龙花园、金阳家园镜洋工业区员工公寓楼、锦绣豪园、龙旺名城、昌龙花园
+# 解析词数: 294
+# 解析异常: 0
+
+半岛居家	ban dao ju jia	242
+碧桂园华榕世纪城	bi gui yuan hua rong shi ji cheng	145
+比华利山	bi hua li shan	90
+滨海号公馆	bin hai hao gong guan	110
+滨海嘉苑	bin hai jia yuan	160
+滨海壹号院	bin hai yi hao yuan	71
+滨江正荣府小区	bin jiang zheng rong fu xiao qu	148
+铂悦公馆	bo yue gong guan	131
+昌龙花园	chang long hua yuan	277
+诚丰世纪园	cheng feng shi ji yuan	287
+成龙花园	cheng long hua yuan	284
+璀璨滨江	cui can bin jiang	130
+璀璨天城	cui can tian cheng	12
+璀璨天境	cui can tian jing	126
+璀璨天玺	cui can tian xi	10
+璀璨天悦	cui can tian yue	127
+璀璨悦宸	cui can yue chen	64
+大东海玉融公馆	da dong hai yu rong gong guan	34
+大唐养云	da tang yang yun	2
+登云公馆	deng yun gong guan	46
+帝凯城	di kai cheng	250
+帝凯中央银座	di kai zhong yang yin zuo	215
+鼎辉财富广场	ding hui cai fu guang chang	151
+东方大院	dong fang da yuan	104
+东方豪园	dong fang hao yuan	122
+东方瑞亭商业街	dong fang rui ting shang ye jie	183
+东方印象	dong fang yin xiang	176
+东方云著	dong fang yun zhu	4
+东湖花园	dong hu hua yuan	286
+东环路拆迁安置区	dong huan lu chai qian an zhi qu	161
+东晖花园	dong hui hua yuan	233
+东岳花园	dong yue hua yuan	102
+发源商住楼	fa yuan shang zhu lou	133
+丰联丽都	feng lian li du	173
+富贵世家	fu gui shi jia	16
+富贵世家一期	fu gui shi jia yi qi	236
+富景花园	fu jing hua yuan	290
+福临新城	fu lin xin cheng	152
+福南花园	fu nan hua yuan	258
+福清大名城	fu qing da ming cheng	137
+福清核电生活区一期	fu qing he dian sheng huo qu yi qi	179
+福清华润中央公园	fu qing hua run zhong yang gong yuan	158
+福清建秀花园	fu qing jian xiu hua yuan	66
+福清世茂璀璨天城	fu qing shi mao cui can tian cheng	149
+福清世茂璀璨天玺	fu qing shi mao cui can tian xi	134
+福清市一拂广场	fu qing shi yi fu guang chang	165
+福清万达广场	fu qing wan da guang chang	211
+福仁香槟郡	fu ren xiang bin jun	49
+福业小区	fu ye xiao qu	21
+福业小区经济适用房廉租房	fu ye xiao qu jing ji shi yong fang lian zu fang	251
+福怡花园锦绣家园	fu yi hua yuan jin xiu jia yuan	292
+福源新村	fu yuan xin cun	249
+福源新村二区	fu yuan xin cun er qu	241
+福泽公馆	fu ze gong guan	117
+福政大道拆迁安置区	fu zheng da dao chai qian an zhi qu	193
+高华国际广场	gao hua guo ji guang chang	62
+高山侨乡特区	gao shan qiao xiang te qu	266
+高山综合汽车站	gao shan zong he qi che zhan	200
+观澜云著小区	guan lan yun zhu xiao qu	140
+冠业商住楼	guan ye shang zhu lou	263
+冠宜国际	guan yi guo ji	198
+观音埔家园房地产项目	guan yin pu jia yuan fang di chan xiang mu	144
+冠泽花园	guan ze hua yuan	138
+光明城	guang ming cheng	189
+国际华城	guo ji hua cheng	246
+海华世家	hai hua shi jia	213
+海口镇安置房	hai kou zhen an zhi fang	38
+海峡商品交易中心	hai xia shang pin jiao yi zhong xin	14
+海洋大厦	hai yang da sha	285
+海韵新村	hai yun xin cun	234
+翰林家园	han lin jia yuan	226
+翰林天下	han lin tian xia	279
+浩风花园	hao feng hua yuan	124
+和璟公馆	he jing gong guan	42
+恒大城	heng da cheng	147
+恒大御府	heng da yu fu	69
+恒泰花园	heng tai hua yuan	194
+宏盛楼	hong sheng lou	206
+弘祥天璟小区	hong xiang tian jing xiao qu	76
+弘祥天晟小区	hong xiang tian sheng xiao qu	108
+宏信小区住宅楼	hong xin xiao qu zhu zhai lou	261
+华泰中天熙岸	hua tai zhong tian xi an	185
+汇成天悦	hui cheng tian yue	129
+惠民花园	hui min hua yuan	19
+吉祥园	ji xiang yuan	105
+嘉福铭著	jia fu ming zhu	48
+家和小区	jia he xiao qu	101
+嘉禾苑	jia he yuan	232
+嘉鑫花园	jia xin hua yuan	262
+加州巴厘香溪小区	jia zhou ba li xiang xi xiao qu	208
+建发大唐养云公馆	jian fa da tang yang yun gong guan	54
+建发养云公馆二期	jian fa yang yun gong guan er qi	37
+建融商业街楼	jian rong shang ye jie lou	288
+江山壹号公馆	jiang shan yi hao gong guan	103
+江山云著小区	jiang shan yun zhu xiao qu	141
+锦城豪庭	jin cheng hao ting	177
+金城江镜梦茵御景	jin cheng jiang jing meng yin yu jing	78
+金地华宸公馆	jin di hua chen gong guan	56
+金辉城市广场	jin hui cheng shi guang chang	168
+金辉华府	jin hui hua fu	217
+金辉西院	jin hui xi yuan	184
+金辉尊域	jin hui zun yu	209
+锦佳楼	jin jia lou	222
+锦江国际大厦	jin jiang guo ji da sha	218
+锦江花园	jin jiang hua yuan	265
+锦融华庭	jin rong hua ting	98
+金香槟花园	jin xiang bin hua yuan	9
+锦祥华庭	jin xiang hua ting	97
+锦绣豪庭锦园公寓	jin xiu hao ting jin yuan gong yu	274
+锦绣豪园	jin xiu hao yuan	280
+锦绣家园	jin xiu jia yuan	26
+锦绣山庄	jin xiu shan zhuang	276
+锦绣御珑湾	jin xiu yu long wan	195
+金阳家园	jin yang jia yuan	25
+金阳家园镜洋工业区员工公寓楼	jin yang jia yuan jing yang gong ye qu yuan gong gong yu lou	283
+锦园公寓	jin yuan gong yu	24
+金园花园	jin yuan hua yuan	229
+锦悦华庭	jin yue hua ting	35
+京都花园	jing du hua yuan	221
+景观豪庭	jing guan hao ting	273
+景粼原著公馆	jing lin yuan zhu gong guan	47
+聚福苑	ju fu yuan	219
+聚龙庄园	ju long zhuang yuan	95
+君安公馆	jun an gong guan	114
+君安南郡	jun an nan jun	44
+骏和御景	jun he yu jing	23
+君澜府小区	jun lan fu xiao qu	43
+凯福新景苑	kai fu xin jing yuan	231
+凯景国际城	kai jing guo ji cheng	223
+凯景世纪城	kai jing shi ji cheng	146
+凯景新天地	kai jing xin tian di	272
+凯景又一城	kai jing you yi cheng	187
+凯景悦公馆	kai jing yue gong guan	113
+凯景悦江山	kai jing yue jiang shan	115
+凯兴学府小区	kai xing xue fu xiao qu	51
+坤达世纪城	kun da shi ji cheng	199
+利嘉中心	li jia zhong xin	83
+丽景东方万翔世家	li jing dong fang wan xiang shi jia	244
+龙东小区	long dong xiao qu	53
+龙凤城	long feng cheng	255
+龙江福邸	long jiang fu di	106
+龙江公馆	long jiang gong guan	41
+龙江玖锦阁	long jiang jiu jin ge	61
+龙江壹号	long jiang yi hao	196
+龙腾苑	long teng yuan	267
+龙旺名城	long wang ming cheng	278
+龙翔花园	long xiang hua yuan	256
+隆卓景江	long zhuo jing jiang	107
+绿洲广场	lv zhou guang chang	252
+玫瑰园	mei gui yuan	291
+美嘉城	mei jia cheng	282
+明越花园	ming yue hua yuan	247
+明珠花苑	ming zhu hua yuan	253
+诺希科技园	nuo xi ke ji yuan	174
+磐璟春韵	pan jing chun yun	60
+盘昇新港花园	pan sheng xin gang hua yuan	228
+乾坤景雅苑	qian kun jing ya yuan	169
+千面山安置区	qian mian shan an zhi qu	167
+侨荣花园	qiao rong hua yuan	188
+青龙花园	qing long hua yuan	257
+清盛大道音西段拆迁安置房	qing sheng da dao yin xi duan chai qian an zhi fang	77
+青云颂小区	qing yun song xiao qu	99
+清泽花园	qing ze hua yuan	248
+融邦壹号院	rong bang yi hao yuan	50
+融创公馆	rong chuang gong guan	116
+融创臻园	rong chuang zhen yuan	119
+融鼎观唐尚居	rong ding guan tang shang ju	40
+融鼎京侨朗庭	rong ding jing qiao lang ting	84
+融鼎新都汇	rong ding xin du hui	155
+融鼎新天地	rong ding xin tian di	214
+融鼎云祥世居	rong ding yun xiang shi ju	92
+融旗浩山苑	rong qi hao shan yuan	230
+融侨城	rong qiao cheng	243
+融侨观邸	rong qiao guan di	170
+融侨冠捷家园	rong qiao guan jie jia yuan	162
+融侨国际公馆	rong qiao guo ji gong guan	275
+融侨锦江	rong qiao jin jiang	166
+融侨锦江二期	rong qiao jin jiang er qi	135
+融侨锦江三期	rong qiao jin jiang san qi	111
+融侨望云小区	rong qiao wang yun xiao qu	31
+融侨新城	rong qiao xin cheng	207
+融侨新城泷郡	rong qiao xin cheng long jun	182
+融侨悦府	rong qiao yue fu	136
+荣融繁华里小区	rong rong fan hua li xiao qu	139
+荣融繁荣里小区	rong rong fan rong li xiao qu	80
+荣融繁星里小区	rong rong fan xing li xiao qu	55
+融润书香苑	rong run shu xiang yuan	57
+融昇大院	rong sheng da yuan	70
+融盛如院	rong sheng ru yuan	74
+融泰首府小区	rong tai shou fu xiao qu	59
+融湾甲第	rong wan jia di	87
+融湾棠颂山语	rong wan tang song shan yu	28
+融湾中央府	rong wan zhong yang fu	125
+榕鑫禧悦公馆	rong xin xi yue gong guan	33
+瑞府豪庭	rui fu hao ting	197
+三福华庭	san fu hua ting	6
+三福龙景	san fu long jing	202
+三福龙景五六七期三福龙廷	san fu long jing wu liu qi qi san fu long ting	32
+三福龙廷	san fu long ting	1
+山水花园	shan shui hua yuan	271
+山水苑	shan shui yuan	36
+上宾尊品	shang bin zun pin	100
+盛世庄园	sheng shi zhuang yuan	181
+时代公馆	shi dai gong guan	153
+时代广场	shi dai guang chang	159
+时代豪庭	shi dai hao ting	79
+石井花园住宅小区	shi jing hua yuan zhu zhai xiao qu	143
+水岸观溪住宅小区	shui an guan xi zhu zhai xiao qu	123
+泰达首府	tai da shou fu	118
+泰禾华侨城	tai he hua qiao cheng	240
+天福壹号	tian fu yi hao	82
+天和华府	tian he hua fu	238
+天利城商住楼	tian li cheng shang zhu lou	227
+天翔凯旋城	tian xiang kai xuan cheng	270
+天鑫海华美域	tian xin hai hua mei yu	154
+天鑫海景	tian xin hai jing	192
+通福花园	tong fu hua yuan	254
+万鼎公馆	wan ding gong guan	91
+万景庄园	wan jing zhuang yuan	163
+万润海德号	wan run hai de hao	204
+万顺融顺公馆	wan shun rong shun gong guan	29
+万翔世家	wan xiang shi jia	20
+旺府城市花园	wang fu cheng shi hua yuan	269
+文府雅苑	wen fu ya yuan	93
+文光公馆	wen guang gong guan	132
+西大商住楼	xi da shang zhu lou	259
+西林公寓楼	xi lin gong yu lou	3
+西文商住楼	xi wen shang zhu lou	260
+喜盈门富居公馆	xi ying men fu ju gong guan	39
+霞楼名苑住宅小区	xia lou ming yuan zhu zhai xiao qu	150
+祥禾公馆	xiang he gong guan	58
+香匯融江	xiang hui rong jiang	13
+香匯新时代	xiang hui xin shi dai	88
+香江公馆一期	xiang jiang gong guan yi qi	96
+香澜	xiang lan	7
+香溪小区	xiang xi xiao qu	15
+祥昱悦湖湾小区	xiang yu yue hu wan xiao qu	85
+祥昱悦湖湾小区二期	xiang yu yue hu wan xiao qu er qi	65
+祥云锦城	xiang yun jin cheng	220
+香樟湖	xiang zhang hu	121
+新港花园	xin gang hua yuan	17
+新豪景轩	xin hao jing xuan	75
+新亚商业城	xin ya shang ye cheng	18
+星港城	xing gang cheng	171
+星河颂小区	xing he song xiao qu	94
+星汇龙城一期	xing hui long cheng yi qi	156
+雄华大厦	xiong hua da sha	289
+秀海小区	xiu hai xiao qu	268
+学府华庭	xue fu hua ting	45
+阳光锦城	yang guang jin cheng	293
+亿锦豪园	yi jin hao yuan	120
+壹品江山	yi pin jiang shan	178
+盈丰花园骏和御景	ying feng hua yuan jun he yu jing	264
+迎新大厦	ying xin da sha	225
+永鸿国际小区	yong hong guo ji xiao qu	68
+永鸿名城花园	yong hong ming cheng hua yuan	8
+优步大道小区	you bu da dao xiao qu	112
+优步花园小区	you bu hua yuan xiao qu	89
+优步书苑	you bu shu yuan	142
+友谊花园	you yi hua yuan	72
+育才花园	yu cai hua yuan	67
+御景山庄	yu jing shan zhuang	281
+御景湾	yu jing wan	180
+玉屏盛景	yu ping sheng jing	203
+玉屏御景花园	yu ping yu jing hua yuan	294
+裕荣汇	yu rong hui	201
+御园	yu yuan	157
+元洪商贸城	yuan hong shang mao cheng	81
+悦湖湾	yue hu wan	5
+悦江新苑	yue jiang xin yuan	30
+悦龙江小区	yue long jiang xiao qu	86
+正茂公寓	zheng mao gong yu	239
+正荣府	zheng rong fu	11
+征云公馆	zheng yun gong guan	109
+中庚香山美地	zhong geng xiang shan mei di	235
+中国福清海峡商品交易中心	zhong guo fu qing hai xia shang pin jiao yi zhong xin	186
+中恒商都	zhong heng shang du	190
+中恒首府	zhong heng shou fu	210
+中联城	zhong lian cheng	212
+中联江滨御景	zhong lian jiang bin yu jing	237
+中联锦绣尚品	zhong lian jin xiu shang pin	22
+中联蓝天国际	zhong lian lan tian guo ji	245
+中联蓝天花园	zhong lian lan tian hua yuan	224
+中联名城	zhong lian ming cheng	172
+中联名城二区	zhong lian ming cheng er qu	164
+中联名城三区	zhong lian ming cheng san qu	73
+中联天城	zhong lian tian cheng	175
+中联天玺	zhong lian tian xi	191
+中联天御	zhong lian tian yu	216
+中梁首府壹号公馆	zhong liang shou fu yi hao gong guan	128
+中闽珑府天禧	zhong min long fu tian xi	52
+中润花园	zhong run hua yuan	205
+中央铭著小区	zhong yang ming zhu xiao qu	63
+筑融新苑	zhu rong xin yuan	27

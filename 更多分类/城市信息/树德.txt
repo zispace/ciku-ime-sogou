@@ -1,0 +1,76 @@
+# 词库名称: 树德
+# 词库分类: 福建
+# 词库描述: 树德学校专用词库
+# 词条样例: 陈岗、郑玉霖、何以楷、何德远
+# 解析词数: 69
+# 解析异常: 0
+
+曾铖	ceng cheng	66
+陈朝利	chen chao li	44
+陈飞	chen fei	49
+陈岗	chen gang	54
+陈洪	chen hong	32
+陈华	chen hua	14
+陈华婵	chen hua chan	37
+陈敬龙	chen jing long	9
+陈凯华	chen kai hua	46
+陈伦伙	chen lun huo	63
+陈美昌	chen mei chang	30
+陈绍靖	chen shao jing	3
+陈一	chen yi	57
+陈仪	chen yi	40
+陈振威	chen zhen wei	13
+丁炳	ding bing	59
+丁勇	ding yong	52
+方镔	fang bin	65
+傅金建	fu jin jian	50
+何丹滨	he dan bin	21
+何德远	he de yuan	67
+何陆萍	he lu ping	28
+何升其	he sheng qi	58
+何以楷	he yi kai	61
+黄展辉	huang zhan hui	31
+柯发银	ke fa yin	7
+李群	li qun	10
+李小兰	li xiao lan	23
+李有为	li you wei	25
+林端庄	lin duan zhuang	27
+林芳青	lin fang qing	5
+林鸿	lin hong	16
+林辉	lin hui	17
+林杰	lin jie	51
+林其群	lin qi qun	35
+林斯斌	lin si bin	20
+林统真	lin tong zhen	41
+林文铿	lin wen keng	24
+刘宏腾	liu hong teng	15
+刘伟	liu wei	2
+潘友榆	pan you yu	62
+邱双凤	qiu shuang feng	26
+瞿宜潘	qu yi pan	53
+树德	shu de	69
+树德学校	shu de xue xiao	68
+孙凤钗	sun feng chai	8
+孙汞	sun gong	55
+孙梅芳	sun mei fang	36
+王美琳	wang mei lin	6
+吴丹玲	wu dan ling	48
+吴飞燕	wu fei yan	18
+吴建平	wu jian ping	45
+吴丽钗	wu li chai	12
+吴品钦	wu pin qin	11
+许家勇	xu jia yong	22
+徐迅	xu xun	56
+严忠武	yan zhong wu	33
+杨冠东	yang guan dong	34
+姚朝发	yao chao fa	1
+叶江飞	ye jiang fei	19
+詹长欢	zhan chang huan	4
+张丽琼	zhang li qiong	29
+张秀琴	zhang xiu qin	43
+张雅英	zhang ya ying	39
+赵亮	zhao liang	47
+郑培鑫	zheng pei xin	42
+郑润锦	zheng run jin	64
+郑玉霖	zheng yu lin	60
+庄灵习	zhuang ling xi	38

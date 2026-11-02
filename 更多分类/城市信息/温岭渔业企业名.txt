@@ -1,0 +1,57 @@
+# 词库名称: 温岭渔业企业名
+# 词库分类: 浙江
+# 词库描述: 我要致力打造最完整的温岭词库！
+# 词条样例: 温岭市中兴水产养殖场、温岭市龙门横门渔业机械修配厂、温岭市发达水产养殖场、台州旅都水产养殖有限公司、温岭市松门航海渔业机械厂
+# 解析词数: 50
+# 解析异常: 0
+
+台州旅都水产养殖有限公司	tai zhou lv dou shui chan yang zhi you xian gong si	39
+台州市永丰渔业有限公司	tai zhou shi yong feng yu ye you xian gong si	45
+温岭市岙环营田水产养殖场	wen ling shi ao huan ying tian shui chan yang zhi chang	21
+温岭市捕屿渔业有限公司	wen ling shi bu yu yu ye you xian gong si	15
+温岭市苍山门水产养殖场	wen ling shi cang shan men shui chan yang zhi chang	32
+温岭市长江渔业公司	wen ling shi chang jiang yu ye gong si	9
+温岭市狄兴渔业机电设备制造厂	wen ling shi di xing yu ye ji dian she bei zhi zao chang	7
+温岭市钓浜沙头渔业机械厂	wen ling shi diao bang sha tou yu ye ji xie chang	35
+温岭市钓浜兴发渔业机械厂	wen ling shi diao bang xing fa yu ye ji xie chang	3
+温岭市钓浜渔业经营服务部	wen ling shi diao bang yu ye jing ying fu wu bu	14
+温岭市钓滨求精渔业机械厂	wen ling shi diao bin qiu jing yu ye ji xie chang	5
+温岭市东海水产养殖开发有限公司	wen ling shi dong hai shui chan yang zhi kai fa you xian gong si	31
+温岭市东浦水产养殖场	wen ling shi dong pu shui chan yang zhi chang	17
+温岭市东瑞水产养殖场	wen ling shi dong rui shui chan yang zhi chang	24
+温岭市东沙名特水产养殖场	wen ling shi dong sha ming te shui chan yang zhi chang	22
+温岭市发达水产养殖场	wen ling shi fa da shui chan yang zhi chang	41
+温岭市繁荣水产养殖场	wen ling shi fan rong shui chan yang zhi chang	16
+温岭市方舟渔业公司	wen ling shi fang zhou yu ye gong si	50
+温岭市富地水产养殖机械设备厂	wen ling shi fu di shui chan yang zhi ji xie she bei chang	26
+温岭市富渔水产养殖设备厂	wen ling shi fu yu shui chan yang zhi she bei chang	23
+温岭市海圣水产养殖场	wen ling shi hai sheng shui chan yang zhi chang	33
+温岭市海兴水产养殖场	wen ling shi hai xing shui chan yang zhi chang	13
+温岭市海洋与渔业局	wen ling shi hai yang yu yu ye ju	43
+温岭市海运通渔业有限公司	wen ling shi hai yun tong yu ye you xian gong si	40
+温岭市环宇农渔业开发场	wen ling shi huan yu nong yu ye kai fa chang	27
+温岭市金海岸水产养殖场	wen ling shi jin hai an shui chan yang zhi chang	46
+温岭市金鑫水产养殖场	wen ling shi jin xin shui chan yang zhi chang	30
+温岭市聚鑫渔业有限公司	wen ling shi ju xin yu ye you xian gong si	19
+温岭市科增水产养殖场	wen ling shi ke zeng shui chan yang zhi chang	38
+温岭市乐海水产养殖场	wen ling shi le hai shui chan yang zhi chang	36
+温岭市龙门横门渔业机械修配厂	wen ling shi long men heng men yu ye ji xie xiu pei chang	44
+温岭市三星渔业机械厂	wen ling shi san xing yu ye ji xie chang	37
+温岭市三友水产养殖有限公司	wen ling shi san you shui chan yang zhi you xian gong si	20
+温岭市胜海水产养殖有限公司	wen ling shi sheng hai shui chan yang zhi you xian gong si	8
+温岭市石塘渔业机械修配厂	wen ling shi shi tang yu ye ji xie xiu pei chang	2
+温岭市石塘镇渔业协会	wen ling shi shi tang zhen yu ye xie hui	10
+温岭市水产养殖公司	wen ling shi shui chan yang zhi gong si	48
+温岭市松门航海渔业机械厂	wen ling shi song men hang hai yu ye ji xie chang	34
+温岭市万达水产养殖场	wen ling shi wan da shui chan yang zhi chang	28
+温岭市万达渔业公司	wen ling shi wan da yu ye gong si	6
+温岭市万涌渔业有限公司	wen ling shi wan yong yu ye you xian gong si	25
+温岭市温峤中保水产养殖场	wen ling shi wen qiao zhong bao shui chan yang zhi chang	11
+温岭市协创水产养殖有限公司	wen ling shi xie chuang shui chan yang zhi you xian gong si	18
+温岭市新发达渔业有限公司	wen ling shi xin fa da yu ye you xian gong si	12
+温岭市鑫隆水产养殖有限公司	wen ling shi xin long shui chan yang zhi you xian gong si	42
+温岭市渔业机械有限公司	wen ling shi yu ye ji xie you xian gong si	47
+温岭市渔友水产养殖电器厂	wen ling shi yu you shui chan yang zhi dian qi chang	29
+温岭市远海渔业有限公司	wen ling shi yuan hai yu ye you xian gong si	4
+温岭市中信渔业用具制造厂	wen ling shi zhong xin yu ye yong ju zhi zao chang	1
+温岭市中兴水产养殖场	wen ling shi zhong xing shui chan yang zhi chang	49

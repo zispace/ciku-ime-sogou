@@ -1,0 +1,86 @@
+# 词库名称: 沈阳地名
+# 词库分类: 辽宁
+# 词库描述: 关于沈阳的地名
+# 词条样例: 长青街、文安路、长安小区、东滨河路、莲花街
+# 解析词数: 79
+# 解析异常: 0
+
+爱工街	ai gong jie	17
+保工街	bao gong jie	9
+北海街	bei hai jie	53
+北陵大街	bei ling da jie	46
+长安路	chang an lu	61
+长安小区	chang an xiao qu	67
+长江街	chang jiang jie	47
+长青街	chang qing jie	75
+城建东逸	cheng jian dong yi	60
+崇山路	chong shan lu	52
+大东路	da dong lu	62
+道义	dao yi	42
+东北大马路	dong bei da ma lu	55
+东滨河路	dong bin he lu	66
+东塔机场	dong ta ji chang	69
+东西快速干道	dong xi kuai su gan dao	57
+方形广场	fang xing guang chang	21
+丰乐	feng le	76
+工农路	gong nong lu	56
+贵和街	gui he jie	15
+和平大街	he ping da jie	24
+和平广场	he ping guang chang	22
+化工学院	hua gong xue yuan	37
+黄河大街	huang he da jie	45
+机场	ji chang	41
+建工学院	jian gong xue yuan	36
+景星街	jing xing jie	13
+昆山路	kun shan lu	49
+联合路	lian he lu	54
+莲花街	lian hua jie	64
+辽大	liao da	39
+鲁美	lu mei	34
+民航大院	min hang da yuan	68
+明廉	ming lian	44
+南塔	nan ta	78
+宁山路	ning shan lu	51
+怒江街	nu jiang jie	1
+滂江街	pang jiang jie	63
+启工街	qi gong jie	7
+岐山路	qi shan lu	50
+齐贤街	qi xian jie	10
+轻工街	qing gong jie	4
+泉源	quan yuan	77
+三好街	san hao jie	32
+三经街	san jing jie	33
+沈大	shen da	38
+沈抚路	shen fu lu	59
+沈阳站	shen yang zhan	26
+胜利大街	sheng li da jie	25
+十三纬路	shi san wei lu	30
+十一纬路	shi yi wei lu	31
+所	suo	70
+塔湾	ta wan	43
+泰山路	tai shan lu	48
+太原街	tai yuan jie	3
+台子	tai zi	40
+铁西广场	tie xi guang chang	20
+卫工街	wei gong jie	8
+文安路	wen an lu	71
+文萃路	wen cui lu	72
+文化路	wen hua lu	74
+文艺路	wen yi lu	73
+西滨河路	xi bin he lu	65
+西塔	xi ta	2
+小西路	xiao xi lu	29
+兴工街	xing gong jie	19
+兴华街	xing hua jie	11
+兴顺街	xing shun jie	12
+循望街	xun wang jie	14
+一环	yi huan	79
+音乐学院	yin yue xue yuan	35
+应昌街	ying chang jie	16
+云峰街	yun feng jie	18
+肇工街	zhao gong jie	6
+重工街	zhong gong jie	5
+中华路	zhong hua lu	27
+中山广场	zhong shan guang chang	23
+中山路	zhong shan lu	28
+珠林桥	zhu lin qiao	58

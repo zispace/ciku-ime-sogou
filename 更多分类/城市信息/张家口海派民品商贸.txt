@@ -1,0 +1,58 @@
+# 词库名称: 张家口海派民品商贸
+# 词库分类: 单位机构名
+# 词库描述: 张家口海派民品商贸有限公司成立于2016年，是一家代理销售德国日化品牌的专业进出口公司。现为德国百乐民公司中国区总代理，旗下主打品牌“BLIK&quot;。公司的理念：倡导绿色生活，营造绿色厨房。企业远景：改变一个观念，健康几代人。让十四亿人用上低价优质环保的清洁用品。为改善环境污染，提高全民健康指数贡献一份力量。
+# 词条样例: 海派原装进口、海派民品德国进口、海派进出口、海派民品代理、海派民品商贸
+# 解析词数: 51
+# 解析异常: 0
+
+百力克	bai li ke	37
+百力克玻璃清洗剂	bai li ke bo li qing xi ji	32
+百力克餐具洗涤液	bai li ke can ju xi di ye	33
+百力克超浓缩洗涤液	bai li ke chao nong suo xi di ye	21
+百力克厨房用清洗剂	bai li ke chu fang yong qing xi ji	29
+百力克厨房专用	bai li ke chu fang zhuan yong	27
+百力克代理	bai li ke dai li	35
+百力克多功能清洗液	bai li ke duo gong neng qing xi ye	24
+百力克果蔬洗涤液	bai li ke guo shu xi di ye	34
+百力克马桶香块	bai li ke ma tong xiang kuai	25
+百力克马桶专用	bai li ke ma tong zhuan yong	28
+百力克浓缩洗涤液	bai li ke nong suo xi di ye	23
+百力克卫浴清洗剂	bai li ke wei yu qing xi ji	30
+百力克洗洁精	bai li ke xi jie jing	22
+百力克洗手液	bai li ke xi shou ye	19
+百力克洗衣液	bai li ke xi yi ye	20
+百力克重油污清洗剂	bai li ke zhong you wu qing xi ji	31
+百力克重油污专用	bai li ke zhong you wu zhuan yong	26
+百力克总代理	bai li ke zong dai li	36
+玻璃清洗剂	bo li qing xi ji	14
+餐具洗涤液	can ju xi di ye	15
+超浓缩洗涤液	chao nong suo xi di ye	3
+厨房用清洗剂	chu fang yong qing xi ji	11
+厨房专用	chu fang zhuan yong	9
+代理	dai li	17
+多功能清洗液	duo gong neng qing xi ye	6
+果蔬洗涤液	guo shu xi di ye	16
+海派德国进口	hai pai de guo jin kou	39
+海派德国原装进口	hai pai de guo yuan zhuang jin kou	47
+海派公司	hai pai gong si	40
+海派进出口	hai pai jin chu kou	42
+海派民品代理	hai pai min pin dai li	44
+海派民品德国进口	hai pai min pin de guo jin kou	46
+海派民品官网	hai pai min pin guan wang	43
+海派民品商贸	hai pai min pin shang mao	45
+海派商贸	hai pai shang mao	41
+海派原装进口	hai pai yuan zhuang jin kou	38
+马桶香块	ma tong xiang kuai	7
+马桶专用	ma tong zhuan yong	10
+浓缩洗涤液	nong suo xi di ye	5
+卫浴清洗剂	wei yu qing xi ji	12
+洗洁精	xi jie jing	4
+洗手液	xi shou ye	1
+洗衣液	xi yi ye	2
+张家口海派民品	zhang jia kou hai pai min pin	48
+张家口海派民品代理	zhang jia kou hai pai min pin dai li	50
+张家口海派民品官网	zhang jia kou hai pai min pin guan wang	49
+张家口海派民品商贸	zhang jia kou hai pai min pin shang mao	51
+重油污清洗剂	zhong you wu qing xi ji	13
+重油污专用	zhong you wu zhuan yong	8
+总代理	zong dai li	18

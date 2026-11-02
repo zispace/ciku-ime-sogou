@@ -1,0 +1,95 @@
+# 词库名称: 台湾经济词库
+# 词库分类: 台湾
+# 词库描述: 台湾经济类词汇
+# 词条样例: 九项建设、十年经济建设计划、人头税、三大工程、中央银行
+# 解析词数: 88
+# 解析异常: 0
+
+鲍氏关系企业	bao shi guan xi qi ye	7
+币制改革	bi zhi gai ge	61
+出口扩张阶段	chu kou kuo zhang jie duan	57
+大同关系企业	da tong guan xi qi ye	76
+第二次进口代替阶段	di er ci jin kou dai ti jie duan	18
+第二阶段农地改革方案	di er jie duan nong di gai ge fang an	17
+第二期农地改革	di er qi nong di gai ge	15
+第二期四年经济建设计划	di er qi si nian jing ji jian she ji hua	16
+地籍总归户	di ji zong gui hu	46
+第六期四年经济建设计划	di liu qi si nian jing ji jian she ji hua	11
+第三期四年经济建设计划	di san qi si nian jing ji jian she ji hua	14
+第四期四年经济建设计划	di si qi si nian jing ji jian she ji hua	13
+第五期四年经济建设计划	di wu qi si nian jing ji jian she ji hua	12
+第一次进口代替阶段	di yi ci jin kou dai ti jie duan	21
+第一次土地改革	di yi ci tu di gai ge	22
+第一期农地改革	di yi qi nong di gai ge	19
+第一期四年经济建设计划	di yi qi si nian jing ji jian she ji hua	20
+东帝士关系企业	dong di shi guan xi qi ye	58
+东元电机关系企业	dong yuan dian ji guan xi qi ye	59
+肥料换谷制度	fei liao huan gu zhi du	27
+改善农业结构提高农民所得方案	gai shan nong ye jie gou ti gao nong min suo de fang an	34
+耕者有其田	geng zhe you qi tian	24
+公地放领	gong di fang ling	62
+公地放租	gong di fang zu	63
+关系企业	guan xi qi ye	45
+国泰关系企业	guo tai guan xi qi ye	30
+国泰信托关系企业	guo tai xin tuo guan xi qi ye	29
+基隆煤矿	ji long mei kuang	23
+集团企业	ji tuan qi ye	9
+加强基层建设提高农民所得方案	jia qiang ji ceng jian she ti gao nong min suo de fang an	47
+加速农村建设纲领	jia su nong cun jian she gang ling	49
+加速农村建设重要措施	jia su nong cun jian she zhong yao cuo shi	48
+进口代替阶段	jin kou dai ti jie duan	38
+经济自由化国际化制度化	jing ji zi you hua guo ji hua zhi du hua	26
+九项建设	jiu xiang jian she	88
+霖园关系企业	lin yuan guan xi qi ye	1
+六年经济建设计划	liu nian jing ji jian she ji hua	60
+满洲重工业康采恩	man zhou zhong gong ye kang cai en	3
+农地重划	nong di chong hua	39
+农业政策检讨纲要	nong ye zheng ce jian tao gang yao	40
+奇美关系企业	qi mei guan xi qi ye	31
+人头税	ren tou shui	81
+日本安田财阀	ri ben an tian cai fa	66
+日本大仓财阀	ri ben da cang cai fa	68
+日本古河财阀	ri ben gu he cai fa	67
+日本三井财阀	ri ben san jing cai fa	70
+日本三菱财阀	ri ben san ling cai fa	69
+日本殖民垄断资本	ri ben zhi min long duan zi ben	64
+日本住友财阀	ri ben zhu you cai fa	65
+三大工程	san da gong cheng	79
+三七五减租	san qi wu jian zu	80
+三阳工业关系企业	san yang gong ye guan xi qi ye	78
+设置高雄加工出口区	she zhi gao xiong jia gong chu kou qu	42
+设置加工出口区	she zhi jia gong chu kou qu	44
+设置楠梓加工出口区	she zhi nan zi jia gong chu kou qu	41
+设置台中加工出口区	she zhi tai zhong jia gong chu kou qu	43
+声宝关系企业	sheng bao guan xi qi ye	35
+十二项建设	shi er xiang jian she	86
+十六项建设计划	shi liu xiang jian she ji hua	83
+十年经济建设计划	shi nian jing ji jian she ji hua	82
+十三项建设计划	shi san xiang jian she ji hua	85
+十四项建设	shi si xiang jian she	84
+十项建设	shi xiang jian she	87
+台南纺织关系企业	tai nan fang zhi guan xi qi ye	55
+太平洋电缆关系企业	tai ping yang dian lan guan xi qi ye	74
+台塑关系企业	tai su guan xi qi ye	50
+台湾电力株式会社	tai wan dian li zhu shi hui she	53
+台湾始建铁路	tai wan shi jian tie lu	52
+台湾始建银行	tai wan shi jian yin hang	51
+台湾水泥关系企业	tai wan shui ni guan xi qi ye	54
+提高农民所得加强农村建设方案	ti gao nong min suo de jia qiang nong cun jian she fang an	10
+土地改革	tu di gai ge	77
+味全和泰关系企业	wei quan he tai guan xi qi ye	28
+稳定经济方案	wen ding jing ji fang an	2
+现阶段加强农村建设政策纲要	xian jie duan jia qiang nong cun jian she zheng ce gang yao	33
+现阶段农村建设纲领	xian jie duan nong cun jian she gang ling	32
+新光关系企业	xin guang guan xi qi ye	6
+新农业政策纲领	xin nong ye zheng ce gang ling	4
+新竹科学工业园区	xin zhu ke xue gong ye yuan qu	5
+义新关系企业	yi xin guan xi qi ye	75
+永丰余关系企业	yong feng yu guan xi qi ye	56
+裕隆汽车关系企业	yu long qi che guan xi qi ye	8
+远东关系企业	yuan dong guan xi qi ye	37
+远东贸易服务中心	yuan dong mao yi fu wu zhong xin	36
+赵氏关系企业	zhao shi guan xi qi ye	25
+中国力霸关系企业	zhong guo li ba guan xi qi ye	72
+中国信托关系企业	zhong guo xin tuo guan xi qi ye	71
+中央银行	zhong yang yin hang	73

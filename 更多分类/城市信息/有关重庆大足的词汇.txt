@@ -1,0 +1,69 @@
+# 词库名称: 有关重庆大足的词汇
+# 词库分类: 重庆
+# 词库描述: 全是有关大足的词语，希望能给喜欢使用搜狗的朋友点点帮助！
+# 词条样例: 双河、跃进煤矿、石马、北山、小佛湾、多宝塔
+# 解析词数: 62
+# 解析异常: 0
+
+宝顶	bao ding	48
+宝山	bao shan	55
+宝兴	bao xing	30
+北山	bei shan	47
+大宝	da bao	29
+大足二中	da zu er zhong	24
+大足三中	da zu san zhong	23
+大足石刻	da zu shi ke	49
+大足一中	da zu yi zhong	25
+大足中学	da zu zhong xue	26
+登云	deng yun	14
+登云机场	deng yun ji chang	13
+滴水	di shui	9
+多宝	duo bao	56
+多宝塔	duo bao ta	44
+二组	er zu	5
+佛湾	fo wan	46
+高坑	gao keng	39
+高坪	gao ping	40
+高升	gao sheng	12
+化龙	hua long	35
+化龙水库	hua long shui ku	33
+季家	ji jia	42
+金山	jin shan	28
+老君	lao jun	10
+六组	liu zu	1
+龙岗	long gang	62
+龙石	long shi	58
+龙水	long shui	59
+龙水西湖	long shui xi hu	53
+妙高寺	miao gao si	16
+三驱	san qu	43
+三组	san zu	4
+上游水库	shang you shui ku	34
+石马	shi ma	51
+石马教堂	shi ma jiao tang	52
+石门山	shi men shan	18
+拾万	shi wan	50
+石篆山	shi zhuan shan	17
+双河	shuang he	57
+双桥	shuang qiao	19
+四组	si zu	3
+桫椤林	suo luo lin	37
+棠香	tang xiang	61
+天山	tian shan	11
+铁山	tie shan	60
+铁山坪	tie shan ping	15
+铁山中学	tie shan zhong xue	22
+土门	tu men	7
+王家大院子	wang jia da yuan zi	21
+五马归槽	wu ma gui cao	36
+五组	wu zu	2
+西北水库	xi bei shui ku	32
+西山森林公园	xi shan sen lin gong yuan	38
+小佛湾	xiao fo wan	45
+一组	yi zu	6
+雍溪	yong xi	31
+邮亭	you ting	20
+跃进煤矿	yue jin mei kuang	54
+中敖	zhong ao	41
+珠溪	zhu xi	27
+自力	zi li	8

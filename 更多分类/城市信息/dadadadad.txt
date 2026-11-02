@@ -1,0 +1,296 @@
+# 词库名称: dadadadad
+# 词库分类: 广东
+# 词库描述: ddddddd
+# 词条样例: 佢哋、冇晒、唔係、锡锡、睬你都傻、唔睬你
+# 解析词数: 289
+# 解析异常: 0
+
+吖嘛	a ma	128
+阿吱阿咗	a zhi a zuo	159
+嗌交	ai jiao	219
+巴闭	ba bi	217
+八卦	ba gua	63
+巴喳	ba zha	64
+白撞	bai zhuang	139
+帮衬	bang chen	205
+磅水	bang shui	59
+爆大锅	bao da guo	201
+爆晒棚	bao shai peng	197
+煲粥	bao zhou	84
+俾返	bi fan	148
+鼻哥	bi ge	61
+鼻哥竉	bi ge long	60
+弊家伙	bi jia huo	62
+俾人坤	bi ren kun	42
+边度	bian du	243
+边个话架	bian ge hua jia	1
+边有啊	bian you a	99
+睬你都傻	cai ni dou sha	272
+嘈交	cao jiao	218
+嘈冤巴闭	cao yuan ba bi	216
+茶煲	cha bao	85
+潮爆	chao bao	65
+潮人	chao ren	66
+朝早	chao zao	48
+扯猫尾	che mao wei	88
+衬到绝	chen dao jue	122
+痴孖筋	chi ma jin	86
+痴閪线	chi se xian	7
+痴线	chi xian	87
+冲凉	chong liang	54
+穿窿	chuan long	132
+吹水	chui shui	57
+吹水唔抹嘴	chui shui wu mo zui	56
+蠢到死	chun dao si	111
+大锅	da guo	160
+打喊露	da han lu	52
+打交	da jiao	53
+大佬	da lao	229
+打冷震	da leng zhen	51
+大肶	da pi	30
+打牙较	da ya jiao	5
+氹氹转	dang dang zhuan	47
+氹人	dang ren	273
+到咗未	dao zuo wei	247
+得啖笑	de dan xiao	190
+得唔得	de wu de	191
+得唔得架	de wu de jia	2
+得闲	de xian	237
+等埋	deng mai	212
+等埋我	deng mai wo	10
+等唔切	deng wu qie	104
+等阵	deng zhen	83
+第日	di ri	49
+睇唔出	di wu chu	144
+点解	dian jie	150
+点算	dian suan	149
+点知	dian zhi	137
+爹哋	die di	18
+疊埋心水	die mai xin shui	46
+喋晒糖咁款	die shai tang gan kuan	169
+顶肺	ding fei	215
+定过抬油	ding guo tai you	78
+顶你个肺	ding ni ge fei	278
+顶唔顺	ding wu shun	45
+顶嘴	ding zui	55
+钉咗	ding zuo	25
+丢架	diu jia	44
+都係咁	dou xi gan	143
+呃人	e ren	275
+奀妹	en mei	28
+奀挑鬼命	en tiao gui ming	27
+二打六	er da liu	170
+二五仔	er wu zai	23
+发烂咋	fa lan za	222
+发生咩事	fa sheng mie shi	136
+返到嚟	fan dao li	124
+返到未	fan dao wei	251
+反骨仔	fan gu zi	22
+返嚟啦	fan li la	267
+返屋企	fan wu qi	268
+方死冇人知	fang si mao ren zhi	94
+狒狒哋	fei fei di	33
+肥佬	fei lao	37
+粉肠	fen chang	246
+瞓覺	fen jiao	3
+瞓觉	fen jue	164
+呷醋	ga cu	168
+咁点算	gan dian suan	151
+咁都得	gan dou dei	263
+咁啱	gan yan	142
+咁滞	gan zhi	261
+搞错	gao cuo	208
+搞掂	gao dian	207
+搞乜啊	gao mie a	110
+嗰个	ge ge	252
+个脑生喺屎忽度	ge nao sheng xi shi hu du	112
+隔夜粥	ge ye zhou	231
+梗係	geng xi	102
+孤寒	gu han	258
+掛住	gua zhu	126
+果度	guo du	282
+憨居	han ju	120
+好便	hao bian	182
+好攰	hao gui	274
+好味	hao wei	173
+核突	he tu	199
+话晒	hua shai	177
+话时话	hua shi hua	185
+黄朝白晏	huang chao bai yan	166
+鸡咁脚	ji gan jiao	224
+鸡肶	ji pi	29
+家姐	jia jie	20
+架喇	jia la	172
+讲咩	jiang mie	152
+讲咩啊	jiang mie a	266
+冚家产	kan jia chan	39
+坤人	kun ren	223
+楋手唔成势	la shou wu cheng shi	89
+老细	lao xi	230
+叻唔切	le wu qie	50
+冷衫	leng shan	108
+理得佢	li de qu	100
+嚟讲	li jiang	174
+嚟啦	li la	248
+碌葛	lu ge	255
+落答	luo da	41
+箩底橙	luo di cheng	232
+落嚟	luo li	43
+箩柚	luo you	121
+麻麻哋	ma ma di	220
+妈咪	ma mi	19
+埋冷	mai leng	40
+卖剩蔗	mai sheng zhe	233
+冇得倾	mao de qing	184
+冇得弹	mao de tan	189
+冇计	mao ji	238
+茂里	mao li	254
+冇嚟正经	mao li zheng jing	13
+冇钱	mao qian	134
+冇晒	mao shai	284
+冇事	mao shi	107
+冇问题	mao wen ti	195
+冇嘢	mao ye	285
+蒙查查	meng cha cha	118
+掹掹緊	meng meng jin	36
+懵盛盛	meng sheng sheng	119
+咪住	mi zhu	214
+面珠趸	mian zhu dun	158
+乜都得	mie dou dei	264
+咩事	mie shi	210
+咩嘢	mie ye	209
+木嘴	mu zui	256
+呢啲	ne di	106
+呢度	ne du	283
+你哋	ni di	288
+你好嘢	ni hao ye	188
+你话事	ni hua shi	234
+你老屎	ni lao shi	260
+你想点就点	ni xiang dian jiu dian	15
+唸唸	nian nian	175
+唸嘢	nian ye	176
+嬲到爆	niao dao bao	202
+扑街	pu jie	67
+蒲头	pu tou	130
+企理	qi li	114
+千祈唔好	qian qi wu hao	181
+悭钱	qian qian	145
+倾计	qing ji	239
+穷到出汁	qiong dao chu zhi	95
+穷到窿	qiong dao long	133
+求祈	qiu qi	180
+佢哋	qu di	287
+忍唔住	ren wu zhu	105
+塞紧车	sai jin che	12
+傻更更	sha geng geng	245
+傻佬	sha lao	113
+傻閪痴痴	sha se chi chi	6
+晒冷	shai leng	109
+捨得	she de	125
+神神哋	shen shen di	244
+事但	shi dan	179
+识得	shi de	194
+食得啦	shi de la	81
+蚀底	shi di	155
+食饭	shi fan	250
+屎忽	shi hu	200
+屎忽鬼	shi hu gui	38
+屎溃	shi kui	259
+使乜	shi mie	138
+食咩啊	shi mie a	68
+使人唔使本	shi ren wu shi ben	4
+食死猫	shi si mao	73
+食碗面反碗底	shi wan mian fan wan di	24
+食唔落	shi wu luo	196
+识唔使	shi wu shi	192
+使唔使	shi wu shi	226
+湿滞	shi zhi	71
+识做	shi zuo	171
+食咗饭未啊	shi zuo fan wei a	249
+收嗲	shou dia	203
+手紧	shou jin	96
+收皮	shou pi	204
+闩门	shuan men	58
+死牛一边颈	si niu yi bian jing	98
+死蛇烂鳝	si she lan shan	80
+缩骨	suo gu	257
+索油	suo you	35
+踢晒脚	ti shai jiao	225
+听日	ting ri	240
+同埋	tong mai	101
+偷呃拐骗	tou e guai pian	79
+玩嘢	wan ye	131
+未得住	wei de zhu	213
+未返到	wei fan dao	9
+未有咁快住	wei you gan kuai zhu	90
+搵工	wen gong	262
+搵钱	wen qian	146
+搵人	wen ren	116
+瘟瘟噔噔	wen wen deng deng	117
+搵嘢	wen ye	115
+我哋	wo di	289
+唔睬你	wu cai ni	271
+唔得闲	wu de xian	236
+唔愤气	wu fen qi	167
+唔识	wu shi	193
+唔使	wu shi	227
+唔係	wu xi	281
+唔係掛	wu xi gua	127
+唔信	wu xin	178
+唔啱	wu yan	270
+唔啱数	wu yan shu	183
+唔知想点	wu zhi xiang dian	16
+唔钟意	wu zhong yi	17
+喺边啊	xi bian a	279
+噏得就噏	xi de jiu xi	276
+喺度	xi du	280
+戏飞	xi fei	31
+细佬	xi lao	228
+细妹	xi mei	21
+係咪	xi mi	211
+锡锡	xi xi	277
+闲闲哋	xian xian di	123
+咸鱼翻身	xian yu fan shen	26
+泄埋	xie mai	157
+泄晒	xie shai	156
+行差搭错	xing cha da cuo	14
+型到跌渣	xing dao die zha	34
+行得未啊	xing de wei a	206
+行街	xing jie	235
+墟冚	xu kan	77
+寻日	xun ri	242
+寻晚	xun wan	241
+牙烟	ya yan	74
+眼瞓	yan fen	161
+啱瞓醒	yan fen xing	162
+啱晒	yan shai	147
+啱先	yan xian	129
+啱啱	yan yan	269
+晏骤	yan zhou	165
+一啲啲	yi di di	253
+一旧云	yi jiu yun	135
+一身蚁	yi shen yi	72
+意头	yi tou	75
+饮到汤	yin dao tang	32
+硬颈	ying jing	97
+有冇	you mao	286
+有冇搞错	you mao gao cuo	187
+有排	you pai	91
+又係喔	you xi wo	186
+预埋你果份	yu mai ni guo fen	11
+运桔	yun ju	140
+运滞	yun zhi	69
+咋嘛	za ma	221
+早抖	zao dou	163
+揸拿	zha na	93
+揸住	zha zhu	92
+盏鬼	zhan gui	198
+着数	zhao shu	154
+着草	zhe cao	76
+争咁远	zheng gan yuan	8
+仲有	zhong you	103
+周身唔聚财	zhou shen wu ju cai	70
+煮饭	zhu fan	82
+撞到正	zhuang dao zheng	141
+走佬	zou lao	153
+做紧咩	zuo jin mie	265

@@ -1,0 +1,109 @@
+# 词库名称: 徐州医学院（徐医）
+# 词库分类: 单位机构名
+# 词库描述: 本校学生 常用词汇 。常见 “徐医 ”都不能连续打出，说明 该词库有必要。记录 我们的点点滴滴。
+# 词条样例: 徐医、一食堂、留学生食堂、培训食堂、一食堂三楼、学工处
+# 解析词数: 102
+# 解析异常: 0
+
+巴基斯坦留学生	ba ji si tan liu xue sheng	86
+八楼	ba lou	25
+八楼晒被子	ba lou shai bei zi	24
+本科专业	ben ke zhuan ye	37
+产护	chan hu	47
+成人教育学院	cheng ren jiao yu xue yuan	39
+电信营业厅	dian xin ying ye ting	68
+电子阅览室	dian zi yue lan shi	6
+二楼小炒	er lou xiao chao	92
+二食堂	er shi tang	98
+二食堂二楼	er shi tang er lou	94
+方圆超市	fang yuan chao shi	72
+附属医院	fu shu yi yuan	38
+公共卫生学系	gong gong wei sheng xue xi	52
+工行取款机	gong hang qu kuan ji	62
+公卫	gong wei	51
+国际护士节	guo ji hu shi jie	35
+护理	hu li	48
+护理学系	hu li xue xi	49
+基础医学部	ji chu yi xue bu	44
+检查卫生	jian cha wei sheng	79
+建行取款机	jian hang qu kuan ji	63
+开水房	kai shui fang	74
+考研	kao yan	16
+口渴了	kou ke le	31
+联动营业厅	lian dong ying ye ting	65
+联通	lian tong	66
+临床	lin chuang	60
+临床学院	lin chuang xue yuan	40
+临床医学系	lin chuang yi xue xi	61
+临药	lin yao	53
+留学生食堂	liu xue sheng shi tang	96
+楼下打水	lou xia da shui	73
+楼下洗衣机	lou xia xi yi ji	76
+楼下移动	lou xia yi dong	71
+麻护	ma hu	46
+麻醉	ma zui	58
+麻醉学系	ma zui xue xi	59
+男生宿舍	nan sheng su she	81
+农行取款机	nong hang qu kuan ji	64
+暖气	nuan qi	77
+暖气费	nuan qi fei	18
+女生宿舍	nv sheng su she	80
+培训食堂	pei xun shi tang	95
+漂亮宝贝	piao liang bao bei	15
+三号楼	san hao lou	30
+三号楼男生宿舍	san hao lou nan sheng su she	29
+三食堂	san shi tang	97
+晒被子	shai bei zi	23
+社会科学部	she hui ke xue bu	43
+深水部	shen shui bu	32
+生工	sheng gong	56
+十号楼	shi hao lou	28
+十号楼楼下	shi hao lou lou xia	26
+十号楼女生宿舍	shi hao lou nv sheng su she	27
+宿舍	su she	82
+宿舍检查卫生	su she jian cha wei sheng	21
+体育部	ti yu bu	41
+天翼	tian yi	67
+图书馆	tu shu guan	11
+图书馆二楼	tu shu guan er lou	9
+图书馆管理员	tu shu guan guan li yuan	2
+图书馆里面走廊	tu shu guan li mian zou lang	3
+图书馆三楼	tu shu guan san lou	8
+图书馆四楼	tu shu guan si lou	7
+图书馆一楼	tu shu guan yi lou	10
+图书馆一楼自修室	tu shu guan yi lou zi xiu shi	4
+五楼考研教室	wu lou kao yan jiao shi	17
+洗澡房	xi zao fang	75
+新疆学生生	xin jiang xue sheng sheng	84
+星期五检查卫生	xing qi wu jian cha wei sheng	78
+徐医	xu yi	100
+徐州	xu zhou	102
+徐州医学院	xu zhou yi xue yuan	101
+学工处	xue gong chu	87
+学工处处长	xue gong chu chu zhang	36
+学生服务部	xue sheng fu wu bu	14
+学校网吧	xue xiao wang ba	5
+研究生	yan jiu sheng	34
+研究生部	yan jiu sheng bu	42
+研究生学院	yan jiu sheng xue yuan	33
+药舞扬威	yao wu yang wei	20
+药学	yao xue	54
+药学系	yao xue xi	55
+移动	yi dong	70
+移动营业厅	yi dong ying ye ting	69
+一楼洗衣机	yi lou xi yi ji	22
+一食堂	yi shi tang	99
+一食堂二楼	yi shi tang er lou	93
+一食堂三楼	yi shi tang san lou	91
+医学影像学系	yi xue ying xiang xue xi	57
+印度留学生	yin du liu xue sheng	85
+影像阅览室	ying xiang yue lan shi	1
+营养	ying yang	50
+占座	zhan zuo	83
+主二	zhu er	88
+助护	zhu hu	45
+主楼	zhu lou	90
+主一	zhu yi	89
+自修室	zi xiu shi	13
+自修室情侣	zi xiu shi qing lv	12
+醉馨园	zui xin yuan	19

@@ -1,0 +1,78 @@
+# 词库名称: 湖口话
+# 词库分类: 江西
+# 词库描述: 汇聚60多个湖口话方言。
+# 词条样例: 好洒得、气各嘿、笑化夺尸、嘎婆、嘎公
+# 解析词数: 71
+# 解析异常: 0
+
+鼻屎搭侬	bi shi da nong	12
+变鬼的	bian gui de	25
+啵兰门	bo lan men	9
+不晓得阳各三上的事	bu xiao de yang ge san shang de shi	13
+错不带嗯屋里前世的娘	cuo bu dai en wu li qian shi de niang	1
+错不呆前世的瘟娘	cuo bu dai qian shi de wen niang	39
+答倒夺	da dao duo	54
+打忙捶的	da mang chui de	21
+到哪里弃咯	dao na li qi ge	62
+嗲嗲	dia dia	70
+嗯妈	en ma	71
+发瘟的	fa wen de	23
+嘎得哈里打	ga de ha li da	14
+嘎公	ga gong	69
+嘎婆	ga po	68
+狗错嘀	gou cuo di	42
+谷罗	gu luo	11
+掴头捉痒	guai tou zhuo yang	36
+鬼打的	gui da de	24
+锅兜	guo dou	10
+哈谷爬的	ha gu pa de	5
+还好卟咯	hai hao bu ge	64
+好洒得	hao sa de	56
+化泡得	hua pao de	41
+进来坐哈得咯	jin lai zuo ha de ge	61
+绝兜	jue dou	16
+绝兜的	jue dou de	22
+夸神经	kua shen jing	46
+捆门板的	kun men ban de	32
+辣理壳得	la li ke de	20
+佬弟	lao di	67
+嘛呢	ma ne	65
+埋瘪了坟	mai bie le fen	40
+忙垂	mang chui	8
+冒有	mao you	45
+冒有改	mao you gai	44
+迷得	mi de	66
+喃得墙尚撞死弃	nan de qiang shang zhuang si qi	27
+爬锄	pa chu	6
+气各嘿	qi ge hei	55
+恰老鼠药的	qia lao shu yao de	33
+恰么咯	qia me ge	63
+恰弃死的	qia qi si de	35
+恰冤枉的	qia yuan wang de	34
+上山的	shang shan de	18
+伸懒筋得	shen lan jin de	57
+死得阴间里弃了	si de yin jian li qi le	15
+孙端得格说	sun duan de ge shuo	43
+挖锄	wa chu	7
+我服了你的花腊梅	wo fu le ni de hua la mei	47
+我服了你的花邹	wo fu le ni de hua zou	48
+我服了你的邹	wo fu le ni de zou	49
+笑得各窜	xiao de ge cuan	52
+笑得各战	xiao de ge zhan	51
+笑得眼流水得趟	xiao de yan liu shui de tang	50
+笑化夺尸	xiao hua duo shi	53
+笑化了尸	xiao hua le shi	2
+呀嘎啦	ya ga la	4
+呀嘎嘞	ya ga lei	3
+一巴掌打的嗯不认得我	yi ba zhang da de en bu ren de wo	30
+一巴掌打得嗯各转	yi ba zhang da de en ge zhuan	29
+一巴掌呼得弃	yi ba zhang hu de qi	31
+一扁担摸死嗯弃	yi bian dan mo si en qi	37
+一脚凳巴是一下	yi jiao deng ba shi yi xia	38
+一脚兜得三里该弃	yi jiao dou de san li gai qi	28
+圆骨头捶成扁骨头	yuan gu tou chui cheng bian gu tou	26
+栽喝捆	zai he kun	59
+中得各窜	zhong dei ge cuan	58
+中喝捆	zhong he kun	60
+钻土的	zuan tu de	19
+做绝了	zuo jue le	17

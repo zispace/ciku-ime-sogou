@@ -1,0 +1,151 @@
+# 词库名称: 云阳地名
+# 词库分类: 行政区划地名
+# 词库描述: 云阳城区内部分道路社区以及乡镇名称。 时间有限，难免有疏忽，如果您有更多的提议请联系我。QQ：82311040 MSN：xiong1988@msn.com
+# 词条样例: 富正商贸城、四大家、万步梯、张家坝、杏花路、云万路
+# 解析词数: 144
+# 解析异常: 0
+
+八号路	ba hao lu	110
+巴阳镇	ba yang zhen	65
+白龙乡	bai long xiang	41
+柏杨湾	bai yang wan	132
+宝坪镇	bao ping zhen	82
+宝塔乡	bao ta xiang	50
+碧榕路	bi rong lu	112
+滨江花园	bin jiang hua yuan	95
+滨江路	bin jiang lu	114
+长洪镇	chang hong zhen	54
+长滩河	chang tan he	15
+长滩河风景区	chang tan he feng jing qu	18
+大安洞	da an dong	17
+大雁路	da yan lu	102
+大阳乡	da yang xiang	67
+硐村乡	dong cun xiang	51
+洞鹿乡	dong lu xiang	71
+洞溪坝	dong xi ba	8
+帆水乡	fan shui xiang	46
+凤鸣镇	feng ming zhen	84
+凤桥乡	feng qiao xiang	47
+富家乡	fu jia xiang	36
+富正商贸城	fu zheng shang mao cheng	135
+高阳坝	gao yang ba	10
+高阳镇	gao yang zhen	61
+故陵镇	gu ling zhen	77
+关坪路	guan ping lu	124
+关市镇	guan shi zhen	52
+桂花路	gui hua lu	107
+黑市乡	hei shi xiang	6
+红狮镇	hong shi zhen	73
+后叶乡	hou ye xiang	63
+黄金包	huang jin bao	134
+黄金包市场	huang jin bao shi chang	21
+黄石镇	huang shi zhen	88
+激汤溪	ji tang xi	13
+建全乡	jian quan xiang	43
+江口镇	jiang kou zhen	89
+九龙乡	jiu long xiang	38
+丽江锦苑	li jiang jin yuan	94
+里市乡	li shi xiang	48
+莲花市场	lian hua shi chang	136
+莲花乡	lian hua xiang	39
+两江广场	liang jiang guang chang	141
+六号路	liu hao lu	109
+龙洞乡	long dong xiang	72
+龙缸龙洞	long gang long dong	97
+龙脊石	long ji shi	96
+龙角镇	long jiao zhen	83
+龙塘乡	long tang xiang	40
+路阳坝	lu yang ba	11
+路阳镇	lu yang zhen	64
+毛坝乡	mao ba xiang	85
+明德广场	ming de guang chang	138
+明德路	ming de lu	116
+磨刀溪河	mo dao xi he	12
+磨岭路	mo ling lu	120
+磨盘寨	mo pan zhai	101
+磨子岭	mo zi ling	133
+木古坝	mu gu ba	7
+南溪镇	nan xi zhen	70
+泥溪乡	ni xi xiang	81
+农坝镇	nong ba zhen	62
+磐石城	pan shi cheng	100
+盘石镇	pan shi zhen	55
+彭溪	peng xi	16
+澎溪路	peng xi lu	122
+票草乡	piao cao xiang	80
+普安乡	pu an xiang	75
+栖霞乡	qi xia xiang	86
+千丘乡	qian qiu xiang	32
+青龙路	qing long lu	111
+青龙嘴	qing long zui	99
+青山乡	qing shan xiang	37
+清水乡	qing shui xiang	78
+渠马镇	qu ma zhen	60
+群益广场	qun yi guang chang	140
+人和镇	ren he zhen	90
+瑞兰斋	rui lan zhai	3
+三合路	san he lu	113
+三镇合一	san zhen he yi	143
+桑坪镇	sang ping zhen	68
+沙市镇	sha shi zhen	59
+上坝乡	shang ba xiang	57
+上环路	shang huan lu	117
+盛堡镇	sheng bao zhen	53
+石门乡	shi men xiang	66
+双江镇	shuang jiang zhen	93
+双水乡	shuang shui xiang	42
+双土镇	shuang tu zhen	69
+水口乡	shui kou xiang	87
+水库路	shui ku lu	108
+水磨乡	shui mo xiang	49
+顺通路	shun tong lu	123
+四大家	si da jia	144
+四方井	si fang jing	142
+塔棚乡	ta peng xiang	34
+汤溪河	tang xi he	14
+体育场路	ti yu chang lu	121
+团坝乡	tuan ba xiang	33
+外朗乡	wai lang xiang	30
+外滩大道	wai tan da dao	105
+外滩广场	wai tan guang chang	139
+万步梯	wan bu ti	129
+万溪公路	wan xi gong lu	27
+王大汉	wang da han	2
+文龙乡	wen long xiang	45
+五同路	wu tong lu	118
+下岩寺	xia yan si	19
+相东精制粉丝	xiang dong jing zhi fen si	5
+相思茶	xiang si cha	1
+向阳乡	xiang yang xiang	44
+新津乡	xin jin xiang	76
+新阳乡	xin yang xiang	35
+杏花路	xing hua lu	127
+兴盛路	xing sheng lu	126
+兴旺路	xing wang lu	103
+薛家沟	xue jia gou	130
+堰坪乡	yan ping xiang	74
+养鹿乡	yang lu xiang	56
+耀灵乡	yao ling xiang	79
+移民大道	yi min da dao	119
+银海市场	yin hai shi chang	137
+鱼泉镇	yu quan zhen	58
+渔塘坝	yu tang ba	9
+院庄乡	yuan zhuang xiang	31
+云安镇	yun an zhen	91
+云奉公路	yun feng gong lu	26
+云峰乡	yun feng xiang	29
+云江大道	yun jiang da dao	106
+云江公路	yun jiang gong lu	28
+云利公路	yun li gong lu	23
+云万北路	yun wan bei lu	24
+云万高速	yun wan gao su	22
+云万路	yun wan lu	128
+云万南路	yun wan nan lu	25
+云阳桃片糕	yun yang tao pian gao	4
+云阳镇	yun yang zhen	92
+展黄路	zhan huang lu	125
+展龙垭	zhan long ya	104
+张飞庙	zhang fei miao	98
+张恒侯庙	zhang heng hou miao	20
+张家坝	zhang jia ba	131
+中环路	zhong huan lu	115

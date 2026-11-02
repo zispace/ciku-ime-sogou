@@ -1,0 +1,63 @@
+# 词库名称: 常熟方言
+# 词库分类: 江苏
+# 词库描述: 假撮摸卵 较惯 真当 啥银 了浪 贼嫩 毋么 奈末好 今朝 言氏 邋遢一记 吃生活面孔 夯拨郎当 一塌刮子 交关 啊乌乱 老活生
+# 词条样例: 邋遢一记、假撮摸卵、较惯、吃生活面孔
+# 解析词数: 56
+# 解析异常: 0
+
+啊乌乱	a wu luan	41
+奥糟	ao zao	30
+变宁身	bian ning shen	2
+扁头	bian tou	6
+变西	bian xi	3
+拆家牌	chai jia pai	28
+吃生活面孔	chi sheng huo mian kong	45
+冲头	chong tou	23
+搓刻	cuo ke	18
+的粒滚圆	de li gun yuan	21
+发寒热	fa han re	36
+杠杜	gang du	12
+拐翻	guai fan	15
+夯拨郎当	hang bo lang dang	44
+活僧	huo seng	5
+活雪	huo xue	4
+假撮摸卵	jia cuo mo luan	56
+家主婆	jia zhu po	9
+较惯	jiao guan	55
+交关	jiao guan	42
+结棍	jie gun	34
+今朝	jin zhao	48
+拷萨嫩	kao sa nen	25
+蜡蜡黄	la la huang	33
+拉咧	la lie	17
+邋遢一记	la ta yi ji	46
+老活生	lao huo sheng	40
+了浪	le lang	52
+里格	li ge	1
+奈么卵	nai me luan	19
+奈末好	nai mo hao	49
+皮头	pi tou	27
+劈托	pi tuo	13
+七猪八牛	qi zhu ba niu	39
+三排两开	san pai liang kai	14
+啥银	sha yin	53
+坍板	tan ban	24
+唐娘娘	tang niang niang	38
+窝里	wo li	16
+毋么	wu me	50
+瞎七搭八	xia qi da ba	35
+小干	xiao gan	37
+小官人	xiao guan ren	10
+小活僧	xiao huo seng	11
+小牌位	xiao pai wei	26
+小竖子	xiao shu zi	8
+小西娘	xiao xi niang	7
+宣宣红	xuan xuan hong	32
+血淋带滴	xue lin dai di	20
+雪雪白	xue xue bai	31
+言氏	yan shi	47
+一塌刮子	yi ta gua zi	43
+贼嫩	zei nen	51
+真当	zhen dang	54
+钟生	zhong sheng	29
+戆图	zhuang tu	22

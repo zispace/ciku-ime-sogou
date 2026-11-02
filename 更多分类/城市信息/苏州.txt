@@ -1,0 +1,71 @@
+# 词库名称: 苏州
+# 词库分类: 江苏
+# 词库描述: 和苏州相关的词汇：地名，路名，景点，典故，特产，方言等。。
+# 词条样例: 屑屑嗦嗦、出趟、肚肠骨啊痒哉、猪噜噜、投五投六、盐鼻头出蛆
+# 解析词数: 64
+# 解析异常: 0
+
+车坊	che fang	48
+东安	dong an	25
+独墅湖	du shu hu	46
+二郎巷	er lang xiang	60
+凤凰街	feng huang jie	14
+葑门	feng men	15
+干将路	gan jiang lu	56
+高教区	gao jiao qu	47
+观前街	guan qian jie	64
+横山	heng shan	5
+横塘	heng tang	4
+湖滨大道	hu bin da dao	20
+虎丘	hu qiu	62
+机场路	ji chang lu	43
+江星路	jiang xing lu	1
+金鸡湖	jin ji hu	45
+景德路	jing de lu	40
+跨塘	kua tang	50
+乐桥	le qiao	11
+李公堤	li gong di	19
+联丰广场	lian feng guang chang	29
+莲花新村	lian hua xin cun	31
+莲花学校	lian hua xue xiao	32
+莲香新村	lian xiang xin cun	30
+良浦	liang pu	21
+临顿路	lin dun lu	57
+邻里中心	lin li zhong xin	27
+留园	liu yuan	8
+娄葑	lou feng	49
+摩漫城	mo man cheng	12
+莫邪路	mo ye lu	55
+清塘路	qing tang lu	2
+人民路	ren min lu	41
+胜浦	sheng pu	51
+石港	shi gang	23
+石路	shi lu	7
+十全街	shi quan jie	61
+狮山路	shi shan lu	38
+十梓街	shi zi jie	58
+双塔	shuang ta	10
+司前街	si qian jie	3
+苏嘉杭高速	su jia hang gao su	42
+苏州乐园	su zhou le yuan	39
+塔园路	ta yuan lu	6
+天平学院	tian ping xue yuan	35
+唯亭	wei ting	52
+文星广场	wen xing guang chang	34
+西泾	xi jing	24
+西园	xi yuan	9
+现代大道	xian dai da dao	28
+相城区	xiang cheng qu	54
+小日晖桥	xiao ri hui qiao	37
+斜塘	xie tang	53
+新城大厦	xin cheng da sha	26
+馨都广场	xin dou guang chang	16
+星湖街	xing hu jie	17
+玄妙观	xuan miao guan	63
+阳澄湖	yang cheng hu	44
+友通数码港	you tong shu ma gang	13
+园区三中	yuan qu san zhong	33
+圆融	yuan rong	18
+周巷	zhou xiang	22
+竹辉路	zhu hui lu	59
+竹园路	zhu yuan lu	36

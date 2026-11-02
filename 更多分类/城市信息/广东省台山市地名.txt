@@ -1,0 +1,104 @@
+# 词库名称: 广东省台山市地名
+# 词库分类: 广东
+# 词库描述: 爱我家乡，所以就写了
+# 词条样例: 北陡、都伏、都伏镇、赤溪镇
+# 解析词数: 97
+# 解析异常: 0
+
+白沙	bai sha	70
+白沙镇	bai sha zhen	69
+白石	bai shi	14
+宝兴圩	bao xing wei	49
+北陡	bei dou	83
+北陡镇	bei dou zhen	82
+赤溪	chi xi	91
+赤溪镇	chi xi zhen	90
+冲蒌	chong lou	89
+冲蒌镇	chong lou zhen	88
+川岛	chuan dao	80
+川山群岛	chuan shan qun dao	35
+大边山	da bian shan	15
+大江	da jiang	78
+大江镇	da jiang zhen	77
+大浪角	da lang jiao	32
+大岭	da ling	50
+大隆洞林场	da long dong lin chang	29
+东山	dong shan	74
+东山镇	dong shan zhen	73
+东头	dong tou	54
+都伏	dou fu	95
+都伏镇	dou fu zhen	94
+都伏中学	dou fu zhong xue	8
+斗山	dou shan	97
+斗山镇	dou shan zhen	96
+独冈	du gang	46
+渡头圩	du tou wei	48
+端芬	duan fen	72
+端芬镇	duan fen zhen	71
+丰江	feng jiang	27
+福场	fu chang	25
+附城镇	fu cheng zhen	92
+浮石	fu shi	64
+更开中学	geng kai zhong xue	2
+公益	gong yi	55
+广海	guang hai	87
+广海镇	guang hai zhen	86
+海宴	hai yan	85
+海宴华侨临场	hai yan hua qiao lin chang	31
+海宴镇	hai yan zhen	84
+河溪	he xi	26
+黑沙湾	hei sha wan	79
+横塘圩	heng tang wei	11
+红岭林木种子园	hong ling lin mu zhong zi yuan	42
+金星	jin xing	24
+井面潭	jing mian tan	43
+肯堂	ken tang	47
+联安圩	lian an wei	22
+凉帽顶	liang mao ding	28
+凌云古塔	ling yun gu ta	5
+庙湾角	miao wan jiao	36
+那扶	na fu	39
+那扶镇	na fu zhen	38
+那金圩	na jin wei	41
+那琴圩	na qin wei	16
+培英中学	pei ying zhong xue	7
+鹏权中学	peng quan zhong xue	10
+桥头	qiao tou	53
+桥中	qiao zhong	4
+任远中学	ren yuan zhong xue	3
+三八	san ba	67
+三八镇	san ba zhen	68
+三杯酒岛	san bei jiu dao	23
+三合	san he	61
+三合镇	san he zhen	60
+沙坦市	sha tan shi	13
+上川岛	shang chuan dao	34
+上下川	shang xia chuan	81
+深井	shen jing	76
+深井镇	shen jing zhen	75
+石笔潭	shi bi tan	51
+石花山	shi hua shan	6
+狮子头	shi zi tou	44
+水步	shui bu	66
+水步镇	shui bu zhen	65
+水楼	shui lou	52
+水南圩	shui nan wei	45
+水寨	shui zhai	20
+四九	si jiu	63
+四九镇	si jiu zhen	62
+台城	tai cheng	93
+台山一中	tai shan yi zhong	9
+铜鼓	tong gu	57
+汶村	wen cun	17
+温泉	wen quan	59
+温泉圩	wen quan wei	58
+五村	wu cun	30
+西华市	xi hua shi	12
+西坑	xi keng	19
+下川岛	xia chuan dao	33
+小江圩	xiao jiang wei	37
+永红临场	yong hong lin chang	18
+永红林场	yong hong lin chang	40
+育英中学	yu ying zhong xue	1
+中禾	zhong he	56
+朱洞	zhu dong	21

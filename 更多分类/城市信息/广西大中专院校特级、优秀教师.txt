@@ -1,0 +1,288 @@
+# 词库名称: 广西大中专院校特级、优秀教师
+# 词库分类: 广西
+# 词库描述: 大中专院校的特级教师与优秀教师
+# 词条样例: 于瑮、于小江、马祖贤、文有权、方显明
+# 解析词数: 281
+# 解析异常: 0
+
+安仲文	an zhong wen	219
+白厚义	bai hou yi	233
+白林	bai lin	234
+班秀文	ban xiu wen	81
+鲍若玫	bao ruo mei	21
+宾恩海	bin en hai	84
+蔡昌卓	cai chang zhuo	16
+岑春	cen chun	197
+曾福	ceng fu	33
+曾宪森	ceng xian sen	35
+曾祥发	ceng xiang fa	34
+昌端文	chang duan wen	126
+陈保善	chen bao shan	139
+陈大克	chen da ke	149
+陈干良	chen gan liang	148
+陈光旨	chen guang zhi	143
+陈焕楷	chen huan kai	137
+陈家友	chen jia you	138
+陈仕金	chen shi jin	145
+陈天民	chen tian min	147
+陈廷禧	chen ting xi	142
+陈文纳	chen wen na	146
+陈筱	chen xiao	135
+陈筱钧	chen xiao jun	134
+陈新	chen xin	136
+陈兆桂	chen zhao gui	144
+陈钊华	chen zhao hua	140
+陈志强	chen zhi qiang	141
+池方涵	chi fang han	215
+邓崇清	deng chong qing	253
+邓国显	deng guo xian	255
+邓文	deng wen	257
+邓徐英	deng xu ying	254
+邓志敏	deng zhi min	256
+范宏贵	fan hong gui	105
+方红	fang hong	269
+方惠均	fang hui jun	267
+方显明	fang xian ming	268
+房正容	fang zheng rong	127
+冯家勋	feng jia xun	242
+甘剑锋	gan jian feng	235
+高中庸	gao zhong yong	70
+古天龙	gu tian long	237
+郭世仁	guo shi ren	71
+韩幼伦	han you lun	25
+何保中	he bao zhong	208
+何国祥	he guo xiang	209
+洪碧屿	hong bi yu	101
+胡明	hu ming	100
+胡荣玉	hu rong yu	99
+华楚生	hua chu sheng	223
+黄冰	huang bing	60
+黄秉炼	huang bing lian	54
+黄伯仁	huang bo ren	58
+黄初升	huang chu sheng	57
+黄鼎明	huang ding ming	41
+黄格胜	huang ge sheng	48
+黄海澄	huang hai cheng	47
+黄辉汉	huang hui han	42
+黄慧新	huang hui xin	40
+黄建凤	huang jian feng	55
+黄骏	huang jun	46
+黄亢美	huang kang mei	63
+黄科忠	huang ke zhong	50
+黄露	huang lu	38
+黄敏	huang min	45
+黄琼念	huang qiong nian	43
+黄任常	huang ren chang	61
+黄晓初	huang xiao chu	49
+黄轩庄	huang xuan zhuang	56
+黄耀光	huang yao guang	39
+黄奕评	huang yi ping	52
+黄勇	huang yong	53
+黄永彩	huang yong cai	62
+黄宇鸿	huang yu hong	59
+黄著荣	huang zhu rong	44
+黄祖兴	huang zu xing	51
+蒋士亮	jiang shi liang	31
+蒋晓晖	jiang xiao hui	30
+江业国	jiang ye guo	216
+经承学	jing cheng xue	113
+孔素琪	kong su qi	274
+孔星朗	kong xing lang	275
+蓝庆武	lan qing wu	24
+雷奇文	lei qi wen	23
+雷锐	lei rui	22
+李大为	li da wei	188
+李东勋	li dong xun	186
+李赫妮	li he ni	168
+李红	li hong	181
+李吉川	li ji chuan	184
+李继祥	li ji xiang	172
+李俊强	li jun qiang	174
+黎君耀	li jun yao	5
+李康然	li kang ran	171
+黎乐群	li le qun	6
+李利军	li li jun	180
+李名骢	li ming cong	183
+李明辉	li ming hui	177
+李其斌	li qi bin	178
+李庆忠	li qing zhong	182
+李荣新	li rong xin	173
+黎卫文	li wei wen	7
+李武钢	li wu gang	175
+李小邕	li xiao yong	187
+李欣广	li xin guang	176
+李新乐	li xin yue	170
+李毓瑚	li yu hu	169
+李志刚	li zhi gang	179
+李仲良	li zhong liang	185
+练耀凡	lian yao fan	114
+梁球	liang qiu	67
+梁文杰	liang wen jie	69
+梁燕来	liang yan lai	66
+梁艳云	liang yan yun	68
+廖安平	liao an ping	19
+廖广卿	liao guang qing	20
+林宝全	lin bao quan	119
+林东池	lin dong chi	124
+林进令	lin jin ling	120
+林军	lin jun	121
+林梅	lin mei	117
+林平驷	lin ping si	123
+林涛	lin tao	118
+林仲湘	lin zhong xiang	122
+凌丁	ling ding	92
+凌光明	ling guang ming	91
+刘焕文	liu huan wen	226
+刘惠珍	liu hui zhen	225
+刘家驹	liu jia ju	227
+刘明登	liu ming deng	228
+刘新来	liu xin lai	224
+卢保江	lu bao jiang	240
+卢克焕	lu ke huan	241
+陆克兴	lu ke xing	150
+卢森锴	lu sen kai	238
+卢斯飞	lu si fei	239
+陆云	lu yun	151
+罗朝东	luo chao dong	107
+罗建华	luo jian hua	111
+罗伟贤	luo wei xian	112
+罗喜江	luo xi jiang	108
+罗显克	luo xian ke	109
+罗星凯	luo xing kai	110
+吕超锦	lv chao jin	220
+吕文略	lv wen lue	221
+马汉彦	ma han yan	278
+马鸣禹	ma ming yu	277
+马文华	ma wen hua	279
+马祖贤	ma zu xian	276
+梅铭惠	mei ming hui	65
+孟勤国	meng qin guo	128
+米强	mi qiang	214
+莫纪明	mo ji ming	74
+莫宁	mo ning	75
+莫天砚	mo tian yan	76
+莫运燊	mo yun shen	73
+莫治雄	mo zhi xiong	72
+农辉图	nong hui tu	229
+欧锦雄	ou jin xiong	115
+欧阳缮	ou yang shan	2
+欧阳义芳	ou yang yi fang	3
+欧业林	ou ye lin	116
+潘庚午	pan geng wu	10
+潘懋桂	pan mao gui	9
+潘运琛	pan yun chen	11
+彭民璋	peng min zhang	37
+彭懿紫	peng yi zi	36
+乔莹洁	qiao ying jie	230
+秦冰冰	qin bing bing	79
+秦荣	qin rong	77
+秦树炎	qin shu yan	78
+秦永芳	qin yong fang	80
+丘瑞立	qiu rui li	243
+邵法焕	shao fa huan	154
+沈康年	shen kang nian	159
+石德顺	shi de shun	231
+石向东	shi xiang dong	232
+帅立世	shuai li shi	236
+宋亚菲	song ya fei	198
+苏文龙	su wen long	156
+苏远昌	su yuan chang	155
+覃成强	tan cheng qiang	29
+檀进发	tan jin fa	1
+覃俊	tan jun	28
+谭玲	tan ling	14
+谭少健	tan shao jian	15
+谭维中	tan wei zhong	13
+唐安洲	tang an zhou	87
+唐汉雄	tang han xiong	90
+唐凌	tang ling	85
+唐生强	tang sheng qiang	88
+唐秀玲	tang xiu ling	86
+唐玉云	tang yu yun	89
+滕朝炳	teng chao bing	12
+王昌辉	wang chang hui	262
+王超	wang chao	259
+王乃平	wang nai ping	266
+王书荣	wang shu rong	265
+王双飞	wang shuang fei	264
+王松江	wang song jiang	261
+汪惟苹	wang wei ping	160
+王喜成	wang xi cheng	260
+王枬	wang zhan	258
+王宗宜	wang zong yi	263
+韦编贤	wei bian xian	245
+韦贵康	wei gui kang	247
+韦国锋	wei guo feng	250
+韦俊卿	wei jun qing	248
+韦兰馨	wei lan xin	251
+危磊	wei lei	222
+韦茂繁	wei mao fan	249
+韦谢评	wei xie ping	244
+韦以明	wei yi ming	252
+韦原奉	wei yuan feng	246
+文鸿雁	wen hong yan	270
+温镜英	wen jing ying	32
+文俊	wen jun	271
+文庆城	wen qing cheng	273
+文有权	wen you quan	272
+吴伯麟	wu bo lin	201
+吴光文	wu guang wen	202
+吴佩杰	wu pei jie	199
+吴一农	wu yi nong	203
+吴远雄	wu yuan xiong	200
+冼苏	xian su	133
+肖华中	xiao hua zhong	158
+肖家文	xiao jia wen	157
+谢金鲜	xie jin xian	27
+谢莉芳	xie li fang	26
+熊伟建	xiong wei jian	17
+熊云新	xiong yun xin	18
+徐巧英	xu qiao ying	83
+许学健	xu xue jian	213
+徐治平	xu zhi ping	82
+颜昌廉	yan chang lian	8
+严丽丽	yan li li	210
+燕柳斌	yan liu bin	4
+严永顺	yan yong shun	211
+杨福瑞	yang fu rui	161
+杨桂复	yang gui fu	162
+杨立汉	yang li han	165
+杨汝福	yang ru fu	164
+杨绍龙	yang shao long	163
+杨生春	yang sheng chun	166
+杨士雄	yang shi xiong	167
+阳裔伟	yang yi wei	212
+姚瑞基	yao rui ji	102
+姚铁钧	yao tie jun	103
+易忠	yi zhong	125
+银建军	yin jian jun	64
+俞德华	yu de hua	104
+余锋	yu feng	205
+余凤英	yu feng ying	207
+余瑾	yu jin	204
+于瑮	yu li	281
+于小江	yu xiao jiang	280
+余永健	yu yong jian	206
+张冬峰	zhang dong feng	194
+张广芸	zhang guang yun	195
+张国兴	zhang guo xing	192
+张华	zhang hua	193
+张建明	zhang jian ming	191
+张力	zhang li	196
+张明安	zhang ming an	190
+张艳玲	zhang yan ling	189
+赵宗隆	zhao zong long	98
+郑德麟	zheng de lin	106
+钟海青	zhong hai qing	95
+钟静宁	zhong jing ning	93
+钟瑞添	zhong rui tian	94
+钟文典	zhong wen dian	96
+钟一明	zhong yi ming	97
+周从钜	zhou cong ju	132
+周福兴	zhou fu xing	129
+周桂香	zhou gui xiang	131
+周楷	zhou kai	130
+朱袭祖	zhu xi zu	217
+庄应烘	zhuang ying hong	218
+邹传云	zou chuan yun	153
+邹循东	zou xun dong	152

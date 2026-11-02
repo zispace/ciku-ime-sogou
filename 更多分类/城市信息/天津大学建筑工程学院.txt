@@ -1,0 +1,175 @@
+# 词库名称: 天津大学建筑工程学院
+# 词库分类: 天津
+# 词库描述: 天津大学建筑工程学院-院系、学科、专业、教学楼、研究所、实验室、研究室、院士、博导、硕导、长江学者、专家、院领导、办公部门、办公人员
+# 词条样例: 白玉川、白志刚、曹楚生、船舶工程、船舶与海洋工程、船舶与海洋工程实验中心
+# 解析词数: 168
+# 解析异常: 0
+
+八楼	ba lou	168
+白玉川	bai yu chuan	167
+白志刚	bai zhi gang	166
+毕继红	bi ji hong	165
+别社安	bie she an	164
+曹楚生	cao chu sheng	163
+陈志华	chen zhi hua	162
+船舶工程	chuan bo gong cheng	161
+船舶工程系	chuan bo gong cheng xi	160
+船舶与海洋工程	chuan bo yu hai yang gong cheng	159
+船舶与海洋工程实验中心	chuan bo yu hai yang gong cheng shi yan zhong xin	158
+船舶与海洋工程研究院	chuan bo yu hai yang gong cheng yan jiu yuan	157
+船舶与海洋工程研究中心	chuan bo yu hai yang gong cheng yan jiu zhong xin	156
+船舶与海洋结构物设计制造	chuan bo yu hai yang jie gou wu she ji zhi zao	155
+地下工程	di xia gong cheng	154
+地下工程研究所	di xia gong cheng yan jiu suo	153
+丁红岩	ding hong yan	152
+丁阳	ding yang	151
+丁永君	ding yong jun	150
+范淑燕	fan shu yan	149
+防灾减灾与防护工程	fang zai jian zai yu fang hu gong cheng	148
+防灾减灾与防护工程研究所	fang zai jian zai yu fang hu gong cheng yan jiu suo	147
+防灾减震与防护工程研究所	fang zai jian zhen yu fang hu gong cheng yan jiu suo	146
+冯平	feng ping	145
+冯耀龙	feng yao long	144
+冯志群	feng zhi qun	143
+钢结构工程研究所	gang jie gou gong cheng yan jiu suo	142
+钢结构研究所	gang jie gou yan jiu suo	141
+港口工程系	gang kou gong cheng xi	139
+港口海岸及近海工程	gang kou hai an ji jin hai gong cheng	140
+港口航道及海岸工程	gang kou hang dao ji hai an gong cheng	138
+高喜峰	gao xi feng	137
+高学平	gao xue ping	136
+工程仿真中心	gong cheng fang zhen zhong xin	135
+工程管理	gong cheng guan li	134
+工程设计服务机构	gong cheng she ji fu wu ji gou	133
+工程造价管理	gong cheng zao jia guan li	132
+工会	gong hui	131
+顾平	gu ping	130
+国际航运工程系	guo ji hang yun gong cheng xi	129
+国际航运管理	guo ji hang yun guan li	128
+国际航运管理系	guo ji hang yun guan li xi	127
+国家重点学科	guo jia zhong dian xue ke	126
+国务院学科评议组成员	guo wu yuan xue ke ping yi zu cheng yuan	125
+海洋工程	hai yang gong cheng	124
+海洋工程系	hai yang gong cheng xi	123
+韩其为	han qi wei	122
+韩庆华	han qing hua	121
+郝洪	hao hong	120
+季民	ji min	119
+建筑工程	jian zhu gong cheng	118
+建筑与土木工程	jian zhu yu tu mu gong cheng	117
+姜忻良	jiang xin liang	116
+教育部跨世纪优秀人才	jiao yu bu kua shi ji you xiu ren cai	115
+教育部水利工程仿真与安全监测工程研究中心	jiao yu bu shui li gong cheng fang zhen yu an quan jian ce gong cheng yan jiu zhong xin	114
+教育部天津市港口与海洋工程重点实验室	jiao yu bu tian jin shi gang kou yu hai yang gong cheng zhong dian shi yan shi	113
+教育部优秀骨干教师	jiao yu bu you xiu gu gan jiao shi	112
+结构工程	jie gou gong cheng	111
+结构工程研究所	jie gou gong cheng yan jiu suo	110
+结构实验室	jie gou shi yan shi	109
+结构与桥梁工程研究所	jie gou yu qiao liang gong cheng yan jiu suo	108
+亢景付	kang jing fu	107
+雷华阳	lei hua yang	106
+李大鸣	li da ming	105
+李林安	li lin an	104
+李绍武	li shao wu	103
+李世森	li shi sen	102
+李炎宝	li yan bao	101
+李砚波	li yan bo	100
+李元薇	li yuan wei	99
+李志国	li zhi guo	98
+李忠献	li zhong xian	97
+练继建	lian ji jian	96
+梁建文	liang jian wen	95
+刘东海	liu dong hai	94
+刘海笑	liu hai xiao	93
+刘建起	liu jian qi	92
+刘杰	liu jie	91
+刘润	liu run	90
+刘习军	liu xi jun	89
+陆培毅	lu pei yi	88
+轮机工程	lun ji gong cheng	87
+罗延生	luo yan sheng	86
+牛安琴	niu an qin	85
+彭丽平	peng li ping	84
+彭新民	peng xin min	83
+戚蓝	qi lan	82
+桥梁工程	qiao liang gong cheng	81
+桥梁与结构工程研究所	qiao liang yu jie gou gong cheng yan jiu suo	80
+桥梁与隧道护工程	qiao liang yu sui dao hu gong cheng	79
+曲海富	qu hai fu	78
+史庆增	shi qing zeng	77
+舒歌群	shu ge qun	76
+水工结构工程	shui gong jie gou gong cheng	75
+水海资料室	shui hai zi liao shi	74
+水利工程	shui li gong cheng	71
+水利工程实验中心	shui li gong cheng shi yan zhong xin	70
+水利工程研究所	shui li gong cheng yan jiu suo	69
+水利水电工程	shui li shui dian gong cheng	68
+水利水电工程系	shui li shui dian gong cheng xi	67
+水力学及河流动力学	shui li xue ji he liu dong li xue	73
+水力学研究所	shui li xue yan jiu suo	72
+水声工程	shui sheng gong cheng	66
+水文与水资源	shui wen yu shui zi yuan	65
+水运水利勘察设计研究所	shui yun shui li kan cha she ji yan jiu suo	64
+司法鉴定中心	si fa jian ding zhong xin	63
+四楼	si lou	62
+宋安	song an	61
+孙克俐	sun ke li	60
+所属二级学科	suo shu er ji xue ke	59
+天大设计院	tian da she ji yuan	58
+天津大学建筑设计院	tian jin da xue jian zhu she ji yuan	57
+天津市土木工程结构及新材料重点实验室	tian jin shi tu mu gong cheng jie gou ji xin cai liao zhong dian shi yan shi	56
+天津市重点学科	tian jin shi zhong dian xue ke	55
+田力	tian li	54
+土木工程	tu mu gong cheng	53
+土木工程设计所	tu mu gong cheng she ji suo	52
+土木工程实验检测中心	tu mu gong cheng shi yan jian ce zhong xin	51
+土木工程系	tu mu gong cheng xi	50
+土木资料室	tu mu zi liao shi	49
+团委	tuan wei	48
+王成华	wang cheng hua	47
+王富英	wang fu ying	46
+王刚	wang gang	45
+王浩	wang hao	44
+王晖	wang hui	43
+网架工程公司	wang jia gong cheng gong si	35
+王建华	wang jian hua	42
+王全凤	wang quan feng	41
+王仁超	wang ren chao	40
+王铁成	wang tie cheng	39
+王文氢	wang wen qing	38
+王依群	wang yi qun	37
+王元战	wang yuan zhan	36
+席兆胜	xi zhao sheng	34
+小白楼	xiao bai lou	33
+谢剑	xie jian	32
+谢世楞	xie shi leng	31
+徐国宾	xu guo bin	30
+学生工作部	xue sheng gong zuo bu	29
+严驰	yan chi	26
+闫凤英	yan feng ying	28
+研究机构	yan jiu ji gou	23
+闫澍旺	yan shu wang	27
+岩土工程	yan tu gong cheng	25
+岩土工程研究所	yan tu gong cheng yan jiu suo	24
+杨建江	yang jian jiang	22
+杨敏	yang min	21
+杨树耕	yang shu geng	20
+一级学科	yi ji xue ke	19
+尹越	yin yue	18
+于国友	yu guo you	17
+余建星	yu jian xing	14
+于敬海	yu jing hai	16
+于木荣	yu mu rong	15
+远方	yuan fang	13
+岳澄	yue cheng	12
+张宏伟	zhang hong wei	11
+张庆河	zhang qing he	10
+张社荣	zhang she rong	9
+张伟	zhang wei	8
+赵新华	zhao xin hua	7
+郑刚	zheng gang	6
+钟登华	zhong deng hua	4
+中国工程院士	zhong guo gong cheng yuan shi	5
+朱涵	zhu han	3
+朱劲松	zhu jin song	2
+朱平	zhu ping	1

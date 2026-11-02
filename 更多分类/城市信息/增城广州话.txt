@@ -1,0 +1,88 @@
+# 词库名称: 增城广州话
+# 词库分类: 广东
+# 词库描述: 常用俗话
+# 词条样例: 讲乜嘢咖、遮住晒、攞啲嘢、秃驴
+# 解析词数: 81
+# 解析异常: 0
+
+俾边个	bi bian ge	25
+畀你	bi ni	74
+畀钱	bi qian	71
+畀唔畀	bi wu bi	73
+吹咩	chui mie	22
+大多数	da duo shu	10
+打喊露	da han lu	23
+打机	da ji	34
+大佬	da lao	37
+打斯益	da si yi	24
+睇嚟	di li	60
+睇水	di shui	81
+抵死	di si	48
+叼你	diao ni	69
+定嘞	ding lei	58
+冻过水	dong guo shui	29
+发咗	fa zuo	5
+反叼	fan diao	68
+瞓覺	fen jiao	75
+咁的	gan de	51
+咁得未吖	gan de wei a	45
+咁啱嘅	gan yan ge	26
+梗系啦	geng xi la	61
+喐来喐去	guo lai guo qu	19
+好嘅	hao ge	77
+好野	hao ye	76
+几碌	ji lu	44
+讲乜嘢咖	jiang mie ye ka	72
+赖死吾走	lai si wu zou	54
+叻仔	le zi	56
+嚟呢度	li ne du	55
+靓女	liang nv	38
+廖泳昌	liao yong chang	49
+攞啲嘢	luo di ye	78
+落雨	luo yu	80
+冇得倾	mao de qing	47
+冇嘢讲	mao ye jiang	67
+咪话	mi hua	7
+乜话	mie hua	6
+乜嘢	mie ye	65
+咩嘢	mie ye	64
+你嘅	ni ge	59
+你妈閪	ni ma se	31
+拍拖	pai tuo	1
+扑街	pu jie	62
+琴晚	qin wan	39
+倾下计	qing xia ji	46
+佢哋	qu di	27
+佢系	qu xi	28
+去咗	qu zuo	4
+惹事	re shi	15
+惹事生非	re shi sheng fei	16
+惹我	re wo	14
+閪狗	se gou	66
+随口噏	sui kou xi	43
+听日	ting ri	40
+透气	tou qi	33
+秃驴	tu lv	63
+揾啲嘢吃	wen di ye chi	36
+揾嘢做	wen ye zuo	35
+唔错哦	wu cuo o	11
+唔该	wu gai	53
+唔好喐	wu hao guo	18
+唔好饮嘅	wu hao yin ge	32
+唔嬲喇	wu niao la	13
+唔使	wu shi	79
+唔通	wu tong	52
+喺边度	xi bian du	50
+星期天	xing qi tian	41
+星期一	xing qi yi	42
+型仔	xing zi	12
+啱晒	yan shai	2
+啱先	yan xian	3
+一百几呀个	yi bai ji ya ge	57
+揸车	zha che	17
+揸实拳头	zha shi quan tou	20
+揸住	zha zhu	21
+遮住晒	zhe zhu shai	70
+真系吾得	zhen xi wu de	30
+重好	zhong hao	8
+重有	zhong you	9

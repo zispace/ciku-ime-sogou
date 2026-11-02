@@ -1,0 +1,112 @@
+# 词库名称: 英魂之刃—游戏术语
+# 词库分类: 策略经营
+# 词库描述: 方便你在游戏之中更加灵活地与队友交流沟通，毕竟不开黑是没有语音的，非常不好沟通是吧？不用谢谢我，叫我雷锋就好~【帥】
+# 词条样例: 人在塔在、中单、起不来了、马上复活、对面单挑
+# 解析词数: 105
+# 解析异常: 0
+
+帮忙点眼	bang mang dian yan	32
+包合	bao he	65
+保命要紧	bao ming yao jin	75
+别单走	bie dan zou	74
+别送人头了	bie song ren tou le	70
+别野了	bie ye le	89
+补刀	bu dao	59
+不要怂	bu yao song	71
+插眼	cha yan	34
+超级兵	chao ji bing	30
+撤退了	che tui le	64
+出门装	chu men zhuang	26
+传送走	chuan song zou	52
+点瓶药	dian ping yao	21
+点商店	dian shang dian	100
+对面单挑	dui mian dan tiao	92
+法抗	fa kang	27
+法强	fa qiang	40
+法吸	fa xi	22
+翡翠之心	fei cui zhi xin	8
+复活	fu huo	98
+符文差	fu wen cha	43
+滚开我单	gun kai wo dan	93
+寒冰剑	han bing jian	1
+回防高地	hui fang gao di	31
+回家	hui jia	53
+回蓝	hui lan	39
+回血	hui xue	38
+集合准备团战	ji he zhun bei tuan zhan	63
+加好友	jia hao you	50
+禁锢	jin gu	45
+近卫军	jin wei jun	28
+荆棘短棍	jing ji duan gun	6
+控线	kong xian	49
+控制	kong zhi	47
+来个打野	lai ge da ye	79
+来个法师	lai ge fa shi	82
+来个后期	lai ge hou qi	81
+来个远程	lai ge yuan cheng	80
+利用阴影	li yong yin ying	51
+劣单	lie dan	96
+落日弓	luo ri gong	2
+裸装出来	luo zhuang chu lai	19
+马上复活	ma shang fu huo	97
+买蓝眼	mai lan yan	36
+买眼	mai yan	35
+魅影系带	mei ying ji dai	15
+魔晶盾	mo jing dun	9
+末日战锤	mo ri zhan chui	4
+牧师头巾	mu shi tou jin	14
+奶一口	nai yi kou	37
+破山锥	po shan zhui	11
+起不来了	qi bu lai le	88
+骑士护腕	qi shi hu wan	16
+弃塔	qi ta	76
+抢扎卡	qiang zha ka	61
+清兵	qing bing	48
+清线	qing xian	58
+求虐	qiu nue	73
+燃魔之刃	ran mo zhi ren	24
+人在塔在	ren zai ta zai	104
+如意金箍棒	ru yi jin gu bang	7
+僧侣	seng lv	29
+杀扎卡	sha zha ka	62
+上单	shang dan	101
+伤害低	shang hai di	41
+射神袍	she shen pao	25
+神行石	shen xing shi	99
+神之眼	shen zhi yan	33
+石像鬼之心	shi xiang gui zhi xin	12
+守家	shou jia	54
+守塔别传了	shou ta bie chuan le	91
+输出高	shu chu gao	42
+他在我们野区	ta zai wo men ye qu	67
+泰坦之心	tai tan zhi xin	20
+弹射弓	tan she gong	3
+躺赢	tang ying	77
+天使盾	tian shi dun	13
+团了别跑	tuan le bie pao	60
+团上	tuan shang	84
+团下	tuan xia	85
+团一波	tuan yi bo	87
+团中	tuan zhong	86
+推家	tui jia	55
+推塔	tui ta	57
+推营	tui ying	56
+猥琐发育别浪	wei suo fa yu bie lang	90
+围他	wei ta	66
+稳住	wen zhu	105
+下单	xia dan	102
+小吸血	xiao xi xue	23
+邪神面罩	xie shen mian zhao	18
+凶屋鬼面	xiong wu gui mian	17
+旋风长棍	xuan feng chang gun	5
+选个肉	xuan ge rou	83
+压制住	ya zhi zhu	72
+野区抓人	ye qu zhua ren	68
+一套秒	yi tao miao	44
+优单	you dan	95
+玉皇大帝	yu huang da di	69
+中单	zhong dan	103
+诛仙	zhu xian	10
+走位	zou wei	46
+走位风骚点	zou wei feng sao dian	94
+坐等后期	zuo deng hou qi	78

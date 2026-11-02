@@ -1,0 +1,88 @@
+# 词库名称: 模拟人生
+# 词库分类: 单机
+# 词库描述: 模拟人生游戏相关用语
+# 词条样例: 梦幻大学城、美丽夜未眠、我要开店、开店达人、佳节时刻
+# 解析词数: 81
+# 解析异常: 0
+
+缤纷四季	bin fen si ji	60
+超级巨星	chao ji ju xing	48
+超级明星	chao ji ming xing	41
+宠物大挑战	chong wu da tiao zhan	62
+宠物当家	chong wu dang jia	61
+宠物世代	chong wu shi dai	49
+厨浴美学组合	chu yu mei xue zu he	8
+大学城	da xue cheng	79
+电子艺界	dian zi yi jie	36
+冬季派对组合	dong ji pai dui zu he	11
+豆蔻风情	dou kou feng qing	2
+度假四季	du jia si ji	59
+非常男女	fei chang nan nv	51
+非常派对	fei chang pai dui	56
+公寓生活	gong yu sheng huo	6
+豪华版	hao hua ban	20
+豪华礼包	hao hua li bao	1
+欢乐共享版	huan le gong xiang ban	22
+欢乐假期	huan le jia qi	50
+欢乐家庭	huan le jia ting	4
+欢乐家庭组合	huan le jia ting zu he	58
+欢乐派对	huan le pai dui	46
+环游世界	huan you shi jie	26
+荒岛大历险	huang dao da li xian	13
+佳节时刻	jia jie shi ke	73
+家庭娱乐	jia ting yu le	29
+家有宠物	jia you chong wu	42
+开店达人	kai dian da ren	74
+开心厨浴装饰	kai xin chu yu zhuang shi	9
+流行组合	liu xing zu he	53
+美国电子艺界	mei guo dian zi yi jie	35
+美国艺电	mei guo yi dian	38
+美好生活	mei hao sheng huo	5
+美丽人生	mei li ren sheng	52
+美丽夜未眠	mei li ye wei mian	76
+美满人生	mei man ren sheng	3
+美商艺电	mei shang yi dian	37
+梦幻大学城	meng huan da xue cheng	78
+魔法世界	mo fa shi jie	47
+魔幻天地	mo huan tian di	40
+模拟人生	mo ni ren sheng	81
+模拟人生宠物物语	mo ni ren sheng chong wu wu yu	68
+模拟人生孤岛物语	mo ni ren sheng gu dao wu yu	15
+模拟人生假日版	mo ni ren sheng jia ri ban	72
+模拟人生趴趴走	mo ni ren sheng pa pa zou	66
+模拟人生趴趴走宠物大挑战	mo ni ren sheng pa pa zou chong wu da tiao zhan	64
+模拟人生趴趴走荒岛大历险	mo ni ren sheng pa pa zou huang dao da li xian	14
+模拟人生趴趴走人生大冒险	mo ni ren sheng pa pa zou ren sheng da mao xian	65
+模拟人生趴趴走系列	mo ni ren sheng pa pa zou xi lie	67
+模拟人生生活物语	mo ni ren sheng sheng huo wu yu	69
+模拟人生物语	mo ni ren sheng wu yu	71
+模拟人生物语系列	mo ni ren sheng wu yu xi lie	70
+模拟市民	mo ni shi min	80
+年轻潮流组合	nian qing chao liu zu he	19
+派对时尚组合	pai dui shi shang zu he	10
+燃情约会	ran qing yue hui	45
+人生大冒险	ren sheng da mao xian	63
+人生无限	ren sheng wu xian	43
+时尚生活	shi shang sheng huo	28
+时尚生活组合	shi shang sheng huo zu he	57
+特别版	te bie ban	21
+玩乐派对组合	wan le pai dui zu he	55
+玩耍时光	wan shua shi guang	24
+网元网	wang yuan wang	33
+我要开店	wo yao kai dian	75
+我在休假	wo zai xiu jia	44
+物品包	wu pin bao	16
+无限风尚	wu xian feng shang	54
+休闲时光	xiu xian shi guang	23
+夜生活	ye sheng huo	77
+艺电	yi dian	25
+宜家家居	yi jia jia ju	7
+游遍天下	you bian tian xia	27
+造型中心	zao xing zhong xin	39
+中视网元	zhong shi wang yuan	34
+主程式	zhu cheng shi	18
+主程序	zhu cheng xu	17
+资料盘	zi liao pan	31
+资料片	zi liao pian	30
+组合	zu he	32
+最畅销电脑游戏	zui chang xiao dian nao you xi	12

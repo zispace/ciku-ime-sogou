@@ -1,0 +1,62 @@
+# 词库名称: 彩虹冒险
+# 词库分类: 网游
+# 词库描述: 彩虹冒险游戏的词库
+# 词条样例: 水盾、风链、场地、其他、黑卡
+# 解析词数: 55
+# 解析异常: 0
+
+阿龙	a long	13
+白卡	bai ka	6
+冰宝宝	bing bao bao	8
+场地	chang di	11
+超银	chao yin	3
+充金	chong jin	4
+低角	di jiao	1
+风盾	feng dun	35
+风斧	feng fu	51
+风弓	feng gong	47
+风甲	feng jia	31
+风剑	feng jian	55
+封近身	feng jin shen	18
+风链	feng lian	27
+风鞋	feng xie	39
+风杖	feng zhang	43
+高角	gao jiao	2
+攻击迟钝	gong ji chi dun	17
+黑卡	hei ka	5
+火场	huo chang	9
+火盾	huo dun	34
+火斧	huo fu	50
+火弓	huo gong	46
+火甲	huo jia	30
+火剑	huo jian	54
+火链	huo lian	26
+火鞋	huo xie	38
+火杖	huo zhang	42
+技能	ji neng	23
+精灵一击	jing ling yi ji	16
+魔鞋	mo xie	22
+破防	po fang	20
+其他	qi ta	7
+人物	ren wu	14
+三连击	san lian ji	15
+圣盾	sheng dun	19
+水盾	shui dun	33
+水斧	shui fu	49
+水弓	shui gong	45
+水甲	shui jia	29
+水剑	shui jian	53
+水链	shui lian	25
+水鞋	shui xie	37
+水杖	shui zhang	41
+土场	tu chang	10
+土盾	tu dun	32
+土斧	tu fu	48
+土弓	tu gong	44
+土甲	tu jia	28
+土剑	tu jian	52
+土链	tu lian	24
+土鞋	tu xie	36
+土杖	tu zhang	40
+隐鞋	yin xie	21
+幽草	you cao	12

@@ -1,0 +1,63 @@
+# 词库名称: 傲世三国词
+# 词库分类: 单机
+# 词库描述: 傲世三国的游戏词
+# 词条样例: 牌楼、树木、窝弓、牙门军、兵器坊
+# 解析词数: 56
+# 解析异常: 0
+
+帮助	bang zhu	45
+兵器坊	bing qi fang	41
+仓库	cang ku	50
+草船	cao chuan	26
+城门	cheng men	53
+丞相	cheng xiang	11
+船坞	chuan wu	23
+大将军	da jiang jun	10
+大司马	da si ma	9
+大司农	da si nong	8
+刀兵	dao bing	4
+刀兵营	dao bing ying	29
+佃客	dian ke	6
+港口	gang kou	24
+弓兵	gong bing	3
+弓兵营	gong bing ying	22
+翰林院	han lin yuan	47
+河流	he liu	28
+将领	jiang ling	48
+金钱	jin qian	30
+酒水	jiu shui	32
+客栈	ke zhan	20
+孔明灯	kong ming deng	35
+矿山	kuang shan	55
+粮草	liang cao	16
+粮食	liang shi	34
+楼船	lou chuan	27
+马匹	ma pi	19
+秘籍	mi ji	46
+民夫	min fu	49
+民心	min xin	14
+农场	nong chang	52
+牌楼	pai lou	56
+枪兵	qiang bing	1
+枪兵营	qiang bing ying	21
+三床弓弩	san chuang gong nu	37
+生肉	sheng rou	33
+树木	shu mu	54
+税率	shui lv	31
+饲养	si yang	17
+泰山兵	tai shan bing	43
+天神莺	tian shen ying	36
+投石车	tou shi che	38
+屯田	tun tian	5
+窝弓	wo gong	44
+武将技	wu jiang ji	12
+县官	xian guan	7
+牙门军	ya men jun	42
+云梯	yun ti	40
+灾祸	zai huo	13
+战船	zhan chuan	25
+战马	zhan ma	18
+治安	zhi an	15
+治疗	zhi liao	2
+州府	zhou fu	39
+作坊	zuo fang	51

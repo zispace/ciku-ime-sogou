@@ -1,0 +1,70 @@
+# 词库名称: 大唐豪侠
+# 词库分类: 网游
+# 词库描述: 大唐豪侠
+# 词条样例: 神兽罗罗、天煞、疯魔、游魂堡、太极冠
+# 解析词数: 63
+# 解析异常: 0
+
+敖观	ao guan	2
+白蜡杆	bai la gan	23
+彩蝶冠	cai die guan	53
+彩蝶裳	cai die shang	37
+冲霄战甲	chong xiao zhan jia	27
+冲霄战盔	chong xiao zhan kui	43
+大雷宫	da lei gong	4
+蝶飞花舞	die fei hua wu	18
+毒瘴林	du zhang lin	58
+方竹杖	fang zhu zhang	22
+疯魔	feng mo	60
+钩镰枪	gou lian qiang	11
+横空	heng kong	20
+骅骝	hua liu	15
+黄膘	huang biao	14
+浑天	hun tian	7
+降魔杵	jiang mo chu	21
+金藏禅衣	jin cang chan yi	38
+金藏禅珠	jin cang chan zhu	54
+九天战甲	jiu tian zhan jia	25
+九天战盔	jiu tian zhan kui	41
+钧天冠	jun tian guan	51
+钧天剑装	jun tian jian zhuang	34
+冷玉冠	leng yu guan	45
+冷玉衫	leng yu shan	29
+凌波霞冠	ling bo xia guan	52
+凌波羽衣	ling bo yu yi	36
+六出雪	liu chu xue	17
+六合冠	lu he guan	48
+六合剑装	lu he jian zhuang	32
+霹雷戈	pi lei ge	10
+毗沙门	pi sha men	1
+渠黄	qu huang	12
+沙门禅珠	sha men chan zhu	55
+沙门僧装	sha men seng zhuang	39
+神机雷	shen ji lei	16
+神兽罗罗	shen shou luo luo	63
+神行令	shen xing ling	62
+十杀戟	shi sha ji	8
+踏雪	ta xue	13
+太极冠	tai ji guan	50
+太极剑装	tai ji jian zhuang	35
+太玄龙冠	tai xuan long guan	46
+太玄龙裘	tai xuan long qiu	30
+天煞	tian sha	61
+屠神战甲	tu shen zhan jia	26
+屠神战盔	tu shen zhan kui	42
+星晶冠	xing jing guan	47
+星晶衫	xing jing shan	31
+修罗破	xiu luo po	9
+血炼战甲	xue lian zhan jia	24
+血炼战盔	xue lian zhan kui	40
+血炼战靴	xue lian zhan xue	5
+雪葬窟	xue zang ku	59
+炎黄录	yan huang lu	19
+偃月凤冠	yan yue feng guan	44
+偃月凤裘	yan yue feng qiu	28
+偃月凤靴	yan yue feng xue	6
+游魂堡	you hun bao	57
+幽莲冠	you lian guan	49
+幽莲剑装	you lian jian zhuang	33
+云楼外	yun lou wai	3
+诛邪剑	zhu xie jian	56

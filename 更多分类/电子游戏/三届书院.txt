@@ -1,0 +1,63 @@
+# 词库名称: 三届书院
+# 词库分类: 网游
+# 词库描述: 答题
+# 词条样例: 香山居士、骆宾王、松赞干布、五言、瓦岗军
+# 解析词数: 56
+# 解析异常: 0
+
+安史之乱	an shi zhi luan	32
+白堤	bai di	22
+步辇图	bu nian tu	23
+捕蛇者说	bu she zhe shuo	12
+长恨歌	chang hen ge	50
+春望	chun wang	43
+大唐西域记	da tang xi yu ji	48
+狄仁杰	di ren jie	6
+杜工部	du gong bu	47
+杜牧	du mu	3
+杜如晦	du ru hui	7
+房玄龄	fang xuan ling	8
+韩愈	han yu	18
+怀素	huai su	37
+黄巢	huang chao	31
+贾岛	jia dao	24
+教师	jiao shi	29
+绝句	jue ju	28
+来俊臣	lai jun chen	36
+浪淘风簸自天涯	lang tao feng bo zi tian ya	45
+李白	li bai	52
+李绩	li ji	33
+李隆基	li long ji	14
+李商隐	li shang yin	4
+李渊	li yuan	30
+柳公权	liu gong quan	21
+刘禹锡	liu yu xi	27
+柳宗元	liu zong yuan	19
+禄东赞	lu dong zan	44
+庐山	lu shan	2
+骆宾王	luo bin wang	42
+每个月	mei ge yue	17
+秦琼	qin qiong	46
+秦王	qin wang	10
+上官婉儿	shang guan wan er	1
+叔宝	shu bao	55
+松赞干布	song zan gan bu	41
+孙思邈	sun si miao	56
+吐蕃	tu bo	25
+推背图	tui bei tu	11
+瓦岗军	wa gang jun	39
+王维	wang wei	38
+魏征	wei zheng	9
+五言	wu yan	40
+相见时难别亦难	xiang jian shi nan bie yi nan	53
+香山居士	xiang shan ju shi	54
+玄武门	xuan wu men	49
+薛仁贵	xue ren gui	16
+晏婴	yan ying	15
+颜真卿	yan zhen qing	20
+杨贵妃	yang gui fei	5
+一行	yi xing	13
+枣树	zao shu	35
+长孙无忌	zhang sun wu ji	34
+张旭	zhang xu	51
+诸遂良	zhu sui liang	26

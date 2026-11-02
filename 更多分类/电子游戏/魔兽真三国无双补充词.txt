@@ -1,0 +1,74 @@
+# 词库名称: 魔兽真三国无双补充词
+# 词库分类: 单机
+# 词库描述: 输入法无法直接显示出来的 可以直接打的删掉
+# 词条样例: 树枝、铁枪、风行刃、青龙胆、麒麟心、护腕
+# 解析词数: 67
+# 解析异常: 0
+
+阿速达	a su da	67
+百草丸	bai cao wan	19
+出兵	chu bing	14
+出车	chu che	2
+出飞	chu fei	3
+出坦克	chu tan ke	1
+大地斧	da di fu	39
+打野	da ye	34
+毒玉	du yu	43
+锻造用锤	duan zao yong chui	54
+恶鬼锤	e gui chui	41
+飞鞋	fei xie	20
+分身	fen shen	28
+风行刃	feng xing ren	57
+豪龙胆	hao long dan	4
+护身符	hu shen fu	48
+护腕	hu wan	50
+黄龙	huang long	36
+黄龙剑	huang long jian	37
+活丹	huo dan	21
+减速	jian su	13
+空插	kong cha	22
+雷玉	lei yu	45
+力量护腕	li liang hu wan	51
+力量手套	li liang shou tao	49
+烈玉	lie yu	44
+买眼	mai yan	32
+孟德新书	meng de xin shu	8
+麒麟心	qi lin xin	55
+七星剑	qi xing jian	66
+抢药	qiang yao	42
+青虹剑	qing hong jian	10
+青龙胆	qing long dan	56
+青龙偃月刀	qing long yan yue dao	63
+青囊书	qing nang shu	6
+上没	shang mei	29
+蛇杖	she zhang	27
+神农本草	shen nong ben cao	7
+神速符	shen su fu	47
+树枝	shu zhi	62
+铁戟	tie ji	16
+铁剑	tie jian	61
+铁枪	tie qiang	60
+退魔刀	tui mo dao	59
+武士刀	wu shi dao	52
+巫术	wu shu	40
+无限晕	wu xian yun	12
+下没	xia mei	30
+玄铁匕首	xuan tie bi shou	35
+玄武斧	xuan wu fu	58
+玄武铠	xuan wu kai	65
+血斧	xue fu	38
+养人	yang ren	15
+羊杖	yang zhang	18
+医疗波	yi liao bo	25
+银剑	yin jian	11
+银枪	yin qiang	9
+源式铠	yuan shi kai	64
+月下美人	yue xia mei ren	53
+晕锤	yun chui	46
+丈八蛇矛	zhang ba she mao	5
+致命结界	zhi ming jie jie	26
+中没	zhong mei	31
+诸葛大	zhu ge da	24
+诸葛打雷	zhu ge da lei	23
+主力	zhu li	17
+抓野	zhua ye	33

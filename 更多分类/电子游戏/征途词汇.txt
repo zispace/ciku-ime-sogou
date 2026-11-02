@@ -1,0 +1,81 @@
+# 词库名称: 征途词汇
+# 词库分类: 网游
+# 词库描述: 部分常用词汇
+# 词条样例: 朱雀、族长、白骨、组个
+# 解析词数: 74
+# 解析异常: 0
+
+白骨	bai gu	69
+帮会挑战赛	bang hui tiao zhan sai	37
+帮会战	bang hui zhan	39
+北郊	bei jiao	32
+比武岛	bi wu dao	27
+边境	bian jing	64
+捕头	bu tou	53
+猜谜语	cai mi yu	42
+传说	chuan shuo	21
+刺探	ci tan	61
+东郊	dong jiao	34
+多少级	duo shao ji	16
+法师	fa shi	57
+非常男女	fei chang nan nv	24
+凤凰城	feng huang cheng	31
+疯了	feng le	1
+弓箭	gong jian	56
+国家	guo jia	54
+国运	guo yun	26
+皇城	huang cheng	35
+回城	hui cheng	10
+回蓝装	hui lan zhuang	11
+回血装	hui xue zhuang	12
+家族挑战赛	jia zu tiao zhan sai	38
+家族战	jia zu zhan	40
+金符	jin fu	51
+禁言	jin yan	63
+就是	jiu shi	4
+可爱	ke ai	25
+快马	kuai ma	74
+垃圾	la ji	3
+拉我起来啊	la wo qi lai a	5
+厉害	li hai	22
+玲珑宝箱	ling long bao xiang	47
+龙舟	long zhou	41
+没蓝了	mei lan le	9
+没蓝了回蓝	mei lan le hui lan	7
+没血了回血	mei xue le hui xue	8
+密银宝箱	mi yin bao xiang	46
+免费洗点	mian fei xi dian	23
+魔减	mo jian	17
+南郊	nan jiao	33
+你先走吧	ni xian zou ba	6
+跑啊	pao a	15
+跑不快	pao bu kuai	14
+澎澎	peng peng	62
+千江	qian jiang	70
+清源村	qing yuan cun	30
+弱国	ruo guo	68
+生肖	sheng xiao	66
+十二	shi er	60
+世外桃源	shi wai tao yuan	29
+史玉柱	shi yu zhu	44
+速度装	su du zhuang	13
+天尊	tian zun	19
+铁人六项	tie ren liu xiang	43
+铜符	tong fu	49
+王城	wang cheng	36
+无敌	wu di	59
+物减	wu jian	18
+钥匙	yao shi	45
+银符	yin fu	50
+御赐金符	yu ci jin fu	52
+玉符	yu fu	48
+宰相	zai xiang	65
+战车	zhan che	55
+战士	zhan shi	58
+中立区	zhong li qu	28
+朱雀	zhu que	67
+卓越	zhuo yue	20
+走了	zou le	2
+组个	zu ge	71
+组人	zu ren	72
+族长	zu zhang	73

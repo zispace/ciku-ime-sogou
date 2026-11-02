@@ -1,0 +1,145 @@
+# 词库名称: 以撒的结合重生The Binding of Isaac Rebirth
+# 词库分类: 射击游戏
+# 词库描述: 只收入了部分道具，之后还会跟新O(∩_∩)O~~
+# 词条样例: 以撒、抹大拉、犹大、小蓝人、魂心、红心
+# 解析词数: 138
+# 解析异常: 0
+
+阿撒谢尔	a sa xie er	129
+爸爸的长腿	ba ba de chang tui	9
+爸爸的钥匙	ba ba de yao shi	106
+白苍蝇	bai cang ying	49
+白猫头	bai mao tou	64
+白心	bai xin	124
+鲍勃的脑袋	bao bo de nao dai	37
+鲍伯的头颅	bao bo de tou lu	117
+鲍勃的诅咒	bao bo de zu zhou	35
+保护书	bao hu shu	115
+宝箱房	bao xiang fang	1
+爆炸苍蝇	bao zha cang ying	47
+暴走炸弹	bao zou zha dan	34
+贝利塔之书	bei li ta zhi shu	116
+便携式老虎机	bian xie shi lao hu ji	76
+波比弟弟	bo bi di di	28
+博士的遥控器	bo shi de yao kong qi	103
+参孙	can sun	133
+铲子	chan zi	65
+冲厕所	chong ce suo	102
+传送器	chuan song qi	68
+大便	da bian	77
+大胖苍蝇	da pang cang ying	46
+大嘴	da zui	71
+地狱	di yu	18
+地狱契约	di yu qi yue	13
+电池	dian chi	51
+独角兽的短脚	du jiao shou de duan jiao	67
+恶魔钉	e mo ding	82
+反重力	fan zhong li	54
+伏特	fu te	19
+该隐	gai yin	136
+该隐的另一只眼睛	gai yin de ling yi zhi yan jing	23
+刮胡刀	gua hu dao	74
+怪物手册	guai wu shou ce	87
+冠军腰带	guan jun yao dai	14
+哈撒路	ha sa lu	130
+盒子	he zi	32
+黑豆	hei dou	45
+黑蜡烛	hei la zhu	44
+黑心	hei xin	125
+红蜡烛	hong la zhu	60
+红心	hong xin	126
+红心罐子	hong xin guan zi	93
+坏掉的表	huai diao de biao	29
+回旋镖	hui xuan biao	120
+魂心	hun xin	128
+魂心转换器	hun xin zhuan huan qi	109
+集体心智	ji ti xin zhi	22
+剪刀	jian dao	79
+荆棘光环	jing ji guang huan	41
+九尾鞭	jiu wei bian	16
+咖啡因胶囊	ka fei yin jiao nang	24
+卡片盒	ka pian he	104
+科技	ke ji	7
+克兰帕斯之首	ke lan pa si zhi shou	97
+空白卡	kong bai ka	57
+蓝地图	lan di tu	38
+蓝蜡烛	lan la zhu	110
+蓝蘑菇	lan mo gu	39
+蓝心	lan xin	127
+沥青球	li qing qiu	52
+流感	liu gan	36
+硫磺火	liu huang huo	30
+妈脚层	ma jiao ceng	3
+妈妈的卫生巾	ma ma de wei sheng jin	88
+妈妈的胸罩	ma ma de xiong zhao	89
+妈妈的药罐子	ma ma de yao guan zi	90
+猫头	mao tou	99
+猫爪	mao zhua	98
+美分	mei fen	56
+萌死戳的牙	meng si chuo de ya	85
+棉豆	mian dou	111
+抹大拉	mo da la	137
+魔术手指	mo shu shou zhi	91
+潘多拉魔盒	pan duo la mo he	61
+皮带	pi dai	50
+屁豆	pi dou	122
+贫血	pin xue	55
+破损的稿子	po sun de gao zi	80
+启示录	qi shi lu	114
+七字书	qi zi shu	63
+肉块	rou kuai	12
+肉妹	rou mei	53
+撒旦圣经	sa dan sheng jing	72
+沙漏	sha lou	95
+神风突击队	shen feng tu ji dui	86
+神秘之书	shen mi zhi shu	59
+神性	shen xing	10
+圣经	sheng jing	119
+生命的气息	sheng ming de qi xi	112
+圣母像	sheng mu xiang	75
+史诗婴儿	shi shi ying er	6
+嗜血	shi xue	40
+水晶球	shui jing qiu	107
+死海卷轴	si hai juan zhou	105
+跳书	tiao shu	96
+骰子房	tou zi fang	2
+忘了我	wang le wo	101
+亡灵书	wang ling shu	81
+未定义	wei ding yi	58
+我的独角兽	wo de du jiao shou	83
+我最好的朋友	wo zui hao de peng you	121
+夏娃	xia wa	134
+献血袋	xian xue dai	94
+翔炸弹	xiang zha dan	25
+小白马	xiao bai ma	66
+小黄书	xiao huang shu	70
+小蓝人	xiao lan ren	132
+小蓝人唯一的朋友	xiao lan ren wei yi de peng you	21
+小马	xiao ma	78
+小乞丐	xiao qi gai	26
+血块	xie kuai	42
+悬浮科技	xuan fu ke ji	8
+血袋	xue dai	43
+血之权利	xue zhi quan li	118
+亚伯	ya bo	17
+遥控爆炸器	yao kong bao zha qi	73
+伊甸	yi dian	131
+以撒	yi sa	138
+以撒的眼泪	yi sa de yan lei	62
+一条命	yi tiao ming	20
+意外事故	yi wai shi gu	92
+婴儿博士	ying er bo shi	5
+犹大	you da	135
+幽魂斗篷	you hun dou peng	15
+游戏机	you xi ji	100
+羽毛	yu mao	108
+早餐	zao can	31
+炸弹袋	zha dan dai	33
+炸弹先生	zha dan xian sheng	84
+蜘蛛的屁股	zhi zhu de pi gu	69
+蜘蛛盒	zhi zhu he	113
+猪油	zhu you	27
+子宫层	zi gong ceng	4
+字书	zi shu	123
+诅咒之泪	zu zhou zhi lei	11
+最好的朋友们	zui hao de peng you men	48

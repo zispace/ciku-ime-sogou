@@ -1,0 +1,74 @@
+# 词库名称: 鬼武者
+# 词库分类: 单机
+# 词库描述: 游戏词汇
+# 词条样例: 左马介、空牙刀、雷斩刀、雷闪枪、冰碎球、黄羽织
+# 解析词数: 67
+# 解析异常: 0
+
+阿儿	a er	44
+奥刚达	ao gang da	14
+白羽织	bai yu zhi	50
+本多平八郎忠胜	ben duo ping ba lang zhong sheng	6
+本能寺	ben neng si	39
+本能寺之变	ben neng si zhi bian	10
+比奴山	bi nu shan	41
+冰碎球	bing sui qiu	55
+冰之箭	bing zhi jian	34
+橙羽织	cheng yu zhi	48
+赤羽织	chi yu zhi	52
+稻叶山城之役	dao ye shan cheng zhi yi	19
+地轰斧	di hong fu	62
+定角之矢	ding jiao zhi shi	36
+风魔小太郎	feng mo xiao tai lang	27
+封印白风	feng yin bai feng	21
+封印红炎	feng yin hong yan	23
+封印紫电	feng yin zi dian	22
+鬼军珠	gui jun zhu	3
+鬼力	gui li	42
+鬼无双	gui wu shuang	54
+鬼武者	gui wu zhe	67
+鬼玄武	gui xuan wu	12
+鬼之鞭	gui zhi bian	58
+鬼之岛	gui zhi dao	13
+鬼之一族	gui zhi yi zu	16
+黑羽织	hei yu zhi	46
+花实兼备	hua shi jian bei	5
+幻魔王	huan mo wang	17
+黄金魔神像	huang jin mo shen xiang	11
+黄羽织	huang yu zhi	49
+吉尔丹斯坦	ji er dan si tan	8
+疾风刀	ji feng dao	59
+集魂之箭	ji hun zhi jian	32
+今川义元	jin chuan yi yuan	24
+卡比当娜	ka bi dang na	4
+空牙刀	kong ya dao	63
+雷闪枪	lei shan qiang	56
+雷斩刀	lei zhan dao	61
+雷之箭	lei zhi jian	33
+柳生十兵卫	liu sheng shi bing wei	28
+绿羽织	lv yu zhi	51
+明智左马介	ming zhi zuo ma jie	65
+魔空间	mo kong jian	31
+魔空石	mo kong shi	1
+木下藤吉郎	mu xia teng ji lang	18
+奇尔迪斯坦	qi er di si tan	38
+青羽织	qing yu zhi	53
+泉州界	quan zhou jie	7
+人间五十年宛如梦幻天下之内岂有长生不灭者	ren jian wu shi nian wan ru meng huan tian xia zhi nei qi you chang sheng bu mie zhe	2
+森阑丸	sen lan wan	40
+圣米歇尔山	sheng mi xie er shan	30
+时空扭曲装置	shi kong niu qu zhuang zhi	37
+天狗宝箱	tian gou bao xiang	29
+天双刃	tian shuang ren	64
+桶狭间奇袭	tong xia jian qi xi	25
+小谷城防卫战	xiao gu cheng fang wei zhan	15
+雪姬	xue ji	26
+鸦天狗	ya tian gou	43
+炎龙剑	yan long jian	60
+炎蛇剑	yan she jian	57
+炎之箭	yan zhi jian	35
+羽柴秀吉	yu chai xiu ji	9
+织田信长	zhi tian xin chang	45
+紫羽织	zi yu zhi	47
+总言和尚	zong yan he shang	20
+左马介	zuo ma jie	66

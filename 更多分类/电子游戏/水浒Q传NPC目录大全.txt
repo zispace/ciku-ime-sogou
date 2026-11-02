@@ -1,0 +1,117 @@
+# 词库名称: 水浒Q传 NPC目录大全
+# 词库分类: 水浒q传
+# 词库描述: 原来有下过,只是没有NPC名字,今天来补上 全写下来有够累的,望各位大虾支持. 因为超时,写了2遍,疯~~
+# 词条样例: 科学怪人、水母妹妹、刘公子、章鱼弟弟、剑晨、地牢守卫
+# 解析词数: 110
+# 解析异常: 0
+
+安道全	an dao quan	4
+白胜	bai sheng	2
+帮派传送员	bang pai chuan song yuan	74
+北颓	bei tui	31
+镖头	biao tou	105
+捕快小包	bu kuai xiao bao	15
+蔡福	cai fu	63
+采集协会会长	cai ji xie hui hui zhang	70
+蔡庆	cai qing	64
+当铺老板	dang pu lao ban	19
+地牢守卫	di lao shou wei	92
+动物协会会长	dong wu xie hui hui zhang	49
+东鞋	dong xie	34
+赌场打手	du chang da shou	87
+二娘	er niang	55
+防具店老板	fang ju dian lao ban	26
+房屋管理员	fang wu guan li yuan	75
+公益赛场接待员	gong yi sai chang jie dai yuan	104
+何九叔	he jiu shu	3
+护卫队队员	hu wei dui dui yuan	39
+皇甫端	huang fu duan	13
+叽里呱啦	ji li gua la	7
+假举人	jia ju ren	68
+家奴	jia nu	51
+剑晨	jian chen	93
+江湖郎中	jiang hu lang zhong	100
+酒保	jiu bao	72
+酒摊老板	jiu tan lao ban	41
+科学怪人	ke xue guai ren	108
+快刀手郭志	kuai dao shou guo zhi	96
+老江湖随风	lao jiang hu sui feng	30
+老六	lao liu	9
+李固	li gu	62
+李逵	li kui	12
+礼物使者	li wu shi zhe	11
+李员外	li yuan wai	61
+猎户	lie hu	48
+零零喜	ling ling xi	1
+柳传风	liu chuan feng	82
+刘公子	liu gong zi	102
+流氓甲	liu mang jia	47
+卢俊义	lu jun yi	65
+绿林军师	lu lin jun shi	43
+落魄僧人	luo po seng ren	84
+罗宣	luo xuan	86
+南犬	nan quan	33
+牛二	niu er	91
+奇怪的小猪	qi guai de xiao zhu	24
+齐香妆	qi xiang zhuang	17
+钱庄老板	qian zhuang lao ban	22
+秦湘	qin xiang	35
+清风真人	qing feng zhen ren	60
+山民	shan min	36
+商会管事	shang hui guan shi	101
+赏金大师	shang jin da shi	77
+沈京兵	shen jing bing	81
+神秘商人	shen mi shang ren	8
+饰品店老板	shi pin dian lao ban	23
+守村的狗娃	shou cun de gou wa	20
+守村的牛二	shou cun de niu er	21
+守门人	shou men ren	71
+水货船老板娘	shui huo chuan lao ban niang	103
+水母弟弟	shui mu di di	107
+水母妹妹	shui mu mei mei	106
+送礼协会会长	song li xie hui hui zhang	83
+宋婆婆	song po po	29
+宋小雨	song xiao yu	28
+王妈妈	wang ma ma	59
+王婆	wang po	44
+王叔	wang shu	54
+武大郎	wu da lang	52
+武器店老板	wu qi dian lao ban	27
+武松	wu song	42
+吴用	wu yong	57
+西犊	xi du	32
+小不点	xiao bu dian	6
+小松松	xiao song song	18
+新秀指导师	xin xiu zhi dao shi	10
+星石商人	xing shi shang ren	73
+星秀村长老	xing xiu cun zhang lao	16
+衙役	ya yi	109
+燕青	yan qing	90
+燕妖	yan yao	37
+阳谷县县令	yang gu xian xian ling	53
+杨洪	yang hong	38
+杨志	yang zhi	94
+药店老板	yao dian lao ban	25
+驿站售票员	yi zhan shou piao yuan	5
+一只狗	yi zhi gou	99
+应天府丫环	ying tian fu ya huan	80
+永仁哥	yong ren ge	97
+右舍	you she	45
+月老	yue lao	110
+郓哥	yun ge	50
+杂货摊老板	za huo tan lao ban	14
+曾家大虎	zeng jia da hu	79
+曾家二虎	zeng jia er hu	78
+张孔目	zhang kong mu	85
+张龙	zhang long	89
+张天师	zhang tian shi	76
+章鱼弟弟	zhang yu di di	98
+章鱼妹妹	zhang yu mei mei	66
+长者	zhang zhe	69
+赵虎	zhao hu	88
+珍宝货商	zhen bao huo shang	67
+珍宝商人	zhen bao shang ren	58
+知府	zhi fu	95
+猪头三	zhu tou san	40
+紫阳真人	zi yang zhen ren	56
+左邻	zuo lin	46

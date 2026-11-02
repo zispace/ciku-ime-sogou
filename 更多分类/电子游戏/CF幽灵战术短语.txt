@@ -1,0 +1,64 @@
+# 词库名称: CF幽灵战术短语
+# 词库分类: 网游
+# 词库描述: 穿越火线中幽灵模式常用的聊天和通讯短语以及心理战短语
+# 词条样例: 左边、后边、上面、天花板、匪家、失落的遗迹
+# 解析词数: 57
+# 解析异常: 0
+
+背后	bei hou	56
+别拆包	bie chai bao	5
+别乱走	bie luan zou	26
+不要乱突突啊听呼吸	bu yao luan tu tu a ting hu xi	29
+长管道	chang guan dao	8
+大家不要内杠	da jia bu yao nei gang	3
+大跳	da tiao	11
+大厅	da ting	42
+打野战	da ye zhan	13
+第特种部队	di te zhong bu dui	15
+地下研究所	di xia yan jiu suo	38
+放水	fang shui	6
+匪家	fei jia	44
+管道里	guan dao li	47
+光里有影子	guang li you ying zi	30
+鬼鬼	gui gui	46
+鬼鬼别在箱子后面呆着	gui gui bie zai xiang zi hou mian dai zhe	31
+鬼鬼你呆在那安全吗	gui gui ni dai zai na an quan ma	34
+鬼鬼你在楼上干嘛	gui gui ni zai lou shang gan ma	33
+鬼鬼你站着不动找打啊	gui gui ni zhan zhe bu dong zhao da a	22
+鬼来了	gui lai le	55
+鬼跳	gui tiao	48
+鬼跳漏了	gui tiao lou le	32
+海底研究所	hai di yan jiu suo	39
+后边	hou bian	52
+假呼吸	jia hu xi	10
+仅仅是听呼吸而已	jin jin shi ting hu xi er yi	2
+警家	jing jia	43
+卡管道	ka guan dao	23
+卡呼吸	ka hu xi	9
+看包	kan bao	27
+狼穴	lang xue	37
+楼上	lou shang	41
+你别跟着我	ni bie gen zhe wo	4
+其实没那么多主要是农民多	qi shi mei na me duo zhu yao shi nong min duo	1
+人梯	ren ti	28
+三代跳	san dai tiao	12
+上面	shang mian	51
+什么破枪	shen me po qiang	19
+失落的遗迹	shi luo de yi ji	40
+水里	shui li	50
+天花板	tian hua ban	45
+往那扔雷	wang na reng lei	17
+往那扔闪	wang na reng shan	16
+我刀法不行	wo dao fa bu xing	21
+我的枪没耐久了	wo de qiang mei nai jiu le	18
+我枪法太次	wo qiang fa tai ci	20
+先别拆包	xian bie chai bao	35
+箱子后面	xiang zi hou mian	49
+小心	xiao xin	57
+掩护	yan hu	36
+用手雷炸	yong shou lei zha	7
+右边	you bian	53
+幽灵野战队	you ling ye zhan dui	14
+注意脚步声	zhu yi jiao bu sheng	25
+自首不爆头	zi shou bu bao tou	24
+左边	zuo bian	54

@@ -1,0 +1,71 @@
+# 词库名称: 卓越之剑用词
+# 词库分类: 网游
+# 词库描述: 姿势地图怪物名称
+# 词条样例: 攻防平衡、军刀双持、巨剑守备、拖剑劈砍、巨剑之怒
+# 解析词数: 64
+# 解析异常: 0
+
+阿尔奎特	a er kui te	0
+埃格	ai ge	30
+艾米莉	ai mi li	19
+安德烈	an de lie	29
+安德鲁	an de lu	21
+安吉丽娜	an ji li na	23
+奥修	ao xiu	15
+拜尔罗	bai er luo	1
+班彼罗德	ban bi luo de	28
+贝斯佩雷拉	bei si pei lei la	6
+匕首双持	bi shou shuang chi	43
+冰霜操控	bing shuang cao kong	40
+冰霜驾御	bing shuang jia yu	38
+冰霜召唤	bing shuang zhao huan	39
+布里顿	bu li dun	5
+布鲁妮	bu lu ni	32
+长斧守备	chang fu shou bei	47
+长剑守备	chang jian shou bei	58
+长剑双持	chang jian shuang chi	59
+单手持匕	dan shou chi bi	44
+蒂布伦	di bu lun	18
+弗雷西奥	fu lei xi ao	9
+格兰玛	ge lan ma	13
+格蕾丝	ge lei si	26
+格罗特	ge luo te	16
+攻防平衡	gong fang ping heng	61
+何塞	he sai	25
+火焰驾御	huo yan jia yu	41
+火焰召唤	huo yan zhao huan	42
+疾风腿法	ji feng tui fa	63
+击剑刺击	ji jian ci ji	56
+击剑横扫	ji jian heng sao	55
+击剑双持	ji jian shuang chi	54
+巨剑守备	ju jian shou bei	51
+巨剑之怒	ju jian zhi nu	48
+军刀双持	jun dao shuang chi	52
+卡托比	ka tuo bi	7
+凯瑟琳	kai se lin	11
+凯特拉	kai te la	2
+抗剑劈砍	kang jian pi kan	49
+科贝拉	ke bei la	24
+克劳德	ke lao de	34
+雷波多	lei bo duo	33
+雷电操控	lei dian cao kong	37
+雷电召唤	lei dian zhao huan	36
+丽绮	li qi	35
+丽萨	li sa	20
+洛克	luo ke	17
+罗米娜	luo mi na	12
+罗密欧	luo mi ou	31
+普罗托	pu luo tuo	4
+强化守备	qiang hua shou bei	60
+萨里夫	sa li fu	27
+圣殿骑士	sheng dian qi shi	14
+苏浩	su hao	22
+梭镖守备	suo biao shou bei	45
+塔尔格	ta er ge	3
+挺枪守备	ting qiang shou bei	46
+拖剑劈砍	tuo jian pi kan	50
+弯刀劈砍	wan dao pi kan	53
+雅克金	ya ke jin	8
+战锤守备	zhan chui shou bei	57
+自然拳法	zi ran quan fa	62
+自由搏击	zi you bo ji	64

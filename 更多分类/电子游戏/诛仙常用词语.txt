@@ -1,0 +1,60 @@
+# 词库名称: 诛仙常用词语
+# 词库分类: 网游
+# 词库描述: 常用词语（包括材料、F、配方等等）
+# 词条样例: 赤铜、离火木、璞玉配方、凤羽配方、圣泉配方
+# 解析词数: 53
+# 解析异常: 0
+
+辟邪珠	bi xie zhu	24
+不眠符	bu mian fu	44
+补天符	bu tian fu	52
+赤铜	chi tong	34
+粗棉布	cu mian bu	31
+粗皮	cu pi	40
+定心珠	ding xin zhu	23
+凤羽配方	feng yu pei fang	9
+腐尸岩	fu shi yan	20
+鬼哭砂	gui ku sha	21
+鬼幕配方	gui mu pei fang	6
+喝言配方	he yan pei fang	5
+火铜	huo tong	33
+坚盾符	jian dun fu	50
+坚体符	jian ti fu	42
+精铁	jing tie	32
+狂木配方	kuang mu pei fang	7
+离火木	li huo mu	17
+利矛符	li mao fu	51
+炼器符	lian qi fu	53
+罗纹布	luo wen bu	29
+玛瑙石	ma nao shi	16
+棉线	mian xian	14
+魔铃配方	mo ling pei fang	8
+凝神符	ning shen fu	41
+缥缈符	piao miao fu	46
+璞玉配方	pu yu pei fang	12
+情花露	qing hua lu	27
+清心符	qing xin fu	43
+软皮	ruan pi	38
+软香绫	ruan xiang ling	36
+扇魂配方	shan hun pei fang	3
+扇灵配方	shan ling pei fang	4
+扇魄配方	shan po pei fang	2
+圣泉配方	sheng quan pei fang	1
+生咒配方	sheng zhou pei fang	10
+石榴石	shi liu shi	15
+水曲柳	shui qu liu	18
+素纱	su sha	37
+细皮	xi pi	39
+仙狐涎	xian hu xian	26
+逍遥符	xiao yao fu	45
+玄铜配方	xuan tong pei fang	11
+亚麻布	ya ma bu	30
+炎炽珠	yan chi zhu	25
+益血符	yi xue fu	49
+阴风石	yin feng shi	22
+鹰眼符	ying yan fu	47
+幽泉水	you quan shui	28
+真气符	zhen qi fu	48
+珠光线	zhu guang xian	13
+紫檀木	zi tan mu	19
+紫烟罗	zi yan luo	35

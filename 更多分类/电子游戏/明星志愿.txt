@@ -1,0 +1,101 @@
+# 词库名称: 明星志愿
+# 词库分类: 单机
+# 词库描述: 居然没有明星志愿的词库！
+# 词条样例: 莫筱筠、方若绮、席若芸、郝友乾、路敏、欧凯文
+# 解析词数: 94
+# 解析异常: 0
+
+翱翔安	ao xiang an	61
+翱翔天际	ao xiang tian ji	62
+彩虹影业	cai hong ying ye	21
+蔡雅淑	cai ya shu	23
+晨袍	chen pao	9
+陈奕夫	chen yi fu	44
+城仲瑄	cheng zhong xuan	16
+大侠金牌	da xia jin pai	2
+丹尼斯	dan ni si	73
+杜司臣	du si chen	12
+杜云芊	du yun qian	54
+范晓爱	fan xiao ai	80
+方若绮	fang ruo qi	94
+腐女之爱	fu nv zhi ai	10
+高明权	gao ming quan	43
+高雄	gao xiong	41
+耿言颢	geng yan hao	46
+古芊菁	gu qian jing	87
+关古威	guan gu wei	82
+郝友乾	hao you qian	89
+贺总	he zong	63
+混小子	hun xiao zi	29
+季青平	ji qing ping	52
+纪翔	ji xiang	71
+纪薰	ji xun	70
+加贺大泽	jia he da ze	59
+结局未完	jie ju wei wan	37
+金皓薰	jin hao xun	72
+金萱媛	jin xuan yuan	50
+井蕾	jing lei	27
+钜子经纪	ju zi jing ji	15
+康皓	kang hao	25
+克烈斯	ke lie si	57
+黎华	li hua	93
+莉铃	li ling	45
+林芬芬	lin fen fen	69
+林立翔	lin li xiang	68
+林妮雯	lin ni wen	85
+聆香	ling xiang	48
+路风	lu feng	75
+路敏	lu min	76
+马秋慧	ma qiu hui	31
+马智文	ma zhi wen	32
+梦登丰美容机构	meng deng feng mei rong ji gou	19
+明星闯通关	ming xing chuang tong guan	6
+明星志愿闯通关	ming xing zhi yuan chuang tong guan	33
+摩登时代	mo deng shi dai	1
+莫叔	mo shu	39
+莫筱筠	mo xiao jun	86
+穆勒家族	mu le jia zu	3
+慕容和希	mu rong he xi	17
+欧宝娱乐城	ou bao yu le cheng	28
+欧凯文	ou kai wen	91
+欧怡青	ou yi qing	56
+彭胡	peng hu	42
+钱有富	qian you fu	51
+乔亚影业	qiao ya ying ye	20
+清水翔太	qing shui xiang tai	4
+求爱事务所	qiu ai shi wu suo	7
+桑禾蓓	sang he bei	67
+沈惟真	shen wei zhen	18
+圣心慈善院	sheng xin ci shan yuan	22
+史蒂芬	shi di fen	74
+苏嫚君	su man jun	77
+孙小美	sun xiao mei	5
+甜美小红帽装	tian mei xiao hong mao zhuang	8
+甜蜜乐章	tian mi yue zhang	36
+天晴	tian qing	66
+童靖阳	tong jing yang	83
+王洁安	wang jie an	30
+王瑞恩	wang rui en	90
+卫亚	wei ya	49
+温宁珊	wen ning shan	88
+希奇	xi qi	14
+席若芸	xi ruo yun	92
+夏以军	xia yi jun	11
+萧依莉	xiao yi li	78
+新名纱雪	xin ming sha xue	58
+星光圆舞曲	xing guang yuan wu qu	35
+星星公主	xing xing gong zhu	81
+徐世杰	xu shi jie	13
+杨安妤	yang an yu	55
+姚子奇	yao zi qi	65
+姚子莹	yao zi ying	64
+艺能天王	yi neng tian wang	40
+银色幻想曲	yin se huan xiang qu	34
+永振电视	yong zhen dian shi	53
+游戏恋曲	you xi lian qu	38
+袁佩琪	yuan pei qi	24
+原少纬	yuan shao wei	47
+甄红	zhen hong	79
+钟湘	zhong xiang	26
+周映彤	zhou ying tong	60
+朱莉	zhu li	84

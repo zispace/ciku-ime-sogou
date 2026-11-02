@@ -1,0 +1,97 @@
+# 词库名称: 爱情流浪魚
+# 词库分类: 网游
+# 词库描述: 我的
+# 词条样例: 暗巫、虎啸、狂扫八方、疾风斩、磐石形态
+# 解析词数: 90
+# 解析异常: 0
+
+暗巫	an wu	89
+阪泉	ban quan	60
+北斗	bei dou	21
+北斗神石	bei dou shen shi	16
+北海市合浦县山口镇两广市场	bei hai shi he pu xian shan kou zhen liang guang shi chang	63
+北郡	bei jun	62
+奔雷	ben lei	76
+变身卷轴	bian shen juan zhou	43
+财神宝箱	cai shen bao xiang	42
+长恬符	chang tian fu	8
+陈琳	chen lin	67
+陈秋月	chen qiu yue	64
+陈榆	chen yu	68
+赤水	chi shui	47
+炽铜矿石	chi tong kuang shi	31
+丛雨沼泽	cong yu zhao ze	59
+地裂斩	di lie zhan	85
+东离草原	dong li cao yuan	46
+断壁谷	duan bi gu	52
+法师	fa shi	88
+分身斩	fen shen zhan	79
+伏羲陵墓道	fu xi ling mu dao	45
+海魂水晶	hai hun shui jing	6
+寒光斩	han guang zhan	86
+寒铁矿石	han tie kuang shi	32
+虎啸	hu xiao	84
+华夏天书	hua xia tian shu	34
+幻海二层	huan hai er ceng	3
+幻海三层	huan hai san ceng	2
+幻海四层	huan hai si ceng	1
+幻海一层	huan hai yi ceng	4
+环佩	huan pei	10
+幻身晶石	huan shen jing shi	22
+幻师	huan shi	90
+回城卷轴	hui cheng juan zhou	35
+晖明丹	hui ming dan	71
+集丹晶石	ji dan jing shi	27
+疾风斩	ji feng zhan	77
+金元宝	jin yuan bao	44
+惊天一击	jing tian yi ji	74
+经验蓄积瓶	jing yan xu ji ping	41
+聚法晶石	ju fa jing shi	23
+巨人野	ju ren ye	55
+决灭斩	jue mie zhan	75
+狂扫八方	kuang sao ba fang	81
+昆仑	kun lun	48
+琅琊盆地	lang ya pen di	51
+雷霆震击	lei ting zhen ji	80
+李彩云	li cai yun	66
+离火翡翠	li huo fei cui	7
+李世广	li shi guang	70
+林海	lin hai	53
+灵念晶石	ling nian jing shi	24
+六方金刚石	liu fang jin gang shi	5
+龙吟	long yin	83
+墨银矿石	mo yin kuang shi	30
+暮秀雨林	mu xiu yu lin	58
+南郡	nan jun	57
+内丹	nei dan	9
+宁海洲	ning hai zhou	50
+磐石形态	pan shi xing tai	72
+潘小静	pan xiao jing	65
+骑灵珠	qi ling zhu	37
+秋枫原	qiu feng yuan	54
+天行	tian hang	20
+天行神石	tian hang shen shi	15
+天圣原	tian sheng yuan	61
+铜板	tong ban	39
+同心结	tong xin jie	38
+望月	wang yue	19
+望月神石	wang yue shen shi	14
+乌金矿石	wu jin kuang shi	29
+五色羽	wu se yu	11
+无相	wu xiang	18
+无相神石	wu xiang shen shi	13
+西烈荒原	xi lie huang yuan	49
+镶嵌要诀	xiang qian yao jue	33
+羞辱	xiu ru	82
+蓄势形态	xu shi xing tai	78
+轩辕	xuan yuan	56
+杨扬	yang yang	69
+银元宝	yin yuan bao	40
+御魔晶石	yu mo jing shi	26
+元如	yuan ru	17
+元如神石	yuan ru shen shi	12
+月痕晶石	yue hen jing shi	28
+战魂晶石	zhan hun jing shi	25
+战士	zhan shi	87
+战意滔天	zhan yi tao tian	73
+祝福之石	zhu fu zhi shi	36

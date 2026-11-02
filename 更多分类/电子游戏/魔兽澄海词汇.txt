@@ -1,0 +1,99 @@
+# 词库名称: 魔兽澄海词汇
+# 词库分类: 单机
+# 词库描述: 这里有所有的澄海词汇，名人，以及各个战队。
+# 词条样例: 大法、大法师、娜迦、蛇女、恶魔
+# 解析词数: 92
+# 解析异常: 0
+
+暗影猎手	an ying lie shou	25
+八次	ba ci	6
+八狼	ba lang	15
+斑点狗	ban dian gou	12
+悲痛	bei tong	19
+笨笨	ben ben	45
+残情	can qing	33
+仓木麻衣	cang mu ma yi	2
+沉默	chen mo	60
+惩罚	cheng fa	18
+澄海	cheng hai	34
+澄海十大狂人	cheng hai shi da kuang ren	32
+赤匪	chi fei	47
+虫子	chong zi	71
+传送	chuan song	39
+村姑	cun gu	31
+大法	da fa	89
+大法师	da fa shi	88
+大技	da ji	50
+大侠	da xia	13
+单娃	dan wa	10
+帝释天	di shi tian	44
+点金	dian jin	76
+恶魔	e mo	77
+凡凡	fan fan	54
+疯队	feng dui	61
+风色	feng se	46
+公主	gong zhu	4
+光明游侠	guang ming you xia	92
+海妖	hai yao	85
+浩别	hao bie	52
+浩方	hao fang	51
+黑暗游侠	hei an you xia	90
+红名	hong ming	22
+坏气	huai qi	20
+黄泉	huang quan	3
+火魔	huo mo	69
+剑圣	jian sheng	79
+桀骜	jie ao	49
+禁摩	jin mo	59
+飓风	ju feng	58
+恐惧	kong ju	68
+狂队	kuang dui	62
+拉拉	la la	17
+老虎	lao hu	84
+老脸	lao lian	48
+老头	lao tou	5
+龙腾天下	long teng tian xia	11
+路飞	lu fei	43
+猫妖	mao yao	23
+梦队	meng dui	27
+名人	ming ren	24
+魔队	mo dui	30
+娜迦	na jia	87
+奶牛	nai niu	42
+奶油	nai you	63
+牛大力	niu da li	37
+牛小力	niu xiao li	36
+女祭司	nv ji si	83
+沙加	sha jia	65
+山丘	shan qiu	75
+少爷	shao ye	8
+蛇棒	she bang	56
+蛇女	she nv	86
+深渊	shen yuan	74
+圣队	sheng dui	29
+圣骑士	sheng qi shi	78
+兽王	shou wang	81
+守望	shou wang	80
+双传	shuang chuan	38
+死扛	si kang	40
+死骑	si qi	67
+听剑	ting jian	41
+无虐不成长	wu nue bu cheng zhang	1
+巫妖	wu yao	66
+无缘无尽	wu yuan wu jin	35
+下狼洞	xia lang dong	9
+先知	xian zhi	70
+小黑	xiao hei	91
+小强	xiao qiang	73
+小侠	xiao xia	14
+小小强	xiao xiao qiang	72
+小丫	xiao ya	57
+修补匠	xiu bu jiang	82
+秀队	xiu dui	28
+摇摆	yao bai	7
+野战	ye zhan	26
+胤真	yin zhen	64
+哟哟	yo yo	55
+张娜拉	zhang na la	16
+紫夜冰封	zi ye bing feng	21
+佐佐	zuo zuo	53

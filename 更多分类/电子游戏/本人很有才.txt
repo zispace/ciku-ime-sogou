@@ -1,0 +1,166 @@
+# 词库名称: 本人很有才
+# 词库分类: 网游
+# 词库描述: 3界
+# 词条样例: 长孙无忌、李绩、贾岛、杜如晦、鉴真
+# 解析词数: 159
+# 解析异常: 0
+
+安史之乱	an shi zhi luan	83
+白堤	bai di	72
+白琉璃	bai liu li	20
+白马寺	bai ma si	75
+步兵校尉	bu bing xiao wei	59
+步辇图	bu nian tu	108
+捕蛇者说	bu she zhe shuo	105
+布鞋	bu xie	33
+彩虹	cai hong	7
+曹操	cao cao	38
+草还丹	cao hai dan	44
+岑参	cen shen	49
+长安	chang an	84
+长恨歌	chang hen ge	110
+陈玄奘	chen xuan zang	40
+程知节	cheng zhi jie	60
+吹牛王	chui niu wang	17
+春节	chun jie	29
+春望	chun wang	112
+此恨绵绵无绝期	ci hen mian mian wu jue qi	1
+刺猬	ci wei	54
+大蝙蝠	da bian fu	27
+大乘佛法	da cheng fo fa	39
+大唐西域记	da tang xi yu ji	114
+打造技巧	da zao ji qiao	6
+狄仁杰	di ren jie	140
+杜甫	du fu	118
+杜工部	du gong bu	119
+杜牧	du mu	15
+杜如晦	du ru hui	145
+哆啦梦	duo a meng	67
+躲闪	duo shan	24
+方寸山	fang cun shan	56
+房玄龄	fang xuan ling	146
+龟丞相	gui cheng xiang	41
+国色天香	guo se tian xiang	47
+郭子仪	guo zi yi	135
+韩愈	han yu	125
+浩然	hao ran	53
+怀素	huai su	156
+黄巢	huang chao	155
+黄历	huang li	32
+贾岛	jia dao	147
+间关莺语花底滑	jian guan ying yu hua di hua	93
+健身术	jian shen shu	48
+鉴真	jian zhen	143
+江南春	jiang nan chun	103
+狡猾	jiao hua	68
+教师	jiao shi	82
+金刚经	jin gang jing	106
+绝句	jue ju	81
+来俊臣	lai jun chen	141
+蓝田日暖玉生烟	lan tian ri nuan yu sheng yan	96
+浪淘风簸自天涯	lang tao feng bo zi tian ya	97
+李白	li bai	129
+李淳风	li chun feng	132
+李绩	li ji	148
+李林甫	li lin fu	142
+李隆基	li long ji	134
+李商隐	li shang yin	117
+李渊	li yuan	154
+炼金术	lian jin shu	57
+凌烟阁洛阳	ling yan ge luo yang	88
+柳公权	liu gong quan	131
+柳树	liu shu	76
+柳永	liu yong	21
+刘禹锡	liu yu xi	152
+柳宗元	liu zong yuan	124
+禄东赞	lu dong zan	139
+庐山	lu shan	86
+骆宾王	luo bin wang	153
+马芳	ma fang	45
+每个月	mei ge yue	63
+魔王寨	mo wang zhai	55
+你也来了	ni ye lai le	18
+砒霜	pi shuang	28
+瀑布	pu bu	70
+菩萨蛮	pu sa man	3
+普陀山	pu tuo shan	11
+七言	qi yan	74
+千里江陵一日还	qian li jiang ling yi ri huan	100
+强身术	qiang shen shu	2
+巧克力棒	qiao ke li bang	64
+秦琼	qin qiong	151
+秦王	qin wang	123
+秋天	qiu tian	77
+三别	san bie	107
+山河险峻	shan he xian jun	51
+上官婉儿	shang guan wan er	127
+少数民族	shao shu min zu	25
+师说	shi shuo	111
+叔宝	shu bao	150
+蜀道难	shu dao nan	36
+数字诗	shu zi shi	12
+谁家新燕啄春泥	shui jia xin yan zhuo chun ni	92
+松赞干布	song zan gan bu	138
+宋真宗	song zhen zong	42
+孙思邈	sun si miao	122
+泰山	tai shan	87
+太上老君	tai shang lao jun	50
+唐诗	tang shi	80
+陶渊明	tao yuan ming	34
+滕王阁序	teng wang ge xu	104
+天可汗	tian ke han	133
+头部	tou bu	37
+吐蕃	tu bo	91
+推背图	tui bei tu	113
+瓦岗寨	wa gang zhai	89
+万条垂下绿丝绦	wan tiao chui xia lv si tao	98
+王维	wang wei	116
+渭城朝雨邑轻尘	wei cheng chao yu yi qing chen	101
+魏征	wei zheng	136
+温度计	wen du ji	69
+吴道子	wu dao zi	121
+五柳先生	wu liu xian sheng	16
+五言绝句	wu yan jue ju	79
+武则天	wu ze tian	128
+西安	xi an	85
+西洲曲	xi zhou qu	52
+相对论	xiang dui lun	66
+相见时难别亦难	xiang jian shi nan bie yi nan	102
+香山居士	xiang shan ju shi	115
+相思	xiang si	13
+小白兔	xiao bai tu	65
+小弦切切如私语	xiao xian qie qie ru si yu	99
+小小虎	xiao xiao hu	62
+小雨	xiao yu	73
+蟹将	xie jiang	61
+新唐书	xin tang shu	109
+行宫	xing gong	14
+玄武门	xuan wu men	90
+薛仁贵	xue ren gui	120
+眼镜	yan jing	10
+晏婴	yan ying	144
+颜真卿	yan zhen qing	130
+杨贵妃	yang gui fei	159
+杨玉环	yang yu huan	158
+雨花桥	yu hua qiao	46
+雨伞	yu san	31
+与世同君	yu shi tong jun	58
+冤魂不散	yuan hun bu san	4
+远上寒山石径斜	yuan shang han shan shi jing xie	95
+枣树	zao shu	78
+长孙无忌	zhang sun wu ji	149
+张先	zhang xian	9
+张旭	zhang xu	157
+张仲景	zhang zhong jing	23
+贞观	zhen guan	71
+只是近黄昏	zhi shi jin huang hun	8
+职位低下	zhi wei di xia	19
+蜘蛛精	zhi zhu jing	35
+中书省	zhong shu sheng	30
+主持方丈	zhu chi fang zhang	26
+诸葛亮	zhu ge liang	5
+褚遂良	zhu sui liang	126
+朱温	zhu wen	137
+自将磨洗认前朝	zi jiang mo xi ren qian chao	94
+紫色	zi se	22
+左眼	zuo yan	43

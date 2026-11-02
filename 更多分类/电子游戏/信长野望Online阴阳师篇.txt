@@ -1,0 +1,287 @@
+# 词库名称: 信长野望Online 阴阳师篇
+# 词库分类: 网游
+# 词库描述: 信长野望Online 阴阳师篇。现包含阴阳师职业各类技能名称，若还有相应技能或者有关阴阳师职业相关词语，欢迎加入、修改。
+# 词条样例: 方士之心得五、方士之心得六、土方术一、土方术三、水方术三、水方术五
+# 解析词数: 280
+# 解析异常: 0
+
+百鬼夜行	bai gui ye xing	13
+冰槌二	bing chui er	163
+冰槌三	bing chui san	158
+冰槌四	bing chui si	40
+冰槌一	bing chui yi	169
+冰晶	bing jing	44
+裁缝丙	cai feng bing	77
+裁缝辰	cai feng chen	65
+裁缝丑	cai feng chou	68
+裁缝丁	cai feng ding	76
+裁缝庚	cai feng geng	73
+裁缝癸	cai feng gui	70
+裁缝己	cai feng ji	74
+裁缝甲	cai feng jia	215
+裁缝卯	cai feng mao	66
+裁缝壬	cai feng ren	71
+裁缝申	cai feng shen	61
+裁缝巳	cai feng si	64
+裁缝未	cai feng wei	62
+裁缝午	cai feng wu	63
+裁缝戊	cai feng wu	75
+裁缝辛	cai feng xin	72
+裁缝戌	cai feng xu	59
+裁缝乙	cai feng yi	78
+裁缝寅	cai feng yin	67
+裁缝酉	cai feng you	60
+裁缝子	cai feng zi	69
+材料采集丙	cai liao cai ji bing	202
+材料采集丁	cai liao cai ji ding	196
+材料采集甲	cai liao cai ji jia	216
+材料采集乙	cai liao cai ji yi	209
+长枪召唤	chang qiang zhao huan	97
+吹雪	chui xue	157
+催眠	cui mian	204
+大周天	da zhou tian	21
+刀剑召唤	dao jian zhao huan	100
+低速化二	di su hua er	129
+低速化三	di su hua san	124
+低速化一	di su hua yi	135
+低速咒雾二	di su zhou wu er	111
+低速咒雾三	di su zhou wu san	105
+低速咒雾四	di su zhou wu si	29
+低速咒雾一	di su zhou wu yi	117
+定身术	ding shen shu	119
+夺精气二	duo jing qi er	110
+夺精气三	duo jing qi san	104
+夺精气一	duo jing qi yi	116
+夺气合二	duo qi he er	112
+夺气合三	duo qi he san	106
+夺气合一	duo qi he yi	118
+夺生命力二	duo sheng ming li er	114
+夺生命力三	duo sheng ming li san	108
+夺生命力一	duo sheng ming li yi	120
+法衣入魂	fa yi ru hun	54
+反闭咒法	fan bi zhou fa	34
+防具锻炼	fang ju duan lian	58
+方士之匠二	fang shi zhi jiang er	239
+方士之匠六	fang shi zhi jiang liu	235
+方士之匠秘篇二	fang shi zhi jiang mi pian er	233
+方士之匠秘篇一	fang shi zhi jiang mi pian yi	234
+方士之匠三	fang shi zhi jiang san	238
+方士之匠四	fang shi zhi jiang si	237
+方士之匠五	fang shi zhi jiang wu	236
+方士之匠一	fang shi zhi jiang yi	240
+方士之心得二	fang shi zhi xin de er	279
+方士之心得六	fang shi zhi xin de liu	275
+方士之心得七	fang shi zhi xin de qi	274
+方士之心得三	fang shi zhi xin de san	278
+方士之心得四	fang shi zhi xin de si	277
+方士之心得五	fang shi zhi xin de wu	276
+方士之心得一	fang shi zhi xin de yi	280
+风槌二	feng chui er	127
+风槌三	feng chui san	122
+风槌四	feng chui si	38
+风槌一	feng chui yi	133
+风方术二	feng fang shu er	257
+风方术三	feng fang shu san	256
+风方术四	feng fang shu si	255
+风方术五	feng fang shu wu	254
+风方术一	feng fang shu yi	258
+风刃二	feng ren er	130
+风刃三	feng ren san	126
+风刃四	feng ren si	123
+风刃序	feng ren xu	138
+风刃一	feng ren yi	134
+封神	feng shen	24
+风行二	feng xing er	131
+风行三	feng xing san	125
+风行一	feng xing yi	137
+高位召唤术二	gao wei zhao huan shu er	222
+高位召唤术一	gao wei zhao huan shu yi	223
+光芒	guang mang	217
+光芒华	guang mang hua	85
+归还之术	gui huan zhi shu	195
+棍棒召唤	gun bang zhao huan	96
+黑暗二	hei an er	183
+黑暗三	hei an san	178
+黑暗一	hei an yi	189
+黑暗咒雾二	hei an zhou wu er	109
+黑暗咒雾三	hei an zhou wu san	103
+黑暗咒雾四	hei an zhou wu si	28
+黑暗咒雾一	hei an zhou wu yi	115
+轰雷	hong lei	45
+回归术	hui gui shu	194
+火方术二	huo fang shu er	262
+火方术三	huo fang shu san	261
+火方术四	huo fang shu si	260
+火方术五	huo fang shu wu	259
+火方术一	huo fang shu yi	263
+火行二	huo xing er	149
+火行三	huo xing san	143
+火行一	huo xing yi	155
+火焰二	huo yan er	148
+火焰三	huo yan san	144
+火焰四	huo yan si	141
+火焰序	huo yan xu	156
+火焰一	huo yan yi	152
+箭召唤	jian zhao huan	99
+焦热	jiao re	43
+结冻二	jie dong er	168
+结冻三	jie dong san	164
+结冻一	jie dong yi	172
+结界二	jie jie er	207
+结界三	jie jie san	200
+结界四	jie jie si	81
+结界一	jie jie yi	213
+禁咒夺	jin zhou duo	27
+禁咒缚	jin zhou fu	30
+禁咒绝	jin zhou jue	31
+精灵石召唤	jing ling shi zhao huan	87
+精神统一二	jing shen tong yi er	165
+精神统一三	jing shen tong yi san	160
+精神统一四	jing shen tong yi si	83
+精神统一一	jing shen tong yi yi	171
+酒召唤	jiu zhao huan	93
+雷槌二	lei chui er	181
+雷槌三	lei chui san	176
+雷槌四	lei chui si	41
+雷槌一	lei chui yi	187
+雷鸣二	lei ming er	184
+雷鸣三	lei ming san	180
+雷鸣四	lei ming si	177
+雷鸣序	lei ming xu	192
+雷鸣一	lei ming yi	188
+冷气二	leng qi er	166
+冷气三	leng qi san	162
+冷气四	leng qi si	159
+冷气序	leng qi xu	174
+冷气一	leng qi yi	170
+炼狱	lian yu	139
+烈风二	lie feng er	132
+烈风三	lie feng san	128
+烈风一	lie feng yi	136
+灵视	ling shi	210
+灵石召唤	ling shi zhao huan	90
+龙卷风	long juan feng	121
+略式结界	lue shi jie jie	80
+略式召唤	lue shi zhao huan	19
+魅妖之术	mei yao zhi shu	193
+迷惑	mi huo	199
+内丹法	nei dan fa	26
+内丹法二	nei dan fa er	23
+奇门遁甲	qi men dun jia	79
+犬神变身二	quan shen bian shen er	89
+犬神变身三	quan shen bian shen san	86
+犬神变身一	quan shen bian shen yi	92
+森罗万象	sen luo wan xiang	36
+僧衣入魂	seng yi ru hun	56
+神脚术二	shen jiao shu er	107
+神脚术一	shen jiao shu yi	113
+升龙	sheng long	42
+式符强化	shi fu qiang hua	3
+式符之书表	shi fu zhi shu biao	221
+式符之书表二	shi fu zhi shu biao er	220
+式符之书秘篇	shi fu zhi shu mi pian	219
+式符之书秘篇二	shi fu zhi shu mi pian er	218
+式神恢复二	shi shen hui fu er	15
+式神恢复一	shi shen hui fu yi	17
+式神强化二	shi shen qiang hua er	91
+式神强化一	shi shen qiang hua yi	98
+式神送还	shi shen song huan	14
+式神召唤二	shi shen zhao huan er	94
+式神召唤三	shi shen zhao huan san	88
+式神召唤一	shi shen zhao huan yi	102
+使役术二	shi yi shu er	16
+使役术一	shi yi shu yi	18
+手里剑召唤	shou li jian zhao huan	95
+水方术二	shui fang shu er	267
+水方术三	shui fang shu san	266
+水方术四	shui fang shu si	265
+水方术五	shui fang shu wu	264
+水方术一	shui fang shu yi	268
+水干入魂	shui gan ru hun	57
+水行二	shui xing er	167
+水行三	shui xing san	161
+水行一	shui xing yi	173
+太极阵	tai ji zhen	32
+逃走术入门	tao zou shu ru men	212
+逃走术应用	tao zou shu ying yong	206
+土方术二	tu fang shu er	272
+土方术三	tu fang shu san	271
+土方术四	tu fang shu si	270
+土方术五	tu fang shu wu	269
+土方术一	tu fang shu yi	273
+土行二	tu xing er	185
+土行三	tu xing san	179
+土行一	tu xing yi	191
+外丹法	wai dan fa	25
+外丹法二	wai dan fa er	22
+万雷	wan lei	175
+五雷法	wu lei fa	20
+五芒阵	wu mang zhen	37
+五行相生	wu xing xiang sheng	33
+仙道二	xian dao er	252
+仙道六	xian dao liu	248
+仙道三	xian dao san	251
+仙道四	xian dao si	250
+仙道五	xian dao wu	249
+仙道一	xian dao yi	253
+仙论二	xian lun er	225
+仙论三	xian lun san	224
+仙论一	xian lun yi	226
+小刀召唤	xiao dao zhao huan	101
+炎槌二	yan chui er	145
+炎槌三	yan chui san	140
+炎槌四	yan chui si	39
+炎槌一	yan chui yi	151
+业火二	ye huo er	150
+业火三	ye huo san	146
+业火一	ye huo yi	154
+意气消沈二	yi qi xiao chen er	147
+意气消沈三	yi qi xiao chen san	142
+意气消沈一	yi qi xiao chen yi	153
+隐形之术	yin xing zhi shu	203
+阴阳道二	yin yang dao er	229
+阴阳道三	yin yang dao san	228
+阴阳道四	yin yang dao si	227
+阴阳道一	yin yang dao yi	230
+阴阳家具丙	yin yang jia ju bing	51
+阴阳家具丁	yin yang jia ju ding	50
+阴阳家具庚	yin yang jia ju geng	47
+阴阳家具己	yin yang jia ju ji	48
+阴阳家具甲	yin yang jia ju jia	53
+阴阳家具戊	yin yang jia ju wu	49
+阴阳家具辛	yin yang jia ju xin	46
+阴阳家具乙	yin yang jia ju yi	52
+阴阳家具之书二	yin yang jia ju zhi shu er	231
+阴阳家具之书一	yin yang jia ju zhi shu yi	232
+召唤术二	zhao huan shu er	246
+召唤术三	zhao huan shu san	245
+召唤术四	zhao huan shu si	244
+召唤术五	zhao huan shu wu	243
+召唤术一	zhao huan shu yi	247
+召雷二	zhao lei er	186
+召雷三	zhao lei san	182
+召雷一	zhao lei yi	190
+真理之书二	zhen li zhi shu er	241
+真理之书一	zhen li zhi shu yi	242
+直衣入魂	zhi yi ru hun	55
+制作彩式符甲	zhi zuo cai shi fu jia	4
+制作攻式符甲	zhi zuo gong shi fu jia	12
+制作攻式符乙	zhi zuo gong shi fu yi	9
+制作护式符甲	zhi zuo hu shi fu jia	5
+制作护式符乙	zhi zuo hu shi fu yi	1
+制作妖式符甲	zhi zuo yao shi fu jia	11
+制作妖式符乙	zhi zuo yao shi fu yi	8
+制作愈式符甲	zhi zuo yu shi fu jia	6
+制作愈式符乙	zhi zuo yu shi fu yi	2
+制作咒式符甲	zhi zuo zhou shi fu jia	10
+制作咒式符乙	zhi zuo zhou shi fu yi	7
+咒缚二	zhou fu er	208
+咒缚三	zhou fu san	201
+咒缚一	zhou fu yi	214
+咒禁法	zhou jin fa	35
+咒杀二	zhou sha er	205
+咒杀三	zhou sha san	198
+咒杀四	zhou sha si	84
+咒杀一	zhou sha yi	211
+周天法	zhou tian fa	197
+周天法改	zhou tian fa gai	82

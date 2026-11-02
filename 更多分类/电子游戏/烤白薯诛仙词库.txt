@@ -1,0 +1,97 @@
+# 词库名称: 烤白薯 诛仙词库
+# 词库分类: 网游
+# 词库描述: 诛仙词库
+# 词条样例: 练器师毕纬天、钱庄掌柜金满仓、任务管理员傅应龙、帮会管理员方海平、仙工妙歌
+# 解析词数: 90
+# 解析异常: 0
+
+爱相依	ai xiang yi	28
+白日梦	bai ri meng	35
+白云道长	bai yun dao zhang	75
+半仙	ban xian	9
+帮会管理员方海平	bang hui guan li yuan fang hai ping	83
+比翼齐飞	bi yi qi fei	21
+裁缝任予璇	cai feng ren yu xuan	79
+仓库老板金铃音	cang ku lao ban jin ling yin	87
+痴心如故	chi xin ru gu	25
+大迦叶	da jia ye	26
+点金手	dian jin shou	6
+法济	fa ji	77
+飞天仙子林碧璇	fei tian xian zi lin bi xuan	85
+飞星传情	fei xing chuan qing	52
+逢赌必输	feng du bi shu	40
+郭元振	guo yuan zhen	56
+何隆尧	he long yao	72
+红旗不倒	hong qi bu dao	30
+护法金刚	hu fa jin gang	46
+花痴	hua chi	39
+剑痴	jian chi	47
+剑师林宗德	jian shi lin zong de	82
+见义勇为	jian yi yong wei	44
+金瓶儿	jin ping er	63
+君相知	jun xiang zhi	29
+君心思我心	jun xin si wo xin	23
+看破红尘	kan po hong chen	53
+狼见愁	lang jian chou	13
+练器师毕纬天	lian qi shi bi wei tian	90
+流波山超哥	liu bo shan chao ge	18
+门派新锐	men pai xin rui	50
+名医柳申仪	ming yi liu shen yi	81
+跑断腿啊跑断腿	pao duan tui a pao duan tui	31
+破军星君	po jun xing jun	15
+菩提须	pu ti xu	7
+戚嘉梦	qi jia meng	59
+钱庄掌柜金满仓	qian zhuang zhang gui jin man cang	86
+青龙	qing long	62
+青云门巨擎	qing yun men ju qing	49
+人才	ren cai	34
+任务管理员傅应龙	ren wu guan li yuan fu ying long	84
+锐利的刀	rui li de dao	42
+三目真君	san mu zhen jun	32
+散人	san ren	37
+杀人不用刀	sha ren bu yong dao	3
+摄魂幽使	she hun you shi	17
+沈墨儒	shen mo ru	73
+身轻如燕	shen qing ru yan	5
+神勇小白鼠	shen yong xiao bai shu	45
+神州十大杰出青年	shen zhou shi da jie chu qing nian	4
+手艺人	shou yi ren	20
+贪狼星君	tan lang xing jun	16
+唐琬儿	tang wan er	68
+腾云驾雾	teng yun jia wu	1
+替天行道	ti tian xing dao	11
+铁臂罗汉	tie bi luo han	10
+铁匠	tie jiang	38
+铁口神算	tie kou shen suan	19
+铁面判官	tie mian pan guan	12
+通灵客	tong ling ke	14
+王庆生	wang qing sheng	71
+卫道之士	wei dao zhi shi	51
+为情不悔	wei qing bu hui	22
+无间鬼使	wu jian gui shi	33
+吴民财	wu min cai	70
+奚人嵩	xi ren song	57
+侠义排名	xia yi pai ming	43
+仙工妙歌	xian gong miao ge	78
+小白兔爱心使者	xiao bai tu ai xin shi zhe	27
+小环	xiao huan	88
+小强	xiao qiang	64
+许青衣	xu qing yi	60
+玄学师李千寻	xuan xue shi li qian xun	69
+轩辕天师	xuan yuan tian shi	55
+养蜂人	yang feng ren	66
+杨通幽	yang tong you	54
+夜半三更撞上鬼	ye ban san geng zhuang shang gui	2
+一方名匠	yi fang ming jiang	41
+奕竹	yi zhu	65
+阴阳眼	yin yang yan	36
+幽姬	you ji	61
+游商蒋子贞	you shang jiang zi zhen	80
+与子携老	yu zi xie lao	8
+月老	yue lao	58
+占卜使者	zhan bu shi zhe	76
+赵绯燕	zhao fei yan	67
+执子之手	zhi zi zhi shou	24
+周一仙	zhou yi xian	89
+尊者	zun zhe	48
+左观鱼	zuo guan yu	74

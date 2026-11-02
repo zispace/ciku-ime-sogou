@@ -1,0 +1,82 @@
+# 词库名称: 问道小小词库
+# 词库分类: 网游
+# 词库描述: 问道小词库
+# 词条样例: 修行、除暴、龙五烧双、百花二烧双、百花四烧双
+# 解析词数: 75
+# 解析异常: 0
+
+八十副本	ba shi fu ben	51
+百花二烧双	bai hua er shao shuang	66
+百花六烧双	bai hua liu shao shuang	62
+百花七烧双	bai hua qi shao shuang	61
+百花三烧双	bai hua san shao shuang	65
+百花四烧双	bai hua si shao shuang	64
+百花五烧双	bai hua wu shao shuang	63
+百花一烧双	bai hua yi shao shuang	67
+帮忙巡山	bang mang xun shan	47
+帮派守护	bang pai shou hu	31
+帮战	bang zhan	32
+北海海盗	bei hai hai dao	41
+超级黑水晶	chao ji hei shui jing	20
+除暴	chu bao	74
+打你屁屁	da ni pi pi	16
+电精	dian jing	21
+发呆中	fa dai zhong	28
+伏魔	fu mo	52
+挂机摆摊	gua ji bai tan	37
+黑水晶	hei shui jing	19
+黄水晶	huang shui jing	6
+加我	jia wo	27
+九十副本	jiu shi fu ben	50
+九尾	jiu wei	22
+昆仑西烧双	kun lun xi shao shuang	60
+龙二烧双	long er shao shuang	72
+龙宫烧双	long gong shao shuang	54
+龙三烧双	long san shao shuang	71
+龙四烧双	long si shao shuang	70
+龙五烧双	long wu shao shuang	69
+龙一烧双	long yi shao shuang	73
+绿水晶	lv shui jing	7
+门派守护	men pai shou hu	30
+木二烧双	mu er shao shuang	58
+木三烧双	mu san shao shuang	57
+木四烧双	mu si shao shuang	56
+木一烧双	mu yi shao shuang	59
+跑镖	pao biao	9
+跑环	pao huan	8
+跑师门	pao shi men	10
+培养感情	pei yang gan qing	11
+蓬莱封妖	peng lai feng yao	40
+强化	qiang hua	17
+请拉下	qing la xia	33
+全世界	quan shi jie	26
+群殴	qun ou	12
+人妖	ren yao	1
+杀星星	sha xing xing	48
+稍等一下马上回来	shao deng yi xia ma shang hui lai	34
+神兽宝宝	shen shou bao bao	25
+神兽丹	shen shou dan	4
+圣水晶	sheng shui jing	5
+十里封妖	shi li feng yao	39
+收战绩	shou zhan ji	38
+刷道	shua dao	45
+刷粉材	shua fen cai	44
+刷千面	shua qian mian	46
+送宠活动	song chong huo dong	42
+套装	tao zhuang	18
+天机集合	tian ji ji he	15
+万妖窟	wan yao ku	29
+无聊发呆	wu liao fa dai	14
+修行	xiu xing	75
+修行高次	xiu xing gao ci	53
+押镖	ya biao	43
+一百副本	yi bai fu ben	49
+幽冥烧双	you ming shao shuang	68
+有事自动帮忙照顾	you shi zi dong bang mang zhao gu	35
+雨兽	yu shou	23
+云海烧双	yun hai shao shuang	55
+云兽	yun shou	24
+找个老公	zhao ge lao gong	2
+找个老婆	zhao ge lao po	3
+转换属性	zhuan huan shu xing	13
+装备改造	zhuang bei gai zao	36

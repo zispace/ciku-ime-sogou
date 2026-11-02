@@ -1,0 +1,63 @@
+# 词库名称: 幻想戰紀EFZ
+# 词库分类: 网游
+# 词库描述: 幻想戰紀 臺服用詞庫
+# 词条样例: 納茨瓦王國、卡薩多聯合王國、蓋不蘭帝國、霍爾丁王國、埃索度王國
+# 解析词数: 56
+# 解析异常: 0
+
+艾魯高地	ai lu gao di	23
+埃索度王國	ai suo du wang guo	52
+奧米加	ao mi jia	29
+布羅登戰場遺跡	bu luo deng zhan chang wei ji	2
+嗒嘎島	da ga dao	9
+德蘭哥荒地	de lan ge huang di	17
+德絲山麓	de si shan lu	14
+地精岔口	di jing cha kou	5
+頂級牛排	ding ji niu pai	32
+惡靈破壞神	e ling po huai shen	40
+方尖塔	fang jian ta	48
+蓋不蘭帝國	gai bu lan di guo	54
+高級治療藥水	gao ji zhi liao shuo shui	31
+攻擊增加礦石王級	gong ji zeng jia kuang shi wang ji	37
+合成獸	he cheng shou	41
+華格之地	hua ge zhi di	8
+霍爾丁王國	huo er ding wang guo	53
+霍克高地	huo ke gao di	11
+箭塔	jian ta	51
+傑坷爾丘陵	jie ke er qiu ling	1
+津卡戰場遺跡	jin ka zhan chang wei ji	20
+據點	ju dian	43
+卡沛拉遺跡	ka pei la wei ji	6
+卡薩多聯合王國	ka sa duo lian he wang guo	55
+庫勞山脈	ku lao shan mai	10
+庫羅水源	ku luo shui yuan	22
+庫諾雪原	ku nuo xue yuan	25
+立足跳台	li zu tiao tai	47
+領主騎士	ling zhu ji shi	42
+龍之魂	long zhi hun	38
+洛格戰場遺跡	luo ge zhan chang wei ji	3
+麵包	mian bao	33
+冥府之門	ming fu zhi men	50
+納茨瓦王國	na ci wa wang guo	56
+尼可街道	ni ke jie dao	7
+培根	pei gen	28
+侵蝕之塔	qin shi zhi ta	45
+賽爾高地	sai er gao di	18
+上升進球礦	shang sheng jin qiu kuang	34
+水晶	shui jing	44
+藥水	shuo shui	27
+斯皮卡遺跡	si pi ka wei ji	15
+索恩平原	suo en ping yuan	4
+泰坦	tai tan	39
+泰坦兵營	tai tan bing ying	49
+歎息之牆	tan xi zhi qiang	46
+天使光環之杖	tian shi guang huan zhi zhang	26
+溫茲古戰場遺跡	wen ci gu zhan chang wei ji	19
+沃洛戰場遺跡	wo luo zhan chang wei ji	12
+希蒂水域	xi di shui yu	21
+修亞島戰場遺跡	xiu ya dao zhan chang wei ji	24
+亞克遺跡	ya ke wei ji	16
+原始大地	yuan shi da di	13
+再生晶球礦	zai sheng jing qiu kuang	35
+增加防禦礦石王級	zeng jia fang yu kuang shi wang ji	36
+治療藥水	zhi liao shuo shui	30

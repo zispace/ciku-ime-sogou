@@ -1,0 +1,125 @@
+# 词库名称: QQ宠物NPC-1
+# 词库分类: 网游
+# 词库描述: QQ宠物全部地点
+# 词条样例: Q宠社区、棒球竞技场、火箭班、街道办事处、冒险岛
+# 解析词数: 118
+# 解析异常: 0
+
+爱情榜	ai qing bang	70
+爱情之爆发力	ai qing zhi bao fa li	62
+奥林匹亚	ao lin pi ya	103
+棒球竞技场	bang qiu jing ji chang	111
+榜上有名	bang shang you ming	72
+报名费	bao ming fei	98
+报社	bao she	82
+保险柜	bao xian gui	35
+步行街	bu xing jie	45
+彩虹沼泽	cai hong zhao ze	94
+餐厅	can ting	76
+超宠自助餐	chao chong zi zhu can	47
+潮流造型	chao liu zao xing	84
+车驾类	che jia lei	6
+撑杆跳赛场	cheng gan tiao sai chang	114
+宠爱飞行	chong ai fei xing	104
+宠爱森林	chong ai sen lin	106
+宠爱音速	chong ai yin su	105
+宠物炫	chong wu xuan	33
+储藏室	chu cang shi	36
+打工场	da gong chang	85
+大学城	da xue cheng	87
+电视台	dian shi tai	78
+逗乐类	dou le lei	16
+法院	fa yuan	81
+飞行类	fei xing lei	3
+粉钻俱乐部	fen zuan ju le bu	50
+个性资料	ge xing zi liao	29
+购物车	gou wu che	32
+购物街	gou wu jie	44
+管理处	guan li chu	31
+过期物品	guo qi wu pin	7
+海游类	hai you lei	4
+黑暗之眼	hei an zhi yan	59
+花样游泳赛场	hua yang you yong sai chang	112
+欢乐谷	huan le gu	107
+火箭班	huo jian ban	96
+基本资料	ji ben zi liao	30
+极品行	ji pin xing	1
+极限攀岩场	ji xian pan yan chang	115
+嘉年华	jia nian hua	117
+家庭状况	jia ting zhuang kuang	28
+佳音群岛	jia yin qun dao	53
+建筑工地	jian zhu gong di	77
+教堂	jiao tang	46
+交通工具	jiao tong gong ju	40
+街道办事处	jie dao ban shi chu	83
+戒指	jie zhi	19
+警察局	jing cha ju	79
+竞技场	jing ji chang	102
+俱乐部	ju le bu	74
+居室	ju shi	11
+巨树	ju shu	58
+巨树之颠	ju shu zhi dian	57
+旅游体验券	lv you ti yan quan	55
+冒险岛	mao xian dao	65
+冒险岛预告片	mao xian dao yu gao pian	64
+玫瑰	mei gui	18
+玫瑰园	mei gui yuan	71
+梦幻之旅	meng huan zhi lv	56
+密室	mi shi	60
+名宠堂	ming chong tang	69
+名品城	ming pin cheng	48
+魔法厨房	mo fa chu fang	91
+魔法工厂	mo fa gong chang	90
+魔法结晶	mo fa jie jing	22
+魔法俱乐部	mo fa ju le bu	92
+魔法类	mo fa lei	5
+魔法泡泡	mo fa pao pao	21
+魔法装扮屋	mo fa zhuang ban wu	89
+蘑菇森林	mo gu sen lin	51
+脑力激荡	nao li ji dang	100
+牛翔赛跑场	niu xiang sai pao chang	116
+泡泡	pao pao	8
+普通班	pu tong ban	97
+启航	qi hang	63
+清洁类	qing jie lei	13
+清新泡泡浴	qing xin pao pao yu	49
+日用品	ri yong pin	24
+日用品店	ri yong pin dian	38
+森林大力士	sen lin da li shi	101
+烧烤场	shao kao chang	109
+生日屋	sheng ri wu	75
+食品	shi pin	25
+食品店	shi pin dian	41
+食品类	shi pin lei	14
+饰物	shi wu	10
+狩猎场	shou lie chang	110
+双宠搬年货	shuang chong ban nian huo	67
+双宠冲天炮	shuang chong chong tian pao	66
+挖矿	wa kuang	108
+玩具城	wan ju cheng	43
+玩具箱	wan ju xiang	34
+喂养品	wei yang pin	26
+我的家	wo de jia	37
+我的装扮	wo de zhuang ban	12
+幸福森林	xing fu sen lin	93
+修改资料	xiu gai zi liao	27
+许愿树	xu yuan shu	95
+学院	xue yuan	88
+寻宝乐园	xun bao le yuan	118
+药品	yao pin	23
+药品店	yao pin dian	42
+艺术剧院	yi shu ju yuan	80
+医院	yi yuan	86
+音乐阵型	yin yue zhen xing	99
+贼窝	zei wo	61
+照片	zhao pian	9
+整蛊类	zheng gu lei	15
+周末乐翻天兑奖处	zhou mo le fan tian dui jiang chu	113
+昼夜山	zhou ye shan	54
+珠宝盒	zhu bao he	20
+猪猪岛	zhu zhu dao	0
+猪猪岛探秘	zhu zhu dao tan mi	52
+猪猪庄园	zhu zhu zhuang yuan	68
+装扮屋	zhuang ban wu	39
+咨询站	zi xun zhan	73
+坐骑类	zuo ji lei	2

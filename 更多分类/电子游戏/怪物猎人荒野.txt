@@ -1,0 +1,274 @@
+# 词库名称: 怪物猎人荒野
+# 词库分类: 角色扮演
+# 词库描述: 怪物猎人荒野相关词汇
+# 词条样例: 怪鸟、雪狮子王、影蜘蛛、护雷颚龙、辟兽、沙海龙
+# 解析词数: 267
+# 解析异常: 0
+
+暗黑骑士之证	an hei qi shi zhi zheng	46
+暗器蛸	an qi shao	214
+暗器蛸之力	an qi shao zhi li	51
+霸主之愤慨	ba zhu zhi fen kai	34
+霸主之魂	ba zhu zhi hun	30
+霸主之骄傲	ba zhu zhi jiao ao	35
+白炽龙	bai chi long	238
+白炽龙之脉动	bai chi long zhi mai dong	49
+搬叶蚁	ban ye yi	178
+爆弹甲虫	bao dan jia chong	200
+暴君蚱蜢	bao jun zha meng	180
+暴怒护石	bao nu hu shi	141
+爆师护石	bao shi hu shi	131
+宝石金龟子	bao shi jin gui zi	165
+爆翼龙	bao yi long	227
+爆炸瓦斯蛙	bao zha wa si wa	204
+冰冷蓑衣虫	bing leng suo yi chong	208
+冰雾断崖	bing wu duan ya	22
+波衣龙	bo yi long	244
+波衣龙之守护	bo yi long zhi shou hu	62
+不明护石	bu ming hu shi	83
+不死虫	bu si chong	195
+餐点财运术	can dian cai yun shu	7
+餐点长靴术	can dian chang xue shu	10
+餐点垂钓好手	can dian chui diao hao shou	6
+餐点防御术大	can dian fang yu shu da	18
+餐点火场怪力	can dian huo chang guai li	9
+餐点坚定不移术	can dian jian ding bu yi shu	13
+餐点解体铁人	can dian jie ti tie ren	15
+餐点蛮干术	can dian man gan shu	11
+餐点骑乘好手	can dian qi cheng hao shou	17
+餐点起身术	can dian qi shen shu	16
+餐点生命保险	can dian sheng ming bao xian	19
+餐点随从指导术	can dian sui cong zhi dao shu	12
+餐点逃走术	can dian tao zou shu	14
+餐点幸运术	can dian xing yun shu	20
+餐点休息术	can dian xiu xi shu	8
+餐点指挥术	can dian zhi hui shu	5
+缠蛙	chan wa	249
+持续护石	chi xu hu shi	94
+刺花蜘蛛	ci hua zhi zhu	247
+雌火龙	ci huo long	267
+刺枪翼龙	ci qiang yi long	224
+大独角仙	da du jiao xian	163
+大回复蜜虫	da hui fu mi chong	211
+大雷光虫	da lei guang chong	197
+大望花水母	da wang hua shui mu	153
+大虚无动	da xu wu dong	148
+淡红荧虾	dan hong ying xia	160
+底力护石	di li hu shi	102
+地学护石	di xue hu shi	96
+电角兽	dian jiao shou	220
+叠鳞之工艺	die lin zhi gong yi	38
+冻峰龙	dong feng long	239
+冻峰龙之反叛	dong feng long zhi fan pan	60
+毒怪鸟	du guai niao	262
+端丽翼鸟	duan li yi niao	173
+断食护石	duan shi hu shi	91
+盾突龙	dun tu long	230
+耳塞护石	er sai hu shi	122
+反攻护石	fan gong hu shi	134
+饭团护石	fan tuan hu shi	84
+防风护石	fang feng hu shi	121
+防御护石	fang yu hu shi	127
+绯红森林	fei hong sen lin	24
+绯水攀鲈	fei shui pan lu	170
+粪金龟	fen jin gui	201
+风铗龙	feng jia long	240
+风切龙	feng qie long	191
+风音村库纳法	feng yin cun ku na fa	29
+复原强化	fu yuan qiang hua	69
+攻击护石	gong ji hu shi	144
+攻击激化	gong ji ji hua	68
+攻势护石	gong shi hu shi	136
+古盏蟹	gu zhan xie	175
+怪鸟	guai niao	263
+光虫	guang chong	196
+瑰宝金龟子	gui bao jin gui zi	164
+滚桶挑战	gun tong tiao zhan	78
+海龙	hai long	259
+海龙的涡雷	hai long de wo lei	48
+赫猿兽	he yuan shou	243
+黑暗壁虎	hei an bi hu	157
+黑风切龙	hei feng qie long	190
+黑蚀龙	hei shi long	257
+黑蚀龙之力	hei shi long zhi li	56
+虹色大独角仙	hong se da du jiao xian	161
+护火龙	hu huo long	265
+护雷颚龙	hu lei e long	254
+护龙之脉动	hu long zhi mai dong	33
+护龙之守护	hu long zhi shou hu	32
+护鹭鹰龙	hu lu ying long	217
+护辟兽	hu pi shou	251
+护锁刃龙	hu suo ren long	241
+护锁刃龙之命脉	hu suo ren long zhi ming mai	55
+护凶爪龙	hu xiong zhao long	253
+花瓣虫	hua ban chong	146
+花舞之仪	hua wu zhi yi	77
+花妖猩	hua yao xing	171
+环境护石	huan jing hu shi	89
+皇帝蚱蜢	huang di zha meng	181
+煌雷龙	huang lei long	245
+煌雷龙之力	huang lei long zhi li	63
+回避护石	hui bi hu shi	119
+回复蜜虫	hui fu mi chong	212
+回复蓑衣虫	hui fu suo yi chong	209
+会心激化	hui xin ji hua	67
+浑身护石	hun shen hu shi	138
+火龙	huo long	266
+火龙之力	huo long zhi li	59
+火焰领蜥	huo yan ling xi	159
+火窑村阿孜兹	huo yao cun a zi zi	28
+集会所	ji hui suo	79
+棘吻龙	ji wen long	226
+急袭护石	ji xi hu shi	133
+极限突破强化	ji xian tu po qiang hua	65
+集中攻击	ji zhong gong ji	1
+集中模式	ji zhong mo shi	2
+甲虫之拟态	jia chong zhi ni tai	42
+甲虫之直觉	jia chong zhi zhi jue	43
+加护护石	jia hu hu shi	126
+箭羽龙	jian yu long	219
+交汇之峰酥加	jiao hui zhi feng su jia	26
+胶鲵	jiao ni	221
+金色独角仙	jin se du jiao xian	162
+净化蜜虫	jing hua mi chong	210
+锯带龙	ju dai long	225
+巨蜂	ju feng	234
+巨戟机械武器	ju ji ji xie wu qi	70
+巨戟龙	ju ji long	235
+巨戟龙的默示录	ju ji long de mo shi lu	44
+角力	jue li	4
+铠龙	kai long	264
+铠龙之守护	kai long zhi shou hu	58
+抗狂护石	kang kuang hu shi	128
+空涡虫	kong wo chong	150
+苦虫	ku chong	194
+快吃护石	kuai chi hu shi	123
+盔速龙	kui su long	223
+雷颚龙之斗志	lei e long zhi dou zhi	52
+雷光虫	lei guang chong	198
+雷甲龙	lei jia long	231
+历战个体	li zhan ge ti	71
+历战王	li zhan wang	72
+连击护石	lian ji hu shi	135
+连结队伍	lian jie dui wu	73
+鳞片蝙蝠	lin pian bian fu	156
+燐炎领蜥	lin yan ling xi	158
+零式欧米茄	ling shi ou mi jia	213
+龙都遗迹	long du yi ji	21
+陆荧虾	lu ying xia	188
+麻痹瓦斯蛙	ma bi wa si wa	205
+毛皮之昂扬	mao pi zhi ang yang	37
+毛皮之诱惑	mao pi zhi you huo	36
+猫式训练用拳击木桶靶	mao shi xun lian yong quan ji mu tong ba	237
+美声歌鸮	mei sheng ge xiao	186
+梦灯之仪	meng deng zhi yi	75
+秘史护石	mi shi hu shi	81
+纳刀护石	na dao hu shi	99
+耐爆护石	nai bao hu shi	107
+耐冰护石	nai bing hu shi	114
+耐冲护石	nai chong hu shi	104
+耐毒护石	nai du hu shi	111
+耐防护石	nai fang hu shi	105
+耐缚护石	nai fu hu shi	103
+耐火护石	nai huo hu shi	117
+耐绝护石	nai jue hu shi	108
+耐雷护石	nai lei hu shi	115
+耐力雷虫	nai li lei chong	206
+耐裂护石	nai lie hu shi	106
+耐龙护石	nai long hu shi	113
+耐麻护石	nai ma hu shi	110
+耐眠护石	nai mian hu shi	109
+耐属护石	nai shu hu shi	112
+耐水护石	nai shui hu shi	116
+耐震护石	nai zhen hu shi	120
+逆袭护石	ni xi hu shi	137
+凝目鼠	ning mu shu	151
+欧米茄共鸣	ou mi jia gong ming	45
+泡歌鸮	pao ge xiao	187
+泡狐龙	pao hu long	255
+泡狐龙之力	pao hu long zhi li	50
+皮革制品之柔韧	pi ge zhi pin zhi rou ren	41
+皮革制品之顺滑	pi ge zhi pin zhi shun hua	40
+辟兽	pi shou	252
+辟兽之力	pi shou zhi li	64
+铺鳞之技法	pu lin zhi ji fa	39
+前辈之指引	qian bei zhi zhi yin	31
+千刃龙	qian ren long	256
+千刃龙的斗志	qian ren long de dou zhi	47
+钳速龙	qian su long	228
+千羽蝶	qian yu die	166
+强走护石	qiang zou hu shi	101
+清腐虫	qing fu chong	183
+全开护石	quan kai hu shi	139
+柔毛秧鸡	rou mao yang ji	147
+森盏蟹	sen zhan xie	177
+沙地龙椋鸟	sha di long liang niao	189
+沙海龙	sha hai long	250
+沙野流星	sha ye liu xing	179
+闪灯鱼	shan deng yu	155
+闪光翅虫	shan guang chi chong	202
+盛世护石	sheng shi hu shi	80
+史传护石	shi chuan hu shi	82
+嗜菇护石	shi gu hu shi	95
+守护者西尔德	shou hu zhe xi er de	27
+属变护石	shu bian hu shi	129
+属吸护石	shu xi hu shi	130
+属性激化	shu xing ji hua	66
+睡眠瓦斯蛙	shui mian wa si wa	203
+四叶浮游	si ye fu you	182
+锁刃护石	suo ren hu shi	86
+锁刃龙	suo ren long	242
+锁刃龙之饥饿	suo ren long zhi ji e	54
+桃毛兽	tao mao shou	233
+桃毛兽王	tao mao shou wang	261
+体术护石	ti shu hu shi	100
+天堑沙原	tian qian sha yuan	25
+跳跃护石	tiao yue hu shi	118
+挑战护石	tiao zhan hu shi	143
+痛击护石	tong ji hu shi	140
+望花水母	wang hua shui mu	154
+威吓护石	wei he hu shi	87
+微型欧米茄	wei xing ou mi jia	216
+温暖蓑衣虫	wen nuan suo yi chong	207
+无伤护石	wu shang hu shi	142
+希望护石	xi wang hu shi	85
+霞雾蜘蛛	xia wu zhi zhu	168
+相杀	xiang sha	3
+小胃口护石	xiao wei kou hu shi	92
+楔虫	xie chong	192
+星屑鱼	xing xie yu	169
+凶爪龙之力	xiong zhao long zhi li	53
+蓄领蜥	xu ling xi	185
+虚无动	xu wu dong	149
+虚幼	xu you	145
+绚烂翼鸟	xuan lan yi niao	172
+血盗虫	xue dao chong	229
+血眠虫	xue mian chong	222
+雪球虫	xue qiu chong	199
+雪狮子	xue shi zi	232
+雪狮子王	xue shi zi wang	260
+雪狮子王之斗志	xue shi zi wang zhi dou zhi	57
+炎尾龙	yan wei long	248
+隐遁壁虎	yin dun bi hu	174
+影蜘蛛	ying zhi zhu	258
+踊火之仪	yong huo zhi yi	76
+涌油谷	yong you gu	23
+友爱护石	you ai hu shi	93
+游星欧米茄	you xing ou mi jia	236
+狱焰蛸	yu yan shao	215
+狱焰蛸之反叛	yu yan shao zhi fan pan	61
+预兆蜻蜓	yu zhao qing ting	167
+早复护石	zao fu hu shi	124
+早气护石	zao qi hu shi	98
+照暗虫	zhao an chong	193
+沼喷龙	zhao pen long	246
+沼盏蟹	zhao zhan xie	176
+整备护石	zheng bei hu shi	88
+植学护石	zhi xue hu shi	97
+稚影蜘蛛	zhi ying zhi zhu	218
+治愈护石	zhi yu hu shi	125
+稚狱蛸	zhi yu xiao	152
+重击护石	zhong ji hu shi	132
+祝谣之仪	zhu yao zhi yi	74
+转福护石	zhuan fu hu shi	90
+足迹蜥蜴	zu ji xi yi	184

@@ -1,0 +1,60 @@
+# 词库名称: 三国词库
+# 词库分类: 网游
+# 词库描述: 远古的大概义气词。
+# 词条样例: 兰谷清、菲儿BOSS、智统、反猛、职业呢
+# 解析词数: 53
+# 解析异常: 0
+
+八八	ba ba	3
+比武场比武	bi wu chang bi wu	19
+不知为何	bu zhi wei he	53
+柴桑	chai sang	35
+成都	cheng du	31
+粗麻	cu ma	17
+大概吧	da gai ba	30
+独享	du xiang	28
+二二	er er	5
+反猛	fan meng	39
+方士	fang shi	49
+关东	guan dong	18
+豪杰	hao jie	51
+弘农内宫	hong nong nei gong	23
+技能点	ji neng dian	36
+建业	jian ye	32
+九九	jiu jiu	2
+均分	jun fen	29
+军师	jun shi	48
+克王	ke wang	27
+兰谷清	lan gu qing	46
+零零	ling ling	11
+六六	liu liu	9
+龙愤之火	long fen zhi huo	47
+洛阳	luo yang	33
+没特点的	mei te dian de	38
+猛将	meng jiang	50
+那个	na ge	15
+那个哪个	na ge na ge	25
+南阳	nan yang	20
+七七	qi qi	8
+敲矿	qiao kuang	14
+三三	san san	6
+单雄信	shan xiong xin	45
+什么什么州	shen me shen me zhou	24
+十常侍	shi chang shi	22
+十十	shi shi	1
+双手武器	shuang shou wu qi	13
+四四	si si	7
+体魄	ti po	12
+统御	tong yu	52
+王老大大人	wang lao da da ren	41
+武魂擂台	wu hun lei tai	16
+五五	wu wu	10
+小仓仓	xiao cang cang	42
+雄霸天下	xiong ba tian xia	44
+徐州	xu zhou	26
+炎狱鬼魂	yan yu gui hun	43
+一一	yi yi	4
+益州	yi zhou	21
+豫章	yu zhang	34
+智统	zhi tong	40
+职业呢	zhi ye ne	37

@@ -1,0 +1,59 @@
+# 词库名称: 中世纪
+# 词库分类: 单机
+# 词库描述: 全面战争系列游戏中世纪相关词汇。
+# 词条样例: 东方将军卫队、标枪骑士卫队、帝国条顿卫士、下马皇室卫队、皇家下马骑士
+# 解析词数: 52
+# 解析异常: 0
+
+阿拉伯弯刀步兵	a la bo wan dao bu bing	4
+阿拉伯重步兵	a la bo zhong bu bing	51
+阿拉伯重步兵雇佣	a la bo zhong bu bing gu yong	50
+安达卢希安步兵	an da lu xi an bu bing	40
+拜占庭将军卫队	bai zhan ting jiang jun wei dui	41
+北方卫队	bei fang wei dui	23
+北欧巨剑战士	bei ou ju jian zhan shi	14
+标枪骑士	biao qiang qi shi	17
+标枪骑士卫队	biao qiang qi shi wei dui	39
+博格长枪兵	bo ge chang qiang bing	2
+波兰翼骑兵	bo lan yi qi bing	45
+步行沙皇卫队	bu xing sha huang wei dui	5
+长腿爱德华及其卫队	chang tui ai de hua ji qi wei dui	6
+帝国条顿卫士	di guo tiao dun wei shi	38
+东方将军卫队	dong fang jiang jun wei dui	42
+封建战士	feng jian zhan shi	31
+斧手突击队	fu shou tu ji dui	25
+高地贵族火绳枪	gao di gui zu huo sheng qiang	47
+黑龙骑士	hei long qi shi	27
+皇家下马骑士	huang jia xia ma qi shi	35
+皇室卫队	huang shi wei dui	37
+拉丁手炮兵	la ding shou pao bing	44
+立陶宛斧兵	li tao wan fu bing	3
+马耳他骑士	ma er ta qi shi	21
+马耳他侍从	ma er ta shi cong	22
+民兵剑士	min bing jian shi	24
+穆斯林突击斧兵	mu si lin tu ji fu bing	10
+骑士侍从	qi shi shi cong	26
+瑞士剑客	rui shi jian ke	19
+萨拉丁	sa la ding	7
+圣殿长矛军士	sheng dian chang mao jun shi	11
+圣女贞德及其卫队	sheng nv zhen de ji qi wei dui	8
+十字军长弓手	shi zi jun chang gong shou	30
+苏丹禁卫骑兵	su dan jin wei qi bing	1
+威廉华莱士	wei lian hua lai shi	12
+希腊火步兵	xi la huo bu bing	13
+西欧后期剑客	xi ou hou qi jian ke	18
+下马黑龙骑士	xia ma hei long qi shi	28
+下马胡萨尔轻骑兵	xia ma hu sa er qing qi bing	15
+下马皇室卫队	xia ma huang shi wei dui	36
+下马龙骑兵	xia ma long qi bing	43
+下马圣地亚哥骑士	xia ma sheng di ya ge qi shi	32
+下马圣殿骑士	xia ma sheng dian qi shi	46
+下马条顿骑士	xia ma tiao dun qi shi	48
+下马意大利骑士	xia ma yi da li qi shi	34
+下马医院骑士	xia ma yi yuan qi shi	49
+意大利骑士	yi da li qi shi	33
+伊斯兰帝国重步兵	yi si lan di guo zhong bu bing	16
+伊斯兰双手剑士	yi si lan shuang shou jian shi	9
+医院侍从	yi yuan shi cong	29
+印第安火枪骑兵	yin di an huo qiang qi bing	20
+中世纪全面战争	zhong shi ji quan mian zhan zheng	52

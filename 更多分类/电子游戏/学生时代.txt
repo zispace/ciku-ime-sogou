@@ -1,0 +1,121 @@
+# 词库名称: 学生时代
+# 词库分类: 角色扮演
+# 词库描述: 本词库包含游戏内常用的人名（及昵称）地名以及术语，且额外扩充了部分MOD内容。
+# 词条样例: 谭梓君、孟怀安、程良、谢辰晖、阿慈
+# 解析词数: 114
+# 解析异常: 0
+
+阿慈	a ci	100
+百乐门	bai le men	52
+白雪	bai xue	37
+白雨	bai yu	68
+长隆	chang long	51
+陈千莺	chen qian ying	5
+陈思思	chen si si	80
+陈心慈	chen xin ci	110
+陈昭璃	chen zhao li	12
+程良	cheng liang	107
+程意	cheng yi	89
+创意工坊	chuang yi gong fang	47
+寸头	cun tou	49
+戴星怡	dai xing yi	75
+鹅城	e cheng	55
+冯馨月	feng xin yue	94
+工坊	gong fang	48
+古莉莉	gu li li	85
+顾眠月	gu mian yue	40
+郭明远	guo ming yuan	81
+寒假	han jia	65
+好宜多	hao yi duo	54
+好友	hao you	62
+花间集	hua jian ji	43
+怀安	huai an	98
+怀民	huai min	67
+黄金海滩	huang jin hai tan	50
+黄雯静	huang wen jing	7
+姬恒楉	ji heng ruo	23
+嘉宇	jia yu	97
+江佳琪	jiang jia qi	90
+江望舒	jiang wang shu	18
+杰哥	jie ge	96
+老孟	lao meng	99
+老谢	lao xie	95
+李慕晴	li mu qing	84
+两百块	liang bai kuai	71
+梁超豪	liang chao hao	82
+梁超杰	liang chao jie	106
+梁志坤	liang zhi kun	73
+林嘉宇	lin jia yu	108
+林语溪	lin yu xi	41
+林羽衣	lin yu yi	19
+伶花	ling hua	44
+零花钱	ling hua qian	57
+凌翊	ling yi	35
+刘明博	liu ming bo	76
+罗晓纯	luo xiao chun	111
+梅清柠	mei qing ning	21
+孟怀安	meng huai an	109
+密友	mi you	61
+彭璐	peng lu	74
+朋友	peng you	63
+祁念安	qi nian an	16
+千苑	qian yuan	13
+清柠	qing ning	20
+秋墨	qiu mo	31
+群芳	qun fang	36
+锐意制作中	rui yi zhi zuo zhong	46
+森晓雪	sen xiao xue	27
+森羽	sen yu	28
+沈星落	shen xing luo	38
+沈雨霖	shen yu lin	4
+矢车伶花	shi che ling hua	45
+暑假	shu jia	66
+熟人	shu ren	64
+双子峰	shuang zi feng	53
+苏洛云	su luo yun	2
+苏伟淳	su wei chun	77
+苏夏秋墨	su xia qiu mo	32
+孙淑雯	sun shu wen	42
+探索点	tan suo dian	58
+谭梓君	tan zi jun	112
+彤哥	tong ge	91
+涂嘉城	tu jia cheng	87
+推理社	tui li she	56
+王晶晶	wang jing jing	86
+王青禾	wang qing he	72
+望舒	wang shu	17
+雯静	wen jing	6
+文千苑	wen qian yuan	14
+雾起	wu qi	39
+吴薇芃	wu wei peng	79
+希维	xi wei	22
+夏桀	xia jie	10
+小纯	xiao chun	101
+小君	xiao jun	102
+小蕾	xiao lei	104
+肖清雅	xiao qing ya	113
+晓雪	xiao xue	26
+小雅	xiao ya	103
+小翊	xiao yi	34
+谢辰晖	xie chen hui	105
+馨月	xin yue	93
+许梦	xu meng	83
+许清涟	xu qing lian	1
+薛诗蕾	xue shi lei	114
+雅母	ya mu	70
+叶梓萱	ye zi xuan	25
+依梦	yi meng	8
+悠曲	you qu	29
+雨霖	yu lin	3
+于苡沫	yu yi mo	15
+袁超斌	yuan chao bin	88
+云依梦	yun yi meng	9
+昭昭	zhao zhao	11
+甄悠曲	zhen you qu	30
+郑金生	zheng jin sheng	69
+至交	zhi jiao	59
+挚友	zhi you	60
+周飞宇	zhou fei yu	78
+周映彤	zhou ying tong	92
+庄离	zhuang li	33
+梓萱	zi xuan	24

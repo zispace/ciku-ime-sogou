@@ -1,0 +1,68 @@
+# 词库名称: 龙与乡巴佬
+# 词库分类: 网游
+# 词库描述: 网页游戏应该也是网游！！嘿嘿。本词库包含常用游戏用词和本有专用和常用词语！《龙与乡巴佬》是一款奇幻战争题材的大型多人在线策略游戏（MMOSLG）。欢迎大家进行补充！！！
+# 词条样例: 游戏、收集资源、研究魔法、训练军队、外交、军事
+# 解析词数: 61
+# 解析异常: 0
+
+靶场	ba chang	17
+北京昆仑万维	bei jing kun lun wan wei	59
+拆毁建筑	chai hui jian zhu	5
+城堡	cheng bao	27
+传送门	chuan song men	29
+村议会	cun yi hui	14
+废墟	fei xu	4
+高级民居	gao ji min ju	19
+高山	gao shan	43
+关闭城门	guan bi cheng men	7
+湖泊	hu po	42
+荒原	huang yuan	40
+技能	ji neng	1
+建设领地	jian she ling di	52
+金矿	jin kuang	25
+经济	jing ji	48
+酒馆	jiu guan	15
+巨龙的巢穴	ju long de chao xue	28
+居民	ju min	21
+军事	jun shi	46
+空瓶	kong ping	22
+快乐度	kuai le du	20
+联盟	lian meng	30
+龙与乡巴佬	long yu xiang ba lao	61
+磨坊	mo fang	11
+墓穴	mu xue	24
+农田	nong tian	10
+培养英雄	pei yang ying xiong	49
+情报大厅	qing bao da ting	18
+沙漠	sha mo	41
+神话	shen hua	34
+神话联盟	shen hua lian meng	33
+神话四盟	shen hua si meng	32
+升级	sheng ji	36
+生命之树	sheng ming zhi shu	8
+世界遗迹	shi jie yi ji	39
+市政厅	shi zheng ting	12
+收集资源	shou ji zi yuan	53
+水清影月	shui qing ying yue	31
+随机任务	sui ji ren wu	38
+随机事件	sui ji shi jian	37
+图书馆	tu shu guan	16
+外交	wai jiao	47
+玩家	wan jia	56
+网页游戏	wang ye you xi	58
+香料产地	xiang liao chan di	26
+许愿	xu yuan	35
+训练军队	xun lian jun dui	50
+研究	yan jiu	2
+研究魔法	yan jiu mo fa	51
+游戏	you xi	54
+原创奇幻战争网游	yuan chuang qi huan zhan zheng wang you	60
+在线策略游戏	zai xian ce lue you xi	57
+战报	zhan bao	3
+战盟	zhan meng	23
+战争策略	zhan zheng ce lue	55
+镇议会	zhen yi hui	13
+争夺领地	zheng duo ling di	45
+争夺资源	zheng duo zi yuan	44
+自然之心	zi ran zhi xin	9
+租地	zu di	6

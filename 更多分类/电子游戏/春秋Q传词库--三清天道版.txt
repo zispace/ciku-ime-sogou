@@ -1,0 +1,101 @@
+# 词库名称: 春秋Q传词库--三清天道版
+# 词库分类: 网游
+# 词库描述: 目前最新最全的春秋Q传词库，会每月不断更新，记住，我是1区2服的，叫 三清天道
+# 词条样例: 幻师、力士、物理闪避、酒楼
+# 解析词数: 94
+# 解析异常: 0
+
+霸主	ba zhu	84
+宝石鼎	bao shi ding	5
+北仓	bei cang	54
+冰裂	bing lie	63
+捕快	bu kuai	35
+捕头	bu tou	36
+成功率	cheng gong lv	12
+橙强	cheng qiang	17
+橙色强化石	cheng se qiang hua shi	24
+成周	cheng zhou	50
+赤强	chi qiang	18
+赤色强化石	chi se qiang hua shi	25
+楚国	chu guo	45
+刺客	ci ke	88
+东仓	dong cang	57
+法力加成	fa li jia cheng	69
+法力药剂	fa li yao ji	66
+法术暴击率	fa shu bao ji lv	76
+法术防御	fa shu fang yu	68
+法术攻击	fa shu gong ji	75
+法术命中	fa shu ming zhong	80
+法术闪避	fa shu shan bi	79
+反恐	fan kong	81
+反恐精英	fan kong jing ying	82
+方士	fang shi	94
+公子小白	gong zi xiao bai	60
+姑苏	gu su	31
+鬼谷子	gui gu zi	28
+红娘	hong niang	39
+幻师	huan shi	91
+黄强	huang qiang	16
+黄色强化石	huang se qiang hua shi	23
+火球术	huo qiu shu	62
+纪南	ji nan	47
+祭司	ji si	90
+晋国	jin guo	43
+晋阳	jin yang	48
+精神	jing shen	73
+酒楼	jiu lou	86
+酒楼打工	jiu lou da gong	85
+刻刀	ke dao	6
+老子	lao zi	41
+沥火纹	li huo wen	7
+力量	li liang	34
+力士	li shi	93
+离线修炼	li xian xiu lian	64
+临淄	lin zi	49
+吕不韦	lv bu wei	83
+绿品	lv pin	20
+绿强	lv qiang	15
+绿色品质石	lv se pin zhi shi	27
+绿色强化石	lv se qiang hua shi	22
+孟母	meng mu	58
+孟子	meng zi	59
+敏捷	min jie	72
+墨者	mo zhe	92
+南仓	nan cang	55
+齐国	qi guo	46
+青强	qing qiang	14
+青色强化石	qing se qiang hua shi	21
+曲阜	qu fu	51
+三清天道	san qing tian dao	38
+射手	she shou	89
+生命加成	sheng ming jia cheng	70
+生命药剂	sheng ming yao ji	65
+双倍经验	shuang bei jing yan	1
+水晶线	shui jing xian	4
+孙武	sun wu	29
+体质	ti zhi	71
+停机补偿	ting ji bu chang	61
+吴国	wu guo	44
+物理防御	wu li fang yu	77
+物理攻击	wu li gong ji	33
+物理闪避	wu li shan bi	78
+武士	wu shi	87
+西仓	xi cang	56
+镶嵌灵石	xiang qian ling shi	9
+熊霸	xiong ba	32
+徐福	xu fu	40
+嫣然	yan ran	30
+缘分宝贝	yuan fen bao bei	37
+元神属性	yuan shen shu xing	11
+云梦泽	yun meng ze	53
+砸石头	za shi tou	13
+珍宝阁	zhen bao ge	3
+镇金纹	zhen jin wen	8
+郑茂	zheng mao	2
+智力	zhi li	74
+治疗剂	zhi liao ji	67
+钟离	zhong li	52
+周王	zhou wang	42
+装备镶嵌灵石	zhuang bei xiang qian ling shi	10
+紫品	zi pin	19
+紫色品质石	zi se pin zhi shi	26

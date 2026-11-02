@@ -1,0 +1,77 @@
+# 词库名称: 真三国无双ONLINE
+# 词库分类: 网游
+# 词库描述: ^_^奉献给广大的搜狗+无双迷们！本人不才，瞎弄的，如有不足欢迎补充！ QQ：272044791 游戏ID 网通一 应龙 曹操部下：獨占三國 “紫禁の巅”欢迎您
+# 词条样例: 幻杖、多节鞭、甲刀、霸江、燕扇
+# 解析词数: 70
+# 解析异常: 0
+
+八卦师法衣	ba gua shi fa yi	35
+霸江	ba jiang	64
+白虎牙	bai hu ya	9
+白银廉洁冠	bai yin lian jie guan	41
+豹尾毛帽	bao wei mao mao	37
+北辰毛盔	bei chen mao kui	46
+碧眼天狼冠	bi yan tian lang guan	40
+苍蓝炎甲	cang lan yan jia	31
+长靴	chang xue	25
+赤铜翼盔	chi tong yi kui	36
+蚩尤碎	chi you sui	22
+翠玉鬼神铠	cui yu gui shen kai	32
+斗神紫铠	dou shen zi kai	51
+斗士环	dou shi huan	50
+断河鞭	duan he bian	20
+多节鞭	duo jie bian	67
+方士环	fang shi huan	43
+风伯公雷符	feng bo gong lei fu	4
+风雷符	feng lei fu	5
+风神杖	feng shen zhang	55
+芙蓉锤	fu rong chui	17
+符水	fu shui	2
+古锭刀	gu ding dao	57
+孩童武斗袍	hai tong wu dou pao	34
+黑钢坚盔	hei gang jian kui	47
+黑羽扇	hei yu shan	15
+怀中仙丹	huai zhong xian dan	10
+幻杖	huan zhang	68
+火神杖	huo shen zhang	56
+疾风棍	ji feng gun	16
+甲刀	jia dao	66
+蓝青岩甲	lan qing yan jia	30
+丽玉锤	li yu chui	18
+炼狱刀	lian yu dao	58
+罗刹	luo cha	63
+梦幻杖	meng huan zhang	54
+朴刀	po dao	65
+破碎棒	po sui bang	21
+青龙胆	qing long dan	8
+青囊书	qing nang shu	3
+轻骑袴褶	qing qi ku zhe	29
+庆云冠	qing yun guan	44
+拳术服	quan shu fu	52
+神焰战盔	shen yan zhan kui	39
+刷义	shua yi	12
+双角斗神盔	shuang jue dou shen kui	49
+碎棒	sui bang	62
+泰西腕甲	tai xi wan jia	26
+天禀丽金环	tian bing li jin huan	48
+天希	tian xi	1
+铁碎鞭	tie sui bian	19
+腕甲	wan jia	27
+文人履	wen ren lv	23
+无双硬币	wu shuang ying bi	13
+玄缎头巾	xuan duan tou jin	42
+玄武甲	xuan wu jia	6
+玄武神鞭	xuan wu shen bian	53
+燕扇	yan shan	60
+阴阳交错甲	yin yang jiao cuo jia	28
+樱扇	ying shan	61
+圆胴帽	yuan dong mao	45
+战鬼神长靴	zhan gui shen chang xue	24
+战鬼神盔	zhan gui shen kui	33
+战盔	zhan kui	38
+斩铁剑	zhan tie jian	14
+战迅斧	zhan xun fu	69
+直枪	zhi qiang	70
+朱雀翼	zhu que yi	7
+紫禁巅	zi jin dian	11
+紫金扇	zi jin shan	59

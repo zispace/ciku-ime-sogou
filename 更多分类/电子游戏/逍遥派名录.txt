@@ -1,0 +1,200 @@
+# 词库名称: 逍遥派名录
+# 词库分类: 网游
+# 词库描述: 逍遥派——致力于大宇游戏的研究，是一个对仙剑OL充满无限期待的团体。
+# 词条样例: 幻想、星殒风逝、天一小美、幻想叔
+# 解析词数: 193
+# 解析异常: 0
+
+阿呜	a wu	170
+阿先	a xian	16
+埃佛森	ai fo sen	60
+爱上你真好	ai shang ni zhen hao	15
+拔猫耗子	ba mao hao zi	66
+白白	bai bai	150
+百毒仙子	bai du xian zi	140
+边玩边爱	bian wan bian ai	91
+别让阳光照到我	bie rang yang guang zhao dao wo	141
+補老實	bu lao shi	173
+钚瀎暷說	bu mie chuan shui	139
+不灭传说	bu mie chuan shuo	183
+残月醉相思	can yue zui xiang si	118
+尘缘实梦	chen yuan shi meng	125
+吃南瓜的小妖	chi nan gua de xiao yao	29
+鞑凌	da ling	88
+到时候起	dao shi hou qi	108
+到时候在取	dao shi hou zai qu	133
+地瓜	di gua	147
+地狱小猪	di yu xiao zhu	36
+堕落的暗	duo luo de an	44
+帆之乱舞	fan zhi luan wu	6
+凤凰暗眼	feng huang an yan	5
+瘋林	feng lin	49
+枫叶之秋	feng ye zhi qiu	11
+风之旋律	feng zhi xuan lv	35
+风子	feng zi	174
+骨头	gu tou	145
+孤雨残夜	gu yu can ye	128
+鬼魅灵尊	gui mei ling zun	22
+过客	guo ke	148
+過眼浮雲	guo yan fu yun	152
+好说	hao shuo	45
+黑白画映	hei bai hua ying	59
+黑色独角兽	hei se du jiao shou	142
+黑色懒猫	hei se lan mao	157
+虹霖	hong lin	9
+琥珀麒麟	hu po qi lin	153
+花相泗	hua xiang si	166
+壞壞	huai huai	92
+幻冥	huan ming	94
+幻想	huan xiang	178
+幻想叔	huan xiang shu	177
+记忆禁区	ji yi jin qu	77
+剑锋	jian feng	65
+剑风	jian feng	184
+剑随心动	jian sui xin dong	95
+剑舞月之痕	jian wu yue zhi hen	83
+剑逍遥	jian xiao yao	62
+驕傲一如既往	jiao ao yi ru ji wang	32
+景坤	jing kun	191
+静水守卫	jing shui shou wei	130
+酒剑仙	jiu jian xian	114
+看淡生死	kan dan sheng si	25
+骷髅狂人	ku lou kuang ren	71
+狂人昭	kuang ren zhao	63
+浪迹既逍遥	lang ji ji xiao yao	17
+老玩童	lao wan tong	115
+乐天	le tian	14
+雷牙	lei ya	38
+冷夕子	leng xi zi	72
+李虹霖	li hong lin	8
+李肖姚壮仙剑奇侠传	li xiao yao zhuang xian jian qi xia zhuan	164
+烈火腾龙	lie huo teng long	117
+林地	lin di	109
+灵动天下	ling dong tian xia	40
+翎落无香	ling luo wu xiang	137
+凌霄	ling xiao	67
+领域	ling yu	52
+灵月奴	ling yue nu	93
+流氓医生	liu mang yi sheng	138
+流氓又见流氓	liu mang you jian liu mang	106
+龙腾逍遥	long teng xiao yao	182
+猫儿	mao er	82
+美的凄凉	mei di qi liang	33
+梦幻逍遥	meng huan xiao yao	120
+梦凌羽谦	meng ling yu qian	81
+梦小三	meng xiao san	46
+梦呓天下	meng yi tian xia	27
+迷死她陈	mi si ta chen	154
+喵儿	miao er	165
+命也夫	ming ye fu	127
+末末殇	mo mo shang	37
+墨玄	mo xuan	3
+慕容紫英	mu rong zi ying	18
+逆流为道	ni liu wei dao	129
+你奈我何	ni nai wo he	54
+念颜	nian yan	23
+漂泊	piao bo	122
+漂泊的云	piao bo de yun	180
+缥缈烟花	piao miao yan hua	39
+贫僧法号流氓	pin seng fa hao liu mang	107
+七夜	qi ye	85
+七月	qi yue	73
+千叶断紫茵	qian ye duan zi yin	90
+且听风吟	qie ting feng yin	111
+清风	qing feng	78
+青鸟之虚像	qing niao zhi xu xiang	136
+轻松随意	qing song sui yi	64
+晴天小雨	qing tian xiao yu	24
+弎千耗子	san qian hao zi	189
+桑卿	sang qing	149
+神剑逍遥	shen jian xiao yao	34
+十三月白雪	shi san yue bai xue	41
+师走	shi zou	193
+師走清风	shi zou qing feng	79
+束缚之影	shu fu zhi ying	188
+帅才麟	shuai cai lin	61
+霜伤泪	shuang shang lei	75
+水梦	shui meng	74
+水竹	shui zhu	48
+四方天下	si fang tian xia	144
+碎月	sui yue	12
+泰格里斯之舞	tai ge li si zhi wu	112
+谭政	tan zheng	89
+天才瓜	tian cai gua	146
+天梦无痕	tian meng wu hen	28
+天一小美	tian yi xiao mei	179
+天阴	tian yin	56
+天羽	tian yu	185
+偷吃玉米的老鼠	tou chi yu mi de lao shu	80
+遺忘	wei wang	134
+无辰醉逍遥	wu chen zui xiao yao	21
+伍随云	wu sui yun	151
+无心傷害	wu xin shang hai	102
+唔知叫咩名	wu zhi jiao mie ming	167
+羲和	xi he	86
+仙剑魂	xian jian hun	99
+仙剑天	xian jian tian	96
+仙剑啸秋风	xian jian xiao qiu feng	101
+仙剑逍遥子	xian jian xiao yao zi	13
+小北	xiao bei	42
+小耗子	xiao hao zi	100
+小楼昨夜听霜雪	xiao lou zuo ye ting shuang xue	7
+小猫星星	xiao mao xing xing	176
+小慶慶	xiao qing qing	116
+小虾	xiao xia	76
+逍遥重楼	xiao yao chong lou	20
+逍遥的流云	xiao yao de liu yun	172
+逍遥疯林	xiao yao feng lin	50
+逍遥哥	xiao yao ge	175
+逍遥耗子	xiao yao hao zi	162
+逍遥侯	xiao yao hou	161
+逍遥剑侠	xiao yao jian xia	58
+逍遥郞	xiao yao lang	160
+逍遥木子	xiao yao mu zi	168
+逍遥派绝情	xiao yao pai jue qing	68
+逍遥生	xiao yao sheng	159
+逍遥先	xiao yao xian	192
+潇遥仙河	xiao yao xian he	4
+逍遥义合	xiao yao yi he	51
+逍遥游龙	xiao yao you long	163
+逍遥在天	xiao yao zai tian	69
+逍遥子	xiao yao zi	158
+逍滛劔	xiao yin jian	124
+心逝流殇	xin shi liu shang	57
+星影剑魂	xing ying jian hun	97
+星殒风逝	xing yun feng shi	181
+行在天边	xing zai tian bian	187
+星之黯辰	xing zhi an chen	143
+雄枭	xiong xiao	131
+璇玑怀朔	xuan ji huai shuo	2
+轩柯南	xuan ke nan	87
+轩辕闪光	xuan yuan shan guang	105
+璇缘絮影	xuan yuan xu ying	155
+血色残阳	xue se can yang	10
+血月殘陽	xue yue can yang	26
+晏乘风	yan cheng feng	84
+烟剑仙	yan jian xian	113
+夜柒雪	ye qi xue	132
+忆蝶恋江雪	yi die lian jiang xue	156
+一堆骨头	yi dui gu tou	169
+一激动就死掉	yi ji dong jiu si diao	126
+一剑逍遥	yi jian xiao yao	1
+忆情	yi qing	121
+倚咲乘風涼	yi xiao cheng feng liang	98
+游仙诛剑	you xian zhu jian	186
+御剑江湖	yu jian jiang hu	19
+驭剑逍遥	yu jian xiao yao	123
+缘天追雲	yuan tian zhui yun	171
+月孤鸿	yue gu hong	70
+月如昔	yue ru xi	110
+月如要出嫁	yue ru yao chu jia	30
+月如要出家	yue ru yao chu jia	31
+月夜	yue ye	53
+雲踪无影	yun zong wu ying	119
+战狮	zhan shi	43
+仲夏夜的烟花	zhong xia ye de yan hua	135
+醉酒白牛	zui jiu bai niu	47
+醉墨琥珀	zui mo hu po	55
+罪孽男子	zui nie nan zi	104
+罪孽丧尸	zui nie sang shi	103
+左手千右手	zuo shou qian you shou	190

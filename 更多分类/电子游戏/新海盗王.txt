@@ -1,0 +1,61 @@
+# 词库名称: 新海盗王
+# 词库分类: 网游
+# 词库描述: 第一版
+# 词条样例: 白银、白银行、白传送、魔方、双剑士
+# 解析词数: 54
+# 解析异常: 0
+
+艾米	ai mi	1
+白传送	bai chuan song	45
+白水池	bai shui chi	44
+白银	bai yin	53
+白银城	bai yin cheng	54
+白银行	bai yin hang	46
+变种战士	bian zhong zhan shi	25
+冰狼	bing lang	47
+冰狼堡	bing lang bao	48
+冰银行	bing yin hang	38
+翅膀	chi bang	17
+传送	chuan song	50
+传送使	chuan song shi	49
+大白鲨	da bai sha	18
+大血	da xue	11
+毒刺炮艇	du ci pao ting	16
+二转	er zhuan	21
+菲利尔	fei li er	4
+废灵	fei ling	42
+封印师	feng yin shi	28
+公会	gong hui	9
+航海士	hang hai shi	6
+会长	hui zhang	8
+剑士	jian shi	36
+狙击手	ju ji shou	35
+巨剑士	ju jian shi	32
+卡西斯	ka xi si	2
+蓝崎	lan qi	3
+蓝药	lan yao	12
+猎人	lie ren	34
+猎鹰护卫舰	lie ying hu wei jian	20
+乱斗	luan dou	10
+落雨碎枫	luo yu sui feng	26
+冒险者	mao xian zhe	5
+魔方	mo fang	39
+女神	nv shen	15
+女神魔幻卡	nv shen mo huan ka	13
+女神思念体	nv shen si nian ti	14
+飘落叶	piao luo ye	27
+任务	ren wu	24
+沙岚	sha lan	51
+沙岚城	sha lan cheng	52
+沙银行	sha yin hang	43
+圣职	sheng zhi	29
+圣职者	sheng zhi zhe	30
+双剑士	shuang jian shi	37
+新手	xin shou	33
+药师	yao shi	31
+一转	yi zhuan	22
+阴暗	yin an	40
+沼泽	zhao ze	41
+志愿者	zhi yuan zhe	7
+转生	zhuan sheng	19
+装备	zhuang bei	23

@@ -1,0 +1,74 @@
+# 词库名称: 爱的地平线-倚天词库
+# 词库分类: 网游
+# 词库描述: 倚天游戏专用词（METIN）
+# 词条样例: 特伦特、铁盾、修罗、火刀、圣者
+# 解析词数: 67
+# 解析异常: 0
+
+矮人村	ai ren cun	47
+超木	chao mu	10
+大冰	da bing	28
+大火	da huo	29
+大木	da mu	12
+蛋蛋	dan dan	46
+蛋蛋甲	dan dan jia	45
+蒂尔狂野	di er kuang ye	50
+独眼巨人	du yan ju ren	18
+恶魔	e mo	42
+法老王	fa lao wang	20
+防御	fang yu	36
+复活	fu huo	33
+感知	gan zhi	35
+高疗	gao liao	26
+高木	gao mu	11
+火刀	huo dao	56
+极暗	ji an	54
+极速	ji su	6
+加速	jia su	37
+金盔	jin kui	2
+精灵村	jing ling cun	49
+骷髅魔王	ku lou mo wang	21
+骷髅王	ku lou wang	22
+狂盔	kuang kui	58
+狂人	kuang ren	59
+力木	li mu	7
+灵木	ling mu	9
+龙甲	long jia	44
+龙鳞	long lin	31
+命运之刃	ming yun zhi ren	5
+魔法师	mo fa shi	41
+魔神冠	mo shen guan	1
+魔王冠	mo wang guan	66
+木盾	mu dun	64
+鸟盾	niao dun	62
+强命	qiang ming	38
+沙盔	sha kui	67
+神木	shen mu	17
+神圣木	shen sheng mu	15
+神速	shen su	23
+神行	shen xing	39
+神佑	shen you	43
+圣战	sheng zhan	55
+圣者	sheng zhe	53
+石化	shi hua	32
+石之沙漠	shi zhi sha mo	51
+瞬移	shun yi	30
+斯芬克斯	si fen ke si	19
+特伦特	te lun te	63
+铁盾	tie dun	61
+铜盔	tong kui	4
+完疗	wan liao	27
+王冠	wang guan	52
+橡木	xiang mu	16
+小木	xiao mu	14
+心木	xin mu	8
+修罗	xiu luo	60
+修罗村	xiu luo cun	48
+岩盾	yan dun	65
+倚天币	yi tian bi	57
+银盔	yin kui	3
+隐身	yin shen	24
+战士	zhan shi	40
+拯救	zheng jiu	25
+中木	zhong mu	13
+祝福	zhu fu	34

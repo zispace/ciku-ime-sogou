@@ -1,0 +1,191 @@
+# 词库名称: KartRider
+# 词库分类: 网游
+# 词库描述: 那个词库错字一堆 更新又慢 自己动手丰衣足食 基本涵盖国服韩服
+# 词条样例: 尖锋、爆裂、劳迪、扫漂、后追
+# 解析词数: 184
+# 解析异常: 0
+
+阿道	a dao	43
+白炫	bai xuan	68
+宝宝	bao bao	167
+爆裂	bao lie	181
+宝石开采场	bao shi kai cai chang	134
+被刷	bei shua	46
+冰封裂谷	bing feng lie gu	124
+冰鲨墓地	bing sha mu di	123
+冰山极速	bing shan ji su	120
+冰水晶洞穴	bing shui jing dong xue	121
+冰雪企鹅岛	bing xue qi e dao	122
+彩二	cai er	91
+彩二星	cai er xing	86
+彩三	cai san	92
+彩三星	cai san xing	87
+彩四	cai si	93
+彩四星	cai si xing	88
+彩五	cai wu	94
+彩五星	cai wu xing	89
+彩炫	cai xuan	69
+彩一	cai yi	90
+彩一星	cai yi xing	85
+草草	cao cao	38
+长城	chang cheng	111
+城镇公路	cheng zhen gong lu	112
+代理	dai li	78
+道具	dao ju	157
+地狱沙丘	di yu sha qiu	110
+吊桥	diao qiao	7
+断气	duan qi	56
+断桥	duan qiao	8
+断位	duan wei	174
+兑换券	dui huan quan	75
+发夹	fa jia	96
+发卡	fa qia	97
+方俊奎	fang jun kui	11
+封顶	feng ding	84
+风雷	feng lei	76
+高速	gao su	113
+高速轨道	gao su gui dao	141
+工厂陷阱	gong chang xian jing	142
+工地	gong di	104
+关羽	guan yu	169
+轨迹	gui ji	66
+鬼域	gui yu	128
+国服	guo fu	83
+哈士奇	ha shi qi	55
+海诚	hai cheng	19
+海盗	hai dao	164
+韩服	han fu	82
+合金	he jin	180
+黑妞	hei niu	166
+痕迹	hen ji	67
+红魔	hong mo	148
+红炫	hong xuan	73
+后追	hou zhui	170
+花篮车	hua lan che	51
+滑雪场	hua xue chang	119
+环道	huan dao	117
+黄炫	huang xuan	72
+回放	hui fang	155
+回放券	hui fang quan	61
+回旋走廊	hui xuan zou lang	140
+疾风	ji feng	62
+计时	ji shi	60
+极限跳跃	ji xian tiao yue	139
+机械战场	ji xie zhan chang	147
+加速器车间	jia su qi che jian	144
+驾照	jia zhao	160
+尖锋	jian feng	184
+姜镇宇	jiang zhen yu	14
+金大贤	jin da xian	17
+进洞	jin dong	5
+金庆汉	jin qing han	13
+金镇勇	jin zhen yong	9
+金猪	jin zhu	52
+金字塔	jin zi ta	109
+竞速	jing su	158
+卡水	ka shui	153
+卡位	ka wei	150
+开闪	kai shan	2
+骷髅手指	ku lou shou zhi	127
+骷髅五指	ku lou wu zhi	126
+矿山瀑布	kuang shan pu bu	133
+蓝炫	lan xuan	71
+劳迪	lao di	179
+李光	li guang	42
+连喷	lian pen	177
+连漂	lian piao	176
+恋洋	lian yang	33
+刘仁德	liu ren de	10
+路线	lu xian	64
+绿炫	lv xuan	70
+马拉松	ma la song	182
+美服	mei fu	81
+没蓝	mei lan	58
+米田共	mi tian gong	63
+棉花糖	mian hua tang	183
+蘑菇洞穴	mo gu dong xue	102
+木桶	mu tong	103
+妮妮	ni ni	161
+喷射滑坡	pen she hua po	137
+皮蛋	pi dan	163
+漂大	piao da	49
+漂移	piao yi	65
+破碎雪原	po sui xue yuan	125
+祈福车	qi fu che	54
+奇奇	qi qi	162
+七夕车	qi xi che	50
+青虎	qing hu	44
+青龙	qing long	30
+轻漂	qing piao	6
+青娱乐	qing yu le	37
+曲折滑坡	qu zhe hua po	131
+全光	quan guang	41
+熔岩小径	rong yan xiao jing	132
+入弯	ru wan	4
+扫漂	sao piao	173
+森林发夹	sen lin fa jia	95
+森林发卡	sen lin fa qia	98
+森林瀑布	sen lin pu bu	99
+森林奇石	sen lin qi shi	100
+森林山谷	sen lin shan gu	101
+沙漠绿洲	sha mo lv zhou	108
+沙漠市场	sha mo shi chang	107
+闪身	shan shen	1
+上墙	shang qiang	48
+少蓝	shao lan	57
+神秘之门	shen mi zhi men	145
+手指	shou zhi	115
+刷级	shua ji	47
+帅少	shuai shao	31
+双吃	shuang chi	151
+双喷	shuang pen	175
+双线	shuang xian	79
+水库	shui ku	106
+水路	shui lu	116
+水球	shui qiu	154
+松鹤	song he	36
+随机	sui ji	159
+台服	tai fu	80
+太空基地	tai kong ji di	136
+太空蜿蜒	tai kong wan yan	138
+探险之路	tan xian zhi lu	146
+天行者	tian xing zhe	178
+跳跃峡谷	tiao yue xia gu	135
+贴紧	tie jin	3
+贴弯	tie wan	171
+网之都	wang zhi du	34
+文浩俊	wen hao jun	15
+蚊子	wen zi	149
+妩心	wu xin	29
+五指	wu zhi	114
+陷阱车间	xian jing che jian	143
+小艾	xiao ai	24
+小凡	xiao fan	25
+小风	xiao feng	39
+小乖	xiao guai	168
+小辉	xiao hui	22
+小胖	xiao pang	40
+小强	xiao qiang	165
+小丘	xiao qiu	23
+小熊	xiao xiong	45
+修道院	xiu dao yuan	129
+炫光	xuan guang	74
+旋转	xuan zhuan	105
+严欢	yan huan	32
+易游	yi you	77
+影子	ying zi	156
+幽灵峡谷	you ling xia gu	130
+雨辰	yu chen	26
+裕珑	yu long	35
+炸弹	zha dan	152
+赵庆栽	zhao qing zai	12
+赵玄俊	zhao xuan jun	16
+振林	zhen lin	20
+振龙	zhen long	21
+振宇	zhen yu	28
+志强	zhi qiang	18
+钟楼	zhong lou	118
+猪车	zhu che	53
+朱星	zhu xing	27
+组队	zu dui	59
+最佳	zui jia	172

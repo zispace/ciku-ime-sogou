@@ -1,0 +1,161 @@
+# 词库名称: 希望online词库
+# 词库分类: 网游
+# 词库描述: 希望online专用词汇
+# 词条样例: 回声山脉、雪山矿村、哈代尔修道院、星梦谷、遗迹森林
+# 解析词数: 154
+# 解析异常: 0
+
+阿波罗	a bo luo	32
+阿娜斯塔斯	a na si ta si	54
+阿提卡	a ti ka	94
+艾伦玛特	ai lun ma te	45
+艾罗斯	ai luo si	30
+暗元素	an yuan su	36
+白伦	bai lun	60
+蝙蝠侠面具	bian fu xia mian ju	27
+冰封	bing feng	75
+冰峰	bing feng	136
+冰雪龙	bing xue long	116
+波波	bo bo	73
+菠菜	bo cai	79
+菜地	cai di	81
+菜园	cai yuan	80
+传统礼服	chuan tong li fu	95
+大雷	da lei	74
+大天使翅膀	da tian shi chi bang	9
+大天使翅膀改	da tian shi chi bang gai	8
+定做	ding zuo	101
+盾	dun	88
+恶魔公主的翅膀	e mo gong zhu de chi bang	15
+恶魔王子的翅膀	e mo wang zi de chi bang	14
+法师	fa shi	130
+翡翠	fei cui	40
+粉钻	fen zuan	82
+风神靴	feng shen xue	89
+封印	feng yin	135
+钢铁鳞片	gang tie lin pian	38
+高学	gao xue	99
+管子	guan zi	63
+光明	guang ming	46
+光速	guang su	125
+光元素	guang yuan su	37
+哈代尔修道院	ha dai er xiu dao yuan	148
+哈克马之杖	ha ke ma zhi zhang	35
+海盗的眼带	hai dao de yan dai	20
+韩礼	han li	96
+赫斯特	he si te	31
+黑暗兽妖	hei an shou yao	55
+黑第斯	hei di si	42
+黑伦	hei lun	61
+红宝石	hong bao shi	85
+红伦	hong lun	58
+蝴蝶结	hu die jie	87
+幻域河上游	huan yu he shang you	153
+幻域河中游	huan yu he zhong you	142
+回声山脉	hui sheng shan mai	152
+混沌	hun dun	77
+火凤凰	huo feng huang	115
+火尾巴	huo wei ba	64
+疾风	ji feng	126
+极寒	ji han	66
+祭祀	ji si	131
+剑士	jian shi	132
+僵尸小子	jiang shi xiao zi	56
+金伦	jin lun	59
+究极	jiu ji	67
+卡地安	ka di an	34
+克力阿昧力斯	ke li a mei li si	50
+恐怖项链	kong bu xiang lian	4
+苦行	ku xing	109
+跨夏羊的铃铛	kua xia yang de ling dang	3
+狂暴冰雪龙	kuang bao bing xue long	117
+狂暴火凤凰	kuang bao huo feng huang	118
+狂暴火精灵	kuang bao huo jing ling	119
+蓝伦	lan lun	57
+乐园镇	le yuan zhen	154
+雷坎特	lei kan te	28
+猎手的头盔	lie shou de tou kui	21
+流浪鞋	liu lang xie	90
+龙焰	long yan	72
+乱投	luan tou	113
+马的通气管	ma de tong qi guan	17
+买卡	mai ka	68
+猫耳朵	mao er duo	26
+猫爪	mao zhua	25
+美人鱼战士的华丽帽子	mei ren yu zhan shi de hua li mao zi	22
+梦境河上游	meng jing he shang you	149
+梦境河下游	meng jing he xia you	138
+梦境平原	meng jing ping yuan	139
+面具	mian ju	86
+命中	ming zhong	124
+魔法盾	mo fa dun	114
+模仿	mo fang	112
+魔鬼套	mo gui tao	98
+魔幻村庄	mo huan cun zhuang	146
+魔击	mo ji	121
+魔牛	mo niu	53
+魔十	mo shi	122
+魔蝎大帝的尾巴	mo xie da di de wei ba	11
+娜佳的项链	na jia de xiang lian	2
+娜雷斯	na lei si	143
+涅槃	nie pan	108
+宁芝项链	ning zhi xiang lian	5
+胖乎乎的蜜蜂尾巴	pang hu hu de mi feng wei ba	10
+胖子	pang zi	52
+泡泡龙的蛙鞋	pao pao long de wa xie	1
+奇幻树海	qi huan shu hai	137
+气佳之仗	qi jia zhi zhang	43
+骑士	qi shi	129
+潜水龙的蛙镜	qian shui long de wa jing	19
+强龙	qiang long	71
+全蟹的尾巴	quan xie de wei ba	12
+群体诱惑	qun ti you huo	120
+萨伯尔	sa bo er	44
+萨德封	sa de feng	62
+森巴鸡的尾巴	sen ba ji de wei ba	13
+森林结晶	sen lin jie jing	6
+闪电娘娘之鼓	shan dian niang niang zhi gu	7
+奢银特布拉尔特	she yin te bu la er te	49
+圣灵	sheng ling	78
+圣人	sheng ren	110
+诗人	shi ren	92
+嗜血	shi xue	76
+狮子城	shi zi cheng	141
+十字湖	shi zi hu	140
+守护者洞穴	shou hu zhe dong xue	145
+水晶	shui jing	83
+斯皮尔伯珞克	si pi er bo luo ke	51
+死亡	si wang	134
+太阳	tai yang	107
+特贝力的祝福	te bei li de zhu fu	33
+铁匠	tie jiang	127
+通气管	tong qi guan	70
+头上的菜刀	tou shang de cai dao	24
+头上的水仙花	tou shang de shui xian hua	23
+万能	wan neng	48
+维斯塔	wei si ta	41
+武道	wu dao	102
+武皇	wu huang	104
+武将	wu jiang	103
+武神	wu shen	105
+武英	wu ying	47
+希尔特边境	xi er te bian jing	150
+西礼	xi li	97
+吸魔	xi mo	111
+小丑	xiao chou	128
+小天使翅膀	xiao tian shi chi bang	16
+小尾巴	xiao wei ba	65
+星梦谷	xing meng gu	147
+雪山矿村	xue shan kuang cun	151
+学生	xue sheng	100
+羊咩咩的蛙镜	yang mie mie de wa jing	18
+羊蛙镜	yang wa jing	69
+耶斯蒂伦	ye si di lun	133
+遗迹森林	yi ji sen lin	144
+伊丽斯	yi li si	29
+艺术	yi shu	93
+诱惑	you huo	91
+月光	yue guang	106
+战士之魂	zhan shi zhi hun	39
+状态	zhuang tai	123
+钻石	zuan shi	84

@@ -1,0 +1,58 @@
+# 词库名称: 冒险岛系列词汇（二） 职业名称
+# 词库分类: 网游
+# 词库描述: 个人收录的冒险岛职业名称，希望大家提出宝贵意见！
+# 词条样例: 弓箭手、弩弓手、牧师、剑客
+# 解析词数: 51
+# 解析异常: 0
+
+标飞	biao fei	28
+标侠	biao xia	26
+冰雷	bing lei	30
+冰雷法师	bing lei fa shi	39
+冰雷魔导士	bing lei mo dao shi	10
+冰雷巫师	bing lei wu shi	19
+刺客	ci ke	37
+刀飞	dao fei	29
+刀侠	dao xia	27
+独行客	du xing ke	16
+法师	fa shi	50
+飞飞	fei fei	46
+飞侠	fei xia	49
+弓箭手	gong jian shou	48
+海盗	hai dao	47
+黑骑	hei qi	3
+黑骑士	hei qi shi	12
+火毒	huo du	31
+火毒法师	huo du fa shi	40
+火毒魔导士	huo du mo dao shi	9
+火毒巫师	huo du wu shi	20
+祭司	ji si	18
+剑客	jian ke	45
+箭神	jian shen	7
+猎人	lie ren	42
+龙骑	long qi	15
+龙骑士	long qi shi	23
+牧师	mu shi	38
+弩弓手	nu gong shou	41
+骑士	qi shi	24
+枪手	qiang shou	34
+枪战	qiang zhan	32
+枪战士	qiang zhan shi	43
+拳手	quan shou	35
+射手	she shou	22
+神射	shen she	1
+神射手	shen she shou	6
+圣骑	sheng qi	2
+圣骑士	sheng qi shi	11
+无影	wu ying	14
+无影人	wu ying ren	17
+侠盗	xia dao	5
+侠客	xia ke	36
+隐士	yin shi	4
+英雄	ying xiong	13
+勇士	yong shi	25
+游侠	you xia	21
+战士	zhan shi	51
+主教	zhu jiao	8
+准骑	zhun qi	33
+准骑士	zhun qi shi	44

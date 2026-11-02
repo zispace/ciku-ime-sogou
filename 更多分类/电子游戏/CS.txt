@@ -1,0 +1,84 @@
+# 词库名称: CS
+# 词库分类: 单机
+# 词库描述: CS
+# 词条样例: 盲狙、沙鹰、基地、三楼、侧门
+# 解析词数: 77
+# 解析异常: 0
+
+包匪	bao fei	46
+包炸	bao zha	16
+侧道	ce dao	62
+侧门	ce men	61
+拆包	chai bao	59
+拆包器	chai bao qi	57
+大道	da dao	74
+大喷	da pen	8
+大跳狙	da tiao ju	3
+单喷	dan pen	21
+单挑	dan tiao	29
+敌人	di ren	51
+调重力	diao chong li	19
+定狙	ding ju	2
+对狙	dui ju	28
+二楼	er lou	63
+反恐精英	fan kong jing ying	38
+匪家	fei jia	69
+匪头	fei tou	45
+匪专	fei zhuan	4
+给把枪	gei ba qiang	71
+给包	gei bao	35
+跟狙	gen ju	40
+基地	ji di	68
+挤房	ji fang	24
+架人梯	jia ren ti	1
+架梯	jia ti	55
+建房	jian fang	25
+建主	jian zhu	26
+警基地	jing ji di	66
+警家	jing jia	67
+警头	jing tou	44
+警专	jing zhuan	5
+狙镜	ju jing	75
+看包	kan bao	47
+恐怖分子	kong bu fen zi	39
+空心狙	kong xin ju	23
+雷区	lei qu	9
+雷炸	lei zha	17
+连狙	lian ju	76
+连喷	lian pen	20
+买甲	mai jia	60
+盲狙	mang ju	77
+没钱了	mei qian le	37
+盟国	meng guo	48
+鸟枪	niao qiang	15
+喷子	pen zi	22
+钳子	qian zi	58
+切狙	qie ju	42
+扔包	reng bao	34
+扔雷	reng lei	33
+三楼	san lou	64
+沙漠之鹰	sha mo zhi ying	6
+沙鹰	sha ying	70
+闪狙	shan ju	41
+闪雷	shan lei	31
+上边	shang bian	52
+上房顶	shang fang ding	7
+手雷	shou lei	32
+刷下	shua xia	36
+甩狙	shuai ju	43
+甩雷	shuai lei	27
+跳狙	tiao ju	11
+同盟	tong meng	50
+偷包	tou bao	56
+外场	wai chang	73
+网忒卡	wang te ka	53
+小道	xiao dao	72
+小狙	xiao ju	14
+烟雷	yan lei	30
+炸主	zha zhu	18
+中门	zhong men	65
+轴心国	zhou xin guo	49
+主机	zhu ji	54
+装包	zhuang bao	12
+装雷	zhuang lei	13
+作弊器	zuo bi qi	10

@@ -1,0 +1,126 @@
+# 词库名称: 刀剑2 判定名字
+# 词库分类: 角色扮演
+# 词库描述: 所有技能名字
+# 词条样例: 白鹤亮翅伤害、暴风眼扯人、吹飞、打飞、打击判定、打击普通
+# 解析词数: 119
+# 解析异常: 0
+
+拔刀斩	ba dao zhan	119
+白鹤亮翅二段	bai he liang chi er duan	118
+白鹤亮翅击退	bai he liang chi ji tui	117
+白鹤亮翅伤害	bai he liang chi shang hai	116
+暴风眼扯人	bao feng yan che ren	115
+暴风眼伤害	bao feng yan shang hai	114
+奔跑角度判断	ben pao jiao du pan duan	113
+叉叉倒地	cha cha dao di	112
+叉叉第一下	cha cha di yi xia	111
+长击退	chang ji tui	13
+抽嘴巴	chou zui ba	110
+吹暗器	chui an qi	109
+吹飞	chui fei	108
+寸拳	cun quan	107
+打飞	da fei	106
+打击击退	da ji ji tui	105
+打击判定	da ji pan ding	104
+打击普通	da ji pu tong	103
+大击退	da ji tui	101
+大判定	da pan ding	100
+打硬直	da ying zhi	102
+单状态时的空判定	dan zhuang tai shi de kong pan ding	99
+倒地	dao di	96
+刀鞘拍	dao qiao pai	98
+刀鞘敲击	dao qiao qiao ji	97
+第八下击倒	di ba xia ji dao	95
+第六七下击退	di liu qi xia ji tui	94
+第三四五下攻击	di san si wu xia gong ji	93
+蝶寻香命中	die xun xiang ming zhong	92
+二段戳刺	er duan chuo ci	91
+二段倒地	er duan dao di	90
+二段回旋	er duan hui xuan	89
+反击	fan ji	88
+浮空	fu kong	87
+浮空判定	fu kong pan ding	86
+后续判定	hou xu pan ding	85
+回身斩击	hui shen zhan ji	84
+火焰伤害	huo yan shang hai	83
+击倒	ji dao	82
+击飞	ji fei	81
+击退	ji tui	80
+脚刀击退	jiao dao ji tui	79
+结束倒地	jie shu dao di	78
+结束硬直	jie shu ying zhi	77
+快速吹飞	kuai su chui fei	76
+立剁金石	li duo jin shi	75
+落马抓取	luo ma zhua qu	74
+落石伤害	luo shi shang hai	73
+命中判定	ming zhong pan ding	72
+男性飞剑伤害判定	nan xing fei jian shang hai pan ding	71
+男性飞剑最终爆炸	nan xing fei jian zui zhong bao zha	70
+粘人	nian ren	14
+女性伤害判定	nv xing shang hai pan ding	69
+判定	pan ding	68
+琵琶刀音波	pi pa dao yin bo	67
+破防	po fang	66
+普通	pu tong	65
+普通判定	pu tong pan ding	64
+前两下击退	qian liang xia ji tui	63
+强制眩晕	qiang zhi xuan yun	62
+三段挥击	san duan hui ji	61
+上打	shang da	58
+上刮	shang gua	57
+伤害	shang hai	60
+伤害判定	shang hai pan ding	59
+上身判定	shang shen pan ding	56
+十面埋伏倒地	shi mian mai fu dao di	55
+十面埋伏击退	shi mian mai fu ji tui	54
+十面埋伏伤害	shi mian mai fu shang hai	53
+甩飞	shuai fei	52
+霜雨刃击退	shuang yu ren ji tui	51
+死亡游戏击退	si wang you xi ji tui	50
+锁喉	suo hou	49
+螳螂刀角度判断	tang lang dao jiao du pan duan	48
+跳锤	tiao chui	47
+投机中抓取	tou ji zhong zhua qu	45
+头撞	tou zhuang	46
+位移	wei yi	44
+无激励	wu ji li	43
+无伤害	wu shang hai	42
+无状态	wu zhuang tai	41
+吸附	xi fu	40
+吸人	xi ren	39
+下刮	xia gua	38
+闲庭信步浮空	xian ting xin bu fu kong	37
+闲庭信步击退	xian ting xin bu ji tui	36
+闲云孤鹤浮空	xian yun gu he fu kong	35
+闲云孤鹤击退	xian yun gu he ji tui	34
+闲云孤鹤空判定	xian yun gu he kong pan ding	33
+闲云孤鹤伤害	xian yun gu he shang hai	32
+小击退	xiao ji tui	31
+小判定	xiao pan ding	30
+小体型打击击退	xiao ti xing da ji ji tui	29
+小体型打击判定	xiao ti xing da ji pan ding	28
+小硬直	xiao ying zhi	27
+蝎刺	xie ci	26
+旋风击飞	xuan feng ji fei	25
+旋风击退	xuan feng ji tui	24
+旋转击倒	xuan zhuan ji dao	23
+旋转击退	xuan zhuan ji tui	22
+一段戳刺	yi duan chuo ci	21
+一段抓取	yi duan zhua qu	20
+硬直	ying zhi	19
+御剑订婚检测	yu jian ding hun jian ce	17
+御剑男订婚检测	yu jian nan ding hun jian ce	16
+御剑女订婚检测	yu jian nv ding hun jian ce	15
+雨伞显示	yu san xian shi	18
+直接攻击大击退	zhi jie gong ji da ji tui	12
+直接攻击倒地	zhi jie gong ji dao di	11
+直接攻击击退	zhi jie gong ji ji tui	10
+直接攻击小击退	zhi jie gong ji xiao ji tui	9
+中击退	zhong ji tui	8
+重爪撕裂	zhong zhao si lie	7
+抓取	zhua qu	6
+抓取离开	zhua qu li kai	5
+抓取判定	zhua qu pan ding	4
+抓投中	zhua tou zhong	3
+抓投中判定	zhua tou zhong pan ding	2
+左右斩击	zuo you zhan ji	1

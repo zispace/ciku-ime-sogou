@@ -1,0 +1,59 @@
+# 词库名称: 梦幻抢答
+# 词库分类: 网游
+# 词库描述: 三界书院
+# 词条样例: 红菱饼、摩诃耶那提婆奴、昭容、则天大圣皇帝、龙衮
+# 解析词数: 52
+# 解析异常: 0
+
+阿哈尔捷金马	a ha er jie jin ma	25
+安定坊	an ding fang	1
+八王之乱	ba wang zhi luan	37
+北庭都护府	bei ting du hu fu	33
+长寿布庄	chang shou bu zhuang	6
+陈祎	chen yi	48
+赤帝	chi di	3
+仇士良	chou shi liang	52
+抵抗异常	di kang yi chang	14
+法术防御	fa shu fang yu	12
+诰封	gao feng	40
+诰赠	gao zeng	26
+割股充饥	ge gu chong ji	41
+骨哨	gu shao	22
+好梦由来最易醒	hao meng you lai zui yi xing	8
+河间王	he jian wang	35
+红菱饼	hong ling bing	44
+花有清香月有阴	hua you qing xiang yue you yin	19
+会昌法难	hui chang fa nan	51
+巾帼宰相	jin guo zai xiang	29
+刘伶	liu ling	30
+龙衮	long gun	34
+曼陀罗华	man tuo luo hua	21
+曼珠沙华	man zhu sha hua	20
+妙法莲华经	miao fa lian hua jing	16
+墨宝斋	mo bao zhai	46
+摩诃曼陀罗华曼珠沙华	mo he man tuo luo hua man zhu sha hua	17
+摩诃耶那提婆奴	mo he ye na ti po nu	42
+那烂陀寺	na lan tuo si	47
+牛李党争	niu li dang zheng	50
+千金方	qian jin fang	49
+乾陵	qian ling	32
+清音坊	qing yin fang	43
+勺尾	shao wei	2
+手谈	shou tan	23
+司马囧	si ma jiong	39
+司马伦	si ma lun	28
+司马玮	si ma wei	27
+速度躲闪	su du duo shan	13
+苏秦	su qin	9
+悉达多	xi da duo	24
+显学	xian xue	5
+相宠师	xiang chong shi	18
+祥记	xiang ji	7
+药品柜	yao pin gui	4
+以法治国	yi fa zhi guo	10
+一蓑烟雨任平生	yi suo yan yu ren ping sheng	15
+隐不违亲	yin bu wei qin	45
+阴阳五行学派	yin yang wu xing xue pai	11
+玉牒	yu die	31
+则天大圣皇帝	ze tian da sheng huang di	36
+昭容	zhao rong	38

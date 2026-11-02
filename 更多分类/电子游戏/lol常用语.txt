@@ -1,0 +1,74 @@
+# 词库名称: lol常用语
+# 词库分类: 策略经营
+# 词库描述: 为方便广大撸友的游戏交流
+# 词条样例: 弟弟救我、打野帮忙抓、让你装逼、小学僧、托儿索、闪现撞墙一级团
+# 解析词数: 67
+# 解析异常: 0
+
+帮忙看下兵线	bang mang kan xia bing xian	60
+爆炸果实	bao zha guo shi	1
+别打大龙	bie da da long	50
+不团	bu tuan	42
+菜的抠脚	cai de kou jiao	65
+大舅子在此	da jiu zi zai ci	23
+大佬收下我的膝盖	da lao shou xia wo de xi gai	5
+大龙插眼	da long cha yan	63
+打野爸爸快来	da ye ba ba kuai lai	47
+打野帮忙抓	da ye bang mang zhua	61
+打野给蓝	da ye gei lan	58
+大嘴	da zui	30
+弟弟救我	di di jiu wo	66
+对面五个彩笔	dui mian wu ge cai bi	21
+辅助插眼	fu zhu cha yan	44
+韩国狗	han guo gou	24
+好巧了你也闪	hao qiao le ni ye shan	7
+红开	hong kai	35
+继续装啊	ji xu zhuang a	14
+加里奥	jia li ao	32
+叫爸爸	jiao ba ba	67
+来呀快活啊	lai ya kuai huo a	18
+蓝开	lan kai	36
+李哥永远是李哥	li ge yong yuan shi li ge	25
+麻辣香锅	ma la xiang guo	28
+没办法	mei ban fa	4
+没蓝	mei lan	3
+没蓝了	mei lan le	48
+没闪	mei shan	37
+男人就别叫打野	nan ren jiu bie jiao da ye	19
+能不能买点眼	neng bu neng mai dian yan	43
+你给我等着	ni gei wo deng zhe	22
+你看看我得到笑容	ni kan kan wo de dao xiao rong	11
+你妈炸了	ni ma zha le	17
+你全家爆炸	ni quan jia bao zha	16
+你啥也没看见	ni sha ye mei kan jian	8
+你是来搞笑的吧	ni shi lai gao xiao de ba	9
+你以为他是小虎	ni yi wei ta shi xiao hu	27
+让你装逼	rang ni zhuang bi	55
+闪现撞墙一级团	shan xian zhuang qiang yi ji tuan	51
+伤害太高	shang hai tai gao	49
+上路提好裤子	shang lu ti hao ku zi	13
+守家	shou jia	38
+偷塔	tou ta	39
+头铁	tou tie	33
+团一波	tuan yi bo	46
+托儿索	tuo er suo	52
+猥琐发育	wei suo fa yu	59
+为所欲为	wei suo yu wei	31
+喔厉害呢	wo li hai ne	64
+我什么都没没有看见	wo shen me dou mei mei you kan jian	54
+我是我们小学玩的最牛逼的	wo shi wo men xiao xue wan de zui niu bi de	56
+我要起飞了	wo yao qi fei le	15
+峡谷先锋	xia gu xian feng	2
+下路稳住	xia lu wen zhu	40
+下路捂好菊花	xia lu wu hao ju hua	12
+小狗	xiao gou	29
+小龙插眼	xiao long cha yan	62
+小学僧	xiao xue seng	53
+小子单挑	xiao zi dan tiao	20
+一波推掉	yi bo tui diao	45
+一套带走	yi tao dai zou	41
+饮魔刀	yin mo dao	34
+在此	zai ci	26
+这闪现没毛病	zhe shan xian mei mao bing	6
+朕的大清亡了	zhen de da qing wang le	10
+做好视野	zuo hao shi ye	57

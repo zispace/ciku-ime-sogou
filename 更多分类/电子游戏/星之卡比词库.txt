@@ -1,0 +1,71 @@
+# 词库名称: 星之卡比词库
+# 词库分类: 单机
+# 词库描述: 卡比的！ 似乎不多，但是还是写一个吧！ 有不同版本的说法 还不全
+# 词条样例: 万能剑卡比、木锤卡比、回力镖卡比、巨爆卡比、忍者卡比
+# 解析词数: 64
+# 解析异常: 0
+
+艾得蕾妮	ai de lei ni	19
+碧奇	bi qi	15
+冰冻卡比	bing dong ka bi	57
+超级大明星	chao ji da ming xing	22
+超究级大明星	chao jiu ji da ming xing	21
+超究级豪华版	chao jiu ji hao hua ban	40
+车轮卡比	che lun ka bi	35
+翅膀卡比	chi bang ka bi	27
+触摸卡比	chu mo ka bi	24
+厨师卡比	chu shi ka bi	59
+迪迪迪大王	di di di da wang	52
+多洛奇团	duo luo qi tuan	9
+飞机卡比	fei ji ka bi	29
+复制卡比	fu zhi ka bi	4
+歌唱卡比	ge chang ka bi	2
+格斗家卡比	ge dou jia ka bi	61
+古依	gu yi	20
+黑心	hei xin	11
+黑云	hei yun	36
+回力镖卡比	hui li biao ka bi	60
+火箭卡比	huo jian ka bi	30
+火球卡比	huo qiu ka bi	45
+火焰卡比	huo yan ka bi	58
+激光卡比	ji guang ka bi	43
+剑士卡比	jian shi ka bi	56
+金属骑士	jin shu qi shi	51
+镜之大迷宫	jing zhi da mi gong	38
+巨爆卡比	ju bao ka bi	47
+飓风卡比	ju feng ka bi	32
+卡比	ka bi	63
+卡比宝石星	ka bi bao shi xing	25
+卡比弹珠台	ka bi dan zhu tai	26
+卡比法师	ka bi fa shi	41
+卡比飞天赛车	ka bi fei tian sai che	23
+凯因	kai yin	16
+利克	li ke	17
+马尔克斯	ma er ke si	50
+梅塔奈特	mei ta nai te	12
+梦魔	meng mo	13
+梦之泉的物语	meng zhi quan de wu yu	39
+魔法师卡比	mo fa shi ka bi	42
+魔术师卡比	mo shu shi ka bi	53
+木锤卡比	mu chui ka bi	62
+呐喊团	na han tuan	37
+鸟卡比	niao ka bi	28
+泡泡卡比	pao pao ka bi	48
+丘丘	qiu qiu	14
+球球卡比	qiu qiu ka bi	7
+染料之魂	ran liao zhi hun	10
+忍者卡比	ren zhe ka bi	49
+闪电卡比	shan dian ka bi	8
+射线卡比	she xian ka bi	44
+摔跤卡比	shuai jiao ka bi	3
+睡觉卡比	shui jiao ka bi	31
+万能剑卡比	wan neng jian ka bi	55
+星剑士卡比	xing jian shi ka bi	54
+星之卡比	xing zhi ka bi	64
+旋风卡比	xuan feng ka bi	33
+颜料卡比	yan liao ka bi	1
+岩石卡比	yan shi ka bi	6
+鼹鼠卡比	yan shu ka bi	46
+依斑	yi ban	18
+悠悠球卡比	you you qiu ka bi	5
+炸弹卡比	zha dan ka bi	34

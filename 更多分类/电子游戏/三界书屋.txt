@@ -1,0 +1,93 @@
+# 词库名称: 三界书屋
+# 词库分类: 网游
+# 词库描述: 奖励物品
+# 词条样例: 杨玉环、张旭、怀素、贾岛、李林甫
+# 解析词数: 86
+# 解析异常: 0
+
+安史之乱	an shi zhi luan	19
+白堤	bai di	10
+白马寺	bai ma si	13
+步辇图	bu nian tu	34
+捕蛇者说	bu she zhe shuo	31
+长安	chang an	20
+长恨歌	chang hen ge	36
+春望	chun wang	38
+大唐西域记	da tang xi yu ji	40
+狄仁杰	di ren jie	67
+杜甫	du fu	45
+杜工部	du gong bu	46
+杜如晦	du ru hui	72
+房玄龄	fang xuan ling	73
+郭子仪	guo zi yi	62
+韩愈	han yu	52
+怀素	huai su	83
+黄巢	huang chao	82
+贾岛	jia dao	74
+鉴真	jian zhen	70
+江南春	jiang nan chun	29
+狡猾	jiao hua	6
+教师	jiao shi	18
+金刚经	jin gang jing	32
+绝句	jue ju	17
+来俊臣	lai jun chen	68
+李白	li bai	56
+李淳风	li chun feng	59
+李绩	li ji	75
+李林甫	li lin fu	69
+李隆基	li long ji	61
+李商隐	li shang yin	43
+李渊	li yuan	81
+凌烟阁	ling yan ge	25
+柳公权	liu gong quan	58
+刘禹锡	liu yu xi	79
+柳宗元	liu zong yuan	51
+禄东赞	lu dong zan	66
+庐山	lu shan	22
+骆宾王	luo bin wang	80
+洛阳	luo yang	24
+每个月	mei ge yue	2
+瀑布	pu bu	8
+七言	qi yan	12
+巧克力棒	qiao ke li bang	3
+秦琼	qin qiong	78
+秦王	qin wang	50
+秋天	qiu tian	14
+三别	san bie	33
+上官婉儿	shang guan wan er	54
+师说	shi shuo	37
+叔宝	shu bao	77
+松赞干布	song zan gan bu	65
+孙思邈	sun si miao	49
+泰山	tai shan	23
+唐诗	tang shi	16
+滕王阁序	teng wang ge xu	30
+天可汗	tian ke han	60
+吐蕃	tu bo	28
+推背图	tui bei tu	39
+瓦岗寨	wa gang zhai	26
+王维	wang wei	42
+魏征	wei zheng	63
+温度计	wen du ji	7
+吴道子	wu dao zi	48
+武则天	wu ze tian	55
+西安	xi an	21
+相对论	xiang dui lun	5
+香山居士	xiang shan ju shi	41
+小白兔	xiao bai tu	4
+小小虎	xiao xiao hu	1
+小雨	xiao yu	11
+新唐书	xin tang shu	35
+玄武门	xuan wu men	27
+薛仁贵	xue ren gui	47
+晏婴	yan ying	71
+颜真卿	yan zhen qing	57
+杨贵妃	yang gui fei	86
+杨玉环	yang yu huan	85
+一行	yi xing	44
+枣树	zao shu	15
+长孙无忌	zhang sun wu ji	76
+张旭	zhang xu	84
+贞观	zhen guan	9
+褚遂良	zhu sui liang	53
+朱温	zhu wen	64

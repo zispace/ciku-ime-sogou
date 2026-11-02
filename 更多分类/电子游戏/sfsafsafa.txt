@@ -1,0 +1,151 @@
+# 词库名称: sfsafsafa
+# 词库分类: 网游
+# 词库描述: fsafsafas
+# 词条样例: 霍去病九六、田单八八、章邯八九、王翦九零、虞姬五八
+# 解析词数: 144
+# 解析异常: 0
+
+白起九一	bai qi jiu yi	110
+白起马弓火埋	bai qi ma gong huo mai	14
+白起卓布孙曹懿表璋术瓒获	bai qi zhuo bu sun cao yi biao zhang shu zan huo	62
+班超八九	ban chao ba jiu	128
+班超马枪混埋	ban chao ma qiang hun mai	32
+班超懿曹表	ban chao yi cao biao	80
+陈平六三	chen ping liu san	115
+陈平水混火埋侦	chen ping shui hun huo mai zhen	19
+陈平瓒获腾备奉绍	chen ping zan huo teng bei feng shao	67
+妲己	da ji	56
+妲己火招埋	da ji huo zhao mai	8
+妲己六六	da ji liu liu	104
+樊哙九零	fan kuai jiu ling	137
+樊哙枪	fan kuai qiang	41
+樊哙卓布曹懿表孙术	fan kuai zhuo bu cao yi biao sun shu	89
+范蠡八六	fan li ba liu	140
+范蠡枪混埋侦	fan li qiang hun mai zhen	44
+范蠡孙袁卓布奉	fan li sun yuan zhuo bu feng	92
+范增混火埋侦	fan zeng hun huo mai zhen	17
+范增六零	fan zeng liu ling	113
+范增六零卓	fan zeng liu ling zhuo	65
+管仲八五	guan zhong ba wu	139
+管仲曹布董懿	guan zhong cao bu dong yi	91
+管仲水混火仙埋侦	guan zhong shui hun huo xian mai zhen	43
+鬼谷子八二	gui gu zi ba er	127
+鬼谷子水混火埋侦	gui gu zi shui hun huo mai zhen	31
+鬼谷子孙	gui gu zi sun	79
+韩信弓水火埋侦	han xin gong shui huo mai zhen	10
+韩信九五	han xin jiu wu	106
+韩信孙术卓布曹懿	han xin sun shu zhuo bu cao yi	58
+华佗六二	hua tuo liu er	99
+华佗仙	hua tuo xian	3
+华佗卓获瓒腾备奉绍孙术	hua tuo zhuo huo zan teng bei feng shao sun shu	51
+霍去病曹懿表璋瓒获腾备董	huo qu bing cao yi biao zhang zan huo teng bei dong	78
+霍去病九六	huo qu bing jiu liu	126
+霍去病马枪埋侦	huo qu bing ma qiang mai zhen	30
+姜子牙	jiang zi ya	52
+姜子牙七四	jiang zi ya qi si	100
+姜子牙仙水火埋	jiang zi ya xian shui huo mai	4
+荆轲八七	jing ke ba qi	135
+荆轲备	jing ke bei	87
+荆轲弓枪混埋	jing ke gong qiang hun mai	39
+李广曹懿表璋瓒获腾备	li guang cao yi biao zhang zan huo teng bei	69
+李广九零	li guang jiu ling	117
+李广马弓水埋	li guang ma gong shui mai	21
+李牧备奉绍孙	li mu bei feng shao sun	59
+李牧九九	li mu jiu jiu	107
+李牧马埋侦	li mu ma mai zhen	11
+李斯八二	li si ba er	101
+李斯枪混埋侦	li si qiang hun mai zhen	5
+李斯卓布曹懿	li si zhuo bu cao yi	53
+廉颇曹布董懿	lian po cao bu dong yi	72
+廉颇九二	lian po jiu er	120
+廉颇马弓枪	lian po ma gong qiang	24
+蔺相如曹布董懿	lin xiang ru cao bu dong yi	73
+蔺相如七零	lin xiang ru qi ling	121
+蔺相如仙火埋侦	lin xiang ru xian huo mai zhen	25
+龙且布卓曹懿表	long qie bu zhuo cao yi biao	76
+龙且九一	long qie jiu yi	124
+龙且马枪水	long qie ma qiang shui	28
+吕不韦八五	lv bu wei ba wu	98
+吕不韦曹	lv bu wei cao	50
+吕不韦仙混埋侦	lv bu wei xian hun mai zhen	2
+吕雉刘腾瓒获	lv zhi liu teng zan huo	70
+吕雉七一	lv zhi qi yi	118
+吕雉仙混招埋	lv zhi xian hun zhao mai	22
+马援曹布董懿	ma yuan cao bu dong yi	77
+马援九零	ma yuan jiu ling	125
+马援马弓埋	ma yuan ma gong mai	29
+孟尝君八一	meng chang jun ba yi	130
+孟尝君马仙火埋	meng chang jun ma xian huo mai	34
+孟尝君孙术卓布曹	meng chang jun sun shu zhuo bu cao	82
+蒙恬九四	meng tian jiu si	105
+蒙恬马弓枪仙火侦	meng tian ma gong qiang xian huo zhen	9
+蒙恬卓布术	meng tian zhuo bu shu	57
+墨子弓枪埋	mo zi gong qiang mai	18
+墨子九零	mo zi jiu ling	114
+墨子九零瓒获腾备奉绍权坚	mo zi jiu ling zan huo teng bei feng shao quan jian	66
+苏秦备	su qin bei	54
+苏秦六九	su qin liu jiu	102
+苏秦埋侦	su qin mai zhen	6
+孙宾八三	sun bin ba san	108
+孙宾弓枪水混火埋侦	sun bin gong qiang shui hun huo mai zhen	12
+孙宾孙	sun bin sun	60
+孙武九二	sun wu jiu er	109
+孙武马枪水混和埋侦	sun wu ma qiang shui hun he mai zhen	13
+孙武孙袁卓布	sun wu sun yuan zhuo bu	61
+田单八八	tian dan ba ba	141
+田单马火埋	tian dan ma huo mai	45
+田单卓布曹懿表瓒获腾备	tian dan zhuo bu cao yi biao zan huo teng bei	93
+王翦九零	wang jian jiu ling	142
+王翦马弓埋	wang jian ma gong mai	46
+王翦孙袁卓布奉	wang jian sun yuan zhuo bu feng	94
+王昭君六六	wang zhao jun liu liu	132
+王昭君孙术卓布	wang zhao jun sun shu zhuo bu	84
+王昭君仙招	wang zhao jun xian zhao	36
+卫青八九	wei qing ba jiu	144
+卫青马弓枪混埋	wei qing ma gong qiang hun mai	48
+卫青腾懿获瓒璋备	wei qing teng yi huo zan zhang bei	96
+文种八一	wen zhong ba yi	131
+文种火埋	wen zhong huo mai	35
+文种孙术卓布	wen zhong sun shu zhuo bu	83
+吴起董曹	wu qi dong cao	85
+吴起九一	wu qi jiu yi	133
+吴起马弓枪火埋侦	wu qi ma gong qiang huo mai zhen	37
+伍子胥八八	wu zi xu ba ba	136
+伍子胥弓枪水埋侦	wu zi xu gong qiang shui mai zhen	40
+伍子胥孙术卓布曹懿	wu zi xu sun shu zhuo bu cao yi	88
+西施	xi shi	55
+西施六四	xi shi liu si	103
+西施水仙混火招埋侦	xi shi shui xian hun huo zhao mai zhen	7
+项羽九九	xiang yu jiu jiu	111
+项羽马弓枪水火埋侦	xiang yu ma gong qiang shui huo mai zhen	15
+项羽卓布曹懿表术孙	xiang yu zhuo bu cao yi biao shu sun	63
+萧何火埋侦	xiao he huo mai zhen	20
+萧何六九	xiao he liu jiu	116
+萧何瓒获腾备奉绍权坚	xiao he zan huo teng bei feng shao quan jian	68
+英布九一	ying bu jiu yi	129
+英布马弓枪水	ying bu ma gong qiang shui	33
+英布卓布曹懿表璋瓒获	ying bu zhuo bu cao yi biao zhang zan huo	81
+虞姬水仙招	yu ji shui xian zhao	38
+虞姬五八	yu ji wu ba	134
+虞姬卓布曹懿表术	yu ji zhuo bu cao yi biao shu	86
+乐毅弓水混埋侦	yue yi gong shui hun mai zhen	23
+乐毅九零	yue yi jiu ling	119
+乐毅刘腾瓒获	yue yi liu teng zan huo	71
+章邯八九	zhang han ba jiu	138
+章邯马弓枪混埋	zhang han ma gong qiang hun mai	42
+章邯孙卓布曹懿表	zhang han sun zhuo bu cao yi biao	90
+张良曹备	zhang liang cao bei	95
+张良七三	zhang liang qi san	143
+张良仙混埋侦	zhang liang xian hun mai zhen	47
+张仪六一	zhang yi liu yi	123
+张仪孙	zhang yi sun	75
+张仪仙混	zhang yi xian hun	27
+周亚夫九零	zhou ya fu jiu ling	112
+周亚夫马弓火埋	zhou ya fu ma gong huo mai	16
+周亚夫懿曹表璋获瓒备布卓术	zhou ya fu yi cao biao zhang huo zan bei bu zhuo shu	64
+专诸八七	zhuan zhu ba qi	122
+专诸弓枪水埋	zhuan zhu gong qiang shui mai	26
+专诸卓布曹懿表璋瓒获备	zhuan zhu zhuo bu cao yi biao zhang zan huo bei	74
+左慈备孙	zuo ci bei sun	49
+左慈六三	zuo ci liu san	97
+左慈仙混埋	zuo ci xian hun mai	1

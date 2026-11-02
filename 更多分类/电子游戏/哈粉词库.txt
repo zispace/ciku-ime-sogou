@@ -1,0 +1,99 @@
+# 词库名称: 哈粉词库
+# 词库分类: 网游
+# 词库描述: 哈粉词库
+# 词条样例: 芥末、猫猫的橘子、海岭、小叮当、嘻哈少年、咖啡
+# 解析词数: 92
+# 解析异常: 0
+
+爱和梦	ai he meng	2
+安德鲁	an de lu	68
+安琪儿	an qi er	69
+摆渡人	bai du ren	13
+白金唱片	bai jin chang pian	34
+宾馆开放日	bin guan kai fang ri	35
+宾馆全景	bin guan quan jing	21
+宾馆讨论区	bin guan tao lun qu	7
+冰封的鲨鱼	bing feng de sha yu	73
+冰火啸天	bing huo xiao tian	72
+冰妮雪花	bing ni xue hua	71
+冰雪妮花	bing xue ni hua	6
+惨白的月亮	can bai de yue liang	83
+插件	cha jian	25
+唱片机	chang pian ji	42
+宠坏你	chong huai ni	70
+传说中的破晓	chuan shuo zhong di po xiao	66
+穿云鸥	chuan yun ou	67
+大杂烩	da za hui	22
+丁小雨	ding xiao yu	65
+斗秀	dou xiu	51
+发挥	fa hui	54
+肥猪瘤	fei zhu liu	19
+非主流	fei zhu liu	18
+乖潴潴	guai zhu zhu	77
+管家	guan jia	89
+哈宝	ha bao	88
+哈宝电影	ha bao dian ying	9
+哈宝坞	ha bao wu	43
+哈币	ha bi	85
+哈粉	ha fen	86
+哈粉报社	ha fen bao she	32
+哈粉编年史	ha fen bian nian shi	30
+哈粉宾馆	ha fen bin guan	52
+哈粉词库	ha fen ci ku	5
+哈粉三国	ha fen san guo	15
+哈粉讨论区	ha fen tao lun qu	8
+哈粉微博	ha fen wei bo	28
+海岭	hai ling	81
+海心	hai xin	14
+好康	hao kang	11
+好康下载	hao kang xia zai	10
+徽章	hui zhang	33
+积分	ji fen	50
+剑侠客	jian xia ke	3
+捷克逊	jie ke xun	16
+芥末	jie mo	75
+芥末油同学	jie mo you tong xue	55
+捐助哈粉	juan zhu ha fen	40
+咖啡	ka fei	82
+可爱男生	ke ai nan sheng	76
+可乐堂	ke le tang	26
+乐和游戏	le he you xi	45
+玛姐	ma jie	46
+玛璐迪	ma lu di	91
+漫画	man hua	44
+猫弟	mao di	47
+猫儿	mao er	92
+猫猫的橘子	mao mao de ju zi	84
+猫子	mao zi	60
+没人爱的猫	mei ren ai de mao	59
+每周日程	mei zhou ri cheng	29
+迷宫	mi gong	38
+奶糖	nai tang	48
+偶买噶	ou mai ga	4
+皮卡小科	pi ka xiao ke	78
+千金一刻	qian jin yi ke	27
+抢椅子	qiang yi zi	20
+清风和铃	qing feng he ling	53
+清铃和风	qing ling he feng	12
+热心人士	re xin ren shi	79
+省省看	sheng sheng kan	41
+水玲玲	shui ling ling	58
+水水	shui shui	17
+四格	si ge	24
+天堂剧终	tian tang ju zhong	56
+我被愚弄了	wo bei yu nong le	57
+我是漫画达人	wo shi man hua da ren	1
+嘻哈少年	xi ha shao nian	80
+像素点	xiang su dian	49
+像素商城	xiang su shang cheng	31
+小叮当	xiao ding dang	74
+小孙没钱	xiao sun mei qian	64
+小兔子	xiao tu zi	90
+摇投掷	yao tou zhi	37
+摇骰子	yao tou zi	36
+叶子	ye zi	61
+遗忘	yi wang	62
+中国哈宝	zhong guo ha bao	87
+中国哈粉大联盟	zhong guo ha fen da lian meng	39
+詛咒	zu zhou	63
+作品	zuo pin	23

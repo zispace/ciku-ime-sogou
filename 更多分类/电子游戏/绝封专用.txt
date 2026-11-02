@@ -1,0 +1,76 @@
+# 词库名称: 绝封专用
+# 词库分类: 网游
+# 词库描述: 无
+# 词条样例: 杨贵妃、杨玉环、怀素、秦琼、贾岛、来俊臣
+# 解析词数: 69
+# 解析异常: 0
+
+步辇图	bu nian tu	17
+捕蛇者说	bu she zhe shuo	14
+长恨歌	chang hen ge	19
+春望	chun wang	21
+大唐西域记	da tang xi yu ji	23
+狄仁杰	di ren jie	50
+杜甫	du fu	28
+杜工部	du gong bu	29
+杜如晦	du ru hui	55
+房玄龄	fang xuan ling	56
+郭子仪	guo zi yi	45
+韩愈	han yu	35
+怀素	huai su	66
+黄巢	huang chao	65
+贾岛	jia dao	57
+间关莺语花底滑	jian guan ying yu hua di hua	2
+鉴真	jian zhen	53
+江南春	jiang nan chun	12
+金刚经	jin gang jing	15
+来俊臣	lai jun chen	51
+蓝田日暖玉生烟	lan tian ri nuan yu sheng yan	5
+浪淘风簸自天涯	lang tao feng bo zi tian ya	6
+李白	li bai	39
+李淳风	li chun feng	42
+李绩	li ji	58
+李林甫	li lin fu	52
+李隆基	li long ji	44
+李商隐	li shang yin	26
+李渊	li yuan	64
+柳公权	liu gong quan	41
+刘禹锡	liu yu xi	62
+柳宗元	liu zong yuan	34
+禄东赞	lu dong zan	49
+骆宾王	luo bin wang	63
+千里江陵一日还	qian li jiang ling yi ri huan	9
+秦琼	qin qiong	61
+秦王	qin wang	33
+三别	san bie	16
+上官婉儿	shang guan wan er	37
+师说	shi shuo	20
+叔宝	shu bao	60
+谁家新燕啄春泥	shui jia xin yan zhuo chun ni	1
+松赞干布	song zan gan bu	48
+孙思邈	sun si miao	32
+滕王阁序	teng wang ge xu	13
+天可汗	tian ke han	43
+推背图	tui bei tu	22
+万条垂下绿丝绦	wan tiao chui xia lv si tao	7
+王维	wang wei	25
+渭城朝雨邑轻尘	wei cheng chao yu yi qing chen	10
+魏征	wei zheng	46
+吴道子	wu dao zi	31
+武则天	wu ze tian	38
+相见时难别亦难	xiang jian shi nan bie yi nan	11
+香山居士	xiang shan ju shi	24
+小弦切切如私语	xiao xian qie qie ru si yu	8
+新唐书	xin tang shu	18
+薛仁贵	xue ren gui	30
+晏婴	yan ying	54
+颜真卿	yan zhen qing	40
+杨贵妃	yang gui fei	69
+杨玉环	yang yu huan	68
+一行僧一行	yi xing seng yi xing	27
+远上寒山石径斜	yuan shang han shan shi jing xie	4
+长孙无忌	zhang sun wu ji	59
+张旭	zhang xu	67
+褚遂良	zhu sui liang	36
+朱温	zhu wen	47
+自将磨洗认前朝	zi jiang mo xi ren qian chao	3

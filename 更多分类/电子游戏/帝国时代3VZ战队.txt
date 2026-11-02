@@ -1,0 +1,76 @@
+# 词库名称: 帝国时代3VZ战队
+# 词库分类: 单机
+# 词库描述: 战队人名、游戏术语。
+# 词条样例: 被击沉海军、西蒙、大熊猫咪、忍者、包子
+# 解析词数: 69
+# 解析异常: 0
+
+阿丹	a dan	53
+阿萌	a meng	11
+爱因斯坦	ai yin si tan	8
+八神	ba shen	52
+保安	bao an	50
+包子	bao zi	51
+被击沉海军	bei ji chen hai jun	68
+毕铭	bi ming	67
+冰冰狐	bing bing hu	49
+藏骨大师	cang gu da shi	69
+曾经沧海	ceng jing cang hai	19
+传说	chuan shuo	5
+大头鱼	da tou yu	48
+大熊猫咪	da xiong mao mi	61
+德皇	de huang	62
+帝国精英	di guo jing ying	60
+帝国猫	di guo mao	47
+帝国时代	di guo shi dai	10
+东山再起	dong shan zai qi	16
+东素	dong su	12
+飞妃	fei fei	46
+风一阵	feng yi zhen	45
+风之羽	feng zhi yu	44
+杠杆逼	gang gan bi	1
+杠杠逼	gang gang bi	43
+共明社	gong ming she	17
+海军上将	hai jun shang jiang	3
+海猪	hai zhu	42
+海猪野仔	hai zhu ye zi	41
+寒冰	han bing	40
+黑暗守望者	hei an shou wang zhe	66
+黑骑士	hei qi shi	39
+九尾	jiu wei	2
+蜡笔小心	la bi xiao xin	38
+莱茵河	lai yin he	58
+陆小龙	lu xiao long	14
+卖菜的青蛙	mai cai de qing wa	37
+叛军	pan jun	36
+皮皮鲁	pi pi lu	6
+普空大师	pu kong da shi	4
+普空小沙弥	pu kong xiao sha mi	35
+骑兵	qi bing	34
+骑士	qi shi	33
+忍者	ren zhe	54
+散车	san che	55
+瑟莉卡	se li ka	57
+沙场醉翁	sha chang zui weng	32
+沙翁	sha weng	31
+神父	shen fu	30
+神圣小弟	shen sheng xiao di	29
+睡谷	shui gu	28
+死人	si ren	26
+死人骷髅头	si ren ku lou tou	27
+田园醉翁	tian yuan zui weng	25
+我的天空	wo de tian kong	15
+西蒙	xi meng	65
+喜梦	xi meng	64
+香港拉灯	xiang gang la deng	24
+小白	xiao bai	7
+小韩	xiao han	63
+小鱼	xiao yu	23
+小卒无名	xiao zu wu ming	22
+心愿	xin yuan	9
+星级的黑影	xing ji de hei ying	59
+星将	xing jiang	56
+影月	ying yue	21
+月满西楼	yue man xi lou	13
+再别康桥	zai bie kang qiao	20
+左青同志	zuo qing tong zhi	18

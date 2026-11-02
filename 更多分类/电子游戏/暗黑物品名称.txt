@@ -1,0 +1,77 @@
+# 词库名称: 暗黑物品名称
+# 词库分类: 单机
+# 词库描述: 争取做好所有暗黑物品名称，有时间再做任务和任务名字。 第一部：普通防具类
+# 词条样例: 头环、布甲、皮甲、镶嵌甲、鳞甲
+# 解析词数: 70
+# 解析异常: 0
+
+艾文之盾	ai wen zhi dun	7
+白骨盾牌	bai gu dun pai	37
+白骨头盔	bai gu tou kui	63
+板甲	ban jia	50
+宝冠	bao guan	61
+布甲	bu jia	58
+大盾牌	da dun pai	41
+颚骨帽	e gu mao	20
+恶魔之首	e mo zhi shou	1
+防腐之首	fang fu zhi shou	5
+飞鹰头盔	fei ying tou kui	14
+复仇者之盔	fu chou zhe zhi kui	16
+高级头盔	gao ji tou kui	67
+高级战甲	gao ji zhan jia	45
+哥德盾牌	ge de dun pai	36
+哥德战甲	ge de zhan jia	46
+古代装甲	gu dai zhuang jia	44
+护胫	hu jing	26
+皇冠	huang guan	64
+皇冠之盾	huang guan zhi dun	6
+尖刺盾牌	jian ci dun pai	39
+尖牙盔	jian ya kui	19
+僵尸之首	jiang shi zhi shou	4
+角盔	jiao kui	18
+揭露者之首	jie lu zhe zhi shou	3
+金属扣带	jin shu kou dai	21
+铠甲	kai jia	47
+扣带	kou dai	23
+骷髅帽	ku lou mao	69
+狼头	lang tou	15
+猎鹰面具	lie ying mian ju	12
+鳞甲	lin jia	53
+灵魂狼头面具	ling hun lang tou mian ju	11
+鹿角	lu jiao	13
+帽子	mao zi	70
+面具	mian ju	65
+皮甲	pi jia	57
+皮手套	pi shou tao	35
+皮靴	pi xue	30
+轻盾	qing dun	40
+轻扣带	qing kou dai	24
+轻型金属靴	qing xing jin shu xue	27
+轻型铁手套	qing xing tie shou tao	32
+轻型装甲	qing xing zhuang jia	49
+轻圆盾	qing yuan dun	9
+权冠	quan guan	59
+三重冠	san chong guan	60
+饰带	shi dai	25
+石像鬼之首	shi xiang gui zhi shou	2
+实战铠甲	shi zhan kai jia	48
+锁环甲	suo huan jia	54
+锁链手套	suo lian shou tao	33
+锁链靴	suo lian xue	28
+锁子甲	suo zi jia	51
+塔盾	ta dun	38
+铁手套	tie shou tao	31
+头环	tou huan	62
+头盔	tou kui	68
+突击盔	tu ji kui	17
+纹章盾	wen zhang dun	8
+镶嵌甲	xiang qian jia	55
+小盾	xiao dun	10
+小盾牌	xiao dun pai	42
+胸甲	xiong jia	52
+硬皮甲	ying pi jia	56
+圆盾	yuan dun	43
+重扣带	zhong kou dai	22
+重手套	zhong shou tao	34
+重靴	zhong xue	29
+卓越头盔	zhuo yue tou kui	66

@@ -1,0 +1,69 @@
+# 词库名称: 快乐西游
+# 词库分类: 网游
+# 词库描述: 快乐西游是一款网络游戏。第九城市第一款独立自主开发的首款国产横版式网络游戏，于2005年7月限量公开测试，并运营。
+# 词条样例: 土地符、花果山、九头虫、仙果、百草之光、风狸之影
+# 解析词数: 62
+# 解析异常: 0
+
+百草之光	bai cao zhi guang	46
+宝藏岛	bao zang dao	57
+碧波潭	bi bo tan	54
+碧血丹青	bi xue dan qing	13
+冰霜狼嚎	bing shuang lang hao	42
+长安城	chang an cheng	56
+赤血魔戒	chi xue mo jie	14
+初级筋斗云	chu ji jin dou yun	37
+初级营业证	chu ji ying ye zheng	40
+传说后弈	chuan shuo hou yi	35
+创世战斧盘古	chuang shi zhan fu pan gu	36
+地心引力贴	di xin yin li tie	25
+毒性蔓延	du xing man yan	41
+毒牙	du ya	48
+反弹贴	fan tan tie	26
+风狸之影	feng li zhi ying	44
+复仇贴	fu chou tie	22
+复苏之光	fu su zhi guang	45
+感谢信	gan xie xin	18
+广寒宫	guang han gong	59
+海玲珑	hai ling long	49
+黑蝴蝶	hei hu die	6
+洪水贴	hong shui tie	21
+花果山	hua guo shan	58
+幻装	huan zhuang	1
+黄金塔力士	huang jin ta li shi	52
+黄色快乐石绿色快乐石红色快乐石	huang se kuai le shi lv se kuai le shi hong se kuai le shi	31
+结婚请帖	jie hun qing tie	16
+九头虫	jiu tou chong	53
+快乐粉丝纹饰	kuai le fen si wen shi	7
+快乐贴	kuai le tie	50
+快乐西游	kuai le xi you	62
+快乐小贼贴	kuai le xiao zei tie	29
+快乐新手爪	kuai le xin shou zhao	5
+快乐祝福	kuai le zhu fu	51
+蓝雪人服	lan xue ren fu	3
+蓝雪人帽	lan xue ren mao	4
+蓝雪人靴	lan xue ren xue	2
+灵魂宝石的碎片	ling hun bao shi de sui pian	33
+灵石	ling shi	15
+龙灵护腿	long ling hu tui	10
+龙灵鳞甲	long ling lin jia	9
+龙灵头盔	long ling tou kui	8
+龙灵之靴	long ling zhi xue	11
+秘藏钥匙	mi cang yao shi	30
+匿名帖	ni ming tie	23
+蓬莱岛	peng lai dao	61
+蓬莱岛土地符	peng lai dao tu di fu	39
+破幻之石	po huan zhi shi	34
+舌头抽筋贴	she tou chou jin tie	24
+衰神贴	shuai shen tie	17
+撕裂之爪	si lie zhi zhao	43
+送你回家贴	song ni hui jia tie	19
+土地符	tu di fu	60
+仙果	xian guo	47
+小猪石像	xiao zhu shi xiang	38
+新生成长日记	xin sheng cheng zhang ri ji	27
+一定要回帖	yi ding yao hui tie	20
+玉石耳环	yu shi er huan	12
+祝福宝石的碎片	zhu fu bao shi de sui pian	32
+祝你高升贴	zhu ni gao sheng tie	28
+紫竹林	zi zhu lin	55

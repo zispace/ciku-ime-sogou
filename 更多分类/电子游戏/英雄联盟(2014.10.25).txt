@@ -1,0 +1,288 @@
+# 词库名称: 英雄联盟(2014.10.25)
+# 词库分类: 角色扮演
+# 词库描述: 所有英雄名称以及LOL词汇
+# 词条样例: 迷失之牙、弗雷尔卓德之心、维克兹、疾风剑豪、亚索、暴走萝莉
+# 解析词数: 281
+# 解析异常: 0
+
+阿卡丽	a ka li	69
+阿狸	a li	218
+阿利斯塔	a li si ta	105
+阿木木	a mu mu	140
+阿兹尔	a zi er	280
+艾尼维亚	ai ni wei ya	120
+艾瑞莉娅	ai rui li ya	178
+艾希	ai xi	116
+安妮	an ni	114
+暗夜猎手	an ye lie shou	191
+暗裔剑魔	an yi jian mo	267
+暗影之拳	an ying zhi quan	70
+奥拉夫	ao la fu	49
+奥莉安娜	ao li an na	188
+傲之追猎者	ao zhi zhui lie zhe	247
+爆破鬼才	bao po gui cai	225
+宝石骑士	bao shi qi shi	88
+暴走萝莉	bao zou luo li	271
+冰锤	bing chui	16
+冰晶凤凰	bing jing feng huang	121
+冰拳	bing quan	15
+冰霜女巫	bing shuang nv wu	265
+波比	bo bi	45
+补兵	bu bing	31
+补刀	bu dao	30
+布兰德	bu lan de	194
+布里茨	bu li ci	103
+布隆	bu long	276
+不祥之刃	bu xiang zhi ren	147
+策士统领	ce shi tong ling	185
+潮汐海灵	chao xi hai ling	215
+惩戒之箭	cheng jie zhi jian	235
+出装	chu zhuang	21
+锤石	chui shi	258
+春哥甲	chun ge jia	11
+刺客	ci ke	38
+崔斯塔娜	cui si ta na	112
+崔斯特	cui si te	81
+大发明家	da fa ming jia	72
+打红	da hong	33
+打蓝	da lan	32
+大龙	da long	35
+打野	da ye	40
+黛安娜	dai an na	244
+刀锋意志	dao feng yi zhi	179
+刀锋之影	dao feng zhi ying	205
+德邦总管	de bang zong guan	151
+德莱厄斯	de lai e si	236
+德莱文	de lai wen	238
+德玛西亚皇子	de ma xi ya huang zi	163
+德玛西亚之力	de ma xi ya zhi li	66
+德玛西亚之翼	de ma xi ya zhi yi	261
+电刀	dian dao	20
+堕落天使	duo luo tian shi	96
+厄加特	e jia te	156
+恶魔小丑	e mo xiao chou	74
+厄运小姐	e yun xiao jie	158
+法穿棒	fa chuan bang	13
+发条魔灵	fa tiao mo ling	189
+法外狂徒	fa wai kuang tu	211
+放逐之刃	fang zhu zhi ren	207
+菲奥娜	fei ao na	228
+费德提克	fei de ti ke	124
+菲兹	fei zi	214
+风暴之怒	feng bao zhi nu	86
+复仇焰魂	fu chou yan hun	195
+弗拉基米尔	fu la ji mi er	152
+弗雷尔卓德之心	fu lei er zhuo de zhi xin	277
+辅助	fu zhu	41
+盖伦	gai lun	65
+钢铁大使	gang tie da shi	46
+高地	gao di	28
+高地塔	gao di ta	27
+格雷福斯	ge lei fu si	210
+攻速鞋	gong su xie	12
+古拉加斯	gu la jia si	51
+寡妇制造者	gua fu zhi zao zhe	80
+光辉女郎	guang hui nv lang	183
+诡术妖姬	gui shu yao ji	181
+海洋之灾	hai yang zhi zai	131
+寒冰射手	han bing she shou	117
+赫卡里姆	he ka li mu	232
+黑暗元首	hei an yuan shou	249
+黑暗之女	hei an zhi nv	115
+黑默丁格	hei mo ding ge	71
+黑切	hei qie	2
+唤潮鲛姬	huan chao jiao ji	256
+荒漠屠夫	huang mo tu fu	171
+魂锁典狱长	hun suo dian yu zhang	259
+疾风剑豪	ji feng jian hao	273
+吉格斯	ji ge si	224
+基兰	ji lan	83
+机械公敌	ji xie gong di	193
+机械先驱	ji xie xian qu	221
+贾克斯	jia ke si	110
+加里奥	jia li ao	154
+迦娜	jia na	85
+嘉文四世	jia wen si shi	162
+假眼	jia yan	24
+皎月女神	jiao yue nv shen	245
+婕拉	jie la	242
+杰斯	jie si	240
+金克丝	jin ke si	270
+金属大师	jin shu da shi	58
+荆棘之兴	jing ji zhi xing	243
+酒桶	jiu tong	52
+九尾妖狐	jiu wei yao hu	219
+巨魔之王	ju mo zhi wang	177
+掘墓者	jue mu zhe	197
+军团	jun tuan	1
+卡尔玛	ka er ma	166
+卡尔萨斯	ka er sa si	77
+卡牌大师	ka pai da shi	82
+卡萨丁	ka sa ding	91
+卡特琳娜	ka te lin na	146
+卡西奥佩亚	ka xi ao pei ya	174
+卡兹克	ka zi ke	250
+凯尔	kai er	122
+凯南	kai nan	63
+凯特琳	kai te lin	172
+克格莫	ke ge mo	61
+科加斯	ke jia si	144
+酷奇	ku qi	107
+狂暴之心	kuang bao zhi xin	64
+狂野女猎手	kuang ye nv lie shou	56
+狂战士	kuang zhan shi	50
+奎因	kui yin	260
+拉克丝	la ke si	182
+拉莫斯	la mo si	93
+兰博	lan bo	192
+兰顿	lan dun	17
+乐芙兰	le fu lan	180
+雷恩加尔	lei en jia er	246
+雷克顿	lei ke dun	170
+蕾欧娜	lei ou na	198
+雷霆咆哮	lei ting pao xiao	217
+李青	li qing	168
+丽桑卓	li sang zhuo	264
+炼金术师	lian jin shu shi	137
+凛冬之怒	lin dong zhi nu	223
+流浪法师	liu lang fa shi	149
+龙血武姬	long xue wu ji	213
+璐璐	lu lu	230
+卢锡安	lu xi an	268
+马尔扎哈	ma er zha ha	59
+麦林炮手	mai lin pao shou	113
+买眼	mai yan	25
+蛮族之王	man zu zhi wang	135
+盲僧	mang seng	169
+茂凯	mao kai	164
+蒙多	meng duo	132
+迷失之牙	mi shi zhi ya	279
+免费眼	mian fei yan	22
+冥火	ming huo	3
+莫德凯撒	mo de kai sa	57
+墨菲特	mo fei te	128
+莫甘娜	mo gan na	95
+末日使者	mo ri shi zhe	125
+魔蛇之拥	mo she zhi yong	175
+魔腾	mo teng	160
+暮光之眼	mu guang zhi yan	44
+纳儿	na er	278
+娜美	na mei	255
+奈德丽	nai de li	55
+内瑟斯	nei se si	99
+扭曲树精	niu qu shu jing	165
+牛头酋长	niu tou qiu zhang	106
+努努	nu nu	142
+诺克萨斯之手	nuo ke sa si zhi shou	237
+诺提勒斯	nuo ti le si	226
+潘僧	pan seng	47
+皮城女警	pi cheng nv jing	173
+皮城执法官	pi cheng zhi fa guan	257
+皮甲龙龟	pi jia long gui	94
+破甲弓	po jia gong	14
+普朗克	pu lang ke	130
+齐天大圣	qi tian da sheng	201
+前排	qian pai	39
+琴瑟仙女	qin se xian nv	187
+日炎	ri yan	8
+熔岩巨兽	rong yan ju shou	129
+荣耀行判官	rong yao xing pan guan	239
+锐雯	rui wen	206
+瑞兹	rui zi	148
+萨科	sa ke	73
+塞恩	sai en	89
+三速鞋	san su xie	19
+瑟庄妮	se zhuang ni	222
+沙漠黄帝	sha mo huang di	281
+沙漠死神	sha mo si shen	100
+杀人剑	sha ren jian	6
+杀人书	sha ren shu	7
+上单	shang dan	43
+赏金猎人	shang jin lie ren	159
+殇之木乃伊	shang zhi mu nai yi	141
+哨兵之殇	shao bing zhi shang	155
+深海泰坦	shen hai tai tan	227
+审判天使	shen pan tian shi	123
+深渊巨口	shen yuan ju kou	62
+生化魔人	sheng hua mo ren	263
+圣枪游侠	sheng qiang you xia	269
+时光守护者	shi guang shou hu zhe	84
+嗜血猎手	shi xue lie shou	98
+视野	shi ye	26
+兽灵行者	shou ling xing zhe	68
+首领之傲	shou ling zhi ao	157
+输出	shu chu	37
+曙光女神	shu guang nv shen	199
+刷野	shua ye	34
+水晶先锋	shui jing xian feng	203
+斯卡纳	si ka na	202
+死亡颂歌者	si wang song ge zhe	78
+斯维因	si wei yin	184
+孙悟空	sun wu kong	200
+索拉卡	suo la ka	101
+娑娜	suo na	186
+塔里克	ta li ke	87
+泰达米尔	tai da mi er	134
+泰隆	tai long	204
+探险家	tan xian jia	54
+特朗德尔	te lang de er	176
+提莫	ti mo	118
+天启者	tian qi zhe	167
+图奇	tu qi	75
+外塔	wai ta	29
+亡灵战神	wang ling zhan shen	90
+薇恩	wei en	190
+维迦	wei jia	138
+维克托	wei ke tuo	220
+维克兹	wei ke zi	274
+未来守护者	wei lai shou hu zhe	241
+韦鲁斯	wei lu si	234
+瘟疫之源	wen yi zhi yuan	76
+沃利贝尔	wo li bei er	216
+沃里克	wo li ke	97
+乌迪尔	wu di er	67
+无极剑圣	wu ji jian sheng	109
+武器大师	wu qi da shi	111
+无双剑姬	wu shuang jian ji	229
+五速鞋	wu su xie	18
+希瓦娜	xi wa na	212
+希维尔	xi wei er	126
+仙灵女巫	xian ling nv wu	231
+小龙	xiao long	36
+邪恶小法师	xie e xiao fa shi	139
+辛德拉	xin de la	248
+辛吉德	xin ji de	136
+猩红收割者	xing hong shou ge zhe	153
+虚空恐惧	xu kong kong ju	145
+虚空掠夺者	xu kong lue duo zhe	251
+虚空先知	xu kong xian zhi	60
+虚空行者	xu kong xing zhe	92
+虚空之眼	xu kong zhi yan	275
+雪人骑士	xue ren qi shi	143
+迅捷斥候	xun jie chi hou	119
+亚索	ya suo	272
+亚托克斯	ya tuo ke si	266
+眼石	yan shi	9
+养猪刀	yang zhu dao	5
+养猪手册	yang zhu shou ce	4
+伊芙琳	yi fu lin	79
+伊莉丝	yi li si	252
+伊泽瑞尔	yi ze rui er	53
+影流之主	ying liu zhi zhu	254
+英勇投单手	ying yong tou dan shou	108
+永恒梦魇	yong heng meng yan	161
+幽梦	you meng	10
+远古巫灵	yuan gu wu ling	209
+约里克	yue li ke	196
+泽拉斯	ze la si	208
+扎克	zha ke	262
+战争女神	zhan zheng nv shen	127
+战争之王	zhan zheng zhi wang	48
+战争之影	zhan zheng zhi ying	233
+赵信	zhao xin	150
+真眼	zhen yan	23
+蒸汽机器人	zheng qi ji qi ren	104
+蜘蛛女皇	zhi zhu nv huang	253
+中单	zhong dan	42
+众星之子	zhong xing zhi zi	102
+祖安狂人	zu an kuang ren	133

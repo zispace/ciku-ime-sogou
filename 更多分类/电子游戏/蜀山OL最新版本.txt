@@ -1,0 +1,176 @@
+# 词库名称: 蜀山OL最新版本
+# 词库分类: 蜀山
+# 词库描述: 蛮多的。。。一些重要NPC都写到了 下一次还会更新的
+# 词条样例: 大荒城、揽雁峰、望月崖出口、真武殿、傀儡王、望月城
+# 解析词数: 169
+# 解析异常: 0
+
+八阵迷宫	ba zhen mi gong	101
+百年参果	bai nian can guo	92
+百年大参果	bai nian da can guo	90
+百年魂草	bai nian hun cao	83
+百年精参果	bai nian jing can guo	89
+百年精魂草	bai nian jing hun cao	80
+百年聚魂草	bai nian ju hun cao	82
+百年熟参果	bai nian shu can guo	91
+百年心魂草	bai nian xin hun cao	81
+伴霞峰	ban xia feng	159
+宝库扩展符	bao ku kuo zhan fu	32
+北冥冰原	bei ming bing yuan	129
+北冥寺	bei ming si	130
+碧海谷	bi hai gu	134
+碧玉鸾	bi yu luan	6
+碧芝洞	bi zhi dong	122
+冰晶神龙	bing jing shen long	110
+踩阵	cai zhen	1
+参果	can guo	96
+苍鬼	cang gui	145
+苍月楼	cang yue lou	158
+储物手镯	chu wu shou zhuo	33
+大参果	da can guo	94
+大定气丹	da ding qi dan	70
+大定气露	da ding qi lu	73
+大定气丸	da ding qi wan	76
+大荒城	da huang cheng	160
+大瓶灵水	da ping ling shui	59
+大瓶神水	da ping shen shui	62
+大瓶真水	da ping zhen shui	65
+大气甲符	da qi jia fu	52
+大神甲符	da shen jia fu	55
+大神威符	da shen wei fu	40
+大神行符	da shen xing fu	34
+大天神力符	da tian shen li fu	49
+大天威符	da tian wei fu	46
+大无影符	da wu ying fu	43
+大巽影符	da xun ying fu	37
+定气还丹	ding qi huan dan	69
+定气金丹	ding qi jin dan	68
+定气灵丸	ding qi ling wan	75
+定气玉露	ding qi yu lu	72
+渡火劫	du huo jie	2
+渡雷劫	du lei jie	3
+断水岗南麓	duan shui gang nan lu	125
+二等神咒石	er deng shen zhou shi	29
+二等天机石	er deng tian ji shi	21
+风螺道	feng luo dao	131
+凤无双	feng wu shuang	150
+富贵宝匣	fu gui bao xia	98
+骨火岭	gu huo ling	155
+鬼驹	gui ju	13
+鬼童子	gui tong zi	148
+皓月斩	hao yue zhan	106
+魂草	hun cao	86
+火舞	huo wu	14
+寄售使者	ji shou shi zhe	149
+剑基山	jian ji shan	128
+剑仙	jian xian	120
+剑影	jian ying	109
+缴获的财宝	jiao huo de cai bao	17
+金莲殿	jin lian dian	168
+金沙霸王	jin sha ba wang	111
+精参果	jing can guo	93
+精魂草	jing hun cao	84
+聚魂草	ju hun cao	108
+科举	ke ju	102
+傀儡王	kui lei wang	151
+困兽台	kun shou tai	153
+揽雁峰	lan yan feng	156
+炼宝大赛	lian bao da sai	100
+莲台山	lian tai shan	127
+列云坡	lie yun po	154
+灵者	ling zhe	116
+灵尊	ling zun	152
+遛宠	liu chong	107
+六等神咒石	liu deng shen zhou shi	25
+猛鬼岭	meng gui ling	142
+墨麒麟	mo qi lin	15
+跑环	pao huan	5
+跑商	pao shang	4
+跑商资金	pao shang zi jin	16
+屏阳小筑	ping yang xiao zhu	124
+七等神咒石	qi deng shen zhou shi	24
+栖云紫火府	qi yun zi huo fu	157
+千年参果	qian nian can guo	88
+千年魂草	qian nian hun cao	79
+千年聚魂草	qian nian ju hun cao	78
+千年熟参果	qian nian shu can guo	87
+巧珠儿	qiao zhu er	144
+青琼山	qing qiong shan	140
+全部赢	quan bu ying	164
+日神	ri shen	119
+如意宝匣	ru yi bao xia	99
+三等神咒石	san deng shen zhou shi	28
+三等天机石	san deng tian ji shi	20
+神迹村	shen ji cun	137
+神农树	shen nong shu	166
+神咒石	shen zhou shi	31
+圣瓶灵水	sheng ping ling shui	58
+守熊	shou xiong	10
+熟参果	shu can guo	95
+漱玉阁	shu yu ge	123
+水逍遥	shui xiao yao	12
+水云宫	shui yun gong	135
+四等神咒石	si deng shen zhou shi	27
+碎文使者	sui wen shi zhe	162
+太极兽	tai ji shou	9
+天刀锋	tian dao feng	141
+天机石	tian ji shi	23
+天悟籽	tian wu zi	105
+天瑶湖	tian yao hu	138
+屠魔大赛	tu mo da sai	104
+驼背老头	tuo bei lao tou	163
+托未书	tuo wei shu	143
+驼咒	tuo zhou	146
+望月城	wang yue cheng	169
+望月崖出口	wang yue ya chu kou	165
+五等神咒石	wu deng shen zhou shi	26
+乌翎雕	wu ling diao	7
+无头将军	wu tou jiang jun	115
+西揽湖古道	xi lan hu gu dao	121
+仙宠寻宝	xian chong xun bao	103
+仙晶	xian jing	19
+仙石袋	xian shi dai	18
+仙篆石林	xian zhuan shi lin	126
+小定气丹	xiao ding qi dan	71
+小定气露	xiao ding qi lu	74
+小定气丸	xiao ding qi wan	77
+啸火	xiao huo	11
+小瓶灵水	xiao ping ling shui	61
+小瓶神水	xiao ping shen shui	64
+小瓶真水	xiao ping zhen shui	67
+小气甲符	xiao qi jia fu	54
+小神甲符	xiao shen jia fu	57
+小神威符	xiao shen wei fu	42
+小神行符	xiao shen xing fu	36
+小天神力符	xiao tian shen li fu	51
+小天威符	xiao tian wei fu	48
+小无影符	xiao wu ying fu	45
+小巽影符	xiao xun ying fu	39
+心魂草	xin hun cao	85
+玄冰谷	xuan bing gu	133
+雪翎雕	xue ling diao	8
+瑶池仙子	yao chi xian zi	161
+夜寡妇	ye gua fu	112
+一等神咒石	yi deng shen zhou shi	30
+一等天机石	yi deng tian ji shi	22
+翼人王	yi ren wang	113
+影子道人	ying zi dao ren	114
+幽冥界	you ming jie	136
+月神	yue shen	118
+扎巴	zha ba	147
+张旭	zhang xu	139
+真武殿	zhen wu dian	167
+芷云宫	zhi yun gong	132
+至尊宝匣	zhi zun bao xia	97
+中瓶灵水	zhong ping ling shui	60
+中瓶神水	zhong ping shen shui	63
+中瓶真水	zhong ping zhen shui	66
+中气甲符	zhong qi jia fu	53
+中神甲符	zhong shen jia fu	56
+中神威符	zhong shen wei fu	41
+中神行符	zhong shen xing fu	35
+中天神力符	zhong tian shen li fu	50
+中天威符	zhong tian wei fu	47
+中无影符	zhong wu ying fu	44
+中巽影符	zhong xun ying fu	38
+珠仙	zhu xian	117

@@ -1,0 +1,224 @@
+# 词库名称: 大话2召唤兽（简称）
+# 词库分类: 网游
+# 词库描述: 简化名称 召唤兽 冰雪魔---冰块。赤焰妖---火人。 练功区简称 塔一，龙一，等。
+# 词条样例: 剑灵、迦楼罗王、召唤兽、冰块
+# 解析词数: 217
+# 解析异常: 0
+
+傲来	ao lai	77
+傲来国	ao lai guo	78
+白骨山	bai gu shan	13
+白虎	bai hu	54
+白晶晶	bai jing jing	187
+白狼	bai lang	2
+白马	bai ma	7
+豹	bao	4
+北惧	bei ju	56
+北惧芦洲	bei ju lu zhou	57
+边境	bian jing	90
+冰块	bing kuai	208
+冰熊	bing xiong	55
+冰雪魔	bing xue mo	17
+长安城东	chang an cheng dong	125
+长安城西	chang an cheng xi	122
+长寿外	chang shou wai	80
+赤焰妖	chi yan yao	12
+冲冲虫	chong chong chong	43
+垂云叟	chui yun sou	197
+春三十娘	chun san shi niang	189
+大鹏	da peng	81
+打手	da shou	92
+大唐边境	da tang bian jing	91
+大象	da xiang	82
+大雁塔	da yan ta	164
+大雁塔二层	da yan ta er ceng	114
+大雁塔六层	da yan ta liu ceng	102
+大雁塔三层	da yan ta san ceng	111
+大雁塔四层	da yan ta si ceng	108
+大雁塔五层	da yan ta wu ceng	105
+大雁塔一层	da yan ta yi ceng	117
+地二	di er	150
+地府迷宫	di fu mi gong	152
+地三	di san	149
+地四	di si	148
+地一	di yi	151
+地狱迷宫	di yu mi gong	67
+地狱战神	di yu zhan shen	47
+洞二	dong er	166
+洞三	dong san	165
+洞一	dong yi	167
+毒蜂	du feng	88
+独眼巨人	du yan ju ren	40
+鳄鱼	e yu	86
+范式	fan shi	194
+范式之魂	fan shi zhi hun	195
+凤巢	feng chao	146
+凤二	feng er	137
+凤凰	feng huang	38
+凤六	feng liu	133
+凤七	feng qi	132
+凤三	feng san	136
+凤四	feng si	135
+凤五	feng wu	134
+凤一	feng yi	138
+复活女娲	fu huo nv wa	70
+斧头帮	fu tou bang	94
+符咒女娲	fu zhou nv wa	60
+孵做骑	fu zuo qi	200
+高成长	gao cheng zhang	202
+哥俩好	ge lia hao	124
+古代瑞兽	gu dai rui shou	50
+孤魂	gu hun	65
+古卷	gu juan	211
+龟丞相	gui cheng xiang	72
+鬼姬	gui ji	205
+蛤蟆精	ha ma jing	75
+海底迷宫	hai di mi gong	157
+海二	hai er	155
+海三	hai san	154
+海四	hai si	153
+海一	hai yi	156
+寒钢怪	han gang guai	49
+黑熊	hei xiong	79
+黑熊精	hei xiong jing	68
+猴精	hou jing	35
+蝴蝶仙子	hu die xian zi	42
+狐狸精	hu li jing	106
+护山大神	hu shan da shen	180
+花妖	hua yao	107
+黄金	huang jin	209
+黄巾力士	huang jin li shi	179
+黄金兽	huang jin shou	20
+火神女娲	huo shen nv wa	45
+鸡精	ji jing	87
+家丁	jia ding	121
+迦楼罗王	jia lou luo wang	214
+剑精灵	jian jing ling	126
+剑灵	jian ling	207
+蛟龙	jiao long	46
+金刚仙	jin gang xian	19
+金身罗汉	jin shen luo han	178
+精怪	jing guai	27
+泾河龙王	jing he long wang	192
+精卫	jing wei	215
+巨翼	ju yi	212
+骷髅怪	ku lou guai	101
+浪淘沙	lang tao sha	196
+老虎	lao hu	84
+雷鸟人	lei niao ren	41
+雷兽	lei shou	127
+两角怪	liang jiao guai	53
+玲珑	ling long	213
+流氓	liu mang	97
+龙二	long er	144
+龙窟	long ku	147
+龙六	long liu	140
+龙七	long qi	139
+龙三	long san	143
+龙四	long si	142
+龙五	long wu	141
+龙一	long yi	145
+罗刹	luo cha	206
+罗刹鬼姬	luo cha gui ji	128
+骆驼	luo tuo	3
+冥灵妃子	ming ling fei zi	216
+魔族	mo zu	9
+泥巴	ni ba	210
+泥石怪	ni shi guai	15
+鸟嘴兽	niao zui shou	51
+牛魔王	niu mo wang	190
+牛妖	niu yao	109
+女妖	nv yao	104
+女贼	nv zei	96
+女贼之灵	nv zei zhi ling	185
+蟠桃园	pan tao yuan	32
+蟠桃园后	pan tao yuan hou	31
+喷火牛	pen huo niu	11
+普陀山	pu tuo shan	69
+麒麟兽	qi lin shou	10
+千年老妖	qian nian lao yao	100
+千年灵狐	qian nian ling hu	183
+强盗	qiang dao	93
+青霞仙子	qing xia xian zi	186
+人族	ren zu	8
+三尾怪	san wei guai	52
+珊瑚洞	shan hu dong	168
+珊瑚海岛	shan hu hai dao	131
+珊瑚山洞	shan hu shan dong	129
+山妖	shan yao	26
+山贼	shan zei	95
+舍生女娲	she sheng nv wa	37
+神兵	shen bing	33
+神灵	shen ling	29
+神兽	shen shou	204
+神兽龟	shen shou gui	199
+士兵	shi bing	119
+食土兽	shi tu shou	14
+狮驼岭	shi tuo ling	28
+狮蝎	shi xie	123
+狮子	shi zi	83
+守护	shou hu	203
+鼠怪	shu guai	25
+树妖	shu yao	76
+水灵仙	shui ling xian	16
+水妖	shui yao	71
+死灵	si ling	48
+四圣	si sheng	23
+四圣庄	si sheng zhuang	24
+塔二	ta er	162
+塔六	ta liu	158
+塔三	ta san	161
+塔四	ta si	160
+塔五	ta wu	159
+塔一	ta yi	163
+桃花仙	tao hua xian	21
+桃树精	tao shu jing	22
+天书八	tian shu ba	170
+天书二	tian shu er	176
+天书九	tian shu jiu	169
+天书六	tian shu liu	172
+天书七	tian shu qi	171
+天书三	tian shu san	175
+天书四	tian shu si	174
+天书五	tian shu wu	173
+天书一	tian shu yi	177
+兔妖	tu yao	116
+鸵鸟	tuo niao	1
+万寿山	wan shou shan	18
+无身鬼	wu shen gui	63
+武士	wu shi	120
+无头鬼	wu tou gui	64
+五叶	wu ye	193
+五指山	wu zhi shan	98
+吸血鬼	xi xue gui	59
+虾兵	xia bing	74
+仙鹿	xian lu	5
+仙族	xian zu	6
+小龙女	xiao long nv	103
+小五叶	xiao wu ye	130
+小妖	xiao yao	110
+蟹将	xie jiang	73
+蟹将军	xie jiang jun	181
+修罗	xiu luo	61
+巡海夜叉	xun hai ye cha	182
+衙役	ya yi	118
+颜如玉	yan ru yu	198
+羊头怪	yang tou guai	115
+瑶池	yao chi	34
+夜叉	ye cha	112
+野狗	ye gou	89
+野鬼	ye gui	58
+野蛮王	ye man wang	39
+银狐	yin hu	85
+幽靈	you ling	62
+御马监	yu ma jian	36
+玉兔	yu tu	184
+园后	yuan hou	30
+冤魂	yuan hun	66
+元气丹	yuan qi dan	201
+战神女娲	zhan shen nv wa	99
+召唤兽	zhao huan shou	217
+蜘蛛精	zhi zhu jing	44
+至尊小宝	zhi zun xiao bao	188
+猪怪	zhu guai	113
+紫霞仙子	zi xia xian zi	191

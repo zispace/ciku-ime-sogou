@@ -1,0 +1,94 @@
+# 词库名称: 信长野望
+# 词库分类: 单机
+# 词库描述: 角色名字
+# 词条样例: 湖衣姬、毛利元就、风魔小太郎、百地三太夫
+# 解析词数: 87
+# 解析异常: 0
+
+阿国	a guo	42
+阿市	a shi	50
+阿松	a song	24
+百地三太夫	bai di san tai fu	75
+本多正信	ben duo zheng xin	25
+本多忠胜	ben duo zhong sheng	6
+本愿寺显如	ben yuan si xian ru	65
+茶茶	cha cha	49
+柴田胜家	chai tian sheng jia	31
+长宗我部元亲	chang zong wo bu yuan qin	47
+村上义清	cun shang yi qing	61
+大友宗麟	da you zong lin	54
+大原雪斋	da yuan xue zhai	66
+丹羽长秀	dan yu chang xiu	28
+稻姬	dao ji	11
+岛津义弘	dao jin yi hong	43
+稻叶一铁	dao ye yi tie	17
+岛左近	dao zuo jin	23
+德川家康	de chuan jia kang	12
+风魔小太郎	feng mo xiao tai lang	85
+蜂虚贺政胜	feng xu he zheng sheng	4
+服部半藏	fu bu ban cang	22
+宫本武藏	gong ben wu zang	34
+鬼小岛弥太郎	gui xiao dao mi tai lang	63
+果心居士	guo xin ju shi	51
+黑田官兵卫	hei tian guan bing wei	16
+湖衣姬	hu yi ji	70
+加藤段藏	jia teng duan cang	46
+今川义元	jin chuan yi yuan	73
+井依直政	jing yi zhi zheng	7
+九鬼嘉隆	jiu gui jia long	15
+酒井忠次	jiu jing zhong ci	8
+菊姬	ju ji	76
+立花道雪	li hua dao xue	39
+立花訚千代	li hua yin qian dai	37
+立花宗茂	li hua zong mao	35
+柳生宗严	liu sheng zong yan	19
+龙川一益	long chuan yi yi	26
+马场信房	ma chang xin fang	67
+毛利元就	mao li yuan jiu	82
+铭枪蜻蜓切	ming qiang qing ting qie	1
+明智光秀	ming zhi guang xiu	45
+明智秀满	ming zhi xiu man	44
+宁宁	ning ning	20
+浓姬	nong ji	32
+片仓小十郎	pian cang xiao shi lang	74
+平手政秀	ping shou zheng xiu	3
+浅井长政	qian jing chang zheng	79
+前田利家	qian tian li jia	21
+前田庆次	qian tian qing ci	41
+瑞龙院日秀	rui long yuan ri xiu	14
+三好长庆	san hao chang qing	77
+森兰丸	sen lan wan	27
+山县昌景	shan xian chang jing	68
+上泉信纲	shang quan xin gang	72
+上杉谦信	shang shan qian xin	59
+神原康政	shen yuan kang zheng	5
+石川数正	shi chuan shu zheng	10
+石川五右卫门	shi chuan wu you wei men	40
+柿崎景家	shi qi jing jia	60
+石田三成	shi tian san cheng	29
+松姬	song ji	48
+松永久秀	song yong jiu xiu	62
+望月千代女	wang yue qian dai nv	64
+武田胜赖	wu tian sheng lai	56
+武田信玄	wu tian xin xuan	58
+雾隐才藏	wu yin cai cang	71
+仙石秀久	xian shi xiu jiu	13
+香宗我部亲泰	xiang zong wo bu qin tai	36
+信长野望	xin chang ye wang	87
+伊达政宗	yi da zheng zong	83
+羽柴秀吉	yu chai xiu ji	30
+玉子	yu zi	52
+宇佐美定满	yu zuo mei ding man	69
+杂贺孙市	za he sun shi	86
+斋藤朝信	zhai teng chao xin	84
+斋藤道三	zhai teng dao san	2
+斋藤义龙	zhai teng yi long	53
+真田昌幸	zhen tian chang xing	78
+真田幸村	zhen tian xing cun	81
+直江兼续	zhi jiang jian xu	55
+织田信长	zhi tian xin chang	33
+竹中半兵卫	zhu zhong ban bing wei	9
+足利义昭	zu li yi zhao	80
+最上义姬	zui shang yi ji	57
+佐佐成政	zuo zuo cheng zheng	18
+佐佐木小次郎	zuo zuo mu xiao ci lang	38

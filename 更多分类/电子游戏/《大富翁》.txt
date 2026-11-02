@@ -1,0 +1,104 @@
+# 词库名称: 《大富翁》
+# 词库分类: 网游
+# 词库描述: 大富翁
+# 词条样例: 购地卡、换屋卡、拆屋卡、转向卡、地雷卡
+# 解析词数: 97
+# 解析异常: 0
+
+阿土伯	a tu bo	46
+阿土婆	a tu po	48
+阿战伯	a zhan bo	41
+安全核弹	an quan he dan	77
+保险	bao xian	17
+保险卡	bao xian ka	74
+冰冻陷阱	bing dong xian jing	49
+冰闪	bing shan	36
+财神	cai shen	3
+财神卡	cai shen ka	55
+查封	cha feng	31
+查封卡	cha feng ka	93
+查税	cha shui	15
+查税卡	cha shui ka	72
+拆屋	chai wu	30
+拆屋卡	chai wu ka	92
+地雷	di lei	20
+地雷卡	di lei ka	81
+定时炸弹	ding shi zha dan	80
+毒气卡	du qi ka	51
+恶魔	e mo	7
+恶魔卡	e mo ka	64
+饭店	fan dian	58
+房产公司	fang chan gong si	56
+飞弹	fei dan	38
+飞弹卡	fei dan ka	79
+复仇	fu chou	11
+复仇卡	fu chou ka	68
+福神	fu shen	2
+福神卡	fu shen ka	54
+购地	gou di	35
+购地卡	gou di ka	97
+怪兽	guai shou	28
+怪兽卡	guai shou ka	90
+核子飞弹	he zi fei dan	78
+黑贝贝	hei bei bei	40
+黑卡	hei ka	52
+红卡	hong ka	53
+换地	huan di	34
+换地卡	huan di ka	96
+换屋	huan wu	33
+换屋卡	huan wu ka	95
+火焰陷阱	huo yan xian jing	50
+基德肯	ji de ken	39
+计算机公司	ji suan ji gong si	57
+嫁祸	jia huo	10
+嫁祸卡	jia huo ka	67
+建屋	jian wu	29
+建屋卡	jian wu ka	91
+金贝贝	jin bei bei	42
+金豆券	jin dou quan	47
+均贫	jun pin	14
+均贫卡	jun pin ka	71
+开店	kai dian	32
+开店卡	kai dian ka	94
+开路	kai lu	4
+开路卡	kai lu ka	61
+礼物箱	li wu xiang	1
+六步	liu bu	26
+六步卡	liu bu ka	87
+路障	lu zhang	21
+路障卡	lu zhang ka	82
+贸易中心	mao yi zhong xin	59
+梦游	meng you	22
+梦游卡	meng you ka	83
+免费	mian fei	16
+免费卡	mian fei ka	73
+免罪	mian zui	9
+免罪卡	mian zui ka	66
+抢夺	qiang duo	13
+抢夺卡	qiang duo ka	70
+请神	qing shen	19
+请神卡	qing shen ka	76
+忍太郎	ren tai lang	43
+沙隆巴斯	sha long ba si	37
+送神	song shen	18
+送神卡	song shen ka	75
+孙小美	sun xiao mei	45
+天使	tian shi	6
+天使卡	tian shi ka	63
+停留	ting liu	23
+停留卡	ting liu ka	84
+同盟	tong meng	5
+同盟卡	tong meng ka	62
+乌龟	wu gui	25
+乌龟卡	wu gui ka	86
+舞美拉	wu mei la	44
+陷害	xian hai	12
+陷害卡	xian hai ka	69
+研究所	yan jiu suo	60
+遥控骰子	yao kong tou zi	89
+一步	yi bu	27
+一步卡	yi bu ka	88
+涨价	zhang jia	8
+涨价卡	zhang jia ka	65
+转向	zhuan xiang	24
+转向卡	zhuan xiang ka	85

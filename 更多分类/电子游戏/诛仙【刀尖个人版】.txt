@@ -1,0 +1,74 @@
+# 词库名称: 诛仙【刀尖个人版】
+# 词库分类: 网游
+# 词库描述: 诛仙个人版
+# 词条样例: 龙魂符、乾系装备、坤系装备、魔鬼王、江南二、灭魂鬼道
+# 解析词数: 67
+# 解析异常: 0
+
+敖弘	ao hong	34
+白虎	bai hu	11
+帮派收人	bang pai shou ren	23
+暴击减免	bao ji jian mian	38
+暴伤减免	bao shang jian mian	37
+飞升	fei sheng	66
+飞升战场	fei sheng zhan chang	14
+凤凰	feng huang	1
+凤栖金枝	feng qi jin zhi	2
+夫妻技能	fu qi ji neng	15
+浮屠	fu tu	8
+个人资料	ge ren zi liao	16
+怪味鸡蛋	guai wei ji dan	30
+鸿蒙秘宝	hong meng mi bao	19
+鸿蒙雪参	hong meng xue shen	17
+混沌战场	hun dun zhan chang	12
+江南二	jiang nan er	57
+交友	jiao you	25
+聚灵	ju ling	55
+坎元石	kan yuan shi	20
+狂灵木	kuang ling mu	50
+坤系装备	kun xi zhuang bei	60
+炼器符	lian qi fu	48
+猎天翡翠	lie tian fei cui	49
+凌霄城任务	ling xiao cheng ren wu	13
+龙魂符	long hun fu	63
+猛火二	meng huo er	56
+灭魂鬼道	mie hun gui dao	53
+魔鬼王	mo gui wang	59
+魔皇赤金	mo huang chi jin	52
+缥缈符	piao miao fu	47
+祈福合欢	qi fu he huan	54
+气魄	qi po	3
+乾系装备	qian xi zhuang bei	61
+青龙时装	qing long shi zhuang	9
+全状态	quan zhuang tai	36
+入梦	ru meng	32
+入梦仙笈	ru meng xian ji	33
+伤害减免	shang hai jian mian	39
+神魔	shen mo	67
+圣龙玉髓	sheng long yu sui	35
+胜石	sheng shi	62
+收徒	shou tu	24
+兽妖总动员	shou yao zong dong yuan	21
+烁魂草	shuo hun cao	51
+天书奇谭任务	tian shu qi tan ren wu	7
+天缘套装	tian yuan tao zhuang	29
+天缘之舞	tian yuan zhi wu	28
+五一任务	wu yi ren wu	6
+仙合欢	xian he huan	58
+小游戏	xiao you xi	22
+玄文虎石	xuan wen hu shi	10
+宣纸	xuan zhi	31
+血祭	xue ji	4
+易筋锻骨丹	yi jin duan gu dan	18
+移竹河阳	yi zhu he yang	5
+造化戒子配方	zao hua jie zi pei fang	45
+造化奇石	zao hua qi shi	46
+造化值	zao hua zhi	65
+造化之天道	zao hua zhi tian dao	44
+造化之天眷	zao hua zhi tian juan	43
+造化之天戍	zao hua zhi tian shu	40
+造化之天弈	zao hua zhi tian yi	42
+造化之玉虚	zao hua zhi yu xu	41
+造化珠	zao hua zhu	64
+章鱼表情	zhang yu biao qing	27
+征婚	zheng hun	26

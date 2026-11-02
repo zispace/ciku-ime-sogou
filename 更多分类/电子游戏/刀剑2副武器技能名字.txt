@@ -1,0 +1,85 @@
+# 词库名称: 刀剑2 副武器技能名字
+# 词库分类: 角色扮演
+# 词库描述: 所有技能名字
+# 词条样例: 锦云铺地、大虎掏心、浪卷萍、狂龙出海、迎面花
+# 解析词数: 78
+# 解析异常: 0
+
+霸王赐酒	ba wang ci jiu	48
+白露点青苔	bai lu dian qing tai	29
+豹子擒羊	bao zi qin yang	67
+被复活	bei fu huo	42
+步罡踏斗	bu gang ta dou	27
+藏刀式	cang dao shi	77
+吹笛	chui di	15
+大包天地圆	da bao tian di yuan	19
+大虎掏心	da hu tao xin	70
+打伞	da san	14
+大蝎摆尾	da xie bai wei	39
+单蝶	dan die	59
+蝶纷飞	die fen fei	56
+蝶寻香	die xun xiang	51
+斗转星移	dou zhuan xing yi	64
+伐树送友	fa shu song you	35
+风波平步	feng bo ping bu	28
+风搅雪	feng jiao xue	61
+复活技能	fu huo ji neng	43
+关山临却月	guan shan lin que yue	33
+寒鸦戏水	han ya xi shui	30
+夯地锤	hang di chui	22
+花蕊散回风	hua rui san hui feng	32
+回帮派领地	hui bang pai ling di	46
+回澜拍岸	hui lan pai an	31
+技单臂擒月	ji dan bi qin yue	10
+技金玉满堂	ji jin yu man tang	8
+金丝缠腕	jin si chan wan	55
+锦云铺地	jin yun pu di	72
+狂龙出海	kuang long chu hai	66
+懒扎衣	lan zha yi	74
+浪卷萍	lang juan ping	69
+力搓金锁	li cuo jin suo	24
+立剁金石	li duo jin shi	37
+离火开天	li huo kai tian	3
+抡锤	lun chui	12
+猛龙过江	meng long guo jiang	65
+摩苍天	mo cang tian	26
+抹脚刀	mo jiao dao	25
+蹑景追飞	nie jing zhui fei	34
+偏步摘冠	pian bu zhai guan	38
+麒麟抖爪	qi lin dou zhao	68
+青蝎奋蛰	qing xie fen zhe	40
+双节棍毒蛇吐信	shuang jie gun du she tu xin	54
+双节棍乱舞	shuang jie gun luan wu	53
+瞬步刀式	shun bu dao shi	78
+弹琵琶	tan pi pa	13
+藤萝挂壁	teng luo gua bi	21
+提壶沽酒	ti hu gu jiu	49
+天边挂月	tian bian gua yue	17
+天地吾令	tian di wu ling	1
+天女散花暂时废弃	tian nv san hua zan shi fei qi	58
+铁袖折林	tie xiu zhe lin	2
+土遁	tu dun	52
+舞花坐山	wu hua zuo shan	60
+无明业火	wu ming ye huo	6
+溪水穿鱼	xi shui chuan yu	18
+闲云出岫	xian yun chu xiu	73
+闲云孤鹤暂时废弃	xian yun gu he zan shi fei qi	57
+小旋风废弃待回收	xiao xuan feng fei qi dai hui shou	45
+携故剑相追	xie gu jian xiang zhui	5
+蝎尾剑	xie wei jian	11
+行云带雨	xing yun dai yu	20
+削刀式	xue dao shi	75
+摇扇	yao shan	16
+野马跳涧	ye ma tiao jian	23
+野马跳涧存档	ye ma tiao jian cun dang	41
+一指东风	yi zhi dong feng	4
+迎刀式	ying dao shi	76
+迎风蝶舞	ying feng die wu	44
+迎客松	ying ke song	63
+迎面花	ying mian hua	62
+斩排山倒海	zhan pai shan dao hai	9
+追魂	zhui hun	7
+醉打山门	zui da shan men	47
+醉扶古松	zui fu gu song	36
+醉望月	zui wang yue	50
+左右逢圆	zuo you feng yuan	71

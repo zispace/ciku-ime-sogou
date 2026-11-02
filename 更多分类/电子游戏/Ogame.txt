@@ -1,0 +1,75 @@
+# 词库名称: Ogame
+# 词库分类: 网游
+# 词库描述: ogame中的名词和常用语，不停更新中
+# 词条样例: 研究实验室、重氢槽、地形改造器、机器人工厂
+# 解析词数: 68
+# 解析异常: 0
+
+暗物质	an wu zhi	7
+超空间技术	chao kong jian ji shu	46
+超空间引擎	chao kong jian yin qing	43
+大型防护罩	da xing fang hu zhao	16
+大型运输舰	da xing yun shu jian	36
+导弹发射井	dao dan fa she jing	54
+等离子技术	deng li zi ji shu	40
+等离子武器	deng li zi wu qi	18
+地形改造器	di xing gai zao qi	56
+发现商人	fa xian shang ren	1
+防御盾系统	fang yu dun xi tong	49
+感应阵	gan ying zhen	12
+高斯炮	gao si pao	20
+核电站	he dian zhan	64
+轰炸机	hong zha ji	28
+呼叫商人	hu jiao shang ren	2
+毁灭者	hui mie zhe	26
+回收船	hui shou chuan	30
+火箭发射装置	huo jian fa she zhuang zhi	23
+激光技术	ji guang ji shu	42
+机器人工厂	ji qi ren gong chang	63
+计算机技术	ji suan ji ji shu	51
+金属仓库	jin shu cang ku	60
+金属矿	jin shu kuang	68
+晶体仓库	jing ti cang ku	59
+晶体矿	jing ti kuang	67
+空间传送点	kong jian chuan song dian	11
+空间探测技术	kong jian tan ce ji shu	53
+空探	kong tan	52
+跨星系科研网络	kua xing xi ke yan wang luo	39
+拉秒	la miao	9
+拦截导弹	lan jie dao dan	15
+联盟太空站	lian meng tai kong zhan	55
+脉冲引擎	mai chong yin qing	44
+纳米机器人工厂	na mi ji qi ren gong chang	62
+能量技术	neng liang ji shu	47
+轻型激光炮	qing xing ji guang pao	22
+轻型战斗机	qing xing zhan dou ji	35
+燃烧引擎	ran shao yin qing	45
+商人	shang ren	3
+死星	si xing	25
+太空海盗	tai kong hai dao	5
+太阳能发电站	tai yang neng fa dian zhan	65
+太阳能卫星	tai yang neng wei xing	27
+探测器	tan ce qi	29
+武器技术	wu qi ji shu	50
+小型防护罩	xiao xing fang hu zhao	17
+小型运输舰	xiao xing yun shu jian	37
+星际导弹	xing ji dao dan	14
+巡洋舰	xun yang jian	33
+研究实验室	yan jiu shi yan shi	57
+引力技术	yin li ji shu	38
+远征科技	yuan zheng ke ji	4
+月球基地	yue qiu ji di	13
+造船厂	zao chuan chang	61
+造月	zao yue	8
+战斗巡洋舰	zhan dou xun yang jian	24
+战列舰	zhan lie jian	32
+殖民船	zhi min chuan	31
+重氢	zhong qing	6
+重氢槽	zhong qing cao	58
+重氢分离器	zhong qing fen li qi	66
+重型激光炮	zhong xing ji guang pao	21
+重型战斗机	zhong xing zhan dou ji	34
+中子技术	zhong zi ji shu	41
+中子炮	zhong zi pao	19
+装甲技术	zhuang jia ji shu	48
+追秒	zhui miao	10

@@ -1,0 +1,95 @@
+# 词库名称: 真三国无双词库
+# 词库分类: 单机
+# 词库描述: 为爱好真三的朋友们创建的词库
+# 词条样例: 郭嘉、祝融、树枝、铁枪、退魔刀
+# 解析词数: 88
+# 解析异常: 0
+
+阿速达	a su da	7
+百草丸	bai cao wan	22
+比真三好玩	bi zhen san hao wan	10
+变羊	bian yang	21
+曹仁	cao ren	85
+抽魔	chou mo	17
+出兵	chu bing	9
+出东吴兵	chu dong wu bing	8
+出主力	chu zhu li	16
+大地斧	da di fu	50
+大风车	da feng che	34
+大乔	da qiao	84
+打野	da ye	41
+貂蝉	diao chan	81
+董卓	dong zhuo	79
+锻造用锤	duan zao yong chui	61
+队友太弱	dui you tai ruo	14
+恶鬼锤	e gui chui	53
+分身	fen shen	31
+风行刃	feng xing ren	67
+郭嘉	guo jia	86
+豪龙胆	hao long dan	64
+护身符	hu shen fu	56
+护腕	hu wan	57
+黄龙剑	huang long jian	47
+活丹	huo dan	23
+减速	jian su	3
+净化	jing hua	69
+力量护腕	li liang hu wan	58
+连击	lian ji	26
+吕布	lv bu	80
+麻痹陷阱	ma bi xian jing	28
+马岱	ma dai	20
+马良	ma liang	18
+秒杀	miao sha	1
+庞统	pang tong	19
+麒麟心	qi lin xin	62
+七星剑	qi xing jian	52
+青龙胆	qing long dan	63
+青龙偃月刀	qing long yan yue dao	74
+日本	ri ben	66
+上没	shang mei	36
+蛇杖	she zhang	30
+神速符	shen su fu	55
+树枝	shu zhi	73
+司马	si ma	88
+太史慈	tai shi ci	4
+铁戟	tie ji	12
+铁剑	tie jian	72
+铁枪	tie qiang	71
+退魔刀	tui mo dao	70
+万夫莫敌	wan fu mo di	33
+万妇摸弟	wan fu mo di	32
+卧龙光线	wo long guang xian	35
+武士刀	wu shi dao	59
+巫术妖杖	wu shu yao zhang	51
+无双	wu shuang	49
+无限晕	wu xian yun	2
+夏侯	xia hou	43
+夏侯渊	xia hou yuan	42
+下没	xia mei	37
+小乔	xiao qiao	83
+匈奴兵	xiong nu bing	6
+徐晃	xu huang	44
+徐庶拉	xu shu la	13
+玄铁匕首	xuan tie bi shou	46
+玄武斧	xuan wu fu	68
+玄武甲	xuan wu jia	76
+血斧	xue fu	48
+眼睛	yan jing	39
+养人	yang ren	11
+医疗波	yi liao bo	27
+源式甲	yuan shi jia	75
+月下美人	yue xia mei ren	60
+晕锤	yun chui	54
+丈八蛇矛	zhang ba she mao	65
+赵云	zhao yun	78
+赵子龙	zhao zi long	77
+甄姬	zhen ji	45
+阵容太差	zhen rong tai cha	15
+致命结界	zhi ming jie jie	29
+中立英雄	zhong li ying xiong	5
+中没	zhong mei	38
+诸葛	zhu ge	87
+诸葛大	zhu ge da	25
+诸葛打雷	zhu ge da lei	24
+祝融	zhu rong	82
+抓野	zhua ye	40

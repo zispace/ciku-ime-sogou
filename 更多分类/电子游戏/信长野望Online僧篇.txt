@@ -1,0 +1,235 @@
+# 词库名称: 信长野望Online 僧篇
+# 词库分类: 网游
+# 词库描述: 信长野望Online 僧篇 现包含僧（和尚、尼姑）职业各类技能名称 若还有相应技能或者有关僧职业相关词语，欢迎加入、修改。
+# 词条样例: 修行一、修行三、僧兵法一、佛道一、佛道三、佛道六
+# 解析词数: 228
+# 解析异常: 0
+
+阿鼻地狱	a bi di yu	3
+爱染明王法	ai ran ming wang fa	6
+避邪	bi xie	100
+不动明王法	bu dong ming wang fa	101
+步行念佛	bu xing nian fo	159
+材料采集丙	cai liao cai ji bing	163
+材料采集丁	cai liao cai ji ding	160
+材料采集甲	cai liao cai ji jia	174
+材料采集乙	cai liao cai ji yi	168
+惩恶	cheng e	1
+成佛击二	cheng fo ji er	150
+成佛击三	cheng fo ji san	144
+成佛击一	cheng fo ji yi	156
+慈爱之心二	ci ai zhi xin er	18
+慈爱之心一	ci ai zhi xin yi	22
+存命术奥义	cun ming shu ao yi	145
+存命术入门	cun ming shu ru men	157
+存命术应用	cun ming shu ying yong	151
+大喝	da he	26
+大日如来秘法	da ri ru lai mi fa	16
+大往生	da wang sheng	119
+冻气二	dong qi er	109
+冻气法轮	dong qi fa lun	9
+冻气三	dong qi san	103
+冻气一	dong qi yi	115
+恶灵退散	e ling tui san	31
+恶灵退散二	e ling tui san er	25
+防具锻炼	fang ju duan lian	45
+佛道二	fo dao er	216
+佛道六	fo dao liu	212
+佛道三	fo dao san	215
+佛道四	fo dao si	214
+佛道五	fo dao wu	213
+佛道悟	fo dao wu	211
+佛道一	fo dao yi	217
+佛门二	fo men er	180
+佛门三	fo men san	179
+佛门一	fo men yi	181
+佛之庇荫二	fo zhi bi yin er	92
+佛之庇荫三	fo zhi bi yin san	87
+佛之庇荫四	fo zhi bi yin si	20
+佛之庇荫一	fo zhi bi yin yi	97
+刚力之法二	gang li zhi fa er	90
+刚力之法三	gang li zhi fa san	85
+刚力之法一	gang li zhi fa yi	95
+高速化二	gao su hua er	131
+高速化三	gao su hua san	125
+高速化一	gao su hua yi	137
+冠入魂	guan ru hun	44
+皈依	gui yi	161
+喝破	he po	114
+合掌	he zhang	166
+合掌法轮	he zhang fa lun	162
+红莲二	hong lian er	112
+红莲法轮	hong lian fa lun	10
+红莲三	hong lian san	106
+红莲一	hong lian yi	118
+后光	hou guang	12
+护法二	hu fa er	202
+护法三	hu fa san	201
+护法四	hu fa si	200
+护法五	hu fa wu	199
+护法一	hu fa yi	203
+护身之法二	hu shen zhi fa er	93
+护身之法三	hu shen zhi fa san	88
+护身之法一	hu shen zhi fa yi	98
+护卫	hu wei	148
+还魂二	huan hun er	107
+还魂三	huan hun san	102
+还魂一	huan hun yi	113
+恢复二	hui fu er	132
+恢复三	hui fu san	126
+恢复四	hui fu si	81
+恢复序	hui fu xu	172
+恢复一	hui fu yi	138
+绘画丙	hui hua bing	66
+绘画丁	hui hua ding	62
+绘画己	hui hua ji	46
+绘画甲	hui hua jia	74
+绘画入魂	hui hua ru hun	41
+绘画戊	hui hua wu	48
+绘画乙	hui hua yi	70
+魂碎击	hun sui ji	24
+极乐净土	ji le jing tu	83
+极乐净土改	ji le jing tu gai	28
+降魔二	jiang mo er	133
+降魔法	jiang mo fa	76
+降魔光	jiang mo guang	122
+降魔光二	jiang mo guang er	19
+降魔光三	jiang mo guang san	14
+降魔三	jiang mo san	127
+降魔一	jiang mo yi	139
+解咒二	jie zhou er	89
+解咒一	jie zhou yi	94
+开眼	kai yan	15
+克己	ke ji	17
+孔雀明王法	kong que ming wang fa	7
+练气之法二	lian qi zhi fa er	91
+练气之法三	lian qi zhi fa san	86
+练气之法四	lian qi zhi fa si	82
+练气之法一	lian qi zhi fa yi	96
+灵视	ling shi	170
+曼荼罗印	man tu luo yin	11
+密教二	mi jiao er	209
+密教六	mi jiao liu	205
+密教秘术二	mi jiao mi shu er	177
+密教秘术三	mi jiao mi shu san	176
+密教秘术一	mi jiao mi shu yi	178
+密教七	mi jiao qi	204
+密教三	mi jiao san	208
+密教四	mi jiao si	207
+密教五	mi jiao wu	206
+密教一	mi jiao yi	210
+冥福	ming fu	8
+冥护结界	ming hu jie jie	21
+冥护结界二	ming hu jie jie er	13
+念佛	nian fo	169
+破坏王二	po huai wang er	152
+破坏王三	po huai wang san	146
+破坏王一	po huai wang yi	158
+破界	po jie	4
+破邪之印	po xie zhi yin	2
+气合击四	qi he ji si	78
+气力击二	qi li ji er	149
+气力击三	qi li ji san	143
+气力击一	qi li ji yi	155
+全体喝破	quan ti he po	108
+全体恢复二	quan ti hui fu er	130
+全体恢复三	quan ti hui fu san	124
+全体恢复四	quan ti hui fu si	77
+全体恢复一	quan ti hui fu yi	136
+全体解咒	quan ti jie zhou	84
+全体解咒二	quan ti jie zhou er	79
+全体完全恢复	quan ti wan quan hui fu	120
+仁王弁庆	ren wang bian qing	23
+仁王挺立	ren wang ting li	154
+僧兵法二	seng bing fa er	222
+僧兵法六	seng bing fa liu	218
+僧兵法三	seng bing fa san	221
+僧兵法四	seng bing fa si	220
+僧兵法五	seng bing fa wu	219
+僧兵法一	seng bing fa yi	223
+僧兵连击	seng bing lian ji	29
+僧兵之武二	seng bing zhi wu er	183
+僧兵之武三	seng bing zhi wu san	182
+僧兵之武一	seng bing zhi wu yi	184
+僧家具丙	seng jia ju bing	38
+僧家具丁	seng jia ju ding	37
+僧家具庚	seng jia ju geng	34
+僧家具己	seng jia ju ji	35
+僧家具甲	seng jia ju jia	40
+僧家具戊	seng jia ju wu	36
+僧家具辛	seng jia ju xin	33
+僧家具乙	seng jia ju yi	39
+僧家具之书二	seng jia ju zhi shu er	185
+僧家具之书一	seng jia ju zhi shu yi	186
+上人之书二	shang ren zhi shu er	197
+上人之书一	shang ren zhi shu yi	198
+舍身饲虎	she shen si hu	141
+生命吸收二	sheng ming xi shou er	111
+生命吸收三	sheng ming xi shou san	105
+生命吸收一	sheng ming xi shou yi	117
+十二天护法击	shi er tian hu fa ji	27
+手工艺丙	shou gong yi bing	73
+手工艺辰	shou gong yi chen	53
+手工艺丑	shou gong yi chou	57
+手工艺丁	shou gong yi ding	71
+手工艺庚	shou gong yi geng	65
+手工艺癸	shou gong yi gui	59
+手工艺己	shou gong yi ji	67
+手工艺甲	shou gong yi jia	173
+手工艺卯	shou gong yi mao	54
+手工艺壬	shou gong yi ren	61
+手工艺申	shou gong yi shen	47
+手工艺巳	shou gong yi si	51
+手工艺未	shou gong yi wei	49
+手工艺午	shou gong yi wu	50
+手工艺戊	shou gong yi wu	69
+手工艺辛	shou gong yi xin	63
+手工艺乙	shou gong yi yi	75
+手工艺寅	shou gong yi yin	55
+手工艺子	shou gong yi zi	58
+说法奥义	shuo fa ao yi	164
+说法入门	shuo fa ru men	171
+说法应用	shuo fa ying yong	167
+说教	shuo jiao	165
+死人睡眠	si ren shui mian	99
+天惩二	tian cheng er	147
+天惩三	tian cheng san	142
+天惩四	tian cheng si	32
+天惩一	tian cheng yi	153
+调伏法二	tiao fu fa er	110
+调伏法三	tiao fu fa san	104
+调伏法一	tiao fu fa yi	116
+头巾入魂	tou jin ru hun	43
+完全恢复	wan quan hui fu	121
+五大明王法	wu da ming wang fa	5
+无为	wu wei	80
+修行二	xiu xing er	227
+修行三	xiu xing san	226
+修行四	xiu xing si	225
+修行五	xiu xing wu	224
+修行一	xiu xing yi	228
+艺道八	yi dao ba	189
+艺道二	yi dao er	195
+艺道六	yi dao liu	191
+艺道秘篇二	yi dao mi pian er	187
+艺道秘篇一	yi dao mi pian yi	188
+艺道七	yi dao qi	190
+艺道三	yi dao san	194
+艺道四	yi dao si	193
+艺道五	yi dao wu	192
+艺道一	yi dao yi	196
+一喝	yi he	175
+因果报应	yin guo bao ying	30
+英明二	ying ming er	134
+英明三	ying ming san	128
+英明一	ying ming yi	140
+制作茶具丙	zhi zuo cha ju bing	64
+制作茶具丁	zhi zuo cha ju ding	60
+制作茶具己	zhi zuo cha ju ji	52
+制作茶具甲	zhi zuo cha ju jia	72
+制作茶具戊	zhi zuo cha ju wu	56
+制作茶具乙	zhi zuo cha ju yi	68
+转生二	zhuan sheng er	129
+转生三	zhuan sheng san	123
+转生一	zhuan sheng yi	135
+装物道具入魂	zhuang wu dao ju ru hun	42

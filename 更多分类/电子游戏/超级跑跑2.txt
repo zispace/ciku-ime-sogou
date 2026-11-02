@@ -1,0 +1,66 @@
+# 词库名称: 超级跑跑2
+# 词库分类: 网游
+# 词库描述: 超级跑跑2
+# 词条样例: 蒂蒂、琪琪、纳鲁西斯、跑步加速、怒气爆发
+# 解析词数: 59
+# 解析异常: 0
+
+变身炸弹	bian shen zha dan	40
+冰河时期	bing he shi qi	7
+踩死地狱博士	cai si di yu bo shi	13
+踩死诺夫	cai si nuo fu	29
+超级跑跑	chao ji pao pao	38
+超级跳跃	chao ji tiao yue	25
+大白鲨	da bai sha	18
+大熊	da xiong	57
+蒂蒂	di di	56
+地狱拼图	di yu pin tu	16
+独角虫	du jiao chong	5
+二段跳	er duan tiao	52
+发鸡瘟	fa ji wen	46
+防御气囊	fang yu qi nang	42
+飞天拼图	fei tian pin tu	30
+愤怒之火	fen nu zhi huo	34
+蜂巢	feng chao	48
+疯狂的鲨鱼乔	feng kuang de sha yu qiao	17
+蜂王	feng wang	1
+光光	guang guang	39
+红龙虾	hong long xia	4
+火炬宠物	huo ju chong wu	36
+极上拼图	ji shang pin tu	31
+急速赛跑	ji su sai pao	26
+极限雪道	ji xian xue dao	12
+加速着地	jia su zhuo de	53
+简单跨栏	jian dan kua lan	24
+简单拼图	jian dan pin tu	27
+杰克与魔豆	jie ke yu mo dou	9
+禁止跳跃板	jin zhi tiao yue ban	41
+莉娜	li na	58
+冒牌陷阱	mao pai xian jing	47
+明明	ming ming	59
+纳鲁西斯	na lu xi si	54
+怒气爆发	nu qi bao fa	49
+跑步加速	pao bu jia su	50
+瓢虫服装	piao chong fu zhuang	6
+普通跨栏	pu tong kua lan	23
+琪琪	qi qi	55
+山之王山羊	shan zhi wang shan yang	2
+神气高跟鞋	shen qi gao gen xie	43
+水宠物	shui chong wu	35
+四人同心	si ren tong xin	15
+四人同舟	si ren tong zhou	14
+跳跃	tiao yue	51
+铁人三项	tie ren san xiang	8
+铁桶陷阱	tie tong xian jing	45
+吸气娃娃	xi qi wa wa	44
+蜥蜴叔叔的愤怒	xi yi shu shu de fen nu	20
+蜥蜴叔叔的危机	xi yi shu shu de wei ji	19
+兴夫与诺夫	xing fu yu nuo fu	28
+幸运之星	xing yun zhi xing	32
+熊猫	xiong mao	3
+雪女的国度	xue nv de guo du	11
+寻找雪女	xun zhao xue nv	10
+章鱼爸爸的愤怒	zhang yu ba ba de fen nu	21
+章鱼妈妈的愤怒	zhang yu ma ma de fen nu	22
+着地冲刺	zhuo de chong ci	37
+自由之风	zi you zhi feng	33

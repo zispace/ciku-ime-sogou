@@ -1,0 +1,57 @@
+# 词库名称: 网络游戏全汇
+# 词库分类: 网游
+# 词库描述: 2007年最新网络游戏集全汇
+# 词条样例: 惊天动地、泡泡堂海盗王、希望传奇、希望超级舞者、猎人MM
+# 解析词数: 50
+# 解析异常: 0
+
+飚车	biao che	14
+超级舞者	chao ji wu zhe	18
+传世	chuan shi	42
+传说	chuan shuo	28
+大唐	da tang	2
+反恐炸弹人	fan kong zha dan ren	17
+封神传说	feng shen chuan shuo	19
+钢甲洪流	gang jia hong liu	31
+海盗王	hai dao wang	25
+幻想	huan xiang	11
+机甲世纪	ji jia shi ji	35
+嘉游	jia you	26
+街头篮球	jie tou lan qiu	34
+街头篮球盛大富翁	jie tou lan qiu sheng da fu weng	40
+劲乐团	jin yue tuan	1
+惊天动地	jing tian dong di	50
+劲舞团	jing wu tuan	0
+卡通摩托	ka tong mo tuo	21
+快乐西游	kuai le xi you	4
+块冒险	kuai mao xian	20
+恋爱盒子	lian ai he zi	8
+龙与地下城	long yu di xia cheng	30
+梦幻国度	meng huan guo du	46
+猛将	meng jiang	39
+魔域	mo yu	13
+泡泡堂海盗王	pao pao tang hai dao wang	45
+热血江湖	re xue jiang hu	47
+三国策	san guo ce	24
+三国豪侠	san guo hao xia	6
+少林传奇	shao lin chuan qi	33
+神曲	shen qu	15
+盛大富翁	sheng da fu weng	32
+树世界	shu shi jie	36
+丝路传说	si lu chuan shuo	29
+贪吃蛇	tan chi she	37
+堂	tang	44
+特种部队	te zhong bu dui	48
+挑战	tiao zhan	38
+完美世界	wan mei shi jie	22
+万王之王	wan wang zhi wang	5
+网金	wang jin	23
+武林外史	wu lin wai shi	10
+武林外传	wu lin wai zhuan	49
+希望超级舞者	xi wang chao ji wu zhe	41
+希望传奇	xi wang chuan qi	43
+仙界传	xian jie chuan	12
+星钻物语	xing zuan wu yu	9
+野菜部落	ye cai bu luo	7
+英雄	ying xiong	27
+征途	zheng tu	3

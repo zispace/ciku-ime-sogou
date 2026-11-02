@@ -1,0 +1,96 @@
+# 词库名称: 狐狸国度
+# 词库分类: 网游
+# 词库描述: 狐狸国度人名
+# 词条样例: 黑狐狸、糯米狐狸、咴涩狐狸、守狐爱萍、雪漪狐狸、守狐淘淘
+# 解析词数: 89
+# 解析异常: 0
+
+艾洱狐狸	ai er hu li	58
+蛋糕狐狸	dan gao hu li	7
+独舞的狐狸	du wu de hu li	59
+尕诺狐狸	ga nuo hu li	80
+光蓝狐狸	guang lan hu li	33
+黑狐狸	hei hu li	88
+咴涩狐狸	hui se hu li	81
+玖窨狐狸	jiu yin hu li	28
+傀傀狐狸	kui kui hu li	3
+灵珊狐狸	ling shan hu li	51
+渃凝狐狸	luo ning hu li	34
+凝香狐狸	ning xiang hu li	4
+糯米狐狸	nuo mi hu li	84
+芊若狐狸	qian ruo hu li	25
+秋沫狐狸	qiu mo hu li	63
+秋兮狐狸	qiu xi hu li	15
+犬狐狸	quan hu li	70
+涩狐狸	se hu li	14
+纱珈狐狸	sha jia hu li	22
+守狐	shou hu	89
+守狐阿舞	shou hu a wu	45
+守狐爱萍	shou hu ai ping	78
+守狐暗殇	shou hu an shang	19
+守狐波崽	shou hu bo zai	8
+守狐初见	shou hu chu jian	71
+守狐盗盗	shou hu dao dao	17
+守狐的那年	shou hu de na nian	40
+守狐的骑士	shou hu de qi shi	60
+守狐蝶殇	shou hu die shang	29
+守狐独恋剑	shou hu du lian jian	30
+守狐番薯仔	shou hu fan shu zai	5
+守狐梵思哲	shou hu fan si zhe	9
+守狐风痕	shou hu feng hen	68
+守狐疯奇	shou hu feng qi	44
+守狐鬼帅	shou hu gui shuai	53
+守狐鬼夏	shou hu gui xia	37
+守狐海贼信仰	shou hu hai zei xin yang	72
+守狐寒皓	shou hu han hao	20
+守狐幻空	shou hu huan kong	62
+守狐杰哥	shou hu jie ge	55
+守狐烬灵	shou hu jin ling	6
+守狐开始罗	shou hu kai shi luo	65
+守狐老周	shou hu lao zhou	54
+守狐恋风	shou hu lian feng	41
+守狐恋罪	shou hu lian zui	49
+守狐萌萌	shou hu meng meng	79
+守狐牧野	shou hu mu ye	52
+守狐娘子	shou hu niang zi	75
+守狐泼泼星	shou hu po po xing	10
+守狐泣血	shou hu qi xue	67
+守狐山爷	shou hu shan ye	42
+守狐殇念	shou hu shang nian	11
+守狐神殇	shou hu shen shang	13
+守狐朔夜	shou hu shuo ye	16
+守狐淘淘	shou hu tao tao	73
+守狐天狼王	shou hu tian lang wang	77
+守狐天翼	shou hu tian yi	76
+守狐亡人	shou hu wang ren	39
+守狐小楚	shou hu xiao chu	43
+守狐小允	shou hu xiao yun	64
+守狐悻福	shou hu xing fu	35
+守狐星焱	shou hu xing yan	87
+守狐羿	shou hu yi	38
+守狐御影	shou hu yu ying	66
+守狐之小蚂蚱	shou hu zhi xiao ma zha	46
+守狐紫宸霄	shou hu zi chen xiao	2
+守狐紫苑	shou hu zi yuan	69
+天矫狐狸	tian jiao hu li	85
+童心狐狸	tong xin hu li	86
+文杏狐狸	wen xing hu li	61
+戊一狐狸	wu yi hu li	56
+曦宁狐狸	xi ning hu li	27
+小狸狐狸	xiao li hu li	82
+小青儿狐狸	xiao qing er hu li	31
+雪漪狐狸	xue yi hu li	74
+熏沐狐狸	xun mu hu li	48
+佯佯狐狸	yang yang hu li	24
+雨伤狐狸	yu shang hu li	50
+雨熙狐狸	yu xi hu li	47
+月棱狐狸	yue leng hu li	23
+月珊狐狸	yue shan hu li	36
+潴潴狐狸	zhu zhu hu li	32
+紫棂狐狸	zi ling hu li	26
+紫梦狐狸	zi meng hu li	1
+紫菀狐狸	zi wan hu li	83
+紫歆狐狸	zi xin hu li	18
+紫薰狐狸	zi xun hu li	21
+紫夜狐狸	zi ye hu li	57
+姿姿狐狸	zi zi hu li	12

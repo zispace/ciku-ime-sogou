@@ -1,0 +1,105 @@
+# 词库名称: 我的花园世界莞常用
+# 词库分类: 策略经营
+# 词库描述: 常用花名称
+# 词条样例: 辉似朝阳、皎如明月、粉菲铁筷花、藕粉长寿花、粉米露薇花、金橙海葵
+# 解析词数: 98
+# 解析异常: 0
+
+白灵逐浪	bai ling zhu lang	79
+白玉姜荷花	bai yu jiang he hua	27
+白紫贝母	bai zi bei mu	60
+碧落夹竹桃	bi luo jia zhu tao	89
+碧落杰奎琳	bi luo jie kui lin	72
+冰蓝彩叶草	bing lan cai ye cao	55
+薄红虞美人	bo hong yu mei ren	50
+澄蓝龙面花	cheng lan long mian hua	26
+橙心剑兰	cheng xin jian lan	39
+春绿蕙兰	chun lv hui lan	42
+翠羽芳华	cui yu fang hua	9
+黛紫绿绒蒿	dai zi lv rong hao	43
+黛紫玉兰	dai zi yu lan	91
+淡粉雪柳	dan fen xue liu	41
+鹅黄报春花	e huang bao chun hua	34
+飞黄玉兰	fei huang yu lan	90
+粉菲铁筷花	fen fei tie kuai hua	87
+粉米露薇花	fen mi lu wei hua	85
+浮雕瓷壶	fu diao ci hu	6
+花汀月舫	hua ting yue fang	54
+花溪泊梦	hua xi bo meng	53
+花溪灯语	hua xi deng yu	92
+黄莹薔薇花	huang ying qiang wei hua	40
+辉似朝阳	hui si zhao yang	95
+霁蓝堇兰	ji lan jin lan	56
+霁蓝紫藤花	ji lan zi teng hua	73
+绛粉大岩桐	jiang fen da yan tong	64
+皎如明月	jiao ru ming yue	94
+金橙海葵	jin cheng hai kui	83
+金阙星穹	jin que xing qiong	14
+金盏生芳	jin zhan sheng fang	3
+镜华锦匣	jing hua jin xia	16
+枯木逢春	ku mu feng chun	5
+蓝心涟漪	lan xin lian yi	18
+灵鲤青瓷	ling li qing ci	1
+凌霄花境	ling xiao hua jing	21
+流波花樽	liu bo hua zun	20
+鎏彩花庭	liu cai hua ting	15
+落霞橙牡丹菊	luo xia cheng mu dan ju	67
+落霞灯笼花	luo xia deng long hua	47
+绿意翠瓶	lv yi cui ping	7
+梦蓝香豌豆	meng lan xiang wan dou	31
+蜜粉龙面花	mi fen long mian hua	25
+蜜黄大岩桐	mi huang da yan tong	65
+蜜桃花毛莨	mi tao hua mao liang	33
+明黄垂筒花	ming huang chui tong hua	69
+明黄茑萝	ming huang niao luo	51
+暮粉紫藤花	mu fen zi teng hua	74
+奶黄花毛莨	nai huang hua mao liang	32
+嫩翠大花萱草	nen cui da hua xuan cao	61
+嫩绿花烟草	nen lv hua yan cao	63
+藕粉长寿花	ou fen chang shou hua	86
+葡萄紫牡丹菊	pu tao zi mu dan ju	66
+浅绀紫藤花	qian gan zi teng hua	75
+青花瓷牡丹菊	qing hua ci mu dan ju	68
+轻蓝贝母	qing lan bei mu	59
+晴兰蝶影	qing lan die ying	58
+青绿四照花	qing lv si zhao hua	93
+秋风跳舞兰	qiu feng tiao wu lan	44
+鹊影芳扇	que ying fang shan	97
+柔蓝飞燕草	rou lan fei yan cao	49
+纱粉嘉兰	sha fen jia lan	70
+身有彩翼	shen you cai yi	96
+霜白海葵	shuang bai hai kui	82
+霜白婆婆纳	shuang bai po po na	29
+霜蓝玉簪花	shuang lan yu zan hua	35
+霜色麦冬花	shuang se mai dong hua	84
+水舞苍穹	shui wu cang qiong	17
+素雪玉簪花	su xue yu zan hua	36
+桃绯姜荷花	tao fei jiang he hua	28
+桃夭飞燕草	tao yao fei yan cao	48
+桃影浮澜	tao ying fu lan	80
+藤紫大花萱草	teng zi da hua xuan cao	62
+汀蓝兔狸藻	ting lan tu li zao	24
+雾白香豌豆	wu bai xiang wan dou	30
+雾玫蜜语	wu mei mi yu	4
+雾紫堇兰	wu zi jin lan	57
+溪月晚亭	xi yue wan ting	11
+缃桃六初花	xiang tao liu chu hua	38
+绡紫肖鸢尾	xiao zi xiao yuan wei	22
+雪梅迎春	xue mei ying chun	19
+烟粉格桑花	yan fen ge sang hua	45
+曜绯帝王花	yao fei di wang hua	71
+幽兰瓷瓶	you lan ci ping	8
+幽蓝逐影	you lan zhu ying	81
+玉玲珑腊梅	yu ling long la mei	88
+缘定鹊桥	yuan ding que qiao	98
+月白兔狸藻	yue bai tu li zao	23
+月露兰庭	yue lu lan ting	12
+枝上春芳	zhi shang chun fang	13
+珠匣粉芙蓉	zhu xia fen fu rong	78
+珠匣橘芙蓉	zhu xia ju fu rong	77
+珠匣紫芙蓉	zhu xia zi fu rong	76
+朱绡大花芙蓉	zhu xiao da hua fu rong	52
+竹韵花影	zhu yun hua ying	10
+坠月浮星	zhui yue fu xing	2
+紫晶灯笼花	zi jing deng long hua	46
+紫晶玉簪花	zi jing yu zan hua	37

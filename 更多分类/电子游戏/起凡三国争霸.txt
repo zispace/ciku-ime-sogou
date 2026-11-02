@@ -1,0 +1,71 @@
+# 词库名称: 起凡三国争霸
+# 词库分类: 网游
+# 词库描述: 为大家做贡献
+# 词条样例: 活丹、毒玉、匕首、铁戟、退魔之杖
+# 解析词数: 64
+# 解析异常: 0
+
+百草丹	bai cao dan	61
+匕首	bi shou	54
+冰玉	bing yu	57
+草药	cao yao	64
+大地斧合成卷轴	da di fu he cheng juan zhou	41
+大斧	da fu	45
+盗贼短剑	dao zei duan jian	47
+毒玉	du yu	55
+恶鬼槌合成卷轴	e gui chui he cheng juan zhou	40
+法力药水	fa li yao shui	62
+法师长袍	fa shi chang pao	23
+风暴之杖	feng bao zhi zhang	9
+风行刃	feng xing ren	6
+钢铁之锤	gang tie zhi chui	49
+护身符	hu shen fu	31
+护腕	hu wan	22
+黄忠弓	huang zhong gong	51
+恢复指环	hui fu zhi huan	34
+活丹	huo dan	60
+加速手套	jia su shou tao	24
+孔明灯	kong ming deng	1
+狂战士之斧	kuang zhan shi zhi fu	4
+雷玉	lei yu	58
+力量护腕	li liang hu wan	18
+力量手套	li liang shou tao	25
+力量之斧	li liang zhi fu	48
+烈玉	lie yu	56
+灵巧戒指	ling qiao jie zhi	28
+孟德新书	meng de xin shu	11
+皮靴	pi xue	21
+麒麟心	qi lin xin	32
+七星剑	qi xing jian	2
+青虹剑	qing hong jian	12
+青龙胆	qing long dan	36
+青囊书	qing nang shu	13
+擎天甲	qing tian jia	19
+神速符	shen su fu	29
+饰环	shi huan	27
+史记	shi ji	16
+速度之靴	su du zhi xue	63
+孙子兵法	sun zi bing fa	14
+铁戟	tie ji	50
+铁剑铁枪	tie jian tie qiang	52
+退魔刀合成卷轴	tui mo dao he cheng juan zhou	42
+退魔之杖	tui mo zhi zhang	46
+巫术杖	wu shu zhang	3
+吸血匕首	xi xie bi shou	53
+仙丹	xian dan	30
+翔靴	xiang xue	17
+小护符	xiao hu fu	39
+玄铁匕首	xuan tie bi shou	43
+玄武斧	xuan wu fu	8
+玄武甲	xuan wu jia	26
+血斧	xue fu	10
+燕荡刀	yan dang dao	7
+炎玉	yan yu	59
+夜明珠	ye ming zhu	33
+艺人面具	yi ren mian ju	35
+倚天剑	yi tian jian	5
+银剑	yin jian	15
+月光枪	yue guang qiang	44
+智力斗篷	zhi li dou peng	20
+朱雀翼	zhu que yi	37
+钻石	zuan shi	38

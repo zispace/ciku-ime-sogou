@@ -1,0 +1,693 @@
+# 词库名称: 洛奇（自用型）
+# 词库分类: 网游
+# 词库描述: 8版不能用
+# 词条样例: 洛奇、暗黑骑士、洛奇圣骑战争、洛奇远古争霸、拉莎
+# 解析词数: 686
+# 解析异常: 0
+
+阿尔卡迪亚	a er qia di ya	5
+阿富汗猎犬	a fu han lie quan	455
+阿兰雯	a lan wen	662
+阿维卡	a wei ka	40
+艾比	ai bi	647
+爱迪娜	ai di na	621
+艾顿	ai dun	650
+艾菲	ai fei	619
+艾格尼丝	ai ge ni si	635
+爱拉	ai la	38
+埃丽克斯	ai li ke si	623
+埃莉诺阿	ai li nuo a	643
+艾丽莎	ai li sha	678
+艾琳	ai lin	649
+爱琳	ai lin	391
+艾明马哈	ai ming ma ha	594
+艾明玛恰	ai ming ma qia	44
+艾斯拉斯	ai si la si	626
+艾斯修宾铠	ai si xiu bin kai	31
+暗黑骑士	an hei qi shi	681
+昂贵	ang gui	219
+凹槽短剑	ao cao duan jian	20
+奥顿	ao dun	634
+奥斯拉	ao si la	641
+奥斯纳赛	ao si na sai	539
+奥斯汀	ao si ting	658
+巴高	ba gao	328
+巴勒斯	ba le si	349
+巴雷斯巨剑	ba lei si ju jian	22
+巴里	ba li	526
+巴里地下城	ba li di xia cheng	525
+巴伦斯亚绚丽铠	ba lun si ya xuan li kai	30
+八色鸟	ba se niao	447
+白刺猬	bai ci wei	475
+白俄罗斯蓝猫	bai e luo si lan mao	500
+白狐狸	bai hu li	156
+白色金多犬	bai se jin duo quan	493
+白色雷犬	bai se lei quan	466
+白色王蛇	bai se wang she	485
+白尾巴	bai wei ba	386
+白尾猫鼬	bai wei mao you	8
+白雪貂	bai xue diao	473
+白羊	bai yang	496
+白羊座的	bai yang zuo de	81
+白蜘蛛	bai zhi zhu	133
+班德斯特	ban de si te	16
+斑点	ban dian	357
+斑点狗	ban dian gou	501
+班格	ban ge	595
+斑纹土狼	ban wen tu lang	359
+半月熊	ban yue xiong	374
+暴风战	bao feng zhan	14
+暴击	bao ji	439
+宝石	bao shi	149
+暴躁的	bao zao de	109
+贝贝熊	bei bei xiong	464
+悲惨的	bei can de	114
+北极熊	bei ji xiong	454
+背景	bei jing	58
+贝欣	bei xin	677
+匕首	bi shou	317
+彼辛斯	bi xin si	37
+边境柯利牧羊犬	bian jing ke li mu yang quan	487
+便利	bian li	259
+变形剑	bian xing jian	316
+变异蜘蛛	bian yi zhi zhu	453
+冰反	bing fan	25
+冰箭	bing jian	430
+冰箭魔杖	bing jian mo zhang	306
+冰刃	bing ren	421
+病人的	bing ren de	163
+薄荷	bo he	203
+薄雾	bo wu	279
+不安	bu an	277
+不便的	bu bian de	85
+布莱斯	bu lai si	652
+不知原型	bu zhi yuan xing	372
+菜刀	cai dao	211
+残存的	can cun de	171
+餐馆	can guan	532
+草原	cao yuan	260
+长弓	chang gong	311
+长角牛	chang jiao niu	376
+城堡	cheng bao	533
+城市	cheng shi	56
+赤兔	chi tu	469
+充满力量的	chong man li liang de	118
+处女座的	chu nv zuo de	93
+初学者	chu xue zhe	302
+穿心箭	chuan xin jian	434
+船长的	chuan zhang de	89
+淳朴	chun pu	303
+聪明	cong ming	252
+枞树	cong shu	144
+翠绿蜥蜴	cui lv xi yi	462
+翠鸟	cui niao	446
+村长家	cun zhang jia	557
+大地的	da di de	148
+大耳朵	da er duo	382
+大教堂	da jiao tang	530
+大理石	da li shi	188
+打铁	da tie	413
+带凹槽的短剑	dai ao cao de duan jian	21
+代尔	dai er	637
+代伦	dai lun	636
+胆小人	dan xiao ren	168
+稻草人	dao cao ren	161
+盗贼	dao zei	120
+邓肯	deng ken	673
+迪安	di an	675
+迪恩	di en	609
+迪尔科内尔	di er ke nei er	597
+地精	di jing	166
+抵抗	di kang	403
+迪莉斯	di li si	674
+地图	di tu	57
+地狱犬	di yu quan	582
+钓鱼	diao yu	414
+冬柏树	dong bai shu	77
+东方龙铠	dong fang long kai	29
+杜加德	du jia de	46
+杜家德	du jia de	550
+杜家德城堡	du jia de cheng bao	546
+杜家德居住地	du jia de ju zhu di	547
+杜加德走廊	du jia de zou lang	549
+独角兽	du jiao shou	465
+毒蛇	du she	64
+读心术	du xin shu	443
+独眼巨人	du yan ju ren	572
+毒云箭	du yun jian	432
+短弓	duan gong	312
+短剑	duan jian	318
+短角牛	duan jiao niu	377
+敦巴伦	dun ba lun	596
+多功能汤勺	duo gong neng tang shao	210
+多乌格	duo wu ge	603
+俄国狼狗	e guo lang gou	484
+恶狼	e lang	141
+恩迪莉	en di li	672
+伐木场	fa mu chang	548
+反击	fan ji	441
+反射黑暗魔法	fan she hei an mo fa	399
+方解石	fang jie shi	288
+防御	fang yu	440
+纺织	fang zhi	412
+菲奥纳	fei ao na	523
+菲奥纳地下城	fei ao na di xia cheng	522
+翡翠	fei cui	174
+翡翠魔法石巨人	fei cui mo fa shi ju ren	569
+菲利亚	fei li ya	592
+风车	feng che	552
+疯癫小鱼	feng dian xiao yu	353
+锋利	feng li	274
+封印	feng yin	55
+复仇者	fu chou zhe	59
+福格斯	fu ge si	671
+复合弓	fu he gong	310
+复合燕盾	fu he yan dun	27
+覆皮长弓	fu pi chang gong	309
+拂晓	fu xiao	73
+富有	fu you	169
+辅助角色	fu zhu jiao se	304
+噶尔文	ga er wen	633
+改变地形	gai bian di xing	393
+盖尔茨	gai er ci	538
+盖尔茨丘陵	gai er ci qiu ling	537
+擀面杖	gan mian zhang	209
+干燥	gan zao	175
+钢玉	gang yu	244
+高原	gao yuan	238
+戈登	ge deng	639
+格斗精通	ge dou jing tong	442
+格拉斯贝恩	ge la si bei en	591
+格莉纳斯	ge li na si	660
+格鲁	ge lu	612
+弓箭手	gong jian shou	105
+公演场	gong yan chang	531
+篝火	gou huo	420
+孤星	gu xing	351
+孤星是萝莉控	gu xing shi luo li kong	352
+广场	guang chang	558
+规则的	gui ze de	187
+海盗的	hai dao de	135
+海的	hai de	98
+海市蜃楼	hai shi shen lou	215
+韩国黄色短毛猫	han guo huang se duan mao mao	504
+韩国棕色短毛猫	han guo zong se duan mao mao	492
+赫富琳	he fu lin	620
+赫克尔	he ke er	614
+和平	he ping	276
+褐森林	he sen lin	371
+褐腿	he tui	369
+褐尾	he wei	389
+褐尾猫鼬	he wei mao you	11
+黑暗	hei an	155
+黑刺猬	hei ci wei	474
+黑耳朵	hei er duo	366
+黑猫	hei mao	477
+黑色	hei se	380
+黑色疤痕	hei se ba hen	183
+黑十字	hei shi zi	88
+黑腿	hei tui	368
+黑尾巴	hei wei ba	387
+黑尾猫鼬	hei wei mao you	7
+黑雪貂	hei xue diao	472
+黑耀石	hei yao shi	165
+黑曜蜥蜴	hei yao xi yi	461
+红狐狸的	hong hu li de	172
+红色疤痕	hong se ba hen	184
+红色半月熊	hong se ban yue xiong	456
+红色眼镜蛇	hong se yan jing she	458
+红森林	hong sen lin	365
+红熊	hong xiong	162
+红珠	hong zhu	49
+狐狸	hu li	242
+划分	hua fen	62
+华丽	hua li	200
+花猫	hua mao	476
+花色雷犬	hua se lei quan	467
+滑石	hua shi	290
+浣熊	huan xiong	181
+黄宝石	huang bao shi	178
+黄宝石魔法石巨人	huang bao shi mo fa shi ju ren	570
+黄金哥布林	huang jin ge bu lin	137
+黄金猪	huang jin zhu	448
+黄色疤痕	huang se ba hen	191
+黄玉	huang yu	247
+灰狗	hui gou	483
+辉煌	hui huang	227
+灰狼	hui lang	502
+毁灭	hui mie	199
+灰尾巴	hui wei ba	388
+灰尾猫鼬	hui wei mao you	10
+混乱的	hun luan de	213
+火反	huo fan	24
+火花的	huo hua de	75
+火箭	huo jian	429
+火箭魔杖	huo jian mo zhang	305
+火烈鸟杀手	huo lie niao sha shou	300
+火球	huo qiu	422
+火神	huo shen	585
+火焰白蜘蛛	huo yan bai zhi zhu	495
+基础的	ji chu de	198
+吉德	ji de	321
+吉尔默	ji er mo	648
+吉莉恩	ji li en	325
+激烈的	ji lie de	76
+极速论坛	ji su lun tan	355
+简单	jian dan	235
+坚固	jian gu	281
+坚固的	jian gu de	194
+健康	jian kang	153
+剑随	jian sui	6
+江的	jiang de	229
+教堂	jiao tang	554
+结婚已是	jie hun yi shi	326
+结实的	jie shi de	233
+金刚石	jin gang shi	243
+金毛巡回犬	jin mao xun hui quan	498
+金牛座的	jin niu zuo de	94
+金鬃	jin zong	470
+精密	jing mi	226
+静止	jing zhi	159
+旧的	jiu de	296
+酒店	jiu dian	524
+巨大	ju da	378
+巨大冰光羽	ju da bing guang yu	573
+巨大地狱骷髅犬	ju da de yu ku lou quan	581
+巨大火光羽	ju da huo guang yu	574
+巨大雷光羽	ju da lei guang yu	578
+巨人	ju ren	138
+菊斯林	ju si lin	630
+巨蟹座的	ju xie zuo de	80
+卡鲁森林	ka lu sen lin	48
+卡皮峡谷	ka pi xia gu	510
+卡斯蒂娜	ka si di na	618
+凯安港口	kai an gang kou	514
+凯婷	kai ting	676
+康甘	kang gan	651
+克拉港口	ke la gang kou	513
+克拉格	ke la ge	34
+克拉营地	ke la ying di	593
+克兰帝斯	ke lan di si	613
+克雷格	ke lei ge	625
+克丽尔	ke li er	536
+克丽尔地下城	ke li er di xia cheng	535
+克莉斯特	ke li si te	659
+科隆科鲁亚	ke long ke lu ya	589
+克鲁格	ke lu ge	324
+克奈沙巴拿	ke nai sha ba na	19
+可怕的	ke pa de	143
+可疑的	ke yi de	234
+恐怖的	kong bu de	95
+口罩哥布林	kou zhao ge bu lin	267
+骷髅	ku lou	160
+骷髅死尸	ku lou si shi	212
+困难的	kun nan de	119
+阔剑	kuo jian	315
+拉比	la bi	52
+拉比地下城	la bi di xia cheng	545
+拉不拉多猎犬	la bu la duo lie quan	491
+拉诺	la nuo	390
+拉莎	la sha	670
+莱弗斯	lai fu si	615
+莱茵亚特	lai yin ya te	520
+涞尤斯江	lai you si jiang	348
+懒汉	lan han	180
+蓝腿	lan tui	367
+蓝尾巴	lan wei ba	385
+蓝尾猫鼬	lan wei mao you	9
+蓝知更鸟	lan zhi geng niao	481
+劳拉	lao la	667
+雷反	lei fan	23
+雷击	lei ji	423
+雷箭	lei jian	428
+雷箭魔杖	lei jian mo zhang	307
+蕾拉	lei la	663
+蕾米妮雅圣月铠	lei mi ni ya sheng yue kai	2
+蕾米妮雅星月之剑	lei mi ni ya xing yue zhi jian	1
+雷纳德	lei na de	665
+雷欧波特	lei ou bo te	354
+冷淡的	leng dan de	113
+冷酷	leng ku	268
+里奥卡德	li ao ka de	645
+理解	li jie	157
+黎丽草	li li cao	91
+黎明	li ming	158
+莉婉	li wan	627
+理智皮卡	li zhi pi ka	102
+联合	lian he	192
+廉价复合燕盾	lian jia fu he yan dun	26
+料理	liao li	408
+猎狐者	lie hu zhe	283
+猎狼者	lie lang zhe	248
+猎驴者	lie lv zhe	286
+猎蛇者	lie she zhe	293
+猎鼠者	lie shu zhe	240
+猎土狼者	lie tu lang zhe	297
+猎鹰	lie ying	86
+猎猪者	lie zhu zhe	266
+磷灰石	lin hui shi	272
+龙铠	long kai	39
+龙虾	long xia	182
+龙遗迹	long yi ji	521
+鲁菲斯沙漠伦迦沙漠	lu fei si sha mo lun jia sha mo	506
+卢卡斯	lu ka si	629
+鲁纳依山谷	lu na yi shan gu	346
+鲁特拉江	lu te la jiang	508
+伦达	lun da	528
+伦达地下城	lun da di xia cheng	527
+伦迦	lun jia	47
+洛奇	luo qi	686
+洛奇圣骑战争	luo qi sheng qi zhan zheng	680
+洛奇远古争霸	luo qi yuan gu zheng ba	679
+落叶树	luo ye shu	72
+绿黄色科鸣鸟	lv huang se ke ming niao	445
+绿色	lv se	299
+绿色疤痕	lv se ba hen	189
+麻痹怒气	ma bi nu qi	685
+马尔科姆	ma er ke mu	668
+马魔王	ma mo wang	576
+马纽斯	ma niu si	657
+玛斯	ma si	51
+玛斯地下城	ma si di xia cheng	544
+麦文	mai wen	669
+迈兹平原	mai zi ping yuan	511
+猫女	mao nv	450
+猫眼石	mao yan shi	173
+猫鼬	mao you	383
+猫鼬的	mao you de	278
+玫瑰	mei gui	124
+美丽	mei li	202
+美莉丝	mei li si	616
+猛烈	meng lie	217
+迷路德	mi lu de	375
+秘密的	mi mi de	207
+迷你杜宾	mi ni du bin	489
+迷你库卡	mi ni ku ka	468
+迷你鼠人	mi ni shu ren	449
+迷你熊	mi ni xiong	486
+冥思	ming si	426
+命中	ming zhong	96
+魔法反射	mo fa fan she	402
+魔法精通	mo fa jing tong	424
+魔法门	mo fa men	42
+魔法师	mo fa shi	70
+魔法释放	mo fa shi fang	425
+魔法值	mo fa zhi	74
+模仿	mo fang	269
+魔弓战	mo gong zhan	13
+蘑菇蜘蛛	mo gu zhi zhu	364
+摩羯座的	mo jie zuo de	146
+摩鲁	mo lu	610
+陌生的	mo sheng de	205
+墓地	mu di	560
+木剑	mu jian	319
+木兰的	mu lan de	152
+牧羊	mu yang	273
+穆游沙漠	mu you sha mo	509
+娜儿	na er	43
+纳乐	na le	642
+奶牛	nai niu	497
+男妖	nan yao	220
+内儿斯高原	nei er si gao yuan	507
+内莉斯	nei li si	656
+尼克	ni ke	622
+诺贝思山脉	nuo bei si shan mai	512
+女神	nv shen	270
+女神降临	nv shen jiang lin	683
+女妖	nv yao	577
+女妖精	nv yao jing	186
+帕拉丁	pa la ding	682
+帕拉丁修炼场	pa la ding xiu lian chang	534
+潘多神助	pan duo shen zhu	4
+螃蟹	pang xie	167
+佩恩	pei en	608
+沛雷德	pei lei de	640
+佩罗	pei luo	611
+皮卡	pi ka	516
+皮卡地下城	pi ka di xia cheng	515
+皮拉斯	pi la si	666
+疲劳的人	pi lao de ren	147
+皮制长弓	pi zhi chang gong	308
+便宜	pian yi	287
+平原	ping yuan	295
+平原龙	ping yuan long	587
+破裂	po lie	271
+普莱达	pu lai da	600
+普雷丝	pu lei si	602
+企鹅召唤者	qi e zhao huan zhe	256
+奇怪的	qi guai de	216
+奇怪的猫	qi guai de mao	606
+骑士	qi shi	71
+奇特的	qi te de	228
+强健	qiang jian	225
+强壮	qiang zhuang	251
+琴柱草	qin zhu cao	92
+轻便桌子	qing bian zhuo zi	208
+球根草	qiu gen cao	78
+秋英	qiu ying	66
+屈弗	qu fu	664
+泉水	quan shui	139
+忍耐	ren nai	164
+扔石头	reng shi tou	392
+日本短尾猫	ri ben duan wei mao	499
+日门	ri men	41
+荣誉	rong yu	221
+茹娅	ru ya	628
+如月绯雪	ru yue fei xue	3
+萨摩犬	sa mo quan	488
+萨夏长袍	sa xia chang pao	17
+赛低	sai di	329
+赛尔	sai er	566
+赛尔地下城	sai er di xia cheng	567
+赛高	sai gao	336
+赛高二人	sai gao er ren	334
+赛高无限	sai gao wu xian	333
+赛高一人	sai gao yi ren	335
+赛拉海岸	sai la hai an	35
+赛连	sai lian	583
+赛中	sai zhong	332
+赛中二人	sai zhong er ren	331
+赛中四人	sai zhong si ren	330
+瑟娜	se na	638
+森林的	sen lin de	284
+沙虫怪	sha chong guai	586
+沙漠	sha mo	361
+沙漠狐	sha mo hu	362
+沙漠狐狸	sha mo hu li	258
+沙漠龙	sha mo long	588
+沙漠眼镜蛇	sha mo yan jing she	457
+沙漠蜘蛛	sha mo zhi zhu	232
+善变的	shan bian de	190
+闪光遗迹	shan guang yi ji	327
+闪烁的	shan shuo de	223
+山楂	shan zha	107
+奢华的	she hua de	218
+射手座的	she shou zuo de	129
+神改	shen gai	12
+神圣	shen sheng	201
+神之刃双手剑	shen zhi ren shuang shou jian	33
+神之双手刃	shen zhi shuang shou ren	314
+慎重的	shen zhong de	222
+胜利	sheng li	249
+生命的	sheng ming de	106
+生锈	sheng xiu	275
+士兵	shi bing	150
+矢车菊	shi che ju	67
+石膏	shi gao	298
+世纪天成	shi ji tian cheng	684
+石巨人	shi ju ren	100
+石南	shi nan	196
+食品店	shi pin dian	556
+食人魔	shi ren mo	151
+食物	shi wu	53
+食蚁兽	shi yi shou	379
+石英	shi ying	255
+狮子座的	shi zi zuo de	68
+手艺	shou yi	405
+书店	shu dian	542
+双手刃	shuang shou ren	313
+雙魚座的	shuang yu zuo de	130
+双子座的	shuang zi zuo de	69
+水瓶座的	shui ping zuo de	131
+死人	si ren	154
+死尸	si shi	584
+斯图尔特	si tu er te	654
+松树	song shu	90
+素里埃	su li ai	345
+素描	su miao	398
+塔巴鲁塔斯	ta ba lu ta si	590
+塔拉克	ta la ke	605
+塔尼斯	ta ni si	323
+踏雪	ta xue	471
+泰纶	tai lun	624
+探察	tan cha	397
+特蕾西	te lei xi	604
+体谅	ti liang	142
+天秤座的	tian cheng zuo de	117
+天鹅	tian e	291
+天鹅杀手	tian e sha shou	292
+天鹅召唤者	tian e zhao huan zhe	261
+天然	tian ran	84
+天蠍座的	tian xie zuo de	116
+跳跳鼠	tiao tiao shu	463
+条纹	tiao wen	358
+铁匠铺	tie jiang pu	551
+停留的	ting liu de	179
+铜像	tong xiang	540
+土狼	tu lang	280
+图章	tu zhang	65
+兔子	tu zi	294
+鸵鸟	tuo niao	264
+瓦一德	wa yi de	320
+顽固的	wan gu de	206
+玩具	wan ju	250
+万斯特	wan si te	322
+妄想的	wang xiang de	145
+薇娜	wei na	607
+为难的	wei nan de	257
+危险的	wei xian de	104
+沃尔特	wo er te	653
+武器店	wu qi dian	541
+无情的	wu qing de	115
+舞台	wu tai	193
+无头怪	wu tou guai	575
+勿忘草	wu wang cao	125
+无谓的	wu wei de	127
+无限斩	wu xian zhan	437
+乌鸦	wu ya	480
+无翼鸟	wu yi niao	356
+锡安	xi an	644
+西伯利亚雪橇犬	xi bo li ya xue qiao quan	482
+希德赫雪原	xi de he xue yuan	563
+习惯	xi guan	185
+西蒙	xi meng	655
+牺牲	xi sheng	253
+希望	xi wang	136
+细心	xi xin	236
+蜥蜴	xi yi	370
+洗衣	xi yi	373
+峡谷	xia gu	282
+下雪	xia xue	204
+暹罗猫	xian luo mao	478
+仙魔	xian mo	45
+仙魔城堡	xian mo cheng bao	517
+仙魔居住地	xian mo ju zhu di	518
+仙魔平原	xian mo ping yuan	519
+仙人掌	xian ren zhang	108
+香豌豆	xiang wan dou	112
+小池	xiao chi	237
+小沟	xiao gou	254
+小鬼	xiao gui	121
+小浣熊	xiao huan xiong	61
+小鸡	xiao ji	246
+小鸡召唤者	xiao ji zhao huan zhe	245
+小精灵	xiao jing ling	132
+小龙虾	xiao long xia	176
+小小鱼的闹闹	xiao xiao yu de nao nao	350
+小熊猫	xiao xiong mao	444
+辛巴森林	xin ba sen lin	347
+新鬼魔中队	xin gui mo zhong dui	579
+星月门	xing yue men	562
+幸运草	xing yun cao	111
+幸运草药牛	xing yun cao yao niu	459
+幸运草药猪	xing yun cao yao zhu	460
+凶恶的	xiong e de	110
+熊猫	xiong mao	479
+休马斯	xiu ma si	601
+休息	xiu xi	419
+旋转箭	xuan zhuan jian	431
+旋转者	xuan zhuan zhe	60
+学校	xue xiao	553
+驯狐者	xun hu zhe	241
+驯蛇者	xun she zhe	262
+驯鼠者	xun shu zhe	239
+驯猪者	xun zhu zhe	263
+亚克里奇	ya ke li qi	197
+亚鲁	ya lu	599
+娅特拉	ya te la	617
+演出	yan chu	394
+延命菊	yan ming ju	79
+掩饰	yan shi	230
+燕型盾牌	yan xing dun pai	28
+严重的	yan zhong de	99
+药草知识	yao cao zhi shi	407
+药草猪	yao cao zhu	494
+药剂制造	yao ji zhi zao	406
+药水	yao shui	54
+耶兰斯峡谷	ye lan si xia gu	505
+冶炼	ye lian	411
+野马	ye ma	289
+野猪	ye zhu	363
+伊比	yi bi	564
+伊比地下城	yi bi di xia cheng	565
+伊低	yi di	337
+伊高	yi gao	344
+伊高二人	yi gao er ren	342
+伊高无限	yi gao wu xian	341
+伊高一人	yi gao yi ren	343
+议会厅	yi hui ting	543
+遗迹守护者	yi ji shou hu zhe	568
+伊利诺斯铠	yi li nuo si kai	32
+翼魔剑	yi mo jian	18
+伊文	yi wen	661
+衣物制作	yi wu zhi zuo	410
+伊中	yi zhong	340
+伊中二人	yi zhong er ren	339
+伊中四人	yi zhong si ren	338
+银行	yin hang	559
+银狐狸	yin hu li	490
+银色海豚	yin se hai tun	598
+隐身	yin shen	395
+吟游骷髅	yin you ku lou	580
+音乐知识	yin yue zhi shi	416
+银珠	yin zhu	50
+萤石	ying shi	285
+有格式的	you ge shi de	101
+有光泽的	you guang ze de	231
+佑拉	you la	36
+优良	you liang	301
+幽灵剑	you ling jian	15
+幼小	you xiao	384
+幼小野猪	you xiao ye zhu	452
+犹豫的	you yu de	224
+榆树	yu shu	128
+预言的	yu yan de	82
+远距离	yuan ju li	436
+远距离战术精通	yuan ju li zhan shu jing tong	435
+原理的	yuan li de	195
+月罗	yue luo	631
+乐器演奏	yue qi yan zou	417
+月夜狼人	yue ye lang ren	451
+运气	yun qi	140
+杂货店	za huo dian	555
+詹姆士	zhan mu shi	632
+战士	zhan shi	123
+展望台	zhan wang tai	529
+障碍的	zhang ai de	97
+沼泽	zhao ze	170
+珍妮弗	zhen ni fu	646
+正长石	zheng chang shi	265
+支持	zhi chi	134
+治疗	zhi liao	214
+治疗师	zhi liao shi	122
+治疗术	zhi liao shu	427
+治疗所	zhi liao suo	561
+致命的	zhi ming de	103
+治愈	zhi yu	418
+蜘蛛	zhi zhu	360
+制作精通	zhi zuo jing tong	409
+重击	zhong ji	438
+终极防御	zhong ji fang yu	400
+助攻箭	zhu gong jian	433
+装饰	zhuang shi	87
+装死	zhuang si	396
+紫罗兰	zi luo lan	126
+自然防护	zi ran fang hu	404
+自然防御	zi ran fang yu	401
+紫水晶魔法石巨人	zi shui jing mo fa shi ju ren	571
+棕狐狸	zong hu li	503
+棕榈树	zong lv shu	63
+鬃毛	zong mao	381
+棕熊	zong xiong	177
+阻碍的	zu ai de	83
+作曲	zuo qu	415

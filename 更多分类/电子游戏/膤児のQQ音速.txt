@@ -1,0 +1,99 @@
+# 词库名称: 膤児のQQ音速
+# 词库分类: 网游
+# 词库描述: 個人噠``
+# 词条样例: 鼓掌、哈哈、注意、谢谢、啊哦
+# 解析词数: 92
+# 解析异常: 0
+
+啊哦	a o	74
+背景框	bei jing kuang	32
+布丁妞妞	bu ding niu niu	43
+不行	bu xing	80
+抽奖乐园	chou jiang le yuan	58
+初级玩家	chu ji wan jia	10
+打你	da ni	73
+蛋蛋艾戈	dan dan ai ge	50
+蛋蛋摩戈	dan dan mo ge	49
+道具商城	dao ju shang cheng	62
+跌倒	die dao	72
+躲避	duo bi	3
+发怒	fa nu	92
+肥肥	fei fei	40
+高速之星	gao su zhi xing	22
+购物券	gou wu quan	68
+鼓掌	gu zhang	87
+哈哈	ha ha	84
+哈韩精灵族	ha han jing ling zu	56
+害羞	hai xiu	78
+好的	hao de	79
+黑白时尚外套	hei bai shi shang wai tao	36
+黑色时尚套装	hei se shi shang tao zhuang	33
+嗨呀呀	hei ya ya	71
+蝴蝶丝带轮滑	hu die si dai lun hua	34
+护栏	hu lan	6
+滑杠	hua gang	7
+滑坡	hua po	4
+换脸道具	huan lian dao ju	31
+劲爆音乐节拍	jin bao yin yue jie pai	2
+科恩	ke en	41
+酷酷	ku ku	64
+哭泣	ku qi	91
+靓号	liang hao	27
+轮滑运动	lun hua yun dong	1
+绿豆	lv dou	39
+蒙牛酸酸乳	meng niu suan suan ru	26
+蘑菇山岗	mo gu shan gang	17
+蘑菇学校	mo gu xue xiao	16
+你好	ni hao	86
+怕怕	pa pa	88
+亲吻	qin wen	85
+清凉沙滩装	qing liang sha tan zhuang	37
+商城	shang cheng	63
+赏金任务	shang jin ren wu	59
+神圣阶级	shen sheng jie ji	52
+圣诞精灵豆豆	sheng dan jing ling dou dou	38
+时空门	shi kong men	20
+拾取星星	shi qu xing xing	8
+时尚精灵发型	shi shang jing ling fa xing	35
+似水柔情	si shui rou qing	66
+太空漫步	tai kong man bu	18
+太空牛仔	tai kong niu zai	19
+太阳频道	tai yang pin dao	11
+太阳执照	tai yang zhi zhao	9
+糖果娇娇	tang guo jiao jiao	51
+天使乐园	tian shi le yuan	55
+天外来客	tian wai lai ke	42
+跳台	tiao tai	5
+跳舞	tiao wu	90
+魏玛公园	wei ma gong yuan	53
+我爱你	wo ai ni	83
+我倒	wo dao	89
+吓死	xia si	76
+小蜜蜂阿包	xiao mi feng a bao	48
+谢谢	xie xie	77
+新手频道	xin shou pin dao	14
+型男靓女	xing nan liang nv	30
+星星频道	xing xing pin dao	13
+星星塔	xing xing ta	21
+音速	yin su	70
+音速情缘	yin su qing yuan	54
+音速王国	yin su wang guo	23
+音速周年版	yin su zhou nian ban	25
+音乐频道	yin yue pin dao	57
+游戏频道	you xi pin dao	15
+郁郁	yu yu	65
+月亮频道	yue liang pin dao	12
+怎么啦	zen me la	75
+招财猪	zhao cai zhu	44
+这里	zhe li	82
+智天使	zhi tian shi	47
+中方选拔赛	zhong fang xuan ba sai	29
+中韩争霸赛	zhong han zheng ba sai	28
+中华英雄	zhong hua ying xiong	24
+种子	zhong zi	67
+种子天使	zhong zi tian shi	60
+主天使	zhu tian shi	45
+注意	zhu yi	81
+子阶级	zi jie ji	46
+紫钻	zi zuan	69
+紫钻会员	zi zuan hui yuan	61

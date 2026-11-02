@@ -1,0 +1,246 @@
+# 词库名称: 发明工坊1
+# 词库分类: 单机
+# 词库描述: 发明工坊1的全部东西
+# 词条样例: 蛋、鱼碎肉、荔枝、咖啡、露西巧克力
+# 解析词数: 239
+# 解析异常: 0
+
+阿朵蕾雅公主的设计	a duo lei ya gong zhu de she ji	18
+安乐椅子	an le yi zi	28
+奥核线治疗机	ao he xian zhi liao ji	65485
+奥立哈姆根手表	ao li ha mu gen shou biao	80
+奥立哈姆根原石	ao li ha mu gen yuan shi	15
+白兰地	bai lan di	127
+保温热热盘	bao wen re re pan	7
+保鲜花瓶	bao xian hua ping	30
+爆炸物的研究书	bao zha wu de yan jiu shu	73
+杯子	bei zi	103
+比萨	bi sa	157
+标准型奥立哈姆根	biao zhun xing ao li ha mu gen	11
+冰凉瓦斯	bing liang wa si	120
+冰淇淋	bing qi lin	184
+冰淇淋制造机	bing qi lin zhi zao ji	65509
+冰箱	bing xiang	65511
+博物馆建设研究书	bo wu guan jian she yan jiu shu	65455
+布	bu	64
+餐桌	can zhuo	21
+长多哥步枪	chang duo ge bu qiang	65483
+长多哥步枪改造	chang duo ge bu qiang gai zao	65482
+超高纯度奥立哈姆根	chao gao chun du ao li ha mu gen	9
+超高压炉	chao gao ya lu	65488
+超高压太阳炉	chao gao ya tai yang lu	65487
+超级英雄紧身衣	chao ji ying xiong jin shen yi	56
+超级英雄研究书	chao ji ying xiong yan jiu shu	65470
+超辣海鲜比萨	chao la hai xian bi sa	155
+除蟑超人	chu zhang chao ren	34
+大桥建设计划书	da qiao jian she ji hua shu	65447
+大乌贼的墨汁	da wu zei de mo zhi	146
+蛋	dan	239
+蛋糕	dan gao	166
+当地啤酒	dang di pi jiu	130
+鲷	diao	219
+钓鲨鱼道具组	diao sha yu dao ju zu	35
+鲷鱼的乌贼炒	diao yu de wu zei chao	218
+东洋陶器	dong yang tao qi	98
+炖煮热带鱼	dun zhu re dai yu	192
+防水药膏	fang shui yao gao	124
+浮雕贝壳	fu diao bei ke	88
+腹真鳀	fu zhen ti	224
+腹真鳀的内脏	fu zhen ti de nei zang	221
+腹真鳀盖饭	fu zhen ti gai fan	144
+腹真鳀高汤	fu zhen ti gao tang	222
+腹真鳀鱼排	fu zhen ti yu pai	223
+盖饭	gai fan	94
+港湾扩张工程计划书	gang wan kuo zhang gong cheng ji hua shu	65446
+高温炉	gao wen lu	65490
+高效营养液	gao xiao ying yang ye	40
+高性能炸药	gao xing neng zha yao	71
+歌姬的浮雕贝壳	ge ji de fu diao bei ke	87
+公众澡堂建设研究书	gong zhong zao tang jian she yan jiu shu	65456
+观光推广所建设研究书	guan guang tui guang suo jian she yan jiu shu	65458
+罐头制造机	guan tou zhi zao ji	65515
+海岸了望塔馆建设研究书	hai an liao wang ta guan jian she yan jiu shu	65445
+海岸了望塔迷你型	hai an liao wang ta mi ni xing	82
+海洋玫瑰	hai yang mei gui	47
+汉堡	han bao	160
+荷碧典滋制餐	he bi dian zi zhi can	197
+合成纤维	he cheng xian wei	113
+红茶	hong cha	171
+红色安全岛	hong se an quan dao	129
+虹色的釉	hong se de you	12
+虹色陶器	hong se tao qi	95
+壶	hu	31
+坏掉的怀表	huai diao de huai biao	81
+坏掉的闹钟	huai diao de nao zhong	76
+环境开发书	huan jing kai fa shu	65459
+浣熊钮钮的大冒险	huan xiong niu niu de da mao xian	65473
+黄金碎片	huang jin sui pian	2
+回忆闹钟	hui yi nao zhong	75
+混种玫瑰	hun zhong mei gui	50
+火药	huo yao	74
+简单洗	jian dan xi	117
+建筑工学理论书	jian zhu gong xue li lun shu	65463
+解热剂	jie re ji	38
+惊慌失措软膏	jing huang shi cuo ruan gao	42
+九月热秘药	jiu yue re mi yao	220
+剧场建设研究书	ju chang jian she yan jiu shu	65454
+巨大盖饭	ju da gai fan	143
+巨龙的骨头	ju long de gu tou	67
+军用原料装甲钢板	jun e yuan liao zhuang jia gang ban	3
+咖啡	ka fei	174
+咖啡制造机	ka fei zhi zao ji	65525
+可可亚	ke ke ya	198
+盔甲天刹	kui jia tian sha	65441
+菈菲	la fei	65440
+菈菲的照明灯	la fei de zhao ming deng	65532
+拉面	la mian	153
+辣乌贼	la wu zei	149
+辣乌贼浓缩精华	la wu zei nong suo jing hua	148
+来梦来人比萨	lai meng lai ren bi sa	156
+蓝化奥立哈姆根	lan hua ao li ha mu gen	14
+蓝色特利思提亚杯子	lan se te li si ti ya bei zi	100
+蓝珍珠项炼	lan zhen zhu xiang lian	85
+老鼠终结者	lao shu zhong jie zhe	33
+乐园气氛餐桌	le yuan qi fen can zhuo	20
+乐园气氛椅子	le yuan qi fen yi zi	27
+冷冻库	leng dong ku	65510
+冷气	leng qi	65513
+冷却器	leng que qi	119
+荔枝	li zhi	200
+荔枝汁	li zhi zhi	199
+恋人时刻	lian ren shi ke	135
+龙扩散	long kuo san	66
+芦荟	lu hui	209
+露西巧克力	lu xi qiao ke li	169
+螺旋桨	luo xuan jiang	65486
+馒头	man tou	236
+芒果	mang guo	202
+芒果冰	mang guo bing	183
+芒果茶	mang guo cha	177
+芒果汁	mang guo zhi	201
+玫瑰	mei gui	52
+玫瑰的香精	mei gui de xiang jing	51
+门罗效应	men luo xiao ying	65479
+谜之时钟	mi zhi shi zhong	78
+面包	mian bao	162
+木材	mu cai	70
+木瓜	mu gua	205
+木瓜冰	mu gua bing	182
+木瓜糖	mu gua tang	203
+木瓜汁	mu gua zhi	204
+募集乐捐的旗帜	mu ji le juan de qi zhi	36
+娜诺卡牌咖啡	na nuo ka pai ka fei	173
+娜诺卡式游泳教材	na nuo ka shi you yong jiao cai	65471
+耐热砖瓦	nai re zhuan wa	57
+耐水纤维	nai shui xian wei	111
+耐水泳装	nai shui yong zhuang	105
+耐压波璃	nai ya bo li	65533
+南方石窑	nan fang shi yao	161
+南国风味牛排	nan guo feng wei niu pai	230
+你也可以是绘画作家	ni ye ke yi shi hui hua zuo jia	65474
+女神的床	nv shen de chuang	25
+啪哩电包	pa li dian bao	65530
+啪哩电产生器	pa li dian chan sheng qi	16
+啪哩电床	pa li dian chuang	24
+啪哩电灯	pa li dian deng	65528
+啪哩电烤箱	pa li dian kao xiang	65529
+啪哩电包	pa li dian o	65527
+啪哩电施设建设计划	pa li dian shi she jian she ji hua	65448
+啪哩电水	pa li dian shui	17
+啪哩电澡	pa li dian zao	65519
+泡泡澡	pao pao zao	65520
+霹雳烧窑	pi li shao yao	5
+蒲公英	pu gong ying	211
+葡萄	pu tao	206
+葡萄酒	pu tao jiu	136
+七百鸟	qi bai niao	233
+七百鸟烤全只	qi bai niao kao quan zhi	232
+七彩玉花火	qi cai yu hua huo	55
+其他	qi ta	65444
+清漆的研究书	qing qi de yan jiu shu	65478
+全自动烤箱	quan zi dong kao xiang	65524
+热带风味蛋糕	re dai feng wei dan gao	165
+热带风味汉堡	re dai feng wei han bao	159
+热带风味沙拉	re dai feng wei sha la	207
+热带果汁冰	re dai guo zhi bing	181
+热带鱼的美味炖浓汤	re dai yu de mei wei dun nong tang	191
+热泉水	re quan shui	118
+人鱼的雕像	ren yu de diao xiang	92
+人鱼的石像	ren yu de shi xiang	90
+人造钻石	ren zao zuan shi	65535
+乳可亚粉	ru ke ya fen	214
+沙滩馆建设研究书	sha tan guan jian she yan jiu shu	65450
+鲨鱼生鱼片	sha yu sheng yu pian	217
+鲨鱼鱼糕	sha yu yu gao	216
+珊瑚	shan hu	59
+山羊蹄	shan yang ti	210
+石材	shi cai	1
+市场建设研究书	shi chang jian she yan jiu shu	65457
+史托卡	shi tuo ka	65443
+时钟	shi zhong	79
+手工戒指组	shou gong jie zhi zu	84
+兽肉	shou rou	231
+兽肉的骨头	shou rou de gu tou	229
+兽肉盖饭	shou rou gai fan	145
+蔬菜	shu cai	208
+熟成酱汁	shu cheng jiang zhi	228
+水族馆建设研究书	shui zu guan jian she yan jiu shu	65452
+速成酿造机	su cheng niang zao ji	65500
+塑胶	su jiao	116
+太阳炉	tai yang lu	65491
+特利思提亚包包	te li si ti ya bao bao	109
+特利思提亚杯子	te li si ti ya bei zi	101
+特利思提亚炖奶油浓汤	te li si ti ya dun nai you nong tang	189
+特利思提亚咖哩	te li si ti ya ka li	188
+特利思提亚咖哩面包	te li si ti ya ka li mian bao	187
+特利思提亚葡萄酒	te li si ti ya pu tao jiu	133
+特利思提亚绒毛毯	te li si ti ya rong mao tan	110
+特利思提亚陶器	te li si ti ya tao qi	97
+特利思提亚靴子	te li si ti ya xue zi	104
+特利亚思提杯子	te li ya si ti bei zi	102
+特制猪骨拉面	te zhi zhu gu la mian	152
+天花板吊灯	tian hua ban diao deng	65522
+天然高纯度奥立哈姆根	tian ran gao chun du ao li ha mu gen	10
+天然色印刷机	tian ran se yin shua ji	65502
+天刹	tian sha	65442
+铁块	tie kuai	69
+土	tu	65
+图馆馆建设研究书	tu guan guan jian she yan jiu shu	65453
+万能编织机	wan neng bian zhi ji	63
+完全炼金术手册	wan quan lian jin shu shou ce	65476
+维纳斯的清漆	wei na si de qing qi	53
+微小治疗机	wei xiao zhi liao ji	65484
+温泉蛋	wen quan dan	238
+温泉馒头	wen quan man tou	235
+温泉汤	wen quan tang	123
+温泉挖掘机	wen quan wa jue ji	65494
+温泉元素	wen quan yuan su	122
+乌贼味噌	wu zei wei ceng	226
+香槟	xiang bin	134
+香草	xiang cao	45
+香草的香精	xiang cao de xiang jing	44
+香肠	xiang chang	141
+小偷警报器	xiao tou jing bao qi	65501
+型钢铁构造研究书	xing gang tie gou zao yan jiu shu	65462
+星珊瑚	xing shan hu	83
+压力锅	ya li guo	68
+压力熟成机	ya li shu cheng ji	65504
+夜之女王	ye zhi nv wang	126
+营养剂	ying yang ji	39
+游览船馆建设研究书	you lan chuan guan jian she yan jiu shu	65451
+鱼翅	yu chi	215
+渔夫的私家料理	yu fu de si jia liao li	225
+鱼肉香肠	yu rou xiang chang	140
+鱼碎肉	yu sui rou	227
+原始风路边小草沙拉	yuan shi feng lu bian xiao cao sha la	196
+造船技术书	zao chuan ji shu shu	65461
+造雪机	zao xue ji	65505
+炸弹	zha dan	72
+招财猫	zhao cai mao	91
+珍珠	zhen zhu	62
+制铁所馆建设研究书	zhi tie suo guan jian she yan jiu shu	65449
+祝福蛋糕	zhu fu dan gao	163
+专家级多哥步枪	zhuan jia ji duo ge bu qiang	65481
+钻石切割机	zuan shi qie ge ji	65497
+钻石切碎机	zuan shi qie sui ji	65534
+钻石削岩机	zuan shi xue yan ji	65495

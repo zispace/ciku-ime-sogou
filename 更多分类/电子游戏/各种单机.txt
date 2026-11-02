@@ -1,0 +1,67 @@
+# 词库名称: 各种单机
+# 词库分类: 单机
+# 词库描述: 都有
+# 词条样例: 口袋妖怪、主题医院、决战朝鲜、三国演义
+# 解析词数: 60
+# 解析异常: 0
+
+暴力摩托	bao li mo tuo	21
+博得之门	bo de zhi men	56
+波斯王子	bo si wang zi	17
+彩虹六号维加斯	cai hong liu hao wei jia si	7
+超级玛丽	chao ji ma li	54
+超级马里奥	chao ji ma li ao	53
+城市生活	cheng shi sheng huo	41
+炽天使	chi tian shi	14
+刺客信条	ci ke xin tiao	37
+刀魂	dao hun	2
+帝国时代	di guo shi dai	38
+地球帝国	di qiu di guo	50
+二战狙击手胜利的召唤	er zhan ju ji shou sheng li de zhao huan	20
+反恐精英	fan kong jing ying	57
+孤岛危机	gu dao wei ji	9
+光晕	guang yun	3
+鬼泣	gui qi	51
+鬼武者	gui wu zhe	60
+哈利波特	ha li bo te	16
+红色警戒	hong se jing jie	40
+幻幻球	huan huan qiu	33
+教父	jiao fu	32
+决战朝鲜	jue zhan chao xian	52
+凯撒大帝	kai sa da di	42
+口袋妖怪	kou dai yao guai	46
+雷电	lei dian	24
+领土	ling tu	18
+龙珠	long zhu	22
+命令与征服	ming ling yu zheng fu	12
+明星志愿	ming xing zhi yuan	10
+模拟人生	mo ni ren sheng	43
+木乃伊	mu nai yi	11
+抢滩登陆	qiang tan deng lu	25
+三国演义	san guo yan yi	58
+三国英豪	san guo ying hao	34
+三国战记	san guo zhan ji	23
+三国志	san guo zhi	35
+沙丘	sha qiu	19
+上古地狱之卷轴	shang gu di yu zhi juan zhou	55
+世界之旅	shi jie zhi lv	15
+失落的星球	shi luo de xing qiu	8
+铁拳	tie quan	27
+铁人	tie ren	1
+无冬之夜	wu dong zhi ye	28
+无双大蛇	wu shuang da she	5
+侠盗猎车	xia dao lie che	48
+侠盗猎车手	xia dao lie che shou	49
+新绝代双骄	xin jue dai shuang jiao	13
+血战缅甸	xue zhan mian dian	47
+伊苏	yi su	30
+英雄传说	ying xiong chuan shuo	4
+英雄连	ying xiong lian	29
+圆桌骑士	yuan zhuo qi shi	26
+战争进军罗马	zhan zheng jin jun luo ma	36
+真三国无双	zhen san guo wu shuang	59
+质量效应	zhi liang xiao ying	6
+蜘蛛侠	zhi zhu xia	39
+中华客栈	zhong hua ke zhan	45
+主题医院	zhu ti yi yuan	44
+祖玛	zu ma	31

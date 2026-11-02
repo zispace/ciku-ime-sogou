@@ -1,0 +1,62 @@
+# 词库名称: wC123
+# 词库分类: 网游
+# 词库描述: 123
+# 词条样例: 高斯文、石湛溪、时佳月、赵晶、王亦菲
+# 解析词数: 55
+# 解析异常: 0
+
+陈怡汐	chen yi xi	44
+范思鹏	fan si peng	7
+高斯文	gao si wen	55
+高轶哲	gao yi zhe	14
+韩洋	han yang	6
+黄闯	huang chuang	35
+黄冠侨	huang guan qiao	10
+李春晓	li chun xiao	16
+李丹雯	li dan wen	19
+李慧舒	li hui shu	4
+李嘉欣	li jia xin	20
+李天一	li tian yi	25
+李园	li yuan	52
+刘惠心	liu hui xin	31
+刘思嘉	liu si jia	32
+刘天宇	liu tian yu	11
+刘天玉	liu tian yu	50
+刘馨阳	liu xin yang	15
+吕博晗	lv bo han	18
+马殊婷	ma shu ting	53
+马依林	ma yi lin	40
+牛圣博	niu sheng bo	22
+潘雪峰	pan xue feng	13
+任泰桦	ren tai hua	27
+时佳月	shi jia yue	46
+石湛溪	shi zhan xi	54
+宋皓男	song hao nan	8
+苏诗雯	su shi wen	28
+孙宇轩	sun yu xuan	36
+王琛奥	wang chen ao	49
+王冠霖	wang guan lin	38
+王广明	wang guang ming	9
+王建为	wang jian wei	29
+王亦菲	wang yi fei	39
+温知新	wen zhi xin	24
+吴名	wu ming	2
+吴明昊	wu ming hao	3
+奚钰	xi yu	34
+谢思远	xie si yuan	21
+徐焘	xu dao	1
+杨岱淳	yang dai chun	5
+杨海宁	yang hai ning	48
+杨佳	yang jia	23
+杨斯贺	yang si he	45
+杨泽	yang ze	43
+姚蕴轩	yao yun xuan	51
+尹天阳	yin tian yang	12
+于泽淼	yu ze miao	47
+于振翰	yu zhen han	26
+张安琪	zhang an qi	30
+张明慧	zhang ming hui	37
+张子豪	zhang zi hao	17
+赵晶	zhao jing	42
+周伯阳	zhou bo yang	41
+周禹辛	zhou yu xin	33

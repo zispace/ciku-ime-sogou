@@ -1,0 +1,61 @@
+# 词库名称: 武林群侠传OL
+# 词库分类: 网游
+# 词库描述: 元朝末年，义军四起。 动荡风爆，再袭江湖…… 时空穿梭数百年，就在今天，一个大学生正在学校的图书馆中查阅资料。原本显示“相对论”的屏幕中却突然出现了一大堆奇怪的符号，“这是什么？”，刚刚问完，一股无法抗拒的力量突然将他吸入到另外一个时空……
+# 词条样例: 毒龙教、刑天吼、祝融焚天杀、帮会、龙脉之争
+# 解析词数: 54
+# 解析异常: 0
+
+帮会	bang hui	40
+波斯神教教主	bo si shen jiao jiao zhu	33
+波斯邪教	bo si xie jiao	37
+蚩尤血经	chi you xue jing	42
+大都	da du	24
+地狱轮回	di yu lun hui	15
+地渊	di yuan	8
+毒龙教	du long jiao	50
+风云谷	feng yun gu	51
+伏羲秘录	fu xi mi lu	19
+旱魃领域	han ba ling yu	17
+撼天三击	han tian san ji	6
+化泪成冰	hua lei cheng bing	7
+化形诀	hua xing jue	11
+毁天灭地	hui tian mie di	21
+疾火流星	ji huo liu xing	9
+祭坛之虎	ji tan zhi hu	34
+夸父之怒	kua fu zhi nu	45
+联会	lian hui	53
+烈风推手	lie feng tui shou	12
+烈火掌	lie huo zhang	43
+龙脉之争	long mai zhi zheng	38
+女娲之泪	nv wa zhi lei	44
+盘古梵音	pan gu fan yin	22
+盘古击	pan gu ji	20
+盘古开天破	pan gu kai tian po	46
+破灭千里	po mie qian li	5
+晴阳谷	qing yang gu	31
+晴阳尸变	qing yang shi bian	36
+上古天魔神决	shang gu tian mo shen jue	41
+生命花园	sheng ming hua yuan	29
+食人鬼僧	shi ren gui seng	32
+缩地成寸	suo di cheng cun	18
+天罚	tian fa	2
+天之怒	tian zhi nu	1
+万里破日	wan li po ri	13
+王者之巅	wang zhe zhi dian	28
+无极医宫	wu ji yi gong	49
+武林禁区	wu lin jin qu	27
+武林群侠传	wu lin qun xia zhuan	54
+雾影才藏	wu ying cai cang	35
+襄阳	xiang yang	25
+刑天吼	xing tian hou	48
+刑天化劲	xing tian hua jing	14
+刑天门	xing tian men	52
+刑天斩	xing tian zhan	10
+刑天战歌	xing tian zhan ge	4
+轩辕道藏	xuan yuan dao zang	23
+轩辕领域	xuan yuan ling yu	16
+血战阴谷	xue zhan yin gu	39
+药王谷	yao wang gu	30
+永州	yong zhou	26
+战神之力	zhan shen zhi li	3
+祝融焚天杀	zhu rong fen tian sha	47

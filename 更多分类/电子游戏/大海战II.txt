@@ -1,0 +1,115 @@
+# 词库名称: 大海战II
+# 词库分类: 网游
+# 词库描述: 韩国SD EnterNET公司开发于2001年，现国内保利通信代理，大型即时战略战棋海战模拟游戏，真实再现二战海战辉煌的历史，史上第一款无凶杀暴力色情的健康绿色网游，中央电视台军事频道公开推广游戏大作。
+# 词条样例: 飞机、舰炮、拖刀、黑夜房间、穿甲弹
+# 解析词数: 108
+# 解析异常: 0
+
+阿拉斯加	a la si jia	38
+埃塞克斯	ai sai ke si	79
+安德烈	an de lie	84
+白房	bai fang	34
+板砖	ban zhuan	88
+保利通信	bao li tong xin	68
+北上	bei shang	58
+俾斯麦	bi si mai	86
+超级	chao ji	32
+超级战役	chao ji zhan yi	96
+穿甲弹	chuan jia dan	93
+大海战	da hai zhan	105
+大和	da he	85
+登陆艇	deng lu ting	53
+低空锁定	di kong suo ding	17
+点卡	dian ka	4
+定点轰炸	ding dian hong zha	16
+定点投弹	ding dian tou dan	18
+定位侦查	ding wei zhen cha	13
+对刷	dui shua	35
+敦刻尔克	dun ke er ke	37
+防空机枪	fang kong ji qiang	91
+防空炮手	fang kong pao shou	51
+防空预警	fang kong yu jing	9
+放鱼	fang yu	103
+飞机	fei ji	107
+俯冲	fu chong	41
+扶桑	fu sang	66
+港口战	gang kou zhan	28
+高爆弹	gao bao tan	92
+海币	hai bi	3
+海点	hai dian	2
+黑夜	hei ye	33
+黑夜房间	hei ye fang jian	95
+红苍蝇	hong cang ying	102
+轰炸	hong zha	42
+轰炸预警	hong zha yu jing	7
+胡德	hu de	56
+护卫舰	hu wei jian	98
+皇方	huang fang	71
+击沉	ji chen	89
+加鹤	jia he	65
+舰队	jian dui	31
+舰炮	jian pao	106
+舰长	jian zhang	52
+阶梯变高	jie ti bian gao	14
+阶梯轰炸	jie ti hong zha	15
+金刚	jin gang	67
+精英水兵	jing ying shui bing	6
+精准	jing zhun	48
+克里夫来	ke li fu lai	77
+克利夫兰	ke li fu lan	78
+老衲	lao na	75
+列克星敦	lie ke xing dun	80
+轮机	lun ji	47
+毛毛虫	mao mao chong	36
+蒙大拿	meng da na	81
+密苏里	mi su li	60
+命中	ming zhong	49
+纳尔逊	na er xun	76
+能力值	neng li zhi	39
+女王	nv wang	57
+拍沉	pai chen	90
+潜在	qian zai	40
+桥五	qiao wu	72
+亲王	qin wang	73
+驱逐舰	qu zhu jian	99
+人肉侦查	ren rou zhen cha	20
+肉盾侦查	rou dun zhen cha	22
+肉侦	rou zhen	21
+萨拉托加	sa la tuo jia	69
+塞瓦斯托皮尔	sai wa si tuo pi er	83
+闪电战	shan dian zhan	97
+上路	shang lu	11
+狮子	shi zi	74
+水兵	shui bing	5
+水雷	shui lei	94
+顺次	shun ci	29
+田鸡	tian ji	55
+田纳西	tian na xi	54
+天女散花	tian nv san hua	87
+铁港	tie gang	25
+通信	tong xin	30
+拖刀	tuo dao	104
+雾港	wu gang	26
+下路	xia lu	12
+翔鹤	xiang he	64
+新墨	xin mo	59
+信浓	xin nong	63
+兴登堡	xing deng bao	62
+兴登博格	xing deng bo ge	61
+星港	xing gang	24
+修补	xiu bu	45
+修理	xiu li	46
+巡洋舰	xun yang jian	100
+烟雾弹	yan wu dan	1
+衣阿华	yi a hua	82
+樱港	ying gang	23
+勇敢	yong gan	70
+鱼雷	yu lei	108
+战斗	zhan dou	44
+战斗预警	zhan dou yu jing	8
+战列舰	zhan lie jian	101
+侦查	zhen cha	43
+侦察机变高	zhen cha ji bian gao	27
+中路	zhong lu	10
+装填	zhuang tian	50
+走阴影	zou yin ying	19

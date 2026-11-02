@@ -1,0 +1,75 @@
+# 词库名称: 三角洲红色收集品
+# 词库分类: 射击游戏
+# 词库描述: 三角洲红色收集品
+# 词条样例: 卫星通信天线、强化碳纤维板、浮力补偿设备、医疗机械人、强力吸尘器、万足金条
+# 解析词数: 68
+# 解析异常: 0
+
+阿萨拉苹果	a sa la ping guo	20
+暗星燃料单元	an xing ran liao dan yuan	13
+奥莉薇娅香槟	ao li wei ya xiang bin	47
+步战车模型	bu zhan che mo xing	38
+测距仪	ce ju yi	16
+超导冷却刀	chao dao leng que dao	22
+超尖钢笔	chao jian gang bi	33
+刀片服务器	dao pian fu wu qi	65
+定位接收器	ding wei jie shou qi	26
+动力电池组	dong li dian chi zu	66
+飞秒激光器	fei miao ji guang qi	15
+飞行记录仪	fei xing ji lu yi	41
+非洲之心	fei zhou zhi xin	18
+复古打字机	fu gu da zi ji	34
+浮力补偿设备	fu li bu chang she bei	57
+复苏呼吸机	fu su hu xi ji	17
+高端磁盘阵列	gao duan ci pan zhen lie	64
+海洋之泪	hai yang zhi lei	19
+航天冷却剂	hang tian leng que ji	14
+呼吸机	hu xi ji	55
+滑膛枪	hua tang qiang	40
+黄金瞪羚	huang jin deng ling	52
+黄金鳄鱼雕像	huang jin e yu diao xiang	31
+黄金鸟蛋	huang jin niao dan	29
+黄金鸟窝	huang jin niao wo	30
+火箭燃料	huo jian ran liao	68
+棘龙爪化石	ji long zhua hua shi	45
+军用控制终端	jun yong kong zhi zhong duan	42
+军用无人机	jun yong wu ren ji	61
+军用信息终端	jun yong xin xi zhong duan	60
+克娄迪乌斯半身像	ke lou di wu si ban shen xiang	39
+雷明顿打字机	lei ming dun da zi ji	25
+雷斯留声机	lei si liu sheng ji	37
+鎏金卡牌	liu jin ka pai	21
+鎏金原石	liu jin yuan shi	28
+马上起飞	ma shang qi fei	3
+马上转运	ma shang zhuan yun	4
+曼德尔超算单元	man de er chao suan dan yuan	58
+名贵瓷瓶	ming gui ci ping	32
+名贵机械表	ming gui ji xie biao	48
+强化碳纤维板	qiang hua tan xian wei ban	59
+强力吸尘器	qiang li xi chen qi	53
+塞伊德的怀表	sai yi de de huai biao	44
+扫拖一体机器人	sao tuo yi ti ji qi ren	54
+摄影机	she ying ji	63
+试探投射单元	shi tan tou she dan yuan	24
+手弩赤小枭	shou nu chi xiao xiao	1
+天圆地方	tian yuan di fang	43
+外星人造笔记本	wai xing ren zao bi ji ben	36
+万金泪冠	wan jin lei guan	50
+万足金条	wan zu jin tiao	51
+卫星通信天线	wei xing tong xin tian xian	67
+吴彦祖之镜	wu yan zu zhi jing	11
+显卡	xian ka	62
+幸运木雕	xing yun mu diao	35
+炫彩克小圈	xuan cai ke xiao quan	7
+炫彩拉小宅	xuan cai la xiao zhai	9
+炫彩麦小蛋	xuan cai mai xiao dan	8
+炫彩威小龙	xuan cai wei xiao long	2
+炫彩乌小蛋	xuan cai wu xiao dan	6
+炫彩足球	xuan cai zu qiu	5
+医疗机械人	yi liao ji xie ren	56
+乙巳玄武	yi si xuan wu	10
+医用液氮罐	yi yong ye dan guan	23
+印象派名画	yin xiang pai ming hua	27
+勇者之证	yong zhe zhi zheng	12
+纵横	zong heng	49
+钻石鱼子酱	zuan shi yu zi jiang	46

@@ -1,0 +1,508 @@
+# 词库名称: 我的热血江湖
+# 词库分类: 网游
+# 词库描述: 热血江湖 常用词汇
+# 词条样例: 铁锁甲、封神护手、昊天护手、月神护手、天灵护手
+# 解析词数: 501
+# 解析异常: 0
+
+暗月弓	an yue gong	233
+八卦太和枪	ba gua tai he qiang	241
+霸王之剑	ba wang zhi jian	278
+百宝阁	bai bao ge	119
+百花杖	bai hua zhang	203
+百魂刀	bai hun dao	326
+白金戒指	bai jin jie zhi	452
+白色之恋	bai se zhi lian	375
+百武关	bai wu guan	157
+白银宝盒	bai yin bao he	171
+白玉耳环	bai yu er huan	475
+白月刀	bai yue dao	320
+百战刀	bai zhan dao	330
+百战豪风铠	bai zhan hao feng kai	393
+半月刀	ban yue dao	336
+宝贝圣诞装	bao bei sheng dan zhuang	418
+暴医	bao yi	90
+北冰宫	bei bing gong	79
+北海冰宫	bei hai bing gong	85
+崩雷玄武黑风袍	beng lei xuan wu hei feng pao	403
+壁风七刀	bi feng qi dao	378
+碧海狂灵剑	bi hai kuang ling jian	269
+碧海桃花衫	bi hai tao hua shan	341
+比武台	bi wu tai	131
+辟邪之杖	bi xie zhi zhang	194
+碧血护符	bi xue hu fu	461
+碧血磐云弓	bi xue pan yun gong	213
+碧玉宝盒	bi yu bao he	169
+碧玉杖	bi yu zhang	206
+碧渊战铠	bi yuan zhan kai	383
+冰晶雪舞裙	bing jing xue wu qun	367
+冰灵	bing ling	38
+冰魄寒玉石	bing po han yu shi	174
+冰霜长今袍	bing shuang chang jin pao	360
+渤海刀	bo hai dao	325
+补蓝	bu lan	34
+菜地	cai di	42
+仓库	cang ku	36
+长白丹	chang bai dan	151
+长枪	chang qiang	265
+车敬墨	che jing mo	72
+城碧刀	cheng bi dao	318
+橙彩馨语装	cheng cai xin yu zhuang	355
+成品装备	cheng pin zhuang bei	82
+赤火剑	chi huo jian	277
+翅娟	chi juan	76
+赤龙	chi long	300
+赤龙长靴	chi long chang xue	424
+赤龙护手	chi long hu shou	481
+赤魔杖	chi mo zhang	189
+赤蛇枪	chi she qiang	261
+赤星剑	chi xing jian	290
+赤血刀	chi xue dao	333
+赤朱剑	chi zhu jian	272
+出尘戒	chu chen jie	450
+楚留情	chu liu qing	74
+出售	chu shou	30
+传音	chuan yin	19
+穿针引线	chuan zhen yin xian	153
+纯洁婚纱	chun jie hun sha	340
+崔尚喜	cui shang xi	379
+翠玉弓	cui yu gong	235
+翠玉金刚枪	cui yu jin gang qiang	250
+村长	cun zhang	37
+大宝	da bao	144
+大红	da hong	7
+大虎	da hu	47
+大漠长空袍	da mo chang kong pao	374
+大培元丹	da pei yuan dan	148
+打手	da shou	99
+大土	da tu	135
+丹花旗袍	dan hua qi pao	349
+单技能	dan ji neng	23
+单刷	dan shua	129
+刀剑笑	dao jian xiao	143
+刀衣	dao yi	17
+地灵洞	di ling dong	166
+地灵戒	di ling jie	449
+地藏	di zang	298
+地藏冥靴	di zang ming xue	422
+丁冬夏	ding dong xia	59
+段雨	duan yu	54
+耳环	er huan	3
+防御	fang yu	26
+防御石头	fang yu shi tou	94
+飞虎台	fei hu tai	127
+飞火流星服	fei huo liu xing fu	381
+飞龙枪	fei long qiang	259
+飞翔刀	fei xiang dao	327
+凤罗长今袍	feng luo chang jin pao	361
+封魔弓	feng mo gong	226
+封神	feng shen	306
+封神长靴	feng shen chang xue	430
+封神护手	feng shen hu shou	487
+凤天蝶舞裙	feng tian die wu qun	362
+凤舞玲珑旗袍	feng wu ling long qi pao	350
+凤羽乾坤裙	feng yu qian kun qun	352
+伏魔花灵衣	fu mo hua ling yi	370
+符文之盒	fu wen zhi he	168
+浮霞飞雀裙	fu xia fei que qun	354
+福星高照袍	fu xing gao zhao pao	402
+钢刀	gang dao	337
+钢剑	gang jian	293
+功防	gong fang	18
+攻击	gong ji	25
+攻击力	gong ji li	95
+弓衣	gong yi	13
+骨灵晶裙	gu ling jing qun	344
+挂机	gua ji	32
+挂了	gua le	33
+广寒	guang han	304
+鬼泣杖	gui qi zhang	190
+鬼头杖	gui tou zhang	198
+蛤蟆	ha ma	51
+海蓝星雨装	hai lan xing yu zhuang	397
+寒冰长袍	han bing chang pao	416
+寒龙杖	han long zhang	197
+寒铁刀	han tie dao	321
+寒雪玉龙杉	han xue yu long shan	342
+寒玉石	han yu shi	179
+寒月剑	han yue jian	285
+昊天	hao tian	305
+昊天长靴	hao tian chang xue	429
+昊天护手	hao tian hu shou	486
+鹤山圣衣	he shan sheng yi	412
+红凤凰	hong feng huang	111
+红锦元戎铠	hong jin yuan rong kai	377
+狐狸	hu li	50
+虎啸战衣	hu xiao zhan yi	396
+胡银花	hu yin hua	109
+虎贼	hu zei	44
+花有缺	hua you que	133
+幻彩流铃裙	huan cai liu ling qun	356
+幻彩时节	huan cai shi jie	365
+幻身项链	huan shen xiang lian	465
+环玉彩裳	huan yu cai shang	343
+黄金宝盒	huang jin bao he	170
+回柳身法	hui liu shen fa	87
+混元金刚石	hun yuan jin gang shi	175
+混元灵珠	hun yuan ling zhu	455
+混元神甲	hun yuan shen jia	494
+货币	huo bi	27
+火龙袍	huo long pao	413
+火舞天使	huo wu tian shi	366
+火欲杖	huo yu zhang	200
+技能	ji neng	24
+技能打手	ji neng da shou	93
+吉祥如意裙	ji xiang ru yi qun	359
+加入门派	jia ru men pai	20
+剑衣	jian yi	14
+江湖英雄铠	jiang hu ying xiong kai	384
+角弓	jiao gong	236
+交易	jiao yi	115
+戒指	jie zhi	2
+金创药	jin chuang yao	8
+金耳环	jin er huan	474
+金罡护符	jin gang hu fu	460
+金刚破天斩	jin gang po tian zhan	312
+金刚石	jin gang shi	180
+锦澜宝裟	jin lan bao sha	373
+金灵护符	jin ling hu fu	459
+金龙锦衫	jin long jin shan	391
+金木天王南宫木	jin mu tian wang nan gong mu	56
+金丝	jin si	309
+金丝甲	jin si jia	499
+金锁夜行装	jin suo ye xing zhuang	414
+金香欲	jin xiang yu	78
+金香玉	jin xiang yu	137
+金义灵珠	jin yi ling zhu	456
+金玉花翎刀	jin yu hua ling dao	314
+金月剑	jin yue jian	288
+精钢刀	jing gang dao	335
+精炼护手	jing lian hu shou	490
+精炼九转丹	jing lian jiu zhuan dan	155
+精炼千年雪参	jing lian qian nian xue shen	154
+九龙枪	jiu long qiang	254
+九天神弓	jiu tian shen gong	224
+九天惟尊战袍	jiu tian wei zun zhan pao	411
+九天杖	jiu tian zhang	191
+九锡杖	jiu xi zhang	201
+飓风天王风清飘	ju feng tian wang feng qing piao	58
+狂歌战天甲	kuang ge zhan tian jia	388
+狂野战甲	kuang ye zhan jia	382
+垃圾石头	la ji shi tou	29
+蓝翎弓	lan ling gong	234
+狼牙枪	lang ya qiang	262
+冷月青龙黑风袍	leng yue qing long hei feng pao	404
+冷月炎龙铠	leng yue yan long kai	394
+炼仙	lian xian	124
+炼仙草	lian xian cao	149
+炼狱天龙铠	lian yu tian long kai	408
+裂魂玄甲	lie hun xuan jia	495
+烈火天王慕容火	lie huo tian wang mu rong huo	57
+令狐二中	ling hu er zhong	104
+灵兽	ling shou	121
+灵兽项链	ling shou xiang lian	467
+灵心链	ling xin lian	462
+凌鹰护手	ling ying hu shou	479
+流光剑	liu guang jian	283
+柳善府	liu shan fu	158
+柳善提督府	liu shan ti du fu	80
+流星枪	liu xing qiang	264
+柳絮	liu xu	113
+柳正关	liu zheng guan	161
+龙骨杖	long gu zhang	199
+龙虎	long hu	307
+龙虎长靴	long hu chang xue	431
+龙虎护手	long hu hu shou	488
+龙驹风雷铠	long ju feng lei kai	398
+龙泉枪	long quan qiang	248
+龙神弓	long shen gong	229
+龙腾虎跃锦袍	long teng hu yue jin pao	392
+龙枭战袍	long xiao zhan pao	385
+六合弓	lu he gong	232
+陆小凤	lu xiao feng	75
+陆小凰	lu xiao huang	107
+罗刹之杖	luo cha zhi zhang	184
+罗汉护手	luo han hu shou	489
+玛瑙石	ma nao shi	84
+买药	mai yao	35
+魅焰枪	mei yan qiang	247
+门派战甲	men pai zhan jia	86
+门主	men zhu	97
+迷雾黑风战袍	mi wu hei feng zhan pao	407
+灭世断魂枪	mie shi duan hun qiang	242
+灭世黄金铠	mie shi huang jin kai	389
+冥魂魔弓	ming hun mo gong	214
+冥蛇杖	ming she zhang	188
+魔法小天使	mo fa xiao tian shi	345
+魔灵	mo ling	296
+魔灵长靴	mo ling chang xue	420
+魔灵护手	mo ling hu shou	477
+魔音弓	mo yin gong	217
+木剑	mu jian	295
+木枪	mu qiang	266
+慕容光	mu rong guang	103
+木杖	mu zhang	210
+南林兽皮装	nan lin shou pi zhuang	369
+南明洞	nan ming dong	163
+南明湖	nan ming hu	101
+霓裳花羽裙	ni chang hua yu qun	358
+凝彩水月袍	ning cai shui yue pao	353
+凝血	ning xue	297
+凝血长靴	ning xue chang xue	421
+凝血护手	ning xue hu shou	478
+磐龙	pan long	466
+磐龙刀	pan long dao	316
+磐龙耳环	pan long er huan	469
+磐龙破魔枪	pan long po mo qiang	252
+皮长靴	pi chang xue	432
+皮短靴	pi duan xue	434
+披风	pi feng	120
+皮护手	pi hu shou	492
+平十指	ping shi zhi	136
+破甲弓	po jia gong	215
+破天	po tian	301
+破天长靴	po tian chang xue	425
+破天夺命刀	po tian duo ming dao	323
+破天护手	po tian hu shou	482
+破仙刀	po xian dao	319
+七彩紫云袍	qi cai zi yun pao	410
+气功	qi gong	89
+麒麟宝衣	qi lin bao yi	390
+麒麟指环	qi lin zhi huan	447
+七色青云袍	qi se qing yun pao	409
+七星枪	qi xing qiang	256
+乾坤鬼面甲	qian kun gui mian jia	493
+乾坤戒	qian kun jie	438
+潜能之戒	qian neng zhi jie	440
+千晓生	qian xiao sheng	105
+强化石	qiang hua shi	177
+抢衣	qiang yi	15
+青锋剑	qing feng jian	289
+清风落英剑	qing feng luo ying jian	280
+磬华指环	qing hua zhi huan	444
+青龙刀	qing long dao	329
+青魄剑	qing po jian	284
+青涩回忆	qing se hui yi	363
+青铜护手	qing tong hu shou	491
+青衣短靴	qing yi duan xue	435
+青玉宝盒	qing yu bao he	164
+青玉珠环	qing yu zhu huan	468
+青月飞虹剑	qing yue fei hong jian	279
+裘千米	qiu qian mi	73
+权智指环	quan zhi zhi huan	446
+群刀	qun dao	92
+群技能	qun ji neng	22
+染发剂	ran fa ji	150
+热血	re xue	117
+热血红颜裙	re xue hong yan qun	347
+热血江湖	re xue jiang hu	145
+热血钱票	re xue qian piao	181
+热血圣诞服	re xue sheng dan fu	419
+热血石	re xue shi	176
+热血元宝	re xue yuan bao	118
+人参	ren shen	11
+任务	ren wu	96
+荣誉银票	rong yu yin piao	182
+软猬甲	ruan wei jia	498
+三邪关	san xie guan	160
+闪电刀	shan dian dao	331
+山贼	shan zei	48
+上官晓仙	shang guan xiao xian	60
+上官玄	shang guan xuan	68
+上官音	shang guan yin	67
+神臂弓	shen bi gong	227
+神雕英雄氅	shen diao ying xiong chang	376
+神慧枪	shen hui qiang	253
+神匠之盒	shen jiang zhi he	165
+绅士礼服	shen shi li fu	372
+神武门	shen wu men	159
+神影剑	shen ying jian	276
+神谕弓	shen yu gong	230
+深渊刀	shen yuan dao	328
+圣冠指环	sheng guan zhi huan	445
+圣光项链	sheng guang xiang lian	458
+圣天神杖	sheng tian shen zhang	196
+圣炎耳环	sheng yan er huan	470
+圣者弓	sheng zhe gong	228
+士兵	shi bing	43
+石成金	shi cheng jin	66
+噬魄枪	shi po qiang	246
+弑神弓	shi shen gong	216
+蚀天魔杖	shi tian mo zhang	186
+施微	shi wei	63
+嗜血夺魂弓	shi xue duo hun gong	212
+狮子吼	shi zi hou	123
+兽灵丹	shou ling dan	83
+兽皮甲	shou pi jia	501
+首饰	shou shi	1
+属性石	shu xing shi	173
+刷湖	shua hu	130
+水月剑	shui yue jian	292
+司马懿	si ma yi	386
+颂武掌门袍	song wu zhang men pao	415
+松月关	song yue guan	156
+塔怪	ta guai	45
+太极天龙袍	tai ji tian long pao	395
+太极指环	tai ji zhi huan	441
+太乙神杖	tai yi shen zhang	193
+太乙杖	tai yi zhang	204
+太月杖	tai yue zhang	207
+檀香杖	tan xiang zhang	205
+桃木杖	tao mu zhang	209
+特红	te hong	5
+天蚕宝甲	tian can bao jia	496
+天地剑	tian di jian	281
+天劫斩	tian jie zhan	324
+天籁麒麟弓	tian lai qi lin gong	223
+天狼弓	tian lang gong	218
+天灵	tian ling	302
+天灵长靴	tian ling chang xue	426
+天灵耳环	tian ling er huan	473
+天灵护手	tian ling hu shou	483
+天命剑	tian ming jian	286
+天魔白虎黑风袍	tian mo bai hu hei feng pao	405
+天魔流星剑	tian mo liu xing jian	270
+天魔神枪	tian mo shen qiang	239
+天启银尊符	tian qi yin zun fu	125
+天人神枪	tian ren shen qiang	249
+天神护符	tian shen hu fu	457
+天眼宝衣	tian yan bao yi	348
+天焰枪	tian yan qiang	260
+天铘枪	tian ye qiang	257
+天羽弓	tian yu gong	231
+天云岳	tian yun yue	380
+天战之戒	tian zhan zhi jie	439
+天诛枪	tian zhu qiang	244
+铁刀	tie dao	338
+铁脊弓	tie ji gong	220
+铁甲	tie jia	128
+铁剑	tie jian	294
+铁锁甲	tie suo jia	500
+通宵	tong xiao	31
+通宵求组	tong xiao qiu zu	100
+同心环	tong xin huan	437
+土灵符	tu ling fu	152
+退出门派	tui chu men pai	98
+万绝神杖	wan jue shen zhang	187
+万寿阁	wan shou ge	110
+万寿戒	wan shou jie	448
+王语言	wang yu yan	52
+韦白白	wei bai bai	71
+韦白白白	wei bai bai bai	102
+韦大宝	wei da bao	77
+惟尊剑	wei zun jian	268
+闻四海	wen si hai	64
+温晓余	wen xiao yu	132
+乌蚕	wu can	308
+五毒链	wu du lian	463
+武功	wu gong	116
+无极金尊符	wu ji jin zun fu	146
+无极魔杖	wu ji mo zhang	183
+无名	wu ming	310
+无名长靴	wu ming chang xue	433
+无名短靴	wu ming duan xue	436
+舞女	wu nv	49
+武器	wu qi	12
+五色神丹	wu se shen dan	147
+悟神丹	wu shen dan	122
+武圣上将袍	wu sheng shang jiang pao	400
+无天阁	wu tian ge	106
+夏日宝贝	xia ri bao bei	364
+侠衣	xia yi	267
+项链	xiang lian	4
+香木宝盒	xiang mu bao he	172
+萧春水	xiao chun shui	112
+小荷春雪裙	xiao he chun xue qun	351
+小红	xiao hong	6
+小强	xiao qiang	28
+小山	xiao shan	46
+萧十二郎	xiao shi er lang	61
+小香	xiao xiang	138
+邪派	xie pai	140
+谢晓风	xie xiao feng	70
+邪侦察兵	xie zhen cha bing	39
+心木兰	xin mu lan	53
+新月剑	xin yue jian	282
+幸运符	xing yun fu	178
+行者杖	xing zhe zhang	195
+修罗杖	xiu luo zhang	185
+泫勃派	xuan bo pai	162
+玄渤派	xuan bo pai	81
+泫勃派门主	xuan bo pai men zhu	142
+玄冥枪	xuan ming qiang	245
+玄天耳环	xuan tian er huan	471
+玄铁摄魂刀	xuan tie she hun dao	313
+玄武赤炼符天	xuan wu chi lian fu tian	134
+玄武云天弓	xuan wu yun tian gong	222
+玄武战衣	xuan wu zhan yi	497
+轩辕二光	xuan yuan er guang	62
+血锋剑	xue feng jian	287
+血河剑	xue he jian	274
+血魂弓	xue hun gong	219
+血魔洞	xue mo dong	167
+血魔剑	xue mo jian	275
+雪人	xue ren	41
+雪天	xue tian	299
+雪天长靴	xue tian chang xue	423
+雪天护手	xue tian hu shou	480
+血仙杖	xue xian zhang	192
+血吟刀	xue yin dao	315
+雪原参	xue yuan can	9
+雁离杖	yan li zhang	202
+严世镜	yan shi jing	65
+雁月刀	yan yue dao	334
+杨不凡	yang bu fan	69
+野山人	ye shan ren	10
+医生	yi sheng	91
+羿王神弓	yi wang shen gong	221
+益宣枪	yi xuan qiang	255
+医衣	yi yi	16
+银耳环	yin er huan	476
+银娇龙	yin jiao long	139
+银戒指	yin jie zhi	453
+吟血魔枪	yin xue mo qiang	243
+硬弓	ying gong	237
+玉蝶荷花裙	yu die he hua qun	368
+玉风麒麟袍	yu feng qi lin pao	399
+御风神靴	yu feng shen xue	428
+玉水天王顶秋水	yu shui tian wang ding qiu shui	55
+玉弹指环	yu tan zhi huan	442
+玉影项链	yu ying xiang lian	464
+元始指环	yuan shi zhi huan	443
+月花剑	yue hua jian	291
+越女杖	yue nv zhang	208
+月神	yue shen	303
+月神长靴	yue shen chang xue	427
+月神护手	yue shen hu shou	484
+月牙枪	yue ya qiang	263
+月影枪	yue ying qiang	258
+运气调息	yun qi tiao xi	417
+云天青龙铠	yun tian qing long kai	401
+斩魔刀	zhan mo dao	317
+战袍	zhan pao	311
+斩玄剑	zhan xuan jian	273
+真武绝击	zhen wu jue ji	88
+正派	zheng pai	141
+正侦察兵	zheng zhen cha bing	40
+直刀	zhi dao	339
+炙炎朱雀黑风袍	zhi yan zhu que hei feng pao	406
+至尊灵珠	zhi zun ling zhu	454
+忠魂锦环铠	zhong hun jin huan kai	387
+重曲刀	zhong qu dao	332
+周叔通	zhou shu tong	108
+竹弓	zhu gong	238
+竹林	zhu lin	126
+逐日追风剑	zhu ri zhui feng jian	271
+诛神魔弓	zhu shen mo gong	211
+装备	zhuang bei	114
+追魂衍魔枪	zhui hun yan mo qiang	240
+追月护手	zhui yue hu shou	485
+追月流星枪	zhui yue liu xing qiang	251
+紫火战裙	zi huo zhan qun	346
+紫金盘龙刀	zi jin pan long dao	322
+紫金玉女袍	zi jin yu nv pao	371
+紫灵弓	zi ling gong	225
+紫焰耳环	zi yan er huan	472
+紫玉戒指	zi yu jie zhi	451
+紫语灵妖裙	zi yu ling yao qun	357
+组队	zu dui	21

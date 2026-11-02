@@ -1,0 +1,76 @@
+# 词库名称: 收获日2联机常用词
+# 词库分类: 射击游戏
+# 词库描述: 收获日2联机常用词
+# 词条样例: 民警、特警、弹药包、干扰、摄像头、无人装甲车
+# 解析词数: 69
+# 解析异常: 0
+
+保险箱	bao xian xiang	18
+并列四排弹匣	bing lie si pai dan xia	46
+叉车	cha che	29
+重装步兵	chong zhuang bu bing	68
+大号铅弹	da hao qian dan	47
+大银行	da yin hang	26
+弹药包	dan yao bao	60
+对讲机	dui jiang ji	49
+反馈	fan kui	59
+防爆盾步兵	fang bao dun bu bing	64
+防弹衣	fang dan yi	6
+改良型复合战术装甲	gai liang xing fu he zhan shu zhuang jia	9
+干扰	gan rao	58
+诡雷	gui lei	42
+黑帮	hei bang	32
+黑水护卫	hei shui hu wei	31
+黑水集装箱	hei shui ji zhuang xiang	30
+红外线	hong wai xian	51
+护甲箱	hu jia xiang	43
+滑索	hua suo	54
+幻影特工	huan ying te gong	69
+黄金	huang jin	17
+火拼	huo pin	41
+技能	ji neng	33
+箭弹	jian dan	1
+静音钻机	jing yin zuan ji	10
+狙击步枪	ju ji bu qiang	36
+开挂	kai gua	2
+开黑	kai hei	3
+老司机	lao si ji	13
+龙息弹	long xi dan	48
+铝热剂	lv re ji	19
+民警	min jing	67
+跑车	pao che	28
+潜入	qian ru	40
+轻机枪	qing ji qiang	35
+轻型防弹衣	qing xing fang dan yi	8
+赛特警察	sai te jing cha	65
+上车	shang che	14
+哨戒机枪	shao jie ji qiang	62
+摄像头	she xiang tou	53
+绳子	sheng zi	55
+市民	shi min	63
+尸体	shi ti	50
+尸体袋	shi ti dai	57
+尸体袋包	shi ti dai bao	56
+特警	te jing	66
+天赋	tian fu	34
+突击步枪	tu ji bu qiang	37
+突突	tu tu	39
+无人装甲车	wu ren zhuang jia che	52
+武装押运	wu zhuang ya yun	27
+西服	xi fu	5
+霰弹枪	xian dan qiang	38
+现金	xian jin	16
+小型战利品	xiao xing zhan li pin	15
+消音管	xiao yin guan	44
+野兽钻机	ye shou zuan ji	11
+医疗箱	yi liao xiang	61
+银行	yin hang	23
+银行劫案	yin hang jie an	25
+预计划	yu ji hua	21
+炸弹劫案	zha dan jie an	24
+战术装甲	zhan shu zhuang jia	4
+制退器	zhi tui qi	45
+重型防弹衣	zhong xing fang dan yi	7
+准备发车	zhun bei fa che	12
+钻机	zuan ji	20
+钻石魅影	zuan shi mei ying	22

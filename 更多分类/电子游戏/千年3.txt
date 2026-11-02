@@ -1,0 +1,91 @@
+# 词库名称: 千年3
+# 词库分类: 网游
+# 词库描述: 盛大 千年3
+# 词条样例: 人物属性、任务、系统、无名刀法、无名步法
+# 解析词数: 84
+# 解析异常: 0
+
+半月式	ban yue shi	43
+爆发呼吸	bao fa hu xi	21
+北马剑法	bei ma jian fa	47
+壁射剑法	bi she jian fa	49
+草上飞	cao shang fei	9
+长枪刀法	chang qiang dao fa	42
+粗浅	cu qian	75
+打狗棒法	da gou bang fa	36
+达摩枪法	da mo qiang fa	37
+大铁人	da tie ren	15
+地狱大血式	di yu da xue shi	31
+点枪术	dian qiang shu	35
+断刀法	duan dao fa	45
+飞月枪法	fei yue qiang fa	38
+风灵旋	feng ling xuan	6
+伏式气功	fu shi qi gong	20
+弓身	gong shen	12
+骨架击	gu jia ji	56
+归归步法	gui gui bu fa	10
+龟甲体	gui jia ti	17
+黑沙刚体	hei sha gang ti	61
+花郎徒结	hua lang tu jie	40
+回转狂天飞	hui zhuan kuang tian fei	32
+火龙升天术	huo long sheng tian shu	39
+解除团队	jie chu tuan dui	1
+金刚不坏	jin gang bu huai	16
+金钟罩	jin zhong zhao	13
+老板娘	lao ban niang	62
+雷电气功	lei dian qi gong	19
+雷剑式	lei jian shi	51
+灵动八方	ling dong ba fang	5
+灵空虚徒	ling kong xu tu	7
+龙王槌法	long wang chui fa	29
+陆地飞行术	lu di fei xing shu	11
+牛俊	niu jun	64
+牛美	niu mei	63
+确认属性值	que ren shu xing zhi	3
+任务	ren wu	80
+人物属性	ren wu shu xing	84
+如来金刚拳	ru lai jin gang quan	54
+三弓合体	san gong he ti	26
+闪光槌法	shan guang chui fa	28
+闪光剑破解	shan guang jian po jie	46
+商城	shang cheng	77
+少林长拳	shao lin chang quan	55
+神古土	shen gu tu	44
+圣灵剑	sheng ling jian	48
+噬魂枪	shi hun qiang	33
+太极剑结	tai ji jian jie	50
+太极气功	tai ji qi gong	22
+太极拳	tai ji quan	57
+弹弓术	tan gong shu	27
+天地人拳	tian di ren quan	53
+铁头功	tie tou gong	18
+徒步飞	tu bu fei	8
+吐纳法	tu na fa	24
+团队设定	tuan dui she ding	2
+武功	wu gong	76
+武功栏	wu gong lan	82
+无击阵	wu ji zhen	60
+无名步法	wu ming bu fa	67
+无名槌法	wu ming chui fa	71
+无名刀法	wu ming dao fa	72
+无名弓术	wu ming gong shu	69
+无名剑法	wu ming jian fa	73
+无名强身	wu ming qiang shen	65
+无名枪术	wu ming qiang shu	70
+无名拳法	wu ming quan fa	74
+无名投法	wu ming tou fa	68
+无名心法	wu ming xin fa	66
+物品栏	wu pin lan	83
+雾水掌	wu shui zhang	14
+无影脚	wu ying jiao	59
+系统	xi tong	78
+旋风脚	xuan feng jiao	58
+血轮回	xue lun hui	25
+血手印	xue shou yin	52
+杨家枪法	yang jia qiang fa	34
+易筋经	yi jin jing	23
+应龙大天神	ying long da tian shen	41
+英雄榜	ying xiong bang	81
+语音	yu yin	79
+跃人千墙	yue ren qian qiang	30
+纸条	zhi tiao	4

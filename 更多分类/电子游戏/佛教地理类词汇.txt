@@ -1,0 +1,248 @@
+# 词库名称: 佛教地理类词汇
+# 词库分类: 网游
+# 词库描述: 包括山、河、国家、巿镇村落及佛教世界观等
+# 词条样例: 七黑山、于阗、千佛山、大同、五河
+# 解析词数: 241
+# 解析异常: 0
+
+阿鼻地狱	a bi di yu	16
+阿罗毗国	a luo pi guo	151
+阿摩罗婆提	a mo luo po ti	150
+阿耨达池	a nou da chi	154
+阿奴波村	a nu bo cun	155
+阿湿波国	a shi bo guo	152
+阿踰陀国	a yu tuo guo	153
+埃勒凡达岛	ai le fan da dao	125
+安呾罗缚国	an da luo fu guo	187
+案达罗国	an da luo guo	119
+安闍那林	an du na lin	188
+菴没罗园	an mei luo yuan	95
+安息国	an xi guo	189
+跋祇国	ba chi guo	91
+巴达弥	ba da mi	212
+巴丹巿	ba dan fu	216
+巴尔夫	ba er fu	211
+巴里岛	ba li dao	215
+巴路特	ba lu te	213
+巴特那	ba te na	214
+白古	bai gu	196
+白夏瓦	bai xia wa	195
+百丈山	bai zhang shan	186
+般闍罗国	ban du luo guo	115
+宝华山	bao hua shan	33
+毕钵罗窟	bi bo luo ku	108
+比哈	bi ha	207
+比叡山	bi rui shan	206
+边国	bian guo	34
+遍净天	bian jing tian	5
+波剌斯国	bo la si guo	162
+波隆纳鲁伐	bo long na lu fa	160
+波罗奈国	bo luo nai guo	161
+钵罗耶伽	bo luo ye ga	76
+钵头摩地狱	bo tou mo di yu	4
+漕矩咤国	cao ju zha guo	72
+畜生道	chu sheng dao	15
+葱岭	cong ling	79
+呾叉始罗	da cha shi luo	168
+大峰山	da feng shan	230
+达罗毗荼国	da luo pi tu guo	78
+大秦国	da qin guo	231
+大同	da tong	232
+丹周尔	dan zhou er	225
+忉利天	dao li tian	24
+等活地狱	deng huo di yu	7
+地居天	di ju tian	21
+地狱	di yu	22
+兜率天	dou lv tian	14
+睹货逻国	du huo luo guo	54
+闍烂达罗国	du lan da luo guo	44
+堕罗钵底国	duo luo bo di guo	70
+峨眉山	e mei shan	123
+恶酰掣呾逻国	e xian che da luo guo	100
+二祖山	er zu shan	238
+伐腊毗国	fa la pi guo	194
+梵衍那国	fan yan na guo	109
+缚刍河	fu chu he	57
+缚喝国	fu he guo	56
+扶南国	fu nan guo	172
+福生天	fu sheng tian	3
+扶余	fu yu	173
+伽耶城	ga ye cheng	176
+伽耶山	ga ye shan	177
+高昌国	gao chang guo	114
+高丽国	gao li guo	112
+高野山	gao ye shan	113
+鼓山	gu shan	74
+广果天	guang guo tian	2
+光音天	guang yin tian	23
+哈达	ha da	143
+哈德瓦	ha de wa	142
+寒林	han lin	101
+杭州	hang zhou	163
+黑绳地狱	hei sheng di yu	6
+恒河	heng he	139
+衡山	heng shan	55
+虎丘山	hu qiu shan	158
+化乐天	hua le tian	30
+华氏城	hua shi cheng	92
+黄檗山	huang bo shan	86
+罽宾	ji bin	45
+鸡足山	ji zu shan	38
+迦兰陀竹园	jia lan tuo zhu yuan	127
+迦毗罗卫	jia pi luo wei	130
+迦耆布罗城	jia qi bu luo cheng	129
+迦尸国	jia shi guo	132
+迦湿弥罗国	jia shi mi luo guo	128
+迦智山	jia zhi shan	131
+犍陀罗国	jian tuo luo guo	82
+建志补罗城	jian zhi bu luo cheng	140
+焦热地狱	jiao re di yu	8
+憍萨罗国	jiao sa luo guo	68
+憍赏弥国	jiao shang mi guo	69
+羯罗拏苏伐剌那国	jie luo na su fa la na guo	59
+羯若鞠闍国	jie ruo ju du guo	61
+羯朱嗢祇罗国	jie zhu wa chi luo guo	60
+金刚山	jin gang shan	157
+九华山	jiu hua shan	239
+久能山	jiu neng shan	236
+拘尸那揭罗	ju shi na jie luo	164
+眷属地狱	juan shu di yu	13
+开拉沙山	kai la sha shan	90
+康居	kang ju	111
+科鸠拉贺	ke jiu la he	135
+空无边处天	kong wu bian chu tian	17
+库车	ku che	122
+库伦	ku lun	121
+拉达克	la da ke	165
+拉萨	la sa	166
+滥波国	lan bo guo	46
+蓝毗尼园	lan pi ni yuan	39
+楞伽山	leng jia shan	83
+六大城	liu da cheng	219
+六欲天	liu yu tian	31
+楼兰	lou lan	63
+庐山	lu shan	37
+鹿野苑	lu ye yuan	103
+曼谷	man gu	110
+眉沙迦山	mei sha jia shan	136
+门前町	men qian ding	156
+米兰	mi lan	185
+弥梯罗城	mi ti luo cheng	48
+摩揭陀国	mo jie tuo guo	65
+摩腊婆国	mo la po guo	64
+摩罗国	mo luo guo	67
+摩突罗国	mo tu luo guo	66
+拿贡巴东	na gong ba dong	120
+那揭罗曷国	na jie luo he guo	169
+那锡克	na xi ke	170
+耐秣陀河	nai mo tuo he	134
+南京	nan jing	145
+南诏	nan zhao	144
+尼连禅河	ni lian chan he	198
+牛头山	niu tou shan	204
+毗兰若	pi lan re	137
+毗舍离	pi she li	138
+蒲甘	pu gan	71
+菩萨顶	pu sa ding	93
+菩提场	pu ti chang	94
+普陀山	pu tuo shan	99
+耆闍崛山	qi du jue shan	116
+七黑山	qi hei shan	241
+七叶窟	qi ye ku	240
+千佛山	qian fo shan	233
+千山	qian shan	234
+前正觉山	qian zheng jue shan	146
+朅盘陀国	qie pan tuo guo	73
+龟兹	qiu ci	50
+屈浪拏国	qu lang na guo	167
+瞿毗霜那国	qu pi shuang na guo	42
+瞿师罗园	qu shi luo yuan	43
+佉陀罗山	qu tuo luo shan	175
+日光山	ri guang shan	208
+萨他泥湿伐罗国	sa ta ni shi fa luo guo	40
+色究竟天	se jiu jing tian	19
+莎车国	sha che guo	105
+山崎	shan qi	228
+少光天	shao guang tian	29
+少净天	shao jing tian	28
+奢羯罗城	she jie luo cheng	102
+舍卫城	she wei cheng	159
+室利佛逝	shi li fo shi	141
+十六大国	shi liu da guo	237
+狮头山	shi tou shan	80
+识无边处天	shi wu bian chu tian	1
+狮子林	shi zi lin	81
+疏勒国	shu le guo	107
+四禅天	si chan tian	25
+四大河	si da he	202
+四大名山	si da ming shan	199
+司空山	si kong shan	203
+丝路	si lu	96
+四明山	si ming shan	201
+四圣地	si sheng di	200
+四王天	si wang tian	26
+四洲	si zhou	27
+嵩山	song shan	84
+俗离山	su li shan	149
+苏门答腊	su men da la	32
+粟特国	su te guo	97
+娑祇多	suo chi duo	124
+塔什库尔干	ta shi ku er gan	85
+檀特山	tan te shan	47
+汤殿山	tang dian shan	98
+天目山	tian mu shan	217
+天台山	tian tai shan	218
+桐里山	tong li shan	118
+投子山	tou zi shan	174
+吐鲁番	tu lu fan	190
+瓦拉那西	wa la na xi	197
+王舍城	wang she cheng	205
+邬闍衍那国	wu du yan na guo	77
+无烦天	wu fan tian	11
+五河	wu he	224
+无间地狱	wu jian di yu	9
+五山十剎	wu shan shi cha	220
+无所有处天	wu suo you chu tian	10
+五台山	wu tai shan	222
+五岳	wu yue	223
+乌仗那国	wu zhang na guo	117
+五祖山	wu zu shan	221
+西基利亚	xi ji li ya	180
+西山八大处	xi shan ba da chu	178
+西双版纳	xi shuang ban na	179
+西域	xi yu	182
+西藏	xi zang	181
+酰罗城	xian luo cheng	35
+酰罗山	xian luo shan	36
+香醉山	xiang zui shan	126
+信度国	xin du guo	147
+信度河	xin du he	148
+须弥山	xu mi shan	87
+雪山	xue shan	104
+阎牟那河	yan mou na he	52
+鸯掘多罗国	yang jue duo luo guo	51
+夜摩天	ye mo tian	18
+伊烂拏钵伐多国	yi lan na bo fa duo guo	192
+伊师迦山	yi shi jia shan	193
+印度	yin du	191
+雍布拉岗	yong bu la gang	75
+有顶天	you ding tian	20
+优楼频螺聚落	you lou pin luo ju luo	49
+羽黑山	yu hei shan	184
+臾那世界国	yu na shi jie guo	133
+于阗	yu tian	235
+云居山	yun ju shan	89
+云门山	yun men shan	88
+瞻波国	zhan bo guo	41
+战主国	zhan zhu guo	58
+杖林	zhang lin	171
+磔迦国	zhe jia guo	62
+赭时国	zhe shi guo	53
+至那仆底国	zhi na pu di guo	183
+支提国	zhi ti guo	209
+支提山	zhi ti shan	210
+中国	zhong guo	227
+众合地狱	zhong he di yu	12
+终南山	zhong nan shan	106
+中天竺	zhong tian zhu	226
+子合国	zi he guo	229

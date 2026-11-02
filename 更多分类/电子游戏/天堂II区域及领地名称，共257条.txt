@@ -1,0 +1,264 @@
+# 词库名称: 天堂Ⅱ区域及领地名称，共257条
+# 词库分类: 网游
+# 词库描述: 天堂Ⅱ区域及领地名称，共257条
+# 词条样例: 曼陀罗草原、狄恩城、赛勒诺斯之谷、奇岩领地、安塔瑞斯洞窟
+# 解析词数: 257
+# 解析异常: 0
+
+阿尔戈斯墙	a er ge si qiang	65
+艾丽斯湖	ai li si hu	186
+矮人村庄	ai ren cun zhuang	118
+安赫班特魔法学院	an he ban te mo fa xue yuan	207
+安塔瑞斯巢穴	an ta rui si chao xue	238
+安塔瑞斯洞窟	an ta rui si dong ku	239
+暗天使村庄	an tian shi cun zhuang	27
+昂赫瀑布	ang he pu bu	152
+奥林匹克竞技场	ao lin pi ke jing ji chang	80
+傲慢之塔	ao man zhi ta	160
+巴拉卡斯巢穴	ba la ka si chao xue	70
+巴勒卡赛勒诺斯村落	ba le ka sai le nuo si cun luo	62
+巴勒卡赛勒诺斯驻地	ba le ka sai le nuo si zhu di	63
+半兽人村庄	ban shou ren cun zhuang	127
+宝石居所	bao shi ju suo	36
+孢子之海	bao zi zhi hai	179
+悲哀废墟	bei ai fei xu	226
+悲哀废墟路口	bei ai fei xu lu kou	199
+悲鸣沼泽	bei ming zhao ze	47
+边境	bian jing	79
+冰冻将军的小屋	bing dong jiang jun de xiao wu	42
+冰冻女王之城	bing dong nv wang zhi cheng	108
+冰冻瀑布	bing dong pu bu	124
+冰冻之谷	bing dong zhi gu	114
+冰冻之湖	bing dong zhi hu	99
+不灭高原	bu mie gao yuan	126
+不灭高原北部	bu mie gao yuan bei bu	122
+不灭高原南部	bu mie gao yuan nan bu	121
+彩虹源泉	cai hong yuan quan	73
+采石场	cai shi chang	119
+参拜者之庙	can bai zhe zhi miao	89
+豺狼哨营	chai lang shao ying	195
+耻辱的墓地	chi ru de mu di	104
+次元的缝隙	ci yuan de feng xi	81
+大圆形竞技场	da yuan xing jing ji chang	148
+狄恩城	di en cheng	249
+狄恩城镇	di en cheng zhen	251
+狄恩决斗场	di en jue dou chang	129
+狄恩领地	di en ling di	257
+狄恩牧草地	di en mu cao di	244
+狄恩丘陵	di en qiu ling	246
+帝国陵墓	di guo ling mu	67
+抵抗要塞	di kang yao sai	243
+地龙警戒要塞	di long jing jie yao sai	12
+东部国境守备队	dong bu guo jing shou bei dui	149
+冬季迷宫	dong ji mi gong	109
+恶魔岛	e mo dao	235
+鳄鱼岛	e yu dao	133
+鳄鱼岛沙滩	e yu dao sha tan	130
+犯罪者的森林	fan zui zhe de sen lin	166
+翡翠广场	fei cui guang chang	31
+废弃的矿坑	fei qi de kuang keng	116
+风车丘陵	feng che qiu ling	200
+蜂窝要塞	feng wo yao sai	21
+风之丘陵	feng zhi qiu ling	214
+伏尔特的巢穴	fu er te de chao xue	230
+芙罗兰村庄	fu luo lan cun zhuang	250
+芙罗兰警戒要塞	fu luo lan jing jie yao sai	20
+芙罗兰开垦地	fu luo lan kai ken di	245
+港口	gang kou	39
+高达德城	gao da de cheng	76
+高达德城镇	gao da de cheng zhen	77
+高达德领地	gao da de ling di	78
+歌唱瀑布	ge chang pu bu	193
+古代研究所遗址	gu dai yan jiu suo yi zhi	100
+古鲁丁城	gu lu ding cheng	215
+古鲁丁城镇	gu lu ding cheng zhen	221
+古鲁丁村庄	gu lu ding cun zhuang	223
+古鲁丁村庄港口	gu lu ding cun zhuang gang kou	222
+古鲁丁决斗场	gu lu ding jue dou chang	216
+古鲁丁领地	gu lu ding ling di	228
+古鲁丁南部要塞	gu lu ding nan bu yao sai	16
+古战场	gu zhan chang	145
+光荣平原	guang rong ping yuan	141
+国立墓地	guo li mu di	154
+哈汀学院	ha ting xue yuan	241
+海贼隧道	hai zei sui dao	236
+黑暗精灵成人祭坛	hei an jing ling cheng ren ji tan	180
+黑暗精灵村庄	hei an jing ling cun zhuang	183
+黑暗精灵森林	hei an jing ling sen lin	185
+黑魔法学院	hei mo fa xue yuan	182
+黑色悬崖	hei se xuan ya	171
+红色岩石峡谷	hong se yan shi xia gu	213
+湖泊要塞	hu po yao sai	10
+荒废的营区	huang fei de ying qu	220
+黄昏的神域	huang hun de shen yu	82
+黄金丘陵	huang jin qiu ling	22
+荒原	huang yuan	225
+毁坏的城堡	hui huai de cheng bao	158
+火焰回廊	huo yan hui lang	71
+寂静的修道院	ji jing de xiu dao yuan	46
+寂静之谷	ji jing zhi gu	143
+祭物之庙	ji wu zhi miao	97
+激战平原	ji zhan ping yuan	139
+精灵村庄	jing ling cun zhuang	188
+精灵的地底要塞	jing ling de di di yao sai	187
+精灵废墟	jing ling fei xu	205
+精灵谷	jing ling gu	155
+精灵森林	jing ling sen lin	190
+镜之森林	jing zhi sen lin	153
+巨人洞穴	ju ren dong xue	156
+绝望废墟	jue wang fei xu	227
+绝望废墟路口	jue wang fei xu lu kou	197
+君主之谷	jun zhu zhi gu	103
+卡伦洞穴	ka lun dong xue	106
+克鲁玛高塔	ke lu ma gao ta	253
+克鲁玛沼泽地	ke lu ma zhao ze di	254
+肯特拉兽人部落	ken te la shou ren bu luo	68
+肯特拉兽人前线基地	ken te la shou ren qian xian ji di	69
+空中电车遗址	kong zhong dian che yi zhi	98
+苦行者之庙	ku xing zhe zhi miao	96
+矿区东部	kuang qu dong bu	112
+矿区通道	kuang qu tong dao	111
+矿区西部	kuang qu xi bu	113
+朗克蜥蜴人栖息地	lang ke xi yi ren qi xi di	212
+烙印之墓	lao yin zhi mu	93
+黎明的神域	li ming de shen yu	83
+猎人村庄	lie ren cun zhuang	150
+猎人警戒要塞	lie ren jing jie yao sai	8
+猎人之谷	lie ren zhi gu	142
+烈士之庙	lie shi zhi miao	95
+灵魂溶洞	ling hun rong dong	24
+灵魂之岛	ling hun zhi dao	28
+龙脊警戒要塞	long ji jing jie yao sai	13
+龙之谷	long zhi gu	240
+卢云城	lu yun cheng	56
+卢云城镇	lu yun cheng zhen	57
+卢云港口	lu yun gang kou	55
+卢云领地	lu yun ling di	58
+掠夺荒野	lue duo huang ye	110
+蚂蚁洞窟	ma yi dong ku	224
+蚂蚁孵化场	ma yi fu hua chang	194
+曼陀罗草原	man tuo luo cao yuan	252
+猛兽牧场	meng shou mu chang	53
+蜜蜂蜂窝	mi feng feng wo	247
+米米勒森林	mi mi le sen lin	23
+米索莉矿山	mi suo li kuang shan	115
+冥界	ming jie	256
+魔道的森林	mo dao de sen lin	167
+魔道之墓	mo dao zhi mu	85
+魔物的掠夺地	mo wu de lue duo di	198
+拿尔瑟湖	na er se hu	147
+宁静平原	ning jing ping yuan	136
+虐杀之地	nue sha zhi di	140
+诺勒宁洞穴	nuo le ning dong xue	26
+诺勒宁庄园	nuo le ning zhuang yuan	25
+欧瑞城	ou rui cheng	175
+欧瑞城镇	ou rui cheng zhen	176
+欧瑞领地	ou rui ling di	191
+帕格立欧神殿	pa ge li ou shen dian	128
+帕米尔采集场	pa mi er cai ji chang	201
+帕米尔湖	pa mi er hu	217
+帕维废墟	pa wei fei xu	107
+盆地要塞	pen di yao sai	9
+平原警戒要塞	ping yuan jing jie yao sai	6
+奇岩城	qi yan cheng	231
+奇岩城镇	qi yan cheng zhen	233
+奇岩港口	qi yan gang kou	234
+奇岩决斗场	qi yan jue dou chang	232
+奇岩领地	qi yan ling di	242
+前线基地要塞	qian xian ji di yao sai	4
+青天草原	qing tian cao yuan	173
+燃烧的沼泽	ran shao de zhao ze	159
+赛德里训练所	sai de li xun lian suo	208
+赛勒诺斯警戒要塞	sai le nuo si jing jie yao sai	19
+赛勒诺斯之谷	sai le nuo si zhi gu	248
+塞壬的巢穴	sai ren de chao xue	38
+沙滩要塞	sha tan yao sai	7
+山谷要塞	shan gu yao sai	18
+珊瑚洞穴	shan hu dong xue	33
+珊瑚庄园	shan hu zhuang yuan	29
+山贼巢穴	shan zei chao xue	41
+山贼城寨	shan zei cheng zhai	178
+神灵祭坛瀑布	shen ling ji tan pu bu	162
+神秘之墓	shen mi zhi mu	86
+神域之岛	shen yu zhi dao	37
+圣者之谷	sheng zhe zhi gu	51
+圣者之谷警戒要塞	sheng zhe zhi gu jing jie yao sai	1
+圣者之庙	sheng zhe zhi miao	90
+士伯吟山脉矿区	shi bo yin shan mai kuang qu	117
+世界树树荫	shi jie shu shu yin	189
+试练洞穴	shi lian dong xue	125
+兽人兵营	shou ren bing ying	219
+受诅咒的村庄	shou zu zhou de cun zhuang	49
+水光鳞片山丘	shui guang lin pian shan qiu	35
+水精瀑布	shui jing pu bu	163
+水晶神域	shui jing shen yu	32
+水上都市海音斯	shui shang du shi hai yin si	132
+说话之岛	shuo hua zhi dao	210
+说话之岛村庄	shuo hua zhi dao cun zhuang	209
+说话之岛东部	shuo hua zhi dao dong bu	202
+说话之岛港口	shuo hua zhi dao gang kou	204
+说话之岛西部	shuo hua zhi dao xi bu	203
+四大陵庙	si da ling miao	61
+死灵关卡	si ling guan qia	60
+死灵关卡警戒要塞	si ling guan qia jing jie yao sai	3
+司塔卡拓巢穴	si ta ka tuo chao xue	44
+死亡回廊	si wang hui lang	237
+提玛克前哨基地	ti ma ke qian shao ji di	169
+忘却平原	wang que ping yuan	144
+亡者森林	wang zhe sen lin	50
+亡者要塞	wang zhe yao sai	48
+温达伍德的庄园	wen da wu de de zhuang yuan	196
+温德迪尔瀑布	wen de di er pu bu	54
+温泉地带	wen quan di dai	74
+乌云宅院	wu yun zhai yuan	34
+西部国境警戒要塞	xi bu guo jing jing jie yao sai	11
+西部国境守备队	xi bu guo jing shou bei dui	138
+席林的庭院	xi lin de ting yuan	172
+席琳封印	xi lin feng yin	157
+席琳神殿	xi lin shen dian	184
+蜥蜴草原	xi yi cao yuan	174
+细语平原	xi yu ping yuan	135
+象牙塔	xiang ya ta	177
+象牙塔分化区	xiang ya ta fen hua qu	168
+象牙塔要塞	xiang ya ta yao sai	15
+邪道之庙	xie dao zhi miao	84
+邪教神殿	xie jiao shen dian	45
+邪教徒之墓	xie jiao tu zhi mu	92
+星光瀑布	xing guang pu bu	164
+雄性蜥蜴人驻地	xiong xing xi yi ren zhu di	211
+修加特城	xiu jia te cheng	102
+修加特城镇	xiu jia te cheng zhen	101
+修加特领地	xiu jia te ling di	120
+殉教者之庙	xun jiao zhe zhi miao	88
+巡礼者寺院	xun li zhe si yuan	66
+巡礼者之庙	xun li zhe zhi miao	91
+亚丁城	ya ding cheng	146
+亚丁城镇	ya ding cheng zhen	151
+亚丁领地	ya ding ling di	161
+亚哥肯的花园	ya ge ken de hua yuan	229
+野兽农场	ye shou nong chang	52
+野兽庭园	ye shou ting yuan	75
+异教徒之墓	yi jiao tu zhi mu	87
+伊娃的水中庭园	yi wa de shui zhong ting yuan	134
+遗忘神殿	yi wang shen dian	218
+遗址要塞	yi zhi yao sai	5
+因纳得立城	yin na de li cheng	131
+因纳得立领地	yin na de li ling di	137
+营地要塞	ying di yao sai	17
+英雄之谷	ying xiong zhi gu	123
+游击队隐匿地	you ji dui yin ni di	255
+游览船港口	you lan chuan gang kou	43
+冤魂巢穴	yuan hun chao xue	105
+原始之岛	yuan shi zhi dao	40
+云雾山脉	yun wu shan mai	165
+云雾山脉警戒要塞	yun wu shan mai jing jie yao sai	14
+灾星之墓	zai xing zhi mu	94
+战胜纪念塔	zhan sheng ji nian ta	206
+沼地要塞	zhao di yao sai	2
+沼泽地带	zhao ze di dai	181
+蒸汽之路	zheng qi zhi lu	30
+蜘蛛巢穴	zhi zhu chao xue	170
+中立地带	zhong li di dai	192
+众神火炉	zhong shen huo lu	72
+诸侯参拜地	zhu hou can bai di	64
+最后的皇陵	zui hou de huang ling	59

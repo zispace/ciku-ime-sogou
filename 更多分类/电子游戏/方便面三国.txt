@@ -1,0 +1,85 @@
+# 词库名称: 方便面三国
+# 词库分类: 网游
+# 词库描述: 一些常用的方便面三国词语。
+# 词条样例: 大弯刀、青龙偃月刀、绝影、明光铠、搠风枪
+# 解析词数: 78
+# 解析异常: 0
+
+白耳兵	bai er bing	14
+白马义从	bai ma yi cong	12
+白银宝箱	bai yin bao xiang	50
+兵法心经石	bing fa xin jing shi	26
+忏悔符	chan hui fu	16
+车下虎士	che xia hu shi	3
+赤炼魔石	chi lian mo shi	33
+赤兔	chi tu	42
+初炼	chu lian	69
+大戟士	da ji shi	10
+大弯刀	da wan dao	70
+丹阳兵	dan yang bing	5
+二炼	er lian	68
+放粮	fang liang	77
+飞度	fei du	63
+高防佐将派遣令	gao fang zuo jiang pai qian ling	30
+高攻佐将派遣令	gao gong zuo jiang pai qian ling	31
+高智佐将派遣令	gao zhi zuo jiang pai qian ling	29
+黑铁宝箱	hei tie bao xiang	52
+虎豹骑	hu bao qi	6
+火烧连营	huo shao lian ying	37
+绛珠草	jiang zhu cao	76
+劫营骑	jie ying qi	2
+经验倍增糖	jing yan bei zeng tang	23
+九转还魂丹	jiu zhuan huan hun dan	39
+绝影	jue ying	64
+开拓	kai tuo	38
+孔明之巾	kong ming zhi jin	59
+葵花宝典	kui hua bao dian	25
+离间	li jian	35
+两当铠	liang dang kai	43
+流晶宝石	liu jing bao shi	22
+龙缕剑	long lv jian	75
+明光铠	ming guang kai	62
+朴刀	po dao	72
+破军铁符	po jun tie fu	58
+迁城符	qian cheng fu	46
+迁都符	qian du fu	49
+青龙偃月刀	qing long yan yue dao	66
+青铜宝箱	qing tong bao xiang	51
+青州兵	qing zhou bing	8
+秋水剑	qiu shui jian	74
+趋邻首都符	qu lin shou du fu	20
+劝降	quan xiang	34
+三尖枪	san jian qiang	71
+三炼	san lian	67
+山越兵	shan yue bing	4
+水淹七军	shui yan qi jun	36
+搠风枪	shuo feng qiang	60
+宿卫虎骑	su wei hu qi	1
+锁子甲	suo zi jia	45
+檀木宝箱	tan mu bao xiang	53
+檀木钥匙	tan mu yao shi	47
+铁城锁	tie cheng suo	57
+卫村玉佩	wei cun yu pei	56
+无当飞军	wu dang fei jun	15
+武将仓库	wu jiang cang ku	78
+西凉铁骑	xi liang tie qi	11
+先登死士	xian deng si shi	9
+陷阵营	xian zhen ying	7
+小包增产灵	xiao bao zeng chan ling	55
+星辰宝石	xing chen bao shi	27
+幸运戒指	xing yun jie zhi	21
+休战金符	xiu zhan jin fu	17
+休战铁符	xiu zhan tie fu	19
+休战铜符	xiu zhan tong fu	18
+佑炼神石	you lian shen shi	32
+鱼鳞铠	yu lin kai	44
+御龙枪	yu long qiang	61
+玉露丸	yu lu wan	40
+元戎弩兵	yuan rong nu bing	13
+月华宝石	yue hua bao shi	28
+爪黄飞电	zhao huang fei dian	65
+州内迁城符	zhou nei qian cheng fu	48
+助锻黑石	zhu duan hei shi	73
+追秒催兵符	zhui miao cui bing fu	24
+追星靴	zhui xing xue	54
+紫金丹	zi jin dan	41

@@ -1,0 +1,65 @@
+# 词库名称: 仙侣奇缘3
+# 词库分类: 网游
+# 词库描述: 仙侣奇缘3的怪物名称
+# 词条样例: 噬心虫、蜥蜴刀客、独角狻猊、焰魔弓手、焰魔力士
+# 解析词数: 58
+# 解析异常: 0
+
+暗行者	an xing zhe	19
+八荒火龙	ba huang huo long	38
+毕方神鸟	bi fang shen niao	20
+残魂	can hun	31
+残影剑魂	can ying jian hun	6
+穿山怪	chuan shan guai	36
+大刀豹卫	da dao bao wei	13
+毒绛	du jiang	32
+独角狻猊	du jiao suan ni	44
+风貊	feng mo	48
+龟虫兽	gui chong shou	35
+花妖	hua yao	34
+荒野幽魂	huang ye you hun	33
+混沌元素	hun dun yuan su	15
+火牛妖童	huo niu yao tong	53
+火岩傀儡	huo yan kui lei	39
+剑齿豪猪	jian chi hao zhu	49
+金甲战狼	jin jia zhan lang	12
+夔牛	kui niu	52
+窥窳	kui yu	14
+雷兽	lei shou	51
+梦魇兽	meng yan shou	40
+灭神刀	mie shen dao	7
+奴役者	nu yi zhe	26
+潜地兽	qian di shou	47
+青龙神机	qing long shen ji	16
+青霜剑魂	qing shuang jian hun	5
+三尾妖狐	san wei yao hu	23
+闪电狐	shan dian hu	22
+食人蛊	shi ren gu	46
+噬仙兽	shi xian shou	1
+噬心虫	shi xin chong	54
+术士	shu shi	57
+狻猊神机	suan ni shen ji	17
+太古凶猿	tai gu xiong yuan	11
+铁甲妖鳄	tie jia yao e	50
+亡灵法师	wang ling fa shi	30
+蜥蜴刀客	xi yi dao ke	45
+侠士	xia shi	58
+仙灵犬	xian ling quan	55
+旋刀骷髅	xuan dao ku lou	29
+玄铁剑魂	xuan tie jian hun	4
+玄武神机	xuan wu shen ji	18
+焰魔	yan mo	43
+焰魔弓手	yan mo gong shou	42
+焰魔力士	yan mo li shi	41
+隐士	yin shi	56
+幽冥剑魂	you ming jian hun	3
+幽冥狂狮	you ming kuang shi	10
+羽族刺客	yu zu ci ke	25
+羽族将军	yu zu jiang jun	21
+羽族战士	yu zu zhan shi	24
+蕴象	yun xiang	9
+战魂	zhan hun	28
+斩首骷髅	zhan shou ku lou	27
+雉鸡妖	zhi ji yao	37
+炙阳剑魂	zhi yang jian hun	2
+诛仙剑	zhu xian jian	8

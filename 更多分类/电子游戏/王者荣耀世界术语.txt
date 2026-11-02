@@ -1,0 +1,150 @@
+# 词库名称: 王者荣耀世界术语
+# 词库分类: 角色扮演
+# 词库描述: 所有专用术语
+# 词条样例: 坚韧流相、万变之流、英雄共鸣、全流强度、元流之环
+# 解析词数: 143
+# 解析异常: 0
+
+霸者铭文	ba zhe ming wen	43
+霸者铁血套装	ba zhe tie xue tao zhuang	16
+暴烈奔袭套装	bao lie ben xi tao zhuang	8
+奔雷疾行	ben lei ji xing	63
+奔雷流相	ben lei liu xiang	138
+奔腾铭文	ben teng ming wen	20
+崩岩铭文	beng yan ming wen	33
+冰痕寒霜套装	bing hen han shuang tao zhuang	14
+冰霜护盾	bing shuang hu dun	96
+冰雪之华王昭君	bing xue zhi hua wang zhao jun	116
+博学智慧套装	bo xue zhi hui tao zhuang	9
+苍破强袭	cang po qiang xi	71
+苍破重剑	cang po zhong jian	75
+长城巡守者	chang cheng xun shou zhe	78
+长生铭文	chang sheng ming wen	26
+炽阳铭文	chi yang ming wen	55
+处决技艺	chu jue ji yi	126
+传承铭文	chuan cheng ming wen	52
+传说之刃花木兰	chuan shuo zhi ren hua mu lan	112
+纯净之域	chun jing zhi yu	86
+电能链接	dian neng lian jie	67
+凋零冰晶	diao ling bing jing	98
+斗士狂勇套装	dou shi kuang yong tao zhuang	11
+渡灵之箭	du ling zhi jian	88
+对抗共鸣	dui kang gong ming	124
+夺萃铭文	duo cui ming wen	30
+噩兆铭文	e zhao ming wen	54
+繁荣铭文	fan rong ming wen	23
+飞星剑式	fei xing jian shi	93
+纷争铭文	fen zheng ming wen	50
+锋刃相抵	feng ren xiang di	106
+辅助共鸣	fu zhu gong ming	122
+共鸣处决	gong ming chu jue	2
+共鸣破势	gong ming po shi	3
+固本流相	gu ben liu xiang	137
+归尘护体	gui chen hu ti	90
+红月铭文	hong yue ming wen	44
+化蝶仙踪套装	hua die xian zong tao zhuang	15
+幻纱缠心	huan sha chan xin	99
+幻纱之灵	huan sha zhi ling	101
+幻纱之灵西施	huan sha zhi ling xi shi	117
+回声铭文	hui sheng ming wen	34
+回旋之刃	hui xuan zhi ren	108
+祸源铭文	huo yuan ming wen	45
+极尽铭文	ji jin ming wen	56
+极刃反击	ji ren fan ji	105
+极刃风暴	ji ren feng bao	107
+稷下科技	ji xia ke ji	70
+机械指令	ji xie zhi ling	66
+坚韧流相	jian ren liu xiang	142
+禁锢寒霜	jin gu han shuang	97
+静默之箭	jing mo zhi jian	87
+敬畏铭文	jing wei ming wen	35
+均衡铭文	jun heng ming wen	42
+空裂轻剑	kong lie qing jian	77
+狂雷轰击	kuang lei hong ji	62
+雷霆万钧	lei ting wan jun	61
+雷霆之主司空震	lei ting zhi zhu si kong zhen	110
+炼金秘术套装	lian jin mi shu tao zhuang	12
+怜悯铭文	lian min ming wen	36
+裂空斩击	lie kong zhan ji	92
+凛冬已至	lin dong yi zhi	95
+凌冽流相	ling lie liu xiang	139
+灵山铭文	ling shan ming wen	40
+灵愈流相	ling yu liu xiang	136
+流冲长枪	liu chong chang qiang	60
+流光试炼	liu guang shi lian	120
+流技强度	liu ji qiang du	133
+流脉进阶	liu mai jin jie	130
+流刃斩击	liu ren zhan ji	58
+流旋重锤	liu xuan zhong chui	59
+轮番上阵	lun fan shang zhen	65
+轮回铭文	lun hui ming wen	21
+梦魇铭文	meng yan ming wen	47
+冥想铭文	ming xiang ming wen	25
+魔铠之魂	mo kai zhi hun	104
+魔女法袍套装	mo nv fa pao tao zhuang	7
+沐光守护套装	mu guang shou hu tao zhuang	18
+怒魂咆哮套装	nu hun pao xiao tao zhuang	10
+磐石守护套装	pan shi shou hu tao zhuang	17
+破灭刃锋铠	po mie ren feng kai	118
+破灭刃击	po mie ren ji	103
+破魔之箭伽罗	po mo zhi jian jia luo	114
+破势流相	po shi liu xiang	143
+破碎状态	po sui zhuang tai	127
+千窟神箭	qian ku shen jian	85
+强攻共鸣	qiang gong gong ming	123
+切换共鸣	qie huan gong ming	4
+全流加成	quan liu jia cheng	1
+全流强度	quan liu qiang du	132
+纱缚之印	sha fu zhi yin	102
+神匠鲁班大师	shen jiang lu ban da shi	111
+圣人铭文	sheng ren ming wen	53
+圣树庇佑套装	sheng shu bi you tao zhuang	5
+时光流逝	shi guang liu shi	79
+时光漫游者孙膑	shi guang man you zhe sun bin	113
+时空爆弹	shi kong bao dan	82
+时空连珠	shi kong lian zhu	80
+时之波动	shi zhi bo dong	81
+兽痕铭文	shou hen ming wen	24
+狩猎铭文	shou lie ming wen	27
+双生共鸣	shuang sheng gong ming	131
+瞬华连射	shun hua lian she	84
+宿命铭文	su ming ming wen	48
+碎星强普	sui xing qiang pu	94
+贪婪铭文	tan lan ming wen	22
+天雷引动	tian lei yin dong	64
+调和铭文	tiao he ming wen	29
+痛苦深渊套装	tong ku shen yuan tao zhuang	13
+万变之流	wan bian zhi liu	135
+完美闪避	wan mei shan bi	128
+无双铭文	wu shuang ming wen	49
+息壤铭文	xi rang ming wen	31
+献祭铭文	xian ji ming wen	39
+心无旁骛	xin wu pang wu	100
+心眼铭文	xin yan ming wen	37
+星辰之赐	xing chen zhi ci	89
+星辰之子曜	xing chen zhi zi yao	115
+汹涌铭文	xiong yong ming wen	19
+凶兆铭文	xiong zhao ming wen	46
+虚空铭文	xu kong ming wen	41
+蓄能震击	xu neng zhen ji	69
+旭日暖阳套装	xu ri nuan yang tao zhuang	6
+旋舞之华	xuan wu zhi hua	76
+迅疾流相	xun ji liu xiang	140
+迅烈之华	xun lie zhi hua	74
+巡守者之刃	xun shou zhe zhi ren	72
+异变铭文	yi bian ming wen	51
+隐匿铭文	yin ni ming wen	28
+英雄共鸣	ying xiong gong ming	134
+鹰眼铭文	ying yan ming wen	38
+原初之力	yuan chu zhi li	57
+原初之流主角	yuan chu zhi liu zhu jue	109
+元流感应	yuan liu gan ying	119
+元流之环	yuan liu zhi huan	129
+元流之子	yuan liu zhi zi	125
+绽放刀锋	zhan fang dao feng	73
+朝闻道任务	zhao wen dao ren wu	121
+蛰雷铭文	zhe lei ming wen	32
+助推跳跃	zhu tui tiao yue	68
+逐星身法	zhu xing shen fa	91
+追魔灵箭	zhui mo ling jian	83
+灼烈流相	zhuo lie liu xiang	141

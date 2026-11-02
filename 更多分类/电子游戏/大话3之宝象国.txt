@@ -1,0 +1,73 @@
+# 词库名称: 大话3之宝象国
+# 词库分类: 网游
+# 词库描述: 宝象国
+# 词条样例: 宝象国野外、百花戏月镯碎片之阳、百花戏月镯碎片之和、百花戏月镯碎片之天、百花戏月镯碎片之人
+# 解析词数: 66
+# 解析异常: 0
+
+巴卢	ba lu	34
+巴图	ba tu	33
+巴扎嘿	ba zha hei	32
+百草沁心	bai cao qin xin	37
+百花戏月坎镯	bai hua xi yue kan zhuo	47
+百花戏月坤镯	bai hua xi yue kun zhuo	48
+百花戏月离镯	bai hua xi yue li zhuo	46
+百花戏月乾镯	bai hua xi yue qian zhuo	49
+百花戏月震镯	bai hua xi yue zhen zhuo	45
+百花戏月镯碎片之地	bai hua xi yue zhuo sui pian zhi di	51
+百花戏月镯碎片之和	bai hua xi yue zhuo sui pian zhi he	55
+百花戏月镯碎片之清	bai hua xi yue zhuo sui pian zhi qing	54
+百花戏月镯碎片之人	bai hua xi yue zhuo sui pian zhi ren	50
+百花戏月镯碎片之天	bai hua xi yue zhuo sui pian zhi tian	52
+百花戏月镯碎片之阳	bai hua xi yue zhuo sui pian zhi yang	56
+百花戏月镯碎片之阴	bai hua xi yue zhuo sui pian zhi yin	57
+百花戏月镯碎片之斋	bai hua xi yue zhuo sui pian zhi zhai	53
+百花羞	bai hua xiu	65
+百花羞月	bai hua xiu yue	15
+白龙马	bai long ma	31
+百脉疏通	bai mai shu tong	35
+白犀灵御	bai xi ling yu	38
+宝象丹	bao xiang dan	7
+宝象道士	bao xiang dao shi	62
+宝象队长	bao xiang dui zhang	61
+宝象国	bao xiang guo	1
+宝象国王	bao xiang guo wang	30
+宝象国卫兵	bao xiang guo wei bing	29
+宝象国野外	bao xiang guo ye wai	64
+宝象灵丹	bao xiang ling dan	6
+宝象士兵	bao xiang shi bing	63
+宝象侍卫	bao xiang shi wei	60
+波月洞	bo yue dong	59
+苍穹月	cang qiong yue	44
+赤琉金	chi liu jin	42
+第二个门神	di er ge men shen	27
+第一个门神	di yi ge men shen	28
+恶虎	e hu	26
+驸马爷	fu ma ye	18
+甘露还灵	gan lu hai ling	36
+还神果	hai shen guo	10
+化伤丸	hua shang wan	2
+化外迷香	hua wai mi xiang	13
+化外香	hua wai xiang	12
+黄袍分身	huang pao fen shen	58
+黄袍怪	huang pao guai	66
+极目水	ji mu shui	3
+金转盘	jin zhuan pan	25
+空似水	kong si shui	43
+魁木郎	kui mu lang	40
+拉加普	la jia pu	24
+刘巧手	liu qiao shou	23
+木转盘	mu zhuan pan	22
+奇方异草	qi fang yi cao	9
+青冥妖	qing ming yao	41
+清心露	qing xin lu	14
+铁转盘	tie zhuan pan	21
+外交使者	wai jiao shi zhe	20
+西域秘药	xi yu mi yao	5
+西域药	xi yu yao	4
+心情天使	xin qing tian shi	16
+心情小捣蛋	xin qing xiao dao dan	17
+行气散	xing qi san	11
+阎王敌	yan wang di	19
+异方草	yi fang cao	8
+云罗护体	yun luo hu ti	39

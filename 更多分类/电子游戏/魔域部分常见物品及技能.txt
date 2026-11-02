@@ -1,0 +1,97 @@
+# 词库名称: 魔域部分常见物品及技能
+# 词库分类: 网游
+# 词库描述: 包含魔域部分常见物品及所有技能,错了别怪我哈哈~~~
+# 词条样例: 魔魂晶石、幻魔晶石、魔魂之心、奇迹之龙礼包、月光宝盒
+# 解析词数: 90
+# 解析异常: 0
+
+暗影突袭	an ying tu xi	16
+暗影诅咒	an ying zu zhou	8
+爆雷术	bao lei shu	18
+爆炎斩	bao yan zhan	34
+传送卷轴	chuan song juan zhou	61
+电击术	dian ji shu	21
+电浆药水	dian jiang yao shui	75
+飞天连斩	fei tian lian zhan	70
+飞天斩	fei tian zhan	71
+风斩	feng zhan	40
+风珠	feng zhu	31
+富贵倾城财神包	fu gui qing cheng cai shen bao	42
+高级月赛奖励包	gao ji yue sai jiang li bao	77
+光辉光环	guang hui guang huan	29
+光芒之刃	guang mang zhi ren	9
+豪华富贵包	hao hua fu gui bao	50
+幻化衰衰草	huan hua shuai shuai cao	55
+幻化幸运草	huan hua xing yun cao	54
+幻魔晶石	huan mo jing shi	88
+幻魔之心	huan mo zhi xin	83
+幻兽鉴定卷轴	huan shou jian ding juan zhou	52
+幻兽锁	huan shou suo	41
+幻舞翔空	huan wu xiang kong	13
+幻想之光礼包	huan xiang zhi guang li bao	57
+幻影诅咒暗	huan ying zu zhou an	10
+回城卷	hui cheng juan	74
+火球术	huo qiu shu	26
+火旋风	huo xuan feng	22
+记忆之眼	ji yi zhi yan	47
+剑气斩	jian qi zhan	36
+经验球幻想礼包	jing yan qiu huan xiang li bao	82
+经验球奇迹礼包	jing yan qiu qi ji li bao	81
+经验球阳光礼包	jing yan qiu yang guang li bao	80
+经验值球	jing yan zhi qiu	69
+雷霆万钧	lei ting wan jun	24
+炼狱使者	lian yu shi zhe	12
+灵魂净化	ling hun jing hua	28
+灵魂晶石	ling hun jing shi	65
+灵魂王	ling hun wang	84
+六连斩	liu lian zhan	32
+秘药师的星化剂	mi yao shi de xing hua ji	48
+魔幻灵魂包	mo huan ling hun bao	46
+魔魂晶石	mo hun jing shi	89
+魔魂之心	mo hun zhi xin	85
+魔力源泉礼包	mo li yuan quan li bao	53
+霹雳弹	pi li dan	30
+霹雳火	pi li huo	23
+破空斩	po kong zhan	14
+奇迹之龙礼包	qi ji zhi long li bao	78
+奇迹之怒礼包	qi ji zhi nu li bao	76
+奇异果	qi yi guo	56
+潜行	qian xing	25
+强效治疗药水	qiang xiao zhi liao yao shui	44
+伤害平分	shang hai ping fen	20
+伤害转移	shang hai zhuan yi	17
+摄魂术	she hun shu	67
+神罚	shen fa	11
+神圣复苏	shen sheng fu su	1
+神之祝福	shen zhi zhu fu	63
+生命祈祷	sheng ming qi dao	7
+圣兽魔晶	sheng shou mo jing	64
+圣战药水	sheng zhan yao shui	86
+师徒情深	shi tu qing shen	49
+双倍经验药水	shuang bei jing yan yao shui	62
+四连斩	si lian zhan	35
+死神裁决	si shen cai jue	2
+死亡旋舞	si wang xuan wu	15
+速效治疗药水	su xiao zhi liao yao shui	45
+随机卷	sui ji juan	90
+特制经验球	te zhi jing yan qiu	68
+特制经验球礼包	te zhi jing yan qiu li bao	79
+辛德瑞拉的眼泪	xin de rui la de yan lei	59
+星魔剑	xing mo jian	33
+虚弱诅咒	xu ruo zu zhou	4
+旋风斩	xuan feng zhan	38
+银行查询卷轴	yin hang cha xun juan zhou	51
+隐身	yin shen	66
+引诱	yin you	37
+诱捕陷阱	you bu xian jing	27
+幽冥鬼火	you ming gui huo	19
+元素紊乱	yuan su wen luan	5
+月光宝盒	yue guang bao he	73
+月光宝盒增强版	yue guang bao he zeng qiang ban	72
+斩魂	zhan hun	39
+战神圣水	zhan shen sheng shui	87
+召唤卷轴	zhao huan juan zhou	60
+治疗药水	zhi liao yao shui	43
+重力束缚	zhong li shu fu	6
+装备鉴定卷轴	zhuang bei jian ding juan zhou	58
+座骑禁锢	zuo qi jin gu	3

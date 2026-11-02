@@ -1,0 +1,97 @@
+# 词库名称: 原神书籍大全
+# 词库分类: 角色扮演
+# 词库描述: 至月之六
+# 词条样例: 朔风集、无头的科奎塔奥、松伽塔的初阵、稻妻秘见录、隐玉之泉、哈南帕查记事
+# 解析词数: 90
+# 解析异常: 0
+
+拜托了我的狐仙宫司	bai tuo le wo de hu xian gong si	51
+白夜国馆藏	bai ye guo guan cang	44
+白之公主与六侏儒	bai zhi gong zhu yu liu zhu ru	3
+北境秘史	bei jing mi shi	68
+边乡夜语	bian xiang ye yu	88
+残破的笔记	can po de bi ji	31
+苍星妖灵史略	cang xing yao ling shi lue	89
+沉秋拾剑录	chen qiu shi jian lu	50
+大盗雷德米勒传奇	da dao lei de mi le chuan qi	86
+稻妻秘见录	dao qi mi jian lu	79
+帝君尘游记	di jun chen you ji	30
+东王史辩	dong wang shi bian	41
+阿赫玛尔的故事	e he ma er de gu shi	57
+菲谢尔皇女夜谭	fei xie er huang nv ye tan	48
+枫丹动物寓言集	feng dan dong wu yu yan ji	59
+风勇气和翅膀	feng yong qi he chi bang	12
+浮浪记	fu lang ji	27
+浮槃歌卷	fu pan ge juan	53
+古老的考察日志	gu lao de kao cha ri zhi	34
+怪盗与名侦探虹彩胸针之谜	guai dao yu ming zhen tan hong cai xiong zhen zhi mi	38
+鬼武道	gui wu dao	43
+哈玛瓦兰战记	ha ma wa lan zhan ji	46
+哈南帕查记事	ha nan pa cha ji shi	74
+海螺的回响	hai luo de hui xiang	85
+鹮巷物语	huan xiang wu yu	49
+荒山孤剑录	huang shan gu jian lu	25
+火山大王与缝影针	huo shan da wang yu feng ying zhen	70
+玑衡经	ji heng jing	9
+交涉的艺术	jiao she de yi shu	61
+狡诈的康波雷	jiao zha de kang bo lei	82
+绝云记闻	jue yun ji wen	11
+奎伊露和乌库库的故事	kui yi lu he wu ku ku de gu shi	71
+昆图尔的故事	kun tu er de gu shi	75
+兰吉努伊之底	lan ji nu yi zhi di	83
+雷穆利亚衰亡史	lei mu li ya shuai wang shi	60
+璃月风土志	li yue feng tu zhi	19
+连心珠	lian xin zhu	35
+两个铳枪手	liang ge chong qiang shou	66
+林间风	lin jian feng	4
+林间风故事拔萃节选	lin jian feng gu shi ba cui jie xuan	6
+灵光颂	ling guang song	54
+灵濛山夜话	ling meng shan ye hua	77
+旅时者	lv shi zhe	65
+玛阿威与幻写灵	ma a wei yu huan xie ling	72
+猫咪事务所	mao mi shi wu suo	69
+冒险家罗尔德的日志	mao xian jia luo er de de ri zhi	23
+蒙德高塔	meng de gao ta	5
+裴伦埃里	pei lun ai li	67
+蒲公英海的狐狸	pu gong ying hai de hu li	21
+骑士团指导手册第五版	qi shi tuan zhi dao shou ce di wu ban	32
+千夜故事集	qian ye gu shi ji	37
+清泉之心	qing quan zhi xin	24
+秋暮之火	qiu mu zhi huo	78
+丘丘人诗歌选	qiu qiu ren shi ge xuan	15
+丘丘人习俗考察	qiu qiu ren xi su kao cha	16
+丘丘语诗歌试作	qiu qiu yu shi ge shi zuo	58
+犬又二分之一	quan you er fen zhi yi	26
+珊瑚宫记	shan hu gong ji	39
+珊瑚宫民间信仰初勘	shan hu gong min jian xin yang chu kan	40
+山与海之书	shan yu hai zhi shu	33
+少女薇拉的忧郁	shao nv wei la de you yu	7
+谁人的日志	shei ren de ri zhi	20
+神霄折戟录	shen xiao zhe ji lu	14
+侍从骑士之歌	shi cong qi shi zhi ge	8
+石书辑录	shi shu ji lu	10
+石素人	shi su ren	80
+朔风集	shuo feng ji	90
+松伽塔的初阵	song jia ta de chu zhen	81
+碎梦奇珍	sui meng qi zhen	13
+提瓦特游览指南	ti wa te you lan zhi nan	17
+褪色古堡的崩塌	tui shai gu bao de beng ta	63
+亡国的美奈姬	wang guo de mei nai ji	47
+温妮莎传奇	wen ni sha chuan qi	2
+巫女曚云小传	wu nv meng yun xiao zhuan	42
+无头的科奎塔奥	wu tou de ke kui ta ao	84
+希鲁伊与希琳的故事	xi lu yi yu xi lin de gu shi	55
+侠客记	xia ke ji	18
+遐叶论经	xia ye lun jing	56
+小魔女与不熄灭的火	xiao mo nv yu bu xi mie de huo	73
+新六狐传	xin liu hu chuan	36
+雪翅雁童话集	xue chi yan tong hua ji	64
+野猪公主	ye zhu gong zhu	22
+伊黎耶之歌	yi li ye zhi ge	62
+隐玉之泉	yin yu zhi quan	76
+与神性同行序言	yu shen xing tong hang xu yan	1
+珍说澄研真影打	zhen shuo cheng yan zhen ying da	45
+终北祷歌集	zhong bei dao ge ji	87
+竹林月夜	zhu lin yue ye	28
+转生成为雷电将军然后天下无敌	zhuan sheng cheng wei lei dian jiang jun ran hou tian xia wu di	52
+醉客轶事	zui ke yi shi	29

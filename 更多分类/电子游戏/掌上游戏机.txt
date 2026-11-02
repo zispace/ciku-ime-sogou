@@ -1,0 +1,101 @@
+# 词库名称: 掌上游戏机
+# 词库分类: 单机
+# 词库描述: 关于掌上游戏机（psp，nds等）和著名掌上游戏（怪物猎人等）的大量名词
+# 词条样例: 复位、烧录器、索尼、世佳、桌面
+# 解析词数: 94
+# 解析异常: 0
+
+霸龙	ba long	52
+白速龙	bai su long	62
+板砖机	ban zhuan ji	83
+崩龙	beng long	53
+彩屏	cai ping	89
+超级玛丽	chao ji ma li	73
+臭臭泥	chou chou ni	33
+触摸笔	chu mo bi	91
+触摸屏	chu mo ping	90
+村长	cun zhang	55
+大岩蛇	da yan she	34
+电子游戏机	dian zi you xi ji	9
+动森	dong sen	64
+动物之森	dong wu zhi sen	65
+翻新机	fan xin ji	12
+浮丘龙	fu qiu long	58
+复位	fu wei	87
+耿鬼	geng gui	31
+怪物猎人	guai wu lie ren	76
+归斯	gui si	29
+鬼斯通	gui si tong	30
+黑白砖	hei bai zhuan	82
+黑龙	hei long	51
+轰龙	hong long	56
+红速龙	hong su long	61
+后缀	hou zhui	79
+胡第	hu di	28
+黄速龙	huang su long	59
+火枪英雄	huo qiang ying xiong	41
+记忆棒	ji yi bang	93
+井深大	jing shen da	5
+凯龙	kai long	57
+口袋红	kou dai hong	22
+口袋红宝石	kou dai hong bao shi	17
+口袋黄	kou dai huang	23
+口袋火红	kou dai huo hong	15
+口袋金	kou dai jin	20
+口袋蓝	kou dai lan	21
+口袋蓝宝石	kou dai lan bao shi	18
+口袋绿宝石	kou dai lv bao shi	16
+口袋水晶	kou dai shui jing	24
+口袋妖怪	kou dai yao guai	40
+口袋叶绿	kou dai ye lv	14
+口袋银	kou dai yin	19
+口袋珍珠	kou dai zhen zhu	25
+口袋钻石	kou dai zuan shi	26
+库巴	ku ba	72
+蓝速龙	lan su long	60
+老山龙	lao shan long	50
+老山蟹	lao shan xie	49
+雷丘	lei qiu	32
+镰蟹	lian xie	48
+镰蟹王	lian xie wang	47
+路易	lu yi	71
+马车	ma che	66
+马里奥	ma li ao	69
+马里奥赛车	ma li ao sai che	63
+妙蛙种子	miao wa zhong zi	38
+蘑菇奥	mo gu ao	70
+摸摸瓦里奥	mo mo wa li ao	8
+皮卡丘	pi ka qiu	39
+任天堂	ren tian tang	85
+荣誉勋章	rong yu xun zhang	1
+塞尔达传说	sai er da chuan shuo	3
+沙瓦郎	sha wa lang	37
+山脊赛车	shan ji sai che	74
+烧录卡	shao lu ka	94
+烧录器	shao lu qi	86
+神奇电池	shen qi dian chi	88
+盛田昭夫	sheng tian zhao fu	4
+世佳	shi jia	81
+双蛋瓦斯	shuang dan wa si	36
+索尼	suo ni	84
+桃毛兽	tao mao shou	44
+桃毛兽王	tao mao shou wang	43
+贴膜	tie mo	80
+图鉴	tu jian	78
+瓦里奥	wa li ao	68
+瓦斯弹	wa si dan	35
+乌龟壳	wu gui ke	67
+雪狮子	xue shi zi	46
+雪狮子王	xue shi zi wang	45
+迅龙	xun long	54
+岩田聪	yan tian cong	6
+移植	yi zhi	13
+勇吉拉	yong ji la	27
+游戏展	you xi zhan	7
+战神	zhan shen	75
+掌机迷	zhang ji mi	10
+掌机王	zhang ji wang	11
+主题	zhu ti	92
+桌面	zhuo mian	77
+祖龙	zu long	42
+最终幻想	zui zhong huan xiang	2

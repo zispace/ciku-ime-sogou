@@ -1,0 +1,119 @@
+# 词库名称: 笨笨水
+# 词库分类: 网游
+# 词库描述: 问道游戏的昵称
+# 词条样例: 攻城、兔子卡、野狗卡、桃精卡、海龟卡
+# 解析词数: 112
+# 解析异常: 0
+
+暗伤	an shang	15
+白衣仙子卡	bai yi xian zi ka	63
+白猿卡	bai yuan ka	96
+白豬	bai zhu	110
+宝宝双	bao bao shuang	24
+宝箱	bao xiang	112
+蝙蝠卡	bian fu ka	94
+冰晶龙鳞兽卡	bing jing long lin shou ka	49
+冰龙卡	bing long ka	86
+超归	chao gui	46
+超黑	chao hei	27
+吃三倍	chi san bei	38
+吃双	chi shuang	39
+除暴	chu bao	8
+除妖	chu yao	9
+地裂兽卡	di lie shou ka	85
+电精卡	dian jing ka	74
+多多	duo duo	106
+飞机	fei ji	26
+粉衣仙子卡	fen yi xian zi ka	75
+风怪卡	feng guai ka	70
+伏魔	fu mo	10
+攻城	gong cheng	109
+鼓浪屿	gu lang yu	1
+鬼火萤卡	gui huo ying ka	91
+归元	gui yuan	44
+桂圆	gui yuan	45
+海龟卡	hai gui ka	95
+寒冰怪卡	han bing guai ka	54
+和尚卡	he shang ka	82
+虹妖卡	hong yao ka	68
+红衣仙子卡	hong yi xian zi ka	69
+猴子卡	hou zi ka	102
+狐狸卡	hu li ka	100
+花妖卡	hua yao ka	89
+黄龙卡	huang long ka	79
+黄衣仙子卡	huang yi xian zi ka	71
+火光鼠卡	huo guang shu ka	7
+火套	huo tao	19
+火鸦卡	huo ya ka	78
+火眼	huo yan	43
+极品	ji pin	37
+僵尸卡	jiang shi ka	92
+金翅鹫卡	jin chi jiu ka	48
+金套	jin tao	20
+金头陀卡	jin tou tuo ka	83
+竞拍	jing pai	107
+精铁	jing tie	33
+巨蜥卡	ju xi ka	81
+开服	kai fu	3
+开服时间	kai fu shi jian	2
+骷髅战将卡	ku lou zhan jiang ka	60
+蓝毛巨兽卡	lan mao ju shou ka	59
+蓝衣仙子卡	lan yi xian zi ka	65
+老虎卡	lao hu ka	93
+老鼠卡	lao shu ka	6
+老土	lao tu	22
+雷怪卡	lei guai ka	62
+炼魔卡	lian mo ka	55
+麟木	lin mu	32
+柳鬼卡	liu gui ka	97
+蜜蜂	mi feng	25
+木板	mu ban	29
+木材	mu cai	28
+木套	mu tao	18
+木头	mu tou	13
+拿三倍	na san bei	40
+拿双	na shuang	41
+女娃	nv wa	111
+青龙卡	qing long ka	84
+青蛙卡	qing wa ka	105
+青衣仙子卡	qing yi xian zi ka	73
+屈魂卡	qu hun ka	77
+三倍	san bei	42
+三头巨犬卡	san tou ju quan ka	57
+山猫卡	shan mao ka	101
+神木	shen mu	23
+石板	shi ban	30
+石料	shi liao	31
+石魔卡	shi mo ka	80
+石牛妖卡	shi niu yao ka	61
+嗜血巨人卡	shi xue ju ren ka	56
+守城	shou cheng	108
+刷星	shua xing	4
+水套	shui tao	17
+水铜	shui tong	34
+松鼠卡	song shu ka	104
+螳螂怪卡	tang lang guai ka	58
+桃精卡	tao jing ka	98
+土德	tu de	21
+土套	tu tao	16
+兔子卡	tu zi ka	103
+乌龙卡	wu long ka	90
+虾兵卡	xia bing ka	51
+虾子卡	xia zi ka	50
+小鸟卡	xiao niao ka	47
+蟹将卡	xie jiang ka	53
+蟹子卡	xie zi ka	52
+修山	xiu shan	12
+修行	xiu xing	11
+玄石	xuan shi	35
+雪女卡	xue nv ka	66
+炎龙卡	yan long ka	88
+炎石	yan shi	36
+妖石	yao shi	14
+野狗卡	ye gou ka	99
+鱼人卡	yu ren ka	87
+雨兽卡	yu shou ka	72
+怨鬼卡	yuan gui ka	76
+云兽卡	yun shou ka	64
+紫燕卡	zi yan ka	5
+紫衣仙子卡	zi yi xian zi ka	67

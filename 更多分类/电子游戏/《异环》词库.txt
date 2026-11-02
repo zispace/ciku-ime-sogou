@@ -1,0 +1,84 @@
+# 词库名称: 《异环》词库
+# 词库分类: 角色扮演
+# 词库描述: 《异环》游戏词库
+# 词条样例: 阿德勒、埃德嘉、娜娜莉、弧盘、银河暂留、海特洛的安宁
+# 解析词数: 77
+# 解析异常: 0
+
+阿德勒	a de le	75
+埃德嘉	ai de jia	73
+白藏	bai cang	68
+斑蝶	ban die	2
+薄荷	bo he	74
+不可自拔	bu ke zi ba	27
+不屈之绵	bu qu zhi mian	43
+层级增生	ceng ji zeng sheng	22
+茶花会	cha hua hui	51
+长明灯	chang ming deng	11
+赤门	chi men	20
+达芙蒂尔	da fu di er	69
+法帝娅	fa di ya	71
+福荫木	fu yin mu	26
+该死的邂逅	gai si de xie hou	29
+挂你在心口难开	gua ni zai xin kou nan kai	30
+光波眩晕迷走狂欢	guang bo xuan yun mi zou kuang huan	31
+鬼郎丸	gui lang wan	4
+过期请柬	guo qi qing jian	19
+哈索尔	ha suo er	70
+海囚	hai qiu	5
+海特洛的安宁	hai te luo de an ning	59
+海月	hai yue	76
+好狗狗走四方	hao gou gou zou si fang	36
+好客屋	hao ke wu	18
+黑之书	hei zhi shu	17
+弧盘	hu pan	65
+极速之绵	ji su zhi mian	44
+极漩	ji xuan	24
+颊囊	jia nang	9
+鲸之歌	jing zhi ge	52
+九原	jiu yuan	72
+开始净空	kai shi jing kong	32
+来玩鸭	lai wan ya	3
+良药苦口	liang yao ku kou	33
+灵感大逃杀	ling gan da tao sha	41
+灵敏之绵	ling min zhi mian	60
+玛门	ma men	1
+没关的水龙头	mei guan de shui long tou	21
+面具下的泪	mian ju xia de lei	37
+娜娜莉	na na li	66
+你看到	ni kan dao	16
+扭曲之城的呼唤	niu qu zhi cheng de hu huan	49
+欧拉欧拉	ou la ou la	57
+裴廓德	pei kuo de	15
+起潮洄天	qi chao hui tian	23
+漆黑青春妄想	qi hei qing chun wang xiang	45
+千金难买你开心	qian jin nan mai ni kai xin	53
+倾世之雨	qing shi zhi yu	56
+驱动块	qu dong kuai	28
+扫晴娘	sao qing niang	7
+闪耀的每一天	shan yao de mei yi tian	34
+时间大盗	shi jian da dao	42
+思考喵	si kao miao	61
+随心泥	sui xin ni	14
+塔吉多	ta ji duo	10
+通行正义	tong xing zheng yi	25
+无画框	wu hua kuang	13
+无首铁驭	wu shou tie yu	8
+勿忘伞	wu wang san	50
+无畏之绵	wu wei zhi mian	38
+现实避难所	xian shi bi nan suo	46
+小吱	xiao zhi	67
+行进于时间之外	xing jin yu shi jian zhi wai	54
+凶猛之绵	xiong meng zhi mian	62
+休息日	xiu xi ri	39
+焰魂狂飙	yan hun kuang biao	47
+异环	yi huan	77
+音霸魔王	yin ba mo wang	12
+引爆全场	yin bao quan chang	55
+银河暂留	yin he zan liu	64
+永恒圆舞曲	yong heng yuan wu qu	63
+囿巢鸟	you chao niao	6
+预备备	yu bei bei	40
+愚者种春	yu zhe zhong chun	58
+终有时	zhong you shi	35
+最后一朵玫瑰	zui hou yi duo mei gui	48

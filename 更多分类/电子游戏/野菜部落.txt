@@ -1,0 +1,75 @@
+# 词库名称: 野菜部落
+# 词库分类: 网游
+# 词库描述: 野菜部落的游戏词汇
+# 词条样例: 魔法球、七星堂、大魔王、洋葱空雅、大蒜空雅、豆腐空雅
+# 解析词数: 68
+# 解析异常: 0
+
+百合地毯	bai he di tan	13
+宝石公园	bao shi gong yuan	53
+变身术	bian shen shu	34
+草莓	cao mei	36
+翅膀	chi bang	40
+传说中的矿山	chuan shuo zhong di kuang shan	17
+村民的牛拉车	cun min de niu la che	31
+村庄的礼拜堂	cun zhuang de li bai tang	24
+大波斯菊耳环	da bo si ju er huan	12
+大葱空雅	da cong kong ya	7
+大魔王	da mo wang	60
+大蒜空雅	da suan kong ya	56
+大头菜空雅	da tou cai kong ya	6
+蛋黄空雅	dan huang kong ya	5
+地板	di ban	18
+地牢骷髅	di lao ku lou	16
+豆腐空雅	dou fu kong ya	55
+独角兽	du jiao shou	58
+饭团空雅	fan tuan kong ya	3
+凤岳山山腰	feng yue shan shan yao	30
+挂宠	gua chong	42
+鬼屋	gui wu	48
+黑暗龙	hei an long	15
+鸡蛋空雅	ji dan kong ya	10
+技能	ji neng	46
+交换赞扬	jiao huan zan yang	44
+交任务	jiao ren wu	33
+警察署	jing cha shu	1
+空雅	kong ya	67
+空雅弹棋	kong ya tan qi	51
+辣椒空雅	la jiao kong ya	9
+练宠	lian chong	43
+露水	lu shui	38
+萝卜空雅	luo bo kong ya	8
+梅得莫夫	mei de mo fu	14
+魔法球	mo fa qiu	66
+魔王	mo wang	59
+泡菜空雅	pao cai kong ya	54
+披风	pi feng	35
+普劳尔	pu lao er	11
+七星堂	qi xing tang	61
+求组	qiu zu	41
+去春游的路上	qu chun you de lu shang	21
+去市场的路	qu shi chang de lu	22
+山间水洼	shan jian shui wa	29
+山栗子	shan li zi	37
+狩猎场	shou lie chang	64
+刷我先	shua wo xian	39
+水芹菜空雅	shui qin cai kong ya	4
+田埂滑雪场	tian geng hua xue chang	23
+挖矿	wa kuang	47
+仙桃道士	xian tao dao shi	2
+乡村水库	xiang cun shui ku	27
+逍遥异族	xiao yao yi zu	62
+秀娟家的大厅	xiu juan jia de da ting	28
+秀娟家的屋顶	xiu juan jia de wu ding	49
+雪花村庄	xue hua cun zhuang	50
+鼹鼠扫荡战	yan shu sao dang zhan	52
+洋葱空雅	yang cong kong ya	57
+养鸡场的院子	yang ji chang de yuan zi	32
+野菜蝙蝠	ye cai bian fu	63
+野菜部落	ye cai bu luo	68
+野菜部落瓜棚	ye cai bu luo gua peng	19
+野菜部落停泊处	ye cai bu luo ting bo chu	26
+野菜部落小学	ye cai bu luo xiao xue	25
+野菜部落游乐场	ye cai bu luo you le chang	20
+野菜村庄	ye cai cun zhuang	65
+赞扬指数	zan yang zhi shu	45

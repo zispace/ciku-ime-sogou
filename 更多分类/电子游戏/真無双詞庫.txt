@@ -1,0 +1,99 @@
+# 词库名称: 真無双詞庫
+# 词库分类: 三国无双
+# 词库描述: 真三国无双Online词库 详细请访问：http://bbs.wushuangol.com/showtopic-276480.shtml
+# 词条样例: 势力、飞将吕布、张郃、周瑜、孙尚香、太史慈
+# 解析词数: 92
+# 解析异常: 0
+
+宝剑	bao jian	67
+背水	bei shui	57
+不屈	bu qu	14
+叉突矛	cha tu mao	32
+长棍	chang gun	89
+长双刀	chang shuang dao	68
+穿刃	chuan ren	21
+大斧	da fu	76
+大幅精简	da fu jing jian	53
+断戟	duan ji	42
+多节鞭	duo jie bian	87
+反攻	fan gong	12
+粉碎	fen sui	55
+凤凰	feng huang	58
+符咒	fu zhou	28
+钢躯	gang qu	56
+共鸣	gong ming	4
+钩镰刀	gou lian dao	52
+鼓舞	gu wu	66
+鬼迫	gui po	7
+弧刀	hu dao	45
+幻影	huan ying	59
+幻杖	huan zhang	70
+积刃剑	ji ren jian	47
+甲刀	jia dao	81
+加速	jia su	10
+尖剑	jian jian	34
+坚牢	jian lao	18
+将剑	jiang jian	51
+结界	jie jie	6
+巨剑	ju jian	27
+孔雀	kong que	60
+狼牙棒	lang ya bang	24
+缭乱	liao luan	61
+麟角刀	lin jiao dao	25
+乱舞	luan wu	63
+蛮拳	man quan	72
+灭杀	mie sha	3
+盘刀	pan dao	35
+朴刀	po dao	84
+破竹	po zhu	62
+三尖枪	san jian qiang	33
+蛇剑	she jian	23
+神锤	shen chui	65
+神力	shen li	19
+神速	shen su	64
+守护	shou hu	16
+双鞭	shuang bian	74
+双锤	shuang chui	86
+双戟	shuang ji	78
+双剑	shuang jian	90
+双节棍	shuang jie gun	69
+双刃剑	shuang ren jian	48
+碎棒	sui bang	73
+碎棍	sui gun	77
+桃扇	tao shan	41
+天运	tian yun	11
+铁壁	tie bi	8
+铁鞭	tie bian	79
+铁笛	tie di	49
+铁钩	tie gou	83
+铁戟	tie ji	31
+铁剑	tie jian	91
+铁矛	tie mao	38
+铁枪	tie qiang	39
+投弧刃	tou hu ren	29
+威风	wei feng	13
+武将属性	wu jiang shu xing	2
+细剑	xi jian	26
+吸收	xi shou	15
+夏侯惇流通攻击	xia hou dun liu tong gong ji	1
+夏圈	xia quan	46
+献身	xian shen	9
+旋棍	xuan gun	44
+迅雷	xun lei	5
+牙壁	ya bi	50
+牙剑	ya jian	43
+燕扇	yan shan	71
+偃月刀	yan yue dao	75
+妖杖	yao zhang	30
+抑制	yi zhi	17
+樱扇	ying shan	82
+狱刀	yu dao	85
+羽扇	yu shan	40
+战斧	zhan fu	80
+战戈	zhan ge	36
+斩马刀	zhan ma dao	37
+战盘	zhan pan	88
+镇身	zhen shen	54
+直枪	zhi qiang	92
+终极	zhong ji	20
+重手甲	zhong shou jia	22

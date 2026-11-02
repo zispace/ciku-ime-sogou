@@ -1,0 +1,104 @@
+# 词库名称: 洛奇词库
+# 词库分类: 网游
+# 词库描述: 洛奇
+# 词条样例: 杜加徳走廊、迪尔科内尔、赛尔地下城、艾明马恰
+# 解析词数: 97
+# 解析异常: 0
+
+阿布内尔封印石	a bu nei er feng yin shi	9
+艾明马恰	ai ming ma qia	96
+奥斯纳赛	ao si na sai	6
+巴勒斯	ba le si	61
+巴伦斯亚	ba lun si ya	65
+巴伦斯亚绚丽十字	ba lun si ya xuan li shi zi	69
+班格	ban ge	93
+班拓伊	ban tuo yi	55
+班拓伊沼泽	ban tuo yi zhao ze	54
+冲撞	chong zhuang	40
+德斯汀	de si ting	64
+德斯汀银武士	de si ting yin wu shi	68
+迪村	di cun	94
+迪尔科内尔	di er ke nei er	95
+迪尔纳诺	di er na nuo	86
+杜加德	du jia de	91
+杜加德居住地	du jia de ju zhu di	88
+杜加徳走廊	du jia de zou lang	92
+敦巴伦	dun ba lun	97
+鄂鲁克	e lu ke	52
+鄂鲁克瀑布	e lu ke pu bu	23
+伐木场	fa mu chang	7
+菲奥纳	fei ao na	77
+菲奥纳地下城	fei ao na di xia cheng	76
+菲利亚	fei li ya	60
+盖尔茨	gai er ci	90
+盖尔茨平原	gai er ci ping yuan	4
+固染	gu ran	37
+赫尔巴丛林	he er ba cong lin	42
+金属染	jin shu ran	36
+卡鲁	ka lu	70
+卡鲁森林	ka lu sen lin	19
+卡鲁森林遗迹	ka lu sen lin yi ji	14
+卡皮	ka pi	62
+卡皮峡谷	ka pi xia gu	17
+凯安	kai an	66
+凯安港口	kai an gang kou	1
+凯利达湖	kai li da hu	28
+凯利达营地	kai li da ying di	34
+克拉港口	ke la gang kou	12
+克丽尔	ke li er	73
+克奈沙巴拿	ke nai sha ba na	43
+库拉	ku la	57
+拉比	la bi	81
+拉比地下城	la bi di xia cheng	80
+拉斯帕火山	la si pa huo shan	29
+拉泰尔	la tai er	47
+拉泰尔山脉	la tai er shan mai	24
+莱茵亚特	lai yin ya te	3
+涞尤斯江	lai you si jiang	51
+乐巴	le ba	56
+雷内斯	lei nei si	31
+硫磺石巨人	liu huang shi ju ren	32
+鲁菲斯沙漠	lu fei si sha mo	44
+鲁纳依山谷	lu na yi shan gu	50
+鲁特拉江	lu te la jiang	58
+伦达	lun da	74
+伦迦	lun jia	72
+伦迦沙漠	lun jia sha mo	21
+伦迦沙漠遗迹	lun jia sha mo yi ji	20
+玛斯	ma si	79
+玛斯地下城	ma si di xia cheng	78
+迈兹	mai zi	71
+迈兹平原	mai zi ping yuan	16
+迈兹平原遗迹	mai zi ping yuan yi ji	15
+魔法盾	mo fa dun	33
+莫兰芭走廊	mo lan ba zou lang	2
+穆游	mu you	63
+穆游沙漠	mu you sha mo	18
+内儿斯高原	nei er si gao yuan	45
+诺贝思	nuo bei si	59
+诺贝思山脉	nuo bei si shan mai	13
+佩拉火山	pei la huo shan	30
+皮长	pi chang	39
+皮卡	pi ka	75
+普染	pu ran	38
+赛尔	sai er	83
+赛尔地下城	sai er di xia cheng	82
+塞拉	sai la	48
+赛拉海岸	sai la hai an	27
+神之刃	shen zhi ren	67
+斯里比封印石	si li bi feng yin shi	8
+丝伊特江	si yi te jiang	53
+索埃里	suo ai li	46
+索里埃	suo li ai	25
+希德勒雪原	xi de le xue yuan	11
+仙魔	xian mo	89
+仙魔居住地	xian mo ju zhu di	87
+仙魔平原	xian mo ping yuan	5
+辛巴	xin ba	49
+辛巴森林	xin ba sen lin	26
+雁翎	yan ling	41
+耶兰斯峡谷	ye lan si xia gu	22
+伊比	yi bi	85
+伊比地下城	yi bi di xia cheng	84
+佑拉森林	you la sen lin	10
+扎尔丁	zha er ding	35

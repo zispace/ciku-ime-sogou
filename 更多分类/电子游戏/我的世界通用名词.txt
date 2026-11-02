@@ -1,0 +1,68 @@
+# 词库名称: 我的世界通用名词
+# 词库分类: 角色扮演
+# 词库描述: 关于MC粉们在论坛、QQ、贴吧方便使用
+# 词条样例: 红石、工作台、高频红石电路、木镐、钻石镐、铁砧
+# 解析词数: 61
+# 解析异常: 0
+
+白桦木台阶	bai hua mu tai jie	26
+饱食度	bao shi du	2
+材质包	cai zhi bao	7
+地狱堡垒	di yu bao lei	16
+地狱疣	di yu you	17
+凋零	diao ling	13
+恶魂之泪	e hun zhi lei	11
+发酵的蜘蛛眼	fa jiao de zhi zhu yan	15
+附魔	fu mo	52
+附魔镐	fu mo gao	41
+附魔弓	fu mo gong	42
+附魔甲	fu mo jia	37
+附魔剑	fu mo jian	43
+附魔裤子	fu mo ku zi	38
+附魔书	fu mo shu	44
+附魔台	fu mo tai	45
+附魔头盔	fu mo tou kui	40
+附魔鞋子	fu mo xie zi	39
+高频红石电路	gao pin hong shi dian lu	58
+工作台	gong zuo tai	60
+骨粉	gu fen	59
+海底神殿	hai di shen dian	48
+红石	hong shi	61
+红石火把	hong shi huo ba	50
+红石铁轨	hong shi tie gui	51
+恢复药水	hui fu yao shui	19
+火棍	huo gun	14
+击退	ji tui	36
+基岩	ji yan	1
+荆棘	jing ji	31
+精准	jing zhun	32
+剧毒药水	ju du yao shui	22
+骷髅弓箭手	ku lou gong jian shou	27
+炼药炉	lian yao lu	24
+掠夺	lue duo	35
+敏捷药水	min jie yao shui	21
+末影龙	mo ying long	9
+末影人	mo ying ren	29
+末影之地	mo ying zhi di	10
+末影之眼	mo ying zhi yan	12
+木镐	mu gao	57
+平凡的药水	ping fan de yao shui	23
+熔炉	rong lu	46
+森林神殿	sen lin shen dian	47
+沙漠神殿	sha mo shen dian	49
+伤害药水	shang hai yao shui	20
+史蒂夫	shi di fu	8
+石镐	shi gao	56
+时运	shi yun	33
+水下呼吸	shui xia hu xi	34
+锁链甲	suo lian jia	6
+锁链裤子	suo lian ku zi	4
+锁链头盔	suo lian tou kui	3
+锁链鞋子	suo lian xie zi	5
+铁镐	tie gao	55
+铁傀儡	tie kui lei	30
+铁砧	tie zhen	53
+橡树台阶	xiang shu tai jie	25
+小白	xiao bai	28
+虚弱药水	xu ruo yao shui	18
+钻石镐	zuan shi gao	54

@@ -1,0 +1,106 @@
+# 词库名称: 轩辕剑天之痕细胞词库
+# 词库分类: 单机
+# 词库描述: 单机游戏天之痕的词库，包括人名
+# 词条样例: 结界阴阳眼、陈靖仇、拓跋玉儿、撒旦之果、云妃
+# 解析词数: 99
+# 解析异常: 0
+
+巴蜀古王墓	ba shu gu wang mu	42
+苍龙盖天	cang long gai tian	15
+陈辅	chen fu	89
+陈靖仇	chen jing chou	99
+单小小	dan xiao xiao	84
+蝶灵神影	die ling shen ying	18
+洞察光环	dong cha guang huan	72
+东皇钟	dong huang zhong	13
+豆子坑	dou zi keng	38
+独孤宁珂	du gu ning ke	80
+符鬼	fu gui	88
+伏虎冲天	fu hu chong tian	17
+伏魔山暗杀宝录	fu mo shan an sha bao lu	71
+伏羲琴	fu xi qin	9
+归灵指套	gui ling zhi tao	58
+海中建木	hai zhong jian mu	54
+寒音刹	han yin sha	50
+昊天塔	hao tian ta	10
+黑龙王宫	hei long wang gong	40
+黑山镇	hei shan zhen	68
+横剑摆渡	heng jian bai du	29
+幻之商肆	huan zhi shang si	44
+黄色彗星碎片	huang se hui xing sui pian	31
+浑沌	hun dun	78
+火象金矿	huo xiang jin kuang	35
+亟电崩离	ji dian beng li	19
+姜公胆	jiang gong dan	49
+结界	jie jie	3
+结界阴阳眼	jie jie yin yang yan	86
+金象金矿	jin xiang jin kuang	37
+九气破霄	jiu qi po xiao	23
+崆峒印	kong tong yin	7
+昆仑镜	kun lun jing	6
+蓝格怪衣	lan ge guai yi	75
+蓝黑双眸	lan hei shuang mou	85
+蓝色彗星碎片	lan se hui xing sui pian	33
+浪里寻花	lang li xun hua	28
+雷电手环	lei dian shou huan	69
+炼妖壶	lian yao hu	11
+灵凤吐珠	ling feng tu zhu	21
+灵虚扇	ling xu shan	46
+卢家渡口	lu jia du kou	36
+绿色彗星碎片	lv se hui xing sui pian	32
+猛虎出关	meng hu chu guan	24
+木梼杌	mu tao wu	79
+木象金矿	mu xiang jin kuang	39
+宁珂	ning ke	81
+女娲石	nv wa shi	5
+盘古斧	pan gu fu	12
+庖丁菜刀	pao ding cai dao	59
+披云追月	pi yun zhui yue	22
+奇魄古玉	qi po gu yu	62
+七仙神针	qi xian shen zhen	56
+乾坤袋	qian kun dai	48
+乔岱娘	qiao dai niang	61
+青龙灵朱	qing long ling zhu	74
+琼花种子	qiong hua zhong zi	60
+如忆玉儿曲	ru yi yu er qu	1
+撒旦之果	sa dan zhi guo	87
+三滴材质片	san di cai zhi pian	30
+三个人的时光	san ge ren de shi guang	2
+三清符笔	san qing fu bi	57
+神剑傲州	shen jian ao zhou	26
+神农鼎	shen nong ding	8
+失却之阵	shi que zhi zhen	4
+水象金矿	shui xiang jin kuang	41
+松韵居	song yun ju	63
+苏菀	su wan	91
+苏云	su yun	92
+碎金削玉	sui jin xue yu	25
+饕餮	tao tie	77
+投币式铠甲	tou bi shi kai jia	76
+土象金矿	tu xiang jin kuang	43
+拓跋玉儿	tuo ba yu er	97
+拓跋月儿	tuo ba yue er	96
+菀夫人	wan fu ren	90
+武神魂玉	wu shen hun yu	64
+五行盘	wu xing pan	45
+仙山岛	xian shan dao	47
+萧后	xiao hou	94
+星火乾坤圈	xing huo qian kun quan	20
+星君眼	xing jun yan	53
+玄能臂环	xuan neng bi huan	65
+玄武之祈	xuan wu zhi qi	66
+轩辕剑	xuan yuan jian	14
+驯夫录	xun fu lu	51
+夜叉肩带	ye cha jian dai	67
+阴阳镜	yin yang jing	55
+银鹰掠地	yin ying lue di	27
+尉迟嫣红	yu chi yan hong	83
+宇文拓	yu wen tuo	82
+于小雪	yu xiao xue	98
+月河村	yue he cun	52
+月河洞	yue he dong	73
+云妃	yun fei	93
+张烈	zhang lie	95
+蛰魂塔	zhe hun ta	34
+朱雀火羽	zhu que huo yu	70
+追星破月	zhui xing po yue	16

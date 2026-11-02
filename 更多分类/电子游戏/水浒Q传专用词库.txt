@@ -1,0 +1,105 @@
+# 词库名称: 水浒Q传专用词库
+# 词库分类: 网游
+# 词库描述: 水浒Q传 已收录：所有1-15级材料
+# 词条样例: 铜矿石、赤丹石、竹碳纤维、长绒毛皮、珊瑚绒皮
+# 解析词数: 98
+# 解析异常: 0
+
+百里香	bai li xiang	26
+百莲金罡	bai lian jin gang	91
+碧水青茗	bi shui qing ming	19
+泊金石	bo jin shi	90
+补天石	bu tian shi	84
+长绒毛皮	chang rong mao pi	81
+晨暮麂皮	chen mu ji pi	74
+赤丹石	chi dan shi	86
+大还丹	da hai dan	14
+大雪蛤	da xue ha	47
+蛋白绒纱	dan bai rong sha	71
+蛋白石	dan bai shi	62
+丹溪地灵丸	dan xi di ling wan	15
+东菱玉	dong ling yu	54
+短绒毛皮	duan rong mao pi	82
+法兰绒皮	fa lan rong pi	75
+防御药水	fang yu yao shui	7
+蜂王蜜	feng wang mi	21
+蜂窝	feng wo	52
+橄榄石	gan lan shi	63
+高级防御药水	gao ji fang yu yao shui	1
+高级攻击药水	gao ji gong ji yao shui	2
+攻击药水	gong ji yao shui	8
+鬼枯藤	gui ku teng	44
+鬼枯藤灵丹	gui ku teng ling dan	32
+海蓝石	hai lan shi	58
+寒铁石	han tie shi	88
+黑铁石	hei tie shi	94
+琥珀	hu po	66
+还魂香	huan hun xiang	10
+回避药水	hui bi yao shui	3
+回天再造丹	hui tian zai zao dan	9
+吉光毛裘	ji guang mao qiu	70
+金创药	jin chuang yao	17
+金矿石	jin kuang shi	92
+精神药水	jing shen yao shui	5
+精铁石	jing tie shi	95
+九节菖蒲	jiu jie chang pu	45
+九炼人参丸	jiu lian ren shen wan	30
+九阴散	jiu yin san	12
+开松子皮	kai song zi pi	72
+孔雀石	kong que shi	60
+灵巧药水	ling qiao yao shui	4
+灵石仙乳	ling shi xian ru	20
+龙骨	long gu	46
+龙涎护心丹	long xian hu xin dan	27
+龙涎香	long xian xiang	39
+龙涎药散	long xian yao san	25
+龙涎玉露	long xian yu lu	22
+罗布云皮	luo bu yun pi	73
+落水毛皮	luo shui mao pi	79
+铝矿石	lv kuang shi	97
+玛瑙	ma nao	67
+毛球皮	mao qiu pi	78
+猫眼	mao yan	65
+毛毡皮	mao zhan pi	77
+秘制菖蒲丸	mi zhi chang pu wan	33
+秘制九阴散	mi zhi jiu yin san	24
+命中药水	ming zhong yao shui	6
+抛光皮	pao guang pi	76
+七彩晶石	qi cai jing shi	85
+七巧清心丹	qi qiao qing xin dan	13
+奇特的温泉水	qi te de wen quan shui	50
+千年人参	qian nian ren shen	42
+三花神佑丹	san hua shen you dan	16
+珊瑚绒皮	shan hu rong pi	80
+舍利仙丹	she li xian dan	31
+舍利子	she li zi	43
+麝香	she xiang	51
+神曲散	shen qu san	35
+水晶	shui jing	68
+四叶苜蓿	si ye mu xu	49
+天山雪莲	tian shan xue lian	40
+天仙玉露	tian xian yu lu	18
+天元聚魂丹	tian yuan ju hun dan	36
+铁矿石	tie kuang shi	96
+铜矿石	tong kuang shi	98
+五倍子神丹	wu bei zi shen dan	34
+犀角	xi jiao	48
+仙灵葫芦	xian ling hu lu	37
+香草	xiang cao	53
+象牙石	xiang ya shi	61
+玄铁	xuan tie	89
+雪莲香散	xue lian xiang san	28
+睚眦甲	ya zi jia	69
+引魂灯	yin hun deng	11
+银矿石	yin kuang shi	93
+莹石	ying shi	64
+雨花石	yu hua shi	87
+玉髓	yu sui	56
+月光石	yue guang shi	59
+止血剂	zhi xue ji	38
+竹碳纤维	zhu tan xian wei	83
+紫竹凝露	zi zhu ning lu	41
+紫竹玉露丹	zi zhu yu lu dan	23
+紫竹玉液	zi zhu yu ye	29
+祖母绿	zu mu lv	57
+钻石	zuan shi	55

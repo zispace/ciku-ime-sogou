@@ -1,0 +1,286 @@
+# 词库名称: 原神怪物名称大全
+# 词库分类: 角色扮演
+# 词库描述: 至月之六
+# 词条样例: 蕴光凛狼、深黯魇语之主、十六倍曼陀草、深黯钓客、超重型陆巡舰
+# 解析词数: 279
+# 解析异常: 0
+
+阿佩普的绿洲守望者	a pei pu de lv zhou shou wang zhe	129
+黯色空壳	an se kong ke	93
+跋掣	ba che	164
+巴窟纳瓦	ba ku na wa	244
+巴拉奇科	ba la qi ke	192
+半永恒统辖矩阵	ban yong heng tong xia ju zhen	109
+爆弹丘丘人	bao dan qiu qiu ren	16
+爆炎树	bao yan shu	43
+北风的王狼	bei feng de wang lang	10
+冰弹丘丘人	bing dan qiu qiu ren	53
+冰盾丘丘暴徒	bing dun qiu qiu bao tu	51
+冰盾丘丘人	bing dun qiu qiu ren	52
+冰风组曲	bing feng zu qu	133
+冰箭丘丘人	bing jian qiu qiu ren	24
+冰飘浮灵	bing piao fu ling	88
+冰丘丘萨满	bing qiu qiu sa man	50
+冰深渊法师	bing shen yuan fa shi	3
+冰史莱姆	bing shi lai mu	36
+冰霜骗骗花	bing shuang pian pian hua	44
+冰萤	bing ying	54
+玻瑞亚斯之影	bo rui ya si zhi ying	275
+博士	bo shi	273
+草飘浮灵	cao piao fu ling	96
+草丘丘萨满	cao qiu qiu sa man	29
+草史莱姆	cao shi lai mu	35
+超重型陆巡舰	chao zhong xing lu xun jian	263
+掣电树	che dian shu	106
+尘世七执政	chen shi qi zhi zheng	163
+驰岚	chi lan	271
+炽热骗骗花	chi re pian pian hua	45
+赤璋巡岳府君	chi zhang xun yue fu jun	173
+冲锋丘丘人	chong feng qiu qiu ren	17
+纯水精灵	chun shui jing ling	41
+翠翎恐蕈	cui ling kong xun	107
+打手丘丘人	da shou qiu qiu ren	20
+大天使海兔	da tian shi hai tu	145
+大型狂蔓隙境原体	da xing kuang man xi jing yuan ti	149
+大型碎石隙境原体	da xing sui shi xi jing yuan ti	148
+盗宝团	dao bao tuan	30
+电气骗骗花	dian qi pian pian hua	62
+镀金旅团	du jin lv tuan	118
+焚燃	fen ran	214
+风飘浮灵	feng piao fu ling	80
+风丘丘萨满	feng qiu qiu sa man	26
+风史莱姆	feng shi lai mu	33
+风蚀沙虫	feng shi sha chong	119
+浮游草蕈兽	fu you cao xun shou	103
+浮游风蕈兽	fu you feng xun shou	115
+浮游水蕈兽	fu you shui xun shou	95
+浮玉的兽主	fu yu de shou zhu	175
+攻坚特化型机关	gong jian te hua xing ji guan	138
+公子	gong zi	47
+古岩龙蜥	gu yan long xi	58
+海捷德	hai jie de	264
+海浪中的莎孚	hai lang zhong de sha fu	189
+海乱鬼	hai luan gui	63
+海原巡回法官	hai yuan xun hui fa guan	140
+黑蛇骑士	hei she qi shi	124
+恒常机关阵列	heng chang ji guan zhen lie	69
+横蛮勇士	heng man yong shi	236
+湖畔的尼尼安涅	hu pan de ni ni an nie	146
+湖畔的维维安涅	hu pan de wei wei an nie	147
+黄金王兽	huang jin wang shou	84
+荒野狂狩士	huang ye kuang shou shi	260
+荒野幽徒	huang ye you tu	259
+辉电	hui dian	249
+火斧丘丘暴徒	huo fu qiu qiu bao tu	14
+火箭丘丘人	huo jian qiu qiu ren	23
+祸津御建鸣神命	huo jin yu jian ming shen ming	92
+火飘浮灵	huo piao fu ling	89
+火深渊法师	huo shen yuan fa shi	4
+火史莱姆	huo shi lai mu	31
+极彩的露珂菈	ji cai de lu ke la	153
+急冻树	ji dong shu	40
+嵴锋龙	ji feng long	203
+嵴锋龙武士	ji feng long wu shi	187
+机关	ji guan	157
+寄骑武士	ji qi wu shi	165
+疾迅勇士	ji xun yong shi	207
+疾叶	ji ye	196
+坚盾重甲蟹	jian dun zhong jia xie	141
+尖峰	jian feng	232
+歼灭特化型机关	jian mie te hua xing ji guan	136
+建造特化型机关	jian zao te hua xing ji guan	139
+结羽勇士	jie yu yong shi	219
+金礞	jin meng	269
+金焰绒翼龙暴君	jin yan rong yi long bao jun	188
+科西霍	ke xi huo	191
+窟岩	ku yan	194
+狂风之核	kuang feng zhi he	7
+狂蔓隙境原体	kuang man xi jing yuan ti	151
+拉斯科尔尼科夫	la si ke er ni ke fu	252
+雷弹丘丘人	lei dan qiu qiu ren	75
+雷斧丘丘暴徒	lei fu qiu qiu bao tu	73
+雷箭丘丘人	lei jian qiu qiu ren	22
+雷飘浮灵	lei piao fu ling	86
+雷丘丘萨满	lei qiu qiu sa man	65
+雷深渊法师	lei shen yuan fa shi	64
+雷史莱姆	lei shi lai mu	34
+雷音权现	lei yin quan xian	78
+雷萤	lei ying	39
+莉莱	li lai	217
+莉琉	li liu	209
+利亚姆	li ya mu	166
+雳震	li zhen	231
+猎刀鳐	lie dao yao	238
+裂空的魔龙	lie kong de mo long	9
+猎月人雷利尔	lie yue ren lei li er	262
+凛冽	lin lie	211
+凌晶	ling jing	250
+灵觉隐修的迷者	ling jue yin xiu de mi zhe	224
+灵觉勇士	ling jue yong shi	218
+流刃勇士	liu ren yong shi	206
+炉壳山鼬	lu ke shan you	226
+陆行水本真蕈	lu xing shui ben zhen xun	105
+陆行岩本真蕈	lu xing yan ben zhen xun	113
+洛蒂娅的愤怒	luo di ya de fen nu	59
+罗基	luo ji	167
+蔓结	man jie	248
+帽子水母	mao zi shui mu	237
+门扉前的弈局	men fei qian de yi ju	241
+秘源机兵	mi yuan ji bing	242
+暝视龙	ming shi long	223
+暝视龙武士	ming shi long wu shi	213
+摩诃婆苏提婆耶弗太子	mo he po su ti po ye fu tai zi	278
+魔花	mo hua	85
+魔偶剑鬼	mo ou jian gui	123
+魔像督军	mo xiang du jun	185
+魔像禁卫	mo xiang jin wei	184
+木盾丘丘暴徒	mu dun qiu qiu bao tu	1
+木盾丘丘人	mu dun qiu qiu ren	19
+幕府足轻	mu fu zu qing	178
+幕府足轻头	mu fu zu qing tou	179
+匿叶龙	ni ye long	204
+匿叶龙武士	ni ye long wu shi	199
+女士	nv shi	76
+泡泡海马	pao pao hai ma	160
+泡泡雄海马	pao pao xiong hai ma	144
+膨膨兽	peng peng shou	161
+仆人	pu ren	183
+奇怪的丘丘人	qi guai de qiu qiu ren	48
+鳍游龙	qi you long	205
+鳍游龙武士	qi you long wu shi	198
+千年珍珠骏麟	qian nian zhen zhu jun lin	156
+千岩军教头	qian yan jun jiao tou	177
+千岩军士兵	qian yan jun shi bing	176
+丘尔德里克	qiu er de li ke	279
+丘丘风行游侠	qiu qiu feng xing you xia	126
+丘丘雷兜王	qiu qiu lei dou wang	66
+丘丘人	qiu qiu ren	21
+丘丘霜铠王	qiu qiu shuang kai wang	55
+丘丘水行游侠	qiu qiu shui xing you xia	127
+丘丘岩盔王	qiu qiu yan kui wang	15
+球球章鱼	qiu qiu zhang yu	159
+熔岩辉龙像	rong yan hui long xiang	233
+熔岩游像	rong yan you xiang	197
+绒翼龙	rong yi long	220
+绒翼龙武士	rong yi long wu shi	212
+若陀龙王	ruo tuo long wang	61
+珊瑚宫众	shan hu gong zhong	180
+射手丘丘人	she shou qiu qiu ren	28
+深黯钓客	shen an diao ke	265
+深黯魇语之主	shen an yan yu zhi zhu	270
+深古秘源机龙	shen gu mi yuan ji long	240
+深海龙蜥	shen hai long xi	91
+深海龙蜥之群	shen hai long xi zhi qun	87
+神神秘秘大大丘丘	shen shen mi mi da da qiu qiu	182
+深邃摹结株	shen sui mo jie zhu	215
+深邃拟覆叶	shen sui ni fu ye	210
+伸缩风蕈兽	shen suo feng xun shou	102
+伸缩火蕈兽	shen suo huo xun shou	101
+伸缩雷蕈兽	shen suo lei xun shou	111
+伸缩岩蕈兽	shen suo yan xun shou	99
+深渊使徒	shen yuan shi tu	125
+深渊咏者	shen yuan yong zhe	90
+深罪浸礼者	shen zui jin li zhe	131
+圣骸赤鹫	sheng hai chi jiu	120
+圣骸毒蝎	sheng hai du xie	122
+圣骸飞蛇	sheng hai fei she	121
+圣骸角鳄	sheng hai jiao e	128
+圣骸牙兽	sheng hai ya shou	130
+嗜雷	shi lei	82
+十六倍曼陀草	shi liu bei man tuo cao	267
+蚀灭的源焰之主	shi mie de yuan yan zhi zhu	225
+嗜岩	shi yan	83
+实验性场力发生装置	shi yan xing chang li fa sheng zhuang zhi	155
+守望者	shou wang zhe	276
+双生妖精骑士	shuang sheng yao jing qi shi	135
+霜夜巡天灵主	shuang ye xun tian ling zhu	261
+水飘浮灵	shui piao fu ling	79
+水丘丘萨满	shui qiu qiu sa man	25
+水深渊法师	shui shen yuan fa shi	2
+水史莱姆	shui shi lai mu	32
+水形幻人	shui xing huan ren	170
+水萤	shui ying	38
+溯流	su liu	195
+碎石隙境原体	sui shi xi jing yuan ti	150
+贪食匿叶龙山王	tan shi ni ye long shan wang	193
+天使海兔	tian shi hai tu	239
+铁甲熔火帝皇	tie jia rong huo di huang	132
+铜锁	tong suo	216
+突角龙	tu jiao long	234
+突角龙武士	tu jiao long wu shi	227
+吞星之鲸	tun xing zhi jing	169
+望乡的孤狼	wang xiang de gu lang	266
+微末	wei mo	230
+无相之冰	wu xiang zhi bing	60
+无相之草	wu xiang zhi cao	116
+无相之风	wu xiang zhi feng	8
+无相之火	wu xiang zhi huo	70
+无相之雷	wu xiang zhi lei	6
+无相之水	wu xiang zhi shui	77
+无相之岩	wu xiang zhi yan	11
+西格德	xi ge de	246
+西尼阿斯	xi ni a si	186
+夏萨尼翁	xia sa ni weng	168
+辖域守护者	xia yu shou hu zhe	277
+蟹沙皇	xie sha huang	251
+玄文兽	xuan wen shou	172
+旋转冰蕈兽	xuan zhuan bing xun shou	104
+旋转火蕈兽	xuan zhuan huo xun shou	114
+旋转雷蕈兽	xuan zhuan lei xun shou	100
+雪奈茨芙娜的蝶安奈拉	xue nai ci fu na de die an nai la	171
+巡陆艇	xun lu ting	258
+压制特化型机关	ya zhi te hua xing ji guan	137
+岩盾丘丘暴徒	yan dun qiu qiu bao tu	5
+岩盾丘丘人	yan dun qiu qiu ren	18
+岩龙蜥	yan long xi	57
+岩飘浮灵	yan piao fu ling	81
+岩丘丘萨满	yan qiu qiu sa man	27
+岩史莱姆	yan shi lai mu	37
+野伏	ye fu	74
+夜魂	ye hun	229
+遗迹防卫者	yi ji fang wei zhe	71
+遗迹歼击者	yi ji jian ji zhe	67
+遗迹巨蛇	yi ji ju she	94
+遗迹猎者	yi ji lie zhe	12
+遗迹龙兽	yi ji long shou	108
+遗迹守卫	yi ji shou wei	13
+遗迹巡弋者	yi ji xun yi zhe	68
+遗迹侦察者	yi ji zhen cha zhe	72
+遗迹重机	yi ji zhong ji	49
+异色三连星	yi se san lian xing	190
+以索忒	yi suo tei	154
+一心传名刀	yi xin chuan ming dao	181
+隐山猊兽	yin shan ni shou	174
+隐者王多尔库	yin zhe wang duo er ku	134
+涌流	yong liu	268
+幼嵴锋龙	you ji feng long	208
+幼暝视龙	you ming shi long	222
+幼匿叶龙	you ni ye long	202
+幼鳍游龙	you qi you long	200
+幼绒翼龙	you rong yi long	221
+幼突角龙	you tu jiao long	235
+幼岩龙蜥	you yan long xi	42
+有翼冰本真蕈	you yi bing ben zhen xun	97
+有翼草本真蕈	you yi cao ben zhen xun	98
+愚人众	yu ren zhong	158
+愚人众特辖队	yu ren zhong te xia dui	257
+愚人众先遣队	yu ren zhong xian qian dui	46
+元能构装体	yuan neng gou zhuang ti	112
+蕴光凛狼	yun guang lin lang	272
+蕴光奇羊	yun guang qi yang	254
+蕴光刃犀	yun guang ren xi	256
+蕴光璇蛸	yun guang xuan xiao	253
+蕴光月幻蝶	yun guang yue huan die	245
+蕴光月守宫	yun guang yue shou gong	274
+战羊	zhan yang	228
+兆载永劫龙兽	zhao zai yong jie long shou	110
+正机之神	zheng ji zhi shen	117
+重甲蟹	zhong jia xie	162
+重拳出击鸭	zhong quan chu ji ya	255
+铸砂勇士	zhu sha yong shi	201
+浊水粉碎幻灵	zhuo shui fen sui huan ling	143
+浊水喷吐幻灵	zhuo shui pen tu huan ling	142
+灼烜	zhuo xuan	247
+自律超算型场力发生装置	zi lv chao suan xing chang li fa sheng zhuang zhi	152
+自律守护机关	zi lv shou hu ji guan	56
+最后的特诺奇兹托克人	zui hou de te nuo qi zi tuo ke ren	243

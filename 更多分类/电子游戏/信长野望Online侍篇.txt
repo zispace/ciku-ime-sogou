@@ -1,0 +1,214 @@
+# 词库名称: 信长野望Online 侍篇
+# 词库分类: 网游
+# 词库描述: 信长野望Online 侍，若还有词组 欢迎补充
+# 词条样例: 初击一、逃走术入门、侍之心得六、伐采甲、侍之心得四
+# 解析词数: 207
+# 解析异常: 0
+
+兵法书二	bing fa shu er	107
+兵法书一	bing fa shu yi	108
+兵贵神速	bing gui shen su	21
+不动之阵	bu dong zhi zhen	24
+不动之阵二	bu dong zhi zhen er	16
+车悬之阵	che xuan zhi zhen	109
+沉默	chen mo	114
+叱咤激励	chi zha ji li	171
+冲烈击二	chong lie ji er	151
+冲烈击三	chong lie ji san	146
+冲烈击四	chong lie ji si	105
+冲烈击一	chong lie ji yi	158
+初击二	chu ji er	163
+初击三	chu ji san	156
+初击四	chu ji si	102
+初击一	chu ji yi	198
+存命术奥义	cun ming shu ao yi	179
+存命术入门	cun ming shu ru men	192
+存命数应用	cun ming shu ying yong	186
+大音声	da yin sheng	176
+刀背击	dao bei ji	157
+殿后	dian hou	128
+斗志	dou zhi	33
+二刀流	er dao liu	145
+二刀流奥义	er dao liu ao yi	7
+二刀流应用	er dao liu ying yong	11
+伐采丙	fa cai bing	184
+伐采丁	fa cai ding	174
+伐采甲	fa cai jia	197
+伐采乙	fa cai yi	190
+反击	fan ji	162
+反将计	fan jiang ji	117
+方圆之阵	fang yuan zhi zhen	110
+奋战不懈	fen zhan bu xie	178
+奋战不懈改	fen zhan bu xie gai	34
+奋战不懈极	fen zhan bu xie ji	30
+弓入魂	gong ru hun	53
+鼓舞	gu wu	122
+鬼气	gui qi	2
+鬼神突	gui shen tu	5
+鹤翼之阵	he yi zhi zhen	112
+后之先	hou zhi xian	150
+后之先改	hou zhi xian gai	31
+护卫	hu wei	194
+回避术奥义	hui bi shu ao yi	37
+回避术入门	hui bi shu ru men	189
+回避术应用	hui bi shu ying yong	183
+浑身击二	hun shen ji er	155
+浑身击三	hun shen ji san	149
+浑身击一	hun shen ji yi	161
+火攻	huo gong	113
+火攻二	huo gong er	23
+活杀自在	huo sha zi zai	19
+急袭	ji xi	123
+剑风斩	jian feng zhan	1
+剑气隆盛	jian qi long sheng	103
+剑闪	jian shan	3
+金刚不坏	jin gang bu huai	143
+禁锢之计	jin gu zhi ji	124
+军学二	jun xue er	140
+军学六	jun xue liu	136
+军学三	jun xue san	139
+军学四	jun xue si	138
+军学五	jun xue wu	137
+军学一	jun xue yi	141
+铠甲使用	kai jia shi yong	180
+铠熟练二	kai shu lian er	32
+铠熟练一	kai shu lian yi	38
+盔饰工艺	kui shi gong yi	170
+连击	lian ji	160
+笼络之计	long luo zhi ji	116
+木工丙	mu gong bing	85
+木工辰	mu gong chen	65
+木工丑	mu gong chou	71
+木工丁	mu gong ding	83
+木工庚	mu gong geng	76
+木工癸	mu gong gui	73
+木工己	mu gong ji	78
+木工甲	mu gong jia	196
+木工卯	mu gong mao	67
+木工壬	mu gong ren	74
+木工申	mu gong shen	57
+木工巳	mu gong si	63
+木工未	mu gong wei	59
+木工午	mu gong wu	61
+木工戊	mu gong wu	81
+木工辛	mu gong xin	75
+木工乙	mu gong yi	88
+木工寅	mu gong yin	68
+木工子	mu gong zi	72
+逆转的秘策	ni zhuan de mi ce	25
+奇袭	qi xi	129
+全体识破	quan ti shi po	118
+全体识破二	quan ti shi po er	101
+三连击	san lian ji	152
+上级军学二	shang ji jun xue er	27
+上级军学三	shang ji jun xue san	26
+上级军学一	shang ji jun xue yi	28
+设下伏兵	she xia fu bing	132
+神算鬼谋	shen suan gui mou	15
+侍家具丙	shi jia ju bing	48
+侍家具丁	shi jia ju ding	47
+侍家具庚	shi jia ju geng	44
+侍家具己	shi jia ju ji	45
+侍家具甲	shi jia ju jia	50
+侍家具戊	shi jia ju wu	46
+侍家具辛	shi jia ju xin	43
+侍家具乙	shi jia ju yi	49
+侍家具之书二	shi jia ju zhi shu er	51
+侍家具之书一	shi jia ju zhi shu yi	52
+识破	shi po	125
+识破二	shi po er	104
+侍之匠八	shi zhi jiang ba	92
+侍之匠二	shi zhi jiang er	98
+侍之匠九	shi zhi jiang jiu	91
+侍之匠六	shi zhi jiang liu	94
+侍之匠秘篇	shi zhi jiang mi pian	90
+侍之匠七	shi zhi jiang qi	93
+侍之匠三	shi zhi jiang san	97
+侍之匠四	shi zhi jiang si	96
+侍之匠五	shi zhi jiang wu	95
+侍之匠一	shi zhi jiang yi	99
+侍之心得八	shi zhi xin de ba	200
+侍之心得二	shi zhi xin de er	206
+侍之心得六	shi zhi xin de liu	202
+侍之心得七	shi zhi xin de qi	201
+侍之心得三	shi zhi xin de san	205
+侍之心得四	shi zhi xin de si	204
+侍之心得五	shi zhi xin de wu	203
+侍之心得一	shi zhi xin de yi	207
+手出无用	shou chu wu yong	100
+守护术奥义	shou hu shu ao yi	181
+守护术入门	shou hu shu ru men	193
+守护术应用	shou hu shu ying yong	187
+水攻	shui gong	115
+水攻二	shui gong er	22
+四连击	si lian ji	147
+四连击改	si lian ji gai	10
+逃走术奥义	tao zou shu ao yi	177
+逃走术入门	tao zou shu ru men	191
+逃走术应用	tao zou shu ying yong	185
+天下无双	tian xia wu shuang	142
+挑衅	tiao xin	195
+挑战状	tiao zhan zhuang	172
+突飞猛进	tu fei meng jin	20
+突破敌阵	tu po di zhen	175
+威严	wei yan	173
+我武者罗	wo wu zhe luo	29
+五连击	wu lian ji	144
+五连击改	wu lian ji gai	6
+武器锻练	wu qi duan lian	55
+武器熟练二	wu qi shu lian er	4
+武器熟练一	wu qi shu lian yi	9
+武士道二	wu shi dao er	41
+武士道三	wu shi dao san	40
+武士道一	wu shi dao yi	42
+武艺传二	wu yi chuan er	13
+武艺传三	wu yi chuan san	12
+武艺传一	wu yi chuan yi	14
+武艺书二	wu yi shu er	168
+武艺书六	wu yi shu liu	164
+武艺书三	wu yi shu san	167
+武艺书四	wu yi shu si	166
+武艺书五	wu yi shu wu	165
+武艺书一	wu yi shu yi	169
+锡杖入魂	xi zhang ru hun	54
+小技一击	xiao ji yi ji	17
+心头灭却	xin tou mie que	36
+夜袭	ye xi	126
+一刀流奥义	yi dao liu ao yi	35
+一刀流应用	yi dao liu ying yong	39
+一心	yi xin	8
+一之太刀奥义	yi zhi tai dao ao yi	148
+一之太刀入门	yi zhi tai dao ru men	159
+一之太刀应用	yi zhi tai dao ying yong	153
+英明之法二	ying ming zhi fa er	127
+英明之法三	ying ming zhi fa san	120
+英明之法四	ying ming zhi fa si	106
+英明之法一	ying ming zhi fa yi	134
+诱导水	you dao shui	154
+鱼鳞之阵	yu lin zhi zhen	111
+阵形	zhen xing	135
+制作弓丙	zhi zuo gong bing	80
+制作弓丁	zhi zuo gong ding	77
+制作弓己	zhi zuo gong ji	58
+制作弓甲	zhi zuo gong jia	87
+制作弓戊	zhi zuo gong wu	66
+制作弓乙	zhi zuo gong yi	84
+制作箭丙	zhi zuo jian bing	82
+制作箭丁	zhi zuo jian ding	79
+制作箭己	zhi zuo jian ji	62
+制作箭甲	zhi zuo jian jia	89
+制作箭戊	zhi zuo jian wu	70
+制作箭乙	zhi zuo jian yi	86
+制作笼手丙	zhi zuo long shou bing	60
+制作笼手丁	zhi zuo long shou ding	56
+制作笼手甲	zhi zuo long shou jia	69
+制作笼手乙	zhi zuo long shou yi	64
+忠义心	zhong yi xin	199
+著作兵法书	zhu zuo bing fa shu	130
+拙攻之计	zhuo gong zhi ji	133
+拙攻之谋计	zhuo gong zhi mou ji	121
+拙守之计	zhuo shou zhi ji	131
+拙守之谋计	zhuo shou zhi mou ji	119
+自己解咒二	zi ji jie zhou er	182
+自己解咒一	zi ji jie zhou yi	188
+自制心	zi zhi xin	18

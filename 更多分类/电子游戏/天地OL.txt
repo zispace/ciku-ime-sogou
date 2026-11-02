@@ -1,0 +1,61 @@
+# 词库名称: 天地OL
+# 词库分类: 网游
+# 词库描述: 《天地Online》是今年2.5DMMORPG中的一部大作，在很多方面实现了创新突破。而“好玩不累又免费”，正式游戏众多特点最概括的说法。
+# 词条样例: 千钧斩、裂魂斩、四斩秋月、封印魔宠
+# 解析词数: 54
+# 解析异常: 0
+
+暗送流星	an song liu xing	5
+百步穿杨	bai bu chuan yang	7
+百烈斩	bai lie zhan	22
+冰魄式	bing po shi	29
+冰刃万象	bing ren wan xiang	25
+朝天寨地洞	chao tian zhai di dong	12
+初阳式	chu yang shi	34
+刺客	ci ke	53
+斗转乾坤	dou zhuan qian kun	21
+断影斩杀	duan ying zhan sha	43
+凤阁	feng ge	9
+风卷残云	feng juan can yun	46
+凤尾拂尘	feng wei fu chen	49
+风行草偃	feng xing cao yan	44
+封印魔宠	feng yin mo chong	42
+伏虎式	fu hu shi	39
+虎哮平原	hu xiao ping yuan	26
+火刃纷翼	huo ren fen yi	20
+祭师	ji shi	51
+金戈铁马	jin ge tie ma	45
+惊魂雷	jing hun lei	3
+举火烧天	ju huo shao tian	36
+裂魂斩	lie hun zhan	38
+龙楼	long lou	10
+乱神诀	luan shen jue	30
+谬象归冥	miu xiang gui ming	4
+凝神养气	ning shen yang qi	41
+排山倒海	pai shan dao hai	15
+破胆斩	po dan zhan	23
+破釜沉舟	po fu chen zhou	35
+破云贯日	po yun guan ri	47
+千钧斩	qian jun zhan	37
+潜龙升天	qian long sheng tian	40
+如影飞梭	ru ying fei suo	8
+山罡式	shan gang shi	19
+嗜血狂舞	shi xue kuang wu	31
+顺势斩	shun shi zhan	33
+四斩秋月	si zhan qiu yue	50
+碎玉斩	sui yu zhan	32
+天赦罪	tian she zui	2
+通宝	tong bao	14
+通贝	tong bei	13
+铜皮铁骨	tong pi tie gu	16
+拖刀锁脉	tuo dao suo mai	48
+望山	wang shan	11
+威逼斩	wei bi zhan	28
+五雷矢	wu lei shi	6
+巫师	wu shi	52
+袭地斩	xi di zhan	17
+侠客	xia ke	54
+胁迫斩	xie po zhan	18
+虚空斩	xu kong zhan	27
+影眼缩地	ying yan suo di	1
+游蛇式	you she shi	24

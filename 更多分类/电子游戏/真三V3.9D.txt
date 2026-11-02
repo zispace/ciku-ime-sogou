@@ -1,0 +1,99 @@
+# 词库名称: 真三V3.9D
+# 词库分类: 单机
+# 词库描述: 为真三爱好者准备的，不足的地方大家更新
+# 词条样例: 大乔、赵子龙、玄武斧、退魔刀
+# 解析词数: 92
+# 解析异常: 0
+
+阿速达	a su da	15
+百草丸	bai cao wan	30
+比真三好玩	bi zhen san hao wan	18
+变羊	bian yang	29
+曹仁	cao ren	89
+抽魔	chou mo	25
+出兵	chu bing	17
+出东吴兵	chu dong wu bing	16
+出主力	chu zhu li	24
+大地斧	da di fu	58
+大风车	da feng che	42
+大乔	da qiao	88
+打野	da ye	49
+锻造用锤	duan zao yong chui	69
+队友太弱	dui you tai ruo	22
+恶鬼锤	e gui chui	61
+分身	fen shen	39
+风行刃	feng xing ren	75
+郭嘉	guo jia	90
+豪龙胆	hao long dan	72
+护身符	hu shen fu	64
+护腕	hu wan	65
+黄龙剑	huang long jian	55
+活丹	huo dan	31
+减速	jian su	11
+净化	jing hua	77
+力量护腕	li liang hu wan	66
+连击	lian ji	34
+麻痹陷阱	ma bi xian jing	36
+马岱	ma dai	28
+马良	ma liang	26
+孟德	meng de	5
+秒杀	miao sha	9
+庞统	pang tong	27
+麒麟心	qi lin xin	70
+七星剑	qi xing jian	60
+青虹剑	qing hong jian	7
+青龙胆	qing long dan	71
+青龙偃月刀	qing long yan yue dao	82
+青囊	qing nang	2
+日本	ri ben	74
+上没	shang mei	44
+蛇杖	she zhang	38
+神农	shen nong	3
+神农本草	shen nong ben cao	4
+神速符	shen su fu	63
+树枝	shu zhi	81
+司马	si ma	92
+太史慈	tai shi ci	12
+铁戟	tie ji	20
+铁剑	tie jian	80
+铁枪	tie qiang	79
+退魔刀	tui mo dao	78
+万夫莫敌	wan fu mo di	41
+万妇摸弟	wan fu mo di	40
+卧龙光线	wo long guang xian	43
+武士刀	wu shi dao	67
+巫术妖杖	wu shu yao zhang	59
+无双	wu shuang	57
+无限拉	wu xian la	1
+无限晕	wu xian yun	10
+夏侯	xia hou	51
+夏侯渊	xia hou yuan	50
+下没	xia mei	45
+匈奴兵	xiong nu bing	14
+徐晃	xu huang	52
+徐庶拉	xu shu la	21
+玄铁匕首	xuan tie bi shou	54
+玄武斧	xuan wu fu	76
+玄武甲	xuan wu jia	84
+血斧	xue fu	56
+眼睛	yan jing	47
+养人	yang ren	19
+医疗波	yi liao bo	35
+银剑	yin jian	8
+银枪	yin qiang	6
+源式甲	yuan shi jia	83
+月下美人	yue xia mei ren	68
+晕锤	yun chui	62
+丈八蛇矛	zhang ba she mao	73
+赵云	zhao yun	86
+赵子龙	zhao zi long	85
+甄姬	zhen ji	53
+阵容太差	zhen rong tai cha	23
+致命结界	zhi ming jie jie	37
+中立英雄	zhong li ying xiong	13
+中没	zhong mei	46
+诸葛	zhu ge	91
+诸葛大	zhu ge da	33
+诸葛打雷	zhu ge da lei	32
+祝融	zhu rong	87
+抓野	zhua ye	48

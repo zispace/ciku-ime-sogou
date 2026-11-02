@@ -1,0 +1,59 @@
+# 词库名称: 梦幻西游宠物名字
+# 词库分类: 网游
+# 词库描述: 用来方便下梦幻
+# 词条样例: 强盗、蛤蟆精、狐狸精、黑熊、花妖
+# 解析词数: 52
+# 解析异常: 0
+
+白熊	bai xiong	5
+大蝙蝠	da bian fu	45
+大海龟	da hai gui	51
+大力金刚	da li jin gang	21
+地狱战神	di yu zhan shen	1
+赌徒	du tu	48
+古代瑞兽	gu dai rui shou	6
+龟丞相	gui cheng xiang	15
+鬼将	gui jiang	20
+蛤蟆精	ha ma jing	40
+海毛虫	hai mao chong	46
+黑山老妖	hei shan lao yao	4
+黑熊	hei xiong	38
+黑熊精	hei xiong jing	12
+蝴蝶仙子	hu die xian zi	7
+狐狸精	hu li jing	39
+护卫	hu wei	50
+花妖	hua yao	37
+僵尸	jiang shi	11
+净瓶女娲	jing ping nv wa	27
+巨蛙	ju wa	52
+骷髅怪	ku lou guai	42
+狼	lang	18
+老虎	lao hu	36
+雷鸟人	lei niao ren	8
+灵符女娲	ling fu nv wa	29
+灵鹤	ling he	25
+律法女娲	lv fa nv wa	28
+马面	ma mian	9
+牛头	niu tou	10
+牛妖	niu yao	35
+强盗	qiang dao	47
+山贼	shan zei	44
+噬天虎	shi tian hu	23
+树怪	shu guai	49
+天兵	tian bing	3
+天将	tian jiang	2
+兔子怪	tu zi guai	14
+雾中仙	wu zhong xian	26
+吸血鬼	xi xue gui	30
+虾兵	xia bing	17
+小龙女	xiao long nv	34
+蟹将	xie jiang	16
+星灵仙子	xing ling xian zi	33
+巡游天神	xun you tian shen	32
+炎魔神	yan mo shen	24
+羊头怪	yang tou guai	41
+野鬼	ye gui	19
+夜罗刹	ye luo cha	22
+野猪	ye zhu	43
+幽灵	you ling	31
+蜘蛛精	zhi zhu jing	13

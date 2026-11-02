@@ -1,0 +1,121 @@
+# 词库名称: KID游戏
+# 词库分类: 单机
+# 词库描述: KID公司所有游戏的词库。包括秋之回忆系列、Infinity系列等等。
+# 词条样例: 榎理香子、优希堂悟、桐丘千岁、鹭沢縁、舞方香菜
+# 解析词数: 114
+# 解析异常: 0
+
+八神可可	ba shen ke ke	19
+白河静流	bai he jing liu	59
+白河萤	bai he ying	38
+白菊桜花	bai ju ying hua	21
+百瀬环	bai lai huan	105
+柏木游那	bai mu you na	81
+北原那由多	bei yuan na you duo	93
+氷室凉子	bing shi liang zi	70
+朝仓沙纪	chao cang sha ji	31
+澄空学园	cheng kong xue yuan	11
+雏水	chu shui	15
+川岛优夏	chuan dao you xia	51
+从今以后	cong jin yi hou	6
+黛铃	dai ling	79
+稲敷枫	dao fu feng	72
+稻惠信	dao hui xin	8
+稲穗信	dao sui xin	113
+笛吹诗冷	di chui shi leng	80
+渡瀬双叶	du lai shuang ye	71
+児玉响	er yu xiang	49
+饭田亿彦	fan tian yi yan	110
+飞世巴	fei shi ba	48
+観岛香月	guan dao xiang yue	25
+桧月彩花	gui yue cai hua	22
+果凛	guo lin	12
+荷嶋深歩	he dao shen bu	73
+荷嶋音绪	he dao yin xu	89
+河合春人	he he chun ren	86
+黒须彼方	hei xu bi fang	33
+花祭果凛	hua ji guo lin	55
+黄泉木润一	huang quan mu run yi	109
+黄泉木圣司	huang quan mu sheng si	40
+吉沢初音	ji ze chu yin	111
+榎本尚哉	jia ben shang zai	26
+加贺正午	jia he zheng wu	41
+榎理香子	jia li xiang zi	102
+今坂唯笑	jin ban wei xiao	56
+金矢真奈美	jin shi zhen nai mei	63
+橘小雪	ju xiao xue	107
+瀬川晶	lai chuan jing	66
+雷姆利亚大陆	lei mu li ya da lu	2
+耒田美卯	lei tian mei mao	101
+耒田佑衣	lei tian you yi	52
+梨果凛	li guo lin	13
+力丸纱代里	li wan sha dai li	114
+力丸真红郎	li wan zhen hong lang	75
+凉荫穗鸟	liang yin sui niao	32
+陵祈	ling qi	47
+鹭沢一蹴	lu ze yi cu	27
+鹭沢縁	lu ze yuan	97
+罗萨克	luo sa ke	9
+梦之翼	meng zhi yi	3
+鸣海沙子	ming hai sha zi	34
+木瀬步	mu lai bu	88
+南燕	nan yan	69
+七瀬结花	qi lai jie hua	85
+茜崎空	qian qi kong	91
+青峰学园	qing feng xue yuan	10
+青海绫香	qing hai ling xiang	24
+秋水志菜乃	qiu shui zhi cai nai	112
+秋之回忆	qiu zhi hui yi	7
+犬伏景子	quan fu jing zi	78
+日名明日香	ri ming ming ri xiang	46
+日名雄介	ri ming xiong jie	95
+桑坂夏実	sang ban xia shi	74
+桑古木凉榷	sang gu mu liang que	64
+深海花织	shen hai hua zhi	94
+神明菊菜	shen ming ju cai	23
+深山勇希	shen shan yong xi	30
+深山直人	shen shan zhi ren	62
+时空轮回	shi kong lun hui	1
+寿寿奈鹰乃	shou shou nai ying nai	45
+双海诗音	shuang hai shi yin	106
+水乃内美流	shui nai nei mei liu	54
+松永沙罗	song yong sha luo	108
+松泽纱耶香	song ze sha ye xiang	104
+藤冈夏莲	teng gang xia lian	43
+藤碕龙作	teng qi long zuo	29
+藤原雅	teng yuan ya	87
+田中一太郎	tian zhong yi tai lang	42
+田中悠里	tian zhong you li	37
+田中优美清春香菜	tian zhong you mei qing chun xiang cai	92
+田中优美清秋香菜	tian zhong you mei qing qiu xiang cai	39
+樋口遥	tong kou yao	103
+桐丘大辉	tong qiu da hui	17
+桐丘千岁	tong qiu qian sui	98
+雾岛小夜美	wu dao xiao ye mei	77
+舞方香菜	wu fang xiang cai	96
+汐见翔子	xi jian xiang zi	44
+夏目小鸟	xia mu xiao niao	53
+仙堂麻寻	xian tang ma xun	18
+想君	xiang jun	5
+相摩望	xiang mo wang	83
+相摩希	xiang mo xi	84
+相摩希望	xiang mo xi wang	82
+相沢早智子	xiang ze zao zhi zi	90
+咲坂麻衣	xiao ban ma yi	61
+小町月海	xiao ding yue hai	57
+小高真央	xiao gao zhen yang	60
+小津修司	xiao jin xiu si	20
+篠崎千夏	xiao qi qian xia	65
+雄野柚香	xiong ye you xiang	35
+野乃原叶夜	ye nai yuan ye ye	76
+一条秋名	yi tiao qiu ming	36
+优希堂沙也香	you xi tang sha ye xiang	99
+优希堂悟	you xi tang wu	100
+游羽	you yu	16
+雨宫瑞穗	yu gong rui sui	58
+御堂东云	yu tang dong yun	28
+早蕨美海	zao jue mei hai	68
+朝霞天	zhao xia tian	50
+中断的胶片	zhong duan de jiao pian	4
+中条崇	zhong tiao chong	67
+桩梨沙	zhuang li sha	14

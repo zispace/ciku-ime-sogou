@@ -1,0 +1,69 @@
+# 词库名称: 战场常用语
+# 词库分类: 网游
+# 词库描述: 都是4个战场中的常用语，打战场时时间紧来不及看具体的字有馍有打对。希望能方便大家战场中喊话^_^
+# 词条样例: 压农、开尸体、木留人、农留人、矿来人
+# 解析词数: 62
+# 解析异常: 0
+
+别等上人	bie deng shang ren	8
+大奥	da ao	10
+大坑	da keng	9
+大野	da ye	15
+带三排	dai san pai	60
+德莱尼塔	de lai ni ta	26
+德来人	de lai ren	16
+德去人	de qu ren	17
+法师来人	fa shi lai ren	18
+法师去人	fa shi qu ren	19
+法师塔	fa shi ta	27
+各点留人	ge dian liu ren	58
+护旗	hu qi	33
+家安全	jia an quan	41
+家来人	jia lai ren	42
+家留人	jia liu ren	48
+捡尸体	jian shi ti	55
+截旗	jie qi	30
+进塔杀	jin ta sha	2
+开旗子	kai qi zi	4
+开尸体	kai shi ti	54
+坑杀	keng sha	1
+矿安全	kuang an quan	40
+矿来人	kuang lai ren	45
+矿留人	kuang liu ren	51
+秒进	miao jin	12
+秒输	miao shu	11
+魔能	mo neng	25
+魔能来人	mo neng lai ren	20
+魔能去人	mo neng qu ren	21
+木安全	mu an quan	39
+木来人	mu lai ren	46
+木留人	mu liu ren	52
+拿旗	na qi	34
+拿下	na xia	32
+农安全	nong an quan	37
+农来人	nong lai ren	43
+农留人	nong liu ren	49
+旗下杀	qi xia sha	3
+三排	san pai	59
+杀男人	sha nan ren	13
+杀女人	sha nv ren	14
+杀人开尸体	sha ren kai shi ti	28
+上人	shang ren	7
+兽安全	shou an quan	36
+兽来人	shou lai ren	44
+兽留人	shou liu ren	50
+跳场	tiao chang	35
+铁安全	tie an quan	38
+铁来人	tie lai ren	47
+铁留人	tie liu ren	53
+先杀治疗	xian sha zhi liao	29
+血精灵	xue jing ling	24
+血来人	xue lai ren	22
+血去人	xue qu ren	23
+压到	ya dao	5
+压到墓地	ya dao mu di	6
+压农	ya nong	56
+压兽	ya shou	57
+野人	ye ren	62
+游侠	you xia	61
+中场去人	zhong chang qu ren	31

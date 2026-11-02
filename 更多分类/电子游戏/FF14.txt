@@ -1,0 +1,194 @@
+# 词库名称: FF14
+# 词库分类: 角色扮演
+# 词库描述: 常用名词
+# 词条样例: 砂之都、萨拉安、雕金师、北为苍岩山、巴拉克塔骑士团
+# 解析词数: 187
+# 解析异常: 0
+
+艾恩	ai en	90
+艾恩哈特	ai en ha te	92
+艾沦泽	ai lun ze	93
+艾尼克斯公司	ai ni ke si gong si	10
+艾斯加德	ai si jia de	19
+巴拉克塔骑士团	ba la ke ta qi shi tuan	185
+被动技能	bei dong ji neng	75
+北萨纳兰	bei sa na lan	101
+北为苍岩山	bei wei cang yan shan	169
+北洋之民	bei yang zhi min	78
+本多圭司	ben duo gui si	5
+部队	bu dui	130
+裁缝师	cai feng shi	177
+采集系	cai ji xi	30
+采掘	cai jue	67
+采掘师	cai jue shi	18
+苍岩山	cang yan shan	168
+迟钝箭	chi dun jian	33
+冲刺	chong ci	48
+宠物指令	chong wu zhi ling	53
+搭档指令	da dang zhi ling	52
+第六星历	di liu xing li	131
+迪鲁	di lu	127
+雕金	diao jin	167
+雕金师	diao jin shi	175
+定影箭	ding ying jian	40
+东部低谷	dong bu di gu	166
+东京电玩展	dong jing dian wan zhan	9
+东拉诺西亚	dong la nuo xi ya	114
+东萨纳兰	dong sa na lan	104
+东叶脉	dong ye mai	96
+毒咬箭	du yao jian	42
+锻冶师	duan ye shi	170
+锻治	duan zhi	165
+对战技能	dui zhan ji neng	56
+额外技能	e wai ji neng	57
+恶终箭	e zhong jian	41
+发光盒子	fa guang he zi	164
+返回	fan hui	49
+翡翠之海	fei cui zhi hai	183
+飞龙之巢	fei long zhi chao	84
+纷乱箭	fen luan jian	34
+浮海月岩洞	fu hai yue yan dong	163
+斧术士	fu shu shi	71
+高地之民	gao di zhi min	86
+高脚孤丘	gao jiao gu qiu	97
+格斗士	ge dou shi	73
+格里达尼亚	ge li da ni ya	24
+格里达尼亚旧街	ge li da ni ya jiu jie	22
+格里达尼亚新街	ge li da ni ya xin jie	23
+革细工师	ge xi gong shi	162
+弓术士	gong shu shi	70
+共通技能	gong tong ji neng	61
+广域群射	guang yu qun she	31
+哈特	ha te	89
+海城	hai cheng	27
+海都	hai du	161
+海雾村	hai wu cun	109
+海洋都市	hai yang du shi	3
+海之都	hai zhi dou	28
+海之国	hai zhi guo	160
+和田洋	he tian yang	8
+黑衣森林	hei yi sen lin	123
+黑衣森林北部林区	hei yi sen lin bei bu lin qu	120
+黑衣森林东部林区	hei yi sen lin dong bu lin qu	121
+黑衣森林南部林区	hei yi sen lin nan bu lin qu	119
+黑衣森林中央林区	hei yi sen lin zhong yang lin qu	122
+黑衣之森	hei yi zhi sen	159
+黑影之民	hei ying zhi min	79
+红焰之	hong yan zhi	179
+幻术士	huan shu shi	64
+灰烬之海	hui jin zhi hai	4
+基尔波特哨塔	ji er bo te shao ta	124
+技力	ji li	94
+加纳	jia na	128
+甲胄	jia zhou	158
+甲冑师	jia zhou shi	174
+剑术士	jian shu shi	72
+降神祭	jiang shen ji	157
+精灵	jing ling	80
+静者强击	jing zhe qiang ji	35
+巨人	ju ren	76
+烤炉	kao lu	156
+库尔札斯	ku er zha si	118
+库尔札斯中央高地	ku er zha si zhong yang gao di	106
+快捷指令	kuai jie zhi ling	51
+拉诺西亚	la nuo xi ya	117
+拉诺西亚低地	la nuo xi ya di di	111
+拉诺西亚地区	la nuo xi ya di qu	155
+拉诺西亚高地	la nuo xi ya gao di	115
+拉诺西亚外地	la nuo xi ya wai di	116
+烂泥兽	lan ni shou	154
+狼狱停船场	lang yu ting chuan chang	110
+利姆萨	li mu sa	187
+利姆撒都市	li mu sa du shi	182
+利姆萨罗敏萨上层甲板	li mu sa luo min sa shang ceng jia ban	108
+利姆萨罗敏萨下层甲板	li mu sa luo min sa xia ceng jia ban	107
+炼金师	lian jin shi	172
+炼金术师	lian jin shu shi	153
+连珠箭	lian zhu jian	38
+烈火箭	lie huo jian	32
+领土	ling tu	152
+洛德	luo de	129
+罗明撒	luo ming sa	186
+裸岩丘	luo yan qiu	95
+梦幻	meng huan	151
+梦幻帽子	meng huan mao zi	150
+梦幻帽子材料	meng huan mao zi cai liao	149
+梦幻外套	meng huan wai tao	148
+梦幻外套材料	meng huan wai tao cai liao	147
+梦幻靴子	meng huan xue zi	146
+梦幻靴子材料	meng huan xue zi cai liao	145
+猛者强击	meng zhe qiang ji	43
+敏捷之歌	min jie zhi ge	37
+摩杜纳	mo du na	83
+魔多火山	mo duo huo shan	143
+摩尔波鲁	mo er bo lu	144
+魔法师系	mo fa shi xi	65
+魔界花	mo jie hua	142
+魔力	mo li	125
+木工	mu gong	141
+木工师	mu gong shi	178
+木桶酿造库	mu tong niang zao ku	140
+南萨纳兰	nan sa na lan	102
+牛象怪	niu xiang guai	139
+皮工师	pi gong shi	176
+仆从系统	pu cong xi tong	15
+七曲银山	qi qu yin shan	138
+强力射击	qiang li she ji	45
+枪术士	qiang shu shi	69
+人族	ren zu	91
+肉馅	rou xian	137
+萨拉安	sa la an	171
+萨纳兰	sa na lan	136
+萨纳兰沙漠	sa na lan sha mo	135
+森城	sen cheng	26
+森都	sen dou	134
+森林之民	sen lin zhi min	77
+森之都	sen zhi du	29
+森之国	sen zhi guo	133
+沙城	sha cheng	25
+沙都	sha dou	132
+沙漠	sha mo	2
+砂之都	sha zhi du	181
+沙之国	sha zhi guo	1
+山之都	shan zhi dou	20
+商业区	shang ye qu	14
+盛大	sheng da	88
+盛大游戏	sheng da you xi	184
+史克威尔	shi ke wei er	11
+史克威尔艾尼克斯公司	shi ke wei er ai ni ke si gong si	7
+失血箭	shi xue jian	39
+兽人	shou ren	85
+太阳之民	tai yang zhi min	82
+谭群钊	tan qun zhao	6
+特职技能	te zhi ji neng	58
+体力	ti li	126
+调理师	tiao li shi	173
+跳跃	tiao yue	47
+通讯贝	tong xun bei	21
+瓦尔达哈	wa er da ha	180
+乌尔达哈来生回廊	wu er da ha lai sheng hui lang	99
+乌尔达哈现世回廊	wu er da ha xian shi hui lang	100
+武器屋	wu qi wu	12
+西拉诺西亚	xi la nuo xi ya	112
+西萨纳兰	xi sa na lan	103
+行动技能	xing dong ji neng	62
+修理	xiu li	50
+薰衣草苗圃	xun yi cao miao pu	98
+鹰眼	ying yan	36
+渔师	yu shi	17
+园艺师	yuan yi shi	16
+月亮之民	yue liang zhi min	81
+杂货屋	za huo wu	13
+战斗	zhan dou	68
+战士系	zhan shi xi	74
+召唤指令	zhao huan zhi ling	55
+直线射击	zhi xian she ji	44
+职业技能	zhi ye ji neng	60
+职业特性	zhi ye te xing	59
+制作	zhi zuo	66
+中拉诺西亚	zhong la nuo xi ya	113
+中萨纳兰	zhong sa na lan	105
+中原之民	zhong yuan zhi min	87
+呪术士	zhou shu shi	63
+自动攻击	zi dong gong ji	46
+坐骑指令	zuo qi zhi ling	54

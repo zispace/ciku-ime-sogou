@@ -1,0 +1,709 @@
+# 词库名称: 英雄联盟海克斯大乱斗和斗魂竞技场
+# 词库分类: 策略经营
+# 词库描述: 包含所有海克斯和棱彩装
+# 词条样例: 暗裔剑魔、剑魔、阿卡丽、光明哨兵、牛头酋长、艾尼维亚
+# 解析词数: 702
+# 解析异常: 0
+
+阿卡丽	a ka li	695
+阿克尚	a ke shang	693
+阿狸	a li	698
+阿利斯塔	a li si ta	691
+阿木木	a mu mu	688
+阿兹尔	a zi er	670
+艾克	ai ke	628
+艾莉莎的奇迹	ai li sha de qi ji	16
+艾尼维亚	ai ni wei ya	686
+艾瑞莉娅	ai rui li ya	584
+艾翁	ai weng	581
+艾希	ai xi	676
+暗钢利爪	an gang li zhua	17
+暗黑元首	an hei yuan shou	377
+安妮	an ni	683
+暗行者之爪	an xing zhe zhi zhao	29
+暗夜猎手	an ye lie shou	337
+暗夜收割者	an ye shou ge zhe	36
+暗裔剑魔	an yi jian mo	702
+暗爪	an zhao	28
+奥恩	ao en	458
+奥拉夫	ao la fu	463
+奥莉安娜	ao li an na	461
+奥瑞利安索尔	ao rui li an suo er	673
+熬夜波比	ao ye bo bi	326
+傲之追猎者	ao zhi zhui lie zhe	432
+巴德	ba de	666
+霸符兄弟	ba fu xiong di	181
+霸王血铠	ba wang xue kai	22
+百裂冥犬	bai lie ming quan	489
+扳机炼狱	ban ji lian yu	280
+暴击飞弹	bao ji fei dan	167
+暴击律动	bao ji lv dong	177
+爆鸣	bao ming	25
+暴怒骑士	bao nu qi shi	543
+豹女	bao nv	473
+爆破鬼才	bao po gui cai	290
+宝石	bao shi	364
+爆炸之球	bao zha zhi qiu	39
+暴走萝莉	bao zou luo li	569
+北地之怒	bei di zhi nu	421
+卑尔维斯	bei er wei si	664
+贝蕾亚	bei lei ya	654
+避难所	bi nan suo	63
+变废为宝	bian fei wei bao	60
+别停止引导	bie ting zhi yin dao	158
+濒死悟道	bin si wu dao	279
+冰寒	bing han	145
+冰晶凤凰	bing jing feng huang	687
+冰鸟	bing niao	685
+冰女	bing nv	522
+冰霜女巫	bing shuang nv wu	524
+冰霜幽灵	bing shuang you ling	186
+波比	bo bi	454
+剥夺	bo duo	42
+玻璃大炮	bo li da pao	278
+不羁之悦	bu ji zhi yue	472
+布兰德	bu lan de	659
+布里茨	bu li ci	661
+布隆	bu long	656
+不灭狂雷	bu mie kuang lei	316
+不屈之枪	bu qu zhi qiang	457
+不稳定的突变	bu wen ding de tu bian	94
+不祥契约	bu xiang qi yue	277
+不祥之刃	bu xiang zhi ren	555
+裁决使	cai jue shi	209
+财运锻造器	cai yun duan zao qi	130
+残暴之力	can bao zhi li	80
+残忍	can ren	276
+残月之肃	can yue zhi su	681
+藏身草丛	cang shen cao cong	204
+铲子	chan zi	265
+超负荷	chao fu he	223
+吵闹鬼	chao nao gui	135
+超强大脑	chao qiang da nao	164
+潮汐海灵	chao xi hai ling	613
+惩戒之箭	cheng jie zhi jian	339
+吃过路兵	chi guo lu bing	275
+炽热黎明	chi re li ming	208
+炽炎雏龙	chi yan chu long	392
+重启	chong qi	83
+充盈能量	chong ying neng liang	156
+重装	chong zhuang	150
+愁云使者	chou yun shi zhe	328
+楚雨荨	chu yu xun	324
+船长	chuan zhang	606
+锤石	chui shi	360
+纯粹主义术士	chun cui zhu yi shu shi	171
+翠神	cui shen	582
+崔丝塔娜	cui si ta na	358
+崔斯特	cui si te	349
+大卑	da bei	663
+大虫子	da chong zi	643
+大发明家	da fa ming jia	591
+大法师	da fa shi	274
+大师铸就	da shi zhu jiu	157
+大树	da shu	505
+大头	da tou	589
+大眼	da yan	329
+大嘴	da zui	539
+黛安娜	dai an na	635
+蛋白粉奶昔	dan bai fen nai xi	273
+稻草人	dao cao ren	617
+刀锋舞者	dao feng wu zhe	585
+刀锋之影	dao feng zhi ying	369
+刀妹	dao mei	583
+德邦总管	de bang zong guan	307
+德拉克萨的暮刃	de la ke sa de mu ren	31
+德莱厄斯	de lai e si	638
+德莱文	de lai wen	632
+德玛西亚皇子	de ma xi ya huang zi	577
+德玛西亚之力	de ma xi ya zhi li	605
+德玛西亚之翼	de ma xi ya zhi yi	449
+涤魂圣枪	di hun sheng qiang	417
+点亮他们	dian liang ta men	141
+电涌力场	dian yong li chang	272
+叠角龙	die jiao long	149
+断筋者	duan jin zhe	12
+多重射击	duo chong she ji	271
+夺金	duo jin	270
+堕落圣盾	duo luo sheng dun	70
+堕落天使	duo luo tian shi	491
+厄斐琉斯	e fei liu si	680
+厄加特	e jia te	341
+俄洛伊	e luo yi	586
+恶魔小丑	e mo xiao chou	411
+恶魔之握	e mo zhi wo	85
+恶魔之拥	e mo zhi yong	32
+鳄鱼	e yu	433
+厄运小姐	e yun xiao jie	499
+法术工艺	fa shu gong yi	99
+法术苏醒	fa shu su xing	120
+发条	fa tiao	460
+发条魔灵	fa tiao mo ling	462
+法外狂徒	fa wai kuang tu	599
+防护面纱	fang hu mian sha	51
+防御计略	fang yu ji lue	88
+放逐之刃	fang zhu zhi ren	429
+菲奥娜	fei ao na	615
+费德提克	fei de ti ke	618
+飞机	fei ji	640
+飞身踢	fei shen ti	269
+飞升护符	fei sheng hu fu	7
+飞升仪式	fei sheng yi shi	268
+菲兹	fei zi	612
+风暴之怒	feng bao zhi nu	580
+蜂巢思维	feng chao si wei	103
+疯狂帽子人	feng kuang mao zi ren	127
+封魔剑魂	feng mo jian hun	303
+风女	feng nv	578
+风语者的祝福	feng yu zhe de zhu fu	267
+佛耶戈	fo ye ge	322
+复仇焰魂	fu chou yan hun	660
+复仇之矛	fu chou zhi mao	565
+弗拉基米尔	fu la ji mi er	318
+弗雷尔卓德之心	fu lei er zhuo de zhi xin	657
+符文雕刻者	fu wen diao ke zhe	34
+符文法师	fu wen fa shi	425
+负重爆气	fu zhong bao qi	75
+盖伦	gai lun	604
+感受燃烧	gan shou ran shao	117
+高压锅	gao ya guo	203
+格雷福斯	ge lei fu si	598
+歌利亚巨人	ge li ya ju ren	215
+格温	ge wen	595
+狗头	gou tou	481
+狗熊	gou xiong	314
+狗子	gou zi	486
+古拉加斯	gu la jia si	600
+古式佳酿	gu shi jia niang	93
+寡妇	gua fu	623
+光辉女郎	guang hui nv lang	516
+光明哨兵	guang ming shao bing	694
+光明守望者	guang ming shou wang zhe	112
+光女	guang nv	514
+轨道镭射	gui dao lei she	106
+诡术妖姬	gui shu yao ji	535
+果汁盒	guo zhi he	67
+蛤蟆	ha ma	372
+海克斯弹丸配枪	hai ke si dan wan pei qiang	4
+海克斯科技龙魂	hai ke si ke ji long hun	140
+海兽祭司	hai shou ji si	587
+海洋龙魂	hai yang long hun	179
+海洋之灾	hai yang zhi zai	608
+还有我的斧头	hai you wo de fu tou	122
+寒冰	han bing	675
+寒冰射手	han bing she shou	677
+含羞蓓蕾	han xiu bei lei	526
+豪猪	hao zhu	202
+赫卡里姆	he ka li mu	593
+河流之王	he liu zhi wang	374
+和我一起困在这里	he wo yi qi kun zai zhei li	264
+黑暗赐福	hei an ci fu	44
+黑暗之女	hei an zhi nv	684
+黑默丁格	hei mo ding ge	590
+虹吸	hong xi	142
+红眼镜	hong yan jing	335
+猴子	hou zi	495
+狐狸	hu li	697
+唤潮鲛姬	huan chao jiao ji	485
+幻境之刃	huan jing zhi ren	27
+幻翎	huan ling	447
+黄鸡	huang ji	668
+黄毛	huang mao	620
+荒漠屠夫	huang mo tu fu	435
+皇子	huang zi	575
+回归基本功	hui gui ji ben gong	263
+回力镖	hui li biao	185
+回响施放	hui xiang shi fang	262
+会心治疗	hui xin zhi liao	207
+辉耀美德	hui yao mei de	21
+魂锁典狱长	hun suo dian yu zhang	361
+火爆甩卖	huo bao shuai mai	56
+火狐	huo hu	191
+火男	huo nan	658
+火女	huo nv	682
+火上浇油	huo shang jiao you	206
+激发之匣	ji fa zhi xia	38
+疾风剑豪	ji feng jian hao	305
+吉格斯	ji ge si	289
+急急小子	ji ji xiao zi	92
+基兰	ji lan	286
+寄生突变	ji sheng tu bian	59
+急速之追求	ji su zhi zhui qiu	161
+机械公敌	ji xie gong di	427
+机械先驱	ji xie xian qu	321
+贾克斯	jia ke si	573
+迦娜	jia na	579
+加速巫术	jia su wu shu	109
+嘉文四世	jia wen si shi	576
+家园卫士	jia yuan wei shi	147
+剑姬	jian ji	614
+剑魔	jian mo	700
+坚韧	jian ren	152
+剑圣	jian sheng	503
+皎月	jiao yue	634
+皎月女神	jiao yue nv shen	636
+接二连三	jie er lian san	205
+界间道路	jie jian dao lu	5
+婕拉	jie la	281
+杰斯	jie si	571
+解脱者	jie tuo zhe	379
+金克丝	jin ke si	568
+精怪魔法	jing guai mo fa	261
+镜花水月	jing hua shui yue	62
+荆棘之兴	jing ji zhi xing	282
+精算风险	jing suan feng xian	48
+精准奇才	jing zhun qi cai	119
+酒桶	jiu tong	601
+九尾妖狐	jiu wei yao hu	699
+狙击飞星	ju ji fei xing	201
+巨魔	ju mo	354
+巨魔之王	ju mo zhi wang	356
+巨人杀手	ju ren sha shou	260
+巨像的勇气	ju xiang de yong qi	259
+捐赠	juan zeng	214
+掘墓	jue mu	299
+卡尔玛	ka er ma	562
+卡尔萨斯	ka er sa si	559
+卡莉丝塔	ka li si ta	564
+卡蜜尔	ka mi er	649
+卡牌大师	ka pai da shi	350
+卡萨丁	ka sa ding	556
+卡莎	ka sha	566
+卡特	ka te	553
+卡特琳娜	ka te lin na	554
+卡西奥佩娅	ka xi ao pei ya	647
+卡兹克	ka zi ke	547
+凯尔	kai er	609
+凯南	kai nan	549
+凯特琳	kai te lin	652
+凯隐	kai yin	551
+克格莫	ke ge mo	540
+科加斯	ke jia si	644
+克烈	ke lie	542
+渴血	ke xue	148
+科学狂人	ke xue kuang ren	258
+恐惧使者	kong ju shi zhe	46
+空投熊	kong tou xiong	257
+库奇	ku qi	641
+狂暴之心	kuang bao zhi xin	550
+狂厄蔷薇	kuang e qiang wei	655
+狂风之力	kuang feng zhi li	13
+狂野女猎手	kuang ye nv lie shou	475
+狂野生长	kuang ye sheng zhang	199
+狂战士	kuang zhan shi	464
+奎桑提	kui sang ti	537
+奎因	kui yin	448
+拉克丝	la ke si	515
+拉莫斯	la mo si	445
+兰博	lan bo	426
+狼狗	lang gou	487
+狼人	lang ren	311
+老黑	lao hei	536
+老鼠	lao shu	346
+乐芙兰	le fu lan	534
+雷恩加尔	lei en jia er	431
+雷克顿	lei ke dun	434
+雷克塞	lei ke sai	442
+蕾欧娜	lei ou na	529
+镭射眼	lei she yan	102
+棱彩蛋	leng cai dan	100
+莉莉娅	li li ya	525
+李青	li qing	531
+离群之刺	li qun zhi ci	696
+利刃华尔兹	li ren hua er zi	256
+丽桑卓	li sang zhuo	523
+连拨击锤	lian bo ji chui	255
+炼金	lian jin	401
+炼金男爵	lian jin nan jue	438
+炼金术士	lian jin shu shi	403
+连锁闪电	lian suo shan dian	96
+练腿日	lian tui ri	77
+炼狱导管	lian yu dao guan	254
+炼狱龙魂	lian yu long hun	139
+连招大师	lian zhao da shi	89
+亮出你的剑	liang chu ni de jian	253
+晾衣绳	liang yi sheng	82
+量子计算	liang zi ji suan	188
+烈娜塔	lie na ta	436
+烈娜塔戈拉斯克	lie na ta ge la si ke	437
+烈性毒药	lie xing du yao	78
+灵魂虹吸	ling hun hong xi	166
+灵魂连接	ling hun lian jie	114
+灵罗娃娃	ling luo wa wa	596
+灵魄炸弹	ling po zha dan	252
+灵巧	ling qiao	151
+龙龟	long gui	444
+龙女	long nv	404
+龙王	long wang	672
+龙心	long xin	8
+龙血武姬	long xue wu ji	406
+璐璐	lu lu	517
+卢锡安	lu xi an	520
+卢仙	lu xian	519
+轮子妈	lun zi ma	396
+玛尔扎哈	ma er zha ha	509
+蚂蚱	ma zha	508
+麦林炮手	mai lin pao shou	359
+慢炖	man dun	116
+蛮王	man wang	351
+蛮族之王	man zu zhi wang	353
+盲僧	mang seng	532
+茂凯	mao kai	506
+猫咪	mao mi	296
+帽子戏法	mao zi xi fa	126
+蒙多	meng duo	630
+梦魇	meng yan	468
+米利欧	mi li ou	501
+迷失之牙	mi shi zhi ya	603
+秘术冲拳	mi shu chong quan	251
+面包和果酱	mian bao he guo jiang	159
+面包和黄油	mian bao he huang you	213
+瞄准脑袋	miao zhun nao dai	91
+明烛	ming zhu	502
+莫德凯撒	mo de kai sa	493
+魔法飞弹	mo fa fei dan	95
+魔法猫咪	mo fa mao mi	298
+魔法少女	mo fa shao nv	111
+魔法转物理	mo fa zhuan wu li	173
+墨菲特	mo fei te	512
+莫甘娜	mo gan na	490
+末日预言者	mo ri yu yan zhe	47
+魔蛇之拥	mo she zhi yong	648
+魔腾	mo teng	469
+魔王之冕	mo wang zhi mian	9
+暮光星灵	mu guang xing ling	284
+暮光之眼	mu guang zhi yan	408
+牧魂人	mu hun ren	301
+暮色之锋	mu se zhi feng	6
+纳尔	na er	602
+娜美	na mei	484
+纳亚菲利	na ya fei li	488
+纳祖芒荣耀	na zu mang rong yao	538
+奈德丽	nai de li	474
+奶妈	nai ma	384
+男刀	nan dao	367
+男爵之手	nan jue zhi shou	250
+男枪	nan qiang	597
+内瑟斯	nei se si	482
+能量充沛	neng liang chong pei	76
+你的劳动果实	ni de lao dong guo shi	73
+你肩上的恶魔	ni jian shang de e mo	97
+妮蔻	ni kou	476
+尼菈	ni la	471
+你摸不到	ni mo bu dao	249
+逆羽	ni yu	310
+扭曲树精	niu qu shu jing	507
+牛头	niu tou	690
+牛头酋长	niu tou qiu zhang	692
+努努	nu nu	466
+诺克萨斯统领	nuo ke sa si tong ling	382
+诺克萨斯之手	nuo ke sa si zhi shou	639
+诺手	nuo shou	637
+诺提勒斯	nuo ti le si	479
+女警	nv jing	651
+女枪	nv qiang	498
+女坦	nv tan	527
+派克	pai ke	452
+潘朵拉的盒子	pan duo la de he zi	248
+潘森	pan sen	456
+螃蟹	pang xie	340
+皮城女警	pi cheng nv jing	653
+皮城执法官	pi cheng zhi fa guan	325
+披甲龙龟	pi jia long gui	446
+破败之王	po bai zhi wang	323
+魄罗蛮冲	po luo man chong	247
+魄罗之王的弹跳	po luo zhi wang de tan tiao	220
+破碎王后之冕	po sui wang hou zhi mian	41
+仆从大师	pu cong da shi	160
+普朗克	pu lang ke	607
+齐天大圣	qi tian da sheng	497
+奇亚娜	qi ya na	450
+千珏	qian jue	544
+强化之能量	qiang hua zhi neng liang	79
+琴女	qin nv	387
+琴瑟仙女	qin se xian nv	389
+侵蚀	qin shi	72
+青钢影	qing gang ying	650
+请勿追击	qing wu zhui ji	65
+球女	qiu nv	375
+全能龙魂	quan neng long hun	246
+全凭身法	quan ping shen fa	245
+热身动作	re shen dong zuo	55
+仁慈	ren ci	129
+仁慈打击	ren ci da ji	210
+人马	ren ma	592
+任务惩戒天使	ren wu cheng jie tian shi	87
+任务海牛阿福的勇士	ren wu hai niu a fu de yong shi	266
+刃下生风	ren xia sheng feng	50
+日女	ri nv	528
+熔石之盾	rong shi zhi dun	19
+镕铁少女	rong tie shao nv	440
+熔岩巨兽	rong yan ju shou	513
+荣耀行刑官	rong yao xing xing guan	633
+熔铸之神的仪式	rong zhu zhi shen de yi shi	110
+软弹啪叽抓	ruan dan pa ji zhua	244
+芮尔	rui er	439
+锐雯	rui wen	428
+瑞兹	rui zi	424
+萨科	sa ke	410
+萨勒芬妮	sa le fen ni	414
+赛恩	sai en	399
+塞拉斯	sai la si	378
+赛娜	sai na	416
+三重射击	san chong she ji	243
+三圣宝	san sheng bao	128
+瑟提	se ti	412
+瑟庄妮	se zhuang ni	420
+沙皇	sha huang	669
+莎弥拉	sha mi la	422
+沙漠皇帝	sha mo huang di	671
+沙漠玫瑰	sha mo mei gui	423
+沙漠死神	sha mo si shen	483
+杀意翻涌	sha yi fan yong	57
+扇巴掌	shan ba zhang	197
+闪光弹	shan guang dan	134
+山脉龙魂	shan mai long hun	136
+闪闪现现	shan shan xian xian	133
+闪现向前	shan xian xiang qian	86
+山隐之焰	shan yin zhi yan	459
+扇子妈	shan zi ma	561
+赏金猎人	shang jin lie ren	500
+熵之力	shang zhi li	14
+殇之木乃伊	shang zhi mu nai yi	689
+蛇女	she nv	646
+深海泰坦	shen hai tai tan	480
+神射法师	shen she fa shi	146
+神圣分离者	shen sheng fen li zhe	23
+神圣干预	shen sheng gan yu	187
+神圣雪球	shen sheng xue qiu	242
+神圣之剑	shen sheng zhi jian	11
+深渊巨口	shen yuan ju kou	541
+圣锤之毅	sheng chui zhi yi	455
+生化魔人	sheng hua mo ren	295
+生机迸发	sheng ji beng fa	162
+升级花晓之剑	sheng ji hua xiao zhi jian	105
+升级狂妄	sheng ji kuang wang	198
+升级无尽之刃	sheng ji wu jin zhi ren	165
+升级雪球	sheng ji xue qiu	176
+圣枪游侠	sheng qiang you xia	521
+时光老头	shi guang lao tou	285
+时光守护者	shi guang shou hu zhe	287
+时光之智慧	shi guang zhi zhi hui	108
+拾荒者	shi huang zhe	125
+时间刺客	shi jian ci ke	629
+实界裂缝	shi jie lie feng	35
+史莱姆时间	shi lai mu shi jian	71
+食肉斧剑	shi rou fu jian	30
+史上最大雪球	shi shang zui da xue qiu	241
+石头人	shi tou ren	511
+石像鬼石板甲	shi xiang gui shi ban jia	15
+誓约者	shi yue zhe	124
+狮子狗	shi zi gou	430
+收割者的过路费	shou ge zhe de guo lu fei	3
+兽灵行者	shou ling xing zhe	345
+曙光女神	shu guang nv shen	530
+术士果汁盒	shu shi guo zhi he	168
+属性	shu xing	138
+属性叠属性叠属性	shu xing die shu xing die shu xing	240
+双刀流	shuang dao liu	239
+双发快射	shuang fa kuai she	238
+双生面具	shuang sheng mian ju	2
+水晶先锋	shui jing xian feng	395
+死歌	si ge	558
+斯卡纳	si ka na	394
+斯莫德	si mo de	391
+死亡触摸	si wang chu mo	45
+死亡颂唱者	si wang song chang zhe	560
+死亡之环	si wang zhi huan	219
+斯维因	si wei yin	381
+速度恶魔	su du e mo	74
+孙悟空	sun wu kong	496
+索拉卡	suo la ka	385
+娑娜	suo na	388
+缩小引擎	suo xiao yin qing	170
+塔里克	ta li ke	365
+塔莉垭	ta li ya	370
+塔姆	ta mu	373
+泰达米尔	tai da mi er	352
+台风	tai feng	154
+泰隆	tai long	368
+泰坦	tai tan	478
+泰坦的坚决	tai tan de jian jue	233
+坦克引擎	tan ke yin qing	169
+弹球	tan qiu	155
+探险家	tan xian jia	622
+螳螂	tang lang	546
+逃跑计划	tao pao ji hua	64
+套娃	tao wa	118
+特朗德尔	te lang de er	355
+提莫	ti mo	362
+踢踏舞	ti ta wu	229
+天启者	tian qi zhe	563
+天音爆	tian yin bao	69
+铁铠冥魂	tie kai ming hun	494
+铁男	tie nan	492
+痛苦之拥	tong ku zhi yong	625
+投机者之刃	tou ji zhe zhi ren	10
+图奇	tu qi	347
+挖掘机	wa jue ji	441
+瓦洛兰之盾	wa luo lan zhi dun	366
+腕豪	wan hao	413
+万花通灵	wan hua tong ling	477
+万用瞄准镜	wan yong miao zhun jing	143
+王车易位	wang che yi wei	54
+亡灵战神	wang ling zhan shen	400
+薇恩	wei en	336
+薇古丝	wei gu si	327
+维迦	wei jia	333
+维克托	wei ke tuo	320
+维克兹	wei ke zi	330
+唯快不破	wei kuai bu po	212
+未来守护者	wei lai shou hu zhe	572
+韦鲁斯	wei lu si	338
+位面转移	wei mian zhuan yi	237
+位移魔术	wei yi mo shu	61
+纹丝不动	wen si bu dong	53
+瘟疫之源	wen yi zhi yuan	348
+沃利贝尔	wo li bei er	315
+沃里克	wo li ke	312
+涡轮炼金罐	wo lun lian jin guan	18
+乌迪	wu di	343
+乌迪尔	wu di er	344
+物法皆修	wu fa jie xiu	232
+舞会女王	wu hui nv wang	190
+无极剑圣	wu ji jian sheng	504
+物理转魔法	wu li zhuan mo fa	172
+武器大师	wu qi da shi	574
+巫师帽	wu shi mao	131
+巫师式思考	wu shi shi si kao	144
+无双剑姬	wu shuang jian ji	616
+无畏战车	wu wei zhan che	342
+无限循环往复	wu xian xun huan wang fu	218
+无休回复	wu xiu hui fu	84
+乌鸦	wu ya	380
+戏命师	xi ming shi	570
+希瓦娜	xi wa na	405
+希维尔	xi wei er	397
+吸血鬼	xi xue gui	317
+吸血习性	xi xue xi xing	175
+下雪天	xia xue tian	153
+献祭	xian ji	196
+仙灵女巫	xian ling nv wu	518
+小丑	xiao chou	409
+小法	xiao fa	332
+小火龙	xiao huo long	390
+小炮	xiao pao	357
+小鱼人	xiao yu ren	611
+亵渎者	xie du zhe	43
+邪恶小法师	xie e xiao fa shi	334
+蝎子	xie zi	393
+辛德拉	xin de la	376
+辛吉德	xin ji de	402
+信念者的强化	xin nian zhe de qiang hua	224
+猩红收割者	xing hong shou ge zhe	319
+星界游神	xing jie you shen	667
+星籁歌姬	xing lai ge ji	415
+星妈	xing ma	383
+星蚀	xing shi	1
+星夜斗篷	xing ye dou peng	20
+星原之准	xing yuan zhi zhun	115
+虚幻武器	xu huan wu qi	174
+虚空遁地兽	xu kong dun di shou	443
+虚空恐惧	xu kong kong ju	645
+虚空裂隙	xu kong lie xi	235
+虚空掠夺者	xu kong lue duo zhe	548
+虚空女皇	xu kong nv huang	665
+虚空先知	xu kong xian zhi	510
+虚空行者	xu kong xing zhe	557
+虚空之女	xu kong zhi nv	567
+虚空之眼	xu kong zhi yan	331
+炫彩跃动	xuan cai yue dong	98
+旋转制胜	xuan zhuan zhi sheng	58
+血港鬼影	xue gang gui ying	453
+血亲兄弟	xue qin xiong di	123
+雪人	xue ren	465
+血色赠礼	xue se zeng li	37
+血术师之盔	xue shu shi zhi kui	24
+雪原双子	xue yuan shuang zi	467
+迅捷斥候	xun jie chi hou	363
+亚非利欧	ya fei li ou	679
+亚索	ya suo	304
+亚托克斯	ya tuo ke si	701
+牙仙子	ya xian zi	178
+岩雀	yan que	371
+妖姬	yao ji	533
+腰子	yao zi	407
+野火	ye huo	113
+伊芙琳	yi fu lin	624
+异画师	yi hua shi	588
+伊莉丝	yi li si	626
+溢流	yi liu	183
+伊泽瑞尔	yi ze rui er	621
+引路者	yin lu zhe	68
+银汤匙	yin tang chi	52
+影流之镰	ying liu zhi lian	552
+影流之主	ying liu zhi zhu	293
+英勇投弹手	ying yong tou dan shou	642
+永恩	yong en	302
+永恒梦魇	yong heng meng yan	470
+永猎双子	yong lie shuang zi	545
+永霜	yong shuang	40
+咏叹奏鸣	yong tan zou ming	189
+勇中最勇	yong zhong zui yong	81
+由暴生急	you bao sheng ji	137
+尤里卡	you li ka	217
+悠米	you mi	297
+有始有终	you shi you zhong	195
+由心及物	you xin ji wu	182
+远古恐惧	yuan gu kong ju	619
+远古巫灵	yuan gu wu ling	309
+元素女皇	yuan su nv huang	451
+月华咒刃	yue hua zhou ren	33
+约里克	yue li ke	300
+月男	yue nan	678
+砸开那颗蛋	za kai na ke dan	66
+泽拉斯	ze la si	308
+泽丽	ze li	291
+择日赴死	ze ri fu si	121
+炸弹人	zha dan ren	288
+扎克	zha ke	294
+榨汁机	zha zhi ji	49
+斩首者	zhan shou zhe	26
+战争交响乐	zhan zheng jiao xiang yue	227
+战争女神	zhan zheng nv shen	398
+战争之影	zhan zheng zhi ying	594
+召唤师峡谷轮盘	zhao huan shi xia gu lun pan	104
+赵信	zhao xin	306
+蒸汽机器人	zheng qi ji qi ren	662
+正义天使	zheng yi tian shi	610
+质变黄金	zhi bian huang jin	193
+质变混沌	zhi bian hun dun	194
+质变棱彩	zhi bian leng cai	192
+至高天诺言	zhi gao tian nuo yan	225
+治疗共享	zhi liao gong xiang	200
+掷骰狂人	zhi tou kuang ren	234
+蜘蛛女皇	zhi zhu nv huang	627
+终极不可阻挡	zhong ji bu ke zu dang	211
+终极唤醒	zhong ji huan xing	226
+终极刷新	zhong ji shua xin	222
+终极转盘	zhong ji zhuan pan	107
+众星之子	zhong xing zhi zi	386
+咒语裂变	zhou yu lie bian	221
+珠光护手	zhu guang hu shou	216
+猪妹	zhu mei	418
+注魔	zhu mo	180
+猪女	zhu nv	419
+铸星龙王	zhu xing long wang	674
+转得我眩晕了	zhuan de wo xuan yun le	132
+专属司机	zhuan shu si ji	101
+自我毁灭	zi wo hui mie	184
+自愿牺牲	zi yuan xi sheng	90
+祖安花火	zu an hua huo	292
+祖安狂人	zu an kuang ren	631
+祖安怒兽	zu an nu shou	313
+罪恶快感	zui e kuai gan	163
+最万用的瞄准镜	zui wan yong de miao zhun jing	230
+最终都市列车	zui zhong du shi lie che	236
+最终形态	zui zhong xing tai	231
+尊我为王	zun wo wei wang	228
+佐伊	zuo yi	283

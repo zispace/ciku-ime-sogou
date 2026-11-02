@@ -1,0 +1,89 @@
+# 词库名称: 坦克世界游戏常见词条
+# 词库分类: 射击游戏
+# 词库描述: 坦克世界游戏中常见的对话以及坦克名称词条
+# 词条样例: 火炮、炮线、没有炮线、服务器制裁、轻坦线、黑枪
+# 解析词数: 82
+# 解析异常: 0
+
+阿喀琉斯	a ka liu si	14
+埃米尔	ai mi er	37
+巴顿	ba dun	48
+巴索托	ba suo tuo	19
+百夫长	bai fu zhang	3
+白兔	bai tu	38
+百运	bai yun	36
+庇护者	bi hu zhe	22
+查狄伦	cha di lun	25
+超级征服者	chao ji zheng fu zhe	5
+超征	chao zheng	4
+地狱猫	di yu mao	58
+点亮	dian liang	74
+斗牛犬	dou niu quan	45
+反斜坡	fan xie po	70
+防御	fang yu	77
+斐济南	fei ji nan	40
+服务器制裁	fu wu qi zhi cai	72
+福熙	fu xi	24
+工程	gong cheng	61
+黑豹	hei bao	28
+黑枪	hei qiang	66
+虎式	hu shi	42
+虎王	hu wang	30
+火炮	huo pao	79
+霍奇基斯	huo qi ji si	20
+甲虫	jia chong	27
+杰克逊	jie ke xun	59
+进草	jin cao	76
+巨猿	ju yuan	56
+开拓者	kai tuo zhe	47
+狼獾	lang huan	60
+老鼠	lao shu	32
+猎豹	lie bao	41
+猎虎	lie hu	39
+鹿角虫	lu jiao chong	35
+洛林	luo lin	26
+玛蒂尔达	ma di er da	8
+没有炮线	mei you pao xian	73
+弥诺陶洛斯	mi nuo tao luo si	18
+那封	na feng	6
+囊鼠	nang shu	31
+帕莱克坦克	pa lai ke tan ke	55
+潘哈德	pan ha de	21
+潘兴	pan xing	49
+炮线	pao xian	78
+轻坦	qing tan	52
+轻坦线	qing tan xian	67
+丘吉尔	qiu ji er	7
+上山	shang shan	82
+十字军	shi zi jun	16
+鼠原	shu yuan	33
+水炮	shui pao	65
+斯柯达	si ke da	2
+斯图亚特	si tu ya te	46
+缩圈	suo quan	71
+坦克歼击车	tan ke jian ji che	51
+挑战者	tiao zhan zhe	13
+土龟	tu gui	10
+瓦伦丁	wa lun ding	11
+王三辊	wang san gun	63
+王五辊	wang wu gun	62
+王总	wang zong	64
+温御夫座	wen yu fu zuo	12
+无双	wu shuang	23
+五重	wu zhong	1
+犀牛	xi niu	43
+蟋蟀	xi shuai	34
+下山	xia shan	81
+谢尔曼	xie er man	50
+谢里登	xie li deng	44
+巡洋坦克	xun yang tan ke	9
+一百	yi bai	29
+隐蔽	yin bi	75
+原型车	yuan xing che	57
+征服者	zheng fu zhe	15
+中坦	zhong tan	53
+重坦	zhong tan	54
+中坦线	zhong tan xian	68
+重坦线	zhong tan xian	69
+中线	zhong xian	80
+主教	zhu jiao	17

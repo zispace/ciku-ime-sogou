@@ -1,0 +1,94 @@
+# 词库名称: 抽
+# 词库分类: 网游
+# 词库描述: 啊 啊啊啊
+# 词条样例: 咹靜、咑s親
+# 解析词数: 87
+# 解析异常: 0
+
+锕弥砣佛	a mi tuo fo	84
+哎哟哟	ai yo yo	85
+咹靜	an jing	87
+咹仝	an tong	86
+寳唄	bao bai	83
+夶傢	bi jia	74
+夶菽	bi shu	78
+婊孖	biao ma	82
+發現	bo xian	70
+單裑	chan shen	71
+徹厎	che di	80
+氶諾	cheng nuo	79
+箌厎	dao di	72
+崬覀	dong ya	73
+懟眔起	dui da qi	77
+対罘起	dui fu qi	76
+怼起	dui qi	75
+峩薆迩	e ai er	30
+珴愛妳	e ai ni	31
+迩円	er yuan	43
+倣棄	fang qi	69
+誥蒁	gao shu	67
+咕噜	gu lu	66
+咕噜悲劇收場	gu lu bei ju shou chang	65
+過祛	guo qu	68
+囗嵔	guo wei	28
+駭孓	hai jue	63
+詤訁	huang yan	64
+繼續	ji xu	61
+簡單	jian chan	62
+堅歭	jian chi	60
+臫己	jiao ji	12
+臫巳	jiao si	13
+繲脫	jie tuo	59
+開惢	kai rui	57
+開始	kai shi	56
+苛苡	ke yi	58
+哭哭	ku ku	55
+耂厷	lao gong	54
+耂婆	lao po	53
+縭開	li kai	52
+無敵	mo di	27
+陌玍	mo ga	50
+無倷	mo nai	26
+黙栔	mo qi	51
+那麽	na mo	45
+戁鐹	nan guo	44
+娚孓	nan jue	46
+腦孓	nao jue	42
+女乆	nv jiu	48
+籹孓	nv jue	47
+籹秂	nv ren	49
+薸湸	piao liang	41
+萁實	qi shi	39
+呮湜	qi shi	11
+認識	ren shi	38
+儍筆	sha bi	35
+神坙	shen jing	36
+卋堺	shi jie	33
+騰訊	teng xun	32
+田田田	tian tian tian	81
+仝部	tong bu	40
+厃險	wei jian	25
+為什仫	wei shen mu	24
+遺莣	wei wang	16
+硪們	wo men	29
+習慣	xi guan	23
+僖歡	xi huan	20
+嘻嘻	xi xi	19
+現茬	xian cha	21
+苡後	yi hou	18
+一射击	yi she ji	37
+遊戲	you hu	14
+圉諨	yu fu	22
+緣紛	yuan fen	15
+傆唻	yuan lai	17
+在軤	zai hu	2
+洅泘	zai hu	3
+蚤扌	zao ti	34
+怎仫	zen mu	5
+眞伈	zhen xin	1
+倁噵	zhi dao	8
+値嘚	zhi de	4
+終於	zhong yu	7
+凖偹	zhun bei	10
+嗞菋	zi wei	6
+縂兯	zong han	9

@@ -1,0 +1,261 @@
+# 词库名称: 舰队收藏
+# 词库分类: 策略经营
+# 词库描述: 《舰队Collection》是角川游戏开发，由DMM.com营运的网页游戏。游戏以第二次世界大战时期的日本帝国海军军舰为题材。玩家可以在游戏内一边收集军舰拟人化的角色“舰娘”，一边将已经收集到的舰娘强化并改造，最后在战斗中打倒深海栖舰，成就无敌的联合舰队。
+# 词条样例: 舰队collection、夜战、长门、伊势、雪风、岛风
+# 解析词数: 254
+# 解析异常: 0
+
+阿贺野	a he ye	145
+阿武隈	a wu wei	160
+爱宕	ai dang	188
+白露	bai lu	177
+白雪	bai xue	237
+拜月神教	bai yue shen jiao	18
+浜风	bang feng	133
+爆雷	bao lei	76
+北方萝莉	bei fang luo li	41
+北上	bei shang	228
+比叡	bi rui	224
+补给船	bu ji chuan	25
+不知火	bu zhi huo	166
+彩云	cai yun	67
+苍龙	cang long	240
+长波	chang bo	146
+长良	chang liang	206
+长门	chang men	248
+长月	chang yue	213
+朝潮	chao chao	171
+赤城	chi cheng	243
+初春	chu chun	181
+初风	chu feng	156
+初霜	chu shuang	178
+初雪	chu xue	236
+川内	chuan nei	202
+吹雪	chui xue	238
+春雨	chun yu	123
+从云	cong yun	234
+叢云	cong yun	233
+村雨	cun yu	174
+大潮	da chao	170
+大淀	da dian	128
+大凤	da feng	140
+大和	da he	151
+大井	da jing	229
+大鲸	da jing	127
+呆毛湾	dai mao wan	5
+单冠湾	dan guan wan	7
+单装高角炮	dan zhuang gao jiao pao	111
+单装机铳	dan zhuang ji chong	86
+单装机枪	dan zhuang ji qiang	83
+单装炮	dan zhuang pao	113
+岛风	dao feng	239
+电探	dian tan	114
+对空电探	dui kong dian tan	93
+对水上电探	dui shui shang dian tan	92
+对水上电探改四	dui shui shang dian tan gai si	54
+多摩	duo mo	208
+二航战	er hang zhan	250
+二式舰上观测机	er shi jian shang guan ce ji	61
+飞龙	fei long	241
+非提	fei ti	15
+飞鹰	fei ying	183
+凤翔	feng xiang	223
+风云	feng yun	120
+敷波	fu bo	231
+副炮	fu pao	115
+扶桑	fu sang	222
+改良型舰本式缶	gai liang xing jian ben shi fou	91
+高角炮	gao jiao pao	60
+高雄	gao xiong	189
+皋月	gao yue	215
+谷风	gu feng	132
+古鹰	gu ying	196
+鬼怒	gui nu	161
+黑潮	hei chao	165
+黑岩莉莉	hei yan li li	38
+黑岩撸爷	hei yan lu ye	32
+横须贺	heng xu he	11
+红莉莉	hong li li	39
+红撸	hong lu	36
+红撸爷	hong lu ye	34
+后期型驱逐	hou qi xing qu zhu	31
+荒潮	huang chao	168
+彗星	hui xing	96
+彗星一二型甲	hui xing yi er xing jia	64
+磯波	ji bo	232
+机铳	ji chong	87
+矶风	ji feng	134
+机枪	ji qiang	84
+甲标	jia biao	80
+甲标的甲	jia biao di jia	81
+加古	jia gu	195
+加贺	jia he	242
+舰队司令部设施	jian dui si ling bu she shi	47
+间宫	jian gong	118
+间宫灯	jian gong deng	22
+舰首鱼雷	jian shou yu lei	63
+舰艇维修设施	jian ting wei xiu she shi	56
+江草队	jiang cao dui	52
+僵尸丸	jiang shi wan	138
+金刚	jin gang	227
+金莉莉	jin li li	40
+金撸	jin lu	35
+金撸爷	jin lu ye	33
+九八式水上侦察机	jiu ba shi shui shang zhen cha ji	50
+九九式舰爆	jiu jiu shi jian bao	97
+九六式舰战	jiu liu shi jian zhan	100
+九七式舰攻	jiu qi shi jian gong	103
+九三式水中听音机	jiu san shi shui zhong ting yin ji	72
+九四式爆雷投射机	jiu si shi bao lei tou she ji	75
+酒匂	jiu xiong	142
+九一式彻甲弹	jiu yi shi che jia dan	88
+巨根	ju gen	108
+菊月	ju yue	212
+卷云	juan yun	147
+空母栖鬼	kong mu qi gui	43
+空母栖姬	kong mu qi ji	44
+辣条湾	la tiao wan	4
+离岛萝莉	li dao luo li	42
+利根	li gen	185
+连装高角炮	lian zhuang gao jiao pao	110
+连装机铳	lian zhuang ji chong	85
+连装机枪	lian zhuang ji qiang	82
+连装炮	lian zhuang pao	112
+连装喷进炮	lian zhuang pen jin pao	70
+凉风	liang feng	172
+烈风	lie feng	98
+烈风改	lie feng gai	68
+绫波	ling bo	230
+铃谷	ling gu	153
+零式舰战型	ling shi jian zhan xing	99
+零式水上观测机	ling shi shui shang guan ce ji	62
+零式水上侦察机	ling shi shui shang zhen cha ji	95
+流星	liu xing	101
+流星改	liu xing gai	69
+六一空	liu yi kong	46
+龙凤	long feng	126
+龙田	long tian	219
+龙骧	long xiang	218
+陆奥	lu ao	247
+鹿屋基地	lu wu ji di	8
+撸爷	lu ye	37
+罗盘娘	luo pan niang	19
+马路由	ma lu you	137
+满潮	man chao	169
+猫吊	mao diao	20
+猫神	mao shen	21
+卯月	mao yue	135
+美提	mei ti	12
+弥生	mi sheng	136
+妙高	miao gao	193
+名取	ming qu	204
+明石	ming shi	129
+摩耶	mo ye	187
+木曾	mu ceng	207
+睦月	mu yue	217
+那柯	na ke	200
+那智	na zhi	192
+能代	neng dai	144
+鸟海	niao hai	186
+欧提	ou ti	14
+浦风	pu feng	131
+千代田	qian dai tian	198
+千岁	qian sui	199
+强化型舰本式缶	qiang hua xing jian ben shi fou	90
+轻空母	qing kong mu	24
+清霜	qing shuang	121
+轻巡	qing xun	29
+青叶	qing ye	194
+秋津丸	qiu jin wan	139
+球磨	qiu mo	209
+秋云	qiu yun	150
+驱逐	qu zhu	30
+日向	ri xiang	245
+如月	ru yue	216
+瑞凤	rui feng	158
+瑞鹤	rui he	162
+瑞云	rui yun	94
+若叶	ruo ye	179
+三连装炮	san lian zhuang pao	109
+三日月	san ri yue	210
+三式爆雷投射机	san shi bao lei tou she ji	74
+三式弹	san shi dan	89
+三式水中探信仪	san shi shui zhong tan xin yi	71
+三隈	san wei	157
+山城	shan cheng	221
+神通	shen tong	201
+深雪	shen xue	235
+时津风	shi jin feng	125
+矢矧	shi shen	143
+时雨	shi yu	176
+试制	shi zhi	48
+刷闪	shua shan	23
+水听	shui ting	73
+四连装酸素鱼雷	si lian zhuang suan su yu lei	104
+宿毛湾	su mao wan	6
+酸素鱼雷	suan su yu lei	106
+损管	sun guan	78
+隼鹰	sun ying	182
+塔威塔威	ta wei ta wei	1
+探照灯	tan zhao deng	58
+弹着观测射击	tan zhe guan ce she ji	252
+天津风	tian jin feng	130
+天龙	tian long	220
+天山	tian shan	102
+望月	wang yue	211
+文莱泊地	wen lai bo di	2
+文月	wen yue	214
+雾岛	wu dao	225
+舞风	wu feng	155
+吴港	wu gang	10
+五航战	wu hang zhan	249
+五连装酸素鱼雷	wu lian zhuang suan su yu lei	105
+五十铃	wu shi ling	205
+五月雨	wu yue yu	173
+武藏	wu zang	141
+夕立	xi li	175
+夕云	xi yun	148
+夕雲	xi yun	149
+夕张	xi zhang	159
+祥凤	xiang feng	164
+翔鹤	xiang he	163
+信浓	xin nong	119
+新型高温高压缶	xin xing gao wen gao ya fou	55
+熊野	xiong ye	152
+雪风	xue feng	244
+亚提	ya ti	13
+岩川	yan chuan	3
+阳炎	yang yan	167
+夜战	ye zhan	253
+夜战大魔王	ye zhan da mo wang	17
+夜战主义	ye zhan zhu yi	16
+夜侦	ye zhen	49
+一航战	yi hang zhan	251
+衣笠	yi li	154
+伊良湖	yi liang hu	117
+伊势	yi shi	246
+应急修理女神	ying ji xiu li nv shen	77
+应急修理要员	ying ji xiu li yao yuan	79
+由良	you liang	203
+友永队	you yong dui	53
+羽黑	yu hei	190
+鱼雷	yu lei	107
+云龙	yun long	124
+运输桶	yun shu tong	57
+早霜	zao shuang	122
+增设装置	zeng she zhuang zhi	59
+战舰	zhan jian	28
+战舰栖姬	zhan jian qi ji	45
+战巡	zhan xun	27
+照明弹	zhao ming dan	51
+震电改	zhen dian gai	65
+榛名	zhen ming	226
+重雷装战列巡洋舰	zhong lei zhuang zhan lie xun yang jian	26
+昼战	zhou zhan	254
+筑摩	zhu mo	184
+主炮	zhu pao	116
+紫电改二	zi dian gai er	66
+子日	zi ri	180
+足柄	zu bing	191
+最上	zui shang	197
+佐世保	zuo shi bao	9

@@ -1,0 +1,141 @@
+# 词库名称: IMCA
+# 词库分类: Dota
+# 词库描述: imca是继imba后的一个新图，继承了imba英雄的技能，抽奖更容易获得神器 技能大规模加强。 其内容比之imba更加注重人品，随机性更加强，物品改动也更强大，比imba更适合休闲娱乐。 基于imba3.80d版本，游戏版本为1.24e及以上的魔兽争霸3，在11对战平台imca专房里面可以找得到 现在最新版本为：IMCA 1.08E2。目前IMCA 1.10正在筹备之中。
+# 词条样例: 超越神的杀戮、富二代、淫兽、一个能打的都没有、叶问转世、千年王八万年龟
+# 解析词数: 134
+# 解析异常: 0
+
+爱坑队友的	ai keng dui you de	13
+爱卖萌的	ai mai meng de	73
+爱切假腿的	ai qie jia tui de	61
+哎哟我不艹你爸	ai yo wo bu ao ni ba	84
+巴洛特	ba luo te	126
+巴麻美	ba ma mei	133
+暴发户	bao fa hu	16
+被兔子咬了	bei tu zi yao le	87
+比利海灵顿	bi li hai ling dun	56
+变态不死杀人狂	bian tai bu si sha ren kuang	118
+不想当幽鬼的	bu xiang dang you gui de	2
+不幸啊	bu xing a	47
+不幸的	bu xing de	46
+不幸的戒指	bu xing de jie zhi	45
+超负荷运转	chao fu he yun zhuan	39
+超鬼后第一次杀死敌人	chao gui hou di yi ci sha si di ren	88
+超威蓝猫	chao wei lan mao	94
+超越神的杀戮	chao yue shen de sha lu	130
+超越神的杀戮时被人击杀	chao yue shen de sha lu shi bei ren ji sha	85
+城管	cheng guan	75
+城管一到片甲不留	cheng guan yi dao pian jia bu liu	76
+充能	chong neng	57
+抽奖获得科多兽	chou jiang huo de ke duo shou	70
+从月球而来的	cong yue qiu er lai de	59
+摧毁对方泉水	cui hui dui fang quan shui	123
+大家的炮友	da jia de pao you	49
+大脑过热的	da nao guo re de	38
+大炮	da pao	48
+得道成仙的	de dao cheng xian de	131
+爹还剩口气呐	die hai sheng kou qi na	82
+对不起我是卧底	dui bu qi wo shi wo di	109
+恶魔猎手	e mo lie shou	6
+法克草泥马	fa ke cao ni ma	67
+凡夫俗子	fan fu su zi	99
+风剑	feng jian	40
+富二代	fu er dai	128
+福利放送者	fu li fang song zhe	112
+俯视众渣的	fu shi zhong zha de	83
+更大的土豪	geng da de tu hao	27
+更富的富二代	geng fu de fu er dai	26
+更贫的贫下中农	geng pin de pin xia zhong nong	22
+更穷的穷棒子	geng qiong de qiong bang zi	23
+贵族圆环	gui zu yuan huan	28
+果然还是很欠抽的	guo ran hai shi hen qian chou de	53
+海涛教你切假腿	hai tao jiao ni qie jia tui	62
+毫无追求的	hao wu zhui qiu de	105
+喝得有点多的	he de you dian duo de	68
+和蓝龙妹子合体了	he lan long mei zi he ti le	11
+红色有角	hong se you jiao	78
+花痴	hua chi	33
+花十块钱买了如来神掌的	hua shi kuai qian mai le ru lai shen zhang de	97
+花枝招展	hua zhi zhao zhan	31
+灰烬使者	hui jin shi zhe	15
+基尔加丹	ji er jia dan	18
+金闪闪的	jin shan shan de	121
+救世主	jiu shi zhu	98
+巨龙之怒塔雷苟萨的寄魂杖	ju long zhi nu ta lei gou sa de ji hun zhang	9
+绝版称号	jue ban cheng hao	110
+绝版称号杀死杀熊者	jue ban cheng hao sha si sha xiong zhe	63
+军旅好基友	jun lv hao ji you	111
+看你那熊样	kan ni na xiong yang	65
+看我不坑死你们	kan wo bu keng si ni men	14
+葵花宝典的作者	kui hua bao dian de zuo zhe	124
+来看爹的攻击速度啊	lai kan die de gong ji su du a	54
+蓝龙	lan long	7
+蓝杖	lan zhang	8
+乐极生悲的	le ji sheng bei de	86
+两把埃辛诺斯战刃	liang ba ai xin nuo si zhan ren	4
+两个裂魂之剑	liang ge lie hun zhi jian	35
+六把狂战斧	liu ba kuang zhan fu	96
+美酒节的佳酿	mei jiu jie de jia niang	69
+南瓜头	nan gua tou	42
+你不是平田君	ni bu shi ping tian jun	100
+你才是幽鬼你全家都是幽鬼	ni cai shi you gui ni quan jia dou shi you gui	3
+你大爷	ni da ye	81
+你们这群庶民啊	ni men zhe qun shu min a	30
+炮友百人斩	pao you bai ren zhan	50
+贫下中农	pin xia zhong nong	24
+骑兵	qi bing	72
+其实我是乌龟转世	qi shi wo shi wu gui zhuan shi	52
+千里之外的	qian li zhi wai de	92
+千年王八万年龟	qian nian wang ba wan nian gui	116
+穷棒子	qiong bang zi	25
+让你们断子绝孙	rang ni men duan zi jue sun	125
+人参淫家	ren shen yin jia	10
+人形自走爆菊炮	ren xing zi zou bao ju pao	117
+肉山他爸	rou shan ta ba	101
+肉山他哥	rou shan ta ge	103
+三倍速的	san bei su de	77
+杀死队友	sha si dui you	107
+上来就骂街的	shang lai jiu ma jie de	66
+神兽	shen shou	79
+噬魂师	shi hun shi	36
+双刃的	shuang ren de	5
+双头的	shuang tou de	43
+霜之哀伤	shuang zhi ai shang	12
+谁说老子没头了	shui shuo lao zi mei tou le	44
+死了七次的	si le qi ci de	20
+索利达尔群星之怒	suo li da er qun xing zhi nu	17
+天魔黑兔之死	tian mo hei tu zhi si	21
+天天超值大酬宾	tian tian chao zhi da chou bin	102
+童年的杀熊者	tong nian de sha xiong zhe	64
+透明人间	tou ming ren jian	91
+土豪	tu hao	129
+兔子	tu zi	89
+王牌卧底	wang pai wo di	108
+为了和平与正义	wei le he ping yu zheng yi	115
+位列仙班	wei lie xian ban	132
+闻够了没	wen gou le mei	34
+我就是来卖萌的	wo jiu shi lai mai meng de	74
+我是草泥马	wo shi cao ni ma	80
+我有知识我自豪	wo you zhi shi wo zi hao	95
+我这辈子又值了	wo zhe bei zi you zhi le	104
+乌龟	wu gui	51
+无尽长夜法杖	wu jin chang ye fa zhang	58
+无头学姐异闻录	wu tou xue jie yi wen lu	134
+兄贵	xiong gui	55
+虚灵	xu ling	37
+夜明前的琉璃色	ye ming qian de liu li se	60
+叶问转世	ye wen zhuan shi	119
+一个能打的都没有	yi ge neng da de dou mei you	120
+淫兽	yin shou	127
+英雄王	ying xiong wang	122
+幽鬼降临	you gui jiang lin	1
+有码的	you ma de	71
+浴衣	yu yi	32
+这辈子值了	zhe bei zi zhi le	106
+这兔子急了	zhe tu zi ji le	90
+众星之子	zhong xing zhi zi	19
+周杰伦和费玉清是一对好基友	zhou jie lun he fei yu qing shi yi dui hao ji you	93
+逐风者	zhu feng zhe	41
+自称贵族的	zi cheng gui zu de	29
+自虐狂	zi nue kuang	114
+自杀	zi sha	113

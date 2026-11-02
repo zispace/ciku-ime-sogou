@@ -1,0 +1,90 @@
+# 词库名称: 热血江湖词库1
+# 词库分类: 网游
+# 词库描述: 能力有限暂时上传这么多
+# 词条样例: 刀剑笑、正派、邪派、平十指、比武台
+# 解析词数: 83
+# 解析异常: 0
+
+百宝阁	bai bao ge	47
+百武关	bai wu guan	9
+暴医	bao yi	14
+北海冰宫	bei hai bing gong	8
+比武台	bi wu tai	67
+冰魄寒玉石	bing po han yu shi	2
+长白丹	chang bai dan	51
+成品装备	cheng pin zhuang bei	1
+穿针引线	chuan zhen yin xian	48
+大宝	da bao	82
+打手	da shou	23
+大土	da tu	72
+单刷	dan shua	65
+刀剑笑	dao jian xiao	81
+防御石头	fang yu shi tou	18
+飞虎台	fei hu tai	62
+攻击力	gong ji li	19
+寒玉石	han yu shi	30
+红凤凰	hong feng huang	39
+胡银花	hu yin hua	37
+花有缺	hua you que	69
+回柳身法	hui liu shen fa	11
+混元金刚石	hun yuan jin gang shi	3
+技能打手	ji neng da shou	17
+交易	jiao yi	43
+金刚石	jin gang shi	7
+金香玉	jin xiang yu	74
+精炼九转丹	jing lian jiu zhuan dan	56
+炼仙	lian xian	55
+令狐二中	ling hu er zhong	28
+灵兽	ling shou	50
+柳善府	liu shan fu	52
+柳絮	liu xu	41
+柳正关	liu zheng guan	61
+陆小凰	lu xiao huang	34
+玛瑙石	ma nao shi	6
+门派战甲	men pai zhan jia	10
+门主	men zhu	21
+慕容光	mu rong guang	27
+南明湖	nan ming hu	25
+披风	pi feng	49
+平十指	ping shi zhi	73
+气功	qi gong	13
+千晓生	qian xiao sheng	32
+强化石	qiang hua shi	31
+群刀	qun dao	16
+热血	re xue	45
+热血江湖	re xue jiang hu	83
+热血石	re xue shi	29
+热血元宝	re xue yuan bao	46
+任务	ren wu	20
+三邪关	san xie guan	36
+神武门	shen wu men	63
+狮子吼	shi zi hou	54
+兽灵丹	shou ling dan	5
+刷湖	shua hu	66
+天启银尊符	tian qi yin zun fu	57
+铁甲	tie jia	64
+通宵求组	tong xiao qiu zu	24
+土灵符	tu ling fu	71
+退出门派	tui chu men pai	22
+万寿阁	wan shou ge	38
+韦白白白	wei bai bai bai	26
+温晓余	wen xiao yu	68
+武功	wu gong	44
+无极金尊符	wu ji jin zun fu	58
+五色神丹	wu se shen dan	59
+悟神丹	wu shen dan	53
+无天阁	wu tian ge	33
+萧春水	xiao chun shui	40
+小香	xiao xiang	75
+邪派	xie pai	77
+幸运符	xing yun fu	4
+泫勃派	xuan bo pai	79
+泫勃派门主	xuan bo pai men zhu	80
+玄武赤炼符天	xuan wu chi lian fu tian	70
+医生	yi sheng	15
+银娇龙	yin jiao long	76
+真武绝击	zhen wu jue ji	12
+正派	zheng pai	78
+周叔通	zhou shu tong	35
+竹林	zhu lin	60
+装备	zhuang bei	42

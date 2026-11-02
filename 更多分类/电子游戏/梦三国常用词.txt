@@ -1,0 +1,76 @@
+# 词库名称: 梦三国常用词
+# 词库分类: 策略经营
+# 词库描述: 欢迎补充
+# 词条样例: 军团、蜀国、魏国、士兵、上路miss、下路miss
+# 解析词数: 69
+# 解析异常: 0
+
+阿斗	a dou	10
+卞玉儿	bian yu er	33
+兵粮	bing liang	64
+曹节	cao jie	23
+曹丕	cao pi	43
+曹仁	cao ren	14
+陈普	chen pu	18
+陈昱	chen yu	22
+大象	da xiang	13
+典韦	dian wei	32
+貂蝉	diao chan	47
+董卓	dong zhuo	50
+二刘	er liu	3
+甘宁	gan ning	38
+公孙瓒	gong sun zan	36
+钩子	gou zi	15
+管亥	guan hai	56
+关平	guan ping	60
+关羽	guan yu	41
+红杖	hong zhang	1
+华雄	hua xiong	54
+黄月英	huang yue ying	42
+贾诩	jia xu	16
+军团	jun tuan	69
+凌统	ling tong	27
+刘备	liu bei	30
+刘表	liu biao	25
+刘璋	liu zhang	35
+吕布	lv bu	48
+吕轲	lv ke	9
+马超	ma chao	20
+梦凌统	meng ling tong	26
+梦三币	meng san bi	62
+梦小乔	meng xiao qiao	39
+奶爸	nai ba	6
+奶妈	nai ma	5
+浦沅	pu yuan	61
+全中	quan zhong	2
+三曹	san cao	4
+圣剑	sheng jian	12
+士兵	shi bing	63
+狮子	shi zi	11
+蜀国	shu guo	68
+双雄	shuang xiong	49
+死皇	si huang	57
+司马懿	si ma yi	51
+孙策	sun ce	37
+孙坚	sun jian	28
+孙尚香	sun shang xiang	29
+魏国	wei guo	67
+吴国	wu guo	66
+夏侯惇	xia hou dun	45
+夏侯渊	xia hou yuan	46
+小孩	xiao hai	8
+小乔	xiao qiao	40
+辛宪英	xin xian ying	7
+徐晃	xu huang	24
+徐庶	xu shu	21
+严白虎	yan bai hu	53
+炎帝	yan di	58
+袁术	yuan shu	52
+月英	yue ying	59
+张飞	zhang fei	44
+张角	zhang jiao	55
+张辽	zhang liao	34
+张昭	zhang zhao	17
+中立	zhong li	65
+周瑜	zhou yu	19
+诸葛亮	zhu ge liang	31

@@ -1,0 +1,239 @@
+# 词库名称: 大话西游外传
+# 词库分类: 大话西游
+# 词库描述: 该词库词条正在征集中
+# 词条样例: 大话西游外传、普陀、界碑、召唤兽、自主、免费
+# 解析词数: 232
+# 解析异常: 0
+
+爱生活爱大外	ai sheng huo ai da wai	201
+安抚	an fu	21
+傲来	ao lai	74
+白骨	bai gu	226
+白骨洞	bai gu dong	56
+版主	ban zhu	230
+帮派	bang pai	217
+帮派副本	bang pai fu ben	49
+报恩	bao en	110
+保护	bao hu	113
+被动	bei dong	192
+北冥	bei ming	65
+必杀	bi sha	213
+冰封	bing feng	118
+并免疫接下来两次攻击	bing mian yi jie xia lai liang ci gong ji	169
+并且下回合不能行动	bing qie xia hui he bu neng xing dong	149
+残忍	can ren	208
+长安客栈	chang an ke zhan	83
+长风坊	chang feng fang	57
+迟钝	chi dun	205
+重生	chong sheng	17
+丑男	chou nan	99
+出场后处于隐身状态	chu chang hou chu yu yin shen zhuang tai	181
+楚歌	chu ge	45
+慈航	ci hang	16
+聪颖	cong ying	214
+大话西游外传	da hua xi you wai zhuan	232
+打界碑受崇拜	da jie bei shou chong bai	225
+大唐东	da tang dong	71
+大唐南	da tang nan	72
+大外	da wai	231
+单体伤害法术	dan ti shang hai fa shu	131
+丹霞旭日	dan xia xu ri	50
+当铺	dang pu	76
+地府	di fu	70
+低级	di ji	190
+第一楼	di yi lou	75
+蝶翼	die yi	87
+东药	dong yao	81
+东杂	dong za	80
+对对方造成一次强力的伤害	dui dui fang zao cheng yi ci qiang li de shang hai	150
+对封系法术无效	dui feng xi fa shu wu xiao	172
+对目标进行一次强力的武技攻击	dui mu biao jin xing yi ci qiang li de wu ji gong ji	146
+对其他敌方单位造成附加伤	dui qi ta di fang dan wei zao cheng fu jia shang	141
+躲闪	duo shan	211
+法术暴击	fa shu bao ji	212
+法术躲闪	fa shu duo shan	198
+法术防御	fa shu fang yu	203
+法术护盾一定几率被攻击后	fa shu hu dun yi ding ji lv bei gong ji hou	167
+法术伤害的一定百分	fa shu shang hai de yi ding bai fen	121
+法术专注	fa shu zhuan zhu	202
+反击	fan ji	193
+反射	fan she	162
+反弹符	fan tan fu	25
+反震	fan zhen	187
+方寸	fang cun	227
+方寸山	fang cun shan	63
+防御	fang yu	204
+丰都	feng du	62
+凤凰	feng huang	4
+风卷残云	feng juan can yun	124
+风怒	feng nu	129
+风袭	feng xi	42
+副本	fu ben	216
+敷灵珠	fu ling zhu	105
+复生	fu sheng	185
+高级	gao ji	191
+高老庄	gao lao zhuang	55
+隔山打牛	ge shan da niu	142
+宫城	gong cheng	82
+攻击效果	gong ji xiao guo	199
+管家	guan jia	78
+关山月	guan shan yue	39
+观音咒	guan yin zhou	13
+广寒宫	guang han gong	9
+归元符	gui yuan fu	30
+寒假活动	han jia huo dong	54
+红蔷	hong qiang	98
+洪州	hong zhou	61
+狐不归	hu bu gui	97
+花果山	hua guo shan	68
+画魂	hua hun	86
+黄泉村	huang quan cun	69
+回合网络	hui he wang luo	219
+回魔	hui mo	177
+慧眼观心	hui yan guan xin	10
+回源	hui yuan	26
+火攻	huo gong	130
+急速	ji su	165
+坚韧意志	jian ren yi zhi	197
+减速	jian su	135
+江州	jiang zhou	60
+界碑	jie bei	224
+解除不良状态	jie chu bu liang zhuang tai	173
+金刚现	jin gang xian	20
+进化凤凰	jin hua feng huang	3
+进化天将	jin hua tian jiang	1
+进化无常	jin hua wu chang	5
+金山寺	jin shan si	58
+金针术	jin zhen shu	23
+净化	jing hua	111
+精准	jing zhun	206
+枯荷听雨	ku he ting yu	18
+狂浪袭	kuang lang xi	127
+昆仑	kun lun	7
+昆仑山	kun lun shan	64
+雷动九天	lei dong jiu tian	123
+雷击	lei ji	128
+李代桃僵	li dai tao jiang	106
+力燃烧	li ran shao	144
+莲花落	lian hua lao	22
+裂云	lie yun	46
+灵心符	ling xin fu	27
+六阳融雪	liu yang rong xue	147
+轮回司	lun hui si	59
+落雷符	luo lei fu	36
+麻痹	ma bi	115
+满弓刀	man gong dao	38
+每回合恢复若干魔法	mei hui he hui fu ruo gan mo fa	176
+每回合恢复若干气血	mei hui he hui fu ruo gan qi xue	178
+每回合自动	mei hui he zi dong	174
+媚灵狐	mei ling hu	95
+门派帮派	men pai bang pai	218
+免费	mian fei	220
+面状态技能	mian zhuang tai ji neng	137
+秒行无助	miao xing wu zhu	15
+灭灵	mie ling	119
+敏捷	min jie	209
+冥冥符	ming ming fu	24
+目标气血越足受伤越重	mu biao qi xue yue zu shou shang yue zhong	145
+慕容	mu rong	102
+男狐	nan hu	96
+皮影仙	pi ying xian	88
+破甲	po jia	138
+普渡	pu du	14
+普陀	pu tuo	228
+气血越低武技伤害越高	qi xue yue di wu ji shang hai yue gao	154
+牵小牛	qian xiao niu	91
+潜渊符	qian yuan fu	29
+钱庄	qian zhuang	77
+强身	qiang shen	215
+强身符	qiang shen fu	33
+青龙星图玩法	qing long xing tu wan fa	52
+青衫隐隐	qing shan yin yin	93
+秋水慢	qiu shui man	19
+驱散	qu san	11
+驱邪	qu xie	109
+群体伤害法术	qun ti shang hai fa shu	125
+入梦符	ru meng fu	34
+若已触发复生或诈死则不会触发	ruo yi chu fa fu sheng huo zha si ze bu hui chu fa	156
+三昧真火	san mei zhen huo	126
+杀破狼	sha po lang	92
+歃血盟	sha xue meng	43
+舍身一击	she shen yi ji	148
+射熏符	she xun fu	32
+深睡符	shen shui fu	35
+神佑	shen you	12
+受到封印法术的时候	shou dao feng yin fa shu de shi hou	161
+受到武技攻击后	shou dao wu ji gong ji hou	189
+水玲珑	shui ling long	84
+水淹	shui yan	132
+顺手牵羊	shun shou qian yang	44
+死亡后有一定几率复生	si wang hou you yi ding ji lv fu sheng	184
+太上老君悬赏任务	tai shang lao jun xuan shang ren wu	53
+澹台却邪	tan tai que xie	94
+提高武技和法术躲闪	ti gao wu ji he fa shu duo shan	163
+提高招架率和法术躲闪率	ti gao zhao jia lv he fa shu duo shan lv	194
+天宫	tian gong	8
+天将	tian jiang	2
+天山雪	tian shan xue	103
+铁骑龙城	tie qi long cheng	37
+万寿山	wan shou shan	66
+未参加过本场战斗的召唤兽入场	wei can jia guo ben chang zhan dou de zhao huan shou ru chang	157
+威吓	wei he	108
+无常	wu chang	6
+武技攻击对对方造成一定伤害	wu ji gong ji dui dui fang zao cheng yi ding shang hai	143
+武技攻击后一定几率	wu ji gong ji hou yi ding ji lv	152
+武技攻击命中后	wu ji gong ji ming zhong hou	136
+武技攻击造成的伤害	wu ji gong ji zao cheng de shang hai	139
+乌斯藏	wu si zang	67
+武尊神	wu zun shen	90
+牺牲	xi sheng	112
+牺牲若干法力吸收一定伤害	xi sheng ruo gan fa li xi shou yi ding shang hai	166
+吸血	xi xue	140
+西杂	xi za	79
+陷害	xian hai	114
+潇湘	xiao xiang	101
+腥风血雨	xing feng xue yu	122
+幸运	xing yun	195
+熊猫	xiong mao	85
+修行	xiu xing	207
+蓄力攻击	xu li gong ji	151
+玄天姬	xuan tian ji	89
+眩晕	xuan yun	134
+雪人	xue ren	31
+巽风	xun feng	116
+阳关	yang guan	73
+瑶池	yao chi	229
+一定几率使对方昏迷一回合	yi ding ji lv shi dui fang hun mi yi hui he	133
+一定几率在若干回合内	yi ding ji lv zai ruo gan hui he nei	164
+易水寒	yi shui han	104
+隐身	yin shen	182
+有几率转化为自身气血	you ji lv zhuan hua wei zi shen qi xue	120
+游戏	you xi	222
+有一定几率返还封印法术效果	you yi ding ji lv fan huan feng yin fa shu xiao guo	160
+有一定几率反震法术伤害	you yi ding ji lv fan zhen fa shu shang hai	186
+有一定几率进行武技反击	you yi ding ji lv jin xing wu ji fan ji	188
+遇到必死的攻击时	yu dao bi si de gong ji shi	170
+与复生术相冲突	yu fu sheng shu xiang chong tu	168
+御前科举	yu qian ke ju	51
+与诈死技能相冲突	yu zha si ji neng xiang chong tu	183
+援助	yuan zhu	159
+云水怒	yun shui nu	28
+再生	zai sheng	179
+诈死	zha si	171
+斩鞍	zhan an	48
+斩龙决	zhan long jue	41
+召唤兽	zhao huan shou	223
+召唤所携带召唤兽中经验值最高	zhao huan suo xie dai zhao huan shou zhong jing yan zhi zui gao	158
+招架	zhao jia	210
+挣扎	zheng zha	155
+直附	zhi fu	196
+致死	zhi si	153
+中军置酒	zhong jun zhi jiu	47
+主动攻击将会现身	zhu dong gong ji jiang hui xian shen	180
+朱邪铁勒	zhu xie tie le	100
+专注	zhuan zhu	200
+灼烧	zhuo shao	117
+自爆	zi bao	107
+自我驱散	zi wo qu san	175
+子夜吴歌	zi ye wu ge	40
+自主	zi zhu	221

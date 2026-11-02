@@ -1,0 +1,105 @@
+# 词库名称: 网游名
+# 词库分类: 网游
+# 词库描述: 收录了许多网游，希望大家能够喜欢
+# 词条样例: 魔兽世界、变形金刚、丝路传说、大话西游、超级跑跑
+# 解析词数: 98
+# 解析异常: 0
+
+傲神传	ao shen zhuan	79
+霸王大陆飚车碧雪情天部族战争	ba wang da lu biao che bi xue qing tian bu zu zhan zheng	78
+宝宝总动员	bao bao zong dong yuan	76
+宝贝坦克	bao bei tan ke	75
+变形金刚	bian xing jin gang	91
+边缘	bian yuan	77
+缤纷学院	bin fen xue yuan	74
+布鲁卡卡	bu lu ka ka	73
+超级跑跑	chao ji pao pao	83
+超级舞者	chao ji wu zhe	95
+大话西游	da hua xi you	89
+刀剑江湖	dao jian jiang hu	96
+反恐炸弹人	fan kong zha dan ren	4
+非常三国	fei chang san guo	65535
+飞飞	fei fei	1
+风火之旅	feng huo zhi lv	7
+疯狂弹头	feng kuang dan tou	65534
+疯狂卡丁车	feng kuang ka ding che	5
+疯狂派对	feng kuang pai dui	2
+疯狂赛车	feng kuang sai che	0
+封神榜	feng shen bang	65533
+凤舞天骄	feng wu tian jiao	6
+封印传说	feng yin chuan shuo	93
+风云	feng yun	3
+光线飞车	guang xian fei che	82
+华夏	hua xia	50
+幻想	huan xiang	49
+机甲世纪	ji jia shi ji	94
+街头篮球	jie tou lan qiu	86
+竞答	jing da	66
+精灵复兴	jing ling fu xing	92
+凯旋	kai xuan	10
+科隆	ke long	12
+科洛斯	ke luo si	9
+快乐西游	kuai le xi you	80
+梦幻西游	meng huan xi you	97
+魔力宝贝	mo li bao bei	85
+魔兽世界	mo shou shi jie	98
+拍拍部落	pai pai bu luo	13
+泡泡火枪手	pao pao huo qiang shou	14
+跑跑卡丁车	pao pao ka ding che	20
+泡泡堂	pao pao tang	19
+飘流幻境	piao liu huan jing	18
+飘飘	piao piao	15
+破天一剑	po tian yi jian	17
+奇迹世界	qi ji shi jie	45
+奇迹	qi mu	48
+奇侠	qi xia	47
+奇域	qi yu	46
+奇缘	qi yuan	44
+强盗爱富商	qiang dao ai fu shang	43
+球	qiu	16
+圈圈叉叉	quan quan cha cha	53
+热血江湖	re xue jiang hu	88
+如来神掌	ru lai shen zhang	84
+三国	san guo	52
+三国豪侠传	san guo hao xia zhuan	36
+三国群英传	san guo qun ying zhuan	28
+三国演义	san guo yan yi	40
+三毛欢乐派	san mao huan le pai	34
+山河	shan he	38
+少林传奇	shao lin chuan qi	39
+神迹	shen ji	30
+什么什么	shen me shen me	35
+神奇	shen qi	26
+神泣	shen qi	23
+神咒	shen zhou	22
+生存	sheng cun	33
+盛大富翁	sheng da fu weng	37
+圣战	sheng zhan	29
+世界领袖	shi jie ling xiu	41
+时空	shi kong	21
+时空之泪	shi kong zhi lei	27
+食神争霸	shi shen zheng ba	25
+数码精灵	shu ma jing ling	31
+树世界	shu shi jie	32
+水浒历险	shui hu li xian	24
+丝路传说	si lu chuan shuo	90
+特种部队	te zhong bu dui	81
+天龙八部	tian long ba bu	87
+完美国际	wan mei guo ji	56
+完美世界	wan mei shi jie	57
+问道	wen dao	58
+武魂	wu hun	54
+武林外传	wu lin wai zhuan	55
+音速	yin su	51
+战国	zhan guo	70
+战国英雄	zhan guo ying xiong	69
+真封神	zhen feng shen	68
+真知探索	zhen zhi tan suo	64
+蒸汽幻想	zheng qi huan xiang	71
+征途	zheng tu	72
+纸客帝国	zhi ke di guo	59
+至尊	zhi zun	62
+至尊天下	zhi zun tian xia	63
+诛仙	zhu xian	61
+壮志凌云	zhuang zhi ling yun	60
+卓越之剑	zhuo yue zhi jian	67

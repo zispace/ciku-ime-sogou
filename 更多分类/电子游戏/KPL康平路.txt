@@ -1,0 +1,29 @@
+# 词库名称: KPL康平路
+# 词库分类: 其他
+# 词库描述: 王者荣耀KPL职业联赛语录（持续更新中）
+# 词条样例: 职业联赛、名刀司命、偷塔、长生、钟意、北诗
+# 解析词数: 22
+# 解析异常: 0
+
+北诗	bei shi	5
+长生	chang sheng	10
+大帅	da shuai	7
+杰斯	jie si	14
+救赎	jiu shu	1
+康平路	kang ping lu	21
+兰息	lan xi	12
+老帅	lao shuai	13
+猫神	mao shen	4
+梦泪	meng lei	15
+名刀司命	ming dao si ming	17
+染详	ran xiang	3
+偷塔	tou ta	16
+王者荣耀	wang zhe rong yao	20
+小凡	xiao fan	2
+小俞	xiao yu	6
+轩染	xuan ran	8
+一诺	yi nuo	11
+职业	zhi ye	19
+职业联赛	zhi ye lian sai	22
+职业选手	zhi ye xuan shou	18
+钟意	zhong yi	9

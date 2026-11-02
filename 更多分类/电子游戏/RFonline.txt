@@ -1,0 +1,134 @@
+# 词库名称: RFonline
+# 词库分类: 网游
+# 词库描述: 网络游戏:国度RFonline 官网:war.5u56.com
+# 词条样例: 羽石、无知、远装、榴弹、族长
+# 解析词数: 127
+# 解析异常: 0
+
+暗系	an xi	10
+冰旋风	bing xuan feng	24
+布理登	bu li deng	7
+超幅	chao fu	78
+超爽	chao shuang	8
+迟缓术	chi huan shu	22
+炽热之矛	chi re zhi mao	29
+赤炎魔灵	chi yan mo ling	47
+纯黑曜石	chun hei yao shi	66
+纯黄玉	chun huang yu	76
+慈悲	ci bei	124
+大地纯黄玉	da di chun huang yu	51
+大幅	da fu	81
+达龚	da gong	49
+德鲁伊	de lu yi	44
+地牢	di lao	83
+地灵缚	di ling fu	20
+地灵黄玉	di ling huang yu	75
+笛仙那	di xian na	40
+靛水晶	dian shui jing	71
+毒素黄玉	du su huang yu	74
+恩宠	en chong	126
+恩惠	en hui	123
+发射器	fa she qi	115
+法师	fa shi	117
+法装	fa zhuang	118
+反叛	fan pan	57
+风灵黑曜石	feng ling hei yao shi	65
+风侵	feng qin	13
+风蚀	feng shi	12
+负面	fu mian	112
+葛立布卷	ge li bu juan	4
+公会战	gong hui zhan	106
+弓招	gong zhao	92
+光镜之罩	guang jing zhi zhao	31
+光之阵	guang zhi zhen	34
+赫卡特	he ka te	108
+黑洞	hei dong	82
+黑曜石	hei yao shi	67
+红宝石	hong bao shi	70
+湖布	hu bu	2
+幻剑浪	huan jian lang	27
+黄宝石	huang bao shi	68
+皇后	huang hou	58
+会神	hui shen	43
+会长	hui zhang	104
+机甲	ji jia	107
+技能禁咒	ji neng jin zhou	21
+技能弱化	ji neng ruo hua	26
+技师	ji shi	97
+机体	ji ti	55
+渐层布里登	jian ceng bu li deng	5
+箭之焰	jian zhi yan	33
+近装	jin zhuang	119
+晶片	jing pian	84
+快攻	kuai gong	42
+快速充能	kuai su chong neng	41
+矿战	kuang zhan	86
+莱客	lai ke	61
+蓝宝石	lan bao shi	69
+蓝水晶	lan shui jing	73
+雷灵黑曜石	lei ling hei yao shi	54
+里奥	li ao	1
+锂恩	li en	3
+炼狱怪	lian yu guai	45
+灵魂禁言	ling hun jin yan	39
+灵魂森德	ling hun sen de	60
+灵魂致盲	ling hun zhi mang	38
+榴弹	liu dan	116
+螺旋顶	luo xuan ding	85
+落陨石	luo yun shi	28
+绿水晶	lv shui jing	72
+魔闪	mo shan	91
+魔战	mo zhan	88
+耐火红宝石	nai huo hong bao shi	52
+女王	nv wang	59
+帕依德	pa yi de	109
+叛变	pan bian	56
+旁系	pang xi	93
+炮装	pao zhuang	120
+沙尘狂暴	sha chen kuang bao	18
+闪魔	shan mo	89
+伤害解除	shang hai jie chu	16
+神智溃击	shen zhi kui ji	23
+圣系	sheng xi	11
+圣愈术	sheng yu shu	35
+守卫塔	shou wei ta	77
+水连珠	shui lian zhu	25
+四系	si xi	9
+酸焰怪	suan yan guai	46
+天惩	tian cheng	14
+天使水晶	tian shi shui jing	64
+停技	ting ji	37
+停术	ting shu	36
+团体战	tuan ti zhan	105
+挖矿机	wa kuang ji	102
+微幅	wei fu	79
+舞光术	wu guang shu	30
+无人	wu ren	103
+无知	wu zhi	125
+希尔布里登	xi er bu li deng	6
+小幅	xiao fu	80
+消图	xiao tu	50
+旋风攻击	xuan feng gong ji	15
+依德	yi de	63
+依拉纳	yi la na	110
+伊岚	yi lan	62
+伊西斯	yi xi si	111
+羽石	yu shi	127
+远技	yuan ji	96
+圆焰阵	yuan yan zhen	32
+远战	yuan zhan	90
+远装	yuan zhuang	121
+憎恶	zeng wu	122
+战法	zhan fa	87
+战技	zhan ji	95
+召唤兽	zhao huan shou	48
+侦测	zhen ce	17
+真实黑曜石	zhen shi hei yao shi	53
+指环	zhi huan	114
+致命毒素	zhi ming du su	19
+直系	zhi xi	94
+组队	zu dui	98
+族聊	zu liao	99
+族使	zu shi	101
+族讯	zu xun	100
+族长	zu zhang	113

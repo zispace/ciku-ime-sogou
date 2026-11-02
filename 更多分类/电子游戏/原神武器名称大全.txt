@@ -1,0 +1,236 @@
+# 词库名称: 原神武器名称大全
+# 词库分类: 角色扮演
+# 词库描述: 原神武器名称大全
+# 词条样例: 狼的武功歌、虹蛇的雨弦、真语秘匣、纺夜天镜、猎人之径
+# 解析词数: 229
+# 解析异常: 0
+
+阿莫斯之弓	a mo si zhi gong	96
+暗铁剑	an tie jian	23
+暗巷的酒与诗	an xiang de jiu yu shi	38
+暗巷猎手	an xiang lie shou	39
+暗巷闪光	an xiang shan guang	40
+白辰之环	bai chen zhi huan	103
+白铁大剑	bai tie da jian	11
+白影剑	bai ying jian	59
+白缨枪	bai ying qiang	20
+白雨心弦	bai yu xin xian	167
+碧落之珑	bi luo zhi long	136
+便携动力锯	bian xie dong li ju	150
+波乱月白经津	bo luan yue bai jing jin	121
+不灭月华	bu mie yue hua	109
+裁断	cai duan	168
+裁叶萃光	cai ye cui guang	215
+苍翠猎弓	cang cui lie gong	48
+苍古自由之誓	cang gu zi you zhi shi	178
+苍纹角杯	cang wen jiao bei	177
+苍耀	cang yao	201
+测距规	ce ju gui	153
+辰砂之纺锤	chen sha zhi fang chui	116
+尘世之锁	chen shi zhi suo	88
+乘浪的回旋	cheng lang de hui xuan	188
+螭骨剑	chi gu jian	47
+吃虎鱼刀	chi hu yu dao	15
+赤角石溃杵	chi jiao shi kui chu	117
+赤沙之杖	chi sha zhi zhang	210
+赤月之形	chi yue zhi xing	159
+冲浪时光	chong lang shi guang	179
+船坞长剑	chuan wu chang jian	151
+纯水流华	chun shui liu hua	148
+弹弓	dan gong	28
+笛剑	di jian	67
+东花坊时雨	dong hua fang shi yu	134
+冬极白星	dong ji bai xing	111
+嘟嘟可故事集	du du ke gu shi ji	35
+断浪长鳍	duan lang chang qi	113
+厄水之祸	e shui zhi huo	191
+恶王丸	e wang wan	110
+反曲弓	fan qu gong	16
+纺夜天镜	fang ye tian jing	217
+飞雷之弦振	fei lei zhi xian zhen	106
+朏魄含光	fei po han guang	227
+飞天大御剑	fei tian da yu jian	21
+飞天御剑	fei tian yu jian	34
+翡玉法球	fei yu fa qiu	13
+焚曜千阳	fen yao qian yang	195
+风花之颂	feng hua zhi song	37
+风信之锋	feng xin zhi feng	131
+风鹰剑	feng ying jian	93
+腐殖之剑	fu zhi zhi jian	45
+钢轮弓	gang lun gong	56
+弓藏	gong cang	76
+公义的酬报	gong yi de chou bao	147
+贯虹之槊	guan hong zhi shuo	192
+贯月矢	guan yue shi	126
+桂木斩长正	gui mu zhan chang zheng	104
+海渊终曲	hai yuan zhong qu	145
+撼地者	han di zhe	175
+鹤鸣余音	he ming yu yin	157
+和璞鸢	he pu yuan	92
+黑剑	hei jian	50
+黑蚀	hei shi	225
+黑岩长剑	hei yan chang jian	60
+黑岩刺枪	hei yan ci qiang	82
+黑岩绯玉	hei yan fei yu	74
+黑岩斩刀	hei yan zhan dao	51
+黑岩战弓	hei yan zhan gong	52
+黑缨枪	hei ying qiang	30
+虹的行迹	hong de xing ji	174
+虹蛇的雨弦	hong she de yu xian	223
+护摩之杖	hu mo zhi zhang	187
+鹮穿之喙	huan chuan zhi hui	137
+灰河渡手	hui he du shou	149
+祭礼残章	ji li can zhang	71
+祭礼大剑	ji li da jian	54
+祭礼弓	ji li gong	164
+祭礼剑	ji li jian	62
+祭星者之望	ji xing zhe zhi wang	194
+甲级宝珏	jia ji bao jue	19
+降临之剑	jiang lin zhi jian	99
+竭泽	jie ze	124
+金流监督	jin liu jian du	155
+静谧之曲	jing mi zhi qu	144
+静水流涌之辉	jing shui liu yong zhi hui	176
+决斗之枪	jue dou zhi qiang	49
+掘金之锹	jue jin zhi qiao	205
+绝弦	jue xian	79
+勘探钻机	kan tan zuan ji	154
+口袋魔导书	kou dai mo dao shu	9
+狼的末路	lang de mo lu	97
+狼的武功歌	lang de wu gong ge	228
+狼牙	lang ya	143
+浪影阔剑	lang ying kuo jian	146
+冷寂迸音	leng ji beng yin	199
+冷刃	leng ren	26
+历练的猎弓	li lian de lie gong	8
+黎明破晓之史	li ming po xiao zhi shi	224
+黎明神剑	li ming shen jian	24
+聊聊棒	liao liao bang	140
+猎弓	lie gong	2
+猎人之径	lie ren zhi jing	212
+烈阳之嗣	lie yang zhi si	141
+流浪的晚星	liu lang de wan xing	132
+流浪乐章	liu lang yue zhang	75
+流月针	liu yue zhen	57
+笼钓瓶一心	long diao ping yi xin	123
+龙脊长枪	long ji chang qiang	43
+掠食者	lue shi zhe	108
+罗网勾针	luo wang gou zhen	208
+落霞	luo xia	122
+旅行剑	lv xing jian	14
+玛海菈的水色	ma hai la de shui se	130
+曚云之月	meng yun zhi yue	112
+弥坚骨	mi jian gu	182
+谧音吹哨	mi yin chui shao	204
+魔导绪论	mo dao xu lun	25
+木棉之环	mu mian zhi huan	173
+沐浴龙血的剑	mu yu long xue de jian	32
+磐岩结绿	pan yan jie lv	85
+破魔之弓	po mo zhi gong	100
+千岩长枪	qian yan chang qiang	41
+千岩古剑	qian yan gu jian	162
+千夜浮梦	qian ye fu meng	216
+且住亭御咄	qie zhu ting yu duo	196
+寝正月初晴	qin zheng yue chu qing	197
+忍冬之果	ren dong zhi guo	42
+柔灯挽歌	rou deng wan ge	170
+若水	ruo shui	169
+森林王器	sen lin wang qi	128
+沙中伟贤的对答	sha zhong wei xian de dui da	158
+山王长牙	shan wang zhang ya	181
+赦罪	she zui	160
+神乐之真意	shen le zhi zhen yi	119
+神射手之誓	shen she shou zhi shi	22
+圣祭者的辉杖	sheng ji zhe de hui zhang	221
+圣显之钥	sheng xian zhi yao	214
+拾慧铸熔	shi hui zhu rong	202
+饰铁之花	shi tie zhi hua	135
+试作澹月	shi zuo dan yue	61
+试作古华	shi zuo gu hua	84
+试作金珀	shi zuo jin po	58
+试作星镰	shi zuo xing lian	55
+试作斩岩	shi zuo zhan yan	63
+霜辰	shuang chen	220
+霜结的誓金枝	shuang jie de shi jin zhi	229
+水仙十字之剑	shui xian shi zi zhi jian	156
+硕果钩	shuo guo gou	186
+四风原典	si feng yuan dian	91
+松籁响起之时	song lai xiang qi zhi shi	115
+碎链	sui lian	172
+讨龙英杰谭	tao long ying jie tan	29
+薙草之稻光	ti cao zhi dao guang	180
+天光的纺琴	tian guang de fang qin	218
+天空之傲	tian kong zhi ao	94
+天空之脊	tian kong zhi ji	89
+天空之卷	tian kong zhi juan	95
+天空之刃	tian kong zhi ren	98
+天空之翼	tian kong zhi yi	90
+天目影打刀	tian mu ying da dao	101
+铁蜂刺	tie feng ci	80
+铁尖枪	tie jian qiang	6
+铁影阔剑	tie ying kuo jian	33
+图莱杜拉的回忆	tu lai du la de hui yi	211
+万国诸海图谱	wan guo zhu hai tu pu	70
+万能钥匙	wan neng yao shi	207
+万世流涌大典	wan shi liu yong da dian	193
+王下近侍	wang xia jin shi	129
+苇海信标	wei hai xin biao	213
+帷间夜曲	wei jian ye qu	226
+无锋剑	wu feng jian	1
+无工之剑	wu gong zhi jian	87
+雾切之回光	wu qie zhi hui guang	105
+乌髓孑灯	wu sui jie deng	206
+无垠蔚蓝之歌	wu yin wei lan zhi ge	152
+喜多院十文字	xi duo yuan shi wen zi	102
+西风长枪	xi feng chang qiang	166
+西风大剑	xi feng da jian	81
+西风剑	xi feng jian	66
+西风猎弓	xi feng lie gong	72
+西风秘典	xi feng mi dian	165
+西福斯的月光	xi fu si de yue guang	133
+息燧之笛	xi sui zhi di	171
+息灾	xi zai	118
+匣里龙吟	xia li long yin	163
+匣里灭辰	xia li mie chen	83
+匣里日月	xia li ri yue	64
+峡湾长歌	xia wan chang ge	139
+衔珠海皇	xian zhu hai huang	107
+香韵奏者	xiang yun zou zhe	200
+信使	xin shi	17
+新手长枪	xin shou chang qiang	5
+星鹫赤羽	xing jiu chi yu	190
+血染荒城	xue ran huang cheng	219
+学徒笔记	xue tu bi ji	3
+雪葬的星银	xue zang de xing yin	44
+训练大剑	xun lian da jian	4
+鸦羽弓	ya yu gong	27
+岩峰巡歌	yan feng xun ge	185
+溢彩心念	yi cai xin nian	198
+以理服人	yi li fu ren	31
+异世界行记	yi shi jie xing ji	18
+遗祀玉珑	yi si yu long	142
+银剑	yin jian	10
+盈满之实	ying man zhi shi	127
+佣兵重剑	yong bing zhong jian	7
+有乐御簾切	you le yu lian qie	184
+幽夜华尔兹	you ye hua er zi	36
+雨裁	yu cai	77
+原木刀	yuan mu dao	125
+钺矛	yue mao	12
+昭心	zhao xin	53
+镇山之钉	zhen shan zhi ding	183
+真语秘匣	zhen yu mi xia	222
+证誓之明瞳	zheng shi zhi ming tong	120
+支离轮光	zhi li lun guang	203
+织月者的曙色	zhi yue zhe de shu se	209
+钟剑	zhong jian	65
+终末嗟叹之诗	zhong mo jie tan zhi shi	114
+筑云	zhu yun	161
+缀花之翎	zhui hua zhi ling	189
+斫峰之刃	zhuo feng zhi ren	86
+宗室长弓	zong shi chang gong	78
+宗室长剑	zong shi chang jian	69
+宗室大剑	zong shi da jian	68
+宗室猎枪	zong shi lie qiang	46
+宗室秘法录	zong shi mi fa lu	73
+最初的大魔术	zui chu de da mo shu	138

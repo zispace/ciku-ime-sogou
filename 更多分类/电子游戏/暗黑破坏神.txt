@@ -1,0 +1,154 @@
+# 词库名称: 暗黑破坏神
+# 词库分类: 网游
+# 词库描述: 暗黑破坏神常用暗金装备词库 by:乐豆LOVE大奶
+# 词条样例: 巫师之刺、鬼火焰、符文大师、安戴尔的智慧、眼球
+# 解析词数: 147
+# 解析异常: 0
+
+阿凯尼的荣耀	a kai ni de rong yao	98
+阿里巴巴之刃	a li ba ba zhi ren	147
+阿斯特龙之铁的保护区	a si te long zhi tie de bao hu qu	141
+艾利屈之眼	ai li qu zhi yan	31
+矮人	ai ren	21
+矮人之星	ai ren zhi xing	20
+艾丝屈塔的脾气	ai si qu ta de pi qi	130
+安达利尔的面貌	an da li er de mian mao	120
+安戴尔的智慧	an dai er de zhi hui	140
+安头	an tou	119
+奥马斯的长袍	ao ma si de chang pao	100
+冰珠	bing zhu	5
+布尔凯索之戒	bu er kai suo zhi jie	17
+彩虹刻面	cai hong ke mian	1
+长串之耳	chang chuan zhi er	62
+超大型护身符	chao da xing hu shen fu	10
+穿刺腰带	chuan ci yao dai	58
+次元碎片	ci yuan sui pian	128
+大军	da jun	27
+大自然的和平	da zi ran de he ping	14
+盗墓者	dao mu zhe	135
+地狱阔步	di yu kuo bu	80
+电珠	dian zhu	2
+都瑞尔的壳	dou rui er de ke	110
+渡鸟之爪	du niao zhi zhao	133
+毒珠	du zhu	3
+法师铠甲	fa shi kai jia	103
+法师之拳	fa shi zhi quan	90
+风之力	feng zhi li	132
+腐肉之风	fu rou zhi feng	15
+符文大师	fu wen da shi	143
+刚毅	gang yi	127
+格利风之眼	ge li feng zhi yan	116
+骨髓行走	gu sui xing zou	68
+骨焰	gu yan	36
+怪异	guai yi	126
+鬼火	gui huo	13
+鬼火投射者	gui huo tou she zhe	12
+鬼火焰	gui huo yan	144
+骸骨靴	hai gu xue	67
+海蛇皮甲	hai she pi jia	111
+护胸甲	hu xiong jia	109
+灰暮寿衣	hui mu shou yi	99
+婚戒	hun jie	16
+活珠	huo zhu	6
+火珠	huo zhu	4
+祭奠标枪	ji dian biao qiang	124
+祭奠之标枪	ji dian zhi biao qiang	123
+吉黑得的运气	ji hei de de yun qi	11
+急速靴	ji su xue	65
+加尔的长发	jia er de chang fa	113
+金色包袱	jin se bao fu	64
+金属网格	jin shu wang ge	24
+巨战腰带	ju zhan yao dai	52
+巨战之靴	ju zhan zhi xue	71
+军帽	jun mao	121
+雷神之力	lei shen zhi li	53
+冷酷之盾	leng ku zhi dun	44
+李奧瑞克王的武器	li ao rui ke wang de wu qi	139
+龙盾	long dun	45
+罗瑟战甲	luo se zhan jia	104
+瑪哈姆橡木古董	ma ha mu xiang mu gu dong	30
+马拉	ma la	26
+马拉的万花筒	ma la de wan hua tong	25
+貓眼	mao yan	29
+魔力肇生	mo li zhao sheng	34
+魔皮勒带	mo pi le dai	61
+魔皮靴	mo pi xue	79
+拿各	na ge	23
+年纪	nian ji	117
+年纪之冠	nian ji zhi guan	118
+诺克兰的遗物	nuo ke lan de yi wu	32
+女妖之骨	nv yao zhi gu	35
+破骨	po gu	137
+乔丹之石	qiao dan zhi shi	22
+青色愤怒	qing se fen nu	146
+轻型金属靴	qing xing jin shu xue	81
+轻型铁手套	qing xing tie shou tao	89
+权冠	quan guan	115
+撒卡兰坶	sa ka lan mu	38
+撒卡兰姆使者	sa ka lan mu shi zhe	41
+沙暴之旅	sha bao zhi lv	70
+鲨皮腰带	sha pi yao dai	59
+鲨皮之靴	sha pi zhi xue	77
+纱织	sha zhi	76
+蛇魔法师之皮	she mo fa shi zhi pi	112
+神圣盔甲	shen sheng kui jia	95
+神圣轻圆盾	shen sheng qing yuan dun	39
+圣甲壳虫靴	sheng jia ke chong xue	69
+圣堂武士外袍	sheng tang wu shi wai pao	101
+生珠	sheng zhu	7
+饰金盾牌	shi jin dun pai	40
+诗寇蒂的愤怒	shi kou di de fen nu	105
+食人魔铁手套	shi ren mo tie shou tao	83
+蚀肉骑士	shi rou qi shi	72
+守护天使	shou hu tian shi	102
+霜燃	shuang ran	88
+水魔陷阱	shui mo xian jing	134
+水上飘	shui shang piao	78
+死神的丧钟	si shen de sang zhong	136
+死亡深度	si wang shen du	129
+死亡之网	si wang zhi wang	138
+死珠	si zhu	8
+碎钢	sui gang	84
+锁链手套	suo lian shou tao	91
+泰瑞尔的力量	tai rui er de li liang	96
+泰坦的复仇	tai tan de fu chou	125
+剃刀之尾	ti dao zhi wei	60
+天堂之光	tian tang zhi guang	142
+铁手套	tie shou tao	87
+统治者大盾	tong zhi zhe da dun	43
+维而登戈的心结	wei er deng ge de xin jie	47
+物免盾	wu mian dun	42
+物免甲	wu mian jia	106
+物免腰带	wu mian yao dai	46
+巫师之刺	wu shi zhi ci	145
+乌鸦	wu ya	19
+乌鸦之霜	wu ya zhi shuang	18
+吸血圣王之圈	xi xie sheng wang zhi quan	49
+吸血鬼骸骨手套	xi xue gui hai gu shou tao	85
+吸血鬼獠牙腰带	xi xue gui liao ya yao dai	48
+小护身符	xiao hu shen fu	9
+小妖精脚趾	xiao yao jing jiao zhi	82
+谢夫特斯坦布	xie fu te si tan bu	108
+谐角之冠	xie jiao zhi guan	122
+旭日	xu ri	28
+血拳	xue quan	94
+血王之骨	xue wang zhi gu	33
+雪之冲突	xue zhi chong tu	55
+亚瑞特的面容	ya rui te de mian rong	114
+炎魔皮板甲	yan mo pi ban jia	97
+眼球	yan qiu	131
+阴影陷阱	yin ying xian jing	57
+影舞者	ying wu zhe	66
+运气守护	yun qi shou hu	92
+战场腰带	zhan chang yao dai	54
+战场之靴	zhan chang zhi xue	73
+战争旅者	zhan zheng lv zhe	74
+织网腰带	zhi wang yao dai	56
+织网战甲	zhi wang zhan jia	107
+织网之靴	zhi wang zhi xue	75
+蜘蛛之网	zhi zhu zhi wang	51
+重扣带	zhong kou dai	63
+重手套	zhong shou tao	93
+侏儒	zhu ru	37
+蛛网腰带	zhu wang yao dai	50
+卓古拉之握	zhuo gu la zhi wo	86

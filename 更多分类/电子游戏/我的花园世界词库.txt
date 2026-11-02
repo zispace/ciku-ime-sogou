@@ -1,0 +1,223 @@
+# 词库名称: 我的花园世界词库
+# 词库分类: 其他
+# 词库描述: 我的花园世界现有花单更新2026-02-28
+# 词条样例: 水红落新妇、淡茜蜀葵花、白格桑花、白满天星、绿叶苏铁、浅粉夹竹桃
+# 解析词数: 216
+# 解析异常: 0
+
+白粉蕙兰	bai fen hui lan	177
+白格桑花	bai ge sang hua	205
+白剑兰	bai jian lan	160
+白利恒之星	bai li heng zhi xing	18
+白灵逐浪白海豚	bai ling zhu lang bai hai tun	136
+白露薇花	bai lu wei hua	181
+白满天星	bai man tian xing	204
+白木香花	bai mu xiang hua	149
+白芍药	bai shao yao	152
+白雪柳	bai xue liu	130
+白银莲	bai yin lian	153
+白玉姜荷花	bai yu jiang he hua	90
+白紫凌霄花	bai zi ling xiao hua	91
+半见长寿花	ban jian chang shou hua	167
+宝玉兰珠	bao yu lan zhu	80
+碧落夹竹桃	bi luo jia zhu tao	102
+碧落杰奎琳	bi luo jie kui lin	25
+碧落月见草	bi luo yue jian cao	87
+碧玉六初花	bi yu liu chu hua	56
+冰蓝蝶舞玫瑰	bing lan die wu mei gui	104
+冰蓝黑种草	bing lan hei zhong cao	74
+薄粉蕙兰	bo fen hui lan	82
+薄红虞美人	bo hong yu mei ren	137
+橙光佛晓月季	cheng guang fo xiao yue ji	57
+橙海葵	cheng hai kui	159
+橙黄酢浆草	cheng huang zuo jiang cao	32
+橙六初花	cheng liu chu hua	59
+橙霞花毛茛	cheng xia hua mao gen	46
+橙心剑兰	cheng xin jian lan	110
+赤晖石竹花	chi hui shi zhu hua	54
+春绿蕙兰	chun lv hui lan	118
+春晓木香花	chun xiao mu xiang hua	124
+黛紫绿绒蒿	dai zi lv rong hao	114
+黛紫玉兰	dai zi yu lan	119
+淡粉非洲堇	dan fen fei zhou jin	190
+丹桂	dan gui	165
+丹红耧斗菜	dan hong lou dou cai	68
+丹红蜀葵花	dan hong shu kui hua	208
+淡茜蜀葵花	dan qian shu kui hua	209
+丹紫夹竹桃	dan zi jia zhu tao	198
+捣蛋幽幽	dao dan you you	58
+鹅黄报春花	e huang bao chun hua	33
+飞黄玉兰	fei huang yu lan	115
+绯色腊梅	fei se la mei	86
+绯雪杰奎琳	fei xue jie kui lin	189
+粉黛德鸢	fen dai de yuan	131
+粉菲铁筷花	fen fei tie kuai hua	111
+粉芙蓉	fen fu rong	125
+粉格桑花	fen ge sang hua	142
+粉鹤芋	fen he yu	151
+粉嘉兰	fen jia lan	5
+粉露微花	fen lu wei hua	146
+粉麦冬花	fen mai dong hua	183
+粉满天星	fen man tian xing	203
+粉米茶梅花	fen mi cha mei hua	8
+粉蔷薇花	fen qiang wei hua	161
+粉矢车菊	fen shi che ju	214
+粉石竹花	fen shi zhu hua	22
+粉雪柳	fen xue liu	126
+粉胭海棠花	fen yan hai tang hua	98
+粉银莲	fen yin lian	154
+粉樱蝶舞玫瑰	fen ying die wu mei gui	132
+粉樱月见草	fen ying yue jian cao	88
+粉羽朱顶红	fen yu zhu ding hong	123
+粉紫华珊	fen zi hua shan	158
+馥香花饼	fu xiang hua bing	76
+宫灯百合	gong deng bai he	9
+姑苏雨蒙	gu su yu meng	108
+鹤寄星河	he ji xing he	38
+黑曜大丽花	hei yao da li hua	179
+红灯笼花	hong deng long hua	201
+红海葵	hong hai kui	156
+红跳舞兰	hong tiao wu lan	135
+红铁筷花	hong tie kuai hua	169
+红香妃腊梅	hong xiang fei la mei	128
+红胭脂芍药	hong yan zhi shao yao	163
+忽地笑	hu di xiao	210
+花笼流芳	hua long liu fang	53
+花笼琼光粉笼	hua long qiong guang fen long	51
+花笼星语	hua long xing yu	55
+花露甜粥	hua lu tian zhou	43
+欢闹南瓜	huan nao nan gua	78
+欢雪颂冬	huan xue song dong	2
+欢云妙舞	huan yun miao wu	12
+幻紫铁线莲	huan zi tie xian lian	117
+黄白酢浆草	huang bai zuo jiang cao	21
+黄棣棠	huang di tang	6
+黄露薇花	huang lu wei hua	182
+黄绿绒蒿	huang lv rong hao	176
+黄毛茛	huang mao gen	19
+黄色海棠花	huang se hai tang hua	196
+黄铁筷花	huang tie kuai hua	170
+黄莺蔷薇花	huang ying qiang wei hua	109
+黄虞美人	huang yu mei ren	133
+火蕊朱顶红	huo rui zhu ding hong	148
+火焰兰	huo yan lan	184
+火焰针垫花	huo yan zhen dian hua	188
+火耀金丹	huo yao jin dan	73
+霁澜牡丹	ji lan mu dan	121
+霁蓝紫藤花	ji lan zi teng hua	92
+绛橙嘉兰	jiang cheng jia lan	44
+金白德鸢	jin bai de yuan	171
+金缠腰	jin chan yao	13
+金桂	jin gui	166
+金盏蜀葵花	jin zhan shu kui hua	207
+金钟连翘	jin zhong lian qiao	83
+橘芙蓉	ju fu rong	65
+橘光朱顶红	ju guang zhu ding hong	147
+橘红海棠花	ju hong hai tang hua	197
+橘霞华珊	ju xia hua shan	157
+蓝绿绒蒿	lan lv rong hao	175
+蓝满天星	lan man tian xing	202
+蓝矢车菊	lan shi che ju	215
+蓝叶苏铁	lan ye su tie	150
+琉蓝帝王花	liu lan di wang hua	45
+柳月	liu yue	10
+落霞灯笼花	luo xia deng long hua	139
+绿六初花	lv liu chu hua	24
+绿叶苏铁	lv ye su tie	200
+马有福	ma you fu	70
+曼陀罗华	man tuo luo hua	186
+曼珠沙华	man zhu sha hua	17
+玫红非洲堇	mei hong fei zhou jin	192
+梅月	mei yue	11
+梦蓝香豌豆	meng lan xiang wan dou	20
+蜜合月见草	mi he yue jian cao	172
+密黄针垫花	mi huang zhen dian hua	187
+蜜桃花毛茛	mi tao hua mao gen	50
+棉花小熊	mian hua xiao xiong	37
+明黄跳舞兰	ming huang tiao wu lan	178
+暮粉紫藤花	mu fen zi teng hua	96
+沐光映黄月季	mu guang ying huang yue ji	60
+暮山耧斗菜	mu shan lou dou cai	62
+奶桃大丽花	nai tao da li hua	180
+霓光映树	ni guang ying shu	1
+藕粉长寿花	ou fen chang shou hua	107
+浅粉夹竹桃	qian fen jia zhu tao	199
+浅绀紫滕花	qian gan zi teng hua	26
+浅蓝落新妇	qian lan luo xin fu	212
+浅韵美女樱	qian yun mei nv ying	129
+浅紫落新妇	qian zi luo xin fu	211
+青碧华珊	qing bi hua shan	16
+晴蓝耧斗菜	qing lan lou dou cai	66
+晴山蔷薇花	qing shan qiang wei hua	101
+轻紫翠珠	qing zi cui zhu	39
+轻紫非州堇	qing zi fei zhou jin	191
+轻紫格桑花	qing zi ge sang hua	105
+琼台玉露	qiong tai yu lu	75
+秋枫跳舞兰	qiu feng tiao wu lan	138
+鹊影芳扇	que ying fang shan	63
+柔蓝飞燕草	rou lan fei yan cao	99
+霜白海葵	shuang bai hai kui	106
+霜蓝玉簪花	shuang lan yu zan hua	41
+霜色麦冬花	shuang se mai dong hua	103
+水红落新妇	shui hong luo xin fu	213
+素雪玉簪花	su xue yu zan hua	23
+桃绯姜荷花	tao fei jiang he hua	95
+桃粉报春花	tao fen bao chun hua	35
+桃夭飞燕草	tao yao fei yan cao	143
+桃影浮澜粉海豚	tao ying fu lan fen hai tun	140
+桃云木香花	tao yun mu xiang hua	122
+甜橙美女樱	tian cheng mei nv ying	145
+恬梦圣铃	tian meng sheng ling	49
+甜绒羊羊	tian rong yang yang	28
+雾白香豌豆	wu bai xiang wan dou	31
+霞晖帝王花	xia hui di wang hua	42
+仙女散花	xian nv san hua	116
+香槟玫瑰	xiang bin mei gui	85
+杏白忘忧草	xing bai wang you cao	36
+杏绯德鸢	xing fei de yuan	127
+星河映蕊	xing he ying rui	81
+星河映蕊商店	xing he ying rui shang dian	89
+杏黄杜鹃	xing huang du juan	194
+星蓝婆婆纳	xing lan po po na	30
+杏色春衫	xing se chun shan	112
+星耀灵蕊	xing yao ling rui	15
+星夜奇遇	xing ye qi yu	79
+熏紫香豌豆	xun zi xiang wan dou	29
+嫣红杜鹃	yan hong du juan	193
+洋紫荆	yang zi jing	7
+曜绯帝王花	yao fei di wang hua	48
+瑶光牡丹	yao guang mu dan	113
+夜蓝香息	ye lan xiang xi	71
+夜梦花庭兔子	ye meng hua ting tu zi	72
+银白翠珠	yin bai cui zhu	40
+银桂	yin gui	164
+盈粉翠珠	ying fen cui zhu	27
+盈粉芍药	ying fen shao yao	61
+映粉云月季	ying fen yun yue ji	67
+幽蓝逐影蓝海豚	you lan zhu ying lan hai tun	144
+玉玲珑腊梅	yu ling long la mei	120
+元气破蛋	yuan qi po dan	47
+鸳鸯茉莉	yuan yang mo li	185
+月影摇光	yue ying yao guang	14
+云庭	yun ting	3
+招财	zhao cai	69
+正红大丽花	zheng hong da li hua	84
+朱橙魔杖花	zhu cheng mo zhang hua	77
+朱红凌霄花	zhu hong ling xiao hua	94
+朱柿长寿花	zhu shi chang shou hua	168
+珠匣橘芙蓉	zhu xia ju fu rong	97
+珠匣紫芙蓉	zhu xia zi fu rong	93
+紫大花葱	zi da hua cong	173
+紫灯笼花	zi deng long hua	134
+紫飞燕草	zi fei yan cao	174
+紫芙蓉	zi fu rong	64
+紫红杜鹃	zi hong du juan	195
+紫剑兰	zi jian lan	162
+紫晶玉赞花	zi jing yu zan hua	34
+紫麦冬花	zi mai dong hua	206
+紫矢车菊	zi shi che ju	216
+紫曜牡丹	zi yao mu dan	100
+紫银莲	zi yin lian	155
+紫郁金香	zi yu jin xiang	4
+紫虞美人	zi yu mei ren	141
+紫晕石竹花	zi yun shi zhu hua	52

@@ -1,0 +1,95 @@
+# 词库名称: 幻想大陆
+# 词库分类: 网游
+# 词库描述: 幻想大陆
+# 词条样例: 艾凯路纳鲁大陆、雷克帕斯荒地、欧布希蒂昂荒地、利布尔溪谷、纳修布里茨溪谷
+# 解析词数: 88
+# 解析异常: 0
+
+艾伯里	ai bo li	39
+艾伯里街道	ai bo li jie dao	77
+艾凯路纳鲁大陆	ai kai lu na lu da lu	83
+艾鲁吉尔	ai lu ji er	23
+艾鲁吉尔高地	ai lu ji er gao di	60
+艾斯赛蒂亚大陆	ai si sai di ya da lu	84
+奥莱奥鲁大陆	ao lai ao lu da lu	87
+比克特里昂大陆	bi ke te li ang da lu	85
+布罗登	bu luo deng	10
+布罗登古战场遗迹	bu luo deng gu zhan chang yi ji	45
+惩戒	cheng jie	4
+刺客	ci ke	1
+嗒嘎岛	da ga dao	61
+德兰哥拉	de lan ge la	25
+德兰哥拉荒地	de lan ge la huang di	63
+德丝派亚	de si pai ya	17
+德丝派亚山麓	de si pai ya shan lu	54
+地精岔口	di jing cha kou	47
+法师	fa shi	3
+华格诺斯	hua ge nuo si	21
+华格诺斯之地	hua ge nuo si zhi di	58
+幻想大陆	huan xiang da lu	88
+霍克温德	huo ke wen de	24
+霍克温德高地	huo ke wen de gao di	62
+杰坷尔	jie ke er	11
+杰坷尔丘陵	jie ke er qiu ling	46
+津卡修	jin ka xiu	13
+津卡修古战场遗迹	jin ka xiu gu zhan chang yi ji	49
+巨人	ju ren	6
+卡沛拉	ka pei la	16
+卡沛拉陨石遗迹	ka pei la yun shi yi ji	52
+库旦	ku dan	31
+库旦丘陵	ku dan qiu ling	69
+库劳乌斯	ku lao wu si	26
+库劳乌斯山脉	ku lao wu si shan mai	64
+库罗蒂亚	ku luo di ya	19
+库罗蒂亚水源地	ku luo di ya shui yuan di	56
+库诺拉	ku nuo la	30
+库诺拉雪原	ku nuo la xue yuan	68
+雷克帕斯	lei ke pa si	42
+雷克帕斯荒地	lei ke pa si huang di	80
+雷文霍德	lei wen huo de	33
+雷文霍德岛	lei wen huo de dao	71
+利布尔	li bu er	37
+利布尔溪谷	li bu er xi gu	75
+伦瓦尔	lun wa er	43
+洛格马尔	luo ge ma er	9
+洛格马尔古战场遗迹	luo ge ma er gu zhan chang yi ji	44
+罗扎里奥	luo zha li ao	38
+罗扎里奥高地	luo zha li ao gao di	76
+梅鲁玛	mei lu ma	32
+梅鲁玛盆地	mei lu ma pen di	70
+纳修布里茨	na xiu bu li ci	36
+纳修布里茨溪谷	na xiu bu li ci xi gu	74
+尼可娜	ni ke na	20
+尼可娜街道	ni ke na jie dao	57
+欧布希蒂昂	ou bu xi di ang	41
+欧布希蒂昂荒地	ou bu xi di ang huang di	79
+培泰斯塔露大陆	pei tai si ta lu da lu	86
+奇美拉	qi mei la	7
+骑士	qi shi	5
+赛尔本	sai er ben	28
+赛尔本高地	sai er ben gao di	66
+首都伦瓦尔	shou du lun wa er	81
+死灵	si ling	8
+斯皮卡	si pi ka	18
+斯皮卡陨石遗迹	si pi ka yun shi yi ji	55
+苏陶利塔库大陆	su tao li ta ku da lu	82
+索恩	suo en	15
+索恩平原	suo en ping yuan	51
+温兹德依	wen zi de yi	12
+温兹德依古战场遗迹	wen zi de yi gu zhan chang yi ji	48
+沃洛克	wo luo ke	29
+沃洛克古战场遗迹	wo luo ke gu zhan chang yi ji	67
+西巴格	xi ba ge	34
+西巴格遗迹	xi ba ge yi ji	72
+希蒂特	xi di te	14
+希蒂特水域	xi di te shui yu	50
+榭娜	xie na	40
+榭娜丘陵	xie na qiu ling	78
+榭佩斯	xie pei si	35
+榭佩斯高地	xie pei si gao di	73
+修亚岛	xiu ya dao	27
+修亚岛古战场遗迹	xiu ya dao gu zhan chang yi ji	65
+亚克吐鲁斯	ya ke tu lu si	22
+亚克吐鲁斯陨石遗迹	ya ke tu lu si yun shi yi ji	59
+原初的大地	yuan chu de da di	53
+战士	zhan shi	2

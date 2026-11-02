@@ -1,0 +1,102 @@
+# 词库名称: 星之卡比
+# 词库分类: 单机
+# 词库描述: 给卡比迷们的细胞词库！
+# 词条样例: 古依、凯因、丘丘、迪迪迪大王、怪盗多洛奇团
+# 解析词数: 95
+# 解析异常: 0
+
+艾得蕾妮	ai de lei ni	92
+暗夜	an ye	69
+爆炸	bao zha	20
+碧其	bi qi	87
+冰冻	bing dong	24
+波普星	bo pu xing	76
+唱歌	chang ge	3
+超级	chao ji	33
+超级明星	chao ji ming xing	53
+超究极明星	chao jiu ji ming xing	54
+超人	chao ren	12
+车轮	che lun	28
+厨师	chu shi	16
+锤子	chui zi	45
+导弹	dao dan	40
+迪迪迪大王	di di di da wang	85
+多洛奇团	duo luo qi tuan	59
+飞翔	fei xiang	7
+格斗家	ge dou jia	50
+古依	gu yi	93
+怪盗多洛奇团	guai dao duo luo qi tuan	78
+滚滚卡比	gun gun ka bi	66
+黑心	hei xin	81
+黑星	hei xing	77
+黑云	hei yun	80
+回力镖	hui li biao	27
+火球	huo qiu	43
+火焰	huo yan	51
+激光	ji guang	36
+剑士	jian shi	31
+金属骑士	jin shu qi shi	70
+镜之大迷宫	jing zhi da mi gong	61
+镜子法师	jing zi fa shi	5
+巨爆	ju bao	21
+飓风	ju feng	34
+卡比	ka bi	94
+卡比宝石星	ka bi bao shi xing	67
+卡比弹珠台	ka bi dan zhu tai	72
+卡比法师	ka bi fa shi	14
+卡比砖块球	ka bi zhuan kuai qiu	71
+凯因	kai yin	89
+镭射	lei she	48
+冷冻	leng dong	23
+利克	li ke	90
+烈焰	lie yan	42
+溜溜球	liu liu qiu	52
+轮胎	lun tai	29
+马尔克斯	ma er ke si	83
+麦克风	mai ke feng	4
+梅塔奈特	mei ta nai te	84
+梦梦	meng meng	68
+梦魔	meng mo	82
+梦之泉	meng zhi quan	63
+梦之泉物语	meng zhi quan wu yu	64
+魔术师	mo shu shi	18
+木锤	mu chui	44
+娜哥	na ge	88
+呐喊团	na han tuan	57
+泡泡	pao pao	11
+普普普王国	pu pu pu wang guo	75
+丘丘	qiu qiu	86
+球球	qiu qiu	17
+染料之魂	ran liao zhi hun	79
+忍者	ren zhe	10
+闪电	shan dian	49
+闪光棒	shan guang bang	46
+射线	she xian	47
+石头	shi tou	25
+摔跤手	shuai jiao shou	6
+睡觉	shui jiao	19
+缩小	suo xiao	30
+天使	tian shi	22
+投掷	tou zhi	39
+万能剑	wan neng jian	15
+万能拳	wan neng quan	32
+小偷	xiao tou	8
+星之卡比	xing zhi ka bi	95
+星之卡比超级明星	xing zhi ka bi chao ji ming xing	56
+星之卡比超究极明星	xing zhi ka bi chao jiu ji ming xing	55
+星之卡比多洛奇团	xing zhi ka bi duo luo qi tuan	60
+星之卡比镜之大迷宫	xing zhi ka bi jing zhi da mi gong	62
+星之卡比梦之泉	xing zhi ka bi meng zhi quan	65
+星之卡比梦之泉物语	xing zhi ka bi meng zhi quan wu yu	73
+星之卡比呐喊团	xing zhi ka bi na han tuan	58
+旋风	xuan feng	35
+岩石	yan shi	26
+鼹鼠	yan shu	13
+阳伞	yang san	37
+妖精之星	yao jing zhi xing	74
+依斑	yi ban	91
+幽灵	you ling	9
+油漆工	you qi gong	2
+雨伞	yu san	38
+炸弹	zha dan	41
+针刺	zhen ci	1

@@ -1,0 +1,61 @@
+# 词库名称: 穿越火线超级词库
+# 词库分类: 网游
+# 词库描述: 穿越火线的超级词库
+# 词条样例: 准备、大狙、人少、下盘跟着我
+# 解析词数: 54
+# 解析异常: 0
+
+被暴	bei bao	10
+背后	bei hou	40
+背后捅我	bei hou tong wo	12
+被偷袭	bei tou xi	13
+别挡我	bie dang wo	23
+别丢闪光	bie diu shan guang	35
+别丢烟雾	bie diu yan wu	24
+别用枪	bie yong qiang	34
+不公平	bu gong ping	43
+不怕神一样的对手只怕猪一样的队友	bu pa shen yi yang de dui shou zhi pa zhu yi yang de dui you	32
+冲锋	chong feng	26
+冲基地	chong ji di	3
+大家	da jia	44
+大家掩护我	da jia yan hu wo	25
+大狙	da ju	51
+单打	dan da	33
+挡刀牌	dang dao pai	21
+挡箭牌	dang jian pai	19
+挡弹牌	dang tan pai	20
+都不掩护我	dou bu yan hu wo	14
+好猛	hao meng	4
+火力掩护	huo li yan hu	5
+机关	ji guan	49
+加油	jia you	45
+金暴	jin bao	7
+金色暴头	jin se bao tou	9
+乱扫	luan sao	29
+门口	men kou	39
+秒杀	miao sha	47
+你敢吗	ni gan ma	22
+群殴	qun ou	28
+人少	ren shao	42
+散弹	san dan	50
+上啊	shang a	30
+上面	shang mian	38
+守好	shou hao	16
+守基地	shou ji di	31
+手枪	shou qiang	27
+速度	su du	18
+速度准备	su du zhun bei	17
+素质者用刀	su zhi zhe yong dao	52
+听呼吸	ting hu xi	1
+捅我	tong wo	11
+哇噻	wa sai	15
+下盘跟着我	xia pan gen zhe wo	54
+箱子	xiang zi	36
+小瞄	xiao miao	48
+小心	xiao xin	37
+压脚步	ya jiao bu	2
+银暴	yin bao	6
+银色暴头	yin se bao tou	8
+用刀	yong dao	53
+晕菜	yun cai	46
+准备	zhun bei	41

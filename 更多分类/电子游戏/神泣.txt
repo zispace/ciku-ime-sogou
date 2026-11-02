@@ -1,0 +1,296 @@
+# 词库名称: 神泣
+# 词库分类: 网游
+# 词库描述: 个人正在玩的一个游戏
+# 词条样例: 死亡、魔鬼核心、暗精灵、卡尔罗斯营地、雷奥斯山谷
+# 解析词数: 289
+# 解析异常: 0
+
+阿伯尔农场	a bo er nong chang	213
+阿达曼石	a da man shi	267
+阿拉克尼暗杀者	a la ke ni an sha zhe	67
+阿拉克尼捕获者	a la ke ni bu huo zhe	153
+阿拉克尼狂暴者	a la ke ni kuang bao zhe	138
+阿拉克尼守护者	a la ke ni shou hu zhe	154
+阿拉克尼巡查者	a la ke ni xun cha zhe	96
+阿丝莫	a si mo	262
+艾奥莉斯	ai ao li si	18
+艾尔博格	ai er bo ge	218
+艾尔玛娜	ai er ma na	194
+矮人刀斧手	ai ren dao fu shou	123
+矮人山贼	ai ren shan zei	142
+艾泽琳湖	ai ze lin hu	198
+暗黑蛇人	an hei she ren	21
+暗红之月爪牙猎人	an hong zhi yue zhao ya lie ren	26
+暗红之月爪牙巡查者	an hong zhi yue zhao ya xun cha zhe	48
+暗精灵	an jing ling	257
+安特拉克斯农场	an te la ke si nong chang	214
+白精灵	bai jing ling	258
+暴击率	bao ji lv	235
+贝尔卡	bei er ka	215
+碧眼狐狸	bi yan hu li	151
+变种阿拉克尼警备兵	bian zhong a la ke ni jing bei bing	9
+伯塔纳农场	bo ta na nong chang	212
+布格拉尔	bu ge la er	82
+布鲁内恩渡口	bu lu nei en du kou	197
+不死斗士	bu si dou shi	23
+不死战士	bu si zhan shi	24
+残斧兽人斗士	can fu shou ren dou shi	62
+残斧兽人战士	can fu shou ren zhan shi	68
+残斧兽人咒术师	can fu shou ren zhou shu shi	47
+仓库	cang ku	271
+长尾巴灰鼠	chang wei ba hui shu	192
+巢穴	chao xue	287
+传送	chuan song	225
+雌豹冒险家	ci bao mao xian jia	74
+雌豹战士	ci bao zhan shi	32
+雌豹追踪者	ci bao zhui zong zhe	58
+刺客	ci ke	277
+大蟾蜍	da chan chu	77
+大灰熊	da hui xiong	44
+大角山羊	da jiao shan yang	12
+大树地搏灵	da shu di bo ling	46
+盗贼猴	dao zei hou	175
+抵抗力	di kang li	238
+地下城	di xia cheng	220
+斗士	dou shi	249
+毒角野鸡	du jiao ye ji	65
+毒网蜘蛛	du wang zhi zhu	159
+毒雾僵尸	du wu jiang shi	104
+毒幼虫	du you chong	147
+短毛黑豹	duan mao hei bao	137
+短尾巴黑豹	duan wei ba hei bao	177
+钝牙豺狼	dun ya chai lang	170
+多拉玛	duo la ma	19
+多拉诺	duo la nuo	17
+法副本	fa fu ben	274
+法师	fa shi	282
+返回	fan hui	226
+防御力	fang yu li	239
+废墟幽灵	fei xu you ling	119
+愤怒联合	fen nu lian he	259
+芬赛尔伦研究所	fen sai er lun yan jiu suo	204
+疯狂灰熊	feng kuang hui xiong	69
+疯狂野猪	feng kuang ye zhu	136
+风之丛林	feng zhi cong lin	211
+风之丛林豺狼	feng zhi cong lin chai lang	60
+风之丛林大野猪	feng zhi cong lin da ye zhu	158
+风之丛林大棕熊	feng zhi cong lin da zong xiong	90
+风之丛林山羊	feng zhi cong lin shan yang	171
+风之丛林守护树精灵	feng zhi cong lin shou hu shu jing ling	129
+风之丛林树精灵	feng zhi cong lin shu jing ling	130
+风之丛林小耳豺狼	feng zhi cong lin xiao er chai lang	78
+风之丛林野猪	feng zhi cong lin ye zhu	162
+风之丛林幼狼	feng zhi cong lin you lang	167
+风之丛林棕熊	feng zhi cong lin zong xiong	112
+腐毒花斑蜘蛛	fu du hua ban zhi zhu	146
+腐毒僵尸	fu du jiang shi	55
+刚牙灰狼	gang ya hui lang	71
+格利尔	ge li er	108
+攻击力	gong ji li	240
+弓箭	gong jian	278
+古代神崇拜者	gu dai shen chong bai zhe	72
+古代神信奉者	gu dai shen xin feng zhe	73
+古代神诅咒魔女	gu dai shen zu zhou mo nv	8
+古文明守备兵	gu wen ming shou bei bing	97
+光之同盟	guang zhi tong meng	260
+寒冰气息女妖	han bing qi xi nv yao	51
+寒雾气息女妖	han wu qi xi nv yao	39
+行会	hang hui	289
+黑暗气息骷髅士兵	hei an qi xi ku lou shi bing	16
+黑暗气息狼人士兵	hei an qi xi lang ren shi bing	7
+黑暗气息女妖	hei an qi xi nv yao	10
+黑暗气息团掠夺物	hei an qi xi tuan lue duo wu	179
+黑暗之指女妖	hei an zhi zhi nv yao	132
+黑胡子海盗宝箱	hei hu zi hai dao bao xiang	180
+黑人	hei ren	276
+黑蛇人	hei she ren	22
+红色旗帜不死副官	hong se qi zhi bu si fu guan	15
+红色旗帜不死士兵	hong se qi zhi bu si shi bing	25
+红色旗帜不死勇士	hong se qi zhi bu si yong shi	14
+红眼灰鼠	hong yan hui shu	191
+红药	hong yao	229
+狐狸	hu li	173
+护卫	hu wei	248
+黄金箱子	huang jin xiang zi	188
+黄金猪	huang jin zhu	189
+回避率	hui bi lv	236
+毁灭之焰黑豹	hui mie zhi yan hei bao	95
+毁灭之焰爪牙猎人	hui mie zhi yan zhao ya lie ren	109
+毁灭之焰爪牙哨兵	hui mie zhi yan zhao ya shao bing	157
+毁灭之焰爪牙勇士	hui mie zhi yan zhao ya yong shi	141
+毁灭之焰爪牙战将	hui mie zhi yan zhao ya zhan jiang	85
+毁灭之焰爪牙战士	hui mie zhi yan zhao ya zhan shi	156
+昏鸦沼泽大青蛙	hun ya zhao ze da qing wa	27
+昏鸦沼泽巨型毒青蛙	hun ya zhao ze ju xing du qing wa	11
+昏鸦沼泽青蛙	hun ya zhao ze qing wa	13
+昏鸦沼泽小青蛙	hun ya zhao ze xiao qing wa	34
+活力	huo li	230
+技能点	ji neng dian	233
+祭司	ji si	250
+祭坛守备兵	ji tan shou bei bing	98
+加点	jia dian	245
+加红	jia hong	224
+加蓝	jia lan	223
+坚刃羽野鸡	jian ren yu ye ji	133
+剑尾鱼人魔法师	jian wei yu ren mo fa shi	38
+剑尾鱼人哨兵	jian wei yu ren shao bing	40
+剑尾鱼人战斗兵	jian wei yu ren zhan dou bing	29
+剑尾鱼人战将	jian wei yu ren zhan jiang	31
+尖牙野猪	jian ya ye zhu	70
+尖嘴野鸡	jian zui ye ji	152
+精神	jing shen	266
+巨毒幼虫	ju du you chong	49
+巨型肉食蟾蜍	ju xing rou shi chan chu	116
+决斗	jue dou	219
+卡尔罗斯营地	ka er luo si ying di	206
+开石狼人队长	kai shi lang ren dui zhang	128
+开石狼人警备兵	kai shi lang ren jing bei bing	140
+开石狼人劳	kai shi lang ren lao	155
+开石狼人战斗兵	kai shi lang ren zhan dou bing	139
+克劳伦巢穴	ke lao lun chao xue	201
+克劳伦丛林	ke lao lun cong lin	208
+克劳伦葛布林	ke lao lun ge bu lin	2
+克鲁普河	ke lu pu he	199
+科洛斯	ke luo si	217
+克洛特矮人战士	ke luo te ai ren zhan shi	63
+克洛特警备兵	ke luo te jing bei bing	120
+克洛特矿工	ke luo te kuang gong	100
+克洛特矿山	ke luo te kuang shan	203
+克洛特劳工	ke luo te lao gong	115
+克洛特熟练工	ke luo te shu lian gong	101
+科威尔丛林	ke wei er cong lin	209
+科威尔丛林蟾蜍	ke wei er cong lin chan chu	30
+科威尔丛林大角山羊	ke wei er cong lin da jiao shan yang	28
+科威尔丛林大幽灵狼	ke wei er cong lin da you ling lang	88
+科威尔丛林僵尸	ke wei er cong lin jiang shi	105
+科威尔丛林幽灵狼	ke wei er cong lin you ling lang	122
+科威尔丛林棕熊	ke wei er cong lin zong xiong	1
+科威尔废墟	ke wei er fei xu	205
+困难	kun nan	284
+赖特圣诞巨魔	lai te sheng dan ju mo	91
+蓝药	lan yao	228
+雷奥斯山谷	lei ao si shan gu	202
+雷纳尔	lei na er	42
+利角山羊	li jiao shan yang	3
+力量	li liang	244
+利刃嘴野鸡	li ren zui ye ji	64
+丽水边境	li shui bian jing	195
+利牙灰狼	li ya hui lang	124
+利牙群居豺狼	li ya qun ju chai lang	92
+利牙野猪	li ya ye zhu	121
+利爪熊	li zhua xiong	43
+猎人	lie ren	247
+猎人营地	lie ren ying di	207
+猎食蟾蜍	lie shi chan chu	59
+猎食幼虫	lie shi you chong	169
+猎食蜘蛛	lie shi zhi zhu	125
+灵魂核心	ling hun he xin	269
+流脓僵尸	liu nong jiang shi	81
+卢皮斯	lu pi si	75
+麦副本	mai fu ben	273
+敏捷	min jie	264
+命中率	ming zhong lv	237
+魔法	mo fa	242
+魔法皮革	mo fa pi ge	270
+魔法师	mo fa shi	254
+魔法师的箱子	mo fa shi de xiang zi	183
+魔法箱子	mo fa xiang zi	182
+魔鬼核心	mo gui he xin	268
+魔力	mo li	231
+牧师	mu shi	281
+农场地搏灵	nong chang di bo ling	57
+女神	nv shen	288
+女神祝福	nv shen zhu fu	222
+配点	pei dian	246
+匹诺特	pi nuo te	107
+贫瘠地大野猪	pin ji di da ye zhu	164
+贫瘠地小野猪	pin ji di xiao ye zhu	176
+普勒斯丛林	pu le si cong lin	210
+普罗林边境	pu luo lin bian jing	196
+普罗琳古文明石柱	pu luo lin gu wen ming shi zhu	4
+普罗琳祭坛雕像	pu luo lin ji tan diao xiang	5
+普罗琳遗迹雕像	pu luo lin yi ji diao xiang	6
+普罗斯克城	pu luo si ke cheng	221
+普通	pu tong	285
+骑士	qi shi	280
+潜行者	qian xing zhe	252
+强盗猪	qiang dao zhu	161
+群居豺狼头目	qun ju chai lang tou mu	61
+群居豺狼血牙	qun ju chai lang xue ya	89
+人类	ren lei	256
+赛尔玛依姆	sai er ma yi mu	200
+沙尘野牛	sha chen ye niu	41
+山地棕熊	shan di zong xiong	86
+山脊大棕熊	shan ji da zong xiong	37
+山脊灰狼	shan ji hui lang	166
+山羊头目	shan yang tou mu	54
+山影灰狼	shan ying hui lang	168
+山猪	shan zhu	148
+蛇人恶魔崇拜者	she ren e mo chong bai zhe	36
+蛇人恶魔守护者	she ren e mo shou hu zhe	35
+神秘的箱子	shen mi de xiang zi	186
+神泣	shen qi	261
+圣骑士	sheng qi shi	253
+士兵幼虫	shi bing you chong	110
+食人狼	shi ren lang	84
+食人野鸡	shi ren ye ji	165
+石筑葛布林巫师	shi zhu ge bu lin wu shi	127
+石筑葛布林战将	shi zhu ge bu lin zhan jiang	134
+石筑葛布林战士	shi zhu ge bu lin zhan shi	111
+石筑葛布林追踪者	shi zhu ge bu lin zhui zong zhe	145
+石筑葛布林族长	shi zhu ge bu lin zu zhang	103
+属性点	shu xing dian	234
+树影猴	shu ying hou	174
+死亡	si wang	283
+碎石葛布林刀斧手	sui shi ge bu lin dao fu shou	93
+碎石葛布林哨兵	sui shi ge bu lin shao bing	131
+碎石葛布林咒术师	sui shi ge bu lin zhou shu shi	113
+碎石葛布林追踪者	sui shi ge bu lin zhui zong zhe	114
+特拉莰的药草箱子	te la kan de yao cao xiang zi	178
+体力	ti li	232
+体制	ti zhi	243
+投掷手鱼人精灵术士	tou zhi shou yu ren jing ling shu shi	144
+投掷手鱼人术士	tou zhi shou yu ren shu shi	149
+投掷手鱼人勇士	tou zhi shou yu ren yong shi	143
+投掷手鱼人战士	tou zhi shou yu ren zhan shi	150
+弯角野牛	wan jiao ye niu	102
+威尼庭	wei ni ting	216
+物理	wu li	241
+污染之地僵尸	wu ran zhi di jiang shi	126
+巫师	wu shi	251
+西尔瓦	xi er wa	272
+细毛花斑蜘蛛	xi mao hua ban zhi zhu	184
+吸血野鸡	xi xie ye ji	50
+小盗贼猴	xiao dao zei hou	185
+小耳熊	xiao er xiong	52
+邪恶的古代尸体	xie e de gu dai shi ti	20
+幸运	xing yun	263
+血泪地搏灵	xue lei di bo ling	56
+野草丛蜘蛛	ye cao cong zhi zhu	87
+野蛮人	ye man ren	255
+野生山羊	ye sheng shan yang	193
+野生棕熊	ye sheng zong xiong	94
+野猪	ye zhu	163
+遗迹守备兵	yi ji shou bei bing	99
+硬鼻野猪	ying bi ye zhu	53
+硬毛野猪	ying mao ye zhu	66
+硬皮野猪	ying pi ye zhu	76
+佣兵阿拉克尼	yong bing a la ke ni	106
+幼虫	you chong	190
+游荡大棕熊	you dang da zong xiong	33
+游荡尸体	you dang shi ti	118
+游荡爪牙战将	you dang zhao ya zhan jiang	80
+渔村	yu cun	275
+杂毛豺狼	za mao chai lang	45
+杂毛黑豹	za mao hei bao	117
+杂毛山羊	za mao shan yang	172
+杂毛尾巴狐狸	za mao wei ba hu li	79
+渣尔多	zha er duo	83
+战场	zhan chang	286
+战刃部族箱子	zhan ren bu zu xiang zi	187
+战士	zhan shi	279
+长老的箱子	zhang lao de xiang zi	181
+长牙黑豹	zhang ya hei bao	160
+智力	zhi li	265
+追踪者狼人	zhui zong zhe lang ren	135
+组队	zu dui	227

@@ -1,0 +1,66 @@
+# 词库名称: 原神圣遗物名称大全
+# 词库分类: 角色扮演
+# 词库描述: 至月之六
+# 词条样例: 晨星与月的晓歌、穹境示现之夜、纺月的夜歌、深廊终曲、回声之林夜话、水仙之梦
+# 解析词数: 59
+# 解析异常: 0
+
+被怜爱的少女	bei lian ai de shao nv	27
+冰风迷途的勇士	bing feng mi tu de yong shi	18
+苍白之火	cang bai zhi huo	32
+长夜之誓	chang ye zhi shi	55
+沉沦之心	chen lun zhi xin	22
+辰砂往生录	chen sha wang sheng lu	39
+晨星与月的晓歌	chen xing yu yue de xiao ge	59
+炽烈的炎之魔女	chi lie de yan zhi mo nv	30
+翠绿之影	cui lv zhi ying	19
+渡过烈火的贤人	du guo lie huo de xian ren	25
+赌徒	du tu	7
+纺月的夜歌	fang yue de ye ge	56
+风起之日	feng qi zhi ri	58
+海染砗磲	hai ran che qu	36
+黑曜秘典	hei yao mi dian	53
+华馆梦醒形骸记	hua guan meng xing xing hai ji	37
+花海甘露之光	hua hai gan lu zhi guang	45
+黄金剧团	huang jin ju tuan	46
+回声之林夜话	hui sheng zhi lin ye hua	49
+祭冰之人	ji bing zhi ren	14
+祭火之人	ji huo zhi ren	12
+祭雷之人	ji lei zhi ren	13
+祭水之人	ji shui zhi ren	11
+角斗士的终幕礼	jiao dou shi de zhong mu li	26
+教官	jiao guan	16
+烬城勇者绘卷	jin cheng yong zhe hui juan	52
+绝缘之旗印	jue yuan zhi qi yin	35
+来歆余响	lai xin yu xiang	38
+乐园遗落之花	le yuan yi luo zhi hua	43
+流放者	liu fang zhe	15
+流浪大地的乐团	liu lang da di de yue tuan	29
+冒险家	mao xian jia	2
+逆飞的流星	ni fei de liu xing	21
+平息鸣雷的尊者	ping xi ming lei de zun zhe	31
+奇迹	qi ji	6
+千岩牢固	qian yan lao gu	33
+穹境示现之夜	qiong jing shi xian zhi ye	57
+染血的骑士道	ran xue de qi shi dao	28
+如雷的盛怒	ru lei de sheng nu	23
+沙上楼阁史话	sha shang lou ge shi hua	42
+深廊终曲	shen lang zhong qu	54
+深林的记忆	shen lin de ji yi	41
+饰金之梦	shi jin zhi meng	40
+守护之心	shou hu zhi xin	4
+水仙之梦	shui xian zhi meng	44
+未竟的遐思	wei jing de xia si	51
+武人	wu ren	9
+昔日宗室之仪	xi ri zong shi zhi yi	20
+昔时之歌	xi shi zhi ge	48
+谐律异想断章	xie lv yi xiang duan zhang	50
+幸运儿	xing yun er	3
+行者之心	xing zhe zhi xin	5
+学士	xue shi	8
+勇士之心	yong shi zhi xin	17
+悠古的磐岩	you gu de pan yan	24
+游医	you yi	1
+战狂	zhan kuang	10
+逐影猎人	zhu ying lie ren	47
+追忆之注连	zhui yi zhi zhu lian	34

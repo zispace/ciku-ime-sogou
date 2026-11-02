@@ -1,0 +1,248 @@
+# 词库名称: 剑侠情缘补充
+# 词库分类: 网游
+# 词库描述: 还没有完善，但我会继续！
+# 词条样例: 梦龙之正黄僧帽、四空之降魔戒刀、森荒之飞星夺魂、同仇之降龙丐衣、魔煞之鬼谷幽冥枪
+# 解析词数: 241
+# 解析异常: 0
+
+安邦之冰晶石项链	an bang zhi bing jing shi xiang lian	80
+安邦之鸡血石戒指	an bang zhi ji xue shi jie zhi	79
+安邦之菊花石指环	an bang zhi ju hua shi zhi huan	77
+安邦之田黄石玉佩	an bang zhi tian huang shi yu pei	76
+霸王镖	ba wang biao	112
+百果露	bai guo lu	11
+北京之梦	bei jing zhi meng	85
+碧海之红铃波	bi hai zhi hong ling bo	186
+碧海之红铃金丝带	bi hai zhi hong ling jin si dai	199
+碧海之环珠宣清巾	bi hai zhi huan zhu xuan qing jin	133
+碧海之纤细指环	bi hai zhi xian xi zhi huan	162
+碧海之鸳鸯连环刀	bi hai zhi yuan yang lian huan dao	232
+冰寒之弹指飞刀	bing han zhi tan zhi fei dao	229
+冰寒之心箭腰扣	bing han zhi xin jian yao kou	212
+冰寒之玄天冰火佩	bing han zhi xuan tian bing huo pei	158
+冰寒之玄衣束甲	bing han zhi xuan yi shu jia	183
+冰寒之月影靴	bing han zhi yue ying xue	129
+补天石碎片	bu tian shi sui pian	47
+婵娟链	chan juan lian	3
+长白山北麓	chang bai shan bei lu	50
+长白山南麓	chang bai shan nan lu	51
+长歌门	chang ge men	28
+赤绢软靴	chi juan ruan xue	72
+蚩尤洞	chi you dong	55
+出淤不染	chu yu bu ran	1
+大白驹丸	da bai ju wan	61
+大风刀	da feng dao	110
+大马虎	da ma hu	69
+敌忾之草间石戒	di kai zhi cao jian shi jie	153
+敌忾之缠莽腰带	di kai zhi chan mang yao dai	214
+敌忾之狗脊皮护腕	di kai zhi gou ji pi hu wan	179
+敌忾之九袋丐衣	di kai zhi jiu dai gai yi	125
+敌忾之绿玉杖	di kai zhi lv yu zhang	225
+地魄之风寒束腰	di po zhi feng han shu yao	126
+地魄之霹雳雷火戒	di po zhi pi li lei huo jie	155
+地图志	di tu zhi	23
+定国之	ding guo zhi	73
+洞察之白金雕龙戒	dong cha zhi bai jin diao long jie	83
+洞察之白金锈凤戒	dong cha zhi bai jin xiu feng jie	82
+洞察之白玉乾坤佩	dong cha zhi bai yu qian kun pei	84
+洞察之翡翠玉项圈	dong cha zhi fei cui yu xiang quan	81
+风陵渡	feng ling du	46
+凤鸣槌	feng ming chui	43
+伏魔之佛心软扣	fu mo zhi fo xin ruan kou	171
+伏魔之普渡僧鞋	fu mo zhi pu du seng xie	194
+伏魔之乌金软绦	fu mo zhi wu jin ruan tao	215
+伏魔之无量金刚腕	fu mo zhi wu liang jin gang wan	142
+伏魔之紫金棍	fu mo zhi zi jin gun	240
+芙蓉	fu rong	19
+伏羲之幻影屐	fu xi zhi huan ying ji	101
+伏羲之碎心	fu xi zhi sui xin	99
+伏羲之无量辟邪手	fu xi zhi wu liang bi xie shou	100
+福缘露	fu yuan lu	49
+撼天之乘龙战靴	han tian zhi cheng long zhan xue	192
+撼天之虎头紧束腕	han tian zhi hu tou jin shu wan	169
+撼天之金环大眼神锤	han tian zhi jin huan da yan shen chui	238
+撼天之威武束腰环	han tian zhi wei wu shu yao huan	213
+撼天之武神镶金甲	han tian zhi wu shen xiang jin jia	139
+鸿影之红袖招	hong ying zhi hong xiu zhao	65
+鸿影之剑挂西方	hong ying zhi jian gua xi fang	67
+鸿影之苜蓿相忘	hong ying zhi mu xu xiang wang	66
+鸿影之沈园晚醉	hong ying zhi shen yuan wan zui	68
+黄金图谱	huang jin tu pu	115
+辉煌之果	hui huang zhi guo	6
+回天再造丹	hui tian zai zao dan	37
+回天再造锦囊	hui tian zai zao jin nang	38
+及丰之翠玉玄黄腕	ji feng zhi cui yu xuan huang wan	120
+及丰之青松法戒	ji feng zhi qing song fa jie	148
+及丰之三清符	ji feng zhi san qing fu	175
+及丰之玄丝三段锦	ji feng zhi xuan si san duan jin	216
+及丰之真武剑	ji feng zhi zhen wu jian	221
+技能	ji neng	62
+吉祥符	ji xiang fu	7
+继业之白虎无双扣	ji ye zhi bai hu wu shuang kou	207
+继业之奔雷钻龙枪	ji ye zhi ben lei zuan long qiang	237
+继业之火云麒麟手	ji ye zhi huo yun qi lin shou	168
+继业之玄武黄金铠	ji ye zhi xuan wu huang jin kai	191
+继业之朱雀凌云靴	ji ye zhi zhu que ling yun xue	140
+嫁衣神功	jia yi shen gong	30
+荐菊洞密宫	jian ju dong mi gong	57
+金箍棒	jin gu bang	109
+金犀	jin xi	63
+孔雀	kong que	13
+孔雀翎	kong que ling	114
+傀儡	kui lei	88
+雷穹之风雷青锦带	lei qiong zhi feng lei qing jin dai	203
+雷穹之寒松冰柏冠	lei qiong zhi han song bing bai guan	219
+雷穹之九天引雷戒	lei qiong zhi jiu tian yin lei jie	146
+雷穹之灵玉蕴雷腕	lei qiong zhi ling yu yun lei wan	117
+雷穹之天地护符	lei qiong zhi tian di hu fu	173
+雷泽鎚	lei ze chui	35
+礼包	li bao	59
+令牌	ling pai	27
+凌岳之怒雷法戒	ling yue zhi nu lei fa jie	209
+凌岳之太极剑	ling yue zhi tai ji jian	222
+凌岳之天地玄黄戒	ling yue zhi tian di xuan huang jie	149
+凌岳之无极玄玉佩	ling yue zhi wu ji xuan yu pei	176
+凌岳之无我束带	ling yue zhi wu wo shu dai	119
+梦龙之佛法玄佩	meng long zhi fo fa xuan pei	172
+梦龙之金丝正红袈裟	meng long zhi jin si zheng hong jia sha	195
+梦龙之玄丝法带	meng long zhi xuan si fa dai	217
+梦龙之正黄僧帽	meng long zhi zheng huang seng mao	241
+梦龙之紫金般若戒	meng long zhi zi jin bo re jie	141
+秘银	mi yin	17
+秘志	mi zhi	22
+冥幻之毒蝎指环	ming huan zhi du xie zhi huan	160
+冥幻之腐骨护腕	ming huan zhi fu gu hu wan	208
+冥幻之双环蛇扣	ming huan zhi shuang huan she kou	132
+冥幻之邪刹毒刃	ming huan zhi xie sha du ren	230
+冥幻之幽蛊暗衣	ming huan zhi you gu an yi	184
+明月结	ming yue jie	4
+漠北草原	mo bei cao yuan	53
+莫高窟	mo gao ku	56
+魔煌之熔金断日戒	mo huang zhi rong jin duan ri jie	121
+魔煌之血衣兽镯	mo huang zhi xue yi shou zhuo	151
+魔煞之残阳映血甲	mo sha zhi can yang ying xue jia	178
+魔煞之赤骥锁腰扣	mo sha zhi chi ji suo yao kou	201
+魔煞之鬼谷幽冥枪	mo sha zhi gui gu you ming qiang	224
+魔煞之举火燎天环	mo sha zhi ju huo liao tian huan	123
+魔煞之云龙吐珠戒	mo sha zhi yun long tu zhu jie	152
+魔嗜之厉魔噬心带	mo shi zhi li mo shi xin dai	122
+魔嗜之烈焰冠冕	mo shi zhi lie yan guan mian	177
+魔嗜之山海飞鸿履	mo shi zhi shan hai fei hong lv	223
+魔嗜之血玉七杀佩	mo shi zhi xue yu qi sha pei	204
+魔嗜之业火幽冥戒	mo shi zhi ye huo you ming jie	150
+女儿红	nv er hong	31
+女娲之寒湘	nv wa zhi han xiang	96
+女娲之红颜发带	nv wa zhi hong yan fa dai	98
+女娲之六艺霓裳束带	nv wa zhi liu yi ni chang shu dai	97
+蓬莱	peng lai	26
+披风	pi feng	10
+破天锤	po tian chui	107
+破天戟	po tian ji	108
+栖凤钥匙	qi feng yao shi	24
+栖凰之冰踪锦腕	qi huang zhi bing zong jin wan	187
+栖凰之翠玉指环	qi huang zhi cui yu zhi huan	163
+栖凰之风雪白云束带	qi huang zhi feng xue bai yun shu dai	205
+栖凰之凤仪刀	qi huang zhi feng yi dao	233
+栖凰之慧心长生扣	qi huang zhi hui xin chang sheng kou	134
+奇珍阁	qi zhen ge	64
+青纱长衫	qing sha chang shan	70
+任务卷轴	ren wu juan zhou	32
+荣誉令	rong yu ling	33
+如意扣	ru yi kou	8
+森荒之飞星夺魂	sen huang zhi fei xing duo hun	227
+森荒之魂咬腰束	sen huang zhi hun yao yao shu	210
+森荒之金钱连环甲	sen huang zhi jin qian lian huan jia	127
+森荒之星陨飞履	sen huang zhi xing yun fei lv	181
+森荒之玄铁镶玉佩	sen huang zhi xuan tie xiang yu pei	156
+沙漠山洞	sha mo shan dong	52
+神秘卷轴	shen mi juan zhou	5
+神秘矿石	shen mi kuang shi	25
+神农之怒雷头环	shen nong zhi nu lei tou huan	91
+神农之魈阳地皇衣	shen nong zhi xiao yang di huang yi	92
+神农之驭风履	shen nong zhi yu feng lv	90
+神农之斩岳	shen nong zhi zhan yue	89
+首乌还神丹	shou wu hai shen dan	20
+霜晶之风暴指环	shuang jing zhi feng bao zhi huan	147
+霜晶之流星赶月扣	shuang jing zhi liu xing gan yue kou	118
+霜晶之千年寒铁	shuang jing zhi qian nian han tie	220
+霜晶之清风缕带	shuang jing zhi qing feng lv dai	211
+霜晶之天清冰晶手	shuang jing zhi tian qing bing jing shou	174
+四空之达摩僧鞋	si kong zhi da mo seng xie	143
+四空之护法腰带	si kong zhi hu fa yao dai	200
+四空之降魔戒刀	si kong zhi jiang mo jie dao	239
+四空之戒律法戒	si kong zhi jie lv fa jie	170
+四空之软皮护腕	si kong zhi ruan pi hu wan	193
+燧人之百炼盔	sui ren zhi bai lian kui	104
+燧人之赤血元武甲	sui ren zhi chi xue yuan wu jia	105
+燧人之金缕软猬护腕	sui ren zhi jin lv ruan wei hu wan	102
+燧人之逐天靴	sui ren zhi zhu tian xue	103
+碎月刀	sui yue dao	113
+特效	te xiao	60
+天赐的	tian ci de	144
+天光之地行千里靴	tian guang zhi di xing qian li xue	128
+天光之定心凝神符	tian guang zhi ding xin ning shen fu	182
+天光之花雨漫天	tian guang zhi hua yu man tian	228
+天光之森罗束腰	tian guang zhi sen luo shu yao	198
+天光之束天缚地环	tian guang zhi shu tian fu di huan	157
+同仇之见龙扳指	tong chou zhi jian long ban zhi	154
+同仇之亢龙护手	tong chou zhi kang long hu shou	180
+同仇之潜龙腰带	tong chou zhi qian long yao dai	206
+同仇之降龙丐衣	tong chou zhi xiang long gai yi	226
+同仇之御龙玉佩	tong chou zhi yu long yu pei	124
+吞日斩	tun ri zhan	106
+完美的	wan mei de	78
+无尘之慈悲玉般指	wu chen zhi ci bei yu ban zhi	164
+无尘之静影流苏	wu chen zhi jing ying liu su	135
+五花玉露丸	wu hua yu lu wan	21
+雾幻之束心指环	wu huan zhi shu xin zhi huan	145
+雾幻之太渊真武链	wu huan zhi tai yuan zhen wu lian	116
+无间之白玉般指	wu jian zhi bai yu ban zhi	166
+无间之拂云丝带	wu jian zhi fu yun si dai	196
+无间之琴韵护腕	wu jian zhi qin yun hu wan	189
+无间之清风软屐	wu jian zhi qing feng ruan ji	136
+无间之倚天剑	wu jian zhi yi tian jian	235
+武林	wu lin	34
+武林秘籍	wu lin mi ji	40
+钨砂发冠	wu sha fa guan	71
+无魇之冰晶指环	wu yan zhi bing jing zhi huan	165
+无魇之红缁软禢鞋	wu yan zhi hong zi ruan ta xie	188
+无魇之摩尼冠	wu yan zhi mo ni guan	202
+无魇之秋水流光带	wu yan zhi qiu shui liu guang dai	137
+无魇之洗象玉扣	wu yan zhi xi xiang yu kou	234
+洗髓经	xi sui jing	39
+仙草露	xian cao lu	48
+心心相映符	xin xin xiang ying fu	14
+猩红宝石	xing hong bao shi	58
+玄晶矿石	xuan jing kuang shi	36
+玄铁剑	xuan tie jian	111
+轩辕洞迷宫	xuan yuan dong mi gong	54
+雅典之魂	ya dian zhi hun	86
+炎帝	yan di	2
+炎帝图腾	yan di tu teng	87
+野叟	ye sou	29
+银蚕腰带	yin can yao dai	74
+银票	yin piao	9
+幽胧之赤蝎秘装	you long zhi chi xie mi zhuang	131
+幽胧之金蛇发带	you long zhi jin she fa dai	185
+幽胧之墨蛛软履	you long zhi mo zhu ruan lv	231
+幽胧之青蜈缠腰	you long zhi qing wu chan yao	218
+幽胧之银蟾护手	you long zhi yin chan hu shou	161
+逾辉图谱	yu hui tu pu	42
+御龙之绝命指环	yu long zhi jue ming zhi huan	167
+御龙之亮银宝刀	yu long zhi liang yin bao dao	236
+御龙之天门束腰环	yu long zhi tian men shu yao huan	197
+御龙之迅风发箍	yu long zhi xun feng fa gu	138
+御龙之战神挂坠	yu long zhi zhan shen gua zhui	190
+原矿	yuan kuang	16
+原石	yuan shi	18
+镇派灵丹	zhen pai ling dan	45
+镇派灵药	zhen pai ling yao	44
+钟乳	zhong ru	15
+咒缚之蚀骨玉佩	zhou fu zhi shi gu yu pei	130
+咒缚之幽幻指环	zhou fu zhi you huan zhi huan	159
+祝融之惊炙不灭爪	zhu rong zhi jing zhi bu mie zhao	94
+祝融之烈焰怒风装	zhu rong zhi lie yan nu feng zhuang	95
+祝融之破日	zhu rong zhi po ri	93
+朱砂	zhu sha	12
+转生优惠令	zhuan sheng you hui ling	41
+紫藤护腕	zi teng hu wan	75

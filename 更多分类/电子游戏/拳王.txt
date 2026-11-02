@@ -1,0 +1,66 @@
+# 词库名称: 拳王
+# 词库分类: 单机
+# 词库描述: kof全人物表
+# 词条样例: 矢吹真吾、神乐千鹤、乔东丈、二阶堂红丸、藤堂香澄
+# 解析词数: 59
+# 解析异常: 0
+
+阿修克里门森	a xiu ke li men sen	13
+八神庵	ba shen an	59
+芭影	ba ying	14
+坂崎良	ban qi liang	41
+坂崎由利	ban qi you li	26
+坂崎琢磨	ban qi zuo mo	11
+比利金	bi li jin	16
+布鲁玛丽	bu lu ma li	12
+不知火舞	bu zhi huo wu	19
+蔡宝健	cai bao jian	29
+草	cao	22
+草介京	cao jie jing	27
+草剃柴舟	cao ti chai zhou	23
+陈国汉	chen guo han	33
+催拳崇	cui quan chong	34
+大门五郎	da men wu lang	54
+戴安娜	dai an na	28
+堕珑	duo long	1
+二阶堂戴尔蒙德	er jie tang dai er meng de	48
+二阶堂红丸	er jie tang hong wan	49
+佛克茜	fo ke qian	21
+哈迪伦	ha di lun	36
+吉斯霍华德	ji si huo hua de	9
+金家潘	jin jia pan	25
+克拉克斯狄尔	ke la ke si di er	52
+克里斯	ke li si	53
+库里尼斯	ku li ni si	30
+库里扎尔德	ku li zha er de	31
+拉尔夫琼斯	la er fu qiong si	37
+里昂娜	li ang na	18
+李香绯	li xiang fei	47
+李珍珠	li zhen zhu	46
+卢卡尔拜门坦	lu ka er bai men tan	7
+罗伯特加西亚	luo bo te jia xi ya	17
+麻宫雅典娜	ma gong ya dian na	6
+玛丽莲	ma li lian	10
+马西马	ma xi ma	4
+麦卓	mai zhuo	57
+七枷社	qi jia she	20
+乔东丈	qiao dong zhang	58
+全勋	quan xun	39
+如月影二	ru yue ying er	15
+山崎	shan qi	38
+山崎龙二	shan qi long er	40
+神乐茨	shen le ci	42
+神乐千鹤	shen le qian he	44
+神乐万龟	shen le wan gui	43
+神武	shen wu	35
+矢吹真吾	shi chui zhen wu	55
+狮鹫面具人	shi jiu mian ju ren	50
+四条	si tiao	2
+四条雏子	si tiao chu zi	3
+泰瑞伯格	tai rui bo ge	5
+藤堂香澄	teng tang xiang cheng	56
+薇普	wei pu	32
+薇丝	wei si	24
+夏尔米	xia er mi	8
+牙刀	ya dao	45
+镇元斋	zhen yuan zhai	51

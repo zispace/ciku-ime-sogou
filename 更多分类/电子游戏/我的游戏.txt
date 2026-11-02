@@ -1,0 +1,1139 @@
+# 词库名称: 我的游戏
+# 词库分类: 网游
+# 词库描述: 我的游戏··
+# 词条样例: 飞天仙子、任务管理员、帮会管理员、名医、白云道长
+# 解析词数: 1132
+# 解析异常: 0
+
+安土王	an tu wang	186
+暗香	an xiang	61
+暗香阁	an xiang ge	252
+八宝杖	ba bao zhang	992
+八宝杖配方	ba bao zhang pei fang	492
+霸道	ba dao	416
+八卦石	ba gua shi	1021
+八荒火龙	ba huang huo long	19
+霸天戮杀	ba tian lu sha	122
+霸王甲	ba wang jia	930
+霸王甲配方	ba wang jia pei fang	448
+霸王盔	ba wang kui	924
+霸王盔配方	ba wang kui pei fang	472
+霸王靴	ba wang xue	918
+霸王靴配方	ba wang xue pei fang	424
+霸者	ba zhe	884
+白菜	bai cai	716
+百炼刃	bai lian ren	986
+百炼刃配方	bai lian ren pei fang	498
+白云道长	bai yun dao zhang	1117
+百战甲	bai zhan jia	933
+百战甲配方	bai zhan jia pei fang	451
+百战盔	bai zhan kui	927
+百战盔配方	bai zhan kui pei fang	475
+百战靴	bai zhan xue	921
+百战靴配方	bai zhan xue pei fang	427
+白珠	bai zhu	674
+帮会管理员	bang hui guan li yuan	1125
+帮派	bang pai	1093
+北冥玄铁	bei ming xuan tie	768
+奔雷剑	ben lei jian	824
+比丘冠	bi qiu guan	945
+比丘冠配方	bi qiu guan pei fang	469
+比丘履	bi qiu lv	939
+比丘履配方	bi qiu lv pei fang	421
+比丘袍	bi qiu pao	951
+比丘袍配方	bi qiu pao pei fang	445
+碧水寒坛	bi shui han tan	264
+碧玺石	bi xi shi	593
+辟邪珠	bi xie zhu	778
+碧瑶	bi yao	1057
+碧影	bi ying	44
+碧影环	bi ying huan	980
+碧影环配方	bi ying huan pei fang	510
+蝙蝠翅	bian fu chi	695
+冰姹玄女	bing cha xuan nv	12
+冰心诀	bing xin jue	168
+冰瑶锦	bing yao jin	803
+冰玉盘	bing yu pan	653
+般若冠	bo re guan	943
+般若冠配方	bo re guan pei fang	467
+般若经	bo re jing	100
+般若履	bo re lv	937
+般若履配方	bo re lv pei fang	419
+般若袍	bo re pao	949
+般若袍配方	bo re pao pei fang	443
+不眠符	bu mian fu	581
+不死草	bu si cao	641
+不死天尸	bu si tian shi	194
+补天	bu tian	1068
+补天符	bu tian fu	589
+布衣	bu yi	976
+裁缝	cai feng	1121
+灿星戒	can xing jie	891
+苍劫阵	cang jie zhen	114
+仓库老板	cang ku lao ban	1129
+藏袍女藏袍女上衣	cang pao nv cang pao nv shang yi	838
+藏袍女红帽子	cang pao nv gong mao zi	839
+藏袍女红上衣	cang pao nv gong shang yi	840
+藏袍女帽子	cang pao nv mao zi	837
+藏袍女靴子	cang pao nv xue zi	836
+苍玉	cang yu	631
+苍月冠	cang yue guan	963
+苍月冠配方	cang yue guan pei fang	481
+苍月履	cang yue lv	957
+苍月履配方	cang yue lv pei fang	433
+苍月袍	cang yue pao	969
+苍月袍配方	cang yue pao pei fang	457
+草庙村	cao miao cun	342
+草庙村废墟	cao miao cun fei xu	341
+茶叶	cha ye	738
+缠绵	chan mian	48
+长生堂废墟	chang sheng tang fei xu	279
+车马芝	che ma zhi	632
+晨露冠	chen lu guan	964
+晨露冠配方	chen lu guan pei fang	482
+晨露履	chen lu lv	958
+晨露履配方	chen lu lv pei fang	434
+晨露袍	chen lu pao	970
+晨露袍配方	chen lu pao pei fang	458
+晨星戒	chen xing jie	893
+乘云杉	cheng yun shan	650
+赤凤桐	chi feng tong	792
+赤魔玉	chi mo yu	657
+痴情咒	chi qing zhou	128
+赤铜	chi tong	817
+赤霞环	chi xia huan	977
+赤霞环配方	chi xia huan pei fang	507
+赤银矿石	chi yin kuang shi	637
+虫母	chong mu	201
+传功	chuan gong	4
+慈航法愿	ci hang fa yuan	76
+慈航普渡	ci hang pu du	102
+慈航杖	ci hang zhang	989
+慈航杖配方	ci hang zhang pei fang	489
+刺客面刺客面罩女	ci ke mian ci ke mian zhao nv	841
+粗麻线	cu ma xian	603
+粗棉布	cu mian bu	802
+粗木	cu mu	612
+粗皮	cu pi	812
+粗制大黄丹	cu zhi da huang dan	366
+粗制归神散	cu zhi gui shen san	355
+粗制还神散	cu zhi hai shen san	360
+粗制小黄丹	cu zhi xiao huang dan	371
+翠竹杖	cui zhu zhang	994
+翠竹杖配方	cui zhu zhang pei fang	494
+大悲咒	da bei zhou	107
+大慈悲	da ci bei	96
+大道无形	da dao wu xing	158
+大梵般若	da fan bo re	73
+大黑蛭	da hei zhi	28
+大红	da hong	1070
+大蓝	da lan	1069
+大麦茶	da mai cha	361
+大米	da mi	742
+达摩杖	da mo zhang	562
+大王村	da wang cun	861
+大王村近郊	da wang cun jin jiao	283
+大竹峰	da zhu feng	316
+丹木	dan mu	678
+地宫	di gong	281
+帝俊竹林	di jun zhu lin	337
+帝王陵	di wang ling	271
+帝玉	di yu	623
+地藏心经	di zang xin jing	90
+凋零藤萝	diao ling teng luo	766
+蝶舞	die wu	53
+蝶舞阁	die wu ge	217
+定心珠	ding xin zhu	777
+洞冥草	dong ming cao	666
+洞真源	dong zhen yuan	345
+渡鹤塘	du he tang	250
+渡劫冠	du jie guan	941
+渡劫冠配方	du jie guan pei fang	465
+渡劫履	du jie lv	935
+渡劫履配方	du jie lv pei fang	417
+渡劫袍	du jie pao	947
+渡劫袍配方	du jie pao pei fang	441
+毒蚁巢	du yi chao	274
+断魂砂	duan hun sha	658
+断魂石	duan hun shi	782
+断水	duan shui	70
+断岳刃	duan yue ren	983
+断岳刃配方	duan yue ren pei fang	495
+多情环	duo qing huan	1006
+多情籽	duo qing zi	793
+夺神斩	duo shen zhan	130
+恶虎岗	e hu gang	338
+法宝	fa bao	1095
+发菜	fa cai	715
+法济	fa ji	1119
+法莲道	fa lian dao	227
+法莲寺	fa lian si	228
+法莲王	fa lian wang	193
+番茄喃咪	fan qie nan mi	730
+繁星戒	fan xing jie	394
+飞花	fei hua	58
+飞鸟面具男	fei niao mian ju nan	831
+飞鸟面具女	fei niao mian ju nv	830
+废弃渡口	fei qi du kou	284
+飞天	fei tian	1067
+飞天神符	fei tian shen fu	1045
+飞天仙子	fei tian xian zi	1127
+飞仙观	fei xian guan	330
+飞行	fei xing	1065
+飞雪盔	fei xue kui	905
+飞雪盔配方	fei xue kui pei fang	483
+飞雪衫	fei xue shan	911
+飞雪衫配方	fei xue shan pei fang	459
+飞雪靴	fei xue xue	899
+飞雪靴配方	fei xue xue pei fang	435
+焚香	fen xiang	260
+焚香谷	fen xiang gu	1036
+焚心斩	fen xin zhan	133
+风暴铁甲	feng bao tie jia	762
+凤歌台	feng ge tai	286
+风花雪月	feng hua xue yue	32
+凤凰林	feng huang lin	253
+风火道	feng huo dao	223
+风火王	feng huo wang	187
+风流	feng liu	68
+疯魔斩	feng mo zhan	146
+蜂蛹	feng yong	693
+凤羽丝	feng yu si	596
+佛骨戒	fo gu jie	400
+佛光普照	fo guang pu zhao	91
+佛击	fo ji	880
+佛器	fo qi	386
+佛陀净世愿	fo tuo jing shi yuan	75
+佛心	fo xin	877
+佛影	fo ying	388
+佛影靴	fo ying xue	821
+佛缘	fo yuan	387
+佛缘靴	fo yuan xue	818
+浮波环	fu bo huan	982
+浮波环配方	fu bo huan pei fang	512
+腐毒林	fu du lin	242
+扶风盔	fu feng kui	908
+扶风盔配方	fu feng kui pei fang	486
+扶风衫	fu feng shan	914
+扶风衫配方	fu feng shan pei fang	462
+扶风靴	fu feng xue	902
+扶风靴配方	fu feng xue pei fang	438
+浮光	fu guang	67
+伏虎冠	fu hu guan	946
+伏虎冠配方	fu hu guan pei fang	470
+伏虎履	fu hu lv	940
+伏虎履配方	fu hu lv pei fang	422
+伏虎袍	fu hu pao	952
+伏虎袍配方	fu hu pao pei fang	446
+缚魂塔	fu hun ta	297
+伏魔经	fu mo jing	92
+负屈	fu qu	874
+芙蓉丝	fu rong si	597
+扶桑之木	fu sang zhi mu	630
+腐尸岩	fu shi yan	783
+符阳之山	fu yang zhi shan	238
+甘华木	gan hua mu	668
+橄榄石	gan lan shi	751
+干笋	gan sun	717
+刚木	gang mu	673
+贡献	gong xian	1073
+狗皮膏药	gou pi gao yao	372
+狗肉	gou rou	713
+孤星戒	gu xing jie	887
+观音经	guan yin jing	89
+归蝶塔	gui die ta	218
+归蝶王	gui die wang	192
+鬼哭砂	gui ku sha	784
+鬼厉	gui li	1056
+鬼煞刃	gui sha ren	577
+鬼王	gui wang	1054
+鬼王宗	gui wang zong	1003
+鱖鱼	gui yu	699
+瑰玉	gui yu	644
+归元剑	gui yuan jian	566
+归元剑气	gui yuan jian qi	177
+归元石	gui yuan shi	847
+郭元振	guo yuan zhen	1098
+海盗船长	hai dao chuan chang	204
+海蓝石	hai lan shi	595
+寒冰刃	han bing ren	139
+寒冰咒	han bing zhou	185
+悍匪	han fei	212
+汉服	han fu	854
+旱谷	han gu	737
+寒霜剑气	han shuang jian qi	183
+寒铁	han tie	814
+寒星戒	han xing jie	392
+皓庭湖	hao ting hu	320
+合欢	he huan	1055
+合欢派	he huan pai	1002
+何隆尧	he long yao	1114
+河阳	he yang	346
+河阳城	he yang cheng	1042
+河阳城回城符	he yang cheng hui cheng fu	860
+河阳东郊	he yang dong jiao	333
+河阳南郊	he yang nan jiao	334
+河阳西郊	he yang xi jiao	336
+黑风寨	hei feng zhai	305
+黑果	hei guo	729
+黑石洞	hei shi dong	295
+黑石火龙洞	hei shi huo long dong	1031
+黑水沟	hei shui gou	276
+黑水玄蛇	hei shui xuan she	29
+黑巫祭坛	hei wu ji tan	247
+黑心老人	hei xin lao ren	8
+黑心莲	hei xin lian	651
+黑云沙海	hei yun sha hai	270
+黑竹林	hei zhu lin	315
+恒星戒	heng xing jie	886
+弘法冠	hong fa guan	944
+弘法冠配方	hong fa guan pei fang	468
+弘法履	hong fa lv	938
+弘法履配方	hong fa lv pei fang	420
+弘法袍	hong fa pao	950
+弘法袍配方	hong fa pao pei fang	444
+洪荒巨人	hong huang ju ren	197
+红辣椒	hong la jiao	720
+红乌木	hong wu mu	797
+宏愿	hong yuan	99
+红云寺	hong yun si	312
+厚土咒	hou tu zhou	143
+虎齿刃	hu chi ren	988
+虎齿刃配方	hu chi ren pei fang	500
+虎骨戒	hu gu jie	896
+胡椒粉	hu jiao fen	731
+琥珀朱绫	hu po zhu ling	1020
+狐岐山	hu qi shan	1030
+狐岐山地宫	hu qi shan di gong	280
+虎威甲	hu wei jia	934
+虎威甲配方	hu wei jia pei fang	452
+虎威盔	hu wei kui	928
+虎威盔配方	hu wei kui pei fang	476
+虎威靴	hu wei xue	922
+虎威靴配方	hu wei xue pei fang	428
+狐狱	hu yu	256
+花椒粉	hua jiao fen	748
+化身	hua shen	1049
+化血魔心	hua xue mo xin	117
+化血刃	hua xue ren	984
+化血刃配方	hua xue ren pei fang	496
+槐江之山	huai jiang zhi shan	235
+怀梦草	huai meng cao	645
+幻月洞	huan yue dong	327
+幻月洞府	huan yue dong fu	1029
+幻月盔	huan yue kui	907
+幻月盔配方	huan yue kui pei fang	485
+幻月衫	huan yue shan	913
+幻月衫配方	huan yue shan pei fang	461
+幻月靴	huan yue xue	901
+幻月靴配方	huan yue xue pei fang	437
+幻真	huan zhen	42
+黄帝内经	huang di nei jing	166
+荒废古城	huang fei gu cheng	275
+皇极甲	huang ji jia	541
+皇极盔	huang ji kui	525
+皇极靴	huang ji xue	557
+黄菊花	huang ju hua	724
+黄鸟	huang niao	23
+黄雀	huang que	710
+黄土	huang tu	686
+毁天灭地	hui tian mie di	111
+浑沌	hun dun	16
+浑沌妖	hun dun yao	15
+婚姻	hun yin	1090
+火浣布	huo huan bu	798
+火铜	huo tong	816
+火焰刀	huo yan dao	142
+鸡蛋	ji dan	685
+极度深寒	ji du shen han	156
+疾风戒	ji feng jie	892
+激励	ji li	55
+寂灭蔽日	ji mie bi ri	79
+寂灭天	ji mie tian	216
+寂灭杖	ji mie zhang	561
+积善衣	ji shan yi	975
+积水杖	ji shui zhang	999
+积土刀	ji tu dao	1000
+吉星符	ji xing fu	1048
+加点	jia dian	1059
+嘉禾之木	jia he zhi mu	626
+家族	jia zu	1094
+坚盾符	jian dun fu	587
+建木	jian mu	849
+剑师	jian shi	1124
+坚石矿	jian shi kuang	677
+坚体符	jian ti fu	579
+剑心通明	jian xin tong ming	1080
+剑冢	jian zhong	326
+降魔杖	jiang mo zhang	109
+降魔珠	jiang mo zhu	775
+江南	jiang nan	38
+酱油	jiang you	749
+鲛人泪	jiao ren lei	788
+椒盐	jiao yan	747
+郊兆殿	jiao zhao dian	299
+界河	jie he	1023
+金刚	jin gang	210
+金刚杵	jin gang chu	1005
+金刚护体	jin gang hu ti	87
+金刚经	jin gang jing	95
+金刚杖	jin gang zhang	991
+金刚杖配方	jin gang zhang pei fang	491
+金葫芦	jin hu lu	1019
+金矿石	jin kuang shi	642
+金铃夫人	jin ling fu ren	10
+金琉璃	jin liu li	654
+金瓶儿	jin ping er	1105
+金丝面纱	jin si mian sha	835
+金瞳妖蝠	jin tong yao fu	31
+金玉	jin yu	635
+惊才盔	jing cai kui	522
+惊才衫	jing cai shan	538
+惊才靴	jing cai xue	554
+惊风戒	jing feng jie	391
+警觉	jing jue	1081
+精皮	jing pi	808
+精蛇肉	jing she rou	698
+井水	jing shui	740
+惊涛亭	jing tao ting	294
+精铁	jing tie	815
+净土真言	jing tu zhen yan	81
+精制大黄丹	jing zhi da huang dan	365
+精制归神散	jing zhi gui shen san	354
+精制还神散	jing zhi hai shen san	359
+精制小黄丹	jing zhi xiao huang dan	370
+静竹轩	jing zhu xuan	321
+韭菜	jiu cai	735
+九层妖楼	jiu ceng yao lou	303
+九层妖塔	jiu ceng yao ta	302
+九环刃	jiu huan ren	985
+九环刃配方	jiu huan ren pei fang	497
+九龙神火罩	jiu long shen huo zhao	1018
+旧梦	jiu meng	35
+九命猫王	jiu ming mao wang	24
+九穗禾	jiu sui he	628
+九幽泉	jiu you quan	663
+酒糟	jiu zao	739
+聚鬼铃	ju gui ling	656
+聚灵咒	ju ling zhou	120
+聚灵珠	ju ling zhu	602
+巨熊妖	ju xiong yao	208
+绝尘之皮	jue chen zhi pi	761
+绝城	jue cheng	261
+绝寰丝缎	jue huan si duan	614
+决绝	jue jue	49
+绝恋	jue lian	45
+绝龙岭	jue long ling	293
+绝情咒	jue qing zhou	1078
+绝艳盔	jue yan kui	521
+绝艳衫	jue yan shan	537
+绝艳靴	jue yan xue	553
+开明	kai ming	14
+开明兽	kai ming shou	13
+空明杖	kong ming zhang	563
+苦海无边	ku hai wu bian	93
+骷髅将军	ku lou jiang jun	207
+枯木咒	ku mu zhou	127
+苦荞	ku qiao	688
+狂风戒	kuang feng jie	390
+狂灵反噬	kuang ling fan shi	112
+狂神甲	kuang shen jia	543
+狂神盔	kuang shen kui	527
+狂神靴	kuang shen xue	559
+夔牛	kui niu	21
+昆仑	kun lun	1035
+昆仑冠	kun lun guan	960
+昆仑冠配方	kun lun guan pei fang	478
+昆仑履	kun lun lv	954
+昆仑履配方	kun lun lv pei fang	430
+昆仑袍	kun lun pao	966
+昆仑袍配方	kun lun pao pei fang	454
+昆仑仙境	kun lun xian jing	1026
+鲲鹏冠	kun peng guan	962
+鲲鹏冠配方	kun peng guan pei fang	480
+鲲鹏履	kun peng lv	956
+鲲鹏履配方	kun peng lv pei fang	432
+鲲鹏袍	kun peng pao	968
+鲲鹏袍配方	kun peng pao pei fang	456
+辣椒粉	la jiao fen	744
+兰花装帽子	lan hua zhuang mao zi	843
+兰花装上衣	lan hua zhuang shang yi	844
+兰花装靴子	lan hua zhuang xue zi	842
+蓝色藏袍	lan se cang pao	850
+朗风山	lang feng shan	237
+雷光遁龙决	lei guang dun long jue	150
+雷神之锥	lei shen zhi zhui	162
+雷霆震怒	lei ting zhen nu	165
+雷音法谕	lei yin fa yu	74
+雷云风暴	lei yun feng bao	170
+冷嘲热讽	leng chao re feng	1079
+冷月戒	leng yue jie	885
+冷云镇	leng yun zhen	240
+离火木	li huo mu	794
+利矛符	li mao fu	588
+莲藕	lian ou	727
+炼器	lian qi	1060
+炼器符	lian qi fu	590
+炼气还神	lian qi hai shen	173
+炼器师	lian qi shi	1132
+炼血死士	lian xue si shi	30
+怜影	lian ying	33
+炼狱	lian yu	221
+炼狱魔尊	lian yu mo zun	6
+莲子	lian zi	680
+两仪剑	liang yi jian	997
+两仪剑配方	liang yi jian pei fang	504
+灵狐	ling hu	876
+玲珑塔	ling long ta	1017
+灵蛇剑	ling she jian	996
+灵蛇剑配方	ling she jian pei fang	503
+灵寿木	ling shou mu	643
+灵台镇	ling tai zhen	239
+灵犀	ling xi	1050
+凌霄城	ling xiao cheng	5
+流波山	liu bo shan	1039
+流波山回城符	liu bo shan hui cheng fu	855
+流波水寨	liu bo shui zhai	291
+六道轮回	liu dao lun hui	77
+琉璃丝	liu li si	598
+流星戒	liu xing jie	393
+流星念玉	liu xing nian yu	605
+龙胆	long dan	384
+龙公木	long gong mu	634
+龙骨戒	long gu jie	895
+龙魂甲	long hun jia	542
+龙魂盔	long hun kui	526
+龙魂靴	long hun xue	558
+龙井茶叶	long jing cha ye	736
+龙潭冰	long tan bing	661
+龙王庙	long wang miao	296
+龙威	long wei	404
+龙威关	long wei guan	269
+龙骧	long xiang	411
+龙象冠	long xiang guan	514
+龙象履	long xiang lv	546
+龙象袍	long xiang pao	530
+龙啸	long xiao	415
+龙心	long xin	376
+龙须草	long xu cao	636
+六合镜	lu he jing	1011
+戮魂刃	lu hun ren	575
+陆雪琪	lu xue qi	1058
+乱臣岗	luan chen gang	304
+乱魔岗	luan mo gang	273
+乱石堆	luan shi dui	292
+轮回殿	lun hui dian	219
+轮回珠	lun hui zhu	1009
+罗汉杖	luo han zhang	564
+罗纹布	luo wen bu	800
+落霞	luo xia	43
+落樱台	luo ying tai	225
+玛瑙石	ma nao shi	754
+麻鞋	ma xie	972
+蛮荒	man huang	272
+蛮荒神殿	man huang shen dian	1037
+蛮荒神殿回城符	man huang shen dian hui cheng fu	857
+满月井	man yue jing	298
+芒草	mang cao	676
+猫眼石	mao yan shi	752
+魅天环	mei tian huan	570
+寐鱼	mei yu	701
+寐鱼块	mei yu kuai	702
+门派	men pai	1074
+猛火咒	meng huo zhou	136
+猛狞甲	meng ning jia	932
+猛狞甲配方	meng ning jia pei fang	450
+猛狞盔	meng ning kui	926
+猛狞盔配方	meng ning kui pei fang	474
+猛狞靴	meng ning xue	920
+猛狞靴配方	meng ning xue pei fang	426
+迷离	mi li	60
+秘银	mi yin	813
+密云咒	mi yun zhou	137
+秘制大黄丹	mi zhi da huang dan	364
+秘制归神散	mi zhi gui shen san	353
+秘制还神散	mi zhi hai shen san	358
+秘制小黄丹	mi zhi xiao huang dan	369
+棉线	mian xian	759
+妙翅鸟	miao chi niao	7
+名花盔	ming hua kui	906
+名花盔配方	ming hua kui pei fang	484
+名花衫	ming hua shan	912
+名花衫配方	ming hua shan pei fang	460
+名花靴	ming hua xue	900
+名花靴配方	ming hua xue pei fang	436
+明镜台	ming jing tai	98
+明王降世	ming wang jiang shi	119
+明王心经	ming wang xin jing	108
+名医	ming yi	1123
+明月戒	ming yue jie	389
+魔獒	mo ao	190
+魔法大回复药	mo fa da hui fu yao	347
+蘑菇	mo gu	721
+摩诃心经	mo he xin jing	80
+魔魂天咒	mo hun tian zhou	113
+魔击	mo ji	882
+魔器	mo qi	406
+末日绫罗	mo ri ling luo	764
+魔噬	mo shi	405
+魔心	mo xin	879
+魔性大发	mo xing da fa	134
+魔吟	mo yin	377
+魔影	mo ying	408
+魔影靴	mo ying xue	823
+魔御	mo yu	385
+魔缘	mo yuan	407
+魔缘靴	mo yuan xue	820
+木剑	mu jian	1001
+牡蛎	mu li	703
+南华真经	nan hua zhen jing	171
+南疆	nan jiang	1034
+南樵山	nan qiao shan	339
+嫩豆腐	nen dou fu	714
+逆水咒	ni shui zhou	141
+拈花妙谛	nian hua miao di	83
+凝神	ning shen	69
+凝神符	ning shen fu	582
+牛骨戒	niu gu jie	897
+牛肉	niu rou	708
+怒剑狂花	nu jian kuang hua	163
+驽马鞋	nu ma xie	971
+怒忍堂	nu ren tang	214
+糯米	nuo mi	741
+蟠龙幡	pan long fan	1016
+咆哮之王	pao xiao zhi wang	25
+配方	pei fang	1061
+霹雳甲	pi li jia	929
+霹雳甲配方	pi li jia pei fang	447
+霹雳盔	pi li kui	923
+霹雳盔配方	pi li kui pei fang	471
+霹雳靴	pi li xue	917
+霹雳靴配方	pi li xue pei fang	423
+缥渺	piao miao	59
+缥缈符	piao miao fu	583
+破军甲	po jun jia	931
+破军甲配方	po jun jia pei fang	449
+破军盔	po jun kui	925
+破军盔配方	po jun kui pei fang	473
+破军靴	po jun xue	919
+破军靴配方	po jun xue pei fang	425
+破魔冠	po mo guan	516
+破魔剑气	po mo jian qi	169
+破魔履	po mo lv	548
+破魔秘言	po mo mi yan	82
+破魔袍	po mo pao	532
+破云	po yun	62
+普济洲	pu ji zhou	313
+菩提冠	pu ti guan	513
+菩提履	pu ti lv	545
+菩提袍	pu ti pao	529
+菩提树	pu ti shu	105
+普智	pu zhi	11
+祈福	qi fu	54
+启光珠	qi guang zhu	1043
+戚嘉梦	qi jia meng	1101
+七劫斩龙决	qi jie zhan long jue	151
+七里峒	qi li dong	249
+齐物论	qi wu lun	161
+七星剑	qi xing jian	1008
+七星剑配方	qi xing jian pei fang	502
+奇珍	qi zhen	1072
+泣珠	qi zhu	664
+钱堆堆	qian dui dui	608
+千佛塔	qian fo ta	308
+千机冠	qian ji guan	959
+千机冠配方	qian ji guan pei fang	477
+千机履	qian ji lv	953
+千机履配方	qian ji lv pei fang	429
+千机袍	qian ji pao	965
+千机袍配方	qian ji pao pei fang	453
+乾坤剑	qian kun jian	567
+乾坤青光戒	qian kun qing guang jie	1014
+千媚莲	qian mei lian	1015
+钱庄掌柜	qian zhuang zhang gui	1128
+青碧	qing bi	665
+倾城	qing cheng	52
+清风戒	qing feng jie	894
+青钢剑	qing gang jian	569
+青钢剑配方	qing gang jian pei fang	506
+情花露	qing hua lu	790
+青龙	qing long	1104
+青帽	qing mao	974
+倾情	qing qing	66
+青田石	qing tian shi	609
+情网	qing wang	64
+清心符	qing xin fu	578
+清虚	qing xu	397
+青柚	qing you	728
+情缘	qing yuan	1084
+青云	qing yun	1053
+青云门	qing yun men	1004
+青云山	qing yun shan	1041
+青云山回城符	qing yun shan hui cheng fu	859
+青竹片	qing zhu pian	683
+秋波	qiu bo	41
+群玉之山	qun yu zhi shan	231
+热血	re xue	63
+任务	ren wu	1075
+任务管理员	ren wu guan li yuan	1126
+日冕精华	ri mian jing hua	773
+熔岩之王	rong yan zhi wang	26
+荣耀之锦	rong yao zhi jin	765
+肉蟹	rou xie	704
+如意乾坤袋	ru yi qian kun dai	1013
+软皮	ruan pi	810
+软香绫	ruan xiang ling	806
+锐金咒	rui jin zhou	140
+弱水	ruo shui	236
+三宝冠	san bao guan	942
+三宝冠配方	san bao guan pei fang	466
+三宝履	san bao lv	936
+三宝履配方	san bao lv pei fang	418
+三宝袍	san bao pao	948
+三宝袍配方	san bao pao pei fang	442
+三花聚顶露	san hua ju ding lu	348
+三花聚定露	san hua ju ding lu	862
+散仙	san xian	1063
+沙虫	sha chong	691
+山河殿	shan he dian	259
+山河扇	shan he shan	1012
+山盟	shan meng	47
+山药	shan yao	719
+上古遗迹	shang gu yi ji	268
+上清冠	shang qing guan	518
+上清履	shang qing lv	550
+上清袍	shang qing pao	534
+少阳剑气	shao yang jian qi	172
+蛇骨	she gu	697
+摄魂环	she hun huan	572
+舍利子	she li zi	655
+蛇衔草	she xian cao	671
+慑心铃	she xin ling	869
+神道	shen dao	414
+神罚	shen fa	410
+神火教分坛	shen huo jiao fen tan	329
+神火教长老	shen huo jiao zhang lao	211
+神火教主	shen huo jiao zhu	209
+神火教总坛	shen huo jiao zong tan	318
+神迹	shen ji	382
+神剑御雷真决	shen jian yu lei zhen jue	147
+神魔	shen mo	1091
+沈墨儒	shen mo ru	1115
+神木宝盒	shen mu bao he	866
+神木树枝	shen mu shu zhi	767
+神木骰	shen mu tou	871
+神农妙露	shen nong miao lu	350
+神威	shen wei	402
+神喻	shen yu	374
+生菜	sheng cai	726
+圣护	sheng hu	399
+生命	sheng ming	1071
+生命大回复药	sheng ming da hui fu yao	349
+生生不死丸	sheng sheng bu si wan	864
+生生造化丹	sheng sheng zao hua dan	865
+蚀骨盔	shi gu kui	524
+蚀骨衫	shi gu shan	540
+蚀骨靴	shi gu xue	556
+失魂斩	shi hun zhan	131
+石林秘境	shi lin mi jing	243
+石榴石	shi liu shi	753
+师门任务	shi men ren wu	1087
+十万大山	shi wan da shan	246
+蚀心环	shi xin huan	573
+噬血砂	shi xue sha	781
+噬血妖僧	shi xue yao seng	206
+噬血斩	shi xue zhan	126
+狮子吼	shi zi hou	101
+守静堂	shou jing tang	314
+兽神	shou shen	18
+瘦猪肉	shou zhu rou	707
+疏影嵋	shu ying mei	258
+霜风戒	shuang feng jie	889
+霜天雪舞	shuang tian xue wu	159
+水碧	shui bi	675
+水晶石	shui jing shi	592
+水明线	shui ming xian	599
+水曲柳	shui qu liu	795
+水玉	shui yu	670
+水珠	shui zhu	669
+烁光	shuo guang	2
+四大皆空地	si da jie kong di	85
+四大皆空风	si da jie kong feng	94
+四大皆空火	si da jie kong huo	97
+四大皆空水	si da jie kong shui	88
+四灵幡	si ling fan	1007
+死灵渊	si ling yuan	1028
+死亡沼泽	si wang zhao ze	1038
+死泽厉鬼	si ze li gui	198
+死泽鱼妖	si ze yu yao	200
+松风剑	song feng jian	998
+松风剑配方	song feng jian pei fang	505
+诵经	song jing	103
+素纱	su sha	807
+碎骨戒	sui gu jie	898
+岁寒冰	sui han bing	787
+碎石	sui shi	611
+踏雪飞梭	ta xue fei suo	760
+太古异甲	tai gu yi jia	615
+太极玄天真决	tai ji xuan tian zhen jue	148
+太清冠	tai qing guan	519
+太清履	tai qing lv	551
+太清袍	tai qing pao	535
+太虚	tai xu	396
+太虚幻境	tai xu huan jing	262
+太一轮	tai yi lun	867
+太一密文石	tai yi mi wen shi	1044
+糖桂花	tang gui hua	725
+唐琬儿	tang wan er	1110
+桃花谷	tao hua gu	278
+饕餮	tao tie	20
+饕餮面具男	tao tie mian ju nan	829
+饕餮面具女	tao tie mian ju nv	828
+特级大黄丹	te ji da huang dan	363
+特级归神散	te ji gui shen san	352
+特级还神散	te ji hai shen san	357
+特级小黄丹	te ji xiao huang dan	368
+藤蔓枯枝	teng wan ku zhi	613
+天蚕丝	tian can si	756
+天帝宝库	tian di bao ku	277
+天地不仁	tian di bu ren	153
+天地同寿	tian di tong shou	84
+天宫莲	tian gong lian	624
+天机锁	tian ji suo	319
+天机印	tian ji yin	152
+天泪	tian lei	373
+天龙魔血	tian long mo xue	1046
+天龙水	tian long shui	786
+天罗	tian luo	1051
+天命	tian ming	381
+天魔附体	tian mo fu ti	124
+天魔舞	tian mo wu	125
+天弃谷	tian qi gu	325
+天忍塔	tian ren ta	215
+天忍王	tian ren wang	191
+天书	tian shu	1092
+天水寨	tian shui zhai	248
+天外飞仙	tian wai fei xian	160
+天王杖	tian wang zhang	990
+天王杖配方	tian wang zhang pei fang	490
+天仙护体	tian xian hu ti	164
+天刑	tian xing	401
+天星环	tian xing huan	981
+天星环配方	tian xing huan pei fang	511
+天刑刃	tian xing ren	574
+天玄冰	tian xuan bing	157
+天弈	tian yi	1022
+天音	tian yin	1052
+天音寺	tian yin si	1040
+天音寺回城符	tian yin si hui cheng fu	858
+天音寺近郊	tian yin si jin jiao	307
+天婴木	tian ying mu	638
+天佑	tian you	398
+天瑜	tian yu	627
+天诛	tian zhu	409
+天诛剑气	tian zhu jian qi	155
+天竺棉	tian zhu mian	799
+天罪	tian zui	413
+天尊法身	tian zun fa shen	149
+天尊剑	tian zun jian	565
+铁矿石	tie kuang shi	672
+同归极乐	tong gui ji le	86
+铜矿石	tong kuang shi	667
+通天峰	tong tian feng	324
+通天谷	tong tian gu	232
+屠龙刃	tu long ren	576
+兔肉	tu rou	706
+蛙王	wa wang	213
+外泽	wai ze	282
+完毕符	wan bi fu	868
+完璧符	wan bi fu	1047
+万虫之母	wan chong zhi mu	202
+万毒鼎	wan du ding	870
+万佛珠	wan fo zhu	652
+万蝠洞	wan fu dong	1032
+万古城	wan gu cheng	266
+万剑一	wan jian yi	9
+完美大黄丹	wan mei da huang dan	362
+完美归神散	wan mei gui shen san	351
+完美还神散	wan mei hai shen san	356
+完美小黄丹	wan mei xiao huang dan	367
+万千丝缕	wan qian si lv	763
+万蛇殿	wan she dian	244
+万象生佛	wan xiang sheng fo	72
+王道	wang dao	412
+往复山堂	wang fu shan tang	285
+望海崖	wang hai ya	288
+忘情	wang qing	37
+王庆生	wang qing sheng	1113
+往生殿	wang sheng dian	265
+往生咒	wang sheng zhou	104
+忘忧	wang you	39
+望月台	wang yue tai	322
+王者	wang zhe	883
+未名斩	wei ming zhan	110
+温柔	wen rou	50
+卧佛岭	wo fo ling	306
+五彩线	wu cai xian	757
+无常令	wu chang ling	129
+五毒饼模	wu du bing mo	684
+乌鸡	wu ji	696
+无间寂	wu jian ji	115
+乌金矿石	wu jin kuang shi	633
+五雷轰顶	wu lei hong ding	167
+五雷亭	wu lei ting	255
+无量真言	wu liang zhen yan	71
+五龙轮	wu long lun	3
+五龙亭	wu long ting	340
+吴民财	wu min cai	1112
+五气朝元	wu qi chao yuan	178
+五气朝元散	wu qi chao yuan san	863
+五色珍铁	wu se zhen tie	625
+无妄斩	wu wang zhan	135
+武围	wu wei	1024
+五香粉	wu xiang fen	743
+无相冠	wu xiang guan	515
+无相履	wu xiang lv	547
+无相袍	wu xiang pao	531
+雾隐环	wu yin huan	978
+雾隐环配方	wu yin huan pei fang	508
+无字玉壁	wu zi yu bi	310
+惜春	xi chun	34
+洗点符	xi dian fu	848
+犀甲之王	xi jia zhi wang	203
+细皮	xi pi	811
+奚人嵩	xi ren song	1099
+仙豆	xian dou	1
+仙工	xian gong	1120
+鲜荷叶	xian he ye	723
+仙狐涎	xian hu xian	789
+鲜花装	xian hua zhuang	852
+鲜花装帽子	xian hua zhuang mao zi	826
+鲜花装上衣	xian hua zhuang shang yi	827
+鲜花装靴子	xian hua zhuang xue zi	825
+仙击	xian ji	881
+仙籁环	xian lai huan	571
+仙灵	xian ling	375
+仙器	xian qi	378
+仙恕	xian shu	403
+仙姝林	xian shu lin	311
+仙心	xian xin	878
+仙影	xian ying	380
+仙影靴	xian ying xue	822
+闲雨盔	xian yu kui	909
+闲雨盔配方	xian yu kui pei fang	487
+闲雨衫	xian yu shan	915
+闲雨衫配方	xian yu shan pei fang	463
+闲雨靴	xian yu xue	903
+闲雨靴配方	xian yu xue pei fang	439
+仙缘	xian yuan	379
+仙缘靴	xian yuan xue	819
+仙助	xian zhu	383
+香菜	xiang cai	732
+香草	xiang cao	610
+香菇	xiang gu	679
+镶金杖	xiang jin zhang	993
+镶金杖配方	xiang jin zhang pei fang	493
+香辣酱	xiang la jiang	745
+香茅草	xiang mao cao	682
+香米	xiang mi	591
+相思	xiang si	57
+相思木	xiang si mu	328
+相思树	xiang si shu	344
+香叶	xiang ye	733
+小池镇	xiao chi zhen	301
+小池镇渡口	xiao chi zhen du kou	300
+小黑药	xiao hei yao	681
+小环	xiao huan	1130
+销魂	xiao hun	56
+销魂盔	xiao hun kui	523
+销魂衫	xiao hun shan	539
+销魂靴	xiao hun xue	555
+小流帽	xiao liu mao	973
+小强	xiao qiang	1106
+逍遥符	xiao yao fu	580
+逍遥游	xiao yao you	184
+小竹峰	xiao zhu feng	323
+新服	xin fu	1077
+星风戒	xing feng jie	888
+星愿	xing yuan	36
+熊肉	xiong rou	711
+凶煞甲	xiong sha jia	544
+凶煞盔	xiong sha kui	528
+凶煞靴	xiong sha xue	560
+熊尾	xiong wei	705
+雄鹰装	xiong ying zhuang	853
+雄鹰装帽子	xiong ying zhuang mao zi	833
+雄鹰装上衣	xiong ying zhuang shang yi	834
+雄鹰装靴子	xiong ying zhuang xue zi	832
+修罗	xiu luo	1033
+修罗殿	xiu luo dian	229
+修罗鳞片	xiu luo lin pian	607
+修罗热血	xiu luo re xue	769
+修罗眼	xiu luo yan	780
+修罗斩	xiu luo zhan	123
+虚空斩	xu kong zhan	121
+须弥山	xu mi shan	309
+许青衣	xu qing yi	1102
+玄冰刺	xuan bing ci	176
+旋风戒	xuan feng jie	890
+玄光剑	xuan guang jian	568
+玄火坛	xuan huo tan	257
+旋龙幻杀	xuan long huan sha	116
+玄妙镜	xuan miao jing	180
+玄冥鬼手	xuan ming gui shou	17
+玄冥幽鬼	xuan ming you gui	195
+玄牝珠	xuan pin zhu	600
+悬圃	xuan pu	230
+玄清剑芒	xuan qing jian mang	770
+玄蛇装上衣	xuan she zhuang shang yi	846
+玄蛇装靴子	xuan she zhuang xue zi	845
+玄铁矿石	xuan tie kuang shi	629
+玄学师	xuan xue shi	1111
+璇玉	xuan yu	640
+轩辕天师	xuan yuan tian shi	1097
+雪豹	xue bao	873
+雪菜	xue cai	718
+血池	xue chi	222
+血练	xue lian	1086
+血誓	xue shi	144
+血狮	xue shi	196
+血妖瞳	xue yao tong	659
+寻径	xun jing	1083
+迅雷斩	xun lei zhan	138
+寻缘	xun yuan	1076
+亚麻布	ya ma bu	801
+炎炽珠	yan chi zhu	779
+阎浮道	yan fu dao	224
+焰魔	yan mo	27
+炎狱	yan yu	1025
+烟雨	yan yu	65
+盐泽	yan ze	267
+胭脂木	yan zhi mu	648
+养蜂人	yang feng ren	1108
+羊肉	yang rou	712
+养生主	yang sheng zhu	182
+杨通幽	yang tong you	1096
+瑶池露	yao chi lu	660
+妖狐装	yao hu zhuang	851
+妖兽之骨	yao shou zhi gu	618
+妖兽之灰	yao shou zhi hui	616
+妖兽之晶	yao shou zhi jing	619
+妖兽之皮	yao shou zhi pi	622
+妖兽之心	yao shou zhi xin	621
+妖兽之血	yao shou zhi xue	617
+妖兽之牙	yao shou zhi ya	620
+易筋经	yi jin jing	106
+薏仁	yi ren	689
+蚁肉	yi rou	690
+翼望之山	yi wang zhi shan	233
+益血符	yi xue fu	586
+逸云盔	yi yun kui	910
+逸云盔配方	yi yun kui pei fang	488
+逸云衫	yi yun shan	916
+逸云衫配方	yi yun shan pei fang	464
+逸云靴	yi yun xue	904
+逸云靴配方	yi yun xue pei fang	440
+奕竹	yi zhu	1107
+义庄	yi zhuang	331
+银耳	yin er	722
+阴风石	yin feng shi	785
+因果循环	yin guo xun huan	78
+银矿石	yin kuang shi	639
+银矿石废弃	yin kuang shi fei qi	646
+隐秀庐	yin xiu lu	335
+阴玄地	yin xuan di	317
+阴阳塔	yin yang ta	220
+阴阳王	yin yang wang	188
+银鱼	yin yu	700
+樱木道	ying mu dao	226
+樱木王	ying mu wang	189
+硬皮	ying pi	809
+鹰眼符	ying yan fu	584
+勇气	yong qi	1082
+幽姬	you ji	1103
+游龙剑	you long jian	995
+游龙剑配方	you long jian pei fang	501
+幽泉水	you quan shui	791
+游商	you shang	1122
+鱼澄溪	yu cheng xi	287
+御剑诀	yu jian jue	181
+玉净瓶	yu jing ping	872
+御空术	yu kong shu	175
+驭雷术	yu lei shu	179
+狱龙破	yu long po	118
+雨蒙平原	yu meng ping yuan	343
+玉清冠	yu qing guan	517
+玉清履	yu qing lv	549
+玉清袍	yu qing pao	533
+鱼人滩	yu ren tan	254
+渔人蛛	yu ren zhu	205
+玉香石	yu xiang shi	750
+玉虚	yu xu	395
+玉虚峰	yu xu feng	234
+玉璇石	yu xuan shi	604
+鱼妖	yu yao	199
+元罡珠	yuan gang zhu	601
+月白法袍	yue bai fa pao	1088
+月见藤	yue jian teng	649
+月老	yue lao	1100
+月色星尘	yue se xing chen	772
+云马	yun ma	875
+云纹绢	yun wen juan	804
+云雾岭	yun wu ling	245
+云雨	yun yu	40
+葬花岗	zang hua gang	251
+葬天林	zang tian lin	263
+占卜使者	zhan bu shi zhe	1118
+斩龙之辉	zhan long zhi hui	771
+赵绯燕	zhao fei yan	1109
+朝日环	zhao ri huan	979
+朝日环配方	zhao ri huan pei fang	509
+沼泽回城符	zhao ze hui cheng fu	856
+折铁刃	zhe tie ren	987
+折铁刃配方	zhe tie ren pei fang	499
+真陵山	zhen ling shan	332
+镇魔洞	zhen mo dong	1027
+镇魔古洞	zhen mo gu dong	241
+真气符	zhen qi fu	585
+真武冠	zhen wu guan	520
+真武履	zhen wu lv	552
+真武袍	zhen wu pao	536
+真仙	zhen xian	1064
+镇妖珠	zhen yao zhu	776
+真元护体	zhen yuan hu ti	174
+真元华闪	zhen yuan hua shan	154
+芝麻酱	zhi ma jiang	746
+止水	zhi shui	46
+指天骂地	zhi tian ma di	132
+指星木	zhi xing mu	647
+蜘蛛腿	zhi zhu tui	692
+忠良	zhong liang	1085
+忠烈碑	zhong lie bei	290
+忠义碑	zhong yi bei	289
+周一仙	zhou yi xian	1131
+竹虫	zhu chong	694
+珠光线	zhu guang xian	758
+烛龙	zhu long	22
+朱雀印	zhu que yin	1010
+猪肉	zhu rou	709
+竹筒	zhu tong	687
+诛仙	zhu xian	1062
+追风咒	zhui feng zhou	145
+自恋	zi lian	51
+紫芒飞梭	zi mang fei suo	606
+孜然粉	zi ran fen	734
+紫檀木	zi tan mu	796
+紫烟罗	zi yan luo	805
+紫阳冠	zi yang guan	961
+紫阳冠配方	zi yang guan pei fang	479
+紫阳履	zi yang lv	955
+紫阳履配方	zi yang lv pei fang	431
+紫阳袍	zi yang pao	967
+紫阳袍配方	zi yang pao pei fang	455
+紫莹石	zi ying shi	594
+紫玉佛	zi yu fo	774
+醉仙浆	zui xian jiang	662
+醉香丝	zui xiang si	755
+尊号	zun hao	1089
+左观鱼	zuo guan yu	1116
+坐骑	zuo ji	1066

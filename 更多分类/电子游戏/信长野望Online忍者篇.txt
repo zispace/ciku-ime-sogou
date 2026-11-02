@@ -1,0 +1,237 @@
+# 词库名称: 信长野望Online 忍者篇
+# 词库分类: 网游
+# 词库描述: 信长野望Online 忍者篇。现包含忍者职业各类技能名称，若还有相应技能或者有关忍者职业的相关词语，欢迎加入、修改。
+# 词条样例: 忍之心得二、忍术一、忍之心得一、忍之心得六、忍术四
+# 解析词数: 230
+# 解析异常: 0
+
+暗剑法	an jian fa	84
+暗剑术奥义	an jian shu ao yi	144
+暗剑术入门	an jian shu ru men	157
+暗剑术应用	an jian shu ying yong	150
+暗杀奥义二	an sha ao yi er	183
+暗杀奥义三	an sha ao yi san	182
+暗杀奥义一	an sha ao yi yi	184
+暗杀乱舞	an sha luan wu	13
+暗杀术二	an sha shu er	223
+暗杀术三	an sha shu san	222
+暗杀术四	an sha shu si	221
+暗杀术五	an sha shu wu	220
+暗杀术一	an sha shu yi	224
+暗示	an shi	99
+变装二	bian zhuang er	122
+变装三	bian zhuang san	117
+变装四	bian zhuang si	112
+变装一	bian zhuang yi	126
+采掘丙	cai jue bing	76
+采掘甲	cai jue jia	83
+采掘乙	cai jue yi	80
+材料采集丙	cai liao cai ji bing	166
+材料采集甲	cai liao cai ji jia	177
+材料采集乙	cai liao cai ji yi	170
+沉默	chen mo	148
+催眠之术	cui mian zhi shu	131
+存命术奥义	cun ming shu ao yi	161
+存命术入门	cun ming shu ru men	173
+存命术应用	cun ming shu ying yong	167
+刀入魂	dao ru hun	59
+电光石火	dian guang shi huo	19
+谍报术二	die bao shu er	213
+谍报术六	die bao shu liu	209
+谍报术三	die bao shu san	212
+谍报术四	die bao shu si	211
+谍报术五	die bao shu wu	210
+谍报术一	die bao shu yi	214
+毒雾之术	du wu zhi shu	132
+夺命斩二	duo ming zhan er	151
+夺命斩三	duo ming zhan san	147
+夺命斩四	duo ming zhan si	88
+夺命斩一	duo ming zhan yi	156
+伐采丙	fa cai bing	164
+伐采甲	fa cai jia	172
+伐采乙	fa cai yi	168
+发麻斩	fa ma zhan	121
+反击回避	fan ji hui bi	23
+防具锻炼	fang ju duan lian	58
+分身之术	fen shen zhi shu	129
+风遁术	feng dun shu	139
+风遁术改	feng dun shu gai	133
+风遁术极	feng dun shu ji	6
+攻击要害	gong ji yao hai	145
+攻击要害改	gong ji yao hai gai	86
+攻破结界	gong po jie jie	102
+攻破结界改	gong po jie jie gai	28
+攻破结界里	gong po jie jie li	33
+幻听	huan ting	127
+幻雾	huan wu	2
+回避术奥义	hui bi shu ao yi	163
+回避术入门	hui bi shu ru men	175
+回避术应用	hui bi shu ying yong	169
+火遁术	huo dun shu	140
+火遁术改	huo dun shu gai	134
+火遁术极	huo dun shu ji	8
+活身术二	huo shen shu er	135
+活身术三	huo shen shu san	130
+活身术一	huo shen shu yi	141
+疾风	ji feng	174
+剑气隆盛	jian qi long sheng	87
+减杀之术	jian sha zhi shu	12
+禁锢之术	jin gu zhi shu	138
+抗毒术奥义	kang du shu ao yi	146
+抗毒术入门	kang du shu ru men	159
+抗毒术应用	kang du shu ying yong	153
+空蝉之术	kong chan zhi shu	34
+空蝉之术改	kong chan zhi shu gai	29
+空蝉之术极	kong chan zhi shu ji	25
+连击	lian ji	104
+流水	liu shui	30
+朦胧术	meng long shu	11
+秘传忍法二	mi chuan ren fa er	186
+秘传忍法三	mi chuan ren fa san	185
+秘传忍法一	mi chuan ren fa yi	187
+秘技之书二	mi ji zhi shu er	201
+秘技之书一	mi ji zhi shu yi	202
+灭杀闪二	mie sha shan er	154
+灭杀闪极	mie sha shan ji	15
+灭杀闪三	mie sha shan san	149
+灭杀闪一	mie sha shan yi	158
+牵制	qian zhi	100
+全体识破	quan ti shi po	96
+全体识破二	quan ti shi po er	85
+忍法帐二	ren fa zhang er	207
+忍法帐六	ren fa zhang liu	203
+忍法帐三	ren fa zhang san	206
+忍法帐四	ren fa zhang si	205
+忍法帐五	ren fa zhang wu	204
+忍法帐一	ren fa zhang yi	208
+忍结界二	ren jie jie er	103
+忍结界三	ren jie jie san	95
+忍结界四	ren jie jie si	26
+忍结界一	ren jie jie yi	108
+忍秘术二	ren mi shu er	180
+忍秘术三	ren mi shu san	179
+忍秘术一	ren mi shu yi	181
+忍犬召唤二	ren quan zhao huan er	118
+忍犬召唤三	ren quan zhao huan san	114
+忍犬召唤一	ren quan zhao huan yi	123
+忍术二	ren shu er	218
+忍术三	ren shu san	217
+忍术四	ren shu si	216
+忍术五	ren shu wu	215
+忍术一	ren shu yi	219
+忍者家具丙	ren zhe jia ju bing	40
+忍者家具丁	ren zhe jia ju ding	39
+忍者家具庚	ren zhe jia ju geng	36
+忍者家具己	ren zhe jia ju ji	37
+忍者家具甲	ren zhe jia ju jia	42
+忍者家具戊	ren zhe jia ju wu	38
+忍者家具辛	ren zhe jia ju xin	35
+忍者家具乙	ren zhe jia ju yi	41
+忍者家具之书贰	ren zhe jia ju zhi shu er	188
+忍者家具之书一	ren zhe jia ju zhi shu yi	189
+忍者铠甲入魂	ren zhe kai jia ru hun	55
+忍者一刀流	ren zhe yi dao liu	21
+忍者装入魂	ren zhe zhuang ru hun	57
+忍之匠二	ren zhi jiang er	199
+忍之匠六	ren zhi jiang liu	195
+忍之匠秘篇二	ren zhi jiang mi pian er	193
+忍之匠秘篇一	ren zhi jiang mi pian yi	194
+忍之匠三	ren zhi jiang san	198
+忍之匠四	ren zhi jiang si	197
+忍之匠五	ren zhi jiang wu	196
+忍之匠一	ren zhi jiang yi	200
+忍之心得二	ren zhi xin de er	229
+忍之心得六	ren zhi xin de liu	225
+忍之心得三	ren zhi xin de san	228
+忍之心得四	ren zhi xin de si	227
+忍之心得五	ren zhi xin de wu	226
+忍之心得一	ren zhi xin de yi	230
+三连击	san lian ji	97
+神脚之术二	shen jiao zhi shu er	116
+神脚之术一	shen jiao zhi shu yi	125
+神力两断	shen li liang duan	20
+神力两断增	shen li liang duan zeng	16
+神魔灭杀	shen mo mie sha	17
+施毒术二	shi du shu er	191
+施毒术三	shi du shu san	190
+施毒术一	shi du shu yi	192
+识破	shi po	109
+识破二	shi po er	90
+手里剑连射	shou li jian lian she	101
+手里剑乱射	shou li jian luan she	91
+手里剑三连射	shou li jian san lian she	94
+手里剑术	shou li jian shu	107
+手里剑援护	shou li jian yuan hu	31
+术封	shu feng	22
+术式强化	shu shi qiang hua	3
+水遁术	shui dun shu	142
+水遁术改	shui dun shu gai	136
+水遁术极	shui dun shu ji	7
+瞬杀闪	shun sha shan	14
+四身杀法	si shen sha fa	1
+逃走术奥义	tao zou shu ao yi	160
+逃走术入门	tao zou shu ru men	171
+逃走术应用	tao zou shu ying yong	165
+特殊针	te shu zhen	24
+挑拨	tiao bo	32
+调合毒药丹	tiao he du yao dan	44
+调合毒药粉	tiao he du yao fen	52
+调合毒药丸	tiao he du yao wan	48
+调合剧药丹	tiao he ju yao dan	45
+调合剧药粉	tiao he ju yao fen	53
+调合剧药丸	tiao he ju yao wan	49
+调合诅咒丹	tiao he zu zhou dan	43
+调合诅咒粉	tiao he zu zhou fen	51
+调合诅咒丸	tiao he zu zhou wan	47
+调教	tiao jiao	113
+头巾入魂	tou jin ru hun	56
+土遁术	tu dun shu	143
+土遁术改	tu dun shu gai	137
+土遁术极	tu dun shu ji	5
+突袭	tu xi	152
+武器锻炼	wu qi duan lian	60
+武器使用	wu qi shi yong	162
+霞斩二	xia zhan er	105
+霞斩三	xia zhan san	93
+霞斩四	xia zhan si	89
+霞斩一	xia zhan yi	178
+小型二刀流	xiao xing er dao liu	92
+写身	xie shen	27
+心眼	xin yan	18
+一之太刀入门	yi zhi tai dao ru men	106
+隐身	yin shen	155
+隐身术二	yin shen shu er	124
+隐身术三	yin shen shu san	119
+隐身术一	yin shen shu yi	128
+影缝甲	ying feng jia	115
+影缚	ying fu	9
+影武者	ying wu zhe	111
+诱导	you dao	120
+诱惑	you huo	110
+障眼法	zhang yan fa	98
+植物采集丙	zhi wu cai ji bing	46
+植物采集甲	zhi wu cai ji jia	54
+植物采集乙	zhi wu cai ji yi	50
+制作忍具丙	zhi zuo ren ju bing	81
+制作忍具辰	zhi zuo ren ju chen	66
+制作忍具丑	zhi zuo ren ju chou	70
+制作忍具丁	zhi zuo ren ju ding	79
+制作忍具庚	zhi zuo ren ju geng	75
+制作忍具癸	zhi zuo ren ju gui	72
+制作忍具己	zhi zuo ren ju ji	77
+制作忍具甲	zhi zuo ren ju jia	176
+制作忍具卯	zhi zuo ren ju mao	67
+制作忍具壬	zhi zuo ren ju ren	73
+制作忍具巳	zhi zuo ren ju si	64
+制作忍具午	zhi zuo ren ju wu	62
+制作忍具戊	zhi zuo ren ju wu	78
+制作忍具辛	zhi zuo ren ju xin	74
+制作忍具乙	zhi zuo ren ju yi	82
+制作忍具寅	zhi zuo ren ju yin	68
+制作忍具子	zhi zuo ren ju zi	71
+制作鞋丙	zhi zuo xie bing	63
+制作鞋丁	zhi zuo xie ding	61
+制作鞋甲	zhi zuo xie jia	69
+制作鞋乙	zhi zuo xie yi	65
+自己暗示	zi ji an shi	10
+自己暗示改	zi ji an shi gai	4

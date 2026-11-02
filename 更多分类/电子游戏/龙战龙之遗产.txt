@@ -1,0 +1,74 @@
+# 词库名称: 龙战:龙之遗产
+# 词库分类: 网游
+# 词库描述: 俄罗斯网页MMORPG大作
+# 词条样例: 黑色墨水配方、次级复活卷轴、石化皮肤卷轴、绿色墨水、人类守护骑士团、月牙鲤
+# 解析词数: 67
+# 解析异常: 0
+
+阿拉斯废墟	a la si fei xu	3
+哀声环绕的墓园	ai sheng huan rao de mu yuan	11
+奥杰里瓦萨	ao jie li wa sa	4
+奥露非	ao lu fei	37
+巴里扎塔尔	ba li zha ta er	36
+巴维尔镇	ba wei er zhen	17
+豹的愤怒	bao de fen nu	41
+被遗忘的旷场	bei yi wang de kuang chang	15
+毕隆斯旷野	bi long si kuang ye	1
+草原碑界	cao yuan bei jie	18
+次级复活卷轴	ci ji fu huo juan zhou	58
+次级复活卷轴配方	ci ji fu huo juan zhou pei fang	66
+地精符文	di jing fu wen	45
+恶魔犬	e mo quan	38
+飞廉灌木丛	fei lian guan mu cong	21
+黑色墨水	hei se mo shui	52
+黑色墨水配方	hei se mo shui pei fang	60
+黑市	hei shi	12
+红色墨水	hong se mo shui	53
+红色墨水配方	hong se mo shui pei fang	61
+红色杀人蜂	hong se sha ren feng	33
+荒芜之地	huang wu zhi di	2
+寂静草原近郊	ji jing cao yuan jin jiao	20
+寂静湾	ji jing wan	19
+极乐角	ji le jiao	8
+教士	jiao shi	24
+金格勒村	jin ge le cun	22
+晶体煤炭	jing ti mei tan	28
+剧毒卷轴	ju du juan zhou	59
+剧毒卷轴配方	ju du juan zhou pei fang	67
+科列斯村郊	ke lie si cun jiao	7
+蓝晶粉尘	lan jing fen chen	40
+狼的力量	lang de li liang	44
+狼之巨力	lang zhi ju li	43
+老骨头	lao gu tou	46
+黎明广场	li ming guang chang	5
+鲁米利亚瀑布	lu mi li ya pu bu	30
+绿色墨水	lv se mo shui	55
+绿色墨水配方	lv se mo shui pei fang	63
+玛瑙粉尘	ma nao fen chen	39
+磨坊	mo fang	13
+墓园的山脚	mu yuan de shan jiao	14
+年长的恶魔犬	nian zhang de e mo quan	25
+人类守护骑士团	ren lei shou hu qi shi tuan	51
+萨穆尔	sa mu er	23
+杀人蜂卫兵	sha ren feng wei bing	31
+石化皮肤卷轴	shi hua pi fu juan zhou	57
+石化皮肤卷轴配方	shi hua pi fu juan zhou pei fang	65
+石鲤鱼	shi li yu	47
+嗜血	shi xue	42
+鼠怪领袖	shu guai ling xiu	35
+鼠怪头领	shu guai tou ling	34
+斯波鲁卡	si bo lu ka	27
+维利基亚港	wei li ji ya gang	29
+维诺戈庄园	wei nuo ge zhuang yuan	16
+沃尔夫荒地	wo er fu huang di	10
+乌米勒丘	wu mi le qiu	6
+巫医	wu yi	26
+斜齿鳊	xie chi bian	49
+穴居鱼	xue ju yu	48
+月牙鲤	yue ya li	50
+治疗卷轴	zhi liao juan zhou	56
+治疗卷轴配方	zhi liao juan zhou pei fang	64
+紫色墨水	zi se mo shui	54
+紫色墨水配方	zi se mo shui pei fang	62
+紫色杀人蜂	zi se sha ren feng	32
+自由牧场	zi you mu chang	9

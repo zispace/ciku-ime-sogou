@@ -1,0 +1,69 @@
+# 词库名称: 魔兽争霸
+# 词库分类: 网游
+# 词库描述: 有不足和错误请指出 谢谢支持
+# 词条样例: 小精灵、侍僧、阴影、兽人步兵、猎头者
+# 解析词数: 62
+# 解析异常: 0
+
+矮人火枪手	ai ren huo qiang shou	11
+矮人直升机	ai ren zhi sheng ji	8
+暗夜精灵	an ye jing ling	62
+冰霜巨龙	bing shuang ju long	32
+步兵	bu bing	13
+不死族	bu si zu	46
+菜刀男	cai dao nan	3
+丛林守护者	cong lin shou hu zhe	60
+大法师	da fa shi	17
+地穴领主	di xue ling zhu	42
+恶魔猎手	e mo lie shou	59
+飞龙骑士	fei long qi shi	21
+弓箭手	gong jian shou	57
+剑圣	jian sheng	29
+绞肉车	jiao rou che	34
+角鹰兽	jiao ying shou	52
+角鹰兽骑士	jiao ying shou qi shi	51
+科多兽	ke duo shou	20
+恐惧魔王	kong ju mo wang	43
+苦工	ku gong	27
+骷髅战士	ku lou zhan shi	33
+利爪德鲁伊	li zhua de lu yi	53
+猎头者	lie tou zhe	25
+掠夺者	lue duo zhe	22
+猛禽德鲁伊	meng qin de lu yi	54
+牧师	mu shi	10
+鸟德	niao de	1
+牛头人	niu tou ren	24
+牛头人酋长	niu tou ren qiu zhang	28
+农民	nong min	14
+弩炮	nu pao	50
+女猎手	nv lie shou	56
+女巫	nv wu	9
+女妖	nv yao	36
+迫击炮小队	pai ji pao xiao dui	7
+奇美拉	qi mei la	47
+骑士	qi shi	12
+萨满祭司	sa man ji si	19
+山丘之王	shan qiu zhi wang	16
+圣骑士	sheng qi shi	15
+狮鹫骑士	shi jiu qi shi	5
+侍僧	shi seng	41
+食尸鬼	shi shi gui	40
+石像鬼	shi xiang gui	37
+兽人步兵	shou ren bu bing	26
+树人	shu ren	48
+树妖	shu yao	55
+双头龙	shuang tou long	49
+水元素	shui yuan su	4
+死亡骑士	si wang qi shi	45
+投石车	tou shi che	23
+亡灵巫师	wang ling wu shi	38
+巫妖	wu yao	44
+巫医	wu yi	18
+先知	xian zhi	30
+小精灵	xiao jing ling	58
+小强	xiao qiang	2
+穴居恶魔	xue ju e mo	35
+阴影	yin ying	31
+月之女祭司	yue zhi nv ji si	61
+憎恶	zeng wu	39
+蒸汽坦克	zheng qi tan ke	6

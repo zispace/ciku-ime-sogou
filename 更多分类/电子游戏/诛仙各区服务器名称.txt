@@ -1,0 +1,100 @@
+# 词库名称: 诛仙各区服务器名称
+# 词库分类: 网游
+# 词库描述: 诛仙各区服务器名称
+# 词条样例: 问鼎、伏虎、玄鸟、叹妙
+# 解析词数: 93
+# 解析异常: 0
+
+傲鹰	ao ying	24
+霸天	ba tian	66
+白虹	bai hong	69
+百炼	bai lian	64
+奔雷	ben lei	32
+奔月	ben yue	15
+乘黄	cheng huang	87
+承影	cheng ying	82
+赤壁	chi bi	46
+赤霄	chi xiao	72
+赤焰	chi yan	26
+创世	chuang shi	13
+电信二区	dian xin er qu	75
+电信三区	dian xin san qu	57
+电信四区	dian xin si qu	41
+电信一区	dian xin yi qu	93
+斗魂	dou hun	43
+断云	duan yun	36
+飞景	fei jing	83
+飞天	fei tian	71
+焚香	fen xiang	5
+风神	feng shen	67
+封神	feng shen	44
+风云	feng yun	59
+覆海	fu hai	23
+伏虎	fu hu	79
+广目	guang mu	73
+汉武	han wu	45
+浩荡	hao dang	14
+横空	heng kong	9
+华彩	hua cai	16
+幻彩	huan cai	3
+幻月	huan yue	90
+剑魂	jian hun	50
+静竹	jing zhu	88
+九天	jiu tian	22
+九耀	jiu yao	37
+聚仙	ju xian	17
+决战	jue zhan	6
+君临	jun lin	78
+狂龙	kuang long	7
+昆仑	kun lun	1
+雷鸣	lei ming	54
+雷霆	lei ting	42
+烈炎	lie yan	51
+流波	liu bo	91
+流采	liu cai	27
+墨雪	mo xue	84
+奇迹	qi ji	55
+七剑	qi jian	47
+青霜	qing shuang	48
+三界	san jie	40
+射日	she ri	21
+蜀山	shu shan	8
+四海	si hai	60
+叹妙	tan miao	92
+天道	tian dao	35
+天帝	tian di	56
+天骄	tian jiao	63
+天界	tian jie	4
+天狼	tian lang	29
+天龙	tian long	80
+天书	tian shu	39
+天威	tian wei	52
+通天	tong tian	81
+网通二区	wang tong er qu	11
+网通一区	wang tong yi qu	31
+望月	wang yue	74
+问鼎	wen ding	76
+武魂	wu hun	2
+无双	wu shuang	20
+须弥	xu mi	28
+玄冰	xuan bing	53
+玄火	xuan huo	18
+玄鸟	xuan niao	89
+轩辕	xuan yuan	12
+炫月	xuan yue	49
+应龙	ying long	30
+永恒	yong heng	58
+游龙	you long	62
+御雷	yu lei	68
+玉清	yu qing	25
+云啸	yun xiao	10
+斩龙	zhan long	86
+斩魔	zhan mo	70
+战神	zhan shen	34
+镇魔	zhen mo	19
+真武	zhen wu	77
+镇岳	zhen yue	38
+逐月	zhu yue	33
+紫电	zi dian	85
+紫微	zi wei	65
+纵横	zong heng	61

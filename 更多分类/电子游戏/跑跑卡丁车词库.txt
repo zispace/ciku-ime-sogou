@@ -1,0 +1,163 @@
+# 词库名称: 跑跑卡丁车词库
+# 词库分类: 网游
+# 词库描述: 在搜狗词库里搜索，竟没跑跑的！！~~ --！ 我来上传一些。因为本人玩竞速，道具方面不太懂。不是十分精通不可能处处俱全，一些常用语还是有的。 如果还有更好的，大家可以上传上来，我也来下载！！！~~~~
+# 词条样例: 啊啊啊、个人竞速赛、个人道具赛、水炸弹、云雾
+# 解析词数: 156
+# 解析异常: 0
+
+啊啊啊	a a a	151
+宝宝	bao bao	119
+宝宝熊猫装	bao bao xiong mao zhuang	82
+爆烈	bao lie	103
+本人寻老公	ben ren xun lao gong	13
+本人寻老婆	ben ren xun lao po	14
+鄙视你们这些垃圾	bi shi ni men zhe xie la ji	8
+冰冻水炸弹	bing dong shui zha dan	129
+冰封裂谷	bing feng lie gu	45
+冰山滑雪场	bing shan hua xue chang	47
+冰山极速	bing shan ji su	44
+超级房主卡	chao ji fang zhu ka	80
+城镇高速公路	cheng zhen gao su gong lu	42
+城镇公路	cheng zhen gong lu	41
+城镇环道	cheng zhen huan dao	38
+城镇手指	cheng zhen shou zhi	43
+城镇万里长城	cheng zhen wan li chang cheng	40
+城镇运河	cheng zhen yun he	37
+城镇钟楼	cheng zhen zhong lou	39
+初级入门	chu ji ru men	25
+葱头	cong tou	114
+大魔王	da mo wang	143
+大头狗	da tou gou	74
+道具换位卡	dao ju huan wei ka	77
+地雷	di lei	128
+点漂	dian piao	19
+断位	duan wei	9
+盾牌	dun pai	131
+夺旗赛	duo qi sai	28
+多人游戏	duo ren you xi	31
+反向高速	fan xiang gao su	36
+反向森林发夹	fan xiang sen lin fa jia	32
+方程式赛车	fang cheng shi sai che	102
+放映机	fang ying ji	104
+飞碟	fei die	139
+飞碟车	fei die che	87
+愤怒黄金神	fen nu huang jin shen	64
+疯狂老爷车	feng kuang lao ye che	88
+福猪宝宝	fu zhu bao bao	70
+福猪迎祥车	fu zhu ying xiang che	90
+个人道具赛	ge ren dao ju sai	147
+个人竞速赛	ge ren jing su sai	148
+工厂机械战场	gong chang ji xie zhan chang	62
+工厂加速车间	gong chang jia su che jian	59
+工厂神秘之门	gong chang shen mi zhi men	60
+工厂探险之路	gong chang tan xian zhi lu	61
+工厂陷阱车间	gong chang xian jing che jian	63
+工程车	gong cheng che	99
+古老神殿	gu lao shen dian	66
+关羽	guan yu	123
+龟龟车	gui gui che	86
+龟龟加速器	gui gui jia su qi	133
+哈哈	ha ha	155
+海盗船长	hai dao chuan chang	120
+捍卫者	han wei zhe	109
+呵呵	he he	156
+合金	he jin	97
+黑白叮铛猫	hei bai ding dang mao	68
+嘿嘿	hei hei	153
+黑妞	hei niu	112
+黑妞猫咪装	hei niu mao mi zhuang	83
+黑衣绅士猫	hei yi shen shi mao	71
+哼哼	heng heng	152
+红鼻驯鹿车	hong bi xun lu che	107
+黄金盾牌	huang jin dun pai	130
+黄金坐标	huang jin zuo biao	67
+回放券	hui fang quan	79
+回放摄像机	hui fang she xiang ji	84
+极低雪橇车	ji di xue qiao che	108
+疾风	ji feng	105
+记录视频	ji lu shi pin	5
+计时赛	ji shi sai	29
+技术没有都还想刷	ji shu mei you dou hai xiang shua	4
+机械熊猫宝宝	ji xie xiong mao bao bao	76
+机械熊猫车	ji xie xiong mao che	110
+加速器	jia su qi	137
+驾照考试	jia zhao kao shi	30
+尖峰	jian feng	95
+金猪升级包	jin zhu sheng ji bao	89
+镜式飘移	jing shi piao yi	17
+卡帕	ka pa	126
+卡神	ka shen	26
+卡位	ka wei	149
+可以做朋友吗	ke yi zuo peng you ma	7
+恐怖斜坡	kong bu xie po	65
+骷髅手指	ku lou shou zhi	49
+快给爷爷下跪	kuai gei ye ye xia gui	21
+矿山曲折滑坡	kuang shan qu zhe hua po	50
+蓝蓝	lan lan	117
+蓝魔	lan mo	1
+雷霆	lei ting	91
+流氓雄	liu mang xiong	73
+龙舟车	long zhou che	96
+龙舟加速器	long zhou jia su qi	127
+马拉松	ma la song	98
+棉花糖	mian hua tang	101
+妮妮	ni ni	122
+农村上网贵	nong cun shang wang gui	2
+胖墩	pang dun	115
+陪刷	pei shua	24
+皮蛋	pi dan	113
+皮蛋老虎装	pi dan lao hu zhuang	81
+骗气	pian qi	16
+破碎草原	po sui cao yuan	46
+奇奇	qi qi	121
+人物属性卡	ren wu shu xing ka	78
+扫漂	sao piao	18
+森林发夹	sen lin fa jia	33
+沙漠金字塔	sha mo jin zi ta	34
+神秘工头	shen mi gong tou	124
+神秘修道院	shen mi xiu dao yuan	48
+圣诞老人	sheng dan lao ren	125
+视频记录	shi pin ji lu	6
+鼠小弟	shu xiao di	75
+双开	shuang kai	23
+水苍蝇	shui cang ying	142
+谁家的狗	shui jia de gou	20
+水炸弹	shui zha dan	140
+太空高速轨道	tai kong gao su gui dao	56
+太空回旋走廊	tai kong hui xuan zou lang	55
+太空基地	tai kong ji di	52
+太空极限跳跃	tai kong ji xian tiao yue	54
+太空军用机场	tai kong jun yong ji chang	57
+太空喷射滑坡	tai kong pen she hua po	53
+太空跳跃峡谷	tai kong tiao yue xia gu	51
+太空蜿蜒跑道	tai kong wan yan pao dao	58
+天使	tian shi	141
+天行者	tian xing zhe	94
+我不想踢你	wo bu xiang ti ni	10
+我就是不服	wo jiu shi bu fu	3
+无敌马桶车	wu di ma tong che	106
+舞狮车	wu shi che	111
+舞狮加速器	wu shi jia su qi	132
+嘻嘻	xi xi	154
+香蕉皮	xiang jiao pi	144
+校车	xiao che	92
+小乖	xiao guai	118
+小哈士奇	xiao ha shi qi	72
+小强	xiao qiang	116
+熊猫宝宝	xiong mao bao bao	69
+熊猫车	xiong mao che	100
+熊猫加速器	xiong mao jia su qi	136
+旋转工地	xuan zhuan gong di	35
+野马敞篷跑车	ye ma chang peng pao che	93
+云雾	yun wu	138
+章鱼车	zhang yu che	85
+章鱼加速器	zhang yu jia su qi	134
+这里我最快是	zhe li wo zui kuai shi	12
+猪猪加速器	zhu zhu jia su qi	135
+撞人	zhuang ren	27
+撞死你	zhuang si ni	22
+准备	zhun bei	150
+自己滚吧	zi ji gun ba	11
+组队道具赛	zu dui dao ju sai	145
+组队竞速赛	zu dui jing su sai	146
+最佳化飘移	zui jia hua piao yi	15

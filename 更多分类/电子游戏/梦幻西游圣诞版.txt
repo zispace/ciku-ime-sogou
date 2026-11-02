@@ -1,0 +1,73 @@
+# 词库名称: 梦幻西游圣诞版
+# 词库分类: 网游
+# 词库描述: 2007年12月25日圣诞节创建
+# 词条样例: 飞剑、鬼脸面具、清心咒、天师符、雷魂
+# 解析词数: 66
+# 解析异常: 0
+
+碧玉葫芦	bi yu hu lu	66
+苍白纸人	cang bai zhi ren	19
+赤焰	chi yan	34
+慈悲	ci bei	11
+定风珠	ding feng zhu	47
+断线木偶	duan xian mu ou	40
+发瘟匣	fa wen xia	43
+番天印	fan tian yin	38
+飞剑	fei jian	65
+分水	fen shui	35
+风袋	feng dai	57
+缚龙索	fu long suo	28
+伏魔天书	fu mo tian shu	8
+缚妖索	fu yao suo	62
+干将莫邪	gan jiang mo ye	12
+鬼脸面具	gui lian mian ju	61
+鬼泣	gui qi	26
+汇灵盏	hui ling zhan	52
+混元伞	hun yuan san	22
+金刚杵	jin gang chu	33
+金甲仙衣	jin jia xian yi	63
+金钱镖	jin qian biao	60
+惊魂铃	jing hun ling	59
+九黎战鼓	jiu li zhan gu	55
+救命毫毛	jiu ming hao mao	9
+九幽	jiu you	2
+聚宝盆	ju bao pen	17
+聚妖铃	ju yao ling	42
+捆仙绳	kun xian sheng	45
+雷魂	lei hun	49
+落宝金钱	luo bao jin qian	21
+罗汉珠	luo han zhu	36
+落雨金钱	luo yu jin qian	29
+曼陀罗	man tuo luo	10
+迷魂灯	mi hun deng	48
+盘龙壁	pan long bi	54
+普渡	pu du	7
+七宝玲珑灯	qi bao ling long deng	14
+奇门五行令	qi men wu xing ling	5
+七杀	qi sha	37
+乾坤玄火塔	qian kun xuan huo ta	16
+清心咒	qing xin zhou	56
+摄魂	she hun	31
+神木面具	shen mu mian ju	30
+神行飞剑	shen xing fei jian	53
+拭剑石	shi jian shi	64
+失心钹	shi xin bo	4
+嗜血幡	shi xue fan	58
+兽王令	shou wang ling	32
+缩地尺	suo di chi	24
+天师符	tian shi fu	51
+通灵宝玉	tong ling bao yu	18
+万鬼幡	wan gui fan	41
+忘情	wang qing	1
+五彩娃娃	wu cai wa wa	39
+无尘扇	wu chen shan	15
+无魂傀儡	wu hun kui lei	20
+五火神焰印	wu huo shen yan yin	3
+无字经	wu zi jing	13
+现形符	xian xing fu	44
+玄冰面具	xuan bing mian ju	46
+影蛊	ying gu	23
+月光宝盒	yue guang bao he	25
+照妖镜	zhao yao jing	27
+镇海珠	zhen hai zhu	6
+织女扇	zhi nv shan	50

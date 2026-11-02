@@ -1,0 +1,80 @@
+# 词库名称: 冒险岛。。。偶滴
+# 词库分类: 网游
+# 词库描述: 卡卡卡卡卡卡
+# 词条样例: 橙色药水、特殊药水、活力神水、魔力神水、强效魔力水
+# 解析词数: 73
+# 解析异常: 0
+
+白色药水	bai se yao shui	71
+白色药丸	bai se yao wan	65
+冰雷	bing lei	29
+冰雷法师	bing lei fa shi	41
+橙色药水	cheng se yao shui	72
+橙色药丸	cheng se yao wan	66
+刺客	ci ke	39
+刀刀	dao dao	9
+刀飞	dao fei	25
+二转	er zhuan	33
+法师	fa shi	52
+飞飞	fei fei	30
+废弃都市	fei qi du shi	15
+飞侠	fei xia	53
+枫叶锤	feng ye chui	1
+枫叶刀	feng ye dao	4
+枫叶弓	feng ye gong	5
+枫叶弩	feng ye nu	2
+枫叶枪	feng ye qiang	3
+枫叶刃	feng ye ren	7
+枫叶仗	feng ye zhang	6
+攻击神水	gong ji shen shui	58
+攻击药丸	gong ji yao wan	56
+弓箭手	gong jian shou	49
+弓手	gong shou	50
+黑龙王	hei long wang	18
+红色药水	hong se yao shui	73
+红色药丸	hong se yao wan	67
+火毒	huo du	28
+火毒法师	huo du fa shi	42
+活力神水	huo li shen shui	68
+活力神药	huo li shen yao	63
+剑客	jian ke	47
+金银岛	jin yin dao	13
+矿石	kuang shi	10
+蓝色丸药	lan se wan yao	64
+蓝色药水	lan se yao shui	70
+锂母矿	li mu kuang	19
+猎人	lie ren	44
+龙奶	long nai	11
+龙血	long xue	23
+冒险岛	mao xian dao	54
+敏捷药水	min jie yao shui	62
+命中神水	ming zhong shen shui	57
+魔法密林	mo fa mi lin	17
+魔法师	mo fa shi	51
+魔力神水	mo li shen shui	60
+魔力药丸	mo li yao wan	55
+牧师	mu shi	40
+弩弓手	nu gong shou	43
+骑士	qi shi	36
+强效魔力水	qiang xiao mo li shui	59
+枪战	qiang zhan	27
+枪战士	qiang zhan shi	45
+求组	qiu zu	20
+三转	san zhuan	32
+射手村	she shou cun	14
+神秘岛	shen mi dao	12
+四转	si zhuan	31
+速度药水	su du yao shui	61
+特殊药水	te shu yao shui	69
+侠客	xia ke	38
+小标	xiao biao	8
+小花	xiao hua	21
+一转	yi zhuan	34
+勇士	yong shi	37
+勇士部落	yong shi bu luo	16
+在送你其他的	zai song ni qi ta de	24
+扎昆	zha kun	22
+战士	zhan shi	48
+转职	zhuan zhi	35
+准骑	zhun qi	26
+准骑士	zhun qi shi	46

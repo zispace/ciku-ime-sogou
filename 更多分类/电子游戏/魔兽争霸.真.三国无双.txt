@@ -1,0 +1,102 @@
+# 词库名称: 魔兽争霸.真.三国无双
+# 词库分类: 单机
+# 词库描述: 魔兽争霸.真.三国无双 3.9 人物名字
+# 词条样例: 黄月瑛、魏延、徐庶、麋竺、马岱、貂蝉
+# 解析词数: 95
+# 解析异常: 0
+
+包子	bao zi	10
+备备	bei bei	39
+北极熊	bei ji xiong	22
+变羊	bian yang	44
+冰玉	bing yu	47
+曹操	cao cao	76
+曹洪	cao hong	63
+曹仁	cao ren	67
+单于阿速答	chan yu a su da	78
+刺客	ci ke	27
+大斧	da fu	17
+打龙	da long	29
+大乔	da qiao	60
+打野	da ye	57
+典韦	dian wei	65
+貂蝉	diao chan	79
+动物园园长	dong wu yuan yuan zhang	36
+放大	fang da	19
+放鸟	fang niao	24
+飞靴	fei xue	52
+风行	feng xing	53
+风杖	feng zhang	20
+服部半藏	fu bu ban cang	73
+狗子	gou zi	33
+关二哥	guan er ge	38
+关羽	guan yu	93
+郭嘉	guo jia	66
+合合	he he	30
+黑店	hei dian	3
+护腕	hu wan	46
+华陀	hua tuo	77
+黄龙剑	huang long jian	51
+黄月瑛	huang yue ying	86
+黄忠	huang zhong	89
+贾诩	jia xu	62
+加血	jia xue	45
+卡兵	ka bing	11
+控蛇	kong she	7
+控线	kong xian	12
+雷玉	lei yu	48
+粮仓	liang cang	9
+烈玉	lie yu	49
+刘备	liu bei	94
+流氓	liu mang	26
+马超	ma chao	95
+马岱	ma dai	80
+马良	ma liang	91
+买眼	mai yan	23
+孟获	meng huo	84
+麋竺	mi zhu	81
+庞统	pang tong	88
+胖子	pang zi	31
+强盗	qiang dao	28
+青虹剑	qing hong jian	13
+青囊	qing nang	14
+上路	shang lu	56
+士气	shi qi	4
+刷车	shua che	2
+司马	si ma	8
+司马懿	si ma yi	72
+太史慈	tai shi ci	59
+退粮	tui liang	21
+推上	tui shang	41
+推下	tui xia	40
+推中	tui zhong	42
+魏延	wei yan	85
+夏侯惇	xia hou dun	75
+夏侯渊	xia hou yuan	74
+下路	xia lu	54
+虾子	xia zi	25
+小乔	xiao qiao	58
+小日本	xiao ri ben	32
+许晃	xu huang	61
+徐庶	xu shu	82
+许褚	xu zhu	70
+许猪	xu zhu	1
+玄武	xuan wu	6
+血斧	xue fu	16
+银剑	yin jian	15
+有大	you da	43
+游走	you zou	5
+于禁	yu jin	64
+晕锤	yun chui	50
+炸弹	zha dan	35
+炸弹人	zha dan ren	34
+张飞	zhang fei	92
+张合	zhang he	68
+张辽	zhang liao	69
+赵云	zhao yun	87
+甄姬	zhen ji	71
+中路	zhong lu	55
+诸葛	zhu ge	37
+诸葛亮	zhu ge liang	90
+祝融夫人	zhu rong fu ren	83
+专属	zhuan shu	18

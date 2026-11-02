@@ -1,0 +1,285 @@
+# 词库名称: 猎杀：对决
+# 词库分类: 射击游戏
+# 词库描述: 猎杀的地图、消耗品、武器、僵尸等描述
+# 词条样例: 地狱魔、僵尸、蜂巢怪、火男、地狱犬
+# 解析词数: 278
+# 解析异常: 0
+
+暗影匿踪	an ying ni zong	34
+奥多诺万石场	ao duo nuo wan shi chang	142
+白爱丽丝	bai ai li si	45
+白马车	bai ma che	174
+白针	bai zhen	224
+绊雷	ban lei	148
+堡垒	bao lei	106
+爆响感知	bao xiang gan zhi	39
+爆炸陷阱	bao zha xian jing	150
+爆炸鱼叉	bao zha yu cha	238
+标点	biao dian	70
+采石场	cai shi chang	119
+插陷阱	cha xian jing	72
+插销门	cha xiao men	171
+车站	che zhan	122
+冲点	chong dian	74
+臭狙	chou ju	11
+穿爆	chuan bao	18
+船坞	chuan wu	105
+窗户	chuang hu	170
+锤子	chui zi	162
+刺客	ci ke	276
+刺客巢穴	ci ke chao xue	100
+刺客营地	ci ke ying di	76
+催化剂	cui hua ji	26
+翠鸟铸造厂	cui niao zhu zao chang	136
+大包	da bao	221
+大教堂	da jiao tang	96
+大解毒	da jie du	216
+大镜	da jing	13
+大狙	da ju	12
+达罗农场	da luo nong chang	111
+大牧场	da mu chang	83
+大农场	da nong chang	80
+大型炸药包	da xing zha yao bao	194
+打药	da yao	63
+大炸药	da zha yao	190
+大针	da zhen	218
+大庄园	da zhuang yuan	118
+弹药类	dan yao lei	215
+弹药箱	dan yao xiang	214
+德萨莱	de sa lai	144
+地狱魔	di yu mo	275
+地狱犬	di yu quan	268
+地狱钟	di yu zhong	108
+电梯	dian ti	169
+电筒	dian tong	160
+电网	dian wang	149
+电箱	dian xiang	165
+东山玉米地	dong shan yu mi di	140
+洞穴	dong xue	125
+毒绊雷	du ban lei	198
+毒雷	du lei	199
+毒气手榴弹	du qi shou liu dan	186
+毒陷阱	du xian jing	152
+毒性绊雷	du xing ban lei	200
+毒性炸弹	du xing zha dan	201
+多尔希	duo er xi	260
+鳄鱼	e yu	49
+鳄鱼腿	e yu tui	37
+发电机	fa dian ji	168
+伐木场	fa mu chang	112
+防水炸药棒	fang shui zha yao bang	195
+分流河磨坊	fen liu he mo fang	141
+蜂巢怪	feng chao guai	271
+蜂巢炸弹	feng chao zha dan	202
+伏地魔	fu di mo	73
+斧头	fu tou	230
+感知工具	gan zhi gong ju	158
+感知器	gan zhi qi	155
+杠杆原理	gang gan yuan li	42
+钢铁厂	gang tie chang	109
+高塔	gao ta	52
+格斗斧	ge dou fu	235
+工厂	gong chang	81
+挂狗	gua gou	20
+果园	guo yuan	117
+河流	he liu	87
+黑爱丽丝	hei ai li si	44
+黑石	hei shi	181
+黒视	hei shi	69
+黑视加油包	hei shi jia you bao	187
+横行无忌	heng xing wu ji	30
+红桶	hong tong	177
+红针	hong zhen	226
+花园	hua yuan	54
+坏手	huai shou	46
+皇冠	huang guan	243
+黄桶	huang tong	176
+灰石坑	hui shi keng	135
+灰熊小屋	hui xiong xiao wu	131
+活动点	huo dong dian	22
+火魔	huo mo	274
+火男	huo nan	270
+火瓶	huo ping	182
+鸡场	ji chang	104
+急救包	ji jiu bao	228
+机械峡谷	ji xie xia gu	137
+机械眼	ji xie yan	41
+架点	jia dian	75
+假雷	jia lei	203
+坚韧不拔	jian ren bu ba	31
+僵尸	jiang shi	273
+教堂	jiao tang	115
+解毒针	jie du zhen	223
+近战武器	jin zhan wu qi	236
+静水河口	jing shui he kou	146
+酒馆	jiu guan	84
+巨口坑	ju kou keng	107
+军刀	jun dao	234
+军火贩	jun huo fan	35
+军需官	jun xu guan	36
+卡宾枪	ka bin qiang	253
+卡米克堡	ka mi ke bao	103
+开锁工具	kai suo gong ju	161
+砍刀	kan dao	232
+抗毒强人	kang du qiang ren	6
+考德维尔	kao de wei er	261
+克拉格	ke la ge	252
+枯木林场	ku mu lin chang	139
+矿场	kuang chang	138
+矿工的小镇	kuang gong de xiao zhen	132
+矿业小镇	kuang ye xiao zhen	129
+狂战士	kuang zhan shi	24
+劳森三角洲	lao sen san jiao zhou	145
+莉莉丝	li li si	47
+连喷	lian pen	242
+炼油厂	lian you chang	113
+两枪身	liang qiang shen	5
+烈火不侵	lie huo bu qin	7
+猎像	lie xiang	249
+瘤子	liu zi	269
+罗梅罗	luo mei luo	245
+绿桶	lv tong	175
+马车	ma che	166
+马蜂	ma feng	265
+马可心机枪	ma ke xin ji qiang	68
+玛门峡谷	ma men xia gu	143
+马枪	ma qiang	250
+码头	ma tou	82
+满血复活	man xue fu huo	33
+煤气厂	mei qi chang	134
+没信息	mei xin xi	65
+门罗	men luo	43
+猛攻	meng gong	1
+猛击	meng ji	258
+妙手回春	miao shou hui chun	29
+磨坊	mo fang	97
+魔鬼	mo gui	51
+魔术师	mo shu shi	57
+摩西家鸡场	mo xi jia ji chang	93
+莫辛	mo xin	247
+莫辛纳甘	mo xin na gan	251
+木堡	mu bao	91
+木材厂	mu cai chang	120
+墓地	mu di	86
+木门	mu men	173
+纳甘	na gan	262
+纳甘左轮	na gan zuo lun	255
+耐力针	nai li zhen	211
+黏雷	nian lei	196
+黏黏雷	nian nian lei	191
+鲶鱼营	nian yu ying	78
+捏投掷	nie tou zhi	66
+农场	nong chang	130
+喷火兵	pen huo bing	264
+破片炸弹	po pian zha dan	197
+瀑布	pu bu	127
+葡萄园	pu tao yuan	90
+七姐妹庄园	qi jie mei zhuang yuan	92
+掐雷	qia lei	9
+抢点	qiang dian	2
+强解毒剂	qiang jie du ji	222
+撬棍	qiao gun	163
+桥梁	qiao liang	88
+燃烧瓶	ran shao ping	188
+绕点	rao dian	71
+弱效耐力针	ruo xiao nai li zhen	210
+三管	san guan	256
+闪光	shan guang	180
+闪光弹	shan guang dan	185
+山口	shan kou	126
+上德	shang de	99
+上吊人	shang diao ren	50
+烧尸体	shao shi ti	61
+审判	shen pan	55
+神射手	shen she shou	16
+神射手专家	shen she shou zhuan jia	15
+升级点	sheng ji dian	23
+世界	shi jie	53
+示警绊雷	shi jing ban lei	151
+石屋	shi wu	116
+石油厂	shi you chang	133
+十字弓	shi zi gong	240
+手电	shou dian	156
+手雷	shou lei	192
+兽面人	shou mian ren	25
+手弩	shou nu	239
+手枪	shou qiang	263
+双喷	shuang pen	241
+水鬼	shui gui	267
+四管	si guan	257
+死里逃生	si li tao sheng	32
+死灵法师	si ling fa shi	38
+塔罗牌	ta luo pai	60
+太阳	tai yang	59
+特弹箱	te dan xiang	212
+特殊弹箱	te shu dan xiang	213
+铁轨	tie gui	128
+铁路	tie lu	89
+铁门	tie men	172
+铁撬	tie qiao	157
+铁丝网	tie si wang	153
+铁丝网雷	tie si wang lei	189
+铁丝网炸弹	tie si wang zha dan	193
+铜墙铁壁	tong qiang tie bi	8
+投球好手	tou qiu hao shou	17
+偷人	tou ren	67
+屠夫	tu fu	278
+屠夫小径	tu fu xiao jing	102
+屠宰场	tu zai chang	110
+温菲	wen fei	248
+温菲尔德	wen fei er de	254
+武士刀	wu shi dao	233
+无血	wu xue	27
+下德	xia de	98
+峡谷	xia gu	124
+霰弹枪	xian dan qiang	246
+陷阱类	xian jing lei	154
+陷阱眼	xian jing yan	40
+香狙	xiang ju	10
+小包	xiao bao	220
+小刀	xiao dao	164
+小红帽	xiao hong mao	48
+小红针	xiao hong zhen	225
+小僵尸	xiao jiang shi	266
+小解毒	xiao jie du	217
+小解毒针	xiao jie du zhen	204
+小镜	xiao jing	14
+小耐力针	xiao nai li zhen	206
+小农场	xiao nong chang	114
+小生针	xiao sheng zhen	208
+小塔楼	xiao ta lou	4
+小透	xiao tou	21
+小医疗包	xiao yi liao bao	227
+小再生针	xiao zai sheng zhen	205
+小针	xiao zhen	219
+小庄园	xiao zhuang yuan	79
+压点	ya dian	62
+养猪场	yang zhu chang	95
+银行	yin hang	85
+营地	ying di	123
+硬锁	ying suo	19
+油灯	you deng	159
+诱饵	you er	178
+诱饵弹	you er dan	183
+有脚步	you jiao bu	64
+幽灵	you ling	244
+油桶	you tong	167
+再生针	zai sheng zhen	209
+炸雷	zha lei	147
+战车	zhan che	58
+照明	zhao ming	179
+照明弹	zhao ming dan	184
+至高点	zhi gao dian	3
+指虎	zhi hu	229
+指虎匕首	zhi hu bi shou	231
+蜘蛛	zhi zhu	277
+蜘蛛巢穴	zhi zhu chao xue	101
+蜘蛛营地	zhi zhu ying di	77
+重击	zhong ji	259
+种植园	zhong zhi yuan	94
+诸葛弩	zhu ge nu	237
+蛛皇	zhu huang	56
+砖厂	zhuan chang	121
+专业医师	zhuan ye yi shi	28
+装甲怪	zhuang jia guai	272
+紫针	zi zhen	207

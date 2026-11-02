@@ -1,0 +1,205 @@
+# 词库名称: 原神动物大全
+# 词库分类: 角色扮演
+# 词库描述: 至月之六
+# 词条样例: 冠饰鹰、炽铁巨斧鱼、岩居蟹、冷冽巨斧鱼、虹光凶凶鲨
+# 解析词数: 198
+# 解析异常: 0
+
+白鸽	bai ge	14
+白练鹰	bai lian ying	50
+北地猫	bei di mao	32
+北地犬	bei di quan	38
+碧团雀	bi tuan que	42
+冰晶蝶	bing jing die	28
+波波心羽鲈	bo bo xin yu lu	129
+薄红蟹	bo hong xie	58
+藏金盗宝鼬	cang jin dao bao you	15
+苍绒狼	cang rong lang	191
+草晶蝶	cao jing die	97
+茶羽鹰	cha yu ying	53
+柴犬	chai quan	35
+长鬓虎	chang bin hu	100
+长颈角犀	chang jing jiao xi	166
+长生仙	chang sheng xian	78
+沉波蜜桃	chen bo mi tao	96
+赤鹳	chi guan	151
+赤喙鸭	chi hui ya	48
+赤鹫	chi jiu	109
+赤魔王	chi mo wang	73
+赤鳍陆鳗鳗	chi qi lu man man	83
+炽铁巨斧鱼	chi tie ju fu yu	189
+赤团雀	chi tuan que	46
+赤尾蜥	chi wei xi	102
+赤胁鸽	chi xie ge	44
+炽岩斗士急流鱼	chi yan dou shi ji liu yu	162
+赤鬃古林猪	chi zong gu lin zhu	170
+赤棕伞雀	chi zong san que	123
+吹沙角鲀	chui sha jiao tun	104
+丛林树蛙	cong lin shu wa	101
+翠冠鸭	cui guan ya	40
+翠目猫	cui mu mao	22
+大黄金盗宝鼬	da huang jin dao bao you	54
+玳龟	dai gui	116
+迪芙妲鳐	di fu da yao	89
+斗棘鱼	dou ji yu	69
+毒蝎	du xie	110
+钝角犀	dun jiao xi	185
+繁花斗士急流鱼	fan hua dou shi ji liu yu	163
+肺棘鱼	fei ji yu	68
+飞蛇	fei she	115
+飞鼯	fei wu	153
+翡玉斧枪鱼	fei yu fu qiang yu	95
+风晶蝶	feng jing die	27
+佛玛洛鳐	fo ma luo yao	90
+浮流鸟	fu liu niao	152
+浮燃鸟	fu ran niao	154
+固晶甲虫	gu jing jia chong	155
+古石螺	gu shi luo	174
+冠饰鹰	guan shi ying	192
+海蓝蟹	hai lan xie	6
+海涛斧枪鱼	hai tao fu qiang yu	128
+海崖鹦	hai ya ying	176
+黑背猎犬	hei bei lie quan	34
+黑背鲈鱼	hei bei lu yu	13
+黑猫	hei mao	20
+黑王鸽	hei wang ge	43
+红冠雀	hong guan que	126
+虹光凶凶鲨	hong guang xiong xiong sha	180
+烘烘心羽鲈	hong hong xin yu lu	117
+红狐	hong hu	26
+红角蜥	hong jue xi	24
+红尾鼬	hong wei you	17
+厚羽围脖雉	hou yu wei bo zhi	150
+琥珀猎犬	hu po lie quan	133
+虎纹猫	hu wen mao	31
+花鳉	hua jiang	63
+黄金鲈鱼	huang jin lu yu	3
+黄金蟹	huang jin xie	7
+灰颈鹳	hui jing guan	194
+灰蓝伞雀	hui lan san que	122
+灰雪猫	hui xue mao	21
+灰羽鸽	hui yu ge	47
+火晶蝶	huo jing die	148
+棘冠鳄	ji guan e	99
+戟冠鸟	ji guan niao	149
+吉光虫	ji guang chong	92
+将军蟹	jiang jun xie	60
+金赤假龙	jin chi jia long	62
+菫鹮	jin huan	57
+金鳅鳅	jin qiu qiu	25
+金团雀	jin tuan que	49
+警长猫	jing zhang mao	30
+空羽蛾	kong yu e	197
+苦苦羊	ku ku yang	164
+苦炮鲀	ku pao tun	75
+蓝宝石	lan bao shi	33
+蓝角蜥	lan jiao xi	8
+蓝翎鹭	lan ling lu	5
+蓝鳍鲈鱼	lan qi lu yu	2
+蓝染花鳉	lan ran hua jiang	80
+蓝蛙	lan wa	9
+蓝昼明眼鱼	lan zhou ming yan yu	184
+雷晶蝶	lei jing die	56
+雷鸣仙	lei ming xian	79
+冷冽巨斧鱼	leng lie ju fu yu	183
+璃冠鸽	li guan ge	45
+栗栗羊	li li yang	177
+亮灰猎犬	liang hui lie quan	134
+凛角鹿	lin jiao lu	173
+琉背古彩龟	liu bei gu cai gui	168
+琉璃花鳉	liu li hua jiang	64
+流沙鳗鳗	liu sha man man	108
+流纹茶蝶鱼	liu wen cha die yu	70
+流纹褐蝶鱼	liu wen he die yu	71
+流纹京紫蝶鱼	liu wen jing zi die yu	67
+骆骆驮兽	luo luo tuo shou	107
+落日鳅鳅	luo ri qiu qiu	85
+绿角蜥	lv jiao xi	23
+芒脊守宫	mang ji shou gong	193
+牦牦驮兽	mao mao tuo shou	103
+秘源机关	mi yuan ji guan	172
+面具鼬	mian ju you	111
+绵驮兽	mian tuo shou	146
+珉光虫	min guang chong	141
+暝彩鸟	ming cai niao	98
+暮暮羊	mu mu yang	175
+暮云角鲀	mu yun jiao tun	106
+拟似燃素独角鱼	ni si ran su du jiao yu	160
+泥蛙	ni wa	36
+炮鲀	pao tun	76
+帔髦獾	pei mao huan	178
+平冠鹱	ping guan hu	121
+綦假龙	qi jia long	198
+锖假龙	qiang jia long	72
+擒霞客	qin xia ke	65
+青冠雀	qing guan que	136
+青金斧枪鱼	qing jin fu qiang yu	94
+青浪翻车鲀	qing lang fan che tun	159
+青雷鼬	qing lei you	93
+晴天鳅鳅	qing tian qiu qiu	86
+青蛙	qing wa	10
+秋绒鸭	qiu rong ya	140
+燃素蜜虫	ran su mi chong	147
+柔柔羊	rou rou yang	143
+沙狐	sha hu	114
+珊瑚蝶	shan hu die	91
+山蓝琵鹭	shan lan pi lu	157
+深海鳗鳗	shen hai man man	87
+深栗猎犬	shen li lie quan	135
+深潜斗士急流鱼	shen qian dou shi ji liu yu	161
+绅士犬	shen shi quan	131
+圣鹮	sheng huan	113
+圣金虫	sheng jin chong	112
+嗜髓蜥	shi sui xi	59
+石鸢	shi yuan	51
+淑女犬	shu nv quan	132
+双辉长翎鹮	shuang hui chang ling huan	179
+霜鳍鲸	shuang qi jing	188
+水晶蝶	shui jing die	127
+水晶宴	shui jing yan	81
+松鼠	song shu	11
+素素凶凶鲨	su su xiong xiong sha	186
+太阳蟹	tai yang xie	12
+藤纹陆鳗鳗	teng wen lu man man	82
+甜甜花鳉	tian tian hua jiang	66
+豚兽	tun shou	156
+驼角鹿	tuo jiao lu	196
+晚霞翻车鲀	wan xia fan che tun	158
+卫兵犬	wei bing quan	130
+维护机关	wei hu ji guan	139
+伪装鲨鲨独角鱼	wei zhuang sha sha du jiao yu	165
+乌翅雁	wu chi yan	119
+无奇巨斧鱼	wu qi ju fu yu	181
+新手盗宝鼬	xin shou dao bao you	1
+雪翅雁	xue chi yan	118
+雪狐	xue hu	19
+雪团雀	xue tuan que	41
+雪隐鼬	xue yin you	18
+雪中君	xue zhong jun	74
+雪猪	xue zhu	39
+靴子鼬	xue zi you	16
+巡风渔鸥	xun feng yu ou	195
+巡林犬	xun lin quan	37
+蕈猪	xun zhu	61
+岩晶蝶	yan jing die	29
+岩居蟹	yan ju xie	187
+洋红扇尾鸽	yang hong shan wei ge	124
+妖狸	yao li	55
+野林猪	ye lin zhu	4
+叶绿扇尾鸽	ye lv shan wei ge	125
+夜色明眼鱼	ye se ming yan yu	182
+幽浮鳐	you fu yao	88
+游炎古琵鹭	you yan gu pi lu	171
+悠悠海獭	you you hai ta	137
+玉璜龟	yu huang gui	144
+玉玉心羽鲈	yu yu xin yu lu	145
+月光鳍	yue guang qi	84
+月萤虫	yue ying chong	190
+真果角鲀	zhen guo jiao tun	105
+鸩棘鱼	zhen ji yu	77
+朱喙鹈鹕	zhu hui ti hu	142
+朱羽古团雀	zhu yu gu tuan que	169
+紫金渔鸥	zi jin yu ou	120
+子探测单元	zi tan ce dan yuan	138
+棕翎鹰	zong ling ying	52
+棕鹿	zong lu	167

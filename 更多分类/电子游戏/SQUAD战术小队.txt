@@ -1,0 +1,177 @@
+# 词库名称: SQUAD战术小队
+# 词库分类: 射击游戏
+# 词库描述: 收录SQUAD战术小队游戏中中国玩家常用术语、战术交流词汇、载具和兵种简称。
+# 词条样例: 进攻点、前线、补给车、运兵卡、弹药箱、弹药资源
+# 解析词数: 170
+# 解析异常: 0
+
+白给	bai gei	48
+班机	ban ji	142
+报点	bao dian	108
+刨电台	bao dian tai	76
+包围	bao wei	96
+崩虚幻了	beng xu huan le	2
+标点	biao dian	107
+兵力	bing li	20
+兵力优势	bing li you shi	13
+兵站	bing zhan	169
+步兵组	bu bing zu	54
+补给车	bu gei che	158
+补给线	bu ji xian	74
+步枪兵	bu qiang bing	146
+步战车	bu zhan che	131
+步战队	bu zhan dui	120
+藏车	cang che	67
+铲电台	chan dian tai	75
+车库	che ku	66
+撤离	che li	79
+车辆标记	che liang biao ji	104
+撤退	che tui	102
+车组	che zu	125
+重生	chong sheng	17
+抽人	chou ren	40
+弹药	dan yao	151
+弹药箱	dan yao xiang	156
+弹药资源	dan yao zi yuan	152
+倒地	dao di	6
+地雷	di lei	60
+敌人标记	di ren biao ji	105
+地图标记	di tu biao ji	106
+电台	dian tai	168
+独狼	du lang	50
+断后	duan hou	95
+队包	dui bao	163
+队长	dui zhang	149
+队长甩锅了	dui zhang shuai guo le	3
+反攻	fan gong	82
+反坦克	fan tan ke	135
+反坦克雷	fan tan ke lei	59
+反载具	fan zai ju	134
+防空	fang kong	117
+防空炮	fang kong pao	116
+防守	fang shou	83
+防守点	fang shou dian	165
+防守组	fang shou zu	52
+封锁	feng suo	85
+复活	fu huo	19
+复活点	fu huo dian	18
+附近麦	fu jin mai	28
+服务器	fu wu qi	36
+服主	fu zhu	35
+工兵	gong bing	139
+工事	gong shi	64
+沟通	gou tong	24
+观察手	guan cha shou	109
+管理员	guan li yuan	34
+逛街	guang jie	44
+后勤	hou qin	160
+后勤队	hou qin dui	118
+后勤优势	hou qin you shi	10
+回防	hui fang	81
+火力优势	huo li you shi	11
+火力支援	huo li zhi yuan	112
+火力组	huo li zu	147
+集火	ji huo	93
+集结点	ji jie dian	164
+吉普车	ji pu che	128
+机枪手	ji qiang shou	144
+机枪阵地	ji qiang zhen di	115
+架枪	jia qiang	91
+驾驶员	jia shi yuan	124
+建材	jian cai	153
+建造点	jian zao dian	155
+建造资源	jian zao zi yuan	154
+交火	jiao huo	89
+交流	jiao liu	25
+郊游	jiao you	45
+接敌	jie di	88
+进攻点	jin gong dian	166
+救车	jiu che	70
+救人	jiu ren	8
+救援	jiu yuan	5
+局部频道	ju bu pin dao	29
+狙击手	ju ji shou	141
+卡车	ka che	127
+开黑	kai hei	38
+拉点	la dian	167
+拉枪线	la qiang xian	90
+拉人	la ren	7
+老六	lao liu	49
+麦克风	mai ke feng	26
+暖服	nuan fu	37
+迫击炮	pai ji pao	113
+迫击炮组	pai ji pao zu	55
+炮击	pao ji	111
+跑路了兄弟	pao lu le xiong di	1
+炮手	pao shou	123
+弃车	qi che	69
+前哨	qian shao	162
+前线	qian xian	161
+抢车	qiang che	71
+抢点	qiang dian	99
+清场	qing chang	39
+清点	qing dian	86
+清房	qing fang	87
+轻筒	qing tong	138
+绕后	rao hou	97
+人数优势	ren shu you shi	14
+沙袋	sha dai	62
+守点	shou dian	100
+守家	shou jia	77
+手雷	shou lei	56
+甩锅	shuai guo	4
+死亡时间	si wang shi jian	16
+送票	song piao	41
+送人头	song ren tou	42
+坦克	tan ke	133
+坦克队	tan ke dui	119
+特射	te she	140
+铁丝网	tie si wang	61
+停车	ting che	68
+通机	tong ji	143
+筒子	tong zi	136
+偷点	tou dian	98
+突击	tu ji	84
+突击组	tu ji zu	53
+推进	tui jin	103
+物流车	wu liu che	159
+无人机	wu ren ji	110
+小队麦	xiao dui mai	30
+小队频道	xiao dui pin dao	31
+小队长	xiao dui zhang	150
+修车	xiu che	72
+压制	ya zhi	92
+掩体	yan ti	63
+烟雾	yan wu	58
+烟雾弹	yan wu dan	57
+养猪	yang zhu	43
+医疗	yi liao	9
+医疗兵	yi liao bing	145
+语音频道	yu yin pin dao	27
+运兵卡	yun bing ka	157
+运输线	yun shu xian	73
+载具优势	zai ju you shi	12
+载具装	zai ju zhuang	121
+载具组	zai ju zu	122
+战地旅游	zhan di lv you	46
+占点	zhan dian	78
+战术	zhan shu	23
+战术地图	zhan shu di tu	21
+战术点	zhan shu dian	22
+战术小队	zhan shu xiao dui	170
+侦察车	zhen cha che	129
+侦察组	zhen cha zu	51
+阵地	zhen di	65
+指挥官	zhi hui guan	148
+指挥麦	zhi hui mai	32
+指挥频道	zhi hui pin dao	33
+直升机	zhi sheng ji	126
+支援	zhi yuan	94
+重机枪	zhong ji qiang	114
+重筒	zhong tong	137
+主战坦克	zhu zhan tan ke	132
+转点	zhuan dian	101
+转移	zhuan yi	80
+装甲车	zhuang jia che	130
+自杀	zi sha	15
+坐牢	zuo lao	47

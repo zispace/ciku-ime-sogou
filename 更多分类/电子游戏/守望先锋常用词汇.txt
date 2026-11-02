@@ -1,0 +1,255 @@
+# 词库名称: 守望先锋常用词汇
+# 词库分类: 射击游戏
+# 词库描述: 守望先锋常用词汇（持续更新）
+# 词条样例: 守望先锋、前守望先锋、支援、防御矩阵、自毁、玩游戏就得赢
+# 解析词数: 248
+# 解析异常: 0
+
+阿努比斯神殿	a nu bi si shen dian	93
+艾什	ai shen	31
+暗影步	an ying bu	171
+巴蒂斯特	ba di si te	29
+半藏	ban zang	121
+鲍勃	bao bo	30
+堡垒	bao lei	126
+爆裂枪	bao lie qiang	215
+暴雪	bao xue	226
+本我不拘于形	ben wo bu ju yu xing	107
+表情	biao qing	79
+冰墙	bing qiang	227
+冰霜冲击枪	bing shuang chong ji qiang	229
+补给箱	bu gei xiang	87
+捕兽夹	bu shou jia	206
+部署炮台	bu shu pao tai	129
+查莉娅	cha li ya	191
+禅雅塔	chan ya ta	110
+冲锋	chong feng	146
+重建帝国	chong jian di guo	15
+重生	chong sheng	112
+重装	chong zhuang	244
+抽烟天使	chou yan tian shi	19
+传说	chuan shuo	81
+传送面板	chuan song mian ban	136
+大锤	da chui	51
+大猩猩	da xing xing	55
+大招	da zhao	73
+岛田半藏	dao tian ban zang	120
+岛田兄弟	dao tian xiong di	14
+岛田源氏	dao tian yuan shi	223
+地图工坊	di tu gong fang	1
+地形杀	di xing sha	39
+地狱火霰弹枪	di yu huo xian dan qiang	173
+动感斗球	dong gan dou qiu	4
+动态特写	dong tai te xie	76
+锻造锤	duan zao chui	130
+遁入智瞳	dun ru zhi tong	2
+多拉多	duo la duo	95
+俄罗斯防御部队	e luo si fang yu bu dui	190
+法鸡	fa ji	54
+法拉	fa la	53
+法老之鹰	fa lao zhi ying	156
+发现的本源是想象	fa xian de ben yuan shi xiang xiang	157
+翻车大道	fan che da dao	16
+反弹	fan tan	67
+反弹伤害	fan tan shang hai	66
+防守	fang shou	88
+防御	fang yu	243
+防御矩阵	fang yu ju zhen	236
+费斯卡	fei si ka	141
+釜山	fu shan	35
+哥德堡	ge de bao	132
+攻击	gong ji	89
+光枪	guang qiang	233
+光子发射器	guang zi fa she qi	139
+光子护盾	guang zi hu dun	137
+光子架构师	guang zi jia gou shi	140
+归零者	gui ling zhe	10
+国王大道	guo wang da dao	97
+国王行动	guo wang xing dong	12
+海力士	hai li shi	155
+好莱坞	hao lai wu	94
+核弹	he dan	72
+黑百合	hei bai he	169
+黑百合之吻	hei bai he zhi wen	166
+黑寡妇	hei gua fu	168
+黑爪	hei zhao	167
+红外侦测	hong wai zhen ce	163
+互换	hu huan	200
+护甲包	hu jia bao	128
+呼叫机甲	hu jiao ji jia	232
+呼吸器	hu xi qi	214
+花村	hua cun	92
+毁天灭地	hui tian mie di	21
+货币	huo bi	75
+火箭弹幕	huo jian dan mu	151
+火箭发射器	huo jian fa she qi	154
+火箭重锤	huo jian zhong chui	148
+急冻	ji dong	228
+鸡飞狗跳	ji fei gou tiao	212
+机甲	ji jia	239
+吉拉德堡	ji la de bao	32
+疾跑	ji pao	194
+即使献出肉体也不能放弃荣誉	ji shi xian chu rou ti ye bu neng fang qi rong yu	219
+驾驶员	jia shi yuan	234
+监测站	jian ce zhan	99
+监测站直布罗陀	jian ce zhan zhi bu luo tuo	45
+进攻	jin gong	42
+今天是个狂轰滥炸的好日子	jin tian shi ge kuang hong lan zha de hao ri zi	203
+就由我来保护无辜的人民	jiu you wo lai bao hu wu gu de ren min	150
+聚变机炮	ju bian ji pao	238
+剧毒诡雷	ju du gui lei	164
+狙击手	ju ji shou	57
+决斗先锋	jue dou xian feng	6
+军人	jun ren	106
+科学家	ke xue jia	105
+空投	kong tou	71
+空投核弹	kong tou he dan	70
+狂鼠	kuang shu	210
+莱因哈特	lai yin ha te	149
+里阿尔托	li a er tuo	34
+漓江塔	li jiang ta	90
+粒子炮	li zi pao	189
+粒子屏障	li zi ping zhang	188
+链钩	lian gou	213
+裂地猛击	lie di meng ji	144
+裂地重击	lie di zhong ji	22
+裂地重拳	lie di zhong quan	23
+猎空	lie kong	179
+烈焰打击	lie yan da ji	145
+临别礼物	lin bie li wu	205
+榴弹	liu dan	65
+榴弹发射器	liu dan fa she qi	208
+榴弹炮	liu dan pao	64
+六连	liu lian	61
+竜人剣喰龍流	long ren jian can long liu	36
+路霸	lu ba	218
+卢西奥	lu xi ao	202
+螺旋飞弹	luo xuan fei dan	195
+马可拉特莱齐	ma ke la te lai qi	217
+脉冲双枪	mai chong shuang qiang	178
+脉冲炸弹	mai chong zha dan	175
+麦克雷	mai ke lei	185
+铆钉枪	mao ding qiang	131
+冒险家	mao xian jia	104
+末日铁拳	mo ri tie quan	25
+能量盾	neng liang dun	147
+尼泊尔	ni bo er	44
+牛仔	niu zai	62
+努巴尼	nu ba ni	96
+炮台	pao tai	50
+配合	pei he	37
+喷漆	pen qi	78
+喷射背包	pen she bei bao	160
+皮肤	pi fu	86
+屏障发射器	ping zhang fa she qi	159
+奇人异士	qi ren yi shi	103
+前守望先锋	qian shou wang xian feng	247
+抢点	qiang dian	46
+强音	qiang yin	199
+全场最佳	quan chang zui jia	13
+绕后	rao hou	40
+人类真正的敌人是无序	ren lei zhen zheng de di ren shi wu xu	135
+熔火核心	rong huo he xin	127
+瑞典	rui dian	133
+闪光	shan guang	59
+闪光弹	shan guang dan	182
+闪回	shan hui	176
+闪现	shan xian	177
+上勾拳	shang gou quan	24
+哨兵炮	shao bing pao	138
+哨卫模式	shao wei mo shi	124
+神枪手	shen qiang shou	181
+胜利姿势	sheng li zi shi	77
+生物力场	sheng wu li chang	193
+士兵	shi bing	197
+士兵七十六	shi bing qi shi liu	18
+拾荒者	shi huang zhe	216
+史诗	shi shi	82
+守护天使	shou hu tian shi	114
+手里剑	shou li jian	221
+守望	shou wang	246
+守望先锋	shou wang xian feng	248
+死神	si shen	174
+死亡绽放	si wang zhan fang	170
+宋哈娜	song ha na	240
+坦克模式	tan ke mo shi	122
+套路	tao lu	38
+特派急救员	te pai ji jiu yuan	117
+特斯拉炮	te si la pao	161
+天降正义	tian jiang zheng yi	52
+天使	tian shi	119
+天使冲击枪	tian shi chong ji qiang	115
+天使降临	tian shi jiang lin	113
+天使之杖	tian shi zhi zhang	116
+投射屏障	tou she ping zhang	187
+头像	tou xiang	80
+突击	tu ji	245
+团队死斗	tuan dui si dou	5
+推车	tui che	41
+推进背包	tui jin bei bao	153
+推进器	tui jin qi	237
+托比昂	tuo bi ang	134
+玩游戏就得赢	wan you xi jiu dei ying	231
+维和者	wei he zhe	184
+维生力场	wei sheng li chang	28
+温斯顿	wen si dun	162
+我就是末日	wo jiu shi mo ri	211
+我看到你们了	wo kan dao ni men le	63
+我们的世界值得我们奋斗	wo men de shi jie zhi de wo men fen dou	225
+沃斯卡娅工业区	wo si ka ya gong ye qu	91
+武士刀	wu shi dao	220
+午时已到	wu shi yi dao	60
+稀有	xi you	83
+夏季运动会	xia ji yun dong hui	8
+霰弹	xian dan	58
+香巴里	xiang ba li	109
+香巴里僧院	xiang ba li seng yuan	108
+香巴里寺庙	xiang ba li si miao	222
+小美	xiao mei	69
+猩猩	xing xing	56
+雪国仙境	xue guo xian jing	9
+伊利奥斯	yi li ao si	43
+音速扩音器	yin su kuo yin qi	201
+音障	yin zhang	198
+英雄不朽	ying xiong bu xiu	111
+英雄资料	ying xiong zi liao	74
+勇夺锦旗	yong duo jin qi	7
+幼儿源	you er yuan	68
+幽灵形态	you ling xing tai	172
+愈合冲击	yu he chong ji	27
+语音	yu yin	84
+源氏	yuan shi	224
+原始暴怒	yuan shi bao nu	158
+月球基地	yue qiu ji di	33
+运载目标	yun zai mu biao	101
+增幅矩阵	zeng fu ju zhen	26
+炸弹轮胎	zha dan lun tai	204
+渣客镇	zha ke zhen	3
+战地医生齐格勒	zhan di yi sheng qi ge le	20
+战地医师	zhan di yi shi	118
+占点	zhan dian	48
+占点推车	zhan dian tui che	47
+占领要点	zhan ling yao dian	100
+詹米森法尔克斯	zhan mi sen fa er ke si	209
+战术翻滚	zhan shu fan gun	183
+战术目镜	zhan shu mu jing	192
+战术目镜已启动	zhan shu mu jing yi qi dong	17
+这个世界需要英雄	zhe ge shi jie xu yao ying xiong	102
+侦查模式	zhen cha mo shi	125
+震荡冲击	zhen dang chong ji	152
+震荡地雷	zhen dang di lei	207
+正义必将得到伸张	zheng yi bi jiang de dao shen zhang	143
+正义不会自己伸张	zheng yi bu hui zi ji shen zhang	180
+直布罗陀	zhi bu luo tuo	98
+治疗	zhi liao	49
+智械	zhi xie	11
+秩序之光	zhi xu zhi guang	142
+支援	zhi yuan	242
+终极技能	zhong ji ji neng	241
+重力喷涌	zhong li pen yong	186
+重型脉冲步枪	zhong xing mai chong bu qiang	196
+周美灵	zhou mei ling	230
+抓钩	zhua gou	165
+自毁	zi hui	235
+姿势	zi shi	85
+自我修复	zi wo xiu fu	123

@@ -1,0 +1,208 @@
+# 词库名称: 大话西游2召唤兽及作坊名字
+# 词库分类: 网游
+# 词库描述: 包含所有召唤兽名字（官方名）及作坊名字 作坊属性名字 如 颜如玉 垂云叟 浪淘沙 范式之魂 五叶 泾河龙王 紫霞仙子 牛魔王 三十娘 至尊小宝 白晶晶 青霞仙子
+# 词条样例: 珊瑚海岛、珊瑚山洞、哥俩好、长安城西、兔妖
+# 解析词数: 201
+# 解析异常: 0
+
+傲来国	ao lai guo	148
+白骨山	bai gu shan	70
+白虎	bai hu	123
+白晶晶	bai jing jing	65525
+白狼	bai lang	56
+白马	bai ma	63
+帮派内部	bang pai nei bu	44
+豹	bao	60
+北惧芦洲	bei ju lu zhou	125
+冰熊	bing xiong	124
+冰雪魔	bing xue mo	74
+补天神石	bu tian shen shi	1
+步摇坊	bu yao fang	34
+长安城东	chang an cheng dong	195
+长安城西	chang an cheng xi	192
+长寿村野外	chang shou cun ye wai	151
+赤焰妖	chi yan yao	69
+冲冲虫	chong chong chong	103
+垂云叟	chui yun sou	65534
+春三十娘	chun san shi niang	65527
+大鹏	da peng	152
+打手	da shou	162
+大唐边境	da tang bian jing	161
+大象	da xiang	153
+大雁塔二层	da yan ta er ceng	184
+大雁塔六层	da yan ta liu ceng	172
+大雁塔三层	da yan ta san ceng	181
+大雁塔四层	da yan ta si ceng	178
+大雁塔五层	da yan ta wu ceng	175
+大雁塔一层	da yan ta yi ceng	187
+打造生产	da zao sheng chan	27
+地狱迷宫	di yu mi gong	136
+地狱战神	di yu zhan shen	110
+毒蜂	du feng	159
+独角蜥蜴	du jiao xi yi	50
+毒系抵抗	du xi di kang	16
+独眼巨人	du yan ju ren	97
+躲闪几率	duo shan ji lv	6
+鳄鱼	e yu	157
+反击次数	fan ji ci shu	20
+反击几率	fan ji ji lv	21
+范式之魂	fan shi zhi hun	65532
+反震程度	fan zhen cheng du	9
+反震几率	fan zhen ji lv	10
+凤巢层	feng chao ceng	106
+凤凰	feng huang	93
+风系吸收	feng xi xi shou	12
+封印抵抗	feng yin di kang	18
+复活女娲	fu huo nv wa	139
+斧头帮	fu tou bang	164
+符咒女娲	fu zhou nv wa	129
+哥俩好	ge lia hao	194
+古代瑞兽	gu dai rui shou	116
+孤魂	gu hun	134
+龟丞相	gui cheng xiang	141
+蛤蟆精	ha ma jing	146
+海底迷宫	hai di mi gong	145
+寒钢怪	han gang guai	114
+黑熊	hei xiong	150
+黑熊精	hei xiong jing	137
+猴精	hou jing	90
+蝴蝶仙子	hu die xian zi	101
+狐狸精	hu li jing	176
+护山大神	hu shan da shen	65518
+花妖	hua yao	177
+黄巾力士	huang jin li shi	65517
+黄金兽	huang jin shou	77
+混乱抵抗	hun luan di kang	19
+昏睡抵抗	hun shui di kang	17
+火神女娲	huo shen nv wa	107
+火系吸收	huo xi xi shou	14
+鸡精	ji jing	158
+家丁	jia ding	191
+加入作坊	jia ru zuo fang	46
+剑精灵	jian jing ling	196
+蛟龙	jiao long	108
+金刚仙	jin gang xian	76
+金身罗汉	jin shen luo han	65516
+精怪	jing guai	83
+泾河龙王	jing he long wang	65530
+九彩云龙珠	jiu cai yun long zhu	0
+骷髅怪	ku lou guai	171
+狂暴几率	kuang bao ji lv	22
+浪淘沙	lang tao sha	65533
+老虎	lao hu	155
+雷鸟人	lei niao ren	99
+雷兽	lei shou	197
+雷系吸收	lei xi xi shou	13
+炼化生产	lian hua sheng chan	29
+连击次数	lian ji ci shu	23
+连击几率	lian ji ji lv	24
+两角怪	liang jiao guai	122
+流氓	liu mang	167
+龙窟层	long ku ceng	121
+龙珠	long zhu	37
+罗刹鬼姬	luo cha gui ji	198
+骆驼	luo tuo	59
+敏捷	min jie	5
+魔族	mo zu	66
+泥石怪	ni shi guai	72
+鸟嘴兽	niao zui shou	118
+牛魔王	niu mo wang	65528
+牛妖	niu yao	179
+女妖	nv yao	174
+女贼	nv zei	166
+女贼之灵	nv zei zhi ling	65523
+盘古精铁	pan gu jing tie	2
+蟠桃园	pan tao yuan	87
+蟠桃园后	pan tao yuan hou	86
+喷火牛	pen huo niu	68
+普陀山	pu tuo shan	138
+麒麟	qi lin	48
+麒麟兽	qi lin shou	67
+七巧坊	qi qiao fang	32
+千年寒铁	qian nian han tie	4
+千年老妖	qian nian lao yao	170
+千年灵狐	qian nian ling hu	65521
+强盗	qiang dao	163
+青霞仙子	qing xia xian zi	65524
+人族	ren zu	64
+三尾怪	san wei guai	120
+三尾兽	san wei shou	53
+珊瑚海岛	shan hu hai dao	201
+珊瑚山洞	shan hu shan dong	199
+山妖	shan yao	82
+山贼	shan zei	165
+舍生女娲	she sheng nv wa	92
+神兵	shen bing	88
+神龟	shen gui	51
+神灵	shen ling	85
+生产体力值	sheng chan ti li zhi	45
+生莲坊	sheng lian fang	31
+士兵	shi bing	189
+食土兽	shi tu shou	71
+狮驼岭	shi tuo ling	84
+狮蝎	shi xie	193
+狮子	shi zi	154
+鼠怪	shu guai	81
+树妖	shu yao	147
+水灵仙	shui ling xian	73
+水系吸收	shui xi xi shou	15
+水妖	shui yao	140
+死灵	si ling	112
+四圣庄	si sheng zhuang	80
+桃花仙	tao hua xian	78
+桃树精	tao shu jing	79
+天外飞石	tian wai fei shi	3
+同心坊	tong xin fang	30
+兔妖	tu yao	186
+鸵鸟	tuo niao	54
+万寿山	wan shou shan	75
+物理吸收	wu li xi shou	11
+无身鬼	wu shen gui	132
+武士	wu shi	190
+无头鬼	wu tou gui	133
+五叶	wu ye	65531
+五指山	wu zhi shan	168
+吸血鬼	xi xue gui	127
+虾兵	xia bing	144
+仙鹿	xian lu	61
+仙族	xian zu	62
+小龙女	xiao long nv	173
+小五叶	xiao wu ye	200
+小妖	xiao yao	180
+蟹将	xie jiang	143
+蟹将军	xie jiang jun	65519
+修罗	xiu luo	130
+血玲珑	xue ling long	36
+巡海夜叉	xun hai ye cha	65520
+衙役	ya yi	188
+颜如玉	yan ru yu	65535
+羊头怪	yang tou guai	185
+瑶池	yao chi	89
+夜叉	ye cha	182
+野狗	ye gou	160
+野鬼	ye gui	126
+野蛮王	ye man wang	95
+银狐	yin hu	156
+幽靈	you ling	131
+御马监	yu ma jian	91
+玉兔	yu tu	65522
+冤魂	yuan hun	135
+增加法力	zeng jia fa li	7
+增加命中	zeng jia ming zhong	26
+增加气血	zeng jia qi xue	8
+湛卢坊	zhan lu fang	33
+战神女娲	zhan shen nv wa	169
+致命几率	zhi ming ji lv	25
+蜘蛛精	zhi zhu jing	105
+至尊小宝	zhi zun xiao bao	65526
+猪怪	zhu guai	183
+追加生产	zhui jia sheng chan	28
+紫霞仙子	zi xia xian zi	65529
+作坊传人	zuo fang chuan ren	38
+作坊的生产公式	zuo fang de sheng chan gong shi	41
+作坊段位的提升	zuo fang duan wei de ti sheng	42
+作坊分类	zuo fang fen lei	47
+作坊建设	zuo fang jian she	43
+作坊秘籍	zuo fang mi ji	35
+作坊生产	zuo fang sheng chan	40
+作坊生产的价值原料	zuo fang sheng chan de jia zhi yuan liao	39

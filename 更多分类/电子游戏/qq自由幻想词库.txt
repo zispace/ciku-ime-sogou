@@ -1,0 +1,84 @@
+# 词库名称: qq自由幻想词库
+# 词库分类: 网游
+# 词库描述: 网游qq自由幻想常用词
+# 词条样例: 楼兰、出云、药师、剑客、长乐村
+# 解析词数: 77
+# 解析异常: 0
+
+八仙结界	ba xian jie jie	7
+悲悯的药师	bei min de yao shi	10
+比翼城	bi yi cheng	52
+冰盾	bing dun	31
+冰封	bing feng	26
+不稳定冰点结晶	bu wen ding bing dian jie jing	55
+长乐村	chang le cun	60
+赤枭的巢穴	chi xiao de chao xue	5
+出云	chu yun	73
+刺客	ci ke	70
+大慈大悲的药师	da ci da bei de yao shi	12
+打孔	da kong	38
+地下王宫	di xia wang gong	21
+地翼魔	di yi mo	44
+独角兽	du jiao shou	45
+鄂绿华	e lv hua	2
+飞升	fei sheng	68
+粉粉兔	fen fen tu	47
+蜂后	feng hou	54
+干尸	gan shi	49
+干尸守卫	gan shi shou wei	48
+攻城构造体	gong cheng gou zao ti	59
+光盾	guang dun	33
+光之药师	guang zhi yao shi	18
+光之翼	guang zhi yi	41
+华山地宫	hua shan di gong	22
+幻想之星	huan xiang zhi xing	34
+幻之术士	huan zhi shu shi	16
+黄鹤楼	huang he lou	19
+混沌	hun dun	27
+火盾	huo dun	32
+火鸟	huo niao	46
+加工	jia gong	39
+剑客	jian ke	71
+精品	jing pin	36
+九仪	jiu yi	66
+流沙洞	liu sha dong	51
+龙城	long cheng	76
+楼兰	lou lan	74
+落日沙丘	luo ri sha qiu	50
+麻姑	ma gu	3
+梦幻之术士	meng huan zhi shu shi	15
+免爆宝石	mian bao bao shi	35
+妙仙子	miao xian zi	4
+冥法服	ming fa fu	64
+破防	po fang	30
+圣光之药师	sheng guang zhi yao shi	17
+圣灵的药师	sheng ling de yao shi	11
+圣麒麟	sheng qi lin	42
+圣贤服	sheng xian fu	65
+试炼	shi lian	77
+锁灵	suo ling	28
+糖果大王	tang guo da wang	53
+饕餮	tao tie	58
+桃源村	tao yuan cun	61
+天都	tian dou	75
+天宫帝姬	tian gong di ji	1
+天空之泉	tian kong zhi quan	6
+天使翅膀	tian shi chi bang	40
+天之眼	tian zhi yan	24
+通天塔	tong tian ta	63
+通天套装	tong tian tao zhuang	62
+万年	wan nian	67
+巫师	wu shi	57
+仙灵	xian ling	25
+仙器	xian qi	8
+仙麒麟	xian qi lin	43
+修罗殿	xiu luo dian	20
+血之战士	xue zhi zhan shi	14
+药师	yao shi	72
+隐藏属性	yin cang shu xing	37
+浴血之战士	yu xue zhi zhan shi	13
+原始幼龙	yuan shi you long	56
+战败背包	zhan bai bei bao	9
+战士	zhan shi	69
+真睐	zhen lai	23
+祝福	zhu fu	29

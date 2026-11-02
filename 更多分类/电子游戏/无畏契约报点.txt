@@ -1,0 +1,154 @@
+# 词库名称: 无畏契约报点
+# 词库分类: 射击游戏
+# 词库描述: 报点
+# 词条样例: 中远、拐角、下水道、窗口、车库
+# 解析词数: 147
+# 解析异常: 0
+
+安全包	an quan bao	23
+凹槽	ao cao	117
+白箱	bai xiang	77
+保安室	bao an shi	66
+包点	bao dian	145
+包点凹槽	bao dian ao cao	52
+包点后	bao dian hou	144
+包点空	bao dian kong	6
+保枪	bao qiang	36
+北面	bei mian	85
+补枪	bu qiang	14
+餐厅	can ting	84
+侧道	ce dao	59
+唱片行	chang pian xing	70
+长椅	chang yi	96
+车库	che ku	129
+车库外	che ku wai	49
+厨房	chu fang	78
+传送门	chuan song men	93
+船屋	chuan wu	115
+窗口	chuang kou	130
+大凹槽	da ao cao	100
+大包	da bao	22
+大残	da can	9
+大坑	da keng	105
+大厅	da ting	50
+单模	dan mo	34
+单向烟	dan xiang yan	18
+底线	di xian	61
+点了	dian le	11
+电梯房	dian ti fang	122
+电箱	dian xiang	74
+掉包	diao bao	46
+丢包	diu bao	47
+洞穴	dong xue	91
+赌点	du dian	43
+断后	duan hou	39
+二道	er dao	113
+二楼	er lou	146
+二楼下	er lou xia	142
+二楼走廊	er lou zou lang	72
+发电机	fa dian ji	82
+发枪	fa qiang	31
+匪家	fei jia	88
+高低差	gao di cha	111
+高台	gao tai	125
+隔断烟	ge duan yan	15
+给过点墙	gei guo dian qiang	27
+给过点烟	gei guo dian yan	26
+拱门	gong men	62
+拐角	guai jiao	137
+管道	guan dao	102
+广告牌	guang gao pai	101
+好枪	hao qiang	21
+黑屋	hei wu	95
+红砖	hong zhuan	103
+后房	hou fang	99
+花店	hua dian	127
+画廊	hua lang	71
+花园	hua yuan	126
+黄箱	huang xiang	140
+回防	hui fang	42
+混烟	hun yan	13
+假拆	jia chai	35
+假打	jia da	38
+架点	jia dian	33
+角落	jiao luo	133
+近点	jin dian	132
+金字塔	jin zi ta	60
+静步	jing bu	40
+警家	jing jia	147
+酒窖	jiu jiao	119
+卡车	ka che	51
+开关门	kai guan men	121
+可惜	ke xi	4
+控豆	kong dou	19
+拉枪线	la qiang xian	25
+蓝箱	lan xiang	76
+楼梯	lou ti	136
+慢打	man da	3
+没人	mei ren	44
+秒了	miao le	12
+默认	mo ren	45
+木门	mu men	68
+木箱	mu xiang	79
+奶茶店	nai cha dian	104
+南面	nan mian	80
+喷泉	pen quan	89
+披萨店	pi sa dian	118
+屏幕	ping mu	63
+平台	ping tai	57
+坡道	po dao	98
+破墙	po qiang	7
+瀑布	pu bu	109
+前点给闪	qian dian gei shan	29
+前点开狗	qian dian kai gou	28
+前压	qian ya	2
+强起	qiang qi	32
+切边烟	qie bian yan	17
+绕后	rao hou	41
+三箱	san xiang	92
+沙比位	sha bi wei	116
+沙地	sha di	124
+商店	shang dian	65
+绳索	sheng suo	81
+市场	shi chang	128
+世界包	shi jie bao	24
+石门	shi men	107
+树屋	shu wu	120
+双门	shuang men	69
+双箱	shuang xiang	83
+水下	shui xia	87
+死点	si dian	135
+碎门	sui men	8
+碎石	sui shi	108
+塔楼	ta lou	90
+台阶	tai jie	110
+跳台	tiao tai	54
+铁板	tie ban	123
+铁箱	tie xiang	112
+庭院	ting yuan	58
+图书馆	tu shu guan	55
+推黑	tui hei	30
+拖时间	tuo shi jian	37
+外多	wai duo	48
+卫星	wei xing	86
+我的	wo de	5
+吸豆	xi dou	20
+下水道	xia shui dao	131
+箱上	xiang shang	53
+箱子	xiang zi	141
+小屋	xiao wu	73
+悬崖	xuan ya	56
+旋转门	xuan zhuan men	106
+夜店	ye dian	64
+一道	yi dao	114
+一滴	yi di	10
+浴室	yu shi	97
+展开烟	zhan kai yan	16
+直架	zhi jia	1
+中路	zhong lu	143
+中路高台	zhong lu gao tai	75
+中路近点	zhong lu jin dian	138
+中门	zhong men	67
+中远	zhong yuan	139
+柱子	zhu zi	134
+走廊	zou lang	94

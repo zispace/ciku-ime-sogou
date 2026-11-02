@@ -1,0 +1,68 @@
+# 词库名称: heroywt\'s words
+# 词库分类: 网游
+# 词库描述: 魔兽
+# 词条样例: 风暴之眼、小德、蓝胖子、戒律牧
+# 解析词数: 61
+# 解析异常: 0
+
+阿拉希	a la xi	49
+奥大	ao da	51
+奥弹	ao tan	57
+宝宝开小红兽	bao bao kai xiao hong shou	44
+暴风酱油	bao feng jiang you	5
+暴风内裤	bao feng nei ku	4
+出门不带宝宝	chu men bu dai bao bao	36
+出门不带粉	chu men bu dai fen	40
+出门不带剑	chu men bu dai jian	41
+出门不带蓝	chu men bu dai lan	39
+出门不带秘书	chu men bu dai mi shu	37
+出门不带枪	chu men bu dai qiang	38
+大熊	da xiong	28
+蛋刀	dan dao	52
+防战	fang zhan	54
+风暴之眼	feng bao zhi yan	48
+给只烟	gei zhi yan	42
+毁伤贼	hui shang zei	10
+火冲	huo chong	58
+剑贼	jian zei	61
+戒律牧	jie lv mu	55
+蓝胖子	lan pang zi	53
+猎怪猎财猎色	lie guai lie cai lie se	6
+猎人开小红人	lie ren kai xiao hong ren	43
+陆雪琪	lu xue qi	29
+奶德	nai de	12
+能量回复速度	neng liang hui fu su du	14
+你抽了吗	ni chou le ma	15
+鸟德	niao de	11
+旗下杀人啊	qi xia sha ren a	19
+人在铁桥上	ren zai tie qiao shang	8
+日大好	ri da hao	31
+三锻锤	san duan chui	47
+三锻斧	san duan fu	46
+杀怪	sha guai	9
+杀开旗的	sha kai qi de	20
+杀拿旗的	sha na qi de	21
+上盾	shang dun	56
+深冰法	shen bing fa	59
+嗜灵	shi ling	34
+噬灵不噬灵	shi ling bu shi ling	33
+嗜灵耀眼	shi ling yao yan	35
+嗜灵妖焱	shi ling yao yan	30
+噬灵沼泽	shi ling zhao ze	27
+双开饰品	shuang kai shi pin	3
+速度来守	su du lai shou	22
+铁桥	tie qiao	7
+五秒回蓝	wu miao hui lan	16
+小德	xiao de	45
+小龙	xiao long	26
+野德	ye de	13
+叶落秋无声	ye luo qiu wu sheng	25
+夜小坏	ye xiao huai	32
+荫翳	yin yi	24
+凿击	zao ji	1
+战斗回蓝	zhan dou hui lan	17
+战斗剑贼	zhan dou jian zei	60
+战歌	zhan ge	50
+战歌军用物品	zhan ge jun yong wu pin	23
+转手一个肾击	zhuan shou yi ge shen ji	2
+祖格	zu ge	18

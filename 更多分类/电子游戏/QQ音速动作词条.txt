@@ -1,0 +1,81 @@
+# 词库名称: QQ音速动作词条
+# 词库分类: 网游
+# 词库描述: 本人搜集的一些动作，如果有少的请大家发到我邮箱gpykmv@163.com或加QQ236998933。我会及时更新的，我也会在搜集的。（这里没有英文的词条，不支持制作英文词条，见谅！还有那些不懂的朋友不要乱说）
+# 词条样例: 心烦、啊噻、再见、鼓掌、哈哈
+# 解析词数: 74
+# 解析异常: 0
+
+啊哦	a o	51
+啊噻	a sai	65
+哎哦	ai o	6
+唉哦	ai o	5
+不能	bu neng	14
+不行	bu xing	13
+不要	bu yao	12
+冲你	chong ni	8
+打你	da ni	66
+打招呼	da zhao hu	25
+担心	dan xin	33
+倒啊	dao a	37
+点头	dian tou	11
+跌倒	die dao	67
+对不起	dui bu qi	64
+发怒	fa nu	61
+烦你	fan ni	71
+感谢	gan xie	3
+恭喜	gong xi	29
+鼓掌	gu zhang	58
+哈哈	ha ha	56
+哈罗	ha luo	28
+害怕	hai pa	32
+害羞	hai xiu	54
+寒抖	han dou	34
+好啊	hao a	31
+好的	hao de	55
+好吗	hao ma	27
+呵呵	he he	21
+嘿嘿	hei hei	22
+嗨呀呀	hei ya ya	50
+哼哼	heng heng	49
+精彩	jing cai	42
+就这样	jiu zhe yang	10
+哭泣	ku qi	60
+理会	li hui	15
+流泪	liu lei	46
+妈呀	ma ya	69
+您好	nin hao	26
+哦哈	o ha	24
+欧耶	ou ye	41
+怕怕	pa pa	59
+亲爱的	qin ai de	20
+亲你	qin ni	23
+亲吻	qin wen	57
+伤心	shang xin	44
+什么	shen me	68
+生气	sheng qi	48
+是我	shi wo	16
+跳啊	tiao a	43
+跳舞	tiao wu	40
+我爱你	wo ai ni	19
+我打	wo da	7
+我倒	wo dao	36
+我我	wo wo	17
+舞蹈	wu dao	39
+呜呜	wu wu	47
+喜欢	xi huan	18
+吓死	xia si	70
+谢了	xie le	2
+谢谢	xie xie	53
+谢意	xie yi	73
+心烦	xin fan	72
+行吧	xing ba	9
+羞羞	xiu xiu	4
+旋转	xuan zhuan	38
+眼泪	yan lei	45
+晕倒	yun dao	35
+再见	zai jian	63
+怎么	zen me	1
+怎么啦	zen me la	52
+致谢	zhi xie	74
+祝贺	zhu he	30
+准备	zhun bei	62

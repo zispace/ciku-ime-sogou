@@ -1,0 +1,105 @@
+# 词库名称: 蜀山OL
+# 词库分类: 网游
+# 词库描述: 很好,很强大。 （包括：游戏里的地名、门派、NPC、技能，物品道具等等）
+# 词条样例: 猛鬼岭、仙篆石林、莲台山、日神
+# 解析词数: 98
+# 解析异常: 0
+
+百年参果	bai nian can guo	61
+百年大参果	bai nian da can guo	59
+百年魂草	bai nian hun cao	52
+百年精参果	bai nian jing can guo	58
+百年精魂草	bai nian jing hun cao	49
+百年聚魂草	bai nian ju hun cao	51
+百年熟参果	bai nian shu can guo	60
+百年心魂草	bai nian xin hun cao	50
+北冥冰原	bei ming bing yuan	68
+碧芝洞	bi zhi dong	84
+参果	can guo	65
+大参果	da can guo	63
+大定气丹	da ding qi dan	39
+大定气露	da ding qi lu	42
+大定气丸	da ding qi wan	45
+大荒城	da huang cheng	98
+大瓶灵水	da ping ling shui	28
+大瓶神水	da ping shen shui	31
+大瓶真水	da ping zhen shui	34
+大气甲符	da qi jia fu	21
+大神甲符	da shen jia fu	24
+大神威符	da shen wei fu	9
+大神行符	da shen xing fu	3
+大天神力符	da tian shen li fu	18
+大天威符	da tian wei fu	15
+大无影符	da wu ying fu	12
+大巽影符	da xun ying fu	6
+定气还丹	ding qi hai dan	38
+定气金丹	ding qi jin dan	37
+定气灵丸	ding qi ling wan	44
+定气玉露	ding qi yu lu	41
+断水岗南麓	duan shui gang nan lu	87
+夺命箭毒牙	duo ming jian du ya	1
+风螺道	feng luo dao	70
+皓月斩	hao yue zhan	66
+黑螺怪	hei luo guai	75
+魂草	hun cao	55
+剑基山	jian ji shan	90
+剑仙	jian xian	82
+剑影	jian ying	72
+精参果	jing can guo	62
+精魂草	jing hun cao	53
+聚魂草	ju hun cao	71
+莲台山	lian tai shan	89
+灵猿	ling yuan	77
+灵者	ling zhe	78
+遛宠	liu chong	67
+螺壳老	luo ke lao	74
+猛鬼岭	meng gui ling	96
+屏阳小筑	ping yang xiao zhu	86
+千年参果	qian nian can guo	57
+千年魂草	qian nian hun cao	48
+千年聚魂草	qian nian ju hun cao	47
+千年熟参果	qian nian shu can guo	56
+青琼山	qing qiong shan	94
+日神	ri shen	81
+三青鸟	san qing niao	76
+神迹村	shen ji cun	92
+圣瓶灵水	sheng ping ling shui	27
+熟参果	shu can guo	64
+漱玉阁	shu yu ge	85
+天刀锋	tian dao feng	95
+天悟籽	tian wu zi	2
+天瑶湖	tian yao hu	93
+铜枪力士	tong qiang li shi	73
+望月城	wang yue cheng	97
+西揽湖古道	xi lan hu gu dao	83
+仙篆石林	xian zhuan shi lin	88
+小定气丹	xiao ding qi dan	40
+小定气露	xiao ding qi lu	43
+小定气丸	xiao ding qi wan	46
+小瓶灵水	xiao ping ling shui	30
+小瓶神水	xiao ping shen shui	33
+小瓶真水	xiao ping zhen shui	36
+小气甲符	xiao qi jia fu	23
+小神甲符	xiao shen jia fu	26
+小神威符	xiao shen wei fu	11
+小神行符	xiao shen xing fu	5
+小天神力符	xiao tian shen li fu	20
+小天威符	xiao tian wei fu	17
+小无影符	xiao wu ying fu	14
+小巽影符	xiao xun ying fu	8
+心魂草	xin hun cao	54
+幽冥界	you ming jie	69
+月神	yue shen	80
+真武殿	zhen wu dian	91
+中瓶灵水	zhong ping ling shui	29
+中瓶神水	zhong ping shen shui	32
+中瓶真水	zhong ping zhen shui	35
+中气甲符	zhong qi jia fu	22
+中神甲符	zhong shen jia fu	25
+中神威符	zhong shen wei fu	10
+中神行符	zhong shen xing fu	4
+中天神力符	zhong tian shen li fu	19
+中天威符	zhong tian wei fu	16
+中无影符	zhong wu ying fu	13
+中巽影符	zhong xun ying fu	7
+珠仙	zhu xian	79

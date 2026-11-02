@@ -1,0 +1,75 @@
+# 词库名称: 毛里求虱wow词库
+# 词库分类: 网游
+# 词库描述: wow游戏专属名词
+# 词条样例: 大块棱光碎片、源生虚空、小块棱光碎片、兽栏
+# 解析词数: 68
+# 解析异常: 0
+
+阿拉希	a la xi	6
+奥法之尘	ao fa zhi chen	59
+奥格瑞玛	ao ge rui ma	22
+板甲	ban jia	25
+爆击	bao ji	43
+标记	biao ji	16
+冰环	bing huan	33
+冰血	bing xue	49
+冰翼	bing yi	48
+布甲	bu jia	27
+大块棱光碎片	da kuai leng guang sui pian	57
+德莱尼	de lai ni	11
+德鲁伊	de lu yi	46
+夺旗子	duo qi zi	37
+伐木	fa mu	53
+防恐	fang kong	32
+防御	fang yu	31
+防战	fang zhan	30
+附魔	fu mo	56
+服你了	fu ni le	3
+搞毛	gao mao	2
+厚裂蹄牛皮	hou lie ti niu pi	60
+护甲	hu jia	29
+几率	ji lv	42
+加成	jia cheng	13
+接旗	jie qi	35
+荆棘谷	jing ji gu	23
+卡拉赞	ka la zan	8
+矿洞	kuang dong	52
+雷矛墓地	lei mao mu di	50
+毛用	mao yong	1
+密保卡	mi bao ka	44
+魔能废墟	mo neng fei xu	9
+纳格兰	na ge lan	17
+拿旗	na qi	34
+拿旗子	na qi zi	36
+皮甲	pi jia	28
+抢旗子	qiang qi zi	38
+韧性	ren xing	15
+萨满也蛮叼	sa man ye man diao	41
+沙塔斯城	sha ta si cheng	18
+圣骑士	sheng qi shi	45
+石炉	shi lu	55
+兽栏	shou lan	54
+霜狼	shuang lang	47
+锁甲	suo jia	26
+塔纳利斯	ta na li si	68
+泰罗卡森林	tai luo ka sen lin	19
+铁匠铺	tie jiang pu	51
+铁木矿	tie mu kuang	12
+小块棱光碎片	xiao kuai leng guang sui pian	58
+小紫	xiao zi	39
+血精灵	xue jing ling	10
+影月谷	ying yue gu	24
+幽暗城	you an cheng	21
+源生暗影	yuan sheng an ying	66
+源生火焰	yuan sheng huo yan	61
+源生空气	yuan sheng kong qi	64
+源生虚空	yuan sheng xu kong	62
+源生之能	yuan sheng zhi neng	65
+源生之水	yuan sheng zhi shui	63
+源生之土	yuan sheng zhi tu	67
+赞加沼泽	zan jia zhao ze	20
+战场	zhan chang	5
+站位	zhan wei	4
+治疗效果	zhi liao xiao guo	14
+紫妍	zi yan	40
+祖阿曼	zu a man	7

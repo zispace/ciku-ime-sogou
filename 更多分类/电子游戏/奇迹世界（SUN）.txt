@@ -1,0 +1,140 @@
+# 词库名称: 奇迹世界（SUN）
+# 词库分类: 网游
+# 词库描述: 奇迹世界的画面，堪称精美绝伦——在这个全部由真3D构筑起来的古老的布拉齐恩世界里，无论是秋高气爽的湖畔山野，还是落日余晖中的小镇风情，都刻画得栩栩如生，令人过目难忘。除了精致的游戏场景以外，各种逼真的光影效果、细腻的人物皮肤纹理、以及经过动态捕捉实际演算的灵活的人物动作也都展现得淋漓尽致。
+# 词条样例: 强身、巨斧掌握、长刀击晕、巨斧姿态、青铜长刀
+# 解析词数: 133
+# 解析异常: 0
+
+暗黑巨斧	an hei ju fu	45
+白金长刀	bai jin chang dao	37
+白金巨斧	bai jin ju fu	48
+暴风骑士团的墓地	bao feng qi shi tuan de mu di	1
+布拉齐恩	bu la qi en	133
+不详的传说	bu xiang de chuan shuo	8
+长刀	chang dao	42
+长刀防御	chang dao fang yu	59
+长刀回旋	chang dao hui xuan	58
+长刀击晕	chang dao ji yun	57
+长刀掌握	chang dao zhang wo	65
+长刀姿态	chang dao zi tai	60
+嘲讽	chao feng	93
+衬衫	chen shan	124
+惩戒巨斧	cheng jie ju fu	46
+冲锋	chong feng	79
+处决	chu jue	69
+帝王斩	di wang zhan	67
+地下纪念馆	di xia ji nian guan	9
+地下水路	di xia shui lu	11
+躲闪能力	duo shan neng li	97
+反射伤害	fan she shang hai	84
+粉碎阴谋	fen sui yin mou	6
+钢铁族部落的阴谋	gang tie zu bu luo de yin mou	7
+格	ge	21
+割裂	ge lie	76
+公会任务	gong hui ren wu	110
+攻击速度	gong ji su du	96
+关卡任务	guan qia ren wu	112
+贵族巨斧	gui zu ju fu	47
+合金长	he jin chang	38
+合金巨斧	he jin ju fu	49
+横扫千军	heng sao qian jun	73
+横斩	heng zhan	91
+湖	hu	15
+护肩	hu jian	126
+护腿	hu tui	122
+回旋斩	hui xuan zhan	77
+基本属性	ji ben shu xing	107
+激励	ji li	81
+技能属性	ji neng shu xing	106
+加速回血	jia su hui xue	62
+角色任务	jiao se ren wu	115
+戒指	jie zhi	119
+金属长刀	jin shu chang dao	41
+金属巨斧	jin shu ju fu	52
+精	jing	17
+巨斧回旋	ju fu hui xuan	54
+巨斧击倒	ju fu ji dao	53
+巨斧击破	ju fu ji po	55
+巨斧掌握	ju fu zhang wo	66
+巨斧姿态	ju fu zi tai	56
+铠甲	kai jia	125
+狂暴状态	kuang bao zhuang tai	78
+狂野之力	kuang ye zhi li	72
+狂战士	kuang zhan shi	132
+狂战士青布衬衫	kuang zhan shi qing bu chen shan	25
+雷霆一击	lei ting yi ji	88
+历史任务	li shi ren wu	111
+炼金之路	lian jin zhi lu	12
+林	lin	22
+琳	lin	18
+灵	ling	16
+龙骑士	long qi shi	131
+猛虎落地	meng hu luo di	82
+命中率	ming zhong lv	99
+魔法防御力	mo fa fang yu li	100
+魔法攻击力	mo fa gong ji li	102
+魔法师	mo fa shi	129
+能力属性	neng li shu xing	108
+怒斩	nu zhan	80
+破胆	po dan	87
+破晓巨斧	po xiao ju fu	43
+普通任务	pu tong ren wu	113
+奇迹世界	qi ji shi jie	117
+乾坤一掷	qian kun yi zhi	68
+潜能转换	qian neng zhuan huan	63
+强化防御	qiang hua fang yu	64
+强身	qiang shen	92
+强愈	qiang yu	90
+青铜长刀	qing tong chang dao	39
+青铜护肩	qing tong hu jian	31
+青铜护手	qing tong hu shou	27
+青铜护腿	qing tong hu tui	29
+青铜巨斧	qing tong ju fu	50
+青铜头盔	qing tong tou kui	30
+青铜靴子	qing tong xue zi	28
+青铜腰带	qing tong yao dai	26
+瑟	se	19
+森林遗迹	sen lin yi ji	13
+神佑	shen you	89
+胜利巨斧	sheng li ju fu	44
+升龙击	sheng long ji	71
+生命之光	sheng ming zhi guang	85
+圣射手	sheng she shou	130
+世界任务	shi jie ren wu	114
+十字斩	shi zi zhan	70
+狩猎怪物	shou lie guai wu	109
+双流斩	shuang liu zhan	86
+死神长刀	si shen chang dao	34
+特	te	23
+特殊首饰	te shu shou shi	118
+踢晕	ti yun	94
+铁制长刀	tie zhi chang dao	40
+铁制巨斧	tie zhi ju fu	51
+头盔	tou kui	127
+王族陵墓	wang zu ling mu	10
+危机防御	wei ji fang yu	61
+沃德	wo de	24
+物理防御力	wu li fang yu li	101
+物理攻击力	wu li gong ji li	103
+武器	wu qi	128
+系统任务	xi tong ren wu	116
+献祭	xian ji	83
+先知长刀	xian zhi chang dao	32
+项链	xiang lian	120
+蓄力	xu li	74
+旋风长刀	xuan feng chang dao	35
+靴子	xue zi	121
+腰带	yao dai	123
+野兽森林	ye shou sen lin	5
+野兽之路	ye shou zhi lu	14
+伊	yi	20
+移动速度	yi dong su du	95
+伊瑟琳的入口	yi se lin de ru kou	3
+伊瑟琳地下城	yi se lin di xia cheng	2
+隐士长刀	yin shi chang dao	36
+隐者之路	yin zhe zhi lu	4
+英雄长刀	ying xiong chang dao	33
+元素属性	yuan su shu xing	105
+真空斩	zhen kong zhan	75
+致命一击	zhi ming yi ji	98
+状态属性	zhuang tai shu xing	104

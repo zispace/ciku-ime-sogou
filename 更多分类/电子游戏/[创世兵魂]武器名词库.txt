@@ -1,0 +1,90 @@
+# 词库名称: [创世兵魂]武器名词库
+# 词库分类: 射击游戏
+# 词库描述: 暂无说明
+# 词条样例: 主武器、圣诞、白银AK、青铜AK、雷霆、战魂
+# 解析词数: 83
+# 解析异常: 0
+
+巴雷特	ba lei te	65
+巴雷特冰巫师	ba lei te bing wu shi	64
+巴西	ba xi	60
+百鬼	bai gui	72
+白银匕首	bai yin bi shou	50
+白银手雷	bai yin shou lei	23
+棒棒糖手斧	bang bang tang shou fu	8
+棒球棒	bang qiu bang	9
+冰巫师	bing wu shi	81
+冰钻匕首	bing zuan bi shou	52
+冰钻手雷	bing zuan shou lei	25
+锤子	chui zi	16
+防弹背心	fang dan bei xin	5
+防弹头盔	fang dan tou kui	6
+复仇者	fu chou zhe	74
+副武器	fu wu qi	59
+搞怪喷图	gao guai pen tu	15
+国庆手雷	guo qing shou lei	36
+核磁手雷	he ci shou lei	32
+合金虫刺	he jin chong ci	4
+黑铁匕首	hei tie bi shou	48
+黑铁手雷	hei tie shou lei	21
+黄金匕首	huang jin bi shou	51
+黄金手雷	huang jin shou lei	24
+加特林	jia te lin	63
+加特林墨舞	jia te lin mo wu	62
+加特林糖果	jia te lin tang guo	61
+解放者	jie fang zhe	73
+近战武器	jin zhan wu qi	56
+军刺	jun ci	17
+军用斧	jun yong fu	42
+军用斧百鬼	jun yong fu bai gui	41
+柯尔特双枪	ke er te shuang qiang	57
+柯尔特战魂	ke er te zhan hun	58
+可乐手雷	ke le shou lei	31
+雷霆	lei ting	77
+烈火	lie huo	70
+龙云	long yun	82
+马来剑	ma lai jian	45
+马来剑剑鱼	ma lai jian jian yu	43
+马来剑战魂	ma lai jian zhan hun	44
+魔退炮	mo tui pao	3
+墨舞	mo wu	80
+墨舞手雷	mo wu shou lei	35
+尼泊尔毒牙	ni bo er du ya	1
+尼泊尔军刀	ni bo er jun dao	46
+炮仗	pao zhang	78
+汽锤	qi chui	14
+巧克力棒	qiao ke li bang	18
+青铜匕首	qing tong bi shou	49
+青铜手雷	qing tong shou lei	22
+闪光弹	shan guang dan	20
+圣诞	sheng dan	79
+圣诞匕首	sheng dan bi shou	54
+圣诞手雷	sheng dan shou lei	38
+式冲锋枪	shi chong feng qiang	10
+式解放者	shi jie fang zhe	7
+式墨舞	shi mo wu	13
+式手枪	shi shou qiang	12
+式突击步枪	shi tu ji bu qiang	2
+式自动步枪	shi zi dong bu qiang	11
+手雷	shou lei	40
+糖果	tang guo	71
+万圣节手雷	wan sheng jie shou lei	27
+乌兹	wu zi	69
+乌兹红玫瑰	wu zi hong mei gui	67
+乌兹双枪糖果	wu zi shuang qiang tang guo	66
+乌兹紫玫瑰	wu zi zi mei gui	68
+小丑手雷	xiao chou shou lei	28
+雪球手雷	xue qiu shou lei	34
+银蛇	yin she	75
+银蛇手雷	yin she shou lei	39
+幽蓝军刀	you lan jun dao	47
+杂项	za xiang	19
+战魂	zhan hun	76
+战魂手雷	zhan hun shou lei	33
+中秋匕首	zhong qiu bi shou	55
+中秋手雷	zhong qiu shou lei	30
+主武器	zhu wu qi	83
+紫金匕首	zi jin bi shou	53
+紫金手雷	zi jin shou lei	26
+粽子手雷	zong zi shou lei	37
+足球手雷	zu qiu shou lei	29

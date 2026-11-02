@@ -1,0 +1,74 @@
+# 词库名称: 杀人游戏
+# 词库分类: 网游
+# 词库描述: 杀人游戏词汇
+# 词条样例: 水民、飘刀、乱民、遗言、踩警、条子
+# 解析词数: 67
+# 解析异常: 0
+
+掰票	bai piao	33
+办了	ban le	40
+抱大腿	bao da tui	3
+保的	bao de	17
+暴匪	bao fei	7
+暴民	bao min	58
+崩溃	beng kui	55
+必须下	bi xu xia	18
+不局气	bu ju qi	25
+踩警	cai jing	52
+场外信息	chang wai xin xi	14
+带票	dai piao	13
+刀准	dao zhun	53
+法官	fa guan	51
+房主	fang zhu	59
+匪伴侣	fei ban lv	28
+匪徒	fei tu	64
+分票	fen piao	34
+跟票	gen piao	31
+归票	gui piao	38
+悍匪	han fei	46
+悍警	han jing	47
+悍跳	han tiao	42
+机警	ji jing	44
+技术性贴脸	ji shu xing tie lian	5
+积水	ji shui	45
+假仗义	jia zhang yi	24
+警察	jing cha	65
+警服	jing fu	30
+就是一	jiu shi yi	20
+局气	ju qi	26
+脸贴桌面上	lian tie zhuo mian shang	27
+楼主	lou zhu	60
+乱民	luan min	57
+裸了	luo le	22
+裸着玩	luo zhe wan	23
+没营养	mei ying yang	16
+抿的准	min de zhun	9
+抿人	min ren	8
+闹心	nao xin	21
+内推	nei tui	37
+排水	pai shui	39
+飘刀	piao dao	61
+平民	ping min	66
+杀手	sha shou	63
+扇子	shan zi	56
+生掰	sheng bai	32
+生砸	sheng za	41
+首刀	shou dao	1
+首杀	shou sha	36
+首推	shou tui	35
+水民	shui min	67
+死警	si jing	43
+跳警	tiao jing	62
+条子	tiao zi	50
+贴脸	tie lian	4
+团队	tuan dui	12
+挖坑	wa keng	29
+新进的	xin jin de	2
+遗言	yi yan	54
+晕匪	yun fei	48
+晕警	yun jing	49
+晕民	yun min	6
+真是一	zhen shi yi	19
+睁眼玩	zheng yan wan	15
+直接崩溃	zhi jie beng kui	10
+组织	zu zhi	11

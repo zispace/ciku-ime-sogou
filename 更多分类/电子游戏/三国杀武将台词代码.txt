@@ -1,0 +1,163 @@
+# 词库名称: 三国杀武将台词代码
+# 词库分类: 策略经营
+# 词库描述: 可以使一个武将说其他武将的配音
+# 词条样例: 阵亡、跪下受降饶你不死、受死吧、笑什么笑叫你得意、看我先行破敌
+# 解析词数: 156
+# 解析异常: 0
+
+爱卿世受皇恩堪此重任	ai qing shi shou huang en kan ci zhong ren	83
+安恤	an xu	111
+傲才	ao cai	103
+暴怒的战神	bao nu de zhan shen	11
+笔伐	bi fa	19
+笔墨纸砚皆兵器也	bi mo zhi yan jie bing qi ye	18
+伯约让你失望了	bo yue rang ni shi wang le	42
+不懂的怜香惜玉吗	bu dong de lian xiang xi yu ma	89
+步练师	bu lian shi	112
+曹彰	cao zhang	25
+陈琳	chen lin	20
+程晋	cheng jin	120
+吃我一箭	chi wo yi jian	125
+冲杀敌阵来去如电	chong sha di zhen lai qu ru dian	136
+醇醪	chun lao	116
+此地容不下你	ci di rong bu xia ni	43
+此诏事关重大切记小心行事	ci zhao shi guan zhong da qie ji xiao xin xing shi	82
+大乔小乔	da qiao xiao qiao	98
+大勇若怯大智如愚	da yong ruo qie da zhi ru yu	36
+当先	dang xian	151
+黩武	du wu	100
+诶帐中不可无酒啊	ei zhang zhong bu ke wu jiu a	115
+妨碍我的人都得死	fang ai wo de ren dou de si	44
+焚天	fen tian	63
+父魂	fu hun	132
+伏枥	fu li	148
+父亲我来了	fu qin wo lai le	129
+伏完	fu wan	80
+弓骑	gong qi	127
+关兴张苞	guan xing zhang bao	133
+跪下受降饶你不死	gui xia shou xiang rao ni bu si	142
+哈易如反掌	ha yi ru fan zhang	102
+旱魃	han ba	70
+韩当	han dang	128
+喊什么我敢杀你	han shen me wo gan sha ni	156
+好舒服这太阳的力量	hao shu fu zhe tai yang de li liang	65
+呵啊	he a	139
+呵呵交给你了	he he jiao gei ni le	90
+和鸾雝雝万福攸同	he luan yong yong wan fu you tong	110
+和我同归于尽吧	he wo tong gui yu jin ba	117
+哼不要小瞧女孩子哦	heng bu yao xiao qiao nv hai zi o	96
+哼我才不怕你呢	heng wo cai bu pa ni ne	92
+后会有期呵呵	hou hui you qi he he	76
+虎牢关失守了有李儒的麻烦给我份	hu lao guan shi shou le you li ru de ma fan gei wo fen	1
+皇汗国祚千年不息	huang han guo zuo qian nian bu xi	85
+黄喉小儿可听过将军名号	huang hou xiao er ke ting guo jiang jun ming hao	141
+将驰	jiang chi	24
+江河霸主何惧之有	jiang he ba zhu he ju zhi you	72
+将军德才兼备大汉之栋梁也	jiang jun de cai jian bei da han zhi dong liang ye	15
+将士们以火对敌	jiang shi men yi huo dui di	118
+江之永矣不可方思	jiang zhi yong yi bu ke fang si	105
+骄阳似火万物无声	jiao yang si huo wan wu wu sheng	62
+解烦	jie fan	124
+姐妹齐心其利断金	jie mei qi xin qi li duan jin	95
+竭缘	jie yuan	58
+谨承父训不可逞匹夫之	jin cheng fu xun bu ke cheng pi fu zhi	22
+今后就靠你们了	jin hou jiu kao ni men le	145
+今日有恙在身须得速战速决	jin ri you yang zai shen xu de su zhan su jue	135
+今天是个拼命的好日子哈哈哈	jin tian shi ge pin ming de hao ri zi ha ha ha	147
+竟想赢我痴人说梦	jing xiang ying wo chi ren shuo meng	3
+荆襄之地固若金汤	jing xiang zhi di gu ruo jin tang	73
+君子乐胥万邦之屏	jun zi le xu wan bang zhi ping	109
+看我先行破敌	kan wo xian xing po di	149
+来人我的笔呢	lai ren wo de bi ne	13
+疠火	li huo	119
+廖化	liao hua	152
+烈火燎原焚天灭地	lie huo liao yuan fen tian mie di	61
+灵雎	ling ju	59
+刘表	liu biao	75
+流离	liu li	91
+刘协	liu xie	88
+没没有酒了	mei mei you jiu le	113
+秘技	mi ji	29
+密诏	mi zhao	84
+谋溃	mou kui	79
+呐喊破敌锐不可当	na han po di rui bu ke dang	131
+你的死期到了	ni de si qi dao le	78
+你以为这样就已经结束了	ni yi wei zhe yang jiu yi jing jie shu le	64
+排异	pai yi	45
+咆哮	pao xiao	140
+匹夫之勇插标卖首	pi fu zhi yong cha biao mai shou	130
+奇策	qi ce	40
+奇策在此谁与争锋	qi ce zai ci shui yu zheng feng	38
+奇谋只在绝境中诞生	qi mou zhi zai jue jing zhong dan sheng	27
+弃魏投蜀死而无憾	qi wei tou shu si er wu han	134
+妾心所系如月之恒	qie xin suo xi ru yue zhi heng	106
+倾力为国算无遗策	qing li wei guo suan wu yi ce	39
+权计	quan ji	51
+让心中之火慢慢吞噬你吧哈哈哈	rang xin zhong zhi huo man man tun shi ni ba ha ha ha	68
+人人心中都有一团欲望之火	ren ren xin zhong dou you yi tuan yu wang zhi huo	67
+汝德行败坏人所不齿也	ru de xing bai huai ren suo bu chi ye	17
+汝窃国奸贼人人得而诛之	ru qie guo jian zei ren ren de er zhu zhi	14
+杀人诛心	sha ren zhu xin	55
+神戟	shen ji	4
+神速	shen su	137
+神威	shen wei	7
+时机已到今日起兵	shi ji yi dao jin ri qi bing	47
+受死吧	shou si ba	138
+鼠辈哪里走	shu bei na li zou	126
+鼠辈螳臂挡车	shu bei tang bi dang che	9
+颂词	song ci	16
+替我挡着吧	ti wo dang zhe ba	93
+天命	tian ming	87
+天香	tian xiang	94
+挑衅	tiao xin	143
+同归于尽吧	tong gui yu jin ba	77
+退后这里教给我	tui hou zhei li jiao gei wo	122
+王异	wang yi	33
+为什么不把复兴汉室的权交给我	wei shen me bu ba fu xing han shi de quan jiao gei wo	81
+我必须活下去焚心	wo bi xu huo xia qu fen xin	56
+我不会输给任何人	wo bu hui shu gei ren he ren	6
+我定当身先士卒振魏武雄风	wo ding dang shen xian shi zu zhen wei wu xiong feng	23
+我将尽我所能	wo jiang jin wo suo neng	28
+我绝不屈服	wo jue bu qu fu	31
+我所有的努力都是为了杀你	wo suo you de nu li dou shi wei le sha ni	57
+我怎么会死在这里	wo zen me hui si zai zhe li	153
+无碍且饮一杯	wu ai qie yin yi bei	114
+吾主圣明则丕成鼠	wu zhu sheng ming ze pi cheng shu	101
+夏侯霸	xia hou ba	144
+先锋就由老夫来当	xian feng jiu you lao fu lai dang	150
+先让你得意几天	xian rang ni de yi ji tian	49
+笑什么笑叫你得意	xiao shen me xiao jiao ni de yi	155
+心惔	xin tan	69
+星舞	xing wu	97
+修罗	xiu luo	10
+休想趁人之危	xiu xiang chen ren zhi wei	123
+休要小看妇人志气	xiu yao xiao kan fu ren zhi qi	30
+荀攸	xun you	41
+应龙是你在呼唤我吗	ying long shi ni zai hu huan wo ma	60
+莹烛之火也敢越日月挣辉	ying zhu zhi huo ye gan yue ri yue zheng hui	5
+有老夫在蜀汉就不会倒下	you lao fu zai shu han jiu bu hui dao xia	146
+优柔寡断要不得啊	you rou gua duan yao bu de a	71
+欲取天下当在此时	yu qu tian xia dang zai ci shi	46
+愚者既出智者何存	yu zhe ji chu zhi zhe he cun	35
+杂鱼们都去死吧	za yu men dou qu si ba	2
+再加一个虎牢关吕布的语音	zai jia yi ge hu lao guan lv bu de yu yin	12
+这仇我记下了	zhe chou wo ji xia le	50
+贞烈	zhen lie	32
+朕乃大汉皇帝天命之子	zhen nai da han huang di tian ming zhi zi	86
+阵亡	zhen wang	154
+阵亡没有发现	zhen wang mei you fa xian	121
+炙日	zhi ri	66
+智愚	zhi yu	37
+钟会	zhong hui	52
+终其汝怀恋心殷殷	zhong qi ru huai lian xin yin yin	107
+重权震主是我疏忽了	zhong quan zhen zhu shi wo shu hu le	99
+忠义已尽死有何妨	zhong yi yi jin si you he fang	26
+诸葛恪	zhu ge ke	104
+主公臣下先行告退	zhu gong chen xia xian xing gao tui	34
+主上对不起	zhu shang dui bu qi	53
+主上这是最后的机会	zhu shang zhe shi zui hou de ji hui	54
+追忆	zhui yi	108
+准备受死吧	zhun bei shou si ba	8
+子桓你害我	zi huan ni hai wo	21
+自立	zi li	48
+自守	zi shou	74

@@ -1,0 +1,133 @@
+# 词库名称: miaosen0716
+# 词库分类: 网游
+# 词库描述: 本文件是搜狗拼音输入法导出的txt文本词库。本词库只用于查看用途，重新导入输入法将会以细胞词库的格式存在，而不会覆盖原来的用户词库。所以要想完全的复现用户词库，请使用【用户词库备份】功能。
+# 词条样例: 当爱情、打吧、第五个、不能、爱情
+# 解析词数: 126
+# 解析异常: 0
+
+爱情	ai qing	126
+把你	ba ni	125
+把你的	ba ni de	124
+宝宝	bao bao	123
+不打扰	bu da rao	122
+不好	bu hao	121
+不换了	bu huan le	120
+不了	bu liao	119
+不能	bu neng	118
+不是	bu shi	117
+不要	bu yao	116
+出去	chu qu	115
+锤子	chui zi	114
+词库	ci ku	113
+打吧	da ba	112
+当爱情	dang ai qing	111
+第六	di liu	110
+第六个	di liu ge	109
+第五个	di wu ge	108
+点一下	dian yi xia	107
+电影	dian ying	106
+都是	dou shi	105
+队长	dui zhang	104
+多少	duo shao	103
+峨眉	e mei	102
+防御	fang yu	101
+飞速	fei su	100
+风行网络	feng xing wang luo	99
+告诉	gao su	98
+个人信息	ge ren xin xi	97
+给我	gei wo	96
+攻击	gong ji	95
+管身法	guan shen fa	94
+还有	hai you	93
+好和密码	hao he mi ma	92
+好像	hao xiang	91
+几个	ji ge	90
+记忆	ji yi	89
+件事	jian shi	88
+交易	jiao yi	87
+精灵	jing ling	86
+绝技	jue ji	85
+看看	kan kan	84
+可以	ke yi	83
+空格	kong ge	82
+酷狗	ku gou	81
+垃圾	la ji	80
+恋着	lian zhe	79
+两个	liang ge	78
+两组	liang zu	77
+买了	mai le	75
+卖了	mai le	76
+满的	man de	74
+满了	man le	73
+忙吧	mang ba	72
+没去	mei qu	71
+没提炼	mei ti lian	70
+没有	mei you	69
+密码	mi ma	68
+那把	na ba	67
+哪里	na li	66
+内功	nei gong	65
+你们	ni men	64
+朋友	peng you	63
+朋友们	peng you men	62
+皮皮	pi pi	61
+拼音	pin yin	60
+气势	qi shi	59
+请教	qing jiao	58
+上面	shang mian	57
+少了	shao le	56
+身法	shen fa	55
+什么	shen me	54
+师姐	shi jie	53
+失去	shi qu	52
+失去记忆	shi qu ji yi	51
+输入法	shu ru fa	50
+谁带	shui dai	49
+谁在	shui zai	48
+搜狗	sou gou	47
+碎片	sui pian	46
+土豆	tu dou	45
+屠龙刀	tu long dao	44
+脱一件	tuo yi jian	43
+歪歪语音	wai wai yu yin	42
+外巡俑	wai xun yong	41
+网络	wang luo	40
+忘情心法	wang qing xin fa	39
+为什么	wei shen me	38
+五个	wu ge	37
+无尽	wu jin	36
+武器	wu qi	35
+现在	xian zai	34
+相册	xiang ce	33
+小心	xiao xin	32
+谢谢	xie xie	30
+心魔	xin mo	29
+行吗	xing ma	28
+血宝宝	xue bao bao	31
+学不了	xue bu liao	27
+学的	xue de	26
+血和内	xue he nei	25
+巡俑	xun yong	24
+要吗	yao ma	23
+要早点	yao zao dian	22
+也太	ye tai	21
+一把	yi ba	20
+衣服	yi fu	19
+以后	yi hou	18
+一键还原	yi jian huan yuan	17
+意思	yi si	16
+倚天剑	yi tian jian	15
+一下	yi xia	14
+因为	yin wei	13
+邮件	you jian	12
+右键	you jian	11
+有没有	you mei you	10
+有事	you shi	9
+宇宙	yu zhou	8
+在吗	zai ma	7
+怎么	zen me	6
+知道	zhi dao	5
+自创	zi chuang	4
+自己	zi ji	3
+字母	zi mu	2
+做什么	zuo shen me	1

@@ -1,0 +1,66 @@
+# 词库名称: 梦幻答题库
+# 词库分类: 网游
+# 词库描述: 无聊
+# 词条样例: 张旭、黄巢、金轮神圣皇帝、贾岛、狄仁杰
+# 解析词数: 59
+# 解析异常: 0
+
+长恨歌	chang hen ge	10
+春望	chun wang	12
+大唐西域记	da tang xi yu ji	14
+狄仁杰	di ren jie	41
+杜甫	du fu	19
+杜工部	du gong bu	20
+杜如晦	du ru hui	46
+房玄龄	fang xuan ling	47
+斐旻	fei min	29
+诰封	gao feng	8
+广陵散	guang ling san	1
+广义相对论	guang yi xiang dui lun	2
+郭子仪	guo zi yi	36
+韩愈	han yu	26
+怀素	huai su	56
+黄巢	huang chao	55
+贾岛	jia dao	48
+鉴真	jian zhen	44
+金轮神圣皇帝	jin lun shen sheng huang di	51
+来俊臣	lai jun chen	42
+李白	li bai	30
+李淳风	li chun feng	33
+李绩	li ji	49
+李林甫	li lin fu	43
+李隆基	li long ji	35
+李商隐	li shang yin	17
+李渊	li yuan	54
+柳公权	liu gong quan	32
+刘禹锡	liu yu xi	52
+柳宗元	liu zong yuan	25
+禄东赞	lu dong zan	40
+骆宾王	luo bin wang	53
+曼陀罗华	man tuo luo hua	6
+曼珠沙华	man zhu sha hua	5
+摩诃曼陀罗华曼珠沙华	mo he man tuo luo hua man zhu sha hua	3
+秦王	qin wang	24
+上官婉儿	shang guan wan er	28
+师说	shi shuo	11
+松赞干布	song zan gan bu	39
+孙思邈	sun si miao	23
+天可汗	tian ke han	34
+推背图	tui bei tu	13
+王维	wang wei	16
+魏征	wei zheng	37
+吴道子	wu dao zi	22
+香山居士	xiang shan ju shi	15
+新唐书	xin tang shu	9
+薛仁贵	xue ren gui	21
+晏婴	yan ying	45
+颜真卿	yan zhen qing	31
+杨贵妃	yang gui fei	59
+杨玉环	yang yu huan	58
+一行	yi xing	18
+永乐	yong le	4
+则天大圣皇帝	ze tian da sheng huang di	7
+长孙无忌	zhang sun wu ji	50
+张旭	zhang xu	57
+褚遂良	zhu sui liang	27
+朱温	zhu wen	38

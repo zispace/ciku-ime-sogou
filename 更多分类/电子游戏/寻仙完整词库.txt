@@ -1,0 +1,76 @@
+# 词库名称: 寻仙完整词库
+# 词库分类: 网游
+# 词库描述: 耗费本人无数个日夜，和老婆一起收集词语，游戏里面玩家的简语。等等 大家一定要多多支持，包含了任务 职业 地图 生活等等 【西南区--小青山】 本人：鲁鲁修·兰佩鲁迪 老婆：左左○O
+# 词条样例: 石塘县、京城、钱宁河、金刚力士、奇门游侠
+# 解析词数: 69
+# 解析异常: 0
+
+半仙	ban xian	2
+北色疾风	bei se ji feng	5
+不乖	bu guai	7
+苍穹纪年	cang qiong ji nian	38
+尘世	chen shi	37
+重复任务	chong fu ren wu	28
+虫谷历险	chong gu li xian	47
+单纯骗骗	dan chun pian pian	1
+丁签	ding qian	10
+风雷震巽	feng lei zhen xun	11
+风物志	feng wu zhi	14
+风云上师	feng yun shang shi	60
+黑熊	hei xiong	63
+葫芦传奇	hu lu chuan qi	46
+葫芦山	hu lu shan	64
+黄风洞	huang feng dong	48
+黄金海岸	huang jin hai an	43
+皇陵上	huang ling shang	41
+寄居蟹	ji ju xie	61
+甲签	jia qian	9
+金刚力士	jin gang li shi	59
+金石	jin shi	22
+京城	jing cheng	66
+决斗	jue dou	25
+控火法师	kong huo fa shi	54
+空战英豪	kong zhan ying hao	40
+裤匠	ku jiang	19
+盔甲猪	kui jia zhu	62
+六合签	liu he qian	8
+龙宫三太子	long gong san tai zi	42
+龙门水府	long men shui fu	45
+罗刹力士	luo cha li shi	58
+螞蟻骨头	ma yi gu tou	6
+帽匠	mao jiang	18
+木匠	mu jiang	20
+宁海青螯	ning hai qing ao	49
+宁海县	ning hai xian	68
+跑环任务	pao huan ren wu	27
+骑宠	qi chong	51
+奇门术勾陈	qi men shu gou chen	12
+奇门术九星	qi men shu jiu xing	13
+奇门游侠	qi men you xia	57
+钱宁河	qian ning he	65
+人诞	ren dan	31
+上古	shang gu	35
+神念	shen nian	34
+侍宠	shi chong	50
+石塘县	shi tang xian	67
+水手卡尔	shui shou ka er	4
+天君咒符师	tian jun zhou fu shi	52
+铁匠	tie jiang	21
+通天阴谋	tong tian yin mou	44
+温柔的倔强	wen rou de jue jiang	3
+小桑村	xiao sang cun	69
+鞋匠	xie jiang	16
+行凶	xing xiong	24
+寻仙	xun xian	36
+衙门捕快	ya men bu kuai	23
+腰带	yao dai	17
+夜闯宁海	ye chuang ning hai	39
+幽冥咒符师	you ming zhou fu shi	53
+驭剑游侠	yu jian you xia	56
+缘起	yuan qi	33
+掌电法师	zhang dian fa shi	55
+肇始	zhao shi	32
+支线任务	zhi xian ren wu	29
+制药	zhi yao	15
+职业任务	zhi ye ren wu	26
+主线任务	zhu xian ren wu	30

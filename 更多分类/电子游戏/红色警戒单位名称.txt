@@ -1,0 +1,58 @@
+# 词库名称: 红色警戒单位名称
+# 词库分类: 单机
+# 词库描述: 红色警戒部分兵种单位名称
+# 词条样例: 坦克杀手、磁暴步兵、谭雅、天启坦克
+# 解析词数: 51
+# 解析异常: 0
+
+鲍里斯	bao li si	48
+病毒狙击手	bing du ju ji shou	2
+超时空传送	chao shi kong chuan song	15
+超时空军团兵	chao shi kong jun tuan bing	29
+重装大兵	chong zhuang da bing	43
+磁暴步兵	ci bao bu bing	33
+磁暴圈线	ci bao quan xian	22
+磁电坦克	ci dian tan ke	39
+磁能坦克	ci neng tan ke	40
+动员兵	dong yuan bing	45
+多功能步兵车	duo gong neng bu bing che	26
+防空步兵	fang kong bu bing	42
+工程师	gong cheng shi	32
+光凌塔	guang ling ta	21
+光凌坦克	guang ling tan ke	50
+核弹	he dan	16
+黑鹰战机	hei ying zhan ji	36
+灰熊坦克	hui xiong tan ke	46
+机枪碉堡	ji qiang diao bao	23
+基因突变	ji yin tu bian	5
+间谍卫星	jian die wei xing	11
+狙击手	ju ji shou	19
+巨炮	ju pao	18
+科技机场	ke ji ji chang	30
+科技钻油井	ke ji zuan you jing	31
+恐怖分子	kong bu fen zi	41
+恐怖机器人	kong bu ji qi ren	28
+狂风坦克	kuang feng tan ke	7
+狂兽人	kuang shou ren	1
+力量护盾	li liang hu dun	13
+裂缝产生器	lie feng chan sheng qi	12
+美国大兵	mei guo da bing	44
+米格	mi ge	34
+奴隶矿厂	nu li kuang chang	4
+入侵者战机	ru qin zhe zhan ji	35
+哨界炮	shao jie pao	24
+神经突击车	shen jing tu ji che	3
+坦克杀手	tan ke sha shou	38
+谭雅	tan ya	49
+天气控制器	tian qi kong zhi qi	17
+天启坦克	tian qi tan ke	51
+铁幕	tie mu	14
+犀牛坦克	xi niu tan ke	47
+心灵感应器	xin ling gan ying qi	10
+心灵控制器	xin ling kong zhi qi	6
+夜鹰直升机	ye ying zhi sheng ji	27
+尤里	you li	9
+尤里新兵	you li xin bing	8
+战斗碉堡	zhan dou diao bao	20
+战斗要塞	zhan dou yao sai	25
+自爆卡车	zi bao ka che	37

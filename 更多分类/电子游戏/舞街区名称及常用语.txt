@@ -1,0 +1,93 @@
+# 词库名称: 舞街区名称及常用语
+# 词库分类: 网游
+# 词库描述: 初步收录，欢迎使用，会尽快更新 初步将游戏的出现的所有游戏名收录，玩家们的口头禅基本也都收录！ 此词库也可适用于劲舞团！ 谢谢下载！
+# 词条样例: 街舞动作、荒野加油站、理发店、身材火辣、敏捷
+# 解析词数: 86
+# 解析异常: 0
+
+百乐门外	bai le men wai	56
+摆振	bai zhen	62
+便利店	bian li dian	26
+波浪形扭	bo lang xing niu	61
+场景	chang jing	77
+大区	da qu	8
+大商场	da shang chang	27
+道具	dao ju	75
+等级	deng ji	1
+点播舞曲	dian bo wu qu	70
+点数	dian shu	44
+电信	dian xin	7
+东区舞滩	dong qu wu tan	59
+独舞模式	du wu mo shi	22
+对舞模式	dui wu mo shi	21
+发布消息	fa bu xiao xi	69
+发型	fa xing	13
+方向	fang xiang	50
+风车	feng che	66
+服饰	fu shi	76
+功能	gong neng	72
+古船汽笛	gu chuan qi di	41
+蛤蛤	ha ha	65535
+海盗集市	hai dao ji shi	57
+合舞模式	he wu mo shi	20
+忽忽	hu hu	0
+荒野加油站	huang ye jia you zhan	46
+积分	ji fen	43
+机甲太空站	ji jia tai kong zhan	39
+机械舞	ji xie wu	42
+假日海湾	jia ri hai wan	58
+加州海滩	jia zhou hai tan	14
+角度	jiao du	49
+街头文化	jie tou wen hua	79
+街头舞蹈	jie tou wu dao	52
+街舞	jie wu	64
+街舞动作	jie wu dong zuo	80
+绝技	jue ji	67
+绝技的使用	jue ji de shi yong	35
+开放测试	kai fang ce shi	82
+雷鬼音乐	lei gui yin yue	65
+理发店	li fa dian	28
+力量	li liang	4
+聊天	liao tian	23
+另类	ling lei	19
+落日广场	luo ri guang chang	48
+敏捷	min jie	3
+贫民区天台	pin min qu tian tai	38
+气势	qi shi	45
+前卫	qian wei	17
+穷街滑板场	qiong jie hua ban chang	40
+屈伸	qu shen	63
+三围	san wei	32
+身材火辣	shen cai huo la	15
+身高	shen gao	33
+申请闯关	shen qing chuang guan	68
+深渊	shen yuan	60
+生活场景	sheng huo chang jing	31
+首饰	shou shi	10
+属性	shu xing	74
+水草之心	shui cao zhi xin	55
+速度	su du	36
+锁舞	suo wu	53
+唐人街	tang ren jie	54
+特效	te xiao	73
+体力	ti li	5
+涂鸦	tu ya	16
+网通	wang tong	6
+我的家	wo de jia	29
+舞步	wu bu	9
+舞场	wu chang	30
+舞蹈室	wu dao shi	25
+舞街区	wu jie qu	86
+鞋子	xie zi	11
+休闲网游	xiu xian wang you	78
+迅雷舞街区	xun lei wu jie qu	85
+衣服	yi fu	12
+音乐游戏	yin yue you xi	84
+银座	yin zuo	47
+游戏视频	you xi shi pin	81
+游戏蜗牛	you xi wo niu	83
+乐感	yue gan	2
+韵律感	yun lv gan	37
+彰显	zhang xian	71
+姿势	zi shi	51
+自由	zi you	18

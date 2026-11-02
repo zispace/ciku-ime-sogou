@@ -1,0 +1,573 @@
+# 词库名称: 戴森球计划（黑雾版）
+# 词库分类: 策略经营
+# 词库描述: 游戏戴森球计划内大部分名词
+# 词条样例: 黑雾、伊卡洛斯、风力涡轮机、太阳能板、聚变炉
+# 解析词数: 566
+# 解析异常: 0
+
+白矮星	bai ai xing	300
+白糖	bai tang	434
+白爪	bai zhao	505
+摆正视角	bai zheng shi jiao	18
+半导体材料	ban dao ti cai liao	77
+爆破	bao po	317
+爆破单元	bao po dan yuan	334
+爆破伤害	bao po shang hai	132
+爆破武器	bao po wu qi	134
+爆破武器伤害	bao po wu qi shang hai	133
+被动农场	bei dong nong chang	446
+背面结构	bei mian jie gou	237
+编队	bian dui	215
+标记速度	biao ji su du	204
+表面温度	biao mian wen du	258
+冰巨	bing ju	305
+冰巨星	bing ju xing	306
+冰原冻土	bing yuan dong tu	288
+波函数干扰	bo han shu gan rao	69
+玻璃	bo li	402
+采集管	cai ji guan	516
+采矿机	cai kuang ji	504
+采矿设备	cai kuang she bei	197
+残骸存在时间	can hai cun zai shi jian	28
+层级	ceng ji	236
+拆除模式	chai chu mo shi	169
+拆除设施	chai chu she shi	172
+拆分物品	chai fen wu pin	10
+产能	chan neng	121
+超合金	chao he jin	406
+超合金弹箱	chao he jin dan xiang	330
+超级磁场发生器	chao ji ci chang fa sheng qi	59
+超级磁场环	chao ji ci chang huan	376
+超级合金	chao ji he jin	405
+超市	chao shi	116
+潮汐锁定	chao xi suo ding	283
+超音速导弹组	chao yin su dao dan zu	328
+齿轮	chi lun	390
+重整精炼	chong zheng jing lian	395
+重组器	chong zu qi	49
+重组式制造台	chong zu shi zhi zao tai	480
+抽水设备	chou shui she bei	196
+抽水站	chou shui zhan	502
+抽油设备	chou you she bei	195
+处理器	chu li qi	373
+储液罐	chu ye guan	526
+传输效率	chuan shu xiao lv	149
+传送带	chuan song dai	544
+传送带路径	chuan song dai lu jing	15
+创造模式	chuang zao mo shi	168
+垂直发射井	chui zhi fa she jing	470
+垂直建造	chui zhi jian zao	148
+磁场环	ci chang huan	375
+磁化电浆炮	ci hua dian jiang pao	464
+磁石	ci shi	260
+刺笋	ci sun	263
+刺笋结晶	ci sun jie jing	264
+磁铁	ci tie	411
+磁线圈	ci xian quan	410
+磁悬浮	ci xuan fu	62
+打包机	da bao ji	531
+大型采矿机	da xing cai kuang ji	503
+大型储物仓	da xing chu wu cang	527
+戴森壳	dai sen ke	252
+戴森球计划	dai sen qiu ji hua	566
+戴森球应力系数	dai sen qiu ying li xi shu	89
+戴森球组件	dai sen qiu zu jian	368
+戴森云	dai sen yun	253
+单点选择	dan dian xuan ze	176
+单极磁	dan ji ci	261
+单极磁石	dan ji ci shi	262
+弹药仓	dan yao cang	218
+导弹防御塔	dao dan fang yu ta	468
+导弹组	dao dan zu	329
+氘核燃料棒	dao he ran liao bang	353
+等离子萃取精炼	deng li zi cui qu jing lian	65
+等离子胶囊	deng li zi jiao nang	326
+等离子精炼	deng li zi jing lian	424
+等离子炮	deng li zi pao	461
+地基	di ji	319
+地基光标	di ji guang biao	17
+狄拉克逆变机制	di la ke ni bian ji zhi	84
+地面编队	di mian bian dui	214
+地面编队扩容	di mian bian dui kuo rong	125
+地热发电站	di re fa dian zhan	554
+地热开采	di re kai cai	91
+地图标记	di tu biao ji	47
+地中海	di zhong hai	312
+地轴倾角	di zhou qing jiao	246
+电磁轨道弹射器	dian ci gui dao tan she qi	471
+电磁矩阵	dian ci ju zhen	445
+电磁驱动	dian ci qu dong	63
+电磁涡轮	dian ci wo lun	389
+电磁武器	dian ci wu qi	131
+电磁武器效果	dian ci wu qi xiao guo	130
+电磁学	dian ci xue	109
+电动机	dian dong ji	398
+电弧熔炉	dian hu rong lu	492
+电浆激发器	dian jiang ji fa qi	377
+电浆炮	dian jiang pao	462
+电浆炮台	dian jiang pao tai	463
+电力储存	dian li chu cun	198
+电力覆盖区域	dian li fu gai qu yu	22
+电力感应塔	dian li gan ying ta	561
+电力设备	dian li she bei	200
+电力网络	dian li wang luo	229
+电力消耗	dian li xiao hao	416
+电力运输	dian li yun shu	199
+电路板	dian lu ban	388
+动力引擎	dong li yin qing	393
+动能	dong neng	318
+动能伤害	dong neng shang hai	136
+动能武器	dong neng wu qi	137
+动能武器伤害	dong neng wu qi shang hai	135
+对准北极	dui zhun bei ji	19
+多格同类物品	duo ge tong lei wu pin	9
+二级带	er ji dai	539
+二级炉	er ji lu	488
+二级台	er ji tai	482
+二级油	er ji you	413
+二级爪	er ji zhao	510
+发电性能	fa dian xing neng	239
+范围选择	fan wei xuan ze	175
+反物质胶囊	fan wu zhi jiao nang	325
+反物质燃料棒	fan wu zhi ran liao bang	352
+反向自转	fan xiang zi zhuan	284
+放入原料	fang ru yuan liao	38
+防御范围	fang yu fan wei	226
+防御设施	fang yu she shi	186
+防御塔	fang yu ta	187
+非混带	fei hun dai	114
+飞行速度	fei xing su du	207
+分带	fen dai	113
+分拣器	fen jian qi	515
+分流器	fen liu qi	533
+分馏设备	fen liu she bei	190
+分馏塔	fen liu ta	497
+分析面板	fen xi mian ban	231
+分形硅石	fen xing gui shi	268
+风力涡轮机	feng li wo lun ji	558
+风能利用率	feng neng li yong lv	34
+负熵递归	fu shang di gui	67
+负熵奇点	fu shang qi dian	53
+负熵熔炉	fu shang rong lu	487
+改良物流系统	gai liang wu liu xi tong	107
+干旱荒漠	gan han huang mo	291
+干扰胶囊	gan rao jiao nang	323
+干扰塔	gan rao ta	455
+钢材	gang cai	399
+钢材冶炼	gang cai ye lian	101
+高爆炮弹组	gao bao pao dan zu	321
+高纯硅	gao chun gui	408
+高纯硅块	gao chun gui kuai	430
+高分子化工	gao fen zi hua gong	71
+高密度可控湮灭	gao mi du ke kong yan mie	80
+高能石墨	gao neng shi mo	426
+高频激光塔	gao pin ji guang ta	466
+高强度晶体	gao qiang du jing ti	70
+高强度轻质结构	gao qiang du qing zhi jie gou	90
+高强度钛合金	gao qiang du tai he jin	99
+高斯机枪塔	gao si ji qiang ta	469
+高速传送带	gao su chuan song dai	541
+高速分拣器	gao su fen jian qi	512
+高速制造	gao su zhi zao	78
+高效电浆控制	gao xiao dian jiang kong zhi	66
+高效物流系统	gao xiao wu liu xi tong	106
+戈壁	ge bi	294
+攻击无人机	gong ji wu ren ji	344
+光度	guang du	244
+光度系数	guang du xi shu	243
+光能利用率	guang neng li yong lv	33
+光谱类型	guang pu lei xing	259
+光栅	guang shan	265
+光栅石	guang shan shi	266
+光子变频	guang zi bian pin	87
+光子合并器	guang zi he bing qi	365
+轨道	gui dao	251
+轨道半径	gui dao ban jing	249
+轨道采集器	gui dao cai ji qi	518
+轨道倾角	gui dao qing jiao	248
+硅基神经元	gui ji shen jing yuan	52
+硅晶石	gui jing shi	267
+硅块	gui kuai	429
+硅神经	gui shen jing	51
+硅石	gui shi	277
+海洋类型	hai yang lei xing	36
+航路	hang lu	257
+合成面板	he cheng mian ban	477
+合成器	he cheng qi	316
+核心能量	he xin neng liang	211
+核心素	he xin su	48
+黑棒	hei bang	351
+黑洞	hei dong	303
+黑管	hei guan	350
+黑盒	hei he	117
+黑炉	hei lu	486
+黑农	hei nong	447
+黑熔炉	hei rong lu	485
+黑沙	hei sha	178
+黑石盐滩	hei shi yan tan	286
+黑台	hei tai	479
+黑雾	hei wu	565
+黑雾残骸	hei wu can hai	30
+黑雾超合金	hei wu chao he jin	403
+黑雾地面残骸	hei wu di mian can hai	29
+黑雾地面残骸存在时间	hei wu di mian can hai cun zai shi jian	27
+黑雾合金	hei wu he jin	404
+黑雾基站	hei wu ji zhan	457
+黑雾仅供	hei wu jin gong	26
+黑雾矩阵	hei wu ju zhen	54
+黑雾崛起	hei wu jue qi	564
+黑雾农场	hei wu nong chang	448
+黑雾信号塔	hei wu xin hao ta	453
+黑雾研究站	hei wu yan jiu zhan	474
+黑雾引力透镜	hei wu yin li tou jing	360
+黑雾制造台	hei wu zhi zao tai	478
+黑雾中继站	hei wu zhong ji zhan	451
+黑研究站	hei yan jiu zhan	473
+黑中继	hei zhong ji	449
+横躺自转	heng tang zi zhuan	285
+恒星	heng xing	310
+红带	hong dai	543
+红巨星	hong ju xing	301
+红糖	hong tang	442
+红爪	hong zhao	514
+护盾	hu dun	220
+护卫舰	hu wei jian	343
+化工厂	hua gong chang	495
+化工设备	hua gong she bei	189
+还原地形	huan yuan di xing	183
+黄棒	huang bang	347
+黄管	huang guan	348
+黄糖	huang tang	440
+灰烬冻土	hui jin dong tu	289
+混带	hun dai	115
+火箭主题	huo jian zhu ti	238
+火力发电	huo li fa dian	75
+火力发电厂	huo li fa dian chang	557
+火山灰	huo shan hui	293
+机舱	ji cang	217
+机舱容量	ji cang rong liang	160
+基础化工	ji chu hua gong	72
+基础物流系统	ji chu wu liu xi tong	108
+基础制造	ji chu zhi zao	79
+激光塔	ji guang ta	465
+极寒冻土	ji han dong tu	287
+机甲	ji jia	562
+机甲核心	ji jia he xin	162
+机甲警报	ji jia jing bao	25
+机甲炮台	ji jia pao tai	216
+机枪弹箱	ji qiang dan xiang	332
+极速传送带	ji su chuan song dai	538
+极速分拣器	ji su fen jian qi	509
+机体面板	ji ti mian ban	233
+机体信息	ji ti xin xi	222
+机械骨骼	ji xie gu ge	161
+基站	ji zhan	458
+集装分拣改良	ji zhuang fen jian gai liang	147
+集装分拣器	ji zhuang fen jian qi	506
+集装物流系统	ji zhuang wu liu xi tong	102
+加力推进器	jia li tui jin qi	391
+加速	jia su	419
+加速生产	jia su sheng chan	418
+建设无人机	jian she wu ren ji	209
+建造矩阵区域	jian zao ju zhen qu yu	14
+建造模式	jian zao mo shi	171
+建筑警报	jian zhu jing bao	225
+建筑模式	jian zhu mo shi	170
+建筑图标	jian zhu tu biao	224
+节点	jie dian	242
+节点总数	jie dian zong shu	241
+结构矩阵	jie gou ju zhen	441
+结构强化	jie gou qiang hua	123
+接收器	jie shou qi	547
+接收站	jie shou zhan	548
+金伯利	jin bo li	269
+金伯利矿石	jin bo li kuang shi	270
+近程电浆塔	jin cheng dian jiang ta	460
+金刚石	jin gang shi	401
+经度镜像	jing du jing xiang	5
+经度锁定	jing du suo ding	7
+晶格硅	jing ge gui	409
+精炼设备	jing lian she bei	191
+晶石爆破单元	jing shi bao po dan yuan	333
+晶石炮弹组	jing shi pao dan zu	320
+晶体冶炼	jing ti ye lian	92
+镜头对准北极	jing tou dui zhun bei ji	20
+精准无人机	jing zhun wu ren ji	345
+聚爆加农炮	ju bao jia nong pao	467
+聚变发电	ju bian fa dian	551
+聚变炉	ju bian lu	552
+矩阵研究站	ju zhen yan jiu zhan	476
+卡晶	ka jing	386
+卡西米尔晶体	ka xi mi er jing ti	387
+可控湮灭反应	ke kong yan mie fan ying	82
+可燃冰	ke ran bing	272
+科研设备	ke yan she bei	185
+壳组件	ke zu jian	367
+空间翘曲器	kong jian qiao qu qi	339
+框架材料	kuang jia cai liao	369
+矿脉分析	kuang mai fen xi	228
+矿物还原	kuang wu huan yuan	182
+矿物利用	kuang wu li yong	142
+矿物掩埋	kuang wu yan mai	181
+垃圾块	la ji kuai	254
+蓝带	lan dai	537
+蓝巨星	lan ju xing	302
+蓝糖	lan tang	444
+蓝图	lan tu	203
+蓝图规划	lan tu gui hua	201
+蓝图库	lan tu ku	202
+蓝图字符串	lan tu zi fu chuan	111
+蓝爪	lan zhao	508
+棱镜	leng jing	396
+粒子磁力阱	li zi ci li jing	61
+粒子对撞机	li zi dui zhuang ji	188
+粒子宽带	li zi kuan dai	374
+粒子容器	li zi rong qi	384
+连锁选择	lian suo xuan ze	174
+炼油厂	lian you chang	498
+量化计算器	liang hua ji suan qi	2
+量子板	liang zi ban	362
+量子打印	liang zi da yin	83
+量子化工厂	liang zi hua gong chang	494
+量子芯片	liang zi xin pian	363
+流速监测器	liu su jian ce qi	530
+硫酸	liu suan	371
+绿带	lv dai	540
+绿糖	lv tang	436
+绿爪	lv zhao	511
+煤矿	mei kuang	274
+密铺	mi pu	112
+母星	mu xing	313
+拿起物品	na qi wu pin	11
+耐久度	nai jiu du	221
+内物流塔	nei wu liu ta	522
+能量储存	neng liang chu cun	96
+能量盾	neng liang dun	212
+能量护盾	neng liang hu dun	153
+能量回路	neng liang hui lu	156
+能量胶囊	neng liang jiao nang	324
+能量矩阵	neng liang ju zhen	443
+能量伤害	neng liang shang hai	138
+能量枢纽	neng liang shu niu	550
+能量碎片	neng liang sui pian	55
+能量武器	neng liang wu qi	139
+能量武器伤害	neng liang wu qi shang hai	140
+农场基站	nong chang ji zhan	456
+潘多拉沼泽	pan duo la zhao ze	299
+配送范围	pei song fan wei	146
+配送物流	pei song wu liu	46
+配送物流系统	pei song wu liu xi tong	103
+配送运输机	pei song yun shu ji	380
+喷涂	pen tu	118
+喷涂机	pen tu ji	529
+批量建造	pi liang jian zao	157
+贫瘠荒漠	pin ji huang mo	292
+瓶颈	ping jing	119
+铺设地基	pu she di ji	180
+气采	qi cai	517
+气巨	qi ju	307
+气态行星	qi tai xing xing	308
+气态行星开采	qi tai xing xing kai cai	98
+奇物	qi wu	340
+奇异物质	qi yi wu zhi	341
+奇异湮灭燃料棒	qi yi yan mie ran liao bang	349
+翘曲器	qiao qu qi	338
+氢棒	qing bang	354
+轻氢	qing qing	271
+请求功率	qing qiu gong lv	240
+倾斜传送带	qing xie chuan song dai	16
+球壳等级	qiu ke deng ji	250
+取出产物	qu chu chan wu	37
+驱动引擎	qu dong yin qing	154
+曲翘	qu qiao	337
+驱逐舰	qu zhu jian	342
+全球锅	quan qiu guo	110
+全息信标	quan xi xin biao	472
+缺少原材料	que shao yuan cai liao	39
+燃料总能量	ran liao zong neng liang	210
+燃烧单元	ran shao dan yuan	335
+燃烧室	ran shao shi	219
+热带草原	re dai cao yuan	298
+任务点数	ren wu dian shu	206
+人造恒星	ren zao heng xing	546
+人造太阳	ren zao tai yang	545
+熔岩	rong yan	295
+三级带	san ji dai	536
+三级台	san ji tai	481
+三级油	san ji you	412
+三级爪	san ji zhao	507
+沙土	sha tu	179
+上帝视角	shang di shi jiao	166
+射线传输效率	she xian chuan shu xiao lv	150
+射线接收站	she xian jie shou zhan	549
+射线裂解	she xian lie jie	400
+神油	shen you	415
+生产加速	sheng chan jia su	417
+生产设备	sheng chan she bei	193
+升级设施	sheng ji she shi	177
+升降级切换	sheng jiang ji qie huan	173
+升交点经度	sheng jiao dian jing du	245
+剩余储量	sheng yu chu liang	280
+石材	shi cai	427
+适建区域	shi jian qu yu	35
+石矿	shi kuang	275
+石墨	shi mo	425
+石墨烯	shi mo xi	423
+手动合成	shou dong he cheng	42
+手动研究	shou dong yan jiu	314
+输出端	shu chu duan	40
+输入端	shu ru duan	41
+数字模拟计算	shu zi mo ni ji suan	76
+水世界	shui shi jie	296
+四分	si fen	534
+四向分流器	si xiang fen liu qi	535
+塑料	su liao	422
+钛合金	tai he jin	407
+钛化玻璃	tai hua bo li	397
+钛化弹箱	tai hua dan xiang	331
+钛晶石	tai jing shi	394
+太空编队	tai kong bian dui	213
+太空编队扩容	tai kong bian dui kuo rong	124
+太空导航	tai kong dao hang	227
+钛块	tai kuai	428
+钛矿冶炼	tai kuang ye lian	100
+钛石	tai shi	276
+太阳帆	tai yang fan	370
+太阳帆轨道系统	tai yang fan gui dao xi tong	86
+太阳帆寿命	tai yang fan shou ming	152
+太阳能板	tai yang neng ban	556
+太阳能手机	tai yang neng shou ji	88
+碳管	tan guan	381
+碳纳米管	tan na mi guan	382
+铁块	tie kuai	432
+铁矿	tie kuang	279
+铜块	tong kuai	431
+铜矿	tong kuang	278
+通量	tong liang	120
+通讯控制	tong xun kong zhi	159
+推进器	tui jin qi	392
+外物流塔	wai wu liu ta	519
+纬度镜像	wei du jing xiang	4
+纬度锁定	wei du suo ding	6
+微晶元件	wei jing yuan jian	364
+位面过滤器	wei mian guo lv qi	358
+位面熔炉	wei mian rong lu	489
+位面冶金	wei mian ye jin	68
+卫星	wei xing	311
+微型核聚变发电	wei xing he ju bian fa dian	74
+微型聚变发电站	wei xing ju bian fa dian zhan	553
+微型粒子对撞机	wei xing li zi dui zhuang ji	493
+卫星配电系统	wei xing pei dian xi tong	58
+卫星配电站	wei xing pei dian zhan	559
+物流配送器	wu liu pei song qi	525
+物流运输	wu liu yun shu	194
+物流运输机	wu liu yun shu ji	379
+物品过滤	wu pin guo lv	8
+物品清单	wu pin qing dan	315
+武器系统	wu qi xi tong	57
+武器音效	wu qi yin xiao	24
+无人机数量	wu ren ji shu liang	208
+无人机引擎	wu ren ji yin qing	155
+无线输电塔	wu xian shu dian ta	560
+物质重组	wu zhi chong zu	81
+物质重组器	wu zhi chong zu qi	50
+吸附建筑	xi fu jian zhu	13
+吸附鼠标指针	xi fu shu biao zhi zhen	12
+吸附速度	xi fu su du	151
+详情显示	xiang qing xian shi	230
+小型储物仓	xiao xing chu wu cang	528
+小型运载火箭	xiao xing yun zai huo jian	366
+信号塔	xin hao ta	454
+信息矩阵	xin xi ju zhen	439
+猩红冰湖	xing hong bing hu	290
+星际电力运输	xing ji dian li yun shu	95
+星际塔	xing ji ta	520
+星际物流	xing ji wu liu	44
+星际物流系统	xing ji wu liu xi tong	104
+星际物流运输机	xing ji wu liu yun shu ji	378
+星际物流运输站	xing ji wu liu yun shu zhan	521
+星球描述	xing qiu miao shu	256
+星图	xing tu	165
+星图监视器	xing tu jian shi qi	255
+星系	xing xi	309
+行星电离层利用	xing xing dian li ceng li yong	85
+行星防御系统	xing xing fang yu xi tong	56
+行星护盾	xing xing hu dun	122
+行星护盾发生器	xing xing hu dun fa sheng qi	452
+行星内物流	xing xing nei wu liu	45
+行星内物流运输站	xing xing nei wu liu yun shu zhan	524
+行星塔	xing xing ta	523
+行星物流系统	xing xing wu liu xi tong	105
+行星系总储量	xing xing xi zong chu liang	281
+行星云层	xing xing yun ceng	32
+蓄电器	xu dian qi	555
+亚微量子纠缠	ya wei liang zi jiu chan	64
+压制胶囊	ya zhi jiao nang	322
+研究队列	yan jiu dui lie	1
+研究速度	yan jiu su du	141
+湮灭球	yan mie qiu	356
+湮灭约束球	yan mie yue shu qiu	357
+冶炼炉	ye lian lu	491
+冶炼设备	ye lian she bei	192
+冶炼提存	ye lian ti cun	93
+液氢燃料棒	ye qing ran liao bang	355
+液体储存封装	ye ti chu cun feng zhuang	73
+仪表盘	yi biao pan	234
+一级带	yi ji dai	542
+一级炉	yi ji lu	490
+一级台	yi ji tai	483
+一级油	yi ji you	414
+一级爪	yi ji zhao	513
+伊卡洛斯	yi ka luo si	563
+移山填海工程	yi shan tian hai gong cheng	97
+银河系	yin he xi	164
+引力波折射	yin li bo zhe she	60
+引力导弹组	yin li dao dan zu	327
+引力矩阵	yin li ju zhen	437
+引力透镜	yin li tou jing	361
+樱林海	ying lin hai	297
+永昼永夜	yong zhou yong ye	282
+有机晶体	you ji jing ti	385
+油井	you jing	500
+宇宙矩阵	yu zhou ju zhen	435
+宇宙探索	yu zhou tan suo	163
+宇宙糖	yu zhou tang	433
+元数据	yuan shu ju	21
+原型机	yuan xing ji	346
+原油	yuan you	273
+原油萃取站	yuan you cui qu zhan	501
+原油精炼厂	yuan you jing lian chang	499
+运输船引擎	yun shu chuan yin qing	145
+运输机扩容	yun shu ji kuo rong	143
+运输站集装物流	yun shu zhan ji zhuang wu liu	144
+云雾粒子	yun wu li zi	31
+增产	zeng chan	420
+增产剂	zeng chan ji	421
+战场分析基站	zhan chang fen xi ji zhan	459
+战斗模式	zhan dou mo shi	167
+战斗情景音乐	zhan dou qing jing yin yue	23
+战斗无人机	zhan dou wu ren ji	127
+战斗无人机耐久	zhan dou wu ren ji nai jiu	126
+战斗无人机伤害	zhan dou wu ren ji shang hai	129
+战斗无人机射速	zhan dou wu ren ji she su	128
+质能储存	zhi neng chu cun	336
+指示灯光	zhi shi deng guang	223
+制造队列	zhi zao dui lie	43
+制造面板	zhi zao mian ban	232
+制造台	zhi zao tai	484
+中继	zhong ji	450
+重氢	zhong qing	372
+重氢分馏	zhong qing fen liu	383
+中子星	zhong zi xing	304
+转转乐	zhuan zhuan le	496
+装饰	zhuang shi	184
+自动标记重建	zi dong biao ji chong jian	158
+自动重建	zi dong chong jian	205
+自动化冶金	zi dong hua ye jin	94
+自动集装机	zi dong ji zhuang ji	532
+自动巡航	zi dong xun hang	3
+紫糖	zi tang	438
+自演化研究站	zi yan hua yan jiu zhan	475
+自转周期	zi zhuan zhou qi	247
+总控面板	zong kong mian ban	235
+组件	zu jian	359

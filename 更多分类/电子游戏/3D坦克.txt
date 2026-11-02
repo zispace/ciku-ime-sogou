@@ -1,0 +1,75 @@
+# 词库名称: 3D坦克
+# 词库分类: 射击游戏
+# 词库描述: 包含此游戏里的一些地盘、装备等
+# 词条样例: 离子、小象、拔旗、金水晶、猎人中甲
+# 解析词数: 68
+# 解析异常: 0
+
+爱丁堡	ai ding bao	17
+拔旗	ba qi	58
+冰风暴	bing feng bao	48
+创房	chuang fang	36
+磁力	ci li	54
+磁力炮	ci li pao	53
+大象	da xiang	62
+动感区域	dong gan qu yu	9
+独裁	du cai	23
+独裁者	du cai zhe	35
+渡桥之战	du qiao zhi zhan	12
+夺金	duo jin	26
+夺旗	duo qi	57
+疯狂思维空间	feng kuang si wei kong jian	16
+蜂王	feng wang	67
+古墓废墟	gu mu fei xu	8
+轰天	hong tian	43
+轰天炮	hong tian pao	42
+黄蜂轻甲	huang feng qing jia	66
+火龙	huo long	47
+火龙珠	huo long zhu	46
+火焰	huo yan	22
+火焰炮	huo yan pao	49
+激光	ji guang	21
+激光炮	ji guang pao	52
+金水晶	jin shui jing	55
+金水晶即将掉落	jin shui jing ji jiang diao luo	37
+开道具	kai dao ju	28
+科隆	ke long	15
+孔贝	kong bei	3
+雷暴	lei bao	45
+雷暴炮	lei bao pao	44
+镭射	lei she	41
+镭射炮	lei she pao	40
+离子	li zi	51
+离子炮	li zi pao	50
+链甲	lian jia	2
+炼油厂保卫战	lian you chang bao wei zhan	19
+辽源	liao yuan	14
+猎人	lie ren	60
+猎人中甲	lie ren zhong jia	59
+馒头饭	man tou fan	1
+猛犸	meng ma	20
+猛犸象	meng ma xiang	61
+欧洲村庄	ou zhou cun zhuang	18
+山城大战	shan cheng da zhan	11
+圣地之战	sheng di zhi zhan	6
+失落神庙	shi luo shen miao	4
+守旗	shou qi	56
+双倍防御	shuang bei fang yu	29
+双倍护甲	shuang bei hu jia	30
+双倍伤害	shuang bei shang hai	33
+双倍速度	shuang bei su du	31
+双伤	shuang shang	32
+泰坦	tai tan	64
+泰坦重甲	tai tan zhong jia	65
+坦克周报	tan ke zhou bao	24
+天空管道	tian kong guan dao	5
+围城大战	wei cheng da zhan	7
+维京	wei jing	68
+小象	xiao xiang	63
+徐斌	xu bin	34
+亚历山大罗夫斯克	ya li shan da luo fu si ke	10
+遗弃工厂	yi qi gong chang	13
+战场大厅	zhan chang da ting	38
+站点	zhan dian	27
+周报	zhou bao	25
+装备商店	zhuang bei shang dian	39

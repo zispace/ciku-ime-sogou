@@ -1,0 +1,70 @@
+# 词库名称: 跑跑卡丁车 道具用
+# 词库分类: 网游
+# 词库描述: 跑跑卡丁车词库
+# 词条样例: 香蕉皮、天使、放魔鬼、飞碟、小乖
+# 解析词数: 63
+# 解析异常: 0
+
+板车	ban che	49
+宝宝	bao bao	48
+爆裂	bao lie	27
+敞篷	chang peng	31
+车队	che dui	20
+宠防	chong fang	6
+宠物	chong wu	63
+穿水	chuan shui	1
+穿自爆	chuan zi bao	2
+葱头	cong tou	38
+挡道	dang dao	58
+放飞碟	fang fei die	52
+放魔鬼	fang mo gui	54
+放天使	fang tian shi	55
+飞碟	fei die	53
+更名卡	geng ming ka	12
+工程	gong cheng	28
+工头	gong tou	37
+狗狗	gou gou	10
+关羽	guan yu	36
+海盗	hai dao	44
+捍卫者	han wei zhe	23
+合金	he jin	32
+黑妞	hei niu	46
+换位	huan wei	19
+疾风	ji feng	22
+驾照	jia zhao	11
+尖峰	jian feng	30
+奖励	jiang li	16
+解飞碟	jie fei die	51
+卡帕	ka pa	43
+卡水	ka shui	5
+卡自爆	ka zi bao	4
+蓝蓝	lan lan	41
+老头	lao tou	42
+马拉松	ma la song	25
+马桶	ma tong	29
+猫猫	mao mao	7
+棉花糖	mian hua tang	21
+魔鬼	mo gui	56
+胖墩	pang dun	39
+喷漆	pen qi	13
+皮蛋	pi dan	45
+奇奇	qi qi	40
+气球	qi qiu	60
+属性卡	shu xing ka	14
+水泡	shui pao	50
+天使	tian shi	57
+头饰	tou shi	18
+舞狮	wu shi	34
+下宠	xia chong	62
+下光	xia guang	15
+下气球	xia qi qiu	61
+香蕉皮	xiang jiao pi	59
+小乖	xiao guai	47
+小强	xiao qiang	35
+熊猫	xiong mao	33
+熊熊	xiong xiong	8
+雪橇	xue qiao	26
+眼镜	yan jing	17
+猪车	zhu che	24
+猪猪	zhu zhu	9
+自爆	zi bao	3

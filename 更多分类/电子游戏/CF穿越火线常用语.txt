@@ -1,0 +1,80 @@
+# 词库名称: CF穿越火线常用语
+# 词库分类: 射击游戏
+# 词库描述: 我相信以后的CF玩家不会因为给队友发短消息而被爆头！
+# 词条样例: 让开、保护我、防弹衣、爆他头、射死他、喷泉狗
+# 解析词数: 73
+# 解析异常: 0
+
+拜拜	bai bai	3
+保护我	bao hu wo	67
+爆他头	bao ta tou	64
+别出去	bie chu qu	69
+别感染我	bie gan ran wo	55
+不放弃	bu fang qi	33
+插旗子	cha qi zi	22
+拆了他	chai le ta	30
+踹他	chuai ta	60
+挡着	dang zhe	68
+敌人死定了	di ren si ding le	1
+敌人正在接近	di ren zheng zai jie jin	17
+堵着	du zhe	70
+躲起来	duo qi lai	18
+发奋图强	fa fen tu qiang	32
+发现敌人	fa xian di ren	35
+发现炸弹	fa xian zha dan	31
+防弹衣	fang dan yi	65
+防守营地	fang shou ying di	24
+疯宝	feng bao	28
+复活币	fu huo bi	8
+高爆	gao bao	19
+跟我来	gen wo lai	54
+好爽啊	hao shuang a	62
+换弹夹	huan dan jia	43
+换枪	huan qiang	71
+换英雄	huan ying xiong	37
+基地	ji di	49
+集合	ji he	50
+卡爸哥	ka ba ge	56
+可恶的敌人	ke wu de di ren	6
+快冲	kuai chong	15
+快点埋伏	kuai dian mai fu	11
+快没血了	kuai mei xue le	9
+快扔雷	kuai reng lei	52
+来了	lai le	16
+灵魂忍者	ling hun ren zhe	25
+绿巨人	lv ju ren	27
+迷雾	mi wu	20
+灭了他们	mie le ta men	42
+喷泉狗	pen quan gou	59
+抢武器	qiang wu qi	7
+请求支援	qing qiu zhi yuan	34
+求虐	qiu nue	41
+让开	rang kai	73
+扔闪光	reng shan guang	51
+杀啊	sha a	13
+沙鹰	sha ying	48
+射死他	she si ta	63
+谁开挂了	shui kai gua le	45
+谁有狙击枪	shui you ju ji qiang	38
+踏空	ta kong	58
+踏空跳	ta kong tiao	57
+太卡了	tai ka le	46
+替死鬼	ti si gui	39
+踢他	ti ta	61
+玩不了了	wan bu liao le	47
+我给你回血	wo gei ni hui xue	23
+我退了	wo tui le	4
+我下了	wo xia le	5
+我正在回血	wo zheng zai hui xue	14
+小心敌人	xiao xin di ren	10
+小心闪光	xiao xin shan guang	21
+小心手雷	xiao xin shou lei	53
+小心炸弹	xiao xin zha dan	44
+掩护我	yan hu wo	66
+妖姬	yao ji	26
+已经埋伏好了	yi jing mai fu hao le	12
+咱死定了	zan si ding le	2
+怎么	zen me	72
+找虐是吧	zhao nue shi ba	40
+终结者	zhong jie zhe	29
+子弹	zi dan	36

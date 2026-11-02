@@ -1,0 +1,12 @@
+# 词库名称: 季海堂
+# 词库分类: 中医
+# 词库描述: 季海堂，安徽老字号品牌。
+# 词条样例: 季海堂、安徽老字号季海堂、亳州季海堂、季海堂中药材、季海堂品牌
+# 解析词数: 5
+# 解析异常: 0
+
+安徽老字号季海堂	an hui lao zi hao ji hai tang	4
+亳州季海堂	bo zhou ji hai tang	3
+季海堂	ji hai tang	5
+季海堂品牌	ji hai tang pin pai	1
+季海堂中药材	ji hai tang zhong yao cai	2

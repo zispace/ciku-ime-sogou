@@ -1,0 +1,27 @@
+# 词库名称: 医院彩超
+# 词库分类: 超声医学
+# 词库描述: 彩超术语
+# 词条样例: 边界清楚、胆囊缺如已切除、肝囊肿、肝多发囊肿、环状低回声、较大约cm
+# 解析词数: 20
+# 解析异常: 0
+
+边界清楚	bian jie qing chu	20
+胆结石	dan jie shi	19
+胆囊切除术	dan nang qie chu shu	18
+胆囊缺如已切除	dan nang que ru yi qie chu	17
+低弱回声结节	di ruo hui sheng jie jie	16
+分布欠均匀	fen bu qian jun yun	15
+肝多发囊肿	gan duo fa nang zhong	13
+肝囊肿	gan nang zhong	14
+肝内钙化灶	gan nei gai hua zao	12
+宫内膜呈线状	gong nei mo cheng xian zhuang	11
+环状低回声	huan zhuang di hui sheng	10
+考虑错构瘤	kao lv cuo gou liu	9
+淋巴结回声	lin ba jie hui sheng	7
+轮廓清晰	lun kuo qing xi	8
+弥漫性改变	mi man xing gai bian	6
+囊性回声结节	nang xing hui sheng jie jie	5
+尿盐结晶及结石	niao yan jie jing ji jie shi	4
+实质部稍强回声结节	shi zhi bu shao qiang hui sheng jie jie	1
+实质回声粗糙	shi zhi hui sheng cu cao	3
+实质回声细密增强	shi zhi hui sheng xi mi zeng qiang	2

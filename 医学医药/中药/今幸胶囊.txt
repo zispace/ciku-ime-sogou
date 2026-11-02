@@ -1,0 +1,11 @@
+# 词库名称: 今幸胶囊
+# 词库分类: 中药
+# 词库描述: 今幸胶囊
+# 词条样例: 今幸胶囊、护命素、人参皂苷Rh、曹荣占、夏天的避雷针
+# 解析词数: 4
+# 解析异常: 0
+
+曹荣占	cao rong zhan	2
+护命素	hu ming su	3
+今幸胶囊	jin xing jiao nang	4
+夏天的避雷针	xia tian de bi lei zhen	1

@@ -1,0 +1,280 @@
+# 词库名称: 精神病学名词
+# 词库分类: 其它
+# 词库描述: 来自人卫9版附录
+# 词条样例: 伴侣疗法、本体幻觉、边缘型模式、边缘型人格障碍、不协调性精神运动性兴奋、产后精神病
+# 解析词数: 273
+# 解析异常: 0
+
+阿尔茨海默病	a er ci hai mo bing	272
+爱丁堡产后抑郁量表	ai ding bao chan hou yi yu liang biao	271
+拔毛症	ba mao zheng	270
+伴侣疗法	ban lv liao fa	269
+暴食障碍	bao shi zhang ai	268
+被害妄想	bei hai wang xiang	266
+背外侧前额叶皮质	bei wai ce qian e ye pi zhi	267
+本体幻觉	ben ti huan jue	265
+边缘型模式	bian yuan xing mo shi	264
+边缘型人格障碍	bian yuan xing ren ge zhang ai	263
+辩证行为疗法	bian zheng xing wei liao fa	262
+表演型人格障碍	biao yan xing ren ge zhang ai	261
+病理性赘述	bing li xing zhui shu	260
+部分分离性身份障碍	bu fen fen li xing shen fen zhang ai	258
+不协调性精神运动性兴奋	bu xie tiao xing jing shen yun dong xing xing fen	259
+产后精神病	chan hou jing shen bing	257
+产后抑郁障碍	chan hou yi yu zhang ai	256
+产前抑郁障碍	chan qian yi yu zhang ai	255
+场所恐惧症	chang suo kong ju zheng	254
+超价观念	chao jia guan nian	253
+痴呆	chi dai	252
+冲动控制障碍	chong dong kong zhi zhang ai	251
+重复经颅磁刺激	chong fu jing lu ci ci ji	250
+抽动障碍	chou dong zhang ai	249
+出神障碍	chu shen zhang ai	248
+创伤后应激障碍	chuang shang hou ying ji zhang ai	247
+错构	cuo gou	246
+错觉	cuo jue	245
+电抽搐治疗	dian chou chu zhi liao	244
+定向力障碍	ding xiang li zhang ai	243
+对立违抗障碍	dui li wei kang zhang ai	242
+多次睡眠潜伏期试验	duo ci shui mian qian fu qi shi yan	241
+额颞叶痴呆	e nie ye chi dai	240
+发育性学习障碍	fa yu xing xue xi zhang ai	239
+发育性言语或语言障碍	fa yu xing yan yu huo yu yan zhang ai	238
+发育性运动协调障碍	fa yu xing yun dong xie tiao zhang ai	237
+反刍反流障碍	fan chu fan liu zhang ai	236
+反社会型人格障碍	fan she hui xing ren ge zhang ai	235
+反射性幻觉	fan she xing huan jue	234
+反应性依恋障碍	fan ying xing yi lian zhang ai	233
+肥胖低通气综合征	fei pang di tong qi zong he zheng	230
+非系统性妄想	fei xi tong xing wang xiang	232
+非血统妄想	fei xue tong wang xiang	231
+分离	fen li	229
+分离性身份障碍	fen li xing shen fen zhang ai	228
+分离性神经症状障碍	fen li xing shen jing zheng zhuang zhang ai	227
+分离性遗忘症	fen li xing yi wang zheng	226
+分离性障碍	fen li xing zhang ai	225
+分裂型人格障碍	fen lie xing ren ge zhang ai	224
+复合性创伤后应激障碍	fu he xing chuang shang hou ying ji zhang ai	221
+附体出神障碍	fu ti chu shen zhang ai	222
+负性情感	fu xing qing gan	223
+感觉	gan jue	220
+感觉过敏	gan jue guo min	219
+感觉减退	gan jue jian tui	218
+感知综合障碍	gan zhi zong he zhang ai	217
+刚塞综合征	gang sai zong he zheng	216
+个性	ge xing	215
+共病	gong bing	211
+攻击行为	gong ji xing wei	212
+功能性幻觉	gong neng xing huan jue	214
+功能性近红外光谱技术	gong neng xing jin hong wai guang pu ji shu	213
+孤独症谱系障碍	gu du zheng pu xi zhang ai	210
+关键事件应激报告法	guan jian shi jian ying ji bao gao fa	209
+关系妄想	guan xi wang xiang	208
+广泛性焦虑障碍	guang fan xing jiao lv zhang ai	207
+广泛性焦虑障碍量表	guang fan xing jiao lv zhang ai liang biao	206
+汉密尔顿焦虑量表	han mi er dun jiao lv liang biao	205
+汉密尔顿抑郁量表	han mi er dun yi yu liang biao	204
+幻触	huan chu	202
+幻觉	huan jue	201
+幻觉妄想综合征	huan jue wang xiang zong he zheng	200
+幻视	huan shi	199
+幻听	huan ting	198
+幻味	huan wei	197
+环性心境	huan xing xin jing	203
+幻嗅	huan xiu	196
+患者健康问卷抑郁自评量表	huan zhe jian kang wen juan yi yu zi ping liang biao	195
+回避限制性摄食障碍	hui bi xian zhi xing she shi zhang ai	194
+回避型人格障碍	hui bi xing ren ge zhang ai	193
+昏迷	hun mi	192
+昏睡	hun shui	191
+混浊	hun zhuo	190
+嫉妒妄想	ji du wang xiang	188
+继发性妄想	ji fa xing wang xiang	185
+记忆减退	ji yi jian tui	187
+记忆增强	ji yi zeng qiang	186
+急诊精神病学	ji zhen jing shen bing xue	189
+假性幻觉	jia xing huan jue	184
+缄默症	jian mo zheng	183
+间歇性暴怒障碍	jian xie xing bao nu zhang ai	181
+简易智力状态检查量表	jian yi zhi li zhuang tai jian cha liang biao	182
+焦虑	jiao lv	180
+焦虑障碍	jiao lv zhang ai	179
+接纳与承诺疗法	jie na yu cheng nuo liao fa	178
+界限性遗忘	jie xian xing yi wang	177
+进食障碍	jin shi zhang ai	175
+进行性遗忘	jin xing xing yi wang	174
+紧张综合征	jin zhang zong he zheng	176
+惊恐障碍	jing kong zhang ai	173
+精神病理学	jing shen bing li xue	172
+精神病学	jing shen bing xue	171
+精神科急诊	jing shen ke ji zhen	170
+精神运动性兴奋	jing shen yun dong xing xing fen	169
+精神运动性抑制	jing shen yun dong xing yi zhi	168
+精神障碍	jing shen zhang ai	167
+刻板动作	ke ban dong zuo	166
+恐惧	kong ju	165
+夸大妄想	kua da wang xiang	164
+蜡样屈曲	la yang qu qu	163
+路易体痴呆	lu yi ti chi dai	162
+逻辑倒错性思维	luo ji dao cuo xing si wei	161
+矛盾意向	mao dun yi xiang	160
+朦胧状态	meng long zhuang tai	159
+梦魇	meng yan	158
+梦样状态	meng yang zhuang tai	157
+明亮光治疗	ming liang guang zhi liao	156
+明尼苏达多相人格问卷	ming ni su da duo xiang ren ge wen juan	155
+模仿动作	mo fang dong zuo	154
+木僵	mu jiang	153
+内感性不适	nei gan xing bu shi	152
+内心被揭露感	nei xin bei jie lu gan	151
+逆行性遗忘	ni xing xing yi wang	150
+哌甲酯	pai jia zhi	148
+排泄障碍	pai xie zhang ai	149
+皮肤搔抓症	pi fu sao zhua zheng	147
+偏执型人格障碍	pian zhi xing ren ge zhang ai	146
+品行障碍	pin xing zhang ai	145
+破坏性行为或去社会障碍	po huai xing xing wei huo qu she hui zhang ai	144
+气道正压通气	qi dao zheng ya tong qi	143
+潜在创伤性事件	qian zai chuang shang xing shi jian	142
+强迫	qiang po	140
+强迫动作	qiang po dong zuo	139
+强迫思维	qiang po si wei	138
+强迫型人格障碍	qiang po xing ren ge zhang ai	136
+强迫行为	qiang po xing wei	137
+强迫性性行为障碍	qiang po xing xing xing wei zhang ai	135
+强迫症	qiang po zheng	134
+强迫症及相关障碍	qiang po zheng ji xiang guan zhang ai	133
+强制性思维	qiang zhi xing si wei	141
+轻度神经认知障碍	qing du shen jing ren zhi zhang ai	132
+情感淡漠	qing gan dan mo	130
+情感倒错	qing gan dao cuo	129
+情感低落	qing gan di luo	128
+情感高涨	qing gan gao zhang	127
+情感矛盾	qing gan mao dun	126
+情绪不稳	qing xu bu wen	125
+轻躁狂	qing zao kuang	131
+去社会	qu she hui	123
+去社会品行障碍	qu she hui pin xing zhang ai	122
+躯体变形障碍	qu ti bian xing zhang ai	124
+人格	ren ge	121
+人格解体现实解体障碍	ren ge jie ti xian shi jie ti zhang ai	120
+人格困难	ren ge kun nan	119
+人格特质	ren ge te zhi	118
+人格特质范畴	ren ge te zhi fan chou	117
+人格障碍	ren ge zhang ai	116
+人际心理疗法	ren ji xin li liao fa	115
+认知行为疗法	ren zhi xing wei liao fa	114
+入睡前幻觉	ru shui qian huan jue	113
+社交焦虑障碍	she jiao jiao lv zhang ai	112
+神经发育理论	shen jing fa yu li lun	110
+神经发育障碍	shen jing fa yu zhang ai	109
+神经认知障碍	shen jing ren zhi zhang ai	108
+神经性贪食	shen jing xing tan shi	107
+神经性厌食	shen jing xing yan shi	106
+神经性厌食伴危险低体重	shen jing xing yan shi ban wei xian di ti zhong	105
+神经性厌食伴显著低体重	shen jing xing yan shi ban xian zhu di ti zhong	104
+神经性厌食恢复期伴正常体重	shen jing xing yan shi hui fu qi ban zheng chang ti zhong	103
+身体完整性烦恼	shen ti wan zheng xing fan nao	111
+失眠障碍	shi mian zhang ai	102
+嗜睡	shi shui	99
+嗜睡障碍	shi shui zhang ai	98
+视物变形症	shi wu bian xing zheng	101
+适应障碍	shi ying zhang ai	100
+双相障碍	shuang xiang zhang ai	97
+睡眠觉醒昼夜节律障碍	shui mian jue xing zhou ye jie lv zhang ai	96
+睡眠相关呼吸障碍	shui mian xiang guan hu xi zhang ai	95
+顺行性遗忘	shun xing xing yi wang	94
+思维被夺	si wei bei duo	93
+思维奔逸	si wei ben yi	92
+思维不连贯	si wei bu lian guan	91
+思维插入	si wei cha ru	90
+思维迟缓	si wei chi huan	89
+思维化声	si wei hua sheng	88
+思维贫乏	si wei pin fa	87
+思维破裂	si wei po lie	86
+思维散漫	si wei san man	85
+思维中断	si wei zhong duan	84
+童样痴呆	tong yang chi dai	83
+偷窃狂	tou qie kuang	82
+突出的人格特质或模式	tu chu de ren ge te zhi huo mo shi	81
+囤积障碍	tun ji zhang ai	80
+托莫西汀	tuo mo xi ting	79
+脱抑制	tuo yi zhi	78
+脱抑制性社会参与障碍	tuo yi zhi xing she hui can yu zhang ai	77
+违拗症	wei ao zheng	73
+围产期创伤后应激障碍	wei chan qi chuang shang hou ying ji zhang ai	72
+围产期广泛性焦虑障碍	wei chan qi guang fan xing jiao lv zhang ai	71
+围产期疾病焦虑障碍	wei chan qi ji bing jiao lv zhang ai	70
+围产期焦虑障碍	wei chan qi jiao lv zhang ai	69
+围产期惊恐障碍	wei chan qi jing kong zhang ai	68
+围产期强迫症	wei chan qi qiang po zheng	67
+围产期情绪和焦虑障碍	wei chan qi qing xu he jiao lv zhang ai	66
+围产期双相障碍	wei chan qi shuang xiang zhang ai	65
+围产期抑郁发作	wei chan qi yi yu fa zuo	64
+围产期抑郁障碍	wei chan qi yi yu zhang ai	63
+危机	wei ji	76
+危机干预	wei ji gan yu	75
+韦氏成人智力量表	wei shi cheng ren zhi li liang biao	74
+物理影响妄想	wu li ying xiang wang xiang	62
+系统性妄想	xi tong xing wang xiang	61
+下丘脑垂体肾上腺	xia qiu nao chui ti shen shang xian	60
+现实解体	xian shi jie ti	59
+象征性思维	xiang zheng xing si wei	58
+协调性精神运动性兴奋	xie tiao xing jing shen yun dong xing xing fen	57
+欣快	xin kuai	54
+心率变异性	xin lv bian yi xing	56
+心因性幻觉	xin yin xing huan jue	55
+性心理障碍	xing xin li zhang ai	53
+嗅觉牵连障碍	xiu jue qian lian zhang ai	52
+虚构	xu gou	51
+虚无妄想	xu wu wang xiang	50
+血管性痴呆	xue guan xing chi dai	49
+延长哀伤障碍	yan chang ai shang zhang ai	48
+阳性和阴性精神症状评定量表	yang xing he yin xing jing shen zheng zhuang ping ding liang biao	47
+疑病妄想	yi bing wang xiang	39
+疑病症	yi bing zheng	38
+遗传度	yi chuan du	45
+遗粪症	yi fen zheng	44
+易激惹	yi ji re	32
+依赖型人格障碍	yi lai xing ren ge zhang ai	46
+意念飘忽	yi nian piao hu	31
+遗尿症	yi niao zheng	43
+异食癖	yi shi pi	37
+异态睡眠障碍	yi tai shui mian zhang ai	36
+遗忘	yi wang	42
+遗忘障碍	yi wang zhang ai	41
+遗忘综合征	yi wang zong he zheng	40
+抑郁发作	yi yu fa zuo	35
+抑郁障碍	yi yu zhang ai	34
+抑郁综合征	yi yu zong he zheng	33
+意志	yi zhi	30
+意志减退	yi zhi jian tui	29
+意志缺失	yi zhi que shi	28
+意志增强	yi zhi zeng qiang	27
+应激源	ying ji yuan	26
+游离性焦虑	you li xing jiao lv	25
+语词新作	yu ci xin zuo	24
+语词杂拌	yu ci za ban	23
+原发性妄想	yuan fa xing wang xiang	22
+阅读障碍	yue du zhang ai	21
+躁狂发作	zao kuang fa zuo	20
+躁狂评定量表	zao kuang ping ding liang biao	273
+躁狂综合征	zao kuang zong he zheng	19
+谵妄	zhan wang	18
+真性幻觉	zhen xing huan jue	17
+知觉	zhi jue	16
+智力残疾	zhi li can ji	14
+智力发育障碍	zhi li fa yu zhang ai	13
+治疗伴发症状量表	zhi liao ban fa zheng zhuang liang biao	15
+智能	zhi neng	12
+钟情妄想	zhong qing wang xiang	11
+注意涣散	zhu yi huan san	10
+注意减退	zhu yi jian tui	9
+注意狭窄	zhu yi xia zhai	8
+注意增强	zhu yi zeng qiang	7
+注意转移	zhu yi zhuan yi	6
+装相	zhuang xiang	5
+自知力	zi zhi li	4
+纵火狂	zong huo kuang	3
+阻塞性睡眠呼吸暂停	zu se xing shui mian hu xi zan ting	2
+罪恶妄想	zui e wang xiang	1

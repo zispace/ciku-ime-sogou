@@ -1,0 +1,12 @@
+# 词库名称: 泌尿外科学
+# 词库分类: 其它
+# 词库描述: 泌尿外科学专业词汇，欢迎补充
+# 词条样例: 气压弹道碎石术、经皮肾镜取石术、输尿管镜检查术、经尿道前列腺电切术、经尿道膀胱肿瘤电切术
+# 解析词数: 5
+# 解析异常: 0
+
+经尿道膀胱肿瘤电切术	jing niao dao pang guang zhong liu dian qie shu	1
+经尿道前列腺电切术	jing niao dao qian lie xian dian qie shu	2
+经皮肾镜取石术	jing pi shen jing qu shi shu	4
+气压弹道碎石术	qi ya dan dao sui shi shu	5
+输尿管镜检查术	shu niao guan jing jian cha shu	3

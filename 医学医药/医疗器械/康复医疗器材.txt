@@ -1,0 +1,12 @@
+# 词库名称: 康复医疗器材
+# 词库分类: 医疗器械
+# 词库描述: 康复科医疗器械大全
+# 词条样例: 肠道水疗仪、熏蒸仪、胃肠动力治疗仪、生物反馈治疗仪、脉冲磁治疗仪
+# 解析词数: 5
+# 解析异常: 0
+
+肠道水疗仪	chang dao shui liao yi	5
+脉冲磁治疗仪	mai chong ci zhi liao yi	1
+生物反馈治疗仪	sheng wu fan kui zhi liao yi	2
+胃肠动力治疗仪	wei chang dong li zhi liao yi	3
+熏蒸仪	xun zheng yi	4

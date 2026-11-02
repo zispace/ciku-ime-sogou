@@ -1,0 +1,13 @@
+# 词库名称: 临床词库
+# 词库分类: 疾病
+# 词库描述: 临床 病理 诊断
+# 词条样例: 心内科、肾内科、内分泌、临床用药、生化常规
+# 解析词数: 6
+# 解析异常: 0
+
+临床用药	lin chuang yong yao	5
+临床诊断	lin chuang zhen duan	6
+内分泌	nei fen mi	3
+肾内科	shen nei ke	2
+生化常规	sheng hua chang gui	4
+心内科	xin nei ke	1

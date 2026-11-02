@@ -1,0 +1,18 @@
+# 词库名称: 公共卫生123，基层专用，2026.1.4
+# 词库分类: 其它
+# 词库描述: 2026.1.4
+# 词条样例: 血压控制不满意、糖尿病随访、超重、腹型肥胖、综合评估
+# 解析词数: 11
+# 解析异常: 0
+
+超重	chao zhong	5
+腹型肥胖	fu xing fei pang	4
+高血压随访	gao xue ya sui fang	10
+高盐饮食	gao yan yin shi	3
+公共卫生	gong gong wei sheng	11
+糖尿病随访	tang niao bing sui fang	7
+危险评估	wei xian ping gu	1
+血糖控制不满意	xue tang kong zhi bu man yi	6
+血压控制不满意	xue ya kong zhi bu man yi	9
+转诊	zhuan zhen	8
+综合评估	zong he ping gu	2

@@ -1,0 +1,39 @@
+# 词库名称: 放射医学结构化报告模版
+# 词库分类: 医学影像学
+# 词库描述: 放射医学结构化报告模版
+# 词条样例: 值约HU、对比胸部CT、腹主动脉壁钙化、扫描范围内纵隔及双肺未见异常、磨玻璃结节建议个月复查、磨玻璃微结节建议个月复查
+# 解析词数: 32
+# 解析异常: 0
+
+边缘变尖退行性改变	bian yuan bian jian tui xing xing gai bian	32
+多发动脉壁钙化	duo fa dong mai bi gai hua	31
+腹主动脉壁钙化	fu zhu dong mai bi gai hua	30
+钙化	gai hua	28
+较大者位于	jiao da zhe wei yu	25
+结节建议年度复查	jie jie jian yi nian du fu cha	26
+老年性脑改变	lao nian xing nao gai bian	19
+磨玻璃结节建议个月复查	mo bo li jie jie jian yi ge yue fu cha	24
+磨玻璃微结节建议个月复查	mo bo li wei jie jie jian yi ge yue fu cha	23
+磨玻璃小结节建议个月复查	mo bo li xiao jie jie jian yi ge yue fu cha	22
+扫描范围内附见	sao miao fan wei nei fu jian	15
+扫描范围内纵隔及双肺未见异常	sao miao fan wei nei zong ge ji shuang fei wei jian yi chang	27
+稍高信号影	shao gao xin hao ying	10
+实性微结节建议年度复查	shi xing wei jie jie jian yi nian du fu cha	13
+实性小结节建议年度复查	shi xing xiao jie jie jian yi nian du fu cha	12
+双侧苍白球钙化或矿物质沉积	shuang ce cang bai qiu gai hua huo kuang wu zhi chen ji	20
+双斜位双侧椎间孔未见明显狭窄	shuang xie wei shuang ce zhui jian kong wei jian ming xian xia zhai	11
+微结节建议年度复查	wei jie jie jian yi nian du fu cha	8
+小结节建议年度复查	xiao jie jie jian yi nian du fu cha	7
+序列呈稍高信号影	xu lie cheng shao gao xin hao ying	29
+序列稍高信号影	xu lie shao gao xin hao ying	18
+腰骶	yao di	4
+腰腰腰骶椎间盘膨出	yao yao yao di zhui jian pan peng chu	17
+腰腰腰骶椎间盘突出	yao yao yao di zhui jian pan tu chu	9
+腰腰椎间盘膨出腰骶椎间盘突出	yao yao zhui jian pan peng chu yao di zhui jian pan tu chu	16
+腰椎间盘	yao zhui jian pan	6
+腰椎间盘轻度膨出	yao zhui jian pan qing du peng chu	5
+主动脉弓部壁钙化	zhu dong mai gong bu bi gai hua	3
+主动脉及冠状动脉壁钙化	zhu dong mai ji guan zhuang dong mai bi gai hua	1
+主动脉结突出可见蛋壳样钙化影	zhu dong mai jie tu chu ke jian dan ke yang gai hua ying	2
+左侧侧脑室前角旁缺血灶	zuo ce ce nao shi qian jiao pang que xue zao	21
+左侧肾上腺稍增粗	zuo ce shen shang xian shao zeng cu	14

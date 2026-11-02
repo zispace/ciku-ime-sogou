@@ -1,0 +1,12 @@
+# 词库名称: 体恒健芝宁胶囊
+# 词库分类: 医疗
+# 词库描述: 体恒健芝宁胶囊
+# 词条样例: 体恒健芝宁胶囊、芝宁胶囊、体恒健芝宁、紫芝宁、芝宁
+# 解析词数: 5
+# 解析异常: 0
+
+体恒健芝宁	ti heng jian zhi ning	3
+体恒健芝宁胶囊	ti heng jian zhi ning jiao nang	5
+芝宁	zhi ning	1
+芝宁胶囊	zhi ning jiao nang	4
+紫芝宁	zi zhi ning	2

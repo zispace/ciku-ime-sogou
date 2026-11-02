@@ -1,0 +1,12 @@
+# 词库名称: 军颐品牌
+# 词库分类: 医疗
+# 词库描述: 军颐品牌
+# 词条样例: 军颐、军颐医院、军颐中医院、北京军颐中医院、北京军颐中医医院
+# 解析词数: 5
+# 解析异常: 0
+
+北京军颐中医医院	bei jing jun yi zhong yi yi yuan	1
+北京军颐中医院	bei jing jun yi zhong yi yuan	2
+军颐	jun yi	5
+军颐医院	jun yi yi yuan	4
+军颐中医院	jun yi zhong yi yuan	3

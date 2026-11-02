@@ -1,0 +1,12 @@
+# 词库名称: 萧老济
+# 词库分类: 中药
+# 词库描述: 一种用于痔疮护理的软膏
+# 词条样例: 萧老济化痔膏、萧老济痔疮膏、萧老济软膏、萧老济痔疮药、萧老济痔科
+# 解析词数: 5
+# 解析异常: 0
+
+萧老济化痔膏	xiao lao ji hua zhi gao	5
+萧老济软膏	xiao lao ji ruan gao	3
+萧老济痔疮膏	xiao lao ji zhi chuang gao	4
+萧老济痔疮药	xiao lao ji zhi chuang yao	2
+萧老济痔科	xiao lao ji zhi ke	1

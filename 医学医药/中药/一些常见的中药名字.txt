@@ -1,0 +1,12 @@
+# 词库名称: 一些常见的中药名字
+# 词库分类: 中药
+# 词库描述: 生活中常见的中药名字
+# 词条样例: 沐小白益苷饮、扶郁益苷饮、沐小白扶郁益苷饮、滋阳御元贴、亿康滋阳御元贴
+# 解析词数: 5
+# 解析异常: 0
+
+扶郁益苷饮	fu yu yi gan yin	4
+沐小白扶郁益苷饮	mu xiao bai fu yu yi gan yin	3
+沐小白益苷饮	mu xiao bai yi gan yin	5
+亿康滋阳御元贴	yi kang zi yang yu yuan tie	1
+滋阳御元贴	zi yang yu yuan tie	2

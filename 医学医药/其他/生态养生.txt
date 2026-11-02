@@ -1,0 +1,14 @@
+# 词库名称: 生态养生
+# 词库分类: 其它
+# 词库描述: 生态家是通过综合运用现代生态科技，改善家庭生态微环境，构建理想的生态居住环境，实现个体家庭和自然、社会的和谐相处；也是以家庭为单位，提升生活品质，弘扬生态文化，构筑和谐社会，倡导生态文明的一种文化理念和生活方式。
+# 词条样例: 生态、中脉生态家、家庭生态养生、生态养生、生态家
+# 解析词数: 7
+# 解析异常: 0
+
+家庭环保工程	jia ting huan bao gong cheng	3
+家庭生态	jia ting sheng tai	4
+家庭生态养生	jia ting sheng tai yang sheng	5
+生态	sheng tai	7
+生态家	sheng tai jia	2
+生态养生	sheng tai yang sheng	6
+中脉生态家	zhong mai sheng tai jia	1

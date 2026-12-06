@@ -1,0 +1,78 @@
+# 词库名称: QQ炫舞2
+# 词库分类: 角色扮演
+# 词库描述: QQ炫舞玩家常用词
+# 词条样例: 聘妻、喜鱼、泡爱、轮模、搭友、家族收人
+# 解析词数: 71
+# 解析异常: 0
+
+白框	bai kuang	1
+宝库	bao ku	18
+宝箱	bao xiang	19
+不卡皮下	bu ka pi xia	47
+茶会	cha hui	15
+抽奖	chou jiang	20
+处对象	chu dui xiang	28
+打枪	da qiang	4
+搭友	da you	59
+点券	dian quan	21
+点券转盘	dian quan zhuan pan	14
+多开	duo kai	32
+恶魔头	e mo tou	41
+反键	fan jian	35
+返现	fan xian	23
+挂婚	gua hun	29
+挂机	gua ji	60
+挂戒	gua jie	31
+挂名片	gua ming pian	30
+狐狸	hu li	37
+画画	hua hua	54
+会反	hui fan	64
+家族收人	jia zu shou ren	53
+家族战	jia zu zhan	38
+金币	jin bi	22
+净搭	jing da	26
+拒白	ju bai	45
+拒坑	ju keng	44
+拒毛	ju mao	46
+卡男	ka nan	51
+卡女	ka nv	50
+卡牌	ka pai	5
+卡皮下男	ka pi xia nan	48
+卡皮下女	ka pi xia nv	49
+卡十万	ka shi wan	58
+卡头	ka tou	52
+困泡	kun pao	63
+困熊	kun xiong	40
+狼人杀	lang ren sha	55
+老限时	lao xian shi	27
+连线	lian xian	12
+流光	liu guang	9
+轮模	lun mo	61
+盲搭	mang da	57
+冒险岛	mao xian dao	3
+欧熟搭	ou shu da	24
+泡爱	pao ai	62
+聘夫	pin fu	71
+聘基	pin ji	70
+聘妻	pin qi	68
+聘友	pin you	69
+前世	qian shi	10
+人鱼	ren yu	42
+时之	shi zhi	7
+数字炸弹	shu zi zha dan	56
+双开	shuang kai	33
+天梯	tian ti	39
+退游	tui you	2
+王座	wang zuo	11
+喜鱼	xi yu	67
+星愿	xing yuan	16
+秀丽	xiu li	43
+野房	ye fang	34
+夜猫	ye mao	36
+异搭	yi da	25
+砸蛋	za dan	8
+占卜	zhan bu	6
+真爱	zhen ai	66
+甄礼	zhen li	17
+主题礼包	zhu ti li bao	13
+自制	zi zhi	65

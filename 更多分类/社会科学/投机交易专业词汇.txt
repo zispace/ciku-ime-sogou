@@ -1,0 +1,97 @@
+# 词库名称: 投机交易专业词汇
+# 词库分类: 金融保险
+# 词库描述: 专业投机交易中常用的词汇
+# 词条样例: 冰线、止蚀、止盈、收益、多头、原则
+# 解析词数: 90
+# 解析异常: 0
+
+杯状带柄	bei zhuang dai bing	54
+壁虎操作法	bi hu cao zuo fa	65
+闭市	bi shi	79
+冰线	bing xian	90
+成交量	cheng jiao liang	70
+成住坏空	cheng zhu huai kong	17
+持续形态	chi xu xing tai	51
+筹码	chou ma	19
+打穿	da chuan	15
+大盘	da pan	64
+道氏轨	dao shi gui	29
+岛形	dao xing	37
+底部逆转形态	di bu ni zhuan xing tai	39
+点钟	dian zhong	75
+对称扩散三角形	dui chen kuo san san jiao xing	33
+对手盘	dui shou pan	22
+多头	duo tou	84
+二次撬取	er ci qiao qu	31
+反马鞍形	fan ma an xing	40
+放量	fang liang	16
+复合形态	fu he xing tai	52
+高位	gao wei	14
+根部	gen bu	80
+跟势交易	gen shi jiao yi	59
+拐点	guai dian	6
+海琴	hai qin	87
+河宽	he kuan	3
+后抽	hou chou	57
+换手	huan shou	25
+回踩	hui cai	56
+加权	jia quan	61
+加速	jia su	69
+交易计划	jiao yi ji hua	63
+颈线	jing xian	86
+开仓	kai cang	82
+空头	kong tou	83
+扩散三角形	kuo san san jiao xing	36
+利好	li hao	67
+量能	liang neng	30
+菱形	ling xing	32
+牛旗	niu qi	2
+抛货	pao huo	27
+抛盘	pao pan	26
+平仓	ping cang	81
+趋势	qu shi	78
+趋势线	qu shi xian	24
+缺口	que kou	48
+三角形	san jiao xing	49
+三尊	san zun	41
+上升扩散三角形	shang sheng kuo san san jiao xing	35
+上升三角形	shang sheng san jiao xing	42
+上升通道	shang sheng tong dao	46
+上影线	shang ying xian	5
+审时度势	shen shi duo shi	60
+生住异灭	sheng zhu yi mie	18
+时机	shi ji	73
+收益	shou yi	85
+水平三角形	shui ping san jiao xing	44
+顺势而为	shun shi er wei	66
+探脚	tan jiao	9
+调整	tiao zheng	13
+通道	tong dao	47
+头肩形	tou jian xing	55
+突破	tu po	71
+碗形	wan xing	53
+吸筹	xi chou	21
+吸货	xi huo	58
+洗盘	xi pan	20
+下跌通道	xia die tong dao	45
+下降扩散三角形	xia jiang kuo san san jiao xing	34
+下降三角形	xia jiang san jiao xing	43
+下影线	xia ying xian	4
+楔形	xie xing	50
+熊旗	xiong qi	1
+阳线	yang xian	7
+一期一会	yi qi yi hui	76
+因利制权	yin li zhi quan	74
+阴线	yin xian	8
+圆弧形	yuan hu xing	38
+原则	yuan ze	72
+政策市	zheng ce shi	23
+止蚀	zhi shi	89
+指数	zhi shu	62
+止盈	zhi ying	88
+重大利好	zhong da li hao	68
+主升	zhu sheng	28
+阻滞	zu zhi	77
+阻滞带	zu zhi dai	10
+阻滞位	zu zhi wei	12
+阻滞线	zu zhi xian	11

@@ -1,0 +1,313 @@
+# 词库名称: 星际家园-可乐吧的童年回忆
+# 词库分类: 角色扮演
+# 词库描述: 1
+# 词条样例: 战车、导弹、撒玛、射程、新兵车、撒玛间谍任务
+# 解析词数: 306
+# 解析异常: 0
+
+安格列蛛	an ge lie zhu	238
+奥姆虫	ao mu chong	254
+奥姆幼虫	ao mu you chong	257
+暴戾的艾格丝虫	bao li de ai ge si chong	243
+暴戾的骷髅龙	bao li de ku lou long	240
+暴戾的罗格当虫	bao li de luo ge dang chong	246
+暴戾的撒玛近卫军	bao li de sa ma jin wei jun	272
+暴戾的鱼鳞战车	bao li de yu lin zhan che	259
+铂金矿	bo jin kuang	71
+裁缝紧身裤	cai feng jin shen ku	151
+裁缝皮鞋	cai feng pi xie	150
+裁缝上衣	cai feng shang yi	152
+彩椒午餐肉披萨	cai jiao wu can rou pi sa	173
+残暴的机器爬虫	can bao de ji qi pa chong	268
+长弓火箭	chang gong huo jian	117
+长剑导弹	chang jian dao dan	124
+超磁体	chao ci ti	213
+炒面面包	chao mian mian bao	188
+超能引擎	chao neng yin qing	134
+初级辰源	chu ji chen yuan	21
+初级辰源石	chu ji chen yuan shi	31
+初级导弹	chu ji dao dan	126
+初级海源	chu ji hai yuan	25
+初级海源石	chu ji hai yuan shi	35
+初级火箭	chu ji huo jian	121
+初级凌源	chu ji ling yuan	23
+初级凌源石	chu ji ling yuan shi	33
+初级能源	chu ji neng yuan	29
+初级能源石	chu ji neng yuan shi	39
+初级星源	chu ji xing yuan	27
+初级星源石	chu ji xing yuan shi	37
+磁暴机甲虫	ci bao ji jia chong	267
+醋饭寿司	cu fan shou si	175
+大力神导弹	da li shen dao dan	123
+蛋包饭	dan bao fan	194
+导弹	dao dan	304
+低级重组多肽	di ji chong zu duo tai	19
+低级复合胶板	di ji fu he jiao ban	226
+低级聚熔脂	di ji ju rong zhi	207
+低级敛核酶	di ji lian he mei	204
+低级能量包	di ji neng liang bao	210
+低级能量催化剂	di ji neng liang cui hua ji	232
+低级能量类胶	di ji neng liang lei jiao	229
+低级生物硅	di ji sheng wu gui	217
+低级四足甲的壳	di ji si zu jia de ke	223
+低级硬质素	di ji ying zhi su	220
+低温毒胶	di wen du jiao	289
+低温感光质	di wen gan guang zhi	283
+低温引擎	di wen yin qing	132
+定位光阻元件	ding wei guang zu yuan jian	90
+动能脉冲组件	dong neng mai chong zu jian	88
+毒刺导弹	du ci dao dan	125
+毒胶	du jiao	290
+毒刃火箭	du ren huo jian	118
+毒性奥姆虫	du xing ao mu chong	253
+毒性奥姆幼虫	du xing ao mu you chong	256
+短装紧身衣	duan zhuang jin shen yi	149
+多能引擎	duo neng yin qing	135
+鳄式加强能量炮	e shi jia qiang neng liang pao	141
+鳄式能量炮	e shi neng liang pao	142
+鳄式突袭能量炮	e shi tu xi neng liang pao	140
+恶性毒胶	e xing du jiao	288
+恶性感光质	e xing gan guang zhi	282
+恶性胶虫	e xing jiao chong	285
+法式甜吐司	fa shi tian tu si	177
+反磁力金属	fan ci li jin shu	92
+钒钴合金	fan gu he jin	53
+钒矿	fan kuang	79
+钒条	fan tiao	67
+反应装甲	fan ying zhuang jia	104
+防御晶片	fang yu jing pian	105
+翡翠寿司卷	fei cui shou si juan	162
+飞矛火箭	fei mao huo jian	116
+飞鱼导弹	fei yu dao dan	122
+复仇者激光炮	fu chou zhe ji guang pao	136
+感光质	gan guang zhi	284
+钢锁	gang suo	270
+高级重组多肽	gao ji chong zu duo tai	17
+高级复合胶板	gao ji fu he jiao ban	224
+高级聚熔脂	gao ji ju rong zhi	205
+高级敛核酶	gao ji lian he mei	202
+高级能量包	gao ji neng liang bao	208
+高级能量催化剂	gao ji neng liang cui hua ji	230
+高级能量类胶	gao ji neng liang lei jiao	227
+高级生物硅	gao ji sheng wu gui	215
+高级四足甲的壳	gao ji si zu jia de ke	221
+高级硬质素	gao ji ying zhi su	218
+高密度合金护盾	gao mi du he jin hu dun	110
+钴矿	gu kuang	78
+钴条	gu tiao	66
+挂机辅助时间卡	gua ji fu zhu shi jian ka	6
+挂机卡	gua ji ka	5
+光导速修箱	guang dao su xiu xiang	9
+硅矿	gui kuang	81
+硅条	gui tiao	94
+硅铁合金	gui tie he jin	58
+硅铜合金	gui tong he jin	56
+鲑之恋寿司	gui zhi lian shou si	165
+海纳城	hai na cheng	300
+汉堡套餐	han bao tao can	187
+韩式寿司	han shi shou si	176
+航天动力线圈	hang tian dong li xian quan	89
+合金护盾	he jin hu dun	112
+虎式加强能量炮	hu shi jia qiang neng liang pao	138
+虎式能量炮	hu shi neng liang pao	139
+虎式突袭能量炮	hu shi tu xi neng liang pao	137
+皇家海鲜披萨	huang jia hai xian pi sa	163
+黄金套餐	huang jin tao can	161
+火箭	huo jian	303
+火力元件	huo li yuan jian	106
+火烧鳗鱼寿司	huo shao man yu shou si	169
+火腿三明治	huo tui san ming zhi	178
+机器爬虫	ji qi pa chong	269
+机枪兵	ji qiang bing	262
+机械首领	ji xie shou ling	236
+甲壳奥姆虫	jia qiao ao mu chong	251
+尖刀火箭	jian dao huo jian	119
+间谍传送卡	jian die chuan song ka	11
+间谍定位卡	jian die ding wei ka	10
+间谍任务	jian die ren wu	294
+胶虫	jiao chong	287
+接合器	jie he qi	85
+金钒合金	jin fan he jin	52
+金钢合金	jin gang he jin	55
+金钴合金	jin gu he jin	51
+金镍合金	jin nie he jin	49
+金丝鸡蛋三明治	jin si ji dan san ming zhi	166
+金铜合金	jin tong he jin	54
+金锌合金	jin xin he jin	48
+警觉的艾格丝虫	jing jue de ai ge si chong	244
+警觉的骷髅龙	jing jue de ku lou long	241
+警觉的罗格当虫	jing jue de luo ge dang chong	247
+警觉的撒玛近卫军	jing jue de sa ma jin wei jun	273
+警觉的鱼鳞战车	jing jue de yu lin zhan che	260
+劲弩火箭	jing nu huo jian	115
+聚能晶片	ju neng jing pian	214
+抗磨引擎	kang mo yin qing	130
+克米尔	ke mi er	83
+克米尔动力炉	ke mi er dong li lu	98
+克米尔火控阀	ke mi er huo kong fa	99
+克米尔激流管	ke mi er ji liu guan	100
+克米尔聚合舱	ke mi er ju he cang	101
+克米尔振荡器	ke mi er zhen dang qi	97
+克米尔装备	ke mi er zhuang bei	84
+盔甲作战服	kui jia zuo zhan fu	155
+盔甲作战裤	kui jia zuo zhan ku	154
+盔甲作战靴	kui jia zuo zhan xue	153
+扩充器	kuo chong qi	93
+扩流器	kuo liu qi	212
+雷达装置	lei da zhuang zhi	107
+棱角火箭	leng jiao huo jian	120
+冷酷的甲壳奥姆虫	leng ku de jia qiao ao mu chong	250
+冷酷的撒玛士兵	leng ku de sa ma shi bing	279
+冷酷的撒玛卫士	leng ku de sa ma wei shi	276
+离子速修箱	li zi su xiu xiang	8
+粒子引擎	li zi yin qing	131
+联邦共和国	lian bang gong he guo	1
+料理盒饭	liao li he fan	190
+烈火火箭	lie huo huo jian	113
+磷矿	lin kuang	72
+磷条	lin tiao	60
+硫矿	liu kuang	73
+榴莲千层蛋糕	liu lian qian ceng dan gao	172
+硫条	liu tiao	61
+罗格虫王	luo ge chong wang	237
+罗马假日比萨	luo ma jia ri bi sa	180
+鳗鱼饭团	man yu fan tuan	193
+锰矿	meng kuang	77
+锰条	meng tiao	65
+密度合金护盾	mi du he jin hu dun	109
+秘制翡翠炒面	mi zhi fei cui chao mian	168
+面瓜	mian gua	200
+纳米护盾	na mi hu dun	111
+奶油饼干	nai you bing gan	191
+奶油三明治	nai you san ming zhi	192
+能量矿	neng liang kuang	82
+能量炮	neng liang pao	305
+镍矿	nie kuang	75
+镍条	nie tiao	63
+镍锌合金	nie xin he jin	50
+潘拉特机甲虫	pan la te ji jia chong	266
+培根大虾披萨	pei gen da xia pi sa	170
+蒲烧鳗鱼饭	pu shao man yu fan	171
+蒲烧鳗鱼披萨	pu shao man yu pi sa	164
+普通荣耀修复石	pu tong rong yao xiu fu shi	45
+普通修复石	pu tong xiu fu shi	47
+普通炎魔修复石	pu tong yan mo xiu fu shi	41
+普通战神修复石	pu tong zhan shen xiu fu shi	43
+强效荣耀修复石	qiang xiao rong yao xiu fu shi	44
+强效修复石	qiang xiao xiu fu shi	46
+强效炎魔修复石	qiang xiao yan mo xiu fu shi	40
+强效战神修复石	qiang xiao zhan shen xiu fu shi	42
+情报员	qing bao yuan	292
+日式鳗鱼饭	ri shi man yu fan	181
+熔岩球	rong yan qiu	281
+撒玛	sa ma	302
+撒玛合金	sa ma he jin	211
+撒玛间谍	sa ma jian die	293
+撒玛间谍任务	sa ma jian die ren wu	295
+撒玛近卫军	sa ma jin wei jun	274
+撒玛母星	sa ma mu xing	301
+撒玛士兵	sa ma shi bing	280
+撒玛王	sa ma wang	233
+撒玛卫士	sa ma wei shi	277
+三文鱼寿司	san wen yu shou si	167
+沙蝎	sha xie	239
+射程	she cheng	298
+生豆	sheng dou	201
+生化巨人	sheng hua ju ren	234
+生物催化剂	sheng wu cui hua ji	87
+生物纤维	sheng wu xian wei	86
+石墨矿	shi mo kuang	80
+石墨条	shi mo tiao	68
+嗜血的甲壳奥姆虫	shi xue de jia qiao ao mu chong	249
+嗜血的撒玛卫士	shi xue de sa ma wei shi	275
+输出功率	shu chu gong lv	144
+双触发光感器	shuang chu fa guang gan qi	91
+水晶饼干	shui jing bing gan	184
+丝光裤	si guang ku	148
+司机长靴	si ji chang xue	145
+司机上衣	si ji shang yi	147
+司机中裤	si ji zhong ku	146
+斯皮尔机甲虫	si pi er ji jia chong	265
+死亡奥姆	si wang ao mu	235
+素豆煎蛋饭	su dou jian dan fan	186
+糖瓜	tang gua	199
+提炼等级	ti lian deng ji	13
+铁拳导弹	tie quan dao dan	127
+铁条	tie tiao	70
+铜条	tong tiao	69
+铜铁合金	tong tie he jin	59
+通心面	tong xin mian	195
+突袭能量炮	tu xi neng liang pao	143
+推进力	tui jin li	297
+拓扑节点金属	tuo pu jie dian jin shu	16
+拓扑节面金属	tuo pu jie mian jin shu	14
+拓扑节线金属	tuo pu jie xian jin shu	15
+韦德战车	wei de zhan che	258
+稳定剂	wen ding ji	2
+温和的艾格丝虫	wen he de ai ge si chong	245
+温和的骷髅龙	wen he de ku lou long	242
+温和的罗格当虫	wen he de luo ge dang chong	248
+钨矿	wu kuang	76
+钨条	wu tiao	64
+西班牙海鲜饭	xi ban ya hai xian fan	179
+细胞激活素	xi bao ji huo su	7
+洗练石	xi lian shi	3
+香酥夹心饼干	xiang su jia xin bing gan	183
+新兵长裤	xin bing chang ku	159
+新兵车	xin bing che	296
+新兵短靴	xin bing duan xue	158
+新兵上衣	xin bing shang yi	160
+锌矿	xin kuang	74
+锌条	xin tiao	62
+悬浮兵	xuan fu bing	263
+血腥的奥姆虫	xue xing de ao mu chong	252
+血腥的奥姆幼虫	xue xing de ao mu you chong	255
+血腥的胶虫	xue xing de jiao chong	286
+血腥的撒玛士兵	xue xing de sa ma shi bing	278
+炎帝战车	yan di zhan che	129
+椰香芝士香糕	ye xiang zhi shi xiang gao	174
+意式比萨饼	yi shi bi sa bing	182
+银钢合金	yin gang he jin	57
+引擎	yin qing	299
+隐身装置	yin shen zhuang zhi	108
+银铜合金	yin tong he jin	103
+营养料理餐	ying yang liao li can	185
+永盛星	yong sheng xing	102
+宇航中心	yu hang zhong xin	291
+鱼鳞战车	yu lin zhan che	261
+鱼排	yu pai	196
+鱼肉炒饭	yu rou chao fan	189
+玉坠	yu zhui	4
+战车	zhan che	306
+战斧火箭	zhan fu huo jian	114
+征服者战车	zheng fu zhe zhan che	128
+植物棉	zhi wu mian	197
+植物棉种子	zhi wu mian zhong zi	198
+制造等级	zhi zao deng ji	12
+中级辰源	zhong ji chen yuan	20
+中级辰源石	zhong ji chen yuan shi	30
+中级重组多肽	zhong ji chong zu duo tai	18
+中级复合胶板	zhong ji fu he jiao ban	225
+中级海源	zhong ji hai yuan	24
+中级海源石	zhong ji hai yuan shi	34
+重机甲	zhong ji jia	264
+中级聚熔脂	zhong ji ju rong zhi	206
+中级敛核酶	zhong ji lian he mei	203
+中级凌源	zhong ji ling yuan	22
+中级凌源石	zhong ji ling yuan shi	32
+中级能量包	zhong ji neng liang bao	209
+中级能量催化剂	zhong ji neng liang cui hua ji	231
+中级能量类胶	zhong ji neng liang lei jiao	228
+中级能源	zhong ji neng yuan	28
+中级能源石	zhong ji neng yuan shi	38
+中级生物硅	zhong ji sheng wu gui	216
+中级四足甲的壳	zhong ji si zu jia de ke	222
+中级星源	zhong ji xing yuan	26
+中级星源石	zhong ji xing yuan shi	36
+中级硬质素	zhong ji ying zhi su	219
+自维修	zi wei xiu	96
+自维修力	zi wei xiu li	95
+自走车	zi zou che	271
+组合引擎	zu he yin qing	133
+作训靴	zuo xun xue	156
+作训装	zuo xun zhuang	157

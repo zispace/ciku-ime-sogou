@@ -1,0 +1,480 @@
+# 词库名称: 星露谷老乡
+# 词库分类: 策略经营
+# 词库描述: 老乡！加油吧！一起！
+# 词条样例: 老乡、乔家超市、铁匠铺、法师塔、鱼店、绿洲
+# 解析词数: 473
+# 解析异常: 0
+
+阿比盖尔	a bi gai er	386
+艾芙琳	ai fu lin	378
+艾利欧特	ai li ou te	390
+艾米丽	ai mi li	379
+矮人	ai ren	380
+鮟鱇鱼	an kang yu	253
+白藻	bai zao	235
+宝石复制机	bao shi fu zhi ji	215
+宝石甜莓	bao shi tian mei	116
+保湿土壤	bao shi tu rang	187
+背包	bei bao	330
+贝啼	bei ti	38
+避雷针	bi lei zhen	205
+比目鱼	bi mu yu	275
+变种鲤鱼	bian zhong li yu	251
+冰川鱼	bing chuan yu	250
+冰封晶球	bing feng jing qiu	164
+冰雪节	bing xue jie	395
+冰柱鱼	bing zhu yu	279
+玻璃纤维鱼竿	bo li xian wei yu gan	338
+菠萝	bo luo	113
+博物馆	bo wu guan	458
+彩虹贝壳	cai hong bei ke	54
+采石场	cai shi chang	454
+仓库	cang ku	426
+草莓	cao mei	148
+草籽	cao zi	209
+茶苗	cha miao	184
+茶叶	cha ye	114
+产油机	chan you ji	202
+超市	chao shi	467
+虫肉块	chong rou kuai	211
+畜棚	chu peng	439
+锄头	chu tou	360
+传说之鱼	chuan shuo zhi yu	252
+传说之鱼二代	chuan shuo zhi yu er dai	245
+传送图腾	chuan song tu teng	192
+春季	chun ji	408
+雌鮟鱇鱼	ci an kang yu	249
+磁铁	ci tie	185
+大比目鱼	da bi mu yu	264
+大葱	da cong	72
+大海参	da hai shen	281
+大壶牛奶	da hu niu nai	92
+大黄	da huang	149
+大鸡蛋	da ji dan	108
+大剪刀	da jian dao	325
+大门	da men	212
+大瓶羊奶	da ping yang nai	89
+大头鱼	da tou yu	271
+大箱子	da xiang zi	223
+大眼鱼	da yan yu	293
+大嘴鲈鱼	da zui lu yu	297
+弹弓	dan gong	313
+蛋黄酱	dan huang jiang	17
+蛋黄酱机	dan huang jiang ji	203
+淡啤酒	dan pi jiu	23
+稻草人	dao cao ren	216
+倒刺钩	dao ci gou	306
+岛屿办事处	dao yu ban shi chu	424
+德米特里厄斯	de mi te li e si	381
+地板	di ban	218
+地晶	di jing	176
+电影院	dian ying yuan	425
+钓鱼	diao yu	445
+鲷鱼	diao yu	298
+冬根	dong gen	57
+冬季	dong ji	405
+冬青树	dong qing shu	59
+冬日星盛宴	dong ri xing sheng yan	392
+动物毛	dong wu mao	100
+洞穴凝胶	dong xue ning jiao	232
+法师	fa shi	361
+法师塔	fa shi ta	463
+番红花	fan hong hua	61
+防风草	fang feng cao	151
+放射性鲤鱼	fang she xing li yu	246
+翡翠	fei cui	168
+绯红鱼	fei hong yu	254
+绯红鱼之子	fei hong yu zhi zi	247
+肥料	fei liao	188
+鲱鱼	fei yu	286
+菲兹	fei zi	33
+蜂房	feng fang	225
+蜂蜜	feng mi	5
+枫糖浆	feng tang jiang	31
+复活节	fu huo jie	403
+斧头	fu tou	350
+甘蓝菜	gan lan cai	152
+钢锄	gang chu	358
+钢斧	gang fu	348
+钢镐	gang gao	353
+钢垃圾桶	gang la ji tong	333
+冈瑟	gang se	43
+钢水壶	gang shui hu	343
+高级铱金鱼竿	gao ji yi jin yu gan	336
+镐子	gao zi	355
+格斯	ge si	376
+工作小食	gong zuo xiao shi	214
+狗窝	gou wo	427
+狗鱼	gou yu	289
+罐头瓶	guan tou ping	201
+鲑鱼	gui yu	294
+果干	guo gan	13
+果酱	guo jiang	21
+果酒	guo jiu	25
+果汁	guo zhi	28
+哈维	ha wei	389
+海草	hai cao	52
+海胆	hai dan	53
+海龟	hai gui	78
+海蓝宝石	hai lan bao shi	172
+海莉	hai li	384
+海凝胶	hai ning jiao	234
+海参	hai shen	282
+海藻	hai zao	237
+河鲈	he lu	292
+河凝胶	he ning jiao	233
+河豚	he tun	302
+黑莓	hei mei	66
+红宝石	hong bao shi	171
+红绸鱼	hong chou yu	283
+红蘑菇	hong mo gu	69
+红叶卷心菜	hong ye juan xin cai	136
+红鲻鱼	hong zi yu	287
+虹鳟鱼	hong zun yu	295
+胡萝卜	hu luo bo	144
+虎纹鳟鱼	hu wen zun yu	272
+花舞节	hua wu jie	401
+花椰菜	hua ye cai	154
+黄貂鱼	huang diao yu	257
+黄金矿石	huang jin kuang shi	158
+黄金时钟	huang jin shi zhong	428
+黄水晶	huang shui jing	169
+黄水仙	huang shui xian	77
+回收机	hui shou ji	199
+火把	huo ba	193
+火炬	huo ju	210
+火水晶	huo shui jing	174
+吉尔	ji er	41
+挤奶桶	ji nai tong	326
+纪念日	ji nian ri	404
+鸡油菌	ji you jun	65
+家具店	jia ju dian	460
+贾斯	jia si	375
+建造	jian zao	446
+姜岛	jiang dao	47
+浇水	jiao shui	441
+结婚	jie hun	422
+结婚戒指	jie hun jie zhi	228
+金锄	jin chu	357
+金蛋	jin dan	95
+金锭	jin ding	181
+金斧	jin fu	347
+金镐	jin gao	352
+金鸡	jin ji	96
+金镰刀	jin lian dao	328
+金皮西葫芦	jin pi xi hu lu	130
+金枪鱼	jin qiang yu	300
+金水壶	jin shui hu	342
+金星	jin xing	4
+精炼石英	jing lian shi ying	156
+晶球	jing qiu	165
+韭葱	jiu cong	75
+酒馆	jiu guan	465
+巨大作物	ju da zuo wu	32
+蕨菜	jue cai	70
+咖啡豆	ka fei dou	146
+卡洛琳	ka luo lin	383
+克林特	ke lin te	382
+科罗布斯	ke luo bu si	372
+肯特	ken te	373
+恐龙	kong long	98
+恐龙蛋	kong long dan	97
+恐龙蛋黄酱	kong long dan huang jiang	14
+矿井	kuang jing	469
+垃圾桶	la ji tong	335
+辣椒	la jiao	140
+莱纳斯	lai na si	370
+蓝爵	lan jue	155
+蓝莓	lan mei	143
+蓝铁饼鱼	lan tie bing yu	255
+老乡	lao xiang	473
+泪晶	lei jing	175
+莉亚	li ya	385
+鲤鱼	li yu	291
+镰刀	lian dao	329
+联机小屋	lian ji xiao wu	438
+鲢鱼	lian yu	269
+刘易斯	liu yi si	371
+龙虾	long xia	244
+龙牙棒	long ya bang	314
+龙牙弯刀	long ya wan dao	319
+罗宾	luo bin	366
+萝卜	luo bo	137
+罗非鱼	luo fei yu	270
+绿宝石	lv bao shi	173
+绿茶	lv cha	27
+绿豆	lv dou	153
+旅行货车	lv xing huo che	462
+绿雨	lv yu	409
+绿藻	lv zao	236
+绿洲	lv zhou	456
+麻哈脂鲤	ma ha zhi li	268
+马龙	ma long	42
+玛妮	ma ni	369
+鳗鱼	man yu	285
+蔓越莓	man yue mei	125
+芒果	mang guo	110
+玫瑰仙子	mei gui xian zi	123
+煤矿森林	mei kuang sen lin	449
+煤炭	mei tan	161
+煤炭窑	mei tan yao	222
+美洲大树莓	mei zhou da shu mei	73
+门卫	men wei	34
+蜜蜂酒	mi feng jiu	22
+绵羊	mian yang	88
+磨坊	mo fang	435
+莫里斯	mo li si	44
+牧场	mu chang	455
+牡蛎	mu li	239
+木桶	mu tong	26
+木跃鱼	mu yue yu	263
+奶酪	nai lao	11
+奶牛	nai niu	94
+南瓜	nan gua	121
+鲶鱼	nian yu	290
+鸟蛤	niao ge	241
+牛奶	niu nai	93
+潘姆	pan mu	368
+螃蟹	pang xie	242
+皮埃尔	pi ai er	367
+皮埃尔超市	pi ai er chao shi	459
+啤酒	pi jiu	24
+啤酒花	pi jiu hua	141
+仆从	pu cong	40
+蒲公英	pu gong ying	76
+葡萄	pu tao	122
+葡萄干	pu tao gan	12
+普通蘑菇	pu tong mo gu	64
+齐瓜	qi gua	109
+齐先生	qi xian sheng	39
+铅制浮标	qian zhi fu biao	308
+乔迪	qiao di	374
+乔家超市	qiao jia chao shi	468
+乔家流	qiao jia liu	417
+乔治	qiao zhi	377
+茄子	qie zi	124
+青花鱼	qing hua yu	267
+晴天	qing tian	411
+秋季	qiu ji	406
+取暖器	qu nuan qi	324
+人鱼	ren yu	231
+熔炉	rong lu	213
+熔岩菇	rong yan gu	46
+软木塞浮标	ruan mu sai fu biao	310
+洒水器	sa shui qi	207
+塞巴斯蒂安	sai ba si di an	387
+桑迪	sang di	365
+沙丁鱼	sha ding yu	299
+沙漠	sha mo	49
+沙漠节	sha mo jie	402
+沙滩	sha tan	448
+沙鱼	sha yu	277
+山洞萝卜	shan dong luo bo	51
+珊瑚	shan hu	56
+山姆	shan mu	388
+山区	shan qu	470
+山羊	shan yang	91
+山羊奶酪	shan yang nai lao	10
+山药	shan yao	120
+商店	shang dian	440
+上古水果	shang gu shui guo	117
+蛇齿单线鱼	she chi dan xian yu	265
+社区中心	she qu zhong xin	447
+声纳浮标	sheng na fu biao	303
+生日	sheng ri	421
+生长激素	sheng zhang ji su	186
+史莱姆	shi lai mu	82
+史莱姆蛋	shi lai mu dan	79
+史莱姆孵化器	shi lai mu fu hua qi	195
+史莱姆泥	shi lai mu ni	81
+史莱姆球	shi lai mu qiu	80
+史莱姆屋	shi lai mu wu	83
+史莱姆屋马厩	shi lai mu wu ma jiu	432
+史莱姆压蛋器	shi lai mu ya dan qi	196
+史莱姆鱼	shi lai mu yu	261
+石英	shi ying	177
+石鱼	shi yu	280
+狮子鱼	shi zi yu	256
+树肥	shu fei	179
+树液采集器	shu ye cai ji qi	194
+霜瓜	shuang gua	118
+水滴鱼	shui di yu	258
+水壶	shui hu	345
+水井	shui jing	431
+水晶果	shui jing guo	60
+松焦油神秘糖浆	song jiao you shen mi tang jiang	29
+松露	song lu	87
+松露油	song lu you	8
+蒜油	suan you	190
+太阳鱼	tai yang yu	288
+探险家公会	tan xian jia gong hui	461
+淘盘	tao pan	331
+鹈鹕镇	ti hu zhen	472
+鳀鱼	ti yu	301
+甜菜	tian cai	127
+甜瓜	tian gua	139
+甜豌豆	tian wan dou	67
+铁锭	tie ding	182
+铁匠铺	tie jiang pu	464
+铁矿石	tie kuang shi	159
+铁路	tie lu	452
+筒仓	tong cang	433
+铜锄	tong chu	359
+铜锭	tong ding	183
+铜斧	tong fu	349
+铜镐	tong gao	354
+铜矿石	tong kuang shi	160
+铜垃圾桶	tong la ji tong	334
+铜水壶	tong shui hu	344
+土豆	tu dou	150
+图腾	tu teng	198
+图腾柱	tu teng zhu	429
+兔子	tu zi	101
+兔子的脚	tu zi de jiao	99
+鸵鸟	tuo niao	86
+鸵鸟蛋	tuo niao dan	85
+挖矿	wa kuang	444
+万灵节	wan ling jie	396
+万能鱼饵	wan neng yu er	178
+万象晶球	wan xiang jing qiu	162
+围栏	wei lan	217
+威利	wei li	362
+未碾米	wei nian mi	145
+温泉	wen quan	451
+文森特	wen sen te	363
+温室	wen shi	436
+蜗牛	wo niu	240
+蜗牛教授	wo niu jiao shou	37
+五彩碎片	wu cai sui pian	166
+午后	wu hou	414
+无限匕首	wu xian bi shou	318
+无限之锤	wu xian zhi chui	316
+无限之刃	wu xian zhi ren	321
+午夜	wu ye	412
+午夜鲤鱼	wu ye li yu	274
+午夜鱿鱼	wu ye you yu	260
+西鲱	xi fei	266
+西红柿	xi hong shi	133
+西蓝花	xi lan hua	119
+夏季	xia ji	407
+夏季亮片	xia ji liang pian	134
+下矿	xia kuang	443
+下水道	xia shui dao	453
+夏威夷宴会	xia wei yi yan hui	400
+苋菜	xian cai	129
+献祭	xian ji	418
+献祭流	xian ji liu	416
+陷阱浮标	xian jing fu biao	309
+仙人掌果子	xian ren zhang guo zi	115
+香蕉	xiang jiao	111
+向日葵	xiang ri kui	131
+橡树树脂	xiang shu shu zhi	30
+香味浆果	xiang wei jiang guo	68
+箱子	xiang zi	224
+小白菜	xiao bai cai	126
+小冰川鱼	xiao bing chuan yu	248
+小龙虾	xiao long xia	243
+小麦	xiao mai	132
+小桶	xiao tong	206
+小屋	xiao wu	434
+小嘴鲈鱼	xiao zui lu yu	296
+谢恩	xie en	364
+蝎鲤鱼	xie li yu	276
+蟹笼	xie long	219
+星露谷展览会	xing lu gu zhan lan hui	397
+幸运内裤	xing yun nei ku	420
+星之果实	xing zhi guo shi	1
+虚空蛋	xu kong dan	104
+虚空蛋黄酱	xu kong dan huang jiang	15
+虚空鲑鱼	xu kong gui yu	262
+虚空鸡	xu kong ji	105
+旋式鱼饵	xuan shi yu er	311
+雪山药	xue shan yao	58
+寻宝者	xun bao zhe	307
+训练用鱼竿	xun lian yong yu gan	340
+熏鱼	xun yu	6
+鲟鱼	xun yu	273
+熏鱼机	xun yu ji	7
+鸭蛋	ya dan	103
+鸭蛋黄酱	ya dan huang jiang	16
+压酪机	ya lao ji	220
+亚历克斯	ya li ke si	391
+鸭毛	ya mao	102
+腌菜	yan cai	20
+岩浆晶球	yan jiang jing qiu	163
+岩浆鳗鱼	yan jiang man yu	278
+腌鱼籽	yan yu zi	19
+羊肚菌	yang du jun	74
+洋蓟	yang ji	128
+羊奶	yang nai	90
+杨桃	yang tao	135
+药水	yao shui	191
+野梅	ye mei	62
+野山葵	ye shan kui	71
+野生种子	ye sheng zhong zi	230
+夜市	ye shi	393
+夜晚	ye wan	413
+爷爷	ye ye	36
+椰子	ye zi	48
+铱锄	yi chu	356
+铱锭	yi ding	180
+铱斧	yi fu	346
+铱镐	yi gao	351
+铱环	yi huan	229
+铱金鱼竿	yi jin yu gan	337
+铱矿石	yi kuang shi	157
+铱垃圾桶	yi la ji tong	332
+铱镰刀	yi lian dao	327
+铱水壶	yi shui hu	341
+铱星	yi xing	2
+铱针	yi zhen	317
+银河弹弓	yin he dan gong	312
+银河之锤	yin he zhi chui	315
+银河之剑	yin he zhi jian	320
+银星	yin xing	3
+硬木围栏	ying mu wei lan	208
+樱桃炸弹	ying tao zha dan	221
+鹦鹉螺	ying wu luo	55
+营业	ying ye	423
+由巴的戒指	you ba de jie zhi	227
+幽灵鱼	you ling yu	259
+鱿鱼节	you yu jie	394
+优质浮标	you zhi fu biao	304
+优质洒水器	you zhi sa shui qi	200
+鱼店	yu dian	457
+鱼饵	yu er	189
+郁金香	yu jin xiang	147
+虞美人	yu mei ren	138
+玉米	yu mi	142
+玉黍螺	yu shu luo	238
+鱼塘	yu tang	437
+雨天	yu tian	410
+芋头	yu tou	112
+鱼籽	yu zi	84
+鱼籽酱	yu zi jiang	18
+月光水母之舞	yue guang shui mu zhi wu	398
+约会	yue hui	450
+早晨	zao chen	415
+炸弹	zha dan	226
+章鱼	zhang yu	284
+诊所	zhen suo	466
+珍惜诱钩	zhen xi you gou	305
+榛子	zhen zi	63
+织布机	zhi bu ji	204
+织布机布料	zhi bu ji bu liao	9
+种田	zhong tian	442
+种子生产器	zhong zi sheng chan qi	197
+州长	zhou zhang	35
+祝尼魔	zhu ni mo	45
+祝尼魔小屋	zhu ni mo xiao wu	430
+竹鱼竿	zhu yu gan	339
+自动采集器	zi dong cai ji qi	323
+自动抚摸机	zi dong fu mo ji	322
+紫蘑菇	zi mo gu	50
+紫色幸运内裤	zi se xing yun nei ku	419
+紫水晶	zi shui jing	170
+棕色大鸡蛋	zong se da ji dan	106
+棕色蛋	zong se dan	107
+祖祖城	zu zu cheng	471
+钻石	zuan shi	167
+鳟鱼大赛	zun yu da sai	399

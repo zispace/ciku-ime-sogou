@@ -1,0 +1,1414 @@
+# 词库名称: 燕云词库个人版
+# 词库分类: 角色扮演
+# 词库描述: 燕云十六声
+# 词条样例: 暗灼、白灰浆、白狼主、百业战、百业商店、百业功勋
+# 解析词数: 1407
+# 解析异常: 0
+
+安西大都护	an xi da du hu	1407
+安西铁骑	an xi tie qi	1406
+暗灼	an zhuo	1405
+八音窍	ba yin qiao	1404
+白瓷碗	bai ci wan	1402
+拜垫	bai dian	1388
+白矾	bai fan	1401
+百鬼打穴手	bai gui da xue shou	1395
+百诡志异套装	bai gui zhi yi tao zhuang	1394
+白灰浆	bai hui jiang	1400
+白狼主	bai lang zhu	1399
+白首蓿	bai shou xu	1396
+白雪塔牡丹	bai xue ta mu dan	1397
+百业	bai ye	1393
+百业功勋	bai ye gong xun	1389
+百业商店	bai ye shang dian	1391
+百业造诣	bai ye zao yi	1390
+百业战	bai ye zhan	1392
+白玉河鲀羹	bai yu he tun geng	1403
+白纻舞	bai zhu wu	1398
+蚌珠	bang zhu	1387
+抱朴	bao pu	1382
+宝钱	bao qian	1386
+爆燃	bao ran	1381
+饱食	bao shi	1383
+宝藏绢图	bao zang juan tu	1385
+碑记	bei ji	1380
+北盟遗址	bei meng yi zhi	1379
+本草	ben cao	1377
+奔雷	ben lei	1378
+碧波	bi bo	1375
+避祸	bi huo	1374
+比丘	bi qiu	1376
+边尘	bian chen	1373
+扁担	bian dan	1370
+边塞	bian sai	1372
+砭石	bian shi	1371
+变招	bian zhao	1369
+标本	biao ben	1368
+兵符	bing fu	1363
+兵籍	bing ji	1364
+兵甲	bing jia	1365
+冰魄	bing po	1367
+冰心花	bing xin hua	1366
+泊船	bo chuan	1359
+帛画	bo hua	1361
+帛书	bo shu	1360
+拨雪寻春	bo xue xun chun	1362
+布帛	bu bo	1354
+布袋木偶	bu dai mu ou	1353
+步罡	bu gang	1352
+捕兽套	bu shou tao	1358
+不羡仙	bu xian xian	1357
+不谢花	bu xie hua	1355
+不夜灯芯	bu ye deng xin	1356
+菜圃	cai pu	1351
+残章	can zhang	1350
+残章乘龙弄月	can zhang cheng long nong yue	1349
+残章高堂野客	can zhang gao tang ye ke	1348
+藏宝图	cang bao tu	1384
+藏经	cang jing	1342
+草垛	cao duo	1346
+漕工	cao gong	1347
+草庐	cao lu	1345
+草鞋	cao xie	1344
+岑寂	cen ji	1343
+禅定	chan ding	1340
+禅房	chan fang	1341
+禅林	chan lin	1339
+长绸	chang chou	1336
+长绸舞	chang chou wu	1335
+长鸣玉	chang ming yu	1337
+长鸣珠	chang ming zhu	1338
+常平仓	chang ping cang	1332
+唱喏	chang re	1330
+长亭	chang ting	1334
+尝新	chang xin	1331
+长缨	chang ying	1333
+朝贡	chao gong	1328
+钞引	chao yin	1329
+陈陈子奚	chen chen zi xi	1323
+沉沙	chen sha	1327
+陈少东	chen shao dong	1325
+称砣	chen tuo	1322
+沉香	chen xiang	1326
+陈莺莺	chen ying ying	1324
+城堞	cheng die	1321
+惩恶	cheng e	1313
+城防	cheng fang	1320
+城郭	cheng guo	1319
+乘龙弄月	cheng long nong yue	1318
+承伤标记	cheng shang biao ji	1314
+承音	cheng yin	1317
+承音石	cheng yin shi	1316
+承音石飞将	cheng yin shi fei jiang	1315
+赤锦战袍	chi jin zhan pao	1307
+吃酒	chi jiu	1312
+赤鲤公	chi li gong	1308
+赤沙	chi sha	1306
+鸱吻	chi wen	1310
+嗤笑	chi xiao	1311
+炽焰	chi yan	1304
+池鱼	chi yu	1309
+赤语	chi yu	1305
+冲榜	chong bang	1303
+虫蛊	chong gu	1302
+重楼	chong lou	1301
+重檐	chong yan	55
+绸缚流风	chou fu liu feng	1299
+稠酒	chou jiu	1296
+愁铃客	chou ling ke	1294
+酬神舞	chou shen wu	1300
+筹算	chou suan	1293
+绸舞武学	chou wu wu xue	1297
+绸缨腰鼓	chou ying yao gu	1298
+仇越海	chou yue hai	1295
+楚歌	chu ge	1292
+杵臼	chu jiu	1291
+传功	chuan gong	1290
+传律	chuan lv	1289
+传律铭文	chuan lv ming wen	1287
+传律石	chuan lv shi	1288
+传艺	chuan yi	1286
+炊饼	chui bing	1284
+吹笛	chui di	1285
+垂青柳	chui qing liu	1283
+春飞尽	chun fei jin	1282
+春雷篇	chun lei pian	1281
+赐福	ci fu	1278
+辞庙	ci miao	1280
+刺青	ci qing	1279
+攒锋	cuan feng	134
+淬锋	cui feng	1277
+淬锋药	cui feng yao	1275
+淬锋油	cui feng you	1276
+淬火	cui huo	1274
+翠玉茵	cui yu yin	1273
+错金	cuo jin	1272
+大鹅	da e	1269
+大黑	da hei	1268
+打马棋	da ma qi	1271
+大麋	da mi	1267
+大外功	da wai gong	1265
+大有所为	da you suo wei	1266
+打桩	da zhuang	1270
+代驾	dai jia	1264
+丹房	dan fang	1263
+丹炉	dan lu	1262
+箪食	dan si	1258
+单抬	dan tai	1259
+丹崖红枫林	dan ya hong feng lin	1261
+丹崖灵芝	dan ya ling zhi	1260
+当垆	dang lu	1256
+稻禾	dao he	1254
+刀谱	dao pu	1255
+道心	dao xin	1252
+道藏	dao zang	1251
+盗跖	dao zhi	1253
+德音	de yin	1250
+登楼	deng lou	1249
+等身	deng shen	1247
+灯芯	deng xin	1248
+第二阶段	di er jie duan	1240
+地宫	di gong	1243
+地火	di huo	1242
+地脉	di mai	1244
+笛谱	di pu	1246
+第三阶段	di san jie duan	1239
+砥石	di shi	1245
+递帖	di tie	1241
+第一阶段	di yi jie duan	1238
+点断苍烟	dian duan cang yan	1237
+佃户	dian hu	1235
+点香	dian xiang	1236
+雕版	diao ban	1234
+雕花窗	diao hua chuang	1233
+吊脚楼	diao jiao lou	1232
+调律	diao lv	467
+调律铭文	diao lv ming wen	466
+钓线	diao xian	1231
+蝶舞	die wu	1230
+定榜	ding bang	1228
+丁兰	ding lan	1229
+定身	ding shen	1227
+定音	ding yin	1226
+定音铭文	ding yin ming wen	1225
+东阙公子	dong que gong zi	1224
+动势	dong shi	1222
+冬狩	dong shou	1223
+洞天	dong tian	1221
+斗茶	dou cha	1220
+斗酒	dou jiu	1219
+赌筹	du chou	1218
+渡舟	du zhou	1217
+锻打	duan da	1215
+断档	duan dang	1211
+锻坊	duan fang	1216
+断韧	duan ren	1212
+断招	duan zhao	1213
+断罪	duan zui	1214
+堆塑	dui su	1210
+对弈	dui yi	1209
+遁走	dun zou	1208
+多道剑气	duo dao jian qi	1207
+垛口	duo kou	1203
+夺韧	duo ren	1204
+夺势	duo shi	1206
+夺真气	duo zhen qi	1205
+恶客	e ke	1201
+遏云	e yun	1202
+恩仇抉择	en chou jue ze	1199
+恩仇入庙	en chou ru miao	1200
+耳环	er huan	1198
+二乔	er qiao	1197
+发饰	fa shi	1196
+繁花	fan hua	1191
+繁花谍影	fan hua die ying	1190
+繁花值	fan hua zhi	1189
+蕃客	fan ke	1194
+帆樯	fan qiang	1195
+蕃商	fan shang	1193
+繁弦	fan xian	1192
+梵音	fan yin	1188
+放排翁	fang pai weng	1185
+方士	fang shi	1187
+坊主	fang zhu	1186
+非攻	fei gong	1182
+飞隼套	fei sun tao	1184
+飞鸢	fei yuan	1183
+焚烬	fen jin	1181
+烽堡	feng bao	1180
+逢春	feng chun	1170
+烽堠	feng hou	1179
+烽火台	feng huo tai	1177
+封龙山	feng long shan	1171
+封脉	feng mai	1173
+俸钱	feng qian	1169
+枫蕊	feng rui	1176
+烽燧	feng sui	1178
+封招	feng zhao	1172
+封桩库	feng zhuang ku	1175
+封桩库秘辛	feng zhuang ku mi xin	1174
+佛灯	fo deng	1168
+佛光顶	fo guang ding	1167
+佛龛	fo kan	1166
+佛爷寨	fo ye zhai	1165
+腐草	fu cao	1159
+赋曲	fu qu	1158
+浮图	fu tu	1164
+赋闲	fu xian	1157
+府衙	fu ya	1161
+福缘	fu yuan	1162
+釜甑	fu zeng	1160
+符纸	fu zhi	1163
+覆舟	fu zhou	1156
+嘎然	ga ran	1154
+干戈	gan ge	1153
+赶山	gan shan	1151
+甘棠	gan tang	1152
+港汊	gang cha	1150
+缸炉烧饼	gang lu shao bing	1149
+高堂野客	gao tang ye ke	1148
+镐头	gao tou	1147
+隔岸	ge an	1143
+戈矛	ge mao	1146
+隔扇	ge shan	1142
+硌石	ge shi	1141
+格物	ge wu	1145
+格物造诣	ge wu zao yi	1144
+根雕	gen diao	1139
+耕牛	geng niu	1138
+工尺	gong che	1137
+功德池	gong de chi	1131
+功德祈福	gong de qi fu	1130
+功德商店	gong de shang dian	1129
+功德香	gong de xiang	1128
+弓匠	gong jiang	1136
+弓玦	gong jue	1135
+弓玦纹饰	gong jue wen shi	1133
+弓玦武学增效	gong jue wu xue zeng xiao	1134
+贡香	gong xiang	1132
+谷仓	gu cang	1123
+故道	gu dao	1118
+鼓角	gu jiao	1121
+古旧书卷	gu jiu shu juan	1124
+故垒	gu lei	1117
+鼓谱	gu pu	1120
+固气散	gu qi san	1119
+蛊术	gu shu	1122
+古乐	gu yue	1125
+孤云	gu yun	1126
+孤忠不辞	gu zhong bu ci	1127
+挂饰	gua shi	1116
+官差	guan chai	1113
+观潮客	guan chao ke	1115
+冠带	guan dai	1111
+官邸	guan di	1112
+观想	guan xiang	1114
+光尘	guang chen	1110
+广陌	guang mo	1109
+归参鹿肉汤	gui can lu rou tang	1108
+鬼公子	gui gong zi	1104
+鬼火	gui huo	1103
+龟甲	gui jia	1105
+鬼面	gui mian	1102
+鬼市	gui shi	1101
+鬼市掮客	gui shi qian ke	1100
+归燕经	gui yan jing	1107
+归葬	gui zang	1106
+桂棹	gui zhao	1099
+椁室	guo shi	1098
+海捕文书	hai bu wen shu	1097
+海岱有朋来赛季	hai dai you peng lai sai ji	1096
+海塘	hai tang	1095
+捍海塘	han hai tang	1093
+捍海堰	han hai yan	1092
+寒潭	han tan	1094
+蒿草	hao cao	1091
+耗竭	hao jie	1090
+河伯	he bo	1089
+河伯祀堂	he bo si tang	1088
+荷风	he feng	1085
+壑谷	he gu	1083
+河清难俟	he qing nan si	1087
+河田鸡	he tian ji	1086
+荷衣	he yi	1084
+黑财神	hei cai shen	1082
+黑财神钱庄	hei cai shen qian zhuang	1081
+黑石	hei shi	1080
+痕印	hen yin	1079
+横笛	heng di	1077
+恒沙	heng sha	1078
+红枫蕊	hong feng rui	1076
+红绡	hong xiao	1075
+候潮	hou chao	1073
+侯馆	hou guan	1074
+后摇	hou yao	1072
+胡饼	hu bing	1070
+呼单	hu dan	1071
+湖底蚌珠	hu di bang zhu	1066
+虎符	hu fu	1065
+胡笳	hu jia	1068
+壶觞	hu shang	1067
+胡旋舞	hu xuan wu	1069
+话本	hua ben	1057
+华表	hua biao	1060
+华灯	hua deng	1061
+花毽魁主	hua jian kui zhu	1064
+画角	hua jiao	1059
+画片	hua pian	1058
+花上月令	hua shang yue ling	1062
+花似锦	hua si jin	1063
+怀刃	huai ren	1056
+淮水	huai shui	1055
+环佩	huan pei	1053
+浣纱	huan sha	1052
+欢宴	huan yan	1054
+荒祠	huang ci	1051
+簧管	huang guan	1049
+黄粱	huang liang	1050
+慧根	hui gen	1043
+灰浆	hui jiang	1048
+绘卷	hui juan	1044
+回澜	hui lan	1047
+回廊	hui lang	1045
+回雁	hui yan	1046
+魂灯	hun deng	1042
+混江	hun jiang	1041
+火迸金星	huo beng jin xing	1036
+货单	huo dan	1035
+活计	huo ji	1040
+货郎	huo lang	1034
+火漆	huo qi	1038
+活人医	huo ren yi	1039
+惑心	huo xin	1033
+火折子	huo zhe zi	1037
+棘丛	ji cong	1026
+寄棺主	ji guan zhu	1024
+积矩九剑	ji ju jiu jian	1031
+祭傀儡	ji kui lei	1023
+笄礼	ji li	1028
+羁旅商人	ji lv shang ren	1029
+汲水	ji shui	1027
+积薪为坛	ji xin wei tan	1030
+给养	ji yang	1140
+祭仪	ji yi	1022
+祭灶	ji zao	1021
+集字	ji zi	1025
+鸡子羹	ji zi geng	1032
+珈琲	jia bei	1019
+家财万贯	jia cai wan guan	1017
+家大业大	jia da ye da	1018
+假面	jia mian	1008
+家酿	jia niang	1013
+袈裟	jia sha	1012
+假石	jia shi	1009
+枷索	jia suo	1020
+葭苇	jia wei	1011
+家业	jia ye	1016
+家业建材	jia ye jian cai	1015
+家业商店	jia ye shang dian	1014
+甲胄	jia zhou	1010
+鉴宝	jian bao	998
+兼济	jian ji	1006
+剑谱	jian pu	1003
+剑器舞	jian qi wu	1004
+剑武学增效	jian wu xue zeng xiao	1001
+谏言	jian yan	999
+剑缨	jian ying	1000
+剑影藏心	jian ying cang xin	1002
+笺纸	jian zhi	1007
+剪烛	jian zhu	1005
+姜桂	jiang gui	995
+绛纱	jiang sha	993
+江滩	jiang tan	996
+江无浪	jiang wu lang	997
+匠作	jiang zuo	994
+窖藏	jiao cang	989
+交契	jiao qi	992
+焦尾	jiao wei	991
+礁岩	jiao yan	990
+阶墀	jie chi	988
+戒牒	jie die	982
+解厄	jie e	984
+解缚	jie fu	983
+街鼓	jie gu	987
+劫火	jie huo	986
+结义	jie yi	985
+金蟾腾跃	jin chan teng yue	981
+金疮药	jin chuang yao	980
+锦缎	jin duan	969
+尽欢	jin huan	966
+禁疗	jin liao	962
+金鳞阙	jin lin que	979
+金明池	jin ming chi	978
+金明问道	jin ming wen dao	977
+金盘露	jin pan lu	974
+金人太簇	jin ren tai cu	976
+烬沙	jin sha	965
+近侍	jin shi	964
+金石	jin shi	975
+金饰	jin shi	973
+进香	jin xiang	963
+锦衣冠玉	jin yi guan yu	968
+瑾玉	jin yu	967
+金玉手	jin yu shou	972
+金盏	jin zhan	971
+金章	jin zhang	970
+竞宝大会	jing bao da hui	954
+经幢	jing chuang	960
+井栏	jing lan	957
+镜菱花	jing ling hua	951
+京洛	jing luo	961
+经脉	jing mai	958
+净瓶	jing ping	955
+镜潭	jing tan	952
+经堂	jing tang	959
+敬亭	jing ting	953
+景行	jing xing	956
+酒筹	jiu chou	950
+臼杵	jiu chu	935
+酒坊	jiu fang	949
+酒葫芦	jiu hu lu	948
+九间当铺	jiu jian dang pu	942
+九流门	jiu liu men	943
+酒旗	jiu qi	947
+九曲惊神枪	jiu qu jing shen qiang	940
+九蕊	jiu rui	941
+酒坛	jiu tan	946
+旧墟	jiu xu	936
+酒肴	jiu yao	945
+九酝春酒	jiu yun chun jiu	939
+酒盏	jiu zhan	944
+九种美酒	jiu zhong mei jiu	938
+韭菹	jiu zu	937
+举鼎	ju ding	931
+句读	ju dou	930
+聚怪	ju guai	927
+拘魂	ju hun	934
+拒马	ju ma	928
+掬水	ju shui	932
+居延	ju yan	933
+巨鼋	ju yuan	929
+卷帙	juan zhi	926
+绝响	jue xiang	924
+诀要	jue yao	925
+钧瓷	jun ci	922
+钧天梦	jun tian meng	923
+开悟	kai wu	921
+坎离	kan li	917
+勘破	kan po	920
+砍樵	kan qiao	918
+龛像	kan xiang	919
+糠秕	kang bi	916
+考校	kao jiao	915
+珂佩	ke pei	914
+客舍	ke she	912
+缂丝	ke si	911
+渴饮	ke yin	913
+箜篌	kong hou	910
+孔明灯	kong ming deng	909
+控弦	kong xian	908
+叩门	kou men	907
+苦茶	ku cha	905
+枯茱萸	ku zhu yu	906
+快马传书	kuai ma chuan shu	904
+宽袍	kuan pao	903
+款识	kuan zhi	902
+筐筥	kuang ju	901
+馈食	kui shi	900
+昆仑	kun lun	899
+昆玉	kun yu	898
+拉纤	la qian	897
+阑干	lan gan	895
+阑珊	lan shan	896
+缆绳	lan sheng	894
+浪客	lang ke	893
+酪浆	lao jiang	892
+落子华彩	lao zi hua cai	828
+擂鼓	lei gu	890
+垒石	lei shi	889
+缧绁	lei xie	891
+冷炙	leng zhi	888
+沥酒	li jiu	879
+笠帽	li mao	878
+礼聘鹅狸	li pin e li	882
+礼器	li qi	881
+醴泉	li quan	880
+离人泪	li ren lei	887
+离人泪酒肆	li ren lei jiu si	886
+梨园	li yuan	885
+梨园班主	li yuan ban zhu	884
+梨园旧典	li yuan jiu dian	883
+炼骨	lian gu	873
+莲花禅院据点	lian hua chan yuan ju dian	875
+莲花鱼包	lian hua yu bao	876
+敛衽	lian ren	874
+莲帷	lian wei	877
+炼药	lian yao	872
+良弓	liang gong	871
+粮秣	liang mo	869
+梁木	liang mu	870
+两仪	liang yi	868
+蓼蓝	liao lan	867
+猎夫	lie fu	865
+猎马	lie ma	866
+临风	lin feng	862
+临津渡	lin jin du	864
+临津渡船夫	lin jin du chuan fu	863
+令符	ling fu	854
+灵龛	ling kan	860
+绫罗	ling luo	857
+令旗	ling qi	853
+领旗	ling qi	855
+灵台	ling tai	861
+灵犀	ling xi	859
+聆杏村	ling xing cun	856
+灵韵	ling yun	858
+鎏金多宝匣	liu jin duo bao xia	851
+鎏金铜片	liu jin tong pian	850
+鎏金造像	liu jin zao xiang	849
+溜索	liu suo	852
+流霞草	liu xia cao	847
+六爻	liu yao	845
+留影	liu ying	848
+笼灯	long deng	841
+陇上	long shang	840
+龙王归位	long wang gui wei	842
+龙王庙	long wang miao	843
+龙纹玉佩	long wen yu pei	844
+搂船	lou chuan	839
+漏刻	lou ke	838
+芦笛	lu di	837
+六合	lu he	846
+辘轳	lu lu	834
+鹭鸶	lu si	833
+芦苇荡	lu wei dang	836
+鹿蕈双珍煲	lu xun shuang zhen bao	835
+乱麻	luan ma	829
+掠影	lue ying	830
+落照	luo zhao	827
+履迹	lv ji	832
+律吕	lv lv	831
+马鞍	ma an	823
+马帮	ma bang	821
+马鞭	ma bian	822
+马镫	ma deng	824
+马厩	ma jiu	826
+马料	ma liao	825
+摩挲	ma sa	780
+马贼	ma zei	820
+买山	mai shan	819
+卖炭翁	mai tan weng	818
+满帆	man fan	817
+漫卷	man juan	815
+曼舞	man wu	816
+芒鞋	mang xie	814
+卯酒	mao jiu	812
+茅棚	mao peng	813
+卯时	mao shi	811
+冒雨	mao yu	810
+眉黛	mei dai	808
+媒婆	mei po	807
+梅坞	mei wu	809
+门客	men ke	806
+门楣	men mei	805
+门派宝箱	men pai bao xiang	804
+门派服饰	men pai fu shi	801
+门派密卷	men pai mi juan	803
+门派任务	men pai ren wu	800
+门派商店	men pai shang dian	802
+扪心	men xin	799
+秘宝商人	mi bao shang ren	796
+米糕	mi gao	797
+蜜饯	mi jian	793
+靡靡	mi mi	798
+秘钥	mi yao	795
+秘药残页	mi yao can ye	794
+绵绸	mian chou	792
+面饰	mian shi	791
+描金	miao jin	790
+妙妙喵	miao miao miao	788
+妙算	miao suan	789
+缗钱	min qian	515
+明川药典	ming chuan yao dian	787
+明川医馆	ming chuan yi guan	786
+铭光	ming guang	782
+明晦同尘	ming hui tong chen	785
+鸣金虹	ming jin hong	784
+鸣金影	ming jin ying	783
+名片	ming pian	781
+莫愁	mo chou	770
+陌刀	mo dao	772
+默祷	mo dao	767
+磨刀石	mo dao shi	773
+默记	mo ji	775
+磨剑	mo jian	774
+墨客	mo ke	768
+墨门	mo men	777
+墨门阋墙	mo men xi qiang	776
+陌钱	mo qian	771
+墨山道	mo shan dao	779
+墨山道主	mo shan dao zhu	778
+莫子莺	mo zi ying	769
+木雕	mu diao	764
+木牍	mu du	763
+牧歌	mu ge	762
+木梁	mu liang	765
+木人桩	mu ren zhuang	766
+暮云	mu yun	761
+衲衣	na yi	760
+衲子	na zi	759
+南吕传响赛季	nan lv chuan xiang sai ji	758
+难鸣	nan ming	757
+囊药	nang yao	756
+酿泉	niang quan	754
+酿松苓	niang song ling	755
+孽障	nie zhang	753
+凝露	ning lu	751
+凝神膏	ning shen gao	750
+凝神章	ning shen zhang	749
+宁息	ning xi	752
+牛轭	niu e	748
+怒虎无双	nu hu wu shuang	746
+弩机	nu ji	747
+怒斩马	nu zhan ma	745
+暖炉	nuan lu	744
+沤麻	ou ma	743
+排筏	pai fa	742
+牌符	pai fu	741
+盘缠	pan chan	740
+磐心锁	pan xin suo	739
+袍泽	pao ze	738
+炮仗	pao zhang	737
+辔头	pei tou	734
+佩玉	pei yu	735
+胚子	pei zi	736
+烹茶	peng cha	733
+披帛	pi bo	732
+披甲	pi jia	731
+琵琶谱	pi pa pu	730
+偏将	pian jiang	729
+偏师	pian shi	728
+漂橹	piao lu	726
+飘萍	piao ping	727
+票引	piao yin	725
+品茗	pin ming	724
+瓶花	ping hua	720
+平澜起风波赛季	ping lan qi feng bo sai ji	722
+平澜书院	ping lan shu yuan	723
+平野原	ping ye yuan	721
+破韧	po ren	714
+婆娑影	po suo ying	719
+破招	po zhao	713
+破竹尘	po zhu chen	718
+破竹风	po zhu feng	717
+破竹鸢	po zhu yuan	716
+破竹樽	po zhu zun	715
+蒲团	pu tuan	712
+旗幡	qi fan	706
+启封	qi feng	702
+起卦	qi gua	701
+起灵	qi ling	699
+起锚	qi mao	698
+棋谱	qi pu	704
+乞巧	qi qiao	703
+起誓	qi shi	700
+契书	qi shu	697
+旗亭	qi ting	705
+七弦	qi xian	711
+栖鸦	qi ya	709
+祈愿符	qi yuan fu	708
+祈愿树	qi yuan shu	707
+柒盏	qi zhan	710
+铅华	qian hua	687
+乾坤定	qian kun ding	685
+千秋	qian qiu	695
+牵丝	qian si	693
+牵丝霖	qian si lin	691
+牵丝武库	qian si wu ku	689
+牵丝纤维	qian si xian wei	688
+牵丝翊	qian si yi	692
+牵丝玉	qian si yu	690
+浅滩	qian tan	684
+千香引魂蛊	qian xiang yin hun gu	696
+千夜	qian ye	694
+乾元	qian yuan	686
+羌笛	qiang di	682
+羌簧草	qiang huang cao	683
+樵夫	qiao fu	680
+巧匠	qiao jiang	677
+樵客	qiao ke	681
+谯楼	qiao lou	678
+樵薪	qiao xin	679
+峭崖	qiao ya	676
+窃符	qie fu	674
+怯寒	qie han	675
+伽蓝	qie lan	1155
+琴谱	qin pu	672
+禽戏	qin xi	671
+秦筝	qin zheng	673
+清风	qing feng	657
+清河	qing he	660
+清河八大碗	qing he ba da wan	659
+清河游侠	qing he you xia	658
+清涧	qing jian	656
+清醮	qing jiao	654
+清酒	qing jiu	665
+清澜	qing lan	655
+青礞石	qing meng shi	670
+清商乐	qing shang le	663
+青瓦	qing wa	669
+青溪	qing xi	668
+青溪司事	qing xi si shi	667
+清心圃	qing xin pu	666
+清营散	qing ying san	664
+清玉岸	qing yu an	662
+清粥	qing zhou	661
+琼玖	qiong jiu	652
+穹庐	qiong lu	653
+秋猎	qiu lie	650
+囚笼	qiu long	648
+虬髯	qiu ran	649
+丘墟	qiu xu	651
+求药	qiu yao	647
+去疾	qu ji	643
+曲牌	qu pai	646
+曲谱	qu pu	645
+渠堰	qu yan	644
+榷场	que chang	642
+榷货	que huo	641
+染坊工	ran fang gong	639
+染缸	ran gang	640
+染织	ran zhi	638
+饶鼓	rao gu	637
+热炙	re zhi	636
+忍冬	ren dong	633
+任嘉钰	ren jia yu	631
+人傩	ren nuo	635
+仁心	ren xin	634
+认穴	ren xue	632
+戎车	rong che	630
+荣枯	rong ku	628
+戎帐	rong zhang	629
+熔铸	rong zhu	627
+鞣皮	rou pi	626
+肉脯	rou pu	625
+缛彩	ru cai	621
+儒冠	ru guan	622
+如寄	ru ji	624
+如是愿套装	ru shi yuan tao zhuang	623
+阮郎归	ruan lang gui	620
+撒网	sa wang	619
+三排	san pai	618
+三垣	san yuan	617
+桑园	sang yuan	616
+缫丝	sao si	615
+瑟琶	se pa	614
+膳房	shan fang	609
+山神庙	shan shen miao	613
+膻腥	shan xing	610
+山楹	shan ying	611
+山月无影	shan yue wu ying	612
+赏灯	shang deng	606
+商调	shang diao	608
+上供	shang gong	605
+商客	shang ke	607
+上弦	shang xian	604
+芍圃	shao pu	602
+哨塔	shao ta	601
+烧窑	shao yao	603
+射覆	she fu	598
+蛇郎中	she lang zhong	600
+麝囊	she nang	596
+舍身	she shen	599
+射艺	she yi	597
+神祠	shen ci	589
+身甲	shen jia	594
+深涧	shen jian	592
+神龛	shen kan	590
+蜃楼	shen lou	595
+神面	shen mian	591
+身契	shen qi	593
+沈檀	shen tan	588
+绳镖	sheng biao	584
+绳镖巧匠	sheng biao qiao jiang	583
+升帆	sheng fan	587
+胜迹	sheng ji	579
+升阶	sheng jie	586
+省身	sheng shen	580
+绳文	sheng wen	582
+绳武	sheng wu	581
+笙箫	sheng xiao	585
+市舶	shi bo	552
+石础	shi chu	572
+师传	shi chuan	577
+食箪	shi dan	558
+释典	shi dian	544
+失舵	shi duo	578
+识海	shi hai	562
+食盒	shi he	559
+拭剑	shi jian	546
+试剑	shi jian	548
+诗笺	shi jian	574
+试剑关卡	shi jian guan qia	547
+石匠	shi jiang	571
+史卷	shi juan	557
+使君	shi jun	556
+石龛	shi kan	569
+石刻	shi ke	570
+市侩	shi kuai	551
+师门	shi men	576
+师门任务	shi men ren wu	575
+石碾	shi nian	567
+石弩	shi nu	568
+石哨	shi shao	566
+士绅	shi shen	553
+石兽	shi shou	565
+石榻	shi ta	564
+侍童	shi tong	550
+识途	shi tu	561
+室韦	shi wei	545
+石匣	shi xia	563
+拾薪	shi xin	560
+始兴	shi xing	554
+侍药	shi yao	549
+施药	shi yao	573
+矢镞	shi zu	555
+寿桃	shou tao	543
+授艺	shou yi	542
+戍堡	shu bao	536
+树碑	shu bei	533
+书简	shu jian	541
+书吏	shu li	540
+疏篱	shu li	538
+书肆	shu si	539
+熟铜	shu tong	537
+戍卒	shu zu	535
+束罪阁	shu zui ge	534
+栓索	shuan suo	532
+霜天白夜	shuang tian bai ye	531
+水牢	shui lao	530
+水榭	shui xie	529
+水驿	shui yi	528
+顺流	shun liu	527
+说媒	shuo mei	526
+说书话本	shuo shu hua ben	525
+说书人	shuo shu ren	524
+私渡	si du	519
+思凡	si fan	520
+思过	si guo	521
+司南剑客	si nan jian ke	517
+司事令牌	si shi ling pai	516
+丝绦	si tao	523
+私盐	si yan	518
+丝竹	si zhu	522
+塑佛	su fo	510
+素笺	su jian	513
+素琴	su qin	512
+俗曲	su qu	514
+宿营	su ying	511
+算筹	suan chou	509
+岁贡	sui gong	508
+岁时	sui shi	507
+笋脯	sun pu	506
+娑罗	suo luo	505
+索绳	suo sheng	504
+拓碑纸	ta bei zhi	443
+踏春舞	ta chun wu	503
+踏歌	ta ge	502
+踏雪舞	ta xue wu	501
+踏岳寻珍	ta yue xun zhen	500
+踏云	ta yun	499
+太仓粟	tai cang su	495
+太簇	tai cu	496
+苔痕	tai hen	497
+太平锁	tai ping suo	494
+台榭	tai xie	498
+探马	tan ma	493
+澹台	tan tai	1257
+叹惋	tan wan	492
+汤饼	tang bing	491
+唐横刀	tang heng dao	488
+汤沐	tang mu	490
+搪塞	tang se	487
+唐新词	tang xin ci	489
+逃遁	tao dun	486
+韬略	tao lue	485
+淘沙	tao sha	484
+题跋	ti ba	483
+剃度	ti du	481
+醍醐	ti hu	482
+替罪	ti zui	480
+天工	tian gong	479
+天工淬火油	tian gong cui huo you	478
+天工开物	tian gong kai wu	477
+天椂	tian lu	476
+天怒刀法	tian nu dao fa	475
+田齐寨	tian qi zhai	471
+天泉	tian quan	474
+天泉长老	tian quan zhang lao	473
+恬然	tian ran	469
+天上来	tian shang lai	472
+田英	tian ying	470
+条案	tiao an	468
+铁箭头	tie jian tou	464
+铁身决	tie shen jue	465
+铁砚	tie yan	463
+听梅点雪	ting mei dian xue	462
+停桡	ting rao	460
+亭障	ting zhang	461
+通宝	tong bao	458
+筒车	tong che	453
+通传	tong chuan	459
+铜钩	tong gou	455
+铜钥匙	tong yao shi	454
+同游	tong you	457
+同游合影	tong you he ying	456
+透骨	tou gu	447
+投壶	tou hu	449
+偷师	tou shi	452
+偷师关卡	tou shi guan qia	451
+偷师有道	tou shi you dao	450
+投帖	tou tie	448
+图卷	tu juan	445
+突骑	tu qi	446
+拓包	tuo bao	444
+拓印	tuo yin	442
+瓦当	wa dang	441
+瓦釜	wa fu	440
+瓦舍	wa she	439
+瓦肆	wa si	438
+外防	wai fang	437
+外功抗性	wai gong kang xing	436
+万籁风拂雪	wan lai feng fu xue	432
+万籁雪知风	wan lai xue zhi feng	431
+万胜镇	wan sheng zhen	433
+顽石	wan shi	435
+晚雪间	wan xue jian	434
+望楼	wang lou	429
+往生	wang sheng	430
+望月婵媛	wang yue chan yuan	428
+围猎	wei lie	426
+帷帽女	wei mao nv	427
+唯善	wei shan	425
+渭水	wei shui	420
+畏途	wei tu	421
+未央城	wei yang cheng	423
+未央名望	wei yang ming wang	422
+委羽	wei yu	424
+问卜	wen bu	414
+文津馆	wen jin guan	418
+文津馆学士	wen jin guan xue shi	417
+温酒	wen jiu	419
+闻香	wen xiang	415
+问药	wen yao	413
+纹银	wen yin	416
+瓮城	weng cheng	412
+斡旋	wo xuan	410
+涡旋	wo xuan	411
+雾霭	wu ai	382
+武变	wu bian	400
+舞绸	wu chou	385
+舞绸武学	wu chou wu xue	384
+武胆	wu dan	399
+武德司令牌	wu de si ling pai	390
+武德司水牢	wu de si shui lao	391
+悟法	wu fa	383
+武库	wu ku	398
+舞绫鼓	wu ling gu	389
+乌鹭卷	wu lu juan	408
+舞马人	wu ma ren	388
+无门无派	wu men wu pai	402
+无名剑法	wu ming jian fa	406
+无名将军	wu ming jiang jun	404
+无名枪法	wu ming qiang fa	405
+无名心法	wu ming xin fa	403
+武评	wu ping	397
+武人	wu ren	396
+乌纱红漪	wu sha hong yi	409
+无生蛊	wu sheng gu	407
+舞狮戏台	wu shi xi tai	386
+舞狮兄弟	wu shi xiong di	387
+武心	wu xin	395
+武学残页	wu xue can ye	394
+武学技	wu xue ji	392
+武学造诣	wu xue zao yi	393
+无以为家	wu yi wei jia	401
+戏绸	xi chou	373
+洗词条	xi ci tiao	375
+席地	xi di	376
+隙风	xi feng	368
+戏鼓	xi gu	372
+溪涧	xi jian	377
+喜轿	xi jiao	374
+犀角	xi jiao	379
+戏枪	xi qiang	371
+戏神	xi shen	370
+西十字街	xi shi zi jie	381
+戏匣	xi xia	369
+锡杖	xi zhang	378
+夕照	xi zhao	380
+下弦	xia xian	367
+夏耘	xia yun	366
+闲步	xian bu	360
+舷窗	xian chuang	357
+弦歌	xian ge	361
+鲜脍	xian kuai	362
+衔枚	xian mei	358
+贤契	xian qi	359
+显圣	xian sheng	356
+仙坛	xian tan	364
+线香	xian xiang	355
+仙幢	xian zhuang	365
+先琢模式	xian zhuo mo shi	363
+香案	xiang an	352
+相卜	xiang bu	354
+香膏	xiang gao	351
+香灰	xiang hui	350
+响箭	xiang jian	342
+厢军	xiang jun	345
+香蜡	xiang la	349
+襄礼	xiang li	344
+祥麟	xiang lin	343
+相马	xiang ma	339
+香茗	xiang ming	348
+巷陌	xiang mo	340
+香帕	xiang pa	347
+相思语	xiang si yu	353
+向晚	xiang wan	341
+香烛	xiang zhu	346
+箫管	xiao guan	338
+萧翰	xiao han	337
+销金窟	xiao jin ku	333
+啸聚	xiao ju	331
+硝石	xiao shi	334
+萧史	xiao shi	336
+萧吟千浪	xiao yin qian lang	335
+晓钟	xiao zhong	332
+写经	xie jing	329
+谢乐乐	xie le le	326
+蟹酿橙	xie niang cheng	327
+卸势	xie shi	328
+偕行	xie xing	330
+薪柴	xin chai	317
+心灯	xin deng	325
+心法残页	xin fa can ye	324
+心法置换	xin fa zhi huan	323
+心诀	xin jue	322
+心力	xin li	319
+心力上限	xin li shang xian	318
+信香	xin xiang	316
+心印	xin yin	321
+信札	xin zha	315
+心斋	xin zhai	320
+星槎	xing cha	314
+杏花不见	xing hua bu jian	306
+幸会	xing hui	305
+醒酒令	xing jiu ling	307
+刑具	xing ju	312
+行路	xing lu	310
+行囊	xing nang	309
+腥膻	xing shan	313
+行商	xing shang	311
+邢窑	xing yao	308
+熊有成竹套装	xiong you cheng zhu tao zhuang	304
+修船	xiu chuan	303
+修篁	xiu huang	302
+绣帕	xiu pa	301
+须弥	xu mi	300
+虚实	xu shi	299
+徐行	xu xing	298
+絮语	xu yu	297
+玄帝观	xuan di guan	295
+选锋	xuan feng	290
+悬壶	xuan hu	292
+渲墨	xuan mo	288
+泫然	xuan ran	289
+悬丝	xuan si	291
+玄铁	xuan tie	294
+玄武	xuan wu	296
+玄音	xuan yin	293
+学宫	xue gong	284
+雪狸儿	xue li er	283
+靴履	xue lv	286
+血誓	xue shi	281
+血书	xue shu	282
+靴筒	xue tong	287
+靴衣	xue yi	285
+巡捕腰牌	xun bu yao pai	279
+巽风	xun feng	277
+寻心	xun xin	280
+浔阳	xun yang	278
+殷红	yan hong	206
+燕叽	yan ji	264
+燕叽贺寿徽章	yan ji he shou hui zhang	263
+岩礁	yan jiao	272
+檐角	yan jiao	269
+衍九矢	yan jiu shi	268
+掩卷	yan juan	267
+燕乐	yan le	265
+烟柳套	yan liu tao	276
+延绵	yan mian	273
+岩书	yan shu	271
+雁书	yan shu	266
+烟水荷	yan shui he	275
+砚台	yan tai	259
+焰硝	yan xiao	258
+谚谣	yan yao	256
+宴饮	yan yin	257
+盐引	yan yin	270
+烟雨	yan yu	274
+燕云十六声	yan yun shi liu sheng	262
+燕云游侠	yan yun you xia	261
+雁字	yan zi	260
+养蜂	yang feng	252
+养蛊	yang gu	251
+阳关	yang guan	254
+扬眉兔气表情包	yang mei tu qi biao qing bao	255
+阳燧	yang sui	253
+漾舟	yang zhou	250
+遥拜	yao bai	249
+药匙	yao chi	240
+药鼎	yao ding	247
+药臼	yao jiu	246
+药囊	yao nang	241
+药碾	yao nian	245
+药圃	yao pu	242
+曜日	yao ri	238
+药筛	yao shai	244
+瑶台	yao tai	248
+药童	yao tong	243
+药引	yao yin	239
+野鸨肉	ye bao rou	237
+夜泊	ye bo	234
+野渡	ye du	235
+野果	ye guo	236
+夜香	ye xiang	232
+夜巡	ye xun	233
+医案	yi an	225
+异宝	yi bao	214
+衣钵	yi bo	229
+异草	yi cao	215
+忆春山套装	yi chun shan tao zhuang	218
+医方	yi fang	224
+医工	yi gong	227
+仪轨	yi gui	222
+医籍	yi ji	223
+艺伎	yi ji	216
+医简	yi jian	226
+衣袂	yi mei	228
+逸民	yi min	209
+宜男	yi nan	221
+易伤	yi shang	210
+易水歌	yi shui ge	211
+饴糖	yi tang	220
+一苇	yi wei	231
+翊卫	yi wei	208
+舣舟	yi zhou	219
+一炷香	yi zhu xiang	230
+义庄	yi zhuang	217
+弈子	yi zi	213
+弈子心算	yi zi xin suan	212
+阴兵借道	yin bing jie dao	207
+银锭	yin ding	204
+吟哦	yin e	205
+寅时	yin shi	201
+印绶	yin shou	198
+饮宴	yin yan	199
+银钥匙	yin yao shi	203
+饮羽套	yin yu tao	200
+银质马鞭	yin zhi ma bian	202
+影壁	ying bi	190
+营仓烧饼	ying cang shao bing	192
+影灯	ying deng	191
+迎帆	ying fan	193
+应和	ying he	189
+璎珞	ying luo	197
+迎神	ying shen	194
+萤石	ying shi	196
+荧渊	ying yuan	195
+硬直	ying zhi	188
+咏赋	yong fu	185
+佣工	yong gong	187
+涌泉	yong quan	184
+壅土	yong tu	186
+游方	you fang	179
+游舸	you ge	177
+幽篁	you huang	183
+游民	you min	180
+友睦	you mu	176
+游骑	you qi	181
+幽泉	you quan	182
+酉时	you shi	174
+有司	you si	175
+游丝	you si	178
+语谶	yu chen	164
+玉匙	yu chi	162
+羽箭	yu jian	168
+雨笠	yu li	166
+渔猎	yu lie	171
+渔篓	yu lou	173
+玉楼春	yu lou chun	163
+榆钱	yu qian	169
+御膳	yu shan	158
+雨师	yu shi	165
+御手	yu shou	157
+渔翁	yu weng	172
+浴血难度	yu xue nan du	159
+羽衣	yu yi	167
+玉簪	yu zan	161
+渔舟	yu zhou	170
+玉轴	yu zhou	160
+怨笛	yuan di	146
+圆雕	yuan diao	150
+远帆	yuan fan	148
+圆寂	yuan ji	151
+元精	yuan jing	156
+垣墙	yuan qiang	152
+元戎	yuan rong	155
+猿啼	yuan ti	149
+元夕	yuan xi	154
+元印	yuan yin	153
+苑囿	yuan you	147
+岳渎	yue du	143
+越窑	yue yao	142
+约战	yue zhan	145
+月中师	yue zhong shi	144
+云板	yun ban	141
+云槎	yun cha	140
+云辔	yun pei	139
+云岫	yun xiu	138
+云栈	yun zhan	137
+杂症	za zheng	136
+栽花	zai hua	135
+暂歇	zan xie	133
+葬花吟	zang hua yin	132
+皂隶	zao li	129
+灶神	zao shen	131
+灶膛	zao tang	130
+泽国	ze guo	128
+择善	ze shan	127
+增伤	zeng shang	126
+瞻拜	zhan bai	125
+栈房	zhan fang	121
+占候	zhan hou	122
+斩蛟	zhan jiao	124
+斩杀线	zhan sha xian	123
+章草	zhang cao	120
+掌灯	zhang deng	118
+樟木	zhang mu	119
+仗头木偶	zhang tou mu ou	117
+照壁	zhao bi	112
+招幡	zhao fan	116
+招魂	zhao hun	115
+昭明	zhao ming	114
+沼蛙肉	zhao wa rou	113
+蛰虫	zhe chong	110
+鹧鸪	zhe gu	107
+折戟沉沙	zhe ji chen sha	111
+赭石	zhe shi	109
+柘枝舞	zhe zhi wu	108
+镇关吼	zhen guan hou	102
+枕寒流套装	zhen han liu tao zhuang	103
+真解	zhen jie	105
+镇守	zhen shou	100
+镇守不羡仙	zhen shou bu xian xian	92
+镇守春秋别馆	zhen shou chun qiu bie guan	96
+镇守风雪岱山	zhen shou feng xue dai shan	90
+镇守封桩库	zhen shou feng zhuang ku	89
+镇守佛光顶	zhen shou fo guang ding	93
+镇守功勋	zhen shou gong xun	99
+镇守捍海塘	zhen shou han hai tang	91
+镇守皇宫	zhen shou huang gong	87
+镇守金明池	zhen shou jin ming chi	97
+镇守群英鉴	zhen shou qun ying jian	98
+镇守弱水岸	zhen shou ruo shui an	95
+镇守束罪阁	zhen shou shu zui ge	88
+镇守荧渊	zhen shou ying yuan	94
+镇戍仓	zhen shu cang	101
+珍馐	zhen xiu	106
+真意	zhen yi	104
+镇纸	zhen zhi	86
+怔忡	zheng chong	82
+证道	zheng dao	80
+争戈	zheng ge	84
+筝谱	zheng pu	85
+征人归	zheng ren gui	83
+正声	zheng sheng	81
+政书	zheng shu	79
+雉堞	zhi die	59
+直裰	zhi duo	70
+值房	zhi fang	69
+织坊	zhi fang	75
+指骨	zhi gu	65
+执笏	zhi hu	71
+执戟	zhi ji	73
+旨酒	zhi jiu	66
+质库	zhi ku	63
+执礼	zhi li	72
+织娘	zhi niang	76
+滞涩	zhi se	60
+制扇师	zhi shan shi	64
+治伤	zhi shang	62
+治粟	zhi su	61
+脂尾羊	zhi wei yang	74
+支应	zhi ying	78
+知雨蛙	zhi yu wa	77
+纸鸢	zhi yuan	68
+纸札	zhi zha	67
+钟鼓楼	zhong gu lou	58
+钟磬	zhong qing	57
+仲秋	zhong qiu	56
+周本	zhou ben	52
+周常奖励	zhou chang jiang li	51
+粥糜	zhou mi	50
+咒言	zhou yan	54
+舟子	zhou zi	53
+驻跸	zhu bi	40
+主薄	zhu bo	41
+筑堤	zhu di	37
+竹钓竿	zhu diao gan	49
+竹筏	zhu fa	48
+竹篙	zhu gao	47
+铸甲师	zhu jia shi	39
+铸剑	zhu jian	38
+逐狼心经	zhu lang xin jing	42
+竹篱	zhu li	46
+竹炉	zhu lu	45
+烛台	zhu tai	43
+竹箨	zhu tuo	44
+祝英晗	zhu ying han	36
+祝由	zhu you	35
+转火	zhuan huo	34
+转阶段	zhuan jie duan	33
+篆印	zhuan yin	32
+壮丁	zhuang ding	30
+庄户	zhuang hu	31
+坠马	zhui ma	28
+追影套	zhui ying tao	29
+准提	zhun ti	27
+斫柴	zhuo chai	26
+斫琴	zhuo qin	25
+紫府	zi fu	21
+紫金品质	zi jin pin zhi	20
+资粮	zi liang	24
+梓木	zi mu	22
+自叙	zi xu	19
+缁衣	zi yi	23
+纵地摘星	zong di zhai xing	16
+宗谱	zong pu	18
+总谱	zong pu	17
+走火入魔	zou huo ru mo	15
+奏雅	zou ya	14
+俎豆	zu dou	13
+醉花阴	zui hua yin	12
+醉花阴花主	zui hua yin hua zhu	11
+醉拳客	zui quan ke	10
+醉饮	zui yin	8
+醉月	zui yue	9
+醉妆	zui zhuang	7
+尊俎	zun zu	6
+坐禅	zuo chan	1
+昨非	zuo fei	5
+佐酒	zuo jiu	4
+佐膳	zuo shan	3
+坐忘	zuo wang	2

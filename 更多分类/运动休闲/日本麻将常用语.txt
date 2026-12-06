@@ -1,0 +1,206 @@
+# 词库名称: 日本麻将常用语
+# 词库分类: 麻将
+# 词库描述: 日本麻将常用的术语和黑话
+# 词条样例: 偏听、避四、宝牌、现物、牌河
+# 解析词数: 199
+# 解析异常: 0
+
+安定段	an ding duan	72
+安全形听	an quan xing ting	160
+白蛇	bai she	91
+搬运	ban yun	33
+宝牌	bao pai	190
+本场	ben chang	138
+避四	bi si	191
+边四	bian si	48
+边张	bian zhang	172
+不点愚形	bu dian yu xing	20
+不碰下家庄家	bu peng xia jia zhuang jia	15
+场供	chang gong	104
+场均打点	chang jun da dian	47
+铳率	chong lv	111
+错海底	cuo hai di	156
+大长筋	da chang jin	22
+打一过二	da yi guo er	78
+打一过三	da yi guo san	79
+搭子	da zi	196
+呆粉	dai fen	2
+呆黑	dai hei	1
+第一排两面吃	di yi pai liang mian chi	25
+电报	dian bao	96
+豆风	dou feng	30
+兜牌	dou pai	75
+渡打	du da	51
+读食延	du shi yan	39
+对碰	dui peng	170
+对子	dui zi	168
+二度受	er du shou	125
+二择	er ze	179
+番符	fan fu	17
+凤东精神病院	feng dong jing shen bing yuan	58
+凤凰级避铳	feng huang ji bi chong	106
+凤桌	feng zhuo	31
+复合型	fu he xing	162
+副露防守	fu lu fang shou	161
+副露率	fu lu lv	154
+副露判断	fu lu pan duan	124
+副露切牌	fu lu qie pai	82
+副露锐率	fu lu rui lv	120
+浮牌	fu pai	107
+浮牌大于边张	fu pai da yu bian zhang	105
+浮牌选择	fu pai xuan ze	112
+改良	gai liang	101
+盖牌	gai pai	83
+杠宝牌	gang bao pai	140
+攻防判断	gong fang pan duan	109
+固定	gu ding	128
+观战列表	guan zhan lie biao	35
+海底	hai di	180
+好形	hao xing	4
+和了听牌连庄	he le ting pai lian zhuang	129
+和统差	he tong cha	122
+黑蛇	hei she	92
+横移动	heng yi dong	63
+后付	hou fu	197
+后付三暗刻	hou fu san an ke	118
+后引挂	hou yin gua	99
+火并	huo bing	24
+即开宝牌	ji kai bao pai	148
+加杠	jia gang	52
+间四间	jian si jian	144
+见逃	jian tao	149
+尖张	jian zhang	53
+降重	jiang zhong	10
+绞杀	jiao sha	68
+筋牌	jin pai	198
+筋三七	jin san qi	54
+局收支	ju shou zhi	71
+卡顿	ka dun	74
+坎张	kan zhang	169
+靠张	kao zhang	176
+靠张一向	kao zhang yi xiang	81
+空切	kong qie	29
+跨筋	kua jin	62
+跨筋不点	kua jin bu dian	23
+里宝	li bao	131
+里筋	li jin	100
+里目	li mu	67
+立直和率	li zhi he lv	121
+立直筋	li zhi jin	143
+立直率	li zhi shuai	155
+连对率	lian dui lv	45
+连坎	lian kan	145
+连庄	lian zhuang	174
+两面	liang mian	150
+两张现一役牌的山存判断	liang zhang xian yi yi pai de shan cun pan duan	13
+留安	liu an	146
+六搭	liu da	88
+流局	liu ju	70
+留立	liu li	64
+枚数	mei shu	87
+门清狂	men qing kuang	38
+迷彩	mi cai	113
+鸣无	ming wu	110
+摸切	mo qie	175
+默听	mo ting	163
+摩托	mo tuo	90
+牛步	niu bu	139
+糯米见逃	nuo mi jian tao	73
+偶然役	ou ran yi	42
+牌河	pai he	181
+牌河三色中张	pai he san se zhong zhang	40
+牌谱屋	pai pu wu	94
+牌山	pai shan	184
+配牌	pei pai	177
+配弃	pei qi	108
+偏听	pian ting	193
+七段	qi duan	26
+七对一向开碰	qi dui yi xiang kai peng	76
+弃胡防守	qi hu fang shou	166
+骑马	qi ma	7
+七麻第一人	qi ma di yi ren	11
+前引挂	qian yin gua	98
+强断	qiang duan	123
+切上满贯	qie shang man guan	141
+青龙	qing long	117
+全带	quan dai	115
+缺门兜牌	que men dou pai	28
+雀头退化	que tou tui hua	44
+雀头转换	que tou zhuan huan	43
+染手	ran shou	192
+三带一	san dai yi	56
+三麻	san ma	5
+三色	san se	116
+山存	shan cun	137
+山越	shan yue	159
+食残	shi can	12
+食断	shi duan	102
+食替	shi ti	134
+食下	shi xia	133
+食延	shi yan	119
+收敛	shou lian	55
+手切	shou qie	158
+手切牌间隔	shou qie pai jian ge	19
+手顺	shou shun	86
+数筋	shu jin	66
+数数	shu shu	126
+双东	shuang dong	152
+双南	shuang nan	3
+双碰	shuang peng	171
+水表网	shui biao wang	95
+四连	si lian	130
+素点	su dian	59
+算点差	suan dian cha	164
+算符	suan fu	93
+随机卡顿	sui ji ka dun	8
+特上	te shang	32
+跳符	tiao fu	85
+条件战	tiao jian zhan	46
+听牌	ting pai	199
+听牌传递	ting pai chuan di	16
+偷现	tou xian	153
+脱离范围	tuo li fan wei	77
+挖矿	wa kuang	34
+完全先付	wan quan xian fu	69
+完全一向	wan quan yi xiang	84
+王牌	wang pai	183
+无赤	wu chi	142
+五搭	wu da	89
+无关组	wu guan zu	21
+无雀头型	wu que tou xing	97
+西入	xi ru	151
+现物	xian wu	185
+先制立直	xian zhi li zhi	136
+向听数	xiang ting shu	157
+形听	xing ting	189
+序盘手顺	xu pan shou shun	49
+亚两面	ya liang mian	65
+养鱼	yang yu	61
+幺九	yao jiu	178
+一发	yi fa	195
+一副露止	yi fu lu zhi	36
+役牌宝牌	yi pai bao pai	60
+一汽	yi qi	114
+翼型	yi xing	37
+引挂	yin gua	188
+愚形	yu xing	186
+愚形两面	yu xing liang mian	27
+愚形糯米	yu xing nuo mi	127
+远筋	yuan jin	9
+越绝越有	yue jue yue you	57
+早外	zao wai	187
+早巡宣言	zao xun xuan yan	6
+炸庄	zha zhuang	165
+战鸣	zhan ming	18
+振听	zhen ting	194
+争一	zheng yi	173
+支付	zhi fu	41
+直击	zhi ji	167
+指示牌	zhi shi pai	182
+中里	zhong li	132
+中里率	zhong li lv	50
+中膨	zhong peng	80
+中途流局	zhong tu liu ju	147
+祝仪	zhu yi	103
+追立	zhui li	135
+阻挡	zu dang	14

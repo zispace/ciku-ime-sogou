@@ -1,0 +1,509 @@
+# 词库名称: 服务规范相关
+# 词库分类: 通信与无线电
+# 词库描述: 中文
+# 词条样例: 一般故障、三授权、三级经理、业务中断、业务验证、严重故障
+# 解析词数: 502
+# 解析异常: 0
+
+安全	an quan	363
+安全生产	an quan sheng chan	362
+白名单	bai ming dan	156
+白名单操作	bai ming dan cao zuo	155
+白名单操作场景	bai ming dan cao zuo chang jing	154
+版本升级	ban ben sheng ji	177
+办事处	ban shi chu	419
+办事处产品科长	ban shi chu chan pin ke zhang	418
+办事处副经理	ban shi chu fu jing li	417
+办事处经理	ban shi chu jing li	416
+办事处网络	ban shi chu wang luo	415
+备案	bei an	374
+备案延期	bei an yan qi	373
+备份	bei fen	376
+备件	bei jian	377
+备品备件	bei pin bei jian	375
+本地化信息	ben di hua xin xi	196
+闭环	bi huan	25
+变更操作	bian geng cao zuo	403
+变更操作方案	bian geng cao zuo fang an	402
+变更操作流程	bian geng cao zuo liu cheng	400
+变更操作期间	bian geng cao zuo qi jian	401
+变更单	bian geng dan	404
+标准化规范	biao zhun hua gui fan	193
+标准模板	biao zhun mu ban	192
+部门主任	bu men zhu ren	34
+参数	can shu	406
+操作	cao zuo	279
+操作安全	cao zuo an quan	265
+操作标准	cao zuo biao zhun	253
+操作标准化	cao zuo biao zhun hua	252
+操作标准化规范	cao zuo biao zhun hua gui fan	251
+操作标准化规范要求	cao zuo biao zhun hua gui fan yao qiu	250
+操作步骤	cao zuo bu zhou	249
+操作场景	cao zuo chang jing	267
+操作窗口	cao zuo chuang kou	245
+操作窗口期	cao zuo chuang kou qi	244
+操作单	cao zuo dan	270
+操作等级	cao zuo deng ji	243
+操作对象	cao zuo dui xiang	262
+操作方案	cao zuo fang an	257
+操作方案十要素	cao zuo fang an shi yao su	256
+操作风险	cao zuo feng xian	233
+操作负责人	cao zuo fu ze ren	236
+操作规范	cao zuo gui fan	238
+操作后	cao zuo hou	268
+操作计划	cao zuo ji hua	237
+操作结束	cao zuo jie shu	240
+操作类型	cao zuo lei xing	242
+操作流程	cao zuo liu cheng	248
+操作内容	cao zuo nei rong	273
+操作前	cao zuo qian	271
+操作权限	cao zuo quan xian	254
+操作人	cao zuo ren	276
+操作人员	cao zuo ren yuan	275
+操作审批流程	cao zuo shen pi liu cheng	263
+操作申请	cao zuo shen qing	247
+操作申请单	cao zuo shen qing dan	246
+操作失败	cao zuo shi bai	266
+操作时间	cao zuo shi jian	255
+操作授权	cao zuo shou quan	259
+操作授权流程	cao zuo shou quan liu cheng	258
+操作完成	cao zuo wan cheng	264
+操作网络	cao zuo wang luo	239
+操作系统	cao zuo xi tong	241
+操作需要	cao zuo xu yao	234
+操作异常	cao zuo yi chang	261
+操作原因	cao zuo yuan yin	269
+操作账号	cao zuo zhang hao	235
+操作值守	cao zuo zhi shou	274
+操作执行	cao zuo zhi xing	260
+操作中	cao zuo zhong	278
+操作主题	cao zuo zhu ti	277
+操作准备	cao zuo zhun bei	272
+测试	ce shi	184
+测试方案	ce shi fang an	183
+测试验证	ce shi yan zheng	182
+产品	chan pin	472
+产品安全	chan pin an quan	469
+产品故障	chan pin gu zhang	466
+产品经理	chan pin jing li	464
+产品经营部	chan pin jing ying bu	463
+产品科长	chan pin ke zhang	465
+产品团队	chan pin tuan dui	470
+产品问题定级指导书	chan pin wen ti ding ji zhi dao shu	462
+产品原因	chan pin yuan yin	471
+产品总工	chan pin zong gong	468
+产品总监	chan pin zong jian	467
+产研	chan yan	461
+产研专家	chan yan zhuan jia	460
+重叠覆盖	chong die fu gai	31
+抽查	chou cha	289
+处罚	chu fa	378
+处理进展	chu li jin zhan	379
+窗口期	chuang kou qi	144
+存储池	cun chu chi	366
+存储节点	cun chu jie dian	365
+存储节点扩容	cun chu jie dian kuo rong	364
+打卡	da ka	301
+打卡数据	da ka shu ju	300
+大区	da qu	367
+单板	dan ban	409
+单据	dan ju	410
+倒换	dao huan	451
+倒回	dao hui	452
+登单	deng dan	159
+登单人	deng dan ren	158
+登记	deng ji	157
+等级	deng ji	138
+第三方	di san fang	139
+地市	di shi	382
+第一道防线	di yi dao fang xian	140
+第一时间	di yi shi jian	142
+第一责任人	di yi ze ren ren	141
+电话	dian hua	161
+电脑	dian nao	162
+调度	diao du	61
+定级	ding ji	361
+定级指导书	ding ji zhi dao shu	360
+动网操作	dong wang cao zuo	413
+多产品	duo chan pin	369
+二级行政审批	er ji xing zheng shen pi	476
+方案	fang an	211
+方案审核	fang an shen he	209
+方案十要素	fang an shi yao su	210
+方案验证	fang an yan zheng	208
+非窗口期	fei chuang kou qi	15
+非关键故障	fei guan jian gu zhang	17
+非既定业务中断	fei ji ding ye wu zhong duan	16
+分级	fen ji	426
+分级审批	fen ji shen pi	425
+峰会	feng hui	333
+风险	feng xian	11
+风险等级	feng xian deng ji	10
+风险级别	feng xian ji bie	9
+负荷	fu he	58
+副经理	fu jing li	421
+复盘	fu pan	372
+服务	fu wu	202
+服务规范	fu wu gui fan	199
+服务器	fu wu qi	201
+服务质量部	fu wu zhi liang bu	198
+服务质量问责管理办法	fu wu zhi liang wen ze guan li ban fa	197
+服务总监	fu wu zong jian	200
+负责人	fu ze ren	57
+副总	fu zong	423
+副总经理	fu zong jing li	422
+干部	gan bu	316
+干扰	gan rao	317
+岗位绩效	gang wei ji xiao	334
+高负荷	gao fu he	4
+告警	gao jing	388
+告知	gao zhi	389
+割接	ge jie	420
+工程	gong cheng	321
+工程服务	gong cheng fu wu	318
+工程交付	gong cheng jiao fu	320
+工程师	gong cheng shi	319
+工单	gong dan	329
+工服	gong fu	328
+工服副经理	gong fu fu jing li	325
+工服国内部	gong fu guo nei bu	324
+工服国内部总经理	gong fu guo nei bu zong jing li	323
+工服三部	gong fu san bu	327
+工服三部部长	gong fu san bu bu zhang	326
+工服质量部	gong fu zhi liang bu	322
+公司	gong si	444
+公司副总	gong si fu zong	443
+公司质量部	gong si zhi liang bu	442
+公用	gong yong	441
+公用账号	gong yong zhang hao	440
+共用账号	gong yong zhang hao	439
+工作时段	gong zuo shi duan	331
+工作时间	gong zuo shi jian	330
+故障	gu zhang	227
+故障报告	gu zhang bao gao	219
+故障表现	gu zhang biao xian	214
+故障处理	gu zhang chu li	223
+故障处理流程	gu zhang chu li liu cheng	222
+故障登单	gu zhang deng dan	216
+故障定级	gu zhang ding ji	221
+故障发生	gu zhang fa sheng	224
+故障级别	gu zhang ji bie	215
+故障申告	gu zhang shen gao	217
+故障现象	gu zhang xian xiang	218
+故障信息	gu zhang xin xi	226
+故障应急预案	gu zhang ying ji yu an	220
+故障原因	gu zhang yuan yin	225
+关单	guan dan	438
+关键	guan jian	437
+关键操作	guan jian cao zuo	433
+关键二级	guan jian er ji	434
+关键故障	guan jian gu zhang	432
+关键故障处理	guan jian gu zhang chu li	431
+关键级别	guan jian ji bie	430
+关键三级	guan jian san ji	435
+关键一级	guan jian yi ji	436
+管控要求	guan kong yao qiu	137
+管理办法	guan li ban fa	136
+管理干部	guan li gan bu	135
+管理责任人	guan li ze ren ren	134
+规范	gui fan	71
+规范性	gui fan xing	70
+规范要求	gui fan yao qiu	69
+国内部	guo nei bu	383
+国内营销	guo nei ying xiao	385
+国内营销事业部	guo nei ying xiao shi ye bu	384
+核查	he cha	190
+合规	he gui	396
+核心网	he xin wang	191
+合作伙伴	he zuo huo ban	398
+合作商	he zuo shang	397
+黑名单	hei ming dan	2
+黑名单操作	hei ming dan cao zuo	1
+后方	hou fang	395
+后方可	hou fang ke	393
+后方平台	hou fang ping tai	392
+后方人员	hou fang ren yuan	394
+后方支持	hou fang zhi chi	391
+话务	hua wu	63
+话务冲击	hua wu chong ji	62
+黄金期	huang jin qi	3
+恢复	hui fu	302
+会签	hui qian	454
+回退	hui tui	386
+级别	ji bie	126
+稽核	ji he	145
+计划	ji hua	68
+技能	ji neng	291
+技能筛查	ji neng shai cha	290
+技术	ji shu	297
+技术交付部	ji shu jiao fu bu	295
+技术实施单	ji shu shi shi dan	293
+技术授权	ji shu shou quan	292
+技术专家	ji shu zhuan jia	296
+技术咨询	ji shu zi xun	294
+计算节点	ji suan jie dian	67
+计算节点扩容	ji suan jie dian kuo rong	66
+集团	ji tuan	19
+集团客户	ji tuan ke hu	18
+绩效	ji xiao	120
+绩效问责	ji xiao wen ze	119
+基站	ji zhan	380
+集中管控	ji zhong guan kong	20
+加密	jia mi	414
+检查	jian cha	189
+检查人	jian cha ren	188
+检查条目	jian cha tiao mu	187
+监控	jian kong	153
+监控系统	jian kong xi tong	152
+降级	jiang ji	21
+脚本	jiao ben	77
+交叉检查	jiao cha jian cha	474
+交叉检查人	jiao cha jian cha ren	473
+交付科长	jiao fu ke zhang	475
+接单	jie dan	282
+节假日	jie jia ri	76
+接入	jie ru	283
+紧急	jin ji	132
+紧急操作	jin ji cao zuo	130
+紧急故障	jin ji gu zhang	129
+紧急黑名单操作	jin ji hei ming dan cao zuo	127
+紧急授权流程	jin ji shou quan liu cheng	131
+紧急问题	jin ji wen ti	128
+金库	jin ku	26
+经理	jing li	121
+竞争对手	jing zheng dui shou	143
+就高定级	jiu gao ding ji	336
+局点	ju dian	335
+举证材料	ju zheng cai liao	479
+决策	jue ce	429
+考核	kao he	79
+客户	ke hu	351
+客户端	ke hu duan	343
+客户发起	ke hu fa qi	348
+客户负责人	ke hu fu ze ren	339
+客户沟通	ke hu gou tong	345
+客户关注层级	ke hu guan zhu ceng ji	350
+客户经理	ke hu jing li	342
+客户申告	ke hu shen gao	344
+客户授权	ke hu shou quan	346
+客户投诉	ke hu tou su	347
+客户网络	ke hu wang luo	341
+客户要求	ke hu yao qiu	340
+客户原因	ke hu yuan yin	349
+科长	ke zhang	146
+可执行	ke zhi xing	399
+跨产品故障	kua chan pin gu zhang	48
+跨产品故障处理	kua chan pin gu zhang chu li	47
+扩容	kuo rong	298
+连带责任	lian dai ze ren	36
+联调	lian diao	78
+凌晨	ling chen	427
+流程	liu cheng	185
+留痕	liu hen	160
+漏登	lou deng	180
+密码	mi ma	337
+派单	pai dan	186
+配合保障	pei he bao zhang	33
+配置	pei zhi	32
+片区	pian qu	178
+评审	ping shen	64
+平台	ping tai	315
+启动	qi dong	390
+前方	qian fang	424
+牵头	qian tou	176
+清单	qing dan	181
+权限	quan xian	195
+权限账号	quan xian zhang hao	194
+人为事故	ren wei shi gu	459
+任务	ren wu	456
+任务单	ren wu dan	455
+人员	ren yuan	458
+人员账号管理	ren yuan zhang hao guan li	457
+日常维护	ri chang wei hu	206
+日志	ri zhi	205
+容灾	rong zai	338
+入网	ru wang	445
+软件	ruan jian	46
+三板斧	san ban fu	497
+三级经理	san ji jing li	496
+三授权	san shou quan	498
+设备	she bei	65
+申告	shen gao	164
+审核	shen he	353
+审核方案	shen he fang an	352
+审批	shen pi	356
+审批流程	shen pi liu cheng	354
+审批授权	shen pi shou quan	355
+申请	shen qing	163
+省份	sheng fen	150
+省公司	sheng gong si	149
+升级	sheng ji	411
+事故	shi gu	477
+实际操作	shi ji cao zuo	357
+实施步骤	shi shi bu zhou	358
+实施单	shi shi dan	359
+十要素	shi yao su	412
+首局	shou ju	8
+首局会签	shou ju hui qian	7
+授权	shou quan	285
+授权流程	shou quan liu cheng	284
+数据配置	shu ju pei zhi	213
+书面授权	shu mian shou quan	478
+数通设备	shu tong she bei	212
+双人操作	shuang ren cao zuo	405
+提单	ti dan	280
+提交操作申请	ti jiao cao zuo shen qing	281
+调测	tiao ce	60
+调试	tiao shi	59
+通报	tong bao	35
+外包	wai bao	371
+外包人员	wai bao ren yuan	370
+晚高峰	wan gao feng	203
+网服	wang fu	115
+网管	wang guan	113
+网管系统	wang guan xi tong	112
+网管账号	wang guan zhang hao	111
+网络	wang luo	110
+网络安全	wang luo an quan	100
+网络保障	wang luo bao zhang	109
+网络变更	wang luo bian geng	108
+网络变更操作	wang luo bian geng cao zuo	107
+网络变更操作标准	wang luo bian geng cao zuo biao zhun	105
+网络变更操作标准化	wang luo bian geng cao zuo biao zhun hua	104
+网络变更操作方案	wang luo bian geng cao zuo fang an	106
+网络变更操作规范	wang luo bian geng cao zuo gui fan	102
+网络变更操作申请	wang luo bian geng cao zuo shen qing	103
+网络操作	wang luo cao zuo	97
+网络处	wang luo chu	101
+网络服务部	wang luo fu wu bu	89
+网络服务处	wang luo fu wu chu	95
+网络服务处产品团队	wang luo fu wu chu chan pin tuan dui	93
+网络服务处产品总工	wang luo fu wu chu chan pin zong gong	92
+网络服务处产品总监	wang luo fu wu chu chan pin zong jian	91
+网络服务处经理	wang luo fu wu chu jing li	90
+网络服务处主管经理	wang luo fu wu chu zhu guan jing li	94
+网络故障	wang luo gu zhang	96
+网络监控	wang luo jian kong	88
+网络容灾倒换	wang luo rong zai dao huan	99
+网络设备	wang luo she bei	85
+网络维护责任人	wang luo wei hu ze ren ren	86
+网络巡检	wang luo xun jian	98
+网络研究院	wang luo yan jiu yuan	87
+网络运行	wang luo yun xing	81
+网络运行安全	wang luo yun xing an quan	80
+网络责任人	wang luo ze ren ren	84
+网络质量	wang luo zhi liang	83
+网络资源	wang luo zi yuan	82
+网研院	wang yan yuan	114
+网元	wang yuan	117
+网元实例化	wang yuan shi li hua	116
+违规	wei gui	37
+维护人员	wei hu ren yuan	118
+问题处理	wen ti chu li	22
+问责	wen ze	24
+问责管理办法	wen ze guan li ban fa	23
+无线	wu xian	207
+系统	xi tong	133
+现场	xian chang	175
+现场操作	xian chang cao zuo	172
+现场操作人	xian chang cao zuo ren	171
+现场工程师	xian chang gong cheng shi	173
+现场支持	xian chang zhi chi	170
+现场坐镇	xian chang zuo zhen	174
+现网	xian wang	169
+现网操作	xian wang cao zuo	167
+现网网络	xian wang wang luo	166
+现网业务	xian wang ye wu	168
+现网资源池	xian wang zi yuan chi	165
+线下	xian xia	125
+线下评审	xian xia ping shen	124
+项目	xiang mu	14
+项目群	xiang mu qun	13
+项目群经理	xiang mu qun jing li	12
+响应	xiang ying	387
+性能	xing neng	307
+性能指标	xing neng zhi biao	306
+行政审批	xing zheng shen pi	74
+行政授权	xing zheng shou quan	73
+虚拟化	xu ni hua	75
+巡检	xun jian	332
+研发	yan fa	148
+验证	yan zheng	5
+严重故障	yan zhong gu zhang	487
+严重违规	yan zhong wei gui	485
+严重质量事件	yan zhong zhi liang shi jian	486
+要素	yao su	72
+夜班	ye ban	368
+业务	ye wu	494
+业务测试	ye wu ce shi	489
+业务恢复	ye wu hui fu	490
+业务验证	ye wu yan zheng	488
+业务影响	ye wu ying xiang	491
+业务中断	ye wu zhong duan	493
+业务主管经理	ye wu zhu guan jing li	492
+一把手	yi ba shou	502
+一般操作	yi ban cao zuo	500
+一般故障	yi ban gu zhang	499
+异常	yi chang	310
+异常卡	yi chang ka	309
+一线人员	yi xian ren yuan	501
+应急	ying ji	314
+应急恢复	ying ji hui fu	313
+应急恢复三板斧	ying ji hui fu san ban fu	312
+应急预案	ying ji yu an	311
+硬件	ying jian	147
+影响范围	ying xiang fan wei	308
+远程	yuan cheng	41
+远程支撑人员	yuan cheng zhi cheng ren yuan	38
+远程支持	yuan cheng zhi chi	39
+远程中心	yuan cheng zhong xin	40
+原因导致	yuan yin dao zhi	407
+原则上	yuan ze shang	408
+运维	yun wei	45
+运营商	yun ying shang	44
+运营商客户	yun ying shang ke hu	43
+运营商总监	yun ying shang zong jian	42
+早高峰	zao gao feng	204
+责任	ze ren	56
+责任领导	ze ren ling dao	54
+责任人	ze ren ren	55
+账号	zhang hao	53
+账号管理	zhang hao guan li	52
+照片	zhao pian	179
+政企客户	zheng qi ke hu	228
+政企业务	zheng qi ye wu	229
+值班	zhi ban	447
+值班调度	zhi ban diao du	446
+指标	zhi biao	287
+指标下降	zhi biao xia jiang	286
+支撑人员	zhi cheng ren yuan	231
+支撑系统	zhi cheng xi tong	230
+支持人员	zhi chi ren yuan	232
+指导书	zhi dao shu	288
+直接责任人	zhi jie ze ren ren	151
+质量	zhi liang	51
+质量事件	zhi liang shi jian	50
+值守	zhi shou	450
+值守打卡	zhi shou da ka	449
+值守阶段	zhi shou jie duan	448
+执行操作	zhi xing cao zuo	299
+重大	zhong da	30
+重大操作	zhong da cao zuo	29
+重大故障	zhong da gu zhang	28
+中兴通讯	zhong xing tong xun	484
+重要网络	zhong yao wang luo	27
+主管	zhu guan	482
+主管副总	zhu guan fu zong	481
+主管经理	zhu guan jing li	480
+驻京技术经理	zhu jing ji shu jing li	6
+主任	zhu ren	483
+专家	zhuan jia	495
+准入	zhun ru	428
+资源池	zi yuan chi	49
+总工	zong gong	305
+总监	zong jian	304
+总经理	zong jing li	303
+组网	zu wang	123
+组长	zu zhang	122
+作战室	zuo zhan shi	453
+坐镇	zuo zhen	381

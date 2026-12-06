@@ -1,0 +1,302 @@
+# 词库名称: 宝可梦招式大全
+# 词库分类: 其他
+# 词库描述: 记录所有宝可梦的小招和绝招名称
+# 词条样例: 钢翼、大地掌控、烧尽、掷泥、树叶
+# 解析词数: 295
+# 解析异常: 0
+
+暗袭要害	an xi yao hai	35
+暗影潜袭	an ying qian xi	196
+暗影球	an ying qiu	107
+暗影拳	an ying quan	42
+暗影爪	an ying zhao	273
+暗影之骨	an ying zhi gu	78
+暗影之光	an ying zhi guang	207
+报恩	bao en	164
+暴风	bao feng	143
+暴风雪	bao feng xue	148
+爆裂拳	bao lie quan	171
+爆音波	bao yin bo	181
+爆炸烈焰	bao zha lie yan	112
+贝壳刃	bei ke ren	123
+必杀门牙	bi sha men ya	98
+变身	bian shen	219
+冰冻伏特	bing dong fu te	216
+冰冻光束	bing dong guang shu	68
+冰冻拳	bing dong quan	51
+冰冻牙	bing dong ya	235
+冰冻之风	bing dong zhi feng	15
+冰封世界	bing feng shi jie	192
+冰砾	bing li	250
+冰息	bing xi	263
+冰锥	bing zhui	71
+波导弹	bo dao dan	166
+薄雾球	bo wu qiu	173
+踩踏	cai ta	108
+超级角击	chao ji jiao ji	172
+翅膀攻击	chi bang gong ji	248
+充电光束	chong dian guang shu	224
+冲浪	chong lang	212
+蟲鳴	chong ming	69
+虫咬	chong yao	243
+虫之抵抗	chong zhi di kang	257
+出奇一击	chu qi yi ji	266
+磁铁炸弹	ci tie zha dan	53
+打草结	da cao jie	122
+大地掌控	da di zhang kong	292
+大地之力	da di zhi li	81
+打雷	da lei	131
+大声咆哮	da sheng pao xiao	268
+大字爆炎	da zi bao yan	115
+等离子闪电拳	deng li zi shan dian quan	128
+地狱翻滚	di yu fan gun	70
+地震	di zhen	129
+电磁炮	dian ci pao	160
+电光	dian guang	230
+电光一闪	dian guang yi shan	251
+电击	dian ji	229
+毒击	du ji	284
+毒针	du zhen	233
+断崖之剑	duan ya zhi jian	209
+恶之波动	e zhi bo dong	169
+二连踢	er lian ti	260
+发劲	fa jin	262
+放电	fang dian	188
+飞身重压	fei shen zhong ya	161
+飞水手里剑	fei shui shou li jian	242
+飞膝踢	fei xi ti	185
+飞翔	fei xiang	156
+飞叶风暴	fei ye feng bao	170
+飞叶快刀	fei ye kuai dao	283
+愤怒之拳	fen nu zhi quan	109
+疯狂植物	feng kuang zhi wu	135
+缝影	feng ying	75
+伏特攻击	fu te gong ji	163
+伏特替换	fu te ti huan	239
+钢拳双击	gang quan shuang ji	119
+钢翼	gang yi	293
+高科技光炮	gao ke ji guang pao	180
+高速星星	gao su xing xing	28
+根源波动	gen yuan bo dong	208
+骨棒	gu bang	67
+鼓击	gu ji	62
+广域破坏	guang yu po huai	157
+滚动	gun dong	261
+过热	guo re	134
+哈欠	ha qian	220
+黑夜魔影	hei ye mo ying	47
+画龙点睛	hua long dian jing	139
+幻象光线	huan xiang guang xian	178
+彗星拳	hui xing quan	136
+祸不单行	huo bu dan xing	234
+火花	huo hua	247
+火箭头锤	huo jian tou chui	151
+火焰轮	huo yan lun	30
+火焰球	huo yan qiu	203
+火焰拳	huo yan quan	55
+火焰踢	huo yan ti	137
+火焰旋涡	huo yan xuan wo	288
+火焰牙	huo yan ya	286
+极光束	ji guang shu	41
+极寒冷焰	ji han leng yan	159
+极巨炮	ji ju pao	217
+击落	ji luo	290
+加农光炮	jia nong guang pao	130
+加农水炮	jia nong shui pao	155
+夹住	jia zhu	9
+尖石攻击	jian shi gong ji	142
+交错火焰	jiao cuo huo yan	199
+交错闪电	jiao cuo shan dian	198
+角撞	jiao zhuang	37
+洁净光芒	jie jing guang mang	194
+金勾臂	jin gou bi	140
+近身战	jin shen zhan	144
+紧束	jin shu	18
+金属音	jin shu yin	237
+金属爪	jin shu zhao	276
+惊爆大头	jing bao da tou	105
+镜光射击	jing guang she ji	22
+镜面反射	jing mian fan she	48
+精神波	jing shen bo	236
+精神冲击	jing shen chong ji	44
+精神击破	jing shen ji po	126
+精神利刃	jing shen li ren	232
+精神强念	jing shen qiang nian	96
+精神突进	jing shen tu jin	102
+精神之牙	jing shen zhi ya	59
+惊吓	jing xia	225
+剧毒牙	ju du ya	19
+居合斩	ju he zhan	253
+狙击	ju ji	83
+巨剑突击	ju jian tu ji	175
+巨力锤	ju li chui	213
+巨龙威能	ju long wei neng	153
+巨兽弹	ju shou dan	211
+巨兽斩	ju shou zhan	177
+觉醒力量	jue xing li liang	258
+空气利刃	kong qi li ren	32
+空气斩	kong qi zhan	277
+空手劈	kong shou pi	246
+枯叶风暴	ku ye feng bao	182
+快手还击	kuai shou huan ji	61
+狂舞挥打	kuang wu hui da	103
+垃圾射击	la ji she ji	149
+拦堵	lan du	3
+雷电囚笼	lei dian qiu long	190
+雷电拳	lei dian quan	54
+雷电牙	lei dian ya	259
+力量宝石	li liang bao shi	65
+礼物	li wu	221
+连斩	lian zhan	228
+烈焰溅射	lie yan jian she	73
+鳞片噪音	lin pian zao yin	113
+灵骚	ling sao	138
+流沙地獄	liu sha di yu	4
+流水旋舞	liu shui xuan wu	6
+流星光束	liu xing guang shu	197
+流星群	liu xing qun	147
+流星闪冲	liu xing shan chong	206
+龙捲風	long juan feng	8
+龙尾	long wei	294
+龙息	long xi	272
+龙之波动	long zhi bo dong	63
+龙爪	long zhua	86
+落石	luo shi	285
+落英缤纷	luo ying bin fen	152
+蛮力	man li	77
+魅惑之声	mei huo zhi sheng	10
+猛扑	meng pu	14
+猛撞	meng zhuang	227
+鸣雷风暴	ming lei feng bao	184
+魔法火焰	mo fa huo yan	202
+魔法闪耀	mo fa shan yao	80
+魔法叶	mo fa ye	270
+能量球	neng liang qiu	38
+泥巴射击	ni ba she ji	231
+泥巴炸弹	ni ba zha dan	46
+念力	nian li	281
+鸟嘴加农炮	niao zui jia nong pao	168
+捏碎	nie sui	215
+拍击	pai ji	275
+攀瀑	pan pu	289
+泡沫	pao mo	256
+泡沫光线	pao mo guang xian	36
+抛物面充电	pao wu mian chong dian	43
+泡影的咏叹調	pao ying de yong tan tiao	79
+喷射火焰	pen she huo yan	100
+劈瓦	pi wa	214
+破坏光线	po huai guang xian	125
+泼冷水	po leng shui	17
+破灭之愿	po mie zhi yuan	150
+泼沙	po sha	238
+起草	qi cao	104
+气场轮	qi chang lun	141
+起风	qi feng	279
+气象球	qi xiang qiu	124
+气旋攻击	qi xuan gong ji	191
+奇异之风	qi yi zhi feng	179
+欺诈	qi zha	117
+千变万花	qian bian wan hua	60
+遷怒	qian nu	1
+潜水	qian shui	24
+强力鞭打	qiang li bian da	121
+青草攪拌器	qing cao jiao ban qi	5
+热风	re feng	95
+热沙大地	re sha da di	93
+热沙风暴	re sha feng bao	183
+热水	re shui	25
+热焰	re yan	118
+日光束	ri guang shu	120
+溶解液	rong jie ye	264
+熔岩风暴	rong yan feng bao	91
+撒娇	sa jiao	291
+三重攻击	san chong gong ji	90
+三旋击	san xuan ji	92
+闪焰高歌	shan yan gao ge	82
+烧尽	shao jin	282
+舌舔	she tian	249
+神秘之剑	shen mi zhi jian	186
+神鸟猛击	shen niao meng ji	133
+神圣之火	shen sheng zhi huo	189
+神通力	shen tong li	267
+圣剑	sheng jian	165
+时光咆哮	shi guang pao xiao	210
+十万伏特	shi wan fu te	97
+十万马力	shi wan ma li	200
+十字毒刃	shi zi du ren	66
+十字剪	shi zi jian	88
+十字劈	shi zi pi	106
+树叶	shu ye	278
+双倍奉还	shuang bei feng huan	287
+水流裂破	shui liu lie po	187
+水流喷射	shui liu pen she	13
+水流尾	shui liu wei	52
+水炮	shui pao	127
+水枪	shui qiang	255
+水之波动	shui zhi bo dong	27
+死缠烂打	si chan lan da	240
+死亡之翼	si wang zhi yi	146
+酸液炸弹	suan ye zha dan	174
+碎岩	sui yan	269
+锁定	suo ding	222
+泰山压顶	tai shan ya ding	56
+藤鞭	teng bian	274
+踢倒	ti dao	245
+铁头	tie tou	85
+铁尾	tie wei	295
+同步干扰	tong bu gan rao	99
+突袭	tu xi	244
+陀螺球	tuo luo qiu	49
+挖洞	wa dong	34
+污泥波	wu ni bo	114
+污泥攻击	wu ni gong ji	50
+污泥炸弹	wu ni zha dan	110
+嬉闹	xi nao	87
+吸取拳	xi qu quan	23
+吸取之吻	xi qu zhi wen	45
+细雪	xi xue	223
+下盘踢	xia pan ti	20
+蟹钳锤	xie qian chui	145
+蓄能焰袭	xu neng yan xi	11
+雪崩	xue beng	111
+亚空裂斩	ya kong lie zhan	193
+岩崩	yan beng	84
+燕返	yan fan	31
+岩石爆击	yan shi bao ji	57
+岩石封锁	yan shi feng suo	26
+岩石炮	yan shi pao	94
+盐水	yan shui	64
+妖精之风	yao jing zhi feng	241
+咬碎	yao sui	29
+咬住	yao zhu	271
+叶刃	ye ren	74
+意念头锤	yi nian tou chui	265
+银色旋风	yin se xuan feng	16
+影子偷袭	ying zi tou xi	7
+勇鸟猛攻	yong niao meng gong	204
+羽毛舞	yu mao wu	2
+预知未来	yu zhi wei lai	176
+原始之力	yuan shi zhi li	21
+月亮之力	yue liang zhi li	101
+跃起	yue qi	218
+杂技	za ji	167
+增强拳	zeng qiang quan	58
+章鱼桶炮	zhang yu tong pao	33
+珍藏	zhen cang	89
+真气弹	zhen qi dan	132
+挣扎	zheng zha	12
+直冲钻	zhi chong zuan	76
+致命针刺	zhi ming zhen ci	201
+掷泥	zhi ni	280
+重磅衝撞	zhong bang chong zhuang	116
+终极冲击	zhong ji chong ji	154
+重踏	zhong ta	40
+种子机关枪	zhong zi ji guan qiang	226
+种子闪光	zhong zi shan guang	162
+种子炸弹	zhong zi zha dan	205
+撞击	zhuang ji	252
+濁流	zhuo liu	39
+啄鑽	zhuo zuan	72
+啄钻	zhuo zuan	195
+子弹拳	zi dan quan	254
+自然之怒	zi ran zhi nu	158

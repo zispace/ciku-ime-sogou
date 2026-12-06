@@ -1,0 +1,81 @@
+# 词库名称: 最终幻想7千词斩
+# 词库分类: 角色扮演
+# 词库描述: 最终幻想7的游戏术语
+# 词条样例: 上古龙、上层珠诺、下次就是雪耻之战了、下水道、不屈之戒
+# 解析词数: 74
+# 解析异常: 0
+
+不必悲伤	bu bi bei shang	55
+不管发生什么都要在一起哦	bu guan fa sheng shen me dou yao zai yi qi o	52
+不会屈服于胁迫	bu hui qu fu yu xie po	57
+不明魔物	bu ming mo wu	54
+不屈之戒	bu qu zhi jie	56
+不是莫古力	bu shi mo gu li	53
+东方地域	dong fang di yu	46
+东拉诺西亚	dong la nuo xi ya	47
+东萨纳兰	dong sa na lan	44
+东洲奥萨德次大陆	dong zhou ao sa de ci da lu	45
+丰饶神诺菲卡	feng rao shen nuo fei ka	30
+龟纵乐传单	gui zong le chuan dan	1
+九宫幻卡	jiu gong huan ka	13
+九号解决方案	jiu hao jie jue fang an	14
+乐园中心	le yuan zhong xin	19
+临危受命	lin wei shou ming	29
+七六地区	qi liu di qu	73
+乔尼	qiao ni	18
+乔尼的超级死党	qiao ni de chao ji si dang	17
+丘比尔狄努斯	qiu bi er di nu si	48
+三重灾祸	san chong zai huo	69
+丧尽天良的神罗公司	sang jin tian liang de shen luo gong si	42
+上层	shang ceng	67
+上层珠诺	shang ceng zhu nuo	66
+上古龙	shang gu long	68
+世界报告	shi jie bao gao	50
+世界树护身符	shi jie shu hu shen fu	49
+世界之树护身符	shi jie zhi shu hu shen fu	51
+丝滑剑	si hua jian	43
+万能帮手	wan neng bang shou	72
+万能帮手的工作	wan neng bang shou de gong zuo	71
+万能药	wan neng yao	70
+乌尔达哈	wu er da ha	20
+五号魔晄炉	wu hao mo huang lu	2
+五台	wu tai	5
+五台的斗志	wu tai de dou zhi	3
+五台临时政府	wu tai lin shi zheng fu	4
+下次就是雪耻之战了	xia ci jiu shi xue chi zhi zhan le	63
+下次就推心置腹地聊聊吧	xia ci jiu tui xin zhi fu di liao liao ba	64
+下级蜥蜴	xia ji xi yi	59
+下流人渣	xia liu ren zha	61
+下水道	xia shui dao	62
+下陷道路	xia xian dao lu	58
+下压器	xia ya qi	65
+下珠诺	xia zhu nuo	60
+一号镭射炮	yi hao lei she pao	74
+义警队的委托	yi jing dui de wei tuo	21
+义纳塔塔克	yi na ta ta ke	22
+乙太	yi tai	16
+乙太洋葱	yi tai yang cong	15
+义族	yi zu	27
+义族的村落	yi zu de cun luo	24
+义族的洞窟	yi zu de dong ku	23
+义族的亡灵	yi zu de wang ling	25
+义族护符	yi zu hu fu	26
+于里昂热	yu li ang re	11
+于里昂热奥居雷	yu li ang re ao ju lei	10
+于我们的世界再结合	yu wo men de shi jie zai jie he	12
+云冠群岛	yun guan qun dao	9
+云海	yun hai	6
+云廊	yun lang	7
+云外苍天	yun wai cang tian	8
+中毒	zhong du	35
+中毒石化	zhong du shi hua	33
+中毒撞击	zhong du zhuang ji	34
+中拉诺西亚	zhong la nuo xi ya	36
+中疗伤	zhong liao shang	32
+中萨纳兰	zhong sa na lan	31
+中央电厂	zhong yang dian chang	38
+中央海洋	zhong yang hai yang	39
+中央区	zhong yang qu	40
+中央装置维修通道	zhong yang zhuang zhi wei xiu tong dao	37
+中原之民	zhong yuan zhi min	41
+主储水槽	zhu chu shui cao	28
